@@ -1,0 +1,487 @@
+{
+  "orpha": "498359",
+  "slug": "aquagenic-palmoplantar-keratoderma",
+  "name": "Aquagenic palmoplantar keratoderma",
+  "synonyms": [
+    "Aquagenic keratoderma",
+    "Aquagenic syringeal acrokeratoderma",
+    "Aquagenic wrinkling of the palms",
+    "Transient reactive papulotranslucent acrokeratoderma"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:498359",
+      "url": "https://www.orpha.net/en/disease/detail/498359",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Yang 2022: Aquagenic wrinkling of the palms: review of the literature",
+      "url": "https://doi.org/10.1111/ced.15323",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Carbonell 2022: Aquagenic Keratoderma: Treatment Update",
+      "url": "https://doi.org/10.1016/j.ad.2021.05.016",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Bouwman 2020: Two new cases of aquagenic wrinkling of the palms and literature review on drug interactions",
+      "url": "https://doi.org/10.5070/d32611047509",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Frølunde 2021: [Aquagenic wrinkling of the palms is a rare dermatological disease associated with cystic fibrosis]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33998454/",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Lindsay 2024: Connecting the Past and Present: An Updated Literature Review of Aquagenic Syringeal Acrokeratoderma",
+      "url": "https://doi.org/10.7759/cureus.76002",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Aquagenic palmoplantar keratoderma is a rare skin condition where the palms wrinkle and swell within minutes of touching water. The changes usually fade within 20 minutes.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Aquagenic wrinkling of the palms (AWP) is a rare dermatological disease characterized by development of rapid and excessive wrinkling and oedema of the palms and transient whitish or yellowish papules without erythema on the palmar surfaces after immersion in water."
+      },
+      {
+        "src": "S2",
+        "quote": "Most cases resolve within 20 min of terminating water exposure."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The condition is strongly associated with cystic fibrosis and cystic fibrosis carriers. It is seen in 44 to 80% of people with cystic fibrosis and in 25% of carriers. The underlying cause involves mutations in the CFTR gene, which leads to a protein that regulates electrolyte transport in sweat glands. It can also be observed in people taking certain medications, such as aspirin and selective cyclooxygenase inhibitors.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The majority of patients with AWP also have CF, but this is not an invariable finding; AWP is seen in 44–80% of patients with CF and 25% of CF carriers."
+        },
+        {
+          "src": "S2",
+          "quote": "The development of AWP in patients and carriers is due to homozygous or heterozygous mutation of the CFTR gene encoding the cystic fibrosis transmembrane conductance regulator (CFTR) protein, which is present in eccrine ducts and regulates electrolyte transport."
+        },
+        {
+          "src": "S2",
+          "quote": "AWP has also been observed in patients taking medications that affect sodium retention in cells. Notably, these include common drugs such as aspirin, selective cyclooxygenase (COX) inhibitors, angiotensin‐converting enzyme (ACE) inhibitors and angiotensin‐receptor blockers."
+        }
+      ]
+    },
+    {
+      "text": "A positive water exposure test will support the diagnosis. Because of the strong link to cystic fibrosis, a diagnosis of this condition should prompt a thorough investigation for cystic fibrosis, including a sweat test or genetic testing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patient should be screened for CF via sweat test or CF gene mutation panel if they have a family history of CF and/or exhibits symptoms of CF, including but not limited to AWP, abdominal disease, reactive airway disease, nasal polyps, sinus drainage, clubbing, diarrhoea, hyperhidrosis and pancreatic insufficiency."
+        },
+        {
+          "src": "S6",
+          "quote": "A positive water exposure test will support the diagnosis, and the patient should be referred for dermatological investigation and genetic test for cystic fibrosis should be offered."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on reducing symptoms. Aluminium-based topicals are the most common first-line treatment. If these are not effective, botulinum toxin injections can be used to manage associated excessive sweating. Other options include oral oxybutynin. The prognosis is generally good, and symptoms often decrease in adulthood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common treatments for AWP involve aluminium‐based topicals, with 20% aluminium chloride solution shown to dramatically improve symptoms in patients."
+        },
+        {
+          "src": "S2",
+          "quote": "Botulinum toxin (BTX)‐A can be used to manage associated hyperhidrosis and autonomic nerve dysfunction and has been recommended as second‐line therapy for patients who do not respond to topical treatments."
+        },
+        {
+          "src": "S3",
+          "quote": "Oral oxybutynin 5 mg/d is probably the best option for treating aquagenic keratoderma."
+        },
+        {
+          "src": "S6",
+          "quote": "The prognosis is good, and symptoms often decrease in adulthood."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in cystic fibrosis",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "AWP is seen in 44–80% of patients with CF and 25% of CF carriers."
+        }
+      ],
+      "value": "44 to 80% of people with cystic fibrosis"
+    },
+    {
+      "text": "How quickly the skin changes appear",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Normal pathological wrinkling of palmar skin occurs after 11 min of water immersion, whereas AWP usually occurs within 3 min of water immersion and may be accompanied by pain and/or pruritus."
+        }
+      ],
+      "value": "Within 3 minutes"
+    },
+    {
+      "text": "How long the symptoms last",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The reaction lasts for between 20 and 30 minutes after removal from water immersion and drying."
+        }
+      ],
+      "value": "20 to 30 minutes"
+    },
+    {
+      "text": "Total number of reported cases",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Following our review of 77 cases, we added this to the previous 35 cases found by Ertürk-Özdemir et al. for a total of 112 cases."
+        }
+      ],
+      "value": "112 cases"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the CFTR gene can change how sweat glands handle salt.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The development of AWP in patients and carriers is due to homozygous or heterozygous mutation of the CFTR gene encoding the cystic fibrosis transmembrane conductance regulator (CFTR) protein, which is present in eccrine ducts and regulates electrolyte transport."
+        }
+      ]
+    },
+    {
+      "text": "This leads to sweat that holds onto more salt than usual.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Defective CFTR proteins result in decreased electrolyte reabsorption, thus producing hypertonic sweat, which increases diffusion of liquids into palmar/plantar skin."
+        }
+      ]
+    },
+    {
+      "text": "When the CFTR protein does not work properly, the skin takes back less salt. This makes sweat thicker in salt. The salty sweat can pull more liquid into the skin on the palms and soles.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Defective CFTR proteins result in decreased electrolyte reabsorption, thus producing hypertonic sweat, which increases diffusion of liquids into palmar/plantar skin."
+        }
+      ]
+    },
+    {
+      "text": "The skin swells and wrinkles, causing small whitish or yellowish bumps.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "AWP is characterized by the excessive wrinkling and the development of oedematous translucent, yellow or whitish plaques and papules on the palms after exposure to water."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Cases have been reported from infancy (6 months old) to older age (65 years).",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "ASA is not a condition only diagnosed in young people, as the cases reported from 2014 to 2024 documented the youngest case at six months old and the oldest case at 65 years old."
+        }
+      ],
+      "age": "6 months to 65 years",
+      "title": "Age range"
+    },
+    {
+      "text": "Symptoms often decrease in adulthood.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The prognosis is good, and symptoms often decrease in adulthood."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The palms are the most common site, with the soles sometimes also involved.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Symmetrical involvement of the palms is the most common presentation of AWP, with the soles sometimes involved."
+        }
+      ],
+      "part": "Palms and soles",
+      "name": "Palms and soles"
+    },
+    {
+      "text": "In some cases, the condition can appear on less common areas such as the forehead, heels, and the backs of the fingers.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Other atypical sites for AWP include the forehead, heel and dorsa of the fingers, and unilateral involvement can also be seen."
+        }
+      ],
+      "part": "Other areas",
+      "name": "Other areas"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A brief water immersion test of the hands for 7 minutes can be used as a screening tool for cystic fibrosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "other studies have suggested the use of brief immersion in water test of the hands for 7 min as an effective screening tool for patients suspected to have CF."
+        }
+      ],
+      "organ": "Cystic fibrosis screening",
+      "test": "Brief water immersion test",
+      "who": "Patients suspected to have cystic fibrosis",
+      "start": "When suspected",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on the clinical history and physical findings. A brief water immersion test can support the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis of AWP Clinical history and physical findings Brief water immersion test of the palms for 7 min Skin biopsy"
+        }
+      ]
+    },
+    {
+      "text": "A skin biopsy can be performed to look for specific changes, such as swelling in the outer skin layer and dilation of the sweat ducts.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Histology can show spongiosis of the stratum corneum, eccrine acrosyringia dilation, crenulation of luminal cells of the secretory eccrine coils, acanthosis, orthohyperkeratosis and increased capillary proliferation around eccrine glands."
+        }
+      ]
+    },
+    {
+      "text": "Because of the strong link to cystic fibrosis, a diagnosis of this condition should prompt a thorough investigation for cystic fibrosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Owing to the strong associations between CF and AWP, other studies have suggested the use of brief immersion in water test of the hands for 7 min as an effective screening tool for patients suspected to have CF. Thorough investigation for CF should be performed in patients with AWP (Table )."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Aluminium-based creams and gels are the usual first treatment. A 20% aluminium chloride solution has been shown to greatly improve symptoms. If the alcohol in that solution irritates the skin, a 15% aluminium chloride gel can be used instead.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common treatments for AWP involve aluminium‐based topicals, with 20% aluminium chloride solution shown to dramatically improve symptoms in patients. If the patient cannot tolerate the irritating properties of the alcohol solution, a 15% aluminium chloride gel can be used."
+        }
+      ],
+      "name": "Aluminium-based topicals",
+      "use": "First-line treatment for symptoms",
+      "watch": "Irritating properties of the alcohol solution",
+      "standing": "In use"
+    },
+    {
+      "text": "Injections of botulinum toxin A can help control extra sweating and problems with the autonomic nerves. It is suggested as a second option for people who do not get better with creams or gels.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Botulinum toxin (BTX)‐A can be used to manage associated hyperhidrosis and autonomic nerve dysfunction and has been recommended as second‐line therapy for patients who do not respond to topical treatments."
+        }
+      ],
+      "name": "Botulinum toxin A",
+      "use": "Second-line therapy for excessive sweating",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Oral oxybutynin is considered a good option for treating the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Oral oxybutynin 5 mg/d is probably the best option for treating aquagenic keratoderma."
+        }
+      ],
+      "name": "Oxybutynin",
+      "use": "Treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Topical salicylic acid and aluminium salts are effective but of little value as maintenance therapy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Topical salicylic acid and aluminum salts are effective, but of little value as maintenance therapy."
+        }
+      ],
+      "name": "Salicylic acid",
+      "use": "Treatment for symptoms",
+      "watch": "Of little value as maintenance therapy",
+      "standing": "In use"
+    },
+    {
+      "text": "Urea cream is another treatment option that has been reported.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Other treatment options include 20% salicylic acid, mometasone furoate ointment and 10% urea cream."
+        }
+      ],
+      "name": "Urea cream",
+      "use": "Treatment for symptoms",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern of the condition itself is unknown. However, it is strongly associated with cystic fibrosis. A diagnosis of this condition should prompt a thorough investigation for cystic fibrosis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S2",
+          "quote": "Owing to the strong associations between CF and AWP, other studies have suggested the use of brief immersion in water test of the hands for 7 min as an effective screening tool for patients suspected to have CF. Thorough investigation for CF should be performed in patients with AWP (Table )."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    },
+    {
+      "text": "Some case series have shown a possible genetic tendency for the disease, with siblings being diagnosed at the same time.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "While most cases have been acquired and sporadic, Ayhan et al. demonstrated a possible genetic tendency for the disease. Of the 10 cases reported in the study, three pairs of siblings were diagnosed with ASA, with lesions appearing at the same time."
+        }
+      ],
+      "q": "Can it run in families?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Washing hands a lot may start the condition. Some cases have been reported to get better after the pandemic.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "One suggested mechanism is consistent with increased hand-washing behavior or frequent contact with disinfectant. While increased handwashing may trigger ASA, this does not explain the spontaneous resolution of patient symptoms following COVID-19 recovery."
+        }
+      ],
+      "title": "Hand washing"
+    },
+    {
+      "text": "The outlook is good, and symptoms often get less in adulthood. Many people are not troubled by their symptoms and put off any treatment.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The prognosis is good, and symptoms often decrease in adulthood."
+        },
+        {
+          "src": "S2",
+          "quote": "Beyond CF, the literature also reveals an association with common medications that affect sodium transport. Treatment consists primarily of topical aluminium chloride, though many patients are not bothered by their symptoms and defer any treatment."
+        }
+      ],
+      "title": "Prognosis"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the condition more common in women or men?",
+      "a": {
+        "text": "The condition affects mostly female patients.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "AWP affects mostly female patients and the majority of AWP occurs in patients with cystic fibrosis (CF) or CF carriers"
+          }
+        ]
+      },
+      "b": {
+        "text": "More recent case series have shown a male dominance or a slight female predominance.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "This showed a slight female predominance consistent with previous literature, but not to the extreme extent reported previously. Furthermore, several case series demonstrated male dominance, with one study presenting six out of 10 cases as male, one showing two out of three cases as male, and a third case series reporting five out of six cases as male."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do I need to check for cystic fibrosis?",
+        "Could any of my current medications be causing this?",
+        "Is a skin biopsy necessary for my case?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Which topical treatment is best for my symptoms?",
+        "What are the side effects of aluminium-based topicals?",
+        "When would botulinum toxin injections be considered?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "Are there any specific things I should avoid to prevent the reaction?",
+        "How can I manage this if I have a job that involves a lot of hand washing?",
+        "What should I do if the symptoms become painful or interfere with my daily activities?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is still unclear, and it is thought to have a multifactorial aetiology.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Etiopathogenesis of AWP is still unclear."
+        },
+        {
+          "src": "S7",
+          "quote": "The growing body of literature suggests a multifactorial etiology for ASA, with potential links to CF, medication use, and possibly COVID-19-related behavioral changes."
+        }
+      ]
+    },
+    {
+      "text": "The true prevalence of the condition is not yet fully known due to its rare nature.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Due to the rare nature of this disease, a clear understanding of the ASA prevalence is not yet fully known."
+        }
+      ]
+    },
+    {
+      "text": "The benefits of topical corticosteroids in treating the condition are unclear.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There are several reports on the use of topical steroids in patients with AWP; however, the benefits of topical corticosteroids in treating AWP are unclear."
+        }
+      ]
+    }
+  ]
+}

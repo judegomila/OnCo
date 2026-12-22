@@ -1,0 +1,370 @@
+{
+  "orpha": "2067",
+  "slug": "gapo-syndrome",
+  "name": "GAPO syndrome",
+  "synonyms": [
+    "Growth delay-alopecia-pseudoanodontia-optic atrophy syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2067",
+      "url": "https://www.orpha.net/en/disease/detail/2067",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Sharma 2013: Anesthetic management of a case of GAPO syndrome for craniosynostosis surgery",
+      "url": "https://doi.org/10.4103/0970-9185.119174",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Kim 2021: Dental Management of Siblings with GAPO Syndrome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34321146/",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Balakrishnan 2024: Prenatal onset GAPO syndrome with a novel ANTXR1 variant in an Indian child: Expansion of the phenotype & literature review",
+      "url": "https://doi.org/10.1016/j.ejmg.2024.104929",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "GAPO syndrome is a rare inherited condition that affects growth, hair, teeth and eyes. It is caused by changes in the ANTXR1 gene.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "GAPO syndrome is a rare autosomal recessive genetic disorder, characterized by growth retardation, alopecia, pseudoanodontia, and progressive ocular changes."
+      },
+      {
+        "src": "S5",
+        "quote": "GAPO syndrome is a rare genetic condition caused by bi-allelic variants in ANTXR1 gene & is an abbreviation for its core features - growth retardation, alopecia, pseudo-anodontia & optic atrophy."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "GAPO syndrome is a rare autosomal recessive condition caused by changes in the ANTXR1 gene. The name comes from its four main features: growth delay, thinning or loss of hair, missing or unerupted teeth, and optic nerve damage.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "GAPO syndrome is a rare autosomal recessive genetic disorder, characterized by growth retardation, alopecia, pseudoanodontia, and progressive ocular changes."
+        },
+        {
+          "src": "S5",
+          "quote": "GAPO syndrome is a rare genetic condition caused by bi-allelic variants in ANTXR1 gene & is an abbreviation for its core features - growth retardation, alopecia, pseudo-anodontia & optic atrophy."
+        }
+      ]
+    },
+    {
+      "text": "GAPO syndrome is a rare genetic condition. It is caused by changes in the ANTXR1 gene. People with the condition have characteristic facial features, connective tissue changes, heart problems, and skull problems. One person with the condition had breathing difficulties, including obstructive sleep apnea, and high pressure in the fluid around the brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "GAPO syndrome is a rare autosomal recessive genetic disorder, characterized by growth retardation, alopecia, pseudoanodontia, and progressive ocular changes. This disorder is caused by recessive mutations in the ANTXR1 gene and has characteristic dysmorphic facial features along with connective tissue changes, cardiomyopathy, gonadal dysfunction and craniosynostosis."
+        },
+        {
+          "src": "S2",
+          "quote": "She had history of noisy breathing and obstructive sleep apnea (OSA)."
+        },
+        {
+          "src": "S2",
+          "quote": "Lumbar puncture showed a cerebrospinal fluid (CSF) pressure of 26cmH 2 O."
+        }
+      ]
+    },
+    {
+      "text": "There is no standard treatment for GAPO syndrome. Care is usually managed by a team of specialists who monitor for complications and treat symptoms as they arise.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Currently, there is no standard treatment for patients with GAPO syndrome. Management often includes multidisciplinary care in the surveillance of syndromic sequelae and supportive treatment of symptomatic health concerns, which are unique to each patient."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be present before birth. In one reported case, a child had skull changes and cysts in the brain.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We report GAPO syndrome in a 3.75 year old Indian female child, who presented with some unique features such as sagittal craniosynostosis with scaphocephaly & bilateral choroid plexus cysts, alongside the core phenotype."
+        },
+        {
+          "src": "S5",
+          "quote": "We also report a novel frameshift variant in our patient & offer first evidence for the prenatal onset of some features."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ANTXR1."
+        }
+      ],
+      "value": "ANTXR1"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "value": "Neonatal"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Signs of raised pressure inside the skull, such as visual difficulties, nausea and vomiting, feeling very sleepy, or headaches, need medical attention to prevent further rise in pressure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Signs of raised ICP such as visual difficulties, nausea and vomiting, somnolence, or headaches should be noted. If ICP is raised, then adequate measures should be taken to prevent further rise in ICP."
+        }
+      ],
+      "sign": "Visual difficulties, nausea and vomiting, feeling very sleepy, or headaches"
+    }
+  ],
+  "how": [
+    {
+      "text": "Changes in the ANTXR1 gene cause the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "GAPO syndrome is a rare genetic condition caused by bi-allelic variants in ANTXR1 gene"
+        }
+      ]
+    },
+    {
+      "text": "These changes affect growth, hair, teeth, and eyes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "is an abbreviation for its core features - growth retardation, alopecia, pseudo-anodontia & optic atrophy."
+        }
+      ]
+    },
+    {
+      "text": "The condition can also affect the skull, heart, and connective tissue.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "has characteristic dysmorphic facial features along with connective tissue changes, cardiomyopathy, gonadal dysfunction and craniosynostosis."
+        }
+      ]
+    },
+    {
+      "text": "Some features may be present before birth.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "offer first evidence for the prenatal onset of some features."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start in the newborn period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn"
+    },
+    {
+      "text": "There is first evidence that some features of GAPO syndrome may be present before birth.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "offer first evidence for the prenatal onset of some features."
+        }
+      ],
+      "age": "Prenatal",
+      "title": "Before birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "People with GAPO syndrome often have short stature. Growth delay is less common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Growth delay: Occasional (29-5%)."
+        }
+      ],
+      "part": "Growth",
+      "name": "Growth"
+    },
+    {
+      "text": "Thinning or loss of hair is very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Alopecia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Hair",
+      "name": "Hair"
+    },
+    {
+      "text": "Delayed eruption of teeth is a very frequent feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed eruption of teeth: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Teeth",
+      "name": "Teeth"
+    },
+    {
+      "text": "Visual impairment is frequent. Optic nerve damage is less common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Optic atrophy: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Changes in the skull, such as craniosynostosis, can occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This disorder is caused by recessive mutations in the ANTXR1 gene and has characteristic dysmorphic facial features along with connective tissue changes, cardiomyopathy, gonadal dysfunction and craniosynostosis."
+        }
+      ],
+      "part": "Skull",
+      "name": "Skull"
+    },
+    {
+      "text": "Heart muscle problems can occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This disorder is caused by recessive mutations in the ANTXR1 gene and has characteristic dysmorphic facial features along with connective tissue changes, cardiomyopathy, gonadal dysfunction and craniosynostosis."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "There is no standard treatment for GAPO syndrome. Care is usually managed by a team of specialists who monitor for complications and treat symptoms as they arise.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Currently, there is no standard treatment for patients with GAPO syndrome. Management often includes multidisciplinary care in the surveillance of syndromic sequelae and supportive treatment of symptomatic health concerns, which are unique to each patient."
+        }
+      ],
+      "name": "Multidisciplinary care",
+      "use": "Monitoring and supportive treatment",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "GAPO syndrome is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "GAPO syndrome is passed down in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What are the specific features of GAPO syndrome that my child has?",
+        "What tests are needed to confirm the diagnosis?",
+        "What is the long-term outlook for my child?"
+      ]
+    },
+    {
+      "when": "Ongoing care",
+      "qs": [
+        "What regular check-ups does my child need?",
+        "What symptoms should we watch for at home?",
+        "Who should be involved in my child's care team?"
+      ]
+    },
+    {
+      "when": "Family planning",
+      "qs": [
+        "What is the chance of having another child with GAPO syndrome?",
+        "What genetic testing is available for family members?",
+        "What support is available for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The full range of features of GAPO syndrome is not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Certain additional features involving various other systems have been reported over the years & contribute to the expanding spectrum of this evolving phenotype."
+        }
+      ]
+    }
+  ]
+}

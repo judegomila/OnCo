@@ -1,0 +1,346 @@
+{
+  "orpha": "85193",
+  "slug": "idiopathic-juvenile-osteoporosis",
+  "name": "Idiopathic juvenile osteoporosis",
+  "synonyms": [
+    "IJO",
+    "Juvenile osteoporosis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:85193",
+      "url": "https://www.orpha.net/en/disease/detail/85193",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Dabas 2021: Idiopathic juvenile osteoporosis in a child: a four-year follow-up with review of literature",
+      "url": "https://doi.org/10.1515/jpem-2021-0233",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Baroncelli 2013: Pamidronate treatment stimulates the onset of recovery phase reducing fracture rate and skeletal deformities in patients with idiopathic juvenile osteoporosis: comparison with untreated patients",
+      "url": "https://doi.org/10.1007/s00774-013-0438-9",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Koo 1995: Case report: effect of pregnancy on idiopathic juvenile osteoporosis",
+      "url": "https://doi.org/10.1097/00000441-199504000-00007",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Kishimoto 2021: Progressive idiopathic juvenile osteoporosis in pregnancy: A case report of two successive pregnancies in the same woman",
+      "url": "https://doi.org/10.1016/j.crwh.2021.e00325",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Black 2003: Effect of pregnancy on bone mineral density and biochemical markers of bone turnover in a patient with juvenile idiopathic osteoporosis",
+      "url": "https://doi.org/10.1359/jbmr.2003.18.1.167",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Idiopathic juvenile osteoporosis is a rare bone condition that starts in childhood or adolescence. It causes bones to become weak and break easily, often leading to back pain and trouble walking. The cause is not always known, but some cases are linked to gene changes.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Idiopathic juvenile osteoporosis. ORPHA:85193. Also called: IJO; Juvenile osteoporosis."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adolescent, Childhood."
+      },
+      {
+        "src": "S1",
+        "quote": "Signs and how often they occur: Osteoporosis: Very frequent (99-80%). Gait disturbance: Frequent (79-30%). Bone pain: Very frequent (99-80%). Recurrent fractures: Very frequent (99-80%)."
+      },
+      {
+        "src": "S3",
+        "quote": "Idiopathic juvenile osteoporosis or early onset osteoporosis is a rare cause of primary osteoporosis in childhood associated with mutations in \"bone fragility\" genes."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Idiopathic juvenile osteoporosis (IJO) is a rare primary bone disorder that typically begins in childhood or adolescence. It is characterised by low bone mass and an increased risk of fractures. The exact cause is often unknown, though genetic factors such as mutations in WNT3A, DKK1, and WNT1 have been identified in some cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Idiopathic juvenile osteoporosis. ORPHA:85193. Also called: IJO; Juvenile osteoporosis."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: WNT3A, DKK1, WNT1."
+        },
+        {
+          "src": "S3",
+          "quote": "Idiopathic juvenile osteoporosis or early onset osteoporosis is a rare cause of primary osteoporosis in childhood associated with mutations in \"bone fragility\" genes."
+        }
+      ]
+    },
+    {
+      "text": "Clinical features include bone pain, gait disturbance, and recurrent fractures. Vertebral compression fractures are frequent. Spontaneous remission can occur, but permanent bone deformities may also happen.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Osteoporosis: Very frequent (99-80%). Gait disturbance: Frequent (79-30%). Bone pain: Very frequent (99-80%). Recurrent fractures: Very frequent (99-80%). Kyphosis: Occasional (29-5%). Vertebral compression fracture: Frequent (79-30%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Although spontaneous remission occurs in patients with idiopathic juvenile osteoporosis (IJO), permanent bone deformities may occur."
+        }
+      ]
+    },
+    {
+      "text": "Treatment options include bisphosphonates such as pamidronate and zoledronate. A study of nine patients found that pamidronate treatment reduced the fracture rate compared to untreated patients. Zoledronate has also been used successfully in an individual case.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Nine patients (age 9.8 ± 1.1 years, 7 males) with IJO were randomized to intravenous pamidronate (0.8 ± 0.1 mg/kg per day for 3 days; cycles per year 2.0 ± 0.1; duration 7.3 ± 1.1 years; n = 5) or no treatment (n = 4)."
+        },
+        {
+          "src": "S4",
+          "quote": "Pamidronate treatment stimulated the onset of recovery phase reducing fracture rate and permanent disabilities without evidence of side-effects."
+        },
+        {
+          "src": "S3",
+          "quote": "The child was successfully treated with intravenous zoledronate."
+        }
+      ]
+    },
+    {
+      "text": "Pregnancy can affect bone health in women with IJO. Some women experience a decrease in bone mineral density during pregnancy. Calcium intake may be part of management.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Adolescence and pregnancy are periods with increased calcium requirement. Therefore, patients with underlying bone disease are at risk for further bone demineralization during these periods."
+        },
+        {
+          "src": "S6",
+          "quote": "Her vertebral bone mass was 0.634 g/cm 2 before pregnancy. The target calcium intake was set at 800 mg/day."
+        },
+        {
+          "src": "S7",
+          "quote": "Spinal bone mineral density decreased by 25%, hip bone mineral density by 10%, and forearm bone mineral density by 3% during pregnancy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Childhood."
+        }
+      ],
+      "value": "Childhood or adolescence"
+    },
+    {
+      "text": "Most common signs",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "signs and how often they occur: osteoporosis: very frequent (99-80%). gait disturbance: frequent (79-30%). bone pain: very frequent (99-80%). recurrent fractures: very frequent (99-80%). kyphosis: occasional (29-5%). vertebral compression fracture: frequent (79-30%)."
+        }
+      ],
+      "value": "Osteoporosis, bone pain, and fractures"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: WNT3A, DKK1, WNT1."
+        }
+      ],
+      "value": "WNT3A, DKK1, WNT1"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause of idiopathic juvenile osteoporosis is not always known, but it is linked to changes in genes that affect bone strength.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Idiopathic juvenile osteoporosis or early onset osteoporosis is a rare cause of primary osteoporosis in childhood associated with mutations in \"bone fragility\" genes."
+        }
+      ]
+    },
+    {
+      "text": "Fractures, particularly in the spine, can occur. A curved back can also occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Osteoporosis: Very frequent (99-80%). Gait disturbance: Frequent (79-30%). Bone pain: Very frequent (99-80%). Recurrent fractures: Very frequent (99-80%). Kyphosis: Occasional (29-5%). Vertebral compression fracture: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition typically starts in childhood, with bone pain and fractures being common signs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Childhood."
+        },
+        {
+          "src": "S1",
+          "quote": "signs and how often they occur: osteoporosis: very frequent (99-80%). gait disturbance: frequent (79-30%). bone pain: very frequent (99-80%). recurrent fractures: very frequent (99-80%). kyphosis: occasional (29-5%). vertebral compression fracture: frequent (79-30%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "The condition can start in adolescence.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Childhood."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main effect of IJO is on the bones, making them weak and more likely to break. This can lead to fractures.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "signs and how often they occur: osteoporosis: very frequent (99-80%). gait disturbance: frequent (79-30%). bone pain: very frequent (99-80%). recurrent fractures: very frequent (99-80%). kyphosis: occasional (29-5%). vertebral compression fracture: frequent (79-30%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "Vertebral compression fractures are frequent. Kyphosis, a curvature of the spine, can also occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Osteoporosis: Very frequent (99-80%). Gait disturbance: Frequent (79-30%). Bone pain: Very frequent (99-80%). Recurrent fractures: Very frequent (99-80%). Kyphosis: Occasional (29-5%). Vertebral compression fracture: Frequent (79-30%)."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spine"
+    },
+    {
+      "text": "Gait disturbance is a common sign, meaning that walking may become difficult.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Osteoporosis: Very frequent (99-80%). Gait disturbance: Frequent (79-30%). Bone pain: Very frequent (99-80%). Recurrent fractures: Very frequent (99-80%). Kyphosis: Occasional (29-5%). Vertebral compression fracture: Frequent (79-30%)."
+        }
+      ],
+      "part": "Muscles and movement",
+      "name": "Muscles and movement"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Pamidronate is a medicine that can be given by injection. It has been shown to reduce the rate of fractures in people with IJO. It is usually given in cycles over several years.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Nine patients (age 9.8 ± 1.1 years, 7 males) with IJO were randomized to intravenous pamidronate (0.8 ± 0.1 mg/kg per day for 3 days; cycles per year 2.0 ± 0.1; duration 7.3 ± 1.1 years; n = 5) or no treatment (n = 4)."
+        },
+        {
+          "src": "S4",
+          "quote": "Pamidronate treatment stimulated the onset of recovery phase reducing fracture rate and permanent disabilities without evidence of side-effects."
+        }
+      ],
+      "name": "Pamidronate",
+      "use": "To reduce fractures",
+      "watch": "No major side effects were reported in the study.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "IJO can be inherited, but the exact pattern is not always clear. Some cases are linked to changes in genes such as WNT3A, DKK1, WNT1, and LRP5. If a parent has a gene change, their children may be at higher risk, but not all children will develop the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial, Not applicable."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: WNT3A, DKK1, WNT1."
+        },
+        {
+          "src": "S3",
+          "quote": "Further workup for the cause revealed a homozygous benign mutation in low-density lipoprotein receptor-related protein 5, which was also detected in the mother who remained asymptomatic till presentation."
+        }
+      ],
+      "q": "Is IJO inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy can be a time of increased calcium needs for women with IJO. Some women may see a decrease in bone mass.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Adolescence and pregnancy are periods with increased calcium requirement. Therefore, patients with underlying bone disease are at risk for further bone demineralization during these periods."
+        },
+        {
+          "src": "S6",
+          "quote": "Her vertebral bone mass was 0.634 g/cm 2 before pregnancy. The target calcium intake was set at 800 mg/day."
+        },
+        {
+          "src": "S7",
+          "quote": "Spinal bone mineral density decreased by 25%, hip bone mineral density by 10%, and forearm bone mineral density by 3% during pregnancy."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "How will we monitor my child's bone health over time?",
+        "What are the signs that the condition is getting worse?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "What are the benefits and risks of the proposed treatment?",
+        "How long will the treatment last, and how often will we need to visit the clinic?",
+        "What should we do if my child has a fracture?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "How might this condition affect my child's growth and development?",
+        "What can we do at home to support my child's bone health?",
+        "Is there a support group or resources we can use?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

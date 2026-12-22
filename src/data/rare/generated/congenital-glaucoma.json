@@ -1,0 +1,471 @@
+{
+  "orpha": "98976",
+  "slug": "congenital-glaucoma",
+  "name": "Congenital glaucoma",
+  "synonyms": [
+    "Buphthalmia",
+    "Buphthalmos",
+    "Buphthalmus",
+    "Primary congenital glaucoma"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:98976",
+      "url": "https://www.orpha.net/en/disease/detail/98976",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Yu 2015: Review on the Management of Primary Congenital Glaucoma",
+      "url": "https://doi.org/10.5005/jp-journals-10008-1192",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ben-Zion 2011: Surgical results in the management of advanced primary congenital glaucoma in a rural pediatric population",
+      "url": "https://doi.org/10.1016/j.ophtha.2010.02.027",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Chang 2013: Surgical management in primary congenital glaucoma: four debates",
+      "url": "https://doi.org/10.1155/2013/612708",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Chouiter 2017: Analysis of CYP1B1 Gene Mutations in Patients with Primary Congenital Glaucoma",
+      "url": "https://doi.org/10.1055/s-0037-1602695",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Ling 2020: Updates on the molecular genetics of primary congenital glaucoma (Review)",
+      "url": "https://doi.org/10.3892/etm.2020.8767",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Gagrani 2020: Surgical interventions for primary congenital glaucoma",
+      "url": "https://doi.org/10.1002/14651858.cd008213.pub3",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Janssens 2022: Ultrasound biomicroscopy of the anterior segment in patients with primary congenital glaucoma: a review of the literature",
+      "url": "https://doi.org/10.1111/aos.15082",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Shah 2022: Geographical Variability in CYP1B1 Mutations in Primary Congenital Glaucoma",
+      "url": "https://doi.org/10.3390/jcm11072048",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Haddad 2021: Meta-analysis of CYP1B1 gene mutations in primary congenital glaucoma patients",
+      "url": "https://doi.org/10.1177/11206721211016308",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Malik 2017: Eradicating primary congenital glaucoma from Saudi Arabia: The case for a national screening program",
+      "url": "https://doi.org/10.1016/j.sjopt.2017.08.002",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Elder 1994: Combined trabeculotomy-trabeculectomy compared with primary trabeculectomy for congenital glaucoma",
+      "url": "https://doi.org/10.1136/bjo.78.10.745",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Gothwal 2020: Beyond Intraocular Pressure: Visual Functioning and Quality of Life in Primary Congenital Glaucoma and Secondary Childhood Glaucoma",
+      "url": "https://doi.org/10.1016/j.ajo.2019.09.002",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "NCT07550868: Goniotomy in Primary Congenital Glaucoma",
+      "url": "https://clinicaltrials.gov/study/NCT07550868",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Congenital glaucoma is an eye condition in which the eye's pressure is high. It can cause the cornea to swell and the eye to look larger than usual. Surgery is the definitive treatment.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Glaucoma: Very frequent (99-80%). Corneal stromal edema: Very frequent (99-80%). Megalocornea: Frequent (79-30%). Buphthalmos: Frequent (79-30%)."
+      },
+      {
+        "src": "S6",
+        "quote": "Although medical management is often a temporizing measure, early surgical intervention is the definitive treatment."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Primary congenital glaucoma is a condition that affects children early in life, typically presenting in infancy or the neonatal period. It is characterized by high intraocular pressure and abnormal development of the anterior chamber angle, which can lead to blindness.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S12",
+          "quote": "Primary congenital glaucoma (PCG) is an optic neuropathy with high intraocular pressure (IOP) that manifests within the first few years of a child's life and is not associated with other systemic or ocular abnormalities."
+        },
+        {
+          "src": "S11",
+          "quote": "Primary congenital glaucoma (PCG) is one of the primary causes of blindness in children and is characterized by congenital trabecular meshwork and anterior chamber angle dysplasia."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often inherited in an autosomal recessive pattern, though autosomal dominant inheritance and non-inherited cases also occur. Mutations in genes such as CYP1B1, MYOC, LTBP2, and TEK are known to be involved. The disease is more common in populations where consanguineous relationships are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Not applicable."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: MYOC, LTBP2, TEK, CYP1B1."
+        },
+        {
+          "src": "S10",
+          "quote": "Primary congenital glaucoma (PCG) is the most common type of infantile glaucoma, yet it remains a relatively rare disease, because the disease is often transmitted in an autosomal recessive pattern."
+        },
+        {
+          "src": "S10",
+          "quote": "However, PCG occurs up to 10 times more frequently in certain ethnic and geographical groups where consanguineous relationships are common."
+        }
+      ]
+    },
+    {
+      "text": "Common signs include a cloudy or swollen cornea, a larger-than-normal eye (buphthalmos), sensitivity to light, and excessive tearing. The prevalence at birth in Europe is estimated at 1 to 9 per 100,000 live births.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Corneal stromal edema: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Megalocornea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Buphthalmos: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Photophobia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Epiphora: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 100 000."
+        }
+      ]
+    },
+    {
+      "text": "Surgery is the main treatment, with trabeculotomy and goniotomy being well-established procedures. Medical management is often used as a temporary measure before surgery. Long-term follow-up is necessary because the condition can require multiple procedures and a lifetime of medical care.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Although medical management is often a temporizing measure, early surgical intervention is the definitive treatment."
+        },
+        {
+          "src": "S2",
+          "quote": "While reviewing on the well-established treatment options, namely goniotomy, trabeculo-tomy and combined trabeculotomy-trabeculectomy, emphasis has also been made to recent updates on secondary treatments: trabeculectomy, antimetabolites, glaucoma-drainage devices and cyclodestructive procedures."
+        },
+        {
+          "src": "S16",
+          "quote": "Children often present with severe disease, requiring multiple procedures and a lifetime of medical care."
+        }
+      ]
+    },
+    {
+      "text": "Early diagnosis and treatment are the mainstay of management. Premarital screening and genetic counseling are proposed to help eradicate the disease in future generations. Quality of life studies show that children with treated primary congenital glaucoma experience significantly better visual functioning and vision-related quality of life than those with secondary childhood glaucoma.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Presently, the mainstay of management is early diagnosis and treatment of PCG."
+        },
+        {
+          "src": "S16",
+          "quote": "Premarital screening, especially in recessive diseases, such as PCG can be immensely useful by detecting the presence of a defect in the causative gene, followed by genetic counseling to potential couples that will lead to eradication of the disease in future generations."
+        },
+        {
+          "src": "S24",
+          "quote": "Results show that children with treated PCG experience significantly better VF and VRQoL than those with secondary childhood glaucoma, despite comparable VA and IOP."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is at birth in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Most common gene involved",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The most common gene implicated in PCG is cytochrome p450 1B1 (CYP1B1)."
+        }
+      ],
+      "value": "CYP1B1"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or neonatal period"
+    },
+    {
+      "text": "Main treatment approach",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Although medical management is often a temporizing measure, early surgical intervention is the definitive treatment."
+        }
+      ],
+      "value": "Surgery"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Primary congenital glaucoma is characterized by congenital trabecular meshwork and anterior chamber angle dysplasia.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Primary congenital glaucoma (PCG) is one of the primary causes of blindness in children and is characterized by congenital trabecular meshwork and anterior chamber angle dysplasia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns and infants may show signs such as a cloudy cornea, a larger eye, sensitivity to light, and excessive tearing.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Corneal stromal edema: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Megalocornea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Buphthalmos: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Photophobia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Epiphora: Frequent (79-30%)."
+        }
+      ],
+      "age": "Neonatal to infancy",
+      "title": "Early signs in babies"
+    },
+    {
+      "text": "Vision problems, such as reduced visual acuity or amblyopia (lazy eye), are occasional features of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Visual loss: Occasional (29-5%). Amblyopia: Occasional (29-5%). Reduced visual acuity: Occasional (29-5%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Vision problems in children"
+    }
+  ],
+  "body": [
+    {
+      "text": "The eye is the main part of the body affected. The cornea may become cloudy or swollen, and the eye may appear larger than usual. The optic nerve can be damaged by high pressure, leading to vision loss.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Corneal stromal edema: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Megalocornea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Buphthalmos: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Visual loss: Occasional (29-5%)."
+        },
+        {
+          "src": "S12",
+          "quote": "Primary congenital glaucoma (PCG) is an optic neuropathy with high intraocular pressure (IOP) that manifests within the first few years of a child's life and is not associated with other systemic or ocular abnormalities."
+        }
+      ],
+      "part": "Eye",
+      "name": "Eye"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Ultrasound biomicroscopy can be used to visualize the anterior segment and assess the severity of the condition.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Ultrasound biomicroscopy (UBM) is a non-invasive technique that can visualize the anterior segment in infants in vivo."
+        },
+        {
+          "src": "S13",
+          "quote": "Malformations of the anterior segment in PCG can be demonstrated by UBM in vivo. This imaging can help to characterize disease severity and might support surgical treatment decisions."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test can look for changes in genes such as CYP1B1, MYOC, LTBP2 and TEK. This may help confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: MYOC, LTBP2, TEK, CYP1B1."
+        },
+        {
+          "src": "S15",
+          "quote": "The first step in PCG screening should be a genetic test looking for founder and common mutation coupled with a clinical examination."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Combined trabeculotomy-trabeculectomy is a surgical procedure that combines two techniques to lower eye pressure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "While reviewing on the well-established treatment options, namely goniotomy, trabeculo-tomy and combined trabeculotomy-trabeculectomy, emphasis has also been made to recent updates on secondary treatments: trabeculectomy, antimetabolites, glaucoma-drainage devices and cyclodestructive procedures."
+        },
+        {
+          "src": "S17",
+          "quote": "The combined procedure may have a higher success rate and this requires further investigation."
+        }
+      ],
+      "name": "Combined trabeculotomy-trabeculectomy",
+      "use": "To lower intraocular pressure",
+      "watch": "May have a higher success rate but requires further investigation",
+      "standing": "In use"
+    },
+    {
+      "text": "Medical management is often used as a temporary measure before surgery or to help control pressure after surgery.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Although medical management is often a temporizing measure, early surgical intervention is the definitive treatment."
+        }
+      ],
+      "name": "Medical management",
+      "use": "To temporarily lower intraocular pressure",
+      "watch": "Not a definitive treatment; surgery is usually needed",
+      "standing": "In use"
+    },
+    {
+      "text": "Glaucoma drainage devices, such as the Ahmed Glaucoma Valve, can be implanted to help fluid drain from the eye. These are secondary treatments.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "While reviewing on the well-established treatment options, namely goniotomy, trabeculo-tomy and combined trabeculotomy-trabeculectomy, emphasis has also been made to recent updates on secondary treatments: trabeculectomy, antimetabolites, glaucoma-drainage devices and cyclodestructive procedures."
+        },
+        {
+          "src": "S3",
+          "quote": "Surgical intervention included 31 trabeculotomies, 6 Ahmed Glaucoma Valve implants, 1 goniotomy, and 2 eviscerations."
+        }
+      ],
+      "name": "Glaucoma drainage devices",
+      "use": "To lower intraocular pressure",
+      "watch": "May be used in advanced or refractory cases",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Congenital glaucoma can be inherited in an autosomal recessive or autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Not applicable."
+        },
+        {
+          "src": "S10",
+          "quote": "Primary congenital glaucoma (PCG) is the most common type of infantile glaucoma, yet it remains a relatively rare disease, because the disease is often transmitted in an autosomal recessive pattern."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the likely cause of my child's congenital glaucoma?",
+        "What tests are needed to confirm the diagnosis?",
+        "What are the treatment options, and what are the risks and benefits of each?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "Which surgical procedure is recommended for my child, and why?",
+        "What can we expect during and after the surgery?",
+        "How will we know if the surgery was successful?"
+      ]
+    },
+    {
+      "when": "During follow-up",
+      "qs": [
+        "How often will my child need check-ups?",
+        "What signs should we watch for that might indicate a problem?",
+        "How can we support our child's vision and overall well-being?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of congenital glaucoma in all cases is not fully understood.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "However, the pathogenesis of PCG remains to be fully elucidated."
+        }
+      ]
+    },
+    {
+      "text": "The optimal extent of the angle incision in goniotomy is still uncertain, with limited and conflicting evidence comparing different ranges.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "However, the optimal extent of the angle incision remains uncertain, with limited and conflicting evidence comparing different ranges."
+        }
+      ]
+    }
+  ]
+}

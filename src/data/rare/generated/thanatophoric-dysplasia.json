@@ -1,0 +1,329 @@
+{
+  "orpha": "2655",
+  "slug": "thanatophoric-dysplasia",
+  "name": "Thanatophoric dysplasia",
+  "synonyms": [
+    "TD"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2655",
+      "url": "https://www.orpha.net/en/disease/detail/2655",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Loong 1987: The importance of early prenatal diagnosis of thanatophoric dysplasia with respect to obstetric management",
+      "url": "https://doi.org/10.1016/0028-2243(87)90118-3",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Wainwright 2016: Thanatophoric dysplasia: A review",
+      "url": "https://doi.org/10.7196/samj.2016.v106i6.10993",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Chen 2013: Rapid detection of K650E mutation in FGFR3 using uncultured amniocytes in a pregnancy affected with fetal cloverleaf skull, occipital pseudoencephalocele, ventriculomegaly, straight short femurs, and thanatophoric dysplasia type II",
+      "url": "https://doi.org/10.1016/j.tjog.2013.05.003",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "Camera 1993: [Prenatal diagnosis of thanatophoric dysplasia at 21st week of pregnancy]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8361784/",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Thanatophoric dysplasia is a severe bone growth disorder that causes very short limbs, a small chest, and underdeveloped lungs in the newborn.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Thanatophoric dysplasia is a well-known cause of potentially lethal short-limbed dwarfism in the newborn."
+      },
+      {
+        "src": "S1",
+        "quote": "Micromelia: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Narrow chest: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Pulmonary hypoplasia: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The condition is characterised by very short limbs, a narrow chest, and a large head. Other features can include underdeveloped lungs, a depressed nasal bridge, and short fingers and toes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Disproportionate short-limb short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short thorax: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Macrocephaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pulmonary hypoplasia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Depressed nasal bridge: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Brachydactyly: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be made during pregnancy using ultrasound scans. In some cases, a genetic test on cells from the amniotic fluid can confirm the diagnosis by looking for specific changes in the FGFR3 gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A case is described in which prenatal diagnosis of thanatophoric dysplasia was made in the second trimester of pregnancy by ultrasonography and radiography."
+        },
+        {
+          "src": "S6",
+          "quote": "A molecular analysis of FGFR3 using uncultured amniocytes is useful for the rapid confirmation of TD2 at prenatal diagnosis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000 births"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Before birth"
+    },
+    {
+      "text": "Main cause",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "DNA testing for the FGFR3 gene using uncultured amniocytes revealed a heterozygous c.1948A>G, AAG>GAG transversion leading to a p.Lys650Glu(K650E) mutation in the FGFR3 gene."
+        }
+      ],
+      "value": "FGFR3 gene change"
+    },
+    {
+      "text": "Key feature",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Micromelia: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very short limbs"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This leads to bones that are shorter than usual, especially in the arms and legs, and a chest that is smaller than expected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Micromelia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Narrow chest: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Other features can include a large head and a flat face.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Macrocephaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Flat face: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can be seen on ultrasound scans during pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A case is described in which prenatal diagnosis of thanatophoric dysplasia was made in the second trimester of pregnancy by ultrasonography and radiography."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "The arms and legs are very short. The bones in the spine may be flat or shaped differently, and the fingers and toes are short.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Micromelia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Platyspondyly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Brachydactyly: Frequent (79-30%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Skeletal system"
+    },
+    {
+      "text": "The chest is narrow, which can mean the lungs are smaller than usual and do not work as well.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Narrow chest: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pulmonary hypoplasia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Chest",
+      "name": "Chest and lungs"
+    },
+    {
+      "text": "The head may be larger than usual, and the face can look flat with a low bridge on the nose. The eyes may appear to stick out.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Macrocephaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Flat face: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Depressed nasal bridge: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Proptosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Head",
+      "name": "Head and face"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Ultrasound scans during pregnancy can show signs of the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A case is described in which prenatal diagnosis of thanatophoric dysplasia was made in the second trimester of pregnancy by ultrasonography and radiography."
+        }
+      ]
+    },
+    {
+      "text": "X-rays can show the shape of the bones, which helps confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diagnosis is usually made by the recognition of characteristic radiological changes and confirmed at autopsy by demonstration of specific morphological and histological changes in the brain."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test on cells from the amniotic fluid can look for changes in the FGFR3 gene to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A molecular analysis of FGFR3 using uncultured amniocytes is useful for the rapid confirmation of TD2 at prenatal diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Other skeletal dysplasias can be considered when making a prenatal diagnosis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The differential prenatal diagnosis with other skeletal dysplasias is discussed."
+        }
+      ],
+      "name": "Other skeletal dysplasias"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of thanatophoric dysplasia does my baby have?",
+        "What do the ultrasound results mean for my baby's breathing?",
+        "Can we do a genetic test to confirm the diagnosis?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What are the chances of this happening in another pregnancy?",
+        "Can we speak to a genetic counsellor?",
+        "What options do we have for future pregnancies?"
+      ]
+    },
+    {
+      "when": "After birth",
+      "qs": [
+        "What kind of care will my baby need?",
+        "How can we keep my baby comfortable?",
+        "Who can support our family emotionally?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

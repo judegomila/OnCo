@@ -1,0 +1,278 @@
+{
+  "orpha": "710",
+  "slug": "pfeiffer-syndrome",
+  "name": "Pfeiffer syndrome",
+  "synonyms": [
+    "ACS5",
+    "Acrocephalosyndactyly type 5"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:710",
+      "url": "https://www.orpha.net/en/disease/detail/710",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Cohen 1993: Pfeiffer syndrome update, clinical subtypes, and guidelines for differential diagnosis",
+      "url": "https://doi.org/10.1002/ajmg.1320450305",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Kroczek 1986: Cloverleaf skull associated with Pfeiffer syndrome: pathology and management",
+      "url": "https://doi.org/10.1007/bf00439257",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Ettinger 2013: Variable expressivity and clinical heterogeneity can complicate the diagnosis and management of Pfeiffer syndrome",
+      "url": "https://doi.org/10.1097/scs.0b013e3182997df5",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Salem 2023: The Role of Airway Management on Feeding Difficulties in Children With Pfeiffer Syndrome",
+      "url": "https://doi.org/10.1097/scs.0000000000009541",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Hartmann 2026: Two-Year Management of Bilateral Globe Subluxations in a Patient With Severe Pfeiffer Syndrome With a Modified Tarsorrhaphy Technique: Case Report",
+      "url": "https://doi.org/10.3928/01913913-20261006-02",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Giancotti 2017: Pfeiffer syndrome: literature review of prenatal sonographic findings and genetic diagnosis",
+      "url": "https://doi.org/10.1080/14767058.2016.1243099",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Mavridis 2021: Nervous system involvement in Pfeiffer syndrome",
+      "url": "https://doi.org/10.1007/s00381-020-04934-7",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "NCT07535372: ASO Treatment for Syndromic Craniosynostoses",
+      "url": "https://clinicaltrials.gov/study/NCT07535372",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Pfeiffer syndrome is a rare condition that affects the skull and face. It can also affect the hands and feet, where fingers or toes may be joined together.",
+    "evidence": [
+      {
+        "src": "S11",
+        "quote": "Pfeiffer syndrome (PS) is a rare autosomal dominant craniofacial disorder characterized by primary craniosynostosis, midface hypoplasia, and extremities' abnormalities including syndactyly."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Diagnosis can be made before birth using ultrasound, which may show an unusual skull shape, bulging eyes, or hand and foot problems. After birth, a physical examination and genetic testing can confirm the diagnosis. It is important to look carefully at the physical features, as the exact symptoms can vary widely even within the same family.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Among the most frequent sonographic features, skull shape anomalies were evident in 72.2% of cases, nasal abnormalities in 50%, proptosis and hypertelorism in 44.4% and frontal bossing in 22.2%. Thumbs' anomalies were present in 33.3% of cases and toes' abnormalities in 38.9%."
+        },
+        {
+          "src": "S4",
+          "quote": "Clinicians should be guided by careful phenotyping rather than by genotypic predictions alone."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Before or at birth"
+    },
+    {
+      "text": "Main genes involved",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Pfeiffer syndrome (PS) is an autosomal dominant disorder caused by mutations in FGFR1 and FGFR2 genes."
+        }
+      ],
+      "value": "FGFR1 and FGFR2"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The bones of the skull fuse together too early, a process called craniosynostosis.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Multiple-suture synostosis is common, and it is the premature fusion and abnormal growth of the facial skeleton's bones that cause the characteristic facial features of these patients."
+        }
+      ]
+    },
+    {
+      "text": "This changes the shape of the head and face and can put pressure on the brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The skull anomaly resulted in raised intracranial pressure and proptosis of the right eye within several weeks of birth."
+        }
+      ]
+    },
+    {
+      "text": "The hands and feet are also affected, often causing the fingers or toes to be joined together.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Pfeiffer syndrome (PS) is a rare autosomal dominant craniofacial disorder characterized by primary craniosynostosis, midface hypoplasia, and extremities' abnormalities including syndactyly."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can sometimes be seen on a routine ultrasound scan, showing an unusual skull shape or hand and foot problems.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Among the most frequent sonographic features, skull shape anomalies were evident in 72.2% of cases, nasal abnormalities in 50%, proptosis and hypertelorism in 44.4% and frontal bossing in 22.2%. Thumbs' anomalies were present in 33.3% of cases and toes' abnormalities in 38.9%."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skull bones fuse too early, which can change the head shape and put pressure on the brain. This can lead to problems such as hydrocephalus (a build-up of fluid in the brain) or Chiari malformation (where part of the brain moves into the spinal canal).",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Secondary anomalies are the result of skull deformity and include intracranial hypertension, hydrocephalus, and Chiari type I malformation."
+        }
+      ],
+      "part": "Head and brain",
+      "name": "Head and brain"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "It is important to look carefully at the physical features, as the exact symptoms can vary widely. A child may have a gene change that is usually linked to one type of the syndrome but show features of another type.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinicians should be guided by careful phenotyping rather than by genotypic predictions alone."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Type 3 of Pfeiffer syndrome can be hard to diagnose because it has severe eye bulging but no cloverleaf skull. It can be mistaken for an unknown condition or a new type of syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recognition of type 3 is particularly important because extreme ocular proptosis in the absence of cloverleaf skull but with various visceral anomalies can result in failure to diagnose Pfeiffer syndrome and labeling the patient as an \"unknown\" or as a \"newly recognized entity.\""
+        }
+      ],
+      "name": "Unknown or new syndromes"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to reshape the skull and relieve pressure on the brain is the main treatment. This is usually done in early childhood. The surgery carries risks such as blood loss, infection, and the bones fusing again.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Current management is exclusively surgical, relying on early cranial vault remodelling and subsequent reconstructive procedures, which carry substantial risks (e.g. blood loss, infection, re-synostosis) and do not address the underlying molecular etiology."
+        }
+      ],
+      "name": "Cranial vault remodelling",
+      "use": "To relieve pressure on the brain and reshape the skull",
+      "watch": "Blood loss, infection, and the bones fusing again",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery may also be needed to open up the airway if breathing is difficult. This can involve using a tube to help the child breathe or an operation to widen the airway.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Airway management is often required, including the use of positive airway ventilation, nasopharyngeal airway (NPA), or tracheostomy."
+        }
+      ],
+      "name": "Airway management",
+      "use": "To help with breathing if the airway is blocked",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to the eyes may be needed if they are bulging out and at risk of damage. This can involve a temporary procedure to protect the eyes while waiting for more permanent surgery.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Tarsorrhaphy provided an immediate and effective temporary solution in this severe case, preventing further globe subluxations for more than 2 years, but long-term stability requires craniofacial surgery with orbital reconstruction."
+        }
+      ],
+      "name": "Tarsorrhaphy",
+      "use": "To protect the eyes from bulging out",
+      "watch": "It is a temporary solution and long-term stability requires craniofacial surgery",
+      "standing": "In use"
+    },
+    {
+      "text": "A new type of treatment called antisense oligonucleotide (ASO) therapy is being tested in a clinical trial. This aims to treat the underlying genetic cause of the condition, rather than just the symptoms.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Recent advances in RNA-based therapeutics have demonstrated the potential of mutation-specific approaches to normalize aberrant osteogenic differentiation in patient-derived cells. However, clinical translation remains"
+        }
+      ],
+      "name": "Antisense oligonucleotide (ASO) therapy",
+      "use": "To treat the underlying genetic cause of the condition",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of Pfeiffer syndrome does my child have?",
+        "What are the main health risks we should watch for?",
+        "Who will be on the team looking after my child?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What are the benefits and risks of the surgery?",
+        "What will the recovery be like?",
+        "How will we know if the surgery has worked?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "What are the chances of having another child with the condition?",
+        "Can we have genetic testing for other family members?",
+        "Where can we find support for our family?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

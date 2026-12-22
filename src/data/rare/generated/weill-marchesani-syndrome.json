@@ -1,0 +1,520 @@
+{
+  "orpha": "3449",
+  "slug": "weill-marchesani-syndrome",
+  "name": "Weill-Marchesani syndrome",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3449",
+      "url": "https://www.orpha.net/en/disease/detail/3449",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Taylor 1996: Weill-Marchesani syndrome complicated by secondary glaucoma. Case management with surgical lens extraction",
+      "url": "https://doi.org/10.1111/j.1442-9071.1996.tb01592.x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Karabiyik 2003: Airway management of a patient with Weill-Marchesani syndrome",
+      "url": "https://doi.org/10.1016/s0952-8180(02)00506-8",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Zhang 2022: A Case of Refractory Childhood Glaucoma Secondary to Weill-Marchesani Syndrome: Management with Combined CO 2 Laser-Assisted Sclerectomy Surgery and Trabeculectomy",
+      "url": "https://doi.org/10.24920/003956",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Al 2021: Weill-Marchesani Syndrome, a Rare Presentation of Severe Short Stature with Review of the Literature",
+      "url": "https://doi.org/10.12659/ajcr.930824",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Marzin 2024: Weill-Marchesani syndrome: natural history and genotype-phenotype correlations from 18 news cases and review of literature",
+      "url": "https://doi.org/10.1136/jmg-2023-109288",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Weill-Marchesani syndrome is a rare connective tissue condition that affects the eyes, bones and joints. It causes short stature, short fingers and toes, and eye problems such as a small round lens and high pressure in the eye.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Weill-Marchesani syndrome is a genetically determined rare systemic connective tissue disorder consisting of brachymorphy, brachydactyly, aortic stenosis, and ophthalmologic abnormalities, such as ectopia lentis, microspherophakia, and secondary glaucoma."
+      },
+      {
+        "src": "S7",
+        "quote": "It is characterized by short stature, brachydactyly, joint stiffness, ocular abnormalities, mainly microspherophakia and glaucoma, and occasionally cardiac defects."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Weill-Marchesani syndrome is a rare genetic connective tissue disorder. It is caused by changes in one of four genes: ADAMTS10, FBN1, LTBP2, or ADAMTS17. The condition can be inherited in an autosomal dominant or autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ADAMTS10, FBN1, LTBP2, ADAMTS17."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        },
+        {
+          "src": "S8",
+          "quote": "Monoallelic variations in FBN1 are associated with a dominant form of WMS, while biallelic variations in ADAMTS10 , ADAMTS17 and LTBP2 are responsible for a recessive form of WMS."
+        }
+      ]
+    },
+    {
+      "text": "The condition is clinically similar across the different genetic types. In one study of 61 people, short stature was present in 73%, and eye problems were present in all 61.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Despite genetic heterogeneity, WMS is clinically homogeneous."
+        },
+        {
+          "src": "S8",
+          "quote": "All individuals presented with eye anomalies, mainly spherophakia (42/61) and ectopia lentis (39/61)."
+        },
+        {
+          "src": "S8",
+          "quote": "Short stature was present in 73% (from -2.2 to -5.5 SD), 10/61 individuals had valvulopathy."
+        }
+      ]
+    },
+    {
+      "text": "Glaucoma, which is high pressure in the eye, is the main presenting symptom and the most difficult part of the condition to manage. In one report, a child with the condition suffered vision loss from the ocular features.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Glaucoma is the main presenting symptom and the most difficult to treat."
+        },
+        {
+          "src": "S7",
+          "quote": "Glaucoma management poses a great challenge in patients with WMS, as they have a high incidence of recurrent glaucoma, which may lead to angle adhesion and trabecular meshwork damage, resulting in chronically elevated IOP."
+        },
+        {
+          "src": "S5",
+          "quote": "He developed bilateral angle closure glaucoma, ectopia lentis and suffered visual loss from the ocular features of Weill-Marchesani syndrome."
+        }
+      ]
+    },
+    {
+      "text": "Treatment aims to manage the eye problems. Medicine and surgery are usually needed to keep the pressure inside the eye under control. Removing the lens may eventually be the only way to control the glaucoma, but this operation can be dangerous. Loss of the jelly-like fluid inside the eye and other problems are expected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surgical removal of the lens to control the glaucoma may ultimately be the only option, but this procedure can be hazardous with vitreous loss and other complications to be expected."
+        },
+        {
+          "src": "S7",
+          "quote": "Drug treatment and surgery are usually required to control intraocular pressure."
+        }
+      ]
+    },
+    {
+      "text": "People with this condition may have heart problems. They may also have a narrow airway, which can make it difficult to put a breathing tube in place during surgery. A team of different specialists is needed to care for them.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Airway control and intubation may be difficult in patients with WMS because of stiff joints, poorly aligned teeth, and maxillary hypoplasia with a narrow palate."
+        },
+        {
+          "src": "S7",
+          "quote": "Management should involve a multidisciplinary team that includes several specialties."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal cardiovascular system morphology: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "Eye problems were present in all 61 people in one study of the condition",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "All individuals presented with eye anomalies, mainly spherophakia (42/61) and ectopia lentis (39/61)."
+        }
+      ],
+      "value": "61 of 61"
+    },
+    {
+      "text": "Short stature is very common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    },
+    {
+      "text": "Glaucoma is very common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Glaucoma: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Changes in one of four genes are associated with the condition: FBN1, ADAMTS10, ADAMTS17, and LTBP2.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Monoallelic variations in FBN1 are associated with a dominant form of WMS, while biallelic variations in ADAMTS10 , ADAMTS17 and LTBP2 are responsible for a recessive form of WMS."
+        }
+      ]
+    },
+    {
+      "text": "This causes the connective tissue to be abnormal, which affects the eyes and bones.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Weill-Marchesani syndrome is a genetically determined rare systemic connective tissue disorder consisting of brachymorphy, brachydactyly, aortic stenosis, and ophthalmologic abnormalities, such as ectopia lentis, microspherophakia, and secondary glaucoma."
+        }
+      ]
+    },
+    {
+      "text": "In the eye, the lens becomes small and round, and the front part of the eye is shallow, which can cause high pressure in the eye.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "WMS is characterized by proportionate short stature; brachydactyly; joint stiffness; ocular abnormalities, including micro-spherophakia; shallow anterior chamber causing narrow-angle glaucoma; ectopia lentis; and, occasionally, cardiac defects."
+        }
+      ]
+    },
+    {
+      "text": "In one report, a child with the condition developed high pressure in the eye and suffered vision loss.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "He developed bilateral angle closure glaucoma, ectopia lentis and suffered visual loss from the ocular features of Weill-Marchesani syndrome."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can be present from birth or early childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy, Neonatal."
+        }
+      ],
+      "age": "Birth to early childhood",
+      "title": "Early signs"
+    },
+    {
+      "text": "Short stature and short fingers and toes are universal signs that manifest in almost all reported cases of the condition.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Short stature and brachydactyly are universal signs that manifest in almost all reported cases of WMS."
+        }
+      ],
+      "age": "",
+      "title": "Growth and bones"
+    }
+  ],
+  "body": [
+    {
+      "text": "The bones and joints are affected. People with the condition are short and have short fingers and toes. Their joints may be stiff and not move as well as they should.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Brachydactyly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Limitation of joint mobility: Frequent (79-30%)."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Short stature and stiff joints"
+    },
+    {
+      "text": "The heart can be affected. Some people have a narrow aortic valve or other heart problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal cardiovascular system morphology: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Aortic valve stenosis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart problems"
+    },
+    {
+      "text": "The airway can be narrow, which can make it difficult to put a breathing tube in place during surgery.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Airway control and intubation may be difficult in patients with WMS because of stiff joints, poorly aligned teeth, and maxillary hypoplasia with a narrow palate."
+        }
+      ],
+      "part": "Airway",
+      "name": "Narrow airway"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is found by looking at the person's clinical presentation and radiological findings. A genetic test can confirm the diagnosis by looking for changes in the ADAMTS10, FBN1, LTBP2, or ADAMTS17 genes.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The constellation of clinical presentation, radiological findings, and the molecular examination confirmed a homozygous familial variant of the ADAMTS10 gene identified by carrier gene testing."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: ADAMTS10, FBN1, LTBP2, ADAMTS17."
+        }
+      ]
+    },
+    {
+      "text": "Eye problems were present in all 61 people in one study of the condition. If a child has short stature and eye problems, this condition should be considered.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "All individuals presented with eye anomalies, mainly spherophakia (42/61) and ectopia lentis (39/61)."
+        },
+        {
+          "src": "S7",
+          "quote": "Weill-Marchesani Syndrome is caused by homozygous pathogenic variants in the ADAMTS10 gene, which should be considered in the differential diagnosis of children with short stature, whether it is proportional or disproportional short stature associated with ophthalmic disorders, especially in areas with a high prevalence of consanguinity such as Saudi Arabia."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition can be mistaken for other conditions that cause short stature and eye problems.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Weill-Marchesani Syndrome is caused by homozygous pathogenic variants in the ADAMTS10 gene, which should be considered in the differential diagnosis of children with short stature, whether it is proportional or disproportional short stature associated with ophthalmic disorders, especially in areas with a high prevalence of consanguinity such as Saudi Arabia."
+        }
+      ],
+      "name": "Other conditions with short stature and eye problems"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Eye drops are used to lower the pressure in the eye. They may be tried first, but they may not be enough to control the pressure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Following failure of conservative medical treatment with timoptol, pilocarpine drops and diamox; laser iridotomies temporarily improved but did not halt progress of the glaucoma."
+        },
+        {
+          "src": "S7",
+          "quote": "Drug treatment and surgery are usually required to control intraocular pressure."
+        }
+      ],
+      "name": "Eye drops",
+      "use": "To lower the pressure in the eye",
+      "watch": "They may not be enough to control the pressure",
+      "standing": "In use"
+    },
+    {
+      "text": "Laser treatment can be used to lower the pressure in the eye. It may help for a while, but it does not always stop the pressure from rising again.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "laser iridotomies temporarily improved but did not halt progress of the glaucoma."
+        },
+        {
+          "src": "S7",
+          "quote": "Laser iridotomy has been performed as a treatment option, but it does not necessarily halt the disease progression and surgical removal of the lens may ultimately be necessary."
+        }
+      ],
+      "name": "Laser treatment",
+      "use": "To lower the pressure in the eye",
+      "watch": "It does not always stop the pressure from rising again",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to remove the lens from the eye may ultimately be the only option to control the pressure in the eye. This surgery carries risks, including loss of the jelly-like fluid inside the eye.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surgical removal of the lens to control the glaucoma may ultimately be the only option, but this procedure can be hazardous with vitreous loss and other complications to be expected."
+        },
+        {
+          "src": "S7",
+          "quote": "He underwent lensectomy and scleral-fixated intraocular lens implantation as well as drug treatment to control the intraocular pressure."
+        }
+      ],
+      "name": "Lens removal surgery",
+      "use": "To control the pressure in the eye",
+      "watch": "It can be hazardous, with risks including loss of the jelly-like fluid inside the eye",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to create a new way for fluid to drain from the eye can be used to lower the pressure. It has a moderate success rate.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Sirisha et al, in a recent study, reported that half of all patients with glaucoma require surgical intervention and that trabeculectomy has moderate success."
+        },
+        {
+          "src": "S5",
+          "quote": "The child was successfully treated by combined CO 2 laser-assisted sclerectomy surgery and trabeculectomy."
+        }
+      ],
+      "name": "Trabeculectomy",
+      "use": "To lower the pressure in the eye",
+      "watch": "It has a moderate success rate",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Genetic counselling is important for families. It can help to explain the chance of having another child with the condition and the options for testing.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "This highlights the variability of the disease genotype and emphasizes the importance of offering genetic counseling, including preimplantation genetic diagnosis, to the families."
+        }
+      ],
+      "q": "What are the chances of having another child with this condition?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with this condition may have limited joint mobility and short fingers and toes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Limitation of joint mobility: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Brachydactyly: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "People with this condition may have high myopia and visual loss.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "High myopia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Visual loss: Occasional (29-5%)."
+        }
+      ],
+      "title": "Vision"
+    },
+    {
+      "text": "People with this condition may have difficulty with intubation during surgery.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Airway control and intubation may be difficult in patients with WMS because of stiff joints, poorly aligned teeth, and maxillary hypoplasia with a narrow palate."
+        }
+      ],
+      "title": "Breathing"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the short stature in this condition proportionate or disproportionate?",
+      "a": {
+        "text": "Some sources say the short stature is proportionate, meaning the limbs and trunk are short in the same proportion.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "WMS is characterized by proportionate short stature; brachydactyly; joint stiffness; ocular abnormalities, including micro-spherophakia; shallow anterior chamber causing narrow-angle glaucoma; ectopia lentis; and, occasionally, cardiac defects."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say the short stature can be disproportionate, meaning the limbs are shorter than the trunk.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "The clinical features in our case are similar to those presented in the literature except for the short stature, which was disproportionate."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of Weill-Marchesani syndrome does my child have?",
+        "What are the chances of having another child with this condition?",
+        "What eye problems should we watch for?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the risks of the eye surgery?",
+        "How often will my child need eye checks?",
+        "What should we do if my child has eye pain or a sudden drop in vision?"
+      ]
+    },
+    {
+      "when": "For daily life",
+      "qs": [
+        "How can we help my child with their vision?",
+        "What should we tell the school about my child's condition?",
+        "Are there any activities my child should avoid?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not known why the connective tissue is abnormal in this condition. It is thought to be due to a problem with the way the cells are connected to the outside of the cell.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The disease-causing mechanism in WMS is not known but thought to be due to abnormal actin distribution and organization in fibroblasts as a result of impaired connections between extracellular matrix components and the cytoskeleton."
+        }
+      ]
+    },
+    {
+      "text": "It is not known whether the short stature in this condition is caused by a lack of growth hormone, or whether people with the condition respond to growth hormone treatment.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "There is no report in the literature on whether short stature in WMS is caused by a growth hormone deficiency or whether these patients respond to growth hormone therapy."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,538 @@
+{
+  "orpha": "696175",
+  "slug": "encapsulating-peritoneal-sclerosis",
+  "name": "Encapsulating peritoneal sclerosis",
+  "synonyms": [
+    "Abdominal cocoon syndrome",
+    "EPS",
+    "Sclerosing encapsulating peritonitis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:696175",
+      "url": "https://www.orpha.net/en/disease/detail/696175",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kawaguchi 2000: Encapsulating peritoneal sclerosis: definition, etiology, diagnosis, and treatment. International Society for Peritoneal Dialysis Ad Hoc Committee on Ultrafiltration Management in Peritoneal Dialysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11098928/",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Habib 2011: Management of encapsulating peritoneal sclerosis: a guideline on optimal and uniform treatment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22173363/",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "de 2008: Nutritional management of patients undergoing surgery following diagnosis with encapsulating peritoneal sclerosis",
+      "url": "https://doi.org/10.1177/089686080802800314",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Danford 2018: Encapsulating peritoneal sclerosis",
+      "url": "https://doi.org/10.3748/wjg.v24.i28.3101",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Machado 2016: Sclerosing Encapsulating Peritonitis: Review",
+      "url": "https://doi.org/10.18295/squmj.2016.16.02.003",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Jagirdar 2019: Encapsulating Peritoneal Sclerosis: Pathophysiology and Current Treatment Options",
+      "url": "https://doi.org/10.3390/ijms20225765",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Singhal 2019: Encapsulating Peritoneal Sclerosis: The Abdominal Cocoon",
+      "url": "https://doi.org/10.1148/rg.2019180108",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Chorti 2022: Abdominal cocoon syndrome: Rare cause of intestinal obstruction-Case report and systematic review of literature",
+      "url": "https://doi.org/10.1097/md.0000000000029837",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Nakayama 2023: Pathophysiology of encapsulating peritoneal sclerosis: lessons from findings of the past three decades in Japan",
+      "url": "https://doi.org/10.1007/s10157-023-02360-y",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Vidal 2013: Encapsulating peritoneal sclerosis in paediatric peritoneal dialysis patients: the experience of the Italian Registry of Pediatric Chronic Dialysis",
+      "url": "https://doi.org/10.1093/ndt/gft061",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Encapsulating peritoneal sclerosis is a rare condition where a thick membrane wraps around the bowel, causing repeated blockages. It most often follows long-term peritoneal dialysis, but can also occur without a known cause.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Encapsulating peritoneal sclerosis (EPS) represents a rare complication of long-term peritoneal dialysis (PD). It is characterised by diffuse peritoneal membrane fibrosis, progressive intestinal encapsulation and the clinical spectrum of intestinal obstruction."
+      },
+      {
+        "src": "S10",
+        "quote": "EPS is most commonly associated with long-term peritoneal dialysis, though medications, peritoneal infection, and systemic inflammatory disorders have been implicated. Many cases remain idiopathic."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Encapsulating peritoneal sclerosis is a rare, serious complication most often linked to long-term peritoneal dialysis. The peritoneal membrane becomes thick and fibrotic, forming a shell around the small intestine, which leads to recurrent bowel obstruction.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Encapsulating peritoneal sclerosis (EPS) represents a rare complication of long-term peritoneal dialysis (PD). It is characterised by diffuse peritoneal membrane fibrosis, progressive intestinal encapsulation and the clinical spectrum of intestinal obstruction."
+        },
+        {
+          "src": "S10",
+          "quote": "Encapsulating peritoneal sclerosis (EPS) is a debilitating condition characterized by a fibrocollagenous membrane encasing the small intestine, resulting in recurrent small bowel obstructions."
+        }
+      ]
+    },
+    {
+      "text": "The condition is classified as primary (idiopathic) or secondary. Secondary cases are associated with peritoneal dialysis and abdominal tuberculosis. The exact mechanism is not well understood, but includes inflammation, angiogenesis, and fibrosis of the peritoneum.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The condition presents with recurrent episodes of small bowel obstruction and can be idiopathic or secondary; the latter is associated with predisposing factors such as peritoneal dialysis or abdominal tuberculosis."
+        },
+        {
+          "src": "S6",
+          "quote": "The pathogenesis is as yet not well understood but includes inflammation, angiogenesis and fibrosis."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is challenging due to non-specific symptoms and the rarity of the disorder. It relies on clinical suspicion, radiological findings, and sometimes surgical or laparoscopic confirmation with biopsy. There are no reliable predictive tests for individual patients.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Diagnosis is often delayed given the rarity of the disorder combined with non-specific symptoms and laboratory findings. Although cross-sectional imaging with computed tomography of the abdomen can be suggestive of the disorder, many patients undergo exploratory laparotomy for diagnosis."
+        },
+        {
+          "src": "S2",
+          "quote": "The diagnosis of EPS remains based on clinical suspicion confirmed with, primarily, radiologic findings. Pathologic confirmation is obtained in cases that come to surgery for management or for catheter removal. Radiologic studies are precise enough for confirmation, but none have been evaluated for early diagnosis for possible early intervention or prevention. Studies based on transport characteristics or effluent dialysate constituents are not useful for EPS. At present, there are no reliable predictive tests for BPS that can be used in individual patients."
+        }
+      ]
+    },
+    {
+      "text": "Treatment for Encapsulating Peritoneal Sclerosis (EPS) varies by disease stage. During the inflammatory stage, doctors often prescribe corticosteroids. In the fibrotic stage, tamoxifen might help. It can be hard to tell which stage a patient is in, so both drugs may be used. Surgery, which involves removing the peritoneal membrane (peritonectomy) and freeing the intestines (enterolysis), is risky and takes a long time. It is only done in specialist centres when other treatments fail. Nutritional support is recommended, which may include feeding through a vein (parenteral nutrition).",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "EPS-specific treatment depends on the disease stage. In the inflammatory stage, corticosteroids are the treatment of choice, while in the fibrotic stage, tamoxifen may be beneficial. In practice, distinguishing between stages may be difficult and both may be used. Surgical intervention, consisting of peritonectomy and enterolysis, is time-consuming and high-risk and is reserved for situations in which conservative medical therapy fails in institutions with surgical expertise in this area."
+        },
+        {
+          "src": "S9",
+          "quote": "From this study we recommend (1) a high level of clinical suspicion for EPS, especially if PD patients have weight loss; (2) PN may be better than NG feeding but further studies into dual enteral nutrition and PN are needed; (3) aggressive nutritional supplementation pre- and postoperatively; and (4) dietitians need to recognize the high risk of refeeding syndrome."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Most common cause",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "EPS is most commonly associated with long-term peritoneal dialysis, though medications, peritoneal infection, and systemic inflammatory disorders have been implicated."
+        }
+      ],
+      "value": "Long-term peritoneal dialysis"
+    },
+    {
+      "text": "Typical age at diagnosis",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "A literature review revealed 118 cases of SEP; the mean age of these patients was 39 years and 68.0% were male."
+        }
+      ],
+      "value": "Mean age 39 years"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The peritoneum, the lining of the abdominal cavity, is exposed to a long-term irritant, most often the dialysis fluid used in peritoneal dialysis.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Causative factors are the chronic exposure to bioincompatible PD solutions, which cause long-term modifications of the peritoneum, a high peritoneal transporter status involving high glucose concentrations, peritonitis episodes, and smoldering peritoneal inflammation."
+        }
+      ]
+    },
+    {
+      "text": "Exposure to peritoneal dialysis solutions that are not well tolerated by the body can lead to the loss of the normal surface cells of the peritoneum and changes in its blood vessels.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Exposure to bioincompatible PD solutions that contain supraphysiological concentrations of glucose, glucose-degradation products (GDP), lactate as a buffer, and having an acidic pH progressively transform the peritoneum, i.e., result in peritoneal mesothelial cell loss, submesothelial fibrosis, and vasculopathy."
+        }
+      ]
+    },
+    {
+      "text": "Over time, a new membrane forms that starts to wrap around the loops of the small intestine.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The organized neo-membrane promotes adhesion and encapsulation of the intestines and finally developed to EPS"
+        }
+      ]
+    },
+    {
+      "text": "The thick membrane restricts the movement of the bowel, causing it to clump together and eventually leading to repeated episodes of intestinal obstruction.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Encapsulating peritoneal sclerosis (EPS) is a debilitating condition characterized by a fibrocollagenous membrane encasing the small intestine, resulting in recurrent small bowel obstructions."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In a review of 118 cases, the mean age was 39 years.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "A literature review revealed 118 cases of SEP; the mean age of these patients was 39 years and 68.0% were male."
+        }
+      ],
+      "age": "Adults (mean age 39)",
+      "title": "Adults"
+    },
+    {
+      "text": "It can also occur in children, particularly those on long-term peritoneal dialysis. In a study of 14 children, the median age at diagnosis was 14.3 years.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Fourteen EPS cases were reported, resulting in a prevalence of 1.9%. The median age of EPS cases was 4.8 years (range 0.6-14.4) at the start of CPD and 14.3 years (6.5-26.8) at EPS diagnosis."
+        }
+      ],
+      "age": "Children (median age 14.3 at diagnosis)",
+      "title": "Children"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main effect is on the small intestine, which becomes wrapped in a thick membrane, leading to blockages.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Encapsulating peritoneal sclerosis (EPS) is a debilitating condition characterized by a fibrocollagenous membrane encasing the small intestine, resulting in recurrent small bowel obstructions."
+        }
+      ],
+      "part": "Small intestine",
+      "name": "Small intestine"
+    },
+    {
+      "text": "The peritoneum, the lining of the abdominal cavity, becomes fibrotic.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is characterised by diffuse peritoneal membrane fibrosis, progressive intestinal encapsulation and the clinical spectrum of intestinal obstruction."
+        }
+      ],
+      "part": "Peritoneum",
+      "name": "Peritoneum"
+    },
+    {
+      "text": "The condition can lead to significant weight loss and malnutrition.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "During the 12 months pre-diagnosis, 65% of the group showed significant weight loss (p = 0.0001), with 8 patients losing >10% of body weight; 74% of patients experienced significant albumin decrease (p = 0.001); and 56% of patients experienced GI symptoms during the 6 months pre-diagnosis."
+        }
+      ],
+      "part": "Whole body (nutrition)",
+      "name": "Nutrition"
+    }
+  ],
+  "checks": [
+    {
+      "text": "For people on long-term peritoneal dialysis, regular monitoring of peritoneal membrane function is recommended. This can detect early changes that may increase the risk of EPS.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "In the 2019 PD guidelines of the JSDT, the regular use of the peritoneal equilibration test (PET) is recommended; PD needs to be stopped in cases with a long-standing high-transport state, given that such a state may indicate a severe form of PS."
+        }
+      ],
+      "organ": "Peritoneum",
+      "test": "Peritoneal equilibration test (PET)",
+      "who": "People on long-term peritoneal dialysis",
+      "start": "During long-term peritoneal dialysis",
+      "repeat": "Regularly (as per JSDT guidelines)"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often delayed because the symptoms are non-specific and the condition is rare. It is usually based on clinical suspicion, supported by imaging and sometimes confirmed by surgery or biopsy.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Diagnosis is often delayed given the rarity of the disorder combined with non-specific symptoms and laboratory findings. Although cross-sectional imaging with computed tomography of the abdomen can be suggestive of the disorder, many patients undergo exploratory laparotomy for diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "CT scans are the most useful imaging tool, showing a thickened peritoneal membrane and clumped bowel loops.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "CT is the imaging modality of choice and allows identification of the thickened contrast material-enhanced abnormal peritoneal membrane and the encapsulated clumped bowel loops."
+        }
+      ]
+    },
+    {
+      "text": "There are no reliable predictive markers that can diagnose EPS in an individual patient.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there are no reliable predictive tests for BPS that can be used in individual patients."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition can look similar on CT scans, but no membrane-like sac is present.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Internal hernias have CT findings that are similar to those seen in abdominal cocoon. In patients with internal hernias, however, no membrane-like sac can be detected."
+        }
+      ],
+      "name": "Internal hernia"
+    },
+    {
+      "text": "Congenital peritoneal encapsulation is a developmental defect with a thin sac. It is usually asymptomatic. This is unlike the thick, fibrous membrane of EPS.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Congenital peritoneal encapsulation is a developmental defect defined by a thin additional peritoneal sac enveloping the small bowel and is usually asymptomatic, whereas abdominal cocoon is characterized by a thick fibrous membrane and causes intestinal obstruction."
+        }
+      ],
+      "name": "Congenital peritoneal encapsulation"
+    },
+    {
+      "text": "In areas where tuberculosis is common, this must be ruled out.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "In cases of tuberculosis-prone areas, tuberculous peritonitis should be ruled out definitively."
+        }
+      ],
+      "name": "Tuberculous peritonitis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Corticosteroids are used to reduce inflammation in the early, inflammatory stage of the disease. They may be more effective when started early.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In the inflammatory stage, corticosteroids are the treatment of choice, while in the fibrotic stage, tamoxifen may be beneficial."
+        },
+        {
+          "src": "S12",
+          "quote": "These data demonstrate the efficiency of GC treatment, especially when started in the early stages of EPS (with ascites only and mild inflammation)."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "To reduce inflammation in the early stage",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery, specifically peritonectomy and enterolysis, is a major operation reserved for severe cases where other treatments have failed.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Surgical intervention, consisting of peritonectomy and enterolysis, is time-consuming and high-risk and is reserved for situations in which conservative medical therapy fails in institutions with surgical expertise in this area."
+        }
+      ],
+      "name": "Surgery (peritonectomy and enterolysis)",
+      "use": "To treat severe cases where other treatments have failed",
+      "watch": "It is a high-risk, time-consuming procedure.",
+      "standing": "In use"
+    },
+    {
+      "text": "Nutritional support, often with parenteral nutrition (feeding through a vein), is recommended to manage weight loss and malnutrition, especially before and after surgery.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "From this study we recommend (1) a high level of clinical suspicion for EPS, especially if PD patients have weight loss; (2) PN may be better than NG feeding but further studies into dual enteral nutrition and PN are needed; (3) aggressive nutritional supplementation pre- and postoperatively; and (4) dietitians need to recognize the high risk of refeeding syndrome."
+        }
+      ],
+      "name": "Nutritional support (parenteral nutrition)",
+      "use": "To manage malnutrition and support the body during treatment",
+      "watch": "There is a high risk of refeeding syndrome.",
+      "standing": "In use"
+    },
+    {
+      "text": "Immunosuppressants like azathioprine, mycophenolate mofetil, or mTOR inhibitors may be used to reduce inflammation and fibrosis, but the evidence is limited to case reports.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Immunosuppressants like azathioprine, mycophenolate mofetil, or mTOR inhibitors may also help with reducing inflammation, fibrin deposition, and collagen synthesis and maturation."
+        },
+        {
+          "src": "S12",
+          "quote": "The evidence regarding the effectiveness is based on case reports only, i.e., clinical trials are lacking."
+        }
+      ],
+      "name": "Immunosuppressants (e.g., azathioprine, mycophenolate mofetil, mTOR inhibitors)",
+      "use": "To reduce inflammation and fibrosis",
+      "watch": "The evidence is based on case reports only, and clinical trials are lacking.",
+      "standing": "In use"
+    },
+    {
+      "text": "If a person on peritoneal dialysis is about to develop encapsulating peritoneal sclerosis, doctors may suggest moving to haemodialysis. This is also a standard step if the condition starts while they are still on peritoneal dialysis. However, many cases begin after peritoneal dialysis has already stopped.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "in the case of imminent EPS, a timely switch to hemodialysis or (living related) transplantation should be considered, though a considerable number of EPS cases develop after PD discontinuation"
+        },
+        {
+          "src": "S12",
+          "quote": "Therefore, in the case of EPS developing during PD, PD discontinuation is suggested, and a daily rinsing procedure may be considered with a fill volume as tolerated by the patient to mitigate the local inflammation and adhesions."
+        }
+      ],
+      "name": "Switching to hemodialysis",
+      "use": "To stop the peritoneal dialysis that may be driving the condition, and as a bridge when EPS is imminent.",
+      "watch": "A considerable number of EPS cases develop after peritoneal dialysis has already stopped, so the switch does not guarantee the condition will not appear.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Encapsulating peritoneal sclerosis is not considered a hereditary condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Stomach and gut problems can lower appetite and reduce how much a person eats. Getting enough food is very important if surgery is needed.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Gastrointestinal (GI) symptoms affect appetite and dietary intake. Adequate nutrition is especially important if surgical interventions are required."
+        }
+      ],
+      "title": "Daily life and diet"
+    },
+    {
+      "text": "For people on peritoneal dialysis, the development of EPS may lead to a switch to another form of dialysis, such as haemodialysis, or a kidney transplant.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "in the case of imminent EPS, a timely switch to hemodialysis or (living related) transplantation should be considered, though a considerable number of EPS cases develop after PD discontinuation."
+        }
+      ],
+      "title": "Dialysis and transplant"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is EPS a severe form of peritoneal sclerosis or a distinct condition?",
+      "a": {
+        "text": "Some sources think EPS is a very severe type of peritoneal sclerosis.",
+        "evidence": [
+          {
+            "src": "S17",
+            "quote": "It was speculated that the pathophysiology of EPS represents a severe form of PS."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources, especially from Japan, suggest EPS is not just severe sclerosis. They think it is a different process. The body makes a new membrane as a wound-healing response to injury.",
+        "evidence": [
+          {
+            "src": "S17",
+            "quote": "Accumulating findings suggest the need for a paradigm change on the nature of EPS pathophysiology; notably, EPS appears not to reflect peritoneal sclerosis per se, but rather the formation of a neo-membrane as a biological reaction to peritoneal injury."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my EPS?",
+        "What tests are needed to confirm the diagnosis?",
+        "What are the signs of a bowel obstruction that I should watch for?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the goals of the current treatment plan?",
+        "What are the potential side effects of the medications I am taking?",
+        "How will my nutrition be managed?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the chances of the condition recurring after treatment?",
+        "What changes might I need to make to my dialysis or other treatments?",
+        "Who should I contact if my symptoms worsen?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not known.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Sclerosing encapsulating peritonitis (SEP) is a rare chronic inflammatory condition of the peritoneum with an unknown aetiology."
+        }
+      ]
+    },
+    {
+      "text": "There are no reliable tests to predict which individual patients are at risk of developing EPS. The relative contribution of various risk factors to the development of the condition is not well described.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there are no reliable predictive tests for BPS that can be used in individual patients."
+        },
+        {
+          "src": "S12",
+          "quote": "At present, the relative contribution of each of these factors to the development of EPS is not well described and may vary considerably in individual patients."
+        }
+      ]
+    },
+    {
+      "text": "The best treatment approach is not settled. There is no consensus on the optimal management, and evidence for many treatments is based on observational reports and case series rather than large clinical trials.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Unfortunately, there are no guidelines or standard treatments for EPS. Solid scientific evidence is lacking and the assessment of the various treatments of EPS is complex and based merely on observational reports."
+        }
+      ]
+    }
+  ]
+}

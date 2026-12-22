@@ -1,0 +1,405 @@
+{
+  "orpha": "199293",
+  "slug": "congenital-microgastria",
+  "name": "Congenital microgastria",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:199293",
+      "url": "https://www.orpha.net/en/disease/detail/199293",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Velasco 1990: Management of congenital microgastria",
+      "url": "https://doi.org/10.1016/0022-3468(90)90401-t",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Neifeld 1980: Management of congenital microgastria with a jejunal reservoir pouch",
+      "url": "https://doi.org/10.1016/s0022-3468(80)80298-3",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Shah 2020: Congenital microgastria-limb reduction association: A case report and review of the literature",
+      "url": "https://doi.org/10.1002/ajmg.a.61872",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Ruczynski 2021: Treatment of Congenital Microgastria",
+      "url": "https://doi.org/10.1055/s-0040-1710027",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Congenital microgastria is an extremely rare birth defect. It can cause feeding problems and is linked to other birth defects.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Congenital microgastria is an extremely rare birth defect."
+      },
+      {
+        "src": "S2",
+        "quote": "All patients had severe feeding intolerance and associated congenital malformations."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital microgastria is an extremely rare birth defect. In a review, four patients had microgastria as an isolated anomaly, while most had associated congenital malformations.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Congenital microgastria is an extremely rare birth defect."
+        },
+        {
+          "src": "S5",
+          "quote": "In four patients, microgastria was an isolated anomaly (8%)."
+        },
+        {
+          "src": "S2",
+          "quote": "All patients had severe feeding intolerance and associated congenital malformations."
+        }
+      ]
+    },
+    {
+      "text": "The congenital microgastria-limb reduction association is thought to start from a problem in how the body develops in the fifth and sixth weeks of pregnancy. No gene has been found to cause it.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "MLRD is thought to arise from a developmental field defect during embryonic weeks five and six; however, no genetic cause has been elucidated."
+        }
+      ]
+    },
+    {
+      "text": "Treatment options include conservative or less invasive treatments, such as a modified diet or a gastrostomy/jejunostomy, and extensive gastric surgery, such as a Hunt-Lawrence pouch or total esophageal gastric dissociation.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Data of different treatment modalities were collected and divided into two groups: conservative or less invasive treatment (C/LT, i.e., modified diet or a gastrostomy/jejunostomy) and extensive gastric surgery (EGS, i.e., Hunt-Lawrence pouch or total esophageal gastric dissociation)."
+        }
+      ]
+    },
+    {
+      "text": "In at least 9 of the 33 surviving patients, eating by mouth was reported as normal; 8 of these were in the extensive gastric surgery group. All patients grew, but their final height was shorter than that of their peers.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In at least 9 of the 33 surviving patients, oral feeding was reported as normal, of whom 8 belonged to the EGS group."
+        },
+        {
+          "src": "S5",
+          "quote": "In all patients, growth could be acknowledged, but in comparison to peers, final body length was less."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ],
+      "value": "Antenatal, Infancy, Neonatal"
+    },
+    {
+      "text": "Isolated anomaly",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In four patients, microgastria was an isolated anomaly (8%)."
+        }
+      ],
+      "value": "8%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This rare condition is believed to start when a part of the body fails to form correctly in the fifth or sixth week of pregnancy. No genetic cause has been found.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "MLRD is thought to arise from a developmental field defect during embryonic weeks five and six; however, no genetic cause has been elucidated."
+        }
+      ]
+    },
+    {
+      "text": "The signs a baby shows depend on how far the stomach had developed before it stopped growing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Its clinical manifestations depend on the stage at which the embryologic development of the stomach is arrested."
+        }
+      ]
+    },
+    {
+      "text": "Patients with congenital microgastria can have severe feeding intolerance.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All patients had severe feeding intolerance and associated congenital malformations."
+        }
+      ]
+    },
+    {
+      "text": "A baby with congenital microgastria can present with growth retardation, vomiting, and reflux esophagitis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A 3-mo-old female presented with growth retardation, vomiting, reflux esophagitis, recurrent aspiration pneumonias, and was found to have megaesophagus and microgastria."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Antenatal: The condition can have an onset before birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Neonatal: Severe feeding intolerance and associated congenital malformations are present.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        },
+        {
+          "src": "S2",
+          "quote": "All patients had severe feeding intolerance and associated congenital malformations."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn"
+    },
+    {
+      "text": "Growth retardation, vomiting, and reflux esophagitis may be present.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        },
+        {
+          "src": "S3",
+          "quote": "A 3-mo-old female presented with growth retardation, vomiting, reflux esophagitis, recurrent aspiration pneumonias, and was found to have megaesophagus and microgastria."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "The stomach is very small.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Congenital microgastria is an extremely rare birth defect."
+        }
+      ],
+      "part": "Stomach",
+      "name": "Stomach"
+    },
+    {
+      "text": "Megaesophagus and reflux esophagitis can occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A 3-mo-old female presented with growth retardation, vomiting, reflux esophagitis, recurrent aspiration pneumonias, and was found to have megaesophagus and microgastria."
+        }
+      ],
+      "part": "Esophagus",
+      "name": "Esophagus"
+    },
+    {
+      "text": "Recurrent aspiration pneumonias can occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A 3-mo-old female presented with growth retardation, vomiting, reflux esophagitis, recurrent aspiration pneumonias, and was found to have megaesophagus and microgastria."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Bilateral upper limb anomalies can occur.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our patient presented with microgastria, bilateral upper limb anomalies, asplenia, solitary kidney, and mild micrognathia."
+        }
+      ],
+      "part": "Limbs",
+      "name": "Limbs"
+    },
+    {
+      "text": "Cardiovascular anomalies can occur.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In addition to the anomalies seen in our patient, MLRD has been associated with respiratory, cardiovascular, and central nervous system anomalies."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Central nervous system anomalies can occur.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In addition to the anomalies seen in our patient, MLRD has been associated with respiratory, cardiovascular, and central nervous system anomalies."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Spleen: Asplenia can occur.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our patient presented with microgastria, bilateral upper limb anomalies, asplenia, solitary kidney, and mild micrognathia."
+        }
+      ],
+      "part": "Spleen",
+      "name": "Spleen"
+    },
+    {
+      "text": "Solitary kidney can occur.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our patient presented with microgastria, bilateral upper limb anomalies, asplenia, solitary kidney, and mild micrognathia."
+        }
+      ],
+      "part": "Kidney",
+      "name": "Kidney"
+    },
+    {
+      "text": "Mild micrognathia can occur.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our patient presented with microgastria, bilateral upper limb anomalies, asplenia, solitary kidney, and mild micrognathia."
+        }
+      ],
+      "part": "Jaw",
+      "name": "Jaw"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition can have an onset antenatally.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "A baby with congenital microgastria can present with growth retardation, vomiting, and reflux esophagitis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A 3-mo-old female presented with growth retardation, vomiting, reflux esophagitis, recurrent aspiration pneumonias, and was found to have megaesophagus and microgastria."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Extensive gastric surgery, such as a Hunt-Lawrence pouch or total esophageal gastric dissociation.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Data of different treatment modalities were collected and divided into two groups: conservative or less invasive treatment (C/LT, i.e., modified diet or a gastrostomy/jejunostomy) and extensive gastric surgery (EGS, i.e., Hunt-Lawrence pouch or total esophageal gastric dissociation)."
+        },
+        {
+          "src": "S2",
+          "quote": "In patients with the most severe forms of microgastria, early operative treatment improves nutritional management and facilitates the achievement of normal growth and development."
+        }
+      ],
+      "name": "Extensive gastric surgery",
+      "use": "To improve nutritional management and facilitate normal growth and development",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "No genetic cause has been identified.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "MLRD is thought to arise from a developmental field defect during embryonic weeks five and six; however, no genetic cause has been elucidated."
+        }
+      ],
+      "q": "Is there a genetic cause?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis?",
+        "Are there other birth defects associated with this condition?",
+        "What is the expected course of the condition?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the options for managing feeding and nutrition?",
+        "What are the risks and benefits of surgery?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "What follow-up care is needed?",
+        "What are the long-term outcomes for children with this condition?",
+        "How can we support our child's growth and development?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "No genetic cause has been identified.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "MLRD is thought to arise from a developmental field defect during embryonic weeks five and six; however, no genetic cause has been elucidated."
+        }
+      ]
+    }
+  ]
+}

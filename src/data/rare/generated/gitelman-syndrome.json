@@ -1,0 +1,655 @@
+{
+  "orpha": "358",
+  "slug": "gitelman-syndrome",
+  "name": "Gitelman syndrome",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:358",
+      "url": "https://www.orpha.net/en/disease/detail/358",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Blanchard 2017: Gitelman syndrome: consensus and guidance from a Kidney Disease: Improving Global Outcomes (KDIGO) Controversies Conference",
+      "url": "https://doi.org/10.1016/j.kint.2016.09.046",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Urwin 2020: The challenges of diagnosis and management of Gitelman syndrome",
+      "url": "https://doi.org/10.1111/cen.14104",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Gitelman 2017: [Expert consensus for the diagnosis and treatment of patients with Gitelman syndrome]",
+      "url": "https://doi.org/10.3760/cma.j.issn.0578-1426.2017.09.021",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Merhi 2017: Management of uncommon disorders in pregnancy: Von Hippel-Lindau disease, Gitelman syndrome, and Nutcracker syndrome",
+      "url": "https://doi.org/10.1177/1753495x16683088",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Bezzeccheri 2022: The Impact of Gitelman Syndrome on Cardiovascular Disease: From Physiopathology to Clinical Management",
+      "url": "https://doi.org/10.31083/j.rcm2308289",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Lim 2021: Diagnosis and outpatient management of Gitelman syndrome from the first trimester of pregnancy",
+      "url": "https://doi.org/10.1136/bcr-2021-241756",
+      "kind": "guideline"
+    },
+    "S17": {
+      "label": "Reyes 2022: Renal calcium and magnesium handling in Gitelman syndrome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35173827/",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Ham 2021: Gitelman syndrome and ectopic calcification in the retina and joints",
+      "url": "https://doi.org/10.1093/ckj/sfab034",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Blanchard 2015: Indomethacin, amiloride, or eplerenone for treating hypokalemia in Gitelman syndrome",
+      "url": "https://doi.org/10.1681/asn.2014030293",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Chotard 2022: Calcium pyrophosphate crystal deposition in a cohort of 57 patients with Gitelman syndrome",
+      "url": "https://doi.org/10.1093/rheumatology/keab578",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Elkoundi 2017: Gitelman syndrome: a rare life-threatening case of hypokalemic paralysis mimicking Guillain-Barré syndrome during pregnancy and review of the literature",
+      "url": "https://doi.org/10.1002/ccr3.1122",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Herrero-Morín 2011: Gitelman syndrome in Gypsy paediatric patients carrying the same intron 9 + 1 G>T mutation. Clinical features and impact on quality of life",
+      "url": "https://doi.org/10.1093/ndt/gfq352",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Gitelman syndrome is a rare inherited kidney condition that causes the body to lose too much salt, potassium and magnesium. It is often found in adolescence or adulthood, either by chance or with mild symptoms.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Gitelman syndrome (GS) is a rare, salt-losing tubulopathy characterized by hypokalemic metabolic alkalosis with hypomagnesemia and hypocalciuria."
+      },
+      {
+        "src": "S2",
+        "quote": "GS is usually detected during adolescence or adulthood, either fortuitously or in association with mild or nonspecific symptoms or both."
+      },
+      {
+        "src": "S3",
+        "quote": "Gitelman syndrome is an inherited tubulopathy characterized by renal salt wasting from the distal convoluted tubule."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Gitelman syndrome is an autosomal recessive kidney condition caused by changes in the SLC12A3 gene. This gene makes a protein that helps the kidney keep salt. When the protein does not work, the kidney loses salt into the urine.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Gitelman syndrome (GS) is an autosomal recessive, salt-losing tubulopathy caused by inactivating mutations in the SLC 12 A 3 gene that encodes the thiazide-sensitive sodium-chloride cotransporter (NCC)."
+        },
+        {
+          "src": "S3",
+          "quote": "Gitelman syndrome is an inherited tubulopathy characterized by renal salt wasting from the distal convoluted tubule."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often mild and can be found by chance. Symptoms can include muscle weakness, spasms, tiredness and a fast heartbeat. Some people have no symptoms at all. The condition can affect quality of life and may sometimes cause serious problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "GS is usually detected during adolescence or adulthood, either fortuitously or in association with mild or nonspecific symptoms or both."
+        },
+        {
+          "src": "S4",
+          "quote": "The majority of GS patients present mild and nonspecific symptoms during adolescence or adulthood."
+        },
+        {
+          "src": "S3",
+          "quote": "Symptoms relate to decreased serum potassium and magnesium levels, which include muscle weakness, tetany, fatigue and palpitations."
+        },
+        {
+          "src": "S2",
+          "quote": "The disease is characterized by high phenotypic variability and a significant reduction in the quality of life, and it may be associated with severe manifestations."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on blood and urine tests that show low magnesium, high pH and low calcium in the urine. A genetic test can confirm the diagnosis by finding changes in both copies of the SLC12A3 gene. It is important to rule out other conditions that cause low potassium, especially Bartter syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnosis of GS is based on the clinical symptoms, biochemical abnormalities (normal/low blood pressure, metabolic alkalosis, hypomagnesemia, hypocalciuria and increased activity of renin-angiotensin- aldosterone system) and genetic test."
+        },
+        {
+          "src": "S4",
+          "quote": "The differential diagnosis includes renal tubular acidosis, primary hyperaldosteronism, Bartter syndrome, Liddle syndrome and other diseases that cause hypokalemia."
+        },
+        {
+          "src": "S4",
+          "quote": "The diagnosis is confirmed when biallelic inactivating SLC 12 A 3 mutations are identified."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on replacing the lost potassium and magnesium and eating a diet with plenty of salt. Regular check-ups with a kidney specialist are recommended to monitor the condition and any complications.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "GS is usually managed by a liberal salt intake together with oral magnesium and potassium supplements."
+        },
+        {
+          "src": "S4",
+          "quote": "All GS patients are encouraged to keep high-sodium diet."
+        },
+        {
+          "src": "S4",
+          "quote": "Annual evaluation by a nephrologist is recommended."
+        }
+      ]
+    },
+    {
+      "text": "Pregnancy can be more challenging because the body's needs for potassium and magnesium may increase. Close monitoring and careful adjustment of treatment are needed during pregnancy. In one small series of three patients, all had good outcomes for both mother and baby.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "All three of our patients had good maternal and fetal outcomes, which will contribute to current data on maternal and fetal outcomes in these rare diseases, which is limited."
+        },
+        {
+          "src": "S8",
+          "quote": "Escalating doses of oral supplementation of potassium, magnesium, sodium and potassium-sparing diuretics were required through the course of pregnancy, in response to regular electrolyte monitoring."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "GS is one of the most common inherited renal tubulopathy with a prevalence estimated at about one to ten per 40 000 people."
+        }
+      ],
+      "value": "1 to 10 in 40,000"
+    },
+    {
+      "text": "When it is usually found",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "GS is usually detected during adolescence or adulthood, either fortuitously or in association with mild or nonspecific symptoms or both."
+        }
+      ],
+      "value": "Adolescence or adulthood"
+    },
+    {
+      "text": "What causes it",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disease is recessively inherited, caused by inactivating mutations in the SLC12A3 gene that encodes the thiazide-sensitive sodium-chloride cotransporter (NCC)."
+        }
+      ],
+      "value": "SLC12A3 gene"
+    },
+    {
+      "text": "Main treatment",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "GS is usually managed by a liberal salt intake together with oral magnesium and potassium supplements."
+        }
+      ],
+      "value": "Salt, potassium and magnesium"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Sudden weakness or paralysis that makes it hard to move or breathe needs urgent medical help. This can happen when potassium levels drop very low.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "In rare cases, patients with Gitelman syndrome may present with hypokalemic paralysis mimicking Guillain-Barré syndrome. The severity of resultant symptoms may be life-threatening."
+        }
+      ],
+      "sign": "Sudden weakness or paralysis"
+    }
+  ],
+  "how": [
+    {
+      "text": "A change in the SLC12A3 gene means the kidney cannot keep salt properly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disease is recessively inherited, caused by inactivating mutations in the SLC12A3 gene that encodes the thiazide-sensitive sodium-chloride cotransporter (NCC)."
+        }
+      ]
+    },
+    {
+      "text": "The kidney loses salt into the urine.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Gitelman syndrome is an inherited tubulopathy characterized by renal salt wasting from the distal convoluted tubule."
+        }
+      ]
+    },
+    {
+      "text": "Low levels of potassium and magnesium in the blood cause the symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Symptoms relate to decreased serum potassium and magnesium levels, which include muscle weakness, tetany, fatigue and palpitations."
+        }
+      ]
+    },
+    {
+      "text": "The body tries to compensate by making more of certain hormones, but blood pressure usually stays normal or low.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Despite hyper-activation of RAAS, average or low blood pressure is detected in association with low peripheral resistance and reduced response to vasopressors."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start in childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "The condition is often found during the teenage years, either by chance or with mild symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "GS is usually detected during adolescence or adulthood, either fortuitously or in association with mild or nonspecific symptoms or both."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    },
+    {
+      "text": "The condition is often found by chance in adults.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "GS is usually detected during adolescence or adulthood, either fortuitously or in association with mild or nonspecific symptoms or both."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The kidneys lose too much salt into the urine. This is the main problem in Gitelman syndrome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Gitelman syndrome is an inherited tubulopathy characterized by renal salt wasting from the distal convoluted tubule."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Low potassium and magnesium can cause muscle weakness, cramps and spasms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Symptoms relate to decreased serum potassium and magnesium levels, which include muscle weakness, tetany, fatigue and palpitations."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "In rare cases, the condition can be life-threatening.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Sudden cardiac deaths have been reported."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Over time, calcium can build up in the joints. This is called chondrocalcinosis.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "Chondrocalcinosis (CC) is a frequent feature of GS."
+        },
+        {
+          "src": "S26",
+          "quote": "CC was observed in 79% of patients, with the highest prevalence at the cervical spine (81.8%) followed by the knee (52.6%), wrist (50.9%), ankle (38.6%), TM joint (36.4%), shoulder (33.3%), hip (22.8%), elbow (14.0%) and sclerochoroid (12.1%)."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A kidney specialist should see the person once a year.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Annual evaluation by a nephrologist is recommended."
+        }
+      ],
+      "organ": "General",
+      "test": "Nephrologist review",
+      "who": "People with Gitelman syndrome",
+      "start": "",
+      "repeat": "Annually"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Blood tests show low magnesium and a high pH. Urine tests show low calcium. These results, along with symptoms and a genetic test, point to Gitelman syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnosis of GS is based on the clinical symptoms, biochemical abnormalities (normal/low blood pressure, metabolic alkalosis, hypomagnesemia, hypocalciuria and increased activity of renin-angiotensin- aldosterone system) and genetic test."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test can confirm the diagnosis by finding changes in both copies of the SLC12A3 gene. This is recommended for everyone with the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genetic diagnosis of GS is recommended for all patients and the diagnosis is confirmed when biallelic inactivating SLC 12 A 3 mutations are identified."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be hard to diagnose because it is rare.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Making a diagnosis may be difficult given its rarity but is important."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Bartter syndrome, especially type 3, can look very similar to Gitelman syndrome. Genetic testing can help tell them apart.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Among them Bartter syndrome (especially type Ⅲ) is the most important genetic disorder to consider due to its similar manifestations with GS."
+        },
+        {
+          "src": "S4",
+          "quote": "Genetic diagnosis of GS is recommended for all patients and the diagnosis is confirmed when biallelic inactivating SLC 12 A 3 mutations are identified."
+        }
+      ],
+      "name": "Bartter syndrome"
+    },
+    {
+      "text": "Other conditions that cause low potassium, such as renal tubular acidosis, primary hyperaldosteronism and Liddle syndrome, need to be ruled out.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The differential diagnosis includes renal tubular acidosis, primary hyperaldosteronism, Bartter syndrome, Liddle syndrome and other diseases that cause hypokalemia."
+        }
+      ],
+      "name": "Other low potassium conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Potassium supplements are given to improve clinical symptoms. They can be taken by mouth or given through a drip in the hospital.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Magnesium and potassium supplements (oral or intravenous) are usually given to GS patients to improve clinical symptoms."
+        }
+      ],
+      "name": "Potassium supplements",
+      "use": "To improve clinical symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Magnesium supplements are given to improve clinical symptoms. They can be taken by mouth or given through a drip in the hospital.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Magnesium and potassium supplements (oral or intravenous) are usually given to GS patients to improve clinical symptoms."
+        }
+      ],
+      "name": "Magnesium supplements",
+      "use": "To improve clinical symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Eating a diet with plenty of salt is recommended for everyone with Gitelman syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "All GS patients are encouraged to keep high-sodium diet."
+        }
+      ],
+      "name": "High-salt diet",
+      "use": "To manage the condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Amiloride is a medicine that helps the body keep potassium.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "In conclusion, each drug increases plasma potassium concentration in patients with GS."
+        }
+      ],
+      "name": "Amiloride",
+      "use": "To help keep potassium levels up",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Eplerenone is a medicine that helps the body keep potassium.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "In conclusion, each drug increases plasma potassium concentration in patients with GS."
+        }
+      ],
+      "name": "Eplerenone",
+      "use": "To help keep potassium levels up",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Indomethacin can help keep potassium levels up. It was the most effective medicine in a study, but it can cause stomach problems and affect the kidneys.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Indomethacin was the most effective but can cause gastrointestinal intolerance and decreased eGFR."
+        }
+      ],
+      "name": "Indomethacin",
+      "use": "To help keep potassium levels up",
+      "watch": "Can cause stomach problems and reduce kidney function.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Gitelman syndrome is passed down in an autosomal recessive way. This means a person needs to inherit two changed copies of the SLC12A3 gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Gitelman syndrome (GS) is an autosomal recessive, salt-losing tubulopathy caused by inactivating mutations in the SLC 12 A 3 gene that encodes the thiazide-sensitive sodium-chloride cotransporter (NCC)."
+        }
+      ],
+      "q": "How is Gitelman syndrome passed down in families?"
+    },
+    {
+      "text": "Gitelman syndrome is passed down in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "What are the chances of my child having Gitelman syndrome?"
+    },
+    {
+      "text": "Genetic testing can be done before or during pregnancy to check if the baby has the condition. However, this is not usually recommended because the condition is usually mild.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Antenatal diagnosis for GS is technically feasible but not recommend due to the benign prognosis in the majority of patients."
+        }
+      ],
+      "q": "Can we find out before the baby is born if they have Gitelman syndrome?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In one study, 21 patients said their condition did not harm their mood or social relationships.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "Twenty-one patients stated that their disease did not adversely interfere with their mood or social relationships."
+        }
+      ],
+      "title": "School and work"
+    },
+    {
+      "text": "Pregnancy can be more challenging because the body's needs for potassium and magnesium may increase. Close monitoring and careful adjustment of treatment are needed during pregnancy.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Escalating doses of oral supplementation of potassium, magnesium, sodium and potassium-sparing diuretics were required through the course of pregnancy, in response to regular electrolyte monitoring."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Some people may have muscle cramps. In one study, 71% of patients considered their health status as excellent or good.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "Muscle cramps were the symptom most often referred by the patients (45%) during the follow-up, and 71% of patients considered their health status as excellent or good."
+        }
+      ],
+      "title": "Mental health and daily life"
+    },
+    {
+      "text": "Over time, calcium can build up in the joints. Keeping magnesium levels as normal as possible may help manage this.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Ectopic calcification in Gitelman syndrome indicates the need for more aggressive management of Mg levels."
+        }
+      ],
+      "title": "Getting older"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is Gitelman syndrome always mild?",
+      "a": {
+        "text": "Some sources say the condition is usually mild and has a good outlook.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Antenatal diagnosis for GS is technically feasible but not recommend due to the benign prognosis in the majority of patients."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say the condition can sometimes be severe and cause serious problems.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "The disease is characterized by high phenotypic variability and a significant reduction in the quality of life, and it may be associated with severe manifestations."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What are the chances of my other children having Gitelman syndrome?",
+        "What tests do I need to have, and how often?",
+        "Who should I see for regular check-ups?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the best ways to take my potassium and magnesium supplements?",
+        "What should I do if I feel very weak or have a fast heartbeat?",
+        "Can I eat a normal diet, or do I need to change what I eat?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What can I expect as I get older?",
+        "What should I tell other doctors about my condition?",
+        "Is there a support group or registry I can join?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood why some people with Gitelman syndrome have low magnesium and low calcium in the urine.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "While hypokalemia and metabolic alkalosis are easily explained by effects of the genotypic defect in GS, the mechanisms by which hypomagnesemia and hypocalciuria develop in GS are poorly understood."
+        }
+      ]
+    },
+    {
+      "text": "There is not enough good evidence to guide the best way to treat Gitelman syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A general problem in rare diseases is the lack of high quality evidence to inform diagnosis, prognosis, and management."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear how the condition will change over a person's lifetime, or what the long-term effects are.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A general problem in rare diseases is the lack of high quality evidence to inform diagnosis, prognosis, and management."
+        }
+      ]
+    }
+  ]
+}

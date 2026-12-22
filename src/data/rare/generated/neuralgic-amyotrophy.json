@@ -1,0 +1,688 @@
+{
+  "orpha": "2901",
+  "slug": "neuralgic-amyotrophy",
+  "name": "Neuralgic amyotrophy",
+  "synonyms": [
+    "Acute brachial plexus neuritis",
+    "Brachial plexus neuritis",
+    "Immune brachial plexus neuropathy",
+    "Mononeuritis multiplex with brachial predilection",
+    "Neuralgic shoulder amyotrophy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S2": {
+      "label": "Lustenhouwer 2019: NA-CONTROL: a study protocol for a randomised controlled trial to compare specific outpatient rehabilitation that targets cerebral mechanisms through relearning motor control and uses self-management strategies to improve functional capability of the upper extremity, to usual care in patients with neuralgic amyotrophy",
+      "url": "https://doi.org/10.1186/s13063-019-3556-4",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Queler 2026: Consensus-Based Diagnostic Criteria for Parsonage-Turner Syndrome/Neuralgic Amyotrophy: A Modified Delphi Study",
+      "url": "https://doi.org/10.1002/mus.70465",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Groesch 2026: Physical Therapy Management of Scapular Dyskinesis Due to Spinal Accessory Nerve Palsy Secondary to Neuralgic Amyotrophy: A Case Report",
+      "url": "https://doi.org/10.7759/cureus.104935",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Van 2016: Neuralgic amyotrophy: An update on diagnosis, pathophysiology, and treatment",
+      "url": "https://doi.org/10.1002/mus.25008",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Gstoettner 2020: Neuralgic amyotrophy: a paradigm shift in diagnosis and treatment",
+      "url": "https://doi.org/10.1136/jnnp-2020-323164",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Seror 2017: Neuralgic amyotrophy. An update",
+      "url": "https://doi.org/10.1016/j.jbspin.2016.03.005",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "IJspeert 2021: Neuralgic amyotrophy",
+      "url": "https://doi.org/10.1097/wco.0000000000000968",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Cignetti 2023: A standardized ultrasound approach in neuralgic amyotrophy",
+      "url": "https://doi.org/10.1002/mus.27705",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Farr 2020: Phrenic Nerve Involvement in Neuralgic Amyotrophy (Parsonage-Turner Syndrome)",
+      "url": "https://doi.org/10.1016/j.jsmc.2020.08.002",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Ismail 2021: Neuralgic amyotrophy associated with COVID-19 infection: a case report and review of the literature",
+      "url": "https://doi.org/10.1007/s10072-021-05197-z",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Holle 2024: Neuralgic Amyotrophy",
+      "url": "https://doi.org/10.3238/arztebl.m2024.0077",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Gabet 2025: Neuralgic amyotrophy: An update in evaluation, diagnosis, and treatment approaches",
+      "url": "https://doi.org/10.1002/mus.28274",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "van 2015: Incidence of neuralgic amyotrophy (Parsonage Turner syndrome) in a primary care setting--a prospective cohort study",
+      "url": "https://doi.org/10.1371/journal.pone.0128361",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Janssen 2023: Effectiveness of an outpatient rehabilitation programme in patients with neuralgic amyotrophy and scapular dyskinesia: a randomised controlled trial",
+      "url": "https://doi.org/10.1136/jnnp-2022-330296",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Neuralgic amyotrophy is a peripheral nerve disorder that most often affects the upper limb. It causes severe pain followed by weakness, and some people have lasting pain, weakness, or fatigue. It is more common than once thought.",
+    "evidence": [
+      {
+        "src": "S15",
+        "quote": "Neuralgic amyotrophy (NA) is an underrecognized peripheral nerve disorder distinguished by severe pain followed by weakness in the distribution of one or more nerves, most commonly in the upper extremity."
+      },
+      {
+        "src": "S16",
+        "quote": "Our findings suggest that neuralgic amyotrophy is 30-50 times more common than previously thought."
+      },
+      {
+        "src": "S15",
+        "quote": "updates in research have demonstrated that patients frequently endure delay in diagnosis and continue to experience long term pain, paresis, and fatigue even years after the diagnosis is made."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Neuralgic amyotrophy is a peripheral nerve disorder, most often affecting the upper limb. It is characterised by a sudden onset of severe pain, followed by patchy weakness and muscle wasting in the affected arm. It is more common than previously recognised, with an estimated incidence of 1 in 1,000 people per year in some studies.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Neuralgic amyotrophy (NA) is an underrecognized peripheral nerve disorder distinguished by severe pain followed by weakness in the distribution of one or more nerves, most commonly in the upper extremity."
+        },
+        {
+          "src": "S10",
+          "quote": "The classic presentation consists of acute severe shoulder pain followed by patchy upper limb weakness and muscle atrophy, often involving winging of the scapula."
+        },
+        {
+          "src": "S16",
+          "quote": "This amounts to a one-year incidence rate for classic neuralgic amyotrophy of 1 per 1000."
+        },
+        {
+          "src": "S16",
+          "quote": "Our findings suggest that neuralgic amyotrophy is 30-50 times more common than previously thought."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause is not fully understood, but it is believed to involve a combination of genetic predisposition, an immune trigger, and mechanical factors. There is a hereditary form linked to a mutation in the SEPT9 gene.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "It is currently thought that the combination of a genetic predisposition, an immunological trigger factor, and mechanical stress on the affected nerve segment(s) is pathophysiologically determinative."
+        },
+        {
+          "src": "S8",
+          "quote": "Hereditary NA is mainly linked to a mutation in the gene of the Septin-9 protein."
+        },
+        {
+          "src": "S10",
+          "quote": "Hereditary NA, seen in less than 10% of cases, is linked to an autosomal dominant mutation in the SEPT9 gene."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is primarily clinical, based on the characteristic history of sudden severe pain followed by weakness. Imaging with high-resolution ultrasound or MRI can support the diagnosis. A distinctive finding on imaging is an 'hourglass-like' constriction of the nerve, which is considered highly specific for the condition.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "A thorough history and physical examination are critical in recognizing NA, as it is primarily a clinical diagnosis."
+        },
+        {
+          "src": "S4",
+          "quote": "Hourglass-like nerve constrictions were considered likely pathognomonic (100% agreement)."
+        },
+        {
+          "src": "S7",
+          "quote": "Improved imaging methods in MRI and high-resolution ultrasound have led to the identification of structural peripheral nerve pathologies in NA, most notably hourglass-like constrictions."
+        }
+      ]
+    },
+    {
+      "text": "Treatment in the acute phase focuses on pain relief and may include a short course of high-dose corticosteroids, which are recommended to be started as early as possible. For persistent symptoms, a rehabilitation programme that targets abnormal shoulder movement patterns and teaches self-management strategies has been shown to be more effective than usual care in a randomised trial.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "If patients are seen early and are still in pain, a short trial of high-dose oral corticosteroids is advised, and adequate analgesia may require opioids and non-steroidal anti-inflammatory drugs."
+        },
+        {
+          "src": "S18",
+          "quote": "This RCT shows that an MR programme focused on motor relearning to improve scapular dyskinesia, combined with self-management strategies for reducing pain and fatigue, shows more beneficial effects on shoulder, arm and hand functional capability than UC in patients with NA."
+        }
+      ]
+    },
+    {
+      "text": "Recovery is often slow, taking months to years. While many people improve, a significant proportion are left with long-term pain, weakness, fatigue, and reduced function. In cases where imaging shows an hourglass-like constriction, surgery to release or repair the nerve may be an option.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The recovery is usually good after 6 months to 3 years in 80% of cases."
+        },
+        {
+          "src": "S15",
+          "quote": "patients frequently endure delay in diagnosis and continue to experience long term pain, paresis, and fatigue even years after the diagnosis is made."
+        },
+        {
+          "src": "S7",
+          "quote": "Improved imaging methods in MRI and high-resolution ultrasound have led to the identification of structural peripheral nerve pathologies in NA, most notably hourglass-like constrictions."
+        },
+        {
+          "src": "S7",
+          "quote": "Furthermore, surgery has shown to improve clinical outcomes in such cases, indicating the viability of peripheral nerve surgery as a valuable treatment option in NA."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "This amounts to a one-year incidence rate for classic neuralgic amyotrophy of 1 per 1000."
+        }
+      ],
+      "value": "1 in 1,000 per year"
+    },
+    {
+      "text": "The classic pattern of symptoms",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The classic presentation consists of acute severe shoulder pain followed by patchy upper limb weakness and muscle atrophy, often involving winging of the scapula."
+        }
+      ],
+      "value": "Pain then weakness"
+    },
+    {
+      "text": "A distinctive finding on nerve imaging",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hourglass-like nerve constrictions were considered likely pathognomonic (100% agreement)."
+        }
+      ],
+      "value": "Hourglass constriction"
+    },
+    {
+      "text": "Long-term outcome for some patients",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The prognosis of untreated NA is poor, with 25% of patients remaining unable to work at three years."
+        }
+      ],
+      "value": "25% unable to work at 3 years"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "The phrenic nerve, which controls the diaphragm, can be affected in about 8% of cases, which can lead to breathing difficulties. This is a serious complication that needs prompt medical attention.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Phrenic nerve involvement occurs in 8% of all NA patients, often with debilitating consequences."
+        },
+        {
+          "src": "S11",
+          "quote": "Nocturnal noninvasive ventilation support is a first-line treatment after phrenic mononeuropathy."
+        }
+      ],
+      "sign": "Breathing difficulties"
+    }
+  ],
+  "how": [
+    {
+      "text": "A trigger such as an infection, vaccination, surgery, or physical stress may set off an immune response in a person who is genetically predisposed.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "It is currently thought that the combination of a genetic predisposition, an immunological trigger factor, and mechanical stress on the affected nerve segment(s) is pathophysiologically determinative."
+        },
+        {
+          "src": "S5",
+          "quote": "Neuralgic amyotrophy, also known as Parsonage-Turner syndrome or brachial neuritis, is a painful peripheral axonal neuropathy that can be triggered by mechanical stress, viral infection, vaccination, pregnancy, or surgery."
+        }
+      ]
+    },
+    {
+      "text": "This immune response causes inflammation and damage to the nerves of the shoulder and arm, leading to sudden, severe pain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the acute phase, the inflammation causes damage to the affected nerves, leading to the characteristic acute severe upper extremity pain, multifocal paresis (i.e. muscle weakness) with functional impairments, and patchy areas of sensory loss."
+        }
+      ]
+    },
+    {
+      "text": "As the pain may ease, weakness and wasting of the muscles supplied by the damaged nerves become apparent, often in a patchy pattern that does not follow a single nerve's territory.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Phase two is defined by muscle paresis, typically within 2 wk but sometimes as early as 24 h, followed by progressive muscle atrophy."
+        },
+        {
+          "src": "S10",
+          "quote": "The classic presentation consists of acute severe shoulder pain followed by patchy upper limb weakness and muscle atrophy, often involving winging of the scapula."
+        },
+        {
+          "src": "S15",
+          "quote": "Neuralgic amyotrophy (NA) is an underrecognized peripheral nerve disorder distinguished by severe pain followed by weakness in the distribution of one or more nerves, most commonly in the upper extremity."
+        }
+      ]
+    },
+    {
+      "text": "Over the following months, the damaged nerves slowly repair themselves, and muscle strength gradually returns, though this process can take a long time.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Phase three is characterized by motor recovery, which typically occurs over several months."
+        }
+      ]
+    },
+    {
+      "text": "In some people, the shoulder does not return to its normal movement pattern, leading to persistent pain, fatigue, and reduced function even after the nerves have recovered.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Despite peripheral nerve recovery, scapular dyskinesia often persists, leading to debilitating residual complaints including pain and fatigue."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can affect people of all ages. The idiopathic form has a median age of onset around 40 years, while the hereditary form tends to start earlier, around 28 years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "NA has an idiopathic form with a median age of onset around 40 years and a hereditary form with a median age of onset of about 28 years."
+        },
+        {
+          "src": "S2",
+          "quote": "NA is more prevalent in men than in women, with an incidence ratio of 2:1, and can affect people of all ages."
+        }
+      ],
+      "age": "Adults (median onset ~40 years)",
+      "title": "Typical onset in adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "This is the classic area affected. People may experience severe pain, weakness, and wasting of the shoulder and arm muscles. A visible sign can be the shoulder blade sticking out from the back, known as scapular winging.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The classic presentation consists of acute severe shoulder pain followed by patchy upper limb weakness and muscle atrophy, often involving winging of the scapula."
+        }
+      ],
+      "part": "Shoulder and arm",
+      "name": "Upper limb"
+    },
+    {
+      "text": "Nerves of the neck can sometimes be involved, leading to weakness of the neck muscles, such as the trapezius, which can make it hard to lift the shoulder or turn the head.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Neuralgic amyotrophy occurs more often in men and most commonly affects the long thoracic and suprascapular nerves, although it can also involve nerves from the cervical plexus, lumbosacral plexus, and cranial nerves."
+        },
+        {
+          "src": "S5",
+          "quote": "Injury to the SAN can cause weakness and atrophy in both the sternocleidomastoid and trapezius muscles, depending on the site of injury along the nerve."
+        }
+      ],
+      "part": "Neck",
+      "name": "Neck nerves"
+    },
+    {
+      "text": "In a small number of cases, the phrenic nerve, which controls the diaphragm, can be affected. This can cause breathing difficulties, and may require support with a breathing machine at night.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Phrenic nerve involvement occurs in 8% of all NA patients, often with debilitating consequences."
+        },
+        {
+          "src": "S11",
+          "quote": "Nocturnal noninvasive ventilation support is a first-line treatment after phrenic mononeuropathy."
+        }
+      ],
+      "part": "Chest and breathing",
+      "name": "Diaphragm"
+    },
+    {
+      "text": "The nerves of the lower back and legs (lumbosacral plexus) can be involved. This is more common in the hereditary form of the condition.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Persistent disability is present in 20% of idiopathic NA cases and is more frequent in hereditary NA, with frequent recurrences, more frequent bilateral impairment, and more atypical distribution (cervical plexus, lumbosacral plexus or cranial nerves) than with idiopathic NA."
+        }
+      ],
+      "part": "Legs",
+      "name": "Lumbosacral plexus"
+    }
+  ],
+  "checks": [
+    {
+      "text": "For people with phrenic nerve involvement, regular monitoring of diaphragm function using breathing tests (spirometry) and ultrasound can help track recovery and guide treatment decisions.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The regular monitoring of diaphragm function with spirometry and diaphragm ultrasound can help determine prognosis and inform decision-making."
+        }
+      ],
+      "organ": "Diaphragm",
+      "test": "Spirometry and diaphragm ultrasound",
+      "who": "People with phrenic nerve involvement",
+      "start": "After diagnosis of phrenic nerve involvement",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is usually made based on the history and a physical examination. The classic pattern of sudden severe shoulder pain followed by patchy weakness is highly suggestive. Because the condition is often not well known, diagnosis can be delayed.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "A thorough history and physical examination are critical in recognizing NA, as it is primarily a clinical diagnosis."
+        },
+        {
+          "src": "S10",
+          "quote": "The classic presentation consists of acute severe shoulder pain followed by patchy upper limb weakness and muscle atrophy, often involving winging of the scapula."
+        },
+        {
+          "src": "S16",
+          "quote": "Unawareness of the disorder and its clinical presentation seems the most likely explanation for this difference."
+        }
+      ]
+    },
+    {
+      "text": "Electrodiagnostic testing, which includes nerve conduction studies and electromyography (EMG), can be used to evaluate the condition. However, these tests can be normal in the very early stages and may not always show the full picture.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Electromyography (EMG) can lack initial sensitivity when performed in acute‐onset neuropathy, and the widely practiced method of analyzing “routine” muscles may result in sampling error and misdiagnosis."
+        },
+        {
+          "src": "S10",
+          "quote": "The diagnostic work up for NA begins with a thorough history and physical exam, and often includes some combination of electrodiagnostic testing (EDX), magnetic resonance imaging (MRI), and high‐resolution ultrasound (HRUS)."
+        }
+      ]
+    },
+    {
+      "text": "High-resolution ultrasound and MRI can show changes in the nerves, such as the characteristic 'hourglass' constriction. These imaging findings can help confirm the diagnosis and may also give clues about the likely recovery.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Improved imaging methods in MRI and high-resolution ultrasound have led to the identification of structural peripheral nerve pathologies in NA, most notably hourglass-like constrictions."
+        },
+        {
+          "src": "S10",
+          "quote": "Certain ultrasound findings may help predict the likelihood of spontaneous recovery with conservative management versus the need for surgical intervention."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Cervical radiculopathy (a pinched nerve in the neck): This can cause similar pain and weakness in the arm.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cervical radiculopathy was considered due to intermittent radicular symptoms into the right upper extremity, while rotator cuff dysfunction and scapular dyskinesis were considered due to pain and difficulty with overhead reaching."
+        }
+      ],
+      "name": "Cervical radiculopathy"
+    },
+    {
+      "text": "Problems with the tendons around the shoulder can cause pain and weakness, especially with overhead movements.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "rotator cuff dysfunction and scapular dyskinesis were considered due to pain and difficulty with overhead reaching."
+        }
+      ],
+      "name": "Rotator cuff injury"
+    },
+    {
+      "text": "Doctors can only diagnose this condition after ruling out other causes. This makes it hard to tell it apart from nerve damage caused by pressure. As a result, it is often missed when the spinal accessory nerve is affected.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This condition is a diagnosis of exclusion, making it difficult to differentiate from a compression palsy and often leading to underdiagnosis when the SAN is involved."
+        }
+      ],
+      "name": "Nerve compression"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Corticosteroids are a main treatment for the acute, painful phase. They are recommended to be started as early as possible after the onset of pain. A short course of high-dose oral steroids is a common approach.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "If patients are seen early and are still in pain, a short trial of high-dose oral corticosteroids is advised, and adequate analgesia may require opioids and non-steroidal anti-inflammatory drugs."
+        },
+        {
+          "src": "S14",
+          "quote": "The main form of treatment is with corticosteroids that are administered as early as possible."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Acute painful phase",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravenous immunoglobulin (IVIg) is another treatment that may be used, particularly if corticosteroids are not suitable or cause side effects.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Acute phase treatment of NA with steroids or i.v. immunoglobulin may benefit patients."
+        },
+        {
+          "src": "S12",
+          "quote": "Intravenous immunoglobulin (IVIg) has also been proposed as a treatment, in case of contraindication to steroids or the emergence of side effects, similar to our case."
+        }
+      ],
+      "name": "Intravenous immunoglobulin (IVIg)",
+      "use": "Acute phase, especially if steroids are not suitable",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Pain relief is a key part of management in the acute phase. This may include non-steroidal anti-inflammatory drugs (NSAIDs) and, for severe pain, opioids. Nerve pain medicines may also be used.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "adequate analgesia may require opioids and non-steroidal anti-inflammatory drugs."
+        },
+        {
+          "src": "S12",
+          "quote": "He was initially evaluated by general physician and orthopedic surgeon and received pregabalin 300 mg/day, tramadol hydrochloride 50 mg twice daily, and local injection of steroids and lidocaine in both shoulders."
+        }
+      ],
+      "name": "Pain relief medicines",
+      "use": "Acute painful phase",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A specific multidisciplinary rehabilitation programme has been shown in a randomised trial to be more effective than usual care for improving the function of the shoulder, arm, and hand in people with persistent symptoms. This programme focuses on relearning correct shoulder movement and includes strategies for managing pain and fatigue.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "This RCT shows that an MR programme focused on motor relearning to improve scapular dyskinesia, combined with self-management strategies for reducing pain and fatigue, shows more beneficial effects on shoulder, arm and hand functional capability than UC in patients with NA."
+        }
+      ],
+      "name": "Multidisciplinary rehabilitation",
+      "use": "Persistent symptoms and reduced function",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For people whose breathing is affected due to phrenic nerve involvement, support with a non-invasive ventilation machine at night can be a first-line treatment.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Nocturnal noninvasive ventilation support is a first-line treatment after phrenic mononeuropathy."
+        }
+      ],
+      "name": "Non-invasive ventilation",
+      "use": "Breathing difficulties from phrenic nerve involvement",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "There is a hereditary form of neuralgic amyotrophy that is passed from parent to child in an autosomal dominant pattern. This form is linked to a mutation in the SEPT9 gene and is seen in less than 10% of all cases.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Hereditary NA, seen in less than 10% of cases, is linked to an autosomal dominant mutation in the SEPT9 gene."
+        }
+      ],
+      "q": "Is this hereditary?"
+    },
+    {
+      "text": "The hereditary form tends to have a more severe course than the idiopathic (non-hereditary) form. People with the hereditary form are more likely to have repeated attacks, symptoms on both sides of the body, and lasting disability.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Persistent disability is present in 20% of idiopathic NA cases and is more frequent in hereditary NA, with frequent recurrences, more frequent bilateral impairment, and more atypical distribution (cervical plexus, lumbosacral plexus or cranial nerves) than with idiopathic NA."
+        }
+      ],
+      "q": "What is the difference between the hereditary and non-hereditary forms?"
+    }
+  ],
+  "living": [],
+  "differ": [
+    {
+      "q": "How common is the condition?",
+      "a": {
+        "text": "Some sources describe it as a rare disorder.",
+        "evidence": [
+          {
+            "src": "S12",
+            "quote": "Neuralgic amyotrophy is a rare form of peripheral neuropathy that has been rarely reported in association with COVID-19, to our knowledge."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other, more recent studies suggest it is much more common than previously thought, with an incidence of 1 in 1,000 people per year.",
+        "evidence": [
+          {
+            "src": "S16",
+            "quote": "This amounts to a one-year incidence rate for classic neuralgic amyotrophy of 1 per 1000."
+          },
+          {
+            "src": "S16",
+            "quote": "Our findings suggest that neuralgic amyotrophy is 30-50 times more common than previously thought."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the long-term prognosis?",
+      "a": {
+        "text": "Some sources suggest a generally good recovery, with 80% of cases recovering well within 6 months to 3 years.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "The recovery is usually good after 6 months to 3 years in 80% of cases."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources highlight that a significant number of people have long-term problems, with 25% unable to work at three years and many experiencing persistent pain and fatigue.",
+        "evidence": [
+          {
+            "src": "S14",
+            "quote": "The prognosis of untreated NA is poor, with 25% of patients remaining unable to work at three years."
+          },
+          {
+            "src": "S15",
+            "quote": "patients frequently endure delay in diagnosis and continue to experience long term pain, paresis, and fatigue even years after the diagnosis is made."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Is my diagnosis certain, and what other conditions have been ruled out?",
+        "Do I have the idiopathic or the hereditary form of the condition?",
+        "What tests do I need, and what are they looking for?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What is the goal of the treatment I am being offered?",
+        "What are the possible side effects, and what should I watch for?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "For long-term care",
+      "qs": [
+        "What kind of rehabilitation would be most helpful for my specific symptoms?",
+        "What are the signs that I should come back to see you urgently?",
+        "Who can I contact for support with work or daily activities?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of neuralgic amyotrophy is not fully understood. While a combination of genetic, immune, and mechanical factors is believed to be involved, the precise sequence of events that leads to nerve damage is still being researched.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "A century after the first description of neuralgic amyotrophy (NA), its pathophysiology remains unknown."
+        },
+        {
+          "src": "S10",
+          "quote": "The pathophysiology of neuropathy in NA is incompletely understood, but likely involves a complex interplay of genetic, mechanical, immunologic, and inflammatory factors."
+        }
+      ]
+    },
+    {
+      "text": "Research is ongoing to understand the role of the brain in persistent problems with shoulder movement.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Moreover, the role of cerebral mechanisms in persistent scapular dyskinesia remains unclear."
+        }
+      ]
+    },
+    {
+      "text": "The best timing and method for using ultrasound to monitor the nerves and predict recovery is still an area of active research.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Further research is needed to understand the optimal timing to perform HRUS imaging, the diagnostic accuracy and prognostic meaning of all these findings, and a clear timeline for follow up studies."
+        }
+      ]
+    }
+  ]
+}

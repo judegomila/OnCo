@@ -1,0 +1,536 @@
+{
+  "orpha": "637051",
+  "slug": "borna-virus-encephalitis",
+  "name": "Borna virus encephalitis",
+  "synonyms": [
+    "Bornavirus encephalitis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:637051",
+      "url": "https://www.orpha.net/en/disease/detail/637051",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Grabova 2026: Long-Term Survival of Borna Disease Virus 1 (BoDV-1)-Encephalitis: An Exceptional Case with Valuable Insights for Pathophysiology and Disease Management",
+      "url": "https://doi.org/10.1007/s40121-026-01425-1",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Jungbäck 2026: Human bornavirus encephalitis: Neuropathological insights from a rare but lethal disease",
+      "url": "https://doi.org/10.5414/np301752",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Pörtner 2025: Is vaccination a feasible public health strategy against fatal Borna disease virus 1 (BoDV-1) encephalitis? An epidemiological perspective",
+      "url": "https://doi.org/10.1371/journal.ppat.1013571",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Borna virus encephalitis is a rare, usually fatal brain infection caused by Borna disease virus 1. It starts with flu-like illness, then rapidly causes severe brain inflammation, seizures, and coma. No cure exists, and almost all reported cases have been fatal.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Borna disease virus 1 (BoDV-1) encephalitis has a (sub)acute and mostly fatal course. Initial flu-like symptoms are typically followed by rapid progressive panencephalitis and death within weeks. No curative therapy exists so far."
+      },
+      {
+        "src": "S5",
+        "quote": "Human Borna disease virus 1 (BoDV-1) encephalitis is characterized by rapid clinical progression, an absence of a causal therapy and an extremely high case fatality rate."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Borna disease virus 1 (BoDV-1) is a virus that attacks the nervous system. It is made of RNA. The bicoloured white-toothed shrew carries it and passes it out in its waste, but the shrew does not get sick. The virus is found in parts of Germany, Switzerland, Austria, and Liechtenstein. People may catch it near their homes. It may come from the surroundings, where shrew waste has left the virus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "BoDV-1 is a neurotropic RNA virus maintained at least in the bicolored white-toothed shrew as natural host, shedding the virus without illness."
+        },
+        {
+          "src": "S5",
+          "quote": "BoDV-1-endemic regions have been identified in Germany, Switzerland, Austria, and Liechtenstein,."
+        },
+        {
+          "src": "S5",
+          "quote": "Transmission likely occurs in the peridomestic area, covertly for the infected person, and possibly indirectly from the environment contaminated with shrew excretions containing the virus."
+        }
+      ]
+    },
+    {
+      "text": "The disease typically begins with non-specific flu-like symptoms, followed by a rapidly progressive panencephalitis. This phase is marked by epileptic seizures, mental deterioration, movement disorders, and brainstem involvement leading to coma. The median time from hospitalization to coma is 3 days, and the median disease course is 32 days.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Typically, BoDV-1-induced disease manifests with initial nonspecific flu-like symptoms followed by a rapidly progressive panencephalitis with epileptic seizures, mental deterioration, movement disorders, and brainstem affection with coma, followed by a fatal outcome within a few weeks."
+        },
+        {
+          "src": "S5",
+          "quote": "the variable, but often short disease course of 32 (IQR 21-41) days in median after initial hospitalization."
+        },
+        {
+          "src": "S5",
+          "quote": "the progression to coma within 3 days in median (IQR 2-5) after hospitalization"
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is challenging because the initial prodromal phase is unspecific, and sensitive tests like RT-PCR from cerebrospinal fluid are often ordered too late. PCR sensitivity is limited if not applied in the early disease phase. In one case, a final diagnosis was made 3 months after symptom onset by detecting high titers of BoDV-1 IgG antibodies in the cerebrospinal fluid and serum.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Unawareness among clinicians, a facultative and unspecific prodromal phase in which lumbar puncture or imaging is typically not carried out, late seroconversion and the progression to coma within 3 days in median (IQR 2-5) after hospitalization hinders diagnosis early in the disease course or even after potential exposure, such as shrew bites, or contact with shrew excretions."
+        },
+        {
+          "src": "S5",
+          "quote": "Sensitive tests, such as RT-PCR from CSF, demand awareness in the first place and are often ordered far too late."
+        },
+        {
+          "src": "S2",
+          "quote": "direct BoDV-1 detection from CSF by PCR seems to have limited sensitivity if not applied in early disease phases."
+        },
+        {
+          "src": "S2",
+          "quote": "In our patient, a final diagnosis could only be made 3 months after symptom onset by high titers of BoDV-1 IgG in CSF and serum."
+        }
+      ]
+    },
+    {
+      "text": "There is no established, evidence-based therapy for BoDV-1 encephalitis. Treatment is restricted to individual attempts, including off-label use of the antiviral favipiravir and immunomodulatory approaches with corticosteroids, immunoglobulins, and plasmapheresis. In one exceptional long-term survivor, a combination of favipiravir, corticosteroids, and immunosuppressants led to initial improvement, but the patient later developed a slowly progressive decline with new symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Established evidence-based therapies do not exist; off-label use of the antiviral agent favipiravir is suggested due to its proven in vitro efficacy. Immunomodulatory approaches with corticosteroids, immunoglobulins, and plasmapheresis have also been applied."
+        },
+        {
+          "src": "S5",
+          "quote": "Thus, likely due to late diagnosis and the markedly progressed disease state, sustainable clinical improvement under experimental therapy could not be seen, and treatment remained restricted to individual attempts."
+        },
+        {
+          "src": "S2",
+          "quote": "Antiviral treatment with favipiravir and immunosuppression with corticosteroids and MMF led to an initially favorable disease course with clinical improvement, before a slowly progressive decline with rarely or never before described symptoms manifested"
+        }
+      ]
+    },
+    {
+      "text": "Neuropathological findings in humans show a largely uniform pattern of lymphocytic, sclerosing panencephalomyelitis with astroglial and microglial activation and intranuclear inclusions. In humans, the disease frequently extends to the basal ganglia. Animal models have demonstrated that the encephalitis results from an immunopathogenesis mediated by virus-specific T-lymphocytes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "BoDV-1 encephalitis displays a largely uniform histopathological pattern, typically presenting as lymphocytic, sclerosing panencephalomyelitis with astroglial and microglial activation, and detection of intranuclear inclusions."
+        },
+        {
+          "src": "S4",
+          "quote": "in humans, the disease frequently extends to additional regions, particularly the basal ganglia."
+        },
+        {
+          "src": "S5",
+          "quote": "animal models have demonstrated the encephalitis to result from an immunopathogenesis mediated by virus-specific T-lymphocytes."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Median time to coma",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the progression to coma within 3 days in median (IQR 2-5) after hospitalization"
+        }
+      ],
+      "value": "3 days"
+    },
+    {
+      "text": "Median disease course",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the variable, but often short disease course of 32 (IQR 21-41) days in median after initial hospitalization."
+        }
+      ],
+      "value": "32 days"
+    },
+    {
+      "text": "Confirmed human cases",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "active case finding, and an increased awareness among clinicians led to the identification of 50 molecularly confirmed (partially retrospective) sporadic human cases as of December 2024"
+        }
+      ],
+      "value": "50"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Rapidly progressive brain inflammation with seizures and coma",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Typically, BoDV-1-induced disease manifests with initial nonspecific flu-like symptoms followed by a rapidly progressive panencephalitis with epileptic seizures, mental deterioration, movement disorders, and brainstem affection with coma, followed by a fatal outcome within a few weeks."
+        }
+      ],
+      "sign": "Flu-like illness followed by rapid confusion, seizures, or loss of consciousness"
+    }
+  ],
+  "how": [
+    {
+      "text": "The bicolored white-toothed shrew carries the virus and sheds it without getting sick.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "BoDV-1 is a neurotropic RNA virus maintained at least in the bicolored white-toothed shrew as natural host, shedding the virus without illness."
+        }
+      ]
+    },
+    {
+      "text": "A person is likely infected indirectly through the environment, such as contact with areas contaminated by shrew excretions.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Transmission likely occurs in the peridomestic area, covertly for the infected person, and possibly indirectly from the environment contaminated with shrew excretions containing the virus."
+        }
+      ]
+    },
+    {
+      "text": "Tests on animals show the virus can get into the body through the nose lining or by being injected under the skin. It then travels backwards along nerve fibres to the brain and spinal cord.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Experimental animal models have shown that BoDV-1 can enter the host via the nasal mucosa or by subcutaneous injection, followed by retrograde intraaxonal transport (for example, along the olfactory route) to the central nervous system (CNS)."
+        }
+      ]
+    },
+    {
+      "text": "The virus establishes a persistent infection in the brain, which triggers a strong inflammatory response from the immune system.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "BoDV-1 establishes persistent, non-cytopathic infection (reviewed in), but triggers an inflammatory reaction with mononuclear infiltration of the brain, paralleled by astrocyte and microglia activation with the release of pro-inflammatory cytokines, and a widespread destruction of human brain tissue."
+        }
+      ]
+    },
+    {
+      "text": "Animal models have demonstrated that the encephalitis results from an immunopathogenesis mediated by virus-specific T-lymphocytes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "animal models have demonstrated the encephalitis to result from an immunopathogenesis mediated by virus-specific T-lymphocytes."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition has been reported in adolescents, adults, and elderly people.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Elderly."
+        }
+      ],
+      "age": "Adolescent, Adult, Elderly",
+      "title": "Age of onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "In one person, a brain scan showed swelling with fluid in the basal ganglia, the temporal areas, and the limbic areas on both sides. In people, the disease often spreads to other areas, especially the basal ganglia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Brain magnetic resonance imaging (MRI) demonstrated vasogenic edema affecting basal ganglia, temporal and limbic regions bilaterally."
+        },
+        {
+          "src": "S4",
+          "quote": "in humans, the disease frequently extends to additional regions, particularly the basal ganglia."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The brainstem can be affected, leading to a severe brainstem syndrome and problems with swallowing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the summer of 2025, a severe brainstem syndrome emerged, accompanied by increased TSPO uptake in the brainstem and detection of BoDV-1 RNA in CSF for the first time."
+        },
+        {
+          "src": "S2",
+          "quote": "After PEG tube placement and tracheotomy due to persistent severe dysphagia with ongoing aspiration, the patient was discharged to intensive nursing care."
+        }
+      ],
+      "part": "Brainstem",
+      "name": "Brainstem"
+    },
+    {
+      "text": "The eyes can be affected, with progressive visual loss and optic atrophy leading to complete blindness.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "progressive visual loss to complete blindness with corresponding bilateral optic atrophy"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis relies on real-time PCR (RT-PCR) from cerebrospinal fluid or brain tissue and serology. However, PCR from cerebrospinal fluid has limited sensitivity if not done in the early phase of the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis relies on real-time PCR (RT-PCR) from cerebrospinal fluid (CSF) or brain tissue and serology."
+        },
+        {
+          "src": "S2",
+          "quote": "direct BoDV-1 detection from CSF by PCR seems to have limited sensitivity if not applied in early disease phases."
+        }
+      ]
+    },
+    {
+      "text": "A final diagnosis can be made by detecting high titers of BoDV-1 IgG antibodies in the cerebrospinal fluid and serum, which may take months after symptom onset.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "a final diagnosis could only be made 3 months after symptom onset by high titers of BoDV-1 IgG in CSF and serum."
+        }
+      ]
+    },
+    {
+      "text": "Brain samples reveal lymphocytic sclerosing panencephalitis with microglial and astrocyte activation. Definitive diagnosis requires specific detection of the virus, most commonly facilitated by immunohistochemistry.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Brain samples reveal lymphocytic sclerosing panencephalitis with microglial and astrocyte activation mimicking vasculitis."
+        },
+        {
+          "src": "S4",
+          "quote": "Definitive diagnosis requires specific detection of BoDV-1, most commonly facilitated by immunohistochemistry."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Brain samples can show a pattern that mimics vasculitis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Brain samples reveal lymphocytic sclerosing panencephalitis with microglial and astrocyte activation mimicking vasculitis."
+        }
+      ],
+      "name": "Vasculitis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Favipiravir is an antiviral agent used off-label for this condition. It has been shown to be effective against the virus in laboratory tests, but in other cases where it was given early, it could not stop the disease from progressing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "off-label use of the antiviral agent favipiravir is suggested due to its proven in vitro efficacy."
+        },
+        {
+          "src": "S2",
+          "quote": "However, in other cases, where favipiravir was administered early after symptom onset, disease progression and death could not be halted."
+        }
+      ],
+      "name": "Favipiravir",
+      "use": "Antiviral treatment",
+      "watch": "May not halt disease progression or death.",
+      "standing": "In use"
+    },
+    {
+      "text": "Corticosteroids are used as an immunomodulatory approach. In one case, high-dose steroids were used, but the patient's condition still worsened.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Immunomodulatory approaches with corticosteroids, immunoglobulins, and plasmapheresis have also been applied."
+        },
+        {
+          "src": "S2",
+          "quote": "Despite high-dose steroids, the clinical condition of the patient slowly worsened."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Immunomodulatory treatment",
+      "watch": "May not prevent clinical worsening.",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravenous immunoglobulins (IVIG) are used as an immunomodulatory approach. In one case, they were given after high-dose steroids, leading to improved alertness.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Immunomodulatory approaches with corticosteroids, immunoglobulins, and plasmapheresis have also been applied."
+        },
+        {
+          "src": "S2",
+          "quote": "High-dose methylprednisolone pulse therapy over 5 days was initiated followed by intravenous immunoglobulins, resulting in improved vigilance and enabling extubation."
+        }
+      ],
+      "name": "Intravenous immunoglobulins",
+      "use": "Immunomodulatory treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Plasmapheresis is a procedure used as an immunomodulatory approach.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Immunomodulatory approaches with corticosteroids, immunoglobulins, and plasmapheresis have also been applied."
+        }
+      ],
+      "name": "Plasmapheresis",
+      "use": "Immunomodulatory treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Mycophenolate mofetil (MMF) is an immunosuppressant that was used in one case. It was part of a regimen that led to initial clinical improvement.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We started favipiravir treatment, combined with sustained immunosuppression (mycophenolate mofetil and oral prednisolone)"
+        },
+        {
+          "src": "S2",
+          "quote": "Antiviral treatment with favipiravir and immunosuppression with corticosteroids and MMF led to an initially favorable disease course with clinical improvement"
+        }
+      ],
+      "name": "Mycophenolate mofetil",
+      "use": "Immunosuppressive treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Anakinra is an interleukin-1 inhibitor used to target microglial activation. In one case, it was added to the treatment and led to temporary clinical stabilization.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hence, immunotherapy was augmented with the IL-1 inhibitor anakinra to target microglial activation more specifically"
+        },
+        {
+          "src": "S2",
+          "quote": "Under this regimen, temporary clinical stabilization was observed for the next 6 months."
+        }
+      ],
+      "name": "Anakinra",
+      "use": "Immunotherapy to target microglial activation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cyclophosphamide is an immunosuppressant that was used in one case. The authors question whether escalating to this drug may have allowed the persistent virus to flare up.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "MMF was replaced by cyclophosphamide"
+        },
+        {
+          "src": "S2",
+          "quote": "it warrants critical consideration whether escalation of immunosuppression to cyclophosphamide to halt the slowly progressive course may have enabled persistent BoDV-1 infection to flare up."
+        }
+      ],
+      "name": "Cyclophosphamide",
+      "use": "Immunosuppressive treatment",
+      "watch": "May enable persistent viral infection to flare up.",
+      "standing": "In use"
+    },
+    {
+      "text": "Intrathecal dexamethasone was used in one case as part of an escalated immunosuppressive therapy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Immunosuppressive therapy was escalated with anakinra, cyclophosphamide, and intrathecal dexamethasone, achieving temporary stabilization."
+        }
+      ],
+      "name": "Intrathecal dexamethasone",
+      "use": "Immunosuppressive treatment",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not inherited. It is a zoonotic infection, meaning it is passed from an animal to a human.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S5",
+          "quote": "Zoonotic Borna disease virus 1 (BoDV-1) causes fatal human encephalitis"
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests are being done to confirm or rule out Borna virus encephalitis?",
+        "How quickly can the results of these tests be available?",
+        "What are the next steps if the initial tests are negative but suspicion remains high?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What is the goal of the current treatment plan?",
+        "What are the potential side effects of the medicines being used?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the signs of a relapse or worsening of the condition?",
+        "Are there any support groups or resources for families dealing with this diagnosis?",
+        "How can we help coordinate care between different medical specialists?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact route of human transmission is unknown or at least uncertain.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, transmission events or transmission routes remain unknown or at least uncertain"
+        }
+      ]
+    },
+    {
+      "text": "It is still unclear whether a vaccine can reliably stop both the infection and the illness.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It remains to date questionable, if sterile immunity preventing both, the infection and the disease, can be achieved with sufficient certainty."
+        }
+      ]
+    },
+    {
+      "text": "There are no established treatment recommendations regarding the specific substances and dosages for this condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Treatment recommendations regarding substance and dosage for BoDV-1 encephalitis therapy (or even post-exposure prophylaxis) in humans are lacking."
+        }
+      ]
+    }
+  ]
+}

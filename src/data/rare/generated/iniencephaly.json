@@ -1,0 +1,380 @@
+{
+  "orpha": "63259",
+  "slug": "iniencephaly",
+  "name": "Iniencephaly",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:63259",
+      "url": "https://www.orpha.net/en/disease/detail/63259",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Sahid 2000: Iniencephaly: prenatal diagnosis and management",
+      "url": "https://doi.org/10.1002/(sici)1097-0223(200003)20:3<202::aid-pd782>3.0.co;2-b",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Khatri 2019: Surgical Outcome in an Iniencephaly Survivor: Case Report and Review of the Literature",
+      "url": "https://doi.org/10.1016/j.wneu.2019.05.202",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Agostini 2023: Iniencephaly and long-term survival: a possible association-case report and review of the literature",
+      "url": "https://doi.org/10.1007/s00381-023-06003-1",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Iniencephaly is a rare birth defect of the spine and skull. It causes the head to be fixed backwards and the spine to be open. Most babies are stillborn or do not live long after birth.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Iniencephaly is an extremely rare congenital neural tube defect (NTD) involving the occipital region with rachischisis of the cervicothoracic spine and fixed retroflexion deformity of the head."
+      },
+      {
+        "src": "S3",
+        "quote": "Most affected children are either stillborn or perish within a few hours of delivery."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Iniencephaly is a rare neural tube defect. It involves a hole in the back of the skull, an open spine in the neck, and the head being stuck in a bent-back position.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Iniencephaly is a rare malformation characterized by the triad of occipital bone defect, cervical dysraphism and fixed retroflexion of the fetal head."
+        },
+        {
+          "src": "S3",
+          "quote": "Iniencephaly is an extremely rare congenital neural tube defect (NTD) involving the occipital region with rachischisis of the cervicothoracic spine and fixed retroflexion deformity of the head."
+        }
+      ]
+    },
+    {
+      "text": "The condition is very rare. It affects between 0.1 and 10 out of 10,000 pregnancies. Most babies are stillborn or die within hours of being born. Only a very small number of children have survived for a long time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It affects an estimated 0.1-10 out of 10,000 pregnancies and carries a dismal prognosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Most affected children are either stillborn or perish within a few hours of delivery."
+        },
+        {
+          "src": "S4",
+          "quote": "To date, only five long-term survivors have been reported, with surgical repair attempted in four of them."
+        }
+      ]
+    },
+    {
+      "text": "When found before birth, the condition is usually managed by ending the pregnancy. In places where this is not allowed, doctors may suggest bringing on labour early to make delivery safer for the mother. A small number of babies are born alive and may have surgery to repair the defect.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Because of its almost invariable lethal prognosis, termination of pregnancy is commonplace when this condition is diagnosed before viability."
+        },
+        {
+          "src": "S2",
+          "quote": "We conclude that, in countries were elective abortion is not allowed, women carrying an iniencephalic fetus may benefit from preterm induction of labour in order to avoid labour dystocia, maternal trauma during delivery and the risks of a Caesarean section."
+        },
+        {
+          "src": "S3",
+          "quote": "Surgical repair may be attempted in the lucky few survivors after a thorough evaluation of the anomaly."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It affects an estimated 0.1-10 out of 10,000 pregnancies and carries a dismal prognosis."
+        }
+      ],
+      "value": "0.1-10 in 10,000 pregnancies"
+    },
+    {
+      "text": "What it is",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Iniencephaly is a rare malformation characterized by the triad of occipital bone defect, cervical dysraphism and fixed retroflexion of the fetal head."
+        }
+      ],
+      "value": "A severe birth defect of the spine and skull"
+    },
+    {
+      "text": "How it is found",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In this report we describe eight cases of iniencephaly prenatally diagnosed by ultrasound between 18 and 28 weeks of gestation"
+        }
+      ],
+      "value": "Found on a pregnancy scan in one small group"
+    },
+    {
+      "text": "Long-term survival",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "To date, only five long-term survivors have been reported, with surgical repair attempted in four of them."
+        }
+      ],
+      "value": "Only five long-term survivors reported"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The spine and skull do not close properly while the baby is growing in the womb.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Iniencephaly is a rare malformation characterized by the triad of occipital bone defect, cervical dysraphism and fixed retroflexion of the fetal head."
+        }
+      ]
+    },
+    {
+      "text": "This leaves a hole in the back of the skull and an open section of the spine in the neck and upper back.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Iniencephaly is an extremely rare congenital neural tube defect (NTD) involving the occipital region with rachischisis of the cervicothoracic spine and fixed retroflexion deformity of the head."
+        }
+      ]
+    },
+    {
+      "text": "The head becomes fixed in a bent-back position.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Iniencephaly is a rare malformation characterized by the triad of occipital bone defect, cervical dysraphism and fixed retroflexion of the fetal head."
+        }
+      ]
+    },
+    {
+      "text": "Other parts of the body may also be affected.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Iniencephaly is a rare, complex, and severe form of neural tube defect (NTD), usually associated with wide systemic involvement and poor prognosis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can be seen on a pregnancy scan between 18 and 28 weeks.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In this report we describe eight cases of iniencephaly prenatally diagnosed by ultrasound between 18 and 28 weeks of gestation"
+        }
+      ],
+      "age": "Pregnancy",
+      "title": "Before birth"
+    },
+    {
+      "text": "Most babies are stillborn or do not live long after being born.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most affected children are either stillborn or perish within a few hours of delivery."
+        }
+      ],
+      "age": "Birth",
+      "title": "At birth"
+    },
+    {
+      "text": "A very small number of children survive for a long time. They may have surgery to repair the defect.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "To date, only five long-term survivors have been reported, with surgical repair attempted in four of them."
+        }
+      ],
+      "age": "Childhood",
+      "title": "After birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "There is a hole in the back of the skull and an open section of the spine in the neck. The head is fixed in a bent-back position.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Iniencephaly is a rare malformation characterized by the triad of occipital bone defect, cervical dysraphism and fixed retroflexion of the fetal head."
+        }
+      ],
+      "part": "Skull and spine",
+      "name": "Skull and spine"
+    },
+    {
+      "text": "In one report, a child had a soft swelling at the back of the head.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A 4-year-old girl presented with soft, fluctuant swelling in the suboccipital region and was subsequently diagnosed with iniencephaly."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Other organs may also be affected.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Iniencephaly is a rare, complex, and severe form of neural tube defect (NTD), usually associated with wide systemic involvement and poor prognosis."
+        }
+      ],
+      "part": "Other parts",
+      "name": "Other parts"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "In one report, the condition was found on a pregnancy scan between 18 and 28 weeks of pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In this report we describe eight cases of iniencephaly prenatally diagnosed by ultrasound between 18 and 28 weeks of gestation"
+        }
+      ]
+    },
+    {
+      "text": "A test to check the baby's genes is sometimes done. In one small group of babies, the genes were normal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prenatal karyotyping was performed in seven cases, revealing a normal complement in all fetuses."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "When the condition is found before the baby can live outside the womb, ending the pregnancy is a common choice.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Because of its almost invariable lethal prognosis, termination of pregnancy is commonplace when this condition is diagnosed before viability."
+        }
+      ],
+      "name": "Ending the pregnancy",
+      "use": "When found before birth",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In places where ending the pregnancy is not allowed, doctors may suggest bringing on labour early to make delivery safer for the mother.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We conclude that, in countries were elective abortion is not allowed, women carrying an iniencephalic fetus may benefit from preterm induction of labour in order to avoid labour dystocia, maternal trauma during delivery and the risks of a Caesarean section."
+        }
+      ],
+      "name": "Bringing on labour early",
+      "use": "To make delivery safer for the mother",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A small number of babies who are born alive may have surgery to repair the defect. This has been tried in a few children who have survived for a long time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Surgical repair may be attempted in the lucky few survivors after a thorough evaluation of the anomaly."
+        },
+        {
+          "src": "S4",
+          "quote": "To date, only five long-term survivors have been reported, with surgical repair attempted in four of them."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To repair the defect in babies who are born alive",
+      "watch": "Only a very small number of children have survived long enough to have this.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not usually passed from parent to child in a simple way. It is thought to be caused by a mix of genes and other factors.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial, Not applicable."
+        }
+      ],
+      "q": "Is it passed down in the family?"
+    },
+    {
+      "text": "In one small group of babies, a blood test to check the genes showed they were normal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prenatal karyotyping was performed in seven cases, revealing a normal complement in all fetuses."
+        }
+      ],
+      "q": "What do the genes show?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Before birth",
+      "qs": [
+        "What does the scan show about the baby's spine and skull?",
+        "What are the options for managing the pregnancy?",
+        "What support is available for us as a family?"
+      ]
+    },
+    {
+      "when": "At birth",
+      "qs": [
+        "What can we expect in the hours after birth?",
+        "What comfort care is available for our baby?",
+        "How can we say goodbye if we need to?"
+      ]
+    },
+    {
+      "when": "After birth",
+      "qs": [
+        "What are the chances of our baby surviving?",
+        "What surgery might be possible if our baby survives?",
+        "What long-term care would our baby need?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "No clear differences in the body's structure have been found between babies who survive for a long time and others.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although no distinctive anatomic differences have been prior identified between long-term survivors and other patients, some variations emerged to occur, regarding age of presentation, the extension of the CNS malformation, the systemic involvement, and the surgical procedures offered."
+        }
+      ]
+    },
+    {
+      "text": "More research is needed to better understand this condition and why some people survive.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although the authors shed some light on the topic, further studies are warranted to better define this rare and complex disease, and survival."
+        }
+      ]
+    }
+  ]
+}

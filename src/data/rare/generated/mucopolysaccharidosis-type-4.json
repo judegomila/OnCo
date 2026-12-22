@@ -1,0 +1,470 @@
+{
+  "orpha": "582",
+  "slug": "mucopolysaccharidosis-type-4",
+  "name": "Mucopolysaccharidosis type 4",
+  "synonyms": [
+    "MPS4",
+    "MPSIV",
+    "Morquio disease",
+    "Mucopolysaccharidosis type IV"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:582",
+      "url": "https://www.orpha.net/en/disease/detail/582",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Gómez-González 2020: Pediatric Dental Management of an Uncommon Case of Mucopolysaccharidosis Type IV A (Morquio A Syndrome): A Case Report of a Three-Year Follow-Up",
+      "url": "https://doi.org/10.1155/2020/2565486",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Padash 2023: A pictorial review of the radiographic skeletal findings in Morquio syndrome (mucopolysaccharidosis type IV)",
+      "url": "https://doi.org/10.1007/s00247-022-05585-3",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Peene 2026: Surgery for craniocervical instability and spinal cord compression in children with Mucopolysaccharidosis type IV: A systematic review",
+      "url": "https://doi.org/10.1016/j.bas.2026.106658",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Applegarth 1987: Morquio disease presenting as hydrops fetalis and enzyme analysis of chorionic villus tissue in a subsequent pregnancy",
+      "url": "https://doi.org/10.3109/15513818709161423",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Mohammed 2026: GALNS gene variants and clinical severity in pediatric mucopolysaccharidosis type IV: A retrospective cohort study from Duhok, Iraq",
+      "url": "https://doi.org/10.14715/cmb/2026.72.5.8",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "Genç 2026: Two-year follow-up of musculoskeletal outcomes and quality of life in patients with mucopolysaccharidosis type IV and VI",
+      "url": "https://doi.org/10.1515/jpem-2025-0665",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Mucopolysaccharidosis type 4 is a rare inherited condition where certain sugars build up in the body's cells. This causes bone and joint problems, short stature, and can affect the heart, lungs, and spine.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Mucopolysaccharidosis type 4. ORPHA:582. Also called: MPS4; MPSIV; Morquio disease; Mucopolysaccharidosis type IV."
+      },
+      {
+        "src": "S3",
+        "quote": "Morquio syndrome, also known as Morquio-Brailsford syndrome or mucopolysaccharidosis type IV (MPS IV), is a subgroup of mucopolysaccharidosis. It is an autosomal recessive lysosomal storage disorder."
+      },
+      {
+        "src": "S2",
+        "quote": "MAS is typically featured by the presence of the notorious short neck and trunk, prominent forehead, cervical spinal deformities with cord and medullary compression, general osteoporosis, lungs/heart dysfunction, pectus carinatum (malformation of the chest characterized by a protrusion of the sternum and ribs), muscle weakness, kyphoscoliosis, flat feet and knock-knees (or genua valga , a condition in which the legs curve inward and the feet are apart when the knees are touching), and frequent falls associated to an abnormal gait."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Mucopolysaccharidosis type 4 (MPS IV), also known as Morquio syndrome, is a rare autosomal recessive lysosomal storage disorder. It is caused by a deficiency in the enzyme N-acetylgalactosamine-6-sulfate sulfatase (in type A) or beta-galactosidase (in type B), leading to the accumulation of glycosaminoglycans in tissues.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In MPS IVA, a deficiency in N-acetylgalactosamine-6-sulfate sulfatase interrupts the normal metabolic pathway of degrading glycosaminoglycans. Accumulated undigested glycosaminoglycans in the tissue and bones result in complications leading to severe skeletal deformity. In MPS IVB, a deficiency in beta-galactosidase results in a milder phenotype than in MPS IVA."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The condition primarily affects the skeletal system, causing a pattern of bone changes known as dysostosis multiplex. Common features include short stature, joint hypermobility, and specific spinal deformities such as odontoid hypoplasia and vertebral deformity. Unlike many other mucopolysaccharidoses, children with MPS IV usually have normal intelligence.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The characteristic radiologic findings in MPS IV, such as paddle-shaped ribs, odontoid hypoplasia, vertebral deformity, metaphyseal and epiphyseal bone dysplasia, and steep acetabula, are encompassed in the term \"dysostosis multiplex,\" which is a common feature among other types of MPS and storage disorders."
+        },
+        {
+          "src": "S2",
+          "quote": "Unlike other MPS, affected children usually exhibit normal intelligence."
+        },
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint hypermobility: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Pressure on the spinal cord and blocked breathing passages are the most dangerous issues. Teeth and mouth problems are also common, including thin, porous enamel and loss of dental structure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Myelopathy due to spinal cord compression and respiratory airway obstruction are the most critical complications related to mortality and morbidity."
+        },
+        {
+          "src": "S2",
+          "quote": "The most common orofacial anomalies are a short nose and broad mouth; unerupted, malposition, and spaced permanent teeth; abnormally thin and porous enamel and loss of dental structure; anterior open bite associated to macroglossia; and flattened condyle."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is typically based on clinical examination, skeletal radiographs, and tests in blood cells or fibroblasts. It can also involve measuring keratan sulfate in urine, enzyme activity testing, skin biopsy, and genetic analysis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis is typically based on clinical examination, skeletal radiographs, and histochemical tests in blood cells or fibroblasts."
+        },
+        {
+          "src": "S2",
+          "quote": "The diagnosis of MAS is carried out through raised urinary levels of keratan sulfate, GALNS activity testing, skin biopsy, leucocyte and fibroblast cultures, genetic analysis, and distinctive radiographic features."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Prevalence at birth in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Intelligence",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Unlike other MPS, affected children usually exhibit normal intelligence."
+        }
+      ],
+      "value": "Usually normal"
+    },
+    {
+      "text": "Most critical complications",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Myelopathy due to spinal cord compression and respiratory airway obstruction are the most critical complications related to mortality and morbidity."
+        }
+      ],
+      "value": "Spinal cord compression and airway obstruction"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A shortage of a specific enzyme in the body's cells interrupts the normal breakdown of certain sugars.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In MPS IVA, a deficiency in N-acetylgalactosamine-6-sulfate sulfatase interrupts the normal metabolic pathway of degrading glycosaminoglycans."
+        }
+      ]
+    },
+    {
+      "text": "Certain sugars called glycosaminoglycans build up in tissues and bones.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Accumulated undigested glycosaminoglycans in the tissue and bones result in complications leading to severe skeletal deformity."
+        }
+      ]
+    },
+    {
+      "text": "This buildup interferes with the normal function of cartilage, bone, and ligaments.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Specifically, the MPS type IV A or Morquio A syndrome (MAS) consists in the intralysosomal accumulation of two GAGs, keratan sulfate, and chondroitin-6-sulfate, interfering with the chondrocyte function in cartilage, bone, and ligaments"
+        }
+      ]
+    },
+    {
+      "text": "Over time, this leads to bone deformities, joint problems, and short stature.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "MAS is typically featured by the presence of the notorious short neck and trunk, prominent forehead, cervical spinal deformities with cord and medullary compression, general osteoporosis, lungs/heart dysfunction, pectus carinatum (malformation of the chest characterized by a protrusion of the sternum and ribs), muscle weakness, kyphoscoliosis, flat feet and knock-knees (or genua valga , a condition in which the legs curve inward and the feet are apart when the knees are touching), and frequent falls associated to an abnormal gait."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset is typically in infancy or childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy."
+        }
+      ],
+      "age": "Infancy or Childhood",
+      "title": "Early onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skeletal system is most commonly affected, with issues like short stature, joint hypermobility, and spinal deformities.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint hypermobility: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skeletal system",
+      "name": "Bones and joints"
+    },
+    {
+      "text": "The spine can develop spinal cord compression, which is a serious complication.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Myelopathy due to spinal cord compression and respiratory airway obstruction are the most critical complications related to mortality and morbidity."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spinal cord"
+    },
+    {
+      "text": "The heart can be affected, with abnormal heart valves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal heart valve morphology: Frequent (79-30%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Cardiovascular"
+    },
+    {
+      "text": "The eyes can develop corneal opacity, and hearing impairment is very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Corneal opacity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Eyes and Ears",
+      "name": "Senses"
+    },
+    {
+      "text": "The teeth and mouth can show enamel defects, caries, and other dental anomalies.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Carious teeth: Frequent (79-30%). Abnormality of dental enamel: Frequent (79-30%)."
+        }
+      ],
+      "part": "Mouth and Teeth",
+      "name": "Dental"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is typically based on clinical examination, skeletal radiographs, and tests in blood cells or fibroblasts. It can also involve measuring keratan sulfate in urine, enzyme activity testing, skin biopsy, and genetic analysis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis is typically based on clinical examination, skeletal radiographs, and histochemical tests in blood cells or fibroblasts."
+        },
+        {
+          "src": "S2",
+          "quote": "The diagnosis of MAS is carried out through raised urinary levels of keratan sulfate, GALNS activity testing, skin biopsy, leucocyte and fibroblast cultures, genetic analysis, and distinctive radiographic features."
+        }
+      ]
+    },
+    {
+      "text": "Radiological findings can overlap with other disorders, making diagnosis challenging.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The variety of clinical features, as well as overlapping of radiological findings with other disorders, make diagnosis challenging, and delays in diagnosis and treatment may lead to critical complications."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "MPS IV can be hard to diagnose because its signs and X-ray results can look like those of other similar conditions. This can delay treatment, which may lead to serious complications.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The variety of clinical features, as well as overlapping of radiological findings with other disorders, make diagnosis challenging, and delays in diagnosis and treatment may lead to critical complications."
+        }
+      ],
+      "name": "Other mucopolysaccharidoses"
+    },
+    {
+      "text": "The tooth problems in MPS IV A can look like a type of enamel defect called amelogenesis imperfecta. However, amelogenesis imperfecta does not cause the bone problems seen in MPS IV.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These manifestations are consistent between the studies and are helpful for performing a differential oral diagnosis with other similar disorders, for example, hypoplastic forms of amelogenesis imperfecta (AI), in which dental characteristics notoriously resemble those observed in MAS patients; however, AI lacks skeletal problems."
+        }
+      ],
+      "name": "Amelogenesis imperfecta"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Hematopoietic stem cell transplantation is sometimes used for more severe cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "for more severe cases, the hematopoietic stem cell transplantation is sometimes used."
+        }
+      ],
+      "name": "Hematopoietic stem cell transplantation",
+      "use": "For more severe cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery may be needed to treat craniocervical instability and spinal cord compression.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Mucopolysaccharidosis type IV (MPS IV) often leads to instability and spinal cord compression at the craniocervical junction in children, confronting surgeons with technical challenges associated with young age."
+        }
+      ],
+      "name": "Craniocervical junction surgery",
+      "use": "To treat instability and spinal cord compression",
+      "watch": "Technical challenges associated with young age.",
+      "standing": "In use"
+    },
+    {
+      "text": "Dental management includes preventive care, restorative treatments, and orthodontic diagnosis to address enamel defects and other oral issues.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The restorative treatment consisted of the placement of preformed metallic crowns on all primary molars."
+        },
+        {
+          "src": "S2",
+          "quote": "Additionally, a preventive program was initiated and supervised."
+        },
+        {
+          "src": "S2",
+          "quote": "Then, the orthodontic clinical and cephalometric diagnosis (Figures and ) was carried out, determining the presence of a pseudo-class III malocclusion."
+        }
+      ],
+      "name": "Dental management",
+      "use": "To manage oral and dental issues",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "MPS IV is passed down in a way called autosomal recessive. This means a child needs to inherit two faulty copies of the gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Carrier detection is possible for Morquio A syndrome, as parents of affected children may have decreased levels of the enzyme in their cells.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The parents had decreased levels of N-acetyl galactosamine-6-sulphate sulphatase in cultured skin fibroblasts indicating that carrier detection is possible for Morquio A syndrome."
+        }
+      ],
+      "q": "Can parents be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with MPS IV usually have normal intelligence.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Unlike other MPS, affected children usually exhibit normal intelligence."
+        }
+      ],
+      "title": "Cognition"
+    },
+    {
+      "text": "Musculoskeletal abnormalities can negatively affect the patient's quality of life.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Musculoskeletal abnormalities are common to mucopolysaccharidoses (MPS) and can negatively affect the patient's quality of life."
+        }
+      ],
+      "title": "Quality of life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific tests confirm the diagnosis?",
+        "How often should we monitor for spinal cord compression?",
+        "What are the signs of respiratory airway obstruction?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Is enzyme replacement therapy suitable for my child?",
+        "What are the risks and benefits of stem cell transplantation?",
+        "When might surgery be needed for the spine?"
+      ]
+    },
+    {
+      "when": "Daily Life",
+      "qs": [
+        "How can we support my child's dental health?",
+        "What physical activities are safe for my child?",
+        "How can we manage my child's quality of life?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood how specific changes in the GALNS gene affect how severe the disease is.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The disease exhibits substantial clinical heterogeneity, and the relationship between specific GALNS variants and disease severity remains incompletely understood."
+        }
+      ]
+    }
+  ]
+}

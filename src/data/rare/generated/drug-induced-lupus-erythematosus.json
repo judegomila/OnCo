@@ -1,0 +1,484 @@
+{
+  "orpha": "231111",
+  "slug": "drug-induced-lupus-erythematosus",
+  "name": "Drug-induced lupus erythematosus",
+  "synonyms": [
+    "DILE"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:231111",
+      "url": "https://www.orpha.net/en/disease/detail/231111",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Chang 2011: Drug-induced lupus erythematosus: incidence, management and prevention",
+      "url": "https://doi.org/10.2165/11588500-000000000-00000",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "He 2018: Drug-induced lupus erythematosus: an update on drugs and mechanisms",
+      "url": "https://doi.org/10.1097/bor.0000000000000522",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Bataille 2021: Cutaneous drug-induced lupus erythematosus: Clinical and immunological characteristics and update on new associated drugs",
+      "url": "https://doi.org/10.1016/j.annder.2021.02.006",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Lomicová 2017: A case of lupus-like syndrome in a patient receiving adalimumab and a brief review of the literature on drug-induced lupus erythematosus",
+      "url": "https://doi.org/10.1111/jcpt.12506",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Kaya 2024: Drug-induced lupus erythematosus in childhood: Case-based review",
+      "url": "https://doi.org/10.1177/09612033241245078",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Drug-induced lupus erythematosus is a lupus-like condition caused by taking certain medicines. Symptoms usually improve once the responsible drug is stopped.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Resolution of symptoms generally occurs after cessation of the drug."
+      },
+      {
+        "src": "S6",
+        "quote": "Drug-induced lupus erythematosus (DILE) is the development of lupus-like syndrome following a drug exposure."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Drug-induced lupus erythematosus (DILE) is a lupus-like syndrome that develops after exposure to certain medications. It can present as a systemic form or as a cutaneous form primarily affecting the skin. Standardized diagnostic criteria have not yet been established.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical features and laboratory findings of TNFα inhibitor-induced lupus are different from that of traditional drug-induced lupus or idiopathic lupus, and standardized criteria for the diagnosis of drug-induced lupus have not been established."
+        },
+        {
+          "src": "S4",
+          "quote": "Cutaneous drug-induced lupus erythematosus (CDILE) is a lupus-like syndrome related to drug exposure which typically resolves after drug discontinuation. It can present as a systemic or a sole cutaneous form and different drugs may be associated with each form."
+        }
+      ]
+    },
+    {
+      "text": "The list of drugs associated with DILE is expanding. Historically, procainamide and hydralazine carried the highest risk, while newer biological agents such as tumour necrosis factor (TNF) inhibitors and interferons are now commonly implicated. Proton pump inhibitors and checkpoint inhibitors have emerged as causes of cutaneous DILE in recent years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early reports suggested that procainamide and hydralazine were associated with the highest risk of developing lupus, quinidine with a moderate risk and all other drugs were considered low or very low risk. More recently, drug-induced lupus has been associated with the use of the newer biological modulators such as tumour necrosis factor (TNF)-α inhibitors and interferons."
+        },
+        {
+          "src": "S4",
+          "quote": "Among 109 drugs reported to induce CDILE in 472 patients, we identified anti-TNFα, proton-pump inhibitors, antineoplastic drugs, and, in particular, checkpoint inhibitors, as emerging drugs in CDILE."
+        }
+      ]
+    },
+    {
+      "text": "To diagnose drug-induced lupus, a doctor must see a clear link between starting a drug and the symptoms appearing. In the usual type, the person must not have had lupus before. Symptoms usually get better after the drug is stopped. In children, a full list of all medicines taken is very important, as this condition may be more common than expected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis of drug-induced lupus requires identification of a temporal relationship between drug administration and symptom development, and in traditional drug-induced lupus there must be no pre-existing lupus. Resolution of symptoms generally occurs after cessation of the drug."
+        },
+        {
+          "src": "S6",
+          "quote": "For children presenting with SLE features, proper drug history is crucial since DILE may be more frequent than anticipated. An association of the relevant drug with the symptoms, and resolution of symptoms on drug withdrawal provides evidence for the diagnosis of DILE."
+        }
+      ]
+    },
+    {
+      "text": "Most published evidence comes from case reports and small case series, and larger studies are needed to better understand the condition. Enhanced neutrophil extracellular trap formation has been proposed as a new mechanism for procainamide and hydralazine-induced DILE.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most of the published studies are cases reports or small case series, and further larger studies as well as the development of validated classification criteria are needed to better understand and characterize their implication in CDILE."
+        },
+        {
+          "src": "S3",
+          "quote": "Enhanced neutrophil extracellular trap (NET) formation induced by procainamide and hydralazine could be a new mechanism contributing to the pathogenesis of DILE."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Symptoms usually resolve after the responsible drug is stopped.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Resolution of symptoms generally occurs after cessation of the drug."
+        }
+      ],
+      "value": "Resolution after drug withdrawal"
+    },
+    {
+      "text": "Antinuclear antibody (ANA) positivity is very frequent, reported in 93.5% of children in one review.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Antinuclear antibody (ANA) was positive in 93.5% of patients and anti-histone antibodies were detected in 72.2% of the patients."
+        }
+      ],
+      "value": "93.5% ANA positive"
+    },
+    {
+      "text": "The most common symptoms in children were fever, joint pain, rash, and arthritis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Fever ( n = 33), arthralgia ( n = 31), rash ( n = 30), and arthritis ( n = 29) were the most common clinical manifestations."
+        }
+      ],
+      "value": "Fever, joint pain, rash, arthritis"
+    },
+    {
+      "text": "The list of implicated drugs is expanding, with newer biological agents and proton pump inhibitors now commonly reported.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The list of drugs implicated in triggering DILE is expanding as new drugs with novel mechanisms of action are being developed."
+        },
+        {
+          "src": "S3",
+          "quote": "A large number of proton pump inhibitor (PPI)-induced subacute cutaneous lupus erythematosus cases have been reported, suggesting a shift over time in the spectrum of drugs implicated in DILE."
+        },
+        {
+          "src": "S3",
+          "quote": "Antitumor necrosis factor (anti-TNF) drugs were the most frequently (41.7%) reported to introduce systemic DILE in these cases."
+        }
+      ],
+      "value": "Expanding drug list"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person takes a medication that can lead to a lupus-like syndrome.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Drug-induced lupus erythematosus (DILE) is the development of lupus-like syndrome following a drug exposure."
+        }
+      ]
+    },
+    {
+      "text": "The generation of autoantibodies has been associated with the use of certain drugs in humans.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The generation of autoantibodies and autoimmune diseases such as systemic lupus erythematosus has been associated with the use of certain drugs in humans."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms appear while the person is taking the drug, and usually improve once the drug is stopped.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis of drug-induced lupus requires identification of a temporal relationship between drug administration and symptom development, and in traditional drug-induced lupus there must be no pre-existing lupus. Resolution of symptoms generally occurs after cessation of the drug."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Drug-induced lupus can happen at any age, including in children.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    },
+    {
+      "text": "In children, this condition has been reported with drugs such as ethosuximide, minocycline, topiramate, doxycycline, and etanercept. Symptoms usually go away after the drug is stopped.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We report four children (three girls and one boy) who developed DILE associated with the use of topiramate, doxycycline, etanercept, and ethosuximide. Three of them were positive for anti-histone antibodies. In all patients, the drug was discontinued and symptoms resolved completely."
+        },
+        {
+          "src": "S6",
+          "quote": "In the evaluation of 65 patients (our 4 patients and 61 patients from the literature), the most frequently reported drugs associated with DILE were ethosuximide ( n = 13) and minocycline ( n = 12)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Rash, including malar rash, and petechiae (small red or purple spots) can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Malar rash: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Petechiae: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Joint pain (arthralgia) is common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Arthralgia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "Pericarditis (inflammation around the heart) and pericardial effusion (fluid around the heart) can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pericardial effusion: Very frequent (99-80%). Pericarditis: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "A low red blood cell count, a low platelet count, or a heart rhythm finding called a prolonged QTc interval may occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Thrombocytopenia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anemia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Prolonged QTc interval: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    },
+    {
+      "text": "Blood in the urine (haematuria) and increased blood urea nitrogen can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hematuria: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Increased blood urea nitrogen: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Muscle pain (myalgia) and elevated creatine kinase (a muscle enzyme) can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Elevated circulating creatine kinase concentration: Very frequent (99-80%). Myalgia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis needs a clear link between starting the drug and the symptoms, and in the usual type, the person must not have had lupus before.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis of drug-induced lupus requires identification of a temporal relationship between drug administration and symptom development, and in traditional drug-induced lupus there must be no pre-existing lupus."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests often show antinuclear antibody (ANA) positivity and anti-histone antibodies. In one review of 65 children, ANA was positive in 93.5% and anti-histone antibodies in 72.2%.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In the evaluation of 65 patients (our 4 patients and 61 patients from the literature), the most frequently reported drugs associated with DILE were ethosuximide ( n = 13) and minocycline ( n = 12). Fever ( n = 33), arthralgia ( n = 31), rash ( n = 30), and arthritis ( n = 29) were the most common clinical manifestations. Antinuclear antibody (ANA) was positive in 93.5% of patients and anti-histone antibodies were detected in 72.2% of the patients."
+        }
+      ]
+    },
+    {
+      "text": "Resolution of symptoms after stopping the drug supports the diagnosis. A thorough drug history is important, especially in children.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "An association of the relevant drug with the symptoms, and resolution of symptoms on drug withdrawal provides evidence for the diagnosis of DILE."
+        },
+        {
+          "src": "S6",
+          "quote": "For children presenting with SLE features, proper drug history is crucial since DILE may be more frequent than anticipated."
+        }
+      ]
+    },
+    {
+      "text": "Standardized diagnostic criteria have not been established.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical features and laboratory findings of TNFα inhibitor-induced lupus are different from that of traditional drug-induced lupus or idiopathic lupus, and standardized criteria for the diagnosis of drug-induced lupus have not been established."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Drug-induced lupus usually gets better after the drug is stopped.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Resolution of symptoms generally occurs after cessation of the drug."
+        }
+      ],
+      "name": "Idiopathic systemic lupus erythematosus"
+    },
+    {
+      "text": "Lupus caused by TNF inhibitors looks different from both the usual drug-induced type and the usual type of lupus.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Anti-TNF therapies have been found to be associated with a lupus-like syndrome, which is clinically distinct from classical drug-induced as well as idiopathic lupus erythematosus."
+        }
+      ],
+      "name": "TNF inhibitor-induced lupus"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Symptoms generally resolve after the drug is discontinued.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Resolution of symptoms generally occurs after cessation of the drug."
+        }
+      ],
+      "name": "Drug withdrawal",
+      "use": "Treatment for DILE",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Corticosteroids were started in 53.3% of children in one review, and improvement was achieved in 92.0% of patients overall.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In the evaluation of 65 patients (our 4 patients and 61 patients from the literature), the most frequently reported drugs associated with DILE were ethosuximide ( n = 13) and minocycline ( n = 12). Fever ( n = 33), arthralgia ( n = 31), rash ( n = 30), and arthritis ( n = 29) were the most common clinical manifestations. Antinuclear antibody (ANA) was positive in 93.5% of patients and anti-histone antibodies were detected in 72.2% of the patients. As for treatment, the responsible drug was discontinued in all patients, and corticosteroids were initiated in 53.3%. Improvement was achieved in 92.0% of patients."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Used in some children with DILE",
+      "watch": "Evidence comes from a small review of 65 children.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Drug-induced lupus is not passed down in families.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A thorough drug history is important in children, because drug-induced lupus may be more frequent than expected.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "For children presenting with SLE features, proper drug history is crucial since DILE may be more frequent than anticipated."
+        }
+      ],
+      "title": "Medication history"
+    },
+    {
+      "text": "Symptoms usually get better after the drug is stopped, so people with this condition can expect to recover once the responsible medicine is withdrawn.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Resolution of symptoms generally occurs after cessation of the drug."
+        }
+      ],
+      "title": "Recovery"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "Could any of my current medicines be causing these symptoms?",
+        "Do I need blood tests to check for lupus-related antibodies?",
+        "How can we tell if this is drug-induced lupus rather than another condition?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Which medicine do you think is most likely to be the cause?",
+        "What should I expect after the medicine is stopped?",
+        "Do I need any other treatment while I recover?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "Should I avoid this medicine in the future?",
+        "Are there other medicines I should be careful about?",
+        "When should I come back for a check-up?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact reasons why drug-induced lupus happens may vary depending on the drug or the person.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The mechanism(s) responsible for the development of drug-induced lupus may vary depending on the drug or even on the patient."
+        }
+      ]
+    },
+    {
+      "text": "Standard rules for diagnosing drug-induced lupus have not been set yet.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "standardized criteria for the diagnosis of drug-induced lupus have not been established."
+        }
+      ]
+    },
+    {
+      "text": "Larger studies are needed to better understand the role of newer drugs in drug-induced lupus.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most of the published studies are cases reports or small case series, and further larger studies as well as the development of validated classification criteria are needed to better understand and characterize their implication in CDILE."
+        }
+      ]
+    }
+  ]
+}

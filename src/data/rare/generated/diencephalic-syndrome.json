@@ -1,0 +1,896 @@
+{
+  "orpha": "1672",
+  "slug": "diencephalic-syndrome",
+  "name": "Diencephalic syndrome",
+  "synonyms": [
+    "Diencephalic cachexia",
+    "Diencephalic syndrome of childhood",
+    "Diencephalic syndrome of emaciation",
+    "Russell diencephalic cachexia",
+    "Russell syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1672",
+      "url": "https://www.orpha.net/en/disease/detail/1672",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Wagner 2018: Targeted therapy for infants with diencephalic syndrome: A case report and review of management strategies",
+      "url": "https://doi.org/10.1002/pbc.26917",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Satyarthee 2018: Diencephalic Syndrome as Presentation of Giant Childhood Craniopharyngioma: Management Review",
+      "url": "https://doi.org/10.4103/jpn.jpn_179_17",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Trapani 2022: Diencephalic syndrome in childhood, a challenging cause of failure to thrive: miniseries and literature review",
+      "url": "https://doi.org/10.1186/s13052-022-01316-4",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Klochkova 2017: [A rare case of diencephalic cachexia in an adult female with cranio-pharyngioma]",
+      "url": "https://doi.org/10.17116/neiro201781584-95",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Ruggiero 2026: Diencephalic Syndrome: Clinical Features, Pathophysiology, and Long-Term Outcomes",
+      "url": "https://doi.org/10.3390/children13020165",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Diencephalic syndrome is a rare condition in which a brain tumor in the diencephalic region causes severe weight loss in young children despite adequate caloric intake. It is not inherited and is caused by a malfunctioning hypothalamus.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Diencephalic syndrome (DS) is a rare but potentially lethal cause of failure to thrive (FTT) in young children, not explained by vomiting and diarrhea, decreased caloric intake or other gastrointestinal causes. It is instead secondary to a malfunctioning hypothalamus, caused by a diencephalic tumor (thalamus/hypothalamus and optic chiasm)."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Not applicable."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Diencephalic syndrome is a rare pediatric condition characterized by severe emaciation and failure to thrive despite adequate caloric intake, caused by a tumor in the hypothalamic-chiasmatic region. The condition was first described by Russell and has fewer than 200 reported cases over seven decades. The hallmark is a paradoxical growth pattern where weight falls dramatically while linear growth is preserved.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Diencephalic syndrome (DS) is an uncommon pediatric disorder presenting with severe failure to thrive despite adequate caloric intake and preserved linear growth. First characterized by Russell, this condition predominantly affects infants under 12 months and remains diagnostically challenging."
+        },
+        {
+          "src": "S7",
+          "quote": "The rarity of DS, with fewer than 200 cases reported over seven decades, combined with nonspecific early symptoms, contributes to delayed diagnosis and accumulated irreversible damage."
+        },
+        {
+          "src": "S7",
+          "quote": "Severe wasting with marked subcutaneous fat depletion occurring alongside normal or minimally reduced caloric intake and preserved linear growth velocity defines DS. This paradoxical growth pattern distinguishes the condition from typical failure to thrive."
+        },
+        {
+          "src": "S7",
+          "quote": "DS occurs almost exclusively in association with space-occupying lesions of the hypothalamic–optic chiasm region, predominantly represented by low-grade gliomas."
+        }
+      ]
+    },
+    {
+      "text": "The underlying pathology is predominantly a low-grade glioma, with pilocytic astrocytoma being the most common subtype, accounting for approximately 70-80% of cases. Craniopharyngioma is a rarer cause, representing about 12.5% of cases. The tumors are typically large and involve the anterior hypothalamus, which appears critical for developing the syndrome's characteristic features.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "DS occurs almost exclusively in association with space-occupying lesions of the hypothalamic–optic chiasm region, predominantly represented by low-grade gliomas. Pilocytic astrocytoma constitutes the most common histological subtype, accounting for approximately 70–80% of DS-associated tumors."
+        },
+        {
+          "src": "S4",
+          "quote": "astrocytoma, either pilocytic or pilomyxoid are associated to DS in 83% (73/88) and 20% of these (15/73) were optic gliomas. However, craniopharyngiomas has also been found, although more rarely, accounting for only 12.5% (11/88) of all DS cases."
+        },
+        {
+          "src": "S7",
+          "quote": "Tumors associated with DS typically exhibit substantial volume and involve the anterior hypothalamus. The anterior hypothalamic involvement appears critical in developing the syndrome's characteristic features."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is frequently delayed, with an average delay of approximately 11 months from symptom onset. This delay is attributed to the rarity of the condition, lack of clinician familiarity, and nonspecific early manifestations. The diagnostic delay allows irreversible visual and neurological damage to accumulate.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The average diagnostic delay of approximately 11 months from symptom onset represents a critical window during which irreversible visual and neurological damage accumulates."
+        },
+        {
+          "src": "S7",
+          "quote": "Factors contributing to delayed diagnosis include the rarity of the condition, lack of clinician familiarity, attribution of symptoms to more common diagnoses, and nonspecific early manifestations."
+        },
+        {
+          "src": "S4",
+          "quote": "In the clinical setting of a child with emaciation and FTT, diagnostic delay and misdiagnosis are common."
+        }
+      ]
+    },
+    {
+      "text": "Care needs a team. This includes children’s cancer doctors, brain and spine surgeons, hormone specialists, eye doctors, dietitians, and experts in child development. In many places, the first treatment is chemotherapy. This is especially true for very young children, where doctors want to avoid radiation. A common mix is carboplatin and vincristine. Surgery is usually kept for when medicines are not enough, or when a tissue sample is needed.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Optimal care requires coordination among pediatric oncologists, neurosurgeons, endocrinologists, ophthalmologists, nutritionists, and developmental specialists."
+        },
+        {
+          "src": "S7",
+          "quote": "Chemotherapy has emerged as a first-line therapy, particularly in young children where radiation avoidance represents a priority. Carboplatin–vincristine combinations represent current standard approaches in many centers."
+        },
+        {
+          "src": "S7",
+          "quote": "surgery is generally reserved for cases where medical treatment alone is insufficient or when tissue diagnosis is required."
+        }
+      ]
+    },
+    {
+      "text": "Long-term outcomes show significant morbidity. Visual impairment affects most patients. Endocrine sequelae are frequent, including central hypothyroidism in 60-70% of patients, central precocious puberty in 40-50%, and hypothalamic obesity in 30-50% of long-term survivors.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "While overall survival exceeds 90% at five years, most patients experience significant long-term morbidity including visual impairment, multiple endocrine deficiencies, and hypothalamic obesity."
+        },
+        {
+          "src": "S7",
+          "quote": "Central hypothyroidism represents the most prevalent endocrine complication, occurring in 60–70% of patients in some series."
+        },
+        {
+          "src": "S7",
+          "quote": "Central precocious puberty affects 40–50% of patients in longitudinal follow-up studies."
+        },
+        {
+          "src": "S7",
+          "quote": "Hypothalamic obesity, perhaps the most challenging long-term complication, develops in 30–50% of long-term survivors."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The rarity of DS, with fewer than 200 cases reported over seven decades, combined with nonspecific early symptoms, contributes to delayed diagnosis and accumulated irreversible damage."
+        }
+      ],
+      "value": "Fewer than 200 cases reported over seven decades"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Age distribution shows a marked concentration in early infancy, with approximately 90% presenting before 24 months."
+        }
+      ],
+      "value": "Approximately 90% present before 24 months"
+    },
+    {
+      "text": "Most common tumor type",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Pilocytic astrocytoma constitutes the most common histological subtype, accounting for approximately 70–80% of DS-associated tumors."
+        }
+      ],
+      "value": "Pilocytic astrocytoma (70-80% of cases)"
+    },
+    {
+      "text": "Average diagnostic delay",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The average diagnostic delay of approximately 11 months from symptom onset represents a critical window during which irreversible visual and neurological damage accumulates."
+        }
+      ],
+      "value": "Approximately 11 months"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Rapid weight loss in a child with no evidence of malnutrition or malabsorption should prompt prompt neuroimaging, as delay allows irreversible visual and neurological damage to accumulate.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The average diagnostic delay of approximately 11 months from symptom onset represents a critical window during which irreversible visual and neurological damage accumulates."
+        },
+        {
+          "src": "S4",
+          "quote": "prompt neuroimaging work-up should be performed in a child with FTT with no evidence of malnutrition and/or malabsorption, before appearing of neurological abnormalities, keeping in mind the possibility of DS."
+        }
+      ],
+      "sign": "Rapid weight loss with no evidence of malnutrition or malabsorption"
+    },
+    {
+      "text": "An acute adrenal crisis during physiological stress can be life-threatening in patients with central adrenal insufficiency, which occurs in 20-30% of patients.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Central adrenal insufficiency occurs in 20–30% of patients and requires lifelong glucocorticoid replacement. Recognition proves critical, as an acute adrenal crisis during physiological stress can be life-threatening."
+        }
+      ],
+      "sign": "Signs of adrenal crisis during illness or stress"
+    }
+  ],
+  "how": [
+    {
+      "text": "A tumor develops in the hypothalamic-chiasmatic region of the brain, typically a low-grade glioma.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "DS occurs almost exclusively in association with space-occupying lesions of the hypothalamic–optic chiasm region, predominantly represented by low-grade gliomas."
+        }
+      ]
+    },
+    {
+      "text": "The tumor involves the anterior hypothalamus, which appears critical for developing the syndrome's characteristic features.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Tumors associated with DS typically exhibit substantial volume and involve the anterior hypothalamus. The anterior hypothalamic involvement appears critical in developing the syndrome's characteristic features."
+        }
+      ]
+    },
+    {
+      "text": "This causes a malfunctioning hypothalamus, leading to severe emaciation and loss of subcutaneous fat despite adequate or slightly reduced caloric intake.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is instead secondary to a malfunctioning hypothalamus, caused by a diencephalic tumor (thalamus/hypothalamus and optic chiasm)."
+        },
+        {
+          "src": "S7",
+          "quote": "Severe wasting with marked subcutaneous fat depletion occurring alongside normal or minimally reduced caloric intake and preserved linear growth velocity defines DS."
+        }
+      ]
+    },
+    {
+      "text": "Problems with the eyes and the nerves that carry sight are seen in almost everyone with this disease. These can include eye movements that shake, crossed eyes, and gradual damage to the optic nerve. This can lead to lasting vision problems.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Visual pathway involvement occurs nearly universally, with nystagmus, strabismus, and progressive optic atrophy contributing to long-term visual morbidity."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy (typically under 12 months): Most children present in the first year of life, with a median onset at 6-7 months. The condition predominantly affects infants under 12 months.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "DS typically manifests in the first year of life with profound cachexia, normal or increased appetite, preserved height velocity, and characteristic features including hyperactivity, euphorism, and visual pathway involvement."
+        },
+        {
+          "src": "S7",
+          "quote": "The syndrome occurs almost exclusively in association with hypothalamic–chiasmatic gliomas, typically presenting before 12 months of age with a median onset at 6–7 months."
+        }
+      ],
+      "age": "Infancy (under 12 months)",
+      "title": "Typical presentation"
+    },
+    {
+      "text": "This syndrome usually happens in early childhood. Only a small number of cases have been reported in adults. One rare case was in a 24-year-old woman with a papillary craniopharyngioma.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "DС is typical of early childhood, and only a few cases have been reported in adults."
+        },
+        {
+          "src": "S6",
+          "quote": "We present a rare case of DС in a 24-year-old female with papillary craniopharyngioma."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Rare adult cases"
+    }
+  ],
+  "body": [
+    {
+      "text": "The tumour is in the part of the brain called the hypothalamus and the optic chiasm. The hypothalamus is a small area that controls many body functions. Problems here can cause different hormone changes. These can be present when the disease is first found, or they can appear later.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "DS occurs almost exclusively in association with space-occupying lesions of the hypothalamic–optic chiasm region, predominantly represented by low-grade gliomas."
+        },
+        {
+          "src": "S7",
+          "quote": "Hypothalamic involvement produces diverse endocrine abnormalities at diagnosis or during disease evolution."
+        }
+      ],
+      "part": "Brain",
+      "name": "Hypothalamus and optic chiasm"
+    },
+    {
+      "text": "Body weight and growth: Severe emaciation and loss of subcutaneous fat occur despite adequate caloric intake. Weight-for-age falls below the first percentile in extreme cases. Linear growth is typically preserved, creating a paradoxical growth pattern.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Cachexia can reach extreme degrees, with weight-for-age falling below the first percentile despite documented adequate intake."
+        },
+        {
+          "src": "S7",
+          "quote": "Severe wasting with marked subcutaneous fat depletion occurring alongside normal or minimally reduced caloric intake and preserved linear growth velocity defines DS."
+        }
+      ],
+      "part": "Body",
+      "name": "Weight and growth"
+    },
+    {
+      "text": "Children with this condition are very active, which is surprising because they are very thin. They seem full of energy and like to be with people. They often look happy, which is different from the quiet, unhappy look seen in other causes of poor nutrition. Other signs can include pale skin without low blood counts, low blood sugar, low blood pressure, unstable body temperature, heavy sweating, and changes in sleep and wake times.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Affected children exhibit striking hyperactivity paradoxical to their emaciated state, appearing energetic and socially engaged."
+        },
+        {
+          "src": "S7",
+          "quote": "The euphoric affect contrasts markedly with the withdrawn, apathetic demeanor typical of malnutrition from other causes."
+        },
+        {
+          "src": "S7",
+          "quote": "Additional features include cutaneous pallor without anemia, hypoglycemia, hypotension, temperature instability, excessive sweating, and altered sleep–wake cycles."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Behavior"
+    },
+    {
+      "text": "Hypothalamic involvement leads to multiple endocrine deficiencies. Central hypothyroidism occurs in 60-70% of patients. Growth hormone deficiency develops in 20-40% of survivors. Central precocious puberty affects 40-50% of patients. Central adrenal insufficiency occurs in 20-30% of patients. Central diabetes insipidus develops in approximately 20-35% of patients.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Central hypothyroidism represents the most prevalent endocrine complication, occurring in 60–70% of patients in some series."
+        },
+        {
+          "src": "S7",
+          "quote": "Growth hormone deficiency develops in 20–40% of survivors, though the frequency varies with the treatment modality."
+        },
+        {
+          "src": "S7",
+          "quote": "Central precocious puberty affects 40–50% of patients in longitudinal follow-up studies."
+        },
+        {
+          "src": "S7",
+          "quote": "Central adrenal insufficiency occurs in 20–30% of patients and requires lifelong glucocorticoid replacement."
+        },
+        {
+          "src": "S7",
+          "quote": "Central diabetes insipidus develops in approximately 20–35% of patients."
+        }
+      ],
+      "part": "Endocrine system",
+      "name": "Hormones"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors mainly use the child’s signs and symptoms to make the diagnosis, rather than specific numbers. Key features include: weight for age below the third percentile, or weight loss that crosses two or more main growth lines, even if the child is eating enough. Height growth usually stays normal. The child shows the typical behavior, such as being very active and happy. A brain scan shows a problem in the area where the optic nerves cross the hypothalamus.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The diagnosis of DS relies primarily on clinical criteria rather than specific quantitative thresholds."
+        },
+        {
+          "src": "S7",
+          "quote": "DS is generally characterized by the following: (1) weight-for-age below the third percentile or weight loss crossing two or more major percentile lines despite adequate caloric intake; (2) preserved linear growth velocity (height-for-age typically within normal range); (3) characteristic behavioral features including hyperactivity and euphoric demeanor; and (4) neuroimaging evidence of hypothalamic–chiasmatic pathology."
+        }
+      ]
+    },
+    {
+      "text": "A brain MRI is essential. This should be done with and without contrast dye, and should focus on the hypothalamus, pituitary gland, and the nerves that carry vision. MRI is the best scan for finding and describing the tumour linked to this syndrome. Typical findings are a mass in the hypothalamic-chiasmatic area. On T1 images, it looks dark or the same as normal tissue. On T2 images, it looks bright. It may take up contrast dye to a variable degree.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Brain MRI with and without contrast, including dedicated imaging of the hypothalamic–pituitary region and visual pathways, is essential."
+        },
+        {
+          "src": "S7",
+          "quote": "MRI represents the imaging modality of choice for diagnosing and characterizing DS-associated tumors."
+        },
+        {
+          "src": "S7",
+          "quote": "Typical findings include a hypothalamic–chiasmatic mass demonstrating T1 hypo-intensity or iso-intensity, T2 hyper-intensity, and variable contrast enhancement."
+        }
+      ]
+    },
+    {
+      "text": "An eye examination is needed. This includes checking how well the child can see, testing the visual field, and looking at the back of the eye. Hormone tests are also indicated. These check the thyroid, cortisol, and the growth hormone system. Blood tests should rule out other metabolic and hormone causes.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Ophthalmological examination including visual acuity testing, visual field assessment, and fundoscopy should be performed."
+        },
+        {
+          "src": "S7",
+          "quote": "Endocrine evaluation including thyroid function, cortisol, and growth hormone axis assessment is indicated."
+        },
+        {
+          "src": "S7",
+          "quote": "Laboratory studies should exclude metabolic and endocrine causes."
+        }
+      ]
+    },
+    {
+      "text": "If the MRI shows a mass in the hypothalamic-chiasmatic area that looks like a low-grade glioma, a full scan of the brain and spinal cord is needed. This is to check if the disease has spread. Spread to the membranes around the brain and spinal cord happens in about 16% of babies with this type of tumour and syndrome. The need for a biopsy is decided case by case. In children with neurofibromatosis type 1, a diagnosis based on symptoms and scans, without a tissue sample, may be enough.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "If MRI reveals a hypothalamic–chiasmatic mass lesion consistent with a low-grade glioma, complete neuraxis imaging should be obtained to exclude disseminated disease."
+        },
+        {
+          "src": "S7",
+          "quote": "Leptomeningeal dissemination, while uncommon, occurs in a significant minority of DS cases, with the HIT-LGG-1996 study reporting dissemination in approximately 16% of infants with hypothalamic–chiasmatic glioma and DS."
+        },
+        {
+          "src": "S7",
+          "quote": "The role of biopsy remains individualized. In children with NF1, clinical and radiological diagnosis without tissue confirmation may be appropriate."
+        }
+      ]
+    },
+    {
+      "text": "This condition is often missed. Weight loss in babies is usually caused by tummy problems, not brain tumours. The child may not show signs of being ill, apart from being very thin. They may also seem alert, happy, and outgoing. Signs in the nervous system and eyes can appear late. This can delay the diagnosis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "DS remains a frequently overlooked etiology of infantile failure to thrive. The primary diagnostic difficulty stems from the fact that weight loss in infants typically results from gastrointestinal pathology rather than hypothalamic tumors."
+        },
+        {
+          "src": "S4",
+          "quote": "The physical examination in DS does not usually reveal any signs of underlying chronic or acute illness, out of a state of emaciation. Furthermore, these children may often behave in an alert, happy and outgoing manner."
+        },
+        {
+          "src": "S4",
+          "quote": "Since both neurological and ophthalmological signs may be late, delay in diagnosis is frequently reported."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Other conditions can cause poor growth in babies. These include gastro-oesophageal reflux disease, food allergies, coeliac disease, cystic fibrosis, and metabolic disorders. Features that point to diencephalic syndrome include normal height growth, no tummy symptoms, the typical behaviour, and signs in the nerves and eyes.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The differential diagnosis encompasses numerous conditions presenting with failure to thrive in infancy. Gastroesophageal reflux disease, food allergies, celiac disease, cystic fibrosis, and metabolic disorders warrant consideration."
+        },
+        {
+          "src": "S7",
+          "quote": "Distinguishing features favoring DS include preserved linear growth velocity, absence of gastrointestinal symptoms, characteristic behavioral profile, and presence of neuro-ophthalmological signs."
+        }
+      ],
+      "name": "Gastrointestinal conditions"
+    },
+    {
+      "text": "Other brain problems can sometimes look like this syndrome. These include hydrocephalus from non-tumour causes, craniopharyngioma, and hypothalamic hamartoma. Rare cases of a look-alike syndrome linked to brainstem tumours have been reported. These children have poor growth but usually lack the typical high energy and high metabolism of classic diencephalic syndrome.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Other central nervous system (CNS) pathologies including hydrocephalus from non-tumoral causes, craniopharyngioma, and hypothalamic hamartoma may occasionally mimic DS."
+        },
+        {
+          "src": "S7",
+          "quote": "Additionally, rare cases of pseudo-diencephalic syndrome associated with brainstem tumors have been reported, presenting with failure to thrive but typically lacking the characteristic hyperactivity and hypermetabolic features of classic DS."
+        }
+      ],
+      "name": "Other brain conditions"
+    },
+    {
+      "text": "Some genetic conditions affect how the hypothalamus develops. One example is septo-optic dysplasia. These need to be told apart from diencephalic syndrome.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Genetic syndromes affecting hypothalamic development, such as septo-optic dysplasia, require differentiation."
+        }
+      ],
+      "name": "Genetic syndromes"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Chemotherapy with carboplatin and vincristine is the standard first treatment in many places. This is especially true for young children, where avoiding radiation is a priority. Modern chemotherapy regimens get an objective response in about 25% of cases. The overall response rate for the main tumour is 79%. This includes cases where the tumour stays the same. Similar responses are seen in spread lesions when they are present.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Chemotherapy has emerged as a first-line therapy, particularly in young children where radiation avoidance represents a priority. Carboplatin–vincristine combinations represent current standard approaches in many centers."
+        },
+        {
+          "src": "S7",
+          "quote": "Contemporary chemotherapy regimens achieve objective response rates of approximately 25% with overall response rates (including stable disease) of 79% for the primary tumor and similar responses for disseminated lesions when present."
+        }
+      ],
+      "name": "Chemotherapy (carboplatin-vincristine)",
+      "use": "First-line treatment for the underlying glioma",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery is usually kept for when medicines are not enough, or when a tissue sample is needed. The tumour is deep in the hypothalamus, so it is usually not possible to remove it all. In some cases, if the syndrome is severe or vision is getting worse quickly, early surgery to shrink the tumour may be considered. This is to get quick improvement and protect vision, especially if the tumour’s position allows safe removal. Surgery is mainly used to treat hydrocephalus by draining cerebrospinal fluid, or to get a tissue sample using a stereotactic biopsy.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "While the deep hypothalamic location of DS-associated tumors generally precludes complete surgical resection, in selected cases with severe DS or rapidly progressive visual deterioration, early surgical debulking may be considered to achieve rapid clinical improvement and preserve visual function, particularly when tumor location permits safe resection."
+        },
+        {
+          "src": "S7",
+          "quote": "surgery is generally reserved for cases where medical treatment alone is insufficient or when tissue diagnosis is required."
+        },
+        {
+          "src": "S7",
+          "quote": "Surgical interventions primarily address symptomatic hydrocephalus through cerebrospinal fluid diversion procedures or obtain tissue for diagnosis through stereotactic biopsy."
+        }
+      ],
+      "name": "Surgery",
+      "use": "For tissue diagnosis, hydrocephalus management, or when medical treatment is insufficient",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In the past, radiation was the standard treatment. Doses of 45 to 54 Gy controlled the tumour in most patients. However, doctors now know about serious long-term effects, especially in young children. This has changed the approach. Chemotherapy is now used first, and radiation is kept for later if needed. Long-term effects include blood vessel damage with a risk of stroke, gradual loss of thinking skills, hormone problems, and a risk of a second cancer.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Historically, radiation therapy represented the standard treatment, with doses of 45–54 Gy achieving tumor control in the majority of patients."
+        },
+        {
+          "src": "S7",
+          "quote": "However, recognition of significant late effects, particularly in young children, has led to paradigm shifts favoring chemotherapy as initial treatment with radiation reserved for salvage scenarios."
+        },
+        {
+          "src": "S7",
+          "quote": "Late effects include vasculopathy with stroke risk, progressive cognitive decline, endocrinopathies, and secondary malignancy risk."
+        }
+      ],
+      "name": "Radiation therapy",
+      "use": "Salvage treatment when chemotherapy fails",
+      "watch": "Significant late effects in young children, including vasculopathy with stroke risk, progressive cognitive decline, endocrinopathies, and secondary malignancy risk.",
+      "standing": "In use"
+    },
+    {
+      "text": "Drugs called MEK inhibitors, such as selumetinib and trametinib, have shown they can work in clinical trials. Drugs that target a specific BRAF V600E change, used together with a MEK inhibitor, show activity in tumours with that change. In one report, an infant with diencephalic syndrome was treated with trametinib for 18 months. This led to a smaller tumour, a normal weight curve, and clear improvement in development.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "MEK inhibitors including selumetinib and trametinib have demonstrated efficacy in clinical trials."
+        },
+        {
+          "src": "S7",
+          "quote": "BRAF V600E-specific inhibitors combined with MEK inhibition show activity in V600E-mutated tumors."
+        },
+        {
+          "src": "S2",
+          "quote": "Treatment with the MEK inhibitor trametinib for 18 months resulted in reduction of tumor size, normalization of his weight curve, and marked neurodevelopmental improvement."
+        }
+      ],
+      "name": "MEK inhibitors (trametinib, selumetinib)",
+      "use": "Targeted therapy for tumors with specific molecular alterations",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Food support is an important extra help. Many patients need extra feeding through a tube into the nose or a tube into the stomach to get enough calories before the tumor responds to treatment. Weight comes back after the tumor treatment works, which supports the idea that the tumor causes the weight loss.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Nutritional support plays a crucial adjunctive role. Many patients require supplemental feeding via nasogastric tube or gastrostomy to achieve adequate caloric intake during the period before the tumor responds to treatment."
+        },
+        {
+          "src": "S7",
+          "quote": "Weight restoration occurs following effective tumor treatment, validating the causal relationship between the neoplasm and cachexia."
+        }
+      ],
+      "name": "Nutritional support",
+      "use": "Adjunctive treatment to maintain nutrition during tumor treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Thyroid hormone replacement therapy is essential. Central adrenal insufficiency requires lifelong glucocorticoid replacement. Desmopressin replacement effectively manages symptoms. Treatment with gonadotropin-releasing hormone analogs suppresses pubertal progression.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Thyroid hormone replacement therapy proves essential."
+        },
+        {
+          "src": "S7",
+          "quote": "Central adrenal insufficiency occurs in 20–30% of patients and requires lifelong glucocorticoid replacement."
+        },
+        {
+          "src": "S7",
+          "quote": "Desmopressin replacement effectively manages symptoms."
+        },
+        {
+          "src": "S7",
+          "quote": "Treatment with gonadotropin-releasing hormone analogs suppresses pubertal progression."
+        }
+      ],
+      "name": "Hormone replacement therapy",
+      "use": "Management of endocrine deficiencies",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Managing hypothalamic obesity includes food advice, planned exercise, behavior support, and in some cases, medicine. Children with severe hypothalamic obesity should have a sleep test to check for obstructive sleep apnea. If it is found, it can be treated with continuous positive airway pressure or other options, which may improve quality of life and reduce heart and blood vessel problems.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Management approaches incorporate nutritional counseling, structured physical activity programs, behavioral interventions, and in some cases, pharmacotherapy."
+        },
+        {
+          "src": "S7",
+          "quote": "Children with severe hypothalamic obesity should undergo polysomnography to screen for obstructive sleep apnea and, if detected, it can be managed with continuous positive airway pressure therapy or other interventions, potentially improving quality of life and reducing cardiovascular morbidity."
+        }
+      ],
+      "name": "Hypothalamic obesity management",
+      "use": "Management of late-effect obesity",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Diencephalic syndrome is not inherited. However, diencephalic syndrome is sometimes associated with optic pathway gliomas in neurofibromatosis type 1. In neurofibromatosis type 1, optic pathway gliomas develop in approximately 15-20% of children, but diencephalic syndrome manifests exceptionally rarely in these cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S7",
+          "quote": "Interestingly, DS manifests exceptionally rarely in NF1-associated optic pathway gliomas."
+        },
+        {
+          "src": "S7",
+          "quote": "Optic pathway gliomas develop in approximately 15–20% of children with NF1."
+        }
+      ],
+      "q": "Is this inherited?"
+    },
+    {
+      "text": "In neurofibromatosis type 1, optic pathway gliomas develop in approximately 15-20% of children. However, diencephalic syndrome itself is exceptionally rare in neurofibromatosis type 1-associated optic pathway gliomas.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Optic pathway gliomas develop in approximately 15–20% of children with NF1."
+        },
+        {
+          "src": "S7",
+          "quote": "Interestingly, DS manifests exceptionally rarely in NF1-associated optic pathway gliomas."
+        }
+      ],
+      "q": "What if our family has neurofibromatosis type 1?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Learning difficulties requiring additional educational support in school occur in 44% of survivors. Cognitive deficits may affect processing speed, working memory, executive functions, and visual-spatial skills. Academic achievement difficulties manifest in substantial proportions of survivors.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "learning difficulties requiring additional educational support in school (44%)"
+        },
+        {
+          "src": "S7",
+          "quote": "Specific domains frequently affected include processing speed, working memory, executive functions, and visual–spatial skills."
+        },
+        {
+          "src": "S7",
+          "quote": "Academic achievement difficulties manifest in substantial proportions of survivors."
+        }
+      ],
+      "title": "School and learning"
+    },
+    {
+      "text": "Behavior problems, including attention problems, anxiety, depression, and poor social skills, happen more often in survivors. The overactivity and unusually happy mood seen in acute diencephalic syndrome usually settle when the tumor is treated, but they may be replaced by other behavior problems, such as low drive, mood swings, and irritability. Later social and emotional effects, including depression, anxiety, social isolation, and lower health-related quality of life, are common.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Behavioral difficulties including attention problems, anxiety, depression, and social skill deficits occur more frequently in survivors."
+        },
+        {
+          "src": "S7",
+          "quote": "The hyperactivity and euphoric affect characteristics of acute DS typically resolve with tumor treatment but may be replaced by different behavioral challenges including apathy, emotional lability, and irritability."
+        },
+        {
+          "src": "S7",
+          "quote": "Psychosocial late effects including depression, anxiety, social isolation, and reduced health-related quality of life occur frequently."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Movement problems range from mild weakness on one side to severe spastic quadriplegia. Problems with the cerebellum, such as unsteady movement, poor distance judgment, and a tremor when reaching for something, occur when the tumor extends backwards. Vision problems greatly affect daily life, limiting independence in everyday tasks, movement, reading, and job opportunities.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Motor impairments range from mild hemiparesis to severe spastic quadriplegia."
+        },
+        {
+          "src": "S7",
+          "quote": "Cerebellar dysfunction manifesting as ataxia, dysmetria, and intention tremor occurs with posterior extension."
+        },
+        {
+          "src": "S7",
+          "quote": "Vision impairment profoundly impacts daily functioning, limiting independence in activities of daily living, mobility, reading ability, and vocational opportunities."
+        }
+      ],
+      "title": "Movement and physical function"
+    },
+    {
+      "text": "Moving from children’s to adult health services is hard, because coordinating care from many specialists is more difficult in adult systems that often lack expertise in late effects. Structured transition programs help make the transfer of care successful. Hormone problems need lifelong hormone replacement, regular medical checks, and management of related complications.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Transition from pediatric to adult healthcare systems presents challenges, as coordination of multidisciplinary care becomes more difficult in adult medical systems often lacking expertise in late effects."
+        },
+        {
+          "src": "S7",
+          "quote": "Structured transition programs facilitate successful transfers of care."
+        },
+        {
+          "src": "S7",
+          "quote": "Endocrine dysfunction necessitates lifelong hormone replacement therapy, regular medical monitoring, and management of associated complications."
+        }
+      ],
+      "title": "Getting older and transition"
+    },
+    {
+      "text": "Caring for a child with diencephalic syndrome affects parents’ mental health, family life, money, and the well-being of siblings. The visible effects of the disease and treatment may lead to social difficulties and lower self-esteem.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Family impacts deserve recognition, as caring for a child with DS affects parental mental health, family functioning, financial stability, and siblings’ well-being."
+        },
+        {
+          "src": "S7",
+          "quote": "The visible effects of disease and treatment may contribute to social difficulties and reduced self-esteem."
+        }
+      ],
+      "title": "Family impact"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How common is diencephalic syndrome?",
+      "a": {
+        "text": "Fewer than 200 cases have been reported over seven decades.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "The rarity of DS, with fewer than 200 cases reported over seven decades, combined with nonspecific early symptoms, contributes to delayed diagnosis and accumulated irreversible damage."
+          }
+        ]
+      },
+      "b": {
+        "text": "Approximately 100 cases have been reported in the literature.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Diencephalic syndrome (DES) is an extremely uncommon occurrence, and approximately 100 cases have been reported."
+          },
+          {
+            "src": "S6",
+            "quote": "This is a rare (about 100 cases were reported) and potentially fatal disorder of unknown pathogenesis."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the average diagnostic delay?",
+      "a": {
+        "text": "The average diagnostic delay is approximately 11 months from symptom onset.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "The average diagnostic delay of approximately 11 months from symptom onset represents a critical window during which irreversible visual and neurological damage accumulates."
+          }
+        ]
+      },
+      "b": {
+        "text": "The mean delay from symptoms is 15.2 months, with a range from 0.5 to 87 months.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "the average age at diagnosis was 45.9 months (range from 4 to 193.2 months), with a mean delay from symptoms of 15.2 months (range from 0.5 to 87 months)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of tumor does my child have, and what is its exact location?",
+        "How large is the tumor, and is it pressing on the optic nerves or other important structures?",
+        "What tests do we need to check for spread of the tumor to other parts of the brain or spinal cord?",
+        "What is the plan for getting a tissue sample, and what are the risks of biopsy?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the goals of chemotherapy, and how will we know if it is working?",
+        "What side effects should we watch for, and when should we contact the team urgently?",
+        "How will my child's vision be monitored, and what can we do to support their eyesight?",
+        "What nutritional support does my child need, and how often should we check their weight and growth?"
+      ]
+    },
+    {
+      "when": "Long-term follow-up",
+      "qs": [
+        "What hormone levels need to be checked regularly, and how often?",
+        "What are the signs of hypothalamic obesity, and how can we manage it?",
+        "What learning difficulties might my child face, and what educational support is available?",
+        "How will care be coordinated when my child moves from pediatric to adult services?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact way the tumor causes weight loss is not well understood. It is still not known whether diencephalic syndrome is a state of not wanting to eat or a condition with increased energy use.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Exact pathophysiology of DES development is still not well understood."
+        },
+        {
+          "src": "S7",
+          "quote": "The pathogenesis underlying cachexia in DS remains incompletely elucidated."
+        },
+        {
+          "src": "S7",
+          "quote": "Whether DS reflects an anorexic state or a hypermetabolic condition with increased energy expenditure remains unresolved."
+        }
+      ]
+    },
+    {
+      "text": "Doctors are not sure how hormones like leptin, growth hormone, ghrelin, or insulin affect diencephalic syndrome. It is also unclear if hormone changes happen because of severe weight loss or if they cause the weight loss. Routine blood tests for these hormones may show normal results.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The role of different hormones including leptin, growth hormone, ghrelin, or insulin in the pathophysiology in DES is controversial, and routine endocrine hormonal assessment may be normal."
+        },
+        {
+          "src": "S4",
+          "quote": "Whether these changes are consequent to severe emaciation or responsible for weight loss is still matter of debate."
+        }
+      ]
+    },
+    {
+      "text": "The true number of cases of diencephalic syndrome is uncertain because it is rare and may be underdiagnosed. The exact link between brain tumors and weight loss has not been fully understood.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "True incidence remains uncertain due to rarity and probable underdiagnosis."
+        },
+        {
+          "src": "S4",
+          "quote": "Underlying pathogenic mechanisms responsible for emaciation have been investigated, but a clear relationship between brain tumors and weight loss has not been completely understood."
+        }
+      ]
+    },
+    {
+      "text": "The biological basis for reduced diencephalic syndrome incidence in neurofibromatosis type 1-associated optic pathway gliomas remains speculative. The prognostic significance of neurofibromatosis type 1 status in optic pathway gliomas remains controversial, and data specific to diencephalic syndrome patients with neurofibromatosis type 1 are particularly limited.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The biological basis for reduced DS incidence in NF1-associated optic pathway gliomas remains speculative."
+        },
+        {
+          "src": "S7",
+          "quote": "The prognostic significance of NF1 status in optic pathway gliomas remains controversial, though data specific to DS patients with NF1 are particularly limited given the rarity of DS manifestation in this population."
+        }
+      ]
+    }
+  ]
+}

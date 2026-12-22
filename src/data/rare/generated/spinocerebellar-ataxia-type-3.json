@@ -1,0 +1,655 @@
+{
+  "orpha": "98757",
+  "slug": "spinocerebellar-ataxia-type-3",
+  "name": "Spinocerebellar ataxia type 3",
+  "synonyms": [
+    "Azorean disease of the nervous system",
+    "MJD",
+    "Machado disease",
+    "Machado-Joseph disease",
+    "Nigro-spino-dentatal degeneration with nuclear ophthalmoplegia",
+    "SCA3"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:98757",
+      "url": "https://www.orpha.net/en/disease/detail/98757",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Oliveira 2022: Pharmacotherapy for the management of the symptoms of Machado-Joseph Disease",
+      "url": "https://doi.org/10.1080/14656566.2022.2135432",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Matos 2019: Machado-Joseph disease/spinocerebellar ataxia type 3: lessons from disease pathogenesis and clues into therapy",
+      "url": "https://doi.org/10.1111/jnc.14541",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Koeppen 2018: The Neuropathology of Spinocerebellar Ataxia Type 3/Machado-Joseph Disease",
+      "url": "https://doi.org/10.1007/978-3-319-71779-1_11",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "de 2019: Genetic risk factors for modulation of age at onset in Machado-Joseph disease/spinocerebellar ataxia type 3: a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1136/jnnp-2018-319200",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Yap 2022: Neurocognitive Changes in Spinocerebellar Ataxia Type 3: A Systematic Review with a Narrative Design",
+      "url": "https://doi.org/10.1007/s12311-021-01282-3",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Paulino 2023: Autophagy in Spinocerebellar Ataxia Type 3: From Pathogenesis to Therapeutics",
+      "url": "https://doi.org/10.3390/ijms24087405",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Chen 2020: Identifying Therapeutic Targets for Spinocerebellar Ataxia Type 3/Machado-Joseph Disease through Integration of Pathological Biomarkers and Therapeutic Strategies",
+      "url": "https://doi.org/10.3390/ijms21093063",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Mendonça 2018: Clinical Features of Machado-Joseph Disease",
+      "url": "https://doi.org/10.1007/978-3-319-71779-1_13",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Yap 2022: Magnetic Resonance Imaging and Its Clinical Correlation in Spinocerebellar Ataxia Type 3: A Systematic Review",
+      "url": "https://doi.org/10.3389/fnins.2022.859651",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Zesiewicz 2012: A randomized trial of varenicline (Chantix) for the treatment of spinocerebellar ataxia type 3",
+      "url": "https://doi.org/10.1212/wnl.0b013e318247cc7a",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Saute 2014: A randomized, phase 2 clinical trial of lithium carbonate in Machado-Joseph disease",
+      "url": "https://doi.org/10.1002/mds.25803",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Maas 2022: Cerebellar Transcranial Direct Current Stimulation in Spinocerebellar Ataxia Type 3: a Randomized, Double-Blind, Sham-Controlled Trial",
+      "url": "https://doi.org/10.1007/s13311-022-01231-w",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Barbeau 1984: The natural history of Machado-Joseph disease. An analysis of 138 personally examined cases",
+      "url": "https://doi.org/10.1017/s0317167100034983",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Pacheco 2013: Association between Machado-Joseph disease and oxidative stress biomarkers",
+      "url": "https://doi.org/10.1016/j.mrgentox.2013.06.023",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Wang 2018: A randomized controlled pilot trial of game-based training in individuals with spinocerebellar ataxia type 3",
+      "url": "https://doi.org/10.1038/s41598-018-26109-w",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Schulte 2001: Double-blind crossover trial of trimethoprim-sulfamethoxazole in spinocerebellar ataxia type 3/Machado-Joseph disease",
+      "url": "https://doi.org/10.1001/archneur.58.9.1451",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Silva 2010: Occupational therapy in spinocerebellar ataxia type 3: an open-label trial",
+      "url": "https://doi.org/10.1590/s0100-879x2010005000009",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Monte 2003: Use of fluoxetine for treatment of Machado-Joseph disease: an open-label study",
+      "url": "https://doi.org/10.1034/j.1600-0404.2003.02132.x",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Spinocerebellar ataxia type 3 is a rare, inherited, progressive condition that damages the cerebellum and other parts of the brain, causing unsteady walking, slurred speech, and eye movement problems. It is caused by a change in the ATXN3 gene and is passed from parent to child.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Machado-Joseph disease or spinocerebellar ataxia type 3 (SCA3/MJD) is the leading cause of autosomal dominant ataxia worldwide. This is a slowly progressive, but very disabling disorder. Ataxia is the main clinical feature, but additional motor and non-motor manifestations may be found."
+      },
+      {
+        "src": "S5",
+        "quote": "MJD/SCA3 arises from mutation of the ATXN3 gene, but this simple monogenic cause contrasts with the complexity of the pathogenic mechanisms that are currently admitted to underlie neuronal dysfunction and death."
+      },
+      {
+        "src": "S10",
+        "quote": "MJD/SCA3 is a rare, inherited, monogenic, neurodegenerative disease which remains without treatment."
+      },
+      {
+        "src": "S1",
+        "quote": "Dysarthria: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Progressive external ophthalmoplegia: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Spinocerebellar ataxia type 3 (SCA3), also known as Machado-Joseph disease, is the most common autosomal dominant ataxia worldwide. It is a slowly progressive neurodegenerative disorder caused by a CAG repeat expansion in the ATXN3 gene, leading to the production of a toxic protein called ataxin-3 that aggregates in neurons.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Machado-Joseph disease or spinocerebellar ataxia type 3 (SCA3/MJD) is the leading cause of autosomal dominant ataxia worldwide. This is a slowly progressive, but very disabling disorder."
+        },
+        {
+          "src": "S6",
+          "quote": "Spinocerebellar ataxia type 3 (SCA-3)/Machado-Joseph disease (MJD), the most common autosomal dominant ataxia, affects many regions of the brain and spinal cord. Similar to SCA-1, SCA-2, SCA-6, SCA-7, and SCA-17, the mutation consists of a pathogenic translated cytosine-adenine-guanine (CAG) trinucleotide repeat expansion."
+        },
+        {
+          "src": "S5",
+          "quote": "The aberrantly expanded protein product - ataxin-3 - is known to aggregate and generate toxic species that disrupt several cell systems, including autophagy, proteostasis, transcription, mitochondrial function and signalling."
+        }
+      ]
+    },
+    {
+      "text": "The disease primarily affects the cerebellum and brainstem, but can also involve the spinal cord, basal ganglia, and peripheral nerves. The most common symptoms are progressive cerebellar ataxia (unsteady walking), but patients may also experience eye movement abnormalities, slurred speech, muscle stiffness, and dystonia (involuntary muscle contractions).",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Almost invariably, the substantia nigra and the dentate nucleus of the cerebellum bear the brunt of the disease, and these lesions account for the Parkinsonian and ataxic phenotypes. Lesions of motor nuclei in the brain stem cause the complex disturbance of ocular motility and weakness of the tongue."
+        },
+        {
+          "src": "S12",
+          "quote": "Among its wide clinical spectrum, progressive cerebellar ataxia is normally present. Other symptoms include pyramidal syndrome, peripheral neuropathy, oculomotor abnormalities, extrapyramidal signs and sleep disorders."
+        },
+        {
+          "src": "S1",
+          "quote": "Progressive cerebellar ataxia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Clumsiness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysarthria: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dystonia: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no cure or disease-modifying treatment for SCA3. Management focuses on symptomatic relief and supportive care, including medications to manage specific symptoms such as dystonia, pain, and sleep disorders.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Symptomatic treatment is the mainstay of clinical care and should be tailored for each patient with SCA3/MJD. Management of ataxia is still a challenging task, but relief (at least partial) of dystonia, pain/cramps, fatigue, and sleep disorders is an achievable goal for many patients. Even though there are no disease-modifying treatments so far, recent advances in understanding the biology of disease and international collaborations of clinical researchers are now paving the way for a new era where more clinical trials will be available for this devastating disorder."
+        },
+        {
+          "src": "S10",
+          "quote": "Currently, there are no disease-modifying therapies, and patients rely only on supportive and symptomatic treatments."
+        }
+      ]
+    },
+    {
+      "text": "The age of onset and severity of symptoms are influenced by the length of the CAG repeat expansion. Longer expansions tend to cause earlier onset and more severe disease. The condition is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "On average, CAGexp explained 55.2% (95% CI 50.8 to 59.0; p ATXN2 alleles (27-33 CAG repeats) significantly correlated with earlier AO. Familial factors accounted for ~10% of AO variability. CAGexp, origin, family effects and CAG length at ATXN2 together explained 73.5% of AO variance."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S10",
+          "quote": "Studies describe that the size of polyglutamine expansion positively correlates with the severity of the signs and symptoms, while it inversely correlates with the age of the onset of symptoms."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common inherited ataxia",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Machado-Joseph disease or spinocerebellar ataxia type 3 (SCA3/MJD) is the leading cause of autosomal dominant ataxia worldwide."
+        }
+      ],
+      "value": "Leading cause"
+    },
+    {
+      "text": "Prevalence worldwide",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Main symptom",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ataxia is the main clinical feature, but additional motor and non-motor manifestations may be found."
+        }
+      ],
+      "value": "Ataxia"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the ATXN3 gene causes the body to make an abnormal protein called ataxin-3 with a longer-than-normal stretch of glutamine.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "MJD/SCA3 causative mutation is an abnormal expansion of the triplet CAG at exon 10 within the ATXN3 gene. The gene encodes for ataxin-3, which is a deubiquitinating protein that is also involved in transcriptional regulation. In normal conditions, the ataxin-3 protein polyglutamine stretch has between 13 and 49 glutamines. However, in MJD/SCA3 patients, the size of the stretch increases from 55 to 87, contributing to abnormal protein conformation, insolubility, and aggregation."
+        }
+      ]
+    },
+    {
+      "text": "This abnormal protein clumps together, forming toxic species that disrupt several cell systems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The aberrantly expanded protein product - ataxin-3 - is known to aggregate and generate toxic species that disrupt several cell systems, including autophagy, proteostasis, transcription, mitochondrial function and signalling."
+        }
+      ]
+    },
+    {
+      "text": "The clumps are found particularly in the substantia nigra and the dentate nucleus of the cerebellum, and in motor nuclei in the brain stem, which account for the Parkinsonian and ataxic phenotypes and cause disturbance of ocular motility and weakness of the tongue.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Almost invariably, the substantia nigra and the dentate nucleus of the cerebellum bear the brunt of the disease, and these lesions account for the Parkinsonian and ataxic phenotypes. Lesions of motor nuclei in the brain stem cause the complex disturbance of ocular motility and weakness of the tongue."
+        }
+      ]
+    },
+    {
+      "text": "The condition is slowly progressive, and ataxia is the main clinical feature, with additional motor and non-motor manifestations that may be found.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This is a slowly progressive, but very disabling disorder. Ataxia is the main clinical feature, but additional motor and non-motor manifestations may be found."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "When the disease starts before age 20, it may present with marked spasticity (stiffness), which is often severe but not progressive, and can be accompanied by dystonic postures.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "When the disease starts before the age of 20, it may present with marked spasticity, of a non progressive nature but often so severe that it can be accompanied by \"Gegenhalten\" countermovements and dystonic postures but little frank dystonia."
+        }
+      ],
+      "age": "Before age 20",
+      "title": "Childhood onset"
+    },
+    {
+      "text": "When the disease starts after age 50, the clinical spectrum is mostly that of an amyotrophic polyneuropathy (nerve and muscle weakness) with fasciculations (muscle twitches) accompanying the ataxia.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "When the disease starts after the age of 50, the clinical spectrum is mostly that of an amyotrophic polyneuropathy with fasciculations accompanying the ataxia."
+        }
+      ],
+      "age": "After age 50",
+      "title": "Late onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The cerebellum, which controls balance and coordination, is heavily affected. This leads to progressive ataxia (unsteady walking), slurred speech, and difficulty with fine movements.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Almost invariably, the substantia nigra and the dentate nucleus of the cerebellum bear the brunt of the disease, and these lesions account for the Parkinsonian and ataxic phenotypes."
+        },
+        {
+          "src": "S1",
+          "quote": "Progressive cerebellar ataxia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Clumsiness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysarthria: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Cerebellum",
+      "name": "Cerebellum"
+    },
+    {
+      "text": "The brainstem, which controls eye movements and other vital functions, is also affected. This can cause eye movement abnormalities, double vision, and weakness of the tongue.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Lesions of motor nuclei in the brain stem cause the complex disturbance of ocular motility and weakness of the tongue."
+        },
+        {
+          "src": "S1",
+          "quote": "Progressive external ophthalmoplegia: Very frequent (99-80%). Nystagmus: Very frequent (99-80%). Diplopia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Brainstem",
+      "name": "Brainstem"
+    },
+    {
+      "text": "The spinal cord and peripheral nerves can be affected, leading to skeletal muscle atrophy and hyperreflexia.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Abnormalities of basal ganglia, thalamus, spinal cord, dorsal root ganglia, and sensory peripheral nerves are more variable."
+        },
+        {
+          "src": "S1",
+          "quote": "Skeletal muscle atrophy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hyperreflexia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Spinal cord and peripheral nerves",
+      "name": "Spinal cord and peripheral nerves"
+    },
+    {
+      "text": "Eye movement problems are very common, including slow eye movements, double vision, and nystagmus (involuntary eye movements).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Proptosis: Very frequent (99-80%). Progressive external ophthalmoplegia: Very frequent (99-80%). Nystagmus: Very frequent (99-80%). Diplopia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "An accurate diagnosis became possible in 1994, after the MJD1 gene was found. This report on the main brain and nerve changes is based on a study of 12 autopsy cases where the genetic cause was confirmed.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "An accurate diagnosis become possible in 1994, after the identification of the MJD1 gene."
+        },
+        {
+          "src": "S6",
+          "quote": "This report of the main neuropathological lesions is based on the study of 12 genetically confirmed autopsy cases of SCA-3/MJD."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Varenicline was tested in a small randomized trial for SCA3. It improved axial symptoms and rapid alternating movements, but nausea was a common side effect.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "In this controlled study, varenicline significantly improved axial symptoms and rapid alternating movements in patients with SCA3 as measured by SARA subscores and was fairly well tolerated."
+        },
+        {
+          "src": "S15",
+          "quote": "The most common side effect associated with varenicline was nausea."
+        },
+        {
+          "src": "S15",
+          "quote": "Twenty patients with SCA3 (mean age = 51 ± 10.98 years; mean disease duration = 14 ± 9.82 years; mean SARA score = 16.13 ± 4.67) were enrolled in the study, and data on 18 patients were analyzed in period I."
+        }
+      ],
+      "name": "Varenicline",
+      "use": "Symptomatic treatment of ataxia",
+      "watch": "Nausea",
+      "standing": "In trials"
+    },
+    {
+      "text": "Trimethoprim-sulfamethoxazole was tested in a double-blind crossover trial. It did not improve the movement disorders caused by SCA3 and cannot be recommended as a continuous treatment.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Trimethoprim-sulfamethoxazole therapy had no significant effect in SCA3/MJD patients in the short-term analysis (2 weeks) or in the long-term interval (6 months)."
+        },
+        {
+          "src": "S22",
+          "quote": "Trimethoprim-sulfamethoxazole had no effect on the visual system and cannot be recommended as a continuous treatment for SCA3/MJD patients."
+        }
+      ],
+      "name": "Trimethoprim-sulfamethoxazole",
+      "use": "Treatment",
+      "watch": "No significant effect",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Fluoxetine was tested in an open-label study. It did not improve motor abilities in patients with SCA3.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "There was no significant improvement in motor abilities after 6 weeks of treatment."
+        },
+        {
+          "src": "S27",
+          "quote": "These results suggest that fluoxetine has no benefit in motor function of patients with MJD/SCA3."
+        }
+      ],
+      "name": "Fluoxetine",
+      "use": "Treatment",
+      "watch": "No benefit in motor function",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Physiotherapy is helpful in improving quality of life. Occupational therapy has been shown to improve depressive symptoms in SCA3 patients.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Symptomatic therapies are used to relieve some of the clinical symptoms and physiotherapy is also helpful in improving quality of live."
+        },
+        {
+          "src": "S26",
+          "quote": "After this treatment, disability scores and quality of life were stable, and the Hamilton scores for depression improved."
+        }
+      ],
+      "name": "Physiotherapy and occupational therapy",
+      "use": "Supportive care and rehabilitation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Trehalose is a type of chemical chaperone. It was tested in a trial. In a trial run by Bioblast Pharma Ltd., trehalose (13.5 or 27 grams a week) kept the SARA scale steady without causing bad effects. However, this chemical chaperone, also called cabaletta, did not lower the SARA score.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "A trial sponsored by Bioblast Pharma Ltd. found that trehalose (13.5 or 27 g/week) stabilized the SARA scale without adverse effects."
+        },
+        {
+          "src": "S11",
+          "quote": "However, the chemical chaperone cabaletta (trehalose), an inducer of mTOR-independent autophogy, has been the subject of one clinical trial for SCA3 ( NCT02147886 ), but did not reduce the SARA score."
+        }
+      ],
+      "name": "Trehalose",
+      "use": "Symptomatic treatment",
+      "watch": "Stabilized but did not reduce ataxia score",
+      "standing": "In trials"
+    },
+    {
+      "text": "Riluzole is a medicine that lowers the amount of glutamate released. In a clinical trial in 2010, it lowered the SARA score in half of the patients tested. It did not cause severe side effects.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "A trial in 2010 ( NCT01104649 ) reported that the glutamate release inhibitor riluzole reduced the SARA score in one-half of patients tested, without severe side effects."
+        }
+      ],
+      "name": "Riluzole",
+      "use": "Treatment",
+      "watch": "No severe side effects reported",
+      "standing": "In trials"
+    },
+    {
+      "text": "Valproic acid is a medicine used for epilepsy and bipolar disorder. In a phase 1 trial, it caused a bigger drop in the SARA score than a placebo. The drop was 2.05 points, compared with 0.75 points for the placebo.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Valproic acid (VPA) is a pan-HDAC inhibitor used to treat bipolar disorder and epilepsy. Administration to SCA3 patients resulted in a larger decrease in the SARA score (−2.05) than in response to placebo (−0.75)."
+        },
+        {
+          "src": "S11",
+          "quote": "SCA3 VPA HDAC inhibitors Phase 1/completed SARA score (−2.05) greater in the VPA group than in the placebo (−0.75) groups ChiCTR-TRC10000754 6 Jan 2010"
+        }
+      ],
+      "name": "Valproic acid",
+      "use": "Treatment of SCA3",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Transcranial direct current stimulation (tDCS) is a brain stimulation technique. In a randomized trial, it did not reduce ataxia severity or restore cerebellar-M1 connectivity in SCA3 patients at the group level.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Taken together, our study does not provide evidence that a two-week treatment with daily cerebellar tDCS sessions reduces ataxia severity or restores cerebellar-M1 connectivity in early-to-middle-stage SCA3 patients at the group level."
+        }
+      ],
+      "name": "Transcranial direct current stimulation (tDCS)",
+      "use": "Treatment",
+      "watch": "No evidence of benefit at group level",
+      "standing": "In trials"
+    },
+    {
+      "text": "Game-based training (exergaming) was tested in a pilot trial. It significantly decreased ataxia scores in the exergaming group, but there was no significant difference between the exergaming and conventional training groups.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "After training, participants in the exergaming group had a significant decrease in the total SARA score and the gait-posture SARA subscore."
+        },
+        {
+          "src": "S20",
+          "quote": "No significant difference was found between groups for any of these measures."
+        }
+      ],
+      "name": "Game-based training (exergaming)",
+      "use": "Rehabilitation",
+      "watch": "Pilot study",
+      "standing": "In trials"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Living with SCA3 requires adjustments to daily activities. Physiotherapy is helpful in improving quality of life.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Symptomatic therapies are used to relieve some of the clinical symptoms and physiotherapy is also helpful in improving quality of live."
+        },
+        {
+          "src": "S26",
+          "quote": "Difficult access to food, clothing, personal hygiene, and leisure were some of the main disabilities focused by these patients."
+        }
+      ],
+      "title": "Daily living"
+    },
+    {
+      "text": "Occupational therapy has been shown to improve depressive symptoms in SCA3 patients.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "After this treatment, disability scores and quality of life were stable, and the Hamilton scores for depression improved."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Cognitive changes can occur, particularly in executive function (planning, organizing, and problem-solving). However, general intelligence and verbal reasoning are often relatively preserved.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In line with the disrupted cerebellar-cerebral and striatal-cortical networks in SCA3, this systematic review found that the neurocognitive profile of SCA3 is characterized by a core impairment of executive function that affects processes such as nonverbal reasoning, executive aspects of language, and recall. Conversely, neurocognitive domains such as general intelligence, verbal reasoning, semantic aspect of language, attention/processing speed, recognition, and visuospatial perception and construction are relatively preserved."
+        }
+      ],
+      "title": "Cognition"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the CAG repeat length, and what does this mean for the likely age of onset and severity?",
+        "What genetic counseling options are available for me and my family?",
+        "What symptoms should I watch for, and when should I contact the team?"
+      ]
+    },
+    {
+      "when": "Managing symptoms",
+      "qs": [
+        "What physiotherapy and occupational therapy programs are recommended for me?",
+        "Are there any medications that could help with my specific symptoms, such as dystonia or sleep problems?",
+        "How can I make my home safer to prevent falls?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "Are there any clinical trials I might be eligible for?",
+        "What support services are available for mental health and emotional well-being?",
+        "How often should I have follow-up appointments, and what will they involve?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanisms by which the abnormal ataxin-3 protein leads to nerve cell death are not fully understood. Researchers are still investigating the biological alterations related to the disease.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "MJD/SCA3 arises from mutation of the ATXN3 gene, but this simple monogenic cause contrasts with the complexity of the pathogenic mechanisms that are currently admitted to underlie neuronal dysfunction and death."
+        },
+        {
+          "src": "S19",
+          "quote": "Since the mechanism by which mutant ataxin-3 eventually leads to neuronal death is poorly understood, additional investigations to clarify the biological alterations related to Machado-Joseph disease are necessary."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether strategies to increase the body's antioxidant capacity could be effective treatments for SCA3, although oxidative stress is associated with the disease.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "However, whether strategies to increase cellular antioxidative capacity may be effective therapies for the treatment of Machado-Joseph disease is an open question."
+        }
+      ]
+    },
+    {
+      "text": "The role of functional connectivity in the brain in SCA3 is not well understood. More research is needed using functional MRI to investigate how different brain regions communicate in this condition.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Given the relative lack of knowledge about functional connectivity on SCA3, future studies should investigate possible functional connectivity abnormalities in SCA3 using fMRI."
+        }
+      ]
+    }
+  ]
+}

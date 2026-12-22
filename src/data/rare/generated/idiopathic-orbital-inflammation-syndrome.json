@@ -1,0 +1,505 @@
+{
+  "orpha": "728633",
+  "slug": "idiopathic-orbital-inflammation-syndrome",
+  "name": "Idiopathic orbital inflammation syndrome",
+  "synonyms": [
+    "Orbital pseudotumor",
+    "Orbital inflammatory pseudotumor",
+    "OIP",
+    "IOI syndrome",
+    "Syndrome IOI"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:728633",
+      "url": "https://www.orpha.net/en/disease/detail/728633",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Jacobs 2002: Diagnosis and management of orbital pseudotumor",
+      "url": "https://doi.org/10.1097/00055735-200212000-00001",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Chaudhry 2008: Orbital pseudotumor: distinct diagnostic features and management",
+      "url": "https://doi.org/10.4103/0974-9233.53370",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Derakhshandeh 2021: Single Institutional Experience on Orbital Inflammatory Pseudotumor: Diagnostic and Management Challenge",
+      "url": "https://doi.org/10.5152/balkanmedj.2021.21187",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Fang 2023: Orbital inflammatory pseudotumor: new advances in diagnosis, pathogenesis, and treatment",
+      "url": "https://doi.org/10.1186/s40001-023-01330-0",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Abad 2019: IgG4-related disease in patients with idiopathic orbital inflammation syndrome: data from the French SIOI prospective cohort",
+      "url": "https://doi.org/10.1111/aos.13968",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Idiopathic orbital inflammation syndrome is a benign, non-cancerous inflammation of the tissues around the eye. It can cause pain, swelling, double vision, and a bulging eye, and it is not caused by an infection.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Orbital inflammatory pseudotumor (OIP), also known as Idiopathic orbital inflammation (IOI) and idiopathic orbital inflammatory syndrome (IOIS), is a benign, noninfectious, non-specific orbital inflammation."
+      },
+      {
+        "src": "S6",
+        "quote": "Its clinical manifestations have tremendous clinical heterogeneity and vary according to the site of infiltration and the degree of lesions, including orbital pain, swelling, diplopia, proptosis, restricted eye movement, and decreased visual acuity."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Idiopathic orbital inflammation syndrome (IOIS) is a benign, non-infectious inflammatory condition of the orbit. It is the third most common orbital disease after Graves' ophthalmopathy and lymphoproliferative disorders, accounting for 5-10% of orbital processes. The exact cause is unknown, but immune-mediated mechanisms are strongly suspected.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Orbital inflammatory pseudotumor (OIP), also known as Idiopathic orbital inflammation (IOI) and idiopathic orbital inflammatory syndrome (IOIS), is a benign, noninfectious, non-specific orbital inflammation. It has the third highest incidence among adult orbital diseases, after Graves’ ophthalmopathy and lymphatic proliferative diseases."
+        },
+        {
+          "src": "S3",
+          "quote": "Orbital pseudotumor is a benign intraorbital process confined to the orbit but extra orbital involvement can occur. It is among the 3(rd) most common orbital diseases along with thyroid orbitopathy and lymphoproliferative disorder and accounts for 5-10% of orbital processes."
+        },
+        {
+          "src": "S6",
+          "quote": "The exact etiology of OIP is still inconclusive. Previous experimental results have shown that abnormal immune response activation exists in OIP. Still, some researchers have also found that it is related to infection with pathogens, such as Epstein–Barr virus."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is challenging because the condition can mimic other serious diseases, including orbital lymphoma, orbital cellulitis, and thyroid eye disease. It is considered a diagnosis of exclusion. Magnetic resonance imaging (MRI) is the most important diagnostic test, and a biopsy is usually not performed at presentation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "IOIS should be considered a diagnosis of exclusion, with evaluation directed toward eliminating other causes of orbital disease. Orbital magnetic resonance imaging is the single most important diagnostic test, but serologic studies are necessary to exclude a systemic cause. Biopsy is usually not performed at presentation, as the risk of producing damage to vital structures within the orbit outweighs the benefits."
+        },
+        {
+          "src": "S6",
+          "quote": "The diagnosis of OIP can be challenging in clinical practice as presentation is highly variable. Most of the traditional diagnostic methods were based on the combination of clinical manifestations, such as orbital pain, eyelid swelling and ocular mass, imaging examinations and pathological biopsy experience, and there was little consensuses on the diagnosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Mimics of orbital pseudotumors include congenital orbital mass lesions or orbital neoplastic diseases such as lymphoma or rhabdomyosarcoma."
+        },
+        {
+          "src": "S6",
+          "quote": "Orbital cellulitis mostly originates in the paranasal sinuses and may be accompanied by systemic symptoms, elevated peripheral blood leukocyte counts, and sensitivity to antibiotic therapy. It can be distinguished from OIP by medical history, clinical manifestations and imaging examination."
+        },
+        {
+          "src": "S6",
+          "quote": "Graves’ ophthalmopathy is an autoimmune disease that is overwhelmingly associated with abnormal thyroid function. OIP involves hypertrophy of the entire extraocular muscle, including the tendon and the muscle belly, whereas in Graves' ophthalmopathy the extraocular muscle involvement is limited to the muscle belly and there is diffuse fatty hyperplasia of the orbit."
+        }
+      ]
+    },
+    {
+      "text": "Corticosteroids are the first-line treatment and typically produce a rapid improvement in symptoms. However, some patients may become dependent on steroids or develop side effects from long-term use. For those who do not respond to steroids, other options include radiotherapy, immunosuppressants, and biological agents.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Currently, there is no systematic research on the pathogenesis of OIP, which may be related to immunity or infection. The first-line treatment is glucocorticoids. Radiotherapy, immunosuppressants, and biologics can be considered for treatment-resistant, hormone-dependent, or intolerant patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Systemic corticosteroid therapy is the cornerstone of managing orbital pseudotumors. Over 75% of patients show dramatic improvement within 24 to 48 hours of treatment (, and )."
+        },
+        {
+          "src": "S6",
+          "quote": "However, glucocorticoids have relatively large side effects, and long-term use may lead to osteoporosis, peptic ulcer, diabetes, high blood pressure, electrolyte imbalance, etc."
+        }
+      ]
+    },
+    {
+      "text": "A subset of patients with IOIS may have features of IgG4-related disease (IgG4-RD). In one study, more than one-third of patients with biopsy-proven IOIS met the criteria for IgG4-RD. This distinction is important because it may influence long-term management.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Conclusions More than one-third of patients with biopsy-proven IOIS satisfied criteria for IgG4-RD, but only a few had a definite type."
+        },
+        {
+          "src": "S4",
+          "quote": "Some cases which were previously diagnosed as OIP, have been found to be associated with or have features of IgG4-related disease (IgG4-RD). Increased awareness of IgG4-RD has led to re-classification of these cases of OIP as IgG4-associated orbital inflammation, with important clinical and therapeutic consequences for patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "It accounts for 5-10% of all orbital processes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is among the 3(rd) most common orbital diseases along with thyroid orbitopathy and lymphoproliferative disorder and accounts for 5-10% of orbital processes."
+        }
+      ],
+      "value": "5-10%"
+    },
+    {
+      "text": "Most patients show dramatic improvement within 24 to 48 hours of starting corticosteroid treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Over 75% of patients show dramatic improvement within 24 to 48 hours of treatment (, and )."
+        }
+      ],
+      "value": "75%"
+    },
+    {
+      "text": "In one study, the mean age at presentation was around 45 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A 10-year retrospective review of 65 patients with orbital pseudotumors treated at Massachusetts Eye and Ear Infirmary, Boston, USA, revealed isolated dacryoadenitis (n = 21), isolated myositis (n = 19), concurrent dacryoadenitis and myositis (n = 5), orbital apex syndrome (n = 6), and idiopathic inflammation involving the preseptal region, supraorbital region, sclera, Tenon capsule, orbital fat or optic nerve (n = 14). The mean age at presentation was 45 years."
+        }
+      ],
+      "value": "45 years"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Rapidly progressive bulging of the eye, loss of eye movement, and severe pain are warning signs that need urgent medical attention.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients with fast progressive proptosis, decreased ocular motility and pain are the most frequent alarm signals when these patients are seen in the emergency setting."
+        }
+      ],
+      "sign": "Rapidly worsening bulging eye, loss of eye movement, or severe pain"
+    }
+  ],
+  "how": [
+    {
+      "text": "The exact cause is unknown, but it is thought to be an abnormal immune response.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The exact etiology of OIP is still inconclusive. Previous experimental results have shown that abnormal immune response activation exists in OIP."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause is not known, but immune responses and infections have been suggested.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Currently, there is no systematic research on the pathogenesis of OIP, which may be related to immunity or infection."
+        }
+      ]
+    },
+    {
+      "text": "The inflammation can affect different parts of the orbit, such as the muscles, the tear gland, or the optic nerve.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "OIP can involve the lacrimal gland, sclera, extraocular muscle, optic nerve sheath, etc., mostly confined to the orbit."
+        }
+      ]
+    },
+    {
+      "text": "This leads to symptoms like pain, swelling, and double vision.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Its clinical manifestations have tremendous clinical heterogeneity and vary according to the site of infiltration and the degree of lesions, including orbital pain, swelling, diplopia, proptosis, restricted eye movement, and decreased visual acuity."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "It can occur at any age, but it is most common in middle-aged adults.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The average age of patients is 39–45 years, but OIP can affect people of almost any age."
+        }
+      ],
+      "age": "Middle-aged adults",
+      "title": "Most common age group"
+    },
+    {
+      "text": "It is less common in children, but can occur in them.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although prevalent in the adult population, the disorder is less common in pediatric population."
+        }
+      ],
+      "age": "Children",
+      "title": "Less common in children"
+    }
+  ],
+  "body": [
+    {
+      "text": "The orbit (the bony socket containing the eye) is the main area affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Orbital pseudotumor is a benign intraorbital process confined to the orbit but extra orbital involvement can occur."
+        }
+      ],
+      "part": "Orbit",
+      "name": "Orbit"
+    },
+    {
+      "text": "In rare cases, the inflammation can spread to the sinuses or into the skull.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "OIP can involve the lacrimal gland, sclera, extraocular muscle, optic nerve sheath, etc., mostly confined to the orbit. Still, it also extends to adjacent structures outside the orbit, such as the sinus, in some cases, and occasionally invades intracranial structures."
+        }
+      ],
+      "part": "Sinuses and skull",
+      "name": "Sinuses and skull"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on a combination of symptoms, imaging, and excluding other causes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Clinically, the diagnosis of OIP is usually based on a detailed medical history, clinical manifestations, ultrasonography, magnetic resonance imaging (MRI), computed tomography (CT) imaging findings and pathologic examination."
+        },
+        {
+          "src": "S6",
+          "quote": "To some extent, OIP is a diagnosis of exclusion."
+        }
+      ]
+    },
+    {
+      "text": "MRI is the most important imaging test.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Orbital magnetic resonance imaging is the single most important diagnostic test, but serologic studies are necessary to exclude a systemic cause."
+        }
+      ]
+    },
+    {
+      "text": "A biopsy is not usually done at first, but may be needed if the condition does not respond to treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Biopsy is usually not performed at presentation, as the risk of producing damage to vital structures within the orbit outweighs the benefits. Patients with multiple recurrences, or those unresponsive to therapy, should have biopsy samples taken."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for orbital lymphoma, a type of cancer.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A crucial differential diagnosis that must be excluded is lymphoma. Clinical presentation somewhat differs between the 2 disorders. Patients with malignant lymphoid tumors present with palpable mass lesions more frequently compared to OIP, which frequently present with swollen eyelid, conjunctival congestion, pain, retinal folds, or hemorrhage."
+        }
+      ],
+      "name": "Orbital lymphoma"
+    },
+    {
+      "text": "It can be mistaken for thyroid eye disease (Graves' ophthalmopathy).",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Graves’ ophthalmopathy is an autoimmune disease that is overwhelmingly associated with abnormal thyroid function. OIP involves hypertrophy of the entire extraocular muscle, including the tendon and the muscle belly, whereas in Graves' ophthalmopathy the extraocular muscle involvement is limited to the muscle belly and there is diffuse fatty hyperplasia of the orbit."
+        }
+      ],
+      "name": "Thyroid eye disease"
+    },
+    {
+      "text": "It can be mistaken for an infection of the orbit (orbital cellulitis).",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Orbital cellulitis mostly originates in the paranasal sinuses and may be accompanied by systemic symptoms, elevated peripheral blood leukocyte counts, and sensitivity to antibiotic therapy. It can be distinguished from OIP by medical history, clinical manifestations and imaging examination."
+        }
+      ],
+      "name": "Orbital cellulitis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Corticosteroids are the main treatment and are given to ensure remission.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Corticosteroids are the mainstay of therapy and are administered for several months to ensure remission."
+        },
+        {
+          "src": "S6",
+          "quote": "However, glucocorticoids have relatively large side effects, and long-term use may lead to osteoporosis, peptic ulcer, diabetes, high blood pressure, electrolyte imbalance, etc."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "First-line treatment to ensure remission",
+      "watch": "Long-term use can cause side effects like osteoporosis, diabetes, and high blood pressure.",
+      "standing": "In use"
+    },
+    {
+      "text": "Radiotherapy can be used if steroids do not work or if the condition is getting worse quickly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Radiotherapy may be used in patients who fail to respond to steroids or who have a rapidly progressive course."
+        },
+        {
+          "src": "S6",
+          "quote": "Side effects are less common in reports, mainly including cataracts, increased or decreased tear secretion, and photophobia."
+        }
+      ],
+      "name": "Radiotherapy",
+      "use": "For cases that do not respond to steroids",
+      "watch": "Side effects can include cataracts and changes in tear production.",
+      "standing": "In use"
+    },
+    {
+      "text": "Immunosuppressants like cyclophosphamide, methotrexate, and cyclosporine can be used if both steroids and radiotherapy fail.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For those patients who are refractory to both corticosteroids and radiotherapy, anecdotal reports have suggested the use of chemotherapeutic agents such as cyclophosphamide, methotrexate, and cyclosporine."
+        },
+        {
+          "src": "S6",
+          "quote": "When using it, attention should be paid to its side effects, and blood biochemical indicators should be checked regularly to minimize systemic damage."
+        }
+      ],
+      "name": "Immunosuppressants",
+      "use": "For cases that do not respond to steroids and radiotherapy",
+      "watch": "These drugs can have significant side effects and require close monitoring.",
+      "standing": "In use"
+    },
+    {
+      "text": "Biological agents such as infliximab and rituximab have been used in difficult cases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The biologic agents clinically used in OIP mainly include infliximab, rituximab, tocilizumab, adalimumab and etanercept."
+        },
+        {
+          "src": "S6",
+          "quote": "Potential efficacy, high cost of biologics, possible adverse effects of treatment, and even unanticipated complications should be fully balanced before patients with refractory OIP are treated with biologics."
+        }
+      ],
+      "name": "Biological agents",
+      "use": "For refractory cases",
+      "watch": "These treatments are expensive and can have serious side effects.",
+      "standing": "In use"
+    },
+    {
+      "text": "The whole lump is removed in one operation, which can also provide a sample for the laboratory to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Surgical treatment is suitable for well-defined and fibrosclerotic OIP masses that do not respond well to conservative treatment. For patients with relatively limited masses and clear borders on imaging, the lesions can be removed at one time, and pathological examinations can be performed simultaneously."
+        }
+      ],
+      "name": "Excisional biopsy",
+      "use": "To remove a well-defined lump that does not respond to other treatments and to confirm the diagnosis",
+      "watch": "Suitable only for well-defined and fibrosclerotic masses that do not respond well to conservative treatment",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not inherited and is not caused by a genetic mutation passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can cause significant emotional stress, especially if it recurs or is difficult to treat.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Responses to treatment are generally favorable, but relapse, hormone dependence, and side effects cause enormous emotional stress and a great burden on patients' mental health and quality of life."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is a biopsy necessary at the start of treatment?",
+      "a": {
+        "text": "Some experts say a biopsy is not usually needed at first because of the risk of damage.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Biopsy is usually not performed at presentation, as the risk of producing damage to vital structures within the orbit outweighs the benefits."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other experts say a biopsy is important to confirm the diagnosis.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Thus, biopsy and tissue culture are imperative for definite diagnosis."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the most likely cause of my symptoms?",
+        "What tests do I need to rule out other conditions?",
+        "What are the risks and benefits of the proposed treatment?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How will I know if the treatment is working?",
+        "What side effects should I watch out for?",
+        "What should I do if my symptoms come back?"
+      ]
+    },
+    {
+      "when": "For long-term care",
+      "qs": [
+        "How often will I need follow-up appointments?",
+        "Are there any lifestyle changes I should make?",
+        "What are the chances of the condition coming back?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not known.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The exact etiology of OIP is still inconclusive."
+        }
+      ]
+    },
+    {
+      "text": "It is not fully understood why people develop the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pathogenesis of orbital pseudotumor remains elusive but several lines of evidence point to immune-mediated processes as the likely underlying ocular mechanism."
+        }
+      ]
+    }
+  ]
+}

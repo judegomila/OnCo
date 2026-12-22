@@ -1,0 +1,418 @@
+{
+  "orpha": "157850",
+  "slug": "pantothenate-kinase-associated-neurodegeneration",
+  "name": "Pantothenate kinase-associated neurodegeneration",
+  "synonyms": [
+    "Hallervorden-Spatz syndrome",
+    "NBIA1",
+    "Neurodegeneration with brain iron accumulation type 1",
+    "PKAN"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:157850",
+      "url": "https://www.orpha.net/en/disease/detail/157850",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Behrndt 2024: Femur Fractures in 5 Individuals With Pantothenate Kinase-associated Neurodegeneration: The Role of Dystonia and Suggested Management",
+      "url": "https://doi.org/10.1097/bpo.0000000000002555",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Monteiro 2023: Anesthetic management of deep brain stimulation in Hallervorden-Spatz syndrome: Surviving the \"eye of the tiger\"",
+      "url": "https://doi.org/10.4103/sja.sja_728_22",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Munshi 2022: Redesigning therapies for pantothenate kinase-associated neurodegeneration",
+      "url": "https://doi.org/10.1016/j.jbc.2022.101577",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Videnovic 2023: Study design challenges and strategies in clinical trials for rare diseases: Lessons learned from pantothenate kinase-associated neurodegeneration",
+      "url": "https://doi.org/10.3389/fneur.2023.1098454",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Pan 2020: Atypical pantothenate kinase-associated neurodegeneration with PANK2 mutations : clinical description and a review of the literature",
+      "url": "https://doi.org/10.1080/13554794.2020.1752739",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Lin 2018: Botulinum toxin injection to improve functional independence and to alleviate parenting stress in a child with advanced pantothenate kinase-associated neurodegeneration: A case report and literature review",
+      "url": "https://doi.org/10.1097/md.0000000000010709",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Chang 2020: Pilot trial on the efficacy and safety of pantethine in children with pantothenate kinase-associated neurodegeneration: a single-arm, open-label study",
+      "url": "https://doi.org/10.1186/s13023-020-01530-5",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Sathe 2013: Deep brain stimulation improves quality of life in pantothenate kinase-associated neurodegeneration",
+      "url": "https://doi.org/10.4103/1817-1745.111423",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Pantothenate kinase-associated neurodegeneration is a rare inherited condition that causes iron to build up in the brain, leading to progressive movement problems, speech difficulties, and vision loss. It is caused by changes in the PANK2 gene and is passed from both parents.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Pantothenate kinase–associated neurodegeneration (PKAN) is a rare autosomal recessive disorder that largely affects children and young adults. The disease results from mutations in the pantothenate kinase gene ( PANK2 ), which encodes the first enzyme in the biosynthesis of coenzyme A (CoA) from pantothenic acid (vitamin b5)."
+      },
+      {
+        "src": "S12",
+        "quote": "Panthothenate kinase-associated neurodegeneration (PKAN) is arare neurodegeneration caused by mutations in the pantothenate kinase ( PANK2 ) gene, which is located on chromosome 20p13. These mutations result in iron accumulation in the brain basal ganglia leading to parkinsonism, dysarthria, spasticity, cognitive impairment, and retinopathy."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The clinical presentation of the condition is highly variable and is generally divided into two main forms: classic (early-onset) and atypical (late-onset). Classic PKAN typically presents in early childhood, often before the age of 10, with progressive dystonia, rigidity, and speech difficulties. Atypical PKAN has a later onset, usually in the teenage years, and is more likely to present with speech disorders and psychiatric symptoms before more severe motor issues develop. The condition covers a continuous clinical spectrum, with classic forms showing rapid progression and atypical forms showing slower progression.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The clinical presentation of PKAN can be broadly divided into two forms: early-onset PKAN and late-onset PKAN. Roughly 50% of all PKAN patients suffer from early-onset PKAN, presenting symptoms before age 10 (typically at age 3) in the form of extrapyramidal disorders like dystonia, dysarthria, and rigidity."
+        },
+        {
+          "src": "S5",
+          "quote": "Later-onset PKAN, in contrast, is associated with a varied spectrum of symptoms that tend to present first in the patients' teenage years (typically at age 18). The most common symptoms include speech disorders and psychiatric symptoms, but more severe motor symptoms, such as Parkinsonism and dystonia, can develop as patients age."
+        },
+        {
+          "src": "S6",
+          "quote": "PKAN covers a continuous clinical spectrum with two major forms generally described in the literature: classic (early onset with rapid progression) and atypical (late onset with slower progression, all non-classic phenotypes), based on the age of onset and disease progression."
+        }
+      ]
+    },
+    {
+      "text": "Currently, there is no cure or disease-modifying treatment available for pantothenate kinase-associated neurodegeneration. Management of the movement disorder needs a multidisciplinary approach to help in rehabilitation. This team may include a neurologist, a neurosurgeon, a neuroanesthesiologist, a neuropsychologist, nursing staff, and a physiotherapist.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "No disease-altering treatment is currently available for PKAN."
+        },
+        {
+          "src": "S3",
+          "quote": "The management of such a movement disorder needs a multidisciplinary approach that includes a neurologist, neurosurgeon, neuroanesthesiologist, neuropsychologist, nursing staff, and physiotherapist to help in rehabilitation."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern, meaning a person must inherit two copies of the mutated gene, one from each parent, to develop the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "The prevalence of the condition in Europe is estimated to be between 1 and 9 per 1,000,000 people.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 / 1 000 000"
+    },
+    {
+      "text": "A distinctive \"eye of the tiger\" sign, caused by iron accumulation in the globus pallidus, is a finding on brain MRI scans in some patients.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Furthermore, in some patients with PKAN, iron accumulation in the GP and to a lesser extent in the substantia nigra, gives rise to a distinctive “eye of the tiger” signature on an MRI scan."
+        }
+      ],
+      "value": "Eye of the tiger sign"
+    },
+    {
+      "text": "The condition is caused by mutations in the PANK2 gene, which is located on chromosome 20p13.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Panthothenate kinase-associated neurodegeneration (PKAN) is arare neurodegeneration caused by mutations in the pantothenate kinase ( PANK2 ) gene, which is located on chromosome 20p13."
+        }
+      ],
+      "value": "PANK2 gene"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two copies of a mutated PANK2 gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The mutated gene leads to a deficiency in the PANK2 enzyme, which is needed to make coenzyme A.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disease results from mutations in the pantothenate kinase gene ( PANK2 ), which encodes the first enzyme in the biosynthesis of coenzyme A (CoA) from pantothenic acid (vitamin b5)."
+        }
+      ]
+    },
+    {
+      "text": "A faulty PANK2 enzyme may work less well. This can lower the amount of coenzyme A in cells. That can affect how cells use energy and fats. This includes the TCA cycle and lipid metabolism.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "One proposed mechanism of pathogenesis is that a mutant PANK2 enzyme with reduced activity leads to lower levels of cellular CoA with subsequent impacts on other cellular metabolic machineries including the TCA cycle and lipid metabolism ( A )."
+        }
+      ]
+    },
+    {
+      "text": "In some patients, iron accumulates in the globus pallidus and to a lesser extent in the substantia nigra.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Furthermore, in some patients with PKAN, iron accumulation in the GP and to a lesser extent in the substantia nigra, gives rise to a distinctive “eye of the tiger” signature on an MRI scan."
+        }
+      ]
+    },
+    {
+      "text": "The progressive damage to the brain results in the movement, speech, and vision problems seen in the condition.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "These mutations result in iron accumulation in the brain basal ganglia leading to parkinsonism, dysarthria, spasticity, cognitive impairment, and retinopathy."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the classic form, symptoms typically begin in early childhood, often around the age of 3, with problems such as dystonia and speech difficulties.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Roughly 50% of all PKAN patients suffer from early-onset PKAN, presenting symptoms before age 10 (typically at age 3) in the form of extrapyramidal disorders like dystonia, dysarthria, and rigidity."
+        }
+      ],
+      "age": "Early childhood (typically around age 3)",
+      "title": "Classic (early-onset) form"
+    },
+    {
+      "text": "In the atypical form, symptoms usually appear later, often in the teenage years, and may start with speech or psychiatric issues.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Later-onset PKAN, in contrast, is associated with a varied spectrum of symptoms that tend to present first in the patients' teenage years (typically at age 18). The most common symptoms include speech disorders and psychiatric symptoms, but more severe motor symptoms, such as Parkinsonism and dystonia, can develop as patients age."
+        }
+      ],
+      "age": "Teenage years (typically around age 18)",
+      "title": "Atypical (late-onset) form"
+    }
+  ],
+  "body": [
+    {
+      "text": "These changes can cause iron to build up in the basal ganglia of the brain. This can lead to parkinsonism, slurred speech, stiff muscles, thinking problems, and eye damage.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "These mutations result in iron accumulation in the brain basal ganglia leading to parkinsonism, dysarthria, spasticity, cognitive impairment, and retinopathy."
+        }
+      ],
+      "part": "Brain",
+      "name": "Neurological symptoms"
+    },
+    {
+      "text": "The eyes are also commonly affected, with retinal degeneration leading to vision problems such as night blindness and loss of peripheral vision.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Nyctalopia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Peripheral visual field loss: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Retinal degeneration: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Vision problems"
+    },
+    {
+      "text": "The bones can be affected, with osteopenia (reduced bone density) increasing the risk of fractures, particularly in the legs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This leads to osteopenia and stress on long bones, which pose an increased risk of atraumatic femur fractures."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bone problems"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is usually made based on clinical symptoms and a characteristic \"eye of the tiger\" sign on brain MRI. Genetic testing can be used to confirm mutations in the PANK2 gene.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The diagnosis of PKAN is usually considered based on clinical suspicion and imaging (i.e., MRI); therefore, the diagnostic delay for PKAN is often substantial, except in patients with a positive family history."
+        },
+        {
+          "src": "S12",
+          "quote": "Neuroimaging demonstrated \"eye-of-the-tiger signs\". Through analyzing PANK2 gene, PANK2 NM_153638:c.1133A>G (p.Asp378 Gly) and PANK2 NM_153638:c.1502 T > A (p.lle501Asn), were detected."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be difficult to diagnose, and there is often a significant delay between the onset of symptoms and a confirmed diagnosis, especially if there is no family history.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The diagnosis of PKAN is usually considered based on clinical suspicion and imaging (i.e., MRI); therefore, the diagnostic delay for PKAN is often substantial, except in patients with a positive family history."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Pantethine is a supplement that was tested in a small pilot study to see if it could slow the progression of motor problems. The study found that while it did not significantly improve motor function, it may have slowed the rate of decline in some children.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Conclusions Pantethine could not significantly improve motor function in children with PKAN after 24 weeks treatment, but it may delay the progression of motor dysfunction in our study."
+        }
+      ],
+      "name": "Pantethine",
+      "use": "To potentially slow the progression of motor problems",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Deep brain stimulation is a stereotactic procedure that has been reported to be effective in some cases of the condition, particularly for managing severe dystonia, but reports of it are extremely rare in the literature.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "In recent years, stereotactic procedure like deep brain stimulation has been found effective in resolving the disabling dystonia and improving the quality of life."
+        },
+        {
+          "src": "S3",
+          "quote": "Reports of deep brain stimulation for Hallervorden–Spatz are extremely rare in literature."
+        }
+      ],
+      "name": "Deep brain stimulation",
+      "use": "To help control severe movement problems, such as dystonia",
+      "watch": "Reports of it are extremely rare in the literature.",
+      "standing": "In use"
+    },
+    {
+      "text": "A type A botulinum toxin injection helped a child with advanced PKAN. It improved the child's ability to do things on their own. It also reduced the stress felt by the child's caregivers.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Botulinum toxin type A (BoNT-A) is effective for adult patients with dystonia or spasticity."
+        },
+        {
+          "src": "S13",
+          "quote": "BoNT-A injection was effective to improve functional independence and to alleviate stress of caregivers in the patient with advanced PKAN."
+        }
+      ],
+      "name": "Botulinum toxin",
+      "use": "Dystonia or spasticity",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is the condition passed down in families?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A team of different health workers can help manage symptoms and support rehabilitation. This team may include a neurologist, a neurosurgeon, a neuroanesthesiologist, a neuropsychologist, nurses, and a physiotherapist, all working together.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The management of such a movement disorder needs a multidisciplinary approach that includes a neurologist, neurosurgeon, neuroanesthesiologist, neuropsychologist, nursing staff, and physiotherapist to help in rehabilitation."
+        }
+      ],
+      "title": "Daily living and support"
+    },
+    {
+      "text": "The condition can have an impact on mental health and behavior, with symptoms such as depression and compulsive behaviors being occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Depression: Occasional (29-5%). Compulsive behaviors: Occasional (29-5%)."
+        }
+      ],
+      "title": "Mental health and behavior"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of PKAN does my child have, and what does this mean for their future?",
+        "What are the most common symptoms we should expect, and how can we manage them?",
+        "What kind of support and therapies are available to help my child?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the goals of the current treatment, and how will we know if it is working?",
+        "What are the potential side effects of the treatment, and what should we watch for?",
+        "How often will we need to have check-ups and tests?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "Are there any new treatments or clinical trials that we should know about?",
+        "How can we get support for the whole family, including siblings?",
+        "What should we do if my child's condition suddenly gets worse?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanism by which the lack of coenzyme A leads to iron accumulation and neurodegeneration is not fully understood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although studies conducted so far in various models have led to a significant improvement of our knowledge about the etiology of PKAN, there remains large gaps in our understanding of the molecular and cellular mechanisms underlying its pathology."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether the new treatments being developed will be able to reverse the damage that has already occurred or only prevent the disease from getting worse.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It remains to be determined whether these treatment approaches could eliminate already accumulated cellular damages caused by years of severe disease progression or merely prevent worsening of symptoms."
+        }
+      ]
+    }
+  ]
+}

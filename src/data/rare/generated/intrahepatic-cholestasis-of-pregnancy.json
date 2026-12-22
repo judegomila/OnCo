@@ -1,0 +1,484 @@
+{
+  "orpha": "69665",
+  "slug": "intrahepatic-cholestasis-of-pregnancy",
+  "name": "Intrahepatic cholestasis of pregnancy",
+  "synonyms": [
+    "Gravidic intrahepatic cholestasis",
+    "Pregnancy-related cholestasis",
+    "Recurrent intrahepatic cholestasis of pregnancy"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:69665",
+      "url": "https://www.orpha.net/en/disease/detail/69665",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bicocca 2018: Intrahepatic cholestasis of pregnancy: Review of six national and regional guidelines",
+      "url": "https://doi.org/10.1016/j.ejogrb.2018.10.041",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Chappell 2012: Ursodeoxycholic acid versus placebo, and early term delivery versus expectant management, in women with intrahepatic cholestasis of pregnancy: semifactorial randomised clinical trial",
+      "url": "https://doi.org/10.1136/bmj.e3799",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Wood 2018: Intrahepatic Cholestasis of Pregnancy: A Review of Diagnosis and Management",
+      "url": "https://doi.org/10.1097/ogx.0000000000000524",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Ovadia 2019: Association of adverse perinatal outcomes of intrahepatic cholestasis of pregnancy with biochemical markers: results of aggregate and individual patient data meta-analyses",
+      "url": "https://doi.org/10.1016/s0140-6736(18)31877-4",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Society 2021: Society for Maternal-Fetal Medicine Consult Series #53: Intrahepatic cholestasis of pregnancy: Replaces Consult #13, April 2011",
+      "url": "https://doi.org/10.1016/j.ajog.2020.11.002",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Dixon 2016: The pathophysiology of intrahepatic cholestasis of pregnancy",
+      "url": "https://doi.org/10.1016/j.clinre.2015.12.008",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Ovadia 2021: Ursodeoxycholic acid in intrahepatic cholestasis of pregnancy: a systematic review and individual participant data meta-analysis",
+      "url": "https://doi.org/10.1016/s2468-1253(21)00074-1",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Piechota 2020: Intrahepatic Cholestasis in Pregnancy: Review of the Literature",
+      "url": "https://doi.org/10.3390/jcm9051361",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Geenes 2009: Intrahepatic cholestasis of pregnancy",
+      "url": "https://doi.org/10.3748/wjg.15.2049",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Williamson 2014: Intrahepatic cholestasis of pregnancy",
+      "url": "https://doi.org/10.1097/aog.0000000000000346",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Chappell 2019: Ursodeoxycholic acid versus placebo in women with intrahepatic cholestasis of pregnancy (PITCHES): a randomised controlled trial",
+      "url": "https://doi.org/10.1016/s0140-6736(19)31270-x",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Intrahepatic cholestasis of pregnancy is a liver condition that appears in the late second or third trimester. It causes itching and high bile acids in the mother's blood, and has been linked to stillbirth for the baby.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Intrahepatic cholestasis of pregnancy (ICP) is a poorly understood disease of the late second or third trimester of pregnancy, typically associated with rapid resolution following delivery. It is characterized by pruritis, elevated serum bile acids, and abnormal liver function tests and has been linked to stillbirth, meconium passage, respiratory distress syndrome and fetal asphyxial events."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Intrahepatic cholestasis of pregnancy (ICP) is the most common liver disorder specific to pregnancy. It typically presents in the late second or third trimester with pruritus, elevated serum bile acids, and abnormal liver function tests, and usually resolves rapidly after delivery.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "intrahepatic cholestasis of pregnancy (ICP), also known as obstetric cholestasis (OC), is the commonest, affecting approximately 1 in 140 UK pregnancies. Patients commonly present in the third trimester with severe pruritus and deranged serum liver tests; bile acids are elevated, in severe cases >40 μmol/L."
+        },
+        {
+          "src": "S2",
+          "quote": "Intrahepatic cholestasis of pregnancy (ICP) is a poorly understood disease of the late second or third trimester of pregnancy, typically associated with rapid resolution following delivery. It is characterized by pruritis, elevated serum bile acids, and abnormal liver function tests and has been linked to stillbirth, meconium passage, respiratory distress syndrome and fetal asphyxial events."
+        }
+      ]
+    },
+    {
+      "text": "The condition is associated with adverse perinatal outcomes, including preterm delivery, meconium-stained amniotic fluid, and stillbirth. The risk of stillbirth is increased when serum bile acid concentrations reach 100 μmol/L or more in singleton pregnancies.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The risk of stillbirth is increased in women with intrahepatic cholestasis of pregnancy and singleton pregnancies when serum bile acids concentrations are of 100 μmol/L or more."
+        },
+        {
+          "src": "S9",
+          "quote": "Although intrahepatic cholestasis of pregnancy poses little risk for women, this condition carries a significant risk for the fetus, including complications such as preterm delivery, meconium-stained amniotic fluid, and stillbirth."
+        }
+      ]
+    },
+    {
+      "text": "Ursodeoxycholic acid is the first-line treatment for maternal symptoms. Large trials have not shown a definitive reduction in adverse perinatal outcomes.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "we recommend that ursodeoxycholic acid be used as the first-line agent for the treatment of maternal symptoms of intrahepatic cholestasis of pregnancy (GRADE 1A)"
+        },
+        {
+          "src": "S20",
+          "quote": "Treatment with ursodeoxycholic acid does not reduce adverse perinatal outcomes in women with intrahepatic cholestasis of pregnancy. Therefore, its routine use for this condition should be reconsidered."
+        }
+      ]
+    },
+    {
+      "text": "For women with total bile acid levels of 100 μmol/L or more, delivery is recommended at 36 weeks; for those with lower levels, delivery is recommended between 36 and 39 weeks.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "we recommend that patients with total bile acid levels of ≥100 μmol/L be offered delivery at 36 0/7 weeks of gestation, given that the risk of stillbirth increases substantially around this gestational age (GRADE 1B)"
+        },
+        {
+          "src": "S9",
+          "quote": "we recommend delivery between 36 0/7 and 39 0/7 weeks of gestation for patients with intrahepatic cholestasis of pregnancy and total bile acid levels of <100 μmol/L (GRADE 1C)"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Incidence",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Intrahepatic cholestasis of pregnancy (ICP) complicates approximately 0.2% to 2% of pregnancies and can lead to increased fetal risks in pregnancy."
+        }
+      ],
+      "value": "0.2% to 2%"
+    },
+    {
+      "text": "Primary symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pruritus: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Pruritus (itching)"
+    },
+    {
+      "text": "Stillbirth risk threshold",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The risk of stillbirth is increased in women with intrahepatic cholestasis of pregnancy and singleton pregnancies when serum bile acids concentrations are of 100 μmol/L or more."
+        }
+      ],
+      "value": "≥100 μmol/L"
+    },
+    {
+      "text": "Recurrence in future pregnancies",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The disease resolves spontaneously after delivery; however, it tends to recur in a more severe form in 45–90% of subsequent pregnancies."
+        }
+      ],
+      "value": "45 to 90%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Genetic and hormonal factors affect how the liver handles bile acids during pregnancy.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Elevated levels of gestational hormones and genetic predispositions are important factors for the development of ICP; among the latter, mutations in hepatobiliary transport proteins (multidrug resistance protein 3-MDR3, bile salt export pump- BSEP) play a major role."
+        }
+      ]
+    },
+    {
+      "text": "Bile acids build up in the mother's blood instead of being excreted properly.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "some mothers may experience an excessive increase in bile acid levels as a consequence of intrahepatic cholestasis of pregnancy (ICP)."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis is based on itching, often on the palms and soles, and elevated bile acid levels.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The diagnosis of ICP is based on symptoms of pruritus that typically include the palms and soles, as well as elevated bile acid levels."
+        }
+      ]
+    },
+    {
+      "text": "Raised fetal bile acid levels have been proposed to result in fetal arrhythmia and subsequent anoxia or fetal death.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It has been proposed that raised fetal bile acid levels in affected pregnancies result in fetal arrhythmia and subsequent anoxia or fetal death."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition usually begins in the late second or third trimester of pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Intrahepatic cholestasis of pregnancy (ICP) is a poorly understood disease of the late second or third trimester of pregnancy, typically associated with rapid resolution following delivery."
+        }
+      ],
+      "age": "Late second or third trimester",
+      "title": "Onset"
+    },
+    {
+      "text": "Symptoms and liver test abnormalities typically resolve within a few weeks after delivery.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The itching typically subsides almost immediately after delivery and the serum bile acid and liver enzyme levels normalise within a few weeks."
+        }
+      ],
+      "age": "Post-delivery",
+      "title": "Resolution"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver is the primary organ affected, showing elevated bile acids.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Intrahepatic cholestasis of pregnancy is a hepatic disorder characterized by pruritus and an elevation in serum bile acid levels."
+        }
+      ],
+      "part": "Liver",
+      "name": "Hepatic"
+    },
+    {
+      "text": "The skin experiences itching, often without a rash.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The clinical features are maternal pruritus in the absence of a rash and deranged liver function tests, including raised serum bile acids."
+        }
+      ],
+      "part": "Skin",
+      "name": "Dermatological"
+    },
+    {
+      "text": "The fetus is at risk of complications such as preterm birth, meconium-stained fluid, and stillbirth.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "this condition carries a significant risk for the fetus, including complications such as preterm delivery, meconium-stained amniotic fluid, and stillbirth."
+        }
+      ],
+      "part": "Fetus",
+      "name": "Fetal"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Measurement of serum bile acid and liver transaminase levels is recommended in patients with suspected intrahepatic cholestasis of pregnancy.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "we recommend measurement of serum bile acid and liver transaminase levels in patients with suspected intrahepatic cholestasis of pregnancy (GRADE 1B)"
+        }
+      ],
+      "organ": "Liver",
+      "test": "Serum bile acid and liver transaminase levels",
+      "who": "Patients with suspected ICP",
+      "start": "",
+      "repeat": ""
+    },
+    {
+      "text": "For a pregnant person diagnosed with intrahepatic cholestasis of pregnancy, we suggest starting antenatal fetal surveillance at the point in pregnancy when delivery would be carried out if fetal tests are abnormal. If the diagnosis is made later in pregnancy, surveillance should start at the time of diagnosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "we suggest that patients with a diagnosis of intrahepatic cholestasis of pregnancy begin antenatal fetal surveillance at a gestational age when delivery would be performed in response to abnormal fetal testing results or at the time of diagnosis if the diagnosis is made later in gestation (GRADE 2C)"
+        }
+      ],
+      "organ": "Fetus",
+      "test": "Antenatal fetal surveillance",
+      "who": "Patients with a diagnosis of ICP",
+      "start": "At diagnosis or when delivery would be performed for abnormal testing",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on symptoms of itching and elevated bile acid levels, with other causes of liver dysfunction ruled out.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The diagnosis of ICP is based on symptoms of pruritus that typically include the palms and soles, as well as elevated bile acid levels. Other liver function tests such as alanine aminotransferase and aspartate aminotransferase are also frequently elevated, and other causes of liver dysfunction should be ruled out."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Other causes of liver dysfunction should be ruled out.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "other causes of liver dysfunction should be ruled out."
+        }
+      ],
+      "name": "Other liver dysfunction"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Ursodeoxycholic acid is used to treat maternal symptoms.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "we recommend that ursodeoxycholic acid be used as the first-line agent for the treatment of maternal symptoms of intrahepatic cholestasis of pregnancy (GRADE 1A)"
+        }
+      ],
+      "name": "Ursodeoxycholic acid",
+      "use": "Maternal symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Timed delivery is used to reduce the risk of stillbirth, particularly for women with high bile acid levels.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "we recommend that patients with total bile acid levels of ≥100 μmol/L be offered delivery at 36 0/7 weeks of gestation, given that the risk of stillbirth increases substantially around this gestational age (GRADE 1B)"
+        }
+      ],
+      "name": "Timed delivery",
+      "use": "Prevention of stillbirth",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Antenatal corticosteroids are given to help the baby's lungs mature if delivery is planned before 37 weeks.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "we recommend administration of antenatal corticosteroids for fetal lung maturity for patients delivering before 37 0/7 weeks of gestation if not previously administered (GRADE 1A)"
+        }
+      ],
+      "name": "Antenatal corticosteroids",
+      "use": "Fetal lung maturity",
+      "watch": "Only for delivery before 37 weeks.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition tends to recur in subsequent pregnancies, with a reported rate of 45 to 90%.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The disease resolves spontaneously after delivery; however, it tends to recur in a more severe form in 45–90% of subsequent pregnancies."
+        }
+      ],
+      "q": "Will it come back in my next pregnancy?"
+    },
+    {
+      "text": "Genetic factors, such as mutations in transport proteins, can increase susceptibility to the condition.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "mutations in hepatobiliary transport proteins (multidrug resistance protein 3-MDR3, bile salt export pump- BSEP) play a major role."
+        }
+      ],
+      "q": "Is it genetic?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The itching often gets worse at night. This can lead to trouble sleeping, irritability, and even depression.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Pruritus tends to exacerbate during the night, possibly entailing insomnia, irritability, and even depression."
+        }
+      ],
+      "title": "Mental health and sleep"
+    },
+    {
+      "text": "Patients are advised to follow a light and low-fat diet.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Patients should follow a light and low-fat diet."
+        }
+      ],
+      "title": "Diet"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does ursodeoxycholic acid improve fetal outcomes?",
+      "a": {
+        "text": "Some meta-analyses suggest it reduces a composite of stillbirth and preterm birth in randomised trials.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "when considering only randomised controlled trials, ursodeoxycholic acid was associated with a reduction in stillbirth in combination with preterm birth, providing evidence for the clinical benefit of antenatal ursodeoxycholic acid treatment."
+          }
+        ]
+      },
+      "b": {
+        "text": "A randomised trial found that it does not reduce adverse perinatal outcomes, suggesting routine use should be reconsidered.",
+        "evidence": [
+          {
+            "src": "S20",
+            "quote": "Treatment with ursodeoxycholic acid does not reduce adverse perinatal outcomes in women with intrahepatic cholestasis of pregnancy. Therefore, its routine use for this condition should be reconsidered."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What is my current bile acid level and how does it affect my baby's risk?",
+        "Are there other causes for my itching that need to be ruled out?",
+        "How often will I need to have blood tests to monitor my condition?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the benefits and risks of taking ursodeoxycholic acid for me?",
+        "How will we monitor the baby's well-being during the pregnancy?",
+        "What signs should I look for that mean I should contact the team urgently?"
+      ]
+    },
+    {
+      "when": "Delivery",
+      "qs": [
+        "At what stage of pregnancy would you recommend delivery for my specific case?",
+        "What are the risks of early delivery for my baby?",
+        "How will my condition be managed if I go into labour early?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanisms by which the fetal complications occur are not fully understood.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Equally unclear are the mechanisms by which the fetal complications occur."
+        }
+      ]
+    },
+    {
+      "text": "The long-term health consequences for the mother and child are still being studied.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "We also review recent developments regarding our knowledge of placental and fetal pathophysiology and the long-term health consequences for the mother and child."
+        }
+      ]
+    }
+  ]
+}

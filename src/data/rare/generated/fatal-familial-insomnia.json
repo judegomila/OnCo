@@ -1,0 +1,476 @@
+{
+  "orpha": "466",
+  "slug": "fatal-familial-insomnia",
+  "name": "Fatal familial insomnia",
+  "synonyms": [
+    "FFI"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S2": {
+      "label": "Wu 2018: Expert Consensus on Clinical Diagnostic Criteria for Fatal Familial Insomnia",
+      "url": "https://doi.org/10.4103/0366-6999.235115",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Schenkein 2006: Self management of fatal familial insomnia. Part 1: what is FFI?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17406188/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Schenkein 2006: Self-management of fatal familial insomnia. Part 2: case report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17406189/",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Baldelli 2019: Fatal familial insomnia and Agrypnia Excitata: Autonomic dysfunctions and pathophysiological implications",
+      "url": "https://doi.org/10.1016/j.autneu.2019.02.007",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Yukang 2021: A fatal familial insomnia patient newly diagnosed as having depression: A case report",
+      "url": "https://doi.org/10.1097/md.0000000000027544",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Wang 2024: A case report of fatal familial insomnia with cerebrospinal fluid leukocytosis during the COVID-19 epidemic and review of the literature",
+      "url": "https://doi.org/10.1080/19336896.2023.2298520",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Kalbarczyk 2026: A sleep that never comes: Prions and their role in fatal familial insomnia - a literature review",
+      "url": "https://doi.org/10.36740/merkur202603117",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Fatal familial insomnia is an inherited prion disease that damages the thalamus, the part of the brain that controls sleep. It is passed from parent to child.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "FFI is a genetic prion disease transmitted in an autosomal dominant pattern."
+      },
+      {
+        "src": "S2",
+        "quote": "This results in PrP that becomes more susceptible to transformation into an abnormal misfolded form, triggering a selective loss of neurons in the limbic thalamus and corticolimbic regions."
+      },
+      {
+        "src": "S10",
+        "quote": "The disease primarily affects the thalamus - a brain structure responsible for regulating the sleep-wake cycle."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Fatal familial insomnia is an inherited prion disease caused by a specific change in the PRNP gene. It is passed down in an autosomal dominant pattern. The disease is extremely rare, with an estimated annual incidence of about one in a million people worldwide.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "FFI is a genetic prion disease transmitted in an autosomal dominant pattern."
+        },
+        {
+          "src": "S2",
+          "quote": "It is associated with a missense GAC to AAC mutation at codon 178 of the prion protein ( PRNP ) gene located on chromosome 20, which leads to a substitution of asparagine for aspartic acid (D178N)."
+        },
+        {
+          "src": "S2",
+          "quote": "It is speculated that the annual incidence of FFI worldwide is about one out of a million people."
+        }
+      ]
+    },
+    {
+      "text": "A definitive diagnosis requires genetic testing to identify the D178N mutation combined with methionine at codon 129. Other supportive tests include polysomnography, which shows a loss of sleep spindles, and PET scans, which reveal reduced activity in the thalamus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If the PRNP gene test is positive, a diagnosis of definitive FFI can be confirmed. PRNP gene sequencing revealed D178N mutation with methionine polymorphism at codon 129."
+        },
+        {
+          "src": "S2",
+          "quote": "A key early polysomnographic sign of the disease onset is the loss of sleep spindles and K-complexes."
+        },
+        {
+          "src": "S2",
+          "quote": "PET study typically indicated hypometabolism predominantly in the thalamus and cingulate cortex in FFI."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no cure or treatment that stops the progression of fatal familial insomnia. Management is focused on palliative care to ease symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fatal familial insomnia (FFI) is a genetically transmitted neurodegenerative prion disease that incurs great suffering and has neither a treatment nor a cure."
+        },
+        {
+          "src": "S3",
+          "quote": "The clinical literature is devoid of management plans (other than palliative)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The mean age at onset of FFI is approximately 50 years (range, 21–62 years)"
+        }
+      ],
+      "value": "Around 50 years"
+    },
+    {
+      "text": "Typical duration of the disease",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the duration of FFI ranges from 7 to 25 months."
+        }
+      ],
+      "value": "7 to 25 months"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is associated with a missense GAC to AAC mutation at codon 178 of the prion protein ( PRNP ) gene located on chromosome 20, which leads to a substitution of asparagine for aspartic acid (D178N)."
+        }
+      ],
+      "value": "PRNP D178N mutation"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the PRNP gene can be passed from a parent to a child.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "FFI is a genetic prion disease transmitted in an autosomal dominant pattern."
+        }
+      ]
+    },
+    {
+      "text": "This change makes the body's normal prion protein more susceptible to transforming into an abnormal misfolded form.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This results in PrP that becomes more susceptible to transformation into an abnormal misfolded form"
+        }
+      ]
+    },
+    {
+      "text": "The abnormal prion protein causes a selective loss of nerve cells in the limbic thalamus and corticolimbic regions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This results in PrP that becomes more susceptible to transformation into an abnormal misfolded form, triggering a selective loss of neurons in the limbic thalamus and corticolimbic regions."
+        }
+      ]
+    },
+    {
+      "text": "This disease mainly affects the thalamus. The thalamus is a part of the brain that helps control sleep and waking.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The disease primarily affects the thalamus - a brain structure responsible for regulating the sleep-wake cycle."
+        }
+      ]
+    },
+    {
+      "text": "The disease progresses from initial insomnia and mood disturbances to a complete loss of the ability to sleep, and ultimately to dementia.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "FFI develops in four stages, starting with initial insomnia and mood disturbances, progressing to a complete loss of the ability to sleep, and ultimately leading to the final stage of dementia and death within approximately 18 months from symptom onset."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The disease typically begins in middle age, with an average onset around 50 years old.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The mean age at onset of FFI is approximately 50 years (range, 21–62 years)"
+        }
+      ],
+      "age": "Middle age",
+      "title": "Onset"
+    },
+    {
+      "text": "Early symptoms include sleep problems and mood changes, which gradually worsen.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "FFI develops in four stages, starting with initial insomnia and mood disturbances, progressing to a complete loss of the ability to sleep, and ultimately leading to the final stage of dementia and death within approximately 18 months from symptom onset."
+        }
+      ],
+      "age": "Progression",
+      "title": "Progression"
+    }
+  ],
+  "body": [
+    {
+      "text": "The thalamus is the main area of the brain damaged by the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pathologically, FFI is characterized by severe and selective thalamic degeneration, especially in the mediodorsal and anterior ventral nuclei"
+        }
+      ],
+      "part": "Brain",
+      "name": "Thalamus"
+    },
+    {
+      "text": "The body's automatic systems become overactive and difficult to control.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Alteration of autonomic functions is a great burden for FFI patients consisting in sympathetic overactivation, dysregulation of its physiological responses and disruption of circadian rhythms."
+        }
+      ],
+      "part": "Autonomic nervous system",
+      "name": "Autonomic nervous system"
+    },
+    {
+      "text": "Movement problems can occur, including unsteady walking.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The prominent motor impairment is a gait dysfunction, and its severity and features may be related to duration and genotype."
+        }
+      ],
+      "part": "Movement",
+      "name": "Motor function"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A genetic test can confirm FFI. It looks for a change called D178N in the PRNP gene, together with methionine at codon 129.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If the PRNP gene test is positive, a diagnosis of definitive FFI can be confirmed. PRNP gene sequencing revealed D178N mutation with methionine polymorphism at codon 129."
+        }
+      ]
+    },
+    {
+      "text": "A sleep study (polysomnography) can show early signs, such as the loss of normal sleep patterns called sleep spindles.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A key early polysomnographic sign of the disease onset is the loss of sleep spindles and K-complexes."
+        }
+      ]
+    },
+    {
+      "text": "A PET scan may show lower activity in the thalamus. This can support the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "PET study typically indicated hypometabolism predominantly in the thalamus and cingulate cortex in FFI."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be difficult because the clinical features vary, the diagnostic tests are not very sensitive, and there may be no family history.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, the diagnosis of FFI might be difficult because of the heterogeneity of clinical features, low sensitivity of diagnostic tests, and absence of family history."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Creutzfeldt-Jakob disease (CJD) can look similar. FFI patients are more likely to have severe insomnia and a longer illness. They are less likely to have certain brain scan findings typical of CJD.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "FFI patients are more likely to have longer disease durations, and severe insomnia and dysautonomia, and are less likely to have typical CJD-like cortical ribboning in DWI."
+        }
+      ],
+      "name": "Creutzfeldt-Jakob disease (CJD)"
+    },
+    {
+      "text": "Gerstmann-Sträussler-Scheinker disease (GSS) is another prion disease that can cause similar symptoms, but it typically starts with unsteady walking and has a longer course of about 5 years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Gerstmann Sträussler Scheinker disease (GSS) is another prion disease that shares similar clinical manifestations with FFI. It typically presents as a subacute progressive ataxic and/or parkinsonian disorder with a later onset of cognitive impairment. The mean disease duration is around 5 years"
+        }
+      ],
+      "name": "Gerstmann-Sträussler-Scheinker disease (GSS)"
+    },
+    {
+      "text": "Limbic encephalitis can cause similar confusion and movement problems, but it has a faster onset and is often associated with inflammation in the fluid around the brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Unlike FFI, patients with paraneoplastic and nonparaneoplastic limbic encephalitis have acute/subacute onsets, and symptoms peak within days to weeks; CSF tests usually show pleocytosis and an increased protein level."
+        }
+      ],
+      "name": "Limbic encephalitis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "There is no medicine or treatment that can cure fatal familial insomnia or stop it from getting worse. Care is focused on managing symptoms and providing comfort.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fatal familial insomnia (FFI) is a genetically transmitted neurodegenerative prion disease that incurs great suffering and has neither a treatment nor a cure."
+        },
+        {
+          "src": "S3",
+          "quote": "The clinical literature is devoid of management plans (other than palliative)."
+        }
+      ],
+      "name": "Palliative care",
+      "use": "To manage symptoms and provide comfort",
+      "watch": "It does not change the course of the disease.",
+      "standing": "In use"
+    },
+    {
+      "text": "One case report describes a person who used a combination of methods, including sleep-inducing drugs and other strategies, to try to manage their symptoms. This person lived longer than the average, but the methods did not prevent death. This is from a single case and not a proven treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Interventions included vitamin supplementation, narcoleptics, anesthesia, stimulants, sensory deprivation, exercise, light entrainment, growth hormone, and electroconvulsive therapy (ECT)."
+        },
+        {
+          "src": "S4",
+          "quote": "The patient exceeded the average survival time by nearly 1 year, and during this time (when most patients are totally incapacitated), he was able to write a book and to successfully drive hundreds of miles."
+        },
+        {
+          "src": "S4",
+          "quote": "Methods to induce sleep may extend and enhance life during the disease course, although they do not prevent death."
+        }
+      ],
+      "name": "Self-management strategies (case report)",
+      "use": "To induce sleep and manage symptoms",
+      "watch": "Based on a single case report; not a standard or proven treatment.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The disease is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "FFI is a genetic prion disease transmitted in an autosomal dominant pattern."
+        }
+      ],
+      "q": "How is it passed down in the family?"
+    },
+    {
+      "text": "A person who inherits the gene change is very likely to develop the disease, but the age at which symptoms start can vary widely and is not predictable from the age of onset in a parent.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "According to recent studies, D178N variants have evidence of high penetrance, conveying lifetime risk of > 90%. But age of onset ranges from 12 to 89 years old for D178N variants. And an individual’s age of onset does not appear to be predicted by their affected parent’s age of onset"
+        }
+      ],
+      "q": "What is the chance of developing the disease if you have the gene?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The disease can cause a decline in the ability to move around on one's own, along with serious mental disorders.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Mobility dysfunction of the patient was further aggravated. He was no longer able to move around on his own, and there were serious mental disorders."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "This condition moves fast. It has four stages. It starts with trouble sleeping and mood changes. Then, the person loses the ability to sleep completely. The last stage is dementia. Death usually happens about 18 months after the first symptoms appear.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "FFI develops in four stages, starting with initial insomnia and mood disturbances, progressing to a complete loss of the ability to sleep, and ultimately leading to the final stage of dementia and death within approximately 18 months from symptom onset."
+        }
+      ],
+      "title": "Mental health and planning"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the disease course in China longer than in Europe?",
+      "a": {
+        "text": "Some sources suggest the disease may last longer in Chinese patients.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "The clinical duration of FFI among the Chinese cases ranges from 6 to 38 months, which seems much longer than that for European patients."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources give a wider range for the disease duration that includes both shorter and longer courses.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "the course of the disease ranges from 2 to 48 months."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis?",
+        "What does the genetic result mean for my family members?",
+        "Who can provide genetic counseling for our family?"
+      ]
+    },
+    {
+      "when": "Managing symptoms",
+      "qs": [
+        "What can be done to help with sleep and comfort?",
+        "How can we manage the changes in heart rate and blood pressure?",
+        "What kind of support is available for the family?"
+      ]
+    },
+    {
+      "when": "Planning ahead",
+      "qs": [
+        "What should we expect in the coming months?",
+        "How can we make sure the patient's wishes are known and respected?",
+        "What resources are available for palliative care?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The physiological function of the prion protein remains enigmatic.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although highly expressed in brain tissues, the physiological function of the prion protein (PrP) remains enigmatic."
+        }
+      ]
+    },
+    {
+      "text": "For D178N gene changes, symptoms can start between ages 12 and 89. A person’s age when symptoms start does not seem to match the age their affected parent had symptoms.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "But age of onset ranges from 12 to 89 years old for D178N variants. And an individual’s age of onset does not appear to be predicted by their affected parent’s age of onset"
+        }
+      ]
+    }
+  ]
+}

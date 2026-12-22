@@ -1,0 +1,386 @@
+{
+  "orpha": "16",
+  "slug": "blue-cone-monochromatism",
+  "name": "Blue cone monochromatism",
+  "synonyms": [
+    "Atypical X-linked achromatopsia",
+    "Blue cone monochromacy",
+    "Color blindness, blue monocone monochromatic type",
+    "S cone monochromacy",
+    "S cone monochromatism",
+    "X-linked incomplete achromatopsia"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S2": {
+      "label": "Sechrest 2023: Blue cone monochromacy and gene therapy",
+      "url": "https://doi.org/10.1016/j.visres.2023.108221",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Hartung 2025: Blue Cone Monochromatism",
+      "url": "https://doi.org/10.1007/978-3-031-72230-1_14",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Blue cone monochromatism is a rare inherited eye condition that affects color vision and sharpness of sight. It is an X-linked recessive disease, and males are predominantly affected. People with the condition can see blue colors but have trouble seeing red and green, and their eyes may move in a steady rhythm.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Blue cone monochromatism (BCM) is a rare X-linked recessive disease characterized by an absent function of L and M cones and a normal function of S cones and rods."
+      },
+      {
+        "src": "S4",
+        "quote": "The estimated prevalence is 1 in 100,000 individuals, and males are predominantly affected."
+      },
+      {
+        "src": "S4",
+        "quote": "The clinical features include impaired color vision (patients only see colors in the blue range of light) and poor visual acuity (between 20/80 and 20/200), photophobia, pendular nystagmus (which may improve over time), and myopia."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Blue cone monochromatism is a rare X-linked recessive condition where the long- and middle-wavelength cones in the eye do not function, while the short-wavelength cones and rods remain normal. This leads to a specific type of color blindness where only blue-range colors are perceived. The condition is present from birth or early infancy and is predominantly seen in males.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Blue cone monochromatism (BCM) is a rare X-linked recessive disease characterized by an absent function of L and M cones and a normal function of S cones and rods."
+        },
+        {
+          "src": "S4",
+          "quote": "The patients usually present at birth or in early infancy."
+        },
+        {
+          "src": "S4",
+          "quote": "The estimated prevalence is 1 in 100,000 individuals, and males are predominantly affected."
+        }
+      ]
+    },
+    {
+      "text": "The main clinical features include poor visual acuity, typically between 20/80 and 20/200, and a severe impairment in color discrimination. Patients also commonly experience myopia (nearsightedness) and pendular nystagmus, which is a rhythmic eye movement that may improve over time. Photophobia, or sensitivity to light, is also a frequent symptom.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical features include impaired color vision (patients only see colors in the blue range of light) and poor visual acuity (between 20/80 and 20/200), photophobia, pendular nystagmus (which may improve over time), and myopia."
+        }
+      ]
+    },
+    {
+      "text": "The condition is usually stable, but some people may develop progressive central retinal atrophy later in life. Blue cone monochromatism can be told apart from achromatopsia: people with blue cone monochromatism have better visual acuity, preserved tritan (blue-yellow) discrimination, and myopia, whereas achromatopsia typically presents with hyperopia (farsightedness).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The condition is typically stationary, but progressive central retinal atrophy may be seen later in life."
+        },
+        {
+          "src": "S4",
+          "quote": "However, BCM patients have better visual acuity, preserved tritan discrimination, and myopia (as opposed to hyperopia in achromatopsia)."
+        }
+      ]
+    },
+    {
+      "text": "Doctors can support the diagnosis with electrical eye tests, colour vision tests using Berson plates, and a careful family history. The way the condition is passed down helps tell it apart from achromatopsia. In this condition, it is passed on through the X chromosome in a pattern that mainly affects boys. In achromatopsia, it is passed down from both parents. The condition is caused by changes in the OPN1LW/OPN1MW gene group on the X chromosome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Electrophysiology, psychophysical testing (using Berson plates), and family history (x-linked recessive vs. autosomal recessive) help distinguish the two conditions."
+        },
+        {
+          "src": "S2",
+          "quote": "Blue cone monochromacy (BCM) is a congenital vision disorder characterized by complete loss or severely reduced long- and middle-wavelength cone function, caused by mutations in the OPN1LW/OPN1MW gene cluster on the X-chromosome."
+        }
+      ]
+    },
+    {
+      "text": "Research is currently focused on gene therapy to treat the condition. Animal models, particularly mice, are being used to study the two most common causes of blue cone monochromatism and to test potential treatments for deletion mutations. These studies are in the proof-of-concept stage and aim to provide future clinical trials.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In this review, we cover the genetic causes of BCM, clinical features of BCM patients, genetic testing, and clinical outcome measurements for future BCM clinical trials."
+        },
+        {
+          "src": "S2",
+          "quote": "We describe two mouse models resembling the two most common causes of BCM, current progress in proof-of-concept studies to treat BCM with deletion mutations, the challenges we face, and future directions."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The estimated prevalence is 1 in 100,000 individuals, and males are predominantly affected."
+        }
+      ],
+      "value": "1 in 100,000"
+    },
+    {
+      "text": "Who it affects",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The estimated prevalence is 1 in 100,000 individuals, and males are predominantly affected."
+        }
+      ],
+      "value": "Males"
+    },
+    {
+      "text": "Typical visual acuity",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical features include impaired color vision (patients only see colors in the blue range of light) and poor visual acuity (between 20/80 and 20/200), photophobia, pendular nystagmus (which may improve over time), and myopia."
+        }
+      ],
+      "value": "20/80 to 20/200"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Blue cone monochromatism (BCM) is a rare X-linked recessive disease characterized by an absent function of L and M cones and a normal function of S cones and rods."
+        }
+      ],
+      "value": "X-linked recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the OPN1LW or OPN1MW gene on the X chromosome occurs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Blue cone monochromacy (BCM) is a congenital vision disorder characterized by complete loss or severely reduced long- and middle-wavelength cone function, caused by mutations in the OPN1LW/OPN1MW gene cluster on the X-chromosome."
+        }
+      ]
+    },
+    {
+      "text": "This change stops the long- and middle-wavelength cones in the eye from working properly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Blue cone monochromatism (BCM) is a rare X-linked recessive disease characterized by an absent function of L and M cones and a normal function of S cones and rods."
+        }
+      ]
+    },
+    {
+      "text": "People with the condition can only see colors in the blue range of light.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical features include impaired color vision (patients only see colors in the blue range of light) and poor visual acuity (between 20/80 and 20/200), photophobia, pendular nystagmus (which may improve over time), and myopia."
+        }
+      ]
+    },
+    {
+      "text": "The condition is associated with poor sharpness of vision, nearsightedness, and a rhythmic eye movement called nystagmus.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical features include impaired color vision (patients only see colors in the blue range of light) and poor visual acuity (between 20/80 and 20/200), photophobia, pendular nystagmus (which may improve over time), and myopia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is usually noticed at birth or in early infancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The patients usually present at birth or in early infancy."
+        }
+      ],
+      "age": "Birth or early infancy",
+      "title": "Presentation"
+    },
+    {
+      "text": "The condition usually stays the same, but the centre of the retina may slowly thin later in life.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The condition is typically stationary, but progressive central retinal atrophy may be seen later in life."
+        }
+      ],
+      "age": "Later in life",
+      "title": "Progression"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition is associated with poor color vision, reduced visual acuity, myopia, and nystagmus. Photophobia is also a feature.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical features include impaired color vision (patients only see colors in the blue range of light) and poor visual acuity (between 20/80 and 20/200), photophobia, pendular nystagmus (which may improve over time), and myopia."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Vision and eye movement"
+    },
+    {
+      "text": "The long- and middle-wavelength cones are absent or non-functional, while the short-wavelength cones and rods are normal. Progressive central retinal atrophy may occur later in life.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Blue cone monochromatism (BCM) is a rare X-linked recessive disease characterized by an absent function of L and M cones and a normal function of S cones and rods."
+        },
+        {
+          "src": "S4",
+          "quote": "The condition is typically stationary, but progressive central retinal atrophy may be seen later in life."
+        }
+      ],
+      "part": "Retina",
+      "name": "Cone function"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Electrophysiology tests and psychophysical testing using Berson plates help distinguish blue cone monochromatism from achromatopsia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Electrophysiology, psychophysical testing (using Berson plates), and family history (x-linked recessive vs. autosomal recessive) help distinguish the two conditions."
+        }
+      ]
+    },
+    {
+      "text": "Family history helps distinguish blue cone monochromatism from achromatopsia, as blue cone monochromatism is inherited in an X-linked recessive pattern while achromatopsia is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Electrophysiology, psychophysical testing (using Berson plates), and family history (x-linked recessive vs. autosomal recessive) help distinguish the two conditions."
+        }
+      ]
+    },
+    {
+      "text": "The condition is caused by changes in the OPN1LW/OPN1MW gene group on the X chromosome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Blue cone monochromacy (BCM) is a congenital vision disorder characterized by complete loss or severely reduced long- and middle-wavelength cone function, caused by mutations in the OPN1LW/OPN1MW gene cluster on the X-chromosome."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Rod monochromatism (achromatopsia) is a condition that can be mistaken for blue cone monochromatism. It is an autosomal recessive disease that affects all three types of cones. Blue cone monochromatism is distinguished by better visual acuity, preserved tritan (blue-yellow) discrimination, and myopia, whereas achromatopsia typically presents with hyperopia (farsightedness).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The presentation is similar to rod monochromatism (achromatopsia), an autosomal recessive disease that affects all three types of cones."
+        },
+        {
+          "src": "S4",
+          "quote": "However, BCM patients have better visual acuity, preserved tritan discrimination, and myopia (as opposed to hyperopia in achromatopsia)."
+        }
+      ],
+      "name": "Rod monochromatism (achromatopsia)"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Blue cone monochromatism is inherited in an X-linked recessive pattern. Males are predominantly affected.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Blue cone monochromatism (BCM) is a rare X-linked recessive disease characterized by an absent function of L and M cones and a normal function of S cones and rods."
+        },
+        {
+          "src": "S4",
+          "quote": "The estimated prevalence is 1 in 100,000 individuals, and males are predominantly affected."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Family history is an important part of the diagnosis, as the X-linked recessive pattern can be identified by looking at which family members are affected.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Electrophysiology, psychophysical testing (using Berson plates), and family history (x-linked recessive vs. autosomal recessive) help distinguish the two conditions."
+        }
+      ],
+      "q": "How does family history help?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with blue cone monochromatism have poor visual acuity, typically between 20/80 and 20/200.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical features include impaired color vision (patients only see colors in the blue range of light) and poor visual acuity (between 20/80 and 20/200), photophobia, pendular nystagmus (which may improve over time), and myopia."
+        }
+      ],
+      "title": "Daily activities"
+    },
+    {
+      "text": "Photophobia, or sensitivity to light, is a feature of the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical features include impaired color vision (patients only see colors in the blue range of light) and poor visual acuity (between 20/80 and 20/200), photophobia, pendular nystagmus (which may improve over time), and myopia."
+        }
+      ],
+      "title": "Light sensitivity"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis?",
+        "How will this condition affect my child's vision over time?",
+        "Are there any genetic tests that can confirm the specific mutation?"
+      ]
+    },
+    {
+      "when": "Managing symptoms",
+      "qs": [
+        "What can we do to help with light sensitivity?",
+        "Are there any special glasses or lenses that can improve vision?",
+        "How can we support my child in school with their vision?"
+      ]
+    },
+    {
+      "when": "Family planning",
+      "qs": [
+        "What are the chances of other family members being affected?",
+        "Can genetic counseling help us understand the inheritance pattern?",
+        "Are there any options for testing other family members?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Progressive central retinal atrophy may occur later in life.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The condition is typically stationary, but progressive central retinal atrophy may be seen later in life."
+        }
+      ]
+    },
+    {
+      "text": "The effectiveness of gene therapy in humans is not yet known, as current studies are in the proof-of-concept stage in animal models.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We describe two mouse models resembling the two most common causes of BCM, current progress in proof-of-concept studies to treat BCM with deletion mutations, the challenges we face, and future directions."
+        }
+      ]
+    }
+  ]
+}

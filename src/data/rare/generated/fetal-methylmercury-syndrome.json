@@ -1,0 +1,343 @@
+{
+  "orpha": "1917",
+  "slug": "fetal-methylmercury-syndrome",
+  "name": "Fetal methylmercury syndrome",
+  "synonyms": [
+    "Congenital Minamata disease",
+    "Fetal methylmercury poisoning",
+    "Intrauterine methylmercury poisoning",
+    "Prenatal methylmercury poisoning"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1917",
+      "url": "https://www.orpha.net/en/disease/detail/1917",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bjørklund 2022: Effect of methylmercury on fetal neurobehavioral development: an overview of the possible mechanisms of toxicity and the neuroprotective effect of phytochemicals",
+      "url": "https://doi.org/10.1007/s00204-022-03366-3",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Cernichiari 1995: Monitoring methylmercury during pregnancy: maternal hair predicts fetal brain exposure",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8714874/",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Fok 2007: Fetal methylmercury exposure as measured by cord blood mercury concentrations in a mother-infant cohort in Hong Kong",
+      "url": "https://doi.org/10.1016/j.envint.2006.08.002",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Fetal methylmercury syndrome is a condition caused by a mother's exposure to methylmercury, a poison found in some fish, before the baby is born. It can harm the baby's brain and body, leading to problems with movement, hearing, and sight.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Fetal methylmercury syndrome. ORPHA:1917. Also called: Congenital Minamata disease; Fetal methylmercury poisoning; Intrauterine methylmercury poisoning; Prenatal methylmercury poisoning."
+      },
+      {
+        "src": "S2",
+        "quote": "Exposure to MeHg via consumption of seafood and fish can severely impact fetal neurobehavioral development even when MeHg levels in maternal blood are as low as about 5 μg/L, which the mother tolerates well."
+      },
+      {
+        "src": "S1",
+        "quote": "Signs and how often they occur: Microcephaly: Very frequent (99-80%). Hearing impairment: Very frequent (99-80%). Visual impairment: Very frequent (99-80%). Hypotonia: Very frequent (99-80%). Short stature: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Fetal methylmercury syndrome, also known as congenital Minamata disease, occurs when a developing baby is exposed to methylmercury in the womb. Methylmercury is a global environmental pollutant that can affect the baby's nervous system, even at levels that do not harm the mother.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fetal methylmercury syndrome. ORPHA:1917. Also called: Congenital Minamata disease; Fetal methylmercury poisoning; Intrauterine methylmercury poisoning; Prenatal methylmercury poisoning."
+        },
+        {
+          "src": "S2",
+          "quote": "Methylmercury (MeHg) is a global environmental pollutant with neurotoxic effects. Exposure to MeHg via consumption of seafood and fish can severely impact fetal neurobehavioral development even when MeHg levels in maternal blood are as low as about 5 μg/L, which the mother tolerates well."
+        }
+      ]
+    },
+    {
+      "text": "Common signs of the syndrome include a small head (microcephaly), hearing and visual problems, low muscle tone (hypotonia), and short stature. These signs are very frequent in people with the condition. The exact number of people affected worldwide is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Microcephaly: Very frequent (99-80%). Hearing impairment: Very frequent (99-80%). Visual impairment: Very frequent (99-80%). Hypotonia: Very frequent (99-80%). Short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "Research shows that a mother's hair can be used to estimate how much methylmercury her baby was exposed to in the womb. In one study, the level of mercury in the baby's brain was closely linked to the level in the mother's hair.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The concentration of total mercury in 6 major brain regions were highly correlated with maternal hair levels. This correlation was confirmed by a sequence of comparisons of maternal hair to maternal blood to infant blood and finally to infant brain."
+        }
+      ]
+    },
+    {
+      "text": "In one study in Hong Kong, eating more fish, especially marine fish, during pregnancy was associated with higher levels of mercury in the baby's blood. In this study, most babies were exposed to moderately high levels of mercury because their mothers ate a lot of fish.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Increasing maternal fish consumption and maternal age were found to be associated with increased cord blood mercury concentrations. Marine fish consumption increased cord blood mercury concentrations more than freshwater fish (5.09%/kg vs 2.86%/kg)."
+        },
+        {
+          "src": "S4",
+          "quote": "Pregnant women in Hong Kong consume large amounts of fish and as a result, most of their offspring have been prenatally exposed to moderately high levels of mercury."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How it is caused",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Exposure to MeHg via consumption of seafood and fish can severely impact fetal neurobehavioral development even when MeHg levels in maternal blood are as low as about 5 μg/L, which the mother tolerates well."
+        }
+      ],
+      "value": "Environmental exposure"
+    },
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "A very common sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Microcephaly: Very frequent (99-80%). Hearing impairment: Very frequent (99-80%). Visual impairment: Very frequent (99-80%). Hypotonia: Very frequent (99-80%). Short stature: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Not applicable"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mother eats fish or seafood that contains methylmercury.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Exposure to MeHg via consumption of seafood and fish can severely impact fetal neurobehavioral development even when MeHg levels in maternal blood are as low as about 5 μg/L, which the mother tolerates well."
+        }
+      ]
+    },
+    {
+      "text": "The methylmercury passes from the mother into the baby through the placenta.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Persistent motor dysfunctions and cognitive deficits may result from trans-placental exposure."
+        }
+      ]
+    },
+    {
+      "text": "The poison affects the developing nervous system, including the brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Methylmercury (MeHg) is a global environmental pollutant with neurotoxic effects. Exposure to MeHg via consumption of seafood and fish can severely impact fetal neurobehavioral development even when MeHg levels in maternal blood are as low as about 5 μg/L, which the mother tolerates well."
+        }
+      ]
+    },
+    {
+      "text": "This can lead to problems with the baby's brain, body, and senses.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Microcephaly: Very frequent (99-80%). Hearing impairment: Very frequent (99-80%). Visual impairment: Very frequent (99-80%). Hypotonia: Very frequent (99-80%). Short stature: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth (antenatal): The baby is exposed to methylmercury in the womb.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        },
+        {
+          "src": "S2",
+          "quote": "Exposure to MeHg via consumption of seafood and fish can severely impact fetal neurobehavioral development even when MeHg levels in maternal blood are as low as about 5 μg/L, which the mother tolerates well."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Exposure in the womb"
+    },
+    {
+      "text": "At birth (neonatal): The baby may show signs of the condition, such as low muscle tone or a small head.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Microcephaly: Very frequent (99-80%). Hearing impairment: Very frequent (99-80%). Visual impairment: Very frequent (99-80%). Hypotonia: Very frequent (99-80%). Short stature: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Signs at birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition can cause a small head (microcephaly) and problems with thinking and movement.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Microcephaly: Very frequent (99-80%). Hearing impairment: Very frequent (99-80%). Visual impairment: Very frequent (99-80%). Hypotonia: Very frequent (99-80%). Short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Persistent motor dysfunctions and cognitive deficits may result from trans-placental exposure."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain and head"
+    },
+    {
+      "text": "Hearing problems are very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Microcephaly: Very frequent (99-80%). Hearing impairment: Very frequent (99-80%). Visual impairment: Very frequent (99-80%). Hypotonia: Very frequent (99-80%). Short stature: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Hearing"
+    },
+    {
+      "text": "Problems with sight are very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Microcephaly: Very frequent (99-80%). Hearing impairment: Very frequent (99-80%). Visual impairment: Very frequent (99-80%). Hypotonia: Very frequent (99-80%). Short stature: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Sight"
+    },
+    {
+      "text": "Low muscle tone (hypotonia) and short stature are very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Microcephaly: Very frequent (99-80%). Hearing impairment: Very frequent (99-80%). Visual impairment: Very frequent (99-80%). Hypotonia: Very frequent (99-80%). Short stature: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Muscles and body",
+      "name": "Muscles and growth"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A mother's hair can be tested to see how much methylmercury she was exposed to, which can help estimate the baby's exposure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The results lend support to the use of maternal hair in assessing fetal exposure to methylmercury in fish-eating populations."
+        }
+      ]
+    },
+    {
+      "text": "Blood samples from the mother and the baby (cord blood) can also be used to measure mercury levels.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Mercury concentrations in 1057 sets of maternal and cord blood samples and 96 randomly selected maternal hair samples were measured."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Because it is not inherited, a parent having the condition does not mean their children will have it. However, if a mother is exposed to methylmercury during a future pregnancy, her baby could be at risk.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S2",
+          "quote": "Exposure to MeHg via consumption of seafood and fish can severely impact fetal neurobehavioral development even when MeHg levels in maternal blood are as low as about 5 μg/L, which the mother tolerates well."
+        }
+      ],
+      "q": "Can my children have it?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests can we do to check my baby's mercury levels?",
+        "What are the signs we should look for at home?",
+        "Who on the team will be looking after my baby?"
+      ]
+    },
+    {
+      "when": "When planning for the future",
+      "qs": [
+        "What kind of support and therapy will my baby need?",
+        "How often will we need to come back for check-ups?",
+        "What can we do to help my baby develop as well as possible?"
+      ]
+    },
+    {
+      "when": "For the whole family",
+      "qs": [
+        "Is there anything I need to change in my diet if I have another baby?",
+        "Where can I find support for myself and my family?",
+        "Who can I talk to if I have more questions later on?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact number of people with this condition worldwide is not known.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

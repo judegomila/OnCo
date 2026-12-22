@@ -1,0 +1,523 @@
+{
+  "orpha": "388",
+  "slug": "hirschsprung-disease",
+  "name": "Hirschsprung disease",
+  "synonyms": [
+    "Aganglionic megacolon",
+    "Colonic aganglionosis",
+    "Congenital intestinal aganglionosis",
+    "HSCR"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:388",
+      "url": "https://www.orpha.net/en/disease/detail/388",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Langer 2017: Guidelines for the management of postoperative obstructive symptoms in children with Hirschsprung disease",
+      "url": "https://doi.org/10.1007/s00383-017-4066-7",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "De 2010: Transanal endorectal pull-through for Hirschsprung disease: technique, controversies, pearls, pitfalls, and an organized approach to the management of postoperative obstructive symptoms",
+      "url": "https://doi.org/10.1053/j.sempedsurg.2009.11.016",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Tsuji 1999: Management and long-term follow-up of infants with total colonic aganglionosis",
+      "url": "https://doi.org/10.1016/s0022-3468(99)90248-8",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Zani 2017: European Paediatric Surgeons' Association Survey on the Management of Hirschsprung Disease",
+      "url": "https://doi.org/10.1055/s-0036-1593991",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Levitt 2009: Hirschsprung disease and fecal incontinence: diagnostic and management strategies",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2008.10.053",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Heuckeroth 2018: Hirschsprung disease - integrating basic science and clinical medicine to improve outcomes",
+      "url": "https://doi.org/10.1038/nrgastro.2017.149",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Montalva 2023: Hirschsprung disease",
+      "url": "https://doi.org/10.1038/s41572-023-00465-y",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Ambartsumyan 2020: Diagnosis of Hirschsprung Disease",
+      "url": "https://doi.org/10.1177/1093526619892351",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Svetanoff 2022: Psychosocial factors affecting quality of life in patients with anorectal malformation and Hirschsprung disease-a qualitative systematic review",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2021.05.004",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Dai 2020: Long-term outcomes and quality of life of patients with Hirschsprung disease: a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1186/s12876-020-01208-z",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Mueller 2022: The science of Hirschsprung disease: What we know and where we are headed",
+      "url": "https://doi.org/10.1016/j.sempedsurg.2022.151157",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Neuvonen 2017: Bowel Function and Quality of Life After Transanal Endorectal Pull-through for Hirschsprung Disease: Controlled Outcomes up to Adulthood",
+      "url": "https://doi.org/10.1097/sla.0000000000001695",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "El-Sawaf 2013: Probiotic prophylaxis after pullthrough for Hirschsprung disease to reduce incidence of enterocolitis: a prospective, randomized, double-blind, placebo-controlled, multicenter trial",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2012.10.028",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Stensrud 2015: Anal endosonography and bowel function in patients undergoing different types of endorectal pull-through procedures for Hirschsprung disease",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2014.12.024",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Hirschsprung disease is a rare condition present at birth where the lower bowel lacks the nerve cells needed to move stool. This causes a blockage, leading to constipation, vomiting, and a swollen tummy in babies.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Hirschsprung disease (HSCR) is a rare congenital intestinal disease that occurs in 1 in 5,000 live births. HSCR is characterized by the absence of ganglion cells in the myenteric and submucosal plexuses of the intestine. Most patients present during the neonatal period with the first meconium passage delayed beyond 24 h, abdominal distension and vomiting."
+      },
+      {
+        "src": "S9",
+        "quote": "When the ENS is missing, there are no neurally mediated propulsive motility patterns, and the bowel remains contracted, causing functional obstruction. Symptoms of Hirschsprung disease include constipation, vomiting, abdominal distension and growth failure."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hirschsprung disease is a congenital condition where the lower bowel lacks nerve cells, causing a functional obstruction. It affects about 1 in 5,000 live births. The absence of these cells means the bowel cannot relax and move stool, leading to severe constipation and vomiting in newborns. If left untreated, the condition can cause life-threatening infections or bowel perforation.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Hirschsprung disease (HSCR) is a rare congenital intestinal disease that occurs in 1 in 5,000 live births. HSCR is characterized by the absence of ganglion cells in the myenteric and submucosal plexuses of the intestine."
+        },
+        {
+          "src": "S9",
+          "quote": "When the ENS is missing, there are no neurally mediated propulsive motility patterns, and the bowel remains contracted, causing functional obstruction. Symptoms of Hirschsprung disease include constipation, vomiting, abdominal distension and growth failure. Untreated disease usually causes death in childhood because bloodstream bacterial infections occur in the context of bowel inflammation (enterocolitis) or bowel perforation."
+        }
+      ]
+    },
+    {
+      "text": "Treatment involves surgery to remove the affected bowel and connect the healthy bowel to the anus. While most children do well, some experience long-term issues like constipation, soiling, or enterocolitis, which require ongoing management.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "HSCR is typically managed by surgical removal of the aganglionic bowel and reconstruction of the intestinal tract by connecting the normally innervated bowel down to the anus while preserving normal sphincter function."
+        },
+        {
+          "src": "S2",
+          "quote": "Although most children with Hirschsprung disease ultimately do well, many experience a variety of ongoing problems after pull-through surgery. The most common include obstructive symptoms, soiling, enterocolitis and failure to thrive."
+        }
+      ]
+    },
+    {
+      "text": "The condition has a genetic basis, with multiple genes involved. It can be inherited in different ways, including autosomal dominant and autosomal recessive patterns. It is also associated with certain syndromes, such as Down syndrome and Mowat-Wilson syndrome.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Multigenic/multifactorial, Not applicable."
+        },
+        {
+          "src": "S10",
+          "quote": "Syndromes associated with HSCR include trisomy 21, Mowat-Wilson syndrome, congenital central hypoventilation syndrome, Shah-Waardenburg syndrome and cartilage-hair hypoplasia."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Hirschsprung disease (HSCR) is a rare congenital intestinal disease that occurs in 1 in 5,000 live births."
+        }
+      ],
+      "value": "1 in 5,000"
+    },
+    {
+      "text": "Main cause",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "It is characterized by a variable length of distal colonic aganglionosis due to a failure in enteric neural crest-derived cell proliferation, migration, differentiation, and/or survival."
+        }
+      ],
+      "value": "Missing nerve cells"
+    },
+    {
+      "text": "Primary treatment",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "HSCR is typically managed by surgical removal of the aganglionic bowel and reconstruction of the intestinal tract by connecting the normally innervated bowel down to the anus while preserving normal sphincter function."
+        }
+      ],
+      "value": "Surgery"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During pregnancy, nerve cells that should travel to the lower bowel fail to reach their destination or do not develop correctly.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "It is characterized by a variable length of distal colonic aganglionosis due to a failure in enteric neural crest-derived cell proliferation, migration, differentiation, and/or survival."
+        }
+      ]
+    },
+    {
+      "text": "Because these nerve cells are missing, the lower bowel cannot relax and move stool forward.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "When the ENS is missing, there are no neurally mediated propulsive motility patterns, and the bowel remains contracted, causing functional obstruction."
+        }
+      ]
+    },
+    {
+      "text": "When the nerve cells are missing, the bowel remains contracted, causing a functional blockage. Symptoms include constipation, vomiting, and a swollen tummy.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "When the ENS is missing, there are no neurally mediated propulsive motility patterns, and the bowel remains contracted, causing functional obstruction. Symptoms of Hirschsprung disease include constipation, vomiting, abdominal distension and growth failure."
+        }
+      ]
+    },
+    {
+      "text": "Most babies with Hirschsprung disease present in the neonatal period with a delay in passing their first stool (meconium) beyond 24 hours, along with a swollen tummy and vomiting.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Most patients present during the neonatal period with the first meconium passage delayed beyond 24 h, abdominal distension and vomiting."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns often show signs of a blocked bowel, such as not passing their first stool within 24 hours, vomiting, and a swollen tummy.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Most patients present during the neonatal period with the first meconium passage delayed beyond 24 h, abdominal distension and vomiting."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn"
+    },
+    {
+      "text": "Infants may have feeding difficulties, poor weight gain, or diarrhea.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Failure to thrive in infancy: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Diarrhea: Occasional (29-5%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Children who have had surgery may experience soiling, but the rate of incontinence often decreases over time.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Fecal incontinence was common at the 5-year follow up (82%). However, at 10 and 15 years, the rate of incontinence decreased to 57% and 33%, respectively."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Adolescents and adults may have a quality of life comparable to peers, but some continue to have bowel symptoms. Emotional and sexual health can also be affected.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Compared with matched peers, significant impairment of fecal control prevails after TEPT in HD patients during childhood, but symptoms diminish with age. Although overall QoL appeared comparable to controls, impairment of emotional and sexual domains may prevail in adulthood."
+        }
+      ],
+      "age": "Adolescence and Adulthood",
+      "title": "Adolescence and Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The lower bowel lacks nerve cells, which prevents it from moving stool and causes a functional blockage.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "It is characterized by a variable length of distal colonic aganglionosis due to a failure in enteric neural crest-derived cell proliferation, migration, differentiation, and/or survival."
+        },
+        {
+          "src": "S9",
+          "quote": "When the ENS is missing, there are no neurally mediated propulsive motility patterns, and the bowel remains contracted, causing functional obstruction."
+        }
+      ],
+      "part": "Bowel",
+      "name": "Bowel"
+    },
+    {
+      "text": "The tummy may become swollen, and nausea and vomiting are very frequent symptoms.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abdominal distention: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nausea and vomiting: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Abdomen",
+      "name": "Abdomen"
+    },
+    {
+      "text": "Poor weight gain and growth delays can occur in infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Failure to thrive in infancy: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Growth delay: Occasional (29-5%)."
+        }
+      ],
+      "part": "Growth",
+      "name": "Growth"
+    },
+    {
+      "text": "Some people may experience bladder dysfunction symptoms, though these are less common.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The overall prevalence of bladder dysfunction symptoms is 0.07 (95% CI: 0.04-0.12)"
+        }
+      ],
+      "part": "Bladder",
+      "name": "Bladder"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Careful long-term follow-up is necessary for patients with total colonic aganglionosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Careful long-term follow-up is necessary for the patients with TCA."
+        }
+      ],
+      "organ": "Bowel",
+      "test": "Clinical follow-up",
+      "who": "Patients with total colonic aganglionosis",
+      "start": "",
+      "repeat": "Long-term"
+    },
+    {
+      "text": "Careful, proven follow-up and smooth handover between services are needed for this group’s ongoing health.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Targeted and evidence-based follow-up procedures and transitional care are essential to meet these patients' long-term care needs."
+        }
+      ],
+      "organ": "Bowel",
+      "test": "Clinical follow-up",
+      "who": "All patients",
+      "start": "",
+      "repeat": "Long-term"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A rectal biopsy is the definitive test. It involves a histopathological evaluation of the bowel wall. Other tests like contrast enemas can help but are not enough on their own.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "A variety of diagnostic tests including contrast enema and anorectal manometry may be used as diagnostic screens, but diagnosis ultimately rests upon histopathological evaluation of a rectal biopsy."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Surgery is the main treatment. It involves removing the part of the bowel without nerve cells and connecting the healthy bowel to the anus. The transanal endorectal pull-through is a common method.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "HSCR is typically managed by surgical removal of the aganglionic bowel and reconstruction of the intestinal tract by connecting the normally innervated bowel down to the anus while preserving normal sphincter function."
+        },
+        {
+          "src": "S3",
+          "quote": "The transanal endorectal pull-through emerged in the late 1990s as the most recent step in the evolution of the surgical correction of Hirschsprung disease."
+        },
+        {
+          "src": "S5",
+          "quote": "The preferred type of PT is the Soave approach (65%), performed with transanal technique by 70% respondents."
+        }
+      ],
+      "name": "Pull-through surgery",
+      "use": "To remove the affected bowel and restore normal bowel function",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For children who have trouble with soiling or constipation after surgery, treatments like laxatives, enemas, or a special diet may be used. Botulinum toxin is sometimes used for specific issues.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "If symptoms persist after PT, most opt for conservative approach (enemas/laxatives = 76%; botulinum toxin = 27%), 30% would redo the PT."
+        },
+        {
+          "src": "S8",
+          "quote": "Medical management was started that included laxatives for those patients with a dilated colon and constipation. For those with a nondilated colon and tendency to diarrhea, the management included loperamide, pectin, and a special dietary regimen (constipating diet, 3 meals per day, and no snacks)."
+        }
+      ],
+      "name": "Medical management",
+      "use": "To manage postoperative symptoms like constipation or diarrhea",
+      "watch": "Treatment depends on the specific symptoms and the type of bowel the child has.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Hirschsprung disease can be inherited in different ways, including autosomal dominant, autosomal recessive, or multigenic patterns.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Multigenic/multifactorial, Not applicable."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Several genes may play a part in this condition, whether inherited or appearing on its own. The two most often named are RET and EDNRB.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Multiple putative genes are involved in familial and isolated HSCR, of which the most common are the RET proto-oncogene and EDNRB."
+        }
+      ],
+      "q": "What genes are involved?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with Hirschsprung disease may face psychosocial challenges, such as anxiety or low self-confidence, especially in school.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Difficulties with anxiety, peer rejection, and behavioral problems were noted in primary grades, while adolescents experienced low self-confidence, poor body image, and depression."
+        }
+      ],
+      "title": "School and social life"
+    },
+    {
+      "text": "Adults may have concerns about their sexual health and relationships.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Young adults expressed hesitancy to engage in romantic relationships or sexual activity."
+        }
+      ],
+      "title": "Sexual health"
+    },
+    {
+      "text": "Young adults may lack guidance to manage a chronic condition due to an incomplete transition to adult healthcare.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Lack of long-term follow-up, an incomplete transition to adult healthcare, and lack of psychology services leave young adults without guidance to manage a chronic condition."
+        }
+      ],
+      "title": "Transition to adulthood"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the transanal pull-through the best surgery?",
+      "a": {
+        "text": "A survey of European surgeons found that the Soave approach is the preferred type of pull-through surgery, and 70% of respondents perform it with a transanal technique.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "The preferred type of PT is the Soave approach (65%), performed with transanal technique by 70% respondents."
+          }
+        ]
+      },
+      "b": {
+        "text": "Some researchers suggest comparing different surgical approaches in a randomized controlled trial before a specific technique is performed as a routine procedure.",
+        "evidence": [
+          {
+            "src": "S26",
+            "quote": "We propose that these surgical approaches are compared in a randomized controlled trial before solely transanal endorectal pull-through is performed as a routine procedure."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "How long is the part of the bowel without nerve cells?",
+        "What are the risks of the surgery we are planning?",
+        "What should we expect in the first few days after surgery?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "What are the signs of enterocolitis that we should watch for?",
+        "How can we help manage constipation or soiling at home?",
+        "When should we come back for a check-up?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What can we do to support our child's emotional well-being?",
+        "How will we transition to adult healthcare when our child is older?",
+        "Are there any genetic tests we should consider for other family members?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of enterocolitis, a serious inflammation of the bowel that can happen after surgery, is not fully understood.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Future studies are needed to better determine the etiology and possible ways of preventing this complex condition."
+        }
+      ]
+    }
+  ]
+}

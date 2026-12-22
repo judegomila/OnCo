@@ -1,0 +1,615 @@
+{
+  "orpha": "2414",
+  "slug": "congenital-pulmonary-lymphangiectasia",
+  "name": "Congenital pulmonary lymphangiectasia",
+  "synonyms": [
+    "Pulmonary lymphangiomatosis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2414",
+      "url": "https://www.orpha.net/en/disease/detail/2414",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Yuan 2017: Congenital pulmonary lymphangiectasia",
+      "url": "https://doi.org/10.1515/jpm-2016-0407",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Zhang 2022: Diffuse pulmonary lymphangiomatosis involving lungs and mediastinal soft tissue",
+      "url": "https://doi.org/10.1016/j.amjms.2022.03.015",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Yuan 2017: Congenital Pulmonary Lymphangiectasia: A Disorder not only of Fetoneonates",
+      "url": "https://doi.org/10.1055/s-0043-112500",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Feng 2025: Clinical characteristics and genetic analysis of a patient with diffuse pulmonary lymphangiomatosis: a case report and literature review",
+      "url": "https://doi.org/10.1186/s12890-025-03544-w",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Congenital pulmonary lymphangiectasia is a rare developmental disorder where the lymph vessels in the lungs become abnormally wide. It usually causes breathing problems and fluid build-up in the chest from birth.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Congenital pulmonary lymphangiectasia (CPL) is a rare developmental disorder of the lung, characterized by dilation of pulmonary subpleural, interlobar, perivascular and peribronchial lymphatics."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Neonatal."
+      },
+      {
+        "src": "S1",
+        "quote": "Respiratory distress: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Pleural effusion: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital pulmonary lymphangiectasia is a rare condition where the lymphatic channels in the lungs are abnormally dilated. It is a developmental disorder that typically presents in the neonatal period with respiratory distress and pleural effusions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Congenital pulmonary lymphangiectasia (CPL) is a rare developmental disorder of the lung, characterized by dilation of pulmonary subpleural, interlobar, perivascular and peribronchial lymphatics."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory distress: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pleural effusion: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause is unknown, but it is suspected to be genetic. Studies have linked it to mutations in genes involved in lymphatic development, such as FOXC2, Vegfr-3, and integrin α9β1. It may result from a failure of lymphatics to regress normally during fetal development.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The etiology of CPL is unknown. However, it has been suspected to be of a genetic background. Recent basic studies revealed that it might be caused by the FOXC2, Vegfr-3 and integrin α9β1gene mutations."
+        },
+        {
+          "src": "S2",
+          "quote": "Previous hypotheses suggested that CPL might be caused by conditions preventing normal regression of the lymphatics after the 18th-20th week of gestation."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed by lung biopsy with histological and immunohistochemical studies. Markers such as CD31, CD34, and D2-40 are used to confirm the lymphatic origin of the dilated vessels. Lung biopsy is the gold standard for diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Lung biopsy with subsequent histological and immunohistochemical studies is the golden diagnostic method of CPL. Immunohistochemical staining for endothelial cell markers CD31, CD34 and D2-40 confirms lymphatic origin."
+        },
+        {
+          "src": "S2",
+          "quote": "Lung biopsy with subsequent histological and immunohistochemical studies is a gold standard of CPL diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is primarily supportive and symptomatic. Novel regimens including sirolimus and ethiodized oil lymphatic embolization have shown encouraging short-term effects. Surgery, such as lobectomy, may be an option if the disease is confined to one lobe or lung.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Apart from symptomatic and supportive treatments, novel regimens including sirolimus, a mammalian target of rapamycin (mTOR) inhibitor, one of the inhibitors of the pertinent signaling pathways and ethiodized oil lymphatic embolization under ultrasound-guided intranodal lymphangiography have shown encouraging short-term therapeutic effects for lymphatic anomalies."
+        },
+        {
+          "src": "S2",
+          "quote": "Surgical operations (lobectomy or pneumonectomy) can be the treatment of choice for patients with CPL confined to one lobe or one lung."
+        }
+      ]
+    },
+    {
+      "text": "The prognosis for neonatal-onset cases has historically been poor, with many patients dying in the neonatal period. However, more recent data suggests that teenagers and adults with the condition can have good outcomes with long-term follow-up.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with CPL usually have a poor prognosis and often die during the neonatal period."
+        },
+        {
+          "src": "S4",
+          "quote": "Although CPL was once regarded as a disorder of very poor prognosis in neonatal onset cases, teenager and adult patients have shown good outcomes upon long-term follow-up."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "value": "Neonatal"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Respiratory distress",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Respiratory distress: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (99-80%)"
+    },
+    {
+      "text": "Pleural effusion",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pleural effusion: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (99-80%)"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Sudden death can occur in patients with this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients often present with intractable respiratory failure, hydrops fetalis and even sudden death."
+        }
+      ],
+      "sign": "Sudden death"
+    },
+    {
+      "text": "Intractable respiratory failure is a serious presentation of this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients often present with intractable respiratory failure, hydrops fetalis and even sudden death."
+        }
+      ],
+      "sign": "Intractable respiratory failure"
+    }
+  ],
+  "how": [
+    {
+      "text": "One idea is that the problem comes from the lymph vessels not shrinking back as they should after the 18th to 20th week of pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Previous hypotheses suggested that CPL might be caused by conditions preventing normal regression of the lymphatics after the 18th-20th week of gestation."
+        }
+      ]
+    },
+    {
+      "text": "This leads to the abnormal dilation of the pulmonary subpleural, interlobar, perivascular, and peribronchial lymphatics.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Congenital pulmonary lymphangiectasia (CPL) is a rare developmental disorder of the lung, characterized by dilation of pulmonary subpleural, interlobar, perivascular and peribronchial lymphatics."
+        }
+      ]
+    },
+    {
+      "text": "Pleural effusions and respiratory distress are very frequent signs of this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pleural effusion: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory distress: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Hydrops fetalis is a frequent sign of this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hydrops fetalis: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition usually has an onset from the first few hours to days after birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Congenital pulmonary lymphangiectasia (CPL) is a rare but fatal disease, usually having an onset from the first few hours to days after birth."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Neonatal period"
+    },
+    {
+      "text": "Diagnosis can be more difficult in infancy due to nonspecific respiratory symptoms like persistent tachypnea, cough, and wheeze.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In infancy, the diagnosis seems to be more difficult due to the nonspecific respiratory symptoms like persistent tachypnea, cough and wheeze."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Patients who survive into teenage and adult years have shown good outcomes upon long-term follow-up.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although CPL was once regarded as a disorder of very poor prognosis in neonatal onset cases, teenager and adult patients have shown good outcomes upon long-term follow-up."
+        }
+      ],
+      "age": "Teenage and adult",
+      "title": "Teenage and adult years"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition is a developmental disorder of the lung characterized by dilation of pulmonary lymphatics. Respiratory distress and pleural effusions are very frequent signs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Congenital pulmonary lymphangiectasia (CPL) is a rare developmental disorder of the lung, characterized by dilation of pulmonary subpleural, interlobar, perivascular and peribronchial lymphatics."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory distress: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pleural effusion: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Pleural effusions and chylopericardium are frequent signs of this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pleural effusion: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Chylopericardium: Frequent (79-30%)."
+        }
+      ],
+      "part": "Chest",
+      "name": "Chest"
+    },
+    {
+      "text": "The condition can be associated with congestive heart failure, pulmonic stenosis, and tricuspid regurgitation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Congestive heart failure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pulmonic stenosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tricuspid regurgitation: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The condition can be associated with ascites, hepatomegaly, and splenomegaly.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ascites: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Splenomegaly: Occasional (29-5%)."
+        }
+      ],
+      "part": "Abdomen",
+      "name": "Abdomen"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Lung biopsy with histological and immunohistochemical studies is the gold standard for diagnosis. Markers such as CD31, CD34, and D2-40 confirm the lymphatic origin of the dilated vessels.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Lung biopsy with subsequent histological and immunohistochemical studies is the golden diagnostic method of CPL. Immunohistochemical staining for endothelial cell markers CD31, CD34 and D2-40 confirms lymphatic origin."
+        },
+        {
+          "src": "S2",
+          "quote": "Lung biopsy with subsequent histological and immunohistochemical studies is a gold standard of CPL diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "In infancy, diagnosis can be difficult due to nonspecific respiratory symptoms like persistent tachypnea, cough, and wheeze.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In infancy, the diagnosis seems to be more difficult due to the nonspecific respiratory symptoms like persistent tachypnea, cough and wheeze."
+        }
+      ]
+    },
+    {
+      "text": "Imaging features can suggest the diagnosis, but biopsy is required for confirmation. In some cases, invasive biopsy may be avoided if there is a high risk of complications.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although imaging plays an important role in determining the location and severity of the disease, only lymphangiography or pathology results can help confirm the final diagnosis."
+        },
+        {
+          "src": "S5",
+          "quote": "Unfortunately, a biopsy could not be obtained through video-assisted thoracoscopic surgery or bronchoscopy because of the procedural side-effects, which include fatal chylothorax, bloody pleural effusion, or even death."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Diffuse pulmonary lymphangiomatosis is a rare condition in adults. It involves abnormal growth, widening, and thickening of the lymph channels in the lungs, the lining of the lungs, and the soft tissue in the chest.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diffuse pulmonary lymphangiomatosis (DPL) is rare in adults. It is characterized by abnormal proliferation, dilatation, and thickening of the lymphatic channels in the lungs, pleura, and mediastinal soft tissue."
+        }
+      ],
+      "name": "Diffuse pulmonary lymphangiomatosis"
+    },
+    {
+      "text": "In one case, a mass was suspected to be lymphoma, sarcoidosis, or other malignant tumors.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "On a routine visit to doctors, a mass, suspected to be lymphoma, sarcoidosis, or other malignant tumor, was detected."
+        }
+      ],
+      "name": "Lymphoma, sarcoidosis, or other malignant tumors"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Sirolimus is a mammalian target of rapamycin (mTOR) inhibitor that has shown encouraging short-term therapeutic effects for lymphatic anomalies. It can improve clinical symptoms and reduce the volume of the lymphatic mass.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Apart from symptomatic and supportive treatments, novel regimens including sirolimus, a mammalian target of rapamycin (mTOR) inhibitor, one of the inhibitors of the pertinent signaling pathways and ethiodized oil lymphatic embolization under ultrasound-guided intranodal lymphangiography have shown encouraging short-term therapeutic effects for lymphatic anomalies."
+        },
+        {
+          "src": "S5",
+          "quote": "A few studies have reported that sirolimus is an effective and safe therapeutic option in improving clinical symptoms, increasing the first second forced expiratory volume (FEV1) and forced vital capacity (FVC) of pulmonary function tests, and reducing the volume of the lymphatic mass for treating DPL."
+        }
+      ],
+      "name": "Sirolimus",
+      "use": "To treat lymphatic anomalies and improve clinical symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ethiodized oil lymphatic embolization under ultrasound-guided intranodal lymphangiography has shown encouraging short-term therapeutic effects for lymphatic anomalies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Apart from symptomatic and supportive treatments, novel regimens including sirolimus, a mammalian target of rapamycin (mTOR) inhibitor, one of the inhibitors of the pertinent signaling pathways and ethiodized oil lymphatic embolization under ultrasound-guided intranodal lymphangiography have shown encouraging short-term therapeutic effects for lymphatic anomalies."
+        }
+      ],
+      "name": "Ethiodized oil lymphatic embolization",
+      "use": "To treat lymphatic anomalies",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery, such as removing a lobe of the lung or a whole lung, can be the best treatment for people whose condition is limited to one lobe or one lung.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surgical operations (lobectomy or pneumonectomy) can be the treatment of choice for patients with CPL confined to one lobe or one lung."
+        }
+      ],
+      "name": "Surgery (lobectomy or pneumonectomy)",
+      "use": "For patients with the condition confined to one lobe or one lung",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Propranolol might be an effective and safe treatment option for people with diffuse pulmonary lymphangiomatosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Propranolol might be an effective and safe therapeutic option for patients with DPL."
+        }
+      ],
+      "name": "Propranolol",
+      "use": "To treat diffuse pulmonary lymphangiomatosis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Supportive and symptomatic treatments are used for this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Apart from symptomatic and supportive treatments, novel regimens including sirolimus, a mammalian target of rapamycin (mTOR) inhibitor, one of the inhibitors of the pertinent signaling pathways and ethiodized oil lymphatic embolization under ultrasound-guided intranodal lymphangiography have shown encouraging short-term therapeutic effects for lymphatic anomalies."
+        }
+      ],
+      "name": "Supportive and symptomatic treatments",
+      "use": "To manage symptoms and provide supportive care",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern. This means that a child must inherit two copies of the mutated gene, one from each parent, to develop the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "What is the chance of my child inheriting this condition?"
+    },
+    {
+      "text": "The exact cause is unknown, but it is suspected to be of a genetic background. Recent studies have revealed that it might be caused by mutations in genes such as FOXC2, Vegfr-3, and integrin α9β1.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The etiology of CPL is unknown. However, it has been suspected to be of a genetic background. Recent basic studies revealed that it might be caused by the FOXC2, Vegfr-3 and integrin α9β1gene mutations."
+        }
+      ],
+      "q": "What genes are involved in this condition?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with this condition may experience growth delay.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Growth delay: Frequent (79-30%)."
+        }
+      ],
+      "title": "Growth and development"
+    },
+    {
+      "text": "The condition can be associated with gastroesophageal reflux.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gastroesophageal reflux: Frequent (79-30%)."
+        }
+      ],
+      "title": "Feeding and nutrition"
+    },
+    {
+      "text": "People with this condition may experience chronic pulmonary obstruction.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Chronic pulmonary obstruction: Frequent (79-30%)."
+        }
+      ],
+      "title": "Physical activity"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the prognosis for people with this condition?",
+      "a": {
+        "text": "People with this condition usually have a poor outlook. Many die in the first few weeks of life.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Patients with CPL usually have a poor prognosis and often die during the neonatal period."
+          }
+        ]
+      },
+      "b": {
+        "text": "This condition was once thought to have a very poor outlook in babies. Teenagers and adults have done well in long-term follow-up.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Although CPL was once regarded as a disorder of very poor prognosis in neonatal onset cases, teenager and adult patients have shown good outcomes upon long-term follow-up."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the exact cause of my child's condition?",
+        "What are the next steps for confirming the diagnosis?",
+        "What are the potential complications we should watch for?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the goals of the current treatment plan?",
+        "What side effects should we watch for with the medication?",
+        "How often will we need to have follow-up appointments?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What is the long-term outlook for my child?",
+        "Are there any genetic tests we should consider for other family members?",
+        "What support services are available for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is unknown, although it is suspected to be of a genetic background.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The etiology of CPL is unknown. However, it has been suspected to be of a genetic background."
+        }
+      ]
+    },
+    {
+      "text": "The optimal treatment duration for this case is unknown.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The optimal treatment duration for this case is unknown."
+        }
+      ]
+    },
+    {
+      "text": "The precise incidence, etiology, and pathogenesis of diffuse pulmonary lymphangiomatosis are lacking because most studies are based on case reports.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The precise incidence, etiology and pathogenesis of DPL are lacking because most studies are based on case reports."
+        }
+      ]
+    }
+  ]
+}

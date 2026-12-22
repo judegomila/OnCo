@@ -1,0 +1,602 @@
+{
+  "orpha": "25",
+  "slug": "glutaryl-coa-dehydrogenase-deficiency",
+  "name": "Glutaryl-CoA dehydrogenase deficiency",
+  "synonyms": [
+    "GA1",
+    "GCDHD",
+    "Glutaric acidemia type 1",
+    "Glutaric aciduria type 1",
+    "Glutaryl-coenzyme A dehydrogenase deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:25",
+      "url": "https://www.orpha.net/en/disease/detail/25",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kölker 2007: Guideline for the diagnosis and management of glutaryl-CoA dehydrogenase deficiency (glutaric aciduria type I)",
+      "url": "https://doi.org/10.1007/s10545-006-0451-4",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Boy 2023: Recommendations for diagnosing and managing individuals with glutaric aciduria type 1: Third revision",
+      "url": "https://doi.org/10.1002/jimd.12566",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Burlina 2004: Management of movement disorders in glutaryl-CoA dehydrogenase deficiency: anticholinergic drugs and botulinum toxin as additional therapeutic options",
+      "url": "https://doi.org/10.1023/b:boli.0000045776.50573.52",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Ituk 2013: The peripartum management of a patient with glutaric aciduria type 1",
+      "url": "https://doi.org/10.1016/j.jclinane.2012.06.023",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Bernstein 2020: Inconsistencies in the Nutrition Management of Glutaric Aciduria Type 1: An International Survey",
+      "url": "https://doi.org/10.3390/nu12103162",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Teng 2014: Anesthetic management of comprehensive dental restoration in a child with glutaric aciduria type 1 using volatile sevoflurane",
+      "url": "https://doi.org/10.1016/j.jcma.2014.06.010",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Shlobin 2023: Deep brain stimulation and intrathecal/intraventricular baclofen for glutaric aciduria type 1: A scoping review, individual patient data analysis, and clinical trials review",
+      "url": "https://doi.org/10.1002/jimd.12638",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Wei 2025: Phenotypic and Genotypic Characteristics of Adult-Onset Glutaric Aciduria Type 1: Report of Two Cases and a Literature Review",
+      "url": "https://doi.org/10.1002/brb3.70281",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Wang 2016: [Complex heterogeneity phenotypes and genotypes of glutaric aciduria type 1]",
+      "url": "https://doi.org/10.7499/j.issn.1008-8830.2016.05.016",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Kölker 2006: Natural history, outcome, and treatment efficacy in children and adults with glutaryl-CoA dehydrogenase deficiency",
+      "url": "https://doi.org/10.1203/01.pdr.0000219387.79887.86",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Funk 2005: Neuropathological, biochemical and molecular findings in a glutaric acidemia type 1 cohort",
+      "url": "https://doi.org/10.1093/brain/awh401",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Strauss 2011: Safety, efficacy and physiological actions of a lysine-free, arginine-rich formula to treat glutaryl-CoA dehydrogenase deficiency: focus on cerebral amino acid influx",
+      "url": "https://doi.org/10.1016/j.ymgme.2011.07.003",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Healy 2022: Glutaric aciduria type 1: Diagnosis, clinical features and long-term outcome in a large cohort of 34 Irish patients",
+      "url": "https://doi.org/10.1002/jmd2.12302",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Pinto 2023: Glutaric Acidemia Type 1: Diagnosis, Clinical features, and Outcome in a Portuguese Cohort",
+      "url": "https://doi.org/10.2174/1871530323666230914122946",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Selamioğlu 2026: Glutaric acidemia type 1 in a non-newborn-screened cohort: clinical, biochemical, and molecular features and neurologic outcomes",
+      "url": "https://doi.org/10.1186/s13052-026-02284-9",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Glutaric aciduria type 1 is a rare inherited disorder of lysine metabolism. It can cause acute brain injury, leading to movement problems such as dystonia, especially if triggered by illness in early childhood.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Glutaric aciduria type 1 is a rare inherited neurometabolic disorder of lysine metabolism caused by pathogenic gene variations in GCDH (cytogenic location: 19p13.13), resulting in deficiency of mitochondrial glutaryl-CoA dehydrogenase (GCDH) and, consequently, accumulation of glutaric acid, 3-hydroxyglutaric acid, glutaconic acid and glutarylcarnitine detectable by gas chromatography/mass spectrometry (organic acids) and tandem mass spectrometry (acylcarnitines)."
+      },
+      {
+        "src": "S3",
+        "quote": "Most untreated individuals present with acute onset of striatal damage before age 3 (to 6) years, precipitated by infectious diseases, fever or surgery, resulting in irreversible, mostly dystonic movement disorder with limited life expectancy."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Glutaric aciduria type 1 (GA1) is an autosomal recessive disorder caused by pathogenic variations in the GCDH gene, leading to a deficiency of the mitochondrial enzyme glutaryl-CoA dehydrogenase. This results in the accumulation of glutaric acid, 3-hydroxyglutaric acid, glutaconic acid, and glutarylcarnitine.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Glutaric aciduria type 1 is a rare inherited neurometabolic disorder of lysine metabolism caused by pathogenic gene variations in GCDH (cytogenic location: 19p13.13), resulting in deficiency of mitochondrial glutaryl-CoA dehydrogenase (GCDH) and, consequently, accumulation of glutaric acid, 3-hydroxyglutaric acid, glutaconic acid and glutarylcarnitine detectable by gas chromatography/mass spectrometry (organic acids) and tandem mass spectrometry (acylcarnitines)."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The course of the disease is usually shaped by sudden brain crises. These crises are often triggered by infections, immunizations, or surgery in infancy or childhood. The main lasting effect is damage to the striatum, a part of the brain. This damage then leads to dystonia, a condition of involuntary muscle contractions. In some patients, this striatal damage develops slowly, without a known crisis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinically, the disease course is usually determined by acute encephalopathic crises precipitated by infectious diseases, immunizations, and surgery during infancy or childhood. The characteristic neurological sequel is acute striatal injury and, subsequently, dystonia."
+        },
+        {
+          "src": "S3",
+          "quote": "In some patients, striatal damage develops insidiously."
+        }
+      ]
+    },
+    {
+      "text": "Ongoing treatment includes a diet, taking L-carnitine, a supplement, by mouth, and intensified emergency treatment during acute episodes of illness. This approach has greatly reduced the number of sudden brain crises in patients diagnosed early. Because of this, glutaric aciduria type 1 is now considered a treatable condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Maintenance treatment consisting of a diet combined with oral supplementation of L: -carnitine, and an intensified emergency treatment during acute episodes of intercurrent illness have been applied to the majority of patients. This treatment strategy has significantly reduced the frequency of acute encephalopathic crises in early-diagnosed patients. Therefore, GCDH deficiency is now considered to be a treatable condition."
+        }
+      ]
+    },
+    {
+      "text": "Newborn screening is the necessary first step for starting metabolic treatment before symptoms appear. This has greatly improved neurological outcomes. In contrast, starting treatment after symptoms begin cannot reverse existing movement problems caused by striatal damage. Dietary treatment can be eased after the vulnerable period for striatal damage, which is around age 6 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Newborn screening is the prerequisite for pre-symptomatic start of metabolic treatment with low lysine diet, carnitine supplementation and intensified emergency treatment during catabolic episodes, which, in combination, have substantially improved neurologic outcome. In contrast, start of treatment after onset of symptoms cannot reverse existing motor dysfunction caused by striatal damage. Dietary treatment can be relaxed after the vulnerable period for striatal damage, that is, age 6 years."
+        }
+      ]
+    },
+    {
+      "text": "In recent years, the clinical picture has been broadened by the finding of abnormalities outside the striatum and cognitive dysfunction. These are seen preferably in the high excreter group. Chronic kidney failure has also been found. Significant differences exist in how patients are diagnosed and managed. This leads to a wide variation in outcomes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In recent years, the clinical phenotype has been extended by the finding of extrastriatal abnormalities and cognitive dysfunction, preferably in the high excreter group, as well as chronic kidney failure."
+        },
+        {
+          "src": "S2",
+          "quote": "However, significant differences exist in the diagnostic procedure and management of affected patients so that there is a wide variation of the outcome, in particular of pre-symptomatically diagnosed patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Prevalence at birth worldwide",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 / 100 000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy, Neonatal"
+    },
+    {
+      "text": "Very frequent sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal basal ganglia morphology: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Abnormal basal ganglia morphology"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Acute encephalopathic crises are precipitated by infectious diseases, fever, or surgery, resulting in irreversible striatal damage.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most untreated individuals present with acute onset of striatal damage before age 3 (to 6) years, precipitated by infectious diseases, fever or surgery, resulting in irreversible, mostly dystonic movement disorder with limited life expectancy."
+        }
+      ],
+      "sign": "Fever, infection, or surgery in an infant or young child with GA1"
+    }
+  ],
+  "how": [
+    {
+      "text": "Pathogenic variations in the GCDH gene lead to a deficiency of the mitochondrial enzyme glutaryl-CoA dehydrogenase.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Glutaric aciduria type 1 is a rare inherited neurometabolic disorder of lysine metabolism caused by pathogenic gene variations in GCDH (cytogenic location: 19p13.13), resulting in deficiency of mitochondrial glutaryl-CoA dehydrogenase (GCDH)"
+        }
+      ]
+    },
+    {
+      "text": "This enzyme deficiency causes the accumulation of glutaric acid, 3-hydroxyglutaric acid, glutaconic acid, and glutarylcarnitine.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "and, consequently, accumulation of glutaric acid, 3-hydroxyglutaric acid, glutaconic acid and glutarylcarnitine detectable by gas chromatography/mass spectrometry (organic acids) and tandem mass spectrometry (acylcarnitines)."
+        }
+      ]
+    },
+    {
+      "text": "The disease course is usually determined by acute encephalopathic crises, often precipitated by infectious diseases, immunizations, or surgery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinically, the disease course is usually determined by acute encephalopathic crises precipitated by infectious diseases, immunizations, and surgery during infancy or childhood."
+        }
+      ]
+    },
+    {
+      "text": "These crises cause acute striatal injury in the brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The characteristic neurological sequel is acute striatal injury and, subsequently, dystonia."
+        }
+      ]
+    },
+    {
+      "text": "Striatal damage can result in an irreversible, mostly dystonic movement disorder.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most untreated individuals present with acute onset of striatal damage before age 3 (to 6) years, precipitated by infectious diseases, fever or surgery, resulting in irreversible, mostly dystonic movement disorder with limited life expectancy."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Age of onset is typically in infancy or the neonatal period. First crises usually occur during infancy, with 95% by age 2 years.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S16",
+          "quote": "First crises usually occurred during infancy (95% by age 2 y); the oldest age at which a repeat crisis was reported was 70 mo."
+        }
+      ],
+      "age": "Neonatal/Infancy",
+      "title": "Neonatal/Infancy"
+    },
+    {
+      "text": "In early childhood, most people who do not get treatment show sudden brain damage in the striatum before they are 3 to 6 years old. This damage is usually caused by infections, fever, or surgery. It leads to a permanent movement disorder, mostly dystonia, and limits how long the person lives. The time when the striatum is at risk of damage usually ends around age 6.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most untreated individuals present with acute onset of striatal damage before age 3 (to 6) years, precipitated by infectious diseases, fever or surgery, resulting in irreversible, mostly dystonic movement disorder with limited life expectancy."
+        },
+        {
+          "src": "S3",
+          "quote": "Dietary treatment can be relaxed after the vulnerable period for striatal damage, that is, age 6 years."
+        }
+      ],
+      "age": "Early Childhood",
+      "title": "Early Childhood"
+    },
+    {
+      "text": "Adult-onset cases are rare. Most adult-onset cases show nonspecific neurological manifestations, with cognitive impairment and headache being the most common symptoms. Subependymal lesions have been reported in several cases.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "A literature review found seven cases and 12 variants in adult-onset GA-1. Most of them showed nonspecific neurological manifestations. The most common symptoms were cognitive impairment and headache. Subependymal lesions have been reported in five of seven cases."
+        },
+        {
+          "src": "S12",
+          "quote": "GA-1 is a rare disease that typically manifests in infancy and early childhood, with adult-onset cases being even rarer."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The characteristic neurological sequel is acute striatal injury and, subsequently, dystonia. The clinical phenotype has also been extended by the finding of extrastriatal abnormalities, cognitive dysfunction, and chronic kidney failure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The characteristic neurological sequel is acute striatal injury and, subsequently, dystonia."
+        },
+        {
+          "src": "S3",
+          "quote": "In recent years, the clinical phenotype has been extended by the finding of extrastriatal abnormalities and cognitive dysfunction, preferably in the high excreter group, as well as chronic kidney failure."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Chronic kidney failure has been reported as part of the extended clinical phenotype.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In recent years, the clinical phenotype has been extended by the finding of extrastriatal abnormalities and cognitive dysfunction, preferably in the high excreter group, as well as chronic kidney failure."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Testing babies soon after birth is necessary to start metabolic treatment before symptoms appear. This treatment includes a diet low in lysine, carnitine supplements, and extra care during times of stress. Together, these steps have greatly improved brain health outcomes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Newborn screening is the prerequisite for pre-symptomatic start of metabolic treatment with low lysine diet, carnitine supplementation and intensified emergency treatment during catabolic episodes, which, in combination, have substantially improved neurologic outcome."
+        }
+      ],
+      "organ": "Blood",
+      "test": "Newborn screening",
+      "who": "Newborns",
+      "start": "At birth",
+      "repeat": "Once"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Chemically, the disease is marked by a build-up of glutaric acid, 3-hydroxyglutaric acid, glutaconic acid, and glutarylcarnitine. Doctors can find these substances using gas chromatography-mass spectrometry on organic acids or tandem mass spectrometry on acylcarnitines.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Biochemically, the disease is characterized by accumulation of glutaric acid, 3-hydroxyglutaric acid, glutaconic acid, and glutarylcarnitine, which can be detected by gas chromatography-mass spectrometry of organic acids or tandem mass spectrometry of acylcarnitines."
+        }
+      ]
+    },
+    {
+      "text": "Newborn screening is vital for finding the disease early and improving the outlook. Without this screening, doctors often only diagnose the condition after permanent brain damage has already happened.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Neonatal screening is essential for the early diagnosis and the improvement of prognosis."
+        },
+        {
+          "src": "S22",
+          "quote": "In the absence of newborn screening (NBS), diagnosis often occurs after irreversible neurological injury."
+        }
+      ]
+    },
+    {
+      "text": "Checking urine for organic acids, checking blood for acylcarnitines, and studying the GCDH gene are all key steps in diagnosing this disorder.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Urinary organic acids analysis, blood acylcarnitines analysis and GCDH study are important for the diagnosis of this disorder."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "A low-lysine diet using lysine-free, tryptophan-reduced medical foods is recommended for dietary management.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Recent guidelines advocate for a low-lysine diet using lysine-free, tryptophan-reduced medical foods."
+        }
+      ],
+      "name": "Low-lysine diet",
+      "use": "Maintenance treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Oral supplementation of L-carnitine is part of the maintenance treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Maintenance treatment consisting of a diet combined with oral supplementation of L: -carnitine, and an intensified emergency treatment during acute episodes of intercurrent illness have been applied to the majority of patients."
+        }
+      ],
+      "name": "L-carnitine",
+      "use": "Maintenance treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Intensified emergency treatment is applied during acute episodes of intercurrent illness.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Maintenance treatment consisting of a diet combined with oral supplementation of L: -carnitine, and an intensified emergency treatment during acute episodes of intercurrent illness have been applied to the majority of patients."
+        }
+      ],
+      "name": "Emergency treatment",
+      "use": "Acute episodes of intercurrent illness",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Anticholinergic drugs and botulinum toxin type A have been reported as beneficial for the treatment of generalized and focal dystonia, respectively.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We report our experience in the treatment of generalized and focal dystonia with anticholinergic drugs and botulinum toxin type A, respectively. Both therapies proved beneficial."
+        }
+      ],
+      "name": "Anticholinergic drugs and botulinum toxin type A",
+      "use": "Treatment of generalized and focal dystonia",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Deep brain stimulation, intrathecal baclofen, and intraventricular baclofen are current interventional treatment options for refractory dystonia. Intrathecal and intraventricular baclofen reduce dystonia, while deep brain stimulation has a heterogeneous effect.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Deep brain stimulation (DBS), intrathecal baclofen (ITB), and intraventricular baclofen (IVB) are the current interventional treatment options for refractory dystonia."
+        },
+        {
+          "src": "S11",
+          "quote": "ITB and IVB reduce dystonia, while DBS has a heterogeneous effect."
+        },
+        {
+          "src": "S11",
+          "quote": "These findings must be viewed with caution considering limited data and a serious risk of bias. Further large-scale studies are necessary to determine indications for ITB, IVB, and DBS and elucidate treatment algorithms."
+        }
+      ],
+      "name": "Deep brain stimulation (DBS), intrathecal baclofen (ITB), and intraventricular baclofen (IVB)",
+      "use": "Refractory dystonia",
+      "watch": "Limited data and a serious risk of bias. Further large-scale studies are necessary.",
+      "standing": "In use"
+    },
+    {
+      "text": "In 2006, we made a special study formula. It had no lysine but more arginine. This was meant to stop lysine from moving into the brain. That limits the making of glutaryl-CoA in the brain. We added arginine to reach an average dietary lysine to arginine ratio of 0.7±0.2 mg:mg. This protected the nervous system. Between 2006 and now, we treated twelve consecutive children with this study formula. We called this the LYSx group. We kept all other treatment practices the same.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "In 2006 we designed a lysine-free study formula enriched with arginine to selectively block lysine transport across cerebral endothelia and thereby limit glutaryl-CoA production by brain."
+        },
+        {
+          "src": "S18",
+          "quote": "Arginine fortification to achieve a mean dietary lysine/arginine ratio of 0.7±0.2 mg:mg was neuroprotective."
+        },
+        {
+          "src": "S18",
+          "quote": "Between 2006 and present, we treated twelve consecutive children with study formula (LYSx group) while holding all other treatment practices constant."
+        }
+      ],
+      "name": "Lysine-free, arginine-rich formula",
+      "use": "Treatment of GA1",
+      "watch": "This was a study formula, and the data comes from a small group of 12 children.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "GA1 is inherited in an autosomal recessive manner.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is GA1 inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "During pregnancy, the goal for managing a C-section for a mother with GA1 is to prevent a brain crisis. This is done by giving enough calories through a dextrose drip, providing carnitine supplements, and using proper anesthesia.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The management goal was to prevent encephalopathic crisis by ensuring adequate caloric intake with dextrose infusion and to provide carnitine supplementation and adequate anesthesia."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "For surgery, anesthesia plans should prevent stomach contents entering the lungs, dehydration, high body temperature, and a catabolic state. They should also provide enough pain relief to lower surgical stress and avoid long-lasting muscle paralysis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Strategies for anesthetic management should include prevention of pulmonary aspiration, dehydration, hyperthermia and catabolic state, adequate analgesia to minimize surgical stress, and avoidance of prolonged neuromuscular blockade."
+        }
+      ],
+      "title": "Surgery"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does the biochemical phenotype predict the clinical phenotype?",
+      "a": {
+        "text": "The biochemical phenotype did not predict the clinical phenotype.",
+        "evidence": [
+          {
+            "src": "S16",
+            "quote": "Notably, the biochemical phenotype did not predict the clinical phenotype."
+          }
+        ]
+      },
+      "b": {
+        "text": "No correlation was observed with clinical phenotype between low excretors and high excretors, as both groups can suffer the most severe neurological manifestations.",
+        "evidence": [
+          {
+            "src": "S20",
+            "quote": "No correlation was observed with clinical phenotype between LE and HE, as both groups can suffer the most severe neurological manifestations."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic mutation in our child's GCDH gene?",
+        "How will we monitor for signs of an acute encephalopathic crisis?",
+        "What are the specific dietary restrictions we need to follow?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How often should we have follow-up appointments to check on our child's progress?",
+        "What are the signs that our child is not tolerating the diet or medication well?",
+        "When can we consider relaxing the dietary restrictions?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the long-term outcomes for children with GA1 who are diagnosed early?",
+        "How can we prepare for potential movement disorders or other neurological issues?",
+        "What support services are available for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The impact of dietary relaxation on long-term outcomes is still unclear.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, impact of dietary relaxation on long-term outcomes is still unclear."
+        }
+      ]
+    },
+    {
+      "text": "The exact aetiology of clinical events occurring after 6 years of age is unclear.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Clinical events occurring after 6 years of age were unusual, but included spastic diplegia, thalamic haemorrhage, Chiari malformation, pituitary hormone deficiency and epilepsy. The exact aetiology of these events is unclear."
+        }
+      ]
+    },
+    {
+      "text": "We do not know why only certain nerve cells are lost. It is not because of differences in genes or body chemistry in those areas.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The pathogenesis of selective neuronal loss cannot be explained on the basis of regional genetic and/or metabolic differences."
+        }
+      ]
+    }
+  ]
+}

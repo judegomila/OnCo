@@ -1,0 +1,467 @@
+{
+  "orpha": "576",
+  "slug": "mucolipidosis-type-ii",
+  "name": "Mucolipidosis type II",
+  "synonyms": [
+    "I-cell disease",
+    "Mucolipidosis type II alpha/beta",
+    "N-acetylglucosamine 1-phosphotransferase deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:576",
+      "url": "https://www.orpha.net/en/disease/detail/576",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Mallen 2015: Airway management considerations in children with I-cell disease",
+      "url": "https://doi.org/10.1016/j.ijporl.2015.02.034",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "M 2010: Difficult intubation management in a child with I-cell disease",
+      "url": "https://doi.org/10.4103/1658-354x.65121",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Dogterom 2021: Mucolipidosis type II and type III: a systematic review of 843 published cases",
+      "url": "https://doi.org/10.1038/s41436-021-01244-4",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Chapel 2019: Mucolipidosis Type II Affecting 1 Fetus and Placental Disk of a Dichorionic-Diamnionic Twin Gestation: A Case Report and Review of the Literature",
+      "url": "https://doi.org/10.1097/pgp.0000000000000506",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Erdem 2025: Mucolipidosis type II and III: clinical spectrum, genetic landscape, and longitudinal outcomes in a pediatric cohort with six novel mutations",
+      "url": "https://doi.org/10.1515/jpem-2025-0352",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Mucolipidosis type II is a rare inherited condition. It affects the body from before birth, leading to slow growth and stiff joints.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Antenatal, Neonatal."
+      },
+      {
+        "src": "S3",
+        "quote": "Developmental delay and growth failure are common presentations of I-cell disease."
+      },
+      {
+        "src": "S3",
+        "quote": "Other features include joint stiffness, dislocated hips, and tight, thickened skin, umbilical and or inguinal hernia, hepatomegaly, aortic insufficiency, and hazy corneas."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Mucolipidosis type II is a rare autosomal recessive lysosomal storage disorder. It is caused by a deficiency in the enzyme N-acetylglucosamine-1-phosphotransferase. Without this enzyme, lysosomal enzymes leak into the blood, and waste products build up inside cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "I-cell disease (mucolipidosis II) was first described by Leroy and DeMars in 1967. It is an autosomal recessive, metabolic storage disorder caused due to a deficiency of the enzyme N-acetyleglucosamine-1-phosphotransferase, which is one of two enzymes involved in the biosynthesis of mannose-6-phosphate."
+        },
+        {
+          "src": "S3",
+          "quote": "Without the transferase, lysosomal enzymes escape into the extracellular fluid resulting in marked elevation of lysosomal enzymes in plasma."
+        },
+        {
+          "src": "S3",
+          "quote": "This transferase deficiency and consequent lysosomal depletion result in the accumulation of a number of macromolecules, mucopolysaccharides and mucolipids in the lysosome."
+        }
+      ]
+    },
+    {
+      "text": "The condition is very rare, with a prevalence at birth in Europe estimated at 1 to 9 per 1,000,000. The median age of diagnosis is 0.7 years. The full clinical picture usually becomes clear between 6 and 8 months of age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 1 000 000."
+        },
+        {
+          "src": "S4",
+          "quote": "Median age at diagnosis: 0.7 for MLII and 9.0 years for MLIII."
+        },
+        {
+          "src": "S3",
+          "quote": "Infants with I-cell disease are typically underweight at birth, with muscle hypotonia and coarse facial features, the full clinical picture of the disorder presenting between 6 and 8 months."
+        }
+      ]
+    },
+    {
+      "text": "The disease affects many parts of the body. Common features include coarse facial features, thickened skin, stiff joints, and a hoarse voice. Developmental delay is a key feature, with psychomotor deterioration that is rapid and progressive.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gingival overgrowth: Very frequent (99-80%). Coarse facial features: Very frequent (99-80%). Thickened skin: Very frequent (99-80%). Motor delay: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hoarse voice: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Developmental delay and growth failure are common presentations of I-cell disease. Psychomotor deterioration is rapid and progressive."
+        },
+        {
+          "src": "S3",
+          "quote": "Other features include joint stiffness, dislocated hips, and tight, thickened skin, umbilical and or inguinal hernia, hepatomegaly, aortic insufficiency, and hazy corneas."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often made in retrospect due to physical and mental delay. A key diagnostic test is the presence of high levels of lysosomal enzymes in the blood, along with large inclusions in blood cells. Genetic testing for mutations in the GNPTAB gene can also confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis of the condition is often made in retrospect as a result of physical and mental delay. However, the presence of marked elevations of lysosomal enzymes in the plasma is an accurate diagnostic test for this disorder together with the presence of large lysosomal inclusions in peripheral lymphocytes."
+        },
+        {
+          "src": "S6",
+          "quote": "For molecular diagnostics, next-generation sequencing (NGS) was utilized using a targeted gene panel that contained GNPTG and GNPTAB leukocytes from peripheral blood were used to harvest genomic DNA."
+        }
+      ]
+    },
+    {
+      "text": "The only therapeutic approach mentioned is bone marrow transplantation to provide a source of normal enzymes. Anesthesia is considered risky in this disease. The atlanto-axial joint is unstable.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For children with I-cell disease, the only therapeutic approach currently available is bone marrow transplantation to supply a source of structurally normal lysosomal enzymes."
+        },
+        {
+          "src": "S3",
+          "quote": "As general anesthesia is considered risky in this disease, it is recommended that elective surgical procedures be avoided as far as possible."
+        },
+        {
+          "src": "S3",
+          "quote": "The atlanto-axial joint is unstable in I-cell disease due to an incompetent transverse ligament infiltrated by storage cells."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is at birth in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Before birth or in the first month of life"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Typical age at diagnosis",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Median age at diagnosis: 0.7 for MLII and 9.0 years for MLIII."
+        }
+      ],
+      "value": "0.7 years"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A gene called GNPTAB does not work properly.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Mucolipidosis type II, also known as I-cell disease, is an autosomal recessive inborn error of metabolism, resulting from loss-of-function mutations in GNPTAB."
+        }
+      ]
+    },
+    {
+      "text": "This means the body cannot make a tag that tells enzymes where to go.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This compound is a common marker enabling lysosomal enzymes to be transported to the lysosomal compartment of all cells."
+        },
+        {
+          "src": "S3",
+          "quote": "Without the transferase, lysosomal enzymes escape into the extracellular fluid resulting in marked elevation of lysosomal enzymes in plasma."
+        }
+      ]
+    },
+    {
+      "text": "Enzymes leak out into the blood instead of staying in the cell's waste bins.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Without the transferase, lysosomal enzymes escape into the extracellular fluid resulting in marked elevation of lysosomal enzymes in plasma."
+        }
+      ]
+    },
+    {
+      "text": "Waste products build up inside the cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This transferase deficiency and consequent lysosomal depletion result in the accumulation of a number of macromolecules, mucopolysaccharides and mucolipids in the lysosome."
+        }
+      ]
+    },
+    {
+      "text": "This build-up causes the body's features and organs to change over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This transferase deficiency and consequent lysosomal depletion result in the accumulation of a number of macromolecules, mucopolysaccharides and mucolipids in the lysosome."
+        },
+        {
+          "src": "S3",
+          "quote": "Coarse facial features and skeletal abnormalities become more conspicuous with time."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Some signs can be seen, such as low fluid around the baby.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Oligohydramnios: Occasional (29-5%)."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Before birth"
+    },
+    {
+      "text": "Babies may be underweight, have low muscle tone, and show some facial features.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Infants with I-cell disease are typically underweight at birth, with muscle hypotonia and coarse facial features, the full clinical picture of the disorder presenting between 6 and 8 months."
+        }
+      ],
+      "age": "At birth",
+      "title": "At birth"
+    },
+    {
+      "text": "The full picture of the condition usually becomes clear.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Infants with I-cell disease are typically underweight at birth, with muscle hypotonia and coarse facial features, the full clinical picture of the disorder presenting between 6 and 8 months."
+        }
+      ],
+      "age": "6 to 8 months",
+      "title": "6 to 8 months"
+    },
+    {
+      "text": "The gums start to grow larger and larger.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The gingival enlargement is progressive, from 4 months of age, to the extent that when jaw closure is attempted, contact is only made in the posterior part of the mouth, giving rise to an apparently open bite."
+        }
+      ],
+      "age": "4 months onwards",
+      "title": "4 months onwards"
+    },
+    {
+      "text": "The airway becomes more restricted and stiff.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As the children grow older, the airway becomes gradually more restricted as the initially swollen passages become stiff and easily traumatized."
+        }
+      ],
+      "age": "As they grow",
+      "title": "As they grow"
+    }
+  ],
+  "body": [
+    {
+      "text": "Coarse features, a flat nose, and a high forehead are common. The gums grow very large, which can make the lower face look different.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The typical orofacial features in I-cell disease include: coarse facial features, high, narrow forehead, puffy eyelids, epicanthal folds, flat nasal bridge, anteverted nares, long philtrum, prominent gingival hyperplasia and macroglossia."
+        },
+        {
+          "src": "S3",
+          "quote": "Due to marked enlargement of the gingivae and alveolar process, the lower part of the face usually has a “fish-like” profile."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "Joints become stiff and hard to move. Hips can become dislocated, and the spine can curve.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Limitation of joint mobility: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hip dislocation: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Kyphosis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Joints and bones",
+      "name": "Joints and bones"
+    },
+    {
+      "text": "The chest can be narrow and stiff, making it hard to breathe. Chest infections are common and can be serious.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Restricted chest movement: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Because of the poor growth potential, atrophied muscles, hypotonia, poor compliance of the narrow thoracic cage, and recurrent chest infection, the baseline respiratory status of these children is compromised and this may explain the need for postoperative mechanical ventilation in some cases."
+        }
+      ],
+      "part": "Lungs and breathing",
+      "name": "Lungs and breathing"
+    },
+    {
+      "text": "Development is slow, and skills can be lost over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Developmental delay and growth failure are common presentations of I-cell disease. Psychomotor deterioration is rapid and progressive."
+        }
+      ],
+      "part": "Brain and development",
+      "name": "Brain and development"
+    },
+    {
+      "text": "The skin can become thick.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Thickened skin: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is often diagnosed after a child shows signs of physical and mental delay. A blood test showing high levels of lysosomal enzymes is a key test. Genetic testing can also confirm the diagnosis by looking for changes in the GNPTAB gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis of the condition is often made in retrospect as a result of physical and mental delay. However, the presence of marked elevations of lysosomal enzymes in the plasma is an accurate diagnostic test for this disorder together with the presence of large lysosomal inclusions in peripheral lymphocytes."
+        },
+        {
+          "src": "S6",
+          "quote": "For molecular diagnostics, next-generation sequencing (NGS) was utilized using a targeted gene panel that contained GNPTG and GNPTAB leukocytes from peripheral blood were used to harvest genomic DNA."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Bone marrow transplantation is the only treatment mentioned that aims to fix the underlying problem by providing a source of normal enzymes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For children with I-cell disease, the only therapeutic approach currently available is bone marrow transplantation to supply a source of structurally normal lysosomal enzymes."
+        }
+      ],
+      "name": "Bone marrow transplantation",
+      "use": "To provide a source of normal enzymes",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What tests were done to confirm the diagnosis?",
+        "What does the genetic result mean for our family?",
+        "How often should we have follow-up appointments?"
+      ]
+    },
+    {
+      "when": "About day-to-day care",
+      "qs": [
+        "What signs should we watch for at home?",
+        "How can we help with breathing and feeding?",
+        "Who should we contact if we are worried?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What support is available for our family?",
+        "How will the condition change as our child grows?",
+        "What should we expect at hospital appointments?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is a lack of published information on the best ways to manage the airway in an emergency for children with this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is currently a deficit of published literature describing appropriate strategies for acute management of these children's airways."
+        }
+      ]
+    }
+  ]
+}

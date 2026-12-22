@@ -1,0 +1,510 @@
+{
+  "orpha": "168569",
+  "slug": "h-syndrome",
+  "name": "H syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:168569",
+      "url": "https://www.orpha.net/en/disease/detail/168569",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Jacquot 2023: H syndrome treated with Tocilizumab: two case reports and literature review",
+      "url": "https://doi.org/10.3389/fimmu.2023.1061182",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Saleh 2022: Review of the current literature on H syndrome treatment",
+      "url": "https://doi.org/10.4103/jfmpc.jfmpc_1435_21",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Rezaie 2024: A novel start-loss mutation of the SLC29A3 gene in a consanguineous family with H syndrome: clinical characteristics, in silico analysis and literature review",
+      "url": "https://doi.org/10.1186/s12920-024-01949-w",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Hamad 2024: H syndrome: A histiocytosis-lymphadenopathy plus syndrome. A comprehensive review of the literature",
+      "url": "https://doi.org/10.4103/hemoncstem.hemoncstem-d-24-00004",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Hamsho 2023: Hyperglycemia with hypogonadism and growth hormone deficiency in a 17-year-old male with H syndrome: the first case report from Syria",
+      "url": "https://doi.org/10.1186/s12902-023-01525-w",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Stepanov 2027: Clinical and molecular characteristics of H syndrome: A systematic review and pooled analysis of published cases",
+      "url": "https://doi.org/10.1016/j.jdin.2026.09.020",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "H syndrome is a rare inherited condition linked to changes in the SLC29A3 gene. It causes dark skin with extra hair, often on the inner thighs, and can affect hearing, the heart, liver, spleen, and growth.",
+    "evidence": [
+      {
+        "src": "S8",
+        "quote": "H syndrome is a rare autosomal recessive genodermatosis that falls under the histiocytosis-lymphadenopathy plus syndrome. The term \"H syndrome\" includes manifestations such as hyperpigmentation, hypertrichosis, hepatosplenomegaly, heart anomalies, hearing loss, hypogonadism, low height, and occasionally hyperglycemia."
+      },
+      {
+        "src": "S8",
+        "quote": "The pathognomonic signs are hypertrichosis and hyperpigmentation in the inner thighs and shins."
+      },
+      {
+        "src": "S8",
+        "quote": "The syndrome is associated with mutations in the SLC29A3 gene, which encodes the human equilibrative transporter 3 present in endosomes, lysosomes, and mitochondria."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The condition is characterized by a constellation of symptoms, many of which start with the letter 'H'. These include cutaneous hyperpigmentation and hypertrichosis, hepatosplenomegaly, heart anomalies, hearing loss, hypogonadism, and short stature. Other features can include diabetes, joint deformity, and recurrent fever.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The main clinical manifestations associate cutaneous and systemic features starting with the letter “H”: hyperpigmentation and hypertrichosis of the inner thighs, hepatosplenomegaly, heart anomalies, hearing loss, hypogonadism, and low height."
+        },
+        {
+          "src": "S2",
+          "quote": "Systemic features including recurrent fever, arthritis, joint deformity, diabetes, and symptoms associated with diffuse organ infiltration are also described."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often delayed due to the wide variety of symptoms and the rarity of the condition. Patients may be misdiagnosed with other skin or rheumatological conditions such as morphea, scleroderma, or arthritis before the correct diagnosis is made. Genetic testing is required for confirmation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cases usually were treated with false dermatologic and rheumatologic diagnosis (especially morphea, sclerodermia, and arthritis) years before the final diagnosis."
+        },
+        {
+          "src": "S4",
+          "quote": "The definite diagnosis is based on genetic consult and mutation analysis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Most common skin sign",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The most frequent features were cutaneous hyperpigmentation, hypertrichosis, and induration (81%), hearing loss (60.9%), joint contractures (55.3%), short stature (48.6%), and type 1 diabetes (41.3%)."
+        }
+      ],
+      "value": "81%"
+    },
+    {
+      "text": "Hearing loss",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The most frequent features were cutaneous hyperpigmentation, hypertrichosis, and induration (81%), hearing loss (60.9%), joint contractures (55.3%), short stature (48.6%), and type 1 diabetes (41.3%)."
+        }
+      ],
+      "value": "60.9%"
+    },
+    {
+      "text": "Type 1 diabetes",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The most frequent features were cutaneous hyperpigmentation, hypertrichosis, and induration (81%), hearing loss (60.9%), joint contractures (55.3%), short stature (48.6%), and type 1 diabetes (41.3%)."
+        }
+      ],
+      "value": "41.3%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two copies of a change in the SLC29A3 gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "H syndrome is an autosomal recessive disorder of abnormal histiocytic proliferation caused by mutations in SLC29A3 at chromosome 10q22.1 encoding the human equilibrative nucleoside transporter-3 (hENT3) protein."
+        }
+      ]
+    },
+    {
+      "text": "The change stops the body from making a working protein called ENT3, which is a nucleoside transporter.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This disorder is due to loss-of-function mutations in SLC29A3 gene, which encode the equilibrative nucleoside transporter ENT3."
+        }
+      ]
+    },
+    {
+      "text": "Without this protein, immune cells called histiocytes do not work as they should and multiply abnormally.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This deficiency leads to abnormal function and proliferation of histiocytes."
+        }
+      ]
+    },
+    {
+      "text": "Impaired phagocytosis by SLC29A3 mutations results in an excessive inflammatory response and abnormal histiocyte proliferation, which underlie the clinical features of H syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Impaired phagocytosis by SLC29A3 mutations result in excessive inflammatory response and histiocytic proliferation underlying clinical features."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Signs usually begin in childhood, often in the first or second decade of life.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The lesions start to appear mainly in the first or second decade of life."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Early signs"
+    },
+    {
+      "text": "Skin changes, such as dark patches and extra hair, often appear on the thighs, shins, and genitalia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The common sites of hyperpigmentation and hypertrichosis in the largest study on this syndrome determined to be thighs (61%), shins (41%), and genitalia (30%)."
+        }
+      ],
+      "age": "",
+      "title": "Skin changes"
+    },
+    {
+      "text": "Other features like hearing loss, slow growth, and heart problems may develop or become more apparent as the child grows.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Sensorineural hearing loss, low growth velocity, cardiac anomalities are common findings in the patients in their first decade of life."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Systemic features"
+    }
+  ],
+  "body": [
+    {
+      "text": "Dark patches with extra hair, usually on the inner thighs and shins.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The pathognomonic signs are hypertrichosis and hyperpigmentation in the inner thighs and shins."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin changes"
+    },
+    {
+      "text": "Hearing loss can be sensorineural.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "She reported a sensorineural hearing loss and symmetrical hyperpigmentation with thickening of the legs 20 years prior to the current presentation."
+        }
+      ],
+      "part": "Ears",
+      "name": "Hearing loss"
+    },
+    {
+      "text": "Stiffness and bending of the fingers and toes, such as hallux valgus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A camptodactyly in the fifth radii of both hands and hallux valgus and retraction of the toes were noticed."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joint contractures"
+    },
+    {
+      "text": "These organs can become enlarged.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatosplenomegaly: Frequent (79-30%)."
+        }
+      ],
+      "part": "Liver and spleen",
+      "name": "Organ enlargement"
+    },
+    {
+      "text": "Problems with blood sugar control, such as diabetes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Systemic features including recurrent fever, arthritis, joint deformity, diabetes, and symptoms associated with diffuse organ infiltration are also described."
+        }
+      ],
+      "part": "Endocrine system",
+      "name": "Endocrine issues"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A biopsy of lymph nodes or affected tissues is a key element in diagnosing H syndrome, but there is no specific histological feature unique to the syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The key element to diagnose this syndrome is a histological analysis of lymph nodes and/or infiltration tissues."
+        },
+        {
+          "src": "S2",
+          "quote": "However, there is no specific feature of syndrome H."
+        }
+      ]
+    },
+    {
+      "text": "A definitive diagnosis is made by genetic testing that finds changes in the SLC29A3 gene.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The definite diagnosis is based on genetic consult and mutation analysis."
+        },
+        {
+          "src": "S2",
+          "quote": "H syndrome is an autosomal recessive disorder of abnormal histiocytic proliferation caused by mutations in SLC29A3 at chromosome 10q22.1 encoding the human equilibrative nucleoside transporter-3 (hENT3) protein."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be delayed because the symptoms can look like other conditions, such as scleroderma or arthritis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cases usually were treated with false dermatologic and rheumatologic diagnosis (especially morphea, sclerodermia, and arthritis) years before the final diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "These skin conditions can look similar to the skin changes in H syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cases usually were treated with false dermatologic and rheumatologic diagnosis (especially morphea, sclerodermia, and arthritis) years before the final diagnosis."
+        }
+      ],
+      "name": "Scleroderma or morphea"
+    },
+    {
+      "text": "Joint problems in H syndrome can be mistaken for arthritis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cases usually were treated with false dermatologic and rheumatologic diagnosis (especially morphea, sclerodermia, and arthritis) years before the final diagnosis."
+        }
+      ],
+      "name": "Arthritis"
+    },
+    {
+      "text": "Conditions like Rosai-Dorfman disease or Erdheim-Chester disease are considered in the differential diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, these aspects require particular attention not to miss differential diagnosis of lymphoproliferative syndromes [Castleman disease, autoimmune lymphoproliferative syndrome (ALPS) and non-Langerhans histiocytosis such as RDD and ECD] and genetic autoinflammatory diseases (mevalonate kinase deficiency)."
+        }
+      ],
+      "name": "Other histiocytoses"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Tocilizumab is a medicine that has been used in people with H syndrome to reduce fever, skin changes, and swelling of the lymph nodes and organs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Each patient was treated with Tocilizumab with a significant improvement for lymphoproliferative, autoinflammatory, and cutaneous manifestations."
+        },
+        {
+          "src": "S2",
+          "quote": "What seems to be the advantage of Tocilizumab is the fact that this medication has higher success in the treatment of inflammatory manifestations such as arthritis and organ infiltration."
+        }
+      ],
+      "name": "Tocilizumab",
+      "use": "To reduce inflammation and swelling",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Corticosteroids are anti-inflammatory medicines that can help with some symptoms of H syndrome, but their effect often fades when they are stopped.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Corticosteroid has partial success on treatment of these patients, while other treatments on these patients include nonsteroidal anti-inflammatory drugs, cyclosporine, methotrexate, cyclophosphamide, 6-mercaptopourine, and adalimumab, which are usually associated with no or partial therapeutic success."
+        },
+        {
+          "src": "S4",
+          "quote": "Treatment with systemic corticosteroid is effective for a while and after tapering the corticosteroid patient symptoms returns."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "To reduce inflammation",
+      "watch": "Symptoms often return when the medicine is stopped.",
+      "standing": "In use"
+    },
+    {
+      "text": "Methotrexate is a medicine that can help with skin changes and joint stiffness in some people with H syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Some of these patients partially responded to a methotrexate treatment followed by a notable improvement on hyperpigmentation, joint stiffness, and arthritis."
+        }
+      ],
+      "name": "Methotrexate",
+      "use": "To improve skin and joint symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Laser hair removal can be used to treat the extra hair (hypertrichosis) associated with H syndrome, and it can be a long-lasting solution.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "H syndrome does not have any standard treatment for preventive and therapeutic approach toward its cutaneous and systemic presentations apart from hypertrichosis that could be almost permanently removed by laser."
+        }
+      ],
+      "name": "Laser hair removal",
+      "use": "To remove extra hair",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Insulin is used to manage diabetes in people with H syndrome.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The patient received treatment with insulin and testosterone, leading to a significant improvement in his presenting symptoms."
+        }
+      ],
+      "name": "Insulin",
+      "use": "To manage diabetes",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Testosterone can be given to people with H syndrome who have low levels of this hormone.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The patient received treatment with insulin and testosterone, leading to a significant improvement in his presenting symptoms."
+        }
+      ],
+      "name": "Testosterone",
+      "use": "To treat low hormone levels",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "H syndrome is inherited in an autosomal recessive way. This means a person needs to inherit two copies of the changed gene, one from each parent, to have the condition. Parents who carry one copy are usually healthy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S7",
+          "quote": "The analysis revealed that the unaffected sibling and parents were carriers of the variant in a heterozygous state, while both patients were homozygous for the identified variant."
+        }
+      ],
+      "q": "How is H syndrome passed down in a family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Management of H syndrome involves a multidisciplinary approach to address specific symptoms and complications.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "H syndrome management involves a multidisciplinary approach to address specific symptoms and complications."
+        }
+      ],
+      "title": "Daily life and support"
+    },
+    {
+      "text": "Hearing aids may be needed to help with hearing loss.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "For hearing loss, no treatment is reported (patients are accustomed to using a hearing aid), while also not any reports are available regarding the halting progression of this condition during therapy."
+        }
+      ],
+      "title": "Managing symptoms"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What tests are needed to confirm H syndrome?",
+        "Could any of my child's symptoms be caused by another condition?",
+        "How will we know if the genetic test results are positive?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the goals of treatment for my child?",
+        "What are the possible side effects of the medicines we are considering?",
+        "How often will we need to check how well the treatment is working?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "What kind of support can we get for my child's hearing or school needs?",
+        "Are there any activities my child should avoid?",
+        "Who should we contact if new symptoms appear?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known why some people with the same gene change have more severe symptoms than others.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "so far, no clear correlation between specific genotypes and phenotypes has been recognized."
+        }
+      ]
+    },
+    {
+      "text": "There is no known way to stop the progression of hearing loss in H syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "For hearing loss, no treatment is reported (patients are accustomed to using a hearing aid), while also not any reports are available regarding the halting progression of this condition during therapy."
+        }
+      ]
+    }
+  ]
+}

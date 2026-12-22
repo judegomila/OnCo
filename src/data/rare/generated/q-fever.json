@@ -1,0 +1,759 @@
+{
+  "orpha": "781",
+  "slug": "q-fever",
+  "name": "Q fever",
+  "synonyms": [
+    "Coxiellosis",
+    "Infection due to Coxiella burnetii",
+    "Nine Mile fever",
+    "Quadrilateral fever",
+    "Query fever"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:781",
+      "url": "https://www.orpha.net/en/disease/detail/781",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Anderson 2013: Diagnosis and management of Q fever--United States, 2013: recommendations from CDC and the Q Fever Working Group",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23535757/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Million 2015: Recent advances in the study of Q fever epidemiology, diagnosis and management",
+      "url": "https://doi.org/10.1016/j.jinf.2015.04.024",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Kampschreur 2015: Chronic Q fever diagnosis: consensus guideline versus expert opinion",
+      "url": "https://doi.org/10.3201/eid2107.130955",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Bernard 1982: Q fever control measures: recommendations for research facilities using sheep",
+      "url": "https://doi.org/10.1017/s0195941700056587",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Eldin 2017: From Q Fever to Coxiella burnetii Infection: a Paradigm Change",
+      "url": "https://doi.org/10.1128/cmr.00045-16",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Clark 2018: Airborne geographical dispersal of Q fever from livestock holdings to human communities: a systematic review and critical appraisal of evidence",
+      "url": "https://doi.org/10.1186/s12879-018-3135-4",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Körner 2021: The Prevalence of Coxiella burnetii in Hard Ticks in Europe and Their Role in Q Fever Transmission Revisited-A Systematic Review",
+      "url": "https://doi.org/10.3389/fvets.2021.655715",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Morroy 2016: Fatigue following Acute Q-Fever: A Systematic Literature Review",
+      "url": "https://doi.org/10.1371/journal.pone.0155884",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Ullah 2022: Q Fever-A Neglected Zoonosis",
+      "url": "https://doi.org/10.3390/microorganisms10081530",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "España 2020: Q Fever (Coxiella Burnetii)",
+      "url": "https://doi.org/10.1055/s-0040-1710594",
+      "kind": "review"
+    },
+    "S21": {
+      "label": "Tissot-Dupont 2007: Role of sex, age, previous valve lesion, and pregnancy in the clinical expression and outcome of Q fever after a large outbreak",
+      "url": "https://doi.org/10.1086/510389",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Carcopino 2007: Managing Q fever during pregnancy: the benefits of long-term cotrimoxazole therapy",
+      "url": "https://doi.org/10.1086/520661",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Raoult 2002: Q fever during pregnancy: diagnosis, treatment, and follow-up",
+      "url": "https://doi.org/10.1001/archinte.162.6.701",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Levy 1991: Comparison of different antibiotic regimens for therapy of 32 cases of Q fever endocarditis",
+      "url": "https://doi.org/10.1128/aac.35.3.533",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Carcopino 2009: Q Fever during pregnancy: a cause of poor fetal and maternal outcome",
+      "url": "https://doi.org/10.1111/j.1749-6632.2009.04519.x",
+      "kind": "study"
+    },
+    "S36": {
+      "label": "FDA label: DOXYCYCLINE",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=003dd45b-1e86-4261-8bf8-f572414b59a6",
+      "kind": "label"
+    },
+    "S37": {
+      "label": "FDA label: Tetracycline Hydrochloride",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00acf413-c5d2-4a54-9d0d-56266cbc9edc",
+      "kind": "label"
+    },
+    "S38": {
+      "label": "FDA label: Minocycline",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00bf1ab3-dd22-439d-85fb-966dbb76c900",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Q fever is an infection caused by the bacterium Coxiella burnetii, usually caught from animals. It often causes a sudden fever and flu-like illness, but in some people it can become a long-term infection that harms the heart valves or blood vessels.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Q fever, a zoonotic disease caused by the bacterium Coxiella burnetii, can cause acute or chronic illness in humans."
+      },
+      {
+        "src": "S14",
+        "quote": "In humans, the clinical nature of this disease is highly variable. It can lead to an acute infection characterized by mild febrile illness, pneumonia and hepatitis, while in rare cases chronic disease may develop in the form of endocarditis, and abortion and stillbirth in pregnant women."
+      },
+      {
+        "src": "S5",
+        "quote": "Endocarditis and infection in aneurysms or vascular prostheses are the most common manifestations."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Q fever is a zoonotic infection, meaning it passes from animals to people. The bacterium Coxiella burnetii is found in sheep, goats, cattle and other animals. People usually catch it by breathing in tiny particles from animal waste, soil or birth products that have dried into the air. The bacterium is very tough and can survive for long periods outside the body, so a single particle can be enough to cause infection.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Transmission occurs primarily through inhalation of aerosols from contaminated soil or animal waste."
+        },
+        {
+          "src": "S11",
+          "quote": "Under experimental conditions, inhalation of a single SCV can produce infection, making C. burnetti one of the most contagious infectious agents known."
+        },
+        {
+          "src": "S14",
+          "quote": "The causing agent Coxiella (C.) burnetii is resistant to environmental factors (such as drying, heat and many disinfectants), resulting in a long-lasting infection risk for both human and animals."
+        },
+        {
+          "src": "S9",
+          "quote": "domestic ungulates such as sheep, cattle, and goats serve as the reservoir of infection for humans and shed the desiccation-resistant organism in urine, feces, milk, and especially in birth products."
+        }
+      ]
+    },
+    {
+      "text": "Treatment for the acute illness consists of doxycycline. For the long-term form, a combination of doxycycline and hydroxychloroquine is recommended for at least 18 to 24 months. In pregnancy, a medicine called cotrimoxazole is given to protect against placental infection, fetal death, and maternal chronic Q fever.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Treatment of the acute form in both children and adults consists of administering doxycycline, while persistent focalized infection should be treated with at least two antibiotics, such as doxycycline and hydroxychloroquine."
+        },
+        {
+          "src": "S5",
+          "quote": "Treatment preferably consists of a combination of doxycycline and hydroxychloroquine for at least 18 months (nonprosthetic infection) to 24 months (prosthetic infection) and is recommended to be continued in case of unfavorable clinical or serologic response."
+        },
+        {
+          "src": "S22",
+          "quote": "Long-term cotrimoxazole treatment protected against maternal chronic Q fever (P=.001), placental infection (P=.038), and obstetric complications (P=.009), especially intrauterine fetal death (P=.018), which was found to be related to placental infection (P=.008)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, United States: &lt;1 / 1 000 000. Annual incidence, Australia: 1-9 / 100 000. Annual incidence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "Varies by region"
+    },
+    {
+      "text": "How it is caught",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Transmission occurs primarily through inhalation of aerosols from contaminated soil or animal waste."
+        }
+      ],
+      "value": "Breathing in particles from animals"
+    },
+    {
+      "text": "How many get the long-term form",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Chronic Q fever develops in an estimated 1%–5% of all infected humans and can become manifest even years after primary infection."
+        }
+      ],
+      "value": "1% to 5% of infected people"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The bacterium Coxiella burnetii lives in animals, especially sheep and goats. It is shed in birth products, urine and faeces.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "domestic ungulates such as sheep, cattle, and goats serve as the reservoir of infection for humans and shed the desiccation-resistant organism in urine, feces, milk, and especially in birth products."
+        }
+      ]
+    },
+    {
+      "text": "The bacterium is very resistant and can survive for months in the environment.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Coxiella burnetii survives up to 10 months at 15 - 20 °C, > 1 month on meat in cold storage and > 40 months in skim milk at room temperature."
+        }
+      ]
+    },
+    {
+      "text": "A person breathes in the tiny particles. Even a single particle can be enough to cause infection.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Under experimental conditions, inhalation of a single SCV can produce infection, making C. burnetti one of the most contagious infectious agents known."
+        }
+      ]
+    },
+    {
+      "text": "The bacterium travels to the cells of the immune system, where it multiplies. This causes the body to react with a fever and other symptoms.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Once the organism enters the body, it attaches to the cell membranes of phagocytes (monocytes/macrophages)."
+        },
+        {
+          "src": "S14",
+          "quote": "The SCVs are phagocytosed by monocytes and macrophages, and enter the phagolysosomes. Here, SCVs fuse with the lysosomal contents, change into the metabolically active form, undergo vegetative growth and ultimately transform into LCVs."
+        },
+        {
+          "src": "S14",
+          "quote": "The most common manifestations of Q fever are mild flu-like symptoms with sudden increase in body temperature, restlessness, excessive sweating, severe headache, myalgia, arthritis, anorexia, upper respiratory tract problems, persistent cough, pleuritic chest pain, chills, confusion and GIT problems such as nausea and diarrhea."
+        }
+      ]
+    },
+    {
+      "text": "In most people the immune system clears the infection. In a small number, the bacterium settles in a weak spot, such as a damaged heart valve or a blood vessel, and causes a long-term infection.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Moreover, no persistent infection can exist without a focus of infection."
+        },
+        {
+          "src": "S5",
+          "quote": "Chronic Q fever develops in an estimated 1%–5% of all infected humans and can become manifest even years after primary infection."
+        },
+        {
+          "src": "S5",
+          "quote": "Endocarditis and infection in aneurysms or vascular prostheses are the most common manifestations."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Q fever can happen at any age. Children can get it, but they are less likely to show symptoms than adults. In one study, 33.3% of children showed symptoms, compared with 75% of adult women and 90.6% of adult men.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S21",
+          "quote": "The rates of clinical expression were 90.6% in adult men, 75% in adult women, and 33.3% in children, and they were significantly lower (9.1%) in pregnant women."
+        }
+      ],
+      "age": "All ages, including children and adults, and pregnant women.",
+      "title": "Symptoms vary by age and sex"
+    },
+    {
+      "text": "Pregnant women are less likely to feel ill themselves, but the infection can harm the baby. It can cause miscarriage, stillbirth, or the baby being small or born early. The risk is higher if the infection happens in the first three months of pregnancy.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "The rates of clinical expression were 90.6% in adult men, 75% in adult women, and 33.3% in children, and they were significantly lower (9.1%) in pregnant women."
+        },
+        {
+          "src": "S22",
+          "quote": "Obstetric complications were found to occur significantly more often in patients infected during their first trimester of pregnancy than in those infected later (P=.032)."
+        },
+        {
+          "src": "S22",
+          "quote": "Obstetric complications were observed in 81.1% of pregnant women who did not receive long-term cotrimoxazole therapy: 5 (13.5%) women experienced spontaneous abortions, 10 (27%) experienced intrauterine growth retardation, 10 (27%) experienced intrauterine fetal death, and 10 (27%) experienced premature delivery."
+        }
+      ],
+      "age": "Pregnancy",
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Men over 40 who already have a problem with a heart valve are at the highest risk of developing the long-term form, which can affect the heart valves or blood vessels.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Male patients over 40 years old with a valvulopathy are at the highest risk for progression to endocarditis."
+        }
+      ],
+      "age": "Adults, especially men over 40",
+      "title": "Higher risk in older men with heart valve problems"
+    }
+  ],
+  "body": [
+    {
+      "text": "The lungs can be affected, causing a lung infection called pneumonia. This is one of the common forms of the acute illness.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Human acute infections can be debilitating, commonly presenting with high fevers, pneumonia and / or hepatitis."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Pneumonia"
+    },
+    {
+      "text": "The liver can become inflamed, a condition called hepatitis. This can cause the skin and eyes to turn yellow (jaundice).",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "however, Q fever hepatitis is often seen"
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the liver: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Jaundice: Occasional (29-5%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Hepatitis"
+    },
+    {
+      "text": "The heart valves can become infected in the long-term form, a condition called endocarditis. This can cause the valves to fail and lead to heart failure. It is the most common serious complication.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Endocarditis and infection in aneurysms or vascular prostheses are the most common manifestations."
+        },
+        {
+          "src": "S11",
+          "quote": "outbreaks cause widespread health problems including endocarditis and associated heart failure"
+        }
+      ],
+      "part": "Heart",
+      "name": "Endocarditis"
+    },
+    {
+      "text": "The whole body can be affected by a high fever, severe headache, muscle aches and deep tiredness. The spleen may become enlarged.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fever: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Headache: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myalgia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fatigue: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Splenomegaly: Frequent (79-30%)."
+        }
+      ],
+      "part": "Whole body",
+      "name": "Fever and flu-like symptoms"
+    },
+    {
+      "text": "In pregnancy, the infection can affect the placenta and the baby, causing miscarriage, stillbirth, or the baby being small or born early.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "During pregnancy, it may result in obstetric complications, such as spontaneous abortion, intrauterine growth retardation, intrauterine fetal death, and premature delivery."
+        }
+      ],
+      "part": "Pregnancy",
+      "name": "Obstetric complications"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often hard because the early symptoms are not specific and can look like many other illnesses. Doctors usually rely on blood tests that look for antibodies against the bacterium. The main test is the immunofluorescence assay (IFA).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Because many human infections result in nonspecific or benign constitutional symptoms, establishing a diagnosis of Q fever often is challenging for clinicians."
+        },
+        {
+          "src": "S14",
+          "quote": "Immunofluorescence assay is a reference method for detection of anti- C. burnetii antibodies in human sera."
+        }
+      ]
+    },
+    {
+      "text": "A blood test called PCR can find the bacterium's genetic material. It is most useful in the first two weeks of the acute illness, before antibodies have appeared. In the long-term form, PCR is only positive in about half of people, so it can miss the diagnosis.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The best time for PCR assays to detect C. burnetii DNA in blood or serum sample are first two weeks after onset of clinical infection."
+        },
+        {
+          "src": "S5",
+          "quote": "However, sensitivity on blood samples is only 50%–60% for both PCR and culture in patients with chronic Q fever."
+        }
+      ]
+    },
+    {
+      "text": "For the long-term form, a high level of a specific antibody (phase I IgG) is a strong sign. A level of 1:800 or higher is widely accepted. Imaging tests, such as a scan called FDG-PET, can help find infection in the heart valves or blood vessels.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A phase I IgG cutoff titer of 1:800, which is based on an in-house–developed immunofluorescence assay (IFA), has been internationally accepted for the diagnosis of chronic Q fever and is included in the modified Duke criteria for diagnosis of endocarditis."
+        },
+        {
+          "src": "S4",
+          "quote": "The advent of positron emission tomography has improved the diagnosis of endocarditis, vascular and osteoarticular infections."
+        }
+      ]
+    },
+    {
+      "text": "In pregnancy, the mother may feel well, so diagnosis depends on blood tests. It is important to check for the infection because it can harm the baby even if the mother has no symptoms.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "During pregnancy, the illness is likely to be asymptomatic, and diagnosis is based on serology."
+        },
+        {
+          "src": "S29",
+          "quote": "Q fever may result in adverse pregnancy outcome, including spontaneous abortion, intrauterine growth retardation, oligoamnios, intrauterine fetal death (IUFD), and premature delivery."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The acute illness can look like many other infections, such as the flu, pneumonia or a liver infection. Because the symptoms are not specific, it is easy to miss if the doctor does not think to test for it.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Because many human infections result in nonspecific or benign constitutional symptoms, establishing a diagnosis of Q fever often is challenging for clinicians."
+        },
+        {
+          "src": "S14",
+          "quote": "In humans, the clinical nature of this disease is highly variable. It can lead to an acute infection characterized by mild febrile illness, pneumonia and hepatitis, while in rare cases chronic disease may develop in the form of endocarditis, and abortion and stillbirth in pregnant women."
+        }
+      ],
+      "name": "Flu-like illness, pneumonia, hepatitis"
+    },
+    {
+      "text": "The long-term tiredness that can follow Q fever is similar to chronic fatigue syndrome. The difference is that in Q fever fatigue syndrome, the cause is known to be the infection, and the tiredness starts suddenly after the illness.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "However, in CFS the cause is usually unknown, while in QFS a C . burnetii infection can be identified as the trigger. Furthermore, QFS has a sudden onset of fatigue, while in CFS this is often not the case."
+        }
+      ],
+      "name": "Chronic fatigue syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Doxycycline is an antibiotic used to treat the acute illness. It is the main medicine recommended for both children and adults with the acute form.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Treatment of the acute form in both children and adults consists of administering doxycycline"
+        },
+        {
+          "src": "S36",
+          "quote": "Doxycycline is indicated for the treatment of the following infections: Rocky Mountain spotted fever, typhus fever and the typhus group, Q fever, rickettsialpox, and tick fevers caused by Rickettsiae."
+        }
+      ],
+      "name": "Doxycycline",
+      "use": "Acute Q fever",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "For the long-term form, doxycycline is given together with another medicine called hydroxychloroquine. This combination is recommended for at least 18 to 24 months. Hydroxychloroquine helps by changing the environment inside the cells where the bacterium lives, making it harder for the bacterium to multiply.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Treatment preferably consists of a combination of doxycycline and hydroxychloroquine for at least 18 months (nonprosthetic infection) to 24 months (prosthetic infection) and is recommended to be continued in case of unfavorable clinical or serologic response."
+        },
+        {
+          "src": "S14",
+          "quote": "Hydroxychloroquine is a lysosomotrophic drug that increases phagolysosome pH. As hydroxychloroquine elevates the phagolysosome pH, it acts as bacteriostatic because C. burnetii requires an acidic environment for its multiplication."
+        }
+      ],
+      "name": "Doxycycline plus hydroxychloroquine",
+      "use": "Chronic Q fever (endocarditis and vascular infection)",
+      "watch": "Treatment is long, and the response must be checked with blood tests. It is not a cure in a short time.",
+      "standing": "In use"
+    },
+    {
+      "text": "Cotrimoxazole (trimethoprim-sulfamethoxazole) is used to treat Q fever in pregnant women. It is given for a long time, from diagnosis until the baby is born. Studies show it protects the baby from serious complications and protects the mother from developing the long-term form.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Long-term cotrimoxazole treatment protected against maternal chronic Q fever (P=.001), placental infection (P=.038), and obstetric complications (P=.009), especially intrauterine fetal death (P=.018), which was found to be related to placental infection (P=.008)."
+        },
+        {
+          "src": "S23",
+          "quote": "Co-trimoxazole given until delivery protected against abortion (0/4) but not against the development of chronic infections, and it did not significantly reduce the colonization of the placenta (2/4 vs 4/4)."
+        }
+      ],
+      "name": "Cotrimoxazole",
+      "use": "Q fever in pregnancy",
+      "watch": "One study found it protected against abortion but not against the mother developing the long-term form. Another study found it did protect against the long-term form. The evidence is from small studies.",
+      "standing": "In use"
+    },
+    {
+      "text": "A vaccine is available in Australia for people at high risk, such as those who work with animals. In the United States, no licensed vaccine is available. The vaccine is not given to people who have already been infected.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In Australia, Q-VAX ® vaccination is recommended on routine basis in individuals occupationally exposed to Q fever infection."
+        },
+        {
+          "src": "S2",
+          "quote": "No licensed vaccine is available in the United States."
+        },
+        {
+          "src": "S14",
+          "quote": "Phase I vaccine is equally effective in humans as in the case of animals, but it is contraindicated in individuals already exposed to C. burnetii infection"
+        }
+      ],
+      "name": "Q fever vaccine (Q-VAX)",
+      "use": "Prevention in high-risk people",
+      "watch": "Not available in all countries. Should not be given to people who have already had the infection.",
+      "standing": "In use"
+    },
+    {
+      "text": "In serious cases of long-term Q fever, surgery may be required. This is especially true if the heart valves are badly damaged or if an abscess has formed. For long-term Q fever that affects blood vessels, early surgery to remove infected tissue might lead to a better outcome.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In advanced stages of chronic Q fever, characterized by severe cardiac failure or abscess formation in heart valves, use of antimicrobials is not favorable. In these situations, cardiac surgery is recommended."
+        },
+        {
+          "src": "S5",
+          "quote": "Early surgical intervention, with removal of infected material, might improve the prognosis of vascular chronic Q fever."
+        }
+      ],
+      "name": "Surgery",
+      "use": "Severe chronic Q fever with heart valve damage or abscess",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Tetracycline hydrochloride and minocycline are antibiotics. Their FDA labels list Q fever among the infections they are indicated to treat.",
+      "evidence": [
+        {
+          "src": "S37",
+          "quote": "Infections caused by rickettsia including Rocky Mountain spotted fever, typhus group infections, Q fever, rickettsialpox."
+        },
+        {
+          "src": "S38",
+          "quote": "Minocycline hydrochloride capsules are indicated in the treatment of the following infections due to susceptible strains of the designated microorganisms: Rocky Mountain spotted fever, typhus fever and the typhus group, Q fever, rickettsialpox and tick fevers caused by rickettsiae."
+        }
+      ],
+      "name": "Tetracycline hydrochloride and minocycline",
+      "use": "Treatment of Q fever",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "A study of 32 people with Q fever endocarditis found that adding a fluoroquinolone to doxycycline was associated with lower mortality than doxycycline alone, and no regimen cured the infection within two years.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "We studied 32 cases of Q fever endocarditis diagnosed in France between January 1985 and December 1989 to evaluate the efficacies of the different regimens of antibiotics used for treatment."
+        },
+        {
+          "src": "S24",
+          "quote": "In terms of their effects on mortality, the difference between doxycycline alone and doxycycline plus quinolones is statistically significant. We conclude that the addition of quinolones to doxycycline is beneficial. On the basis of clinical, serological, and valve tissue culture results, no treatment was able to cure Q fever endocarditis within 2 years, even with a combination of antibiotics."
+        }
+      ],
+      "name": "Fluoroquinolones",
+      "use": "Q fever endocarditis",
+      "watch": "No regimen cured the infection within two years.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Q fever is not inherited. It is an infection caught from the environment, usually from animals. There is no family risk in the way there is for a genetic condition. However, if one person in a household is exposed, for example through work with animals, others in the household may also be at risk if they are in the same environment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S2",
+          "quote": "Transmission occurs primarily through inhalation of aerosols from contaminated soil or animal waste."
+        }
+      ],
+      "q": "Is Q fever passed from parent to child?"
+    },
+    {
+      "text": "Pregnant women who have had Q fever should have regular blood tests to check their antibody levels.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "Women with previous history of Q fever should have a regular serological follow up."
+        }
+      ],
+      "q": "What should a woman who has had Q fever do before or during a future pregnancy?"
+    }
+  ],
+  "living": [
+    {
+      "text": "After the acute illness, most people recover, but some are left with long-term tiredness. This can make it hard to work or do daily activities. In one study, 40% of patients were off work for more than a month, and up to 20% had reduced work participation a year later.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Later studies revealed that following acute Q-fever, 40% of patients were absent from work for more than one month."
+        },
+        {
+          "src": "S13",
+          "quote": "In conclusion, the majority of patients return to work within the first 12 months after acute Q-fever, although up to 20% reported reduced work participation."
+        }
+      ],
+      "title": "Work and daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How should the long-term form be diagnosed?",
+      "a": {
+        "text": "The Dutch guideline says a positive blood PCR test, if the acute illness is ruled out, is enough to prove the long-term form.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "we believe that positive blood PCR findings, in the absence of acute Q fever, prove chronic Q fever."
+          }
+        ]
+      },
+      "b": {
+        "text": "The alternative criteria say a positive blood PCR test is not enough on its own. It must be combined with clear signs of infection in the heart or blood vessels on imaging, or with other specific criteria.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "The alternative criteria, on the other hand, state that a positive PCR finding in blood should be accompanied by a clear endocarditis focus shown on echocardiograph, a clear vascular focus on imaging studies, or at least 2 or 3 “minor criteria”."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Does cotrimoxazole protect the mother from the long-term form?",
+      "a": {
+        "text": "One study of 53 pregnant women found that long-term cotrimoxazole protected against the mother developing the long-term form.",
+        "evidence": [
+          {
+            "src": "S22",
+            "quote": "We included 53 pregnant women who received a diagnosis of Q fever."
+          },
+          {
+            "src": "S22",
+            "quote": "Long-term cotrimoxazole treatment protected against maternal chronic Q fever (P=.001)"
+          }
+        ]
+      },
+      "b": {
+        "text": "An earlier study of 17 pregnant women found that cotrimoxazole protected against abortion but did not protect against the mother developing the long-term form.",
+        "evidence": [
+          {
+            "src": "S23",
+            "quote": "We evaluated the prognosis of 17 pregnant women who developed Q fever with and without co-trimoxazole (trimethoprim-sulfamethoxazole) treatment."
+          },
+          {
+            "src": "S23",
+            "quote": "Co-trimoxazole given until delivery protected against abortion (0/4) but not against the development of chronic infections"
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What tests do I need to confirm or rule out Q fever?",
+        "Could my symptoms be caused by something else?",
+        "Do I need a scan of my heart or blood vessels?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Which antibiotic is right for me, and for how long?",
+        "What side effects should I watch for?",
+        "How will you check if the treatment is working?"
+      ]
+    },
+    {
+      "when": "About long-term care",
+      "qs": [
+        "What are the signs that the infection has become long-term?",
+        "How often should I have blood tests after treatment?",
+        "What should I do if I feel very tired for more than six months?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not know why some people feel very tired for a long time after Q fever. It is not clear if the bacteria cause this tiredness directly. It may also be due to biological or psychological factors. There is no single agreed explanation.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "It is unknown whether chronic fatigue following Q-fever is directly caused by the bacterium or if it is (bio)psychological in origin."
+        }
+      ]
+    },
+    {
+      "text": "It is not known how important ticks are in spreading Q fever to people. The bacterium has been found in ticks, but it is not clear if a tick bite can infect a person.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Transmission of C. burnetii infection through a tick bite is still dubious in humans."
+        },
+        {
+          "src": "S12",
+          "quote": "The rare detection of C. burnetii in ticks and the difficult differentiation of C. burnetii from Coxiella -like endosymbionts (CLEs) are questioning the relevance of ticks in the epidemiology of Q fever."
+        }
+      ]
+    },
+    {
+      "text": "The best way to treat the long-term tiredness is not known. There is no agreed definition of the condition, and no treatment has been proven to work.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "In conclusion, there is no international uniform definition for QFS."
+        },
+        {
+          "src": "S13",
+          "quote": "The effectiveness of these treatments in QFS has not been proven yet."
+        }
+      ]
+    }
+  ]
+}

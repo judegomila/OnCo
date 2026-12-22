@@ -1,0 +1,477 @@
+{
+  "orpha": "217260",
+  "slug": "progressive-multifocal-leukoencephalopathy",
+  "name": "Progressive multifocal leukoencephalopathy",
+  "synonyms": [
+    "PML",
+    "Progressive multifocal leukoencephalitis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:217260",
+      "url": "https://www.orpha.net/en/disease/detail/217260",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "McGuigan 2016: Stratification and monitoring of natalizumab-associated progressive multifocal leukoencephalopathy risk: recommendations from an expert group",
+      "url": "https://doi.org/10.1136/jnnp-2015-311100",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Molloy 2017: The Risk of Progressive Multifocal Leukoencephalopathy in the Biologic Era: Prevention and Management",
+      "url": "https://doi.org/10.1016/j.rdc.2016.09.009",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Roberts 2005: AIDS-associated progressive multifocal leukoencephalopathy : current management strategies",
+      "url": "https://doi.org/10.2165/00023210-200519080-00003",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Cortese 2021: Progressive multifocal leukoencephalopathy and the spectrum of JC virus-related disease",
+      "url": "https://doi.org/10.1038/s41582-020-00427-y",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Kartau 2019: Progressive Multifocal Leukoencephalopathy: Current Insights",
+      "url": "https://doi.org/10.2147/dnnd.s203405",
+      "kind": "review"
+    },
+    "S37": {
+      "label": "FDA label: TYSABRI",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fa00cb8-4229-4770-9d2a-d4a8542b3180",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Progressive multifocal leukoencephalopathy (PML) is a rare, serious brain infection caused by the JC virus. It usually happens in people whose immune systems are weakened by illness or treatment, and it damages the protective coating on nerve cells in the brain.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Progressive multifocal leukoencephalopathy (PML) is a rare, typically fatal, demyelinating central nervous system infection caused by reactivation of the John Cunningham virus that generally occurs in immunosuppressed patients."
+      },
+      {
+        "src": "S8",
+        "quote": "PML is characterised by progressive lysis of oligodendrocytes with demyelination."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "HIV infection, lymphoproliferative disease, and multiple sclerosis cause most cases of PML. For people with multiple sclerosis taking natalizumab, the risk of PML is highest if they have antibodies to the JC virus, have had prior immunosuppressant therapy, and have used natalizumab for 25 months or more.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Taken together, HIV, lymphoproliferative disease and multiple sclerosis account for the majority of PML cases."
+        },
+        {
+          "src": "S2",
+          "quote": "The currently known risk of developing PML during treatment with natalizumab is highest for patients with MS who have anti-JCV antibody-positive status, have received any prior immunosuppressant therapy of any duration at any time, and have been treated with natalizumab for ≥25 months."
+        }
+      ]
+    },
+    {
+      "text": "Doctors diagnose PML by looking at the person's symptoms, changes on a brain MRI scan, and finding JC virus DNA in the fluid around the brain and spinal cord. A firm diagnosis can also be made by looking at a tissue sample under a microscope and finding signs of PML along with the JC virus.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "PML diagnosis is based upon distinguishing neurological features, characteristic changes in brain magnetic resonance imaging (MRI), and the presence of JCPyV DNA in cerebrospinal fluid (CSF)."
+        },
+        {
+          "src": "S2",
+          "quote": "Current criteria for definitive diagnosis of PML, from which the PML risk figures referred to in this paper are derived, are: (A) based on clinical presentation, the presence of JCV DNA in the CSF, and MRI findings suggestive of PML; or (B) via the detection of PML on histopathology of biopsy material in combination with the presence of JCV by electron microscopy and/or immunohistochemistry, or JCV and/or JCV DNA via (quantitative) PCR (qPCR)."
+        }
+      ]
+    },
+    {
+      "text": "There is no specific antiviral treatment for PML. The mainstay of management is the restoration of immune function. In patients treated with natalizumab, stopping the drug and using plasma exchange to remove it from the body can help restore immune function.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "No antiviral therapies are available for JCV infection or PML, and survival depends on reversal of the underlying immunosuppression."
+        },
+        {
+          "src": "S12",
+          "quote": "While there is no specific anti-JCPyV treatment, restoration of the immune function is the most effective approach to PML treatment."
+        },
+        {
+          "src": "S2",
+          "quote": "Early detection of PML, followed by rapid cessation of natalizumab therapy and plasma exchange to restore immune function, appears to be associated with a good prognosis, although definitive evidence is needed."
+        }
+      ]
+    },
+    {
+      "text": "Many people who survive PML are left with neurological sequelae. Patients who are asymptomatic at the time of diagnosis of PML may have less functional disability and improved survival at 12 months.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Many people who survive PML are left with neurological sequelae and some with persistent, low-level viral replication in the CNS."
+        },
+        {
+          "src": "S2",
+          "quote": "Data suggest that patients who are asymptomatic at the time of diagnosis of PML, compared with those who are symptomatic, may have less functional disability and improved survival at 12 months."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The disease occurs when the JC virus reactivates in people with weakened immune systems, leading to damage to the brain's white matter.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Progressive multifocal leukoencephalopathy (PML) is a rare, typically fatal, demyelinating central nervous system infection caused by reactivation of the John Cunningham virus that generally occurs in immunosuppressed patients."
+        }
+      ],
+      "value": "Immunosuppression"
+    },
+    {
+      "text": "There is no specific antiviral treatment for PML; management focuses on restoring the patient's immune function.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "No antiviral therapies are available for JCV infection or PML, and survival depends on reversal of the underlying immunosuppression."
+        }
+      ],
+      "value": "No antiviral"
+    },
+    {
+      "text": "Early detection of PML, particularly before symptoms appear, is associated with better survival and less disability.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Data suggest that patients who are asymptomatic at the time of diagnosis of PML, compared with those who are symptomatic, may have less functional disability and improved survival at 12 months."
+        }
+      ],
+      "value": "Early detection"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The JC virus is a common virus that many people carry without any symptoms. It usually stays inactive in the body.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "JCV commonly establishes asymptomatic, lifelong persistent or latent infection in the general population"
+        }
+      ]
+    },
+    {
+      "text": "When a person's immune system is severely weakened, the JC virus can wake up from where it was hiding. It can then change its genetic material in a step-by-step way.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "in patients with prolonged and profound compromise of cellular immunity, JCV can reactivate from sites of latency and undergo sequential genomic rearrangements."
+        }
+      ]
+    },
+    {
+      "text": "PML is marked by the gradual destruction of cells that make the protective coating around nerves. This leads to loss of that coating.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "PML is characterised by progressive lysis of oligodendrocytes with demyelination."
+        }
+      ]
+    },
+    {
+      "text": "PML symptoms depend on which brain areas are affected. The most common signs include changes in thinking and behaviour, sensory and movement problems, unsteady walking, speech difficulties, and visual changes.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The symptoms depend on the locations involved, but the most common include cognitive and behavioural abnormalities, sensory and motor deficits, ataxia, aphasia and cortical visual changes."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "PML can occur at any age. The risk may be higher in older people because of age-related changes in the immune system.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S12",
+          "quote": "A recently acknowledged risk factor is a patient age over 50 years. In elderly patients, risk of lymphopenia is higher because of age-related immunosenescence, characterized by lower levels and functionality of lymphocytes."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "PML is a progressive multifocal disease of the white matter.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "PML, named after its pathological features, is a progressive multifocal disease of white matter, which can now be thought of as the classical form of PML."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "PML symptoms depend on which brain areas are affected. Common signs include changes in thinking and behaviour, sensory and movement problems, unsteady walking, speech difficulties, and visual changes.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The symptoms depend on the locations involved, but the most common include cognitive and behavioural abnormalities, sensory and motor deficits, ataxia, aphasia and cortical visual changes."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nervous system"
+    }
+  ],
+  "checks": [
+    {
+      "text": "It is recommended that all new patients have a scan before starting natalizumab. They should also have at least one scan a year while on treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is recommended that all new patients are scanned prior to initiating natalizumab and at least annually on treatment."
+        }
+      ],
+      "organ": "Brain",
+      "test": "Scan",
+      "who": "New patients being assessed for natalizumab",
+      "start": "Before starting treatment",
+      "repeat": "At least annually"
+    },
+    {
+      "text": "People with multiple sclerosis who are being considered for natalizumab should have a blood test for anti-JC virus antibody index status. This should be done before, or at the same time as, starting treatment. This helps doctors decide how long to continue treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is recommended that all new patients being assessed for natalizumab are tested for anti-JCV antibody index status before (or around the time of, in highly active disease) initiating treatment to aid treatment duration decisions."
+        }
+      ],
+      "organ": "Blood",
+      "test": "Anti-JCV antibody test",
+      "who": "People with multiple sclerosis being assessed for natalizumab",
+      "start": "Before, or around the time of, starting treatment",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "PML is diagnosed by looking at a person's symptoms, doing MRI scans of the brain, and testing the cerebrospinal fluid (the fluid around the brain and spinal cord) for the JC virus.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "PML diagnosis is based upon distinguishing neurological features, characteristic changes in brain magnetic resonance imaging (MRI), and the presence of JCPyV DNA in cerebrospinal fluid (CSF)."
+        }
+      ]
+    },
+    {
+      "text": "A negative test for the JC virus in the cerebrospinal fluid does not rule out PML. Clinicians need to determine the optimal management based on each patient's clinical characteristics.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A negative CSF does not exclude PML, and each clinician needs to determine the optimal management based on each patient's clinical characteristics."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The differential diagnosis of multiple sclerosis progression and PML may be assisted based on specific MRI-associated features.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The differential diagnosis of MS progression and PML may be further assisted based on specific MRI-associated features."
+        }
+      ],
+      "name": "Multiple sclerosis"
+    },
+    {
+      "text": "PML should be considered when diagnosing neurological symptoms in people with rheumatic diseases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "PML should be considered in the differential diagnosis of neurologic presentations of rheumatic diseases."
+        }
+      ],
+      "name": "Rheumatic diseases"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "There is no specific antiviral treatment for PML. Survival depends on reversing the underlying immune suppression.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "No antiviral therapies are available for JCV infection or PML, and survival depends on reversal of the underlying immunosuppression."
+        }
+      ],
+      "name": "Reversal of immunosuppression",
+      "use": "To reverse the underlying immunosuppression",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In people with PML caused by natalizumab, stopping the drug and using plasma exchange to remove it from the body can help restore immune function.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early detection of PML, followed by rapid cessation of natalizumab therapy and plasma exchange to restore immune function, appears to be associated with a good prognosis, although definitive evidence is needed."
+        }
+      ],
+      "name": "Plasma exchange",
+      "use": "To remove natalizumab from the body",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Several direct antiviral strategies have been tried, but none has clearly improved survival or reduced neurological disability in a clinical trial.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "None of these strategies has convincingly prolonged survival or reduced neurological disability in a clinical trial; indeed, most studies of these approaches were terminated early owing to either a lack of benefit or excessive toxicity ,, ."
+        }
+      ],
+      "name": "Antiviral drugs",
+      "use": "To try to stop the JC virus from multiplying",
+      "watch": "Not shown to be effective; can have side effects",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Natalizumab (TYSABRI) is an integrin receptor antagonist used to treat relapsing forms of multiple sclerosis and moderately to severely active Crohn's disease. It is generally recommended for people who have had an inadequate response to, or cannot tolerate, another therapy for their condition.",
+      "evidence": [
+        {
+          "src": "S37",
+          "quote": "TYSABRI is an integrin receptor antagonist indicated for treatment of: Multiple Sclerosis (MS) ( 1.1 ) As monotherapy for the treatment of patients with relapsing forms of multiple sclerosis to delay the accumulation of physical disability and reduce the frequency of clinical exacerbations. TYSABRI is generally recommended for patients who have had an inadequate response to, or are unable to tolerate, an alternate MS therapy."
+        },
+        {
+          "src": "S37",
+          "quote": "1.2 Crohn's Disease (CD) TYSABRI is indicated for inducing and maintaining clinical response and remission in adult patients with moderately to severely active Crohn's disease with evidence of inflammation who have had an inadequate response to, or are unable to tolerate, conventional CD therapies and inhibitors of TNF-α."
+        }
+      ],
+      "name": "Natalizumab (TYSABRI)",
+      "use": "Treatment of relapsing forms of multiple sclerosis and moderately to severely active Crohn's disease",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "In people with PML linked to natalizumab, plasma exchange or immunoadsorption is often used to clear the drug from the body faster. Some evidence points to no better outcomes and a possible link with more severe immune reconstitution inflammatory syndrome.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In natalizumab-related PML, use of plasma exchange or immunoadsorption is commonly used to accelerate drug clearance, although some evidence suggests that this does not improve outcomes and can be associated with more severe IRIS , ."
+        }
+      ],
+      "name": "Plasma exchange or immunoadsorption",
+      "use": "To speed up removal of natalizumab in people with natalizumab-related PML",
+      "watch": "Some evidence suggests it does not improve outcomes and can be associated with more severe immune reconstitution inflammatory syndrome",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "PML is not an inherited condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is PML inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Many people who survive PML are left with neurological sequelae.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Many people who survive PML are left with neurological sequelae and some with persistent, low-level viral replication in the CNS."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "In some cases, PML may stop getting worse. But the person may be left with lasting nerve damage.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "While often associated with a bad prognosis, in some cases PML may become inactive, leaving patients with permanent neurological deficits."
+        }
+      ],
+      "title": "Rehabilitation"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does plasma exchange improve outcomes in natalizumab-associated PML?",
+      "a": {
+        "text": "Some sources suggest that plasma exchange, which is used to remove natalizumab from the body, is associated with a good prognosis.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Early detection of PML, followed by rapid cessation of natalizumab therapy and plasma exchange to restore immune function, appears to be associated with a good prognosis, although definitive evidence is needed."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources note that some evidence suggests that plasma exchange does not improve outcomes and can be associated with more severe immune reconstitution inflammatory syndrome (IRIS).",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "In natalizumab-related PML, use of plasma exchange or immunoadsorption is commonly used to accelerate drug clearance, although some evidence suggests that this does not improve outcomes and can be associated with more severe IRIS , ."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my PML?",
+        "How was my PML diagnosed, and what tests were done?",
+        "What are the next steps in my treatment?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the goals of my treatment?",
+        "What are the possible side effects of my treatment?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "What kind of long-term effects might I have from PML?",
+        "What kind of support and rehabilitation will I need?",
+        "How often will I need to have follow-up appointments and tests?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how the JC virus acquires the ability to infect the brain.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The specific site and mechanism of acquisition of neurotropism of JCV are not known."
+        }
+      ]
+    },
+    {
+      "text": "The long-term risk of PML coming back (recurrence) in people who have survived the disease is not fully understood, although rare cases have been reported.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The risk of recurrence of PML is unknown, but rare cases of recurrence have been reported in HIV-related PML years after the initial presentation and despite continued cART and HIV suppression ."
+        }
+      ]
+    }
+  ]
+}

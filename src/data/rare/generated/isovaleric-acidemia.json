@@ -1,0 +1,438 @@
+{
+  "orpha": "33",
+  "slug": "isovaleric-acidemia",
+  "name": "Isovaleric acidemia",
+  "synonyms": [
+    "Isovaleric acid CoA dehydrogenase deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:33",
+      "url": "https://www.orpha.net/en/disease/detail/33",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Thimm 2025: Practical Considerations for the Diagnosis and Management of Isovaleryl-CoA-Dehydrogenase Deficiency (Isovaleric Acidemia): Systematic Search and Review and Expert Opinions",
+      "url": "https://doi.org/10.3390/ijns11040092",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Miyamoto 2022: An unusual case of oral surgical management in a patient with isovaleric acidemia and schizophrenia: A case report",
+      "url": "https://doi.org/10.3892/br.2022.1547",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Schlune 2018: Aspects of Newborn Screening in Isovaleric Acidemia",
+      "url": "https://doi.org/10.3390/ijns4010007",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Castelnovi 2010: Maternal isovaleric acidemia: observation of distinctive changes in plasma amino acids and carnitine profiles during pregnancy",
+      "url": "https://doi.org/10.1016/j.cca.2010.08.023",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Isovaleric acidemia is a condition passed down in families. It affects how the body breaks down leucine, an amino acid. It happens when the body lacks an enzyme called isovaleryl-CoA dehydrogenase. This causes isovaleric acid and related substances to build up in the body’s fluids.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Isovaleric acidemia (IVA, OMIM 243500) is an inherited disorder of leucine metabolism caused by a deficiency of isovaleryl-CoA dehydrogenase (IVD), leading to an accumulation of isovaleric acid and its derivates 3-hydroxyisovaleric acid, isovaleryl (C5)-carnitine and isovalerylglycine in body fluids."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Isovaleric acidemia (IVA) is a rare inherited disorder of leucine metabolism. It is caused by mutations in the IVD gene, leading to a deficiency of the enzyme isovaleryl-CoA dehydrogenase. This results in the buildup of isovaleric acid and related compounds in the blood and urine.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Isovaleric acidemia (IVA, OMIM 243500) is an inherited disorder of leucine metabolism caused by a deficiency of isovaleryl-CoA dehydrogenase (IVD), leading to an accumulation of isovaleric acid and its derivates 3-hydroxyisovaleric acid, isovaleryl (C5)-carnitine and isovalerylglycine in body fluids."
+        },
+        {
+          "src": "S5",
+          "quote": "Isovaleric acidemia (IVA), an inborn error of leucine catabolism, is caused by mutations in the isovaleryl-CoA dehydrogenase ( IVD ) gene, resulting in the accumulation of derivatives of isovaleryl-CoA including isovaleryl (C5)-carnitine, the marker metabolite used for newborn screening (NBS)."
+        }
+      ]
+    },
+    {
+      "text": "The clinical presentation of IVA is highly variable. It can range from life-threatening metabolic crises, characterized by metabolic acidosis and high ammonia levels, to a mild form that is only detectable through biochemical tests and has no symptoms. Newborn screening has helped identify this milder, asymptomatic form.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The clinical presentation is highly variable, ranging from life-threatening metabolic crises with metabolic acidosis and hyperammonemia to a clinically asymptomatic only biochemical phenotype."
+        },
+        {
+          "src": "S5",
+          "quote": "The inclusion of IVA in NBS programs in many countries has broadened knowledge of the variability of the condition, whereas prior to NBS, two distinct clinical phenotypes were known, an \"acute neonatal\" and a \"chronic intermittent\" form. An additional biochemically mild and potentially asymptomatic form of IVA and its association with a common missense mutation, c.932C>T (p.A282V), was discovered in subjects identified through NBS."
+        }
+      ]
+    },
+    {
+      "text": "Treatment for symptomatic IVA focuses on preventing metabolic crises. This involves a diet that restricts natural protein or leucine intake, along with supplements of L-carnitine and/or L-glycine. During acute episodes of illness or stress, emergency treatment is required to manage the metabolic decompensation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment consists of a protein-restricted diet combined with supplementation of carnitine and/or glycine and emergency treatment in catabolic episodes."
+        },
+        {
+          "src": "S5",
+          "quote": "Treatment strategies for the long-term management of symptomatic IVA comprise the prevention of catabolism, dietary restriction of natural protein or leucine intake, and supplementation with l-carnitine and/or l-glycine."
+        }
+      ]
+    },
+    {
+      "text": "IVA is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Prevalence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 / 100 000"
+    },
+    {
+      "text": "Very frequent sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Global developmental delay"
+    },
+    {
+      "text": "Primary treatment",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment consists of a protein-restricted diet combined with supplementation of carnitine and/or glycine and emergency treatment in catabolic episodes."
+        }
+      ],
+      "value": "Diet and supplements"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Metabolic crises are life-threatening and require immediate medical attention.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The clinical presentation is highly variable, ranging from life-threatening metabolic crises with metabolic acidosis and hyperammonemia to a clinically asymptomatic only biochemical phenotype."
+        }
+      ],
+      "sign": "Metabolic crisis"
+    },
+    {
+      "text": "Stressful conditions like surgery or prolonged fasting can trigger a dangerous metabolic decompensation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "IVA, a congenital error of metabolism, is a rare organic acidemia with a predisposition towards acute acidosis and life-threatening metabolic decompensation during stressful conditions, such as prolonged fasting and surgery."
+        }
+      ],
+      "sign": "Prolonged fasting or surgery"
+    }
+  ],
+  "how": [
+    {
+      "text": "A change in the IVD gene causes isovaleric acidemia.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Isovaleric acidemia (IVA), an inborn error of leucine catabolism, is caused by mutations in the isovaleryl-CoA dehydrogenase ( IVD ) gene, resulting in the accumulation of derivatives of isovaleryl-CoA including isovaleryl (C5)-carnitine, the marker metabolite used for newborn screening (NBS)."
+        }
+      ]
+    },
+    {
+      "text": "Without enough of this enzyme, the body cannot properly break down the amino acid leucine.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Isovaleric acidemia (IVA, OMIM 243500) is an inherited disorder of leucine metabolism caused by a deficiency of isovaleryl-CoA dehydrogenase (IVD), leading to an accumulation of isovaleric acid and its derivates 3-hydroxyisovaleric acid, isovaleryl (C5)-carnitine and isovalerylglycine in body fluids."
+        }
+      ]
+    },
+    {
+      "text": "This causes a buildup of isovaleric acid and other related compounds in the blood and urine.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Isovaleric acidemia (IVA, OMIM 243500) is an inherited disorder of leucine metabolism caused by a deficiency of isovaleryl-CoA dehydrogenase (IVD), leading to an accumulation of isovaleric acid and its derivates 3-hydroxyisovaleric acid, isovaleryl (C5)-carnitine and isovalerylglycine in body fluids."
+        }
+      ]
+    },
+    {
+      "text": "People with isovaleric acidemia can have life-threatening metabolic crises, which include metabolic acidosis and high ammonia levels in the blood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The clinical presentation is highly variable, ranging from life-threatening metabolic crises with metabolic acidosis and hyperammonemia to a clinically asymptomatic only biochemical phenotype."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can present in the neonatal period, childhood, adolescence, or adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy, Neonatal."
+        }
+      ],
+      "age": "Neonatal to Adult",
+      "title": "Age of onset"
+    },
+    {
+      "text": "Prior to newborn screening, two main clinical forms were recognized: an acute neonatal form and a chronic intermittent form.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The inclusion of IVA in NBS programs in many countries has broadened knowledge of the variability of the condition, whereas prior to NBS, two distinct clinical phenotypes were known, an \"acute neonatal\" and a \"chronic intermittent\" form."
+        }
+      ],
+      "age": "Neonatal / Chronic",
+      "title": "Clinical forms"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain and nervous system can be affected, leading to global developmental delay, intellectual disability, seizures, and lethargy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Very frequent (99-80%). Metabolic acidosis: Very frequent (99-80%). Intellectual disability: Frequent (79-30%). Seizure: Frequent (79-30%). Hypotonia: Frequent (79-30%). Lethargy: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Neurological effects"
+    },
+    {
+      "text": "The body's acid-base balance is disrupted, causing metabolic acidosis and an elevated serum anion gap.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Metabolic acidosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated serum anion gap: Frequent (79-30%)."
+        }
+      ],
+      "part": "Blood and metabolism",
+      "name": "Metabolic effects"
+    },
+    {
+      "text": "The pancreas can be affected, with occasional cases of acute pancreatitis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Acute pancreatitis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Pancreas",
+      "name": "Digestive effects"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Isovaleric acidemia is found through newborn screening. These tests check for a substance called isovaleryl (C5)-carnitine.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Isovaleric acidemia (IVA), an inborn error of leucine catabolism, is caused by mutations in the isovaleryl-CoA dehydrogenase ( IVD ) gene, resulting in the accumulation of derivatives of isovaleryl-CoA including isovaleryl (C5)-carnitine, the marker metabolite used for newborn screening (NBS)."
+        }
+      ]
+    },
+    {
+      "text": "Newborn screening can also find a mild form of isovaleric acidemia. This form may not cause symptoms. It was not commonly known before screening began.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "An additional biochemically mild and potentially asymptomatic form of IVA and its association with a common missense mutation, c.932C>T (p.A282V), was discovered in subjects identified through NBS."
+        }
+      ]
+    },
+    {
+      "text": "A lack of another enzyme, 2-methylbutyryl-CoA dehydrogenase, can also raise C5-carnitine levels. This may be picked up by newborn screening for isovaleric acidemia. It is not clear what this means for health.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Deficiency of short/branched chain specific acyl-CoA dehydrogenase (2-methylbutyryl-CoA dehydrogenase), a defect of isoleucine degradation whose clinical significance remains unclear, also results in elevated C5-carnitine, and may therefore be detected by NBS for IVA."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "A lack of 2-methylbutyryl-CoA dehydrogenase can be mistaken for isovaleric acidemia. This is because it also raises C5-carnitine levels, which is the marker used in newborn screening.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Deficiency of short/branched chain specific acyl-CoA dehydrogenase (2-methylbutyryl-CoA dehydrogenase), a defect of isoleucine degradation whose clinical significance remains unclear, also results in elevated C5-carnitine, and may therefore be detected by NBS for IVA."
+        }
+      ],
+      "name": "2-methylbutyryl-CoA dehydrogenase deficiency"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A diet that restricts natural protein or leucine intake is a core part of long-term management to prevent metabolic crises.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Treatment strategies for the long-term management of symptomatic IVA comprise the prevention of catabolism, dietary restriction of natural protein or leucine intake, and supplementation with l-carnitine and/or l-glycine."
+        }
+      ],
+      "name": "Protein-restricted diet",
+      "use": "Long-term management",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Supplementation with L-carnitine and/or L-glycine is used alongside the diet to help manage the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment consists of a protein-restricted diet combined with supplementation of carnitine and/or glycine and emergency treatment in catabolic episodes."
+        }
+      ],
+      "name": "L-carnitine and/or L-glycine",
+      "use": "Long-term management",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Emergency treatment is required during catabolic episodes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment consists of a protein-restricted diet combined with supplementation of carnitine and/or glycine and emergency treatment in catabolic episodes."
+        }
+      ],
+      "name": "Emergency treatment",
+      "use": "Catabolic episodes",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Isovaleric acidemia is passed down in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "Inheritance"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy in someone with isovaleric acidemia needs careful blood tests and diet care. This helps to support a successful pregnancy.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "This observation revealed distinctive metabolic profiles during pregnancy in a patient with IVA and supports close laboratory monitoring and diet management for successful pregnancy."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "In one reported case, a 20-year-old man with isovaleric acidemia had dental surgery under regional anesthesia and recovered without postoperative complications.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hence, in this case report, our experience of managing one of these rare encounters of a 20-year-old man who suffered from bilaterally partially erupted third molars, associated with chronic pericoronitis and dental caries of both the maxilla wisdom teeth with coexisting IVA and schizophrenia comorbidities is described."
+        },
+        {
+          "src": "S4",
+          "quote": "In this case, the pericoronitis and dental caries were treated by surgically removing the impacted third molars and the antagonist maxilla wisdom teeth under regional anesthesia and application of antibiotics for 3 days. The patient recovered without any postoperative complications after 1 year of follow-up."
+        }
+      ],
+      "title": "Surgery"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What is the specific mutation in the IVD gene?",
+        "How will this affect my child's long-term development?",
+        "What are the signs of a metabolic crisis that we should watch for at home?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the specific protein or leucine limits for my child's diet?",
+        "How much L-carnitine or L-glycine should we give, and how often?",
+        "What is the emergency plan if my child becomes ill or is fasting?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of my other children having IVA?",
+        "Should my siblings be tested for the carrier status?",
+        "What does autosomal recessive inheritance mean for our future family planning?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not clear what a lack of 2-methylbutyryl-CoA dehydrogenase means for health. This condition can also raise C5-carnitine levels.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Deficiency of short/branched chain specific acyl-CoA dehydrogenase (2-methylbutyryl-CoA dehydrogenase), a defect of isoleucine degradation whose clinical significance remains unclear, also results in elevated C5-carnitine, and may therefore be detected by NBS for IVA."
+        }
+      ]
+    },
+    {
+      "text": "There are not enough evidence-based guidelines for diagnosing and treating people with isovaleric acidemia. This is true for the different forms of the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Still, evidence-based recommendations for the diagnosis and management of IVA patients with various phenotypes are lacking."
+        }
+      ]
+    },
+    {
+      "text": "We need advice on how to guide and care for people with the mild form found by newborn screening.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Recommendations on how to counsel and manage individuals with the mild phenotype detected by NBS are required."
+        }
+      ]
+    }
+  ]
+}

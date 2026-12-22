@@ -1,0 +1,327 @@
+{
+  "orpha": "1941",
+  "slug": "juvenile-absence-epilepsy",
+  "name": "Juvenile absence epilepsy",
+  "synonyms": [
+    "JAE"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1941",
+      "url": "https://www.orpha.net/en/disease/detail/1941",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Tashkandi 2019: EEG of asymptomatic first-degree relatives of patients with juvenile myoclonic, childhood absence and rolandic epilepsy: a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1684/epd.2019.1024",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Boesen 2022: School performance and psychiatric comorbidity in juvenile absence epilepsy and juvenile myoclonic epilepsy: a Danish population-based cohort study",
+      "url": "https://doi.org/10.1007/s00415-022-11147-2",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Bast 2022: Efficacy and tolerability of brivaracetam monotherapy in childhood and juvenile absence epilepsy: An innovative adaptive trial design",
+      "url": "https://doi.org/10.1002/epi4.12628",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "NCT06315322: A Study to Test the Long-term Safety and Tolerability of Brivaracetam in Study Participants With Childhood Absence Epilepsy or Juvenile Absence Epilepsy",
+      "url": "https://clinicaltrials.gov/study/NCT06315322",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Juvenile absence epilepsy is a condition that starts in adolescence. It includes absence seizures, which are frequent in people with the condition.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Juvenile absence epilepsy. ORPHA:1941. Also called: JAE."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adolescent."
+      },
+      {
+        "src": "S1",
+        "quote": "Generalized non-motor (absence) seizure: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Juvenile absence epilepsy (JAE) typically begins in adolescence. It is characterized by frequent absence seizures. The condition is often accompanied by other seizure types, including bilateral tonic-clonic seizures and myoclonus.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent."
+        },
+        {
+          "src": "S1",
+          "quote": "Generalized non-motor (absence) seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Bilateral tonic-clonic seizure: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myoclonus: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "The genetic basis of juvenile absence epilepsy is complex and not fully understood. It is considered a multigenic or multifactorial condition, and specific genes involved in the majority of patients remain unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial, Unknown."
+        },
+        {
+          "src": "S2",
+          "quote": "Evidence abounds for genetic roles in all three syndromes, yet involved genes for the vast majority of patients remain unknown."
+        }
+      ]
+    },
+    {
+      "text": "Treatment options for JAE are currently limited. Brivaracetam is being studied as a potential monotherapy in ongoing clinical trials, aiming to provide a new treatment option for patients with absence seizures.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Despite introduction of several antiseizure medications over the past two decades, treatment options for childhood absence epilepsy (CAE) and juvenile absence epilepsy (JAE) remain limited."
+        },
+        {
+          "src": "S4",
+          "quote": "We report the innovative adaptive design of an ongoing phase 2/3 trial to evaluate efficacy, safety, and tolerability of brivaracetam (BRV) monotherapy in patients 2-25 years of age with CAE or JAE."
+        }
+      ]
+    },
+    {
+      "text": "Children with juvenile absence epilepsy may experience challenges in school performance. A Danish cohort study found that juvenile absence epilepsy was associated with a higher hazard for special needs education and lower grade point averages compared to population controls. Anxiety and specific learning disabilities are occasional features of the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "JAE had two times increased hazard for special needs education compared with age-matched population controls (hazard ratio 2.2, 95% CI = 1.1‒4.6, p = 0.03); this was not seen in JME."
+        },
+        {
+          "src": "S3",
+          "quote": "Compared with population controls, both JAE and JME had lower grade point average in secondary and high school (JME: 9th grade: - 0.5 points, 95% CI = -0.9 to -0.06, p = 0.03; high school: - 0.6 points, 95% CI = -1.3 to -0.1, p = 0.04), and 8% fewer JME and 15% fewer JAE attended high school."
+        },
+        {
+          "src": "S1",
+          "quote": "Anxiety: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Occasional (29-5%)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent."
+        }
+      ],
+      "value": "Adolescent"
+    },
+    {
+      "text": "Most common seizure type",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Bilateral tonic-clonic seizure: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Bilateral tonic-clonic seizure"
+    },
+    {
+      "text": "Prevalence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Genetic basis",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial, Unknown."
+        }
+      ],
+      "value": "Multigenic/multifactorial"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Genes seem to play a part in juvenile absence epilepsy, but we do not yet know which genes are involved.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial, Unknown."
+        },
+        {
+          "src": "S2",
+          "quote": "Evidence abounds for genetic roles in all three syndromes, yet involved genes for the vast majority of patients remain unknown."
+        }
+      ]
+    },
+    {
+      "text": "As well as absence seizures, people with juvenile absence epilepsy may have other seizure types. These can include tonic-clonic seizures and myoclonus.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Bilateral tonic-clonic seizure: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myoclonus: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Juvenile absence epilepsy usually starts in the teenage years.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent."
+        }
+      ],
+      "age": "Adolescent",
+      "title": "Onset"
+    }
+  ],
+  "body": [],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "An EEG may show a pattern called polyspike wave complexes. This pattern is very frequent, in 80% to 99% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "EEG with polyspike wave complexes: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Brivaracetam is being tested as a single treatment for juvenile absence epilepsy in ongoing clinical trials.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We report the innovative adaptive design of an ongoing phase 2/3 trial to evaluate efficacy, safety, and tolerability of brivaracetam (BRV) monotherapy in patients 2-25 years of age with CAE or JAE."
+        }
+      ],
+      "name": "Brivaracetam",
+      "use": "Monotherapy for JAE",
+      "watch": "Ongoing trials; efficacy and safety not yet established.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Juvenile absence epilepsy is thought to involve several genes and possibly environmental factors. The exact way it is passed down is not fully understood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial, Unknown."
+        }
+      ],
+      "q": "How is JAE inherited?"
+    },
+    {
+      "text": "Close family members of people with juvenile myoclonic epilepsy, childhood absence epilepsy, or reflex epilepsy may have abnormal EEG findings. The rates were 21%, 42%, and 33% respectively. This is close to what would be expected based on Mendelian inheritance, which suggests a genetic link.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The prevalence of 'abnormal' EEG waves was 21%, 42% and 33% for JME, CAE and RE, respectively, close to what would be expected based on Mendelian inheritance."
+        }
+      ],
+      "q": "What is the risk for siblings?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with juvenile absence epilepsy may find school harder. They may need more special education and may do less well in their studies.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "JAE had two times increased hazard for special needs education compared with age-matched population controls (hazard ratio 2.2, 95% CI = 1.1‒4.6, p = 0.03); this was not seen in JME."
+        },
+        {
+          "src": "S3",
+          "quote": "Compared with population controls, both JAE and JME had lower grade point average in secondary and high school (JME: 9th grade: - 0.5 points, 95% CI = -0.9 to -0.06, p = 0.03; high school: -0.6 points, 95% CI = -1.3 to -0.1, p = 0.04), and 8% fewer JME and 15% fewer JAE attended high school."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "People with juvenile absence epilepsy may have a higher chance of mental health problems. These can include anxiety and specific learning disabilities.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Anxiety: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Occasional (29-5%)."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm JAE?",
+        "How often should EEGs be repeated?",
+        "What are the typical seizure types in JAE?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the current treatment options for JAE?",
+        "Are there any clinical trials for new treatments?",
+        "What are the potential side effects of the medications?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "How can we support our child's school performance?",
+        "What are the signs of a seizure that we should watch for?",
+        "Are there any lifestyle changes that can help manage JAE?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The long-term safety and tolerability of brivaracetam in juvenile absence epilepsy are still being looked into in ongoing clinical trials.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The purpose of the study is to investigate the long-term safety and tolerability of brivaracetam in study participants with childhood absence epilepsy or juvenile absence epilepsy."
+        }
+      ]
+    }
+  ]
+}

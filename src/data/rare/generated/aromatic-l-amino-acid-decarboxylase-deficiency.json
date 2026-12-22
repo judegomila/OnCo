@@ -1,0 +1,849 @@
+{
+  "orpha": "35708",
+  "slug": "aromatic-l-amino-acid-decarboxylase-deficiency",
+  "name": "Aromatic L-amino acid decarboxylase deficiency",
+  "synonyms": [
+    "AADC deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:35708",
+      "url": "https://www.orpha.net/en/disease/detail/35708",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Wassenberg 2017: Consensus guideline for the diagnosis and treatment of aromatic l-amino acid decarboxylase (AADC) deficiency",
+      "url": "https://doi.org/10.1186/s13023-016-0522-z",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Himmelreich 2022: Spectrum of DDC variants causing aromatic l-amino acid decarboxylase (AADC) deficiency and pathogenicity interpretation using ACMG-AMP/ACGS recommendations",
+      "url": "https://doi.org/10.1016/j.ymgme.2022.11.003",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Fusco 2021: Aromatic L-amino Acid Decarboxylase (AADC) deficiency: results from an Italian modified Delphi consensus",
+      "url": "https://doi.org/10.1186/s13052-021-00954-4",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Bihorac 2025: Anesthesia management for dental procedures in a patient with aromatic L-amino acid decarboxylase deficiency: a case report",
+      "url": "https://doi.org/10.17245/jdapm.2025.25.1.77",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Roubertie 2024: Gene therapy for aromatic L-amino acid decarboxylase deficiency: Requirements for safe application and knowledge-generating follow-up",
+      "url": "https://doi.org/10.1002/jimd.12649",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Sternberg 2024: Neurodegenerative Etiology of Aromatic L-Amino Acid Decarboxylase Deficiency: a Novel Concept for Expanding Treatment Strategies",
+      "url": "https://doi.org/10.1007/s12035-023-03684-2",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Kanjia 2025: Optimizing the anesthetic care of patients with aromatic l-amino acid decarboxylase deficiency",
+      "url": "https://doi.org/10.1111/pan.15025",
+      "kind": "review"
+    },
+    "S24": {
+      "label": "Leuzzi 2015: Report of two never treated adult sisters with aromatic L-amino Acid decarboxylase deficiency: a portrait of the natural history of the disease or an expanding phenotype?",
+      "url": "https://doi.org/10.1007/8904_2014_295",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Curry 2026: Pharmacodynamics, Efficacy, and Safety of Intraputaminal Eladocagene Exuparvovec Administered to Pediatric Patients With Aromatic L-Amino Acid Decarboxylase Deficiency Using an MR-Compatible Cannula: 48 Weeks of Follow-Up",
+      "url": "https://doi.org/10.1002/jimd.70151",
+      "kind": "study"
+    },
+    "S31": {
+      "label": "FDA label: KEBILIDI",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d6a6401-c6b5-4f29-af11-67707d249482",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Aromatic L-amino acid decarboxylase deficiency is a rare inherited disorder that stops the brain making key chemicals, causing weak muscles, movement problems and delayed development. It usually appears in the first months of life.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Aromatic L-amino acid decarboxylase deficiency (AADCD) is a rare, autosomal recessive neurometabolic disorder that leads to a severe combined deficiency of serotonin, dopamine, norepinephrine and epinephrine. Onset is early in life, and key clinical symptoms are hypotonia, movement disorders (oculogyric crisis, dystonia, and hypokinesia), developmental delay, and autonomic symptoms."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Aromatic L-amino acid decarboxylase deficiency is a rare autosomal recessive neurometabolic disorder. It causes a severe combined deficiency of serotonin, dopamine, norepinephrine and epinephrine. About 100 patients have been described worldwide, with a higher prevalence in some Asian populations due to a founder variant.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Aromatic L-amino acid decarboxylase deficiency (AADCD) is a rare, autosomal recessive neurometabolic disorder that leads to a severe combined deficiency of serotonin, dopamine, norepinephrine and epinephrine."
+        },
+        {
+          "src": "S2",
+          "quote": "About 100 patients have been described in case reports or case series since the initial description of the index family in 1990. The global incidence of AADCD is unknown, and there are no newborn screening programs, but it is more prevalent in certain Asian (especially Taiwanese and Japanese) populations, probably due to a founder effect."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms typically begin in the first months of life. Key features include hypotonia, movement disorders such as oculogyric crises and dystonia, developmental delay, and autonomic symptoms. The severity ranges from very severe to relatively mild.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Symptom onset typically occurs during the first months of life. While most patients present a severe phenotype with early onset hypotonia, oculogyric crises, ptosis, dystonia, hypokinesia, impaired development and autonomic dysfunction, a few patients with a milder disease course are known."
+        },
+        {
+          "src": "S2",
+          "quote": "R#4 (conditional): The phenotypic spectrum of AADCD is broad and can range from very severe to relatively mild."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on three core tests: cerebrospinal fluid analysis showing low 5-HIAA, HVA and MHPG with high 3-OMD, L-Dopa and 5-HTP; decreased AADC enzyme activity in plasma; and genetic testing for DDC gene variants. At least two of these three must be positive to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "R#11 (strong): There are three core diagnostic keys for identifying AADCD: low CSF levels of 5-HIAA, HVA, and MHPG, increased CSF levels of 3-OMD, L-Dopa and 5-HTP, and normal CSF pterins compound heterozygous or homozygous pathogenic variants in the DDC gene decreased AADC enzyme activity in plasma To diagnose AADCD, genetic testing should be performed and at least two out of three core diagnostic tests should be positive."
+        }
+      ]
+    },
+    {
+      "text": "First-line options include dopamine agonists, monoamine oxidase inhibitors, and vitamin B6. A gene therapy, eladocagene exuparvovec, has been approved in the European Union and the UK, and is also available in the US under accelerated approval.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "R#42 (strong): The core recommendations for medical treatment of AADCD are: First line treatment agents are selective dopamine agonists, MAO-inhibitors, and pyridoxine"
+        },
+        {
+          "src": "S11",
+          "quote": "Recently, the putaminally-delivered construct, Eladocagene exuparvovec has been approved by the European Medicines Agency and by the British Medicines and Healthcare products Regulatory Agency."
+        },
+        {
+          "src": "S31",
+          "quote": "KEBILIDI (eladocagene exuparvovec-tneq) is an adeno-associated virus (AAV) vector-based gene therapy indicated for the treatment of adult and pediatric patients with aromatic L-amino acid decarboxylase (AADC) deficiency. This indication is approved under accelerated approval based on the change from baseline in gross motor milestone achievement at 48 weeks post treatment"
+        }
+      ]
+    },
+    {
+      "text": "This condition is not expected to get worse over time. If a patient’s health declines, doctors should look for other diseases. The disease acts like a neurodevelopmental disorder that tends to improve during the second decade of life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "R#5 (strong): A deteriorating clinical course is not expected in patients with AADCD and should trigger a diagnostic work-up for other diseases."
+        },
+        {
+          "src": "S24",
+          "quote": "AADC defect is not a progressive neurological disease and behaves rather as a neurodevelopmental disorder that improves during the second decade of life"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Symptom onset typically occurs during the first months of life."
+        }
+      ],
+      "value": "First months of life"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Key movement sign",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Movement disorders most often described are oculogyric crises ( n = 91), dystonia ( n = 63), and hypokinesia ( n = 40)."
+        }
+      ],
+      "value": "Oculogyric crises"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Some patients may have severe sleep apnea, which can be life-threatening. This needs urgent medical attention.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Some patients may suffer from severe sleep apnea, which may be lethal (personal observation WL)."
+        }
+      ],
+      "sign": "Severe breathing pauses during sleep"
+    }
+  ],
+  "how": [
+    {
+      "text": "A change in the DDC gene leads to a severe deficiency of neurotransmitters.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pathogenic variants in dopa decarboxylase (DDC), the gene encoding the aromatic l-amino acid decarboxylase (AADC) enzyme, lead to a severe deficiency of neurotransmitters, resulting in neurological, neuromuscular, and behavioral manifestations clinically characterized by developmental delays, oculogyric crises, dystonia, and severe neurologic dysfunction in infancy."
+        }
+      ]
+    },
+    {
+      "text": "Without this enzyme, the brain cannot make serotonin, dopamine, norepinephrine or epinephrine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "AADC deficiency (AADCD; OMIM 608643) is a rare, autosomal recessive neurometabolic disorder that leads to a severe combined deficiency of serotonin, dopamine, norepinephrine and epinephrine"
+        }
+      ]
+    },
+    {
+      "text": "Main signs include low muscle tone, movement problems (such as eyes rolling up, stiff twisting muscles, and slow movement), delayed development, and issues with automatic body functions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "key clinical symptoms are hypotonia, movement disorders (oculogyric crisis, dystonia, and hypokinesia), developmental delay, and autonomic symptoms."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms usually appear in the first months of life, starting with floppiness or weak muscles.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Symptom onset typically occurs during the first months of life. While most patients present a severe phenotype with early onset hypotonia, oculogyric crises, ptosis, dystonia, hypokinesia, impaired development and autonomic dysfunction"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Some babies are floppy or have low muscle tone from birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Eleven patients presented in the neonatal period with hypotonia, or floppiness."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Neonatal period"
+    },
+    {
+      "text": "Most symptoms appear in the first months of life, including hypotonia, oculogyric crises, dystonia, and developmental delay.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Symptom onset typically occurs during the first months of life. While most patients present a severe phenotype with early onset hypotonia, oculogyric crises, ptosis, dystonia, hypokinesia, impaired development and autonomic dysfunction"
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Low blood pressure, or a drop in blood pressure when standing, was reported in 15 patients, mostly starting in late childhood or adolescence.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hypotension or orthostatic hypotension was reported in 15 patients, with onset mostly in late childhood or adolescence."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Two adult sisters had a very atypical clinical course with improvement during puberty.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Two adult sisters had a very atypical clinical course, with hypotonia at birth, moderate to severe motor developmental delay in infancy, and mild to moderate symptoms in childhood, with improvement during puberty."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Adolescence and adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Oculogyric crises and ptosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Movement disorders most often described are oculogyric crises ( n = 91), dystonia ( n = 63), and hypokinesia ( n = 40). Most prominent autonomic signs are ptosis, excessive sweating, and nasal congestion."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Hypotonia, dystonia, hypokinesia, and poor head control.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hypotonia is most often axial, and sometimes accompanied by limb hypertonia."
+        },
+        {
+          "src": "S2",
+          "quote": "Movement disorders most often described are oculogyric crises ( n = 91), dystonia ( n = 63), and hypokinesia ( n = 40)."
+        },
+        {
+          "src": "S2",
+          "quote": "Poor head control + + + + +"
+        }
+      ],
+      "part": "Muscles and movement",
+      "name": "Muscles and movement"
+    },
+    {
+      "text": "Excessive sweating, nasal congestion, temperature instability, blood pressure problems, and gastrointestinal issues like diarrhea, constipation, and feeding difficulties.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most prominent autonomic signs are ptosis, excessive sweating, and nasal congestion."
+        },
+        {
+          "src": "S2",
+          "quote": "Hypotension or orthostatic hypotension was reported in 15 patients, with onset mostly in late childhood or adolescence."
+        },
+        {
+          "src": "S2",
+          "quote": "Gastrointestinal problems can be prominent in AADCD. Symptoms can include diarrhea, constipation, gastroesophageal reflux, and feeding difficulties."
+        },
+        {
+          "src": "S2",
+          "quote": "Temperature instability + + + + +"
+        }
+      ],
+      "part": "Autonomic system",
+      "name": "Autonomic system"
+    },
+    {
+      "text": "Failure to thrive and short stature are often reported.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Failure to thrive and short stature is often reported."
+        }
+      ],
+      "part": "Growth",
+      "name": "Growth"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Cardiac screening before and during treatment with bromocriptine (an ergot-derived dopamine agonist) is indicated because of the potential risk of cardiac fibrosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "R#28 (GPP): Cardiac screening (see R#48) before and during treatment with bromocriptine (ergot derived dopamine-agonists) is indicated, because of the potential risk of cardiac fibrosis."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Cardiac screening",
+      "who": "Patients taking bromocriptine",
+      "start": "Before treatment",
+      "repeat": "Before and during treatment"
+    },
+    {
+      "text": "Cerebrospinal fluid 5-MTHF levels should be checked before and during L-Dopa treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "R#37 (strong): CSF 5-MTHF levels should be determined before and during L-Dopa therapy."
+        }
+      ],
+      "organ": "Brain (cerebrospinal fluid)",
+      "test": "CSF 5-MTHF levels",
+      "who": "Patients on L-Dopa therapy",
+      "start": "Before L-Dopa therapy",
+      "repeat": "Before and during L-Dopa therapy"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Cerebrospinal fluid analysis is a key diagnostic test. The typical pattern shows low levels of 5-HIAA, HVA and MHPG, with high levels of 3-OMD, L-Dopa and 5-HTP, and normal pterins.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The typical CSF pattern in AADCD consists of (1) low levels of 5-hydroxyindoleacetic acid (5-HIAA), homovanillic acid (HVA) and 3-methoxy-4-hydroxyphenylglycol (MHPG), (2) normal pterins including neopterin and biopterin, and (3) high concentrations of 3-O-methyldopa (3-OMD), L-Dopa and 5-OH tryptophan (5-HTP)."
+        },
+        {
+          "src": "S2",
+          "quote": "R#11 (strong): There are three core diagnostic keys for identifying AADCD: low CSF levels of 5-HIAA, HVA, and MHPG, increased CSF levels of 3-OMD, L-Dopa and 5-HTP, and normal CSF pterins compound heterozygous or homozygous pathogenic variants in the DDC gene decreased AADC enzyme activity in plasma"
+        }
+      ]
+    },
+    {
+      "text": "Plasma AADC enzyme activity is decreased in all patients with AADC deficiency. In about 30% of reported cases, activity was below detection limits.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All 57 papers that reported results of plasma AADC activity assays, described decreased activity in patients with AADCD. In about 30 % of reported cases, AADC activity was below detection limits."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing for changes in the DDC gene can confirm the diagnosis in most patients. Around 50 disease-causing changes have been described.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "R#10 (strong): In the great majority of patients, AADCD can be genetically confirmed."
+        },
+        {
+          "src": "S2",
+          "quote": "About 50 disease causing DDC variants have been described so far: 39 substitution variants, 2 nonsense, 5 deletions, 1 insertion and 4 splice variants."
+        }
+      ]
+    },
+    {
+      "text": "Brain imaging (MRI) is not helpful for diagnosing AADC deficiency because there is no specific pattern. It is usually done to rule out other conditions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Since there is no specific MRI pattern, imaging is not helpful in the diagnosis of AADCD. However, it is usually necessary in the work-up of a patient with neurodevelopmental delay to exclude other conditions in the differential diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "EEG is not needed to diagnose AADC deficiency but can be used if there is suspicion of epilepsy or to differentiate oculogyric crises from epileptic events.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "R#23 (conditional): EEG is not needed to diagnose AADCD."
+        },
+        {
+          "src": "S2",
+          "quote": "EEG can be used in the work-up of AADCD if there is a clinical suspicion of epilepsy, to differentiate oculogyric crises from epileptic events, or in the general work-up of neurodevelopmental delay."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be delayed because symptoms are not pathognomonic and may be mistaken for other conditions. In early-onset forms, hypotonia and developmental delay can be misinterpreted as neuromuscular origin, leading to a misdiagnosis of myasthenia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Especially in early-onset forms, unspecific neurological symptoms and signs such as developmental delay and hypotonia/hypokinesia can be either underestimated or interpreted as of neuromuscular origin (with a misdiagnosis of myasthenia)."
+        },
+        {
+          "src": "S4",
+          "quote": "Aromatic L-amino acid decarboxylase (AADC) deficiency is a rare and underdiagnosed neurometabolic disorder resulting in a complex neurological and non-neurological phenotype, posing diagnostic challenges resulting in diagnostic delay."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Normal cerebrospinal fluid pterins are essential to differentiate AADC deficiency from tetrahydrobiopterin disorders.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Normal CSF pterins (neopterin, dihydrobiopterin and tetrahydrobiopterin) are essential to differentiate AADCD from the tetrahydrobiopterin disorders."
+        }
+      ],
+      "name": "Tetrahydrobiopterin disorders"
+    },
+    {
+      "text": "The cerebrospinal fluid profile may be similar, but PNPO deficiency has very low PLP and increased glycine and threonine in cerebrospinal fluid, and presents as severe neonatal epileptic encephalopathy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The CSF profile of AADCD may be similar to the profile found in pyridox(am)ine 5-phosphate (PNPO) deficiency, in which there is a secondary failure of AADC due to a deficiency of its cofactor pyridoxal phosphate (PLP). However, additional findings in this disorder are very low PLP, and increased glycine and threonine in CSF. Furthermore, the clinical picture of PNPO deficiency, namely a severe neonatal epileptic encephalopathy, is different from the clinical presentation of AADCD."
+        }
+      ],
+      "name": "Pyridox(am)ine 5-phosphate (PNPO) deficiency"
+    },
+    {
+      "text": "In early-onset forms, hypotonia and developmental delay can be misinterpreted as neuromuscular origin, leading to a misdiagnosis of myasthenia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Especially in early-onset forms, unspecific neurological symptoms and signs such as developmental delay and hypotonia/hypokinesia can be either underestimated or interpreted as of neuromuscular origin (with a misdiagnosis of myasthenia)."
+        }
+      ],
+      "name": "Myasthenia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "KEBILIDI (eladocagene exuparvovec-tneq) is a gene therapy. It uses a type of virus called adeno-associated virus to treat people of all ages with a rare condition. This condition is called aromatic L-amino acid decarboxylase deficiency. At the start of the study, 13 patients had severe delays in their physical development. By week 48, 12 patients were still in the study. Nine of them could fully control their heads. Four could sit without help. Two could stand with support. Two could walk on their own to reach a toy.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "KEBILIDI (eladocagene exuparvovec-tneq) is an adeno-associated virus (AAV) vector-based gene therapy indicated for the treatment of adult and pediatric patients with aromatic L-amino acid decarboxylase (AADC) deficiency."
+        },
+        {
+          "src": "S26",
+          "quote": "At baseline (n = 13), all patients showed severe motor developmental delay; at week 48 (n = 12), nine achieved full head control, four could sit unassisted, two could stand with support, and two could walk independently to a toy."
+        }
+      ],
+      "name": "Eladocagene exuparvovec (KEBILIDI)",
+      "use": "Treatment of AADC deficiency",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Dopamine agonists (such as pramipexole, ropinirole, rotigotine, and bromocriptine) are first-line treatment. Positive responses have been reported, including improvement of head control, hypotonia, oculogyric crises, and autonomic symptoms. Non-ergot derived dopamine agonists are preferred.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "R#26 (strong): Dopamine agonists should be tried in the treatment of AADCD. Non-ergot derived dopamine agonists (pramipexole, ropinirole, rotigotine) are preferred."
+        },
+        {
+          "src": "S2",
+          "quote": "Positive responses (e.g. improvement of head control, hypotonia, oculogyric crises, voluntary movements and autonomic symptoms) have been reported for bromocriptine, pramipexole, rotigotine patches and pergolide."
+        },
+        {
+          "src": "S2",
+          "quote": "Reported side effects included irritability, weight loss, worsening of failure to thrive, vomiting, and also mild to severe dyskinesia."
+        },
+        {
+          "src": "S2",
+          "quote": "R#27 (strong): Cabergoline and pergolide should not be used for the treatment of AADCD because of the high risk of fibrotic complications."
+        }
+      ],
+      "name": "Dopamine agonists",
+      "use": "First-line treatment for movement and autonomic symptoms",
+      "watch": "Side effects include irritability, weight loss, vomiting, and dyskinesia. Ergot-derived agonists like pergolide and cabergoline should not be used due to risk of fibrotic complications.",
+      "standing": "In use"
+    },
+    {
+      "text": "Drugs called monoamine oxidase (MAO) inhibitors, like selegiline and tranylcypromine, stop the body from breaking down dopamine and serotonin. These are the main treatment option. Most studies showed an improvement in at least one health measure, such as low muscle tone. However, they did not change other measures. Experts strongly suggest trying these drugs for people with AADC deficiency. This is because of how they work in the body. Yet, there is little proof that they help with symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "R#29 (strong): From the biochemical viewpoint there is strong recommendation for giving patients with AADCD a trial of MAO inhibitors, although there is little evidence of clinical benefit."
+        },
+        {
+          "src": "S2",
+          "quote": "The majority of studies described an improvement in at least one clinical endpoint (e.g. hypotonia), with no effects on others."
+        },
+        {
+          "src": "S2",
+          "quote": "MAO inhibitors prevent breakdown of dopamine and serotonin, thereby increasing monoamine availability."
+        },
+        {
+          "src": "S2",
+          "quote": "Side effects were rarely reported, apart from one patient who developed a dystonic crisis on withdrawal of tranylcypromine, and one patient with increased oculogyric crises."
+        }
+      ],
+      "name": "MAO inhibitors",
+      "use": "First-line treatment to increase monoamine availability",
+      "watch": "Side effects are rarely reported. One patient developed a dystonic crisis on withdrawal of tranylcypromine.",
+      "standing": "In use"
+    },
+    {
+      "text": "Anticholinergic medicines, such as trihexyphenidyl and benztropine, can be used to treat autonomic symptoms, dystonia, and oculogyric crisis. In most cases, at least one measure of the condition improved.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "R#32 (conditional): Anticholinergic agents can be considered in AADCD, especially (additionally) to treat autonomic symptoms, dystonia, and oculogyric crisis."
+        },
+        {
+          "src": "S2",
+          "quote": "In the majority of cases there was an improvement of at least one clinical endpoint (e.g. hypotonia, excessive sweating, dystonia)."
+        },
+        {
+          "src": "S2",
+          "quote": "Maximum dose is dictated by side effects: e.g. dry mouth, dry eyes, blurred vision (mydriasis), urine retention, constipation. Sedation in high doses."
+        }
+      ],
+      "name": "Anticholinergic drugs",
+      "use": "Symptomatic treatment for dystonia, autonomic symptoms, and oculogyric crisis",
+      "watch": "Side effects include dry mouth, blurred vision, urine retention, constipation, and sedation.",
+      "standing": "In use"
+    },
+    {
+      "text": "Benzodiazepines, such as clobazam and diazepam, can be considered in certain situations, for example in long-lasting oculogyric or dystonic crises. In one person, clobazam slightly improved dystonia. In another, rectal diazepam worked for long-lasting oculogyric crises.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "R#34 (conditional): Benzodiazepines, especially when used intermittently, can be considered in specific settings, e.g. in sustained oculogyric or dystonic crises."
+        },
+        {
+          "src": "S2",
+          "quote": "In one patient, there was a slight improvement of dystonia on clobazam. In another patient, rectal diazepam was effective in the treatment of prolonged oculogyric crises."
+        },
+        {
+          "src": "S2",
+          "quote": "There is very limited evidence for the use of benzodiazepines in AADCD, since it was reported in only 4 patients."
+        }
+      ],
+      "name": "Benzodiazepines",
+      "use": "Specific settings such as sustained oculogyric or dystonic crises",
+      "watch": "Very limited evidence, reported in only 4 patients.",
+      "standing": "In use"
+    },
+    {
+      "text": "L-Dopa is the main treatment only for people with changes at the L-Dopa binding site. In 4 people with these changes, L-Dopa had a lasting effect. In theory, L-Dopa without carbidopa is preferred.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "R#35 (strong): L-Dopa is first line treatment only for patients with L-Dopa binding-site variants (e.g. p.[G102S], p.[R347Q], p.[R160W]). On theoretical grounds, L-Dopa without carbidopa is preferred."
+        },
+        {
+          "src": "S2",
+          "quote": "However, in 4 patients with variants at the L-Dopa binding site, a sustained effect of L-Dopa was seen"
+        },
+        {
+          "src": "S2",
+          "quote": "R#37 (strong): CSF 5-MTHF levels should be determined before and during L-Dopa therapy."
+        },
+        {
+          "src": "S2",
+          "quote": "R#38 (conditional): Supplementation with folinic acid can be considered in all patients, and is clearly recommended when 5-MTHF in CSF is low."
+        },
+        {
+          "src": "S2",
+          "quote": "The use of carbidopa, an AADC inhibitor, is potentially dangerous in AADCD from a pathophysiological point of view because it further inhibits an already deficient enzyme."
+        }
+      ],
+      "name": "L-Dopa",
+      "use": "First-line treatment for patients with L-Dopa binding-site variants",
+      "watch": "CSF 5-MTHF levels should be monitored. Folinic acid may be needed if 5-MTHF is low. The use of carbidopa is potentially dangerous.",
+      "standing": "In use"
+    },
+    {
+      "text": "Folinic acid can be considered for all patients, and is clearly recommended when 5-MTHF in the CSF is low. In 3 people, some improvement was seen.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "R#38 (conditional): Supplementation with folinic acid can be considered in all patients, and is clearly recommended when 5-MTHF in CSF is low."
+        },
+        {
+          "src": "S2",
+          "quote": "In three patients, some improvement was seen."
+        },
+        {
+          "src": "S2",
+          "quote": "No side effects were published, but several members of the guideline working group reported gastro-intestinal side effects in AADCD patients (unpublished observations)."
+        }
+      ],
+      "name": "Folinic acid",
+      "use": "Supplementation when CSF 5-MTHF is low",
+      "watch": "Gastro-intestinal side effects have been reported.",
+      "standing": "In use"
+    },
+    {
+      "text": "5-Hydroxytryptophan, or 5-HTP, should not be used to treat AADC deficiency. None of the 5 people had a positive effect, and 2 had side effects, including lethargy, increased axial hypotonia, and abdominal pain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "R#40 (strong): Based on the current evidence and pathophysiological mechanisms, 5-HTP should not be used in the treatment of AADCD."
+        },
+        {
+          "src": "S2",
+          "quote": "None showed a positive effect. In contrast, 2 patients showed side effects: lethargy, increased axial hypotonia, and abdominal pain."
+        },
+        {
+          "src": "S2",
+          "quote": "Use of 5-HTP in AADCD was described in 5 patients."
+        }
+      ],
+      "name": "5-Hydroxytryptophan (5-HTP)",
+      "use": "Not recommended",
+      "watch": "No positive effect; side effects include lethargy, increased hypotonia, and abdominal pain.",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Botulinum toxin injections can be used to treat dystonia. There is limited clinical experience with its use in AADC deficiency.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Botulinum toxin injections can be used in the treatment of dystonia. We have limited clinical experience with its use in AADCD."
+        }
+      ],
+      "name": "Botulinum toxin",
+      "use": "Treatment of dystonia",
+      "watch": "Limited clinical experience in AADC deficiency.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "AADC deficiency is inherited in an autosomal recessive pattern. AADC activity is also decreased in heterozygous carriers.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "AADC activity is also decreased in heterozygous carriers (35-40 % of normal)."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Feeding and swallowing difficulties are common. Many patients receive and benefit from a gastrostomy (a tube for feeding).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Many patients receive and benefit from a gastrostomy (expert experience)."
+        },
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties: Frequent (79-30%)."
+        }
+      ],
+      "title": "Feeding"
+    },
+    {
+      "text": "Sleep problems, including both insomnia and hypersomnia, are described in 34 people. Some people may have severe sleep apnea.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sleep disturbance (both insomnia and hypersomnia) was described in 34 patients. Some patients may suffer from severe sleep apnea, which may be lethal (personal observation WL)."
+        }
+      ],
+      "title": "Sleep"
+    },
+    {
+      "text": "Behavioral problems such as irritability, excessive crying, dysphoria, and autistic features can be a great burden to patients and caregivers.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Behavioral problems can be a great burden to patients and caregivers but are not well defined in the literature. They were reported to be present in 41 cases, mostly described as irritability, excessive crying, dysphoria and autistic features."
+        }
+      ],
+      "title": "Behavior and mood"
+    },
+    {
+      "text": "Anesthesia is challenging due to autonomic dysfunction. Patients are at risk of hemodynamic instability, temperature dysregulation, and hypoglycemia. A multidisciplinary approach with comprehensive preoperative evaluation is required.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Hemodynamic instability, temperature dysregulation, and hypoglycemia are of primary concern, but there are also challenges regarding intravenous access and airway management. A thorough preoperative assessment is essential and should be guided by the patient's history."
+        },
+        {
+          "src": "S18",
+          "quote": "Optimal anesthetic management requires an understanding of the complex and heterogeneous nature of the disease."
+        },
+        {
+          "src": "S9",
+          "quote": "Due to the autonomic dysfunction, potential airway complications, and developmental, mental, and motor delays in this disorder, perioperative management requires a multidisciplinary approach with comprehensive preoperative evaluation."
+        }
+      ],
+      "title": "Anesthesia and surgery"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the disease progressive?",
+      "a": {
+        "text": "A worsening course is not expected in AADC deficiency. If it happens, doctors should look for other causes. In most cases, there is no clear loss of function over time.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "R#5 (strong): A deteriorating clinical course is not expected in patients with AADCD and should trigger a diagnostic work-up for other diseases."
+          },
+          {
+            "src": "S2",
+            "quote": "Deterioration with loss of skills, e.g. regression of language skills, is described in some patients but in the majority of cases, there is no evident progressive clinical course with loss of function described."
+          }
+        ]
+      },
+      "b": {
+        "text": "Evidence suggests that AADC deficiency may involve neurodegenerative mechanisms, leading to neuronal injury and death.",
+        "evidence": [
+          {
+            "src": "S16",
+            "quote": "Accumulated evidence suggests the involvement of neurodegenerative mechanisms in the etiology of AADC-DY. In the absence of neurotransmitters' neuroprotective effects, the accumulation and the chronic presence of several neurotoxic metabolites including 4-dihydroxy-L-phenylalanine, 3-methyldopa, and homocysteine, in the brain of subjects with AADC-DY, promote oxidative stress and reduce the cellular antioxidant and methylation capacities, leading to glial activation and mitochondrial dysfunction, culminating to neuronal injury and death."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic variant, and does it suggest a milder or more severe course?",
+        "Which diagnostic tests are still needed to confirm the diagnosis?",
+        "What is the expected treatment plan, and what improvements can we hope for?",
+        "Who is the specialist team that will manage our child's care?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How will we know if the treatment is working, and how often should we review?",
+        "What side effects should we watch for, and when should we contact the team?",
+        "Are there any interactions between the medicines our child is taking?",
+        "Should we consider gene therapy, and if so, when is the best time?"
+      ]
+    },
+    {
+      "when": "For daily life and future planning",
+      "qs": [
+        "What support services are available for our child's development and education?",
+        "How should we prepare for anesthesia or surgery if it is needed?",
+        "What genetic counseling is available for us and our family?",
+        "Are there any clinical trials or research studies we could consider?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The global incidence of AADC deficiency is unknown, and there are no newborn screening programs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The global incidence of AADCD is unknown, and there are no newborn screening programs"
+        }
+      ]
+    },
+    {
+      "text": "For most patients, treatment response cannot be predicted.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For most patients, treatment response cannot be predicted."
+        }
+      ]
+    },
+    {
+      "text": "There are no clear links between the gene changes and the symptoms in AADC deficiency, except for the homozygous IVS6+4A>T splice variant and rare L-Dopa binding site variants.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "R#6 (conditional): There are no clear genotype/ biochemical or clinical phenotype correlations in AADCD except for the homozygous IVS6 + 4A > T splice variant that is associated with a severe phenotype in all cases reported to date, and rare L-Dopa binding site variants that are associated with L-Dopa responsiveness."
+        }
+      ]
+    },
+    {
+      "text": "There is a lack of long-term outcome data and comparative efficacy data for alternative stereotactic procedures and brain target sites for gene therapy.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Due to lack of data on long-term outcomes and the comparative efficacy of alternative stereotactic procedures and brain target sites, a structured follow-up plan and systematic documentation of outcomes in a suitable, industry-independent registry study are necessary."
+        }
+      ]
+    },
+    {
+      "text": "There is a lack of standardized cognitive and motor outcome data.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A research gap was identified in the lack of standardized cognitive and motor outcome data."
+        }
+      ]
+    }
+  ]
+}

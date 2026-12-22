@@ -1,0 +1,540 @@
+{
+  "orpha": "99886",
+  "slug": "transient-neonatal-diabetes-mellitus",
+  "name": "Transient neonatal diabetes mellitus",
+  "synonyms": [
+    "TNDM"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:99886",
+      "url": "https://www.orpha.net/en/disease/detail/99886",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Iwata 2020: Management of a case of transient neonatal diabetes mellitus using continuous glucose monitoring",
+      "url": "https://doi.org/10.1297/cpe.29.77",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Touati 2019: Transient neonatal diabetes mellitus and hypomethylation at additional imprinted loci: novel ZFP57 mutation and review on the literature",
+      "url": "https://doi.org/10.1007/s00592-018-1239-3",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Chisnoiu 2023: Continuous Glucose Monitoring in Transient Neonatal Diabetes Mellitus-2 Case Reports and Literature Review",
+      "url": "https://doi.org/10.3390/diagnostics13132271",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Docherty 2013: Clinical presentation of 6q24 transient neonatal diabetes mellitus (6q24 TNDM) and genotype-phenotype correlation in an international cohort of patients",
+      "url": "https://doi.org/10.1007/s00125-013-2832-1",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Pietrusiński 2025: The Clinical and Diagnostic Characterization of 6q24-Related Transient Neonatal Diabetes Mellitus: A Polish Pediatric Cohort Study",
+      "url": "https://doi.org/10.3390/biomedicines13102492",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Transient neonatal diabetes mellitus is a rare genetic condition where a baby's pancreas makes little or no insulin in the first weeks of life. Blood sugar rises, often causing dehydration, and the baby is usually born smaller than expected. In most cases, the diabetes goes away on its own within a few months, though it can return later in life.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Neonatal diabetes mellitus is a rare genetic disease that affects 1 in 90,000 live births. The start of the disease is often before the baby is 6 months old, with rare cases of onset between 6 months and 1 year. It is characterized by low or absent insulin levels in the blood, leading to severe hyperglycemia in the patient, which requires temporary insulin therapy in around 50% of cases or permanent insulin therapy in other cases."
+      },
+      {
+        "src": "S2",
+        "quote": "NDM has two clinical variants: a transient form (TNDM) and a permanent form (PNDM). These variants differ in the duration of insulin dependence early in the disease: insulin secretion recovers spontaneously within several months of birth in TNDM but not in PNDM."
+      },
+      {
+        "src": "S4",
+        "quote": "Around 50% of neonatal diabetes cases see a spontaneous remission, often within the first three months (transient diabetes). However, a clinical return is always a possibility."
+      },
+      {
+        "src": "S4",
+        "quote": "Severe intrauterine growth restriction, hyperglycemia (from the neonatal period and before 18 months), dehydration, and the lack of ketoacidosis are the key characteristics."
+      },
+      {
+        "src": "S4",
+        "quote": "More than 95% of TNDM patients have IUGR, which commonly appears in the third trimester."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The most common cause is a change at the 6q24 spot on chromosome 6, which accounts for about two-thirds to 70% of cases. This can happen in three ways: the baby inherits two copies of chromosome 6 from the father (paternal uniparental disomy), there is an extra copy of the 6q24 region from the father, or the mother's copy of the genes is not switched off properly (hypomethylation). These changes cause too much of the PLAGL1 and HYMAI proteins to be made, which interferes with insulin production. In about half of cases with hypomethylation, there are also changes at other spots on the chromosomes, which is linked to mutations in the ZFP57 gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Abnormalities on the imprinted locus of chromosome 6q24 are the most common cause, accounting for two-thirds of all TNDM cases."
+        },
+        {
+          "src": "S4",
+          "quote": "According to research, chromosome 6q24 methylation defects (paternal uniparental disomy, paternal duplication, and loss of methylation without a structural defect) account for about 70% of these cases."
+        },
+        {
+          "src": "S4",
+          "quote": "Three distinct genetic mechanisms, including paternal uniparental disomy of chromosome 6, duplication of 6q24 on the paternal allele, and hypomethylation of maternal PLAGL1 TSS alt-DMR, which results in inappropriate expression of the maternal PLAGL1 and HYMAI alleles, cause duplication of the normal dosage of PLAGL1 and HYMAI (causing 6q24-TNDM)."
+        },
+        {
+          "src": "S3",
+          "quote": "In addition, approximately 50% of TNDM patients that present LOM at 6q24 can also display hypomethylation at additional imprinted loci (multilocus imprinting disturbances, MLID). Interestingly, the majority of these patients carry mutations in the ZFP57 gene, a transcription factor required for the adequate maintenance of methylation during early embryonic development."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be tricky because blood sugar levels can go up and down, and a single test might miss the problem. Continuous glucose monitoring, which tracks blood sugar around the clock, has been shown to help spot cases that would otherwise be missed. Genetic testing is needed to confirm the exact cause, which is important for advising the family about the chances of it happening again and for predicting whether the diabetes might come back later.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We speculate that the NDM in this case might not have been diagnosed without CGM. This report highlights the usefulness of CGM for the initial diagnosis, monitoring during insulin therapy, and confirmation of improvement in patients with transient NDM."
+        },
+        {
+          "src": "S4",
+          "quote": "DNA testing is needed to confirm the molecular etiology of NDM."
+        },
+        {
+          "src": "S6",
+          "quote": "A methylation analysis should be included early in the NDM genetic diagnosis process to provide genetic counseling and monitor patients for diabetes recurrence."
+        },
+        {
+          "src": "S2",
+          "quote": "As shown in the present report, there may be substantial variation in glucose concentration; therefore, a single measurement is unlikely to reveal hyperglycemia."
+        }
+      ]
+    },
+    {
+      "text": "Some babies with TNDM also have other features, such as a large tongue, an umbilical hernia, or problems with the kidneys, heart, or hearing. These are more common when there are changes at multiple spots on the chromosomes. The chance of a sibling being affected depends on the exact genetic cause. For example, if the cause is a mutation in the ZFP57 gene, there is a 25% chance for each future child. If the cause is an extra copy of chromosome 6 from the father, the risk is different and depends on whether the father or mother carries the change.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Deafness, severe hypotonia, congenital cardiac problems, renal malformations, and neurologic characteristics including epilepsy may also be present in 6q24-TNDM linked with multilocus imprinting disease (MLID)."
+        },
+        {
+          "src": "S4",
+          "quote": "For the reason that there is a 25% chance of recurrence in affected families with such a historical background, TNDM may be suspected. This is due to the occurrence of ZFP57 gene mutations, which correlate with consanguinity."
+        },
+        {
+          "src": "S4",
+          "quote": "Affected men have a 50% probability of transferring TNDM to their descendants in family situations where there is a paternal duplication of the chromosome 6q24 area. Children will not be impacted by maternal duplication, but the boys may be able to pass on TNDM to their children."
+        },
+        {
+          "src": "S4",
+          "quote": "umbilical hernia (21%) and macroglossia (44%) were the two most prevalent congenital defects."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Prevalence at birth, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1 in 1,000,000 to 9 in 1,000,000"
+    },
+    {
+      "text": "Most babies are born smaller than expected",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "More than 95% of TNDM patients have IUGR, which commonly appears in the third trimester."
+        }
+      ],
+      "value": "Over 95%"
+    },
+    {
+      "text": "The diabetes usually goes away on its own",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Remission usually occurs by 18 mo of age (median: 3 mo)"
+        }
+      ],
+      "value": "Median 3 months"
+    },
+    {
+      "text": "It can come back later",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "a notable proportion of the patients relapse after puberty (median: 14 yr)"
+        }
+      ],
+      "value": "Often after puberty"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "After birth, the baby's blood sugar rises because there is not enough insulin to help the body use the sugar from food.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is characterized by low or absent insulin levels in the blood, leading to severe hyperglycemia in the patient"
+        }
+      ]
+    },
+    {
+      "text": "High blood sugar and dehydration are key characteristics of TNDM. More than 95% of babies with TNDM are born smaller than expected.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Severe intrauterine growth restriction, hyperglycemia (from the neonatal period and before 18 months), dehydration, and the lack of ketoacidosis are the key characteristics."
+        },
+        {
+          "src": "S4",
+          "quote": "More than 95% of TNDM patients have IUGR, which commonly appears in the third trimester."
+        }
+      ]
+    },
+    {
+      "text": "In most cases, the pancreas starts making insulin again on its own within a few months, and the diabetes goes into remission.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "insulin secretion recovers spontaneously within several months of birth in TNDM but not in PNDM."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: The baby may grow more slowly than expected, especially in the last three months of pregnancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "More than 95% of TNDM patients have IUGR, which commonly appears in the third trimester."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Growth in the womb"
+    },
+    {
+      "text": "First few days of life: High blood sugar is often found in the first week, sometimes on the very first day. The baby may be dehydrated and not gaining weight well.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "6q24 TNDM patients presented at a modal age of one day, with growth retardation and hyperglycaemia, irrespective of molecular aetiology."
+        },
+        {
+          "src": "S4",
+          "quote": "Diabetes mellitus often starts during the first week of life and lasts three months on average"
+        },
+        {
+          "src": "S4",
+          "quote": "Severe intrauterine growth restriction, hyperglycemia (from the neonatal period and before 18 months), dehydration, and the lack of ketoacidosis are the key characteristics."
+        }
+      ],
+      "age": "First week of life",
+      "title": "Diagnosis and treatment"
+    },
+    {
+      "text": "First few months: The diabetes usually goes into remission on its own, with a median of about 3 months. Insulin can then be stopped, but the baby needs to be watched closely.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Remission usually occurs by 18 mo of age (median: 3 mo)"
+        },
+        {
+          "src": "S4",
+          "quote": "Regular follow-up is strongly advised, especially in the early years of childhood, since common illnesses may produce symptomatic hypoglycemia or recurrent hyperglycemia."
+        }
+      ],
+      "age": "First 3 to 18 months",
+      "title": "Remission"
+    },
+    {
+      "text": "Childhood and after puberty: The diabetes can come back, sometimes after puberty. When it does, it is permanent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "a notable proportion of the patients relapse after puberty (median: 14 yr). This relapsed diabetes is permanent"
+        },
+        {
+          "src": "S4",
+          "quote": "Relapsed 6q24-related diabetes is often seen in non-obese, autoantibody-negative patients and is no longer a transitory condition."
+        }
+      ],
+      "age": "After puberty",
+      "title": "Possible relapse"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main problem is that the pancreas does not make enough insulin. This is what causes the high blood sugar.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is characterized by low or absent insulin levels in the blood, leading to severe hyperglycemia in the patient"
+        }
+      ],
+      "part": "Pancreas",
+      "name": "Insulin production"
+    },
+    {
+      "text": "High blood sugar can cause dehydration and poor weight gain. The baby may also be born smaller than expected.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Severe intrauterine growth restriction, hyperglycemia (from the neonatal period and before 18 months), dehydration, and the lack of ketoacidosis are the key characteristics."
+        },
+        {
+          "src": "S4",
+          "quote": "More than 95% of TNDM patients have IUGR, which commonly appears in the third trimester."
+        }
+      ],
+      "part": "Whole body",
+      "name": "Growth and hydration"
+    },
+    {
+      "text": "Some babies have a large tongue (macroglossia) or an umbilical hernia, especially if the cause is a change at the 6q24 spot.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "umbilical hernia (21%) and macroglossia (44%) were the two most prevalent congenital defects."
+        },
+        {
+          "src": "S4",
+          "quote": "The 6q24 variant is also associated with macroglossia and umbilical hernias."
+        }
+      ],
+      "part": "Tongue and belly",
+      "name": "Physical features"
+    },
+    {
+      "text": "In some cases, especially when there are changes at multiple spots on the chromosomes, there can be problems with the kidneys, heart, or hearing.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Deafness, severe hypotonia, congenital cardiac problems, renal malformations, and neurologic characteristics including epilepsy may also be present in 6q24-TNDM linked with multilocus imprinting disease (MLID)."
+        }
+      ],
+      "part": "Kidneys, heart, and ears",
+      "name": "Other organs"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular check-ups are advised, especially in the early years, because common illnesses can cause blood sugar to go up or down.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Regular follow-up is strongly advised, especially in the early years of childhood, since common illnesses may produce symptomatic hypoglycemia or recurrent hyperglycemia."
+        }
+      ],
+      "organ": "Blood sugar",
+      "test": "Glucose monitoring",
+      "who": "Child with TNDM",
+      "start": "After remission",
+      "repeat": "Regularly, especially in early years"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "High blood sugar in a baby, especially if they were born smaller than expected, is a sign that neonatal diabetes should be considered. A single blood test might miss the problem because blood sugar can go up and down.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "When a baby at term has intrauterine growth restriction (IUGR) and an early, suboptimal postnatal weight evolution, neonatal diabetes should be considered a differential diagnosis."
+        },
+        {
+          "src": "S2",
+          "quote": "there may be substantial variation in glucose concentration; therefore, a single measurement is unlikely to reveal hyperglycemia."
+        },
+        {
+          "src": "S4",
+          "quote": "In TNDM, hyperglycemia is strikingly severe and often accompanied by low or undetectable levels of C-peptide and insulin."
+        }
+      ]
+    },
+    {
+      "text": "Continuous glucose monitoring, which tracks blood sugar around the clock, can help spot cases that would otherwise be missed. It can also be used to check that insulin doses are safe and to confirm that the diabetes has gone into remission.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This report highlights the usefulness of CGM for the initial diagnosis, monitoring during insulin therapy, and confirmation of improvement in patients with transient NDM."
+        },
+        {
+          "src": "S2",
+          "quote": "A CGM device, which measures subcutaneous glucose concentrations at 5-min intervals, is a more informative and less invasive method than repeated blood glucose measurement."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is the other form of neonatal diabetes, where the diabetes does not go away on its own. The two forms can look similar at first, but genetic testing and the course of the illness help to tell them apart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "NDM has two clinical variants: a transient form (TNDM) and a permanent form (PNDM). These variants differ in the duration of insulin dependence early in the disease: insulin secretion recovers spontaneously within several months of birth in TNDM but not in PNDM."
+        },
+        {
+          "src": "S4",
+          "quote": "DNA testing is needed to confirm the molecular etiology of NDM."
+        }
+      ],
+      "name": "Permanent neonatal diabetes"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Insulin is the main treatment, started as soon as high blood sugar is found. It can be given as a continuous drip through a vein, or as injections under the skin. Doses must be small and carefully adjusted because babies are very sensitive to insulin.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The administration of insulin should begin as soon as diabetes is identified by persistent hyperglycemia."
+        },
+        {
+          "src": "S4",
+          "quote": "As neonates are very sensitive to insulin and at risk of developing severe hypoglycemia, insulin treatment should be started with caution."
+        },
+        {
+          "src": "S4",
+          "quote": "A continuous subcutaneous insulin infusion (CSII), intermittent subcutaneous treatment, or intravenous in-fusion of insulin are several ways in which we can make sure insulin is provided."
+        }
+      ],
+      "name": "Insulin",
+      "use": "To lower blood sugar",
+      "watch": "Risk of low blood sugar (hypoglycemia)",
+      "standing": "In use"
+    },
+    {
+      "text": "Continuous glucose monitoring is a device that tracks blood sugar around the clock. It can help spot high or low blood sugar early and guide insulin doses. It is not a treatment on its own but a tool to help manage the condition safely.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This report highlights the usefulness of CGM for the initial diagnosis, monitoring during insulin therapy, and confirmation of improvement in patients with transient NDM."
+        },
+        {
+          "src": "S2",
+          "quote": "It must be mentioned that real-time CGM only suggests the timings to check blood glucose level. In addition, the insulin dosage should be adjusted by blood glucose measurements, not solely by CGM results."
+        }
+      ],
+      "name": "Continuous glucose monitoring",
+      "use": "To monitor blood sugar and guide insulin doses",
+      "watch": "It only suggests when to check blood sugar; insulin doses should be adjusted by blood glucose measurements, not solely by CGM results.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The chance of a sibling being affected depends on the exact genetic cause. If the cause is a mutation in the ZFP57 gene, there is a 25% chance for each future child. If the cause is an extra copy of chromosome 6 from the father, the father has a 50% chance of passing it on, but the mother's copy does not affect the children directly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "For the reason that there is a 25% chance of recurrence in affected families with such a historical background, TNDM may be suspected. This is due to the occurrence of ZFP57 gene mutations, which correlate with consanguinity."
+        },
+        {
+          "src": "S4",
+          "quote": "Affected men have a 50% probability of transferring TNDM to their descendants in family situations where there is a paternal duplication of the chromosome 6q24 area. Children will not be impacted by maternal duplication, but the boys may be able to pass on TNDM to their children."
+        }
+      ],
+      "q": "What is the chance of my other children being affected?"
+    },
+    {
+      "text": "Genetic counseling is important because the pattern of inheritance varies greatly depending on the cause. A specialist can explain what the specific genetic result means for the family and for future pregnancies.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Given that the pattern of inheritance for the genes involved differs greatly, genetic counseling for NDM patients is dependent on the genetic etiology."
+        }
+      ],
+      "q": "What does the genetic result mean for our family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Babies with TNDM need enough calories and insulin to support healthy weight gain and development. A team of professionals can help with feeding and diet. This includes how to count carbohydrates in breast milk.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "All neonates with NDM should be fed a high-calorie diet and given enough insulin to support healthy weight gain and development."
+        },
+        {
+          "src": "S4",
+          "quote": "To address calorie requirements and carbohydrate counts, dietary management includes a team of professionals that can advise on this matter."
+        },
+        {
+          "src": "S4",
+          "quote": "If a patient is fed pumped breast milk, the carbohydrate content can be estimated at 2.1 g per ounce of breast milk."
+        }
+      ],
+      "title": "Feeding and growth"
+    },
+    {
+      "text": "Pregnant women who have had 6q24-related TNDM are at risk of the diabetes coming back during pregnancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pregnant women who have experienced 6q24-TNDM are at risk for a recurrence."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the exact genetic cause of my baby's diabetes?",
+        "How will we know if the diabetes is going into remission?",
+        "What signs of high or low blood sugar should we watch for at home?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How often do we need to check my baby's blood sugar?",
+        "What should we do if my baby's blood sugar goes too low?",
+        "How can we make sure my baby is getting enough calories to grow?"
+      ]
+    },
+    {
+      "when": "After remission",
+      "qs": [
+        "How often will my child need check-ups after the diabetes goes away?",
+        "What are the chances of the diabetes coming back later?",
+        "What should we tell the school or other caregivers about my child's condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not clear why some people with 6q24-related diabetes do not have a history of TNDM. It is possible they had a mild form that was not recognized in the neonatal period.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Interestingly, there have been several reports of patients with 6q24-related diabetes who do not have a history of TNDM. It is not clear whether these patients did not have TNDM or whether they had relatively mild diabetes that went unrecognized during the neonatal period."
+        }
+      ]
+    },
+    {
+      "text": "There are no clinical, biochemical, or genetic tests that can predict whether the diabetes will come back after remission.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The need for long-term follow-up was explained to the parents since there are no clinical, biochemical, or genetic connections to predict a potential recurrence, and the probability of recurrence is not to be ignored."
+        }
+      ]
+    },
+    {
+      "text": "The best blood sugar targets and how to achieve them, and the long-term health effects, still need more research.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The best glucose goals, how to achieve them, and the possible impact on long-term health outcomes will need to be determined by more research utilizing CGM."
+        }
+      ]
+    }
+  ]
+}

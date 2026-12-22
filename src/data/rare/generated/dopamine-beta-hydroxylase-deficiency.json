@@ -1,0 +1,478 @@
+{
+  "orpha": "230",
+  "slug": "dopamine-beta-hydroxylase-deficiency",
+  "name": "Dopamine beta-hydroxylase deficiency",
+  "synonyms": [
+    "DBH deficiency"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:230",
+      "url": "https://www.orpha.net/en/disease/detail/230",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Scurrah 2002: Peripartum management of a patient with dopamine beta-hydroxylase deficiency, a rare congenital cause of dysautonomia",
+      "url": "https://doi.org/10.1177/0310057x0203000416",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Wassenberg 2021: Clinical presentation and long-term follow-up of dopamine beta hydroxylase deficiency",
+      "url": "https://doi.org/10.1002/jimd.12321",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "FDA label: droxidopa",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=049f997b-1649-467e-bbb9-bdb991b0bc6e",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Dopamine beta-hydroxylase deficiency is a rare inherited disorder that stops the body from making enough of the chemical norepinephrine. This causes a large drop in blood pressure when standing, which can lead to dizziness or fainting.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Dopamine beta hydroxylase (DBH) deficiency is an extremely rare autosomal recessive disorder with severe orthostatic hypotension, that can be treated with L-threo-3,4-dihydroxyphenylserine (L-DOPS)."
+      },
+      {
+        "src": "S3",
+        "quote": "DBH‐deficiency leads to undetectable levels of norepinephrine and epinephrine and increased levels of dopamine in the central and autonomous nervous system and peripheral organs"
+      },
+      {
+        "src": "S3",
+        "quote": "Orthostatic complaints (mostly described as reduced standing time, lightheadedness, fainting spells, and exercise intolerance) started in early childhood (1‐4 years of age) in the majority of patients (n = 18)"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Dopamine beta-hydroxylase deficiency is an autosomal recessive neurometabolic disorder caused by changes in the DBH gene. The missing enzyme means the body cannot convert dopamine into norepinephrine, leading to a severe lack of this chemical in the nervous system.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dopamine beta hydroxylase (DBH) deficiency (MIM#223360) is an autosomal recessive neurometabolic disorder due to pathogenic variants in the DBH gene."
+        },
+        {
+          "src": "S3",
+          "quote": "A gene transcript is present in (nor)adrenergic neurosecretory vesicles in the central and peripheral nervous system, the retina, and chromaffin cells of the adrenal medulla, where the enzyme DBH (EC 1.14.17.1) converts dopamine to norepinephrine."
+        },
+        {
+          "src": "S3",
+          "quote": "DBH‐deficiency leads to undetectable levels of norepinephrine and epinephrine and increased levels of dopamine in the central and autonomous nervous system and peripheral organs"
+        }
+      ]
+    },
+    {
+      "text": "The main symptom is severe orthostatic hypotension, which is a large drop in blood pressure when standing up. This usually starts in early childhood and can cause dizziness, fainting, and trouble exercising. Most people also have drooping eyelids, known as ptosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Key symptom in DBH‐deficiency is profound orthostatic hypotension, while patients—surprisingly—have no clear central nervous system manifestations, like neurocognitive abnormalities or major sleep disturbances."
+        },
+        {
+          "src": "S3",
+          "quote": "Orthostatic complaints (mostly described as reduced standing time, lightheadedness, fainting spells, and exercise intolerance) started in early childhood (1‐4 years of age) in the majority of patients (n = 18)"
+        },
+        {
+          "src": "S3",
+          "quote": "Eyelid ptosis was present in 18 patients and was absent in two patients who did have a mild miosis."
+        }
+      ]
+    },
+    {
+      "text": "The condition is treatable with a medicine called droxidopa (also known as L-DOPS). This medicine works around a problem in the body's chemistry. Most patients report a great improvement in their symptoms and quality of life, although their blood pressure may not return to normal.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Of utmost importance, DBH‐deficiency is a treatable disorder, in which the metabolic block can be bypassed by oral supplementation with L‐ threo‐ 3,4‐dihydroxyphenylserine (L‐DOPS/Droxidopa)"
+        },
+        {
+          "src": "S3",
+          "quote": "Treatment response was favorable and sustained in all patients and mostly subjectively described as “orthostatic symptoms disappeared” or “symptoms improved greatly.”"
+        },
+        {
+          "src": "S3",
+          "quote": "Treatment of DBH‐deficiency with L‐DOPS greatly improves quality of life and exercise intolerance. However, catecholamine levels, kidney function, anemia, and hypomagnesaemia do not or only partially respond to treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "Furthermore, ptosis often does not disappear, and blood pressure does not normalize; many patients still have (less pronounced) orthostatic hypotension on office measurements."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Main symptom",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Key symptom in DBH‐deficiency is profound orthostatic hypotension"
+        }
+      ],
+      "value": "Low blood pressure on standing"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Orthostatic complaints (mostly described as reduced standing time, lightheadedness, fainting spells, and exercise intolerance) started in early childhood (1‐4 years of age) in the majority of patients (n = 18)"
+        }
+      ],
+      "value": "Early childhood"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Without this enzyme, the body cannot turn dopamine into norepinephrine.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "where the enzyme DBH (EC 1.14.17.1) converts dopamine to norepinephrine"
+        }
+      ]
+    },
+    {
+      "text": "This leads to very low levels of norepinephrine and high levels of dopamine in the body.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "DBH‐deficiency leads to undetectable levels of norepinephrine and epinephrine and increased levels of dopamine in the central and autonomous nervous system and peripheral organs"
+        }
+      ]
+    },
+    {
+      "text": "The lack of norepinephrine causes the blood pressure to drop sharply when a person stands up.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Key symptom in DBH‐deficiency is profound orthostatic hypotension"
+        },
+        {
+          "src": "S3",
+          "quote": "DBH‐deficiency leads to undetectable levels of norepinephrine and epinephrine and increased levels of dopamine in the central and autonomous nervous system and peripheral organs"
+        },
+        {
+          "src": "S3",
+          "quote": "DBH‐deficiency leads to a selective and functional noradrenergic failure of a structurally normal sympathetic nervous system."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In early childhood (ages 1-4), most people start to have symptoms like dizziness and fainting when standing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Orthostatic complaints (mostly described as reduced standing time, lightheadedness, fainting spells, and exercise intolerance) started in early childhood (1‐4 years of age) in the majority of patients (n = 18)"
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Symptoms begin"
+    },
+    {
+      "text": "In adolescence, symptoms often become more severe.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Orthostatic symptoms became more severe during adolescence in 11 patients."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Symptoms worsen"
+    },
+    {
+      "text": "The median age for getting a diagnosis is 24 years, meaning many people wait a long time to find out what is wrong.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Median age of diagnosis of DBH‐deficiency was 24 years (range 13‐73, SD 13.5)."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients often present with nonspecific symptoms and long diagnostic delays are common."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Diagnosis"
+    }
+  ],
+  "body": [
+    {
+      "text": "The heart and blood vessels are affected by a large drop in blood pressure when standing, which can cause fainting.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Key symptom in DBH‐deficiency is profound orthostatic hypotension"
+        },
+        {
+          "src": "S3",
+          "quote": "Orthostatic complaints (mostly described as reduced standing time, lightheadedness, fainting spells, and exercise intolerance) started in early childhood (1‐4 years of age) in the majority of patients (n = 18)"
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Blood pressure"
+    },
+    {
+      "text": "The eyes often have drooping eyelids (ptosis).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Eyelid ptosis was present in 18 patients and was absent in two patients who did have a mild miosis."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyelids"
+    },
+    {
+      "text": "The kidneys may have reduced function, which is present in all patients in the Dutch study.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Impaired kidney function and anemia were present in all Dutch patients"
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney function"
+    },
+    {
+      "text": "The blood may show anemia (low red blood cells) and low magnesium levels.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Impaired kidney function and anemia were present in all Dutch patients, hypomagnesaemia in 5 out of 10."
+        }
+      ],
+      "part": "Blood",
+      "name": "Anemia and magnesium"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular checks of kidney function, blood counts, and electrolytes are recommended to monitor the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We think it is important that routine biochemical parameters including kidney function, hematological parameters, and electrolytes are regularly followed"
+        }
+      ],
+      "organ": "Kidneys, blood, and electrolytes",
+      "test": "Blood tests",
+      "who": "People with DBH deficiency",
+      "start": "After diagnosis",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is usually made by measuring chemicals called catecholamines in the blood. In this condition, norepinephrine and epinephrine are very low or missing, while dopamine is high.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In patients with a clinical suspicion of DBH‐deficiency, measurement of plasma catecholamines is the first ancillary diagnostic test."
+        },
+        {
+          "src": "S3",
+          "quote": "The pathognomonic metabolite profile shows undetectable levels of norepinephrine and epinephrine, and increased dopamine."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test can confirm the diagnosis by looking for changes in the DBH gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "To diagnose DBH‐deficiency, a clinical presentation with severe young‐onset orthostatic hypotension, undetectable levels of norepinephrine and epinephrine and increased levels of dopamine in plasma, and pathogenic variants in the DBH gene should be present."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis can be missed for a long time because the symptoms are not specific. Some people are first seen by doctors for anemia or low kidney function.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients often present with nonspecific symptoms and long diagnostic delays are common."
+        },
+        {
+          "src": "S3",
+          "quote": "Two patients first came under medical attention because of anemia, three patients because of decreased kidney function."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for other causes of low blood pressure on standing, such as pure autonomic failure or multiple system atrophy. The blood test showing high dopamine and low norepinephrine helps tell them apart.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The differential diagnosis of orthostatic hypotension varies from volume depletion and drug effects to primary autonomic failure. The latter includes a wide variety of neurological disorders, varying from pure autonomic failure, neurodegenerative disease (eg, multiple system atrophy)"
+        },
+        {
+          "src": "S3",
+          "quote": "The pathognomonic metabolite profile shows undetectable levels of norepinephrine and epinephrine, and increased dopamine."
+        }
+      ],
+      "name": "Other causes of low blood pressure"
+    },
+    {
+      "text": "A similar condition caused by changes in the CYB561 gene can look the same, but in that condition the dopamine level in the blood is normal.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Recently, a novel young onset cause of orthostatic hypotension caused by mutations in CYB561 was identified."
+        },
+        {
+          "src": "S3",
+          "quote": "Although clinically quite similar to DBH deficiency, this disorder is characterized by normal plasma dopamine in the presence of severely reduced levels of norepinephrine and epinephrine."
+        }
+      ],
+      "name": "CYB561-related orthostatic hypotension"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Droxidopa, also called L-DOPS, is a capsule you swallow. It works around a problem in the body's chemistry. This is a treatable condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Of utmost importance, DBH‐deficiency is a treatable disorder, in which the metabolic block can be bypassed by oral supplementation with L‐ threo‐ 3,4‐dihydroxyphenylserine (L‐DOPS/Droxidopa)"
+        },
+        {
+          "src": "S6",
+          "quote": "Droxidopa capsules indicated for the treatment of orthostatic dizziness, lightheadedness, or the “feeling that you are about to black out” in adult patients with symptomatic neurogenic orthostatic hypotension (nOH) caused by primary autonomic failure (Parkinson's disease [PD], multiple system atrophy, and pure autonomic failure), dopamine beta-hydroxylase deficiency, and non-diabetic autonomic neuropathy."
+        },
+        {
+          "src": "S6",
+          "quote": "Droxidopa therapy may cause or exacerbate supine hypertension in patients with nOH."
+        }
+      ],
+      "name": "Droxidopa (L-DOPS)",
+      "use": "To treat low blood pressure on standing",
+      "watch": "It can cause high blood pressure when lying down (supine hypertension).",
+      "standing": "Approved"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way. This means a person must have two changed copies of the DBH gene to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "With treatment, people can often return to work and do sports. One patient reported being able to work full-time and do sports after starting treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "a great and continuous improvement in overall functioning was reported by all patients, for example, becoming able to work‐full time and to do sports."
+        }
+      ],
+      "title": "Work and exercise"
+    },
+    {
+      "text": "Pregnancy is possible. One woman had a healthy baby by caesarean section. However, some women have had trouble getting pregnant, and breastfeeding has not been described.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "An uncomplicated caesarean section was performed from which the patient recovered well to be discharged home with a healthy baby."
+        },
+        {
+          "src": "S3",
+          "quote": "in the Dutch cohort three female patients had problems conceiving which might indicate that the rate of female fertility problems is increased before and during treatment with L‐DOPS."
+        },
+        {
+          "src": "S3",
+          "quote": "Another issue concerning reproduction is that successful lactation has not been described in patients with DBH‐deficiency"
+        }
+      ],
+      "title": "Pregnancy and family"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do I need to confirm the diagnosis?",
+        "Could my symptoms be caused by something else?",
+        "Should my family members be tested?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "How will we know if the medicine is working?",
+        "What side effects should I watch for?",
+        "How often will I need blood tests?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "Is it safe to exercise?",
+        "What should I do if I feel faint?",
+        "Can I have a baby?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully known why the kidneys are affected, or why the anemia and low magnesium do not always go away with treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The precise mechanism of anemia in DBH‐deficiency and why it does not resolve completely with treatment in most patients is unknown."
+        },
+        {
+          "src": "S3",
+          "quote": "The precise pathophysiology, clinical significance and optimal treatment strategy of hypomagnesaemia in patients with DBH‐deficiency needs further investigation."
+        },
+        {
+          "src": "S3",
+          "quote": "This might also explain why there is only partial improvement of kidney function after treatment is started, because dopamine levels remain evidently increased in most patients."
+        }
+      ]
+    },
+    {
+      "text": "It is not known why some women have trouble getting pregnant, though it may be related to the high levels of dopamine.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hypothetically both mechanisms (absence of norepinephrine and presence of high dopamine concentrations in oocytes) could lead to decreased fertility in DBH‐deficiency."
+        }
+      ]
+    }
+  ]
+}

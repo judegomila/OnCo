@@ -1,0 +1,632 @@
+{
+  "orpha": "548",
+  "slug": "leprosy",
+  "name": "Leprosy",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:548",
+      "url": "https://www.orpha.net/en/disease/detail/548",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Chen 2022: Leprosy: A Review of Epidemiology, Clinical Diagnosis, and Management",
+      "url": "https://doi.org/10.1155/2022/8652062",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Walker 2008: Leprosy type 1 (reversal) reactions and their management",
+      "url": "https://doi.org/10.47276/lr.79.4.372",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Wilder-Smith 2008: Nerve damage in leprosy and its management",
+      "url": "https://doi.org/10.1038/ncpneuro0941",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Lambert 2016: A Randomized Controlled Double Blind Trial of Ciclosporin versus Prednisolone in the Management of Leprosy Patients with New Type 1 Reaction, in Ethiopia",
+      "url": "https://doi.org/10.1371/journal.pntd.0004502",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Maymone 2020: Leprosy: Clinical aspects and diagnostic techniques",
+      "url": "https://doi.org/10.1016/j.jaad.2019.12.080",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Ploemacher 2020: Reservoirs and transmission routes of leprosy; A systematic review",
+      "url": "https://doi.org/10.1371/journal.pntd.0008276",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Pescarini 2018: Socioeconomic risk markers of leprosy in high-burden countries: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1371/journal.pntd.0006622",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Smith 2017: Multidrug therapy for leprosy: a game changer on the path to elimination",
+      "url": "https://doi.org/10.1016/s1473-3099(17)30418-8",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Fonseca 2017: The influence of innate and adaptative immune responses on the differential clinical outcomes of leprosy",
+      "url": "https://doi.org/10.1186/s40249-016-0229-3",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Alemu 2019: Position statement: LEPROSY: Diagnosis, treatment and follow-up",
+      "url": "https://doi.org/10.1111/jdv.15569",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Moet 2008: Effectiveness of single dose rifampicin in preventing leprosy in close contacts of patients with newly diagnosed leprosy: cluster randomised controlled trial",
+      "url": "https://doi.org/10.1136/bmj.39500.885752.be",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Authors 1996: Randomised controlled trial of single BCG, repeated BCG, or combined BCG and killed Mycobacterium leprae vaccine for prevention of leprosy and tuberculosis in Malawi. Karonga Prevention Trial Group",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8691924/",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Nery 2019: Socioeconomic determinants of leprosy new case detection in the 100 Million Brazilian Cohort: a population-based linkage study",
+      "url": "https://doi.org/10.1016/s2214-109x(19)30260-8",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Tsutsumi 2007: The quality of life, mental health, and perceived stigma of leprosy patients in Bangladesh",
+      "url": "https://doi.org/10.1016/j.socscimed.2007.02.014",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Anjayani 2014: Sensory improvement of leprosy peripheral neuropathy in patients treated with perineural injection of platelet-rich plasma",
+      "url": "https://doi.org/10.1111/ijd.12162",
+      "kind": "study"
+    },
+    "S35": {
+      "label": "NCT07515989: Accuracy of the Polymerase Chain Reaction of Ulnar Perineural Subcutaneous Aspirate Guided by Ultrasound for the Diagnosis and Monitoring of Leprosy Cure",
+      "url": "https://clinicaltrials.gov/study/NCT07515989",
+      "kind": "trial"
+    },
+    "S40": {
+      "label": "NCT07918573: Telacebec in Adults With Multibacillary Leprosy (TEBULA Leprosy Trial)",
+      "url": "https://clinicaltrials.gov/study/NCT07918573",
+      "kind": "trial"
+    },
+    "S41": {
+      "label": "NCT05243654: Efficacy and Tolerability of Adjunct Metformin for Multibacillary Leprosy",
+      "url": "https://clinicaltrials.gov/study/NCT05243654",
+      "kind": "trial"
+    },
+    "S42": {
+      "label": "FDA label: Dapsone",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0792169d-c6f9-4af0-93ae-b75d710c47a9",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Leprosy is an infectious disease caused by a germ that mainly affects the skin and the peripheral nervous system. It can cause peripheral neuropathy with potential long-term disability.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Leprosy is a neglected infectious disease caused by acid-fast bacillus Mycobacterium leprae . It primarily affects the skin and then progresses to a secondary stage, causing peripheral neuropathy with potential long-term disability along with stigma."
+      },
+      {
+        "src": "S10",
+        "quote": "They primarily target the skin and the peripheral nervous system."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Leprosy is a chronic infection caused by Mycobacterium leprae or Mycobacterium lepromatosis. The disease presents on a spectrum, with the specific form depending on the person's immune response to the germ. It primarily targets the skin and the peripheral nervous system, which can lead to long-term disability and stigma if not managed.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Leprosy is a chronic infectious disease caused by Mycobacterium leprae (M. leprae) and the more recently discovered Mycobacterium lepromatosis (M. lepromatosis). The two leprosy bacilli cause similar pathologic conditions. They primarily target the skin and the peripheral nervous system."
+        },
+        {
+          "src": "S14",
+          "quote": "Although leprosy affects the skin and peripheral nerves, it can present across a spectrum of clinical and histopathological forms that are strongly influenced by the immune response of the infected individuals."
+        },
+        {
+          "src": "S2",
+          "quote": "Leprosy is a neglected infectious disease caused by acid-fast bacillus Mycobacterium leprae . It primarily affects the skin and then progresses to a secondary stage, causing peripheral neuropathy with potential long-term disability along with stigma."
+        }
+      ]
+    },
+    {
+      "text": "The infection is most common in specific regions of the Americas, Asia, and Africa, though it can be found in over 140 countries. In Europe, most cases are imported, but it is no longer emphasized in medical curricula, which can lead to a delay in diagnosis. The disease is strongly associated with poverty and unfavorable economic circumstances.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Currently it is considered a Neglected Tropical Disease, being endemic in specific locations within countries of the Americas, Asia, and Africa, while in Europe it is only rarely reported."
+        },
+        {
+          "src": "S9",
+          "quote": "Leprosy, also known as Hansen's disease, is a curable infectious disease that remains endemic in >140 countries around the world."
+        },
+        {
+          "src": "S15",
+          "quote": "In Europe, most of the leprosy cases are imported. However, occasionally a case is diagnosed in one of the old endemic foci. Leprosy is often not suspected because it is no longer emphasized in the medical curricula."
+        },
+        {
+          "src": "S11",
+          "quote": "These findings point to a consistent relationship between leprosy and unfavorable economic circumstances and, thereby, underscore the pressing need of leprosy control policies to target socially vulnerable groups in high-burden countries."
+        }
+      ]
+    },
+    {
+      "text": "Deformity and disability result from nerve-function impairment. Nerve impairment is detectable long before it turns clinical. Early treatment is associated with good outcome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Leprosy is the most common treatable peripheral nerve disorder worldwide. Deformity and disability result from nerve-function impairment; however, early treatment is associated with good outcome."
+        },
+        {
+          "src": "S5",
+          "quote": "Recent research using nerve conduction and thermal threshold tests has identified that nerve impairment is detectable long before it turns clinical."
+        }
+      ]
+    },
+    {
+      "text": "Treatment involves multidrug therapy (MDT), which is a combination of antibiotics. A major complication is the occurrence of 'reactions,' which are immune-mediated episodes that can cause further nerve damage. These reactions can happen before, during, or after treatment and are a major cause of disability.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Therefore, in 1981, WHO recommended that all registered patients with leprosy should receive combination therapy with three antibiotics: rifampicin, clofazimine, and dapsone."
+        },
+        {
+          "src": "S14",
+          "quote": "Acute inflammatory episodes, known as leprosy reactions, are complications that may occur before, during or after treatment, and cause further neurological damages that can cause irreversible chronic disabilities."
+        },
+        {
+          "src": "S3",
+          "quote": "T1Rs are immunologically mediated episodes, localised in skin and nerves, which are a major cause of nerve function impairment."
+        }
+      ]
+    },
+    {
+      "text": "Transmission is not fully understood. While close contact with a person who has leprosy is a known risk factor, likely through infectious aerosols, the disease can also be acquired from other sources. In the Americas, the nine-banded armadillo is a natural host, and leprosy-like lesions have been found in red squirrels in the British Isles.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The transmission pathways of M. leprae are not fully understood. Solid evidence exists of an increased risk for individuals living in close contact with leprosy patients, most likely through infectious aerosols, created by coughing and sneezing, but possibly also through direct contact."
+        },
+        {
+          "src": "S10",
+          "quote": "In the Americas, the nine-banded armadillo (Dasypus novemcinctus) has been established as another natural host and reservoir of M. leprae."
+        },
+        {
+          "src": "S10",
+          "quote": "More recently, in red squirrels (Sciurus vulgaris) with leprosy-like lesions in the British Isles M. leprae and M. lepromatosis DNA was detected."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The most common sign is a problem with the nerves at the edges of the body.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Peripheral neuropathy: Very frequent (99-80%)."
+        }
+      ],
+      "value": "99-80%"
+    },
+    {
+      "text": "The disease can start at any age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "All ages"
+    },
+    {
+      "text": "The number of new cases worldwide is estimated to be between 1 and 9 per 100,000 people each year.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 / 100 000"
+    },
+    {
+      "text": "The disease is caused by more than one factor, including the person's genes and their environment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial."
+        }
+      ],
+      "value": "Multigenic/multifactorial"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "If muscle weakness appears while taking dapsone, it may be a complication of the drug. The label says dapsone should be withdrawn if muscle weakness appears.",
+      "evidence": [
+        {
+          "src": "S42",
+          "quote": "Nervous System Effects: Peripheral neuropathy is a definite but unusual complication of Dapsone therapy in non-leprosy patients. Motor loss is predominant. If muscle weakness appears, Dapsone should be withdrawn."
+        }
+      ],
+      "sign": "New muscle weakness while on dapsone"
+    }
+  ],
+  "how": [
+    {
+      "text": "People who live very close to someone with leprosy are more likely to catch it. This is most likely from tiny droplets in the air when the person coughs or sneezes. It may also happen from direct touch.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Solid evidence exists of an increased risk for individuals living in close contact with leprosy patients, most likely through infectious aerosols, created by coughing and sneezing, but possibly also through direct contact."
+        }
+      ]
+    },
+    {
+      "text": "The germ targets the skin and the peripheral nervous system, which are the main parts of the body it affects.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "They primarily target the skin and the peripheral nervous system."
+        }
+      ]
+    },
+    {
+      "text": "Leprosy can look very different from person to person. The type of illness depends strongly on how the person's immune system reacts to the infection.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Although leprosy affects the skin and peripheral nerves, it can present across a spectrum of clinical and histopathological forms that are strongly influenced by the immune response of the infected individuals."
+        }
+      ]
+    },
+    {
+      "text": "The infection usually starts in the skin. It can then move on to a second stage. This stage can damage the nerves outside the brain and spine. This can cause long-term disability.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It primarily affects the skin and then progresses to a secondary stage, causing peripheral neuropathy with potential long-term disability along with stigma."
+        }
+      ]
+    },
+    {
+      "text": "If the nerve damage is not treated early, it can lead to long-term disability and deformity.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Deformity and disability result from nerve-function impairment; however, early treatment is associated with good outcome."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The disease can start at any age, from childhood to old age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin is a primary target, and signs can include thickened skin, reduced sweating, and sparse body hair.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "They primarily target the skin and the peripheral nervous system."
+        },
+        {
+          "src": "S1",
+          "quote": "Hyperkeratosis: Frequent (79-30%). Hypohidrosis: Frequent (79-30%). Sparse body hair: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The peripheral nervous system is a primary target. Signs can include peripheral neuropathy, paresthesia, and impaired temperature sensation.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "They primarily target the skin and the peripheral nervous system."
+        },
+        {
+          "src": "S1",
+          "quote": "Peripheral neuropathy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Paresthesia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Impaired temperature sensition: Frequent (79-30%)."
+        }
+      ],
+      "part": "Nerves",
+      "name": "Nerves"
+    },
+    {
+      "text": "The eyes can be affected, leading to a decreased sensation in the cornea, ulcers, and in rare cases, glaucoma or blindness.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Decreased corneal sensation: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Corneal ulceration: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Glaucoma: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Blindness: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often delayed because the disease is no longer emphasized in medical training, leading to a 'harmful doctor's delay.'",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Leprosy is often not suspected because it is no longer emphasized in the medical curricula. Attention shifted from leprosy to tuberculosis and human immunodeficiency virus infections in the late 20th century, whereby the WHO leprosy programme was toned down in the conviction that leprosy was all but eliminated. The result of unawareness is a harmful doctor's delay."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis is primarily clinical and epidemiological, but it can be supported by laboratory methods such as a skin biopsy or a test for the germ in a skin sample.",
+      "evidence": [
+        {
+          "src": "S35",
+          "quote": "The diagnosis of leprosy is primarily clinical and epidemiological, supported by laboratory methods such as bacilloscopy and biopsy; however, these tests have limited sensitivity, particularly due to the bacillus' tropism for peripheral nerve structures."
+        }
+      ]
+    },
+    {
+      "text": "Nerve impairment can be detected long before it becomes obvious on a physical exam using tests like nerve conduction studies and thermal threshold tests.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Recent research using nerve conduction and thermal threshold tests has identified that nerve impairment is detectable long before it turns clinical."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "In 1981, the World Health Organization said all registered leprosy patients should get a mix of three antibiotics. These are rifampicin, clofazimine, and dapsone.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Therefore, in 1981, WHO recommended that all registered patients with leprosy should receive combination therapy with three antibiotics: rifampicin, clofazimine, and dapsone."
+        }
+      ],
+      "name": "Multidrug therapy (MDT)",
+      "use": "To treat leprosy.",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Dapsone is used for all forms of leprosy except for cases of proven Dapsone resistance.",
+      "evidence": [
+        {
+          "src": "S42",
+          "quote": "INDICATIONS AND USAGE Dermatitis herpetiformis: (D.H.) Leprosy: All forms of leprosy except for cases of proven Dapsone resistance."
+        }
+      ],
+      "name": "Dapsone",
+      "use": "To treat all forms of leprosy except for cases of proven resistance.",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "The usual treatment for Type 1 reactions is a steroid taken by mouth. There is no agreement on the dose or how long to take it. This is because there is not enough data.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The accepted treatment of T1Rs is with oral corticosteroids but there is no consensus about the dose or duration of treatment due to the lack of data."
+        }
+      ],
+      "name": "Oral corticosteroids (e.g., prednisolone)",
+      "use": "To treat Type 1 reactions.",
+      "watch": "There is no consensus about the dose or duration of treatment.",
+      "standing": "In use"
+    },
+    {
+      "text": "Ciclosporin has been looked at as a safe second-choice drug. It is for people with Type 1 reactions who are not getting better on prednisolone, or who have side effects from prednisolone.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Ciclosporin could be a safe alternative second-line drug for patients with T1R who are not improving with prednisolone or are experiencing adverse events related to prednisolone."
+        }
+      ],
+      "name": "Ciclosporin",
+      "use": "As a second-line treatment for Type 1 reactions.",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "A single dose of rifampicin given to people in close contact with newly diagnosed leprosy patients works. It prevents clinical leprosy developing at two years.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "A single dose of rifampicin given to contacts of patients with newly diagnosed leprosy is effective at preventing the development of clinical leprosy at two years."
+        }
+      ],
+      "name": "Single-dose rifampicin (for prophylaxis)",
+      "use": "To prevent leprosy in close contacts of a person with the disease.",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In a group where one BCG vaccine gives 50% or more protection against leprosy, a second vaccine can add useful protection against leprosy. It does not give any protection against tuberculosis.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "In a population in which a single BCG vaccination affords 50% or more protection against leprosy, but none against tuberculosis, a second vaccination can add appreciably to the protection against leprosy, without providing any protection against tuberculosis."
+        }
+      ],
+      "name": "BCG vaccination",
+      "use": "To provide protection against leprosy.",
+      "watch": "It does not provide protection against tuberculosis.",
+      "standing": "In use"
+    },
+    {
+      "text": "Perineural injection of platelet-rich plasma (PRP) is a treatment that has been studied for leprosy peripheral neuropathy. A small trial showed it could improve skin sensibility.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "This study shows that perineural PRP injection could promote improvement of peripheral neuropathy sensibility in patients with leprosy. More research is needed to better determine the effects of PRP in nerve regeneration."
+        }
+      ],
+      "name": "Perineural injection of platelet-rich plasma (PRP)",
+      "use": "To improve sensibility in leprosy peripheral neuropathy.",
+      "watch": "More research is needed to better determine its effects.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Telacebec is a medicine being studied in a trial to see if it can be used in a short-course treatment for multibacillary leprosy.",
+      "evidence": [
+        {
+          "src": "S40",
+          "quote": "The goal of this clinical trail is to evaluate whether short-course telacebec-based regimens can induce rapid and measurable reductions in M. leprae viability, potentially establishing the foundation for future shorter, safer, and simplified therapeutic strategies for MB leprosy."
+        }
+      ],
+      "name": "Telacebec",
+      "use": "To be studied as part of a short-course treatment for multibacillary leprosy.",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Metformin is being studied to see if adding it to standard multidrug therapy can help reduce leprosy reactions and nerve damage.",
+      "evidence": [
+        {
+          "src": "S41",
+          "quote": "The main research question is whether adjunctive metformin, combined with MDT, will improve the clinical outcomes of patients with multibacillary leprosy by mitigating leprosy reactions, thereby reducing nerve damage and corticosteroid use and its associated morbidity."
+        }
+      ],
+      "name": "Metformin",
+      "use": "To be studied as an addition to standard treatment to reduce reactions and nerve damage.",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance of leprosy is described as multigenic and multifactorial, meaning it is influenced by more than one gene and by environmental factors. It is not a simple inherited condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial."
+        }
+      ],
+      "q": "How is leprosy inherited?"
+    },
+    {
+      "text": "Living in close contact with a person who has leprosy is a risk factor for developing the disease. Household contacts have a higher risk than non-contacts.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "additionally, in pooled estimates, leprosy was associated with being male (rr = 1.33, 95% ci = 1.06-1.67), performing manual labor (rr = 2.15, 95% ci = 0.97-4.74), suffering from food shortage in the past (rr = 1.39, 95% ci = 1.05-1.85), being a household contact of a leprosy patient (rr = 3.40, 95% ci = 2.24-5.18), and living in a crowded household (≥5 per household) (rr = 1.38, 95% ci = 1.14-1.6"
+        }
+      ],
+      "q": "What is the risk for family members?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with leprosy often experience a lower quality of life and worse mental health compared to the general population. Perceived stigma is a major factor that contributes to this.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "QOL and general mental health scores of leprosy patients were worse than those of the general population. Multiple regression analysis revealed that factors potentially contributing to the deteriorated QOL of leprosy patients were the presence of perceived stigma, fewer years of education, the presence of deformities, and a lower annual income. Perceived stigma showed the greatest association with adverse QOL."
+        }
+      ],
+      "title": "Mental health and stigma"
+    },
+    {
+      "text": "In the poorest half of the Brazilian population, the most deprived people have the highest risk of leprosy. These results show a steady link between leprosy and poor economic conditions.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Within the poorest half of the Brazilian population, the most deprived individuals have the greatest risk of leprosy."
+        },
+        {
+          "src": "S11",
+          "quote": "These findings point to a consistent relationship between leprosy and unfavorable economic circumstances and, thereby, underscore the pressing need of leprosy control policies to target socially vulnerable groups in high-burden countries."
+        }
+      ],
+      "title": "Socioeconomic factors"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What form of leprosy do I have, and how does that affect my treatment?",
+        "How will my nerve function be monitored, and how often will I need these checks?",
+        "What are the signs of a 'reaction,' and what should I do if I think I'm having one?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the possible side effects of my medicines, and what should I watch for?",
+        "How can I protect my hands and feet from injury while I have numbness?",
+        "What can I do to manage the stigma and its effect on my mental health?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "How long will I need to be monitored for reactions after I finish my treatment?",
+        "What are the long-term effects of the nerve damage I've had, and what can be done to help?",
+        "How can I protect my family members from getting leprosy?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The reason for the uneven distribution of the disease in specific 'endemic pockets' within a country is still largely unexplained.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The reason for a spatial inequality in the prevalence of leprosy in so-called endemic pockets within a country is still largely unexplained."
+        }
+      ]
+    },
+    {
+      "text": "There is no consensus about the best dose or duration of steroid treatment for Type 1 reactions due to a lack of data.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The accepted treatment of T1Rs is with oral corticosteroids but there is no consensus about the dose or duration of treatment due to the lack of data."
+        }
+      ]
+    }
+  ]
+}

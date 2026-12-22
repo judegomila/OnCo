@@ -1,0 +1,346 @@
+{
+  "orpha": "615970",
+  "slug": "chronic-intervillositis-of-unknown-etiology",
+  "name": "Chronic intervillositis of unknown etiology",
+  "synonyms": [
+    "CIUE"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:615970",
+      "url": "https://www.orpha.net/en/disease/detail/615970",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bos 2018: Towards standardized criteria for diagnosing chronic intervillositis of unknown etiology: A systematic review",
+      "url": "https://doi.org/10.1016/j.placenta.2017.11.012",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Simula 2024: Reproductive and treatment outcomes in chronic intervillositis of unknown etiology: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1016/j.jri.2024.104285",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Wu 2026: Recurrent Pregnancy Loss and Adverse Outcomes in Chronic Intervillositis of Unknown Etiology: A Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.1111/jog.70195",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Hannoun 2026: Immune tolerance breakdown in pregnancy: transplantation parallels in chronic intervillositis and villitis of unknown etiology",
+      "url": "https://doi.org/10.1016/j.ajog.2025.09.032",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Fayek 2025: Chronic intervillositis of unknown etiology in patients with recurrent pregnancy loss: Impact on reproductive outcomes, treatment efficacy, and recurrence rates",
+      "url": "https://doi.org/10.1016/j.placenta.2025.03.009",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Chronic intervillositis of unknown etiology is a rare inflammatory condition of the placenta. It is linked to pregnancy problems such as miscarriage, slow fetal growth, and preterm birth, and it can return in later pregnancies.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Chronic Intervillositis of Unknown Etiology (CIUE) is a rare idiopathic inflammatory disorder of the placenta."
+      },
+      {
+        "src": "S2",
+        "quote": "Clinically, CIUE is associated with poor pregnancy outcome (e.g., impaired fetal growth, preterm birth, fetal death) and high risk of recurrence in subsequent pregnancies."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "CIUE is a rare placental condition where inflammatory cells collect in the spaces between the placental villi. The exact cause is not known, but research suggests it may involve a breakdown in the immune tolerance that normally protects the pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Chronic intervillositis of unknown etiology (CIUE) is a poorly understood, relatively rare condition characterized histologically by the intervillous infiltration of mononuclear cells in the placenta."
+        },
+        {
+          "src": "S5",
+          "quote": "These findings strongly suggest that intervillositis and villitis represent manifestations of maternal immune rejection, emphasizing the need for targeted immunomodulatory approaches."
+        }
+      ]
+    },
+    {
+      "text": "Pregnancies affected by CIUE have a higher chance of complications. Systematic reviews report live birth rates around 53%, with significant rates of miscarriage and fetal growth restriction. The condition also tends to recur in subsequent pregnancies.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Our findings confirm that CIUE is a rare condition (0.7 %). CIUE is associated with decreased live birth rates (53 %), increased recurrent pregnancy loss (23 %), fetal loss beyond 22 weeks gestation (25 %), a higher prevalence of autoimmune diseases (14 %), and a recurrence rate of 30 % in subsequent pregnancies."
+        },
+        {
+          "src": "S4",
+          "quote": "The pooled prevalence of RPL was 37.3%, while live birth, CIUE recurrence, intrauterine growth restriction, and perinatal death were 52.6%, 39.6%, 64.1%, and 13.7%, respectively."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is made by examining the placenta under a microscope. Because definitions have varied, researchers are reviewing published definitions to clearly define the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Chronic intervillositis of unknown etiology (CIUE) is a poorly understood, relatively rare condition characterized histologically by the intervillous infiltration of mononuclear cells in the placenta."
+        },
+        {
+          "src": "S2",
+          "quote": "Because CIUE is not defined consistently, it is essential to clearly define this condition. We therefore review the published definitions of CIUE."
+        }
+      ]
+    },
+    {
+      "text": "In the small group of women with CIUE who were treated, the number of babies born alive did not clearly go up. Because so few people took part, the results need to be read carefully. In one study, treated women were more likely to have a live birth or a pregnancy that was still going at 24 months.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "No significant improvement in live birth rate was observed among treated CIUE patients; however, caution is warranted when interpreting these findings due to the limited sample size."
+        },
+        {
+          "src": "S6",
+          "quote": "CIUE-treated patients had higher odds of achieving live birth or ongoing pregnancy after 24 months (P = 0.0491). CIUE recurred in 21.7 % of patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Our findings confirm that CIUE is a rare condition (0.7 %)."
+        }
+      ],
+      "value": "0.7%"
+    },
+    {
+      "text": "Live birth rate in affected pregnancies",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CIUE is associated with decreased live birth rates (53 %)"
+        }
+      ],
+      "value": "53%"
+    },
+    {
+      "text": "Chance of recurrence in a later pregnancy",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CIUE is closely associated with pregnancy loss, fetal growth restriction, and perinatal death and is characterized by a high recurrence rate of approximately 40% in subsequent pregnancies"
+        }
+      ],
+      "value": "Approximately 40%"
+    },
+    {
+      "text": "Rate of intrauterine growth restriction",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The pooled prevalence of RPL was 37.3%, while live birth, CIUE recurrence, intrauterine growth restriction, and perinatal death were 52.6%, 39.6%, 64.1%, and 13.7%, respectively."
+        }
+      ],
+      "value": "64.1%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause is unknown, but it is thought to involve a failure of the immune system to tolerate the pregnancy, similar to how the body might reject a transplanted organ.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "These findings strongly suggest that intervillositis and villitis represent manifestations of maternal immune rejection, emphasizing the need for targeted immunomodulatory approaches."
+        }
+      ]
+    },
+    {
+      "text": "Inflammatory cells, particularly T cells, move into the spaces between the placental villi.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Chronic intervillositis and villitis share key histopathological features with T cell-mediated rejection and antibody-mediated rejection, including the infiltration of maternal cytotoxic T cells"
+        }
+      ]
+    },
+    {
+      "text": "CIUE is linked to problems in pregnancy. These can include the baby growing slowly, being born too early, or the baby dying.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinically, CIUE is associated with poor pregnancy outcome (e.g., impaired fetal growth, preterm birth, fetal death)"
+        }
+      ]
+    },
+    {
+      "text": "The result can be slow fetal growth, or pregnancy loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Miscarriage occurred in 24% of cases, with approximately half of these miscarriages defined as late. Impaired growth was commonly observed, 32.4% of pregnancies reached term, and the live birth rate was 54.9%."
+        }
+      ]
+    }
+  ],
+  "ages": [],
+  "body": [
+    {
+      "text": "CIUE is a rare and not fully understood condition. Under a microscope, the placenta shows a build-up of a type of white blood cell in the spaces between its tiny blood vessels.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Chronic intervillositis of unknown etiology (CIUE) is a poorly understood, relatively rare condition characterized histologically by the intervillous infiltration of mononuclear cells in the placenta."
+        }
+      ],
+      "part": "Placenta",
+      "name": "Placenta"
+    },
+    {
+      "text": "The condition is associated with decreased live birth rates, increased recurrent pregnancy loss, and fetal loss beyond 22 weeks gestation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CIUE is associated with decreased live birth rates (53 %), increased recurrent pregnancy loss (23 %), fetal loss beyond 22 weeks gestation (25 %), a higher prevalence of autoimmune diseases (14 %), and a recurrence rate of 30 % in subsequent pregnancies."
+        }
+      ],
+      "part": "Pregnancy",
+      "name": "Pregnancy"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "CIUE is a rare and not fully understood condition. Under a microscope, the placenta shows a build-up of a type of white blood cell in the spaces between its tiny blood vessels.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Chronic intervillositis of unknown etiology (CIUE) is a poorly understood, relatively rare condition characterized histologically by the intervillous infiltration of mononuclear cells in the placenta."
+        }
+      ]
+    },
+    {
+      "text": "There is no single agreed way to define CIUE, so it is important to be clear about what the condition is. Researchers have looked at the definitions that have been published.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Because CIUE is not defined consistently, it is essential to clearly define this condition. We therefore review the published definitions of CIUE."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "CIUE and villitis of unknown etiology have similar features under the microscope. These include certain immune cells from the mother moving into the placenta, and a marker called C4d sticking to the tiny blood vessels in the placenta.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Chronic intervillositis and villitis share key histopathological features with T cell-mediated rejection and antibody-mediated rejection, including the infiltration of maternal cytotoxic T cells, the presence of donor-specific antihuman leukocyte antigen antibodies, and the deposition of complement component C4d in the placental microvasculature."
+        }
+      ],
+      "name": "Villitis of unknown etiology"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "CIUE does not follow a simple pattern of being passed from parent to child. It can come back in later pregnancies, which shows why it matters for care.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S2",
+          "quote": "The high recurrence rate (25.1%) of the intervillous infiltrates in subsequent pregnancies underscores the clinical relevance of CIUE"
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "For women who have had CIUE before, a tailored plan of checks may help with managing the pregnancy and giving advice.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Early pathological recognition and individualized surveillance may improve pregnancy management and counseling."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the recurrence rate of CIUE?",
+      "a": {
+        "text": "One systematic review found a recurrence rate of 25.1%.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "The high recurrence rate (25.1%) of the intervillous infiltrates in subsequent pregnancies underscores the clinical relevance of CIUE"
+          }
+        ]
+      },
+      "b": {
+        "text": "Another meta-analysis found a recurrence rate of approximately 40%.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "CIUE is closely associated with pregnancy loss, fetal growth restriction, and perinatal death and is characterized by a high recurrence rate of approximately 40% in subsequent pregnancies"
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Before a future pregnancy",
+      "qs": [
+        "What is the chance of CIUE coming back in my next pregnancy?",
+        "What kind of monitoring will I need during the pregnancy?",
+        "Are there any treatments that might help prevent problems?"
+      ]
+    },
+    {
+      "when": "During a pregnancy",
+      "qs": [
+        "How often will I need ultrasound scans to check the baby's growth?",
+        "What signs should I watch for that might mean the pregnancy is in trouble?",
+        "Who should I contact if I have concerns during the pregnancy?"
+      ]
+    },
+    {
+      "when": "After a pregnancy affected by CIUE",
+      "qs": [
+        "What does the placenta report say about the inflammation?",
+        "How will this affect my chances in a future pregnancy?",
+        "Can I get a referral to a specialist in placental conditions?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of CIUE is not known. It is called 'of unknown etiology' because researchers have not yet identified a single cause.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Chronic intervillositis of unknown etiology (CIUE) is a poorly understood, relatively rare condition characterized histologically by the intervillous infiltration of mononuclear cells in the placenta."
+        }
+      ]
+    },
+    {
+      "text": "In the small group of women with CIUE who were treated, the number of babies born alive did not clearly go up. Because so few people took part, the results need to be read carefully.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "No significant improvement in live birth rate was observed among treated CIUE patients; however, caution is warranted when interpreting these findings due to the limited sample size."
+        }
+      ]
+    }
+  ]
+}

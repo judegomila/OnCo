@@ -1,0 +1,535 @@
+{
+  "orpha": "31826",
+  "slug": "ethylene-glycol-poisoning",
+  "name": "Ethylene glycol poisoning",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:31826",
+      "url": "https://www.orpha.net/en/disease/detail/31826",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Barceloux 1999: American Academy of Clinical Toxicology Practice Guidelines on the Treatment of Ethylene Glycol Poisoning. Ad Hoc Committee",
+      "url": "https://doi.org/10.1081/clt-100102445",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Brent 2001: Current management of ethylene glycol poisoning",
+      "url": "https://doi.org/10.2165/00003495-200161070-00006",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Ghannoum 2023: Extracorporeal treatment for ethylene glycol poisoning: systematic review and recommendations from the EXTRIP workgroup",
+      "url": "https://doi.org/10.1186/s13054-022-04227-2",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Singh 2016: Ethylene Glycol Poisoning: An Unusual Cause of Altered Mental Status and the Lessons Learned from Management of the Disease in the Acute Setting",
+      "url": "https://doi.org/10.1155/2016/9157393",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Beaulieu 2022: Treating ethylene glycol poisoning with alcohol dehydrogenase inhibition, but without extracorporeal treatments: a systematic review",
+      "url": "https://doi.org/10.1080/15563650.2022.2049810",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Wang 2023: Kidney outcomes after methanol and ethylene glycol poisoning: a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1080/15563650.2023.2200547",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Ethylene glycol poisoning is caused by taking in antifreeze or similar products. The liquid itself is not very harmful, but the body turns it into toxic chemicals that can damage the kidneys and cause severe acid in the blood.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Ethylene glycol, a common antifreeze, coolant and industrial solvent, is responsible for many instances of accidental and intentional poisoning annually."
+      },
+      {
+        "src": "S4",
+        "quote": "EG itself has minimal toxicity, but its metabolites are responsible for most of the clinical effects; glycolate contributes to the acidemia, while deposition of calcium oxalate crystals in tissues causes AKI and neurological complications."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Ethylene glycol is a small, water-soluble liquid found in antifreeze and industrial products. It is quickly absorbed from the gut and distributed throughout the body's water. The liver enzyme alcohol dehydrogenase converts it into glycolaldehyde, then glycolate, and finally oxalate. It is these breakdown products, not the original liquid, that cause the dangerous acidosis and kidney injury.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "EG, like other alcohols, is a small water-soluble molecule that is quickly and completely absorbed in the gastrointestinal tract."
+        },
+        {
+          "src": "S4",
+          "quote": "One third of absorbed EG is eliminated unchanged in urine while two-thirds are oxidized in the liver by the enzyme alcohol dehydrogenase (ADH) to glycolaldehyde, which is then rapidly converted to glycolate by aldehyde dehydrogenase."
+        },
+        {
+          "src": "S4",
+          "quote": "Glycolate is converted to glyoxylate by glycolate oxidase which is the rate-limiting step. Glyoxylate is later metabolized by various pathways to oxalate and non-toxic products such as glycine and α-hydroxy-β-ketoadipate."
+        },
+        {
+          "src": "S3",
+          "quote": "While ethylene glycol itself causes intoxication, the accumulation of toxic metabolites is responsible for the potentially fatal acidosis and renal failure, which characterises ethylene glycol poisoning."
+        }
+      ]
+    },
+    {
+      "text": "The clinical picture usually develops in stages. The first hours mimic alcohol intoxication with drowsiness and unsteady walking. After a latent period of about 3 to 6 hours, the blood becomes dangerously acidic. This is followed by potential damage to the brain and kidneys. Kidney injury occurs in 30 to 70 percent of cases and is a strong marker of how severe the poisoning is.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The initial clinical manifestations of EG poisoning mimic those of ethanol ingestion, namely inebriation and ataxia."
+        },
+        {
+          "src": "S4",
+          "quote": "As EG is metabolized, metabolic acidemia appears after a latent period of approximately 3–6 h after ingestion."
+        },
+        {
+          "src": "S4",
+          "quote": "Thereafter, progressive neurotoxicity (coma, cerebral edema, cranial nerve palsies, and seizures), cardiotoxicity (tachycardia with hypertension or hypotension), respiratory distress, and AKI occur."
+        },
+        {
+          "src": "S4",
+          "quote": "The incidence of AKI varies between 30 and 70%."
+        },
+        {
+          "src": "S4",
+          "quote": "The development of AKI is closely correlated with other outcomes including death, as AKI is a marker of metabolite-mediated organ injury, and it delays kidney excretion of EG."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often difficult because specific blood tests for ethylene glycol are not always available. Doctors must rely on a combination of clinical signs and indirect blood tests, such as a high anion gap, a high osmolal gap, and a mismatch between different types of lactate measurements. Urine crystals can also provide a clue, though they are a late and non-specific finding.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "As methods of direct measurement of ethylene glycol are often not readily available, it is important to have a high degree of suspicion based on these indirect laboratory findings."
+        },
+        {
+          "src": "S5",
+          "quote": "clinicians often rely on clinical presentation and findings on blood tests, such as a severe and unexplained anion gap metabolic acidosis with an osmolar gap, to make the diagnosis."
+        },
+        {
+          "src": "S5",
+          "quote": "This lactate gap, if present, can be exploited for diagnosis of ethylene glycol intoxication, even in late presentations, as well as for monitoring for clearance of metabolites."
+        },
+        {
+          "src": "S5",
+          "quote": "Finally, another clue in favor of ethylene glycol ingestion is the appearance of calcium oxalate crystals in the urine and concurrent development of hypocalcemia, presumed to be due to the precipitation of calcium oxalate. However, the finding of crystalluria may not be initially present and may take different forms. The classic dihydrate envelope-shaped crystals are only present at high concentrations of calcium oxalate, with the monohydrate needle-shaped crystals being more common and easily confused with hippurate. It is therefore a late and nonspecific finding."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on stopping the body from making more toxic chemicals and removing what is already there. Fomepizole is the preferred medicine as it blocks the enzyme that creates the toxins. Ethanol can also be used but requires careful monitoring. Hemodialysis is used to clean the blood in severe cases, particularly when the blood is very acidic or the kidneys are failing. Early treatment is vital to prevent permanent damage.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fomepizole (4-methylpyrazole, 4-MP, Antizol) is a potent inhibitor of alcohol dehydrogenase that was approved recently by the US Food and Drug Administration (FDA) for the treatment of ethylene glycol poisoning."
+        },
+        {
+          "src": "S4",
+          "quote": "Fomepizole was approved in the USA in the late 1990s and has largely replaced ethanol as the antidote of choice for EG poisoning in many countries."
+        },
+        {
+          "src": "S3",
+          "quote": "However, ethanol therapy is complicated by its own inherent toxicity, and the need to carefully monitor serum ethanol concentrations and adjust the rate of administration."
+        },
+        {
+          "src": "S5",
+          "quote": "Hemodialysis is indicated if there is severe acidosis, ethylene glycol levels >50 mg/dL, or evidence of end-organ damage, that is, renal failure."
+        },
+        {
+          "src": "S5",
+          "quote": "Prevention of sequelae of ethylene glycol intoxication is dependent upon early identification and intervention in order to minimize the production of its toxic metabolites."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most people who swallow ethylene glycol do so by accident, often children or animals, or by people looking for a substitute for alcohol.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Odorless, colorless, and sweet in taste, it is most commonly ingested by children, animals, and those seeking a substitute for ethanol but has also been reported in cases of homicide and suicide."
+        }
+      ],
+      "value": "Accidental and intentional"
+    },
+    {
+      "text": "The liquid itself is not very toxic, but the chemicals the body makes from it are what cause the severe acidosis and kidney failure.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "EG itself has minimal toxicity, but its metabolites are responsible for most of the clinical effects; glycolate contributes to the acidemia, while deposition of calcium oxalate crystals in tissues causes AKI and neurological complications."
+        }
+      ],
+      "value": "Metabolites are toxic"
+    },
+    {
+      "text": "Kidney injury affects between 30 and 70 percent of people who are poisoned.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The incidence of AKI varies between 30 and 70%."
+        }
+      ],
+      "value": "30-70%"
+    },
+    {
+      "text": "With modern treatment, the chance of dying from this poisoning has dropped significantly, falling from over 80 percent before 1960 to under 10 percent today.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The mortality exceeded 80% prior to 1960 and decreased to 30–40% in the 1970s and 1980s. This trend has continued to improve during the 1990s with mortality declining to < 10% today."
+        }
+      ],
+      "value": "< 10% today"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The person swallows ethylene glycol, often from antifreeze. It is quickly absorbed into the blood from the stomach and gut.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "EG, like other alcohols, is a small water-soluble molecule that is quickly and completely absorbed in the gastrointestinal tract."
+        },
+        {
+          "src": "S3",
+          "quote": "Ethylene glycol, a common antifreeze, coolant and industrial solvent, is responsible for many instances of accidental and intentional poisoning annually."
+        }
+      ]
+    },
+    {
+      "text": "The liver uses an enzyme called alcohol dehydrogenase to break the liquid down into smaller chemicals called metabolites.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "One third of absorbed EG is eliminated unchanged in urine while two-thirds are oxidized in the liver by the enzyme alcohol dehydrogenase (ADH) to glycolaldehyde, which is then rapidly converted to glycolate by aldehyde dehydrogenase."
+        }
+      ]
+    },
+    {
+      "text": "The chemicals formed from the liquid can make the blood acidic. The liquid itself can cause a drunk feeling and unsteady walking.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The initial clinical manifestations of EG poisoning mimic those of ethanol ingestion, namely inebriation and ataxia."
+        },
+        {
+          "src": "S4",
+          "quote": "glycolate contributes to the acidemia"
+        }
+      ]
+    },
+    {
+      "text": "The crystals formed from the chemicals damage the kidneys and can affect the brain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "deposition of calcium oxalate crystals in tissues causes AKI and neurological complications."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "This condition can happen at any age, from babies to older adults.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Any age"
+    }
+  ],
+  "body": [
+    {
+      "text": "The kidneys can be damaged. The crystals formed from the chemicals can cause the kidneys to stop working, a condition called acute kidney injury.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "deposition of calcium oxalate crystals in tissues causes AKI and neurological complications."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "The brain can be affected, leading to a coma. Some people may have nerve palsies or seizures.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "progressive neurotoxicity (coma, cerebral edema, cranial nerve palsies, and seizures)"
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "The heart may beat too fast or the blood pressure may become unstable. The lungs can also be affected, causing breathing difficulties.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "cardiotoxicity (tachycardia with hypertension or hypotension), respiratory distress"
+        }
+      ],
+      "part": "Heart and lungs",
+      "name": "Heart and lungs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors look for a history of swallowing the liquid and check for a high anion gap in the blood. A specific blood test for ethylene glycol can identify it, but this test is not always available.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Diagnosis is made based on known or suspected ingestion in the appropriate clinical setting, with laboratory evaluation playing a key role."
+        },
+        {
+          "src": "S5",
+          "quote": "While there are tests to specifically identify ethylene glycol in the serum, they may not be readily available and are not without their limitations."
+        },
+        {
+          "src": "S5",
+          "quote": "clinicians often rely on clinical presentation and findings on blood tests, such as a severe and unexplained anion gap metabolic acidosis with an osmolar gap, to make the diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The early symptoms of feeling drunk and unsteady are very similar to alcohol intoxication. This can lead to a delay in diagnosis, especially in older people who are confused.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The initial clinical manifestations of EG poisoning mimic those of ethanol ingestion, namely inebriation and ataxia."
+        },
+        {
+          "src": "S5",
+          "quote": "diagnosis is often delayed, especially in elderly patients presenting with altered mental status."
+        }
+      ],
+      "name": "Alcohol intoxication"
+    },
+    {
+      "text": "The severe acidosis can look like other serious conditions such as bowel problems or seizures. In those other conditions, the lactate level is usually very high.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The profound high anion gap metabolic acidosis seen with ethylene glycol and/or methanol intoxication is seen in few other conditions, and, of those conditions, most also present with severely elevated lactic acid levels, such as bowel ischemia or status epilepticus."
+        }
+      ],
+      "name": "Other causes of acidosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Fomepizole is a medicine that stops the body from turning ethylene glycol into toxic chemicals. It is the preferred treatment because it is easy to give and has fewer side effects than ethanol.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fomepizole (4-methylpyrazole, 4-MP, Antizol) is a potent inhibitor of alcohol dehydrogenase that was approved recently by the US Food and Drug Administration (FDA) for the treatment of ethylene glycol poisoning."
+        },
+        {
+          "src": "S5",
+          "quote": "Fomepizole is preferred due to easier dosing and decreased side effects."
+        },
+        {
+          "src": "S4",
+          "quote": "Both ethanol and fomepizole are extensively removed by ECTR. If the dose of either of these antidotes is not increased during the ECTR session, a risk of inadequate inhibition of EG metabolism during ECTR exists."
+        }
+      ],
+      "name": "Fomepizole",
+      "use": "To stop the body making toxic chemicals",
+      "watch": "It can be removed from the blood by dialysis, so the dose may need to be changed if dialysis is used.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Ethanol is an older treatment. It is not approved for this use in the US but is still used in some places. It requires careful monitoring of blood levels to make sure it is safe and effective.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although ethanol is the traditional antidote for ethylene glycol poisoning, it has not been studied prospectively. Furthermore, the FDA has not approved the use of ethanol for this purpose."
+        },
+        {
+          "src": "S3",
+          "quote": "ethanol therapy is complicated by its own inherent toxicity, and the need to carefully monitor serum ethanol concentrations and adjust the rate of administration."
+        }
+      ],
+      "name": "Ethanol",
+      "use": "To stop the body making toxic chemicals",
+      "watch": "It can cause its own toxicity and requires careful monitoring of blood levels.",
+      "standing": "In use"
+    },
+    {
+      "text": "Hemodialysis is a procedure that uses a machine to clean the blood. It is used in severe cases to remove the ethylene glycol and its toxic chemicals, and to correct the acid in the blood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Historically, treatment of EG toxicity included supportive care, correction of acid-base disturbances and antidotes (ethanol or fomepizole), and extracorporeal treatments (ECTRs), such as hemodialysis."
+        },
+        {
+          "src": "S5",
+          "quote": "Hemodialysis is indicated if there is severe acidosis, ethylene glycol levels >50 mg/dL, or evidence of end-organ damage, that is, renal failure."
+        },
+        {
+          "src": "S4",
+          "quote": "Complications assessed as likely related to ECTR included hypotension, bleeding related to heparin, catheter-related thrombosis, catheter-related bacteremia, cardiac arrest, and death."
+        },
+        {
+          "src": "S4",
+          "quote": "Both ethanol and fomepizole are extensively removed by ECTR."
+        }
+      ],
+      "name": "Hemodialysis",
+      "use": "To remove the poison and its chemicals from the blood",
+      "watch": "It can cause complications such as low blood pressure or bleeding, and it can remove the antidote from the blood.",
+      "standing": "In use"
+    },
+    {
+      "text": "Sodium bicarbonate is given to correct the acid in the blood. It helps to make the toxic chemicals less able to damage the body's tissues.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Sodium bicarbonate administration in these patients has two roles, to correct acidosis and to deprotonate glycolic acid and oxalic acid to glycolate and oxalate, making them less likely to penetrate end-organ tissues."
+        },
+        {
+          "src": "S5",
+          "quote": "It should be noted that initial treatment with sodium bicarbonate, though necessary for correction of severe acidosis, may raise the urine pH and increase the likelihood of the precipitation of calcium oxalate crystals, furthering kidney injury and hypocalcemia."
+        }
+      ],
+      "name": "Sodium bicarbonate",
+      "use": "To correct the acid in the blood",
+      "watch": "It can raise the urine pH, which may increase the chance of crystals forming in the kidneys.",
+      "standing": "In use"
+    },
+    {
+      "text": "Thiamine and pyridoxine are vitamins that help the body turn some of the toxic chemicals into less harmful ones. They are used as a support to the main treatments but are not enough on their own.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Thiamine and pyridoxine are used to facilitate the conversion of glyoxylate to non-toxic metabolites rather than oxalate, but their clinical utility has never been determined."
+        },
+        {
+          "src": "S5",
+          "quote": "their role is minor and clinicians should not solely rely on them in treating the acute toxicity."
+        }
+      ],
+      "name": "Thiamine and pyridoxine",
+      "use": "To help the body make less harmful chemicals",
+      "watch": "Their clinical benefit has not been proven, so they should not be the only treatment.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This is not a genetic condition. It is caused by taking in a toxic substance, so it is not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "Ethylene glycol, a common antifreeze, coolant and industrial solvent, is responsible for many instances of accidental and intentional poisoning annually."
+        }
+      ],
+      "q": "Is this genetic?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Most people who survive this poisoning recover fully. However, some may have long-term effects on their kidneys.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Persisting sequelae are unusual in survivors."
+        },
+        {
+          "src": "S4",
+          "quote": "However, there are cases of residual chronic kidney disease (CKD) including patients who remain dialysis-dependent one year later."
+        }
+      ],
+      "title": "Recovery"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is dialysis always needed?",
+      "a": {
+        "text": "Some guidelines suggest that if the poisoning is caught early and the blood is not very acidic, dialysis may not be needed if fomepizole is used.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "This review suggests that in patients with minimal metabolic acidemia (anion gap <28 mmol/L), fomepizole monotherapy without extracorporeal treatments is safe and effective regardless of the ethylene glycol concentration."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other guidelines recommend dialysis for severe cases, particularly if the blood is very acidic or the kidneys are failing, to ensure the poison is removed quickly.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Recommend ECTR if glycolate concentration is > 12 mmol/L or anion gap > 27 mmol/L; or iv) Suggest ECTR if glycolate concentration 8-12 mmol/L or anion gap 23-27 mmol/L; or v) Recommend ECTR if there are severe clinical features (coma, seizures, or AKI)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "In the hospital",
+      "qs": [
+        "What is the level of ethylene glycol in the blood?",
+        "Is the blood acid level safe?",
+        "Do we need dialysis?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Which antidote are you using and why?",
+        "How long will the treatment take?",
+        "What are the side effects of the treatment?"
+      ]
+    },
+    {
+      "when": "After discharge",
+      "qs": [
+        "When will the kidney function tests be repeated?",
+        "What signs should we watch for at home?",
+        "Do we need to see a specialist for the kidneys or nerves?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how much ethylene glycol is needed to cause harm in every person, as the amount can vary.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A threshold dose for toxicity is poorly defined in humans."
+        }
+      ]
+    },
+    {
+      "text": "The long-term effects on the kidneys in some survivors are not fully understood, and more research is needed.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "high-quality evidence regarding kidney outcomes after these poisonings is lacking."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "orpha": "228165",
+  "slug": "balo-concentric-sclerosis",
+  "name": "Baló concentric sclerosis",
+  "synonyms": [
+    "Concentric demyelination"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:228165",
+      "url": "https://www.orpha.net/en/disease/detail/228165",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Etemadifar 2025: Balo concentric sclerosis, an emerging variant of multiple sclerosis: A case-series and literature review",
+      "url": "https://doi.org/10.1016/j.jneuroim.2025.578527",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Fonseca 2024: Baló concentric sclerosis: Literature review and report of two cases",
+      "url": "https://doi.org/10.1016/j.jneuroim.2024.578370",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Alfonso-Cedeño 2026: Bilateral optic neuritis preceding a Baló concentric sclerosis lesion: A case report and literature review",
+      "url": "https://doi.org/10.1016/j.jneuroim.2026.578874",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Baló concentric sclerosis is a rare demyelinating disease and a variant of multiple sclerosis. It causes symptoms such as limb weakness and paresthesia (numbness or tingling).",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Balo concentric sclerosis (BCS) is a rare demyelinating disease."
+      },
+      {
+        "src": "S3",
+        "quote": "Baló's concentric sclerosis (BCS) is a rare variant of multiple sclerosis characterized by unique pathological features of alternating demyelination and preserved myelin."
+      },
+      {
+        "src": "S2",
+        "quote": "The most common Symptoms included limb weakness and paresthesia."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Baló concentric sclerosis (BCS) is a rare condition where inflammation damages the protective coating of nerves. This damage creates layers of affected and partially affected fibres. On a magnetic resonance imaging (MRI) scan, this looks like an \"onion bulb\".",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Baló's concentric sclerosis (BCS) is a rare inflammatory demyelinating disorder characterised by a pathologic appearance of concentric layers of demyelinated and partially myelinated fibres, with a distinctive \"onion bulb\" pattern on magnetic resonance imaging (MRI)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often considered a variant of multiple sclerosis (MS). In a study of 2600 MS patients, 10 cases of BCS were identified, where BCS was either the first presentation of MS or occurred in the context of the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This study was conducted at an MS clinic center in Isfahan, monitoring 2600 MS patients, among which 10 cases were related to BCS."
+        },
+        {
+          "src": "S2",
+          "quote": "Among the 10 patients, BCS was either the inaugural presentation of MS or occurred in the context of the disease."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms vary. Weakness in the limbs and tingling or numbness are common. In one case, a 60-year-old man had sudden, painless vision loss in both eyes. His pupils did not react to light, and he was very sensitive to light.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common Symptoms included limb weakness and paresthesia."
+        },
+        {
+          "src": "S4",
+          "quote": "We report the case of a 60-year-old male with hypertension who presented with acute bilateral painless vision loss, absent pupillary light reflex, and marked photophobia."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is hard because the disease is rare and looks like multiple sclerosis or neuromyelitis optica spectrum disorder (NMOSD). Cerebrospinal fluid (CSF) tests are often abnormal. They usually show positive oligoclonal bands.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Due to its rarity and overlapping features with multiple sclerosis and neuromyelitis optica spectrum disorder (NMOSD), diagnosis is challenging."
+        },
+        {
+          "src": "S2",
+          "quote": "CSF analysis was abnormal in all patients, revealing positive oligoclonal bands (OCB), which were categorized as type 2 in all patients."
+        }
+      ]
+    },
+    {
+      "text": "Treatments include corticosteroids, immunoglobulin therapy, plasmapheresis, and rituximab. With the right care, outcomes can be good. This challenges the old view that BCS is always severe.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The first case demonstrated substantial recovery following corticosteroid therapy, while the second case, initially suspected to be a malignant tumour, showed improvement after surgical intervention and immunoglobulin therapy."
+        },
+        {
+          "src": "S4",
+          "quote": "Plasmapheresis led to the resolution of bulbar symptoms."
+        },
+        {
+          "src": "S2",
+          "quote": "Treatment mainly involved rituximab, which indicated plausible results."
+        },
+        {
+          "src": "S3",
+          "quote": "The cases also emphasize the potential for favourable outcomes with appropriate management, challenging the traditional view of BCS as uniformly severe."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "It is a rare demyelinating disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Balo concentric sclerosis (BCS) is a rare demyelinating disease."
+        }
+      ],
+      "value": "Rare"
+    },
+    {
+      "text": "It is a variant of multiple sclerosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Baló's concentric sclerosis (BCS) is a rare variant of multiple sclerosis"
+        }
+      ],
+      "value": "MS variant"
+    },
+    {
+      "text": "It shows a distinctive \"onion bulb\" pattern on MRI.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "with a distinctive \"onion bulb\" pattern on magnetic resonance imaging (MRI)."
+        }
+      ],
+      "value": "Onion bulb pattern"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition involves an inflammatory process that damages the myelin sheath, the protective coating of nerve fibres.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Baló's concentric sclerosis (BCS) is a rare inflammatory demyelinating disorder"
+        }
+      ]
+    },
+    {
+      "text": "This damage occurs in concentric layers, creating a pattern of demyelinated and partially myelinated fibres.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "characterised by a pathologic appearance of concentric layers of demyelinated and partially myelinated fibres"
+        }
+      ]
+    },
+    {
+      "text": "The most common symptoms included limb weakness and paresthesia (numbness or tingling).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common Symptoms included limb weakness and paresthesia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can present in adults. In one reported case, a 60-year-old man presented with acute bilateral painless vision loss.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We report the case of a 60-year-old male with hypertension who presented with acute bilateral painless vision loss"
+        }
+      ],
+      "age": "Adult",
+      "title": "Adult onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Lesions can occur in the periventricular white matter. In one case, a patient developed spastic dysarthria (slurred speech) and dysphagia (difficulty swallowing) alongside lesions in the brainstem and other areas.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All patients exhibited characteristic onion-like lesions in the periventricular white matter"
+        },
+        {
+          "src": "S4",
+          "quote": "One month later, he developed spastic dysarthria and dysphagia; brain MRI showed a right pre-Rolandic lesion with concentric rings associated with the previously reported demyelinated lesion in the cervical spinal cord and other demyelinated lesions in the brainstem."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Demyelinating lesions can occur in the cervical spinal cord.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "cervical spine MRI revealed a demyelinating lesion from C5 to C6."
+        }
+      ],
+      "part": "Spinal cord",
+      "name": "Spinal cord"
+    },
+    {
+      "text": "The condition can cause sudden, painless vision loss in both eyes. The pupils may not react to light, and the person may be very sensitive to light.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "who presented with acute bilateral painless vision loss, absent pupillary light reflex, and marked photophobia."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is challenging due to the rarity of the condition and its overlapping features with multiple sclerosis and neuromyelitis optica spectrum disorder (NMOSD).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Due to its rarity and overlapping features with multiple sclerosis and neuromyelitis optica spectrum disorder (NMOSD), diagnosis is challenging."
+        }
+      ]
+    },
+    {
+      "text": "Magnetic resonance imaging (MRI) is used to identify the distinctive \"onion bulb\" pattern of concentric rings.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "with a distinctive \"onion bulb\" pattern on magnetic resonance imaging (MRI)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Multiple sclerosis (MS): BCS is often considered a variant of MS, and the two conditions share overlapping features.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Baló's concentric sclerosis (BCS) is a rare variant of multiple sclerosis"
+        },
+        {
+          "src": "S4",
+          "quote": "overlapping features with multiple sclerosis"
+        }
+      ],
+      "name": "Multiple sclerosis"
+    },
+    {
+      "text": "BCS can look like neuromyelitis optica spectrum disorder (NMOSD). In one person, the first diagnosis was NMOSD with no antibodies found.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "overlapping features with multiple sclerosis and neuromyelitis optica spectrum disorder (NMOSD)"
+        },
+        {
+          "src": "S4",
+          "quote": "The patient was initially diagnosed with seronegative NMOSD"
+        }
+      ],
+      "name": "Neuromyelitis optica spectrum disorder"
+    },
+    {
+      "text": "In one case, BCS was initially suspected to be a malignant tumour.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the second case, initially suspected to be a malignant tumour"
+        }
+      ],
+      "name": "Malignant tumour"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Steroid treatment, such as methylprednisolone given into a vein, has been used to treat BCS. In one person, this led to a large recovery. In another, methylprednisolone given into a vein did not help.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The first case demonstrated substantial recovery following corticosteroid therapy"
+        },
+        {
+          "src": "S4",
+          "quote": "treated with intravenous methylprednisolone without improvement."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "To treat BCS",
+      "watch": "May not be effective in all cases",
+      "standing": "In use"
+    },
+    {
+      "text": "Plasmapheresis led to the resolution of bulbar symptoms in one case.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Plasmapheresis led to the resolution of bulbar symptoms."
+        }
+      ],
+      "name": "Plasmapheresis",
+      "use": "To resolve bulbar symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Immunoglobulin therapy was used in one case, which showed improvement after surgical intervention and immunoglobulin therapy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "showed improvement after surgical intervention and immunoglobulin therapy."
+        }
+      ],
+      "name": "Immunoglobulin therapy",
+      "use": "To improve symptoms",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern of Baló concentric sclerosis is described as multigenic or multifactorial.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial."
+        }
+      ],
+      "q": "Inheritance"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "Could my symptoms be related to Baló concentric sclerosis?",
+        "What tests are needed to confirm the diagnosis?",
+        "How does this condition differ from multiple sclerosis?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the treatment options for Baló concentric sclerosis?",
+        "What are the potential side effects of these treatments?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "How often will I need to have MRI scans?",
+        "What should I do if I experience new symptoms?",
+        "Are there any lifestyle changes I should make?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact pathophysiology and treatment of Baló concentric sclerosis require further investigation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "emphasize the importance of further investigation into its pathophysiology and treatment."
+        }
+      ]
+    },
+    {
+      "text": "The point prevalence of Baló concentric sclerosis worldwide is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,396 @@
+{
+  "orpha": "93",
+  "slug": "aspartylglucosaminuria",
+  "name": "Aspartylglucosaminuria",
+  "synonyms": [
+    "Aspartylglucosaminidase deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:93",
+      "url": "https://www.orpha.net/en/disease/detail/93",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Goodspeed 2021: Aspartylglucosaminuria: Clinical Presentation and Potential Therapies",
+      "url": "https://doi.org/10.1177/0883073820980904",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Arvio 2001: Bone marrow transplantation for aspartylglucosaminuria: follow-up study of transplanted and non-transplanted patients",
+      "url": "https://doi.org/10.1067/mpd.2001.110119",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Goodspeed 2022: A cross-sectional natural history study of aspartylglucosaminuria",
+      "url": "https://doi.org/10.1002/jmd2.12294",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Laine 2026: Pharmacological chaperone treatment with Cystadane in aspartylglucosaminuria: an open-label, phase Ib/II trial",
+      "url": "https://doi.org/10.1038/s41467-026-78752-x",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "NCT07530796: Safety and Efficacy of scAAV9/AGA Gene Therapy in Participants With Aspartylglucosaminuria (AGU)",
+      "url": "https://clinicaltrials.gov/study/NCT07530796",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Aspartylglucosaminuria is an inherited condition that causes a build-up of a substance in the body, leading to learning difficulties, bone changes, and connective tissue overgrowth. It is caused by a faulty gene and is passed down from parents.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Aspartylglucosaminuria (AGU) is a recessively inherited neurodegenerative lysosomal storage disease characterized by progressive intellectual disability, skeletal abnormalities, connective tissue overgrowth, gait disturbance, and seizures followed by premature death."
+      },
+      {
+        "src": "S2",
+        "quote": "AGU is caused by pathogenic variants in the aspartylglucosaminidase ( AGA ) gene, leading to glycoasparagine accumulation and cellular dysfunction."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Aspartylglucosaminuria (AGU) is a recessively inherited lysosomal storage disease. It is caused by mutations in the AGA gene, which leads to a build-up of glycoasparagine in cells. This accumulation causes progressive intellectual disability, skeletal abnormalities, and connective tissue overgrowth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Aspartylglucosaminuria (AGU) is a recessively inherited neurodegenerative lysosomal storage disease characterized by progressive intellectual disability, skeletal abnormalities, connective tissue overgrowth, gait disturbance, and seizures followed by premature death."
+        },
+        {
+          "src": "S2",
+          "quote": "AGU is caused by pathogenic variants in the aspartylglucosaminidase ( AGA ) gene, leading to glycoasparagine accumulation and cellular dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "The condition is more common in Finland, where the prevalence at birth is estimated at 1-9 per 100,000. In other regions like Australia and Sweden, it is much rarer, at 1-9 per 1,000,000. Because it is so rare, it can be difficult to diagnose, and early signs like developmental delays and characteristic facial features can help doctors identify it.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Australia: 1-9 / 1 000 000. Point prevalence, Worldwide: Unknown. Prevalence at birth, Sweden: 1-9 / 1 000 000. Prevalence at birth, Finland: 1-9 / 100 000."
+        },
+        {
+          "src": "S2",
+          "quote": "Owing to its rarity, AGU may be largely underdiagnosed. Recognition of the following early clinical features may aid in AGU diagnosis: developmental delays, hyperactivity, early growth spurt, inguinal and abdominal hernias, clumsiness, characteristic facial features, recurring upper respiratory and ear infections, tonsillectomy, multiple sets of tympanostomy tube placement, and sleep problems."
+        }
+      ]
+    },
+    {
+      "text": "A study of eight people with AGU found that their non-verbal intelligence scores decreased as they got older. The study also found that brain scans showed specific changes, such as atrophy and a peak on magnetic resonance spectroscopy that corresponds to the toxic substance building up in the body. These findings could be used to measure how well new treatments work in clinical trials.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A comprehensive assessment of eight participants (5 Non-Finnish) revealed a mean non-verbal IQ (NVIQ) of 70.25 ± 10.33 which decreased with age (rs = -0.85, p = 0.008)."
+        },
+        {
+          "src": "S4",
+          "quote": "Brain imaging demonstrated T2 FLAIR hypointensity in the pulvinar nuclei and cerebral atrophy, as previously shown in the Finnish AGU population. Magnetic resonance spectroscopy (MRS) showed a 5.1 ppm peak corresponding to the toxic substrate (GlcNAc-Asn), which accumulates in AGU."
+        },
+        {
+          "src": "S4",
+          "quote": "Age-related changes on functional assessments and disease-relevant abnormalities on surrogate biomarkers, such as MRS, could be used as outcome measures in a clinical trial."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Finland",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Finland: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "A common physical feature",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gingival overgrowth: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Gum overgrowth"
+    },
+    {
+      "text": "A key finding on brain scans",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Magnetic resonance spectroscopy (MRS) showed a 5.1 ppm peak corresponding to the toxic substrate (GlcNAc-Asn), which accumulates in AGU."
+        }
+      ],
+      "value": "Toxic substance peak"
+    },
+    {
+      "text": "A promising treatment result",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Urine glycoasparagines are significantly reduced upon Cystadane treatment (by 68.6% ±10.8%; p = 0.000), and the study thus meets its primary endpoint."
+        }
+      ],
+      "value": "68.6% reduction"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two faulty copies of the AGA gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The faulty gene means the body cannot break down a substance called glycoasparagine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "AGU is caused by pathogenic variants in the aspartylglucosaminidase ( AGA ) gene, leading to glycoasparagine accumulation and cellular dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "This substance builds up in cells, causing them to work poorly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "AGU is caused by pathogenic variants in the aspartylglucosaminidase ( AGA ) gene, leading to glycoasparagine accumulation and cellular dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by symptoms like learning difficulties, bone changes, and connective tissue overgrowth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Aspartylglucosaminuria (AGU) is a recessively inherited neurodegenerative lysosomal storage disease characterized by progressive intellectual disability, skeletal abnormalities, connective tissue overgrowth, gait disturbance, and seizures followed by premature death."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In childhood, a child may show developmental delays, hyperactivity, and an early growth spurt.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recognition of the following early clinical features may aid in AGU diagnosis: developmental delays, hyperactivity, early growth spurt, inguinal and abdominal hernias, clumsiness, characteristic facial features, recurring upper respiratory and ear infections, tonsillectomy, multiple sets of tympanostomy tube placement, and sleep problems."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Early signs"
+    },
+    {
+      "text": "In adolescence, development may stop progressing.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Aspartylglucosaminuria (AGU) is a rare lysosomal storage disorder that causes stagnation of development in adolescence and neurodegeneration in early adulthood."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Developmental stagnation"
+    },
+    {
+      "text": "In early adulthood, the brain may start to show signs of damage, and intelligence scores can decline.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Aspartylglucosaminuria (AGU) is a rare lysosomal storage disorder that causes stagnation of development in adolescence and neurodegeneration in early adulthood."
+        },
+        {
+          "src": "S4",
+          "quote": "A comprehensive assessment of eight participants (5 Non-Finnish) revealed a mean non-verbal IQ (NVIQ) of 70.25 ± 10.33 which decreased with age (rs = -0.85, p = 0.008)."
+        }
+      ],
+      "age": "Early adulthood",
+      "title": "Neurodegeneration"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain and nerves can be affected, leading to learning difficulties, seizures, and changes in brain structure seen on scans.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Aspartylglucosaminuria (AGU) is a recessively inherited neurodegenerative lysosomal storage disease characterized by progressive intellectual disability, skeletal abnormalities, connective tissue overgrowth, gait disturbance, and seizures followed by premature death."
+        },
+        {
+          "src": "S4",
+          "quote": "Brain imaging demonstrated T2 FLAIR hypointensity in the pulvinar nuclei and cerebral atrophy, as previously shown in the Finnish AGU population."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Neurological"
+    },
+    {
+      "text": "The bones and joints can be affected, causing changes in the shape of the face, spine, and other bones, as well as joint stiffness.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Mandibular prognathia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertelorism: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Wide nasal bridge: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal facial shape: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arthritis: Occasional (29-5%). Joint stiffness: Occasional (29-5%)."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Skeletal"
+    },
+    {
+      "text": "The gums and teeth can be affected. Overgrowth of the gums is very common, while problems with the teeth are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gingival overgrowth: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the dentition: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Carious teeth: Frequent (79-30%)."
+        }
+      ],
+      "part": "Mouth and teeth",
+      "name": "Dental"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Because the condition is rare, it can be missed. Doctors may look for early signs like developmental delays, characteristic facial features, and recurring ear infections to help make a diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Owing to its rarity, AGU may be largely underdiagnosed. Recognition of the following early clinical features may aid in AGU diagnosis: developmental delays, hyperactivity, early growth spurt, inguinal and abdominal hernias, clumsiness, characteristic facial features, recurring upper respiratory and ear infections, tonsillectomy, multiple sets of tympanostomy tube placement, and sleep problems."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Cystadane (betaine) is a medicine being studied to see if it can help with AGU. A trial found it was safe and reduced the levels of the toxic substance in the urine, but more studies are needed to see if it slows the disease down.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This phase Ib/II investigator-initiated, open label trial aims to show the safety and efficacy of Cystadane (betaine) in aspartylglucosaminuria, a lysosomal storage disorder characterized by progressive cognitive decline, in Finnish patients homozygous for the Finnish major mutation, aged between 3 and 17 years at study begin (recruited: 25, analyzed: 21)."
+        },
+        {
+          "src": "S5",
+          "quote": "Urine glycoasparagines are significantly reduced upon Cystadane treatment (by 68.6% ±10.8%; p = 0.000), and the study thus meets its primary endpoint. Our data show that Cystadane/betaine efficiently improves the main disease biomarker, and it is safe to use in aspartylglucosaminuria. Further studies should be carried out in a larger patient population over a longer time to demonstrate the effects on disease progression."
+        }
+      ],
+      "name": "Cystadane (betaine)",
+      "use": "To reduce the build-up of the toxic substance",
+      "watch": "More studies are needed to see if it slows the disease down",
+      "standing": "In trials"
+    },
+    {
+      "text": "Bone marrow transplantation has been tried for AGU, but a study found it did not improve the condition and was not recommended after infancy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We describe the state of health, intellectual skills, and dysmorphic features of 19 young patients with aspartylglucosaminuria. Of them, 5 had undergone a successful bone marrow transplantation between 1991 and 1997. The first 2 patients who received transplants were, after 7 and 5 years' follow-up, more severely mentally retarded than the non-transplanted patients. The general health of the later patients was quite good, whereas the 5 patients who underwent bone marrow transplantation had post-transplant complications. Their dysmorphic status remained unchanged. We cannot encourage bone marrow transplantation for the treatment of patients with aspartylglucosaminuria after infancy."
+        }
+      ],
+      "name": "Bone marrow transplantation",
+      "use": "To treat the condition",
+      "watch": "It did not improve the condition and had complications",
+      "standing": "Stopped"
+    },
+    {
+      "text": "A gene therapy is being tested in a trial to see if it is safe and effective for people with AGU.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The goal of this clinical trial is to learn if the treatment is a safe, tolerable, and efficacious treatment for adults and children with Aspartylglucosaminuria (AGU)."
+        }
+      ],
+      "name": "scAAV9/AGA Gene Therapy",
+      "use": "To treat the condition",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "AGU is passed down in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What are the early signs of AGU that we should look for?",
+        "How will my child's condition be monitored over time?",
+        "What kind of support is available for learning and development?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "Are there any clinical trials my child could join?",
+        "What are the benefits and risks of the treatments being offered?",
+        "How will we know if a treatment is working?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What can we expect as my child gets older?",
+        "How can we prepare for changes in my child's needs?",
+        "What support is available for the family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known how common AGU is worldwide, as the point prevalence is listed as unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

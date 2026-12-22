@@ -1,0 +1,659 @@
+{
+  "orpha": "90647",
+  "slug": "jervell-and-lange-nielsen-syndrome",
+  "name": "Jervell and Lange-Nielsen syndrome",
+  "synonyms": [
+    "Long QT interval-deafness syndrome",
+    "Long QT interval-hearing loss syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:90647",
+      "url": "https://www.orpha.net/en/disease/detail/90647",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kumar 2015: Safe anesthesia management protocol of a child with congenital long QT syndrome and deafness (Jervell and lange-nielsen syndrome) for cochlear implant surgery",
+      "url": "https://doi.org/10.4103/1658-354x.146328",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Yousuf 2026: Multidisciplinary management of video-assisted thoracoscopic left cardiac sympathetic denervation in a young child with Jervell and Lange-Nielsen syndrome",
+      "url": "https://doi.org/10.1136/bcr-2025-271298",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Roy 2016: Anaesthesia management of a case of Jervell and Lange-Nielsen syndrome for minimally invasive bilateral thoracoscopic cervicothoracic sympathectomy",
+      "url": "https://doi.org/10.4103/0019-5049.183390",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Nair 2015: A child with Jervell and Lange-Nielsen syndrome for permanent pacemaker implantation and sympathectomy: Anesthesia management and considerations",
+      "url": "https://doi.org/10.4103/0970-9185.169101",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Vyas 2016: KCNQ1 mutations associated with Jervell and Lange-Nielsen syndrome and autosomal recessive Romano-Ward syndrome in India-expanding the spectrum of long QT syndrome type 1",
+      "url": "https://doi.org/10.1002/ajmg.a.37636",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Zhang 2019: [Jervell and Lange-Nielsen syndrome]",
+      "url": "https://doi.org/10.13201/j.issn.1001-1781.2019.09.007",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Zhou 2026: Jervell and Lange-Nielsen Syndrome Related Clinical Genetics and Experimental Models",
+      "url": "https://doi.org/10.1002/pdi3.70047",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Metcalfe 2020: Outcomes of Cochlear Implantation in Patients with Jervell and Lange-Nielsen Syndrome: A Systematic Review and Narrative Synthesis",
+      "url": "https://doi.org/10.5152/iao.2020.9025",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Schwartz 2006: The Jervell and Lange-Nielsen syndrome: natural history, molecular basis, and clinical outcome",
+      "url": "https://doi.org/10.1161/circulationaha.105.592899",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Denjoy 2007: [The Jervell and Lange-Nielsen syndrome. Natural history, molecular basis and clinical outcome]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17646758/",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Jervell and Lange-Nielsen syndrome is an inherited condition. It affects the heart's electrical system and hearing. It causes a prolonged QT interval on an ECG. This can lead to dangerous heart rhythms. It also causes severe hearing loss in both ears from birth.",
+    "evidence": [
+      {
+        "src": "S8",
+        "quote": "Jervell and Lange-Nielsen syndrome（JLNS） is an autosomal recessive hereditary disease characterized by congenital severe sensorineural hearing loss in both ears and severe arrhythmias with QT interval prolongation."
+      },
+      {
+        "src": "S9",
+        "quote": "Jervell and Lange-Nielsen syndrome (JLNS) is defined by electrocardiographic QT prolongation and sensorineural hearing loss, caused by homozygous or compound heterozygous variants in KCNQ1 and/or KCNE1 ."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Jervell and Lange-Nielsen syndrome (JLNS) is an autosomal recessive condition. It is caused by homozygous or compound heterozygous variants in the KCNQ1 or KCNE1 genes, which encode subunits of the slow delayed rectifier potassium current (IKs). This current is essential for both normal heart rhythm and the production of endolymph in the inner ear, explaining the dual cardiac and auditory phenotype.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Jervell and Lange-Nielsen syndrome (JLNS, OMIM 220400), inherited in an autosomal recessive manner, was initially described by Dr. Anton Jervell and Fred Lange‐Nielsen in 1957."
+        },
+        {
+          "src": "S9",
+          "quote": "Jervell and Lange-Nielsen syndrome (JLNS) is defined by electrocardiographic QT prolongation and sensorineural hearing loss, caused by homozygous or compound heterozygous variants in KCNQ1 and/or KCNE1 ."
+        },
+        {
+          "src": "S9",
+          "quote": "The ion channel subunits encoded by KCNQ1 and KCNE1 generate slow delayed rectifier potassium currents ( IKs ), which are essential for endolymph production in the inner ear and cardiomyocyte action potential (AP)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterised by profound bilateral sensorineural hearing loss present from birth and a markedly prolonged QTc interval on electrocardiography. In a large analysis of 186 patients, the mean QTc was 557 ms. Most patients (86%) experience cardiac events, and 50% are symptomatic by age 3. The arrhythmias are typically polymorphic ventricular tachycardia or torsades de pointes, which can lead to syncope or sudden cardiac death.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "We analyzed data from 186 J-LN patients obtained from the literature (31%) and from individual physicians (69%). Most patients (86%) had cardiac events, and 50% were already symptomatic by age 3. Their QTc was markedly prolonged (557+/-65 ms)."
+        },
+        {
+          "src": "S2",
+          "quote": "Jervell and Lange-Nielsen syndrome (JLNS) is an autosomal recessive variant of congenital long QT syndrome (c-LQTS) associated with deafness. These patients are predisposed to polymorphic ventricular tachycardia (torsades de pointes [TdP]) leading to syncope and sudden death."
+        },
+        {
+          "src": "S8",
+          "quote": "Jervell and Lange-Nielsen syndrome（JLNS） is an autosomal recessive hereditary disease characterized by congenital severe sensorineural hearing loss in both ears and severe arrhythmias with QT interval prolongation."
+        }
+      ]
+    },
+    {
+      "text": "Perioperative management is critical, particularly for cochlear implant surgery. Surgical stress and general anaesthesia can trigger fatal arrhythmias. Key principles include continuing beta-blockers, avoiding sympathetic stimulation, avoiding QT-prolonging drugs, and having magnesium sulfate and a defibrillator readily available. A history of sudden death in a sibling or a diagnosis of epilepsy should raise suspicion for congenital long QT syndrome in a child with congenital deafness.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surgical stress in the perioperative period and general anesthesia per se may trigger fatal arrhythmia."
+        },
+        {
+          "src": "S2",
+          "quote": "Any history of sudden cardiac death in a sibling like in the present case; a history of syncope or a diagnosis of epilepsy should arouse suspicion of c-LQTS."
+        },
+        {
+          "src": "S2",
+          "quote": "To conclude, safe anesthesia management in children with c-LQTS with deafness (JLNS) would include: Peri-operative continuation of beta blockade, Avoidance of sympathetic stimulation, which may trigger ventricular arrhythmia (TdP), Providing adequate premedication, peri-operative analgesia and careful use of anesthetic and other drugs to avoid QT prolongation, Ready availability of magnesium sulfate and defibrillator-pacer in case any arrhythmia occurs."
+        }
+      ]
+    },
+    {
+      "text": "Approximately 90% of cases are associated with KCNQ1 variants, with the remainder due to KCNE1 variants. Children with KCNQ1 variants have a higher risk of ventricular arrhythmia than those with KCNE1 variants. Biallelic mutations without deafness are called autosomal recessive Romano-Ward syndrome.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Approximately 90% of cases of JLNS are associated with KCNQ1 variants, and the remaining cases are attributable to KCNE1 variants."
+        },
+        {
+          "src": "S9",
+          "quote": "Children carrying KCNQ1 variants exhibit an approximately sixfold higher risk of ventricular arrhythmia than those with KCNE1 variants."
+        },
+        {
+          "src": "S6",
+          "quote": "Biallelic mutations with deafness is called Jervell and Lange-Nielsen syndrome (JLNS) and without deafness is autosomal recessive Romano-Ward syndrome (AR RWS)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: KCNE1, KCNQ1."
+        }
+      ],
+      "value": "KCNQ1 and KCNE1"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "value": "Neonatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "JLNS is passed down in an autosomal recessive way. This means a child needs a copy of the faulty gene from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The faulty genes lead to a reduced slow delayed rectifier potassium current (IKs) in the heart.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Studies on the current density and channel dynamics of IKs have demonstrated that variations in KCNQ1 result in reduced current density due to improper assembly of IKs channels, leading to AP prolongation."
+        }
+      ]
+    },
+    {
+      "text": "In the heart, this may cause a prolonged QT interval.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "This may contribute to the manifestation of LQT in patients."
+        }
+      ]
+    },
+    {
+      "text": "In the inner ear, the same channel defect disrupts endolymph production.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The ion channel subunits encoded by KCNQ1 and KCNE1 generate slow delayed rectifier potassium currents ( IKs ), which are essential for endolymph production in the inner ear and cardiomyocyte action potential (AP)."
+        }
+      ]
+    },
+    {
+      "text": "Triggers such as exercise or emotion can precipitate a cardiac event.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Most of the arrhythmic events (95%) were triggered by emotions or exercise."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Fetal stage: Some children show bradycardia (slow heart rate) before birth.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Children diagnosed with JLNS typically exhibit bradycardia beginning in the fetal stage and commonly present to the cardiology department with symptoms due to prolonged QT intervals and T‐wave alternans."
+        }
+      ],
+      "age": "Fetal",
+      "title": "Fetal bradycardia"
+    },
+    {
+      "text": "Neonatal period: The condition begins in the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Neonatal onset"
+    },
+    {
+      "text": "By age 3: Half of children with JLNS will have experienced an arrhythmia by this age.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Half of the children with JLNS exhibit arrhythmia by 3 years of age, and 90% of patients display symptoms before they reach the age of 18 years."
+        }
+      ],
+      "age": "By 3 years",
+      "title": "Arrhythmia onset"
+    },
+    {
+      "text": "By age 18: 90% of patients will have displayed symptoms of the condition.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Half of the children with JLNS exhibit arrhythmia by 3 years of age, and 90% of patients display symptoms before they reach the age of 18 years."
+        }
+      ],
+      "age": "By 18 years",
+      "title": "Symptom onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "A very long QTc interval is a very frequent sign. Torsades de pointes and fainting are also frequent signs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prolonged QTc interval: Very frequent (99-80%). Bilateral sensorineural hearing impairment: Very frequent (99-80%). Profound sensorineural hearing impairment: Very frequent (99-80%). Syncope: Frequent (79-30%). Torsade de pointes: Frequent (79-30%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Cardiac arrhythmias"
+    },
+    {
+      "text": "Profound bilateral sensorineural hearing loss is present from birth.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Jervell and Lange-Nielsen syndrome（JLNS） is an autosomal recessive hereditary disease characterized by congenital severe sensorineural hearing loss in both ears and severe arrhythmias with QT interval prolongation."
+        }
+      ],
+      "part": "Ears",
+      "name": "Sensorineural hearing loss"
+    },
+    {
+      "text": "Some patients may display gastrointestinal symptoms and secondary hypochromic anaemia.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Meanwhile, some patients display gastrointestinal symptoms, secondary hypochromic anemia, and gross motor developmental delay."
+        }
+      ],
+      "part": "Gastrointestinal",
+      "name": "Gastrointestinal symptoms and anaemia"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Close monitoring of the fetal heart rate during perinatal examinations is recommended to avoid severe arrhythmic events.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Thus, we recommend close monitoring of the fetal heart rate during perinatal examinations to effectively avoid severe arrhythmic events."
+        }
+      ],
+      "organ": "Heart (fetal)",
+      "test": "Fetal heart rate monitoring",
+      "who": "Pregnant women with JLNS",
+      "start": "During pregnancy",
+      "repeat": "During perinatal examinations"
+    },
+    {
+      "text": "Newborn hearing screening is important. It helps find JLNS early.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "As a multisystemic ion channel disorder, JLNS needs more attention during prepregnancy, pregnancy‐related, and newborn hearing screening for early diagnosis and treatment."
+        }
+      ],
+      "organ": "Ears",
+      "test": "Newborn hearing screening",
+      "who": "Newborns",
+      "start": "At birth",
+      "repeat": "Once"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is based on hearing loss and a long QTc interval on an ECG. Genetic testing for KCNQ1 and KCNE1 variants can confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Jervell and Lange-Nielsen syndrome (JLNS) is defined by electrocardiographic QT prolongation and sensorineural hearing loss, caused by homozygous or compound heterozygous variants in KCNQ1 and/or KCNE1 ."
+        }
+      ]
+    },
+    {
+      "text": "Children with JLNS are often misdiagnosed as having hearing loss only. This happens before a heart event. A history of sudden death in a sibling, fainting, or a diagnosis of epilepsy should raise suspicion for congenital long QT syndrome.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Children with JLNS often exhibit sensorineural hearing loss and are easily misdiagnosed as non-syndromic hearing loss before attack of cardiac event."
+        },
+        {
+          "src": "S2",
+          "quote": "Any history of sudden cardiac death in a sibling like in the present case; a history of syncope or a diagnosis of epilepsy should arouse suspicion of c-LQTS."
+        }
+      ]
+    },
+    {
+      "text": "In a suspected case, the Schwartz score should be calculated and documented. A score of 3.5 signifies a high probability of long QT syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In a suspected case “Schwartz score” should be calculated and documented. Any score of 3.5 signifies a high probability of LQTS."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "JLNS can be mistaken for hearing loss only. This can happen before a heart event.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Children with JLNS often exhibit sensorineural hearing loss and are easily misdiagnosed as non-syndromic hearing loss before attack of cardiac event."
+        }
+      ],
+      "name": "Non-syndromic hearing loss"
+    },
+    {
+      "text": "This is another form of congenital long QT syndrome, but it is autosomal dominant and not associated with deafness. JLNS is autosomal recessive and always includes hearing loss.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Congenital LQTS can be inherited as an autosomal recessive Jervell and Lange-Nielsen syndrome (JLNS) or dominant (Romano–Ward syndrome) condition. The former is associated with sensorineural deafness, whereas the latter is not."
+        }
+      ],
+      "name": "Romano-Ward syndrome"
+    },
+    {
+      "text": "If a child has fainted or been told they have epilepsy, doctors should consider that they may have a rare heart condition called congenital long QT syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "a history of syncope or a diagnosis of epilepsy should arouse suspicion of c-LQTS."
+        }
+      ],
+      "name": "Epilepsy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Beta-blockers are the main treatment. They work by reducing heart rate and sympathetic activity. This helps prevent dangerous heart rhythms. However, they only work partly in JLNS. 51% of patients had events despite therapy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Beta blockers are the mainstay in the treatment of LQTS. By reducing the heart rate, shortening QT and sympatholysis, they prevent the development of torsades in a patient with LQTS."
+        },
+        {
+          "src": "S11",
+          "quote": "beta-Blockers have only partial efficacy; 51% of the patients had events despite therapy and 27% had CA/SD."
+        }
+      ],
+      "name": "Beta-blockers",
+      "use": "First-line treatment to prevent arrhythmias",
+      "watch": "Limited efficacy; 51% of patients have events despite therapy",
+      "standing": "In use"
+    },
+    {
+      "text": "An implantable cardioverter-defibrillator is recommended for patients with JLNS. This is especially true for those who do not respond to beta-blockers. It can deliver a shock to stop a dangerous heart rhythm. This can prevent sudden death. In young children where a properly sized device is not available, a permanent pacemaker can be placed.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "automated implantable cardioverter-defibrillator (AICD) is the treatment of choice for patients with LQTS, especially those who are refractory to beta blockers by preventing sudden death in high risk patients."
+        },
+        {
+          "src": "S5",
+          "quote": "When proper sized AICD is not available (as in pediatric patients), a PPI can be placed and after setting a high heart rate, beta blockers are started. It's called as antibradycardia pacing."
+        }
+      ],
+      "name": "Implantable cardioverter-defibrillator (ICD)",
+      "use": "To prevent sudden death in high-risk patients, especially those refractory to beta-blockers",
+      "watch": "May not be available in the correct size for very young children",
+      "standing": "In use"
+    },
+    {
+      "text": "Left cardiac sympathetic denervation (LCSD) or sympathectomy is a surgical option for patients with drug-refractory malignant arrhythmias. It involves removing part of the left sympathetic nerve chain to reduce the heart's vulnerability to arrhythmias.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Left cardiac sympathetic denervation (LCSD) via video-assisted thoracoscopy (VATS) is an effective therapy for drug-refractory malignant arrhythmias in congenital long QT syndromes and requires meticulous perioperative planning in children with automatic implantable cardioverter-defibrillators (AICDs)."
+        },
+        {
+          "src": "S3",
+          "quote": "Thoracoscopic excision of the left sympathetic chain (T5-T1), including the lower stellate, was completed uneventfully."
+        }
+      ],
+      "name": "Left cardiac sympathetic denervation (LCSD)",
+      "use": "For drug-refractory malignant arrhythmias",
+      "watch": "Requires meticulous perioperative planning, especially in children with ICDs",
+      "standing": "In use"
+    },
+    {
+      "text": "A cochlear implant can be used to treat severe hearing loss. Most people get useful hearing back. However, there is a real risk to the heart during the operation. In one review, at least 5% of patients died from heart problems.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Hearing outcomes following CI in JLNS are generally good with the majority of patients experiencing useful hearing improvement. Significant peri-operative cardiac risks exist and should be discussed with the patient and family during pre-operative counselling and prompt thorough investigation, pre-operative optimisation and peri-operative monitoring."
+        },
+        {
+          "src": "S10",
+          "quote": "Mortality secondary to cardiac complications within the follow up period occurred in at least five cases (7.6%), though three of these were thought to be unrelated to surgery."
+        }
+      ],
+      "name": "Cochlear implantation",
+      "use": "To restore hearing in patients with profound sensorineural hearing loss",
+      "watch": "Significant peri-operative cardiac risk; requires careful planning and monitoring",
+      "standing": "In use"
+    },
+    {
+      "text": "Magnesium sulfate is used acutely. It acts by membrane stabilization and as a calcium blocker.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Once detected, a loading of 30 mg/kg of magnesium sulfate over 2-3 min should be administered intravenously followed by an infusion at 2-4 mg/min. IV magnesium acts by membrane stabilization and as a calcium blocker."
+        }
+      ],
+      "name": "Magnesium sulfate",
+      "use": "Acute treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Mexiletine is a medicine used with beta-blockers. It is used in people whose heart rhythms are hard to control. In one report, a young boy with JLNS had severe long QT and repeated dangerous heart rhythms. He still had problems even after taking beta-blockers and mexiletine. He received several shocks from an implantable cardioverter-defibrillator.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A boy in early childhood with Jervell and Lange-Nielsen syndrome, severe QT prolongation and recurrent ventricular arrhythmias despite beta-blockade and mexiletine had received multiple AICD shocks."
+        }
+      ],
+      "name": "Mexiletine",
+      "use": "Adjunctive therapy for refractory arrhythmias",
+      "watch": "Limited evidence; used in refractory cases",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "JLNS is passed down in an autosomal recessive way. This means a child needs a copy of the faulty gene from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is JLNS inherited?"
+    },
+    {
+      "text": "JLNS is passed down in an autosomal recessive way. This means a child needs a copy of the faulty gene from each parent. Genetic information can help with genetic counselling.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S9",
+          "quote": "This information is instrumental in elucidating the connection between JLNS’s genotype and phenotype, and the findings could facilitate genetic counseling, clinical risk stratification, and the development of treatment strategies for JLNS."
+        }
+      ],
+      "q": "What are the chances of having another child with JLNS?"
+    },
+    {
+      "text": "People who carry one faulty copy of the gene may have a milder form.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Conversely, heterozygous JLNS‐related variants are linked to a milder phenotype."
+        }
+      ],
+      "q": "Do family members need to be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "School and daily activities: Activities such as exercise, including swimming, emotional states, and auditory stimuli have been identified as potential triggers of cardiac arrhythmia.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Additionally, activities such as exercise, including swimming, emotional states, auditory stimuli, anesthesia, and feverish conditions have been identified as potential triggers of cardiac arrhythmia in children with JLNS."
+        }
+      ],
+      "title": "School and activities"
+    },
+    {
+      "text": "Children who get a cochlear implant at a younger age are more likely to develop strong language skills and do better overall.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Furthermore, clinical evidence demonstrates that children who receive cochlear implants at an earlier age are more likely to develop robust language systems and achieve superior outcomes."
+        }
+      ],
+      "title": "Hearing and communication"
+    },
+    {
+      "text": "JLNS affects more than one body system. It needs extra care before and during pregnancy. Newborn hearing screening is also important. It helps with early diagnosis and treatment.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "As a multisystemic ion channel disorder, JLNS needs more attention during prepregnancy, pregnancy‐related, and newborn hearing screening for early diagnosis and treatment."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the risk of cardiac arrest or sudden death despite beta-blocker therapy?",
+      "a": {
+        "text": "In a study of 186 patients, 27% had cardiac arrest or sudden death despite beta-blocker therapy.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "We analyzed data from 186 J-LN patients obtained from the literature (31%) and from individual physicians (69%). Most patients (86%) had cardiac events, and 50% were already symptomatic by age 3. Their QTc was markedly prolonged (557+/-65 ms). Most of the arrhythmic events (95%) were triggered by emotions or exercise. Females are at lower risk for cardiac arrest and sudden death (CA/SD) (hazard ratio, 0.54; 95% CI, 0.34 to 0.88; P=0.01). A QTc >550 ms and history of syncope during the first year of life are independent predictors of subsequent CA/SD. Most mutations (90.5%) are on the KCNQ1 gene; mutations on the KCNE1 gene are associated with a more benign course. beta-Blockers have only partial efficacy; 51% of the patients had events despite therapy and 27% had CA/SD."
+          }
+        ]
+      },
+      "b": {
+        "text": "In a separate analysis of the same 186 patients, 29% had cardiac arrest or sudden death despite beta-blocker therapy.",
+        "evidence": [
+          {
+            "src": "S12",
+            "quote": "We analyzed data from 186 JLN patients obtained from the literature (31%) and from individual physicians (69%). Most patients (86%) had cardiac events and 50% were symptomatic already by age 3. Their QTc was markedly prolonged (557 +/- 65 ms). Most of the arrhythmic events (95%) were triggered by emotions or exercise. Females are at lower risk for cardiac arrest and sudden death (CA/SD). A QTc>550 ms and history of syncope during the first year of life are independent predictors of subsequent CA/SD. Most mutations (90.5%) are on the KCNQ1 gene; mutations on the KCNE1 gene are associated with a more benign course. beta-blockers have only partial efficacy as 51% of the patients had events despite therapy and 29% had CA/SD."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is my child's Schwartz score and what does it mean for their risk?",
+        "Which gene is affected, and does that change the prognosis?",
+        "What triggers should we avoid, and how do we manage them at school?"
+      ]
+    },
+    {
+      "when": "Discussing treatment",
+      "qs": [
+        "Is my child a candidate for an ICD, and when should it be considered?",
+        "What are the risks and benefits of left cardiac sympathetic denervation?",
+        "How will we monitor my child's heart rhythm at home?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What are the options for my child's hearing, and when is the best time for a cochlear implant?",
+        "How should we prepare for pregnancy if I am a carrier or have JLNS?",
+        "What genetic testing should be offered to my siblings and other family members?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is no clear link between the type of mutation and the features of JLNS. Because clinical information is incomplete, a much larger group of people is needed to draw meaningful conclusions about how JLNS progresses, how genes link to symptoms, risk factors for serious heart events, and how treatments work.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Because of incomplete clinical information, we were unable to establish a definitive relationship between the JLNS phenotype and mutation type. Thus, a substantial sample size is required to make meaningful conclusions regarding the natural progression of JLNS, genotype–phenotype correlations, risk factors for severe cardiac events, and therapeutic responses."
+        }
+      ]
+    },
+    {
+      "text": "The heart features of JLNS have been studied in several large studies. However, there is still little information about the inner ear features of JLNS.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Although the cardiac characteristics of JLNS were documented in several extensive retrospective and prospective studies, information regarding the inner ear phenotype in JLNS remains scarce."
+        }
+      ]
+    },
+    {
+      "text": "We know little because there is no worldwide record that includes many different ethnic groups.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Currently, research is limited by the lack of a global, multiethnic epidemiological database for JLNS."
+        }
+      ]
+    }
+  ]
+}

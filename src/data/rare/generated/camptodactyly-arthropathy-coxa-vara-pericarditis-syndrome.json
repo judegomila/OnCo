@@ -1,0 +1,392 @@
+{
+  "orpha": "2848",
+  "slug": "camptodactyly-arthropathy-coxa-vara-pericarditis-syndrome",
+  "name": "Camptodactyly-arthropathy-coxa-vara-pericarditis syndrome",
+  "synonyms": [
+    "Arthropathy-camptodactyly syndrome",
+    "CACP syndrome",
+    "Pericarditis-arthropathy-camptodactyly syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2848",
+      "url": "https://www.orpha.net/en/disease/detail/2848",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Johnson 2021: Syndrome of progressive deforming non-inflammatory arthritis of childhood: two patients of camptodactyly-arthropathy-coxa vara-pericarditis syndrome",
+      "url": "https://doi.org/10.1007/s00296-020-04688-0",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Sparchez 2025: Ultrasound's role in differentiating camptodactyly-arthropathy-coxa vara-pericarditis (CACP) syndrome from inflammatory arthritis in children. A narrative review",
+      "url": "https://doi.org/10.11152/mu-4452",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Ciullini 2014: CACP syndrome: identification of five novel mutations and of the first case of UPD in the largest European cohort",
+      "url": "https://doi.org/10.1038/ejhg.2013.123",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "CACP syndrome is a rare inherited condition. It causes joint problems that are not caused by inflammation. It also causes bent fingers. It can cause hip deformities. It can also affect the lining of the heart.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Camptodactyly-arthropathy-coxa vara-pericarditis (CACP) syndrome is a rare genetic disorder characterized by a combination of congenital flexion contractures of the fingers (camptodactyly), non-inflammatory joint swelling (arthropathy), hip deformities (coxa vara), and recurrent pericarditis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "CACP syndrome is a rare inherited condition. It is passed down in an autosomal recessive way. It is caused by changes in the PRG4 gene. This gene makes a protein called proteoglycan 4. This protein is the main lubricant for joints and tendon surfaces. The condition is marked by joint problems that are not caused by inflammation. It also causes hip deformities. It can cause sterile inflammation of the lining of the heart.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Camptodactyly-Arthropathy-Coxa vara-Pericarditis (CACP) syndrome is a rare autosomal recessive disorder caused by mutations in PRG4 gene that encodes for proteoglycan 4, a mucin-like glycoprotein that is the major lubricant for joints and tendon surfaces."
+        },
+        {
+          "src": "S2",
+          "quote": "It is characterized by non-inflammatory arthropathy, coxa vara deformity, and sterile pericarditis."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often misdiagnosed as juvenile idiopathic arthritis, leading to delayed diagnosis and inappropriate treatments. In one study of two children, diagnosis was delayed until ages 12 and 13, and both had received immunomodulatory therapy for suspected inflammatory arthritis. Clues to the correct diagnosis include symmetrical arthropathy of large joints, camptodactyly, and normal inflammatory parameters.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Both the children had a delay in diagnosis (age at diagnosis- 12 and 13 years, respectively) and had received immunomodulatory therapy for suspected inflammatory arthritis. Presence of symmetrical arthropathy of large joints, camptodactyly, and normal inflammatory parameters are clues that indicated CACP syndrome."
+        },
+        {
+          "src": "S3",
+          "quote": "In early childhood, the clinical presentation is dominated by the articular manifestations that can easily mimic juvenile idiopathic arthritis, often leading to delayed diagnosis and inappropriate treatments."
+        }
+      ]
+    },
+    {
+      "text": "Arthropathy in CACP syndrome mainly involves the knees, wrists, ankles, and hips. Pericarditis is usually mild, but can rarely present with severe symptoms requiring surgical intervention. In the two children described in the review, both had severe constrictive pericarditis requiring pericardiectomy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Arthropathy in CACP syndrome mainly involves knees, wrists, ankles, and hips. Pericarditis is usually mild, however, can present rarely with severe symptoms requiring surgical intervention."
+        },
+        {
+          "src": "S2",
+          "quote": "Both had severe constrictive pericarditis requiring pericardiectomy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Very common signs",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Wrist swelling: Very frequent (99-80%). Camptodactyly of toe: Very frequent (99-80%). Coxa vara: Very frequent (99-80%). Lumbar hyperlordosis: Very frequent (99-80%). Osteoarthritis of the elbow: Very frequent (99-80%). Knee osteoarthritis: Very frequent (99-80%). Polyarticular arthropathy: Very frequent (99-80%). Flattened femoral head: Very frequent (99-80%). Camptodactyly of finger: Very frequent (99-80%)."
+        }
+      ],
+      "value": "99-80%"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Camptodactyly-Arthropathy-Coxa vara-Pericarditis (CACP) syndrome is a rare autosomal recessive disorder caused by mutations in PRG4 gene that encodes for proteoglycan 4, a mucin-like glycoprotein that is the major lubricant for joints and tendon surfaces."
+        }
+      ],
+      "value": "PRG4 gene"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Number of reported cases",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "On literature review, a total of 98 mutation-proven cases of CACP syndrome have been reported till date."
+        }
+      ],
+      "value": "98 cases"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "CACP syndrome is caused by changes in the PRG4 gene. This gene makes proteoglycan 4, the main lubricant for joints and tendon surfaces.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Camptodactyly-Arthropathy-Coxa vara-Pericarditis (CACP) syndrome is a rare autosomal recessive disorder caused by mutations in PRG4 gene that encodes for proteoglycan 4, a mucin-like glycoprotein that is the major lubricant for joints and tendon surfaces."
+        }
+      ]
+    },
+    {
+      "text": "Joint problems in CACP syndrome mainly affect the knees, wrists, ankles, and hips.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Arthropathy in CACP syndrome mainly involves knees, wrists, ankles, and hips."
+        }
+      ]
+    },
+    {
+      "text": "The condition causes congenital flexion contractures of the fingers (camptodactyly) and hip deformities (coxa vara).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Camptodactyly-arthropathy-coxa vara-pericarditis (CACP) syndrome is a rare genetic disorder characterized by a combination of congenital flexion contractures of the fingers (camptodactyly), non-inflammatory joint swelling (arthropathy), hip deformities (coxa vara), and recurrent pericarditis."
+        }
+      ]
+    },
+    {
+      "text": "In some people, the lining of the heart (pericardium) becomes inflamed, which can rarely become severe and require surgery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pericarditis is usually mild, however, can present rarely with severe symptoms requiring surgical intervention."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can present in infancy, childhood, or the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy to childhood",
+      "title": "Early presentation"
+    },
+    {
+      "text": "In early childhood, the clinical presentation is dominated by joint problems that can mimic juvenile idiopathic arthritis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In early childhood, the clinical presentation is dominated by the articular manifestations that can easily mimic juvenile idiopathic arthritis, often leading to delayed diagnosis and inappropriate treatments."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Joint problems"
+    }
+  ],
+  "body": [
+    {
+      "text": "Non-inflammatory arthropathy mainly involving the knees, wrists, ankles, and hips. Osteoarthritis of the elbow and knee is very frequent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Arthropathy in CACP syndrome mainly involves knees, wrists, ankles, and hips."
+        },
+        {
+          "src": "S1",
+          "quote": "Osteoarthritis of the elbow: Very frequent (99-80%). Knee osteoarthritis: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "Congenital flexion contractures (camptodactyly) of the fingers and toes are very frequent.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Camptodactyly-arthropathy-coxa vara-pericarditis (CACP) syndrome is a rare genetic disorder characterized by a combination of congenital flexion contractures of the fingers (camptodactyly), non-inflammatory joint swelling (arthropathy), hip deformities (coxa vara), and recurrent pericarditis."
+        },
+        {
+          "src": "S1",
+          "quote": "Camptodactyly of toe: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Camptodactyly of finger: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Fingers and toes",
+      "name": "Fingers and toes"
+    },
+    {
+      "text": "Coxa vara deformity and flattened femoral head are very frequent. Short femoral neck is frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Coxa vara: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Flattened femoral head: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short femoral neck: Frequent (79-30%)."
+        }
+      ],
+      "part": "Hips",
+      "name": "Hips"
+    },
+    {
+      "text": "Pericarditis (inflammation of the lining of the heart) is occasional. Mitral valve prolapse and mitral regurgitation are also occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Mitral valve prolapse: Occasional (29-5%). Mitral regurgitation: Occasional (29-5%). Pericarditis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Osteoporosis and bone cysts are frequent. Lumbar hyperlordosis is very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Osteoporosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Bone cyst: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Lumbar hyperlordosis: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is often misdiagnosed as juvenile idiopathic arthritis. Clues to the correct diagnosis include symmetrical arthropathy of large joints, camptodactyly, and normal inflammatory parameters.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Presence of symmetrical arthropathy of large joints, camptodactyly, and normal inflammatory parameters are clues that indicated CACP syndrome."
+        },
+        {
+          "src": "S3",
+          "quote": "In early childhood, the clinical presentation is dominated by the articular manifestations that can easily mimic juvenile idiopathic arthritis, often leading to delayed diagnosis and inappropriate treatments."
+        }
+      ]
+    },
+    {
+      "text": "Ultrasound may show specific features of joint involvement. These features may help tell CACP syndrome apart from inflammatory joint conditions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although not pathognomonic, ultrasound may provide specific ultrasound characteristics of joint involvement in CACP syndrome that help differentiate it from inflammatory arthropathies."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing is essential for early diagnosis. It is also essential for future genetic counselling for affected families.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Molecular confirmation is essential for early diagnosis and future genetic counselling for affected families."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "CACP syndrome can look very like inflammatory arthritis. This is especially true for juvenile idiopathic arthritis. The key difference is that CACP has normal inflammatory markers. It is not inflammatory. Juvenile idiopathic arthritis is inflammatory.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Camptodactyly-arthropathy-coxa vara-pericarditis (CACP) syndrome is a rare familial arthropathy of childhood, commonly misdiagnosed as juvenile idiopathic arthritis."
+        },
+        {
+          "src": "S2",
+          "quote": "Presence of symmetrical arthropathy of large joints, camptodactyly, and normal inflammatory parameters are clues that indicated CACP syndrome."
+        },
+        {
+          "src": "S3",
+          "quote": "In early childhood, the clinical presentation is dominated by the articular manifestations that can easily mimic juvenile idiopathic arthritis, often leading to delayed diagnosis and inappropriate treatments."
+        }
+      ],
+      "name": "Juvenile idiopathic arthritis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to remove the pericardium (lining of the heart) is required in cases of severe constrictive pericarditis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Both had severe constrictive pericarditis requiring pericardiectomy."
+        },
+        {
+          "src": "S2",
+          "quote": "Pericarditis is usually mild, however, can present rarely with severe symptoms requiring surgical intervention."
+        }
+      ],
+      "name": "Pericardiectomy",
+      "use": "Severe constrictive pericarditis",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "CACP syndrome is inherited in an autosomal recessive way. Genetic testing is essential for future genetic counselling for affected families.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "Molecular confirmation is essential for early diagnosis and future genetic counselling for affected families."
+        }
+      ],
+      "q": "Inheritance pattern"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "Could my child's joint problems be CACP syndrome rather than juvenile idiopathic arthritis?",
+        "What tests can confirm the diagnosis, and how long do they take?",
+        "What are the normal inflammatory parameters, and how do they help distinguish CACP from other conditions?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What treatments are available for the joint problems, and how effective are they?",
+        "How often will my child need to be monitored for heart problems?",
+        "Are there any specific exercises or therapies that can help with the joint stiffness?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of other children in our family being affected?",
+        "What genetic counselling is available for our family?",
+        "How can we prepare for the long-term management of this condition?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

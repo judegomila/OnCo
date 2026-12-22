@@ -1,0 +1,473 @@
+{
+  "orpha": "137834",
+  "slug": "frank-ter-haar-syndrome",
+  "name": "Frank-Ter Haar syndrome",
+  "synonyms": [
+    "Ter Haar syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:137834",
+      "url": "https://www.orpha.net/en/disease/detail/137834",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Basaran 2021: Anesthetic management of scoliosis operation in a pediatric patient with Frank-ter Haar syndrome: a case report",
+      "url": "https://doi.org/10.1016/j.bjane.2020.11.005",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ghadimi 2024: Anesthesia and Airway Management in a Child with Frank Ter Haar Syndrome Suspected Difficult Airway Undergoing Cardiac Surgery: A Case Report",
+      "url": "https://doi.org/10.5812/aapm-144682",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Zrhidri 2017: Identification of two novel SH3PXD2B gene mutations in Frank-Ter Haar syndrome by exome sequencing: Case report and review of the literature",
+      "url": "https://doi.org/10.1016/j.gene.2017.07.011",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Durand 2020: A severe case of Frank-ter Haar syndrome and literature review: Further delineation of the phenotypical spectrum",
+      "url": "https://doi.org/10.1016/j.ejmg.2020.103857",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Frank-Ter Haar syndrome is a rare inherited condition that affects the bones, heart, and face. It is caused by changes in the SH3PXD2B gene and is passed from parents in an autosomal recessive way.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Frank-Ter Haar syndrome. ORPHA:137834. Also called: Ter Haar syndrome.\nGenes: SH3PXD2B.\nAge of onset: Antenatal, Neonatal.\nInheritance: Autosomal recessive."
+      },
+      {
+        "src": "S2",
+        "quote": "Frank-ter Haar syndrome is a rare disorder characterized by multiple skeletal, cardiovascular abnormalities, and facial features."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Frank-Ter Haar syndrome (FTHS) is a rare autosomal recessive multisystem disorder caused by mutations in the SH3PXD2B gene on chromosome 5q35.1. The gene is involved in the formation of podosomes and invadopodia, which play a role in extracellular matrix remodelling and cell migration. Loss-of-function mutations in this gene are the primary cause of the syndrome, though genetic heterogeneity has been suggested as some cases test negative for SH3PXD2B mutations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Frank-ter Haar syndrome (FTHS) is a rare autosomal-recessive disease and characterized by skeletal, cardiovascular, and ocular abnormalities. Mutations in the SH3PXD2B gene on chromosome 5q35.1 are the most common underlying genetic defect in FTHS."
+        },
+        {
+          "src": "S5",
+          "quote": "Frank-ter Haar syndrome (FTHS) is a rare autosomal recessive syndrome resulting from mutations in the SH3PXD2B gene involved in the formation of podosomes and invadopodia which have a role in extracellular matrix remodelling and cell migration."
+        },
+        {
+          "src": "S3",
+          "quote": "Therefore, it is evident that FTHS cannot be solely attributed to SH3PXD2B mutations. This should be considered during the diagnostic process, especially when suspected cases of FTHS test negative for SH3PXD2B mutations."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterised by a distinct set of facial features, skeletal abnormalities, eye problems, and heart defects. Facial features include a wide mouth, coarse features, widely spaced eyes, and a wide nasal bridge. Skeletal issues can include short fingers and scoliosis. Eye problems often involve an unusually large cornea (megalocornea) and glaucoma. Heart defects such as atrial septal defects, ventricular septal defects, and mitral valve problems are frequently reported.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Wide mouth: Very frequent (99-80%). Coarse facial features: Very frequent (99-80%). Hypertelorism: Very frequent (99-80%). Short philtrum: Very frequent (99-80%). Wide nasal bridge: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Brachydactyly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "The syndrome is characterized by multiple skeletal abnormalities, developmental delay, and characteristic facial features (unusually large cornea, flattened back of the head, wide fontanels, prominent forehead, widely spaced eyes, prominent eyes, full cheeks, and small chin)."
+        },
+        {
+          "src": "S3",
+          "quote": "Frank ter Haar syndrome is characterized by brachycephaly, wide fontanels, frontal prominence, glaucoma, megalocornea, micrognathia, hypertelorism, skeletal abnormalities and deformities, as well as cardiac defects such as atrial septal defect (ASD), ventricular septal defect (VSD), and mitral valve deformity"
+        }
+      ]
+    },
+    {
+      "text": "The natural history of FTHS is not fully understood, as very few cases have been reported worldwide. The condition is extremely rare, with fewer than one in a million people affected worldwide.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Since very few patients are described in the literature, and 2 out of the 3 patients carrying the c.969delG mutation had a favourable clinical course, more cases are needed to better characterize the phenotype and understand the natural history of this syndrome."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Prevalence worldwide",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "Primary gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SH3PXD2B."
+        }
+      ],
+      "value": "SH3PXD2B"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Antenatal or Neonatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change (mutation) in the SH3PXD2B gene affects how the body's cells build and repair their surrounding structure.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Frank-ter Haar syndrome (FTHS) is a rare autosomal recessive syndrome resulting from mutations in the SH3PXD2B gene involved in the formation of podosomes and invadopodia which have a role in extracellular matrix remodelling and cell migration."
+        }
+      ]
+    },
+    {
+      "text": "Signs of the condition can be present before birth or at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "Skeletal issues can include short fingers, a curved spine, and other bone abnormalities.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Brachydactyly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Kyphosis: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "The eyes can grow too large (megalocornea) and pressure inside the eye can rise (glaucoma).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common ocular finding is macrocornea with or without glaucoma."
+        }
+      ]
+    },
+    {
+      "text": "The heart may have holes between its chambers or problems with its valves.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "cardiac defects such as atrial septal defect (ASD), ventricular septal defect (VSD), and mitral valve deformity"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Signs of the condition can be present before birth or at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Antenatal and Neonatal",
+      "title": "Before birth and at birth"
+    },
+    {
+      "text": "In one report, an 8-year-old boy with FTHS had surgery for scoliosis, showing that skeletal problems may require surgical intervention in later childhood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We present the anesthesia management of an 8-year-old boy with Frank-ter Haar syndrome who underwent posterior spinal instrumentation operation for scoliosis."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Wide mouth, coarse features, widely spaced eyes, wide nasal bridge, small chin, and full cheeks.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Wide mouth: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Coarse facial features: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertelorism: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Wide nasal bridge: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "characteristic facial features (unusually large cornea, flattened back of the head, wide fontanels, prominent forehead, widely spaced eyes, prominent eyes, full cheeks, and small chin)."
+        }
+      ],
+      "part": "Face",
+      "name": "Facial features"
+    },
+    {
+      "text": "Unusually large cornea (megalocornea) and glaucoma.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common ocular finding is macrocornea with or without glaucoma."
+        },
+        {
+          "src": "S3",
+          "quote": "Primarily, macrocornea, glaucoma, hypertelorism, and colobomas have been identified as ocular and orbital abnormalities associated with FTHS."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eye abnormalities"
+    },
+    {
+      "text": "Atrial septal defects, ventricular septal defects, mitral valve prolapse, and other congenital heart defects.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Mitral valve prolapse: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "cardiac defects such as atrial septal defect (ASD), ventricular septal defect (VSD), and mitral valve deformity"
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart defects"
+    },
+    {
+      "text": "Short fingers (brachydactyly), scoliosis, kyphosis, and bone loss (osteolysis).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Brachydactyly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Kyphosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Osteolysis: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Skeletal abnormalities"
+    },
+    {
+      "text": "Thickened skin and acne.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Acne: Very frequent (99-80%). Thickened skin: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin changes"
+    },
+    {
+      "text": "Overgrown gums, delayed tooth eruption, and premature tooth loss.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gingival overgrowth: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed eruption of teeth: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Premature loss of teeth: Frequent (79-30%)."
+        }
+      ],
+      "part": "Mouth and teeth",
+      "name": "Dental issues"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Genetic testing, such as whole exome sequencing, is a tool for diagnosing FTHS by identifying mutations in the SH3PXD2B gene.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our study shows also, that exome sequencing is a powerful and a cost-effective tool for the diagnosis of a supposed genetically heterogeneous disorder such FTHS."
+        },
+        {
+          "src": "S4",
+          "quote": "We report the first description of a Moroccan FTHS patient with two novel compound heterozygous mutations c.806G>A; p.Trp269* (maternal allele) and c.892delC; p.Asp299Thrfs*44 (paternal allele) in the SH3PXD2B gene."
+        }
+      ]
+    },
+    {
+      "text": "It is important to note that not all cases will have a mutation found in the SH3PXD2B gene. Genetic heterogeneity means that other genes may be involved, so a negative test does not rule out the condition if the clinical features are strong.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Therefore, it is evident that FTHS cannot be solely attributed to SH3PXD2B mutations. This should be considered during the diagnostic process, especially when suspected cases of FTHS test negative for SH3PXD2B mutations."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way. This means a child must inherit two copies of the changed gene, one from each parent, to have the condition. Parents are usually healthy carriers with one copy of the change.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S4",
+          "quote": "Sanger sequencing confirmed this mutation in the affected girl and demonstrated that her parents carry this mutation in heterozygous state."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "FTHS is inherited in an autosomal recessive way, meaning both parents must carry a change in the gene for a child to be affected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "What are the chances for future children?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Relevant medical specialists should be consulted before surgery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We think that the relevant medical specialists should be consulted before the surgery, and their recommendations about the patient should be taken into consideration."
+        }
+      ],
+      "title": "Medical care"
+    },
+    {
+      "text": "For these patients, it is essential to expect that putting a breathing tube into the airway might be hard before surgery. All necessary preparations must be made.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In these patients, it is vital to anticipate possible difficult intubation before surgery and make all necessary preparations."
+        }
+      ],
+      "title": "Anaesthesia and surgery"
+    },
+    {
+      "text": "Developmental delay is a feature of the syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The syndrome is characterized by multiple skeletal abnormalities, developmental delay, and characteristic facial features"
+        }
+      ],
+      "title": "Development"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What specific gene changes were found in my child's test results?",
+        "Is there a chance that other genes could be involved if the SH3PXD2B test is negative?",
+        "What does the diagnosis mean for my child's long-term health?"
+      ]
+    },
+    {
+      "when": "About treatment and surgery",
+      "qs": [
+        "How will the anaesthetic team manage the risk of a difficult airway during surgery?",
+        "What are the risks and benefits of the proposed heart or spine surgery?",
+        "How will my child's heart and lungs be monitored after surgery?"
+      ]
+    },
+    {
+      "when": "About family and future",
+      "qs": [
+        "What are the chances of my other children or future children being affected?",
+        "Can my partner and I be tested to see if we are carriers?",
+        "What support services are available for my child's development and daily living?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The natural history of the syndrome is not fully understood because very few patients have been described in the literature. More cases are needed to better characterise the phenotype and understand how the condition progresses.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Since very few patients are described in the literature, and 2 out of the 3 patients carrying the c.969delG mutation had a favourable clinical course, more cases are needed to better characterize the phenotype and understand the natural history of this syndrome."
+        }
+      ]
+    },
+    {
+      "text": "FTHS cannot be solely attributed to SH3PXD2B mutations, as mutations in other genes responsible for TKS4 regulation have been observed in some patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mutations in other genes responsible for TKS4 regulation were also observed in the same patients. Therefore, it is evident that FTHS cannot be solely attributed to SH3PXD2B mutations."
+        }
+      ]
+    }
+  ]
+}

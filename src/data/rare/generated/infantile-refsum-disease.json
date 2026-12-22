@@ -1,0 +1,497 @@
+{
+  "orpha": "772",
+  "slug": "infantile-refsum-disease",
+  "name": "Infantile Refsum disease",
+  "synonyms": [
+    "IRD",
+    "Mild PBD-ZSD",
+    "Mild peroxisome biogenesis disorder-Zellweger spectrum disorder"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:772",
+      "url": "https://www.orpha.net/en/disease/detail/772",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Acharya 2012: Medical-dental findings and management of a child with infantile Refsum disease: a case report",
+      "url": "https://doi.org/10.1111/j.1754-4505.2012.00248.x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Elghawy 2021: Ophthalmic Diagnosis and Novel Management of Infantile Refsum Disease with Combination Docosahexaenoic Acid and Cholic Acid",
+      "url": "https://doi.org/10.1155/2021/1345937",
+      "kind": "guideline"
+    }
+  },
+  "tldr": {
+    "text": "Infantile Refsum disease is a rare disorder that affects how the body breaks down a type of fat called phytanic acid. This can lead to problems with vision, hearing, and development, often starting in early childhood.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Infantile Refsum disease is a rare peroxisomal biogenesis disorder characterized by impaired alpha-oxidation and accumulation of phytanic acid in the tissues."
+      },
+      {
+        "src": "S2",
+        "quote": "Multiple signs and symptoms of IRD begin in infancy and progress through early childhood, including hearing and visual impairment, intellectual and growth impairment, seizures, liver involvement, and orofacial and dental abnormalities."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Infantile Refsum disease (IRD) is a mild form of a group of conditions called peroxisome biogenesis disorders, which are part of the Zellweger spectrum. It is caused by changes in genes that help build peroxisomes, small structures in cells that process fats. Because these structures do not work properly, a fat called phytanic acid builds up in the body.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "IRD is a mild Zellweger spectrum disorder characterized by retinitis pigmentosa-like fundi, developmental delay, sensorineural hearing loss, ataxia, and hepatomegaly."
+        },
+        {
+          "src": "S3",
+          "quote": "The pathophysiology of IRD is driven by pathogenic variations in one of the 12 different genetic PEX genes that code for the biogenesis of peroxisomes. This peroxisomal biogenesis abnormality leads to defective alpha-oxidation of dietary phytanic acid, a branched chain fatty acid present in meat, fish oils, and dairy products."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern. The condition can affect people of any age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ]
+    },
+    {
+      "text": "Common signs include problems with vision, such as night blindness and a narrowing of the field of vision, and hearing loss. Many people also experience delays in reaching developmental milestones, low muscle tone, and weakness. The liver may be enlarged.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Very frequent (99-80%). Rod-cone dystrophy: Very frequent (99-80%). Nyctalopia: Very frequent (99-80%). Constriction of peripheral visual field: Very frequent (99-80%). Global developmental delay: Very frequent (99-80%). Failure to thrive: Very frequent (99-80%). Hepatomegaly: Very frequent (99-80%). Progressive muscle weakness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Frequent (79-30%). Sensorineural hearing impairment: Frequent (79-30%). Nystagmus: Frequent (79-30%). Atypical behavior: Frequent (79-30%). Ataxia: Frequent (79-30%). Hypotonia: Frequent (79-30%). Spasticity: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "A key step in diagnosis is measuring levels of very long chain fatty acids and phytanic acid in the blood, followed by genetic testing to confirm the specific gene changes involved.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Measurement of serum very long chain fatty acids showed elevation of C26:0 and C22:0 puritanic acid and phytanic acid, suggestive of a possible peroxisomal biogenesis disorder."
+        },
+        {
+          "src": "S3",
+          "quote": "Genetic evaluation revealed that she was homozygous for a PEX1 mutation (c.2528 G>A, p. GLY843ASB) consistent with infantile Refsum disease."
+        }
+      ]
+    },
+    {
+      "text": "Management focuses on limiting the build-up of phytanic acid. This is primarily done through a diet that restricts phytanic acid. In some cases, other treatments like hearing aids or specific medications may be used to manage symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Traditionally, mainstay treatment for this condition has been a phytanic acid-restricted diet, although supplementation with either docosahexaenoic acid or cholic acid has rarely been described in the literature."
+        },
+        {
+          "src": "S3",
+          "quote": "Our patient has benefitted from hearing aids, a switch to a vegan diet, and adjunctive treatment with a combination of docosahexaenoic acid and cholic acid, which appeared to slow progression of her IRD."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "What it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "IRD is a mild Zellweger spectrum disorder characterized by retinitis pigmentosa-like fundi, developmental delay, sensorineural hearing loss, ataxia, and hepatomegaly."
+        }
+      ],
+      "value": "Mild Zellweger spectrum disorder"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "A key chemical change",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Very long chain fatty acid accumulation: Very frequent (99-80%). Elevated levels of phytanic acid: Very frequent (99-80%)."
+        }
+      ],
+      "value": "High phytanic acid"
+    },
+    {
+      "text": "A common early sign",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Within the limited literature, retinal pigmentary degeneration and accompanying night blindness are commonly reported as earliest ocular clinical manifestations of IRD."
+        }
+      ],
+      "value": "Night blindness"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Because the peroxisomes do not work correctly, the body cannot break down a fat called phytanic acid.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This peroxisomal biogenesis abnormality leads to defective alpha-oxidation of dietary phytanic acid, a branched chain fatty acid present in meat, fish oils, and dairy products."
+        }
+      ]
+    },
+    {
+      "text": "Phytanic acid builds up in tissues, especially in the nervous system and liver.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinical symptoms arise when excess phytanic acid accumulates in nervous tissues and liver."
+        }
+      ]
+    },
+    {
+      "text": "This build-up causes damage to the eyes, leading to vision loss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Vision loss also occurs secondary to deposition of excess phytanic acid within ocular tissue, manifesting as photoreceptor and ganglion cell death primarily in peripheral fields."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In infancy, symptoms can begin with severe liver problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At the age of four months, she presented with severe hepatic dysfunction, with elevated serum levels of transaminases, and liver biopsy results were consistent with Alagille syndrome or a peroxisomal storage disorder."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "In early childhood, problems with vision and hearing often become more noticeable, and delays in development may be apparent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Multiple signs and symptoms of IRD begin in infancy and progress through early childhood, including hearing and visual impairment, intellectual and growth impairment, seizures, liver involvement, and orofacial and dental abnormalities."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Early childhood"
+    },
+    {
+      "text": "As a child grows, muscle weakness can develop.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Progressive muscle weakness: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Problems with vision are very common. This can include night blindness, a narrowing of the field of vision, and changes to the retina that can look like retinitis pigmentosa. Some people may also develop swelling in the macula, the part of the eye responsible for sharp central vision.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Very frequent (99-80%). Rod-cone dystrophy: Very frequent (99-80%). Nyctalopia: Very frequent (99-80%). Constriction of peripheral visual field: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "We present a case of infantile Refsum disease in a child with retinitis pigmentosa-like ocular findings, sensorineural hearing loss, and self-resolving hepatic disease, who developed novel findings of macular edema refractory to carbonic anhydrase inhibitors."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Hearing loss is frequent and is usually sensorineural, meaning it is caused by damage to the inner ear or the nerve that carries sound to the brain. Hearing aids can be helpful.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Frequent (79-30%). Sensorineural hearing impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Following the diagnosis, the patient was started on a phytanic acid-restricted diet and underwent audiology evaluation with subsequent hearing aid prescription for severe sensorineural hearing loss."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "The liver can be enlarged (hepatomegaly) and may show signs of dysfunction, especially in infancy. In some cases, these liver problems can improve on their own.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "It is interesting that the patient's earlier liver abnormalities had stabilized without specific treatments following a genetic diagnosis in infancy."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Some children may have short stature and difficulty gaining weight (failure to thrive).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Failure to thrive: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Growth",
+      "name": "Growth"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Because the signs of the condition can be seen in many other conditions, the diagnosis can be delayed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Low incidence and relatively nonspecific presentation may lead to a delay in diagnosis of the disease."
+        }
+      ]
+    },
+    {
+      "text": "A key test is a blood test to measure levels of very long chain fatty acids and phytanic acid. High levels of these fats suggest a problem with peroxisomes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Measurement of serum very long chain fatty acids showed elevation of C26:0 and C22:0 puritanic acid and phytanic acid, suggestive of a possible peroxisomal biogenesis disorder."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis is confirmed with genetic testing, which looks for changes in the genes that are known to cause the condition, such as the PEX1 gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Genetic evaluation revealed that she was homozygous for a PEX1 mutation (c.2528 G>A, p. GLY843ASB) consistent with infantile Refsum disease."
+        }
+      ]
+    },
+    {
+      "text": "Eye tests, such as an electroretinogram (ERG) which measures how the light-sensitive cells in the eye are working, can also show significant problems and support the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Review of an electroretinogram (ERG) obtained under anesthesia at an outside facility revealed complete extinction of scotopic and photopic responses."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The eye changes in IRD can look very similar to retinitis pigmentosa, a group of conditions that cause vision loss. However, IRD is usually associated with other problems like hearing loss and developmental delay.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients often present with fundus changes resembling retinitis pigmentosa, developmental delay, sensorineural hearing loss, ataxia, and hepatomegaly."
+        }
+      ],
+      "name": "Retinitis pigmentosa"
+    },
+    {
+      "text": "IRD is part of a spectrum of conditions called the Zellweger spectrum.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "IRD is a mild Zellweger spectrum disorder characterized by retinitis pigmentosa-like fundi, developmental delay, sensorineural hearing loss, ataxia, and hepatomegaly."
+        }
+      ],
+      "name": "Other peroxisomal disorders"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A diet that restricts phytanic acid is the main treatment. This means avoiding foods like meat, fish oils, and dairy products that contain this fat. The goal is to slow down the build-up of phytanic acid in the body.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Traditionally, mainstay treatment for this condition has been a phytanic acid-restricted diet, although supplementation with either docosahexaenoic acid or cholic acid has rarely been described in the literature."
+        },
+        {
+          "src": "S3",
+          "quote": "This peroxisomal biogenesis abnormality leads to defective alpha-oxidation of dietary phytanic acid, a branched chain fatty acid present in meat, fish oils, and dairy products."
+        }
+      ],
+      "name": "Phytanic acid-restricted diet",
+      "use": "To limit the build-up of phytanic acid",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cholic acid has been used in IRD, often with DHA, but studies have not clearly shown that it improves growth or development in these patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Similarly, despite FDA approval, studies surrounding cholic acid supplementation have not demonstrated improved growth and development or reduced urinary excretion of toxic intermediates in these patients."
+        }
+      ],
+      "name": "Cholic acid",
+      "use": "To help manage the condition",
+      "watch": "Studies have not shown that it improves growth or development in people with peroxisomal disorders.",
+      "standing": "In use"
+    },
+    {
+      "text": "Hearing aids are used to help people with hearing loss caused by the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Following the diagnosis, the patient was started on a phytanic acid-restricted diet and underwent audiology evaluation with subsequent hearing aid prescription for severe sensorineural hearing loss."
+        }
+      ],
+      "name": "Hearing aids",
+      "use": "To help with hearing loss",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Plasma exchange is a procedure to remove phytanic acid directly from the blood. It has been suggested as a treatment when diet alone is not enough to lower the levels of this fat in the blood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Plasma exchange therapy has also been proposed to remove phytanic acid directly from the blood and has been demonstrated to improve patient outcomes when dietary restriction is insufficient in managing plasma phytanic acid."
+        }
+      ],
+      "name": "Plasma exchange",
+      "use": "To remove phytanic acid from the blood",
+      "watch": "It is used when diet is not enough to manage the levels of phytanic acid.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is the condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "One case report noted that a child's developmental delay improved and she began excelling in schoolwork after starting treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The patient's developmental delay improved on this treatment regimen, and the patient began excelling in schoolwork."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "Because the condition can affect hearing, people may need support with this sense. This can include using hearing aids.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Our patient has benefitted from hearing aids, a switch to a vegan diet, and adjunctive treatment with a combination of docosahexaenoic acid and cholic acid, which appeared to slow progression of her IRD."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Following a phytanic acid-restricted diet is an important part of managing the condition. This can be challenging, as the foods are not palatable, leading to lower patient compliance.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, phytanic acid-free foods are not palatable, leading to lower patient compliance with dietary regiments."
+        }
+      ],
+      "title": "Diet"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "Could the symptoms be caused by another condition?",
+        "What does the genetic test result mean for our family?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "How strict does the diet need to be?",
+        "Are there any new treatments we should know about?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What kind of support will my child need at school?",
+        "How often will we need to see a specialist?",
+        "What can we expect as my child gets older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how common the condition is, as there are no exact estimates of its prevalence.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The disorder is rare, although no exact estimates of IRD prevalence are available."
+        }
+      ]
+    },
+    {
+      "text": "The effectiveness of using docosahexaenoic acid and cholic acid together to treat IRD is not yet clear, and more research is needed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Additional research is needed to evaluate efficacy of DHA and cholic acid as combination therapy for IRD."
+        }
+      ]
+    },
+    {
+      "text": "The full range of symptoms and how the condition affects different people is not fully understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "IRD is rare, and its clinical characteristics have not been fully elucidated."
+        }
+      ]
+    }
+  ]
+}

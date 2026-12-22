@@ -1,0 +1,510 @@
+{
+  "orpha": "166291",
+  "slug": "dirofilariasis",
+  "name": "Dirofilariasis",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:166291",
+      "url": "https://www.orpha.net/en/disease/detail/166291",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Mus 2025: First Case of Human Ocular Dirofilariasis in the Aosta Valley Region: Clinical Management and Morphological-Molecular Confirmation",
+      "url": "https://doi.org/10.3390/pathogens14050423",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Salim 2026: Clinico-demographic profile and management outcomes of periocular and subconjunctival dirofilariasis in South India",
+      "url": "https://doi.org/10.4103/ijo.ijo_1134_25",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Saha 2022: Human Pulmonary Dirofilariasis: A Review for the Clinicians",
+      "url": "https://doi.org/10.1016/j.amjms.2021.07.017",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Aththanayaka 2024: Evolution of dirofilariasis diagnostic techniques from traditional morphological analysis to molecular-based techniques: a comprehensive review",
+      "url": "https://doi.org/10.3389/fpara.2024.1427449",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Thilakarathne 2023: Animal and Human Dirofilariasis in India and Sri Lanka: A Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.3390/ani13091551",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Momčilović 2025: Human dirofilariasis - A potentially significant nematode zoonosis in an era of climate change",
+      "url": "https://doi.org/10.1016/j.jinf.2025.106460",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Chaudhry 2019: Systematic Review of Lesser Known Parasitoses: Maxillofacial Dirofilariasis",
+      "url": "https://doi.org/10.1007/s12663-018-1139-7",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Dirofilariasis is an infection passed from animals to people. It is caused by thread-like worms called Dirofilaria. In people, it can form lumps under the skin, in parts of the eye, in the lungs, and in internal organs.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Dirofilariasis is a zoonotic infectious disease caused by filarioid nematodes of the genus Dirofilaria (Spirurida, Onchocercidae)."
+      },
+      {
+        "src": "S9",
+        "quote": "This disease can manifest as nodular lesions in subcutaneous tissues, various structures of the eye, the lungs and/or visceral organs."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Two species cause most human cases. Dirofilaria repens tends to form lumps under the skin and around the eye, while Dirofilaria immitis, the dog heartworm, usually causes a lump in the lung.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the two most common infecting humans are Dirofilaria repens, associated with subcutaneous and ocular pathologies, and Dirofilaria immitis, responsible for pulmonary dirofilariasis."
+        },
+        {
+          "src": "S5",
+          "quote": "Human pulmonary dirofilariasis (HPD) is a rare zoonotic disease caused by Dirofilaria immitis, the nematode responsible for canine cardiopulmonary dirofilariasis (dog heartworm)."
+        },
+        {
+          "src": "S5",
+          "quote": "Most patients are asymptomatic and present with an incidental pulmonary nodule that mimics primary or metastatic pulmonary malignancy."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms depend on where the worm settles. Around the eye, people often notice a lump on the eyelid, redness, itching, or a feeling that something is moving. In the lung, many people have no symptoms and the worm is found by chance on a chest scan, where it can look like a cancerous spot.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Lid swelling [ and ] was the most common symptom noted in 56 (70.9%) patients, followed by redness (n = 20, 25.3%), mild pain (n = 19, 24.1%), itching (n = 16, 20.2%), foreign body sensation (n = 7, 8.9%)"
+        },
+        {
+          "src": "S5",
+          "quote": "Most patients are asymptomatic and present with an incidental pulmonary nodule that mimics primary or metastatic pulmonary malignancy."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is difficult because the symptoms are not specific. The surest way is to remove the worm or a lump and examine it under a microscope. Genetic tests on the removed worm can confirm the exact species, which matters because different species look similar.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The reasons for this are associated with the limited use of routine tests and the non-pathognomonic symptoms of dirofilariasis, which can be easily confused with other conditions."
+        },
+        {
+          "src": "S2",
+          "quote": "The diagnosis of ocular dirofilariasis is based on the microscopic identification of the worm extracted from the lesion or from the examination of a histological section of a biopsy."
+        },
+        {
+          "src": "S2",
+          "quote": "Molecular techniques are a very useful complementary tool, especially where the parasite’s morphology is altered by the host’s immune response or where the parasite’s microhabitat leads to confusion."
+        },
+        {
+          "src": "S8",
+          "quote": "The low specificity of histopathology to speciate the various Dirofilaria spp. may lead to misdiagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is usually to remove the worm surgically, which often cures the infection. Drug treatments used for heartworm in dogs are not indicated for people because the worm does not reproduce in them. Prevention focuses on stopping mosquito bites and treating pets.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The surgical removal of the worm is the treatment of choice, and it is usually curative, as pharmacological treatments are usually unnecessary and ineffective."
+        },
+        {
+          "src": "S3",
+          "quote": "But in the case of human dirofilariasis, concurrent use of oral anti-helminthic therapy is not indicated since Dirofilaria in humans is considered reproductively inactive."
+        },
+        {
+          "src": "S2",
+          "quote": "Dirofilariasis prevention is fundamental in areas where these mosquitoes might carry the parasite, and involves control measures such as disinfestation, the use of repellents and protective clothing, limiting outdoor exposure, and administering antiparasitic treatments to pets to prevent mosquito bites."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Most human cases in India and Sri Lanka were caused by one species",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Interestingly, D. repens is reported to circulate in both dogs (prevalence of 35.8% (95% CI: 11.23-60.69)) and humans (97% of published case reports) in India and Sri Lanka"
+        }
+      ],
+      "value": "97% of published case reports"
+    },
+    {
+      "text": "Most common place the worm is found in people",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "with the eye (ocular) being the most commonly affected body system at 30.1% (98/260)"
+        }
+      ],
+      "value": "Eye (30.1%)"
+    },
+    {
+      "text": "Largest group of eye cases reported in one study",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We report a total of 79 cases of periocular and subconjunctival dirofilariasis, which is the largest number of cases reported in the literature to date."
+        }
+      ],
+      "value": "79 cases"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mosquito bites an animal, usually a dog, that carries the worm's tiny larvae in its blood.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The transmission cycle begins when a competent vector (mosquito) ingests a blood meal from a Dirofilaria -infected definitive host (e.g., dogs) with microfilaria in its blood."
+        }
+      ]
+    },
+    {
+      "text": "Inside the mosquito, the larvae grow into an infective stage and move to the mosquito's mouthparts.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The ingested microfilaria then matures from larval stage 1 to 3 (L1–L3) in the haemocoel of the infected mosquito vector in 2 to 3 weeks and then migrates to the mouth parts of this mosquito."
+        }
+      ]
+    },
+    {
+      "text": "In Dirofilaria repens, the larvae settle in a tissue, often under the skin, where they may grow into a worm.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In contrast to D. immitis , D. repens L4 larvae do not migrate but moult and mature into an adult within the subcutaneous tissues."
+        }
+      ]
+    },
+    {
+      "text": "The body's immune response builds up around the worm, causing a lump.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most often, this creates a pseudocapsule or an inflammatory tissue barrier around the worm, restricting its mobility, and this can be palpated as a well-defined mass lesion."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "It can happen at any age, from babies to older adults.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Any age"
+    }
+  ],
+  "body": [
+    {
+      "text": "A lump on the eyelid, redness, itching, a feeling of something moving, or a worm visible under the clear surface of the eye.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Lid swelling [ and ] was the most common symptom noted in 56 (70.9%) patients, followed by redness (n = 20, 25.3%), mild pain (n = 19, 24.1%), itching (n = 16, 20.2%), foreign body sensation (n = 7, 8.9%)"
+        },
+        {
+          "src": "S2",
+          "quote": "a long whitish vermiform mobile mass was detected under the conjunctiva"
+        }
+      ],
+      "part": "Eye and eyelids",
+      "name": "Eye and eyelids"
+    },
+    {
+      "text": "A lump under the skin.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "This disease can manifest as nodular lesions in subcutaneous tissues"
+        }
+      ],
+      "part": "Skin and soft tissue",
+      "name": "Skin and soft tissue"
+    },
+    {
+      "text": "Often no symptoms, but sometimes pulmonary and systemic symptoms; a scan may show a round spot that can be mistaken for cancer.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Most patients are asymptomatic and present with an incidental pulmonary nodule that mimics primary or metastatic pulmonary malignancy."
+        },
+        {
+          "src": "S5",
+          "quote": "Some patients suffer from pulmonary and systemic symptoms in the acute phase of pneumonitis caused by pulmonary arterial occlusion by the preadult worms resulting in pulmonary infarction and intense inflammation."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Rare lumps in the mouth.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Dirofilariasis of the oral cavity is extremely rare and is usually seen as mucosal or submucosal nodules."
+        }
+      ],
+      "part": "Mouth and face",
+      "name": "Mouth and face"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A doctor looks at the lump or eye and may use an ultrasound, which can show a coiled worm moving inside a cyst.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "An ultrasound scan should be considered as the imaging of choice in suspected periocular dirofilariasis."
+        },
+        {
+          "src": "S3",
+          "quote": "The characteristic appearance in USG was a well-circumscribed hypoechoic lesion with the presence of a linear mobile/immobile tortuous structure with parallel echogenic walls."
+        }
+      ]
+    },
+    {
+      "text": "The worm or a piece of the lump is removed and examined under a microscope to see the worm's outer skin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The definitive diagnosis is by histopathology examination to look for specific morphological features, like the presence of longitudinal ridges on the cuticle."
+        }
+      ]
+    },
+    {
+      "text": "Genetic tests can confirm the species, which is important because different species look alike under a microscope.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Molecular methods provide the most accurate diagnosis, particularly for species differentiation."
+        },
+        {
+          "src": "S8",
+          "quote": "The low specificity of histopathology to speciate the various Dirofilaria spp. may lead to misdiagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests for antibodies can give false results, so they are not enough on their own.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "serological diagnosis typically does not provide sufficient interspecific discrimination."
+        },
+        {
+          "src": "S7",
+          "quote": "serological tests, including enzyme-linked immunosorbent assay (ELISA) and immunofluorescence assay (IFA), can be affected by cross-reactivity with antibodies against related parasites, potentially resulting in false-positive results and misdiagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "A lump in the skin, eye, or lung can look like a malignant growth.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "in clinical settings, nodules associated with dirofilariasis are often misdiagnosed as neoplastic lesions."
+        },
+        {
+          "src": "S5",
+          "quote": "Most patients are asymptomatic and present with an incidental pulmonary nodule that mimics primary or metastatic pulmonary malignancy."
+        }
+      ],
+      "name": "Cancer or a tumour"
+    },
+    {
+      "text": "A red, itchy eye with a lump can be mistaken for a common eye infection.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A subconjunctival worm usually presents with symptoms of redness, itching, foreign body sensation, and watering mimicking conjunctivitis."
+        }
+      ],
+      "name": "Conjunctivitis or a stye"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgical removal of the worm or the lump it has formed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The surgical removal of the worm is the treatment of choice, and it is usually curative, as pharmacological treatments are usually unnecessary and ineffective."
+        },
+        {
+          "src": "S3",
+          "quote": "Excisional biopsy is both diagnostic and therapeutic."
+        }
+      ],
+      "name": "Surgical removal",
+      "use": "To remove the worm and cure the infection",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A short course of oral steroids may be used to calm swelling before surgery.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A short course of oral steroids will help to reduce the initially pronounced edema and help to delineate the lesion more clearly before planning the surgical intervention."
+        }
+      ],
+      "name": "Oral steroids",
+      "use": "To reduce swelling around the lump",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ivermectin is used in dogs to treat microfilaria from D. repens, but in people with dirofilariasis, oral anti-helminthic therapy is not indicated since the worm is considered reproductively inactive.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For the D. repens microfilaraemia in dogs, the macrocyclic lactones (ivermectin) are used. But in the case of human dirofilariasis, concurrent use of oral anti-helminthic therapy is not indicated since Dirofilaria in humans is considered reproductively inactive."
+        }
+      ],
+      "name": "Ivermectin",
+      "use": "not indicated in people with dirofilariasis",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Dirofilariasis is not inherited. It is caught from a mosquito bite, so it does not run in families and cannot be passed from one person to another.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "Hence, there is no risk of person-to-person transmission."
+        },
+        {
+          "src": "S3",
+          "quote": "Humans are the accidental dead-end hosts, and the infection is transmitted via the bite of a mosquito vector."
+        }
+      ],
+      "q": "Can my child catch this from me?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Prevention is about avoiding mosquito bites: using repellent, wearing protective clothing, and limiting outdoor exposure in areas where mosquitoes might carry the parasite.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dirofilariasis prevention is fundamental in areas where these mosquitoes might carry the parasite, and involves control measures such as disinfestation, the use of repellents and protective clothing, limiting outdoor exposure, and administering antiparasitic treatments to pets to prevent mosquito bites."
+        }
+      ],
+      "title": "Prevention"
+    },
+    {
+      "text": "Keeping pets on regular anti-worm treatment helps break the cycle and lowers the risk of transmission to humans.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This last point helps to break the life cycle of the parasite and reduces the risk of transmission to humans."
+        },
+        {
+          "src": "S3",
+          "quote": "Hence, this zoonosis can only be prevented by controlling the mosquito vectors, the stray dog population, and treating the nematode infection of both pet and stray dogs with routine antihelmintics."
+        }
+      ],
+      "title": "Pets"
+    },
+    {
+      "text": "After the worm is removed, symptoms go away completely in most cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Following surgical removal, the symptoms resolved completely and rapidly, with no recurrence of ocular symptoms recorded during 12-month follow-up visits."
+        },
+        {
+          "src": "S3",
+          "quote": "All patients except one showed a complete resolution with a mean follow-up period of 7.63+/- 19.5 months"
+        }
+      ],
+      "title": "After treatment"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "Could this lump be a worm rather than a tumour or an infection?",
+        "What tests can show whether a worm is inside the lump?",
+        "Should I see an eye specialist or a surgeon?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "How will you make sure the whole worm is removed?",
+        "What are the chances of the swelling coming back?",
+        "Do I need any blood tests before the operation?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "How will we know the worm is gone for good?",
+        "What signs should make me come back sooner?",
+        "How can I protect my family and pets from getting this?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not known exactly how long a worm can survive in a person's body before it dies on its own.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Though the worm dies subsequently, the exact time taken for the same is unknown."
+        }
+      ]
+    },
+    {
+      "text": "It is not fully understood why India and Sri Lanka have different patterns of dirofilariasis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "It remains unknown why these kinds of distribution variations exist between these two countries."
+        }
+      ]
+    }
+  ]
+}

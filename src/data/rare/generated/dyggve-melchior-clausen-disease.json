@@ -1,0 +1,594 @@
+{
+  "orpha": "239",
+  "slug": "dyggve-melchior-clausen-disease",
+  "name": "Dyggve-Melchior-Clausen disease",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:239",
+      "url": "https://www.orpha.net/en/disease/detail/239",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kenis 2011: Management of progressive genu varum in a patient with Dyggve-Melchior-Clausen syndrome",
+      "url": "https://doi.org/10.3205/000148",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Eguchi 2001: [Anesthetic management of a patient with Dyggve-Melchior-Clausen syndrome]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11712346/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Yacoubian 2024: Total Hip Arthroplasty in Dyggve-Melchior-Clausen Syndrome: Literature Review and Case Report",
+      "url": "https://doi.org/10.1016/j.artd.2024.101402",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Dyggve-Melchior-Clausen disease is a rare inherited bone and cartilage disorder that causes short stature of the trunk and limbs, and intellectual disability. It is caused by changes in the DYM gene and is passed from both parents.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Genes: DYM. Age of onset: Infancy. Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S4",
+        "quote": "Dyggve-Melchior-Clausen (DMC) disease is a rare spondyloepiphyseal autosomal recessive disorder characterized by skeletal dysplasia and intellectual disability."
+      },
+      {
+        "src": "S2",
+        "quote": "DMC and SMC are both disorders of bone and cartilage that are characterized by short trunk and extremities and a barrel shaped chest, in addition to mental retardation and microcephaly,,,."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Dyggve-Melchior-Clausen (DMC) disease is a rare autosomal recessive skeletal dysplasia. It is caused by mutations in the DYM gene. The condition is characterized by short-trunk dwarfism, intellectual disability, and distinctive skeletal changes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Dyggve-Melchior-Clausen (DMC) disease is a rare spondyloepiphyseal autosomal recessive genetic disorder characterized by skeletal dysplasia and intellectual disability. The disorder is caused by mutations in the DYM gene located on the 18q12-12.1 chromosomal region."
+        },
+        {
+          "src": "S3",
+          "quote": "The Dyggve-Melchior-Clausen syndrome (DMCS) is a rare autosomal recessive skeletal dysplasia characterized by short-trunk dwarfism and mental retardation."
+        }
+      ]
+    },
+    {
+      "text": "The condition is extremely rare, with fewer than 1 in 1,000,000 cases worldwide. By 2007, over 90 individuals with DMC or the related Smith-McCort syndrome had been identified. At least 16 different mutations in the DYM gene have been found in 21 unrelated families.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S4",
+          "quote": "As of 2007, there were over 90 individuals with DMC or the variant Smith-McCort syndrome. There have been at least 16 different dymeclin mutations described in at least 21 unrelated families with founder effects in countries such as Morocco, Lebanon, Egypt, and Guam Island."
+        }
+      ]
+    },
+    {
+      "text": "The main features include short stature that is disproportionate, with the trunk being more affected than the limbs. The chest may have a protruding sternum. The face may have coarse features, and the head may be small (microcephaly). Intellectual disability ranges from mild to severe.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Disproportionate short-trunk short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Coarse facial features: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short neck: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pectus carinatum: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S4",
+          "quote": "It is further characterized by progressive dwarfism with a short trunk, rhizomelic limb shortening, facial dysmorphism, coarse faces, and other skeletal deformities. Intellectual disability can range from mild to severe."
+        }
+      ]
+    },
+    {
+      "text": "Distinctive bone changes are visible on X-rays. These include a lacy appearance of the iliac crests (the top of the hip bones), a double vertebral hump with central constriction, and underdevelopment of the hip joints. The hip problems can lead to arthritis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Characteristic radiographic findings of the condition include an iliac crest apophysis with lacy, irregular ossification, double vertebral hump with central constriction, odontoid hypoplasia with atlantoaxial instability, and hip dysplasia. Hip pathology is characterized by hypoplastic acetabula, subluxated femoral heads, and notable hip arthritis."
+        },
+        {
+          "src": "S2",
+          "quote": "Skeletal survey and imagings were specific for this dysplasia, especially on pelvis radiographs – lacy appearance of the iliac crests were evident"
+        }
+      ]
+    },
+    {
+      "text": "People with DMC can have a good general health and survival. Physical therapy may be used to enhance the mobility of the spine and the joints.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There is typically a good prognosis for general health and survival in the condition."
+        },
+        {
+          "src": "S2",
+          "quote": "He underwent regular physical therapy aimed to enhance the mobility of the spine and the articulations."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: DYM."
+        }
+      ],
+      "value": "DYM"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy."
+        }
+      ],
+      "value": "Infancy"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the DYM gene causes the condition. The gene is known as dymeclin, and its function is not yet known.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The disorder is caused by mutations in the DYM gene located on the 18q12-12.1 chromosomal region."
+        },
+        {
+          "src": "S2",
+          "quote": "El Ghouzzi et al. demonstrated mutations in a novel gene – dymeclin in families mapping to 18q21.1. The gene transcript is expressed in chondrocytes and brain but is of unknown function."
+        }
+      ]
+    },
+    {
+      "text": "Spondyloepimetaphyseal dysplasia causes the top part of the thigh bone and the hip joint to grow in an abnormal way over time.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Spondyloepimetaphyseal dysplasia leads to progressively abnormal development of the hip epiphysis and growth of the hip joint."
+        }
+      ]
+    },
+    {
+      "text": "This leads to the main signs: a short trunk, a barrel-shaped chest, and short extremities.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "DMC and SMC are both disorders of bone and cartilage that are characterized by short trunk and extremities and a barrel shaped chest, in addition to mental retardation and microcephaly,,,."
+        }
+      ]
+    },
+    {
+      "text": "The gene is made in the brain, but its function is not yet known.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The gene transcript is expressed in chondrocytes and brain but is of unknown function."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition starts in infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "By around 4 to 5 years of age, the short stature becomes clearly noticeable and is disproportionate. X-rays can show the characteristic bone changes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "by the age of 5 years, disproportionate short stature becomes evident. joint mobility is somehow restricted. the skeletal changes are present by the age of 4-5 years when flattening of the vertebral bodies associated with radiolucent depression in their mid-portion, can be detected."
+        }
+      ],
+      "age": "4-5 years",
+      "title": "Early childhood"
+    },
+    {
+      "text": "The hips can become unstable or dislocate, and the knees may bend inwards (genu varum) or outwards (genu valgum).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the femoral heads are delayed in their ossification and they might be fragmented. progressive hip dislocation might occur. the skull commonly shows dolichocephaly or microcephaly. the chest is barrel-shape with protruding sternum. the knees have genu valgum or genu varum."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The spine is affected, with a double vertebral hump with central constriction and a lacy appearance of the hip bones. The neck of the spine (cervical spine) can be unstable, which is a serious risk.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Characteristic radiographic findings of the condition include an iliac crest apophysis with lacy, irregular ossification, double vertebral hump with central constriction, odontoid hypoplasia with atlantoaxial instability, and hip dysplasia."
+        },
+        {
+          "src": "S2",
+          "quote": "Cervical spine instability has been considered as a serious danger of severe neurological deficit."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spine"
+    },
+    {
+      "text": "The chest is often barrel-shaped with a protruding sternum (pectus carinatum). The ribs may be broad.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pectus carinatum: Frequent (79-30%). Broad ribs: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "The chest is barrel-shape with protruding sternum."
+        }
+      ],
+      "part": "Chest",
+      "name": "Chest"
+    },
+    {
+      "text": "The limbs are short, especially the upper parts (rhizomelia). The knees may bend inwards or outwards, and the joints may be stiff.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Rhizomelia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Genu valgum: Occasional (29-5%)."
+        },
+        {
+          "src": "S2",
+          "quote": "the knees have genu valgum or genu varum. the cervical spine may have a narrow canal,,. naffah and taleb reported odontoid hypoplasia and c1/2 instability requiring spinal fusion in two patients with dmc syndrome. cervical spine instability has been considered as a serious danger of severe neurological deficit. shorr described odontoid hypoplasia and coxa magna yunis et al. reported a large x-link"
+        },
+        {
+          "src": "S2",
+          "quote": "joint mobility is somehow restricted."
+        }
+      ],
+      "part": "Limbs",
+      "name": "Limbs"
+    },
+    {
+      "text": "The head may be small (microcephaly) and the face may have coarse features. The neck is often short.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Frequent (79-30%). Coarse facial features: Frequent (79-30%). Short neck: Frequent (79-30%)."
+        }
+      ],
+      "part": "Head and face",
+      "name": "Head and face"
+    },
+    {
+      "text": "Intellectual disability can range from mild to severe. There may also be delays in speech and movement.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Intellectual disability can range from mild to severe."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Motor delay: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A full set of X-rays (skeletal survey) is done, which shows the characteristic bone changes, especially the lacy appearance of the iliac crests.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Skeletal survey and imagings were specific for this dysplasia, especially on pelvis radiographs – lacy appearance of the iliac crests were evident"
+        }
+      ]
+    },
+    {
+      "text": "The condition is caused by changes in the DYM gene.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The disorder is caused by mutations in the DYM gene located on the 18q12-12.1 chromosomal region."
+        }
+      ]
+    },
+    {
+      "text": "It can be mistaken for other bone disorders, such as Morquio syndrome (mucopolysaccharidosis type IVA). However, people with DMC do not have cloudy corneas or excess sugar in their urine, which helps to tell them apart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "DMC patients had no corneal clouding, no urinary mucopolysaccharides and are mentally retarded. The main features are mental retardation, short stature, short-trunk dwarfism, progressive sternal bulging, and delayed bone age."
+        },
+        {
+          "src": "S4",
+          "quote": "DMC syndrome has the absence of corneal clouding, deafness, and cardiac abnormalities that can be seen in mucopolysaccharidosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Morquio syndrome (mucopolysaccharidosis type IVA) is told apart by the absence of cloudy corneas and excess sugar in the urine in DMC.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "DMC patients had no corneal clouding, no urinary mucopolysaccharides and are mentally retarded."
+        },
+        {
+          "src": "S4",
+          "quote": "DMC syndrome has the absence of corneal clouding, deafness, and cardiac abnormalities that can be seen in mucopolysaccharidosis."
+        }
+      ],
+      "name": "Morquio syndrome (mucopolysaccharidosis type IVA)"
+    },
+    {
+      "text": "Smith-McCort dysplasia is a related condition caused by changes in the same gene. It is similar but is passed down in a different way (X-linked) and may not have intellectual disability.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dyggve-Melchior-Clausen syndrome (DMC) and Smith-McCort dysplasia (SMC) are rare autosomal recessive osteochondrodysplasias. DMC was first described by Dyggve et al. in 1962 and SMC was originally described by Smith and McCort in 1958 as skeletal dysplasias. Because both of the genes responsible for these disorders are localized on the same chromosome, they are thought of as allelic disorders."
+        },
+        {
+          "src": "S2",
+          "quote": "there is genetic heterogeneity, both autosomal recessive and x-linked recessive (smith-mccort syndrome) forms have been recognized."
+        },
+        {
+          "src": "S2",
+          "quote": "Yunis et al. reported a large x-linked pedigree where mental retardation was not a feature and suggested that the cases reported by Smith and McCort and Burns et al., could be examples of further x-linked cases where mental retardation may not be a feature."
+        }
+      ],
+      "name": "Smith-McCort dysplasia"
+    },
+    {
+      "text": "Other bone disorders like achondroplasia and spondylometaphyseal dysplasia can cause similar X-ray findings, so they need to be considered.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Because of vertebral changes, differential diagnoses must include achondroplasia, brachyolmia (spondylodysplasia), spondylometaphyseal dysplasia, spondyloepimetaphyseal dysplasia, Morquio syndrome and metatropic dysplasia, which all cause irregularities on the end-plates of vertebrae and platyspondyly."
+        }
+      ],
+      "name": "Other skeletal dysplasias"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Physical therapy is used to help keep the spine and joints as mobile as possible.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "He underwent regular physical therapy aimed to enhance the mobility of the spine and the articulations."
+        }
+      ],
+      "name": "Physical therapy",
+      "use": "To maintain mobility of the spine and joints",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A minimally invasive surgery called guided growth (or hemiepiphysiodesis) can be used to slow down or stop the progression of leg deformities, such as knees bending inwards. It allows the child to walk immediately after the operation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Thereby, we used a guided growth technique, aiming to prevent further deterioration (Figure 6 ). The progressive nature of lower limb deformities and the poor quality of the osseous tissue are adverse factors against the performance of extensive bony surgery such as (osteotomies with internal or external fixation). Thus, minimal-invasive surgery without long-lasting immobilisation and full weight bearing immediately after procedure seems to be more advantageous."
+        }
+      ],
+      "name": "Guided growth surgery",
+      "use": "To treat progressive leg deformities like genu varum",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Hip osteotomies (cutting and reshaping the bone) have been tried to treat hip problems, but the evidence suggests they do not stop the hip from becoming unstable or developing arthritis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Current literature suggests that osteotomies do not benefit DMC syndrome-associated hip disease but reports of total hip arthroplasty in these patients are lacking."
+        },
+        {
+          "src": "S4",
+          "quote": "Thus, a review of the current literature suggests that osteotomies performed on individuals with DMC do not halt the progression of hip subluxation, and the patient will likely subsequently develop articular degeneration over several years."
+        }
+      ],
+      "name": "Hip osteotomy",
+      "use": "To treat hip instability or deformity",
+      "watch": "It does not stop the progression of hip problems and arthritis will still develop.",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Total hip replacement (arthroplasty) is an option for severe hip problems. The surgery is technically difficult because of the small bones.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In conclusion, we consider total hip replacement in DMC syndrome to be a safe and effective operation to address a challenging hip pathology."
+        },
+        {
+          "src": "S4",
+          "quote": "There are technical difficulties in performing THA in this patient population. Preoperative planning with a CT scan is strongly advised to better understand the complex acetabular and proximal femur deformities. Due to dwarfism, small or custom implants may be required for a successful arthroplasty procedure, which may be challenging to obtain, measure, and insert."
+        }
+      ],
+      "name": "Total hip replacement",
+      "use": "To treat severe hip problems",
+      "watch": "The surgery is difficult due to small bones and may require special implants.",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery on the neck (cervical spine) may be needed if it is unstable.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Naffah and Taleb reported odontoid hypoplasia and C1/2 instability requiring spinal fusion in two patients with DMC syndrome. Cervical spine instability has been considered as a serious danger of severe neurological deficit."
+        }
+      ],
+      "name": "Cervical spine fusion",
+      "use": "To treat instability of the neck",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is passed down in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A robust social work presence is necessary as they will often require in-home care and significant family support.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A robust social work presence is necessary when dealing with patients with DMC syndrome as many times they will require in-home care and significant family support."
+        }
+      ],
+      "title": "Daily life and support"
+    },
+    {
+      "text": "Movement can be limited by joint stiffness and hip problems. Using a walker or other aids may be helpful, especially after hip surgery.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "By 3 months postoperatively, he was weight-bearing with no pain in his left lower extremity, limited to a rolling walker only due to right hip pain."
+        },
+        {
+          "src": "S2",
+          "quote": "Joint mobility is somehow restricted."
+        }
+      ],
+      "title": "Movement"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Do hip osteotomies help?",
+      "a": {
+        "text": "Some sources suggest osteotomies can be a treatment option for hip and leg problems.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Aglan et al. posited that DMC syndrome may require femoral osteotomy, THA, early meniscectomy, realignment osteotomy, or posterior cervical spine fusion."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources and a review of the literature suggest that osteotomies do not stop the progression of hip problems and arthritis will still develop.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Thus, a review of the current literature suggests that osteotomies performed on individuals with DMC do not halt the progression of hip subluxation, and the patient will likely subsequently develop articular degeneration over several years."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the likely diagnosis and how certain are you?",
+        "What tests do we need to confirm it?",
+        "Who should we see next, like a geneticist or orthopaedic specialist?"
+      ]
+    },
+    {
+      "when": "About day-to-day care",
+      "qs": [
+        "What kind of support will my child need at school and at home?",
+        "How often should we have check-ups for the hips and spine?",
+        "What are the signs of a problem with the neck that we should watch for?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What are the chances of my other children being affected?",
+        "What surgeries might be needed as my child grows up?",
+        "What can we do to keep my child as comfortable and mobile as possible?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact function of the gene transcript is not yet known.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The gene transcript is expressed in chondrocytes and brain but is of unknown function."
+        }
+      ]
+    }
+  ]
+}

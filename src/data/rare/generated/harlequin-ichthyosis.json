@@ -1,0 +1,493 @@
+{
+  "orpha": "457",
+  "slug": "harlequin-ichthyosis",
+  "name": "Harlequin ichthyosis",
+  "synonyms": [
+    "Autosomal congenital ichthyosis, Harlequin type",
+    "HI",
+    "Ichthyosis congenita, Harlequin type"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:457",
+      "url": "https://www.orpha.net/en/disease/detail/457",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ahmed 2014: Recent advances in the genetics and management of harlequin ichthyosis",
+      "url": "https://doi.org/10.1111/pde.12383",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Harvey 2010: Perinatal management of harlequin ichthyosis: a case report and literature review",
+      "url": "https://doi.org/10.1038/jp.2009.100",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Glick 2017: Improved Management of Harlequin Ichthyosis With Advances in Neonatal Intensive Care",
+      "url": "https://doi.org/10.1542/peds.2016-1003",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Tsivilika 2022: Management of Harlequin Ichthyosis: A Brief Review of the Recent Literature",
+      "url": "https://doi.org/10.3390/children9060893",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Margulies 2019: Surgical Management of Harlequin Ichthyosis",
+      "url": "https://doi.org/10.1097/gox.0000000000002161",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Zaeem 2025: A Rare Familial Case of Harlequin Ichthyosis in an Infant of a Diabetic Mother: A Diagnostic and Management Challenge in Low and Middle Income Settings",
+      "url": "https://doi.org/10.1002/ccr3.71371",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Zhou 2021: Prenatal diagnosis of a rare variant of harlequin ichthyosis with literature review",
+      "url": "https://doi.org/10.1186/s12880-021-00586-4",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Auriti 2020: Juvenile idiopathic arthritis in infants with Harlequin Ichthyosis: two cases report and literature review",
+      "url": "https://doi.org/10.1186/s13052-020-0817-5",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Kurdi 2026: Epidemiology and Clinical Characteristics of Harlequin Ichthyosis: A Systematic Review and Meta-Analysis of Case Reports",
+      "url": "https://doi.org/10.5826/dpc.1601a5911",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Harlequin ichthyosis is a rare, inherited skin condition present at birth. It causes thick, plate-like scales that crack and split, leaving the skin unable to protect the body.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Harlequin ichthyosis (HI) is the most severe and devastating form of the autosomal recessive congenital ichthyoses (ARCIs)."
+      },
+      {
+        "src": "S3",
+        "quote": "At birth, the HI phenotype is striking with thick hyperkeratotic plate-like scales with deep dermal fissures, severe ectropion and eclabium, among other findings."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Harlequin ichthyosis is the most severe form of autosomal recessive congenital ichthyosis. It is caused by mutations in the ABCA12 gene, which disrupts the skin's lipid barrier, leading to a high risk of dehydration, infection, and temperature problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Harlequin ichthyosis (HI) is the most severe and devastating form of the autosomal recessive congenital ichthyoses (ARCIs). Mutations in the ABCA12 gene result in disruption of intercellular lipid deposition in the stratum corneum and a major skin barrier defect."
+        },
+        {
+          "src": "S4",
+          "quote": "Skin barrier function is markedly impaired, which can lead to hypernatremic dehydration, impaired thermoregulation, increased metabolic demands, and increased risk of respiratory dysfunction and infection."
+        }
+      ]
+    },
+    {
+      "text": "Management requires a multidisciplinary team including neonatologists, dermatologists, plastic surgeons, and ophthalmologists.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Intensive care for the infant includes a multidisciplinary team of experts that consists of nursing personnel, physical therapy specialists, an orthopedic team, plastic surgeons, ophthalmologists, otolaryngologists, geneticists, dermatologists, and neonatologists."
+        }
+      ]
+    },
+    {
+      "text": "Prenatal diagnosis is possible through ultrasound and genetic testing. Known carriers can undergo prenatal genetic testing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Because ABCA12 mutations have been identified, known carriers are able to undergo preventative preimplantation and prenatal genetic testing."
+        },
+        {
+          "src": "S9",
+          "quote": "HI can be easily detected by 2D ultrasound combined with 3D, but attention should be paid to a systematic examination in the third trimester of pregnancy according to the clinical characteristics of the disease."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Harlequin ichthyosis is extremely rare, occurring in about 1 in 300,000 to 1 in 1,000,000 births.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Also known as heavy colloidal foetus or ugly foetus, its incidence is very low, ranging from 1/300 000 to 1/1 000 000."
+        }
+      ],
+      "value": "1 in 300,000 to 1 in 1,000,000"
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Common signs include thick scales, turned-out eyelids (ectropion), and turned-out lips (eclabium).",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The clinical manifestations among the patients were severe, including thick scales, reported in 79.4% of the patients, ectropion, reported in 80.9% of them, and eclabium, which was reported in 79.4% of the patients."
+        }
+      ],
+      "value": "Thick scales, ectropion, eclabium"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the ABCA12 gene disrupts the placement of fat (lipids) in the skin, causing a major skin barrier defect.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mutations in the ABCA12 gene result in disruption of intercellular lipid deposition in the stratum corneum and a major skin barrier defect."
+        }
+      ]
+    },
+    {
+      "text": "At birth, the skin is thick and hard, forming plates with deep cracks.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At birth, the HI phenotype is striking with thick hyperkeratotic plate-like scales with deep dermal fissures, severe ectropion and eclabium, among other findings."
+        }
+      ]
+    },
+    {
+      "text": "The cracked skin allows water to escape and bacteria to enter, leading to dehydration and infection.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Skin barrier function is markedly impaired, which can lead to hypernatremic dehydration, impaired thermoregulation, increased metabolic demands, and increased risk of respiratory dysfunction and infection."
+        }
+      ]
+    },
+    {
+      "text": "The tight skin can form bands around the limbs, leading to a loss of blood flow and tissue death.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The hyperkeratinosis can also result in the development of hyperkeratinic bands leading to limb ischemia and autoamputation."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, the baby is covered in thick plates of skin with deep cracks. The face is often distorted by turned-out eyelids and lips.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At birth, the HI phenotype is striking with thick hyperkeratotic plate-like scales with deep dermal fissures, severe ectropion and eclabium, among other findings."
+        }
+      ],
+      "age": "Birth",
+      "title": "Neonatal period"
+    },
+    {
+      "text": "In the first few months, the thick plates of skin begin to shed, revealing a red, scaly skin underneath that will persist for life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Over the first months of life, the hyperkeratotic covering is shed, revealing a diffusely erythematous, scaly epidermis, which persists for the remainder of the patient's life."
+        }
+      ],
+      "age": "First months",
+      "title": "Infancy"
+    },
+    {
+      "text": "As the child grows, they may develop joint problems, such as juvenile idiopathic arthritis.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Nonetheless caregivers should be aware of the possible occurrence of Juvenile Idiopathic Arthritis at very early ages in children affected by Harlequin Ichthyosis."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin is the main part affected. This leads to problems with water loss and temperature control.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Skin barrier function is markedly impaired, which can lead to hypernatremic dehydration, impaired thermoregulation, increased metabolic demands, and increased risk of respiratory dysfunction and infection."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Infants are at a higher risk for developing eye problems like strabismus, conjunctivitis, and keratitis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Infants are at a higher risk for developing strabismus, conjunctivitis, and keratitis."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The skin can form tight bands around the fingers and toes, which can cut off blood flow and lead to tissue death.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The hyperkeratinosis can also result in the development of hyperkeratinic bands leading to limb ischemia and autoamputation."
+        }
+      ],
+      "part": "Limbs",
+      "name": "Limbs"
+    },
+    {
+      "text": "The tight skin on the chest can make it harder for the baby to breathe.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Hypoventilation, respiratory failure, and respiratory depression are also reported among the symptoms, attributed to the confinement of the pectoral wall by the armor-like skin."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition can be diagnosed based on the clinical presentation. Genetic testing using next-generation sequencing is the standard technique for detection.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Based on the clinical presentation and previous family history a working diagnosis of Harlequin Ichthyosis was established."
+        },
+        {
+          "src": "S5",
+          "quote": "Nowadays, the standard technique for the detection of HI is next-generation sequencing (NGS)."
+        }
+      ]
+    },
+    {
+      "text": "Prenatal diagnosis is possible using ultrasound, which can show thickened skin and other features. However, it is often missed if there is no family history.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "HI can be easily detected by 2D ultrasound combined with 3D, but attention should be paid to a systematic examination in the third trimester of pregnancy according to the clinical characteristics of the disease."
+        },
+        {
+          "src": "S9",
+          "quote": "For those without a family history, many cases are missed."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Harlequin ichthyosis can be mistaken for other forms of ichthyosis, such as lamellar ichthyosis or epidermolytic ichthyosis. It is told apart by the severity of the thick, armor-like plates and the turned-out eyelids and lips.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Differential diagnoses considered included lamellar ichthyosis, and epidermolytic ichthyosis. These were ruled out based on the severity of hyperkeratosis, presence of eclabium/ectropion, and characteristic armor‐like skin plates consistent with HI"
+        }
+      ],
+      "name": "Lamellar ichthyosis"
+    },
+    {
+      "text": "It can also be confused with Neu-Laxova syndrome, which has similar features. Harlequin ichthyosis is told apart by the lack of certain features like cataracts and a short umbilical cord.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "HI and Neu‐Laxova syndrome (NLS) have overlapping features, but each has the unique ultrasonic signs, so the differential diagnosis is not difficult. Eclabium, lack of microcephaly, and lack of oedema are typical of HI, whereas cataracts and a short umbilical cord are characteristics of NLS."
+        }
+      ],
+      "name": "Neu-Laxova syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Oral retinoids are used to help the skin shed its thick scales and improve the skin barrier.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "follow-up of 45 affected infants has shown that with good neonatal care and early introduction of oral retinoids, survival rates are improving."
+        },
+        {
+          "src": "S8",
+          "quote": "Systemic retinoid therapy has been reported to accelerate skin shedding and improve barrier function."
+        }
+      ],
+      "name": "Oral retinoids",
+      "use": "To soften and shed thick skin scales",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Intensive supportive care in a neonatal intensive care unit (NICU) is recommended. This includes keeping the baby in an incubator with additional humidity.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "recent advances in neonatal intensive care and coordinated multidisciplinary management have greatly improved survival."
+        },
+        {
+          "src": "S5",
+          "quote": "The literature suggests that affected neonates should be maintained in an incubator with additional humidity, according to each patient’s needs."
+        }
+      ],
+      "name": "Neonatal intensive care",
+      "use": "To support the baby's body and prevent complications",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery may be needed to cut tight bands of skin to restore blood flow and prevent tissue death.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Given our experience with this patient, we advocate for early, definitive treatment of constriction bands in HI by surgical escharotomy, which avoided ischemic autoamputation without the need for repeated surgical debridement."
+        }
+      ],
+      "name": "Surgical escharotomy",
+      "use": "To release tight skin bands and save limbs",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Topical treatments, such as emollients and moisturizers, are used to keep the skin hydrated and provide a protective barrier.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Topical emollients and moisturizers were regularly applied to maintain skin hydration and provide a protective barrier against infection and trans‐epidermal water loss"
+        }
+      ],
+      "name": "Topical emollients",
+      "use": "To keep the skin hydrated",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Vitamin D is being studied as a possible alternative or addition to retinoids to manage the skin condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A recent novel randomized controlled trial study proposed vitamin D intake as a promising alternative for managing congenital ichthyosis in comparison to acitretin."
+        }
+      ],
+      "name": "Vitamin D",
+      "use": "As a possible alternative to retinoids",
+      "watch": "More research is needed to confirm its effectiveness.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Harlequin ichthyosis is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "If both parents are carriers, there is a 25% chance with each pregnancy that the child will have the condition.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The risk of pregnancy recurrence is 25%, so prenatal diagnosis is important."
+        }
+      ],
+      "q": "What is the chance of having another child with it?"
+    },
+    {
+      "text": "Genetic testing is available for parents who are known carriers to check the risk in future pregnancies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Because ABCA12 mutations have been identified, known carriers are able to undergo preventative preimplantation and prenatal genetic testing."
+        }
+      ],
+      "q": "What testing is available for the family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with Harlequin ichthyosis need constant medical follow-ups and medication. The condition can affect their quality of life and may lead to psychological challenges due to their appearance.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Inevitably, the infant’s quality of life will be seriously affected due to the constant medical follow ups and medication intake. There is also high probability for these children to develop psychological disorders, mainly due to the fact of their appearance."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Support from social workers and psychologists is important to help the family cope with the challenges of the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Apart from the management of the disease, parents should be given appropriate support by social workers and psychologists."
+        }
+      ],
+      "title": "Emotional support"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What are the specific genetic mutations in our child?",
+        "What is the plan for managing the skin in the first few weeks?",
+        "How will we know if an infection is starting?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the signs that the retinoids are working?",
+        "What are the main side effects we should watch for?",
+        "When would surgery be considered for the tight skin bands?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What is the long-term outlook for our child?",
+        "What kind of support is available for the family?",
+        "What should we expect in terms of school and social life?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known why some children with Harlequin ichthyosis develop juvenile idiopathic arthritis.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "the pathophysiological mechanism that binds them is still unknown."
+        }
+      ]
+    },
+    {
+      "text": "The link between maternal diabetes and the severity of Harlequin ichthyosis is not yet proven and needs more research.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Although our observation is intriguing, it remains speculative and warrants validation through larger case series or registry data."
+        }
+      ]
+    }
+  ]
+}

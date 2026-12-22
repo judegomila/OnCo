@@ -1,0 +1,349 @@
+{
+  "orpha": "529799",
+  "slug": "acute-bilirubin-encephalopathy",
+  "name": "Acute bilirubin encephalopathy",
+  "synonyms": [
+    "ABE",
+    "Acute kernicterus"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:529799",
+      "url": "https://www.orpha.net/en/disease/detail/529799",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Shapiro 2020: Review of bilirubin neurotoxicity II: preventing and treating acute bilirubin encephalopathy and kernicterus spectrum disorders",
+      "url": "https://doi.org/10.1038/s41390-019-0603-5",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Watchko 2018: Emergency release uncross-matched packed red blood cells for immediate double volume exchange transfusion in neonates with intermediate to advanced acute bilirubin encephalopathy: timely but insufficient?",
+      "url": "https://doi.org/10.1038/s41372-018-0168-x",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Bahr 2019: The Neonatal Acute Bilirubin Encephalopathy Registry (NABER): Background, Aims, and Protocol",
+      "url": "https://doi.org/10.1159/000495518",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Kumar 2021: Childhood neurodevelopmental outcomes of survivors of acute bilirubin encephalopathy: A retrospective cohort study",
+      "url": "https://doi.org/10.1016/j.earlhumdev.2021.105380",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Zhang 2020: A clinical prediction rule for acute bilirubin encephalopathy in neonates with extreme hyperbilirubinemia: A retrospective cohort study",
+      "url": "https://doi.org/10.1097/md.0000000000019364",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Acute bilirubin encephalopathy is a serious illness that can kill a baby or cause lifelong brain and body problems. It starts in the first days after birth.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Acute bilirubin encephalopathy (ABE) is a potentially devastating condition that can lead to death or life-long neurodevelopmental handicaps."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Neonatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Acute bilirubin encephalopathy (ABE) is a severe neurological condition in neonates caused by extreme hyperbilirubinemia. It is considered a medical emergency because it can lead to death or lifelong neurodevelopmental disabilities. The condition is theoretically preventable, but prevention has been hindered by the historical labeling of many cases as 'idiopathic' jaundice.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Acute bilirubin encephalopathy (ABE) is a potentially devastating condition that can lead to death or life-long neurodevelopmental handicaps. ABE is particularly tragic because it is, in theory, completely preventable. Progress toward its prevention has been hampered by the perception that the extreme hyperbilirubinemia giving rise to ABE typically has no clear causation, with the majority of previous cases being labeled as \"idiopathic\" neonatal jaundice."
+        }
+      ]
+    },
+    {
+      "text": "Risk factors for ABE include high total serum bilirubin (TSB), a high bilirubin-to-albumin (B/A) ratio, and the presence of sepsis. A clinical prediction rule has been developed to quantify this risk in neonates with extreme hyperbilirubinemia.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Our prediction score consisted of 3 variables: TSB (as a continuous variable; odds ratio [OR] 1.16; 95% confidence interval [CI], 1.02-1.31; logistic coefficient 0.15), B/A (as a continuous variable; OR 1.88; 95% CI, 1.19-2.97; logistic coefficient 0.67), and sepsis (OR 3.78; 95% CI, 1.40-10.21; logistic coefficient 1.19)."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on rapidly lowering bilirubin levels to prevent further brain damage. Exchange transfusion is a key intervention, though the type of blood product used is critical. Using emergency-release uncross-matched packed red blood cells may lower serum bilirubin but can cause significant albumin loss, which may fail to be neuroprotective.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "ExT using ER-PRBC is efficacious in lowering the TSB. However, this result is falsely reassuring as significant concurrent serum albumin loss, resultant hypoalbuminemia, contraction of PV, limited bilirubin clearance from the extravascular space, and sustained B/A ratio elevations above recommended ExT treatment thresholds suggest that bilirubin neurotoxicity will continue."
+        }
+      ]
+    },
+    {
+      "text": "Long-term outcomes for survivors are often poor. A retrospective cohort study of 67 neonates found that 49% had a composite outcome of cerebral palsy or death, with choreo-athetoid cerebral palsy being the most common type. Sensorineural hearing loss was observed in 79% of subjects.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In 67 neonates with acute bilirubin encephalopathy, a composite outcome of cerebral palsy or death was observed in 33 (49%) subjects. Choreo-athetoid cerebral palsy [19 (73%)] was the most common type observed. Sensori-neural hearing loss was observed in 46 (79%) subjects."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth in the UK",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, United Kingdom: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Most common neurological outcome in survivors",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Choreo-athetoid cerebral palsy [19 (73%)] was the most common type observed."
+        }
+      ],
+      "value": "Choreo-athetoid cerebral palsy"
+    },
+    {
+      "text": "Frequency of hearing loss in survivors",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Sensori-neural hearing loss was observed in 46 (79%) subjects."
+        }
+      ],
+      "value": "79%"
+    },
+    {
+      "text": "The chance of ABE can be measured using total serum bilirubin, the bilirubin-to-albumin ratio, and sepsis in full-term or near-term babies with very high bilirubin levels.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The risk of ABE can be quantified according to TSB, B/A, and sepsis in term/near-term neonates with extreme hyperbilirubinemia."
+        }
+      ],
+      "value": "TSB, B/A ratio, and sepsis"
+    }
+  ],
+  "urgent": [],
+  "how": [],
+  "ages": [
+    {
+      "text": "Onset is in the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Neonatal period"
+    },
+    {
+      "text": "Long-term neuromotor, neurodevelopmental, and neurosensory functions are assessed from 18 months to 12.5 years of age.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Neonates with admission diagnosis of acute bilirubin encephalopathy were followed up and assessed for neuromotor, neurodevelopmental and neurosensory functions between 18 m and 12.5 years of age."
+        }
+      ],
+      "age": "18 months to 12.5 years",
+      "title": "Childhood follow-up"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain is the primary organ affected, leading to neurological dysfunction, seizures, and movement disorders like cerebral palsy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebral palsy: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The ears are affected, with sensorineural hearing impairment being a frequent outcome.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "The eyes can show abnormal conjunctiva morphology and conjunctival icterus (yellowing).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal conjunctiva morphology: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Conjunctival icterus: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The blood is affected, with hemolytic anemia being a frequent associated condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hemolytic anemia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A bilirubin-induced neurological dysfunction score of 4 to 9 is used to define ABE.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "ABE was defined as a bilirubin induced neurological dysfunction score of 4 to 9."
+        }
+      ]
+    },
+    {
+      "text": "New research suggests that most patients may have changes in genes that affect how bilirubin is made or broken down.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We also present data supporting a new theory that most (perhaps all) ABE patients have mutations or polymorphisms in genes involved in bilirubin production or metabolism."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Exchange transfusion is used to quickly lower bilirubin. However, using emergency-release uncross-matched packed red blood cells may not be enough because it can cause a large loss of albumin, which is needed to carry bilirubin and protect the brain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "ExT using ER-PRBC is efficacious in lowering the TSB. However, this result is falsely reassuring as significant concurrent serum albumin loss, resultant hypoalbuminemia, contraction of PV, limited bilirubin clearance from the extravascular space, and sustained B/A ratio elevations above recommended ExT treatment thresholds suggest that bilirubin neurotoxicity will continue."
+        }
+      ],
+      "name": "Exchange transfusion",
+      "use": "To lower bilirubin levels",
+      "watch": "Albumin loss and sustained high bilirubin/albumin ratio",
+      "standing": "In use"
+    },
+    {
+      "text": "Treatment for the long-term neurological sequelae, such as dystonic motor symptoms in kernicterus, is a major clinical challenge.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As with other secondary dystonias, treatment of the dystonic motor symptoms in kernicterus is the greatest clinical challenge."
+        }
+      ],
+      "name": "Management of neurological sequelae",
+      "use": "To treat long-term movement disorders",
+      "watch": "Greatest clinical challenge",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance is not applicable according to Orphanet. However, new research suggests that most patients may have genetic mutations or polymorphisms in genes involved in bilirubin production or metabolism.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S5",
+          "quote": "We also present data supporting a new theory that most (perhaps all) ABE patients have mutations or polymorphisms in genes involved in bilirubin production or metabolism."
+        }
+      ],
+      "q": "Is there a genetic cause?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In a study of 67 neonates, cognitive functions were better preserved than language and general development in the affected children.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In 67 neonates with acute bilirubin encephalopathy, a composite outcome of cerebral palsy or death was observed in 33 (49%) subjects. Choreo-athetoid cerebral palsy [19 (73%)] was the most common type observed. Sensori-neural hearing loss was observed in 46 (79%) subjects. Subjects with cerebral palsy had significantly low Developmental profile-3 scores in all assessed domains. Neonates with an early-stage acute bilirubin encephalopathy (aOR (95% C.I): 0.12 (0.05-0.71); p = 0.02) and those with a normal neurological examination at discharge (aOR (95% C.I): 0.11 (0.06-0.7); p = 0.049) had significantly lower odds of the primary outcome. Conclusions Majority of survivors of acute bilirubin encephalopathy had adverse outcomes during childhood in the form of cerebral palsy and sensory-neural hearing loss. Cognitive functions were better preserved than the language and general development in the affected children."
+        }
+      ],
+      "title": "Cognitive function"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the likely cause of the high bilirubin levels?",
+        "What is the BIND score and what does it mean for my baby?",
+        "What are the immediate treatment options to lower the bilirubin?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How often will my baby's bilirubin levels be checked?",
+        "What are the risks of the exchange transfusion?",
+        "How will you monitor for signs of brain damage?"
+      ]
+    },
+    {
+      "when": "After discharge",
+      "qs": [
+        "What long-term follow-up will my baby need?",
+        "What are the signs of hearing loss or movement problems I should watch for?",
+        "What support services are available for my family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Many cases have been called 'idiopathic' in the past, and new research is looking into whether most cases are due to genetic changes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Progress toward its prevention has been hampered by the perception that the extreme hyperbilirubinemia giving rise to ABE typically has no clear causation, with the majority of previous cases being labeled as \"idiopathic\" neonatal jaundice."
+        },
+        {
+          "src": "S5",
+          "quote": "We also present data supporting a new theory that most (perhaps all) ABE patients have mutations or polymorphisms in genes involved in bilirubin production or metabolism."
+        }
+      ]
+    },
+    {
+      "text": "The point prevalence in the United Kingdom is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, United Kingdom: Unknown."
+        }
+      ]
+    }
+  ]
+}

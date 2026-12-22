@@ -1,0 +1,763 @@
+{
+  "orpha": "235",
+  "slug": "dubowitz-syndrome",
+  "name": "Dubowitz syndrome",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:235",
+      "url": "https://www.orpha.net/en/disease/detail/235",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Innes 2018: Clinical and genetic heterogeneity in Dubowitz syndrome: Implications for diagnosis, management and further research",
+      "url": "https://doi.org/10.1002/ajmg.c.31661",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Garrocho-Rangel 2012: Orocraniofacial findings and dental management of a pediatric patient with Dubowitz syndrome",
+      "url": "https://doi.org/10.17796/jcpd.37.2.y5w316j142314073",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Fukumoto 2025: Multidisciplinary Approach for the Management of Dubowitz Syndrome for Optimal Functional and Behavioral Outcomes: A Case Report and Brief Review of the Literature",
+      "url": "https://doi.org/10.7759/cureus.76804",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Ghode 2023: Pyoderma Gangrenosum: A Challenging Cutaneous Manifestation in Dubowitz Syndrome",
+      "url": "https://doi.org/10.7759/cureus.43408",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Dubowitz syndrome is a rare genetic condition that affects growth, development, and many body systems. It is marked by a small head, short stature, distinctive facial features, and a higher risk of certain cancers.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Dubowitz syndrome (DubS) is a rare condition characterized by a range of medical challenges, including distinctive facial features and complications affecting the ocular, dental, dermatological, skeletal, cardiovascular, gastrointestinal, neurological, immunological, and hematological systems."
+      },
+      {
+        "src": "S2",
+        "quote": "Dubowitz syndrome was described in 1965 as a recognizable syndrome characterized by microcephaly, short stature, eczema, mild developmental delays, and an increased risk of malignancy."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Dubowitz syndrome is a rare genetic condition with a wide range of symptoms. It was first described in 1965 and has been reported in over 200 people worldwide. The condition affects growth, development, and many body systems, including the skin, eyes, teeth, and immune system.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dubowitz syndrome was described in 1965 as a recognizable syndrome characterized by microcephaly, short stature, eczema, mild developmental delays, and an increased risk of malignancy. Since its original description, there have been over 200 reported cases though no single gene has been identified to explain a significant proportion of affected individuals."
+        },
+        {
+          "src": "S4",
+          "quote": "Dubowitz syndrome (DubS) is a rare condition characterized by a range of medical challenges, including distinctive facial features and complications affecting the ocular, dental, dermatological, skeletal, cardiovascular, gastrointestinal, neurological, immunological, and hematological systems."
+        }
+      ]
+    },
+    {
+      "text": "The genetic cause is not fully understood. No single gene explains all cases, and the condition is thought to be inherited in an autosomal recessive manner. Some cases have been linked to mutations in genes such as NSUN2, but many cases remain genetically unexplained.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It appears that the inability to identify a single gene responsible for Dubowitz syndrome reflects its extreme clinical and genetic heterogeneity."
+        },
+        {
+          "src": "S4",
+          "quote": "The evidence suggests that DubS is not caused by a single gene mutation, indicating genetic heterogeneity."
+        },
+        {
+          "src": "S3",
+          "quote": "Dubowitz syndrome is a rare genetic condition characterized by microcephaly, dysmorphic facial features and delayed general growth. It is transmitted through autosomal recessive inheritance."
+        },
+        {
+          "src": "S2",
+          "quote": "Several cases were shown to have single gene disorders that included de novo or biallelic pathogenic variants in several genes including NSUN2 and LIG4 frequently identified by next-generation sequencing methods."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is challenging due to the wide variation in symptoms and the lack of an established genetic basis. A combination of clinical features, including a distinctive facial appearance, short stature, and developmental delays, is used to suspect the condition. Genetic testing, including microarray and genome-wide sequencing, is recommended.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the interim, for those clinically diagnosed with a Dubowitz phenotype, we recommend assessment by a Medical Geneticist, a microarray and, if available, clinical or research based genome-wide sequencing."
+        },
+        {
+          "src": "S4",
+          "quote": "The diagnosis of this syndrome is challenging due to its wide spectrum of clinical manifestations and the lack of an established genetic basis."
+        },
+        {
+          "src": "S4",
+          "quote": "To suspect this condition, a classical phenotype must be identified, which includes mild intellectual disability, short stature, microcephaly, a sloping forehead, ptosis, telecanthus, eczema, and a high-pitched voice."
+        }
+      ]
+    },
+    {
+      "text": "Management requires a multidisciplinary team. There are no established treatment guidelines, but a comprehensive approach can improve functional and behavioral outcomes. Screening for cancer is recommended for some patients, as they have an increased risk of certain malignancies.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A thorough multidisciplinary strategy for patients with DubS can lead to improved esthetic and functional results, as well as enhanced social skills and self-esteem."
+        },
+        {
+          "src": "S4",
+          "quote": "Children with DubS are at an elevated risk of developing a range of systemic neoplasms and represent one of the two causes of morbidity and mortality, along with bone marrow failure."
+        },
+        {
+          "src": "S4",
+          "quote": "It is crucial to identify which patients are at increased risk of malignancies or related complications through thorough medical history taking, which will help facilitate necessary screening examinations."
+        },
+        {
+          "src": "S4",
+          "quote": "we conducted a review of the literature, noting that there are currently no established treatment guidelines."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Prevalence at birth, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Before or shortly after birth"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is transmitted through autosomal recessive inheritance."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "no single gene has been identified to explain a significant proportion of affected individuals"
+        }
+      ],
+      "value": "Unknown"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Changes in genes are linked to this condition, but no single gene has been found to explain it in most people.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Since its original description, there have been over 200 reported cases though no single gene has been identified to explain a significant proportion of affected individuals."
+        },
+        {
+          "src": "S4",
+          "quote": "The evidence suggests that DubS is not caused by a single gene mutation, indicating genetic heterogeneity."
+        }
+      ]
+    },
+    {
+      "text": "This leads to slower growth in the womb and after birth, causing short stature.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Individuals with this condition typically display intrauterine growth retardation, which refers to impaired growth in the womb. Postnatally, affected individuals also experience growth deficiency, leading to short stature."
+        }
+      ]
+    },
+    {
+      "text": "Dubowitz syndrome is characterized by distinctive facial features and complications affecting the skin and other body systems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Dubowitz syndrome (DubS) is a rare condition characterized by a range of medical challenges, including distinctive facial features and complications affecting the ocular, dental, dermatological, skeletal, cardiovascular, gastrointestinal, neurological, immunological, and hematological systems."
+        }
+      ]
+    },
+    {
+      "text": "Some people develop problems with thinking, learning, or behavior, and some have a higher risk of certain cancers.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cognitive deficits range from normal intelligence to severe intellectual disability, and frequent behavioral issues such as aggressiveness, hyperactivity, shyness, and feeding problems."
+        },
+        {
+          "src": "S2",
+          "quote": "Dubowitz syndrome was described in 1965 as a recognizable syndrome characterized by microcephaly, short stature, eczema, mild developmental delays, and an increased risk of malignancy."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: Slower growth in the womb is common.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Individuals with this condition typically display intrauterine growth retardation, which refers to impaired growth in the womb."
+        }
+      ],
+      "age": "Before birth",
+      "title": "In the womb"
+    },
+    {
+      "text": "Features can be present before birth and noticed at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "At birth",
+      "title": "Newborn"
+    },
+    {
+      "text": "In infancy: Feeding difficulties and skin problems like eczema may appear.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Eczematoid dermatitis: Frequent (79-30%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Baby"
+    },
+    {
+      "text": "In childhood: Problems with learning and speech may become more obvious.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Occasional (29-5%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Child"
+    }
+  ],
+  "body": [
+    {
+      "text": "A small head and short stature are very common, and a narrow face is frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Narrow face: Frequent (79-30%)."
+        }
+      ],
+      "part": "Head and face",
+      "name": "Head and face"
+    },
+    {
+      "text": "Eczema and a rare condition called pyoderma gangrenosum (painful skin ulcers) can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Eczematoid dermatitis: Frequent (79-30%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Pyoderma gangrenosum (PG) is a challenging cutaneous manifestation associated with Dubowitz syndrome, a rare genetic disorder characterized by multiple congenital anomalies, developmental delay, and distinctive facial features."
+        },
+        {
+          "src": "S5",
+          "quote": "Pyoderma gangrenosum is an uncommon and challenging skin disorder characterized by painful, necrotic ulcers with undermined borders."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Problems such as squint (strabismus), droopy eyelids (ptosis), and cataracts can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Strabismus: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ptosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cataract: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Crowded teeth, delayed tooth eruption, and a cleft palate can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dental crowding: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed eruption of teeth: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Submucous cleft hard palate: Frequent (79-30%)."
+        }
+      ],
+      "part": "Teeth and mouth",
+      "name": "Teeth and mouth"
+    },
+    {
+      "text": "Learning difficulties, speech delays, and behavioral problems such as hyperactivity can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Attention deficit hyperactivity disorder: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "Recurrent infections, low platelet counts, and a higher risk of certain cancers can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Recurrent infections: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thrombocytopenia: Occasional (29-5%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Dubowitz syndrome was described in 1965 as a recognizable syndrome characterized by microcephaly, short stature, eczema, mild developmental delays, and an increased risk of malignancy."
+        }
+      ],
+      "part": "Immune system and blood",
+      "name": "Immune system and blood"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular health check-ups to monitor growth and development, and to screen for blood problems and cancers.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pediatrician Comprehensive pediatric evaluation Regular health check-ups to monitor growth and development; screening for developmental delays and potential comorbidities (e.g., blood dyscrasias, aplastic anemia, and malignancies)."
+        }
+      ],
+      "organ": "General health",
+      "test": "Comprehensive pediatric evaluation",
+      "who": "Pediatrician",
+      "start": "",
+      "repeat": "Regularly"
+    },
+    {
+      "text": "Eye check-ups to look for squint, droopy eyelids, cataracts, and other eye problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Ophthalmology Consultation with ophthalmologist Screen for strabismus, congenital ptosis, cataracts, and other ocular anomalies"
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmology consultation",
+      "who": "Ophthalmologist",
+      "start": "",
+      "repeat": ""
+    },
+    {
+      "text": "Skin check-ups to look for eczema, fine hair, and other skin problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Dermatology Detailed skin exam Evaluate for eczema, fine hair, photosensitivity rash, telangiectasia, and more severe conditions such as pyoderma gangrenosum"
+        }
+      ],
+      "organ": "Skin",
+      "test": "Detailed skin exam",
+      "who": "Dermatologist",
+      "start": "",
+      "repeat": ""
+    },
+    {
+      "text": "Immunological screening to check the immune system and monitor for recurrent infections.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Immune system Immunological screening (immunoglobulin levels, B/T lymphocytes, antibody responses) Regular monitoring for recurrent infections"
+        }
+      ],
+      "organ": "Immune system",
+      "test": "Immunological screening",
+      "who": "",
+      "start": "",
+      "repeat": "Regularly"
+    },
+    {
+      "text": "Cancer screening tests, such as blood tests and scans, to look for early signs of cancer.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cancer screening Screening tests (e.g., abdominal ultrasound, whole-body MRI, breast MRI, blood tests, molecular testing) Early detection of cancers (breast cancer, acute lymphocytic leukemia, non-Hodgkin’s lymphoma, esophageal squamous cell carcinoma, rhabdomyosarcoma, neuroblastomas)"
+        }
+      ],
+      "organ": "Cancer",
+      "test": "Cancer screening tests",
+      "who": "",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A doctor looks at the child's growth, facial features, and development to suspect the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A detailed medical and neurodevelopmental history, along with a physical examination that focuses on growth parameters and clinical features, is essential."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing, including microarray and genome-wide sequencing, is used to look for changes in the genes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "we recommend assessment by a Medical Geneticist, a microarray and, if available, clinical or research based genome-wide sequencing."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis can be difficult because the symptoms vary widely and no single gene explains all cases. Some people are diagnosed based on their facial features even when genetic tests are not conclusive.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The diagnosis of this syndrome is challenging due to its wide spectrum of clinical manifestations and the lack of an established genetic basis."
+        },
+        {
+          "src": "S4",
+          "quote": "Although genetic testing for DubS was inconclusive, the diagnosis was ultimately confirmed based on the characteristic facial features."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition shares many features with Dubowitz syndrome, such as short stature and a small head. It can be told apart by the absence of certain skin features and by genetic testing.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Bloom syndrome was also considered, based on clinical features such as microcephaly, a narrow head shape, micrognathia, and growth delays. However, the absence of malar telangiectasia, photosensitivity, café-au-lait macules, and immunodeficiency, along with a normal karyotype (46, XY), led to the exclusion of this diagnosis."
+        }
+      ],
+      "name": "Bloom syndrome"
+    },
+    {
+      "text": "This condition can look similar, with a small head and certain facial features. It is ruled out by a history of no alcohol use during pregnancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Fetal alcohol syndrome was another consideration, based on features such as microcephaly, epicanthal folds, and a flat nasal bridge. However, the patient’s mother denied any alcohol consumption during pregnancy, which excluded this diagnosis."
+        }
+      ],
+      "name": "Fetal alcohol syndrome"
+    },
+    {
+      "text": "This condition involves a small jaw and cleft palate. It is ruled out by the absence of certain breathing problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Differential diagnoses included the Pierre Robin sequence due to the presence of micrognathia and cleft palate. However, the absence of glossoptosis and airway obstruction ruled out this condition, and genetic testing was inconclusive for the Pierre Robin sequence."
+        }
+      ],
+      "name": "Pierre Robin sequence"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A team of specialists works together to manage the different health problems that can occur.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A thorough multidisciplinary strategy for patients with DubS can lead to improved esthetic and functional results, as well as enhanced social skills and self-esteem."
+        }
+      ],
+      "name": "Multidisciplinary care",
+      "use": "Overall management",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Speech and language therapy helps with problems with talking and understanding.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Phoniatrics/Speech therapy Speech and language assessment Comprehensive therapy for speech delay, language development, and articulation issues. Address cognitive and phonological challenges."
+        }
+      ],
+      "name": "Speech and language therapy",
+      "use": "Speech and language problems",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery can be used to repair a cleft palate, correct droopy eyelids, and improve facial features.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Plastic surgeon Surgical consultation with plastic surgeons Surgical management of cleft palate, ptosis, musculoskeletal alterations, and aesthetic procedures"
+        }
+      ],
+      "name": "Surgery",
+      "use": "Cleft palate, droopy eyelids, facial features",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Dental care, including check-ups and treatments, is needed to manage problems with the teeth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Dental care Routine dental check-ups and preventive care Comprehensive dental care (regular dental monitoring is essential); the primary teeth tend to remain for more prolonged periods."
+        }
+      ],
+      "name": "Dental care",
+      "use": "Dental problems",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Nutritional support may be needed to help with growth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Feeding/Nutrition/Gastrointestinal Consult with a gastroenterologist and feeding specialist Evaluate for gastroesophageal reflux, malnutrition, and growth retardation; regular monitoring of weight, height, and nutritional intake is essential."
+        }
+      ],
+      "name": "Nutritional support",
+      "use": "Growth and feeding problems",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Psychological support can help with emotional and behavioral problems, such as low self-esteem.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Neurobehavioral/Psychosocial Care Referral to psychological services for emotional and behavioral support Early intervention for aggressiveness, difficulty concentrating, sleep disturbance, and feeding problems, hyperactivity, low self-esteem, bullying, and strained family relationships."
+        }
+      ],
+      "name": "Psychological support",
+      "use": "Emotional and behavioral problems",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cancer screening tests are used to look for early signs of cancer.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cancer screening Screening tests (e.g., abdominal ultrasound, whole-body MRI, breast MRI, blood tests, molecular testing) Early detection of cancers (breast cancer, acute lymphocytic leukemia, non-Hodgkin’s lymphoma, esophageal squamous cell carcinoma, rhabdomyosarcoma, neuroblastomas)"
+        }
+      ],
+      "name": "Cancer screening",
+      "use": "Early detection of cancer",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is thought to be inherited in an autosomal recessive manner. This means a child needs to inherit two copies of the changed gene, one from each parent, to have the condition. Parents are usually carriers, meaning they have one copy of the changed gene but do not have the condition themselves.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is transmitted through autosomal recessive inheritance."
+        },
+        {
+          "src": "S4",
+          "quote": "Reports of several families with affected siblings and unaffected parents, often within contexts of parental consanguinity, suggest that DubS is likely an autosomal recessive disorder."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Genetic counseling is recommended to help families understand the condition and make medical and personal decisions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genetic counseling Referral to genetics professionals for genetic counseling. Inform the family about the nature and inheritance pattern of DubS, aiding in medical and personal decision-making."
+        }
+      ],
+      "q": "Should we have genetic counseling?"
+    }
+  ],
+  "living": [
+    {
+      "text": "One young man with Dubowitz syndrome has average intelligence and is pursuing a degree and holding a job. However, people with this condition may need extra support with learning, speech, or behavior.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The overall result was within the average intellectual range."
+        },
+        {
+          "src": "S4",
+          "quote": "Currently, the patient is pursuing a degree in programming and holds a job, performing both tasks without concentration-related issues."
+        },
+        {
+          "src": "S4",
+          "quote": "Cognitive deficits range from normal intelligence to severe intellectual disability, and frequent behavioral issues such as aggressiveness, hyperactivity, shyness, and feeding problems."
+        }
+      ],
+      "title": "School and work"
+    },
+    {
+      "text": "Some people may experience bullying or have low self-esteem. Psychological support can help with these challenges.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The patient also faced significant emotional challenges, including low self-esteem, largely due to bullying at school."
+        },
+        {
+          "src": "S4",
+          "quote": "Neurobehavioral/Psychosocial Care Referral to psychological services for emotional and behavioral support Early intervention for aggressiveness, difficulty concentrating, sleep disturbance, and feeding problems, hyperactivity, low self-esteem, bullying, and strained family relationships."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Ongoing care from a team of specialists is needed to manage the different health problems that can occur.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "All members of this multidisciplinary team are obligated to conduct regular follow-up appointments, discuss various alternative treatments over the years, and assess the patient continuously throughout his life, including evaluating risks for malignancies to which these patients may be more susceptible."
+        }
+      ],
+      "title": "Ongoing care"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is it one condition or many?",
+      "a": {
+        "text": "Some experts think it is one condition with many different genetic causes.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "It appears that the inability to identify a single gene responsible for Dubowitz syndrome reflects its extreme clinical and genetic heterogeneity."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other experts think it is a group of different conditions that look similar.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Steward et al. propose that DubS should not be considered a single condition but rather a group of disorders with similar phenotypic features."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "What does the genetic testing mean for our family?",
+        "Who will be on the team caring for my child?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "What support can my child get at school?",
+        "How can we help with speech and learning?",
+        "What should we do if my child is bullied?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What are the chances of my other children being affected?",
+        "What cancer screening will my child need, and how often?",
+        "How will care change as my child grows up?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "No single gene explains a significant proportion of affected individuals.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "no single gene has been identified to explain a significant proportion of affected individuals"
+        }
+      ]
+    },
+    {
+      "text": "The exact prevalence is not well established, and it is difficult to determine due to the rarity of the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The exact prevalence of Dubowitz syndrome is unknown, but it is considered a rare disorder."
+        },
+        {
+          "src": "S5",
+          "quote": "The prevalence of the syndrome is difficult to determine due to its rarity and the wide spectrum of clinical presentations."
+        }
+      ]
+    },
+    {
+      "text": "The underlying mechanisms linking Dubowitz syndrome and pyoderma gangrenosum are not fully understood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The exact underlying mechanisms linking Dubowitz syndrome and pyoderma gangrenosum remain unclear."
+        }
+      ]
+    }
+  ]
+}

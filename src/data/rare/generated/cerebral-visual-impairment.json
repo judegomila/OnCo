@@ -1,0 +1,844 @@
+{
+  "orpha": "447788",
+  "slug": "cerebral-visual-impairment",
+  "name": "Cerebral visual impairment",
+  "synonyms": [
+    "Cortical visual impairment"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:447788",
+      "url": "https://www.orpha.net/en/disease/detail/447788",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Sakki 2018: Is there consensus in defining childhood cerebral visual impairment? A systematic review of terminology and definitions",
+      "url": "https://doi.org/10.1136/bjophthalmol-2017-310694",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Chang 2020: Advances in the evaluation and management of cortical/cerebral visual impairment in children",
+      "url": "https://doi.org/10.1016/j.survophthal.2020.03.001",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Boonstra 2022: The Multidisciplinary Guidelines for Diagnosis and Referral in Cerebral Visual Impairment",
+      "url": "https://doi.org/10.3389/fnhum.2022.727565",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Pilling 2023: Clinical assessment, investigation, diagnosis and initial management of cerebral visual impairment: a consensus practice guide",
+      "url": "https://doi.org/10.1038/s41433-022-02261-6",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Hepworth 2026: Components of service delivery for the detection, care and management of children with cerebral visual impairment: a scoping review",
+      "url": "https://doi.org/10.1136/bmjopen-2026-123975",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Hepworth 2026: Components of Service Delivery Models of Care for the Detection, Care and Management of Visual Impairment for Children with Cerebral Visual Impairment: A Scoping Review Protocol",
+      "url": "https://doi.org/10.22599/bioj.498",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Maiani 2026: Healthcare Provider Perspectives on the Assessment and Management of Cerebral Visual Impairment in Children",
+      "url": "https://doi.org/10.1017/cjn.2026.10564",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Lindquist 2025: Closing in on a Consensus in Identifying, Assessing and Diagnosing Children With Cerebral Visual Impairment",
+      "url": "https://doi.org/10.1111/apa.70200",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Bennett 2020: Neuroplasticity in cerebral visual impairment (CVI): Assessing functional vision and the neurophysiological correlates of dorsal stream dysfunction",
+      "url": "https://doi.org/10.1016/j.neubiorev.2019.10.011",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Chokron 2020: The inter-relationships between cerebral visual impairment, autism and intellectual disability",
+      "url": "https://doi.org/10.1016/j.neubiorev.2020.04.008",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Merabet 2017: Disentangling How the Brain is \"Wired\" in Cortical (Cerebral) Visual Impairment",
+      "url": "https://doi.org/10.1016/j.spen.2017.04.005",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Lueck 2019: Profiling Children With Cerebral Visual Impairment Using Multiple Methods of Assessment to Aid in Differential Diagnosis",
+      "url": "https://doi.org/10.1016/j.spen.2019.05.003",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Cioni 1997: Cerebral visual impairment in preterm infants with periventricular leukomalacia",
+      "url": "https://doi.org/10.1016/s0887-8994(97)00152-5",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Bauer 2023: Deficits in Face Recognition and Consequent Quality-of-Life Factors in Individuals with Cerebral Visual Impairment",
+      "url": "https://doi.org/10.3390/vision7010009",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Luan 2013: Neural stem/progenitor cell transplantation for cortical visual impairment in neonatal brain injured patients",
+      "url": "https://doi.org/10.3727/096368913x672163",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Collart 2024: An evaluation of health-related quality of life and its relation with functional vision in children with cerebral visual impairment",
+      "url": "https://doi.org/10.1016/j.ridd.2024.104861",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Ben 2025: The effectiveness of an individualised and adaptive game-based rehabilitation, iVision, on visual perception in cerebral visual impairment: A triple-blind randomised controlled trial",
+      "url": "https://doi.org/10.1016/j.ridd.2024.104899",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "Cemali 2026: Effects of feeding behavior training on sensory processing and developmental areas in children with cerebral visual impairment: a randomized controlled study",
+      "url": "https://doi.org/10.1186/s13052-026-02213-w",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Cerebral visual impairment is a brain-based condition where the eyes may be healthy but the brain struggles to process what they see. It often follows brain injury or abnormal development, usually in infancy, and can affect how a child recognises objects, moves, and learns.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "The childhood condition of visual difficulties caused by brain damage, commonly termed cortical or cerebral visual impairment (CVI), is well established but has no internationally accepted definition."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy, Neonatal."
+      },
+      {
+        "src": "S4",
+        "quote": "CVI is caused by abnormalities in the retro-geniculate system and not by pathology of the eye, however, CVI can occur together with pathology of the eye for instance in retinopathy of prematurity (ROP)."
+      },
+      {
+        "src": "S4",
+        "quote": "CVI greatly affects development in all its aspects and therefore, diagnosing CVI in early life is essential to enable early and tailor made interventions."
+      },
+      {
+        "src": "S11",
+        "quote": "Individuals with CVI exhibit a wide range of visual deficits and, in particular, present with impairments of higher order visual spatial processing (referred to as \"dorsal stream dysfunction\") as well as object recognition (associated with processing along the ventral stream)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cerebral visual impairment (CVI) is the most common cause of visual impairment in children in developed countries. It is a proven visual problem that is not caused by the front part of the visual pathway or by an eye problem. It comes from damage to the back part of the visual system, which includes the optic radiations and the visual cortex.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cortical/cerebral visual impairment (CVI) is the most frequent cause of pediatric visual impairment in developed countries and is increasing in prevalence in developing nations."
+        },
+        {
+          "src": "S4",
+          "quote": "Cerebral visual impairment (CVI) has been defined as a verifiable visual dysfunction which cannot be attributed to disorders of the anterior visual pathways or any potentially co-occurring ocular impairment."
+        },
+        {
+          "src": "S4",
+          "quote": "CVI is caused by abnormalities in the retro-geniculate system and not by pathology of the eye, however, CVI can occur together with pathology of the eye for instance in retinopathy of prematurity (ROP)."
+        },
+        {
+          "src": "S18",
+          "quote": "The results of neuroimaging, and especially of magnetic resonance imaging, correlated with the visual outcome and indicate lesions at the level of optic radiations as the main anatomic substrate of the visual impairment."
+        }
+      ]
+    },
+    {
+      "text": "The most frequent cause is perinatal hypoxic-ischemic damage, particularly in premature children. Other causes include genetic disorders, developmental anomalies, seizures, hydrocephalus, trauma, and infections. The majority of children with CVI also have cerebral palsy and/or developmental delay. In children with hypoxic-ischemic injury, 60% also have CVI.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most common underlying etiology is hypoxic-ischemic encephalopathy, particularly in premature children. Other causes include seizures, hydrocephalus, trauma, and infections."
+        },
+        {
+          "src": "S4",
+          "quote": "Perinatal hypoxic-ischemic damage is the most frequent cause of CVI but CVI can also be the result of a genetic disorder."
+        },
+        {
+          "src": "S4",
+          "quote": "Another important cause of CVI is developmental anomaly of brain (genetic)."
+        },
+        {
+          "src": "S4",
+          "quote": "The majority of children with CVI have cerebral palsy and/or developmental delay."
+        },
+        {
+          "src": "S4",
+          "quote": "Hypoxic Ischemic Injury (HII) is the most common cause of CVI 60% of the children with HII also has CVI."
+        }
+      ]
+    },
+    {
+      "text": "Visual deficits in CVI are highly heterogeneous. They can range from reduced visual acuity and visual field defects to impairments in higher-order visual processing, such as object recognition, visual memory, and movement perception. Children may have normal or near-normal visual acuity but still experience significant difficulties with visual processing. Visual function may fluctuate day to day.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In some cases, high contrast visual acuity is normal and in other cases severely impaired. As such, identification of CVI requires evaluation of aspects of visual performance beyond high contrast acuity and consideration that visual function of those with CVI may fluctuate."
+        },
+        {
+          "src": "S11",
+          "quote": "Individuals with CVI exhibit a wide range of visual deficits and, in particular, present with impairments of higher order visual spatial processing (referred to as \"dorsal stream dysfunction\") as well as object recognition (associated with processing along the ventral stream)."
+        },
+        {
+          "src": "S14",
+          "quote": "Children with CVI display a wide range of visual deficits including decreased visual acuity, impaired visual field function, as well as impairments in higher-order visual processing and attention."
+        },
+        {
+          "src": "S15",
+          "quote": "According to the topography, site, and the extent of the pathology, the deficit may variably concern central visual functions, visual field, perception of movement, visual analysis, visual exploration, attention, or visual memory, as well as visual guidance of movement."
+        },
+        {
+          "src": "S7",
+          "quote": "CVI may be associated with reduced visual acuity and/or visual field awareness and variable day-to-day visual behaviour, plus other visual impairments."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common cause of childhood visual impairment in developed countries",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cortical/cerebral visual impairment (CVI) is the most frequent cause of pediatric visual impairment in developed countries and is increasing in prevalence in developing nations."
+        }
+      ],
+      "value": "Leading cause"
+    },
+    {
+      "text": "60% of children with hypoxic-ischemic injury also have CVI.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hypoxic Ischemic Injury (HII) is the most common cause of CVI 60% of the children with HII also has CVI."
+        }
+      ],
+      "value": "60%"
+    },
+    {
+      "text": "About one in three people with cerebral visual impairment (CVI) show no clear problems on standard scans of the brain's structure.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, around a third of patients with CVI have no visible abnormality on routine structural imaging."
+        }
+      ],
+      "value": "Around a third"
+    },
+    {
+      "text": "Most children with CVI have cerebral palsy and/or developmental delay.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The majority of children with CVI have cerebral palsy and/or developmental delay."
+        }
+      ],
+      "value": "Majority"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Brain damage or abnormal development affects the visual pathways or visual cortex",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CVI is caused by abnormalities in the retro-geniculate system and not by pathology of the eye, however, CVI can occur together with pathology of the eye for instance in retinopathy of prematurity (ROP)."
+        },
+        {
+          "src": "S4",
+          "quote": "In addition, a clear clinical picture can be found as a result of damage or congenital abnormalities in different stages of the development of the visual system: • Congenital abnormalities of brain and deviations in brain development. • Perinatal damage. • Postnatal damage."
+        }
+      ]
+    },
+    {
+      "text": "The eyes may be healthy, but the brain cannot process the visual information correctly",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We argue for the alternative definition: CVI is a verifiable visual dysfunction which cannot be attributed to disorders of the anterior visual pathways or any potentially co-occurring ocular impairment."
+        },
+        {
+          "src": "S4",
+          "quote": "CVI is caused by abnormalities in the retro-geniculate system and not by pathology of the eye, however, CVI can occur together with pathology of the eye for instance in retinopathy of prematurity (ROP)."
+        },
+        {
+          "src": "S4",
+          "quote": "Problems with processing of visual information and or integration of visual information are symptoms of higher order visual functions."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a wide range of visual deficits, including reduced acuity, field defects, and higher-order processing problems",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Individuals with CVI exhibit a wide range of visual deficits and, in particular, present with impairments of higher order visual spatial processing (referred to as \"dorsal stream dysfunction\") as well as object recognition (associated with processing along the ventral stream)."
+        },
+        {
+          "src": "S14",
+          "quote": "Children with CVI display a wide range of visual deficits including decreased visual acuity, impaired visual field function, as well as impairments in higher-order visual processing and attention."
+        }
+      ]
+    },
+    {
+      "text": "These deficits can affect daily life, learning, and development, often co-occurring with motor, cognitive, and sensory impairments",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Unlike ocular visual impairment (OVI), CVI arises from disruption to post-chiasmatic visual pathways and visual processing networks, resulting in highly heterogeneous functional visual difficulties that often coexist with motor, cognitive, communicative and sensory impairments."
+        },
+        {
+          "src": "S4",
+          "quote": "CVI greatly affects development in all its aspects and therefore, diagnosing CVI in early life is essential to enable early and tailor made interventions."
+        },
+        {
+          "src": "S5",
+          "quote": "Children with CVI may have significant visual difficulties affecting daily life, education, and independence."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy and neonatal period: Age of onset is typically infancy or neonatal. Early diagnosis is crucial to enable early and tailored interventions.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S4",
+          "quote": "Early diagnosis is crucial; however, there is a need for consensus on evidence based diagnostic tools and referral criteria."
+        },
+        {
+          "src": "S4",
+          "quote": "CVI greatly affects development in all its aspects and therefore, diagnosing CVI in early life is essential to enable early and tailor made interventions."
+        }
+      ],
+      "age": "Infancy/Neonatal",
+      "title": "Early onset"
+    },
+    {
+      "text": "Children under 24 months: The PREVIAS (Preverbal Visual Assessment) questionnaire is advised for screening in this age group.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Use the PREVIAS in children younger than 24 months."
+        },
+        {
+          "src": "S4",
+          "quote": "• The PREVIAS (Preverbal Visual Assessment) for 0–24 months 30 questions in four domains."
+        }
+      ],
+      "age": "Under 24 months",
+      "title": "Preverbal screening"
+    },
+    {
+      "text": "For children aged 3 to 5 years, the Flemish questionnaire and the SCQI are advised. The CVI motor questionnaire can also be used.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Use the Flemishquestionnaire and the SCQI in children of 3 to 5 years of age."
+        },
+        {
+          "src": "S4",
+          "quote": "• Salavati; the CVI motor questionnaire."
+        }
+      ],
+      "age": "3 to 5 years",
+      "title": "Early childhood assessment"
+    }
+  ],
+  "body": [
+    {
+      "text": "Damage to the retro-geniculate visual system, including the optic radiations and visual cortex, is the underlying cause. MRI findings can include brain maldevelopment, white and gray matter lesions, and postnatal lesions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CVI is caused by abnormalities in the retro-geniculate system and not by pathology of the eye, however, CVI can occur together with pathology of the eye for instance in retinopathy of prematurity (ROP)."
+        },
+        {
+          "src": "S4",
+          "quote": "In addition, a clear clinical picture can be found as a result of damage or congenital abnormalities in different stages of the development of the visual system: • Congenital abnormalities of brain and deviations in brain development. • Perinatal damage. • Postnatal damage."
+        },
+        {
+          "src": "S18",
+          "quote": "The results of neuroimaging, and especially of magnetic resonance imaging, correlated with the visual outcome and indicate lesions at the level of optic radiations as the main anatomic substrate of the visual impairment."
+        },
+        {
+          "src": "S4",
+          "quote": "MRI findings in CVI in Cerebral Palsy can be structured in five groups: Brain maldevelopment, white and gray matter lesions, postnatal lesions and a normal MRI."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The eyes themselves may look normal, but tests can reveal issues with how they move or see. These include crossed eyes, involuntary eye movements, trouble moving the eyes, slow quick eye shifts, a pale optic nerve, and blind spots. In CVI, damage to the brain behind the optic nerve causes the layer of nerve cells in the eye to thin out. This happens because the damage spreads back from the brain to the eye.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In ophthalmological examination associated ocular and oculomotor deficits can be found such as strabismus, nystagmus, motility disorders of the eye, delay in saccades, pallor of the optic nerve and visual field abnormalities."
+        },
+        {
+          "src": "S4",
+          "quote": "In CVI retro-geniculate damage results in ganglion cell layer thinning due to retrograde trans -synaptic degeneration (RTSD)."
+        },
+        {
+          "src": "S4",
+          "quote": "Pupillary responses are often normal in CVI even if mild bilateral optic atrophy is found."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Impairments in higher order visual functions, such as visual memory, recognition, route finding, and movement perception, are common. These are associated with dorsal and ventral stream dysfunction.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Individuals with CVI exhibit a wide range of visual deficits and, in particular, present with impairments of higher order visual spatial processing (referred to as \"dorsal stream dysfunction\") as well as object recognition (associated with processing along the ventral stream)."
+        },
+        {
+          "src": "S15",
+          "quote": "According to the topography, site, and the extent of the pathology, the deficit may variably concern central visual functions, visual field, perception of movement, visual analysis, visual exploration, attention, or visual memory, as well as visual guidance of movement."
+        },
+        {
+          "src": "S5",
+          "quote": "Higher visual function impairment ventral stream Higher visual function impairment dorsal stream Reduced binocular visual acuity (in particular with crowded testing) not due to refractive error at distance or near Abnormal fixation Visual field deficit/inattention Oculomotor impairment (in particular jerky smooth pursuit, inaccurate saccades) Visual memory/recognition (impaired ability to name shapes, objects, letters, recognise faces, or facial gesture) Route finding/orientation (impaired ability to ‘map’ their world or a room in order to orient effectively through it) Impaired ability to notice more than one object at a time (simultanagnosia) Movement perception (impaired ability to see moving objects OR impaired ability to see objects unless they are moving) Visual guided movement (impaired ability to reach for/locate objects/navigate steps/kerbs)"
+        }
+      ],
+      "part": "Visual processing",
+      "name": "Visual processing"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Children with a history of perinatal damage or a congenital brain anomaly need tests specific for CVI. Active screening is needed using a CVI questionnaire for children at increased risk of CVI.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Children with a history of perinatal damage or congenital anomaly of brain need examinations specific for CVI because they often are not aware of their limitations and a majority has no specific ophthalmological complaints."
+        },
+        {
+          "src": "S4",
+          "quote": "In this group, active screening is necessary using a CVI questionnaire."
+        }
+      ],
+      "organ": "Vision",
+      "test": "CVI-specific examinations and questionnaires",
+      "who": "Children with a history of perinatal damage or congenital anomaly of brain",
+      "start": "",
+      "repeat": ""
+    },
+    {
+      "text": "Every baby with periventricular leukomalacia (PVL) needs regular eye checks starting in their first months. The results help guide treatment for vision and movement, as well as everyday care.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "All infants with PVL need a visual follow-up, from the first months of life, the results of which are important both for visual and motor rehabilitation of these cases and for their daily care."
+        }
+      ],
+      "organ": "Vision",
+      "test": "Visual follow-up",
+      "who": "Infants with periventricular leukomalacia (PVL)",
+      "start": "First months of life",
+      "repeat": "From the first months of life"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "CVI is a clinical diagnosis made from the history, visual problems found on examination, and a known risk factor. Formal tests are often not needed but can help if the diagnosis is unclear.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "CVI is a clinical diagnosis made based on history taking, visual dysfunction (on examination or in the presence of behaviour suggestive of visual dysfunction) and the presence of an underlying risk factor."
+        },
+        {
+          "src": "S5",
+          "quote": "Therefore, formal investigations are often not required in the diagnosis of CVI. However, they can be useful when there is diagnostic uncertainty or to identify co-existing ocular/neurological pathology, particularly optic neuropathy which may be secondary to lesions in the primary visual pathway."
+        }
+      ]
+    },
+    {
+      "text": "There are three main parts to the diagnosis: 1. A developmental anomaly or a risk factor for CVI. 2. Symptoms of CVI seen or reported, and/or unusual visual function. 3. CVI-related visual problems found on examination. If all three are present, CVI is likely.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There are three main elements to the diagnosis of CVI (see Tables , ). Where there is a positive finding in all three areas, it is probable that CVI is present. Where there is a positive finding in two of the three elements, CVI should be considered, and further evidence to support or exclude a diagnosis sought from parents or other professionals. Table 1 Cerebral-visual impairment diagnostic elements. 1. Developmental anomaly/positive risk factor for CVI e.g. ex premature, cerebral palsy, Down’s syndrome, hypoxic ischaemic encephalopathy, hydrocephalus, developmental delay. 2. Externally observed or reported symptoms of CVI and/or atypical visual function e.g. Unexplained failure to progress at school; difficulty finding objects; difficulty with complexity; clumsiness; difficulty recognising people, shapes, places; difficulty with moving objects; eccentric visual behaviours; may include information from inventories/questionnaires. 3. CVI-related visual dysfunction elicited on examination in any combination of areas below (Table ). e.g. Traditional acuity tests, crowding test, contrast sensitivity or low contrast acuity; confrontation field, dynamic retinoscopy, refraction, oculomotor function (including pursuits, saccades), simple clinic-based perceptual tests."
+        }
+      ]
+    },
+    {
+      "text": "CVI is currently diagnosed by clinical decision making and is a diagnosis of exclusion. There is no agreed protocol for neuropsychological assessment. A multidisciplinary team approach is recommended.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At present, a “diagnosis of exclusion” remains the most common means to diagnose CVI."
+        },
+        {
+          "src": "S4",
+          "quote": "Although it is recommended to perform a neuropsychological assessment in children with possible CVI, there is no consensus in terms of a diagnostic protocol."
+        },
+        {
+          "src": "S9",
+          "quote": "A diagnosis of CVI should be assessed and established by a multidisciplinary team, following a cognitive assessment."
+        },
+        {
+          "src": "S4",
+          "quote": "A CVI-diagnosis is currently obtained by clinical decision making."
+        }
+      ]
+    },
+    {
+      "text": "Children with cerebral visual impairment (CVI) do not always meet the World Health Organization (WHO) definition of visual impairment, which is a visual acuity worse than 6/18. Some children with CVI may have a better visual acuity, such as 6/12 to 6/18, or even better.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Children with CVI are not always visually impaired, according to the WHO definition (visual acuity < 6/18). Children with CVI may have a better visual acuity (mildly impaired 6/12 to 6/18 or even better)."
+        },
+        {
+          "src": "S4",
+          "quote": "Children with congenital anomalies of brain are not always referred to an ophthalmologist, therefore the incidence of CVI might be even higher."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Cerebral visual impairment (CVI) is different from ocular visual impairment (OVI). CVI comes from damage to the visual pathways behind the optic chiasm and to the brain networks that process vision. OVI comes from a problem in the eye itself. A child can have both CVI and an eye problem, for example retinopathy of prematurity.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Unlike ocular visual impairment (OVI), CVI arises from disruption to post-chiasmatic visual pathways and visual processing networks, resulting in highly heterogeneous functional visual difficulties that often coexist with motor, cognitive, communicative and sensory impairments."
+        },
+        {
+          "src": "S4",
+          "quote": "CVI is caused by abnormalities in the retro-geniculate system and not by pathology of the eye, however, CVI can occur together with pathology of the eye for instance in retinopathy of prematurity (ROP)."
+        }
+      ],
+      "name": "Ocular visual impairment (OVI)"
+    },
+    {
+      "text": "Cerebral visual impairment (CVI) can cause problems with thinking and social development that look like autism spectrum disorder (ASD). A child who seems to have mainly problems with thinking and social development may also have a range of visual and perceptual problems that may contribute to their condition.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Cerebral Visual Impairment (CVI) can lead to disorders of cognitive and social development that resemble Autism Spectrum Disorder (ASD)."
+        },
+        {
+          "src": "S13",
+          "quote": "Similarly, children who appear primarily affected by cognitive and social developmental disorders, can manifest a range of visual and perceptual deficits that may be contributory to their disorder."
+        }
+      ],
+      "name": "Autism Spectrum Disorder (ASD)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Different methods of visual stimulation have been suggested as a treatment for CVI in children. Simple changes to learning materials, such as a larger font and/or fewer items on a page, and to the environment, such as reducing clutter and/or considering the area of best visual attention, help many children. Early visual training and changes to the environment have been linked to improvements in visual acuity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In addition, various methods of visual stimulation and stem cells have been advocated as treatment for pediatric CVI."
+        },
+        {
+          "src": "S5",
+          "quote": "simple adaptations to educational materials (such as enlarged font and/or fewer items per page) and environments (such as reducing clutter and/or considering area of best visual attention) help a lot of children."
+        },
+        {
+          "src": "S6",
+          "quote": "Early visual training and environmental adaptation have been linked to improvements in visual acuity."
+        },
+        {
+          "src": "S3",
+          "quote": "Future controlled trials using standardized methods of visual assessment are necessary to establish whether these interventions are superior to observation."
+        }
+      ],
+      "name": "Visual stimulation and environmental adaptations",
+      "use": "To ameliorate the functional impact of visual dysfunction on daily life, learning and development",
+      "watch": "Future controlled trials using standardized methods of visual assessment are necessary to establish whether these interventions are superior to observation.",
+      "standing": "In use"
+    },
+    {
+      "text": "Transplanting neural stem/progenitor cells (NS/PC) has been studied to treat severe cortical visual impairment, which can follow brain injury in the newborn period. In a study of 52 patients, the overall effective rate of cell transplantation for visual improvement was 64% (16 out of 25 patients). This was compared with 33.33% (9 out of 27 patients) in the control group, who received rehabilitation only. The median time to effect was 60 days after transplantation in the treatment group, compared with 365 days in the control group.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "The purpose of this study was to investigate the clinical efficacy of neural stem/progenitor cell (NS/PC) transplantation to treat severe cortical visual impairment (CVI), a sequela of neonatal brain injury."
+        },
+        {
+          "src": "S20",
+          "quote": "Fifty-two patients with cerebral injury and CVI were randomly divided into two groups: the treatment group (n = 25, with the median age of 18 months) and the control group (n = 27, with the median age of 19.5 months)."
+        },
+        {
+          "src": "S20",
+          "quote": "The total effective rate of cell transplantation on visual improvement was 64% (16 patients of 25), among which one blind patient regained light perception, five (31.2%) CVI patients improved by one level, and 10 (62.5%) improved by more than one level."
+        },
+        {
+          "src": "S20",
+          "quote": "The median efficacy appeared 60 days posttransplantation."
+        },
+        {
+          "src": "S20",
+          "quote": "In the control group, four patients with fundus abnormalities showed no improvement. Nine of 23 CVI patients with normal fundus improved visual function by more than one level. At the 2-year follow-up, no blind patients showed visual improvement. The total effective rate was 33.33% (9 of 27 patients)."
+        },
+        {
+          "src": "S20",
+          "quote": "The median efficacy occurred in 365 days."
+        }
+      ],
+      "name": "Neural stem/progenitor cell transplantation",
+      "use": "To treat severe cortical visual impairment, a sequela of neonatal brain injury",
+      "watch": "This is based on a single study of 52 patients. Future controlled trials are necessary to establish whether these interventions are superior to observation.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Eye care to correct refractive errors and accommodation problems is often under-prescribed for children with cerebral visual impairment (CVI). This limits their potential for visual rehabilitation. Providing spectacles, if needed, is an essential first step that must be started before other CVI-specific management can be truly effective.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Ophthalmic management to correct refractive errors and accommodation issues was highlighted as frequently under-prescribed for children with CVI, thereby limiting their visual rehabilitation potential."
+        },
+        {
+          "src": "S6",
+          "quote": "Provision of spectacles, if needed, was emphasised as an essential enabling step that must be initiated before further management specific to CVI can be truly effective."
+        }
+      ],
+      "name": "Spectacles for refractive error",
+      "use": "To correct refractive errors and accommodation issues",
+      "watch": "Frequently under-prescribed for children with CVI, limiting visual rehabilitation potential.",
+      "standing": "In use"
+    },
+    {
+      "text": "An adaptive, individualised, game-based rehabilitation called iVision was tested in a triple-blind randomised controlled trial of 73 children with cerebral visual impairment (CVI). Both groups, the adaptive individualised group and the non-adaptive non-individualised group, improved significantly on the main outcome, which was the change score of the lowest visual perception dimension. This improvement was maintained in the short term. However, the differences between the groups were not significant.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "Assessing the effectiveness of an adaptive individualised game-based rehabilitation, iVision, on VP, visual function, functional vision, and HRQOL."
+        },
+        {
+          "src": "S29",
+          "quote": "Seventy-three children with CVI (3-12 performance age) were randomised into the adaptive individualised or the non-adaptive non-individualised group (3 sessions/week; 12 weeks)."
+        },
+        {
+          "src": "S29",
+          "quote": "Primary outcome was change score (post-intervention - pre-intervention) of the lowest VP dimension."
+        },
+        {
+          "src": "S29",
+          "quote": "Both groups significantly improved on the primary outcome, maintaining at short-term. Between-group differences were not significant."
+        }
+      ],
+      "name": "Game-based rehabilitation (iVision)",
+      "use": "To improve visual perception, visual function, functional vision, and health-related quality of life in children with CVI",
+      "watch": "No significant differences were found between the adaptive individualised group and the non-adaptive non-individualised group.",
+      "standing": "In trials"
+    },
+    {
+      "text": "In a randomised controlled study of 40 children with cerebral palsy (CP) and cerebral visual impairment (CVI), adding feeding behaviour training to sensory integration therapy significantly improved feeding behaviours and specific areas of sensory processing.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "To investigate the effects of feeding behavior training on feeding behavior, sensory processing, and developmental outcomes in children with cerebral palsy (CP) and cerebral visual impairment (CVI)."
+        },
+        {
+          "src": "S30",
+          "quote": "This study included 40 children aged 48–60 months diagnosed with CP and CVI who had feeding behavior problems."
+        },
+        {
+          "src": "S30",
+          "quote": "Children in the intervention group showed statistically significant improvements in BPFAS scores (p 0.05)."
+        },
+        {
+          "src": "S30",
+          "quote": "CONCLUSION: The addition of feeding behavior training to sensory integration therapy significantly improved feeding behaviors and specific sensory processing domains in children with CP and CVI."
+        }
+      ],
+      "name": "Feeding behavior training",
+      "use": "To improve feeding behaviors and specific sensory processing domains in children with CP and CVI",
+      "watch": "This is based on a single study of 40 children.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Parents and carers are often the main people who organise care and explain specialist information. Studies have reported that the most important need is access to a trusted professional who can help carers understand, filter and use complex information directly for their child.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Parents and caregivers are often required to act as primary coordinators of care and interpreters of specialist knowledge, a burden that reflects systemic service failures rather than family preference."
+        },
+        {
+          "src": "S6",
+          "quote": "Studies reported that the most crucial need was access to a trusted professional who can help caregivers interpret, filter and apply complex information directly to their child."
+        }
+      ],
+      "q": "How can families get support to navigate the care system?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with cerebral visual impairment (CVI) may face serious vision problems that impact their daily life, schooling, and ability to be independent. It is vital to include any vision loss in their Education, Health and Care Plan (EHCP) or similar document, yet this is frequently missed. Teachers are advised to cut down on visual noise, make screen displays simpler, and use cheap adjustments.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Children with CVI may have significant visual difficulties affecting daily life, education, and independence."
+        },
+        {
+          "src": "S5",
+          "quote": "Inclusion of any visual impairment within a child’s Education Health and Care Plan (EHCP) or equivalent is crucial but often overlooked."
+        },
+        {
+          "src": "S6",
+          "quote": "Within the classroom, it was recommended that educators focus on reducing visual clutter, simplifying screen displays and implementing low-resource adaptations."
+        }
+      ],
+      "title": "School and education"
+    },
+    {
+      "text": "Health-related quality of life is lower in cerebral visual impairment (CVI). In a study of 73 children, 61% (self-reported) or 66% (proxy-reported) were at risk of impaired total health-related quality of life (HRQOL). People with CVI often report problems with face recognition, and this can lead to difficulties with social interactions.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "Seventy-three children with CVI (n females = 33; n males = 40; Mean performance age = 7y2m) were included."
+        },
+        {
+          "src": "S23",
+          "quote": "61 % (self-reported) or 66 % of children (proxy-reported) were at-risk for impaired total HRQOL."
+        },
+        {
+          "src": "S19",
+          "quote": "Individuals with cerebral visual impairment (CVI) frequently report challenges with face recognition, and subsequent difficulties with social interactions."
+        }
+      ],
+      "title": "Mental health and quality of life"
+    },
+    {
+      "text": "Cerebral visual impairment (CVI) can affect taking part in daily life activities, such as walking, social interactions and school engagement. A functional therapy programme was reported to be effective for improving daily skills in children with cerebral palsy (CP). It specifically improved functional tasks such as eating and self-care, and reduced the need for caregiver help.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Cerebral visual impairment (CVI) is a common sequela of early life brain injuries and can affect participation in daily life activities such as ambulation, social interactions and school engagement."
+        },
+        {
+          "src": "S6",
+          "quote": "A functional therapy programme, outlined by Salavati et al , was reported as effective for improving daily skills in children with CP, specifically enhancing functional tasks such as eating and self-care while reducing the demand for caregiver assistance."
+        }
+      ],
+      "title": "Movement and daily living"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is MRI essential for diagnosis?",
+      "a": {
+        "text": "MRI scans are the best test for children. Scans can help find out if a child has CVI. They can show which parts of the brain that handle seeing are damaged.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "MRI examination is chosen because it is the gold standard for children."
+          },
+          {
+            "src": "S4",
+            "quote": "Imaging is part of the diagnostic possibilities in CVI. Neuroradiological imaging in children with CVI could be applied to make an inventory of the damage of those parts of the brain that are concerned in visual processing."
+          }
+        ]
+      },
+      "b": {
+        "text": "An MRI scan can help, but it is not needed for every child. It cannot diagnose CVI on its own. The link between MRI results and CVI is weak. Do not use a scan as the first test unless it will change the child's care.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "A magnetic resonance imaging scan in addition to the ophthalmological examination can be valuable but is optional and is not on its own sufficient for diagnosis."
+          },
+          {
+            "src": "S5",
+            "quote": "The evidence correlating visual dysfunction and CVI with MRI findings is weak and imaging should not be seen as a primary investigation unless it is going to directly alter the management of the patient."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my child's CVI?",
+        "What are the three main elements that support the diagnosis of CVI in my child's case?",
+        "Which members of the multidisciplinary team will be involved in my child's care, and what are their roles?"
+      ]
+    },
+    {
+      "when": "About daily life and support",
+      "qs": [
+        "What specific adaptations to the home and school environment would help my child use their vision more effectively?",
+        "How can we ensure that my child's visual impairment is included in their Education Health and Care Plan (EHCP)?",
+        "What strategies can we use to support my child's visual attention and reduce the impact of visual clutter?"
+      ]
+    },
+    {
+      "when": "About monitoring and follow-up",
+      "qs": [
+        "How often should my child have follow-up eye examinations, and what will these involve?",
+        "What signs or changes in my child's visual function should we watch for and report to the team?",
+        "How can we access support services such as occupational therapy, psychology, or a qualified teacher of learners with visual impairment (QTVI)?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is no internationally accepted definition of cerebral visual impairment (CVI). Its core features need to be clarified to move research and clinical practice forward.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The childhood condition of visual difficulties caused by brain damage, commonly termed cortical or cerebral visual impairment (CVI), is well established but has no internationally accepted definition."
+        },
+        {
+          "src": "S2",
+          "quote": "Clarification of its core features is required to advance research and clinical practice."
+        }
+      ]
+    },
+    {
+      "text": "We do not yet know how useful brain scans are for these children. We need clear advice on when to use these scans and how they help diagnose CVI.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The value of neuroradiological imaging is not yet clearly defined in this group of patients. Guidance is warranted for the application of neuroradiological examination in this population and its role in the diagnosis CVI."
+        }
+      ]
+    },
+    {
+      "text": "We are not sure how the timing of treatment affects long-term results. There is not enough strong evidence to create a clear treatment plan for CVI or to support many of the treatments that doctors and teachers may use.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "However, the extent to which intervention timing influences long-term outcomes remains uncertain."
+        },
+        {
+          "src": "S6",
+          "quote": "Many studies highlighted that there is currently insufficient high-quality evidence to establish an evidence-based treatment pathway specifically for CVI and support many of the interventions that may be employed by clinicians and educators."
+        }
+      ]
+    },
+    {
+      "text": "We do not fully understand how the brain changes when the visual pathways in the brain are damaged from birth.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "While there is mounting evidence demonstrating extensive neuroplastic reorganization in early onset, profound ocular blindness, how the brain reorganizes in the setting of congenital damage to cerebral (i.e. retro-geniculate) visual pathways remains comparatively poorly understood."
+        }
+      ]
+    }
+  ]
+}

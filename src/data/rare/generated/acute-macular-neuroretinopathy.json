@@ -1,0 +1,351 @@
+{
+  "orpha": "488239",
+  "slug": "acute-macular-neuroretinopathy",
+  "name": "Acute macular neuroretinopathy",
+  "synonyms": [
+    "AMNR"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:488239",
+      "url": "https://www.orpha.net/en/disease/detail/488239",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bhavsar 2016: Acute macular neuroretinopathy: A comprehensive review of the literature",
+      "url": "https://doi.org/10.1016/j.survophthal.2016.03.003",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Mambretti 2026: Acute macular neuroretinopathy: is the name still appropriate?",
+      "url": "https://doi.org/10.51329/mehdiophthal1552",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Acute macular neuroretinopathy is a rare eye condition that causes sudden dark spots in the centre of vision. It affects the outer layers of the retina, usually in young women, and is thought to be linked to small blood vessel problems.",
+    "evidence": [
+      {
+        "src": "S7",
+        "quote": "Acute macular neuroretinopathy (AMN) is a rare but increasingly reported retinal disorder that predominantly affects young women and is characterized by acute-onset paracentral scotomas and distinctive parafoveal macular lesions."
+      },
+      {
+        "src": "S7",
+        "quote": "AMN appears to primarily affect the outer retinal layers, with current evidence suggesting a role for underlying vascular impairment in its pathogenesis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Acute macular neuroretinopathy is a rare retinal disorder. It is characterised by sudden paracentral scotomas and reddish-brown, wedge-shaped lesions pointing toward the fovea. The condition predominantly affects young women, though cases have been reported in children and the elderly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Acute macular neuroretinopathy is a relatively rare condition originally defined by the presence of intraretinal, reddish-brown, wedge-shaped lesions, the apices of which tend to point toward the fovea. Acute onset of paracentral scotomas corresponding to the clinically evident lesions is both common and characteristic."
+        },
+        {
+          "src": "S7",
+          "quote": "Patients affected by AMN are more frequently young women, although the disease can also be found in children and the elderly."
+        }
+      ]
+    },
+    {
+      "text": "Several triggers have been reported, including flu-like illness, oral contraceptive use, vasoconstrictive drugs, trauma, and vaccination. An increase in cases was reported at a single center during the COVID-19 pandemic.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Reported associations include viral illnesses such as influenza, Dengue fever, oral contraceptive use, vasoconstrictive agents, non-ocular trauma, and vaccination."
+        },
+        {
+          "src": "S7",
+          "quote": "An increase in AMN incidence was reported at a single center during the COVID-19 pandemic."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on multimodal imaging. Optical coherence tomography reveals hyperreflectivity in the outer plexiform and outer nuclear layers followed by abnormalities of the ellipsoid zone.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "OCT and near-infrared reflectance (NIR) imaging are the most sensitive imaging techniques for diagnosing and monitoring patients with AMN."
+        },
+        {
+          "src": "S7",
+          "quote": "In the acute phase, OCT demonstrates focal hyperreflectivity of the ONL and OPL, followed by abnormalities of the external limiting membrane, ellipsoid zone, and photoreceptor outer segments; early OCT changes may precede the NIR lesions."
+        }
+      ]
+    },
+    {
+      "text": "Visual acuity is generally preserved because the fovea is not typically involved. However, scotomas can persist. In a 2016 review, persistent scotomas were reported in 53.2% of eyes at final follow-up. No treatment with established efficacy has been identified.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Since the lesions do not typically involve the fovea, visual acuity (VA) is generally preserved and the most common presenting symptoms are paracentral scotomas that patients can accurately depict on an Amsler grid."
+        },
+        {
+          "src": "S7",
+          "quote": "In the 2016 literature review, persistent scotomas were reported in 83 of 156 eyes (53.2%) at final follow-up, although follow-up duration varied."
+        },
+        {
+          "src": "S7",
+          "quote": "No treatment with established efficacy has been identified."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Who is most affected",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Patients affected by AMN are more frequently young women, although the disease can also be found in children and the elderly."
+        }
+      ],
+      "value": "Young women"
+    },
+    {
+      "text": "Main symptom",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Acute onset of paracentral scotomas corresponding to the clinically evident lesions is both common and characteristic."
+        }
+      ],
+      "value": "Sudden dark spots in vision"
+    },
+    {
+      "text": "Treatment status",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "No treatment with established efficacy has been identified."
+        }
+      ],
+      "value": "No proven treatment"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "In the acute phase, optical coherence tomography demonstrates focal hyperreflectivity of the outer plexiform layer and outer nuclear layer.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In the acute phase, OCT demonstrates focal hyperreflectivity of the ONL and OPL, followed by abnormalities of the external limiting membrane, ellipsoid zone, and photoreceptor outer segments; early OCT changes may precede the NIR lesions."
+        }
+      ]
+    },
+    {
+      "text": "Changes seen over time on optical coherence tomography (OCT) scans suggest the damage mainly starts in the inner, near part of the light-sensing cells. It then spreads to their outer parts.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The temporal progression of OCT alterations suggests that the causative insult primarily affects the inner, proximal portions of the photoreceptors and subsequently extends to their outer segments."
+        }
+      ]
+    },
+    {
+      "text": "The person notices sudden paracentral scotomas, which correspond to the clinically evident lesions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Acute onset of paracentral scotomas corresponding to the clinically evident lesions is both common and characteristic."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can occur in children, though it is most common in young adults.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Patients affected by AMN are more frequently young women, although the disease can also be found in children and the elderly."
+        }
+      ],
+      "age": "Children",
+      "title": "Children"
+    },
+    {
+      "text": "Cases are more frequently reported in young women.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Patients affected by AMN are more frequently young women, although the disease can also be found in children and the elderly."
+        }
+      ],
+      "age": "Young adults",
+      "title": "Young adults"
+    },
+    {
+      "text": "Cases have also been reported in older adults, though this is less common.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Patients affected by AMN are more frequently young women, although the disease can also be found in children and the elderly."
+        }
+      ],
+      "age": "Older adults",
+      "title": "Older adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition appears to primarily affect the outer retinal layers.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "AMN appears to primarily affect the outer retinal layers, with current evidence suggesting a role for underlying vascular impairment in its pathogenesis."
+        }
+      ],
+      "part": "Eye (retina)",
+      "name": "Retina"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Near-infrared reflectance imaging and optical coherence tomography are the most sensitive tests for diagnosing and monitoring. Fluorescein angiography and fundus autofluorescence are usually unremarkable.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "OCT and near-infrared reflectance (NIR) imaging are the most sensitive imaging techniques for diagnosing and monitoring patients with AMN."
+        },
+        {
+          "src": "S7",
+          "quote": "Fundus autofluorescence (FAF) and fluorescein angiography are usually unremarkable."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Acute macular neuroretinopathy can be mistaken for optic neuritis, but colour vision and pupillary reflexes are usually affected in optic neuritis and not in this condition.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "AMN should also be differentiated from neurological conditions such as retrobulbar optic neuritis. Color vision testing and pupillary reflex examination are useful for the differential diagnosis as they are usually affected in optic neuritis and not AMN."
+        }
+      ],
+      "name": "Optic neuritis"
+    },
+    {
+      "text": "It can also be confused with paracentral acute middle maculopathy, but that condition affects a more superficial layer of the retina.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "differential diagnosis of the disease includes paracentral acute middle maculopathy (PAMM), which appears as a focal hyperreflective band on OCT, but can be differentiated from AMN based on its more superficial retinal localization along the inner nuclear layer."
+        }
+      ],
+      "name": "Paracentral acute middle maculopathy"
+    },
+    {
+      "text": "Inflammatory conditions such as multiple evanescent white dot syndrome and acute posterior multifocal placoid pigment epitheliopathy can look similar. Placoid lesions display distinctive fundus autofluorescence and angiography changes that are not commonly observed in acute macular neuroretinopathy.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "MEWDS primarily affects young women and may not be readily apparent on fundus examination. Similarly to AMN, placoid lesions such as APMPPE may present with the ASHH sign. However, placoids display distinctive FAF and angiography changes that are not commonly observed in AMN—which, as stated, is usually unremarkable on retinal angiography and FAF."
+        }
+      ],
+      "name": "White dot syndromes"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is not considered to be inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Visual acuity is generally preserved because the lesions do not typically involve the fovea. The most common presenting symptoms are paracentral scotomas.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Since the lesions do not typically involve the fovea, visual acuity (VA) is generally preserved and the most common presenting symptoms are paracentral scotomas that patients can accurately depict on an Amsler grid."
+        }
+      ],
+      "title": "Daily activities"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the cause the deep capillary plexus or the choroid?",
+      "a": {
+        "text": "Reduced blood flow in the deep capillary plexus has been proposed as a potential mechanism.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "Impairment of the retinal deep capillary plexus (DCP), which lies adjacent to the OPL, has been proposed as a potential mechanism and several studies have evidenced reduced DCP flow signals."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies report abnormalities in the choroidal blood supply that match the location of the retinal damage.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "Conversely, other studies report choriocapillaris (CC) abnormalities on OCT angiography (OCTA) that colocalize with the structural OCT changes."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do I need to confirm the diagnosis?",
+        "Could anything else be causing my symptoms?",
+        "How likely is it that my vision will fully recover?"
+      ]
+    },
+    {
+      "when": "About triggers",
+      "qs": [
+        "Could any of my medications or recent illnesses have triggered this?",
+        "Should I stop taking my oral contraceptive?",
+        "Are there any lifestyle changes that could reduce my risk of another episode?"
+      ]
+    },
+    {
+      "when": "About follow-up",
+      "qs": [
+        "How often should I have my eyes checked?",
+        "What should I do if I notice new spots in my vision?",
+        "Is there anything I can do to help the scotoma fade?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not yet known. Further research is needed to elucidate the underlying pathophysiology and precisely localize the site of vascular impairment.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Further research is needed to elucidate the underlying pathophysiology, precisely localize the site of vascular impairment, and explore potential therapeutic strategies."
+        }
+      ]
+    }
+  ]
+}

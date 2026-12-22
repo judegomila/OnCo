@@ -1,0 +1,288 @@
+{
+  "orpha": "393",
+  "slug": "46-xx-testicular-difference-of-sex-development",
+  "name": "46,XX testicular difference of sex development",
+  "synonyms": [
+    "46,XX testicular DSD",
+    "46,XX testicular disorder of sex development",
+    "De la Chapelle syndrome",
+    "XX, male syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:393",
+      "url": "https://www.orpha.net/en/disease/detail/393",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Terribile 2019: 46,XX Testicular Disorder of Sex Development (DSD): A Case Report and Systematic Review",
+      "url": "https://doi.org/10.3390/medicina55070371",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Tallapaka 2018: Novel RSPO1 mutation causing 46,XX testicular disorder of sex development with palmoplantar keratoderma: A review of literature and expansion of clinical phenotype",
+      "url": "https://doi.org/10.1002/ajmg.a.38646",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Shen 2023: Prenatal diagnosis of 46,XX testicular disorder of sex development with SRY-positive: A case report and review of the literature",
+      "url": "https://doi.org/10.1016/j.ejogrb.2023.08.393",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "People with 46,XX testicular difference of sex development generally have normal external genitalia and may find out about it in adulthood because of infertility.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "The patients generally have normal external genitalia and discover their pathology in adulthood because of infertility."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "This condition is a type of difference of sex development where a person with a 46,XX chromosome pattern develops testicles. It is also known as XX male syndrome or De la Chapelle syndrome.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "46,XX testicular difference of sex development. ORPHA:393. Also called: 46,XX testicular DSD; 46,XX testicular disorder of sex development; De la Chapelle syndrome; XX, male syndrome."
+        }
+      ]
+    },
+    {
+      "text": "Most people with this condition have normal external genitalia. They often do not find out about the condition until adulthood, usually because of infertility.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The patients generally have normal external genitalia and discover their pathology in adulthood because of infertility."
+        }
+      ]
+    },
+    {
+      "text": "The SRY gene was found in 51 out of 57 cases in the review. In 97% of these cases, the SRY gene was located on the X chromosome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The sex-determining region Y ( SRY ) gene was detected in 51/57 cases. The position of the SRY was on the Xp in the 97% of the cases."
+        }
+      ]
+    },
+    {
+      "text": "There is a rare form of this condition caused by changes in the RSPO1 gene. This form is autosomal recessive and can include thickened skin on the palms and soles, as well as an increased risk of skin cancer.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Palmoplantar hyperkeratosis with squamous cell carcinoma of skin and sex reversal (MIM # 610644) is a clinically distinctive form of SRY-negative 46,XX disorder of sex development. It is a rare autosomal recessive disorder caused due to biallelic loss of function mutations in RSPO1 gene."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Antenatal, Neonatal."
+        }
+      ],
+      "value": "Antenatal, neonatal, or adolescent"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SOX9, SRY, NR0B1, SOX3, NR5A1."
+        }
+      ],
+      "value": "SOX9, SRY, NR0B1, SOX3, NR5A1"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person is born with two X chromosomes (46,XX) instead of one X and one Y.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All patients had a 46,XX karyotype."
+        }
+      ]
+    },
+    {
+      "text": "In most cases, a small piece of the Y chromosome containing the SRY gene moves to the X chromosome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The sex-determining region Y ( SRY ) gene was detected in 51/57 cases. The position of the SRY was on the Xp in the 97% of the cases."
+        }
+      ]
+    },
+    {
+      "text": "The person develops testicles and usually has normal male external genitalia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The patients generally have normal external genitalia and discover their pathology in adulthood because of infertility."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In one reported case, the condition was detected during pregnancy using non-invasive prenatal testing. Amniocentesis then found the SRY gene on the X chromosome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We report a case of a fetus with 46,XX testicular disorder of sex development detected prenatally. This fetus was found abnormally due to non-invasive prenatal testing. Amniocentesis revealed SRY gene on the X chromosome of the fetus."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Many people find out about the condition in adulthood because of infertility.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The patients generally have normal external genitalia and discover their pathology in adulthood because of infertility."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Many people have hypergonadotropic hypogonadism, which means the testicles do not make enough hormones and the brain sends stronger signals to try to stimulate them.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The data revealed the common presence of hypergonadotropic hypogonadism."
+        }
+      ],
+      "part": "Hormones",
+      "name": "Hormones"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A semen analysis is also mandatory to check for sperm.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Semen analysis is mandatory and so is the karyotype test."
+        }
+      ]
+    },
+    {
+      "text": "An abdominal ultrasound can be used to check for any remaining female reproductive structures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Abdominal ultrasound is useful in order to exclude residual Müllerian structures."
+        }
+      ]
+    },
+    {
+      "text": "Genetic and endocrine consultations are needed to check for hormone problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genetic and endocrine consultations are necessary to assess a possible hypergonadotropic hypogonadism."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Adoption or in vitro fertilization with a sperm donor are options for people who want to have children.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "adoption or in vitro fertilization with a sperm donor are fertility options."
+        }
+      ],
+      "name": "Adoption or in vitro fertilization with a sperm donor",
+      "use": "Fertility",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Many people with this condition have normal erectile function and preserved libido, which can be reassuring for sexual health.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "normal erectile function was present in 27/30 cases (90%) and libido was preserved in 20/20 patients (100%)."
+        }
+      ],
+      "title": "Sexual health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific genetic changes caused this condition in my child's case?",
+        "Are there any other tests we should have to check for hormone levels or other health issues?",
+        "What does this mean for my child's development as they grow up?"
+      ]
+    },
+    {
+      "when": "For fertility",
+      "qs": [
+        "What are our options for having children in the future?",
+        "Is there any treatment that could improve sperm production?",
+        "Who can we speak to for support with fertility concerns?"
+      ]
+    },
+    {
+      "when": "For family planning",
+      "qs": [
+        "What is the chance of this happening again in future pregnancies?",
+        "Should other family members have genetic testing?",
+        "What support is available for us as a family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There are no guidelines regarding the management of this condition, so doctors must rely on the available literature to guide care.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There are no guidelines regarding XX male syndrome, so the aim of our study was to evaluate the literature evidence in order to guide the physicians in the management of these type of patients."
+        }
+      ]
+    }
+  ]
+}

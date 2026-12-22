@@ -1,0 +1,386 @@
+{
+  "orpha": "312",
+  "slug": "autosomal-dominant-epidermolytic-ichthyosis",
+  "name": "Autosomal dominant epidermolytic ichthyosis",
+  "synonyms": [
+    "BCIE",
+    "Bullous congenital ichthyosiform erythroderma",
+    "Bullous congenital ichthyosiform erythroderma of Brock",
+    "Bullous ichthyosis",
+    "EHK",
+    "EI",
+    "Epidermolytic hyperkeratosis",
+    "Ichthyosis hystrix Brocq type"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:312",
+      "url": "https://www.orpha.net/en/disease/detail/312",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Peter 2019: Epidermolytic hyperkeratosis: clinical update",
+      "url": "https://doi.org/10.2147/ccid.s166849",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Ross 2008: Histopathologic characterization of epidermolytic hyperkeratosis: a systematic review of histology from the National Registry for Ichthyosis and Related Skin Disorders",
+      "url": "https://doi.org/10.1016/j.jaad.2008.02.031",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Autosomal dominant epidermolytic ichthyosis is a rare inherited skin condition. It starts with red, blistering skin at birth and later becomes thick, scaly skin.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Epidermolytic hyperkeratosis (EHK), earlier termed as bullous congenital ichthyosiform erythroderma is a skin disorder characterized as an autosomal dominant and rare disorder which has been observed to affect 1 in over 200,000 infants as a consequence of a significant mutation in the genes responsible for the keratin proteins, mostly keratin 1 and 10. The features present at birth include erythema and blistering. In adults, the hallmarks include hyperkeratosis, erosions, and blisters."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Autosomal dominant epidermolytic ichthyosis is a rare, inherited skin disorder caused by mutations in the KRT1 or KRT10 genes. It is characterized by blistering and redness at birth, which later evolves into thick, scaly skin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Epidermolytic hyperkeratosis (EHK), earlier termed as bullous congenital ichthyosiform erythroderma is a skin disorder characterized as an autosomal dominant and rare disorder which has been observed to affect 1 in over 200,000 infants as a consequence of a significant mutation in the genes responsible for the keratin proteins, mostly keratin 1 and 10. The features present at birth include erythema and blistering. In adults, the hallmarks include hyperkeratosis, erosions, and blisters."
+        }
+      ]
+    },
+    {
+      "text": "The condition is histopathologically characterized by clumping of keratin filaments and cell breakdown in the terminally differentiating epidermal cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This disorder is histopathologically perceived as a heritable keratinization skin disorder which is typically identified by blistering of the skin, clumping of the tonofilament (keratin bundles), and cytolysis in the terminally differentiating epidermal cells."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is typically made through clinical examination, skin biopsy, and genetic testing. While histology can show characteristic changes, genetic testing is the gold standard for confirmation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "While clinical inspection followed by confirmatory tests including histopathology and electron microscopic assessment is used for diagnosis, treatment modalities can be further improved for better diagnosis."
+        },
+        {
+          "src": "S3",
+          "quote": "However, the next generation sequencing cannot match up with the clinical analysis of the different forms of ichthyosis, but the multigene-panel sequencing that comprises all suspected candidate genes within one analysis is the gold standard diagnostic approach."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on managing symptoms rather than curing the disease. This includes the use of emollients, topical keratolytics, and oral retinoids.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although there is no definitive treatment yet for EHK, several treatment strategies are based on the use of emollients, topical keratolytics, and oral retinoids."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern, meaning one copy of the mutated gene is enough to cause the disorder. It can also arise from a new mutation with no family history.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The inheritance pattern of EHK has been studied extensively and it is predominantly understood to be an autosomal dominant inheritance with several cases also being identified as a result of spontaneous mutations."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Epidermolytic hyperkeratosis (EHK), earlier termed as bullous congenital ichthyosiform erythroderma is a skin disorder characterized as an autosomal dominant and rare disorder which has been observed to affect 1 in over 200,000 infants as a consequence of a significant mutation in the genes responsible for the keratin proteins, mostly keratin 1 and 10."
+        }
+      ],
+      "value": "1 in over 200,000 infants"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: KRT1, KRT10."
+        }
+      ],
+      "value": "KRT1 and KRT10"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "value": "Neonatal"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation occurs in the KRT1 or KRT10 gene, which provides instructions for making keratin proteins.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Epidermolytic hyperkeratosis (EHK), earlier termed as bullous congenital ichthyosiform erythroderma is a skin disorder characterized as an autosomal dominant and rare disorder which has been observed to affect 1 in over 200,000 infants as a consequence of a significant mutation in the genes responsible for the keratin proteins, mostly keratin 1 and 10."
+        }
+      ]
+    },
+    {
+      "text": "The condition is histopathologically characterized by clumping of keratin filaments and cell breakdown in the terminally differentiating epidermal cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This disorder is histopathologically perceived as a heritable keratinization skin disorder which is typically identified by blistering of the skin, clumping of the tonofilament (keratin bundles), and cytolysis in the terminally differentiating epidermal cells."
+        }
+      ]
+    },
+    {
+      "text": "The features present at birth include erythema and blistering.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The features present at birth include erythema and blistering."
+        }
+      ]
+    },
+    {
+      "text": "In adults, the hallmarks include hyperkeratosis, erosions, and blisters.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In adults, the hallmarks include hyperkeratosis, erosions, and blisters."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, the skin is typically red and may blister.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The features present at birth include erythema and blistering."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn"
+    },
+    {
+      "text": "As the child grows, the blistering and redness tend to reduce.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Newborns are at a high risk of developing electrolytic diseases which may be fatal, but as the age progresses the blistering and redness reduces and are, over time, replaced by a progressive hyperkeratosis in the stratum corneum; the uppermost layer of skin starts to thicken and shows blistering."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In adults, the skin is often thick, scaly, and may have erosions or blisters.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In adults, the hallmarks include hyperkeratosis, erosions, and blisters."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin is the primary part of the body affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Epidermolytic hyperkeratosis (EHK), earlier termed as bullous congenital ichthyosiform erythroderma is a skin disorder characterized as an autosomal dominant and rare disorder which has been observed to affect 1 in over 200,000 infants as a consequence of a significant mutation in the genes responsible for the keratin proteins, mostly keratin 1 and 10."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is usually made by a doctor examining the skin. A skin biopsy can be taken to look at the cells under a microscope.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "While clinical inspection followed by confirmatory tests including histopathology and electron microscopic assessment is used for diagnosis, treatment modalities can be further improved for better diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Histology can sometimes be tricky, as some mutations may not show the typical changes, meaning a biopsy alone might not be enough for a full diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "While histology showed cell-cell dissociation in epidermis with foci of acantholysis, epidermolytic changes were not observed. Reduced expression of several desmosomal proteins including desmoglein 1, desmoplakin, plakoglobin, E-cadherin as well as keratin 10 were revealed by immunostaining, suggesting limitations in diagnosis of EHK by histology alone."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Mosaic forms of the condition can look like epidermal nevi.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Mosaic cEHK, which occurs without a family history, is a sporadic condition that clinically resembles epidermal nevi but demonstrates histopathologic findings similar to the generalized disorder; when a postzygotic mutation involves the germ line, the disease can occur in subsequent generations as generalized cEHK."
+        }
+      ],
+      "name": "Epidermal nevi"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Emollients are used as a first line of therapy to expedite desquamation and enhance the appearance of the skin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The first line of therapy includes the use of wide assortments of emollients and topical keratolytics that aim to expedite desquamation and enhance the appearance of the skin."
+        }
+      ],
+      "name": "Emollients",
+      "use": "To expedite desquamation and enhance the appearance of the skin",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Oral retinoids are medicines taken by mouth that can help reduce the thickening of the skin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although there is no definitive treatment yet for EHK, several treatment strategies are based on the use of emollients, topical keratolytics, and oral retinoids."
+        },
+        {
+          "src": "S3",
+          "quote": "One of the side effects of consumption of retinoids is the increased case of skin fragility. When the skin is prone to blistering in the case of EHK, the consumption of retinoids enhances the condition at a more intense level."
+        }
+      ],
+      "name": "Oral retinoids",
+      "use": "To reduce skin thickening",
+      "watch": "One of the side effects of consumption of retinoids is the increased case of skin fragility. When the skin is prone to blistering in the case of EHK, the consumption of retinoids enhances the condition at a more intense level.",
+      "standing": "In use"
+    },
+    {
+      "text": "Isotretinoin is a specific type of retinoid that may be used for severe cases when other treatments are not effective.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Isotretinoin, a retinoid, is commercially available as Accutane (Roche, Switzerland). Due to known adverse effects, isotretinoin should be prescribed to patients with serious instances of ichthyosis when conventional treatment, including systemic antibiotics are not much effective."
+        },
+        {
+          "src": "S3",
+          "quote": "Among females, isotretinoin is indicated only for non-pregnant cases as it can cause severe birth defects, with abnormalities affecting face, eyes, ears, skull, central nervous system, cardiovascular framework, and thymus and parathyroid organs; teratogenicity is well recognized as a serious potential adverse effect."
+        }
+      ],
+      "name": "Isotretinoin",
+      "use": "For severe cases when other treatments fail",
+      "watch": "Among females, isotretinoin is indicated only for non-pregnant cases as it can cause severe birth defects, with abnormalities affecting face, eyes, ears, skull, central nervous system, cardiovascular framework, and thymus and parathyroid organs; teratogenicity is well recognized as a serious potential adverse effect.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Some cases are caused by a new mutation, meaning there is no family history of the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The inheritance pattern of EHK has been studied extensively and it is predominantly understood to be an autosomal dominant inheritance with several cases also being identified as a result of spontaneous mutations."
+        }
+      ],
+      "q": "Can it happen without a family history?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can cause stress and psychological issues due to its appearance and the discomfort it can cause.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The major symptoms including xerosis, pruritus, and painful fissuring lead not only to cosmetic problems but also stress, inferiority complex and other psychological conditions."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Some patients also experience joint contractures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Some patients also experience joint contractures."
+        }
+      ],
+      "title": "Movement"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis?",
+        "Is genetic testing recommended for my child?",
+        "What should we look for in the skin biopsy results?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Which emollients are best for our skin type?",
+        "Are there any keratolytics that are safe for sensitive areas?",
+        "What are the risks of using oral retinoids?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of passing this to our children?",
+        "Should other family members be tested?",
+        "Is prenatal testing an option for future pregnancies?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The genotype-phenotype correlations in patients with the condition are very complex.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It has been observed that the genotype-phenotype correlations in patients suffering from EHK are very complex."
+        }
+      ]
+    },
+    {
+      "text": "Safe and practical gene therapy techniques to treat or prevent the condition still need to be developed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Gene therapy approaches can also be explored, however, safe and practical gene therapy techniques to either treat or prevent EHK still need to be developed."
+        }
+      ]
+    }
+  ]
+}

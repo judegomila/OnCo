@@ -1,0 +1,639 @@
+{
+  "orpha": "1532",
+  "slug": "gomez-lopez-hernandez-syndrome",
+  "name": "Gómez-López-Hernández syndrome",
+  "synonyms": [
+    "Cerebellotrigeminal-dermal dysplasia syndrome",
+    "Craniosynostosis-alopecia-brain defect syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1532",
+      "url": "https://www.orpha.net/en/disease/detail/1532",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "van 2026: Contact Lens-Based Management of Neurotrophic Keratopathy in Rhombencephalosynapsis Without Alopecia (a Gómez-López-Hernández Syndrome Variant)",
+      "url": "https://doi.org/10.3928/01913913-20260529-02",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Lindsay 2020: Genetic evaluation including exome sequencing of two patients with Gomez-Lopez-Hernandez syndrome: Case reports and review of the literature",
+      "url": "https://doi.org/10.1002/ajmg.a.61496",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Chao 2021: Gómez-López-Hernández syndrome: a case report on pediatric neurotrophic corneal ulcers and review of the literature",
+      "url": "https://doi.org/10.1016/j.jaapos.2021.08.299",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Gómez-López-Hernández syndrome is a rare condition present from birth that affects the brain, skin, and face. It involves a specific brain structure called the cerebellum not forming correctly, which can lead to movement difficulties and other features.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Age of onset: Neonatal."
+      },
+      {
+        "src": "S3",
+        "quote": "Rhombencephalosynapsis (RES) is a rare congenital anomaly of the hindbrain characterized by fusion of the cerebellar hemispheres, cerebellar peduncles, and dentate nuclei with vermian absence or hypogenesis."
+      },
+      {
+        "src": "S1",
+        "quote": "Alopecia of scalp: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Mask-like facies: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Ataxia: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Gómez-López-Hernández syndrome (GLHS) is a rare neurocutaneous syndrome with over 30 cases described in the literature. It is characterized by rhombencephalosynapsis (RES), scalp alopecia, and trigeminal anesthesia. The condition is presumed to be genetic, but no specific genetic cause has been identified to date.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most common congenital syndrome associated with RES is GLHS, a rare presumed genetic disorder with over 30 cases thus far described in the literature. No genetic cause has been identified for RES or GLHS."
+        },
+        {
+          "src": "S4",
+          "quote": "We present a case of Gómez-López-Hernández syndrome (GLHS), a rare neurocutaneous syndrome, in a 10-month-old girl with neurotrophic keratopathy secondary to trigeminal anesthesia."
+        },
+        {
+          "src": "S3",
+          "quote": "Each proband had RES and bi-parietal scalp alopecia as well as neurologic findings and phenotypic features including trigeminal anesthesia, borderline hypertelorism, midface retrusion, and motor delay."
+        }
+      ]
+    },
+    {
+      "text": "The hallmark brain abnormality is rhombencephalosynapsis, a congenital anomaly where the cerebellar hemispheres, cerebellar peduncles, and dentate nuclei are fused, with absence or underdevelopment of the cerebellar vermis. This structural difference is associated with neurological symptoms, including ataxia.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Rhombencephalosynapsis (RES) is a rare congenital anomaly of the hindbrain characterized by fusion of the cerebellar hemispheres, cerebellar peduncles, and dentate nuclei with vermian absence or hypogenesis."
+        },
+        {
+          "src": "S1",
+          "quote": "Ataxia: Very frequent (99-80%). Abnormal cerebellum morphology: Very frequent (99-80%). Cerebellar vermis hypoplasia: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Physical features are highly consistent among patients. Very frequent signs include hydrocephalus, brachycephaly, turricephaly, low-set ears, midface retrusion, and short stature. Frequent features include a mask-like face, hypertelorism, anteverted nares, and a thin vermilion border. Scalp alopecia and toenail dysplasia are also common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Thin vermilion border: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hydrocephalus: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Brachycephaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Turricephaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Mask-like facies: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertelorism: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Low-set ears: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anteverted nares: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Telecanthus: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Alopecia of scalp: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Midface retrusion: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Toenail dysplasia: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "A critical complication is impaired pain sensation, which can lead to neurotrophic keratopathy. This condition causes the cornea to lose its ability to heal, leading to recurrent epithelial defects, corneal haze, and potential vision loss if not managed aggressively.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A child with rhombencephalosynapsis, part of the Gómez-López-Hernández spectrum, developed bilateral corneal hypoesthesia and neurotrophic keratopathy. Recurrent epithelial defects and progressive corneal haze occurred despite conservative therapy with lubrication, serum drops, and topical treatment."
+        },
+        {
+          "src": "S1",
+          "quote": "Impaired pain sensation: Very frequent (99-80%). Corneal opacity: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is currently based on clinical criteria, as genetic testing including exome sequencing has not identified a causative variant. Patients with scalp alopecia, trigeminal anesthesia, and motor delay should be evaluated for this syndrome and screened for associated conditions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We report two probands diagnosed with GLHS based on clinical criteria. Each proband had RES and bi-parietal scalp alopecia as well as neurologic findings and phenotypic features including trigeminal anesthesia, borderline hypertelorism, midface retrusion, and motor delay."
+        },
+        {
+          "src": "S3",
+          "quote": "Exome sequencing (ES) was performed on both patients and did not identify any variants that could explain the GLHS phenotype."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients found to have scalp alopecia or trigeminal anesthesia with gross motor delay should be evaluated for RES or GLHS as well as screened for associated syndromes and have a complete neurodevelopmental evaluation."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Extremely rare",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Extremely rare"
+    },
+    {
+      "text": "Present from birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "value": "Neonatal"
+    },
+    {
+      "text": "Brain structure difference",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Rhombencephalosynapsis (RES) is a rare congenital anomaly of the hindbrain characterized by fusion of the cerebellar hemispheres, cerebellar peduncles, and dentate nuclei with vermian absence or hypogenesis."
+        }
+      ],
+      "value": "Rhombencephalosynapsis"
+    },
+    {
+      "text": "No known gene",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "No genetic cause has been identified for RES or GLHS."
+        }
+      ],
+      "value": "Unknown"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A difference in how the brain forms before birth leads to the cerebellar hemispheres fusing together and the central part of the cerebellum (vermis) being underdeveloped.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Rhombencephalosynapsis (RES) is a rare congenital anomaly of the hindbrain characterized by fusion of the cerebellar hemispheres, cerebellar peduncles, and dentate nuclei with vermian absence or hypogenesis."
+        }
+      ]
+    },
+    {
+      "text": "This brain structure difference is associated with balance and coordination problems, such as ataxia, and motor delays.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ataxia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Each proband had RES and bi-parietal scalp alopecia as well as neurologic findings and phenotypic features including trigeminal anesthesia, borderline hypertelorism, midface retrusion, and motor delay."
+        }
+      ]
+    },
+    {
+      "text": "The condition affects the skin and face, leading to patches of missing hair on the scalp and a characteristic facial appearance.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Alopecia of scalp: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Mask-like facies: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Nerves that carry sensation from the face (trigeminal nerve) are also affected, meaning the face and eyes cannot feel pain or touch properly.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Impaired pain sensation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Each proband had RES and bi-parietal scalp alopecia as well as neurologic findings and phenotypic features including trigeminal anesthesia, borderline hypertelorism, midface retrusion, and motor delay."
+        }
+      ]
+    },
+    {
+      "text": "Because the eye cannot feel irritation, small injuries go unnoticed and do not heal, leading to corneal damage and potential vision loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A child with rhombencephalosynapsis, part of the Gómez-López-Hernández spectrum, developed bilateral corneal hypoesthesia and neurotrophic keratopathy. Recurrent epithelial defects and progressive corneal haze occurred despite conservative therapy with lubrication, serum drops, and topical treatment."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, the condition is present, with features like head shape differences and scalp hair patches visible.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Brachycephaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Turricephaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Alopecia of scalp: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "At birth"
+    },
+    {
+      "text": "In early life, mild neurologic manifestations become apparent, requiring physical therapy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Both patients had mild neurologic manifestations requiring physical therapy in early life without known diagnostic cause."
+        }
+      ],
+      "age": "Early life",
+      "title": "Early life"
+    },
+    {
+      "text": "Short stature and cognitive or intellectual difficulties are very frequent features of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, moderate: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cognitive impairment: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain, specifically the hindbrain, has a structural difference where the cerebellar hemispheres are fused and the vermis is underdeveloped. This is associated with ataxia, motor delays, and cognitive impairment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Rhombencephalosynapsis (RES) is a rare congenital anomaly of the hindbrain characterized by fusion of the cerebellar hemispheres, cerebellar peduncles, and dentate nuclei with vermian absence or hypogenesis."
+        },
+        {
+          "src": "S1",
+          "quote": "Ataxia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal cerebellum morphology: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebellar vermis hypoplasia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, moderate: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cognitive impairment: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The face has a characteristic appearance, often described as mask-like, with features such as widely spaced eyes (hypertelorism), low-set ears, and a receding midface. The lips may have a thin border.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Mask-like facies: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertelorism: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Low-set ears: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anteverted nares: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thin vermilion border: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Midface retrusion: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "The scalp often has patches of missing hair (alopecia), and the toenails may be underdeveloped or abnormal.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Alopecia of scalp: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Toenail dysplasia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skin and nails",
+      "name": "Skin and nails"
+    },
+    {
+      "text": "The eyes are at risk of damage, which can lead to corneal opacity and vision impairment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Corneal opacity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "A child with rhombencephalosynapsis, part of the Gómez-López-Hernández spectrum, developed bilateral corneal hypoesthesia and neurotrophic keratopathy."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The head shape is often abnormal, with a broad, flat head (brachycephaly) or a tall, narrow head (turricephaly). Hydrocephalus, where fluid builds up in the brain, is also very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hydrocephalus: Very frequent (99-80%). Brachycephaly: Very frequent (99-80%). Turricephaly: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Head",
+      "name": "Head"
+    },
+    {
+      "text": "The body is often shorter than average (short stature).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Body",
+      "name": "Body"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Early eye checks are important to monitor corneal sensitivity and look for early signs of damage.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This case highlights the importance of early ophthalmologic surveillance and corneal sensitivity assessment in children with rhombencephalosynapsis."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmologic surveillance and corneal sensitivity assessment",
+      "who": "Children with rhombencephalosynapsis",
+      "start": "Early",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made based on clinical features, as no genetic test can confirm it.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We report two probands diagnosed with GLHS based on clinical criteria."
+        },
+        {
+          "src": "S3",
+          "quote": "No genetic cause has been identified for RES or GLHS."
+        }
+      ]
+    },
+    {
+      "text": "Children with scalp hair loss, lack of facial sensation, and movement delays should be specifically evaluated for this syndrome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients found to have scalp alopecia or trigeminal anesthesia with gross motor delay should be evaluated for RES or GLHS as well as screened for associated syndromes and have a complete neurodevelopmental evaluation."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Rhombencephalosynapsis can occur on its own or as part of other conditions like VACTERL and Gómez-López-Hernández syndrome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This anomaly can be isolated or part of a larger spectrum of cerebral abnormalities. At least 90 cases are described in the literature and it has been associated with VACTERL and Gomez-Lopez-Hernandez syndrome (GLHS)."
+        }
+      ],
+      "name": "Isolated Rhombencephalosynapsis or VACTERL"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Bandage contact lenses are used to help the cornea heal when it is damaged. They have been shown to promote healing and prevent scarring and vision loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A persistent epithelial defect healed rapidly after application of a bandage contact lens."
+        },
+        {
+          "src": "S2",
+          "quote": "Bandage contact lenses are a safe and effective treatment option in pediatric neurotrophic keratopathy, promoting epithelial healing and helping prevent corneal scarring and vision loss."
+        }
+      ],
+      "name": "Bandage contact lenses",
+      "use": "To treat neurotrophic keratopathy and promote corneal healing",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Conservative eye treatments such as lubrication, serum drops, and topical medications are used to manage neurotrophic keratopathy, though they may not be enough to stop corneal damage on their own.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recurrent epithelial defects and progressive corneal haze occurred despite conservative therapy with lubrication, serum drops, and topical treatment."
+        }
+      ],
+      "name": "Conservative eye therapy (lubrication, serum drops, topical treatment)",
+      "use": "To manage neurotrophic keratopathy",
+      "watch": "May not be sufficient to prevent corneal haze and recurrent defects",
+      "standing": "In use"
+    },
+    {
+      "text": "Physical therapy is used to help with neurologic manifestations in early life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Both patients had mild neurologic manifestations requiring physical therapy in early life without known diagnostic cause."
+        }
+      ],
+      "name": "Physical therapy",
+      "use": "To address neurologic manifestations",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern is not applicable or not clearly defined, as no genetic cause has been identified.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "No genetic cause has been identified for RES or GLHS."
+        }
+      ],
+      "q": "Is this inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children may need physical therapy for neurologic manifestations. Moderate intellectual disability and cognitive impairment are very frequent.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Both patients had mild neurologic manifestations requiring physical therapy in early life without known diagnostic cause."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, moderate: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cognitive impairment: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Daily life and support"
+    },
+    {
+      "text": "Protecting the eyes is a major part of daily life. Early ophthalmologic surveillance and corneal sensitivity assessment are important.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This case highlights the importance of early ophthalmologic surveillance and corneal sensitivity assessment in children with rhombencephalosynapsis."
+        }
+      ],
+      "title": "Eye protection"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific features led to the diagnosis of Gómez-López-Hernández syndrome?",
+        "What tests are needed to check the brain structure and eye health?",
+        "Who should we see for regular follow-up, and how often?"
+      ]
+    },
+    {
+      "when": "Managing eye health",
+      "qs": [
+        "What signs of eye damage should we watch for at home?",
+        "How often do we need to have the corneal sensitivity checked?",
+        "What should we do if the eye looks red or the child is squinting?"
+      ]
+    },
+    {
+      "when": "Supporting development",
+      "qs": [
+        "What kind of physical therapy is best for balance and movement?",
+        "What educational support might be helpful for learning?",
+        "How can we protect the skin and nails from injury?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact genetic cause of the syndrome is not known. Exome sequencing has not identified a specific gene or variant responsible.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "No genetic cause has been identified for RES or GLHS."
+        },
+        {
+          "src": "S3",
+          "quote": "Exome sequencing (ES) was performed on both patients and did not identify any variants that could explain the GLHS phenotype."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,511 @@
+{
+  "orpha": "171673",
+  "slug": "limbal-stem-cell-deficiency",
+  "name": "Limbal stem cell deficiency",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:171673",
+      "url": "https://www.orpha.net/en/disease/detail/171673",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Deng 2019: Global Consensus on Definition, Classification, Diagnosis, and Staging of Limbal Stem Cell Deficiency",
+      "url": "https://doi.org/10.1097/ico.0000000000001820",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Deng 2020: Global Consensus on the Management of Limbal Stem Cell Deficiency",
+      "url": "https://doi.org/10.1097/ico.0000000000002358",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Sejpal 2013: Presentation, diagnosis and management of limbal stem cell deficiency",
+      "url": "https://doi.org/10.4103/0974-9233.106381",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Le 2019: The application of human amniotic membrane in the surgical management of limbal stem cell deficiency",
+      "url": "https://doi.org/10.1016/j.jtos.2019.01.003",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Haagdorens 2016: Limbal Stem Cell Deficiency: Current Treatment Options and Emerging Therapies",
+      "url": "https://doi.org/10.1155/2016/9798374",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Galindo 2021: Subconjunctival injection of mesenchymal stem cells for corneal failure due to limbal stem cell deficiency: state of the art",
+      "url": "https://doi.org/10.1186/s13287-020-02129-0",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Ghareeb 2020: Recent Advances in Stem Cell Therapy for Limbal Stem Cell Deficiency: A Narrative Review",
+      "url": "https://doi.org/10.1007/s40123-020-00305-2",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Cabral 2020: Ex vivo cultivated oral mucosal epithelial cell transplantation for limbal stem cell deficiency: a review",
+      "url": "https://doi.org/10.1186/s13287-020-01783-8",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Elhusseiny 2022: Current and Emerging Therapies for Limbal Stem Cell Deficiency",
+      "url": "https://doi.org/10.1093/stcltm/szab028",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Limbal stem cell deficiency is a rare eye condition where the stem cells that renew the cornea are damaged or missing. The cornea can then become cloudy, painful, and have new blood vessels grow into it, which may reduce vision.",
+    "evidence": [
+      {
+        "src": "S15",
+        "quote": "LSCD is a rare, progressive ocular surface disorder which results in conjunctivalisation and neovascularisation of the corneal surface."
+      },
+      {
+        "src": "S13",
+        "quote": "LSCD is a pathological condition in which damage occurs to the limbal epithelial stem cells, or their niche, that are responsible for the continuous regeneration of the corneal epithelium."
+      },
+      {
+        "src": "S13",
+        "quote": "If LSCD is extensive and/or severe, it usually causes corneal epithelial defects, ulceration, and conjunctival overgrowth of the cornea. These changes can result in neovascularization and corneal opacity, severe inflammation, pain, and visual loss."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Limbal stem cell deficiency (LSCD) is a condition in which the stem cells at the edge of the cornea, or the environment that supports them, are damaged or lost. These cells normally keep the clear front layer of the eye renewed. When they fail, the conjunctiva, the tissue that lines the inside of the eyelids, can grow over the cornea.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "LSCD is a pathological condition in which damage occurs to the limbal epithelial stem cells, or their niche, that are responsible for the continuous regeneration of the corneal epithelium."
+        },
+        {
+          "src": "S18",
+          "quote": "Limbal stem cell deficiency (LCSD) is defined by the absence or impairment of LESCs, leading to the inability to regenerate the corneal epithelium and secondary conjunctival growth over the cornea."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be congenital or acquired. Acquired causes include chemical or thermal burns, contact lens wear, eye surgery, and inflammatory diseases such as Stevens-Johnson syndrome and mucous membrane pemphigoid. Congenital causes include aniridia and dyskeratosis congenita. In most acquired cases, both the stem cells and their supporting niche are affected.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "LSCD can also be categorized as congenital or acquired. Diseases in the congenital category include; aniridia,, keratitis associated with multiple endocrine deficiency,, dyskeratosis congenita,, and epidermal dysplasia., Common causes in acquired LSCD include chemical and thermal burns, multiple ocular surgeries involving the limbal region, contact lens wear, and ocular surface inflammatory diseases."
+        },
+        {
+          "src": "S5",
+          "quote": "Inflammatory diseases involving the ocular surface such as Stevens-Johnson syndrome and mucous membrane pemphigoid are well known acquired etiologies that can lead to LSCD."
+        },
+        {
+          "src": "S5",
+          "quote": "In most of the acquired LSCD, it is likely that both LSCs and their niche are affected."
+        }
+      ]
+    },
+    {
+      "text": "A global consensus has established a definition, classification, diagnosis, and staging system for LSCD. The staging system is based on clinical presentation and is used to guide treatment. The consensus aims to help clinicians diagnose the condition correctly and formulate appropriate treatment for different stages.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A consensus was reached on the definition, classification, diagnosis, and staging of LSCD. The clinical presentation and diagnostic criteria of LSCD were clarified, and a staging system of LSCD based on clinical presentation was established."
+        },
+        {
+          "src": "S2",
+          "quote": "The newly established criteria will aid in the correct diagnosis and formulation of an appropriate treatment for different stages of LSCD, which will facilitate a better understanding of the condition and help with clinical management, research, and clinical trials in this area."
+        }
+      ]
+    },
+    {
+      "text": "Management follows a stepwise approach. Before any surgery, the ocular surface is optimised with eyelid and conjunctival reconstruction, anti-inflammatory therapy, dry eye treatment, and minimisation of medication toxicity. Surgical options depend on whether the condition is one-sided or both-sided, the cause, and the stage. These include limbal stem cell transplantation from the patient's own eye, a donor, or cultivated cells, as well as keratoprosthesis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Optimization of the ocular surface by eyelid and conjunctival reconstruction, antiinflammatory therapy, dry eye and meibomian gland dysfunction treatment, minimization of ocular surface toxicity from medications, topical medications that promote epithelialization, and use of a scleral lens is considered essential before surgical treatment of LSCD."
+        },
+        {
+          "src": "S4",
+          "quote": "Depending on the laterality, cause, and stage of LSCD, surgical strategies including conjunctival epitheliectomy, amniotic membrane transplantation, transplantation of limbal stem cells using different techniques and sources (allogeneic vs. autologous vs. ex vivo-cultivated), transplantation of oral mucosal epithelium, and keratoprosthesis can be performed as treatment."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often made clinically, but laboratory tests are needed to confirm it and monitor success of surgical interventions. Impression cytology and in vivo confocal microscopy are key tools. Impression cytology can detect goblet cells on the cornea, which indicate conjunctival invasion. However, in some conditions like chemical burns, goblet cells may be absent, leading to false-negative results. Newer markers like cytokeratin 7 and 13, and mucin 5AC, are being studied for better specificity.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "LSCD can be detected clinically based on the presentation described above. However, some of the signs present in LSCD are also seen in other conditions that do not have a component of LSCD. In particular, signs in partial LSCD are often subtle and non-specific. Laboratory tests are necessary to confirm the diagnosis of LSCD and monitor success of surgical interventions."
+        },
+        {
+          "src": "S5",
+          "quote": "Impression cytology has been the gold standard diagnostic test for LSCD."
+        },
+        {
+          "src": "S5",
+          "quote": "In vivo laser scanning confocal microscopy (IVCM) provides high-resolution images of the ocular surface at the cellular level."
+        },
+        {
+          "src": "S5",
+          "quote": "The presence of goblet cells on the cornea signifies conjunctival epithelial invasion. However, in conditions, including chemical or thermal injuries, goblet cell deficiency is also present in up to 36% of patients. Hence the lack of goblet cells may lead to false-negative results."
+        },
+        {
+          "src": "S5",
+          "quote": "However, recently Cytokeratin 7 and 13, mucin (MUC) 1 and MUC5AC are reported as being more specific for conjunctival epithelium than cytokeratin 19."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 per 10,000"
+    },
+    {
+      "text": "Most frequent symptoms",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Lacrimation abnormality: Frequent (79-30%). Blepharospasm: Frequent (79-30%). Reduced visual acuity: Frequent (79-30%)."
+        }
+      ],
+      "value": "Frequent"
+    },
+    {
+      "text": "A rare but serious complication",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Corneal perforation: Very rare (<4-1%)."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Most common cause in one large series",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The most common etiology of LSCD is corneal burn (146/343 eyes; 42.6%) resulting from chemical, thermal or unspecified causes, followed by Stevens-Johnson syndrome (SJS) (92/343 eyes; 26.8%)"
+        }
+      ],
+      "value": "Corneal burn"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The limbus, the border between the clear cornea and the white of the eye, contains stem cells that constantly renew the corneal surface.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The human corneal surface epithelium is continuously repopulated by the limbal stem cells (LSCs)."
+        }
+      ]
+    },
+    {
+      "text": "An injury or disease damages these stem cells or the niche that supports them.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Loss of stem cells could be due to direct damage to the LSCs, stem cell microenvironment/niche, or both."
+        },
+        {
+          "src": "S5",
+          "quote": "Many acquired and congenital diseases can lead to LCSD by direct injury to the LSCs, destruction of LSC niche, or both."
+        }
+      ]
+    },
+    {
+      "text": "Without healthy stem cells, the corneal epithelium cannot be renewed properly.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In limbal stem cell deficiency, (LSCD) the corneal epithelium cannot be renewed and is replaced by the conjunctival epithelial cells."
+        }
+      ]
+    },
+    {
+      "text": "Conjunctival cells grow over the cornea, causing it to become cloudy and allowing blood vessels to grow in.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "In the absence of a healthy corneal epithelium, the conjunctiva proliferates over the cornea resulting in opacification and vascularization, which in turn may lead to reduced vision, pain, and photophobia."
+        }
+      ]
+    },
+    {
+      "text": "This leads to symptoms like pain, light sensitivity, and reduced vision, and in severe cases, scarring or perforation.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Recurrent corneal erosion or PED causes severe pain, photophobia and greatly decreased vision."
+        },
+        {
+          "src": "S5",
+          "quote": "Persistent epithelial defect (PED) may lead to scarring, ulceration, stromal neovascularization, corneal thinning or even perforation."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can begin at any age, from infancy to old age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly, Infancy."
+        }
+      ],
+      "age": "Any age",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main part of the body affected is the eye, specifically the cornea and the limbus. Symptoms include pain, redness, light sensitivity, tearing, and reduced vision. The cornea can become cloudy, scarred, and develop new blood vessels.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Lacrimation abnormality: Frequent (79-30%). Blepharospasm: Frequent (79-30%). Reduced visual acuity: Frequent (79-30%). Decreased corneal reflex: Frequent (79-30%). Epiphora: Frequent (79-30%). Conjunctival hyperemia: Frequent (79-30%). Ocular pain: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Photophobia: Frequent (79-30%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Limbal Stem Cell Deficiency (LSCD) can lead to corneal opacity and vascularization, with consequent visual impairment or blindness."
+        },
+        {
+          "src": "S5",
+          "quote": "Persistent epithelial defect (PED) may lead to scarring, ulceration, stromal neovascularization, corneal thinning or even perforation."
+        }
+      ],
+      "part": "Eye",
+      "name": "Ocular surface"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors often spot the condition during an eye exam. But the signs can be faint and shared with other problems, especially when the disease is only partial. Blood or lab tests are needed to be sure.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "LSCD can be detected clinically based on the presentation described above. However, some of the signs present in LSCD are also seen in other conditions that do not have a component of LSCD. In particular, signs in partial LSCD are often subtle and non-specific. Laboratory tests are necessary to confirm the diagnosis of LSCD and monitor success of surgical interventions."
+        }
+      ]
+    },
+    {
+      "text": "Impression cytology is a key test. A small piece of filter paper is placed on the eye to collect cells. The presence of goblet cells on the cornea indicates conjunctival invasion. However, in up to 36% of patients with chemical or thermal injuries, goblet cells are absent, which can lead to a false-negative result.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Impression cytology has been the gold standard diagnostic test for LSCD. A nitrocellulose acetate filter paper is often used. It is placed on the ocular surface and usually removes 1-3 cell layers."
+        },
+        {
+          "src": "S5",
+          "quote": "The presence of goblet cells on the cornea signifies conjunctival epithelial invasion. However, in conditions, including chemical or thermal injuries, goblet cell deficiency is also present in up to 36% of patients. Hence the lack of goblet cells may lead to false-negative results."
+        }
+      ]
+    },
+    {
+      "text": "A special microscope called in vivo confocal microscopy (IVCM) takes very clear pictures of the eye's surface, cell by cell. It can show a reduction in the density of the basal cell layer and fewer tiny nerves just below it. These can be early clues to the disease.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In vivo laser scanning confocal microscopy (IVCM) provides high-resolution images of the ocular surface at the cellular level."
+        },
+        {
+          "src": "S5",
+          "quote": "Compared with the healthy control subjects, eyes with early stage LSCD have an average of 38% reduction in basal epithelial cell density and a 58% reduction in subbasal nerve density."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The disease can look like other eye problems because some signs are not unique to it. For example, missing the tiny hair-like structures at the edge of the clear front of the eye (the palisades of Vogt) does not by itself mean the disease is present.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, absence of palisades of Vogt alone does not indicate LSCD."
+        },
+        {
+          "src": "S5",
+          "quote": "LSCD can be detected clinically based on the presentation described above. However, some of the signs present in LSCD are also seen in other conditions that do not have a component of LSCD."
+        }
+      ],
+      "name": "Other ocular surface disorders"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Optimising the ocular surface is the first step in management. This includes treating dry eye, controlling inflammation, and stopping any medications that may be causing toxicity. This creates a better environment for any remaining stem cells to survive or for a transplant to take.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Optimization of ocular surface health is the first step in the management of LSCD."
+        },
+        {
+          "src": "S5",
+          "quote": "In partial LSCD, improving ocular surface health provides a better environment for the remaining LSCs to survive. In the case of total LSCD, these measures can provide the best chance for the transplanted limbal graft to survive."
+        },
+        {
+          "src": "S4",
+          "quote": "Optimization of the ocular surface by eyelid and conjunctival reconstruction, antiinflammatory therapy, dry eye and meibomian gland dysfunction treatment, minimization of ocular surface toxicity from medications, topical medications that promote epithelialization, and use of a scleral lens is considered essential before surgical treatment of LSCD."
+        }
+      ],
+      "name": "Ocular surface optimisation",
+      "use": "First-line management to prepare for further treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For partial disease, gentler options may be used. These include simply watching the eye, gently scraping the surface, or placing a patch of amniotic membrane. This membrane can help the surface heal and calm inflammation.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Unilateral or bilateral partial LSCD may only require observation if the patient is asymptomatic. Repeated mechanical debridement known as the sequential sector conjunctival epitheliectomy, amniotic membrane transplantation, and ipsilateral limbal translocation to an area of LSCD are suggested as an early therapeutic option."
+        },
+        {
+          "src": "S5",
+          "quote": "Amniotic membrane promotes epithelialization and reduces angiogenesis and inflammation."
+        }
+      ],
+      "name": "Amniotic membrane transplantation",
+      "use": "For partial LSCD to promote healing",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For total disease in one eye, a graft of limbal tissue can be taken from the patient's own healthy eye. This approach has been used for a long time, but it risks causing the same disease in the donor eye.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Total unilateral LSCD requires a conjunctival limbal autograft which may be harvested from the healthy fellow eye."
+        },
+        {
+          "src": "S5",
+          "quote": "Such large grafts post a significant risk of developing iatrogenic LSCD in the donor eye."
+        },
+        {
+          "src": "S5",
+          "quote": "Successful transplantation of conjunctival limbal autograft from the healthy fellow eye for a large series of cases with unilateral LSCD was first reported by Kenyon and Tseng in 1989."
+        }
+      ],
+      "name": "Conjunctival limbal autograft (CLAU)",
+      "use": "For total unilateral LSCD",
+      "watch": "Risk of causing LSCD in the donor eye",
+      "standing": "In use"
+    },
+    {
+      "text": "For total disease in both eyes, where no healthy limbal tissue remains, a graft from a donor is needed. This requires long-term medicines to stop the body rejecting the graft, and the graft does not last as well as one made from the patient's own cells.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In total bilateral LSCD, limbal stem cell transplantation from allogeneic tissue is necessary."
+        },
+        {
+          "src": "S5",
+          "quote": "Allografts require prolonged systemic immunosuppression and the long-term survival of allograft is worse than that of autologous transplantation."
+        }
+      ],
+      "name": "Allogeneic limbal stem cell transplantation",
+      "use": "For total bilateral LSCD",
+      "watch": "Requires long-term immunosuppression; worse long-term survival than autologous grafts",
+      "standing": "In use"
+    },
+    {
+      "text": "Holoclar is a product made from a fibrin base that contains limbal stem cells grown from the patient's own tissue. It was given conditional approval in Italy in 2015 as the first commercially available stem cell treatment for this disease. Its use is currently limited to one-sided cases after a chemical or thermal burn.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "In early 2015, Holoclar (Chiesi, Italy) has been conditionally approved to be released in Italy as the first commercially available stem cell therapy for LSCD treatment."
+        },
+        {
+          "src": "S11",
+          "quote": "Nevertheless, practical use of this fibrin-based Advanced Therapeutic Medicinal Product (ATMP) is limited to autologous stem cell transplantation in unilateral cases after chemical or thermal burn."
+        },
+        {
+          "src": "S11",
+          "quote": "Notably, the technique still utilizes lethally irradiated murine 3T3-J2 fibroblast feeder cells and bovine serum during graft generation, which brings into question the safety of the xeno-based cell product."
+        }
+      ],
+      "name": "Holoclar",
+      "use": "For unilateral LSCD after chemical or thermal burn",
+      "watch": "Use is limited to specific cases; still uses animal-derived products in culture",
+      "standing": "Approved"
+    }
+  ],
+  "family": [],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the likely cause of my limbal stem cell deficiency?",
+        "How severe is the condition, and what stage is it?",
+        "What tests are needed to confirm the diagnosis and monitor it?"
+      ]
+    },
+    {
+      "when": "Discussing treatment",
+      "qs": [
+        "What are the treatment options available for my specific case?",
+        "What are the benefits and risks of each option?",
+        "What is the expected outcome, and how will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "Long-term management",
+      "qs": [
+        "How often will I need follow-up appointments?",
+        "What symptoms should I watch for that would mean I need to contact the team urgently?",
+        "Are there any lifestyle changes or precautions I should take?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The long-term results of simple limbal epithelial transplantation (SLET) are unknown.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Recently, a technique called “simple limbal epithelial transplantation” was described. Direct transplantation of the 2 × 2 mm piece of healthy limbal donor that is cut into pieces and secured on amniotic membrane using fibrin glue without ex vivo cultivation can successfully reconstruct the ocular surface after pannus excision."
+        },
+        {
+          "src": "S5",
+          "quote": "The long term result of this technique is unknown."
+        }
+      ]
+    },
+    {
+      "text": "It is still unclear how some of the newer transplant procedures create a self-renewing surface layer without rebuilding the vital stem cell niche.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Data on long-term outcomes (over 5 years of follow-up) for many of these procedures is needed, and it remains unclear how they produce a self-renewing epithelium without recreating the vital stem cell niche."
+        }
+      ]
+    },
+    {
+      "text": "The effectiveness of amniotic membrane in this type of transplant needs to be confirmed by randomised controlled clinical trials.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The efficacy of AM in LSC transplantation needs to be confirmed by randomized controlled clinical trials."
+        }
+      ]
+    }
+  ]
+}

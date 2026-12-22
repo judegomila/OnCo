@@ -1,0 +1,558 @@
+{
+  "orpha": "264688",
+  "slug": "congenital-chylothorax",
+  "name": "Congenital chylothorax",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:264688",
+      "url": "https://www.orpha.net/en/disease/detail/264688",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Fernández 1999: Management of spontaneous congenital chylothorax: oral medium-chain triglycerides versus total parenteral nutrition",
+      "url": "https://doi.org/10.1055/s-1999-6816",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Le 2010: Surgical management of congenital chylothorax in children",
+      "url": "https://doi.org/10.1055/s-0030-1254164",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Borcyk 2018: Successful management of extremely high-output refractory congenital chylothorax with chemical pleurodesis using 4% povidone-iodine and propranolol: a case report",
+      "url": "https://doi.org/10.1002/ccr3.1449",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Jalili 1987: Medium-chain triglycerides and total parenteral nutrition in the management of infants with congenital chylothorax",
+      "url": "https://doi.org/10.1097/00007611-198710000-00020",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "De 2019: Congenital chylothorax: Current evidence-based prenatal and post-natal diagnosis and management",
+      "url": "https://doi.org/10.2458/lymph.4632",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Meizner 1986: Congenital chylothorax--prenatal ultrasonic diagnosis and successful post partum management",
+      "url": "https://doi.org/10.1002/pd.1970060309",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Attar 2017: Congenital chylothorax",
+      "url": "https://doi.org/10.1016/j.siny.2017.03.005",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Resch 2022: Congenital Chylothorax of the Newborn: A Systematic Analysis of Published Cases between 1990 and 2018",
+      "url": "https://doi.org/10.1159/000518217",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Brock 2016: Congenital Chylothorax: A Unique Presentation of Nonimmune Hydrops Fetalis in a Preterm Infant",
+      "url": "https://doi.org/10.1097/anc.0000000000000257",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Concheiro-Guisan 2019: The Practicality of Feeding Defatted Human Milk in the Treatment of Congenital Chylothorax",
+      "url": "https://doi.org/10.1089/bfm.2019.0100",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Alghobaishi 2026: Congenital chylothorax in infants: An updated scoping review",
+      "url": "https://doi.org/10.7196/ajtccm.2025.v32i1.2701",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Engelbert 2026: Early childhood outcomes in survivors of congenital chylothorax: a single-centre retrospective cohort study",
+      "url": "https://doi.org/10.1007/s00431-026-07657-0",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Congenital chylothorax is an uncommon condition where excess fluid builds up in the space around a baby's lungs, usually before birth. It is the leading cause of congenital fluid around the lungs in newborns.",
+    "evidence": [
+      {
+        "src": "S14",
+        "quote": "Congenital chylothorax (CCT) is the leading cause of pleural effusion in infants, a condition where excess fluid builds up in the space between the lungs and the chest wall."
+      },
+      {
+        "src": "S7",
+        "quote": "Congenital chylothorax is an uncommon condition but represents the main cause of congenital pleural effusion during the neonatal period. It usually appears before birth, both as an isolated disorder or in association with hydrops fetalis, negatively affecting the subsequent neonatal outcome."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital chylothorax is a rare neonatal condition caused by abnormal lymphatic vessels or defects in the thoracic cavity. It is the most common cause of pleural effusion in newborns and can present as an isolated disorder or alongside hydrops fetalis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Congenital chylothorax (CC) results from multiple lymphatic vessel anomalies or thoracic cavity defects and may accompany other congenital anomalies."
+        },
+        {
+          "src": "S10",
+          "quote": "Congenital chylothorax (CCT) of the newborn is a rare entity but the most common cause of pleural effusion in this age-group."
+        },
+        {
+          "src": "S7",
+          "quote": "It usually appears before birth, both as an isolated disorder or in association with hydrops fetalis, negatively affecting the subsequent neonatal outcome."
+        }
+      ]
+    },
+    {
+      "text": "In a large review of 753 cases, 71% of babies were premature, 57% were boys, and 79% had fluid on both sides. Common associated conditions include pulmonary lymphangiectasia (abnormal lymph vessels in the lungs) and pulmonary hypoplasia (underdeveloped lungs).",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "We identified 753 cases from 157 studies published between 1990 and 2018. The all-cause mortality rate was 28%. Prematurity was present in 71%, male gender dominated 57%, mean gestational age was 34 weeks, and birth weight was 2,654 g. Seventy-nine percent of newborns had bilateral CCT, the most common associated congenital anomalies with CCT were pulmonary lymphangiectasia and pulmonary hypoplasia, and the most common chromosomal aberrations were Down, Noonan, and Turner syndromes, respectively."
+        }
+      ]
+    },
+    {
+      "text": "Treatment usually starts with draining the fluid and providing nutrition through a vein or a special diet. Total parenteral nutrition (feeding through a vein) and medium-chain triglyceride (MCT) diets are common first steps. If these do not work, doctors may try medicines like somatostatin, or surgery.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Respiratory support, pleural drainages, TPN, and MCT diet as octreotide remain to be the cornerstones of CCT management."
+        },
+        {
+          "src": "S3",
+          "quote": "The initial postnatal medical management of CC should consist of thoracocentesis, drainage by tube thoracostomy, and total parenteral nutrition. If this treatment fails after 10 days, we propose using alternative therapies such as somatostatin (although its efficacy is not clear) and surgery."
+        }
+      ]
+    },
+    {
+      "text": "Most babies improve with time. In a large review, 68% of babies had a complete recovery. Surgery was successful in 69% of the cases where it was used.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In 462 cases (68%), complete restitution was reported; in 34 of 44 cases (77%), intrauterine intervention was carried out."
+        },
+        {
+          "src": "S10",
+          "quote": "surgery was reported in 48 cases with a success rate of 69%."
+        },
+        {
+          "src": "S9",
+          "quote": "Most cases of CC resolve with time even without specific lymphatic system studies to identify the exact pathology."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common cause of fluid around the lungs in newborns",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Congenital chylothorax (CCT) of the newborn is a rare entity but the most common cause of pleural effusion in this age-group."
+        }
+      ],
+      "value": "Leading cause"
+    },
+    {
+      "text": "In a review of 753 cases, 79% of babies had fluid on both sides of the chest.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "We identified 753 cases from 157 studies published between 1990 and 2018. The all-cause mortality rate was 28%. Prematurity was present in 71%, male gender dominated 57%, mean gestational age was 34 weeks, and birth weight was 2,654 g. Seventy-nine percent of newborns had bilateral CCT, the most common associated congenital anomalies with CCT were pulmonary lymphangiectasia and pulmonary hypoplasia, and the most common chromosomal aberrations were Down, Noonan, and Turner syndromes, respectively."
+        }
+      ],
+      "value": "79%"
+    },
+    {
+      "text": "In the same review, 68% of babies had a complete recovery.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In 462 cases (68%), complete restitution was reported"
+        }
+      ],
+      "value": "68%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition results from problems with the lymphatic vessels or defects in the chest cavity.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Congenital chylothorax (CC) results from multiple lymphatic vessel anomalies or thoracic cavity defects and may accompany other congenital anomalies."
+        }
+      ]
+    },
+    {
+      "text": "Congenital chylothorax is the main reason babies have fluid in the space between their lungs and chest wall. This fluid build-up is called a pleural effusion.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Congenital chylothorax (CCT) is the leading cause of pleural effusion in infants, a condition where excess fluid builds up in the space between the lungs and the chest wall."
+        }
+      ]
+    },
+    {
+      "text": "The buildup of fluid can press on the lungs, making it hard for them to expand and work properly.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Neonatal presentation is often respiratory distress secondary to lung compression or pulmonary hypoplasia."
+        }
+      ]
+    },
+    {
+      "text": "The condition usually appears before birth, either on its own or in association with hydrops fetalis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It usually appears before birth, both as an isolated disorder or in association with hydrops fetalis, negatively affecting the subsequent neonatal outcome."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: The condition can be diagnosed by ultrasound. It may be an isolated finding or part of hydrops fetalis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It usually appears before birth, both as an isolated disorder or in association with hydrops fetalis, negatively affecting the subsequent neonatal outcome."
+        },
+        {
+          "src": "S8",
+          "quote": "The prenatal diagnosis by ultrasound of congenital chylothorax is described allowing early intervention immediately after delivery."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Prenatal"
+    },
+    {
+      "text": "At birth: Babies often have breathing problems because the fluid is pressing on the lungs. They may need help to breathe and the fluid may need to be drained.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Neonatal presentation is often respiratory distress secondary to lung compression or pulmonary hypoplasia."
+        },
+        {
+          "src": "S8",
+          "quote": "Post partum thoracocentesis and chylus fluid drainage served as a life saving procedure."
+        }
+      ],
+      "age": "At birth",
+      "title": "Neonatal"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main effect is the buildup of fluid around the lungs, which can press on them and cause breathing problems. The lungs themselves may also be underdeveloped (pulmonary hypoplasia) or have abnormal lymph vessels (pulmonary lymphangiectasia).",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "the most common associated congenital anomalies with CCT were pulmonary lymphangiectasia and pulmonary hypoplasia"
+        },
+        {
+          "src": "S11",
+          "quote": "Neonatal presentation is often respiratory distress secondary to lung compression or pulmonary hypoplasia."
+        }
+      ],
+      "part": "Lungs and chest",
+      "name": "Lungs and chest"
+    },
+    {
+      "text": "The condition is caused by problems with the lymphatic vessels or defects in the chest cavity.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Congenital chylothorax (CC) results from multiple lymphatic vessel anomalies or thoracic cavity defects and may accompany other congenital anomalies."
+        }
+      ],
+      "part": "Lymphatic system",
+      "name": "Lymphatic system"
+    },
+    {
+      "text": "Nonimmune hydrops fetalis caused by congenital chylothorax is a rare condition. It involves problems with how the lymphatic system forms and how fetal fluid is managed. This can lead to serious illness or death.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Nonimmune hydrops fetalis secondary to congenital chylothorax (CC) is a rare disease process associated with high morbidity and mortality related to abnormal formation of the lymphatic system and disrupted management of fetal fluid."
+        }
+      ],
+      "part": "Whole body",
+      "name": "Whole body"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition can be diagnosed before birth by ultrasound.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The prenatal diagnosis by ultrasound of congenital chylothorax is described allowing early intervention immediately after delivery."
+        }
+      ]
+    },
+    {
+      "text": "It can be hard to see the lymphatic system clearly, especially in small babies.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In addition, adequate visualization of the lymphatic system is complex, especially in small neonates, although new promising techniques have been developed lately and may contribute to improved management of this serious but infrequent condition."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Congenital chylothorax is the main cause of congenital pleural effusion during the neonatal period. It is diagnosed when the analysis of pleural fluid is deemed chylous.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Congenital chylothorax is diagnosed when the analysis of pleural fluid is deemed chylous."
+        },
+        {
+          "src": "S7",
+          "quote": "Congenital chylothorax is an uncommon condition but represents the main cause of congenital pleural effusion during the neonatal period."
+        }
+      ],
+      "name": "Other causes of pleural effusion"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Draining the fluid with a needle or a small tube is a first step to help the baby breathe.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The initial postnatal medical management of CC should consist of thoracocentesis, drainage by tube thoracostomy, and total parenteral nutrition."
+        },
+        {
+          "src": "S8",
+          "quote": "Post partum thoracocentesis and chylus fluid drainage served as a life saving procedure."
+        }
+      ],
+      "name": "Drainage (thoracocentesis or tube thoracostomy)",
+      "use": "To relieve breathing problems by removing fluid",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Feeding the baby through a vein (total parenteral nutrition) is a common first step in treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The initial postnatal medical management of CC should consist of thoracocentesis, drainage by tube thoracostomy, and total parenteral nutrition."
+        },
+        {
+          "src": "S10",
+          "quote": "Respiratory support, pleural drainages, TPN, and MCT diet as octreotide remain to be the cornerstones of CCT management."
+        }
+      ],
+      "name": "Total parenteral nutrition (TPN)",
+      "use": "To provide nutrition while reducing the need for oral feeding",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A diet with medium-chain triglycerides (MCT) is a common first step in treatment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Data suggest that infants with CC must initially be given an enriched MCT formula. If pleural effusion persists, then total parenteral nutrition should be considered."
+        },
+        {
+          "src": "S10",
+          "quote": "Respiratory support, pleural drainages, TPN, and MCT diet as octreotide remain to be the cornerstones of CCT management."
+        }
+      ],
+      "name": "Medium-chain triglyceride (MCT) diet",
+      "use": "To manage the condition with a special diet",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Defatted breast milk is breast milk with the fat removed. Data suggest it facilitates the resolution of chylothoraces.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Data suggest that modified-fat breast milk does facilitate the resolution of chylothoraces. Refrigerated centrifuge (2°C, 3,000 rpm for 15 minutes) and syringe fat removal methods were the most efficient options in terms of fat reduction."
+        }
+      ],
+      "name": "Defatted breast milk",
+      "use": "To provide nutrition while managing the condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Octreotide is a medicine that can be given to reduce the flow of fluids in the body, including chyle.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Respiratory support, pleural drainages, TPN, and MCT diet as octreotide remain to be the cornerstones of CCT management."
+        },
+        {
+          "src": "S11",
+          "quote": "Further research is needed to determine the safety and efficacy of controversial therapies including octreotide."
+        }
+      ],
+      "name": "Octreotide",
+      "use": "To reduce chyle flow",
+      "watch": "Its safety and effectiveness are still being studied.",
+      "standing": "In use"
+    },
+    {
+      "text": "Somatostatin is another medicine that may reduce fluid flow, but it is not clear if it works well for this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "If this treatment fails after 10 days, we propose using alternative therapies such as somatostatin (although its efficacy is not clear) and surgery."
+        }
+      ],
+      "name": "Somatostatin",
+      "use": "To reduce chyle flow",
+      "watch": "Its effectiveness is not clear.",
+      "standing": "In use"
+    },
+    {
+      "text": "Chemical pleurodesis is used for refractory congenital chylothorax. Povidone-iodine has been reported as successful in a high-output case, but it has also been linked to severe complications in infants and small babies, so it must be avoided in them.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "First-line therapy for congenital chylothorax is conservative treatment. However, surgical intervention or chemical pleurodesis is required for refractory cases. With all the concerns regarding its complications, povidone-iodin provided a successful management for a high-output congenital chylothorax. However, renal and thyroid function must be monitored during treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "Chemical pleurodesis by intrapleural injection of povidone-iodine must be avoided in infants and small babies."
+        },
+        {
+          "src": "S3",
+          "quote": "Of the 3 patients treated preoperatively with intrapleural injections of povidone-iodine, 2 presented with severe complications."
+        }
+      ],
+      "name": "Pleurodesis",
+      "use": "Refractory congenital chylothorax",
+      "watch": "Severe complications have been reported in infants and small babies; renal and thyroid function must be monitored during treatment.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The way this condition is passed down in families is not known. It is not usually considered a typical inherited condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable, Unknown."
+        }
+      ],
+      "q": "Is this inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children who have had this condition may need ongoing care for their breathing. In one study, many children still needed breathing medicines or had hospital visits in their first few years of life.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Seventeen children (65%) received inhaled respiratory medications, 11 (42%) had respiratory symptoms, and 14 (54%) required hospital readmission."
+        }
+      ],
+      "title": "Breathing and health"
+    },
+    {
+      "text": "Some children may have delays in how they develop or have trouble with feeding. This is why regular check-ups with a team of different specialists is important.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Developmental delay was identified in six children (23%) and feeding difficulties in four (15%). Nine children (35%) had no respiratory, neurodevelopmental, or feeding problems identified during follow-up. Conclusion Chylothorax recurrence was uncommon during early childhood, whereas respiratory medication use and hospital readmissions were frequent. Developmental and feeding difficulties were also documented in a subset of survivors. Although these outcomes cannot be attributed solely to congenital chylothorax, the findings highlight the importance of structured multidisciplinary follow-up."
+        }
+      ],
+      "title": "Development and feeding"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Which diet is better to start with?",
+      "a": {
+        "text": "In one small study, babies who got most of their food through a vein (TPN) got better sooner than babies who got most of their food from a special diet (MCT). The TPN group’s fluid went away after about 10 days on average, while the MCT group’s took about 23 days.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "In the neonates who received mainly TPN (n = 9), the chylothorax resolved significantly (p < 0.05) earlier (mean 10 days, SE 1) than in the others, who received mainly MCT (n = 8) (mean 23 days, SE 4)."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another study suggested that babies with this condition should first be given a special diet (MCT). If the fluid in the chest does not go away, then food through a vein (TPN) should be considered.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Data suggest that infants with CC must initially be given an enriched MCT formula. If pleural effusion persists, then total parenteral nutrition should be considered."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the likely cause of the fluid buildup in our baby's chest?",
+        "How will you monitor the amount of fluid and our baby's breathing?",
+        "What are the first steps you will take to help our baby breathe?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the benefits and risks of the diet or medicine you are recommending?",
+        "How will you know if the treatment is working?",
+        "What signs should we look for that mean we need to call you right away?"
+      ]
+    },
+    {
+      "when": "After the baby goes home",
+      "qs": [
+        "What kind of follow-up checks will our child need, and how often?",
+        "Who on the team will be looking after our child's breathing and development?",
+        "What should we do if we think the fluid is coming back?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how to treat this condition in the best way, as there is no single proven method that works for everyone.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Evidence-based treatment choices are lacking and are much needed."
+        },
+        {
+          "src": "S11",
+          "quote": "no definitive treatment strategy currently exists."
+        }
+      ]
+    },
+    {
+      "text": "The long-term effects of some treatments, like surgery, are not fully understood and need more study.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Long-term follow-up is needed to evaluate the potential consequences of this therapy."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear how much fat to remove from breast milk or for how long, and whether the milk needs extra nutrients added.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Open questions remain, related to length and degree of fat restriction and need for individualized fortification of defatted breast milk."
+        }
+      ]
+    }
+  ]
+}

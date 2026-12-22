@@ -1,0 +1,581 @@
+{
+  "orpha": "54370",
+  "slug": "primary-membranoproliferative-glomerulonephritis",
+  "name": "Primary membranoproliferative glomerulonephritis",
+  "synonyms": [
+    "Mesangiocapillary glomerulonephritis",
+    "Primary MPGN"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:54370",
+      "url": "https://www.orpha.net/en/disease/detail/54370",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Filippone 2026: Primary membranoproliferative glomerulonephritis: natural history, pathogenesis, and treatment",
+      "url": "https://doi.org/10.3389/fneph.2026.1747678",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Tarshish 1992: Treatment of mesangiocapillary glomerulonephritis with alternate-day prednisone--a report of the International Study of Kidney Disease in Children",
+      "url": "https://doi.org/10.1007/bf00866289",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Morton 1993: Renal failure due to mesangiocapillary glomerulonephritis in pregnancy: use of plasma exchange therapy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8222375/",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Primary membranoproliferative glomerulonephritis is an ultrarare kidney condition. It can cause protein in the urine, high blood pressure, and kidney failure.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Primary membranoproliferative glomerulonephritis (MPGN) is an ultrarare disease characterized by immunofluorescence microscopy as either immune-complex mediated (IC-MPGN) or C3 glomerulopathy (C3), the latter subdivided by electron microscopy to C3 glomerulonephritis (C3GN) and dense deposit disease (DDD)."
+      },
+      {
+        "src": "S1",
+        "quote": "Proteinuria: Frequent (79-30%). Nephrotic syndrome: Frequent (79-30%). Hypertension: Frequent (79-30%)."
+      },
+      {
+        "src": "S2",
+        "quote": "The prognosis is unfavorable with about 50% reaching kidney failure by 10 years."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Primary membranoproliferative glomerulonephritis is an ultrarare kidney disease with an incidence of 1 to 3 per million people. It is a pattern of injury seen on a kidney biopsy, characterized by changes in the glomeruli, the tiny filtering units of the kidney. The diagnosis is made by looking at the biopsy under a microscope with special stains. The condition is divided into two main types based on these stains: immune-complex mediated MPGN and C3 glomerulopathy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Primary MPGN, the topic of this review, is an ultrarare disease (incidence of 1–3 per million population). Diagnosis requires immunofluorescence microscopy showing significant glomerular basement membrane staining for C3, with or without associated immunoglobulins."
+        },
+        {
+          "src": "S2",
+          "quote": "Primary MPGN is now characterized as either immune-complex mediated (IC-MPGN), when immunoglobulins stain with equal or greater intensity than C3, or as C3 glomerulopathy (C3G) when C3 staining is at least 2 orders of magnitude greater than any immunoglobulins that may or may not be present."
+        }
+      ]
+    },
+    {
+      "text": "Before a diagnosis of primary MPGN is made, doctors must rule out other conditions that can cause the same changes in the kidney. These secondary causes include infections, autoimmune disease, monoclonal gammopathy, and chronic thrombotic microangiopathy. A monoclonal protein is found in 20 to 40% of cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Before considering MPGN as a primary glomerulopathy, secondary causes must be ruled out, most notably infection, autoimmune disease, monoclonal gammopathy, and chronic thrombotic microangiopathy."
+        },
+        {
+          "src": "S2",
+          "quote": "Paraproteins are found in 20 - 40% of otherwise primary MPGN, either directly detectable on biopsy (IC-MPGN) or as dysregulators of the AP."
+        }
+      ]
+    },
+    {
+      "text": "The main driver of the disease is a problem with the body's complement system, a part of the immune system. Possibly 20% of patients have pathogenic mutations in complement proteins or their regulators, and up to 80% have autoantibodies that impair normal regulation. The condition is not inherited in a simple way.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The pathogenesis involves dysregulation of the alternate pathway (AP) of complement. Possibly 20% of patients harbor pathogenic mutations in AP proteins or their regulators, and up to 80% have autoantibodies impairing normal regulation."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ]
+    },
+    {
+      "text": "The long-term outlook for primary MPGN is poor. About 50% of people with the condition will reach kidney failure within 10 years. The disease can recur after a kidney transplant, and the new kidney often does not last as long as it would in someone without the condition. The type of MPGN a person has does not seem to significantly change the risk of kidney failure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The prognosis is unfavorable with about 50% reaching kidney failure by 10 years. Recurrence following transplantation is frequent, and allograft survival is shortened."
+        },
+        {
+          "src": "S2",
+          "quote": "More recent data, however, indicate no significant difference in risk of kidney failure (KF) between C3GN, DDD, or IC-MPGN."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is individualized. It begins with supportive care. If a monoclonal protein is found, treatment is directed at the clone of cells making it. When immunosuppression is considered, complement inhibition should be first line. Two of these medicines, iptacopan and pegcetacoplan, have been approved by the US Food and Drug Administration (FDA) for this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Therapy of MPGN begins with supportive care as for all glomerulopathies. Paraproteins require clone-directed therapy. When immunosuppression is considered, complement inhibition should be first line. Two agents are now FDA approved for C3G, the oral Factor B inhibitor iptacopan and the subcutaneous C3-inhibitor pegcetacoplan, the latter also approved for IC-MPGN."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Primary MPGN, the topic of this review, is an ultrarare disease (incidence of 1–3 per million population)."
+        }
+      ],
+      "value": "1-3 per million"
+    },
+    {
+      "text": "Risk of kidney failure",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The prognosis is unfavorable with about 50% reaching kidney failure by 10 years."
+        }
+      ],
+      "value": "50% by 10 years"
+    },
+    {
+      "text": "Cause of the disease",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The pathogenesis involves dysregulation of the alternate pathway (AP) of complement. Possibly 20% of patients harbor pathogenic mutations in AP proteins or their regulators, and up to 80% have autoantibodies impairing normal regulation."
+        }
+      ],
+      "value": "Complement system problem"
+    },
+    {
+      "text": "Approved treatments",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Two agents are now FDA approved for C3G, the oral Factor B inhibitor iptacopan and the subcutaneous C3-inhibitor pegcetacoplan, the latter also approved for IC-MPGN."
+        }
+      ],
+      "value": "2 FDA-approved medicines"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A problem with the body's complement system, a part of the immune system, is central to the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Central to the pathogenesis of MPGN (herein used as a blanket term to encompass primary IC-MPGN, C3GN, and DDD, including those C3G cases with other histologic patterns) is dysregulation of the alternate pathway of complement (AP) as indicated by obvious C3 glomerular staining."
+        }
+      ]
+    },
+    {
+      "text": "Possibly 20% of patients have pathogenic mutations in complement proteins or their regulators, and up to 80% have autoantibodies that impair normal regulation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Possibly 20% of patients harbor pathogenic mutations in AP proteins or their regulators, and up to 80% have autoantibodies impairing normal regulation."
+        }
+      ]
+    },
+    {
+      "text": "MPGN is a pattern seen under a light microscope. It shows extra cells in the middle of the filter, cells growing inside the filter, and a thickened outer layer. This can make the filter look lumpy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Membranoproliferative glomerulonephritis (MPGN) is a light microscopic (LM) pattern of injury characterized by mesangial hypercellularity, endocapillary proliferation, and basement membrane reduplication (“double contours”), features that typically result in a lobular accentuation."
+        }
+      ]
+    },
+    {
+      "text": "Protein in the urine and blood in the urine are frequent findings.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Proteinuria: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microscopic hematuria: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "The outlook is poor. About 50% reach kidney failure by 10 years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The prognosis is unfavorable with about 50% reaching kidney failure by 10 years."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can occur at any age, but it is more common in children.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Primary MPGN occurs at any age but is more common in children."
+        }
+      ],
+      "age": "Any age",
+      "title": "Children"
+    },
+    {
+      "text": "In children, the disease often presents as a nephritic syndrome, which is a condition where the kidneys leak blood and protein into the urine, sometimes causing a rapid loss of kidney function.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In children, Bajeer et al. confirmed a relatively high incidence (> 60%) of nephritic syndromes (acute or rapidly progressive GN)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Nephritic syndrome"
+    },
+    {
+      "text": "In adults, the disease is more likely to present as a nephrotic syndrome than in children.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nephrotic syndrome was significantly more frequent in adults (40.4%), especially the elderly (54%), than in children (14.9%)."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Nephrotic syndrome"
+    }
+  ],
+  "body": [
+    {
+      "text": "The kidneys are the main part of the body affected. This can lead to protein in the urine, high blood pressure, and chronic kidney disease.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Proteinuria: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nephrotic syndrome: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertension: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microscopic hematuria: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Chronic kidney disease: Frequent (79-30%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney damage"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made by a kidney biopsy, which is a procedure where a small piece of the kidney is removed and examined under a microscope. The biopsy shows a specific pattern of injury called membranoproliferative glomerulonephritis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Membranoproliferative glomerulonephritis (MPGN) is a light microscopic (LM) pattern of injury characterized by mesangial hypercellularity, endocapillary proliferation, and basement membrane reduplication (“double contours”), features that typically result in a lobular accentuation."
+        },
+        {
+          "src": "S2",
+          "quote": "Primary MPGN, which includes both IC-MPGN and C3G, is an ultrarare glomerulopathy that requires a biopsy for diagnosis and is distinguished from other conditions having a membranoproliferative pattern on LM by bright C3 staining on immunofluorescence."
+        }
+      ]
+    },
+    {
+      "text": "To confirm the diagnosis, the biopsy is also checked with a special stain called immunofluorescence microscopy. This test looks for a protein called C3 in the glomeruli. Bright C3 staining is a key feature of primary MPGN.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis requires immunofluorescence microscopy showing significant glomerular basement membrane staining for C3, with or without associated immunoglobulins."
+        },
+        {
+          "src": "S2",
+          "quote": "Primary MPGN, which includes both IC-MPGN and C3G, is an ultrarare glomerulopathy that requires a biopsy for diagnosis and is distinguished from other conditions having a membranoproliferative pattern on LM by bright C3 staining on immunofluorescence."
+        }
+      ]
+    },
+    {
+      "text": "A further test called electron microscopy can be used to look at the biopsy in even greater detail. This can help to distinguish between the two main types of C3 glomerulopathy: C3 glomerulonephritis and dense deposit disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "C3G is divided by electron microscopic findings (EM) into C3 glomerulonephritis (C3GN), characterized by electron-dense subendothelial deposits with or without subepithelial deposits, and dense deposit disease (DDD), characterized by highly electron-dense, ribbon-like deposits within the glomerular basement membrane."
+        }
+      ]
+    },
+    {
+      "text": "It is important to rule out other conditions that can cause the same biopsy findings. This includes infections, autoimmune disease, monoclonal gammopathy, and chronic thrombotic microangiopathy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Before considering MPGN as a primary glomerulopathy, secondary causes must be ruled out, most notably infection, autoimmune disease, monoclonal gammopathy, and chronic thrombotic microangiopathy."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Before calling MPGN a primary condition, doctors must rule out other causes. These include infections, autoimmune diseases, monoclonal gammopathy, and chronic thrombotic microangiopathy. A similar look on biopsy can be caused by chronic thrombotic microangiopathies, such as antiphospholipid antibody syndrome and atypical hemolytic uremic syndrome, but C3 staining will not be found.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Before considering MPGN as a primary glomerulopathy, secondary causes must be ruled out, most notably infection, autoimmune disease, monoclonal gammopathy, and chronic thrombotic microangiopathy."
+        },
+        {
+          "src": "S2",
+          "quote": "A similar LM appearance is produced by chronic thrombotic microangiopathies (TMA), such as antiphospholipid antibody syndrome and atypical hemolytic uremic syndrome (aHUS), although C3 staining will not be found."
+        }
+      ],
+      "name": "Secondary causes and chronic thrombotic microangiopathy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Iptacopan is an oral medicine that blocks a protein called Factor B in the complement system. It has been shown to reduce the amount of protein in the urine in people with C3 glomerulopathy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Iptacopan (Fabhalta R , Novartis) has received FDA approval for treating adults with C3G to reduce proteinuria."
+        },
+        {
+          "src": "S2",
+          "quote": "The primary end-point (between group relative UPCR reduction at 6-months) was significantly positive (35% reduction relative to placebo, p=0.0014) as was the secondary composite renal endpoint (≥ 50% reduction in UPCR with stable eGFR, 30% versus 6%, odds ratio 7.15, p=0.0166)."
+        },
+        {
+          "src": "S2",
+          "quote": "Two agents are now FDA approved for C3G, the oral Factor B inhibitor iptacopan and the subcutaneous C3-inhibitor pegcetacoplan, the latter also approved for IC-MPGN."
+        }
+      ],
+      "name": "Iptacopan",
+      "use": "To reduce protein in the urine in people with C3 glomerulopathy",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Pegcetacoplan is a medicine given by injection under the skin. It is approved in the US for adults and children over 12 with primary immune-complex mediated MPGN and C3 glomerulopathy to reduce protein in the urine. In one study, it gave a 68.1% relative reduction in protein in the urine compared with placebo. A combined kidney endpoint, a 50% or more drop in urine protein with stable kidney filtering rate, happened in 49% of people on pegcetacoplan versus 3% on placebo.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pegcetacoplan (Empaveli R , Apellis Pharmaceuticals) is now FDA approved (July 28,2025) for adults and children > 12 years old for both primary IC-MPGN and C3G to reduce proteinuria."
+        },
+        {
+          "src": "S2",
+          "quote": "Pegcetacoplan-treated patients had a 68.1% relative reduction versus placebo (P<0.0001). The composite renal endpoint (≥ 50% reduction in UPCR with stable eGFR) occurred in 49% pegcetacoplan-treated patients versus 3% given placebo (P<0.0001)."
+        },
+        {
+          "src": "S2",
+          "quote": "Two agents are now FDA approved for C3G, the oral Factor B inhibitor iptacopan and the subcutaneous C3-inhibitor pegcetacoplan, the latter also approved for IC-MPGN."
+        }
+      ],
+      "name": "Pegcetacoplan",
+      "use": "To reduce protein in the urine in people with C3 glomerulopathy and immune-complex mediated MPGN",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "General supportive care should be used, as for all proteinuric glomerular diseases. This includes stopping smoking, weight loss if overweight or obese, salt restriction, strict blood pressure control below 120/80, renin-angiotensin-aldosterone system inhibition, and SGLT2 inhibition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Generalized supportive care should be implemented, as for all proteinuric glomerular diseases, including smoking cessation, weight loss (if overweight or obese), salt restriction, strict BP control (< 120/80), renin-angiotensin-aldosterone system inhibition, and SGLT2 inhibition."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To manage the condition and protect kidney function",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If a monoclonal protein is found, treatment is directed at the clone of cells making it. In one series of 50 patients, this was done with clone-directed chemotherapy, immunosuppression, or conservative therapy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Paraproteins require clone-directed therapy."
+        },
+        {
+          "src": "S2",
+          "quote": "The benefit of paraprotein clone-directed therapy in C3G was nicely demonstrated a series of 50 paraprotein-positive patients out of 201 total French C3G patients treated with clone-directed chemotherapy (29 patients), immunosuppression (8 patients), or conservative therapy (13 patients)."
+        }
+      ],
+      "name": "Clone-directed therapy",
+      "use": "To treat the abnormal cells making a monoclonal protein",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If complement inhibition is not available, MMF and steroids may be considered. Earlier uncontrolled case series suggested a benefit to MMF and steroids. Others found no benefit to MMF-based regimens.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If complement inhibition is unavailable, MMF/steroids may be considered."
+        },
+        {
+          "src": "S2",
+          "quote": "Earlier uncontrolled case series suggested a benefit to MMF and steroids."
+        },
+        {
+          "src": "S2",
+          "quote": "Others found no benefit to MMF-based regimens (–)."
+        }
+      ],
+      "name": "Mycophenolate mofetil (MMF)",
+      "use": "To treat MPGN",
+      "watch": "Results of studies are mixed",
+      "standing": "In use"
+    },
+    {
+      "text": "A statistical method called life-table analysis looked at how well kidneys kept working. After 130 months, 61% of patients taking prednisone had stable kidney function. Only 12% of patients taking lactose had stable function. The P value was 0.07. Long-term prednisone treatment seems to help children with MPGN.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Life-table analysis showed a renal survival rate (i.e., stable renal function) at 130 months of 61% among patients receiving prednisone and 12% among patients receiving lactose (P = 0.07)."
+        },
+        {
+          "src": "S3",
+          "quote": "Long-term treatment with prednisone appears to improve the outcome of children with MCGN."
+        }
+      ],
+      "name": "Prednisone",
+      "use": "To treat MPGN in children",
+      "watch": "The benefit was not statistically significant in the main trial",
+      "standing": "In use"
+    },
+    {
+      "text": "Eculizumab is a drug that blocks a protein called C5. Early reports of single patients suggest it helps. However, results from groups of reported patients have varied.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The C5 inhibitor eculizumab has been used with earlier case reports indicating benefit (–)."
+        },
+        {
+          "src": "S2",
+          "quote": "Results in reported case series, however, have been variable."
+        }
+      ],
+      "name": "Eculizumab",
+      "use": "To block the complement system",
+      "watch": "Results in studies are variable",
+      "standing": "In use"
+    },
+    {
+      "text": "We conclude that plasma exchange therapy using albumin may help women with mesangiocapillary glomerulonephritis if their kidney function worsens during pregnancy. Plasma exchange is still an experimental treatment. In our experience, it appears safe for the baby. Complications for the mothers were limited to minor issues with blood vessel access.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We conclude that plasma exchange therapy with albumin substitution may be of benefit in women with mesangiocapillary glomerulonephritis when renal function has deteriorated in pregnancy."
+        },
+        {
+          "src": "S5",
+          "quote": "Although plasma exchange is an experimental therapy, in our hands it appears safe for the fetus and maternal complications were limited to minor vascular access problems."
+        }
+      ],
+      "name": "Plasma exchange",
+      "use": "To treat worsening kidney function in pregnancy",
+      "watch": "It is an experimental therapy",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Orphanet lists inheritance as not applicable. A review says about 20% of cases have classic Mendelian mutations, but these do not always cause disease and can vary in how they show up.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S2",
+          "quote": "Overall, about 20% of MPGN cases are caused by classic Mendelian type mutations with variable penetrance and expressivity (see )."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A 20-year-old woman became pregnant four years after being diagnosed with type I mesangiocapillary glomerulonephritis. Her blood creatinine level was normal when she conceived. Her kidney function worsened during the pregnancy. However, a sudden drop in function at birth did not recover. The patient now depends on dialysis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A 20-year-old female became pregnant 4 years after diagnosis of type I mesangiocapillary glomerulonephritis. Despite normal serum creatinine at conception renal function deteriorated during pregnancy."
+        },
+        {
+          "src": "S5",
+          "quote": "However, an abrupt decline in function at delivery did not reverse and the patient remains dialysis dependent."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does mycophenolate mofetil (MMF) help?",
+      "a": {
+        "text": "One group looked back at 60 people with C3 glomerulonephritis. None of the 22 who took MMF and steroids had a doubling of a kidney blood test or reached end-stage kidney disease. In the other groups, 7 of 18 and 3 of 18 did.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "The GLOSEN group retrospectively studied 60 patients with C3GN (no DDD) followed for a median of 47 months and treated either with MMF and steroids (22 patients), steroids +/- cyclophosphamide (18 patients), or no immunosuppression. No patients treated with MMF/steroids had doubling of serum creatinine or reached ESKD versus 7/18 and 3/18, respectively, in the steroid +/- cyclophosphamide and no immunosuppression groups."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another group looked back at 27 people with C3 glomerulopathy who were treated with MMF-based medicines. They compared them with 16 people who had only conservative care. They found no clear difference in kidney failure or a 50% or more drop in kidney filtering rate.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Similarly, Caliskan et al. retrospectively compared 27 C3G patients treated with MMF-based regimens to 16 only receiving conservative care and found no significant difference in KF or ≥ 50% decline in eGFR between the groups."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of MPGN does my child have?",
+        "What tests are needed to rule out other causes?",
+        "What is the plan for managing my child's blood pressure and protein in the urine?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "Is my child a candidate for a complement-blocking medicine?",
+        "What are the side effects of the proposed treatment?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "For the long term",
+      "qs": [
+        "How often will my child need to have their kidney function checked?",
+        "What are the signs that the disease is getting worse?",
+        "What should we do if my child gets an infection?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "This indicates other factors determining the phenotype of a given patient, including other genetic modifiers, coexisting autoimmune phenomena, or environmental influences.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This indicates other factors determining the phenotype of a given patient (aHUS or MPGN), including other genetic modifiers, coexisting autoimmune phenomena, or environmental influences."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how to predict whether the disease will come back after a kidney transplant.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is no reliable way to predict recurrence of MPGN following transplantation."
+        }
+      ]
+    }
+  ]
+}

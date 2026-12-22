@@ -1,0 +1,494 @@
+{
+  "orpha": "126",
+  "slug": "blepharophimosis-ptosis-epicanthus-inversus-syndrome",
+  "name": "Blepharophimosis-ptosis-epicanthus inversus syndrome",
+  "synonyms": [
+    "BPES"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:126",
+      "url": "https://www.orpha.net/en/disease/detail/126",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ben 2021: [Management of blepharophimosis, ptosis, epicanthus inversus syndrome at a referral center in Tunisia]",
+      "url": "https://doi.org/10.1016/j.jfo.2020.03.021",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Wojciechowska 2026: Surgical Management of Blepharophimosis-Ptosis-Epicanthus Inversus Syndrome (BPES): A Comprehensive Review",
+      "url": "https://doi.org/10.1007/s40123-026-01370-9",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Al 2025: A rare case of Blepharophimosis-Ptosis-Epicanthus inversus syndrome (BPES) associated with keratoconus: a multidisciplinary approach to diagnosis and management",
+      "url": "https://doi.org/10.1186/s12886-025-04368-2",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Roth 2014: Pregnancy in a woman with premature ovarian insufficiency associated with blepharophimosis, ptosis, epicanthus inversus syndrome type I. A case report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24597293/",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Decock 2011: Insights into levator muscle dysfunction in a cohort of patients with molecularly confirmed blepharophimosis-ptosis-epicanthus inversus syndrome using high-resolution imaging, anatomic examination, and histopathologic examination",
+      "url": "https://doi.org/10.1001/archophthalmol.2011.348",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Blepharophimosis-ptosis-epicanthus inversus syndrome (BPES) is a rare inherited condition that affects the eyelids, causing them to be narrow, droop, and have a characteristic skin fold. It is usually passed down in families and can affect vision if not treated.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Blepharophimosis-ptosis-epicanthus inversus syndrome (BPES) is a rare congenital eyelid disorder that leads to drooping eyelids, narrowing of the palpebral fissures, and a characteristic facial appearance. It is a genetic condition, typically inherited in an autosomal dominant pattern, and is primarily caused by mutations in the FOXL2 gene, which is essential for eyelid development."
+      },
+      {
+        "src": "S3",
+        "quote": "If untreated, these features can lead to visual impairment and psychosocial consequences."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "BPES is a rare genetic disorder mainly caused by changes in the FOXL2 gene, which is essential for eyelid development. It is usually inherited in an autosomal dominant pattern. The condition has four main clinical features: telecanthus (increased distance between the inner corners of the eyes), ptosis (drooping upper eyelids), epicanthus inversus (an upward-pointing skin fold near the inner corner), and blepharophimosis (narrowing of the eye opening).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is a genetic condition, typically inherited in an autosomal dominant pattern, and is primarily caused by mutations in the FOXL2 gene, which is essential for eyelid development."
+        },
+        {
+          "src": "S3",
+          "quote": "These abnormalities lead to four basic clinical features of the syndrome, which are present in the eyelids, including an increase in the distance between the corners of the eyes (telecanthus), bilateral drooping of the upper eyelids (ptosis), an upward-pointing skin fold near the inner corner of the eye (epicanthus inversus), and narrowing of the palpebral fissures (blepharophimosis)."
+        }
+      ]
+    },
+    {
+      "text": "The underlying cause of the drooping eyelids is an underdeveloped or dysplastic levator muscle, which is responsible for lifting the eyelids. Imaging and tissue studies show that while the muscle contains normal-looking fibers, they are mixed with extra connective tissue, leading to poor function.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "BPES is associated with underdeveloped or dysplastic levator palpebrae muscles, leading to four clinical features-telecanthus, ptosis, epicanthus inversus, and blepharophimosis-with reduced horizontal palpebral fissure length."
+        },
+        {
+          "src": "S7",
+          "quote": "Histopathologic examination revealed posteriorly well-formed striated muscle fibers in all patients with BPES but not in the control sample from the patient with simple severe congenital ptosis. These striated muscle fibers were comparable to those of the normal control tissue but were more intermixed with collagenous tissue and little fatty degeneration."
+        }
+      ]
+    },
+    {
+      "text": "Surgical treatment is the standard of care to restore eyelid function and improve appearance. Management usually involves two stages: first correcting the epicanthus and telecanthus to widen the eye opening, followed by ptosis surgery to lift the eyelids. There is no single consensus on the best surgical technique or timing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Surgical treatment remains the standard of care for BPES."
+        },
+        {
+          "src": "S3",
+          "quote": "The primary treatment for blepharophimosis syndrome is surgical, which usually involves two stages due to the anatomical complexity of congenital eyelid deformities."
+        },
+        {
+          "src": "S2",
+          "quote": "There is no established consensus regarding surgical techniques or the timing of the surgeries."
+        },
+        {
+          "src": "S3",
+          "quote": "The first stage involves correction of the epicanthus and telecanthus, which aims to increase the horizontal palpebral fissure length (HPFL)."
+        },
+        {
+          "src": "S3",
+          "quote": "The second stage is performed 6–12 months after medial canthoplasty and is typically undertaken when the patient is between 3 and 5 years of age. This approach involves correction of ptosis using techniques that either shorten the levator muscle or suspend the upper eyelid to the frontalis muscle with natural or synthetic materials."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is a genetic condition, typically inherited in an autosomal dominant pattern, and is primarily caused by mutations in the FOXL2 gene, which is essential for eyelid development."
+        }
+      ],
+      "value": "FOXL2 gene mutation"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal."
+        }
+      ],
+      "value": "Antenatal"
+    },
+    {
+      "text": "Common features",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Epicanthus: Very frequent (99-80%). Ptosis: Very frequent (99-80%). Blepharophimosis: Very frequent (99-80%). Depressed nasal bridge: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Eyelid and facial features"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the FOXL2 gene affects the development of the eyelids and, in some cases, the ovaries.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is a genetic condition, typically inherited in an autosomal dominant pattern, and is primarily caused by mutations in the FOXL2 gene, which is essential for eyelid development."
+        },
+        {
+          "src": "S3",
+          "quote": "Two types of BPES have been described: type II presents eyelid malformations and facial dysmorphism, while type I is additionally associated with premature ovarian insufficiency."
+        }
+      ]
+    },
+    {
+      "text": "This leads to an underdeveloped levator muscle, which is the muscle responsible for lifting the upper eyelid.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "BPES is associated with underdeveloped or dysplastic levator palpebrae muscles, leading to four clinical features-telecanthus, ptosis, epicanthus inversus, and blepharophimosis-with reduced horizontal palpebral fissure length."
+        }
+      ]
+    },
+    {
+      "text": "The weak muscle causes the eyelids to droop (ptosis) and the eye opening to be narrower than usual (blepharophimosis).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Blepharophimosis-ptosis-epicanthus inversus syndrome (BPES) is a rare congenital eyelid disorder that leads to drooping eyelids, narrowing of the palpebral fissures, and a characteristic facial appearance."
+        }
+      ]
+    },
+    {
+      "text": "The narrowed eye opening and drooping lids can lead to vision problems if not treated.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "If untreated, these features can lead to visual impairment and psychosocial consequences."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present from before birth (antenatal).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Surgery is often performed in early childhood, with many procedures done before age 5 to help vision and appearance.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients with BPES most often undergo corrective surgery during childhood, which is widely regarded as the optimal period for intervention."
+        },
+        {
+          "src": "S3",
+          "quote": "Many authors emphasize that early surgery—preferably before the age of 5—offers advantages not only from cosmetic and psychosocial perspectives (e.g., prior to entry into preschool settings), but also from a functional standpoint."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main features are drooping eyelids, a narrow eye opening, a skin fold at the inner corner, and a wider-than-normal distance between the inner corners of the eyes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These abnormalities lead to four basic clinical features of the syndrome, which are present in the eyelids, including an increase in the distance between the corners of the eyes (telecanthus), bilateral drooping of the upper eyelids (ptosis), an upward-pointing skin fold near the inner corner of the eye (epicanthus inversus), and narrowing of the palpebral fissures (blepharophimosis)."
+        }
+      ],
+      "part": "Eyes and eyelids",
+      "name": "Eyelid malformations"
+    },
+    {
+      "text": "A depressed nasal bridge is a very frequent feature, occurring in 80-99% of people with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Depressed nasal bridge: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Depressed nasal bridge"
+    },
+    {
+      "text": "In Type I, the ovaries may stop working properly, a condition known as premature ovarian insufficiency.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Two types of BPES have been described: type II presents eyelid malformations and facial dysmorphism, while type I is additionally associated with premature ovarian insufficiency."
+        }
+      ],
+      "part": "Ovaries",
+      "name": "Premature ovarian insufficiency"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is often diagnosed based on the clinical appearance of the eyelids and face.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "BPES is often clinically diagnosed."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, broader genetic testing may be needed if the standard gene is not the cause.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The absence of FOXL2 involvement emphasizes the importance of broad genetic testing in atypical presentations."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "BPES causes four main changes in the eyelids. The space between the corners of the eyes is wider than normal. This is called telecanthus. Both upper eyelids hang down. This is called ptosis. A skin fold points upward near the inner corner of the eye. This is called epicanthus inversus. The opening of the eye is narrower than usual. This is called blepharophimosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These abnormalities lead to four basic clinical features of the syndrome, which are present in the eyelids, including an increase in the distance between the corners of the eyes (telecanthus), bilateral drooping of the upper eyelids (ptosis), an upward-pointing skin fold near the inner corner of the eye (epicanthus inversus), and narrowing of the palpebral fissures (blepharophimosis)."
+        }
+      ],
+      "name": "Other causes of ptosis"
+    },
+    {
+      "text": "A BPES-like appearance can sometimes be caused by changes in other genes. One example is the COLEC10 gene. This gene is linked to a different syndrome called 3MC syndrome type 3. This is a recessively inherited disorder. It causes abnormalities in the face, head, and eyes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The COLEC10 gene, although not traditionally linked to BPES, has been associated with 3MC syndrome type 3, a recessively inherited disorder characterized by craniofacial and ocular abnormalities."
+        },
+        {
+          "src": "S4",
+          "quote": "This case represents a novel association between a COLEC10 mutation and a BPES-like phenotype with coexisting keratoconus."
+        }
+      ],
+      "name": "3MC syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to correct the epicanthus and telecanthus is usually the first step to widen the eye opening.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The first stage involves correction of the epicanthus and telecanthus, which aims to increase the horizontal palpebral fissure length (HPFL)."
+        }
+      ],
+      "name": "Medial canthoplasty",
+      "use": "To widen the eye opening and correct the inner corner fold",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to lift the drooping eyelids, such as levator resection or frontalis suspension, is typically performed after the first stage.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The second stage is performed 6–12 months after medial canthoplasty and is typically undertaken when the patient is between 3 and 5 years of age. This approach involves correction of ptosis using techniques that either shorten the levator muscle or suspend the upper eyelid to the frontalis muscle with natural or synthetic materials."
+        }
+      ],
+      "name": "Ptosis surgery",
+      "use": "To lift the drooping eyelids",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Frontalis suspension uses a material, either from the patient's own body or synthetic, to connect the forehead muscle to the eyelid so it can be lifted.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This approach involves correction of ptosis using techniques that either shorten the levator muscle or suspend the upper eyelid to the frontalis muscle with natural or synthetic materials."
+        }
+      ],
+      "name": "Frontalis suspension",
+      "use": "To lift the eyelid when the levator muscle is too weak",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "BPES is usually inherited in an autosomal dominant pattern, meaning one copy of the changed gene is enough to cause the condition. This often means it can be passed from a parent to a child.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is a genetic condition, typically inherited in an autosomal dominant pattern, and is primarily caused by mutations in the FOXL2 gene, which is essential for eyelid development."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "In rare cases, a BPES-like condition can be caused by a different gene, such as COLEC10. This gene is inherited in a recessive pattern. Both parents are likely carriers. There is a 25% chance for each child to be affected.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genetic counseling was provided to the patient and her family, explaining that both parents are likely heterozygous carriers and that there is a 25% recurrence risk in future pregnancies."
+        },
+        {
+          "src": "S4",
+          "quote": "The COLEC10 gene, although not traditionally linked to BPES, has been associated with 3MC syndrome type 3, a recessively inherited disorder characterized by craniofacial and ocular abnormalities."
+        },
+        {
+          "src": "S4",
+          "quote": "This case represents a novel association between a COLEC10 mutation and a BPES-like phenotype with coexisting keratoconus."
+        }
+      ],
+      "q": "What are the chances for future children?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Women with Type I may experience premature ovarian insufficiency, which can make it difficult to conceive. Ovarian stimulation with gonadotropins may be a reasonable therapeutic option.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In patients with BPES type I who present with infertility, ovarian stimulation with gonadotropins may be a reasonable therapeutic option."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "If the eyelids block the line of sight, early surgery is often recommended.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Early ptosis correction is recommended when the visual axis is compromised, while less urgent cases may undergo surgery in early childhood."
+        }
+      ],
+      "title": "Vision"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the condition always caused by the FOXL2 gene?",
+      "a": {
+        "text": "BPES is a genetic condition. It is usually passed from parent to child in an autosomal dominant pattern. It is mainly caused by changes in the FOXL2 gene. This gene is needed for eyelid development.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "It is a genetic condition, typically inherited in an autosomal dominant pattern, and is primarily caused by mutations in the FOXL2 gene, which is essential for eyelid development."
+          }
+        ]
+      },
+      "b": {
+        "text": "One report describes a person with BPES-like features who had a change in the COLEC10 gene, with no FOXL2 change found.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Genetic testing identified a homozygous pathogenic variant in the COLEC10 gene, with no FOXL2 mutations detected."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the best surgical approach?",
+      "a": {
+        "text": "Some sources suggest that a two-stage approach is the standard, with epicanthus correction followed by ptosis surgery.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "The primary treatment for blepharophimosis syndrome is surgical, which usually involves two stages due to the anatomical complexity of congenital eyelid deformities."
+          },
+          {
+            "src": "S3",
+            "quote": "The first stage involves correction of the epicanthus and telecanthus, which aims to increase the horizontal palpebral fissure length (HPFL)."
+          },
+          {
+            "src": "S3",
+            "quote": "The second stage is performed 6–12 months after medial canthoplasty and is typically undertaken when the patient is between 3 and 5 years of age. This approach involves correction of ptosis using techniques that either shorten the levator muscle or suspend the upper eyelid to the frontalis muscle with natural or synthetic materials."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources note that single-stage surgery can be effective in mild to moderate cases.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Single-stage surgery can be effective in mild to moderate cases, but staged approaches and frontalis suspension are preferred in severe phenotypes for predictable functional and cosmetic outcomes."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific tests can confirm the diagnosis for my child?",
+        "Is genetic testing recommended, and which genes should be checked?",
+        "Could this condition be related to any other health issues?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What is the best surgical plan for my child's specific case?",
+        "When is the right time to have the surgery?",
+        "What are the risks and benefits of the different surgical techniques?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "How often will my child need eye check-ups after surgery?",
+        "What should we watch for in terms of vision development?",
+        "Are there any long-term effects of the surgery we should be aware of?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not known whether premature ovarian insufficiency in Type I follows the same course as idiopathic premature ovarian insufficiency.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is not known whether premature ovarian insufficiency associated with BPES type I follows the same clinical course as idiopathic premature ovarian insufficiency."
+        }
+      ]
+    },
+    {
+      "text": "There is no established consensus on the best surgical techniques or the timing of the surgeries.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is no established consensus regarding surgical techniques or the timing of the surgeries."
+        }
+      ]
+    }
+  ]
+}

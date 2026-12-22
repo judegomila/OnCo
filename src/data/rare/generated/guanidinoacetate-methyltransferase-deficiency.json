@@ -1,0 +1,834 @@
+{
+  "orpha": "382",
+  "slug": "guanidinoacetate-methyltransferase-deficiency",
+  "name": "Guanidinoacetate methyltransferase deficiency",
+  "synonyms": [
+    "GAMT deficiency"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:382",
+      "url": "https://www.orpha.net/en/disease/detail/382",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Mercimek-Mahmutoglu 2014: Case study for the evaluation of current treatment recommendations of guanidinoacetate methyltransferase deficiency: ineffectiveness of sodium benzoate",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2014.02.011",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Almaghrabi 2023: GAMT Deficiency Among Pediatric Population: Clinical and Molecular Characteristics and Management",
+      "url": "https://doi.org/10.1177/2329048x231215630",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Rossi 2021: Intellectual Disability and Brain Creatine Deficit: Phenotyping of the Genetic Mouse Model for GAMT Deficiency",
+      "url": "https://doi.org/10.3390/genes12081201",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Biagiotti 2025: GAMT Deficiency: Clinical Presentation, Treatment, Diagnosis, Animal Models, Preclinical and Clinical Developments",
+      "url": "https://doi.org/10.3390/ijms262311282",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Sung 2026: Reversal of refractory epilepsy in an adult with GAMT deficiency: A case report and comparative literature review",
+      "url": "https://doi.org/10.1002/epi4.70370",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Khaikin 2018: Treatment outcome of twenty-two patients with guanidinoacetate methyltransferase deficiency: An international retrospective cohort study",
+      "url": "https://doi.org/10.1016/j.ejpn.2018.02.007",
+      "kind": "study"
+    },
+    "S10": {
+      "label": "Caspi 2025: Outcomes in Early-Treated Guanidinoacetate Methyltransferase Deficiency: A Sibling Cohort Study",
+      "url": "https://doi.org/10.1212/nxg.0000000000200262",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Guanidinoacetate methyltransferase (GAMT) deficiency is a rare inherited disorder of creatine production. It starves the brain of creatine while a toxic chemical builds up, causing developmental delay, seizures and movement problems.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Guanidinoacetate Methyl Transferase ( GAMT ) deficiency is a rare disease characterized by neurodevelopmental derangements, epilepsy, and movement disorders. The condition arises from the combined effect of postnatal brain creatine (Cr) depletion and guanidinoacetate (GAA) toxicity."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "GAMT deficiency is an autosomal recessive inborn error of creatine synthesis caused by pathogenic variants in the GAMT gene on chromosome 19p13.3. The enzyme normally converts guanidinoacetate (GAA) into creatine. When it is missing, the brain and muscles are depleted of creatine, while GAA accumulates to neurotoxic levels in the blood, urine and cerebrospinal fluid.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Guanidinoacetate (GAA) methyltransferase ( GAMT , EC 2.1.1.2) deficiency (MIM 601240) is a severe inherited disorder of Cr synthesis that results in postnatal neurodevelopmental impairment, developmental and epileptic encephalopathy and movement disorders. The condition is caused by the concurrent effects of prolonged cerebral Cr depletion and the accumulation of neurotoxic GAA."
+        },
+        {
+          "src": "S7",
+          "quote": "The pathogenesis involves a defect in the second enzymatic step of the creatine biosynthesis pathway, wherein the impaired transfer of a methyl group from S‐adenosylmethionine (SAM) to guanidinoacetate (GAA) disrupts creatine synthesis. This leads to the profound depletion of creatine in the brain and muscles, coupled with the accumulation of neurotoxic GAA."
+        },
+        {
+          "src": "S5",
+          "quote": "Guanidinoacetate methyltransferase deficiency (GAMT-D) is one of three cerebral creatine (Cr) deficiency syndromes due to pathogenic variants in the GAMT gene (19p13.3)."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S6",
+          "quote": "Urine GAA levels are approximately 1–30 times higher, plasma GAA levels are 2–20 times higher (with an average of 10 times) and CSF GAA levels are 5–50 times higher than the upper limit of the GAA reference range."
+        }
+      ]
+    },
+    {
+      "text": "Intellectual disability is the clinical hallmark and is present in all affected patients, usually moderate to severe. Epilepsy is the second most frequent feature and can be drug-resistant. Movement disorder, typically extrapyramidal and hyperkinetic, occurs in about half of patients. Speech is profoundly affected; most patients never develop functional speech.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Intellectual disability—the clinical hallmark of GAMT deficiency—is observed in all affected patients and, in most cases, is generally classified within the moderate to severe range (60–90%)."
+        },
+        {
+          "src": "S6",
+          "quote": "Epilepsy is the second most frequent manifestation of GAMT -D, which may be drug-resistant in a minority of cases."
+        },
+        {
+          "src": "S6",
+          "quote": "The third most common feature is movement disorder, occurring in approximately half of patients—typically those with more severe phenotypes. These manifestations are predominantly extrapyramidal and hyperkinetic."
+        },
+        {
+          "src": "S6",
+          "quote": "Language development appears profoundly compromised. Most patients never develop speech or acquire a very limited vocabulary, often producing fewer than 10 words."
+        }
+      ]
+    },
+    {
+      "text": "Biochemical diagnosis relies on high guanidinoacetate and low creatine in plasma and urine. Plasma measurement is generally recommended as the primary approach. Diagnosis is confirmed by finding two pathogenic changes in the GAMT gene. More than 70 pathogenic changes have been reported, and about half are missense changes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The levels of GAA and Cr in body fluids serve as reliable diagnostic markers for GAMT deficiency and should be used as first-line diagnostic tools. Molecular genetic analysis and enzyme activity tests act as confirmatory methods."
+        },
+        {
+          "src": "S6",
+          "quote": "Plasma measurement is generally recommended as the primary approach for diagnosing GAMT deficiency."
+        },
+        {
+          "src": "S6",
+          "quote": "Diagnosis of GAMT -D is established by identifying biallelic pathogenic variants in the GAMT gene. Over 70 pathogenic variants have been reported in affected individuals, with approximately half classified as missense ones."
+        },
+        {
+          "src": "S6",
+          "quote": "Elevated GAA concentrations in plasma, urine and cerebrospinal fluid (CSF) represent the key biochemical hallmark of GAMT - D."
+        },
+        {
+          "src": "S6",
+          "quote": "Cr concentrations in plasma and urine are usually below normal in patients with GAMT deficiency, although in some cases, values may be only slightly decreased or even within the reference range."
+        }
+      ]
+    },
+    {
+      "text": "Treatment aims to restore brain creatine and lower GAA. It consists of creatine supplementation combined with ornithine supplementation and/or an arginine-restricted diet. Sodium benzoate has been used but its effectiveness is debated. Early treatment, ideally before symptoms appear, is crucial for preventing severe neurological damage. Late treatment can still improve seizures and movement but has limited effect on established intellectual disability.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The treatment of GAMT -D aims to restore brain creatine and lower GAA levels. The current metabolic therapy includes creatine supplementation (250–1000 mg/kg per day) combined with either a nutritional approach—such as low arginine intake [Arg 15/mg/kg body weight per day; proteins 1 g/kg body weight per day] and ornithine supplementation [100–800 mg/kg per day]—with or without a pharmacological strategy, including sodium benzoate and sodium phenylbutyrate [100 mg/kg body weight per day], to deplete GAA precursors and inhibit its synthesis."
+        },
+        {
+          "src": "S6",
+          "quote": "The effectiveness of sodium benzoate in depleting glycine and limiting GAA synthesis is debated; some support it use, while others contest it."
+        },
+        {
+          "src": "S5",
+          "quote": "The treatment of GAMT-D, aimed at restoring brain creatine (Cr) (by Cr supplementation) and at preventing GAA accumulation by substrate restriction (by ornithine and sodium benzoate supplementation and arginine restriction), has been proven to be effective in presymptomatic patients, although some doubts have been raised over the usefulness of sodium benzoate supplementation and an arginine-restricted diet. However, the late start of the treatment improves pharmacological control of seizures, but has limited effect in ameliorating the neurological deficits."
+        }
+      ]
+    },
+    {
+      "text": "GAMT deficiency was added to the United States Recommended Uniform Screening Panel in 2023. Newborn screening can identify affected infants before symptoms develop. Sibling cohort studies show that children treated as neonates can have outcomes indistinguishable from healthy controls, while those treated later have worse outcomes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Given the low expected case frequency, the relative simplicity of diagnostic confirmation and the substantial benefits of presymptomatic dietary therapy, GAMT deficiency was added to the United Stated Recommended Uniform Screening Panel (RUSP) in 2023."
+        },
+        {
+          "src": "S6",
+          "quote": "Neonatal screening for GAMT deficiency is technically feasible and highly effective in preventing clinical manifestations. Early diagnosis enables the prompt treatment, significantly improving outcomes and, in many cases, prevents the onset of neurological symptoms."
+        },
+        {
+          "src": "S10",
+          "quote": "Remarkably, in the case group, the outcomes in 2 children treated as neonates were not different from the healthy controls; the outcomes in 2 other children treated since infancy were better compared with those treated after the age of 2 years."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The estimated incidence of GAMT deficiency ranges from 1:2,640,000 to 1:250,000, with a reported incidence of 1:405,655 among newborns in Utah and New York."
+        }
+      ],
+      "value": "1 in 250,000 to 1 in 2,640,000"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Most common symptom",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Intellectual disability—the clinical hallmark of GAMT deficiency—is observed in all affected patients and, in most cases, is generally classified within the moderate to severe range (60–90%)."
+        }
+      ],
+      "value": "Intellectual disability in all patients"
+    },
+    {
+      "text": "Key biochemical marker",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Urine GAA levels are approximately 1–30 times higher, plasma GAA levels are 2–20 times higher (with an average of 10 times) and CSF GAA levels are 5–50 times higher than the upper limit of the GAA reference range."
+        }
+      ],
+      "value": "Elevated guanidinoacetate (GAA)"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "In the first months of life, life-threatening tonic seizures with breathing pauses, or myoclonic seizures, have been reported.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In the first months of life, life-threatening tonic seizures with apnea or myoclonic seizures have been reported"
+        }
+      ],
+      "sign": "Seizures with breathing pauses in a young baby"
+    }
+  ],
+  "how": [
+    {
+      "text": "A harmful change in the GAMT gene stops the body from adding a methyl group to guanidinoacetate. This breaks the process that makes creatine.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The pathogenesis involves a defect in the second enzymatic step of the creatine biosynthesis pathway, wherein the impaired transfer of a methyl group from S‐adenosylmethionine (SAM) to guanidinoacetate (GAA) disrupts creatine synthesis."
+        }
+      ]
+    },
+    {
+      "text": "Without this enzyme, guanidinoacetate (GAA) cannot be converted into creatine, so creatine levels fall in the brain and muscles.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "This leads to the profound depletion of creatine in the brain and muscles, coupled with the accumulation of neurotoxic GAA."
+        }
+      ]
+    },
+    {
+      "text": "At the same time, GAA builds up to high levels in the blood, urine and cerebrospinal fluid.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The biochemical markers of GAMT -D include increased GAA concentration, reduced Cr levels in bodily fluids (urine, plasma and CSF) and the absence of a significant reduction in the Cr peak at H1-MRS."
+        }
+      ]
+    },
+    {
+      "text": "The brain does not get enough creatine. At the same time, too much guanidinoacetate builds up, and this can harm brain cells.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The condition is caused by the concurrent effects of prolonged cerebral Cr depletion and the accumulation of neurotoxic GAA."
+        }
+      ]
+    },
+    {
+      "text": "This combination causes developmental delay, intellectual disability, seizures and movement problems.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Guanidinoacetate Methyl Transferase ( GAMT ) deficiency is a rare disease characterized by neurodevelopmental derangements, epilepsy, and movement disorders."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns: The condition is present from birth but may not be obvious. Newborn screening can detect the condition before any symptoms appear.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Neonatal screening for GAMT deficiency is technically feasible and highly effective in preventing clinical manifestations. Early diagnosis enables the prompt treatment, significantly improving outcomes and, in many cases, prevents the onset of neurological symptoms."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn"
+    },
+    {
+      "text": "3 to 6 months: Febrile seizures may occur in the early phase of the disease. Life-threatening tonic seizures with breathing pauses, or myoclonic seizures, have been reported in the first months of life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Febrile seizures may occur in the early phase of the disease, especially between 3 and 6 months of life, with epilepsy onset rarely delayed."
+        },
+        {
+          "src": "S5",
+          "quote": "In the first months of life, life-threatening tonic seizures with apnea or myoclonic seizures have been reported"
+        }
+      ],
+      "age": "3 to 6 months",
+      "title": "Early infancy"
+    },
+    {
+      "text": "Epilepsy may develop with various seizure types including myoclonic, generalized tonic-clonic, and atonic seizures. Movement disorders usually emerge before 12 years of age.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "in infancy and childhood myoclonic astatic seizures, generalized tonic–clonic seizures, partial seizures with secondary generalization, drop attacks, atypical absences, and staring episodes are more frequent."
+        },
+        {
+          "src": "S5",
+          "quote": "Movement disorder is usually an early feature of GAMT-D, usually emerging before 12 years of age, although a late onset has been reported in a few patients."
+        }
+      ],
+      "age": "Infancy to childhood",
+      "title": "Infancy and childhood"
+    },
+    {
+      "text": "In a review of the medical literature, adults with GAMT deficiency who have not been treated often have a more severe form of the disease than children. This is especially true for hard-to-control epilepsy and movement problems. Movement problems were much more common in adults than in children. In one study, 69.2% of adults (18 out of 26) had movement problems, compared with 33.1% of children (41 out of 124). Seizures may be hard to control. However, starting treatment late can greatly improve seizure control and movement. In one case, starting oral creatine at age 52 led to no seizures, a normal brain wave test, and better movement.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Our literature review indicates that untreated adult patients with GAMT deficiency frequently exhibit a more severe clinical phenotype than pediatric cohorts, particularly characterized by intractable epilepsy and movement disorder."
+        },
+        {
+          "src": "S7",
+          "quote": "In contrast, the prevalence of movement disorders was significantly higher in adults (69.2%, 18/26) than in pediatric patients (33.1%, 41/124) (OR = 4.55, 95% CI: 1.83–11.35, p = 0.0008)."
+        },
+        {
+          "src": "S7",
+          "quote": "Remarkably, initiating oral creatine supplementation at age 52 achieved complete seizure freedom, normalization of the electroencephalogram (EEG), and significant motor function recovery."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Brain MRI may show bilateral pallidal lesions, white matter changes, ventricular enlargement, or cerebral atrophy. Brain magnetic resonance spectroscopy shows an absent or reduced creatine peak.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In most—but not all—patients with movement disorders, bilateral pallidal lesions have been identified on brain magnetic resonance imaging (MRI). These lesions typically appear as hypointense on T1-weighted MRI sequences and hyperintense on T2-weighted images, reflecting underlying tissue abnormalities."
+        },
+        {
+          "src": "S6",
+          "quote": "Additional neuroimaging findings may include white matter alterations in the brainstem and pontine region, ventriculomegaly, cerebral atrophy and basal ganglia lesions."
+        },
+        {
+          "src": "S5",
+          "quote": "The biochemical signature of GAMT-D is the increase in guanidinoacetic acid (GAA) concentration associated with low levels of creatine in bodily fluids (urine, plasma, and cerebrospinal fluid (CSF)) and the absence of (or very low) a creatine peak on proton magnetic resonance spectroscopy (H1-MRS)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Muscle mass and strength are generally preserved, except for hypotonia (low muscle tone). A muscle phenotype is not consistently defined. In one case, asthenia (weakness) was reported, while another patient was described as slim but strong.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "No specific muscular phenotype for GAMT -D has been consistently identified; however, muscle mass and strength are generally preserved, except for hypotonia."
+        },
+        {
+          "src": "S6",
+          "quote": "An isolated case of asthenia and descriptions of patients as slim but physically strong have been reported."
+        }
+      ],
+      "part": "Muscle",
+      "name": "Muscle"
+    },
+    {
+      "text": "Rare reports describe bone changes near the joints. This often affects the knees, legs, and hands. It can cause pain and make it hard to stand or walk short distances without help. These changes may be due to muscle wasting, low bone density, or brittle bones. This could raise the risk of broken bones.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Other studies reported rare cases of bone deformities around the joints, particularly in the knees, legs and hands, leading to pain and difficulty in standing and walking short distances without support. These findings may reflect muscle atrophy, osteopenia or osteoporosis, potentially predisposing affected individuals to an increased risk of fractures."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Bones and joints"
+    },
+    {
+      "text": "Some authors reported mild hearing loss, which seemed to be reversible when treated with creatine supplementation and a restricted diet.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "As for hearing, some authors reported mild hearing loss; however, it seemed to be reversible when treated with Cr supplementation and a restricted diet."
+        }
+      ],
+      "part": "Hearing",
+      "name": "Hearing"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Doctors need to check blood levels of guanidinoacetate and ornithine regularly. These checks help them see if treatment is working and if it is safe.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Management of GAMT deficiency required regular monitoring of plasma GAA and ornithine levels to guide treatment efficacy and safety."
+        }
+      ],
+      "organ": "Blood",
+      "test": "Plasma GAA and ornithine levels",
+      "who": "All treated patients",
+      "start": "At treatment initiation",
+      "repeat": "Regularly (frequency not specified in sources)"
+    },
+    {
+      "text": "Doctors should use blood tests, scans, and physical checks during treatment. This helps to see if the treatment is working.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Biochemical, imaging, and clinical monitoring with treatment should be done to monitor the efficacy of treatment."
+        }
+      ],
+      "organ": "Multiple",
+      "test": "Biochemical, imaging (MRI/MRS), and clinical assessment",
+      "who": "All treated patients",
+      "start": "At treatment initiation",
+      "repeat": "Regularly (frequency not specified in sources)"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The first tests measure guanidinoacetate and creatine in body fluids. A blood test is usually the main way to check for GAMT deficiency. A blood test for guanidinoacetate is very good at finding GAMT deficiency, but a small rise can also happen in arginase deficiency.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The levels of GAA and Cr in body fluids serve as reliable diagnostic markers for GAMT deficiency and should be used as first-line diagnostic tools."
+        },
+        {
+          "src": "S6",
+          "quote": "Plasma measurement is generally recommended as the primary approach for diagnosing GAMT deficiency. However, the combined assessment of GAA in both plasma and urine enhances the robustness and reliability of the diagnostic evaluation."
+        },
+        {
+          "src": "S6",
+          "quote": "GAA is both highly sensitive and specific for GAMT -D, though mild elevations may also occur in arginase deficiency."
+        }
+      ]
+    },
+    {
+      "text": "A brain scan called magnetic resonance spectroscopy can show that the creatine signal is missing or much smaller. This result is strongly linked to GAMT deficiency. It can be done where resources are limited.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In such scenarios or in limited resources sittings, biochemical findings including absent or significantly decreased creatinine peak in the brain is highly associated with GAMT deficiency."
+        },
+        {
+          "src": "S5",
+          "quote": "The biochemical signature of GAMT-D is the increase in guanidinoacetic acid (GAA) concentration associated with low levels of creatine in bodily fluids (urine, plasma, and cerebrospinal fluid (CSF)) and the absence of (or very low) a creatine peak on proton magnetic resonance spectroscopy (H1-MRS)."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test can confirm the diagnosis by finding two faulty copies of the GAMT gene. A test of enzyme activity in certain blood or skin cells is especially helpful when the blood test and genetic test do not match.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Diagnosis of GAMT -D is established by identifying biallelic pathogenic variants in the GAMT gene."
+        },
+        {
+          "src": "S6",
+          "quote": "Enzyme activity testing remains especially useful when biochemical marker levels and molecular genetic results do not match."
+        }
+      ]
+    },
+    {
+      "text": "Newborn screening can find the condition before symptoms start. This is possible. GAMT deficiency was added to the United States Recommended Uniform Screening Panel in 2023.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Neonatal screening for GAMT deficiency is technically feasible and highly effective in preventing clinical manifestations."
+        },
+        {
+          "src": "S6",
+          "quote": "GAMT deficiency was added to the United Stated Recommended Uniform Screening Panel (RUSP) in 2023."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed because its signs are not specific. These can include speech delay, low muscle tone, seizures, and autistic behaviour. In one study, 180 people with severe intellectual disability in institutions were screened. Four were found to have GAMT deficiency. This suggests that many cases remain undiagnosed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the clinical presentation is variable from mild to severe intellectual disability, , with non-specific findings including the presence of speech delay, hypotonia, seizure, autistic behavior, and extrapyramidal features are also reported."
+        },
+        {
+          "src": "S7",
+          "quote": "Araújo et al. previously screened 180 institutionalized residents with severe intellectual disability and identified four individuals with GAMT deficiency. This finding suggests that a substantial proportion of GAMT deficiency likely remains undiagnosed, which can be mitigated with advanced genetic testing."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "GAMT deficiency can cause several types of seizure, including atonic seizures. These features overlap with Lennox-Gastaut syndrome. If an adult has atonic seizures, the diagnosis should be reconsidered. This is especially true for reversible metabolic disorders such as cerebral creatine deficiency.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Given the multiple seizure types, including atonic seizures, GAMT‐DEE should be considered in the differential diagnosis of Lennox–Gastaut syndrome (LGS) or Doose syndrome."
+        },
+        {
+          "src": "S7",
+          "quote": "Our case highlights that the presence of atonic seizures in adulthood should trigger reconsideration of the diagnosis, especially reversible metabolic disorders such as cerebral creatine deficiency, because timely treatment can yield profound clinical improvement."
+        }
+      ],
+      "name": "Lennox-Gastaut syndrome"
+    },
+    {
+      "text": "Mildly raised GAA can also happen in arginase deficiency. So this condition needs to be considered when GAA is high.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "GAA is both highly sensitive and specific for GAMT -D, though mild elevations may also occur in arginase deficiency."
+        }
+      ],
+      "name": "Arginase deficiency"
+    },
+    {
+      "text": "Other cerebral creatine deficiency syndromes: AGAT deficiency and creatine transporter deficiency also cause low creatine. But they show low or normal GAA. This helps tell them apart from GAMT deficiency, where GAA is high.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Interestingly, movement disorders are less frequently reported in patients with creatine transporter deficiency (CTD) or arginine: glycine amidinotransferase (AGAT) deficiency–conditions that also cause creatine deficiency but present with low or normal GAA–implying a link between GAA neurotoxicity and movement disorder pathogenesis."
+        }
+      ],
+      "name": "AGAT deficiency and creatine transporter deficiency"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Creatine supplementation is part of the current metabolic therapy. It aims to restore brain creatine levels. It has been shown to improve seizures, movement problems, and, in young patients or those with milder symptoms, neurodevelopmental issues. In one adult case, starting creatine at age 52 led to complete seizure freedom and significant recovery of motor function. However, creatine alone rarely brings high guanidinoacetate levels back to normal.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The treatment of GAMT -D aims to restore brain creatine and lower GAA levels. The current metabolic therapy includes creatine supplementation (250–1000 mg/kg per day)"
+        },
+        {
+          "src": "S6",
+          "quote": "Nevertheless, the treatment seems effective in improving seizures, movement disorders and, in young patients or those with milder presentation, neurodevelopmental issues."
+        },
+        {
+          "src": "S7",
+          "quote": "Remarkably, initiating oral creatine supplementation at age 52 achieved complete seizure freedom, normalization of the electroencephalogram (EEG), and significant motor function recovery."
+        },
+        {
+          "src": "S7",
+          "quote": "Because creatine monotherapy rarely normalizes elevated GAA, comprehensive management typically incorporates dietary arginine restriction (to reduce substrate availability) and high‐dose L‐ornithine supplementation (to competitively inhibit AGAT), collectively minimizing neurotoxic GAA accumulation."
+        }
+      ],
+      "name": "Creatine",
+      "use": "Restore brain creatine levels",
+      "watch": "Rarely normalizes elevated GAA",
+      "standing": "In use"
+    },
+    {
+      "text": "Ornithine is used to block the activity of AGAT. This reduces the making of guanidinoacetate.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "ornithine supplementation [100–800 mg/kg per day]—with or without a pharmacological strategy, including sodium benzoate and sodium phenylbutyrate [100 mg/kg body weight per day], to deplete GAA precursors and inhibit its synthesis."
+        },
+        {
+          "src": "S7",
+          "quote": "high‐dose L‐ornithine supplementation (to competitively inhibit AGAT), collectively minimizing neurotoxic GAA accumulation."
+        }
+      ],
+      "name": "Ornithine",
+      "use": "Reduce GAA synthesis by competitively inhibiting AGAT",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A diet low in arginine reduces the material available to make guanidinoacetate. Some doubts have been raised about its usefulness.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "low arginine intake [Arg 15/mg/kg body weight per day; proteins 1 g/kg body weight per day]"
+        },
+        {
+          "src": "S5",
+          "quote": "some doubts have been raised over the usefulness of sodium benzoate supplementation and an arginine-restricted diet."
+        },
+        {
+          "src": "S7",
+          "quote": "Because creatine monotherapy rarely normalizes elevated GAA, comprehensive management typically incorporates dietary arginine restriction (to reduce substrate availability) and high‐dose L‐ornithine supplementation (to competitively inhibit AGAT), collectively minimizing neurotoxic GAA accumulation."
+        }
+      ],
+      "name": "Arginine-restricted diet",
+      "use": "Reduce substrate for GAA synthesis",
+      "watch": "Usefulness debated",
+      "standing": "In use"
+    },
+    {
+      "text": "Sodium benzoate has been used to lower glycine and limit the making of GAA. Its effectiveness is debated. Some support its use, while others do not. In one case study, adding sodium benzoate for 17 months did not further improve plasma GAA levels.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The effectiveness of sodium benzoate in depleting glycine and limiting GAA synthesis is debated; some support it use, while others contest it."
+        },
+        {
+          "src": "S3",
+          "quote": "Additional treatment with sodium benzoate for 17 months did not further improve plasma guanidinoacetate levels, which questions the relevance of this therapy."
+        }
+      ],
+      "name": "Sodium benzoate",
+      "use": "Deplete glycine and limit GAA synthesis",
+      "watch": "Effectiveness debated; one case showed no further improvement in GAA levels",
+      "standing": "In use"
+    },
+    {
+      "text": "Sodium phenylbutyrate has been used as a drug strategy to lower GAA precursors and stop its synthesis. This is similar to sodium benzoate.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "a pharmacological strategy, including sodium benzoate and sodium phenylbutyrate [100 mg/kg body weight per day], to deplete GAA precursors and inhibit its synthesis."
+        }
+      ],
+      "name": "Sodium phenylbutyrate",
+      "use": "Deplete GAA precursors and inhibit synthesis",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "GAMT deficiency is passed down in an autosomal recessive way. This means a child needs two copies of the faulty gene, one from each parent, to be affected. Marriages between close relatives are a major risk factor and have been found in many reported cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S4",
+          "quote": "Consanguineous marriages play a major role as a risk factor that has been found in many reported cases."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "In the general population, the chance of being a carrier is estimated at 1 in 372 to 1 in 812.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The carrier frequency in the general population has been estimated at 1:372–1:812."
+        }
+      ],
+      "q": "What are the chances for future children?"
+    },
+    {
+      "text": "In a sibling cohort study, all younger siblings who were diagnosed and treated earlier had distinctly better outcomes compared with their older siblings. Two children treated as neonates had outcomes not different from healthy controls. This highlights the importance of early diagnosis and treatment in families with a known history.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In the case group, all younger, earlier treated siblings had distinctly better outcomes in all ascertained domains compared with their older siblings, including development, cognition, school level, motor skills, coordination, adaptive functioning, behavior, needs or supportive measures, and seizures."
+        },
+        {
+          "src": "S10",
+          "quote": "Remarkably, in the case group, the outcomes in 2 children treated as neonates were not different from the healthy controls"
+        }
+      ],
+      "q": "What does this mean for siblings?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In one case, a patient attended special education classes during primary and secondary school. They also had individual after-school support. In another case, a patient started treatment at 14 months old. At 19, they were doing well in college. They had only mild attention deficit hyperactivity disorder and autism. Outcomes vary widely depending on when treatment starts.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "She attended special education classes throughout elementary and junior high school, supplemented by after-school individualized education programs."
+        },
+        {
+          "src": "S7",
+          "quote": "Lee et al. reported a case treated since 14 months of age who, at 19 years, has only mild ADHD and autism, normal intellect, and is performing well in college."
+        }
+      ],
+      "title": "School and education"
+    },
+    {
+      "text": "Behavioral problems are common with GAMT deficiency. These often include autistic traits, hyperactivity, and aggressive or self-harming actions. In one group of patients, 87.5% had psychiatric or behavioral issues. Aggression was the most common finding.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Behavioral disorder is frequently associated with GAMT deficiency, mainly consisting of autistic features, hyperactivity, and aggressive and self-injurious behavior."
+        },
+        {
+          "src": "S7",
+          "quote": "Other frequent manifestations were movement disorders (86%, 20/23) and psychiatric and behavioral disturbances (87.5%, 21/24). Dystonia was the most frequently observed movement disorder ( n = 11), followed by ataxia ( n = 4), spasticity ( n = 4), and rigidity ( n = 4). Regarding psychiatric symptoms, aggression was the most common finding ( n = 11), followed by autism/autistic features ( n = 5), hyperactivity/attention deficit ( n = 5), and agitation ( n = 4)."
+        }
+      ],
+      "title": "Behavior and mental health"
+    },
+    {
+      "text": "In one adult case, the patient could self-feed with a spoon but could not dress independently and was admitted to a residential care facility at age 18. In another case, after treatment, a patient regained the ability to hold a bowl and eat independently and became ambulatory again.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "For activities of daily living (ADLs), she could self-feed with a spoon but could not use chopsticks or dress independently."
+        },
+        {
+          "src": "S7",
+          "quote": "At age 18, she was admitted to a residential care facility."
+        },
+        {
+          "src": "S7",
+          "quote": "One month later, the patient became completely seizure‐free, successfully rose from her wheelchair to become ambulatory again (Video ), and regained the ability to hold a bowl and eat independently (Video )."
+        }
+      ],
+      "title": "Daily living and independence"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is sodium benzoate effective?",
+      "a": {
+        "text": "Some sources say sodium benzoate can help lower glycine and slow the making of GAA. Others disagree.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "The effectiveness of sodium benzoate in depleting glycine and limiting GAA synthesis is debated; some support it use, while others contest it."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources doubt its value. In one case, giving sodium benzoate for 17 months did not lower plasma GAA levels any further.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Additional treatment with sodium benzoate for 17 months did not further improve plasma guanidinoacetate levels, which questions the relevance of this therapy."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Is there a genotype-phenotype correlation?",
+      "a": {
+        "text": "One study found that people with the most common c.327G>A change had mild to moderate symptoms. People with truncating changes had mild to severe symptoms.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "The phenotype ranged from mild to moderate in patients with the most common c.327G > A variant. The phenotype ranged from mild to severe in patients with truncating variants."
+          }
+        ]
+      },
+      "b": {
+        "text": "The same study concluded that there seems to be no phenotype-genotype correlation. Another study found no significant genotype-phenotype correlation in a larger cohort.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "In our small patient cohort, there seems to be no phenotype-genotype correlation."
+          },
+          {
+            "src": "S7",
+            "quote": "In this largest ( n = 150) analytical cohort, our comparison analysis showed no significant genotype–phenotype correlation in patients with GAMT deficiency, consistent with previous reports."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic variant, and what does it mean for my child's expected course?",
+        "What biochemical tests should we do, and how often should they be repeated?",
+        "Should we consider newborn screening for future pregnancies, and what does that involve?"
+      ]
+    },
+    {
+      "when": "Starting treatment",
+      "qs": [
+        "What is the goal of each part of the treatment (creatine, ornithine, diet)?",
+        "How will we know if the treatment is working, and what signs should we watch for?",
+        "What are the long-term risks of high-dose creatine supplementation?"
+      ]
+    },
+    {
+      "when": "Ongoing care",
+      "qs": [
+        "How often should we have brain imaging and spectroscopy, and what changes would be concerning?",
+        "What support services are available for speech, motor, and behavioral needs?",
+        "How can we prepare for transitions, such as moving from pediatric to adult care?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not know the natural course of this disease. This is because it is very rare. Also, specific treatments now improve symptoms, which makes it hard to see what happens without treatment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, the natural history of the disease is not known, due to its rarity and the initiation of specific treatment that improves clinical features."
+        }
+      ]
+    },
+    {
+      "text": "We do not yet know if the current treatment is safe and effective long-term. The dose of creatine supplements and the target levels for brain creatine and GAA are based on limited personal experiences, not large studies.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Despite promising early data, the long-term safety and effectiveness of the current treatment remain unclear. Additionally, the dosage of Cr supplementation and the target levels for brain Cr and GAA achieved through therapy are based on anecdotal evidence."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear how to prevent harm from GAA. We do not know if GAA levels in the blood and brain must stay within the normal range. Or, a significant drop in levels might be enough.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is not clear if, to prevent the toxicity by GAA, its concentration should be within the physiological range in WT mice in the serum and brain, or if a significant reduction is sufficient."
+        }
+      ]
+    },
+    {
+      "text": "We have not proven a clear link between the genetic changes and the symptoms. This is likely because very few patients have been reported worldwide. Also, the specific mutations are spread widely across the gene.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Thus far, a definitive correlation between genotype and phenotype has not been demonstrated. This is most likely due to the small number of patients reported worldwide and the wide distribution of private mutations across the gene"
+        }
+      ]
+    },
+    {
+      "text": "We do not yet know how low creatine levels and the build-up of GAA affect many brain chemicals, cell shapes, and molecular processes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Nevertheless, the effects of Cr deficiency and GAA accumulation on many neurochemical, morphological, and molecular processes have not yet been explored."
+        }
+      ]
+    }
+  ]
+}

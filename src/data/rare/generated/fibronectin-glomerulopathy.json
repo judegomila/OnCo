@@ -1,0 +1,520 @@
+{
+  "orpha": "84090",
+  "slug": "fibronectin-glomerulopathy",
+  "name": "Fibronectin glomerulopathy",
+  "synonyms": [
+    "GFND",
+    "Glomerulopathy with fibronectin deposits"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:84090",
+      "url": "https://www.orpha.net/en/disease/detail/84090",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Takii 2017: Fibronectin glomerulopathy complicated with persistent cloaca and congenital esophageal atresia: a case report and literature review",
+      "url": "https://doi.org/10.1186/s12882-017-0704-5",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Choi 2024: Fibronectin glomerulopathy in an elderly patient with FN1 gene mutation: a case report and literature review",
+      "url": "https://doi.org/10.1186/s12882-024-03752-2",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Chen 2026: Rapidly progressive pediatric fibronectin glomerulopathy driven by a novel FN1 mutation (p.Thr1917del): implications for early diagnosis and recognition of systemic involvement",
+      "url": "https://doi.org/10.1007/s00467-026-07298-3",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Chen 2025: [Glomerulopathy with fibronectin deposits caused by <i>FN1</i> gene mutation: A familial case report and literature review]",
+      "url": "https://doi.org/10.11817/j.issn.1672-7347.2025.240643",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Fibronectin glomerulopathy is a rare inherited kidney condition in which a protein called fibronectin builds up in the filtering units of the kidneys. It usually causes protein in the urine, blood in the urine, and high blood pressure, and can slowly reduce kidney function over many years.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Fibronectin glomerulopathy is a rare, inherited, autosomal dominant, glomerular disease characterized by proteinuria, microscopic hematuria, hypertension, massive glomerular deposits of fibronectin, and slow progression to end-stage renal failure."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Fibronectin glomerulopathy is a rare autosomal dominant glomerular disease caused by mutations in the FN1 gene. It is characterised by massive deposits of fibronectin in the glomeruli, the filtering units of the kidney. The clinical picture is non-specific and typically includes proteinuria, microscopic haematuria, hypertension, and a slow decline in kidney function.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fibronectin glomerulopathy is a rare, inherited, autosomal dominant, glomerular disease characterized by proteinuria, microscopic hematuria, hypertension, massive glomerular deposits of fibronectin, and slow progression to end-stage renal failure (ESRF)."
+        },
+        {
+          "src": "S3",
+          "quote": "FNG is caused by mutations in the fibronectin 1 gene ( FN1 ) on chromosome 2, and dominant mutations in FN1 reportedly account for 40% of FNG cases."
+        }
+      ]
+    },
+    {
+      "text": "The disease can appear at any age, from early childhood to old age, although it is most often diagnosed between the second and fifth decades of life. Progression to end-stage kidney disease is usually slow, often taking 15 to 20 years from the first symptoms, but the rate of decline varies widely between individuals, even within the same family.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fibronectin glomerulopathy is usually diagnosed between the second and fifth decades of life, but the disease can manifest at any age, with the youngest patient diagnosed at 3 years old and the oldest at 78 years old."
+        },
+        {
+          "src": "S2",
+          "quote": "The disease often progresses to ESRF within 15–20 years from clinical onset."
+        },
+        {
+          "src": "S6",
+          "quote": "The rate of kidney functional decline in FNG shows considerable heterogeneity, as evidenced by variability in outcomes even among family members carrying the same mutation, such as the most common p.Tyr973Cys variant."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis requires a kidney biopsy. Under the microscope, the glomeruli are enlarged with deposits in the centre and along the capillary walls. These deposits do not show the usual immune proteins, but stain strongly for fibronectin. Because the clinical signs are non-specific, the condition is often mistaken for other kidney diseases before the correct diagnosis is made.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis can only be made by renal biopsy, because the clinical features are non-specific."
+        },
+        {
+          "src": "S2",
+          "quote": "Generally, light microscopy shows enlarged glomeruli with minimal hypercellularity, with extensive deposits in the mesangium and subendothelial spaces."
+        },
+        {
+          "src": "S2",
+          "quote": "The deposits in fibronectin glomerulopathy are non-immunoreactive by routine immunofluorescence microscopy, and an accurate diagnosis is accomplished by immunofluorescent staining for fibronectin."
+        },
+        {
+          "src": "S6",
+          "quote": "It is noteworthy that numerous reported cases, including the present one, were initially misdiagnosed as MPGN."
+        }
+      ]
+    },
+    {
+      "text": "There is no disease-specific treatment. Management is supportive, focusing on controlling blood pressure and reducing protein in the urine, usually with medicines that block the renin-angiotensin system. Steroid therapy has been tried but its benefit is uncertain. For people whose kidneys fail, dialysis or kidney transplantation is needed, although the disease can recur in a transplanted kidney.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Strategies for FNG treatment have not yet been established. Conservative treatment is generally applied, including blood pressure control and administration of angiotensin-converting enzyme inhibitors and angiotensin II receptor blockers (ARB)."
+        },
+        {
+          "src": "S3",
+          "quote": "Steroid therapy has been tested, but its effectiveness is controversial."
+        },
+        {
+          "src": "S6",
+          "quote": "For patients progressing to kidney failure, kidney replacement therapy via dialysis or transplantation is required."
+        },
+        {
+          "src": "S6",
+          "quote": "Notably, disease recurrence after kidney transplantation was reported in 25.00% (4/16) of cases, associated with variants c.2918A > G, c.5921 T > C, and c.5773 T > A."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "The main gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: FN1."
+        }
+      ],
+      "value": "FN1"
+    },
+    {
+      "text": "A common early sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Proteinuria: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Protein in urine"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the FN1 gene means the body makes a fibronectin protein that does not fold properly.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "These variants induce conformational changes in fibronectin, leading to its abnormal accumulation and deposition within glomeruli."
+        }
+      ]
+    },
+    {
+      "text": "The abnormal fibronectin builds up in large amounts in the centre of the glomeruli and along the capillary walls.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Generally, light microscopy shows enlarged glomeruli with minimal hypercellularity, with extensive deposits in the mesangium and subendothelial spaces."
+        }
+      ]
+    },
+    {
+      "text": "The deposits damage the filtering units, so protein and small amounts of blood leak into the urine, and the kidneys slowly lose their ability to filter blood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Common clinical features are mild to nephrotic range proteinuria, microscopic hematuria, hypertension, and deterioration of renal function."
+        }
+      ]
+    },
+    {
+      "text": "Over many years, the damage can lead to a steady fall in kidney function, and in some people to kidney failure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disease often progresses to ESRF within 15–20 years from clinical onset."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can appear at any age. The youngest person diagnosed was 3 years old, and the oldest was 78.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fibronectin glomerulopathy is usually diagnosed between the second and fifth decades of life, but the disease can manifest at any age, with the youngest patient diagnosed at 3 years old and the oldest at 78 years old."
+        }
+      ],
+      "age": "Any age",
+      "title": "Any age"
+    },
+    {
+      "text": "In childhood, the first signs are often mild, such as swelling or findings found on a routine test. Kidney function is usually normal at the start.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The primary presenting symptom was edema or incidental findings on routine examination."
+        },
+        {
+          "src": "S6",
+          "quote": "Most patients exhibit normal kidney function at diagnosis, with progression to kidney failure typically occurring 15–20 years after clinical manifestation."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In older people, the condition can still be diagnosed, though it is less common. Most of those patients have progressed to end-stage kidney disease requiring dialysis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FNG manifests across various age groups, but few cases have been reported in patients over 65 years of age, and most of those patients have progressed to ESKD requiring dialysis"
+        }
+      ],
+      "age": "Over 65",
+      "title": "Older age"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main part affected. Protein and blood leak into the urine, and kidney function can fall slowly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Common clinical features are mild to nephrotic range proteinuria, microscopic hematuria, hypertension, and deterioration of renal function."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "High blood pressure is a common feature. There are also reports of bleeding in the brain, and of fibronectin building up in the walls of blood vessels outside the kidney.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypertension: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebral hemorrhage: Occasional (29-5%)."
+        },
+        {
+          "src": "S6",
+          "quote": "The 2021 report by Hara et al. provided the first description of FN deposits in extra-kidney vascular walls of patients with FNG."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Blood vessels"
+    },
+    {
+      "text": "Stomach lining: In one child, a biopsy of the stomach lining showed extra fibronectin in the tissue, suggesting the condition may affect more than just the kidneys.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Gastric mucosal immunohistochemistry revealed specific fibronectin deposition within the extracellular matrix, indicating systemic involvement."
+        }
+      ],
+      "part": "Stomach",
+      "name": "Stomach"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A kidney biopsy is the only way to make the diagnosis, because the symptoms are not specific to this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis can only be made by renal biopsy, because the clinical features are non-specific."
+        }
+      ]
+    },
+    {
+      "text": "On the biopsy, the glomeruli look enlarged with deposits in the centre. The deposits stain positive for fibronectin but negative for the usual immune proteins. Electron microscopy shows fine thread-like deposits.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Generally, light microscopy shows enlarged glomeruli with minimal hypercellularity, with extensive deposits in the mesangium and subendothelial spaces."
+        },
+        {
+          "src": "S2",
+          "quote": "The deposits in fibronectin glomerulopathy are non-immunoreactive by routine immunofluorescence microscopy, and an accurate diagnosis is accomplished by immunofluorescent staining for fibronectin."
+        },
+        {
+          "src": "S2",
+          "quote": "Electron microscopy shows finely granular or fibrillary mesangial and subendothelial electron-dense deposits, with granular deposits revealing a fibrillary substructure at higher magnifications, with randomly arranged fibrils 12–14 nm wide."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing for the FN1 gene can support the diagnosis, but not everyone with the condition has a known mutation. Some people have no detectable change in the gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, some genetically tested cases have not displayed any previously identified gene mutation."
+        },
+        {
+          "src": "S2",
+          "quote": "This finding was in line with a previous report suggesting that some patients with fibronectin glomerulopathy showed no causative gene mutations in FN1."
+        }
+      ]
+    },
+    {
+      "text": "Doctors often do not spot this condition at first. It has been wrongly called other kidney problems, including a type of glomerulonephritis, IgA nephropathy, lupus nephritis, and Alport syndrome.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is noteworthy that numerous reported cases, including the present one, were initially misdiagnosed as MPGN."
+        },
+        {
+          "src": "S6",
+          "quote": "Other documented diagnostic misinterpretations include IgA nephropathy, lupus nephritis, Alport syndrome, and thin basement membrane nephropathy."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for membranoproliferative glomerulonephritis, a type of kidney inflammation, because the biopsy looks similar.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is noteworthy that numerous reported cases, including the present one, were initially misdiagnosed as MPGN."
+        },
+        {
+          "src": "S6",
+          "quote": "The light microscopic features of FNG show close resemblance to those of immune-complex-mediated glomerulonephritis, underscoring the importance of careful differential diagnosis."
+        }
+      ],
+      "name": "Membranoproliferative glomerulonephritis"
+    },
+    {
+      "text": "It can also be mistaken for IgA nephropathy, lupus nephritis, Alport syndrome, and thin basement membrane disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Other documented diagnostic misinterpretations include IgA nephropathy, lupus nephritis, Alport syndrome, and thin basement membrane nephropathy."
+        }
+      ],
+      "name": "Other kidney conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Steroid medicines, such as prednisolone, have been tried. In some people they reduced protein in the urine, but in others they had no clear effect. The benefit is uncertain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Steroid therapy has been tested, but its effectiveness is controversial. Prednisolone treatment decreased proteinuria in some patients, but did not yield a clear treatment response in other patients."
+        }
+      ],
+      "name": "Steroids",
+      "use": "To try to reduce protein in the urine",
+      "watch": "Effect is uncertain; works in some people but not others.",
+      "standing": "In trials"
+    },
+    {
+      "text": "For people whose kidneys fail, dialysis or a kidney transplant is needed. However, the disease can come back in the transplanted kidney. In a review of 16 transplanted patients, 4 had a recurrence, and the time before it came back varied from 7 months to 12 years.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "For patients progressing to kidney failure, kidney replacement therapy via dialysis or transplantation is required."
+        },
+        {
+          "src": "S6",
+          "quote": "Notably, disease recurrence after kidney transplantation was reported in 25.00% (4/16) of cases, associated with variants c.2918A > G, c.5921 T > C, and c.5773 T > A."
+        },
+        {
+          "src": "S6",
+          "quote": "Histologically confirmed recurrence occurred between 7 months and 12 years post-transplant, whereas proteinuria emerged significantly earlier."
+        }
+      ],
+      "name": "Dialysis and kidney transplant",
+      "use": "For kidney failure",
+      "watch": "The disease can recur in the transplanted kidney.",
+      "standing": "In use"
+    },
+    {
+      "text": "ACE inhibitors are used to control blood pressure and reduce protein in the urine in people with fibronectin glomerulopathy. In a review of 56 cases, 30.36% of patients used ACE inhibitors and/or angiotensin II receptor blockers.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "在治疗方面，30.36%(17/56)的患者使用了血管紧张素转化酶抑制剂(angiotensin converting enzyme inhibitors，ACEI)和/或血管紧张素II受体拮抗剂(angiotensin receptor blocker，ARB)类药物来控制血压和减少尿蛋白"
+        }
+      ],
+      "name": "ACE inhibitors",
+      "use": "Control blood pressure and reduce protein in the urine",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In a review of 56 cases, 30.36% of patients used angiotensin converting enzyme inhibitors and/or angiotensin II receptor blockers to control blood pressure and reduce proteinuria.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "在治疗方面，30.36%(17/56)的患者使用了血管紧张素转化酶抑制剂(angiotensin converting enzyme inhibitors，ACEI)和/或血管紧张素II受体拮抗剂(angiotensin receptor blocker，ARB)类药物来控制血压和减少尿蛋白"
+        }
+      ],
+      "name": "ACEI and/or ARBs",
+      "use": "Control blood pressure and reduce proteinuria",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant way. This means one copy of the changed gene is enough to cause the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "Inheritance"
+    },
+    {
+      "text": "Not everyone who has the gene change will show symptoms, and the severity can vary a lot even within the same family. One person may have kidney failure while another with the same change has no problems at all.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Furthermore, even in cases with a family history, the clinical courses were found to vary within families. For example, one patient progressed to ESRF, while another presented with no urine abnormalities."
+        },
+        {
+          "src": "S2",
+          "quote": "Ohtsubo et al. reported that some patients with FN1 mutation were asymptomatic, and suggested that this genetic abnormality did not necessarily cause a phenotypic abnormality."
+        }
+      ],
+      "q": "Variability in families"
+    },
+    {
+      "text": "Some cases appear to be new, meaning the gene change was not present in either parent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Castelletti et al. also reported a patient with fibronectin glomerulopathy and a genetic mutation, though the same mutation was not found in his family members, suggesting that it was a de novo mutation."
+        }
+      ],
+      "q": "New mutations"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What does the kidney biopsy show, and how do we know it is fibronectin glomerulopathy and not another condition?",
+        "Has the FN1 gene been tested, and if so, what was the result?",
+        "What are the chances that other family members are affected, and should they be tested?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What is the goal of the blood pressure medicine, and how often should I check my blood pressure at home?",
+        "Are there any signs that the kidneys are getting worse that I should watch for?",
+        "What diet changes would help protect the kidneys?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "How often should we have kidney function tests and urine checks?",
+        "If the kidneys do fail, what are the options, and what is the chance of the disease coming back in a transplanted kidney?",
+        "Is there any research or clinical trial that might be relevant for us?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact way the gene change leads to the build-up of fibronectin is not fully understood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Because the incident of fibronectin glomerulopathy is extremely low, the pathophysiology, genetic abnormalities, epidemiology, and mechanisms remain to be elucidated."
+        }
+      ]
+    },
+    {
+      "text": "Why some people with the gene change have no symptoms while others have severe disease is not known.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "这种发病年龄及严重程度的家族内差异提示， FN1 基因突变可能是疾病发生的核心致病因素，但不同的临床表现可能与其他尚未发现的基因突变或环境因素共同作用有关，该机制仍需进一步研究。"
+        }
+      ]
+    },
+    {
+      "text": "There is no proven treatment that stops the disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Currently, no disease-specific therapy exists for FNG."
+        }
+      ]
+    }
+  ]
+}

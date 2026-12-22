@@ -1,0 +1,495 @@
+{
+  "orpha": "190",
+  "slug": "coats-disease",
+  "name": "Coats disease",
+  "synonyms": [
+    "Congenital retinal telangiectasia",
+    "Leber miliary aneurysm"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:190",
+      "url": "https://www.orpha.net/en/disease/detail/190",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Shields 2001: Classification and management of Coats disease: the 2000 Proctor Lecture",
+      "url": "https://doi.org/10.1016/s0002-9394(01)00896-0",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Sen 2019: Coats disease: An overview of classification, management and outcomes",
+      "url": "https://doi.org/10.4103/ijo.ijo_841_19",
+      "kind": "guideline"
+    },
+    "S17": {
+      "label": "Helmi 2022: Clinicopathological Correlations in Enucleated Globes of Late-Stage Coats Disease with a Review of the Literature",
+      "url": "https://doi.org/10.1007/s44197-022-00068-y",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Coats disease is a non-inherited eye condition where abnormal, leaky blood vessels in the retina cause fluid and fatty deposits to build up. It usually affects one eye in young boys and can lead to retinal detachment.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Coats disease is an idiopathic retinal vascular disorder with retinal telangiectasia with intraretinal and/or subretinal exudation without appreciable retinal or vitreal traction. The condition is sporadic with no associated systemic abnormalities. Unilateral involvement in young males is the typical presentation with most cases being diagnosed in the first and second decade of life."
+      },
+      {
+        "src": "S3",
+        "quote": "Exudation of lipids from these vessels is responsible for retinal detachment, retinal thickening, and retinal cyst formation."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Coats disease is a sporadic, non-hereditary retinal vascular disorder characterized by telangiectasia and exudation. It is unilateral in 95-100% of cases. The underlying pathology involves the breakdown of the blood-retinal barrier and abnormal pericytes, leading to vessel bulging.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Using strict definition of Coats disease, this condition is sporadic and nonhereditary with no associated systemic abnormalities or racial predilection."
+        },
+        {
+          "src": "S3",
+          "quote": "Coats disease is typically unilateral (95--100%). True cases of bilateral Coats disease are rare, with the other eye being asymptomatic and showing subtle peripheral telangiectatic vessels."
+        },
+        {
+          "src": "S3",
+          "quote": "First is the breakdown of blood retinal barrier due to changes at the endothelial level of the retinal vasculature. Plasma leaks into the vessel wall resulting in thickening and “sausage-like” shape of vessels. The second is the presence of abnormal pericytes, which along with the damaged endothelium causes bulging of the vessels and the characteristic telangiectasia."
+        },
+        {
+          "src": "S3",
+          "quote": "Coats disease is an idiopathic retinal vascular disorder with retinal telangiectasia with intraretinal and/or subretinal exudation without appreciable retinal or vitreal traction."
+        }
+      ]
+    },
+    {
+      "text": "The disease is classified into five stages based on severity. Stage 1 involves telangiectasia only, while stage 5 represents advanced end-stage disease. The stage at presentation is associated with visual outcome, with stages 4 and 5 having a poor prognosis. Stage 4 has a high risk of requiring enucleation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Coats disease was classified into stage 1, telangiectasia only; stage 2, telangiectasia and exudation (2A, extrafoveal exudation; 2B, foveal exudation) stage 3, exudative retinal detachment (3A, subtotal; 3B, total); stage 4, total detachment and secondary glaucoma; and stage 5, advanced end-stage disease."
+        },
+        {
+          "src": "S2",
+          "quote": "Poor visual outcome (20/200 or worse) was found in 0% of eyes with stage 1, 53% with stage 2, 74% with stage 3, and 100% of stages 4 and 5 Coats disease."
+        },
+        {
+          "src": "S2",
+          "quote": "Enucleation was ultimately necessary in 0% of stages 1 and 2, 7% of stage 3, 78% of stage 4, and 0% of stage 5 disease."
+        }
+      ]
+    },
+    {
+      "text": "Management has shifted from enucleation to conservative approaches using laser photocoagulation, cryotherapy, and surgery. Anti-VEGF agents are now used as an adjuvant treatment. In the 2010s, complete resolution of the disease was seen in 73% of cases, compared to 58% in the 1970s, with a significant decrease in the rate of enucleation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Over the years, we have shifted from enucleation to a more conservative approach for the treatment of Coats disease with laser photocoagulation, cryotherapy and surgery for retinal detachment achieving good outcomes. The anti-VEGF agents have come into the scene as important form of adjuvant treatment along with the traditional management options."
+        },
+        {
+          "src": "S3",
+          "quote": "shows the change in trend of management and outcomes over five decades. Fewer eyes are now managed by observation or enucleation. Overall, more eyes have complete resolution of disease with greater globe salvage in 2010s. Table 5 Changing trends in the treatment and outcome of Coats disease over the years Treatment and outcome 1970s 1980s 1990s 2000s 2010s P Observation 39% 21% 33% 21% 11% 0.002 Total number of treatments 2.9 2.0 1.8 3.6 4.5 0.001 Laser photocoagulation 55% 33% 38% 40% 72% <0.001 Intravitreal AntiVEGF 0% 4% 2% 13% 18% 0.003 Primary enucleation 11% 16% 3% 4% 1% 0.001 Complete resolution 58% 45% 37% 55% 73% 0.002 Complete subretinal fluid resolution 64% 59% 38% 58% 72% 0.01 Primary or secondary enucleation 17% 27% 14% 13% 6% 0.04"
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be challenging because the condition can resemble retinoblastoma, a serious eye cancer. About half of cases are initially misdiagnosed. Key differentiating features include the yellow-orange hue of the pupil (xanthocoria) in Coats disease versus the grey-white appearance in retinoblastoma.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "About half of the cases of Coats disease are initially diagnosed as a different pathology, mostly retinoblastoma."
+        },
+        {
+          "src": "S3",
+          "quote": "Leukocoria in Coats disease is because of exudative retinal detachment. This may reach up to the posterior capsule of lens and has a bright yellow or yellow--orange hue (xanthocoria) with characteristic overlying dilated blood vessel. This is different from the grey--white appearance at the pupil (leukocoria) in a case of retinoblastoma."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, United Kingdom: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Who it affects",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Unilateral involvement in young males is the typical presentation with most cases being diagnosed in the first and second decade of life."
+        }
+      ],
+      "value": "Young males"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Using strict definition of Coats disease, this condition is sporadic and nonhereditary with no associated systemic abnormalities or racial predilection."
+        }
+      ],
+      "value": "Not inherited"
+    },
+    {
+      "text": "Risk to vision",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Exudation of lipids from these vessels is responsible for retinal detachment, retinal thickening, and retinal cyst formation."
+        }
+      ],
+      "value": "Retinal detachment"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Abnormal changes in the lining of the retinal blood vessels cause the blood-retinal barrier to break down.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "First is the breakdown of blood retinal barrier due to changes at the endothelial level of the retinal vasculature."
+        }
+      ]
+    },
+    {
+      "text": "Plasma leaks into the vessel walls, making them thick and 'sausage-like', while abnormal supporting cells cause the vessels to bulge (telangiectasia).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Plasma leaks into the vessel wall resulting in thickening and “sausage-like” shape of vessels. The second is the presence of abnormal pericytes, which along with the damaged endothelium causes bulging of the vessels and the characteristic telangiectasia."
+        }
+      ]
+    },
+    {
+      "text": "The damaged vessels leak lipids (fats), which is responsible for retinal detachment, retinal thickening, and retinal cyst formation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Exudation of lipids from these vessels is responsible for retinal detachment, retinal thickening, and retinal cyst formation."
+        }
+      ]
+    },
+    {
+      "text": "The buildup of fat can cause the retina to lift away from the back of the eye (retinal detachment).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Exudation of lipids from these vessels is responsible for retinal detachment, retinal thickening, and retinal cyst formation."
+        }
+      ]
+    },
+    {
+      "text": "Patients can have neovascular glaucoma with iris and angle neovascularization.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients can have neovascular glaucoma with iris and angle neovascularization."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Most cases are diagnosed in the first or second decade of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Unilateral involvement in young males is the typical presentation with most cases being diagnosed in the first and second decade of life."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The retina (the light-sensitive layer at the back of the eye) develops abnormal, leaky blood vessels. This leads to fluid and fatty deposits (exudates) building up in and behind the retina.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Coats disease is an idiopathic retinal vascular disorder with retinal telangiectasia with intraretinal and/or subretinal exudation without appreciable retinal or vitreal traction."
+        }
+      ],
+      "part": "Retina",
+      "name": "Retina"
+    },
+    {
+      "text": "The front of the eye can be affected, leading to a cloudy cornea, a shallow space in front of the lens, and the growth of new blood vessels on the iris (the colored part of the eye).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite this being primarily a retinal vascular abnormality, anterior segment findings can be noted including corneal edema, megalocornea, shallow anterior chamber, anterior chamber cholesterolosis, neovascularization of iris and resultant iris heterochromia, and cataract."
+        }
+      ],
+      "part": "Anterior segment",
+      "name": "Anterior segment"
+    },
+    {
+      "text": "The lens can become cloudy (cataract), and the pressure inside the eye can rise (glaucoma).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Glaucoma: Frequent (79-30%). Cataract: Occasional (29-5%)."
+        }
+      ],
+      "part": "Lens",
+      "name": "Lens"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Long-term follow-up is recommended even after the disease has completely resolved, as it can recur in 3-7% of cases over 10 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Recurrence of Coats disease has been observed in approximately 3--7% of cases over 10 years. Long term follow-up of these patients is thus recommended even after complete resolution."
+        }
+      ],
+      "organ": "Eye",
+      "test": "Ophthalmologic examination",
+      "who": "People with Coats disease",
+      "start": "After treatment",
+      "repeat": "Long-term"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The gold standard for diagnosis is an examination of the back of the eye (fundus) using a special lens (indirect ophthalmoscopy).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The gold standard for diagnosis of Coats disease is examination of the fundus by indirect ophthalmoscopy."
+        }
+      ]
+    },
+    {
+      "text": "Ultrasound is helpful in differentiating Coats disease from other conditions. In Coats disease, the fluid behind the retina is clear, and a solid mass with orbital shadowing is almost never seen.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "On ultrasound, linear echo indicating retinal detachment can be seen in advanced cases. The subretinal fluid in Coats is acoustically clear but medium reflective vitreous echoes can be there. These are because of diffuse subretinal cholesterolosis and should not be misread as calcification, which are dense echoes on A scan. A solid mass with orbital shadowing is almost never seen in Coats."
+        }
+      ]
+    },
+    {
+      "text": "Fluorescein angiography (a test where a dye is injected to take photos of the blood vessels) shows leakage from the abnormal vessels and areas where the capillaries are not working (nonperfusion).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fluorescein angiography shows hyperfluorescence of the retinal telangiectasia in the venous phase, areas of capillary dropouts, early hypofluorescence in the areas of retinal exudation with late staining and late leakage from the abnormal vessels, macular edema and neovascularization of disc retina and iris."
+        }
+      ]
+    },
+    {
+      "text": "About half of cases are initially misdiagnosed, most often as retinoblastoma.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "About half of the cases of Coats disease are initially diagnosed as a different pathology, mostly retinoblastoma."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Retinoblastoma is the most important condition to rule out. In Coats disease, the pupil has a yellow-orange hue (xanthocoria), while in retinoblastoma it is grey-white (leukocoria).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most important differential is retinoblastoma with serious clinical implications."
+        },
+        {
+          "src": "S3",
+          "quote": "Leukocoria in Coats disease is because of exudative retinal detachment. This may reach up to the posterior capsule of lens and has a bright yellow or yellow--orange hue (xanthocoria) with characteristic overlying dilated blood vessel. This is different from the grey--white appearance at the pupil (leukocoria) in a case of retinoblastoma."
+        }
+      ],
+      "name": "Retinoblastoma"
+    },
+    {
+      "text": "Other conditions that can look like Coats disease include retinopathy of prematurity, familial exudative retinopathy, and Norrie disease. These can be distinguished by the absence of a history of prematurity or family history in Coats disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There is no history of prematurity or family history and vitreoretinal and retinal drag are not seen except in rare, untreated cases. This helps in differentiating Coats from other exudative retinopathies in children like retinopathy of prematurity, familial exudative retinopathy, and Norrie disease."
+        }
+      ],
+      "name": "Other exudative retinopathies"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Laser photocoagulation is used to destroy the abnormal blood vessels. It is indicated for early stages of the disease (stage 1-3a) with exudation but no or shallow retinal detachment. It often requires multiple sessions over several months.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Laser photocoagulation is indicated in early Coats (stage 1--3a) with exudation but no or shallow retinal detachment. Argon laser cauterizes the vessels, although complete ablation requires multiple sittings of laser. There should be a gap of at least 3 months between two sessions of laser as resolution of exudation occurs slowly."
+        }
+      ],
+      "name": "Laser photocoagulation",
+      "use": "To destroy abnormal blood vessels in early stages",
+      "watch": "Requires multiple sessions; resolution of exudation is slow",
+      "standing": "In use"
+    },
+    {
+      "text": "Cryotherapy uses a freezing probe to treat the abnormal vessels. It is used for peripheral lesions and when the retina is detached but the vessels can still be reached. It can cause a temporary increase in fluid and detachment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Retinal detachment where laser cannot work but approximation of cryoprobe to the telangiectatic vessels is still possible with scleral indentation can be treated with double freeze--thaw cryotherapy. Peripheral lesions, stage 3A and 3B are all amenable to cryotherapy. Cryotherapy also requires multiple sittings and can cause a transient increase in subretinal exudation and retinal detachment (ablatio fugax)."
+        }
+      ],
+      "name": "Cryotherapy",
+      "use": "To treat abnormal vessels when laser cannot be used",
+      "watch": "Can cause a temporary increase in fluid and detachment",
+      "standing": "In use"
+    },
+    {
+      "text": "Vitreoretinal surgery, sometimes with silicone oil or gas, is used for advanced cases with extensive retinal detachment. The goal is to reattach the retina and treat the abnormal vessels at the same time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In advanced cases, stage 3 with extensive retinal detachment and some cases of stage 4, vitreoretinal surgery with silicone oil or intravitreal gas injection can be attempted if there is reasonable chance of reattaching the retina. Simultaneous laser photocoagulation or cryotherapy to the abnormal vasculature after the retina is attached creates a chorioretinal scar."
+        }
+      ],
+      "name": "Vitreoretinal surgery",
+      "use": "To reattach the retina in advanced cases",
+      "watch": "Only attempted if there is a reasonable chance of success",
+      "standing": "In use"
+    },
+    {
+      "text": "Anti-VEGF injections are used as an adjuvant treatment. They help reduce fluid and exudates and can improve vision, but they do not treat the underlying cause of the disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Anti-VEGF are the newest additions to the armamentarium for management of Coats. At present, there are only limited case reports and small case series highlighting the utility of these agents as adjunctive treatment modality along with the traditional treatment options. They lead to the regression of abnormal vessels, resolution of macular edema, and exudation and stabilization or improvement of vision. But it is important to remember that even though VEGF levels are increased in Coats disease, they are not involved in the pathogenesis. Therefore, these agents can only aid in the management but not treat the underlying condition."
+        }
+      ],
+      "name": "Anti-VEGF injections",
+      "use": "To reduce fluid and exudates as an adjuvant treatment",
+      "watch": "Does not treat the underlying condition; limited evidence from small studies",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravitreal triamcinolone (a steroid) can be used as an adjuvant therapy to reduce the thickness of the retina and resolve exudates. However, it can cause cataracts and glaucoma.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Intravitreal triamcinolone is useful as an adjuvant therapy. It causes a decrease in the central retinal thickness with resolution of exudates with subsequent improvement in visual acuity. However, complications like cataract and glaucoma are well known with the use of steroids."
+        }
+      ],
+      "name": "Intravitreal triamcinolone",
+      "use": "To reduce retinal thickness and resolve exudates",
+      "watch": "Can cause cataracts and glaucoma",
+      "standing": "In use"
+    },
+    {
+      "text": "Enucleation (removal of the eye) is the treatment for a painful, blind eye in advanced stages. It is also performed if retinoblastoma cannot be ruled out.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A painful blind eye is best treated with enucleation. In stage 3B or 5, with blind eye and the absence of pain, mere observation is recommended."
+        },
+        {
+          "src": "S17",
+          "quote": "The main indications for enucleation of an affected eye with Coats disease are painful eye due to secondary glaucoma and when the diagnosis of retinoblastoma cannot be ruled out."
+        }
+      ],
+      "name": "Enucleation",
+      "use": "To relieve pain in a blind eye or to rule out retinoblastoma",
+      "watch": "The eye is removed",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Coats disease is sporadic and non-hereditary. This means it is not passed down from parents to children.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Using strict definition of Coats disease, this condition is sporadic and nonhereditary with no associated systemic abnormalities or racial predilection."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with Coats disease need long-term follow-up, even after the disease has resolved, because it can come back.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Recurrence of Coats disease has been observed in approximately 3--7% of cases over 10 years. Long term follow-up of these patients is thus recommended even after complete resolution."
+        }
+      ],
+      "title": "Follow-up"
+    },
+    {
+      "text": "The condition is usually unilateral, meaning only one eye is affected. The other eye is typically asymptomatic, though it may show subtle signs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Coats disease is typically unilateral (95--100%). True cases of bilateral Coats disease are rare, with the other eye being asymptomatic and showing subtle peripheral telangiectatic vessels."
+        }
+      ],
+      "title": "Other eye"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What stage is my child's Coats disease, and what does that mean for their vision?",
+        "How will we be sure this is not retinoblastoma?",
+        "What are the signs we should watch for at home that mean we need to come back sooner?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the goals of the treatment, and how will we know if it is working?",
+        "What are the possible side effects of the laser or injections?",
+        "How many more sessions will my child need, and how far apart will they be?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "How often will my child need to see the eye specialist after treatment is finished?",
+        "What are the chances of the disease coming back?",
+        "Are there any activities my child should avoid to protect their eye?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of Coats disease is not known. It is described as 'idiopathic', which means the cause is unknown.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Coats disease is an idiopathic retinal vascular disorder with retinal telangiectasia with intraretinal and/or subretinal exudation without appreciable retinal or vitreal traction."
+        }
+      ]
+    },
+    {
+      "text": "It is not fully understood why the condition affects males more often than females, or why it is usually only in one eye.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Male predominance and unilaterality are consistent features in the literature with no specific explanation."
+        }
+      ]
+    }
+  ]
+}

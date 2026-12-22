@@ -1,0 +1,643 @@
+{
+  "orpha": "280062",
+  "slug": "calciphylaxis",
+  "name": "Calciphylaxis",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:280062",
+      "url": "https://www.orpha.net/en/disease/detail/280062",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Roe 1994: Calciphylaxis: early recognition and management",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8304650/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Polizzotto 2006: Symptomatic management of calciphylaxis: a case series and review of the literature",
+      "url": "https://doi.org/10.1016/j.jpainsymman.2006.03.009",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Kodumudi 2020: Management of Cutaneous Calciphylaxis",
+      "url": "https://doi.org/10.1007/s12325-020-01504-w",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Seethapathy 2019: Calciphylaxis: Approach to Diagnosis and Management",
+      "url": "https://doi.org/10.1053/j.ackd.2019.09.005",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Seethapathy 2019: Review: update on the management of calciphylaxis",
+      "url": "https://doi.org/10.1093/qjmed/hcy234",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Peng 2018: Systematic review of sodium thiosulfate in treating calciphylaxis in chronic kidney disease patients",
+      "url": "https://doi.org/10.1111/nep.13081",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Jeong 2016: Calciphylaxis: Controversies in Pathogenesis, Diagnosis and Treatment",
+      "url": "https://doi.org/10.1016/j.amjms.2015.11.015",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Yu 2017: Warfarin-Associated Nonuremic Calciphylaxis",
+      "url": "https://doi.org/10.1001/jamadermatol.2016.4821",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Gallo 2023: Calciphylaxis and Kidney Disease: A Review",
+      "url": "https://doi.org/10.1053/j.ajkd.2022.06.011",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Wen 2023: Intravenous Sodium Thiosulphate for Calciphylaxis of Chronic Kidney Disease: A Systematic Review and Meta-analysis",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2023.10068",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "García-Lozano 2018: An Update on Calciphylaxis",
+      "url": "https://doi.org/10.1007/s40257-018-0361-x",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Weenig 2007: Calciphylaxis: natural history, risk factor analysis, and outcome",
+      "url": "https://doi.org/10.1016/j.jaad.2006.08.065",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Brandenburg 2017: Calcific uraemic arteriolopathy (calciphylaxis): data from a large nationwide registry",
+      "url": "https://doi.org/10.1093/ndt/gfv438",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Riemer 2017: Underreported use of palliative care and patient-reported outcome measures to address reduced quality of life in patients with calciphylaxis: a systematic review",
+      "url": "https://doi.org/10.1111/bjd.15702",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "Lehman 2018: Evaluating the validity of subclassifying warfarin-associated nonuremic calciphylaxis: a retrospective cohort study",
+      "url": "https://doi.org/10.1111/ijd.13884",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Calciphylaxis is a rare, serious condition where calcium builds up in the small blood vessels of the skin and fat, causing skin ulceration and tissue necrosis. It most often affects people with advanced kidney disease on dialysis, but can also occur in people with normal kidney function.",
+    "evidence": [
+      {
+        "src": "S13",
+        "quote": "Calciphylaxis is a life-threatening complication most often associated with chronic kidney disease that occurs as a result of the deposition of calcium in dermal and adipose microvasculature."
+      },
+      {
+        "src": "S5",
+        "quote": "The disease is commonly associated with patients with end-stage kidney disease (ESKD), but it can manifest in non-uremic patients as well."
+      },
+      {
+        "src": "S11",
+        "quote": "Calcific uremic arteriolopathy, otherwise known as calciphylaxis, is a rare disease characterized by skin ulceration and tissue necrosis, likely the result of vascular calcification with accompanying intimal hypertrophy and small vessel thrombosis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Calciphylaxis, also known as calcific uremic arteriolopathy, is a vascular disorder characterized by the calcification of small blood vessels in the skin. This leads to blockage of blood flow, tissue death, and the formation of painful, non-healing ulcers. The condition is most frequently seen in people with end-stage kidney disease, particularly those on dialysis, but can also occur in people with normal kidney function.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Calciphylaxis, also known as calcific uremic arteriolopathy and uremic small artery disease with medial wall calcification and intimal hyperplasia, is a multifactorial cutaneous vascular disease characterized by chronic, painful, non-healing wounds that occur frequently in patients with chronic kidney disease, predominantly in those with end-stage renal disease."
+        },
+        {
+          "src": "S5",
+          "quote": "Calciphylaxis is a progressive inflammatory disease in which small- and medium-sized arteries are calcified, leading to thrombotic ischemia and multiple dermatologic manifestations, ranging from small nodules and plaques to necrotic ulceration."
+        },
+        {
+          "src": "S5",
+          "quote": "The disease is commonly associated with patients with end-stage kidney disease (ESKD), but it can manifest in non-uremic patients as well."
+        }
+      ]
+    },
+    {
+      "text": "Calciphylaxis involves a combination of factors including high levels of calcium and phosphate in the blood, vitamin K deficiency, and changes in the blood vessels that make them more likely to form clots. In people with kidney disease, the body's inability to balance calcium and phosphate can lead to calcium deposits in the vessel walls. Vitamin K is important because it helps activate a protein that normally stops calcium from building up in blood vessels.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The biochemical conditions endemic to patients with this disease, including hyperphosphatemia, hypercalcemia, and hyperglycemia, help incite the transformation of vascular smooth muscle cells into osteoblast-like cells, thereby establishing the mechanics for vascular calcification by ectopic bone formation within the vessel walls."
+        },
+        {
+          "src": "S5",
+          "quote": "Vitamin K deficiency is another prominent risk factor due to the vitamin’s role in activating the matrix Gla protein (MGP), which acts as a strong inhibitor of calcification in the vessel walls."
+        },
+        {
+          "src": "S5",
+          "quote": "Thrombosis, once manifest, catalyzes the vessel occlusion that leads to the development of ischemic injuries, which in advanced cases leads to dermal necrosis and secondary infections that can promote sepsis."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be difficult because the early skin changes can look like other conditions such as cellulitis or other types of skin ulcers. A skin biopsy is the most reliable way to confirm the diagnosis. In some cases, imaging tests like bone scans can help if a biopsy is not possible.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Currently, skin biopsy with histological analysis is the most reliable method to help diagnose the condition."
+        },
+        {
+          "src": "S5",
+          "quote": "In many cases, calciphylaxis will manifest as less conspicuous dermatological abnormalities such as a small papule, plaque, or erosion which can easily be symptomatic of other conditions, such as pyoderma gangrenosum, cellulitis, or ischemic leg ulcers."
+        },
+        {
+          "src": "S5",
+          "quote": "Specifically, bone scans can discern the presence of subtle calcification features in cases where a biopsy is inappropriate or non-diagnostic."
+        }
+      ]
+    },
+    {
+      "text": "The outlook for people with calciphylaxis is serious. The condition causes significant pain and can lead to repeated hospital stays. Because of the severity of the disease, care often involves a team of specialists, including kidney doctors, skin specialists, and palliative care to help manage symptoms and support quality of life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Calciphylaxis is a deadly disease, with the mortality at 6 months being 30% and the mortality at 12 months being 50%."
+        },
+        {
+          "src": "S5",
+          "quote": "In addition to a high mortality, the disease is highly morbid, with many patients experiencing recurrent hospitalizations, severe pain, and non-healing wounds."
+        },
+        {
+          "src": "S13",
+          "quote": "This review emphasizes the need for multidisciplinary collaboration including nephrology, dermatology, and palliative care to ultimately provide the best possible care to patients with calciphylaxis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in dialysis patients",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Among patients on dialysis, the incidence of calciphylaxis ranges from 0.04% to 4%, and studies report that the incidence has been rising over the last decade."
+        }
+      ],
+      "value": "0.04% to 4%"
+    },
+    {
+      "text": "Most common location of skin lesions",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Skin lesions were localized in 71% on the legs or gluteal region."
+        }
+      ],
+      "value": "Legs or buttocks"
+    },
+    {
+      "text": "Approved treatments",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Calciphylaxis has no approved therapies."
+        }
+      ],
+      "value": "None"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Signs of infection in a calciphylaxis wound, such as increased drainage, pain, or swelling, need prompt medical attention because wound infection is not uncommon and can lead to serious complications like sepsis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Wound infection is not uncommon in patients with CP and should be suspected when there is increased drainage, pain, or swelling at the site of the wound. Early detection is vital, and treatment is with empiric broad-spectrum antibiotic agents."
+        },
+        {
+          "src": "S5",
+          "quote": "Thrombosis, once manifest, catalyzes the vessel occlusion that leads to the development of ischemic injuries, which in advanced cases leads to dermal necrosis and secondary infections that can promote sepsis."
+        }
+      ],
+      "sign": "Increased drainage, pain, or swelling at a wound site"
+    }
+  ],
+  "how": [
+    {
+      "text": "Calcium and phosphate build up in the walls of blood vessels in people with end-stage kidney disease.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disease is classically seen in patients with end-stage renal disease (ESRD), where levels of calcium and phosphate in the blood exceed their solubility limit and deposit in the walls of arteries."
+        }
+      ]
+    },
+    {
+      "text": "The calcified vessels become narrowed and stiff, and blood clots can form inside them, blocking blood flow to the skin and fat.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The preceding factors that alter smooth muscle cells promote the narrowing and induration of the affected arteriolar lumens, compromising their structural integrity, and ultimately foster a more conducive environment for thrombotic development."
+        }
+      ]
+    },
+    {
+      "text": "Without enough blood, the skin and fat tissue are starved of oxygen and nutrients, leading to tissue death.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Thrombosis, once manifest, catalyzes the vessel occlusion that leads to the development of ischemic injuries, which in advanced cases leads to dermal necrosis and secondary infections that can promote sepsis."
+        }
+      ]
+    },
+    {
+      "text": "This results in painful, discolored patches of skin that can progress to open, non-healing ulcers and gangrene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is a rarely occurring condition in which patients present with painful, violaceous, mottled lesions of the extremities and/or trunk that progress to skin and subcutaneous tissue necrosis, non-healing ulcers, and gangrene."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Calciphylaxis is an adult condition. It most often affects older adults, with a median age of around 60 to 70 years in some studies. It is not a condition that typically appears in children.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        },
+        {
+          "src": "S20",
+          "quote": "Between 2006 and 2015, 253 CUA patients were recorded: median age 70 [interquartile range (IQR) 61-76] years, 60% females and 86% ( n = 207) dialysis patients, translating into an estimated annual incidence rate of 0.04% in German dialysis patients."
+        }
+      ],
+      "age": "Adult",
+      "title": "Adult onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The most common and visible effects are on the skin. This includes painful patches, hard lumps, and open sores that do not heal. The legs and buttocks are the most common sites.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Skin lesions were localized in 71% on the legs or gluteal region."
+        },
+        {
+          "src": "S5",
+          "quote": "In cutaneous calciphylaxis, painful and non-healing nodules, plaques, and ulcers may appear, increasing morbidity for patients."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The core problem is in the small blood vessels in the skin. They become calcified and blocked, which cuts off blood supply to the tissue.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Calciphylaxis is a progressive inflammatory disease in which small- and medium-sized arteries are calcified, leading to thrombotic ischemia and multiple dermatologic manifestations, ranging from small nodules and plaques to necrotic ulceration."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Blood vessels"
+    },
+    {
+      "text": "While the skin is the most common site, the calcification process can also affect blood vessels in other parts of the body, including the brain, lungs, and muscles.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The progressive arterial calcification seen in calciphylaxis can affect multiple body organs, including the skin, brain, lungs, and muscle."
+        }
+      ],
+      "part": "Other organs",
+      "name": "Other organs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often challenging because the early skin changes can look like other conditions. A skin biopsy, where a small sample of skin is taken and looked at under a microscope, is the most reliable way to confirm the diagnosis. Imaging tests, such as a bone scan, may be helpful if a biopsy is not possible or does not give a clear answer. Blood tests for calcium, phosphate, and parathyroid hormone can show imbalances but cannot confirm the diagnosis on their own.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Currently, skin biopsy with histological analysis is the most reliable method to help diagnose the condition."
+        },
+        {
+          "src": "S5",
+          "quote": "In many cases, calciphylaxis will manifest as less conspicuous dermatological abnormalities such as a small papule, plaque, or erosion which can easily be symptomatic of other conditions, such as pyoderma gangrenosum, cellulitis, or ischemic leg ulcers."
+        },
+        {
+          "src": "S5",
+          "quote": "Specifically, bone scans can discern the presence of subtle calcification features in cases where a biopsy is inappropriate or non-diagnostic."
+        },
+        {
+          "src": "S5",
+          "quote": "The current literature shows that serum laboratory investigations yield little in the way of definitive proof in calciphylaxis cases."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Calciphylaxis can be mistaken for several other skin conditions, including cellulitis (a skin infection), pyoderma gangrenosum (a type of skin ulcer), and ischemic leg ulcers (sores caused by poor blood flow). It can also be confused with other conditions that cause blood clots or vessel damage, such as warfarin skin necrosis, vasculitis, and cholesterol embolization.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In many cases, calciphylaxis will manifest as less conspicuous dermatological abnormalities such as a small papule, plaque, or erosion which can easily be symptomatic of other conditions, such as pyoderma gangrenosum, cellulitis, or ischemic leg ulcers."
+        },
+        {
+          "src": "S5",
+          "quote": "Table 1 Differential diagnosis of cutaneous calciphylaxis Warfarin skin necrosis Vasculitis (polyarteritis nodosa, granulomatosis with polyangiitis) Atherosclerotic vascular disease Cholesterol embolization Cryoglobulinemia Hypercoagulable disorders (antiphospholipid syndrome, protein C deficiency, protein S deficiency) Subacute bacterial endocarditis Disseminated intravascular coagulation Cellulitis"
+        }
+      ],
+      "name": "Cellulitis, pyoderma gangrenosum, ischemic leg ulcers, and other vessel conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Parathyroidectomy is a surgery to remove the parathyroid glands, which can be done if a person has high levels of parathyroid hormone (hyperparathyroidism). It was once a standard treatment, but it is no longer routinely recommended for everyone because it carries risks and it is not clear that it improves survival for all patients. It may be considered in specific cases where hyperparathyroidism is present.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In the presence of hyperparathyroidism, immediate parathyroidectomy may be performed."
+        },
+        {
+          "src": "S5",
+          "quote": "Routine parathyroidectomy in the absence of hyperparathyroidism is no longer preferred over medical management as the procedure carries risks and survival data are inconclusive."
+        }
+      ],
+      "name": "Parathyroidectomy",
+      "use": "To lower parathyroid hormone levels in people with hyperparathyroidism",
+      "watch": "It is a major surgery with its own risks, and it is not clear that it improves survival for everyone.",
+      "standing": "In use"
+    },
+    {
+      "text": "Wound care is a central part of treatment. This involves removing dead tissue (debridement). Early debridement has been associated with better survival in some studies.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Early surgical debridement in patients with CP is essential, as surgical debridement is associated with higher 6-month survival when compared to lack of debridement."
+        },
+        {
+          "src": "S19",
+          "quote": "An estimated 1-year survival rate of 61.6% was observed for 17 patients receiving surgical debridement compared with 27.4% for the 46 who did not (P = .008)."
+        }
+      ],
+      "name": "Wound care and debridement",
+      "use": "To remove dead tissue and promote healing",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Pain management is a major challenge, as the pain from calciphylaxis is often severe and can be hard to control with standard painkillers. A combination of different types of pain medicines, including opioids, ketamine, and other agents, is often needed. Pain management should be started early and tailored to the individual.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Particular emphasis is placed on the use of multimodal analgesia with high-dose opioids, ketamine, and benzodiazepines and on the use of preemptive analgesia."
+        },
+        {
+          "src": "S5",
+          "quote": "Analgesia is of utmost importance because the pain experienced in CP is frequently disproportionate to the apparent clinical examination and often resistant to opioids."
+        }
+      ],
+      "name": "Multimodal pain management",
+      "use": "To control the severe pain associated with calciphylaxis",
+      "watch": "The pain is often very difficult to manage and may require a combination of strong medicines.",
+      "standing": "In use"
+    },
+    {
+      "text": "Stopping certain medicines that may increase the risk of calciphylaxis is an important part of treatment. These include warfarin (a blood thinner), vitamin D supplements, calcium supplements, and calcium-based phosphate binders. Switching to non-calcium-based phosphate binders is often recommended.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Medications that confer increased risk for calciphylaxis should be ceased or adjusted. Such medications include: Warfarin Vitamin D supplements Calcium supplements Calcium-based phosphate binders Iron supplements Systemic corticoid steroid use"
+        },
+        {
+          "src": "S5",
+          "quote": "Non-calcium-based phosphate binders (sevelamer hydrochloride, lanthanum carbonate) are preferred over calcium-based binders."
+        }
+      ],
+      "name": "Stopping or changing risk-increasing medicines",
+      "use": "To remove factors that may be contributing to the condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Hyperbaric oxygen therapy has been used as an additional treatment, with some studies showing it can help wounds heal. However, a large analysis found that it did not reduce the risk of death or make wounds worse.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "As an adjunctive treatment, hyperbaric oxygen therapy has been shown to achieve 58% wound improvement and 50% wound resolution in uremic calciphylaxis."
+        },
+        {
+          "src": "S5",
+          "quote": "Unfortunately, the meta-analysis mentioned above found that found that hyperbaric oxygen therapy did not reduce risk of mortality or wound progression in patients with CP."
+        }
+      ],
+      "name": "Hyperbaric oxygen therapy",
+      "use": "As an additional treatment to help wounds heal",
+      "watch": "Evidence is mixed; a large analysis found no clear benefit for survival or wound progression.",
+      "standing": "In use"
+    },
+    {
+      "text": "Sodium thiosulfate is given by injection and has been used to treat calciphylaxis. A review of 19 studies found no difference in skin lesion improvement or survival compared with no treatment.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Intravenous STS was not associated with skin lesion improvement or survival benefit in patients with CKD experiencing calciphylaxis."
+        },
+        {
+          "src": "S16",
+          "quote": "In this meta-analysis, to our knowledge the largest to date on this topic, we compared patients with CKD and calciphylaxis treated with STS and those without, and we observed no improvement in skin lesions or overall survival."
+        },
+        {
+          "src": "S16",
+          "quote": "19 retrospective cohort studies including 422 patients (mean age, 57 years; 37.3% male) met the eligibility criteria."
+        }
+      ],
+      "name": "Sodium thiosulfate",
+      "use": "Treatment of calciphylaxis",
+      "watch": "A review of 19 studies found no difference in skin lesion improvement or survival compared with no treatment.",
+      "standing": "In use"
+    },
+    {
+      "text": "Cinacalcet is used for high parathyroid hormone levels caused by kidney disease. In a randomized trial of 3,883 people on dialysis, fewer people taking cinacalcet developed calciphylaxis than those taking a placebo: 6 versus 18 cases (p = 0.009).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "For patients with secondary hyperparathyroidism and hyperphosphatemia, cinacalcet should be initiated for PTH levels greater than 300 pg/mL."
+        },
+        {
+          "src": "S5",
+          "quote": "In a randomized trial of 3883 dialysis patients, risk of calciphylaxis was reduced in patients who received cinacalcet compared to patients receiving placebo (6 versus 18 patients, p = 0.009)."
+        }
+      ],
+      "name": "Cinacalcet",
+      "use": "Secondary hyperparathyroidism and hyperphosphatemia; reducing risk of calciphylaxis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Warfarin is a risk factor for calciphylaxis, and stopping it is a common treatment step. A study of 18 patients with warfarin-associated calciphylaxis found that 15 of 18 reported full recovery at hospital discharge.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Medications that confer increased risk for calciphylaxis should be ceased or adjusted. Such medications include: Warfarin"
+        },
+        {
+          "src": "S12",
+          "quote": "We identified 18 patients with nonuremic calciphylaxis, 15 from the literature, and 3 from our institution."
+        },
+        {
+          "src": "S12",
+          "quote": "The survival rate on hospital discharge was remarkably high, with 15 cases (83%) reporting full recovery and 3 cases ending in death."
+        }
+      ],
+      "name": "Warfarin reversal",
+      "use": "Reversing warfarin in calciphylaxis",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Calciphylaxis is not an inherited condition. It is not passed from parent to child. There is no known genetic pattern of inheritance for this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Living with calciphylaxis is very challenging. The severe pain and wounds can significantly affect a person's quality of life. Palliative care, which focuses on managing symptoms and providing support, can be a valuable part of the care team to help with pain and coping.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Calciphylaxis wounds can have a major influence on the quality of life of patients, usually due to the immense unbearable pain these patients suffer from."
+        },
+        {
+          "src": "S26",
+          "quote": "PC may be a resource to assist in symptom management and adaptive coping strategies for patients from the onset of disease."
+        }
+      ],
+      "title": "Quality of life and support"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does sodium thiosulfate help?",
+      "a": {
+        "text": "Some studies suggest it can be effective. A systematic review found that sodium thiosulfate was effective in 70.1% of patients, leading the authors to conclude it has a promising role.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "STS was effective in 70.1% of patients, 37.6% patients died."
+          },
+          {
+            "src": "S10",
+            "quote": "it still reveals a promising role of STS as an effective therapy for calciphylaxis."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other, more rigorous analyses suggest it may not help. A meta-analysis of studies that compared patients with and without sodium thiosulfate found no significant difference in wound healing or survival.",
+        "evidence": [
+          {
+            "src": "S16",
+            "quote": "Intravenous STS was not associated with skin lesion improvement or survival benefit in patients with CKD experiencing calciphylaxis."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Is warfarin-associated calciphylaxis a separate condition?",
+      "a": {
+        "text": "One review suggests it is distinct. It found that warfarin-associated calciphylaxis differs from classic calciphylaxis in its cause, course, and outcome, with a high rate of full recovery.",
+        "evidence": [
+          {
+            "src": "S12",
+            "quote": "Warfarin-associated calciphylaxis is distinct from classic calciphylaxis in pathogenesis, course, and, particularly, outcome."
+          },
+          {
+            "src": "S12",
+            "quote": "The survival rate on hospital discharge was remarkably high, with 15 cases (83%) reporting full recovery and 3 cases ending in death."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another study disagrees. It found no significant differences between people with and without warfarin-associated calciphylaxis and concluded that the data do not support treating it as a separate condition.",
+        "evidence": [
+          {
+            "src": "S30",
+            "quote": "Of all clinical and outcomes parameters tested, no significant differences were detected between the two groups."
+          },
+          {
+            "src": "S30",
+            "quote": "available data do not support subclassifying patients with nonuremic calciphylaxis as having warfarin-associated or warfarin-unassociated disease."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What is the most likely cause of my skin changes, and how do you know it is calciphylaxis?",
+        "Do I need a skin biopsy, and what are the risks of having one?",
+        "Are there any other tests, like a bone scan, that could help confirm the diagnosis?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What is the plan for managing my pain, and what can I do if it gets worse?",
+        "Which of my current medicines might be making this worse, and can they be changed?",
+        "What does good wound care look like, and how often will I need to have my wounds checked?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What are the signs of a wound infection that I should watch for at home?",
+        "Is there a clinical trial I could be eligible for?",
+        "How can I get support for the emotional and physical strain of living with this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of calciphylaxis is not fully understood. While we know that medial calcification, intimal fibrosis, and thrombotic occlusion are involved, the precise sequence of events that leads to the condition in any given person is still being researched.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The pathogenesis remains unclear, and the development of calciphylaxis lesions depends on medial calcification, intimal fibrosis of arterioles and thrombotic occlusion."
+        },
+        {
+          "src": "S6",
+          "quote": "Future research is required to establish clear causal pathways and improve on the treatment options currently available to patients."
+        }
+      ]
+    },
+    {
+      "text": "There is no proven, effective treatment for calciphylaxis. While several approaches are used, it is not yet clear which treatments work best. Clinical trials are ongoing to try to answer this question.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Certain therapies have shown a promise that needs evaluation in prospective clinical trials."
+        },
+        {
+          "src": "S16",
+          "quote": "well-designed randomized controlled trials are warranted to establish STS’s effect on calciphylaxis."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,643 @@
+{
+  "orpha": "2911",
+  "slug": "poland-syndrome",
+  "name": "Poland syndrome",
+  "synonyms": [
+    "Poland anomaly",
+    "Poland sequence"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2911",
+      "url": "https://www.orpha.net/en/disease/detail/2911",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Baldelli 2020: Consensus based recommendations for diagnosis and medical management of Poland syndrome (sequence)",
+      "url": "https://doi.org/10.1186/s13023-020-01481-x",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Marui 2003: [Anesthetic management of patients with Poland syndrome: report of two cases]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12703070/",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Walsh 2026: Cases Series of Management of Poland Syndrome With Customized Silicone Implants",
+      "url": "https://doi.org/10.1016/j.atssr.2025.10.012",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Romanini 2018: Poland syndrome: A proposed classification system and perspectives on diagnosis and treatment",
+      "url": "https://doi.org/10.1053/j.sempedsurg.2018.05.007",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Buckwalter 2016: Presentation and Treatment of Poland Anomaly",
+      "url": "https://doi.org/10.1177/1558944716647355",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Baas 2018: Controversies in Poland Syndrome: Alternative Diagnoses in Patients With Congenital Pectoral Muscle Deficiency",
+      "url": "https://doi.org/10.1016/j.jhsa.2017.08.029",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Benzalim 2017: [Poland syndrome: about a case and review of the literature]",
+      "url": "https://doi.org/10.11604/pamj.2017.26.12.11222",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Grande 2025: Reconstructive techniques for chest and breast deformities in Poland syndrome: An up-to-date systematic review",
+      "url": "https://doi.org/10.1016/j.bjps.2024.12.008",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Perla 2025: Approach to the Pediatric Poland Syndrome Patient: A 20-Year Academic Experience and Update of the Literature",
+      "url": "https://doi.org/10.1097/sap.0000000000004320",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Hsiung 2025: Endoscopic-Assisted Latissimus Dorsi Muscle Flap for Chest Wall Reconstruction in Poland Syndrome: Clinical Application and Literature Review",
+      "url": "https://doi.org/10.1007/s00266-024-04520-1",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Wojtyś 2024: Consultations for Poland Syndrome: The Essentials for a Thoracic Surgeon",
+      "url": "https://doi.org/10.3390/medicina60071178",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Martínez-Frías 1999: Smoking during pregnancy and Poland sequence: results of a population-based registry and a case-control registry",
+      "url": "https://doi.org/10.1002/(sici)1096-9926(199901)59:1<35::aid-tera8>3.0.co;2-e",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Rosa 2007: Poland syndrome associated with an aberrant subclavian artery and vascular abnormalities of the retina in a child exposed to misoprostol during pregnancy",
+      "url": "https://doi.org/10.1002/bdra.20366",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Papadopulos 2011: Women's quality of life and surgical long-term outcome after breast reconstruction in Poland syndrome patients",
+      "url": "https://doi.org/10.1089/jwh.2010.2211",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Schippers 2022: Natural History of Poland Syndrome: A Long-term Study of Functional and Psychosocial Outcomes",
+      "url": "https://doi.org/10.1177/1558944720963864",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Petrogiannis 2024: Poland Syndrome in a Pregnancy From an Assisted Reproductive Technology (ART) Cycle With In Vitro Maturation (IVM) and Rescue Intracytoplasmic Sperm Injection (ICSI)",
+      "url": "https://doi.org/10.7759/cureus.56936",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "NCT06146231: Motiva Flora® Aesthetic Breast Recon® Clinical Study",
+      "url": "https://clinicaltrials.gov/study/NCT06146231",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Poland syndrome is a birth condition where one side of the chest wall is underdeveloped or missing, often affecting the pectoral muscle, breast tissue, and the arm or hand on the same side. It is usually found at birth or in early childhood, and its severity varies widely from person to person.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Poland syndrome (OMIM: 173800) is a disorder in which affected individuals are born with missing or underdeveloped muscles on one side of the body, resulting in abnormalities that can affect the chest, breast, shoulder, arm, and hand. The extent and severity of the abnormalities vary among affected individuals."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+      },
+      {
+        "src": "S1",
+        "quote": "Aplasia of the pectoralis major muscle: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Poland syndrome is a congenital condition characterized by the absence or underdevelopment of the pectoral muscles on one side of the chest. It is frequently associated with abnormalities of the breast, shoulder, arm, and hand on the same side, including hand deformities such as syndactyly (webbed fingers).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Poland syndrome (OMIM: 173800) is a disorder in which affected individuals are born with missing or underdeveloped muscles on one side of the body, resulting in abnormalities that can affect the chest, breast, shoulder, arm, and hand."
+        },
+        {
+          "src": "S8",
+          "quote": "Poland anomaly is a sporadic, phenotypically variable congenital condition usually characterized by unilateral, simple syndactyly with ipsilateral limb hypoplasia and pectoralis muscle agenesis."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause of Poland syndrome is unknown, but it is thought to result from a disruption of blood flow to the chest wall and upper limb during fetal development. Some studies have suggested a possible link between maternal smoking or exposure to certain medications like misoprostol during pregnancy and the condition, though these findings require further confirmation.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Poland syndrome results from a deficit of blood flow to musculoskeletal elements of the chest wall during fetal life."
+        },
+        {
+          "src": "S16",
+          "quote": "The results presented here in a multivariate analysis, although based on a small sample size, suggest that maternal smoking during pregnancy may increase the risk for PS by about 2-fold."
+        },
+        {
+          "src": "S17",
+          "quote": "Poland syndrome has been attributed to a process of vascular disruption, and exposure to misoprostol at 6-8 weeks of gestation has been shown to produce defects attributed to vascular disruption."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is typically made based on physical examination and imaging, such as CT scans or MRI, which help identify the specific musculoskeletal defects. Because the condition can present with a wide range of symptoms, it is important to consider other syndromes that may cause pectoral muscle deficiency to avoid diagnostic errors.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Comprehensive imaging with CT and MRI with 3D reconstruction is crucial for providing a descriptive assessment of musculoskeletal defects."
+        },
+        {
+          "src": "S9",
+          "quote": "Therefore, in patients with an atypical phenotype, we recommend considering other diagnoses and/or syndromes before diagnosing a patient with Poland syndrome."
+        }
+      ]
+    },
+    {
+      "text": "Management is multidisciplinary and often involves surgical reconstruction to correct chest wall and hand deformities. Common surgical options include the use of muscle flaps, such as the latissimus dorsi, and tissue expanders.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Management is multidisciplinary, involving thoracic, plastic, and pediatric surgeons and hand surgery specialists, as well as psychologists and developmental growth specialists."
+        },
+        {
+          "src": "S11",
+          "quote": "Flap-based reconstruction was used in 60.3% of cases, predominantly involving the latissimus dorsi muscle (60.3%). Tissue expanders were used in 22.5% of the patients, all of whom were women."
+        }
+      ]
+    },
+    {
+      "text": "Long-term outcomes for people with Poland syndrome are generally favorable, with many individuals reporting high satisfaction with life and normal self-esteem. However, some may experience reduced strength in the affected arm and shoulder.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Seventy-nine percent reported higher than average satisfaction with life, 82% had normal self-esteem, and 21% and 4% met screening criteria for depression and anxiety, respectively."
+        },
+        {
+          "src": "S19",
+          "quote": "Dynamometer testing showed decreased strength in shoulder internal rotation and abduction/adduction, hand grip, and key pinch/tip pinch."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Canada: 1-9 / 100 000. Point prevalence, Canada: 1-9 / 100 000. Prevalence at birth, Europe: 1-9 / 100 000. Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Most common sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Aplasia of the pectoralis major muscle: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    },
+    {
+      "text": "Hand involvement",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the hand: Frequent (79-30%)."
+        }
+      ],
+      "value": "30-79%"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Multigenic/multifactorial, Not applicable."
+        }
+      ],
+      "value": "Variable"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During fetal development, blood flow to the chest wall may be disrupted.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Poland syndrome results from a deficit of blood flow to musculoskeletal elements of the chest wall during fetal life."
+        }
+      ]
+    },
+    {
+      "text": "The underdevelopment or absence of the pectoral muscles on one side of the chest is a very frequent feature.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Poland syndrome (OMIM: 173800) is a disorder in which affected individuals are born with missing or underdeveloped muscles on one side of the body, resulting in abnormalities that can affect the chest, breast, shoulder, arm, and hand."
+        },
+        {
+          "src": "S1",
+          "quote": "Aplasia of the pectoralis major muscle: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Deformities such as webbed fingers and underdeveloped limbs on the same side are common features of the condition.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Poland anomaly is a sporadic, phenotypically variable congenital condition usually characterized by unilateral, simple syndactyly with ipsilateral limb hypoplasia and pectoralis muscle agenesis."
+        }
+      ]
+    },
+    {
+      "text": "The severity of these abnormalities varies widely from person to person.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The extent and severity of the abnormalities vary among affected individuals."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Antenatal: The condition can be detected before birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        },
+        {
+          "src": "S20",
+          "quote": "Depending on the underlying mechanism, the syndrome has several expressions with some hardly being detectable and others not even being compatible with life."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Neonatal and Infancy: The condition can be identified at birth or in early childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ],
+      "age": "Neonatal/Infancy",
+      "title": "Birth to early childhood"
+    },
+    {
+      "text": "Surgical interventions for hand and chest wall deformities often occur during childhood.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Poland syndrome (PS) is a congenital condition characterized by pectoralis hypoplasia and an ipsilateral hand anomaly that frequently necessitates surgery in childhood."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Long-term follow-up shows that people with Poland syndrome have favorable functional and psychosocial outcomes, though some may have reduced strength in the affected limb.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "This cohort of PS patients self-reported more favorable functional, psychological, and emotional outcomes than expected based on significant shoulder and hand strength deficits."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The pectoral muscles are often absent or underdeveloped, and the breast tissue is often absent or underdeveloped.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Aplasia of the pectoralis major muscle: Very frequent (99-80%). Aplasia/Hypoplasia of the breasts: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Chest wall",
+      "name": "Chest wall"
+    },
+    {
+      "text": "Deformities such as brachydactyly (short fingers) and a small hand are common features.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the hand: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Unilateral brachydactyly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Small hand: Frequent (79-30%)."
+        }
+      ],
+      "part": "Hand and arm",
+      "name": "Hand and arm"
+    },
+    {
+      "text": "Defects in the ribs can occur.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Associated anomalies include defect of ipsilateral ribs and costal cartilages."
+        }
+      ],
+      "part": "Ribs and sternum",
+      "name": "Ribs and sternum"
+    },
+    {
+      "text": "The condition can be associated with abnormalities of the kidneys, heart, spine, and other organs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal hypoplasia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Atrial septal defect: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Other systems",
+      "name": "Other systems"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Imaging: CT scans and MRI with 3D reconstruction are used to assess the specific musculoskeletal defects.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Comprehensive imaging with CT and MRI with 3D reconstruction is crucial for providing a descriptive assessment of musculoskeletal defects."
+        }
+      ]
+    },
+    {
+      "text": "Differential diagnosis: Because pectoral muscle deficiency can occur in other syndromes, it is important to consider alternative diagnoses, especially in atypical cases, to avoid errors in prognosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Therefore, in patients with an atypical phenotype, we recommend considering other diagnoses and/or syndromes before diagnosing a patient with Poland syndrome. This can prevent diagnostic and prognostic errors."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Several other genetic syndromes can present with pectoral muscle deficiency along with other anomalies.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Pectoral muscle hypoplasia is not distinctive for Poland syndrome alone but is also present in syndromes with other associated anomalies with a recognized genetic cause."
+        }
+      ],
+      "name": "Other syndromes with pectoral muscle deficiency"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "This is a surgical technique where the latissimus dorsi muscle is moved to reconstruct the breast. It is particularly effective in recreating the anterior axillary fold.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "In our study, we found that satisfactory outcome in breast reconstruction was achieved particularly when using the LDM flap, which remains the only method that recreates the anterior axillary fold."
+        }
+      ],
+      "name": "Latissimus dorsi muscle flap",
+      "use": "Breast reconstruction",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "These are used, particularly in women, to reconstruct the breast. Tissue expanders are used as a first step, followed by the placement of a permanent implant.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Tissue expanders were used in 22.5% of the patients, all of whom were women. Among them, 80.8% eventually underwent implant-based reconstruction."
+        }
+      ],
+      "name": "Tissue expanders and implants",
+      "use": "Breast reconstruction",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "This technique involves fat grafting. Its use has increased since the 1990s.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "In temporal analyses, the use of fat grafting, either alone or as an adjunct to other reconstructive techniques, has increased since the 1990s."
+        }
+      ],
+      "name": "Fat grafting",
+      "use": "Chest and breast contouring",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "These are 3D implants designed using computer-aided design based on preoperative CT scans. A small case series of 3 patients showed excellent cosmetic results with minimal morbidity.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Implants were designed using computer-aided design based on preoperative computed tomographic scans and manufactured at a single center."
+        },
+        {
+          "src": "S5",
+          "quote": "This case series highlights the surgical management of Poland syndrome using custom-made 3-dimensional implants is feasible, safe, and yields excellent cosmetic results with high patient satisfaction."
+        },
+        {
+          "src": "S5",
+          "quote": "Data were collected retrospectively on 3 patients operated on between 2023 and 2024."
+        },
+        {
+          "src": "S5",
+          "quote": "There was minimal morbidity associated with the procedure."
+        },
+        {
+          "src": "S5",
+          "quote": "Repositioning of the implant was required in 1 patient."
+        }
+      ],
+      "name": "Customized silicone implants",
+      "use": "Chest wall reconstruction",
+      "watch": "Repositioning of the implant was required in 1 patient.",
+      "standing": "In use"
+    },
+    {
+      "text": "This technique allows for fewer complications and minimizes scarring. It is suitable for young patients seeking improved aesthetic outcomes.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Endoscopic-assisted latissimus dorsi flap surgery (ELDM) allows for clear visualization of the surgical field, reduces complications, minimizes scarring, shortens recovery time, and provides better cosmetic results, making it suitable for young Poland syndrome patients seeking improved aesthetic outcomes."
+        },
+        {
+          "src": "S14",
+          "quote": "Postoperative aesthetic results were good, but the obtained flap tissue volume was limited."
+        }
+      ],
+      "name": "Endoscopic-assisted latissimus dorsi flap",
+      "use": "Chest wall reconstruction",
+      "watch": "The obtained flap tissue volume was limited.",
+      "standing": "In use"
+    },
+    {
+      "text": "Syndactyly reconstruction is recommended in most cases to improve functional length of the fingers, as most patients have notable brachydactyly.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Syndactyly reconstruction is recommended in all but the mildest cases because most patients with Poland anomaly have notable brachydactyly, and digital separation can improve functional length."
+        }
+      ],
+      "name": "Surgical correction of hand deformities",
+      "use": "Hand reconstruction",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "This is a tissue expander being studied in a clinical trial for a hybrid breast reconstruction approach, which includes initial skin expansion, fat grafting, and placement of a permanent implant.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "The present study will be based on a hybrid breast reconstruction approach with initial skin expansion using the Motiva Flora® Tissue Expander followed by a serial fat grafting session and a final step that includes the placement of a permanent breast implant Ergonomix2®."
+        }
+      ],
+      "name": "Motiva Flora Tissue Expander",
+      "use": "Breast reconstruction",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance: Poland syndrome can be inherited in various ways, including autosomal dominant, autosomal recessive, or multifactorial patterns. It is also sporadic, meaning it occurs without a family history.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Multigenic/multifactorial, Not applicable."
+        },
+        {
+          "src": "S8",
+          "quote": "Poland anomaly is a sporadic, phenotypically variable congenital condition usually characterized by unilateral, simple syndactyly with ipsilateral limb hypoplasia and pectoralis muscle agenesis."
+        }
+      ],
+      "q": "Inheritance"
+    },
+    {
+      "text": "It matters to tell Poland syndrome apart from other conditions that look like it. The result affects what may be passed on to children, and whether other health problems could also be present.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Differentiating Poland syndrome from the alternative diagnoses has serious consequences for the patient and their family in terms of inheritance and possible related anomalies."
+        }
+      ],
+      "q": "Recurrence risk"
+    }
+  ],
+  "living": [
+    {
+      "text": "Appearance is a major concern for many people with Poland syndrome, and it can affect self-esteem and social interactions.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Behavioral health assessment revealed appearance concerns (87%), clothing challenges (47%), and pain (20%) as the primary psychosocial stressors."
+        }
+      ],
+      "title": "Psychosocial impact"
+    },
+    {
+      "text": "Some people may have reduced strength in the affected arm and shoulder, but many adapt and lead fulfilling lives with psychosocial functioning similar to their peers.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Despite these deficits, patients make adaptations, allowing fulfilling lives with psychosocial functioning similar to their peers."
+        },
+        {
+          "src": "S19",
+          "quote": "Dynamometer testing showed decreased strength in shoulder internal rotation and abduction/adduction, hand grip, and key pinch/tip pinch."
+        }
+      ],
+      "title": "Physical function"
+    },
+    {
+      "text": "The operation should fix the body's shape and look. This is meant to help with the emotional and social effects. It should also make the patient happy with the result.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Surgery should achieve both structural and cosmetic correction to reverse the psychological and social impact and achieve patient satisfaction."
+        }
+      ],
+      "title": "Surgical goals"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific tests do we need to confirm the diagnosis and rule out other conditions?",
+        "How will the condition affect my child's development and daily activities?",
+        "What are the long-term implications of this diagnosis?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the surgical options available for my child, and what are the risks and benefits of each?",
+        "When is the best time to consider surgery, and how many procedures might be needed?",
+        "What can we expect in terms of recovery and follow-up care?"
+      ]
+    },
+    {
+      "when": "Family and support",
+      "qs": [
+        "What is the chance of having another child with Poland syndrome?",
+        "What kind of psychological support is available for my child and our family?",
+        "Are there any support groups or resources we can connect with?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of Poland syndrome remains unknown, although genetic involvement is suspected.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The etiology remains unknown, but genetic involvement is suspected."
+        }
+      ]
+    },
+    {
+      "text": "The relationship between maternal smoking during pregnancy and Poland syndrome is not yet fully understood and requires further research.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "However, as this is the first time that PS has been associated with maternal smoking during pregnancy, further analyses are needed to confirm our findings."
+        }
+      ]
+    }
+  ]
+}

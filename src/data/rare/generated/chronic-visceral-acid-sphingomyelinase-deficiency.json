@@ -1,0 +1,571 @@
+{
+  "orpha": "77293",
+  "slug": "chronic-visceral-acid-sphingomyelinase-deficiency",
+  "name": "Chronic visceral acid sphingomyelinase deficiency",
+  "synonyms": [
+    "Chronic visceral ASMD",
+    "NPD-B",
+    "Niemann-Pick disease type B"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:77293",
+      "url": "https://www.orpha.net/en/disease/detail/77293",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ordieres-Ortega 2020: Niemann-Pick disease type-B: a unique case report with compound heterozygosity and complicated lipid management",
+      "url": "https://doi.org/10.1186/s12881-020-01027-9",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Cassiman 2016: Cause of death in patients with chronic visceral and chronic neurovisceral acid sphingomyelinase deficiency (Niemann-Pick disease type B and B variant): Literature review and report of new cases",
+      "url": "https://doi.org/10.1016/j.ymgme.2016.05.001",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Lan 2022: Spontaneous splenic rupture as the first clinical manifestation of Niemann-Pick disease type B: A case report and review of the literature",
+      "url": "https://doi.org/10.1016/j.jacl.2022.06.002",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Maines 2022: Atherogenic lipid profile in patients with Niemann-Pick disease type B: What treatment strategies?",
+      "url": "https://doi.org/10.1016/j.jacl.2022.01.008",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "McGovern 2008: A prospective, cross-sectional survey study of the natural history of Niemann-Pick disease type B",
+      "url": "https://doi.org/10.1542/peds.2007-3016",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "McGovern 2016: Novel first-dose adverse drug reactions during a phase I trial of olipudase alfa (recombinant human acid sphingomyelinase) in adults with Niemann-Pick disease type B (acid sphingomyelinase deficiency)",
+      "url": "https://doi.org/10.1038/gim.2015.24",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "Thurberg 2012: Liver and skin histopathology in adults with acid sphingomyelinase deficiency (Niemann-Pick disease type B)",
+      "url": "https://doi.org/10.1097/pas.0b013e31825793ff",
+      "kind": "study"
+    },
+    "S10": {
+      "label": "Beck 2022: Successful Outcome of Pregnancy in Niemann-Pick Disease Type B: A Case Report and Review of Literature",
+      "url": "https://doi.org/10.1007/s13224-022-01686-z",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Chronic visceral acid sphingomyelinase deficiency is an inherited condition where a missing enzyme causes fat to build up in the liver, spleen, and lungs. It usually starts in childhood and can lead to an enlarged spleen, liver problems, and breathing difficulties.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "chronic visceral ASMD (NPD B) that lacks neurological symptoms but has significant disease-related morbidities in multiple organ systems."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Childhood."
+      },
+      {
+        "src": "S4",
+        "quote": "Splenomegaly is the most common phenotype for Niemann-Pick disease type B (NPD-B), an autosomal recessive lipid storage disease caused by deficiency of the lysosomal enzyme acid sphingomyelinase."
+      },
+      {
+        "src": "S2",
+        "quote": "The accumulation of vacuolated lipid-filled macrophages, known as Niemann-Pick cells, leads to the involvement of different organs: liver, spleen, bone marrow, lung and central nervous system (CNS)."
+      },
+      {
+        "src": "S6",
+        "quote": "Frequent symptoms included bleeding (49%), pulmonary infections and shortness of breath (42% each), and joint/limb pain (39%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Chronic visceral acid sphingomyelinase deficiency, also known as Niemann-Pick disease type B, is an autosomal recessive lysosomal storage disorder caused by mutations in the SMPD1 gene. The condition results in a deficiency of the enzyme acid sphingomyelinase, leading to the accumulation of sphingomyelin in various organs, primarily the liver, spleen, and lungs. Unlike the infantile form, this chronic visceral form does not typically involve the central nervous system, allowing patients to reach adulthood, though they face significant multisystem morbidity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "chronic visceral ASMD (NPD B) that lacks neurological symptoms but has significant disease-related morbidities in multiple organ systems."
+        },
+        {
+          "src": "S2",
+          "quote": "NPD type B (MIM# 607616) is a non-neuropathic disorder causing hepatosplenomegaly and pulmonary involvement. Patients usually reach adulthood and their CNS is unaffected."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: SMPD1."
+        },
+        {
+          "src": "S3",
+          "quote": "Accumulation of sphingomyelin in hepatocytes, reticuloendothelial cells, and in some cases neurons, results in a progressive multisystem disease"
+        },
+        {
+          "src": "S4",
+          "quote": "Splenomegaly is the most common phenotype for Niemann-Pick disease type B (NPD-B), an autosomal recessive lipid storage disease caused by deficiency of the lysosomal enzyme acid sphingomyelinase."
+        },
+        {
+          "src": "S2",
+          "quote": "NPD type A (MIM# 257200) is a neurodegenerative disorder with massive hepatosplenomegaly and rapidly progressive neurologic course, leading to death around the age of three."
+        }
+      ]
+    },
+    {
+      "text": "Clinical presentation frequently includes hepatosplenomegaly, liver dysfunction, and interstitial lung disease. Patients often present with an atherogenic lipid profile, characterized by low HDL cholesterol and high LDL cholesterol and triglycerides. Thrombocytopenia and hypersplenism are also common. The degree of spleen enlargement often correlates with the severity of other disease manifestations, including growth delays and pulmonary function impairment.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Most patients initially presented with splenomegaly (78%) or hepatomegaly (73%). Frequent symptoms included bleeding (49%), pulmonary infections and shortness of breath (42% each), and joint/limb pain (39%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Plasma lipid abnormalities are frequently associated with both NPD-A and NPD-B, and include decreased high-density lipoprotein cholesterol (HDL-C), increased low-density lipoprotein cholesterol (LDL-C), and hypertriglyceridemia."
+        },
+        {
+          "src": "S6",
+          "quote": "The degree of splenomegaly correlated with most aspects of disease, including hepatomegaly, growth, lipid profile, hematologic parameters, and pulmonary function."
+        },
+        {
+          "src": "S1",
+          "quote": "Thrombocytopenia: Frequent (79-30%). Hypersplenism: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Decreased liver function: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Interstitial pneumonitis: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is sometimes delayed or misdiagnosed as other conditions like Gaucher disease. It is typically confirmed by demonstrating low acid sphingomyelinase activity in leukocytes or fibroblasts and identifying biallelic mutations in the SMPD1 gene. Bone marrow biopsies may show characteristic lipid-filled macrophages known as sea-blue histiocytes. Genetic testing is recommended for all diagnosed patients with symptoms and low acid sphingomyelinase activity to guide prognosis and management.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis is performed by bone marrow (BM) biopsies revealing accumulation of lipid- filled macrophages, known as sea-blue histiocytes, or the demonstration of low sphingomyelinase activity in an enzyme assay of cultured skin fibroblasts or isolated leukocytes."
+        },
+        {
+          "src": "S2",
+          "quote": "All diagnosed patients with symptoms and low ASM activity should get a genetic analysis, as prognosis, and even therapeutic management can differ."
+        },
+        {
+          "src": "S2",
+          "quote": "She was initially diagnosed of Gaucher Disease, but her altered lipid profile led to a clinical suspicion of NPD."
+        },
+        {
+          "src": "S2",
+          "quote": "The analysis of the SMPD1 gene revealed the presence of a double heterozygous genetic defect: NM_000543.4 :c.[84delC];[96G > A]."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Most common initial sign",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Most patients initially presented with splenomegaly (78%) or hepatomegaly (73%)."
+        }
+      ],
+      "value": "Splenomegaly (78%)"
+    },
+    {
+      "text": "Primary genetic cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SMPD1."
+        }
+      ],
+      "value": "SMPD1 mutations"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "value": "Childhood"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two copies of a faulty SMPD1 gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: SMPD1."
+        }
+      ]
+    },
+    {
+      "text": "The body produces very little or no acid sphingomyelinase, an enzyme needed to break down a type of fat called sphingomyelin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "characterized by deficient activity of acid sphingomyelinase."
+        },
+        {
+          "src": "S3",
+          "quote": "Accumulation of sphingomyelin in hepatocytes, reticuloendothelial cells, and in some cases neurons, results in a progressive multisystem disease"
+        }
+      ]
+    },
+    {
+      "text": "Sphingomyelin builds up in cells of the liver, spleen, and lungs, leading to the involvement of these organs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Accumulation of sphingomyelin in hepatocytes, reticuloendothelial cells, and in some cases neurons, results in a progressive multisystem disease"
+        },
+        {
+          "src": "S2",
+          "quote": "The accumulation of vacuolated lipid-filled macrophages, known as Niemann-Pick cells, leads to the involvement of different organs: liver, spleen, bone marrow, lung and central nervous system (CNS)."
+        }
+      ]
+    },
+    {
+      "text": "As the organs are affected, symptoms like shortness of breath, low blood platelets, and abnormal cholesterol levels develop over time.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Frequent symptoms included bleeding (49%), pulmonary infections and shortness of breath (42% each), and joint/limb pain (39%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thrombocytopenia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hyperlipidemia: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Childhood: Symptoms often begin in childhood, with an enlarged spleen or liver being the first signs noticed.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        },
+        {
+          "src": "S6",
+          "quote": "Most patients initially presented with splenomegaly (78%) or hepatomegaly (73%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Early signs"
+    },
+    {
+      "text": "Adolescence: Growth may be significantly delayed during this period.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Growth was markedly delayed during adolescence."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Growth changes"
+    },
+    {
+      "text": "Adulthood: People with the condition can reach adulthood, but they may face complications like liver cirrhosis or a ruptured spleen.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients usually reach adulthood and their CNS is unaffected."
+        },
+        {
+          "src": "S2",
+          "quote": "hepatic cirrhosis with hypodense nodes on the left hepatic lobe, signs of portal hypertension and splenic nodes"
+        },
+        {
+          "src": "S4",
+          "quote": "splenic rupture in this disease is rarely reported"
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Long-term complications"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver can become enlarged and may show signs of scarring or cirrhosis over time, leading to liver dysfunction.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Common disease-related morbidities included splenomegaly (96.6%), hepatomegaly (91.4%), liver dysfunction (82.6%)"
+        },
+        {
+          "src": "S8",
+          "quote": "Two baseline biopsies exhibited frank cirrhosis."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "The lungs can develop interstitial disease, leading to shortness of breath and reduced ability to exchange oxygen.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Nearly all patients had documented splenomegaly and hepatomegaly and interstitial lung disease."
+        },
+        {
+          "src": "S6",
+          "quote": "Frequent symptoms included bleeding (49%), pulmonary infections and shortness of breath (42% each), and joint/limb pain (39%)."
+        },
+        {
+          "src": "S6",
+          "quote": "Patients commonly showed restrictive lung disease physiology with impaired pulmonary gas exchange and decreased maximal exercise tolerance."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Blood levels of cholesterol and fats are often abnormal, with low 'good' cholesterol and high 'bad' cholesterol and triglycerides.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Plasma lipid abnormalities are frequently associated with both NPD-A and NPD-B, and include decreased high-density lipoprotein cholesterol (HDL-C), increased low-density lipoprotein cholesterol (LDL-C), and hypertriglyceridemia."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Spleen size should be checked regularly because a very large spleen can sometimes rupture.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "For patients with NPD-B, spleen size should be evaluated periodically, and the risk of splenic rupture should always be considered."
+        }
+      ],
+      "organ": "Spleen",
+      "test": "Spleen size evaluation",
+      "who": "Patients with NPD-B",
+      "start": "Diagnosis",
+      "repeat": "Periodically"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A definitive diagnosis is made by measuring the activity of the acid sphingomyelinase enzyme in blood cells or skin cells, which will be very low.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the demonstration of low sphingomyelinase activity in an enzyme assay of cultured skin fibroblasts or isolated leukocytes."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing of the SMPD1 gene is used to confirm the diagnosis and can help predict how the condition might progress.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All diagnosed patients with symptoms and low ASM activity should get a genetic analysis, as prognosis, and even therapeutic management can differ."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Gaucher disease can look very similar, but in Gaucher disease, cholesterol levels are usually low, whereas in this condition they are often high.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In Gaucher disease, total cholesterol, as well as LDL and HDL cholesterol are significantly reduced."
+        },
+        {
+          "src": "S5",
+          "quote": "Plasma lipid abnormalities are frequently associated with both NPD-A and NPD-B, and include decreased high-density lipoprotein cholesterol (HDL-C), increased low-density lipoprotein cholesterol (LDL-C), and hypertriglyceridemia."
+        }
+      ],
+      "name": "Gaucher disease"
+    },
+    {
+      "text": "Lysosomal acid lipase (LAL) deficiency can have a similar look, but lung problems are not as common in that condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In LAL deficiency, the clinical spectrum can be similar to NPD, including the lipid profile alteration, but lung involvement is not commonly reported in LAL deficiency patients."
+        }
+      ],
+      "name": "LAL deficiency"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Olipudase alfa is a medicine that replaces the missing enzyme. In a clinical trial, it helped shrink the liver and spleen and improved lung function.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Olipudase alfa, a recombinant human acid sphingomyelinase (ASM), is used as an enzyme replacement therapy for the treatment of non-neurologic manifestations of acid sphingomyelinase deficiency."
+        },
+        {
+          "src": "S2",
+          "quote": "a 30-month follow-up clinical trial showed statistical significant reductions in liver (31%) and spleen (39%) volumes. there was a mean increase in lung diffusing capacity of 35%"
+        },
+        {
+          "src": "S7",
+          "quote": "Acute phase reaction-type ADRs, as evidenced by elevated inflammatory biomarkers (high-sensitivity C-reactive protein, interleukin-8, and calcitonin) and constitutional symptoms (fever, pain, nausea, and/or vomiting) emerged 12-24 h following doses ≥0.3 mg/kg olipudase alfa. Three patients experienced hyperbilirubinemia."
+        }
+      ],
+      "name": "Olipudase alfa",
+      "use": "To treat the non-neurologic effects of the disease",
+      "watch": "It can cause fever, pain, and nausea, and in some cases, high bilirubin levels.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Statins and ezetimibe are used to lower high cholesterol levels. In one case, they significantly reduced cholesterol over many years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Combined high doses of atorvastatin and ezetimibe were given to treat the severe hypercholesterolemia."
+        },
+        {
+          "src": "S2",
+          "quote": "our patient received atorvastatin 80 mg and ezetimibe for many years, with a significant reduction of lipid concentrations (almost 70% of total cholesterol and LDL reduction)"
+        }
+      ],
+      "name": "Atorvastatin and ezetimibe",
+      "use": "To manage high cholesterol",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way, which means a child must inherit two faulty copies of the SMPD1 gene, one from each parent, to have the disease.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is this passed down in the family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy can be managed successfully with close monitoring by a team of doctors who watch the mother's liver, lungs, and blood counts.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Successful outcomes in such pregnancies depend upon close monitoring by a multidisciplinary team."
+        },
+        {
+          "src": "S10",
+          "quote": "Pregnancy care was by a multidisciplinary team which routinely monitored her liver and pulmonary functions along with platelets."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is there a specific treatment for this disease?",
+      "a": {
+        "text": "Some sources state that no specific treatment is currently available, while others highlight that enzyme replacement therapy is being developed and has shown results in trials.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "No specific treatment is currently available. New therapies, such as olipudase, are under research."
+          },
+          {
+            "src": "S2",
+            "quote": "Olipudase alfa, a recombinant human acid sphingomyelinase (ASM), is used as an enzyme replacement therapy for the treatment of non-neurologic manifestations of acid sphingomyelinase deficiency."
+          },
+          {
+            "src": "S2",
+            "quote": "a 30-month follow-up clinical trial showed statistical significant reductions in liver (31%) and spleen (39%) volumes."
+          }
+        ]
+      },
+      "b": {
+        "text": "Olipudase alfa is described as a promising candidate for improving the lipid profile, though it is not yet approved and may not be available for all patients worldwide.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "olipudase alfa appears as the most promising candidate for improving lipid profile. since olipudase alfa is not yet approved and, due to its costs, it will probably not be available for all patients worldwide"
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific mutations in the SMPD1 gene does my child have?",
+        "How might these mutations affect how the disease progresses?",
+        "What tests will we need to do to check the liver and lungs?"
+      ]
+    },
+    {
+      "when": "During follow-up",
+      "qs": [
+        "How often should we check the size of the spleen?",
+        "What signs should we look for that might mean the spleen is at risk of rupturing?",
+        "How can we manage the cholesterol levels safely?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "Are there any clinical trials for new treatments that my child might be eligible for?",
+        "What should we know about having a baby if I have this condition?",
+        "How can we support my child's growth and development?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood why lab results for certain gene mutations do not match the enzyme activity seen in patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The reason of this discrepancy between the in vitro and the in vivo results is unclear, though may be related with differences in the post-translational modification and subcellular trafficking processes."
+        }
+      ]
+    },
+    {
+      "text": "The exact reasons for the abnormal cholesterol levels in this condition are not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The pathogenesis of the dyslipoproteinemia in these patients is not yet fully understood."
+        }
+      ]
+    }
+  ]
+}

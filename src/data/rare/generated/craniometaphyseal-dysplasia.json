@@ -1,0 +1,460 @@
+{
+  "orpha": "1522",
+  "slug": "craniometaphyseal-dysplasia",
+  "name": "Craniometaphyseal dysplasia",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1522",
+      "url": "https://www.orpha.net/en/disease/detail/1522",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Sheppard 2003: Craniometaphyseal dysplasia: a case report and review of medical and surgical management",
+      "url": "https://doi.org/10.1016/s0165-5876(02)00289-6",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Fatima 2027: Craniometaphyseal Dysplasia: A Multidisciplinary Approach and Orthognathic Management in an Adolescent Patient",
+      "url": "https://doi.org/10.1177/10556656261466319",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Richards 1996: Craniometaphyseal and craniodiaphyseal dysplasia, head and neck manifestations and management",
+      "url": "https://doi.org/10.1017/s0022215100133560",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "NCT01630460: Genetic and Functional Analysis of Craniometaphyseal Dysplasia (CMD)",
+      "url": "https://clinicaltrials.gov/study/NCT01630460",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Craniometaphyseal dysplasia is a rare condition. It causes extra bone to grow in the skull and long bones. X-rays may show the opening at the base of the skull getting narrower because of this extra bone.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Craniometaphyseal dysplasia (CMD) is a rare disorder that causes hyperostosis of craniofacial and long bones."
+      },
+      {
+        "src": "S4",
+        "quote": "Radiographic findings can show narrowing of the foramen magnum due to bony overgrowth."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Craniometaphyseal dysplasia is a rare genetic disorder that causes abnormal bone growth in the skull and long bones. It is caused by changes in the ANKH or GJA1 genes and can be inherited in an autosomal dominant or autosomal recessive pattern. The condition is extremely rare, affecting fewer than 1 in 1,000,000 people worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ANKH, GJA1."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S4",
+          "quote": "Craniometaphyseal dysplasia (CMD) is a rare disorder that causes hyperostosis of craniofacial and long bones."
+        }
+      ]
+    },
+    {
+      "text": "The main sign is thickened bone in the skull and face. X-rays may show the opening at the base of the skull getting narrower because of extra bone. Common facial features include a wide nasal bridge, widely spaced eyes, and a wider gap between the inner corners of the eyes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Craniofacial hyperostosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Radiographic findings can show narrowing of the foramen magnum due to bony overgrowth."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertelorism: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Wide nasal bridge: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Telecanthus: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Conductive and sensorineural hearing loss are occasional complications, occurring in 29-5% of cases each. The bony overgrowth can narrow the middle ear cavity and the internal auditory meatus. In some cases, conductive hearing loss begins before 12 months of age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Conductive hearing impairment: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Occasional (29-5%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Temporal bone CT scans showed narrowing of the middle ear cavity, internal auditory meatus, and facial nerve canal at the geniculate ganglion."
+        },
+        {
+          "src": "S2",
+          "quote": "A conductive hearing loss is also documented prior to 12 months of age."
+        }
+      ]
+    },
+    {
+      "text": "Care is a team effort and often needs surgery. Jaw surgery, braces, and dental implants can be hard because the bone is thick and hard. Medicine such as calcitriol has not been shown to change how the disease goes. Finding it early is key, because treatment aimed at the bone problem works best if it starts in infancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Orthognathic surgery, orthodontics and implant placement in these patients have been rarely reported and can pose significant challenges due to bony sclerosis."
+        },
+        {
+          "src": "S5",
+          "quote": "Calcitriol therapy with a low calcium diet did not alter the clinical course of progression in our cases."
+        },
+        {
+          "src": "S5",
+          "quote": "Early recognition is crucial in these conditions as therapy directed at the underlying bony defect has the best chance of success if initiated in infancy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Extremely rare",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ANKH, GJA1."
+        }
+      ],
+      "value": "ANKH or GJA1 gene mutations"
+    },
+    {
+      "text": "Common facial feature",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Craniofacial hyperostosis: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Thickened skull bones"
+    },
+    {
+      "text": "Conductive hearing impairment",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Conductive hearing impairment: Occasional (29-5%)."
+        }
+      ],
+      "value": "29-5% of cases"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This leads to extra bone growth (hyperostosis) in the skull and long bones.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Craniometaphyseal dysplasia (CMD) is a rare disorder that causes hyperostosis of craniofacial and long bones."
+        }
+      ]
+    },
+    {
+      "text": "X-rays may show the opening at the base of the skull getting narrower because of extra bone.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Radiographic findings can show narrowing of the foramen magnum due to bony overgrowth."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Hearing loss can be documented before 12 months of age.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A conductive hearing loss is also documented prior to 12 months of age."
+        }
+      ],
+      "age": "Before 12 months",
+      "title": "Infancy"
+    },
+    {
+      "text": "The condition commonly presents at a young age with otolaryngologic (ear, nose, and throat) manifestations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Craniometaphyseal dysplasia (CMD) is a genetic syndrome involving cranial and tubular bone anomalies that commonly present at a young age, often with otolaryngologic manifestations."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Orthognathic surgery and other procedures may be performed to address skeletal and dental issues.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our patient successfully underwent orthodontic treatment, a Le Fort 1 osteotomy with refashioning of the nasal passages, and subsequent implant placement at the age of 16 due to psychosocial pressures."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "Thickened bone in the skull and face, a wide nasal bridge, and widely spaced eyes are very frequent features. X-rays may show the opening at the base of the skull getting narrower because of extra bone.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Craniofacial hyperostosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Wide nasal bridge: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertelorism: Very frequent (99-80%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Radiographic findings can show narrowing of the foramen magnum due to bony overgrowth."
+        }
+      ],
+      "part": "Skull and face",
+      "name": "Craniofacial"
+    },
+    {
+      "text": "Temporal bone CT scans showed narrowing of the middle ear cavity and internal auditory meatus. Conductive hearing impairment is an occasional complication.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Temporal bone CT scans showed narrowing of the middle ear cavity, internal auditory meatus, and facial nerve canal at the geniculate ganglion."
+        },
+        {
+          "src": "S1",
+          "quote": "Conductive hearing impairment: Occasional (29-5%)."
+        }
+      ],
+      "part": "Ears and hearing",
+      "name": "Auditory"
+    },
+    {
+      "text": "Visual impairment can occur in 29-5% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes and vision",
+      "name": "Visual"
+    },
+    {
+      "text": "Abnormal metaphysis morphology (the end of long bones) is very frequent, and skeletal dysplasia is common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal metaphysis morphology: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Skeletal dysplasia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Long bones",
+      "name": "Skeletal"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis can be made radiologically by a serial skeletal survey, which is important for prognosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diagnostic distinction can now be made radiologically by serial skeletal survey which is important for prognosis."
+        }
+      ]
+    },
+    {
+      "text": "CT scans of the ear bone can show that the middle ear space, the inner ear opening, and the facial nerve tube are narrower.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Temporal bone CT scans showed narrowing of the middle ear cavity, internal auditory meatus, and facial nerve canal at the geniculate ganglion."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test can find changes in the ANKH or GJA1 genes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ANKH, GJA1."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Craniodiaphyseal dysplasia is a similar condition that can be distinguished from craniometaphyseal dysplasia by a serial skeletal survey.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diagnostic distinction can now be made radiologically by serial skeletal survey which is important for prognosis."
+        }
+      ],
+      "name": "Craniodiaphyseal dysplasia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Orthognathic surgery has been rarely reported in these patients and can pose significant challenges due to bony sclerosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Orthognathic surgery, orthodontics and implant placement in these patients have been rarely reported and can pose significant challenges due to bony sclerosis."
+        }
+      ],
+      "name": "Orthognathic surgery",
+      "use": "Orthognathic surgery",
+      "watch": "Challenging due to bony sclerosis",
+      "standing": "In use"
+    },
+    {
+      "text": "Implant placement has been rarely reported in these patients and can pose significant challenges due to bony sclerosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Orthognathic surgery, orthodontics and implant placement in these patients have been rarely reported and can pose significant challenges due to bony sclerosis."
+        }
+      ],
+      "name": "Implant placement",
+      "use": "Implant placement",
+      "watch": "Challenging due to bony sclerosis",
+      "standing": "In use"
+    },
+    {
+      "text": "In the reported cases, treatment with calcitriol and a low calcium diet did not change how the condition progressed.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Calcitriol therapy with a low calcium diet did not alter the clinical course of progression in our cases."
+        }
+      ],
+      "name": "Calcitriol therapy",
+      "use": "To treat the underlying bony defect",
+      "watch": "Did not alter the clinical course of progression",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Choanal stenosis surgery, craniofacial remodelling, and dacrocystorhinostomy have been used, but benefits were short-lived.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Benefits from choanal stenosis surgery, craniofacial remodelling and dacrocystorhinostomy were shortlived."
+        }
+      ],
+      "name": "Choanal stenosis surgery, craniofacial remodelling, dacrocystorhinostomy",
+      "use": "To address nasal and facial issues",
+      "watch": "Benefits were shortlived",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can be inherited in an autosomal dominant or autosomal recessive pattern. It may also be caused by de novo (new) mutations.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        },
+        {
+          "src": "S6",
+          "quote": "CMD can be inherited in an autosomal dominant or recessive trait. CMD may also be caused by de novo mutations."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Psychosocial pressures can be significant, as one patient underwent surgery at age 16 due to these pressures.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our patient successfully underwent orthodontic treatment, a Le Fort 1 osteotomy with refashioning of the nasal passages, and subsequent implant placement at the age of 16 due to psychosocial pressures."
+        }
+      ],
+      "title": "Psychosocial"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis?",
+        "How often will we need to monitor for changes in hearing or vision?",
+        "What genetic testing is available for our family?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the risks and benefits of surgical options?",
+        "How will the dense bone affect the success of any procedures?",
+        "What is the long-term outlook after surgery?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "What support is available for psychosocial challenges?",
+        "How can we manage hearing or vision changes at home?",
+        "What should we watch for that would require urgent medical attention?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The long-term goal of research is to find mechanisms to slow down bone deposition in patients with this condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The investigators long-term goal is to find mechanisms to slow down bone deposition in CMD patients."
+        }
+      ]
+    }
+  ]
+}

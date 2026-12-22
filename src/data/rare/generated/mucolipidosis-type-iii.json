@@ -1,0 +1,465 @@
+{
+  "orpha": "577",
+  "slug": "mucolipidosis-type-iii",
+  "name": "Mucolipidosis type III",
+  "synonyms": [
+    "Pseudo-Hurler polydystrophy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:577",
+      "url": "https://www.orpha.net/en/disease/detail/577",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Hetherington 1999: Orthopaedic management in four cases of mucolipidosis type III",
+      "url": "https://doi.org/10.1177/014107689909200508",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Scott-Warren 2021: Perioperative management of patients with Mucolipidosis II and III: Lessons from a case series",
+      "url": "https://doi.org/10.1111/pan.14090",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Dogterom 2021: Mucolipidosis type II and type III: a systematic review of 843 published cases",
+      "url": "https://doi.org/10.1038/s41436-021-01244-4",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "David-Vizcarra 2010: The natural history and osteodystrophy of mucolipidosis types II and III",
+      "url": "https://doi.org/10.1111/j.1440-1754.2010.01715.x",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Erdem 2025: Mucolipidosis type II and III: clinical spectrum, genetic landscape, and longitudinal outcomes in a pediatric cohort with six novel mutations",
+      "url": "https://doi.org/10.1515/jpem-2025-0352",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Mucolipidosis type III is a rare condition that is passed from parents to children. It usually starts in childhood and can affect many parts of the body over time.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Mucolipidosis type III. ORPHA:577. Also called: Pseudo-Hurler polydystrophy."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Childhood."
+      },
+      {
+        "src": "S6",
+        "quote": "Mucolipidosis (ML) type II α/β (I-cell disease) and type III (Pseudo-Hurler polydystrophy) are rare autosomal recessive lysosomal storage disorders caused by mutations in the GNPTAB (ML III α/β) and GNPTG (ML III γ) genes, leading to impaired lysosomal enzyme trafficking."
+      },
+      {
+        "src": "S3",
+        "quote": "Mucolipidosis (ML) II and III are complex lysosomal storage disorders characterized by progressive multisystem pathology which can pose challenges to the anesthetist and increase the risks associated with general anesthesia."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Mucolipidosis type III is a rare autosomal recessive lysosomal storage disorder. It is caused by mutations in the GNPTAB or GNPTG genes, which lead to impaired trafficking of lysosomal enzymes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Mucolipidosis (ML) type II α/β (I-cell disease) and type III (Pseudo-Hurler polydystrophy) are rare autosomal recessive lysosomal storage disorders caused by mutations in the GNPTAB (ML III α/β) and GNPTG (ML III γ) genes, leading to impaired lysosomal enzyme trafficking."
+        },
+        {
+          "src": "S4",
+          "quote": "Mucolipidosis (ML) II, MLIII alpha/beta, and MLIII gamma are rare autosomal recessive lysosomal storage disorders."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by progressive bone and joint problems, including joint stiffness, hip dysplasia, and spinal deformities. A specific bone disorder called 'osteodystrophy of mucolipidosis' is a major driver of the skeletal and joint pathology. Patients may also experience carpal tunnel syndrome and trigger fingers.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "ML is characterised by a progressive bone and mineral disorder which we describe as the 'osteodystrophy of mucolipidosis'. The clinical and radiographic features of this osteodystrophy are consistent with a syndrome of 'pseudohyperparathyroidism'. Much of the progressive skeletal and joint pathology is attributable to this bone disorder."
+        },
+        {
+          "src": "S2",
+          "quote": "Their main symptoms were carpal tunnel syndrome, trigger fingers and generalized joint stiffness. Radiographs showed spinal deformities and hip dysplasia, but these were not causing pain."
+        }
+      ]
+    },
+    {
+      "text": "Other common features include coarse facial features, short stature, and visual impairment. Cardiovascular issues, such as mitral valve prolapse, can also occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Coarse facial features: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Mitral valve prolapse: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "The median age at diagnosis for mucolipidosis type III is 9.0 years. Diagnosis can be confirmed by measuring elevated lysosomal enzyme activities in blood or dried blood spots.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Median age at diagnosis: 0.7 for MLII and 9.0 years for MLIII."
+        },
+        {
+          "src": "S6",
+          "quote": "Enzyme assays revealed elevated β-hexosaminidase A and A+B, α-D-mannosidase, and α-L-fucosidase activities in both leukocyte and DBS samples, consistent with molecular diagnoses."
+        }
+      ]
+    },
+    {
+      "text": "Care is planned by a team of specialists. Orthopaedic issues like carpal tunnel syndrome may be treated surgically, while joint stiffness is managed with physiotherapy. Any elective surgery requires careful planning by an experienced team in a specialist centre.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Carpal tunnel syndrome was treated surgically but joint stiffness and hip and knee contractures were managed by physiotherapy."
+        },
+        {
+          "src": "S3",
+          "quote": "Multidisciplinary planning and assessment, followed by a discussion of risk, should proceed any elective surgery. These complex children should undergo elective anesthesia delivered by an experienced (pediatric) anesthetist in an appropriate tertiary center with on-site pediatric ENT and critical care support."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Typical age of diagnosis for MLIII",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Median age at diagnosis: 0.7 for MLII and 9.0 years for MLIII."
+        }
+      ],
+      "value": "9.0 years"
+    },
+    {
+      "text": "Main cause",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "caused by mutations in the GNPTAB (ML III α/β) and GNPTG (ML III γ) genes, leading to impaired lysosomal enzyme trafficking."
+        }
+      ],
+      "value": "Gene mutations"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is caused by mutations in the GNPTAB or GNPTG genes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "caused by mutations in the GNPTAB (ML III α/β) and GNPTG (ML III γ) genes"
+        }
+      ]
+    },
+    {
+      "text": "The faulty genes mean the body cannot move certain enzymes into the right cells.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "leading to impaired lysosomal enzyme trafficking."
+        }
+      ]
+    },
+    {
+      "text": "The mutations lead to impaired lysosomal enzyme trafficking.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "leading to impaired lysosomal enzyme trafficking."
+        }
+      ]
+    },
+    {
+      "text": "Much of the progressive skeletal and joint pathology is attributable to a bone disorder described as the 'osteodystrophy of mucolipidosis'.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Much of the progressive skeletal and joint pathology is attributable to this bone disorder."
+        },
+        {
+          "src": "S5",
+          "quote": "ML is characterised by a progressive bone and mineral disorder which we describe as the 'osteodystrophy of mucolipidosis'."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition usually starts in childhood, with a median age of diagnosis at 9.0 years for MLIII.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        },
+        {
+          "src": "S4",
+          "quote": "Median age at diagnosis: 0.7 for MLII and 9.0 years for MLIII."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In four people with mucolipidosis type III, the main problems were carpal tunnel syndrome, trigger fingers, and stiff joints all over the body.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Four patients with mucolipidosis type III, three of them brothers, were seen initially in the first two decades of life. Their main symptoms were carpal tunnel syndrome, trigger fingers and generalized joint stiffness."
+        }
+      ],
+      "age": "Adolescence and young adulthood",
+      "title": "Adolescence and young adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Stiff joints are very common, while hip dysplasia is frequent. A specific bone disorder called osteodystrophy is also described.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Joint stiffness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hip dysplasia: Frequent (79-30%)."
+        },
+        {
+          "src": "S5",
+          "quote": "ML is characterised by a progressive bone and mineral disorder which we describe as the 'osteodystrophy of mucolipidosis'."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Bones and joints"
+    },
+    {
+      "text": "Coarse facial features, a prominent back of the head, and thickened skin can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Coarse facial features: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Prominent occiput: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thickened skin: Occasional (29-5%)."
+        }
+      ],
+      "part": "Face and head",
+      "name": "Face and head"
+    },
+    {
+      "text": "Visual impairment is very frequent, and corneal opacity (clouding of the clear front part of the eye) is frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Corneal opacity: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Mitral valve prolapse can happen.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Mitral valve prolapse: Frequent (79-30%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "In four patients, the main symptoms included carpal tunnel syndrome (pressure on the nerve in the wrist) and trigger fingers.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Their main symptoms were carpal tunnel syndrome, trigger fingers and generalized joint stiffness."
+        }
+      ],
+      "part": "Hands",
+      "name": "Hands"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The median age at diagnosis for mucolipidosis type III is 9.0 years. Genetic testing can be used to check the genes involved.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Median age at diagnosis: 0.7 for MLII and 9.0 years for MLIII."
+        },
+        {
+          "src": "S6",
+          "quote": "For molecular diagnostics, next-generation sequencing (NGS) was utilized using a targeted gene panel that contained GNPTG and GNPTAB"
+        }
+      ]
+    },
+    {
+      "text": "Blood tests can also help by showing high levels of certain enzymes in the blood or in dried blood spots.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Enzyme assays revealed elevated β-hexosaminidase A and A+B, α-D-mannosidase, and α-L-fucosidase activities in both leukocyte and DBS samples, consistent with molecular diagnoses."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Mucolipidosis type II (I-cell disease) can look similar, but it usually starts much earlier in life and is more severe.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "ML II α/β patients presented earlier and had more severe findings, including coarse facies, respiratory tract involvement, cardiac abnormalities, and joint contractures."
+        }
+      ],
+      "name": "Mucolipidosis type II"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Physiotherapy to help with joint stiffness and contractures in the hips and knees.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "joint stiffness and hip and knee contractures were managed by physiotherapy."
+        }
+      ],
+      "name": "Physiotherapy",
+      "use": "Joint stiffness and contractures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A hip operation called pelvic osteotomy had not been done in any of the four children by the age of 24, though it may eventually be needed for hip dysplasia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Up to the age of 24 none of these patients has had pelvic osteotomy for hip dysplasia; this operation, not yet reported in mucolipidosis type III, may eventually be necessary."
+        }
+      ],
+      "name": "Osteotomy",
+      "use": "for hip dysplasia",
+      "watch": "It had not been reported in this condition at the time of the report.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way. This means a child must inherit two copies of the faulty gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In four patients, joint stiffness and hip and knee contractures were managed by physiotherapy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "joint stiffness and hip and knee contractures were managed by physiotherapy."
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "Elective surgery needs to be planned carefully with a specialist team to manage the risks safely.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Multidisciplinary planning and assessment, followed by a discussion of risk, should proceed any elective surgery."
+        }
+      ],
+      "title": "Surgery"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "Which parts of the body will we need to check regularly?",
+        "Who will be part of the team looking after my child?"
+      ]
+    },
+    {
+      "when": "When planning treatment",
+      "qs": [
+        "What are the options for managing joint stiffness?",
+        "When might surgery be needed, and what are the risks?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "How might this condition change as my child gets older?",
+        "What should we watch out for at home?",
+        "Is there a support group or other families we can talk to?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known if pelvic osteotomy (a hip operation) will be needed for hip dysplasia in this condition, as it has not been reported before.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Up to the age of 24 none of these patients has had pelvic osteotomy for hip dysplasia; this operation, not yet reported in mucolipidosis type III, may eventually be necessary."
+        }
+      ]
+    }
+  ]
+}

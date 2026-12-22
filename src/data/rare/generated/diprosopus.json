@@ -1,0 +1,626 @@
+{
+  "orpha": "1681",
+  "slug": "diprosopus",
+  "name": "Diprosopus",
+  "synonyms": [
+    "Craniofacial duplication",
+    "Diprosopia"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1681",
+      "url": "https://www.orpha.net/en/disease/detail/1681",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Thornton 2014: A case of diprosopus: perinatal counseling and management",
+      "url": "https://doi.org/10.1155/2014/279815",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Bidondo 2016: Diprosopus: Systematic review and report of two cases",
+      "url": "https://doi.org/10.1002/bdra.23549",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Trevisani 2023: Diprosopus: A Rare Case of Craniofacial Duplication and a Systematic Review of the Literature",
+      "url": "https://doi.org/10.3390/genes14091745",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Zhou 2025: Three-dimensional sonographic findings of diprosopus: a case report and literature review",
+      "url": "https://doi.org/10.1186/s12884-025-07168-0",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Salah 2024: Partial facial duplication (diprosopus): a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s13256-024-04423-4",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Diprosopus is a birth condition in which the face is partly or fully duplicated, often with two mouths and extra eyes or noses. It is often linked with brain, heart and other body problems.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "In the most pronounced forms, the newborn has complete duplication of facial features, and thus four eyes, two noses, and two mouths, but only one brain."
+      },
+      {
+        "src": "S3",
+        "quote": "Most frequent associated anomalies were: anencephaly, duplication of cerebral hemispheres, craniorachischisis, oral clefts, spinal abnormalities, congenital heart defects, diaphragmatic hernia, thoracic and/or abdominal visceral laterality anomalies."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Diprosopus, also called craniofacial duplication, is a rare congenital malformation in which facial structures are duplicated in a single head. It is considered a subtype of conjoined twinning, with one head and a single trunk. The condition ranges from duplication of a single small structure, such as the nose, to complete duplication of the face with two mouths, two noses and four eyes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diprosopus is a subtype of symmetric conjoined twins with one head, facial duplication and a single trunk."
+        },
+        {
+          "src": "S2",
+          "quote": "A spectrum of diprosopus exists from a duplication of only the nose to complete facial duplication similar to that of our patient."
+        },
+        {
+          "src": "S5",
+          "quote": "In the most pronounced forms, the newborn has complete duplication of facial features, and thus four eyes, two noses, and two mouths, but only one brain."
+        }
+      ]
+    },
+    {
+      "text": "Brain problems are almost always present. In one systematic review, 96% of analysed cases had central nervous system malformations, with anencephaly the most common. Other brain findings include duplication of parts of the brain, absence of the corpus callosum, craniorachischisis and encephalocele. Heart defects are also common, reported in 86% of cases in that review.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In 96% of these, the central nervous system is affected, with anencephaly being the most commonly associated abnormality."
+        },
+        {
+          "src": "S5",
+          "quote": "Other associated anomalies include cardiac malformations (86%), cleft palate (63%), diaphragmatic hernia (13%), and disorder of sex development (DSD) (13%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Anencephaly is the most common, present in 42% of the cases, followed by craniorachischisis, brain duplication, agenesis of the corpus callosum, and encephalocele."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be made before birth using ultrasound, often with three-dimensional imaging, and sometimes magnetic resonance imaging or computed tomography. Genetic testing has been done in only a few cases and has not found a confirmed cause.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Prenatal 3D ultrasound imaging effectively demonstrated diprosopus and suggested intracranial structural abnormalities."
+        },
+        {
+          "src": "S8",
+          "quote": "Prenatal diagnosis using ultrasonography, computed tomography (CT) scan, and magnetic resonance imaging (MRI) is possible."
+        },
+        {
+          "src": "S5",
+          "quote": "Few genetic investigations have been performed in these patients. Karyotype was performed in only eight of the cases described in the literature, and it appeared to be normal."
+        }
+      ]
+    },
+    {
+      "text": "The outlook is usually poor. Most reported cases were stillborn or died in the first days or months of life, often because of the severity of the associated heart or breathing problems. In the small number of cases with only partial duplication, such as duplication of the lower jaw and mouth, survival has been longer. Because of the severity, prenatal diagnosis allows families and medical teams to plan care, including comfort care or, where chosen, ending the pregnancy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Prognosis is typically poor, leading to death within the first months of life for cardiorespiratory arrest, but most of the cases described were stillbirths or fetuses aborted due to natural or voluntary causes after the performance of prenatal ultrasounds."
+        },
+        {
+          "src": "S7",
+          "quote": "However, some studies indicate that isolated lower jaw and oral duplications may have a more favorable prognosis."
+        },
+        {
+          "src": "S2",
+          "quote": "Given the multiple, severe congenital anomalies, the medical team and family planned for limited resuscitative efforts and anticipated comfort care after birth."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000 births worldwide"
+    },
+    {
+      "text": "Brain problems",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In 96% of these, the central nervous system is affected, with anencephaly being the most commonly associated abnormality."
+        }
+      ],
+      "value": "96% of analysed cases"
+    },
+    {
+      "text": "Heart problems",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Other associated anomalies include cardiac malformations (86%), cleft palate (63%), diaphragmatic hernia (13%), and disorder of sex development (DSD) (13%)."
+        }
+      ],
+      "value": "86% of analysed cases"
+    },
+    {
+      "text": "Sex",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The prevalence of this condition is slightly higher in females (57%)."
+        }
+      ],
+      "value": "57% female"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Very early in pregnancy, something goes wrong in the development of the head and face of the embryo. The exact cause is not known, but it is thought to be a problem in the early splitting or joining of the embryo.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Historically, two main theoretical embryologic explanations have been considered: either a “fusion” of two parallel notochords in close proximity occurs or a “fission” of a single notochord occurs during the first few weeks after conception."
+        },
+        {
+          "src": "S5",
+          "quote": "The almost obligatory presence of cerebral malformations in diprosopus suggests a very disruptive event in the cephalic pole of the developing embryo."
+        }
+      ]
+    },
+    {
+      "text": "Brain malformations are found in almost all cases.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In 96% of these, the central nervous system is affected, with anencephaly being the most commonly associated abnormality."
+        }
+      ]
+    },
+    {
+      "text": "The face forms with extra or duplicated parts. This can be a small extra structure, such as an extra nose, or a full second face.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A spectrum of diprosopus exists from a duplication of only the nose to complete facial duplication similar to that of our patient."
+        }
+      ]
+    },
+    {
+      "text": "Other parts of the body can also be affected, especially the heart, spine, and digestive system.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most frequent associated anomalies were: anencephaly, duplication of cerebral hemispheres, craniorachischisis, oral clefts, spinal abnormalities, congenital heart defects, diaphragmatic hernia, thoracic and/or abdominal visceral laterality anomalies."
+        }
+      ]
+    },
+    {
+      "text": "The problems can be visible on ultrasound during pregnancy, sometimes as early as the first trimester.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The earliest detection of suspected diprosopus through 3D ultrasound occurred as early as the 12th week of gestation."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: The condition is present before birth. It can be found on ultrasound, sometimes as early as 12 weeks.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The earliest detection of suspected diprosopus through 3D ultrasound occurred as early as the 12th week of gestation."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Prenatal"
+    },
+    {
+      "text": "At birth: The duplicated face is seen. Many babies die within hours or months of life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "most of the subjects died within the first few hours of life and almost all within the first few months of life."
+        },
+        {
+          "src": "S5",
+          "quote": "In the most pronounced forms, the newborn has complete duplication of facial features, and thus four eyes, two noses, and two mouths, but only one brain."
+        }
+      ],
+      "age": "At birth",
+      "title": "Birth"
+    },
+    {
+      "text": "First months of life: Babies who are born alive and have only partial duplication may survive longer. In reported cases, some died in the first month or first few months, often from breathing or heart problems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Prognosis is typically poor, leading to death within the first months of life for cardiorespiratory arrest"
+        },
+        {
+          "src": "S8",
+          "quote": "the prognosis depends on the degree of duplication, as cases with complete duplication are still born and those with partial duplication vary from early neonatal death from primary or associated anomalies or acquired disease to possible long term survival after surgical correction."
+        }
+      ],
+      "age": "First months",
+      "title": "Infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "The face is partly or fully duplicated. This can include two mouths, two noses, and extra eyes. The degree varies from a small extra structure to a complete second face.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In the most pronounced forms, the newborn has complete duplication of facial features, and thus four eyes, two noses, and two mouths, but only one brain."
+        },
+        {
+          "src": "S2",
+          "quote": "A spectrum of diprosopus exists from a duplication of only the nose to complete facial duplication similar to that of our patient."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "Brain malformations are almost always present. These include anencephaly, duplication of parts of the brain, and spinal defects such as craniorachischisis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In 96% of these, the central nervous system is affected, with anencephaly being the most commonly associated abnormality."
+        },
+        {
+          "src": "S3",
+          "quote": "Most frequent associated anomalies were: anencephaly, duplication of cerebral hemispheres, craniorachischisis, oral clefts, spinal abnormalities, congenital heart defects, diaphragmatic hernia, thoracic and/or abdominal visceral laterality anomalies."
+        }
+      ],
+      "part": "Brain and spine",
+      "name": "Brain and spine"
+    },
+    {
+      "text": "Heart defects are common and can range from simple holes between the chambers to complex problems such as transposition of the great vessels.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Other associated anomalies include cardiac malformations (86%), cleft palate (63%), diaphragmatic hernia (13%), and disorder of sex development (DSD) (13%)."
+        },
+        {
+          "src": "S5",
+          "quote": "These have a wide spectrum of presentation and range from complex cardiopathies, such as transposition of the great vessels, to trivial pictures characterized by interatrial defects (DSA)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Problems such as a hole in the diaphragm (diaphragmatic hernia) and underdeveloped lungs (pulmonary hypoplasia) have been reported.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most frequent associated anomalies were: anencephaly, duplication of cerebral hemispheres, craniorachischisis, oral clefts, spinal abnormalities, congenital heart defects, diaphragmatic hernia, thoracic and/or abdominal visceral laterality anomalies."
+        },
+        {
+          "src": "S7",
+          "quote": "Six cases showed respiratory system abnormalities, including lung hypoplasia."
+        }
+      ],
+      "part": "Lungs and breathing",
+      "name": "Lungs and breathing"
+    },
+    {
+      "text": "Cleft palate is common. In one reported case, the baby had vomiting and fluid going into the airway (aspiration).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Other associated anomalies include cardiac malformations (86%), cleft palate (63%), diaphragmatic hernia (13%), and disorder of sex development (DSD) (13%)."
+        },
+        {
+          "src": "S8",
+          "quote": "Besides the facial malformation she had multiple episodes of vomiting with aspiration."
+        }
+      ],
+      "part": "Mouth and swallowing",
+      "name": "Mouth and swallowing"
+    },
+    {
+      "text": "Problems with the kidneys, such as a horseshoe kidney or small kidneys, and differences in the genitals have been reported in some cases.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Two cases presented with genitourinary system abnormalities, including horseshoe kidney and small kidney."
+        },
+        {
+          "src": "S5",
+          "quote": "Other associated anomalies include cardiac malformations (86%), cleft palate (63%), diaphragmatic hernia (13%), and disorder of sex development (DSD) (13%)."
+        }
+      ],
+      "part": "Kidneys and genitals",
+      "name": "Kidneys and genitals"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Before birth: Ultrasound is a way the condition is found. Two-dimensional ultrasound can show an enlarged head, wide eye sockets and abnormal facial echoes. Three-dimensional ultrasound can clearly show the duplicated face.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Prenatal 3D ultrasound imaging effectively demonstrated diprosopus and suggested intracranial structural abnormalities."
+        },
+        {
+          "src": "S7",
+          "quote": "Two-dimensional ultrasound (2D ultrasound) demonstrates significant increases in head circumference, widening of the interocular distance, and abnormal echo patterns in the facial structure."
+        }
+      ]
+    },
+    {
+      "text": "What can be missed: A simple two-dimensional ultrasound may not be enough to make the diagnosis. The condition can also be missed if no ultrasound is done during pregnancy.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "highlighting that a simple two-dimensional examination may be inadequate and prone to missed diagnoses."
+        },
+        {
+          "src": "S5",
+          "quote": "During the pregnancy, the mother did not take any drugs or “traditional medication”. The pregnancy was reported to be uncomplicated, but no blood screening tests or ultrasound scans had been performed."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing: This has been done in only a few cases. In the cases where a basic chromosome test was done, the result was normal.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Few genetic investigations have been performed in these patients. Karyotype was performed in only eight of the cases described in the literature, and it appeared to be normal."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "These are extra nostrils, but they are not a true duplication of the nose. They are located above rather than between the normal nostrils and do not form a septum.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Supernumerary nostrils are not considered a duplication of the nose, as they are located above rather than between normal nostrils, do not form septa, and appear to be secondary to nasal pits."
+        }
+      ],
+      "name": "Supernumerary nostrils"
+    },
+    {
+      "text": "In this condition, the face is split down the middle, but the parts are not duplicated. It is thought to be caused by a problem in the movement of cells that form the face.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Median cleft face syndrome consists of separation of the face in the midline without duplication of parts; it is thought to be secondary to a failure of neural crest cell migration over the frontonasal process."
+        }
+      ],
+      "name": "Median cleft face syndrome"
+    },
+    {
+      "text": "This is caused by a traumatic event in the womb, such as compression, and can cause clefts or breaks in the face, limbs or trunk.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Amniotic band syndrome is secondary to an in utero traumatic event, including compression-related defects, typically resulting in clefts or disruptions of the face, as well as of the extremities and/or trunk."
+        }
+      ],
+      "name": "Amniotic band syndrome"
+    },
+    {
+      "text": "This is considered a separate condition from diprosopus.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Lateral facial clefting with maxillary duplication is considered a distinct entity."
+        }
+      ],
+      "name": "Lateral facial cleft with maxillary duplication"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "For babies with only partial duplication, surgery has been used to reposition the mouth and close extra mouths.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In minor craniofacial duplications, maxillofacial surgery was performed for mouth repositioning and closure of accessory mouths."
+        }
+      ],
+      "name": "Maxillofacial surgery",
+      "use": "To reposition the mouth and close extra mouths in partial duplication",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In cases with severe, life-threatening problems, the focus of care can be on comfort. The medical team and family may plan for limited resuscitation and comfort care after birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Given the multiple, severe congenital anomalies, the medical team and family planned for limited resuscitative efforts and anticipated comfort care after birth."
+        }
+      ],
+      "name": "Comfort care",
+      "use": "To keep the baby comfortable when the condition is not compatible with life",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Finding out about the condition before birth and talking through the options with a doctor can help the family and the doctors caring for the child.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prenatal diagnosis and counseling made a beneficial impact on the family and medical providers in the care of this case."
+        }
+      ],
+      "name": "Prenatal counselling",
+      "use": "To help the family understand the condition and plan for care",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The way this condition is passed in families is not known. There is no data on its inheritance. There are no reports of it happening more than once in the same family.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: No data available."
+        },
+        {
+          "src": "S2",
+          "quote": "this is unlikely as no reports of familial recurrence have previously been reported in the literature."
+        },
+        {
+          "src": "S5",
+          "quote": "No major monogenic contribution has been recognized today for this type of malformation."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "There are no reports of it recurring in families, and the cause is not known, so the chance of it happening again in a future pregnancy is not known.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "this is unlikely as no reports of familial recurrence have previously been reported in the literature."
+        },
+        {
+          "src": "S5",
+          "quote": "The etiology remains unknown."
+        }
+      ],
+      "q": "What is the chance of it happening again?"
+    }
+  ],
+  "living": [
+    {
+      "text": "For the very small number of babies with partial duplication who survive, long term survival after surgical correction is possible.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "the prognosis depends on the degree of duplication, as cases with complete duplication are still born and those with partial duplication vary from early neonatal death from primary or associated anomalies or acquired disease to possible long term survival after surgical correction."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "For parents, the emotional and psychological support is a very important part of care. In one reported case, the family said that the support from the medical team helped them to cope with the birth and loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "During follow-up counseling, the family stated that the birth and death experiences were more peaceful than anticipated. They felt that the medical, emotional, and spiritual support provided by the multidisciplinary team significantly reduced their anxiety, facilitated their decision-making, and, ultimately, aided them in coping with their loss."
+        }
+      ],
+      "title": "Support for parents"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How common is it?",
+      "a": {
+        "text": "One source gives a worldwide figure of fewer than 1 in 1,000,000 births.",
+        "evidence": [
+          {
+            "src": "S1",
+            "quote": "Cases/families, Worldwide: &lt;1 / 1 000 000."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another source estimates the prevalence at 2 per 1,000,000 births.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Diprosopus prevalence was 2 per 1,000,000 births (95% confidence interval, 0.2-6.8)."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the cause?",
+      "a": {
+        "text": "One theory is that it comes from a problem in the early splitting or joining of the embryo.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Historically, two main theoretical embryologic explanations have been considered: either a “fusion” of two parallel notochords in close proximity occurs or a “fission” of a single notochord occurs during the first few weeks after conception."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another theory is that a problem in the Sonic Hedgehog (Shh) gene pathway, which guides the face to form, is a contributing factor.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "Additionally, abnormalities in Sonic Hedgehog (Shh) genes and proteins are widely accepted as contributing factors."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the diagnosis",
+      "qs": [
+        "What exactly does the ultrasound or scan show, and how sure are we of the diagnosis?",
+        "What other problems might the baby have, and how serious are they?",
+        "What are the options for us, and what would each one mean for the baby and for us?"
+      ]
+    },
+    {
+      "when": "Planning for the birth",
+      "qs": [
+        "Who will be on the team when the baby is born, and what is the plan for care?",
+        "What will the first hours after birth look like, and what can we expect?",
+        "How will you support us emotionally and practically during this time?"
+      ]
+    },
+    {
+      "when": "After the birth",
+      "qs": [
+        "What support is available for us to cope with the loss?",
+        "Can we have a copy of the scans and reports for our records?",
+        "What should we know if we think about having another baby in the future?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of diprosopus is not known. No single gene or genetic change has been confirmed as the cause.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The etiology and pathophysiology of diprosopus are still unknown, and to date, no genetic alterations have been associated with this condition."
+        }
+      ]
+    },
+    {
+      "text": "The meaning of the small number of genetic changes that have been found in individual cases is not known. It is not clear if they are related to the condition or just chance findings.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical significance of the maternally inherited duplications at Xp22.31p22.2 and 13q12.11 is unknown."
+        }
+      ]
+    }
+  ]
+}

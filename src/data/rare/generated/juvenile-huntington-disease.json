@@ -1,0 +1,465 @@
+{
+  "orpha": "248111",
+  "slug": "juvenile-huntington-disease",
+  "name": "Juvenile Huntington disease",
+  "synonyms": [
+    "JHD",
+    "Juvenile Huntington chorea"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:248111",
+      "url": "https://www.orpha.net/en/disease/detail/248111",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Lammert 2026: Caregiver-Reported Epilepsy Management in Juvenile-Onset Huntington Disease",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2026.03.009",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Kendrick 2019: Attending to Total Pain in Juvenile Huntington Disease: A Case Report Informed by Narrative Review of the Literature",
+      "url": "https://doi.org/10.1177/0825859719835560",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Bakels 2022: Juvenile-Onset Huntington Disease Pathophysiology and Neurodevelopment: A Review",
+      "url": "https://doi.org/10.1002/mds.28823",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Juvenile Huntington disease is a brain disorder that starts before age 21. It affects movement, thinking, and behaviour, and can cause seizures.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Juvenile-onset Huntington disease refers to approximately 5% of patients with symptom onset before the age of 21 years."
+      },
+      {
+        "src": "S4",
+        "quote": "HD is characterized by motor and cognitive dysfunction and by psychiatric and behavioral changes, leading to loss of independence and eventually death."
+      },
+      {
+        "src": "S2",
+        "quote": "seizures occur in approximately 30-50% of patients with juvenile-onset Huntington disease (JHD) and can be a presenting symptom."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Juvenile-onset Huntington disease (JHD) is a progressive brain disorder caused by a CAG repeat expansion in the HTT gene. It is defined by symptom onset before age 21, with childhood onset under 10 and adolescent onset between 10 and 18. The condition is autosomal dominant, and about 80% of cases are inherited from the father.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Huntington disease (HD) is an autosomal dominant progressive brain disorder caused by a pathological CAG repeat expansion coding for huntingtin ( HTT gene), with an elongated polyglutamine tract."
+        },
+        {
+          "src": "S4",
+          "quote": "All patients with symptom onset before the age of 21 years, irrespective of their present age, are referred to as juvenile‐onset Huntington disease (JHD), which is seen in 4% to 10% of all HD cases."
+        },
+        {
+          "src": "S4",
+          "quote": "Based on clinical signs, further distinction is made between childhood (<10 years) and adolescent onset (10−18 years)."
+        },
+        {
+          "src": "S4",
+          "quote": "About 80% of JHD patients inherit the repeat expansion via paternal transmission."
+        }
+      ]
+    },
+    {
+      "text": "The clinical picture of JHD differs from adult-onset disease. Motor symptoms often begin with slowness, stiffness, and balance problems rather than the jerky movements typical of adult-onset Huntington disease. Cognitive changes can appear before any movement signs, and seizures are more common in JHD than in adult-onset disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Between 42% and 94% of JHD patients develop postural instability, bradykinesia, and rigidity, in combination with dystonia in the initial stages of motor onset."
+        },
+        {
+          "src": "S4",
+          "quote": "Chorea, which is the initial motor sign in 80% of AHD cases, is rarely seen in early JHD, but gradually evolves with disease progression in a subset of adolescent HD."
+        },
+        {
+          "src": "S4",
+          "quote": "Cognitive deficits are reported as initial disease signs in 30%–83% of JHD patients, before motor onset is apparent."
+        },
+        {
+          "src": "S4",
+          "quote": "The most remarkable difference in clinical appearance between JHD and AHD is the higher prevalence of epileptic seizures in the JHD population, estimated to be 30% to 35%."
+        }
+      ]
+    },
+    {
+      "text": "Brain scans and post-mortem studies show that JHD causes more severe damage to the brain than adult-onset disease. The areas most affected include the basal ganglia, the front and parietal parts of the cortex, and the cerebellum. The size of the CAG repeat is linked to how severe the brain changes are.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "More severe pathological hallmarks of JHD brains are seen in A , inset C and D : the subcortical grey matter structures and B : the frontoparietal cortex and, to a lesser extent, the cerebellum."
+        },
+        {
+          "src": "S4",
+          "quote": "Neostriatal volume loss is generally more severe in JHD brains when compared with AHD brains and follows a linear correlation with CAG repeat length"
+        },
+        {
+          "src": "S4",
+          "quote": "Apart from the atypical clinical presentation, disease progression in childhood‐onset HD patients is faster and survival shorter compared to adult‐onset HD (AHD)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be difficult because early symptoms are often mistaken for psychiatric or learning problems. A recent caregiver survey found that no child in the survey was being treated by a specialist epilepsy doctor, and older seizure medicines are still commonly used.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "JHD patients are often difficult to diagnose., this is mainly due to psychiatric and cognitive complaints that are easily misdiagnosed."
+        },
+        {
+          "src": "S2",
+          "quote": "No child was being treated by an epileptologist."
+        },
+        {
+          "src": "S2",
+          "quote": "Despite advances in epilepsy management, older medications requiring lab monitoring and with greater side effect risks continue to be used most often in JHD."
+        }
+      ]
+    },
+    {
+      "text": "Treatments are currently under investigation for Huntington disease, but most clinical trials exclude children with JHD.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Various treatments are currently under investigation in AHD patients, yet JHD patients are excluded from most therapeutic trials."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "All patients with symptom onset before the age of 21 years, irrespective of their present age, are referred to as juvenile‐onset Huntington disease (JHD)"
+        }
+      ],
+      "value": "Before 21"
+    },
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per million"
+    },
+    {
+      "text": "How often seizures occur",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "seizures occur in approximately 30-50% of patients with juvenile-onset Huntington disease (JHD)"
+        }
+      ],
+      "value": "30-50%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the HTT gene causes the body to make a protein with a longer-than-normal section.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Huntington disease (HD) is an autosomal dominant progressive brain disorder caused by a pathological CAG repeat expansion coding for huntingtin ( HTT gene), with an elongated polyglutamine tract."
+        }
+      ]
+    },
+    {
+      "text": "In JHD, certain brain cells die. This happens most in the putamen and caudate nucleus.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In HD, progressive neostriatal (eg, putamen and caudate nucleus) loss of medium spiny projection neurons and concomitant reactive increase of astroglial cells (eg, astrogliosis) are the most prominent neuropathological changes observed"
+        }
+      ]
+    },
+    {
+      "text": "Huntington disease causes problems with movement, thinking, and behaviour. Over time, a person loses independence and the disease can be fatal.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "HD is characterized by motor and cognitive dysfunction and by psychiatric and behavioral changes, leading to loss of independence and eventually death."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms begin to show, often as balance problems, slow movement, or stiffness.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Between 42% and 94% of JHD patients develop postural instability, bradykinesia, and rigidity, in combination with dystonia in the initial stages of motor onset."
+        }
+      ]
+    },
+    {
+      "text": "When JHD starts in childhood, it gets worse faster than when it starts in adulthood. People with childhood-onset JHD also tend to live for a shorter time.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Apart from the atypical clinical presentation, disease progression in childhood‐onset HD patients is faster and survival shorter compared to adult‐onset HD (AHD)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "10 to 18 years (adolescent onset): Behavioural and mood changes, such as obsessive-compulsive behaviour, are more common in this group. Movement problems like stiffness and slow movement are also typical.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Based on clinical signs, further distinction is made between childhood (<10 years) and adolescent onset (10−18 years)."
+        },
+        {
+          "src": "S4",
+          "quote": "Obsessive–compulsive behaviors are more common in adolescent onset (50%–73%) compared to AHD (26%)."
+        },
+        {
+          "src": "S4",
+          "quote": "The prevalence of behavioral deficits is higher in adolescent‐onset HD patients compared with childhood‐onset HD."
+        },
+        {
+          "src": "S4",
+          "quote": "Between 42% and 94% of JHD patients develop postural instability, bradykinesia, and rigidity, in combination with dystonia in the initial stages of motor onset."
+        }
+      ],
+      "age": "10-18",
+      "title": "Adolescent onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The disease causes loss of brain cells in the basal ganglia, cortex, and cerebellum. This leads to movement problems, changes in thinking, and behavioural changes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "More severe pathological hallmarks of JHD brains are seen in A , inset C and D : the subcortical grey matter structures and B : the frontoparietal cortex and, to a lesser extent, the cerebellum."
+        },
+        {
+          "src": "S4",
+          "quote": "HD is characterized by motor and cognitive dysfunction and by psychiatric and behavioral changes, leading to loss of independence and eventually death."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "People with JHD often have slow movement, stiffness, and balance problems. Jerky movements (chorea) are less common at the start but can appear later.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Between 42% and 94% of JHD patients develop postural instability, bradykinesia, and rigidity, in combination with dystonia in the initial stages of motor onset."
+        },
+        {
+          "src": "S4",
+          "quote": "Chorea, which is the initial motor sign in 80% of AHD cases, is rarely seen in early JHD, but gradually evolves with disease progression in a subset of adolescent HD."
+        }
+      ],
+      "part": "Movement",
+      "name": "Movement"
+    },
+    {
+      "text": "Problems with thinking can appear early. Obsessive-compulsive behaviour is more common in people with adolescent onset.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cognitive deficits are reported as initial disease signs in 30%–83% of JHD patients, before motor onset is apparent."
+        },
+        {
+          "src": "S4",
+          "quote": "Obsessive–compulsive behaviors are more common in adolescent onset (50%–73%) compared to AHD (26%)."
+        }
+      ],
+      "part": "Thinking and behaviour",
+      "name": "Thinking and behaviour"
+    },
+    {
+      "text": "Abnormal eye movements can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal involuntary eye movements: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Unintended weight loss is common and can be more severe in JHD than in adult-onset disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Unintended weight loss and hypermetabolic state is seen in both AHD and JHD cases, yet its severity correlates with an increase in CAG repeat length and thus is more severe in JHD patients."
+        }
+      ],
+      "part": "Weight",
+      "name": "Weight"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [
+    {
+      "text": "JHD can be hard to spot because mood or thinking problems often show up first. These can be mistaken for other mental health or learning conditions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "JHD patients are often difficult to diagnose., this is mainly due to psychiatric and cognitive complaints that are easily misdiagnosed."
+        }
+      ],
+      "name": "Psychiatric or learning disorders"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Valproic acid is a medicine used to treat seizures in JHD. A recent survey found it was the most commonly used seizure medicine, though it is an older drug that needs blood tests to monitor.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Valproic acid was the most commonly used antiseizure medication."
+        },
+        {
+          "src": "S2",
+          "quote": "Despite advances in epilepsy management, older medications requiring lab monitoring and with greater side effect risks continue to be used most often in JHD."
+        }
+      ],
+      "name": "Valproic acid",
+      "use": "Seizures",
+      "watch": "Requires blood tests to monitor; has greater side effect risks than newer options.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "JHD is passed down in a way called autosomal dominant. This means a child can get it from just one parent. In about 80% of cases, the change comes from the father.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S4",
+          "quote": "About 80% of JHD patients inherit the repeat expansion via paternal transmission."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition affects all areas of a child's and family's life. Care needs to address the complex, challenging nature of the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The JHD impacts all domains of child and family function."
+        },
+        {
+          "src": "S3",
+          "quote": "Application of the concept of total pain to JHD informs and guides care for this complex, challenging condition."
+        }
+      ],
+      "title": "Family life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How common are seizures in JHD?",
+      "a": {
+        "text": "One review estimates that 30% to 35% of people with JHD have seizures.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "The most remarkable difference in clinical appearance between JHD and AHD is the higher prevalence of epileptic seizures in the JHD population, estimated to be 30% to 35%."
+          }
+        ]
+      },
+      "b": {
+        "text": "Seizures occur in approximately 30-50% of people with JHD.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "seizures occur in approximately 30-50% of patients with juvenile-onset Huntington disease (JHD) and can be a presenting symptom."
+          }
+        ]
+      }
+    },
+    {
+      "q": "How common is cerebellar atrophy in JHD?",
+      "a": {
+        "text": "Some studies describe severe shrinkage of the cerebellum in a subset of JHD brains, all from childhood-onset cases.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Severe macroscopic cerebellar atrophy is described in a subset of neuropathological and MRI studies of JHD brains, all of them from childhood‐onset cases"
+          }
+        ]
+      },
+      "b": {
+        "text": "Other imaging studies have not found a clear difference in cerebellar size between JHD and adult-onset disease. Some suggest the cerebellum may actually be relatively enlarged in both.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Cross‐sectional imaging studies of cerebellar volume loss in both JHD and AHD patients have failed to replicate group differences in the amount of cerebellar atrophy."
+          },
+          {
+            "src": "S4",
+            "quote": "Of particular interest are two recent in vivo MRI studies that revealed relative enlargement of anterior cerebellar compartments in AHD and JHD subjects when compared with age‐matched controls."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the CAG repeat length, and what does that mean for how the disease might progress?",
+        "Which symptoms should we watch for in the early stages?",
+        "Who on the team is a specialist in childhood movement disorders?"
+      ]
+    },
+    {
+      "when": "For daily care",
+      "qs": [
+        "How can we help with balance and movement problems at home and school?",
+        "What should we do if a seizure happens?",
+        "How can we support our child's mood and behaviour?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "Are there any clinical trials suitable for our child?",
+        "How often should we have brain scans or other tests?",
+        "What kind of support is available for the whole family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known how brain changes during development relate to clinical measures later in life. Because JHD is so rare, there is not enough information to link the size of the gene change or the age a person gets sick with what is happening in the brain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "As to how these pathological changes during brain development relate to clinical measures later in life (eg, AHD) is unknown."
+        },
+        {
+          "src": "S4",
+          "quote": "Due to the low prevalence of JHD there is still a huge lack of data linking CAG repeat length or age at disease onset with the underlying pathophysiology."
+        }
+      ]
+    }
+  ]
+}

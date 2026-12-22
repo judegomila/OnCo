@@ -1,0 +1,457 @@
+{
+  "orpha": "414",
+  "slug": "gyrate-atrophy-of-choroid-and-retina",
+  "name": "Gyrate atrophy of choroid and retina",
+  "synonyms": [
+    "HOGA",
+    "Hyperornithinemia",
+    "Hyperornithinemia-gyrate atrophy of choroid and retina syndrome",
+    "Ornithine aminotransferase deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:414",
+      "url": "https://www.orpha.net/en/disease/detail/414",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Balfoort 2021: A review of treatment modalities in gyrate atrophy of the choroid and retina (GACR)",
+      "url": "https://doi.org/10.1016/j.ymgme.2021.07.010",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Elnahry 2022: Gyrate Atrophy of the Choroid and Retina: A Review",
+      "url": "https://doi.org/10.1177/11206721211067333",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Merino 2024: Gyrate atrophy of the choroid and retina: Update on diagnosis and treatment",
+      "url": "https://doi.org/10.1016/j.oftale.2024.04.009",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Kanninen 2022: First reported case of pregnancy in a patient with ornithine aminotransferase deficiency",
+      "url": "https://doi.org/10.1016/j.nut.2021.111513",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Takki 1981: The natural history of gyrate atrophy of the choroid and retina",
+      "url": "https://doi.org/10.1016/s0161-6420(81)35031-3",
+      "kind": "study"
+    },
+    "S9": {
+      "label": "Valtonen 1999: Central nervous system involvement in gyrate atrophy of the choroid and retina with hyperornithinaemia",
+      "url": "https://doi.org/10.1023/a:1005602405349",
+      "kind": "study"
+    },
+    "S11": {
+      "label": "Balfoort 2024: A cohort study of 19 patients with gyrate atrophy of the choroid and retina (GACR)",
+      "url": "https://doi.org/10.1007/s00417-024-06540-8",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Gyrate atrophy of the choroid and retina is a rare autosomal recessive disease. It usually starts with night blindness in childhood and can lead to blindness.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Gyrate atrophy of the choroid and retina (GACR) is a rare autosomal recessive disease characterised by elevated plasma ornithine levels due to deficiency of the enzyme ornithine aminotransferase (OAT)."
+      },
+      {
+        "src": "S4",
+        "quote": "Patients usually present with night blindness that starts in the first decade of life followed by visual field constriction and eventually diminution of the central visual acuity and blindness."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Gyrate atrophy of the choroid and retina (GACR) is a rare inherited condition. It is passed down in an autosomal recessive way. It is caused by changes in the OAT gene. This means the body cannot make enough of the enzyme ornithine aminotransferase. As a result, the amino acid ornithine builds up in the blood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Gyrate atrophy of the choroid and retina (GACR) is a rare autosomal recessive disease characterised by elevated plasma ornithine levels due to deficiency of the enzyme ornithine aminotransferase (OAT)."
+        },
+        {
+          "src": "S3",
+          "quote": "Gyrate atrophy of the choroid and retina (GACR) is a rare inborn error of amino acid metabolism caused by bi-allelic variations in OAT."
+        }
+      ]
+    },
+    {
+      "text": "The high levels of ornithine damage the choroid and retina, the layers at the back of the eye. This damage starts in the outer edges of the retina and moves toward the centre, causing patches of tissue loss.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The accumulation of this amino acid in plasma leads to the development of patches of chorioretinal atrophy in the peripheral retina extending into the macular area."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms usually appear in childhood. Night blindness is often the first sign, followed by a narrowing of the side vision and eventually a loss of central sight.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients usually present with night blindness that starts in the first decade of life followed by visual field constriction and eventually diminution of the central visual acuity and blindness."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for GACR. Treatment focuses on slowing the damage by changing the diet to limit certain proteins. Some people may also take vitamin B6 or other supplements, but these do not work for everyone.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There is no curative treatment for GACR, although several therapeutic modalities aim to slow progression of the disease by targeting different steps within the ornithine pathway."
+        },
+        {
+          "src": "S3",
+          "quote": "Treatments applied were protein-restricted diets, pyridoxine supplementation, creatine or creatine precursor supplementation, l-lysine supplementation, and proline supplementation."
+        },
+        {
+          "src": "S3",
+          "quote": "Pyridoxine responsiveness was reported in 30% of included mutations."
+        }
+      ]
+    },
+    {
+      "text": "The condition can also affect other parts of the body. Studies have found changes in the brain and muscles.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Early degenerative and atrophic brain changes and abnormal EEG are thus features of GA, in addition to the well-characterized eye and muscle manifestations."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "value": "Childhood"
+    },
+    {
+      "text": "Main eye problem",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Progressive visual loss: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Vision loss"
+    },
+    {
+      "text": "Blood test finding",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hyperornithinemia: Very frequent (99-80%)."
+        }
+      ],
+      "value": "High ornithine"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the OAT gene means the body cannot make enough of a needed enzyme.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Gyrate atrophy of the choroid and retina (GACR) is a rare inborn error of amino acid metabolism caused by bi-allelic variations in OAT."
+        },
+        {
+          "src": "S5",
+          "quote": "Gyrate atrophy of the choroid and retina (GACR) is a rare autosomal recessive disease characterised by elevated plasma ornithine levels due to deficiency of the enzyme ornithine aminotransferase (OAT)."
+        }
+      ]
+    },
+    {
+      "text": "Without this enzyme, an amino acid called ornithine builds up in the blood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Gyrate atrophy (GA) of the choroid and retina is a rare autosomal recessive genetic condition characterized by elevation of the plasma level of the amino acid ornithine due to deficiency of the enzyme ornithine ketoacid aminotransferase."
+        }
+      ]
+    },
+    {
+      "text": "The extra ornithine harms the tissues at the back of the eye.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The accumulation of this amino acid in plasma leads to the development of patches of chorioretinal atrophy in the peripheral retina extending into the macular area."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the side vision narrows and the central vision becomes blurry or lost.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Patients usually present with night blindness followed by constriction of the visual field and, finally, decreased central vision and blindness."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In early childhood, the first sign is often trouble seeing in the dark.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients usually present with night blindness that starts in the first decade of life followed by visual field constriction and eventually diminution of the central visual acuity and blindness."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Night blindness"
+    },
+    {
+      "text": "Cataracts can form.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Mean age at cataract surgery was 28.8 years (n = 11 patients)."
+        }
+      ],
+      "age": "Young adulthood",
+      "title": "Cataracts"
+    },
+    {
+      "text": "Without cataract surgery, 37% of eyes had acuity 20/200 or worse at age 30, and 64% at age 40.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Without benefit of cataract surgery, the percentage of eyes with acuity 20/200 or worse would have been 37% at age 30 and 64% at age 40, but through surgery actually performed was 20% at age 40."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Severe vision loss"
+    }
+  ],
+  "body": [
+    {
+      "text": "The eyes are the main part affected. The layers at the back of the eye break down, causing vision loss, nearsightedness, and cataracts.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Accumulation of ornithine occurs in various body tissues but leads primarily to characteristic ophthalmic manifestations including myopia, cataract, progressive chorioretinal atrophy, and macular changes."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eye damage"
+    },
+    {
+      "text": "The blood has high levels of the amino acid ornithine.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hyperornithinemia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Blood",
+      "name": "High ornithine"
+    },
+    {
+      "text": "Some people have changes in the brain and muscles.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Early degenerative and atrophic brain changes and abnormal EEG are thus features of GA, in addition to the well-characterized eye and muscle manifestations."
+        }
+      ],
+      "part": "Brain and muscles",
+      "name": "Brain and muscle changes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors can tell if someone has GACR by looking at the usual signs, checking for high ornithine in the blood, and finding changes in the OAT gene.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disease is diagnosed by the presence of the characteristic clinical picture, the presence of hyperornithinaemia in plasma and the detection of mutations in the OAT enzyme gene."
+        }
+      ]
+    },
+    {
+      "text": "A blood test checks for high levels of ornithine.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disease is diagnosed by the presence of the characteristic clinical picture, the presence of hyperornithinaemia in plasma and the detection of mutations in the OAT enzyme gene."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test looks for changes in the OAT gene to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disease is diagnosed by the presence of the characteristic clinical picture, the presence of hyperornithinaemia in plasma and the detection of mutations in the OAT enzyme gene."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Choroideremia is another condition that can be mistaken for GACR.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The condition has been reported worldwide and its differential diagnosis is broad and includes choroideremia and retinitis pigmentosa."
+        }
+      ],
+      "name": "Choroideremia"
+    },
+    {
+      "text": "Retinitis pigmentosa is another condition that can be mistaken for GACR.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The condition has been reported worldwide and its differential diagnosis is broad and includes choroideremia and retinitis pigmentosa."
+        }
+      ],
+      "name": "Retinitis pigmentosa"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Eating less protein can lower the level of ornithine in the blood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Protein-restricted diets lowered ornithine levels ranging from 16.0-91.2%."
+        }
+      ],
+      "name": "Protein-restricted diet",
+      "use": "To lower ornithine levels",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Vitamin B6 can help lower ornithine levels in some people, but only if they have certain gene changes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pyridoxine responsiveness was reported in 30% of included mutations."
+        }
+      ],
+      "name": "Vitamin B6 (pyridoxine)",
+      "use": "To lower ornithine levels",
+      "watch": "It only works for some people.",
+      "standing": "In use"
+    },
+    {
+      "text": "Taking lysine, another amino acid, can also lower ornithine levels in the blood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Lysine supplementation decreased ornithine levels with 21-34%."
+        }
+      ],
+      "name": "Lysine",
+      "use": "To lower ornithine levels",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Arginine restriction is the most common therapeutic intervention for this condition, and it is part of life-long dietary modifications. In one pregnancy case, active management with arginine and protein restriction resulted in an uncomplicated term live birth.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There is currently no effective gene therapy and the most common therapeutic intervention mainly involves dietary modifications with arginine restriction."
+        },
+        {
+          "src": "S4",
+          "quote": "Treatment currently depends on life-long dietary modifications including restriction of the amino acid arginine in diet."
+        },
+        {
+          "src": "S6",
+          "quote": "We report on a novel case of ornithine aminotransferase deficiency during pregnancy that was managed actively with arginine and protein restriction with serial amino acid and fetal growth monitoring, resulting in an uncomplicated term live birth."
+        }
+      ],
+      "name": "Arginine",
+      "use": "Dietary modification to manage the condition",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "GACR is passed down in an autosomal recessive way. This means a child needs to inherit two copies of the changed gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy is possible for women with GACR, but it needs careful planning and monitoring to keep both the mother and baby safe.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We report on a novel case of ornithine aminotransferase deficiency during pregnancy that was managed actively with arginine and protein restriction with serial amino acid and fetal growth monitoring, resulting in an uncomplicated term live birth."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the exact cause of my child's vision problems?",
+        "How will we know if the treatment is working?",
+        "What should we watch for at home?"
+      ]
+    },
+    {
+      "when": "When planning treatment",
+      "qs": [
+        "Which diet changes are best for my child?",
+        "Should we try vitamin B6 or other supplements?",
+        "How often will we need blood tests?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What can we do to help my child see as well as possible?",
+        "How will this affect my child's school or work?",
+        "Can we have genetic testing for other family members?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Doctors do not yet know exactly how high levels of ornithine damage the eye, or if there are other chemicals involved.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Future research should be aimed at 1) Unravelling the OAT biochemical pathway to identify other possible pathologic metabolites besides ornithine, 2) Pre-defining GACR specific clinical outcome measures, and 3) Establishing an international historical cohort."
+        }
+      ]
+    },
+    {
+      "text": "There is no agreed-upon way to measure how well treatments are working, so it is hard to compare different studies.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The lack of pre-defined clinical outcome measures and structural follow-up in all included studies impeded conclusions on clinical effectiveness."
+        }
+      ]
+    }
+  ]
+}

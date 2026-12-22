@@ -1,0 +1,557 @@
+{
+  "hub": "tsc-infantile-spasms",
+  "orpha": "697160",
+  "slug": "infantile-epileptic-spasms-syndrome",
+  "name": "Infantile epileptic spasms syndrome",
+  "synonyms": [
+    "IESS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:697160",
+      "url": "https://www.orpha.net/en/disease/detail/697160",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Briscoe 2026: Treatment Practices for Infantile Epileptic Spasms Syndrome: Consensus and Variation in Major Pediatric Epilepsy Centers",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2025.10.005",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Erdemir 2026: Diagnosis and management guidelines for infantile epileptic spasms syndrome around the world: A scoping review and comparative study of international approaches",
+      "url": "https://doi.org/10.1002/epi.70329",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Katyayan 2026: Management of Infantile Epileptic Spasms Syndrome: A survey of US pediatric hospitals",
+      "url": "https://doi.org/10.1002/epi4.70309",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Snyder 2024: Genetic Advancements in Infantile Epileptic Spasms Syndrome and Opportunities for Precision Medicine",
+      "url": "https://doi.org/10.3390/genes15030266",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Xu 2023: Efficacy of vigabatrin in the treatment of infantile epileptic spasms syndrome: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1002/epi4.12703",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Ng 2024: Mechanisms of infantile epileptic spasms syndrome: What have we learned from animal models?",
+      "url": "https://doi.org/10.1111/epi.17841",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Devi 2024: First-choice hormonal therapies for children with infantile epileptic spasms syndrome in South Asia: A network meta-analysis of randomized controlled trials",
+      "url": "https://doi.org/10.1002/epi4.13086",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Macdonald-Laurs 2024: Identification and treatment of surgically-remediable causes of infantile epileptic spasms syndrome",
+      "url": "https://doi.org/10.1080/14737175.2024.2360117",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Stafstrom 2026: Infantile epileptic spasms syndrome: Mechanisms and therapeutic approaches",
+      "url": "https://doi.org/10.1016/j.neurot.2025.e00822",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Modgil 2025: Understanding the neurobiology of infantile epileptic spasms syndrome (IESS): A comprehensive review",
+      "url": "https://doi.org/10.1016/j.seizure.2025.10.007",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Nagarajan 2023: Landscape of genetic infantile epileptic spasms syndrome-A multicenter cohort of 124 children from India",
+      "url": "https://doi.org/10.1002/epi4.12811",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Dozieres-Puyravel 2024: Real-life data comparing the efficacy of vigabatrin and oral steroids given sequentially or combined for infantile epileptic spasms syndrome",
+      "url": "https://doi.org/10.1016/j.ejpn.2023.11.009",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Sun 2024: Safety and efficacy of melatonin supplementation as an add-on treatment for infantile epileptic spasms syndrome: A randomized, placebo-controlled, double-blind trial",
+      "url": "https://doi.org/10.1111/jpi.12922",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Mahesan 2025: Safety, Efficacy, and Tolerability of Ketogenic Diet Versus Adrenocorticotropic Hormone in Infantile Epileptic Spasms Syndrome: A Randomized Controlled Trial",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2025.05.027",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Dressler 2025: Role of the Ketogenic Diet Therapy and ACTH as Second Treatments in Drug-Resistant Infantile Epileptic Spasms Syndrome",
+      "url": "https://doi.org/10.3390/nu17132085",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Thaher 2025: Clinical Features and Predictors of Unfavorable Outcomes in Infantile Epileptic Spasms Syndrome: Results from a Multiancestry Cohort",
+      "url": "https://doi.org/10.1177/08830738251326631",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Gowda 2026: A prospective, open-label randomized controlled trial: efficacy of prednisolone with vitamin B12 versus prednisolone in children with infantile epileptic spasms syndrome",
+      "url": "https://doi.org/10.1016/j.seizure.2026.10.004",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Krishna 2026: Impact of Etiology and Lead Time to Treatment with First-Line Agents on Outcome of Infantile Epileptic Spasms Syndrome: A Retrospective Cohort from Low- and Middle-Income Country",
+      "url": "https://doi.org/10.1055/a-2987-4550",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Infantile epileptic spasms syndrome is a severe childhood brain condition causing spasms and developmental delays. It needs urgent treatment to protect development.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Infantile epileptic spasms syndrome (IESS) is a devastating developmental epileptic encephalopathy (DEE) consisting of epileptic spasms, as well as one or both of developmental regression or stagnation and hypsarrhythmia on EEG."
+      },
+      {
+        "src": "S4",
+        "quote": "Infantile epileptic spasms syndrome (IESS) is an epileptic encephalopathy requiring rapid diagnosis and treatment to optimize neurodevelopmental outcomes."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Infantile epileptic spasms syndrome is a type of developmental and epileptic encephalopathy. Doctors identify it by epileptic spasms. They also look for one or both of these: a loss of skills or a pause in development, and a specific brain wave pattern called hypsarrhythmia seen on an electroencephalogram.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Infantile epileptic spasms syndrome (IESS) is a devastating developmental epileptic encephalopathy (DEE) consisting of epileptic spasms, as well as one or both of developmental regression or stagnation and hypsarrhythmia on EEG."
+        }
+      ]
+    },
+    {
+      "text": "The causes are varied. About 60% of cases are structural, metabolic, or infectious, while the rest are genetic or unknown. 70 single-gene pathogenic variants have been linked to the condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A myriad of aetiologies are associated with the development of IESS; broadly, 60% of cases are thought to be structural, metabolic or infectious in nature, with the remainder genetic or of unknown cause."
+        },
+        {
+          "src": "S6",
+          "quote": "over 28 copy number variants and 70 single gene pathogenic variants related to IESS have been discovered to date."
+        }
+      ]
+    },
+    {
+      "text": "Vigabatrin is the preferred first-line treatment for children with tuberous sclerosis complex. For other causes, hormonal therapy is often more effective than vigabatrin alone.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Hormonal monotherapy is better than VGB monotherapy for non-TSC-associated IESS. But for patients with IESS due to TSC, VGB is the first choice."
+        },
+        {
+          "src": "S4",
+          "quote": "Vigabatrin was universally recommended as first-line therapy for IESS-associated tuberous sclerosis complex."
+        }
+      ]
+    },
+    {
+      "text": "One trial found the ketogenic diet may not be inferior to ACTH as a first-line treatment and had fewer side effects and relapses. It is also effective as a second-line treatment if the first option fails.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "KD may not be inferior to ACTH as first-line therapy for IESS with a better side effect profile and fewer relapses compared with ACTH."
+        },
+        {
+          "src": "S21",
+          "quote": "KDT is at least as effective as ACTH as a second treatment and significantly more effective than ASMs in achieving sustained seizure freedom in infants with IESS."
+        }
+      ]
+    },
+    {
+      "text": "Epilepsy surgery is underutilized but can be beneficial for children with surgically remediable causes. Early surgery can improve long-term seizure and developmental outcomes.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Overcoming the barriers that result in under-recognition of surgical candidates and underutilization of epilepsy surgery in IESS will improve long-term seizure and developmental outcomes."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy, Neonatal."
+        }
+      ],
+      "value": "Neonatal, infancy, or childhood"
+    },
+    {
+      "text": "Main brain wave pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypsarrhythmia: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Hypsarrhythmia"
+    },
+    {
+      "text": "Developmental impact",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Developmental regression: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Developmental regression"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A cause, such as a genetic change or brain injury, is associated with the development of the condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A myriad of aetiologies are associated with the development of IESS; broadly, 60% of cases are thought to be structural, metabolic or infectious in nature, with the remainder genetic or of unknown cause."
+        }
+      ]
+    },
+    {
+      "text": "This leads to an imbalance between excitatory and inhibitory signals in the brain.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "A key mechanism in IESS is an imbalance between excitatory and inhibitory neurotransmission."
+        }
+      ]
+    },
+    {
+      "text": "The brain becomes overly active, which is observed in children with the condition.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Early disruption of GABAergic signaling, along with pathogenic variations in genes encoding ion channels leads to hyperexcitability observed in children with IESS."
+        }
+      ]
+    },
+    {
+      "text": "The condition is a developmental epileptic encephalopathy, meaning it affects brain development.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Infantile epileptic spasms syndrome (IESS) is a devastating developmental epileptic encephalopathy (DEE) consisting of epileptic spasms, as well as one or both of developmental regression or stagnation and hypsarrhythmia on EEG."
+        }
+      ]
+    },
+    {
+      "text": "Developmental regression is a very frequent feature of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Developmental regression: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In one study of children with a genetic form of the condition, spasms began at a median age of 5 months. In another study, the mean age at onset was 6.6 months.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The median age at the onset of epileptic spasms (ES) and establishment of genetic diagnosis was 5 and 12 months, respectively."
+        },
+        {
+          "src": "S24",
+          "quote": "The mean age at onset of spasms was 6.6 months (±3.5 mo)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain is the primary organ affected, showing abnormal electrical activity (hypsarrhythmia) and developmental delays.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Infantile epileptic spasms syndrome (IESS) is a devastating developmental epileptic encephalopathy (DEE) consisting of epileptic spasms, as well as one or both of developmental regression or stagnation and hypsarrhythmia on EEG."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Some children may have abnormal skin morphology.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal skin morphology: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors diagnose the condition by seeing epileptic spasms. They also look for one or both of these: a loss of skills or a pause in development, and a specific brain wave pattern called hypsarrhythmia.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Infantile epileptic spasms syndrome (IESS) is a devastating developmental epileptic encephalopathy (DEE) consisting of epileptic spasms, as well as one or both of developmental regression or stagnation and hypsarrhythmia on EEG."
+        }
+      ]
+    },
+    {
+      "text": "An EEG is the key test, recommended by nearly all international guidelines.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Electroencephalography was recommended in nearly all guidelines (27/28, 96%)"
+        }
+      ]
+    },
+    {
+      "text": "A brain MRI and genetic testing are also commonly done to find the underlying cause.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Nearly all (> 90%) obtained an MRI brain and genetic testing at initial diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Vigabatrin is a standard first-line treatment for children with tuberous sclerosis complex.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Vigabatrin was universally recommended as first-line therapy for IESS-associated tuberous sclerosis complex."
+        }
+      ],
+      "name": "Vigabatrin",
+      "use": "First-line treatment for tuberous sclerosis complex",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Epilepsy surgery is an option for children with surgically remediable causes.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Overcoming the barriers that result in under-recognition of surgical candidates and underutilization of epilepsy surgery in IESS will improve long-term seizure and developmental outcomes."
+        }
+      ],
+      "name": "Epilepsy surgery",
+      "use": "For surgically remediable causes",
+      "watch": "It is underutilized.",
+      "standing": "In use"
+    },
+    {
+      "text": "Melatonin is being studied as an add-on treatment to improve sleep.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "For IESS children treated with ACTH, the addition of melatonin was found to improve sleep quality, shorten sleep onset latency, and increase blood melatonin levels."
+        },
+        {
+          "src": "S19",
+          "quote": "No adverse effects related to melatonin were observed in the study, and there were no significant differences in adverse effects between the melatonin and placebo groups."
+        }
+      ],
+      "name": "Melatonin",
+      "use": "Add-on treatment to improve sleep",
+      "watch": "No adverse effects related to melatonin were observed in the study.",
+      "standing": "In trials"
+    },
+    {
+      "text": "ACTH is a standard first-line treatment for infantile epileptic spasms syndrome. In a randomized trial, it stopped spasms in some children, but it can cause side effects such as weight gain and high blood pressure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "While the first therapies for IESS with adrenocorticotrophic hormone, prednisolone, or vigabatrin are widely established as a standard, we hypothesized that the treatment protocols of how these therapies should be implemented varied across medical centers."
+        },
+        {
+          "src": "S11",
+          "quote": "After 2-week treatment, dexamethasone (OR: 6.72; 95% CI: 1.47, 30.72), adrenocorticotropic hormone therapy (ACTH) high dose (HD) (OR: 5.30; 95% CI: 1.05, 26.91), and prednisolone HD (OR: 2.41; 95% CI:1.07, 5.46) had shown significantly greater efficacy for cessation of EScompared with ACTH low dose (LD)."
+        },
+        {
+          "src": "S11",
+          "quote": "Safety outcomes revealed that hypertension was significantly less common with ACTH LD and prednisolone HD as compared with ACTH HD."
+        },
+        {
+          "src": "S29",
+          "quote": "Adverse effects occurred in 48%, most commonly irritability (64.5%) and weight gain (22.5%)."
+        }
+      ],
+      "name": "ACTH",
+      "use": "First-line treatment for infantile epileptic spasms syndrome",
+      "watch": "Side effects such as weight gain and high blood pressure",
+      "standing": "In use"
+    },
+    {
+      "text": "Oral corticosteroids like prednisolone are a standard first-line treatment for infantile epileptic spasms syndrome. In a randomized trial, they stopped spasms in some children, but they can cause side effects such as weight gain and stomach irritation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "While the first therapies for IESS with adrenocorticotrophic hormone, prednisolone, or vigabatrin are widely established as a standard, we hypothesized that the treatment protocols of how these therapies should be implemented varied across medical centers."
+        },
+        {
+          "src": "S11",
+          "quote": "After 2-week treatment, dexamethasone (OR: 6.72; 95% CI: 1.47, 30.72), adrenocorticotropic hormone therapy (ACTH) high dose (HD) (OR: 5.30; 95% CI: 1.05, 26.91), and prednisolone HD (OR: 2.41; 95% CI:1.07, 5.46) had shown significantly greater efficacy for cessation of EScompared with ACTH low dose (LD)."
+        },
+        {
+          "src": "S28",
+          "quote": "The most common adverse effects were weight gain and gastritis."
+        }
+      ],
+      "name": "Oral corticosteroids",
+      "use": "First-line treatment for infantile epileptic spasms syndrome",
+      "watch": "Side effects such as weight gain and stomach irritation",
+      "standing": "In use"
+    },
+    {
+      "text": "The ketogenic diet is a treatment for infantile epileptic spasms syndrome. In a randomized trial, it stopped spasms in some children, and it may have fewer side effects than ACTH and fewer relapses.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Conclusions KD may not be inferior to ACTH as first-line therapy for IESS with a better side effect profile and fewer relapses compared with ACTH."
+        },
+        {
+          "src": "S20",
+          "quote": "The electroclinical spasm cessation rates were similar."
+        },
+        {
+          "src": "S21",
+          "quote": "KDT as the second treatment achieved sustained seizure freedom in 50% (12/24), compared to 19% (3/16) with ACTH and 9% (2/22) with ASMs."
+        }
+      ],
+      "name": "Ketogenic diet",
+      "use": "Treatment for infantile epileptic spasms syndrome",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can be inherited in different ways, including autosomal dominant, autosomal recessive, and X-linked dominant.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, X-linked dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition is associated with developmental regression or stagnation, which can affect a child's ability to learn and develop.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Infantile epileptic spasms syndrome (IESS) is a devastating developmental epileptic encephalopathy (DEE) consisting of epileptic spasms, as well as one or both of developmental regression or stagnation and hypsarrhythmia on EEG."
+        }
+      ],
+      "title": "Development"
+    },
+    {
+      "text": "Sleep quality can be affected, and melatonin has been found to improve sleep in some children.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "For IESS children treated with ACTH, the addition of melatonin was found to improve sleep quality, shorten sleep onset latency, and increase blood melatonin levels."
+        }
+      ],
+      "title": "Sleep"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is combination therapy or sequential therapy better as first-line treatment?",
+      "a": {
+        "text": "Some real-life data suggest that combination therapy (vigabatrin and steroids together) is a useful first-line treatment.",
+        "evidence": [
+          {
+            "src": "S18",
+            "quote": "Real-life data confirm the interest of combination therapy as a first-line treatment for IESS."
+          }
+        ]
+      },
+      "b": {
+        "text": "However, a meta-analysis of randomized controlled trials found no significant difference in efficacy between combination therapy and hormonal monotherapy.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "There was no significant difference in the efficiency of VGB combined with hormonal therapy vs hormonal monotherapy for IESS (two RCTs, OR = 0.75, 95% CI = 0.09-6.45)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the likely cause of my child's IESS?",
+        "What tests do we need to do to find the cause?",
+        "What is the best first-line treatment for my child?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What side effects should we watch for?",
+        "How will we know if the treatment is working?",
+        "What should we do if the spasms come back?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What kind of developmental support does my child need?",
+        "How often will we need to see a specialist?",
+        "What are the long-term outlooks for my child?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact neurobiological underpinnings of IESS remain poorly understood, which makes it hard to develop new treatments.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Despite these long-recognized clinical features and laboratory investigations using a multiplicity of animal models with different epileptogenic mechanisms, the neurobiological underpinnings of IESS remain poorly understood, hampering the development of alternative treatments."
+        }
+      ]
+    },
+    {
+      "text": "The identity of the final common pathway in the development of IESS is unknown.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The identity of this final common pathway is unknown, but it may represent a novel therapeutic target for infantile spasms."
+        }
+      ]
+    }
+  ]
+}

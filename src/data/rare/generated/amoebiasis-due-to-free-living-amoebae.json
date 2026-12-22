@@ -1,0 +1,393 @@
+{
+  "orpha": "68",
+  "slug": "amoebiasis-due-to-free-living-amoebae",
+  "name": "Amoebiasis due to free-living amoebae",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:68",
+      "url": "https://www.orpha.net/en/disease/detail/68",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Delumeau 2023: Bacterial microbiota management in free-living amoebae (Heterolobosea lineage) isolated from water: The impact of amoebae identity, grazing conditions, and passage number",
+      "url": "https://doi.org/10.1016/j.scitotenv.2023.165816",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Król-Turmińska 2017: Human infections caused by free-living amoebae",
+      "url": "https://doi.org/10.5604/12321966.1233568",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Carrijo-Carvalho 2017: Therapeutic agents and biocides for ocular infections by free-living amoebae of Acanthamoeba genus",
+      "url": "https://doi.org/10.1016/j.survophthal.2016.10.009",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Kofman 2022: Infections Caused by Free-Living Amoebae",
+      "url": "https://doi.org/10.1128/jcm.00228-21",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Otero-Ruiz 2022: Distribution and Current State of Molecular Genetic Characterization in Pathogenic Free-Living Amoebae",
+      "url": "https://doi.org/10.3390/pathogens11101199",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Taravaud 2021: Drugs used for the treatment of cerebral and disseminated infections caused by free-living amoebae",
+      "url": "https://doi.org/10.1111/cts.12955",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Chaúque 2022: Prevalence of free-living amoebae in swimming pools and recreational waters, a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1007/s00436-022-07631-3",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Saburi 2017: Free-living amoebae in the water resources of Iran: a systematic review",
+      "url": "https://doi.org/10.1007/s12639-017-0950-2",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Amoebiasis due to free-living amoebae is an infection caused by free-living amoebae found in water and soil. It is difficult to diagnose.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Among free-living amoebae that are widely distributed in nature only four genera/species are known as agents of human infections:[i] Acanthamoeba spp., Naegleriafowleri, Balamuthia mandrillaris[/i] and[i] Sappiniapedata[/i]."
+      },
+      {
+        "src": "S7",
+        "quote": "These amoebae are found in water and soil worldwide."
+      },
+      {
+        "src": "S5",
+        "quote": "Amoebic diseases are difficult to diagnose which leads to delayed treatment, and result in a high mortality rate."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Free-living amoebae are single-celled organisms found in water and soil. Four genera are known to cause human infections: Acanthamoeba, Naegleria fowleri, Balamuthia mandrillaris, and Sappinia pedata. These organisms are not well adapted to parasitism and can exist in the environment without a host.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Among free-living amoebae that are widely distributed in nature only four genera/species are known as agents of human infections:[i] Acanthamoeba spp., Naegleriafowleri, Balamuthia mandrillaris[/i] and[i] Sappiniapedata[/i]. These amoebae are not well adapted to parasitism, and could exist in the human environment without the need for a host."
+        },
+        {
+          "src": "S7",
+          "quote": "These amoebae are found in water and soil worldwide."
+        }
+      ]
+    },
+    {
+      "text": "Naegleria fowleri causes a fast, severe brain infection called primary amoebic meningoencephalitis. Acanthamoeba and Balamuthia mandrillaris cause a different brain infection called granulomatous amoebic encephalitis. This one often looks like a lump in the brain. Acanthamoeba can also infect the eye. Both Acanthamoeba and Balamuthia can infect the skin and the lining of the airways.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Acanthamoeba spp. and B. mandrillaris cause granulomatous amoebic encephalitis (GAE), which usually presents as a mass, while N. fowleri causes primary amoebic meningoencephalitis (PAM). Acanthamoeba spp. can also cause keratitis, and both Acanthamoeba spp. and B. mandrillaris can cause lesions in skin and respiratory mucosa."
+        }
+      ]
+    },
+    {
+      "text": "These infections are rare, so they are hard to diagnose. If doctors do not think of them, they may be mistaken for more common illnesses. Looking at samples under a microscope is the main first step. But the amoeba can look like other cells, such as macrophages, or like other germs. A specialist in infectious disease pathology or clinical microbiology may need to be asked for help. Tests that look for the amoeba’s genetic material can help, but only specialist centres have them.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "These amoebae can be difficult to diagnose clinically as these infections are rare and, if not suspected, can be misdiagnosed with other more common diseases. Microscopy continues to be the key first step in diagnosis, but the amoeba can be confused with macrophages or other infectious agents if an expert in infectious disease pathology or clinical microbiology is not consulted. Although molecular methods can be helpful in establishing the diagnosis, these are only available in referral centers."
+        }
+      ]
+    },
+    {
+      "text": "Treatment uses a mix of antibiotics and antifungal medicines. There is no agreed treatment for these brain infections. Doctors often try a wide range of drugs, but these can be very toxic.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Treatment requires combination of antibiotics and antifungals and, even with prompt diagnosis and treatment, the mortality for neurological disease is extremely high."
+        },
+        {
+          "src": "S9",
+          "quote": "No consensus treatment has been established for cerebral FLA infections or EDA. The therapy of cerebral and disseminated FLA infections often empirically associates a large diversity of drugs, all exhibiting a high toxicity."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Four genera of free-living amoebae are known to cause human infections.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "among free-living amoebae that are widely distributed in nature only four genera/species are known as agents of human infections:[i] acanthamoeba spp., naegleriafowleri, balamuthia mandrillaris[/i] and[i] sappiniapedata[/i]."
+        }
+      ],
+      "value": "4 genera"
+    },
+    {
+      "text": "Free-living amoebae are found in 44.34% of swimming pools and recreational waters.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "A total of 106 studies were included and an overall prevalence of FLA in swimming pools and recreational waters of 44.34% (95% CI = 38.57-50.18) was found."
+        }
+      ],
+      "value": "44.34%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Free-living amoebae live in water and soil.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "These amoebae are found in water and soil worldwide."
+        }
+      ]
+    },
+    {
+      "text": "People can be exposed through contact with contaminated water.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Free-living amoebae (FLA) are cosmopolitan microorganisms known to be pathogenic to humans who often have a history of contact with contaminated water."
+        }
+      ]
+    },
+    {
+      "text": "The amoebae can invade the body and cause infection.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Free-living amoebae (FLA) are a group of protozoa with the capabilities of growth in the environment and invasion to the human body which have been isolated from different water sources."
+        }
+      ]
+    },
+    {
+      "text": "Naegleria fowleri causes an acute infection called primary amoebic meningoencephalitis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Naegleria fowleri is the causative agent of an acute infection called primary amoebic meningoencephalitis (PAM)"
+        }
+      ]
+    },
+    {
+      "text": "Acanthamoeba and Balamuthia cause an infection called granulomatous amoebic encephalitis. Acanthamoeba can also rarely spread to other parts of the body, such as the skin, sinuses, or bones.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Acanthamoeba spp. and B. mandrillaris cause granulomatous amoebic encephalitis (GAE), which usually presents as a mass"
+        },
+        {
+          "src": "S9",
+          "quote": "Acanthamoeba sp. can also rarely disseminate to diverse organs, such as the skin, sinuses, or bones, and cause extracerebral disseminated acanthamebiasis (EDA)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Acanthamoeba and Balamuthia can cause brain infection in immunocompromised patients, but Balamuthia has also been described in immunocompetent patients.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "of these some (T1, T2, T4, T5, T10, T12, and T18) are known to be capable of causing granulomatous amoebic encephalitis (GAE) mainly in immunocompromised patients while other genotypes (T2, T3, T4, T5, T6, T10, T11, T12, and T15) cause Acanthamoeba keratitis mainly in otherwise healthy patients. Meanwhile, Naegleria fowleri is the causative agent of an acute infection called primary amoebic meningoencephalitis (PAM), while Balamuthia mandrillaris , like some Acanthamoeba genotypes, causes GAE, differing from the latter in the description of numerous cases in patients immunocompetent."
+        }
+      ],
+      "age": "Immunocompromised, but Balamuthia also in immunocompetent",
+      "title": "Immunocompromised"
+    }
+  ],
+  "body": [
+    {
+      "text": "Naegleria fowleri causes primary amoebic meningoencephalitis. Acanthamoeba and Balamuthia cause granulomatous amoebic encephalitis, which can present as a mass. Symptoms include headache, fever, confusion, seizures, and loss of consciousness.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Acanthamoeba spp. and B. mandrillaris cause granulomatous amoebic encephalitis (GAE), which usually presents as a mass, while N. fowleri causes primary amoebic meningoencephalitis (PAM)."
+        },
+        {
+          "src": "S1",
+          "quote": "Headache: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fever: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Confusion: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Loss of consciousness: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Acanthamoeba can rarely spread to the skin, sinuses, or bones.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Acanthamoeba sp. can also rarely disseminate to diverse organs, such as the skin, sinuses, or bones, and cause extracerebral disseminated acanthamebiasis (EDA)."
+        }
+      ],
+      "part": "Skin, sinuses, bones",
+      "name": "Other organs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Looking at samples under a microscope is the main first step in diagnosis. But the amoeba can look like other cells, such as macrophages, or like other germs. A specialist in infectious disease pathology or clinical microbiology may need to be asked for help.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Microscopy continues to be the key first step in diagnosis, but the amoeba can be confused with macrophages or other infectious agents if an expert in infectious disease pathology or clinical microbiology is not consulted."
+        }
+      ]
+    },
+    {
+      "text": "Molecular methods can be helpful in establishing the diagnosis, but these are only available in referral centers.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Although molecular methods can be helpful in establishing the diagnosis, these are only available in referral centers."
+        }
+      ]
+    },
+    {
+      "text": "These infections are rare and can be misdiagnosed with other more common diseases if not suspected.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "These amoebae can be difficult to diagnose clinically as these infections are rare and, if not suspected, can be misdiagnosed with other more common diseases."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "These infections can be mistaken for other more common diseases because they are rare and difficult to diagnose.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "These amoebae can be difficult to diagnose clinically as these infections are rare and, if not suspected, can be misdiagnosed with other more common diseases."
+        }
+      ],
+      "name": "Other common diseases"
+    },
+    {
+      "text": "On microscopy, the amoeba can be confused with macrophages or other infectious agents.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Microscopy continues to be the key first step in diagnosis, but the amoeba can be confused with macrophages or other infectious agents if an expert in infectious disease pathology or clinical microbiology is not consulted."
+        }
+      ],
+      "name": "Macrophages or other infectious agents"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Putting biguanide and diamidine antiseptic solutions on the eye is the first treatment used for Acanthamoeba keratitis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Topical application of biguanide and diamidine antiseptic solutions is the first-line therapy."
+        }
+      ],
+      "name": "Biguanide and diamidine antiseptic solutions",
+      "use": "Acanthamoeba keratitis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Treatment for cerebral and disseminated free-living amoeba infections requires a combination of antibiotics and antifungals. No consensus treatment has been established.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Treatment requires combination of antibiotics and antifungals and, even with prompt diagnosis and treatment, the mortality for neurological disease is extremely high."
+        },
+        {
+          "src": "S9",
+          "quote": "No consensus treatment has been established for cerebral FLA infections or EDA. The therapy of cerebral and disseminated FLA infections often empirically associates a large diversity of drugs, all exhibiting a high toxicity."
+        }
+      ],
+      "name": "Combination of antibiotics and antifungals",
+      "use": "Cerebral and disseminated free-living amoeba infections",
+      "watch": "High toxicity of drugs and extremely high mortality even with prompt treatment.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance is not applicable for this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "Could this be a free-living amoeba infection?",
+        "What tests can confirm the diagnosis?",
+        "Do we need to see a specialist in infectious disease pathology?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What combination of medicines is recommended?",
+        "What side effects should we watch for?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "Prevention",
+      "qs": [
+        "How can we reduce the risk of exposure to contaminated water?",
+        "Are there specific precautions for swimming or contact lens use?",
+        "What should we do if symptoms appear after water exposure?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The natural bacterial microbiota associated with free-living amoebae remains largely unknown.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Yet, the natural bacterial microbiota associated with FLA remains largely unknown."
+        }
+      ]
+    },
+    {
+      "text": "There is no consensus treatment for cerebral free-living amoeba infections.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "No consensus treatment has been established for cerebral FLA infections or EDA."
+        }
+      ]
+    }
+  ]
+}

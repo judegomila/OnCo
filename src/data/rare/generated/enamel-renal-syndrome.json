@@ -1,0 +1,448 @@
+{
+  "orpha": "1031",
+  "slug": "enamel-renal-syndrome",
+  "name": "Enamel-renal syndrome",
+  "synonyms": [
+    "Amelogenesis imperfecta-nephrocalcinosis syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1031",
+      "url": "https://www.orpha.net/en/disease/detail/1031",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Erkapers 2024: A case of enamel renal syndrome from a novel genetic mutation, multidisciplinary management and long-term prognosis",
+      "url": "https://doi.org/10.48101/ujms.v129.10228",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Eid 2026: Enamel renal syndrome due to FAM20A mutations: challenging kidney management in view of nephrocalcinosis, hypophosphatemia and hypocalciuria",
+      "url": "https://doi.org/10.1186/s13023-026-04232-6",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Farias 2021: Enamel Renal Syndrome: A Systematic Review",
+      "url": "https://doi.org/10.4103/ijn.ijn_27_19",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Koul 2025: Enamel renal gingival syndrome in Indian scenario: A systematic review",
+      "url": "https://doi.org/10.1016/j.mjafi.2024.09.003",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Enamel-renal syndrome is an inherited condition that affects the teeth and kidneys. It causes disturbed enamel formation and calcium deposits in the kidneys.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S2",
+        "quote": "The main symptoms are disturbed amelogenesis and nephrocalcinosis."
+      },
+      {
+        "src": "S2",
+        "quote": "nephrocalcinosis, a condition characterised by deposition of calcium in renal tissue"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Enamel-renal syndrome is a rare autosomal recessive disorder caused by changes in the FAM20A gene. It is characterised by a distinct oral profile, including thin or absent tooth enamel, and kidney problems such as calcium deposits in the renal tissue.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The enamel renal syndrome (ERS) is a rare autosomal recessive disease that is associated with mutations in the FAM20A gene. The syndrome is characterized by impaired amelogenesis of the hypoplastic type and nephrocalcinosis, presenting with presence of thin or absence of enamel, late dental eruption, intrapulpal calcifications, bilateral nephrocalcinosis, and normal plasma calcium level."
+        }
+      ]
+    },
+    {
+      "text": "The condition is very rare, with an estimated prevalence of less than 1 in 1,000,000 people worldwide. It is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "Dental features are usually the first to appear in childhood. Kidney involvement is often silent in early life but can progress to impaired kidney function, recurrent urinary infections, or renal tubular acidosis in late childhood or early adulthood.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The oral phenotype is evident in childhood, whereas the renal involvement is clinically silent at this age and requires further investigation for detection at later age."
+        },
+        {
+          "src": "S3",
+          "quote": "Nephrocalcinosis is often asymptomatic but can progress during late childhood or early adulthood to impaired renal function, recurrent urinary infections, and renal tubular acidosis."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often delayed because dental problems can be mistaken for isolated enamel defects. A multidisciplinary approach involving dentists, geneticists, and nephrologists is essential for correct diagnosis and long-term management.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Because of its rarity, ERS is under-recognised by many dentists and physicians. Clinical similarities between isolated AI and ERS often result in an AI diagnosis, but no further investigations are carried out to exclude syndromic AI as ERS."
+        },
+        {
+          "src": "S3",
+          "quote": "These cases highlight the need for interdisciplinary collaboration between pediatric nephrologists, dental specialists and geneticists, to ensure that patients receive timely renal evaluation."
+        }
+      ]
+    },
+    {
+      "text": "Management includes monitoring kidney function. The long-term renal prognosis appears good, and lifelong surveillance is recommended.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The prognosis for renal function seems to be good. However, lifelong surveillance of renal function is recommended."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Very rare",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "The condition is caused by changes in the FAM20A gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: FAM20A."
+        }
+      ],
+      "value": "FAM20A"
+    },
+    {
+      "text": "Most people with the condition have calcium deposits in the kidneys.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Nephrocalcinosis: Very frequent (99-80%)."
+        }
+      ],
+      "value": "99-80%"
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two copies of a changed FAM20A gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by impaired formation of tooth enamel, leading to thin or missing enamel.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The syndrome is characterized by impaired amelogenesis of the hypoplastic type and nephrocalcinosis, presenting with presence of thin or absence of enamel"
+        }
+      ]
+    },
+    {
+      "text": "The condition is associated with calcium building up in the kidney tissue.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Enamel renal syndrome is also associated with nephrocalcinosis, a condition characterised by deposition of calcium in renal tissue, usually in the renal medulla"
+        }
+      ]
+    },
+    {
+      "text": "Over time, these calcium deposits can lead to reduced kidney function, recurrent urinary infections, or renal tubular acidosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Nephrocalcinosis is often asymptomatic but can progress during late childhood or early adulthood to impaired renal function, recurrent urinary infections, and renal tubular acidosis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Dental features are evident in childhood.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The oral phenotype is evident in childhood"
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Kidney problems are often silent in childhood but require further investigation for detection at a later age.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The oral phenotype is evident in childhood, whereas the renal involvement is clinically silent at this age and requires further investigation for detection at later age."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In late childhood or early adulthood, kidney calcium deposits may progress to reduced kidney function, recurrent urinary infections, or renal tubular acidosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Nephrocalcinosis is often asymptomatic but can progress during late childhood or early adulthood to impaired renal function, recurrent urinary infections, and renal tubular acidosis."
+        }
+      ],
+      "age": "Late childhood or early adulthood",
+      "title": "Late childhood or early adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Thin or missing enamel, yellow-brown discolouration, delayed eruption, and overgrowth of the gums.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of dental enamel: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed eruption of teeth: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Amelogenesis imperfecta: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Yellow-brown discoloration of the teeth: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gingival overgrowth: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Teeth",
+      "name": "Teeth"
+    },
+    {
+      "text": "Calcium deposits in the kidney tissue and reduced kidney function are common features.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Nephrocalcinosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Renal insufficiency: Frequent (79-30%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Lifelong surveillance of kidney function is recommended.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, lifelong surveillance of renal function is recommended."
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Renal function tests",
+      "who": "",
+      "start": "",
+      "repeat": "Lifelong"
+    },
+    {
+      "text": "Renal ultrasound every 5 years is proposed for patients with a normal initial ultrasound.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "we propose performing a renal US every 5 years in ERS patients seen in pediatric nephrology with normal renal US."
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Renal ultrasound",
+      "who": "Pediatric nephrologist",
+      "start": "",
+      "repeat": "Every 5 years"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition is often first suspected by a dentist who notices unusual dental features. A clinical diagnosis can be established, followed by referral to a nephrologist.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Many times, it could be a dentist who may be the first person to encounter and diagnose such a condition."
+        },
+        {
+          "src": "S2",
+          "quote": "A clinical diagnosis of ERS was established, followed by referral to the Nephrology Clinic at Uppsala University Hospital."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed if dental problems are treated as isolated enamel defects without further investigation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinical similarities between isolated AI and ERS often result in an AI diagnosis, but no further investigations are carried out to exclude syndromic AI as ERS."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Clinical similarities between isolated amelogenesis imperfecta and enamel-renal syndrome often result in a diagnosis of isolated amelogenesis imperfecta, but no further investigations are carried out to exclude the syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinical similarities between isolated AI and ERS often result in an AI diagnosis, but no further investigations are carried out to exclude syndromic AI as ERS."
+        }
+      ],
+      "name": "Isolated amelogenesis imperfecta"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Potassium citrate is used to increase urinary citrate levels, which decreases the risk of kidney stone formation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Because of low urinary citrate, potassium citrate was prescribed to increase urinary citrate levels, which decreases the risk of progressive renal stone formation."
+        }
+      ],
+      "name": "Potassium citrate",
+      "use": "To decrease the risk of kidney stone formation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Oral hyperhydration and nutritional advice are used as first-line management for kidney problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Symptomatic management was proposed, including oral hyperhydration, nutritional advice (diet controlled in sodium and proteins with normal calcium intake for age) and correction of 25-OH vitamin D deficiency (if necessary) during follow-up using low daily doses of nutritional vitamin D."
+        }
+      ],
+      "name": "Oral hyperhydration and nutritional advice",
+      "use": "To manage kidney problems",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is the condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with the condition often need lifelong dental treatment and maintenance. Dental rehabilitation can improve quality of life, but restorations may need regular care.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dental rehabilitation improves their quality of life, but the dental restorations need maintenance as severe conditions often require lifelong dental treatment."
+        }
+      ],
+      "title": "Dental care"
+    },
+    {
+      "text": "Regular check-ups with a nephrologist are recommended.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Enamel renal syndrome patients should also have nephrological evaluation and lifelong check-ups, in which the renal prognosis for the nephrocalcinosis seems to be good."
+        }
+      ],
+      "title": "Kidney monitoring"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What are the specific dental features that suggest this syndrome?",
+        "What kidney tests are needed to check for calcium deposits?",
+        "How often will we need to see a nephrologist?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the risks of dental implants in this condition?",
+        "How can we manage the risk of kidney stones at home?",
+        "What signs should we watch for that need urgent medical attention?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Can other family members be tested for the gene change?",
+        "What is the chance of my other children being affected?",
+        "How will this condition affect my child's growth and development?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanisms behind the kidney calcium deposits and kidney stones in this condition are not fully understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "mechanisms behind nephrolithiasis/nephrocalcinosis in these patients remain poorly understood since it is highly unlikely that hypophosphatemia alone induces such renal ectopic mineralization."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether a normal kidney ultrasound can completely rule out future kidney problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "One question that remains open is whether the absence of abnormalities on the first renal US can completely rule out any renal involvement in the future"
+        }
+      ]
+    }
+  ]
+}

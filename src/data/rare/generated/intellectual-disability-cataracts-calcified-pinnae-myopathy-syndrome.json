@@ -1,0 +1,407 @@
+{
+  "orpha": "3042",
+  "slug": "intellectual-disability-cataracts-calcified-pinnae-myopathy-syndrome",
+  "name": "Intellectual disability-cataracts-calcified pinnae-myopathy syndrome",
+  "synonyms": [
+    "Primrose syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3042",
+      "url": "https://www.orpha.net/en/disease/detail/3042",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Mattioli 2016: Novel de novo mutations in ZBTB20 in Primrose syndrome with congenital hypothyroidism",
+      "url": "https://doi.org/10.1002/ajmg.a.37645",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Cleaver 2019: Refining the Primrose syndrome phenotype: A study of five patients with ZBTB20 de novo variants and a review of the literature",
+      "url": "https://doi.org/10.1002/ajmg.a.61024",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Juven 2020: Primrose syndrome: a phenotypic comparison of patients with a ZBTB20 missense variant versus a 3q13.31 microdeletion including ZBTB20",
+      "url": "https://doi.org/10.1038/s41431-020-0582-3",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Li 2024: Novel de novo mutation in ZBTB20 in a Chinese Primrose syndrome family and a review of the literature",
+      "url": "https://doi.org/10.1002/mgg3.2304",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Primrose syndrome is a rare autosomal dominant condition that causes learning difficulties and hearing problems that may get worse over time.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Primrose syndrome is a rare autosomal dominant condition caused by heterozygous missense variants within ZBTB20."
+      },
+      {
+        "src": "S4",
+        "quote": "Primrose syndrome is characterized by variable intellectual deficiency, behavior disorders, facial features with macrocephaly, and a progressive phenotype with hearing loss and ectopic calcifications, distal muscle wasting, and contractures."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Primrose syndrome is a rare condition. It is caused by a change in one copy of the ZBTB20 gene. Most people with it have learning difficulties, a distinct look, and brain changes, especially in the part that links the two sides of the brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Primrose syndrome is a rare autosomal dominant condition caused by heterozygous missense variants within ZBTB20."
+        },
+        {
+          "src": "S3",
+          "quote": "Major characteristics (>90% individuals) include an intellectual disability (most frequently in the moderate range), a recognizable facial appearance and brain MRI abnormalities, particularly abnormalities of the corpus callosum."
+        }
+      ]
+    },
+    {
+      "text": "The condition is progressive. Hearing loss, ectopic calcifications, distal muscle wasting, and contractures are key features. A more severe phenotype has been discussed in patients with missense single nucleotide variants compared to those with large deletions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Primrose syndrome is characterized by variable intellectual deficiency, behavior disorders, facial features with macrocephaly, and a progressive phenotype with hearing loss and ectopic calcifications, distal muscle wasting, and contractures."
+        },
+        {
+          "src": "S4",
+          "quote": "A more severe phenotype was discussed in patients with missense single nucleotide variants than in those with large deletions."
+        }
+      ]
+    },
+    {
+      "text": "Other frequent clinical associations include sensorineural hearing loss, hypotonia, cryptorchidism in males, macrocephaly, behavioral issues, and dysplastic or hypoplastic nails. Hypothyroidism has been reported in some patients and may be an under-recognized component.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Other frequent clinical associations (in 50-90% individuals) include sensorineural hearing loss (83%), hypotonia (78%), cryptorchidism in males (75%), macrocephaly (72%), behavioral issues (56%), and dysplastic/hypoplastic nails (57%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Review of the literature reveals another Primrose syndrome patient with hypothyroidism and thus, this may represent an under recognized component that should be investigated in other patients."
+        }
+      ]
+    },
+    {
+      "text": "There are no official rules for treating this disease. Doctors choose care for each person. More research is needed on treatment and what to expect.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, there are no formal clinical guidelines for the management of this disease, and research on treatment and prognosis remains a challenge and focus in future."
+        },
+        {
+          "src": "S5",
+          "quote": "There are no standard clinical treatment protocols for this disease, but the treatment is tailored to the individual"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Very rare",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Inherited in an autosomal dominant pattern, and can arise from a new (de novo) mutation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S3",
+          "quote": "we have identified five unrelated individuals with previously unreported, de novo ZBTB20 pathogenic missense variants."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Intellectual disability is a major characteristic, present in over 90% of individuals, most frequently in the moderate range.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Major characteristics (>90% individuals) include an intellectual disability (most frequently in the moderate range)"
+        }
+      ],
+      "value": "Intellectual disability"
+    },
+    {
+      "text": "The condition is progressive, with hearing loss, ectopic calcifications, distal muscle wasting, and contractures developing over time.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "a progressive phenotype with hearing loss and ectopic calcifications, distal muscle wasting, and contractures."
+        }
+      ],
+      "value": "Progressive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change (variant) in the ZBTB20 gene causes the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Primrose syndrome is a rare autosomal dominant condition caused by heterozygous missense variants within ZBTB20."
+        }
+      ]
+    },
+    {
+      "text": "This leads to intellectual disability and a recognizable facial appearance.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Major characteristics (>90% individuals) include an intellectual disability (most frequently in the moderate range), a recognizable facial appearance and brain MRI abnormalities, particularly abnormalities of the corpus callosum."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the condition can progress, causing hearing loss, muscle wasting, and ectopic calcifications.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "a progressive phenotype with hearing loss and ectopic calcifications, distal muscle wasting, and contractures."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The disease usually shows up in childhood. The main signs are changes to the face and learning difficulties.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disease usually presents in childhood with facial deformities and intellectual disability as the main manifestations"
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Other signs, such as calcium build-up in the ear, muscle wasting in the hands and feet, and hearing loss, mostly appear in the teenage years.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "while others such as auricular calcification, distal muscle atrophy, and hearing loss mostly appear in adolescence."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    },
+    {
+      "text": "Diabetes mellitus and cataracts usually manifest in adulthood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In addition, diabetes mellitus and cataracts usually manifest in adulthood."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Intellectual disability, brain MRI abnormalities (particularly of the corpus callosum), and behavioral issues.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Major characteristics (>90% individuals) include an intellectual disability (most frequently in the moderate range), a recognizable facial appearance and brain MRI abnormalities, particularly abnormalities of the corpus callosum."
+        },
+        {
+          "src": "S3",
+          "quote": "behavioral issues (56%), and dysplastic/hypoplastic nails (57%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Calcification of the ear cartilage (auricular calcification) and hearing loss.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Calcification of the auricular cartilage: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "sensorineural hearing loss (83%)"
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "Distal muscle wasting (atrophy) and contractures.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "distal muscle wasting, and contractures."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "Skeletal abnormalities, including osteolysis and bone cysts.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Osteolysis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Bone cyst: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "Cataracts, which usually manifest in adulthood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In addition, diabetes mellitus and cataracts usually manifest in adulthood."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors usually diagnose the disease by looking at the signs and doing a genetic test.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disease is generally diagnosed through characteristic clinical presentation and genetic analysis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Primrose syndrome is linked to a condition called 3q13.31 microdeletion syndrome. Both have similar facial features and signs of learning difficulties. The difference is that calcium build-up in the ear and hearing loss seem to be specific to Primrose syndrome. Brain changes in the part linking the two sides are also more common in Primrose syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Primrose syndrome is clinically associated with 3q13.31 microdeletion syndrome, and a missense mutation in ZBTB20 , located in a key region of 3q13.31 microdeletion syndrome, is the basis of Primrose syndrome. Both have similar facial features, and both show signs of intellectual disability and/or motor retardation. The difference is that auricular calcification and hearing loss appear to be specific to the former, and corpus callosum abnormalities are also more common in the former."
+        }
+      ],
+      "name": "3q13.31 microdeletion syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "There are no standard treatment plans for this disease. Care is chosen for each person.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There are no standard clinical treatment protocols for this disease, but the treatment is tailored to the individual"
+        }
+      ],
+      "name": "Individualized management",
+      "use": "Management of symptoms",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is passed from one parent to a child. If a parent has a harmful change in the ZBTB20 gene, each sibling has a 50% chance of inheriting it. If neither parent has this change, the risk for siblings is 1%.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S5",
+          "quote": "According to the literature, siblings have a 50% risk if they have a ZBTB20 pathogenic variant in their parents. If there is no ZBTB20 pathogenic variant in the parents, the risk for siblings is 1% (Arora et al., )."
+        }
+      ],
+      "q": "What is the chance of my child having this condition?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition is progressive, with features like hearing loss, muscle wasting, and contractures developing over time, which may affect movement and daily living.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "a progressive phenotype with hearing loss and ectopic calcifications, distal muscle wasting, and contractures."
+        }
+      ],
+      "title": "Movement and daily living"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific genetic test confirmed the ZBTB20 variant?",
+        "Is the variant inherited from a parent or is it a new (de novo) mutation?",
+        "What does the specific variant mean for my child's long-term prognosis?"
+      ]
+    },
+    {
+      "when": "Management",
+      "qs": [
+        "What is the plan for monitoring and managing my child's hearing loss?",
+        "How will we monitor and manage the muscle wasting and contractures?",
+        "What support is available for behavioral issues and learning difficulties?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the risk of this condition for future siblings?",
+        "What genetic counseling options are available for our family?",
+        "Are there any prenatal or preimplantation genetic testing options for future pregnancies?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Research on treatment and prognosis remains a challenge and a focus in future.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "research on treatment and prognosis remains a challenge and focus in future."
+        }
+      ]
+    },
+    {
+      "text": "We need to watch patients with gene deletions for longer. This will show if their condition also gets worse over time.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Longer follow-up will be necessary to determine whether the phenotype of patients with deletions is also progressive."
+        }
+      ]
+    },
+    {
+      "text": "We still need more studies to see how the disease affects how long people live.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the impact of the disease on life expectancy still needs further observational studies."
+        }
+      ]
+    }
+  ]
+}

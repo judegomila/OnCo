@@ -1,0 +1,510 @@
+{
+  "orpha": "980",
+  "slug": "absence-of-the-pulmonary-artery",
+  "name": "Absence of the pulmonary artery",
+  "synonyms": [
+    "Aplasia of pulmonary artery",
+    "UAPA",
+    "Unilateral Pulmonary Artery Absence",
+    "Unilateral pulmonary artery agenesis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:980",
+      "url": "https://www.orpha.net/en/disease/detail/980",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Yang 2019: Surgical Management of Tetralogy of Fallot with Unilateral Absence of the Pulmonary Artery",
+      "url": "https://doi.org/10.1007/s00246-019-02109-z",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Colson 2005: Management of pediatric hemoptysis: review and a case of isolated unilateral pulmonary artery agenesis",
+      "url": "https://doi.org/10.1016/j.ijporl.2005.04.005",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Bsharat 2025: An isolated congenital absence of right pulmonary artery associated with coronary and multiple systemic collaterals: A case report and literature review",
+      "url": "https://doi.org/10.1177/03000605251320763",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Choi 2019: Unilateral pulmonary artery agenesis manifested by hemoptysis in pregnancy",
+      "url": "https://doi.org/10.1016/j.rmcr.2018.10.028",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Brunet-Garcia 2025: Unilateral absence of the pulmonary artery in a paediatric cohort",
+      "url": "https://doi.org/10.1017/s1047951125109979",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Absence of the pulmonary artery is a rare birth defect where one of the two main arteries carrying blood to the lungs is missing. It can cause breathing problems, chest infections, or coughing up blood, though some people have no symptoms.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Unilateral pulmonary artery agenesis (UPAA) is the complete absence of either the right or left pulmonary artery. It is a rare congenital malformation, usually associated with other cardiac defects; however, in some cases, it may occur as an isolated lesion, typically affecting the right side."
+      },
+      {
+        "src": "S5",
+        "quote": "UPAA is a rare congenital anomaly that may present with nonspecific symptoms, such as dyspnea and recurrent chest infections."
+      },
+      {
+        "src": "S5",
+        "quote": "According to several authors, approximately 15% of patients may exhibit no symptoms throughout their lifetime or have no specific symptoms, such as recurrent pulmonary infections (37%), decreased exercise tolerance, and mild dyspnea during exertion (40%), , Less frequently reported symptoms include hemoptysis (20%) and signs of pulmonary hypertension."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Unilateral absence of the pulmonary artery (UAPA) is a rare congenital condition where one of the main arteries to the lungs fails to develop. It can occur on its own or alongside other heart defects like Tetralogy of Fallot. The right side is more commonly affected when it is an isolated finding.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Unilateral pulmonary artery agenesis (UPAA) is the complete absence of either the right or left pulmonary artery. It is a rare congenital malformation, usually associated with other cardiac defects; however, in some cases, it may occur as an isolated lesion, typically affecting the right side."
+        },
+        {
+          "src": "S5",
+          "quote": "Agenesis of the right pulmonary artery is more common than agenesis of the left pulmonary artery and is often associated with congenital cardiac anomalies when detected in infancy (tetralogy of Fallot or truncus arteriosus)."
+        }
+      ]
+    },
+    {
+      "text": "The condition develops when the front part of the sixth aortic arch disappears, leaving the main artery to the lung missing. The affected lung receives blood from other body arteries called systemic collaterals. These extra vessels can grow larger over time and may cause serious bleeding.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "UPAA occurs due to the involution of the proximal portion of the sixth aortic arch, leading to the absence of the proximal pulmonary artery."
+        },
+        {
+          "src": "S5",
+          "quote": "In cases of PAA, the affected lung receives blood supply from systemic collaterals. These collaterals, such as bronchial, intercostal, internal thoracic, or subdiaphragmatic arteries, can enlarge over time and may rupture, potentially causing severe complications such as massive hemoptysis."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms vary widely. Some people have no signs at all, while others experience shortness of breath, chest pain, or repeated lung infections. In adults, it may be discovered later when symptoms become noticeable.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "According to several authors, approximately 15% of patients may exhibit no symptoms throughout their lifetime or have no specific symptoms, such as recurrent pulmonary infections (37%), decreased exercise tolerance, and mild dyspnea during exertion (40%), , Less frequently reported symptoms include hemoptysis (20%) and signs of pulmonary hypertension."
+        },
+        {
+          "src": "S5",
+          "quote": "The diagnosis of isolated UPAA in infancy is nearly impossible, as patients are typically asymptomatic. In adulthood, however, UPAA may progress, leading to clinical manifestations such as recurrent lung infections, dyspnea, chest pain, exercise intolerance, and/or hemoptysis."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on imaging tests like chest X-rays, CT scans, and angiography. A chest X-ray might show a smaller lung on the affected side with the heart shifted towards it. CT angiography can show the extra blood vessels supplying the lung.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Imaging studies that are usually helpful in establishing the diagnosis of UPAA include CT angiography, contrast-enhanced CT, chest radiography, ventilation-perfusion scans, and digital subtraction angiography (DSA)."
+        },
+        {
+          "src": "S5",
+          "quote": "Chest radiography is usually performed as the initial diagnostic step, revealing a collapsed affected lung, with mediastinal and cardiac structures shifted towards the affected side."
+        },
+        {
+          "src": "S5",
+          "quote": "CT angiography provides visualisation of extensively developed systemic collateral circulation."
+        }
+      ]
+    },
+    {
+      "text": "Treatment depends on the person's symptoms and the type of blood vessels present. Options include blocking the extra vessels or surgery. There are no standard guidelines, so doctors tailor the plan to each patient. Some people with high blood pressure in the lungs may benefit from medicines that relax blood vessels.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Owing to the rarity of PAA, treatment modalities lack consensus and are tailored based on the clinical signs and symptoms and collateral circulation status of the patient. Options include transcatheter arterial embolization (TAE) and surgery."
+        },
+        {
+          "src": "S5",
+          "quote": "If revascularization is not considered feasible or does not improve pulmonary hypertension, long-term vasodilator therapy, such as orally administered calcium channel blockers or continuous intravenous infusions of prostacyclin, may enhance survival."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "UPAA is an uncommon congenital anomaly, with an estimated occurrence rate of 1 in every 200,000 to 1 in every 300,000 individuals."
+        }
+      ],
+      "value": "1 in 200,000 to 300,000"
+    },
+    {
+      "text": "Which side is affected",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Isolated right-sided UPAA is twice as frequent as left-sided UPAA."
+        }
+      ],
+      "value": "Right side is twice as common"
+    },
+    {
+      "text": "People with no symptoms",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "approximately 15% of patients may exhibit no symptoms throughout their lifetime"
+        }
+      ],
+      "value": "About 15%"
+    },
+    {
+      "text": "Average age of diagnosis",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The average age for diagnosing isolated pulmonary artery agenesis (PAA) was reported as 14 years."
+        }
+      ],
+      "value": "14 years"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Coughing up blood can be a life-threatening sign of this condition and needs prompt medical evaluation and treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "IUPAA is an unusual, and potentially life-threatening cause of hemoptysis in the pediatric patient."
+        },
+        {
+          "src": "S4",
+          "quote": "Hemoptysis in the pediatric patient requires prompt and thorough evaluation and treatment."
+        }
+      ],
+      "sign": "Coughing up blood"
+    }
+  ],
+  "how": [
+    {
+      "text": "The condition develops when the front part of the sixth aortic arch disappears, so one of the main arteries to the lungs is missing.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "UPAA occurs due to the involution of the proximal portion of the sixth aortic arch, leading to the absence of the proximal pulmonary artery."
+        }
+      ]
+    },
+    {
+      "text": "The lung on the affected side still needs blood, so other arteries from the body grow into it to provide supply.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In cases of PAA, the affected lung receives blood supply from systemic collaterals."
+        }
+      ]
+    },
+    {
+      "text": "These extra blood vessels can grow larger over time and may rupture, which can cause serious bleeding.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "These collaterals, such as bronchial, intercostal, internal thoracic, or subdiaphragmatic arteries, can enlarge over time and may rupture, potentially causing severe complications such as massive hemoptysis."
+        }
+      ]
+    },
+    {
+      "text": "The affected lung may become smaller, and the heart can shift towards that side.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Chest radiography is usually performed as the initial diagnostic step, revealing a collapsed affected lung, with mediastinal and cardiac structures shifted towards the affected side."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In infancy, the condition is often not noticed because babies usually have no symptoms.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diagnosis of isolated UPAA in infancy is nearly impossible, as patients are typically asymptomatic."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "The average age for diagnosis is around 14 years.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The average age for diagnosing isolated pulmonary artery agenesis (PAA) was reported as 14 years."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In adulthood, symptoms like shortness of breath, chest pain, or coughing up blood may become more noticeable.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In adulthood, however, UPAA may progress, leading to clinical manifestations such as recurrent lung infections, dyspnea, chest pain, exercise intolerance, and/or hemoptysis."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The lungs may have a smaller size on the affected side.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Chest radiography is usually performed as the initial diagnostic step, revealing a collapsed affected lung, with mediastinal and cardiac structures shifted towards the affected side."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "The heart can show signs of strain, such as an enlarged right side, if blood pressure in the lungs is high.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Echocardiography in the present case revealed mild diastolic dysfunction, mildly dilated right atrium and right ventricle, mild tricuspid regurgitation, and pulmonary arterial hypertension (sPAP was 51 mmHg at rest)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Extra blood vessels from the body, such as those from the stomach area or chest wall, grow into the affected lung.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In isolated UPAA, the affected lung is characterized by developed collateral arteries originating from systemic circulations, including the subdiaphragmatic, phrenic, subclavian, internal mammary, bronchial, and/or intercostal arteries."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Blood vessels"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular heart scans are recommended to check for early signs of high blood pressure in the lungs, even if the person has no symptoms.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Monitoring asymptomatic patients with echocardiography is recommended to detect early signs of pulmonary hypertension."
+        }
+      ],
+      "organ": "Heart and lungs",
+      "test": "Echocardiography",
+      "who": "People with no symptoms",
+      "start": "After diagnosis",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A chest X-ray is often the first test. It can show a smaller lung on one side and the heart shifted towards it.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Chest radiography is usually performed as the initial diagnostic step, revealing a collapsed affected lung, with mediastinal and cardiac structures shifted towards the affected side."
+        }
+      ]
+    },
+    {
+      "text": "A CT scan with dye (CT angiography) is helpful for seeing the extra blood vessels supplying the lung.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "CT angiography provides visualisation of extensively developed systemic collateral circulation."
+        }
+      ]
+    },
+    {
+      "text": "A heart scan (echocardiography) may miss the condition.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Unilateral absence of the pulmonary artery was misdiagnosed in one patient by echocardiography."
+        }
+      ]
+    },
+    {
+      "text": "In pregnancy, a chest X-ray can be used instead of a CT scan to look for signs of the condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Although CT is a useful diagnostic tool, chest radiograph could be used instead in pregnancy suggesting UPAA with a lot of information."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Doctors need to consider this condition when an adult has unexplained breathing issues.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Clinicians should consider UPAA in the differential diagnosis of respiratory symptoms, particularly in adult patients with unexplained symptoms."
+        }
+      ],
+      "name": "Other lung or heart problems"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "This procedure blocks the extra blood vessels supplying the affected lung. It is preferred when the vessels are simple and not too complex.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Selective TAE is preferred for uncomplicated collaterals, while caution is advised for cases with more complex collateral patterns arising in multiple directions, particularly in elderly patients, due to procedural challenges and the higher risks of complications associated with fibrotic and narrowed collaterals."
+        }
+      ],
+      "name": "Transcatheter arterial embolization (TAE)",
+      "use": "To block extra blood vessels",
+      "watch": "Can be risky if the blood vessels are complex or narrowed",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery can be used to repair the condition. Doctors can use measurements of the remaining artery to choose between a full repair or a temporary procedure, and results can be good.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In conclusion, development of a single existing pulmonary artery can be evaluated using the NI and the NI Z score. These evaluations can be used to select complete repair or palliative procedures for patients and achieve good results."
+        }
+      ],
+      "name": "Surgical repair",
+      "use": "To repair the condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Removing the affected lung is a major surgery that may be considered in some patients. It is very invasive and needs careful consideration.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In these patients, surgical intervention involving pneumonectomy of the affected lung may be considered a safer choice; however, surgical intervention is highly invasive and warrants careful consideration of its indications."
+        }
+      ],
+      "name": "Pneumonectomy",
+      "use": "To remove the affected lung",
+      "watch": "Very invasive surgery",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines that relax blood vessels can help lower high blood pressure in the lungs if surgery is not possible. This may include pills or continuous infusions.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "If revascularization is not considered feasible or does not improve pulmonary hypertension, long-term vasodilator therapy, such as orally administered calcium channel blockers or continuous intravenous infusions of prostacyclin, may enhance survival."
+        }
+      ],
+      "name": "Vasodilator therapy",
+      "use": "To lower high blood pressure in the lungs",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "This condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "What are the chances for my other children?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Regular heart scans are recommended for people with no symptoms to check for high blood pressure in the lungs.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Monitoring asymptomatic patients with echocardiography is recommended to detect early signs of pulmonary hypertension."
+        }
+      ],
+      "title": "Daily life and exercise"
+    },
+    {
+      "text": "A woman with this condition in pregnancy had repeated coughing up blood, and her CT scan was delayed.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We report a 33-year-old woman in pregnancy presented recurrent hemoptysis whose CT was postponed due to her pregnancy."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Which side is affected, and are there any other heart problems?",
+        "What tests do we need to check the blood vessels in the lung?",
+        "How often should we have heart scans to check for high blood pressure?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Is my child or I a candidate for surgery to reconnect the artery?",
+        "What are the risks of blocking the extra blood vessels?",
+        "Do we need to take any medicines to help the lungs?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "Are there any activities we should avoid?",
+        "What signs should we watch for that mean we need to go to the hospital?",
+        "How will this affect school or work in the future?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There are no standard guidelines for how to treat this condition, so doctors must decide the best plan for each person based on their symptoms.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, there are currently no established guidelines for the treatment approach in these patients."
+        }
+      ]
+    },
+    {
+      "text": "Many people can have no symptoms for a long time, but the development of bleeding or high blood pressure in the lungs can affect long-term survival.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although many patients with UPAA can be asymptomatic for a considerable time, The development of pulmonary hemorrhage or pulmonary hypertension can impact their long-term survival."
+        }
+      ]
+    }
+  ]
+}

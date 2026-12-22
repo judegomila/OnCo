@@ -1,0 +1,403 @@
+{
+  "orpha": "107",
+  "slug": "bor-syndrome",
+  "name": "BOR syndrome",
+  "synonyms": [
+    "Branchiootorenal spectrum disorder",
+    "Branchiootorenal syndrome",
+    "Melnick-Fraser syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:107",
+      "url": "https://www.orpha.net/en/disease/detail/107",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Chen 2021: Otological manifestations in branchiootorenal spectrum disorder: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1111/cge.13949",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Biggs 2022: Anatomical and audiological considerations in branchiootorenal syndrome: A systematic review",
+      "url": "https://doi.org/10.1002/lio2.749",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Tian 2022: Cochlear implantation in Branchiootorenal syndrome - case report and review of the literature",
+      "url": "https://doi.org/10.1080/14670100.2021.1973209",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "BOR syndrome is a rare inherited condition that affects the ears and kidneys. It can cause hearing loss and kidney problems. It is passed from parent to child in an autosomal dominant pattern.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "BOR syndrome. ORPHA:107. Also called: Branchiootorenal spectrum disorder; Branchiootorenal syndrome; Melnick-Fraser syndrome."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      },
+      {
+        "src": "S2",
+        "quote": "Branchiootorenal spectrum disorder (BORSD) is a group of rare autosomal dominant entities characterized by branchiogenic malformations, hearing loss (HL) and renal anomalies."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "BOR syndrome is a rare, inherited condition that affects the ears and kidneys. It is linked to genes such as EYA1, SIX5, and SIX1. The condition is passed from parent to child in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SIX1, EYA1, SIX5."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S2",
+          "quote": "Branchiootorenal spectrum disorder (BORSD) is a group of rare autosomal dominant entities characterized by branchiogenic malformations, hearing loss (HL) and renal anomalies."
+        }
+      ]
+    },
+    {
+      "text": "Hearing loss affects 95% of people with the condition. It is usually bilateral and mixed-type, meaning it affects both the conductive and sensorineural parts of hearing. The type and severity of hearing loss can vary depending on which gene is involved. For example, mixed moderate-to-severe hearing loss is more common in people with EYA1 changes, while profound sensorineural hearing loss is more common in people with SIX1 changes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HL was diagnosed in 95%, usually bilateral and mixed-type, and differed among the different genes involved."
+        },
+        {
+          "src": "S2",
+          "quote": "Mixed moderate-to-severe HL was the predominant finding in patients with EYA1 involvement, regardless of the presence of renal abnormalities."
+        },
+        {
+          "src": "S2",
+          "quote": "The sensorineural HL of profound severity was more prevalent in patients with SIX1 mutations."
+        }
+      ]
+    },
+    {
+      "text": "Kidney problems are also common, including kidney underdevelopment, cysts, and blockages. The presence or absence of kidney problems helps distinguish between branchiootorenal syndrome and branchiootic syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It comprises branchiootorenal syndrome and branchiootic syndrome, distinguished by the presence or absence of renal abnormalities."
+        },
+        {
+          "src": "S1",
+          "quote": "Renal hypoplasia/aplasia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Multicystic kidney dysplasia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ureteropelvic junction obstruction: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "Ear abnormalities are very common and can affect the outer, middle, and inner ear. These include small pits in front of the ears, narrow or blocked ear canals, and problems with the bones in the middle ear. Inner ear problems can include an enlarged vestibular aqueduct or underdeveloped cochlea.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Preauricular pit: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Stenosis of the external auditory canal: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the middle ear ossicles: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Enlarged vestibular aqueduct: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoplasia of the cochlea: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Management is mainly symptomatic. Hearing aids can help, but their benefit varies. Middle ear surgery has mixed outcomes, while cochlear implants have been successful in the few cases reported. Because the condition varies so much from person to person, treatment decisions should be made on an individual basis after full hearing and imaging assessments.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Management remains largely symptomatic."
+        },
+        {
+          "src": "S3",
+          "quote": "Mixed outcomes were reported in patients managed with hearing aids or middle ear surgery; however, successful cochlear implantation was described in all five cases."
+        },
+        {
+          "src": "S3",
+          "quote": "Given the range of anatomical variants, management decisions should be made on an individual basis including full audiological and radiological assessment."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Hearing loss is very common, affecting 95% of people with BOR syndrome. It is usually in both ears and is usually mixed-type.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HL was diagnosed in 95%, usually bilateral and mixed-type, and differed among the different genes involved."
+        }
+      ],
+      "value": "95%"
+    },
+    {
+      "text": "Kidney underdevelopment occurs in 30-79% of people with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal hypoplasia/aplasia: Frequent (79-30%)."
+        }
+      ],
+      "value": "30-79%"
+    },
+    {
+      "text": "Small pits in front of the ears are very common, occurring in 80-99% of people with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Preauricular pit: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    },
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern, meaning one copy of a changed gene is enough to cause it. It can be passed from a parent to a child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Hearing loss is usually mixed-type and differs among the different genes involved.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HL was diagnosed in 95%, usually bilateral and mixed-type, and differed among the different genes involved."
+        }
+      ]
+    },
+    {
+      "text": "The presence of kidney problems helps distinguish between branchiootorenal syndrome and branchiootic syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It comprises branchiootorenal syndrome and branchiootic syndrome, distinguished by the presence or absence of renal abnormalities."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can be present from before birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Childhood, Infancy, Neonatal."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "The condition can be present from before birth or noticed in the first few months of life.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Childhood, Infancy, Neonatal."
+        }
+      ],
+      "age": "Neonatal/Infancy",
+      "title": "Newborn and infancy"
+    },
+    {
+      "text": "The condition can also be noticed in childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Childhood, Infancy, Neonatal."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Problems can affect the outer, middle, and inner ear. Outer ear problems include small pits in front of the ears, and narrow or blocked ear canals. Middle ear problems include underdeveloped ear bones. Inner ear problems can include an enlarged vestibular aqueduct or underdeveloped cochlea.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Preauricular pit: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Stenosis of the external auditory canal: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the middle ear ossicles: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Enlarged vestibular aqueduct: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoplasia of the cochlea: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "Problems can include underdeveloped kidneys, cysts, and blockages.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal hypoplasia/aplasia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Multicystic kidney dysplasia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ureteropelvic junction obstruction: Occasional (29-5%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Small pits in front of the ears are very common. Some people may also have a cleft palate or facial asymmetry, though these are less common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Preauricular pit: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cleft palate: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Facial asymmetry: Occasional (29-5%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Genetic testing can look for changes in the EYA1, SIX5, or SIX1 genes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SIX1, EYA1, SIX5."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Hearing aids can help with hearing loss, but their benefit varies from person to person.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mixed outcomes were reported in patients managed with hearing aids or middle ear surgery; however, successful cochlear implantation was described in all five cases."
+        }
+      ],
+      "name": "Hearing aids",
+      "use": "Hearing loss",
+      "watch": "Benefit varies; mixed outcomes reported",
+      "standing": "In use"
+    },
+    {
+      "text": "Middle ear surgery can be considered for some people, but outcomes are mixed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mixed outcomes were reported in patients managed with hearing aids or middle ear surgery; however, successful cochlear implantation was described in all five cases."
+        }
+      ],
+      "name": "Middle ear surgery",
+      "use": "Hearing loss",
+      "watch": "Mixed outcomes reported",
+      "standing": "In use"
+    },
+    {
+      "text": "Cochlear implants have been successful in the few cases reported. The condition can make the surgery more complex due to structural problems in the inner ear, but good outcomes have been achieved.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "successful cochlear implantation was described in all five cases."
+        },
+        {
+          "src": "S4",
+          "quote": "Excellent hearing outcomes were achieved after bilateral CI despite the patient's inner ear malformation."
+        }
+      ],
+      "name": "Cochlear implant",
+      "use": "Hearing loss",
+      "watch": "Few cases reported; structural problems can make surgery more complex",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of hearing loss does my child have, and how will it change over time?",
+        "What kidney problems might we need to watch for, and how often should we have checks?",
+        "What genetic testing is available, and what will it tell us?"
+      ]
+    },
+    {
+      "when": "Managing hearing",
+      "qs": [
+        "Will hearing aids help, and how often should we review them?",
+        "Is my child a candidate for a cochlear implant, and what would that involve?",
+        "What support is available for speech and language development?"
+      ]
+    },
+    {
+      "when": "Family planning",
+      "qs": [
+        "What is the chance of passing the condition to our children?",
+        "What genetic counselling is available for our family?",
+        "What should we look for in newborns if we have the condition in the family?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

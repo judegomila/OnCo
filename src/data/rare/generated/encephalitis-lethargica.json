@@ -1,0 +1,432 @@
+{
+  "orpha": "83600",
+  "slug": "encephalitis-lethargica",
+  "name": "Encephalitis lethargica",
+  "synonyms": [
+    "Von Economo encephalitis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:83600",
+      "url": "https://www.orpha.net/en/disease/detail/83600",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Blunt 1997: Clinical features and management of two cases of encephalitis lethargica",
+      "url": "https://doi.org/10.1002/mds.870120314",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Giordano 2020: COVID-19: can we learn from encephalitis lethargica?",
+      "url": "https://doi.org/10.1016/s1474-4422(20)30189-7",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Di 2023: Encephalitis lethargica . What is still wrong?",
+      "url": "https://doi.org/10.1177/03946320231154997",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Bond 2021: A role for pathogen risk factors and autoimmunity in encephalitis lethargica?",
+      "url": "https://doi.org/10.1016/j.pnpbp.2021.110276",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Walusinski 2022: A history of oculogyric crises during the encephalitis lethargica pandemic",
+      "url": "https://doi.org/10.1016/j.neurol.2022.01.013",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Brigo 2024: Back to the future: encephalitis lethargica as an autoimmune disorder?",
+      "url": "https://doi.org/10.1007/s10072-023-07053-8",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Encephalitis lethargica is an unusual neurological illness that causes profound sleep disorders. It appeared in a large outbreak from 1916 to 1926, and very few cases are seen today.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "The encephalitis lethargica (EL) epidemic swept the world from 1916 to 1926 and is estimated to have afflicted between 80,000 to one million people. EL is an unusual neurological illness that causes profound sleep disorders, devastating neurological sequalae and, in many cases, death."
+      },
+      {
+        "src": "S1",
+        "quote": "How common: Point prevalence, Europe: &lt;1 / 1 000 000."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Encephalitis lethargica is a rare neurological illness that causes brain inflammation. It was first described in detail in 1917, when it spread in a large epidemic. The main features are sudden sleepiness, fever, eye movement problems, and movement disorders. Months or years later, some people developed a chronic condition called postencephalitic parkinsonism.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Encephalitis lethargica emerged at around the same time and affected more than one million individuals. It had a nonspecific prodromal phase, with influenza-like symptoms, and an acute phase, characterised by fever, sleepiness, ocular motility disturbances, and movement disorders. Months to years later, patients experienced subtle chronic neurological manifestations, mainly postencephalitic parkinsonism."
+        },
+        {
+          "src": "S4",
+          "quote": "Conversely, Constantin von Economo on April 17, 1917, presented a detailed clinical picture of EL which also bears his name, to the Psychiatric Society of Vienna."
+        }
+      ]
+    },
+    {
+      "text": "The cause is not known. It is thought that a virus may have triggered an immune response in the brain. Some researchers suggest it may have been an autoimmune encephalitis, but the evidence is not strong.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Based on historical analysis and the more recent immunological data, it could be suggested that Encephalitis lethargica was an autoimmune encephalitis that arose in a secondary form to the action of a viral agent. It cannot be ruled out that this agent was a coronavirus."
+        },
+        {
+          "src": "S5",
+          "quote": "After more than 100 years of research into potential pathogen triggers and the role of autoimmune processes, the aetiology of EL remains unknown."
+        }
+      ]
+    },
+    {
+      "text": "Today, the disease is very rare. Some doctors still see cases that look like the old epidemic, but it is not clear if they are the same illness. Some experts say the name should not be used for new, single cases.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Though uncommon, EL is still occasionally diagnosed today when a patient presents with an acute or subacute encephalitic illness, where all other known causes of encephalitis have been excluded and criteria for EL are met. However, it is impossible to know whether recent cases of EL-like syndromes result from the same disease that caused the epidemic."
+        },
+        {
+          "src": "S8",
+          "quote": "The term \"encephalitis lethargica,\" still frequently used in the medical literature, should not be used for cases occurring at present in the sporadic form."
+        }
+      ]
+    },
+    {
+      "text": "In a small report of two patients, a steroid called methylprednisolone helped both of them quickly. Other medicines, such as L-Dopa and clonazepam, were used to treat movement problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In case 1, L-Dopa improved the akinesia, while the myoclonus responded to clonazepam. In case 2, the severe dyskinesias failed to respond to a number of drugs, and she ultimately required paralysis to relieve her almost continuous movements. Both patients responded rapidly and dramatically to intravenous methylprednisolone. We suggest that steroid treatment should be considered in the acute phase of patients with features suggestive of encephalitis lethargica."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "value": "Adult"
+    },
+    {
+      "text": "How it is passed on",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Not applicable"
+    },
+    {
+      "text": "How many people were affected in the past",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The encephalitis lethargica (EL) epidemic swept the world from 1916 to 1926 and is estimated to have afflicted between 80,000 to one million people."
+        }
+      ],
+      "value": "80,000 to one million"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A virus or other trigger may enter the body, possibly through the nose or airways.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Von Economo, who first described encephalitis lethargica, proposed a viral cause, and spreading through nasal membranes."
+        }
+      ]
+    },
+    {
+      "text": "The body's immune system may react in a way that harms the brain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Based on historical analysis and the more recent immunological data, it could be suggested that Encephalitis lethargica was an autoimmune encephalitis that arose in a secondary form to the action of a viral agent."
+        }
+      ]
+    },
+    {
+      "text": "This causes brain inflammation, leading to fever, sleepiness, and eye movement problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It had a nonspecific prodromal phase, with influenza-like symptoms, and an acute phase, characterised by fever, sleepiness, ocular motility disturbances, and movement disorders."
+        }
+      ]
+    },
+    {
+      "text": "In some people, the damage to the brain continues, causing long-term movement problems like parkinsonism.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Months to years later, patients experienced subtle chronic neurological manifestations, mainly postencephalitic parkinsonism."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "It usually starts in adults.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adults",
+      "title": "Adults"
+    },
+    {
+      "text": "During the past epidemic, children and young adults were also affected, and some developed long-term movement problems.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Neurological after-effects, namely permanent parkinsonian syndromes and various abnormal movements, permanently disabled the survivors of the one or two million victims, often children or young adults."
+        }
+      ],
+      "age": "Children and young adults",
+      "title": "Children and young adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "Inflammation can happen in the basal ganglia and midbrain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The histopathological picture of the sporadic cases appeared like that of EL described by von Economo: presence in the acute phase of perivascular infiltrates of lymphocytes and plasma cells in the basal ganglia and in the midbrain; persistence of infiltrates in the chronic phase, even for many years after the acute episode; activation of microglia; neuronal loss and astrocytic gliosis in substatia nigra ."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The eyes can be affected, causing double vision, abnormal eye movements, and a condition called oculogyric crises, where the eyes move upward and to the side.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal involuntary eye movements: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Diplopia: Frequent (79-30%)."
+        },
+        {
+          "src": "S7",
+          "quote": "Among them, a small proportion developed a symptom that was little known up to that point and that is currently exceptional: oculogyric crises; that is, a lateralised, dystonic upward movement of the eyes known as a tonic eye fit."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The muscles and movement can be affected, causing tremor, weakness, and abnormal movements called dyskinesia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Tremor: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Upper limb muscle weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dyskinesia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Muscles and movement",
+      "name": "Muscles and movement"
+    },
+    {
+      "text": "The mind and behaviour can be affected, causing mental deterioration, psychosis, and sleep problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Mental deterioration: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Psychosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Sleep abnormality: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Mind and behaviour",
+      "name": "Mind and behaviour"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The disease is diagnosed when a person has an acute or subacute brain inflammation and all other known causes of encephalitis have been ruled out.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Though uncommon, EL is still occasionally diagnosed today when a patient presents with an acute or subacute encephalitic illness, where all other known causes of encephalitis have been excluded and criteria for EL are met."
+        }
+      ]
+    },
+    {
+      "text": "Tests may include a spinal fluid check. This can show a high white cell count, high protein, and oligoclonal bands. A brain scan (CT) may be normal, but an EEG may show slow waves.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In both cases, initial cerebrospinal fluid (CSF) examination revealed an elevated white cell count (predominantly lymphocytes), elevated protein in case 2, and oligoclonal bands in both cases. Computed tomography (CT) brain scan was normal but in both cases EEG revealed diffuse slow wave activity."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The disease is not inherited. It is not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The disease can cause long-term movement problems, such as parkinsonism, which can affect daily life and independence.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Neurological after-effects, namely permanent parkinsonian syndromes and various abnormal movements, permanently disabled the survivors of the one or two million victims, often children or young adults."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Sleep problems are very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sleep abnormality: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Sleep"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the disease caused by a virus?",
+      "a": {
+        "text": "Some sources say a pathogen may have triggered the disease, but the exact cause has never been found.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "After more than 100 years of research into potential pathogen triggers and the role of autoimmune processes, the aetiology of EL remains unknown."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources suggest it may have been an autoimmune encephalitis, where the immune system attacks the brain.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Based on historical analysis and the more recent immunological data, it could be suggested that Encephalitis lethargica was an autoimmune encephalitis that arose in a secondary form to the action of a viral agent."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Should the name be used for new cases?",
+      "a": {
+        "text": "Some doctors still use the name for new cases that look like the old epidemic.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Though uncommon, EL is still occasionally diagnosed today when a patient presents with an acute or subacute encephalitic illness, where all other known causes of encephalitis have been excluded and criteria for EL are met."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other experts say the name should not be used for new, single cases.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "The term \"encephalitis lethargica,\" still frequently used in the medical literature, should not be used for cases occurring at present in the sporadic form."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do you need to do to find out if this is encephalitis lethargica?",
+        "How do you know it is not another type of encephalitis?",
+        "What are the main signs we should look for at home?"
+      ]
+    },
+    {
+      "when": "When talking about treatment",
+      "qs": [
+        "What medicines can help with the sleep and movement problems?",
+        "What are the side effects of the medicines you are suggesting?",
+        "How long will the treatment take to work?"
+      ]
+    },
+    {
+      "when": "When planning for the future",
+      "qs": [
+        "What long-term problems might happen, and how can we prepare for them?",
+        "Who can help us with the day-to-day care and support?",
+        "How often will we need to see a specialist for check-ups?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the disease is not known. It is not clear if a virus triggered it, or if it was an autoimmune problem, or something else.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "After more than 100 years of research into potential pathogen triggers and the role of autoimmune processes, the aetiology of EL remains unknown."
+        }
+      ]
+    },
+    {
+      "text": "It is not known if the new, single cases seen today are the same illness as the one that caused the big epidemic.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, it is impossible to know whether recent cases of EL-like syndromes result from the same disease that caused the epidemic."
+        }
+      ]
+    }
+  ]
+}

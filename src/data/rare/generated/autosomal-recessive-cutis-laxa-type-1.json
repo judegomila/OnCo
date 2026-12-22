@@ -1,0 +1,482 @@
+{
+  "orpha": "90349",
+  "slug": "autosomal-recessive-cutis-laxa-type-1",
+  "name": "Autosomal recessive cutis laxa type 1",
+  "synonyms": [
+    "ARCL1",
+    "Autosomal recessive cutis laxa with severe systemic involvement",
+    "Autosomal recessive cutis laxa, pulmonary emphysema type"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:90349",
+      "url": "https://www.orpha.net/en/disease/detail/90349",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kariminejad 2017: Discriminative Features in Three Autosomal Recessive Cutis Laxa Syndromes: Cutis Laxa IIA, Cutis Laxa IIB, and Geroderma Osteoplastica",
+      "url": "https://doi.org/10.3390/ijms18030635",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Ritelli 2019: Clinical and molecular characterization of an 18-month-old infant with autosomal recessive cutis laxa type 1C due to a novel LTBP4 pathogenic variant, and literature review",
+      "url": "https://doi.org/10.1002/mgg3.735",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Autosomal recessive cutis laxa type 1 is a rare inherited condition. It causes loose, sagging skin and can seriously affect the lungs, heart, and digestive system.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Autosomal recessive cutis laxa type 1. ORPHA:90349. Also called: ARCL1; Autosomal recessive cutis laxa with severe systemic involvement; Autosomal recessive cutis laxa, pulmonary emphysema type."
+      },
+      {
+        "src": "S2",
+        "quote": "Autosomal recessive cutis laxa type I ARCL1; Online Mendelian Inheritance in Man (OMIM#219000) is characterized by systemic involvement with respiratory, cardiovascular, and gastrointestinal manifestations."
+      },
+      {
+        "src": "S3",
+        "quote": "Cutis laxa (CL) is a group of rare connective tissue disorders mainly characterized by wrinkled, redundant, inelastic, and sagging skin."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Autosomal recessive cutis laxa type 1 (ARCL1) is a severe form of a rare group of connective tissue disorders. It is caused by changes in one of three genes: FBLN5, EFEMP2, or LTBP4.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: EFEMP2, FBLN5, LTBP1."
+        },
+        {
+          "src": "S3",
+          "quote": "ARCL1 type 1 is subdivided in ARCL1A (MIM #219100), which is caused by pathogenic variants in the fibulin‐5 gene ( FBLN5 , MIM *604,580) (Elahi et al., ; Hu et al., ; Loeys et al., ; Tekedereli et al., ), ARCL1B (MIM #614437) caused by mutations in the EGF‐containing fibulin‐like extracellular matrix protein 2 gene or fibulin‐4 gene ( EFEMP2 or FBLN4 ; MIM *604,633) (Dasouki et al., ; Hucthagowder et al., ; Letard et al., ), and ARCL1C (MIM #613177), a.k.a. Urban‐Rifkin‐Davis syndrome, which is due to biallelic variants in the latent transforming growth factor‐beta binding protein 4 gene ( LTBP4 , MIM *604,710) (Callewaert et al., ; Su et al., ; Urban et al., )."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern, meaning a child must inherit two changed copies of a gene, one from each parent, to be affected. It is very rare, with fewer than one in a million people affected worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms usually begin in infancy or at birth. The hallmark sign is cutis laxa, which is loose, sagging, and inelastic skin. Other common features include joint hypermobility, hernias, and breathing difficulties.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Cutis laxa: Obligate (100%). Redundant skin: Very frequent (99-80%). Emphysema: Very frequent (99-80%). Dermatochalasis: Very frequent (99-80%). Fragmented elastic fibers in the dermis: Very frequent (99-80%). Lack of skin elasticity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint hypermobility: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Inguinal hernia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory insufficiency: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "The condition can affect multiple organ systems. The lungs are frequently affected by emphysema. The heart and blood vessels can also be involved, with issues like heart failure, narrowed blood vessels, or abnormal heart valves. The digestive and urinary systems may also show problems such as hernias, diverticula, or kidney issues.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Emphysema: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Congestive heart failure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory insufficiency: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pneumothorax: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Peripheral pulmonary artery stenosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal systemic arterial morphology: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal cardiovascular system morphology: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Inguinal hernia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hernia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent urinary tract infections: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Vesicoureteral reflux: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pyloric stenosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Small bowel diverticula: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dilatation: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hip dislocation: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Supravalvular aortic stenosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent pneumonia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dilatation of the ventricular cavity: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Urethral diverticulum: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pyelonephritis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Multiple bladder diverticula: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal cardiac ventricular function: Occasional (29-5%)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or at birth"
+    },
+    {
+      "text": "Main skin sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cutis laxa: Obligate (100%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Cutis laxa (CL) is a group of rare connective tissue disorders mainly characterized by wrinkled, redundant, inelastic, and sagging skin."
+        }
+      ],
+      "value": "Loose, sagging skin"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Without these elastic fibers, the skin and other tissues lose their ability to stretch and snap back, leading to loose, sagging skin.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fragmented elastic fibers in the dermis: Very frequent (99-80%). Lack of skin elasticity: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The same problem with elastic tissue affects other parts of the body, such as the lungs, heart, and blood vessels, causing them to be weak or not work properly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Autosomal recessive cutis laxa type I ARCL1; Online Mendelian Inheritance in Man (OMIM#219000) is characterized by systemic involvement with respiratory, cardiovascular, and gastrointestinal manifestations."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth or in the first few weeks of life, a baby may have breathing difficulties or be smaller than expected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Intrauterine growth retardation: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory insufficiency: Frequent (79-30%)."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn period"
+    },
+    {
+      "text": "In infancy, babies may have delays in reaching movement milestones, such as sitting or crawling. Problems with the heart or digestive system may also become apparent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Motor delay: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Congestive heart failure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Inguinal hernia: Frequent (79-30%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin is the most obvious part affected. It becomes loose, saggy, and does not snap back when pulled.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cutis laxa: Obligate (100%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Redundant skin: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dermatochalasis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Lack of skin elasticity: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The lungs are frequently affected by emphysema. This can be associated with breathing difficulties, pneumonia, or a collapsed lung (pneumothorax).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Emphysema: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory insufficiency: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pneumothorax: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent pneumonia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "The heart and blood vessels can be affected in several ways. This can include heart failure, narrowed blood vessels (stenosis), or abnormal shapes of the arteries and heart valves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Congestive heart failure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Peripheral pulmonary artery stenosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal systemic arterial morphology: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal cardiovascular system morphology: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Supravalvular aortic stenosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dilatation of the ventricular cavity: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal cardiac ventricular function: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Heart and blood vessels"
+    },
+    {
+      "text": "The digestive and urinary systems can also be involved. This may include hernias, diverticula (small pouches in the gut or bladder), or problems with the kidneys and ureters.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inguinal hernia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hernia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent urinary tract infections: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Vesicoureteral reflux: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pyloric stenosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Small bowel diverticula: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Urethral diverticulum: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pyelonephritis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Multiple bladder diverticula: Occasional (29-5%)."
+        }
+      ],
+      "part": "Digestive and urinary systems",
+      "name": "Digestive and urinary systems"
+    },
+    {
+      "text": "The joints are often very flexible (hypermobility), which can sometimes lead to dislocations. Bones may also be more likely to break (pathologic fracture).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Joint hypermobility: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint subluxation: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pathologic fracture: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hip dislocation: Occasional (29-5%)."
+        }
+      ],
+      "part": "Joints and bones",
+      "name": "Joints and bones"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [],
+  "treatments": [],
+  "family": [],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "Which specific gene is involved in our child's condition?",
+        "What tests do we need to check the heart and lungs?",
+        "Who should we see for regular check-ups?"
+      ]
+    },
+    {
+      "when": "When planning for the future",
+      "qs": [
+        "What are the signs of a serious problem we should watch for at home?",
+        "How can we support our child's development and movement?",
+        "What should we expect in terms of breathing or heart problems as they grow?"
+      ]
+    },
+    {
+      "when": "For the whole family",
+      "qs": [
+        "Can our other children or relatives be tested to see if they are carriers?",
+        "What support groups or resources are available for families like ours?",
+        "How can we talk to our child about their condition as they get older?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

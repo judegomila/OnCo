@@ -1,0 +1,671 @@
+{
+  "orpha": "64722",
+  "slug": "granulomatous-mastitis",
+  "name": "Granulomatous mastitis",
+  "synonyms": [
+    "IGM",
+    "Idiopathic granulomatous mastitis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:64722",
+      "url": "https://www.orpha.net/en/disease/detail/64722",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Asoglu 2005: Feasibility of surgical management in patients with granulomatous mastitis",
+      "url": "https://doi.org/10.1111/j.1075-122x.2005.21576.x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Akbulut 2011: Methotrexate in the management of idiopathic granulomatous mastitis: review of 108 published cases and report of four cases",
+      "url": "https://doi.org/10.1111/j.1524-4741.2011.01162.x",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Benson 2016: Idiopathic granulomatous mastitis: presentation, investigation and management",
+      "url": "https://doi.org/10.2217/fon-2015-0038",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Ocal 2010: Granulomatous mastitis: clinical, pathological features, and management",
+      "url": "https://doi.org/10.1111/j.1524-4741.2009.00879.x",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Kim 2003: Methotrexate in the management of granulomatous mastitis",
+      "url": "https://doi.org/10.1046/j.1445-1433.2002.02564.x",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Gautier 2013: Chronic granulomatous mastitis: Imaging, pathology and management",
+      "url": "https://doi.org/10.1016/j.ejrad.2012.11.010",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Martinez-Ramos 2019: Idiopathic granulomatous mastitis: A systematic review of 3060 patients",
+      "url": "https://doi.org/10.1111/tbj.13446",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Pluguez-Turull 2018: Idiopathic Granulomatous Mastitis: Manifestations at Multimodality Imaging and Pitfalls",
+      "url": "https://doi.org/10.1148/rg.2018170095",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Wolfrum 2018: Granulomatous Mastitis: A Therapeutic and Diagnostic Challenge",
+      "url": "https://doi.org/10.1159/000495146",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Lei 2017: Treatments for Idiopathic Granulomatous Mastitis: Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.1089/bfm.2017.0030",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Yin 2022: Idiopathic Granulomatous Mastitis: Etiology, Clinical Manifestation, Diagnosis and Treatment",
+      "url": "https://doi.org/10.1080/08941939.2021.1894516",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Nikolaev 2016: Association between Hyperprolactinemia and Granulomatous Mastitis",
+      "url": "https://doi.org/10.1111/tbj.12552",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Wu 2020: Cystic neutrophilic granulomatous mastitis: an update",
+      "url": "https://doi.org/10.1136/jclinpath-2019-206180",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Pandey 2014: Idiopathic granulomatous mastitis--a prospective study of 49 women and treatment outcomes with steroid therapy",
+      "url": "https://doi.org/10.1111/tbj.12263",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Gunduz 2014: Effect of topical steroid treatment on idiopathic granulomatous mastitis: clinical and radiologic evaluation",
+      "url": "https://doi.org/10.1111/tbj.12335",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Chirappapha 2018: Idiopathic granulomatous mastitis: A retrospective cohort study between 44 patients with different treatment modalities",
+      "url": "https://doi.org/10.1016/j.amsu.2018.11.001",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Wang 2021: Idiopathic Granulomatous Mastitis with Skin Rupture: A Retrospective Cohort Study of 200 Patients Who Underwent Surgical and Nonsurgical Treatment",
+      "url": "https://doi.org/10.1080/08941939.2019.1696905",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Alper 2022: Comparison of the Efficacy of Systemic Versus Local Steroid Treatment in Idiopathic Granulomatous Mastitis: A Cohort Study",
+      "url": "https://doi.org/10.1016/j.jss.2022.04.015",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Li 2023: Clinical characteristics and therapeutic strategy of granulomatous mastitis accompanied by Corynebacterium kroppenstedtii: a retrospective cohort study",
+      "url": "https://doi.org/10.1186/s12905-023-02509-7",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Li 2021: Pregnancy Associated Granulomatous Mastitis: Clinical Characteristics, Management, and Outcome",
+      "url": "https://doi.org/10.1089/bfm.2021.0023",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Granulomatous mastitis is a rare, benign inflammatory condition of the breast that can look like breast cancer. It usually affects women of childbearing age, often after pregnancy or breastfeeding, and causes a painful lump.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Idiopathic granulomatous mastitis (IGM) is a rare chronic inflammatory condition of the breast which although benign can mimic carcinoma."
+      },
+      {
+        "src": "S12",
+        "quote": "Granulomatous mastitis (GM) is a rare benign inflammatory breast disease that affects mostly women of childbearing age with a history of breastfeeding."
+      },
+      {
+        "src": "S11",
+        "quote": "The most common clinical sign is a palpable tender mass."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Granulomatous mastitis is a rare inflammatory breast disease of unknown cause. It is characterized histologically by noncaseating granulomas in a lobulocentric pattern, often with microabscess formation. The condition predominantly affects premenopausal women.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Granulomatous mastitis (GM) is a rare inflammatory breast disease of unknown etiology."
+        },
+        {
+          "src": "S4",
+          "quote": "IGM is characterized histologically by noncaseating granulomas which are of a lobulo-centric pattern and often associated with microabscess formation."
+        },
+        {
+          "src": "S5",
+          "quote": "GM predominantly occurs in premenopausal women and the clinical symptoms might be misjudged as breast cancer."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is challenging and requires a high index of suspicion. Histopathological examination remains the gold standard for diagnosis. Infectious and autoimmune causes must be excluded.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Establishing a diagnosis can be challenging and requires a high index of suspicion with exclusion of infective and autoimmune breast diseases."
+        },
+        {
+          "src": "S5",
+          "quote": "Histopathologic examination remains the gold standard for the diagnosis."
+        },
+        {
+          "src": "S7",
+          "quote": "CGM is a diagnosis of exclusion after infectious and foreign body causes are ruled out."
+        }
+      ]
+    },
+    {
+      "text": "Management remains controversial, with no consensus on optimal treatment. Options include observation and surgical or medical therapies. The disease can be persistent or recurrent, and some cases may burn themselves out.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Management of confirmed cases remains controversial with proponents of initial surgical or medical therapies - each has its associated problems which can be worse than the original symptoms of IGM."
+        },
+        {
+          "src": "S10",
+          "quote": "There is no consensus about optimal treatment for granulomatous mastitis."
+        },
+        {
+          "src": "S7",
+          "quote": "The disease tends to burn itself out and the option of conservative management with observation is a valid one."
+        },
+        {
+          "src": "S11",
+          "quote": "IGM has a persistent or recurrent disease course and affects parous premenopausal women with a history of lactation."
+        }
+      ]
+    },
+    {
+      "text": "A rare subtype, cystic neutrophilic granulomatous mastitis, is associated with Corynebacterium species. Some cases are linked to hyperprolactinemia, and screening for pituitary tumors may be considered in patients without recent pregnancy or lactation.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Cystic neutrophilic granulomatous mastitis (CNGM) is a rare subtype of granulomatous mastitis with a highly distinct histological pattern often associated with Corynebacterium species."
+        },
+        {
+          "src": "S16",
+          "quote": "Therefore, the authors would suggest screening for pituitary tumors and evaluate prolactin levels in the workup of GM patients without a recent history of lactation and pregnancy and no other identified etiology."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Who it affects",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Granulomatous mastitis (GM) is a rare benign inflammatory breast disease that affects mostly women of childbearing age with a history of breastfeeding."
+        }
+      ],
+      "value": "Women of childbearing age"
+    },
+    {
+      "text": "Main symptom",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The most common clinical sign is a palpable tender mass."
+        }
+      ],
+      "value": "Palpable tender mass"
+    },
+    {
+      "text": "Diagnosis method",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Histopathologic examination remains the gold standard for the diagnosis."
+        }
+      ],
+      "value": "Histopathology"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause is unknown, but it is thought to involve an inflammatory or autoimmune reaction, possibly triggered by hormonal changes, infection, or trauma.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The etiopathogenesis is still unknown; however, inflammation as the result of a reaction to trauma, metabolic or hormonal processes, autoimmunity, and an infection with Corynebacterium kroppenstedtii have all been implicated."
+        }
+      ]
+    },
+    {
+      "text": "This leads to the formation of noncaseating granulomas centered on the breast lobules, often with small abscesses.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "IGM is characterized histologically by noncaseating granulomas which are of a lobulo-centric pattern and often associated with microabscess formation."
+        }
+      ]
+    },
+    {
+      "text": "The inflammation causes a painful lump, redness, and sometimes skin breakdown or fistula formation.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Clinical findings are pain, mass, hyperemia, and inflammation."
+        },
+        {
+          "src": "S2",
+          "quote": "Although it usually presents with sinus formation and abscesses, it may mimic the clinical characteristics of breast cancer."
+        }
+      ]
+    },
+    {
+      "text": "Because the appearance mimics cancer or infection, the disease course can be protracted.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Because the clinical presentation can mimic infectious mastitis or inflammatory carcinoma, the disease course is often protracted."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Adolescent to adult: The condition can begin in adolescence, but most commonly affects women of childbearing age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Elderly."
+        },
+        {
+          "src": "S12",
+          "quote": "Granulomatous mastitis (GM) is a rare benign inflammatory breast disease that affects mostly women of childbearing age with a history of breastfeeding."
+        }
+      ],
+      "age": "Adolescent to adult",
+      "title": "Childbearing years"
+    },
+    {
+      "text": "Pregnancy: It can occur during pregnancy, mainly in the second and third trimesters. Observation during pregnancy is reliable and feasible.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "In general, PAGM is a much rare disorder which has onset during pregnancy, and mainly happens in the second trimester and the third trimester."
+        },
+        {
+          "src": "S29",
+          "quote": "Observational therapy during pregnancy for PAGM is reliable and feasible."
+        }
+      ],
+      "age": "Pregnancy",
+      "title": "During pregnancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "Causes a painful lump, redness, swelling, and sometimes abscesses or fistulas that can break through the skin.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Clinical findings are pain, mass, hyperemia, and inflammation."
+        },
+        {
+          "src": "S2",
+          "quote": "Although it usually presents with sinus formation and abscesses, it may mimic the clinical characteristics of breast cancer."
+        }
+      ],
+      "part": "Breast",
+      "name": "Breast"
+    },
+    {
+      "text": "It can damage the skin on the breast. The skin may look as if it is full of holes. In some cases, the breast may be lost.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Although IGM is benign, it can cause the breast skin to appear \"riddled with holes\" and can even result in the loss of the breast."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made by histopathology, which shows noncaseating granulomas centered on the breast lobules. Imaging (ultrasound, mammography, MRI) is nonspecific, so biopsy is essential.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Histopathologic examination remains the gold standard for the diagnosis."
+        },
+        {
+          "src": "S15",
+          "quote": "the diagnosis is principally established by histopathology, characterized by non-caseating granulomas and microabscess formation centered on the breast lobules."
+        },
+        {
+          "src": "S12",
+          "quote": "Ultrasound, mammography, and magnetic resonance imaging are not specific; however, ultrasound and mammography should be done to exclude other pathologies."
+        }
+      ]
+    },
+    {
+      "text": "It is a diagnosis of exclusion: infectious causes and foreign body reactions must be ruled out. Culture analysis is usually required.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "CGM is a diagnosis of exclusion after infectious and foreign body causes are ruled out."
+        },
+        {
+          "src": "S11",
+          "quote": "Core-needle biopsy, with or without fine-needle aspiration for cytopathologic examination, and culture analysis are usually required to exclude IBC and other benign inflammatory breast processes."
+        }
+      ]
+    },
+    {
+      "text": "In patients without recent pregnancy or lactation, checking prolactin levels and screening for pituitary tumors may be considered, as hyperprolactinemia has been linked to some cases.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Therefore, the authors would suggest screening for pituitary tumors and evaluate prolactin levels in the workup of GM patients without a recent history of lactation and pregnancy and no other identified etiology."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The clinical and imaging features can closely mimic breast cancer, including inflammatory breast cancer.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Idiopathic granulomatous mastitis (IGM) is a rare chronic inflammatory condition of the breast which although benign can mimic carcinoma."
+        },
+        {
+          "src": "S11",
+          "quote": "Entities with similar manifestations include inflammatory breast cancer (IBC), infective mastitis, foreign body injection granulomas, mammary duct ectasia, diabetic fibrous mastopathy, and systemic granulomatous processes."
+        }
+      ],
+      "name": "Breast cancer"
+    },
+    {
+      "text": "It can look like a breast infection or abscess, but antibiotics often do not resolve it.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Because the clinical presentation can mimic infectious mastitis or inflammatory carcinoma, the disease course is often protracted."
+        },
+        {
+          "src": "S18",
+          "quote": "59% initially received antibiotics with incomplete resolution."
+        }
+      ],
+      "name": "Infective mastitis"
+    },
+    {
+      "text": "Other conditions: It can be confused with foreign body granulomas, mammary duct ectasia, diabetic fibrous mastopathy, and systemic granulomatous diseases.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Entities with similar manifestations include inflammatory breast cancer (IBC), infective mastitis, foreign body injection granulomas, mammary duct ectasia, diabetic fibrous mastopathy, and systemic granulomatous processes."
+        }
+      ],
+      "name": "Other inflammatory and granulomatous conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Oral steroids (e.g., prednisolone): Used to reduce inflammation. They can be effective but are associated with side effects such as diabetes, and relapse can occur after stopping.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Corticosteroids are also effective in recurrent or resistant cases but are associated with side-effects and relapse of disease after steroid withdrawal."
+        },
+        {
+          "src": "S3",
+          "quote": "Steroid treatment 5-85 mg was administered over 5 days-22 months to 112 patients aged 21-48 years. Recurrence occurred in 22 patients, steroid-induced diabetes mellitus in 5 patients, no response to treatment was observed in 4 patients"
+        }
+      ],
+      "name": "Oral steroids",
+      "use": "To reduce inflammation in active or recurrent disease",
+      "watch": "Side effects include steroid-induced diabetes; relapse can occur after withdrawal",
+      "standing": "In use"
+    },
+    {
+      "text": "Local steroid injection is as effective as systemic steroid therapy with a lower dose and side effect rate. Topical steroids applied to the skin can resolve inflammatory findings without side effects.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Local steroid injection was as effective as systemic steroid therapy. Compared to systemic therapy, local steroid administration can be considered as a new therapeutic protocol with a lower dose and side effect rate."
+        },
+        {
+          "src": "S20",
+          "quote": "The inflammatory findings of the breast skin completely resolved after 8 weeks of treatment, and no side effects or steroid-related complications occurred."
+        }
+      ],
+      "name": "Topical or local steroid injection",
+      "use": "To treat skin involvement and reduce inflammation with fewer systemic side effects",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "An immunosuppressant used when steroids are not effective, cause side effects, or when disease recurs. It has been shown to help resolve inflammation and limit steroid side effects.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Our study demonstrates that the use of MTX in IGM cases has been effective in preventing complications, in resolving the inflammatory process, and in limiting side effects of corticosteroids."
+        },
+        {
+          "src": "S6",
+          "quote": "A low weekly oral dose of methotrexate was used in five resistant cases after surgery plus corticosteroid. All cases achieved remission, withdrawal of corticosteroid without relapse and no methotrexate side-effect."
+        }
+      ],
+      "name": "Methotrexate",
+      "use": "For recurrent or resistant disease, or to limit steroid side effects",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Removal of the affected tissue. It can provide rapid remission but carries risks of wound complications and recurrence.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Complete surgical excision is the treatment of choice."
+        },
+        {
+          "src": "S23",
+          "quote": "Thirteen patients out of twenty-five (52%) had wound complications after performing an excision."
+        },
+        {
+          "src": "S13",
+          "quote": "Surgical managements had high CR rate with relatively low recurrence rate, with or without steroids. Thus, it was suitable for patients requiring rapid remission."
+        }
+      ],
+      "name": "Surgical excision",
+      "use": "For rapid remission, or when medical therapy fails",
+      "watch": "Risk of wound complications and recurrence",
+      "standing": "In use"
+    },
+    {
+      "text": "Used when an infection is present or suspected, particularly in cystic neutrophilic granulomatous mastitis associated with Corynebacterium species. Prolonged therapy may be needed.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Prolonged antibiotic therapy specifically directed to corynebacteria is required, sometimes even beyond resolution of clinical symptoms."
+        },
+        {
+          "src": "S28",
+          "quote": "Lipophilic antibiotics may be essential for granulomatous mastitis with Corynebacterium kroppenstedtii infection."
+        }
+      ],
+      "name": "Antibiotics",
+      "use": "For cases with Corynebacterium infection or secondary infection",
+      "watch": "Prolonged course may be required; not effective for non-infectious cases",
+      "standing": "In use"
+    },
+    {
+      "text": "The disease can sometimes resolve on its own, so watchful waiting is a valid option, especially during pregnancy.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The disease tends to burn itself out and the option of conservative management with observation is a valid one."
+        },
+        {
+          "src": "S29",
+          "quote": "Observational therapy during pregnancy for PAGM is reliable and feasible."
+        }
+      ],
+      "name": "Observation",
+      "use": "For cases that may burn out, or during pregnancy",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The cause is unknown. A predominance in Hispanic women suggests a common genetic, environmental, immunologic, or infectious etiology that warrants further study.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Granulomatous mastitis (GM) is a rare inflammatory breast disease of unknown etiology."
+        },
+        {
+          "src": "S18",
+          "quote": "Predominance in Hispanic women of childbearing age suggests a common genetic, environmental, immunologic, or infectious etiology and warrants further study with a multi-disciplinary approach."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can occur during pregnancy, usually in the second or third trimester. Observation is a reliable and feasible approach during pregnancy.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "In general, PAGM is a much rare disorder which has onset during pregnancy, and mainly happens in the second trimester and the third trimester."
+        },
+        {
+          "src": "S29",
+          "quote": "Observational therapy during pregnancy for PAGM is reliable and feasible."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "The condition is often associated with a history of breastfeeding.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Granulomatous mastitis (GM) is a rare benign inflammatory breast disease that affects mostly women of childbearing age with a history of breastfeeding."
+        },
+        {
+          "src": "S11",
+          "quote": "IGM has a persistent or recurrent disease course and affects parous premenopausal women with a history of lactation."
+        }
+      ],
+      "title": "Breastfeeding"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is surgery or medical therapy the first-line treatment?",
+      "a": {
+        "text": "Some sources recommend complete surgical excision as the treatment of choice, especially for rapid remission.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Complete surgical excision is the treatment of choice."
+          },
+          {
+            "src": "S13",
+            "quote": "Surgical managements had high CR rate with relatively low recurrence rate, with or without steroids. Thus, it was suitable for patients requiring rapid remission."
+          }
+        ]
+      },
+      "b": {
+        "text": "Some sources favor medical therapy (steroids) as an effective breast-conserving option, and note that observation is also valid.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "The disease tends to burn itself out and the option of conservative management with observation is a valid one."
+          },
+          {
+            "src": "S18",
+            "quote": "Treatment with steroids is an effective breast-conserving option."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests are needed to rule out breast cancer and infection?",
+        "Could this be related to a hormone level or a pituitary issue?",
+        "What is the plan if the first treatment does not work?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What side effects should I watch for with steroids or methotrexate?",
+        "How will we know if the treatment is working?",
+        "What are the risks of surgery if it becomes necessary?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "How often will I need follow-up scans or check-ups?",
+        "What are the signs that the condition has come back?",
+        "Is there anything I can do to lower the chance of recurrence?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not know the exact cause of granulomatous mastitis. It may be a reaction to injury, changes in the body’s metabolism or hormones, the body attacking itself, or an infection. More research is needed to find the best treatment.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The etiopathogenesis is still unknown; however, inflammation as the result of a reaction to trauma, metabolic or hormonal processes, autoimmunity, and an infection with Corynebacterium kroppenstedtii have all been implicated."
+        },
+        {
+          "src": "S12",
+          "quote": "More data are needed to define the best therapy."
+        }
+      ]
+    },
+    {
+      "text": "There is no consensus on the best treatment. The role of immunotherapy has not yet been ascertained.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "There is no consensus about optimal treatment for granulomatous mastitis."
+        },
+        {
+          "src": "S12",
+          "quote": "The role of immunotherapy has not yet been ascertained."
+        }
+      ]
+    }
+  ]
+}

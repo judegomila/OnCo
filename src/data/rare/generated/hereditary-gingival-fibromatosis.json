@@ -1,0 +1,571 @@
+{
+  "orpha": "2024",
+  "slug": "hereditary-gingival-fibromatosis",
+  "name": "Hereditary gingival fibromatosis",
+  "synonyms": [
+    "Autosomal dominant gingival fibromatosis",
+    "Autosomal dominant gingival hyperplasia",
+    "Hereditary gingival hyperplasia"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2024",
+      "url": "https://www.orpha.net/en/disease/detail/2024",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ramakrishnan 2010: Multispeciality approach in the management of patient with hereditary gingival fibromatosis: 1-year followup: a case report",
+      "url": "https://doi.org/10.1155/2010/575979",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Tripathi 2015: Management of hereditary gingival fibromatosis: A 2 years follow-up case report",
+      "url": "https://doi.org/10.4103/0972-124x.148643",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Shadab 2024: Surgical Management of Hereditary Gingival Fibromatosis: Case Series",
+      "url": "https://doi.org/10.2147/ccide.s480490",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Strzelec 2021: Clinics and genetic background of hereditary gingival fibromatosis",
+      "url": "https://doi.org/10.1186/s13023-021-02104-9",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Boutiou 2021: Hereditary gingival fibromatosis in children: a systematic review of the literature",
+      "url": "https://doi.org/10.1007/s00784-020-03682-x",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Resende 2020: Nonsyndromic hereditary gingival fibromatosis: Characterization of a family and review of genetic etiology",
+      "url": "https://doi.org/10.1111/scd.12458",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Hereditary gingival fibromatosis is an uncommon genetic condition that causes the gums to slowly grow thick and firm. It is usually passed from parent to child and can make eating and speaking difficult.",
+    "evidence": [
+      {
+        "src": "S11",
+        "quote": "Hereditary gingival fibromatosis (HGF) is an uncommon, inherited condition with slow and progressive fibrous hyperplasia of the gingiva."
+      },
+      {
+        "src": "S11",
+        "quote": "Due to its association with mastication, speech, and occlusion problems, early diagnosis is important."
+      },
+      {
+        "src": "S12",
+        "quote": "Analysis of this family and literature-reported cases supports that HGF most frequently shows an autosomal dominant inheritance with high penetrance and variable expressivity."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hereditary gingival fibromatosis is a rare, benign condition where the gums slowly grow thick and fibrous. It is most often inherited in an autosomal dominant pattern, though recessive forms have also been reported. The condition can appear on its own or as part of a wider syndrome involving other body systems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hereditary gingival fibromatosis (HGF) is a rare benign, nonhemorrhagic fibrous enlargement of gingival tissue."
+        },
+        {
+          "src": "S2",
+          "quote": "The disease may be found as an autosomal dominant or autosomal recessive mode of inheritance."
+        },
+        {
+          "src": "S2",
+          "quote": "HGF is usually seen as an isolated disorder, but it may also develop as one feature of several rare multisystem syndromes"
+        },
+        {
+          "src": "S12",
+          "quote": "Analysis of this family and literature-reported cases supports that HGF most frequently shows an autosomal dominant inheritance with high penetrance and variable expressivity."
+        }
+      ]
+    },
+    {
+      "text": "The overgrown gums are typically firm and pink, and they do not bleed easily. The condition is genetically diverse, with changes found in genes such as SOS1 and REST, and several chromosomal regions have been linked to the condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The affected area appears pink, does not bleed easily, and exhibits a firm, fibrotic texture."
+        },
+        {
+          "src": "S10",
+          "quote": "Of these loci, pathogenic variants of the SOS-1 and REST genes inducing HGF have been identified in the GINGF and the GINGF5, respectively."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually made through a clinical examination and a biopsy of the gum tissue to look at its structure under a microscope. It is important to rule out other causes of gum swelling, such as certain medicines or inflammatory conditions.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "To reach a conclusive diagnosis, pathological testing in conjunction with radiographic analysis and sufficient clinical evaluation are necessary."
+        },
+        {
+          "src": "S6",
+          "quote": "Gingival enlargement can arise from various causes, making it important to distinguish between hereditary gingival fibromatosis and other types of gingival enlargement, including inflammatory gingival enlargement, drug-induced gingival enlargement, hormonal or nutritional factors-induced gingival enlargement, pyogenic granuloma, neoplastic gingival enlargement, and enlargement associated with systemic diseases."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is focused on managing the symptoms and improving quality of life, as there is no cure. For mild cases, good oral hygiene and regular dental cleaning may be enough. For more severe overgrowth, surgery to remove the excess tissue is an option. Because the gums can grow back, long-term follow-up is essential.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HGF cannot be cured but may be controlled with varying degree of success."
+        },
+        {
+          "src": "S2",
+          "quote": "When the enlargement is minimal, thorough scaling of teeth and home care may be sufficient."
+        },
+        {
+          "src": "S2",
+          "quote": "However, excessive gingival tissue and esthetic and functional impairment dictate the need for surgical intervention."
+        },
+        {
+          "src": "S6",
+          "quote": "It is important to note that regardless of the surgical technique employed—whether traditional scalpel methods, electrosurgery, or laser techniques—long-term postoperative monitoring is crucial due to the high recurrence rate of HGF."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The prevalence of HGF is rare, affecting approximately 1 in 175,000 individuals"
+        }
+      ],
+      "value": "1 in 175,000"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The disease was most commonly inherited in an autosomal dominant manner (88.41%, 95% CI 78.5 to 94.26)"
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Chance of gum tissue growing back after surgery",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Following surgery, Hereditary Gingival Fibromatosis (HGF) frequently returns, with an approximate 35% total recurrence rate."
+        }
+      ],
+      "value": "35%"
+    },
+    {
+      "text": "Share of children in one review who had gum surgery",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Gingivectomy was performed in the majority of cases (91.15%, 95% CI 84.31 to 95.29)"
+        }
+      ],
+      "value": "91.15%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Changes in genes such as SOS1 or REST have been linked to the condition.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Of these loci, pathogenic variants of the SOS-1 and REST genes inducing HGF have been identified in the GINGF and the GINGF5, respectively."
+        }
+      ]
+    },
+    {
+      "text": "This leads to an overproduction of fibrous tissue and collagen in the gums.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Additionally, numerous studies have noted an increase in proliferation of subepithelial fibroblasts, along with heightened synthesis of collagen and fibronectin, coupled with a decrease in matrix metalloproteinases."
+        }
+      ]
+    },
+    {
+      "text": "The gums grow larger, often starting when the permanent teeth are coming in.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The gingival enlargement usually coincides with the eruption of the permanent dentition although it may occur during the eruption of primary dentition or rarely at birth."
+        }
+      ]
+    },
+    {
+      "text": "As the gums grow, they can make it hard to close the lips, chew, or speak clearly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It may be localized (nodular) or generalized (symmetric), thus potentially interfering with speech, closure of the lips, and mastication resulting in both aesthetic and functional problems."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Rarely, the gum overgrowth can be present at birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The gingival enlargement usually coincides with the eruption of the permanent dentition although it may occur during the eruption of primary dentition or rarely at birth."
+        }
+      ],
+      "age": "Birth",
+      "title": "At birth"
+    },
+    {
+      "text": "The condition can start to show during the time when the first (baby) teeth are coming in.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The gingival enlargement usually coincides with the eruption of the permanent dentition although it may occur during the eruption of primary dentition or rarely at birth."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Gum overgrowth most often becomes noticeable as the permanent teeth are erupting.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The gingival enlargement usually coincides with the eruption of the permanent dentition although it may occur during the eruption of primary dentition or rarely at birth."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "The condition can affect people into adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main feature is a thickening of the gums. The tissue is firm and does not bleed easily.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The affected area appears pink, does not bleed easily, and exhibits a firm, fibrotic texture."
+        },
+        {
+          "src": "S11",
+          "quote": "generalized gingival enlargement was seen in 97.16% (95% CI 92.69 to 99.14)."
+        }
+      ],
+      "part": "Mouth and gums",
+      "name": "Mouth and gums"
+    },
+    {
+      "text": "The overgrown gums can push the teeth out of their normal positions, leading to gaps.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The severity of overgrowth may differ from mild causing phonetic and masticatory issues, to severe resulting in diastemas or malposition of teeth."
+        }
+      ],
+      "part": "Teeth and jaw",
+      "name": "Teeth and jaw"
+    },
+    {
+      "text": "In some cases, the gum overgrowth is part of a syndrome that also affects other parts of the body, such as the ears, nose, fingers, or hearing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HGF has been recorded in association with hypertrichosis, mental retardation, epilepsy, progressive sensorineural hearing loss, and abnormalities of extremities, particularly of fingers and toes."
+        }
+      ],
+      "part": "Other body systems",
+      "name": "Other body systems"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular dental check-ups and professional cleanings are important to manage the condition and reduce the risk of the gums growing back.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Regular follow-up for these instances is advised since maintaining good dental hygiene and regular periodontal care is critical to minimizing periodontal involvement and reducing the risk of recurrence."
+        }
+      ],
+      "organ": "Mouth",
+      "test": "Dental check-up and cleaning",
+      "who": "People with hereditary gingival fibromatosis",
+      "start": "After diagnosis",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A doctor or dentist will look at the gums. A small sample of gum tissue (a biopsy) is often taken and looked at under a microscope to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "To reach a conclusive diagnosis, pathological testing in conjunction with radiographic analysis and sufficient clinical evaluation are necessary."
+        }
+      ]
+    },
+    {
+      "text": "It is important to rule out other causes of gum swelling, such as side effects from certain medicines, inflammation, or other medical conditions.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Gingival enlargement can arise from various causes, making it important to distinguish between hereditary gingival fibromatosis and other types of gingival enlargement, including inflammatory gingival enlargement, drug-induced gingival enlargement, hormonal or nutritional factors-induced gingival enlargement, pyogenic granuloma, neoplastic gingival enlargement, and enlargement associated with systemic diseases."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can be done to look for changes in specific genes, but it is not always possible to find a change, and the results are not always clear.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Although five loci have been mapped by linkage analysis, only two genes, SOS1 and REST, were identified in four families."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Gum swelling caused by medicines: Some drugs, such as phenytoin, cyclosporine, and nifedipine, can cause the gums to grow.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Gingival hyperplasia (synonymous as gingival overgrowth, gingival fibromatosis) may occur as a side effect to systemic medications, including phenytoin, cyclosporine, and nifedipine"
+        }
+      ],
+      "name": "Drug-induced gingival enlargement"
+    },
+    {
+      "text": "Inflammatory gum disease: This is gum swelling caused by plaque and bacteria. It is different from the firm, pink, non-bleeding gums seen in hereditary gingival fibromatosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is possible to distinguish between inflammatory gingival enlargement and hereditary gingival fibromatosis (HGF) by looking for dental biofilm and local irritants."
+        },
+        {
+          "src": "S6",
+          "quote": "The affected area appears pink, does not bleed easily, and exhibits a firm, fibrotic texture."
+        }
+      ],
+      "name": "Inflammatory gingival enlargement"
+    },
+    {
+      "text": "Hereditary gingival fibromatosis can be part of a wider syndrome, such as Zimmerman-Laband syndrome or Jones syndrome, which also have other features like hearing loss or changes to the fingers and nails.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HGF is usually seen as an isolated disorder, but it may also develop as one feature of several rare multisystem syndromes such as Zimmerman-Laband (ZLS), Jones, Ramon and Rutherford syndrome, Juvenile hyaline fibromatosis, systemic infantile hyalinosis, and mannosidosis."
+        },
+        {
+          "src": "S2",
+          "quote": "Conditions associated with Zimmerman-Laband syndrome are gingival fibromatosis, abnormal fingers, fingernails, nose, and ears."
+        },
+        {
+          "src": "S2",
+          "quote": "In Jones syndrome, gingival fibromatosis associated with progressive sensoneural hearing loss was found."
+        }
+      ],
+      "name": "Syndromic conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "This is the main treatment for significant gum overgrowth. It involves surgically removing the excess gum tissue to expose the teeth and improve chewing and speech.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, excessive gingival tissue and esthetic and functional impairment dictate the need for surgical intervention."
+        },
+        {
+          "src": "S11",
+          "quote": "Gingivectomy was performed in the majority of cases (91.15%, 95% CI 84.31 to 95.29)"
+        },
+        {
+          "src": "S6",
+          "quote": "It is important to note that regardless of the surgical technique employed—whether traditional scalpel methods, electrosurgery, or laser techniques—long-term postoperative monitoring is crucial due to the high recurrence rate of HGF."
+        }
+      ],
+      "name": "Gingivectomy",
+      "use": "To remove excess gum tissue",
+      "watch": "The gums can grow back, so long-term follow-up is needed.",
+      "standing": "In use"
+    },
+    {
+      "text": "For mild cases, or as part of ongoing care after surgery, regular professional cleaning and good home oral hygiene can help control the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "When the enlargement is minimal, thorough scaling of teeth and home care may be sufficient."
+        }
+      ],
+      "name": "Scaling and oral hygiene",
+      "use": "To manage mild overgrowth and prevent recurrence",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Laser or electrical tools can be used to remove gum tissue. Some reports suggest these methods may cause less discomfort.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Laser techniques and electrosurgery have emerged as valuable options, providing benefits like reduced discomfort and enhanced precision."
+        },
+        {
+          "src": "S6",
+          "quote": "It is important to note that regardless of the surgical technique employed—whether traditional scalpel methods, electrosurgery, or laser techniques—long-term postoperative monitoring is crucial due to the high recurrence rate of HGF."
+        }
+      ],
+      "name": "Laser or electrosurgery",
+      "use": "To remove excess gum tissue",
+      "watch": "Long-term follow-up is still needed because the gums can grow back.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is most often passed down in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Analysis of this family and literature-reported cases supports that HGF most frequently shows an autosomal dominant inheritance with high penetrance and variable expressivity."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Even within the same family, the condition can look very different from one person to another. One person might have severe gum overgrowth, while another might have only a mild change.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "There was marked variable expressivity: from severe generalized gingival overgrowth in a 16-year-old boy (the proband) to minimal manifestations in the mother."
+        }
+      ],
+      "q": "Why does it look different in different family members?"
+    },
+    {
+      "text": "In some cases, the gene change may be new (a 'de novo' mutation) or present in the egg or sperm cells of a parent who does not have the condition themselves (gonadal mosaicism).",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Neomutations and gonadal mosaicism do not seem to be a rare event."
+        }
+      ],
+      "q": "Can it happen if neither parent has it?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can affect a person's appearance and make it hard to speak or chew, which can negatively affect mental health.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Clinically, HGF can lead to difficulties in speech, articulation, and mastication, as well as cause malocclusion, which can negatively affect a patient’s appearance and mental health."
+        }
+      ],
+      "title": "Mental health and social life"
+    },
+    {
+      "text": "Keeping the teeth and gums clean is an ongoing task. Regular visits to the dentist for check-ups and cleanings are essential to manage the condition and reduce the risk of the gums growing back.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Regular follow-up for these instances is advised since maintaining good dental hygiene and regular periodontal care is critical to minimizing periodontal involvement and reducing the risk of recurrence."
+        }
+      ],
+      "title": "Daily care"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How often do the gums grow back after surgery?",
+      "a": {
+        "text": "One source gives a total recurrence rate of about 35%.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Following surgery, Hereditary Gingival Fibromatosis (HGF) frequently returns, with an approximate 35% total recurrence rate."
+          }
+        ]
+      },
+      "b": {
+        "text": "A review of children found that recurrence was seen in 33.85% of cases.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "recurrence was seen in 33.85% (95% CI 23.50 to 46.00)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "Is my child's gum swelling definitely hereditary, and have we ruled out other causes like medicines?",
+        "What does the condition mean for my child's teeth and jaw as they grow?",
+        "Should we consider genetic testing, and what would the results tell us?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "What are the different surgical options, and what are the pros and cons of each?",
+        "What is the chance the gums will grow back, and how can we reduce that risk?",
+        "What will the recovery look like, and how long will it take?"
+      ]
+    },
+    {
+      "when": "For long-term planning",
+      "qs": [
+        "How often will we need to see a dentist or specialist for check-ups?",
+        "What should we do if we notice the gums starting to grow again?",
+        "Are there any new treatments being researched for this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact reason why the gum tissue grows in this way is not fully understood, although changes in genes like SOS1 and REST are known to be involved.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although the mechanism that leads to the accumulation of abnormal amounts of gingival tissue in HGF is still unknown, there is some evidence that certain defects may lie in the anabolism of gingival tissue products."
+        },
+        {
+          "src": "S10",
+          "quote": "Of these loci, pathogenic variants of the SOS-1 and REST genes inducing HGF have been identified in the GINGF and the GINGF5, respectively."
+        }
+      ]
+    },
+    {
+      "text": "It is not always possible to find the specific gene change that is causing the condition in a particular family.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Although five loci have been mapped by linkage analysis, only two genes, SOS1 and REST, were identified in four families."
+        }
+      ]
+    }
+  ]
+}

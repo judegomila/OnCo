@@ -1,0 +1,441 @@
+{
+  "orpha": "324964",
+  "slug": "chronic-nonbacterial-osteomyelitis-chronic-recurrent-multifocal-osteomyelitis",
+  "name": "Chronic nonbacterial osteomyelitis/Chronic recurrent multifocal osteomyelitis",
+  "synonyms": [
+    "CNO/CRMO"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:324964",
+      "url": "https://www.orpha.net/en/disease/detail/324964",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ramanan 2019: Defining consensus opinion to develop randomised controlled trials in rare diseases using Bayesian design: An example of a proposed trial of adalimumab versus pamidronate for children with CNO/CRMO",
+      "url": "https://doi.org/10.1371/journal.pone.0215739",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Andronikou 2020: Whole-body MRI in the diagnosis of paediatric CNO/CRMO",
+      "url": "https://doi.org/10.1093/rheumatology/keaa303",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Persad 2026: Chronic nonbacterial osteomyelitis/chronic recurrent multifocal osteomyelitis: A case report and literature review",
+      "url": "https://doi.org/10.1093/mrcr/rxag081",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Chronic nonbacterial osteomyelitis is a rare autoinflammatory bone condition that mainly affects children and teenagers. It causes bone pain without infection, and can lead to bone deformities and fractures.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Chronic nonbacterial osteomyelitis (CNO) is a rare autoinflammatory bone disorder primarily affecting children and adolescents."
+      },
+      {
+        "src": "S4",
+        "quote": "Chronic non-bacterial osteomyelitis/chronic recurrent multifocal osteomyelitis is an autoinflammatory, sterile bone disorder that predominantly affects children but can also occur in adults."
+      },
+      {
+        "src": "S2",
+        "quote": "It can lead to chronic pain, bony deformities and fractures."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Chronic nonbacterial osteomyelitis is a rare autoinflammatory condition of the bones. It is not caused by an infection. The exact cause is not fully understood, but it involves an imbalance in the body's inflammatory signals.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The pathophysiology of CNO is incompletely understood. Scientific evidence suggests dysregulated expression of pro- and anti-inflammatory cytokines to be centrally involved."
+        },
+        {
+          "src": "S4",
+          "quote": "Chronic non-bacterial osteomyelitis/chronic recurrent multifocal osteomyelitis is an autoinflammatory, sterile bone disorder"
+        }
+      ]
+    },
+    {
+      "text": "The condition can cause long-term pain, bone deformities, and fractures. Spinal lesions are common and can sometimes lead to vertebral collapse.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It can lead to chronic pain, bony deformities and fractures."
+        },
+        {
+          "src": "S3",
+          "quote": "Spinal lesions are common, important and can cause vertebral collapse."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be difficult and often delayed because the symptoms are not specific. Whole-body MRI is a key tool for finding the bone changes and monitoring the disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The nonspecific nature of its presentation, as well as a relative lack of awareness of the condition, often results in significant diagnostic delay."
+        },
+        {
+          "src": "S3",
+          "quote": "Whole-body MRI (WBMRI) is key in the diagnosis and follow-up of CRMO."
+        }
+      ]
+    },
+    {
+      "text": "Treatment usually starts with nonsteroidal anti-inflammatory drugs or steroids. If these do not work, other medicines such as TNF inhibitors or bisphosphonates may be used. There are no large randomised trials yet, so treatment is based on smaller studies and expert opinion.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment usually includes nonsteroidal anti-inflammatory drugs and/or glucocorticoids, followed by a range of drugs in unresponsive cases."
+        },
+        {
+          "src": "S2",
+          "quote": "While randomised clinical trials are lacking, retrospective and prospective non-controlled studies suggest effectiveness of TNF inhibitors and bisphosphonates."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: 1-9 / 1 000 000. Annual incidence, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 1 million people"
+    },
+    {
+      "text": "Who it affects",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Chronic nonbacterial osteomyelitis (CNO) is a rare autoinflammatory bone disorder primarily affecting children and adolescents."
+        }
+      ],
+      "value": "Children and adolescents"
+    },
+    {
+      "text": "Main symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Bone pain: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Bone pain"
+    },
+    {
+      "text": "Cause",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Chronic non-bacterial osteomyelitis/chronic recurrent multifocal osteomyelitis is an autoinflammatory, sterile bone disorder"
+        }
+      ],
+      "value": "Autoinflammatory"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The body's immune system sends out inflammatory signals that are not properly controlled.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Scientific evidence suggests dysregulated expression of pro- and anti-inflammatory cytokines to be centrally involved."
+        }
+      ]
+    },
+    {
+      "text": "These signals cause inflammation in the bones, even though there is no infection.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Chronic non-bacterial osteomyelitis/chronic recurrent multifocal osteomyelitis is an autoinflammatory, sterile bone disorder"
+        }
+      ]
+    },
+    {
+      "text": "Bone pain is very frequent in this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Bone pain: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the bone changes can cause deformities or make the bones more likely to break.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It can lead to chronic pain, bony deformities and fractures."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Childhood and adolescence: This is when the condition usually starts.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Childhood."
+        }
+      ],
+      "age": "Childhood and adolescence",
+      "title": "Onset"
+    },
+    {
+      "text": "Adults: The condition can also occur in adults, though it is less common.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Chronic non-bacterial osteomyelitis/chronic recurrent multifocal osteomyelitis is an autoinflammatory, sterile bone disorder that predominantly affects children but can also occur in adults."
+        }
+      ],
+      "age": "Adults",
+      "title": "Occurrence"
+    }
+  ],
+  "body": [
+    {
+      "text": "Spinal lesions are common and can sometimes lead to vertebral collapse.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Spinal lesions are common, important and can cause vertebral collapse."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bone changes"
+    },
+    {
+      "text": "Some people may have skin problems like acne or a rash.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Acne: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Skin rash: Occasional (29-5%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin problems"
+    },
+    {
+      "text": "Joint inflammation or arthritis can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Arthritis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Joints",
+      "name": "Arthritis"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Whole-body MRI is used to diagnose and follow up the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Whole-body MRI (WBMRI) is key in the diagnosis and follow-up of CRMO."
+        }
+      ],
+      "organ": "Whole body",
+      "test": "MRI",
+      "who": "Children and adolescents",
+      "start": "At diagnosis",
+      "repeat": "For follow-up"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis can be delayed because the symptoms are not specific and the condition is not widely known.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The nonspecific nature of its presentation, as well as a relative lack of awareness of the condition, often results in significant diagnostic delay."
+        }
+      ]
+    },
+    {
+      "text": "Whole-body MRI is a key test for finding the bone changes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Whole-body MRI (WBMRI) is key in the diagnosis and follow-up of CRMO."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The condition can be mistaken for costochondritis, as in the case of a patient whose pain was initially thought to be due to this condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "initially thought to be due to costochondritis but ultimately discovered to be secondary to chronic non-bacterial osteomyelitis/chronic recurrent multifocal osteomyelitis."
+        }
+      ],
+      "name": "Costochondritis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Nonsteroidal anti-inflammatory drugs are usually included in treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment usually includes nonsteroidal anti-inflammatory drugs and/or glucocorticoids"
+        }
+      ],
+      "name": "Nonsteroidal anti-inflammatory drugs",
+      "use": "Treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Glucocorticoids (steroids) are usually included in treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment usually includes nonsteroidal anti-inflammatory drugs and/or glucocorticoids"
+        }
+      ],
+      "name": "Glucocorticoids",
+      "use": "Treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines that block tumour necrosis factor, such as adalimumab and etanercept, may help if other treatments do not work. Small studies suggest they can be effective. One report described a good response, but the patient had to change medicines because of side effects.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "retrospective and prospective non-controlled studies suggest effectiveness of TNF inhibitors"
+        },
+        {
+          "src": "S4",
+          "quote": "We also report good clinical and radiographic response to tumour necrosis factor-α inhibitors, despite having to switch from adalimumab to etanercept and then to methotrexate due to side effects and anti-drug antibody production."
+        }
+      ],
+      "name": "TNF inhibitors",
+      "use": "Inflammation",
+      "watch": "Side effects and anti-drug antibody production",
+      "standing": "In use"
+    },
+    {
+      "text": "Doctors may use drugs called bisphosphonates, for example pamidronate. Research indicates these drugs can work. For a new patient taking pamidronate, there is an 84% chance their pain score will improve compared to before treatment, after 26 weeks.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "retrospective and prospective non-controlled studies suggest effectiveness of TNF inhibitors and bisphosphonates."
+        },
+        {
+          "src": "S2",
+          "quote": "Results showed that a typical new patient treated with pamidronate would have an 84% chance of improvement in their pain score relative to baseline at 26 weeks"
+        }
+      ],
+      "name": "Bisphosphonates",
+      "use": "Pain",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Methotrexate may be used if other treatments are not suitable, as seen in one case report.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "despite having to switch from adalimumab to etanercept and then to methotrexate due to side effects and anti-drug antibody production."
+        }
+      ],
+      "name": "Methotrexate",
+      "use": "Inflammation",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern is not applicable, meaning it is not known to be passed down in families in a typical genetic way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can cause chronic pain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It can lead to chronic pain, bony deformities and fractures."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "How often will we need to have an MRI?",
+        "Could this be mistaken for another condition?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the first-line treatments for my child?",
+        "What are the side effects of the medicines we are considering?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What are the long-term effects of this condition on bone growth?",
+        "How can we manage the pain at home?",
+        "What should we do if the symptoms get worse?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The pathophysiology of the condition is incompletely understood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The pathophysiology of CNO is incompletely understood."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear which of the two treatments is better. There is a lot of uncertainty about the exact advantages of each.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, it is clear that there is considerable uncertainty about the precise relative merits of the two treatments."
+        }
+      ]
+    }
+  ]
+}

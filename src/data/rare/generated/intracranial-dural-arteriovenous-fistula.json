@@ -1,0 +1,585 @@
+{
+  "orpha": "715318",
+  "slug": "intracranial-dural-arteriovenous-fistula",
+  "name": "Intracranial dural arteriovenous fistula",
+  "synonyms": [
+    "Dural AVF"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:715318",
+      "url": "https://www.orpha.net/en/disease/detail/715318",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Alkhaibary 2023: Intracranial dural arteriovenous fistula: a comprehensive review of the history, management, and future prospective",
+      "url": "https://doi.org/10.1007/s13760-022-02133-6",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Reig 2010: Eight-year follow-up after palliative embolization of a neonatal intracranial dural arteriovenous fistula with high-output heart failure: management strategies for symptomatic fistula growth and bilateral femoral occlusions in pediatric patients",
+      "url": "https://doi.org/10.3171/2010.9.peds10185",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Brito 2019: Intracranial Dural Arteriovenous Fistula as a Reversible Cause of Dementia: Case Series and Literature Review",
+      "url": "https://doi.org/10.1016/j.wneu.2018.09.161",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Lin 2016: Diagnostic performance of CT and MRI on the detection of symptomatic intracranial dural arteriovenous fistula: a meta-analysis with indirect comparison",
+      "url": "https://doi.org/10.1007/s00234-016-1696-8",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Sim 2022: Pathophysiology and classification of intracranial and spinal dural AVF",
+      "url": "https://doi.org/10.7461/jcen.2022.e2021.04.001",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Saleh 2024: Coexistence of Intracranial Dural Arteriovenous Fistula and Cerebral Venous Sinus Thrombosis: Systematic Review and Outcome Analysis",
+      "url": "https://doi.org/10.1016/j.wneu.2024.07.043",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Kang 2024: Usefulness of sectional images in dural AVF for the interpretation of venous anatomy",
+      "url": "https://doi.org/10.7461/jcen.2023.e2022.10.001",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Choi 2023: Image fusion technique using flat panel detector rotational angiography for transvenous embolization of intracranial dural arteriovenous fistula",
+      "url": "https://doi.org/10.7461/jcen.2023.e2022.10.002",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Intracranial dural arteriovenous fistula is an acquired condition where abnormal connections form between arteries and veins within the dura mater of the brain. It can cause symptoms ranging from mild neurological deficits to severe intracranial hemorrhage.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Dural arteriovenous fistulas (DAVF) are abnormal acquired intracranial vascular malformations consisting of pathological connections located within the dura between the pial arteries and the veno vasora, comprising the walls of the dural sinuses, bridging veins, or transosseous emissary veins."
+      },
+      {
+        "src": "S2",
+        "quote": "However, if symptomatic, the clinical presentation ranges from mild neurological deficits to severe, lethal intracranial hemorrhage."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Intracranial dural arteriovenous fistulas (DAVFs) are abnormal acquired connections between dural arteries and venous channels. They are distinguished from other vascular malformations by their arterial supply from vessels that perfuse the dura mater and the lack of a parenchymal nidus. The most common locations are the transverse and cavernous sinuses.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dural arteriovenous fistulas (DAVF) are abnormal acquired intracranial vascular malformations consisting of pathological connections located within the dura between the pial arteries and the veno vasora, comprising the walls of the dural sinuses, bridging veins, or transosseous emissary veins."
+        },
+        {
+          "src": "S2",
+          "quote": "Dural arteriovenous fistulas are distinguished from arteriovenous malformations by their arterial supply from the vessels that perfuse the dura mater and lack of a parenchymal nidus."
+        },
+        {
+          "src": "S2",
+          "quote": "They are most commonly situated at the transverse and cavernous sinuses."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause of DAVFs is not fully understood, but they are generally considered acquired in adulthood. Factors implicated in their development include trauma, previous craniotomy, and hypercoagulable states such as malignancy, pregnancy, infection, and prothrombotic genes. Venous sinus thrombosis and venous hypertension are believed to play a role in their genesis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The etiology of DAVFs is not fully understood, but the majority of DAVFs in adulthood appear to be acquired."
+        },
+        {
+          "src": "S6",
+          "quote": "Different etiologies have been implicated such as trauma, previous craniotomy, and a hypercoagulable state including malignancy, pregnancy, infection, and prothrombotic genes."
+        },
+        {
+          "src": "S6",
+          "quote": "While the exact mechanisms are still controversial, venous sinus thrombosis and venous hypertension have been believed to be associated with the genesis of DAVFs."
+        }
+      ]
+    },
+    {
+      "text": "The clinical course of a DAVF can be predicted by its angiographic patterns of venous drainage. The presence of cortical venous drainage, venous ectasia, and the aggressiveness of the clinical presentation are key indicators. DAVFs without cortical venous drainage have a benign natural history, while those with cortical venous drainage indicate an aggressive feature with a higher risk of hemorrhage and neurological deficit.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The aggressiveness of the clinical course in intracranial dural arteriovenous fistula can be predicted through the angiographic patterns of venous drainage, more specifically, the presence of cortical venous drainage, the presence of venous ectasia, and the aggressiveness of clinical presentation."
+        },
+        {
+          "src": "S6",
+          "quote": "DAVFs without CVD (Borden type I, Cognard type I, IIa) have benign natural history with mild symptoms."
+        },
+        {
+          "src": "S6",
+          "quote": "The presence of CVD (Borden types II and III, Cognard types IIb-V) indicates an aggressive feature with an annual incidence of hemorrhage of 8% and non-hemorrhagic neurological deficit of 6-15%."
+        }
+      ]
+    },
+    {
+      "text": "Angiography is the preferred scan to look into, diagnose, and plan care for a dural arteriovenous fistula inside the skull.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Angiography is the imaging of choice to investigate, diagnose, and plan treatment for intracranial dural arteriovenous fistula."
+        },
+        {
+          "src": "S2",
+          "quote": "The management algorithm of intracranial dural arteriovenous fistula can be broadly divided into conservative, surgical, endovascular, and/or radiosurgical options."
+        },
+        {
+          "src": "S2",
+          "quote": "With the advent of endovascular therapies, surgery has fallen out of favor for managing intracranial dural arteriovenous fistulas."
+        }
+      ]
+    },
+    {
+      "text": "DAVFs can sometimes be discovered incidentally. When symptomatic, presentations can range from mild neurological deficits to severe, lethal intracranial hemorrhage. They can also manifest as a reversible form of dementia and parkinsonism related to medullary venous hypertension and impaired cortical venous drainage.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Intracranial dural arteriovenous fistulas might be discovered incidentally."
+        },
+        {
+          "src": "S2",
+          "quote": "However, if symptomatic, the clinical presentation ranges from mild neurological deficits to severe, lethal intracranial hemorrhage."
+        },
+        {
+          "src": "S4",
+          "quote": "Intracranial dural arteriovenous fistulas (DAVFs) can manifest with a reversible form of dementia and parkinsonism that may be related to medullary venous hypertension and impaired cortical venous drainage."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Incidence",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The incidence of cranial DAVFs has been estimated 0.15-0.29/100,000 per year"
+        }
+      ],
+      "value": "0.15-0.29/100,000 per year"
+    },
+    {
+      "text": "Most common location",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "the intracranial location is reported as transverse sinus (50%), cavernous sinus (16%), tentorium cerebelli (12%), and superior sagittal sinus (8%)."
+        }
+      ],
+      "value": "Transverse sinus (50%)"
+    },
+    {
+      "text": "Risk of hemorrhage with cortical venous drainage",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The presence of CVD (Borden types II and III, Cognard types IIb-V) indicates an aggressive feature with an annual incidence of hemorrhage of 8% and non-hemorrhagic neurological deficit of 6-15%."
+        }
+      ],
+      "value": "8% annual incidence"
+    },
+    {
+      "text": "Reversible dementia",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Of 389 patients with DAVF, 6 patients with progressive dementia (1.4%) were identified."
+        }
+      ],
+      "value": "1.4% of patients"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Abnormal connections form between arteries and venous channels within the dura. Factors that have been implicated include trauma, previous craniotomy, and a hypercoagulable state.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dural arteriovenous fistulas (DAVF) are abnormal acquired intracranial vascular malformations consisting of pathological connections located within the dura between the pial arteries and the veno vasora, comprising the walls of the dural sinuses, bridging veins, or transosseous emissary veins."
+        },
+        {
+          "src": "S6",
+          "quote": "Different etiologies have been implicated such as trauma, previous craniotomy, and a hypercoagulable state including malignancy, pregnancy, infection, and prothrombotic genes."
+        }
+      ]
+    },
+    {
+      "text": "These connections cause blood to flow directly from arteries into veins, bypassing the normal capillary bed.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Dural arteriovenous fistulas (DAVFs) are pathologic shunts between pachymeningeal arteries and dural venous channel."
+        }
+      ]
+    },
+    {
+      "text": "This abnormal flow can lead to venous hypertension and impaired venous drainage, which may be related to symptoms such as dementia.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "While the exact mechanisms are still controversial, venous sinus thrombosis and venous hypertension have been believed to be associated with the genesis of DAVFs."
+        },
+        {
+          "src": "S4",
+          "quote": "Intracranial dural arteriovenous fistulas (DAVFs) can manifest with a reversible form of dementia and parkinsonism that may be related to medullary venous hypertension and impaired cortical venous drainage."
+        }
+      ]
+    },
+    {
+      "text": "The resulting pressure changes and impaired drainage can cause a range of symptoms, from mild neurological deficits to severe hemorrhage or cognitive decline.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, if symptomatic, the clinical presentation ranges from mild neurological deficits to severe, lethal intracranial hemorrhage."
+        },
+        {
+          "src": "S4",
+          "quote": "Intracranial dural arteriovenous fistulas (DAVFs) can manifest with a reversible form of dementia and parkinsonism that may be related to medullary venous hypertension and impaired cortical venous drainage."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Age of onset: Adult, Childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult, Childhood."
+        },
+        {
+          "src": "S6",
+          "quote": "DAVFs in the pediatric population are thought to be associated with congenital venous anomalies of the developing venous system or a result of birth trauma, infection, in utero venous thrombosis, or maternal hormones."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Age of onset: Adult, Childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult, Childhood."
+        },
+        {
+          "src": "S6",
+          "quote": "The etiology of DAVFs is not fully understood, but the majority of DAVFs in adulthood appear to be acquired."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "If symptoms appear, they can range from mild nerve problems to serious, life-threatening bleeding inside the skull.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, if symptomatic, the clinical presentation ranges from mild neurological deficits to severe, lethal intracranial hemorrhage."
+        },
+        {
+          "src": "S4",
+          "quote": "Intracranial dural arteriovenous fistulas (DAVFs) can manifest with a reversible form of dementia and parkinsonism that may be related to medullary venous hypertension and impaired cortical venous drainage."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "In one report, a 55-year-old woman went to the hospital with swelling around her right eye for a week and numbness around her forehead for 5 days. The exam showed swelling around the right eye, a dilated pupil, limited eye movement to the sides, and numbness on the right side of the forehead.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "A 55-year-old female visited the hospital with right periorbital swelling for a week with numbness around the forehead for 5 days. Physical examination revealed periorbital swelling, pupil dilatation, medial and lateral gaze limitations, and forehead numbness with respect to the right side."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Angiography is the preferred scan to look into, diagnose, and plan care for a dural arteriovenous fistula inside the skull.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Angiography is the imaging of choice to investigate, diagnose, and plan treatment for intracranial dural arteriovenous fistula."
+        }
+      ]
+    },
+    {
+      "text": "Magnetic resonance imaging had a sensitivity of 0.90 (95% confidence interval = 0.83-0.94) and a specificity of 0.94 (95% confidence interval = 0.90-0.96).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "MRI had a sensitivity of 0.90 (95 % confidence interval (CI) = 0.83-0.94) and specificity of 0.94 (95 % CI = 0.90-0.96)."
+        },
+        {
+          "src": "S5",
+          "quote": "CT had a sensitivity of 0.80 (95 % CI = 0.62-0.90) and specificity of 0.87 (95 % CI = 0.74-0.94)."
+        },
+        {
+          "src": "S5",
+          "quote": "MRI showed better diagnostic performance than CT (p = 0.02)."
+        }
+      ]
+    },
+    {
+      "text": "Intracranial dural arteriovenous fistulas might be discovered incidentally.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Intracranial dural arteriovenous fistulas might be discovered incidentally."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Dural arteriovenous fistulas are different from arteriovenous malformations because they get blood from vessels feeding the dura mater and do not have a tangle of abnormal vessels in the brain tissue.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dural arteriovenous fistulas are distinguished from arteriovenous malformations by their arterial supply from the vessels that perfuse the dura mater and lack of a parenchymal nidus."
+        }
+      ],
+      "name": "Arteriovenous malformations"
+    },
+    {
+      "text": "Dural arteriovenous fistulas are different from brain or pial arteriovenous malformations because they have a dural blood supply and lack a tangle of abnormal vessels in the brain tissue.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "DAVFs are distinguished from parenchymal or pial arteriovenous malformations by the presence of a dural arterial supply and the absence of a parenchymal nidus."
+        }
+      ],
+      "name": "Parenchymal or pial arteriovenous malformations"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Treatment for a dural arteriovenous fistula inside the skull can broadly include conservative care, surgery, endovascular procedures, and/or radiosurgery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The management algorithm of intracranial dural arteriovenous fistula can be broadly divided into conservative, surgical, endovascular, and/or radiosurgical options."
+        },
+        {
+          "src": "S2",
+          "quote": "With the advent of endovascular therapies, surgery has fallen out of favor for managing intracranial dural arteriovenous fistulas."
+        }
+      ],
+      "name": "Endovascular therapy",
+      "use": "Management of intracranial dural arteriovenous fistulas",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Conservative management is one of the options in the management algorithm for intracranial dural arteriovenous fistulas.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The management algorithm of intracranial dural arteriovenous fistula can be broadly divided into conservative, surgical, endovascular, and/or radiosurgical options."
+        }
+      ],
+      "name": "Conservative management",
+      "use": "Management of intracranial dural arteriovenous fistulas",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Radiosurgery is an option in the management algorithm for intracranial dural arteriovenous fistulas.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The management algorithm of intracranial dural arteriovenous fistula can be broadly divided into conservative, surgical, endovascular, and/or radiosurgical options."
+        }
+      ],
+      "name": "Radiosurgery",
+      "use": "Management of intracranial dural arteriovenous fistulas",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "With the arrival of endovascular treatments, surgery is no longer the preferred method for managing dural arteriovenous fistulas inside the skull.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "With the advent of endovascular therapies, surgery has fallen out of favor for managing intracranial dural arteriovenous fistulas."
+        }
+      ],
+      "name": "Surgery",
+      "use": "Management of intracranial dural arteriovenous fistulas",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Onyx is a highly permeable liquid embolic material used in endovascular therapy for dural arteriovenous fistulas. It is injected through an arterial approach to block the feeders and fistula in the sinus wall.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Currently, ONYX, a highly permeable liquid embolic material, is used."
+        },
+        {
+          "src": "S8",
+          "quote": "As this material is highly permeable, it is injected through an arterial approach by selecting an appropriate artery, passes through the selected artery, and blocks the multiple feeders and fistula in the sinus wall, reaching the sinus lumen and blocking it."
+        }
+      ],
+      "name": "Onyx",
+      "use": "Endovascular embolization of dural arteriovenous fistulas",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Coils are used in endovascular therapy for dural arteriovenous fistulas. In one case, a combination of platinum coils and a liquid embolic agent was used.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Embolization was performed with a combination of platinum coils and ethylene vinyl alcohol copolymer liquid embolic agent."
+        },
+        {
+          "src": "S8",
+          "quote": "Therefore, blocking the sinus lumen using a coil with transvenous approach adjacent to the sinus wall with fistulas is considered a fundamental treatment."
+        }
+      ],
+      "name": "Coils",
+      "use": "Endovascular embolization of dural arteriovenous fistulas",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A catheter is passed through a vein to block the fistula. In one case, this approach was used to treat a fistula in the cavernous sinus, and the fistula was not seen on an angiogram one year later.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "We have concluded that transvenous approach still have an important role even in transarterial Onyx era because transvenous embolization (TVE) would be more definitive modality for achieving complete obliteration."
+        },
+        {
+          "src": "S8",
+          "quote": "In the shunted pouch connected to the left ICA, the embolic material might have flowed into the left ICA, causing an infarction; therefore, radiotherapy was planned."
+        },
+        {
+          "src": "S8",
+          "quote": "To treat the dural AVF of the cavernous sinus connected to the right ECA and ICA, the right cavernous sinus was selected using a microcatheter, and sinus total packing was performed using a coil. On angiography performed subsequently, the dural AVF was not observed."
+        },
+        {
+          "src": "S8",
+          "quote": "Angiography performed after a year revealed the absence of the dural AVF in the right cavernous sinus."
+        }
+      ],
+      "name": "Transvenous embolization",
+      "use": "To block the fistula and stop abnormal blood flow",
+      "watch": "The embolic material might flow into an artery and cause an infarction",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance is not applicable for intracranial dural arteriovenous fistula.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    },
+    {
+      "text": "The cause of dural arteriovenous fistulas is not fully understood, but most cases in adults seem to be acquired.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The etiology of DAVFs is not fully understood, but the majority of DAVFs in adulthood appear to be acquired."
+        },
+        {
+          "src": "S6",
+          "quote": "Different etiologies have been implicated such as trauma, previous craniotomy, and a hypercoagulable state including malignancy, pregnancy, infection, and prothrombotic genes."
+        }
+      ],
+      "q": "What causes this condition?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Dural arteriovenous fistulas inside the skull can cause a reversible form of dementia and parkinsonism, which may be linked to high pressure in the spinal veins and poor drainage of veins in the brain cortex.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Intracranial dural arteriovenous fistulas (DAVFs) can manifest with a reversible form of dementia and parkinsonism that may be related to medullary venous hypertension and impaired cortical venous drainage."
+        },
+        {
+          "src": "S4",
+          "quote": "All patients underwent endovascular treatment and had reversal of dementia-related symptoms after a mean follow-up of 6.2 months."
+        }
+      ],
+      "title": "Cognitive function"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What type of dural arteriovenous fistula do I have, and what does that mean for my risk of hemorrhage or neurological deficit?",
+        "What imaging tests are needed to fully understand the venous anatomy of my fistula?",
+        "Is my fistula likely to be discovered incidentally, or are there specific symptoms I should watch for?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the different management options available for my condition, and what are the pros and cons of each?",
+        "How effective is endovascular therapy for my specific type of fistula, and what are the potential risks?",
+        "What is the role of conservative management in my case, and how often will I need follow-up imaging?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "What are the signs of a worsening condition that I should be aware of, and when should I seek immediate medical attention?",
+        "How might this condition affect my cognitive function or daily activities, and what can I do to manage these effects?",
+        "Are there any lifestyle changes or precautions I should take to reduce the risk of complications?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The etiology and pathophysiology of DAVFs is not fully understood.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The etiology and pathophysiology of DAVFs is not fully understood."
+        }
+      ]
+    },
+    {
+      "text": "While the exact mechanisms are still debated, blood clots in the venous sinuses and high venous pressure have been thought to be linked to the development of dural arteriovenous fistulas.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "While the exact mechanisms are still controversial, venous sinus thrombosis and venous hypertension have been believed to be associated with the genesis of DAVFs."
+        }
+      ]
+    },
+    {
+      "text": "We do not know much about how dural arteriovenous fistulas and cerebral venous sinus thrombosis are linked.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The clinical relationship between dAVF and CVST is poorly studied."
+        }
+      ]
+    }
+  ]
+}

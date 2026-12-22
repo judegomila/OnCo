@@ -1,0 +1,436 @@
+{
+  "orpha": "3020",
+  "slug": "ramsay-hunt-syndrome",
+  "name": "Ramsay Hunt syndrome",
+  "synonyms": [
+    "Facial nerve palsy due to VZV",
+    "Facial nerve palsy due to herpes zoster infection",
+    "Facial nerve paralysis due to VZV"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3020",
+      "url": "https://www.orpha.net/en/disease/detail/3020",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ostwal 2015: Management of ramsay hunt syndrome in an acute palliative care setting",
+      "url": "https://doi.org/10.4103/0973-1075.150195",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Osman 2025: Clinical Insights Into Ramsay Hunt Syndrome: A Case Report Highlighting Diagnostic Challenges and Management Considerations",
+      "url": "https://doi.org/10.2147/imcrj.s558967",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Monsanto 2016: Treatment and Prognosis of Facial Palsy on Ramsay Hunt Syndrome: Results Based on a Review of the Literature",
+      "url": "https://doi.org/10.1055/s-0036-1584267",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Jeon 2018: Ramsay Hunt syndrome",
+      "url": "https://doi.org/10.17245/jdapm.2018.18.6.333",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Jiao 2026: From zoster to polyneuropathy: manifestations, mechanisms, and differential diagnosis of cranial nerve involvement in Ramsay Hunt Syndrome",
+      "url": "https://doi.org/10.3389/fneur.2026.1732724",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Ramsay Hunt syndrome is a sudden form of shingles. It happens when the chickenpox virus wakes up in a nerve cluster near the ear. This can cause one side of the face to become weak or paralysed. A rash may also appear in the ear or mouth.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Ramsay Hunt syndrome is a form of acute herpes zoster caused by reactivation of the varicella-zoster virus in the geniculate ganglion. It presents with peripheral facial paralysis and characteristic vesicular lesions in the ear or oropharynx."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Ramsay Hunt syndrome is an infection that affects several nerves in the head. It causes weakness or paralysis of the facial nerve and blisters on the ear or in the mouth. Other head nerves may also be affected. The classic signs are ear pain, blisters in the ear canal, and facial weakness on the same side.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ramsay Hunt Syndrome is an infectious cranial polyneuropathy that causes peripheral facial nerve paralysis and vesicular eruptions on the ear (zoster oticus) or oral cavity, as well as possible involvement of other cranial nerves."
+        },
+        {
+          "src": "S2",
+          "quote": "The classic triad consists of otalgia, vesicles in the auditory canal, and ipsilateral facial paralysis."
+        }
+      ]
+    },
+    {
+      "text": "Sometimes the condition appears without a rash. This is called 'Ramsay Hunt syndrome sine herpete'. It causes facial weakness but no rash in the ear or mouth. The nerve that controls hearing and balance is often affected.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Another clinical presentation of the disease is the “Ramsay Hunt syndrome sine herpete,” characterized by peripheral facial paralysis without ear or mouth rash, and the presence of either a 4-fold rise in antibody to VZV or the detection of VZV DNA in skin, blood mononuclear cells, or middle ear fluid."
+        },
+        {
+          "src": "S13",
+          "quote": "Due to anatomical proximity, the vestibulocochlear nerve (CN VIII) is most frequently affected."
+        }
+      ]
+    },
+    {
+      "text": "Early diagnosis and prompt treatment are critical for a good prognosis. The established therapeutic window for antiviral and corticosteroid therapy is within 72 hours of symptom onset. Treatment typically involves a combination of systemic antivirals (such as acyclovir, valacyclovir, or famciclovir) and corticosteroids.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Improving patient outcomes and reducing long-term consequences depend on early diagnosis and timely antiviral and corticosteroid therapy, ideally within 72 hours after symptom onset."
+        },
+        {
+          "src": "S2",
+          "quote": "Acyclovir, Valacyclovir, and Famcyclovir are the drugs approved by Food and Drug Administration (FDA) as first-line therapies for HZ."
+        }
+      ]
+    },
+    {
+      "text": "Prognosis is generally poorer than that of Bell's palsy, with rates of full recovery often falling below 50% despite appropriate therapy. Possible complications include permanent facial paralysis, post-herpetic neuralgia, and persistent hearing loss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The prognosis of full recovery of facial nerve function in RHS is less favorable than in Bell’s palsy, with rates often falling below 50% despite appropriate therapy."
+        },
+        {
+          "src": "S2",
+          "quote": "Possible complications includes: Corneal abrasions and ulcers, secondary bacterial infections (cellulitis), postherpetic neuralgia, permanent facial paralysis, long term ipsilateral hearing loss, and tinnitus."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Annual incidence in the United States",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, United States: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Proportion of unilateral facial paralysis cases: roughly 16% in children and 18% in adults",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ramsay Hunt Syndrome is a rare but serious condition that accounts for roughly 16% of unilateral facial paralysis cases in children and 18% in adults."
+        }
+      ],
+      "value": "16% in children, 18% in adults"
+    },
+    {
+      "text": "Treatment window",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Improving patient outcomes and reducing long-term consequences depend on early diagnosis and timely antiviral and corticosteroid therapy, ideally within 72 hours after symptom onset."
+        }
+      ],
+      "value": "72 hours"
+    },
+    {
+      "text": "Recovery rate (House-Brackmann score I or II) among 882 selected patients",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Among the 882 selected patients, 621 (70.4%) achieved a House-Brackmann score of I or II"
+        }
+      ],
+      "value": "70.4%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The varicella-zoster virus, which causes chickenpox, remains dormant in the sensory ganglia of the nerves after the initial infection.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "After primary exposure to chicken pox, varicella-zoster virus remains for life in the sensory ganglion of the spinal and cranial nerves."
+        }
+      ]
+    },
+    {
+      "text": "The virus reactivates in the geniculate ganglion.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ramsay Hunt syndrome is a form of acute herpes zoster caused by reactivation of the varicella-zoster virus in the geniculate ganglion."
+        }
+      ]
+    },
+    {
+      "text": "This reactivation causes inflammation, swelling, and compression of the facial nerve.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The physiopathological mechanism is the reactivation of the VZV in the geniculate ganglion, with subsequent inflammation, edema, and compression of the VII cranial nerve."
+        }
+      ]
+    },
+    {
+      "text": "The chickenpox virus may also affect other head nerves, including the nerves for hearing, swallowing, facial sensation, and eye movement. This can happen because these nerves run close together in the bone behind the ear.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The VZV infection may also affect cranial nerves VIII, IX, V, and VI due to the proximity of their pathway alignments in the temporal bone."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Ramsay Hunt syndrome can occur at any age, from childhood to old age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Any age"
+    },
+    {
+      "text": "In children, the incidence of the syndrome is higher in those older than 6 years compared to those younger than 6.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The incidence of Ramsay Hunt syndrome significantly increases in children aged older than 6 years (24.3%), compared to children aged younger than 6 years (10.5%)."
+        }
+      ],
+      "age": "Over 6 years",
+      "title": "Older children"
+    }
+  ],
+  "body": [
+    {
+      "text": "Sudden weakness or paralysis on one side, affecting the forehead, eye, and mouth. This can lead to an inability to close the eye, drooping of the mouth, and reduced facial expression.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In patients with Ramsay Hunt syndrome, facial nerve palsy is characterized by facial weakness on the affected side, such as decreased forehead wrinkling, inability to close eye, and drooping corner of the mouth."
+        }
+      ],
+      "part": "Face",
+      "name": "Facial nerve"
+    },
+    {
+      "text": "Shingles in the ear can affect the eardrum, the ear canal, and several parts of the outer ear. This area is called Hunt's zone.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Herpes zoster oticus can involve the eardrum, external auditory canal and conchae, antihelix, fossa of the antihelix, incisura intertragica, and lobule, which is called Hunt's zone."
+        }
+      ],
+      "part": "Ear",
+      "name": "Hunt's zone"
+    },
+    {
+      "text": "Damage to a small nerve in the ear can change taste on the front two-thirds of one side of the tongue. It can also reduce tears, nasal secretions, and saliva.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Damage to the chorda tympani leads to taste disturbances in the anterior two-thirds of the affected half of the tongue as well as a reduction of tear, nasal, and saliva secretions."
+        }
+      ],
+      "part": "Mouth and tongue",
+      "name": "Chorda tympani"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors usually diagnose Ramsay Hunt syndrome by examining the patient. In some cases, a blood test for chickenpox virus antibodies may help. A laboratory test called polymerase chain reaction may also help find the virus in ear scrapings, tears, saliva, blood cells, or spinal fluid.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The RHS diagnosis is purely clinical; but in some cases, a blood test for VZV antibodies may be useful."
+        },
+        {
+          "src": "S5",
+          "quote": "Polymerase chain reaction assays may be useful to detect herpes zoster virus DNA in exudates from ear scrapings, tears, saliva, blood mononuclear cells, or cerebrospinal fluid."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Bell's palsy, a common cause of facial weakness, can be linked to the chickenpox virus. The virus may be found in some patients with Bell's palsy using a laboratory test called polymerase chain reaction.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It was found that Bell's palsy can be associated with varicella-zoster virus. Herpes zoster virus DNA may be detected in patients with Bell's palsy using polymerase chain reaction assays."
+        }
+      ],
+      "name": "Bell's palsy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Antiviral medicines such as acyclovir, valacyclovir, and famciclovir are used to treat the viral infection. They have been shown to reduce the duration of acute herpes zoster symptoms and associated long-term nerve damage.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Acyclovir, Valacyclovir, and Famcyclovir are the drugs approved by Food and Drug Administration (FDA) as first-line therapies for HZ. These have been shown to reduce the duration of acute HZ symptoms and associated long-term nerve damage."
+        }
+      ],
+      "name": "Acyclovir, Valacyclovir, Famciclovir",
+      "use": "To treat the viral infection",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Steroid medicines have a strong anti-inflammatory effect. They reduce swelling in the nerves affected by shingles. This may help the nerves recover faster.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Steroids have a strong anti-inflammatory action, which reduces inflammation and edema in the nerves involved in herpes zoster, which can lead to accelerated recovery of the affected nerves."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "To reduce nerve inflammation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Eye drops are used to prevent corneal problems from incomplete eye closure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The patient was given supportive treatment, which included eye drops to prevent corneal problems from incomplete eye closure and analgesics to control pain."
+        }
+      ],
+      "name": "Eye drops",
+      "use": "To protect the eye",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For long-term nerve pain (post-herpetic neuralgia), medicines such as gabapentin or tricyclic antidepressants may be used.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Post-treatment follow-up is essential for patients with RHS. It typically involves monitoring for facial nerve recovery, managing any persistent pain with gabapentin or tricyclic antidepressants for post-herpetic neuralgia), and addressing ocular complications arising from incomplete eye closure."
+        }
+      ],
+      "name": "Gabapentin, Tricyclic antidepressants",
+      "use": "To manage pain",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For people who seek help late, the focus shifts to rehabilitation, such as facial exercises, and managing symptoms. This is because the chance of medicines reversing the damage becomes smaller.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For patients with late presentation, the focus shifts more towards rehabilitative therapies (eg, facial physical therapy) and symptomatic management, as the potential for pharmacological rescue diminishes."
+        }
+      ],
+      "name": "Facial physical therapy",
+      "use": "To help with facial muscle recovery",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Ramsay Hunt syndrome is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with Ramsay Hunt syndrome may need to protect their eye to prevent damage.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The patient was given supportive treatment, which included eye drops to prevent corneal problems from incomplete eye closure and analgesics to control pain."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Permanent facial deformity and other possible sequelae of Ramsay Hunt syndrome substantially impact a person's social life.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Permanent facial deformity and other possible sequelae of RHS substantially impact patientś social life."
+        }
+      ],
+      "title": "Social life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Are corticosteroids effective?",
+      "a": {
+        "text": "Some sources state that corticosteroids have a strong anti-inflammatory action that reduces inflammation and swelling in the nerves, which can lead to faster recovery.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Steroids have a strong anti-inflammatory action, which reduces inflammation and edema in the nerves involved in herpes zoster, which can lead to accelerated recovery of the affected nerves."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources, such as a Cochrane review, found no evidence to support the use of corticosteroids in Ramsay Hunt syndrome.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "though Cochrane review showed no evidence for the use of corticosteroids in Ramsay Hunt syndrome."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "How do you know it is Ramsay Hunt syndrome and not another cause of facial weakness?",
+        "What tests do I need to confirm the diagnosis?",
+        "What are the chances of my facial nerve fully recovering?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How long will I need to take the antiviral and steroid medicines?",
+        "What should I do to protect my eye while I can't close it fully?",
+        "What are the signs of long-term nerve pain that I should watch for?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "When should I start facial physical therapy?",
+        "What follow-up appointments do I need to monitor my recovery?",
+        "What should I do if my symptoms do not improve or get worse?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Future work should aim to understand the disease at a molecular level, improve treatment plans, and develop better rehabilitation methods.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Future efforts should focus on elucidating molecular mechanisms, optimizing therapeutic regimens, and developing more effective rehabilitation strategies."
+        }
+      ]
+    }
+  ]
+}

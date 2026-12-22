@@ -1,0 +1,492 @@
+{
+  "orpha": "46488",
+  "slug": "linear-iga-dermatosis",
+  "name": "Linear IgA dermatosis",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:46488",
+      "url": "https://www.orpha.net/en/disease/detail/46488",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Caux 2024: S2k guidelines on diagnosis and treatment of linear IgA dermatosis initiated by the European Academy of Dermatology and Venereology",
+      "url": "https://doi.org/10.1111/jdv.19880",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Olwit 2026: Management of Recurrent Linear IgA Dermatosis of Childhood in the Absence of Histopathology and Immunofluorescence: A Case Report from a Low-Resource Setting in South-Western Uganda",
+      "url": "https://doi.org/10.2147/ccid.s619152",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Khan 2023: Management Options for Linear Immunoglobulin A (IgA) Bullous Dermatosis: A Literature Review",
+      "url": "https://doi.org/10.7759/cureus.36481",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Vale 2019: Consensus on the treatment of autoimmune bullous dermatoses: dermatitis herpetiformis and linear IgA bullous dermatosis - Brazilian Society of Dermatology",
+      "url": "https://doi.org/10.1590/abd1806-4841.2019940208",
+      "kind": "guideline"
+    }
+  },
+  "tldr": {
+    "text": "Linear IgA dermatosis is a rare condition in which the immune system wrongly attacks the skin's basement membrane. It causes firm blisters. These may form a ring, like a string of pearls. The mouth and eyes can also be affected.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Linear IgA dermatosis (LAD) is a rare subepidermal autoimmune bullous disease (AIBD) defined by predominant or exclusive immune deposits of immunoglobulin A at the basement membrane zone of skin or mucous membranes."
+      },
+      {
+        "src": "S3",
+        "quote": "When the condition occurs in children, it is commonly termed LAD of Childhood, a term that reflects its characteristic clinical presentation with tense, arc-shaped blisters that may arrange in a distinctive “string of pearls” pattern, typically arising on an erythematous or urticarial base."
+      },
+      {
+        "src": "S5",
+        "quote": "Mucosal involvement occurs in most cases (60-80%). Any mucous membrane may be affected-most frequently the oral and ocular mucosa."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Linear IgA dermatosis (LAD) is a rare, clinically and immunologically heterogeneous autoimmune blistering disease that affects both children and adults. It is defined by the linear deposition of immunoglobulin A (IgA) at the basement membrane zone of the skin or mucous membranes. The disease has a bimodal age distribution, with peaks in early childhood and in adults over 60 years of age.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Linear IgA dermatosis (LAD) is a rare subepidermal autoimmune bullous disease (AIBD) defined by predominant or exclusive immune deposits of immunoglobulin A at the basement membrane zone of skin or mucous membranes. This disorder is a rare, clinically and immunologically heterogeneous disease occurring both in children and in adults."
+        },
+        {
+          "src": "S4",
+          "quote": "LABD demonstrates a bimodal distribution of onset: early childhood and older than 60 years of age."
+        },
+        {
+          "src": "S3",
+          "quote": "Direct immunofluorescence (DIF), demonstrating a continuous linear deposition of IgA along the basement membrane zone, remains the gold standard diagnostic modality, while histopathology typically reveals subepidermal blister formation with a predominantly neutrophilic infiltrate."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause of LAD is unknown, but it can be triggered by medications, most commonly vancomycin, as well as infections, autoimmune diseases, and malignancies. In drug-induced cases, the disease is often acute and resolves if the culprit medication is stopped. The pathophysiology involves IgA antibodies targeting antigens such as BP180/collagen XVII, which leads to neutrophil infiltration and blister formation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The exact cause of the disease remains unknown. However, a notable feature is that its onset is often preceded by identifiable triggering factors, most commonly exposure to certain medications such as vancomycin, beta-lactam antibiotics, nonsteroidal anti-inflammatory drugs (NSAIDs), and anticonvulsants. Less commonly, the disease has been associated with infections, autoimmune diseases, vaccinations, and malignancies."
+        },
+        {
+          "src": "S4",
+          "quote": "The pathophysiology of LABD has been postulated to be due to IgA antibodies targeting BP180/collagen XVII, which produces infiltration of neutrophils, resulting in vesicle formation on the basement membrane."
+        },
+        {
+          "src": "S4",
+          "quote": "For drug-induced LABD, vancomycin is one of the most well-known causes although numerous other medications can be triggers. In many drug-induced cases, the disease course of LABD is acute and resolves if the culprit medication is discontinued swiftly."
+        }
+      ]
+    },
+    {
+      "text": "A doctor must combine the clinical picture with test results to make the diagnosis. A skin sample usually shows blisters under the top layer of skin, with a build-up of neutrophils, a type of white blood cell. But these signs are not unique to this disease. The best test is direct immunofluorescence, or DIF. It shows a straight line of IgA, a type of antibody, along the basement membrane zone. Where this test is not available, a doctor may diagnose the disease from its typical look, such as the string of pearls sign, and how it responds to treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Direct immunofluorescence (DIF), demonstrating a continuous linear deposition of IgA along the basement membrane zone, remains the gold standard diagnostic modality, while histopathology typically reveals subepidermal blister formation with a predominantly neutrophilic infiltrate."
+        },
+        {
+          "src": "S3",
+          "quote": "The diagnosis was therefore made clinically based on the characteristic morphology and distribution of lesions, recurrent disease course, absence of mucosal involvement, and exclusion of close differentials."
+        },
+        {
+          "src": "S4",
+          "quote": "Histologic features are not specific to this disease."
+        },
+        {
+          "src": "S3",
+          "quote": "When the condition occurs in children, it is commonly termed LAD of Childhood, a term that reflects its characteristic clinical presentation with tense, arc-shaped blisters that may arrange in a distinctive “string of pearls” pattern, typically arising on an erythematous or urticarial base."
+        },
+        {
+          "src": "S3",
+          "quote": "This case underscores the critical role of clinical acumen in diagnosing LAD of childhood in resource-constrained settings where gold-standard investigations are inaccessible. It highlights that a thorough history, careful physical examination, recognition of characteristic lesion patterns, and therapeutic response to dapsone can provide sufficient diagnostic confidence."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "It is a rare autoimmune blistering disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Linear IgA dermatosis (LAD) is a rare subepidermal autoimmune bullous disease (AIBD) defined by predominant or exclusive immune deposits of immunoglobulin A at the basement membrane zone of skin or mucous membranes."
+        }
+      ],
+      "value": "Rare"
+    },
+    {
+      "text": "It has a bimodal age distribution, affecting young children and older adults.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "LABD demonstrates a bimodal distribution of onset: early childhood and older than 60 years of age."
+        }
+      ],
+      "value": "Bimodal"
+    },
+    {
+      "text": "The 'string of pearls' sign is a characteristic clinical feature, especially in children.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "When the condition occurs in children, it is commonly termed LAD of Childhood, a term that reflects its characteristic clinical presentation with tense, arc-shaped blisters that may arrange in a distinctive “string of pearls” pattern, typically arising on an erythematous or urticarial base."
+        }
+      ],
+      "value": "String of pearls"
+    },
+    {
+      "text": "Dapsone is the first-line treatment, but G6PD status must be checked first.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is imperative to first check a glucose-6-phosphate dehydrogenase (G6PD) level before initiating dapsone as G6PD deficiency can cause life-threatening hemolysis."
+        },
+        {
+          "src": "S4",
+          "quote": "In the event the drug discontinuation is unsuccessful or the patient has severe LABD, dapsone in the range of 50-150 mg/day for adults is the first-line treatment."
+        }
+      ],
+      "value": "Dapsone"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Mucosal involvement, particularly of the eyes, can be severe and may lead to scarring and blindness if not managed.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A small number of children and adults have exceptionally severe mucosal disease that progresses into cicatricial conjunctivitis and even blindness."
+        }
+      ],
+      "sign": "Severe eye or mouth involvement"
+    }
+  ],
+  "how": [
+    {
+      "text": "The immune system may make IgA antibodies that target proteins in the skin's basement membrane.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The pathophysiology of LABD has been postulated to be due to IgA antibodies targeting BP180/collagen XVII, which produces infiltration of neutrophils, resulting in vesicle formation on the basement membrane."
+        }
+      ]
+    },
+    {
+      "text": "These antibodies cause inflammation and the recruitment of neutrophils to the skin.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The pathophysiology of LABD has been postulated to be due to IgA antibodies targeting BP180/collagen XVII, which produces infiltration of neutrophils, resulting in vesicle formation on the basement membrane."
+        }
+      ]
+    },
+    {
+      "text": "This inflammation leads to the separation of the skin layers, forming subepidermal blisters.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The pathophysiology of LABD has been postulated to be due to IgA antibodies targeting BP180/collagen XVII, which produces infiltration of neutrophils, resulting in vesicle formation on the basement membrane."
+        }
+      ]
+    },
+    {
+      "text": "The blisters often appear in a ring-shaped or 'string of pearls' pattern, particularly in children.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "When the condition occurs in children, it is commonly termed LAD of Childhood, a term that reflects its characteristic clinical presentation with tense, arc-shaped blisters that may arrange in a distinctive “string of pearls” pattern, typically arising on an erythematous or urticarial base."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In children, the disease most often starts between 3 and 10 years of age, with lesions primarily on the lower abdomen and perineal area.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In affected pediatric patients, the condition most often arises during the preschool and early school-age period, usually between 3 and 10 years of age, with lesions primarily involving the anogenital region and lower abdomen, while the trunk and extensor aspects of the limbs are also commonly involved."
+        }
+      ],
+      "age": "3-10 years",
+      "title": "Childhood onset"
+    },
+    {
+      "text": "In adults, the average age of onset is between 60 and 65 years, with lesions commonly on the trunk, face, and extremities.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In an adult, the average age of onset is between 60 and 65 years, and either rapid or slow onset may occur."
+        },
+        {
+          "src": "S4",
+          "quote": "Common locations of the lesions include the trunk, face, scalp, and extremities."
+        }
+      ],
+      "age": "60-65 years",
+      "title": "Adult onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin is the primary site affected, with tense blisters and urticarial plaques. The 'string of pearls' sign is common in children.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "When the condition occurs in children, it is commonly termed LAD of Childhood, a term that reflects its characteristic clinical presentation with tense, arc-shaped blisters that may arrange in a distinctive “string of pearls” pattern, typically arising on an erythematous or urticarial base."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Mucous membranes, especially the mouth and eyes, are involved in 60-80% of cases. This can lead to painful ulcers, scarring, and in rare cases, blindness.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In both children and adults, mucosal involvement is observed in 60% to 80% of the population."
+        },
+        {
+          "src": "S5",
+          "quote": "Mucosal involvement occurs in most cases (60-80%). Any mucous membrane may be affected-most frequently the oral and ocular mucosa. Oral lesions consist of erosions and painful ulcerations, desquamative gingivitis, and cicatricial lesions."
+        },
+        {
+          "src": "S5",
+          "quote": "A small number of children and adults have exceptionally severe mucosal disease that progresses into cicatricial conjunctivitis and even blindness."
+        }
+      ],
+      "part": "Mucous membranes",
+      "name": "Mouth and eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The best test for diagnosis is direct immunofluorescence, or DIF, on a skin biopsy. It shows a straight line of IgA deposits at the basement membrane zone.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Direct immunofluorescence (DIF), demonstrating a continuous linear deposition of IgA along the basement membrane zone, remains the gold standard diagnostic modality, while histopathology typically reveals subepidermal blister formation with a predominantly neutrophilic infiltrate."
+        }
+      ]
+    },
+    {
+      "text": "Histology alone is not specific and can be mistaken for other blistering diseases like bullous pemphigoid or dermatitis herpetiformis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Histologic features are not specific to this disease. The features observed include subepidermal blisters and nonspecific cellular infiltrate. The overwhelming presence of eosinophils may be observed, and thus, histology may be mistaken as bullous pemphigoid."
+        },
+        {
+          "src": "S4",
+          "quote": "There may also be a neutrophil presence with dermal papillary microabscesses easily mistaken as dermatitis herpetiformis pathology."
+        }
+      ]
+    },
+    {
+      "text": "Where the DIF test is not available, a doctor may make a clinical diagnosis from the characteristic string of pearls appearance and response to dapsone.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis was therefore made clinically based on the characteristic morphology and distribution of lesions, recurrent disease course, absence of mucosal involvement, and exclusion of close differentials."
+        },
+        {
+          "src": "S3",
+          "quote": "This case underscores the critical role of clinical acumen in diagnosing LAD of childhood in resource-constrained settings where gold-standard investigations are inaccessible. It highlights that a thorough history, careful physical examination, recognition of characteristic lesion patterns, and therapeutic response to dapsone can provide sufficient diagnostic confidence."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Systemic corticosteroids like prednisolone are used as an adjunct to dapsone, especially in severe cases. Long-term use can cause side effects like Cushing's syndrome, osteoporosis, and high blood sugar.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Adjunctive systemic corticosteroids were administered to provide additional anti-inflammatory control during the acute phase of severe disease, a strategy that has been described in more extensive or refractory presentations."
+        },
+        {
+          "src": "S4",
+          "quote": "Monitoring of adverse effects such as Cushing's syndrome should be implemented if steroids are used for a prolonged period. Other adverse effects include infections, osteoporosis, cataract, elevation in blood sugar, hyperlipidemia, and psychiatric changes."
+        }
+      ],
+      "name": "Systemic corticosteroids",
+      "use": "Adjunctive treatment for severe disease",
+      "watch": "Cushing's syndrome, osteoporosis, high blood sugar, infections",
+      "standing": "In use"
+    },
+    {
+      "text": "Sulfonamides such as sulfapyridine are an alternative if dapsone is not effective or cannot be used. They have a similar side effect profile to dapsone.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Sulfonamides such as sulfapyridine or sulfamethoxypyridazine are alternative treatments in the event dapsone with or without oral corticosteroids is ineffective, although they may not be readily available and are inferior to dapsone."
+        },
+        {
+          "src": "S4",
+          "quote": "Sulfonamides have similar adverse effects as dapsone; hypersensitivity to dapsone does not hinder the use of these medications, although it is best to avoid its use due to its potential for overlapping hypersensitivity."
+        }
+      ],
+      "name": "Sulfonamides (e.g., sulfapyridine)",
+      "use": "Alternative to dapsone",
+      "watch": "Similar to dapsone (hemolysis, hypersensitivity)",
+      "standing": "In use"
+    },
+    {
+      "text": "For cases that do not respond well, various other treatments have been reported, including IVIG, rituximab, mycophenolate mofetil, and colchicine. Evidence for these is mostly from case reports and small studies.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Because substantial randomized controlled trials are lacking in the literature for LABD treatment, management options are based largely on anecdotal evidence."
+        },
+        {
+          "src": "S4",
+          "quote": "Forty-eight were case reports, 12 were case series, eight were retrospective studies, and one was a cross-sectional study."
+        },
+        {
+          "src": "S4",
+          "quote": "Intravenous immunoglobulin (IVIG) has been utilized in cases recalcitrant to standard therapies."
+        },
+        {
+          "src": "S4",
+          "quote": "Rituximab is an anti-CD20 monoclonal antibody and has recently been reported as an effective treatment for recalcitrant LABD."
+        },
+        {
+          "src": "S4",
+          "quote": "MMF is a corticosteroid-sparing agent that binds inosine monophosphate dehydrogenase and prevents the biosynthesis of purines."
+        },
+        {
+          "src": "S4",
+          "quote": "Colchicine is an anti-inflammatory drug that inhibits neutrophil and monocyte chemotaxis as well as leukocyte adhesion."
+        }
+      ],
+      "name": "IVIG, rituximab, mycophenolate mofetil, colchicine",
+      "use": "Recalcitrant disease",
+      "watch": "Varies by drug (e.g., infections with rituximab, GI symptoms with MMF)",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern is not applicable, as it is an acquired autoimmune condition, not a genetic one.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "Linear IgA Dermatosis is an acquired rare autoimmune blistering disorder of the skin, defined by the linear deposition of immunoglobulin A (IgA) along the basement membrane zone."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition is not contagious. Families should be reassured that it cannot be passed to others, which is important for a child's return to school.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We counseled both the patient and her caregivers, emphasizing that LAD of childhood is a non-infectious autoimmune condition and poses no risk of transmission to others."
+        },
+        {
+          "src": "S3",
+          "quote": "The parents were advised to communicate this clearly to school authorities to facilitate a supportive reintegration into the school environment."
+        }
+      ],
+      "title": "School and social life"
+    },
+    {
+      "text": "In children, the disease is often self-limiting and may go into remission before puberty. However, some people have chronic, relapsing disease that requires long-term management.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "While LAD of childhood is typically self-limiting, chronic relapsing disease may occur in minority of patients."
+        },
+        {
+          "src": "S5",
+          "quote": "Among children, remission usually takes place before puberty, although there are cases that persist into adulthood."
+        }
+      ],
+      "title": "Long-term course"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the disease always self-limiting in children?",
+      "a": {
+        "text": "Some sources state it is typically self-limiting.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "While LAD of childhood is typically self-limiting, chronic relapsing disease may occur in minority of patients."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources note that chronic relapsing disease is increasingly described.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Although many cases respond favorably to dapsone therapy and undergo spontaneous remission, persistent or recurrent disease has been increasingly described in the literature."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the chance this is caused by a medication we are taking?",
+        "Do we need to do a G6PD test before starting dapsone?",
+        "What are the signs of a serious side effect from the treatment?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How often will we need blood tests to monitor the treatment?",
+        "What should we do if the blisters come back after we stop the medicine?",
+        "Is it safe to use topical steroids on the blisters?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What is the chance of this going into remission?",
+        "Are there any long-term effects of the treatment on our child's growth?",
+        "What should we watch for in the eyes or mouth?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the disease remains unknown.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The exact cause of the disease remains unknown."
+        }
+      ]
+    },
+    {
+      "text": "The mechanism of how drugs cause the disease is not yet known.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The mechanism of drug-induced LABD is not yet known."
+        }
+      ]
+    }
+  ]
+}

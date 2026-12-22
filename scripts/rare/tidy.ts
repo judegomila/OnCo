@@ -21,6 +21,7 @@ type Page = {
   treatments: Array<{ name: string; text?: string; use?: string; watch: string; evidence?: Array<{ src: string; quote: string }> }>;
   urgent: Array<{ sign: string; text: string }>;
   sources?: Record<string, { label: string; kind: string }>;
+  tldr?: { text: string };
 };
 
 /** Letters that differ between two words (Levenshtein distance). */
@@ -69,6 +70,27 @@ export function tidy(p: Page): string[] {
   const aimless = p.treatments.filter((t) => t.use !== undefined && !t.use.trim());
   for (const t of aimless) did.push(`dropped a treatment with no use given: ${t.name}`);
   p.treatments.splice(0, p.treatments.length, ...p.treatments.filter((t) => !aimless.includes(t)));
+  // Isosulfan blue (chylous ascites), a rapid antigen test (plague) and exome sequencing (hydrops fetalis) were listed as
+  // treatments whose only stated use was diagnosis (22 December 2026). Only a use that is nothing but diagnosis counts:
+  // "for newly diagnosed disease" and "to remove the lump and confirm the diagnosis" are treatments.
+  const tests = p.treatments.filter((t) => /^\s*(diagnos(is|tic)( aid)?( of [\w\s-]+)?|to confirm the diagnosis\b[^,;]*)\s*\.?\s*$/i.test(t.use ?? ""));
+  for (const t of tests) did.push(`dropped a test listed as a treatment: ${t.name}`);
+  p.treatments.splice(0, p.treatments.length, ...p.treatments.filter((t) => !tests.includes(t)));
+  // A source's title is shown as its label. House style has no em or en dashes in rendered text, and a title is a
+  // label rather than a quotation, so a dash between numbers reads "to" and any other a colon: "Chronic Q fever
+  // diagnosis— consensus guideline" and "Human heterotaxy syndrome – from molecular genetics" (22 December 2026).
+  for (const s of Object.values(p.sources ?? {})) {
+    const label = s.label.replace(/(\d)\s*[–—]\s*(\d)/g, "$1 to $2").replace(/\s*[–—]\s*/g, ": ");
+    if (label !== s.label) { did.push(`dash taken out of a source title: ${s.label}`); s.label = label; }
+  }
+  // The short summary is shown where a few lines fit, and is held to 400 characters. Fontan-associated liver disease's
+  // ran to 442 (22 December 2026); whole sentences are kept from the start, so nothing is cut mid-sentence.
+  if (p.tldr && p.tldr.text.length > 400) {
+    const sentences = p.tldr.text.match(/[^.!?]+[.!?]+(\s+|$)/g) ?? [];
+    let text = "";
+    for (const x of sentences) { if ((text + x).trim().length > 400) break; text += x; }
+    if (text.trim()) { did.push(`short summary cut to its first ${text.trim().length} characters`); p.tldr.text = text.trim(); }
+  }
   const kept = p.urgent.filter((u) => u.sign.trim().length > 2);
   if (kept.length < p.urgent.length) did.push(`${p.urgent.length - kept.length} urgent sign(s) with no sign dropped`);
   p.urgent.splice(0, p.urgent.length, ...kept);

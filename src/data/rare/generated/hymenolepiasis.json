@@ -1,0 +1,200 @@
+{
+  "orpha": "401",
+  "slug": "hymenolepiasis",
+  "name": "Hymenolepiasis",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:401",
+      "url": "https://www.orpha.net/en/disease/detail/401",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Juan 2002: Comparative clinical studies of nitazoxanide, albendazole and praziquantel in the treatment of ascariasis, trichuriasis and hymenolepiasis in children from Peru",
+      "url": "https://doi.org/10.1016/s0035-9203(02)90301-9",
+      "kind": "study"
+    },
+    "S3": {
+      "label": "Khan 2018: Albendazole in the treatment of Hymenolepiasis in school children",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29386158/",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Bronshteĭn 1993: [An analysis of the results of clinical trials of praziquantel analogs in intestinal cestode and trematode infections. 1. The treatment of intestinal cestode infections (diphyllobothriasis, taeniasis, hymenolepiasis)]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8041313/",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Saidakhmedova 2001: [Efficacy and tolerance of trichlorophene in hymenolepiasis and taeniarinchiasis]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11680377/",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Hymenolepiasis is a helminthic disease that can affect people of all ages.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Hymenolepiasis. ORPHA:401.\nAge of onset: All ages.\nInheritance: Not applicable.\nHow common: Point prevalence, Worldwide: Unknown."
+      },
+      {
+        "src": "S3",
+        "quote": "Hymenolepiasis is a helminthic and occasionally fatal disease of human imposing heavy economic losses to human society."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Albendazole is another treatment option, with studies showing efficacy rates of 75% to 83% in children. Nitazoxanide has also been studied, with an efficacy rate of 82% in treating hymenolepiasis in children.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The % efficacy of albendazole (Zentel) and albendazole (bendazol) against Hymenolepis nana infection was reported as 83% and 75% respectively. Present study was concluded that albendazole (zentel) is the drug of choice for the treatment of hymenolepiasis in children."
+        },
+        {
+          "src": "S2",
+          "quote": "Nitazoxanide cured 89% (25/28), 89% (16/18) and 82% (32/39) of the cases of ascariasis, trichuriasis and hymenolepiasis respectively compared with 91% (32/35), 58% (11/19) and 96% (47/49) for the comparator drugs."
+        }
+      ]
+    },
+    {
+      "text": "Trichlorophene has also been studied as a treatment, showing effectiveness in curing hymenolepiasis in a small clinical trial. The medication was well tolerated and convenient for outpatient treatment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The paper deals with the clinical trials of the anthelmintic trichlorofen. The clinical and parasitological efficacy and tolerance of the agent for hymenolepiasis and taeniarinchiasis were studied. Twelve patients with hymenolepiasis and 5 with taeniarinchiasis were examined."
+        },
+        {
+          "src": "S5",
+          "quote": "Trichlorofen was shown to be effective in treating these infections, fairly tolerated and convenient for outpatient treatment. Eleven of the 12 with hymenolepiasis and 5 with taeniarinchiasis were cured."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hymenolepiasis. ORPHA:401.\nAge of onset: All ages.\nInheritance: Not applicable.\nHow common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "All ages"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hymenolepiasis. ORPHA:401.\nAge of onset: All ages.\nInheritance: Not applicable.\nHow common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Not applicable"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hymenolepiasis. ORPHA:401.\nAge of onset: All ages.\nInheritance: Not applicable.\nHow common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "Treatment efficacy",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In hymenolepiasis the efficacy of a total dose (40 and 50 mg/kg given twice with a 10-day interval) was 88.9%."
+        }
+      ],
+      "value": "88.9%"
+    }
+  ],
+  "urgent": [],
+  "how": [],
+  "ages": [
+    {
+      "text": "Hymenolepiasis can affect people of all ages.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hymenolepiasis. ORPHA:401.\nAge of onset: All ages.\nInheritance: Not applicable.\nHow common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    }
+  ],
+  "body": [],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Praziquantel is a medicine used to treat hymenolepiasis. In a study of children in Peru, it cured 96% of cases, and no significant adverse events were reported.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Three randomized clinical studies were conducted in 2000 to evaluate the efficacy of nitazoxanide paediatric suspension compared to albendazole in the treatment of ascariasis and trichuriasis and praziquantel in the treatment of hymenolepiasis in children from Cajamarca, Peru."
+        },
+        {
+          "src": "S2",
+          "quote": "Nitazoxanide cured 89% (25/28), 89% (16/18) and 82% (32/39) of the cases of ascariasis, trichuriasis and hymenolepiasis respectively compared with 91% (32/35), 58% (11/19) and 96% (47/49) for the comparator drugs."
+        },
+        {
+          "src": "S2",
+          "quote": "There were no significant adverse events or abnormalities in haematology or clinical chemistry values or urinalysis."
+        }
+      ],
+      "name": "Praziquantel",
+      "use": "treatment of hymenolepiasis",
+      "watch": "No significant adverse events were reported in the study",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "How is hymenolepiasis diagnosed?",
+        "What tests are needed to confirm the infection?",
+        "How often should stool samples be checked?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the treatment options for hymenolepiasis?",
+        "How long does treatment take to work?",
+        "Are there any side effects to watch for?"
+      ]
+    },
+    {
+      "when": "Prevention",
+      "qs": [
+        "How can we prevent getting hymenolepiasis?",
+        "What hygiene practices are important?",
+        "Should family members be tested?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The worldwide point prevalence of hymenolepiasis is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hymenolepiasis. ORPHA:401.\nAge of onset: All ages.\nInheritance: Not applicable.\nHow common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

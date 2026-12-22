@@ -1,0 +1,548 @@
+{
+  "orpha": "85410",
+  "slug": "oligoarticular-juvenile-idiopathic-arthritis",
+  "name": "Oligoarticular juvenile idiopathic arthritis",
+  "synonyms": [
+    "Oligoarticular JIA",
+    "Pauciarticular chronic arthritis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:85410",
+      "url": "https://www.orpha.net/en/disease/detail/85410",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Morel 2026: Pan American League of Associations for Rheumatology: Recommendations for the Treatment of Oligoarticular Juvenile Idiopathic Arthritis",
+      "url": "https://doi.org/10.1097/rhu.0000000000002316",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Maggi 2019: Th17 and Th1 Lymphocytes in Oligoarticular Juvenile Idiopathic Arthritis",
+      "url": "https://doi.org/10.3389/fimmu.2019.00450",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "McKenna 2022: Fifteen-minute guide to managing oligoarticular juvenile idiopathic arthritis",
+      "url": "https://doi.org/10.1136/archdischild-2020-321088",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Zulian 2003: Comparison of intra-articular triamcinolone hexacetonide and triamcinolone acetonide in oligoarticular juvenile idiopathic arthritis",
+      "url": "https://doi.org/10.1093/rheumatology/keg358",
+      "kind": "study"
+    },
+    "S10": {
+      "label": "Toledo 2006: Is there a role for arthroscopic synovectomy in oligoarticular juvenile idiopathic arthritis?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16881093/",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Brik 2005: Low-dose methotrexate treatment for oligoarticular juvenile idiopathic arthritis nonresponsive to intra-articular corticosteroids",
+      "url": "https://doi.org/10.1007/s10067-005-1116-7",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Polat 2024: Assessment of quality of life and physical activity in patients with oligoarticular juvenile idiopathic arthritis in remission",
+      "url": "https://doi.org/10.1007/s00431-023-05367-5",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "Ohana 2025: Efficacy and safety of ibuprofen and naproxen in the treatment of oligoarticular juvenile idiopathic arthritis: bi-national cohort study",
+      "url": "https://doi.org/10.1080/08923973.2024.2421523",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Hrizi 2026: Oligoarticular juvenile idiopathic arthritis: epidemiological, clinical, therapeutic and outcome profile of a Tunisian cohort",
+      "url": "https://doi.org/10.1186/s12887-026-07257-9",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Leblebici 2025: Gamified Telerehabilitation in Oligoarticular Juvenile Idiopathic Arthritis: A Randomized Controlled, Single-Blind Trial",
+      "url": "https://doi.org/10.1111/1756-185x.70342",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "NCT07553910: Tenosynovitis in Polyarticular and Oligoarticular Juvenile Idiopathic Arthritis",
+      "url": "https://clinicaltrials.gov/study/NCT07553910",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Oligoarticular juvenile idiopathic arthritis is a chronic inflammatory condition in children. It is the most common form of juvenile idiopathic arthritis and can also affect the eyes, causing an inflammation called uveitis that is often painless.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Juvenile idiopathic arthritis (JIA) is the most common chronic rheumatic disease affecting children and young people today. However, it is not a single disease entity, but an umbrella term that gathers together a heterogeneous collection of complex, chronic inflammatory conditions with oligoarticular JIA the most common form in both Europe and North America."
+      },
+      {
+        "src": "S15",
+        "quote": "Oligoarticular juvenile idiopathic arthritis (oJIA) is the most common subtype of juvenile idiopathic arthritis and is associated with a risk of chronic anterior uveitis and disease extension."
+      },
+      {
+        "src": "S15",
+        "quote": "Uveitis occurred in 20 patients (24.4%) and was asymptomatic in most cases; 85% of affected patients were ANA-positive."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The underlying cause is not fully understood, but it involves a dysregulated adaptive immune system. In the joints, immune cells called T helper cells, specifically Th1 and Th17 subsets, accumulate and release inflammatory chemicals called cytokines. A key feature is that Th17 cells can change their shape, or become 'plastic', turning into a type of Th1 cell that produces even more inflammatory signals.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although the cause of disease is unknown, immune cells, including T and B lymphocytes, infiltrate the synovial membrane of inflamed joints, suggesting that the adaptive immune system is involved in the pathogenesis of JIA."
+        },
+        {
+          "src": "S5",
+          "quote": "In presence of local inflammatory cytokines such as IL-12 and TNF-α, Th17 cells acquire the ability to produce IFN-γ. At a first stage, cells display an intermediate phenotype known as Th17/Th1 and produce both IFN-γ and IL-17, but they can also rapidly loose IL-17 secretion and become IFN-γ single producers."
+        },
+        {
+          "src": "S5",
+          "quote": "These findings are in agreement with several studies describing an accumulation of Th1 cells in the SF of JIA patients, characterized as Th cells producing IFN-γ but without any distinction between the classic and non-classic phenotypes"
+        }
+      ]
+    },
+    {
+      "text": "A major complication of oligo-JIA is chronic anterior uveitis. This condition is often painless and silent, meaning a child may not complain of any eye symptoms, but it can lead to serious vision problems if not caught early. In one study, 85% of children who developed uveitis tested positive for antinuclear antibodies (ANA). Because of this, regular eye checks by a specialist are a critical part of managing the condition, even when the joints feel well.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Uveitis occurred in 20 patients (24.4%) and was asymptomatic in most cases; 85% of affected patients were ANA-positive."
+        },
+        {
+          "src": "S15",
+          "quote": "Ocular complications developed in 13 of the 20 patients with uveitis, most commonly posterior synechiae and cataract."
+        },
+        {
+          "src": "S15",
+          "quote": "These findings provide additional data on oJIA from North Africa and highlight the importance of systematic ophthalmologic screening and long-term monitoring."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is aimed at controlling inflammation. The approach is often stepwise, starting with the least intensive options. For mild disease, non-steroidal anti-inflammatory drugs (NSAIDs) and steroid injections directly into the affected joint are often tried first. If the disease is more active or if there is a risk of complications, a medicine that changes the course of the disease, called a disease-modifying antirheumatic drug (DMARD), is started. Methotrexate is a common first-choice DMARD, while biologic medicines that target specific immune signals, such as TNF-alpha inhibitors, are recommended for more severe cases or if uveitis is present.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Short-term course of NSAID and intra-articular corticosteroids was recommended as initial therapy in those with minimal disease activity with no risk factors for poor prognosis. The initiation of a nbDMARD was recommended in patients with high disease activity and risk factors for poor prognosis."
+        },
+        {
+          "src": "S5",
+          "quote": "Among these disease-modifying antirheumatic drugs (DMARDs) methotrexate (MTX), is considered the first line treatment, since its positive clinical effects are associated with low toxic effects."
+        },
+        {
+          "src": "S2",
+          "quote": "For oligo-JIA patients with high disease activity or uveitis, anti-TNF agents are recommended as the first choice among bDMARD."
+        }
+      ]
+    },
+    {
+      "text": "The long-term outlook for children with oligo-JIA is generally good, especially with modern treatments. Many children achieve a state of inactive disease, where the arthritis is well-controlled. However, the disease can sometimes 'extend', meaning more joints become involved, particularly in the first two years after diagnosis. Even when the disease is in remission, some children may report lower quality of life and less physical activity compared to their healthy peers.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Disease extension occurred in 18 patients (22%) and was confined to the first two years after disease onset."
+        },
+        {
+          "src": "S15",
+          "quote": "After a mean follow-up of 5.8 years, disease activity progressively improved, with 88.3% of patients achieving inactive disease at 24 months."
+        },
+        {
+          "src": "S13",
+          "quote": "Oligoarticular JIA patients demonstrated lower PA and HRQOL scores compared to healthy controls despite favorable disease control."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Juvenile idiopathic arthritis (JIA) is the most common long-term joint disease in children and young people. It is not one single illness. Instead, it is a group of different, complex, long-term inflammatory conditions. The form that affects a few joints (oligoarticular JIA) is the most common in Europe and North America.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Juvenile idiopathic arthritis (JIA) is the most common chronic rheumatic disease affecting children and young people today. However, it is not a single disease entity, but an umbrella term that gathers together a heterogeneous collection of complex, chronic inflammatory conditions with oligoarticular JIA the most common form in both Europe and North America."
+        }
+      ],
+      "value": "Most common form of JIA"
+    },
+    {
+      "text": "Risk of eye inflammation",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Uveitis occurred in 20 patients (24.4%) and was asymptomatic in most cases; 85% of affected patients were ANA-positive."
+        }
+      ],
+      "value": "24.4% risk of uveitis"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The mean age at disease onset was 4.4 years and the mean diagnostic delay was 9 months."
+        }
+      ],
+      "value": "4.4 years"
+    },
+    {
+      "text": "Female predominance",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Eighty-two children were included, with a female predominance (67.1%)."
+        }
+      ],
+      "value": "67.1% female"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The body's immune system mistakenly starts to attack the lining of the joints. The exact cause is unknown, but immune cells are involved.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although the cause of disease is unknown, immune cells, including T and B lymphocytes, infiltrate the synovial membrane of inflamed joints, suggesting that the adaptive immune system is involved in the pathogenesis of JIA."
+        }
+      ]
+    },
+    {
+      "text": "Specific immune cells, called T helper cells, are involved in the chronic inflammation of the joints. They release inflammatory chemicals, or cytokines, which maintain the inflammatory process.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "CD4+ T helper lymphocytes orchestrate both RA and JIA chronic inflammation producing cytokines that initiate and maintain the process of synovial proteolysis and proliferation as well as the angiogenesis related to the inflammatory status."
+        }
+      ]
+    },
+    {
+      "text": "The inflammation can damage the cartilage and bone inside the joint.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "TNF-α has pleiotropic effects in the inflamed environment of affected joints, acting on different cell populations: TNF-α mediates monocyte, macrophage and SFb activation, and it is also responsible for inflammation induction, cartilage degradation, bone erosion and tissue damage."
+        }
+      ]
+    },
+    {
+      "text": "Oligoarticular juvenile idiopathic arthritis is associated with a risk of chronic anterior uveitis, an inflammation of the eyes. In some children, this can lead to complications such as cataracts.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Oligoarticular juvenile idiopathic arthritis (oJIA) is the most common subtype of juvenile idiopathic arthritis and is associated with a risk of chronic anterior uveitis and disease extension."
+        },
+        {
+          "src": "S15",
+          "quote": "Ocular complications developed in 13 of the 20 patients with uveitis, most commonly posterior synechiae and cataract."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the first two years after onset, there is a risk that the disease will 'extend', meaning more joints become involved.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Disease extension occurred in 18 patients (22%) and was confined to the first two years after disease onset."
+        }
+      ],
+      "age": "First two years after onset",
+      "title": "Risk of disease extension"
+    },
+    {
+      "text": "With treatment, most children see their disease activity improve over time. In one study, 88.3% of children had inactive disease (well-controlled arthritis) by 24 months.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "After a mean follow-up of 5.8 years, disease activity progressively improved, with 88.3% of patients achieving inactive disease at 24 months."
+        }
+      ],
+      "age": "24 months after diagnosis",
+      "title": "Improvement with treatment"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main feature is inflammation in a few joints. The inflammation can also affect the knee, ankle, shoulder, or the jaw joint.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Abnormal circulating interleukin concentration: Frequent (79-30%). Arthritis: Very frequent (99-80%). Antinuclear antibody positivity: Very frequent (99-80%). Oligoarthritis: Very frequent (99-80%). Uveitis: Frequent (79-30%). Joint hypermobility: Frequent (79-30%). Failure to thrive: Frequent (79-30%). Autoimmunity: Frequent (79-30%). Abnormality of the ankles: Frequent (79-30%). Elevated erythrocyte sedimentation rate: Frequent (79-30%). Knee osteoarthritis: Frequent (79-30%). Increased serum interferon-gamma level: Frequent (79-30%). Visual loss: Occasional (29-5%). Band keratopathy: Occasional (29-5%). Rheumatoid arthritis: Occasional (29-5%). Reduced visual acuity: Occasional (29-5%). Anterior chamber synechiae: Occasional (29-5%). Severe postnatal growth retardation: Occasional (29-5%). Glaucoma: Very rare (<4-1%). Cataract: Very rare (<4-1%)."
+        },
+        {
+          "src": "S10",
+          "quote": "Nineteen knees, 2 temporomandibular joints, and one shoulder were treated; the mean followup was 57 months (12-168)."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "The eyes can be affected by a painless inflammation called uveitis. This can lead to complications like cataracts (a clouding of the lens). Because it is often silent, regular eye checks are essential.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Uveitis occurred in 20 patients (24.4%) and was asymptomatic in most cases; 85% of affected patients were ANA-positive."
+        },
+        {
+          "src": "S15",
+          "quote": "Ocular complications developed in 13 of the 20 patients with uveitis, most commonly posterior synechiae and cataract."
+        },
+        {
+          "src": "S15",
+          "quote": "These findings provide additional data on oJIA from North Africa and highlight the importance of systematic ophthalmologic screening and long-term monitoring."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Some children may experience a slower rate of growth, or 'failure to thrive'.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Abnormal circulating interleukin concentration: Frequent (79-30%). Arthritis: Very frequent (99-80%). Antinuclear antibody positivity: Very frequent (99-80%). Oligoarthritis: Very frequent (99-80%). Uveitis: Frequent (79-30%). Joint hypermobility: Frequent (79-30%). Failure to thrive: Frequent (79-30%). Autoimmunity: Frequent (79-30%). Abnormality of the ankles: Frequent (79-30%). Elevated erythrocyte sedimentation rate: Frequent (79-30%). Knee osteoarthritis: Frequent (79-30%). Increased serum interferon-gamma level: Frequent (79-30%). Visual loss: Occasional (29-5%). Band keratopathy: Occasional (29-5%). Rheumatoid arthritis: Occasional (29-5%). Reduced visual acuity: Occasional (29-5%). Anterior chamber synechiae: Occasional (29-5%). Severe postnatal growth retardation: Occasional (29-5%). Glaucoma: Very rare (<4-1%). Cataract: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Growth",
+      "name": "Growth"
+    }
+  ],
+  "checks": [
+    {
+      "text": "These results add new information about oligoarticular juvenile idiopathic arthritis from North Africa. They show why regular eye checks and long-term monitoring are important.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "These findings provide additional data on oJIA from North Africa and highlight the importance of systematic ophthalmologic screening and long-term monitoring."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmologic screening",
+      "who": "Children with oligo-JIA",
+      "start": "Not specified in sources",
+      "repeat": "Not specified in sources"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Because the condition can be subtle and mimic other problems, it can sometimes be difficult to diagnose, and there can be a delay of several months before a firm diagnosis is made.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Due to its relative rarity in daily practice and potential to mimic other conditions, oligoarticular JIA can present a diagnostic and management challenge to healthcare professionals in both primary care and general paediatrics."
+        },
+        {
+          "src": "S15",
+          "quote": "The mean age at disease onset was 4.4 years and the mean diagnostic delay was 9 months."
+        }
+      ]
+    },
+    {
+      "text": "Twenty patients (24.4%) had uveitis, which is inflammation inside the eye. Most of these patients had no symptoms. 85% of the patients with uveitis tested positive for antinuclear antibodies (ANA).",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Antinuclear antibodies were positive in 71% of patients, whereas rheumatoid factor was negative in all tested cases."
+        },
+        {
+          "src": "S15",
+          "quote": "Uveitis occurred in 20 patients (24.4%) and was asymptomatic in most cases; 85% of affected patients were ANA-positive."
+        }
+      ]
+    },
+    {
+      "text": "Imaging, such as ultrasound, can be very helpful. It can show inflammation in the joint lining that might not be obvious on a physical exam, and it can also detect inflammation in the sheaths around the tendons, a condition called tenosynovitis, which can be hard to distinguish from regular joint swelling.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Because tenosynovitis can be difficult to distinguish from regular joint swelling during a standard physical exam, specialized imaging tools like ultrasound are highly useful for an accurate diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Oligoarticular JIA is not very common in everyday practice. It can look like other conditions. This makes it hard for doctors in primary care and general paediatrics to diagnose and manage.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Due to its relative rarity in daily practice and potential to mimic other conditions, oligoarticular JIA can present a diagnostic and management challenge to healthcare professionals in both primary care and general paediatrics."
+        }
+      ],
+      "name": "Other causes of joint swelling"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Non-steroidal anti-inflammatory drugs (NSAIDs) like ibuprofen and naproxen are often used first to reduce pain and swelling. They are considered a 'bridging' therapy, meaning they help control symptoms while other, longer-term treatments are being set up. In one study, they had a low rate of complete response, but ibuprofen was found to have a better safety profile than naproxen.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Nonsteroidal anti-inflammatory drugs (NSAIDs) and intra-articular corticosteroid injections are first-line therapy for oligoarticular JIA."
+        },
+        {
+          "src": "S14",
+          "quote": "Ibuprofen and naproxen showed similar albeit low efficacy which emphasizes their role as bridging therapy until IACI is achieved. However, ibuprofen showed better safety profile naproxen and therefore should be considered as first-line therapy."
+        }
+      ],
+      "name": "NSAIDs (e.g., ibuprofen, naproxen)",
+      "use": "To reduce pain and swelling",
+      "watch": "Can cause stomach problems and affect the kidneys. Ibuprofen may be safer than naproxen.",
+      "standing": "In use"
+    },
+    {
+      "text": "Steroid injections directly into the affected joint can be very effective for reducing inflammation in one or two joints. One study found that a specific type of steroid, triamcinolone hexacetonide, was more effective than another type, triamcinolone acetonide, in providing long-term relief.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The rate of response was significantly higher with TH than with TA: 81.4% vs 53.3% (P = 0.001) at 6 months, 67.1 vs 43.3% (P = 0.006) at 12 months, and 60 vs 33.3% (P = 0.002) at 24 months."
+        },
+        {
+          "src": "S8",
+          "quote": "At comparable doses TH appeared to be much more effective than TA for intra-articular use, in both short- and long-term follow-up."
+        }
+      ],
+      "name": "Intra-articular corticosteroid injections",
+      "use": "To reduce inflammation in one or two joints",
+      "watch": "Not all children respond. The type of steroid used can affect how well it works.",
+      "standing": "In use"
+    },
+    {
+      "text": "Methotrexate is a disease-modifying antirheumatic drug (DMARD) that is often the first-choice medicine to change the course of the disease. It works by calming the overactive immune system. In one study of children who did not respond to steroid injections, low-dose methotrexate was very effective, with most children going into remission.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Among these disease-modifying antirheumatic drugs (DMARDs) methotrexate (MTX), is considered the first line treatment, since its positive clinical effects are associated with low toxic effects."
+        },
+        {
+          "src": "S12",
+          "quote": "Except for one patient with an extended disease course, all responded very well to treatment and went into remission after a median of 6.4+/-2.9 months, and none required additional IA injections after initiation of MTX treatment."
+        }
+      ],
+      "name": "Methotrexate",
+      "use": "To change the course of the disease and prevent joint damage",
+      "watch": "Can have side effects, but is generally well-tolerated at low doses.",
+      "standing": "In use"
+    },
+    {
+      "text": "A 6-week online rehabilitation program using games reduced pain and fear of movement. It also improved the participants' quality of life and mobility.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Regular physical activity was also recommended for these patients."
+        },
+        {
+          "src": "S16",
+          "quote": "The 6-week gamified telerehabilitation program reduced pain symptoms and kinesiophobia behaviors while improving the participants' quality of life and mobility."
+        }
+      ],
+      "name": "Physical activity and rehabilitation",
+      "use": "To maintain joint function, strength, and quality of life",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For a single joint that is very inflamed, a minor operation called arthroscopic synovectomy can be considered. It is safe but only partially effective, and works best when done early in the disease.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Conclusion AS is a safe but only partially effective procedure in patients with oligoarticular JIA. Best results are achieved early in the disease course in children with persistent monoarticular involvement and no evidence of systemic inflammation."
+        }
+      ],
+      "name": "Arthroscopic synovectomy",
+      "use": "For a single joint that is very inflamed",
+      "watch": "Only partially effective.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance: Multigenic/multifactorial.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In a study of 50 children, those with oligoarticular juvenile idiopathic arthritis had lower scores for school and social functioning than healthy peers, even when their disease was well-controlled.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "This study was conducted with 50 oligoarticular JIA patients in remission and 50 healthy peers between 9 and 14 years."
+        },
+        {
+          "src": "S13",
+          "quote": "Oligoarticular JIA patients demonstrated lower PA and HRQOL scores compared to healthy controls despite favorable disease control."
+        },
+        {
+          "src": "S13",
+          "quote": "Oligoarticular JIA patients had significantly lower self-reported median PedsQL scores in the domains of school functioning and social functioning compared to the control group (67.5 (10) vs. 75 (25), p = 0.001 and 70 (15) vs. 85 (26.3), p < 0.001, respectively)."
+        }
+      ],
+      "title": "Quality of life and activity"
+    },
+    {
+      "text": "A 6-week online rehabilitation program using games reduced pain and fear of movement. It also improved the participants' quality of life and mobility.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Regular physical activity was also recommended for these patients."
+        },
+        {
+          "src": "S16",
+          "quote": "The 6-week gamified telerehabilitation program reduced pain symptoms and kinesiophobia behaviors while improving the participants' quality of life and mobility."
+        }
+      ],
+      "title": "Staying active"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the chance that my child will develop uveitis, and how often will they need eye checks?",
+        "What are the signs of a flare-up that I should watch for at home?",
+        "How will we know if the first treatment is working, and what happens if it isn't?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the possible side effects of the medicine my child is taking, and how will we monitor for them?",
+        "Can my child take part in all their usual school and sports activities?",
+        "How long will my child need to be on this treatment, and what does 'remission' mean?"
+      ]
+    },
+    {
+      "when": "Looking ahead",
+      "qs": [
+        "What is the long-term outlook for my child's joints and eyes?",
+        "Is there anything we can do to lower the risk of the disease spreading to more joints?",
+        "How will the treatment plan change as my child grows older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The cause of the disease is unknown. Immune cells, including T and B lymphocytes, enter the synovial membrane of inflamed joints. This suggests the adaptive immune system is involved in causing JIA.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although the cause of disease is unknown, immune cells, including T and B lymphocytes, infiltrate the synovial membrane of inflamed joints, suggesting that the adaptive immune system is involved in the pathogenesis of JIA."
+        }
+      ]
+    }
+  ]
+}

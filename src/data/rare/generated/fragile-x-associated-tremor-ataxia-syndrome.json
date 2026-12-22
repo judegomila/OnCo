@@ -1,0 +1,423 @@
+{
+  "orpha": "93256",
+  "slug": "fragile-x-associated-tremor-ataxia-syndrome",
+  "name": "Fragile X-associated tremor/ataxia syndrome",
+  "synonyms": [
+    "FXTAS syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:93256",
+      "url": "https://www.orpha.net/en/disease/detail/93256",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Berry-Kravis 2007: Fragile X-associated tremor/ataxia syndrome: clinical features, genetics, and testing guidelines",
+      "url": "https://doi.org/10.1002/mds.21493",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Hagerman 2016: Fragile X-associated tremor/ataxia syndrome - features, mechanisms and management",
+      "url": "https://doi.org/10.1038/nrneurol.2016.82",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Hagerman 2021: Fragile X-associated tremor/ataxia syndrome: pathophysiology and management",
+      "url": "https://doi.org/10.1097/wco.0000000000000954",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Hall 2026: Management of fragile X-associated tremor ataxia syndrome: a review for clinicians",
+      "url": "https://doi.org/10.3389/fneur.2026.1870779",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Cabal-Herrera 2020: Fragile X-Associated Tremor/Ataxia Syndrome (FXTAS): Pathophysiology and Clinical Implications",
+      "url": "https://doi.org/10.3390/ijms21124391",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Robertson 2016: Fragile X-associated tremor/ataxia syndrome: phenotypic comparisons with other movement disorders",
+      "url": "https://doi.org/10.1080/13854046.2016.1202239",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Foote 2016: Fragile X-Associated Tremor/Ataxia Syndrome (FXTAS) Motor Dysfunction Modeled in Mice",
+      "url": "https://doi.org/10.1007/s12311-016-0797-6",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Botta-Orfila 2016: Molecular Pathophysiology of Fragile X-Associated Tremor/Ataxia Syndrome and Perspectives for Drug Development",
+      "url": "https://doi.org/10.1007/s12311-016-0800-2",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Seritan 2014: Memantine for fragile X-associated tremor/ataxia syndrome: a randomized, double-blind, placebo-controlled trial",
+      "url": "https://doi.org/10.4088/jcp.13m08546",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Yang 2014: Memantine effects on verbal memory in fragile X-associated tremor/ataxia syndrome (FXTAS): a double-blind brain potential study",
+      "url": "https://doi.org/10.1038/npp.2014.122",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Fragile X-associated tremor/ataxia syndrome (FXTAS) is a condition that damages the nervous system as people get older. The main signs are a shaky movement when using the hands and an unsteady walk. Most older men who carry a certain change in the fragile X gene develop it. Fewer than 20% of older women with the same change develop it.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Fragile X-associated tremor/ataxia syndrome (FXTAS) is a neurodegenerative disorder with core features of action tremor and cerebellar gait ataxia."
+      },
+      {
+        "src": "S3",
+        "quote": "The most severe of these phenotypes is fragile X-associated tremor/ataxia syndrome (FXTAS), which occurs in the majority of ageing male premutation carriers but in fewer than 20% of ageing women with the premutation."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Fragile X-associated tremor/ataxia syndrome is a neurodegenerative condition that primarily affects older men who carry a specific genetic change. It is caused by a moderate expansion of a CGG repeat sequence in the FMR1 gene, known as the premutation range. This genetic change leads to an overproduction of a specific type of RNA, which is toxic.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "FXTAS is caused by moderate expansions (55-200 repeats; premutation range) of a CGG trinucleotide in the fragile X mental retardation 1 (FMR1) gene, the same gene which causes fragile X syndrome when in the full mutation range (200 or greater CGG repeats). The pathogenic mechanism is related to overexpression and toxicity of the FMR1 mRNA per se."
+        },
+        {
+          "src": "S3",
+          "quote": "The most severe of these phenotypes is fragile X-associated tremor/ataxia syndrome (FXTAS), which occurs in the majority of ageing male premutation carriers but in fewer than 20% of ageing women with the premutation."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by a combination of movement and cognitive issues. Core features include an action tremor and cerebellar gait ataxia. Other common findings include parkinsonism, as well as memory loss and changes in thinking and behavior.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fragile X-associated tremor/ataxia syndrome (FXTAS) is a neurodegenerative disorder with core features of action tremor and cerebellar gait ataxia. Frequent associated findings include parkinsonism, executive function deficits and dementia, neuropathy, and dysautonomia."
+        },
+        {
+          "src": "S5",
+          "quote": "Fragile X-associated tremor ataxia syndrome (FXTAS) is a multi-faceted and progressive neurodegenerative disorder that manifests clinically with action tremor, gait ataxia, parkinsonism, peripheral neuropathy, and cognitive and psychiatric features."
+        }
+      ]
+    },
+    {
+      "text": "Currently, there are no medications approved by the US Food and Drug Administration specifically to treat this condition. Treatment is focused on managing the individual symptoms. A multi-disciplinary approach is recommended to address the various components of the disease.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disease is highly heterogeneous and there are no FDA approved medications for FXTAS as a specific indication. As such, treatment is symptomatic and must be tailored to the specific needs of a given patient."
+        },
+        {
+          "src": "S5",
+          "quote": "A multi-disciplinary approach is recommended to address all components of FXTAS."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "FXTAS is caused by moderate expansions (55-200 repeats; premutation range) of a CGG trinucleotide in the fragile X mental retardation 1 (FMR1) gene"
+        }
+      ],
+      "value": "FMR1 premutation"
+    },
+    {
+      "text": "Who is most affected",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most severe of these phenotypes is fragile X-associated tremor/ataxia syndrome (FXTAS), which occurs in the majority of ageing male premutation carriers but in fewer than 20% of ageing women with the premutation."
+        }
+      ],
+      "value": "Older men"
+    },
+    {
+      "text": "Core symptoms",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fragile X-associated tremor/ataxia syndrome (FXTAS) is a neurodegenerative disorder with core features of action tremor and cerebellar gait ataxia."
+        }
+      ],
+      "value": "Tremor and unsteady walking"
+    },
+    {
+      "text": "Approved treatments",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disease is highly heterogeneous and there are no FDA approved medications for FXTAS as a specific indication."
+        }
+      ],
+      "value": "None"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits a specific genetic change, called a premutation, in the FMR1 gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "FXTAS is caused by moderate expansions (55-200 repeats; premutation range) of a CGG trinucleotide in the fragile X mental retardation 1 (FMR1) gene"
+        }
+      ]
+    },
+    {
+      "text": "This genetic change causes the body to make too much of a specific type of RNA from the FMR1 gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The pathogenic mechanism is related to overexpression and toxicity of the FMR1 mRNA per se."
+        }
+      ]
+    },
+    {
+      "text": "The excess RNA is toxic and leads to mitochondrial dysfunction.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The premutation has excessive levels of FMR1 mRNA that lead to toxicity and mitochondrial dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "As nerve cells are damaged, the person develops symptoms like tremor and unsteady walking.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fragile X-associated tremor/ataxia syndrome (FXTAS) is a neurodegenerative disorder with core features of action tremor and cerebellar gait ataxia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition typically begins in older age, usually in a person's 60s.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The clinical features usually begin in the 60 s with an action or intention tremor followed by cerebellar ataxia"
+        }
+      ],
+      "age": "60s",
+      "title": "Typical onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain is the primary organ affected, leading to problems with movement and balance.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fragile X-associated tremor/ataxia syndrome (FXTAS) is a neurodegenerative disorder with core features of action tremor and cerebellar gait ataxia."
+        }
+      ],
+      "part": "Brain",
+      "name": "Neurological"
+    },
+    {
+      "text": "The nerves outside the brain and spinal cord can also be affected, a condition known as peripheral neuropathy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Fragile X-associated tremor ataxia syndrome (FXTAS) is a multi-faceted and progressive neurodegenerative disorder that manifests clinically with action tremor, gait ataxia, parkinsonism, peripheral neuropathy, and cognitive and psychiatric features."
+        }
+      ],
+      "part": "Nerves",
+      "name": "Peripheral nervous system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A doctor will look for specific symptoms, such as tremor and unsteady walking.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "the clinician should consider a FXTAS diagnosis and testing for the Fragile X mental retardation 1 (FMR1) gene premutation if a patient over the age of 50 (1) presents with cerebellar ataxia and/or intention tremor with mild parkinsonism"
+        }
+      ]
+    },
+    {
+      "text": "A brain scan called an MRI is essential to look for specific changes, such as white matter disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "To diagnose FXTAS, an MRI is essential to document the presence of WMD, a primary component of the diagnostic criteria."
+        }
+      ]
+    },
+    {
+      "text": "A DNA test is essential in patients with these symptoms if a family history of a fragile X mutation is known.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "If a family history of a fragile X mutation is known, then FMR1 DNA testing is essential in patients with these symptoms."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Essential tremor",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The purpose of this paper is to review the typical cognitive and motor impairments seen in fragile X-associated tremor/ataxia syndrome (FXTAS), essential tremor (ET), Parkinson disease (PD), spinocerebellar ataxias (SCAs), multiple system atrophy (MSA), and progressive supranuclear palsy (PSP) in order to enhance diagnosis of FXTAS patients."
+        }
+      ],
+      "name": "Essential tremor"
+    },
+    {
+      "text": "Parkinson disease",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The purpose of this paper is to review the typical cognitive and motor impairments seen in fragile X-associated tremor/ataxia syndrome (FXTAS), essential tremor (ET), Parkinson disease (PD), spinocerebellar ataxias (SCAs), multiple system atrophy (MSA), and progressive supranuclear palsy (PSP) in order to enhance diagnosis of FXTAS patients."
+        }
+      ],
+      "name": "Parkinson disease"
+    },
+    {
+      "text": "Spinocerebellar ataxias",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The purpose of this paper is to review the typical cognitive and motor impairments seen in fragile X-associated tremor/ataxia syndrome (FXTAS), essential tremor (ET), Parkinson disease (PD), spinocerebellar ataxias (SCAs), multiple system atrophy (MSA), and progressive supranuclear palsy (PSP) in order to enhance diagnosis of FXTAS patients."
+        }
+      ],
+      "name": "Spinocerebellar ataxias"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Physical, occupational, and speech therapy can help improve a person's function and quality of life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Rehabilitative therapies, such as speech therapy, occupational, and physical therapy, often enhance patient function and quality of life."
+        }
+      ],
+      "name": "Rehabilitative therapies",
+      "use": "Movement, balance, and communication",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an X-linked pattern. This means the gene is on the X chromosome. Women have two X chromosomes, which can protect them, so they are less likely to be affected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked dominant."
+        },
+        {
+          "src": "S6",
+          "quote": "Females can be less affected by FXTAS because of a second X chromosome that does not carry the premutation."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A multi-disciplinary team can help create a plan to manage the various components of the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A multi-disciplinary approach is recommended to address all components of FXTAS."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "The condition can also affect mood and thinking, leading to anxiety, depression, or apathy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The clinical phenotype of FXTAS at presentation can vary and includes intention tremor, cerebellar ataxia, neuropathic pain, memory and/or executive function deficits, parkinsonian features, and psychological disorders, such as depression, anxiety and/or apathy."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does memantine help?",
+      "a": {
+        "text": "A well-designed trial found that memantine did not provide a clear benefit for the selected outcome measures of the condition.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "This randomized, double-blind, placebo-controlled trial of memantine for individuals with FXTAS showed no benefit compared to placebo with respect to the selected outcome measures."
+          }
+        ]
+      },
+      "b": {
+        "text": "However, a separate study suggested that memantine might have some benefits for specific areas of thinking, such as memory.",
+        "evidence": [
+          {
+            "src": "S17",
+            "quote": "These results suggest that memantine treatment may have beneficial effects on verbal memory in FXTAS."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What are the specific symptoms that led you to suspect this condition?",
+        "What does the MRI scan show, and what do those changes mean?",
+        "What is the result of the genetic test, and what does it tell us about the family?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the goals of the current treatment plan?",
+        "Are there any clinical trials we should consider?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What changes should we watch for that would mean the condition is progressing?",
+        "How can we best support my family member's independence and safety at home?",
+        "Who should we contact if there are any sudden or serious changes?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly what triggers the condition to start in some people who carry the gene change but not in others.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "While the specific trigger(s) that causes PM carriers to progress to FXTAS pathogenesis remains elusive"
+        }
+      ]
+    },
+    {
+      "text": "The exact process that leads to the death of nerve cells in this condition is still not fully understood.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Yet, the complete protein complement of FXTAS inclusions and the molecular events that trigger neuronal death in FXTAS remain unclear."
+        }
+      ]
+    }
+  ]
+}

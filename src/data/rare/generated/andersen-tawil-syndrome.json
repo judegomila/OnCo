@@ -1,0 +1,816 @@
+{
+  "orpha": "37553",
+  "slug": "andersen-tawil-syndrome",
+  "name": "Andersen-Tawil syndrome",
+  "synonyms": [
+    "Andersen syndrome",
+    "LQT7",
+    "Long QT syndrome type 7"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:37553",
+      "url": "https://www.orpha.net/en/disease/detail/37553",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Sansone 2007: Management and treatment of Andersen-Tawil syndrome (ATS)",
+      "url": "https://doi.org/10.1016/j.nurt.2007.01.005",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Fadahunsi 2015: Atrial pacing for the management of ventricular arrhythmias in Andersen-Tawil syndrome",
+      "url": "https://doi.org/10.1016/j.hrcr.2015.06.011",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Inagaki 2021: Obstetric management of a patient with Andersen-Tawil syndrome: A case report",
+      "url": "https://doi.org/10.1111/jog.14553",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Sakaguchi 2026: Perinatal Management of Andersen-Tawil Syndrome Using a Wearable Cardioverter-Defibrillator: A Case Report",
+      "url": "https://doi.org/10.1111/jog.70181",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Pérez-Riera 2021: Andersen-Tawil Syndrome: A Comprehensive Review",
+      "url": "https://doi.org/10.1097/crd.0000000000000326",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Moreno-Manuel 2023: Molecular stratification of arrhythmogenic mechanisms in the Andersen Tawil syndrome",
+      "url": "https://doi.org/10.1093/cvr/cvac118",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Gupta 2021: Marked reduction in paralytic attacks in a patient with Andersen-Tawil syndrome switched from acetazolamide to dichlorphenamide",
+      "url": "https://doi.org/10.1016/j.nmd.2021.04.001",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Jacobsen 2026: Diagnostic and therapeutic challenges in Andersen-Tawil syndrome",
+      "url": "https://doi.org/10.1016/j.hrthm.2026.09.020",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Bulat 2026: Chronic Urticaria-Associated Syndromes: Is Andersen-Tawil Syndrome One of Them?",
+      "url": "https://doi.org/10.3390/genes17080976",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Goslinga 2024: Andersen-Tawil syndrome",
+      "url": "https://doi.org/10.1016/b978-0-323-90820-7.00001-x",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Mazzanti 2020: Natural History and Risk Stratification in Andersen-Tawil Syndrome Type 1",
+      "url": "https://doi.org/10.1016/j.jacc.2020.02.033",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Miyamoto 2015: Efficacy and safety of flecainide for ventricular arrhythmias in patients with Andersen-Tawil syndrome with KCNJ2 mutations",
+      "url": "https://doi.org/10.1016/j.hrthm.2014.12.009",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Yoon 2006: Andersen-Tawil syndrome: definition of a neurocognitive phenotype",
+      "url": "https://doi.org/10.1212/01.wnl.0000218214.64942.64",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Villar-Quiles 2022: Phenotypical variability and atypical presentations in a French cohort of Andersen-Tawil syndrome",
+      "url": "https://doi.org/10.1111/ene.15369",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Andersen-Tawil syndrome is a rare inherited condition that affects the heart's electrical system, muscles, and body shape. It causes episodes of muscle weakness, heart rhythm problems, and distinctive facial and skeletal features.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Andersen-Tawil syndrome (ATS) is characterized by periodic paralysis, cardiac arrhythmias, and distinct facial and skeletal features."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Andersen-Tawil syndrome is a genetic multisystem disorder. The majority of patients have mutations in the KCNJ2 gene, which encodes the Kir2.1 potassium channel. The condition is characterized by a triad of periodic paralysis, cardiac arrhythmias, and dysmorphic features. It is inherited in an autosomal dominant pattern, though about 30% of cases arise from new mutations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Andersen-Tawil syndrome (ATS) is characterized by periodic paralysis, cardiac arrhythmias, and distinct facial and skeletal features. The majority of patients with ATS (ATS1) have point mutations in the KCNJ2 gene, which encodes the inward-rectifying potassium channel known as Kir2.1."
+        },
+        {
+          "src": "S8",
+          "quote": "ATS type 1 is inherited in an autosomal dominant fashion and is caused by mutations in the KCNJ2 gene, which encodes the α subunit of the K+ channel protein Kir2.1 (in ≈ 50-60% of cases). ATS type 2 is in turn linked to a rare mutation in the KCNJ5-GIRK4 gene that encodes the G protein-sensitive-activated inwardly rectifying K+ channel Kir3.4 (15%), which carries the acetylcholine-induced potassium current. About 30% of cases are de novo/sporadic, suggesting that additional as-yet unidentified genes also cause the disorder."
+        }
+      ]
+    },
+    {
+      "text": "Management is challenging due to the involvement of both cardiac and skeletal muscle. Beta-blockers are first-line therapy for ventricular arrhythmias, with flecainide commonly used as an adjunct. Amiodarone should be avoided as it is proarrhythmic. Implantable cardioverter defibrillators may be considered for high-risk patients, though no validated risk stratification tools exist.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The first-line therapy of ventricular arrhythmias due to Andersen-Tawil syndrome is beta-blockers, along with avoidance of QT-prolonging medications."
+        },
+        {
+          "src": "S18",
+          "quote": "Amiodarone is proarrhythmic and should be avoided in patients with ATS1."
+        },
+        {
+          "src": "S14",
+          "quote": "β-Blockers and flecainide are commonly used, whereas implantable cardioverter defibrillators are reserved for high-risk cases. Potassium supplementation and acetazolamide should be considered in selected patients with periodic paralysis. Given the incomplete penetrance and the absence of validated risk stratification tools, careful multidisciplinary evaluation and individualized management are essential."
+        }
+      ]
+    },
+    {
+      "text": "The condition shows significant phenotypic variability, with about 60% of affected individuals having all features of the major triad. In one French cohort, the average diagnostic delay was 14.4 years. In one study of 10 subjects, all had more school difficulties than their unaffected siblings.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "About 60% of affected individuals have all features of the major triad."
+        },
+        {
+          "src": "S21",
+          "quote": "Diagnostic delay was 14.4 ± 9.5 years."
+        },
+        {
+          "src": "S20",
+          "quote": "ATS subjects universally had more school difficulties than their siblings, despite similar IQ between the two groups."
+        },
+        {
+          "src": "S20",
+          "quote": "Ten subjects with KCNJ2 mutations and their unaffected siblings were evaluated at the University of California San Francisco General Clinical Research Center."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "The hallmark heart rhythm problem",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Bidirectional ventricular tachycardia is the hallmark ventricular arrhythmia"
+        }
+      ],
+      "value": "Bidirectional ventricular tachycardia"
+    },
+    {
+      "text": "Typical ECG finding",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "90% displayed a prominent U -wave on the electrocardiogram (ECG)"
+        }
+      ],
+      "value": "Prominent U-wave in 90%"
+    },
+    {
+      "text": "Average time to diagnosis",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Diagnostic delay was 14.4 ± 9.5 years."
+        }
+      ],
+      "value": "14.4 years"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Fainting or near-fainting, especially if unexplained, needs urgent medical review as it is associated with a higher risk of life-threatening arrhythmic events.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "An increased risk of LAE was associated with a history of syncope (hazard ratio [HR]: 4.54; p = 0.02)"
+        }
+      ],
+      "sign": "Fainting or near-fainting"
+    }
+  ],
+  "how": [
+    {
+      "text": "A mutation in the KCNJ2 gene affects the Kir2.1 potassium channel, which is present in both skeletal and cardiac muscles.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The majority of patients with ATS (ATS1) have point mutations in the KCNJ2 gene, which encodes the inward-rectifying potassium channel known as Kir2.1."
+        },
+        {
+          "src": "S5",
+          "quote": "The underlying mutation is in the KCNJ2 gene encoding the inward rectifier potassium channels (Kir2.1) present in both skeletal and cardiac muscles."
+        }
+      ]
+    },
+    {
+      "text": "The faulty channel reduces the inward rectifier potassium current, which destabilizes the electrical resting state of heart and muscle cells.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Andersen-Tawil syndrome is most commonly caused by loss-of-function variants in KCNJ2, which encodes the α-subunit of the inward rectifier potassium channel Kir2.1, resulting in impaired I K1 currents. Impaired I K1 destabilizes terminal repolarization and depolarization kinetics, promoting prominent U waves, ventricular ectopy, and complex ventricular arrhythmias."
+        }
+      ]
+    },
+    {
+      "text": "In the heart, this electrical instability leads to ventricular arrhythmias, which can be triggered by exercise or strong emotion.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ventricular arrhythmias are precipitated by adrenergic stimuli like exercise or intense emotion, which accounts for the use of beta-blockers as standard therapy."
+        }
+      ]
+    },
+    {
+      "text": "In skeletal muscle, the same channel defect causes periodic paralysis, which can be triggered by exercise, immobility, or a carbohydrate-rich diet.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Periodic paralysis was present in 80% and was significantly more frequent in men. Common triggers were exercise, immobility and carbohydrate-rich diet."
+        }
+      ]
+    },
+    {
+      "text": "The channel defect is also linked to the characteristic facial and skeletal features seen in the condition, though the exact mechanism is not fully understood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Less apparent is the mechanism by which these mutations account for the typical facial and skeletal abnormalities."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Facial and skeletal features are present from childhood, including a small lower jaw, low-set ears, and finger or toe abnormalities.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Childhood (age not specified) Characteristic craniofacial, dental, and limb abnormalities were present, including micrognathia, prominent forehead, low-set ears, clinodactyly, syndactyly, and camptodactyly."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Episodes of muscle weakness can begin in adolescence and have been associated with exercise or thermal stimuli.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Age 16 years Recurrent muscle cramps and weakness affecting the upper and lower extremities began and were associated with vigorous exercise and thermal stimuli."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    },
+    {
+      "text": "Heart rhythm problems can appear in childhood or adolescence.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Childhood."
+        }
+      ],
+      "age": "Childhood to adolescence",
+      "title": "Childhood to adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "The heart is affected by electrical instability, leading to abnormal rhythms including premature ventricular contractions, bidirectional ventricular tachycardia, and rarely ventricular fibrillation or sudden cardiac death.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The clinical phenotype of the cardiac presentation is varied, ranging from prolonged QT interval, prominent U wave, and premature ventricular complexes (PVCs) to bidirectional ventricular tachycardia and, rarely, ventricular fibrillation or sudden cardiac death (SCD)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Skeletal muscles are affected by periodic paralysis, which can be triggered by exercise, immobility, or a carbohydrate-rich diet. Some people also develop permanent mild weakness in the proximal muscles.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Periodic paralysis was present in 80% and was significantly more frequent in men. Common triggers were exercise, immobility and carbohydrate-rich diet."
+        },
+        {
+          "src": "S21",
+          "quote": "Of the 35 patients, 45.7% had permanent weakness affecting proximal muscles, which was mild and stable or slowly progressive over several decades."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "The face and skeleton show characteristic features including a small lower jaw, low-set ears, thin upper lip, broad forehead, and finger or toe abnormalities such as clinodactyly and syndactyly.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Micrognathia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal facial shape: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Low-set ears: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thin upper lip vermilion: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Broad forehead: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Clinodactyly of the 5th toe: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "2-3 toe syndactyly: Occasional (29-5%)."
+        }
+      ],
+      "part": "Face and skeleton",
+      "name": "Face and skeleton"
+    },
+    {
+      "text": "The brain shows a distinct neurocognitive phenotype with deficits in executive function and abstract reasoning.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Mutations in KCNJ2 are associated with a distinct neurocognitive phenotype, characterized by deficits in executive function and abstract reasoning."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The teeth may be affected by abnormalities including dental crowding, oligodontia (missing teeth), and persistence of primary teeth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the dentition: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Oligodontia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dental crowding: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Persistence of primary teeth: Occasional (29-5%)."
+        }
+      ],
+      "part": "Teeth",
+      "name": "Teeth"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on the clinical triad of periodic paralysis, cardiac arrhythmias, and dysmorphic features. However, about 30% of cases are de novo or sporadic, suggesting additional genes may be involved, and some patients may have only partial features.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Currently, diagnosis is made according to the criteria formulated by Venance and co-workers. These authors mainly consider isolated periodic paralysis, polymorphic ventricular ectopy and typical ATS dysmorphias to define ATS1 pathophysiology."
+        },
+        {
+          "src": "S8",
+          "quote": "About 30% of cases are de novo/sporadic, suggesting that additional as-yet unidentified genes also cause the disorder."
+        },
+        {
+          "src": "S9",
+          "quote": "the clinical variability of ATS1 can make the diagnosis difficult, as some patients may be non-penetrant, while others within the same family may show the classic triad of symptoms completely or partially in variable combinations."
+        }
+      ]
+    },
+    {
+      "text": "In one French cohort, the average diagnostic delay was 14.4 years. Variable expression and incomplete penetrance can make the diagnosis challenging, with some patients showing only partial features.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Diagnostic delay was 14.4 ± 9.5 years."
+        },
+        {
+          "src": "S9",
+          "quote": "the clinical variability of ATS1 can make the diagnosis difficult, as some patients may be non-penetrant, while others within the same family may show the classic triad of symptoms completely or partially in variable combinations."
+        }
+      ]
+    },
+    {
+      "text": "An electromyography long-exercise test has a high diagnostic yield for the muscle component and should be performed. Muscle biopsy may show tubular aggregates but can also be normal.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "The ENMG long-exercise test has a high diagnostic yield and should be performed."
+        },
+        {
+          "src": "S21",
+          "quote": "Muscle biopsy performed in 12 patients revealed tubular aggregates in six patients (associated in two of them with vacuolar lesions), dystrophic features in one patient and non-specific myopathic features in one patient; it was normal in four patients."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Andersen-Tawil syndrome can be mistaken for other periodic paralyses, but the combination of cardiac arrhythmias and dysmorphic features helps distinguish it.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Andersen-Tawil syndrome (ATS) is one of the periodic paralyses, a set of skeletal muscle disorders that cause transient weakness of the arms and legs lasting minutes to many hours. Distinguishing features of ATS include facial and limb dysmorphisms, cardiac arrhythmia, difficulties with executive function, and association with dominant mutations in the potassium channel, KCNJ2."
+        }
+      ],
+      "name": "Other periodic paralyses"
+    },
+    {
+      "text": "The condition can overlap with catecholaminergic polymorphic ventricular tachycardia, a different inherited heart rhythm disorder. Exercise testing can help differentiate them, as ATS arrhythmias tend to occur at baseline and recovery, while CPVT arrhythmias occur at peak exercise.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Inoue et al . recently suggested that exercise testing can reveal differences between these two syndromes: whereas the incidence of ventricular arrhythmias at baseline and recovery from exercise in ATS1 patients is relatively high, CPVT patients frequently present arrhythmias at peak exercise, being completely suppressed after recovery."
+        }
+      ],
+      "name": "Catecholaminergic polymorphic ventricular tachycardia"
+    },
+    {
+      "text": "The condition can be confused with long QT syndrome, but QT prolongation is not representative in the majority of Andersen-Tawil syndrome patients.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Moreover, only 15% of the phenotypic manifestation corresponds to QT prolongation, which argues against the idea that ATS1 belongs to the LQTS family."
+        }
+      ],
+      "name": "Long QT syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Beta-blockers are the first-line therapy for ventricular arrhythmias in Andersen-Tawil syndrome. They are not always successful in reducing arrhythmias.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The first-line therapy of ventricular arrhythmias due to Andersen-Tawil syndrome is beta-blockers, along with avoidance of QT-prolonging medications."
+        },
+        {
+          "src": "S5",
+          "quote": "Beta-blockers are not always successful in reducing ventricular arrhythmias."
+        }
+      ],
+      "name": "Beta-blockers",
+      "use": "First-line therapy for ventricular arrhythmias",
+      "watch": "Not always successful in reducing arrhythmias",
+      "standing": "In use"
+    },
+    {
+      "text": "Flecainide is the most widely used therapy in Andersen-Tawil syndrome. A study across six centres of 10 people found it significantly reduced the number of ventricular arrhythmias and suppressed exercise-induced arrhythmias, with no fainting or cardiac arrest during follow-up.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Nowadays, even though it is not nearly 100% effective, flecainide is the most widely used therapy in ATS patients"
+        },
+        {
+          "src": "S19",
+          "quote": "Ten ATS probands (7 females; mean age 27 ± 11 years) were enrolled from 6 institutions."
+        },
+        {
+          "src": "S19",
+          "quote": "Twenty-four-hour Holter recordings demonstrated that oral flecainide treatment significantly reduced the total number of VAs (from 38,407 ± 19,956 to 11,196 ± 14,773 per day; P = .003)"
+        },
+        {
+          "src": "S19",
+          "quote": "At baseline, TMT induced nonsustained ventricular tachycardia (n = 7) or couplets of premature ventricular complex (n = 2); treatment with flecainide completely (n = 7) or partially (n = 2) suppressed these exercise-induced VAs (P = .008)."
+        },
+        {
+          "src": "S19",
+          "quote": "During a mean follow-up of 23 ± 11 months, no patients developed syncope or cardiac arrest after oral flecainide treatment."
+        }
+      ],
+      "name": "Flecainide",
+      "use": "Treatment of ventricular arrhythmias",
+      "watch": "Not 100% effective",
+      "standing": "In use"
+    },
+    {
+      "text": "Amiodarone should be avoided in patients with ATS1 as it is proarrhythmic. A study of 118 patients found that administration of amiodarone was associated with a significantly increased risk of life-threatening arrhythmic events.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Amiodarone is proarrhythmic and should be avoided in patients with ATS1."
+        },
+        {
+          "src": "S18",
+          "quote": "An increased risk of LAE was associated with a history of syncope (hazard ratio [HR]: 4.54; p = 0.02), with the documentation of sustained ventricular tachycardia (HR 9.34; p = 0.001) and with the administration of amiodarone (HR: 268; p"
+        },
+        {
+          "src": "S18",
+          "quote": "We enrolled 118 patients with ATS1 from 57 families (age 23 ± 17 years at enrollment)."
+        }
+      ],
+      "name": "Amiodarone",
+      "use": "Not recommended",
+      "watch": "Proarrhythmic; associated with significantly increased risk of life-threatening arrhythmic events",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Acetazolamide can be used for the management of periodic paralysis. One case report described a patient whose paralytic attacks were better controlled with dichlorphenamide after switching from acetazolamide.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Potassium supplementation and acetazolamide should be considered in selected patients with periodic paralysis."
+        },
+        {
+          "src": "S12",
+          "quote": "The paralytic attack rate for this patient was better controlled with dichlorphenamide compared with acetazolamide, further supporting the use of dichlorphenamide in patients with Andersen-Tawil syndrome."
+        }
+      ],
+      "name": "Acetazolamide",
+      "use": "Management of periodic paralysis",
+      "watch": "May not be effective for all patients; dichlorphenamide may be an alternative",
+      "standing": "In use"
+    },
+    {
+      "text": "The US Food and Drug Administration has approved dichlorphenamide for primary periodic paralysis. This approval is based on several randomised, controlled trials. However, this drug has not been tested in people with Andersen-Tawil syndrome. One case report noted that dichlorphenamide controlled paralytic attacks better than acetazolamide.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Dichlorphenamide is approved by the US Food and Drug Administration for use in primary periodic paralysis based on several randomized, controlled trials but has not been studied in patients with Andersen-Tawil syndrome."
+        },
+        {
+          "src": "S12",
+          "quote": "The paralytic attack rate for this patient was better controlled with dichlorphenamide compared with acetazolamide, further supporting the use of dichlorphenamide in patients with Andersen-Tawil syndrome."
+        }
+      ],
+      "name": "Dichlorphenamide",
+      "use": "Management of periodic paralysis",
+      "watch": "Not studied in ATS; based on one case report",
+      "standing": "In use"
+    },
+    {
+      "text": "Potassium supplementation should be considered in selected patients with periodic paralysis.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Potassium supplementation and acetazolamide should be considered in selected patients with periodic paralysis."
+        }
+      ],
+      "name": "Potassium supplementation",
+      "use": "Management of periodic paralysis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "An implantable cardioverter defibrillator may be considered for prevention of sudden cardiac death in patients at high risk, though there are no guidelines available for identifying these high-risk cases.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "For this reason, the implantation of an implantable cardioverter-defibrillator may be considered for prevention of SCD in patients at high risk., However, there are no guidelines available for identifying these high-risk cases."
+        }
+      ],
+      "name": "Implantable cardioverter defibrillator",
+      "use": "Prevention of sudden cardiac death in high-risk patients",
+      "watch": "No guidelines for identifying high-risk cases",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Andersen-Tawil syndrome is inherited in an autosomal dominant pattern. In a study of 118 patients from 57 families, about 35% of the mutations were reported as new (de novo).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S9",
+          "quote": "In a recent study including 118 patients with ATS1 from 57 families, about 35% of the mutations were reported as de novo."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Family history may not be helpful in early-onset forms of the disease, as some causative mutations appear de novo. However, family members may show variable symptoms, with some being non-penetrant.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "considering that some causative mutations appear de novo , family history is improbably of significant help in the early-onset forms of the disease."
+        },
+        {
+          "src": "S9",
+          "quote": "the clinical variability of ATS1 can make the diagnosis difficult, as some patients may be non-penetrant, while others within the same family may show the classic triad of symptoms completely or partially in variable combinations."
+        }
+      ],
+      "q": "What does family history mean?"
+    },
+    {
+      "text": "About 30% of cases are de novo or sporadic, suggesting additional genes may be involved.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "About 30% of cases are de novo/sporadic, suggesting that additional as-yet unidentified genes also cause the disorder."
+        }
+      ],
+      "q": "Can genetic testing confirm the diagnosis?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy in women with Andersen-Tawil syndrome is extremely rare. The best ways to manage care around birth are not clearly defined. Case reports suggest that heart rhythm problems may change during pregnancy, with one case showing increased arrhythmias during labour.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Pregnancy in women with ATS is extremely uncommon, and optimal perinatal management strategies are not well defined."
+        },
+        {
+          "src": "S6",
+          "quote": "we herein present a case of Andersen-Tawil syndrome in which ventricular arrhythmias increased and sustained ventricular tachycardia was developed during labor progression."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "People with Andersen-Tawil syndrome may experience school difficulties. One study found that subjects with the condition universally had more school difficulties than their siblings, despite similar IQ. The condition is also associated with deficits in executive function and abstract reasoning.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "ATS subjects universally had more school difficulties than their siblings, despite similar IQ between the two groups."
+        },
+        {
+          "src": "S20",
+          "quote": "Mutations in KCNJ2 are associated with a distinct neurocognitive phenotype, characterized by deficits in executive function and abstract reasoning."
+        }
+      ],
+      "title": "School and learning"
+    },
+    {
+      "text": "Common triggers for episodes include exercise, immobility, or a carbohydrate-rich diet.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Common triggers were exercise, immobility and carbohydrate-rich diet."
+        }
+      ],
+      "title": "Daily life and triggers"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the role of flecainide in ATS?",
+      "a": {
+        "text": "Flecainide is the most widely used therapy in Andersen-Tawil syndrome. A study across six centres of 10 people found it reduced the number of ventricular arrhythmias, and no patients developed syncope or cardiac arrest during follow-up.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "Nowadays, even though it is not nearly 100% effective, flecainide is the most widely used therapy in ATS patients"
+          },
+          {
+            "src": "S19",
+            "quote": "Ten ATS probands (7 females; mean age 27 ± 11 years) were enrolled from 6 institutions."
+          },
+          {
+            "src": "S19",
+            "quote": "Twenty-four-hour Holter recordings demonstrated that oral flecainide treatment significantly reduced the total number of VAs (from 38,407 ± 19,956 to 11,196 ± 14,773 per day; P = .003)"
+          },
+          {
+            "src": "S19",
+            "quote": "During a mean follow-up of 23 ± 11 months, no patients developed syncope or cardiac arrest after oral flecainide treatment."
+          }
+        ]
+      },
+      "b": {
+        "text": "Flecainide should be avoided in patients with certain mutations, such as the Kir2.1 Δ314 to 315 mutation, because it may cause proarrhythmia due to its effect on sodium channel function.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "as the Kir2.1 Δ314–315 mutation affects both Kir2.1 and Na V 1.5 membrane trafficking, cardiac excitability will likely be significantly reduced in ATS1 patients carrying the mutation, which should directly exclude treatment with sodium channel blockers like flecainide or propafenone because of the possibility of proarrhythmia."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the risk of sudden cardiac death in ATS?",
+      "a": {
+        "text": "Sudden cardiac death is rare but has been reported in ATS. One study reported SCD in 9.3% of ATS1 patients.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "Mazzanti et al. reported SCD in 9.3% of ATS1 patients"
+          }
+        ]
+      },
+      "b": {
+        "text": "Another study reported a lower rate of SCD at 2.3% of ATS1 patients.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "whereas Delannoy et al. reported 2.3%."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis of Andersen-Tawil syndrome?",
+        "What does my child's ECG show, and what do the U waves mean?",
+        "How likely is it that my child has a KCNJ2 mutation, and what if the genetic test is negative?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What is the best treatment plan for my child's heart rhythm problems?",
+        "Are there any medications my child should avoid?",
+        "How often will we need to monitor my child's heart rhythm?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "What triggers should we watch for to prevent episodes of muscle weakness?",
+        "How can we support my child's learning difficulties at school?",
+        "What should we do if my child has a fainting episode?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The mechanisms behind this arrhythmogenic syndrome are poorly understood. Understanding these mechanisms is essential. It would help distinguish Andersen-Tawil syndrome from other channelopathies with similar symptoms. It would also help develop individualized therapies.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The mechanisms underlying this arrhythmogenic syndrome are poorly understood. Knowing such mechanisms would be essential to distinguish ATS from other channelopathies with overlapping phenotypes and to develop individualized therapies."
+        }
+      ]
+    },
+    {
+      "text": "There are no formal clinical guidelines for this condition. The general agreement is to avoid medicines that lengthen the QT interval when treating these patients.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "to date there are no established clinical guidelines for ATS, and the unique general consensus is not to recommend medications known to prolong the QT interval for treatment of ATS patients."
+        }
+      ]
+    },
+    {
+      "text": "We do not know the best heart rate to set a pacemaker to in long QT syndrome. In practice, doctors usually choose 80 beats per minute, based on studies that watched patients rather than tested a treatment. We also do not know whether overdrive pacing works in every type of long QT syndrome. The studies we have did not check how well pacing worked in each type.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The optimum pacing rate in long QT syndrome is unknown, although 80 beats per minutes is usually selected based on observational studies."
+        },
+        {
+          "src": "S5",
+          "quote": "Similarly, the effectiveness of overdrive pacing in all genotypes of long QT syndrome is unknown, as available studies did not look at pacing effectiveness by genotype."
+        }
+      ]
+    },
+    {
+      "text": "There are no guidelines available for identifying high-risk cases.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, there are no guidelines available for identifying these high-risk cases."
+        }
+      ]
+    },
+    {
+      "text": "We still do not fully understand the wider body effects of Andersen-Tawil syndrome. We also do not clearly understand how the faulty channel causes the typical facial and bone problems.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Despite advances in elucidating its cardiac and neuromuscular mechanisms, the broader systemic phenotype of ATS remains incompletely characterized."
+        },
+        {
+          "src": "S2",
+          "quote": "Less apparent is the mechanism by which these mutations account for the typical facial and skeletal abnormalities."
+        }
+      ]
+    }
+  ]
+}

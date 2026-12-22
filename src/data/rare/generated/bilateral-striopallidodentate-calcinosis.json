@@ -1,0 +1,557 @@
+{
+  "orpha": "1980",
+  "slug": "bilateral-striopallidodentate-calcinosis",
+  "name": "Bilateral striopallidodentate calcinosis",
+  "synonyms": [
+    "BSPDC",
+    "Cerebrovascular ferrocalcinosis",
+    "Idiopathic basal ganglia calcification",
+    "PFBC",
+    "Primary familial brain calcification"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1980",
+      "url": "https://www.orpha.net/en/disease/detail/1980",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Chen 2023: The Genetics of Primary Familial Brain Calcification: A Literature Review",
+      "url": "https://doi.org/10.3390/ijms241310886",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Xu 2023: The Pathology of Primary Familial Brain Calcification: Implications for Treatment",
+      "url": "https://doi.org/10.1007/s12264-022-00980-0",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Nahar 2020: Astrocyte-microglial association and matrix composition are common events in the natural history of primary familial brain calcification",
+      "url": "https://doi.org/10.1111/bpa.12787",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Chen 2019: Underestimated disease prevalence and severe phenotypes in patients with biallelic variants: A cohort study of primary familial brain calcification from China",
+      "url": "https://doi.org/10.1016/j.parkreldis.2019.04.009",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "NCT05662111: Treatment of Ectopic Calcification in Fahr's Disease or Syndrome",
+      "url": "https://clinicaltrials.gov/study/NCT05662111",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Bilateral striopallidodentate calcinosis, also called primary familial brain calcification, is a rare inherited condition in which calcium builds up in the brain, especially the basal ganglia. It can cause movement problems and mood or thinking changes, though some people with the gene change have no symptoms.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Bilateral striopallidodentate calcinosis. ORPHA:1980. Also called: BSPDC; Cerebrovascular ferrocalcinosis; Idiopathic basal ganglia calcification; PFBC; Primary familial brain calcification."
+      },
+      {
+        "src": "S3",
+        "quote": "Primary familial brain calcification (PFBC), also known as Fahr's disease, is a rare inherited disorder characterized by bilateral calcification in the basal ganglia according to neuroimaging."
+      },
+      {
+        "src": "S3",
+        "quote": "Although patients with PFBC always exhibit brain calcification, nearly one-third of cases remain clinically asymptomatic."
+      },
+      {
+        "src": "S3",
+        "quote": "Among the diverse clinical phenotypes, the most common manifestations are movement disorders, cognitive deficits, and psychiatric disturbances."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Bilateral striopallidodentate calcinosis, also called primary familial brain calcification, is a rare inherited disorder in which calcium deposits form in the brain, most often in the basal ganglia. The condition is genetically heterogeneous, with variants in seven genes identified so far: SLC20A2, PDGFRB, PDGFB, and XPR1 cause autosomal dominant forms, while MYORG, JAM2, and CMPK2 cause autosomal recessive forms. Around half of patients do not have a pathogenic variant in these known genes, suggesting further genetic causes remain to be found.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Bilateral striopallidodentate calcinosis. ORPHA:1980. Also called: BSPDC; Cerebrovascular ferrocalcinosis; Idiopathic basal ganglia calcification; PFBC; Primary familial brain calcification."
+        },
+        {
+          "src": "S3",
+          "quote": "Primary familial brain calcification (PFBC), also known as Fahr's disease, is a rare inherited disorder characterized by bilateral calcification in the basal ganglia according to neuroimaging."
+        },
+        {
+          "src": "S3",
+          "quote": "Hitherto, seven genes have been associated with PFBC, including four dominant inherited genes ( SLC20A2 , PDGFRB , PDGFB , and XPR1 ) and three recessive inherited genes ( MYORG , JAM2 , and CMPK2 )."
+        },
+        {
+          "src": "S3",
+          "quote": "Nevertheless, around 50% of patients with PFBC do not have pathogenic variants in these genes, and further PFBC-associated genes are waiting to be identified."
+        }
+      ]
+    },
+    {
+      "text": "The clinical presentation is highly variable. Movement disorders, cognitive deficits, and psychiatric disturbances are the most common manifestations. Parkinsonism is the most frequent movement disorder, while depression is the most common psychiatric symptom. Nearly one-third of cases remain clinically asymptomatic, and penetrance varies by gene, with PDGFRB having the lowest clinical penetrance at 46%.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The clinical presentations of PFBC are quite diverse, with movement disorders, cognitive deficits, and psychiatric disturbances being most common ones."
+        },
+        {
+          "src": "S3",
+          "quote": "Various types of movement disorders, including parkinsonism, tremors, dystonia, chorea, myoclonus, tics, and ataxia, have been reported, of which parkinsonism is the most frequent symptom."
+        },
+        {
+          "src": "S3",
+          "quote": "With regard to psychiatric disturbance, depression is the most commonly seen symptom, followed by psychosis and anxiety."
+        },
+        {
+          "src": "S3",
+          "quote": "Although patients with PFBC always exhibit brain calcification, nearly one-third of cases remain clinically asymptomatic."
+        },
+        {
+          "src": "S3",
+          "quote": "In contrast, PDGFRB has the lowest clinical penetrance (46%)."
+        }
+      ]
+    },
+    {
+      "text": "A scan of the brain is needed to confirm PFBC. A CT scan without dye is the best way to see the calcium build-up. The calcium usually shows up in both basal ganglia, especially the inner part called the globus pallidus. It can also appear in the thalamus, dentate nucleus, and the white matter under the brain's surface. The amount of calcium depends on the gene. Changes in the MYORG or JAM2 genes often cause more widespread calcium than the forms passed down from one parent.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Brain calcification is essential for the diagnosis of PFBC, and the best imaging tool to detect brain calcification is non-contrast computed tomography (CT)."
+        },
+        {
+          "src": "S3",
+          "quote": "The bilateral basal ganglia, especially the internal globus pallidus, are preferentially affected."
+        },
+        {
+          "src": "S3",
+          "quote": "The other commonly involved brain areas include the thalamus, dentate nucleus, and subcortical white matter."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients with biallelic variants in MYORG and JAM2 tend to have more extensive calcified areas than patients with autosomal dominant PFBC genes do."
+        }
+      ]
+    },
+    {
+      "text": "The underlying mechanisms involve disruption of phosphate homeostasis, dysfunction of the neurovascular unit, or mitochondrial impairment. SLC20A2 and XPR1 variants directly impair phosphate transport, while PDGFRB, PDGFB, MYORG, and JAM2 variants affect the integrity of the blood-brain barrier. The calcification process appears to be an active mineralization process rather than simple calcium precipitation, with reactive astrocytes and microglia accumulating around calcified areas.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The function of currently known genes suggests that PFBC could be caused by the dysfunction of the neurovascular unit, the dysregulation of phosphate homeostasis, or mitochondrial dysfunction."
+        },
+        {
+          "src": "S4",
+          "quote": "Mutations in SLC20A2 and XPR1 directly impair the Pi transport capacity of cerebral cells."
+        },
+        {
+          "src": "S4",
+          "quote": "Mutations in PDGFRB , PDGFB , MYORG , and JAM2 impair the integrity of the BBB and/or BCB, leading to blood Pi leakage into the brain"
+        },
+        {
+          "src": "S3",
+          "quote": "these findings suggest that the formation of calcification in PFBC may be a mineralization process rather than primary precipitation of calcium-phosphate products."
+        },
+        {
+          "src": "S3",
+          "quote": "Moreover, the accumulation of reactive astrocytes and microglia around calcified area has been reported in both a PFBC patient and PDGFB ret/ret mice."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no disease-modifying therapy for PFBC. Treatment is mainly symptomatic, using medications such as antipsychotics, anticonvulsants, antidepressants, and antiparkinsonism drugs. Bisphosphonates have been reported to potentially stabilize the natural course in a small case series, but this needs confirmation in larger trials. A phase 2 trial of etidronate is currently recruiting.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Currently, there is no disease-modifying therapy for PFBC to reduce brain calcification or prevent its progression, and the treatment is mainly symptomatic."
+        },
+        {
+          "src": "S4",
+          "quote": "Currently, the clinical treatment of PFBC patients is mainly symptomatic-oriented."
+        },
+        {
+          "src": "S4",
+          "quote": "Due to the large clinical heterogeneity of PFBC symptoms, different medications are used, including antipsychotics, anticonvulsants, antidepressants, mood stabilizers, antiparkinsonism-directed and anti-incontinence-directed medications, analgesics, and benzodiazepines."
+        },
+        {
+          "src": "S3",
+          "quote": "In one case series, biphosphonates, which modify the bone resorption and formation cycle, was shown to potentially stabilize the natural course of PFBC and showed symptomatic improvement among some younger patients."
+        },
+        {
+          "src": "S18",
+          "quote": "Status: RECRUITING. Phase: PHASE2. Tests: Etidronate, Placebo."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although PFBC can be found in all age groups, the onset usually occur between 40 and 60 years."
+        }
+      ],
+      "value": "40 to 60 years"
+    },
+    {
+      "text": "Most common movement disorder",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Various types of movement disorders, including parkinsonism, tremors, dystonia, chorea, myoclonus, tics, and ataxia, have been reported, of which parkinsonism is the most frequent symptom."
+        }
+      ],
+      "value": "Parkinsonism"
+    },
+    {
+      "text": "Proportion of people with a gene change who have no symptoms",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although patients with PFBC always exhibit brain calcification, nearly one-third of cases remain clinically asymptomatic."
+        }
+      ],
+      "value": "Nearly one-third"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in one of the known genes affects how the brain handles phosphate or how the blood vessels in the brain work.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The function of currently known genes suggests that PFBC could be caused by the dysfunction of the neurovascular unit, the dysregulation of phosphate homeostasis, or mitochondrial dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a build-up of phosphate in the fluid around the brain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The Pi levels in the cerebrospinal fluid (CSF) from PFBC patients are known to be an overall increase compared with controls, implying that impairment of cerebral Pi homeostasis is a major factor in brain calcification."
+        }
+      ]
+    },
+    {
+      "text": "The extra phosphate may combine with calcium to form hydroxyapatite.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "increased Pi levels may contribute to combination with Ca 2+ to form hydroxyapatite."
+        }
+      ]
+    },
+    {
+      "text": "These deposits can affect the areas of the brain they are in, leading to movement, thinking, or mood problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The clinical presentations of PFBC are quite diverse, with movement disorders, cognitive deficits, and psychiatric disturbances being most common ones."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can be found in all age groups, but symptoms usually begin between 40 and 60 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although PFBC can be found in all age groups, the onset usually occur between 40 and 60 years."
+        }
+      ],
+      "age": "40 to 60 years",
+      "title": "Typical onset"
+    },
+    {
+      "text": "People with changes in the PDGFB gene seem to start showing symptoms at a younger age than people with changes in the SLC20A2, XPR1, or MYORG genes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The age at onset among patients with PDGFB variants seems to be lower than that of those with SLC20A2 , XPR1 , and MYORG variants."
+        }
+      ],
+      "age": "Variable",
+      "title": "Gene-specific onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Calcium deposits form in the basal ganglia, thalamus, cerebellum, and white matter. This can cause movement problems such as parkinsonism, tremor, and dystonia; thinking problems such as memory loss and dementia; and mood problems such as depression and psychosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The bilateral basal ganglia, especially the internal globus pallidus, are preferentially affected."
+        },
+        {
+          "src": "S3",
+          "quote": "The other commonly involved brain areas include the thalamus, dentate nucleus, and subcortical white matter."
+        },
+        {
+          "src": "S3",
+          "quote": "The clinical presentations of PFBC are quite diverse, with movement disorders, cognitive deficits, and psychiatric disturbances being most common ones."
+        },
+        {
+          "src": "S3",
+          "quote": "Various types of movement disorders, including parkinsonism, tremors, dystonia, chorea, myoclonus, tics, and ataxia, have been reported, of which parkinsonism is the most frequent symptom."
+        },
+        {
+          "src": "S3",
+          "quote": "The cognitive deficits range from mild cognitive decline to dementia with frontal subcortical dysfunction, and memory and executive functions are the most commonly affected domains."
+        },
+        {
+          "src": "S3",
+          "quote": "With regard to psychiatric disturbance, depression is the most commonly seen symptom, followed by psychosis and anxiety."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on brain calcification seen on imaging, along with progressive neurological symptoms, exclusion of other causes of calcification, and a positive family history. However, not all patients have symptoms or a family history, so the current criteria may miss some cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of PFBC is based on the presence of all four of the following criteria: Progressive neurological dysfunction, usually including movement and neuropsychiatric manifestations; The bilateral calcification of basal ganglia according to neuroimaging, with or without the involvement of other brain regions; The exclusion of other causes of calcification, such as metabolic problems, mitochondrial diseases, infectious, toxic, or traumatic causes; A positive family history of PFBC."
+        },
+        {
+          "src": "S3",
+          "quote": "the current diagnostic criteria may be suboptimal and may miss asymptomatic or non-familial cases."
+        }
+      ]
+    },
+    {
+      "text": "About half of people with PFBC do not have a harmful change in the seven genes we know about. This suggests the condition has a wider range of genetic causes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At present, around 50% of patients with PFBC do not have a pathogenic variant in the seven currently known genes, which indicates a more diverse genetic heterogeneity."
+        }
+      ]
+    },
+    {
+      "text": "Age-related calcification in the basal ganglia is common in older people and can be mistaken for this condition. A visual grading system called the total calcification score can help distinguish pathological from normal age-related calcification.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The calcification of the basal ganglia has also been identified in about 0.3–20% of individuals, especially among elderly people."
+        },
+        {
+          "src": "S3",
+          "quote": "Usually, age-related physiological calcification is not associated with clinical symptoms or a family history, and it may be misdiagnosed as PFBC."
+        },
+        {
+          "src": "S3",
+          "quote": "Nicolas et al. developed a visual grading system based on CT scans, called the total calcification score (TCS)."
+        },
+        {
+          "src": "S3",
+          "quote": "To differentiate pathological basal ganglion calcification from frequently seen physiological calcification in normal aging, Nicolas et al. developed a visual grading system based on CT scans, called the total calcification score (TCS)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is common in older people and is usually not associated with symptoms or a family history. It can be distinguished using the total calcification score, which uses age-specific thresholds.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The calcification of the basal ganglia has also been identified in about 0.3–20% of individuals, especially among elderly people."
+        },
+        {
+          "src": "S3",
+          "quote": "Usually, age-related physiological calcification is not associated with clinical symptoms or a family history, and it may be misdiagnosed as PFBC."
+        },
+        {
+          "src": "S3",
+          "quote": "Age-specific thresholds were determined according to the value of the 99th percentile of the TCS in different age categories among controls."
+        }
+      ],
+      "name": "Age-related basal ganglia calcification"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Antipsychotics, anticonvulsants, antidepressants, mood stabilizers, antiparkinsonism drugs, and other medications are used to manage specific symptoms. Only a few patients have shown improved control of symptoms, and there is no effect on brain calcification. The risk of symptom relapse is high.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Due to the large clinical heterogeneity of PFBC symptoms, different medications are used, including antipsychotics, anticonvulsants, antidepressants, mood stabilizers, antiparkinsonism-directed and anti-incontinence-directed medications, analgesics, and benzodiazepines."
+        },
+        {
+          "src": "S4",
+          "quote": "However, only a few patients have shown improved control of their symptoms"
+        },
+        {
+          "src": "S4",
+          "quote": "no positive effect on brain calcification has been shown; moreover, the risk of symptom relapse is high."
+        }
+      ],
+      "name": "Symptomatic medications",
+      "use": "Management of movement, mood, and other symptoms",
+      "watch": "Limited benefit; high risk of relapse; no effect on calcification",
+      "standing": "In use"
+    },
+    {
+      "text": "A phase 2 trial of etidronate is currently recruiting to investigate its effectiveness in treating ectopic calcification in Fahr's disease.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Status: RECRUITING. Phase: PHASE2. Tests: Etidronate, Placebo."
+        },
+        {
+          "src": "S18",
+          "quote": "Treatment of Ectopic Calcification in Fahr's Disease or Syndrome."
+        }
+      ],
+      "name": "Etidronate (trial)",
+      "use": "Treatment of ectopic calcification",
+      "watch": "Trial in progress; results not yet available",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can be inherited in an autosomal dominant pattern (one copy of a changed gene is enough) or an autosomal recessive pattern (two copies are needed). The chance for a child depends on which pattern applies and which genes are involved.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "Heterozygous variants in SLC20A2 , PDGFRB , PDGFB , and XPR1 are responsible for autosomal dominant PFBC, while biallelic changes in MYORG , JAM2 , and CMPK2 are associated with autosomal recessive forms of the disease."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Symptomatic patients have an increased risk of dependence in activities of daily living and impaired quality of life.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Symptomatic patients have an increased risk for dependence in activities of daily living and impaired quality of life."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Prevalence estimates",
+      "a": {
+        "text": "One estimate puts the prevalence at 2.1 per 1000 people.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "The prevalence of PFBC is estimated to be 2.1–6.6 per 1000 persons, although it may be underestimated due to incomplete clinical penetrance and heterogenous presentations."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another study extrapolated a minimal prevalence of 6.6 per 1000, suggesting the condition is more common than previously thought.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "we extrapolated an overall minimal prevalence of PFBC of 6.6 per 1,000, much higher than previously reported (2.1 per 1000)."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Role of pericytes and blood-brain barrier",
+      "a": {
+        "text": "One idea is that changes in the genes PDGFRB, PDGFB, MYORG, and JAM2 weaken the blood-brain barrier and the blood-cerebrospinal fluid barrier. This can let phosphate leak from the blood into the brain.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Mutations in PDGFRB , PDGFB , MYORG , and JAM2 impair the integrity of the BBB and/or BCB, leading to blood Pi leakage into the brain"
+          }
+        ]
+      },
+      "b": {
+        "text": "Another study found that in one mouse model, pericyte coverage was normal and there was no increased permeability, suggesting these are not the causal triggers.",
+        "evidence": [
+          {
+            "src": "S14",
+            "quote": "we found that Slc20a2 -/- mice have a normal pericyte coverage and no overtly increased permeability. Thus, lack of pericytes and increase in permeability of the blood-brain barrier are likely not the causal triggers for PFBC pathogenesis."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What gene change was found, and what does it mean for my symptoms?",
+        "How likely is it that my symptoms are caused by this condition rather than something else?",
+        "Should my family members be tested?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What symptoms can be treated, and what can we expect from treatment?",
+        "Are there any clinical trials I could take part in?",
+        "How will we know if treatment is working?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "How often should I have brain scans and check-ups?",
+        "What changes should I watch for that mean I should contact the team?",
+        "What support is available for me and my family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Around 50% of patients do not have a pathogenic variant in these genes, so further genetic causes remain to be identified.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Nevertheless, around 50% of patients with PFBC do not have pathogenic variants in these genes, and further PFBC-associated genes are waiting to be identified."
+        }
+      ]
+    },
+    {
+      "text": "The exact mechanism by which neurovascular unit dysfunction leads to brain calcification is not fully understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, the exact mechanism of how NVU dysfunction causes brain calcification remains to be elucidated."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet clear whether new MRI techniques can replace CT as the first-line diagnostic tool.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, whether these new MRI technologies can replace CT as the first line diagnosis of PFBC remains to be thoroughly investigated."
+        }
+      ]
+    }
+  ]
+}

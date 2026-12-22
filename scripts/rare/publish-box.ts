@@ -11,6 +11,7 @@
 import { readdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import { tidy } from "./tidy";
+import { writeGeneratedIndex } from "./list";
 
 const ROOT = join(__dirname, "..", "..");
 const i = process.argv.indexOf("--from");
@@ -30,14 +31,6 @@ for (const f of readdirSync(FROM).filter((x) => x.endsWith(".json")).sort()) {
   added++;
 }
 
-const files = readdirSync(GEN).filter((f) => f.endsWith(".json")).sort();
-const name = (f: string) => f.replace(/\.json$/, "").replace(/-(\w)/g, (_, c: string) => c.toUpperCase()).replace(/^(\d)/, "_$1");
-writeFileSync(join(GEN, "index.ts"), [
-  "/** Every page the pipeline has written. Rewritten by scripts/rare/batch.ts; nothing appears until it is listed here. */",
-  'import type { Generated } from "../generated";',
-  ...files.map((f) => `import ${name(f)} from "./${f}";`),
-  "",
-  `export const GENERATED: Generated[] = [${files.map(name).join(", ")}];`,
-  "",
-].join("\n"));
+writeGeneratedIndex(GEN);
+const files = readdirSync(GEN).filter((f) => f.endsWith(".json"));
 console.log(`published ${added} open-model pages; ${kept} already published from the Claude-checked run left as they were; ${refused} held; ${files.length} pages listed`);

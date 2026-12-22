@@ -1,0 +1,476 @@
+{
+  "orpha": "195",
+  "slug": "cat-eye-syndrome",
+  "name": "Cat-eye syndrome",
+  "synonyms": [
+    "CES"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:195",
+      "url": "https://www.orpha.net/en/disease/detail/195",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "AlSubaihin 2018: Müllerian Agenesis in Cat Eye Syndrome and 22q11 Chromosome Abnormalities: A Case Report and Literature Review",
+      "url": "https://doi.org/10.1016/j.jpag.2017.09.004",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Xu 2024: Clinical and molecular cytogenetic findings of cat eye syndrome and a 2-year-old patient with congenital aural atresia and hearing loss",
+      "url": "https://doi.org/10.1186/s12887-024-05136-9",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Jedraszak 2024: Cat eye syndrome: Clinical, cytogenetics and familial findings in a large cohort of 43 patients highlighting the importance of congenital heart disease and inherited cases",
+      "url": "https://doi.org/10.1002/ajmg.a.63476",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Cat-eye syndrome is a rare genetic condition caused by an extra piece of chromosome 22. It can affect the eyes, ears, heart, kidneys, and development, with symptoms varying widely from person to person.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Cat eye syndrome (CES) is a rare congenital disease frequently caused by a partial tetrasomy of the proximal long (q) arm of chromosome 22, due to a small supernumerary marker chromosome (sSMC)."
+      },
+      {
+        "src": "S5",
+        "quote": "Cat Eye Syndrome (CES) is a rare genetic disease caused by the presence of a small supernumerary marker chromosome derived from chromosome 22, which results in a partial tetrasomy of 22p-22q11.21."
+      },
+      {
+        "src": "S1",
+        "quote": "Chorioretinal coloboma: Frequent (79-30%). Iris coloboma: Frequent (79-30%)."
+      },
+      {
+        "src": "S3",
+        "quote": "The ear anomalies are the most frequent features in CES patients (89%) and hearing loss was present in 36% of CES patients."
+      },
+      {
+        "src": "S5",
+        "quote": "cardiac anomalies are one of the major signs of CES (51% of cases), and high frequency of intellectual disability (47%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Hydronephrosis: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cat-eye syndrome is a rare genetic condition caused by an extra piece of chromosome 22, known as a small supernumerary marker chromosome. This leads to a partial tetrasomy, meaning there are four copies of a small section of the chromosome instead of the usual two. The condition is highly variable, and the classic triad of iris coloboma, anal atresia, and preauricular tags or pits is present in only a minority of cases.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cat Eye Syndrome (CES) is a rare genetic disease caused by the presence of a small supernumerary marker chromosome derived from chromosome 22, which results in a partial tetrasomy of 22p-22q11.21."
+        },
+        {
+          "src": "S5",
+          "quote": "We highlight that the clinical triad represents no more than 50% of cases. However, only 16% of CES patients presented with the three signs of the triad and 9% not present any of these three signs."
+        }
+      ]
+    },
+    {
+      "text": "A large cohort study found that cardiac anomalies are a major feature, occurring in 51% of cases. Intellectual disability was also frequent, affecting 47% of patients. Other common findings included ocular motility defects, abdominal malformations, and genitourinary tract defects. The study also highlighted a high prevalence of mosaic cases and parental transmission of the marker chromosome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "cardiac anomalies are one of the major signs of CES (51% of cases), and high frequency of intellectual disability (47%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Ocular motility defects (45%), abdominal malformations (44%), ophthalmologic malformations (35%), and genitourinary tract defects (32%) are other frequent clinical features."
+        },
+        {
+          "src": "S5",
+          "quote": "we highlight the high prevalence of mosaic cases (40%) and the unexpectedly high prevalence of parental transmission of sSMC (23%)."
+        }
+      ]
+    },
+    {
+      "text": "Ear anomalies are the most frequent features in CES patients, occurring in 89% of cases, with hearing loss present in 36%. The condition can also involve the reproductive system, with rare cases of Müllerian agenesis reported in girls. The cause of the wide phenotypic variability remains unknown.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The ear anomalies are the most frequent features in CES patients (89%) and hearing loss was present in 36% of CES patients."
+        },
+        {
+          "src": "S2",
+          "quote": "Müllerian aplasia/hypoplasia might represent a rare feature in CES and should be considered in the investigation of young girls with this syndrome."
+        },
+        {
+          "src": "S3",
+          "quote": "Despite the progress of molecular cytogenetic technology, the cause of phenotypic variability and the genotype-phenotype correlations remain unknown."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Cardiac anomalies are a major sign, found in 51% of a cohort of 43 patients.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We report a cohort of 43 CES cases."
+        },
+        {
+          "src": "S5",
+          "quote": "cardiac anomalies are one of the major signs of CES (51% of cases), and high frequency of intellectual disability (47%)."
+        }
+      ],
+      "value": "51%"
+    },
+    {
+      "text": "The classic triad of iris coloboma, anal atresia, and preauricular tags or pits is present in only 16% of patients.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "only 16% of CES patients presented with the three signs of the triad and 9% not present any of these three signs."
+        }
+      ],
+      "value": "16%"
+    },
+    {
+      "text": "Parental transmission of the marker chromosome was found in 23% of cases, often with mild or absent features in the parent.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the unexpectedly high prevalence of parental transmission of sSMC (23%). Most often, the transmitting parent has mild or absent features and carries the mosaic marker at a very low rate (<10%)."
+        }
+      ],
+      "value": "23%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "An extra piece of chromosome 22, called a small supernumerary marker chromosome, is present in the cells.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cat Eye Syndrome (CES) is a rare genetic disease caused by the presence of a small supernumerary marker chromosome derived from chromosome 22, which results in a partial tetrasomy of 22p-22q11.21."
+        }
+      ]
+    },
+    {
+      "text": "This causes a partial tetrasomy, meaning four copies of a small section of chromosome 22 instead of the usual two.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cat eye syndrome (CES) is a rare congenital disease frequently caused by a partial tetrasomy of the proximal long (q) arm of chromosome 22, due to a small supernumerary marker chromosome (sSMC)."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a wide range of possible features, including eye, ear, heart, kidney, and developmental differences.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "cardiac anomalies are one of the major signs of CES (51% of cases), and high frequency of intellectual disability (47%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Chorioretinal coloboma: Frequent (79-30%). Iris coloboma: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "The ear anomalies are the most frequent features in CES patients (89%) and hearing loss was present in 36% of CES patients."
+        },
+        {
+          "src": "S1",
+          "quote": "Hydronephrosis: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present from before birth, with signs often detected antenatally or in the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Antenatal, Neonatal",
+      "title": "Before and at birth"
+    },
+    {
+      "text": "In one reported case, primary amenorrhea due to Müllerian agenesis was not apparent until adolescence.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A 16-year-old girl presented with bilateral colobomata, primary amenorrhea, and absence of the uterus and upper vagina on pelvic magnetic resonance imaging."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "Iris coloboma, chorioretinal coloboma, and ocular motility defects can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Chorioretinal coloboma: Frequent (79-30%). Iris coloboma: Frequent (79-30%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Ocular motility defects (45%), abdominal malformations (44%), ophthalmologic malformations (35%)"
+        }
+      ],
+      "part": "Eye",
+      "name": "Eyes"
+    },
+    {
+      "text": "Ear anomalies are the most frequent features, and hearing loss is present in a third of patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The ear anomalies are the most frequent features in CES patients (89%) and hearing loss was present in 36% of CES patients."
+        }
+      ],
+      "part": "Ear",
+      "name": "Ears"
+    },
+    {
+      "text": "Cardiac anomalies are a major sign, found in over half of patients in a large cohort.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "cardiac anomalies are one of the major signs of CES (51% of cases)"
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Kidney and urinary tract: Hydronephrosis, renal hypoplasia, and abnormal kidney location can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hydronephrosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Renal hypoplasia/aplasia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal localization of kidney: Frequent (79-30%)."
+        }
+      ],
+      "part": "Kidney",
+      "name": "Kidneys and urinary tract"
+    },
+    {
+      "text": "Abnormalities of the genital system can occur, including rare cases of Müllerian agenesis in girls.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the genital system: Occasional (29-5%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Müllerian aplasia/hypoplasia might represent a rare feature in CES and should be considered in the investigation of young girls with this syndrome."
+        }
+      ],
+      "part": "Genital system",
+      "name": "Genital system"
+    },
+    {
+      "text": "Mild intellectual disability is frequent, and hypotonia can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, mild: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S5",
+          "quote": "high frequency of intellectual disability (47%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain and development"
+    },
+    {
+      "text": "Preauricular skin tags or pits, hypertelorism, and downslanted palpebral fissures are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Preauricular skin tag: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Preauricular pit: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertelorism: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Downslanted palpebral fissures: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skin and face",
+      "name": "Skin and face"
+    },
+    {
+      "text": "Anal atresia is a very frequent feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Anal atresia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Gut",
+      "name": "Gut"
+    },
+    {
+      "text": "Abnormal rib morphology and hip dysplasia can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal rib morphology: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hip dysplasia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skeleton",
+      "name": "Skeleton"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors can find the extra copy of the 22q11.21 area using genetic tests. These tests include FISH, MLPA, or array-CGH.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We conducted an international retrospective study of patients carrying genomic gain in the 22q11.21 chromosomal region upstream from LCR22-A identified using FISH, MLPA, and/or array-CGH."
+        }
+      ]
+    },
+    {
+      "text": "We suggest using whole exome sequencing to check for other genetic causes of the child’s symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We recommend performing WES to rule out the involvement of other genetic factors in the patient's phenotype."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition can be inherited from a parent who carries the marker chromosome, often with mild or absent features. Parental transmission was found in 23% of cases in a cohort of 43 patients.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We report a cohort of 43 CES cases."
+        },
+        {
+          "src": "S5",
+          "quote": "the unexpectedly high prevalence of parental transmission of sSMC (23%). Most often, the transmitting parent has mild or absent features and carries the mosaic marker at a very low rate (<10%)."
+        }
+      ],
+      "q": "Can it be inherited?"
+    },
+    {
+      "text": "Genetic counseling and recurrence risk assessment are recommended for families.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "our findings also highlight the need for genetic counseling and recurrence risk assessment."
+        },
+        {
+          "src": "S5",
+          "quote": "These findings draw attention to the need for genetic counseling and the risk of recurrence."
+        }
+      ],
+      "q": "What is the risk for future children?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Müllerian aplasia or hypoplasia might be a rare feature to consider in the investigation of young girls with the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Müllerian aplasia/hypoplasia might represent a rare feature in CES and should be considered in the investigation of young girls with this syndrome."
+        }
+      ],
+      "title": "Pregnancy and reproduction"
+    },
+    {
+      "text": "Hearing loss is present in 36% of patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "hearing loss was present in 36% of CES patients."
+        }
+      ],
+      "title": "Hearing"
+    },
+    {
+      "text": "Intellectual disability is frequent, affecting 47% of patients.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "high frequency of intellectual disability (47%)."
+        }
+      ],
+      "title": "Development and education"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific genetic change caused the condition in my child?",
+        "What tests are needed to check the heart, kidneys, and other organs?",
+        "What is the chance of this happening again in another child?"
+      ]
+    },
+    {
+      "when": "Ongoing care",
+      "qs": [
+        "How often should my child's hearing and vision be checked?",
+        "What kind of support is available for development and learning?",
+        "Are there any specific health risks we should watch for as my child grows?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Should other family members have genetic testing?",
+        "What does the genetic counseling mean for our family's future?",
+        "Where can we find support groups or other families with this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The cause of the phenotypic variability and the genotype-phenotype correlations remain unknown.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite the progress of molecular cytogenetic technology, the cause of phenotypic variability and the genotype-phenotype correlations remain unknown."
+        }
+      ]
+    }
+  ]
+}

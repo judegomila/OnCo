@@ -1,0 +1,448 @@
+{
+  "orpha": "2924",
+  "slug": "isolated-polycystic-liver-disease",
+  "name": "Isolated polycystic liver disease",
+  "synonyms": [
+    "ADPCLD",
+    "Autosomal dominant polycystic liver disease",
+    "PCLD"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2924",
+      "url": "https://www.orpha.net/en/disease/detail/2924",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Yu 2022: Molecular Mechanisms of Isolated Polycystic Liver Diseases",
+      "url": "https://doi.org/10.3389/fgene.2022.846877",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "van 2011: Excellent survival after liver transplantation for isolated polycystic liver disease: an European Liver Transplant Registry study",
+      "url": "https://doi.org/10.1111/j.1432-2277.2011.01360.x",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "NCT04111692: A Prospective Observational Study of Foam Sclerotherapy .",
+      "url": "https://clinicaltrials.gov/study/NCT04111692",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Isolated polycystic liver disease is a rare autosomal dominant disorder. It usually appears in adulthood.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adult."
+      },
+      {
+        "src": "S2",
+        "quote": "Polycystic liver disease (PLD) is a rare autosomal dominant disorder including two genetically and clinically distinct forms: autosomal dominant polycystic kidney disease (ADPKD) and isolated polycystic liver disease (PCLD)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Isolated polycystic liver disease (PCLD) is a rare autosomal dominant disorder characterised by the development of multiple cysts in the liver. Unlike autosomal dominant polycystic kidney disease (ADPKD), PCLD predominantly affects the liver, with kidney cysts being mild or absent. Candidate genes include PRKCSH, SEC63, ALG8, and LRP5, with newer candidate genes including GANAB, SEC61B, and ALR9 also reported.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Polycystic liver disease (PLD) is a rare autosomal dominant disorder including two genetically and clinically distinct forms: autosomal dominant polycystic kidney disease (ADPKD) and isolated polycystic liver disease (PCLD)."
+        },
+        {
+          "src": "S2",
+          "quote": "The main manifestation of ADPKD is kidney cysts, while PCLD has predominantly liver presentations with mild or absent kidney cysts."
+        },
+        {
+          "src": "S2",
+          "quote": "Over the past decade, PRKCSH , SEC63 , ALG8 , and LRP5 have been candidate genes of PCLD."
+        },
+        {
+          "src": "S2",
+          "quote": "Recently, more candidate genes such as GANAB , SEC61B , and ALR9 were also reported in PCLD patients."
+        }
+      ]
+    },
+    {
+      "text": "The most common signs are hepatomegaly (enlarged liver), abdominal distention, and the presence of the polycystic liver itself, all occurring in 80-99% of cases. Frequent symptoms include multiple renal cysts and early satiety (feeling full quickly), seen in 30-79% of patients. Occasional findings include jaundice, abnormal heart valve morphology, pancreatic abnormalities, gastroesophageal reflux, abdominal pain, respiratory issues, and gastrointestinal hemorrhage, each occurring in 5-29% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Hepatomegaly: Very frequent (99-80%). Abdominal distention: Very frequent (99-80%). Polycystic liver disease: Very frequent (99-80%). Multiple renal cysts: Frequent (79-30%). Early satiety: Frequent (79-30%). Jaundice: Occasional (29-5%). Abnormal heart valve morphology: Occasional (29-5%). Abnormality of the pancreas: Occasional (29-5%). Gastroesophageal reflux: Occasional (29-5%). Abdominal pain: Occasional (29-5%). Abnormality of the respiratory system: Occasional (29-5%). Respiratory insufficiency: Occasional (29-5%). Dyspnea: Occasional (29-5%). Gastrointestinal hemorrhage: Occasional (29-5%). Dilatation: Occasional (29-5%). Elevated circulating alkaline phosphatase concentration: Occasional (29-5%). Back pain: Occasional (29-5%). Increased total bilirubin: Occasional (29-5%). Dilatation of the cerebral artery: Occasional (29-5%). Feeding difficulties in infancy: Occasional (29-5%). Pedal edema: Occasional (29-5%). Elevated gamma-glutamyltransferase level: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "In end-stage isolated polycystic liver disease, people can have disabling symptoms because of very large liver volumes. A European Liver Transplant Registry study found that severe abdominal pain was the most prominent symptom (75%), while portal hypertension was the most common complication (35%). Liver transplantation is the only curative option.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients with end-stage isolated polycystic liver disease (PCLD) suffer from incapacitating symptoms because of very large liver volumes."
+        },
+        {
+          "src": "S3",
+          "quote": "Liver transplantation (LT) is the only curative option."
+        },
+        {
+          "src": "S3",
+          "quote": "Severe abdominal pain (75%) was the most prominent symptom, while portal hypertension (35%) was the most common complication in PCLD."
+        }
+      ]
+    },
+    {
+      "text": "The point prevalence in Europe is estimated at 1-9 per 100,000 people. Age of onset is typically in adulthood. Inheritance is autosomal dominant.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 100 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Most common sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Enlarged liver in 80-99%"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Only curative treatment",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Liver transplantation (LT) is the only curative option."
+        }
+      ],
+      "value": "Liver transplant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in one of the candidate genes for isolated polycystic liver disease (such as PRKCSH, SEC63, ALG8, or LRP5) is passed from a parent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Over the past decade, PRKCSH , SEC63 , ALG8 , and LRP5 have been candidate genes of PCLD."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        }
+      ]
+    },
+    {
+      "text": "Many cysts develop in the liver tissue.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "PCLD has predominantly liver presentations with mild or absent kidney cysts."
+        }
+      ]
+    },
+    {
+      "text": "The liver enlarges (hepatomegaly) and abdominal distention occurs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Very frequent (99-80%). Abdominal distention: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "This leads to symptoms such as feeling full quickly (early satiety), abdominal distention, and severe abdominal pain.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Early satiety: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abdominal distention: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Severe abdominal pain (75%) was the most prominent symptom, while portal hypertension (35%) was the most common complication in PCLD."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy: Feeding difficulties can occasionally occur (5-29% of cases), though the condition is usually not diagnosed until adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Feeding difficulties"
+    },
+    {
+      "text": "Adulthood: This is the typical age of onset. Symptoms such as enlarged liver, abdominal distention, and early satiety become apparent as cysts grow.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abdominal distention: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Early satiety: Frequent (79-30%)."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Typical onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Multiple cysts cause the liver to enlarge (hepatomegaly in 80-99% of cases). In end-stage disease, very large liver volumes can cause incapacitating symptoms. Portal hypertension (high blood pressure in the liver's blood vessels) occurs in 35% of transplant patients studied.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients with end-stage isolated polycystic liver disease (PCLD) suffer from incapacitating symptoms because of very large liver volumes."
+        },
+        {
+          "src": "S3",
+          "quote": "portal hypertension (35%) was the most common complication in PCLD."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver enlargement and pressure"
+    },
+    {
+      "text": "Abdominal distention (swelling) is very frequent (80-99%). Severe abdominal pain was the most prominent symptom in 75% of patients in a transplant study. Early satiety (feeling full quickly) is frequent (30-79%).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abdominal distention: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Severe abdominal pain (75%) was the most prominent symptom"
+        },
+        {
+          "src": "S1",
+          "quote": "Early satiety: Frequent (79-30%)."
+        }
+      ],
+      "part": "Abdomen",
+      "name": "Bloating and pain"
+    },
+    {
+      "text": "Multiple renal cysts are frequent (30-79%), but kidney involvement is typically mild or absent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Multiple renal cysts: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "PCLD has predominantly liver presentations with mild or absent kidney cysts."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Mild kidney cysts"
+    },
+    {
+      "text": "Respiratory system: Abnormalities of the respiratory system, respiratory insufficiency, and dyspnea (shortness of breath) are occasional (5-29% of cases).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the respiratory system: Occasional (29-5%). Respiratory insufficiency: Occasional (29-5%). Dyspnea: Occasional (29-5%)."
+        }
+      ],
+      "part": "Lungs and breathing",
+      "name": "Breathing difficulties"
+    },
+    {
+      "text": "Abnormal heart valve morphology is occasional (5-29% of cases).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal heart valve morphology: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart valve changes"
+    },
+    {
+      "text": "Abnormality of the pancreas is occasional (5-29% of cases).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the pancreas: Occasional (29-5%)."
+        }
+      ],
+      "part": "Pancreas",
+      "name": "Pancreas changes"
+    },
+    {
+      "text": "Gastroesophageal reflux and gastrointestinal hemorrhage are occasional (5-29% of cases). Jaundice (yellowing of skin and eyes) is also occasional (5-29%).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gastroesophageal reflux: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gastrointestinal hemorrhage: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Jaundice: Occasional (29-5%)."
+        }
+      ],
+      "part": "Digestive tract",
+      "name": "Reflex, bleeding, and jaundice"
+    },
+    {
+      "text": "Dilatation of the cerebral artery (widening of brain arteries) is occasional (5-29% of cases).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dilatation of the cerebral artery: Occasional (29-5%)."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Brain artery widening"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [
+    {
+      "text": "Autosomal dominant polycystic kidney disease (ADPKD) is a distinct form of polycystic liver disease. ADPKD mainly affects the kidneys, while isolated polycystic liver disease predominantly affects the liver with mild or absent kidney cysts.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Polycystic liver disease (PLD) is a rare autosomal dominant disorder including two genetically and clinically distinct forms: autosomal dominant polycystic kidney disease (ADPKD) and isolated polycystic liver disease (PCLD)."
+        },
+        {
+          "src": "S2",
+          "quote": "The main manifestation of ADPKD is kidney cysts, while PCLD has predominantly liver presentations with mild or absent kidney cysts."
+        }
+      ],
+      "name": "Autosomal dominant polycystic kidney disease"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Liver transplantation is the only curative option for isolated polycystic liver disease. In a study, 1-year patient survival was 94.8% and 5-year patient survival was 92.3%. The procedure can be technically difficult due to adhesions from prior therapy, which occurred in 17% of patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Liver transplantation (LT) is the only curative option."
+        },
+        {
+          "src": "S3",
+          "quote": "The 1- and 5-year graft survival rate was 94.3% and 87.5%, while patient survival rate was 94.8% and 92.3%, respectively."
+        },
+        {
+          "src": "S3",
+          "quote": "The explantation of the polycystic liver was extremely difficult in 38% of patients, because of presence of adhesions from prior therapy (17%)."
+        }
+      ],
+      "name": "Liver transplantation",
+      "use": "Isolated polycystic liver disease",
+      "watch": "Surgery can be very difficult due to adhesions from previous treatments",
+      "standing": "In use"
+    },
+    {
+      "text": "Foam sclerotherapy is being studied in a prospective observational trial to see if it can improve quality of life and reduce the size of large cysts in the liver or kidneys. The study is recruiting patients with autosomal dominant polycystic kidney disease or autosomal dominant polycystic liver disease, with follow-up of up to 12 months.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "An observational prospective study to determine the impact of foam sclerotherapy of large, dominant kidney/liver cysts on quality of life outcomes and kidney/liver cyst volumes at up to 12 months of follow-up in patients with autosomal dominant polycystic kidney disease (ADPKD) and autosomal dominant polycystic liver disease (ADPLD)."
+        }
+      ],
+      "name": "Foam sclerotherapy",
+      "use": "Large, dominant cysts in the liver or kidneys",
+      "watch": "Still being studied; results not yet available",
+      "standing": "In trials"
+    }
+  ],
+  "family": [],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Which genes were tested, and what did the results show?",
+        "How often should I have scans to check the size of my liver and cysts?",
+        "What symptoms should make me contact the team urgently?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the risks and benefits of liver transplantation for my case?",
+        "Are there any clinical trials I could join, such as the foam sclerotherapy study?",
+        "How will my treatment affect my daily life and work?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Should my children or other relatives have genetic testing?",
+        "What is the chance of my child inheriting the condition?",
+        "Are there support groups or resources for families living with this condition?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

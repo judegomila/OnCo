@@ -1,0 +1,485 @@
+{
+  "orpha": "2004",
+  "slug": "laryngotracheoesophageal-cleft",
+  "name": "Laryngotracheoesophageal cleft",
+  "synonyms": [
+    "LC",
+    "LTEC",
+    "Laryngo-tracheo-esophageal cleft",
+    "Laryngo-tracheo-esophageal diastema"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2004",
+      "url": "https://www.orpha.net/en/disease/detail/2004",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ryan 1991: Laryngotracheoesophageal cleft (type IV): management and repair of lesions beyond the carina",
+      "url": "https://doi.org/10.1016/0022-3468(91)90844-j",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Cotton 1981: Management of laryngotracheoesophageal cleft",
+      "url": "https://doi.org/10.1177/000348948109000424",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Donahoe 1984: Complete laryngotracheoesophageal cleft: management and repair",
+      "url": "https://doi.org/10.1016/s0022-3468(84)80434-0",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Pillsbury 1977: Laryngotracheoesophageal cleft. Diagnosis, management, and presentation of a new diagnostic device",
+      "url": "https://doi.org/10.1001/archotol.1977.00780290071010",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Chitkara 2003: Complete laryngotracheoesophageal cleft: complicated management issues",
+      "url": "https://doi.org/10.1097/00005537-200308000-00010",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Sokou 2024: Laryngotracheoesophageal Cleft Type IV in a Preterm Neonate. A Case Report and Literature Review",
+      "url": "https://doi.org/10.14712/23362936.2024.4",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Sobol 2018: Diagnosis and Management of Laryngotracheoesophageal Cleft",
+      "url": "https://doi.org/10.1016/j.cppeds.2018.01.007",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Laryngotracheoesophageal cleft is a rare birth defect where the airway and food pipe are not fully separated. This gap can let food and stomach fluid enter the lungs.",
+    "evidence": [
+      {
+        "src": "S7",
+        "quote": "an uncommon congenital malformation, resulting from the failure of separation of the trachea and the oesophagus during fetal development"
+      },
+      {
+        "src": "S8",
+        "quote": "Laryngotracheoesophageal cleft (LTEC) is a rare anatomic cause of aspiration in the newborn and infant."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Laryngotracheoesophageal cleft (LTEC) is a rare congenital condition where the trachea and esophagus fail to separate during fetal development. The severity ranges from being virtually asymptomatic throughout life to being incompatible with life.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "an uncommon congenital malformation, resulting from the failure of separation of the trachea and the oesophagus during fetal development"
+        },
+        {
+          "src": "S6",
+          "quote": "They range in severity from being virtually asymptomatic throughout life (type I) to being incompatible with life (type IV)."
+        }
+      ]
+    },
+    {
+      "text": "A key symptom is respiratory distress that worsens during feeding. Definitive diagnosis requires endoscopy, where an endotracheal tube can be used to stent open the cleft edges for clear visualization.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "With respect to early diagnosis, the key symptom is respiratory distress exacerbated by attempts at feeding."
+        },
+        {
+          "src": "S3",
+          "quote": "The definitive diagnosis is made by endoscopy."
+        },
+        {
+          "src": "S3",
+          "quote": "an important maneuver at endoscopy, under general anesthesia, is to pass an endotracheal tube into the larynx."
+        },
+        {
+          "src": "S3",
+          "quote": "The tube stents open the edges of the cleft, which can clearly be seen while performing esophagoscopy, thus confirming the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Management depends on the cleft's depth and the degree of aspiration. Initial care focuses on protecting the airway. Definitive surgical repair is performed once the infant is stable.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Management of LTEC depends upon the clinical presentation, degree of aspiration, and anatomic depth of the cleft."
+        },
+        {
+          "src": "S3",
+          "quote": "Initially the airway should be maintained either by placement of an endotracheal tube or a tracheotomy."
+        },
+        {
+          "src": "S3",
+          "quote": "After the infant's general condition is stabilized, definitive early surgical repair is undertaken."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is hard and needs a team of specialists. Type IV cases should be cared for in a specialist children’s hospital. This is so a team can act quickly. Early repair of a cleft is key. It helps stop long-term lung disease from repeated aspiration.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Treatment is complicated and requires a multi-team approach."
+        },
+        {
+          "src": "S7",
+          "quote": "these neonates should be treated in specialized tertiary pediatric centers for multidisciplinary prompt management, which may improve, the outcome."
+        },
+        {
+          "src": "S2",
+          "quote": "Early cleft repair is essential to prevent the development of chronic lung disease secondary to recurrent aspiration."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Antenatal, Neonatal"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        }
+      ],
+      "value": "Autosomal dominant, Not applicable"
+    },
+    {
+      "text": "Most frequent signs",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cyanosis: Frequent (79-30%). Laryngomalacia: Frequent (79-30%). Abnormality of the voice: Frequent (79-30%). Hoarse cry: Frequent (79-30%). Dyspnea: Frequent (79-30%). Recurrent respiratory infections: Frequent (79-30%). Aspiration: Frequent (79-30%). Stridor: Frequent (79-30%). Cough: Frequent (79-30%). Choking episodes: Frequent (79-30%). Impaired oropharyngeal swallow response: Frequent (79-30%)."
+        }
+      ],
+      "value": "Frequent (30-79%)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During fetal development, the trachea (windpipe) and esophagus (food pipe) fail to separate completely.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "resulting from the failure of separation of the trachea and the oesophagus during fetal development"
+        }
+      ]
+    },
+    {
+      "text": "The severity of the condition ranges from being virtually asymptomatic throughout life to being incompatible with life.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "They range in severity from being virtually asymptomatic throughout life (type I) to being incompatible with life (type IV)."
+        }
+      ]
+    },
+    {
+      "text": "A laryngotracheoesophageal cleft is a rare structural problem that can cause food or fluid to go into the airway in a newborn or baby.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Laryngotracheoesophageal cleft (LTEC) is a rare anatomic cause of aspiration in the newborn and infant."
+        }
+      ]
+    },
+    {
+      "text": "This causes symptoms like coughing, choking, breathing difficulties, and recurrent lung infections.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cough: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Choking episodes: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dyspnea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent respiratory infections: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present from before birth (antenatal) and is usually noticed in the newborn period (neonatal).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Antenatal to Neonatal",
+      "title": "Birth and early infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "The airway (larynx and trachea) is affected by the cleft, leading to breathing problems, stridor, and a hoarse cry.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Laryngeal cleft: Obligate (100%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Stridor: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hoarse cry: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dyspnea: Frequent (79-30%)."
+        }
+      ],
+      "part": "Airway",
+      "name": "Airway"
+    },
+    {
+      "text": "The esophagus is involved in the cleft, which can lead to swallowing difficulties and aspiration.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "an uncommon congenital malformation, resulting from the failure of separation of the trachea and the oesophagus during fetal development"
+        },
+        {
+          "src": "S1",
+          "quote": "Impaired oropharyngeal swallow response: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Aspiration: Frequent (79-30%)."
+        }
+      ],
+      "part": "Esophagus",
+      "name": "Esophagus"
+    },
+    {
+      "text": "The lungs are at risk from recurrent aspiration, which can cause chronic lung disease. Recurrent respiratory infections are also a frequent symptom.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early cleft repair is essential to prevent the development of chronic lung disease secondary to recurrent aspiration."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent respiratory infections: Frequent (79-30%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A key symptom is respiratory distress that worsens with feeding. A cineesophagram (a type of X-ray) may show contrast spilling into the trachea.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "With respect to early diagnosis, the key symptom is respiratory distress exacerbated by attempts at feeding."
+        },
+        {
+          "src": "S3",
+          "quote": "The key diagnostic radiological procedure is a cineesophagram which shows a high spillover of contrast into the trachea on swallowing."
+        }
+      ]
+    },
+    {
+      "text": "Definitive diagnosis is made by endoscopy. An endotracheal tube may be passed into the larynx to stent open the cleft edges, making the defect clearly visible.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The definitive diagnosis is made by endoscopy."
+        },
+        {
+          "src": "S3",
+          "quote": "an important maneuver at endoscopy, under general anesthesia, is to pass an endotracheal tube into the larynx."
+        },
+        {
+          "src": "S3",
+          "quote": "The tube stents open the edges of the cleft, which can clearly be seen while performing esophagoscopy, thus confirming the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Direct laryngoscopy and bronchoscopy are used to depict the exact extension of the cleft.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "direct laryngoscopy/bronchoscopy finally depicts the exact extension of the medical condition."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Surgery is the main treatment. It is done once the baby is well enough. Early repair of a cleft is key. It helps stop long-term lung disease from repeated aspiration.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "After the infant's general condition is stabilized, definitive early surgical repair is undertaken."
+        },
+        {
+          "src": "S2",
+          "quote": "Early cleft repair is essential to prevent the development of chronic lung disease secondary to recurrent aspiration."
+        }
+      ],
+      "name": "Surgical repair",
+      "use": "Definitive treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Initial airway management may involve an endotracheal tube or tracheotomy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Initially the airway should be maintained either by placement of an endotracheal tube or a tracheotomy."
+        }
+      ],
+      "name": "Airway management (endotracheal tube or tracheotomy)",
+      "use": "To maintain the airway initially",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Gastric decompression and alimentation (feeding) are required in all but the mildest clefts. A high total gastric section with a double gastrostomy may be used to minimize aspiration of stomach contents.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In all but the mildest of clefts, gastric decompression and alimentation are required."
+        },
+        {
+          "src": "S3",
+          "quote": "we advocate a high total gastric section with a double gastrostomy to minimize the possibility of aspiration of stomach contents."
+        }
+      ],
+      "name": "Gastric decompression and alimentation",
+      "use": "To manage feeding and prevent aspiration of stomach contents",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Fundoplication may be performed to prevent gastroesophageal reflux and allow enteral feedings.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Fundoplication prevented gastroesophageal reflux and allowed enteral feedings."
+        }
+      ],
+      "name": "Fundoplication",
+      "use": "To prevent gastroesophageal reflux",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Postoperative management may include a continuous infusion pump to administer formula per gastrostomy to prevent gastric distension and emesis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Postoperative management using a continuous infusion pump to administer formula per gastrostomy prevents gastric distension and emesis that lead to stress on the closure."
+        }
+      ],
+      "name": "Continuous infusion pump for feeding",
+      "use": "To prevent gastric distension and emesis postoperatively",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For type IV clefts, a single-stage operation performed simultaneously through the chest and neck may be used to repair the cleft.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "a single-stage operation performed simultaneously through the chest and neck to definitively repair the cleft"
+        }
+      ],
+      "name": "Single-stage operation (chest and neck)",
+      "use": "To repair type IV clefts",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern is listed as autosomal dominant or not applicable.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of cleft does my child have, and what does that mean for their care?",
+        "What tests are needed to confirm the diagnosis and check for other anomalies?",
+        "Who will be on the team managing my child's care?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What are the risks and benefits of the proposed surgical repair?",
+        "How will my child's airway and feeding be managed before and after surgery?",
+        "What are the signs of complications I should watch for at home?"
+      ]
+    },
+    {
+      "when": "Long-term follow-up",
+      "qs": [
+        "What long-term monitoring is needed for my child's lungs and swallowing?",
+        "What are the chances of the cleft reopening or other complications occurring?",
+        "How can we support my child's development and quality of life?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The worldwide point prevalence of laryngotracheoesophageal cleft is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,549 @@
+{
+  "orpha": "454750",
+  "slug": "isolated-tracheoesophageal-fistula",
+  "name": "Isolated tracheoesophageal fistula",
+  "synonyms": [
+    "H-type tracheoesophageal fistula"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:454750",
+      "url": "https://www.orpha.net/en/disease/detail/454750",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ng 2006: Diagnostic difficulties in the management of H-type tracheoesophageal fistula",
+      "url": "https://doi.org/10.1080/02841850600854902",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Gans 1977: Diagnosis and surgical management of \"H-type\" tracheoesophageal fistula in infants and children",
+      "url": "https://doi.org/10.1016/s0022-3468(77)80013-4",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Sampat 2021: Diagnostic and management strategies for congenital H-type tracheoesophageal fistula: a systematic review",
+      "url": "https://doi.org/10.1007/s00383-020-04853-3",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Edelman 2019: Anesthesia Practice: Review of Perioperative Management of H-Type Tracheoesophageal Fistula",
+      "url": "https://doi.org/10.1155/2019/8621801",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Morchio 2024: Diagnosis and Management of Congenital H-Type Tracheoesophageal Fistula: Results of a National Survey",
+      "url": "https://doi.org/10.3390/children11040423",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Li 2026: Thoracoscopic management of congenital H-type tracheoesophageal fistula: a case series with an intraoperative localization technical tip",
+      "url": "https://doi.org/10.1007/s13304-026-02853-x",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Reddy 2024: Diagnosis and Management of an H-type Tracheoesophageal Fistula in a Neonate: A Case Report",
+      "url": "https://doi.org/10.7759/cureus.66618",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Klouda 2020: Presentation of an H-type tracheoesophageal fistula in an adolescent male with cystic fibrosis: A case report and review of literature",
+      "url": "https://doi.org/10.1016/j.clinimag.2019.11.007",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Anadolulu 2025: Comparison of Diagnostic Methods, Surgical Approaches and Outcome for Congenital H-Type Tracheoesophageal Fistula: A Systematic Review",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2025.162343",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Hosseini 2023: A dual H-type tracheoesophageal fistula; why not being repaired simultaneously? A case report and review of literature",
+      "url": "https://doi.org/10.1186/s12887-023-03945-y",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Gan 2025: Clinical insights from a rare case of neonatal upper gastrointestinal obstruction complicated by H-Type tracheoesophageal fistula: case report and review of the literature",
+      "url": "https://doi.org/10.1186/s12887-025-05740-3",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Garcia 1998: Definitive localization of isolated tracheoesophageal fistula using bronchoscopy and esophagoscopy for guide wire placement",
+      "url": "https://doi.org/10.1016/s0022-3468(98)90599-1",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Isolated tracheoesophageal fistula is a rare birth defect where a small tunnel connects the windpipe and food pipe. It can cause coughing, choking and chest infections, and is usually fixed with surgery.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "The H-type TEF, consisting of a fistula between the trachea and a patent esophagus, is one of the rare anatomic subtypes, accounting for 4% of all TEFs."
+      },
+      {
+        "src": "S1",
+        "quote": "Signs and how often they occur: Recurrent pneumonia: Frequent (79-30%). Feeding difficulties in infancy: Frequent (79-30%). Choking episodes: Frequent (79-30%)."
+      },
+      {
+        "src": "S6",
+        "quote": "The diagnosis is challenging, and surgery is considered curative."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Isolated tracheoesophageal fistula, also called H-type fistula, is a rare congenital anomaly where a tunnel forms between the trachea and the esophagus. It accounts for about 4% of all tracheoesophageal fistulas and is thought to arise from incomplete separation of the airway and food pipe during early development.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The H-type TEF, consisting of a fistula between the trachea and a patent esophagus, is one of the rare anatomic subtypes, accounting for 4% of all TEFs."
+        },
+        {
+          "src": "S8",
+          "quote": "Tracheoesophageal fistula (TEF) is a congenital anomaly resulting from the incomplete fusion of the tracheoesophageal ridge during the third week of embryonic development."
+        }
+      ]
+    },
+    {
+      "text": "Because the food pipe is not blocked, symptoms are often subtle. Common signs include choking episodes, recurrent chest infections, and feeding difficulties. Diagnosis is frequently delayed, with a median delay of 14 days from first presentation in one study.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "For patients with H-type TEFs, because of the patent esophagus, symptoms are often less severe and nonspecific, resulting in subtle yet important differences in their diagnostic workup and management."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Recurrent pneumonia: Frequent (79-30%). Feeding difficulties in infancy: Frequent (79-30%). Choking episodes: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "The median delay from the time of first presentation to diagnosis of H-type tracheoesophageal fistula was 14 days (7-58 days)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis usually involves a combination of tests. Bronchoscopy, which looks inside the airway with a camera, is the most accurate method, with one review reporting 100% accuracy. Other tests include a contrast swallow (esophagogram) and esophagoscopy. No single test is perfect, and the fistula can be hard to find.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Bronchoscopy had the highest diagnostic accuracy (100 %), whereas esophagography had a diagnostic rate of 86.4 %."
+        },
+        {
+          "src": "S2",
+          "quote": "The various diagnostic techniques are not entirely reliable and fistula identification can be elusive."
+        },
+        {
+          "src": "S6",
+          "quote": "H-TEF was detected by tracheobronchoscopy (90%), and/or upper GI (58%), and/or esophagoscopy (32%)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "Share of all tracheoesophageal fistulas",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The H-type TEF, consisting of a fistula between the trachea and a patent esophagus, is one of the rare anatomic subtypes, accounting for 4% of all TEFs."
+        }
+      ],
+      "value": "4%"
+    },
+    {
+      "text": "Most accurate test",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Bronchoscopy had the highest diagnostic accuracy (100 %), whereas esophagography had a diagnostic rate of 86.4 %."
+        }
+      ],
+      "value": "Bronchoscopy"
+    },
+    {
+      "text": "Main treatment",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The diagnosis is challenging, and surgery is considered curative."
+        }
+      ],
+      "value": "Surgery"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During early pregnancy, the tube that will become the windpipe and the tube that will become the food pipe are not fully separated.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Tracheoesophageal fistula (TEF) is a congenital anomaly resulting from the incomplete fusion of the tracheoesophageal ridge during the third week of embryonic development."
+        }
+      ]
+    },
+    {
+      "text": "A small tunnel (fistula) is left between the two tubes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The H-type TEF, consisting of a fistula between the trachea and a patent esophagus, is one of the rare anatomic subtypes, accounting for 4% of all TEFs."
+        }
+      ]
+    },
+    {
+      "text": "When the child eats or drinks, some food or liquid can pass through the tunnel into the windpipe.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Careful history is required to suspect the diagnoses, as most patients will present with coughing associated with solid or liquids, recurrent unexplained pulmonary infections and complaints with eating."
+        }
+      ]
+    },
+    {
+      "text": "This can cause choking and chest infections.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Recurrent pneumonia: Frequent (79-30%). Feeding difficulties in infancy: Frequent (79-30%). Choking episodes: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms often start at birth, such as coughing or breathing problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        },
+        {
+          "src": "S8",
+          "quote": "This case report presents a male neonate, born at term via normal vaginal delivery, who developed respiratory distress, persistent cough, and vomiting within hours of birth."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn"
+    },
+    {
+      "text": "Feeding difficulties are common. Diagnosis is often delayed, with a median of 14 days from first symptoms in one study.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "The median delay from the time of first presentation to diagnosis of H-type tracheoesophageal fistula was 14 days (7-58 days)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "If not found early, some children may have ongoing cough, chest infections, or changes in the airways from repeated infections. Diagnosis can be delayed until later childhood or even adolescence.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Some patients may show signs of chronic airway changes from recurrent aspiration pneumonia at the time of presentation."
+        },
+        {
+          "src": "S6",
+          "quote": "The median age at diagnosis was 23 days (1 day-18 years)."
+        }
+      ],
+      "age": "Childhood and beyond",
+      "title": "Childhood and beyond"
+    }
+  ],
+  "body": [
+    {
+      "text": "Food or liquid can enter the airway, causing choking and chest infections. Repeated infections can lead to long-term changes in the airways.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Recurrent pneumonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Choking episodes: Frequent (79-30%)."
+        },
+        {
+          "src": "S9",
+          "quote": "Some patients may show signs of chronic airway changes from recurrent aspiration pneumonia at the time of presentation."
+        }
+      ],
+      "part": "Airway (windpipe and lungs)",
+      "name": "Airway (windpipe and lungs)"
+    },
+    {
+      "text": "The food pipe is not blocked, but food can leak into the airway. After surgery, some children may have reflux (stomach acid coming back up).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The H-type TEF, consisting of a fistula between the trachea and a patent esophagus, is one of the rare anatomic subtypes, accounting for 4% of all TEFs."
+        },
+        {
+          "src": "S10",
+          "quote": "Postoperative complications included vocal cord paralysis (14 %), gastroesophageal reflux (17 %), and recurrence (4 %)."
+        }
+      ],
+      "part": "Food pipe (esophagus)",
+      "name": "Food pipe (esophagus)"
+    },
+    {
+      "text": "Surgery can sometimes injure the nerve that controls the voice box, leading to a weak or quiet voice (hypophonia) or vocal cord paralysis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The major adverse complication in all studies was vocal cord palsy secondary to laryngeal nerve injury (18.5%)"
+        },
+        {
+          "src": "S6",
+          "quote": "One month after surgery, 13% of the patients had mild persisting symptoms, mainly hypophonia."
+        }
+      ],
+      "part": "Voice box (larynx)",
+      "name": "Voice box (larynx)"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Bronchoscopy, where a thin camera is passed down the windpipe, is the most accurate test, with 100% accuracy in one review. It can directly show the opening of the fistula.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Bronchoscopy had the highest diagnostic accuracy (100 %), whereas esophagography had a diagnostic rate of 86.4 %."
+        },
+        {
+          "src": "S6",
+          "quote": "H-TEF was detected by tracheobronchoscopy (90%), and/or upper GI (58%), and/or esophagoscopy (32%)."
+        }
+      ]
+    },
+    {
+      "text": "A CT scan of the chest can also be used to look for the fistula.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A barium esophagogram or computed tomography of the chest is a common means to the diagnosis"
+        },
+        {
+          "src": "S8",
+          "quote": "High-resolution computed tomography and an esophagogram revealed a suspected H-type TEF, which was confirmed via rigid bronchoscopy."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be difficult and delayed. Multiple tests are often needed, and the diagnosis can sometimes be missed at first, especially if other problems are present.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although symptoms are usually present from birth, the diagnosis of H-type fistula is difficult and often delayed."
+        },
+        {
+          "src": "S6",
+          "quote": "The diagnosis was challenging, sometimes delayed, and, in most patients, required multiple examinations."
+        },
+        {
+          "src": "S12",
+          "quote": "Initially, our focus was solely on the upper gastrointestinal malformation in the child, and the misdiagnosis of a concurrent Tracheoesophageal fistula (TEF) was corrected only after a secondary surgery."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Because the food pipe is not blocked, the symptoms are often mild and non-specific, which can lead to a delay in diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "For patients with H-type TEFs, because of the patent esophagus, symptoms are often less severe and nonspecific, resulting in subtle yet important differences in their diagnostic workup and management."
+        },
+        {
+          "src": "S11",
+          "quote": "H-type Tracheoesophageal Fistula (TEF) is a particular type of congenital esophageal anomalies, in which patients present with non-specific symptoms that can result in delayed diagnosis."
+        }
+      ],
+      "name": "Other causes of coughing and chest infections"
+    },
+    {
+      "text": "It can be missed if another problem is present. For example, one case report described a baby with a blockage in the upper gut where the fistula was not found until a second operation.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "We present a rare case of a 3-day-old male infant presenting with both annular pancreas (AP) and H-type esophageal atresia (H-TEF). Initially, our focus was solely on the upper gastrointestinal malformation in the child, and the misdiagnosis of a concurrent Tracheoesophageal fistula (TEF) was corrected only after a secondary surgery."
+        }
+      ],
+      "name": "Other birth defects"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to tie off and cut the fistula is the main treatment. It is considered curative. The most common way is through an incision in the neck (cervical approach). The fistula is found, tied off, and cut.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The diagnosis is challenging, and surgery is considered curative."
+        },
+        {
+          "src": "S6",
+          "quote": "The most common approach was cervicotomy (76%), followed by thoracoscopy (14%) and thoracotomy (9%)."
+        },
+        {
+          "src": "S6",
+          "quote": "The fistula underwent ligation and section of the fistula in 90% of the patients and clip closure and section in 9%."
+        }
+      ],
+      "name": "Surgery (cervical approach)",
+      "use": "To close the fistula",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Before surgery, a small tube (catheter) or wire is often passed through the fistula during a bronchoscopy. This helps the surgeon find the fistula during the operation. One technique involves passing a wire through the fistula and out the mouth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Using these advanced endoscopes the fistula is demonstrated by bronchoscopy, a small Fogarty catheter is threaded through the opening in the trachea under direct view of the telescope and passed through the fistula into the esophagus."
+        },
+        {
+          "src": "S13",
+          "quote": "On all six patients, bronchoscopy was first performed where the fistula tract was noted in the trachea and a guide wire was passed through the fistula. After orotracheal intubation, the authors performed rigid esophagoscopy; the guide wire was identified and brought out through the mouth."
+        }
+      ],
+      "name": "Pre-surgical catheter or wire placement",
+      "use": "To help the surgeon find the fistula during operation",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Isolated tracheoesophageal fistula is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "After surgery, some children may have ongoing reflux or a weak voice.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "One month after surgery, 13% of the patients had mild persisting symptoms, mainly hypophonia."
+        },
+        {
+          "src": "S10",
+          "quote": "Postoperative complications included vocal cord paralysis (14 %), gastroesophageal reflux (17 %), and recurrence (4 %)."
+        }
+      ],
+      "title": "Feeding and speech"
+    },
+    {
+      "text": "Before surgery, repeated chest infections can affect the lungs. After a successful repair, most children do well. Some children may have long-term changes in the airways from repeated infections.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Some patients may show signs of chronic airway changes from recurrent aspiration pneumonia at the time of presentation."
+        },
+        {
+          "src": "S6",
+          "quote": "Long-term outcomes are good, and recurrence is a rare event."
+        }
+      ],
+      "title": "Chest health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Which surgical approach is best?",
+      "a": {
+        "text": "One review found the cervical (neck) approach was used most often (88%) but had a higher complication rate, while the thoracic (chest) approach was associated with fewer complications.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "The cervical approach was the most frequently used surgical technique (88 %), while the thoracic approach was associated with fewer complications."
+          }
+        ]
+      },
+      "b": {
+        "text": "A national survey found the cervical approach was the most common (76%) and that long-term outcomes were good, with recurrence being rare. It did not state that the thoracic approach was better.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "The most common approach was cervicotomy (76%), followed by thoracoscopy (14%) and thoracotomy (9%)."
+          },
+          {
+            "src": "S6",
+            "quote": "Long-term outcomes are good, and recurrence is a rare event."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do we need to be sure of the diagnosis?",
+        "How likely is it that the fistula will be found on the first test?",
+        "What are the signs we should watch for at home before surgery?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "Which surgical approach do you recommend and why?",
+        "What are the main risks of the operation for our child?",
+        "How will you check the voice box after surgery?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "What should we expect in the first few weeks at home?",
+        "When will we know if the repair has held?",
+        "What follow-up appointments will we need?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The best surgical approach for high fistulas (near the top of the chest) is not yet clear. One small study found that a keyhole (thoracoscopic) approach could work, but it was a small group and more research is needed.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "However, these findings should be considered preliminary feasibility data, and larger comparative studies are needed to confirm these findings and to establish the optimal approach for high fistulas."
+        }
+      ]
+    },
+    {
+      "text": "The best way to prevent the fistula coming back (recurrence) is not fully known. One review suggested that using a graft (a piece of tissue) to bridge the gap might help, but this needs more research.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Further research is necessary to determine the optimal surgical procedure and evaluate the potential role of interposition grafts in preventing recurrence."
+        }
+      ]
+    }
+  ]
+}

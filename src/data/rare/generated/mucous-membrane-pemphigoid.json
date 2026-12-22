@@ -1,0 +1,697 @@
+{
+  "orpha": "46486",
+  "slug": "mucous-membrane-pemphigoid",
+  "name": "Mucous membrane pemphigoid",
+  "synonyms": [
+    "Cicatricial pemphigoid",
+    "Mucosal pemphigoid",
+    "Mucosynechial pemphigoid"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:46486",
+      "url": "https://www.orpha.net/en/disease/detail/46486",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Schmidt 2021: European Guidelines (S3) on diagnosis and management of mucous membrane pemphigoid, initiated by the European Academy of Dermatology and Venereology - Part II",
+      "url": "https://doi.org/10.1111/jdv.17395",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Murrell 2015: Definitions and outcome measures for mucous membrane pemphigoid: recommendations of an international panel of experts",
+      "url": "https://doi.org/10.1016/j.jaad.2014.08.024",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Rashid 2021: European guidelines (S3) on diagnosis and management of mucous membrane pemphigoid, initiated by the European Academy of Dermatology and Venereology - Part I",
+      "url": "https://doi.org/10.1111/jdv.17397",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Saw 2008: Ocular mucous membrane pemphigoid: diagnosis and management strategies",
+      "url": "https://doi.org/10.1016/s1542-0124(12)70281-1",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Patel 2020: A Review Comparing International Guidelines for the Management of Bullous Pemphigoid, Pemphigoid Gestationis, Mucous Membrane Pemphigoid, and Epidermolysis Bullosa Acquisita",
+      "url": "https://doi.org/10.1007/s40257-020-00513-3",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Knudson 2010: The management of mucous membrane pemphigoid and pemphigus",
+      "url": "https://doi.org/10.1111/j.1529-8019.2010.01323.x",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Du 2022: Mucous membrane pemphigoid",
+      "url": "https://doi.org/10.1016/j.autrev.2022.103036",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Buonavoglia 2019: Pemphigus and mucous membrane pemphigoid: An update from diagnosis to therapy",
+      "url": "https://doi.org/10.1016/j.autrev.2019.02.005",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Kamaguchi 2019: The Diagnosis and Blistering Mechanisms of Mucous Membrane Pemphigoid",
+      "url": "https://doi.org/10.3389/fimmu.2019.00034",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Georgoudis 2019: Ocular Mucous Membrane Pemphigoid: Current State of Pathophysiology, Diagnostics and Treatment",
+      "url": "https://doi.org/10.1007/s40123-019-0164-z",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Branisteanu 2020: Ocular cicatricial pemphigoid (Review)",
+      "url": "https://doi.org/10.3892/etm.2020.8972",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Foster 1999: Intravenous immunoglobulin therapy for ocular cicatricial pemphigoid: a preliminary study",
+      "url": "https://doi.org/10.1016/s0161-6420(99)90496-7",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Donnenfeld 1999: Subconjunctival mitomycin C for the treatment of ocular cicatricial pemphigoid",
+      "url": "https://doi.org/10.1016/s0161-6420(99)90022-2",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Sami 2002: Intravenous immunoglobulin therapy in patients with multiple mucosal involvement in mucous membrane pemphigoid",
+      "url": "https://doi.org/10.1006/clim.2001.5150",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Sultan 2017: Oral mucous membrane pemphigoid and pemphigus vulgaris-a retrospective two-center cohort study",
+      "url": "https://doi.org/10.1111/odi.12639",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Elder 1996: Sulphapyridine--a new agent for the treatment of ocular cicatricial pemphigoid",
+      "url": "https://doi.org/10.1136/bjo.80.6.549",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Lee 2019: A Retrospective Study of Patient-Reported Data of Bullous Pemphigoid and Mucous Membrane Pemphigoid From a US-Based Registry",
+      "url": "https://doi.org/10.3389/fimmu.2019.02219",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "You 2017: Rituximab in the treatment of ocular cicatricial pemphigoid: a retrospective cohort study",
+      "url": "https://doi.org/10.1007/s00417-017-3603-3",
+      "kind": "study"
+    },
+    "S35": {
+      "label": "NCT03295383: Randomized Clinical Trial Comparing the Safety and Efficacy of Rituximab Versus Oral Cyclophosphamide in Severe Forms of Mucous Membrane Pemphigoid",
+      "url": "https://clinicaltrials.gov/study/NCT03295383",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Mucous membrane pemphigoid is an autoimmune blistering disease that mainly affects the mouth, eyes and other mucous membranes. It can cause scarring that leads to serious problems such as blindness or difficulty breathing and eating.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "MMP has been defined as pemphigoid disease with predominant mucosal lesions. Most frequently, the oral cavity and the conjunctivae are affected. Lesions outside the mouth tend to heal with scarring leading to visual impairment and finally blindness, as well as, more rarely, impairment of breathing and food intake."
+      },
+      {
+        "src": "S5",
+        "quote": "MMP describes a group of autoimmune skin and mucous membrane blistering diseases, characterized by a chronic course and by predominant involvement of the mucous membranes, such as the oral, ocular, nasal, nasopharyngeal, anogenital, laryngeal and oesophageal mucosa."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Mucous membrane pemphigoid is a group of chronic autoimmune blistering diseases. The body's immune system makes antibodies that attack proteins in the basement membrane zone. This causes blisters to form under the surface, which then break and heal with scarring.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "MMP describes a group of autoimmune skin and mucous membrane blistering diseases, characterized by a chronic course and by predominant involvement of the mucous membranes, such as the oral, ocular, nasal, nasopharyngeal, anogenital, laryngeal and oesophageal mucosa."
+        },
+        {
+          "src": "S12",
+          "quote": "Mucous membrane pemphigoid (MMP) is a mucous membrane-dominated autoimmune subepithelial blistering disease that is caused by autoantibodies against various autoantigens in basement membrane zone (BMZ) proteins, including collagen XVII (COL17)."
+        },
+        {
+          "src": "S4",
+          "quote": "Mucous membrane pemphigoid encompasses a group of autoimmune bullous diseases with a similar phenotype characterized by subepithelial blisters, erosions, and scarring of mucous membranes, skin, or both."
+        }
+      ]
+    },
+    {
+      "text": "The most common targets of these antibodies are BP180 (also called type XVII collagen), laminin 332, BP230 and type VII collagen. The main antibody type is IgG, but IgA antibodies can also be found. In about 10 to 25% of patients, the antibodies target laminin 332. This is important because people with anti-laminin 332 antibodies have a higher chance of also having a cancer, mainly solid tumours.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Autoantibodies target BP180 (collagen type XVII), laminin 332, BP230 (nearly always in conjunction with other antigens), and type VII collagen in about 75%, 10-20%, 10-30%, and <5% of MMP patients, respectively. While the main autoantibody isotype is IgG, additional, and less frequently exclusive, IgA autoantibodies can be detected in the majority of patients. Assaying for anti-laminin 332 reactivity is pivotal, since in about a quarter of patients with anti-laminin 332 MMP, a malignancy, mainly solid cancers, is associated."
+        },
+        {
+          "src": "S3",
+          "quote": "The major target antigen in MMP is type XVII collagen (BP180), although in 10-25% of patients laminin 332 is recognized. In 25-30% of MMP patients with anti-laminin 332 reactivity, malignancies have been associated."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be difficult because the antibodies in the blood are often present in low levels and there are no unanimous diagnostic criteria. A mucous membrane biopsy with direct immunofluorescence is the main way to confirm the diagnosis, but up to 40% of biopsies can be negative. Blood tests for specific antibodies are also used to monitor the disease.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The diagnostic difficulties are mainly attributed to the low titers of MMP autoantibodies in sera and to heterogeneous autoantigens. Additionally, no unanimous diagnostic criteria have been drawn for MMP, which can result in delayed diagnoses or misdiagnoses."
+        },
+        {
+          "src": "S14",
+          "quote": "Conjunctival biopsy with direct immunofluorescence is the gold standard in diagnosis confirmation, but up to 40% of the patients have a negative biopsy result that does not rule out the diagnosis."
+        },
+        {
+          "src": "S9",
+          "quote": "Serum levels of specific autoantibodies and indirect immunofluorescence titers, in certain cases, can be used to monitor response to therapy."
+        }
+      ]
+    },
+    {
+      "text": "Treatment depends on how severe the disease is. For mild to moderate disease, dapsone, methotrexate or tetracyclines, and/or topical steroids, are recommended. For severe disease, dapsone combined with cyclophosphamide and/or oral steroids is recommended. There are no high-quality randomised controlled trials to guide treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As first-line treatment of mild/moderate MMP, dapsone, methotrexate or tetracyclines and/or topical corticosteroids are recommended. For severe MMP, dapsone and oral or intravenous cyclophosphamide and/or oral corticosteroids are recommended as first-line regimens."
+        },
+        {
+          "src": "S3",
+          "quote": "Treatment recommendations are limited by the complete lack of high-quality randomized controlled trials."
+        }
+      ]
+    },
+    {
+      "text": "Ocular involvement can be very serious. Without treatment, a large proportion of people with eye involvement develop vision loss. Treatment for the eyes often requires a combination of systemic immunosuppression and local eye care, including surgery if scarring causes problems like eyelid malposition. Surgery must be done carefully and only when the disease is quiet, as it can make the inflammation worse.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Without therapy 75% of the cases develop visual loss due to major ocular complications (e.g. severe dry-eye syndrome, corneal erosions, corneal keratinization, entropion, symblepharon)."
+        },
+        {
+          "src": "S6",
+          "quote": "Ophthalmic plastic surgery is essential for the management of lid malposition and corneal exposure. Improving vision may require the use of specialized contact lenses, cataract surgery, and corneal and ocular surface reconstructive surgery. All surgery must be integrated with ocular surface treatment and immunosuppressive treatment to avoid disease exacerbations."
+        },
+        {
+          "src": "S14",
+          "quote": "Surgery should be planed only in quiescent phase as minor conjunctival trauma can significantly worsen the disease."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Mucous membrane pemphigoid (MMP) is a clinically and immunopathologically heterogenous disease with an incidence of about 2/million inhabitants/year in central Europe."
+        }
+      ],
+      "value": "About 2 per million people per year in central Europe"
+    },
+    {
+      "text": "Main body parts affected",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Most frequently, the oral cavity and the conjunctivae are affected."
+        }
+      ],
+      "value": "Mouth and eyes"
+    },
+    {
+      "text": "Risk of cancer",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In 25-30% of MMP patients with anti-laminin 332 reactivity, malignancies have been associated."
+        }
+      ],
+      "value": "25-30% of people with anti-laminin 332 antibodies have a cancer associated with their condition"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Scarring can narrow the throat (larynx), which can lead to respiratory failure. This is a life-threatening situation.",
+      "evidence": [
+        {
+          "src": "S35",
+          "quote": "Scar formation which is secondary to initial inflammation, is a characteristic feature of MMP, leading to major disability (e.g blindness and oesophageal, anal, vaginal stenosis) and life-threatening situations (e.g. laryngeal stenosis leading to respiratory failure)."
+        }
+      ],
+      "sign": "Trouble breathing or swallowing"
+    },
+    {
+      "text": "This condition can lead to ocular surface failure and potentially devastating visual loss.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "It is a complex clinical entity that may lead to ocular surface failure and result in inflammatory and infectious complications, as well as potentially devastating visual loss."
+        }
+      ],
+      "sign": "Sudden or rapid change in vision"
+    }
+  ],
+  "how": [
+    {
+      "text": "The immune system makes antibodies that attack proteins in the basement membrane zone.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Mucous membrane pemphigoid (MMP) is a mucous membrane-dominated autoimmune subepithelial blistering disease that is caused by autoantibodies against various autoantigens in basement membrane zone (BMZ) proteins, including collagen XVII (COL17)."
+        }
+      ]
+    },
+    {
+      "text": "This attack causes the surface layer to separate from the tissue below, forming blisters under the surface.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Mucous membrane pemphigoid encompasses a group of autoimmune bullous diseases with a similar phenotype characterized by subepithelial blisters, erosions, and scarring of mucous membranes, skin, or both."
+        },
+        {
+          "src": "S12",
+          "quote": "Mucous membrane pemphigoid (MMP) is a mucous membrane-dominated autoimmune subepithelial blistering disease that is caused by autoantibodies against various autoantigens in basement membrane zone (BMZ) proteins, including collagen XVII (COL17)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by the formation of blisters, erosions and ulcers.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Pemphigus diseases (PDs) and mucous membrane pemphigoid (MMP) are a group of immune-mediated mucocutaneous disorders clinically characterized by the formation of blisters, erosions and ulcers."
+        }
+      ]
+    },
+    {
+      "text": "As the areas heal, they form scar tissue. This scarring can cause problems like eyelids turning inwards, impairment of breathing and food intake, and loss of vision.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Lesions outside the mouth tend to heal with scarring leading to visual impairment and finally blindness, as well as, more rarely, impairment of breathing and food intake."
+        },
+        {
+          "src": "S14",
+          "quote": "Without therapy 75% of the cases develop visual loss due to major ocular complications (e.g. severe dry-eye syndrome, corneal erosions, corneal keratinization, entropion, symblepharon)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The disease can start at any age, from infancy to old age, but it is most common in middle-aged and older adults.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly, Infancy."
+        },
+        {
+          "src": "S28",
+          "quote": "We confirm a female predominance in BP (M:F ratio 1:2.1) and MMP (M:F ratio 1:4.3), and a late onset within the 6th decade of life (average age at diagnosis, 59.1 ± 17.5 years for BP and 54.8 ± 11.2 years for MMP)."
+        }
+      ],
+      "age": "Any age, most common in middle-aged and older adults",
+      "title": "Age of onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Blisters and sores in the mouth are very common. The gums can be affected by a condition called desquamative gingivitis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Oral mucosal blisters: Very frequent (99-80%)."
+        },
+        {
+          "src": "S25",
+          "quote": "Oral MMP presents primarily as desquamative gingivitis, infrequently involving extragingival sites, and is highly amenable to topical therapy"
+        }
+      ],
+      "part": "Mouth",
+      "name": "Mouth"
+    },
+    {
+      "text": "The eyes are affected in about 70% of cases. This can lead to complications such as dry eyes, corneal erosions, corneal keratinization, eyelids turning inwards (entropion), and symblepharon, and eventually loss of vision.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Ocular involvement occurs in about 70% of all MMP cases."
+        },
+        {
+          "src": "S14",
+          "quote": "Without therapy 75% of the cases develop visual loss due to major ocular complications (e.g. severe dry-eye syndrome, corneal erosions, corneal keratinization, entropion, symblepharon)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Blisters on the skin can occur. They may heal with scarring.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal blistering of the skin: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Atypical scarring of skin: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Scarring can narrow the throat (larynx) or the tube that carries food to the stomach (oesophagus). Laryngeal narrowing can lead to respiratory failure, which is life-threatening.",
+      "evidence": [
+        {
+          "src": "S35",
+          "quote": "Scar formation which is secondary to initial inflammation, is a characteristic feature of MMP, leading to major disability (e.g blindness and oesophageal, anal, vaginal stenosis) and life-threatening situations (e.g. laryngeal stenosis leading to respiratory failure)."
+        }
+      ],
+      "part": "Throat and airways",
+      "name": "Throat and airways"
+    },
+    {
+      "text": "The mucous membranes of the genitals can be affected, causing blisters.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "MMP describes a group of autoimmune skin and mucous membrane blistering diseases, characterized by a chronic course and by predominant involvement of the mucous membranes, such as the oral, ocular, nasal, nasopharyngeal, anogenital, laryngeal and oesophageal mucosa."
+        }
+      ],
+      "part": "Genitals",
+      "name": "Genitals"
+    }
+  ],
+  "checks": [
+    {
+      "text": "People with anti-laminin 332 antibodies have a higher chance of having a malignancy, mainly solid cancers.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Assaying for anti-laminin 332 reactivity is pivotal, since in about a quarter of patients with anti-laminin 332 MMP, a malignancy, mainly solid cancers, is associated."
+        }
+      ],
+      "organ": "Whole body (cancer screening)",
+      "test": "Cancer screening",
+      "who": "People with anti-laminin 332 antibodies",
+      "start": "Not specified in sources",
+      "repeat": "Not specified in sources"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on the clinical picture, a biopsy of the affected area, and blood tests. A biopsy with direct immunofluorescence is the main test, but it can be negative in up to 40% of cases. Blood tests look for antibodies against specific proteins, but these are often present in low levels, making diagnosis difficult.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Diagnosis is established by the clinical picture with predominant mucosal lesions and visualization of tissue-bound anti-basement membrane zone antibodies by direct immunofluorescence microscopy."
+        },
+        {
+          "src": "S14",
+          "quote": "Conjunctival biopsy with direct immunofluorescence is the gold standard in diagnosis confirmation, but up to 40% of the patients have a negative biopsy result that does not rule out the diagnosis."
+        },
+        {
+          "src": "S12",
+          "quote": "The diagnostic difficulties are mainly attributed to the low titers of MMP autoantibodies in sera and to heterogeneous autoantigens."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is another autoimmune blistering disease that can look very similar. The main way to tell them apart is through biopsy and blood tests, which show different antibodies and different patterns of tissue damage.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Because of the considerable overlap in their clinical presentations, the diagnosis of PDs vs. MMP can be challenging. A recognition of their specific immunological and histopathologic features is crucial in the differential diagnosis."
+        }
+      ],
+      "name": "Pemphigus vulgaris"
+    },
+    {
+      "text": "There are many other conditions that can cause scarring of the eye, including allergies, trauma, chemical burns, and other autoimmune diseases. This makes diagnosing eye involvement in mucous membrane pemphigoid difficult.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Diagnosis is made difficult by the insensitivity of immunopathological investigations and the differential diagnosis of other scarring conjunctival disorders."
+        },
+        {
+          "src": "S14",
+          "quote": "The differential diagnosis includes atopy, allergies, trauma, chemical burns, radiation, neoplasia, infectious, inflammatory and autoimmune etiologies."
+        }
+      ],
+      "name": "Other scarring eye conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Dapsone is a medicine. It is recommended as a first-line treatment for mild to moderate disease. It should not be used in people with a deficiency of the enzyme G6PD.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As first-line treatment of mild/moderate MMP, dapsone, methotrexate or tetracyclines and/or topical corticosteroids are recommended."
+        },
+        {
+          "src": "S14",
+          "quote": "While Dapsone is the first-line treatment in mild to moderate disease in patients without G6PD deficiency"
+        }
+      ],
+      "name": "Dapsone",
+      "use": "First-line treatment for mild to moderate disease",
+      "watch": "Should not be used in people with G6PD deficiency",
+      "standing": "In use"
+    },
+    {
+      "text": "Methotrexate is a medicine. It is recommended as a first-line treatment for mild to moderate disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As first-line treatment of mild/moderate MMP, dapsone, methotrexate or tetracyclines and/or topical corticosteroids are recommended."
+        }
+      ],
+      "name": "Methotrexate",
+      "use": "First-line treatment for mild to moderate disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Topical corticosteroids are a type of medicine. They are recommended as part of the first-line treatment for mild to moderate disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As first-line treatment of mild/moderate MMP, dapsone, methotrexate or tetracyclines and/or topical corticosteroids are recommended."
+        }
+      ],
+      "name": "Topical corticosteroids",
+      "use": "First-line treatment for mild to moderate disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Oral corticosteroids are a type of medicine. They are used for severe disease. They can cause serious side effects.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For severe MMP, dapsone and oral or intravenous cyclophosphamide and/or oral corticosteroids are recommended as first-line regimens."
+        },
+        {
+          "src": "S22",
+          "quote": "Conventional therapy for the treatment of MMP consists of high-dose systemic corticosteroids and/or immunosuppressive agents. Some patients do not respond to these treatments and develop multiple serious side effects, which can be potentially fatal."
+        }
+      ],
+      "name": "Oral corticosteroids",
+      "use": "Treatment for severe disease",
+      "watch": "Can cause serious side effects",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravenous immunoglobulin (IVIg) is a treatment. It has been used for people whose disease does not respond to other treatments. Small studies have shown it can be effective and safe.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Intravenous immunoglobulin immunomodulatory therapy can be a safe and effective therapy for otherwise treatment-resistant ocular cicatricial pemphigoid."
+        },
+        {
+          "src": "S22",
+          "quote": "IVIg therapy is a safe and effective alternative modality in the treatment of patients with nonresponsive and progressive MMP and can induce a sustained clinical remission."
+        }
+      ],
+      "name": "Intravenous immunoglobulin (IVIg)",
+      "use": "For disease that does not respond to other treatments",
+      "watch": "Based on small studies",
+      "standing": "In use"
+    },
+    {
+      "text": "Rituximab is an immunomodulatory treatment. It has been used for symptomatic eye disease. A retrospective study of 32 patients found it was effective and well tolerated, but controlled studies are needed to confirm its role.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "Sixty-one eyes of 32 patients with symptomatic OCP who received treatment with RTX monotherapy or RTX in combination with additional immunomodulatory treatment (IMT) were evaluated."
+        },
+        {
+          "src": "S29",
+          "quote": "These retrospective data suggest that RTX is efficacious and well tolerated when included for the treatment of OCP. Controlled studies are necessary to identify the role of this IMT agent in the therapeutic arsenal, especially its optimum dose and duration of administration."
+        }
+      ],
+      "name": "Rituximab",
+      "use": "For symptomatic eye disease",
+      "watch": "Based on a retrospective study; controlled studies are needed",
+      "standing": "In use"
+    },
+    {
+      "text": "Sulphapyridine is a medicine. A small study found it was effective in half of the patients with moderate to marked eye inflammation. It is described as a good alternative to dapsone.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "Sulphapyridine was clinically effective in 50% of patients with moderate marked inflammation and had few side effects. It is a good alternative to dapsone."
+        }
+      ],
+      "name": "Sulphapyridine",
+      "use": "Alternative to dapsone for eye disease",
+      "watch": "Based on a small study; can cause side effects",
+      "standing": "In use"
+    },
+    {
+      "text": "Subconjunctival mitomycin C is a medicine given as an injection under the conjunctiva. A small study found it may be effective in preventing the progression of scarring in the eye.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "The use of subconjunctival mitomycin C may be effective in preventing progression of conjunctival cicatrization and erythema in patients with OCP."
+        }
+      ],
+      "name": "Subconjunctival mitomycin C",
+      "use": "To prevent progression of eye scarring",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery is used to correct problems such as eyelid malposition or to rebuild the surface of the eye. It must be done carefully and only when the disease is quiet, as surgery can make the inflammation worse.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Ophthalmic plastic surgery is essential for the management of lid malposition and corneal exposure. Improving vision may require the use of specialized contact lenses, cataract surgery, and corneal and ocular surface reconstructive surgery. All surgery must be integrated with ocular surface treatment and immunosuppressive treatment to avoid disease exacerbations."
+        },
+        {
+          "src": "S14",
+          "quote": "Surgery should be planed only in quiescent phase as minor conjunctival trauma can significantly worsen the disease."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To correct problems such as eyelid malposition or to rebuild the surface of the eye",
+      "watch": "Can make inflammation worse if done when the disease is active",
+      "standing": "In use"
+    },
+    {
+      "text": "Cyclophosphamide is recommended as a first-line regimen for severe mucous membrane pemphigoid, and is being compared with rituximab in a trial for severe forms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For severe MMP, dapsone and oral or intravenous cyclophosphamide and/or oral corticosteroids are recommended as first-line regimens."
+        },
+        {
+          "src": "S35",
+          "quote": "Randomized Clinical Trial Comparing the Safety and Efficacy of Rituximab Versus Oral Cyclophosphamide in Severe Forms of Mucous Membrane Pemphigoid"
+        }
+      ],
+      "name": "Cyclophosphamide",
+      "use": "Severe mucous membrane pemphigoid",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [],
+  "differ": [
+    {
+      "q": "What is the best first-line treatment for severe disease?",
+      "a": {
+        "text": "The European guidelines recommend dapsone and cyclophosphamide and/or oral corticosteroids for severe disease.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "For severe MMP, dapsone and oral or intravenous cyclophosphamide and/or oral corticosteroids are recommended as first-line regimens."
+          }
+        ]
+      },
+      "b": {
+        "text": "A review of international guidelines says treatment depends on which parts of the body are affected. It is managed with corticosteroids taken by mouth or injection, and with medicines that suppress the immune system or target specific parts of it.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "In mucous membrane pemphigoid, treatment was directed to the sites involved and managed with systemic corticosteroids and immunosuppressants/biologics."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Which parts of my body are affected, and how will you monitor them?",
+        "What are the chances of this being linked to a cancer, and what tests will you do to check?",
+        "How will you confirm the diagnosis if the first biopsy is negative?"
+      ]
+    },
+    {
+      "when": "Starting treatment",
+      "qs": [
+        "What are the main risks and side effects of the treatment you are recommending?",
+        "How will you know if the treatment is working, and how often will I need to be checked?",
+        "What should I do if I notice new blisters or sores while on treatment?"
+      ]
+    },
+    {
+      "when": "Living with the condition",
+      "qs": [
+        "What changes should I make to my daily routine to protect my eyes and mouth?",
+        "Who should I contact if my symptoms get worse between appointments?",
+        "What support is available for me and my family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the disease is not fully understood. It is probably linked to an autoimmune response, but it is not clear what triggers the immune system to start attacking.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The pathophysiology of MMP is yet incompletely understood."
+        },
+        {
+          "src": "S14",
+          "quote": "Pathogenesis remains uncertain and probably linked to an autoimmune type II hypersensitivity response in patients with a genetic predisposition and exposure to different environmental triggers."
+        }
+      ]
+    },
+    {
+      "text": "The exact way the blisters form is not fully understood. This is especially true for the type where the antibodies target a protein called collagen XVII.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The ultimate blistering mechanism in MMP has not been elucidated, and such mechanism is especially obscure in COL17-type MMP."
+        }
+      ]
+    },
+    {
+      "text": "There is a lack of high-quality evidence to guide treatment decisions. More research is needed to find the best treatments and to develop better diagnostic tests.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment recommendations are limited by the complete lack of high-quality randomized controlled trials."
+        },
+        {
+          "src": "S10",
+          "quote": "Future studies are needed to better understand the clinical complexity and associations as well as to establish widely available diagnostic assays and evidence-based therapeutic strategies."
+        }
+      ]
+    }
+  ]
+}

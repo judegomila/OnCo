@@ -1,0 +1,521 @@
+{
+  "orpha": "97",
+  "slug": "familial-paroxysmal-ataxia",
+  "name": "Familial paroxysmal ataxia",
+  "synonyms": [
+    "Episodic ataxia type 2"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:97",
+      "url": "https://www.orpha.net/en/disease/detail/97",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Jaudon 2020: Targeting Alternative Splicing as a Potential Therapy for Episodic Ataxia Type 2",
+      "url": "https://doi.org/10.3390/biomedicines8090332",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Verriello 2021: Epilepsy and episodic ataxia type 2: family study and review of the literature",
+      "url": "https://doi.org/10.1007/s00415-021-10555-0",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Ortiz 2026: Clinical and Radiological Variability in Episodic Ataxia Type 2: A Case Report and Review of the Literature",
+      "url": "https://doi.org/10.1007/s12311-026-02044-9",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Strupp 2004: Treatment of episodic ataxia type 2 with the potassium channel blocker 4-aminopyridine",
+      "url": "https://doi.org/10.1212/01.wnl.0000125691.74109.53",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Chukwuocha 2026: Clinical, Genetic, MR Spectroscopy characteristics and Response to Flunarizine in Episodic Ataxia Type 2: The Sheffield Ataxia Cohort",
+      "url": "https://doi.org/10.1007/s12311-026-02122-y",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Familial paroxysmal ataxia, also called episodic ataxia type 2, is a genetic condition that causes repeated attacks of unsteadiness, dizziness, and nausea. It is inherited in an autosomal dominant pattern and usually begins in childhood.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Familial paroxysmal ataxia. ORPHA:97. Also called: Episodic ataxia type 2."
+      },
+      {
+        "src": "S2",
+        "quote": "Episodic ataxia type 2 (EA2) is an autosomal dominant neurological disorder characterized by paroxysmal attacks of ataxia, vertigo, and nausea that usually last hours to days."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Childhood."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Familial paroxysmal ataxia is an autosomal dominant neurological disorder caused by loss-of-function mutations in the CACNA1A gene. This gene encodes the pore-forming alpha 1 subunit of P/Q-type voltage-gated calcium channels, which are enriched in the cerebellum and control neurotransmitter release.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is caused by loss-of-function mutations in CACNA1A , the gene encoding the pore-forming α 1 subunit of P/Q-type voltage-gated Ca 2+ channels."
+        },
+        {
+          "src": "S2",
+          "quote": "These channels are enriched in the cerebellum where they control neurotransmitter release in cooperation with N-type (Ca V 2.2) and R-type (Ca V 2.3) VGCCs."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by recurrent, disabling attacks of imbalance, vertigo, nausea, and ataxia that typically last from hours to days. The frequency of attacks varies widely, ranging from once a year to four times a week. Symptoms may also include fatigue, migraine headaches, and visual disturbances.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Episodic ataxia type 2 (EA2) is an autosomal dominant neurological disorder characterized by recurrent disabling attacks of imbalance, vertigo, nausea and ataxia, typically lasting hours to days."
+        },
+        {
+          "src": "S2",
+          "quote": "The frequency of attacks ranges from once a year to four times a week."
+        },
+        {
+          "src": "S2",
+          "quote": "Symptoms may also include fatigue, migraine headaches, and visual disturbances."
+        }
+      ]
+    },
+    {
+      "text": "Rapid, uncontrolled eye movements often happen between attacks. The cerebellum, the part of the brain that helps with balance, can also shrink over time. Episodes of unsteady walking can be brought on by strong feelings, hard physical work, drinking alcohol, or a high temperature. Cases starting later in life have been reported, but the condition usually begins in childhood or early teenage years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nystagmus commonly occurs between attacks and progressive cerebellar atrophy can also be observed."
+        },
+        {
+          "src": "S2",
+          "quote": "Ataxic episodes can be triggered by emotional stress, physical exercise, alcohol intake, or fever."
+        },
+        {
+          "src": "S2",
+          "quote": "Although late-onset cases have been reported, the onset is typically in childhood or early adolescence."
+        }
+      ]
+    },
+    {
+      "text": "More than 100 different gene changes can cause episodic ataxia type 2. Some of these changes stop the CACNA1A gene from making a full-length protein. This leaves a shortened channel that sends little or no electrical signal. The changes are found across the whole channel, but most sit in the pore loop area. Some changes are thought to cause the gene to be read incorrectly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Over 100 different mutations can cause EA2."
+        },
+        {
+          "src": "S2",
+          "quote": "Some of them are nonsense loss-of-function mutations that disrupt the open reading frame of CACNA1A and result in truncated channels generating little or no current."
+        },
+        {
+          "src": "S2",
+          "quote": "EA2 mutations are found in all regions of the channel but most of them reside in the pore loop region."
+        },
+        {
+          "src": "S2",
+          "quote": "Interestingly, some mutations are predicted to induce aberrant splicing."
+        }
+      ]
+    },
+    {
+      "text": "The link between episodic ataxia and epilepsy is often missed or wrongly diagnosed. How episodic ataxia type 2 looks can differ between patients and even within the same family. The same gene change can cause different symptoms in different people. Evidence suggests that changes in the CACNA1A gene, which reduce the function of the CaV2.1 channel, increase activity between the thalamus and the cortex. This may contribute to abnormal electrical discharges in the brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The correlation between episodic ataxia and epilepsy is often underestimated and misdiagnosed."
+        },
+        {
+          "src": "S3",
+          "quote": "Clinical presentation of EA2 varies among patients and within the same family, and the same genetic mutation can lead to different clinical phenotypes."
+        },
+        {
+          "src": "S3",
+          "quote": "Evidence suggests that mutations of CACNA1A, conferring a loss/reduction of CaV2.1 function, lead to an increase of thalamocortical excitation that contributes to epileptiform discharges."
+        }
+      ]
+    },
+    {
+      "text": "This is a look back at 58 people from 38 families at one centre, all with a confirmed gene test for episodic ataxia type 2. The average age when they were diagnosed was 35.2 years, with a spread of 21.5 years. A family history of the condition was found in 48 patients, which is 82.70%. The most common symptoms were unsteady walking (87.93%), slurred speech (39.66%), headache (58.62%) and dizziness on its own (48.28%).",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This is a retrospective observational single-centre case series of 58 individuals from 38 families with genetically confirmed EA2."
+        },
+        {
+          "src": "S6",
+          "quote": "The mean age at diagnosis was 35.2 ± 21.5 years, and a positive family history was identified in 48 patients (82.70%)."
+        },
+        {
+          "src": "S6",
+          "quote": "The most frequent clinical manifestations were gait instability (87.93%), dysarthria (39.66%), headache (58.62%) and isolated dizziness (48.28%)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: CACNA1A."
+        }
+      ],
+      "value": "CACNA1A gene"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "value": "Childhood"
+    },
+    {
+      "text": "Prevalence in the United States",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, United States: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the CACNA1A gene leads to a loss of function in the P/Q-type voltage-gated calcium channels.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is caused by loss-of-function mutations in CACNA1A , the gene encoding the pore-forming α 1 subunit of P/Q-type voltage-gated Ca 2+ channels."
+        }
+      ]
+    },
+    {
+      "text": "The impaired function of these channels disrupts normal cerebellar signaling.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These channels are enriched in the cerebellum where they control neurotransmitter release in cooperation with N-type (Ca V 2.2) and R-type (Ca V 2.3) VGCCs."
+        }
+      ]
+    },
+    {
+      "text": "This disruption leads to recurrent attacks of ataxia, vertigo, and nausea.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Episodic ataxia type 2 (EA2) is an autosomal dominant neurological disorder characterized by paroxysmal attacks of ataxia, vertigo, and nausea that usually last hours to days."
+        }
+      ]
+    },
+    {
+      "text": "Triggers such as stress, exercise, alcohol, or fever can precipitate these attacks.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ataxic episodes can be triggered by emotional stress, physical exercise, alcohol intake, or fever."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset is typically in childhood or early adolescence.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although late-onset cases have been reported, the onset is typically in childhood or early adolescence."
+        }
+      ],
+      "age": "Childhood or early adolescence",
+      "title": "Typical onset"
+    },
+    {
+      "text": "Late-onset cases have been reported.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although late-onset cases have been reported, the onset is typically in childhood or early adolescence."
+        }
+      ],
+      "age": "Late onset",
+      "title": "Late onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Progressive cerebellar atrophy can be observed, mainly at the vermis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nystagmus commonly occurs between attacks and progressive cerebellar atrophy can also be observed."
+        },
+        {
+          "src": "S4",
+          "quote": "Patients with episodic ataxia type 2 have either a normal MRI or cerebellar atrophy, mainly at the vermis."
+        }
+      ],
+      "part": "Cerebellum",
+      "name": "Cerebellar atrophy"
+    },
+    {
+      "text": "Eye movement abnormalities, including nystagmus, are very frequent and can occur between attacks.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Nystagmus: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Nystagmus commonly occurs between attacks and progressive cerebellar atrophy can also be observed."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Nystagmus"
+    },
+    {
+      "text": "The brain can be affected, with some patients experiencing migraine headaches and epilepsy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Migraine: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Other manifestations may be associated to CACNA1A mutations, such as migraine and epilepsy."
+        }
+      ],
+      "part": "Brain",
+      "name": "Migraine and epilepsy"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is confirmed by genetic testing that identifies a pathogenic heterozygous CACNA1A variant.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genetic testing identified a pathogenic heterozygous CACNA1A variant (c.7411 C > T, p.R2471*), confirming EA2."
+        }
+      ]
+    },
+    {
+      "text": "Brain MRI may show a normal result or cerebellar atrophy, mainly at the vermis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients with episodic ataxia type 2 have either a normal MRI or cerebellar atrophy, mainly at the vermis."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be misdiagnosed as another disorder, such as multiple sclerosis or cerebral vasculitis, especially when MRI shows atypical white matter lesions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "serial MRI revealed extensive T2/FLAIR white matter hyperintensities, initially raising concern for multiple sclerosis or cerebral vasculitis."
+        },
+        {
+          "src": "S4",
+          "quote": "It is very common for patients with EA2, to be erroneously diagnosed with another disorder, and the disease is very infrequent."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Episodic ataxia type 2 can be mistaken for multiple sclerosis or cerebral vasculitis when MRI shows atypical white matter lesions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "serial MRI revealed extensive T2/FLAIR white matter hyperintensities, initially raising concern for multiple sclerosis or cerebral vasculitis."
+        }
+      ],
+      "name": "Multiple sclerosis or cerebral vasculitis"
+    },
+    {
+      "text": "The link between episodic ataxia and epilepsy is often missed or wrongly diagnosed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The correlation between episodic ataxia and epilepsy is often underestimated and misdiagnosed."
+        }
+      ],
+      "name": "Epilepsy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Acetazolamide is a medicine used to treat episodic ataxia type 2. It can reduce or control the symptoms in some patients. However, treatment is sometimes stopped because the medicine stops working, or because the patient gets side effects.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Acetazolamide and 4-aminopyridine can reduce or control the symptoms in some patients."
+        },
+        {
+          "src": "S2",
+          "quote": "However, treatments are sometimes discontinued because the drugs are either no longer effective or because the patients develop adverse effects to them."
+        }
+      ],
+      "name": "Acetazolamide",
+      "use": "To reduce or control symptoms of episodic ataxia type 2",
+      "watch": "May become ineffective or cause adverse effects",
+      "standing": "In use"
+    },
+    {
+      "text": "4-aminopyridine is a potassium channel blocker used to treat episodic ataxia type 2. It has been shown to prevent attacks in some patients, with symptoms recurring after treatment was stopped and alleviated by subsequent treatment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The authors report three patients with EA2 (two with proven mutations in the CACNA1A gene) whose attacks were prevented with the potassium channel blocker 4-aminopyridine (4-AP; 5 mg tid)."
+        },
+        {
+          "src": "S5",
+          "quote": "Attacks recurred after treatment was stopped; subsequent treatment alleviated the symptoms (mean follow-up time 6 months)."
+        }
+      ],
+      "name": "4-aminopyridine",
+      "use": "To prevent attacks of episodic ataxia type 2",
+      "watch": "Attacks may recur after stopping treatment",
+      "standing": "In use"
+    },
+    {
+      "text": "In a study of 58 people with a confirmed gene test for episodic ataxia type 2, flunarizine had the highest rate of benefit. 76.5% of the patients who took it said they improved (p = 0.04). Other treatments had mixed results that were not statistically significant. Flunarizine looks like a useful and easy-to-get option for reducing how often and how long attacks last in episodic ataxia type 2. More studies are needed to compare it with other treatments, such as acetazolamide.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This is a retrospective observational single-centre case series of 58 individuals from 38 families with genetically confirmed EA2."
+        },
+        {
+          "src": "S6",
+          "quote": "Flunarizine showed the highest rate of therapeutic benefit, with 76.5% of treated patients reporting improvement (p = 0.04), whereas other treatments demonstrated variable but non-significant effects."
+        },
+        {
+          "src": "S6",
+          "quote": "Flunarizine appears to be an effective, accessible therapeutic option for reducing attack frequency and duration in EA2, though further studies are required to compare efficacy with alternative therapeutic options such as acetazolamide."
+        }
+      ],
+      "name": "Flunarizine",
+      "use": "To reduce attack frequency and duration in episodic ataxia type 2",
+      "watch": "Further studies are required to compare efficacy with alternative options",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "A positive family history was identified in 82.70% of patients in a study of 58 individuals with genetically confirmed EA2. However, EA2 may present in the absence of family history.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This is a retrospective observational single-centre case series of 58 individuals from 38 families with genetically confirmed EA2."
+        },
+        {
+          "src": "S6",
+          "quote": "a positive family history was identified in 48 patients (82.70%)."
+        },
+        {
+          "src": "S4",
+          "quote": "EA2 may present in the absence of family history."
+        }
+      ],
+      "q": "Is a family history always present?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Episodes of unsteady walking can be brought on by strong feelings, hard physical work, drinking alcohol, or a high temperature.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ataxic episodes can be triggered by emotional stress, physical exercise, alcohol intake, or fever."
+        }
+      ],
+      "title": "Triggers"
+    },
+    {
+      "text": "In one case report, treating symptoms with acetazolamide and avoiding triggers improved how often and how severe the episodes were.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Symptomatic management with acetazolamide and trigger avoidance improved episode frequency and severity."
+        }
+      ],
+      "title": "Management"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific genetic test was done to confirm the diagnosis?",
+        "Could the MRI findings be mistaken for another condition?",
+        "How often should we repeat genetic testing if the result is negative?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Which medication is most likely to help reduce the frequency of attacks?",
+        "What are the common side effects of the recommended treatment?",
+        "How long should we continue the medication before assessing its effectiveness?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of passing the condition to a child?",
+        "Should other family members be tested for the mutation?",
+        "Is there a risk of developing epilepsy or migraine?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The worldwide point prevalence of familial paroxysmal ataxia is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "Further studies are required to compare the efficacy of flunarizine with alternative therapeutic options such as acetazolamide.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Flunarizine appears to be an effective, accessible therapeutic option for reducing attack frequency and duration in EA2, though further studies are required to compare efficacy with alternative therapeutic options such as acetazolamide."
+        }
+      ]
+    }
+  ]
+}

@@ -101,13 +101,17 @@ export function levenshteinWithin(a: string, b: string, max: number): boolean {
  * digit: it is a letter, a numeral or a gene, and a misspelling does not swap one whole. "Precursor B-cell" and
  * "precursor T-cell acute lymphoblastic leukemia" are two leukaemias, congenital factor VII and XI deficiency two
  * bleeding disorders, and X-linked lymphoproliferative disease due to SAP and to XIAP deficiency two diseases (the
- * rare-disease pages, 12 and 13 December 2026).
+ * rare-disease pages, 12 and 13 December 2026). A subtype code mixing a numeral and a letter is read the same way:
+ * Charcot-Marie-Tooth disease type 2H and type 2P are two diseases of two genes (22 December 2026).
  */
+/** The Orphanet number a rare-disease record carries in its notes, if any. */
+const orpha = (e: { notes?: string[] }) => (e.notes ?? []).join(" ").match(/\bORPHA:(\d+)\b/)?.[1];
+
 export function nearDuplicateCandidates(a: string, b: string): boolean {
   if (a.length < 8 || b.length < 8) return false;
   if (a.slice(0, 3) !== b.slice(0, 3)) return false;
   const digits = (s: string) => s.replace(/[^0-9]/g, "");
-  const short = (s: string) => s.split(" ").filter((w) => /^[a-z]{1,4}$/.test(w)).join(" ");
+  const short = (s: string) => s.split(" ").filter((w) => /^[a-z]{1,4}$/.test(w) || /^(?=.*[0-9])[a-z0-9]{1,4}$/.test(w)).join(" ");
   return digits(a) === digits(b) && short(a) === short(b);
 }
 
@@ -365,6 +369,9 @@ export function auditEntities(entities: Entity[], opts: AuditOptions = {}): Find
         // (CRISM and CRISPR Therapeutics, Solu and Solve Therapeutics), not an undiscovered duplicate. Counting it
         // anyway meant every new company with a near-namesake raised the ratchet, whether or not anyone had checked it.
         else if ((a.related.includes(b.id) || b.related.includes(a.id))) continue;
+        // Two rare diseases with different Orphanet numbers are two diseases by the registry's own count, as two trials
+        // with different registry ids are two trials: Fraser syndrome (FRAS1) and Frasier syndrome (WT1), 22 December 2026.
+        else if (orpha(a) && orpha(b) && orpha(a) !== orpha(b)) continue;
         else if (nearDuplicateCandidates(na, nb) && levenshteinWithin(na, nb, 2)) {
           const [keep, fold] = a.id < b.id ? [a, b] : [b, a];
           add("near-duplicate-levenshtein", "medium", keep, `"${keep.name}" and "${fold.name}" (${fold.id}) differ by at most two characters; if they are one thing, keep ${keep.id}, move "${fold.name}" into its aka and repoint links`);

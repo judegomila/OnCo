@@ -1,0 +1,469 @@
+{
+  "orpha": "750",
+  "slug": "pseudoachondroplasia",
+  "name": "Pseudoachondroplasia",
+  "synonyms": [
+    "Pseudoachondroplastic dysplasia",
+    "Pseudoachondroplastic spondyloepiphyseal dysplasia"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:750",
+      "url": "https://www.orpha.net/en/disease/detail/750",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Posey 2017: Novel therapeutic interventions for pseudoachondroplasia",
+      "url": "https://doi.org/10.1016/j.bone.2017.03.045",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Posey 2024: Curcumin and Resveratrol: Nutraceuticals with so Much Potential for Pseudoachondroplasia and Other ER-Stress Conditions",
+      "url": "https://doi.org/10.3390/biom14020154",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Petryka 2025: Genetic variations in pseudoachondroplasia: a review of case reports",
+      "url": "https://doi.org/10.1093/labmed/lmae121",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Cuthbert 2024: Pseudoachondroplasia associated with os odontoideum and retro-odontoid mass: case-based update",
+      "url": "https://doi.org/10.1007/s00381-024-06679-z",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "McKeand 1996: Natural history study of pseudoachondroplasia",
+      "url": "https://doi.org/10.1002/(sici)1096-8628(19960517)63:2<406::aid-ajmg16>3.0.co;2-o",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Patel 2024: Natural history study of Pseudoachondroplasia: A focus on oral health",
+      "url": "https://doi.org/10.1002/bdr2.2378",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Pseudoachondroplasia is a genetic condition that causes short limbs and short stature. It is caused by a change in the COMP gene and leads to joint problems and early arthritis.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Pseudoachondroplasia (PSACH), a severe short-limbed dwarfing condition, is associated with life-long joint pain and early onset osteoarthritis. PSACH is caused by mutations in cartilage oligomeric matrix protein (COMP), a pentameric matricellular protein expressed primarily in cartilage and other musculoskeletal tissues."
+      },
+      {
+        "src": "S1",
+        "quote": "Genes: COMP."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pseudoachondroplasia is a condition caused by changes in the COMP gene. It is inherited in an autosomal dominant pattern. The condition is characterized by short limbs and short stature, and is associated with significant joint issues.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S2",
+          "quote": "Pseudoachondroplasia (PSACH), a severe short-limbed dwarfing condition, is associated with life-long joint pain and early onset osteoarthritis. PSACH is caused by mutations in cartilage oligomeric matrix protein (COMP), a pentameric matricellular protein expressed primarily in cartilage and other musculoskeletal tissues."
+        }
+      ]
+    },
+    {
+      "text": "The underlying mechanism involves the mutant COMP protein being retained in the endoplasmic reticulum of growth plate chondrocytes. This accumulation causes endoplasmic reticulum stress, inflammation, and oxidative stress, which leads to premature death of these cells and limits long-bone growth. In articular cartilage, these stresses drive degenerative changes and a senescent phenotype, hastening joint damage.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mutant COMP is retained in the endoplasmic reticulum (ER) of growth plate chondrocytes resulting in massive intracellular COMP retention. COMP trapped in the ER builds an intracellular matrix network that may prevent the normal cellular clearance mechanisms. We have shown that accumulation of intracellular matrix in mutant-COMP (MT-COMP) mice stimulates intense unrelenting ER stress, inflammation and oxidative stress. This cytotoxic stress triggers premature death of growth plate chondrocytes limiting long-bone growth."
+        },
+        {
+          "src": "S3",
+          "quote": "In articular chondrocytes, the collection of stresses induces degenerative changes in the cartilage related to inflammation, oxidative stress, and autophagy blockade. Moreover, the cooperative action of these stresses drives a senescent phenotype in MT-COMP mice. Senescence is known to propagate degenerative changes to nearby cells and tissues of the joint, hastening joint damage."
+        }
+      ]
+    },
+    {
+      "text": "Clinically, the condition presents with rhizomelic dwarfism, which can resemble achondroplasia. However, the underlying pathophysiology and management are entirely different, particularly regarding the risk of cervicomedullary compromise. Pseudoachondroplasia can present with atlantoaxial instability and retro-odontoid masses, which require surgical decompression and fixation.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Infants with pseudoachondroplasia present with rhizomelic dwarfism. Pseudoachondroplasia can resemble achondroplasia, which also presents with a phenotype of rhizomelic dwarfism. The differentiation between these two conditions is important because while both can present with cervicomedullary compromise, the underlying pathophysiology and its management is entirely different."
+        },
+        {
+          "src": "S5",
+          "quote": "Pseudoachondroplasia can present with atlantoaxial instability and cervicomedullary compromise and with retro-odontoid masses. The differentiation from achondroplasia is crucially important for surgical decision-making and management should include surgical decompression and fixation."
+        }
+      ]
+    },
+    {
+      "text": "Research into natural supplements like curcumin and resveratrol looks promising in animal models. Curcumin has been shown to fix limb growth in young MT-COMP mice. Resveratrol stops early joint damage and pain in adult mice. However, these results have not yet led to widespread use in humans.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Curcumin normalizes growth in young MT-COMP mice, while resveratrol prevents early joint degeneration and the associated pain in adult MT-COMP mice. This suggests that these natural products warrant investigation for their efficacy in PSACH."
+        },
+        {
+          "src": "S3",
+          "quote": "Natural products with health benefits, nutraceuticals, have shown considerable promise in many studies; however, this potential has yet to translate into widespread clinical use for any condition."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 / 100 000"
+    },
+    {
+      "text": "Chronic pain",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Eighty-one percent of PSACH adults report chronic pain."
+        }
+      ],
+      "value": "81% of adults"
+    },
+    {
+      "text": "Average height",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mutations in COMP cause PSACH, a severe dwarfing condition characterized by disproportionate short stature (average height of 3′ 9″ (females) and 3′ 11″ (males)) with short limbs."
+        }
+      ],
+      "value": "3' 9\" (females), 3' 11\" (males)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the COMP gene causes the cartilage oligomeric matrix protein to fold incorrectly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mutations in COMP diminish calcium binding and as a result perturb protein folding and export to the extracellular matrix."
+        }
+      ]
+    },
+    {
+      "text": "The misfolded protein is retained in the endoplasmic reticulum of growth plate chondrocytes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mutant COMP is retained in the endoplasmic reticulum (ER) of growth plate chondrocytes resulting in massive intracellular COMP retention."
+        }
+      ]
+    },
+    {
+      "text": "This accumulation causes endoplasmic reticulum stress, inflammation, and oxidative stress.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We have shown that accumulation of intracellular matrix in mutant-COMP (MT-COMP) mice stimulates intense unrelenting ER stress, inflammation and oxidative stress."
+        }
+      ]
+    },
+    {
+      "text": "This toxic stress causes the cells in the growth plate to die early. This limits the growth of the long bones.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This cytotoxic stress triggers premature death of growth plate chondrocytes limiting long-bone growth."
+        }
+      ]
+    },
+    {
+      "text": "In articular cartilage, the stresses drive degenerative changes and a senescent phenotype, hastening joint damage.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In articular chondrocytes, the collection of stresses induces degenerative changes in the cartilage related to inflammation, oxidative stress, and autophagy blockade. Moreover, the cooperative action of these stresses drives a senescent phenotype in MT-COMP mice. Senescence is known to propagate degenerative changes to nearby cells and tissues of the joint, hastening joint damage."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy: Onset of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Onset"
+    },
+    {
+      "text": "Childhood: Parents describe children as resting more than peers, tiring easily, and complaining of leg pain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The parents of PSACH young children describe their children as resting more than their peers, tiring easily, and frequently complaining of leg pain that limits stamina (personal communication)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Pain and fatigue"
+    },
+    {
+      "text": "Adulthood: Chronic joint pain and degenerative changes necessitate joint replacements, typically in the late 20s.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Joint pain and degenerative changes in the joints along with micro-injuries from extremely lax joints necessitate joint replacements in the late 20′s."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Joint replacements"
+    }
+  ],
+  "body": [
+    {
+      "text": "Disproportionate short-limb short stature, short long bones, and abnormal form of the vertebral bodies.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Disproportionate short-limb short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short long bone: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal form of the vertebral bodies: Frequent (79-30%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Skeletal abnormalities"
+    },
+    {
+      "text": "Joint hypermobility, osteoarthritis, and arthralgia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Joint hypermobility: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Osteoarthritis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arthralgia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joint issues"
+    },
+    {
+      "text": "Platyspondyly, lumbar hyperlordosis, and scoliosis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Platyspondyly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Lumbar hyperlordosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spinal issues"
+    },
+    {
+      "text": "Hypoplasia of the odontoid process and cervical spine instability.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypoplasia of the odontoid process: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cervical spine instability: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Cervical spine",
+      "name": "Cervical spine issues"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Accurate molecular diagnosis is vital for good treatment. New sequencing technology allows for precise, cheap, and fast detection of mutations across many genes. This improves diagnostic accuracy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pseudoachondroplasia is a rare and severe genetic disorder caused by a mutation in the COMP gene, making precise molecular diagnosis crucial for effective treatment."
+        },
+        {
+          "src": "S4",
+          "quote": "Recent advancements in next-generation sequencing make it essential to use comprehensive genetic screening for bone disorders such as pseudoachondroplasia because this testing enables precise, cost-effective, and rapid mutation detection across multiple genes, improving diagnostic accuracy and supporting informed reproductive decisions and genetic counseling."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Pseudoachondroplasia can look like achondroplasia. It is important to tell them apart. Both can cause problems where the spinal cord is squeezed at the base of the skull. However, the underlying causes and how they are managed are completely different.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Pseudoachondroplasia can resemble achondroplasia, which also presents with a phenotype of rhizomelic dwarfism. The differentiation between these two conditions is important because while both can present with cervicomedullary compromise, the underlying pathophysiology and its management is entirely different."
+        }
+      ],
+      "name": "Achondroplasia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgical decompression and fixation is part of the management for pseudoachondroplasia when it presents with atlantoaxial instability and cervicomedullary compromise.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The differentiation from achondroplasia is crucially important for surgical decision-making and management should include surgical decompression and fixation."
+        },
+        {
+          "src": "S5",
+          "quote": "Pseudoachondroplasia can present with atlantoaxial instability and cervicomedullary compromise and with retro-odontoid masses."
+        }
+      ],
+      "name": "Surgical decompression and fixation",
+      "use": "Pseudoachondroplasia with atlantoaxial instability",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Joint pain and wear and tear, along with tiny injuries from very loose joints, lead to joint replacements. This usually happens in the late twenties. Hips are typically replaced first, followed by knees. Some people also have their shoulders and elbows replaced.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Joint pain and degenerative changes in the joints along with micro-injuries from extremely lax joints necessitate joint replacements in the late 20′s. Typically, hips are replaced first, followed by knees, and some individuals have shoulders and elbows replaced."
+        }
+      ],
+      "name": "Joint replacements",
+      "use": "Joint pain and degenerative changes",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Pseudoachondroplasia is passed down in an autosomal dominant pattern. People with a family history of the condition do not have a different or more severe form of the disease than those with a new mutation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S6",
+          "quote": "The results show that PSACH individuals with a family history do not have a distinct or more severe phenotype than new mutation cases."
+        }
+      ],
+      "q": "Inheritance"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with pseudoachondroplasia regularly saw dentists. However, flossing was hard because of their short fingers. Untreated tooth decay (5%), bleeding gums (16%), misaligned teeth (37%), obstructive sleep apnea (9%), and jaw joint disorder (3%) happened less often than in the general population.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "PSACH individuals regularly sought dental care, but flossing was challenging because of short fingers. Untreated carries (5%), bleeding gums (16%) malocclusion (37%), obstructive sleep apnea (9%), and TMJ disorder (3%) occurred less frequently compared to the general population."
+        }
+      ],
+      "title": "Oral health"
+    },
+    {
+      "text": "All female respondents who gave birth had a Caesarean section.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Delivery was by Caesarean section in 100% of female respondents who delivered a baby."
+        }
+      ],
+      "title": "Pregnancy and childbirth"
+    },
+    {
+      "text": "Bowlegs (74%), scoliosis (43%), and osteoarthritis (36%) were the most common bone and joint problems. 85% of respondents reported joint pain.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Bowlegs (74%), scoliosis (43%) and osteoarthritis (36%) were the most common skeletal complications. Joint pain was reported by 85% of respondents."
+        }
+      ],
+      "title": "Skeletal health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific mutation in the COMP gene causes my child's pseudoachondroplasia?",
+        "How will this mutation affect my child's growth and joint health?",
+        "What genetic counseling options are available for our family?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the current treatment options for managing my child's joint pain?",
+        "Are there any clinical trials for new treatments that my child could participate in?",
+        "How can we manage the risk of early osteoarthritis?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "What are the best ways to support my child's oral health given their short fingers?",
+        "What should we expect during pregnancy and childbirth?",
+        "How can we help my child stay active and manage fatigue?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Little is known about extraskeletal complications in adulthood.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A great deal of information is available about orthopedic complications, but little is known about extraskeletal complications in adulthood."
+        }
+      ]
+    },
+    {
+      "text": "There are few studies describing the medical problems in pseudoachondroplasia. This leaves gaps in many areas, especially oral health.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "There are few natural history studies delineating the medical problems in PSACH leaving a gap in many areas, especially oral health."
+        }
+      ]
+    }
+  ]
+}

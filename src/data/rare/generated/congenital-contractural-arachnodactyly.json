@@ -1,0 +1,556 @@
+{
+  "orpha": "115",
+  "slug": "congenital-contractural-arachnodactyly",
+  "name": "Congenital contractural arachnodactyly",
+  "synonyms": [
+    "Beals syndrome",
+    "Beals-Hecht syndrome",
+    "CCA syndrome",
+    "Distal arthrogryposis type 9"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:115",
+      "url": "https://www.orpha.net/en/disease/detail/115",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Kumar 2012: Successful difficult airway management in a child with Hecht-Beals syndrome",
+      "url": "https://doi.org/10.4103/0019-5049.104591",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Vazquez-Colon 2021: Open wide: Anesthetic management of a child with Hecht-Beals syndrome",
+      "url": "https://doi.org/10.4103/sja.sja_812_20",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Laranjeira 2025: Labor Analgesia in a Patient With Beals Syndrome: A Case Report of Management Challenges",
+      "url": "https://doi.org/10.7759/cureus.79302",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Sun 2022: Identification of Novel FBN2 Variants in a Cohort of Congenital Contractural Arachnodactyly",
+      "url": "https://doi.org/10.3389/fgene.2022.804202",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Congenital contractural arachnodactyly is a rare connective tissue condition. It causes bent fingers, stiff joints, and curved ears, and can affect the spine.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Congenital contractural arachnodactyly. ORPHA:115. Also called: Beals syndrome; Beals-Hecht syndrome; CCA syndrome; Distal arthrogryposis type 9."
+      },
+      {
+        "src": "S6",
+        "quote": "Congenital contractural arachnodactyly (CCA) is a rare autosomal dominant disorder of connective tissue characterized by crumpled ears, arachnodactyly, camptodactyly, large joint contracture, and kyphoscoliosis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital contractural arachnodactyly is a rare, autosomal dominant connective tissue disorder caused by mutations in the FBN2 gene. It is also known as Beals syndrome. The condition affects the structure of connective tissue, leading to a range of physical features.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Congenital contractural arachnodactyly (CCA) is a rare autosomal dominant disorder of connective tissue characterized by crumpled ears, arachnodactyly, camptodactyly, large joint contracture, and kyphoscoliosis."
+        },
+        {
+          "src": "S5",
+          "quote": "Beals syndrome, also known as Beals-Hetch syndrome or congenital contractural arachnodactyly, is an autosomal dominantly inherited, rare connective tissue disorder characterized by flexion contractures, arachnodactyly, camptodactyly, severe kyphoscoliosis, and, less frequently, cardiovascular features."
+        },
+        {
+          "src": "S3",
+          "quote": "Hecht–Beals syndrome is a relatively rare autosomal dominant inherited single gene disorder caused due to mutation in fibrillin 2 gene (FBN2) in chromosome 5q23, affecting the connective tissue."
+        }
+      ]
+    },
+    {
+      "text": "A distinctive feature is limited mouth opening, or trismus. This is thought to be caused by overgrowth of the jawbone or changes in the jaw muscles. It can be present at birth and may persist throughout life, though its severity can vary between family members.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Congenital trismus is present at birth and persists throughout life. The degree of trismus may vary among family members, or may vary at different stages of life."
+        },
+        {
+          "src": "S4",
+          "quote": "The etiology of trismus is unknown; however, theories have suggested enlarged coronoid processes and fibrous changes around the masseter muscles."
+        }
+      ]
+    },
+    {
+      "text": "Some people with the condition have heart or eye problems, but these are less common than the joint and spine features. Heart issues can include a weak heart valve or a widening of the main artery. Eye problems can include a shifted lens. Because the condition can look like Marfan syndrome, which has more serious heart and eye risks, regular checks are recommended.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ectopia lentis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Mitral valve prolapse: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Aortic aneurysm: Occasional (29-5%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Beals syndrome shares phenotypic features with Marfan syndrome, although ocular and cardiovascular features are less frequent in Beals syndrome."
+        },
+        {
+          "src": "S5",
+          "quote": "Cardiac and ophthalmologic evaluations are recommended, as well as routine physical examination for spinal deformity."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on managing symptoms. In some cases, surgery to the jaw can improve mouth opening. There is no evidence that the condition shortens life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Management of patients with Beals syndrome is symptomatic. Camptodactyly and contractures involving other joints may spontaneously improve with time, but residual camptodactyly remains."
+        },
+        {
+          "src": "S5",
+          "quote": "There is no evidence of a shortened lifespan."
+        },
+        {
+          "src": "S4",
+          "quote": "If severe, this may require surgical release via bilateral coronoidectomies. However, surgical release may not permanently eliminate trismus nor the potential for a difficult airway in subsequent procedures."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "A gene change causes the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hecht–Beals syndrome is a relatively rare autosomal dominant inherited single gene disorder caused due to mutation in fibrillin 2 gene (FBN2) in chromosome 5q23, affecting the connective tissue."
+        }
+      ],
+      "value": "FBN2 gene"
+    },
+    {
+      "text": "The condition is passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Most people have bent fingers and stiff joints.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Flexion contracture: Very frequent (99-80%). Joint stiffness: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    },
+    {
+      "text": "Heart and eye problems are less common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ectopia lentis: Occasional (29-5%). Mitral valve prolapse: Occasional (29-5%)."
+        }
+      ],
+      "value": "5-29%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the FBN2 gene affects the body's connective tissue.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is caused by a mutation in the fibrillin-2 gene (FBN2) on chromosome 5q23, which causes a change in the structure of the fibrillin-2, a protein that contributes to providing support in elastic and non-elastic connective tissue."
+        }
+      ]
+    },
+    {
+      "text": "The gene change alters the structure of a protein that provides support in connective tissue.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is caused by a mutation in the fibrillin-2 gene (FBN2) on chromosome 5q23, which causes a change in the structure of the fibrillin-2, a protein that contributes to providing support in elastic and non-elastic connective tissue."
+        }
+      ]
+    },
+    {
+      "text": "Joints become stiff and bent, and fingers become long and thin.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Congenital contractural arachnodactyly (CCA) is a rare autosomal dominant disorder of connective tissue characterized by crumpled ears, arachnodactyly, camptodactyly, large joint contracture, and kyphoscoliosis."
+        }
+      ]
+    },
+    {
+      "text": "The jaw may not open fully.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hecht-Beals syndrome (HBS) is a rare disorder characterized by trismus and deformity of the extremities."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, a baby may have bent fingers, a high roof of the mouth, and curved ears.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        },
+        {
+          "src": "S5",
+          "quote": "She was born with facial dysmorphia, an ogival palate, crumpled ears, camptodactyly of the third, fourth, and fifth hand fingers, and bilateral clubfoot."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn"
+    },
+    {
+      "text": "In childhood, spinal curvature may become more obvious, and mouth opening may be limited.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "During her childhood and adolescence, she developed severe scoliosis, muscular hypoplasia, and congenital muscle contractures."
+        },
+        {
+          "src": "S4",
+          "quote": "Congenital trismus is present at birth and persists throughout life."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In adolescence and adulthood, the spine may need treatment, and heart or eye checks are important.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "During her childhood and adolescence, she developed severe scoliosis, muscular hypoplasia, and congenital muscle contractures."
+        },
+        {
+          "src": "S5",
+          "quote": "Cardiac and ophthalmologic evaluations are recommended, as well as routine physical examination for spinal deformity."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Adolescence and adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Fingers and hands may be long and thin, with bent fingers that do not straighten fully.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Congenital contractural arachnodactyly (CCA) is a rare autosomal dominant disorder of connective tissue characterized by crumpled ears, arachnodactyly, camptodactyly, large joint contracture, and kyphoscoliosis."
+        }
+      ],
+      "part": "Hands and fingers",
+      "name": "Hands and fingers"
+    },
+    {
+      "text": "The spine can curve sideways or forward, which may affect breathing if it is severe.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Scoliosis, kyphosis and thoracic cage abnormalities may lead to severe restrictive lung disease."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spine"
+    },
+    {
+      "text": "The mouth may not open fully.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hecht-Beals syndrome (HBS) is a rare disorder characterized by trismus and deformity of the extremities."
+        }
+      ],
+      "part": "Mouth and jaw",
+      "name": "Mouth and jaw"
+    },
+    {
+      "text": "The heart may have a weak valve or a widened main artery.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The cardiac anomalies include aortic root dilatation, aortic aneurysms, mitral valve prolapse, mitral regurgitations and ventricular septal defects."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The eyes may have a shifted lens or other changes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The ocular manifestations may include ectopia lentis, keratoconus and glaucomatous optic disc cupping."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Heart checks are recommended.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cardiac and ophthalmologic evaluations are recommended, as well as routine physical examination for spinal deformity."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Cardiac evaluation",
+      "who": "People with the condition",
+      "start": "Not specified",
+      "repeat": "Not specified"
+    },
+    {
+      "text": "Eye checks are recommended.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cardiac and ophthalmologic evaluations are recommended, as well as routine physical examination for spinal deformity."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmologic evaluation",
+      "who": "People with the condition",
+      "start": "Not specified",
+      "repeat": "Not specified"
+    },
+    {
+      "text": "Regular checks of the spine are recommended to monitor for curvature.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cardiac and ophthalmologic evaluations are recommended, as well as routine physical examination for spinal deformity."
+        }
+      ],
+      "organ": "Spine",
+      "test": "Physical examination for spinal deformity",
+      "who": "People with the condition",
+      "start": "Not specified",
+      "repeat": "Routine"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A genetic test can look for a change in the FBN2 gene.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Seven novel variants and three previously reported FBN2 variants were identified through exome sequencing."
+        }
+      ]
+    },
+    {
+      "text": "A scoring system can help classify the condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "All patients eligible for analysis were successfully classified into likely CCA based on the CCA scoring system."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Marfan syndrome can look similar, but it is caused by a different gene and has more frequent heart and eye features.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Beals syndrome shares phenotypic features with Marfan syndrome, although ocular and cardiovascular features are less frequent in Beals syndrome."
+        },
+        {
+          "src": "S5",
+          "quote": "The molecular basis for this clinical overlap is well established with both diseases resulting from mutations in two homologous genes (FBN2 vs. FBN1)."
+        }
+      ],
+      "name": "Marfan syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to the jaw can improve mouth opening in some people, but it may not fully solve the problem.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "If severe, this may require surgical release via bilateral coronoidectomies. However, surgical release may not permanently eliminate trismus nor the potential for a difficult airway in subsequent procedures."
+        }
+      ],
+      "name": "Jaw surgery",
+      "use": "To improve mouth opening",
+      "watch": "May not permanently eliminate trismus or the risk of a difficult airway",
+      "standing": "In use"
+    },
+    {
+      "text": "Treatment focuses on managing symptoms.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Management of patients with Beals syndrome is symptomatic."
+        }
+      ],
+      "name": "Symptomatic management",
+      "use": "To manage symptoms",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is passed from parent to child in an autosomal dominant way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is the condition passed in the family?"
+    },
+    {
+      "text": "How much the jaw is affected can differ between family members. It can also change at different times in life.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The degree of trismus may vary among family members, or may vary at different stages of life."
+        }
+      ],
+      "q": "Why might my child be more affected than a parent or sibling?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some people need soft or pureed food.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The patient's mother reported that his food needed to be pureed."
+        }
+      ],
+      "title": "Eating"
+    },
+    {
+      "text": "Pregnancy is possible, but it needs careful planning with a team of specialists, including an anaesthetist.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ideally, these patients should be referred to a tertiary maternity unit to receive a multidisciplinary approach, including specialties such as anesthesiology, obstetrics, genetics, neurology, and pulmonology."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "People with the condition can have a normal life, but they may need regular checks of their heart, eyes, and spine.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There is no evidence of a shortened lifespan."
+        },
+        {
+          "src": "S5",
+          "quote": "Cardiac and ophthalmologic evaluations are recommended, as well as routine physical examination for spinal deformity."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What gene causes the condition?",
+      "a": {
+        "text": "The FBN2 gene causes the condition.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Hecht–Beals syndrome is a relatively rare autosomal dominant inherited single gene disorder caused due to mutation in fibrillin 2 gene (FBN2) in chromosome 5q23, affecting the connective tissue."
+          }
+        ]
+      },
+      "b": {
+        "text": "One source says the MYH8 gene causes the condition.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "HBS is a rare autosomal dominant disorder with variable expressivity due to mutations in the gene MYH8, which encodes a perinatal myosin (myosin heavy chain 8) that has a role in early skeletal development."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the exact gene change in my child?",
+        "How will this affect my child's growth and development?",
+        "What specialists should we see?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What are the risks of anaesthesia for my child?",
+        "How will the surgery help my child's daily life?",
+        "What should we expect after the surgery?"
+      ]
+    },
+    {
+      "when": "For family planning",
+      "qs": [
+        "What is the chance of passing the condition to a child?",
+        "What tests are available for other family members?",
+        "What support is available for the family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the limited mouth opening is not fully understood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The etiology of trismus is unknown; however, theories have suggested enlarged coronoid processes and fibrous changes around the masseter muscles."
+        }
+      ]
+    },
+    {
+      "text": "The natural course of the condition is not well described.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The nature course of CCA has not been well-described."
+        }
+      ]
+    },
+    {
+      "text": "The exact number of people with the condition is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

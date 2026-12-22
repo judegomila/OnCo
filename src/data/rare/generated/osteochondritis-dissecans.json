@@ -1,0 +1,556 @@
+{
+  "orpha": "2764",
+  "slug": "osteochondritis-dissecans",
+  "name": "Osteochondritis dissecans",
+  "synonyms": [
+    "König disease"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S2": {
+      "label": "Kocher 2006: Management of osteochondritis dissecans of the knee: current concepts review",
+      "url": "https://doi.org/10.1177/0363546506290127",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Chau 2021: Osteochondritis Dissecans: Current Understanding of Epidemiology, Etiology, Management, and Outcomes",
+      "url": "https://doi.org/10.2106/jbjs.20.01399",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Bruns 2021: Osteochondral Lesions of the Talus: A Review on Talus Osteochondral Injuries, Including Osteochondritis Dissecans",
+      "url": "https://doi.org/10.1177/1947603520985182",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Andriolo 2020: Osteochondritis Dissecans of the Knee: Etiology and Pathogenetic Mechanisms. A Systematic Review",
+      "url": "https://doi.org/10.1177/1947603518786557",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Andriolo 2019: Osteochondritis Dissecans of the Knee - Conservative Treatment Strategies: A Systematic Review",
+      "url": "https://doi.org/10.1177/1947603518758435",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Accadbled 2018: Osteochondritis dissecans of the knee",
+      "url": "https://doi.org/10.1016/j.otsr.2017.02.016",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Churchill 2016: Osteochondritis dissecans of the elbow",
+      "url": "https://doi.org/10.1007/s12178-016-9342-y",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Masquijo 2019: Juvenile osteochondritis dissecans (JOCD) of the knee: current concepts review",
+      "url": "https://doi.org/10.1302/2058-5241.4.180079",
+      "kind": "review"
+    },
+    "S24": {
+      "label": "Nissen 2022: Descriptive Epidemiology From the Research in Osteochondritis Dissecans of the Knee (ROCK) Prospective Cohort",
+      "url": "https://doi.org/10.1177/03635465211057103",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Osteochondritis dissecans is a condition where a piece of bone and its cartilage cover can loosen or break away inside a joint. It usually affects children and young adults who are active in sport.",
+    "evidence": [
+      {
+        "src": "S14",
+        "quote": "Osteochondritis dissecans (OCD) of the knee is an idiopathic, focal, subchondral-bone abnormality that can cause instability or detachment of a bone fragment and overlying articular cartilage, with subsequent progression to osteoarthritis."
+      },
+      {
+        "src": "S4",
+        "quote": "Osteochondritis dissecans occurs most frequently in the active pediatric and young adult populations, commonly affecting the knee, elbow, or ankle, and may lead to premature osteoarthritis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Osteochondritis dissecans (OCD) is a condition of the subchondral bone and articular cartilage that can lead to the separation of a bone fragment. The exact cause is unknown, but theories include repetitive trauma, local blood supply issues, and genetic factors. It is most common in the knee, followed by the ankle and elbow.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Juvenile osteochondritis dissecans (JOCD) is a joint disorder of the subchondral bone and articular cartilage that affects skeletally immature patients."
+        },
+        {
+          "src": "S16",
+          "quote": "The causes of OCD are unknown; however, repetitive trauma, inflammation, accessory centres of ossification, ischaemia and genetic factors has been proposed."
+        },
+        {
+          "src": "S16",
+          "quote": "The most commonly affected joint is the knee, followed by the ankle, elbow, shoulder and hip."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on imaging. Magnetic resonance imaging (MRI) is the best imaging modality for diagnosis and monitoring, although it cannot always accurately predict if a fragment is stable. X-rays are also used, with specific views like the tunnel view being helpful for knee lesions.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "MRI is a valuable tool for diagnosis as well as for monitoring the progression and/or the healing of these lesions."
+        },
+        {
+          "src": "S16",
+          "quote": "Although MRI is the best imaging modality for JOCD with a high diagnostic sensitivity (approximately 100%), it is not possible to predict accurately the stability of the fragment."
+        },
+        {
+          "src": "S16",
+          "quote": "Anteroposterior (AP), lateral, tunnel (or notch) and sunrise radiographs are recommended in patients suspected of having JOCD."
+        }
+      ]
+    },
+    {
+      "text": "Treatment depends on the stability of the lesion and the skeletal maturity of the patient. Stable lesions in children are typically treated first with non-operative methods. If these fail, or if the lesion is unstable, surgery is indicated.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Treatment largely depends on skeletal maturity and lesion stability, defined by the presence or absence of articular cartilage fracture and subchondral bone separation, as determined by imaging and arthroscopy, and is typically nonoperative for stable lesions in skeletally immature patients and operative for those who have had failure of conservative management or have unstable lesions."
+        },
+        {
+          "src": "S16",
+          "quote": "Conservative treatment should be the primary approach for stable JOCD of the knee."
+        }
+      ]
+    },
+    {
+      "text": "Surgical options include drilling to promote healing and fixation of the fragment. Drilling is effective for stable lesions with intact cartilage. Fixation is used for unstable lesions.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Surgical treatment to promote healing is suggested in stable (immobile) lesions not responding to an initial course of non-operative therapy and unstable (mobile) lesions."
+        },
+        {
+          "src": "S16",
+          "quote": "Surgical treatment for stable lesions with intact articular cartilage involves drilling the subchondral bone."
+        },
+        {
+          "src": "S16",
+          "quote": "If the lesion is unstable (mobile), fixation is indicated."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common joint affected",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The most commonly affected joint is the knee, followed by the ankle, elbow, shoulder and hip."
+        }
+      ],
+      "value": "Knee"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "OCD seldom presents before the age of six years, most frequently presenting at 13 to 21 years."
+        }
+      ],
+      "value": "13 to 21 years"
+    },
+    {
+      "text": "Gender ratio",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Males seem to have an increased incidence of OCD than females, with male:female ratios between 2:1 and 4:1."
+        }
+      ],
+      "value": "2:1 to 4:1 (male:female)"
+    },
+    {
+      "text": "Healing rate with non-operative treatment",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Approximately 50% to 67% of JOCD lesions heal in six to 12 months with non-operative treatment and thus do not require surgery."
+        }
+      ],
+      "value": "50% to 67%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The lack of blood supply to the bone under the cartilage, and/or cracks in that bone, seems to control when the condition starts and how it gets worse.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The resultant subchondral bone ischemia and/or fracturing appears to determine the onset and progression of OCD."
+        }
+      ]
+    },
+    {
+      "text": "As the bone weakens, a fragment of bone and the cartilage covering it can become separated from the rest of the bone.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Osteochondritis dissecans (OCD) of the knee is an idiopathic, focal, subchondral-bone abnormality that can cause instability or detachment of a bone fragment and overlying articular cartilage, with subsequent progression to osteoarthritis."
+        }
+      ]
+    },
+    {
+      "text": "This separation can cause pain and a feeling of the joint catching or locking.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "JOCD typically presents with poorly localized, activity-related knee pain in sporty patients. Crepitus, catching or locking of the joint may occur during the later stages."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before age 6, the condition is very rare.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "OCD seldom presents before the age of six years, most frequently presenting at 13 to 21 years."
+        }
+      ],
+      "age": "Under 6",
+      "title": "Early childhood"
+    },
+    {
+      "text": "The condition most often appears in early to late adolescence, between the ages of 13 and 21.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "OCD seldom presents before the age of six years, most frequently presenting at 13 to 21 years."
+        }
+      ],
+      "age": "13 to 21",
+      "title": "Adolescence and young adulthood"
+    },
+    {
+      "text": "In children with open growth plates, lesions are often stable and may heal with rest. In adults with closed growth plates, lesions are more likely to be unstable and may require surgery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Whereas adult osteochondritis dissecans lesions have a greater propensity to instability, juvenile osteochondritis dissecans lesions are typically stable, and those with an intact articular surface have a potential to heal with nonoperative treatment through cessation of repetitive impact loading."
+        }
+      ],
+      "age": "All ages",
+      "title": "Juvenile vs. Adult"
+    }
+  ],
+  "body": [
+    {
+      "text": "The knee is the most common site, especially the inner part of the thigh bone (medial femoral condyle).",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The knee is the most common lesion site for JOCD and the most prevalent location is within the lateral aspect of the medial femoral condyle."
+        }
+      ],
+      "part": "Knee",
+      "name": "Knee"
+    },
+    {
+      "text": "The elbow, specifically the capitellum, can be a significant problem in young athletes who use their arms overhead.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Capitellar osteochondritis dissecans (OCD) can be a significant problem in adolescent overhead athletes."
+        }
+      ],
+      "part": "Elbow",
+      "name": "Elbow"
+    },
+    {
+      "text": "The ankle, specifically the talus bone, can also be affected.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "This is a review on talus osteochondritis dissecans and talus osteochondral lesions."
+        }
+      ],
+      "part": "Ankle",
+      "name": "Ankle"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Most writers suggest waiting at least three to six months before choosing surgery. There is not much proof for treatments that do not involve surgery.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Although there is a lack of evidence for specific non-operative treatments, most authors recommend at least three to six months before the decision for surgical treatment."
+        }
+      ],
+      "organ": "Knee",
+      "test": "Clinical and radiographic follow-up",
+      "who": "Patients with stable lesions",
+      "start": "At diagnosis",
+      "repeat": "3 to 6 months"
+    },
+    {
+      "text": "Magnetic resonance imaging (MRI) can be used to monitor the healing of the lesion.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "MRI is a valuable tool for diagnosis as well as for monitoring the progression and/or the healing of these lesions."
+        }
+      ],
+      "organ": "Knee",
+      "test": "MRI",
+      "who": "Patients with OCD",
+      "start": "At diagnosis and during treatment",
+      "repeat": "As needed"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors make the diagnosis using the patient's history, a physical check, X-rays, and advanced scans. Elbow ultrasound and new magnetic resonance imaging methods may help find the problem early and stage it in more detail.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnosis is based on the history, physical examination, radiography, and advanced imaging, with elbow ultrasonography and novel magnetic resonance imaging protocols potentially enabling early detection and in-depth staging."
+        }
+      ]
+    },
+    {
+      "text": "MRI is very good at finding the lesion but is not always accurate in telling if the fragment is stable or loose.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Although MRI is the best imaging modality for JOCD with a high diagnostic sensitivity (approximately 100%), it is not possible to predict accurately the stability of the fragment."
+        }
+      ]
+    },
+    {
+      "text": "A keyhole surgery (arthroscopy) is always the first step.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Arthroscopic exploration is always the first step."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "A torn meniscus or a discoid meniscus (a meniscus with an unusual shape) can cause similar symptoms.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Torn meniscus, symptomatic discoid meniscus, osteochondral fracture, patellofemoral syndrome and symptomatic medial plicae can present similar clinical symptoms."
+        }
+      ],
+      "name": "Meniscus problems"
+    },
+    {
+      "text": "Problems in the hip, such as slipped capital femoral epiphysis, can cause pain that feels like it is in the knee.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Knee pain may also originate from a hip pathology like slipped capital femoral epiphysis (SCFE) or Legg–Calve–Perthes disease."
+        }
+      ],
+      "name": "Hip problems"
+    },
+    {
+      "text": "In children aged six to eight years, the normal hardening of the knee bone ends can look odd on scans. This normal process may look like juvenile osteochondritis dissecans.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "In children aged six to eight years, normal ossification of the femoral condyles can have a misleading appearance at imaging and may resemble JOCD."
+        }
+      ],
+      "name": "Normal bone development"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Reducing or stopping sports and other strenuous activities is a favorable approach for conservative treatment.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "A conservative treatment based on restriction of sport and strenuous activities seems a favorable approach, possibly combined with physiokinesitherapy."
+        }
+      ],
+      "name": "Activity restriction",
+      "use": "Conservative treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Using a cast or brace to keep the joint still can be part of the non-surgical treatment.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Non-operative treatment options include: immobilization (casting, bracing, splinting, unloader brace); limited weight-bearing; and activity restriction."
+        }
+      ],
+      "name": "Immobilization",
+      "use": "To rest the joint and allow healing",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Drilling is a surgery used for stable lesions with intact cartilage.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Surgical treatment for stable lesions with intact articular cartilage involves drilling the subchondral bone."
+        }
+      ],
+      "name": "Drilling",
+      "use": "To promote healing in stable lesions with intact cartilage",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Fixation is a surgery used for unstable lesions.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "If the lesion is unstable (mobile), fixation is indicated."
+        }
+      ],
+      "name": "Fixation",
+      "use": "To repair unstable lesions",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For full-thickness defects, doctors may use repair operations. These include marrow stimulation, also called microfractures, OATS, fresh osteochondral allograft, autologous chondrocyte implantation, and matrix-induced autologous chondrocyte implantation.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "There are several salvage techniques for full-thickness defects, such as marrow stimulation (microfractures), OATS, fresh osteochondral allograft, autologous chondrocyte implantation (ACI) and matrix-induced autologous chondrocyte implantation (MACI)."
+        }
+      ],
+      "name": "Salvage procedures (OATS, ACI, etc.)",
+      "use": "For full-thickness defects",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Some studies have found the condition in families, suggesting a possible genetic link.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "An increased incidence of JOCD in monozygotic twins suggests a genetic aetiology to JOCD."
+        },
+        {
+          "src": "S16",
+          "quote": "In a recent study, the proportion of patients with a positive family history of OCD was 14%."
+        }
+      ],
+      "q": "Is there a genetic link?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A child can return to sport once the injury has healed. Their thigh muscle strength must also be back to normal levels.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Return to play is allowed once the lesion has healed and quadriceps strength has returned to within normal limits."
+        }
+      ],
+      "title": "Sports and activity"
+    },
+    {
+      "text": "The condition can cause pain and limit a person's ability to do their usual activities.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "This condition is known to cause pain and discomfort in the knee and can lead to disability and early knee osteoarthritis."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is MRI enough to tell if a lesion is stable?",
+      "a": {
+        "text": "Some sources say MRI is a valuable tool for diagnosis and monitoring.",
+        "evidence": [
+          {
+            "src": "S16",
+            "quote": "MRI is a valuable tool for diagnosis as well as for monitoring the progression and/or the healing of these lesions."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say MRI cannot accurately predict if a fragment is stable, and arthroscopy may be needed.",
+        "evidence": [
+          {
+            "src": "S16",
+            "quote": "Although MRI is the best imaging modality for JOCD with a high diagnostic sensitivity (approximately 100%), it is not possible to predict accurately the stability of the fragment."
+          },
+          {
+            "src": "S14",
+            "quote": "Arthroscopic exploration is always the first step."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Is the lesion stable or unstable?",
+        "What are the chances it will heal with rest?",
+        "What are the signs that it is not healing?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How long should I restrict my activities?",
+        "What exercises can I do to keep my muscles strong?",
+        "When will I have my next scan or check-up?"
+      ]
+    },
+    {
+      "when": "Before returning to sport",
+      "qs": [
+        "How do I know when it is safe to go back to my sport?",
+        "What should I do if the pain comes back?",
+        "Is there a risk of the problem happening again?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not known.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The causes of OCD are unknown; however, repetitive trauma, inflammation, accessory centres of ossification, ischaemia and genetic factors has been proposed."
+        }
+      ]
+    },
+    {
+      "text": "The natural history of the condition, or what happens to it over time without treatment, is not fully understood.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The aetiology of JOCD is unknown and the natural history is poorly characterized in part due to inconsistent and largely retrospective literature."
+        }
+      ]
+    },
+    {
+      "text": "The best way to treat the condition is not clear, and more research is needed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinical practice guidelines have been limited by a paucity of high-level evidence, but a multicenter effort is ongoing to develop accurate and reliable classification systems and multimodal decision-making algorithms with prognostic value."
+        }
+      ]
+    }
+  ]
+}

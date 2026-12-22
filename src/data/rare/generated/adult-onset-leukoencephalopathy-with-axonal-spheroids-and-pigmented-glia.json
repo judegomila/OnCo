@@ -1,0 +1,547 @@
+{
+  "orpha": "313808",
+  "slug": "adult-onset-leukoencephalopathy-with-axonal-spheroids-and-pigmented-glia",
+  "name": "Adult-onset leukoencephalopathy with axonal spheroids and pigmented glia",
+  "synonyms": [
+    "ALSP",
+    "Autosomal dominant leukoencephalopathy with neuroaxonal spheroids",
+    "FPSG",
+    "Familial dementia, Neumann type",
+    "Familial progressive subcortical gliosis",
+    "GPSC",
+    "HDLS",
+    "Hereditary diffuse leukoencephalopathy with spheroids",
+    "POLD",
+    "Pigmentary orthochromatic leukodystrophy",
+    "Subcortical gliosis of Neumann"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:313808",
+      "url": "https://www.orpha.net/en/disease/detail/313808",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Papapetropoulos 2021: Adult-Onset Leukoencephalopathy With Axonal Spheroids and Pigmented Glia: Review of Clinical Manifestations as Foundations for Therapeutic Development",
+      "url": "https://doi.org/10.3389/fneur.2021.788168",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Adams 2018: Adult-onset leukoencephalopathy with axonal spheroids and pigmented glia (ALSP): Integrating the literature on hereditary diffuse leukoencephalopathy with spheroids (HDLS) and pigmentary orthochromatic leukodystrophy (POLD)",
+      "url": "https://doi.org/10.1016/j.jocn.2017.10.060",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Hayer 2026: Natural History of Adult-Onset Leukoencephalopathy with Axonal Spheroids and Pigmented Glia (ALSP): A Retrospective Patient Cohort Study",
+      "url": "https://doi.org/10.1007/s40120-026-00916-0",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "ALSP is a rare condition that harms the white matter of the brain. It usually starts in adulthood. It can cause problems with thinking, mental health symptoms, and movement.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Adult-onset leukoencephalopathy with axonal spheroids and pigmented glia (ALSP) is a rare neurologic disorder that is characterized by demyelination of white matter of the brain, swollen axons and pigmented glial cells."
+      },
+      {
+        "src": "S2",
+        "quote": "The mean age for onset of symptoms of ALSP is primarily in the 4th decade but can span from early adulthood to the 8th decade."
+      },
+      {
+        "src": "S2",
+        "quote": "ALSP is clinically delineated by cognitive dysfunction with neuropsychiatric and motor symptoms."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "ALSP is a worsening brain disease caused by changes in the CSF1R gene. This gene helps manage microglia, which are immune cells in the brain. These genetic changes cause many nerve problems, such as trouble thinking, movement issues, and mental health complications.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Identification of common mutations in the kinase domain of CSF1R , a gene that regulates mononuclear cell lineages, including microglia in both HDLS and POLD, has provided additional evidence that HDLS and POLD should be regarded as a single disease entity."
+        },
+        {
+          "src": "S2",
+          "quote": "The genetic, structural and neuropathophysiologic abnormalities of ALSP result in multiple neurologic symptoms, such as cognitive dysfunction, movement disorders, motor impairment, familial dementia and subcortical gliosis of the Neumann type and neuropsychiatric complications, that result in diminishing quality of life and eventual premature death"
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern, meaning one copy of the changed gene is enough to cause the disorder. However, not everyone with the gene change will show symptoms, a concept known as incomplete penetrance. Some cases are caused by a new gene change that was not present in either parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S2",
+          "quote": "Penetrance of ALSP associated with CSF1R mutations is high, but incomplete, due to de novo mutations and genetic mosaicism."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually confirmed through genetic testing for the CSF1R gene. Brain scans, specifically MRI, show characteristic patterns of white matter damage. Because early symptoms can be vague, the condition is often mistaken for other neurological disorders like frontotemporal dementia or Parkinson's disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis of ALSP is verified through genetic testing and identification of a mutated CSF1R gene in most patients who are afflicted with ALSP."
+        },
+        {
+          "src": "S2",
+          "quote": "MRI scans show distinctive radiological signs that are used to identify white matter lesions in the frontal region, corpus callosum and corticospinal tracts of the brain, as well as recognize enlarged ventricles due to cerebral atrophy."
+        },
+        {
+          "src": "S3",
+          "quote": "Antemortem diagnoses of autopsy-confirmed ALSP vary significantly, and include primary progressive multiple sclerosis, frontotemporal dementia, Alzheimer disease, atypical cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL), corticobasal syndrome, and atypical Parkinson disease, suggesting that ALSP may be significantly underdiagnosed."
+        }
+      ]
+    },
+    {
+      "text": "There are currently no treatments that can stop or reverse the damage to the brain. Care focuses on managing individual symptoms, such as using medication for mood or movement issues, and providing supportive care.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Currently, there are no regulatory-approved, disease modifying therapies for ALSP."
+        },
+        {
+          "src": "S2",
+          "quote": "Symptomatic treatments target the temporary relief of motor, mood and behavior symptoms and provide supportive care with the goal of maintaining quality of life as the disorder progresses."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The mean age for onset of symptoms of ALSP is primarily in the 4th decade but can span from early adulthood to the 8th decade."
+        }
+      ],
+      "value": "4th decade"
+    },
+    {
+      "text": "Primary gene involved",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "ALSP is primarily inherited as an autosomal dominant disorder with CSF1R gene mutations as the most common mutation to date."
+        }
+      ],
+      "value": "CSF1R"
+    },
+    {
+      "text": "Common early symptoms",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cognitive impairment (59%), neuropsychiatric symptoms (44%) including anxiety, depression, apathy, indifference, abulia, irritability, disinhibition and distraction, motor dysfunction (38%) involving parkinsonian symptoms, gait disturbances and spasticity, speech difficulty (19%) and other symptoms (8%) including stroke-like episodes, sensory dysfunction, dizziness, fatigue and epilepsy, were reported in the early stages of ALSP."
+        }
+      ],
+      "value": "Thinking and mood changes"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the CSF1R gene leads to dysfunctional monocytic lineage cells.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mutations of the CSF1R gene codes are transcribed to mutant CSF1R protein with suboptimal receptor function that leads to dysfunctional monocytic lineage cells with reduced survival and abnormal distribution."
+        }
+      ]
+    },
+    {
+      "text": "Damaged microglia are seen as a main cause of CSF1R-related leukoencephalopathy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "impaired microglia are recognized as a primary causative factor underlying CSF1R -related leukoencephalopathy."
+        }
+      ]
+    },
+    {
+      "text": "Shrinking of parts or all of the brain, and thinning of the cortex and corpus callosum, are key signs found in ALSP.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Focal and global brain atrophy as well as thinning of cortex and corpus callosum are other hallmarks found in ALSP."
+        }
+      ]
+    },
+    {
+      "text": "Genetic, structural, and brain function problems in ALSP cause many nerve symptoms. These include trouble thinking, movement issues, physical weakness, and mental health complications.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The genetic, structural and neuropathophysiologic abnormalities of ALSP result in multiple neurologic symptoms, such as cognitive dysfunction, movement disorders, motor impairment, familial dementia and subcortical gliosis of the Neumann type and neuropsychiatric complications"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Early signs and symptoms are often non-specific. They can be hard to tell apart from other neurological disorders.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Signs and symptoms tend to be non-specific in the early stages of the disorder and may be difficult to distinguish from other neurological disorders in the absence of genetic confirmation of CSF1R gene mutations."
+        }
+      ],
+      "age": "Early stages",
+      "title": "Early signs"
+    },
+    {
+      "text": "Onset is typically in the 4th decade, though it can range from early adulthood to the 8th decade.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The mean age for onset of symptoms of ALSP is primarily in the 4th decade but can span from early adulthood to the 8th decade."
+        }
+      ],
+      "age": "4th decade",
+      "title": "Typical onset"
+    },
+    {
+      "text": "As the condition progresses, people may need help with daily tasks and may become unable to walk or speak clearly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the final stages of the disorder, loss of speech and voluntary movements, confinement to bed and a vegetative state are evident."
+        }
+      ],
+      "age": "Later stages",
+      "title": "Advanced stage"
+    }
+  ],
+  "body": [
+    {
+      "text": "A main feature of the disease is white matter that has small holes and lost its protective coating.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "One of the principal neuropathologies consists of vacuolated and demyelinated white matter that is found primarily within the corpus callosum, pyramidal tracts and periventricular region of the frontal and parietal lobes."
+        }
+      ],
+      "part": "Brain",
+      "name": "White matter damage"
+    },
+    {
+      "text": "The corpus callosum often becomes thin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Thinning of the corpus callosum was evident in 88% (23/26) and cortical atrophy in 92% (24/26) of patients."
+        }
+      ],
+      "part": "Brain",
+      "name": "Corpus callosum"
+    },
+    {
+      "text": "The immune cells in the brain, called microglia, decrease in function and number with progression of the disorder.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Other characteristic neuropathological findings of ALSP include deformed astrocytes and pigmented (iron or lipofuscin) microglia cells that decrease in function and number with progression of the disorder."
+        }
+      ],
+      "part": "Brain",
+      "name": "Microglia"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors confirm ALSP with genetic testing. In most patients, this test finds a mutated CSF1R gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis of ALSP is verified through genetic testing and identification of a mutated CSF1R gene in most patients who are afflicted with ALSP."
+        }
+      ]
+    },
+    {
+      "text": "Brain scans (MRI) are used to look for specific patterns of white matter damage and brain shrinkage.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "MRI scans show distinctive radiological signs that are used to identify white matter lesions in the frontal region, corpus callosum and corticospinal tracts of the brain, as well as recognize enlarged ventricles due to cerebral atrophy."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed. Doctors often give other diagnoses before death, such as multiple sclerosis or Alzheimer disease. This suggests ALSP may be underdiagnosed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Antemortem diagnoses of autopsy-confirmed ALSP vary significantly, and include primary progressive multiple sclerosis, frontotemporal dementia, Alzheimer disease, atypical cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL), corticobasal syndrome, and atypical Parkinson disease, suggesting that ALSP may be significantly underdiagnosed."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Frontotemporal dementia",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Antemortem diagnoses of autopsy-confirmed ALSP vary significantly, and include primary progressive multiple sclerosis, frontotemporal dementia, Alzheimer disease, atypical cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL), corticobasal syndrome, and atypical Parkinson disease, suggesting that ALSP may be significantly underdiagnosed."
+        }
+      ],
+      "name": "Frontotemporal dementia"
+    },
+    {
+      "text": "Atypical Parkinson disease",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Antemortem diagnoses of autopsy-confirmed ALSP vary significantly, and include primary progressive multiple sclerosis, frontotemporal dementia, Alzheimer disease, atypical cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL), corticobasal syndrome, and atypical Parkinson disease, suggesting that ALSP may be significantly underdiagnosed."
+        }
+      ],
+      "name": "Atypical Parkinson disease"
+    },
+    {
+      "text": "Primary progressive multiple sclerosis",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Antemortem diagnoses of autopsy-confirmed ALSP vary significantly, and include primary progressive multiple sclerosis, frontotemporal dementia, Alzheimer disease, atypical cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL), corticobasal syndrome, and atypical Parkinson disease, suggesting that ALSP may be significantly underdiagnosed."
+        }
+      ],
+      "name": "Primary progressive multiple sclerosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Medicines used for Parkinson's disease are sometimes used to help with movement symptoms, though they are not very effective.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dopaminergic drugs are used off-label to treat Parkinsonian symptoms with limited effectiveness because dopaminergic neurons are usually unaffected in the substantia nigra of patients with ALSP."
+        }
+      ],
+      "name": "Dopaminergic drugs",
+      "use": "Movement symptoms",
+      "watch": "Limited effectiveness",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines that help with memory are sometimes used, but they only provide a small amount of help with thinking problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As some symptoms of ALSP are similar to those of patients with AD, cholinesterase inhibitors have been prescribed but elicit minimal stabilization of symptoms of cognitive deficiency in patients with ALSP."
+        }
+      ],
+      "name": "Cholinesterase inhibitors",
+      "use": "Thinking problems",
+      "watch": "Minimal stabilization",
+      "standing": "In use"
+    },
+    {
+      "text": "Antidepressants can help with mood changes in the short term.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Antidepressants offer modest short-term efficacy for depression"
+        }
+      ],
+      "name": "Antidepressants",
+      "use": "Mood changes",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Antipsychotic drugs are sometimes given carefully to people with ALSP. This is because of side effects, including extrapyramidal symptoms and safety issues.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "antipsychotic drugs are occasionally prescribed with caution for patients with ALSP because of the side effects including extrapyramidal symptoms and safety issues."
+        }
+      ],
+      "name": "Antipsychotic drugs",
+      "use": "Patients with ALSP",
+      "watch": "Movement side effects",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines to relax muscles are used to help with stiffness.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Muscle relaxants for spasticity, anti-epileptic medications (e.g., benzodiazepines, gabapentin, valproic acid) generalized epileptic seizures and antibiotics for pneumonia and urinary tract infections have shown some benefit in patients with ALSP."
+        }
+      ],
+      "name": "Muscle relaxants",
+      "use": "Stiffness",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines to prevent seizures are used if a person has fits.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Muscle relaxants for spasticity, anti-epileptic medications (e.g., benzodiazepines, gabapentin, valproic acid) generalized epileptic seizures and antibiotics for pneumonia and urinary tract infections have shown some benefit in patients with ALSP."
+        }
+      ],
+      "name": "Anti-epileptic medications",
+      "use": "Seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Antibiotics used for lung infections and bladder infections have helped some people with ALSP.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Muscle relaxants for spasticity, anti-epileptic medications (e.g., benzodiazepines, gabapentin, valproic acid) generalized epileptic seizures and antibiotics for pneumonia and urinary tract infections have shown some benefit in patients with ALSP."
+        }
+      ],
+      "name": "Antibiotics",
+      "use": "Infections",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Physical, occupational, and speech therapy are important to help people stay as independent as possible for as long as they can.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Physical, occupational and speech therapy are essential to maintain patient mobility, self-dependence and execution of daily living for as long as possible."
+        }
+      ],
+      "name": "Therapies",
+      "use": "Daily living",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is passed down in an autosomal dominant way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Not everyone with the gene change will show symptoms. This is called incomplete penetrance.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Penetrance of ALSP associated with CSF1R mutations is high, but incomplete, due to de novo mutations and genetic mosaicism."
+        }
+      ],
+      "q": "Will everyone with the gene change get the condition?"
+    },
+    {
+      "text": "Some cases are caused by a new gene change that was not present in either parent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although de novo mutations of CSF1R have been reported, they are less common."
+        }
+      ],
+      "q": "Can it happen if neither parent has it?"
+    }
+  ],
+  "living": [
+    {
+      "text": "As the condition progresses, people may need more help with daily tasks and may have to stop working.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Progression of the cognitive and motor deficits elicits a significant diminution in quality of life and disruption of employment."
+        }
+      ],
+      "title": "Work and daily life"
+    },
+    {
+      "text": "As mental health symptoms of ALSP get worse, they can cause more trouble thinking, severe low mood, lack of interest, worry, anger, and family dementia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Progression of the neuropsychiatric aspects of ALSP can lead to further cognitive decline, severe depression, apathy, anxiety, irritability and familial dementia and subcortical gliosis of the Neumann type."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Genetic counseling for the patient and relatives is needed. It explains the chance of inheritance and helps decide on genetic testing for relatives.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genetic counseling of the patient and relatives is necessary to explain the probability of inheritance and assist in the decision making of genetic testing of relatives."
+        }
+      ],
+      "title": "Family support"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis?",
+        "How likely is it that other family members have the gene change?",
+        "What kind of support is available for our family?"
+      ]
+    },
+    {
+      "when": "Managing symptoms",
+      "qs": [
+        "Which treatments are most likely to help with the current symptoms?",
+        "How often should we have brain scans to check for changes?",
+        "What should we do if a new symptom appears?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "How can we prepare for changes in daily living?",
+        "What are the signs that the condition is getting worse?",
+        "Who can we contact for specialist advice or support?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood how the condition progresses from person to person.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "However, the natural history (NH) of this disease is not yet fully understood."
+        }
+      ]
+    },
+    {
+      "text": "There are no treatments that have been proven to stop the damage to the brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Currently, there are no regulatory-approved, disease modifying therapies for ALSP."
+        }
+      ]
+    }
+  ]
+}

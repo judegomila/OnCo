@@ -1,0 +1,636 @@
+{
+  "orpha": "464",
+  "slug": "incontinentia-pigmenti",
+  "name": "Incontinentia pigmenti",
+  "synonyms": [
+    "Bloch-Siemens syndrome",
+    "Bloch-Sulzberger syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:464",
+      "url": "https://www.orpha.net/en/disease/detail/464",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bodemer 2020: Multidisciplinary consensus recommendations from a European network for the diagnosis and practical management of patients with incontinentia pigmenti",
+      "url": "https://doi.org/10.1111/jdv.16403",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Wolf 2015: High-dose glucocorticoid therapy in the management of seizures in neonatal incontinentia pigmenti: a case report",
+      "url": "https://doi.org/10.1177/0883073813517509",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Michel 2020: Early management of sight threatening retinopathy in incontinentia pigmenti",
+      "url": "https://doi.org/10.1186/s13023-020-01509-2",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Chun 2010: Delayed onychodystrophy of incontinentia pigmenti: an evidence-based review of epidemiology, diagnosis and management",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20514792/",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Pizzamiglio 2017: Cognitive-behavioural phenotype in a group of girls from 1.2 to 12 years old with the Incontinentia Pigmenti syndrome: Recommendations for clinical management",
+      "url": "https://doi.org/10.1080/21622965.2016.1188388",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Moon 2026: Consensus Guidance for Screening, Classification, and Treatment of Retinopathy Associated with Incontinentia Pigmenti",
+      "url": "https://doi.org/10.1016/j.xops.2026.101293",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Greene-Roethke 2017: Incontinentia Pigmenti: A Summary Review of This Rare Ectodermal Dysplasia With Neurologic Manifestations, Including Treatment Protocols",
+      "url": "https://doi.org/10.1016/j.pedhc.2017.07.003",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Cammarata-Scalisi 2019: Incontinentia Pigmenti",
+      "url": "https://doi.org/10.1016/j.ad.2018.10.004",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "How 2022: Uncovering incontinentia pigmenti: From DNA sequence to pathophysiology",
+      "url": "https://doi.org/10.3389/fped.2022.900606",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Islam 2022: Incontinentia pigmenti and the eye",
+      "url": "https://doi.org/10.1097/icu.0000000000000863",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Rosser 2024: Incontinentia pigmenti",
+      "url": "https://doi.org/10.1016/j.spen.2024.101156",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Fusco 2007: Clinical diagnosis of incontinentia pigmenti in a cohort of male patients",
+      "url": "https://doi.org/10.1016/j.jaad.2006.09.019",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Pettigrew 2000: A pregnancy following PGD for X-linked dominant [correction of X-linked autosomal dominant] incontinentia pigmenti (Bloch-Sulzberger syndrome): case report",
+      "url": "https://doi.org/10.1093/humrep/15.12.2650",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Fusco 2019: The Incontinentia Pigmenti Genetic Biobank: study design and cohort profile to facilitate research into a rare disease worldwide",
+      "url": "https://doi.org/10.1038/s41431-019-0451-0",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Incontinentia pigmenti is a rare genetic condition that affects the skin, eyes, brain, teeth, hair and nails. It is caused by a change in the IKBKG gene. Most people with it are girls, because the condition is often not compatible with life in boys.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Incontinentia pigmenti (IP) is a rare multisystemic X-linked dominant genetic disorder characterized by highly diagnostic skin lesions."
+      },
+      {
+        "src": "S8",
+        "quote": "Incontinentia pigmenti is a rare neuroectodermal dysplasia caused by a defect in the IKBKG gene (formerly known as NEMO). There are 27.6 new cases per year worldwide; 65% to 75% are sporadic mutations, and 25% to 35% are familial. It is usually lethal in males, but females survive because of X-inactivation mosaicism."
+      },
+      {
+        "src": "S9",
+        "quote": "These changes are the main diagnostic criteria and they evolve in 4 stages, in association with other abnormalities affecting the central nervous system, eyes, teeth, mammary glands, hair, nails, skin, and other parts of the body."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Incontinentia pigmenti is a rare genetic condition that affects several parts of the body, including the skin, eyes, brain, teeth, hair and nails. It is caused by a change in the IKBKG gene, which is on the X chromosome. Because of how the X chromosome works, the condition is usually seen in girls. In boys, it is usually lethal, though a small number of boys with a specific type of genetic change can be affected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Incontinentia pigmenti (IP) is a rare multisystemic X-linked dominant genetic disorder characterized by highly diagnostic skin lesions."
+        },
+        {
+          "src": "S8",
+          "quote": "Incontinentia pigmenti is a rare neuroectodermal dysplasia caused by a defect in the IKBKG gene (formerly known as NEMO). There are 27.6 new cases per year worldwide; 65% to 75% are sporadic mutations, and 25% to 35% are familial. It is usually lethal in males, but females survive because of X-inactivation mosaicism."
+        },
+        {
+          "src": "S15",
+          "quote": "Eighteen male patients with incontinentia pigmenti (IP) showed the characteristic clinical features and, when examined, histologic skin defects observed in female patients with IP. Six of the patients had neurologic, ophthalmologic, or dental manifestations as well. Three patients showed evidence by polymerase chain reaction analysis of both the normal NEMO gene and the exon 4-10 deletion in NEMO that occurs in the majority of affected girls with IP, confirming postzygotic mosaicism for the NEMO gene."
+        },
+        {
+          "src": "S9",
+          "quote": "These changes are the main diagnostic criteria and they evolve in 4 stages, in association with other abnormalities affecting the central nervous system, eyes, teeth, mammary glands, hair, nails, skin, and other parts of the body."
+        }
+      ]
+    },
+    {
+      "text": "The skin changes are the most common and often the first sign. They typically appear in four stages during the first year of life. These skin changes are very helpful for making a diagnosis, but the condition can also affect the eyes and brain in serious ways, so a full check-up is important soon after the skin signs appear.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The disorder is typically identified by unique skin findings, a series of four stages that emerge throughout the first year of life. The central nervous system manifestations in the eye and in the brain cause the most disability."
+        },
+        {
+          "src": "S2",
+          "quote": "The diagnosis of IP must be promptly performed to detect potential extracutaneous manifestations, thus allowing the timely implementation of specific therapeutic and monitoring strategies. Eye involvement can be a therapeutic urgency, and central nervous system (CNS) involvement requires a very rigorous long-term follow-up."
+        }
+      ]
+    },
+    {
+      "text": "Eye problems can be a medical emergency. The blood vessels in the retina can become damaged, which can lead to the retina pulling away from the back of the eye. This can cause permanent blindness. Because of this, all children with the condition need an early, comprehensive retinal examination.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Early blindness secondary to incurable retinal detachment is one of the main complications of incontinentia pigmenti (IP). The efficiency of ophthalmological management for preventing such evolution has not been proven. The objective of this retrospective study was to report a screening and treatment strategy of the vascular retinopathy in newborns and infants with IP."
+        },
+        {
+          "src": "S7",
+          "quote": "Incontinentia pigmenti (IP) is a rare genetic condition that can lead to blindness. Clinical practice for screening for the ocular complications of IP is variable. Current literature lacks consensus for the screening, classification, and treatment of IP-related eye disease despite substantial risk of retinal detachment (RD) and blindness."
+        }
+      ]
+    },
+    {
+      "text": "Brain involvement can also be serious. In the first weeks of life, changes in the small blood vessels can cause areas of the brain to be damaged, which can lead to seizures, movement problems, and difficulties with learning. Some children have no brain problems at all, while others have significant long-term effects. Because of this wide range, each child needs their own careful plan for checking and support.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "In the neonatal period, while the pathophysiology is poorly understood, inflammatory microvascular changes can lead to ischemic strokes in non-vascular territories and acute disseminated encephalomyelitis, resulting in serious chronic neurologic sequelae such as epilepsy, cerebral palsy and intellectual disability."
+        },
+        {
+          "src": "S6",
+          "quote": "A total of 14 girls (age range: from 1 year and 2 months to 12 years and 10 months) with IP and the IKBKG/NEMO gene deletion were submitted to a cognitive assessment including intelligence scales, language and visuo-spatial competence tests, learning ability tests, and a behavioural assessment. Five girls had severe to mild intellectual deficiencies and the remaining nine had a normal neurodevelopment."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for the condition. Care focuses on managing the different problems as they appear. A team of different specialists working together is important for looking after a child with this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There are no specific therapies available for the manifestations of incontinentia pigmenti."
+        },
+        {
+          "src": "S18",
+          "quote": "At present, there is neither definitive cure available nor are there any sufficiently reliable insights to predict the severity of the disease."
+        },
+        {
+          "src": "S9",
+          "quote": "The aim of this brief review is to highlight the clinical features of this genodermatosis and underline the importance of case-by-case interdisciplinary management, including genetic counseling."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, United States: 1-9 / 1 000 000. Prevalence at birth, Europe: 1-9 / 100 000. Point prevalence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1 to 9 in 1,000,000"
+    },
+    {
+      "text": "What it is caused by",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: IKBKG."
+        }
+      ],
+      "value": "IKBKG gene"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked dominant."
+        }
+      ],
+      "value": "X-linked dominant"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "value": "Newborn period"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the IKBKG gene on the X chromosome means that a protein called NEMO does not work properly. This protein is involved in a pathway that helps cells respond to inflammation.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The disease is known to be caused by recurrent deletion of exons 4-10 of the Inhibitor Of Nuclear Factor Kappa B Kinase Regulatory Subunit Gamma ( IKBKG) gene located at the Xq28 chromosomal region, which encodes for NEMO/IKKgamma, a regulatory protein involved in the nuclear factor kappa B (NF-κB) signaling pathway."
+        },
+        {
+          "src": "S10",
+          "quote": "NF-κB plays a prominent role in the modulation of cellular proliferation, apoptosis, and inflammation."
+        }
+      ]
+    },
+    {
+      "text": "Because the protein does not work as it should, the body's normal response to inflammation is disrupted. This can affect the small blood vessels in the brain.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "NF-κB plays a prominent role in the modulation of cellular proliferation, apoptosis, and inflammation. IKBKG mutation that results in a loss-of-function or dysregulated NF-κB pathway contributes to the pathophysiology of IP."
+        },
+        {
+          "src": "S13",
+          "quote": "In the neonatal period, while the pathophysiology is poorly understood, inflammatory microvascular changes can lead to ischemic strokes in non-vascular territories and acute disseminated encephalomyelitis, resulting in serious chronic neurologic sequelae such as epilepsy, cerebral palsy and intellectual disability."
+        }
+      ]
+    },
+    {
+      "text": "In the skin, this leads to the characteristic skin changes that appear in the first year of life. In the eyes, it can damage the blood vessels in the retina. In the brain, it can cause areas of damage that lead to seizures or movement problems.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "In the neonatal period, while the pathophysiology is poorly understood, inflammatory microvascular changes can lead to ischemic strokes in non-vascular territories and acute disseminated encephalomyelitis, resulting in serious chronic neurologic sequelae such as epilepsy, cerebral palsy and intellectual disability."
+        },
+        {
+          "src": "S8",
+          "quote": "The disorder is typically identified by unique skin findings, a series of four stages that emerge throughout the first year of life."
+        },
+        {
+          "src": "S4",
+          "quote": "The objective of this retrospective study was to report a screening and treatment strategy of the vascular retinopathy in newborns and infants with IP."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the skin changes settle. Nail changes can appear much later, even after the skin looks fine.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "nail lesions are delayed and destructive in nature, despite the clinically resolved cutaneous lesions, and require continual vigilance by pediatricians and dermatologist."
+        },
+        {
+          "src": "S9",
+          "quote": "These changes are the main diagnostic criteria and they evolve in 4 stages, in association with other abnormalities affecting the central nervous system, eyes, teeth, mammary glands, hair, nails, skin, and other parts of the body."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the first year, the skin changes move through their different stages. The brain and eyes can also be affected during this time. Some children may have seizures or movement problems that become noticeable in this period.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The disorder is typically identified by unique skin findings, a series of four stages that emerge throughout the first year of life."
+        },
+        {
+          "src": "S13",
+          "quote": "In the neonatal period, while the pathophysiology is poorly understood, inflammatory microvascular changes can lead to ischemic strokes in non-vascular territories and acute disseminated encephalomyelitis, resulting in serious chronic neurologic sequelae such as epilepsy, cerebral palsy and intellectual disability."
+        },
+        {
+          "src": "S4",
+          "quote": "The objective of this retrospective study was to report a screening and treatment strategy of the vascular retinopathy in newborns and infants with IP."
+        }
+      ],
+      "age": "First year of life",
+      "title": "Skin changes and brain/eye involvement"
+    },
+    {
+      "text": "As the child reaches school age, learning and behaviour can be assessed. Some children have no learning difficulties, while others have specific problems with things like maths.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Four girls were of school age and two of these showed no intellectual disability, but had specific disabilities in calculation and arithmetic reasoning. This is the first description of the cognitive-behavioural profile in relation to developmental age. We stress the importance of an early assessment of learning abilities in individuals with IP without intellectual deficiencies to prevent the onset of any such deficit."
+        }
+      ],
+      "age": "School age",
+      "title": "Learning and behaviour"
+    },
+    {
+      "text": "Nail changes can appear much later, sometimes 20 years or more after the skin changes first appeared. They can affect several fingers or toes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "nail lesions are most common on the first three digits of the hands, can affect multiple digits on multiple limbs, present from three to 45 years of age, and present on average over 20 years after skin lesions present."
+        }
+      ],
+      "age": "Childhood to adulthood",
+      "title": "Late nail changes"
+    }
+  ],
+  "body": [
+    {
+      "text": "Blisters, red patches and areas of lighter or darker skin are very common and are often the first sign. These changes usually settle over time.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of skin pigmentation: Very frequent (99-80%). Erythema: Very frequent (99-80%). Verrucous papule: Very frequent (99-80%). Pustular rash: Very frequent (99-80%). Vesicular eruption: Very frequent (99-80%)."
+        },
+        {
+          "src": "S8",
+          "quote": "The disorder is typically identified by unique skin findings, a series of four stages that emerge throughout the first year of life."
+        },
+        {
+          "src": "S5",
+          "quote": "nail lesions are delayed and destructive in nature, despite the clinically resolved cutaneous lesions, and require continual vigilance by pediatricians and dermatologist."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin changes"
+    },
+    {
+      "text": "The eyes can be affected in a serious way. Problems with the blood vessels in the retina can lead to the retina pulling away. This can cause permanent blindness if not treated early.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Early blindness secondary to incurable retinal detachment is one of the main complications of incontinentia pigmenti (IP)."
+        },
+        {
+          "src": "S7",
+          "quote": "Incontinentia pigmenti (IP) is a rare genetic condition that can lead to blindness. Clinical practice for screening for the ocular complications of IP is variable. Current literature lacks consensus for the screening, classification, and treatment of IP-related eye disease despite substantial risk of retinal detachment (RD) and blindness."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eye problems"
+    },
+    {
+      "text": "The brain can be affected, leading to seizures, movement problems, and difficulties with learning. Some children have no brain problems, while others have significant long-term effects.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "In the neonatal period, while the pathophysiology is poorly understood, inflammatory microvascular changes can lead to ischemic strokes in non-vascular territories and acute disseminated encephalomyelitis, resulting in serious chronic neurologic sequelae such as epilepsy, cerebral palsy and intellectual disability."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Spasticity: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerve problems"
+    },
+    {
+      "text": "Teeth can be affected in several ways. Some children have fewer teeth than usual, or teeth that are smaller or shaped differently. Teeth may also come in later than expected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypodontia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed eruption of primary teeth: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal dental morphology: Frequent (79-30%)."
+        }
+      ],
+      "part": "Teeth",
+      "name": "Tooth problems"
+    },
+    {
+      "text": "Hair and nails can also be affected. Some people have thinning hair or patches of missing hair. Nail changes can appear later, affecting the shape or strength of the nails.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Alopecia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nail dystrophy: Frequent (79-30%)."
+        },
+        {
+          "src": "S5",
+          "quote": "nail lesions are most common on the first three digits of the hands, can affect multiple digits on multiple limbs, present from three to 45 years of age, and present on average over 20 years after skin lesions present."
+        }
+      ],
+      "part": "Hair and nails",
+      "name": "Hair and nail changes"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Eye checks should start as soon as possible after the diagnosis is made. A specialist should look at the back of the eye, often using a special camera or dye, to check for problems with the blood vessels.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Ocular screening should be performed in all cases of IP as soon as possible after diagnosis."
+        },
+        {
+          "src": "S7",
+          "quote": "infants diagnosed with IP should receive an early, comprehensive retinal examination, ideally with widefield fluorescein angiography."
+        },
+        {
+          "src": "S4",
+          "quote": "Patients had undergone systematic indirect ophthalmoscopy examination, looking for signs of peripheric retinal vasculopathy, according to a standardized schedule: at diagnosis, at age 1, 2, 3, 6, 9, 12, 18 and 24 months, and then once a year."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Retinal examination",
+      "who": "All children with the condition",
+      "start": "As soon as possible after diagnosis",
+      "repeat": "At diagnosis, at age 1, 2, 3, 6, 9, 12, 18 and 24 months, and then once a year"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition can be missed in the first few weeks of life, especially if the skin changes are not obvious. It is important to have a full check-up of the eyes and brain soon after the skin signs appear, as these problems can be serious and need early treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disease can be misdiagnosed in infants, and complications affecting the eyes and/or the brain can be severe. Our objective was to highlight the urgency of an appropriate diagnosis and management strategy, as soon as the first symptoms appear, and the need for a well-codified monitoring strategy for each child."
+        }
+      ]
+    },
+    {
+      "text": "In boys, the condition is usually not compatible with life, so it is rarely diagnosed. However, a small number of boys with a specific type of genetic change, where some cells have the change and some do not, can be affected. This is called mosaicism.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Eighteen male patients with incontinentia pigmenti (IP) showed the characteristic clinical features and, when examined, histologic skin defects observed in female patients with IP. Six of the patients had neurologic, ophthalmologic, or dental manifestations as well. Three patients showed evidence by polymerase chain reaction analysis of both the normal NEMO gene and the exon 4-10 deletion in NEMO that occurs in the majority of affected girls with IP, confirming postzygotic mosaicism for the NEMO gene."
+        },
+        {
+          "src": "S8",
+          "quote": "It is usually lethal in males, but females survive because of X-inactivation mosaicism."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Laser treatment is used to treat problems with the blood vessels in the retina. It is done under a general anaesthetic, so the child is asleep. The aim is to stop the abnormal blood vessels from growing and to prevent the retina from pulling away. In one study of 19 children, no one had the retina pull away during the follow-up period.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Urgent laser therapy was performed under anesthesia in case of signs of retinal ischemia. Nineteen children files (17 girls) were studied. Median age at IP diagnosis was 1 day [0-44]; median age at first retinal evaluation was 25 days. Retinal manifestations occurred in 7 patients (n = 10/38 eyes, 26.3%); they were diagnosed at median age 19 days [3-59]. These patients underwent one or two ablative session per eye (mean 1.7, median 2), under general anaesthesia. No retinal detachment or fold occurred during the follow-up (median 6 years [3-9.8])."
+        }
+      ],
+      "name": "Laser treatment for the retina",
+      "use": "To treat problems with the blood vessels in the retina and prevent the retina from pulling away",
+      "watch": "It is done under a general anaesthetic, so there are the usual risks of being put to sleep.",
+      "standing": "In use"
+    },
+    {
+      "text": "A medicine called anti-VEGF can be put into the eye to help the abnormal blood vessels go away. Early results are promising, but there is a risk that the abnormal blood vessels can come back later, so the eye needs to be checked regularly for a long time.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Early data indicates that antivascular endothelial growth factor therapy can induce retinal revascularization, but runs the risk of late recurrent neovascularization and requires long-term monitoring."
+        }
+      ],
+      "name": "Anti-VEGF medicine for the eye",
+      "use": "To help the abnormal blood vessels in the retina go away",
+      "watch": "There is a risk that the abnormal blood vessels can come back later, so the eye needs to be checked regularly for a long time.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is passed down in a way called X-linked dominant. This means the change is on the X chromosome. Girls have two X chromosomes, so if one has the change, they can be affected. Boys have one X and one Y chromosome, so if their X has the change, they are usually affected in a more serious way, and it is often not compatible with life.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked dominant."
+        },
+        {
+          "src": "S8",
+          "quote": "It is usually lethal in males, but females survive because of X-inactivation mosaicism."
+        }
+      ],
+      "q": "How is it passed down in families?"
+    },
+    {
+      "text": "Most of the time, the change happens for the first time in the child, and is not passed down from a parent. This is called a new, or sporadic, change. In about a quarter to a third of cases, a parent has the change and can pass it on to their children.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "There are 27.6 new cases per year worldwide; 65% to 75% are sporadic mutations, and 25% to 35% are familial."
+        }
+      ],
+      "q": "Did it come from a parent, or is it new?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Movement can be affected in some children, leading to stiffness.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Spasticity: Occasional (29-5%)."
+        }
+      ],
+      "title": "Movement and physical therapy"
+    },
+    {
+      "text": "Pregnancy is possible for women with the condition. A genetic counsellor can talk through the chances for future children and the options for testing. Some families choose to have testing before a pregnancy starts.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Following genetic counselling, a mildly affected female carrier diagnosed in infancy with a de novo mutation was referred for preimplantation sexing, unusually selecting for male gender, with an acceptance of either normality or early miscarriage in an affected male."
+        }
+      ],
+      "title": "Pregnancy and family planning"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How often do eye problems happen?",
+      "a": {
+        "text": "In one study, eye problems were found in 7 children, or 26.3% of the eyes checked.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Retinal manifestations occurred in 7 patients (n = 10/38 eyes, 26.3%); they were diagnosed at median age 19 days [3-59]."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say that eye problems are very common, and that the risk of the retina pulling away is substantial, which is why all children need an early, comprehensive retinal examination.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "Due to the high prevalence of retinal involvement in IP, infants diagnosed with IP should receive an early, comprehensive retinal examination, ideally with widefield fluorescein angiography."
+          },
+          {
+            "src": "S7",
+            "quote": "Current literature lacks consensus for the screening, classification, and treatment of IP-related eye disease despite substantial risk of retinal detachment (RD) and blindness."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the plan for checking my child's eyes, and how often will these checks happen?",
+        "What are the signs that my child's eyes need to be checked urgently?",
+        "Who will be looking after my child's brain and nerves, and what will the checks involve?"
+      ]
+    },
+    {
+      "when": "When talking about the future",
+      "qs": [
+        "What are the chances that my child's siblings or future children could be affected?",
+        "What kind of support might my child need at school, and how can we get it?",
+        "What should we watch for as my child grows up, and when should we worry?"
+      ]
+    },
+    {
+      "when": "When something changes",
+      "qs": [
+        "What should we do if my child has a seizure, and who should we call?",
+        "What are the signs that my child's eyes are getting worse, and how quickly do we need to get help?",
+        "Can we have a copy of the plan for my child's care, so we can share it with other doctors?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known why some children have serious problems with their eyes or brain, while others have very mild or no problems at all. The change in the gene does not seem to predict how severe the condition will be.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "To date, the clinical genotype-phenotype correlation remains unclear due to its highly variable phenotypic expressivity."
+        },
+        {
+          "src": "S18",
+          "quote": "At present, there is neither definitive cure available nor are there any sufficiently reliable insights to predict the severity of the disease."
+        }
+      ]
+    },
+    {
+      "text": "It is not fully understood why the small blood vessels in the brain are affected in the first weeks of life.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "In the neonatal period, while the pathophysiology is poorly understood, inflammatory microvascular changes can lead to ischemic strokes in non-vascular territories and acute disseminated encephalomyelitis, resulting in serious chronic neurologic sequelae such as epilepsy, cerebral palsy and intellectual disability."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how well the eye treatments will work over a long time, or whether the abnormal blood vessels in the retina can come back after treatment. More studies are needed to find out.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Early data indicates that antivascular endothelial growth factor therapy can induce retinal revascularization, but runs the risk of late recurrent neovascularization and requires long-term monitoring."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,543 @@
+{
+  "orpha": "293812",
+  "slug": "fixed-drug-eruption",
+  "name": "Fixed drug eruption",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S2": {
+      "label": "Patel 2020: Fixed Drug Eruptions: An Update, Emphasizing the Potentially Lethal Generalized Bullous Fixed Drug Eruption",
+      "url": "https://doi.org/10.1007/s40257-020-00505-3",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Anderson 2021: A Review of Fixed Drug Eruption with a Special Focus on Generalized Bullous Fixed Drug Eruption",
+      "url": "https://doi.org/10.3390/medicina57090925",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Fixed drug eruption is a skin reaction that returns in the same place when a person takes a specific medicine. It usually causes a red or purple patch that may blister and then leave dark skin. The most common form, localized FDE, settles on its own once the medicine is stopped, but a widespread blistering form can be serious.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "A fixed drug eruption (FDE) is a relatively common reaction associated with more than 100 medications. It is defined as a same-site recurrence with exposure to a particular medication."
+      },
+      {
+        "src": "S3",
+        "quote": "The typical morphology of FDE is a solitary, well-demarcated erythematous to violaceous, round to oval patch with a dusky center (a–c)."
+      },
+      {
+        "src": "S3",
+        "quote": "The lesions may present as blisters, vesicles, and/or bullae, that rupture easily, leaving erosions or shallow ulcers (d,e)."
+      },
+      {
+        "src": "S3",
+        "quote": "After the acute inflammation has resolved, post-inflammatory hyperpigmentation lasting weeks to months typically remains."
+      },
+      {
+        "src": "S2",
+        "quote": "The most common category of FDE, localized FDE, whether bullous or non-bullous, is self-limited."
+      },
+      {
+        "src": "S2",
+        "quote": "Failure to remove the causative agent in localized FDE can lead to recurrence, which is associated with increased inflammation, hyperpigmentation, and risk of a potentially lethal generalized bullous FDE (GBFDE), which may resemble Stevens-Johnson syndrome (SJS) or toxic epidermal necrolysis (TEN)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Fixed drug eruption (FDE) is a skin reaction to a medicine. A rash appears in the same spot each time a particular drug is taken. With each new episode, the rash can spread to other areas. The spots may have blisters or fluid-filled bumps on top. When these cover a large part of the body, it is called generalized bullous fixed drug eruption (GBFDE).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fixed drug eruption (FDE) is a cutaneous adverse drug reaction characterized by the onset of rash at a fixed location on the body each time a specific medication is ingested. With each recurrence, the eruption can involve additional sites. Lesions can have overlying vesicles and/or bullae, and when they cover a significant percentage of body surface area, the eruption is referred to as generalized bullous fixed drug eruption (GBFDE)."
+        }
+      ]
+    },
+    {
+      "text": "The usual spot is a single, clearly edged, red to purple, round or oval patch with a dark centre. After the acute inflammation has settled, darkening of the skin (post-inflammatory hyperpigmentation) usually remains for weeks to months. The spots may appear as blisters, small fluid-filled bumps, or larger blisters. These can burst easily, leaving raw areas or shallow ulcers.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The typical morphology of FDE is a solitary, well-demarcated erythematous to violaceous, round to oval patch with a dusky center (a–c). After the acute inflammation has resolved, post-inflammatory hyperpigmentation lasting weeks to months typically remains. The lesions may present as blisters, vesicles, and/or bullae, that rupture easily, leaving erosions or shallow ulcers (d,e)."
+        }
+      ]
+    },
+    {
+      "text": "FDE is driven by CD8+ memory T cells that sit in the basal layer of the epidermis in quiet FDE spots. Within 24 hours of taking the responsible medicine, these CD8+ T cells move up through the epidermis. They make cytokines such as interferon-gamma and TNF-alpha. They also take on the look of a natural killer cell, showing the surface marker CD56 and the killing molecules granzyme B and perforin. This activity causes the epidermal cell death seen in FDE.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FDE is mediated by CD8+ memory T cells that reside in the basal layer of the epidermis of resting FDE lesions. Within 24 h of ingestion of a culprit medication, these CD8+ T cells migrate upward in the epidermis, produce cytokines such as interferon-gamma and TNF-alpha, and take on the phenotype of a natural killer cell, expressing the cell surface molecule CD56 as well as the cytotoxic molecules granzyme B and perforin. This activity leads to the epidermal necrosis that is observed in FDE."
+        }
+      ]
+    },
+    {
+      "text": "The medicines that most often trigger FDE differ from place to place. In France, a review of cases over three years found acetaminophen was the top cause. Non-steroidal anti-inflammatory drugs (NSAIDs) like piroxicam, naproxen, and ibuprofen came next. A 14-year study in Tunisia found NSAIDs were the drug group most often linked to FDE. Antibiotics followed, particularly amoxicillin, levofloxacin, and doxycycline. In Pakistan, an analysis of 450 cases found trimethoprim/sulfamethoxazole caused 73% of them.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most common causative drugs differ depending on the geographic area. In one retrospective analysis of FDEs in a three-year period in France, the most common etiologic agent was acetaminophen, followed by NSAIDs like piroxicam, naproxen, and ibuprofen. A study over a 14-year period in Tunisia demonstrated NSAIDS as the drug category most commonly associated with FDE, followed by antibiotics, especially amoxicillin, levofloxacin, and doxycycline. An analysis of 450 cases in Pakistan revealed trimethoprim/sulfamethoxazole as the causative agent in 73% of cases."
+        }
+      ]
+    },
+    {
+      "text": "Doctors can often diagnose FDE by looking at the skin and asking about past rashes after taking a drug. If the signs are unclear, especially in types like generalized bullous FDE (GBFDE) or the non-pigmenting subtype, a skin biopsy may be needed. Under a microscope, FDE shows a specific pattern called vacuolar interface dermatitis. It also shows white blood cells, specifically eosinophils and lymphocytes, gathering around blood vessels in both the upper and deeper layers of the skin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of FDE can often be made on clinical grounds based on distinctive appearance and history of a similar eruption with drug exposure. However, when the presentation is ambiguous, especially in variants of FDE such as GBFDE or the nonpigmenting subtype, a biopsy may be performed. Histopathologically, FDE is characterized by vacuolar interface dermatitis with both superficial and deep perivascular infiltration of eosinophils and lymphocytes."
+        }
+      ]
+    },
+    {
+      "text": "In general, FDE treatment is to find and stop the responsible medicine. This is also the main treatment for GBFDE. There are many reports of GBFDE patients whose skin problems resolved after stopping the cause drug and receiving supportive care alone. However, topical steroids and short courses of systemic steroids, most often oral prednisone or prednisolone, are often used to treat GBFDE.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In general, the treatment for FDE is the identification and discontinuation of the culprit medication. This is also the mainstay of therapy for GBFDE. There have been numerous reports of patients with GBFDE whose skin findings resolved with discontinuation of the causative drug and supportive care alone. However, topical steroids as well as short courses of systemic steroids, most commonly oral prednisone or prednisolone, are often used to treat GBFDE."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Fixed drug eruption is a relatively common reaction associated with more than 100 medications.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A fixed drug eruption (FDE) is a relatively common reaction associated with more than 100 medications."
+        }
+      ],
+      "value": "100+ medications"
+    },
+    {
+      "text": "The most common type of FDE, localized FDE, whether it has blisters or not, is self-limited.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common category of FDE, localized FDE, whether bullous or non-bullous, is self-limited."
+        }
+      ],
+      "value": "Self-limited"
+    },
+    {
+      "text": "If the cause medicine is not stopped in localized FDE, it can come back. This is linked to more inflammation, more darkening of the skin, and a risk of a potentially fatal generalized bullous FDE (GBFDE). This may look like Stevens-Johnson syndrome (SJS) or toxic epidermal necrolysis (TEN).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Failure to remove the causative agent in localized FDE can lead to recurrence, which is associated with increased inflammation, hyperpigmentation, and risk of a potentially lethal generalized bullous FDE (GBFDE), which may resemble Stevens-Johnson syndrome (SJS) or toxic epidermal necrolysis (TEN)."
+        }
+      ],
+      "value": "Risk of GBFDE"
+    },
+    {
+      "text": "FDE can happen at any age, including in children and older people. But it most often happens in young to middle-aged adults. Reported median ages range between 35 and 60.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FDE can occur in all ages, including children and the elderly, but it most commonly occurs in young- to middle-aged adults, with reported median ages ranging between 35 and 60."
+        }
+      ],
+      "value": "All ages"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person takes a specific medication.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fixed drug eruption (FDE) is a cutaneous adverse drug reaction characterized by the onset of rash at a fixed location on the body each time a specific medication is ingested."
+        }
+      ]
+    },
+    {
+      "text": "CD8+ memory T cells in the skin are the cells that cause the reaction.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FDE is mediated by CD8+ memory T cells that reside in the basal layer of the epidermis of resting FDE lesions."
+        }
+      ]
+    },
+    {
+      "text": "These cells produce cytokines and cytotoxic molecules that damage the skin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Within 24 h of ingestion of a culprit medication, these CD8+ T cells migrate upward in the epidermis, produce cytokines such as interferon-gamma and TNF-alpha, and take on the phenotype of a natural killer cell, expressing the cell surface molecule CD56 as well as the cytotoxic molecules granzyme B and perforin. This activity leads to the epidermal necrosis that is observed in FDE."
+        }
+      ]
+    },
+    {
+      "text": "A red or purple patch appears at the same site as before.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The typical morphology of FDE is a solitary, well-demarcated erythematous to violaceous, round to oval patch with a dusky center (a–c)."
+        },
+        {
+          "src": "S3",
+          "quote": "FDE is defined by the same-site recurrence of a rash each time a medication is ingested."
+        }
+      ]
+    },
+    {
+      "text": "The patch may blister and then leave dark skin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The lesions may present as blisters, vesicles, and/or bullae, that rupture easily, leaving erosions or shallow ulcers (d,e)."
+        },
+        {
+          "src": "S3",
+          "quote": "After the acute inflammation has resolved, post-inflammatory hyperpigmentation lasting weeks to months typically remains."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "FDE can happen at any age, including in children and older people. But it most often happens in young to middle-aged adults. Reported median ages range between 35 and 60.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FDE can occur in all ages, including children and the elderly, but it most commonly occurs in young- to middle-aged adults, with reported median ages ranging between 35 and 60."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    },
+    {
+      "text": "Patients with non-generalized bullous FDE were found to be significantly younger than those with GBFDE. The average age was 47.2 compared to 69.1. The median ages were also very different, at 46 versus 74.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The average age of patients with non-generalized bullous FDE was found to be significantly younger than that of GBFDE patients (47.2 versus 69.1), and the median ages were similarly disparate (46 versus 74)."
+        }
+      ],
+      "age": "Younger for FDE, older for GBFDE",
+      "title": "Age difference between FDE and GBFDE"
+    }
+  ],
+  "body": [
+    {
+      "text": "Where the patches appear can differ between studies. One study found the arms and hands were the most common place. Other studies found the lips were the most common place.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most commonly reported site of FDE also varies depending on the study. The upper extremities were reported as the most common site in one study, while others have reported the lips as the most frequent site."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The moist linings of the mouth and genitals are often affected. One study found that 24.2% of cases involved the genitals. Another study found that 34.7% of confirmed cases had patches in the mouth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mucous membranes are frequently affected. One study found that 24.2% of FDE cases had genital involvement, while another study found that the oral mucosa was affected in 34.7% of established cases of FDE."
+        }
+      ],
+      "part": "Mucous membranes",
+      "name": "Mucous membranes"
+    },
+    {
+      "text": "One study found the patches appeared in different places for men and women. 89% of women had patches on their arms and legs, especially their hands and feet. 90% of men had patches on their genitals.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "One study reported a sex-dependent distribution of lesions, with 89% of women presenting with limb involvement (especially on the hands and feet), whereas 90% of men had lesions on the genitals."
+        }
+      ],
+      "part": "Limbs and genitals",
+      "name": "Limbs and genitals"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors can often diagnose FDE by looking at the skin and asking about past similar rashes and drug use.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of FDE can often be made on clinical grounds based on distinctive appearance and history of a similar eruption with drug exposure."
+        }
+      ]
+    },
+    {
+      "text": "If the rash is unclear, especially in forms like generalised bullous FDE or the non-pigmenting type, a skin biopsy may be done.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, when the presentation is ambiguous, especially in variants of FDE such as GBFDE or the nonpigmenting subtype, a biopsy may be performed."
+        }
+      ]
+    },
+    {
+      "text": "Under the microscope, FDE shows a specific pattern of skin inflammation. This includes damage at the skin layer boundary and white blood cells around blood vessels in both the top and deeper skin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Histopathologically, FDE is characterized by vacuolar interface dermatitis with both superficial and deep perivascular infiltration of eosinophils and lymphocytes."
+        }
+      ]
+    },
+    {
+      "text": "The oral challenge test, also called the oral provocation test, was once the best test. It is more likely to find the cause than other tests, such as patch testing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The oral challenge test, also known as the oral provocation test, was traditionally the diagnostic gold standard. This method has higher sensitivity than other diagnostic studies such as patch testing."
+        }
+      ]
+    },
+    {
+      "text": "This test should not be used in people with known generalised FDE. It is rarely done now, even for people with only localised rashes, because it may trigger generalised bullous FDE.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This test is contraindicated in known cases of generalized FDE and is rarely performed today, even when patients only have a history of localized reactions, due to the risk of instigating GBFDE."
+        }
+      ]
+    },
+    {
+      "text": "Patch testing is seen as a safer way to find the drug causing FDE, though it is less likely to find the cause.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patch testing is considered a safer, albeit less sensitive, method of elucidating the causative drug in FDE."
+        }
+      ]
+    },
+    {
+      "text": "A review of 52 patients with a clinical diagnosis of FDE who had patch testing found a positive reaction in the affected skin in 40.4% of patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A retrospective review of 52 patients with a clinical diagnosis of FDE who underwent patch testing demonstrated a positive reaction in lesional skin in 40.4% of patients."
+        }
+      ]
+    },
+    {
+      "text": "The lymphocyte transformation test (LTT) is rarely used to confirm FDE.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The lymphocyte transformation test (LTT) is used rarely to confirm diagnosis of FDE."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Bullous FDE may look like erythema multiforme.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bullous FDE may resemble erythema multiforme."
+        }
+      ],
+      "name": "Erythema multiforme"
+    },
+    {
+      "text": "Generalised bullous FDE may be confused with Stevens-Johnson syndrome or toxic epidermal necrolysis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "GBFDE may be confused clinically with Stevens-Johnson syndrome/toxic epidermal necrolysis (SJS/TEN)."
+        }
+      ],
+      "name": "Stevens-Johnson syndrome/toxic epidermal necrolysis"
+    },
+    {
+      "text": "Mouth patches were most often blisters and sores. However, a small number of patients had mouth ulcers or red patches. This may lead to a wrong diagnosis of Behçet’s disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Lesions of the oral mucosa were most commonly bullous and erosive; however, an aphthous or erythematous morphology was observed in a minority of patients, which may lead to a misdiagnosis of Behçet’s disease."
+        }
+      ],
+      "name": "Behçet’s disease"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "The main treatment for all types of FDE is to find and stop the cause. This is often done by asking about medicines, other chemicals, and past episodes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The primary approach and treatment for all types of FDEs are to identify and remove the causative agent, often accomplished by a thorough history of medication and other chemical exposures, and possibly prior episodes."
+        }
+      ],
+      "name": "Identify and remove the causative agent",
+      "use": "All types of FDE",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Treating localized FDE involves stopping the medicine that caused it. Doctors also talk to the patient about the condition and provide care to ease symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment of localized FDE includes medication removal, patient counseling, and symptomatic relief."
+        }
+      ],
+      "name": "Medication removal, patient counseling, and symptomatic relief",
+      "use": "Localized FDE",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Many reports describe patients with GBFDE whose skin problems went away. This happened after they stopped the drug that caused it and received only supportive care.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There have been numerous reports of patients with GBFDE whose skin findings resolved with discontinuation of the causative drug and supportive care alone."
+        }
+      ],
+      "name": "Discontinuation of the causative drug and supportive care",
+      "use": "GBFDE",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "However, doctors often use steroid creams or short courses of steroid tablets to treat GBFDE. The most common tablets are oral prednisone or prednisolone.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, topical steroids as well as short courses of systemic steroids, most commonly oral prednisone or prednisolone, are often used to treat GBFDE."
+        }
+      ],
+      "name": "Topical and systemic steroids",
+      "use": "GBFDE",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Close family members have been reported to have FDE from the same drug. This suggests there may be a genetic link to how FDE develops.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FDEs to the same drug have been reported in immediate family members, indicating that there may be a genetic component to the pathogenesis of FDE."
+        }
+      ],
+      "q": "Is there a genetic component?"
+    },
+    {
+      "text": "Some medicines have been linked to cases of FDE in family members. These include tetracycline, demeclocycline, feprazone, trimethoprim/sulfamethoxazole, diphenhydramine, aspirin, and ibuprofen.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Medications implicated in familial cases of FDE include tetracycline/demeclocycline, feprazone, trimethoprim/sulfamethoxazole, diphenhydramine and aspirin, and ibuprofen."
+        }
+      ],
+      "q": "Which drugs are implicated in familial cases?"
+    },
+    {
+      "text": "Specific links have been found between human leukocyte antigen (HLA) genes and FDE caused by certain drugs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Specific associations have been found between human leukocyte antigen (HLA) genes and FDE from certain drugs."
+        }
+      ],
+      "q": "Are there specific gene associations?"
+    }
+  ],
+  "living": [
+    {
+      "text": "FDE can happen at any age, including in children and older people. However, it is most common in young to middle-aged adults. Reported median ages range between 35 and 60.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FDE can occur in all ages, including children and the elderly, but it most commonly occurs in young- to middle-aged adults, with reported median ages ranging between 35 and 60."
+        }
+      ],
+      "title": "Age"
+    },
+    {
+      "text": "FDE occurs essentially equally in men and women.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FDE occurs essentially equally in men and women."
+        }
+      ],
+      "title": "Sex"
+    },
+    {
+      "text": "One study found that where the skin spots appear depends on sex. 89% of women had spots on their limbs, especially hands and feet. In contrast, 90% of men had spots on their genitals.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "One study reported a sex-dependent distribution of lesions, with 89% of women presenting with limb involvement (especially on the hands and feet), whereas 90% of men had lesions on the genitals."
+        }
+      ],
+      "title": "Lesion distribution"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What is the most likely cause of my fixed drug eruption?",
+        "Do I need a skin biopsy to confirm the diagnosis?",
+        "What tests can be done to identify the causative drug?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What is the best way to manage my symptoms?",
+        "Are there any medications I should avoid in the future?",
+        "What should I do if I accidentally take the causative drug again?"
+      ]
+    },
+    {
+      "when": "Follow-up",
+      "qs": [
+        "How long will the dark skin last?",
+        "What signs should I watch for that might indicate a more serious reaction?",
+        "When should I follow up with my doctor?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not clear if these treatments make the rash go away faster.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is unclear if these interventions hasten the resolution of the eruption or decrease mortality compared to discontinuation of the etiologic drug alone."
+        }
+      ]
+    },
+    {
+      "text": "More studies are needed to check if these suggested guidelines are safe.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Further studies will need to be done to determine the safety of these proposed guidelines."
+        }
+      ]
+    },
+    {
+      "text": "More research is needed to see if granulysin levels in blister fluid can help tell the difference between SJS/TEN and GBFDE.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Further studies will be necessary to determine if lesional granulysin levels within blister fluid can help to differentiate SJS/TEN and GBFDE; however, these entities are ultimately clinical diagnoses based on consistent history and physical exam findings."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "orpha": "700286",
+  "slug": "congenital-high-airway-obstruction-syndrome",
+  "name": "Congenital high airway obstruction syndrome",
+  "synonyms": [
+    "CHAOS"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S3": {
+      "label": "Mong 2008: Congenital high airway obstruction syndrome: MR/US findings, effect on management, and outcome",
+      "url": "https://doi.org/10.1007/s00247-008-0962-2",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Nolan 2019: Congenital high airway obstruction syndrome (CHAOS): Natural history, prenatal management strategies, and outcomes at a single comprehensive fetal center",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2019.02.034",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Elliott 2013: Ex utero intrapartum treatment procedure for management of congenital high airway obstruction syndrome in a vertex/breech twin gestation",
+      "url": "https://doi.org/10.1016/j.ijporl.2012.11.023",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Pivetti 2014: Cesarean section plus delayed cord clamping approach in the perinatal management of congenital high airway obstruction syndrome (CHAOS): a case report",
+      "url": "https://doi.org/10.3233/npm-14814006",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "D'Eufemia 2016: Congenital high airway obstruction syndrome (CHAOS): discussing the role and limits of prenatal diagnosis starting from a single-center case series",
+      "url": "https://doi.org/10.11138/jpm/2016.10.1.004",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Georgescu 2021: Prenatal Diagnosis and Outcome of Tracheal Agenesis as Part of Congenital High Airway Obstruction Syndrome. Case Presentation and Literature Review",
+      "url": "https://doi.org/10.3390/medicina57111253",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Hasegawa 2026: Role of Fetal Laryngoscopy in Prenatal Counseling for Fetuses With Congenital High Airway Obstruction Syndrome: A Case Report and Review of the Literature",
+      "url": "https://doi.org/10.1111/jog.70383",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Congenital high airway obstruction syndrome (CHAOS) is a rare birth defect where the baby's windpipe is blocked before birth. This traps fluid in the lungs, causing them to swell. It is usually fatal, though some babies survive with special delivery care.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Congenital high airway obstruction syndrome (CHAOS) is a rare disorder defined as any fetal abnormality that obstructs the larynx or trachea."
+      },
+      {
+        "src": "S11",
+        "quote": "Congenital high airway obstruction syndrome (CHAOS) is an extremely rare and usually lethal anomaly caused by congenital total or partial obstruction of the upper airways."
+      },
+      {
+        "src": "S11",
+        "quote": "in patients with laryngeal or tracheal atresia, there is persistent retention of the liquid inside the lungs, accounting for the hyperechogenic ultrasound aspect and the gross hypervoluminous aspect of the lungs."
+      },
+      {
+        "src": "S5",
+        "quote": "It is universally fatal with survival reported only in the rare spontaneous fistulization or EXIT intervention (Ex Utero Intrapartum Treatment)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "CHAOS is a rare and usually lethal condition caused by a blockage in the upper airway. The blockage prevents fluid from draining from the developing lungs, causing them to swell. This can lead to hydrops, a serious build-up of fluid in the body, which is a sign of poor prognosis.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Congenital high airway obstruction syndrome (CHAOS) is an extremely rare and usually lethal anomaly caused by congenital total or partial obstruction of the upper airways."
+        },
+        {
+          "src": "S11",
+          "quote": "in patients with laryngeal or tracheal atresia, there is persistent retention of the liquid inside the lungs, accounting for the hyperechogenic ultrasound aspect and the gross hypervoluminous aspect of the lungs."
+        },
+        {
+          "src": "S11",
+          "quote": "Hydrops is a sign of poor prognosis (also depicted in our case)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is typically found during pregnancy on ultrasound scans, which show enlarged, bright lungs and a flattened diaphragm. Magnetic resonance imaging (MRI) can help identify the exact level of the blockage, which is important for planning care. However, the condition is often missed or misdiagnosed on routine screening scans.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Sonographic findings are enlarged echogenic lungs, dilated trachea, and ascites."
+        },
+        {
+          "src": "S3",
+          "quote": "MRI demonstrates large lung volumes, increased lung signal intensity, inverted diaphragm, and dilated fluid-filled lower airway, and usually identifies the obstruction level."
+        },
+        {
+          "src": "S3",
+          "quote": "the degree of correlation between MRI and tertiary prenatal US is high, but CHAOS is frequently misdiagnosed on screening US."
+        }
+      ]
+    },
+    {
+      "text": "Without intervention, CHAOS is almost always fatal. Survival is possible in rare cases where a small natural opening (fistula) allows some fluid to drain, or with a special delivery procedure called EXIT. In EXIT, the baby is partially delivered while still connected to the placenta, allowing doctors to open the airway.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is universally fatal with survival reported only in the rare spontaneous fistulization or EXIT intervention (Ex Utero Intrapartum Treatment)."
+        },
+        {
+          "src": "S6",
+          "quote": "the ex utero intrapartum treatment (EXIT), which is used to secure the fetal airway, while fetal oxygenation is maintained by uteroplacental circulation."
+        },
+        {
+          "src": "S11",
+          "quote": "EXIT surgery involves partial delivery of the baby which remains attached to the placenta, fetoplacental circulation being preserved."
+        }
+      ]
+    },
+    {
+      "text": "Even with successful delivery, the outlook remains poor, especially if the baby has other birth defects or developed hydrops before birth. Some babies who survive face long-term challenges with feeding and voice. No specific gene has been found for tracheal agenesis.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Overall, the prognosis is poor, especially in fetuses with associated anomalies and hydrops, where the outcome is invariable lethal."
+        },
+        {
+          "src": "S11",
+          "quote": "Neurological development appears to be normal in fetuses without additional anomalies, but issues such as phonation or feeding can persist for the rest of their life."
+        },
+        {
+          "src": "S11",
+          "quote": "despite the progress made in genetic field, no casual gene has been found in tracheal agenesis patients so far."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The true incidence of CHAOS is unknown, but the scientific literature reports about 1/50,000."
+        }
+      ],
+      "value": "1 in 50,000"
+    },
+    {
+      "text": "Most common cause",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "laryngeal atresia is the most frequent cause."
+        }
+      ],
+      "value": "Laryngeal atresia"
+    },
+    {
+      "text": "Typical ultrasound finding",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Sonographic findings are enlarged echogenic lungs, dilated trachea, and ascites."
+        }
+      ],
+      "value": "Enlarged, bright lungs"
+    },
+    {
+      "text": "Main delivery option",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "an ex utero intrapartum treatment, that seems to be the only chance of survival for the affected fetus."
+        }
+      ],
+      "value": "EXIT procedure"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A blockage forms in the baby's upper airway (larynx or trachea) before birth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Congenital high airway obstruction syndrome (CHAOS) is a rare disorder defined as any fetal abnormality that obstructs the larynx or trachea."
+        }
+      ]
+    },
+    {
+      "text": "Fluid gets trapped inside the developing lungs.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "in patients with laryngeal or tracheal atresia, there is persistent retention of the liquid inside the lungs"
+        }
+      ]
+    },
+    {
+      "text": "The lungs swell and push against the heart.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "accounting for the hyperechogenic ultrasound aspect and the gross hypervoluminous aspect of the lungs. As a result, the heart is usually tiny, compressed and shifted."
+        }
+      ]
+    },
+    {
+      "text": "The pressure can cause fluid to build up in the body (hydrops) and strain the heart.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "the intrathoracic pressure is increased, leading to cardiac failure, anaemia, ascites and hydrops."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth: The baby needs immediate help to open the airway.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Prompt airway intervention at delivery after accurate prenatal diagnosis may allow survival of this otherwise fatal condition."
+        }
+      ],
+      "age": "Birth",
+      "title": "Newborn"
+    },
+    {
+      "text": "Childhood: Babies who survive may face ongoing challenges with feeding and voice, though brain development can be normal.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Neurological development appears to be normal in fetuses without additional anomalies, but issues such as phonation or feeding can persist for the rest of their life."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Long-term"
+    }
+  ],
+  "body": [
+    {
+      "text": "The lungs become swollen and overgrown with fluid, appearing bright on scans.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "persistent retention of the liquid inside the lungs, accounting for the hyperechogenic ultrasound aspect and the gross hypervoluminous aspect of the lungs."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "The heart can become small, compressed, and shifted due to pressure from the swollen lungs.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "accounting for the hyperechogenic ultrasound aspect and the gross hypervoluminous aspect of the lungs. As a result, the heart is usually tiny, compressed and shifted."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Pressure in the chest can lead to heart failure, anaemia, and fluid build-up in the body (hydrops).",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "the intrathoracic pressure is increased, leading to cardiac failure, anaemia, ascites and hydrops."
+        }
+      ],
+      "part": "Whole body",
+      "name": "Whole body"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Ultrasound scans during pregnancy can show enlarged, bright lungs, a dilated trachea, and fluid in the abdomen.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Sonographic findings are enlarged echogenic lungs, dilated trachea, and ascites."
+        }
+      ]
+    },
+    {
+      "text": "Magnetic resonance imaging (MRI) can help identify the exact level of the blockage, which is important for planning care.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "MRI demonstrates large lung volumes, increased lung signal intensity, inverted diaphragm, and dilated fluid-filled lower airway, and usually identifies the obstruction level."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often misdiagnosed on routine screening scans.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CHAOS is frequently misdiagnosed on screening US."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, a specialist scope (laryngoscopy) can be used during pregnancy to look directly at the airway.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Fetal laryngoscopy enables direct airway endoluminal visualization of the airway, thereby complementing prenatal imaging to enhance diagnosis and counseling."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "A special delivery procedure where the baby is partially born while still connected to the placenta, so doctors can open the airway.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "the ex utero intrapartum treatment (EXIT), which is used to secure the fetal airway, while fetal oxygenation is maintained by uteroplacental circulation."
+        }
+      ],
+      "name": "EXIT procedure",
+      "use": "To open the airway at birth",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Two babies had the EXIT procedure and then a small hole was made in the windpipe so air could get in. One of them lived and went home. That baby is now 2 years old.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Two underwent EXIT to tracheostomy with one surviving to discharge and is currently 2 years old."
+        }
+      ],
+      "name": "Tracheostomy",
+      "use": "To open the airway",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If the EXIT procedure cannot be done because of the mother's health, the umbilical cord is tied off later than usual. This may help the baby breathe.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In cases where the EXIT procedure is not possible for maternal reasons (Ballantyne's syndrome), delayed cord clamping may serve as an alternative method to manage CHAOS."
+        }
+      ],
+      "name": "Delayed cord clamping",
+      "use": "As an alternative to EXIT",
+      "watch": "It is only used when EXIT is not possible.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is usually sporadic, meaning it happens by chance and is not usually passed down in families. No specific gene has been found for most cases.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "This condition is usually sporadic and in more than 90% of the cases, multiple congenital malformations are present."
+        },
+        {
+          "src": "S11",
+          "quote": "despite the progress made in genetic field, no casual gene has been found in tracheal agenesis patients so far."
+        }
+      ],
+      "q": "Is this passed down in families?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Babies who survive may face long-term challenges with feeding and voice, though brain development can be normal if there are no other birth defects.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Neurological development appears to be normal in fetuses without additional anomalies, but issues such as phonation or feeding can persist for the rest of their life."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the exact level of the blockage in my baby's airway?",
+        "What are the chances of survival with the EXIT procedure?",
+        "What other tests do we need to check for other birth defects?"
+      ]
+    },
+    {
+      "when": "Planning delivery",
+      "qs": [
+        "Is the EXIT procedure possible for us, and where should we deliver?",
+        "What are the risks of the EXIT procedure for me and my baby?",
+        "What happens if the airway cannot be opened at birth?"
+      ]
+    },
+    {
+      "when": "After birth",
+      "qs": [
+        "What long-term support will my baby need for feeding and voice?",
+        "What follow-up scans or tests will we need?",
+        "Who can help us with emotional support and practical care?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "No specific gene has been found for tracheal agenesis.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "despite the progress made in genetic field, no casual gene has been found in tracheal agenesis patients so far."
+        }
+      ]
+    },
+    {
+      "text": "The true number of people with CHAOS is unknown. The scientific literature reports about 1 in 50,000.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The true incidence of CHAOS is unknown, but the scientific literature reports about 1/50,000."
+        }
+      ]
+    }
+  ]
+}

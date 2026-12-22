@@ -1,0 +1,408 @@
+{
+  "orpha": "83476",
+  "slug": "west-nile-encephalitis",
+  "name": "West-Nile encephalitis",
+  "synonyms": [
+    "West-Nile fever"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:83476",
+      "url": "https://www.orpha.net/en/disease/detail/83476",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Alli 2021: Management of West Nile Encephalitis: An Uncommon Complication of West Nile Virus",
+      "url": "https://doi.org/10.7759/cureus.13183",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Nazneen 2020: The Roles of Osteopontin in the Pathogenesis of West Nile Encephalitis",
+      "url": "https://doi.org/10.3390/vaccines8040748",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Zientara 2020: [Emerging vectorial diseases: West Nile fever, Bluetongue and Schmallenberg]",
+      "url": "https://doi.org/10.1016/j.banm.2020.09.041",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Kotsev 2020: West Nile Fever - Clinical and Epidemiological Characteristics. Review of the Literature and Contribution with Three Clinical Cases",
+      "url": "https://doi.org/10.3897/folmed.62.e51225",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Alatawna 2025: Neuropsychiatric lupus or West Nile encephalitis? Diagnostic dilemmas in two SLE patients and literature review",
+      "url": "https://doi.org/10.1007/s11739-025-03993-5",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "West-Nile encephalitis is a rare, serious infection of the brain and spinal cord caused by the West-Nile virus, which is carried by mosquitoes. It is more common in older people.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "West Nile virus disease (WNVD) is a mosquito-borne disease that affects the meninges and central nervous system, causing West Nile virus (WNV) encephalitis, a debilitating, life-threatening condition, especially in the elderly."
+      },
+      {
+        "src": "S2",
+        "quote": "A more dangerous presentation is WNV encephalitis; this form occurs in less than 1% of those infected, with incidence showing increased correlation with age."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "West-Nile encephalitis is a rare but severe form of West-Nile virus disease that affects the brain and spinal cord. It is caused by a mosquito-borne virus and is the leading cause of viral encephalitis in North America. The condition is more common in older adults.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "West Nile virus disease (WNVD) is a mosquito-borne disease that affects the meninges and central nervous system, causing West Nile virus (WNV) encephalitis, a debilitating, life-threatening condition, especially in the elderly."
+        },
+        {
+          "src": "S4",
+          "quote": "West Nile virus (WNV), a mosquito-transmitted flavivirus, is the leading agent for viral encephalitis in North America."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on clinical signs and the detection of specific antibodies in the blood or spinal fluid. Routine blood tests are often not helpful, and brain scans are usually normal unless there is brain involvement and flaccid paralysis. The condition can be mistaken for lupus affecting the brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis of WNV encephalitis is based on clinical findings and by detecting immunoglobulin M (IgM) antibodies in serum or cerebrospinal fluid (CSF). Routine clinical laboratory studies are frequently nonspecific, and magnetic resonance imaging (MRI) is often normal unless brain involvement and flaccid paralysis are present."
+        },
+        {
+          "src": "S8",
+          "quote": "WNE can mimic CNS lupus, complicating the diagnosis and treatment."
+        }
+      ]
+    },
+    {
+      "text": "There is no specific medicine approved to treat West-Nile encephalitis. For the time being, intravenous immunoglobulin offers the best results in treating the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At the moment, there are no guidelines for the treatment of WNV encephalitis, nor is there a single Food and Drug Administration (FDA)-approved drug."
+        },
+        {
+          "src": "S2",
+          "quote": "For the time being, IVIG offers the best results in treating WNV encephalitis."
+        }
+      ]
+    },
+    {
+      "text": "The virus is spread by the bite of an infected mosquito. Birds are the main natural reservoir, and the virus can also be passed to people through blood transfusions or organ transplants.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "WNV is transmitted by mosquitoes, and birds are the major natural reservoir."
+        },
+        {
+          "src": "S5",
+          "quote": "Toutefois, la transmission interhumaine par produits sanguins labiles et greffons humains a été rapportée à plusieurs reprises aux États-Unis et incite donc à prendre des mesures de contrôle appropriées en cas de foyers humains en Europe (annulation des dons de sang ou criblage des produits sanguins pour détecter la présence du virus, lorsque les donneurs reviennent de zones où le VWN est décrit)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, United States: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Who it affects",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A more dangerous presentation is WNV encephalitis; this form occurs in less than 1% of those infected, with incidence showing increased correlation with age."
+        }
+      ],
+      "value": "Less than 1% of infected people"
+    },
+    {
+      "text": "Main symptom",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with WNV encephalitis often suffer from muscle weakness and flaccid paralysis due to inflammation of the anterior horn cells in the spinal cord and brainstem, characterized by leukocyte infiltration and loss of neural cells."
+        }
+      ],
+      "value": "Muscle weakness and paralysis"
+    },
+    {
+      "text": "Treatment",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At the moment, there are no guidelines for the treatment of WNV encephalitis, nor is there a single Food and Drug Administration (FDA)-approved drug."
+        }
+      ],
+      "value": "No approved medicine"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The virus is spread by mosquitoes, and birds are the main natural reservoir.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "WNV is transmitted by mosquitoes, and birds are the major natural reservoir."
+        }
+      ]
+    },
+    {
+      "text": "The virus travels through the body and can reach the brain and spinal cord in some people.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the skin, WNV replicates in the dendritic cells. The cells then spread the infection to the regional lymph nodes and from there into the bloodstream."
+        },
+        {
+          "src": "S2",
+          "quote": "West Nile virus disease (WNVD) is a mosquito-borne disease that affects the meninges and central nervous system, causing West Nile virus (WNV) encephalitis, a debilitating, life-threatening condition, especially in the elderly."
+        }
+      ]
+    },
+    {
+      "text": "The immune system responds to the virus, but this can cause inflammation and damage to the brain and nerves.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The infiltration of lymphocytes in the CNS is the leading cause of neurological damage, which results in the clinical manifestation of WNV encephalitis."
+        }
+      ]
+    },
+    {
+      "text": "This damage leads to symptoms such as fever, headache, confusion, and tremor.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "WNV encephalitis: West Nile meningitis and encephalitis: fever, signs of meningeal irritation like headache, nuchal rigidity, Kernig’s and Brudzinski’s signs on physical exam, altered level of consciousness, disorientation, and focal neurological signs and symptoms (eg, dysarthria, seizures, tremor)"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Older people are at higher risk of developing the serious form of the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Old age increases the risk of developing WNV encephalitis"
+        }
+      ],
+      "age": "Older adults",
+      "title": "Older adults"
+    },
+    {
+      "text": "Children can also get the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Regarding human studies, a four-year-old boy with Hodgkin's lymphoma was admitted to the hospital after his third session of chemotherapy with high fever and no evidence of meningeal irritation; the physical exam was unremarkable."
+        }
+      ],
+      "age": "Children",
+      "title": "Children"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain can be affected, causing confusion, drowsiness, and changes in personality.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Depressed or altered consciousness, lethargy, and personality changes are more common signs of cerebral involvement."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The spinal cord can be damaged, leading to muscle weakness and paralysis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with WNV encephalitis often suffer from muscle weakness and flaccid paralysis due to inflammation of the anterior horn cells in the spinal cord and brainstem, characterized by leukocyte infiltration and loss of neural cells."
+        }
+      ],
+      "part": "Spinal cord",
+      "name": "Spinal cord"
+    },
+    {
+      "text": "The lining of the brain and spinal cord can become inflamed, causing a stiff neck.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "signs and symptoms can include nuchal rigidity and Kernig or Brudzinski signs in case of meningeal involvement."
+        }
+      ],
+      "part": "Meninges",
+      "name": "Meninges"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors look for signs of brain infection and test the blood or spinal fluid for antibodies to the West-Nile virus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis of WNV encephalitis is based on clinical findings and by detecting immunoglobulin M (IgM) antibodies in serum or cerebrospinal fluid (CSF)."
+        }
+      ]
+    },
+    {
+      "text": "Brain scans are often normal unless there is brain involvement or flaccid paralysis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Routine clinical laboratory studies are frequently nonspecific, and magnetic resonance imaging (MRI) is often normal unless brain involvement and flaccid paralysis are present."
+        }
+      ]
+    },
+    {
+      "text": "The disease can be mistaken for other conditions, such as lupus affecting the brain, which can complicate the diagnosis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "WNE can mimic CNS lupus, complicating the diagnosis and treatment."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "West-Nile encephalitis can look like lupus affecting the brain, which makes it hard to tell them apart.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "WNE can mimic CNS lupus, complicating the diagnosis and treatment."
+        }
+      ],
+      "name": "Neuropsychiatric lupus"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Intravenous immunoglobulin is a treatment that offers the best results for this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For the time being, IVIG offers the best results in treating WNV encephalitis."
+        }
+      ],
+      "name": "Intravenous immunoglobulin",
+      "use": "To treat the infection",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Supportive care is the main treatment for this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "To date, supportive care continues to be the main treatment for WNV encephalitis."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To treat the condition",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not inherited. It is caused by a virus that is spread by mosquitoes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S7",
+          "quote": "WNV is transmitted by mosquitoes, and birds are the major natural reservoir."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People who have had West-Nile encephalitis may have long-term problems with thinking and movement.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In these cases, the disease persists, typically weeks to months, and long-term cognitive and functional complications may result."
+        }
+      ],
+      "title": "Long-term effects"
+    },
+    {
+      "text": "Some people may develop autoimmune diseases after the infection, such as myasthenia gravis or Guillain-Barré syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinical studies found that some WNV patients developed autoimmune-related diseases, including Myasthenia gravis, Guillain–Barre syndrome (GBS), stiff-person syndrome, demyelinating neuropathies, brachial plexopathy and poliomyelitis syndrome, suggesting that WNV infection may promote or amplify underlying autoimmunity."
+        }
+      ],
+      "title": "Autoimmune diseases"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do I need to confirm the diagnosis?",
+        "How long will I need to stay in hospital?",
+        "What are the chances of a full recovery?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of the treatment?",
+        "How will you monitor my progress?",
+        "What should I do if my symptoms get worse?"
+      ]
+    },
+    {
+      "when": "After recovery",
+      "qs": [
+        "What long-term effects should I expect?",
+        "How often will I need follow-up appointments?",
+        "What support is available for me and my family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known how the virus spreads to the nervous system.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The mechanism of neural transmission is still unclear."
+        }
+      ]
+    },
+    {
+      "text": "More research is needed to find the best treatment for this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, more research is warranted to gain further insight to develop a single guideline for the management of this disease."
+        }
+      ]
+    }
+  ]
+}

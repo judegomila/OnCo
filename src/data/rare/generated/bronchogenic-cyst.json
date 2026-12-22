@@ -1,0 +1,521 @@
+{
+  "orpha": "2357",
+  "slug": "bronchogenic-cyst",
+  "name": "Bronchogenic cyst",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2357",
+      "url": "https://www.orpha.net/en/disease/detail/2357",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Haller 1979: Surgical management of lung bud anomalies: lobar emphysema, bronchogenic cyst, cystic adenomatoid malformation, and intralobar pulmonary sequestration",
+      "url": "https://doi.org/10.1016/s0003-4975(10)63389-9",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Dembinski 1999: Congenital intrapulmonary bronchogenic cyst in the neonate--perinatal management",
+      "url": "https://doi.org/10.1055/s-1999-7286",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Fernández 2011: Minimally invasive management of lesser sac bronchogenic cyst",
+      "url": "https://doi.org/10.4293/108680811x13176785204715",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Arnaoutoglou 2021: Perinatal management of enlarged bronchogenic cyst causing hydrops fetalis",
+      "url": "https://doi.org/10.1016/j.rmcr.2021.101540",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Vimala 2015: Unilateral Obstructive Emphysema in Infancy due to Mediastinal Bronchogenic Cyst-Diagnostic Challenge and Management",
+      "url": "https://doi.org/10.7860/jcdr/2015/13463.5872",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Wen 2020: Retroperitoneal bronchogenic cyst resembling an adrenal tumor: two case reports and literature review",
+      "url": "https://doi.org/10.1177/0300060520925673",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Han 2016: A Case Report of Esophageal Bronchogenic Cyst and Review of the Literature With an Emphasis on Endoscopic Ultrasonography Appearance",
+      "url": "https://doi.org/10.1097/md.0000000000003111",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Ma 2017: Intraspinal bronchogenic cyst: Series of case reports and literature review",
+      "url": "https://doi.org/10.1080/10790268.2017.1279816",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Yuan 2021: Ectopic bronchogenic cyst in the retroperitoneal region: a case report and literature review of adult patients",
+      "url": "https://doi.org/10.1186/s12893-021-01341-w",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "A bronchogenic cyst is a congenital malformation that forms when the airways branch incorrectly during early fetal development. It is usually found in the chest, but can rarely appear below the diaphragm. It can cause symptoms such as chest pain, cough, or difficulty breathing by pressing on nearby structures.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Bronchogenic cysts are rare congenital anomalies of the ventral foregut that arise from abnormal budding of the tracheobronchial tree during the fifth week of fetal development."
+      },
+      {
+        "src": "S4",
+        "quote": "They are typically found in the mediastinum in presternal, pulmonary, or pericardial areas, – but there have been infrequent reports of bronchogenic cysts being discovered inferior to the diaphragm."
+      },
+      {
+        "src": "S8",
+        "quote": "Although these lesions are often benign, bronchogenic cysts can also cause symptoms such as chest pain, cough, dysphagia, and dyspnea via compression of the surrounding structures."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Bronchogenic cysts are congenital anomalies present from birth. They form when the airways branch incorrectly in the fifth week of pregnancy. They usually sit in the chest, but can rarely appear below the diaphragm.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Bronchogenic cysts are rare congenital anomalies of the ventral foregut that arise from abnormal budding of the tracheobronchial tree during the fifth week of fetal development."
+        },
+        {
+          "src": "S4",
+          "quote": "They are typically found in the mediastinum in presternal, pulmonary, or pericardial areas, – but there have been infrequent reports of bronchogenic cysts being discovered inferior to the diaphragm."
+        }
+      ]
+    },
+    {
+      "text": "Most cysts are asymptomatic. When symptoms occur, they are usually due to the cyst compressing nearby structures, leading to cough, chest pain, or difficulty breathing. Complications such as infection, rupture, or bleeding are common long-term issues.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Bronchogenic cysts are usually asymptomatic unless they are infected or enlarged enough to compress nearby organs."
+        },
+        {
+          "src": "S8",
+          "quote": "Although these lesions are often benign, bronchogenic cysts can also cause symptoms such as chest pain, cough, dysphagia, and dyspnea via compression of the surrounding structures."
+        },
+        {
+          "src": "S5",
+          "quote": "Long term related complications such as infection, rupture, bleeding and compression are common."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often difficult before surgery. A definitive diagnosis requires a histological examination of the tissue after it is removed.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "However, accurate preoperative diagnosis remains difficult and only histology can provide a definitive diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Surgical removal is the standard treatment for bronchogenic cysts. Removing the cyst relieves symptoms and prevents future complications, including the rare risk of the cyst turning into cancer.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The treatment of bronchogenic cysts is surgical resection. Removal of the cyst will most likely alleviate symptoms and avoid complications, such as infection, rupture, or compression of adjacent viscera, as well as the rare but dangerous possibility of malignant transformation."
+        }
+      ]
+    },
+    {
+      "text": "In babies, a large cyst can cause severe breathing problems or fluid build-up in the body (hydrops) before birth. In these cases, doctors may use a shunt to drain the cyst while the baby is still in the womb.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Thus these lesions are associated with fetal hydrops and severe respiratory failure at birth."
+        },
+        {
+          "src": "S5",
+          "quote": "An early minimal intervention for symptom relief is a series of needle aspirations or ultrasound-guided placement of thoracic-amniotic shunt."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Their prevalence is 1 in 50,000 births, but in most cases antenatal diagnosis can be achieved by 2D ultrasound."
+        }
+      ],
+      "value": "1 in 50,000 births"
+    },
+    {
+      "text": "In children, bronchogenic cysts are the most common cystic lesion found in the mediastinum.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Bronchogenic cysts are the most common cystic mediastinal lesion in children."
+        }
+      ],
+      "value": "Most common cystic mediastinal lesion in children"
+    },
+    {
+      "text": "Standard treatment",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Surgery remains the treatment of choice."
+        }
+      ],
+      "value": "Surgery"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Severe breathing difficulty in a baby",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recently we saw 9 infants with life-threatening respiratory distress."
+        }
+      ],
+      "sign": "A baby struggling to breathe"
+    }
+  ],
+  "how": [
+    {
+      "text": "During the fifth week of pregnancy, a small part of the airway tube grows out in the wrong place.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Bronchogenic cysts are rare congenital anomalies of the ventral foregut that arise from abnormal budding of the tracheobronchial tree during the fifth week of fetal development."
+        }
+      ]
+    },
+    {
+      "text": "This extra piece of tissue gets separated from the main airway.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "If abnormal budding and extrusion of the tracheobronchial tree occur at approximately week 5 of gestation, the connection between lung bud and tracheobronchial tree is lost."
+        }
+      ]
+    },
+    {
+      "text": "The sac fills with a mixture of water and mucus.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The fluid within a retroperitoneal bronchogenic cyst is typically a mixture of water and proteinaceous mucus."
+        }
+      ]
+    },
+    {
+      "text": "The cyst can press on surrounding structures, causing symptoms.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Although these lesions are often benign, bronchogenic cysts can also cause symptoms such as chest pain, cough, dysphagia, and dyspnea via compression of the surrounding structures."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "A large cyst can cause fluid build-up in the baby's body (hydrops) and breathing problems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Thus these lesions are associated with fetal hydrops and severe respiratory failure at birth."
+        }
+      ],
+      "age": "Fetal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Babies may have severe breathing distress.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recently we saw 9 infants with life-threatening respiratory distress."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Many people have no symptoms and the cyst may remain unnoticed into adulthood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Usually asymptomatic in the first months of life, bronchogenic cysts are frequently clinically inapparent even adulthood."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The cyst can press on surrounding structures, causing cough, shortness of breath, or chest pain.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Although these lesions are often benign, bronchogenic cysts can also cause symptoms such as chest pain, cough, dysphagia, and dyspnea via compression of the surrounding structures."
+        }
+      ],
+      "part": "Chest",
+      "name": "Chest"
+    },
+    {
+      "text": "A cyst can form in the abdomen, causing pain or a feeling of pressure.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "When symptoms are present, as in our case, they may be nonspecific, such as intermittent discomfort or epigastric pressure."
+        }
+      ],
+      "part": "Abdomen",
+      "name": "Abdomen"
+    },
+    {
+      "text": "A cyst can form in the spinal canal, causing pain in the limbs and back.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Most patients presented with pain in the limbs and back, which might be related to compression of the spinal cord and the reduced blood supply of the anterior spinal artery."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spine"
+    }
+  ],
+  "checks": [
+    {
+      "text": "For babies with a cyst found before birth, doctors recommend ultrasound scans every 2 to 3 weeks.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In conclusion, a follow-up by a multidisciplinary team with an ultrasound prenatal assessment every 2–3 weeks will be needed."
+        }
+      ],
+      "organ": "Chest",
+      "test": "Ultrasound",
+      "who": "Pregnant mothers with a fetal cyst",
+      "start": "During pregnancy",
+      "repeat": "Every 2 to 3 weeks"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "It can be hard to make an accurate diagnosis of a retroperitoneal bronchogenic cyst before surgery, and only a tissue sample can give a definite answer.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "However, accurate preoperative diagnosis remains difficult and only histology can provide a definitive diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "A histopathological examination is needed to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "At present, only histopathological examination can yield a definitive diagnosis of retroperitoneal bronchogenic cyst."
+        }
+      ]
+    },
+    {
+      "text": "Endoscopic ultrasound (a camera with a sound wave probe) can help diagnose a bronchogenic cyst in the abdomen by taking a sample of the fluid for testing.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Endoscopic ultrasound (EUS) has enhanced the assessment of pancreatobiliary diseases and gastrointestinal malignancies, and it also permits aspiration for cytology."
+        },
+        {
+          "src": "S4",
+          "quote": "Endoscopic fine needle aspiration secured a diagnosis of a bronchogenic cyst in our case."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Cysts in the abdomen can look like tumors on the adrenal glands.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Considering that retroperitoneal bronchogenic cysts are frequently located adjacent to or surrounding the adrenal gland, the condition is easy to misdiagnose as an adrenal tumor, an adrenal cyst, a cystic lymphangioma, a teratoma, or adrenal tuberculosis."
+        }
+      ],
+      "name": "Adrenal tumor"
+    },
+    {
+      "text": "These are similar cysts that form in the wall of the food pipe.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This is in contrast to esophageal duplication cysts that have 2 smooth muscle layers, as does the esophagus."
+        }
+      ],
+      "name": "Esophageal duplication cyst"
+    },
+    {
+      "text": "A different type of lung cyst that can look similar on scans.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The initial polycystic appearance raised diagnostic dilemmas and the differential diagnosis included macrocystic type of congenital pulmonary airway malformation (CPAM)."
+        }
+      ],
+      "name": "Congenital pulmonary airway malformation (CPAM)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgical removal of the cyst is the main treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The treatment of bronchogenic cysts is surgical resection."
+        }
+      ],
+      "name": "Surgical resection",
+      "use": "To remove the cyst",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For babies with a large cyst before birth, a shunt (a small tube) can be placed to drain the fluid.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "An early minimal intervention for symptom relief is a series of needle aspirations or ultrasound-guided placement of thoracic-amniotic shunt."
+        }
+      ],
+      "name": "Thoracoamniotic shunt",
+      "use": "To drain a large cyst in a baby before birth",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Endoscopic ultrasound can be used to take a small sample of the cyst's fluid to help with diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Endoscopic ultrasound (EUS) has enhanced the assessment of pancreatobiliary diseases and gastrointestinal malignancies, and it also permits aspiration for cytology."
+        }
+      ],
+      "name": "Endoscopic ultrasound (EUS)",
+      "use": "To take a sample of the cyst's fluid",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The way this condition is passed down in families is not known. It is not usually linked to genetic syndromes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S5",
+          "quote": "They found not to be associated with chromosomal abnormalities and genetic syndromes."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    },
+    {
+      "text": "The inheritance pattern of bronchogenic cysts is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        }
+      ],
+      "q": "Can my other children get this?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In the cases where we have follow-up information, the condition did not come back after the operation.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In the available follow up of cases, there was no recurrence after surgery."
+        }
+      ],
+      "title": "Recovery"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should surgery be done right away or can it wait?",
+      "a": {
+        "text": "In infants with life-threatening respiratory distress from these lung bud anomalies, one group of doctors emphasized the urgency of precise diagnosis and surgical management.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Recently we saw 9 infants with life-threatening respiratory distress. Four patients had bronchogenic cyst, 2 had cystic adenomatoid malformation, and 9 had congenital lobar emphysema. Another group of 14 older children had recurrent infection and hemodynamic abnormalities, which responded to operative intervention. Each child required an appropriate resection following definitive diagnosis. These lesions represent a spectrum of closely related anomalies that arise during an early stage of embryonic lung bud maturation. Bronchoscopy is rarely useful, but special roentgenographic studies, including perfusion scans and arteriography, are usually diagnostic. Our operative experience is used to emphasize the urgency of precise diagnosis and surgical management of this poorly recognized clinical syndrome."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other doctors say that if the cyst is not causing any symptoms, it can be watched and surgery can be done later.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "For the patient with asymptomatic BCs, surgical treatment may be performed at 3–18 months after birth."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the size and exact location of the cyst?",
+        "Is the cyst pressing on any important organs?",
+        "What are the chances of it growing or causing problems?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What type of surgery will be done, and how long will it take?",
+        "What are the risks of the surgery?",
+        "How long will my child be in hospital?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "How will we know if the cyst has come back?",
+        "What kind of follow-up scans will be needed?",
+        "Are there any activities my child should avoid while recovering?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly why some people develop a bronchogenic cyst and others do not.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Thus far, the exact mechanism underlying formation of retroperitoneal bronchogenic cyst is unclear."
+        }
+      ]
+    },
+    {
+      "text": "It is not known how common this condition is in the general population.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

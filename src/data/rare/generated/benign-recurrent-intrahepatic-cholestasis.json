@@ -1,0 +1,621 @@
+{
+  "orpha": "65682",
+  "slug": "benign-recurrent-intrahepatic-cholestasis",
+  "name": "Benign recurrent intrahepatic cholestasis",
+  "synonyms": [
+    "BRIC",
+    "Summerskill-Walshe-Tygstrup syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:65682",
+      "url": "https://www.orpha.net/en/disease/detail/65682",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Xu 2024: Diagnosis and management of benign recurrent intrahepatic cholestasis and psychosocial stressors in an adolescent: A case report",
+      "url": "https://doi.org/10.12998/wjcc.v12.i20.4427",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Halawi 2021: Triggers of benign recurrent intrahepatic cholestasis and its pathophysiology: a review of literature",
+      "url": "https://doi.org/10.51821/84.3.013",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Dądalski 2025: Implantation of nasobiliary drainage in treatment of severe episodes of benign recurrent intrahepatic cholestasis (BRIC) in pediatric patients",
+      "url": "https://doi.org/10.5114/ceh.2025.153806",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "van 2010: Familial cholestasis: progressive familial intrahepatic cholestasis, benign recurrent intrahepatic cholestasis and intrahepatic cholestasis of pregnancy",
+      "url": "https://doi.org/10.1016/j.bpg.2010.07.010",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "de 1976: Familial benign recurrent intrahepatic cholestasis. Interrelation with intrahepatic cholestasis of pregnancy and from oral contraceptives?",
+      "url": "https://doi.org/10.1016/s0016-5085(76)80187-4",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Yakar 2016: Nasobiliary Drainage for Benign Recurrent Intrahepatic Cholestasis in Patients Refractory to Standard Therapy",
+      "url": "https://doi.org/10.25011/cim.v39i6.27522",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "Ayyash 2021: Benign Recurrent Intrahepatic Cholestasis in Pregnancy: Fetal Death at 36 Weeks of Gestation",
+      "url": "https://doi.org/10.1155/2021/5086846",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Benign recurrent intrahepatic cholestasis is a rare genetic liver condition causing repeated episodes of jaundice and severe itching. Between attacks, people usually feel well, and the condition does not typically progress to permanent liver damage.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Benign recurrent intrahepatic cholestasis (BRIC) is a rare autosomal recessive disorder, characterized by episodes of intense pruritus, elevated serum levels of alkaline phosphatase and bilirubin, and near-normal -glutamyl transferase. These episodes may persist for weeks to months before spontaneously resolving, with patients typically remaining asymptomatic between occurrences."
+      },
+      {
+        "src": "S4",
+        "quote": "In the majority of cases, there is no progression to end stage liver disease, although patients with BRIC have multiple attacks of disease."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Benign recurrent intrahepatic cholestasis is a rare genetic disorder that causes repeated episodes of cholestasis. The condition is divided into two types based on the gene involved: type 1 is linked to the ATP8B1 gene, and type 2 is linked to the ABCB11 gene. These genes control proteins that help move bile out of the liver cells.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "BRIC type 1 is caused by ATP8B1 gene mutations, which lead to ATPase ion pump dysfunction, while BRIC type 2 is associated with ABCB11 gene disruption, which compromises the bile salt export pump function."
+        },
+        {
+          "src": "S4",
+          "quote": "There are two genetically characterized forms of benign recurrent intrahepatic cholestasis (BRIC): BRIC1, which is caused by a partial deficiency in ATP8B1, and BRIC2, which is caused by a partial deficiency in ABCB11."
+        },
+        {
+          "src": "S5",
+          "quote": "Progressive familial intrahepatic cholestasis (PFIC) type 1, 2 and 3 are due to mutations in ATP8B1, ABCB11 and ABCB4, respectively. Each of these genes encodes a hepatocanalicular transporter, which is essential for the proper formation of bile."
+        }
+      ]
+    },
+    {
+      "text": "During an episode, people experience jaundice, dark urine, pale stools, and intense itching. Blood tests show high levels of bilirubin and bile acids, but a specific enzyme called gamma-glutamyl transferase usually stays normal. Episodes can last from a few weeks to several months before they stop on their own.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Benign recurrent intrahepatic cholestasis (BRIC) is a rare autosomal recessive disorder, characterized by episodes of intense pruritus, elevated serum levels of alkaline phosphatase and bilirubin, and near-normal -glutamyl transferase. These episodes may persist for weeks to months before spontaneously resolving, with patients typically remaining asymptomatic between occurrences."
+        },
+        {
+          "src": "S4",
+          "quote": "The disease is characterized by jaundice, pruritus, and fatigue. An attack of the disease is usually heralded by malaise and fatigue, and occasionally diarrhea or vomiting is present."
+        },
+        {
+          "src": "S2",
+          "quote": "An 18-year-old man was admitted to Zhongshan Hospital Fudan University in September 2020, presenting with a 1-month history of jaundice, accompanied by clay-colored stool, dark-colored urine and pruritus."
+        },
+        {
+          "src": "S2",
+          "quote": "Total bile acids exceeded 360 μmol/L (normal: 0–10 μmol/L)."
+        }
+      ]
+    },
+    {
+      "text": "In a review of 35 patients, infections were the most common trigger for an episode, followed by hormonal changes such as pregnancy or the use of oral contraceptives. Stress and certain medications have also been reported to make episodes worse.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Articles describing a clear case of BRIC associated with a trigger were included resulting in 22 articles that describe 35 patients. Infection was responsible for 54.3% of triggered episodes, followed by hormonal, drugs, and miscellaneous causes reporting as 30%, 10%, and 5.7% respectively."
+        },
+        {
+          "src": "S2",
+          "quote": "Factors including stress, hormonal shifts, specific medications, and infections have been associated with symptom intensification, emphasizing the importance of continuous vigilance and research."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis involves a combination of clinical symptoms, blood tests, and imaging to rule out other causes of bile flow problems. A liver biopsy may be performed to look for specific patterns of bile buildup, but genetic testing is the most reliable way to confirm the diagnosis and identify the specific gene mutation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis of BRIC relies on the evaluation of clinical symptoms and targeted genetic testing, with an emphasis on specific mutations in the ATP8B1 or ABCB11 genes as key diagnostic markers for this rare hepatic disorder."
+        },
+        {
+          "src": "S4",
+          "quote": "Although a liver biopsy is not mandatory for diagnosis, sometimes it is performed in patients, especially in the course of the first attack or when the molecular diagnosis is delayed or not available."
+        },
+        {
+          "src": "S2",
+          "quote": "Clinical and laboratory evaluations revealed elevated levels of bilirubin and liver enzymes, in the absence of viral or autoimmune liver disease. Imaging excluded biliary and pancreatic abnormalities, and liver biopsy demonstrated centrilobular cholestasis, culminating in a BRIC diagnosis confirmed by the identification of a novel ATP8B1 gene mutation."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for this condition, so treatment focuses on managing symptoms during an attack. Medications like ursodeoxycholic acid are often used to help with bile flow, while antihistamines or other drugs may be used to relieve itching. In severe cases that do not respond to medication, a procedure called nasobiliary drainage can be used to temporarily drain bile from the liver.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Currently, there is no definitive treatment for BRIC, and management focuses on symptomatic relief. Conservative medication in BRIC is directed toward improving cholestasis (e.g. ursodeoxycholic acid) and elimination of pruritogens from the enterohepatic circulation (e.g. anion exchange resins) but generally is not effective."
+        },
+        {
+          "src": "S7",
+          "quote": "NBD effectively eliminates BRIC in all patients and improves biomarkers of cholestasis. It can be suggested that patients with attacks of BRIC can be treated with temporary endoscopic NBD; however, the results of this study should be confirmed by prospective studies in the future."
+        },
+        {
+          "src": "S2",
+          "quote": "Initial relief was observed with ursodeoxycholic acid and cetirizine, followed by an adjustment of the treatment regimen in response to elevated liver enzymes."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Episodes of jaundice and itching can last for weeks or months before they stop on their own.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These episodes may persist for weeks to months before spontaneously resolving, with patients typically remaining asymptomatic between occurrences."
+        }
+      ],
+      "value": "Weeks to months"
+    },
+    {
+      "text": "In a review of 35 patients, infections were the most common trigger for an episode.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Articles describing a clear case of BRIC associated with a trigger were included resulting in 22 articles that describe 35 patients. Infection was responsible for 54.3% of triggered episodes, followed by hormonal, drugs, and miscellaneous causes reporting as 30%, 10%, and 5.7% respectively."
+        }
+      ],
+      "value": "54.3%"
+    },
+    {
+      "text": "Most people with this condition do not develop permanent liver damage or end-stage liver disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the majority of cases, there is no progression to end stage liver disease, although patients with BRIC have multiple attacks of disease."
+        }
+      ],
+      "value": "No progression"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the ATP8B1 or ABCB11 gene leads to a partial deficiency in a protein that helps move bile out of the liver.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There are two genetically characterized forms of benign recurrent intrahepatic cholestasis (BRIC): BRIC1, which is caused by a partial deficiency in ATP8B1, and BRIC2, which is caused by a partial deficiency in ABCB11."
+        },
+        {
+          "src": "S5",
+          "quote": "Progressive familial intrahepatic cholestasis (PFIC) type 1, 2 and 3 are due to mutations in ATP8B1, ABCB11 and ABCB4, respectively. Each of these genes encodes a hepatocanalicular transporter, which is essential for the proper formation of bile."
+        }
+      ]
+    },
+    {
+      "text": "When a trigger such as an infection or hormonal change occurs, it can start an episode of impaired bile flow.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hence, BRIC is potentially triggered by infection, which is most commonly a viral infection, hormonal disturbances as seen in oral contraceptive pills and pregnancy state, and less commonly by certain drugs and other causes."
+        },
+        {
+          "src": "S2",
+          "quote": "Intrahepatic cholestasis is characterized by impaired bile flow and the accumulation of bile components within the liver, presenting a multifaceted condition."
+        }
+      ]
+    },
+    {
+      "text": "Bile builds up inside the liver, and people may notice jaundice and dark urine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Intrahepatic cholestasis is characterized by impaired bile flow and the accumulation of bile components within the liver, presenting a multifaceted condition."
+        },
+        {
+          "src": "S2",
+          "quote": "An 18-year-old man was admitted to Zhongshan Hospital Fudan University in September 2020, presenting with a 1-month history of jaundice, accompanied by clay-colored stool, dark-colored urine and pruritus."
+        }
+      ]
+    },
+    {
+      "text": "Episodes of cholestasis are followed by complete resolution, and people typically remain asymptomatic between occurrences.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Benign recurrent intrahepatic cholestasis (BRIC) is a rare genetic disorder that is characterized by episodes of cholestasis followed by complete resolution."
+        },
+        {
+          "src": "S2",
+          "quote": "These episodes may persist for weeks to months before spontaneously resolving, with patients typically remaining asymptomatic between occurrences."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Hormonal changes during pregnancy or the use of oral contraceptives can trigger episodes in women of childbearing age.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "hormonal disturbances as seen in oral contraceptive pills and pregnancy state, and less commonly by certain drugs and other causes."
+        }
+      ],
+      "age": "Childbearing age",
+      "title": "Hormonal triggers"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver is the main organ affected, with bile building up inside the liver cells during an episode.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Intrahepatic cholestasis is characterized by impaired bile flow and the accumulation of bile components within the liver, presenting a multifaceted condition."
+        },
+        {
+          "src": "S2",
+          "quote": "The biopsy revealed severe centrilobular cholestasis without significant inflammation or fibrosis."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "The skin may become itchy and yellow (jaundice), and blood tests show high bilirubin.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The disease is characterized by jaundice, pruritus, and fatigue."
+        },
+        {
+          "src": "S2",
+          "quote": "The laboratory findings revealed that hemoglobin, total leukocyte count and platelet count were within normal ranges. There was a significant increase in total bilirubin and direct bilirubin levels, recorded at 263.7 μmol/L (normal < 20.4 μmol/L) and 209.1 μmol/L (normal < 6.8 μmol/L) respectively."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The gut may be affected, leading to pale stools and sometimes diarrhea or vomiting.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "An attack of the disease is usually heralded by malaise and fatigue, and occasionally diarrhea or vomiting is present."
+        },
+        {
+          "src": "S2",
+          "quote": "An 18-year-old man was admitted to Zhongshan Hospital Fudan University in September 2020, presenting with a 1-month history of jaundice, accompanied by clay-colored stool, dark-colored urine and pruritus."
+        }
+      ],
+      "part": "Gut",
+      "name": "Gut"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors look for at least two episodes of jaundice with symptom-free periods in between, along with blood tests showing high bilirubin and alkaline phosphatase but near-normal gamma-glutamyl transferase.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnostic criteria for BRIC have been proposed by Luketic and Shiffman which include: (1) At least two episodes of jaundice with asymptomatic intervals of months to years; (2) laboratory investigations suggestive of intrahepatic cholestasis; (3) cholestasis-induced severe pruritus; (4) cholangiography showing normal intra- and extrahepatic bile ducts; (5) liver histology suggesting centrilobular cholestasis; and (6) absence of other causes of cholestasis."
+        },
+        {
+          "src": "S2",
+          "quote": "Benign recurrent intrahepatic cholestasis (BRIC) is a rare autosomal recessive disorder, characterized by episodes of intense pruritus, elevated serum levels of alkaline phosphatase and bilirubin, and near-normal -glutamyl transferase."
+        }
+      ]
+    },
+    {
+      "text": "Imaging tests like ultrasound or magnetic resonance cholangiopancreatography are used to check that the bile ducts are not blocked.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Imaging excluded biliary and pancreatic abnormalities, and liver biopsy demonstrated centrilobular cholestasis, culminating in a BRIC diagnosis confirmed by the identification of a novel ATP8B1 gene mutation."
+        },
+        {
+          "src": "S2",
+          "quote": "Abdominal ultrasonography findings were normal. Magnetic resonance cholangiopancreatography demonstrated normal intrahepatic and extrahepatic biliary trees, as well as a normal pancreatic ductal system."
+        }
+      ]
+    },
+    {
+      "text": "A liver biopsy may be done to look for specific patterns of bile buildup, but it is not always necessary if genetic testing is available.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although a liver biopsy is not mandatory for diagnosis, sometimes it is performed in patients, especially in the course of the first attack or when the molecular diagnosis is delayed or not available."
+        },
+        {
+          "src": "S2",
+          "quote": "The biopsy revealed severe centrilobular cholestasis without significant inflammation or fibrosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "A liver problem called intrahepatic cholestasis of pregnancy can look the same. The appearance of cholestasis during the first two trimesters of pregnancy could help to differentiate between the two conditions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The appearance of cholestasis during the first two trimesters of pregnancy compared to intrahepatic cholestasis of pregnancy could help to differentiate between the two conditions."
+        }
+      ],
+      "name": "Intrahepatic cholestasis of pregnancy"
+    },
+    {
+      "text": "Progressive familial intrahepatic cholestasis (PFIC) is a more severe form of the same genetic condition. It can lead to liver failure with jaundice. BRIC has a fair outlook and does not progress to cirrhosis. Mutations in ATP8B1 and ABCB11 can cause both the episodic form (BRIC type 1 and 2) and the progressive form.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In contrast to progressive familial intrahepatic cholestasis (PFIC), which progresses to liver failure with jaundice, BRIC has a fair prognosis without progression to cirrhosis."
+        },
+        {
+          "src": "S5",
+          "quote": "Mutations in ATP8B1 and ABCB11 can result both in episodic cholestasis, referred to as benign recurrent intrahepatic cholestasis (BRIC) type 1 and 2, as well as in progressive cholestatic disease."
+        }
+      ],
+      "name": "Progressive familial intrahepatic cholestasis"
+    },
+    {
+      "text": "Other causes of yellow skin, such as viral hepatitis, autoimmune liver disease, or blocked bile ducts, must be ruled out before BRIC can be diagnosed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinical and laboratory evaluations revealed elevated levels of bilirubin and liver enzymes, in the absence of viral or autoimmune liver disease."
+        },
+        {
+          "src": "S2",
+          "quote": "Imaging excluded biliary and pancreatic abnormalities, and liver biopsy demonstrated centrilobular cholestasis, culminating in a BRIC diagnosis confirmed by the identification of a novel ATP8B1 gene mutation."
+        }
+      ],
+      "name": "Other causes of jaundice"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Ursodeoxycholic acid is a medication used to help improve bile flow during an episode.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Conservative medication in BRIC is directed toward improving cholestasis (e.g. ursodeoxycholic acid) and elimination of pruritogens from the enterohepatic circulation (e.g. anion exchange resins) but generally is not effective."
+        }
+      ],
+      "name": "Ursodeoxycholic acid",
+      "use": "To improve bile flow",
+      "watch": "It is generally not very effective on its own.",
+      "standing": "In use"
+    },
+    {
+      "text": "Anion exchange resins like cholestyramine are used to remove itching substances from the gut.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Conservative medication in BRIC is directed toward improving cholestasis (e.g. ursodeoxycholic acid) and elimination of pruritogens from the enterohepatic circulation (e.g. anion exchange resins) but generally is not effective."
+        },
+        {
+          "src": "S4",
+          "quote": "Pharmacological treatment UDCA, cholestyramine UDCA, cholestyramine, rifampicin UDCA, cholestyramine"
+        }
+      ],
+      "name": "Anion exchange resins",
+      "use": "To remove itching substances",
+      "watch": "Conservative medication generally is not effective.",
+      "standing": "In use"
+    },
+    {
+      "text": "Antihistamines like cetirizine can be used to help relieve itching.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Initial relief was observed with ursodeoxycholic acid and cetirizine, followed by an adjustment of the treatment regimen in response to elevated liver enzymes."
+        },
+        {
+          "src": "S2",
+          "quote": "To address the patient's jaundice and intense pruritus, an initial treatment comprising 250 mg UDCA three times daily and 10 mg cetirizine nightly was prescribed."
+        }
+      ],
+      "name": "Cetirizine",
+      "use": "To relieve itching",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Rifampin and phenobarbital are sometimes used to help with itching, but they can cause liver enzymes to rise and may need to be stopped.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Additionally, based on literature, rifampin 150 mg twice daily and phenobarbital 30 mg three times daily were included in the regimen. Although these medications initially alleviated the pruritus, they were discontinued after 1 wk due to significant elevations in AST (296 U/L) and ALT (190 U/L)."
+        }
+      ],
+      "name": "Rifampin and phenobarbital",
+      "use": "To relieve itching",
+      "watch": "Can cause liver enzymes to rise.",
+      "standing": "In use"
+    },
+    {
+      "text": "Nasobiliary drainage is a procedure where a tube is placed through the nose into the bile duct to drain bile. It has been shown to be effective in severe cases that do not respond to medication.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "NBD effectively eliminates BRIC in all patients and improves biomarkers of cholestasis. It can be suggested that patients with attacks of BRIC can be treated with temporary endoscopic NBD; however, the results of this study should be confirmed by prospective studies in the future."
+        },
+        {
+          "src": "S4",
+          "quote": "Endoscopic NBD is a type of transpapillary external drainage wherein the distal end of the tube is left in the bile duct and the proximal end emerges out through the nose."
+        },
+        {
+          "src": "S7",
+          "quote": "Post-endoscopic retrograde cholangiopancreatography pancreatitis was observed in one of 16 cases."
+        }
+      ],
+      "name": "Nasobiliary drainage",
+      "use": "To drain bile in severe cases",
+      "watch": "Can cause pancreatitis in some cases.",
+      "standing": "In use"
+    },
+    {
+      "text": "Liver transplantation has been reported in severe cases of benign recurrent intrahepatic cholestasis, including patients selected for it due to nutritional failure and intractable pruritus.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In severe cases, intermittent endoscopic nasobiliary drainage (NBD), partial external biliary diversion (PEBD), and even liver transplantation have been reported."
+        },
+        {
+          "src": "S4",
+          "quote": "It is worth noting that some of the patients with BRIC syndrome were selected for liver transplantation due to nutritional failure and intractable pruritus."
+        }
+      ],
+      "name": "Liver transplantation",
+      "use": "Severe cases with nutritional failure and intractable pruritus",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is usually inherited in an autosomal recessive pattern, which means a person needs to inherit two copies of the mutated gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Benign recurrent intrahepatic cholestasis (BRIC) is a rare autosomal recessive disorder, characterized by episodes of intense pruritus, elevated serum levels of alkaline phosphatase and bilirubin, and near-normal -glutamyl transferase."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "There is a link between this condition and intrahepatic cholestasis of pregnancy, as some families have members who experience itching during pregnancy or while using oral contraceptives.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pruritus and/or jaundice occurred during pregnancy in nine members. Two additional members suffered from pruritus while using oral contraceptives."
+        }
+      ],
+      "q": "Is there a link to pregnancy?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Stress, such as from academic and familial pressures, can trigger episodes, so managing stress and getting enough sleep is important.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The interventions included promoting regular physical activity for stress relief and well-being, emphasizing the importance of adequate sleep for mental and physical health, providing dietary advice to foster a balanced diet beneficial for mood and energy, and teaching stress reduction techniques like relaxation exercises and mindfulness meditation."
+        },
+        {
+          "src": "S2",
+          "quote": "The assessment indicated that academic and familial pressures may act as psychosocial triggers for BRIC episodes."
+        }
+      ],
+      "title": "Stress management"
+    },
+    {
+      "text": "Women with this condition should be managed in a more individualized approach during pregnancy, as episodes can be triggered by hormonal changes.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "We recommend that women with elevated total serum bile acid early in pregnancy due to a separate entity relative to intrahepatic cholestasis of pregnancy be managed in a more individualized approach."
+        },
+        {
+          "src": "S3",
+          "quote": "hormonal disturbances as seen in oral contraceptive pills and pregnancy state, and less commonly by certain drugs and other causes."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Severe cholestasis, intractable itching, and failure to thrive disrupt a patient's daily activities. The inability to sleep markedly impairs patients' quality of life.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The inability to sleep markedly impairs patients’ quality of life."
+        },
+        {
+          "src": "S4",
+          "quote": "However, severe cholestasis, intractable itching, and failure to thrive disrupt patient’s activities of daily living."
+        }
+      ],
+      "title": "Quality of life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the condition always autosomal recessive?",
+      "a": {
+        "text": "Some sources describe it as an autosomal recessive disorder, meaning two copies of the mutated gene are needed.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Benign recurrent intrahepatic cholestasis (BRIC) is a rare autosomal recessive disorder, characterized by episodes of intense pruritus, elevated serum levels of alkaline phosphatase and bilirubin, and near-normal -glutamyl transferase."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources note that it can also be inherited in an autosomal dominant pattern, or that heterozygous mutations can cause the condition.",
+        "evidence": [
+          {
+            "src": "S1",
+            "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of BRIC do I have, and what does that mean for my treatment?",
+        "How can I tell if an episode is starting?",
+        "What triggers should I try to avoid?"
+      ]
+    },
+    {
+      "when": "During an episode",
+      "qs": [
+        "What is the best way to manage my itching?",
+        "When should I come back to the hospital if my symptoms get worse?",
+        "Are there any foods or medications I should avoid during an episode?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "How will this condition affect my ability to have children?",
+        "Should my family members be tested for the gene mutation?",
+        "What are the latest treatments being researched for this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact triggers for episodes are not fully understood, and more research is needed to understand how factors like stress and hormones affect the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although BRIC is recognized as a benign genetic condition, the specific triggers of its episodes remain elusive, underscoring the necessity for further investigation into psychosocial influences and other contributory factors."
+        },
+        {
+          "src": "S3",
+          "quote": "Hence, BRIC is potentially triggered by infection, which is most commonly a viral infection, hormonal disturbances as seen in oral contraceptive pills and pregnancy state, and less commonly by certain drugs and other causes."
+        }
+      ]
+    },
+    {
+      "text": "The long-term effects of treatments like nasobiliary drainage are not yet known, and larger studies are needed to confirm their safety and effectiveness.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is important to note that the available evidence is limited to a small number of studies and case reports, with varying methodologies and patient populations. Therefore, larger clinical trials and further research are needed to better understand the long-term impact of NBD on BRIC patients to establish its efficacy and safety in this patient population."
+        }
+      ]
+    }
+  ]
+}

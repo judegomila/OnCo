@@ -1,0 +1,624 @@
+{
+  "orpha": "29207",
+  "slug": "reactive-arthritis",
+  "name": "Reactive arthritis",
+  "synonyms": [
+    "Fiessinger-Leroy disease"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:29207",
+      "url": "https://www.orpha.net/en/disease/detail/29207",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Carter 2009: Reactive arthritis: clinical aspects and medical management",
+      "url": "https://doi.org/10.1016/j.rdc.2009.03.010",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Braun 2000: On the difficulties of establishing a consensus on the definition of and diagnostic investigations for reactive arthritis. Results and discussion of a questionnaire prepared for the 4th International Workshop on Reactive Arthritis, Berlin, Germany, July 3-6, 1999",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10990232/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "van 2000: Clinical aspects, outcome assessment, and management of ankylosing spondylitis and postenteric reactive arthritis",
+      "url": "https://doi.org/10.1097/00002281-200007000-00005",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Palazzi 2004: Management of reactive arthritis",
+      "url": "https://doi.org/10.1517/14656566.5.1.61",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Bekaryssova 2022: Knowledge and Perceptions of Reactive Arthritis Diagnosis and Management Among Healthcare Workers During the COVID-19 Pandemic: Online Survey",
+      "url": "https://doi.org/10.3346/jkms.2022.37.e355",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Schmitt 2017: Reactive Arthritis",
+      "url": "https://doi.org/10.1016/j.idc.2017.01.002",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "García-Kutzbach 2018: Reactive arthritis: update 2018",
+      "url": "https://doi.org/10.1007/s10067-018-4022-5",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Zeidler 2021: Reactive Arthritis Update: Spotlight on New and Rare Infectious Agents Implicated as Pathogens",
+      "url": "https://doi.org/10.1007/s11926-021-01018-6",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Kocyigit 2021: Reactive arthritis after COVID-19: a case-based review",
+      "url": "https://doi.org/10.1007/s00296-021-04998-x",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Bentaleb 2020: Reactive Arthritis: Update",
+      "url": "https://doi.org/10.1007/s40588-020-00152-6",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Bekaryssova 2022: Reactive arthritis before and after the onset of the COVID-19 pandemic",
+      "url": "https://doi.org/10.1007/s10067-022-06120-3",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Jubber 2021: Reactive arthritis: a clinical review",
+      "url": "https://doi.org/10.4997/jrcpe.2021.319",
+      "kind": "review"
+    },
+    "S22": {
+      "label": "Thomson 1995: Post-Salmonella reactive arthritis: late clinical sequelae in a point source cohort",
+      "url": "https://doi.org/10.1016/s0002-9343(99)80076-x",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Reactive arthritis is an inflammatory joint condition that follows a gut or urogenital infection. It causes joint swelling, stiffness, and sometimes eye or skin problems. Most people recover, but some develop long-term joint disease.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Reactive arthritis (ReA) is an inflammatory arthritis that arises after certain gastrointestinal or genitourinary infections, representing a classic interplay between host and environment."
+      },
+      {
+        "src": "S15",
+        "quote": "The majority of patients have a self-limiting course, but some develop chronic SpA and require immunomodulatory therapy."
+      },
+      {
+        "src": "S1",
+        "quote": "Joint swelling: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Joint stiffness: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Conjunctivitis: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Skin rash: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Reactive arthritis is a spondyloarthritis triggered by an infection elsewhere in the body, usually the gut or urogenital tract. The joint fluid is typically sterile, though Chlamydia can sometimes be detected in the synovium. The classic triad of urethritis, conjunctivitis, and arthritis is seen in only a minority of patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Reactive arthritis (ReA) is an inflammatory arthritis that arises after certain gastrointestinal or genitourinary infections, representing a classic interplay between host and environment. It belongs to the group of arthritidies known as the spondyloarthropathies. The classic syndrome is a triad of symptoms, including the urethra, conjunctiva, and synovium; however, the majority of patients do not present with this triad."
+        },
+        {
+          "src": "S15",
+          "quote": "Although ReA was characterised initially as a sterile arthritis, the detection of metabolically active Chlamydia species in the joint fluid of some affected patients has generated further questions on the pathophysiology of this condition."
+        }
+      ]
+    },
+    {
+      "text": "The most common causative organisms are Chlamydia, Salmonella, Shigella, Campylobacter, and Yersinia. Arthritis typically appears one to seven days after the infection, up to a maximum of four weeks. The joint pattern is usually asymmetric and affects the lower limbs, often as a mono- or oligoarthritis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The bacteria principally involved as causative agents are Chlamydia, Salmonella, Shigella, Campylobacter and Yersinia. The clinical picture is usually characterised by a mono-oligoarthritis of the lower limbs."
+        },
+        {
+          "src": "S3",
+          "quote": "The minimal interval between preceding symptoms and arthritis is proposed to be 1-7 days, maximally 4 weeks. The joint pattern in ReA is asymmetrical, with predominance of the lower limbs."
+        }
+      ]
+    },
+    {
+      "text": "HLA-B27 is present in 30 to 50 percent of patients with reactive arthritis, a lower rate than in ankylosing spondylitis. Its presence is a prognostic indicator. Extra-articular features such as enthesitis, tenosynovitis, bursitis, and dactylitis are frequent.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "It should be noted, however, that the rate of HLA-B27 positivity in ReA patients is lower than that in patients with ankylosing spondylitis (30–50% vs 80% or more, respectively)."
+        },
+        {
+          "src": "S15",
+          "quote": "HLA-B27 can support the diagnosis in the correct clinical context, and serves as a prognostic indicator."
+        },
+        {
+          "src": "S5",
+          "quote": "Axial involvement is possible and extra-articular manifestations such as enthesitis, tenosynovitis, bursitis and dactylitis are frequent."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is clinical, based on a compatible history of preceding infection and examination. There are no universally agreed diagnostic criteria, and no single test is specific. Microbiological confirmation of the trigger is helpful but often not possible, especially for enteric pathogens where stool cultures may be negative by the time arthritis appears.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "There are no formal diagnostic criteria, and the diagnosis is mainly clinical."
+        },
+        {
+          "src": "S7",
+          "quote": "Three-fourths opined that no test was specific for ReA."
+        },
+        {
+          "src": "S11",
+          "quote": "The diagnosis of post-enteric ReA is challenging given the diversity of enteric pathogens. Stool culture and serological tests may be negative at the time of diagnosis, making it impossible to identify the causal agent."
+        }
+      ]
+    },
+    {
+      "text": "Most patients recover within six to twelve months. However, 30 to 63 percent develop chronic disease, and in one study 44 percent developed spondyloarthritis and 4 percent psoriatic arthritis.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Generally, the course of ReA is highly variable, whether it is disease duration, frequency, or severity of relapses. As suggested, most patients have completed remission within 6–12 months. However, 30 to 63% of patients develop chronic ReA remaining more than 6 months and require retreatment."
+        },
+        {
+          "src": "S13",
+          "quote": "As demonstrated by Mens et al. out of 62 ReA patients, only 42 beneficiate from a follow-up of 34 months, 52% of these patients were in remission, under or without treatment, and 44% developed SpA and 4% PsA."
+        }
+      ]
+    },
+    {
+      "text": "Non-steroidal anti-inflammatory drugs (NSAIDs) and sulfasalazine are the most common treatments. Doctors use steroids if NSAIDs do not control the inflammation. Antibiotics appear helpful for arthritis caused by Chlamydia. However, their benefit for arthritis caused by gut bacteria is less certain. In severe cases, or if the condition develops into ankylosing spondylitis, TNF-alpha blockers may be an effective option.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "NSAIDs and sulfasalazine are still the drugs most commonly used in the treatment of ReA. Steroids are administered when inflammatory symptoms are resistant to NSAIDs."
+        },
+        {
+          "src": "S9",
+          "quote": "Antibiotic therapy seems useful in Chlamydia-triggered arthritis. The role of antibiotics in arthritis triggered by enteric pathogens is less clear."
+        },
+        {
+          "src": "S5",
+          "quote": "In more aggressive cases, or when ReA evolves towards ankylosing spondylitis, TNF-alpha blockers could represent an effective choice."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Typical age at onset",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Usually ReA arises in young population, particularly between 18 and 40 years old, with peak between the age of 20 to 29 years"
+        }
+      ],
+      "value": "18 to 40 years"
+    },
+    {
+      "text": "Most common joint pattern",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The clinical picture is usually characterised by a mono-oligoarthritis of the lower limbs."
+        },
+        {
+          "src": "S3",
+          "quote": "The joint pattern in ReA is asymmetrical, with predominance of the lower limbs."
+        }
+      ],
+      "value": "Asymmetric lower-limb mono-oligoarthritis"
+    },
+    {
+      "text": "Proportion developing chronic disease",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "However, 30 to 63% of patients develop chronic ReA remaining more than 6 months and require retreatment."
+        }
+      ],
+      "value": "30 to 63%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person gets an infection in the gut or urogenital tract, often from bacteria such as Chlamydia, Salmonella, Shigella, Campylobacter, or Yersinia.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Reactive arthritis (ReA) is an aseptic form of articular inflammation induced by infections mainly localised in the gastrointestinal (enteroarthritis) or urogenital (uroarthritis) tracts. The bacteria principally involved as causative agents are Chlamydia, Salmonella, Shigella, Campylobacter and Yersinia."
+        }
+      ]
+    },
+    {
+      "text": "The immune system reacts to the infection. In genetically susceptible people, this reaction spills over into the joints.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "refers to an infection induced systemic illness, characterized by a sterile synovitis occurring in a genetically predisposed individual, secondary to an infection localized in a distant organ/system, but also accompanied with multiple extra articular manifestations."
+        }
+      ]
+    },
+    {
+      "text": "In some people, the immune reaction also affects the eyes, skin, or where tendons attach to bone (enthesitis).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Axial involvement is possible and extra-articular manifestations such as enthesitis, tenosynovitis, bursitis and dactylitis are frequent."
+        },
+        {
+          "src": "S1",
+          "quote": "Conjunctivitis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Skin rash: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "For most, the inflammation settles within months. For a minority, it persists or evolves into a chronic spondyloarthritis.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The majority of patients have a self-limiting course, but some develop chronic SpA and require immunomodulatory therapy."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Reactive arthritis usually begins in young adults, with a peak between 20 and 29 years. It can also occur in adolescents and older adults.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Usually ReA arises in young population, particularly between 18 and 40 years old, with peak between the age of 20 to 29 years"
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Elderly."
+        }
+      ],
+      "age": "18 to 40 years (peak 20-29)",
+      "title": "Young adulthood"
+    },
+    {
+      "text": "Children can be affected, but juvenile reactive arthritis is very rare.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Nevertheless, children are also considered a target, but the prevalence of juvenile ReA is very low"
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Post-COVID-19 reactive arthritis has been reported across a wide age range, with a median age of 50 in one review of 21 cases.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The median age of the cases was 50 (21–73) years."
+        },
+        {
+          "src": "S12",
+          "quote": "A total of 21 cases from 20 papers and the current case were recorded, and the main characteristics of the cases are presented in Table."
+        },
+        {
+          "src": "S14",
+          "quote": "Post-COVID-19 ReA can present at extremes of age, appears to affect both sexes equally and can have different presentations."
+        }
+      ],
+      "age": "All ages (median 50 in post-COVID-19 cases)",
+      "title": "Post-COVID-19 cases"
+    }
+  ],
+  "body": [
+    {
+      "text": "Conjunctivitis (red, gritty eyes) is common in the acute phase. Uveitis (inflammation inside the eye, causing pain, redness, and light sensitivity) is more common in chronic disease.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Conjunctivitis is more seen in patients with acute ReA and arises rarely in chronic disease. In fact, conjunctivitis is reported in 51% of patients with ReA. Nevertheless, uveitis is more often observed in the chronic ReA but less frequently seen in the acute ReA."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Enthesitis (inflammation where tendons or ligaments attach to bone) is frequent. Dactylitis (swelling of an entire finger or toe) can also occur.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "extra-articular manifestations such as enthesitis, tenosynovitis, bursitis and dactylitis are frequent."
+        }
+      ],
+      "part": "Tendons and entheses",
+      "name": "Tendons and entheses"
+    },
+    {
+      "text": "Urethritis (painful urination or discharge) is a symptom of reactive arthritis, especially after a sexually acquired infection.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Genitourinary symptoms: May include urethritis, cervicitis, salpingo-oophoritis, cystitis, or prostatitis. In the post-venereal form of ReA, urethritis and cervicitis are the most observed symptoms."
+        }
+      ],
+      "part": "Genitourinary tract",
+      "name": "Genitourinary tract"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is mainly clinical. There are no universally agreed diagnostic criteria.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "There are no formal diagnostic criteria, and the diagnosis is mainly clinical."
+        },
+        {
+          "src": "S3",
+          "quote": "There is no agreement on how to classify and diagnose reactive arthritis (ReA) and it is also unclear what kind of specific clinical and laboratory investigations are appropriate."
+        }
+      ]
+    },
+    {
+      "text": "HLA-B27 testing can support the diagnosis and has prognostic value, but it is not required and is negative in many people with the condition.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "HLA-B27 can support the diagnosis in the correct clinical context, and serves as a prognostic indicator."
+        },
+        {
+          "src": "S11",
+          "quote": "the rate of HLA-B27 positivity in ReA patients is lower than that in patients with ankylosing spondylitis (30–50% vs 80% or more, respectively)."
+        }
+      ]
+    },
+    {
+      "text": "Microbiological tests aim to identify the trigger: urine or urethral swab for Chlamydia, stool culture or serology for enteric bacteria. These tests can be negative by the time arthritis appears, especially for gut infections.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A search for chlamydia in urine/urethra/cervix is recommended, while in the case of diarrhea enterobacteria should be searched for in stool and antibodies against them in serum."
+        },
+        {
+          "src": "S11",
+          "quote": "The diagnosis of post-enteric ReA is challenging given the diversity of enteric pathogens. Stool culture and serological tests may be negative at the time of diagnosis, making it impossible to identify the causal agent."
+        }
+      ]
+    },
+    {
+      "text": "MRI can detect sacroiliitis earlier than plain X-ray. Clinicians must consider excluding septic arthritis, gout, psoriatic arthritis, and rheumatoid arthritis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "MR imaging enables identifying sacroiliitis earlier than plain radiography."
+        },
+        {
+          "src": "S13",
+          "quote": "clinicians must consider excluding the most common ones such as septic arthritis, gout, psoriatic arthritis and rheumatoid arthritis."
+        }
+      ]
+    },
+    {
+      "text": "Reactive arthritis can be missed or misclassified, especially in countries where it is not commonly diagnosed. It may be labelled as undifferentiated oligoarthritis or psoriatic arthritis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In countries where ReA is not commonly diagnosed, it may be misclassified as peripheral oligoarthritis or even psoriatic arthritis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Crystal arthropathies can mimic reactive arthritis, especially during an acute illness. Synovial fluid examined under polarised light microscopy can identify crystals.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "during the SARS-CoV-2 pandemic, it remains essential to check every case of acute arthritis by polarized microscopy since acute illnesses, including infections, are well-established risk factors for gout and pseudogout flares."
+        }
+      ],
+      "name": "Gout and pseudogout"
+    },
+    {
+      "text": "Reactive arthritis may be misclassified as psoriatic arthritis in countries where it is not commonly diagnosed.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In countries where ReA is not commonly diagnosed, it may be misclassified as peripheral oligoarthritis or even psoriatic arthritis."
+        }
+      ],
+      "name": "Psoriatic arthritis"
+    },
+    {
+      "text": "Rheumatoid arthritis is one of the conditions clinicians must consider excluding when diagnosing reactive arthritis.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "clinicians must consider excluding the most common ones such as septic arthritis, gout, psoriatic arthritis and rheumatoid arthritis."
+        }
+      ],
+      "name": "Rheumatoid arthritis"
+    },
+    {
+      "text": "Post-streptococcal reactive arthritis can be hard to distinguish from acute rheumatic fever. The 2015 American Heart Association criteria for rheumatic fever help differentiate the two.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Distinguishing PSRA from acute rheumatic fever (ARF) can be challenging. For that reason, Chun and Kingsbury reviewed the diagnostic criteria for PSRA, the pertinent features of the 2015 ARF diagnostic guideline from the American Heart Association, and the major characteristics that differentiate PSRA from ARF."
+        }
+      ],
+      "name": "Acute rheumatic fever"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Non-steroidal anti-inflammatory drugs (NSAIDs) are the first-line treatment for pain and inflammation. They are considered unresponsive if at least two different NSAIDs fail at the maximum dose for at least two weeks.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "NSAIDs are considered to be the first-line drugs for SpA and ReA management."
+        },
+        {
+          "src": "S13",
+          "quote": "We consider that ReA is unresponsive to NSAIDs when at least two different NSAIDs fail, each given in the maximal dosage and for at least 2 weeks."
+        }
+      ],
+      "name": "NSAIDs",
+      "use": "First-line for pain and inflammation",
+      "watch": "Unresponsive if two NSAIDs fail at max dose for 2 weeks",
+      "standing": "In use"
+    },
+    {
+      "text": "TNF-alpha inhibitors are used in refractory or aggressive cases, or when reactive arthritis evolves towards ankylosing spondylitis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In more aggressive cases, or when ReA evolves towards ankylosing spondylitis, TNF-alpha blockers could represent an effective choice."
+        },
+        {
+          "src": "S13",
+          "quote": "When ReA is refractory to well-conducted conventional therapy (NSAIDs and DMARDs) or has progressed for 6 months, then anti-TNF alpha are indicated."
+        }
+      ],
+      "name": "TNF-alpha inhibitors",
+      "use": "Refractory or aggressive reactive arthritis",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "In a group of 27 people with arthritis following a Salmonella infection, four had symptoms bad enough to change their work. Long-term symptoms can last for years and affect how people function.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Twenty-seven of the 423 individuals with dysentery were identified as developing acute ReA."
+        },
+        {
+          "src": "S22",
+          "quote": "However, symptoms were severe enough to force a change in work for 4 patients."
+        },
+        {
+          "src": "S22",
+          "quote": "Chronic symptoms persist 5 years after the onset of ReA in the majority of patients."
+        }
+      ],
+      "title": "Work"
+    },
+    {
+      "text": "People with reactive arthritis report poor health-related quality of life, similar to those with ankylosing spondylitis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Individuals with reactive arthritis suffer from poor health-related quality of life akin to individuals with ankylosing spondylitis: a multigroup study."
+        }
+      ],
+      "title": "Mental health and quality of life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the classic triad (urethritis, conjunctivitis, arthritis) required for diagnosis?",
+      "a": {
+        "text": "Yes, some clinicians consider it essential: In a survey, nearly half of healthcare workers said the triad of conjunctivitis, urethritis, and asymmetric oligoarthritis was a 'must' for diagnosing reactive arthritis.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "Nearly half considered the triad of conjunctivitis, urethritis and asymmetric oligoarthritis a 'must' for diagnosis of ReA."
+          }
+        ]
+      },
+      "b": {
+        "text": "Most people do not have all three main signs. The classic form involves the urethra, the eyes, and the joints. However, most patients do not show this full set of symptoms.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "The classic syndrome is a triad of symptoms, including the urethra, conjunctiva, and synovium; however, the majority of patients do not present with this triad."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What infection triggered my reactive arthritis, and how was it confirmed?",
+        "Do I need to be tested for HLA-B27, and what would that mean for my long-term outlook?",
+        "How long should I expect the arthritis to last, and what signs would suggest it is becoming chronic?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "Which treatment is most appropriate for my type of reactive arthritis, and what are the main side effects to watch for?",
+        "Should I be treated with antibiotics, and if so, for how long?",
+        "When would you consider a disease-modifying drug or a biologic, and what would that involve?"
+      ]
+    },
+    {
+      "when": "Long-term follow-up",
+      "qs": [
+        "What symptoms should prompt me to seek urgent medical attention, such as eye pain or a hot swollen joint?",
+        "How often should I have follow-up appointments and blood tests?",
+        "Is there anything I can do to reduce the risk of the condition becoming chronic or affecting my spine?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is no consensus on how to define or classify reactive arthritis, especially in the context of new triggers such as SARS-CoV-2. Whether post-COVID-19 arthritis should be called reactive arthritis is debated.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "There is limited consensus regarding a working definition, status of HLA-B27, or even classification criteria for ReA."
+        },
+        {
+          "src": "S7",
+          "quote": "There is a burning need to allow or disallow arthritides occurring after emerging infections to be called ReA."
+        }
+      ]
+    },
+    {
+      "text": "The role of the gut microbiome in reactive arthritis is not clear. The involvement of gut microbial dysbiosis in disease pathogenesis remains unclear, and further research is needed to close these knowledge gaps.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The involvement of gut microbial dysbiosis in disease pathogenesis remains unclear; thus, further productive researchers are needed to close these knowledge gaps in the field."
+        }
+      ]
+    }
+  ]
+}

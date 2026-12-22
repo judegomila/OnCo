@@ -1,0 +1,451 @@
+{
+  "orpha": "1146",
+  "slug": "distal-arthrogryposis-type-1",
+  "name": "Distal arthrogryposis type 1",
+  "synonyms": [
+    "DA1",
+    "Digitotalar dysmorphism"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1146",
+      "url": "https://www.orpha.net/en/disease/detail/1146",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Desai 2020: Distal Arthrogryposis and Lethal Congenital Contracture Syndrome - An Overview",
+      "url": "https://doi.org/10.3389/fphys.2020.00689",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Whittle 2021: Models of Distal Arthrogryposis and Lethal Congenital Contracture Syndrome",
+      "url": "https://doi.org/10.3390/genes12060943",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Griffet 2021: Amyoplasia and distal arthrogryposis",
+      "url": "https://doi.org/10.1016/j.otsr.2020.102781",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Gowda 2021: Distal arthrogryposis type 5D in a South Indian family caused by novel deletion in ECEL1 gene",
+      "url": "https://doi.org/10.1097/mcd.0000000000000364",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Alzahrani 2022: The Hand in Distal Arthrogryposis",
+      "url": "https://doi.org/10.1016/j.jhsa.2021.10.027",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Illés 2024: Heterogenic Genetic Background of Distal Arthrogryposis-Review of the Literature and Case Report",
+      "url": "https://doi.org/10.3390/children11070861",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "McIntyre 2026: MYBPC1 mutations in distal arthrogryposis and congenital tremor",
+      "url": "https://doi.org/10.1007/s11010-026-05781-x",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Distal arthrogryposis type 1 is an inherited condition that causes bent fingers and toes and hand deformities. It is passed from a parent and does not affect intelligence.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Distal arthrogryposis type 1. ORPHA:1146. Also called: DA1; Digitotalar dysmorphism."
+      },
+      {
+        "src": "S3",
+        "quote": "It is characterized by the presence of camptodactyly, meaning that patients have bent fingers and toes. Patients also suffer from a type of hand deformity such that all fingers are angled outward toward the fifth finger, termed as ulnar deviation, and they have fingers that overlap. Intelligence is not said to be compromised in patients with this syndrome, nor do neurological reports show any abnormalities."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Distal arthrogryposis type 1 (DA1) is a skeletal muscle disorder characterized by joint contractures, primarily affecting the hands and feet. It is inherited in an autosomal dominant pattern. The most common genes involved are TPM2, MYBPC1, TNNI2, TNNT3, and MYH3.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Distal arthrogryposis (DA) is a skeletal muscle disorder which can be classified under a broader term as Arthrogryposis multiplex contractures. DA is characterized by the presence of joint contractures at various parts of the body, particularly in distal extremities."
+        },
+        {
+          "src": "S3",
+          "quote": "Distal arthrogryposis type 1 is said to involve at least two genes, namely TPM2 (β-tropomyosin) and MYBPC1 (Slow skeletal myosin binding protein-C) . These genes are expressed in muscle cells, and their interaction with sarcomeric proteins helps in regulating muscle contraction."
+        },
+        {
+          "src": "S11",
+          "quote": "The mode of inheritance is autosomal dominant, with TNNI2, TNNT3, TPM2, MYH3, and MYBPC1 being the most commonly affected genes."
+        }
+      ]
+    },
+    {
+      "text": "The underlying cause is often reduced movement of the baby in the womb, which leads to extra connective tissue forming around the joints. This makes the joints stiff and bent. While the condition is present at birth, it is generally non-progressive, meaning the stiffness does not typically get worse over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, the most common etiology is reduced fetal movement which leads to the formation of congenital contractures. These are very severe since decreased fetal movement causes extra connective tissue formation around joints."
+        },
+        {
+          "src": "S4",
+          "quote": "The core root of arthrogryposis is fetal akinesia, or lack of fetal movement, that results in contractures forming in the joints. Movement is required for normal joint development; it influences the structure of the joints, as well as promoting cellular signaling that guides normal tissue development."
+        },
+        {
+          "src": "S8",
+          "quote": "Distal arthrogryposis (DA) is a heterogeneous group of disorders with congenital, nonprogressive contractures affecting the joints of distal extremities."
+        }
+      ]
+    },
+    {
+      "text": "Clinical features of DA1 include camptodactyly (bent fingers), overlapping fingers, and ulnar deviation. Clubfoot is also a common finding. DA1 usually does not affect intelligence or involve the brain and nerves.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "It is characterized by camptodactyly, overlapping fingers, and deformity of the hand (abnormal digital flexion, as well as ulnar deviation). Clubfoot is common. The phenotypes vary from individual to individual, but other organ systems are usually not affected."
+        },
+        {
+          "src": "S3",
+          "quote": "Intelligence is not said to be compromised in patients with this syndrome, nor do neurological reports show any abnormalities."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually made by a physical examination and family history, but genetic testing is increasingly used. Prenatal screening can sometimes detect the condition if the baby is not moving enough.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The diagnosis of DA is primarily clinical and is based on a combination of detailed physical examination, family history, and, increasingly, molecular genetic testing."
+        },
+        {
+          "src": "S11",
+          "quote": "In prenatal screening, arthrogryposis is indicated by the absence of fetal movement, i.e., fetal akinesia. If suspected, it is recommended to scan all limb regions for at least 45 min."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on improving function and quality of life rather than a cure. This involves a multidisciplinary approach including physiotherapy and occupational therapy.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Currently, there are no curative therapies for DA, and management is focused on improving functional outcomes and quality of life through a multidisciplinary approach. Early intervention with physiotherapy and occupational therapy is essential to maintain joint mobility, prevent worsening contractures, and enhance muscle strength and coordination."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The prevalence of DA is estimated to be ∼1 in every 3,000 people worldwide, and it is more common than other types."
+        }
+      ],
+      "value": "1 in 3,000"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Main physical signs",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Overlapping fingers: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Adducted thumb: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Overlapping fingers and adducted thumb"
+    },
+    {
+      "text": "Effect on the brain",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Intelligence is not said to be compromised in patients with this syndrome, nor do neurological reports show any abnormalities."
+        }
+      ],
+      "value": "Intelligence is normal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in a gene that controls muscle contraction is present in the baby.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The mutations in sarcomeric protein-encoding genes lead to decreased sarcomere integrity, which is often associated with this disorder."
+        }
+      ]
+    },
+    {
+      "text": "Because the joints are not moving, extra connective tissue forms around them.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These are very severe since decreased fetal movement causes extra connective tissue formation around joints."
+        }
+      ]
+    },
+    {
+      "text": "The joints become stiff and bent, leading to the physical signs seen at birth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Fetal akinesia impairs joint formation, which may lead to joint fusions."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Development of stiffness"
+    },
+    {
+      "text": "At birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Visible signs"
+    }
+  ],
+  "body": [
+    {
+      "text": "Hands and fingers",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ulnar deviation of finger: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Overlapping fingers: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Camptodactyly of finger: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Adducted thumb: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Hands",
+      "name": "Stiff and bent fingers"
+    },
+    {
+      "text": "Feet",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Rocker bottom foot: Occasional (29-5%). Talipes: Frequent (79-30%)."
+        }
+      ],
+      "part": "Feet",
+      "name": "Clubfoot"
+    },
+    {
+      "text": "Joints",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Joint stiffness: Frequent (79-30%)."
+        }
+      ],
+      "part": "Joints",
+      "name": "Stiffness"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Physical examination",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The diagnosis of DA is primarily clinical and is based on a combination of detailed physical examination, family history, and, increasingly, molecular genetic testing."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Advances in next-generation sequencing have further improved diagnostic accuracy by enabling the identification of pathogenic variants in sarcomere- and contraction-related genes, thereby facilitating genotype–phenotype correlations and more precise classification of DA subtypes."
+        }
+      ]
+    },
+    {
+      "text": "Prenatal ultrasound",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "In prenatal screening, arthrogryposis is indicated by the absence of fetal movement, i.e., fetal akinesia. If suspected, it is recommended to scan all limb regions for at least 45 min."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Freeman-Sheldon syndrome (DA2A)",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Distal Arthrogryposis Type 2 is further classified into two groups termed as DA2A (FSS) and DA2B (Sheldon-Hall syndrome)."
+        }
+      ],
+      "name": "Freeman-Sheldon syndrome"
+    },
+    {
+      "text": "Sheldon-Hall syndrome (DA2B)",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Distal Arthrogryposis Type 2 is further classified into two groups termed as DA2A (FSS) and DA2B (Sheldon-Hall syndrome)."
+        }
+      ],
+      "name": "Sheldon-Hall syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "These therapies are used to keep joints moving, stop contractures from getting worse, and build muscle strength and coordination.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Early intervention with physiotherapy and occupational therapy is essential to maintain joint mobility, prevent worsening contractures, and enhance muscle strength and coordination."
+        }
+      ],
+      "name": "Physiotherapy and occupational therapy",
+      "use": "To improve movement and strength",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Doctors often use a series of casts or splints. This is especially common for babies. The goal is to slowly straighten bent body parts. It also helps line up the joints better.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Serial casting and splinting are commonly used, particularly in infants, to gradually correct deformities and improve joint alignment."
+        }
+      ],
+      "name": "Splints and casts",
+      "use": "To correct deformities",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If non-surgical care does not work well enough, surgery may be needed. This can fix joints that are stuck tight. It can also loosen tight muscles or tendons. Surgery can also correct bone shape problems.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "In cases where conservative management is insufficient, surgical intervention may be required to correct fixed contractures, release soft tissue restrictions, or address skeletal deformities."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To correct fixed stiffness",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Intelligence is not said to be affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Intelligence is not said to be compromised in patients with this syndrome, nor do neurological reports show any abnormalities."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Treatment aims to help with everyday tasks like grasping objects with the hands and walking with the feet.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The goal differs between the upper and lower limbs: for the upper limb, it is to allow grasping, and, if possible, to bring the hand to the mouth; for the lower limb, it is to ensure ambulation with plantigrade support, and the knees extended, which is the only stable position possible with little to no muscles."
+        }
+      ],
+      "title": "Movement"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Which specific gene is causing the condition in our child?",
+        "What are the chances of this being passed to future siblings?",
+        "What kind of specialist team should we see for treatment?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How often should we do physiotherapy at home?",
+        "When would surgery be considered for the hands or feet?",
+        "What are the goals for my child's movement in the next year?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "Will the stiffness get worse as my child grows?",
+        "Are there any new treatments being researched for this condition?",
+        "How can we support my child's confidence at school?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood how specific gene changes lead to the formation of joint contractures in DA1.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We still do not know how these two gene mutations can lead to the formation of joint contractures characteristic of DA type 1."
+        }
+      ]
+    },
+    {
+      "text": "There is no consensus or gold standard for the treatment of hand deformities in distal arthrogryposis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Current literature suggests that early treatment leads to better outcomes. However, reported cases are scarce, and no consensus or gold standard for treatment exists."
+        }
+      ]
+    }
+  ]
+}

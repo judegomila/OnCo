@@ -1,0 +1,582 @@
+{
+  "orpha": "404553",
+  "slug": "deficiency-of-adenosine-deaminase-2",
+  "name": "Deficiency of adenosine deaminase 2",
+  "synonyms": [
+    "Adenosine deaminase 2 deficiency",
+    "DADA2",
+    "Vasculitis-autoinflammation-immunodeficiency- hematologic defects syndrome",
+    "ADA2 deficiency"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:404553",
+      "url": "https://www.orpha.net/en/disease/detail/404553",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Lee 2023: Evaluation and Management of Deficiency of Adenosine Deaminase 2: An International Consensus Statement",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2023.15894",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Deuitch 2022: TNF inhibition in vasculitis management in adenosine deaminase 2 deficiency (DADA2)",
+      "url": "https://doi.org/10.1016/j.jaci.2021.10.030",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Wang 2021: Diagnosis and management of adenosine deaminase 2 deficiency children: the experience from China",
+      "url": "https://doi.org/10.1186/s12969-021-00535-z",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Meyts 2018: Deficiency of Adenosine Deaminase 2 (DADA2): Updates on the Phenotype, Genetics, Pathogenesis, and Treatment",
+      "url": "https://doi.org/10.1007/s10875-018-0525-8",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Caorsi 2016: Monogenic polyarteritis: the lesson of ADA2 deficiency",
+      "url": "https://doi.org/10.1186/s12969-016-0111-7",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Lee 2018: Vasculopathy, Immunodeficiency, and Bone Marrow Failure: The Intriguing Syndrome Caused by Deficiency of Adenosine Deaminase 2",
+      "url": "https://doi.org/10.3389/fped.2018.00282",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Moens 2019: Human adenosine deaminase 2 deficiency: A multi-faceted inborn error of immunity",
+      "url": "https://doi.org/10.1111/imr.12722",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Barron 2021: The Spectrum of the Deficiency of Adenosine Deaminase 2: An Observational Analysis of a 60 Patient Cohort",
+      "url": "https://doi.org/10.3389/fimmu.2021.811473",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Deficiency of adenosine deaminase 2 (DADA2) is a rare inherited condition that causes inflammation of blood vessels, which can lead to strokes and problems with blood cell production. It is caused by changes in the ADA2 gene and is passed from parents in an autosomal recessive pattern.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Deficiency of adenosine deaminase 2 (DADA2) is a recessively inherited disease characterized by systemic vasculitis, early-onset stroke, bone marrow failure, and/or immunodeficiency affecting both children and adults."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S1",
+        "quote": "Genes: ADA2."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "DADA2 is a single-gene inflammatory condition. It happens when a person inherits two faulty copies of the ADA2 gene. This gene makes a protein released by monocytes and macrophages. The protein may help break down adenosine outside cells where inflammation is present. The disease causes inflammation in blood vessels, early strokes, bone marrow failure, and/or a weak immune system. It affects both children and adults. DADA2 is one of the more common single-gene inflammatory diseases. Experts estimate there are more than 35,000 cases worldwide. However, there are currently no official guidelines for diagnosing or treating it.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Deficiency of adenosine deaminase 2 (DADA2) is a recessively inherited disease characterized by systemic vasculitis, early-onset stroke, bone marrow failure, and/or immunodeficiency affecting both children and adults. DADA2 is among the more common monogenic autoinflammatory diseases, with an estimate of more than 35 000 cases worldwide, but currently, there are no guidelines for diagnostic evaluation or management."
+        },
+        {
+          "src": "S4",
+          "quote": "ADA2 is secreted by monocytes and macrophages, and may have a role in the degradation of extracellular adenosine at the site of inflammation."
+        }
+      ]
+    },
+    {
+      "text": "The clinical presentation is highly variable. Common features include fever, skin symptoms, vasculitis, and neurologic involvement.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The clinical presentation in patients with DADA2 has many faces. At present time, 161 patients have been reported in the literature: 47% female, 53% male. The highly variable clinical presentation renders early diagnosis difficult."
+        },
+        {
+          "src": "S4",
+          "quote": "Phenotypic manifestations included fever, skin symptoms, vasculitis, and neurologic involvement."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed by detecting reduced ADA2 enzyme activity in plasma and identifying pathogenic mutations in the ADA2 gene.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "From a clinical point of view, in a patient with a suspect clinical phenotype, one might consider first to test the plasma ADA2 activity, e.g., by high-performance liquid chromatography or ELISA assay as this is the proof of ADA2 deficiency. Thereafter, DNA sequencing of ADA2 can be performed, and in patients with a single identified pathogenic variant, it should be complemented with microarray, quantitative polymerase chain reaction, and/or whole genome sequencing (in research setting)."
+        },
+        {
+          "src": "S4",
+          "quote": "We recommend the combination of enzymatic analysis with gene screening to confirm the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is phenotype-dependent. Tumor necrosis factor (TNF) inhibitors are the first-line treatment for inflammatory and vascular manifestations, showing efficacy in controlling inflammation and preserving vascular integrity. For patients with severe hematological disease or those refractory to TNF inhibitors, hematopoietic stem cell transplantation (HSCT) is considered a definitive option. Anti-IL-6 therapy seems to fail.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The first-line treatment consists of TNF-inhibitors and is effective in controlling inflammation and in preserving vascular integrity. Hematopoietic stem cell transplantation (HSCT) has been successful in a group of patients presenting with hematological manifestations."
+        },
+        {
+          "src": "S4",
+          "quote": "Unlike patients with DADA2 and vasculitis, cases with pure red cell aplasia and bone marrow failure are largely refractory to TNF inhibitors."
+        },
+        {
+          "src": "S4",
+          "quote": "In contrast to anti-TNF therapy, the anti-IL-6 agent tocilizumab seems to fail."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Estimated global prevalence",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "DADA2 is among the more common monogenic autoinflammatory diseases, with an estimate of more than 35 000 cases worldwide"
+        }
+      ],
+      "value": ">35,000 cases"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "DADA2 is usually a childhood-onset disease, with 24% of cases reported before 1 year of age, and 77% before the age of 10."
+        }
+      ],
+      "value": "77% before age 10"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Primary treatment for vasculitis",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The first-line treatment consists of TNF-inhibitors and is effective in controlling inflammation and in preserving vascular integrity."
+        }
+      ],
+      "value": "TNF inhibitors"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A recessively inherited disorder caused by a loss of functional ADA2 protein, which is normally secreted by monocytes and macrophages.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Deficiency of adenosine deaminase 2 (DADA2) is a recessively inherited autoinflammatory disorder caused by a loss of functional ADA2 protein."
+        },
+        {
+          "src": "S4",
+          "quote": "ADA2 is secreted by monocytes and macrophages, and may have a role in the degradation of extracellular adenosine at the site of inflammation."
+        }
+      ]
+    },
+    {
+      "text": "Without ADA2, there are increased inflammatory signals and overproduction of cytokines mediated by interferon and nuclear factor kappa B pathways.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We demonstrated increased inflammatory signals and overproduction of cytokines mediated by IFN and nuclear factor kappa B pathways in patients' primary cells."
+        }
+      ]
+    },
+    {
+      "text": "Treatment with TNF inhibitors led to a reduction in inflammation and restored the integrity of endothelial cells in blood vessels.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment with TNFi led to reduction in inflammation, rescued the skewed differentiation toward the proinflammatory M1 macrophage subset, and restored integrity of endothelial cells in blood vessels."
+        }
+      ]
+    },
+    {
+      "text": "This condition affects both children and adults. It is marked by inflammation in blood vessels, early strokes, bone marrow failure, and/or a weak immune system.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Deficiency of adenosine deaminase 2 (DADA2) is a recessively inherited disease characterized by systemic vasculitis, early-onset stroke, bone marrow failure, and/or immunodeficiency affecting both children and adults."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy (before 1 year): 24% of cases are reported to start in this period.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "DADA2 is usually a childhood-onset disease, with 24% of cases reported before 1 year of age, and 77% before the age of 10."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early onset"
+    },
+    {
+      "text": "Childhood (1-10 years): The majority of cases (77% total) are reported before the age of 10.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "DADA2 is usually a childhood-onset disease, with 24% of cases reported before 1 year of age, and 77% before the age of 10."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Peak diagnosis"
+    },
+    {
+      "text": "Adulthood: Adult onset has been described, with the oldest patient presenting at age 59.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, adult onset has also been described with the oldest patient presenting at age 59 years with leg ulceration."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Late onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Blood vessel problems are the main features of DADA2. These range from a net-like skin pattern called livedo reticularis to a severe condition called polyarteritis nodosa. They also include life-threatening strokes caused by blocked or bleeding blood vessels.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Vasculopathy ranging from livedo reticularis to polyarteritis nodosa (PAN) and life-threatening ischemic and/or hemorrhagic stroke dominate the clinical features of DADA2."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Vasculitis"
+    },
+    {
+      "text": "The most common feature, seen in over 75% of patients.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cutaneous manifestations are the most common feature of DADA2 and are found in > 75% of patients (Fig. )."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin manifestations"
+    },
+    {
+      "text": "Ischemic strokes are common, with 50% of patients experiencing one or more neurological events.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Of all reported patients, 50% have experienced one or more neurological events. Typical MRI image consists of acute or chronic lacunar ischemic infarcts located in the deep-brain nuclei and/or the brain stem and sparing the subcortical white matter."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Neurological involvement"
+    },
+    {
+      "text": "Can cause pure red cell aplasia, immune thrombocytopenia, and neutropenia.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Hematological manifestations include most commonly hypogammaglobulinemia, although pure red cell aplasia (PRCA), immune thrombocytopenia, and neutropenia have been increasingly reported."
+        }
+      ],
+      "part": "Bone marrow and blood",
+      "name": "Hematological disease"
+    },
+    {
+      "text": "Presents with low levels of antibodies (hypogammaglobulinemia) in 25% of patients.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "At present time, 25% of patients have been described to have hypogammaglobulinemia, while lymphopenia is reported in 15% of patients."
+        }
+      ],
+      "part": "Immune system",
+      "name": "Immunodeficiency"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is typically made by measuring ADA2 enzyme activity in the blood, which is usually low or absent, followed by genetic testing to find mutations in the ADA2 gene.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "From a clinical point of view, in a patient with a suspect clinical phenotype, one might consider first to test the plasma ADA2 activity, e.g., by high-performance liquid chromatography or ELISA assay as this is the proof of ADA2 deficiency. Thereafter, DNA sequencing of ADA2 can be performed"
+        }
+      ]
+    },
+    {
+      "text": "It can be missed if the clinical presentation is atypical, such as when a patient presents only with bone marrow failure without obvious signs of inflammation.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "DADA2 should therefore also be considered in the differential diagnosis of bone marrow failure and idiopathic aplastic anemia, even in adults and in the absence of an inflammatory phenotype."
+        }
+      ]
+    },
+    {
+      "text": "Brain imaging (MRI) is more sensitive than CT scans for detecting the small strokes (lacunar infarcts) associated with the condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "MRI is the most useful tool in the diagnosis of cerebral strokes; in fact CT scan as well as conventional angiography may not detect the smaller lacunar strokes and therefore underestimate the entity of involvement of the CNS."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "DADA2 patients are often diagnosed with PAN first. The DADA2 diagnosis is then confirmed later by gene sequencing or plasma activity assay.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Not surprisingly, DADA2 patients are often diagnosed with PAN before the diagnosis is confirmed by gene sequencing or plasma activity assay."
+        }
+      ],
+      "name": "Polyarteritis nodosa (PAN)"
+    },
+    {
+      "text": "DADA2 can cause pure red cell aplasia that mimics this condition. Genetic testing for ADA2 mutations helps differentiate the two.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Several patients with DADA2 presented with pure red cell aplasia with transfusion dependence that mimics Diamond-Blackfan anemia. Genetic evaluation, typically by WES show biallelic ADA2 mutations while DBA associated mutations in ribosomal proteins and GATA1 are absent."
+        }
+      ],
+      "name": "Diamond-Blackfan anemia"
+    },
+    {
+      "text": "An adult-onset condition with livedo and strokes that can be caused by ADA2 deficiency.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "ADA2 deficiency may account for some patients with Sneddon syndrome, a disease characterized by livedo racemosa, leg ulcerations, intermittent fever, ischemic stroke, and antiphospholipid antibodies, typically manifesting in adulthood and more commonly occurring in women."
+        }
+      ],
+      "name": "Sneddon syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Tumor necrosis factor (TNF) inhibitors (e.g., etanercept, adalimumab, infliximab) are the first-line treatment for controlling inflammation and preserving vascular integrity.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The first-line treatment consists of TNF-inhibitors and is effective in controlling inflammation and in preserving vascular integrity."
+        },
+        {
+          "src": "S5",
+          "quote": "At present, the mainstay of treatment consists of anti-TNF-agents (etanercept, infliximab, adalimumab)."
+        },
+        {
+          "src": "S4",
+          "quote": "Unlike patients with DADA2 and vasculitis, cases with pure red cell aplasia and bone marrow failure are largely refractory to TNF inhibitors."
+        }
+      ],
+      "name": "TNF inhibitors",
+      "use": "Inflammation and vasculitis",
+      "watch": "May not reverse hematological manifestations like bone marrow failure.",
+      "standing": "In use"
+    },
+    {
+      "text": "A bone marrow transplant, also known as a haematopoietic stem cell transplant, can manage the immune, blood, and blood vessel symptoms of DADA2. It has been shown to be a definitive cure for DADA2 patients with severe low blood cell counts. Six patients underwent a total of 10 donor bone marrow transplant procedures. Three patients needed repeat transplants because the first graft failed. Some also received extra donor cells to prevent the body from rejecting the graft. Viruses often became active again, requiring close monitoring and early treatment when possible.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "As a more definitive treatment, HSCT has been reported to control both the immunological, the hematological, and the vascular phenotype of DADA2."
+        },
+        {
+          "src": "S9",
+          "quote": "However, hematopoietic stem cell transplantation (HSCT) has been shown to be a definitive cure in DADA2 patients who present with a severe cytopenia."
+        },
+        {
+          "src": "S14",
+          "quote": "Six patients received a total of 10 allogeneic hematopoietic cell transplant (HCT) procedures, with secondary graft failure necessitating repeat HCTs in three patients, as well as unplanned donor cell infusions to avoid graft rejection."
+        },
+        {
+          "src": "S5",
+          "quote": "Moreover, viral reactivations were common and needed careful monitoring and preemptive treatment where possible."
+        }
+      ],
+      "name": "Hematopoietic stem cell transplantation (HSCT)",
+      "use": "Severe hematological disease",
+      "watch": "Carries significant risks, including graft failure and viral reactivations.",
+      "standing": "In use"
+    },
+    {
+      "text": "Corticosteroids are often used initially to control inflammation but are frequently followed by flares when the dose is reduced.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Steroids are the mainstay of treatment, however, flares of inflammation and vasculitis upon tapering often occur."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Initial control of inflammation",
+      "watch": "Often leads to relapse when tapering.",
+      "standing": "In use"
+    },
+    {
+      "text": "Tocilizumab, a medicine that blocks IL-6, has been reported to be less effective. Unlike TNF-blocking treatments, tocilizumab appears to fail. However, any improvement lasted for no more than six months before the disease returned. Patient P7 even suffered a stroke.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In contrast to anti-TNF therapy, the anti-IL-6 agent tocilizumab seems to fail."
+        },
+        {
+          "src": "S4",
+          "quote": "However, the remission only lasted for no more than half a year, relapse eventually ensued; P7 even experienced cerebral stroke."
+        }
+      ],
+      "name": "Tocilizumab",
+      "use": "Inflammation",
+      "watch": "Remission is often short-lived.",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "DADA2 is inherited in an autosomal recessive pattern, meaning a child must inherit two copies of the mutated gene, one from each parent. Parents are typically carriers and do not show symptoms.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S5",
+          "quote": "Parents of DADA2 patients are typically unaffected which means that 50% of normal enzymatic activity is sufficient for the protein functions."
+        }
+      ],
+      "q": "Inheritance"
+    },
+    {
+      "text": "Siblings of a child with DADA2 should be offered genetic testing and counseling.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Siblings of DADA2 patients should be counseled and encouraged to consider genetic testing."
+        }
+      ],
+      "q": "Sibling risk"
+    }
+  ],
+  "living": [
+    {
+      "text": "It is not yet established whether DADA2 affects the growth of children, but growth assessment should be taken into account when assessing pediatric patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It remains to be established whether DADA2 affects the growth of children, or whether growth retardation is a new phenotype. Nonetheless, growth assessment should be taken into account when assessing pediatric patients."
+        }
+      ],
+      "title": "Growth"
+    },
+    {
+      "text": "Early recognition of neurological signs is essential to prevent permanent damage.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Early recognition of central nervous system dysfunction signs and appropriate therapy are essential for children with DADA2, because there might be a chance to avoid permanent sensory impairment."
+        }
+      ],
+      "title": "Neurological health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Effectiveness of anti-IL-6 therapy",
+      "a": {
+        "text": "Some reports suggest tocilizumab can control inflammation in patients with a Castleman disease-like phenotype.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Anti-IL-6 therapy with tocilizumab was successful in controlling the inflammation in a DADA2 patient with Castleman-like presentation"
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies, including a group of patients in China, found that IL-6 blocking therapy seems to fail to bring the disease under control. Unlike TNF-blocking treatments, the IL-6 blocker tocilizumab appears to fail. It may not be possible to achieve disease remission with IL-6 blocking therapy.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "In contrast to anti-TNF therapy, the anti-IL-6 agent tocilizumab seems to fail."
+          },
+          {
+            "src": "S4",
+            "quote": "Disease remission might not be achieved with anti-IL-6 therapy."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific tests are needed to confirm the diagnosis of DADA2?",
+        "Should my other children be tested for the ADA2 gene mutation?",
+        "How often should we check my child's ADA2 enzyme levels?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Is my child a candidate for TNF inhibitor therapy?",
+        "What are the signs that the current treatment is not working?",
+        "When would you consider hematopoietic stem cell transplantation?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "Are there any activities my child should avoid to prevent injury or stroke?",
+        "How can we manage the risk of infections at home?",
+        "What should we look for that would mean we need to go to the hospital immediately?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact function of the ADA2 protein is still not fully understood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "ADA2 is highly expressed in myeloid cells and plays a role in the differentiation of macrophages; however, its function is still largely undetermined."
+        }
+      ]
+    },
+    {
+      "text": "It is unclear why some people with the same mutations have severe disease while others remain healthy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This implies a role for other genetic and epigenetic modifiers, and possibly environmental factors in the disease expressivity."
+        }
+      ]
+    },
+    {
+      "text": "The long-term effects of DADA2 on a child's growth are not yet established.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It remains to be established whether DADA2 affects the growth of children, or whether growth retardation is a new phenotype."
+        }
+      ]
+    }
+  ]
+}

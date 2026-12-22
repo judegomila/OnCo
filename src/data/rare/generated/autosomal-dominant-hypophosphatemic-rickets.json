@@ -1,0 +1,486 @@
+{
+  "orpha": "89937",
+  "slug": "autosomal-dominant-hypophosphatemic-rickets",
+  "name": "Autosomal dominant hypophosphatemic rickets",
+  "synonyms": [
+    "ADHR",
+    "Autosomal dominant hypophosphatemia"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:89937",
+      "url": "https://www.orpha.net/en/disease/detail/89937",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Liu 2019: Earlier Onset in Autosomal Dominant Hypophosphatemic Rickets of R179 than R176 Mutations in Fibroblast Growth Factor 23: Report of 20 Chinese Cases and Review of the Literature",
+      "url": "https://doi.org/10.1007/s00223-019-00597-y",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Mameli 2021: Autosomal Dominant Hypophosphatemic Rickets: A Case Report and Review of the Literature",
+      "url": "https://doi.org/10.3390/ijerph18168771",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Menon 2020: Iron replacement ameliorates hypophosphatemia in autosomal dominant hypophosphatemic rickets: A review of the role of iron",
+      "url": "https://doi.org/10.1016/j.bone.2019.115137",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Ferreira 2026: When X Does Not Mark the Spot: Autosomal Dominant and Recessive Forms of Renal Hypophosphatemic Rickets and Osteomalacia",
+      "url": "https://doi.org/10.1007/s11914-026-00963-4",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Imel 2020: Oral Iron Replacement Normalizes Fibroblast Growth Factor 23 in Iron-Deficient Patients With Autosomal Dominant Hypophosphatemic Rickets",
+      "url": "https://doi.org/10.1002/jbmr.3878",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Autosomal dominant hypophosphatemic rickets is a rare inherited bone disorder caused by a change in the FGF23 gene. It makes the kidneys waste phosphate, which weakens bones and can cause rickets. Symptoms can start in infancy, childhood, adolescence, or adulthood, and may come and go.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Autosomal dominant hypophosphatemic rickets (ADHR) is an extremely rare form of genetic rickets caused by mutations in the fibroblast growth factor 23 gene. ADHR is characterized by hypophosphatemia secondary to isolated renal phosphate wasting."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+      },
+      {
+        "src": "S4",
+        "quote": "Autosomal dominant hypophosphatemic rickets (ADHR) is remarkable among the hypophosphatemic rickets syndromes for its variable age of presentation and periods of quiescence during which serum phosphate and fibroblast growth factor 23 (FGF 23) levels are normal without therapy."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Autosomal dominant hypophosphatemic rickets is a rare genetic condition caused by a change in the FGF23 gene. The FGF23 protein normally helps the body manage phosphate levels. In this condition, the protein is more active than usual. This causes the kidneys to lose too much phosphate in the urine, leading to low phosphate levels in the blood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "ADHR (OMIM phenotype number #193100) is an extremely rare hereditary disorder caused by heterozygous point mutations in fibroblast growth factor 23 (FGF23) which is actively involved in phosphorous homeostasis."
+        },
+        {
+          "src": "S3",
+          "quote": "These mutations result in enhanced FGF23 bioactivity and lead to isolated renal phosphate wasting, hypophosphatemia, and impaired bone mineralization."
+        }
+      ]
+    },
+    {
+      "text": "This condition is very rare, with fewer than 1 in 1,000,000 people affected worldwide. It is passed on in an autosomal dominant pattern. Symptoms can start in infancy, childhood, adolescence, or adulthood, and the severity can vary widely between people.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        },
+        {
+          "src": "S2",
+          "quote": "Autosomal dominant hypophosphatemic rickets (ADHR) is a rare hereditary disorder characterized by variant onset ages and diverse phenotypes."
+        }
+      ]
+    },
+    {
+      "text": "Iron deficiency plays a key role in this condition. When iron levels are low, the body makes more of the active FGF23 protein, which worsens phosphate loss. Treating iron deficiency can sometimes improve or even resolve the phosphate problems. This is different from X-linked hypophosphatemia, where iron levels do not have the same effect.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "FGF23 gene expression increases during iron deficiency. In humans and mice with the ADHR mutation, iron deficiency results in increased intact FGF23 concentrations and hypophosphatemia."
+        },
+        {
+          "src": "S4",
+          "quote": "This suggests that there are environmental factors which can alter FGF 23 activity in ADHR but not in XLH."
+        }
+      ]
+    },
+    {
+      "text": "Treatment usually involves phosphate supplements and a form of vitamin D called calcitriol. Some people, especially children, may find their symptoms improve or go away on their own, particularly after puberty. There are no specific guidelines for this condition, so doctors often follow the treatment approach used for a similar condition called X-linked hypophosphatemia.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Management of these patients is based on XLHR therapeutic strategy, as said before, because of the absence of specific guidelines for ADHR due to the limited literature available around this disease."
+        },
+        {
+          "src": "S3",
+          "quote": "The milestone of HR therapy is calcitriol and phosphate supplementation."
+        },
+        {
+          "src": "S3",
+          "quote": "Symptoms and disease severity may fluctuate and patients with childhood onset may have spontaneous remission with the resolution of hyperphosphaturia, especially after puberty."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "What causes it",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: FGF23."
+        }
+      ],
+      "value": "FGF23 gene change"
+    },
+    {
+      "text": "How it is passed on",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "A key trigger",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "For example, in autosomal dominant hypophosphatemic rickets due to FGF23 variants, iron deficiency drives the phenotype"
+        }
+      ],
+      "value": "Iron deficiency"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the FGF23 gene means the FGF23 protein is more active than usual in the body.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These mutations result in enhanced FGF23 bioactivity and lead to isolated renal phosphate wasting, hypophosphatemia, and impaired bone mineralization."
+        }
+      ]
+    },
+    {
+      "text": "The extra active FGF23 tells the kidneys to let more phosphate out in the urine than usual.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In the kidney, it decreases the number of sodium-dependent phosphate transport proteins (NPT2A and NPT2C), decreasing phosphate renal tubular reabsorption."
+        }
+      ]
+    },
+    {
+      "text": "This leads to low phosphate levels in the blood, which the bones need to stay strong and hard.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These mutations result in enhanced FGF23 bioactivity and lead to isolated renal phosphate wasting, hypophosphatemia, and impaired bone mineralization."
+        }
+      ]
+    },
+    {
+      "text": "Low iron levels can make the problem worse by causing the body to make even more active FGF23.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "FGF23 gene expression increases during iron deficiency. In humans and mice with the ADHR mutation, iron deficiency results in increased intact FGF23 concentrations and hypophosphatemia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy and early childhood: Symptoms can start in infancy. The first signs often appear around the age of walking, with slow growth and bones that are not forming correctly.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        },
+        {
+          "src": "S3",
+          "quote": "The first manifestations occur around the age of walking, with progressive limb deformities, coxa vara or genu valgu/varum , skeletal pain, craniosynostosis, abnormal gait, and decreased growth velocity leading to disproportionate short stature."
+        }
+      ],
+      "age": "Infancy and early childhood",
+      "title": "Early signs"
+    },
+    {
+      "text": "Childhood: Children may have bowed legs, short stature, bone pain, and difficulty walking. Some children may have tooth problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The first manifestations occur around the age of walking, with progressive limb deformities, coxa vara or genu valgu/varum , skeletal pain, craniosynostosis, abnormal gait, and decreased growth velocity leading to disproportionate short stature."
+        },
+        {
+          "src": "S3",
+          "quote": "Dental abnormality is common and may be the presenting complaint; tooth eruption is often delayed."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Growing up"
+    },
+    {
+      "text": "Adolescence and adulthood: People may have bone pain, weakness, and small breaks in the bones called pseudofractures. They usually do not have the same kind of bone bending seen in children.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The onset during adolescence or adulthood is characterized by bone pain, weakness, pseudofractures, but no deformity."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Later life"
+    }
+  ],
+  "body": [
+    {
+      "text": "The kidneys lose too much phosphate in the urine. This is the main problem that causes the low phosphate levels in the blood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "ADHR is characterized by hypophosphatemia secondary to isolated renal phosphate wasting."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Phosphate loss"
+    },
+    {
+      "text": "People may have muscle weakness and feel tired all the time.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Muscle weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fatigue: Frequent (79-30%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle weakness"
+    },
+    {
+      "text": "Tooth problems are common. Teeth may come in late, and there is a higher chance of tooth abscesses.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dental abnormality is common and may be the presenting complaint; tooth eruption is often delayed."
+        },
+        {
+          "src": "S1",
+          "quote": "Tooth abscess: Frequent (79-30%)."
+        }
+      ],
+      "part": "Teeth",
+      "name": "Tooth problems"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Blood tests: A blood test can show low phosphate levels. Other tests may show normal or slightly low vitamin D levels. A test for FGF23 may show high levels of the active protein.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Low serum phosphorus, decreased tubular maximum reabsorption of phosphate (TMP/GFR), and inappropriately low-normal circulating 1,25(OH)2D levels are typical biochemical findings."
+        },
+        {
+          "src": "S3",
+          "quote": "When available, serum FGF23 testing shows an increase over the normal level."
+        }
+      ]
+    },
+    {
+      "text": "Urine tests: A urine test can show that the kidneys are not holding on to phosphate properly. This is called decreased tubular phosphate reabsorption.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Low serum phosphorus, decreased tubular maximum reabsorption of phosphate (TMP/GFR), and inappropriately low-normal circulating 1,25(OH)2D levels are typical biochemical findings."
+        }
+      ]
+    },
+    {
+      "text": "X-rays: X-rays of the bones can show signs of rickets.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Radiological signs in ADHR are those of common rickets, but less severe than those observed in vitamin-D-deficiency rickets."
+        }
+      ]
+    },
+    {
+      "text": "Genetic test: A genetic test can confirm the diagnosis by finding a change in the FGF23 gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Genetic analysis showed the heterozygous variant c.536G>A (NM_020638.3:c.536G>A) in exon 3 of the FGF23 gene, leading to the diagnosis of ADHR."
+        }
+      ]
+    },
+    {
+      "text": "Iron levels: It is important to check iron levels because low iron can make the condition worse. If iron is low, treating it may improve the phosphate levels.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "All patients with ADHR who present with hypophosphatemia and worsening symptoms should be screened for iron deficiency."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "X-linked hypophosphatemia (XLH): This is a very similar condition. In children, ADHR can look almost exactly like XLH.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "During childhood, the presentation is almost indistinguishable from the XLHR phenotype."
+        },
+        {
+          "src": "S3",
+          "quote": "As symptoms, biochemical and radiological findings of ADHR are similar to those of XLHR."
+        }
+      ],
+      "name": "X-linked hypophosphatemia"
+    },
+    {
+      "text": "This is the most common cause of rickets. It can look similar, but the blood tests are different. In ADHR, calcium levels are normal or slightly decreased, and alkaline phosphatase is elevated but less than in vitamin D deficiency rickets.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most common form of rickets is secondary to vitamin D deficiency; apart from this, there are rare genetic conditions involving different bone homeostasis pathways, whose clinical presentations are very similar."
+        },
+        {
+          "src": "S3",
+          "quote": "Serum calcium levels are normal or slightly decreased, urinary calcium levels are low, PTH is normal or slightly elevated, serum alkaline phosphatase activity is elevated in children, but less than in vitamin-D-deficiency rickets."
+        }
+      ],
+      "name": "Vitamin D deficiency rickets"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "These are taken by mouth, usually several times a day. They are used to treat low phosphate levels.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The milestone of HR therapy is calcitriol and phosphate supplementation. Oral phosphorous supplementation requires multiple daily intakes because of its 4 h half-life and the indication for dosage varies between 40 and 60 mg/kg/day in three to five doses."
+        }
+      ],
+      "name": "Phosphate supplements",
+      "use": "To treat low phosphate levels",
+      "watch": "They need to be taken several times a day.",
+      "standing": "In use"
+    },
+    {
+      "text": "These are forms of vitamin D. They are used along with phosphate supplements to treat this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The milestone of HR therapy is calcitriol and phosphate supplementation."
+        },
+        {
+          "src": "S3",
+          "quote": "Active vitamin D analogue (calcitriol or alfacalcidol) has to be titrated on growth velocity expected according to age (20–30 mcg/kg/day, two to three times a day)."
+        }
+      ],
+      "name": "Calcitriol or alfacalcidol",
+      "use": "To treat this condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If a person has low iron levels, taking iron can help. In some cases, treating the iron deficiency can improve or even fix the phosphate problem without needing phosphate supplements. This is a key part of managing this condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Oral iron repletion normalized FGF23 and phosphorus in symptomatic, iron-deficient ADHR subjects. Thus, the standard approach to ADHR should include recognition, treatment, and prevention of iron deficiency."
+        },
+        {
+          "src": "S4",
+          "quote": "If iron deficiency is detected, therapy with a combination of calcitriol and iron supplementation should be considered without phosphate supplementation."
+        }
+      ],
+      "name": "Iron supplements",
+      "use": "To treat low iron levels, which can make the phosphate problem worse",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Burosumab is a monoclonal antibody that inhibits FGF23 and acts to reduce phosphaturia. It was approved by the Food and Drug Administration and the European Medical Agency in 2018 for X-linked hypophosphatemia, but no studies are available about its application in autosomal dominant hypophosphatemic rickets.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Recently, in 2018, a new therapeutic strategy for XLHR has been opened with the approval of Burosumab from the Food and Drug Administration and the European Medical Agency. Burosumab is a monoclonal antibody inhibiting FGF23, acting in reducing phosphaturia. Safety and efficacy are optimal with significant improvement in Rickets Severity Score. Until now, no studies are available about the application of Burosumab in ADHR patient."
+        }
+      ],
+      "name": "Burosumab",
+      "use": "X-linked hypophosphatemia",
+      "watch": "No studies are available about its application in autosomal dominant hypophosphatemic rickets.",
+      "standing": "Approved"
+    }
+  ],
+  "family": [],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "Could this be a different condition that looks similar?",
+        "What does this mean for my child's growth and development?"
+      ]
+    },
+    {
+      "when": "When starting treatment",
+      "qs": [
+        "How will we know if the treatment is working?",
+        "What side effects should we watch for?",
+        "How often will we need blood tests?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "Could this condition go away on its own?",
+        "What should we do if symptoms come back?",
+        "How can we check if other family members have the gene change?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not known what the long-term outlook is for people with this condition. Because it is so rare, there is not enough information to say for sure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Due to the rarity of ADHR, little is known about the prognosis."
+        }
+      ]
+    },
+    {
+      "text": "It is not known whether medicines used for similar conditions, like burosumab, would work for this condition. There have been no studies on this yet.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Until now, no studies are available about the application of Burosumab in ADHR patient."
+        }
+      ]
+    }
+  ]
+}

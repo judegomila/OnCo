@@ -1,0 +1,381 @@
+{
+  "orpha": "570422",
+  "slug": "galactose-mutarotase-deficiency",
+  "name": "Galactose mutarotase deficiency",
+  "synonyms": [
+    "Galactosemia type IV",
+    "Type 4 galactosemia",
+    "Type IV galactosemia",
+    "GALM deficiency",
+    "GALM deficiency galactosemia",
+    "Galactose mutarotase deficiency galactosemia",
+    "Galactosemia type 4"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:570422",
+      "url": "https://www.orpha.net/en/disease/detail/570422",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Banford 2021: The structural and molecular biology of type IV galactosemia",
+      "url": "https://doi.org/10.1016/j.biochi.2020.11.001",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Kikuchi 2021: The Discovery of GALM Deficiency (Type IV Galactosemia) and Newborn Screening System for Galactosemia in Japan",
+      "url": "https://doi.org/10.3390/ijns7040068",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Wada 2025: Galactose mutarotase deficiency as the galactosemia type IV",
+      "url": "https://doi.org/10.1038/s10038-025-01439-6",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Galactose mutarotase deficiency is an inherited condition that affects the enzyme galactose mutarotase, which is involved in galactose metabolism. It can cause cataracts in the eyes, but these are often milder than in galactokinase deficiency and may be prevented or reversed with early dietary changes.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Type IV galactosemia is a recently discovered inherited metabolic disease. It is caused by mutations in the GALM gene which result in reduced activity of the enzyme galactose mutarotase."
+      },
+      {
+        "src": "S4",
+        "quote": "Affected individuals may develop cataracts similar to those observed in individuals with galactokinase deficiency, disrupting the subsequent steps in the Leloir pathway. However, cataracts generally occur less frequently and tend to be milder in patients with GALM deficiency, likely because of the partial compensation provided by spontaneous galactose mutarotation in aqueous solutions."
+      },
+      {
+        "src": "S4",
+        "quote": "Because lactose, the primary dietary source of galactose, is the predominant carbohydrate consumed until weaning, the timely initiation of lactose restriction can prevent or even reverse cataract formation."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Galactose mutarotase deficiency, also known as type IV galactosemia, is an inherited metabolic disorder caused by mutations in the GALM gene. This gene provides instructions for making the enzyme galactose mutarotase, which helps convert one form of galactose into another. When this enzyme does not work properly, affected individuals may develop cataracts.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Type IV galactosemia is a recently discovered inherited metabolic disease. It is caused by mutations in the GALM gene which result in reduced activity of the enzyme galactose mutarotase. This enzyme catalyses the interconversion of the α- and β-anomers of d-galactose and some other monosaccharides."
+        },
+        {
+          "src": "S4",
+          "quote": "Galactose metabolism is mediated by the Leloir pathway, which comprises four key enzymes. Following lactose hydrolysis, galactose mutarotase (GALM) catalyzes the anomerization of β-D-galactose to α-D-galactose, providing a substrate for the downstream pathway."
+        },
+        {
+          "src": "S4",
+          "quote": "Affected individuals may develop cataracts similar to those observed in individuals with galactokinase deficiency, disrupting the subsequent steps in the Leloir pathway."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern. It is very rare in Europe, with a point prevalence of less than 1 in 1,000,000. It appears to be more common in Japan, where it has been identified through newborn screening programs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: &lt;1 / 1 000 000. Point prevalence, Worldwide: Unknown. Annual incidence, Worldwide: 1-9 / 1 000 000. Annual incidence, Japan: 1-9 / 100 000."
+        },
+        {
+          "src": "S3",
+          "quote": "Currently, all the published patients with biallelic GALM variants were found through newborn screening in Japan."
+        }
+      ]
+    },
+    {
+      "text": "The main clinical feature of this condition is the development of cataracts, which are clouding of the lens of the eye. These cataracts are generally less frequent and milder than those seen in galactokinase deficiency. This is thought to be because the body can partially compensate for the enzyme deficiency through a natural process called spontaneous galactose mutarotation. Other symptoms, such as failure to thrive, are very rare. Liver problems are occasional. To date, other complications have not been clearly demonstrated.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Affected individuals may develop cataracts similar to those observed in individuals with galactokinase deficiency, disrupting the subsequent steps in the Leloir pathway. However, cataracts generally occur less frequently and tend to be milder in patients with GALM deficiency, likely because of the partial compensation provided by spontaneous galactose mutarotation in aqueous solutions."
+        },
+        {
+          "src": "S1",
+          "quote": "Cataract: Frequent (79-30%). Cholestasis: Occasional (29-5%). Decreased liver function: Occasional (29-5%). Abnormality of the nervous system: Very rare (<4-1%). Failure to thrive: Very rare (<4-1%). Hepatomegaly: Very rare (<4-1%). Sepsis: Very rare (<4-1%)."
+        },
+        {
+          "src": "S4",
+          "quote": "To date, other complications or adverse events, including those in heterozygous carriers of GALM variants, have not been clearly demonstrated."
+        }
+      ]
+    },
+    {
+      "text": "So far, every person with this condition who has been reported in medical papers was found by a blood test done soon after birth in Japan. Starting a diet with no lactose early can stop cataracts forming, or sometimes clear them.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Currently, all the published patients with biallelic GALM variants were found through newborn screening in Japan."
+        },
+        {
+          "src": "S4",
+          "quote": "Because lactose, the primary dietary source of galactose, is the predominant carbohydrate consumed until weaning, the timely initiation of lactose restriction can prevent or even reverse cataract formation."
+        }
+      ]
+    },
+    {
+      "text": "Management of galactose mutarotase deficiency focuses on dietary restriction of lactose, the main source of galactose in the diet. This is particularly important in infancy, when milk is the primary source of nutrition. With timely intervention, cataracts can be prevented or even reversed. Because it is a recently discovered condition, the longer-term consequences are unknown.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Because lactose, the primary dietary source of galactose, is the predominant carbohydrate consumed until weaning, the timely initiation of lactose restriction can prevent or even reverse cataract formation."
+        },
+        {
+          "src": "S3",
+          "quote": "We recently identified patients with galactosemia and biallelic variants in GALM , encoding galactose epimerase (GALM), an enzyme that is directly upstream of GALK1. GALM deficiency was subsequently designated as type IV galactosemia."
+        },
+        {
+          "src": "S2",
+          "quote": "However, as a recently discovered disease, the longer-term consequences are unknown."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Galactose mutarotase deficiency is an inherited condition that affects the enzyme galactose mutarotase, which is involved in galactose metabolism.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Type IV galactosemia is a recently discovered inherited metabolic disease. It is caused by mutations in the GALM gene which result in reduced activity of the enzyme galactose mutarotase."
+        }
+      ],
+      "value": "Inherited condition"
+    },
+    {
+      "text": "The main symptom is cataracts in the eyes, which are often milder than in other forms of galactosemia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Affected individuals may develop cataracts similar to those observed in individuals with galactokinase deficiency, disrupting the subsequent steps in the Leloir pathway. However, cataracts generally occur less frequently and tend to be milder in patients with GALM deficiency, likely because of the partial compensation provided by spontaneous galactose mutarotation in aqueous solutions."
+        }
+      ],
+      "value": "Milder cataracts"
+    },
+    {
+      "text": "Early dietary changes, specifically reducing lactose intake, can prevent or reverse cataract formation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Because lactose, the primary dietary source of galactose, is the predominant carbohydrate consumed until weaning, the timely initiation of lactose restriction can prevent or even reverse cataract formation."
+        }
+      ],
+      "value": "Preventable with diet"
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The body cannot properly convert one form of galactose into another due to reduced activity of the enzyme galactose mutarotase.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is caused by mutations in the GALM gene which result in reduced activity of the enzyme galactose mutarotase. This enzyme catalyses the interconversion of the α- and β-anomers of d-galactose and some other monosaccharides."
+        }
+      ]
+    },
+    {
+      "text": "Affected individuals with galactose mutarotase deficiency may develop cataracts.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Affected individuals may develop cataracts similar to those observed in individuals with galactokinase deficiency, disrupting the subsequent steps in the Leloir pathway."
+        }
+      ]
+    },
+    {
+      "text": "Without dietary changes, cataracts can develop.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Because lactose, the primary dietary source of galactose, is the predominant carbohydrate consumed until weaning, the timely initiation of lactose restriction can prevent or even reverse cataract formation."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborn screening can detect the condition shortly after birth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Currently, all the published patients with biallelic GALM variants were found through newborn screening in Japan."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn screening"
+    },
+    {
+      "text": "The condition can begin in infancy or the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Age of onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Cataracts are a feature of this condition. These cataracts are generally less frequent and milder than in galactokinase deficiency.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Affected individuals may develop cataracts similar to those observed in individuals with galactokinase deficiency, disrupting the subsequent steps in the Leloir pathway. However, cataracts generally occur less frequently and tend to be milder in patients with GALM deficiency, likely because of the partial compensation provided by spontaneous galactose mutarotation in aqueous solutions."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Cataracts"
+    },
+    {
+      "text": "The liver may be affected in some cases, with occasional reports of cholestasis (reduced bile flow) and decreased liver function, though these are rare.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cholestasis: Occasional (29-5%). Decreased liver function: Occasional (29-5%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver function issues"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Newborn screening can identify the condition shortly after birth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Currently, all the published patients with biallelic GALM variants were found through newborn screening in Japan."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Galactose mutarotase deficiency can be mistaken for galactokinase deficiency (type II galactosemia), as both conditions cause cataracts. However, cataracts in galactose mutarotase deficiency are generally less frequent and milder.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Type IV galactosemia manifests with similar symptoms to type II galactosemia (galactokinase deficiency), i.e. early onset cataracts."
+        },
+        {
+          "src": "S4",
+          "quote": "However, cataracts generally occur less frequently and tend to be milder in patients with GALM deficiency, likely because of the partial compensation provided by spontaneous galactose mutarotation in aqueous solutions."
+        }
+      ],
+      "name": "Galactokinase deficiency"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Dietary restriction of lactose can prevent or reverse cataract formation. Lactose is the primary dietary source of galactose.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Because lactose, the primary dietary source of galactose, is the predominant carbohydrate consumed until weaning, the timely initiation of lactose restriction can prevent or even reverse cataract formation."
+        }
+      ],
+      "name": "Lactose restriction",
+      "use": "To prevent or reverse cataract formation",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Dietary management with lactose restriction can prevent or reverse cataracts, particularly in infancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Because lactose, the primary dietary source of galactose, is the predominant carbohydrate consumed until weaning, the timely initiation of lactose restriction can prevent or even reverse cataract formation."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What does this condition mean for my child's long-term health?",
+        "How will we know if the dietary changes are working?",
+        "What kind of follow-up care will my child need?"
+      ]
+    },
+    {
+      "when": "Managing diet",
+      "qs": [
+        "Which foods should we avoid or limit?",
+        "How can we ensure my child gets enough nutrition without lactose?",
+        "Are there any special formulas or supplements we should use?"
+      ]
+    },
+    {
+      "when": "Monitoring vision",
+      "qs": [
+        "How often should my child's eyes be checked?",
+        "What are the signs that cataracts are developing or worsening?",
+        "What treatment options are available if cataracts do develop?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The long-term consequences of galactose mutarotase deficiency are not yet fully understood, as it is a recently discovered condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, as a recently discovered disease, the longer-term consequences are unknown."
+        }
+      ]
+    },
+    {
+      "text": "We do not yet know if galactose mutarotase has a body function when it reacts with other simple sugars.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The physiological role, if any, of galactose mutarotase's reactions with other monosaccharides are not yet known."
+        }
+      ]
+    }
+  ]
+}

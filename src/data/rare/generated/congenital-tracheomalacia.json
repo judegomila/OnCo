@@ -1,0 +1,380 @@
+{
+  "orpha": "95430",
+  "slug": "congenital-tracheomalacia",
+  "name": "Congenital tracheomalacia",
+  "synonyms": [
+    "Congenital major airway collapse"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:95430",
+      "url": "https://www.orpha.net/en/disease/detail/95430",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Antón-Pacheco 2006: [Management of congenital tracheomalacia: a single institution experience]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16846124/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Conroy 1987: Management of tracheomalacia in association with congenital tracheo-oesophageal fistula",
+      "url": "https://doi.org/10.1093/bja/59.10.1313",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Basurto 2024: Tracheomalacia and tracheomegaly in infants and children with congenital diaphragmatic hernia managed with and without fetoscopic endoluminal tracheal occlusion (FETO): a multicentre, retrospective cohort study",
+      "url": "https://doi.org/10.1016/s2352-4642(24)00109-3",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Congenital tracheomalacia is a rare condition where the windpipe is soft and can collapse when breathing. It usually starts in infancy and often improves on its own after the first year of life.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Congenital tracheomalacia (CTM) is a rare disease causing tracheal wall collapse when breathing."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy."
+      },
+      {
+        "src": "S2",
+        "quote": "Most patients with CTM can he treated conservatively though spontaneous resolution may he expected after the first year of life."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital tracheomalacia is a rare condition where the wall of the windpipe can collapse during breathing. It is often associated with other birth defects.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Congenital tracheomalacia (CTM) is a rare disease causing tracheal wall collapse when breathing."
+        },
+        {
+          "src": "S2",
+          "quote": "Almost all the patients (95%) have showed other associated malformations."
+        }
+      ]
+    },
+    {
+      "text": "In a study of 46 patients, most had secondary tracheomalacia rather than the primary type. Respiratory distress, lung collapse, and stridor were common reasons for investigation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "46 patients have been included in this study"
+        },
+        {
+          "src": "S2",
+          "quote": "Secondary CTM has been much more frequent (82%) than the primary type (17%)."
+        },
+        {
+          "src": "S2",
+          "quote": "The indications for diagnostic bronchoscopy have been: respiratory distress (24%), lung athelectasia (24%), stridor (21%), congenital tracheoesophageal fistula (11%), extubation failure (11%), apneic spells (6%), and recurrent pneumonia (2%)."
+        }
+      ]
+    },
+    {
+      "text": "Most patients can be managed with medical care, and the condition may resolve on its own after the first year of life. Surgery or endoscopic procedures are indicated for those with severe symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most patients with CTM can he treated conservatively though spontaneous resolution may he expected after the first year of life."
+        },
+        {
+          "src": "S2",
+          "quote": "Surgical or endoscopical procedures are indicated in those patients with severe respiratory symptoms."
+        }
+      ]
+    },
+    {
+      "text": "In a separate study of infants with congenital diaphragmatic hernia, tracheomalacia was more common in those who had a procedure called FETO. However, most symptomatic cases resolved over time.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Tracheomalacia was reported in 18 (6%) infants who had undergone FETO and in three (1%) who had not"
+        },
+        {
+          "src": "S5",
+          "quote": "Symptomatic tracheomalacia was reported in 13 (5%) infants who had undergone FETO, which resolved in ten (77%) children by 55·0 months"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy."
+        }
+      ],
+      "value": "Infancy"
+    },
+    {
+      "text": "A very frequent feature",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Tracheomalacia: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Tracheomalacia"
+    },
+    {
+      "text": "Associated malformations",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Almost all the patients (95%) have showed other associated malformations."
+        }
+      ],
+      "value": "95%"
+    },
+    {
+      "text": "Spontaneous resolution",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "spontaneous resolution may he expected after the first year of life."
+        }
+      ],
+      "value": "After first year"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Severe cases can present with life-threatening cyanotic and apnoeic attacks, particularly after surgery for oesophageal atresia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Severe cases may present with life threatening cyanotic and apnoeic attacks following surgical repair of the oesophageal atresia."
+        }
+      ],
+      "sign": "Blue or grey skin colour and pauses in breathing"
+    }
+  ],
+  "how": [
+    {
+      "text": "The windpipe wall is soft from birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Congenital tracheomalacia (CTM) is a rare disease causing tracheal wall collapse when breathing."
+        }
+      ]
+    },
+    {
+      "text": "The soft wall can collapse when the child breathes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Congenital tracheomalacia (CTM) is a rare disease causing tracheal wall collapse when breathing."
+        }
+      ]
+    },
+    {
+      "text": "This can cause noisy breathing and coughing.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Stridor: Frequent (79-30%). Cough: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "In severe cases, it can lead to low oxygen levels and pauses in breathing.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Severe cases may present with life threatening cyanotic and apnoeic attacks following surgical repair of the oesophageal atresia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition starts in infancy, with a mean age of diagnosis of 11 months in one study.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy."
+        },
+        {
+          "src": "S2",
+          "quote": "Mean age at diagnosis has been 11 months."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "After the first year: The condition may resolve on its own after the first year of life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "spontaneous resolution may he expected after the first year of life."
+        }
+      ],
+      "age": "After first year",
+      "title": "After first year"
+    }
+  ],
+  "body": [
+    {
+      "text": "The windpipe and sometimes the bronchi are soft and can collapse.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Tracheomalacia was diagnosed in 26 cases (56%), bronchomalacia in 12 (26%) and tracheobronchomalacia in 8 patients (17%)."
+        }
+      ],
+      "part": "Airways",
+      "name": "Airways"
+    },
+    {
+      "text": "Pneumonia can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pneumonia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Some children have heart defects, though these are rare.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ventricular septal defect: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis can be made by looking at the airways with a camera (bronchoscopy).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The indications for diagnostic bronchoscopy have been: respiratory distress (24%), lung athelectasia (24%), stridor (21%), congenital tracheoesophageal fistula (11%), extubation failure (11%), apneic spells (6%), and recurrent pneumonia (2%)."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Medical treatment is used for most patients and can be effective.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Medical treatment has been instituted in 29 patients (63%)"
+        },
+        {
+          "src": "S2",
+          "quote": "Satisfactory results have been achieved in 72% of treated patients"
+        }
+      ],
+      "name": "Medical treatment",
+      "use": "Mild to moderate symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery or endoscopic procedures are used for severe symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surgical or endoscopical procedures are indicated in those patients with severe respiratory symptoms."
+        }
+      ],
+      "name": "Surgery or endoscopic procedures",
+      "use": "Severe respiratory symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Tracheopexy is a surgical procedure that can be used for severe cases associated with congenital tracheo-oesophageal fistula.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Severe cases may present with life threatening cyanotic and apnoeic attacks following surgical repair of the oesophageal atresia. The anaesthetic, and surgical management (by tracheopexy), of such a case are described."
+        }
+      ],
+      "name": "Tracheopexy",
+      "use": "Severe cases associated with congenital tracheo-oesophageal fistula",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "There is no data available on how this condition is inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: No data available."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What type of tracheomalacia does my child have?",
+        "Are there any other birth defects associated with this?",
+        "How severe are the symptoms?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What treatment options are available for my child?",
+        "What are the risks of surgery or endoscopic procedures?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "Will my child's condition improve over time?",
+        "What signs should we watch for at home?",
+        "How often will we need to see the specialist team?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known how this condition is inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: No data available."
+        }
+      ]
+    },
+    {
+      "text": "Longer-term follow-up is needed to ensure that no windpipe problems arise later in life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Longer-term follow-up is needed to ensure that no tracheal problems arise later in life."
+        }
+      ]
+    }
+  ]
+}

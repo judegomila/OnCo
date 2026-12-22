@@ -1,0 +1,584 @@
+{
+  "orpha": "533",
+  "slug": "listeriosis",
+  "name": "Listeriosis",
+  "synonyms": [
+    "Listeria infection"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:533",
+      "url": "https://www.orpha.net/en/disease/detail/533",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Hof 1997: Management of listeriosis",
+      "url": "https://doi.org/10.1128/cmr.10.2.345",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Hof 2004: An update on the medical management of listeriosis",
+      "url": "https://doi.org/10.1517/14656566.5.8.1727",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Barbuddhe 2012: Epidemiology and risk management of listeriosis in India",
+      "url": "https://doi.org/10.1016/j.ijfoodmicro.2011.08.030",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Pucci 2018: Clinical management of women with listeriosis risk during pregnancy: a review of national guidelines",
+      "url": "https://doi.org/10.1080/14787210.2018.1417837",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Koopmans 2023: Human Listeriosis",
+      "url": "https://doi.org/10.1128/cmr.00060-19",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Garner 2016: Fresh Produce-Associated Listeriosis Outbreaks, Sources of Concern, Teachable Moments, and Insights",
+      "url": "https://doi.org/10.4315/0362-028x.jfp-15-387",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Charlier 2020: Maternal-neonatal listeriosis",
+      "url": "https://doi.org/10.1080/21505594.2020.1759287",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Madjunkov 2017: Listeriosis during pregnancy",
+      "url": "https://doi.org/10.1007/s00404-017-4401-1",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Pagliano 2017: Epidemiology and treatment of the commonest form of listeriosis: meningitis and bacteraemia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28956537/",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Charlier 2017: Clinical features and prognostic factors of listeriosis: the MONALISA national prospective cohort study",
+      "url": "https://doi.org/10.1016/s1473-3099(16)30521-7",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Lamont 2011: Listeriosis in human pregnancy: a systematic review",
+      "url": "https://doi.org/10.1515/jpm.2011.035",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Pouillot 2012: Relative risk of listeriosis in Foodborne Diseases Active Surveillance Network (FoodNet) sites according to age, pregnancy, and ethnicity",
+      "url": "https://doi.org/10.1093/cid/cis269",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Mitjà 2009: Predictors of mortality and impact of aminoglycosides on outcome in listeriosis in a retrospective cohort study",
+      "url": "https://doi.org/10.1093/jac/dkp180",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Pohl 2019: Differences Among Incidence Rates of Invasive Listeriosis in the U.S. FoodNet Population by Age, Sex, Race/Ethnicity, and Pregnancy Status, 2008-2016",
+      "url": "https://doi.org/10.1089/fpd.2018.2548",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "Wang 2021: An Update Review on Listeria Infection in Pregnancy",
+      "url": "https://doi.org/10.2147/idr.s313675",
+      "kind": "study"
+    },
+    "S31": {
+      "label": "Silver 1998: Listeriosis during pregnancy",
+      "url": "https://doi.org/10.1097/00006254-199812000-00004",
+      "kind": "study"
+    },
+    "S33": {
+      "label": "FDA label: DOXYCYCLINE",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=003dd45b-1e86-4261-8bf8-f572414b59a6",
+      "kind": "label"
+    },
+    "S34": {
+      "label": "FDA label: Minocycline",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00bf1ab3-dd22-439d-85fb-966dbb76c900",
+      "kind": "label"
+    },
+    "S35": {
+      "label": "FDA label: ERY-TAB",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01687c45-e4cd-a3e9-e063-6294a90a1e64",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Listeriosis is a serious foodborne infection caused by the bacterium Listeria monocytogenes. It can cause severe illness affecting the brain, blood, or pregnancy.",
+    "evidence": [
+      {
+        "src": "S11",
+        "quote": "Listeria monocytogenes is a Gram-positive facultative intracellular pathogen that can cause severe invasive infections upon ingestion with contaminated food."
+      },
+      {
+        "src": "S13",
+        "quote": "Listeriosis is a rare and severe foodborne infection caused by Listeria monocytogenes . It manifests as septicemia, neurolisteriosis, and maternal-fetal infection."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Listeriosis is a rare but severe foodborne infection caused by Listeria monocytogenes, a Gram-positive, facultative intracellular bacterium. It is acquired primarily through the ingestion of contaminated food. The infection can manifest in several ways, including bacteremia (bloodstream infection), meningitis or meningoencephalitis (infection of the brain and spinal cord coverings), and pregnancy-associated infections.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Listeria monocytogenes is a Gram-positive facultative intracellular pathogen that can cause severe invasive infections upon ingestion with contaminated food. Clinically, listerial disease, or listeriosis, most often presents as bacteremia, meningitis or meningoencephalitis, and pregnancy-associated infections manifesting as miscarriage or neonatal sepsis."
+        },
+        {
+          "src": "S13",
+          "quote": "Listeriosis is a rare and severe foodborne infection caused by Listeria monocytogenes . It manifests as septicemia, neurolisteriosis, and maternal-fetal infection."
+        }
+      ]
+    },
+    {
+      "text": "The disease disproportionately affects specific high-risk groups, including older adults, pregnant women, newborns, and individuals with weakened immune systems (immunocompromised). In the United States, pregnant women have a markedly higher risk of listeriosis compared to non-pregnant women of the same age. Older adults also face a significantly elevated risk.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Listeria monocytogenes is a foodborne pathogen that can cause serious invasive illness, mainly in certain well-defined high-risk groups, including elderly and immunocompromised patients, pregnant women, newborns and infants."
+        },
+        {
+          "src": "S26",
+          "quote": "Among women of reproductive age (15-44 years), pregnant women had a markedly higher listeriosis risk (RR, 114.6; 95% CI, 68.9-205.1) than nonpregnant women."
+        },
+        {
+          "src": "S29",
+          "quote": "Listeria monocytogenes is a foodborne pathogen that disproportionally affects pregnant females, older adults, and immunocompromised individuals."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosing this infection is hard, particularly in pregnant women. Their symptoms are often vague. Invasive listeriosis is a serious, life-threatening condition. It is a leading cause of food-related illness that requires hospital care in Western nations.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Invasive listeriosis is life-threatening and a main cause of foodborne illness leading to hospital admissions in Western countries."
+        },
+        {
+          "src": "S21",
+          "quote": "Pregnant women are at high risk for listeriosis, but symptoms are non-specific and diagnosis is difficult."
+        }
+      ]
+    },
+    {
+      "text": "Treatment typically involves antibiotics. The most effective regimen generally consists of an aminopenicillin (such as ampicillin or amoxicillin) often combined with an aminoglycoside (like gentamicin). However, because Listeria is an intracellular bacterium, it can hide within host cells where some antibiotics cannot reach it effectively. Prolonged use of high-dose ampicillin can significantly improve neonatal outcomes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most effective regimen still consists of a combination of an aminopenicillin (amoxicillin or ampicillin) plus an aminoglycoside."
+        },
+        {
+          "src": "S2",
+          "quote": "listeriae are able to reside and multiply within host cells, e.g., macrophages, hepatocytes, and neurons, where they are protected from antibiotics in the extracellular fluid."
+        },
+        {
+          "src": "S21",
+          "quote": "Prolonged use of high-dose ampicillin can significantly improve neonatal outcome."
+        }
+      ]
+    },
+    {
+      "text": "Prevention is a critical aspect of managing listeriosis, particularly for high-risk groups. This involves avoiding high-risk foods, such as certain ready-to-eat products, deli meats, and soft cheeses. Monitoring and voluntary recall of contaminated products have been effective in reducing the prevalence of perinatal listeriosis in the USA.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Listeriosis is a rare foodborne illness caused by Listeria monocytogenes. It can be transmitted by consuming contaminated ready-to-eat food, long shelf-life products, deli meats, and soft cheeses."
+        },
+        {
+          "src": "S21",
+          "quote": "Preventative measures are well prescribed and monitoring and voluntary recall of contaminated products has resulted in a 44% reduction in the prevalence of perinatal listeriosis in the USA."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Incidence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Risk in Pregnancy",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In particular, pregnant women are at ~18 times greater risk of infection than general population due to specific pregnancy-related suppressed cell-mediated immunity and placental tropism of L. monocytogenes."
+        }
+      ],
+      "value": "~18 times greater"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Ingestion of contaminated food",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Listeria monocytogenes is a Gram-positive facultative intracellular pathogen that can cause severe invasive infections upon ingestion with contaminated food."
+        }
+      ]
+    },
+    {
+      "text": "Bacterial invasion of host cells",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "listeriae are able to reside and multiply within host cells, e.g., macrophages, hepatocytes, and neurons, where they are protected from antibiotics in the extracellular fluid."
+        }
+      ]
+    },
+    {
+      "text": "Spread to blood or central nervous system",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Clinically, listerial disease, or listeriosis, most often presents as bacteremia, meningitis or meningoencephalitis, and pregnancy-associated infections manifesting as miscarriage or neonatal sepsis."
+        }
+      ]
+    },
+    {
+      "text": "Development of symptoms",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Patients with L. monocytogenes meningitis present with signs and symptoms similar to those reported in the general population with community-acquired bacterial meningitis, but can experience a longer prodromal phase."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns and infants",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Listeria monocytogenes is a foodborne pathogen that can cause serious invasive illness, mainly in certain well-defined high-risk groups, including elderly and immunocompromised patients, pregnant women, newborns and infants."
+        }
+      ],
+      "age": "Newborns and infants",
+      "title": "High risk group"
+    },
+    {
+      "text": "Pregnant women",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In particular, pregnant women are at ~18 times greater risk of infection than general population due to specific pregnancy-related suppressed cell-mediated immunity and placental tropism of L. monocytogenes."
+        }
+      ],
+      "age": "Pregnant women",
+      "title": "High risk group"
+    },
+    {
+      "text": "Older adults",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "Among non-pregnancy-associated cases, listeriosis incidence rates increased gradually with age (45-59 years: RR, 4.7; 95% CI, 3.3-6.8; >85 years: RR, 53.8; 95% CI, 37.3-78.9; reference: 15-44 years)."
+        }
+      ],
+      "age": "Older adults (especially >85 years)",
+      "title": "High risk group"
+    }
+  ],
+  "body": [
+    {
+      "text": "Central Nervous System",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Clinically, listerial disease, or listeriosis, most often presents as bacteremia, meningitis or meningoencephalitis, and pregnancy-associated infections manifesting as miscarriage or neonatal sepsis."
+        }
+      ],
+      "part": "Brain and spinal cord",
+      "name": "Meningitis or meningoencephalitis"
+    },
+    {
+      "text": "Bloodstream",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Clinically, listerial disease, or listeriosis, most often presents as bacteremia, meningitis or meningoencephalitis, and pregnancy-associated infections manifesting as miscarriage or neonatal sepsis."
+        }
+      ],
+      "part": "Blood",
+      "name": "Bacteremia"
+    },
+    {
+      "text": "Pregnancy and Fetus",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "In pregnancy, it may cause maternal fever, premature delivery, fetal loss, neonatal systemic and central nervous system infections."
+        }
+      ],
+      "part": "Pregnancy",
+      "name": "Maternal-fetal infection"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosing the infection is difficult, especially in pregnant women. Their symptoms are often vague. Doctors can confirm the diagnosis by finding the bacteria in samples. These samples can come from the mother’s or baby’s blood, the baby’s spinal fluid, amniotic fluid, the lining of the womb, or the placenta. A blood test is also suggested. This test looks for specific antibodies called anti-listeriolysin O.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Pregnant women are at high risk for listeriosis, but symptoms are non-specific and diagnosis is difficult."
+        },
+        {
+          "src": "S30",
+          "quote": "Listeriosis can be diagnosed using positive cultures from maternal or neonatal blood, neonatal cerebrospinal fluid (CSF), amniotic fluid, intrauterine mucosa, or the placenta."
+        },
+        {
+          "src": "S9",
+          "quote": "Listeriosis could be asymptomatic and/or a pregnant woman could not be aware of being exposed to Listeria, therefore a serological test is suggested to detect the presence of anti-listeriolysin O antibodies in blood."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Listeriosis can be mistaken for other illnesses. In pregnant women, symptoms are often vague. In newborns, the signs look similar to a serious infection caused by Group B Streptococcus bacteria. In patients with meningitis (inflammation of the brain lining), the signs and symptoms are similar to those seen in the general population with bacterial meningitis.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Pregnant women are at high risk for listeriosis, but symptoms are non-specific and diagnosis is difficult."
+        },
+        {
+          "src": "S31",
+          "quote": "The clinical characteristics of neonatal listeriosis are similar to neonatal Group B Streptococcus sepsis, with early and late onset forms of disease."
+        },
+        {
+          "src": "S16",
+          "quote": "Patients with L. monocytogenes meningitis present with signs and symptoms similar to those reported in the general population with community-acquired bacterial meningitis, but can experience a longer prodromal phase."
+        }
+      ],
+      "name": "Group B Streptococcus sepsis, community-acquired bacterial meningitis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Aminopenicillins (ampicillin or amoxicillin) are the first-line treatment for listeriosis. They are often used in combination with an aminoglycoside like gentamicin. Prolonged use of high-dose ampicillin can significantly improve neonatal outcome.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Amoxicillin or ampicillin are the first line of treatment alone or in combination with gentamicin, followed by trimethoprim/sulfamethoxazole."
+        },
+        {
+          "src": "S4",
+          "quote": "The most effective regimen still consists of a combination of an aminopenicillin (amoxicillin or ampicillin) plus an aminoglycoside."
+        },
+        {
+          "src": "S21",
+          "quote": "Prolonged use of high-dose ampicillin can significantly improve neonatal outcome."
+        }
+      ],
+      "name": "Aminopenicillins (ampicillin, amoxicillin)",
+      "use": "First-line treatment",
+      "watch": "Requires high doses over a prolonged period.",
+      "standing": "In use"
+    },
+    {
+      "text": "Doctors often combine aminoglycosides, such as gentamicin, with aminopenicillins. This combination aims to kill the bacteria effectively. However, some medical professionals question this approach. They are concerned about kidney damage and the fact that the drug does not cross the blood-brain barrier well. A study looking back at past cases found that adding aminoglycosides to the treatment did not improve patient outcomes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most effective regimen still consists of a combination of an aminopenicillin (amoxicillin or ampicillin) plus an aminoglycoside."
+        },
+        {
+          "src": "S28",
+          "quote": "Gentamicin is often used to treat listeriosis, particularly in patients with meningitis; nonetheless, some clinicians question this practice because of the drug's associated nephrotoxicity and inability to cross the blood-brain barrier."
+        },
+        {
+          "src": "S28",
+          "quote": "Conclusions The addition of aminoglycosides to treatment for listeriosis did not improve the patients' outcome."
+        }
+      ],
+      "name": "Aminoglycosides (gentamicin)",
+      "use": "Combination therapy",
+      "watch": "Nephrotoxicity; inability to cross the blood-brain barrier; may not improve outcome.",
+      "standing": "In use"
+    },
+    {
+      "text": "Trimethoprim/sulfamethoxazole, also known as cotrimoxazole, is an alternative treatment. This drug is linked to good outcomes. This is probably because it penetrates the brain well.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Amoxicillin or ampicillin are the first line of treatment alone or in combination with gentamicin, followed by trimethoprim/sulfamethoxazole."
+        },
+        {
+          "src": "S16",
+          "quote": "Cotrimoxazole could be administered as an alternative treatment; its use is associated with a favourable outcome probably due to the favourable penetration with brain."
+        }
+      ],
+      "name": "Trimethoprim/sulfamethoxazole",
+      "use": "Alternative treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Doxycycline is an alternative drug in the treatment of listeriosis when penicillin is contraindicated.",
+      "evidence": [
+        {
+          "src": "S33",
+          "quote": "When penicillin is contraindicated, doxycycline is an alternative drug in the treatment of the following infections: Uncomplicated gonorrhea caused by Neisseria gonorrhoeae . Syphilis caused by Treponema pallidum . Yaws caused by Treponema pallidum subspecies pertenue . Listeriosis due to Listeria monocytogenes ."
+        }
+      ],
+      "name": "Doxycycline",
+      "use": "Alternative when penicillin is contraindicated",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Minocycline is an alternative drug in the treatment of listeriosis when penicillin is contraindicated.",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "When penicillin is contraindicated, minocycline is an alternative drug in the treatment of the following infections: Uncomplicated urethritis in men due to and for the treatment of other gonococcal infections. Neisseria gonorrhoeae Infections in women caused by . Neisseria gonorrhoeae Syphilis caused by subspecies Treponema pallidum pallidum. Yaws caused by subspecies Treponema pallidum pertenue. Listeriosis due to Listeria monocytogenes."
+        }
+      ],
+      "name": "Minocycline",
+      "use": "Alternative when penicillin is contraindicated",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Erythromycin is indicated in the treatment of listeriosis caused by Listeria monocytogenes.",
+      "evidence": [
+        {
+          "src": "S35",
+          "quote": "ERY-TAB ® tablets are indicated in the treatment of infections caused by susceptible strains of the designated microorganisms in the diseases listed below: Upper respiratory tract infections of mild to moderate degree caused by Streptococcus pyogenes ; Streptococcus pneumoniae ; Haemophilus influenzae (when used concomitantly with adequate doses of sulfonamides, since many strains of H. influenzae are not susceptible to the erythromycin concentrations ordinarily achieved). (See appropriate sulfonamide labeling for prescribing information.) Lower respiratory tract infections of mild to moderate severity caused by Streptococcus pyogenes or Streptococcus pneumoniae . Listeriosis caused by Listeria monocytogenes ."
+        }
+      ],
+      "name": "Erythromycin",
+      "use": "Treatment",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Using steroids is not effective for listeriosis. A national study following patients over time found evidence of significantly lower survival rates. This was in patients with listeriosis affecting the nervous system who were treated with dexamethasone, a type of steroid.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Steroids use is ineffective."
+        },
+        {
+          "src": "S20",
+          "quote": "We found evidence of a significantly reduced survival in patients with neurolisteriosis treated with adjunctive dexamethasone, and also determined the time window for fetal losses."
+        }
+      ],
+      "name": "Steroids (dexamethasone)",
+      "use": "Adjunctive therapy",
+      "watch": "Ineffective; associated with reduced survival in neurolisteriosis.",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "Listeriosis is not an inherited condition. It is an infection caused by the bacterium Listeria monocytogenes, usually acquired through the consumption of contaminated food.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S11",
+          "quote": "Listeria monocytogenes is a Gram-positive facultative intracellular pathogen that can cause severe invasive infections upon ingestion with contaminated food."
+        }
+      ],
+      "q": "Is listeriosis inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Listeriosis is a rare foodborne illness caused by Listeria monocytogenes. It can be transmitted by consuming contaminated ready-to-eat food, long shelf-life products, deli meats, and soft cheeses."
+        }
+      ],
+      "title": "Dietary precautions"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the combination of ampicillin and gentamicin effective?",
+      "a": {
+        "text": "Some sources state that the combination of an aminopenicillin (amoxicillin or ampicillin) plus an aminoglycoside is the most effective regimen.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "The most effective regimen still consists of a combination of an aminopenicillin (amoxicillin or ampicillin) plus an aminoglycoside."
+          }
+        ]
+      },
+      "b": {
+        "text": "A retrospective cohort study found that adding aminoglycosides to listeriosis treatment did not improve the patients' outcome.",
+        "evidence": [
+          {
+            "src": "S28",
+            "quote": "Conclusions The addition of aminoglycosides to treatment for listeriosis did not improve the patients' outcome."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm listeriosis?",
+        "How can we tell if my symptoms are from listeriosis or another infection?",
+        "What are the signs that the infection is spreading to the brain or blood?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Which antibiotics are best for treating listeriosis in my specific situation?",
+        "How long will I need to take antibiotics?",
+        "What are the potential side effects of the antibiotics being prescribed?"
+      ]
+    },
+    {
+      "when": "Prevention",
+      "qs": [
+        "Which foods should I avoid to prevent listeriosis?",
+        "How can I safely handle and store food to reduce the risk of infection?",
+        "What should I do if I think I have been exposed to contaminated food?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is still not fully understood why there is no perfect or even satisfactory antibiotic treatment for listeriosis. It is unclear if antibiotics alone are enough to improve the outlook for patients. The public health impact of contamination at farm level remains uncharacterized.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is still not quite well understood why there is no optimal or even a satisfactory antibiotic therapy for listeriosis."
+        },
+        {
+          "src": "S4",
+          "quote": "It is unclear as to whether antibiotics alone will be sufficient to increase the prognosis."
+        },
+        {
+          "src": "S12",
+          "quote": "The public health impact of farm-level contamination remains uncharacterized."
+        }
+      ]
+    }
+  ]
+}

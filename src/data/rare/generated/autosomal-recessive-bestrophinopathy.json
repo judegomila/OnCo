@@ -1,0 +1,446 @@
+{
+  "orpha": "139455",
+  "slug": "autosomal-recessive-bestrophinopathy",
+  "name": "Autosomal recessive bestrophinopathy",
+  "synonyms": [
+    "Retinopathy, Burgess-Black type"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:139455",
+      "url": "https://www.orpha.net/en/disease/detail/139455",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Casalino 2021: Autosomal Recessive Bestrophinopathy: Clinical Features, Natural History, and Genetic Findings in Preparation for Clinical Trials",
+      "url": "https://doi.org/10.1016/j.ophtha.2020.10.006",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Nakanishi 2016: Clinical and Genetic Findings of Autosomal Recessive Bestrophinopathy in Japanese Cohort",
+      "url": "https://doi.org/10.1016/j.ajo.2016.04.023",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Shi 2023: Comprehensive Genetic Analysis Unraveled the Missing Heritability and a Founder Variant of BEST1 in a Chinese Cohort With Autosomal Recessive Bestrophinopathy",
+      "url": "https://doi.org/10.1167/iovs.64.12.37",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Zhao 2024: Clinical and genetic features in autosomal recessive bestrophinopathy in Chinese cohort",
+      "url": "https://doi.org/10.1186/s12886-024-03574-8",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "Tawfik 2026: Clinical and genetic characterization of autosomal recessive bestrophinopathy in a large Egyptian cohort",
+      "url": "https://doi.org/10.1186/s40942-026-00952-w",
+      "kind": "study"
+    },
+    "S9": {
+      "label": "Bianco 2026: Autosomal Recessive Bestrophinopathy-Phenotypic Variability, Natural History, and Genotype-Phenotype Correlations",
+      "url": "https://doi.org/10.1016/j.ajo.2025.12.012",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Autosomal recessive bestrophinopathy is a rare inherited eye condition that affects the retina, the light-sensitive layer at the back of the eye. It can cause a slow loss of vision over time.",
+    "evidence": [
+      {
+        "src": "S8",
+        "quote": "Autosomal recessive bestrophinopathy (ARB) is a rare inherited retinal disorder caused by pathogenic variants in BEST1 gene and characterized by variable retinal structural and functional abnormalities."
+      },
+      {
+        "src": "S2",
+        "quote": "The clinical course is characterized by a progressive loss of vision with a slow rate of decline, providing a wide therapeutic window for anticipated future treatment strategies."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Autosomal recessive bestrophinopathy is a rare inherited eye condition caused by changes in the BEST1 gene. It affects the retina, the light-sensitive layer at the back of the eye, and can also affect the front of the eye. People with this condition may have a slow loss of vision over time.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Autosomal recessive bestrophinopathy (ARB) is a rare inherited retinal disorder caused by pathogenic variants in BEST1 gene and characterized by variable retinal structural and functional abnormalities."
+        },
+        {
+          "src": "S6",
+          "quote": "Anterior features included shallow anterior chambers (16/17), ciliary pronation (16/17), iris bombe (13/17), iridoschisis (2/17), iris plateau (1/17), narrow angles (16/17) and reduced axial lengths (16/17)."
+        },
+        {
+          "src": "S2",
+          "quote": "The clinical course is characterized by a progressive loss of vision with a slow rate of decline, providing a wide therapeutic window for anticipated future treatment strategies."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern. It is very rare, with fewer than 1 in 1,000,000 cases or families worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "People with this condition can have a wide range of eye findings. Some may have only mild changes in the macula, the central part of the retina, while others may have more widespread changes across the retina. The front of the eye can also be affected, with features such as shallow anterior chambers and narrow angles. Some people may be diagnosed with angle-closure glaucoma.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "ARB encompasses a wide phenotypic spectrum, ranging from mild, isolated macular involvement to severe panretinal degeneration with abnormal ERG."
+        },
+        {
+          "src": "S6",
+          "quote": "Anterior features included shallow anterior chambers (16/17), ciliary pronation (16/17), iris bombe (13/17), iridoschisis (2/17), iris plateau (1/17), narrow angles (16/17) and reduced axial lengths (16/17)."
+        },
+        {
+          "src": "S6",
+          "quote": "Initial diagnoses included angle-closure glaucoma (four patients), Best disease (three patients), and central serous chorioretinopathy secondary to choroidal neovascularization (CNV) (one patient), with the remainder diagnosed with ARB."
+        }
+      ]
+    },
+    {
+      "text": "In one study of 28 patients, the average rate of vision loss was 0.05 logMAR per year.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The mean rate of change in VA was 0.05 ± 0.13 logMAR/year."
+        },
+        {
+          "src": "S2",
+          "quote": "Fifty-six eyes of 28 unrelated patients were included."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be challenging because the condition can look like other eye conditions, such as Best disease or central serous chorioretinopathy. Genetic testing is often needed to confirm the diagnosis, especially because some people may have only one copy of a changed gene detected on standard testing, and more detailed testing may be needed to find the second change.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Initial diagnoses included angle-closure glaucoma (four patients), Best disease (three patients), and central serous chorioretinopathy secondary to choroidal neovascularization (CNV) (one patient), with the remainder diagnosed with ARB."
+        },
+        {
+          "src": "S5",
+          "quote": "Sanger DNA sequencing of BEST1 initially detected 51 variants in 61 pedigrees, including 19 probands with one heterozygous variant."
+        },
+        {
+          "src": "S5",
+          "quote": "Subsequent WGS, combined with supplementary Sanger sequencing, revealed three missing DIVs (c.1101-491A>G, c.867+97G>A, and c.867+97G>T) in 20 families."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "What it affects",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Autosomal recessive bestrophinopathy (ARB) is a rare inherited retinal disorder caused by pathogenic variants in BEST1 gene and characterized by variable retinal structural and functional abnormalities."
+        }
+      ],
+      "value": "The retina"
+    },
+    {
+      "text": "How vision changes",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical course is characterized by a progressive loss of vision with a slow rate of decline, providing a wide therapeutic window for anticipated future treatment strategies."
+        }
+      ],
+      "value": "Slow loss of vision"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "People with this condition are presumed to have no functioning bestrophin channels.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although patients with ARB are presumed to have no functioning bestrophin channels, significant phenotypic heterogeneity is evident."
+        }
+      ]
+    },
+    {
+      "text": "This condition is characterized by variable retinal structural and functional abnormalities.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Autosomal recessive bestrophinopathy (ARB) is a rare inherited retinal disorder caused by pathogenic variants in BEST1 gene and characterized by variable retinal structural and functional abnormalities."
+        }
+      ]
+    },
+    {
+      "text": "Over time, these changes can lead to a slow loss of vision.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical course is characterized by a progressive loss of vision with a slow rate of decline, providing a wide therapeutic window for anticipated future treatment strategies."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In one study, the average age of onset was 30.53 years, with a range from 9 to 68 years.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "average onset age was 30.53 years (range: 9-68)"
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    },
+    {
+      "text": "In one study, the median age at which people developed severe visual impairment was 47 years for those with angle-closure glaucoma and 68 years for those without.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The median age at onset of severe visual impairment was lower in patients with PAC (47 years) compared with those without (68 years; P = .01)"
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Severe visual impairment"
+    }
+  ],
+  "body": [
+    {
+      "text": "The retina, the light-sensitive layer at the back of the eye, can have changes ranging from mild, isolated macular involvement to severe panretinal degeneration.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "ARB encompasses a wide phenotypic spectrum, ranging from mild, isolated macular involvement to severe panretinal degeneration with abnormal ERG."
+        }
+      ],
+      "part": "Retina",
+      "name": "Retina"
+    },
+    {
+      "text": "The front of the eye can be affected, with features such as shallow anterior chambers and narrow angles.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Anterior features included shallow anterior chambers (16/17), ciliary pronation (16/17), iris bombe (13/17), iridoschisis (2/17), iris plateau (1/17), narrow angles (16/17) and reduced axial lengths (16/17)."
+        }
+      ],
+      "part": "Front of the eye",
+      "name": "Front of the eye"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "In one study, doctors reviewed medical records and used retinal imaging, electrophysiological tests, and molecular genetic testing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Methods Review of case notes, retinal imaging (color fundus photography, fundus autofluorescence, OCT), electrophysiologic assessment, and molecular genetic testing."
+        }
+      ]
+    },
+    {
+      "text": "In one study, the Arden ratio from a test called electrooculography was below 1.5 for all 7 patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The Arden ratio of the EOG was less than 1.5 in all 7 patients tested."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing involves looking for changes in the BEST1 gene. Sometimes, standard genetic testing may only find one copy of a changed gene, and more detailed testing may be needed to find the second change.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Sanger DNA sequencing of BEST1 initially detected 51 variants in 61 pedigrees, including 19 probands with one heterozygous variant."
+        },
+        {
+          "src": "S5",
+          "quote": "Subsequent WGS, combined with supplementary Sanger sequencing, revealed three missing DIVs (c.1101-491A>G, c.867+97G>A, and c.867+97G>T) in 20 families."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be mistaken for other eye conditions, such as Best disease or central serous chorioretinopathy. This is because the eye findings can look similar in these conditions.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Initial diagnoses included angle-closure glaucoma (four patients), Best disease (three patients), and central serous chorioretinopathy secondary to choroidal neovascularization (CNV) (one patient), with the remainder diagnosed with ARB."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Best disease",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Initial diagnoses included angle-closure glaucoma (four patients), Best disease (three patients), and central serous chorioretinopathy secondary to choroidal neovascularization (CNV) (one patient), with the remainder diagnosed with ARB."
+        }
+      ],
+      "name": "Best disease"
+    },
+    {
+      "text": "Central serous chorioretinopathy secondary to choroidal neovascularization",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Initial diagnoses included angle-closure glaucoma (four patients), Best disease (three patients), and central serous chorioretinopathy secondary to choroidal neovascularization (CNV) (one patient), with the remainder diagnosed with ARB."
+        }
+      ],
+      "name": "Central serous chorioretinopathy"
+    },
+    {
+      "text": "Angle-closure glaucoma",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Initial diagnoses included angle-closure glaucoma (four patients), Best disease (three patients), and central serous chorioretinopathy secondary to choroidal neovascularization (CNV) (one patient), with the remainder diagnosed with ARB."
+        }
+      ],
+      "name": "Angle-closure glaucoma"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "In one study, 14 patients had this laser treatment to prevent angle-closure glaucoma.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Fourteen patients underwent preventive laser peripheral iridotomy, four of whom also received combined trabeculectomy and iridotomy in both eyes for uncontrolled intraocular pressure."
+        }
+      ],
+      "name": "Laser peripheral iridotomy",
+      "use": "To prevent angle-closure glaucoma",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In one study, 4 patients had this surgery for uncontrolled intraocular pressure.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Fourteen patients underwent preventive laser peripheral iridotomy, four of whom also received combined trabeculectomy and iridotomy in both eyes for uncontrolled intraocular pressure."
+        }
+      ],
+      "name": "Trabeculectomy",
+      "use": "To treat uncontrolled intraocular pressure",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In one study, 1 patient received this injection for choroidal neovascularization.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "One patient received intravitreal conbercept for CNV."
+        }
+      ],
+      "name": "Intravitreal conbercept",
+      "use": "To treat choroidal neovascularization",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some people may need treatment for glaucoma, such as laser treatment or surgery.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "fourteen patients underwent preventive laser peripheral iridotomy, four of whom also received combined trabeculectomy and iridotomy in both eyes for uncontrolled intraocular pressure."
+        }
+      ],
+      "title": "Treatment for glaucoma"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do I need to confirm the diagnosis?",
+        "What does the genetic testing involve, and how long will it take?",
+        "What are the chances of my other family members having the condition?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "What are the options for treating the changes in the front of my eye?",
+        "What are the risks and benefits of laser treatment or surgery for glaucoma?",
+        "How often will I need to have my eyes checked?"
+      ]
+    },
+    {
+      "when": "When planning for the future",
+      "qs": [
+        "How might my vision change over time?",
+        "What are the signs that I should contact the eye team urgently?",
+        "Are there any clinical trials I could take part in?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The very slow rate of visual acuity decline underscores the need for more sensitive functional outcome measures in bestrophinopathies.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The very slow rate of visual acuity decline further underscores the need for more sensitive functional outcome measures in bestrophinopathies."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,759 @@
+{
+  "orpha": "251307",
+  "slug": "idiopathic-recurrent-pericarditis",
+  "name": "Idiopathic recurrent pericarditis",
+  "synonyms": [
+    "Idiopathic relapsing pericarditis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:251307",
+      "url": "https://www.orpha.net/en/disease/detail/251307",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Brucato 2018: Management of idiopathic recurrent pericarditis in adults and in children: a role for IL-1 receptor antagonism",
+      "url": "https://doi.org/10.1007/s11739-018-1842-x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Epçaçan 2019: Anaphylactic reaction to anakinra in a child with steroid-dependent idiopathic recurrent pericarditis and successful management with canakinumab",
+      "url": "https://doi.org/10.1017/s1047951119000672",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Brucato 2019: Management of idiopathic recurrent pericarditis during pregnancy",
+      "url": "https://doi.org/10.1016/j.ijcard.2019.02.003",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Arutyunov 2024: [Management Strategy for Patients With Idiopathic Recurrent Pericarditis. Position Statement of the Experts of the Russian Society оf Cardiology and Eurasian Association of Therapists]",
+      "url": "https://doi.org/10.18087/cardio.2024.10.n2766",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Lazaros 2016: Anakinra: an emerging option for refractory idiopathic recurrent pericarditis: a systematic review of published evidence",
+      "url": "https://doi.org/10.2459/jcm.0000000000000266",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Baskar 2016: The Use of IL-1 Receptor Antagonist (Anakinra) in Idiopathic Recurrent Pericarditis: A Narrative Review",
+      "url": "https://doi.org/10.1155/2016/7840724",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Schwier 2017: Treatment of Adults with Idiopathic Recurrent Pericarditis: Novel Use of Immunotherapy",
+      "url": "https://doi.org/10.1002/phar.1897",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Lotan 2016: Usefulness of Novel Immunotherapeutic Strategies for Idiopathic Recurrent Pericarditis",
+      "url": "https://doi.org/10.1016/j.amjcard.2015.12.012",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Rodriguez-Gonzalez 2019: Anakinra as rescue therapy for steroid-dependent idiopathic recurrent pericarditis in children: case report and literature review",
+      "url": "https://doi.org/10.1017/s1047951118002020",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Toker 2024: Anakinra in idiopathic recurrent pericarditis: a comprehensive case series and literature review",
+      "url": "https://doi.org/10.1007/s00393-023-01471-x",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Safiullina 2026: [Idiopathic recurrent pericarditis: Yesterday, today, and tomorrow]",
+      "url": "https://doi.org/10.26442/00403660.2025.12.203447",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Dominati 2022: [Idiopathic recurrent pericarditis: review of the literature and the Geneva experience]",
+      "url": "https://doi.org/10.53738/revmed.2022.18.776.660",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Myachikova 2023: Treatment of Idiopathic Recurrent Pericarditis With Goflikicept: Phase II/III Study Results",
+      "url": "https://doi.org/10.1016/j.jacc.2023.04.046",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Myachikova 2021: Idiopathic recurrent pericarditis - a new orphan autoinflammatory disease? A retrospective analysis of cases of idiopathic recurrent pericarditis and a design of а double-blind, randomized, placebo-controlled study to evaluate the efficacy and safety of RPH-104 treatment in patients with idiopathic recurrent pericarditis",
+      "url": "https://doi.org/10.18087/cardio.2021.1.n1475",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Gunalp 2026: Idiopathic recurrent pericarditis in children: a tertiary care cohort highlighting the emergence and effectiveness of interleukin-1 blockade",
+      "url": "https://doi.org/10.1007/s00431-026-07074-3",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Idiopathic recurrent pericarditis is an inflammatory condition of the sac around the heart that keeps coming back without a known cause. It can affect people of any age and is not inherited.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Idiopathic recurrent pericarditis. ORPHA:251307. Also called: Idiopathic relapsing pericarditis.\nAge of onset: All ages.\nInheritance: Not applicable."
+      },
+      {
+        "src": "S11",
+        "quote": "Idiopathic recurrent pericarditis (IRP) is defined by recurring episodes of pericardial inflammation without a known cause."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Idiopathic recurrent pericarditis is an inflammatory disease of the pericardium, the thin sac surrounding the heart. It is characterised by repeated episodes of inflammation after a symptom-free interval, with no identifiable cause such as infection, autoimmune disease, or surgery. In developed countries, the idiopathic form is the most frequent type of recurrent pericarditis.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Idiopathic recurrent pericarditis (IRP) is defined by recurring episodes of pericardial inflammation without a known cause."
+        },
+        {
+          "src": "S7",
+          "quote": "It is characterized by the recurrence of signs and symptoms of pericarditis after a symptom-free interval of at least 6 weeks."
+        },
+        {
+          "src": "S2",
+          "quote": "In developed countries, the idiopathic form is the most frequent, and the search for an infectious etiology is almost invariably negative."
+        }
+      ]
+    },
+    {
+      "text": "The condition is considered an orphan inflammatory disease. A retrospective analysis of 4,981 new cases of pericardial damage found 34 cases of idiopathic recurrent pericarditis, an estimated prevalence of 1.1 cases per 100 thousand population in the Russian Federation. The disease is thought to have an autoinflammatory origin, with interleukin-1 playing a key role in the inflammatory process.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "For the study period, 4 981 new cases of pericardial damage of different etiologies were found. Among these cases, postpericardiotomy syndrome accounted for 4 360 cases and pericarditis for 621 cases. IRP was detected in 34 cases, which amounted to 5.4 %. Based on the study data, the estimated IRP prevalence in the Russian Federation can be 1.1 cases per 100 thousand population."
+        },
+        {
+          "src": "S15",
+          "quote": "IRP should be regarded as a new autoinflammatory disease, the prevalence of which borders on that of adult Still disease and should be addressed within the concept of orphan diseases."
+        },
+        {
+          "src": "S14",
+          "quote": "Interleukin (IL)-1α and IL-1β are the pivotal cytokines in the pathophysiology of acute pericarditis and its recurrence."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is challenging because there are no pathognomonic symptoms or specific biomarkers. The diagnosis is based on typical chest pain along with one or more signs such as fever, pericardial friction rub, electrocardiographic changes, pericardial effusion on echocardiography, or elevated inflammatory markers. The lack of specific markers for recurrence hampers timely initiation of treatment.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Idiopathic recurrent pericarditis (IRP) is an orphan inflammatory disease of the pericardium, characterised by the absence of pathognomonic symptoms and specific biomarkers."
+        },
+        {
+          "src": "S7",
+          "quote": "Diagnosis is based on the presence of typical chest pain (sharp and pleuritic in nature, improved by sitting up and leaning forward) along with 1 or more of the following signs: fever, pericardial friction rub, electrocardiographic changes, echocardiographic evidence of pericardial effusion, and elevated markers of inflammation (white blood cell count, C-reactive protein, or erythrocyte sedimentation rate)."
+        },
+        {
+          "src": "S12",
+          "quote": "The diagnosis is complicated by the absence of characteristic clinical signs and the lack of specific markers for the recurrence of IRP, which hampers the timely initiation of pathogenetic therapy and significantly worsens the prognosis."
+        }
+      ]
+    },
+    {
+      "text": "Standard first-line treatment involves non-steroidal anti-inflammatory drugs (NSAIDs) or aspirin combined with colchicine. However, recurrences still occur in more than 20% of patients, and some require long-term corticosteroids, which carry significant side effects. For refractory or steroid-dependent cases, immunotherapy with interleukin-1 inhibitors such as anakinra has shown promise.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Even after guideline-directed first-line treatment consisting of aspirin (ASA) or a nonsteroidal antiinflammatory drug (NSAID) in combination with colchicine therapy, recurrences still occur in greater than 20% of patients."
+        },
+        {
+          "src": "S8",
+          "quote": "Many patients then require treatment with long-term corticosteroids, which is not a favorable option due to their short- and long-term adverse effects."
+        },
+        {
+          "src": "S2",
+          "quote": "since standard treatment with nonsteroidal anti-inflammatory drugs and colchicine is not always able to neutralize pericardial inflammation in recurrent pericarditis, anakinra, an IL-1 receptor antagonist, has been proposed as a possible therapeutic alternative for refractory forms."
+        }
+      ]
+    },
+    {
+      "text": "Treating idiopathic recurrent pericarditis needs a team of doctors. This team should include heart specialists, rheumatologists, clinical immunologists, and internists. In pregnancy, results are usually good when a team follows set plans.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The successful management of patients with acute idiopathic recurrent pericarditis (IRP) needs a teamwork approach, where cardiologists, rheumatologists, clinical immunologists and internists are involved."
+        },
+        {
+          "src": "S4",
+          "quote": "General outcomes of pregnancy in patients with idiopathic recurrent pericarditis is good, especially when patients are carefully followed by multidisciplinary teams according to standardized protocols."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Based on the study data, the estimated IRP prevalence in the Russian Federation can be 1.1 cases per 100 thousand population."
+        }
+      ],
+      "value": "1.1 per 100 thousand in the Russian Federation"
+    },
+    {
+      "text": "How often it follows an initial episode",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recurrent pericarditis is one of the most frequent pericardial diseases, affecting up to 30% of the patients who have experienced acute pericarditis."
+        }
+      ],
+      "value": "Up to 30%"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "All ages"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Not inherited"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause is unknown, but immune-mediated mechanisms are believed to play a key role, with both autoimmune and autoinflammatory processes involved.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "misdirected innate and adaptive immune responses are believed to play a key role in the pathogenesis of IRP."
+        },
+        {
+          "src": "S7",
+          "quote": "A growing body of evidence suggests that these abnormal immune responses consist of both autoimmune and autoinflammatory pathogenic processes."
+        }
+      ]
+    },
+    {
+      "text": "Interleukin-1, a protein that drives inflammation, is thought to be a central player. It triggers a cascade of inflammatory mediators that cause the pericardium to become inflamed.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Interleukin (IL)-1α and IL-1β are the pivotal cytokines in the pathophysiology of acute pericarditis and its recurrence."
+        },
+        {
+          "src": "S7",
+          "quote": "IL-1 α and IL-1 β bind to the universally expressed cell surface receptor, IL-1 receptor type-1, triggering a cascade of inflammatory mediators."
+        }
+      ]
+    },
+    {
+      "text": "The characteristic chest pain is sharp and pleuritic, and is improved by sitting up and leaning forward.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Diagnosis is based on the presence of typical chest pain (sharp and pleuritic in nature, improved by sitting up and leaning forward)"
+        }
+      ]
+    },
+    {
+      "text": "After an initial episode resolves, the inflammation can return after a symptom-free interval of at least six weeks, leading to recurrent episodes.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It is characterized by the recurrence of signs and symptoms of pericarditis after a symptom-free interval of at least 6 weeks."
+        }
+      ]
+    },
+    {
+      "text": "In some patients, the condition becomes chronic and relapsing, with dependence on corticosteroids and difficulty achieving sustained remission with conventional treatments.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In approximately 5% of patients with idiopathic recurrent pericarditis, the disease usually follows a chronic relapsing course, and children can develop dependence and side effects of prolonged high-dose corticosteroid regimens."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can begin at any age, from childhood to adulthood. A pediatric cohort study found a median age at diagnosis of 114 months, with an interquartile range of 48 to 168 months.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S16",
+          "quote": "The cohort showed a male predominance (19/26, 73%), with a median age at diagnosis of 114 months (IQR, 48-168)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Diagnosis in children"
+    },
+    {
+      "text": "In children, the condition is increasingly recognized as an inflammatory condition with recurrent flares. Conventional therapies often fail to achieve sustained disease control, and steroid dependency can develop in a significant proportion of patients.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Idiopathic recurrent pericarditis (IRP) is an increasingly recognized inflammatory condition in children, characterized by recurrent flares and therapeutic challenges"
+        },
+        {
+          "src": "S16",
+          "quote": "Despite conventional therapy with nonsteroidal anti-inflammatory drugs (NSAIDs), colchicine, and corticosteroids, steroid dependency developed in 9/22 patients (41%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Treatment challenges in children"
+    },
+    {
+      "text": "A systematic review of anakinra treatment found a mean age of 26.8 years among 34 patients, while another study reported a mean age of 45.4 years in a randomized trial.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "nine reports (four case series and five case reports with 34 patients, 20 men, mean age 26.8 years) were assessed."
+        },
+        {
+          "src": "S7",
+          "quote": "Brucato et al., 2015, RCT 21 Mean: 45.4 years"
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Diagnosis in adults"
+    },
+    {
+      "text": "In a study of 21 pregnancies in 14 women, ten pregnancies were uneventful, and all infants had a good outcome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Twenty-one pregnancies were evaluated in fourteen women with a history of recurrent idiopathic pericarditis (mean maternal age 31.5 years, mean gestational age 39.0 weeks)"
+        },
+        {
+          "src": "S4",
+          "quote": "Ten pregnancies were uneventful, three ended in spontaneous early abortion, one fetal death occurred at 19 weeks."
+        },
+        {
+          "src": "S4",
+          "quote": "All infants had a good outcome (mean birth weight 3114 g, 10 males)."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Pregnancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "Idiopathic recurrent pericarditis means the lining around the heart gets inflamed again and again. Doctors do not know why this happens. A heart ultrasound may show fluid around the heart.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Idiopathic recurrent pericarditis (IRP) is defined by recurring episodes of pericardial inflammation without a known cause."
+        },
+        {
+          "src": "S7",
+          "quote": "echocardiographic evidence of pericardial effusion"
+        }
+      ],
+      "part": "Heart",
+      "name": "Pericardial inflammation"
+    },
+    {
+      "text": "In a pediatric cohort, chest pain was the most common presenting symptom in 62% of patients. The typical chest pain is sharp and pleuritic, and is improved by sitting up and leaning forward.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Diagnosis is based on the presence of typical chest pain (sharp and pleuritic in nature, improved by sitting up and leaning forward)"
+        },
+        {
+          "src": "S16",
+          "quote": "Chest pain was the most common presenting symptom (16/26, 62%)."
+        }
+      ],
+      "part": "Chest",
+      "name": "Chest pain"
+    },
+    {
+      "text": "Pleural effusion was observed in 46% of patients in a pediatric cohort study.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "pleural effusion was observed in 12/26 (46%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Pleural effusion"
+    },
+    {
+      "text": "Fever and elevated inflammatory markers such as C-reactive protein, white blood cell count, or erythrocyte sedimentation rate can occur during episodes.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "fever, pericardial friction rub, electrocardiographic changes, echocardiographic evidence of pericardial effusion, and elevated markers of inflammation (white blood cell count, C-reactive protein, or erythrocyte sedimentation rate)."
+        }
+      ],
+      "part": "General",
+      "name": "Fever and inflammation"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is based on the presence of typical chest pain along with one or more of the following: fever, pericardial friction rub, electrocardiographic changes, pericardial effusion on echocardiography, or elevated inflammatory markers.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Diagnosis is based on the presence of typical chest pain (sharp and pleuritic in nature, improved by sitting up and leaning forward) along with 1 or more of the following signs: fever, pericardial friction rub, electrocardiographic changes, echocardiographic evidence of pericardial effusion, and elevated markers of inflammation (white blood cell count, C-reactive protein, or erythrocyte sedimentation rate)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is hard because there are no clear signs or specific tests for a return of the condition. This can delay the start of the right treatment.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The diagnosis is complicated by the absence of characteristic clinical signs and the lack of specific markers for the recurrence of IRP, which hampers the timely initiation of pathogenetic therapy and significantly worsens the prognosis."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often underdiagnosed due to the lack of specific symptoms and low physician awareness. A specialized expert center may be needed to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "According to most experts, IRP is an underestimated cardiac disease, which, due to the lack of specific symptoms and the physicians' alertness regarding the IRP diagnostics, is rarely the subject of scientific discussions."
+        },
+        {
+          "src": "S12",
+          "quote": "To address the challenges of complex differential diagnosis, low physician awareness, and the lack of unified guidelines for IRP for general practitioners, internists, and cardiologists, it was necessary to establish a specialized expert center."
+        }
+      ]
+    },
+    {
+      "text": "Genetic screening for monogenic autoinflammatory diseases such as familial Mediterranean fever and tumor necrosis factor receptor-associated periodic syndrome may be performed, as some patients carry mutations in related genes.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Monogenic autoinflammatory disease screening was performed for Mediterranean Fever (MEFV), tumor necrosis factor receptor-associated periodic syndrome (TRAPS), mevalonate kinase (MVK), nucleotide-binding domain, leucine-rich-containing family, pyrin domain-containing-3 (NLRP3), and nucleotide-binding oligomerization domain-containing protein 2 (NOD2)."
+        },
+        {
+          "src": "S7",
+          "quote": "Patients with autoinflammatory diseases such as familial Mediterranean fever (FMF) and tumor necrosis factor receptor associated periodic syndrome (TRAPS) have mutations in inflammasome-related proteins"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Familial Mediterranean fever is an autoinflammatory disease that can cause recurrent pericarditis. It is caused by changes in the MEFV gene. Genetic testing can help tell it apart from idiopathic recurrent pericarditis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Patients with autoinflammatory diseases such as familial Mediterranean fever (FMF) and tumor necrosis factor receptor associated periodic syndrome (TRAPS) have mutations in inflammasome-related proteins (a subset of intracellular pattern recognition receptors), which results in an abnormal innate immune response, leading to bouts of recurrent pericarditis."
+        },
+        {
+          "src": "S11",
+          "quote": "Monogenic autoinflammatory disease screening was performed for Mediterranean Fever (MEFV), tumor necrosis factor receptor-associated periodic syndrome (TRAPS), mevalonate kinase (MVK), nucleotide-binding domain, leucine-rich-containing family, pyrin domain-containing-3 (NLRP3), and nucleotide-binding oligomerization domain-containing protein 2 (NOD2)."
+        }
+      ],
+      "name": "Familial Mediterranean fever"
+    },
+    {
+      "text": "This is another autoinflammatory disease that can cause recurrent pericarditis. It is caused by mutations in inflammasome-related proteins. Genetic testing can help distinguish it from idiopathic recurrent pericarditis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Patients with autoinflammatory diseases such as familial Mediterranean fever (FMF) and tumor necrosis factor receptor associated periodic syndrome (TRAPS) have mutations in inflammasome-related proteins (a subset of intracellular pattern recognition receptors), which results in an abnormal innate immune response, leading to bouts of recurrent pericarditis."
+        },
+        {
+          "src": "S11",
+          "quote": "Monogenic autoinflammatory disease screening was performed for Mediterranean Fever (MEFV), tumor necrosis factor receptor-associated periodic syndrome (TRAPS), mevalonate kinase (MVK), nucleotide-binding domain, leucine-rich-containing family, pyrin domain-containing-3 (NLRP3), and nucleotide-binding oligomerization domain-containing protein 2 (NOD2)."
+        }
+      ],
+      "name": "Tumor necrosis factor receptor-associated periodic syndrome"
+    },
+    {
+      "text": "Autoimmune processes may play a role in idiopathic recurrent pericarditis. The presence of heart-specific antibodies and increased prevalence of anti-nuclear antibodies in patients suggests some overlap with autoimmune conditions such as systemic lupus erythematosus.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The pathologic role of autoimmune processes in IRP is supported by recurrent pericarditis that occurs in autoimmune conditions such as systemic lupus erythematous, presence of heart-specific antibodies, increased prevalence of anti-nuclear antibodies, and human leukocyte antigen (HLA) haplotype specificity in patients with IRP."
+        }
+      ],
+      "name": "Systemic lupus erythematosus"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Colchicine is a medication that has been used to treat pericarditis since 1987. It is considered the mainstay therapy for recurrent pericarditis and is used to prevent recurrences and reduce the need for high-dose corticosteroids.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "About 30 years later, De La Serna et al. in 1987 and Guindo et al. in 1990, reported a beneficial effect of colchicine."
+        },
+        {
+          "src": "S7",
+          "quote": "Colchicine remains the mainstay therapy, but a subset of patients have refractory symptoms or are steroid dependent."
+        },
+        {
+          "src": "S7",
+          "quote": "Clinicians increasingly use colchicine in an effort to prevent the use of high dose corticosteroids in IRP patients."
+        }
+      ],
+      "name": "Colchicine",
+      "use": "First-line treatment and prevention of recurrences",
+      "watch": "A subset of patients have refractory symptoms or are steroid dependent",
+      "standing": "In use"
+    },
+    {
+      "text": "Non-steroidal anti-inflammatory drugs (NSAIDs) or aspirin are used as first-line treatment for acute pericarditis and its recurrences. They are often combined with colchicine.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Even after guideline-directed first-line treatment consisting of aspirin (ASA) or a nonsteroidal antiinflammatory drug (NSAID) in combination with colchicine therapy, recurrences still occur in greater than 20% of patients."
+        },
+        {
+          "src": "S2",
+          "quote": "standard treatment with nonsteroidal anti-inflammatory drugs and colchicine is not always able to neutralize pericardial inflammation in recurrent pericarditis"
+        }
+      ],
+      "name": "Non-steroidal anti-inflammatory drugs (NSAIDs) / Aspirin",
+      "use": "First-line treatment",
+      "watch": "Recurrences still occur in greater than 20% of patients",
+      "standing": "In use"
+    },
+    {
+      "text": "Corticosteroids are used in patients who do not respond to NSAIDs and colchicine. However, long-term use is not good because of short- and long-term side effects. Some patients become dependent on them.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Conventional algorithm for treatment of pericarditis and prevention of recurrences consists of non-steroid anti-inflammatory drugs and/or colchicine, followed by corticosteroids in resistant patients."
+        },
+        {
+          "src": "S8",
+          "quote": "Many patients then require treatment with long-term corticosteroids, which is not a favorable option due to their short- and long-term adverse effects."
+        },
+        {
+          "src": "S10",
+          "quote": "children can develop dependence and side effects of prolonged high-dose corticosteroid regimens."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Resistant cases",
+      "watch": "Short- and long-term adverse effects; steroid dependency",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravenous immunoglobulin (IVIG) is an immunotherapy that has been used in idiopathic recurrent pericarditis. In most cases, it resulted in symptom resolution and no further recurrences.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The most common immunotherapies used after patients have had multiple recurrences of IRP are anakinra, intravenous immunoglobulin (IVIG), and azathioprine."
+        },
+        {
+          "src": "S8",
+          "quote": "IVIG resulted in symptom resolution and no further recurrences in most of the patients."
+        }
+      ],
+      "name": "Intravenous immunoglobulin (IVIG)",
+      "use": "Multiple recurrences",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Azathioprine is an immunosuppressive medication that has been used in idiopathic recurrent pericarditis. It was associated with more than half of patients becoming recurrence-free, but many required a restart of corticosteroids due to recurrence.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The most common immunotherapies used after patients have had multiple recurrences of IRP are anakinra, intravenous immunoglobulin (IVIG), and azathioprine."
+        },
+        {
+          "src": "S8",
+          "quote": "Azathioprine was associated with more than half of patients becoming recurrence free; however, many patients required a restart of corticosteroids due to recurrence."
+        }
+      ],
+      "name": "Azathioprine",
+      "use": "Multiple recurrences",
+      "watch": "Many patients required a restart of corticosteroids due to recurrence",
+      "standing": "In use"
+    },
+    {
+      "text": "Goflikicept is a new interleukin-1 inhibitor that has been studied in idiopathic recurrent pericarditis. In a phase II/III study of 22 patients, goflikicept prevented recurrences and maintained remission with a favorable risk-benefit ratio. In the placebo group, 9 of 10 patients had a recurrence, while there were no recurrence events in the goflikicept group within 24 weeks.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "We created a phase II/III study with a new IL-1 inhibitor-goflikicept in IRP."
+        },
+        {
+          "src": "S14",
+          "quote": "We enrolled 22 patients, and 20 of these patients were randomized."
+        },
+        {
+          "src": "S14",
+          "quote": "Recurrence of pericarditis occurred in 9 of 10 patients in the placebo group, and there were no recurrence events in goflikicept group within 24 weeks after randomization"
+        },
+        {
+          "src": "S14",
+          "quote": "Treatment with goflikicept prevented recurrences and maintained IRP remission with a favorable risk-benefit ratio."
+        }
+      ],
+      "name": "Goflikicept",
+      "use": "Idiopathic recurrent pericarditis",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not passed down from parents. Some people have genetic changes that cause their immune system to react wrongly. This can lead to repeated inflammation of the heart lining. This happens in conditions like familial Mediterranean fever and tumor necrosis factor receptor-associated periodic syndrome.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S7",
+          "quote": "Patients with autoinflammatory diseases such as familial Mediterranean fever (FMF) and tumor necrosis factor receptor associated periodic syndrome (TRAPS) have mutations in inflammasome-related proteins (a subset of intracellular pattern recognition receptors), which results in an abnormal innate immune response, leading to bouts of recurrent pericarditis."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In pregnancy, results are usually good when a team follows set plans. In a study of 21 pregnancies in 14 women, ten pregnancies had no problems. All babies had a good outcome. The condition came back in eight pregnancies. Treatment was adjusted by adding NSAIDs in two cases, increasing corticosteroids in five cases, and starting or increasing aspirin in two cases. Paracetamol was always allowed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Twenty-one pregnancies were evaluated in fourteen women with a history of recurrent idiopathic pericarditis (mean maternal age 31.5 years, mean gestational age 39.0 weeks)"
+        },
+        {
+          "src": "S4",
+          "quote": "General outcomes of pregnancy in patients with idiopathic recurrent pericarditis is good, especially when patients are carefully followed by multidisciplinary teams according to standardized protocols."
+        },
+        {
+          "src": "S4",
+          "quote": "Ten pregnancies were uneventful, three ended in spontaneous early abortion, one fetal death occurred at 19 weeks."
+        },
+        {
+          "src": "S4",
+          "quote": "All infants had a good outcome (mean birth weight 3114 g, 10 males)."
+        },
+        {
+          "src": "S4",
+          "quote": "Recurrences of pericarditis occurred in eight and were treated by adding NSAIDs in two cases; in five cases the dose of corticosteroids was increased and in two cases aspirin was started/increased; paracetamol was always allowed."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "This illness can be very disabling and cause many hospital stays. In one study, eight out of 34 patients (23.5%) had no symptoms without treatment. This was after a follow-up period of 28.3 months.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Idiopathic recurrent pericarditis (IRP) is a debilitating illness which leads to great suffering and multiple hospitalizations."
+        },
+        {
+          "src": "S6",
+          "quote": "In a 28.3-month follow-up, eight out of 34 patients (23.5%) were disease free without treatment, after having received anakinra for 10.4 months overall."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Patients on immunotherapy need careful checking for side effects. These can range from mild stomach and bowel problems to a risk of infection and serious blood disorders.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Clinicians should be aware of the adverse effects of immunotherapy, ranging from mild gastrointestinal events to risk of infection and serious blood dyscrasias that may require diligent monitoring."
+        }
+      ],
+      "title": "Treatment monitoring"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests can confirm that this is idiopathic recurrent pericarditis and not another condition?",
+        "Should genetic testing be done to check for autoinflammatory diseases?",
+        "What are the warning signs that I should look for between episodes?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of the medication I am taking, and how should I monitor for them?",
+        "How will we know if the treatment is working?",
+        "What should I do if I have a recurrence while on treatment?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "Is it safe to become pregnant, and what changes will I need to make to my treatment?",
+        "Can I return to normal activities, including exercise and work?",
+        "What is the long-term outlook for my condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The cause of recurrent pericarditis is not well understood. Most patients have no specific cause found, so they are given a diagnosis of idiopathic recurrent pericarditis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The underlying etiology of recurrent pericarditis is poorly understood."
+        },
+        {
+          "src": "S7",
+          "quote": "no specific etiology is found in most patients, leading to a diagnosis of IRP."
+        }
+      ]
+    },
+    {
+      "text": "The role of disease-modifying antirheumatic drugs such as methotrexate in idiopathic recurrent pericarditis has yet to be studied.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "DMARDs such as methotrexate, the role of which has yet to be studied in IRP, could be an important addition to the standardized treatment of IRP."
+        }
+      ]
+    },
+    {
+      "text": "The role of the longer-acting canakinumab needs to be elucidated for increased efficacy and decreased adverse reactions.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "the role of the longer acting canakinumab, a selective, fully human, anti-interleukin-1 β monoclonal antibody, needs to be elucidated for increased efficacy and decreased adverse reactions."
+        }
+      ]
+    },
+    {
+      "text": "Bigger and longer studies are needed to check the safety and effectiveness of anakinra in recurrent pericarditis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Larger and long-term studies are needed to address the safety and efficacy of anakinra in recurrent pericarditis."
+        }
+      ]
+    },
+    {
+      "text": "The cause of recurrences in idiopathic recurrent pericarditis needs more explanation. This involves the complex interaction between environmental triggers and genetic susceptibility.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In the quest to find the ideal steroid sparing therapy, the etiopathogenesis of the recurrences in IRP require further clarification of the complex interaction between environmental triggers and genetic susceptibility."
+        }
+      ]
+    }
+  ]
+}

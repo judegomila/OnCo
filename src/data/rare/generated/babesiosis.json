@@ -1,0 +1,712 @@
+{
+  "orpha": "108",
+  "slug": "babesiosis",
+  "name": "Babesiosis",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:108",
+      "url": "https://www.orpha.net/en/disease/detail/108",
+      "kind": "orphanet"
+    },
+    "S10": {
+      "label": "Solano-Gallego 2016: A review of canine babesiosis: the European perspective",
+      "url": "https://doi.org/10.1186/s13071-016-1596-0",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Sanchez 2016: Diagnosis, Treatment, and Prevention of Lyme Disease, Human Granulocytic Anaplasmosis, and Babesiosis: A Review",
+      "url": "https://doi.org/10.1001/jama.2016.2884",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Krause 2019: Human babesiosis",
+      "url": "https://doi.org/10.1016/j.ijpara.2018.11.007",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Kumar 2021: The Global Emergence of Human Babesiosis",
+      "url": "https://doi.org/10.3390/pathogens10111447",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Gray 2019: Vectors of Babesiosis",
+      "url": "https://doi.org/10.1146/annurev-ento-011118-111932",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Hildebrandt 2021: Human Babesiosis in Europe",
+      "url": "https://doi.org/10.3390/pathogens10091165",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Suarez 2019: Unravelling the cellular and molecular pathogenesis of bovine babesiosis: is the sky the limit?",
+      "url": "https://doi.org/10.1016/j.ijpara.2018.11.002",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Krause 2000: Atovaquone and azithromycin for the treatment of babesiosis",
+      "url": "https://doi.org/10.1056/nejm200011163432004",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Krause 1994: Diagnosis of babesiosis: evaluation of a serologic test for the detection of Babesia microti antibody",
+      "url": "https://doi.org/10.1093/infdis/169.4.923",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Khangura 2019: Babesiosis in Pregnancy: An Imitator of HELLP Syndrome",
+      "url": "https://doi.org/10.1055/s-0039-1687873",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "Luckett 2014: Babesiosis in pregnancy",
+      "url": "https://doi.org/10.1097/aog.0000000000000222",
+      "kind": "study"
+    },
+    "S32": {
+      "label": "Raucher 1984: Babesiosis in pregnancy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6538326/",
+      "kind": "study"
+    },
+    "S33": {
+      "label": "NCT06656351: B-FREE Chronic Babesiosis Study",
+      "url": "https://clinicaltrials.gov/study/NCT06656351",
+      "kind": "trial"
+    },
+    "S34": {
+      "label": "NCT07345988: Human Babesiosis in Metropolitan France",
+      "url": "https://clinicaltrials.gov/study/NCT07345988",
+      "kind": "trial"
+    },
+    "S35": {
+      "label": "NCT07897825: FINtick - a Prospective Multicenter Study on Tick-borne Infections in Finland",
+      "url": "https://clinicaltrials.gov/study/NCT07897825",
+      "kind": "trial"
+    },
+    "S36": {
+      "label": "NCT06207370: Oral Tafenoquine Plus Standard of Care Versus Placebo Plus Standard of Care for Babesiosis",
+      "url": "https://clinicaltrials.gov/study/NCT06207370",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Babesiosis is a tick-borne infection in which parasites live inside red blood cells. It is rare in Europe but can be life-threatening, especially in people with a weakened immune system.",
+    "evidence": [
+      {
+        "src": "S13",
+        "quote": "Babesiosis is an emerging tick-borne disease caused by intraerythrocytic protozoa that are primarily transmitted by hard-bodied (ixodid) ticks and rarely through blood transfusion, perinatally, and organ transplantation."
+      },
+      {
+        "src": "S15",
+        "quote": "While the disease is relatively rare in Europe, it is significant because the majority of cases present as life-threatening fulminant infections, mainly in immunocompromised patients."
+      },
+      {
+        "src": "S1",
+        "quote": "How common: Point prevalence, Europe: &lt;1 / 1 000 000."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Babesiosis is a tick-borne infection caused by protozoa that live inside red blood cells. The parasites are primarily transmitted by hard-bodied (Ixodid) ticks, with rare transmission through blood transfusion, perinatally, or organ transplantation. In Europe, Babesia divergens is the predominant species, while Babesia microti is the predominant species that infects humans and causes endemic disease in the United States and China.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Babesiosis is an emerging tick-borne disease caused by intraerythrocytic protozoa that are primarily transmitted by hard-bodied (ixodid) ticks and rarely through blood transfusion, perinatally, and organ transplantation."
+        },
+        {
+          "src": "S13",
+          "quote": "Babesia divergens is the predominant species in Europe where fulminant cases have been reported sporadically."
+        },
+        {
+          "src": "S13",
+          "quote": "Babesia microti is the predominant species that infects humans, is found throughout the world, and causes endemic disease in the United States and China."
+        }
+      ]
+    },
+    {
+      "text": "The disease is rare in Europe, with a point prevalence of less than 1 in 1,000,000. However, it is significant because the majority of European cases present as life-threatening fulminant infections, mainly in immunocompromised patients. The infection is often underdiagnosed due to its rarity and nonspecific clinical presentation, including asthenia, fever, and flu-like syndrome.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: point prevalence, europe: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S15",
+          "quote": "While the disease is relatively rare in Europe, it is significant because the majority of cases present as life-threatening fulminant infections, mainly in immunocompromised patients."
+        },
+        {
+          "src": "S34",
+          "quote": "The infection is often underdiagnosed due to its rarity and its often nonspecific clinical presentation (asthenia, fever, flu-like syndrome)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed by identification of typical intraerythrocytic parasites on a thin blood smear or detection of Babesia DNA using polymerase chain reaction (PCR). Serologic tests, such as indirect immunofluorescent antibody (IFA) assays, can also be used to diagnose babesiosis.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Diagnosis is confirmed with identification of typical intraerythrocytic parasites on a thin blood smear or Babesia DNA using PCR."
+        },
+        {
+          "src": "S21",
+          "quote": "This B. microti IFA procedure is a sensitive, specific, and reproducible method for diagnosing babesiosis and is suitable for use as a standard in laboratories testing human sera for B. microti antibody."
+        }
+      ]
+    },
+    {
+      "text": "Treatment consists of atovaquone and azithromycin or clindamycin and quinine. A study showed that atovaquone and azithromycin is as effective as clindamycin and quinine but is associated with fewer adverse reactions. Exchange transfusion may be needed in severe cases. For highly immunocompromised patients, a minimum of 6 weeks of antibiotics is supported by recent evidence.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Treatment consists of atovaquone and azithromycin or clindamycin and quinine, and exchange transfusion in severe cases."
+        },
+        {
+          "src": "S20",
+          "quote": "For the treatment of babesiosis, a regimen of atovaquone and azithromycin is as effective as a regimen of clindamycin and quinine and is associated with fewer adverse reactions."
+        },
+        {
+          "src": "S11",
+          "quote": "A recent study supports a minimum of 6 weeks of antibiotics for highly immunocompromised patients with babesiosis, with no parasites detected on blood smear for at least the final 2 weeks of treatment."
+        }
+      ]
+    },
+    {
+      "text": "Risk factors for severe disease include immunocompromise, absence of a spleen (splenectomy), and advanced age. In high-risk patients, the infection can progress to severe forms with multiple organ failure, including multifactorial renal failure, respiratory distress, and disseminated intravascular coagulation.",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "The infection mainly affects individuals who have undergone splenectomy, are immunocompromised, or are elderly, which correspond to the risk factors for the disease."
+        },
+        {
+          "src": "S34",
+          "quote": "In these high-risk patients in particular, the infection can progress to severe forms, with a mortality rate of up to 20-40%."
+        },
+        {
+          "src": "S34",
+          "quote": "The clinical picture is then that of a severe infection with multiple organ failure: multifactorial renal failure, respiratory distress due to lesion edema, and disseminated intravascular coagulation."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: point prevalence, europe: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Main cause of symptoms",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hemolytic anemia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fever: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Fever and anaemia"
+    },
+    {
+      "text": "Who is at highest risk",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "The infection mainly affects individuals who have undergone splenectomy, are immunocompromised, or are elderly, which correspond to the risk factors for the disease."
+        }
+      ],
+      "value": "People without a spleen, with weakened immunity, or who are elderly"
+    },
+    {
+      "text": "How it is spread",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Babesiosis is an emerging tick-borne disease caused by intraerythrocytic protozoa that are primarily transmitted by hard-bodied (ixodid) ticks and rarely through blood transfusion, perinatally, and organ transplantation."
+        }
+      ],
+      "value": "Tick bite"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "In high-risk patients, the infection can progress to severe forms with multiple organ failure, including renal failure, respiratory distress, and disseminated intravascular coagulation.",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "In these high-risk patients in particular, the infection can progress to severe forms, with a mortality rate of up to 20-40%."
+        },
+        {
+          "src": "S34",
+          "quote": "The clinical picture is then that of a severe infection with multiple organ failure: multifactorial renal failure, respiratory distress due to lesion edema, and disseminated intravascular coagulation."
+        }
+      ],
+      "sign": "Severe illness with organ failure in a high-risk person"
+    }
+  ],
+  "how": [
+    {
+      "text": "Babesiosis is primarily transmitted by hard-bodied (Ixodid) ticks.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Babesiosis is an emerging tick-borne disease caused by intraerythrocytic protozoa that are primarily transmitted by hard-bodied (ixodid) ticks and rarely through blood transfusion, perinatally, and organ transplantation."
+        }
+      ]
+    },
+    {
+      "text": "In cattle, the parasites invade and multiply asexually in red blood cells.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "These parasites invade and multiply asexually in bovine red blood cells (RBCs), undergo sexual reproduction in their tick vectors (Rhipicephalus spp. for B. bovis and B. bigemina, and Ixodes ricinus for B. divergens) and have a trans-ovarial mode of transmission."
+        }
+      ]
+    },
+    {
+      "text": "Haemolytic anaemia is very frequent (80-99% of cases).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hemolytic anemia: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Fever is very frequent (80-99% of cases) and fatigue is frequent (30-79% of cases).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fever: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fatigue: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "In people without a spleen or with a weakened immune system, the infection can become severe and affect multiple organs.",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "The infection mainly affects individuals who have undergone splenectomy, are immunocompromised, or are elderly, which correspond to the risk factors for the disease."
+        },
+        {
+          "src": "S34",
+          "quote": "The clinical picture is then that of a severe infection with multiple organ failure: multifactorial renal failure, respiratory distress due to lesion edema, and disseminated intravascular coagulation."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Babesiosis can occur at all ages.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    }
+  ],
+  "body": [
+    {
+      "text": "Haemolytic anaemia is very frequent (80-99% of cases). Jaundice is frequent (30-79% of cases).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hemolytic anemia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Jaundice: Frequent (79-30%)."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    },
+    {
+      "text": "The spleen is often enlarged (splenomegaly) in 30-79% of cases. Its absence (splenectomy) is a risk factor for the disease.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Splenomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S34",
+          "quote": "The infection mainly affects individuals who have undergone splenectomy, are immunocompromised, or are elderly, which correspond to the risk factors for the disease."
+        }
+      ],
+      "part": "Spleen",
+      "name": "Spleen"
+    },
+    {
+      "text": "The liver can be affected, with hepatomegaly (enlarged liver) in 30-79% of cases and occasional hepatic failure.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatic failure: Occasional (29-5%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "The kidneys can be affected, with renal insufficiency in 5-29% of cases. In severe disease, multifactorial renal failure can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal insufficiency: Occasional (29-5%)."
+        },
+        {
+          "src": "S34",
+          "quote": "The clinical picture is then that of a severe infection with multiple organ failure: multifactorial renal failure, respiratory distress due to lesion edema, and disseminated intravascular coagulation."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "The lungs can be affected in severe disease, with respiratory insufficiency in 5-29% of cases and respiratory distress due to lesion edema in severe forms.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Respiratory insufficiency: Occasional (29-5%)."
+        },
+        {
+          "src": "S34",
+          "quote": "The clinical picture is then that of a severe infection with multiple organ failure: multifactorial renal failure, respiratory distress due to lesion edema, and disseminated intravascular coagulation."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "The brain can be affected, with confusion and coma in 5-29% of cases. Depression is also occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Confusion: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Coma: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Depression: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The heart can be affected, with congestive heart failure and myocardial infarction in 5-29% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Congestive heart failure: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myocardial infarction: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors can confirm the disease by looking for the typical parasites inside red blood cells on a thin blood film, or by finding Babesia DNA with a test called PCR.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Diagnosis is confirmed with identification of typical intraerythrocytic parasites on a thin blood smear or Babesia DNA using PCR."
+        }
+      ]
+    },
+    {
+      "text": "Serologic tests, such as indirect immunofluorescent antibody (IFA) assays, can detect antibodies against Babesia. These tests are sensitive and specific but may indicate past or current infection.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "This B. microti IFA procedure is a sensitive, specific, and reproducible method for diagnosing babesiosis and is suitable for use as a standard in laboratories testing human sera for B. microti antibody."
+        },
+        {
+          "src": "S10",
+          "quote": "A positive serological result can also indicate a past or current infection."
+        }
+      ]
+    },
+    {
+      "text": "The infection is often underdiagnosed due to its rarity and nonspecific clinical presentation, including asthenia, fever, and flu-like syndrome.",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "The infection is often underdiagnosed due to its rarity and its often nonspecific clinical presentation (asthenia, fever, flu-like syndrome)."
+        }
+      ]
+    },
+    {
+      "text": "In pregnancy, babesiosis can look like HELLP syndrome, which can make diagnosis harder. Doctors need to strongly suspect it to start treatment early.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "Babesiosis is a parasitic imitator of HELLP syndrome that can be spread by the tick, transfusions, or congenitally."
+        },
+        {
+          "src": "S30",
+          "quote": "Diagnosis of babesiosis in pregnancy requires a high index of suspicion to ensure early treatment and optimal pregnancy outcomes."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Babesiosis can be mistaken for malaria, as it is described as a malaria-like illness. Babesiosis is caused by a different parasite and is transmitted by ticks.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Babesiosis is a tick-borne, malaria-like illness known to be enzootic in southern New England."
+        },
+        {
+          "src": "S32",
+          "quote": "Babesiosis is a malaria-like illness due to intraerythrocytic protozoan parasites."
+        }
+      ],
+      "name": "Malaria"
+    },
+    {
+      "text": "In pregnancy, babesiosis can look like HELLP syndrome. Recognising and treating babesiosis is important for the best outcomes for mother and baby.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "Babesiosis is a parasitic imitator of HELLP syndrome that can be spread by the tick, transfusions, or congenitally."
+        },
+        {
+          "src": "S26",
+          "quote": "Recognition and treatment of this condition is important to optimize maternal and fetal outcomes."
+        }
+      ],
+      "name": "HELLP syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Clindamycin and quinine is a standard treatment for babesiosis, but this regimen frequently causes adverse reactions and occasionally fails. It is often used to treat severe babesiosis.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "A course of clindamycin and quinine is the standard treatment, but this regimen frequently causes adverse reactions and occasionally fails."
+        },
+        {
+          "src": "S11",
+          "quote": "Based on multiple case reports, a 7- to 10-day course of clindamycin plus quinine is often used to treat severe babesiosis."
+        }
+      ],
+      "name": "Clindamycin and quinine",
+      "use": "Treatment of severe babesiosis",
+      "watch": "Frequently causes adverse reactions and occasionally fails",
+      "standing": "In use"
+    },
+    {
+      "text": "Exchange transfusion may be required in severe cases of babesiosis.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Treatment consists of atovaquone and azithromycin or clindamycin and quinine, and exchange transfusion in severe cases."
+        }
+      ],
+      "name": "Exchange transfusion",
+      "use": "Severe cases of babesiosis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For patients with a very weak immune system, recent evidence supports at least 6 weeks of antibiotics, with no parasites seen on a blood film for at least the last 2 weeks of treatment.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "A recent study supports a minimum of 6 weeks of antibiotics for highly immunocompromised patients with babesiosis, with no parasites detected on blood smear for at least the final 2 weeks of treatment."
+        }
+      ],
+      "name": "Prolonged antibiotic treatment",
+      "use": "Highly immunocompromised patients",
+      "watch": "Requires monitoring for parasite clearance",
+      "standing": "In use"
+    },
+    {
+      "text": "Tafenoquine is being studied in clinical trials for the treatment of chronic babesiosis and for babesiosis in hospitalized patients. One of these is a phase 2 trial.",
+      "evidence": [
+        {
+          "src": "S33",
+          "quote": "Phase 2 Open Label Study of Tafenoquine for Treatment of Chronic Babesiosis Patients with Severe Fatigue"
+        },
+        {
+          "src": "S36",
+          "quote": "This study is a double-blind, randomized, multisite, placebo-controlled trial comparing the safety and efficacy of TQ versus placebo in patients hospitalized for babesiosis with low risk for relapsing disease who will also be administered a standard-of-care antimicrobial regimen (A/A) that is recommended in the 2020 IDSA guideline on the diagnosis and management of babesiosis."
+        }
+      ],
+      "name": "Tafenoquine",
+      "use": "Chronic babesiosis and hospitalized patients",
+      "watch": "Still in clinical trials",
+      "standing": "In trials"
+    },
+    {
+      "text": "Atovaquone and azithromycin is a treatment for babesiosis. In a trial of 58 people with non-life-threatening babesiosis, it was as effective as clindamycin and quinine, with fewer adverse reactions.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "A promising alternative treatment is atovaquone plus azithromycin."
+        },
+        {
+          "src": "S20",
+          "quote": "We conducted a prospective, nonblinded, randomized trial of the two regimens in 58 subjects with non-life-threatening babesiosis on Nantucket, on Block Island, and in southern Connecticut."
+        },
+        {
+          "src": "S20",
+          "quote": "Adverse effects were reported by 15 percent of the subjects who received atovaquone and azithromycin, as compared with 72 percent of those who received clindamycin and quinine (P"
+        },
+        {
+          "src": "S20",
+          "quote": "For the treatment of babesiosis, a regimen of atovaquone and azithromycin is as effective as a regimen of clindamycin and quinine and is associated with fewer adverse reactions."
+        }
+      ],
+      "name": "Atovaquone and azithromycin",
+      "use": "Treatment of babesiosis",
+      "watch": "Adverse effects were reported by 15 percent of subjects in the trial.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Babesiosis is not inherited. It is an infectious disease caused by parasites transmitted through tick bites, blood transfusion, perinatally, or organ transplantation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S13",
+          "quote": "Babesiosis is an emerging tick-borne disease caused by intraerythrocytic protozoa that are primarily transmitted by hard-bodied (ixodid) ticks and rarely through blood transfusion, perinatally, and organ transplantation."
+        }
+      ],
+      "q": "Is babesiosis inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy is a state where the immune system is somewhat weakened, which can lead to severe parasitic disease. Doctors need to strongly suspect babesiosis in pregnancy to start treatment early and get the best pregnancy outcomes.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "Pregnancy is a relatively immunocompromised state that can underlie severe manifestations of parasitic disease."
+        },
+        {
+          "src": "S30",
+          "quote": "Diagnosis of babesiosis in pregnancy requires a high index of suspicion to ensure early treatment and optimal pregnancy outcomes."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "People without a spleen (splenectomy), with a weakened immune system, or who are elderly are at higher risk of the disease.",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "The infection mainly affects individuals who have undergone splenectomy, are immunocompromised, or are elderly, which correspond to the risk factors for the disease."
+        }
+      ],
+      "title": "People at higher risk"
+    },
+    {
+      "text": "Personal and community protective measures can reduce the amount of infection, but none of these are likely to stop Babesia spreading into areas where it is not usually found.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Personal and communal protective measures can limit the burden of infection but it is important to recognize that none of these measures are likely to prevent the continued expansion of Babesia into non-endemic areas."
+        }
+      ],
+      "title": "Prevention"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of test confirmed the diagnosis, and was PCR used?",
+        "Which species of Babesia is causing the infection, if known?",
+        "Are there any co-infections with other tick-borne diseases that need to be treated?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "Which treatment regimen is recommended, and why?",
+        "How long will the treatment last, and what signs should we watch for?",
+        "Are there any side effects we should be aware of, and how are they managed?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "How will we know if the infection has been fully cleared?",
+        "What follow-up tests are needed, and how often?",
+        "What precautions should we take to prevent re-infection or relapse?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The particular tick species transmitting some significant Babesia pathogens are still unknown.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Ixodid ticks were identified as vectors more than a hundred years ago, but the particular tick species transmitting some significant pathogens are still unknown."
+        }
+      ]
+    },
+    {
+      "text": "We still do not fully understand how the immune systems of infected animals help them survive acute and chronic infections, so more research is needed.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Currently, the mechanisms of immune responses used by infected bovines to survive acute and chronic infections remain poorly understood, warranting further research."
+        }
+      ]
+    },
+    {
+      "text": "We do not yet know how much these new tick-borne illnesses affect public health. We have limited information on how often they happen, how they work inside the body, and what signs they bring.",
+      "evidence": [
+        {
+          "src": "S35",
+          "quote": "The public health impact of these emerging infections is still unclear."
+        },
+        {
+          "src": "S35",
+          "quote": "However, we still know little about how common these infections are, how they develop in the body, and what symptoms they cause."
+        }
+      ]
+    }
+  ]
+}

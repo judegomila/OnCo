@@ -1,0 +1,537 @@
+{
+  "orpha": "163931",
+  "slug": "acrodermatitis-continua-of-hallopeau",
+  "name": "Acrodermatitis continua of Hallopeau",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:163931",
+      "url": "https://www.orpha.net/en/disease/detail/163931",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Iorizzo 2025: Acrodermatitis continua of Hallopeau-clinical review and proposed management algorithm",
+      "url": "https://doi.org/10.1016/j.jaad.2025.05.1438",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Bhate 2022: Acrodermatitis continua of Hallopeau: historical perspectives and modern management",
+      "url": "https://doi.org/10.23736/s2784-8671.21.07007-9",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Chularojanamontri 2023: Acrodermatitis continua of Hallopeau and generalised pustular psoriasis: Should they be the same or different entities?",
+      "url": "https://doi.org/10.1111/exd.14805",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Galluzzo 2019: Biologic therapy for acrodermatitis continua of Hallopeau: Successful treatment with secukinumab and review of the literature",
+      "url": "https://doi.org/10.1111/dth.12899",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Maliyar 2019: The Use of Biologic Therapy in the Treatment of Acrodermatitis Continua of Hallopeau: A Review",
+      "url": "https://doi.org/10.1177/1203475419836435",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Sun 2025: Acrodermatitis continua of Hallopeau: a review and update on biological and small molecule targeted immunomodulatory therapies",
+      "url": "https://doi.org/10.3389/fimmu.2025.1525821",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Hsu 2025: Epidemiological, Genetic, Clinical, and Treatment Differences of Generalized Pustular Psoriasis and Acrodermatitis Continua of Hallopeau Across Ethnicities: A Systematic Review",
+      "url": "https://doi.org/10.1007/s40257-025-00937-9",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Gan 2026: Case Report: Upadacitinib for Acrodermatitis continua of Hallopeau: a case series with literature review",
+      "url": "https://doi.org/10.3389/fimmu.2026.1903377",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Uchida 2026: Apremilast for Acrodermatitis Continua of Hallopeau: Report of Two Cases and Review of the Literature",
+      "url": "https://doi.org/10.1111/1346-8138.70347",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Assan 2022: Palmoplantar pustulosis and acrodermatitis continua of Hallopeau: demographic and clinical comparative study in a large multicentre cohort",
+      "url": "https://doi.org/10.1111/jdv.18127",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Deng 2026: Genotype-Phenotype Correlations and Clinical Outcomes of Spesolimab in Acrodermatitis Continua of Hallopeau: A Multicenter Retrospective Cohort Study",
+      "url": "https://doi.org/10.2147/ptt.s613304",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Acrodermatitis continua of Hallopeau is a rare inflammatory skin condition that mainly affects the fingers. It causes painful, sterile pus-filled bumps around the nails, which can lead to nail damage and, in severe cases, possible bone loss.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Acrodermatitis continua of Hallopeau (ACH) is a rare inflammatory condition primarily affecting the fingers. It is characterized by painful paronychia with sterile pustules on an erythematous base around the nail folds and in the nail bed, which can progress to nail deformation and atrophy. In severe cases, resorptive osteolysis is a possible sequela."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The condition is often considered a variant of pustular psoriasis. It is caused by an overactive innate immune response, and genetic mutations in the IL-36RN gene are found in about 20% of cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "ACH is characterized by an inflammatory response resulting from innate immunity hyperactivation. Genetic mutations play a significant role in its pathogenesis, with the IL-36RN gene (mutated in 20% of cases) most often implicated."
+        },
+        {
+          "src": "S3",
+          "quote": "Often considered a type of pustular psoriasis, it may be difficult to diagnose and even more difficult to treat."
+        }
+      ]
+    },
+    {
+      "text": "Treating ACH is difficult because many treatments do not work well. Doctors usually prefer medicines taken by mouth or injection, even if the skin rash is only in one area. Creams are seen as extra help only. Acitretin is the main first choice, but the disease often comes back.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment of ACH is challenging, with a low response to therapies. Systemic treatment is generally preferred, even in cases with localized presentation, and topical medications are considered only supportive. Acitretin is recommended as first-line treatment, although the disease often relapses, necessitating a more targeted therapeutic approach."
+        }
+      ]
+    },
+    {
+      "text": "Biologic drugs work well, but they do not keep the disease away for a long time. New treatments, such as IL-36 blockers and JAK blockers, are being tested. However, large studies are still needed to prove they are safe and effective.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Biologic drugs show good efficacy, but even these do not provide long-lasting remission."
+        },
+        {
+          "src": "S7",
+          "quote": "In addition, new therapies such as IL-36 inhibitors and JAK inhibitors are being explored. Although biologics provide a new direction for ACH treatment, their safety and efficacy still need to be confirmed by large-scale clinical studies."
+        }
+      ]
+    },
+    {
+      "text": "Joint involvement can occur in 20.5% to 36.4% of people with ACH, and metabolic diseases are common comorbidities. The condition is generally more resistant to treatment than generalised pustular psoriasis, though severe flares of the latter can be life-threatening.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Metabolic diseases are common comorbidities and joint involvement can occur in 20.5%-36.4% of both conditions."
+        },
+        {
+          "src": "S4",
+          "quote": "ACH seemed to be more recalcitrant to treatment than GPP but severe flare of GPP can lead to morbidity and mortality."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Genetic link",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genetic mutations play a significant role in its pathogenesis, with the IL-36RN gene (mutated in 20% of cases) most often implicated."
+        }
+      ],
+      "value": "IL-36RN gene mutated in 20% of cases"
+    },
+    {
+      "text": "Joint involvement",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Metabolic diseases are common comorbidities and joint involvement can occur in 20.5%-36.4% of both conditions."
+        }
+      ],
+      "value": "20.5%-36.4%"
+    },
+    {
+      "text": "First-line treatment",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Acitretin is recommended as first-line treatment, although the disease often relapses, necessitating a more targeted therapeutic approach."
+        }
+      ],
+      "value": "Acitretin"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A genetic mutation, often in the IL-36RN gene, is linked to the innate immune system becoming overactive.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "ACH is characterized by an inflammatory response resulting from innate immunity hyperactivation. Genetic mutations play a significant role in its pathogenesis, with the IL-36RN gene (mutated in 20% of cases) most often implicated."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterised by painful inflammation around the nails, with sterile pus-filled bumps on a red base around the nail folds and in the nail bed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is characterized by painful paronychia with sterile pustules on an erythematous base around the nail folds and in the nail bed"
+        }
+      ]
+    },
+    {
+      "text": "If the inflammation continues, it can progress to nail deformation and atrophy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "which can progress to nail deformation and atrophy."
+        }
+      ]
+    },
+    {
+      "text": "In severe cases, resorptive osteolysis (bone loss) is a possible sequela.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In severe cases, resorptive osteolysis is a possible sequela."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition typically starts in adulthood, though some people with certain genetic mutations may have an earlier onset.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        },
+        {
+          "src": "S12",
+          "quote": "Compared with monoallelic or wild-type genotypes, biallelic IL36RN variants were associated with earlier disease onset age (23 vs 48 and 47 years"
+        }
+      ],
+      "age": "Adult",
+      "title": "Typical onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition primarily affects the fingers, causing painful, sterile pustules around the nail folds and nail bed. This can lead to nail deformation and atrophy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Acrodermatitis continua of Hallopeau (ACH) is a rare inflammatory condition primarily affecting the fingers. It is characterized by painful paronychia with sterile pustules on an erythematous base around the nail folds and in the nail bed, which can progress to nail deformation and atrophy."
+        }
+      ],
+      "part": "Skin and nails",
+      "name": "Fingers"
+    },
+    {
+      "text": "In severe cases, resorptive osteolysis (bone loss) is a possible sequela.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In severe cases, resorptive osteolysis is a possible sequela."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "Joint involvement can occur in 20.5% to 36.4% of people with ACH, typically presenting as peripheral arthritis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Metabolic diseases are common comorbidities and joint involvement can occur in 20.5%-36.4% of both conditions."
+        },
+        {
+          "src": "S11",
+          "quote": "Peripheral joint inflammatory involvement was the only rheumatic disease associated with ACH."
+        }
+      ],
+      "part": "Joints",
+      "name": "Peripheral joints"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition can be difficult to diagnose. Initial involvement of a distal finger or toe may appear as redness, which should not be confused with chilblain-like findings potentially associated with COVID-19 infection.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Often considered a type of pustular psoriasis, it may be difficult to diagnose and even more difficult to treat. Initial involvement of a distal finger or toe may appear as erythema which should not be confused with the chilblains-like findings potentially associated with COVID-19 infection."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "ACH is generally more resistant to treatment than GPP, and GPP can occur with or without systemic inflammation, whereas ACH generally does not.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Generally, ACH, even the generalised type, does not have systemic inflammation whereas GPP can occur with or without systemic inflammation."
+        },
+        {
+          "src": "S4",
+          "quote": "ACH seemed to be more recalcitrant to treatment than GPP but severe flare of GPP can lead to morbidity and mortality."
+        }
+      ],
+      "name": "Generalised pustular psoriasis"
+    },
+    {
+      "text": "Palmoplantar pustulosis (PPP): ACH and PPP are both acral pustular diseases within the pustular psoriasis spectrum. PPP is more associated with female sex, smoking, and higher body mass index than ACH.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Acral pustular disease within the pustular psoriasis/psoriasis-like spectrum mainly includes palmoplantar pustulosis (PPP) and acrodermatitis continua of Hallopeau (ACH)."
+        },
+        {
+          "src": "S11",
+          "quote": "As compared with ACH, PPP was associated with female sex, smoking activity and higher median BMI (P = 0.01, P = 0.02 and P = 0.05 respectively)."
+        }
+      ],
+      "name": "Palmoplantar pustulosis"
+    },
+    {
+      "text": "Chilblains associated with COVID-19: Initial redness on a finger or toe can be mistaken for chilblain-like findings potentially associated with COVID-19 infection.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Initial involvement of a distal finger or toe may appear as erythema which should not be confused with the chilblains-like findings potentially associated with COVID-19 infection."
+        }
+      ],
+      "name": "Chilblains (COVID-19)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Acitretin is recommended as first-line treatment for ACH. However, the disease often relapses, necessitating a more targeted therapeutic approach.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Acitretin is recommended as first-line treatment, although the disease often relapses, necessitating a more targeted therapeutic approach."
+        }
+      ],
+      "name": "Acitretin",
+      "use": "First-line treatment",
+      "watch": "Disease often relapses",
+      "standing": "In use"
+    },
+    {
+      "text": "Topical medications, including corticosteroids, vitamin D analogs, and calcineurin inhibitors, are considered only supportive. The condition is frequently refractory to standard topical treatments.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "topical medications are considered only supportive."
+        },
+        {
+          "src": "S6",
+          "quote": "Common approaches to treatment include topical therapy (corticosteroids, vitamin D analogs, and calcineurin inhibitors)"
+        },
+        {
+          "src": "S10",
+          "quote": "It primarily affects the distal phalanges and is frequently refractory to standard topical treatments."
+        }
+      ],
+      "name": "Topical therapy (corticosteroids, vitamin D analogs, calcineurin inhibitors)",
+      "use": "Supportive treatment",
+      "watch": "Frequently refractory",
+      "standing": "In use"
+    },
+    {
+      "text": "Biologic drugs, including TNF antagonists like adalimumab, anti-IL-17A antibodies like secukinumab, and anti-IL-23 antibodies, have shown therapeutic efficacy in ACH. However, even these do not provide long-lasting remission.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Biologic drugs show good efficacy, but even these do not provide long-lasting remission."
+        },
+        {
+          "src": "S7",
+          "quote": "TNF antagonists such as adalimumab showing promising efficacy in both adults and children.The IL-17 and IL-23 axes play a key role in the pathogenesis of ACH, and anti-IL-17A and anti-IL-23 antibodies have shown therapeutic efficacy."
+        },
+        {
+          "src": "S5",
+          "quote": "We report the successful treatment with secukinumab of a patient with a long history of ACH with marked onychodystrophy with frank pustulosis on the nail bed and with accompanying arthritis."
+        }
+      ],
+      "name": "Biologic drugs (adalimumab, secukinumab, anti-IL-23 antibodies)",
+      "use": "Treatment for ACH",
+      "watch": "Do not provide long-lasting remission",
+      "standing": "In use"
+    },
+    {
+      "text": "Upadacitinib has shown promising results in ACH. In a small retrospective case series, most patients improved in skin and nail lesions, with a mean DLQI (a measure of quality of life) decreasing from 14.0 to 6.0. No adverse events occurred.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In this small retrospective case series, upadacitinib 15 mg/day appeared effective in ACH, with most patients showing clinical improvement, although two had subthreshold DLQI improvement despite clinical response."
+        },
+        {
+          "src": "S9",
+          "quote": "Most improved in skin and nail lesions; mean DLQI decreased from 14.0 to 6.0."
+        },
+        {
+          "src": "S9",
+          "quote": "No adverse events occurred."
+        }
+      ],
+      "name": "Upadacitinib",
+      "use": "Systemic treatment",
+      "watch": "Evidence remains limited to case reports and small series",
+      "standing": "In use"
+    },
+    {
+      "text": "In a small study of 14 people with severe ACH and specific gene changes, spesolimab helped improve symptoms. This suggests doctors should look into using lower doses than the standard 900 mg used for GPP flares.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "This multicenter retrospective study included 14 ACH patients with IL36RN genotyping from 2019 to 2025."
+        },
+        {
+          "src": "S12",
+          "quote": "Spesolimab was associated with clinical improvement in refractory ACH with biallelic IL36RN mutations, including isolated ACH treated with a 450-mg dose, supporting further evaluation of dose individualization below the approved 900-mg regimen for GPP flares."
+        }
+      ],
+      "name": "Spesolimab",
+      "use": "Treatment for refractory ACH with biallelic IL36RN mutations",
+      "watch": "Evidence from a small retrospective cohort; further evaluation needed",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "ACH is passed down in a family in a specific way. A child must get a changed copy of the gene from both parents to have the disease. In one study, more families with palmoplantar pustulosis had a history of psoriasis than families with ACH.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S11",
+          "quote": "A family background of psoriasis was more frequent in PPP than ACH."
+        }
+      ],
+      "q": "Inheritance pattern"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can cause severe disfigurement of the distal phalanges. Joint involvement can also occur.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This disease inflicts both the skin and nail bed, and causes severe disfigurement of the distal phalanges."
+        },
+        {
+          "src": "S4",
+          "quote": "Metabolic diseases are common comorbidities and joint involvement can occur in 20.5%-36.4% of both conditions."
+        }
+      ],
+      "title": "Daily life and mobility"
+    },
+    {
+      "text": "It is hard to choose the best whole-body treatment for women who could become pregnant. Some medicines can harm a baby in the womb. These include retinoids and methotrexate. Cyclosporine can also cause side effects. Apremilast does not seem to harm a baby in the womb, so it may be an option for these women.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Establishing an optimal systemic therapy is clinically challenging, particularly for women of childbearing age, given the teratogenicity of retinoids and methotrexate, as well as the adverse effect profiles associated with cyclosporine."
+        },
+        {
+          "src": "S10",
+          "quote": "Given its non-teratogenic nature and cost-effectiveness compared to biologics, we recommend apremilast as one of the first-line systemic treatment options for ACH patients resistant to topical regimens, especially those of childbearing potential."
+        }
+      ],
+      "title": "Pregnancy and family planning"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Classification of ACH",
+      "a": {
+        "text": "Some experts, including the Japanese Dermatological Association, include ACH under the diagnosis of generalised pustular psoriasis (GPP).",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "However, the Japanese Dermatological Association includes ACH under the diagnosis of GPP."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other experts believe ACH should be classified separately from GPP and not under the diagnosis of GPP.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Although GPP and ACH share genotypes and pathogenesis, we believe that ACH should be classified separately from GPP, and not under diagnosis of GPP."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "Could my symptoms be mistaken for another condition, such as chilblains or generalised pustular psoriasis?",
+        "What tests can confirm the diagnosis of acrodermatitis continua of Hallopeau?",
+        "Should I be tested for genetic mutations like IL-36RN?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What is the most appropriate first-line treatment for my specific case?",
+        "What are the potential side effects of the treatments being considered?",
+        "How will we know if the treatment is working, and how often will I need to be monitored?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "What can I do to prevent nail damage and bone loss?",
+        "How might this condition affect my joints, and should I see a rheumatologist?",
+        "What should I watch out for in terms of relapse, and what are the signs of a flare-up?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known how a person's ethnic background affects the genes, symptoms, and treatment results for ACH.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "the true impacts of ethnicities on these differences remain to be confirmed."
+        }
+      ]
+    },
+    {
+      "text": "We do not yet know if biologic treatments are safe and effective for ACH. Large studies are needed to find out.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Although biologics provide a new direction for ACH treatment, their safety and efficacy still need to be confirmed by large-scale clinical studies."
+        }
+      ]
+    },
+    {
+      "text": "More research is needed to find better treatments. This includes studying the cells that cause inflammation to help tailor treatment to each person.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "further research is needed to identify more effective strategies, including molecular profiling of the inflammatory infiltrate for a more personalized treatment."
+        }
+      ]
+    }
+  ]
+}

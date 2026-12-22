@@ -1,0 +1,508 @@
+{
+  "orpha": "99827",
+  "slug": "crimean-congo-hemorrhagic-fever",
+  "name": "Crimean-Congo hemorrhagic fever",
+  "synonyms": [
+    "CCHF",
+    "Congo fever",
+    "Congo hemorrhagic fever",
+    "Crimean hemorrhagic fever"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:99827",
+      "url": "https://www.orpha.net/en/disease/detail/99827",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Leblebicioglu 2012: Case management and supportive treatment for patients with Crimean-Congo hemorrhagic fever",
+      "url": "https://doi.org/10.1089/vbz.2011.0896",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Leblebicioglu 2015: Consensus report: Preventive measures for Crimean-Congo Hemorrhagic Fever during Eid-al-Adha festival",
+      "url": "https://doi.org/10.1016/j.ijid.2015.06.029",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Frank 2024: Crimean-Congo Hemorrhagic Fever Virus for Clinicians-Diagnosis, Clinical Management, and Therapeutics",
+      "url": "https://doi.org/10.3201/eid3005.231648",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Srivastava 2024: Control strategies for emerging infectious diseases: Crimean-Congo hemorrhagic fever management",
+      "url": "https://doi.org/10.1002/hsr2.70053",
+      "kind": "guideline"
+    },
+    "S19": {
+      "label": "Mardani 2003: The efficacy of oral ribavirin in the treatment of crimean-congo hemorrhagic fever in Iran",
+      "url": "https://doi.org/10.1086/375058",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Koksal 2010: The efficacy of ribavirin in the treatment of Crimean-Congo hemorrhagic fever in Eastern Black Sea region in Turkey",
+      "url": "https://doi.org/10.1016/j.jcv.2009.11.007",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Gul 2012: Health-related quality of life and the prevalence of post-traumatic stress disorder among Crimean-Congo hemorrhagic fever survivors",
+      "url": "https://doi.org/10.7883/yoken.65.392",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Bozkurt 2025: A Comparison of Clinical and Laboratory Features of Crimean-Congo Hemorrhagic Fever in Children and Adults: A Retrospective Single-Center Cohort Study and Literature Review",
+      "url": "https://doi.org/10.1089/vbz.2024.0066",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Alay 2026: A Rapidly Progressive Case of Crimean-Congo Hemorrhagic Fever in Pregnancy Presenting with HELLP-Like Features and Resulting in Maternal and Fetal Death",
+      "url": "https://doi.org/10.36519/idcm.2026.971",
+      "kind": "study"
+    },
+    "S31": {
+      "label": "Öksüz 2026: ABO Blood Groups and Clinical Outcomes in Crimean-Congo Hemorrhagic Fever: Insights From a Large Turkish Cohort",
+      "url": "https://doi.org/10.1155/jotm/3461989",
+      "kind": "study"
+    },
+    "S32": {
+      "label": "Öksüz 2026: Evaluation of hematological and biochemical parameters in the differential diagnosis of Crimean-Congo hemorrhagic fever and brucellosis: insights from a large patient cohort",
+      "url": "https://doi.org/10.1186/s12879-026-13979-z",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Crimean-Congo hemorrhagic fever is a tick-borne viral infection that can cause a severe bleeding illness. It is found in parts of Africa, Asia, and Europe, and can be passed from animals or people to humans.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Crimean-Congo hemorrhagic fever (CCHF) is a tick-borne infection which has been increasing in Turkey and European countries since the year 2000."
+      },
+      {
+        "src": "S5",
+        "quote": "Transmission occurs primarily through tick bites and contact with infected animal blood, with limited person-to-person transmission."
+      },
+      {
+        "src": "S5",
+        "quote": "CCHFV exhibits widespread distribution, particularly in the Middle East, Africa, Asia, and Eastern Europe"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Crimean-Congo hemorrhagic fever (CCHF) is caused by a virus spread mainly by the bite of infected ticks, particularly the Hyalomma species. It can also be caught by touching the blood or tissues of infected animals, or through close contact with the blood or body fluids of a sick person. The virus is found in many parts of Africa, Asia, the Middle East, and Eastern Europe.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Transmission occurs primarily through tick bites and contact with infected animal blood, with limited person-to-person transmission."
+        },
+        {
+          "src": "S3",
+          "quote": "CCHF virus is spread by the Hyalomma tick, which is found mainly on cattle and sheep."
+        },
+        {
+          "src": "S5",
+          "quote": "CCHFV exhibits widespread distribution, particularly in the Middle East, Africa, Asia, and Eastern Europe"
+        }
+      ]
+    },
+    {
+      "text": "There is no approved vaccine or specific antiviral treatment for CCHF in the United States or Europe. Supportive care, which includes managing fluids, replacing blood products, and supporting failing organs, is the standard of care. Ribavirin is sometimes used, but studies have given mixed results on whether it helps people live longer.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Despite its widespread range and high fatality rate, no vaccines or treatments are currently approved by regulatory agencies in the United States or Europe."
+        },
+        {
+          "src": "S2",
+          "quote": "Since there is no specific antiviral treatment for CCHF, supportive treatment is essential."
+        },
+        {
+          "src": "S4",
+          "quote": "Ribavirin is commonly used for treatment but clinical evidence regarding its benefit is mixed."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is difficult because early symptoms are non-specific. Doctors must suspect the disease based on travel history, exposure to animals or ticks, and early blood tests. Testing for the virus itself is most useful in the first few days, while antibody tests are better for later diagnosis. Because the virus is highly contagious, strict infection control measures are required in hospitals to protect staff and other patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The nonspecific CCHF characteristics make a high index of suspicion, on the basis of epidemiologic history, clinical signs and symptoms, and initial laboratory findings, key for early diagnosis and initiation of aggressive treatment."
+        },
+        {
+          "src": "S4",
+          "quote": "Although most viral detection tests, either viral culture, nucleic acid amplification tests, or viral antigen detection assays, will have greater sensitivity than immunoassays for diagnosis during the prehemorrhagic or early hemorrhagic phases, serologic testing is reserved for a delayed diagnosis or beyond day 5 after symptom onset."
+        },
+        {
+          "src": "S2",
+          "quote": "Strict blood and body fluid control precautions should be started on admission to limit CCHF exposure."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How it is spread",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Transmission occurs primarily through tick bites and contact with infected animal blood, with limited person-to-person transmission."
+        }
+      ],
+      "value": "Tick bites and animal blood"
+    },
+    {
+      "text": "Approved treatments",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The US Food and Drug Administration (FDA) has not approved any vaccines or treatments for CCHF."
+        }
+      ],
+      "value": "None"
+    },
+    {
+      "text": "Annual cases worldwide",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Approximately 10,000–15,000 cases of human Crimean-Congo hemorrhagic fever (CCHF) occur annually worldwide"
+        }
+      ],
+      "value": "10,000 to 15,000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person is bitten by an infected tick or touches the blood of a sick animal.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Transmission occurs primarily through tick bites and contact with infected animal blood, with limited person-to-person transmission."
+        }
+      ]
+    },
+    {
+      "text": "The virus usually causes no symptoms for 3 to 7 days after a tick bite.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Following a tick bite, the incubation period commences immediately and typically spans from 3 to 7 days."
+        }
+      ]
+    },
+    {
+      "text": "The body's immune system reacts strongly, which can damage blood vessels and cause the blood to clot in small vessels throughout the body.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Severe or fatal disease correlates with an exuberant proinflammatory immune response leading to vascular dysfunction, disseminated intravascular coagulation, multiorgan failure, and shock."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a failure of the blood to clot properly, resulting in bleeding from the nose, gums, or other natural openings.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In CCHF patients, the clotting time lengthens, and occasionally the blood gets so thin that it can leak through natural openings like the vagina, gingival tissues, and the nose."
+        }
+      ]
+    },
+    {
+      "text": "In severe cases, the disease can progress to severe bleeding, liver damage, and kidney damage.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "As the disease progresses, there is a possibility of severe bleeding, liver damage, and kidney damage in patients."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The disease can affect people of all ages, but children often have a milder course and lower risk of death than adults.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S25",
+          "quote": "Conclusions: Children have lower CCHF-related mortality, less severe disease, and different clinical syndromes at presentation."
+        }
+      ],
+      "age": "All ages",
+      "title": "Children vs Adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "The virus affects the blood and clotting system, leading to low platelet counts and a failure of the blood to clot, which causes bleeding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Thrombocytopenia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S5",
+          "quote": "In CCHF patients, the clotting time lengthens, and occasionally the blood gets so thin that it can leak through natural openings like the vagina, gingival tissues, and the nose."
+        }
+      ],
+      "part": "Blood and clotting",
+      "name": "Bleeding and clotting problems"
+    },
+    {
+      "text": "The liver can be damaged, which can lead to liver failure in some cases.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "As the disease progresses, there is a possibility of severe bleeding, liver damage, and kidney damage in patients."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatic failure: Occasional (29-5%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver damage"
+    },
+    {
+      "text": "The kidneys can be affected, leading to kidney damage.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "As the disease progresses, there is a possibility of severe bleeding, liver damage, and kidney damage in patients."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney damage"
+    },
+    {
+      "text": "The nervous system can be involved, with occasional confusion, agitation, or coma.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the nervous system: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Coma: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Confusion: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Agitation: Occasional (29-5%)."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nervous system effects"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on a high suspicion from the doctor, looking at where the person has been and what they have been exposed to. Tests can look for the virus itself or the body's antibodies against the virus, depending on the stage of the illness.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The nonspecific CCHF characteristics make a high index of suspicion, on the basis of epidemiologic history, clinical signs and symptoms, and initial laboratory findings, key for early diagnosis and initiation of aggressive treatment."
+        },
+        {
+          "src": "S4",
+          "quote": "Diagnosis can be obtained either by viral detection or identification of an immune response against CCHFV, and test selection is guided by clinical phase."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Crimean-Congo Hemorrhagic Fever (CCHF) can be hard to tell apart from brucellosis, another infection common in the same areas. Both can cause fever and muscle pain. Tests for lymphocyte count and platelet count can help tell them apart.",
+      "evidence": [
+        {
+          "src": "S32",
+          "quote": "In Türkiye, where both Crimean-Congo Hemorrhagic Fever (CCHF) and brucellosis are endemic, these infections share common presenting symptoms, including fever and musculoskeletal complaints, as well as overlapping laboratory findings such as thrombocytopenia and elevated liver enzymes, making early differential diagnosis challenging."
+        },
+        {
+          "src": "S32",
+          "quote": "The highest diagnostic performance was observed for lymphocyte count (AUC: 0.933; cut-off ≤ 1.09 × 10⁹/L, sensitivity 91%, specificity 83%) and platelet count (AUC: 0.927; cut-off ≤ 151 × 10⁹/L, sensitivity 89%, specificity 85%)."
+        }
+      ],
+      "name": "Brucellosis"
+    },
+    {
+      "text": "In pregnant women, CCHF can look like HELLP syndrome, a pregnancy condition that also causes low platelets and liver problems. A high fever and a history of being in an area with CCHF are clues that it might be the virus instead.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "Crimean-Congo hemorrhagic fever (CCHF) is a life-threatening viral infection that may mimic hemolysis, elevated liver enzymes, and low platelet count (HELLP) syndrome during pregnancy."
+        },
+        {
+          "src": "S29",
+          "quote": "Initial suspicion of HELLP syndrome was reconsidered in the presence of high fever, rural exposure, and rapidly progressive coagulopathy."
+        }
+      ],
+      "name": "HELLP syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Supportive care is the main treatment. This includes giving fluids, replacing blood and platelets, and using machines to support the lungs or kidneys if they fail.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Supportive therapy remains the mainstay of CCHF treatment. Such therapy includes fluid replacement, management of electrolyte disturbances, blood product replacement for critically low levels and coagulopathy (e.g., fresh frozen plasma, packed red blood cells, or platelets), treatment of secondary infections, and external support for organ dysfunction (e.g., hemodialysis, mechanical ventilation) when necessary"
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To manage symptoms and support failing organs",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ribavirin is a medicine that fights viruses. It is often used for CCHF, but the evidence that it helps is mixed. It can also cause side effects, such as anaemia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Ribavirin is commonly used for treatment but clinical evidence regarding its benefit is mixed."
+        },
+        {
+          "src": "S4",
+          "quote": "Ribavirin frequently causes side effects, including fatigue, gastrointestinal symptoms, headache, hemolytic anemia, and laboratory abnormalities"
+        }
+      ],
+      "name": "Ribavirin",
+      "use": "To treat the virus",
+      "watch": "Side effects include fatigue, stomach problems, and anemia.",
+      "standing": "In use"
+    },
+    {
+      "text": "Plasmapheresis, a procedure that filters the blood, has been used in some cases, but it is not clear if it helps because it has only been tried in a few patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Therapeutic plasma exchange and plasmapheresis have been used to treat CCHF, but the clinical benefits of those measures remain unclear because data are limited to individual case reports or small case series"
+        }
+      ],
+      "name": "Plasmapheresis",
+      "use": "To treat severe cases",
+      "watch": "It is not clear if it works, as it has only been used in a small number of people.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "CCHF is not an inherited condition. It is an infection that is caught from the environment, usually through a tick bite or contact with an infected animal. It can be passed from person to person, but only through very close contact with blood or body fluids.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Transmission occurs primarily through tick bites and contact with infected animal blood, with limited person-to-person transmission."
+        },
+        {
+          "src": "S5",
+          "quote": "Human‐to‐human transmission occurs through close contact with infected individuals, which includes exposure to their blood, saliva, organs, or bodily fluids."
+        }
+      ],
+      "q": "Is this genetic?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People who recover from CCHF may have long-term effects on their mental health. A study found that nearly half of survivors had symptoms of post-traumatic stress disorder (PTSD).",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Our results showed that 48.1% of the patients had PTSD symptoms and 18.5% had PTSD."
+        },
+        {
+          "src": "S24",
+          "quote": "Our findings revealed that periodic psychiatric evaluation should be performed on CCHF patients, and they should be provided medical support, if required."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does ribavirin help people with CCHF live longer?",
+      "a": {
+        "text": "Some studies suggest it may be effective. One study from Iran found that oral ribavirin was an effective treatment for the severe form of the disease.",
+        "evidence": [
+          {
+            "src": "S19",
+            "quote": "Considering the limitations of observational studies, we conclude that oral ribavirin is an effective treatment for the hemorrhagic form of CCHF."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies, including a study in Turkey, found no clear benefit. A larger review of the evidence also found mixed results, with some studies showing no survival benefit at all.",
+        "evidence": [
+          {
+            "src": "S20",
+            "quote": "Conclusion In our study, there was no positive effect determined on clinical or laboratory parameters in CCHF patients treated with ribavirin"
+          },
+          {
+            "src": "S4",
+            "quote": "Several meta-analyses reveal mixed results for effects of ribavirin on CCHF, ranging from no clear survival benefit to a 1.7-fold reduction in mortality rates among CCHF patients treated with ribavirin compared with those not receiving ribavirin"
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first visit",
+      "qs": [
+        "What are the chances this is CCHF, and what other illnesses could it be?",
+        "What tests do you need to do to find out for sure?",
+        "What should we watch for at home that would mean we need to come back right away?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What is the plan to keep my family member safe and comfortable?",
+        "Are there any medicines that might help, and what are the risks of using them?",
+        "How can we protect ourselves from catching the virus from them?"
+      ]
+    },
+    {
+      "when": "After recovery",
+      "qs": [
+        "What long-term effects should we expect, and how can we manage them?",
+        "When is it safe to go back to work or school?",
+        "What kind of follow-up care do we need, and how often?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood why some people get very sick while others have only mild symptoms or no symptoms at all. The exact role of a person's own genes and immune system in the outcome of the disease is still being studied.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The complexity of researching the immune response to CCHFV stems from its high contagiousness, the requirement for BSL‐4 facilities, and the lack of appropriate animal models, making it not fully understood."
+        },
+        {
+          "src": "S31",
+          "quote": "host-related factors contributing to disease susceptibility and clinical outcomes remain incompletely understood."
+        }
+      ]
+    },
+    {
+      "text": "The exact way the virus causes the body's clotting system to fail, which is a main reason for death, is not yet clear. Researchers are looking into how the virus triggers this process to find new ways to treat it.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A primary cause of death in CCHF patients is diffused intravascular coagulation (DIC). Understanding how the virus induces DIC and the development of bacterial sepsis is crucial for developing targeted treatments."
+        }
+      ]
+    }
+  ]
+}

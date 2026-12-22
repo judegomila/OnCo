@@ -1,0 +1,490 @@
+{
+  "orpha": "79433",
+  "slug": "oculocutaneous-albinism-type-3",
+  "name": "Oculocutaneous albinism type 3",
+  "synonyms": [
+    "OCA3",
+    "Red oculocutaneous albinism",
+    "Rufous oculocutaneous albinism",
+    "Xanthous oculocutaneous albinism"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:79433",
+      "url": "https://www.orpha.net/en/disease/detail/79433",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Peralta 2017: Proposal for management and dermoscopy follow-up of nevi in patients affected by oculocutaneous albinism type Ia",
+      "url": "https://doi.org/10.5826/dpc.0701a07",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Neveu 2022: Ophthalmological Manifestations of Oculocutaneous and Ocular Albinism: Current Perspectives",
+      "url": "https://doi.org/10.2147/opth.s329282",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Ma 2023: Oculocutaneous albinism: epidemiology, genetics, skin manifestation, and psychosocial issues",
+      "url": "https://doi.org/10.1007/s00403-022-02335-1",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Kubasch 2017: [Oculocutaneous and ocular albinism]",
+      "url": "https://doi.org/10.1007/s00105-017-4061-x",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Ruiz-Sanchez 2020: Amelanotic melanoma in a patient with oculocutaneous albinism",
+      "url": "https://doi.org/10.5070/d3265048785",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Maia 2015: Quality of life in patients with oculocutaneous albinism",
+      "url": "https://doi.org/10.1590/abd1806-4841.20153498",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Oculocutaneous albinism type 3 is a rare inherited condition that reduces melanin in the skin, hair, and eyes. It causes reddish hair and skin, and eye changes that can affect vision.",
+    "evidence": [
+      {
+        "src": "S8",
+        "quote": "OCA3, also termed ‘Rufous’ or red OCA, is associated with reddish hair and skin."
+      },
+      {
+        "src": "S1",
+        "quote": "Oculocutaneous albinism type 3. ORPHA:79433. Also called: OCA3; Red oculocutaneous albinism; Rufous oculocutaneous albinism; Xanthous oculocutaneous albinism."
+      },
+      {
+        "src": "S8",
+        "quote": "The main ocular features common to both oculocutaneous albinism (OCA), and ocular albinism (OA) include reduced visual acuity, refractive errors, foveal hypoplasia, congenital nystagmus, iris and fundus hypopigmentation and visual pathway misrouting"
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S8",
+        "quote": "Albinism describes a heterogeneous group of genetically determined disorders characterized by disrupted synthesis of melanin and a range of developmental ocular abnormalities."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Oculocutaneous albinism type 3 (OCA3) is an autosomal recessive condition caused by changes in the TYRP1 gene. It is associated with reddish skin and hair, and specific eye abnormalities.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: TYRP1."
+        },
+        {
+          "src": "S8",
+          "quote": "OCA3, also termed ‘Rufous’ or red OCA, is associated with reddish hair and skin."
+        },
+        {
+          "src": "S8",
+          "quote": "Mutations in tyrosinase-related protein 1 ( TYRP1 ) result in OCA3 (“Rufous oculocutaneous albinism”). TYRP1 spans 17KB genomic DNA and catalyzes the oxidation of DHICA (5,6-dihydroxyindole-2-carboxylic acid) monomers to melanin."
+        },
+        {
+          "src": "S8",
+          "quote": "The main ocular features common to both oculocutaneous albinism (OCA), and ocular albinism (OA) include reduced visual acuity, refractive errors, foveal hypoplasia, congenital nystagmus, iris and fundus hypopigmentation and visual pathway misrouting"
+        }
+      ]
+    },
+    {
+      "text": "OCA3 is estimated to affect about 1 in 8,500 people of African ethnicity. It is considered a relatively mild form of oculocutaneous albinism compared to other subtypes.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "OCA3 occurs in about 1 in 8500 patients of African ethnicity and is associated with a relatively mild OCA phenotype."
+        }
+      ]
+    },
+    {
+      "text": "Eye features are common and can include reduced visual acuity, nystagmus, and a lack of pigment in the iris and retina. These eye changes can make it difficult to see clearly.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Blue irides: Frequent (79-30%). Nystagmus: Frequent (79-30%). Hypopigmentation of the skin: Frequent (79-30%). Freckling: Frequent (79-30%). Red hair: Frequent (79-30%). Iris hypopigmentation: Frequent (79-30%). Generalized hypopigmentation of hair: Frequent (79-30%)."
+        },
+        {
+          "src": "S8",
+          "quote": "The main ocular features common to both oculocutaneous albinism (OCA), and ocular albinism (OA) include reduced visual acuity, refractive errors, foveal hypoplasia, congenital nystagmus, iris and fundus hypopigmentation and visual pathway misrouting"
+        }
+      ]
+    },
+    {
+      "text": "Because melanin protects the skin from the sun, people with OCA3 are at a higher risk of sun damage and skin cancer. Regular skin checks and strict sun protection are important parts of managing the condition.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Individuals with oculocutaneous albinism lack UV protection and are prone to skin damage and skin cancers."
+        },
+        {
+          "src": "S13",
+          "quote": "Treatment priorities are a consistent protection from UV light for prophylaxis against skin cancer and regular preventive investigations."
+        }
+      ]
+    },
+    {
+      "text": "For OCA3 and other milder forms of albinism, a molecular diagnosis is necessary to confirm the type.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinically, it is possible to distinguish the most severe form (OCA-Ia), but as to the others, it is necessary to obtain a molecular diagnosis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Prevalence in Africa",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "OCA3 occurs in about 1 in 8500 patients of African ethnicity"
+        }
+      ],
+      "value": "1 in 8,500"
+    },
+    {
+      "text": "Common eye signs",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Nystagmus: Frequent (79-30%)."
+        }
+      ],
+      "value": "Nystagmus"
+    },
+    {
+      "text": "Skin and hair",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "OCA3, also termed ‘Rufous’ or red OCA, is associated with reddish hair and skin."
+        }
+      ],
+      "value": "Reddish hair and skin"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the TYRP1 gene is passed from both parents.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: TYRP1."
+        }
+      ]
+    },
+    {
+      "text": "Changes in the TYRP1 gene result in OCA3. The TYRP1 protein helps produce melanin.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Mutations in tyrosinase-related protein 1 ( TYRP1 ) result in OCA3 (“Rufous oculocutaneous albinism”). TYRP1 spans 17KB genomic DNA and catalyzes the oxidation of DHICA (5,6-dihydroxyindole-2-carboxylic acid) monomers to melanin."
+        }
+      ]
+    },
+    {
+      "text": "OCA3 is associated with reddish hair and skin.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "OCA3, also termed ‘Rufous’ or red OCA, is associated with reddish hair and skin."
+        }
+      ]
+    },
+    {
+      "text": "The lack of pigment in the eyes affects how the visual system develops, leading to a range of developmental ocular abnormalities and visual pathway misrouting.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In the eye cup, this results in a cascade of ocular abnormalities and intracranial visual pathway misrouting, common to both oculocutaneous albinism (OCA) and ocular albinism (OA)."
+        },
+        {
+          "src": "S8",
+          "quote": "Albinism describes a heterogeneous group of genetically determined disorders characterized by disrupted synthesis of melanin and a range of developmental ocular abnormalities."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition starts in infancy or at birth. The eyes may appear blue.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Blue irides: Frequent (79-30%)."
+        }
+      ],
+      "age": "Birth",
+      "title": "Newborn"
+    },
+    {
+      "text": "In early infancy, nystagmus may develop.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Nystagmus in albinism is conjugate pendular or jerk type and develops within the first few weeks of life."
+        }
+      ],
+      "age": "First few weeks",
+      "title": "Infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin may be reddish. Freckles are common.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "OCA3, also termed ‘Rufous’ or red OCA, is associated with reddish hair and skin."
+        },
+        {
+          "src": "S1",
+          "quote": "Freckling: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Hair is often reddish.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "OCA3, also termed ‘Rufous’ or red OCA, is associated with reddish hair and skin."
+        },
+        {
+          "src": "S1",
+          "quote": "Red hair: Frequent (79-30%)."
+        }
+      ],
+      "part": "Hair",
+      "name": "Hair"
+    },
+    {
+      "text": "The eyes may have less pigment, appearing blue. The back of the eye (retina) may not develop fully (foveal hypoplasia), which is associated with reduced visual acuity.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Blue irides: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Iris hypopigmentation: Frequent (79-30%)."
+        },
+        {
+          "src": "S8",
+          "quote": "The commonest signs are detailed below, including foveal hypoplasia and varying severity of congenital nystagmus, iris hypopigmentation and iris translucency and hypopigmentation of the retinal pigment epithelium (RPE)."
+        },
+        {
+          "src": "S8",
+          "quote": "The main ocular features common to both oculocutaneous albinism (OCA), and ocular albinism (OA) include reduced visual acuity, refractive errors, foveal hypoplasia, congenital nystagmus, iris and fundus hypopigmentation and visual pathway misrouting"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Doctors advise regular skin checks. Patients should see a skin specialist at least once a year. Clinicians should look carefully for signs of disease.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "These patients should be examined in the dermatology department at least once a year and it is recommended to have a high index of suspicion."
+        }
+      ],
+      "organ": "Skin",
+      "test": "Dermatology examination",
+      "who": "People with OCA3",
+      "start": "Not specified",
+      "repeat": "At least once a year"
+    },
+    {
+      "text": "Eye exams are needed for timely diagnostics and care by institutions specialized in ophthalmology.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The ocular alterations typical for albinism necessitate timely diagnostics and care by institutions specialized in ophthalmology."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmology examination",
+      "who": "People with OCA3",
+      "start": "Not specified",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "It is possible to distinguish the most severe form of albinism clinically, but for the other types, it is necessary to obtain a molecular diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinically, it is possible to distinguish the most severe form (OCA-Ia), but as to the others, it is necessary to obtain a molecular diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Eye tests can show if the nerves in the eyes are crossing in the wrong place, which is a common feature of albinism. This can help if the physical signs are not clear.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The discriminant feature of albinism is misrouting of optic nerve fibres with an excess of decussating fibres at the chiasm,,, typically revealed using visual electrophysiology (see below) and of particular value if the clinical features are equivocal or absent, or if ophthalmic examination is difficult, eg, in young children."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "For types of albinism other than the most severe form, it is necessary to obtain a molecular diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinically, it is possible to distinguish the most severe form (OCA-Ia), but as to the others, it is necessary to obtain a molecular diagnosis."
+        }
+      ],
+      "name": "Other types of albinism"
+    },
+    {
+      "text": "Mild cases of albinism can sometimes be mistaken for infantile nystagmus syndrome or retinal dystrophy.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Mild albinism phenotypes may be mistaken as infantile nystagmus syndrome or retinal dystrophy (see later)."
+        }
+      ],
+      "name": "Infantile nystagmus syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Key treatment goals include constant protection from ultraviolet light. This helps prevent skin cancer. Regular health checks are also important.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Treatment priorities are a consistent protection from UV light for prophylaxis against skin cancer and regular preventive investigations."
+        }
+      ],
+      "name": "Sun protection",
+      "use": "To prevent skin damage and skin cancer",
+      "watch": "Must be done consistently",
+      "standing": "In use"
+    },
+    {
+      "text": "Eye changes common in albinism need early diagnosis. Care should come from eye care specialists.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The ocular alterations typical for albinism necessitate timely diagnostics and care by institutions specialized in ophthalmology."
+        }
+      ],
+      "name": "Ophthalmology care",
+      "use": "To manage eye changes and vision",
+      "watch": "Requires specialist care",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "OCA3 is passed down in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with oculocutaneous albinism have little natural protection from ultraviolet light. This makes them more likely to suffer skin damage and skin cancers.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Individuals with oculocutaneous albinism lack UV protection and are prone to skin damage and skin cancers."
+        }
+      ],
+      "title": "Sun safety"
+    },
+    {
+      "text": "Poor eyesight, skin problems, and social rejection may lower the quality of life. This can affect people with oculocutaneous albinism.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Low vision combined with skin lesions and social stigma may contribute to disturbances in the quality of life of oculocutaneous albinos."
+        }
+      ],
+      "title": "Emotional well-being"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of albinism does my child have?",
+        "How will this affect my child's vision as they grow?",
+        "What kind of eye tests will we need to do?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "What is the best way to protect my child's skin from the sun?",
+        "How can we help my child see better at school?",
+        "Are there any special products or clothes that would help?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What are the chances of my other children having this condition?",
+        "Should my partner be tested for the gene?",
+        "What should we watch out for as my child gets older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood why the lack of pigment in the eyes leads to the specific eye changes seen in albinism.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The developmental process linking melanin synthesis with formation of the naso-temporal division is not fully understood and misrouting of the visual pathways can occur in the presence of normal pigmentation."
+        }
+      ]
+    }
+  ]
+}

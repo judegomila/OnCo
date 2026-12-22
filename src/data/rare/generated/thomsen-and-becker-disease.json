@@ -1,0 +1,603 @@
+{
+  "orpha": "614",
+  "slug": "thomsen-and-becker-disease",
+  "name": "Thomsen and Becker disease",
+  "synonyms": [
+    "Myotonia congenita"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:614",
+      "url": "https://www.orpha.net/en/disease/detail/614",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Conravey 2010: Myotonia congenita and myotonic dystrophy: surveillance and management",
+      "url": "https://doi.org/10.1007/s11940-009-0055-z",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "George 2026: General Anesthetic Management for Laparoscopic Appendectomy in a Patient With Myotonia Congenita: A Case Report",
+      "url": "https://doi.org/10.70278/aanaj/.000001091",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Das 2024: Autosomal Recessive Myotonia Congenita in an Adolescent Boy With Novel Mutation: A Case Report With Discussion on Management",
+      "url": "https://doi.org/10.7759/cureus.53981",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Jeng 2020: Defective Gating and Proteostasis of Human ClC-1 Chloride Channel: Molecular Pathophysiology of Myotonia Congenita",
+      "url": "https://doi.org/10.3389/fneur.2020.00076",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Li 2022: Clinical and molecular characteristics of myotonia congenita in China: Case series and a literature review",
+      "url": "https://doi.org/10.1080/19336950.2022.2041292",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Sanaulla 2026: Recurrent Lower Limb Venous Thrombosis in a Young Adult with Myotonia Congenita",
+      "url": "https://doi.org/10.4103/aam.aam_672_25",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Arnold 2017: Open-label trial of ranolazine for the treatment of myotonia congenita",
+      "url": "https://doi.org/10.1212/wnl.0000000000004229",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Thomsen and Becker disease, also called myotonia congenita, is a hereditary skeletal muscle disease caused by mutations in the CLCN1 gene.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Thomsen and Becker disease. ORPHA:614. Also called: Myotonia congenita. Genes: CLCN1."
+      },
+      {
+        "src": "S5",
+        "quote": "Mutations in the human CLCN1 gene, which encodes the ClC-1 channel, are associated with a hereditary skeletal muscle disease, myotonia congenita."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Myotonia congenita is a hereditary skeletal muscle disease caused by mutations in the CLCN1 gene, which encodes the ClC-1 chloride channel. This channel is essential for stabilizing the excitability of muscle membranes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The voltage-dependent ClC-1 chloride channel, whose open probability increases with membrane potential depolarization, belongs to the superfamily of CLC channels/transporters. ClC-1 is almost exclusively expressed in skeletal muscles and is essential for stabilizing the excitability of muscle membranes."
+        },
+        {
+          "src": "S5",
+          "quote": "Mutations in the human CLCN1 gene, which encodes the ClC-1 channel, are associated with a hereditary skeletal muscle disease, myotonia congenita."
+        }
+      ]
+    },
+    {
+      "text": "The condition has two main forms based on how it is inherited. Thomsen disease is autosomal dominant. Becker disease is autosomal recessive. Becker disease is generally considered to be clinically more severe than Thomsen disease. Symptoms typically appear in childhood or early adolescence.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        },
+        {
+          "src": "S5",
+          "quote": "The inheritance pattern of myotonia congenita can be autosomal dominant (Thomsen type) or recessive (Becker type)."
+        },
+        {
+          "src": "S5",
+          "quote": "In general, the recessive Becker myotonia is clinically more severe than the dominant Thomsen form."
+        },
+        {
+          "src": "S4",
+          "quote": "Congenital myotonia typically manifests in childhood or early adolescence, with symptoms ranging from mild muscle stiffness to severe impairment of movement."
+        }
+      ]
+    },
+    {
+      "text": "Myotonia, or impaired relaxation after contraction, is a very frequent symptom. A characteristic feature is the warm-up phenomenon, where the stiffness improves with repeated movement. Other common signs include muscle stiffness, muscle pain, and muscle enlargement (hypertrophy). Some people may also experience clumsiness, muscle spasms, or difficulty feeding in infancy. Weakness is less common but can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Myotonia: Very frequent (99-80%). EMG abnormality: Very frequent (99-80%). Muscle stiffness: Very frequent (99-80%). Myotonia with warm-up phenomenon: Very frequent (99-80%). EMG: myotonic discharges: Very frequent (99-80%). Myalgia: Frequent (79-30%). Skeletal muscle hypertrophy: Frequent (79-30%). Clumsiness: Occasional (29-5%). Muscle spasm: Occasional (29-5%). EMG: myopathic abnormalities: Occasional (29-5%). Feeding difficulties in infancy: Occasional (29-5%). Progressive distal muscle weakness: Occasional (29-5%). Dysphagia: Very rare (<4-1%). Arrhythmia: Very rare (<4-1%). Cardiac conduction abnormality: Very rare (<4-1%)."
+        },
+        {
+          "src": "S4",
+          "quote": "It is characterized by muscular hypertrophy, proximal weakness, and myotonia, or impaired relaxation after contraction."
+        },
+        {
+          "src": "S4",
+          "quote": "The neurological examination showed percussion-activated myotonia in the hands and legs. After a maximum voluntary contraction of the hand, he had marked difficulty opening his fist, but on repeated attempts, he improved because of the warm-up phenomenon."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be confirmed by electromyography (EMG), which can show the characteristic electrical activity of myotonia. Genetic testing of the CLCN1 gene can identify the specific mutation. It is important to distinguish this condition from other myotonic disorders, such as myotonic dystrophy, which can affect other organs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The diagnosis of myotonia was confirmed by electromyography, which produced a dive-bomber sound on insertion. Next-generation sequencing revealed a homozygous eight-base pair insertion in exon 19 of the CLCN1 gene."
+        },
+        {
+          "src": "S4",
+          "quote": "There is no element of progressive muscular weakness and wasting, cardiac disease, eye abnormalities, or endocrine disturbances in favor of myotonia congenita and not myotonic dystrophy."
+        }
+      ]
+    },
+    {
+      "text": "Management focuses on relieving symptoms. Most people do not need treatment unless the myotonia is severe. When treatment is needed, medications that stabilize the cell membrane are commonly used. Lifestyle modifications, including staying warm and regular physiotherapy, are also important. People with this condition should be aware of specific risks related to anesthesia, particularly the use of certain muscle relaxants.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Myotonia can be treated both pharmacologically and by lifestyle modifications. Cell membrane stabilizers are the medications most commonly used for symptomatic treatment of myotonia. Most patients do not require treatment for the myotonia itself, unless it is severe, but physicians must be aware of anesthesia risks in both myotonia congenita and myotonic dystrophy."
+        },
+        {
+          "src": "S4",
+          "quote": "Current clinical management of non-dystrophic myotonia (NDM) includes muscle warming routines, specialist physiotherapy, and the avoidance of triggers."
+        },
+        {
+          "src": "S4",
+          "quote": "While counseling these patients, they must be made aware of a small but significant risk of muscle stiffness when succinylcholine is used as an anesthetic agent."
+        }
+      ]
+    },
+    {
+      "text": "The condition is generally not life-threatening, but it can impact a person's quality of life. It does not involve progressive muscle wasting or involvement of other organs like the heart or eyes, which helps distinguish it from other myotonic conditions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Myotonia is not life-threatening, but the quality of life is affected."
+        },
+        {
+          "src": "S4",
+          "quote": "There is no element of progressive muscular weakness and wasting, cardiac disease, eye abnormalities, or endocrine disturbances in favor of myotonia congenita and not myotonic dystrophy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "A hereditary skeletal muscle disease",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Mutations in the human CLCN1 gene, which encodes the ClC-1 channel, are associated with a hereditary skeletal muscle disease, myotonia congenita."
+        }
+      ],
+      "value": "Hereditary"
+    },
+    {
+      "text": "Caused by changes in the CLCN1 gene",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: CLCN1."
+        }
+      ],
+      "value": "CLCN1"
+    },
+    {
+      "text": "Two main inheritance patterns",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ],
+      "value": "Dominant and Recessive"
+    },
+    {
+      "text": "A characteristic feature where stiffness improves with repeated movement",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The neurological examination showed percussion-activated myotonia in the hands and legs. After a maximum voluntary contraction of the hand, he had marked difficulty opening his fist, but on repeated attempts, he improved because of the warm-up phenomenon."
+        }
+      ],
+      "value": "Warm-up phenomenon"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the CLCN1 gene leads to a problem with the ClC-1 chloride channel in muscle cells.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Mutations in the human CLCN1 gene, which encodes the ClC-1 channel, are associated with a hereditary skeletal muscle disease, myotonia congenita."
+        }
+      ]
+    },
+    {
+      "text": "This channel is essential for stabilizing the excitability of muscle membranes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "ClC-1 is almost exclusively expressed in skeletal muscles and is essential for stabilizing the excitability of muscle membranes."
+        }
+      ]
+    },
+    {
+      "text": "When the channel does not work properly, the muscle membrane becomes hyperexcitable and fires extra electrical signals.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Most disease-causing CLCN1 mutations lead to loss-of-function phenotypes in the ClC-1 channel and thus increase membrane excitability in skeletal muscles, consequently manifesting as delayed relaxations following voluntary muscle contractions in myotonic subjects."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by myotonia, which is impaired relaxation after contraction.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is characterized by muscular hypertrophy, proximal weakness, and myotonia, or impaired relaxation after contraction."
+        }
+      ]
+    },
+    {
+      "text": "With repeated movement, the muscle can relax more easily, a feature known as the warm-up phenomenon.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "After a maximum voluntary contraction of the hand, he had marked difficulty opening his fist, but on repeated attempts, he improved because of the warm-up phenomenon."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms can begin in infancy, childhood, adolescence, or adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        }
+      ],
+      "age": "Infancy to Adulthood",
+      "title": "Variable Age of Onset"
+    },
+    {
+      "text": "In infancy, some children may have feeding difficulties.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Occasional (29-5%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Feeding Difficulties"
+    },
+    {
+      "text": "In childhood and early adolescence, symptoms like muscle stiffness and difficulty with movement typically become noticeable.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Congenital myotonia typically manifests in childhood or early adolescence, with symptoms ranging from mild muscle stiffness to severe impairment of movement."
+        }
+      ],
+      "age": "Childhood and Early Adolescence",
+      "title": "Symptom Manifestation"
+    },
+    {
+      "text": "Symptoms can be triggered by cold or stress.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Myotonia was most commonly exacerbated by cold and stress and became apparent during menstruation in females."
+        }
+      ],
+      "age": "",
+      "title": "Triggers"
+    }
+  ],
+  "body": [
+    {
+      "text": "This condition causes muscles to grow larger than normal. It also causes weakness in the muscles closest to the body. Muscles may take longer to relax after they have contracted.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is characterized by muscular hypertrophy, proximal weakness, and myotonia, or impaired relaxation after contraction."
+        }
+      ],
+      "part": "Skeletal Muscles",
+      "name": "Muscle Stiffness and Hypertrophy"
+    },
+    {
+      "text": "The condition can affect muscles used for swallowing, though this is very rare.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dysphagia: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Swallowing Muscles",
+      "name": "Dysphagia"
+    },
+    {
+      "text": "While very rare, there can be effects on the heart's electrical system, such as arrhythmias or conduction abnormalities.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Arrhythmia: Very rare (<4-1%). Cardiac conduction abnormality: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Cardiac Abnormalities"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A doctor can often suspect the condition by examining the patient and asking them to perform simple movements, like clenching and unclenching their fist, to look for delayed relaxation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Myotonia can be demonstrated in clinics by (a) asking patients to clench their fists for 10 seconds and then unclench their fists and (b) observing delayed and slow unclenching."
+        }
+      ]
+    },
+    {
+      "text": "Electromyography (EMG) is a key test that records the electrical activity of muscles. In this condition, it shows a characteristic pattern of discharges that can sound like a dive-bomber when played as audio.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The diagnosis of myotonia was confirmed by electromyography, which produced a dive-bomber sound on insertion."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing of the CLCN1 gene is the confirmatory test. It can identify the specific mutation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The confirmatory test is genetic sequencing of the CLC1 gene."
+        },
+        {
+          "src": "S4",
+          "quote": "Next-generation sequencing revealed a homozygous eight-base pair insertion in exon 19 of the CLCN1 gene."
+        }
+      ]
+    },
+    {
+      "text": "It is important to rule out other conditions that can cause myotonia, such as myotonic dystrophy. This condition does not have the progressive weakness, heart problems, or eye abnormalities seen in myotonic dystrophy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There is no element of progressive muscular weakness and wasting, cardiac disease, eye abnormalities, or endocrine disturbances in favor of myotonia congenita and not myotonic dystrophy."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Myotonic dystrophy can be mistaken for Thomsen and Becker disease. However, myotonic dystrophy is associated with progressive weakness, heart problems, eye abnormalities, and endocrine issues, which are not features of Thomsen and Becker disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There is no element of progressive muscular weakness and wasting, cardiac disease, eye abnormalities, or endocrine disturbances in favor of myotonia congenita and not myotonic dystrophy."
+        }
+      ],
+      "name": "Myotonic Dystrophy"
+    },
+    {
+      "text": "Paramyotonia congenita is another muscle channelopathy that can be confused with this condition. A key difference is that in paramyotonia, the stiffness gets worse with repeated use, whereas in Thomsen and Becker disease, it improves (the warm-up phenomenon).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Myotonia is caused by a chloride channel mutation, which is closely mimicked by para myotonia caused by a sodium channel mutation. Both mutations are associated with membrane hyperexcitability. However, repeated muscle use worsens para myotonia, and observing the warm-up phenomenon can help distinguish between the two diseases."
+        }
+      ],
+      "name": "Paramyotonia Congenita"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Mexiletine is considered the preferred and established treatment for this condition. It has been shown to significantly reduce muscle stiffness and fatigue.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The committee concluded that mexiletine is currently the preferred, established treatment for NDM, and other options are available when mexiletine is not suitable."
+        },
+        {
+          "src": "S4",
+          "quote": "The patient’s response to mexiletine is often dramatic, and there is a reduction in myotonia and a remarkable reduction in fatiguability."
+        }
+      ],
+      "name": "Mexiletine",
+      "use": "To reduce myotonia and muscle stiffness",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Lamotrigine is another medication that can be used to treat myotonia. It is sometimes used if mexiletine is not suitable, not effective, or not tolerated. A recent randomized controlled trial showed evidence of its efficacy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical experts explained that a recent randomized controlled trial showed evidence of the efficacy of another sodium channel blocker, lamotrigine, which is also sometimes used if mexiletine is contraindicated, not effective, or not tolerated."
+        }
+      ],
+      "name": "Lamotrigine",
+      "use": "To reduce myotonia and muscle stiffness",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Other medications that have been used off-label include carbamazepine, acetazolamide, flecainide, and phenytoin.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Sodium channel blockers (such as mexiletine, carbamazepine, acetazolamide, flecainide, and phenytoin) have been used off-label for many years to treat NDM."
+        }
+      ],
+      "name": "Carbamazepine, Acetazolamide, Flecainide, Phenytoin",
+      "use": "To reduce myotonia and muscle stiffness",
+      "watch": "They are used off-label for this condition.",
+      "standing": "In use"
+    },
+    {
+      "text": "Ranolazine is a medication that was studied in an open-label trial. The study found that it was well-tolerated and resulted in an improvement in signs and symptoms of muscle stiffness. The authors suggest it should be investigated in a larger controlled study.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Ranolazine appeared to be well tolerated over a period of 4 weeks in individuals with MC, and ranolazine resulted in improvement of signs and symptoms of muscle stiffness. The findings of this study suggest that ranolazine should be investigated in a larger controlled study."
+        }
+      ],
+      "name": "Ranolazine",
+      "use": "To reduce myotonia and muscle stiffness",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Lifestyle modifications are a key part of management. This includes keeping muscles warm and avoiding triggers that can worsen stiffness. Specialist physiotherapy can also be helpful.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Current clinical management of non-dystrophic myotonia (NDM) includes muscle warming routines, specialist physiotherapy, and the avoidance of triggers."
+        }
+      ],
+      "name": "Lifestyle Modifications and Physiotherapy",
+      "use": "To manage symptoms and improve function",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "People with this condition need to know about certain risks when having general anaesthesia. Using succinylcholine, a drug that relaxes muscles, carries a small but important risk of causing muscle stiffness. In one case, doctors avoided using anaesthetic gases and succinylcholine. Instead, they used total intravenous anaesthesia to keep the patient asleep.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "While counseling these patients, they must be made aware of a small but significant risk of muscle stiffness when succinylcholine is used as an anesthetic agent."
+        },
+        {
+          "src": "S3",
+          "quote": "Anesthetic gases and succinylcholine were avoided, and total intravenous anesthesia was used for maintenance."
+        }
+      ],
+      "name": "Anesthesia Management",
+      "use": "To manage surgical procedures safely",
+      "watch": "Small but significant risk of muscle stiffness with succinylcholine.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Becker disease is inherited in an autosomal recessive pattern. This means a person with the condition has two copies of the changed gene. If both parents are carriers, each child has a 25% chance of having the condition and a 50% chance of being a carrier.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is an autosomal recessive disorder, and both parents are carriers for the same. Parents have to be counseled about the inheritance of the same, and the 25% risk of having an affected progeny in every pregnancy and the 50% risk of having a carrier must be clearly explained."
+        }
+      ],
+      "q": "How is Becker disease inherited?"
+    },
+    {
+      "text": "Genetic counseling is recommended for families to understand the inheritance pattern and the risks for future children.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Parents have to be counseled about the inheritance of the same, and the 25% risk of having an affected progeny in every pregnancy and the 50% risk of having a carrier must be clearly explained."
+        }
+      ],
+      "q": "Is genetic counseling available?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can affect school performance. In one case, a child's weakness led to absenteeism and affected his school performance.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The weakness worsened after rest and improved with activity. This led to absenteeism and affected his school performance."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "The condition can impact physical activities. Weakness may be worse after rest. Stiffness may be worse in cold weather. However, with the warm-up phenomenon, movement often becomes easier with activity.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The weakness increased after a period of rest and improved with activity."
+        },
+        {
+          "src": "S7",
+          "quote": "Myotonia was most commonly exacerbated by cold and stress and became apparent during menstruation in females."
+        }
+      ],
+      "title": "Movement and Exercise"
+    },
+    {
+      "text": "The condition is not life-threatening and does not involve progressive muscle wasting or other organ systems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Myotonia is not life-threatening, but the quality of life is affected."
+        },
+        {
+          "src": "S4",
+          "quote": "There is no element of progressive muscular weakness and wasting, cardiac disease, eye abnormalities, or endocrine disturbances in favor of myotonia congenita and not myotonic dystrophy."
+        }
+      ],
+      "title": "General Outlook"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific test confirmed the diagnosis?",
+        "Is the condition the Thomsen or Becker type?",
+        "What does this mean for my child's long-term health?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the options for managing the stiffness?",
+        "Are there any lifestyle changes that could help?",
+        "What are the risks and benefits of medication?"
+      ]
+    },
+    {
+      "when": "Family and Future",
+      "qs": [
+        "What are the chances of my other children being affected?",
+        "Should my siblings be tested?",
+        "Is there a support group for families with this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not possible to predict the inheritance pattern based on the type or location of the mutation.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Overall, it is impossible to predict the inheritance pattern of CLCN1 mutations based on mutation type or mutation location."
+        }
+      ]
+    },
+    {
+      "text": "The precise mechanisms by which some mutations affect the production and stability of the ClC-1 protein (proteostasis) are not fully understood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The precise mechanism underlying their proteostasis impairment, however, remains elusive."
+        }
+      ]
+    },
+    {
+      "text": "A case report explores an unusual link between myotonia congenita and recurrent venous thrombosis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "This case explores an unusual link between myotonia congenita and recurrent venous thrombosis."
+        }
+      ]
+    }
+  ]
+}

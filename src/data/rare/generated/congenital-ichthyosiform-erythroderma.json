@@ -1,0 +1,486 @@
+{
+  "orpha": "79394",
+  "slug": "congenital-ichthyosiform-erythroderma",
+  "name": "Congenital ichthyosiform erythroderma",
+  "synonyms": [
+    "CIE",
+    "Erythrodermic ichthyosis",
+    "Non-bullous congenital ichthyosiform erythroderma"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:79394",
+      "url": "https://www.orpha.net/en/disease/detail/79394",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kubota 2003: [Anesthetic management of a patient with non-bullous congenital ichthyosiform erythroderma]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14733087/",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Zhang 2019: Ankyloblepharon-ectodermal dysplasia-clefting syndrome misdiagnosed as epidermolysis bullosa and congenital ichthyosiform erythroderma: Case report and review of published work",
+      "url": "https://doi.org/10.1111/1346-8138.14837",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Liu 2024: Compound heterozygous ABCA12 variants identified in a Chinese patient with congenital ichthyosiform erythroderma: Advancing genotype-phenotype correlations and literature review",
+      "url": "https://doi.org/10.1002/mgg3.2431",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Frenk 1981: [Oral treatment of lamellar ichthyosis (non-bullous congenital ichthyosiform erythroderma) with an aromatic retinoid (author's transl)]",
+      "url": "https://doi.org/10.1159/000250255",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Congenital ichthyosiform erythroderma is a rare inherited skin condition that causes red, itchy, and scaly skin from birth. It is caused by gene changes that affect the skin's barrier, and it is passed down in an autosomal recessive pattern.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Congenital ichthyosiform erythroderma. ORPHA:79394. Also called: CIE; Erythrodermic ichthyosis; Non-bullous congenital ichthyosiform erythroderma."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S4",
+        "quote": "ARCI, involving anomalies in intercellular lipid layers and cornified cell envelopes in the skin barrier of stratum corneum, results from pathogenic variants in at least 13 genes"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital ichthyosiform erythroderma (CIE) is one of three major clinical subtypes of autosomal recessive congenital ichthyosis (ARCI), a group of rare genetic skin disorders. In CIE, the scales are fine, white and on an erythematous background, which distinguishes it from lamellar ichthyosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "ARCI describes a continuous symptom spectrum of ichthyoses consisting of three major clinical subtypes: harlequin ichthyosis (HI), lamellar ichthyosis (LI) and congenital ichthyosiform erythroderma (CIE)."
+        },
+        {
+          "src": "S4",
+          "quote": "Distinguished from LI, in CIE, scales are fine, white and on an erythematous background"
+        }
+      ]
+    },
+    {
+      "text": "The condition is caused by pathogenic variants in genes including ABCA12, TGM1, and NIPAL4. Impaired ABCA12 function results in malformation of the stratum corneum intercellular lipid layers. Ichthyosis is characterised by dry, thick and scaly skin, and pruritus is very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ABCA12, ALOX12B, ALOXE3, TGM1, NIPAL4, PNPLA1, CERS3, SULT2B1, SDR9C7."
+        },
+        {
+          "src": "S4",
+          "quote": "Impaired ABCA12 function results in malformation of stratum corneum intercellular lipid layers"
+        },
+        {
+          "src": "S4",
+          "quote": "Ichthyosis is a common keratotic skin disorder characterised by dry, thick and scaly skin."
+        },
+        {
+          "src": "S1",
+          "quote": "Pruritus: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Clinical features often include very frequent pruritus (itching), erythroderma, and hypohidrosis (reduced sweating). Other common findings include ectropion (outward turning of the eyelids), keratitis, and hearing impairment. Some patients may also experience failure to thrive or short stature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Hearing impairment: Frequent (79-30%). Keratitis: Frequent (79-30%). Ectropion: Very frequent (99-80%). Hypohidrosis: Very frequent (99-80%). Palmoplantar keratoderma: Frequent (79-30%). Pruritus: Very frequent (99-80%). Erythroderma: Very frequent (99-80%). Failure to thrive: Frequent (79-30%). Alopecia: Frequent (79-30%). Abnormal nail morphology: Frequent (79-30%). Short stature: Occasional (29-5%). Ichthyosis: Very frequent (99-80%). Corneal erosion: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Finding the cause can be hard when no one in the family has had the condition. A test called exome sequencing can quickly and reliably find the cause of a rare inherited disease. AEC syndrome can be wrongly called epidermolysis bullosa or congenital ichthyosiform erythroderma.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Family history informs ichthyosis diagnosis, therefore, diagnosis is challenging when a patient, with no familial history of the disorder, presents with symptoms. However, exome‐sequencing enables rapid and reliable clinical diagnosis of a rare suspected Mendelian disorder."
+        },
+        {
+          "src": "S3",
+          "quote": "We misdiagnosed epidermolysis bullosa and congenital ichthyosiform erythroderma at first and confirmed the diagnosis of AEC syndrome only when she presented with the typical clinical manifestation of recurrent infected scalp erosions at 1 year of age."
+        }
+      ]
+    },
+    {
+      "text": "Treatment aims to ease symptoms. Moisturisers, keratolytics and retinoids are often used to calm dry, itchy skin. In severe cases, tablets such as acitretin are advised. These are vitamin A medicines. They can cause skin irritation, harm an unborn baby, raise blood fats and thicken bone. Care around surgery must consider how to fix endotracheal tubes and how to keep body temperature steady.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Symptomatic treatments such as moisturisers, keratolytics and retinoids are often used to relieve dry and itchy skin."
+        },
+        {
+          "src": "S4",
+          "quote": "In severe cases, oral retinoids such as acitretin or other vitamin A analogues are recommended, albeit their utility is constrained by adverse effects, including skin irritation, teratogenic potential, hypertriglyceridemia and hyperostosis."
+        },
+        {
+          "src": "S2",
+          "quote": "Careful perioperative consideration is required for the fixation of endotracheal tubes and the management of body temperature in patients with non-bullous congenital ichthyosiform erythroderma."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Prevalence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Common skin signs",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pruritus: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Erythroderma: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ichthyosis: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Itching, redness, and scaling"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or neonatal period"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The genetic change disrupts the transport of lipids into the skin's outer layers, leading to a defective barrier.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Impaired ABCA12 function results in malformation of stratum corneum intercellular lipid layers"
+        }
+      ]
+    },
+    {
+      "text": "Ichthyosis occurs due to impaired skin barrier function, which is characterised by dry, thick and scaly skin. Itching is very frequent in people with this condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Ichthyosis occurs due to impaired skin barrier function."
+        },
+        {
+          "src": "S4",
+          "quote": "Ichthyosis is a common keratotic skin disorder characterised by dry, thick and scaly skin."
+        },
+        {
+          "src": "S1",
+          "quote": "Pruritus: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms typically appear at birth or in early infancy. The condition can affect the eyes, ears, and overall growth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Keratitis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Failure to thrive: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms begin to appear at birth or in the neonatal period. Erythroderma and ichthyosis are very frequent in people with this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Erythroderma: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ichthyosis: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Birth and early infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin is affected, with widespread redness, scaling, and thickening of the palms and soles.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Erythroderma: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ichthyosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Palmoplantar keratoderma: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The eyes may be affected by ectropion (outward turning of the eyelids), keratitis, and corneal erosion.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Keratitis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ectropion: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Corneal erosion: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Hearing impairment is a frequent finding in people with this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "Reduced sweating (hypohidrosis) is very frequent in people with this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypohidrosis: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Sweat glands",
+      "name": "Sweat glands"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is hard when no one in the family has had the condition. Exome sequencing can quickly and reliably find the cause of a rare inherited disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Family history informs ichthyosis diagnosis, therefore, diagnosis is challenging when a patient, with no familial history of the disorder, presents with symptoms. However, exome‐sequencing enables rapid and reliable clinical diagnosis of a rare suspected Mendelian disorder."
+        }
+      ]
+    },
+    {
+      "text": "AEC syndrome can be mistaken for other skin conditions, such as epidermolysis bullosa or congenital ichthyosiform erythroderma, especially early on.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We misdiagnosed epidermolysis bullosa and congenital ichthyosiform erythroderma at first and confirmed the diagnosis of AEC syndrome only when she presented with the typical clinical manifestation of recurrent infected scalp erosions at 1 year of age."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Lamellar ichthyosis (LI) is a related condition. In CIE, the scales are fine, white and on a red background. This helps tell it apart from LI.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Distinguished from LI, in CIE, scales are fine, white and on an erythematous background"
+        }
+      ],
+      "name": "Lamellar ichthyosis"
+    },
+    {
+      "text": "Ankyloblepharon-ectodermal dysplasia-clefting (AEC) syndrome can be misdiagnosed as CIE, particularly if the ankyloblepharon (fused eyelids) is not very marked.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although all the typical clinical features of ankyloblepharon-ectodermal dysplasia-clefting (AEC) syndrome were present, the ankyloblepharon was not very marked. We misdiagnosed epidermolysis bullosa and congenital ichthyosiform erythroderma at first"
+        }
+      ],
+      "name": "Ankyloblepharon-ectodermal dysplasia-clefting syndrome"
+    },
+    {
+      "text": "Epidermolysis bullosa can be confused with CIE.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We misdiagnosed epidermolysis bullosa and congenital ichthyosiform erythroderma at first"
+        }
+      ],
+      "name": "Epidermolysis bullosa"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Moisturisers and keratolytic agents are used to relieve dry and itchy skin.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Symptomatic treatments such as moisturisers, keratolytics and retinoids are often used to relieve dry and itchy skin."
+        }
+      ],
+      "name": "Moisturisers and keratolytics",
+      "use": "To relieve dry and itchy skin",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Oral retinoids, such as acitretin, may be used in severe cases to improve skin condition, but their use is limited by side effects.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In severe cases, oral retinoids such as acitretin or other vitamin A analogues are recommended, albeit their utility is constrained by adverse effects, including skin irritation, teratogenic potential, hypertriglyceridemia and hyperostosis."
+        }
+      ],
+      "name": "Oral retinoids",
+      "use": "For severe cases to improve skin condition",
+      "watch": "Skin irritation, teratogenic potential, hypertriglyceridemia, and hyperostosis",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is the condition inherited?"
+    },
+    {
+      "text": "Genetic counselling is recommended for families to discuss carrier screening and disease prevention.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Once an accurate diagnosis is made, families can be referred to and may benefit from genetic counselling, which will cover carrier screening and disease prevention."
+        }
+      ],
+      "q": "What does genetic counselling involve?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The body temperatures of people with CIE can be easily affected by the environment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the patients' body temperatures were easily affected by the environment."
+        }
+      ],
+      "title": "Temperature regulation"
+    },
+    {
+      "text": "Skin care with moisturisers is a part of managing the condition and relieving symptoms like itching.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Symptomatic treatments such as moisturisers, keratolytics and retinoids are often used to relieve dry and itchy skin."
+        }
+      ],
+      "title": "Daily skin care"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific gene changes are causing this condition?",
+        "Is genetic testing available for other family members?",
+        "How can we confirm the diagnosis if there is no family history?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the best moisturisers and keratolytics for this condition?",
+        "Are oral retinoids suitable for this case, and what are the risks?",
+        "How can we manage itching and skin scaling at home?"
+      ]
+    },
+    {
+      "when": "Family planning",
+      "qs": [
+        "What is the chance of having another child with this condition?",
+        "What does genetic counselling involve for our family?",
+        "Are there prenatal testing options available?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanism by which some treatments, such as retinoids, improve the skin condition is not fully understood.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A light- and electron-microscopic study showed a marked decrease in the thickness of the lamellar stratum corneum without giving any clues concerning the mechanism of the therapeutic effect of this drug."
+        }
+      ]
+    }
+  ]
+}

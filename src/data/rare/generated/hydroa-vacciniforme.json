@@ -1,0 +1,550 @@
+{
+  "orpha": "330058",
+  "slug": "hydroa-vacciniforme",
+  "name": "Hydroa vacciniforme",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:330058",
+      "url": "https://www.orpha.net/en/disease/detail/330058",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Iwatsuki 2019: Hydroa vacciniforme: a distinctive form of Epstein-Barr virus-associated T-cell lymphoproliferative disorders",
+      "url": "https://doi.org/10.1684/ejd.2018.3490",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Chen 2020: Hydroa Vacciniforme and Hydroa Vacciniforme-Like Lymphoproliferative Disorder: A Spectrum of Disease Phenotypes Associated with Ultraviolet Irradiation and Chronic Epstein-Barr Virus Infection",
+      "url": "https://doi.org/10.3390/ijms21239314",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Wang 2021: Hydroa Vacciniforme-like Lymphoproliferative disorder in an adult invades the liver and bone marrow with clear pathological evidence: a case report and literature review",
+      "url": "https://doi.org/10.1186/s12879-020-05697-x",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Cruz 2026: Pediatric Mycosis Fungoides and Hydroa Vacciniforme Lymphoproliferative Disorder",
+      "url": "https://doi.org/10.3390/cancers18172788",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Huggins 2009: Quality of life assessment and disease experience of patient members of a web-based hydroa vacciniforme support group",
+      "url": "https://doi.org/10.1111/j.1600-0781.2009.00446.x",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Hydroa vacciniforme is a rare skin condition in which sunlight triggers blisters. It is linked to Epstein-Barr virus and can, in a small number of people, become a more serious blood disorder.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Hydroa vacciniforme (HV) is a rare form of photosensitivity disorder in children and is frequently associated with Epstein-Barr virus (EBV) infection"
+      },
+      {
+        "src": "S3",
+        "quote": "Classic HV occurs in childhood with papulovesicules on sun-exposed areas, which is usually induced by sunlight and ultraviolet irradiation, and mostly resolves by early adult life."
+      },
+      {
+        "src": "S3",
+        "quote": "Notably, atypical or severe HV may progress to EBV-associated systemic T-cell or natural killer (NK)-cell lymphoma after a chronic course."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hydroa vacciniforme (HV) is a rare photosensitive skin disorder that usually begins in childhood. It is classified as an immunologically mediated photodermatosis and is frequently associated with Epstein-Barr virus (EBV) infection. The condition is characterised by recurrent blisters on sun-exposed skin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hydroa vacciniforme (HV) is a rare form of photosensitivity disorder in children and is frequently associated with Epstein-Barr virus (EBV) infection"
+        },
+        {
+          "src": "S3",
+          "quote": "Currently, HV is classified within the group of immunologically mediated (idiopathic) photodermatoses."
+        },
+        {
+          "src": "S3",
+          "quote": "Classically, HV is characterized by chronic recurrent papulovesicles or vesiculobullous eruptions on sun-exposed areas after sunlight exposure"
+        }
+      ]
+    },
+    {
+      "text": "Clinically, the disease is divided into a benign classic form and a more serious systemic form. Classic HV is usually limited to the skin and often resolves by early adulthood. The systemic form, also called hydroa vacciniforme-like lymphoproliferative disorder (HVLPD), can involve internal organs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with HV are divided into two groups: a benign subtype designated \"classic HV\" (cHV) and more serious systemic HV (sHV), also called \"HV-like LPD\" in the 2017 World Health Organization (WHO) classification."
+        },
+        {
+          "src": "S3",
+          "quote": "Classic HV usually remits during adolescence and is not associated with systemic disease or fatal morbidity."
+        },
+        {
+          "src": "S3",
+          "quote": "By definition, HVLPD should include EBV-positive HV subtypes, particularly atypical or severe HV cases, and HVLL with a broad spectrum of clinical severity and a long disease course."
+        }
+      ]
+    },
+    {
+      "text": "Ultraviolet (UV) light and chronic Epstein-Barr virus (EBV) infection are believed to work together in this condition. UV light may trigger the skin reaction. In some people, the virus may reactivate, which is linked to a more severe course of the disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the conceptually accepted hypothesis is that UV radiation with wavelengths between 320 and 390 nm may be the causal agent of HV."
+        },
+        {
+          "src": "S3",
+          "quote": "EBV is highly involved in pathogenesis and frequently persists in patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Notably, expression of EBV-encoded BZLF1 mRNA in skin is an EBV reactivation signal and correlates with a poorer prognosis."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on a careful history, physical examination, and phototesting. Skin biopsies are helpful to rule out other conditions and can show EBV-infected cells. Blood tests may show a high level of EBV DNA, which might be a useful biomarker in the diagnostic work-up.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the diagnosis of HV versus HVLPD relies greatly on a careful history, physical examination, and phototesting, whereas histopathologic examination and laboratory tests are helpful in ruling out other photodermatoses."
+        },
+        {
+          "src": "S3",
+          "quote": "in situ hybridization for EBER in skin biopsy specimens shows positive cells in over 95% of patients with classic HV and atypical/severe HV and 100% patients with HVLPD."
+        },
+        {
+          "src": "S3",
+          "quote": "a high EBV DNA load in blood might be a useful biomarker in the diagnostic work-up."
+        }
+      ]
+    },
+    {
+      "text": "Treatment depends on the subtype. Classic HV is usually managed with sun protection and avoidance of sunlight. For the more serious systemic form, immunomodulatory therapies are often recommended as first-line treatment. Close monitoring is essential to watch for any signs of progression to lymphoma.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Traditionally, HV is treated conservatively, since classic HV usually undergoes spontaneous remission before adulthood. The therapeutic strategies consist of broad-spectrum sunscreens with a high sun protection factor and avoidance of sunlight exposure."
+        },
+        {
+          "src": "S3",
+          "quote": "systemic therapy such as immunomodulatory agents is recommended as the first-line therapy for patients with atypical or severe HV."
+        },
+        {
+          "src": "S3",
+          "quote": "Because patients with HVLPD exhibit a highly variable clinical course, close monitoring and systemic evaluation are essential to alleviate the potential risk of systemic lymphoma."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, United Kingdom: 1-9 / 1 000 000. Point prevalence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "value": "Childhood"
+    },
+    {
+      "text": "Main trigger",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Classic HV occurs in childhood with papulovesicules on sun-exposed areas, which is usually induced by sunlight and ultraviolet irradiation"
+        }
+      ],
+      "value": "Sunlight"
+    },
+    {
+      "text": "Linked virus",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hydroa vacciniforme (HV) is a rare form of photosensitivity disorder in children and is frequently associated with Epstein-Barr virus (EBV) infection"
+        }
+      ],
+      "value": "Epstein-Barr virus"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person is infected with Epstein-Barr virus, which stays in the body for a long time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "EBV is highly involved in pathogenesis and frequently persists in patients."
+        }
+      ]
+    },
+    {
+      "text": "Ultraviolet light from the sun triggers an abnormal reaction in the skin of people with this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the conceptually accepted hypothesis is that UV radiation with wavelengths between 320 and 390 nm may be the causal agent of HV."
+        }
+      ]
+    },
+    {
+      "text": "The skin develops blisters and sores, usually on areas exposed to the sun.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Classically, HV is characterized by chronic recurrent papulovesicles or vesiculobullous eruptions on sun-exposed areas after sunlight exposure"
+        }
+      ]
+    },
+    {
+      "text": "In people with the classic skin-only form, the condition usually settles down during the teenage years. In a small number of people with the more serious form, the disease can progress to a blood disorder.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Classic HV usually remits during adolescence and is not associated with systemic disease or fatal morbidity."
+        },
+        {
+          "src": "S3",
+          "quote": "Notably, atypical or severe HV may progress to EBV-associated systemic T-cell or natural killer (NK)-cell lymphoma after a chronic course."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition usually starts in early childhood, between the ages of 1 and 7, or around puberty, between 12 and 16.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In most cases, HV occurs in childhood with a bimodal distribution of early childhood (1–7 years old) and around or after puberty (12–16 years old)."
+        }
+      ],
+      "age": "1-7 years or 12-16 years",
+      "title": "Onset"
+    },
+    {
+      "text": "Classic HV often goes away by early adulthood, usually during the teenage years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Classic HV usually remits during adolescence and is not associated with systemic disease or fatal morbidity."
+        }
+      ],
+      "age": "Adolescence to early adulthood",
+      "title": "Resolution"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin is the main part of the body affected. People develop blisters and sores on sun-exposed areas, such as the face, neck, forearms, and hands. These heal with small, pock-like scars.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cutaneous lesions usually occur hours to days after sunlight exposure and are located mostly on the face, neck, forearms, and the dorsa of the hands."
+        },
+        {
+          "src": "S3",
+          "quote": "The papulovesicular lesions or bullae most often develop an erythematous base and are initially tense, followed by progressive necrosis that leads to healing with a varioliform scar."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The eyes can sometimes be affected, causing redness, irritation, or a reduced ability to see clearly.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Keratitis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Photophobia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Reduced visual acuity: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "In the more serious systemic form, the disease can affect internal organs, including the liver, spleen, and lymph nodes. This can cause fever and other symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Unlike classic HV, patients with atypical or severe HV may have skin lesions on sun-protected areas, and can present with systemic symptoms such as fever, lymphadenopathy, hepatosplenomegaly, anemia, and leukopenia, particularly late in the course of disease."
+        }
+      ],
+      "part": "Internal organs",
+      "name": "Internal organs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A doctor will take a detailed history and examine the skin. They may use phototesting to see how the skin reacts to different types of light. A skin biopsy can help confirm the diagnosis and rule out other conditions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the diagnosis of HV versus HVLPD relies greatly on a careful history, physical examination, and phototesting, whereas histopathologic examination and laboratory tests are helpful in ruling out other photodermatoses."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests may show a high level of Epstein-Barr virus DNA, but this does not predict how the disease will behave.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "a high EBV DNA load in blood might be a useful biomarker in the diagnostic work-up."
+        },
+        {
+          "src": "S3",
+          "quote": "there is no correlation between EBV DNA loads in PBMC or plasma and HV subtype or severity."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be mistaken for other skin reactions to sunlight, such as porphyrias or polymorphous light eruption. Checking porphyrin levels in the blood and urine can help rule out porphyrias.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The differential diagnosis for HV at this stage includes erythropoietic and hepatic porphyrias, which can be excluded by checking the level of porphyrins in the blood and urine, as well as phototoxic reactions, a vesiculobullous form of polymorphous light eruption, and actinic prurigo."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Hydroa vacciniforme can be mistaken for other conditions that cause skin reactions to sunlight, such as porphyrias, polymorphous light eruption, and actinic prurigo.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The differential diagnosis for HV at this stage includes erythropoietic and hepatic porphyrias, which can be excluded by checking the level of porphyrins in the blood and urine, as well as phototoxic reactions, a vesiculobullous form of polymorphous light eruption, and actinic prurigo."
+        }
+      ],
+      "name": "Porphyrias, polymorphous light eruption, actinic prurigo"
+    },
+    {
+      "text": "The more serious form that affects the whole body can be mistaken for other T-cell lymphomas. These include extranodal NK/T-cell lymphoma and subcutaneous panniculitis-like T-cell lymphoma.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The differential diagnosis includes extranodal NK/T-cell lymphoma, subcutaneous panniculitis-like T-cell lymphoma, and primary cutaneous gamma-delta T-cell lymphoma."
+        }
+      ],
+      "name": "Extranodal NK/T-cell lymphoma, subcutaneous panniculitis-like T-cell lymphoma"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Sun protection is the main treatment for classic HV. This means using broad-spectrum sunscreens with a high sun protection factor and staying out of the sun.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The therapeutic strategies consist of broad-spectrum sunscreens with a high sun protection factor and avoidance of sunlight exposure."
+        }
+      ],
+      "name": "Sun protection",
+      "use": "To prevent skin reactions in classic HV",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For the more serious systemic form, immunomodulatory agents are often recommended as first-line therapy. These can include antiviral agents, interferon, thalidomide, hydroxychloroquine, or intravenous immunoglobulin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "systemic therapy such as immunomodulatory agents is recommended as the first-line therapy for patients with atypical or severe HV."
+        },
+        {
+          "src": "S3",
+          "quote": "Several regimens, including phototherapy, immunomodulatory agents (antiviral agents, interferon, thalidomide, hydroxychloroquine, intravenous immunoglobulin, etc.), systemic corticosteroids, chemotherapy, and hematopoietic stem cell transplantation have been used with variable rates of success."
+        }
+      ],
+      "name": "Immunomodulatory agents",
+      "use": "To treat systemic HV",
+      "watch": "Responses are variable",
+      "standing": "In use"
+    },
+    {
+      "text": "Narrowband UVB phototherapy is sometimes used. This is usually three times a week for five weeks. However, psoralen-UVA photochemotherapy is not recommended for younger patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Regarding phototherapy, narrowband UVB (NBUVB) phototherapy three times weekly for five weeks is most often recommended, whereas psoralen-UVA (PUVA) photochemotherapy is not recommended for younger patients."
+        }
+      ],
+      "name": "Narrowband UVB phototherapy",
+      "use": "To treat skin lesions",
+      "watch": "PUVA is not recommended for younger patients",
+      "standing": "In use"
+    },
+    {
+      "text": "Hematopoietic stem cell transplantation may be considered for severe systemic disease or lymphoma. It has shown promising results in some cases, but standard treatment protocols have not been established.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Hematopoietic stem cell transplantation may be considered in patients with severe systemic disease or lymphoma."
+        },
+        {
+          "src": "S6",
+          "quote": "Early hematopoietic stem cell transplantation has shown promising results, but treatment indications and standard therapy have not been determined."
+        }
+      ],
+      "name": "Hematopoietic stem cell transplantation",
+      "use": "To treat severe systemic disease or lymphoma",
+      "watch": "Treatment indications and standard therapy have not been determined",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Hydroa vacciniforme is not considered to be inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "Reports on the genes involved in this condition are limited because it is rare.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Given the rare occurrence of HVLPDs, the reports regarding molecular and genetic features of these lesions are limited."
+        }
+      ],
+      "q": "Can it run in families?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with this condition may find it difficult to play outdoors. This can affect their quality of life.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Children cited life quality as being negatively impacted by an inability to play outdoors while adults noted QoL influences due to limitations on clothing choices."
+        }
+      ],
+      "title": "Outdoor activities"
+    },
+    {
+      "text": "The condition is seasonal and tends to be worse in the summer.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HV is seasonal and occurs typically in the summer."
+        }
+      ],
+      "title": "Seasonal variation"
+    },
+    {
+      "text": "The condition can have a psychosocial impact, particularly on young people.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Dermatologists should be aware of the psychosociologic impact of this disease, especially on young HV patients."
+        }
+      ],
+      "title": "Psychosocial impact"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the best first-line treatment for systemic HV?",
+      "a": {
+        "text": "Some sources say that medicines that change how the immune system works should be the first treatment for atypical or severe HV.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "systemic therapy such as immunomodulatory agents is recommended as the first-line therapy for patients with atypical or severe HV."
+          }
+        ]
+      },
+      "b": {
+        "text": "In a report of 41 cases of HVLPD, Liu and others suggested that most Chinese patients should have conservative treatment. They also said chemotherapy should not be the first treatment.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "In a report of 41 cases with HVLPD, Liu et al. suggested conservative treatment for most Chinese patients with HVLPD, and that chemotherapy should not be used as a first-line treatment."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of hydroa vacciniforme does my child have?",
+        "How will we know if the disease is becoming more serious?",
+        "What tests do we need to do to monitor the condition?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the best ways to protect my child from the sun?",
+        "What treatments are available if the condition does not settle down?",
+        "What are the side effects of the treatments you are recommending?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "How can we help my child stay active and social?",
+        "What should we do if my child has a bad reaction to the sun?",
+        "Who can we talk to for emotional support?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanism by which ultraviolet light causes the skin reaction in this condition is not fully understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, the mechanism and the chromophore resulting in UV-induced damage in HV are unclear and need further investigation."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known which people with the condition will develop the more serious systemic form and which will not.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "because of the inability to predict which patients will behave in an indolent fashion versus those patients who will develop overt lymphoma"
+        }
+      ]
+    },
+    {
+      "text": "More research is needed to understand the genetic factors that may influence the disease and to identify potential targets for new treatments.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Molecular testing of HV and HVLPD is needed to identify biomarkers helpful in predicting clinical behavior, monitoring disease activity, and for identifying potential targets for drug development"
+        }
+      ]
+    }
+  ]
+}

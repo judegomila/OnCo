@@ -1,0 +1,498 @@
+{
+  "orpha": "97339",
+  "slug": "dural-sinus-malformation-with-arteriovenous-shunt",
+  "name": "Dural sinus malformation with arteriovenous shunt",
+  "synonyms": [
+    "Cranial dural arteriovenous fistula",
+    "Dural sinus malformation with arteriovenous fistulae"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:97339",
+      "url": "https://www.orpha.net/en/disease/detail/97339",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Baharvahdat 2020: Updates in the management of cranial dural arteriovenous fistula",
+      "url": "https://doi.org/10.1136/svn-2019-000269",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Liu 2012: Dural sinus malformation with arteriovenous fistulae in a newborn: positive outcome following endovascular management",
+      "url": "https://doi.org/10.1016/j.jcma.2011.10.007",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Velz 2020: The Challenging Clinical Management of Patients with Cranial Dural Arteriovenous Fistula and Secondary Parkinson's Syndrome: Pathophysiology and Treatment Options",
+      "url": "https://doi.org/10.1159/000510597",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Beyaz 2021: Management of Patients with Cranial Dural Arteriovenous Fistula and Secondary Parkinson's Syndrome: Comment",
+      "url": "https://doi.org/10.1159/000515629",
+      "kind": "guideline"
+    }
+  },
+  "tldr": {
+    "text": "Dural sinus malformation with arteriovenous shunt is an extremely rare congenital cerebrovascular malformation associated with a dural arteriovenous fistula and a large dural lake. The fistula can disrupt normal venous drainage, producing symptoms such as headaches and visual changes.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Dural sinus malformation (DSM) is an extremely rare and congenital cerebrovascular malformation that is associated with dural arteriovenous fistula and a large dural lake, which may mimic the clinical malformations of an infantile dural arteriovenous shunt or the vein of Galen."
+      },
+      {
+        "src": "S2",
+        "quote": "The location of the fistula and its subsequent disruption of normal venous drainage can cause changes in flow dynamics to produce symptoms. Presenting symptoms are variable depending on the location of the fistula and can include pulsatile tinnitus, bruit, headaches, visual changes, alterations in mental status, seizure, myelopathy, cranial nerve palsies and motor or sensory deficits."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Dural sinus malformation (DSM) is an extremely rare congenital cerebrovascular malformation associated with a dural arteriovenous fistula and a large dural lake. It is distinct from acquired dural arteriovenous fistulas (dAVFs), which are thought to develop after trauma, surgery, or venous thrombosis. DSM can mimic other infantile vascular malformations such as the vein of Galen malformation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dural sinus malformation (DSM) is an extremely rare and congenital cerebrovascular malformation that is associated with dural arteriovenous fistula and a large dural lake, which may mimic the clinical malformations of an infantile dural arteriovenous shunt or the vein of Galen."
+        },
+        {
+          "src": "S2",
+          "quote": "The aetiology of the dAVF is unclear in many instances; however, they are thought to be acquired after trauma, surgery, venous stenosis or sinus thrombosis."
+        }
+      ]
+    },
+    {
+      "text": "Common signs include hydrocephalus, abnormal thrombosis, pulsatile tinnitus, and central nervous system cysts. Less common presentations include intracranial hemorrhage and stroke. The condition can present from the antenatal period through infancy and the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Hydrocephalus: Frequent (79-30%). Abnormal thrombosis: Frequent (79-30%). Arteriovenous fistula: Frequent (79-30%). Pulsatile tinnitus: Frequent (79-30%). Central nervous system cyst: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Stroke: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebral hemorrhage: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Subarachnoid hemorrhage: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intracranial hemorrhage: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is typically confirmed using dedicated vascular imaging. While CT and MRI may show indirect signs such as venous hypertension or abnormal vascular enhancement, they are often unremarkable. Cerebral digital subtraction angiography (DSA) is the gold standard for detecting and characterising the fistula, requiring a full assessment of the internal carotid, external carotid, and vertebral arteries.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For diagnosis, CT and MRI are usually unremarkable in dAVF. CT scan is often useful for determining haemorrhage or oedema if present. MRI may also show indirect signs of venous hypertension or CVR, such as pial vein engorgement, dilated venous pouch or abnormal vascular enhancement."
+        },
+        {
+          "src": "S2",
+          "quote": "Cerebral digital subtraction angiography (DSA) is the gold standard imaging modality to detect and best characterise dAVF. A full DSA, including internal carotid arteries (ICA), external carotid arteries (ECA) and both vertebral arteries, is usually required to assess dAVF."
+        }
+      ]
+    },
+    {
+      "text": "Early diagnosis and treatment are crucial to avoid irreversible brain injuries or heart failure. Endovascular treatment is often the first-line approach. In cases where endovascular approaches are impossible or unsuccessful, surgery or stereotactic radiosurgery may be used.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Early diagnosis and treatment of DSM is crucial in order to avoid irreversible brain injuries or heart failure."
+        },
+        {
+          "src": "S2",
+          "quote": "Endovascular treatment is often the first line of treatment for dAVF. Both transarterial and transvenous approaches are used to cure dAVF. The selection of treatment approach depends on the angioarchitecture of the dAVF, the location, the direction of venous flow."
+        },
+        {
+          "src": "S2",
+          "quote": "Surgery and, to a lesser extent, stereotactic radiosurgery are used when endovascular approaches are impossible or unsuccessful."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "It is an extremely rare congenital condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dural sinus malformation (DSM) is an extremely rare and congenital cerebrovascular malformation that is associated with dural arteriovenous fistula and a large dural lake"
+        }
+      ],
+      "value": "Extremely rare"
+    },
+    {
+      "text": "Hydrocephalus is a frequent sign, occurring in 30% to 79% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hydrocephalus: Frequent (79-30%)."
+        }
+      ],
+      "value": "30-79%"
+    },
+    {
+      "text": "The condition can be detected before birth or in early infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ],
+      "value": "Antenatal to Neonatal"
+    },
+    {
+      "text": "It can mimic other infantile vascular malformations like the vein of Galen.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "which may mimic the clinical malformations of an infantile dural arteriovenous shunt or the vein of Galen."
+        }
+      ],
+      "value": "Vein of Galen"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Abnormal connections form between the arterial and venous systems within the dura.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dural arteriovenous fistulas (dAVF), also referred to as dural arteriovenous malformations (AVM), are abnormal shunts between the arterial and venous systems located within the dura."
+        }
+      ]
+    },
+    {
+      "text": "These shunts disrupt normal venous drainage, causing changes in flow dynamics that produce symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The location of the fistula and its subsequent disruption of normal venous drainage can cause changes in flow dynamics to produce symptoms."
+        }
+      ]
+    },
+    {
+      "text": "Fistulas that drain into the veins around the brain have the greatest chance of getting worse quickly. They can cause brain swelling from blocked veins, small bleeds, or large bleeds.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "cDAVF with leptomeningeal venous drainage (LVD), also called cortical venous reflux, carries the highest risk of an aggressive clinical course and may present with venous congestion-related parenchymal edema, microbleeds, or massive hemorrhages"
+        }
+      ]
+    },
+    {
+      "text": "Symptoms such as headaches, vision changes, or neurological deficits appear depending on the location of the fistula.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Presenting symptoms are variable depending on the location of the fistula and can include pulsatile tinnitus, bruit, headaches, visual changes, alterations in mental status, seizure, myelopathy, cranial nerve palsies and motor or sensory deficits."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can be present before birth (antenatal) and can begin in the neonatal period or early infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ],
+      "age": "Antenatal to Infancy",
+      "title": "Age of onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The malformation is located within the dura. It is associated with hydrocephalus, cerebral edema, and cerebral hemorrhage.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dural arteriovenous fistulas (dAVF), also referred to as dural arteriovenous malformations (AVM), are abnormal shunts between the arterial and venous systems located within the dura."
+        },
+        {
+          "src": "S1",
+          "quote": "Hydrocephalus: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebral edema: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebral hemorrhage: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and dura",
+      "name": "Brain and dura"
+    },
+    {
+      "text": "The eyes can be affected, with symptoms including proptosis (bulging eyes), glaucoma, and visual loss.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Glaucoma: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Proptosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Visual loss: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The face and ears may show abnormal vein morphology or ear pain.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal facial vein morphology: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ear pain: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Face and ears",
+      "name": "Face and ears"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "CT and MRI scans are often normal. They may show signs of high pressure in the veins or bleeding. Special blood vessel scans, such as CT angiography or MR angiography, can show uneven sinuses and swollen vessels.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For diagnosis, CT and MRI are usually unremarkable in dAVF. CT scan is often useful for determining haemorrhage or oedema if present. MRI may also show indirect signs of venous hypertension or CVR, such as pial vein engorgement, dilated venous pouch or abnormal vascular enhancement."
+        },
+        {
+          "src": "S2",
+          "quote": "Brain CT angiography (CTA)/CT venography or MR angiography (MRA)/MR venography can demonstrate asymmetric sinus, engorged arterial or venous vessels and enhanced transosseous vessels."
+        }
+      ]
+    },
+    {
+      "text": "Cerebral digital subtraction angiography is the best test for diagnosis. A normal CT angiography or MR angiography does not rule out the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cerebral digital subtraction angiography (DSA) is the gold standard imaging modality to detect and best characterise dAVF."
+        },
+        {
+          "src": "S2",
+          "quote": "Negative brain CTA or MRA does not completely exclude the diagnosis of dAVF."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "DSM may look like the clinical problems of an infantile dural arteriovenous shunt or the vein of Galen.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "which may mimic the clinical malformations of an infantile dural arteriovenous shunt or the vein of Galen."
+        }
+      ],
+      "name": "Vein of Galen malformation"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Endovascular treatment is often the first line of treatment. It involves embolisation of the fistulous connection and its venous components.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Endovascular treatment is often the first line of treatment for dAVF. Both transarterial and transvenous approaches are used to cure dAVF."
+        },
+        {
+          "src": "S2",
+          "quote": "The mainstay for endovascular treatment involves embolisation of the fistulous connection and its venous components while preventing adverse effects."
+        },
+        {
+          "src": "S2",
+          "quote": "Inappropriate embolisation of the fistulous connection and venous portions could cause sudden changes in the flow dynamics and potentially worsen cortical venous flow."
+        }
+      ],
+      "name": "Endovascular embolisation",
+      "use": "To cure the fistula",
+      "watch": "Inappropriate embolisation could cause sudden changes in flow dynamics and potentially worsen cortical venous flow.",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery is used when endovascular approaches are impossible or unsuccessful. For transverse-sigmoid sinus fistulas, it involves isolating and coagulating dural arterial feeders and arterialised cortical veins.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surgery and, to a lesser extent, stereotactic radiosurgery are used when endovascular approaches are impossible or unsuccessful."
+        },
+        {
+          "src": "S2",
+          "quote": "For dAVF of the transverse-sigmoid sinus, surgery involves a wide exposure and skeletonisation of the involved sinus by isolation and coagulation of dural arterial feeders and arterialised cortical veins."
+        },
+        {
+          "src": "S2",
+          "quote": "Long-term morbidity and mortality of dAVF surgery are reported to be as high as 13%."
+        }
+      ],
+      "name": "Surgery",
+      "use": "When endovascular approaches fail",
+      "watch": "Long-term morbidity and mortality of dAVF surgery are reported to be as high as 13%.",
+      "standing": "In use"
+    },
+    {
+      "text": "Stereotactic radiosurgery is a last salvage option. It can take many months to work, and the risk of haemorrhage remains during this latent period.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Stereotactic radiosurgery (SRS) is usually reserved as a last salvage option for treatment of dAVF."
+        },
+        {
+          "src": "S2",
+          "quote": "As with SRS for treatment of cerebral AVMs, obliteration of a dAVF could take many months, and during this latent period the risk of haemorrhage remains."
+        }
+      ],
+      "name": "Stereotactic radiosurgery",
+      "use": "Salvage option",
+      "watch": "Risk of haemorrhage remains during the latent period of many months.",
+      "standing": "In use"
+    },
+    {
+      "text": "Compression therapy is sometimes used as an adjunct for benign dAVFs without cortical venous reflux. It involves compressing the carotid or occipital artery three times a day.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Because of the benign nature, dAVFs without CVR (grades I and II) are often managed conservatively."
+        },
+        {
+          "src": "S2",
+          "quote": "Compression therapy is sometimes used as adjunct treatment for dAVF without CVR. Compression of ipsilateral carotid artery or occipital artery is performed by contralateral hand three times a day."
+        },
+        {
+          "src": "S2",
+          "quote": "Depending on the location and extent of the dAVF, this management was reported to cure dAVFs in 20%–30% of cases."
+        }
+      ],
+      "name": "Compression therapy",
+      "use": "Adjunct for benign dAVFs",
+      "watch": "Reported to cure dAVFs in 20%, 30% of cases.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Dural sinus malformation is present from birth. Acquired dural arteriovenous fistulas are thought to follow injury, surgery, or a blood clot in a vein.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dural sinus malformation (DSM) is an extremely rare and congenital cerebrovascular malformation"
+        },
+        {
+          "src": "S2",
+          "quote": "The aetiology of the dAVF is unclear in many instances; however, they are thought to be acquired after trauma, surgery, venous stenosis or sinus thrombosis."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition is associated with developmental delay and language impairment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Moderate global developmental delay: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Mild global developmental delay: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Language impairment: Occasional (29-5%)."
+        }
+      ],
+      "title": "Development and learning"
+    },
+    {
+      "text": "Mental deterioration and dementia are rare but possible outcomes of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dementia: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Mental deterioration: Occasional (29-5%)."
+        }
+      ],
+      "title": "Cognitive health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What type of dural arteriovenous fistula does my child have?",
+        "What is the pattern of venous drainage?",
+        "What are the risks of haemorrhage for this specific type?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Is endovascular treatment the best option for my child?",
+        "What are the risks of the proposed procedure?",
+        "How will we know if the treatment was successful?"
+      ]
+    },
+    {
+      "when": "Follow-up",
+      "qs": [
+        "How often will my child need imaging scans?",
+        "What symptoms should we watch for at home?",
+        "What are the long-term effects of the treatment?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The point prevalence of the condition worldwide is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "The aetiology of dAVF is unclear in many instances.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The aetiology of the dAVF is unclear in many instances"
+        }
+      ]
+    }
+  ]
+}

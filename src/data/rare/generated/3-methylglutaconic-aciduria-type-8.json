@@ -1,0 +1,249 @@
+{
+  "orpha": "505208",
+  "slug": "3-methylglutaconic-aciduria-type-8",
+  "name": "3-methylglutaconic aciduria type 8",
+  "synonyms": [
+    "MGA8"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:505208",
+      "url": "https://www.orpha.net/en/disease/detail/505208",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Jones 2021: Inborn errors of metabolism associated with 3-methylglutaconic aciduria",
+      "url": "https://doi.org/10.1016/j.cca.2021.08.016",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Sreedhara 2020: 3-Methylglutaconic aciduria type VIII in an Indian neonate",
+      "url": "https://doi.org/10.1002/bdr2.1717",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "3-methylglutaconic aciduria type 8 is a rare inherited condition. It starts in the neonatal period and can cause brain and muscle problems.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "3-methylglutaconic aciduria type 8. ORPHA:505208. Also called: MGA8.\nGenes: HTRA2.\nAge of onset: Neonatal.\nInheritance: Autosomal recessive.\nHow common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+      },
+      {
+        "src": "S5",
+        "quote": "We report a late preterm neonate who presented with depressed sensorium, cranial nerve abnormalities, mixed hypertonia and hypotonia, and respiratory failure."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "3-methylglutaconic aciduria type 8 (MGA8) is an extremely rare inherited disorder caused by changes in the HTRA2 gene. It is passed from parents to children in an autosomal recessive pattern, meaning a child needs to inherit two copies of the changed gene to be affected. The condition is so rare that fewer than one in a million families worldwide are known to have it.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "3-methylglutaconic aciduria type 8. orpha:505208. also called: mga8. genes: htra2. age of onset: neonatal. inheritance: autosomal recessive. how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "In a reported case from India, a late preterm baby showed signs of brain involvement, including reduced awareness, abnormal muscle tone, and breathing difficulties. The baby also had low white blood cell counts and high levels of lactate in the blood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We report a late preterm neonate who presented with depressed sensorium, cranial nerve abnormalities, mixed hypertonia and hypotonia, and respiratory failure. Neuroimaging and electrophysiological studies were normal. She had neutropenia and elevated lactates in blood."
+        }
+      ]
+    },
+    {
+      "text": "In the reported case, whole-exome sequencing found a homozygous, likely pathogenic missense mutation in exon 2 of the HTRA2 gene. Both parents were found to be carriers of the same mutation. Urine tests showed a borderline elevation of 3-methylglutaconic acid.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Diagnosis of 3-methylglutaconic aciduria (3MGA) type VIII was suggested by whole-exome sequencing, which revealed a homozygous, likely pathogenic, missense mutation in Exon 2 of HTRA2 gene (chr2.74757898A>C). Her parents were found to be carriers of the same mutation."
+        },
+        {
+          "src": "S5",
+          "quote": "Semi-quantitative analysis of urine showed borderline elevation of 3-methylglutaconic acid."
+        }
+      ]
+    },
+    {
+      "text": "3-methylglutaconic aciduria is a group of conditions where a chemical called 3-methylglutaconic acid builds up in the urine. This can happen when the body's energy production in cells is impaired. Type 8 is one of several types, and it is linked to the HTRA2 gene. The condition is part of a broader group of metabolic disorders that affect how the body processes energy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A growing number of inborn errors of metabolism (IEM) associated with compromised mitochondrial energy metabolism manifest an unusual phenotypic feature: 3-methylglutaconic (3MGC) aciduria."
+        },
+        {
+          "src": "S1",
+          "quote": "3-methylglutaconic aciduria type 8. ORPHA:505208. Also called: MGA8.\nGenes: HTRA2."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The condition is caused by changes in the HTRA2 gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: HTRA2."
+        }
+      ],
+      "value": "HTRA2 gene"
+    },
+    {
+      "text": "It is passed from parents to children in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Symptoms start in the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "age of onset: neonatal."
+        }
+      ],
+      "value": "Neonatal onset"
+    },
+    {
+      "text": "Fewer than one in a million families worldwide are known to have it.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "When energy production is disrupted, a chemical called 3-methylglutaconic acid builds up in the body.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A growing number of inborn errors of metabolism (IEM) associated with compromised mitochondrial energy metabolism manifest an unusual phenotypic feature: 3-methylglutaconic (3MGC) aciduria."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms begin in the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "age of onset: neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Neonatal period"
+    }
+  ],
+  "body": [
+    {
+      "text": "In the reported case, the baby had a mix of tight and loose muscle tone.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We report a late preterm neonate who presented with depressed sensorium, cranial nerve abnormalities, mixed hypertonia and hypotonia, and respiratory failure."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "In the reported case, the baby had breathing problems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We report a late preterm neonate who presented with depressed sensorium, cranial nerve abnormalities, mixed hypertonia and hypotonia, and respiratory failure."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "In the reported case, whole-exome sequencing found a change in the HTRA2 gene.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Diagnosis of 3-methylglutaconic aciduria (3MGA) type VIII was suggested by whole-exome sequencing, which revealed a homozygous, likely pathogenic, missense mutation in Exon 2 of HTRA2 gene (chr2.74757898A>C)."
+        }
+      ]
+    },
+    {
+      "text": "Urine tests may show a borderline elevation of 3-methylglutaconic acid.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Semi-quantitative analysis of urine showed borderline elevation of 3-methylglutaconic acid."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests may show high levels of lactate.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "She had neutropenia and elevated lactates in blood."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "What are the early signs we should watch for at home?",
+        "Who should we contact if we are worried about our baby's symptoms?"
+      ]
+    },
+    {
+      "when": "When planning care",
+      "qs": [
+        "What kind of support services are available for our family?",
+        "How often will we need to see a specialist?",
+        "What can we expect in terms of our baby's development?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the chances of this happening again in our family?",
+        "Are there any genetic tests we can have for other family members?",
+        "What research is being done on this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There are very few cases reported.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We report the first case of 3MGA type VIII from our region with a review of already reported 11 cases."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,473 @@
+{
+  "orpha": "281",
+  "slug": "monosomy-5p-syndrome",
+  "name": "Monosomy 5p syndrome",
+  "synonyms": [
+    "Cri du chat syndrome",
+    "Deletion 5p"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:281",
+      "url": "https://www.orpha.net/en/disease/detail/281",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Liverani 2019: Children and adults affected by Cri du Chat syndrome: Care's recommendations",
+      "url": "https://doi.org/10.4081/pr.2019.7839",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Mavridou 2025: The Successful Anesthetic Management of an Adult With Cri-du-Chat Syndrome by Using Personalized Behavioral Strategies: A Case Report",
+      "url": "https://doi.org/10.7759/cureus.91969",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Corcuera-Flores 2016: A systematic review of the oral and craniofacial manifestations of cri du chat syndrome",
+      "url": "https://doi.org/10.1002/ca.22654",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Papadopoulou 2024: Enhancing Communication and Swallowing Skills in Children with Cri Du Chat Syndrome: A Comprehensive Speech Therapy Guide",
+      "url": "https://doi.org/10.3390/children11121526",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Mainardi 2006: The natural history of Cri du Chat Syndrome. A report from the Italian Register",
+      "url": "https://doi.org/10.1016/j.ejmg.2005.12.004",
+      "kind": "study"
+    },
+    "S9": {
+      "label": "Kodra 2020: Social Economic Costs, Health-Related Quality of Life and Disability in Patients with Cri Du Chat Syndrome",
+      "url": "https://doi.org/10.3390/ijerph17165951",
+      "kind": "study"
+    },
+    "S11": {
+      "label": "Cistaro 2020: 18 F-FDG PET Identifies Altered Brain Metabolism in Patients with Cri du Chat Syndrome",
+      "url": "https://doi.org/10.2967/jnumed.119.236893",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Monosomy 5p syndrome, also called Cri du chat syndrome, is a rare genetic condition caused by a missing piece of the short arm of chromosome 5. It affects the body's development, leading to a high-pitched voice, facial features, and severe intellectual disability.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Monosomy 5p syndrome. ORPHA:281. Also called: Cri du chat syndrome; Deletion 5p."
+      },
+      {
+        "src": "S5",
+        "quote": "Cri-du-Chat syndrome (CDCS) is a rare genetic disorder caused by a partial deletion of the short arm of chromosome 5, and it is characterized by craniofacial dysmorphism, severe intellectual disability, and behavioral challenges."
+      },
+      {
+        "src": "S1",
+        "quote": "Abnormally high-pitched voice: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cri du chat syndrome, also known as monosomy 5p syndrome, is a rare chromosomal condition. It happens when a part of the short arm of chromosome 5 is missing. This is one of the most common autosomal chromosomal syndromes in humans. The estimated incidence is 1 in 15,000 to 1 in 50,000 live-born infants.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Monosomy 5p syndrome. ORPHA:281. Also called: Cri du chat syndrome; Deletion 5p."
+        },
+        {
+          "src": "S9",
+          "quote": "Cri du Chat syndrome (CdC) is a rare disease caused by the deletion on the short arm of the chromosome 5, with an incidence of 1:15,000 to 1:50,000 live-born infants."
+        },
+        {
+          "src": "S6",
+          "quote": "Cri du chat syndrome is an autosomal disorder. Because it affects few people in the population it is considered a rare disease, yet it is one of the most common autosomal chromosomal syndromes in humans."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by a distinctive cat-like cry, which is one of the most typical signs. Other common features include a round face and a high-pitched voice. Most children are diagnosed within the first year of life, though some are not diagnosed until much later.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Our data confirm that the cat-like cry and peculiar timbre of voice are the most typical signs of the syndrome, not only at birth but also later and these are the only signs which might suggest the diagnosis in patients with small deletions and mild clinical picture."
+        },
+        {
+          "src": "S8",
+          "quote": "The diagnosis was made in the first month of life in 42% and within first year in 82% of cases."
+        },
+        {
+          "src": "S1",
+          "quote": "Round face: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Children with this condition often experience delays in development, including speech, motor skills, and learning. They may also have difficulty swallowing, and respiratory infections are frequent in the early years.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It causes severe difficulty with swallowing, speech, motor skills, and cognitive deficiencies."
+        },
+        {
+          "src": "S8",
+          "quote": "Sucking and feeding difficulties and respiratory infections are frequent in the first months or years of life."
+        }
+      ]
+    },
+    {
+      "text": "The severity of the condition can vary widely from person to person. Some individuals have a milder form, while others have more significant health and developmental challenges. This variability is linked to the size and type of the chromosome deletion.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Psychomotor development is delayed in all patients but there is a variability related to deletion size and type as well as other genetic and environmental factors."
+        },
+        {
+          "src": "S11",
+          "quote": "this study revealed different patterns of brain glucose metabolism in patients with the severe and mild phenotypes, compared with control subjects."
+        }
+      ]
+    },
+    {
+      "text": "Lifelong follow-up and rehabilitation are recommended, as improvements can be seen even in older ages. Early multidisciplinary approaches are key to maximizing the benefits of speech and language therapy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Follow up and rehabilitation should continue lifelong as some improvements can be obtained also in older ages and not to lose acquired skills."
+        },
+        {
+          "src": "S7",
+          "quote": "Early multidisciplinary approaches and tailored therapeutic strategies are key to maximizing the benefits of SLT."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "A distinctive cat-like cry is a hallmark of the condition, often present from birth.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Our data confirm that the cat-like cry and peculiar timbre of voice are the most typical signs of the syndrome, not only at birth but also later and these are the only signs which might suggest the diagnosis in patients with small deletions and mild clinical picture."
+        }
+      ],
+      "value": "Cat-like cry"
+    },
+    {
+      "text": "Most children are diagnosed within the first year of life.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The diagnosis was made in the first month of life in 42% and within first year in 82% of cases."
+        }
+      ],
+      "value": "82% within first year"
+    },
+    {
+      "text": "The condition is caused by a missing piece of chromosome 5.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cri-du-Chat syndrome (CDCS) is a rare genetic disorder caused by a partial deletion of the short arm of chromosome 5, and it is characterized by craniofacial dysmorphism, severe intellectual disability, and behavioral challenges."
+        }
+      ],
+      "value": "Chromosome 5 deletion"
+    },
+    {
+      "text": "Speech and language therapy can help improve communication and swallowing.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The findings demonstrate that speech and language therapy (SLT) significantly enhances speech clarity, articulation, and oral-motor coordination."
+        }
+      ],
+      "value": "Speech therapy"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A piece of chromosome 5 is missing.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cri-du-Chat syndrome (CDCS) is a rare genetic disorder caused by a partial deletion of the short arm of chromosome 5, and it is characterized by craniofacial dysmorphism, severe intellectual disability, and behavioral challenges."
+        }
+      ]
+    },
+    {
+      "text": "This missing piece affects how the body and brain develop.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It causes severe difficulty with swallowing, speech, motor skills, and cognitive deficiencies."
+        }
+      ]
+    },
+    {
+      "text": "This leads to an abnormally high-pitched voice.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormally high-pitched voice: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Psychomotor development is delayed in all patients.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Psychomotor development is delayed in all patients but there is a variability related to deletion size and type as well as other genetic and environmental factors."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present before birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "In the first months of life, sucking and feeding difficulties are common.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Sucking and feeding difficulties and respiratory infections are frequent in the first months or years of life."
+        }
+      ],
+      "age": "First months",
+      "title": "Infancy"
+    },
+    {
+      "text": "As the child grows, psychomotor development is delayed.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Psychomotor development is delayed in all patients but there is a variability related to deletion size and type as well as other genetic and environmental factors."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The face has a round shape.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Round face: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Facial features"
+    },
+    {
+      "text": "The brain and nervous system are affected, leading to delays in learning and movement.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It causes severe difficulty with swallowing, speech, motor skills, and cognitive deficiencies."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Developmental delays"
+    },
+    {
+      "text": "The airways can be small.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Cri du Chat syndrome entails pathognomonic characteristics in the craniofacial area (epicanthus, short philtrum, and wide nasal bridge), the oral area (mandibular retrognathism and anterior open bite) and the cranial region (alterations at the cranial base angle and a small upper airway)."
+        }
+      ],
+      "part": "Airways",
+      "name": "Breathing and swallowing"
+    },
+    {
+      "text": "The bones can be affected, leading to a curved spine.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Bones and muscles",
+      "name": "Spine and muscles"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A plan for tests, blood tests and scans should be done at different ages for people with CdC.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A proposal for clinical, laboratory and imaging work up should be performed at various ages in CdC patients."
+        }
+      ],
+      "organ": "General health",
+      "test": "Clinical, laboratory and imaging work up",
+      "who": "Children and adults",
+      "start": "At various ages",
+      "repeat": "Lifelong"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Our data show that the cat-like cry and unusual voice are the most common signs of the condition. These signs can appear at birth and later. They may be the only signs that point to the diagnosis in people with small gene changes and mild symptoms.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Our data confirm that the cat-like cry and peculiar timbre of voice are the most typical signs of the syndrome, not only at birth but also later and these are the only signs which might suggest the diagnosis in patients with small deletions and mild clinical picture."
+        }
+      ]
+    },
+    {
+      "text": "Patients can be diagnosed by standard cytogenetic methods, and the specific deletion can be characterised by molecular-cytogenetic investigation.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Two hundred twenty patients were diagnosed by standard cytogenetic methods and 112 of these were also characterised by molecular-cytogenetic investigation (FISH)."
+        }
+      ]
+    },
+    {
+      "text": "Some people are not diagnosed until later in life, with ages ranging from 13 months to 47 years.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The remaining 18% were diagnosed at an age ranging from 13 months to 47 years."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Speech and language therapy can help improve communication and swallowing.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The findings demonstrate that speech and language therapy (SLT) significantly enhances speech clarity, articulation, and oral-motor coordination."
+        }
+      ],
+      "name": "Speech and language therapy",
+      "use": "To improve communication and swallowing",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Rehabilitation and educational interventions can help with development and learning.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "However, the results showed an improvement in the acquisition of the development skills and progress in social introduction which should encourage caregivers and parents to work together in carrying out the rehabilitative and educational interventions."
+        }
+      ],
+      "name": "Rehabilitation and educational interventions",
+      "use": "To support development and learning",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance of the condition is not applicable or unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable, Unknown."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "The inheritance of the condition is not applicable or unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable, Unknown."
+        }
+      ],
+      "q": "What are the chances of having another child with the condition?"
+    }
+  ],
+  "living": [
+    {
+      "text": "All patients need a carer, and the principal caregiver is commonly an informal carer or a family member.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "All patients need a carer and the principal caregiver is commonly informal carer or a family member (93%)."
+        }
+      ],
+      "title": "Daily support"
+    },
+    {
+      "text": "Augmentative communication systems can help bridge gaps in nonverbal communication and foster improved social interaction.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Augmentative communication systems effectively bridge gaps in nonverbal communication, fostering improved social interaction."
+        }
+      ],
+      "title": "Communication"
+    },
+    {
+      "text": "The condition can have a significant impact on quality of life and daily activities.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The most important compromised areas of QoL are usual activities and self-care."
+        }
+      ],
+      "title": "Quality of life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What does the chromosome test show, and how big is the deletion?",
+        "What kind of support and therapy will my child need?",
+        "How often will we need to see the doctor for check-ups?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How is my child's therapy going, and what are the next steps?",
+        "Are there any new treatments or therapies we should know about?",
+        "How can we help my child at home?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What can we expect as my child grows older?",
+        "What kind of support will my child need as an adult?",
+        "How can we prepare for the future?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "More research is needed to look at long-term effects and to create therapies that can be adapted to different cultures and technologies.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Further research is needed to evaluate long-term effects and develop cultural and technologically adaptable therapies."
+        }
+      ]
+    }
+  ]
+}

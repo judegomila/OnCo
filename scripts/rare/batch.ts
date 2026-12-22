@@ -22,6 +22,7 @@
 import { spawn } from "node:child_process";
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { writeGeneratedIndex } from "./list";
 
 const ROOT = process.cwd();
 const STATE = join(ROOT, ".cache", "rare", "batch.json");
@@ -69,6 +70,7 @@ const margin = () => Math.max(5, ...Object.values(state).map((d) => d.spent));
 
 /** The list of pages the site shows: every JSON file the pipeline has written. */
 function writeIndex() {
+  if (!BOXED) return writeGeneratedIndex(GEN);
   const files = readdirSync(GEN).filter((f) => f.endsWith(".json")).sort();
   const name = (f: string) => f.replace(/\.json$/, "").replace(/-(\w)/g, (_, c: string) => c.toUpperCase()).replace(/^(\d)/, "_$1");
   writeFileSync(join(GEN, "index.ts"), [

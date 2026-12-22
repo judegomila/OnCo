@@ -1,0 +1,485 @@
+{
+  "orpha": "35173",
+  "slug": "x-linked-dominant-chondrodysplasia-punctata",
+  "name": "X-linked dominant chondrodysplasia punctata",
+  "synonyms": [
+    "CDPX2",
+    "CDPXD",
+    "CPXD",
+    "Chondrodystrophia calcificans congenita",
+    "Conradi-Hünermann-Happle syndrome",
+    "X-linked chondrodysplasia punctata type 2"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:35173",
+      "url": "https://www.orpha.net/en/disease/detail/35173",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Hatia 2024: Chondrodysplasia Punctata: Early Diagnosis and Multidisciplinary Management of Conradi-Hünermann-Happle Syndrome (CDPX2)",
+      "url": "https://doi.org/10.7759/cureus.75605",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Sato 1996: X-linked dominant chondrodysplasia punctata with decreased dihydroxyacetone phosphate acyltransferase activity",
+      "url": "https://doi.org/10.1159/000246308",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "X-linked dominant chondrodysplasia punctata is a rare genetic condition that affects bone development. It is caused by a change in the EBP gene and usually affects girls, as it is often not compatible with life in boys.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "This mutation is generally lethal in males, with an estimated 95% of patients being female."
+      },
+      {
+        "src": "S2",
+        "quote": "A change in the gene for \"emopamil-binding protein\" (EBP), which produces EBP, also known as the 3-beta-hydroxysteroid-Delta(8),Delta(7)-isomerase, causes this X-linked dominant disorder."
+      },
+      {
+        "src": "S2",
+        "quote": "People with chondrodysplasia punctata (CP) have a rare type of skeletal dysplasia identified by punctate calcifications in areas of endochondral ossification."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "X-linked dominant chondrodysplasia punctata (CDPX2), also known as Conradi-Hünermann-Happle syndrome, is the most common form of chondrodysplasia punctata. It is a rare skeletal dysplasia characterized by punctate calcifications in areas of endochondral ossification. The condition is caused by a loss-of-function variant in the EBP gene, which encodes an enzyme critical for cholesterol biosynthesis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Conradi-Hünermann-Happle syndrome is the most common form of punctate chondrodysplasia."
+        },
+        {
+          "src": "S2",
+          "quote": "People with chondrodysplasia punctata (CP) have a rare type of skeletal dysplasia identified by punctate calcifications in areas of endochondral ossification."
+        },
+        {
+          "src": "S2",
+          "quote": "Genetic analysis revealed a heterozygous LoF variant in the EBP gene (MIM#302960 {Mendelian Inheritance in Man}, ORPHA:35173 {Orphanet identifier}), which encodes 3-beta-hydroxysteroid-Delta(8),Delta(7)-isomerase, an enzyme critical for cholesterol biosynthesis."
+        }
+      ]
+    },
+    {
+      "text": "The condition shows significant clinical variability, ranging from very mild forms where symptoms are subtle to more severe presentations. Because of this variability, many individuals may remain undiagnosed or be misdiagnosed. The severity of symptoms can depend on the specific genetic mutation, the expression of the mutated gene, and other genetic factors.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CP exhibits significant clinical variability, including very mild forms where the phenotypic manifestations are subtle and may only become apparent in adulthood."
+        },
+        {
+          "src": "S2",
+          "quote": "Due to subtle symptoms, many individuals remain undiagnosed or are misdiagnosed as the clinical features may not be distinctive enough."
+        },
+        {
+          "src": "S2",
+          "quote": "The severity of clinical manifestations varies based on factors such as the specific genetic mutation, the allelic expression of the mutated gene, and the individual's overall genetic background, including potential modifier genes."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be made prenatally through ultrasound, which may detect skeletal asymmetries, growth delay, and polyhydramnios, or through molecular prenatal diagnosis using chorionic villus sampling or amniocentesis. After birth, diagnosis is supported by clinical and radiological findings, and confirmed by biochemical tests showing elevated levels of 8(9)-cholestenol and 8-dehydrocholesterol, or by genetic testing for EBP mutations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ultrasound enables the prenatal diagnosis of this pathology by detecting skeletal asymmetries, growth delay, and polyhydramnios."
+        },
+        {
+          "src": "S2",
+          "quote": "Molecular prenatal diagnosis is also possible through the analysis of chorionic villi or amniocentesis."
+        },
+        {
+          "src": "S2",
+          "quote": "Following birth, clinical and radiological characteristics support the suspicion of this diagnosis, and biochemical findings should confirm it."
+        },
+        {
+          "src": "S2",
+          "quote": "Therefore, there are the following two distinct ways to diagnose it: (1) analysis of plasma sterol with markedly elevated levels of 8(9)-cholestenol and 8-dehydrocholesterol and (2) detection of a missense mutation (c.307G>A; p.E103K) in emopamil, the gene of the human sterol isomerase binding protein 12."
+        }
+      ]
+    },
+    {
+      "text": "Management is multidisciplinary and focuses on managing symptoms and improving quality of life, as there is no cure. Care typically involves dermatological, ophthalmological, and orthopedic contributions, along with close follow-up in Physical Medicine and Rehabilitation to gain the best possible functionality and autonomy in daily tasks.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "While there is no cure for chondrodysplasia punctata, treatment focuses on managing symptoms and improving quality of life."
+        },
+        {
+          "src": "S2",
+          "quote": "The affected patients usually require multidisciplinary care with dermatological, ophthalmological, and orthopedic contributions and close follow-up in PMR in order to gain the best possible functionality and autonomy in daily tasks."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common form",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Conradi-Hünermann-Happle syndrome is the most common form of punctate chondrodysplasia."
+        }
+      ],
+      "value": "Most common form of chondrodysplasia punctata"
+    },
+    {
+      "text": "Sex affected",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This mutation is generally lethal in males, with an estimated 95% of patients being female."
+        }
+      ],
+      "value": "95% of patients are female"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000 births in Europe"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked dominant."
+        }
+      ],
+      "value": "X-linked dominant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the EBP gene affects an enzyme needed for making cholesterol.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genetic analysis revealed a heterozygous LoF variant in the EBP gene (MIM#302960 {Mendelian Inheritance in Man}, ORPHA:35173 {Orphanet identifier}), which encodes 3-beta-hydroxysteroid-Delta(8),Delta(7)-isomerase, an enzyme critical for cholesterol biosynthesis."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a build-up of certain sterol precursors in the body.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Disruption of this enzyme leads to the accumulation of sterol precursors, resulting in the characteristic phenotypic manifestations of this X-linked dominant disorder."
+        }
+      ]
+    },
+    {
+      "text": "People with the condition have punctate calcifications in areas where bone forms from cartilage.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "People with chondrodysplasia punctata (CP) have a rare type of skeletal dysplasia identified by punctate calcifications in areas of endochondral ossification."
+        }
+      ]
+    },
+    {
+      "text": "This results in a range of physical features, including bone and joint problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This disease shows up in the form of birth defects in the bones, like rhizomelic micromelia in the humerus and femur, short stature, clinodactyly, camptodactyly, hip dysplasia, joint stiffness, clubfoot, and growth delay."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can sometimes be detected on ultrasound by looking for skeletal asymmetries, growth delay, or too much amniotic fluid.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ultrasound enables the prenatal diagnosis of this pathology by detecting skeletal asymmetries, growth delay, and polyhydramnios."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "This can lead to short stature, joint stiffness, and problems like hip dysplasia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This disease shows up in the form of birth defects in the bones, like rhizomelic micromelia in the humerus and femur, short stature, clinodactyly, camptodactyly, hip dysplasia, joint stiffness, clubfoot, and growth delay."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Bones and joints"
+    },
+    {
+      "text": "Problems can include cataracts, small eyes (microphthalmia), or a small cornea (microcornea).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There are also changes in the spine (such as kyphoscoliosis), the eyes (including microphthalmia, microcorneas, and cataracts), hair loss with cicatricial alopecia patches, and changes in the skin and limbs, such as erythrodermic ichthyosis."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Facial features can include a prominent forehead (frontal bossing), underdeveloped cheekbones (malar hypoplasia), and anteverted nostrils.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There are often problems with the face, such as frontal bossing, malar hypoplasia, anteverted nostrils, and dysplastic ears."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Prenatal diagnosis can be made using ultrasound to look for skeletal asymmetries, growth delay, or polyhydramnios. Molecular prenatal diagnosis is also possible through chorionic villus sampling or amniocentesis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ultrasound enables the prenatal diagnosis of this pathology by detecting skeletal asymmetries, growth delay, and polyhydramnios."
+        },
+        {
+          "src": "S2",
+          "quote": "Molecular prenatal diagnosis is also possible through the analysis of chorionic villi or amniocentesis."
+        }
+      ]
+    },
+    {
+      "text": "After birth, diagnosis is suspected based on clinical and radiological findings. It is confirmed by biochemical tests showing high levels of 8(9)-cholestenol and 8-dehydrocholesterol, or by genetic testing for EBP mutations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Following birth, clinical and radiological characteristics support the suspicion of this diagnosis, and biochemical findings should confirm it."
+        },
+        {
+          "src": "S2",
+          "quote": "Therefore, there are the following two distinct ways to diagnose it: (1) analysis of plasma sterol with markedly elevated levels of 8(9)-cholestenol and 8-dehydrocholesterol and (2) detection of a missense mutation (c.307G>A; p.E103K) in emopamil, the gene of the human sterol isomerase binding protein 12."
+        }
+      ]
+    },
+    {
+      "text": "Because symptoms can be subtle, some people are not diagnosed or are misdiagnosed. Genetic testing is important for an accurate diagnosis, especially in mild cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Due to subtle symptoms, many individuals remain undiagnosed or are misdiagnosed as the clinical features may not be distinctive enough."
+        },
+        {
+          "src": "S2",
+          "quote": "Some may present with only a few features of the syndrome but still carry the pathogenic EBP gene mutation, which is why genetic testing is crucial for accurate diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The skin changes in CDPX2 can be similar to those in X-linked ichthyosis or X-linked recessive chondrodysplasia punctata. However, steroid sulfatase activity, which is low in X-linked ichthyosis, is normal in CDPX2.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "On the other hand, steroid sulfatase, whose activity is deficient or decreased in X-linked ichthyosis and X-linked recessive chondrodysplasia punctata, has been reported to be normal in CDPX2, although all of these diseases have ichthyotic skin changes."
+        }
+      ],
+      "name": "X-linked ichthyosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Multidisciplinary care is the main approach, involving dermatology, ophthalmology, orthopedics, and physical medicine and rehabilitation. This aims to manage symptoms and improve quality of life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The affected patients usually require multidisciplinary care with dermatological, ophthalmological, and orthopedic contributions and close follow-up in PMR in order to gain the best possible functionality and autonomy in daily tasks."
+        }
+      ],
+      "name": "Multidisciplinary care",
+      "use": "Managing symptoms and improving quality of life",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Physical therapy and rehabilitation are used to support motor development, improve muscle strength, joint mobility, and coordination.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The program includes physical therapy to enhance muscle strength, joint mobility, and coordination, with a focus on developing basic gross motor skills, such as rolling, crawling, and eventually standing or walking."
+        }
+      ],
+      "name": "Physical therapy and rehabilitation",
+      "use": "Supporting motor development and improving functionality",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Orthopedic corrections may be needed for skeletal anomalies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Affected patients usually require dermatological care, ophthalmological care, orthopedic corrections for skeletal anomalies, and frequent follow-up in Physical Medicine and Rehabilitation (PMR) aimed at gaining functionality and greater autonomy in daily tasks."
+        }
+      ],
+      "name": "Orthopedic corrections",
+      "use": "Correcting skeletal anomalies",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Dermatological care is provided for skin changes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Affected patients usually require dermatological care, ophthalmological care, orthopedic corrections for skeletal anomalies, and frequent follow-up in Physical Medicine and Rehabilitation (PMR) aimed at gaining functionality and greater autonomy in daily tasks."
+        },
+        {
+          "src": "S2",
+          "quote": "The child, who presents various clinical and radiological manifestations that are typical of the syndrome, is followed by a multidisciplinary team with interventions aimed at promoting motor and functional development."
+        },
+        {
+          "src": "S2",
+          "quote": "She has maintained ongoing follow-up through regular consultations in the orthopedics and dermatology department, with no interventions required from either specialty at this stage."
+        }
+      ],
+      "name": "Dermatological care",
+      "use": "Managing skin changes",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ophthalmological care is provided for eye problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Affected patients usually require dermatological care, ophthalmological care, orthopedic corrections for skeletal anomalies, and frequent follow-up in Physical Medicine and Rehabilitation (PMR) aimed at gaining functionality and greater autonomy in daily tasks."
+        },
+        {
+          "src": "S2",
+          "quote": "There are also changes in the spine (such as kyphoscoliosis), the eyes (including microphthalmia, microcorneas, and cataracts), hair loss with cicatricial alopecia patches, and changes in the skin and limbs, such as erythrodermic ichthyosis."
+        }
+      ],
+      "name": "Ophthalmological care",
+      "use": "Managing eye problems",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an X-linked dominant pattern. It is generally lethal in males, so most people affected are female.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked dominant."
+        },
+        {
+          "src": "S2",
+          "quote": "This mutation is generally lethal in males, with an estimated 95% of patients being female."
+        }
+      ],
+      "q": "Inheritance pattern"
+    },
+    {
+      "text": "A parent with the condition has a 50% chance of passing the gene change to any future child. The severity of symptoms can vary, and may depend on the child's sex and other genetic factors.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "they were informed that this child carries 50% risk of transmission to any future offspring, with clinical manifestations varying based on sex and potential mosaicism."
+        }
+      ],
+      "q": "Risk to future children"
+    },
+    {
+      "text": "Genetic counseling is recommended to discuss the hereditary implications and the risk of recurrence in future pregnancies. Carrier testing can be offered to assess the risk.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The confirmation of the diagnosis enabled appropriate genetic counseling for the parents, addressing the hereditary implications and the potential risk of recurrence in future pregnancies."
+        },
+        {
+          "src": "S2",
+          "quote": "The couple was provided with a carrier study to assess the risk of recurrence, and they were informed that this child carries 50% risk of transmission to any future offspring, with clinical manifestations varying based on sex and potential mosaicism."
+        }
+      ],
+      "q": "Genetic counseling"
+    }
+  ],
+  "living": [
+    {
+      "text": "Multidisciplinary care, including physical medicine and rehabilitation, aims to help people with the condition gain the best possible functionality and autonomy in daily tasks.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The affected patients usually require multidisciplinary care with dermatological, ophthalmological, and orthopedic contributions and close follow-up in PMR in order to gain the best possible functionality and autonomy in daily tasks."
+        }
+      ],
+      "title": "Daily living"
+    },
+    {
+      "text": "Children may need support to develop motor skills, such as rolling, crawling, and eventually standing or walking. Occupational therapy can help with fine motor skills.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The program includes physical therapy to enhance muscle strength, joint mobility, and coordination, with a focus on developing basic gross motor skills, such as rolling, crawling, and eventually standing or walking."
+        },
+        {
+          "src": "S2",
+          "quote": "Occupational therapy was also incorporated to promote fine motor skills, such as grasping toys, reaching, and improving hand-eye coordination."
+        }
+      ],
+      "title": "Development"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis?",
+        "How will the condition be monitored over time?",
+        "What are the signs of complications we should watch for?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What is the role of physical therapy in managing the condition?",
+        "How will skin and eye problems be treated?",
+        "What kind of orthopedic care might be needed?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the risk of passing the condition to future children?",
+        "What genetic counseling options are available?",
+        "How can we support our child's development at home?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood how the decreased activity of dihydroxyacetone phosphate acyltransferase (DHAP-AT) is related to the skin changes seen in the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is, however, unknown how the decreased DHAP-AT activity is related to the skin changes."
+        }
+      ]
+    }
+  ]
+}

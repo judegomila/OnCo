@@ -1,0 +1,538 @@
+{
+  "orpha": "64280",
+  "slug": "childhood-absence-epilepsy",
+  "name": "Childhood absence epilepsy",
+  "synonyms": [
+    "Pyknolepsy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:64280",
+      "url": "https://www.orpha.net/en/disease/detail/64280",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Rao 2024: A Review of Hyperventilation Activation in Diagnosis and Management of Childhood Absence Epilepsy",
+      "url": "https://doi.org/10.1177/08830738241273347",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Kessler 2019: A Practical Guide to Treatment of Childhood Absence Epilepsy",
+      "url": "https://doi.org/10.1007/s40272-019-00325-x",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Verrotti 2017: Childhood absence epilepsy and benign epilepsy with centro-temporal spikes: a narrative review analysis",
+      "url": "https://doi.org/10.1007/s12519-017-0006-9",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Rinaldi 2021: Therapeutic Options for Childhood Absence Epilepsy",
+      "url": "https://doi.org/10.3390/pediatric13040078",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Boesen 2023: School performance and psychiatric comorbidity in childhood absence epilepsy: A Danish cohort study",
+      "url": "https://doi.org/10.1016/j.ejpn.2022.12.008",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Garzon 2016: [Childhood absence epilepsy: An update]",
+      "url": "https://doi.org/10.1016/j.arcped.2016.08.005",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Yaşgüçlükal 2024: Long-term Prognosis of Childhood Absence Epilepsy",
+      "url": "https://doi.org/10.29399/npa.28583",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Barbagallo 2026: Self-limited focal epilepsy-related features in childhood absence epilepsy: A systematic review of reported cases",
+      "url": "https://doi.org/10.1016/j.seizure.2026.12.010",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Chebanenko 2026: [Pseudo-remission in childhood absence epilepsy. Objective assessment of seizure control and the role of ethosuximide]",
+      "url": "https://doi.org/10.17116/jnevro202612609289",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Glauser 2010: Ethosuximide, valproic acid, and lamotrigine in childhood absence epilepsy",
+      "url": "https://doi.org/10.1056/nejmoa0902014",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Glauser 2013: Ethosuximide, valproic acid, and lamotrigine in childhood absence epilepsy: initial monotherapy outcomes at 12 months",
+      "url": "https://doi.org/10.1111/epi.12028",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Piña-Garza 2011: A pilot study of topiramate in childhood absence epilepsy",
+      "url": "https://doi.org/10.1111/j.1600-0404.2010.01347.x",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Lu 2002: Mutation screen of the GABA(A) receptor gamma 2 subunit gene in Chinese patients with childhood absence epilepsy",
+      "url": "https://doi.org/10.1016/s0304-3940(02)00805-4",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "NCT06315322: A Study to Test the Long-term Safety and Tolerability of Brivaracetam in Study Participants With Childhood Absence Epilepsy or Juvenile Absence Epilepsy",
+      "url": "https://clinicaltrials.gov/study/NCT06315322",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Childhood absence epilepsy is a common type of epilepsy in children. It is diagnosed by history, physical examination, and an EEG. Most children stop having seizures.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Childhood absence epilepsy is one of the most prevalent pediatric epilepsy syndromes, but diagnostic delay is common and consequential."
+      },
+      {
+        "src": "S3",
+        "quote": "A diagnosis of CAE can be obtained during an office visit with a careful history, physical exam including prolonged hyperventilation, and a routine EEG."
+      },
+      {
+        "src": "S8",
+        "quote": "CAE is considered a self-limited epilepsy syndrome since most of the patients will become seizure free."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Childhood absence epilepsy is a common pediatric epilepsy syndrome. Diagnosis relies on a careful history, physical examination including hyperventilation, and electroencephalography (EEG) to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Childhood absence epilepsy is diagnosed by history and physical examination including hyperventilation with electroencephalography (EEG) used to confirm the diagnosis."
+        },
+        {
+          "src": "S3",
+          "quote": "A diagnosis of CAE can be obtained during an office visit with a careful history, physical exam including prolonged hyperventilation, and a routine EEG."
+        }
+      ]
+    },
+    {
+      "text": "Ethosuximide is the treatment of choice for absence seizures only, as it is more effective than lamotrigine and has fewer adverse effects than valproic acid. Valproic acid and lamotrigine are also effective but have distinct limitations regarding adverse events and efficacy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The treatment of choice for CAE with absence seizures only is ethosuximide. Valproic acid and lamotrigine are also effective treatments for many patients, but when compared to ethosuximide, valproic acid has more adverse effects and lamotrigine is less effective."
+        },
+        {
+          "src": "S13",
+          "quote": "These 12-month outcome data coupled with the study's prespecified decision-making algorithm indicate that ethosuximide is the optimal initial empirical monotherapy for CAE."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often considered self-limited, with most patients becoming seizure-free. However, a small percentage may develop drug-resistant forms, and neuropsychological comorbidities can persist into adulthood.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "CAE is considered a self-limited epilepsy syndrome since most of the patients will become seizure free. Only a few patients (5-10%) have resistant CAE."
+        },
+        {
+          "src": "S6",
+          "quote": "This is mainly due to the increasing evidence that children with CAE can present invalidating neuropsychological comorbidities that will affect them up to adulthood."
+        }
+      ]
+    },
+    {
+      "text": "Pseudo-remission is a common phenomenon where seizures appear to have ceased but persist in a subtle form. Objective assessment using hyperventilation is required to verify true remission.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Absence epilepsy is a common form of pseudo-remission, in which patients and observers may incorrectly believe seizures have ceased while paroxysms persist in subtle form."
+        },
+        {
+          "src": "S11",
+          "quote": "Verification of remission requires at least a properly conducted three-minute hyperventilation test with attentional load."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Annual incidence in the United States",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, United States: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Diagnosis",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hyperventilation produces generalized spike-wave discharges on EEG in >90% of patients with childhood absence epilepsy"
+        }
+      ],
+      "value": "EEG with hyperventilation"
+    },
+    {
+      "text": "Treatment",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The treatment of choice for CAE with absence seizures only is ethosuximide."
+        }
+      ],
+      "value": "Ethosuximide"
+    },
+    {
+      "text": "Prognosis",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Only a few patients (5-10%) have resistant CAE."
+        }
+      ],
+      "value": "5-10% resistant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Genetic factors, including variations in genes like GABRA1 and CACNA1H, are associated with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: GABRA1, GABRG2, GABRB3, JRK, CACNA1H."
+        }
+      ]
+    },
+    {
+      "text": "These brief seizures can be triggered by factors such as hyperventilation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hyperventilation produces generalized spike-wave discharges on EEG in >90% of patients with childhood absence epilepsy and provokes clinical absence seizures"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset typically occurs in childhood, with a median age of onset around 5.9 years.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "We included 114 children with CAE with a median age at onset of 5.9 years (interquartile range = 4.5-7.3 years)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Onset"
+    },
+    {
+      "text": "During school age, children may experience academic difficulties related to the condition.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "children with CAE had increased hazard of special needs education (HR = 2.7, 95% confidence interval (CI) = 1.8-4.1, p < 0.0001), lower grade point average at 9th grade by 1.7 grade points"
+        }
+      ],
+      "age": "School age",
+      "title": "Academic impact"
+    },
+    {
+      "text": "Treatment is often ceased after a few years.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The treatment was ceased in 19 children (79.2%) after a mean of 3.2 years."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Remission"
+    }
+  ],
+  "body": [
+    {
+      "text": "Children may experience attention deficits and specific learning disabilities, which can affect academic performance.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Attention deficit hyperactivity disorder: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Occasional (29-5%)."
+        }
+      ],
+      "part": "Cognition",
+      "name": "Cognitive"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Doctors may use EEG tests to see if the tablets are working. It is not clear if these routine tests are helpful.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Resources are further strained by the use of EEG for monitoring antiseizure medication effectiveness with unclear benefit."
+        }
+      ],
+      "organ": "Brain",
+      "test": "EEG",
+      "who": "Children with CAE",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "To diagnose it, a doctor will ask about the child's symptoms, do a physical check, and ask the child to breathe quickly. This is called hyperventilation. An EEG is then used to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Childhood absence epilepsy is diagnosed by history and physical examination including hyperventilation with electroencephalography (EEG) used to confirm the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Diagnostic delay is common. Parental observation of absence seizures is limited, with a sensitivity of up to 43%.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Childhood absence epilepsy is one of the most prevalent pediatric epilepsy syndromes, but diagnostic delay is common and consequential."
+        },
+        {
+          "src": "S11",
+          "quote": "the limited reliability of parental observation (sensitivity up to 43%)"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Childhood absence epilepsy can be mistaken for benign epilepsy with centro-temporal spikes, as the two syndromes may be pathophysiologically related.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "BECTS and CAE may be pathophysiologically related, and the two epileptic phenotypes may indicate a neurobiological continuum."
+        }
+      ],
+      "name": "Benign epilepsy with centro-temporal spikes"
+    },
+    {
+      "text": "It can also be confused with self-limited focal epilepsies, where some children exhibit electroencephalographic or clinical features typical of both conditions.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Some children with Childhood Absence Epilepsy (CAE) may exhibit electroencephalographic (EEG) or clinical features typical of Self-limited Focal Epilepsies (SeLFEs)."
+        }
+      ],
+      "name": "Self-limited focal epilepsies"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Ethosuximide is the first-line treatment for childhood absence epilepsy, shown to be more effective than lamotrigine and associated with fewer adverse attentional effects than valproic acid.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Ethosuximide and valproic acid are more effective than lamotrigine in the treatment of childhood absence epilepsy. Ethosuximide is associated with fewer adverse attentional effects."
+        },
+        {
+          "src": "S13",
+          "quote": "These 12-month outcome data coupled with the study's prespecified decision-making algorithm indicate that ethosuximide is the optimal initial empirical monotherapy for CAE."
+        }
+      ],
+      "name": "Ethosuximide",
+      "use": "First-line treatment",
+      "watch": "Fewer adverse attentional effects compared to valproic acid",
+      "standing": "In use"
+    },
+    {
+      "text": "Valproic acid is a treatment for childhood absence epilepsy. In a randomized trial, it had a similar freedom-from-failure rate to ethosuximide at 12 months, but more adverse events leading to stopping the drug and more negative effects on attention than ethosuximide.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "By 12 months after starting therapy, only 37% of all enrolled subjects were free from treatment failure on their first medication. At the month 12 visit, the freedom-from-failure rates for ethosuximide and valproic acid were similar (45% and 44%, respectively; odds ratio [OR]with valproic acid vs. ethosuximide 0.94; 95% confidence interval [CI] 0.58-1.52; p = 0.82) and were higher than the rate for lamotrigine (21%; OR with ethosuximide vs. lamotrigine 3.08; 95% CI 1.81-5.33; OR with valproic acid vs. lamotrigine 2.88; 95% CI 1.68-5.02; p"
+        },
+        {
+          "src": "S13",
+          "quote": "The valproic acid cohort experienced a higher rate of adverse events leading to drug discontinuation as well as significant negative effects on attentional measures that were not seen in the ethosuximide cohort."
+        }
+      ],
+      "name": "Valproic acid",
+      "use": "Treatment for childhood absence epilepsy",
+      "watch": "More adverse events and negative effects on attention than ethosuximide",
+      "standing": "In use"
+    },
+    {
+      "text": "Lamotrigine is a treatment for childhood absence epilepsy. In randomized trials, ethosuximide and valproic acid were more effective than lamotrigine in controlling seizures.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Ethosuximide and valproic acid are more effective than lamotrigine in the treatment of childhood absence epilepsy."
+        },
+        {
+          "src": "S3",
+          "quote": "when compared to ethosuximide, valproic acid has more adverse effects and lamotrigine is less effective."
+        }
+      ],
+      "name": "Lamotrigine",
+      "use": "Treatment for childhood absence epilepsy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Topiramate was evaluated in a pilot study but did not demonstrate an antiepileptic effect for the treatment of childhood absence epilepsy.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "this pilot study did not demonstrate an antiepileptic effect of topiramate monotherapy for treatment of CAE."
+        }
+      ],
+      "name": "Topiramate",
+      "use": "Pilot study",
+      "watch": "Did not demonstrate efficacy in pilot study",
+      "standing": "In trials"
+    },
+    {
+      "text": "Brivaracetam is being studied in a phase 3 trial to test its long-term safety and tolerability in people with childhood absence epilepsy or juvenile absence epilepsy.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "The purpose of the study is to investigate the long-term safety and tolerability of brivaracetam in study participants with childhood absence epilepsy or juvenile absence epilepsy."
+        },
+        {
+          "src": "S25",
+          "quote": "Status: ACTIVE_NOT_RECRUITING. Phase: PHASE3."
+        }
+      ],
+      "name": "Brivaracetam",
+      "use": "Long-term safety and tolerability",
+      "watch": "Currently in a phase 3 trial",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Childhood absence epilepsy is inherited in an autosomal dominant pattern, though the specific genes responsible have not been fully identified.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S24",
+          "quote": "Childhood absence epilepsy (CAE) is considered to be a genetic disease, the genes responsible for which have not yet been identified."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with childhood absence epilepsy have an increased risk of special needs education and lower grade point averages, indicating a significant impact on school performance.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "children with CAE had increased hazard of special needs education (HR = 2.7, 95% confidence interval (CI) = 1.8-4.1, p < 0.0001), lower grade point average at 9th grade by 1.7 grade points"
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "Attention deficit hyperactivity disorder is frequent in people with childhood absence epilepsy, occurring in 30% to 79% of cases. Anxiety is occasional, occurring in 5% to 29% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Attention deficit hyperactivity disorder: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anxiety: Occasional (29-5%)."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the condition benign?",
+      "a": {
+        "text": "Some sources consider it a self-limited condition where most patients become seizure-free.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "CAE is considered a self-limited epilepsy syndrome since most of the patients will become seizure free."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources argue that the benign nature has been reevaluated due to neuropsychological comorbidities and drug-resistant forms.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Although it is traditionally considered as a benign self-limited condition, the apparent benign nature of this syndrome has been revaluated in recent years. This is mainly due to the increasing evidence that children with CAE can present invalidating neuropsychological comorbidities that will affect them up to adulthood. Moreover, a percentage of affected children can develop drug-resistant forms of CAE."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What are the specific signs of absence seizures in my child?",
+        "How will the EEG help confirm the diagnosis?",
+        "What role does hyperventilation play in the diagnosis?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Why is ethosuximide recommended as the first-line treatment?",
+        "What are the potential side effects of the medication?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "What are the signs of pseudo-remission?",
+        "How often should we have follow-up EEGs?",
+        "What support is available for school and mental health?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The underlying mechanisms of childhood absence epilepsy are not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The underlying mechanisms are not yet fully understood."
+        }
+      ]
+    },
+    {
+      "text": "The genes responsible for childhood absence epilepsy have not been fully identified.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Childhood absence epilepsy (CAE) is considered to be a genetic disease, the genes responsible for which have not yet been identified."
+        }
+      ]
+    },
+    {
+      "text": "It is not proven that changing a child's treatment based on an EEG result helps, if the child seems to be doing well.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The clinical benefit of adjusting therapy based on EEG findings in patients with apparent clinical well-being remains unproven."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "orpha": "1872",
+  "slug": "cone-rod-dystrophy",
+  "name": "Cone rod dystrophy",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1872",
+      "url": "https://www.orpha.net/en/disease/detail/1872",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Tsang 2018: Progressive Cone Dystrophy and Cone-Rod Dystrophy (XL, AD, and AR)",
+      "url": "https://doi.org/10.1007/978-3-319-95046-4_12",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Oishi 2016: Wide-Field Fundus Autofluorescence for Retinitis Pigmentosa and Cone/Cone-Rod Dystrophy",
+      "url": "https://doi.org/10.1007/978-3-319-17121-0_41",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Boulanger-Scemama 2015: Next-generation sequencing applied to a large French cone and cone-rod dystrophy cohort: mutation spectrum and new genotype-phenotype correlation",
+      "url": "https://doi.org/10.1186/s13023-015-0300-3",
+      "kind": "study"
+    },
+    "S9": {
+      "label": "Sisodiya 2007: Genetic enhancement of cognition in a kindred with cone-rod dystrophy due to RIMS1 mutation",
+      "url": "https://doi.org/10.1136/jmg.2006.047407",
+      "kind": "study"
+    },
+    "S10": {
+      "label": "Hahn 2022: The Natural History of Leber Congenital Amaurosis and Cone-Rod Dystrophy Associated with Variants in the GUCY2D Gene",
+      "url": "https://doi.org/10.1016/j.oret.2022.03.008",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "NCT07548944: Observational Study to Investigate the Short-term Effects of Transcorneal Electrical Stimulation on Visual Performance",
+      "url": "https://clinicaltrials.gov/study/NCT07548944",
+      "kind": "trial"
+    },
+    "S15": {
+      "label": "NCT06467344: Study to Evaluate ACDN-01 in ABCA4-related Stargardt Retinopathy (STELLAR)",
+      "url": "https://clinicaltrials.gov/study/NCT06467344",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Cone-rod dystrophy is a group of inherited eye conditions that cause the light-sensing cells in the retina to gradually fail. It usually begins in the mid-teenage years or later, with poor colour vision and sensitivity to light, and can later affect night vision and the edges of sight.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "A heterogenous group of diseases, progressive cone dystrophy usually begins in the mid-teenage years or later in life. The estimated prevalence is 1 in 30,000-40,000 individuals. Patients usually present with decreased central vision and a color vision deficit; the visual loss is progressive and often accompanied by day blindness (hemeralopia) and light intolerance (photophobia). Over time, affected individuals develop night blindness and loss of peripheral field."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cone-rod dystrophy is a genetically heterogeneous group of inherited retinal dystrophies characterised by predominant cone photoreceptor impairment. It is clinically and genetically distinct from the more common rod-cone dystrophies, such as retinitis pigmentosa, primarily due to its more severe visual prognosis with early central vision loss.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Cone and cone-rod dystrophies are clinically and genetically heterogeneous inherited retinal disorders with predominant cone impairment. They should be distinguished from the more common group of rod-cone dystrophies (retinitis pigmentosa) due to their more severe visual prognosis with early central vision loss."
+        }
+      ]
+    },
+    {
+      "text": "The condition is caused by mutations in a wide range of genes, including ABCA4, GUCY2D, PRPH2, and CRX. Inheritance can be autosomal dominant, autosomal recessive, or X-linked recessive. Next-generation sequencing of a large French cohort identified likely causative mutations in 62.1% of cases, with a higher detection rate in autosomal dominant cases (100%) than autosomal recessive cases (53.8%).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: FSD1L, ABCA4, PRPH2, RIMS1, RPGR, RPGRIP1, CACNA1F, AIPL1, CNGA3, CRX, GUCA1A, GUCY2D, OPN1LW, OPN1MW, RAX2, SEMA4A, MFSD8, PROM1, CACNA2D4, PITPNM3, ADAM9, UNC119, CDHR1, CFAP418, NMNAT1, RAB28, POC1B, DRAM2, ATF6, TTLL5, CFAP410, TLCD3B, UBAP1L."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, X-linked recessive."
+        },
+        {
+          "src": "S7",
+          "quote": "Overall, the likely causative mutations were detected in 62.1 % of cases, revealing 33 known and 35 novel mutations. This rate was higher for autosomal dominant (100 %) than autosomal recessive cases (53.8 %)."
+        }
+      ]
+    },
+    {
+      "text": "People usually notice that the centre of their sight is not as sharp as it should be. They may also see colours less well. The sight gets worse over time. Many people are also more sensitive to light. They may find bright light uncomfortable. They may also have trouble seeing in daylight. As the condition goes on, they may find it hard to see in the dark. The sides of their vision, called the peripheral field, may narrow. In some cases, sight can drop to 20/200 or even to counting fingers.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients usually present with decreased central vision and a color vision deficit; the visual loss is progressive and often accompanied by day blindness (hemeralopia) and light intolerance (photophobia). Over time, affected individuals develop night blindness and loss of peripheral field. Visual acuity deteriorates to 20/200 or even counting fingers."
+        }
+      ]
+    },
+    {
+      "text": "In a natural history study of 82 patients with GUCY2D-associated Leber congenital amaurosis or cone-rod dystrophy, best-corrected visual acuity in the cone-rod dystrophy group declined annually by 0.022 logMAR. By the age of 40, the probability of being blind or severely visually impaired was 32%.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Subjects Eighty-two patients with GUCY2D-associated LCA or CORD from 54 families."
+        },
+        {
+          "src": "S10",
+          "quote": "In patients with CORD, progressive vision loss started around the second decade of life. The BCVA declined annually by 0.022 logMAR (P A and the c.2512C>T GUCY2D variants (P = 0.798). At the age of 40 years, the probability of being blind or severely visually impaired was 32%."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on a combination of visual acuity and visual field tests, electroretinography, optical coherence tomography, and fundus autofluorescence. Wide-field fundus autofluorescence has recently gained attention as it visualises the intrinsic fluorescent material in the retina, providing previously unavailable information about the status of rod and cone photoreceptors.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "To evaluate the status of rod/cone photoreceptors and visual function, visual acuity and visual field tests, electroretinogram, and optical coherence tomography are typically used. In addition to these examinations, fundus autofluorescence (FAF) has recently garnered attention. FAF visualizes the intrinsic fluorescent material in the retina, which is mainly lipofuscin contained within the retinal pigment epithelium."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The estimated prevalence is 1 in 30,000-40,000 individuals."
+        }
+      ],
+      "value": "1 in 30,000-40,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "value": "Childhood to adulthood"
+    },
+    {
+      "text": "Genetic detection rate",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Overall, the likely causative mutations were detected in 62.1 % of cases, revealing 33 known and 35 novel mutations."
+        }
+      ],
+      "value": "62.1%"
+    },
+    {
+      "text": "Progression of vision loss",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The BCVA declined annually by 0.022 logMAR (P A and the c.2512C>T GUCY2D variants (P = 0.798). At the age of 40 years, the probability of being blind or severely visually impaired was 32%."
+        }
+      ],
+      "value": "0.022 logMAR per year"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Cone-rod dystrophy is inherited. It can be passed on in an autosomal dominant, autosomal recessive, or X-linked recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, X-linked recessive."
+        }
+      ]
+    },
+    {
+      "text": "Cone and cone-rod dystrophies are inherited retinal disorders with predominant cone impairment.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Cone and cone-rod dystrophies are clinically and genetically heterogeneous inherited retinal disorders with predominant cone impairment."
+        }
+      ]
+    },
+    {
+      "text": "As the cones fail, the person experiences decreased central vision, poor colour vision, and sensitivity to light.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients usually present with decreased central vision and a color vision deficit; the visual loss is progressive and often accompanied by day blindness (hemeralopia) and light intolerance (photophobia)."
+        }
+      ]
+    },
+    {
+      "text": "Over time, people with the condition develop night blindness and loss of peripheral field.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Over time, affected individuals develop night blindness and loss of peripheral field."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms can begin in childhood, adolescence, or adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Progressive cone dystrophy usually begins in the mid-teenage years. In GUCY2D-associated cone-rod dystrophy, progressive vision loss generally starts around the second decade of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A heterogenous group of diseases, progressive cone dystrophy usually begins in the mid-teenage years or later in life."
+        },
+        {
+          "src": "S10",
+          "quote": "In patients with CORD, progressive vision loss started around the second decade of life."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    },
+    {
+      "text": "Visual acuity can deteriorate to 20/200 or even counting fingers. In GUCY2D-associated cone-rod dystrophy, the probability of being blind or severely visually impaired is 32% by the age of 40.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Visual acuity deteriorates to 20/200 or even counting fingers."
+        },
+        {
+          "src": "S10",
+          "quote": "At the age of 40 years, the probability of being blind or severely visually impaired was 32%."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Cone and cone-rod dystrophy are inherited retinal diseases. They are marked by the gradual loss of rod and/or cone photoreceptors. This causes reduced central vision and problems with colour vision. The loss of vision gets worse over time. It is often accompanied by day blindness and light intolerance. Over time, affected people develop night blindness and lose their peripheral visual field. The optic disc may become pale. The retinal blood vessels may become thinner.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Retinitis pigmentosa and cone/cone-rod dystrophy are inherited retinal diseases characterized by the progressive loss of rod and/or cone photoreceptors."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients usually present with decreased central vision and a color vision deficit; the visual loss is progressive and often accompanied by day blindness (hemeralopia) and light intolerance (photophobia). Over time, affected individuals develop night blindness and loss of peripheral field."
+        },
+        {
+          "src": "S1",
+          "quote": "Optic disc pallor: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Attenuation of retinal blood vessels: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is typically made using a combination of visual acuity and visual field tests, electroretinography, and optical coherence tomography. Fundus autofluorescence is also used to evaluate the status of rod and cone photoreceptors.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "To evaluate the status of rod/cone photoreceptors and visual function, visual acuity and visual field tests, electroretinogram, and optical coherence tomography are typically used. In addition to these examinations, fundus autofluorescence (FAF) has recently garnered attention."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing using next-generation sequencing can identify likely disease-causing variants. In a large French cohort, likely causative mutations were detected in 62.1% of cases.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "We applied Next-Generation Sequencing targeting a panel of 123 genes implicated in retinal diseases to 96 patients. A systematic filtering approach was used to identify likely disease causing variants, subsequently confirmed by Sanger sequencing and co-segregation analysis when possible."
+        },
+        {
+          "src": "S7",
+          "quote": "Overall, the likely causative mutations were detected in 62.1 % of cases, revealing 33 known and 35 novel mutations."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Cone-rod dystrophy can be mistaken for retinitis pigmentosa, which is a more common group of rod-cone dystrophies. They are distinguished by their more severe visual prognosis with early central vision loss in cone-rod dystrophy.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "They should be distinguished from the more common group of rod-cone dystrophies (retinitis pigmentosa) due to their more severe visual prognosis with early central vision loss."
+        }
+      ],
+      "name": "Retinitis pigmentosa"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A treatment called TES therapy uses a device called the OkuStim System. It has a CE mark and is approved in the EU. It is used to slow the worsening of the disease. More and more people say their sight feels better for a short time. But this has not been checked in a careful study yet.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "TES therapy with the CE-marked OkuStim® System is a treatment approved in the EU for slowing the progression of the disease. Patients increasingly report short-term subjective improvements in vision, which have not yet been systematically investigated."
+        }
+      ],
+      "name": "Transcorneal electrical stimulation (OkuStim System)",
+      "use": "Slowing the progression of the disease",
+      "watch": "Short-term subjective improvements in vision have not yet been systematically investigated.",
+      "standing": "In use"
+    },
+    {
+      "text": "A medicine called ACDN-01 is being tested in a clinical trial. The trial is open-label and uses a single ascending dose. It is for people with ABCA4-related retinopathies. This is the first time ACDN-01 is being tested in people. The trial checks safety, tolerability, and early signs of benefit. Each person gets one injection under the retina.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "This study is an open-label, single ascending dose clinical trial in participants who have ABCA4-related retinopathies. This is the first-in-human clinical trial in which ACDN-01 will be evaluated for safety, tolerability, and preliminary efficacy following a single subretinal injection of ACDN-01."
+        }
+      ],
+      "name": "ACDN-01",
+      "use": "ABCA4-related retinopathies",
+      "watch": "First-in-human clinical trial; safety and preliminary efficacy are being evaluated.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Cone-rod dystrophy can be inherited in an autosomal dominant, autosomal recessive, or X-linked recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, X-linked recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with cone-rod dystrophy may experience decreased central vision, colour vision deficits, and light intolerance. Over time, they may develop night blindness and loss of the peripheral visual field.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients usually present with decreased central vision and a color vision deficit; the visual loss is progressive and often accompanied by day blindness (hemeralopia) and light intolerance (photophobia). Over time, affected individuals develop night blindness and loss of peripheral field."
+        }
+      ],
+      "title": "Daily activities"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific gene mutation is causing the cone-rod dystrophy?",
+        "What is the expected progression of vision loss for this specific genetic type?",
+        "What regular eye tests are needed to monitor the condition?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Are there any clinical trials suitable for this specific genetic type?",
+        "What are the risks and benefits of transcorneal electrical stimulation?",
+        "How can we manage light sensitivity and colour vision deficits in daily life?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of passing this condition to future children?",
+        "Should other family members be tested for the genetic mutation?",
+        "What support services are available for people with progressive vision loss?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not fully understand the genes behind differences in human thinking and memory. RIMS1 makes a protein that helps synapses work normally. Mice without this protein have much worse learning and memory. More work is needed before we can say RIMS1 affects human thinking. But the findings suggest that a genetic change may boost human thinking in some cases.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The genetic basis of variation in human cognitive abilities is poorly understood. RIMS1 encodes a synapse active-zone protein with important roles in the maintenance of normal synaptic function: mice lacking this protein have greatly reduced learning ability and memory function."
+        },
+        {
+          "src": "S9",
+          "quote": "Although further work is clearly required to explore these findings before a role for RIMS1 in human cognition can be formally accepted, the findings suggest that genetic mutation may enhance human cognition in some cases."
+        }
+      ]
+    },
+    {
+      "text": "The short-term subjective improvements in vision reported by patients using transcorneal electrical stimulation have not yet been systematically investigated.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Patients increasingly report short-term subjective improvements in vision, which have not yet been systematically investigated."
+        }
+      ]
+    }
+  ]
+}

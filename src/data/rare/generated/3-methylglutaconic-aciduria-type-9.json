@@ -1,0 +1,347 @@
+{
+  "orpha": "505216",
+  "slug": "3-methylglutaconic-aciduria-type-9",
+  "name": "3-methylglutaconic aciduria type 9",
+  "synonyms": [
+    "3-methylglutaconic aciduria-epilepsy-spasticity-severe intellectual disability syndrome",
+    "MGA9"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:505216",
+      "url": "https://www.orpha.net/en/disease/detail/505216",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Jones 2021: Inborn errors of metabolism associated with 3-methylglutaconic aciduria",
+      "url": "https://doi.org/10.1016/j.cca.2021.08.016",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Nardecchia 2022: 3-Methylglutaconic Aciduria Type I Due to AUH Defect: The Case Report of a Diagnostic Odyssey and a Review of the Literature",
+      "url": "https://doi.org/10.3390/ijms23084422",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "3-methylglutaconic aciduria type 9 is a rare genetic condition that affects the brain and muscles. It usually starts in infancy and can cause severe intellectual disability, seizures, and muscle weakness.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "3-methylglutaconic aciduria type 9. ORPHA:505216. Also called: 3-methylglutaconic aciduria-epilepsy-spasticity-severe intellectual disability syndrome; MGA9."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy."
+      },
+      {
+        "src": "S1",
+        "quote": "Intellectual disability, severe: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Status epilepticus: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Muscle weakness: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "3-methylglutaconic aciduria type 9 (MGA9) is an autosomal recessive disorder caused by changes in the TIMM50 gene. It is extremely rare, with fewer than one in a million cases worldwide. The condition is characterized by a combination of neurological and metabolic features, including encephalopathy, severe intellectual disability, and muscle weakness.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: TIMM50."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Encephalopathy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, severe: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Muscle weakness: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "In secondary 3-methylglutaconic aciduria, 3MGC CoA is made from acetyl CoA. This pathway acts as an overflow valve in muscle and brain tissue. It redirects acetyl CoA to 3MGC CoA when the TCA cycle is blocked.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In secondary 3MGC aciduria, no deficiencies in leucine catabolism enzymes exist and 3MGC CoA is formed de novo from acetyl CoA."
+        },
+        {
+          "src": "S2",
+          "quote": "This biochemical pathway serves as an \"overflow valve\" in muscle / brain tissue to redirect acetyl CoA to 3MGC CoA when entry to the TCA cycle is impeded."
+        }
+      ]
+    },
+    {
+      "text": "Status epilepticus (a prolonged or repeated seizure state) is a very frequent feature of MGA9. EEG abnormalities are also very frequent. Seizures are listed as occasional, while aggressive behavior is very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Status epilepticus: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "EEG abnormality: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Aggressive behavior: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: TIMM50."
+        }
+      ],
+      "value": "TIMM50 gene"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 / 1 000 000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy."
+        }
+      ],
+      "value": "Infancy"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "When inborn errors of metabolism block TCA cycle activity, acetyl CoA builds up in the matrix space. This pathway acts as an overflow valve in muscle and brain tissue. It redirects acetyl CoA to 3MGC CoA when the TCA cycle is blocked.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "when IEMs directly, or indirectly, interfere with TCA cycle activity, acetyl CoA accumulates in the matrix space."
+        },
+        {
+          "src": "S2",
+          "quote": "This biochemical pathway serves as an \"overflow valve\" in muscle / brain tissue to redirect acetyl CoA to 3MGC CoA when entry to the TCA cycle is impeded."
+        }
+      ]
+    },
+    {
+      "text": "Encephalopathy, severe intellectual disability, and muscle weakness are very frequent clinical features of this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Encephalopathy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, severe: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Muscle weakness: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition typically begins in infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain is significantly affected, with very frequent encephalopathy, cerebral atrophy, and diffuse white matter abnormalities. Severe intellectual disability and EEG abnormalities are also common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Encephalopathy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebral atrophy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Diffuse white matter abnormalities: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, severe: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "EEG abnormality: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The muscles are affected by very frequent hypotonia (low muscle tone) and muscle weakness. Delayed gross motor development and a delayed ability to walk are also very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Muscle weakness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed gross motor development: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed ability to walk: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "The body as a whole may show failure to thrive and a slender build, both of which are very frequent features of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Failure to thrive: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Slender build: Very frequent (99-80%)."
+        }
+      ],
+      "part": "General",
+      "name": "General"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The TIMM50 gene is associated with this condition. Biochemical tests showing 3-methylglutaconic acid in the urine are a very frequent finding, though this finding can also occur in other metabolic conditions.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: TIMM50."
+        },
+        {
+          "src": "S1",
+          "quote": "3-Methylglutaconic aciduria: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "an increased level of this branched-chain organic acid is a relatively common finding in patients suspected of having a metabolic disorder (about 3% in), such as organic acidurias, glycogen storage disorders, fatty acid oxidation disorders, and urea cycle disorders"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "3-methylglutaconic aciduria can be mistaken for other metabolic disorders because the biochemical marker (3-methylglutaconic acid) is found in a variety of conditions, including organic acidurias, glycogen storage disorders, and fatty acid oxidation disorders.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "an increased level of this branched-chain organic acid is a relatively common finding in patients suspected of having a metabolic disorder (about 3% in), such as organic acidurias, glycogen storage disorders, fatty acid oxidation disorders, and urea cycle disorders"
+        }
+      ],
+      "name": "Other metabolic disorders"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern, which means a child must inherit two copies of the changed gene, one from each parent, to be affected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific tests confirmed the TIMM50 gene change?",
+        "How does the biochemical finding of 3-methylglutaconic acid fit with the genetic result?",
+        "What other conditions were ruled out during the diagnostic process?"
+      ]
+    },
+    {
+      "when": "Management",
+      "qs": [
+        "What are the main goals of managing seizures in this condition?",
+        "How can we support my child's development and learning?",
+        "What should we do if my child has a prolonged seizure?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What are the chances of another child being affected?",
+        "What does autosomal recessive inheritance mean for our family?",
+        "Are there any specific dietary or lifestyle changes recommended?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

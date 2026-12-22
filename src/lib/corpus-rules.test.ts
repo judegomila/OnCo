@@ -33,7 +33,10 @@ const vercel = JSON.parse(readFileSync(join(__dirname, "../../vercel.json"), "ut
  * "spike" (say "deep dive"). The internal `tags: ["spike"]` value is not rendered and is not checked.
  */
 const HOUSE_STYLE_FIELDS = new Set(["tldr", "summary", "notes", "result", "setting", "indication", "note", "label"]);
-const HOUSE_STYLE_RULES: [string, RegExp][] = [["em-dash or en-dash", /[—–]/], ['"as of" date stamp', /\bas of\b/i], ['the word "spike"', /\bspikes?\b/i]];
+// "Spike" is banned as OnCo's word for a deep dive. On an EEG it is a medical term, part of the names of epilepsies
+// such as self-limited epilepsy with centrotemporal spikes and encephalopathy with spike-wave activation in sleep, and
+// of the papers about them (rare-disease pages, 22 December 2026); that sense is not the jargon this rule is about.
+const HOUSE_STYLE_RULES: [string, RegExp][] = [["em-dash or en-dash", /[—–]/], ['"as of" date stamp', /\bas of\b/i], ['the word "spike"', /\b(?<!(centrotemporal|midline|rolandic|occipital|polyspike|sharp|EEG) )spikes?\b(?![- ](and[- ])?waves?\b)/i]];
 /**
  * Entities from files being edited by other passes when the rule landed (companies, journals, people, terms,
  * sources). Exempt so the rule can ship now; remove a module from this list once its copy is clean.

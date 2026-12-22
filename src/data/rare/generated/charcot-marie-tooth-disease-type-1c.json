@@ -1,0 +1,471 @@
+{
+  "orpha": "101083",
+  "slug": "charcot-marie-tooth-disease-type-1c",
+  "name": "Charcot-Marie-Tooth disease type 1C",
+  "synonyms": [
+    "CMT1C"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:101083",
+      "url": "https://www.orpha.net/en/disease/detail/101083",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Pareyson 2009: Diagnosis, natural history, and management of Charcot-Marie-Tooth disease",
+      "url": "https://doi.org/10.1016/s1474-4422(09)70110-3",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Laurá 2018: Prevalence and orthopedic management of foot and ankle deformities in Charcot-Marie-Tooth disease",
+      "url": "https://doi.org/10.1002/mus.25724",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Hoyle 2015: The genetics of Charcot-Marie-Tooth disease: current trends and future implications for diagnosis and management",
+      "url": "https://doi.org/10.2147/tacg.s69969",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Chetlin 2004: Resistance training effectiveness in patients with Charcot-Marie-Tooth disease: recommendations for exercise prescription",
+      "url": "https://doi.org/10.1016/j.apmr.2003.12.025",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Corrado 2016: Rehabilitation Management of the Charcot-Marie-Tooth Syndrome: A Systematic Review of the Literature",
+      "url": "https://doi.org/10.1097/md.0000000000003278",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Barreto 2016: Epidemiologic Study of Charcot-Marie-Tooth Disease: A Systematic Review",
+      "url": "https://doi.org/10.1159/000443706",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Morena 2019: Charcot-Marie-Tooth: From Molecules to Therapy",
+      "url": "https://doi.org/10.3390/ijms20143419",
+      "kind": "review"
+    },
+    "S21": {
+      "label": "Pareyson 2011: Ascorbic acid in Charcot-Marie-Tooth disease type 1A (CMT-TRIAAL and CMT-TRAUK): a double-blind randomised trial",
+      "url": "https://doi.org/10.1016/s1474-4422(11)70025-4",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Johnson 2014: Quality-of-life in Charcot-Marie-Tooth disease: the patient's perspective",
+      "url": "https://doi.org/10.1016/j.nmd.2014.06.433",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Charcot-Marie-Tooth disease type 1C is a passed-down condition. It is linked to the LITAF gene. It can start in childhood, adolescence, or adulthood.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Charcot-Marie-Tooth disease type 1C. ORPHA:101083. Also called: CMT1C.\nGenes: LITAF.\nAge of onset: Adolescent, Adult, Childhood.\nInheritance: Autosomal dominant."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Charcot-Marie-Tooth disease type 1C is an inherited condition linked to the LITAF gene. It is passed down in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: LITAF.\nAge of onset: Adolescent, Adult, Childhood.\nInheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "The condition is very rare, with a point prevalence of less than 1 in 1,000,000 in Europe. Symptoms typically begin in childhood, adolescence, or adulthood and involve slowly progressive weakness and wasting of the muscles, particularly in the legs and feet, along with sensory loss.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S4",
+          "quote": "Clinically, it is characterized by slowly progressive distal wasting, weakness, and sensory loss affecting the lower and upper limbs."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis involves a combination of clinical assessment, nerve conduction studies, and DNA testing. Nerve conduction studies in CMT1C can sometimes show features that mimic acquired immune demyelinating diseases, which can make the diagnosis more complex.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnostic approach requires careful assessment of clinical presentation and mode of inheritance, nerve-conduction studies, and DNA testing"
+        },
+        {
+          "src": "S5",
+          "quote": "This is confounded, though, by the observation that EDx findings mimicking acquired demyelinating disease may be seen occasionally, particularly in certain CMT subtypes, such as CMTX, CMT1B, CMT1C, and CMT4J."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no specific drug therapy for Charcot-Marie-Tooth disease. Management focuses on rehabilitation therapy and surgical procedures for skeletal deformities.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there is no drug therapy for Charcot-Marie-Tooth disease, and rehabilitation therapy and surgical procedures for skeletal deformities are the only available treatments"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The gene responsible for this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: LITAF."
+        }
+      ],
+      "value": "LITAF"
+    },
+    {
+      "text": "How the condition is passed from parents to children.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "How common the condition is in Europe.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 / 1 000 000"
+    },
+    {
+      "text": "The ages when symptoms can first appear.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "value": "Childhood, Adolescent, Adult"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This condition affects the peripheral nerves.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "CMT is globally the most common inherited disorder of peripheral nerves (neuropathy)"
+        }
+      ]
+    },
+    {
+      "text": "Charcot-Marie-Tooth disease type 1 is a demyelinating form of the condition.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "CMT is classified into 2 main subgroups: CMT type 1 (CMT1; demyelinating form) and CMT type 2 (CMT2; axonal form)."
+        }
+      ]
+    },
+    {
+      "text": "As the nerves are affected, the muscles they control, especially in the legs and feet, gradually become weaker and waste away.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinically, it is characterized by slowly progressive distal wasting, weakness, and sensory loss affecting the lower and upper limbs."
+        }
+      ]
+    },
+    {
+      "text": "High arched feet are common in people with Charcot-Marie-Tooth disease, seen in approximately 70% of patients.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Pes cavus (or high arched feet) and hammer toes are common, seen in approximately 70% of CMT patients."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms can begin in childhood, adolescence, or adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "age": "Childhood, Adolescent, Adult",
+      "title": "Onset"
+    },
+    {
+      "text": "In childhood, the first signs are often tripping, ankle twisting, and clumsiness when walking.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The disease starts in the first decade, with a distal involvement of the lower limbs, associated with hypotony and hyposthenia; the first symptoms are: tripping on the forefoot, ankle twisting, clumsiness when walking, calves cramps"
+        }
+      ],
+      "age": "First decade",
+      "title": "Early signs"
+    },
+    {
+      "text": "As the condition progresses, a horse-like gait may appear, and foot deformities such as hollow feet and hammer-like toes can develop.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "in time, the stepping horse-like gait appears. Other evidence includes foot deformities, such as hammer-like toes and hollow feet."
+        }
+      ],
+      "age": "Progression",
+      "title": "Gait and feet"
+    }
+  ],
+  "body": [
+    {
+      "text": "The legs and arms can be affected by weakness and wasting of the muscles.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinically, it is characterized by slowly progressive distal wasting, weakness, and sensory loss affecting the lower and upper limbs."
+        }
+      ],
+      "part": "Legs and feet",
+      "name": "Lower limbs"
+    },
+    {
+      "text": "The feet can develop high arches and clawtoes, which can be a major source of disability.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Foot deformities, namely forefoot cavus, clawtoes, hindfoot varus, and ankle instability, are frequently observed and are a major source of the disability associated with CMT"
+        }
+      ],
+      "part": "Feet",
+      "name": "Foot deformities"
+    },
+    {
+      "text": "The arms and hands can also be affected, leading to a decrease in fine motor skills.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "As far as the upper limbs are concerned, fine motor skills decrease."
+        }
+      ],
+      "part": "Arms and hands",
+      "name": "Upper limbs"
+    },
+    {
+      "text": "The spine can be affected, with scoliosis (curvature of the spine) occurring in some cases.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Scoliosis is less common but may occur in one-third to half of cases, usually with kyphoscoliosis."
+        }
+      ],
+      "part": "Spine",
+      "name": "Scoliosis"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A diagnosis is made by carefully assessing the clinical presentation, the mode of inheritance, and performing nerve-conduction studies and DNA testing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnostic approach requires careful assessment of clinical presentation and mode of inheritance, nerve-conduction studies, and DNA testing"
+        }
+      ]
+    },
+    {
+      "text": "Nerve conduction studies can show features that mimic acquired demyelinating disease, which can make the diagnosis challenging.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This is confounded, though, by the observation that EDx findings mimicking acquired demyelinating disease may be seen occasionally, particularly in certain CMT subtypes, such as CMTX, CMT1B, CMT1C, and CMT4J."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing is important to confirm the diagnosis and to avoid unnecessary treatments for other conditions.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Informative genetic testing is particularly helpful in these cases to ultimately clarify the diagnosis and to avoid unnecessary, potentially toxic immunosuppressive treatments."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The condition can be mistaken for acquired demyelinating disease because nerve conduction studies can show similar features.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This is confounded, though, by the observation that EDx findings mimicking acquired demyelinating disease may be seen occasionally, particularly in certain CMT subtypes, such as CMTX, CMT1B, CMT1C, and CMT4J."
+        }
+      ],
+      "name": "Acquired demyelinating disease"
+    },
+    {
+      "text": "Other forms of hereditary neuropathy, such as hereditary motor neuropathy or distal myopathy, can also look similar and need to be ruled out.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "EDx can be used to confirm a clinically suspected sensorimotor polyneuropathy and exclude other possible mimicking conditions such as hereditary motor neuropathy or distal myopathy."
+        }
+      ],
+      "name": "Hereditary motor neuropathy or distal myopathy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Physiotherapy and resistance training can improve strength and the ability to carry out daily activities.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "strength or endurance trainings improve functionality and ADLs of affected patients"
+        },
+        {
+          "src": "S6",
+          "quote": "Resistance training improved strength and ADLs equally in men and women."
+        }
+      ],
+      "name": "Physiotherapy and resistance training",
+      "use": "To improve strength and daily activities",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A brace that supports the ankle and foot may help people walk more efficiently. This is especially true if they have weak muscles that lift the front of the foot.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ankle foot orthoses can improve walking economy in patients with significant ankle dorsiflexion weakness."
+        }
+      ],
+      "name": "Ankle-foot orthoses",
+      "use": "To improve walking economy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery may be needed to correct severe foot deformities.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Orthopedic surgery is frequently required for CMT patients to correct severe foot deformities."
+        }
+      ],
+      "name": "Orthopedic surgery",
+      "use": "To correct severe foot deformities",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ascorbic acid (vitamin C) has been studied as a treatment but has not been shown to be effective in adults with Charcot-Marie-Tooth disease type 1A.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Ascorbic acid supplementation had no significant effect on neuropathy compared with placebo after 2 years, suggesting that no evidence is available to support treatment with ascorbic acid in adults with CMT1A."
+        }
+      ],
+      "name": "Ascorbic acid",
+      "use": "To improve neuropathy",
+      "watch": "It has not been shown to be effective in human trials.",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can affect daily activities, with foot and ankle weakness and impaired balance being common issues.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "407 participants returned the survey, identifying foot and ankle weakness (99.7%) and impaired balance (98.6%) as the most prevalent themes."
+        }
+      ],
+      "title": "Daily activities"
+    },
+    {
+      "text": "Pain, fatigue, and activity limitations can also be significant, and these may be more common in women.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "Several themes were more prevalent in women with Charcot-Marie-Tooth, including activity limitations, pain, fatigue, hip-thigh weakness, and gastrointestinal issues."
+        }
+      ],
+      "title": "Pain and fatigue"
+    },
+    {
+      "text": "The condition is slowly progressive, and there may be long periods where it seems to stay the same.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Progression is very slow and there may be long stand-by periods."
+        }
+      ],
+      "title": "Progression"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "Could the nerve conduction results be mistaken for another condition?",
+        "What does the genetic test result mean for our family?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What type of physiotherapy is best for us?",
+        "Do we need an ankle-foot orthosis, and if so, what kind?",
+        "When would surgery for foot deformities be considered?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of our other children having the condition?",
+        "Should other family members be tested?",
+        "What support is available for us as a family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is no scientific evidence yet on the best way to provide rehabilitation treatment for this condition.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Although the conservative intervention is the only treatment for the disease, there is no scientific evidence so far on rehabilitation treatment."
+        }
+      ]
+    }
+  ]
+}

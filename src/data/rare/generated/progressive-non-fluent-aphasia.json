@@ -1,0 +1,417 @@
+{
+  "orpha": "100070",
+  "slug": "progressive-non-fluent-aphasia",
+  "name": "Progressive non-fluent aphasia",
+  "synonyms": [
+    "Agramatic variant of PPA",
+    "Agramatic variant of primary progressive aphasia",
+    "Non-fluent variant PPA"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:100070",
+      "url": "https://www.orpha.net/en/disease/detail/100070",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Giagkou 2024: Cerebrospinal Fluid Total and Phosphorylated Tau Protein in Behavioral Variant Frontotemporal Dementia, Progressive Supranuclear Palsy, Corticobasal Syndrome and Non-Fluent Agrammatic Primary Progressive Aphasia: A Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.3390/biomedicines12081781",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Cotelli 2012: Prefrontal cortex rTMS enhances action naming in progressive non-fluent aphasia",
+      "url": "https://doi.org/10.1111/j.1468-1331.2012.03699.x",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Hodges 2008: Repeat and Point: differentiating semantic dementia from progressive non-fluent aphasia",
+      "url": "https://doi.org/10.1016/j.cortex.2007.08.018",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Cotelli 2025: A multi-modal approach for the treatment of non-fluent/agrammatic variant of Primary Progressive Aphasia",
+      "url": "https://doi.org/10.1093/braincomms/fcaf295",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Progressive non-fluent aphasia is an adult-onset condition that causes non-fluent speech with naming impairment and grammatical errors. Frontotemporal dementia and frontotemporal cerebral atrophy are very frequent in people with this condition.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Progressive non-fluent aphasia. ORPHA:100070. Also called: Agramatic variant of PPA; Agramatic variant of primary progressive aphasia; Non-fluent variant PPA."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adult."
+      },
+      {
+        "src": "S1",
+        "quote": "Frontotemporal dementia: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Frontotemporal cerebral atrophy: Very frequent (99-80%)."
+      },
+      {
+        "src": "S3",
+        "quote": "Progressive non-fluent aphasia (PNFA) is a neurodegenerative disorder that is characterized by non-fluent speech with naming impairment and grammatical errors."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Progressive non-fluent aphasia is a neurodegenerative condition that primarily affects speech and language. It is classified as a variant of primary progressive aphasia and is strongly associated with frontotemporal dementia. The condition is characterised by non-fluent speech, often accompanied by grammatical errors and difficulty finding words.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Progressive non-fluent aphasia (PNFA) is a neurodegenerative disorder that is characterized by non-fluent speech with naming impairment and grammatical errors."
+        },
+        {
+          "src": "S1",
+          "quote": "Progressive non-fluent aphasia. ORPHA:100070. Also called: Agramatic variant of PPA; Agramatic variant of primary progressive aphasia; Non-fluent variant PPA."
+        },
+        {
+          "src": "S1",
+          "quote": "Frontotemporal dementia: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Imaging studies frequently show atrophy in the frontotemporal and temporal areas of the brain. The underlying pathology is often related to tau protein accumulation, although other proteins can also be involved.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Frontotemporal cerebral atrophy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Temporal cortical atrophy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Patients with nfa-PPA most commonly harbor an FTLD-tau pathology, followed by FTLD-TDP and rarely AD."
+        }
+      ]
+    },
+    {
+      "text": "In one study, people with progressive non-fluent aphasia had no significant deficit on a pointing task that tested word comprehension, but were impaired at repeating words. This helps distinguish it from semantic dementia, where word comprehension is significantly affected.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients with SD were consistently impaired relative to PNFA patients and controls on the comprehension (pointing) component of the task, whereas patients with PNFA showed no significant deficit on pointing but were impaired at the production (repeating) component."
+        },
+        {
+          "src": "S5",
+          "quote": "The non-fluent/agrammatic variant of primary progressive aphasia is a neurodegenerative disorder characterized by effortful language production and impaired comprehension of grammatically complex sentences."
+        }
+      ]
+    },
+    {
+      "text": "Management includes speech and language therapy. Research into non-invasive brain stimulation, such as transcranial magnetic stimulation and transcranial direct current stimulation, is ongoing to see if these techniques can help improve naming and language performance.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Future studies on the potential of a rehabilitative protocol using rTMS applied to the DLPFC in this orphan disorder are required."
+        },
+        {
+          "src": "S5",
+          "quote": "Our results support the beneficial effects of individualized language rehabilitation treatment in combination with anodal transcranial direct current stimulation in agrammatic variant of primary progressive aphasia patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Annual incidence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "value": "Adult"
+    },
+    {
+      "text": "Common brain changes",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Frontotemporal cerebral atrophy: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Frontotemporal atrophy"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The underlying pathology is often related to tau protein accumulation, although other proteins can also be involved.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with nfa-PPA most commonly harbor an FTLD-tau pathology, followed by FTLD-TDP and rarely AD."
+        }
+      ]
+    },
+    {
+      "text": "Speech becomes effortful, and understanding of grammatically complex sentences is impaired.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The non-fluent/agrammatic variant of primary progressive aphasia is a neurodegenerative disorder characterized by effortful language production and impaired comprehension of grammatically complex sentences."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition begins in adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adult",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain shows shrinkage in the front and temporal lobes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Frontotemporal cerebral atrophy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Temporal cortical atrophy: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Frontotemporal atrophy"
+    },
+    {
+      "text": "Speech is affected, becoming non-fluent and grammatically incorrect. Writing can also be impacted.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Progressive non-fluent aphasia (PNFA) is a neurodegenerative disorder that is characterized by non-fluent speech with naming impairment and grammatical errors."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysgraphia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Speech and language",
+      "name": "Aphasia"
+    },
+    {
+      "text": "Some people may develop parkinsonism.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Parkinsonism: Occasional (29-5%)."
+        }
+      ],
+      "part": "Movement",
+      "name": "Parkinsonism"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A specific test called the Repeat and Point test can help tell this condition apart from semantic dementia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The Repeat and Point test is particularly appropriate for routine use in a clinical context: it is quick and easy to administer and score; it reliably discriminated between the two patient groups, SD and PNFA; and it offers a simple rule of thumb, i.e., the Repeat-to-Point ratio, to aid in the diagnosis of these two language variants of frontotemporal dementia (FTD)."
+        }
+      ]
+    },
+    {
+      "text": "Spinal fluid tests for tau protein are not currently reliable enough to diagnose this specific condition on their own.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Due to significant between-group overlap, CSF t-tau and p-tau cannot be implemented as biomarkers of tauopathy."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "In semantic dementia, people are impaired on the comprehension component of language tasks, whereas in progressive non-fluent aphasia, the main problem is producing speech.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients with SD were consistently impaired relative to PNFA patients and controls on the comprehension (pointing) component of the task, whereas patients with PNFA showed no significant deficit on pointing but were impaired at the production (repeating) component."
+        }
+      ],
+      "name": "Semantic dementia"
+    },
+    {
+      "text": "Alzheimer's disease is a rare cause of progressive non-fluent aphasia, which most commonly has an underlying tau protein pathology.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with nfa-PPA most commonly harbor an FTLD-tau pathology, followed by FTLD-TDP and rarely AD."
+        }
+      ],
+      "name": "Alzheimer's disease"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Individualized language rehabilitation treatment has been shown to have beneficial effects when combined with anodal transcranial direct current stimulation.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Our results support the beneficial effects of individualized language rehabilitation treatment in combination with anodal transcranial direct current stimulation in agrammatic variant of primary progressive aphasia patients."
+        }
+      ],
+      "name": "Speech and language therapy",
+      "use": "Communication support",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A study of ten patients found that repetitive transcranial magnetic stimulation could help with naming actions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ten patients with a diagnosis of PNFA were enrolled."
+        },
+        {
+          "src": "S3",
+          "quote": "Our study demonstrated that rTMS improved action naming in subjects with PNFA, possibly due to the modulation of DLPFC pathways and a facilitation effect on lexical retrieval processes."
+        }
+      ],
+      "name": "Transcranial magnetic stimulation",
+      "use": "Naming improvement",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Transcranial direct current stimulation is another form of brain stimulation. A study of 47 patients found that combining it with language therapy improved naming of objects.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Forty-seven agrammatic variant of primary progressive aphasia patients were consecutively enrolled and randomized into one of three groups that received the following treatments: (i) anodal transcranial direct current stimulation over the left dorsolateral prefrontal cortex during individualized language rehabilitation treatment; (ii) placebo transcranial direct current stimulation during individualized language rehabilitation treatment; or (iii) anodal transcranial direct current stimulation with computerized cognitive training."
+        },
+        {
+          "src": "S5",
+          "quote": "At T1, the enhancement in the oral naming of treated and untreated objects was significantly greater in patients who underwent anodal transcranial direct current stimulation during individualized language rehabilitation treatment."
+        }
+      ],
+      "name": "Transcranial direct current stimulation",
+      "use": "Naming improvement",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can be inherited, but it is often caused by a mix of genetic and other factors. Some genes, such as MAPT and GRN, are known to be involved.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial, Not applicable."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: PSEN1, CHMP2B, TREM2, VCP, MAPT, GRN, C9ORF72, TMEM106B."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    },
+    {
+      "text": "The inheritance pattern is multigenic or multifactorial.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial, Not applicable."
+        }
+      ],
+      "q": "What is the chance my child will get this?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some people may experience changes in mood, such as depression or anxiety.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Depression: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anxiety: Frequent (79-30%)."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do I need to confirm the diagnosis?",
+        "How will this condition affect my speech in the next few years?",
+        "Who is the best person to talk to about speech therapy?"
+      ]
+    },
+    {
+      "when": "When planning care",
+      "qs": [
+        "What are the different types of brain stimulation and are they right for me?",
+        "How can I get support for my family members who are carers?",
+        "What should I do if I start to feel very low or anxious?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "Should I have a genetic test to see if I have a specific gene change?",
+        "How can I make sure my wishes are known if I can no longer speak for myself?",
+        "Are there any clinical trials I could join?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is no reliable spinal fluid test that can diagnose this condition with certainty. Researchers are looking for better markers.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Novel biomarkers with molecular specificity for tau are needed to facilitate the early and accurate in vivo diagnosis of tauopathies."
+        }
+      ]
+    }
+  ]
+}

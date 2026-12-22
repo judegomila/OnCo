@@ -1,0 +1,482 @@
+{
+  "orpha": "137839",
+  "slug": "lemierre-syndrome",
+  "name": "Lemierre syndrome",
+  "synonyms": [
+    "Lemierre postanginal sepsis",
+    "Postanginal sepsis secondary to orophyngeal infection",
+    "Septic phlebitis of the internal jugular vein"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:137839",
+      "url": "https://www.orpha.net/en/disease/detail/137839",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Adedeji 2021: Anticoagulation Strategies in the Management of Lemierre Syndrome: A Systematic Review of the Literature",
+      "url": "https://doi.org/10.1177/1060028020957620",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Valerio 2021: Management of Lemierre Syndrome",
+      "url": "https://doi.org/10.23736/s0026-4806.21.07497-8",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Valerio 2021: Patients with Lemierre syndrome have a high risk of new thromboembolic complications, clinical sequelae and death: an analysis of 712 cases",
+      "url": "https://doi.org/10.1111/joim.13114",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Gore 2020: Lemierre Syndrome: A Meta-analysis",
+      "url": "https://doi.org/10.1055/s-0039-3402433",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Valerio 2020: Lemierre syndrome: Current evidence and rationale of the Bacteria-Associated Thrombosis, Thrombophlebitis and LEmierre syndrome (BATTLE) registry",
+      "url": "https://doi.org/10.1016/j.thromres.2020.10.002",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Pleming 2022: Cardiac and Cerebral Arterial Complications of Lemierre Syndrome: Results from a Systematic Review and Individual Patient Data Meta-analysis",
+      "url": "https://doi.org/10.1055/a-1694-8723",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Venditto 2023: Lung abscess as a complication of Lemierre Syndrome in adolescents: a single center case reports and review of the literature",
+      "url": "https://doi.org/10.1186/s13052-023-01499-4",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "García-Salido 2017: Pediatric Disseminated Lemierre Syndrome in 2 Infants: Not Too Young for an Ancient Disease",
+      "url": "https://doi.org/10.1097/pec.0000000000000570",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Agonafir 2025: Lemierre syndrome: A case report and literature review on atypical presentation",
+      "url": "https://doi.org/10.1097/md.0000000000042823",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Lemierre syndrome is a rare infection that starts in the throat or mouth and spreads to a vein in the neck, causing a blood clot. The infection can then travel to the lungs and other parts of the body.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Lemierre Syndrome is a rare form of septic thrombophlebitis of the head and neck veins, most typically of the internal jugular vein, which affects otherwise healthy adolescents and young adults after an oropharyngitis or other local infection."
+      },
+      {
+        "src": "S10",
+        "quote": "The syndrome originates commonly from an upper respiratory infection such as pharyngotonsillitis, acute otitis media, cervical lymphadenitis, sinusitis, or odontogenic abscess, and may result in multiorgan metastasis, more frequently leading to pulmonary complications, especially lung abscesses."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Lemierre syndrome is a rare but serious infection that usually starts in the throat or mouth. It causes a blood clot in a vein in the neck, most often the internal jugular vein. The infection can then spread to the lungs and other organs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Lemierre Syndrome is a rare form of septic thrombophlebitis of the head and neck veins, most typically of the internal jugular vein, which affects otherwise healthy adolescents and young adults after an oropharyngitis or other local infection."
+        },
+        {
+          "src": "S10",
+          "quote": "The syndrome originates commonly from an upper respiratory infection such as pharyngotonsillitis, acute otitis media, cervical lymphadenitis, sinusitis, or odontogenic abscess, and may result in multiorgan metastasis, more frequently leading to pulmonary complications, especially lung abscesses."
+        }
+      ]
+    },
+    {
+      "text": "The infection is most often caused by a bacterium called Fusobacterium necrophorum, which is normally found in the mouth. Other bacteria can also cause it. The condition usually affects teenagers and young adults who were previously healthy.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Fusobacterium necrophorum is an anaerobic, gram-negative, non-motile, filamentous, non-spore forming bacillus found in the oral cavity, gastrointestinal tract, and female genital tract, responsible of a rare disease named Lemierre Syndrome, characterized by septic thrombophlebitis of the internal jugular vein, which mainly affects previously healthy adolescents and young adults"
+        },
+        {
+          "src": "S12",
+          "quote": "Members of the normal oropharyngeal flora usually cause LS. The most common causative bacterium is Fusobacterium necrophorum, an anaerobic commensal gram-negative bacillus of the oral flora."
+        }
+      ]
+    },
+    {
+      "text": "Treatment usually involves antibiotics. Doctors may also use blood-thinning medicine, but this is debated. Surgery is often needed for septic lesions elsewhere in the body.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The mainstay of the treatment is antibiotic therapy; anticoagulation is often used, but its role is controversial. Surgical treatment is often necessary in case of peripheral septic lesions."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be serious. Some people develop complications such as lung abscesses. About one in ten people may have long-term problems, often nerve weakness or movement limits.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Clinical sequelae were reported in 65 (10.4%, 8.2-13.0%) individuals, often consisting of cranial nerve palsy (n = 24) and orthopaedic limitations (n = 19)."
+        },
+        {
+          "src": "S10",
+          "quote": "The pulmonary manifestations vary in severity, ranging from nodules with or without a necrotic cavity, pleural effusion, to necrotizing pneumonia, empyema, and abscesses, as it can be deduced from Table ."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Europe: 1-5 / 10 000. Annual incidence, Denmark: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 per 10,000 people per year in Europe"
+    },
+    {
+      "text": "Who it usually affects",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Lemierre Syndrome is a rare form of septic thrombophlebitis of the head and neck veins, most typically of the internal jugular vein, which affects otherwise healthy adolescents and young adults after an oropharyngitis or other local infection."
+        }
+      ],
+      "value": "Teenagers and young adults"
+    },
+    {
+      "text": "What it is caused by",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Fusobacterium necrophorum is an anaerobic, gram-negative, non-motile, filamentous, non-spore forming bacillus found in the oral cavity, gastrointestinal tract, and female genital tract, responsible of a rare disease named Lemierre Syndrome, characterized by septic thrombophlebitis of the internal jugular vein, which mainly affects previously healthy adolescents and young adults"
+        }
+      ],
+      "value": "Fusobacterium necrophorum"
+    },
+    {
+      "text": "How serious it can be",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The incidence is 0.6 to 2.3 cases per million with a mortality rate of 4% to 18%."
+        }
+      ],
+      "value": "4% to 18% of people die"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person gets an infection in the throat, mouth, or another part of the head and neck. This is often a sore throat or tonsillitis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The syndrome originates commonly from an upper respiratory infection such as pharyngotonsillitis, acute otitis media, cervical lymphadenitis, sinusitis, or odontogenic abscess"
+        }
+      ]
+    },
+    {
+      "text": "The infection spreads from the throat into the tissues around it and into a vein in the neck, usually the internal jugular vein.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The primary infection is followed by local invasion into the pharyngeal space and the IJV, leading to septic thrombophlebitis, typically occurring within an interval of 1 to 3 weeks"
+        }
+      ]
+    },
+    {
+      "text": "A blood clot forms in the infected vein. The clot can break loose and carry the infection to other parts of the body, especially the lungs.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The syndrome originates from an upper respiratory infection that spreads to the IJV, causing septic thrombophlebitis, which results in multiorgan metastasis, and more frequently pulmonary complications."
+        }
+      ]
+    },
+    {
+      "text": "The person develops symptoms such as fever, sore throat, and neck pain.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Symptoms are typically fever, rigor, sore throat, dysphagia, and unilateral neck pain."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In babies and young children, the infection often starts in the ear or neck glands. In teenagers, it usually starts in the throat. In adults, it can start in the sinuses or teeth.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "in children, it usually originates from neck lymphadenitis or acute otitis media, in adolescents from pharyngotonsillitis, whereas in adults from sinusitis and odontogenic infections."
+        }
+      ],
+      "age": "Babies to adults",
+      "title": "Where the infection starts"
+    },
+    {
+      "text": "The condition most often affects teenagers and young adults. The median age in one large study was 21 years.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The median age was 21 (Q1-Q3: 17-33) years, and 295 (41%) were female."
+        }
+      ],
+      "age": "Teenagers and young adults",
+      "title": "Who is most affected"
+    }
+  ],
+  "body": [
+    {
+      "text": "The neck: A blood clot in the internal jugular vein can cause swelling, tenderness, and limited head movement.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Signs of IJVT include unilateral neck swelling, tenderness at the ipsilateral angle of the mandible or induration over the neck or along the sternocleidomastoid muscle, and limitation of the head’s movements"
+        }
+      ],
+      "part": "Neck",
+      "name": "Blood clot in the neck vein"
+    },
+    {
+      "text": "The lungs: The infection can spread to the lungs, causing lung abscesses, pneumonia, or fluid around the lungs.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The pulmonary manifestations vary in severity, ranging from nodules with or without a necrotic cavity, pleural effusion, to necrotizing pneumonia, empyema, and abscesses, as it can be deduced from Table ."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lung abscesses and pneumonia"
+    },
+    {
+      "text": "The joints: The infection can spread to large joints such as the hips, shoulders, and knees, causing joint pain or infection.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The second most common sites affected by septic emboli are the large joints such as hips, shoulders, and knees with manifestations that range from arthralgia to septic arthritis, rarely osteomyelitis."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joint infection"
+    },
+    {
+      "text": "The brain and heart: The infection can affect the brain, causing strokes, or the heart, causing pericardial complications.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The most frequent arterial complications were carotid involvement (52.7%), stroke (38.2%), and pericardial complications (20%)."
+        }
+      ],
+      "part": "Brain and heart",
+      "name": "Brain and heart problems"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors look for three things: an infection in the throat or head and neck, a blood clot in the neck vein, and a specific bacterium in the blood. These criteria are used to make the diagnosis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "three criteria could be considered to make diagnosis of LS: Consistent site of primary infection. Isolation on blood cultures of causative pathogen, mainly FN. IJVT with or without metastatic complications."
+        }
+      ]
+    },
+    {
+      "text": "Imaging tests such as ultrasound or CT scans are used to find the blood clot in the neck vein. Ultrasound is often tried first, but a CT scan may be needed if the ultrasound is not clear.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "ultrasonography is useful to detect the thrombus that appears hyperechoic with decreased or absent blood flow; the doppler ultrasound may demonstrate loss of respiratory phasicity and cardiac pulsatility of the IJV, which indicates a more proximal thrombus in a vein that is not accessible with ultrasound. However, even the ultrasound could miss the thrombus due to coexistent edema or adenopathy; in such cases, contrast-enhanced CT (CECT), or Magnetic Resonance Imaging (MRI), may be required to confirm the presence of a thrombus and characterize the extent of disease."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be difficult because the condition is rare and some doctors may not know about it.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Due to the rarity of the syndrome, the inexperience of clinicians, and the absence of an international consensus the diagnosis of LS appears challenging"
+        },
+        {
+          "src": "S12",
+          "quote": "Despite the existence of a characteristic clinical presentation, many clinicians remain unaware of this rare condition, which can lead to delayed diagnosis and potentially fatal consequences."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Lemierre syndrome can be mistaken for a simple sore throat or tonsillitis, especially in the early stages.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Pediatricians should be aware of the first clinical manifestations of LS that are frequently preceded by signs and symptoms of the initial infection as a pharyngotonsillitis with hyperemic, exudative, ulcerated, but even normal tonsils, or resolved by the time thrombotic and septic complications occur"
+        }
+      ],
+      "name": "Sore throat or tonsillitis"
+    },
+    {
+      "text": "It can be mistaken for other conditions that cause lung problems. Doctors need to think about Lemierre syndrome when a patient has signs of septic emboli.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Lungs are commonly involved, so clinicians should include LS in the differential diagnosis in patients with signs related to septic emboli, as dyspnea, cough, respiratory distress, chest pain"
+        }
+      ],
+      "name": "Pneumonia or lung abscess"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Antibiotics are the main treatment. They are given by drip into a vein at first, and then by mouth. Metronidazole is usually the first choice.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The mainstay of the treatment is antibiotic therapy"
+        },
+        {
+          "src": "S10",
+          "quote": "Generally, clinical improvement can be seen in one week, allowing to switch to the oral route after two weeks of intravenous antibiotics; metronidazole is usually the first choice, thanks to its activity against FN, good penetration in the tissue, and good oral availability."
+        }
+      ],
+      "name": "Antibiotics",
+      "use": "To treat the infection",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery may be needed to drain a pus collection or to remove part of the infected vein if sepsis or septic emboli continue.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Surgical treatment is often necessary in case of peripheral septic lesions."
+        },
+        {
+          "src": "S12",
+          "quote": "If a purulent fluid collection is present, surgical drainage should be considered. If the patient continues to experience persistent sepsis or ongoing septic emboli, surgical ligation or excision of the IJV should be performed."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To drain a pus collection or remove part of the infected vein",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The cause of Lemierre syndrome is multifactorial, including host factors, co-infections, and bacterial virulence.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The pathogenesis of LS is multifactorial, including host predisposing factors, viral and bacterial co-infections, and bacterium virulence factors."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "After treatment, some people may have long-term problems such as nerve weakness or movement limits. About one in ten people may have these problems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Clinical sequelae were reported in 65 (10.4%, 8.2-13.0%) individuals, often consisting of cranial nerve palsy (n = 24) and orthopaedic limitations (n = 19)."
+        }
+      ],
+      "title": "Long-term problems"
+    },
+    {
+      "text": "People who have had Lemierre syndrome may need follow-up appointments with close clinical and imaging monitoring.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Therefore, a timely diagnosis, close clinical/imaging monitoring and a multidisciplinary management appear necessary."
+        }
+      ],
+      "title": "Follow-up"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should blood-thinning medicine be used?",
+      "a": {
+        "text": "One review found that blood-thinning medicine was both effective and safe in Lemierre syndrome.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Conclusions Anticoagulation is both efficacious and safe in LS, including treatment using a DOAC."
+          }
+        ]
+      },
+      "b": {
+        "text": "One meta-analysis did not find a clear benefit of blood-thinning medicine on the vein opening up or on death.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Conclusion The present meta-analysis did not demonstrate a statistically significant effect on vessel recanalization or mortality for patients treated with anticoagulation versus patients not anticoagulated in the Lemierre syndrome literature."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do you need to do to confirm the diagnosis?",
+        "What is the name of the bacterium that is causing the infection?",
+        "How serious is the infection, and where has it spread to?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What antibiotics will you give, and for how long?",
+        "Do you think blood-thinning medicine is needed, and why?",
+        "What signs should we watch for that mean the infection is getting worse?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "How will you check that the infection has gone away?",
+        "What long-term problems should we watch for?",
+        "When can we go back to normal activities?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Doctors do not know the best type of antibiotic to use or how long to give it for. There have been no large studies to answer these questions.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Open issues in the management of LS are the choice of the most appropriate antibiotic and anticoagulant regime and their duration; given the rarity of LS, multicentric randomized clinical trials, and international consensus are needed to better define and standardize the clinical care."
+        }
+      ]
+    },
+    {
+      "text": "Doctors are unsure about the role of blood-thinning medicine. There are no specific guidelines for its management, aside from standard antibiotic care. There is ongoing debate about the potential use of high-dose anticoagulation.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "There are no specific guidelines on its management other than usual antibiotic stewardship, with ongoing debate on the potential role of therapeutic-dose anticoagulation."
+        }
+      ]
+    },
+    {
+      "text": "Lemierre syndrome has more than one cause. It can involve a person’s own risk factors, a virus and a bacteria at the same time, and how aggressive the bacteria is.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The pathogenesis of LS is multifactorial, including host predisposing factors, viral and bacterial co-infections, and bacterium virulence factors."
+        }
+      ]
+    }
+  ]
+}

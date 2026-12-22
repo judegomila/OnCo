@@ -1,0 +1,403 @@
+{
+  "orpha": "662255",
+  "slug": "grisel-syndrome",
+  "name": "Grisel syndrome",
+  "synonyms": [
+    "Atlantoaxial non-traumatic subluxation"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:662255",
+      "url": "https://www.orpha.net/en/disease/detail/662255",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Spennato 2015: Grisel Syndrome Following Adenoidectomy: Surgical Management in a Case with Delayed Diagnosis",
+      "url": "https://doi.org/10.1016/j.wneu.2015.04.060",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Macki 2022: Surgical management of Grisel syndrome in the adult patient: illustrative case",
+      "url": "https://doi.org/10.3171/case21692",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Anania 2019: Grisel Syndrome in Pediatric Age: A Single-Center Italian Experience and Review of the Literature",
+      "url": "https://doi.org/10.1016/j.wneu.2019.02.035",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Koru 2025: Grisel syndrome in pediatric rheumatic diseases as a rarely recognized complication: case-based review",
+      "url": "https://doi.org/10.1007/s10067-025-07724-1",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Heck 2026: The Grisel Syndrome: early interdisciplinary treatment needed to prevent severe upper cervical deformity - Experience from a high-volume spine center and systematic review of existing literature",
+      "url": "https://doi.org/10.1016/j.ijporl.2025.112656",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Grisel syndrome is a rare, non-traumatic condition where the top two neck bones slip out of place after throat inflammation or surgery. It can lead to severe nerve problems.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Grisel syndrome is a nontraumatic rotatory subluxation of the atlantoaxial joint, following nasopharyngeal inflammation or ear, nose, and throat (ENT) procedures."
+      },
+      {
+        "src": "S7",
+        "quote": "Grisel syndrome (GS) is a rare, non-traumatic atlantoaxial rotatory subluxation that predominantly affects children and can lead to severe neurological complications such as quadriplegia, radiculopathy, and respiratory arrest."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Grisel syndrome is a rare, non-traumatic rotatory subluxation of the atlantoaxial joint (C1-C2). It typically follows nasopharyngeal inflammation or ear, nose, and throat (ENT) procedures. The condition is predominantly seen in children, with an estimated 68% of cases involving those under 12 years old.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Grisel syndrome is a nontraumatic rotatory subluxation of the atlantoaxial joint, following nasopharyngeal inflammation or ear, nose, and throat (ENT) procedures."
+        },
+        {
+          "src": "S3",
+          "quote": "Known as a pediatric disease, an estimated 68% of cases involve children younger than 12 years, and 90% of subjects are younger than 21 years."
+        },
+        {
+          "src": "S7",
+          "quote": "Grisel syndrome (GS) is a rare, non-traumatic atlantoaxial rotatory subluxation that predominantly affects children and can lead to severe neurological complications such as quadriplegia, radiculopathy, and respiratory arrest."
+        }
+      ]
+    },
+    {
+      "text": "The pathophysiology in children is suggested to be caused by a two-hit hypothesis, where pre-existing ligamentous laxity at the atlantoaxial joint is destabilized by a cervical inflammatory process. This leads to muscle spasms and painful torticollis. In contrast, adult cases are often characterized by frank osteomyelitis and weakening of the ligamentous constructs, leading to gross instability.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pediatric Grisel syndrome has been suggested to be caused by a two-hit hypothesis, in which children with preexisting laxity in the atlantoaxial ligamentous complex develop muscle spasms and a painful torticollis in the setting of a cervical inflammatory process."
+        },
+        {
+          "src": "S3",
+          "quote": "Comparatively, adult Grisel syndrome is often characterized by frank osteomyelitis of the OAA articulations, weakening of the ligamentous constructs, and gross instability that results in a rotatory subluxation of the occipitocervical junction."
+        }
+      ]
+    },
+    {
+      "text": "The syndrome is frequently underrecognized and can be diagnosed late, which may lead to irreversible upper cervical deformity and permanent loss of mobility. A systematic review found that the average time to diagnosis for severe cases (occipito-atlantoaxial rotatory dislocation) was 5.9 months. Early recognition and interdisciplinary treatment are crucial to prevent progression.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "GS and OAARD are underrecognized and often diagnosed late, causing irreversible deformity and permanent loss of upper cervical spine mobility."
+        },
+        {
+          "src": "S8",
+          "quote": "The average time to diagnosis of OAARD was 5.9 months (0.5-18 months)."
+        }
+      ]
+    },
+    {
+      "text": "In children, the initial approach is typically conservative, involving close reduction and immobilization. Surgery is indicated if conservative treatment fails. In adults, surgical stabilization is more frequently required.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The initial nonsurgical management consists of close reduction and immobilization. Surgical fixation is indicated in cases of conservative treatment failure."
+        },
+        {
+          "src": "S3",
+          "quote": "Comparatively, adult Grisel syndrome, although much rarer, is more frequently managed surgically."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Known as a pediatric disease, an estimated 68% of cases involve children younger than 12 years, and 90% of subjects are younger than 21 years."
+        }
+      ],
+      "value": "68% under 12 years"
+    },
+    {
+      "text": "Initial conservative management in children",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A systematic review of 171 cases of pediatric Grisel syndrome found that 96% of children were initially managed conservatively, with only 12% requiring surgery as either a first- or second-line treatment."
+        }
+      ],
+      "value": "96% initially managed conservatively"
+    },
+    {
+      "text": "Time to diagnosis (severe cases)",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The average time to diagnosis of OAARD was 5.9 months (0.5-18 months)."
+        }
+      ],
+      "value": "5.9 months"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Grisel syndrome follows nasopharyngeal inflammation or ear, nose, and throat (ENT) procedures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Grisel syndrome is a nontraumatic rotatory subluxation of the atlantoaxial joint, following nasopharyngeal inflammation or ear, nose, and throat (ENT) procedures."
+        }
+      ]
+    },
+    {
+      "text": "Grisel syndrome is a condition where the top two neck bones slip out of place after an infection or procedure in the head or neck. The ligaments that hold the first and second neck bones together can be damaged. This lets the head and the first neck bone turn around the second neck bone, which stays still. This causes a twisting slip between the first and second neck bones.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Grisel syndrome refers to nontraumatic atlantoaxial rotary subluxation after head and neck infections or procedures. Disruption of the ligamentous complex at C1-C2 causes the head and C1 vertebrae to swivel along a relatively stationary C2 and subaxial spine, resulting in a unique rotational subluxation of C1 on C2."
+        }
+      ]
+    },
+    {
+      "text": "The ligaments become loose or weakened, and the top neck bone (C1) starts to rotate around the second one (C2).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Disruption of the ligamentous complex at C1-C2 causes the head and C1 vertebrae to swivel along a relatively stationary C2 and subaxial spine, resulting in a unique rotational subluxation of C1 on C2."
+        }
+      ]
+    },
+    {
+      "text": "The patient presented with torticollis and left upper extremity weakness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Because of the highly unstable craniocervical junction, the patient presented with torticollis and left upper extremity weakness."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Most cases (68%) occur in children under 12. They often respond well to conservative management.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Known as a pediatric disease, an estimated 68% of cases involve children younger than 12 years, and 90% of subjects are younger than 21 years."
+        },
+        {
+          "src": "S3",
+          "quote": "Children typically respond well to conservative management, with only a small percentage requiring surgical intervention."
+        }
+      ],
+      "age": "Childhood (under 12)",
+      "title": "Childhood"
+    },
+    {
+      "text": "90% of all cases are in people under 21.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Known as a pediatric disease, an estimated 68% of cases involve children younger than 12 years, and 90% of subjects are younger than 21 years."
+        }
+      ],
+      "age": "Adolescence (under 21)",
+      "title": "Adolescence"
+    },
+    {
+      "text": "Cases are very rare. They are often more severe, involving frank osteomyelitis, and are more frequently managed surgically.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Comparatively, adult Grisel syndrome, although much rarer, is more frequently managed surgically."
+        },
+        {
+          "src": "S3",
+          "quote": "Comparatively, adult Grisel syndrome is often characterized by frank osteomyelitis of the OAA articulations, weakening of the ligamentous constructs, and gross instability that results in a rotatory subluxation of the occipitocervical junction."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The top two neck bones (C1 and C2) slip out of place, causing a twisted, stiff neck (torticollis).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Grisel syndrome is a nontraumatic rotatory subluxation of the atlantoaxial joint, following nasopharyngeal inflammation or ear, nose, and throat (ENT) procedures."
+        },
+        {
+          "src": "S3",
+          "quote": "Because of the highly unstable craniocervical junction, the patient presented with torticollis and left upper extremity weakness."
+        }
+      ],
+      "part": "Neck",
+      "name": "Neck"
+    },
+    {
+      "text": "The slipped bones can press on the spinal cord or the area where the brain meets the spine, causing weakness in the arms or legs, or trouble breathing.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Grisel syndrome (GS) is a rare, non-traumatic atlantoaxial rotatory subluxation that predominantly affects children and can lead to severe neurological complications such as quadriplegia, radiculopathy, and respiratory arrest."
+        },
+        {
+          "src": "S3",
+          "quote": "Because the infection destroyed the C1 bony arch and atlantoaxial facet joints with epidural extension, the rotated head and atlas pulled the brainstem-cervical spinal cord junction against a fixed odontoid process, resulting in a cord contusion."
+        }
+      ],
+      "part": "Spinal cord and brainstem",
+      "name": "Spinal cord and brainstem"
+    },
+    {
+      "text": "The condition often starts after an infection or surgery in this area.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Grisel syndrome is a nontraumatic rotatory subluxation of the atlantoaxial joint, following nasopharyngeal inflammation or ear, nose, and throat (ENT) procedures."
+        }
+      ],
+      "part": "Ears, nose, and throat",
+      "name": "Ears, nose, and throat"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is often missed or diagnosed late. Scans like CT and MRI are used to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "GS and OAARD are underrecognized and often diagnosed late, causing irreversible deformity and permanent loss of upper cervical spine mobility."
+        },
+        {
+          "src": "S6",
+          "quote": "Radiologic confirmation of the diagnosis, with computed tomography and magnetic resonance imaging studies, was carried out."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "If a child has a painful twisted neck after a cold, throat or ear surgery, or a small injury, doctors should assume it is Grisel syndrome until they can prove it is not. Doctors used scans to confirm the diagnosis. These scans were computed tomography and magnetic resonance imaging.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Painful torticollis following upper respiratory tract infection, otorhinolaryngological surgery, or minor trauma should be treated as GS until proven otherwise."
+        },
+        {
+          "src": "S6",
+          "quote": "Radiologic confirmation of the diagnosis, with computed tomography and magnetic resonance imaging studies, was carried out."
+        }
+      ],
+      "name": "Stiff neck or muscle spasm"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "This is the first-line treatment for children. It involves close reduction and immobilization. A systematic review found that 96% of children were initially managed conservatively.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A systematic review of 171 cases of pediatric Grisel syndrome found that 96% of children were initially managed conservatively, with only 12% requiring surgery as either a first- or second-line treatment."
+        },
+        {
+          "src": "S6",
+          "quote": "The initial nonsurgical management consists of close reduction and immobilization."
+        }
+      ],
+      "name": "Conservative management",
+      "use": "First-line treatment for children",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery is used if conservative treatment fails to achieve a stable reduction or if it is followed by neurologic symptoms. It involves arthrodesis of the first and second cervical vertebrae.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If conservative treatment fails to achieve a stable reduction or it is followed by neurologic symptoms, arthrodesis of the first and second cervical vertebrae is indicated."
+        },
+        {
+          "src": "S6",
+          "quote": "Surgical fixation is indicated in cases of conservative treatment failure."
+        }
+      ],
+      "name": "Surgical fusion (arthrodesis)",
+      "use": "If conservative treatment fails or if there are nerve problems",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Antibiotics are part of the management of pediatric Grisel syndrome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Management of pediatric Grisel syndrome is primarily observational, with treatment focusing on immobilization in a soft collar and antibiotic therapy."
+        }
+      ],
+      "name": "Antibiotics",
+      "use": "Part of management",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Grisel syndrome is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Grisel syndrome and a related condition called OAARD are often missed or found too late. This can cause lasting damage and a permanent loss of movement in the top part of the neck.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "GS and OAARD are underrecognized and often diagnosed late, causing irreversible deformity and permanent loss of upper cervical spine mobility."
+        }
+      ],
+      "title": "Movement"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the most likely cause of my child's stiff neck?",
+        "What scans do we need to check the bones at the top of the spine?",
+        "How soon should we start treatment?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How long will my child need to wear the collar or halo vest?",
+        "What signs should we look for that mean the treatment is not working?",
+        "When will we know if surgery is needed?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "Will my child's neck be able to move normally again?",
+        "What activities should we avoid to keep the neck safe?",
+        "When can we stop the follow-up appointments?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

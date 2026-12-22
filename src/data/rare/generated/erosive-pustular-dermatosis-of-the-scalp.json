@@ -1,0 +1,473 @@
+{
+  "orpha": "222",
+  "slug": "erosive-pustular-dermatosis-of-the-scalp",
+  "name": "Erosive pustular dermatosis of the scalp",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:222",
+      "url": "https://www.orpha.net/en/disease/detail/222",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Negbenebor 2022: Nonmelanoma skin cancer in the setting of erosive pustular dermatosis of the scalp: A case series and comment on management implications",
+      "url": "https://doi.org/10.1111/dth.15584",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Wilk 2018: Erosive pustular dermatosis of the scalp: reappraisal of an underrecognized entity",
+      "url": "https://doi.org/10.1111/ddg.13387",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Karanfilian 2021: Erosive pustular dermatosis of the scalp: causes and treatments",
+      "url": "https://doi.org/10.1111/ijd.14955",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Junejo 2021: Therapeutic options for erosive pustular dermatosis of the scalp: a systematic review",
+      "url": "https://doi.org/10.1111/bjd.19026",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Piccolo 2019: Erosive Pustular Dermatosis of the Scalp: Why Do We Miss It?",
+      "url": "https://doi.org/10.1159/000500909",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Yeh 2019: Erosive pustular dermatosis of the scalp - an Australian perspective: Insights to aid clinical practice",
+      "url": "https://doi.org/10.1111/ajd.13042",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Teng 2019: Erosive pustular dermatosis of the scalp in an adolescent with near-total hair regrowth: Case report and review of the literature",
+      "url": "https://doi.org/10.1111/pde.13929",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Wollina 2023: EROSIVE PUSTULAR DERMATOSIS OF THE SCALP (EPDS) - A CASE SERIES AND SHORT REVIEW",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36864810/",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Erosive pustular dermatosis of the scalp is an uncommon inflammatory skin condition that causes sterile pustules and crusted sores on the scalp, which can lead to scarring and hair loss. It usually affects older people with sun-damaged skin, though it can occur at any age.",
+    "evidence": [
+      {
+        "src": "S12",
+        "quote": "Erosive pustular dermatosis of the scalp (EPDS) is an uncommon and possibly underreported chronic inflammatory skin disease within the spectrum of neutrophilic disorders. Although it has been reported in all ages, elderly people are more common affected. The surrounding skin often shows symptoms of chronic actinic damage."
+      },
+      {
+        "src": "S2",
+        "quote": "Erosive pustular dermatosis of the scalp (EPDS) is an inflammatory cutaneous disorder typically affecting sun-damaged skin of mature individuals. Clinical features of EPDS include sterile pustules and chronic crusted erosions that can be hyperkeratotic and lead to scarring alopecia, atrophy, and telangiectasia."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Erosive pustular dermatosis of the scalp is a rare, chronic inflammatory skin condition that primarily affects older adults with sun-damaged scalp skin. It is characterised by sterile pustules and crusted erosions that can lead to scarring, hair loss, and skin thinning. The exact cause is unknown, but it is often triggered by local trauma or surgery on the scalp.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Erosive pustular dermatosis of the scalp (EPDS) is an inflammatory dermatosis of unknown etiology. Herein, we present a review of the disease and report our own clinical and histopathological experience in eleven patients. EPDS tends to spontaneously affect bald areas of the scalp in elderly individuals. A history of previous surgery at the same site - as observed in four of our patients - is common."
+        },
+        {
+          "src": "S4",
+          "quote": "Erosive pustular dermatosis of the scalp is a rare condition which primarily affects older women after local trauma and has historically been treated with topical steroids. As it is a rare entity and resembles other dermatologic conditions, it may easily be misdiagnosed."
+        },
+        {
+          "src": "S2",
+          "quote": "Clinical features of EPDS include sterile pustules and chronic crusted erosions that can be hyperkeratotic and lead to scarring alopecia, atrophy, and telangiectasia."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often delayed because the condition resembles other common scalp problems, such as actinic keratosis, basal cell carcinoma, and squamous cell carcinoma. It is important to consider EPDS in the differential diagnosis of non-healing scalp wounds in older people, especially after ruling out other causes. A biopsy is crucial if a lesion changes in appearance, such as becoming nodular or growing rapidly, to rule out skin cancer.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "EPDS is probably an overlooked disease, whose diagnosis is often missed because of a higher incidence of other cutaneous diseases affecting the same area and usually secondary to chronic actinic damage, such as actinic keratosis, basal cell carcinoma, and squamous cell carcinoma."
+        },
+        {
+          "src": "S3",
+          "quote": "Similar to pyoderma gangrenosum, EPDS must be considered in the context of nonhealing wounds in the elderly after the differential diagnoses mimicking EPDS have been ruled out. Given that previous or concomitant adjacent basal cell or squamous cell carcinoma is a common finding and that infiltrative variants extending beyond the clinically visible tumor may occur, histological mapping of the surrounding skin may be advisable in doubtful cases."
+        },
+        {
+          "src": "S2",
+          "quote": "A morphologic change in an EPDS lesion, such as a crusted plaque becoming nodular and/or growing significantly within a relatively short period of time, prompted a biopsy that revealed NMSC."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is hard. The small amount of evidence we have says that putting steroid creams on the skin, with or without zinc tablets, and then using creams that stop the immune system from attacking the skin, can help. A light-based treatment may also help. The condition often comes back, so it needs long-term care.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The limited available evidence supports use of topical corticosteroids, with or without oral zinc, followed by maintenance therapy with topical calcineurin inhibitors as being effective in managing this condition. Topical photodynamic therapy is also potentially beneficial in the management of EPDS."
+        },
+        {
+          "src": "S7",
+          "quote": "Despite its rarity, the recalcitrant nature of erosive pustular dermatosis of the scalp dictates a protracted recovery fraught with relapse and recurrence, posing inherent challenges to successful treatment and complete recovery."
+        }
+      ]
+    },
+    {
+      "text": "People with EPDS are at risk of developing non-melanoma skin cancer, such as squamous cell carcinoma and basal cell carcinoma, on the affected scalp. This is thought to be related to the chronic inflammation and sun damage. Prompt biopsy of any suspicious changes is essential.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "NMSC may develop in the setting of EPDS. Possible mechanisms underlying this association include the chronic inflammation associated with EPDS and ultraviolet light exposure. It is crucial to promptly obtain a biopsy in EPDS cases showing signs suspicious for NMSC."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "It is a rare condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Erosive pustular dermatosis of the scalp is a rare condition which primarily affects older women after local trauma and has historically been treated with topical steroids."
+        }
+      ],
+      "value": "Rare"
+    },
+    {
+      "text": "It often affects older people with sun-damaged skin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Erosive pustular dermatosis of the scalp (EPDS) is an inflammatory cutaneous disorder typically affecting sun-damaged skin of mature individuals."
+        }
+      ],
+      "value": "Older adults"
+    },
+    {
+      "text": "It can lead to permanent hair loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinical features of EPDS include sterile pustules and chronic crusted erosions that can be hyperkeratotic and lead to scarring alopecia, atrophy, and telangiectasia."
+        }
+      ],
+      "value": "Scarring alopecia"
+    },
+    {
+      "text": "It can be triggered by trauma or surgery.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In addition to surgeries and physical injuries, topical and procedural treatments for actinic keratoses and androgenetic alopecia can trigger the development of lesions."
+        }
+      ],
+      "value": "Trauma/Surgery"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A lesion that changes in appearance, such as becoming nodular or growing rapidly, should be biopsied to check for skin cancer.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A morphologic change in an EPDS lesion, such as a crusted plaque becoming nodular and/or growing significantly within a relatively short period of time, prompted a biopsy that revealed NMSC."
+        }
+      ],
+      "sign": "A scalp sore that changes shape or grows quickly"
+    }
+  ],
+  "how": [
+    {
+      "text": "The scalp skin is damaged by trauma, surgery, or treatments for sun-damaged skin.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In addition to surgeries and physical injuries, topical and procedural treatments for actinic keratoses and androgenetic alopecia can trigger the development of lesions."
+        }
+      ]
+    },
+    {
+      "text": "EPDS is a long-lasting skin condition where the skin becomes inflamed.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Erosive pustular dermatosis of the scalp (EPDS) is an uncommon and possibly underreported chronic inflammatory skin disease within the spectrum of neutrophilic disorders."
+        }
+      ]
+    },
+    {
+      "text": "Sterile pustules and crusted sores form on the scalp.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinical features of EPDS include sterile pustules and chronic crusted erosions that can be hyperkeratotic and lead to scarring alopecia, atrophy, and telangiectasia."
+        }
+      ]
+    },
+    {
+      "text": "If the inflammation continues, the skin can scar and hair can be lost permanently.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "When untreated, scarring alopecia develops."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "It can occur at any age, but is most common in older people.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Although it has been reported in all ages, elderly people are more common affected."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    },
+    {
+      "text": "A case was reported in a 16-year-old girl.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Herein, we describe a 16-year-old girl with acrofacial dysostosis type 1 presenting after surgery with crusting purulent scalp lesions, whose clinical presentation and histopathologic findings were consistent with EPDS."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescent case"
+    }
+  ],
+  "body": [
+    {
+      "text": "The scalp is the main area affected, with sterile pustules, crusted sores, and scarring.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinical features of EPDS include sterile pustules and chronic crusted erosions that can be hyperkeratotic and lead to scarring alopecia, atrophy, and telangiectasia."
+        }
+      ],
+      "part": "Scalp",
+      "name": "Skin"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often missed because other common scalp conditions are more frequent in the same area.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "EPDS is probably an overlooked disease, whose diagnosis is often missed because of a higher incidence of other cutaneous diseases affecting the same area and usually secondary to chronic actinic damage, such as actinic keratosis, basal cell carcinoma, and squamous cell carcinoma."
+        }
+      ]
+    },
+    {
+      "text": "EPDS is a skin condition that is not often recognised. It should be considered when an older person has a wound that will not heal, but only after other possible causes have been ruled out. It is similar to pyoderma gangrenosum, another skin condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Similar to pyoderma gangrenosum, EPDS must be considered in the context of nonhealing wounds in the elderly after the differential diagnoses mimicking EPDS have been ruled out."
+        },
+        {
+          "src": "S3",
+          "quote": "Erosive pustular dermatosis of the scalp (EPDS) is an inflammatory dermatosis of unknown etiology. Herein, we present a review of the disease and report our own clinical and histopathological experience in eleven patients."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for actinic keratosis, basal cell carcinoma, squamous cell carcinoma, and infections.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "EPDS is probably an overlooked disease, whose diagnosis is often missed because of a higher incidence of other cutaneous diseases affecting the same area and usually secondary to chronic actinic damage, such as actinic keratosis, basal cell carcinoma, and squamous cell carcinoma."
+        },
+        {
+          "src": "S12",
+          "quote": "EPDS is an important differential diagnosis of non-melanoma skin cancer, bullous autoimmune disease, and soft tissue infections by bacteria or fungi."
+        }
+      ],
+      "name": "Actinic keratosis, skin cancer, infections"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Topical corticosteroids are used to manage the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The limited available evidence supports use of topical corticosteroids, with or without oral zinc, followed by maintenance therapy with topical calcineurin inhibitors as being effective in managing this condition."
+        }
+      ],
+      "name": "Topical corticosteroids",
+      "use": "To manage the condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Photodynamic therapy is another option that may be beneficial.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Topical photodynamic therapy is also potentially beneficial in the management of EPDS."
+        }
+      ],
+      "name": "Photodynamic therapy",
+      "use": "To treat the condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Oral zinc can be used alongside topical treatments, especially if blood zinc levels are low.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The limited available evidence supports use of topical corticosteroids, with or without oral zinc, followed by maintenance therapy with topical calcineurin inhibitors as being effective in managing this condition."
+        },
+        {
+          "src": "S4",
+          "quote": "Zinc sulfate should be considered with low-serum zinc levels."
+        }
+      ],
+      "name": "Oral zinc",
+      "use": "As an add-on treatment, especially if zinc levels are low",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Other treatments that have been used successfully include topical dapsone, silicone gels, calcipotriol, acitretin, and isotretinoin.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Other successful treatment options were topical dapsone, silicone gels, calcipotriol, acitretin, and isotretinoin."
+        }
+      ],
+      "name": "Topical dapsone, silicone gels, calcipotriol, acitretin, isotretinoin",
+      "use": "As alternative treatments",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Oral dapsone can be used in cases where the condition is widespread.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Oral dapsone can be used in cases of disseminated disease."
+        }
+      ],
+      "name": "Oral dapsone",
+      "use": "For widespread disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cyclosporine has been effective but its use may be limited by side effects.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "While cyclosporine was effective, there were adverse effects that may limit its use."
+        }
+      ],
+      "name": "Cyclosporine",
+      "use": "As a treatment option",
+      "watch": "Side effects may limit its use.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern is not applicable.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can be long-lasting and difficult to treat, with a protracted recovery fraught with relapse and recurrence.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Despite its rarity, the recalcitrant nature of erosive pustular dermatosis of the scalp dictates a protracted recovery fraught with relapse and recurrence, posing inherent challenges to successful treatment and complete recovery."
+        }
+      ],
+      "title": "Quality of life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Who does it affect most?",
+      "a": {
+        "text": "One source says it primarily affects older women.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Erosive pustular dermatosis of the scalp is a rare condition which primarily affects older women after local trauma and has historically been treated with topical steroids."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another source says it primarily affects older men.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Erosive pustular dermatosis of the scalp (EPDS) is an uncommon disease and primarily affects older men who have photo-damaged bald scalp, as was confirmed by our case series."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my scalp sores?",
+        "Could this be something else, like a skin infection or cancer?",
+        "What tests do I need to confirm the diagnosis?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the best treatment options for my case?",
+        "What are the side effects of the treatments you are suggesting?",
+        "How long will the treatment take to work?"
+      ]
+    },
+    {
+      "when": "About long-term care",
+      "qs": [
+        "How can I prevent the condition from coming back?",
+        "What changes should I look for that mean I should see you again?",
+        "How often should I have my scalp checked?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not known.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Erosive pustular dermatosis of the scalp (EPDS) is an inflammatory dermatosis of unknown etiology."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known if skin cancer is more common in people with this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Further studies are required to confirm whether NMSC shows a higher prevalence in the setting of EPDS."
+        }
+      ]
+    }
+  ]
+}

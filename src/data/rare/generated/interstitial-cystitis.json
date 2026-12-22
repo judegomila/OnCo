@@ -1,0 +1,683 @@
+{
+  "orpha": "37202",
+  "slug": "interstitial-cystitis",
+  "name": "Interstitial cystitis",
+  "synonyms": [
+    "Bladder pain syndrome",
+    "IC/BPS",
+    "IC/PBS",
+    "Interstitial cystitis/bladder pain syndrome",
+    "Interstitial cystitis/painful bladder syndrome",
+    "Painful bladder syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:37202",
+      "url": "https://www.orpha.net/en/disease/detail/37202",
+      "kind": "orphanet"
+    },
+    "S4": {
+      "label": "Homma 2020: Clinical guidelines for interstitial cystitis/bladder pain syndrome",
+      "url": "https://doi.org/10.1111/iju.14234",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Hanno 2009: Status of international consensus on interstitial cystitis/bladder pain syndrome/painful bladder syndrome: 2008 snapshot",
+      "url": "https://doi.org/10.1002/nau.20687",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Clemens 2022: Diagnosis and Treatment of Interstitial Cystitis/Bladder Pain Syndrome",
+      "url": "https://doi.org/10.1097/ju.0000000000002756",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Patnaik 2017: Etiology, pathophysiology and biomarkers of interstitial cystitis/painful bladder syndrome",
+      "url": "https://doi.org/10.1007/s00404-017-4364-2",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Akiyama 2020: Interstitial cystitis/bladder pain syndrome: The evolving landscape, animal models and future perspectives",
+      "url": "https://doi.org/10.1111/iju.14229",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Grundy 2018: Mechanisms Underlying Overactive Bladder and Interstitial Cystitis/Painful Bladder Syndrome",
+      "url": "https://doi.org/10.3389/fnins.2018.00931",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Malde 2018: Guideline of guidelines: bladder pain syndrome",
+      "url": "https://doi.org/10.1111/bju.14399",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Birder 2019: Pathophysiology of interstitial cystitis",
+      "url": "https://doi.org/10.1111/iju.13985",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Whitmore 2019: Hunner lesion versus non-Hunner lesion interstitial cystitis/bladder pain syndrome",
+      "url": "https://doi.org/10.1111/iju.13971",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Akiyama 2019: Phenotyping of interstitial cystitis/bladder pain syndrome",
+      "url": "https://doi.org/10.1111/iju.13969",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Jhang 2016: Pathomechanism of Interstitial Cystitis/Bladder Pain Syndrome and Mapping the Heterogeneity of Disease",
+      "url": "https://doi.org/10.5213/inj.1632712.356",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Koziol 1993: The natural history of interstitial cystitis: a survey of 374 patients",
+      "url": "https://doi.org/10.1016/s0022-5347(17)36120-7",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "FitzGerald 2012: Randomized multicenter clinical trial of myofascial physical therapy in women with interstitial cystitis/painful bladder syndrome and pelvic floor tenderness",
+      "url": "https://doi.org/10.1016/j.juro.2012.01.123",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Smith 2004: Botulinum toxin a has antinociceptive effects in treating interstitial cystitis",
+      "url": "https://doi.org/10.1016/j.urology.2004.06.073",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Propert 2000: A prospective study of interstitial cystitis: results of longitudinal followup of the interstitial cystitis data base cohort. The Interstitial Cystitis Data Base Study Group",
+      "url": "https://doi.org/10.1016/s0022-5347(05)67637-9",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Nickel 2005: Randomized, double-blind, dose-ranging study of pentosan polysulfate sodium for interstitial cystitis",
+      "url": "https://doi.org/10.1016/j.urology.2004.10.071",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "van 2004: A prospective, randomized, placebo controlled, double-blind study of amitriptyline for the treatment of interstitial cystitis",
+      "url": "https://doi.org/10.1097/01.ju.0000132388.54703.4d",
+      "kind": "study"
+    },
+    "S31": {
+      "label": "Kuo 2009: Comparison of intravesical botulinum toxin type A injections plus hydrodistention with hydrodistention alone for the treatment of refractory interstitial cystitis/painful bladder syndrome",
+      "url": "https://doi.org/10.1111/j.1464-410x.2009.08495.x",
+      "kind": "study"
+    },
+    "S35": {
+      "label": "NCT00389142: Identifying Genetic Causes of IC/BPS",
+      "url": "https://clinicaltrials.gov/study/NCT00389142",
+      "kind": "trial"
+    },
+    "S50": {
+      "label": "NCT02870738: Bladder Directed vs. Pelvic Floor Therapy in IC/BPS",
+      "url": "https://clinicaltrials.gov/study/NCT02870738",
+      "kind": "trial"
+    },
+    "S57": {
+      "label": "FDA label: ELMIRON",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b172ad2-074f-4534-af1f-89d951647ee9",
+      "kind": "label"
+    },
+    "S58": {
+      "label": "FDA label: RIMSO-50",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=58b25d79-78f2-4953-b0c6-61658dc4ef0d",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Interstitial cystitis, also called bladder pain syndrome, is a long-term condition that causes pain, pressure, or discomfort in the bladder area along with frequent and urgent urination. It affects people of all ages, and its exact cause is not yet known.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "The current guidelines define interstitial cystitis/bladder pain syndrome as a condition with chronic pelvic pain, pressure or discomfort perceived to be related to the urinary bladder accompanied by other urinary symptoms, such as persistent urge to void or urinary frequency in the absence of confusable diseases."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: All ages."
+      },
+      {
+        "src": "S10",
+        "quote": "The etiology, exact diagnosis and epidemiology of IC/PBS are still not clearly understood."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Interstitial cystitis/bladder pain syndrome (IC/BPS) is a chronic condition characterized by bladder pain, pressure, or discomfort accompanied by urinary frequency and urgency. It is a heterogeneous syndrome, meaning it presents differently in different people, and is divided into two main types: Hunner-type, which has Hunner lesions in the bladder, and non-Hunner-type, which does not.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The current guidelines define interstitial cystitis/bladder pain syndrome as a condition with chronic pelvic pain, pressure or discomfort perceived to be related to the urinary bladder accompanied by other urinary symptoms, such as persistent urge to void or urinary frequency in the absence of confusable diseases."
+        },
+        {
+          "src": "S4",
+          "quote": "Interstitial cystitis/bladder pain syndrome is divided into Hunner-type interstitial cystitis and bladder pain syndrome; Hunner-type interstitial cystitis and bladder pain syndrome represent interstitial cystitis/bladder pain syndrome with Hunner lesions and interstitial cystitis/bladder pain syndrome without Hunner lesions, respectively."
+        },
+        {
+          "src": "S9",
+          "quote": "IC/BPS is a heterogeneous clinical syndrome."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause of IC/BPS is unknown, but it is believed to involve a combination of factors including inflammation, immune system issues, nerve sensitivity, and bladder lining dysfunction. In Hunner-type IC, there is significant inflammation and damage to the bladder lining, while in non-Hunner-type, there is little evidence of bladder etiology but the nerves may be overly sensitive.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The Hunner lesion subtype is a distinct inflammatory disease with proven bladder etiology characterized by epithelial denudation and enhanced immune responses frequently accompanied by clonal expansion of infiltrating B cells, with potential engagement of infection. Meanwhile, the non-Hunner lesion subtype is a non-inflammatory disorder with little evidence of bladder etiology. It is potentially associated with urothelial malfunction and neurophysiological dysfunction, and frequently presents with somatic and/or psychological symptoms, that commonly result in central nervous sensitization."
+        },
+        {
+          "src": "S4",
+          "quote": "Pathophysiology would also differ between Hunner-type interstitial cystitis and bladder pain syndrome, involving interaction of multiple factors, such as inflammation, autoimmunity, infection, exogenous substances, urothelial dysfunction, neural hyperactivity and extrabladder disorders."
+        },
+        {
+          "src": "S10",
+          "quote": "The etiology, exact diagnosis and epidemiology of IC/PBS are still not clearly understood."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is individualized and often involves a combination of approaches. This can include oral medications, bladder instillations (where medicine is put directly into the bladder), behavioral changes, and procedures. For people with Hunner lesions, initial treatment is typically surgical.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In contrast to the prior versions, the 2022 updated Guideline no longer divides treatments into first-line through sixth-line tiers. Instead, treatment is categorized into behavioral/non-pharmacologic, oral medicines, bladder instillations, procedures, and major surgery. This approach reinforces that the clinical approach for IC/BPS needs to be individualized and based on the unique characteristics of each patient."
+        },
+        {
+          "src": "S9",
+          "quote": "Except for patients with Hunner lesions, initial treatment should typically be nonsurgical. Concurrent, multi-modal therapies may be offered."
+        }
+      ]
+    },
+    {
+      "text": "IC/BPS is more common in women than men. Many people with IC/BPS also experience other conditions such as irritable bowel syndrome, fibromyalgia, or anxiety and depression.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "To date, its prevalence is estimated to be in the range of 45 per 100,000 women and 8 per 100,000 men, whereas joint prevalence in both sexes is 10.6 cases per 100,000."
+        },
+        {
+          "src": "S14",
+          "quote": "In addition, interstitial cystitis/bladder pain syndrome symptoms can frequently overlap with other conditions including irritable bowel syndrome, fibromyalgia, chronic fatigue syndrome, anxiety disorders, and a number of other syndromes not directly related to the urinary bladder."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-5 / 10 000. Point prevalence, Finland: 1-5 / 10 000. Point prevalence, United States: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 per 10,000 people"
+    },
+    {
+      "text": "Who it affects most",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "To date, its prevalence is estimated to be in the range of 45 per 100,000 women and 8 per 100,000 men, whereas joint prevalence in both sexes is 10.6 cases per 100,000."
+        }
+      ],
+      "value": "More common in women"
+    },
+    {
+      "text": "Main symptoms",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The current guidelines define interstitial cystitis/bladder pain syndrome as a condition with chronic pelvic pain, pressure or discomfort perceived to be related to the urinary bladder accompanied by other urinary symptoms, such as persistent urge to void or urinary frequency in the absence of confusable diseases."
+        }
+      ],
+      "value": "Bladder pain and frequent urination"
+    },
+    {
+      "text": "Cause",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The etiology, exact diagnosis and epidemiology of IC/PBS are still not clearly understood."
+        }
+      ],
+      "value": "Unknown"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause is not known, but a problem in the bladder lining, which may become damaged or leaky, is thought to be involved.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Breakdown of the urothelial barrier allows access of toxic urine contents into the underlying bladder interstitium which can activate and sensitize bladder afferents."
+        },
+        {
+          "src": "S10",
+          "quote": "The etiology, exact diagnosis and epidemiology of IC/PBS are still not clearly understood."
+        }
+      ]
+    },
+    {
+      "text": "This damage can allow substances in the urine to irritate the nerves in the bladder wall, causing them to become overly sensitive.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Continuous access of toxic urine contents combined with inflammatory mediators, such as cytokines, histamine, and proteases, can sensitize peripheral afferent endings and have the potential to trigger long term changes in neuronal function and neuroplasticity within the entire afferent network."
+        }
+      ]
+    },
+    {
+      "text": "In some people, an immune response or inflammation also develops in the bladder, which can cause visible sores called Hunner lesions.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The Hunner lesion subtype is a distinct inflammatory disease with proven bladder etiology characterized by epithelial denudation and enhanced immune responses frequently accompanied by clonal expansion of infiltrating B cells, with potential engagement of infection."
+        }
+      ]
+    },
+    {
+      "text": "The nervous system may become more sensitive, a process called central sensitization.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "It is potentially associated with urothelial malfunction and neurophysiological dysfunction, and frequently presents with somatic and/or psychological symptoms, that commonly result in central nervous sensitization."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "IC/BPS can start at any age, but symptoms often begin in middle age. In one study, the average age when symptoms first started was 42.5 years.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S19",
+          "quote": "With regard to demographics, patients were predominantly female (89.8%) and white (94.1%), with a mean age of 53.8 +/- 0.7 years (standard error) and age at the first symptoms of 42.5 +/- 0.8 years."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    },
+    {
+      "text": "Symptoms tend to fluctuate over time. In one large study, there was no evidence of a significant long-term change in overall disease severity, suggesting it is a chronic condition that does not typically get better or worse on its own.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "Although all symptoms fluctuated, there was no evidence of significant long-term change in overall disease severity."
+        }
+      ],
+      "age": "Long-term",
+      "title": "Course"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main symptoms are chronic pain, pressure, or discomfort felt in the bladder area, along with frequent and urgent urination.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The current guidelines define interstitial cystitis/bladder pain syndrome as a condition with chronic pelvic pain, pressure or discomfort perceived to be related to the urinary bladder accompanied by other urinary symptoms, such as persistent urge to void or urinary frequency in the absence of confusable diseases."
+        }
+      ],
+      "part": "Bladder",
+      "name": "Bladder"
+    },
+    {
+      "text": "This pain may be relieved by urinating.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Urination relieved or lessened interstitial cystitis pain for 73.6% of the patients"
+        }
+      ],
+      "part": "Pelvis",
+      "name": "Pelvis"
+    },
+    {
+      "text": "Some people may experience pain during sex (dyspareunia).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dyspareunia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Genitals",
+      "name": "Genitals"
+    },
+    {
+      "text": "Some people with IC/BPS also have symptoms of irritable bowel syndrome, such as changes in bowel habits.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In addition, interstitial cystitis/bladder pain syndrome symptoms can frequently overlap with other conditions including irritable bowel syndrome, fibromyalgia, chronic fatigue syndrome, anxiety disorders, and a number of other syndromes not directly related to the urinary bladder."
+        }
+      ],
+      "part": "Bowel",
+      "name": "Bowel"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often based on a person's symptoms and a physical exam, though this is not a universal opinion. Other conditions that can cause similar symptoms must be ruled out.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It seems that the world is moving to a presumptive diagnosis based on history and physical examination, and relying on invasive procedures for more complex cases, although this is by no means a universal opinion, being more prevalent in the United States and Asia than in Europe."
+        },
+        {
+          "src": "S13",
+          "quote": "Exclusion of other pathology that could cause similar symptoms requires thorough evaluation, and is recommended in all guidelines."
+        }
+      ]
+    },
+    {
+      "text": "Cystoscopy is a key test. It is used to look for Hunner lesions. The bladder is often filled with fluid (hydrodistension) during the procedure.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Cystoscopy with hydrodistention and redistention of the bladder is considered standard."
+        },
+        {
+          "src": "S4",
+          "quote": "The patients should be treated differently based on the diagnosis of Hunner-type interstitial cystitis or bladder pain syndrome, which requires cystoscopy to determine the presence or absence Hunner lesions."
+        }
+      ]
+    },
+    {
+      "text": "No single test can prove a person has IC/BPS. It can be diagnosed clinically without invasive investigation.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "There are no \"gold standards\" in the diagnosis or detection of IC/PBS"
+        },
+        {
+          "src": "S13",
+          "quote": "It is accepted that BPS can be diagnosed clinically, without invasive investigation, but cystoscopy and diagnostic hydrodistension aids sub-typing of patients and may help direct treatment strategies."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition also causes frequent and urgent urination, but it does not cause pain. IC/BPS is defined by the presence of pain or discomfort.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "However, these conditions may be differentiated by the presence of urge urinary incontinence in patients with OAB and pelvic pain in IC patients."
+        }
+      ],
+      "name": "Overactive bladder (OAB)"
+    },
+    {
+      "text": "IC/BPS is not caused by an infection.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "An unpleasant sensation (pain, pressure, discomfort) perceived to be related to the urinary bladder, associated with lower urinary tract symptoms of more than 6 weeks duration, in the absence of infection or other identifiable causes."
+        }
+      ],
+      "name": "Urinary tract infection (UTI)"
+    },
+    {
+      "text": "Tight muscles in the pelvic floor can cause symptoms that are very similar to IC/BPS.",
+      "evidence": [
+        {
+          "src": "S50",
+          "quote": "Although many clinicians think that IC/BPS symptoms result from a bladder problem, tight pelvic floor muscles can cause similar symptoms and might be responsible for ICBPS symptoms instead of the bladder."
+        }
+      ],
+      "name": "Pelvic floor dysfunction"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Pentosan polysulfate sodium (Elmiron) is taken to ease bladder pain or discomfort. The US Food and Drug Administration (FDA) has approved it for this use. How long the medicine is taken seems to matter more than the dose.",
+      "evidence": [
+        {
+          "src": "S57",
+          "quote": "ELMIRON ® (pentosan polysulfate sodium) is indicated for the relief of bladder pain or discomfort associated with interstitial cystitis."
+        },
+        {
+          "src": "S29",
+          "quote": "For all three dosages of PPS, a clinically significant but similar response was demonstrated. The duration of therapy appears to be more important than the dosage."
+        }
+      ],
+      "name": "Pentosan polysulfate sodium (Elmiron)",
+      "use": "Relief of bladder pain or discomfort",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "RIMSO-50 (dimethyl sulfoxide) is used to ease the symptoms of interstitial cystitis. After the medicine is put into the bladder, the patient may notice a garlic-like taste within a few minutes. This taste may last for several hours. Because the body breaks the medicine down, a smell may remain on the breath and skin for 72 hours.",
+      "evidence": [
+        {
+          "src": "S58",
+          "quote": "RIMSO-50 ® (dimethyl sulfoxide) is indicated for the symptomatic relief of patients with interstitial cystitis."
+        },
+        {
+          "src": "S58",
+          "quote": "A garlic-like taste may be noted by the patient within a few minutes after instillation of RIMSO-50 ® (dimethyl sulfoxide). This taste may last several hours and because of the presence of metabolites, an odor on the breath and skin may remain for 72 hours."
+        }
+      ],
+      "name": "Dimethyl sulfoxide (RIMSO-50)",
+      "use": "Symptomatic relief",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Amitriptyline is used to treat IC/BPS. It can help reduce pain and the need to go. The main drawback is anticholinergic side effects.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "Amitriptyline therapy for 4 months is safe and effective for treating IC. A statistically significant change in the symptom score and statistically significant improvement of pain and urgency intensity compared with placebo were observed. Anticholinergic side effects constitute the major drawback of amitriptyline treatment for IC."
+        }
+      ],
+      "name": "Amitriptyline",
+      "use": "To reduce pain and urgency",
+      "watch": "Anticholinergic side effects.",
+      "standing": "In use"
+    },
+    {
+      "text": "Botulinum toxin A (Botox) is injected into the bladder to reduce pain and improve bladder function. It is used for people whose symptoms have not responded to other treatments.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "Intravesical injections of BoNT-A followed by HD produced significantly better clinical results than HD alone in patients with IC/PBS."
+        },
+        {
+          "src": "S24",
+          "quote": "Our results suggest that BTX-A has an antinociceptive effect on bladder afferent pathways in patients with IC, producing both symptomatic and functional (ie, urodynamic) improvements."
+        }
+      ],
+      "name": "Botulinum toxin A (Botox)",
+      "use": "For refractory symptoms, to reduce pain and improve bladder function",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Pelvic floor physical therapy treats the muscles of the pelvic floor. It has been shown to work better than a general therapeutic massage for reducing symptoms in women with IC/BPS and pelvic floor tenderness.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "A significantly higher proportion of women with interstitial cystitis/painful bladder syndrome responded to treatment with myofascial physical therapy than to global therapeutic massage."
+        }
+      ],
+      "name": "Pelvic floor physical therapy",
+      "use": "To reduce symptoms in people with pelvic floor tenderness",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For people with Hunner lesions, procedures to treat the sores directly can include cutting out the lesion (transurethral resection), burning it (fulguration), using a laser, or injecting steroids into the area.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Ablation of Hunner lesions includes transurethral resection of lesions, fulguration, laser ablation, and cortical steroid injections."
+        }
+      ],
+      "name": "Hunner lesion ablation",
+      "use": "To treat visible sores in the bladder",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A study found that bladder distension gave better results when combined with botulinum toxin A than on its own.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "Intravesical injections of BoNT-A followed by HD produced significantly better clinical results than HD alone in patients with IC/PBS."
+        },
+        {
+          "src": "S13",
+          "quote": "Although widely performed, hydrodistension as a therapeutic strategy has a limited evidence base and is unlikely to provide long-term resolution of symptoms"
+        }
+      ],
+      "name": "Bladder distension",
+      "use": "symptom relief",
+      "watch": "Limited evidence base and unlikely to provide long-term resolution",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The way IC/BPS is passed down in families is not known. However, some studies suggest there may be a genetic component, as it can run in families.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S35",
+          "quote": "Twin studies and family accounts have suggested that the condition may be genetic or passed down (inherited) from one generation to another."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "IC/BPS can make it hard to plan activities, travel, or go to work because of the need to find a toilet. Many people report that their sleep, leisure activities, and employment are affected.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Travel, employment, leisure activities and sleeping were adversely affected in more than 80% of the patients."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Some people find that certain foods and drinks, such as coffee, tea, alcohol, and acidic or carbonated beverages, make their symptoms worse.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "acidic, alcoholic or carbonated beverages, and coffee or tea increased interstitial cystitis pain in more than 50% of the patients."
+        }
+      ],
+      "title": "Diet and lifestyle"
+    },
+    {
+      "text": "Pain during sex (dyspareunia) is a common symptom.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dyspareunia: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Sexual health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is cystoscopy required for diagnosis?",
+      "a": {
+        "text": "Some guidelines, particularly from the US and Asia, rely on invasive procedures for more complex cases of diagnosis.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "It seems that the world is moving to a presumptive diagnosis based on history and physical examination, and relying on invasive procedures for more complex cases, although this is by no means a universal opinion, being more prevalent in the United States and Asia than in Europe."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other guidelines accept that the condition can be diagnosed based on symptoms alone, without the need for an invasive procedure.",
+        "evidence": [
+          {
+            "src": "S13",
+            "quote": "It is accepted that BPS can be diagnosed clinically, without invasive investigation, but cystoscopy and diagnostic hydrodistension aids sub-typing of patients and may help direct treatment strategies."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What other conditions could be causing my symptoms, and how can we rule them out?",
+        "Do I need a cystoscopy, and what will that involve?",
+        "What is the most likely cause of my specific symptoms?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "What are the realistic goals of treatment for someone with my type of IC/BPS?",
+        "How long will it take to see if a treatment is working?",
+        "What are the main side effects of the medicines you are suggesting, and how can we manage them?"
+      ]
+    },
+    {
+      "when": "For long-term management",
+      "qs": [
+        "How can I manage my symptoms on days when they are particularly bad?",
+        "Are there any lifestyle or dietary changes that might help?",
+        "Who can I talk to for support with the emotional impact of this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of IC/BPS is not known.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The etiology, exact diagnosis and epidemiology of IC/PBS are still not clearly understood."
+        }
+      ]
+    },
+    {
+      "text": "There is no single test that can definitively diagnose the condition. Researchers are looking for biomarkers in urine or blood that could make diagnosis easier and more accurate.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "There are no \"gold standards\" in the diagnosis or detection of IC/PBS"
+        },
+        {
+          "src": "S18",
+          "quote": "However, clinically applicable biomarkers in urinary or serum have not yet been well developed in the diagnosis of IC/BPS."
+        }
+      ]
+    },
+    {
+      "text": "It is not fully understood why some people develop Hunner lesions and others do not, or whether a person can change from one type to the other over time.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Whether the presence of Hunner lesions is a hallmark of a distinct disease cohort or a potentially transient feature of non-Hunner lesion phenotype has been debated but remains controversial. There are few documented examples of a patient converting between the two forms."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "orpha": "364",
+  "slug": "glycogen-storage-disease-due-to-glucose-6-phosphatase-deficiency",
+  "name": "Glycogen storage disease due to glucose-6-phosphatase deficiency",
+  "synonyms": [
+    "G6P deficiency",
+    "GSD due to G6P deficiency",
+    "GSD type 1",
+    "GSD type I",
+    "Glycogen storage disease due to G6P deficiency",
+    "Glycogen storage disease type 1",
+    "Glycogen storage disease type I",
+    "Glycogenosis type 1",
+    "Glycogenosis type I",
+    "Hepatorenal glycogenosis",
+    "Von Gierke disease"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:364",
+      "url": "https://www.orpha.net/en/disease/detail/364",
+      "kind": "orphanet"
+    },
+    "S4": {
+      "label": "NCT06636383: Glycogen Storage Disease Type Ia (GSDIa) Disease Monitoring Program",
+      "url": "https://clinicaltrials.gov/study/NCT06636383",
+      "kind": "trial"
+    },
+    "S9": {
+      "label": "NCT07739394: Diazoxide in the Treatment of Type 1 Glycogenosis",
+      "url": "https://clinicaltrials.gov/study/NCT07739394",
+      "kind": "trial"
+    },
+    "S10": {
+      "label": "NCT07645898: Use of Continuous Glucose Monitoring to Evaluate Postprandial Response to Raw Cornstarch Supplementation in Adult Glycogen Storage Disease Type I",
+      "url": "https://clinicaltrials.gov/study/NCT07645898",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Glycogen storage disease type 1 is an inherited condition where the body cannot break down glycogen into glucose, causing low blood sugar. It often affects the liver and growth, and is usually found in infancy.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Glycogen storage disease due to glucose-6-phosphatase deficiency. ORPHA:364. Also called: G6P deficiency; GSD due to G6P deficiency; GSD type 1; GSD type I; Glycogen storage disease due to G6P deficiency; Glycogen storage disease type 1; Glycogen storage disease type I; Glycogenosis type 1; Glycogenosis type I; Hepatorenal glycogenosis; Von Gierke disease."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy, Neonatal."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S9",
+        "quote": "Type 1 glycogenosis results in low blood sugar (hypoglycemia), increased lactate (a glucose metabolite produced by body tissues when oxygen supply is insufficient) and a bulky abdomen (glycogen accumulation induces liver enlargement)."
+      },
+      {
+        "src": "S9",
+        "quote": "In children, glycogen storage disorders can have other consequences, such as stunted growth linked to chronic acidosis"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Glycogen storage disease type 1 is an autosomal recessive disorder caused by a lack of the enzyme glucose-6-phosphatase. This enzyme is needed to break down glycogen into glucose. Without it, glycogen builds up in the liver, and blood sugar drops.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Glycogen storage disease due to glucose-6-phosphatase deficiency. ORPHA:364. Also called: G6P deficiency; GSD due to G6P deficiency; GSD type 1; GSD type I; Glycogen storage disease due to G6P deficiency; Glycogen storage disease type 1; Glycogen storage disease type I; Glycogenosis type 1; Glycogenosis type I; Hepatorenal glycogenosis; Von Gierke disease."
+        },
+        {
+          "src": "S9",
+          "quote": "In children with a glycogen storage disorder, one of the enzymes needed to convert glucose into glycogen, or to break down glycogen into glucose, is missing."
+        },
+        {
+          "src": "S9",
+          "quote": "Type 1 glycogenosis results in low blood sugar (hypoglycemia), increased lactate (a glucose metabolite produced by body tissues when oxygen supply is insufficient) and a bulky abdomen (glycogen accumulation induces liver enlargement)."
+        }
+      ]
+    },
+    {
+      "text": "The condition usually starts in infancy or the neonatal period. Common signs include low blood sugar, high uric acid, high fats in the blood, short stature, cognitive impairment, and frequent infections.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Full cheeks: Very frequent (99-80%). Xanthomatosis: Occasional (29-5%). Seizure: Very frequent (99-80%). Hypotonia: Very frequent (99-80%). Hypoglycemia: Very frequent (99-80%). Hyperuricemia: Very frequent (99-80%). Recurrent respiratory infections: Very frequent (99-80%). Recurrent infections: Very frequent (99-80%). Hyperlipidemia: Very frequent (99-80%). Short stature: Very frequent (99-80%). Cognitive impairment: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on frequent carbohydrate intake and raw cornstarch supplementation. Diet is the mainstay of treatment.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Nutritional therapy, based on frequent carbohydrate intake and raw cornstarch supplementation, represents the cornerstone of treatment."
+        },
+        {
+          "src": "S9",
+          "quote": "The mainstay of treatment"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown. Prevalence at birth, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or neonatal period"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Main treatment",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Nutritional therapy, based on frequent carbohydrate intake and raw cornstarch supplementation, represents the cornerstone of treatment."
+        }
+      ],
+      "value": "Diet and cornstarch"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "In glycogen storage disease type 1, the enzyme glucose-6-phosphatase is missing or not working. This enzyme is needed to break down glycogen into glucose.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Glycogen storage disease due to glucose-6-phosphatase deficiency. ORPHA:364. Also called: G6P deficiency; GSD due to G6P deficiency; GSD type 1; GSD type I; Glycogen storage disease due to G6P deficiency; Glycogen storage disease type 1; Glycogen storage disease type I; Glycogenosis type 1; Glycogenosis type I; Hepatorenal glycogenosis; Von Gierke disease."
+        },
+        {
+          "src": "S9",
+          "quote": "In children with a glycogen storage disorder, one of the enzymes needed to convert glucose into glycogen, or to break down glycogen into glucose, is missing."
+        }
+      ]
+    },
+    {
+      "text": "Glycogen storage disease type 1 results in low blood sugar. This can cause sweating, confusion, and seizures.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Type 1 glycogenosis results in low blood sugar (hypoglycemia), increased lactate (a glucose metabolite produced by body tissues when oxygen supply is insufficient) and a bulky abdomen (glycogen accumulation induces liver enlargement)."
+        },
+        {
+          "src": "S9",
+          "quote": "Low blood sugar leads to sweating, confusion, convulsions and coma."
+        }
+      ]
+    },
+    {
+      "text": "Glycogen builds up in the liver, making it larger. This can lead to a bulky abdomen.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Type 1 glycogenosis results in low blood sugar (hypoglycemia), increased lactate (a glucose metabolite produced by body tissues when oxygen supply is insufficient) and a bulky abdomen (glycogen accumulation induces liver enlargement)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition usually starts in infancy or the neonatal period. Signs include low blood sugar, a large liver, and short stature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Full cheeks: Very frequent (99-80%). Xanthomatosis: Occasional (29-5%). Seizure: Very frequent (99-80%). Hypotonia: Very frequent (99-80%). Hypoglycemia: Very frequent (99-80%). Hyperuricemia: Very frequent (99-80%). Recurrent respiratory infections: Very frequent (99-80%). Recurrent infections: Very frequent (99-80%). Hyperlipidemia: Very frequent (99-80%). Short stature: Very frequent (99-80%). Cognitive impairment: Very frequent (99-80%)."
+        },
+        {
+          "src": "S9",
+          "quote": "Type 1 glycogenosis results in low blood sugar (hypoglycemia), increased lactate (a glucose metabolite produced by body tissues when oxygen supply is insufficient) and a bulky abdomen (glycogen accumulation induces liver enlargement)."
+        }
+      ],
+      "age": "Infancy or neonatal period",
+      "title": "Early signs"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver is affected because glycogen builds up in it. This makes the liver larger and can cause a bulky abdomen.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Type 1 glycogenosis results in low blood sugar (hypoglycemia), increased lactate (a glucose metabolite produced by body tissues when oxygen supply is insufficient) and a bulky abdomen (glycogen accumulation induces liver enlargement)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver enlargement"
+    },
+    {
+      "text": "The kidneys can be affected because uric acid builds up in them. This can lead to kidney stones.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "tend to increase uric acid levels (a breakdown product) which accumulate in the joints, leading to gout, and in the kidneys, leading to kidney stones."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney stones"
+    },
+    {
+      "text": "The joints can be affected because uric acid builds up in them. This can lead to gout.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "tend to increase uric acid levels (a breakdown product) which accumulate in the joints, leading to gout, and in the kidneys, leading to kidney stones."
+        }
+      ],
+      "part": "Joints",
+      "name": "Gout"
+    },
+    {
+      "text": "Growth can be affected. People with the condition may have short stature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Growth",
+      "name": "Short stature"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Diet is the main treatment. It involves frequent carbohydrate intake and raw cornstarch supplementation.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Nutritional therapy, based on frequent carbohydrate intake and raw cornstarch supplementation, represents the cornerstone of treatment."
+        }
+      ],
+      "name": "Diet and cornstarch",
+      "use": "To treat glycogen storage disease type 1",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "DTX401 is a treatment being studied in a long-term follow-up study. Long-term safety and effectiveness are still being evaluated.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The main objective of this observational study is to evaluate the long-term safety and effectiveness of DTX401 for at least 10 years after DTX401 administration."
+        }
+      ],
+      "name": "DTX401",
+      "use": "To treat glycogen storage disease type 1a",
+      "watch": "Long-term safety and effectiveness are still being evaluated.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Diazoxide is being studied for the treatment of type 1 glycogenosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Diazoxide in the Treatment of Type 1 Glycogenosis."
+        }
+      ],
+      "name": "Diazoxide",
+      "use": "To treat type 1 glycogenosis",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern. This means a person must inherit two copies of the changed gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with the condition need to manage their diet carefully.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Nutritional therapy, based on frequent carbohydrate intake and raw cornstarch supplementation, represents the cornerstone of treatment."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "The condition can affect growth. People with the condition may have short stature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Growth"
+    },
+    {
+      "text": "The condition can affect the brain. People with the condition may have cognitive impairment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cognitive impairment: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Brain"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of glycogen storage disease does my child have?",
+        "What are the main goals of treatment?",
+        "How often will we need to check blood sugar?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What should we do if my child's blood sugar is low?",
+        "Are there any new treatments being studied?",
+        "How can we manage the diet at school or work?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What are the long-term effects of the condition?",
+        "How will this affect my child's growth and development?",
+        "What should we watch for as my child gets older?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

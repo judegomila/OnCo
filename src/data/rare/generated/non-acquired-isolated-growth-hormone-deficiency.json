@@ -1,0 +1,330 @@
+{
+  "orpha": "631",
+  "slug": "non-acquired-isolated-growth-hormone-deficiency",
+  "name": "Non-acquired isolated growth hormone deficiency",
+  "synonyms": [
+    "Congenital IGHD",
+    "Congenital isolated GH deficiency",
+    "Congenital isolated growth hormone deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:631",
+      "url": "https://www.orpha.net/en/disease/detail/631",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Alatzoglou 2009: Expanding the spectrum of mutations in GH1 and GHRHR: genetic screening in a large cohort of patients with congenital isolated growth hormone deficiency",
+      "url": "https://doi.org/10.1210/jc.2008-2783",
+      "kind": "study"
+    },
+    "S3": {
+      "label": "Leite 2012: Effects of depot growth hormone replacement on thyroid function and volume in adults with congenital isolated growth hormone deficiency",
+      "url": "https://doi.org/10.3275/7608",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Van 2026: Phenotypic and genotypic analysis of pediatric patients with congenital isolated growth hormone deficiency resulting from biallelic variants in the GHRHR gene: a Belgian registry study",
+      "url": "https://doi.org/10.1007/s00431-026-07039-6",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Non-acquired isolated growth hormone deficiency is a condition where the body makes too little growth hormone from birth. Growth delay and short stature are very frequent features.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Non-acquired isolated growth hormone deficiency. ORPHA:631. Also called: Congenital IGHD; Congenital isolated GH deficiency; Congenital isolated growth hormone deficiency."
+      },
+      {
+        "src": "S1",
+        "quote": "Growth delay: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Short stature: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Non-acquired isolated growth hormone deficiency (IGHD) is a congenital condition. It is estimated that 3 to 30% of cases have a genetic cause, with mutations reported in the GH1 or GHRHR genes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is estimated that 3-30% of cases with isolated GH deficiency (IGHD) have a genetic etiology, with a number of mutations being reported in GH1 and GHRHR."
+        }
+      ]
+    },
+    {
+      "text": "Genetic screening of a large cohort found mutations in 11.1% of cases. The most common form was autosomal dominant type II IGHD. Patients with these genetic mutations often presented with more severe growth failure than those without identified mutations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mutations in GH1 and GHRHR were identified in 41 patients from 21 pedigrees (11.1%), with a higher prevalence in familial cases (38.6%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Autosomal dominant, type II IGHD was the commonest form (52.4%), followed by type IB (42.8%) and type IA (4.8%)."
+        },
+        {
+          "src": "S2",
+          "quote": "those with mutations presented with more significant growth failure (height, -4.7 +/- 1.6 SDS vs. -3.4 +/- 1.7 SDS) (P = 0.001)."
+        }
+      ]
+    },
+    {
+      "text": "In children with biallelic GHRHR variants, the condition is severe and presents early. A Belgian registry study showed that diagnosis occurred between 7 months and 7 years of age. These children had markedly reduced growth hormone levels. Anterior pituitary hypoplasia on MRI was seen in six of the patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "IGHD was diagnosed between 7 months and 7 years. Height SDS at presentation ranged from - 4.6 to - 3.4."
+        },
+        {
+          "src": "S4",
+          "quote": "Peak GH levels after stimulation were markedly reduced (0.35-3.4 ng/ml), confirming severe growth hormone deficiency (GHD)."
+        },
+        {
+          "src": "S4",
+          "quote": "Anterior pituitary hypoplasia at MRI was seen in six patients."
+        }
+      ]
+    },
+    {
+      "text": "In adults with congenital IGHD, growth hormone replacement therapy (GHRT) has been shown to increase thyroid volume and serum T3 levels, suggesting a role for the growth hormone-IGF-1 axis in thyroid function.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "GHRT in IGHD adults caused an increase in serum T(3) levels and TV, suggesting an important role of the GH-IGF-I axis in thyroid function."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 per 10,000"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is estimated that 3-30% of cases with isolated GH deficiency (IGHD) have a genetic etiology, with a number of mutations being reported in GH1 and GHRHR."
+        }
+      ],
+      "value": "3-30%"
+    },
+    {
+      "text": "Most common genetic form",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Autosomal dominant, type II IGHD was the commonest form (52.4%), followed by type IB (42.8%) and type IA (4.8%)."
+        }
+      ],
+      "value": "Type II (52.4%)"
+    }
+  ],
+  "urgent": [],
+  "how": [],
+  "ages": [
+    {
+      "text": "Newborns may have low blood sugar (hypoglycemia) or prolonged jaundice.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Neonatal hypoglycemia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Prolonged neonatal jaundice: Frequent (79-30%)."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn"
+    },
+    {
+      "text": "Infants and young children may be diagnosed between 7 months and 7 years.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "IGHD was diagnosed between 7 months and 7 years."
+        }
+      ],
+      "age": "7 months to 7 years",
+      "title": "Infancy and early childhood"
+    },
+    {
+      "text": "People with this condition may have delayed puberty and short stature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed puberty: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "The pituitary gland may be small (hypoplasia).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Anterior pituitary hypoplasia at MRI was seen in six patients."
+        }
+      ],
+      "part": "Pituitary gland",
+      "name": "Pituitary gland"
+    },
+    {
+      "text": "The face may have a 'doll-like' appearance with a prominent forehead and depressed nasal bridge.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Doll-like facies: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Depressed nasal bridge: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Prominent forehead: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "The thyroid gland may increase in size and T3 levels may rise during treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "GHRT in IGHD adults caused an increase in serum T(3) levels and TV, suggesting an important role of the GH-IGF-I axis in thyroid function."
+        }
+      ],
+      "part": "Thyroid",
+      "name": "Thyroid"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on low growth hormone levels on stimulation tests and low IGF-1 levels.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Decreased response to growth hormone stimulation test: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Decreased serum insulin-like growth factor 1: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "MRI of the brain can show a small anterior pituitary gland.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Anterior pituitary hypoplasia at MRI was seen in six patients."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing for GH1 and GHRHR mutations is recommended, especially in severe cases or those with a family history.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "IGHD patients with severe growth failure and a positive family history should be screened for genetic mutations"
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Growth hormone replacement therapy (GHRT) is used to treat the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The aim of this study was to assess the effects of GHRT on thyroid function and TV in adults with congenital lifetime isolated GHD (IGHD)."
+        },
+        {
+          "src": "S3",
+          "quote": "GHRT in IGHD adults caused an increase in serum T(3) levels and TV, suggesting an important role of the GH-IGF-I axis in thyroid function."
+        }
+      ],
+      "name": "Growth hormone replacement therapy (GHRT)",
+      "use": "To treat growth hormone deficiency",
+      "watch": "Can increase thyroid volume and T3 levels",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can be inherited in autosomal dominant, autosomal recessive, or X-linked recessive patterns.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, X-linked recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Genetic mutations are more common in families with a history of the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "with a higher prevalence in familial cases (38.6%)."
+        }
+      ],
+      "q": "Is it more common in families?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic cause of my child's condition?",
+        "How often will we need to check growth hormone levels?",
+        "What are the signs of low blood sugar to watch for at home?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How will growth hormone therapy affect my child's thyroid?",
+        "What side effects should we look out for with the injections?",
+        "How often will we need to have an MRI of the pituitary gland?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What is the chance of my other children having this condition?",
+        "Will my child need growth hormone therapy for life?",
+        "How will this condition affect my child's adult height?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

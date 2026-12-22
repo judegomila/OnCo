@@ -1,0 +1,428 @@
+{
+  "orpha": "36412",
+  "slug": "hypocomplementemic-urticarial-vasculitis",
+  "name": "Hypocomplementemic urticarial vasculitis",
+  "synonyms": [
+    "Anti-C1q vasculitis",
+    "Mac Duffie hypocomplementemic urticarial vasculitis",
+    "Mac Duffie syndrome",
+    "McDuffie hypocomplementemic urticarial vasculitis",
+    "McDuffie syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:36412",
+      "url": "https://www.orpha.net/en/disease/detail/36412",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Jachiet 2015: The clinical spectrum and therapeutic management of hypocomplementemic urticarial vasculitis: data from a French nationwide study of fifty-seven patients",
+      "url": "https://doi.org/10.1002/art.38956",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ion 2020: Kidney Involvement in Hypocomplementemic Urticarial Vasculitis Syndrome-A Case-Based Review",
+      "url": "https://doi.org/10.3390/jcm9072131",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Corthier 2022: Biopsy-proven kidney involvement in hypocomplementemic urticarial vasculitis",
+      "url": "https://doi.org/10.1186/s12882-022-02689-8",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Taş 2025: Treatment and long-term follow-up of pediatric patients with hypocomplementemic urticarial vasculitis syndrome (HUVS): a case-based review",
+      "url": "https://doi.org/10.1007/s10067-025-07509-6",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Hypocomplementemic urticarial vasculitis is a rare autoimmune condition that inflames small blood vessels. It causes long-lasting hives, low levels of a blood protein called complement, and can affect the joints, eyes, lungs, and kidneys.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Hypocomplementemic urticarial vasculitis syndrome (HUVS), or McDuffie syndrome, is a rare small vessel vasculitis associated with urticaria, hypocomplementemia and positivity of anti-C1q antibodies."
+      },
+      {
+        "src": "S3",
+        "quote": "Hypocomplementemic urticarial vasculitis syndrome (HUVS) is a rare autoimmune hypocomplementemic small vessels vasculitis, affecting skin, joints, eyes, lungs and kidneys, first described by McDuffie et al., (1973)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hypocomplementemic urticarial vasculitis syndrome (HUVS) is a rare condition. It is characterised by chronic urticarial lesions that last longer than 24 hours, persistent low levels of complement proteins, and the presence of anti-C1q antibodies. The condition predominantly affects women, with a female-to-male ratio of approximately 8:1, and typically presents in the fourth decade of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hypocomplementemic urticarial vasculitis syndrome is a rare condition, affecting mostly females (female–male ratio of 8:1) in the fourth decade."
+        },
+        {
+          "src": "S3",
+          "quote": "Chronic urticarial-like lesions are erythematous wheals, lasting longer than urticaria (usually 24–72 h), more frequently painful and burning than itchy, and can resolve with purpura and faint hyperpigmentation."
+        },
+        {
+          "src": "S3",
+          "quote": "Hypocomplementemia (low C1q, C3 and C4) is seen in almost all cases and is a marker of disease severity."
+        },
+        {
+          "src": "S3",
+          "quote": "Anti-C1q antibodies were reported in all cases with active disease but have a low specificity, because are also seen in other autoimmune diseases."
+        }
+      ]
+    },
+    {
+      "text": "Doctors use specific criteria to diagnose this condition. These criteria need two main signs. The first is hives that keep coming back for at least six months. The second is low levels of certain proteins in the blood, called complement. Doctors also need at least two other signs. These can include a skin biopsy showing a specific type of blood vessel damage, joint pain or swelling, kidney inflammation, eye inflammation, repeated stomach pain, or a blood test showing anti-C1q antibodies. Doctors must also rule out other diseases that cause similar signs, such as lupus and Sjögren syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "They proposed diagnostic criteria composed of 2 major criteria (recurrent urticarial lesions for at least 6 months and hypocomplementemia) associated with 2 minor criteria among the following: leukocytoclastic vasculitis (on cutaneous biopsy), arthralgia or arthritis, glomerulonephritis, ocular inflammation (uveitis or episcleritis), recurrent abdominal pain or anti-C1q antibody positivity."
+        },
+        {
+          "src": "S3",
+          "quote": "However, as systemic manifestations, hypocomplementemia and anti-C1q antibodies are also seen in systemic disease, e.g., systemic lupus erythematosus (LES), Sjögren syndrome, and cryoglobulinemia, and these should be excluded for a positive diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Anti-C1q antibodies are thought to act as an amplification loop for the classical complement pathway. While anti-C1q antibodies are present in almost all cases of active disease, they are not specific to HUVS and can be found in other autoimmune conditions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Accordingly, anti-C1q antibodies seem to act as an acquired amplification loop of the classical pathway activation, similar to C3-nephritic factor, the only molecule previously known to amplify the classical pathway."
+        },
+        {
+          "src": "S3",
+          "quote": "Anti-C1q antibodies were reported in all cases with active disease but have a low specificity, because are also seen in other autoimmune diseases."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "This condition is rare. We do not know how many people worldwide have it.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Rare"
+    },
+    {
+      "text": "The condition predominantly affects women, with a female-to-male ratio of 8:1.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hypocomplementemic urticarial vasculitis syndrome is a rare condition, affecting mostly females (female–male ratio of 8:1) in the fourth decade."
+        }
+      ],
+      "value": "8:1 female-to-male ratio"
+    },
+    {
+      "text": "Kidney involvement occurs in 14 to 50% of patients and is associated with a poorer prognosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "kidney involvement was reported with variable frequency (14–50%), the histopathology and clinical pattern as well as outcome of kidney involvement are unclear."
+        },
+        {
+          "src": "S3",
+          "quote": "Similar to other systemic vasculitis, renal involvement carries a poorer prognosis, but the outcome can be improved by aggressive immunosuppressive treatment."
+        }
+      ],
+      "value": "14-50% kidney involvement"
+    },
+    {
+      "text": "Anti-C1q antibodies are found in 55% of patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with HUV typically presented with low C1q levels and normal C1 inhibitor levels, in association with anti-C1q antibodies in 55% of patients."
+        }
+      ],
+      "value": "55% anti-C1q antibodies"
+    }
+  ],
+  "urgent": [],
+  "how": [],
+  "ages": [
+    {
+      "text": "This condition can start in childhood. In children, DNASE1L3 deficiency was reported in 43% of patients.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The age at diagnosis ranged from 1.5 to 16 years."
+        },
+        {
+          "src": "S7",
+          "quote": "DNASE1L3 deficiency was reported in 12 patients (43%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood onset"
+    },
+    {
+      "text": "The condition most commonly starts in the fourth decade of life. It is much more common in women than in men.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hypocomplementemic urticarial vasculitis syndrome is a rare condition, affecting mostly females (female–male ratio of 8:1) in the fourth decade."
+        }
+      ],
+      "age": "Fourth decade",
+      "title": "Typical adult onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "People with this condition develop hives. These hives last longer than 24 hours. They are often painful or burning rather than itchy. They may leave behind bruising or dark spots.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Chronic urticarial-like lesions are erythematous wheals, lasting longer than urticaria (usually 24–72 h), more frequently painful and burning than itchy, and can resolve with purpura and faint hyperpigmentation."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The joints are frequently involved, causing pain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Common systemic manifestations are arthralgia/arthritis (70–80%) and ocular involvement (episcleritis, uveitis, conjunctivitis—10–56%)"
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "The eyes can become inflamed, leading to conditions such as conjunctivitis, episcleritis, or uveitis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Common systemic manifestations are arthralgia/arthritis (70–80%) and ocular involvement (episcleritis, uveitis, conjunctivitis—10–56%)"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The lungs can be affected, which may lead to chronic obstructive pulmonary disease (COPD).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "whereas respiratory (COPD, chronic-obstructive pulmonary disease), gastrointestinal (abdominal pain, vomiting, diarrhea) and renal involvement (hematuria, proteinuria, decline in kidney function) are less common (20%, 18–30% and 14–50%, respectively)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "The kidneys can be affected. This can cause protein and blood to appear in the urine and can lead to a decline in kidney function.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "whereas respiratory (COPD, chronic-obstructive pulmonary disease), gastrointestinal (abdominal pain, vomiting, diarrhea) and renal involvement (hematuria, proteinuria, decline in kidney function) are less common (20%, 18–30% and 14–50%, respectively)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "The stomach and intestines can be involved, causing abdominal pain, vomiting, and diarrhea.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "whereas respiratory (COPD, chronic-obstructive pulmonary disease), gastrointestinal (abdominal pain, vomiting, diarrhea) and renal involvement (hematuria, proteinuria, decline in kidney function) are less common (20%, 18–30% and 14–50%, respectively)."
+        }
+      ],
+      "part": "Stomach and intestines",
+      "name": "Stomach and intestines"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A urine test (urinalysis) is a good screening test for kidney involvement.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hence, urinalysis seems a good screening test for kidney involvement in HUVS."
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Urinalysis",
+      "who": "",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is based on a combination of clinical symptoms and blood tests. The Schwartz criteria are commonly used, which require chronic urticaria and low complement levels, plus at least two other features such as joint pain, kidney inflammation, or anti-C1q antibodies.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "They proposed diagnostic criteria composed of 2 major criteria (recurrent urticarial lesions for at least 6 months and hypocomplementemia) associated with 2 minor criteria among the following: leukocytoclastic vasculitis (on cutaneous biopsy), arthralgia or arthritis, glomerulonephritis, ocular inflammation (uveitis or episcleritis), recurrent abdominal pain or anti-C1q antibody positivity."
+        }
+      ]
+    },
+    {
+      "text": "A skin biopsy of an active lesion is the gold standard for confirming the diagnosis. It shows a specific pattern of inflammation in the small blood vessels called leukocytoclastic vasculitis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Biopsy of active skin lesions is the gold standard of diagnosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Biopsy reveals small vessel vasculitis, associating leukocytoclasis (fragmentation of leukocytes with nuclear debris), endothelial swelling and vessel wall destruction with fibrinoid deposits, eventual red blood cell extravasation and perivascular granulocytic infiltration."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests check complement levels, including C1q, C3, and C4. They also look for anti-C1q antibodies. Low complement levels are seen in almost all cases. Anti-C1q antibodies are not always present. They are not specific to this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hypocomplementemia (low C1q, C3 and C4) is seen in almost all cases and is a marker of disease severity."
+        },
+        {
+          "src": "S3",
+          "quote": "Anti-C1q antibodies were reported in all cases with active disease but have a low specificity, because are also seen in other autoimmune diseases."
+        }
+      ]
+    },
+    {
+      "text": "Doctors must rule out other conditions that cause similar symptoms. These include lupus and Sjögren syndrome. This must happen before a diagnosis of this condition can be made.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, as systemic manifestations, hypocomplementemia and anti-C1q antibodies are also seen in systemic disease, e.g., systemic lupus erythematosus (LES), Sjögren syndrome, and cryoglobulinemia, and these should be excluded for a positive diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Sjögren syndrome can also cause low complement levels and anti-C1q antibodies.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, as systemic manifestations, hypocomplementemia and anti-C1q antibodies are also seen in systemic disease, e.g., systemic lupus erythematosus (LES), Sjögren syndrome, and cryoglobulinemia, and these should be excluded for a positive diagnosis."
+        }
+      ],
+      "name": "Sjögren syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Hydroxychloroquine and colchicine can be used as first-line treatments. They are thought to be as effective as corticosteroids.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hydroxychloroquine or colchicine seemed to be as effective as corticosteroids as first-line therapy."
+        }
+      ],
+      "name": "Hydroxychloroquine and colchicine",
+      "use": "First-line therapy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Immunosuppressive drugs such as azathioprine, mycophenolate mofetil, and cyclophosphamide are used for relapsing or severe disease. They work by calming down the overactive immune system.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In patients with relapsing and/or refractory disease, rates of cutaneous and immunologic response to therapy seemed to be higher with conventional immunosuppressive agents, in particular, azathioprine, mycophenolate mofetil, or cyclophosphamide"
+        },
+        {
+          "src": "S3",
+          "quote": "Notably, three patients developed serious infections (sepsis) related to immunosuppression and two of them died."
+        }
+      ],
+      "name": "Azathioprine, mycophenolate mofetil, cyclophosphamide",
+      "use": "Relapsing or severe disease",
+      "watch": "Risk of infection",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [],
+  "differ": [
+    {
+      "q": "How common is kidney involvement?",
+      "a": {
+        "text": "Some studies report kidney involvement in 14% of patients, while others report it in up to 50% of patients.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "kidney involvement was reported with variable frequency (14–50%), the histopathology and clinical pattern as well as outcome of kidney involvement are unclear."
+          }
+        ]
+      },
+      "b": {
+        "text": "A French nationwide study found kidney involvement in 14% of patients. A review of the literature found kidney involvement in 14 to 50% of patients.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Extracutaneous manifestations included constitutional symptoms (in 56% of patients) as well as musculoskeletal involvement (in 82%), ocular involvement (in 56%), pulmonary involvement (in 19%), gastrointestinal involvement (in 18%), and kidney involvement (in 14%)."
+          },
+          {
+            "src": "S3",
+            "quote": "kidney involvement was reported with variable frequency (14–50%), the histopathology and clinical pattern as well as outcome of kidney involvement are unclear."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my symptoms?",
+        "What tests do I need to confirm the diagnosis?",
+        "How will this condition affect my daily life?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of my medication?",
+        "How will we know if the treatment is working?",
+        "What should I do if my symptoms get worse?"
+      ]
+    },
+    {
+      "when": "Long-term management",
+      "qs": [
+        "How often will I need to have blood and urine tests?",
+        "Can I have children with this condition?",
+        "Who should I contact if I have an emergency?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not know what causes HUVS. It is not clear what makes the immune system make anti-C1q antibodies and attack blood vessels.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although anti-C1q antibodies and complement consumption are clearly involved, HUVS pathogenesis is unclear and what triggers these abnormalities is a matter of debate."
+        }
+      ]
+    },
+    {
+      "text": "Treating HUVS is difficult because the disease varies widely, there are no approved medicines, and there are no evidence-based guidelines.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The treatment of HUVS presents a significant challenge due to the variable clinical spectrum, the lack of approved medications, and the absence of evidence-based guidelines."
+        }
+      ]
+    }
+  ]
+}

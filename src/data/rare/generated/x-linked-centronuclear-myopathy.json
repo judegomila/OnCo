@@ -1,0 +1,897 @@
+{
+  "orpha": "596",
+  "slug": "x-linked-centronuclear-myopathy",
+  "name": "X-linked centronuclear myopathy",
+  "synonyms": [
+    "X-linked myotubular myopathy",
+    "XLCNM",
+    "XLMTM"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:596",
+      "url": "https://www.orpha.net/en/disease/detail/596",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Gómez-Andrés 2026: Multidisciplinary management of X-linked myotubular myopathy in Spain and Portugal: A case series analysis",
+      "url": "https://doi.org/10.1016/j.nrleng.2026.501935",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Lawlor 2021: X-linked myotubular myopathy",
+      "url": "https://doi.org/10.1016/j.nmd.2021.08.003",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Lawlor 2016: Skeletal Muscle Pathology in X-Linked Myotubular Myopathy: Review With Cross-Species Comparisons",
+      "url": "https://doi.org/10.1093/jnen/nlv020",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Shimizu 2020: Living-donor liver transplantation for liver hemorrhaging due to peliosis hepatis in X-linked myotubular myopathy: Two cases and a literature review",
+      "url": "https://doi.org/10.1111/ajt.15978",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Hu 2024: Neonatal X-linked myotubular myopathy with a de novo mutation: A case report and literature review",
+      "url": "https://doi.org/10.11817/j.issn.1672-7347.2024.230450",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Martin 2025: X-linked myotubular myopathy: an untreated treatable disease",
+      "url": "https://doi.org/10.1080/14712598.2025.2473430",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Barreto-Mota 2023: X-linked myotubular myopathy: a clinical report and a review of the mild phenotype",
+      "url": "https://doi.org/10.33588/rn.7607.2021447",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Pannia 2026: X-linked myotubular myopathy, liver disease, and gene therapy",
+      "url": "https://doi.org/10.1177/22143602261488126",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Shieh 2023: Safety and efficacy of gene replacement therapy for X-linked myotubular myopathy (ASPIRO): a multinational, open-label, dose-escalation trial",
+      "url": "https://doi.org/10.1016/s1474-4422(23)00313-7",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Amburgey 2017: A natural history study of X-linked myotubular myopathy",
+      "url": "https://doi.org/10.1212/wnl.0000000000004415",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Molera 2022: Intrahepatic Cholestasis Is a Clinically Significant Feature Associated with Natural History of X-Linked Myotubular Myopathy (XLMTM): A Case Series and Biopsy Report",
+      "url": "https://doi.org/10.3233/jnd-210712",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Dowling 2022: INCEPTUS Natural History, Run-in Study for Gene Replacement Clinical Trial in X-Linked Myotubular Myopathy",
+      "url": "https://doi.org/10.3233/jnd-210781",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Abath 2016: A Study of a Cohort of X-Linked Myotubular Myopathy at the Clinical, Histologic, and Genetic Levels",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2016.01.023",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Lloyd 2021: Estimation of the Quality-of-Life Impact of X-Linked Myotubular Myopathy",
+      "url": "https://doi.org/10.3233/jnd-210686",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "NCT07876804: A Long-term Follow-up Study in Male Participants With X-linked Myotubular Myopathy Treated With ASP2957",
+      "url": "https://clinicaltrials.gov/study/NCT07876804",
+      "kind": "trial"
+    },
+    "S25": {
+      "label": "NCT07052929: Study of ASP2957 in Male Participants With X-linked Myotubular Myopathy Who Need Ventilators",
+      "url": "https://clinicaltrials.gov/study/NCT07052929",
+      "kind": "trial"
+    },
+    "S27": {
+      "label": "NCT06581146: A Study to Check Liver Health in Boys With XLMTM, a Serious Genetic Muscle Condition",
+      "url": "https://clinicaltrials.gov/study/NCT06581146",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "X-linked centronuclear myopathy is a rare, inherited muscle disease that causes severe weakness from birth. It mainly affects boys and can affect breathing and feeding.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "X-linked myotubular myopathy (XLMTM) is a severe, rare, familial neuromuscular disease caused by mutations in the MTM1 gene."
+      },
+      {
+        "src": "S14",
+        "quote": "X-linked myotubular myopathy is a rare, life-threatening, congenital muscle disease observed mostly in males, which is caused by mutations in MTM1."
+      },
+      {
+        "src": "S1",
+        "quote": "Respiratory failure requiring assisted ventilation: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Feeding difficulties in infancy: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "X-linked centronuclear myopathy is a severe congenital muscle disease caused by changes in the MTM1 gene. It is inherited in an X-linked recessive pattern, so it mostly affects boys. The condition is present from before birth and causes profound weakness.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "X-linked myotubular myopathy (XLMTM) is a severe congenital muscle disease caused by mutation in the MTM1 gene."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        },
+        {
+          "src": "S13",
+          "quote": "X-linked myotubular myopathy (XLMTM) is a rare and severe neuromuscular disorder commonly characterized by profound skeletal muscle weakness, significant co-morbid disabilities, and early death."
+        },
+        {
+          "src": "S14",
+          "quote": "X-linked myotubular myopathy is a rare, life-threatening, congenital muscle disease observed mostly in males, which is caused by mutations in MTM1."
+        }
+      ]
+    },
+    {
+      "text": "The MTM1 gene makes a protein called myotubularin. This protein helps muscle cells work properly. When the gene is changed, the protein is missing or does not work, which leads to muscle weakness and other problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "MTM1 encodes myotubularin (MTM1), an endosomal phosphatase that acts to dephosphorylate key second messenger lipids PI3P and PI3,5P2."
+        },
+        {
+          "src": "S24",
+          "quote": "The protein myotubularin is needed for muscle development, movement and breathing."
+        },
+        {
+          "src": "S24",
+          "quote": "Changes in the MTM1 gene cause low or no levels of myotubularin to be made, so the muscles do not work properly."
+        }
+      ]
+    },
+    {
+      "text": "The disease affects more than just muscle. The liver and bile system can be involved, and this can be serious. Some people develop liver problems such as peliosis hepatis, which can cause bleeding.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "However, there is an emerging appreciation of extra-muscular symptom involvement in XLMTM, most notably hepatobiliary disease."
+        },
+        {
+          "src": "S17",
+          "quote": "However, pathology is not limited to muscle and can be associated with life-threatening hepatic peliosis."
+        },
+        {
+          "src": "S7",
+          "quote": "Liver hemorrhaging due to peliosis hepatis (PH) is a fatal complication."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure. Care is supportive and needs a team of specialists. This includes help with breathing, feeding, and movement. A multidisciplinary approach is essential because the condition can affect many parts of the body.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As there is no curative treatment for XLMTM, and given the complications associated with the disease and its high morbidity and mortality, survival and quality of life in these patients rely on a comprehensive, multidisciplinary approach."
+        },
+        {
+          "src": "S2",
+          "quote": "Multidisciplinary management, including respiratory support, nutritional interventions, and rehabilitation, is essential."
+        }
+      ]
+    },
+    {
+      "text": "Gene therapy is being studied. One therapy, resamirigene bilparvovec, showed improvements in breathing and movement in a trial, but there were serious liver problems and deaths. The trial was paused while these were investigated.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "We aimed to assess the safety and efficacy of resamirigene bilparvovec, which is an adeno-associated viral vector serotype 8 delivering human MTM1."
+        },
+        {
+          "src": "S14",
+          "quote": "Most children with X-linked myotubular myopathy who received MTM1 gene replacement therapy had important improvements in ventilator dependence and motor function, with more than half of dosed participants achieving ventilator independence and some attaining the ability to walk independently."
+        },
+        {
+          "src": "S14",
+          "quote": "One participant in the lower dose cohort and three in the higher dose cohort died; at the time of death, all children had cholestatic liver failure following gene therapy"
+        },
+        {
+          "src": "S14",
+          "quote": "The trial is registered with ClinicalTrials.gov, NCT03199469. Outcomes are reported as of Feb 28, 2022. ASPIRO is currently paused while deaths in dosed participants are investigated."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Mostly affects boys",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "X-linked myotubular myopathy is a rare, life-threatening, congenital muscle disease observed mostly in males, which is caused by mutations in MTM1."
+        }
+      ],
+      "value": "Mostly boys"
+    },
+    {
+      "text": "The condition is present from before or at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Before or at birth"
+    },
+    {
+      "text": "Breathing problems are very common and often need a machine to help.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Respiratory failure requiring assisted ventilation: Frequent (79-30%)."
+        }
+      ],
+      "value": "Breathing support"
+    },
+    {
+      "text": "The liver can be affected, which can be serious.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "However, pathology is not limited to muscle and can be associated with life-threatening hepatic peliosis."
+        }
+      ],
+      "value": "Liver involvement"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the MTM1 gene means the body makes little or no myotubularin protein.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Changes in the MTM1 gene cause low or no levels of myotubularin to be made, so the muscles do not work properly."
+        }
+      ]
+    },
+    {
+      "text": "Without this protein, the muscles do not work properly.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Changes in the MTM1 gene cause low or no levels of myotubularin to be made, so the muscles do not work properly."
+        }
+      ]
+    },
+    {
+      "text": "Babies may move less in the womb.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Decreased fetal movement: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "After birth, the baby has very low muscle tone and trouble breathing and feeding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Severe muscular hypotonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory distress: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the weakness can lead to needing a breathing machine and a wheelchair, and the liver can also be affected.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "XLMTM is clinically characterized by profound muscle weakness and associated with multiple disabilities (including ventilator and wheelchair dependence) and early death in most affected individuals."
+        },
+        {
+          "src": "S13",
+          "quote": "However, there is an emerging appreciation of extra-muscular symptom involvement in XLMTM, most notably hepatobiliary disease."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The baby may move less, and there may be too much fluid around the baby.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Decreased fetal movement: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Polyhydramnios: Frequent (79-30%)."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Before birth"
+    },
+    {
+      "text": "The baby may be very floppy, have a low score at birth, and need help to breathe.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Low APGAR score: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Neonatal hypotonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory distress: Frequent (79-30%)."
+        }
+      ],
+      "age": "At birth",
+      "title": "At birth"
+    },
+    {
+      "text": "In infancy: feeding and swallowing can be hard, and breathing infections are common. Many babies need a breathing machine.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent respiratory infections: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory failure requiring assisted ventilation: Frequent (79-30%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "In childhood: the child may need a breathing machine most of the time and a wheelchair. The liver can develop problems.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "we found that MTM is a disorder associated with extensive morbidities, including wheelchair (86.7% nonambulant) and ventilator (75% requiring >16 hours of support) dependence."
+        },
+        {
+          "src": "S17",
+          "quote": "Hepatobiliary disease has been reported in up to 17% of XLMTM patients but has not been extensively characterized."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Severe weakness and low tone, especially in the face, throat and body.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Severe muscular hypotonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Weakness of facial musculature: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fatigable weakness of swallowing muscles: Frequent (79-30%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "The child may need a machine to help breathe. Chest infections are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Respiratory failure requiring assisted ventilation: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent respiratory infections: Frequent (79-30%)."
+        }
+      ],
+      "part": "Breathing",
+      "name": "Breathing"
+    },
+    {
+      "text": "The muscles used for sucking and swallowing are weak, so eating can be hard.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Poor suck: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fatigable weakness of bulbar muscles: Frequent (79-30%)."
+        }
+      ],
+      "part": "Feeding and swallowing",
+      "name": "Feeding and swallowing"
+    },
+    {
+      "text": "The liver can develop blood-filled spaces (peliosis hepatis) which can bleed, and bile flow can be reduced. This can be life-threatening.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "However, pathology is not limited to muscle and can be associated with life-threatening hepatic peliosis."
+        },
+        {
+          "src": "S7",
+          "quote": "Liver hemorrhaging due to peliosis hepatis (PH) is a fatal complication."
+        },
+        {
+          "src": "S27",
+          "quote": "Recent research shows that individuals with XLMTM often have reduced bile flow which can affect liver and gallbladder health."
+        }
+      ],
+      "part": "Liver and bile system",
+      "name": "Liver and bile system"
+    },
+    {
+      "text": "The face may look long, the roof of the mouth may be high, and the head shape may be long.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Long face: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "High palate: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dolichocephaly: Occasional (29-5%)."
+        }
+      ],
+      "part": "Face and head",
+      "name": "Face and head"
+    },
+    {
+      "text": "Eye problems can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the eye: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A study is recruiting. It aims to find out how many boys with X-linked myotubular myopathy (XLMTM) develop new liver issues while taking part.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "The main aim of the study is to learn how many boys with XLMTM have new cases of liver problems during the study."
+        }
+      ],
+      "organ": "Liver",
+      "test": "Liver health checks",
+      "who": "Boys with XLMTM",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made by finding a change in the MTM1 gene through genetic testing. This is the surest way to confirm the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Genetic confirmation of a mutation in the MTM1 gene is essential for the definitive diagnosis of XLMTM."
+        },
+        {
+          "src": "S8",
+          "quote": "Genetic testing is crucial for accurate diagnosis of XLMTM in infants presenting with abnormal muscle tone and distinctive facial features."
+        }
+      ]
+    },
+    {
+      "text": "A muscle biopsy can show the typical changes, such as nuclei in the centre of the muscle fibres. But the biopsy is not always needed if genetic testing is available.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diagnosis of XLMTM is often strongly suggested by the histopathology observed in a muscle biopsy."
+        },
+        {
+          "src": "S5",
+          "quote": "The characteristic light microscopic changes of XLMTM in humans often include: myofiber hypotrophy (smallness), particularly of type 1 fibers, a variable number of large-appearing, central myofiber nuclei spaced at regular intervals along the longitudinal axis, central aggregations of organelles including mitochondria, lysosomes, and SR, pale peripheral halos seen with staining for oxidative enzymes, and perinuclear vacuole-like areas."
+        },
+        {
+          "src": "S20",
+          "quote": "Direct Sanger sequencing of MTM1 on clinical suspicion avoids the need of a muscle biopsy."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed if the symptoms are mild. A child with mild weakness, feeding problems and speech delay may not be recognised at first.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The presentation of a mild form of this myotubular myopathy, being less commonly reported, added challenge to the diagnosis."
+        },
+        {
+          "src": "S11",
+          "quote": "The combination of mild hypotonia, feeding difficulties and expressive language disorder should raise suspicion of a neuromuscular disease."
+        }
+      ]
+    },
+    {
+      "text": "Before birth, reduced movement of the baby and too much fluid around the baby can be clues that lead to testing.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "分子遗传学检测对该病的诊断至关重要，对于产前出现异常症状如胎动不良、羊水过多等，应警惕该病，并及时进行分子遗传学检测 。"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "These can look similar on a muscle biopsy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cases of CNM with severe clinical presentations due to mutations in DMN2 , BIN1 , and RYR1 may show pathological findings similar to those in XLMTM, including small myofiber size, central nucleation, and central aggregates of organelles with peripheral halos."
+        }
+      ],
+      "name": "Other centronuclear myopathies"
+    },
+    {
+      "text": "A special stain (anti-MBNL1) can help tell them apart, as it is positive in myotonic dystrophy but not in this condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Antibodies against muscleblind-like 1 (MNBL1) are helpful for distinguishing CDM cases from CNMs, including myotubular myopathy, as the latter are negative, while CDM biopsies show anti-MBNL1 positively stained nuclear foci."
+        }
+      ],
+      "name": "Congenital myotonic dystrophy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Resamirigene bilparvovec (AT132) is a gene therapy that puts a healthy copy of the MTM1 gene into the body. In a trial, it reduced the time children needed a breathing machine and some children started to walk. However, there were serious liver problems and deaths, and the trial was paused.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "We aimed to assess the safety and efficacy of resamirigene bilparvovec, which is an adeno-associated viral vector serotype 8 delivering human MTM1."
+        },
+        {
+          "src": "S14",
+          "quote": "Most children with X-linked myotubular myopathy who received MTM1 gene replacement therapy had important improvements in ventilator dependence and motor function, with more than half of dosed participants achieving ventilator independence and some attaining the ability to walk independently."
+        },
+        {
+          "src": "S14",
+          "quote": "One participant in the lower dose cohort and three in the higher dose cohort died; at the time of death, all children had cholestatic liver failure following gene therapy"
+        },
+        {
+          "src": "S14",
+          "quote": "ASPIRO is currently paused while deaths in dosed participants are investigated."
+        }
+      ],
+      "name": "Resamirigene bilparvovec (AT132)",
+      "use": "To improve muscle function and reduce breathing machine use",
+      "watch": "Serious liver problems and deaths occurred in the trial; the trial is paused.",
+      "standing": "In trials"
+    },
+    {
+      "text": "ASP2957 is another gene therapy being studied. It is in early trials for young children with the condition.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "In this study, ASP2957 will be given to humans for the first time."
+        },
+        {
+          "src": "S24",
+          "quote": "Researchers have developed ASP2957 to get a healthy MTM1 gene into the body."
+        },
+        {
+          "src": "S24",
+          "quote": "This could help improve muscle development and function in young children with XLMTM."
+        }
+      ],
+      "name": "ASP2957",
+      "use": "To improve muscle development and function",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Breathing support: a machine (ventilator) is often needed to help the child breathe. This can be through a tube in the neck (tracheostomy) or a mask.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Most participants (80%) required permanent invasive ventilation (>16 hours/day); 20% required non-invasive support (6-16 hours/day)."
+        },
+        {
+          "src": "S18",
+          "quote": "Median age at tracheostomy was 3.5 months (95% CI: 2.5, 9.0)."
+        }
+      ],
+      "name": "Breathing support (ventilator)",
+      "use": "To help the child breathe",
+      "watch": "Most children need it for many hours a day.",
+      "standing": "In use"
+    },
+    {
+      "text": "Feeding support: a tube into the stomach (gastrostomy) is often needed.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Thirty-three participants (97%) required gastrostomy."
+        }
+      ],
+      "name": "Feeding tube (gastrostomy)",
+      "use": "To help the child eat and drink safely",
+      "watch": "Almost all children in one study needed this.",
+      "standing": "In use"
+    },
+    {
+      "text": "Rehabilitation: speech, occupational and physical therapy can help with movement, communication and daily life. One child with a mild form improved with these therapies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Multidisciplinary management, including respiratory support, nutritional interventions, and rehabilitation, is essential."
+        },
+        {
+          "src": "S11",
+          "quote": "The child presented significant improvement with speech, occupational, and physical therapies, with no respiratory intercurrences or ventilator dependency."
+        }
+      ],
+      "name": "Rehabilitation (speech, occupational, physical therapy)",
+      "use": "To help with movement, communication and daily life",
+      "watch": "It is supportive care, not a cure.",
+      "standing": "In use"
+    },
+    {
+      "text": "In rare cases of severe liver bleeding, a liver transplant has been done.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "LT should be considered as a treatment option for patients with episodes of hepatic hemorrhaging due to MTM in order to protect against fatal bleeding."
+        },
+        {
+          "src": "S7",
+          "quote": "We herein report 2 successful cases of living-donor liver transplantation (LDLT) for MTM patients due to liver hemorrhaging caused by PH"
+        }
+      ],
+      "name": "Liver care (including transplant in rare cases)",
+      "use": "To treat serious liver bleeding",
+      "watch": "This is only for rare, severe cases.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an X-linked recessive way. This means it is carried on the X chromosome. The mother usually carries one changed copy of the gene and may have no symptoms or only mild ones.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        },
+        {
+          "src": "S5",
+          "quote": "Most women carrying mutations in MTM1 (XLMTM carriers) are asymptomatic."
+        },
+        {
+          "src": "S11",
+          "quote": "The mother is a heterozygous carrier of the same variant."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "In one family, the mother carried the change and passed it to her son. The father did not have the change. This is typical for X-linked conditions.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Whole-exome sequencing analysis of the family revealed no mutations in the father, paternal grandfather, or paternal grandmother, while the mother had a heterozygous mutation."
+        }
+      ],
+      "q": "Who in the family can carry the gene?"
+    },
+    {
+      "text": "Women who carry the gene can sometimes have symptoms, from very mild to more noticeable. This is thought to be because of how the X chromosomes are switched on and off in their cells.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There are reports, however, of XLMTM carriers with myopathic symptoms and pathology consistent with CNM."
+        },
+        {
+          "src": "S5",
+          "quote": "This broad range of symptomatic severities probably reflects skewed inactivation of the X chromosome (lyonization), where symptomatic XLMTM carriers have more lyonization of the normal MTM1 allele than those carriers with no symptoms."
+        }
+      ],
+      "q": "Can a woman who carries the gene be affected?"
+    }
+  ],
+  "living": [
+    {
+      "text": "School: children may miss school days because of health problems. The condition can affect learning.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "MTM was associated with substantial burdens on patient and caregiver daily living, reflected by missed days of school and lost workdays."
+        },
+        {
+          "src": "S15",
+          "quote": "an unexpectedly high incidence of learning disability (43%) was noted."
+        }
+      ],
+      "title": "School and learning"
+    },
+    {
+      "text": "Communication aids can be very helpful.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Communication aids are crucial for patient development."
+        }
+      ],
+      "title": "Communication"
+    },
+    {
+      "text": "Daily life: the condition takes a lot of care. Parents and carers may lose workdays.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "MTM was associated with substantial burdens on patient and caregiver daily living, reflected by missed days of school and lost workdays."
+        },
+        {
+          "src": "S21",
+          "quote": "This study demonstrated a substantial impact of XLMTM on utility weights."
+        }
+      ],
+      "title": "Daily life and care"
+    },
+    {
+      "text": "The stress of caring for a child with a serious condition is real.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "These data were supplemented with qualitative data from parent interviews on the daily impact of XLMTM, especially in terms of psychological wellbeing, pain and discomfort, and communication."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How serious is the condition and how long do people live?",
+      "a": {
+        "text": "Some sources describe it as causing early death in most affected people.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "XLMTM is clinically characterized by profound muscle weakness and associated with multiple disabilities (including ventilator and wheelchair dependence) and early death in most affected individuals."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources, from a study of people living with the condition, found that more people survive infancy and early childhood than was expected, and the course can be more stable.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "However, unlike previous reports and despite the high burden of disease, mortality was lower than anticipated (approximate rate 10%/y)."
+          },
+          {
+            "src": "S15",
+            "quote": "the disease course was more stable than expected, with few adverse events reported during the prospective survey."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Is the condition always progressive?",
+      "a": {
+        "text": "One source says it is progressive and leads to loss of movement skills, even in milder cases.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "A pesar de la variación fenotípica, se trata de una enfermedad progresiva que conduce inexorablemente a la regresión del desarrollo motor, incluso en pacientes con fenotipos más leves."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another source found that in a study, the measured parameters stayed the same over time in the group studied.",
+        "evidence": [
+          {
+            "src": "S18",
+            "quote": "These parameters remained static over time across the INCEPTUS cohort."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What does the gene change mean for my child's day-to-day life?",
+        "What tests will we need to check the liver and breathing?",
+        "Who will be on the team looking after my child?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the options for helping my child breathe and eat?",
+        "Are there any trials we could join, and what are the risks?",
+        "How will we know if a treatment is working?"
+      ]
+    },
+    {
+      "when": "About the family",
+      "qs": [
+        "Can my sisters or other female relatives be tested for the gene?",
+        "What should we watch for at home that means we need to call for help?",
+        "Where can we find support for us as a family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "More research is needed into the molecular causes behind these clinical signs in people with X-linked myotubular myopathy (XLMTM). This knowledge will help guide patient care.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Further investigations into the molecular pathomechanism underpinning these clinical observations in XLMTM patients will be important for informing patient care."
+        }
+      ]
+    },
+    {
+      "text": "Gene therapy shows promise for X-linked myotubular myopathy (XLMTM). However, safety problems have occurred. This highlights the urgent need to better understand the complex range of symptoms in this disease.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Despite the encouraging potential of gene therapy for XLMTM, the occurrence of safety challenges emphasizes the urgent need for a more comprehensive understanding of the disease's complex phenotype."
+        }
+      ]
+    },
+    {
+      "text": "There are no validated motor or developmental scores specific to this muscle disease. These scores are needed to better predict the outlook and determine if other treatments are required.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "There is a lack of verified motor or developmental scores specific to this myopathy to further determine prognosis and need of other therapies."
+        }
+      ]
+    }
+  ]
+}

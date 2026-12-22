@@ -1,0 +1,373 @@
+{
+  "orpha": "227796",
+  "slug": "fundus-albipunctatus",
+  "name": "Fundus albipunctatus",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:227796",
+      "url": "https://www.orpha.net/en/disease/detail/227796",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Rotenstreich 2010: Treatment of a retinal dystrophy, fundus albipunctatus, with oral 9-cis-{beta}-carotene",
+      "url": "https://doi.org/10.1136/bjo.2009.167049",
+      "kind": "study"
+    },
+    "S3": {
+      "label": "Katagiri 2020: RDH5-Related Fundus Albipunctatus in a Large Japanese Cohort",
+      "url": "https://doi.org/10.1167/iovs.61.3.53",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Newman 2022: THE TARGET SIGN: A Near Infrared Feature and Multimodal Imaging in a Pluri-Ethnic Cohort with RDH5-Related Fundus Albipunctatus",
+      "url": "https://doi.org/10.1097/iae.0000000000003466",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Fundus albipunctatus is an inherited eye condition that affects night vision. It is caused by changes in genes that help the eye recover after light. Most people keep good daytime sight, but some may develop changes in the central part of the retina over time.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Fundus albipunctatus is a retinal dystrophy caused by a mutation in the gene encoding 11-cis-retinol dehydrogenase which delays the recovery of rod photoreceptor cells from light stimulation leading to night blindness."
+      },
+      {
+        "src": "S3",
+        "quote": "Of 50 eyes examined, 44 eyes (88.0%) showed logMAR best-corrected visual acuity (BCVA) of 0.10 or better."
+      },
+      {
+        "src": "S3",
+        "quote": "Our findings suggest that progressive macular/cone dysfunction, as well as delayed rod function, may be key phenotypic features of RDH5-related FAP."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Fundus albipunctatus is a retinal dystrophy in which rod photoreceptor cells recover slowly after light stimulation, causing night blindness. It is linked to mutations in genes such as RDH5, PRPH2, and RLBP1, and can be inherited in autosomal dominant or autosomal recessive ways. Onset is in childhood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fundus albipunctatus is a retinal dystrophy caused by a mutation in the gene encoding 11-cis-retinol dehydrogenase which delays the recovery of rod photoreceptor cells from light stimulation leading to night blindness."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: PRPH2, RDH5, RLBP1."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ]
+    },
+    {
+      "text": "A Japanese study looked at 25 people from 22 families who have RDH5-related fundus albipunctatus. In most of these eyes, daytime vision was good. Out of 50 eyes checked, 44 (88.0%) had best-corrected visual acuity of 0.10 logMAR or better. Twelve patients (24 eyes) showed macular involvement. Full-field electroretinography tests showed that rod responses were extinguished or severely decreased in all 23 patients examined. Decreased cone responses were seen in 17 patients (73.9%).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Twenty-five patients from 22 pedigrees with RDH5-related FAP were studied."
+        },
+        {
+          "src": "S3",
+          "quote": "Of 50 eyes examined, 44 eyes (88.0%) showed logMAR best-corrected visual acuity (BCVA) of 0.10 or better."
+        },
+        {
+          "src": "S3",
+          "quote": "In optical coherence tomography, macular involvement was observed in 12 patients (24 eyes)."
+        },
+        {
+          "src": "S3",
+          "quote": "Full-field electroretinography showed extinguished or severely decreased rod responses in all 23 examined patients, whereas decreased cone responses were seen in 17 patients (73.9%)."
+        }
+      ]
+    },
+    {
+      "text": "A multicenter international study of 18 people with genetically confirmed RDH5-related fundus albipunctatus found that all eyes showed small circular findings on near-infrared images, called the \"target sign.\" These correlated with yellowish dots seen clinically and with distinct hyperreflective linear lesions on optical coherence tomography. Scotopic electroretinograms were significantly reduced in all cases, and 66.7% displayed cone dysfunction.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Multicenter international retrospective case series of 18 patients with genetically confirmed RDH5-related fundus albipunctatus."
+        },
+        {
+          "src": "S4",
+          "quote": "All eyes (n = 36, 100%) showed small circular findings seen on near-infrared images, termed as the \"target sign,\" correlating to the yellowish dots seen clinically and to the distinct hyperreflective linear lesions on optical coherence tomography at the level between external limiting membrane and retinal pigment epithelium."
+        },
+        {
+          "src": "S4",
+          "quote": "Scotopic electroretinograms were significantly reduced in all cases with an electronegative pattern, 66.7% displayed cone dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "A small study gave seven people with fundus albipunctatus a daily food supplement of high-dose 9-cis-beta-carotene for 90 days. All patients showed significant improvements in peripheral visual field and rod recovery rates measured by electroretinogram. No complications or side effects were observed in this small group.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Seven patients with fundus albipunctatus were given a daily food supplement of four capsules containing high-dose 9-cis-beta-carotene for 90 days."
+        },
+        {
+          "src": "S2",
+          "quote": "All patients showed significant improvements in peripheral visual field (mean deviation improved from -4.77+/-2.0 to -3.28+/-2.28, p=0.009, t test) and a highly significant improvement in rod recovery rates measured electroretinographically (maximal scotopic b-wave amplitude responses, improved from 197+/-49 muV to 292+/-48 muV, p<0.001, t test)."
+        },
+        {
+          "src": "S2",
+          "quote": "No complications or side effects were observed."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Night blindness occurs because rod cells recover slowly after light.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fundus albipunctatus is a retinal dystrophy caused by a mutation in the gene encoding 11-cis-retinol dehydrogenase which delays the recovery of rod photoreceptor cells from light stimulation leading to night blindness."
+        }
+      ],
+      "value": "Night blindness"
+    },
+    {
+      "text": "Most people keep good daytime vision, though some may develop central retinal changes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Of 50 eyes examined, 44 eyes (88.0%) showed logMAR best-corrected visual acuity (BCVA) of 0.10 or better."
+        },
+        {
+          "src": "S3",
+          "quote": "In optical coherence tomography, macular involvement was observed in 12 patients (24 eyes)."
+        }
+      ],
+      "value": "Good daytime vision"
+    },
+    {
+      "text": "A distinctive \"target sign\" on near-infrared imaging was seen in all eyes in one study.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "All eyes (n = 36, 100%) showed small circular findings seen on near-infrared images, termed as the \"target sign,\" correlating to the yellowish dots seen clinically and to the distinct hyperreflective linear lesions on optical coherence tomography at the level between external limiting membrane and retinal pigment epithelium."
+        }
+      ],
+      "value": "Target sign"
+    },
+    {
+      "text": "A small study found that a 90-day course of 9-cis-beta-carotene improved rod recovery and peripheral vision in all seven participants.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Seven patients with fundus albipunctatus were given a daily food supplement of four capsules containing high-dose 9-cis-beta-carotene for 90 days."
+        },
+        {
+          "src": "S2",
+          "quote": "All patients showed significant improvements in peripheral visual field (mean deviation improved from -4.77+/-2.0 to -3.28+/-2.28, p=0.009, t test) and a highly significant improvement in rod recovery rates measured electroretinographically (maximal scotopic b-wave amplitude responses, improved from 197+/-49 muV to 292+/-48 muV, p<0.001, t test)."
+        }
+      ],
+      "value": "9-cis-beta-carotene"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the RDH5 gene affects how the eye recovers from light.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fundus albipunctatus is a retinal dystrophy caused by a mutation in the gene encoding 11-cis-retinol dehydrogenase which delays the recovery of rod photoreceptor cells from light stimulation leading to night blindness."
+        }
+      ]
+    },
+    {
+      "text": "Rod photoreceptor cells take longer than usual to recover after being exposed to light.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fundus albipunctatus is a retinal dystrophy caused by a mutation in the gene encoding 11-cis-retinol dehydrogenase which delays the recovery of rod photoreceptor cells from light stimulation leading to night blindness."
+        }
+      ]
+    },
+    {
+      "text": "This slow recovery causes night blindness.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fundus albipunctatus is a retinal dystrophy caused by a mutation in the gene encoding 11-cis-retinol dehydrogenase which delays the recovery of rod photoreceptor cells from light stimulation leading to night blindness."
+        }
+      ]
+    },
+    {
+      "text": "Over time, some people may develop changes in the macula.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Our findings suggest that progressive macular/cone dysfunction, as well as delayed rod function, may be key phenotypic features of RDH5-related FAP."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset is usually in childhood, according to Orphanet.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In older patients with RDH5-related fundus albipunctatus, macular involvement and decreased cone responses were more common, suggesting progressive changes over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Multimodal imaging and electroretinography of RDH5-related FAP revealed high frequencies of macular involvement in older patients and decreased cone responses."
+        }
+      ],
+      "age": "Older patients",
+      "title": "Older patients"
+    }
+  ],
+  "body": [
+    {
+      "text": "The retina is the main part affected. Rod photoreceptor cells recover slowly after light, causing night blindness. Some people may also develop changes in the macula, the central part of the retina, which can affect daytime vision.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fundus albipunctatus is a retinal dystrophy caused by a mutation in the gene encoding 11-cis-retinol dehydrogenase which delays the recovery of rod photoreceptor cells from light stimulation leading to night blindness."
+        },
+        {
+          "src": "S3",
+          "quote": "In optical coherence tomography, macular involvement was observed in 12 patients (24 eyes)."
+        },
+        {
+          "src": "S3",
+          "quote": "Our findings suggest that progressive macular/cone dysfunction, as well as delayed rod function, may be key phenotypic features of RDH5-related FAP."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis can involve genetic testing for changes in genes such as RDH5, PRPH2, or RLBP1. Imaging can also help. A distinctive \"target sign\" on near-infrared imaging was seen in all eyes in one study and may facilitate diagnosis and targeted genetic testing.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: PRPH2, RDH5, RLBP1."
+        },
+        {
+          "src": "S4",
+          "quote": "Our results can facilitate the current algorithm to diagnose RDH5-related fundus albipunctatus and allow for targeted genetic testing."
+        },
+        {
+          "src": "S4",
+          "quote": "All eyes (n = 36, 100%) showed small circular findings seen on near-infrared images, termed as the \"target sign,\" correlating to the yellowish dots seen clinically and to the distinct hyperreflective linear lesions on optical coherence tomography at the level between external limiting membrane and retinal pigment epithelium."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "A small study gave seven people with fundus albipunctatus a daily food supplement of high-dose 9-cis-beta-carotene for 90 days. All patients showed significant improvements in peripheral visual field and rod recovery rates measured by electroretinogram. No complications or side effects were observed in this small group.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Seven patients with fundus albipunctatus were given a daily food supplement of four capsules containing high-dose 9-cis-beta-carotene for 90 days."
+        },
+        {
+          "src": "S2",
+          "quote": "All patients showed significant improvements in peripheral visual field (mean deviation improved from -4.77+/-2.0 to -3.28+/-2.28, p=0.009, t test) and a highly significant improvement in rod recovery rates measured electroretinographically (maximal scotopic b-wave amplitude responses, improved from 197+/-49 muV to 292+/-48 muV, p<0.001, t test)."
+        },
+        {
+          "src": "S2",
+          "quote": "No complications or side effects were observed."
+        }
+      ],
+      "name": "9-cis-beta-carotene",
+      "use": "To improve rod recovery and peripheral vision",
+      "watch": "No complications or side effects were observed in the small study.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Fundus albipunctatus can be inherited in autosomal dominant or autosomal recessive ways, according to Orphanet.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Most people keep good daytime vision, but night blindness can make it harder to see in dim light. Some people may develop changes in the central part of the retina over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Of 50 eyes examined, 44 eyes (88.0%) showed logMAR best-corrected visual acuity (BCVA) of 0.10 or better."
+        },
+        {
+          "src": "S3",
+          "quote": "Our findings suggest that progressive macular/cone dysfunction, as well as delayed rod function, may be key phenotypic features of RDH5-related FAP."
+        },
+        {
+          "src": "S2",
+          "quote": "Fundus albipunctatus is a retinal dystrophy caused by a mutation in the gene encoding 11-cis-retinol dehydrogenase which delays the recovery of rod photoreceptor cells from light stimulation leading to night blindness."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis?",
+        "Which gene is involved in my case?",
+        "What does the \"target sign\" on imaging mean for me?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Is 9-cis-beta-carotene something I should consider?",
+        "What are the risks and benefits of this supplement?",
+        "How often should I have my vision checked?"
+      ]
+    },
+    {
+      "when": "About family",
+      "qs": [
+        "How is this condition inherited in my family?",
+        "Should my children be tested?",
+        "What support is available for my family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The point prevalence in Europe is unknown, according to Orphanet.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: Unknown."
+        }
+      ]
+    }
+  ]
+}

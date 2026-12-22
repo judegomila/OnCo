@@ -1,0 +1,758 @@
+{
+  "orpha": "61",
+  "slug": "alpha-mannosidosis",
+  "name": "Alpha-mannosidosis",
+  "synonyms": [
+    "Lysosomal alpha-D-mannosidase deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:61",
+      "url": "https://www.orpha.net/en/disease/detail/61",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Ceccarini 2018: Alpha-Mannosidosis: Therapeutic Strategies",
+      "url": "https://doi.org/10.3390/ijms19051500",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Hennermann 2022: Mortality in patients with alpha-mannosidosis: a review of patients' data and the literature",
+      "url": "https://doi.org/10.1186/s13023-022-02422-6",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Santoro 2024: Diagnosis of alpha-Mannosidosis: Practical approaches to reducing diagnostic delays in this ultra-rare disease",
+      "url": "https://doi.org/10.1016/j.ymgme.2024.108444",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Azzi 2026: Clinical outcomes in alpha-mannosidosis: a systematic review of therapeutic approaches",
+      "url": "https://doi.org/10.1186/s13023-026-04394-3",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Beck 2013: Natural history of alpha mannosidosis a longitudinal study",
+      "url": "https://doi.org/10.1186/1750-1172-8-88",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Borgwardt 2015: Alpha-mannosidosis: correlation between phenotype, genotype and mutant MAN2B1 subcellular localisation",
+      "url": "https://doi.org/10.1186/s13023-015-0286-x",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Zielonka 2019: Ultra-orphan lysosomal storage diseases: A cross-sectional quantitative analysis of the natural history of alpha-mannosidosis",
+      "url": "https://doi.org/10.1002/jimd.12138",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Adam 2019: Disease progression of alpha-mannosidosis and impact on patients and carers - A UK natural history survey",
+      "url": "https://doi.org/10.1016/j.ymgmr.2019.100480",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Bertolini 2024: Long-term outcome of a cohort of Italian patients affected with alpha-Mannosidosis",
+      "url": "https://doi.org/10.1097/mcd.0000000000000474",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "FDA label: Lamzede",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36d50a08-60bd-40eb-807c-778d69bf2d2e",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Alpha-mannosidosis is a rare inherited disorder in which a missing enzyme lets sugar chains build up in cells. It affects the brain, bones, ears and other organs, and usually gets worse over time.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Alpha-mannosidosis (OMIM 248500) is a rare autosomal recessive lysosomal storage disorder (LSD) caused by the deficient activity of the enzyme alpha-mannosidase owing to mutations in the MAN2B1 gene (609458) located on chromosome 19 (19p13.13). This deficiency affects intra-lysosomal degradation pathways and leads to the progressive accumulation of undigested mannose-oligosaccharides and subsequently, impaired cell function."
+      },
+      {
+        "src": "S8",
+        "quote": "Affected individuals present with a broad spectrum of manifestations, including developmental delays, cognitive decline, musculoskeletal abnormalities, hearing difficulties, and recurrent infections."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Alpha-mannosidosis is an autosomal recessive lysosomal storage disorder caused by variants in the MAN2B1 gene on chromosome 19. The missing enzyme causes mannose-containing sugar chains to accumulate inside cells, which damages many organs over time.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Alpha-mannosidosis is an ultra-rare lysosomal disease that is caused by variants of the MAN2B1 gene on chromosome 19p13. These variants result in faulty or absent alpha-mannosidase in lysosomes, which leads to intracellular accumulation of mannose-containing oligosaccharides."
+        },
+        {
+          "src": "S5",
+          "quote": "Alpha-mannosidosis (OMIM 248500) is a rare autosomal recessive lysosomal storage disorder (LSD) caused by the deficient activity of the enzyme alpha-mannosidase owing to mutations in the MAN2B1 gene (609458) located on chromosome 19 (19p13.13)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is highly variable. Some people are diagnosed in infancy with a severe course, while others are not recognised until after age 10 and progress slowly. There is no clear link between the genetic variant and how severe the disease is, although one study found that whether the faulty protein reaches the lysosome was associated with cognitive function, balance and lung function.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Recently, three subtypes have been defined: Type 1, characterized by a milder form of the disease that presents clinically after the age of 10 years, does not involve skeletal abnormalities and progresses slowly; Type 2, presenting as a moderate form, is clinically identifiable before the age of 10 years, is accompanied by skeletal abnormalities, and progresses slowly with the onset of ataxia typically in the second or third decade of life; and Type 3, representing the severe form, is recognizable in infants, featuring skeletal abnormalities and clearly exhibiting progression, leading to early mortality owing to primary central nervous system involvement or myopathy."
+        },
+        {
+          "src": "S8",
+          "quote": "Notably, there is no correlation between genotype and phenotype, reflecting disease heterogeneity."
+        },
+        {
+          "src": "S12",
+          "quote": "Our results indicate a correlation between the MAN2B1 genotypes and the cognitive function, upper limb coordination, balance, FVC% and the storage of oligosaccharides in CSF. This correlation depends on the subcellular localisation of the mutant MAN2B1 protein."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often delayed, with a median delay of six years reported in one analysis of 111 published cases. It is made by measuring low enzyme activity in blood cells or skin cells, then confirmed by genetic testing. Urine sugar tests and vacuoles in blood cells can raise suspicion but are not diagnostic.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "We performed a quantitative analysis of published cases (N = 111) with alpha-mannosidosis."
+        },
+        {
+          "src": "S15",
+          "quote": "Median age of onset was 12 months. Median diagnostic delay was 6 years."
+        },
+        {
+          "src": "S5",
+          "quote": "Alpha-mannosidosis is diagnosed by the detection of low levels of acidic alpha-mannosidase enzyme activity in peripheral blood leukocytes or cultured skin fibroblasts, with affected individuals displaying 5–15% of normal leukocyte activity. To confirm the diagnosis, a molecular genetic test of pathogenic variants in MAN2B1 should be performed."
+        },
+        {
+          "src": "S8",
+          "quote": "Preliminary diagnostic features include the presence of vacuolated lymphocytes in peripheral blood or bone marrow smears and increased levels of mannose-rich oligosaccharides in the urine, which can be identified through techniques such as thin-layer chromatography or capillary high-performance anion exchange chromatography. While these tests are useful for screening, they are only suggestive of AM."
+        }
+      ]
+    },
+    {
+      "text": "Two disease-modifying treatments are available: enzyme replacement therapy with velmanase alfa, approved in Europe in 2018 for non-neurological manifestations, and haematopoietic stem cell transplantation, which can help preserve brain function but carries significant risks. Both work better when started early, particularly before cognitive deterioration becomes significant.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "An early diagnosis is crucial to achieve best outcomes with treatment options that go beyond symptom management and supportive care: allogeneic haematopoietic stem cell transplantation (HSCT), although there are associated risks of complications and mortality, and enzyme replacement therapy (ERT) with velmanase alfa, which was approved in Europe in 2018 for the treatment of non-neurological manifestations in patients of mild to moderate severity."
+        },
+        {
+          "src": "S8",
+          "quote": "Both interventions yield better outcomes when initiated early, particularly before cognitive deterioration becomes significant."
+        },
+        {
+          "src": "S3",
+          "quote": "The primary indication to offer HCT in patients affected by alpha-mannosidosis is the preservation of neurocognitive function and the prevention of early death."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Alpha-mannosidosis (AM) (OMIM 248500) is an ultrarare lysosomal storage disorder that occurs in approximately 1 in 500,000–1,000,000 live births."
+        }
+      ],
+      "value": "1 in 500,000 to 1,000,000"
+    },
+    {
+      "text": "Typical delay before diagnosis",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Median diagnostic delay was 6 years."
+        }
+      ],
+      "value": "6 years"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Enzyme activity in affected people",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Alpha-mannosidosis is diagnosed by the detection of low levels of acidic alpha-mannosidase enzyme activity in peripheral blood leukocytes or cultured skin fibroblasts, with affected individuals displaying 5–15% of normal leukocyte activity."
+        }
+      ],
+      "value": "5 to 15% of normal"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Severe reactions during or after an infusion of enzyme replacement therapy can include anaphylaxis, a life-threatening allergic reaction. The medicine label says to stop the infusion and start medical treatment immediately if a severe reaction occurs.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "If a severe hypersensitivity reaction (e.g., anaphylaxis) occurs, discontinue LAMZEDE immediately and initiate appropriate medical treatment."
+        },
+        {
+          "src": "S26",
+          "quote": "Anaphylaxis and severe hypersensitivity signs and symptoms included cyanosis, hypotension, emesis, urticaria, erythema, facial swelling, pyrexia, and tremor."
+        }
+      ],
+      "sign": "A severe hypersensitivity reaction (e.g., anaphylaxis) during or after an enzyme infusion"
+    }
+  ],
+  "how": [
+    {
+      "text": "A person inherits two faulty copies of the MAN2B1 gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S5",
+          "quote": "Alpha-mannosidosis (OMIM 248500) is a rare autosomal recessive lysosomal storage disorder (LSD) caused by the deficient activity of the enzyme alpha-mannosidase owing to mutations in the MAN2B1 gene (609458) located on chromosome 19 (19p13.13)."
+        }
+      ]
+    },
+    {
+      "text": "The faulty gene means the lysosomal enzyme alpha-mannosidase is missing or does not work properly.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "These variants result in faulty or absent alpha-mannosidase in lysosomes, which leads to intracellular accumulation of mannose-containing oligosaccharides."
+        }
+      ]
+    },
+    {
+      "text": "Without the enzyme, sugar chains that should be broken down build up inside cells.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This deficiency affects intra-lysosomal degradation pathways and leads to the progressive accumulation of undigested mannose-oligosaccharides and subsequently, impaired cell function."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns and infants: Most children appear normal at birth. The severe form is recognised in infancy, with skeletal abnormalities and obvious progression.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Children with alpha-mannosidosis appear normal at birth, with manifestations developing at an early age and the condition progressively worsening."
+        },
+        {
+          "src": "S8",
+          "quote": "Type 3, representing the severe form, is recognizable in infants, featuring skeletal abnormalities and clearly exhibiting progression, leading to early mortality owing to primary central nervous system involvement or myopathy."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Early childhood: The moderate form is usually recognised before age 10, with skeletal abnormalities. Hearing loss and mental retardation are present from early childhood in most patients.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Type 2, presenting as a moderate form, is clinically identifiable before the age of 10 years, is accompanied by skeletal abnormalities, and progresses slowly with the onset of ataxia typically in the second or third decade of life"
+        },
+        {
+          "src": "S9",
+          "quote": "All patients showed mental retardation and hearing loss from early childhood."
+        }
+      ],
+      "age": "Before age 10",
+      "title": "Before age 10"
+    },
+    {
+      "text": "The mild form may not be recognised until after this age, without skeletal abnormalities and with slow progression.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Type 1, characterized by a milder form of the disease that presents clinically after the age of 10 years, does not involve skeletal abnormalities and progresses slowly"
+        }
+      ],
+      "age": "After age 10",
+      "title": "After age 10"
+    },
+    {
+      "text": "Ataxia (unsteady walking) may develop in the second or third decade in the moderate form. Behavioural problems and psychotic episodes have been recorded in 70% of patients over age 30. Most patients eventually become wheelchair dependent.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Type 2, presenting as a moderate form, is clinically identifiable before the age of 10 years, is accompanied by skeletal abnormalities, and progresses slowly with the onset of ataxia typically in the second or third decade of life"
+        },
+        {
+          "src": "S5",
+          "quote": "Behavioural problems and psychosis have been described as increasing with age in alpha-mannosidosis patients and they have been recorded in 70% of patients over the age of 30."
+        },
+        {
+          "src": "S8",
+          "quote": "As a result of insidious neuromuscular and skeletal decline, most patients eventually become wheelchair dependent and struggle to maintain their social independence."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Developmental delay, intellectual disability, ataxia (unsteady walking), and in older patients behavioural problems and psychotic episodes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disorder encompasses a broad spectrum of clinical manifestations including mental and cognitive impairment, sensorineural hearing loss, facial dysmorphism, skeletal abnormalities, ataxia, motor function disturbances, immunodeficiency, recurrent infections and in older patients, behavioural problems and psychotic episodes."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "Hearing loss is very frequent, affecting both bone and conductive pathways.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "All patients with alpha-mannosidosis, independently from age, showed hearing loss (bone and conductive)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "Skeletal dysplasia, delayed bone growth, and a characteristic facial appearance with a depressed nasal bridge and coarse features are very frequent. Scoliosis (curved spine) and hip problems are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Skeletal dysplasia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed skeletal maturation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Coarse facial features: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Depressed nasal bridge: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hip dysplasia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Bones and joints"
+    },
+    {
+      "text": "Cataracts and corneal opacity are very frequent. Retinal degeneration and optic nerve atrophy have also been reported.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cataract: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Corneal opacity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S8",
+          "quote": "Other complications can include poor growth; eye abnormalities, such as retinal degeneration, mild strabismus, and optic nerve atrophy"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "There is an underlying immune deficiency, leading to frequent infections. Antibody levels after vaccination have been found to be lower than in the general population.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There is evidence for immunodeficiency in alpha-mannosidosis patients, with children with alpha-mannosidosis who had been vaccinated against tetanus, diphtheria and poliovirus showing significantly lower levels of serum antibodies than the normal population"
+        },
+        {
+          "src": "S8",
+          "quote": "AM is characterized by nonspecific, multisystemic manifestations, including sensorineural hearing loss and frequent infections due to an underlying immune deficiency."
+        }
+      ],
+      "part": "Immune system and infections",
+      "name": "Immune system and infections"
+    },
+    {
+      "text": "Lung function can decline, particularly in younger patients. Interstitial lung disease has been reported.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In the younger age group, there was a decline in the percentage of predicted forced vital capacity (FVC) within the observation time of 2 years."
+        },
+        {
+          "src": "S8",
+          "quote": "lung involvement, such as interstitial lung disease"
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Enlargement of the liver and spleen is very frequent, especially in the severe form.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Splenomegaly: Very frequent (99-80%). Hepatomegaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Type 2, with a severe phenotype showing hepatosplenomegaly and early death following severe infections."
+        }
+      ],
+      "part": "Liver and spleen",
+      "name": "Liver and spleen"
+    },
+    {
+      "text": "An enlarged tongue, overgrown gums, and a narrow palate are common. Widely spaced teeth are occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Macroglossia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gingival overgrowth: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Narrow palate: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Widely spaced teeth: Occasional (29-5%)."
+        }
+      ],
+      "part": "Mouth and teeth",
+      "name": "Mouth and teeth"
+    },
+    {
+      "text": "Cardiac issues, including aortic valve problems, have been reported.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Aortic valve insufficiency, heart failure"
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made by measuring low alpha-mannosidase enzyme activity in blood cells (leukocytes) or skin cells (fibroblasts). Affected individuals typically show 5 to 15% of normal activity. The diagnosis is then confirmed by genetic testing for variants in the MAN2B1 gene.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Alpha-mannosidosis is diagnosed by the detection of low levels of acidic alpha-mannosidase enzyme activity in peripheral blood leukocytes or cultured skin fibroblasts, with affected individuals displaying 5–15% of normal leukocyte activity. To confirm the diagnosis, a molecular genetic test of pathogenic variants in MAN2B1 should be performed."
+        }
+      ]
+    },
+    {
+      "text": "Urine tests showing high levels of mannose-rich sugar chains, and vacuoles (small empty spaces) in blood cells, can raise suspicion but are not diagnostic on their own.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Preliminary diagnostic features include the presence of vacuolated lymphocytes in peripheral blood or bone marrow smears and increased levels of mannose-rich oligosaccharides in the urine, which can be identified through techniques such as thin-layer chromatography or capillary high-performance anion exchange chromatography. While these tests are useful for screening, they are only suggestive of AM."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often delayed because the disease is rare, starts gradually, and its signs overlap with other lysosomal storage disorders. A median delay of six years has been reported, and delays of over a decade have been described in some patients.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Diagnosis of alpha-mannosidosis is often delayed, in part because of the rarity of the disease, its gradual onset and heterogeneity of presentation, but also because of the similarity of many signs and symptoms of the disease to those of other lysosomal diseases."
+        },
+        {
+          "src": "S15",
+          "quote": "Median diagnostic delay was 6 years."
+        },
+        {
+          "src": "S5",
+          "quote": "However, due to the rarity and varying severity of the disease, early diagnosis can be a challenge with a diagnostic delay of over a decade reported in some patients."
+        }
+      ]
+    },
+    {
+      "text": "Carrier testing is difficult because enzyme activity in carriers is usually 40 to 60% of normal.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The lysosomal alpha-mannosidase activity in carrier is usually 40–60% of normal activity and therefore cannot be used for carrier detection."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Alpha-mannosidosis can be mistaken for other lysosomal storage disorders because many signs and symptoms overlap. It was first described in 1967 as resembling Hurler syndrome (mucopolysaccharidosis type I), but the stored material is different.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Diagnosis of alpha-mannosidosis is often delayed, in part because of the rarity of the disease, its gradual onset and heterogeneity of presentation, but also because of the similarity of many signs and symptoms of the disease to those of other lysosomal diseases."
+        },
+        {
+          "src": "S3",
+          "quote": "Alpha-mannosidosis as a consequence of a decreased activity of alpha- d -mannosidase was first described in 1967 resembling Hurler syndrome (MIM number 607014), but the storage material was not acid mucopolysaccharide."
+        }
+      ],
+      "name": "Other lysosomal storage disorders (e.g. Hurler syndrome)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Velmanase alfa, sold as Lamzede, is a man-made enzyme given into a vein once a week. It is approved to treat signs outside the brain and spinal cord in adults and children with alpha-mannosidosis.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "LAMZEDE is indicated for the treatment of non-central nervous system manifestations of alpha-mannosidosis in adult and pediatric patients."
+        },
+        {
+          "src": "S26",
+          "quote": "All patients received LAMZEDE 1 mg/kg weekly via intravenous infusion for 52 weeks."
+        },
+        {
+          "src": "S8",
+          "quote": "A newer treatment is enzyme replacement therapy (ERT) with recombinant human velmanase alfa (VA), which is a recombinant enzyme that reaches lysosomes through mannose-6-phosphate receptors and breaks down accumulated mannose-rich oligosaccharides."
+        }
+      ],
+      "name": "Velmanase alfa (Lamzede)",
+      "use": "Non-central nervous system manifestations of alpha-mannosidosis",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Haematopoietic stem cell transplantation, or HSCT, is the oldest treatment that can change the course of the disease. It is recommended to protect thinking and learning. In studies of 28 patients, it improved thinking, steadied bones, and cut down infections. This was especially true when done at a younger age. It has serious risks. These include infections, graft-versus-host disease, and more illness and death. This is especially true in older patients. The main reason to offer it is to protect thinking and learning and to prevent early death.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Hematopoietic stem cell transplantation (HSCT) is the oldest treatment modality and is recommended for preserving neurocognitive function and addressing other symptoms. However, it carries significant risks of morbidity and mortality, despite newer protocols aiming to increase its safety."
+        },
+        {
+          "src": "S8",
+          "quote": "A total of 28 patients who received hematopoietic stem cell transplantation showed improvements in preserving neurocognitive function and skeletal stabilization and reduced infection rates, especially when performed at relatively young ages. However, this treatment carries significant risks, including infections, graft-versus-host disease, and increased morbidity and mortality, particularly in older patients."
+        },
+        {
+          "src": "S3",
+          "quote": "The primary indication to offer HCT in patients affected by alpha-mannosidosis is the preservation of neurocognitive function and the prevention of early death."
+        }
+      ],
+      "name": "Haematopoietic stem cell transplantation (HSCT)",
+      "use": "Preservation of neurocognitive function and prevention of early death",
+      "watch": "Significant risks of infections, graft-versus-host disease, and increased morbidity and mortality, particularly in older patients.",
+      "standing": "In use"
+    },
+    {
+      "text": "Supportive care treats symptoms and prevents problems. A UK survey found that patients who had HSCT or enzyme replacement therapy had better health-related quality of life.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The management of AM primarily involves symptomatic treatment and the prevention of complications."
+        },
+        {
+          "src": "S16",
+          "quote": "Patients who received HSCT or ERT experienced improved HRQoL."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "Symptom management and prevention of complications",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Carrier testing using enzyme activity is not reliable because carriers usually have 40 to 60% of normal enzyme activity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The lysosomal alpha-mannosidase activity in carrier is usually 40–60% of normal activity and therefore cannot be used for carrier detection."
+        }
+      ],
+      "q": "How can we find out if other family members are carriers?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In one study, a child who had a stem cell transplant attended mainstream school. Developmental delay and intellectual disability are very frequent features.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The youngest boy showed very few complications after HCT and has progressed well, attending mainstream school."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%). Global developmental delay: Very frequent (99-80%)."
+        }
+      ],
+      "title": "School and development"
+    },
+    {
+      "text": "As the condition progresses, most people eventually become wheelchair dependent and find it hard to maintain social independence. Motor function tests show reduced physical endurance.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "As a result of insidious neuromuscular and skeletal decline, most patients eventually become wheelchair dependent and struggle to maintain their social independence."
+        },
+        {
+          "src": "S9",
+          "quote": "An impairment in physical endurance was revealed by the 6-minute walk and 3-minute stair stair climb tests."
+        }
+      ],
+      "title": "Movement and independence"
+    },
+    {
+      "text": "Behavioural problems and psychotic episodes have been recorded in 70% of patients over age 30. In one Italian cohort, psychiatric symptoms were present in all patients and improved with appropriate medication. Carers also report high levels of stress and anxiety.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Behavioural problems and psychosis have been described as increasing with age in alpha-mannosidosis patients and they have been recorded in 70% of patients over the age of 30."
+        },
+        {
+          "src": "S20",
+          "quote": "Psychiatric symptoms were present in 100% of our population and improved with the appropriate pharmacological intervention."
+        },
+        {
+          "src": "S16",
+          "quote": "Carer HRQoL results for the Hospital Anxiety and Depression Scale and Caregiver Strain Index demonstrated that carers experience high levels of stress and anxiety from their caregiving responsibilities."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Recurrent respiratory, ear and gastrointestinal infections are a common feature, especially in the first decade of life. The frequency of infections may decrease after the second decade, but people remain susceptible throughout life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Respiratory, gastrointestinal and ear infections are a recurrent feature during the first decade of life in patients with alpha-mannosidosis, with frequency of infections, including pneumonia, decreasing after the second decade, however, the mean age of patients dying from pneumonia in our study was 49 years (died in the third-fourth decades = 2; fifth-sixth decades = 5), suggesting patients remain susceptible to infections throughout their lives."
+        }
+      ],
+      "title": "Infections"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is there a link between the genetic variant and how severe the disease is?",
+      "a": {
+        "text": "Some sources state there is no clear relationship between genotype and phenotype in alpha-mannosidosis, which is a common feature in lysosomal storage disorders.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Similarly to other lysosomal storage diseases, there is no relationship between genotype and phenotype in alpha-mannosidosis."
+          },
+          {
+            "src": "S8",
+            "quote": "Notably, there is no correlation between genotype and phenotype, reflecting disease heterogeneity."
+          }
+        ]
+      },
+      "b": {
+        "text": "One study of 66 patients found a correlation between the MAN2B1 genotype and cognitive function, upper limb coordination, balance, lung function and storage of oligosaccharides in cerebrospinal fluid, depending on whether the mutant protein reaches the lysosome.",
+        "evidence": [
+          {
+            "src": "S12",
+            "quote": "Methods To study the genotype-phenotype relationship for alpha-mannosidosis 66 patients were included."
+          },
+          {
+            "src": "S12",
+            "quote": "Our results indicate a correlation between the MAN2B1 genotypes and the cognitive function, upper limb coordination, balance, FVC% and the storage of oligosaccharides in CSF. This correlation depends on the subcellular localisation of the mutant MAN2B1 protein."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type or severity of alpha-mannosidosis does my child have, and what does that mean for their day-to-day life?",
+        "What tests do we still need to complete, and how soon should we start treatment?",
+        "Who should be involved in our care team, and how often will we need follow-up appointments?"
+      ]
+    },
+    {
+      "when": "Choosing treatment",
+      "qs": [
+        "What are the benefits and risks of enzyme replacement therapy versus stem cell transplantation for my child?",
+        "How will we know if the treatment is working, and what side effects should we watch for?",
+        "What support is available for managing side effects and for our family's emotional wellbeing?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What should we expect in terms of development, mobility and independence as my child grows older?",
+        "How can we prepare for changes in school, work or daily living needs?",
+        "What genetic counselling is available for us and for other family members?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not known whether the records of pneumonia in deceased patients were caused by bacterial infections or by swallowing problems that lead to aspiration as people get older.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Nevertheless, it is not known from our data if most records of pneumonia were a consequence of bacterial infections or of swallowing problems associated with functional decline as patients get older, which may result in aspiration pneumonia."
+        }
+      ]
+    },
+    {
+      "text": "The link between alpha-mannosidosis and cancer is not understood and needs further study to explain the mechanisms.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Currently, the association between cancer and alpha-mannosidosis is not understood and warrants further study to elucidate the mechanisms leading to cancer in these patients."
+        }
+      ]
+    },
+    {
+      "text": "It is not known whether earlier diagnosis and improved healthcare have led to people with alpha-mannosidosis living longer.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is therefore impossible from our study to determine whether earlier diagnosis and improved healthcare have had an influence on patients living longer."
+        }
+      ]
+    },
+    {
+      "text": "There are no studies yet on using pharmacological chaperones for alpha-mannosidosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At present, there are no studies addressing the possibility of using pharmacological chaperons for the therapy of alpha-mannosidosis."
+        }
+      ]
+    },
+    {
+      "text": "The exact prevalence of alpha-mannosidosis is not known, though it is estimated at around 1 in 500,000 live births.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Alpha-mannosidosis is present worldwide and although its exact prevalence is not known, it is estimated at 1:500 000 live births."
+        }
+      ]
+    }
+  ]
+}

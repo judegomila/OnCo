@@ -1,0 +1,544 @@
+{
+  "orpha": "272",
+  "slug": "congenital-muscular-dystrophy-fukuyama-type",
+  "name": "Congenital muscular dystrophy, Fukuyama type",
+  "synonyms": [
+    "FCMD",
+    "FKTN-related congenital muscular dystrophy",
+    "Fukuyama congenital muscular dystrophy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:272",
+      "url": "https://www.orpha.net/en/disease/detail/272",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Sato 2016: Respiratory management of patients with Fukuyama congenital muscular dystrophy",
+      "url": "https://doi.org/10.1016/j.braindev.2015.08.010",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ryu 2026: Management of hip subluxation using hip bracing in patients with Fukuyama congenital muscular dystrophy: A pilot study",
+      "url": "https://doi.org/10.1097/pxr.0000000000000578",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Ishigaki 2016: [Central Nervous Involvement in Patients with Fukuyama Congenital Muscular Dystrophy]",
+      "url": "https://doi.org/10.11477/mf.1416200361",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Ishigaki 2025: Fukuyama congenital muscular dystrophy: Clinical features and therapeutic advances",
+      "url": "https://doi.org/10.1016/j.braindev.2025.104437",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Ishigaki 2018: National registry of patients with Fukuyama congenital muscular dystrophy in Japan",
+      "url": "https://doi.org/10.1016/j.nmd.2018.08.001",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Murakami 2021: Efficacy of steroid therapy for Fukuyama congenital muscular dystrophy",
+      "url": "https://doi.org/10.1038/s41598-021-03781-z",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Fukuyama congenital muscular dystrophy is a rare, inherited muscle-weakening condition that also affects the brain and eyes. It causes weak muscles, delayed development, and brain changes from birth, with no current cure.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Fukuyama congenital muscular dystrophy (FCMD, a severe form of muscular dystrophy characterized by brain structural anomalies and ocular complications due to neuronal migration disorders, is notably limited mainly to Japan."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy. Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S1",
+        "quote": "Global developmental delay: Very frequent (99-80%)."
+      },
+      {
+        "src": "S5",
+        "quote": "At present, there is no cure."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Fukuyama congenital muscular dystrophy (FCMD) is a genetic condition. It is passed down in an autosomal recessive way. This means a child needs two faulty copies of the fukutin (FKTN) gene, one from each parent, to be affected. It is the second most common muscular dystrophy in Japan. It starts in infancy with low muscle tone. It causes weak muscles all over the body. It also affects the eyes and the brain. Brain problems can include learning difficulties and seizures. These are linked to defects in how brain cells move during development.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Fukuyama congenital muscular dystrophy (FCMD), the second most common muscular dystrophy in the Japanese population, is an autosomal recessive disorder caused by mutations in the fukutin (FKTN) gene. The main features of FCMD are a combination of infantile-onset hypotonia, generalized muscle weakness, eye abnormalities and central nervous system involvement with mental retardation and seizures associated with cortical migration defects."
+        }
+      ]
+    },
+    {
+      "text": "The protein made by the FKTN gene is thought to help brain cells stay immature while they move to their final positions. It also helps them move using a protein called alpha-dystroglycan. Brain scans in FCMD often show a specific pattern of brain surface problems called cobblestone lissencephaly. They may also show fluid-filled spaces in the cerebellum. Most people with FCMD have moderate to severe learning difficulties. Their IQ scores are usually between 30 and 50.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The FKTN gene product is thought to be necessary for maintaining migrating neurons in an immature state during migration, and for supporting migration via α-dystroglycan in the central nervous system. Typical magnetic resonance imaging findings in FCMD patients are cobblestone lissencephaly and cerebellar cystic lesions."
+        },
+        {
+          "src": "S4",
+          "quote": "Most FCMD patients are mentally retarded and the level is moderate to severe, with IQs ranging from 30 to 50."
+        }
+      ]
+    },
+    {
+      "text": "In later stages of FCMD, breathing problems and heart muscle disease can be life-threatening. In a study of 48 patients, 16 needed mechanical ventilation. The median age when this started was 12.1 years. Most patients can manage non-invasive positive pressure ventilation (NPPV) and mechanical insufflation-exsufflation (MI-E) if a careful plan is in place. It is important to check breathing regularly in FCMD patients over 10. Learning difficulties and poor sleep can hide the signs of breathing problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Respiratory dysfunction, along with cardiomyopathy, can be life-threatening in patients with advanced-stage FCMD."
+        },
+        {
+          "src": "S2",
+          "quote": "We retrospectively studied respiratory dysfunction and therapeutic management in 48 genetically diagnosed FCMD patients (mean age 11.0 years; range 3.6-31.9 years)."
+        },
+        {
+          "src": "S2",
+          "quote": "Mechanical ventilation was initiated at a median age of 12.1 years in 16 patients, 14 of whom received non-invasive positive pressure ventilation (NPPV) while the other 2 underwent tracheostomy with invasive ventilation (TIV)."
+        },
+        {
+          "src": "S2",
+          "quote": "For respiratory management, it is important to regularly evaluate respiratory function in FCMD patients over 10 years of age, since intellectual impairment and insomnia often mask the signs of respiratory dysfunction. Most patients, despite poor cooperation due to intellectual impairment, can tolerate NPPV and MI-E provided that a carefully worked-out plan is adopted."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for FCMD yet. A treatment that changes how the gene is read is being developed. It uses antisense nucleic acids to block faulty splicing. Clinical trials have started. Earlier small studies suggested steroids may help. Phase II trials are now underway to try to get insurance approval.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "At present, there is no cure. The founder variant, a 3-kb insertion in FKTN, is an SVA (SINE-VNTR-Alu) retrotransposon, and FCMD is a splicing disorder attributable the exon trapping function of this retrotransposon. A splicing modulation therapy targeting exon-trapping based on using antisense nucleic acids to block abnormal splicing is under development, and clinical trials have begun."
+        },
+        {
+          "src": "S5",
+          "quote": "Though patient numbers were small, previous clinical studies suggested that steroids are effective in FCMD. Thus, phase II clinical trials are underway with the aim of obtaining insurance approval."
+        }
+      ]
+    },
+    {
+      "text": "In a national registry of 207 patients, 80% had two copies of a specific 3-kb founder insertion in the FKTN gene. The other 20% had two different faulty copies. 69 patients (33%) had febrile seizures and/or epilepsy. Short-sightedness was the most common eye problem found (8.7%). Squint came next (5.9%). Overall, 16% needed breathing support, and this rose with age. Heart problems were found in 16%. Trouble swallowing was seen in 22%.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In total, 207 patients with FCMD (104 boys and 103 girls) were registered by the end of September 2013. Mean patient age at first registration was 8.1 ± 7.8 years (median, 6 years; range, 0-42 years). A homozygous 3-kb founder insertion mutation in the FKTN gene was present in 80% of registrants, whereas 20% had a compound heterozygous mutation. Sixty-nine patients (33%) had febrile seizures and/or epilepsy. Myopia was the most frequently detected abnormality (8.7%), followed by strabismus (5.9%). Overall, 16% of patients required respiratory support and this percentage increased with age. Cardiac dysfunction was detected in 16%, and dysphagia was observed in 22% of patients with FCMD."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence in Japan",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Japan: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000 births"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "A very frequent brain finding",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Type II lissencephaly: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Type II lissencephaly (80-99%)"
+    },
+    {
+      "text": "A frequent eye finding",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Myopia: Frequent (79-30%)."
+        }
+      ],
+      "value": "Myopia (30-79%)"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "In later stages of FCMD, breathing problems and heart muscle disease can be life-threatening. It is important to check breathing regularly in FCMD patients over 10. Learning difficulties and poor sleep can hide the signs of breathing problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Respiratory dysfunction, along with cardiomyopathy, can be life-threatening in patients with advanced-stage FCMD."
+        },
+        {
+          "src": "S2",
+          "quote": "For respiratory management, it is important to regularly evaluate respiratory function in FCMD patients over 10 years of age, since intellectual impairment and insomnia often mask the signs of respiratory dysfunction."
+        }
+      ],
+      "sign": "Signs of breathing difficulty or heart problems"
+    }
+  ],
+  "how": [
+    {
+      "text": "Mutations in the fukutin (FKTN) gene cause the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Fukuyama congenital muscular dystrophy (FCMD), the second most common muscular dystrophy in the Japanese population, is an autosomal recessive disorder caused by mutations in the fukutin (FKTN) gene."
+        }
+      ]
+    },
+    {
+      "text": "The protein made by the FKTN gene is thought to help brain cells stay immature while they move to their final positions. It also helps them move using a protein called alpha-dystroglycan.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The FKTN gene product is thought to be necessary for maintaining migrating neurons in an immature state during migration, and for supporting migration via α-dystroglycan in the central nervous system."
+        }
+      ]
+    },
+    {
+      "text": "This leads to brain structural anomalies and ocular complications due to neuronal migration disorders.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Fukuyama congenital muscular dystrophy (FCMD, a severe form of muscular dystrophy characterized by brain structural anomalies and ocular complications due to neuronal migration disorders, is notably limited mainly to Japan."
+        }
+      ]
+    },
+    {
+      "text": "This condition starts in infancy with low muscle tone. It causes weak muscles all over the body. It also affects the eyes and the brain. Brain problems can include learning difficulties and seizures.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The main features of FCMD are a combination of infantile-onset hypotonia, generalized muscle weakness, eye abnormalities and central nervous system involvement with mental retardation and seizures associated with cortical migration defects."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy: Onset of hypotonia, generalized muscle weakness, and brain changes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy."
+        },
+        {
+          "src": "S4",
+          "quote": "The main features of FCMD are a combination of infantile-onset hypotonia, generalized muscle weakness, eye abnormalities and central nervous system involvement with mental retardation and seizures associated with cortical migration defects."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Onset of symptoms"
+    },
+    {
+      "text": "Over 10 years: Regular evaluation of respiratory function is important, as intellectual impairment and insomnia often mask signs of respiratory dysfunction.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For respiratory management, it is important to regularly evaluate respiratory function in FCMD patients over 10 years of age, since intellectual impairment and insomnia often mask the signs of respiratory dysfunction."
+        }
+      ],
+      "age": "Over 10 years",
+      "title": "Respiratory monitoring"
+    }
+  ],
+  "body": [
+    {
+      "text": "Type II lissencephaly (80-99%), intellectual disability (80-99%), seizures (30-79%), and cerebellar cystic lesions.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Type II lissencephaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, severe: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Typical magnetic resonance imaging findings in FCMD patients are cobblestone lissencephaly and cerebellar cystic lesions."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Myopia (30-79%), glaucoma (5-29%), visual impairment (5-29%), cataract (5-29%), and optic atrophy (5-29%).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Myopia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Glaucoma: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cataract: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Optic atrophy: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Hypotonia (80-99%), myopathy (80-99%), muscular dystrophy (80-99%), and gait disturbance (80-99%).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myopathy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Muscular dystrophy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gait disturbance: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "Dilated cardiomyopathy (5-29%) and cardiac dysfunction (16%).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dilated cardiomyopathy: Occasional (29-5%)."
+        },
+        {
+          "src": "S6",
+          "quote": "Cardiac dysfunction was detected in 16%"
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Respiratory dysfunction (16% require respiratory support) and dysphagia (22%).",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Overall, 16% of patients required respiratory support and this percentage increased with age. Cardiac dysfunction was detected in 16%, and dysphagia was observed in 22% of patients with FCMD."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Check breathing regularly in FCMD patients over 10.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For respiratory management, it is important to regularly evaluate respiratory function in FCMD patients over 10 years of age, since intellectual impairment and insomnia often mask the signs of respiratory dysfunction."
+        }
+      ],
+      "organ": "Lungs",
+      "test": "Respiratory function evaluation",
+      "who": "Patients over 10 years of age",
+      "start": "Over 10 years",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Magnetic resonance imaging (MRI) to detect cobblestone lissencephaly and cerebellar cystic lesions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Typical magnetic resonance imaging findings in FCMD patients are cobblestone lissencephaly and cerebellar cystic lesions."
+        }
+      ]
+    },
+    {
+      "text": "Electromyography (EMG) to detect abnormalities.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "EMG abnormality: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Steroid therapy (prednisolone) for restoring motor functions.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "This study aimed to evaluate the efficacy of steroid therapy for restoring motor functions in FCMD patients. This study involved 3-to-10-year-old FCMD patients who exhibited a decline in motor functions, requested steroid therapy. Patients with consent started oral administration of 0.5-mg/kg prednisolone every alternate day, which was increased to 1.0 mg/kg if the response was inadequate. We used the Gross Motor Function Measure (GMFM) to evaluate and compare the motor functions of all patients. Wilcoxon signed-rank test (significance level, P ≤ 0.05) was used for statistical analysis. At the onset of steroid therapy, 8.10 years (SD, 2.14 years) was the mean age of FCMD patients. The mean GMFM difference between before and after the steroid therapy was + 1.23 (SD, 1.10), and a P value of 0.015 represented significant improvement in GMFM. Our results indicate that steroid therapy may contribute to the maintenance and improvement of the motor functions of advanced-stage FCMD patients."
+        }
+      ],
+      "name": "Steroid therapy (prednisolone)",
+      "use": "Restoring motor functions",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Mechanical insufflation-exsufflation (MI-E) was used for serious swallowing problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mechanical insufflation-exsufflation (MI-E) interventions were also employed in six patients with serious dysphagia and were well-tolerated in all cases."
+        }
+      ],
+      "name": "Mechanical insufflation-exsufflation (MI-E)",
+      "use": "Serious dysphagia",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Hip bracing for hip displacement in nonambulatory children.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Three nonambulatory children with genetically confirmed FCMD underwent hip bracing for 6 months. Radiographic parameters, including Reimer migration percentage (MP), femoral head-shaft angle, and acetabular index, were evaluated at baseline and follow-up. For contextual reference, radiographic changes in 3 age- and sex-matched historical FCMD cases without bracing were descriptively reviewed. Results Individual responses to hip bracing were heterogeneous. Two patients demonstrated stabilization or slight improvement in MP, whereas 1 patient showed progression. In contrast, all historical nonbraced cases showed worsening of MP over a comparable follow-up period. Conclusions This case series suggests that hip bracing is feasible in nonambulatory children with FCMD and may be associated with stabilization of hip displacement in selected cases. However, responses were variable, and effectiveness cannot be determined from this small series. Larger prospective studies are needed to clarify clinical relevance and identify patients most likely to benefit."
+        }
+      ],
+      "name": "Hip bracing",
+      "use": "Hip displacement in nonambulatory children",
+      "watch": "Responses were variable, and effectiveness cannot be determined from this small series.",
+      "standing": "In use"
+    },
+    {
+      "text": "A treatment that changes how the gene is read is being developed. It uses antisense nucleic acids to block faulty splicing.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A splicing modulation therapy targeting exon-trapping based on using antisense nucleic acids to block abnormal splicing is under development, and clinical trials have begun."
+        }
+      ],
+      "name": "Splicing modulation therapy",
+      "use": "Blocking abnormal splicing",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "FCMD is passed down in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is FCMD inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Ninety percent of patients are unable to walk throughout their lives.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ninety percent of patients are unable to walk throughout their lives and die before the age of 20 due to respiratory failure and cardiomyopathy."
+        }
+      ],
+      "title": "Mobility"
+    },
+    {
+      "text": "Most people with FCMD have moderate to severe learning difficulties. Their IQ scores are usually between 30 and 50.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most FCMD patients are mentally retarded and the level is moderate to severe, with IQs ranging from 30 to 50."
+        }
+      ],
+      "title": "Intellectual disability"
+    },
+    {
+      "text": "Dysphagia (difficulty swallowing) was observed in 22% of patients.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Cardiac dysfunction was detected in 16%, and dysphagia was observed in 22% of patients with FCMD."
+        }
+      ],
+      "title": "Swallowing"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic mutation in my child's FKTN gene?",
+        "What are the expected developmental milestones for my child?",
+        "What kind of support services are available for my family?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How often should we monitor my child's respiratory function?",
+        "What are the signs of respiratory distress we should watch for?",
+        "How can we manage my child's swallowing difficulties?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the long-term effects of FCMD on my child's quality of life?",
+        "Are there any clinical trials my child might be eligible for?",
+        "How can we prepare for the challenges of caring for my child as they grow older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet clear whether hip bracing helps in FCMD. Larger studies are needed to find out if it works and which patients are most likely to benefit.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Surgical management of hip dislocation is challenging because of cardiopulmonary risks, and the role of hip bracing in FCMD has not been established. Objective To explore the feasibility and radiographic outcomes of hip bracing in nonambulatory children with FCMD. Study design Case series. Methods Three nonambulatory children with genetically confirmed FCMD underwent hip bracing for 6 months. Radiographic parameters, including Reimer migration percentage (MP), femoral head-shaft angle, and acetabular index, were evaluated at baseline and follow-up. For contextual reference, radiographic changes in 3 age- and sex-matched historical FCMD cases without bracing were descriptively reviewed. Results Individual responses to hip bracing were heterogeneous. Two patients demonstrated stabilization or slight improvement in MP, whereas 1 patient showed progression. In contrast, all historical nonbraced cases showed worsening of MP over a comparable follow-up period. Conclusions This case series suggests that hip bracing is feasible in nonambulatory children with FCMD and may be associated with stabilization of hip displacement in selected cases. However, responses were variable, and effectiveness cannot be determined from this small series. Larger prospective studies are needed to clarify clinical relevance and identify patients most likely to benefit."
+        }
+      ]
+    },
+    {
+      "text": "Not many reports have looked at breathing problems in FCMD.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Respiratory dysfunction, along with cardiomyopathy, can be life-threatening in patients with advanced-stage FCMD. However, few reports have focused on this issue."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "orpha": "133",
+  "slug": "chronic-beryllium-disease",
+  "name": "Chronic beryllium disease",
+  "synonyms": [
+    "Berylliosis",
+    "Chronic berylliosis",
+    "Chronic beryllium lung disease"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:133",
+      "url": "https://www.orpha.net/en/disease/detail/133",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Balmes 2014: An official American Thoracic Society statement: diagnosis and management of beryllium sensitivity and chronic beryllium disease",
+      "url": "https://doi.org/10.1164/rccm.201409-1722st",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Rossman 1996: Chronic beryllium disease: diagnosis and management",
+      "url": "https://doi.org/10.1289/ehp.96104s5945",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Greaves 2020: Adaptive Immunity in Pulmonary Sarcoidosis and Chronic Beryllium Disease",
+      "url": "https://doi.org/10.3389/fimmu.2020.00474",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Soriano 2022: [Sarcoidosis and berylliosis]",
+      "url": "https://doi.org/10.1007/s00108-022-01323-x",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Morgan 2026: New aspects of chronic beryllium disease",
+      "url": "https://doi.org/10.1097/aci.0000000000001140",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "FDA label: Prednisone",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0016c77a-64fa-45a1-8721-4fd3a826a885",
+      "kind": "label"
+    },
+    "S13": {
+      "label": "FDA label: Medrol",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=001d2245-2076-405b-90ab-780d6d38552f",
+      "kind": "label"
+    },
+    "S14": {
+      "label": "FDA label: Hydrocortisone",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=006f20d3-e724-4c55-be41-a5b23d6b638d",
+      "kind": "label"
+    },
+    "S15": {
+      "label": "FDA label: ZEMA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00f36d47-e971-4f05-be7b-8e354339ca62",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Chronic beryllium disease is a long-term lung condition that follows beryllium exposure. It causes inflammation and small lumps of immune cells in the lungs, which can lead to breathlessness and coughing.",
+    "evidence": [
+      {
+        "src": "S7",
+        "quote": "Chronic beryllium disease (CBD) is a granulomatous lung disorder resulting from a cell-mediated immune response to beryllium exposure."
+      },
+      {
+        "src": "S3",
+        "quote": "Chronic beryllium disease is predominantly a pulmonary granulomatosis that was originally described in 1946. Symptoms usually include dyspnea and cough."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Chronic beryllium disease is an immune-mediated lung condition that develops after exposure to beryllium in the workplace. It is characterized by the formation of non-caseating granulomas in the lung tissue.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pulmonary sarcoidosis and chronic beryllium disease (CBD) are inflammatory granulomatous lung diseases defined by the presence of non-caseating granulomas in the lung. CBD results from beryllium exposure in the workplace"
+        }
+      ]
+    },
+    {
+      "text": "The disease involves activated CD4+ T cells in the lungs. The presence of a genetic variant in the HLA-DP beta chain appears to increase the risk of developing the condition after exposure.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "One of the defining features of both CBD and sarcoidosis is an infiltration of activated CD4+ T cells in the lung."
+        },
+        {
+          "src": "S2",
+          "quote": "The determinants of progression from BeS to CBD are uncertain, but higher exposures and the presence of a genetic variant in the HLA-DP β chain appear to increase the risk."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis requires a combination of a positive beryllium lymphocyte proliferation test and evidence of granulomas in the lung.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "BeS with evidence of a granulomatous inflammatory response in the lung is diagnostic of CBD."
+        },
+        {
+          "src": "S3",
+          "quote": "Diagnosis depends on the demonstration of pathologic changes (i.e., granuloma) and evidence that the granuloma was caused by a hypersensitivity to beryllium (i.e., positive lung proliferative response to beryllium)."
+        }
+      ]
+    },
+    {
+      "text": "Management focuses on removing the person from further beryllium exposure. Corticosteroids are typically used when there is evidence of significant lung function abnormality or decline.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In addition, further beryllium exposure must be avoided, which mostly necessitates a change of the workplace."
+        },
+        {
+          "src": "S2",
+          "quote": "Corticosteroid therapy is typically administered when a patient with CBD exhibits evidence of significant lung function abnormality or decline."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The primary cause of the disease is exposure to beryllium, a metal used in various industrial settings.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CBD results from exposure to beryllium, which is a rare alkaline earth metal with exposures occurring through inhalation in the workplace"
+        }
+      ],
+      "value": "Occupational exposure"
+    },
+    {
+      "text": "A person's chance of getting the disease is strongly linked to a type of immune gene called HLA-DPB1. This link is strongest when the gene carries a particular amino acid, glutamic acid, at a specific spot on one part of the protein.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genetic susceptibility was strongly linked to HLA-DPB1 alleles with a glutamic acid (E) at position 69 of the β-chain (βGlu69), with the most prevalent βGlu69-containing allele being HLA-DPB1 * 02:01."
+        }
+      ],
+      "value": "HLA-DPB1"
+    },
+    {
+      "text": "The beryllium lymphocyte proliferation test is the main tool used to confirm that the immune system has reacted to beryllium.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The beryllium lymphocyte proliferation test is the cornerstone of both medical surveillance and the diagnosis of BeS and CBD."
+        }
+      ],
+      "value": "BeLPT"
+    },
+    {
+      "text": "If left untreated, the disease can lead to scarring of the lung tissue, known as fibrosis, which can eventually cause breathing difficulties.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "If left untreated, CBD can progress to lung fibrosis, with one-third of patients historically progressing to respiratory failure."
+        }
+      ],
+      "value": "Lung fibrosis"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person breathes in beryllium, usually during their work.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CBD results from exposure to beryllium, which is a rare alkaline earth metal with exposures occurring through inhalation in the workplace"
+        }
+      ]
+    },
+    {
+      "text": "The first step in beryllium-related illness is called beryllium sensitization. In this stage, the body’s immune system reacts to beryllium in the blood, but the person does not yet show any signs or symptoms of illness.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The first stage of beryllium-induced disease is beryllium sensitization (BeS), which involves beryllium-specific immune responses in the blood with no clinical manifestations."
+        }
+      ]
+    },
+    {
+      "text": "A defining feature of the disease is an infiltration of activated CD4+ T cells in the lung.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "One of the defining features of both CBD and sarcoidosis is an infiltration of activated CD4+ T cells in the lung."
+        }
+      ]
+    },
+    {
+      "text": "The hallmark of the disease today is the well-formed granuloma.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "While traditionally the pathologic changes included granulomas and cellular interstitial changes, the hallmark of the disease today is the well-formed granuloma."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition typically begins in adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adult",
+      "title": "Adult onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The lungs are the main part of the body affected, as the disease is predominantly a pulmonary granulomatosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Chronic beryllium disease is predominantly a pulmonary granulomatosis"
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Skin lesions are the most common sign of the disease outside of the chest area.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Skin lesions are the most common extrathoracic manifestation."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Granulomatous hepatitis, hypercalcemia, and kidney stones can also occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Granulomatous hepatitis, hypercalcemia, and kidney stones can also occur."
+        }
+      ],
+      "part": "Liver and kidneys",
+      "name": "Liver and kidneys"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Periodic evaluation of affected individuals can detect disease progression.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Periodic evaluation of affected individuals can detect disease progression (from BeS to CBD, or from mild CBD to more severe CBD)."
+        }
+      ],
+      "organ": "Lungs",
+      "test": "Periodic evaluation",
+      "who": "Affected individuals",
+      "start": "After exposure",
+      "repeat": "Periodic"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is confirmed by beryllium sensitization and evidence of a granulomatous inflammatory response in the lung.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "BeS with evidence of a granulomatous inflammatory response in the lung is diagnostic of CBD."
+        }
+      ]
+    },
+    {
+      "text": "Sarcoidosis and chronic beryllium disease are phenocopies which cannot be differentiated based on the clinical presentation.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Sarcoidosis and berylliosis (chronic beryllium disease, CBD) are granulomatous diseases and are phenocopies which cannot be differentiated based on the clinical presentation."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Radiographic and physiologic abnormalities in chronic beryllium disease are similar to those in sarcoidosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Radiographic and physiologic abnormalities are similar to those in sarcoidosis."
+        }
+      ],
+      "name": "Sarcoidosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Prednisone is a corticosteroid indicated for the treatment of berylliosis.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Respiratory Diseases Symptomatic sarcoidosis; Loeffler’s syndrome not manageable by other means; berylliosis; fulminating or disseminated pulmonary tuberculosis when used concurrently with appropriate antituberculous chemotherapy; aspiration pneumonitis."
+        }
+      ],
+      "name": "Prednisone",
+      "use": "To treat berylliosis",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Methylprednisolone (Medrol) is a corticosteroid indicated for the treatment of berylliosis.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "7. Respiratory Diseases Symptomatic sarcoidosis Berylliosis Loeffler's syndrome not manageable by other means Fulminating or disseminated pulmonary tuberculosis when used concurrently with appropriate antituberculous chemotherapy Aspiration pneumonitis"
+        }
+      ],
+      "name": "Methylprednisolone (Medrol)",
+      "use": "To treat berylliosis",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Hydrocortisone is a corticosteroid indicated for the treatment of berylliosis.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "7. Respiratory Disease Symptomatic sarcoidosis Loeffler’s syndrome not manageable by other means Berylliosis Fulminating or disseminated pulmonary tuberculosis when used concurrently with appropriate antituberculosis chemotherapy Aspiration pneumonitis"
+        }
+      ],
+      "name": "Hydrocortisone",
+      "use": "To treat berylliosis",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "The FDA label for ZEMA lists berylliosis under respiratory diseases as an indication.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Respiratory diseases Berylliosis, fulminating or disseminated pulmonary tuberculosis when used concurrently with appropriate antituberculous chemotherapy, idiopathic eosinophilic pneumonias, symptomatic sarcoidosis."
+        }
+      ],
+      "name": "Dexamethasone (ZEMA)",
+      "use": "To treat berylliosis",
+      "watch": "",
+      "standing": "Approved"
+    }
+  ],
+  "family": [
+    {
+      "text": "The disease is not inherited in a typical family pattern. Instead, it requires a combination of a specific genetic trait and exposure to beryllium in the environment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S4",
+          "quote": "Thus, CBD is a classic example of a disorder resulting from gene-by-environment interactions, where both components are required for the development of granulomatous inflammation."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with the condition must avoid any further exposure to beryllium, which often means changing their job or workplace.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In addition, further beryllium exposure must be avoided, which mostly necessitates a change of the workplace."
+        }
+      ],
+      "title": "Workplace changes"
+    },
+    {
+      "text": "Periodic evaluation of affected individuals can detect disease progression.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Periodic evaluation of affected individuals can detect disease progression (from BeS to CBD, or from mild CBD to more severe CBD)."
+        }
+      ],
+      "title": "Monitoring"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is my level of beryllium exposure and how does it affect my risk?",
+        "Do I need to change my job to avoid more beryllium?",
+        "How often will I need to have my lung function tested?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the most common side effects of the steroids I am taking?",
+        "How will we know if the treatment is working?",
+        "Are there any new treatments being tested for this condition?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "What should I do if my breathing gets worse between check-ups?",
+        "Is there a risk of the disease coming back if I stop the medication?",
+        "How can I keep my lungs as healthy as possible?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly why some people who are sensitized to beryllium develop the full disease while others do not.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The determinants of progression from BeS to CBD are uncertain"
+        }
+      ]
+    },
+    {
+      "text": "It is not known whether the natural course of the condition will be the same with early diagnosis as when it was traditionally diagnosed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Whether, with early diagnosis, the natural course of this condition will be the same as when it was traditionally diagnosed is not known."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,499 @@
+{
+  "orpha": "1679",
+  "slug": "diphtheria",
+  "name": "Diphtheria",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1679",
+      "url": "https://www.orpha.net/en/disease/detail/1679",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Liang 2018: Prevention of Pertussis, Tetanus, and Diphtheria with Vaccines in the United States: Recommendations of the Advisory Committee on Immunization Practices (ACIP)",
+      "url": "https://doi.org/10.15585/mmwr.rr6702a1",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Konrad 2010: Matrix-assisted laser desorption/ionisation time-of-flight (MALDI-TOF) mass spectrometry as a tool for rapid diagnosis of potentially toxigenic Corynebacterium species in the laboratory management of diphtheria-associated bacteria",
+      "url": "https://doi.org/10.2807/ese.15.43.19699-en",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Sharma 2019: Diphtheria",
+      "url": "https://doi.org/10.1038/s41572-019-0131-y",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Truelove 2020: Clinical and Epidemiological Aspects of Diphtheria: A Systematic Review and Pooled Analysis",
+      "url": "https://doi.org/10.1093/cid/ciz808",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Clarke 2019: Global Epidemiology of Diphtheria, 2000-2017 1 ",
+      "url": "https://doi.org/10.3201/eid2510.190271",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Weinberger 2017: Adult vaccination against tetanus and diphtheria: the European perspective",
+      "url": "https://doi.org/10.1111/cei.12822",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Gao 2022: Waning Immunity After Receipt of Pertussis, Diphtheria, Tetanus, and Polio-Related Vaccines: A Systematic Review and Meta-analysis",
+      "url": "https://doi.org/10.1093/infdis/jiab480",
+      "kind": "review"
+    },
+    "S51": {
+      "label": "FDA label: Penicillin",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=014bfd30-4c79-4d62-f792-6d41b9289eaa",
+      "kind": "label"
+    },
+    "S52": {
+      "label": "FDA label: ERY-TAB",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01687c45-e4cd-a3e9-e063-6294a90a1e64",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Diphtheria is an acute infection caused by a bacterium that makes a poison. It can form a thick coating in the throat and damage the heart and nerves.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Diphtheria is a potentially fatal infection mostly caused by toxigenic Corynebacterium diphtheriae strains and occasionally by toxigenic C. ulcerans and C. pseudotuberculosis strains. Diphtheria is generally an acute respiratory infection, characterized by the formation of a pseudomembrane in the throat, but cutaneous infections are possible. Systemic effects, such as myocarditis and neuropathy, which are associated with increased fatality risk, are due to diphtheria toxin, an exotoxin produced by the pathogen that inhibits protein synthesis and causes cell death."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Diphtheria is an acute infection caused by bacteria that make a poison called diphtheria toxin. The poison stops cells from making proteins, which can kill them. This can lead to serious problems in the heart and nerves.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Diphtheria is a potentially fatal infection mostly caused by toxigenic Corynebacterium diphtheriae strains and occasionally by toxigenic C. ulcerans and C. pseudotuberculosis strains. Diphtheria is generally an acute respiratory infection, characterized by the formation of a pseudomembrane in the throat, but cutaneous infections are possible. Systemic effects, such as myocarditis and neuropathy, which are associated with increased fatality risk, are due to diphtheria toxin, an exotoxin produced by the pathogen that inhibits protein synthesis and causes cell death."
+        }
+      ]
+    },
+    {
+      "text": "The classic sign of diphtheria in the throat is a grey coating that sticks firmly to the lining. If this coating spreads into the windpipe and airways, it can block breathing. The poison can also travel through the body to affect the heart and nerves.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The classic feature of respiratory diphtheria is a gray-colored pseudomembrane that is firmly adherent to the mucosa lining the nasopharynx, tonsils, or larynx. The extension of the pseudomembrane into the trachea-bronchial tree might cause life-threatening airway obstruction. In addition, systemic absorption and dissemination of diphtheria toxin can cause toxin-mediated cardiac and neurologic complications."
+        }
+      ]
+    },
+    {
+      "text": "Between 1996 and 2016, 13 cases were reported in the United States. The disease is more common in parts of Asia and Africa, where thousands of cases are still reported each year.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "During 1996–2016, a total of 13 cases were reported (CDC, unpublished data, 2016) (–,–)."
+        },
+        {
+          "src": "S10",
+          "quote": "Thousands of diphtheria cases are still reported annually from several countries in Asia and Africa, along with many outbreaks."
+        }
+      ]
+    },
+    {
+      "text": "Three doses of the vaccine are 87% effective against the illness. Protection can fade over time.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Receipt of 3 doses of diphtheria toxoid vaccine is 87% (95% CrI, 68%-97%) effective against symptomatic disease and reduces transmission by 60% (95% CrI, 51%-68%)."
+        },
+        {
+          "src": "S16",
+          "quote": "We observed evidence of waning postvaccination immunity for pertussis and diphtheria, whereas tetanus and polio vaccines provided sustained protection."
+        }
+      ]
+    },
+    {
+      "text": "Treatment involves giving an antitoxin to stop the poison from causing more harm, along with antibiotics to kill the bacteria. Antibiotics alone are not enough to prevent the serious effects of the toxin.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Diphtheria can be treated with the timely administration of diphtheria antitoxin and antimicrobial therapy."
+        },
+        {
+          "src": "S11",
+          "quote": "While antibiotics reduce the duration of infection, they must be paired with diphtheria antitoxin to limit morbidity."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Annual incidence, Europe: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 per 1,000,000"
+    },
+    {
+      "text": "Effectiveness of 3 doses of the vaccine",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Receipt of 3 doses of diphtheria toxoid vaccine is 87% (95% CrI, 68%-97%) effective against symptomatic disease and reduces transmission by 60% (95% CrI, 51%-68%)."
+        }
+      ],
+      "value": "87%"
+    },
+    {
+      "text": "Average time to clear the bacteria without treatment",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "On average, untreated cases are colonized for 18.5 days (95% credible interval [CrI], 17.7-19.4 days), and 95% clear Corynebacterium diphtheriae within 48 days (95% CrI, 46-51 days)."
+        }
+      ],
+      "value": "18.5 days"
+    },
+    {
+      "text": "Cases reported in the US (1996-2016)",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "During 1996–2016, a total of 13 cases were reported (CDC, unpublished data, 2016) (–,–)."
+        }
+      ],
+      "value": "13"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A grey coating in the throat that is hard to remove can be a sign of diphtheria. The coating can spread into the airways and cause life-threatening blockage, so it needs urgent medical help.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The classic feature of respiratory diphtheria is a gray-colored pseudomembrane that is firmly adherent to the mucosa lining the nasopharynx, tonsils, or larynx. The extension of the pseudomembrane into the trachea-bronchial tree might cause life-threatening airway obstruction."
+        }
+      ],
+      "sign": "A grey coating in the throat that is hard to remove"
+    },
+    {
+      "text": "Trouble breathing can happen if the coating spreads into the airways and causes life-threatening blockage, so it needs urgent medical help.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The extension of the pseudomembrane into the trachea-bronchial tree might cause life-threatening airway obstruction."
+        }
+      ],
+      "sign": "Trouble breathing"
+    }
+  ],
+  "how": [
+    {
+      "text": "The bacteria enter the body and start to multiply in the throat or on the skin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Toxin-producing strains of C. diphtheriae can cause disease in susceptible persons by multiplying and producing diphtheria toxin in either nasopharyngeal or skin lesions."
+        }
+      ]
+    },
+    {
+      "text": "The bacteria make a poison called diphtheria toxin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Toxin-producing strains of C. diphtheriae can cause disease in susceptible persons by multiplying and producing diphtheria toxin in either nasopharyngeal or skin lesions."
+        }
+      ]
+    },
+    {
+      "text": "The poison stops cells from making proteins, which causes them to die.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Systemic effects, such as myocarditis and neuropathy, which are associated with increased fatality risk, are due to diphtheria toxin, an exotoxin produced by the pathogen that inhibits protein synthesis and causes cell death."
+        }
+      ]
+    },
+    {
+      "text": "This can lead to a thick coating in the throat and damage to the heart and nerves.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Diphtheria is generally an acute respiratory infection, characterized by the formation of a pseudomembrane in the throat, but cutaneous infections are possible. Systemic effects, such as myocarditis and neuropathy, which are associated with increased fatality risk, are due to diphtheria toxin, an exotoxin produced by the pathogen that inhibits protein synthesis and causes cell death."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Diphtheria can happen at any age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    },
+    {
+      "text": "In countries with high vaccination rates, more cases happen in people over 15 because protection fades.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "As national diphtheria-tetanus-pertussis (DTP) 3 coverage increased, the proportion of case-patients 15 years of age, consistent with waning vaccine immunity."
+        }
+      ],
+      "age": "Over 15",
+      "title": "Over 15"
+    }
+  ],
+  "body": [
+    {
+      "text": "A grey coating can form and stick to the lining. It can spread to the windpipe and block breathing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The classic feature of respiratory diphtheria is a gray-colored pseudomembrane that is firmly adherent to the mucosa lining the nasopharynx, tonsils, or larynx. The extension of the pseudomembrane into the trachea-bronchial tree might cause life-threatening airway obstruction."
+        }
+      ],
+      "part": "Throat",
+      "name": "Throat"
+    },
+    {
+      "text": "The poison can cause inflammation of the heart muscle.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Systemic effects, such as myocarditis and neuropathy, which are associated with increased fatality risk, are due to diphtheria toxin, an exotoxin produced by the pathogen that inhibits protein synthesis and causes cell death."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The poison can damage the nerves.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Systemic effects, such as myocarditis and neuropathy, which are associated with increased fatality risk, are due to diphtheria toxin, an exotoxin produced by the pathogen that inhibits protein synthesis and causes cell death."
+        }
+      ],
+      "part": "Nerves",
+      "name": "Nerves"
+    },
+    {
+      "text": "Infections can also happen on the skin.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Diphtheria is generally an acute respiratory infection, characterized by the formation of a pseudomembrane in the throat, but cutaneous infections are possible."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Booster shots are recommended every 10 years to keep protection against diphtheria.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "After receipt of Tdap, adolescents and adults are recommended to receive a booster tetanus and diphtheria toxoids (Td) vaccine every 10 years to assure ongoing protection against tetanus and diphtheria."
+        }
+      ],
+      "organ": "General",
+      "test": "Booster vaccination",
+      "who": "Adolescents and adults",
+      "start": "After Tdap",
+      "repeat": "Every 10 years"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is confirmed by finding the bacteria in a lab test, usually by growing them in a culture and then checking for the poison.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Clinical diagnosis is confirmed by the isolation and identification of the causative Corynebacterium spp., usually by bacterial culture followed by enzymatic and toxin detection tests."
+        }
+      ]
+    },
+    {
+      "text": "A machine called MALDI-TOF MS can be used to quickly identify the bacteria.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The rapid identification of the potentially toxigenic Corynebacterium species, C. diphtheriae, C. ulcerans and C. pseudotuberculosis is essential for diagnosis and treatment of diphtheria and diphtheria-like diseases. We used matrix-assisted laser desorption/ionisation time-of-flight mass spectrometry (MALDIT-OF MS) in comparison with classical microbiological and molecular methods on 116 Corynebacterium strains. All 90 potentially toxigenic Corynebacterium strains collected by the German National Consiliary Laboratory on Diphtheria in a period of more than ten years were correctly identified by MALDI-TOF MS."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Diphtheria can be caused by other bacteria that make a similar poison, such as C. ulcerans and C. pseudotuberculosis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Diphtheria is a potentially fatal infection mostly caused by toxigenic Corynebacterium diphtheriae strains and occasionally by toxigenic C. ulcerans and C. pseudotuberculosis strains."
+        }
+      ],
+      "name": "C. ulcerans and C. pseudotuberculosis"
+    },
+    {
+      "text": "These bacteria can cause a diphtheria-like illness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although rare, toxin-producing Corynebacterium ulcerans can also cause a diphtheria-like illness."
+        }
+      ],
+      "name": "C. ulcerans"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Diphtheria antitoxin is used to treat diphtheria.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Diphtheria can be treated with the timely administration of diphtheria antitoxin and antimicrobial therapy."
+        }
+      ],
+      "name": "Diphtheria antitoxin",
+      "use": "To treat diphtheria",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Antibiotics are used to treat diphtheria and reduce the duration of infection.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Diphtheria can be treated with the timely administration of diphtheria antitoxin and antimicrobial therapy."
+        },
+        {
+          "src": "S11",
+          "quote": "While antibiotics reduce the duration of infection, they must be paired with diphtheria antitoxin to limit morbidity."
+        }
+      ],
+      "name": "Antibiotics",
+      "use": "To treat diphtheria and reduce the duration of infection",
+      "watch": "They must be paired with diphtheria antitoxin to limit morbidity",
+      "standing": "In use"
+    },
+    {
+      "text": "Penicillin G procaine is used as an adjunct to antitoxin to prevent the carrier stage of diphtheria.",
+      "evidence": [
+        {
+          "src": "S51",
+          "quote": "Penicillin G procaine is an adjunct to antitoxin for prevention of the carrier stage of diphtheria due to susceptible C. diphtheriae."
+        },
+        {
+          "src": "S51",
+          "quote": "Severe and often fatal anaphylaxis has been reported (see WARNINGS )."
+        }
+      ],
+      "name": "Penicillin G procaine",
+      "use": "To prevent the carrier stage of diphtheria",
+      "watch": "Severe and often fatal anaphylaxis has been reported",
+      "standing": "Approved"
+    },
+    {
+      "text": "Erythromycin is used as an adjunct to antitoxin to prevent the establishment of carriers and to eradicate the organism in carriers.",
+      "evidence": [
+        {
+          "src": "S52",
+          "quote": "Diphtheria: Infections due to Corynebacterium diphtheriae , as an adjunct to antitoxin, to prevent establishment of carriers and to eradicate the organism in carriers."
+        },
+        {
+          "src": "S52",
+          "quote": "Erythromycin has been associated with QT prolongation and ventricular arrhythmias, including ventricular tachycardia and torsades de pointes."
+        }
+      ],
+      "name": "Erythromycin",
+      "use": "To prevent the establishment of carriers and to eradicate the organism in carriers",
+      "watch": "Erythromycin has been associated with QT prolongation and ventricular arrhythmias, including ventricular tachycardia and torsades de pointes.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Vaccines are used to prevent diphtheria.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Vaccination with diphtheria toxoid-containing vaccines (i.e., DTaP, DT, Tdap, or Td) prevents diphtheria."
+        }
+      ],
+      "name": "Vaccines (DTaP, DT, Tdap, Td)",
+      "use": "To prevent diphtheria",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Vaccination prevents diphtheria.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Vaccination with diphtheria toxoid-containing vaccines (i.e., DTaP, DT, Tdap, or Td) prevents diphtheria."
+        }
+      ],
+      "q": "How can we protect our family from diphtheria?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with diphtheria need to be isolated to stop the spread of the infection.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Vaccinated individuals can become colonized and transmit; consequently, vaccination alone can only interrupt transmission in 28% of outbreak settings, making isolation and antibiotics essential."
+        }
+      ],
+      "title": "Isolation"
+    },
+    {
+      "text": "Booster shots are important for adults to maintain protection against diphtheria.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Future vaccination strategies should therefore include regular and well-documented booster shots, e.g. against tetanus and diphtheria, throughout life."
+        }
+      ],
+      "title": "Booster shots"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm diphtheria?",
+        "How long will it take to get the results?",
+        "What should we do while we wait for the results?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What is the role of the antitoxin in treatment?",
+        "Which antibiotics are best for this case?",
+        "How long will the treatment last?"
+      ]
+    },
+    {
+      "when": "Prevention",
+      "qs": [
+        "Are all family members up to date on their diphtheria vaccines?",
+        "Do we need any special precautions at home?",
+        "When can we return to school or work?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

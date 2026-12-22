@@ -1,0 +1,487 @@
+{
+  "orpha": "2990",
+  "slug": "autosomal-recessive-multiple-pterygium-syndrome",
+  "name": "Autosomal recessive multiple pterygium syndrome",
+  "synonyms": [
+    "Autosomal recessive non-lethal multiple pterygium syndrome",
+    "EVMPS",
+    "Escobar syndrome",
+    "Escobar variant multiple pterygium syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2990",
+      "url": "https://www.orpha.net/en/disease/detail/2990",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Mathew 2013: Airway management in Escobar syndrome: A formidable challenge",
+      "url": "https://doi.org/10.4103/0019-5049.123336",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Arpaci 2011: Anesthesic management for escobar syndrome: case report",
+      "url": "https://doi.org/10.1155/2011/515719",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "ALGhasab 2021: Cardiac anomalies associated with Escobar syndrome: A case report and a review of the literature",
+      "url": "https://doi.org/10.1097/md.0000000000026687",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Autosomal recessive multiple pterygium syndrome is a rare genetic condition that causes webbing of the skin and bent limbs. It can start before birth or in early infancy.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Autosomal recessive multiple pterygium syndrome. ORPHA:2990. Also called: Autosomal recessive non-lethal multiple pterygium syndrome; EVMPS; Escobar syndrome; Escobar variant multiple pterygium syndrome."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+      },
+      {
+        "src": "S1",
+        "quote": "Multiple pterygia: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Limitation of joint mobility: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Autosomal recessive multiple pterygium syndrome, also known as Escobar syndrome, is a rare genetic disorder. It is inherited in an autosomal recessive pattern. The condition is very rare, with a worldwide point prevalence of less than 1 in 1,000,000.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: CHRNG, MYH3."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: &lt;1 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "Facial features are also common, including a high palate, microcephaly, long face, epicanthus, pointed chin, hypertelorism, and micrognathia (small jaw). Hearing impairment and low-set ears are frequent. The condition can also affect the heart, with abnormal cardiovascular morphology occurring occasionally (5-29%).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "High palate: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Long face: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Epicanthus: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pointed chin: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertelorism: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Micrognathia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Low-set ears: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal cardiovascular system morphology: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is progressive, with the possibility of worsening spine deformity and restrictive lung disease. Airway management can be a significant challenge during anaesthesia due to micrognathia, retrognathia, webbing of the neck, and limited mouth opening and neck extension. Intubation may become more difficult as the child grows due to increased airway deformity by the pterygia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disease is progressive, with possibility of spine deformity along with restrictive lung disease."
+        },
+        {
+          "src": "S2",
+          "quote": "Associated difficult airway is mainly due to micrognathia, retrognathia, webbing of neck and limitation of the mouth opening and neck extension."
+        },
+        {
+          "src": "S2",
+          "quote": "We must be aware that intubation in Escobar syndrome becomes more difficult as the age of the child advances, due to increased deformity of airway by the pterygia."
+        }
+      ]
+    },
+    {
+      "text": "Heart problems are a known part of this condition. These can include a blood vessel that should close after birth staying open, and the heart sitting on the wrong side. A review of published work found that internal problems can affect many organs, including the heart, lungs, food pipe, liver, spleen, and bowel. It is not yet fully known how gene changes cause the disease. It is thought to involve a problem with the acetylcholine receptor during fetal life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The internal malformations described in ES affect many organs including the heart, lungs, esophagus, liver, spleen, and intestine."
+        },
+        {
+          "src": "S5",
+          "quote": "Other cardiac conditions include hypoplastic left-sided heart, Hypertrophic cardiomyopathy, patent ductus arteriosus, and heterotaxia."
+        },
+        {
+          "src": "S5",
+          "quote": "So far, it has not been clear exactly how gene mutation in the cholinergic receptor nicotinic gamma subunit (CHRNG) could lead to this disease."
+        },
+        {
+          "src": "S5",
+          "quote": "ES might be caused by dysfunction in the acetylcholine receptor throughout fetal life, which may have affected muscle strength and movement."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: point prevalence, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "Main physical sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Multiple pterygia: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Skin webbing (pterygia)"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: CHRNG, MYH3."
+        }
+      ],
+      "value": "CHRNG and MYH3"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the CHRNG or MYH3 gene is passed from both parents.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: CHRNG, MYH3."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The condition might be caused by a problem with the acetylcholine receptor during fetal life, which may have affected muscle strength and movement.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "ES might be caused by dysfunction in the acetylcholine receptor throughout fetal life, which may have affected muscle strength and movement."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborn period: Babies may be born with breathing difficulties.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Neonatal respiratory distress: Frequent (79-30%)."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn"
+    },
+    {
+      "text": "Airway management for operations can become more difficult as the child grows.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We must be aware that intubation in Escobar syndrome becomes more difficult as the age of the child advances, due to increased deformity of airway by the pterygia."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy and childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Webbing of the skin (pterygia) is very common, especially in the neck, armpits, and behind the knees. Joints are often bent and hard to straighten.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Multiple pterygia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Webbed neck: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Axillary pterygia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Popliteal pterygium: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Limitation of joint mobility: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin and joints",
+      "name": "Skin and joints"
+    },
+    {
+      "text": "Features can include a small jaw (micrognathia), high palate, long face, and low-set ears. Cleft palate is also possible.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Micrognathia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "High palate: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Long face: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Low-set ears: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Orofacial cleft: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "Scoliosis (curved spine) and pectus excavatum (sunken chest) are very frequent. Spine deformities can worsen over time and affect breathing.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pectus excavatum: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "The disease is progressive, with possibility of spine deformity along with restrictive lung disease."
+        }
+      ],
+      "part": "Spine and chest",
+      "name": "Spine and chest"
+    },
+    {
+      "text": "Abnormal heart structure can occur, including a blood vessel that should close after birth staying open.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal cardiovascular system morphology: Occasional (29-5%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Other cardiac conditions include hypoplastic left-sided heart, Hypertrophic cardiomyopathy, patent ductus arteriosus, and heterotaxia."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Low-set ears and hearing impairment are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Low-set ears: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears and hearing",
+      "name": "Ears and hearing"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition can start before birth or in early infancy. Genetic testing can look for changes in the CHRNG or MYH3 genes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: CHRNG, MYH3."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Surgery to release the skin webbing and straighten the joints can help improve movement. In one case, surgery to correct bent knees was successful, and the child was fitted with a cast and splint.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The patient underwent an operative intervention to correct the bilateral fixed flexion deformity at her knees which was related to the posterior bilateral fibrotic bands/pterygia."
+        },
+        {
+          "src": "S5",
+          "quote": "Post-operatively, complete knee extension was obtained, the patient was fitted with a cast and extension night splint."
+        }
+      ],
+      "name": "Surgery to release webbing and straighten joints",
+      "use": "To improve movement",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Physiotherapy is used regularly to help maintain and improve movement. In one case, the child had periodic physiotherapy sessions and showed improvement in crawling and standing.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The patient was followed regularly in the orthopedic clinic and had periodic physiotherapy sessions."
+        },
+        {
+          "src": "S5",
+          "quote": "there was a significant improvement where she was able to crawl and stand on her knees at an early age."
+        }
+      ],
+      "name": "Physiotherapy",
+      "use": "To maintain and improve movement",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Airway management during anaesthesia can be difficult and requires careful planning. A laryngeal mask airway (LMA) has been used successfully in some cases, and a difficult airway cart should be ready.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Difficult airway cart was already kept ready in the OT."
+        },
+        {
+          "src": "S3",
+          "quote": "We concluded that, in similar cases with probable mutation of acetyl choline receptor and difficult intubation, LMA insertion is a reliable method for security for the anesthetist and the patient."
+        },
+        {
+          "src": "S2",
+          "quote": "We must be aware that intubation in Escobar syndrome becomes more difficult as the age of the child advances, due to increased deformity of airway by the pterygia."
+        }
+      ],
+      "name": "Careful airway management",
+      "use": "For operations",
+      "watch": "Intubation can become more difficult as the child grows.",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Children with this condition may need regular physiotherapy and orthopaedic follow-up. They may also need careful planning for any operations, especially for anaesthesia, because of the risk of a difficult airway.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The patient was followed regularly in the orthopedic clinic and had periodic physiotherapy sessions."
+        },
+        {
+          "src": "S2",
+          "quote": "Difficult airway should always be anticipated in all cases of Escobar syndrome irrespective of physical and radiological examination findings and multiple airway management plans should be available."
+        }
+      ],
+      "title": "Daily life and care"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis?",
+        "Which genes were tested, and what changes were found?",
+        "What does this mean for my child's development?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What surgeries might be needed, and when?",
+        "How often will physiotherapy be needed?",
+        "What should we watch for after surgery?"
+      ]
+    },
+    {
+      "when": "About family",
+      "qs": [
+        "Can we have genetic counselling?",
+        "What is the chance of this happening again in our family?",
+        "Should my other children be tested?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanism by which the gene mutation leads to the disease is not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "So far, it has not been clear exactly how gene mutation in the cholinergic receptor nicotinic gamma subunit (CHRNG) could lead to this disease."
+        }
+      ]
+    }
+  ]
+}

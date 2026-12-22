@@ -1,0 +1,657 @@
+{
+  "orpha": "199",
+  "slug": "cornelia-de-lange-syndrome",
+  "name": "Cornelia de Lange syndrome",
+  "synonyms": [
+    "Brachmann-de Lange syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:199",
+      "url": "https://www.orpha.net/en/disease/detail/199",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kline 2018: Diagnosis and management of Cornelia de Lange syndrome: first international consensus statement",
+      "url": "https://doi.org/10.1038/s41576-018-0031-0",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Takeshita 1987: Anesthetic management of a patient with Cornelia De Lange syndrome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2955721/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Hunter 2009: Detailed assessment of the ear in Cornelia de Lange syndrome: comparison with a control sample using the new dysmorphology guidelines",
+      "url": "https://doi.org/10.1002/ajmg.a.33073",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Sarogni 2020: Cornelia de Lange syndrome: from molecular diagnosis to therapeutic approach",
+      "url": "https://doi.org/10.1136/jmedgenet-2019-106277",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Avagliano 2020: Chromatinopathies: A focus on Cornelia de Lange syndrome",
+      "url": "https://doi.org/10.1111/cge.13674",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Selicorni 2021: Cornelia de Lange Syndrome: From a Disease to a Broader Spectrum",
+      "url": "https://doi.org/10.3390/genes12071075",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Parenti 2021: Cornelia de Lange Syndrome as Paradigm of Chromatinopathies",
+      "url": "https://doi.org/10.3389/fnins.2021.774950",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Kawauchi 2016: Using mouse and zebrafish models to understand the etiology of developmental defects in Cornelia de Lange Syndrome",
+      "url": "https://doi.org/10.1002/ajmg.c.31484",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Avagliano 2017: Cornelia de Lange syndrome: To diagnose or not to diagnose in utero?",
+      "url": "https://doi.org/10.1002/bdr2.1045",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Kline 2007: Natural history of aging in Cornelia de Lange syndrome",
+      "url": "https://doi.org/10.1002/ajmg.c.30137",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Aitken 1999: Second-trimester pregnancy associated plasma protein-A levels are reduced in Cornelia de Lange syndrome pregnancies",
+      "url": "https://doi.org/10.1002/(sici)1097-0223(199908)19:8<706::aid-pd613>3.0.co;2-w",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Schoumans 2007: Comprehensive mutational analysis of a cohort of Swedish Cornelia de Lange syndrome patients",
+      "url": "https://doi.org/10.1038/sj.ejhg.5201737",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Mosher 1985: Pregnancy in a woman with the Brachmann-de Lange syndrome",
+      "url": "https://doi.org/10.1002/ajmg.1320220111",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Moschini 2000: [Anesthesiologic considerations in Cornelia de Lange syndrome]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11213547/",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Decimi 2018: Use of nutritional devices in Cornelia de Lange syndrome: Data from a large Italian cohort",
+      "url": "https://doi.org/10.1002/ajmg.a.40372",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "NCT04463316: GROWing Up With Rare GENEtic Syndromes",
+      "url": "https://clinicaltrials.gov/study/NCT04463316",
+      "kind": "trial"
+    },
+    "S30": {
+      "label": "NCT04381897: Use of N-Acetylcysteine in the Treatment of Repetitive and Self-Injurious Behaviors in Cornelia de Lange Syndrome",
+      "url": "https://clinicaltrials.gov/study/NCT04381897",
+      "kind": "trial"
+    },
+    "S31": {
+      "label": "NCT05829668: Behavioral Assessment and Treatment of Problem Behavior in Children With Cornelia de Lange Syndrome",
+      "url": "https://clinicaltrials.gov/study/NCT05829668",
+      "kind": "trial"
+    },
+    "S32": {
+      "label": "NCT06789783: Cornelia De Lange Syndrome: Assessing Positive Effects of Lithium Treatment",
+      "url": "https://clinicaltrials.gov/study/NCT06789783",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Cornelia de Lange syndrome is a genetic condition that affects growth, the brain, and many body parts. It is caused by changes in genes that control a protein group called cohesin, and it can be present before birth.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Cornelia de Lange syndrome (CdLS) is an archetypical genetic syndrome that is characterized by intellectual disability, well-defined facial features, upper limb anomalies and atypical growth, among numerous other signs and symptoms. It is caused by variants in any one of seven genes, all of which have a structural or regulatory function in the cohesin complex."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Antenatal, Neonatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cornelia de Lange syndrome is a multisystem genetic disorder. It is caused by changes in one of seven genes that affect the cohesin complex, a protein group involved in holding chromosomes together and controlling gene activity. Because of this, the condition can affect many parts of the body, including the brain, face, limbs, and digestive system.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is caused by variants in any one of seven genes, all of which have a structural or regulatory function in the cohesin complex."
+        },
+        {
+          "src": "S7",
+          "quote": "Cohesin plays a pivotal role in chromatid cohesion, gene expression, and DNA repair."
+        },
+        {
+          "src": "S12",
+          "quote": "Cornelia de Lange Syndrome (CdLS) is a multisystem birth defects disorder that affects every tissue and organ system in the body."
+        }
+      ]
+    },
+    {
+      "text": "The condition has a wide range of severity. Some people have the classic features, while others have milder or non-classic forms. This means the signs can vary a lot from one person to another, and the diagnosis can sometimes be difficult if the features are not typical.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The most recent clinical-genetic data led to the classification of the \"original syndrome\" into a \"clinical spectrum\" that foresees the presence of classic patients, of non-classic forms, and of conditions that show a modest phenotypic overlapping with the original disease."
+        },
+        {
+          "src": "S8",
+          "quote": "Therefore, Cornelia de Lange syndrome diagnosis might be arduous due to the seldom discordance between unexpected molecular diagnosis and clinical evaluation."
+        }
+      ]
+    },
+    {
+      "text": "Most people with the condition have intellectual disability, which is often severe. They also have distinct facial features, such as thick eyebrows that meet in the middle. Limb differences are common, including small hands, and some people have missing fingers.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, severe: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Synophrys: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Small hand: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Oligodactyly: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for Cornelia de Lange syndrome. Treatment focuses on managing the individual problems that each person has. A multidisciplinary team is usually needed to provide the best care.",
+      "evidence": [
+        {
+          "src": "S32",
+          "quote": "To date, for these patients only targeted medical and surgical therapeutic interventions are recommended for improving the quality of life. No drug therapy is validated"
+        },
+        {
+          "src": "S29",
+          "quote": "During childhood, patients with rare genetic syndromes receive multidisciplinary and specialized medical care; they usually receive medical care from 3-4 medical specialists."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is at birth in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "A very common facial feature",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Synophrys: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Thick eyebrows that meet"
+    },
+    {
+      "text": "A common digestive problem",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gastroesophageal reflux: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Reflux"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in one of the seven genes that control the cohesin complex happens.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is caused by variants in any one of seven genes, all of which have a structural or regulatory function in the cohesin complex."
+        }
+      ]
+    },
+    {
+      "text": "This affects how the cohesin complex works, which is important for holding chromosomes together and controlling which genes are switched on or off.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Cohesin plays a pivotal role in chromatid cohesion, gene expression, and DNA repair."
+        }
+      ]
+    },
+    {
+      "text": "Because gene activity is not controlled properly during development, many different parts of the body are affected.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Our current understanding is that CdLS should be considered as not only a cohesinopathy, but also a \"transcriptomopathy,\" that is, a disease whose underlying etiology is the global dysregulation of gene expression throughout the organism."
+        }
+      ]
+    },
+    {
+      "text": "This leads to the physical features, growth problems, and intellectual disability that are seen in the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cornelia de Lange syndrome (CdLS) is an archetypical genetic syndrome that is characterized by intellectual disability, well-defined facial features, upper limb anomalies and atypical growth, among numerous other signs and symptoms."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: The condition can be present before birth. Some babies are small and may have limb or facial differences that can be seen on an ultrasound scan.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        },
+        {
+          "src": "S14",
+          "quote": "We propose that, following a sequence of detailed scans and examinations, CdLS affected fetuses could be diagnosed in utero, when one or more conditions (among them, intrauterine growth restriction, limb defects, facial abnormalities, diaphragmatic hernia, and heart diseases) are detected, and possibly confirmed by specific molecular testing."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Prenatal"
+    },
+    {
+      "text": "Newborn and infancy: Feeding difficulties are common, and some babies need a tube to help them eat.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Frequent (79-30%)."
+        },
+        {
+          "src": "S28",
+          "quote": "NGT was placed during the first days/weeks of life."
+        }
+      ],
+      "age": "Newborn and infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Adolescence and adulthood: Some people develop obesity. Reflux can worsen, and there is a risk of long-term problems like Barrett esophagus. Behavioral issues and mental health problems, such as anxiety and depression, often get worse with age. There are also signs of accelerated aging, like early gray hair.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Although most patients remain small, obesity may develop."
+        },
+        {
+          "src": "S17",
+          "quote": "gastroesophageal reflux persists or worsens, and there are early long-term sequelae, including barrett esophagus in 10%; other gastrointestinal findings include risk for volvulus, rumination, and chronic constipation."
+        },
+        {
+          "src": "S17",
+          "quote": "behavioral issues and specific psychiatric diagnoses, including self-injury, anxiety, attention-deficit disorder, autistic features, depression, and obsessive-compulsive behavior, often worsen with age."
+        },
+        {
+          "src": "S17",
+          "quote": "premature gray hair is frequent; two patients had cutis verticis gyrata."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Intellectual disability is very common and is often severe. People may also have behavioral problems, such as anxiety and features of autism. Some people have seizures.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, severe: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anxiety: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Autism: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Neurological"
+    },
+    {
+      "text": "The facial features include thick eyebrows that meet in the middle, a short nose, a thin upper lip, and a small jaw. The ears can also be different in shape.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Synophrys: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short nose: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thin vermilion border: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Micrognathia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S4",
+          "quote": "The ears of the patients with CdLS were significantly different from the controls over a number of descriptors, the most significant of which included more frequent apparent posterior rotation, a shorter more serpiginous antihelical stem and sharper antihelical to inferior crus angle, a shorter crus helix, a more V-shaped incisura, and a smaller lobe."
+        }
+      ],
+      "part": "Face",
+      "name": "Craniofacial"
+    },
+    {
+      "text": "Small hands are very common. Some people have missing fingers. The bones may be delayed in growing, and some people have joint stiffness.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Small hand: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Oligodactyly: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed skeletal maturation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint stiffness: Frequent (79-30%)."
+        }
+      ],
+      "part": "Limbs and skeleton",
+      "name": "Musculoskeletal"
+    },
+    {
+      "text": "Problems with the eyes and ears are common. These can include short-sightedness, droopy eyelids, and inflammation of the eyelids. Hearing problems, both conductive and sensorineural, are also frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Myopia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ptosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Blepharitis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Conductive hearing impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes and ears",
+      "name": "Sensory"
+    },
+    {
+      "text": "Some people are born with a heart defect, such as a hole in the wall between the heart's chambers. This is not as common as the other features.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ventricular septal defect: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Atrial septal defect: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Cardiac"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "There are clinical criteria for both classic and non-classic forms of the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Here, we outline a series of recommendations that document the consensus of a group of international experts on clinical diagnostic criteria, both for classic CdLS and non-classic CdLS phenotypes, molecular investigations, long-term management and care planning."
+        }
+      ]
+    },
+    {
+      "text": "The condition can sometimes be found before birth. An ultrasound scan may show that the baby is small or has other abnormalities. A blood test on the mother during pregnancy can also sometimes give a clue, but it is not a definite test.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "This review summarizes the main possible prenatal findings in CdLS, suggesting that a skilled ultrasound scan in cases of intrauterine growth restriction associated with other fetal abnormalities may improve the chance of prenatal diagnosis of CdLS, especially in families known to be at high risk."
+        },
+        {
+          "src": "S21",
+          "quote": "We conclude that second-trimester maternal serum pregnancy associated plasma protein-A measurements may be of value as an adjunct to ultrasonography in the prenatal diagnosis of Cornelia de Lange syndrome."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Cornelia de Lange syndrome can be mistaken for other genetic conditions that affect how the body develops. This is because the features can overlap with other syndromes.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "It is known that the phenotype of these patients becomes less recognizable, overlapping to features characteristic of other syndromes caused by genetic variants affecting different regulators of chromatin structure and function."
+        },
+        {
+          "src": "S11",
+          "quote": "Notably, the majority of these genes had been previously found responsible for distinct neurodevelopmental disorders that also fall within the category of chromatinopathies and are frequently considered as differential diagnosis for CdLS."
+        }
+      ],
+      "name": "Other chromatinopathies"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "N-acetylcysteine is being studied to see if it can help with repetitive and self-injurious behaviors. This is a small pilot trial, so it is not yet known if it works.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "This research project is a randomized cross-over pilot trial which aims to test the efficacy of N-acetylcysteine (NAC) for the treatment of Repetitive Behaviors (RB) and self-injurious behavior (SIB) in patients with Cornelia de Lange Syndrome (CdLs)."
+        }
+      ],
+      "name": "N-acetylcysteine",
+      "use": "Repetitive and self-injurious behaviors",
+      "watch": "It is still being studied in a small pilot trial.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Lithium is being studied to see if it can help with behavioral problems. It is not yet known if it works for this condition.",
+      "evidence": [
+        {
+          "src": "S32",
+          "quote": "The study \"Cornelia de Lange Syndrome: assessing positive effects of Lithium treatment - CLoSER\" aims to evaluate the effectiveness on behavioral modifications of lithium carbonate therapy in patients with Cornelia de Lange syndrome (CdLS)."
+        }
+      ],
+      "name": "Lithium",
+      "use": "Behavioral problems",
+      "watch": "It is still being studied.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Behavioral therapy is being studied to see if it can help with problem behaviors in children.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "The goals of this clinical trial are to identify factors associated with the development of problem behavior in Cornelia de Lange syndrome (CdLS) and to develop an effective behavioral assessment and treatment model for problem behavior in children with CdLS."
+        }
+      ],
+      "name": "Behavioral therapy",
+      "use": "Problem behavior in children",
+      "watch": "It is being studied to see if it is effective.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Feeding tubes, such as a nasogastric tube or a gastrostomy (PEG) tube, are used to help people who have difficulty eating. Most people are able to eat by mouth in the long term, but some need a tube for a while.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "In total, 29/73 (40%) used a device; nasogastric tube (NGT) in 28/73 (38%) and percutaneous endoscopic gastrostomy (PEG) in 7/73 (10%)."
+        },
+        {
+          "src": "S28",
+          "quote": "Our data show that nutritional devices are frequently used by CdLS patients, also if the majority of them (93.1%) succeed with time in achieving a normal oral nutrition."
+        }
+      ],
+      "name": "Feeding tubes",
+      "use": "Feeding difficulties",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery may be needed to treat some of the physical problems, such as a heart defect or a problem with the intestine. Anesthetic care needs to be planned carefully because of the facial and airway features of the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cornelia de Lange syndrome presents various problems for anesthetic management, which include anatomical anomalies of face and extremities, cardiopulmonary and endocrine disorders, renal dysfunction, epileptic EEG waves, and mental retardation."
+        },
+        {
+          "src": "S26",
+          "quote": "Short neck, ogive palatum, cleft palate, micrognatia, urogenital and gastroenteric anomalies, esophageal reflux, together with heart defects (15% of cases), can complicate the peri and postoperative period in these patients."
+        }
+      ],
+      "name": "Surgery and anesthetic care",
+      "use": "To treat physical problems like heart defects or intestinal issues",
+      "watch": "Anesthetic management can be difficult due to facial and airway features.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is usually caused by a new change in a gene, which means it is not passed down from a parent. However, it can sometimes be inherited. The way it is inherited depends on which gene is affected. Some forms are autosomal dominant, and one form is X-linked recessive.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable, X-linked recessive."
+        },
+        {
+          "src": "S22",
+          "quote": "All were de novo, and six of the mutations have not been previously described."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "It is possible for a woman with the condition to have a pregnancy. There is one reported case of a woman with the condition who had a normal pregnancy and delivered a baby that looked normal.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "We present the first reported pregnancy in a woman with the Brachmann-de Lange syndrome. This 24-year-old primagravid woman was originally seen at 13 weeks of pregnancy with manifestations consistent with this diagnosis."
+        },
+        {
+          "src": "S23",
+          "quote": "The uncomplicated pregnancy was monitored carefully and at 37 1/2 weeks of gestation she delivered a clinically normal-appearing female infant."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Behavioral and mental health problems, such as anxiety, depression, and self-injury, are common and can get worse with age.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "behavioral issues and specific psychiatric diagnoses, including self-injury, anxiety, attention-deficit disorder, autistic features, depression, and obsessive-compulsive behavior, often worsen with age."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "There are signs that people with the condition may age faster than others. This can include early gray hair and a higher risk of problems like low bone density and fractures.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "This work presents some evidence for accelerated aging in CdLS."
+        },
+        {
+          "src": "S17",
+          "quote": "premature gray hair is frequent; two patients had cutis verticis gyrata."
+        },
+        {
+          "src": "S17",
+          "quote": "Decreased bone density is observed, with occasional fractures."
+        }
+      ],
+      "title": "Getting older"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the specific diagnosis for my child, and which gene is affected?",
+        "What are the main health problems we should watch for in the first few years?",
+        "Who will be on the team looking after my child, and how often will we see them?"
+      ]
+    },
+    {
+      "when": "When managing day-to-day care",
+      "qs": [
+        "What is the best way to manage my child's feeding and reflux?",
+        "How can we support my child's development and learning at home?",
+        "What should we do if my child has a behavioral episode or is hurting themselves?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What kind of support will my child need in school and as they grow up?",
+        "What are the long-term health risks, and how can we prepare for them?",
+        "What are the genetic risks for other children in our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly why the condition affects some people more severely than others. Researchers are still studying how the changes in the genes lead to the different features of the condition.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Understanding the factors that contribute to the origins, prevalence, and severity of these developmental defects provides the most direct approach for developing screens and potential treatments for individuals with CdLS."
+        }
+      ]
+    },
+    {
+      "text": "There is no validated drug therapy for the condition yet. Researchers are looking into possible new treatments, but it is not known if they will work.",
+      "evidence": [
+        {
+          "src": "S32",
+          "quote": "To date, for these patients only targeted medical and surgical therapeutic interventions are recommended for improving the quality of life. No drug therapy is validated"
+        }
+      ]
+    }
+  ]
+}

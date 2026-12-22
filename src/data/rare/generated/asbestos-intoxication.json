@@ -1,0 +1,431 @@
+{
+  "orpha": "2302",
+  "slug": "asbestos-intoxication",
+  "name": "Asbestos intoxication",
+  "synonyms": [
+    "Asbestosis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2302",
+      "url": "https://www.orpha.net/en/disease/detail/2302",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kuku 2000: Diagnosis and management of asbestosis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11126482/",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Cha 2016: Radiologic Diagnosis of Asbestosis in Korea",
+      "url": "https://doi.org/10.3348/kjr.2016.17.5.674",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Omland 2018: [Work-up of asbestosis and estimation of asbestos exposure in an occupational context]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29808815/",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Markowitz 2013: Asbestos, asbestosis, smoking, and lung cancer. New findings from the North American insulator cohort",
+      "url": "https://doi.org/10.1164/rccm.201302-0257oc",
+      "kind": "study"
+    },
+    "S9": {
+      "label": "Cookson 1986: The natural history of asbestosis in former crocidolite workers of Wittenoom Gorge",
+      "url": "https://doi.org/10.1164/arrd.1986.133.6.994",
+      "kind": "study"
+    },
+    "S10": {
+      "label": "Markowitz 1997: Clinical predictors of mortality from asbestosis in the North American Insulator Cohort, 1981 to 1991",
+      "url": "https://doi.org/10.1164/ajrccm.156.1.9610108",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Dalichau 2010: [Short- and long-term effects of the outpatient medical rehabilitation for patients with asbestosis]",
+      "url": "https://doi.org/10.1055/s-0029-1215245",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Asbestosis is a lung disease caused by breathing in asbestos fibres. It causes scarring in the lung tissue. People with asbestosis often have shortness of breath.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Asbestosis is interstitial lung fibrosis due to inhalation of asbestos fibres."
+      },
+      {
+        "src": "S1",
+        "quote": "Dyspnea: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Asbestosis is a type of scarring in the deep parts of the lungs. It happens after breathing in asbestos fibres. Illness linked to asbestos usually shows up at least 10 to 20 years after first exposure. Asbestosis should be considered an active disease even decades after exposure has ended.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Asbestosis is interstitial lung fibrosis due to inhalation of asbestos fibres."
+        },
+        {
+          "src": "S2",
+          "quote": "Asbestos-related illness usually arises at least 10 to 20 years after initial exposure."
+        },
+        {
+          "src": "S9",
+          "quote": "Asbestosis should be considered to be an active disease even 3 decades after exposure has ended."
+        }
+      ]
+    },
+    {
+      "text": "Doctors use the 2004 American Thoracic Society rules and the 2014 Helsinki rules to make the diagnosis. A chest CT scan finds asbestosis far more often than a chest X-ray. Typical CT signs are small dot-like or branching shadows near the lung lining, bands in the lung tissue, changes next to pleural plaques, curved lines near the lung lining, and plaques.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of asbestosis is based on the 2004 American Thoracic Society criteria and the 2014 Helsinki criteria."
+        },
+        {
+          "src": "S3",
+          "quote": "Chest CT is much more sensitive than chest radiograph in evaluating asbestosis."
+        },
+        {
+          "src": "S3",
+          "quote": "The characteristic CT findings of asbestosis are subpleural dot-like or branching opacities, parenchymal bands, parenchymal changes adjacent to pleural plaques, subpleural curvilinear lines and plaques."
+        }
+      ]
+    },
+    {
+      "text": "Helping people stop smoking and giving routine vaccinations are important steps to prevent further harm. Exercise therapy and sport can help people with asbestosis use their physical reserves better. This may improve their quality of life and their ability to cope with daily activities.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Facilitating smoking cessation and providing routine immunizations are important secondary preventive measures."
+        },
+        {
+          "src": "S18",
+          "quote": "In spite of a restrictive pulmonary disease specific exercise therapy and sports are able to mobilize physical reserves of performance and induce an increasing quality of life as well as a higher resilience in activities of daily living."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Latency period",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Asbestos-related illness usually arises at least 10 to 20 years after initial exposure."
+        }
+      ],
+      "value": "10-20 years"
+    },
+    {
+      "text": "Most common CT finding",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In our study, subpleural dot-like or branching opacities are the most common feature of asbestosis (97.5%) but are absent in IPF ( p < 0.001)."
+        }
+      ],
+      "value": "Subpleural dot-like or branching opacities"
+    },
+    {
+      "text": "Risk of lung cancer with smoking and asbestosis",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The joint effect of smoking and asbestos alone was additive (rate ratio = 14.4 [95% CI, 10.7-19.4]) and with asbestosis, supra-additive (rate ratio = 36.8 [95% CI, 30.1-45.0])."
+        }
+      ],
+      "value": "Supra-additive"
+    },
+    {
+      "text": "Progression after exposure ends",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Asbestosis should be considered to be an active disease even 3 decades after exposure has ended."
+        }
+      ],
+      "value": "Active disease"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Asbestos fibres are carried deep into the lungs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Asbestos fibers are carried deep into the lungs, and activated macrophages attempt to ingest and remove them."
+        }
+      ]
+    },
+    {
+      "text": "The fibres are retained in the lung tissue and trigger an inflammatory response.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, many are retained in the lung parenchyma. The fibers induce apoptosis of macrophages and trigger inflammation."
+        }
+      ]
+    },
+    {
+      "text": "This inflammation leads to fibrotic changes in the small airways and surrounding lung tissue.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The fibers induce inflammatory processes including alveolitis and inflammation of the surrounding interstitium, followed by fibrotic changes in the respiratory bronchioles that extend to adjacent alveolar tissue."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Asbestosis can occur at all ages, but it typically develops many years after exposure.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S2",
+          "quote": "Asbestos-related illness usually arises at least 10 to 20 years after initial exposure."
+        }
+      ],
+      "age": "All ages",
+      "title": "Development"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main effect is on the lung tissue, causing scarring (fibrosis). This can lead to shortness of breath and a dry cough.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Asbestosis is interstitial lung fibrosis due to inhalation of asbestos fibres."
+        },
+        {
+          "src": "S1",
+          "quote": "Dyspnea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nonproductive cough: Frequent (79-30%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lung fibrosis"
+    },
+    {
+      "text": "The lining of the lungs can also be affected, leading to pleural thickening or the formation of pleural plaques.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pleural thickening: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "In addition, pleural thickening or pleural plaques may also be seen."
+        }
+      ],
+      "part": "Pleura",
+      "name": "Pleural changes"
+    },
+    {
+      "text": "Cor pulmonale and right ventricular failure are occasional findings in people with asbestosis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cor pulmonale: Occasional (29-5%). Right ventricular failure: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Cor pulmonale"
+    }
+  ],
+  "checks": [
+    {
+      "text": "People who have breathed in asbestos at work should keep having checks. These checks follow the rules set out by the US safety body, the Occupational Safety and Health Administration.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Workers exposed to asbestos should receive ongoing screening as specified by the Occupational Safety and Health Administration."
+        }
+      ],
+      "organ": "Lungs",
+      "test": "Ongoing screening",
+      "who": "Exposed workers",
+      "start": "After exposure",
+      "repeat": "Ongoing"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors use the 2004 American Thoracic Society rules and the 2014 Helsinki rules to make the diagnosis. A chest CT scan finds asbestosis far more often than a chest X-ray.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of asbestosis is based on the 2004 American Thoracic Society criteria and the 2014 Helsinki criteria."
+        },
+        {
+          "src": "S3",
+          "quote": "Chest CT is much more sensitive than chest radiograph in evaluating asbestosis."
+        }
+      ]
+    },
+    {
+      "text": "A normal chest X-ray does not rule out asbestosis. Some people with biopsy-proven asbestosis have no abnormalities on their X-ray.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A normal chest radiograph does not exclude the possibility of asbestosis in an asbestos-exposed individual."
+        },
+        {
+          "src": "S3",
+          "quote": "Kipen et al. show that 18% of patients with biopsy proven asbestosis have no radiographic abnormalities and 80% yield chest radiographic findings that do not correlate with their histopathologic grades."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Idiopathic pulmonary fibrosis (IPF): Asbestosis and IPF can look similar on CT scans. However, asbestosis is more likely to have subpleural dot-like or branching opacities, while IPF is more likely to have honeycomb cysts.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In our study, subpleural dot-like or branching opacities are the most common feature of asbestosis (97.5%) but are absent in IPF ( p < 0.001)."
+        },
+        {
+          "src": "S3",
+          "quote": "Honeycomb cysts are much more frequently seen in IPF (81.8%) than asbestosis (17.5%) ( p = 0.009)."
+        }
+      ],
+      "name": "Idiopathic pulmonary fibrosis"
+    },
+    {
+      "text": "Other causes of lung scarring: In advanced asbestosis, it can be hard to tell it apart from lung scarring caused by other conditions. A history of asbestos exposure, together with CT changes in the lung tissue and the lung lining, must be used to make a reliable diagnosis of asbestosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As findings of advanced asbestosis are similar to pulmonary fibrosis by other causes, they are difficult to distinguish."
+        },
+        {
+          "src": "S3",
+          "quote": "Appropriate history of asbestos exposure combined with CT abnormalities of the lung parenchyma and pleura must be used to ensure a reliable asbestosis diagnosis."
+        }
+      ],
+      "name": "Other pulmonary fibrosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Facilitating smoking cessation is an important secondary preventive measure for people with asbestosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Facilitating smoking cessation and providing routine immunizations are important secondary preventive measures."
+        }
+      ],
+      "name": "Smoking cessation",
+      "use": "Secondary preventive measure",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Pulmonary rehabilitation, which includes exercise therapy and sports, can improve physical fitness and quality of life in people with asbestosis.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "In spite of a restrictive pulmonary disease specific exercise therapy and sports are able to mobilize physical reserves of performance and induce an increasing quality of life as well as a higher resilience in activities of daily living."
+        }
+      ],
+      "name": "Pulmonary rehabilitation",
+      "use": "To improve fitness and quality of life",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Asbestosis is caused by exposure to asbestos fibres, which can happen at work or in the community.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Asbestosis is interstitial lung fibrosis due to inhalation of asbestos fibres."
+        },
+        {
+          "src": "S2",
+          "quote": "Although community-based exposures are unusual, recent events indicate that both communities and workers may have had significant exposure to asbestos contained within vermiculite."
+        }
+      ],
+      "q": "Is asbestosis inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with asbestosis may find it harder to do physical activities due to shortness of breath. Pulmonary rehabilitation can help improve fitness and make daily activities easier.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Exertional dyspnea: Frequent (79-30%). Exercise intolerance: Frequent (79-30%)."
+        },
+        {
+          "src": "S18",
+          "quote": "In spite of a restrictive pulmonary disease specific exercise therapy and sports are able to mobilize physical reserves of performance and induce an increasing quality of life as well as a higher resilience in activities of daily living."
+        }
+      ],
+      "title": "Physical activity"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests do I need to confirm asbestosis?",
+        "How does my history of exposure affect my diagnosis?",
+        "What does my CT scan show, and what does it mean?"
+      ]
+    },
+    {
+      "when": "Management",
+      "qs": [
+        "What can I do to manage my symptoms?",
+        "Is pulmonary rehabilitation right for me?",
+        "How can I reduce my risk of lung cancer?"
+      ]
+    },
+    {
+      "when": "Follow-up",
+      "qs": [
+        "How often should I have check-ups?",
+        "What signs should I watch out for?",
+        "How can I protect my family from asbestos exposure?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanism of how asbestos causes lung cancer is not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The exact mechanism of carcinogenesis is as yet unclear."
+        }
+      ]
+    },
+    {
+      "text": "Little is known about how clinical and exposure parameters quantitatively predict the risk of death from asbestosis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Although asbestosis is generally considered to be a slowly progressive disorder, little is known about how clinical and exposure parameters among individuals with asbestosis quantitatively predict subsequent risk of death from asbestosis."
+        }
+      ]
+    }
+  ]
+}

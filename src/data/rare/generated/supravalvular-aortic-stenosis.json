@@ -1,0 +1,578 @@
+{
+  "orpha": "3193",
+  "slug": "supravalvular-aortic-stenosis",
+  "name": "Supravalvular aortic stenosis",
+  "synonyms": [
+    "SVAS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3193",
+      "url": "https://www.orpha.net/en/disease/detail/3193",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Thistlethwaite 2000: Surgical management of congenital obstruction of the left main coronary artery with supravalvular aortic stenosis",
+      "url": "https://doi.org/10.1067/mtc.2000.110493",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Metton 2009: Surgical management of supravalvular aortic stenosis: does Brom three-patch technique provide superior results?",
+      "url": "https://doi.org/10.1016/j.athoracsur.2009.04.107",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Ibarra 2021: Surgical Techniques in Management of Supravalvular Aortic Stenosis in Children",
+      "url": "https://doi.org/10.1016/j.athoracsur.2020.06.118",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Kakuta 2018: Two Cases of Surgical Management of Supravalvular Aortic Stenosis in Familial Hypercholesterolemia",
+      "url": "https://doi.org/10.1016/j.athoracsur.2017.11.025",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Meccanici 2024: Long-term surgical outcomes of congenital supravalvular aortic stenosis: a systematic review, meta-analysis and microsimulation study",
+      "url": "https://doi.org/10.1093/ejcts/ezad360",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Baglivo 2019: Atrial septal defects, supravalvular aortic stenosis and syndromes predisposing to aneurysm of large vessels",
+      "url": "https://doi.org/10.23750/abm.v90i10-s.8760",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Nasra 2026: Supravalvular aortic stenosis with aneurysmal dilation and infective vegetations of the aortic arch in a pediatric patient with Williams syndrome: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s13256-026-05868-5",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Yagual-Gutiérrez 2024: Management of supravalvular aortic stenosis with the Doty technique, in a South American pediatric center",
+      "url": "https://doi.org/10.24875/acm.24000089",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Wren 1990: Natural history of supravalvular aortic stenosis and pulmonary artery stenosis",
+      "url": "https://doi.org/10.1016/0735-1097(90)92837-r",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Urbán 2000: Isolated supravalvular aortic stenosis: functional haploinsufficiency of the elastin gene as a result of nonsense-mediated decay",
+      "url": "https://doi.org/10.1007/s004390000285",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Supravalvular aortic stenosis is a narrowing of the main artery from the heart that is present from birth. It can happen on its own, or as part of a condition such as Williams-Beuren syndrome or cutis laxa syndrome.",
+    "evidence": [
+      {
+        "src": "S9",
+        "quote": "Supravalvular aortic stenosis (SVAS) is a congenital narrowing of the lumen of the ascending aorta. It is often associated with stenosis of other vessels, typically the pulmonary artery, and also with arrhythmia. It may occur as an isolated condition or as a feature of syndromes such as Williams-Beuren or cutis laxa syndrome."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Supravalvular aortic stenosis (SVAS) is a congenital narrowing of the ascending aorta. It is frequently associated with Williams-Beuren syndrome, where it occurs in 30 to 60% of cases, but it can also occur in isolation or with other syndromes such as cutis laxa. The condition is linked to mutations in the elastin gene (ELN), with more than 60 variations reported. Inheritance is autosomal dominant with reduced penetrance and variable expressivity.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Supravalvular aortic stenosis (SVAS) is a congenital narrowing of the lumen of the ascending aorta. It is often associated with stenosis of other vessels, typically the pulmonary artery, and also with arrhythmia. It may occur as an isolated condition or as a feature of syndromes such as Williams-Beuren or cutis laxa syndrome."
+        },
+        {
+          "src": "S10",
+          "quote": "We can detect CHD in approximately 80% of patients with WS, especially supravalvular aortic stenosis, which occurs in 30–60% of cases."
+        },
+        {
+          "src": "S9",
+          "quote": "Supravalvular aortic stenosis is either sporadic or familial and has autosomal dominant inheritance with reduced penetrance and variable expressivity. It is associated with more than 60 variations in the ELN gene (OMIM gene 130160; OMIM disease 185500)."
+        }
+      ]
+    },
+    {
+      "text": "The severity of SVAS varies widely. Some people never experience symptoms, while others may develop serious complications. If left untreated, the narrowing can lead to shortness of breath, chest pain, and heart failure. The condition is usually progressive, with the pressure gradient increasing over time due to poor growth of the ascending aorta. This progression is related to the failure of the aorta to grow normally as the child develops.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Its severity varies: some affected patients never experience symptoms and others die in infancy. Although clinical presentation is heterogeneous and severity is variable, surgical treatment is often needed. If not treated, aortic stenosis may lead to dyspnea, chest pain and heart failure."
+        },
+        {
+          "src": "S12",
+          "quote": "Supravalvular aortic stenosis is usually a progressive lesion, with an increase in left ventricular outflow tract pressure gradient related to poor growth of the ascending aorta."
+        }
+      ]
+    },
+    {
+      "text": "A systematic review and meta-analysis of 1,472 patients found that the single-patch repair was the most commonly used technique (43.6%). The review estimated a 30-year risk of reintervention at 31.3% and a 30-year risk of myocardial infarction at 8.1%. Lifelong monitoring of the cardiovascular system, particularly for residual stenosis and coronary obstruction, is recommended.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Twenty-three publications were included, encompassing a total of 1472 patients (13 125 patient-years; pooled mean follow-up: 9.0 (6.2) years; median follow-up: 6.3 years). Pooled mean age at surgical repair was 4.7 (5.8) years and the most commonly used surgical technique was the single-patch repair (43.6%)."
+        },
+        {
+          "src": "S8",
+          "quote": "The microsimulation-based 30-year risk of myocardial infarction was 8.1% (95% credible interval: 7.3-9.9%) and reintervention 31.3% (95% credible interval: 29.6-33.4%), of which 27.2% (95% credible interval: 25.8-29.1) due to repair dysfunction."
+        },
+        {
+          "src": "S8",
+          "quote": "Therefore, lifelong monitoring of the cardiovascular system and in particular residual stenosis and coronary obstruction is recommended."
+        }
+      ]
+    },
+    {
+      "text": "People with SVAS, especially those with Williams syndrome, are at increased risk of infective endocarditis. The high-velocity blood flow through the narrowed aorta can damage the inner lining, creating a site where bacteria can attach. In one reported case, an 8-year-old boy with Williams syndrome and SVAS developed infective endocarditis with vegetations in the aortic arch, which required urgent surgery after antibiotics failed.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Patients with WS and CHDs are at an increased risk of developing infective endocarditis (IE), with an estimated annual incidence of 3–10 cases per 100,000 individuals."
+        },
+        {
+          "src": "S10",
+          "quote": "The high-velocity jets associated with SVAS can cause endothelial injury in the ascending aorta and, less commonly, in the aortic arch, resulting in platelet and fibrin deposition, subsequently forming nonbacterial thrombotic endocardial lesions. If bacteremia occurs, organisms may attach to these lesions, leading to infective vegetation."
+        },
+        {
+          "src": "S10",
+          "quote": "We describe an 8-year-old Arab boy from Syria with Williams syndrome who presented with fatigue, tachycardia, dyspnea, fever, chills, and night sweats. Transthoracic echocardiography revealed a dilated aortic arch with large vegetation at the origin of the brachiocephalic trunk and supravalvular aortic stenosis. Despite 10 days of intravenous antibiotic therapy, vegetations persisted, necessitating urgent surgery."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is at birth in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "How often it is linked to Williams syndrome",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "We can detect CHD in approximately 80% of patients with WS, especially supravalvular aortic stenosis, which occurs in 30–60% of cases."
+        }
+      ],
+      "value": "30 to 60% of Williams syndrome cases"
+    },
+    {
+      "text": "Most common surgical technique used",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Pooled mean age at surgical repair was 4.7 (5.8) years and the most commonly used surgical technique was the single-patch repair (43.6%)."
+        }
+      ],
+      "value": "Single-patch repair (43.6%)"
+    },
+    {
+      "text": "Estimated 30-year risk of needing another operation",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The microsimulation-based 30-year risk of myocardial infarction was 8.1% (95% credible interval: 7.3-9.9%) and reintervention 31.3% (95% credible interval: 29.6-33.4%), of which 27.2% (95% credible interval: 25.8-29.1) due to repair dysfunction."
+        }
+      ],
+      "value": "31.3%"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A child with SVAS and Williams syndrome who has a fever, chills, or night sweats may have infective endocarditis. This is a serious infection of the heart lining. It needs urgent medical care. If it is not treated quickly, it can cause a stroke or harm other organs.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "We describe an 8-year-old Arab boy from Syria with Williams syndrome who presented with fatigue, tachycardia, dyspnea, fever, chills, and night sweats. Transthoracic echocardiography revealed a dilated aortic arch with large vegetation at the origin of the brachiocephalic trunk and supravalvular aortic stenosis. Despite 10 days of intravenous antibiotic therapy, vegetations persisted, necessitating urgent surgery."
+        },
+        {
+          "src": "S10",
+          "quote": "Given the risks of embolization and the potential for severe complications such as stroke or damage to various organs, it became essential to move forward with surgical intervention promptly"
+        }
+      ],
+      "sign": "Fever, chills, and night sweats"
+    }
+  ],
+  "how": [
+    {
+      "text": "A change in the elastin gene (ELN) can mean the body makes less of the protein.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "We conclude that PTC mutations in ELN result in nonsense-mediated decay of mutant mRNA in this patient. Given the predominance of PTC mutations in SVAS, we suggest that functional haploinsufficiency may be a pathomechanism underlying most cases of non-syndromic SVAS."
+        }
+      ]
+    },
+    {
+      "text": "The aorta narrows, usually at the sinotubular junction, which makes it harder for blood to flow out of the heart.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "SVAS is characterized by severe luminal narrowing of the sinotubular junction (STJ) and the ascending aorta, it is less frequently characterized with the aortic arch and descending aorta"
+        }
+      ]
+    },
+    {
+      "text": "As the child grows, the aorta may not keep up, so the narrowing can become more severe over time.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Supravalvular aortic stenosis is usually a progressive lesion, with an increase in left ventricular outflow tract pressure gradient related to poor growth of the ascending aorta."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "It is detected in 1 to 9 out of 100,000 babies in Europe.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 100 000."
+        }
+      ],
+      "age": "Birth",
+      "title": "At birth"
+    },
+    {
+      "text": "The median age for surgical repair was 2.5 years in one study, and the pooled mean age was 4.7 years in a large review.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Median age at operation was 2.5 years (interquartile range [IQR], 1.0 to 6.8 years), with median follow-up of 5.8 years (IQR, 1.8 to 10.7 years)."
+        },
+        {
+          "src": "S8",
+          "quote": "Pooled mean age at surgical repair was 4.7 (5.8) years and the most commonly used surgical technique was the single-patch repair (43.6%)."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Early childhood"
+    },
+    {
+      "text": "If the condition is not treated, symptoms such as shortness of breath, chest pain, or heart failure may develop. The pressure gradient can increase over time due to poor growth of the aorta.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Supravalvular aortic stenosis is usually a progressive lesion, with an increase in left ventricular outflow tract pressure gradient related to poor growth of the ascending aorta."
+        },
+        {
+          "src": "S9",
+          "quote": "If not treated, aortic stenosis may lead to dyspnea, chest pain and heart failure."
+        }
+      ],
+      "age": "Later childhood and adolescence",
+      "title": "Later childhood and adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "The narrowing is in the aorta just above the aortic valve. This can cause the heart to work harder, leading to a thickened heart muscle (left ventricular hypertrophy) and, in severe cases, heart failure.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The two-dimensional transthoracic echocardiogram confirmed concentric left ventricular hypertrophy; normal mobility; preserved ejection fraction of 70%; tri-leaflet aortic valve without alterations; the presence of severe SVAS with a maximum gradient of 116 mmHg and a mean gradient of 65 mmHg."
+        },
+        {
+          "src": "S9",
+          "quote": "If not treated, aortic stenosis may lead to dyspnea, chest pain and heart failure."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Supravalvular aortic stenosis often comes with narrowing of other blood vessels. The pulmonary arteries are the most common.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "It is often associated with stenosis of other vessels, typically the pulmonary artery, and also with arrhythmia."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Blood vessels"
+    },
+    {
+      "text": "The narrowing can sometimes affect the coronary arteries, which supply blood to the heart muscle. A large review estimated a 30-year risk of heart attack at 8.1%.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Stenosis of the left main coronary artery is a recognized complicating feature of supravalvular aortic stenosis."
+        },
+        {
+          "src": "S8",
+          "quote": "The microsimulation-based 30-year risk of myocardial infarction was 8.1% (95% credible interval: 7.3-9.9%) and reintervention 31.3% (95% credible interval: 29.6-33.4%), of which 27.2% (95% credible interval: 25.8-29.1) due to repair dysfunction."
+        }
+      ],
+      "part": "Coronary arteries",
+      "name": "Coronary arteries"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Lifelong monitoring of the cardiovascular system is recommended, with a focus on checking for any remaining narrowing (residual stenosis) and problems with the coronary arteries.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Therefore, lifelong monitoring of the cardiovascular system and in particular residual stenosis and coronary obstruction is recommended."
+        }
+      ],
+      "organ": "Heart and blood vessels",
+      "test": "Cardiovascular monitoring",
+      "who": "People with SVAS after surgical repair",
+      "start": "After surgical repair",
+      "repeat": "Lifelong"
+    },
+    {
+      "text": "Regular echocardiograms and chest CT scans are used to check for residual stenosis and coronary obstruction over time.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "However, it requires lifelong monitoring of the cardiovascular system to evaluate residual stenosis and coronary obstruction, utilizing serial echocardiograms and chest angiotomography."
+        }
+      ],
+      "organ": "Heart and aorta",
+      "test": "Echocardiogram and chest CT",
+      "who": "People with SVAS after surgical repair",
+      "start": "After surgical repair",
+      "repeat": "Serial (regular)"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is based on a combination of the person's medical history, a physical examination, and imaging tests. Echocardiography (an ultrasound of the heart) is a key test. Other tests may include an electrocardiogram (ECG) and angiography (an X-ray of the blood vessels).",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Clinical diagnosis is based on patient history, physical examination, echocardiography, electrocardiography and angiographic evidence of progressive narrowing of the aorta and/or pulmonary artery lumen."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can confirm the diagnosis. This is useful for confirming the diagnosis, assessing the risk for other family members, and for prenatal testing in families where the specific change is known.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Genetic testing is useful for confirming diagnosis of these syndromes and for differential diagnosis, recurrence risk evaluation and prenatal diagnosis in families with a known mutation."
+        }
+      ]
+    },
+    {
+      "text": "It is important to check for other conditions that can look similar. One is Williams-Beuren syndrome. In this condition, the narrowing of the aorta is the same as in isolated SVAS. But it also comes with other features. These include behavioral differences, a distinctive facial appearance, and high calcium levels in the blood.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Differential diagnosis should consider Williams-Beuren syndrome, in which SVAS is identical to the isolated form but associated with behavioral disorders, typical facial features and hypercalcemia."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Williams syndrome often includes supravalvular aortic stenosis. The narrowing of the aorta is the same. But Williams syndrome also has other features. These include a distinctive facial appearance, behavioural differences, and high calcium levels.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Differential diagnosis should consider Williams-Beuren syndrome, in which SVAS is identical to the isolated form but associated with behavioral disorders, typical facial features and hypercalcemia."
+        }
+      ],
+      "name": "Williams-Beuren syndrome"
+    },
+    {
+      "text": "Cutis laxa syndrome is another condition that can be associated with supravalvular aortic stenosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "It may occur as an isolated condition or as a feature of syndromes such as Williams-Beuren or cutis laxa syndrome."
+        }
+      ],
+      "name": "Cutis laxa syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "In some cases, the aortic root may be replaced. This is especially true when the aorta is very small or there is other damage. This has been used successfully in people with SVAS and familial hypercholesterolemia. This condition causes very high cholesterol levels.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We report two cases of homozygous familial hypercholesterolemia with severe supravalvular aortic stenosis and coronary artery disease associated with very small aortic root, managed by aortic root replacement concomitant with coronary artery bypass graft surgery, which resulted in excellent postoperative outcomes."
+        }
+      ],
+      "name": "Aortic root replacement",
+      "use": "To replace a damaged or very small aortic root",
+      "watch": "This is a major operation and is used in specific, complex cases",
+      "standing": "In use"
+    },
+    {
+      "text": "If the coronary arteries are also narrowed, a bypass graft may be needed. This restores blood flow to the heart muscle. This has been used in combination with other SVAS repairs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Group 3 patients were treated with bypass grafting and aortoplasty."
+        }
+      ],
+      "name": "Coronary artery bypass grafting",
+      "use": "To restore blood flow to the heart muscle if coronary arteries are narrowed",
+      "watch": "This is a major operation and is used when coronary arteries are affected",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "SVAS is inherited in an autosomal dominant pattern. This means a change in just one copy of the gene is enough to cause the condition. However, it has reduced penetrance. This means not everyone who inherits the change will develop the condition. They may have a milder form. It can occur in families or as a new (sporadic) change.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Supravalvular aortic stenosis is either sporadic or familial and has autosomal dominant inheritance with reduced penetrance and variable expressivity."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "If a parent has supravalvular aortic stenosis, there is a chance their child could inherit the gene change. However, because the gene does not always cause the condition, it is not always possible to predict exactly how it will affect a child.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Supravalvular aortic stenosis is either sporadic or familial and has autosomal dominant inheritance with reduced penetrance and variable expressivity."
+        }
+      ],
+      "q": "What are the chances for my child?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with supravalvular aortic stenosis, especially those who have had surgery, need lifelong monitoring of their heart and blood vessels. This includes heart scans and sometimes CT scans. This is to make sure the repair is working well. It also checks for any new problems.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Therefore, lifelong monitoring of the cardiovascular system and in particular residual stenosis and coronary obstruction is recommended."
+        },
+        {
+          "src": "S11",
+          "quote": "However, it requires lifelong monitoring of the cardiovascular system to evaluate residual stenosis and coronary obstruction, utilizing serial echocardiograms and chest angiotomography."
+        }
+      ],
+      "title": "Ongoing care"
+    },
+    {
+      "text": "People with supravalvular aortic stenosis and Williams syndrome are at a higher risk of developing infective endocarditis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Patients with WS and CHDs are at an increased risk of developing infective endocarditis (IE), with an estimated annual incidence of 3–10 cases per 100,000 individuals."
+        }
+      ],
+      "title": "Infection risk"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Which surgical technique is best?",
+      "a": {
+        "text": "Some studies suggest that the Doty repair may be better than the single-patch repair because it leads to a greater increase in the size of the aorta and a longer time before needing another operation.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "The change from the preoperative to the postoperative sinotubular junction z-score was greater for patients after Doty repair (median change +2.5; IQR, 1.5, 4.1) than for patients after single-patch repair (median change +0.8; IQR, -0.1, 2.1; P = .001). Freedom from reoperation was longer for patients after Doty repair than after the single-patch technique (P = .008)."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies, including a large review, found that the single-patch repair is still the most commonly used technique, and the optimal approach remains to be determined.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "Pooled mean age at surgical repair was 4.7 (5.8) years and the most commonly used surgical technique was the single-patch repair (43.6%)."
+          },
+          {
+            "src": "S3",
+            "quote": "However, the optimal approach remains to be determined."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Is the Brom three-patch repair superior?",
+      "a": {
+        "text": "A study of 34 patients found that the Brom three-patch repair was associated with a low rate of remaining narrowing and a low rate of aortic valve leakage.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Between 1995 and 2007, 34 patients with supravalvular aortic stenosis underwent surgery."
+          },
+          {
+            "src": "S3",
+            "quote": "Brom repair was associated with a low incidence of residual obstruction (peak gradient > or = 40 mm Hg) (2 of 22; 9.1%) and moderate aortic insufficiency (1 of 22; 4.5%)."
+          }
+        ]
+      },
+      "b": {
+        "text": "However, the same study noted that the optimal approach remains to be determined, and other studies have not shown clear superiority of any single technique.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "However, the optimal approach remains to be determined."
+          },
+          {
+            "src": "S11",
+            "quote": "To date, no surgical technique has demonstrated clear superiority."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the severity of the narrowing, and what are the chances it will get worse?",
+        "What are the signs and symptoms we should watch for at home?",
+        "What tests will you do to monitor the condition?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "Which surgical technique do you recommend, and why?",
+        "What are the risks and benefits of the recommended surgery?",
+        "What will the recovery process look like, and how long will it take?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "How often will we need to come back for check-ups?",
+        "What are the signs of complications we should look out for?",
+        "Are there any activities or lifestyle changes we need to make?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The optimal surgical technique for repairing SVAS is not yet clear. Different studies have shown different results. More research is needed to determine which technique works best for different people.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, the optimal approach remains to be determined."
+        },
+        {
+          "src": "S11",
+          "quote": "To date, no surgical technique has demonstrated clear superiority."
+        }
+      ]
+    },
+    {
+      "text": "The long-term outcomes of some newer or modified surgical techniques are not yet fully known. These techniques require more follow-up to determine their place in the treatment of SVAS.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "These require meticulous long-term follow-up to determine their place in the surgical armamentarium for SVAS."
+        }
+      ]
+    }
+  ]
+}

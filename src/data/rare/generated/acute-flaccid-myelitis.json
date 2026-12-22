@@ -1,0 +1,717 @@
+{
+  "orpha": "623801",
+  "slug": "acute-flaccid-myelitis",
+  "name": "Acute flaccid myelitis",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:623801",
+      "url": "https://www.orpha.net/en/disease/detail/623801",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Murphy 2021: Acute flaccid myelitis: cause, diagnosis, and management",
+      "url": "https://doi.org/10.1016/s0140-6736(20)32723-9",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Nelson 2016: Recognition and Management of Acute Flaccid Myelitis in Children",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2015.10.007",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Hopkins 2017: Acute Flaccid Myelitis: Etiologic Challenges, Diagnostic and Management Considerations",
+      "url": "https://doi.org/10.1007/s11940-017-0480-3",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Kozlowski 2023: Acute Flaccid Myelitis: Review of Clinical Features, Diagnosis, and Management with Nerve Transfers",
+      "url": "https://doi.org/10.1097/prs.0000000000009788",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Daniels 2022: A Review of the Diagnosis and Management of Acute Flaccid Myelitis in the Emergency Department",
+      "url": "https://doi.org/10.1097/pec.0000000000002660",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Messacar 2018: Enterovirus D68 and acute flaccid myelitis-evaluating the evidence for causality",
+      "url": "https://doi.org/10.1016/s1473-3099(18)30094-x",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Dyda 2018: The association between acute flaccid myelitis (AFM) and Enterovirus D68 (EV-D68) - what is the evidence for causation?",
+      "url": "https://doi.org/10.2807/1560-7917.es.2018.23.3.17-00310",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Helfferich 2019: Acute flaccid myelitis and enterovirus D68: lessons from the past and present",
+      "url": "https://doi.org/10.1007/s00431-019-03435-3",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Uprety 2020: Enterovirus infection and acute flaccid myelitis",
+      "url": "https://doi.org/10.1016/j.coviro.2020.06.006",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Christy 2019: Acute Flaccid Myelitis Associated With Enterovirus D68: A Review",
+      "url": "https://doi.org/10.1177/0883073819838376",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Greninger 2015: A novel outbreak enterovirus D68 strain associated with acute flaccid myelitis cases in the USA (2012-14): a retrospective cohort study",
+      "url": "https://doi.org/10.1016/s1473-3099(15)70093-9",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Andersen 2017: Acute flaccid myelitis in childhood: a retrospective cohort study",
+      "url": "https://doi.org/10.1111/ene.13345",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Melicosta 2019: Acute flaccid myelitis: Rehabilitation challenges and outcomes in a pediatric cohort",
+      "url": "https://doi.org/10.3233/prm-180549",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Kane 2019: Incidence, Risk Factors and Outcomes Among Children With Acute Flaccid Myelitis: A Population-based Cohort Study in a California Health Network Between 2011 and 2016",
+      "url": "https://doi.org/10.1097/inf.0000000000002276",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Chong 2021: Clinical and electrophysiological features of acute flaccid myelitis: A national cohort study",
+      "url": "https://doi.org/10.1016/j.clinph.2021.07.013",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Rivera 2024: Nerve Transfer Surgery in Acute Flaccid Myelitis: Prognostic Factors, Long-Term Outcomes, Comparison With Natural History",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2023.10.019",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Curley 2022: Description of Bone Health Changes in a Cohort of Children With Acute Flaccid Myelitis (AFM)",
+      "url": "https://doi.org/10.46292/sci21-00035",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Acute flaccid myelitis is a polio-like illness that causes sudden, flaccid weakness in the limbs. It is mainly seen in children and is strongly linked to non-polio enterovirus infections.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Acute flaccid myelitis (AFM) is a disabling, polio-like illness mainly affecting children."
+      },
+      {
+        "src": "S5",
+        "quote": "Acute flaccid myelitis (AFM) is a devastating neurologic condition in children, manifesting as acute limb weakness and/or paralysis."
+      },
+      {
+        "src": "S5",
+        "quote": "The precise cause and pathophysiologic mechanism of AFM remain undetermined, but AFM is strongly associated with nonpolio enterovirus infections."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Acute flaccid myelitis (AFM) is a rare, disabling condition that has seen biennial rises since 2014, primarily affecting children. The condition is strongly associated with non-polio enterovirus infections, although the exact causal mechanism and pathophysiology remain under investigation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Acute flaccid myelitis (AFM) is a disabling, polio-like illness mainly affecting children."
+        },
+        {
+          "src": "S7",
+          "quote": "Since 2014, biennial rises in acute flaccid myelitis (AFM) have brought attention to this rare but debilitating condition."
+        },
+        {
+          "src": "S5",
+          "quote": "The precise cause and pathophysiologic mechanism of AFM remain undetermined, but AFM is strongly associated with nonpolio enterovirus infections."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis of AFM relies on a combination of clinical features, neuroimaging, and cerebrospinal fluid analysis, as there is no single sensitive and specific test. Key diagnostic markers include acute flaccid weakness, hyporeflexia, pleocytosis in the cerebrospinal fluid, and spinal cord lesions on T2-weighted magnetic resonance imaging (MRI). Nerve conduction studies and electromyography can also support the diagnosis by showing features of a motor neuronopathy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is no single sensitive and specific test for AFM, and the diagnosis relies on identification of several important clinical, neuroimaging, and cerebrospinal fluid characteristics."
+        },
+        {
+          "src": "S5",
+          "quote": "Clinical presentation typically comprises preceding viral prodrome, pleocytosis, spinal cord lesions on T2-weighted magnetic resonance imaging, and acute onset of flaccid weakness/paralysis with hyporeflexia in at least one extremity."
+        },
+        {
+          "src": "S17",
+          "quote": "Nerve conduction and electromyography findings were consistent with a motor neuronopathy."
+        }
+      ]
+    },
+    {
+      "text": "Management of AFM is primarily supportive. While therapies such as intravenous immunoglobulin (IVIG), corticosteroids, and plasma exchange have been used, they have generally not shown significant benefit in preventing residual deficits. The cornerstone of long-term management is a multidisciplinary rehabilitation approach, including physical therapy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Supportive care includes medical therapy and rehabilitation."
+        },
+        {
+          "src": "S3",
+          "quote": "Despite therapy with intravenous immunoglobulin, corticosteroids, or plasma exchange, nine of 10 (90%) children had motor deficits at follow-up."
+        },
+        {
+          "src": "S5",
+          "quote": "Supportive care and physical therapy are the foundation of a multidisciplinary approach to managing AFM."
+        }
+      ]
+    },
+    {
+      "text": "Long-term outcomes for children with AFM are variable, but most patients experience some degree of residual weakness or neurological deficits. In a population-based cohort study, 41% of patients achieved full recovery at 12 months, while others had significant deficits. Secondary complications, such as low bone mass and pathologic fractures, are common. For patients with persistent, severe motor deficits, nerve transfer surgery has shown promise in restoring strength.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Among the 27 patients with 12-month follow-up, most demonstrated some improvement, 11 (41.0%) had full recovery, but several had significant deficits with one death reported after the study period."
+        },
+        {
+          "src": "S22",
+          "quote": "Children with AFM have a high likelihood of muscle and bone loss and frequently sustain pathologic fractures."
+        },
+        {
+          "src": "S21",
+          "quote": "Nerve transfer surgery is an effective strategy to restore strength for patients with AFM with persistent, severe motor deficits."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Acute flaccid myelitis is a rare condition with an annual incidence of less than 1 per 1,000,000 in the United States, though it has seen biennial epidemics since 2014.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, United States: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S7",
+          "quote": "Since 2014, biennial rises in acute flaccid myelitis (AFM) have brought attention to this rare but debilitating condition."
+        }
+      ],
+      "value": "Rare"
+    },
+    {
+      "text": "AFM is strongly linked to non-polio enterovirus infections, especially enterovirus D68. In one study, this virus was found in respiratory samples from 48% of AFM cases.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The precise cause and pathophysiologic mechanism of AFM remain undetermined, but AFM is strongly associated with nonpolio enterovirus infections."
+        },
+        {
+          "src": "S16",
+          "quote": "Enterovirus D68 was detected in respiratory secretions from seven (64%) of 11 patients comprising two temporally and geographically linked acute flaccid myelitis clusters at the height of the 2014 outbreak, and from 12 (48%) of 25 patients with acute flaccid myelitis overall."
+        }
+      ],
+      "value": "Enterovirus D68"
+    },
+    {
+      "text": "Most children with AFM are left with neurological deficits after the acute phase. The condition has a high rate of significant long-term morbidity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In contrast to other causes of acute flaccid paralysis in childhood, most children with acute flaccid myelitis have residual neurological deficits."
+        },
+        {
+          "src": "S17",
+          "quote": "Acute flaccid myelitis is an uncommon condition in childhood with a high rate of significant long-term morbidity."
+        }
+      ],
+      "value": "Residual deficits"
+    },
+    {
+      "text": "There is no single sensitive and specific test for AFM. Diagnosis depends on a mix of clinical, neuroimaging, and cerebrospinal fluid findings.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is no single sensitive and specific test for AFM, and the diagnosis relies on identification of several important clinical, neuroimaging, and cerebrospinal fluid characteristics."
+        }
+      ],
+      "value": "No single test"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Acute flaccid myelitis can cause profound muscle weakness that may lead to respiratory failure and other critical complications, requiring immediate medical attention.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical presentation of flaccid and often profound muscle weakness (which can invoke respiratory failure and other critical complications) can mimic several other acute neurological illnesses."
+        }
+      ],
+      "sign": "Sudden, severe limb weakness or difficulty breathing"
+    }
+  ],
+  "how": [
+    {
+      "text": "Acute flaccid myelitis is strongly associated with non-polio enterovirus infections. The clinical presentation typically includes a preceding viral prodrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The precise cause and pathophysiologic mechanism of AFM remain undetermined, but AFM is strongly associated with nonpolio enterovirus infections."
+        },
+        {
+          "src": "S5",
+          "quote": "Clinical presentation typically comprises preceding viral prodrome, pleocytosis, spinal cord lesions on T2-weighted magnetic resonance imaging, and acute onset of flaccid weakness/paralysis with hyporeflexia in at least one extremity."
+        }
+      ]
+    },
+    {
+      "text": "Acute flaccid myelitis damages the nerve cells in the front part of the spinal cord. This causes weak, limp paralysis to start quickly.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Acute flaccid myelitis is a disease that affects the anterior horn cells of the spinal cord, leading to rapid onset of flaccid paralysis."
+        }
+      ]
+    },
+    {
+      "text": "This damage results in the acute onset of flaccid weakness or paralysis, typically in the limbs, often accompanied by hyporeflexia.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Clinical presentation typically comprises preceding viral prodrome, pleocytosis, spinal cord lesions on T2-weighted magnetic resonance imaging, and acute onset of flaccid weakness/paralysis with hyporeflexia in at least one extremity."
+        }
+      ]
+    },
+    {
+      "text": "The condition can also involve cranial nerves, leading to cranial neuropathy, and may cause pain before the onset of weakness.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Initial symptoms were pain (n = 7) followed by limb weakness with hypotonia (n = 8)."
+        },
+        {
+          "src": "S14",
+          "quote": "Patients present with asymmetric flaccid weakness of the extremities, with cranial neuropathy and without encephalopathy, and often have residual disability."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "AFM can occur in infancy, childhood, adolescence, and adulthood. It is mainly a condition affecting children.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        },
+        {
+          "src": "S2",
+          "quote": "Acute flaccid myelitis (AFM) is a disabling, polio-like illness mainly affecting children."
+        }
+      ],
+      "age": "Infancy to Adulthood",
+      "title": "Age of Onset"
+    },
+    {
+      "text": "In a retrospective cohort study, the median age of children with AFM was 5 years, ranging from 3 months to 8 years.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Eight children (six females) aged 3 months to 8 years (median age 5 years) met case criteria."
+        }
+      ],
+      "age": "3 months to 8 years",
+      "title": "Median Age in Cohort"
+    },
+    {
+      "text": "In a population-based cohort study in California, the median age of children with AFM was 9 years.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Median age was 9 years."
+        }
+      ],
+      "age": "Median 9 years",
+      "title": "Median Age in California Cohort"
+    }
+  ],
+  "body": [
+    {
+      "text": "The spinal cord is the main site of damage in AFM. Lesions are usually limited to the gray matter, especially the anterior horn cells.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Acute flaccid myelitis is characterized by the combination of acute flaccid paralysis and a spinal cord lesion largely restricted to the gray matter on magnetic resonance imaging."
+        },
+        {
+          "src": "S14",
+          "quote": "Acute flaccid myelitis is a disease that affects the anterior horn cells of the spinal cord, leading to rapid onset of flaccid paralysis."
+        }
+      ],
+      "part": "Spinal Cord",
+      "name": "Gray Matter Lesions"
+    },
+    {
+      "text": "The limbs are commonly affected, presenting with acute, asymmetric flaccid weakness or paralysis, often accompanied by hypotonia.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Patients present with asymmetric flaccid weakness of the extremities, with cranial neuropathy and without encephalopathy, and often have residual disability."
+        },
+        {
+          "src": "S17",
+          "quote": "Initial symptoms were pain (n = 7) followed by limb weakness with hypotonia (n = 8)."
+        }
+      ],
+      "part": "Limbs",
+      "name": "Flaccid Weakness"
+    },
+    {
+      "text": "Cranial nerves can be involved, leading to cranial neuropathy or cranial nerve dysfunction.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Patients present with asymmetric flaccid weakness of the extremities, with cranial neuropathy and without encephalopathy, and often have residual disability."
+        },
+        {
+          "src": "S17",
+          "quote": "Two had cranial nerve dysfunction."
+        }
+      ],
+      "part": "Cranial Nerves",
+      "name": "Cranial Neuropathy"
+    },
+    {
+      "text": "Children with AFM are at high risk of muscle and bone loss. This can lead to low bone mass and pathologic fractures.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Children with AFM have a high likelihood of muscle and bone loss and frequently sustain pathologic fractures."
+        }
+      ],
+      "part": "Muscles and Bones",
+      "name": "Muscle and Bone Loss"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "There is no single sensitive and specific test for AFM. Diagnosis is based on a combination of clinical features, neuroimaging, and cerebrospinal fluid analysis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is no single sensitive and specific test for AFM, and the diagnosis relies on identification of several important clinical, neuroimaging, and cerebrospinal fluid characteristics."
+        }
+      ]
+    },
+    {
+      "text": "Key clinical features include acute onset of flaccid weakness or paralysis, hyporeflexia, and a preceding viral prodrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Clinical presentation typically comprises preceding viral prodrome, pleocytosis, spinal cord lesions on T2-weighted magnetic resonance imaging, and acute onset of flaccid weakness/paralysis with hyporeflexia in at least one extremity."
+        }
+      ]
+    },
+    {
+      "text": "Magnetic resonance imaging (MRI) of the spinal cord can show longitudinally extensive lesions in the gray matter, particularly affecting the anterior cord.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Magnetic resonance imaging of the spinal cord demonstrated grey matter involvement particularly affecting the anterior cord, with longitudinally extensive changes in three children."
+        }
+      ]
+    },
+    {
+      "text": "Cerebrospinal fluid examination can show pleocytosis (an increased number of white blood cells) and raised protein levels.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Cerebrospinal fluid examination showed pleocytosis in six children with raised cerebrospinal fluid protein in five."
+        }
+      ]
+    },
+    {
+      "text": "Nerve conduction studies and electromyography can support the diagnosis by showing features consistent with a motor neuronopathy, such as diminished or absent compound muscle action potentials.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Nerve conduction and electromyography findings were consistent with a motor neuronopathy."
+        },
+        {
+          "src": "S20",
+          "quote": "the findings indicated that 64% of paralytic limbs during the acute stage (≤14 d after onset) showed diminished or absent compound muscle action potentials (cmaps)"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "AFM can be mistaken for Guillain-Barré syndrome and acute transverse myelitis. It is a condition that mimics several other acute neurological illnesses.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "This review presents the current knowledge on acute flaccid myelitis with respect to the clinical presentation and its differential diagnosis with Guillain-Barré syndrome and acute transverse myelitis."
+        },
+        {
+          "src": "S2",
+          "quote": "The clinical presentation of flaccid and often profound muscle weakness (which can invoke respiratory failure and other critical complications) can mimic several other acute neurological illnesses."
+        }
+      ],
+      "name": "Guillain-Barré syndrome and acute transverse myelitis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Intravenous immunoglobulin (IVIG) has been used to manage AFM, hoping to boost humoral immunity. However, it has generally not shown significant benefit in preventing residual deficits.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our current practice at the Children's Hospital of Philadelphia is to initiate therapy with intravenous immunoglobulin (IVIG) upon recognition of acute flaccid myelitis in hopes of boosting humoral immunity, and to provide an emphasis on rehabilitation services, including physical and occupational therapy."
+        },
+        {
+          "src": "S3",
+          "quote": "Despite therapy with intravenous immunoglobulin, corticosteroids, or plasma exchange, nine of 10 (90%) children had motor deficits at follow-up."
+        }
+      ],
+      "name": "Intravenous immunoglobulin (IVIG)",
+      "use": "Acute phase management",
+      "watch": "Generally without benefit in preventing residual deficits",
+      "standing": "In use"
+    },
+    {
+      "text": "Steroid medicines have been tried for AFM, but they have usually not clearly helped to stop lasting weakness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite therapy with intravenous immunoglobulin, corticosteroids, or plasma exchange, nine of 10 (90%) children had motor deficits at follow-up."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Acute phase management",
+      "watch": "Generally without benefit in preventing residual deficits",
+      "standing": "In use"
+    },
+    {
+      "text": "Plasma exchange has been tried for AFM, but it has usually not clearly helped to stop lasting weakness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite therapy with intravenous immunoglobulin, corticosteroids, or plasma exchange, nine of 10 (90%) children had motor deficits at follow-up."
+        }
+      ],
+      "name": "Plasma exchange",
+      "use": "Acute phase management",
+      "watch": "Generally without benefit in preventing residual deficits",
+      "standing": "In use"
+    },
+    {
+      "text": "Supportive care and physical therapy are the base of a team approach to managing AFM. Planned, full rehabilitation can bring clear nerve and function improvements, even if it starts long after the paralysis began.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Supportive care and physical therapy are the foundation of a multidisciplinary approach to managing AFM."
+        },
+        {
+          "src": "S18",
+          "quote": "Children with flaccid paralysis due to AFM undergoing structured, comprehensive rehabilitation interventions, even when these are initiated long after paralysis onset, can make significant neurologic and functional gains."
+        }
+      ],
+      "name": "Rehabilitation (Physical and Occupational Therapy)",
+      "use": "Long-term management and functional recovery",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Nerve transfer surgery is a useful way to bring back strength for people with AFM who have lasting, severe weakness. Results after surgery in people with full paralysis are better than what usually happens without treatment.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Nerve transfer surgery is an effective strategy to restore strength for patients with AFM with persistent, severe motor deficits."
+        },
+        {
+          "src": "S21",
+          "quote": "Postoperative outcomes in patients with complete paralysis are better than the natural history of disease."
+        }
+      ],
+      "name": "Nerve Transfer Surgery",
+      "use": "Persistent, severe motor deficits",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern of acute flaccid myelitis is not applicable.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "After the first severe stage of AFM, patients usually have major lasting disability and special long-term rehabilitation needs. Getting function back and preventing other health problems are the main goals for treatment in this group.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Following the acute phase of AFM, patients typically have substantial residual disability and unique long-term rehabilitation needs."
+        },
+        {
+          "src": "S18",
+          "quote": "Recovery of function and prevention of comorbidities are the main therapeutic targets for interventions in this population."
+        }
+      ],
+      "title": "Long-term Rehabilitation"
+    },
+    {
+      "text": "Children with AFM are very likely to lose muscle and bone, and often get abnormal fractures. Bone health should be watched closely, and steps should be taken to keep bone mass and build up muscle mass.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Children with AFM have a high likelihood of muscle and bone loss and frequently sustain pathologic fractures."
+        },
+        {
+          "src": "S22",
+          "quote": "Bone health in children with AFM should be carefully monitored, and efforts should be made to preserve bone mass and maximize muscle mass."
+        }
+      ],
+      "title": "Bone Health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is enterovirus D68 the definitive cause of AFM?",
+      "a": {
+        "text": "Some sources say the link between enterovirus D68 and AFM is likely causal. They point to epidemiological and biological evidence, and say the Bradford Hill criteria are mostly met. More research is needed on dose-response.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "While more research is needed on dose-response relationship, application of the Bradford Hill criteria supported a causal relationship between EV-D68 and AFM."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say the causal link is not proven. The virus has not been isolated directly from affected tissues, and it is rarely found in cerebrospinal fluid.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "The identification of enterovirus D68 in respiratory specimens from cases of acute flaccid myelitis worldwide further supports an association, yet the absence of direct virus isolation from affected tissues, infrequent detection in cerebrospinal fluid, and the absence, until recently, of an animal model has left the causal nature of the relationship unproven."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the long-term prognosis for children with AFM?",
+      "a": {
+        "text": "One population-based cohort study found that 11 of 27 patients achieved full recovery at 12 months, while several had significant deficits.",
+        "evidence": [
+          {
+            "src": "S19",
+            "quote": "Among the 27 patients with 12-month follow-up, most demonstrated some improvement, 11 (41.0%) had full recovery, but several had significant deficits with one death reported after the study period."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies report a high rate of significant long-term morbidity and a high likelihood of muscle and bone loss.",
+        "evidence": [
+          {
+            "src": "S17",
+            "quote": "Acute flaccid myelitis is an uncommon condition in childhood with a high rate of significant long-term morbidity."
+          },
+          {
+            "src": "S22",
+            "quote": "Children with AFM have a high likelihood of muscle and bone loss and frequently sustain pathologic fractures."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Are there effective medical treatments for AFM?",
+      "a": {
+        "text": "Some sources say patients have been treated with classic transverse myelitis treatments. In general, these have not helped, though some have noted anecdotal improvement in individual patients.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Patients have been managed with classic treatments for transverse myelitis, but in general without benefit, although some colleagues have noted anecdotal improvement in individual patients."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say there is no agreed treatment for AFM. Supportive care and rehabilitation are the foundation of management.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Despite increased awareness of AFM following initiation of U.S. surveillance in 2014, no treatment consensus exists."
+          },
+          {
+            "src": "S5",
+            "quote": "Supportive care and physical therapy are the foundation of a multidisciplinary approach to managing AFM."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis of acute flaccid myelitis?",
+        "How is the condition being monitored in the acute phase?",
+        "What are the main risks of the condition in the short term?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What is the role of rehabilitation in managing the condition?",
+        "Are there any specific therapies that have been shown to be effective for this child?",
+        "What should we watch for in terms of complications?"
+      ]
+    },
+    {
+      "when": "Long-term follow-up",
+      "qs": [
+        "How will the child's bone health be monitored?",
+        "What are the long-term goals for the child's functional recovery?",
+        "When should we consider further interventions, such as nerve transfer surgery?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause and body process behind AFM are still unknown, but AFM is strongly linked to non-polio enterovirus infections.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The precise cause and pathophysiologic mechanism of AFM remain undetermined, but AFM is strongly associated with nonpolio enterovirus infections."
+        }
+      ]
+    },
+    {
+      "text": "The cause-and-effect link between EV-D68 and AFM is not yet widely accepted, unlike for poliovirus and EV-A71, the latter of which is common in the US. More research is needed on dose-response, though the Bradford Hill criteria supported a causal link between EV-D68 and AFM.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The causal relationship between EV-D68 is still not widely accepted as it is for poliovirus and EV-A71, the latter of which is endemic in the US."
+        },
+        {
+          "src": "S10",
+          "quote": "While more research is needed on dose-response relationship, application of the Bradford Hill criteria supported a causal relationship between EV-D68 and AFM."
+        }
+      ]
+    },
+    {
+      "text": "Outside these clusters, in countries where polio is not common, this polio-like illness is rare in children and its natural course is not well understood.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Outside these clusters, in countries where polio is not endemic, this poliomyelitic-like illness is rare in childhood and its natural history is not well defined."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,635 @@
+{
+  "orpha": "1851",
+  "slug": "multicystic-dysplastic-kidney",
+  "name": "Multicystic dysplastic kidney",
+  "synonyms": [
+    "MCDK",
+    "Multicystic renal dysplasia"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1851",
+      "url": "https://www.orpha.net/en/disease/detail/1851",
+      "kind": "orphanet"
+    },
+    "S6": {
+      "label": "Sarhan 2014: Multicystic dysplastic kidney: Impact of imaging modality selection on the initial management and prognosis",
+      "url": "https://doi.org/10.1016/j.jpurol.2014.03.004",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Rizzo 1987: Prenatal diagnosis and obstetrical management of multicystic dysplastic kidney disease",
+      "url": "https://doi.org/10.1002/pd.1970070207",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Chang 2018: Evidence-based treatment of multicystic dysplastic kidney: a systematic review",
+      "url": "https://doi.org/10.1016/j.jpurol.2018.09.018",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Meyers 2020: Imaging of fetal cystic kidney disease: multicystic dysplastic kidney versus renal cystic dysplasia",
+      "url": "https://doi.org/10.1007/s00247-020-04755-5",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Pettit 2021: Neonatal multicystic dysplastic kidney with mass effect: A systematic review",
+      "url": "https://doi.org/10.1016/j.jpurol.2021.09.003",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Kuragama 2026: Fetal Multicystic Dysplastic Kidney and Its Effect on Post-natal Quality of Life: A Literature Review",
+      "url": "https://doi.org/10.7759/cureus.110488",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Belk 2002: A family study and the natural history of prenatally detected unilateral multicystic dysplastic kidney",
+      "url": "https://doi.org/10.1016/s0022-5347(01)69120-1",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Kis 2002: [Multicystic dysplastic kidney: natural history of the affected and the contralateral kidney compared to the normal and solitary kidney]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11816374/",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "NCT06728228: Amnioinfusion for Fetal Renal Failure",
+      "url": "https://clinicaltrials.gov/study/NCT06728228",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Multicystic dysplastic kidney is a birth defect where one or both kidneys form as a cluster of cysts instead of working tissue. Most children have one affected kidney, which often shrinks on its own while the other kidney takes over.",
+    "evidence": [
+      {
+        "src": "S15",
+        "quote": "Multicystic dysplastic kidney (MCDK) is a congenital renal malformation defined by a nonfunctional kidney consisting of numerous cysts and dysplastic parenchyma. MCDK most commonly affects one kidney that follows a benign course with spontaneous involution and compensatory hypertrophy of the contralateral kidney."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Multicystic dysplastic kidney is a congenital renal disorder where the kidney develops as a nonfunctional mass of cysts and abnormal tissue. It is usually found during routine pregnancy scans. Most cases involve only one kidney and follow a benign course, with the affected kidney often shrinking over time and the other kidney growing larger to compensate.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Multicystic dysplastic kidney (MCDK) is a congenital renal disorder characterized by a nonfunctional, lobulated kidney with noncommunicating cysts and abnormal parenchymal tissue."
+        },
+        {
+          "src": "S15",
+          "quote": "MCDK most commonly affects one kidney that follows a benign course with spontaneous involution and compensatory hypertrophy of the contralateral kidney."
+        },
+        {
+          "src": "S15",
+          "quote": "Detection of MCDK is incidental and occurs during routine prenatal ultrasonography, facilitating effective and timely decision-making and parental counselling."
+        }
+      ]
+    },
+    {
+      "text": "When both kidneys are affected, the condition is much more serious and carries a worse prognosis. This form is rare. Experimental treatments such as dialysis or a kidney transplant after birth have been explored.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Alternatively, bilateral involvement is seen in 1 in 10,000 MCDK cases, with a male preponderance. Bilateral MCDK may cause fetal renal failure (FRF) and carries a worse prognosis."
+        },
+        {
+          "src": "S15",
+          "quote": "Bilateral MCDK shows high rates of morbidity and mortality due to FRF, and hence, emerging experimental interventions such as serial amnioinfusions followed by neonatal dialysis and renal transplantation have been explored in recent studies."
+        }
+      ]
+    },
+    {
+      "text": "For a single affected kidney, the standard approach is careful monitoring rather than surgery. Doctors use ultrasound to watch the affected kidney and check that the other kidney is growing properly. Blood pressure is checked regularly, and blood or urine tests may be done to see how well the kidneys are working. Surgery is usually only considered if the affected kidney is causing problems or if there are other abnormalities that need fixing.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Current guidelines favor conservative management for simple unilateral cases, prioritizing periodic blood pressure monitoring, renal function assessment, and surveillance for rare complications; these include hypertension, urinary tract infections, and malignancy."
+        },
+        {
+          "src": "S15",
+          "quote": "It is recommended to solely use ultrasound surveillance and avoid renal scintigraphy studies."
+        },
+        {
+          "src": "S15",
+          "quote": "Lack of involution, development of complications, or lack of contralateral kidney compensatory hypertrophy may warrant more extensive intervention, such as nephrectomy."
+        }
+      ]
+    },
+    {
+      "text": "Some children have other problems with their urinary system alongside the affected kidney, such as urine flowing backwards from the bladder into the kidney. This is called vesicoureteral reflux. In many cases, this reflux improves on its own. Genetic testing may be recommended if both kidneys are affected or if there are other problems found on scans.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Complex MCDK is the co-occurrence of MCDK with additional genitourinary abnormalities, seen in 30-50% of cases. The most common abnormality is vesicoureteral reflux (VUR) in the contralateral kidney, seen in 16-21% of cases."
+        },
+        {
+          "src": "S15",
+          "quote": "Across 37 studies evaluating 303 patients, Erlich et al. found that 68% of VURs spontaneously downgraded to Grade I VUR, and ureteral re-implantation was performed in 14% of cases; CKD was noted in two cases."
+        },
+        {
+          "src": "S15",
+          "quote": "Current guidelines recommend genetic testing in cases of bilateral MCDK and in unilateral cases associated with extrarenal anomalies."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 in 10,000"
+    },
+    {
+      "text": "How often the affected kidney shrinks on its own",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The tertiary outcome measure established that 53.3% (1502/2820) had evidence of involution of the dysplastic kidney."
+        }
+      ],
+      "value": "About half"
+    },
+    {
+      "text": "Risk of high blood pressure",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The primary outcome measure revealed a 3.2% (27/838) risk of developing hypertension associated with an MCDK."
+        }
+      ],
+      "value": "3.2%"
+    },
+    {
+      "text": "Risk of cancer",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The secondary outcome measure noted a 0.07% malignancy risk (2/2820)."
+        }
+      ],
+      "value": "0.07%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During early pregnancy, a problem occurs in how the kidney tissue develops, leading to abnormal development.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "MCDK is thought to occur due to disruptions during renal embryogenesis, resulting in abnormal development and interactions between the ureteric bud and renal mesenchyme."
+        }
+      ]
+    },
+    {
+      "text": "The affected kidney does not work. If only one kidney is affected, the other one usually grows larger to do the job of both.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "MCDK most commonly affects one kidney that follows a benign course with spontaneous involution and compensatory hypertrophy of the contralateral kidney."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often found by chance during a routine pregnancy scan. After birth, scans are used to confirm the diagnosis and check the other kidney.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Detection of MCDK is incidental and occurs during routine prenatal ultrasonography, facilitating effective and timely decision-making and parental counselling."
+        },
+        {
+          "src": "S15",
+          "quote": "Postnatal imaging is required to confirm the diagnosis and assess contralateral kidney function."
+        }
+      ]
+    },
+    {
+      "text": "Doctors keep an eye on the child's blood pressure and kidney function.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Current guidelines favor conservative management for simple unilateral cases, prioritizing periodic blood pressure monitoring, renal function assessment, and surveillance for rare complications; these include hypertension, urinary tract infections, and malignancy."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the womb, the condition is usually found on a routine scan.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The main diagnostic method is renal and bladder ultrasound (RBUS) as it can detect renal lesions during routine prenatal imaging around 20 weeks of gestation."
+        }
+      ],
+      "age": "Pregnancy",
+      "title": "In the womb"
+    },
+    {
+      "text": "At birth, the baby may have a large tummy if the affected kidney is big.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "MCDK affects 1 in 1,000-4,000 live births and is one of the most common causes of abdominal masses in newborns."
+        }
+      ],
+      "age": "Newborn",
+      "title": "At birth"
+    },
+    {
+      "text": "The affected kidney may shrink over time, with 10% shrinking by one year and 35% by two years.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The rate of involution is 10% by one year, 35% by two years, 38-47% by five years, and 60% at 10-15 years of age."
+        }
+      ],
+      "age": "Infancy and early childhood",
+      "title": "First few years"
+    },
+    {
+      "text": "As the child grows older, the focus is on making sure the single working kidney stays healthy. This means checking blood pressure and doing urine tests to look for any signs of strain on the kidney.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Life-long BP monitoring via ambulatory BP and urinalysis for microalbuminuria every five years is suggested."
+        }
+      ],
+      "age": "Older childhood and beyond",
+      "title": "Growing up"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main part of the body affected is the kidney. The affected kidney is made of cysts and does not work.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Multicystic dysplastic kidney (MCDK) is a congenital renal malformation defined by a nonfunctional kidney consisting of numerous cysts and dysplastic parenchyma."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Sometimes the problem can affect the tubes that carry urine from the kidneys to the bladder, causing urine to flow backwards. This is called vesicoureteral reflux.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The most common abnormality is vesicoureteral reflux (VUR) in the contralateral kidney, seen in 16-21% of cases."
+        }
+      ],
+      "part": "Urinary tract",
+      "name": "Urinary tract"
+    },
+    {
+      "text": "If both kidneys are affected, the baby may not make enough fluid in the womb. This can lead to problems with the lungs and other parts of the body.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Bilateral MCDK may cause fetal renal failure (FRF) and carries a worse prognosis."
+        },
+        {
+          "src": "S28",
+          "quote": "Low amniotic fluid can affect lung development and may lead to serious health issues for the fetus."
+        }
+      ],
+      "part": "Whole body (if both kidneys affected)",
+      "name": "Whole body"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Ultrasound scans are used to watch the affected kidney and check the other one. The exact timing can vary, but scans are often done in the first few years and then less often.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Faruque and colleagues recommend performing surveillance on an annual basis, while Briggs and colleagues recommend ultrasound at specific intervals, i.e., birth, six months, and two, five, 10, and 15 years."
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Ultrasound",
+      "who": "Children with MCDK",
+      "start": "Birth",
+      "repeat": "Annual, or at specific intervals such as birth, six months, and two, five, 10, and 15 years"
+    },
+    {
+      "text": "Blood pressure should be checked regularly to make sure it is not too high.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Current guidelines favor conservative management for simple unilateral cases, prioritizing periodic blood pressure monitoring, renal function assessment, and surveillance for rare complications; these include hypertension, urinary tract infections, and malignancy."
+        }
+      ],
+      "organ": "Blood pressure",
+      "test": "Blood pressure check",
+      "who": "Children with MCDK",
+      "start": "",
+      "repeat": "Periodic"
+    },
+    {
+      "text": "Blood and urine tests may be done to check how well the kidneys are working.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Alamir et al. highlight the importance of performing a complete check-up consisting of blood pressure monitoring, abdominal examination, and review of renal laboratory studies such as eGFR, creatinine, and urinalysis."
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Blood and urine tests",
+      "who": "Children with MCDK",
+      "start": "",
+      "repeat": "As part of a complete check-up"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition is usually found by chance during a routine pregnancy scan.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Detection of MCDK is incidental and occurs during routine prenatal ultrasonography, facilitating effective and timely decision-making and parental counselling."
+        }
+      ]
+    },
+    {
+      "text": "After the baby is born, more scans are done to confirm the diagnosis and check the other kidney. A special scan called a DMSA scan can be more accurate than an ultrasound.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Postnatal imaging is required to confirm the diagnosis and assess contralateral kidney function."
+        },
+        {
+          "src": "S6",
+          "quote": "Postnatal RBUS and DMSA scans established the diagnosis of MCDK in 92% and 98% of patients, respectively."
+        }
+      ]
+    },
+    {
+      "text": "It can sometimes be hard to tell MCDK apart from other conditions where the urine is blocked.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "However, differentiation from obstructive uropathy may be difficult, and we made a total of five erroneous diagnoses."
+        }
+      ]
+    },
+    {
+      "text": "If both kidneys are affected or if there are other problems found, genetic testing may be recommended.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Current guidelines recommend genetic testing in cases of bilateral MCDK and in unilateral cases associated with extrarenal anomalies."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "MCDK can be mistaken for a condition where the urine is blocked from leaving the kidney. This is called obstructive uropathy.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "However, differentiation from obstructive uropathy may be difficult, and we made a total of five erroneous diagnoses."
+        }
+      ],
+      "name": "Obstructive uropathy"
+    },
+    {
+      "text": "Other conditions can also cause cysts in the kidney. It is important to get the right diagnosis so the child gets the right care and the family gets the right information.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Although renal cystic dysplasia in infants shares many similarities with multicystic dysplastic kidney (MCDK), it is important to distinguish MCDK from other etiologies that would lead to renal cysts, to ensure proper patient diagnosis and appropriate counseling regarding risks and to guide clinical management."
+        }
+      ],
+      "name": "Other cystic kidney diseases"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "For most children with one affected kidney, the main treatment is careful watching. This means regular check-ups to make sure the other kidney is working well.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Current guidelines favor conservative management for simple unilateral cases, prioritizing periodic blood pressure monitoring, renal function assessment, and surveillance for rare complications; these include hypertension, urinary tract infections, and malignancy."
+        }
+      ],
+      "name": "Conservative management (watching and waiting)",
+      "use": "For most children with one affected kidney",
+      "watch": "Requires regular check-ups",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to remove the affected kidney is not the usual first step. It may be considered if the kidney does not shrink, if complications develop, if the other kidney is not growing as expected, or if the large kidney is pressing on other parts of the body.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Lack of involution, development of complications, or lack of contralateral kidney compensatory hypertrophy may warrant more extensive intervention, such as nephrectomy."
+        },
+        {
+          "src": "S12",
+          "quote": "Large neonatal MCDK is typically managed conservatively, however it can be complicated by external compression due to mass effect. In this scenario, nephrectomy is a reasonable and definitive treatment."
+        }
+      ],
+      "name": "Nephrectomy (removal of the affected kidney)",
+      "use": "If the kidney is causing problems or there are other abnormalities",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In children with MCDK who also have urine flowing backwards into the kidney, many cases improve on their own. In some cases, a small operation may be needed to fix the problem.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Across 37 studies evaluating 303 patients, Erlich et al. found that 68% of VURs spontaneously downgraded to Grade I VUR, and ureteral re-implantation was performed in 14% of cases; CKD was noted in two cases."
+        }
+      ],
+      "name": "Treatment for vesicoureteral reflux",
+      "use": "If urine is flowing backwards into the kidney",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For the rare cases where both kidneys are affected, there are new treatments being studied. These include adding fluid to the womb during pregnancy and giving the baby dialysis after birth, with a view to a kidney transplant later.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Bilateral MCDK shows high rates of morbidity and mortality due to FRF, and hence, emerging experimental interventions such as serial amnioinfusions followed by neonatal dialysis and renal transplantation have been explored in recent studies."
+        },
+        {
+          "src": "S28",
+          "quote": "The goal of this clinical trial is to learn if serial amnioinfusions can improve the chances of survival for fetuses with severe kidney problems that cause low amniotic fluid (anhydramnios)."
+        }
+      ],
+      "name": "Amnioinfusion and dialysis",
+      "use": "For rare cases where both kidneys are affected",
+      "watch": "These treatments are still being studied and are not yet standard",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Most cases of MCDK happen by chance and are not passed down in families. However, in a small number of families, it can run in the family.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Multicystic dysplastic kidney can be familial but is most commonly a sporadic anomaly."
+        },
+        {
+          "src": "S17",
+          "quote": "The third family included 3 individuals with multicystic dysplastic kidney and 1 with renal agenesis thought to have resulted from involution of multicystic dysplastic kidney. This family is consistent with autosomal dominant inheritance with variable expressivity and reduced penetrance."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "If a genetic cause is found, the chance of it happening again in the family can be estimated. This is usually between 10% and 25%.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "According to Gimpel et al., identification of a molecular level etiology facilitates genetic counselling and supports shared decision making regarding prenatal and postnatal management, as well as risk of recurrence in future pregnancies, estimated at 10-25%."
+        }
+      ],
+      "q": "What are the chances of it happening again?"
+    },
+    {
+      "text": "Doctors do not usually recommend testing parents or siblings for MCDK.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Formal screening of relatives is not recommended."
+        }
+      ],
+      "q": "Should other family members be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with one working kidney need to be careful about their health as they grow up. This means keeping a healthy weight, eating a balanced diet, and avoiding certain medicines.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Renoprotective strategies require lifelong adherence. One of them is exercise, which carries a small risk of renal injury but reduces glomerular hyperfiltration. Dietary modifications, avoidance of obesity, nonsteroidal anti-inflammatory drugs, and tobacco also reduce hypertension risk."
+        }
+      ],
+      "title": "Staying healthy"
+    },
+    {
+      "text": "Having a child with MCDK can be worrying for parents, as management has significant psychosocial implications.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "MCDK management has significant psychosocial, ethical, and economic implications for affected families."
+        }
+      ],
+      "title": "Emotional support"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How often should scans be done?",
+      "a": {
+        "text": "Some experts recommend checking the child once a year.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "Faruque and colleagues recommend performing surveillance on an annual basis"
+          }
+        ]
+      },
+      "b": {
+        "text": "Other experts suggest doing scans at specific times, such as at birth, six months, and then at two, five, ten, and fifteen years.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "Briggs and colleagues recommend ultrasound at specific intervals, i.e., birth, six months, and two, five, 10, and 15 years."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Is surgery ever needed?",
+      "a": {
+        "text": "Some older studies suggested that surgery might be needed if the kidney did not shrink by a certain age.",
+        "evidence": [
+          {
+            "src": "S26",
+            "quote": "Surgery remains an option for patients who have no involution at the time of about 1 year of age."
+          }
+        ]
+      },
+      "b": {
+        "text": "More recent guidelines say that surgery is not needed routinely and is only indicated for complex cases.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "Now, surgical intervention is indicated solely for complex cases of MCDK."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "Is my child's other kidney working well?",
+        "What are the chances of the affected kidney shrinking on its own?",
+        "What signs should we watch for at home?"
+      ]
+    },
+    {
+      "when": "During follow-up",
+      "qs": [
+        "How often do we need to come back for scans?",
+        "What does my child's blood pressure result mean?",
+        "Are there any activities my child should avoid?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "Will my child need any special care as they get older?",
+        "What should we tell the school or their GP?",
+        "Is there a support group for families in our area?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Some doctors look at the size of the kidney to try and predict what will happen.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Some authors rely on the cranio-caudal size of the lesion, emphasizing that lesions larger than 50 mm tend not to involute; the greatest rates of involution occur in the first 30 months of life."
+        }
+      ]
+    },
+    {
+      "text": "The long-term effects of the treatments are not yet known.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The RAFT trial reports an uncertain long-term benefit, contrasting with smaller successful case series, raising ethical and psychosocial considerations."
+        }
+      ]
+    },
+    {
+      "text": "Different hospitals have different rules for how often monitoring is needed.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Local practices differ over monitoring intervals."
+        }
+      ]
+    }
+  ]
+}

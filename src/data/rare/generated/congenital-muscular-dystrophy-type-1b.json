@@ -1,0 +1,283 @@
+{
+  "orpha": "98893",
+  "slug": "congenital-muscular-dystrophy-type-1b",
+  "name": "Congenital muscular dystrophy type 1B",
+  "synonyms": [
+    "CMD1B",
+    "MDC1B"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:98893",
+      "url": "https://www.orpha.net/en/disease/detail/98893",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kang 2015: Evidence-based guideline summary: evaluation, diagnosis, and management of congenital muscular dystrophy: Report of the Guideline Development Subcommittee of the American Academy of Neurology and the Practice Issues Review Panel of the American Association of Neuromuscular & Electrodiagnostic Medicine",
+      "url": "https://doi.org/10.1212/wnl.0000000000001416",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Falsaperla 2016: Congenital muscular dystrophy: from muscle to brain",
+      "url": "https://doi.org/10.1186/s13052-016-0289-9",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Congenital muscular dystrophy type 1B is an inherited muscle-weakening condition that starts in infancy or at birth. It is associated with a deficiency of a protein called alpha-dystroglycan and can cause early respiratory failure.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Congenital muscular dystrophy type 1B. ORPHA:98893. Also called: CMD1B; MDC1B.\nAge of onset: Infancy, Neonatal.\nInheritance: Autosomal recessive.\nHow common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+      },
+      {
+        "src": "S8",
+        "quote": "CMD with partial merosin deficiency (MCD1B) This form manifests with variable deficiency of the glycosylated aDG epitope and secondary laminin alpha 2 deficiency. The muscle involvement manifests with proximal limb girdle weakness, muscle hypertrophy, particularly in the calf, and early respiratory failure."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital muscular dystrophy type 1B (CMD1B) is an autosomal recessive disorder that causes muscle weakness from infancy or the neonatal period. It is classified as a dystroglycanopathy, meaning it results from a deficiency of the glycosylated alpha-dystroglycan epitope.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "congenital muscular dystrophy type 1b. orpha:98893. also called: cmd1b; mdc1b. age of onset: infancy, neonatal. inheritance: autosomal recessive. how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S8",
+          "quote": "CMD with partial merosin deficiency (MCD1B) This form manifests with variable deficiency of the glycosylated aDG epitope and secondary laminin alpha 2 deficiency. The muscle involvement manifests with proximal limb girdle weakness, muscle hypertrophy, particularly in the calf, and early respiratory failure."
+        }
+      ]
+    },
+    {
+      "text": "The clinical presentation of CMD1B is characterized by proximal limb girdle weakness and muscle hypertrophy, particularly in the calves. A significant clinical feature is the early onset of respiratory failure.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "CMD with partial merosin deficiency (MCD1B) This form manifests with variable deficiency of the glycosylated aDG epitope and secondary laminin alpha 2 deficiency. The muscle involvement manifests with proximal limb girdle weakness, muscle hypertrophy, particularly in the calf, and early respiratory failure."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is typically confirmed through a combination of clinical assessment, muscle biopsy showing dystrophic changes, and genetic testing. Because the condition is part of a spectrum of dystroglycanopathies, genetic testing is crucial to distinguish CMD1B from other similar conditions such as Fukuyama congenital muscular dystrophy or Muscle-Eye-Brain disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Accurate assessment of clinical presentations and genetic data will help in identifying the correct subtype-specific diagnosis in many cases."
+        },
+        {
+          "src": "S8",
+          "quote": "The muscle biopsy, together with specific molecular/genetic examinations, remains the gold standard for the diagnosis of specific CMDs and similar conditions."
+        }
+      ]
+    },
+    {
+      "text": "Management is currently supportive, focusing on multidisciplinary care. There is no specific pharmacological treatment for CMD1B.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Multidisciplinary care by experienced teams is important for diagnosing and promoting the health of children with CMD."
+        },
+        {
+          "src": "S8",
+          "quote": "There is no pharmacological treatment for the CMDs. However, physiotherapic treatment is advisable to prevent joints deformity, muscles retractions, and scoliosis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or Neonatal"
+    },
+    {
+      "text": "Global prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "Key clinical feature",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The muscle involvement manifests with proximal limb girdle weakness, muscle hypertrophy, particularly in the calf, and early respiratory failure."
+        }
+      ],
+      "value": "Calf hypertrophy and respiratory failure"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "CMD1B manifests with a variable deficiency of the glycosylated alpha-dystroglycan epitope.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "CMD with partial merosin deficiency (MCD1B) This form manifests with variable deficiency of the glycosylated aDG epitope and secondary laminin alpha 2 deficiency."
+        }
+      ]
+    },
+    {
+      "text": "Muscle biopsies in patients with CMD1B exhibit the characteristic pattern of dystrophic lesions.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Muscle biopsies in patients with CMDs show considerable variability but always exhibit the characteristic pattern of dystrophic lesions: histologic variability may be linked to the different stage of the disorder or reflect the severity of the disease or both."
+        }
+      ]
+    },
+    {
+      "text": "As the muscles weaken, particularly in the limbs and chest, symptoms such as difficulty moving and breathing problems develop.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The muscle involvement manifests with proximal limb girdle weakness, muscle hypertrophy, particularly in the calf, and early respiratory failure."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The age of onset for CMD1B is infancy or the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "age of onset: infancy, neonatal."
+        }
+      ],
+      "age": "Neonatal to Infancy",
+      "title": "Early Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The primary effect is on the skeletal muscles, causing weakness, particularly in the proximal limb girdle muscles, and hypertrophy of the calves.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "CMD with partial merosin deficiency (MCD1B) This form manifests with variable deficiency of the glycosylated aDG epitope and secondary laminin alpha 2 deficiency. The muscle involvement manifests with proximal limb girdle weakness, muscle hypertrophy, particularly in the calf, and early respiratory failure."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Skeletal Muscle"
+    },
+    {
+      "text": "The muscle involvement in CMD1B can lead to early respiratory failure.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "CMD with partial merosin deficiency (MCD1B) This form manifests with variable deficiency of the glycosylated aDG epitope and secondary laminin alpha 2 deficiency. The muscle involvement manifests with proximal limb girdle weakness, muscle hypertrophy, particularly in the calf, and early respiratory failure."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Respiratory System"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors use a mix of physical signs, muscle samples, and gene tests to find the cause. Taking a muscle sample and doing specific gene tests is still the best way to diagnose these specific muscle diseases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Accurate assessment of clinical presentations and genetic data will help in identifying the correct subtype-specific diagnosis in many cases."
+        },
+        {
+          "src": "S8",
+          "quote": "The muscle biopsy, together with specific molecular/genetic examinations, remains the gold standard for the diagnosis of specific CMDs and similar conditions."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "There is no specific pharmacological treatment for CMD1B. Management is supportive and focuses on physiotherapy to prevent joint deformities and scoliosis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "There is no pharmacological treatment for the CMDs. However, physiotherapic treatment is advisable to prevent joints deformity, muscles retractions, and scoliosis."
+        }
+      ],
+      "name": "Supportive Care",
+      "use": "To manage symptoms and prevent complications",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "CMD1B is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific genetic tests are needed to confirm CMD1B?",
+        "How will we monitor my child's respiratory function?",
+        "What are the signs of respiratory distress we should watch for at home?"
+      ]
+    },
+    {
+      "when": "Management",
+      "qs": [
+        "What physiotherapy exercises are recommended to maintain muscle strength?",
+        "How often should we have check-ups for heart and lung health?",
+        "What nutritional support is needed to ensure my child is getting enough energy?"
+      ]
+    },
+    {
+      "when": "Family Planning",
+      "qs": [
+        "What is the chance of having another child with CMD1B?",
+        "Can my other children be tested to see if they are carriers?",
+        "What genetic counseling options are available for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We need more studies to learn more about this group of muscle diseases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "More research is needed to fill gaps in knowledge regarding this category of muscular dystrophies."
+        }
+      ]
+    }
+  ]
+}

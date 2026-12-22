@@ -1,0 +1,538 @@
+{
+  "orpha": "34515",
+  "slug": "fkrp-related-limb-girdle-muscular-dystrophy-r9",
+  "name": "FKRP-related limb-girdle muscular dystrophy R9",
+  "synonyms": [
+    "Autosomal recessive limb-girdle muscular dystrophy type 2I",
+    "FKRP-related LGMD R9",
+    "LGMD due to FKRP deficiency",
+    "LGMD type 2I",
+    "LGMD2I",
+    "Limb-girdle muscular dystrophy due to FKRP deficiency",
+    "Limb-girdle muscular dystrophy type 2I"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:34515",
+      "url": "https://www.orpha.net/en/disease/detail/34515",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Villar 2020: [Limb-Girdle Muscular Dystrophy type R9 linked to the FKRP gene: state of the art and therapeutic perspectives]",
+      "url": "https://doi.org/10.1051/medsci/2020239",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Jensen 2023: Epidemiology and natural history in 101 subjects with FKRP-related limb-girdle muscular dystrophy R9. The Norwegian LGMDR9 cohort study (2020)",
+      "url": "https://doi.org/10.1016/j.nmd.2022.11.005",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Jensen 2024: Health-Related Quality of Life in FKRP-Related Limb-Girdle Muscular Dystrophy R9",
+      "url": "https://doi.org/10.3233/jnd-221629",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Jensen 2024: Insomnia and sleep-disordered breathing in FKRP-related limb-girdle muscular dystrophy R9. The Norwegian LGMDR9 cohort study (2020)",
+      "url": "https://doi.org/10.1007/s00415-023-11978-7",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Murphy 2020: Global FKRP Registry: observations in more than 300 patients with Limb Girdle Muscular Dystrophy R9",
+      "url": "https://doi.org/10.1002/acn3.51042",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Leung 2020: Longitudinal functional and imaging outcome measures in FKRP limb-girdle muscular dystrophy",
+      "url": "https://doi.org/10.1186/s12883-020-01774-5",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "NCT05230459: A Study to Evaluate the Safety of AB-1003 (Previously LION-101) in Subjects With Genetic Confirmation of LGMD2I/R9 (Part1)",
+      "url": "https://clinicaltrials.gov/study/NCT05230459",
+      "kind": "trial"
+    },
+    "S14": {
+      "label": "FDA label: WELGEMDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=50260739-5e9d-4a53-b245-6ca348d49fbf",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "FKRP-related limb-girdle muscular dystrophy R9 is an inherited muscle-weakening condition. It mainly affects the muscles around the hips and shoulders, and can also affect the heart and breathing muscles.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "LGMD-R9 is characterized by a proximal girdle deficit predominantly in the lower limbs to start with, with respiratory and cardiac damage that may affect the vital prognosis."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "FKRP-related limb-girdle muscular dystrophy R9 (LGMDR9) is a muscle disease caused by changes in the FKRP gene. The gene makes a protein called fukutin-related protein. Changes in the gene can lead to a problem with a process called glycosylation of a protein called alpha-dystroglycan in the muscle.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mutations in the FKRP gene encoding the fukutin-related protein (FKRP) cause a wide spectrum of myopathies, ranging from severe forms of congenital muscular dystrophies associated with structural abnormalities of the central nervous system, to exertional myalgia or asymptomatic hyperCKemia, and to a form of limb girdle muscular dystrophy, LGMD-R9, (ex-LGMD-2I)."
+        },
+        {
+          "src": "S7",
+          "quote": "Pathogenic variants in the FKRP gene cause impaired glycosylation of α-dystroglycan in muscle, producing a limb-girdle muscular dystrophy with cardiomyopathy."
+        }
+      ]
+    },
+    {
+      "text": "The condition usually starts with weakness in the muscles around the hips and shoulders, especially in the legs. People may find it hard to climb stairs or run. The heart and breathing can also be affected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LGMD-R9 is characterized by a proximal girdle deficit predominantly in the lower limbs to start with, with respiratory and cardiac damage that may affect the vital prognosis."
+        },
+        {
+          "src": "S1",
+          "quote": "Difficulty climbing stairs: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Difficulty running: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "A blood test usually shows a very high level of a muscle enzyme called creatine kinase (CK). A muscle biopsy can show that the muscle cells are damaged and that a protein called alpha-dystroglycan is not working properly. A muscle MRI can show which muscles are affected. The diagnosis is confirmed by a genetic test that looks for changes in the FKRP gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Serum CK levels are markedly elevated and, on muscle biopsy, is detected a dystrophic formula associated with a reduction in the glycosylation of α-dystroglycan by immunostains and immunoblotting."
+        },
+        {
+          "src": "S2",
+          "quote": "Muscle MRI typically shows damage to proximal muscles (iliopsoas, adductors, gluteus maximus, quadriceps) with relative preservation of the muscles of the anterior compartment of the thighs (gracilis and sartorius)."
+        },
+        {
+          "src": "S2",
+          "quote": "Genetic analysis, by specific sequencing of the FKRP gene or of a panel grouping together all the genes involved in the glycosylation of α-dystroglycan, or a larger panel of genes, generally confirms the diagnosis, the most frequent mutation being the missense p.(Leu276Ile)."
+        }
+      ]
+    },
+    {
+      "text": "A medicine called WELGEMDA (ribitol) has been approved by the US Food and Drug Administration (FDA) for people with this condition who weigh at least 30 kg. Other treatments focus on keeping the person as strong and comfortable as possible, requiring a multidisciplinary approach.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "WELGEMDA is indicated for the treatment of limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9) in adult and pediatric patients weighing at least 30 kg."
+        },
+        {
+          "src": "S2",
+          "quote": "Currently, treatment of LGMD-R9 is symptomatic, requiring a multidisciplinary approach."
+        }
+      ]
+    },
+    {
+      "text": "Research is ongoing to find better treatments. This includes gene therapy, which has been shown to correct defects in the glycosylation of alpha-dystroglycan in animal models, and other medicines that are being tested in clinical trials.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "New therapeutic approaches are envisaged, such as gene therapy mediated by vectors derived from the adeno-associated virus (AAV). This is effective in animal models, allowing correction of defects in the glycosylation of alpha-dystroglycan and an increase in its binding capacity to the extracellular matrix."
+        },
+        {
+          "src": "S8",
+          "quote": "The purpose of this study is to evaluate the safety and tolerability of a single intravenous infusion of AB-1003 in adults diagnosed with limb girdle muscular dystrophy type 2I/R9 (LGMD2I/R9)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1 to 9 in 100,000"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "value": "Childhood, adolescence, or adulthood"
+    },
+    {
+      "text": "A key blood test result",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Elevated circulating creatine kinase concentration: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The muscles get weaker, especially in the legs at first.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LGMD-R9 is characterized by a proximal girdle deficit predominantly in the lower limbs to start with, with respiratory and cardiac damage that may affect the vital prognosis."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the condition can affect other muscles, including the heart and the muscles used for breathing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LGMD-R9 is characterized by a proximal girdle deficit predominantly in the lower limbs to start with, with respiratory and cardiac damage that may affect the vital prognosis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In childhood, a child may have a delay in reaching movement milestones. A doctor may find that the calf muscles look larger than usual.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        },
+        {
+          "src": "S1",
+          "quote": "Motor delay: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Calf muscle hypertrophy: Frequent (79-30%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Early signs"
+    },
+    {
+      "text": "In adolescence, a person may find it harder to climb stairs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        },
+        {
+          "src": "S1",
+          "quote": "Difficulty climbing stairs: Occasional (29-5%)."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Worsening weakness"
+    },
+    {
+      "text": "In adulthood, a person may need a machine to help with breathing, especially at night.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        },
+        {
+          "src": "S3",
+          "quote": "Across the cohort, the need for ventilatory support preceded wheelchair dependency in one third of the cases, usually due to sleep apnea."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Heart and breathing"
+    }
+  ],
+  "body": [
+    {
+      "text": "The muscles around the hips and shoulders (the limb girdles) are usually the first to be affected, especially in the legs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LGMD-R9 is characterized by a proximal girdle deficit predominantly in the lower limbs to start with, with respiratory and cardiac damage that may affect the vital prognosis."
+        },
+        {
+          "src": "S1",
+          "quote": "Proximal muscle weakness: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Limb girdle muscles"
+    },
+    {
+      "text": "The heart muscle can become weak and enlarged (a condition called cardiomyopathy). This can make the heart pump less well.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dilated cardiomyopathy: Occasional (29-5%)."
+        },
+        {
+          "src": "S7",
+          "quote": "Pathogenic variants in the FKRP gene cause impaired glycosylation of α-dystroglycan in muscle, producing a limb-girdle muscular dystrophy with cardiomyopathy."
+        }
+      ],
+      "part": "Heart",
+      "name": "Cardiomyopathy"
+    },
+    {
+      "text": "The bones and joints can be affected. A person may develop a curve in the spine (scoliosis) or have an abnormality of the Achilles tendon, which is in the ankle.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the Achilles tendon: Frequent (79-30%)."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Scoliosis and tight tendons"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular checks of the heart are needed to see if it is being affected by the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Our results confirm the need for vigilance in order to detect respiratory insufficiency and cardiac involvement, but indicate that these events affect males and females differently."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Heart check",
+      "who": "People with FKRP-related limb-girdle muscular dystrophy R9",
+      "start": "",
+      "repeat": ""
+    },
+    {
+      "text": "Regular checks of breathing are needed, especially if a person is feeling tired or has trouble sleeping.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Our results confirm the need for vigilance in order to detect respiratory insufficiency and cardiac involvement, but indicate that these events affect males and females differently."
+        },
+        {
+          "src": "S5",
+          "quote": "Insomnia and pulmonary function should be examined in fatigued patients."
+        }
+      ],
+      "organ": "Lungs and breathing",
+      "test": "Breathing check",
+      "who": "People with FKRP-related limb-girdle muscular dystrophy R9, especially if tired",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A doctor may suspect the condition if a person has weak muscles around the hips and shoulders, and a high level of creatine kinase in the blood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Proximal muscle weakness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated circulating creatine kinase concentration: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "A muscle biopsy can show that the muscle cells are damaged and that a protein called alpha-dystroglycan is not working properly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Serum CK levels are markedly elevated and, on muscle biopsy, is detected a dystrophic formula associated with a reduction in the glycosylation of α-dystroglycan by immunostains and immunoblotting."
+        }
+      ]
+    },
+    {
+      "text": "A muscle MRI can show which muscles are affected. It often shows damage to the muscles in the hips and thighs, but the muscles at the front of the thigh may be spared.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Muscle MRI typically shows damage to proximal muscles (iliopsoas, adductors, gluteus maximus, quadriceps) with relative preservation of the muscles of the anterior compartment of the thighs (gracilis and sartorius)."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis is confirmed by a genetic test that looks for changes in the FKRP gene. The most common change is called p.(Leu276Ile).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genetic analysis, by specific sequencing of the FKRP gene or of a panel grouping together all the genes involved in the glycosylation of α-dystroglycan, or a larger panel of genes, generally confirms the diagnosis, the most frequent mutation being the missense p.(Leu276Ile)."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "WELGEMDA (ribitol) is a medicine that has been approved by the US Food and Drug Administration (FDA) for people with this condition who weigh at least 30 kg. In a clinical trial, it was given to 74 people for at least 12 months. The most common side effects were tummy problems, such as diarrhoea, tummy pain, and feeling sick.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "WELGEMDA is indicated for the treatment of limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9) in adult and pediatric patients weighing at least 30 kg."
+        },
+        {
+          "src": "S14",
+          "quote": "In Study 1, a randomized, placebo-controlled, double-blind study in patients with LGMD2I/R9 [see Clinical Studies ( 14 )] , a total of 74 patients received WELGEMDA. All 74 patients were exposed to WELGEMDA for at least 12 months (median 21 months, range 17-31 months)."
+        },
+        {
+          "src": "S14",
+          "quote": "The most common adverse reactions (≥10%) were diarrhea, abdominal pain, nausea, arthralgia, dyspepsia, influenza, and flatulence."
+        }
+      ],
+      "name": "WELGEMDA (ribitol)",
+      "use": "To treat FKRP-related limb-girdle muscular dystrophy R9",
+      "watch": "Tummy problems, such as diarrhoea, tummy pain, and feeling sick",
+      "standing": "Approved"
+    },
+    {
+      "text": "Gene therapy is being studied as a way to fix the faulty gene. In animal models, it has been shown to help the muscle cells work better. A clinical trial is being run to test a gene therapy called AB-1003 in people with this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "New therapeutic approaches are envisaged, such as gene therapy mediated by vectors derived from the adeno-associated virus (AAV). This is effective in animal models, allowing correction of defects in the glycosylation of alpha-dystroglycan and an increase in its binding capacity to the extracellular matrix."
+        },
+        {
+          "src": "S8",
+          "quote": "The purpose of this study is to evaluate the safety and tolerability of a single intravenous infusion of AB-1003 in adults diagnosed with limb girdle muscular dystrophy type 2I/R9 (LGMD2I/R9)."
+        }
+      ],
+      "name": "Gene therapy (AB-1003)",
+      "use": "To fix the faulty gene",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "People with this condition may find it hard to do some day-to-day tasks, such as climbing stairs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Difficulty climbing stairs: Occasional (29-5%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Currently, treatment of LGMD-R9 is symptomatic, requiring a multidisciplinary approach."
+        }
+      ],
+      "title": "Day-to-day tasks"
+    },
+    {
+      "text": "Fatigue and poor sleep are common. A study found that 40% of people in the study had fatigue and 49% had poor sleep.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The prevalence of fatigue and poor sleep was 40% and 49%, respectively."
+        },
+        {
+          "src": "S5",
+          "quote": "The results indicate that insomnia and SDB are underrecognized comorbidities in LGMDR9 and associated with HRQoL impairment and heart failure, respectively."
+        }
+      ],
+      "title": "Fatigue and sleep"
+    },
+    {
+      "text": "A study found that 24.6% of people in the study were not able to walk without help.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In LGMDR9 patients, 75.1% were currently ambulant and 24.6%, nonambulant (unreported in 0.3%)."
+        }
+      ],
+      "title": "Mobility"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Do men and women get the condition differently?",
+      "a": {
+        "text": "A study in Norway found that women were more likely to need a wheelchair and a machine to help them breathe. In people with two copies of the c.826C>A gene change, a weak heart was more common in men.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Female subjects showed an increased cumulative probability of wheelchair dependency and need for ventilatory support."
+          },
+          {
+            "src": "S3",
+            "quote": "In c.826C>A homozygotes, occurrence of cardiomyopathy correlated positively with male gender but not with age or disease stage."
+          }
+        ]
+      },
+      "b": {
+        "text": "A global registry found that people with two copies of the c.826C>A gene change had a milder form of the condition, with later onset and slower progression, than people with one copy of this change and one different change.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "The mean ages of symptom onset and disease diagnosis were higher in individuals homozygous for c.826C > A compared with individuals heterozygous for c.826C > A."
+          },
+          {
+            "src": "S6",
+            "quote": "This divergence was replicated in ages of loss of running ability, wheelchair-dependence and ventilation assistance; consistent with the milder phenotype associated with individuals homozygous for c.826C > A."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of muscle condition does my child have, and how do we know?",
+        "What tests do we need to check the heart and breathing?",
+        "Who is the best person to talk to about day-to-day care?"
+      ]
+    },
+    {
+      "when": "When planning treatment",
+      "qs": [
+        "Is WELGEMDA (ribitol) right for my child, and what are the side effects?",
+        "What can physiotherapy do to help, and how often should we go?",
+        "What should we do if my child has trouble breathing at night?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Can my child's brothers and sisters be tested for the gene change?",
+        "What are the chances of my child having the condition if we have another baby?",
+        "Where can we find a support group for families with this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known how well the new treatments, such as gene therapy, will work in people.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "New therapeutic approaches are envisaged, such as gene therapy mediated by vectors derived from the adeno-associated virus (AAV). This is effective in animal models, allowing correction of defects in the glycosylation of alpha-dystroglycan and an increase in its binding capacity to the extracellular matrix."
+        }
+      ]
+    }
+  ]
+}

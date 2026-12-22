@@ -1,0 +1,420 @@
+{
+  "orpha": "33364",
+  "slug": "trichothiodystrophy",
+  "name": "Trichothiodystrophy",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:33364",
+      "url": "https://www.orpha.net/en/disease/detail/33364",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Lanzafame 2025: Trichothiodystrophy: Molecular insights and mechanisms of pathogenicity",
+      "url": "https://doi.org/10.1016/j.mrrev.2025.108555",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Tamura 2011: High-risk pregnancy and neonatal complications in the DNA repair and transcription disorder trichothiodystrophy: report of 27 affected pregnancies",
+      "url": "https://doi.org/10.1002/pd.2829",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Tamura 2012: Effect of mutations in XPD(ERCC2) on pregnancy and prenatal development in mothers of patients with trichothiodystrophy or xeroderma pigmentosum",
+      "url": "https://doi.org/10.1038/ejhg.2012.90",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Trichothiodystrophy is a rare inherited condition that affects the hair, skin, and can involve neurodevelopmental defects and immune dysfunction. It is caused by changes in genes involved in DNA repair, transcription, and translation. People with the condition have brittle, sulphur-deficient hair and may have other health problems from birth or early childhood.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Trichothiodystrophy (TTD) is a rare hereditary disease characterized by brittle, sulphur deficient hair associated with a wide and varied spectrum of clinical features which include skin alterations, neurodevelopmental defects, and immune dysfunction."
+      },
+      {
+        "src": "S2",
+        "quote": "The disease arises from mutations in a variety of genes involved in different biological processes. Affected processes include DNA repair, transcription as well as translation."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy, Neonatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Trichothiodystrophy is a rare condition passed down from parents. It affects many parts of the body. The main sign is hair that breaks easily. This hair has low levels of sulphur. The condition can also change the skin. It may cause problems with brain development. It can also weaken the immune system. Changes in many different genes cause this disease. These genes control different body processes. These processes include DNA repair. They also include transcription and translation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Trichothiodystrophy (TTD) is a rare hereditary disease characterized by brittle, sulphur deficient hair associated with a wide and varied spectrum of clinical features which include skin alterations, neurodevelopmental defects, and immune dysfunction."
+        },
+        {
+          "src": "S2",
+          "quote": "The disease arises from mutations in a variety of genes involved in different biological processes. Affected processes include DNA repair, transcription as well as translation."
+        }
+      ]
+    },
+    {
+      "text": "There are two main forms of the condition, based on how the skin reacts to sunlight. In the photosensitive form, the skin is very sensitive to ultraviolet light. In the non-photosensitive form, this sensitivity is not present.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The presence of hypersensitivity to UV light defines the two main forms of TTD: photosensitive (PS-TTD) and non-photosensitive (NPS-TTD)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is passed down in an autosomal recessive or X-linked recessive pattern. The genes involved include DBR1, MPLKIP, ERCC2, GTF2H5, ERCC3, AARS1, CARS1, RNF113A, GTF2E2, and TARS1.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive, X-linked recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: DBR1, MPLKIP, ERCC2, GTF2H5, ERCC3, AARS1, CARS1, RNF113A, GTF2E2, TARS1."
+        }
+      ]
+    },
+    {
+      "text": "Pregnancies with an affected baby can be high-risk. In one study of 27 pregnancies, 81% had complications. These included preterm delivery, preeclampsia, and placental problems. In another study of 17 pregnancies where the mother had a change in the ERCC2 gene, 94% had complications such as preterm delivery or low birth weight. This was not seen in pregnancies with xeroderma pigmentosum, a related condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pregnancy reports of 27 TTD patients and their 23 mothers were evaluated and 81% of the pregnancies had complications: 56% had preterm delivery, 30% had preeclampsia, 19% had placental abnormalities, 11% had HELLP syndrome, and 4% had an emergency c-section for fetal distress, while 44% had two or more complications."
+        },
+        {
+          "src": "S4",
+          "quote": "We found that 94% (16/17) of the TTD pregnancies had pre-term delivery, pre-eclampsia, hemolysis, elevated liver enzymes and low platelets (HELLP) syndrome, prematurity or low birth weight. None of the 17 XP pregnancies had these complications (P<0.001)."
+        }
+      ]
+    },
+    {
+      "text": "Worldwide, the point prevalence is less than 1 in a million. In Europe, the figure is 1 to 9 cases or families per million.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: &lt;1 / 1 000 000. Cases/families, Europe: 1-9 / 1 000 000."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Brittle hair",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Trichothiodystrophy (TTD) is a rare hereditary disease characterized by brittle, sulphur deficient hair associated with a wide and varied spectrum of clinical features which include skin alterations, neurodevelopmental defects, and immune dysfunction."
+        }
+      ],
+      "value": "Brittle, sulphur-deficient hair"
+    },
+    {
+      "text": "Two main forms",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The presence of hypersensitivity to UV light defines the two main forms of TTD: photosensitive (PS-TTD) and non-photosensitive (NPS-TTD)."
+        }
+      ],
+      "value": "Photosensitive and non-photosensitive"
+    },
+    {
+      "text": "Cases or families per million in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: &lt;1 / 1 000 000. Cases/families, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9"
+    },
+    {
+      "text": "High-risk pregnancy",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pregnancy reports of 27 TTD patients and their 23 mothers were evaluated and 81% of the pregnancies had complications: 56% had preterm delivery, 30% had preeclampsia, 19% had placental abnormalities, 11% had HELLP syndrome, and 4% had an emergency c-section for fetal distress, while 44% had two or more complications."
+        }
+      ],
+      "value": "81% of pregnancies had complications"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in one of the genes involved in DNA repair, transcription, or translation is present in the person's genes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disease arises from mutations in a variety of genes involved in different biological processes. Affected processes include DNA repair, transcription as well as translation."
+        }
+      ]
+    },
+    {
+      "text": "This change affects how cells repair DNA, transcribe genes, or make proteins.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disease arises from mutations in a variety of genes involved in different biological processes. Affected processes include DNA repair, transcription as well as translation."
+        }
+      ]
+    },
+    {
+      "text": "The hair is brittle and lacks sulphur.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Trichothiodystrophy (TTD) is a rare hereditary disease characterized by brittle, sulphur deficient hair associated with a wide and varied spectrum of clinical features which include skin alterations, neurodevelopmental defects, and immune dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "Other parts of the body, such as the skin, and the immune system, can also be affected, leading to a wide range of symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Trichothiodystrophy (TTD) is a rare hereditary disease characterized by brittle, sulphur deficient hair associated with a wide and varied spectrum of clinical features which include skin alterations, neurodevelopmental defects, and immune dysfunction."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth or in early infancy, a baby may be smaller than expected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S3",
+          "quote": "Eighty-five percent of the neonates had complications: 70% were low birth weight"
+        }
+      ],
+      "age": "Birth to early infancy",
+      "title": "Birth and early infancy"
+    },
+    {
+      "text": "As the child grows, problems with development or the immune system may be present. The skin may also show signs of sensitivity to sunlight if the photosensitive form is present.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Trichothiodystrophy (TTD) is a rare hereditary disease characterized by brittle, sulphur deficient hair associated with a wide and varied spectrum of clinical features which include skin alterations, neurodevelopmental defects, and immune dysfunction."
+        },
+        {
+          "src": "S2",
+          "quote": "The presence of hypersensitivity to UV light defines the two main forms of TTD: photosensitive (PS-TTD) and non-photosensitive (NPS-TTD)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The hair is brittle and lacks sulphur. It may be sparse.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Trichothiodystrophy (TTD) is a rare hereditary disease characterized by brittle, sulphur deficient hair associated with a wide and varied spectrum of clinical features which include skin alterations, neurodevelopmental defects, and immune dysfunction."
+        },
+        {
+          "src": "S1",
+          "quote": "Sparse scalp hair: Occasional (29-5%). Alopecia of scalp: Occasional (29-5%). Brittle hair: Occasional (29-5%)."
+        }
+      ],
+      "part": "Hair",
+      "name": "Hair"
+    },
+    {
+      "text": "The skin can be dry, have eczema-like rashes, or be very sensitive to sunlight. In some people, the skin may look prematurely aged.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dry skin: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Eczematoid dermatitis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cutaneous photosensitivity: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Prematurely aged appearance: Occasional (29-5%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The brain and nervous system can be affected, leading to developmental delay, seizures, or problems with movement and coordination.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Generalized-onset seizure: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gait ataxia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Spasticity: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "The eyes can have problems such as cataracts, nearsightedness, or sensitivity to light.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Developmental cataract: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myopia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Photophobia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The bones can be thin or develop slowly. Joints may be stiff or dislocated.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Osteopenia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed skeletal maturation: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Multiple joint contractures: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint dislocation: Occasional (29-5%)."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Bones and joints"
+    },
+    {
+      "text": "People with the condition may have recurrent infections or recurrent bronchopulmonary infections.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Recurrent infections: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent bronchopulmonary infections: Occasional (29-5%)."
+        }
+      ],
+      "part": "Immune system",
+      "name": "Immune system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is characterized by brittle, sulphur-deficient hair. A pattern called 'tiger tail banding' is an occasional feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Tiger tail banding: Occasional (29-5%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Trichothiodystrophy (TTD) is a rare hereditary disease characterized by brittle, sulphur deficient hair associated with a wide and varied spectrum of clinical features which include skin alterations, neurodevelopmental defects, and immune dysfunction."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Trichothiodystrophy can be mistaken for xeroderma pigmentosum, another condition caused by changes in the same genes. The main difference is that xeroderma pigmentosum causes a much higher risk of skin cancer from sun exposure, while trichothiodystrophy is more likely to cause brittle hair and developmental problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients with mutations in XPD may have different autosomal recessive phenotypes including trichothiodystrophy (TTD) or xeroderma pigmentosum (XP). TTD patients have sulfur-deficient, brittle hair, short stature and developmental delay. In contrast, XP patients have freckle-like pigmentation and a greatly increased risk of sun-induced skin cancers."
+        }
+      ],
+      "name": "Xeroderma pigmentosum"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive or X-linked recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive, X-linked recessive."
+        }
+      ],
+      "q": "How is the condition passed down in the family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancies with an affected baby can be high-risk. Complications can include preterm delivery, preeclampsia, placental abnormalities, HELLP syndrome, and emergency c-section for fetal distress.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pregnancy reports of 27 TTD patients and their 23 mothers were evaluated and 81% of the pregnancies had complications: 56% had preterm delivery, 30% had preeclampsia, 19% had placental abnormalities, 11% had HELLP syndrome, and 4% had an emergency c-section for fetal distress, while 44% had two or more complications."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of trichothiodystrophy does my child have?",
+        "Which gene is affected, and what does that mean for their health?",
+        "What tests do we need to check for other problems?"
+      ]
+    },
+    {
+      "when": "For day-to-day care",
+      "qs": [
+        "How should we protect my child's skin from the sun?",
+        "What kind of support does my child need at school?",
+        "Who should we see if my child has a new symptom?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the chances of my other children being affected?",
+        "What should we watch for as my child gets older?",
+        "Are there any new treatments or studies we should know about?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

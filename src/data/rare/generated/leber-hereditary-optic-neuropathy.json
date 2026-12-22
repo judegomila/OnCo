@@ -1,0 +1,443 @@
+{
+  "orpha": "104",
+  "slug": "leber-hereditary-optic-neuropathy",
+  "name": "Leber hereditary optic neuropathy",
+  "synonyms": [
+    "LHON",
+    "Leber optic atrophy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:104",
+      "url": "https://www.orpha.net/en/disease/detail/104",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Carelli 2017: International Consensus Statement on the Clinical and Therapeutic Management of Leber Hereditary Optic Neuropathy",
+      "url": "https://doi.org/10.1097/wno.0000000000000570",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Hage 2021: Leber Hereditary Optic Neuropathy: Review of Treatment and Management",
+      "url": "https://doi.org/10.3389/fneur.2021.651639",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Storoni 2019: The therapeutic potential of a calorie-restricted ketogenic diet for the management of Leber hereditary optic neuropathy",
+      "url": "https://doi.org/10.1080/1028415x.2017.1368170",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Newman 2020: Visual Outcomes in Leber Hereditary Optic Neuropathy Patients With the m.11778G>A (MTND4) Mitochondrial DNA Mutation",
+      "url": "https://doi.org/10.1097/wno.0000000000001045",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Jurkute 2017: Leber hereditary optic neuropathy: bridging the translational gap",
+      "url": "https://doi.org/10.1097/icu.0000000000000410",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Sundaramurthy 2021: Leber hereditary optic neuropathy-new insights and old challenges",
+      "url": "https://doi.org/10.1007/s00417-020-04993-1",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Chen 2022: Developments in the Treatment of Leber Hereditary Optic Neuropathy",
+      "url": "https://doi.org/10.1007/s11910-022-01246-y",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Jurkute 2019: Treatment strategies for Leber hereditary optic neuropathy",
+      "url": "https://doi.org/10.1097/wco.0000000000000646",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Lenaers 2023: Autosomal recessive Leber hereditary optic neuropathy, a new neuro-ophthalmo-genetic paradigm",
+      "url": "https://doi.org/10.1093/brain/awad131",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Kim 2018: Leber Hereditary Optic Neuropathy-Light at the End of the Tunnel?",
+      "url": "https://doi.org/10.22608/apo.2018293",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Catarino 2020: Real-World Clinical Experience With Idebenone in the Treatment of Leber Hereditary Optic Neuropathy",
+      "url": "https://doi.org/10.1097/wno.0000000000001023",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Bouquet 2019: Immune Response and Intraocular Inflammation in Patients With Leber Hereditary Optic Neuropathy Treated With Intravitreal Injection of Recombinant Adeno-Associated Virus 2 Carrying the ND4 Gene: A Secondary Analysis of a Phase 1/2 Clinical Trial",
+      "url": "https://doi.org/10.1001/jamaophthalmol.2018.6902",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Kirkman 2009: Quality of life in patients with leber hereditary optic neuropathy",
+      "url": "https://doi.org/10.1167/iovs.08-3166",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Newman 2021: Intravitreal Gene Therapy vs. Natural History in Patients With Leber Hereditary Optic Neuropathy Carrying the m.11778G>A <i>ND4</i> Mutation: Systematic Review and Indirect Comparison",
+      "url": "https://doi.org/10.3389/fneur.2021.662838",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Leber hereditary optic neuropathy is a genetic condition that damages the optic nerve, causing vision loss in both eyes. It is inherited from the mother and usually affects young males. One medicine is approved in Europe.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Leber hereditary optic neuropathy (LHON) is a maternally inherited mitochondrial disease that specifically targets the retinal ganglion cells by reducing their ability to produce enough energy to sustain."
+      },
+      {
+        "src": "S4",
+        "quote": "Leber hereditary optic neuropathy (LHON) is a maternally inherited, bilateral, sequential optic neuropathy that usually affects young males."
+      },
+      {
+        "src": "S2",
+        "quote": "LHON also is the first mitochondrial disease for which a treatment has been approved (idebenone-Raxone, Santhera Pharmaceuticals) by the European Medicine Agency, under exceptional circumstances because of the rarity and severity of the disease."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Leber hereditary optic neuropathy is the most common primary mitochondrial DNA disorder. It is caused by mutations in the mitochondrial genome, most often in the ND1, ND4, or ND6 genes, which affect complex I of the mitochondrial respiratory chain. This leads to the loss of retinal ganglion cells and optic nerve degeneration.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Leber hereditary optic neuropathy (LHON) is the most common primary mitochondrial DNA (mtDNA) disorder with the majority of patients harboring one of three primary mtDNA point mutations, namely, m.3460G>A (MTND1), m.11778G>A (MTND4), and m.14484T>C (MTND6)."
+        },
+        {
+          "src": "S13",
+          "quote": "The majority of patients harbor one of three mitochondrial DNA (mtDNA) point mutations, m.3460G>A, m.11778G>A, and m.14484T>C, which all affect complex I subunits of the mitochondrial respiratory chain."
+        },
+        {
+          "src": "S9",
+          "quote": "LHON is characterized by bilateral subacute loss of vision due to the preferential loss of retinal ganglion cells (RGCs) within the inner retina, resulting in optic nerve degeneration."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in a mitochondrial pattern. Not everyone who carries the mutation will develop the disease. The risk of developing vision loss is higher in men than in women, and factors such as smoking and estrogen levels may influence whether a carrier becomes affected.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The LHON mtDNA mutation is not sufficient on its own to precipitate RGC loss and the current body of evidence supports a role for smoking and estrogen levels influencing disease conversion."
+        },
+        {
+          "src": "S20",
+          "quote": "The mean age of onset of visual loss was 27.9 years (SD, 14.9) and mean disease duration was 15.5 years (SD, 15.4), with 74.5% of the affected subjects being men."
+        }
+      ]
+    },
+    {
+      "text": "Idebenone is the only approved treatment. It is a synthetic analogue of coenzyme Q10. Gene therapy, which involves allotopically expressed MT-ND4, is being actively studied in clinical trials and has shown promising results, particularly when given within the first year of vision loss.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Idebenone, a synthetic hydrosoluble analogue of co-enzyme Q 10 (ubiquinone), is the only approved treatment for LHON."
+        },
+        {
+          "src": "S10",
+          "quote": "Recent gene therapy clinical trials assessing the efficacy of allotopically expressed MT-ND4 for the treatment of LHON due to the m.11778G > A mutation in MT-ND4 have shown positive results when treated within 12 months of symptom onset."
+        }
+      ]
+    },
+    {
+      "text": "In addition to the mitochondrial DNA mutations, biallelic mutations in nuclear genes such as NDUFS2 and DNAJC30 have been identified in some cases, defining an autosomal recessive form of the condition. This form can present with an acute phase of sudden and severe vision loss, and affected individuals may recover partial or full visual acuity. It is important to consider these genes in patients with an inconclusive molecular diagnosis.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Recently, biallelic mutations in the NDUFS2, DNAJC30, MCAT and NDUFA12 nuclear genes have been identified in unresolved LHON cases, identifying an autosomal recessive LHON (arLHON, OMIM:619382)."
+        },
+        {
+          "src": "S12",
+          "quote": "The clinical presentation of arLHON copies that of typical LHON due to mtDNA mutations (mtLHON), with an acute phase of sudden and severe vision loss, telangiectatic and tortuous vessels around the optic nerve and swelling of the retinal nerve fibre layer."
+        },
+        {
+          "src": "S12",
+          "quote": "This is followed by a chronic phase of retinal nerve fibre layer loss, but eventually affected individuals recover partial or full visual acuity."
+        },
+        {
+          "src": "S12",
+          "quote": "It defines a new neuro-ophthalmo-genetic paradigm, which should be considered in individuals manifesting a LHON phenotype but with an inconclusive molecular diagnosis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common cause",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The m.11778G>A (MTND4) mitochondrial DNA mutation is the most common cause of LHON and is associated with poor outcomes and limited potential for meaningful visual recovery."
+        }
+      ],
+      "value": "m.11778G>A mutation"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "The mean age of onset of visual loss was 27.9 years (SD, 14.9) and mean disease duration was 15.5 years (SD, 15.4), with 74.5% of the affected subjects being men."
+        }
+      ],
+      "value": "27.9 years"
+    },
+    {
+      "text": "Approved treatment",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LHON also is the first mitochondrial disease for which a treatment has been approved (idebenone-Raxone, Santhera Pharmaceuticals) by the European Medicine Agency, under exceptional circumstances because of the rarity and severity of the disease."
+        }
+      ],
+      "value": "Idebenone"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Leber hereditary optic neuropathy (LHON) is currently estimated as the most frequent mitochondrial disease (1 in 27,000-45,000)."
+        }
+      ],
+      "value": "1 in 27,000-45,000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the mitochondrial DNA, usually in the ND1, ND4, or ND6 gene, is inherited from the mother.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Leber hereditary optic neuropathy (LHON) is the most common primary mitochondrial DNA (mtDNA) disorder with the majority of patients harboring one of three primary mtDNA point mutations, namely, m.3460G>A (MTND1), m.11778G>A (MTND4), and m.14484T>C (MTND6)."
+        },
+        {
+          "src": "S3",
+          "quote": "Leber hereditary optic neuropathy (LHON) is a maternally inherited mitochondrial disease that specifically targets the retinal ganglion cells by reducing their ability to produce enough energy to sustain."
+        }
+      ]
+    },
+    {
+      "text": "The mutation causes a defect in complex I of the mitochondrial respiratory chain.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The majority of patients harbor one of three mitochondrial DNA (mtDNA) point mutations, m.3460G>A, m.11778G>A, and m.14484T>C, which all affect complex I subunits of the mitochondrial respiratory chain."
+        }
+      ]
+    },
+    {
+      "text": "This defect reduces the ability of retinal ganglion cells to produce enough energy to sustain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Leber hereditary optic neuropathy (LHON) is a maternally inherited mitochondrial disease that specifically targets the retinal ganglion cells by reducing their ability to produce enough energy to sustain."
+        }
+      ]
+    },
+    {
+      "text": "The death of these cells causes the optic nerve to degenerate, resulting in a bilateral subacute loss of vision.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "LHON is characterized by bilateral subacute loss of vision due to the preferential loss of retinal ganglion cells (RGCs) within the inner retina, resulting in optic nerve degeneration."
+        }
+      ]
+    },
+    {
+      "text": "The second eye is usually affected after the first, leading to bilateral vision loss.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Leber hereditary optic neuropathy (LHON) is a maternally inherited, bilateral, sequential optic neuropathy that usually affects young males."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The mean age of onset is 27.9 years. A younger age of onset, especially less than 12 years, is associated with a better visual prognosis.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "The mean age of onset of visual loss was 27.9 years (SD, 14.9) and mean disease duration was 15.5 years (SD, 15.4), with 74.5% of the affected subjects being men."
+        },
+        {
+          "src": "S5",
+          "quote": "A younger age at onset, especially less than 12 years, portends a better visual prognosis and a different natural history of visual loss progression and recovery than in adults."
+        }
+      ],
+      "age": "Adolescent, Adult",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The eyes are the primary part of the body affected. The condition causes a loss of retinal ganglion cells. This leads to a loss of vision and can result in optic atrophy.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "LHON is characterized by bilateral subacute loss of vision due to the preferential loss of retinal ganglion cells (RGCs) within the inner retina, resulting in optic nerve degeneration."
+        },
+        {
+          "src": "S1",
+          "quote": "Optic atrophy: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Vision loss"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Clinical examination may show a loss of central vision, a central scotoma, and changes in the appearance of the optic nerve, such as swelling or optic atrophy. Genetic testing can identify a mutation in the mitochondrial DNA or, in some cases, in nuclear genes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Centrocecal scotoma: Frequent (79-30%). Central scotoma: Frequent (79-30%). Blurred vision: Frequent (79-30%). Optic atrophy: Frequent (79-30%)."
+        },
+        {
+          "src": "S12",
+          "quote": "The clinical presentation of arLHON copies that of typical LHON due to mtDNA mutations (mtLHON), with an acute phase of sudden and severe vision loss, telangiectatic and tortuous vessels around the optic nerve and swelling of the retinal nerve fibre layer."
+        },
+        {
+          "src": "S12",
+          "quote": "NDUFS2, DNAJC30, MCAT and NDUFA12 should be investigated in these individuals, knowing that other arLHON genes might exist."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Idebenone is a synthetic analogue of coenzyme Q10 that is approved for the treatment of Leber hereditary optic neuropathy. In a real-world study, 46% of patients experienced a clinically relevant recovery of vision, and the treatment was well tolerated.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Idebenone, a synthetic hydrosoluble analogue of co-enzyme Q 10 (ubiquinone), is the only approved treatment for LHON."
+        },
+        {
+          "src": "S18",
+          "quote": "CRR was observed in 46.0% of patients."
+        },
+        {
+          "src": "S18",
+          "quote": "Idebenone was well tolerated, with most adverse events classified as minor."
+        }
+      ],
+      "name": "Idebenone",
+      "use": "To recover lost vision and maintain good residual vision",
+      "watch": "Most adverse events are minor.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Gene therapy is a hopeful treatment that is being tested in clinical trials. It works by putting a healthy copy of the ND4 gene into the eye using a virus as a carrier. In clinical trials, people who had the gene therapy kept better vision for more than 4 years. This was especially true when the treatment started within the first year of vision loss.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Recent gene therapy clinical trials assessing the efficacy of allotopically expressed MT-ND4 for the treatment of LHON due to the m.11778G > A mutation in MT-ND4 have shown positive results when treated within 12 months of symptom onset."
+        },
+        {
+          "src": "S25",
+          "quote": "The m.11778G>A LHON patients treated with rAAV2/2- ND4 exhibited an improvement of visual acuity over more than 4 years after vision loss to a degree not demonstrated in NH studies."
+        },
+        {
+          "src": "S19",
+          "quote": "Thirteen patients experienced intraocular inflammation after rAAV2/2-ND4 administration. Mild anterior chamber inflammation and vitritis were reported at all doses, and all cases were responsive to treatment."
+        }
+      ],
+      "name": "Gene therapy (rAAV2/2-ND4)",
+      "use": "To improve visual acuity in patients with the m.11778G>A mutation",
+      "watch": "Intraocular inflammation was reported in some patients, but all cases were responsive to treatment.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is passed down through the mother. Not everyone with the change will lose their sight. For women of childbearing age who carry the change, a treatment called mitochondrial replacement therapy is being offered. This aims to stop the change being passed to their children.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The LHON mtDNA mutation is not sufficient on its own to precipitate RGC loss and the current body of evidence supports a role for smoking and estrogen levels influencing disease conversion."
+        },
+        {
+          "src": "S11",
+          "quote": "For female LHON carriers of childbearing age, mitochondrial replacement therapy is being offered to prevent the maternal transmission of pathogenic mtDNA mutations."
+        }
+      ],
+      "q": "How is the condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition has a severe negative impact on quality of life. However, the level of visual impairment is unlikely to progress with time, which can be reassuring for affected individuals.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "LHON has a severe negative impact on quality of life and has the worst VF-14 score when compared with other previously studied ophthalmic disorders."
+        },
+        {
+          "src": "S20",
+          "quote": "However, affected LHON carriers can be reassured that their level of visual impairment is unlikely to progress with time."
+        }
+      ],
+      "title": "Quality of life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic mutation that has been identified?",
+        "What is the likelihood that my other eye will be affected?",
+        "What are the options for genetic testing for my family members?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the potential side effects of the treatment?",
+        "How often will I need to have my vision checked?",
+        "What can I do to support my vision at home?"
+      ]
+    },
+    {
+      "when": "Long-term management",
+      "qs": [
+        "Are there any clinical trials that I might be eligible for?",
+        "What are the options for preventing the transmission of the mutation to my children?",
+        "How can I manage the impact of the condition on my daily life and work?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet clear who should take idebenone for Leber hereditary optic neuropathy. The best time to start, the dose, and how often to take it are also unknown. This is because there are no agreed definitions, criteria, or general guidelines for managing the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, what remains unclear includes the optimal target population, timing, dose, and frequency of administration of idebenone in LHON due to lack of accepted definitions, criteria, and general guidelines for the clinical management of LHON."
+        }
+      ]
+    },
+    {
+      "text": "The exact trigger that causes the mutation to become active and lead to vision loss is not yet known.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The mutations of the mitochondrial DNA that cause LHON are silent until an unknown trigger causes bilateral central visual scotoma."
+        }
+      ]
+    }
+  ]
+}

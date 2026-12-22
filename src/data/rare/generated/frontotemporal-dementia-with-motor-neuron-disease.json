@@ -1,0 +1,327 @@
+{
+  "orpha": "275872",
+  "slug": "frontotemporal-dementia-with-motor-neuron-disease",
+  "name": "Frontotemporal dementia with motor neuron disease",
+  "synonyms": [
+    "FTD-ALS",
+    "FTD-MND",
+    "Frontotemporal dementia with amyotrophic lateral sclerosis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:275872",
+      "url": "https://www.orpha.net/en/disease/detail/275872",
+      "kind": "orphanet"
+    },
+    "S8": {
+      "label": "Kumar 2017: Unraveling the Role of RNA Mediated Toxicity of C9orf72 Repeats in C9-FTD/ALS",
+      "url": "https://doi.org/10.3389/fnins.2017.00711",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Katzeff 2022: Biomarker discovery and development for frontotemporal dementia and amyotrophic lateral sclerosis",
+      "url": "https://doi.org/10.1093/brain/awac077",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Frontotemporal dementia with motor neuron disease is an adult-onset condition where the brain and the motor nerves that control movement break down. It causes changes in behaviour, speech and thinking, along with muscle weakness and wasting. It is inherited in an autosomal dominant pattern.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Frontotemporal dementia with motor neuron disease. ORPHA:275872. Also called: FTD-ALS; FTD-MND; Frontotemporal dementia with amyotrophic lateral sclerosis."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adult."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      },
+      {
+        "src": "S10",
+        "quote": "Frontotemporal dementia refers to a group of neurodegenerative disorders characterized by behaviour and language alterations and focal brain atrophy. Amyotrophic lateral sclerosis is a rapidly progressing neurodegenerative disease characterized by loss of motor neurons resulting in muscle wasting and paralysis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "This condition sits on a spectrum between frontotemporal dementia and amyotrophic lateral sclerosis. It is a neurodegenerative disorder, which means the cells slowly break down over time. Frontotemporal dementia involves changes in behaviour and language and focal brain atrophy, while amyotrophic lateral sclerosis involves loss of motor neurons resulting in muscle wasting and paralysis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Frontotemporal dementia and amyotrophic lateral sclerosis are considered to exist on a disease spectrum given substantial overlap of genetic and molecular signatures."
+        },
+        {
+          "src": "S10",
+          "quote": "Frontotemporal dementia refers to a group of neurodegenerative disorders characterized by behaviour and language alterations and focal brain atrophy. Amyotrophic lateral sclerosis is a rapidly progressing neurodegenerative disease characterized by loss of motor neurons resulting in muscle wasting and paralysis."
+        }
+      ]
+    },
+    {
+      "text": "Several genes can cause this condition, including C9orf72, VCP, TARDBP, FUS, SQSTM1, TBK1 and CHCHD10. The C9orf72 gene is the most common genetic cause. In this gene, a small section of DNA repeats many more times than usual, which is thought to damage the cells. The condition is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: VCP, TARDBP, FUS, SQSTM1, C9ORF72, TBK1, CHCHD10."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S10",
+          "quote": "The predominant genetic abnormality in both frontotemporal dementia and amyotrophic lateral sclerosis is an expanded hexanucleotide repeat sequence in the C9orf72 gene."
+        },
+        {
+          "src": "S8",
+          "quote": "The most frequent genetic cause of amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD) is intronic hexanucleotide (G4C2) repeat expansions (HRE) in the C9orf72 gene."
+        }
+      ]
+    },
+    {
+      "text": "In C9orf72, the repeated DNA can make abnormal RNA that forms foci in the central nervous system and traps proteins that the cell needs. It can also make small, abnormal proteins that harm the cell. At the same time, the gene may not make enough of its normal protein. These problems together are thought to contribute to the neurological disorders.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The non-exclusive pathogenic mechanisms by which C9orf72 repeat expansions contribute to these neurological disorders include loss of C9orf72 function and gain-of-function determined by toxic RNA molecules and dipeptides repeats protein toxicity."
+        },
+        {
+          "src": "S8",
+          "quote": "The expanded repeats are transcribed bidirectionally and forms RNA foci in the central nervous system, and sequester key RNA-binding proteins (RBPs) leading to impairment in RNA processing events."
+        },
+        {
+          "src": "S8",
+          "quote": "Third, production of dipeptide repeats (DPR) proteins through unconventional non-AUG-dependent (RAN) translation of repeat containing RNAs (Gendron et al., )."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms can vary from person to person. On the brain side, people may show atypical behaviour, depression, hallucinations, or apathy. Speech can become slurred. On the body side, muscles may become weak and waste away, making it hard to move, speak or swallow. Some people also develop Parkinsonism or progressive cerebellar ataxia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Abnormal lower motor neuron morphology: Very frequent (99-80%). Atypical behavior: Frequent (79-30%). Depression: Frequent (79-30%). Hallucinations: Frequent (79-30%). Apathy: Frequent (79-30%). Dysarthria: Frequent (79-30%). Parkinsonism: Frequent (79-30%). Dysphagia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Progressive cerebellar ataxia: Frequent (79-30%). Gliosis: Frequent (79-30%). Apraxia: Frequent (79-30%). Tetraparesis: Frequent (79-30%). Degeneration of the lateral corticospinal tracts: Frequent (79-30%). Paraparesis: Frequent (79-30%). Dyscalculia: Frequent (79-30%). Distal muscle weakness: Frequent (79-30%). Generalized amyotrophy: Frequent (79-30%). Proximal muscle weakness: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "The most common gene involved",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The most frequent genetic cause of amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD) is intronic hexanucleotide (G4C2) repeat expansions (HRE) in the C9orf72 gene."
+        }
+      ],
+      "value": "C9orf72"
+    },
+    {
+      "text": "How it is passed down in families",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "value": "Adult"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in one of the genes, most often C9orf72, is present in the cells. In many cases it is passed down from a parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S8",
+          "quote": "The most frequent genetic cause of amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD) is intronic hexanucleotide (G4C2) repeat expansions (HRE) in the C9orf72 gene."
+        }
+      ]
+    },
+    {
+      "text": "The changed gene makes abnormal RNA or proteins, or not enough of the normal protein. These contribute to neurological disorders.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The non-exclusive pathogenic mechanisms by which C9orf72 repeat expansions contribute to these neurological disorders include loss of C9orf72 function and gain-of-function determined by toxic RNA molecules and dipeptides repeats protein toxicity."
+        }
+      ]
+    },
+    {
+      "text": "Frontotemporal dementia is a group of brain conditions. It can change how a person acts and speaks. It can also cause shrinkage in certain parts of the brain. Amyotrophic lateral sclerosis is a fast-moving brain and nerve condition. It causes the cells that control movement to be lost. This leads to muscles wasting away and paralysis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Frontotemporal dementia refers to a group of neurodegenerative disorders characterized by behaviour and language alterations and focal brain atrophy. Amyotrophic lateral sclerosis is a rapidly progressing neurodegenerative disease characterized by loss of motor neurons resulting in muscle wasting and paralysis."
+        }
+      ]
+    },
+    {
+      "text": "The condition can cause changes in behaviour, speech and thinking, along with muscle weakness and wasting.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Abnormal lower motor neuron morphology: Very frequent (99-80%). Atypical behavior: Frequent (79-30%). Depression: Frequent (79-30%). Hallucinations: Frequent (79-30%). Apathy: Frequent (79-30%). Dysarthria: Frequent (79-30%). Parkinsonism: Frequent (79-30%). Dysphagia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Progressive cerebellar ataxia: Frequent (79-30%). Gliosis: Frequent (79-30%). Apraxia: Frequent (79-30%). Tetraparesis: Frequent (79-30%). Degeneration of the lateral corticospinal tracts: Frequent (79-30%). Paraparesis: Frequent (79-30%). Dyscalculia: Frequent (79-30%). Distal muscle weakness: Frequent (79-30%). Generalized amyotrophy: Frequent (79-30%). Proximal muscle weakness: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition starts in adult life.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adult",
+      "title": "Adult life"
+    }
+  ],
+  "body": [
+    {
+      "text": "The front and temporal lobes can shrink, leading to changes in behaviour, personality, speech and thinking. People may become less caring, act without thinking, or have trouble finding words.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Frontotemporal dementia refers to a group of neurodegenerative disorders characterized by behaviour and language alterations and focal brain atrophy."
+        },
+        {
+          "src": "S1",
+          "quote": "Atypical behavior: Frequent (79-30%). Depression: Frequent (79-30%). Hallucinations: Frequent (79-30%). Apathy: Frequent (79-30%). Dysarthria: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The motor nerves in the brain and spinal cord break down, causing muscles to become weak and waste away. This can make it hard to move the arms and legs, speak clearly or swallow.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Amyotrophic lateral sclerosis is a rapidly progressing neurodegenerative disease characterized by loss of motor neurons resulting in muscle wasting and paralysis."
+        },
+        {
+          "src": "S1",
+          "quote": "Distal muscle weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Generalized amyotrophy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Proximal muscle weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysphagia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysarthria: Frequent (79-30%)."
+        }
+      ],
+      "part": "Muscles and nerves",
+      "name": "Muscles and nerves"
+    },
+    {
+      "text": "Some people develop stiffness, tremors or unsteady walking, which can make it harder to stay balanced and move safely.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Parkinsonism: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Progressive cerebellar ataxia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Apraxia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tetraparesis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Paraparesis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Movement",
+      "name": "Movement"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [],
+  "treatments": [],
+  "family": [],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the most likely cause of these symptoms?",
+        "What tests do you need to do to be sure?",
+        "How will you monitor the condition over time?"
+      ]
+    },
+    {
+      "when": "When talking about family",
+      "qs": [
+        "What is the chance of my children inheriting this?",
+        "Should my siblings or children have genetic tests?",
+        "Can you refer us to a genetic counsellor?"
+      ]
+    },
+    {
+      "when": "When planning care",
+      "qs": [
+        "What kind of support can we get at home?",
+        "Who should we call if the symptoms get worse suddenly?",
+        "Are there any support groups or charities you can recommend?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

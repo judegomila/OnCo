@@ -1,0 +1,421 @@
+{
+  "orpha": "2576",
+  "slug": "mulibrey-nanism",
+  "name": "Mulibrey nanism",
+  "synonyms": [
+    "MUL",
+    "Mulibrey growth disorder",
+    "Muscle-liver-brain-eye nanism"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2576",
+      "url": "https://www.orpha.net/en/disease/detail/2576",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Brigant 2018: TRIMming down to TRIM37: Relevance to Inflammation, Cardiovascular Disorders, and Cancer in MULIBREY Nanism",
+      "url": "https://doi.org/10.3390/ijms20010067",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Upasana 2022: Wilms tumor with Mulibrey Nanism: A case report and review of literature",
+      "url": "https://doi.org/10.1002/cnr2.1512",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Gazzin 2023: Mulibrey nanism and immunological complications: a comprehensive case report and literature review",
+      "url": "https://doi.org/10.3389/fimmu.2023.1303251",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Piwar 2026: Mulibrey Nanism: Clinical Spectrum and Molecular Pathogenesis",
+      "url": "https://doi.org/10.3390/ijms27094074",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Mulibrey nanism is a rare inherited condition that affects growth and several body systems. It causes short stature, heart problems, and a higher chance of certain cancers.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Mulibrey nanism is a rare autosomal recessive multisystem disorder caused by biallelic loss of function variants in TRIM37 encoding a peroxisomal E3 ubiquitin ligase."
+      },
+      {
+        "src": "S5",
+        "quote": "the major determinant of morbidity and mortality is progressive cardiovascular disease, including constrictive pericarditis and restrictive cardiomyopathy"
+      },
+      {
+        "src": "S5",
+        "quote": "Additional features include metabolic dysfunction such as insulin resistance and type 2 diabetes, gonadal insufficiency, skeletal abnormalities including fibrous dysplasia, and an increased risk of benign and malignant tumours."
+      },
+      {
+        "src": "S1",
+        "quote": "Short stature: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Mulibrey nanism is a rare genetic condition caused by changes in the TRIM37 gene. It is inherited in an autosomal recessive pattern, meaning a child needs two changed copies of the gene to have the condition. The condition was first described in Finland, where a specific change in the gene is common, but it is now seen in families around the world.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Mulibrey nanism is a rare autosomal recessive multisystem disorder caused by biallelic loss of function variants in TRIM37 encoding a peroxisomal E3 ubiquitin ligase."
+        },
+        {
+          "src": "S5",
+          "quote": "Initially described in Finland, where it remains most prevalent due to a founder mutation, the condition is now recognized worldwide"
+        }
+      ]
+    },
+    {
+      "text": "The condition affects many parts of the body. People with Mulibrey nanism have severe growth problems that start before birth. They have a distinctive look, including a large head, a wide nose bridge, and a high-pitched voice. Their liver can be enlarged, and they may have problems with their eyes and bones.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "characterized by severe prenatal-onset growth failure, distinctive craniofacial features, radiological abnormalities, ocular findings, and hepatopathy"
+        },
+        {
+          "src": "S1",
+          "quote": "Macrocephaly: Very frequent (99-80%). Wide nasal bridge: Frequent (79-30%). Reduced tendon reflexes: Very frequent (99-80%). Intrauterine growth retardation: Very frequent (99-80%). Abnormally high-pitched voice: Very frequent (99-80%). Hepatomegaly: Frequent (79-30%). J-shaped sella turcica: Very frequent (99-80%). Short stature: Very frequent (99-80%). Cachexia: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The most serious part of the condition is the effect on the heart. The heart muscle can become stiff, and the sac around the heart can thicken and tighten. This can lead to heart failure. The heart problems are the main reason people with this condition become very ill or die.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the major determinant of morbidity and mortality is progressive cardiovascular disease, including constrictive pericarditis and restrictive cardiomyopathy"
+        },
+        {
+          "src": "S2",
+          "quote": "Constrictive pericarditis is the most serious anomaly of the disease and is present in about 20% of patients."
+        },
+        {
+          "src": "S4",
+          "quote": "In MUL, CHF is a cardinal feature, occurring in a significant proportion of patients and influencing prognosis."
+        }
+      ]
+    },
+    {
+      "text": "People with Mulibrey nanism are at a higher risk of developing certain cancers, especially a kidney cancer called Wilms tumor. They can also have problems with their metabolism, such as type 2 diabetes and fatty liver. Their immune system can be weak.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "an increased risk of benign and malignant tumours"
+        },
+        {
+          "src": "S3",
+          "quote": "The underlying TRIM37 mutation predisposes these children to develop tumors frequently. In the largest published series of MUL, 8% patients were reported to develop Wilms tumor (WT)."
+        },
+        {
+          "src": "S2",
+          "quote": "The patients have a deregulation of glucose and lipid metabolism, including type 2 diabetes, fatty liver, and hypertension."
+        },
+        {
+          "src": "S4",
+          "quote": "Although immune system impairment has been documented in MUL, the underlying mechanisms remain poorly understood."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is focused on managing the different problems that come up. There is no cure for the condition itself. Care is provided by a team of different specialists, including heart doctors, cancer doctors, and metabolic specialists. Early detection and treatment of heart problems is very important for a good outcome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Management remains supportive and requires multidisciplinary care with emphasis on early recognition and treatment of cardiac disease, metabolic complications, and malignancy risk."
+        },
+        {
+          "src": "S5",
+          "quote": "Prognosis is variable but improves with early diagnosis and appropriate surveillance."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Most serious feature",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Constrictive pericarditis is the most serious anomaly of the disease and is present in about 20% of patients."
+        }
+      ],
+      "value": "Constrictive pericarditis"
+    },
+    {
+      "text": "Cancer risk",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In the largest published series of MUL, 8% patients were reported to develop Wilms tumor (WT)."
+        }
+      ],
+      "value": "8% risk of Wilms tumor"
+    },
+    {
+      "text": "Where it is most common",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Initially described in Finland, where it remains most prevalent due to a founder mutation"
+        }
+      ],
+      "value": "Finland"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the TRIM37 gene",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "caused by biallelic loss of function variants in TRIM37"
+        }
+      ]
+    },
+    {
+      "text": "The TRIM37 gene makes a protein called a peroxisomal E3 ubiquitin ligase.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "TRIM37 encoding a peroxisomal E3 ubiquitin ligase"
+        }
+      ]
+    },
+    {
+      "text": "The gene is linked to several cell processes, including autophagy, centrosome integrity, extracellular matrix regulation, and immune cell function.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "linking it to mTORC1 TFEB signalling autophagy, centrosome integrity, extracellular matrix regulation, and immune cell function"
+        }
+      ]
+    },
+    {
+      "text": "This leads to problems with growth, the face and skull, the eyes, and the liver.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "characterized by severe prenatal-onset growth failure, distinctive craniofacial features, radiological abnormalities, ocular findings, and hepatopathy"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Childhood, Infancy, Neonatal."
+        },
+        {
+          "src": "S5",
+          "quote": "severe prenatal-onset growth failure"
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Growth is slower than expected"
+    },
+    {
+      "text": "In infancy and childhood",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Childhood, Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy, Childhood",
+      "title": "Features can begin in infancy and childhood"
+    },
+    {
+      "text": "In adolescence and adulthood",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The clinical course evolves across the lifespan from early growth and developmental abnormalities to progressive multisystem disease in adolescence and adulthood."
+        }
+      ],
+      "age": "Adolescence, Adulthood",
+      "title": "Problems can progress in adolescence and adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Heart",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the major determinant of morbidity and mortality is progressive cardiovascular disease, including constrictive pericarditis and restrictive cardiomyopathy"
+        }
+      ],
+      "part": "Heart",
+      "name": "Constrictive pericarditis and restrictive cardiomyopathy"
+    },
+    {
+      "text": "Kidneys",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In the largest published series of MUL, 8% patients were reported to develop Wilms tumor (WT)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Wilms tumor"
+    },
+    {
+      "text": "Liver",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "The patients have a deregulation of glucose and lipid metabolism, including type 2 diabetes, fatty liver, and hypertension."
+        }
+      ],
+      "part": "Liver",
+      "name": "Enlarged liver and fatty liver"
+    },
+    {
+      "text": "Immune system",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although immune system impairment has been documented in MUL, the underlying mechanisms remain poorly understood."
+        }
+      ],
+      "part": "Immune system",
+      "name": "Weak immune system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "In the reported cases, surgery, chemotherapy, and sometimes radiotherapy led to remission of the Wilms tumor.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "They were managed primarily with surgery, chemotherapy with/without radiotherapy, and all achieved remission."
+        }
+      ],
+      "name": "Surgery, chemotherapy, and radiotherapy",
+      "use": "To treat Wilms tumor",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In the reported case, intravenous immunoglobulin was started to support the immune system when lymphopenia developed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "She developed progressive lymphopenia starting at 10 years of age, leading to the initiation of intravenous immunoglobulin (IVIG) replacement therapy and infection prophylaxis."
+        }
+      ],
+      "name": "Intravenous immunoglobulin",
+      "use": "To support a weak immune system",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "What is the chance of having another child with the condition?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Care is supportive and involves a team of different specialists.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Management remains supportive and requires multidisciplinary care"
+        }
+      ],
+      "title": "Care team"
+    },
+    {
+      "text": "Outcomes can vary, but they improve with early diagnosis and appropriate surveillance.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Prognosis is variable but improves with early diagnosis and appropriate surveillance."
+        }
+      ],
+      "title": "Surveillance"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to find out what problems are present?",
+        "Who will be on our care team?",
+        "How often will we need to come for check-ups?"
+      ]
+    },
+    {
+      "when": "When managing the condition",
+      "qs": [
+        "What are the signs of heart problems we should look for?",
+        "How will we check for cancer?",
+        "What can we do to help with the metabolic problems?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the chances of having another child with the condition?",
+        "What kind of support is available for our family?",
+        "How will the condition change as my child gets older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact reason why the immune system is weak in Mulibrey nanism is not fully understood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although immune system impairment has been documented in MUL, the underlying mechanisms remain poorly understood."
+        }
+      ]
+    },
+    {
+      "text": "The best way to treat Wilms tumor in people with Mulibrey nanism is not known.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The published literature lacks data regarding the best treatment protocol and outcome of this cohort of children with WT and MUL."
+        }
+      ]
+    }
+  ]
+}

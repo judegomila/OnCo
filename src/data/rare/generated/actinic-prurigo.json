@@ -1,0 +1,497 @@
+{
+  "orpha": "330061",
+  "slug": "actinic-prurigo",
+  "name": "Actinic prurigo",
+  "synonyms": [
+    "Familial polymorphous light eruption of American Indians",
+    "Hereditary polymorphous light eruption of American Indians",
+    "Hutchinson summer prurigo",
+    "Hydroa aestivale"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:330061",
+      "url": "https://www.orpha.net/en/disease/detail/330061",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Lestarini 1999: The clinical features and management of actinic prurigo: a retrospective study",
+      "url": "https://doi.org/10.1111/j.1600-0781.1999.tb00082.x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Boontaveeyuwat 2025: 'Actinic Prurigo': A Phrase Describing Four Different Diseases in Four Different Continents: Systematic Review and Analysis",
+      "url": "https://doi.org/10.1111/phpp.70018",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Larney 2026: Shedding Light on Actinic Prurigo: A Systematic Review of Emerging Therapies",
+      "url": "https://doi.org/10.1111/ajd.70002",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Torres-Alvarez 2004: Pentoxifylline in the treatment of actinic prurigo. A preliminary report of 10 patients",
+      "url": "https://doi.org/10.1159/000077299",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Torres-Alvarez 1998: An immunohistochemical study of UV-induced skin lesions in actinic prurigo. Resistance of langerhans cells to UV light",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9649710/",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Valbuena 2020: Epidermal Langerhans cells resistance to solar-simulated radiation in actinic prurigo patients with low minimal erythema dose",
+      "url": "https://doi.org/10.1111/phpp.12514",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "NCT07055009: Multi-centred Clinico-genetic Study of Actinic Prurigo in Thailand",
+      "url": "https://clinicaltrials.gov/study/NCT07055009",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Actinic prurigo is a rare, chronic skin condition triggered by sunlight. It causes itchy, raised bumps on sun-exposed areas, often starting in childhood.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Actinic prurigo (AP) is a rare, idiopathic, acquired photodermatosis predominantly affecting indigenous populations in North, Central and South America. It is characterised by intensely pruritic papules and nodules on sun-exposed skin, with potential involvement of the lips and conjunctivae."
+      },
+      {
+        "src": "S5",
+        "quote": "Actinic prurigo (AP) is a chronic familial photodermatosis usually seen in Latin-American Mestizo and Indian populations. It frequently begins in childhood and is more prevalent in females."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Actinic prurigo is a rare, long-lasting skin condition caused by sunlight. We do not know exactly why it happens, but it is thought to be linked to the immune system. It mostly affects people from indigenous groups in the Americas. It causes very itchy bumps and lumps on skin that gets sun, and can also affect the lips and the inside of the eyelids.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Actinic prurigo (AP) is a rare, idiopathic, acquired photodermatosis predominantly affecting indigenous populations in North, Central and South America. It is characterised by intensely pruritic papules and nodules on sun-exposed skin, with potential involvement of the lips and conjunctivae."
+        },
+        {
+          "src": "S5",
+          "quote": "Actinic prurigo (AP) is a chronic familial photodermatosis usually seen in Latin-American Mestizo and Indian populations. It frequently begins in childhood and is more prevalent in females. The pathogenesis of AP has not been clearly elucidated, but previous studies have suggested an immune-mediated condition."
+        }
+      ]
+    },
+    {
+      "text": "Recent systematic reviews suggest that 'actinic prurigo' may describe four distinct clinical subtypes: eczematous patch, papular, labial, and nodular. These subtypes differ significantly in clinical features, geographical location, ethnicity, and HLA typing. There are currently no internationally agreed diagnostic criteria for the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Background There are no internationally agreed diagnostic criteria for actinic prurigo."
+        },
+        {
+          "src": "S3",
+          "quote": "Quantitative analysis confirmed the hypothesis that there are four clinically distinct subtypes of actinic prurigo: 'eczematous patch' (EP), 'papular' (P), 'labial' (L) and 'nodular' (N). They differ significantly in clinical features, geographical location, ethnicity of patients and HLA typing."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause is not fully understood, but research points to an abnormal immune response. Studies have shown that Langerhans cells in the skin of people with actinic prurigo are resistant to ultraviolet light, which may play a role in the disease's development. Increased expression of cell adhesion molecules in skin lesions also suggests immune cell activation.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Actinic prurigo is an inflammatory disease of the skin that appears to be mediated by an abnormal immune response."
+        },
+        {
+          "src": "S6",
+          "quote": "The resistance of Langerhans cells from patients with actinic prurigo to ultraviolet light may have an important role in the pathogenesis of this condition."
+        },
+        {
+          "src": "S6",
+          "quote": "The increased expression of adhesion molecules in the cell infiltrate of actinic prurigo, indicates that these cells are activated and suggests that they are involved in the skin damage seen in these patients."
+        }
+      ]
+    },
+    {
+      "text": "There are few treatments, and they often do not work well or can cause serious side effects. Basic care usually includes protecting the skin from the sun, using moisturisers, and applying steroid creams. For more severe cases, doctors have tried steroid tablets, azathioprine, and thalidomide, with mixed results. Newer evidence suggests that dupilumab and JAK inhibitors may help, but so far there are only a few case reports.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sun protection, emollients and topical steroid were the baseline treatment for all patients. Intralesional steroid, systemic steroid, psoralen plus ultraviolet A (PUVA), azathioprine and thalidomide were used in some patients, with variable results."
+        },
+        {
+          "src": "S4",
+          "quote": "Treatment options are limited and often ineffective or associated with an unacceptable safety profile."
+        },
+        {
+          "src": "S4",
+          "quote": "Emerging evidence suggests that dupilumab and JAK inhibitors may be effective in AP treatment. Evidence is limited to case reports with short follow-up durations."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "value": "Childhood"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial, Not applicable."
+        }
+      ],
+      "value": "Multigenic/multifactorial"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "Diagnostic criteria",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Background There are no internationally agreed diagnostic criteria for actinic prurigo."
+        }
+      ],
+      "value": "None agreed"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Genes may play a part. In particular, certain types of HLA (a group of proteins on the surface of cells that help the immune system) may make a person more likely to get the condition.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "As a rare chronic photodermatosis, AP has been observed to occur more frequently in individuals with certain genetic predispositions, particularly specific Human Leukocyte Antigen (HLA) types."
+        }
+      ]
+    },
+    {
+      "text": "Actinic prurigo is an inflammatory skin condition that appears to be mediated by an abnormal immune response.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Actinic prurigo is an inflammatory disease of the skin that appears to be mediated by an abnormal immune response."
+        }
+      ]
+    },
+    {
+      "text": "In the skin, Langerhans cells (a type of immune cell) do not move around normally after being exposed to ultraviolet light in people with actinic prurigo who have a low minimal erythema dose.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Epidermal Langerhans cells migration after ultraviolet radiation exposure is decreased in actinic prurigo patients with low MED as has been reported in PLE patients, especially, those with low MED or positive UVB provocation tests."
+        }
+      ]
+    },
+    {
+      "text": "This leads to the development of intensely itchy papules and nodules on sun-exposed areas.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is characterised by intensely pruritic papules and nodules on sun-exposed skin, with potential involvement of the lips and conjunctivae."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Childhood: The condition frequently begins in childhood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It frequently begins in childhood and is more prevalent in females."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Onset"
+    },
+    {
+      "text": "Adulthood: Some cases, particularly in certain populations, may have onset in adulthood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All of the patients had the onset in adulthood."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Intensely itchy papules and nodules appear on sun-exposed areas, predominantly on forearms and back of hands.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is characterised by intensely pruritic papules and nodules on sun-exposed skin, with potential involvement of the lips and conjunctivae."
+        },
+        {
+          "src": "S2",
+          "quote": "The condition was recognised by the presence of papules and nodules on the sun-exposed areas, predominantly on forearms and back of hands."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The lips can be involved in some cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is characterised by intensely pruritic papules and nodules on sun-exposed skin, with potential involvement of the lips and conjunctivae."
+        }
+      ],
+      "part": "Lips",
+      "name": "Lips"
+    },
+    {
+      "text": "The conjunctivae (the clear tissue covering the front of the eye) can be involved.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is characterised by intensely pruritic papules and nodules on sun-exposed skin, with potential involvement of the lips and conjunctivae."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "There are no internationally agreed diagnostic criteria for actinic prurigo.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Background There are no internationally agreed diagnostic criteria for actinic prurigo."
+        }
+      ]
+    },
+    {
+      "text": "In a study of 11 patients, the condition was recognised by small bumps and lumps on areas of skin that get sun, mostly on the forearms and back of the hands.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The condition was recognised by the presence of papules and nodules on the sun-exposed areas, predominantly on forearms and back of hands."
+        },
+        {
+          "src": "S2",
+          "quote": "Of the 11 cases found between 1990 and 1998, 10 were male."
+        }
+      ]
+    },
+    {
+      "text": "Phototests may show a lowered minimal erythemal dose to ultraviolet A or both ultraviolet A and ultraviolet B.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Phototests revealed lowered minimal erythemal dose (MED) to ultraviolet A (UVA) alone in 2 patients and lowered MED to both UVA and UVB in another 4 patients."
+        }
+      ]
+    },
+    {
+      "text": "Patch, photopatch, and histological examinations may not show significant findings.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patch, photopatch and histological examination did not show any significant finding."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Langerhans cell resistance to ultraviolet light is a possible common pathogenic mechanism between actinic prurigo and polymorphic light eruption.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Epidermal Langerhans cells migration after ultraviolet radiation exposure is decreased in actinic prurigo patients with low MED as has been reported in PLE patients, especially, those with low MED or positive UVB provocation tests."
+        },
+        {
+          "src": "S7",
+          "quote": "Langerhans cells resistance could be part of a common pathogenic mechanism in these two photodermatoses."
+        }
+      ],
+      "name": "Polymorphic light eruption"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Sun protection, emollients, and topical steroids are used as baseline treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sun protection, emollients and topical steroid were the baseline treatment for all patients."
+        }
+      ],
+      "name": "Sun protection, emollients, topical steroids",
+      "use": "Baseline treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Intralesional steroids, systemic steroids, psoralen plus ultraviolet A (PUVA), azathioprine, and thalidomide have been used in some patients with variable results.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Intralesional steroid, systemic steroid, psoralen plus ultraviolet A (PUVA), azathioprine and thalidomide were used in some patients, with variable results."
+        }
+      ],
+      "name": "Intralesional steroid, systemic steroid, PUVA, azathioprine, thalidomide",
+      "use": "Treatment of actinic prurigo",
+      "watch": "Variable results",
+      "standing": "In use"
+    },
+    {
+      "text": "Dupilumab has been successfully used in three patients, demonstrating significant improvement within weeks of initiation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Four publications described three patients successfully treated with dupilumab, demonstrating significant improvement within weeks of initiation."
+        }
+      ],
+      "name": "Dupilumab",
+      "use": "Treatment of actinic prurigo",
+      "watch": "Evidence limited to case reports with short follow-up",
+      "standing": "In use"
+    },
+    {
+      "text": "Three reports describe the successful use of two JAK inhibitors, tofacitinib and baricitinib, in three patients. Their symptoms improved quickly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Three reports detailed the successful use of the JAK inhibitors tofacitinib and baricitinib in three patients, leading to rapid symptom resolution."
+        }
+      ],
+      "name": "Tofacitinib, baricitinib",
+      "use": "Treatment of actinic prurigo",
+      "watch": "Evidence limited to case reports with short follow-up",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is described as familial and multigenic/multifactorial, suggesting a genetic component, but specific inheritance patterns are not clearly defined.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial, Not applicable."
+        },
+        {
+          "src": "S5",
+          "quote": "Actinic prurigo (AP) is a chronic familial photodermatosis usually seen in Latin-American Mestizo and Indian populations."
+        }
+      ],
+      "q": "Is there a genetic component to actinic prurigo?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Sun protection is a key part of managing the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sun protection, emollients and topical steroid were the baseline treatment for all patients."
+        }
+      ],
+      "title": "Sun protection"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Who is most affected by actinic prurigo?",
+      "a": {
+        "text": "Mostly affecting young American Indian girls.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Actinic prurigo (AP) is a rare photodermatosis, mostly affecting young American Indian girls."
+          }
+        ]
+      },
+      "b": {
+        "text": "More prevalent in females, usually seen in Latin-American Mestizo and Indian populations.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Actinic prurigo (AP) is a chronic familial photodermatosis usually seen in Latin-American Mestizo and Indian populations. It frequently begins in childhood and is more prevalent in females."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What are the specific diagnostic criteria for actinic prurigo in my case?",
+        "Could my symptoms be caused by a different condition, such as polymorphic light eruption?",
+        "What tests can confirm the diagnosis and rule out other causes?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the most effective treatment options for my specific subtype of actinic prurigo?",
+        "What are the potential side effects of the medications being considered?",
+        "How can I manage my symptoms between medical appointments?"
+      ]
+    },
+    {
+      "when": "Lifestyle",
+      "qs": [
+        "What specific sun protection measures should I take to prevent flare-ups?",
+        "Are there any dietary or lifestyle changes that could help manage my condition?",
+        "How can I support my child's emotional well-being while dealing with this chronic condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The pathogenesis of actinic prurigo has not been clearly elucidated.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The pathogenesis of AP has not been clearly elucidated, but previous studies have suggested an immune-mediated condition."
+        }
+      ]
+    },
+    {
+      "text": "There are no internationally agreed diagnostic criteria for actinic prurigo.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Background There are no internationally agreed diagnostic criteria for actinic prurigo."
+        }
+      ]
+    },
+    {
+      "text": "We still need more research to learn how well new treatments such as dupilumab and JAK inhibitors work, whether they are safe, and what happens over the long term.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This systematic review evaluates the existing evidence on the use of dupilumab and Janus kinase (JAK) inhibitors for AP management."
+        },
+        {
+          "src": "S4",
+          "quote": "Further studies are necessary to establish the efficacy, safety and long-term outcomes of these novel therapies."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "orpha": "128",
+  "slug": "diphyllobothriasis",
+  "name": "Diphyllobothriasis",
+  "synonyms": [
+    "Bothriocephalosis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:128",
+      "url": "https://www.orpha.net/en/disease/detail/128",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ikuno 2018: Epidemiology of Diphyllobothrium nihonkaiense Diphyllobothriasis, Japan, 2001-2016",
+      "url": "https://doi.org/10.3201/eid2408.171454",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Bronshteĭn 1993: [An analysis of the results of clinical trials of praziquantel analogs in intestinal cestode and trematode infections. 1. The treatment of intestinal cestode infections (diphyllobothriasis, taeniasis, hymenolepiasis)]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8041313/",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Diphyllobothriasis is a tapeworm infection of the gut, usually from eating raw or undercooked fish. It often causes no symptoms, but can bring mild stomach upset or visible worm segments in the stool.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Diphyllobothriasis caused by the adult tapeworm Diphyllobothrium nihonkaiense (proposed as Dibothriocephalus nihonkaiensis in 2017), an infection closely associated with the consumption of raw Pacific salmon, is the most frequently occurring foodborne parasitic infection in Japan."
+      },
+      {
+        "src": "S2",
+        "quote": "D. nihonkaiense infections are generally asymptomatic or induce relatively mild symptoms, such as mild diarrhea and abdominal pain."
+      },
+      {
+        "src": "S2",
+        "quote": "Most patients noticed they expelled strobilae when they defecated"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Diphyllobothriasis is an intestinal infection caused by Diphyllobothrium tapeworms, most often acquired by eating raw or undercooked fish containing the larval plerocercoid stage. In Japan, D. nihonkaiense is the predominant species, strongly linked to raw Pacific salmon.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diphyllobothriasis caused by the adult tapeworm Diphyllobothrium nihonkaiense (proposed as Dibothriocephalus nihonkaiensis in 2017), an infection closely associated with the consumption of raw Pacific salmon, is the most frequently occurring foodborne parasitic infection in Japan."
+        },
+        {
+          "src": "S2",
+          "quote": "In the second intermediate host, procercoids develop into plerocercoids, the larval form needed to infect the definitive host (e.g., humans)."
+        }
+      ]
+    },
+    {
+      "text": "The adult worm can grow over 10 metres and releases eggs into the stool. Diagnosis is made by finding these eggs or segments in faeces, sometimes confirmed by molecular methods.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Inside humans, the parasite can grow > 10 m in length. Adult worms lay millions of eggs, and these eggs are excreted in feces."
+        },
+        {
+          "src": "S2",
+          "quote": "We identified proglottids by their morphologic and morphometric markers, such as length and width of mature proglottids and ratio, number, shape, and position of the hermaphrodite genitalia; we also noted the shape and size of the scolex (if available) and the eggs in the uterus."
+        },
+        {
+          "src": "S2",
+          "quote": "restriction fragment length polymorphism analysis with PCR-amplified cytochrome c oxidase subunit 1 ( cox1 ) gene fragment (249-bp long corresponding to base pairs 880–1128) was introduced to confirm diphyllobothriid species"
+        }
+      ]
+    },
+    {
+      "text": "Clinical presentation is usually mild or absent. In a Japanese survey, 37.1% of patients were asymptomatic, while others reported light diarrhoea, abdominal pain or discomfort. Many patients were distressed by seeing worm segments in their stool.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Of the 78 patients indicating clinical symptoms, 29 (37.1%) were asymptomatic. Light diarrhea occurred in 28 (34.0%) patients; abdominal pain in 18 (22.0%) patients; abdominal discomfort in 4 (4.9%) patients; and constipation, vomiting, and weight loss in 1 patient each."
+        },
+        {
+          "src": "S2",
+          "quote": "Most patients experienced mental distress over defecating and discharging proglottids."
+        }
+      ]
+    },
+    {
+      "text": "Praziquantel is the recommended first-line treatment. A single dose of 15 mg/kg showed 91.4% efficacy in diphyllobothriasis in clinical trials. Cure is confirmed by detecting the worm head (scolex) in the stool; if not seen, faeces should be checked for further segments or eggs for 2 to 3 months.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Praziquantel is recommended as the first-choice anthelminthic drug for diphyllobothriasis, and this drug was used in all the cases in this study."
+        },
+        {
+          "src": "S4",
+          "quote": "Prasiquantel single dose (15 mg/kg) efficacies in diphyllobothriasis, taeniarhynchiasis, and taeniasis made up 91.4, 98.5, and 100%, respectively."
+        },
+        {
+          "src": "S2",
+          "quote": "To prevent recurrence, excretion of the scolex in the feces must be confirmed. If excretion is not detected, further observation of the feces for discharged proglottids or eggs is needed for 2–3 more months."
+        }
+      ]
+    },
+    {
+      "text": "Prevention means not eating raw or undercooked fish. Cooking salmon to 55°C, or freezing it at −8°C for 12 hours or at −10°C for 6 hours, kills the larvae that can infect people. The US Food and Drug Administration says fish should be frozen at −35°C for 15 hours or at −20°C for 7 days before it is eaten raw.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most effective prevention method for diphyllobothriasis is to avoid the consumption of raw and undercooked Pacific salmon. If the salmon is cooked at 55°C or frozen at either −8°C for 12 hours or −10°C for 6 hours, plerocercoids in the salmon are killed, and their infectivity is lost."
+        },
+        {
+          "src": "S2",
+          "quote": "The US Food and Drug Administration recommends that fish be frozen at −35°C for 15 hours or −20°C for 7 days before consumption of raw or poorly cooked fish."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common cause in Japan",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We report 958 cases of cestodiasis occurring in Japan during 2001-2016. The predominant pathogen was Diphyllobothrium nihonkaiense tapeworm (n = 825), which caused 86.1% of all cases."
+        }
+      ],
+      "value": "86.1% of Japanese cestode cases (2001 to 2016) were D. nihonkaiense"
+    },
+    {
+      "text": "Typical symptoms",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "D. nihonkaiense infections are generally asymptomatic or induce relatively mild symptoms, such as mild diarrhea and abdominal pain."
+        }
+      ],
+      "value": "Often no symptoms, or mild diarrhoea and stomach pain"
+    },
+    {
+      "text": "Treatment efficacy",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Prasiquantel single dose (15 mg/kg) efficacies in diphyllobothriasis, taeniarhynchiasis, and taeniasis made up 91.4, 98.5, and 100%, respectively."
+        }
+      ],
+      "value": "Praziquantel single dose 15 mg/kg: 91.4% efficacy in diphyllobothriasis"
+    },
+    {
+      "text": "Worm size",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Inside humans, the parasite can grow > 10 m in length."
+        }
+      ],
+      "value": "Adult worm can grow over 10 metres"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The larva develops into an adult tapeworm inside humans.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the second intermediate host, procercoids develop into plerocercoids, the larval form needed to infect the definitive host (e.g., humans)."
+        },
+        {
+          "src": "S2",
+          "quote": "Inside humans, the parasite can grow > 10 m in length."
+        }
+      ]
+    },
+    {
+      "text": "The adult worm releases eggs into the stool.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Adult worms lay millions of eggs, and these eggs are excreted in feces."
+        }
+      ]
+    },
+    {
+      "text": "Most people feel well, but some notice mild stomach symptoms or see worm segments in their faeces.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "D. nihonkaiense infections are generally asymptomatic or induce relatively mild symptoms, such as mild diarrhea and abdominal pain."
+        },
+        {
+          "src": "S2",
+          "quote": "Most patients noticed they expelled strobilae when they defecated"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infection can occur at any age. In a Japanese survey, patients ranged from 2 years to over 90 years, with most between 20 and 60.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In total, 114 patients indicated their age; age ranged from 2 years to >90 years, but most patients (of either sex) were in the 20–60-year age range."
+        }
+      ],
+      "age": "All ages",
+      "title": "Age range"
+    }
+  ],
+  "body": [
+    {
+      "text": "It can cause mild diarrhoea, abdominal pain or discomfort, and visible worm segments in the stool.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "D. nihonkaiense infections are generally asymptomatic or induce relatively mild symptoms, such as mild diarrhea and abdominal pain."
+        },
+        {
+          "src": "S2",
+          "quote": "Most patients noticed they expelled strobilae when they defecated"
+        },
+        {
+          "src": "S2",
+          "quote": "abdominal discomfort in 4 (4.9%) patients"
+        }
+      ],
+      "part": "Gut",
+      "name": "Gut"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made by finding tapeworm eggs or segments (proglottids) in faecal samples. Morphology and size are used for identification, and molecular methods (PCR) can confirm the species.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We identified proglottids by their morphologic and morphometric markers, such as length and width of mature proglottids and ratio, number, shape, and position of the hermaphrodite genitalia; we also noted the shape and size of the scolex (if available) and the eggs in the uterus."
+        },
+        {
+          "src": "S2",
+          "quote": "restriction fragment length polymorphism analysis with PCR-amplified cytochrome c oxidase subunit 1 ( cox1 ) gene fragment (249-bp long corresponding to base pairs 880–1128) was introduced to confirm diphyllobothriid species"
+        }
+      ]
+    },
+    {
+      "text": "Some cases are found incidentally, for example during a colonoscopy. Species identification can be confused, as D. latum was long assumed to be the cause in Japan before D. nihonkaiense was identified.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "for 8 patients, the strobilae were incidentally detected during colonoscopy."
+        },
+        {
+          "src": "S2",
+          "quote": "This belief has caused confusion over diagnostics; whether the cases of diphyllobothriasis reported in Japan in the past were caused by D. latum tapeworm or another species was debatable."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Praziquantel is the recommended first-choice drug for diphyllobothriasis. A single dose of 15 mg/kg showed 91.4% efficacy in clinical trials. Cure is confirmed by finding the scolex in the stool; if not seen, faeces are checked for 2 to 3 more months.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Praziquantel is recommended as the first-choice anthelminthic drug for diphyllobothriasis, and this drug was used in all the cases in this study."
+        },
+        {
+          "src": "S4",
+          "quote": "Prasiquantel single dose (15 mg/kg) efficacies in diphyllobothriasis, taeniarhynchiasis, and taeniasis made up 91.4, 98.5, and 100%, respectively."
+        },
+        {
+          "src": "S2",
+          "quote": "To prevent recurrence, excretion of the scolex in the feces must be confirmed. If excretion is not detected, further observation of the feces for discharged proglottids or eggs is needed for 2–3 more months."
+        }
+      ],
+      "name": "Praziquantel",
+      "use": "First-line treatment for diphyllobothriasis",
+      "watch": "Cure must be confirmed by finding the scolex in stool; if not seen, check faeces for 2 to 3 more months",
+      "standing": "In use"
+    },
+    {
+      "text": "Cooking fish to 55°C, or freezing it at −8°C for 12 hours or at −10°C for 6 hours, kills the larvae that can infect people. The US Food and Drug Administration says fish should be frozen at −35°C for 15 hours or at −20°C for 7 days before it is eaten raw.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If the salmon is cooked at 55°C or frozen at either −8°C for 12 hours or −10°C for 6 hours, plerocercoids in the salmon are killed, and their infectivity is lost."
+        },
+        {
+          "src": "S2",
+          "quote": "The US Food and Drug Administration recommends that fish be frozen at −35°C for 15 hours or −20°C for 7 days before consumption of raw or poorly cooked fish."
+        }
+      ],
+      "name": "Cooking or freezing fish",
+      "use": "Prevention of infection",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Diphyllobothriasis is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Many patients feel distressed by seeing worm segments in their stool.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most patients experienced mental distress over defecating and discharging proglottids."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm the type of tapeworm?",
+        "How long should I check my stool after treatment?",
+        "Could this have been picked up from a specific meal?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What is the best treatment for my case?",
+        "How will we know the worm is gone?",
+        "Are there any side effects I should watch for?"
+      ]
+    },
+    {
+      "when": "Prevention",
+      "qs": [
+        "How should I cook or freeze fish to be safe?",
+        "Can my family members get it from the same source?",
+        "When is it safe to eat raw fish again?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

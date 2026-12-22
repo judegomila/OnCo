@@ -1,0 +1,309 @@
+{
+  "orpha": "98957",
+  "slug": "gelatinous-drop-like-corneal-dystrophy",
+  "name": "Gelatinous drop-like corneal dystrophy",
+  "synonyms": [
+    "GDCD",
+    "Primary familial amyloidosis of the cornea",
+    "Subepithelial amyloidosis of the cornea"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:98957",
+      "url": "https://www.orpha.net/en/disease/detail/98957",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Maeno 2020: Efficacy of therapeutic soft contact lens in the management of gelatinous drop-like corneal dystrophy",
+      "url": "https://doi.org/10.1136/bjophthalmol-2018-313809",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Kaza 2017: Gelatinous drop-like corneal dystrophy: a review",
+      "url": "https://doi.org/10.1136/bjophthalmol-2016-309555",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Maimaitiming 2025: A Novel Homozygous Nonsense Mutation in TACSTD2 Gene Causes Gelatinous Drop-like Corneal Dystrophy in a Chinese Consanguineous Family: A Case Report and Literature Review",
+      "url": "https://doi.org/10.1097/ico.0000000000003883",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Gelatinous drop-like corneal dystrophy is a rare inherited condition where abnormal protein deposits build up in the clear front layer of the eye. It usually starts in childhood and can cause blurred vision and light sensitivity.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Gelatinous drop-like corneal dystrophy (GDLD) is a rare autosomal recessive form of corneal dystrophy characterised by subepithelial and stromal amyloid deposits."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Childhood."
+      },
+      {
+        "src": "S1",
+        "quote": "Photophobia: Very frequent (99-80%). Blurred vision: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Gelatinous drop-like corneal dystrophy is a rare autosomal recessive condition caused by mutations in the TACSTD2 gene. It is characterised by the build-up of amyloid, a type of protein, in the subepithelial and stromal layers of the cornea. The point prevalence is 1 to 9 per 1,000,000 in both Japan and Europe.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Gelatinous drop-like corneal dystrophy (GDLD) is a rare autosomal recessive form of corneal dystrophy characterised by subepithelial and stromal amyloid deposits."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: TACSTD2."
+        },
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Japan: 1-9 / 1 000 000. Point prevalence, Europe: 1-9 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "The condition usually presents in the first two decades of life. It begins with small nodular lesions under the surface of the cornea, which later join together to form larger, mulberry-like opacities. These deposits can lead to symptoms including blurred vision and reduced visual acuity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It usually presents in the first two decades of life with subepithelial nodular lesions that later coalesce to form mulberry-like opacities."
+        },
+        {
+          "src": "S1",
+          "quote": "Blurred vision: Very frequent (99-80%). Blepharospasm: Frequent (79-30%). Reduced visual acuity: Frequent (79-30%). Subepithelial corneal opacities: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Management of the condition is challenging because surgical treatments are often required but recurrence of the deposits remains a major problem. A retrospective study of 20 patients (40 eyes) at Osaka University Hospital found that wearing therapeutic soft contact lenses was associated with a slower progression of nodular lesions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although various surgical modalities have been attempted, recurrence remains a major challenge."
+        },
+        {
+          "src": "S2",
+          "quote": "This was a retrospective, consecutive, observational case series, including 20 patients (40 eyes) with GDLD treated in Osaka University Hospital within the last 15 years."
+        },
+        {
+          "src": "S2",
+          "quote": "We found a significantly lower rate of progression in GDLD nodular lesions in patients wearing SCLs compared with those who did not (p=0.0179)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Japan: 1-9 / 1 000 000. Point prevalence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        },
+        {
+          "src": "S3",
+          "quote": "It usually presents in the first two decades of life"
+        }
+      ],
+      "value": "Childhood"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: TACSTD2."
+        }
+      ],
+      "value": "TACSTD2"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the TACSTD2 gene leads to the build-up of a protein called amyloid in the cornea.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: TACSTD2."
+        },
+        {
+          "src": "S3",
+          "quote": "characterised by subepithelial and stromal amyloid deposits"
+        }
+      ]
+    },
+    {
+      "text": "The amyloid forms small nodules under the surface of the cornea, usually in childhood or the first two decades of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It usually presents in the first two decades of life with subepithelial nodular lesions"
+        }
+      ]
+    },
+    {
+      "text": "Over time, these nodules join together to form larger, mulberry-like opacities that cloud the cornea.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "that later coalesce to form mulberry-like opacities"
+        }
+      ]
+    },
+    {
+      "text": "The clouding and surface changes cause symptoms such as blurred vision, light sensitivity, and a feeling of grit in the eye.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Photophobia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Blurred vision: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Corneal foreign body sensation: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition usually starts in childhood, with small nodules forming under the corneal surface.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        },
+        {
+          "src": "S3",
+          "quote": "It usually presents in the first two decades of life with subepithelial nodular lesions"
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "The nodules can join together to form larger, mulberry-like opacities.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It usually presents in the first two decades of life with subepithelial nodular lesions that later coalesce to form mulberry-like opacities."
+        }
+      ],
+      "age": "First two decades",
+      "title": "First two decades"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition affects the cornea, the clear front part of the eye. It causes deposits of amyloid protein, which can lead to opacities, blurred vision, light sensitivity, and a feeling of a foreign body in the eye. It can also cause the eyelids to spasm (blepharospasm) and extra blood vessels to grow into the cornea (neovascularization).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "characterised by subepithelial and stromal amyloid deposits"
+        },
+        {
+          "src": "S1",
+          "quote": "Photophobia: Very frequent (99-80%). Blurred vision: Very frequent (99-80%). Blepharospasm: Frequent (79-30%). Reduced visual acuity: Frequent (79-30%). Subepithelial corneal opacities: Frequent (79-30%). Epiphora: Frequent (79-30%). Conjunctival amyloidosis: Frequent (79-30%). Corneal neovascularization: Frequent (79-30%). Corneal foreign body sensation: Frequent (79-30%). Ocular pain: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Surgery, such as keratoplasty, has been used to treat the condition. In one reported case, a person received multiple keratoplasties. Recurrence of the deposits remains a major challenge.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although various surgical modalities have been attempted, recurrence remains a major challenge."
+        },
+        {
+          "src": "S4",
+          "quote": "The patient with GDLD received multiple keratoplasties"
+        }
+      ],
+      "name": "Surgery (keratoplasty)",
+      "use": "To remove the cloudy cornea and replace it with a healthy one",
+      "watch": "Recurrence of the deposits is a major challenge, and multiple surgeries may be needed.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way. This means a person needs to inherit two copies of the changed gene, one from each parent, to have the condition. Parents who carry one copy of the changed gene are usually healthy but can pass it on to their children. In one reported case, genetic testing was done for all family members.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S4",
+          "quote": "We performed genetic testing and clinical evaluations on all family members."
+        }
+      ],
+      "q": "Inheritance"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests can confirm the diagnosis for my child?",
+        "How often will we need to check the eyes?",
+        "What are the early signs that the condition is getting worse?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "Could therapeutic soft contact lenses help slow the progression in my child's case?",
+        "What are the risks and benefits of surgery, and how likely is it that the deposits will come back?",
+        "What can we do at home to help with light sensitivity and discomfort?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Should other family members have genetic testing?",
+        "What are the chances of my other children developing this condition?",
+        "Is there a support group or specialist centre we can connect with?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

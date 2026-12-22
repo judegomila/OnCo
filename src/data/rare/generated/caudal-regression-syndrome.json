@@ -1,0 +1,561 @@
+{
+  "orpha": "3027",
+  "slug": "caudal-regression-syndrome",
+  "name": "Caudal regression syndrome",
+  "synonyms": [
+    "Caudal dysgenesis syndrome",
+    "Caudal dysplasia",
+    "Caudal regression sequence"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3027",
+      "url": "https://www.orpha.net/en/disease/detail/3027",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Adra 1994: Caudal regression syndrome: etiopathogenesis, prenatal diagnosis, and perinatal management",
+      "url": "https://doi.org/10.1097/00006254-199407000-00028",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Esposito 2022: Continence management in children with severe caudal regression syndrome: role of multidisciplinary team and long-term follow-up",
+      "url": "https://doi.org/10.1007/s00383-022-05168-1",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Alomar 2022: Neurogenic Bladder-Induced Stone in a Pelvic Kidney of a Caudal Regression Syndrome Patient: Management of a Complex Case",
+      "url": "https://doi.org/10.7759/cureus.25479",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Warner 2020: Caudal Regression Syndrome-A Review Focusing on Genetic Associations",
+      "url": "https://doi.org/10.1016/j.wneu.2020.03.057",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Jasiewicz 2023: Caudal Regression Syndrome-A Narrative Review: An Orthopedic Point of View",
+      "url": "https://doi.org/10.3390/children10030589",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Krishnan 2024: Clinical and radiological evaluation of caudal regression syndrome",
+      "url": "https://doi.org/10.1007/s00247-024-05945-1",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Szumera 2018: Atypical caudal regression syndrome with agenesis of lumbar spine and presence of sacrum - case report and literature review",
+      "url": "https://doi.org/10.1080/10790268.2017.1369211",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Taylor 2019: Caudal regression syndrome in a fetus of a glucokinase-maturity-onset diabetes of the young pregnancy",
+      "url": "https://doi.org/10.1111/dme.13844",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Shigenobu 2022: Pregnancy in a patient with caudal regression syndrome following continent bladder reconstruction",
+      "url": "https://doi.org/10.1111/jog.15334",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Elanjian 2026: Patient- and parent-reported quality of life characteristics among a large cohort of individuals with caudal regression syndrome",
+      "url": "https://doi.org/10.1016/j.jpurol.2026.106369",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Caudal regression syndrome is a rare birth condition where the lower spine does not form fully. It can affect the legs, bladder, bowel and heart, with symptoms ranging from mild to severe.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Caudal regression syndrome represents a continuum of congenital malformations ranging from agenesis of the lumbosacral spine to the most severe cases of sirenomelia with lower extremities fusion and major visceral anomalies."
+      },
+      {
+        "src": "S3",
+        "quote": "Caudal regression syndrome (CRS) is a rare congenital abnormality including orthopedic deformities, urological, anorectal, and cardiac malformations."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Caudal regression syndrome is a spectrum of congenital malformations affecting the lower body, ranging from partial sacral absence to severe sirenomelia. The condition involves structures from all three embryonic layers and is often associated with genitourinary, gastrointestinal, and cardiac anomalies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Caudal regression syndrome represents a continuum of congenital malformations ranging from agenesis of the lumbosacral spine to the most severe cases of sirenomelia with lower extremities fusion and major visceral anomalies."
+        },
+        {
+          "src": "S6",
+          "quote": "Caudal regression syndrome (CRS) represents a spectrum of clinical phenotypes with varying degrees of malformation of the lower body with involvement of structures deriving from all 3 layers of the trilaminar embryo."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause is not fully understood, but maternal diabetes is a significant risk factor. Genetic and environmental factors are also believed to contribute to the condition's development.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The etiology of this syndrome is not well known. Maternal diabetes, genetic predisposition, and vascular hypoperfusion have been suggested as possible causative factors."
+        },
+        {
+          "src": "S6",
+          "quote": "CRS pathobiology is complex and multifactorial with a significant contribution from environmental factors as evidenced in twin studies."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is typically made prenatally using ultrasound and MRI, or postnatally through imaging. Early diagnosis is essential for planning management and improving outcomes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ultrasonography is the diagnostic tool of choice revealing the absent distal vertebrae of the fetal spine."
+        },
+        {
+          "src": "S8",
+          "quote": "Antenatal diagnosis on obstetric ultrasound and evaluation with fetal MRI is ideal. Early postnatal diagnosis and/or detailed evaluation with MRI is essential for early management to improve outcomes."
+        }
+      ]
+    },
+    {
+      "text": "Management requires a multidisciplinary approach involving urologists, neurosurgeons, orthopedic surgeons, and other specialists. Treatment focuses on managing bladder and bowel function and preserving renal function.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "All patients have been followed by a multidisciplinary team composed by urologists, neurosurgeons, neonatal and digestive surgeons, orthopedic surgeon, physiatrists and psychologists."
+        },
+        {
+          "src": "S3",
+          "quote": "a multidisciplinary team is also mandatory for a correct bladder and bowel management, in order to maintain continence and preserve renal function, improve quality of life and increase self-esteem."
+        }
+      ]
+    },
+    {
+      "text": "Long-term outcomes vary, with many individuals achieving normal mental function but facing challenges with mobility, continence, and renal health. Quality of life studies indicate that functional capacity and psychosocial support are key determinators of well-being.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surviving infants have usually a normal mental function and they require extensive urologic and orthopedic assistance."
+        },
+        {
+          "src": "S13",
+          "quote": "Mobility and independence emerged as key QoL determinants, highlighting the importance of prioritizing functional and psychosocial support in CRS management."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth in Australia",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Australia: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Association with maternal diabetes",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Maternal diabetes: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Mental function in surviving infants",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surviving infants have usually a normal mental function"
+        }
+      ],
+      "value": "Usually normal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Factors such as maternal diabetes or genetic issues may disrupt the development of the lower spine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Maternal diabetes, genetic predisposition, and vascular hypoperfusion have been suggested as possible causative factors."
+        }
+      ]
+    },
+    {
+      "text": "People with caudal regression syndrome often have problems with bladder and bowel control.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Genitourinary and gastrointestinal anomalies are common, with neurogenic bladder and bowel incontinence."
+        }
+      ]
+    },
+    {
+      "text": "The condition can affect the heart and other organs, leading to a range of complex health issues.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Caudal regression syndrome (CRS) is a rare congenital abnormality including orthopedic deformities, urological, anorectal, and cardiac malformations."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: The condition can be detected during pregnancy using ultrasound.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ultrasonography is the diagnostic tool of choice revealing the absent distal vertebrae of the fetal spine."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Prenatal detection"
+    },
+    {
+      "text": "At birth: Babies may show physical signs such as leg deformities or pelvic abnormalities, leading to diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis of severe CRS was made at birth because of the typical deformities of the pelvis (fusion of the iliac wings), and of the lower extremities (undeveloped legs with flexion of the knees, clubfoot)."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Birth diagnosis"
+    },
+    {
+      "text": "Childhood: Ongoing management focuses on bladder control.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "All patients were started with an earlier clean intermittent catheterization (CIC) regimen."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Management and monitoring"
+    }
+  ],
+  "body": [
+    {
+      "text": "The lower spine may be underdeveloped or absent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Aplasia/Hypoplasia of the sacrum: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spinal abnormalities"
+    },
+    {
+      "text": "The legs may be fused in severe cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the most severe cases of sirenomelia with lower extremities fusion"
+        }
+      ],
+      "part": "Legs",
+      "name": "Lower limb deformities"
+    },
+    {
+      "text": "Neurogenic bladder is common, which can lead to kidney damage if not managed properly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Their long-term morbidity consists mostly of neurogenic bladder dysfunction resulting in progressive renal damage"
+        }
+      ],
+      "part": "Bladder and kidneys",
+      "name": "Urological issues"
+    },
+    {
+      "text": "Bowel incontinence is a frequent symptom.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Bowel incontinence: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bowel",
+      "name": "Bowel dysfunction"
+    },
+    {
+      "text": "Cardiac malformations can occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Caudal regression syndrome (CRS) is a rare congenital abnormality including orthopedic deformities, urological, anorectal, and cardiac malformations."
+        }
+      ],
+      "part": "Heart",
+      "name": "Cardiac anomalies"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Prenatal diagnosis is often made using ultrasound, which can show absent lower vertebrae. MRI may be used for more detailed evaluation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ultrasonography is the diagnostic tool of choice revealing the absent distal vertebrae of the fetal spine."
+        },
+        {
+          "src": "S2",
+          "quote": "Amnioinfusion and magnetic resonance imaging (MRI) are of help in better evaluation of the fetal anatomy in cases with oligohydramnios."
+        }
+      ]
+    },
+    {
+      "text": "Postnatal diagnosis involves imaging such as X-rays and MRI to assess the extent of spinal and pelvic abnormalities.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "On admission, patients were screened for CRS with sacrum, spine and legs X-ray, spine MRI, renal ultrasound, voiding cystography and urodynamic, and renography."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Caudal regression syndrome has similar presentations to VACTERL association, which involves similar developmental defects.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There appears to be a significant overlap in potential genetic targets with CRS and other developmental syndromes with similar presentations, such as VACTERL (vertebral defects, anal atresia, cardiac defects, tracheo-esophageal fistula, renal anomalies, and limb abnormalities) association."
+        }
+      ],
+      "name": "VACTERL association"
+    },
+    {
+      "text": "Other developmental syndromes with similar presentations may need to be considered.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There appears to be a significant overlap in potential genetic targets with CRS and other developmental syndromes with similar presentations"
+        }
+      ],
+      "name": "Other developmental syndromes"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Clean intermittent catheterization (CIC) is used to manage bladder function.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "All patients were started with an earlier clean intermittent catheterization (CIC) regimen."
+        }
+      ],
+      "name": "Clean intermittent catheterization (CIC)",
+      "use": "Bladder management",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Oxybutynin is a medication that can be effective or well-tolerated for bladder symptoms in some patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In 3 patients oxybutynin has been effective or well tolerated"
+        }
+      ],
+      "name": "Oxybutynin",
+      "use": "Bladder symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Onabotulinumtoxin A is used for bladder management.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "while in other 3 onabotulinumtoxin A has been used"
+        }
+      ],
+      "name": "Onabotulinumtoxin A",
+      "use": "Bladder management",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Vesicoureteral reimplantation is a surgical procedure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Vesicoureteral reimplantation has been performed in 1 patient"
+        }
+      ],
+      "name": "Vesicoureteral reimplantation",
+      "use": "Surgical procedure",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Bladder augmentation with ileum and appendicostomy (Mitrofanoff) is a surgery that was needed by two patients in this study to help manage their bladder.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "On long-term, 2 patients required bladder augmentation with ileum and appendicostomy (Mitrofanoff)"
+        }
+      ],
+      "name": "Bladder augmentation with ileum and appendicostomy (Mitrofanoff)",
+      "use": "Surgery",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Percutaneous nephrolithotomy (PCNL) is used to treat kidney stones in patients with caudal regression syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "PCNL may be done safely with minimum morbidity in patients with caudal regression syndrome by utilizing adult equipment for heavy stone burdens"
+        }
+      ],
+      "name": "Percutaneous nephrolithotomy (PCNL)",
+      "use": "Kidney stones",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery in caudal regression syndrome is challenging and carries a high risk of complications.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "surgery in caudal regression syndrome is challenging and bears high risk of complications."
+        }
+      ],
+      "name": "Surgery",
+      "use": "Surgical correction",
+      "watch": "High risk of complications",
+      "standing": "In use"
+    },
+    {
+      "text": "Physical rehabilitation is indicated to improve quality of life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Neurosurgical and orthopedic intervention with physical rehabilitation is indicated to improve the quality of their lives."
+        }
+      ],
+      "name": "Physical rehabilitation",
+      "use": "Improving quality of life",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "It is often sporadic. Maternal diabetes is a significant risk factor.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "A majority of caudal regression cases are sporadic but maternal pre-gestational diabetes mellitus is an important risk factor."
+        }
+      ],
+      "q": "What is the chance of having another child with this condition?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Many individuals with caudal regression syndrome report high quality of life, with functional capacity playing a central role in well-being.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Participants reported high overall QoL with functional capacity playing a central role in perceived well-being."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "Mobility and independence are key factors in quality of life, so functional and psychosocial support are important.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Mobility and independence emerged as key QoL determinants, highlighting the importance of prioritizing functional and psychosocial support in CRS management."
+        }
+      ],
+      "title": "Mobility and independence"
+    },
+    {
+      "text": "Some individuals may experience depressed mood.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "self-reports showed greater rates of depressed mood"
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Pregnancy is possible for women with caudal regression syndrome following continent bladder reconstruction, but it requires careful management by a multidisciplinary team.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "A multidisciplinary team is needed to manage pregnant women with CRS following CBR."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific type of caudal regression syndrome my child has?",
+        "What are the likely long-term effects on my child's health?",
+        "What kind of support and therapies will my child need?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How often will my child need to see the multidisciplinary team?",
+        "What are the signs of kidney problems we should watch for?",
+        "How can we help my child manage bladder and bowel control at home?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the options for improving my child's mobility and independence?",
+        "How can we support my child's mental health and social life?",
+        "What should we expect as my child grows older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of caudal regression syndrome is not well known, and more research is needed to understand the genetic and environmental factors involved.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The etiology of this syndrome is not well known."
+        },
+        {
+          "src": "S6",
+          "quote": "Continued research is necessary to further clarify mechanisms of disease pathobiology and complex polygenetic and environmental interaction."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet clear whether GCK-MODY is linked to birth defects. This includes caudal regression syndrome.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The association between GCK-MODY and congenital abnormalities, however, remains uncertain."
+        }
+      ]
+    }
+  ]
+}

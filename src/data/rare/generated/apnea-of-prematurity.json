@@ -1,0 +1,564 @@
+{
+  "orpha": "99981",
+  "slug": "apnea-of-prematurity",
+  "name": "Apnea of prematurity",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:99981",
+      "url": "https://www.orpha.net/en/disease/detail/99981",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Sreenan 2001: High-flow nasal cannulae in the management of apnea of prematurity: a comparison with conventional nasal continuous positive airway pressure",
+      "url": "https://doi.org/10.1542/peds.107.5.1081",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Mathew 2011: Apnea of prematurity: pathogenesis and management strategies",
+      "url": "https://doi.org/10.1038/jp.2010.126",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Bhatia 2000: Current options in the management of apnea of prematurity",
+      "url": "https://doi.org/10.1177/000992280003900602",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Powell 2017: Clinically significant cardiopulmonary events and the effect of definition standardization on apnea of prematurity management",
+      "url": "https://doi.org/10.1038/jp.2016.167",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Erickson 2021: Immature control of breathing and apnea of prematurity: the known and unknown",
+      "url": "https://doi.org/10.1038/s41372-021-01010-z",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Vliegenthart 2017: Doxapram Treatment for Apnea of Prematurity: A Systematic Review",
+      "url": "https://doi.org/10.1159/000448941",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Cramer 2018: Effect of Tactile Stimulation on Termination and Prevention of Apnea of Prematurity: A Systematic Review",
+      "url": "https://doi.org/10.3389/fped.2018.00045",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Pergolizzi 2022: Treating Apnea of Prematurity",
+      "url": "https://doi.org/10.7759/cureus.21783",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Schmidt 2006: Caffeine therapy for apnea of prematurity",
+      "url": "https://doi.org/10.1056/nejmoa054065",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Schmidt 2007: Long-term effects of caffeine therapy for apnea of prematurity",
+      "url": "https://doi.org/10.1056/nejmoa073679",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Schmidt 2012: Survival without disability to age 5 years after neonatal caffeine therapy for apnea of prematurity",
+      "url": "https://doi.org/10.1001/jama.2011.2024",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Barrington 1991: The natural history of the appearance of apnea of prematurity",
+      "url": "https://doi.org/10.1038/pr.1991.72500",
+      "kind": "study"
+    },
+    "S45": {
+      "label": "NCT07552025: Detection of Respiratory Events Using Acoustic Monitoring in Extremely Preterm Infants",
+      "url": "https://clinicaltrials.gov/study/NCT07552025",
+      "kind": "trial"
+    },
+    "S50": {
+      "label": "FDA label: Caffeine",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06079a6b-4710-4e89-b9dc-4a886223d175",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Apnea of prematurity is a breathing problem in premature babies where the immature respiratory control systems fail to keep breathing steady. It causes pauses in breathing, low oxygen, and a slow heart rate, but usually resolves as the baby grows.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Apnea of prematurity (AOP) is a significant clinical problem manifested by an unstable respiratory rhythm reflecting the immaturity of respiratory control systems."
+      },
+      {
+        "src": "S9",
+        "quote": "This immaturity presents as prolonged apneas with associated bradycardia or desaturation, or brief respiratory pauses, periodic breathing, and intermittent hypoxia."
+      },
+      {
+        "src": "S16",
+        "quote": "While apnea of prematurity resolves spontaneously as the respiratory system matures, it can complicate neonatal care and may have both short-term and long-term consequences."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Apnea of prematurity is a complication of preterm birth caused by the immaturity of the infant's neurologic and respiratory control systems. It is a diagnosis of exclusion, meaning other causes such as infection, heart problems, or metabolic issues must be ruled out first.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Apnea of prematurity appears to be due to immaturity of the infant's neurologic and respiratory systems."
+        },
+        {
+          "src": "S4",
+          "quote": "Apnea of prematurity is a diagnosis of exclusion that can be made only when other possible infectious, cardiologic, physiologic, and metabolic causes of apnea have been ruled out."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by impaired responses to low oxygen and high carbon dioxide, and exaggerated inhibitory reflexes. These vulnerabilities predispose the baby to periods of stopped breathing, often accompanied by a slow heart rate or a drop in oxygen levels.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ventilatory responses to hypoxia and hypercarbia are impaired and inhibitory reflexes are exaggerated in the neonate."
+        },
+        {
+          "src": "S9",
+          "quote": "This immaturity presents as prolonged apneas with associated bradycardia or desaturation, or brief respiratory pauses, periodic breathing, and intermittent hypoxia."
+        }
+      ]
+    },
+    {
+      "text": "Caffeine citrate is the primary pharmacological treatment, working by blocking adenosine receptors to stimulate breathing. It is preferred over other drugs like theophylline because it is at least as effective, has a longer half-life, and is associated with fewer side effects.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Caffeine remains the primary pharmacological treatment modality and is presumed to work through blockade of adenosine receptors A(1) and A(2)."
+        },
+        {
+          "src": "S4",
+          "quote": "Comparative clinical studies have demonstrated that caffeine is at least as effective as theophylline, has a longer half-life, is associated with fewer adverse events, and, in addition, has a greater ease of administration."
+        }
+      ]
+    },
+    {
+      "text": "Non-pharmacological management includes close monitoring, tactile stimulation, and respiratory support such as nasal continuous positive airway pressure (NCPAP) or high-flow nasal cannula (HFNC). HFNC has been shown to be as effective as NCPAP in managing the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The fundamental principles for managing apnea of prematurity include monitoring the infant closely while instituting supportive care measures such as tactile stimulation, continuous positive airway pressure, or mechanical ventilation."
+        },
+        {
+          "src": "S2",
+          "quote": "HFNC is as effective as NCPAP in the management of AOP."
+        }
+      ]
+    },
+    {
+      "text": "The condition typically resolves as the baby matures, which is thought to be due to increased myelination of the brainstem. Standardizing the definition of significant events and the period of observation before discharge can help reduce the use of caffeine and cardiorespiratory monitors.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "AOP typically resolves with maturation suggesting increased myelination of the brainstem."
+        },
+        {
+          "src": "S6",
+          "quote": "Standardizing definitions and treatments reduced the use of caffeine and cardiorespiratory monitors upon NICU dismissal."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "How often breathing pauses occur",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Apnea: Very frequent (99-80%)."
+        }
+      ],
+      "value": "99-80%"
+    },
+    {
+      "text": "How often a slow heart rate occurs",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Bradycardia: Frequent (79-30%)."
+        }
+      ],
+      "value": "79-30%"
+    },
+    {
+      "text": "How often low oxygen levels occur",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypoxemia: Frequent (79-30%)."
+        }
+      ],
+      "value": "79-30%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The baby is born before the brain's breathing control centers are fully developed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Apnea of prematurity appears to be due to immaturity of the infant's neurologic and respiratory systems."
+        }
+      ]
+    },
+    {
+      "text": "The immature brain does not respond well to low oxygen or high carbon dioxide levels in the blood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ventilatory responses to hypoxia and hypercarbia are impaired and inhibitory reflexes are exaggerated in the neonate."
+        }
+      ]
+    },
+    {
+      "text": "This leads to an unstable breathing rhythm.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Apnea of prematurity (AOP) is a significant clinical problem manifested by an unstable respiratory rhythm reflecting the immaturity of respiratory control systems."
+        }
+      ]
+    },
+    {
+      "text": "The pauses in breathing can cause the oxygen level to drop and the heart rate to slow down.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "This immaturity presents as prolonged apneas with associated bradycardia or desaturation, or brief respiratory pauses, periodic breathing, and intermittent hypoxia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the first 24 hours after birth, breathing pauses are most frequent, with a mean of 0.9 per hour.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "The frequency of apneic spells was highest in the first 24 h after birth with a mean frequency of 0.9/h and gradually reduced thereafter, falling to 0.2/h by 5 d of age (p less than 0.01)."
+        }
+      ],
+      "age": "First 24 hours",
+      "title": "Newborn period"
+    },
+    {
+      "text": "By 5 days of age, the frequency of breathing pauses falls to 0.2 per hour.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "The frequency of apneic spells was highest in the first 24 h after birth with a mean frequency of 0.9/h and gradually reduced thereafter, falling to 0.2/h by 5 d of age (p less than 0.01)."
+        }
+      ],
+      "age": "5 days of age",
+      "title": "First week"
+    },
+    {
+      "text": "The condition typically resolves as the baby matures, which is thought to be due to increased myelination of the brainstem.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "AOP typically resolves with maturation suggesting increased myelination of the brainstem."
+        }
+      ],
+      "age": "With maturation",
+      "title": "Infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain's respiratory control centers are immature, leading to an unstable breathing rhythm.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Apnea of prematurity (AOP) is a significant clinical problem manifested by an unstable respiratory rhythm reflecting the immaturity of respiratory control systems."
+        }
+      ],
+      "part": "Brain",
+      "name": "Respiratory control"
+    },
+    {
+      "text": "The lungs may be underdeveloped, contributing to breathing difficulties.",
+      "evidence": [
+        {
+          "src": "S45",
+          "quote": "Extremely preterm infants, born before 29 weeks of pregnancy, often face breathing difficulties, also known as respiratory events, due to their undeveloped lungs and respiratory systems."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Breathing"
+    },
+    {
+      "text": "The heart rate may slow down during breathing pauses.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "This immaturity presents as prolonged apneas with associated bradycardia or desaturation, or brief respiratory pauses, periodic breathing, and intermittent hypoxia."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart rate"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "It is a diagnosis of exclusion, meaning other causes of apnea must be ruled out first.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Apnea of prematurity is a diagnosis of exclusion that can be made only when other possible infectious, cardiologic, physiologic, and metabolic causes of apnea have been ruled out."
+        }
+      ]
+    },
+    {
+      "text": "There is no consensus on the minimum criteria required for diagnosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "These manifestations are encompassed within the clinical diagnosis of apnea of prematurity, but there is no consensus on minimum criteria required for diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Infectious, cardiologic, physiologic, and metabolic causes of apnea must be ruled out.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Apnea of prematurity is a diagnosis of exclusion that can be made only when other possible infectious, cardiologic, physiologic, and metabolic causes of apnea have been ruled out."
+        }
+      ],
+      "name": "Other causes of apnea"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Caffeine citrate is the primary pharmacological treatment for apnea of prematurity. It has been shown to reduce the rate of bronchopulmonary dysplasia and improve survival without neurodevelopmental disability at 18 to 21 months. It is associated with fewer side effects than theophylline.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Caffeine remains the primary pharmacological treatment modality and is presumed to work through blockade of adenosine receptors A(1) and A(2)."
+        },
+        {
+          "src": "S19",
+          "quote": "Caffeine therapy for apnea of prematurity reduces the rate of bronchopulmonary dysplasia in infants with very low birth weight."
+        },
+        {
+          "src": "S20",
+          "quote": "Caffeine therapy for apnea of prematurity improves the rate of survival without neurodevelopmental disability at 18 to 21 months in infants with very low birth weight."
+        },
+        {
+          "src": "S4",
+          "quote": "Comparative clinical studies have demonstrated that caffeine is at least as effective as theophylline, has a longer half-life, is associated with fewer adverse events, and, in addition, has a greater ease of administration."
+        },
+        {
+          "src": "S50",
+          "quote": "Adverse events described in the published literature include: central nervous system stimulation (i.e., irritability, restlessness, jitteriness), cardiovascular effects (i.e., tachycardia, increased left ventricular output, and increased stroke volume), gastrointestinal effects (i.e., increased gastric aspirate, gastrointestinal intolerance), alterations in serum glucose (hypoglycemia and hyperglycemia) and renal effects (increased urine flow rate, increased creatinine clearance, and increased sodium and calcium excretion)."
+        }
+      ],
+      "name": "Caffeine citrate",
+      "use": "Treatment of apnea of prematurity",
+      "watch": "Adverse events include central nervous system stimulation, cardiovascular effects, gastrointestinal effects, alterations in serum glucose, and renal effects.",
+      "standing": "In use"
+    },
+    {
+      "text": "Nasal continuous positive airway pressure (NCPAP) is a common treatment for apnea of prematurity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Apnea of prematurity (AOP) is frequently managed with nasal continuous positive airway pressure (NCPAP)."
+        }
+      ],
+      "name": "Nasal continuous positive airway pressure (NCPAP)",
+      "use": "Respiratory support",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "High-flow nasal cannula, a tube that gives oxygen through the nose, works as well as nasal continuous positive airway pressure for breathing pauses in premature babies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HFNC is as effective as NCPAP in the management of AOP."
+        }
+      ],
+      "name": "High-flow nasal cannula (HFNC)",
+      "use": "Respiratory support",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Touching the baby, by hand or with a machine, has been shown to shorten breathing pauses, low oxygen, and slow heart rate, or stop a pause from happening.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Tactile stimulation, manual or mechanical, has been shown to shorten the duration of apnea, hypoxia, and or bradycardia or even prevent an apnea."
+        }
+      ],
+      "name": "Tactile stimulation",
+      "use": "To shorten or prevent apnea",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Doxapram is a respiratory stimulant that has been used as a second-line therapy. Randomized controlled trials showed less apnea during doxapram treatment compared to placebo, but no difference when compared to theophylline. Routine use cannot be recommended due to limited evidence.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "And, for second-line therapy, a switch to a different class of agent, such as the respiratory stimulant doxapram, is an option."
+        },
+        {
+          "src": "S13",
+          "quote": "The randomized controlled trials showed less apnea during doxapram treatment when compared to placebo, but no difference in treatment effect when compared to theophylline."
+        },
+        {
+          "src": "S13",
+          "quote": "Based on the limited number of studies and level of evidence, no firm conclusions on the efficacy and safety of doxapram in preterm infants can be drawn. For this reason, routine use cannot be recommended."
+        }
+      ],
+      "name": "Doxapram",
+      "use": "Second-line therapy for persistent apnea",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Theophylline is a methylxanthine that has been used to treat apnea of prematurity. However, caffeine is preferred because it is at least as effective, has a longer half-life, and is associated with fewer adverse events.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Of the methylxanthines, theophylline is the most extensively used. However, a review of the literature suggests that caffeine citrate may be the agent of choice for AOP."
+        },
+        {
+          "src": "S4",
+          "quote": "Comparative clinical studies have demonstrated that caffeine is at least as effective as theophylline, has a longer half-life, is associated with fewer adverse events, and, in addition, has a greater ease of administration."
+        }
+      ],
+      "name": "Theophylline",
+      "use": "Treatment of apnea of prematurity",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance is not applicable for this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition typically resolves as the baby matures, which is thought to be due to increased myelination of the brainstem.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "AOP typically resolves with maturation suggesting increased myelination of the brainstem."
+        }
+      ],
+      "title": "Recovery"
+    },
+    {
+      "text": "Standardizing the definition of significant events and the period of observation before discharge can help reduce the use of caffeine and cardiorespiratory monitors.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Standardizing definitions and treatments reduced the use of caffeine and cardiorespiratory monitors upon NICU dismissal."
+        }
+      ],
+      "title": "Discharge"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does caffeine have long-term benefits or risks?",
+      "a": {
+        "text": "Caffeine treatment for breathing pauses in premature babies improves the chance of surviving without brain or development problems at 18 to 21 months. This is for babies born at a very low weight.",
+        "evidence": [
+          {
+            "src": "S20",
+            "quote": "Caffeine therapy for apnea of prematurity improves the rate of survival without neurodevelopmental disability at 18 to 21 months in infants with very low birth weight."
+          }
+        ]
+      },
+      "b": {
+        "text": "Caffeine given in the first days of life no longer showed a clear benefit for surviving without disability in very low birth weight children checked at 5 years.",
+        "evidence": [
+          {
+            "src": "S21",
+            "quote": "Neonatal caffeine therapy was no longer associated with a significantly improved rate of survival without disability in children with very low birth weights who were assessed at 5 years."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the signs of caffeine side effects that we should watch for?",
+        "How often will my baby's caffeine levels be checked?",
+        "What is the plan for weaning my baby off caffeine?"
+      ]
+    },
+    {
+      "when": "Before discharge",
+      "qs": [
+        "How long does my baby need to be event-free before going home?",
+        "Will my baby need a home monitor, and if so, for how long?",
+        "What should we do if my baby has a breathing pause at home?"
+      ]
+    },
+    {
+      "when": "Follow-up",
+      "qs": [
+        "What long-term effects of apnea of prematurity or its treatment should we be aware of?",
+        "What developmental milestones should we expect for my baby?",
+        "When should we be concerned about my baby's breathing or heart rate?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not know enough about how to measure how bad immature breathing is. This stops us from understanding long-term harms, such as brain development problems and sudden unexpected death in infancy.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "There are significant knowledge gaps regarding effective strategies to quantify the severity of clinical manifestations of immature breathing, which prevent us from better understanding the long-term potential adverse outcomes, including neurodevelopment and sudden unexpected infant death."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear if breathing pauses in premature babies may cause death in preterm newborns.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The role, if any, that apnea of prematurity may play in mortality of preterm neonates is not clear."
+        }
+      ]
+    }
+  ]
+}

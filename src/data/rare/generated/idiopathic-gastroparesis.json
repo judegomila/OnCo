@@ -1,0 +1,431 @@
+{
+  "orpha": "558411",
+  "slug": "idiopathic-gastroparesis",
+  "name": "Idiopathic gastroparesis",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:558411",
+      "url": "https://www.orpha.net/en/disease/detail/558411",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Schol 2025: Rome Foundation and international neurogastroenterology and motility societies' consensus on idiopathic gastroparesis",
+      "url": "https://doi.org/10.1016/s2468-1253(24)00284-x",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Kellar 2026: Gastroenterological Society of Australia Position Statement on the Assessment and Management of Idiopathic Gastroparesis",
+      "url": "https://doi.org/10.1111/jgh.70456",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Bekkelund 2019: Pathophysiology of idiopathic gastroparesis and implications for therapy",
+      "url": "https://doi.org/10.1080/00365521.2018.1558280",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Patel 2024: Safety and Efficacy of Highly Selective 5-Hydroxytryptamine Receptor 4 Agonists for Diabetic and Idiopathic Gastroparesis: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+      "url": "https://doi.org/10.7759/cureus.51851",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Zhang 2025: Diagnostic Criteria and Symptom Profiles in Adult Idiopathic Gastroparesis: A Systematic Review",
+      "url": "https://doi.org/10.5056/jnm24160",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Jaffe 2011: Characteristics of nausea and its effects on quality of life in diabetic and idiopathic gastroparesis",
+      "url": "https://doi.org/10.1097/mcg.0b013e3181eeb5e9",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Idiopathic gastroparesis is a stomach movement disorder where food empties slowly without a known cause or blockage. It causes nausea and vomiting, and can start in infancy, childhood, adolescence, adulthood, or old age.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "This consensus defined idiopathic gastroparesis as the presence of symptoms associated with delayed gastric emptying in the absence of mechanical obstruction. Nausea and vomiting were identified as cardinal symptoms."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly, Infancy."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Idiopathic gastroparesis is defined by symptoms of delayed stomach emptying without a mechanical blockage. Nausea and vomiting are the main symptoms, often with early fullness and feeling full after eating. The Rome Foundation consensus requires symptoms plus a delayed emptying test, such as a 4-hour scan or breath test, to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This consensus defined idiopathic gastroparesis as the presence of symptoms associated with delayed gastric emptying in the absence of mechanical obstruction. Nausea and vomiting were identified as cardinal symptoms. Frequently co-existing symptoms are early satiation and postprandial fullness. Diagnosis requires the presence of these symptoms alongside delayed gastric emptying, measured by a 4 h scintigraphy or gastric emptying breath test of a mixed composition meal in the absence of mechanical obstruction."
+        }
+      ]
+    },
+    {
+      "text": "The cause is not fully understood. The stomach shows changes in movement and sensation, including fewer interstitial cells of Cajal (the stomach's pacemaker cells) and nerve cells, and thickening of the stomach lining. Some research points to an immune imbalance, but no single cause has been proven.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Idiopathic gastroparesis involves several alterations in gastric motility and sensation, including delayed gastric emptying, altered myoelectrical activity, impaired fundic accommodation, visceral hypersensitivity and disturbances in antropyloroduodenal motility and coordination. Multiple cellular changes have been identified, including depletion of interstitial cells of Cajal (ICC) and enteric nerves, as well as stromal fibrosis. The underlying cause of these changes is not fully understood but may be an immune imbalance, including loss of anti-inflammatory heme-oxygenase-1 positive (HO-1) macrophages."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be difficult because symptoms overlap with functional dyspepsia, a condition where the stomach works normally but feels uncomfortable. A review found that pain patterns alone cannot separate the two, so an objective emptying test is needed.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Cherian et al, reported that abdominal pain (frequently epigastric [43.0%] and triggered by eating [72.0%], with a substantial proportion of patients reporting nocturnal pain [74.0%] that interfered with sleep) was common in idiopathic gastroparesis, similar to nausea and bloating. This suggests that while epigastric pain is often associated with functional dyspepsia, it is not exclusive to it and pain patterns alone are insufficient for distinguishing probable or possible gastroparesis from functional dyspepsia. Gastric motility assessment remains essential."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on easing symptoms. The consensus recommends dietary changes, nutritional support for weight loss or severe vomiting, and stopping opioid pain medicines. Anti-nausea drugs and prokinetics (drugs that speed stomach movement) may help. The Australian guideline suggests viewing the condition as a sensorimotor disorder and using a team approach.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dietary adjustments, nutritional support (per guidelines from the European Society for Clinical Nutrition and Metabolism for substantial weight loss or intractable vomiting), and opioid cessation were recommended by a consensus opinion. Antiemetic and prokinetic agents were also considered potentially beneficial."
+        },
+        {
+          "src": "S4",
+          "quote": "Recent advances support reconceptualizing IGP as a sensorimotor disorder, on a spectrum with functional dyspepsia, arising within the biopsychosocial model of disease. Objective To provide clear guidance to clinicians on the assessment and management of IGP, as a sensorimotor disorder, using a multidisciplinary framework."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Specific population: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 in 10,000"
+    },
+    {
+      "text": "Main symptoms",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Nausea and vomiting were identified as cardinal symptoms. Frequently co-existing symptoms are early satiation and postprandial fullness."
+        }
+      ],
+      "value": "Nausea and vomiting"
+    },
+    {
+      "text": "Diagnosis",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis requires the presence of these symptoms alongside delayed gastric emptying, measured by a 4 h scintigraphy or gastric emptying breath test of a mixed composition meal in the absence of mechanical obstruction."
+        }
+      ],
+      "value": "Emptying test"
+    },
+    {
+      "text": "Approved medicine",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "metoclopramide is the only FDA-approved prokinetic agent available for gastroparesis in the USA"
+        }
+      ],
+      "value": "Metoclopramide"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The stomach's nerve and pacemaker cells (interstitial cells of Cajal) are reduced or damaged, and the stomach lining may thicken.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Multiple cellular changes have been identified, including depletion of interstitial cells of Cajal (ICC) and enteric nerves, as well as stromal fibrosis."
+        }
+      ]
+    },
+    {
+      "text": "The stomach does not squeeze food forward properly, and the top of the stomach does not relax to make room for food.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Idiopathic gastroparesis involves several alterations in gastric motility and sensation, including delayed gastric emptying, altered myoelectrical activity, impaired fundic accommodation, visceral hypersensitivity and disturbances in antropyloroduodenal motility and coordination."
+        }
+      ]
+    },
+    {
+      "text": "Food stays in the stomach longer than it should. The stomach can also feel overly sensitive.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Idiopathic gastroparesis involves several alterations in gastric motility and sensation, including delayed gastric emptying, altered myoelectrical activity, impaired fundic accommodation, visceral hypersensitivity and disturbances in antropyloroduodenal motility and coordination."
+        }
+      ]
+    },
+    {
+      "text": "This causes nausea, vomiting, early fullness, and feeling full after eating.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Nausea and vomiting were identified as cardinal symptoms. Frequently co-existing symptoms are early satiation and postprandial fullness."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "It can start in infancy, childhood, adolescence, adulthood, or old age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly, Infancy."
+        }
+      ],
+      "age": "Any age",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Food empties slowly, the stomach does not relax properly, and the stomach may feel overly sensitive.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Idiopathic gastroparesis involves several alterations in gastric motility and sensation, including delayed gastric emptying, altered myoelectrical activity, impaired fundic accommodation, visceral hypersensitivity and disturbances in antropyloroduodenal motility and coordination."
+        }
+      ],
+      "part": "Stomach",
+      "name": "Stomach"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A diagnosis needs symptoms plus a delayed emptying test, such as a 4-hour scan or breath test, and no mechanical blockage.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis requires the presence of these symptoms alongside delayed gastric emptying, measured by a 4 h scintigraphy or gastric emptying breath test of a mixed composition meal in the absence of mechanical obstruction."
+        }
+      ]
+    },
+    {
+      "text": "The 4-hour scan is the gold standard but is expensive and invasive. The breath test is an alternative but can be affected by liver, lung, or absorption problems.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Currently, the ‘gold standard’ for diagnosing gastroparesis is a 4-hour gastric emptying scintigraphy according to the Tougas protocol, which measures the rate of gastric emptying. , However, this test is costly and invasive. Alternative tests, such as the gastric emptying breath test, have also been used in some settings."
+        },
+        {
+          "src": "S7",
+          "quote": "For instance, the breath test results may be affected by patients with concomitant liver, lung or malabsorptive diseases."
+        }
+      ]
+    },
+    {
+      "text": "Delayed emptying can vary over time, so one test may not be enough. Some experts suggest two abnormal tests, but this is rarely done in practice.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It is also worth mentioning that previous studies have demonstrated a concerning lack of stability in delayed gastric emptying over time. , Based on this observation, it has been proposed that studies on gastroparesis recruit only patients with at least 2 abnormal gastric emptying tests to enhance diagnostic accuracy, however, this recommendation is rarely implemented in clinical or research settings."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Pain patterns alone cannot tell them apart, so an emptying test is needed. If the test is normal, the person may have functional dyspepsia instead.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "This suggests that while epigastric pain is often associated with functional dyspepsia, it is not exclusive to it and pain patterns alone are insufficient for distinguishing probable or possible gastroparesis from functional dyspepsia. Gastric motility assessment remains essential."
+        },
+        {
+          "src": "S7",
+          "quote": "In clinical practice, some probable or possible gastroparesis cases may, in fact, be severe forms of functional dyspepsia, particularly if gastric emptying is normal."
+        }
+      ],
+      "name": "Functional dyspepsia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Metoclopramide is the only medicine approved by the US Food and Drug Administration for gastroparesis. It is a prokinetic, meaning it helps the stomach move food along. Evidence that it improves quality of life is limited.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Despite the considerable burden, metoclopramide is the only FDA-approved prokinetic agent available for gastroparesis in the USA, and evidence of its beneficial effects on quality of life is limited."
+        }
+      ],
+      "name": "Metoclopramide",
+      "use": "Prokinetic for gastroparesis",
+      "watch": "Limited evidence on quality of life benefit",
+      "standing": "Approved"
+    },
+    {
+      "text": "Dietary changes are recommended. Nutritional support is advised for people with significant weight loss or vomiting that cannot be controlled.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dietary adjustments, nutritional support (per guidelines from the European Society for Clinical Nutrition and Metabolism for substantial weight loss or intractable vomiting), and opioid cessation were recommended by a consensus opinion."
+        }
+      ],
+      "name": "Dietary adjustments and nutritional support",
+      "use": "Symptom management and weight maintenance",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Stopping opioid pain medicines is recommended.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dietary adjustments, nutritional support (per guidelines from the European Society for Clinical Nutrition and Metabolism for substantial weight loss or intractable vomiting), and opioid cessation were recommended by a consensus opinion."
+        }
+      ],
+      "name": "Opioid cessation",
+      "use": "Recommended management",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Anti-nausea medicines (antiemetics) and prokinetics may help ease symptoms, but the consensus notes that options with proven benefit are few.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Therapeutic options with proven efficacy were sparse. Dietary adjustments, nutritional support (per guidelines from the European Society for Clinical Nutrition and Metabolism for substantial weight loss or intractable vomiting), and opioid cessation were recommended by a consensus opinion. Antiemetic and prokinetic agents were also considered potentially beneficial."
+        }
+      ],
+      "name": "Antiemetics and prokinetics",
+      "use": "Symptom relief",
+      "watch": "Proven efficacy is sparse",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not inherited. It is not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with this condition often report lower quality of life, similar to those with other long-term health and mental health conditions. Nausea is linked to worse quality of life scores.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Quality of life in patients with gastroparesis is impaired in comparison to the general population and is similar to that of patients with other chronic medical and psychological disorders."
+        },
+        {
+          "src": "S14",
+          "quote": "Nausea was an important symptom in these patients as assessed by PAGI-SYM (2.3±0.2) and it correlated with worse quality of life by PAGI-QOL (r=-0.299; P=0.021)."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "People with the condition often have anxiety and depression. A team approach is recommended.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "These sufferers also reported significant psychological distress (depression and anxiety) and poorer quality of life (36-item Short Form Survey, Patient Assessment of Upper GastroIntestinal Disorders-Quality of Life scores)."
+        },
+        {
+          "src": "S4",
+          "quote": "A novel treatment algorithm and 20 consensus statements are provided to guide clinicians in the multidisciplinary assessment and management of IGP as a sensorimotor disorder, alongside its overlapping comorbidities."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the condition mainly a movement problem or a sensorimotor problem?",
+      "a": {
+        "text": "The Rome consensus defines it by delayed emptying and focuses on that for diagnosis.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "This consensus defined idiopathic gastroparesis as the presence of symptoms associated with delayed gastric emptying in the absence of mechanical obstruction."
+          }
+        ]
+      },
+      "b": {
+        "text": "The Australian guideline says it should be seen as a sensorimotor disorder on a spectrum with functional dyspepsia.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Recent advances support reconceptualizing IGP as a sensorimotor disorder, on a spectrum with functional dyspepsia, arising within the biopsychosocial model of disease."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "Could my symptoms be from functional dyspepsia instead of gastroparesis?",
+        "Do I need a second emptying test to confirm the diagnosis?",
+        "What does my emptying test result mean in plain language?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Which medicines are most likely to help my specific symptoms?",
+        "Are there any new trials I could join?",
+        "How should I change my diet to manage symptoms?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "What support is available for anxiety or depression linked to this condition?",
+        "When should I seek urgent help if my symptoms get worse?",
+        "How can I explain my condition to my school or workplace?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the changes in the stomach's cells and nerves is not fully understood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The underlying cause of these changes is not fully understood but may be an immune imbalance, including loss of anti-inflammatory heme-oxygenase-1 positive (HO-1) macrophages."
+        }
+      ]
+    },
+    {
+      "text": "Long-term safety and effectiveness of newer drugs like 5-HT4 agonists are not yet known, as studies have been short.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Firstly, the studies incorporated into our analysis have examined these highly selective 5-HT4 agonist agents over durations ranging from three days to four weeks. This limited timeframe restricts the assessment of potential long-term adverse effects associated with the use of these agents."
+        }
+      ]
+    },
+    {
+      "text": "We do not know how common this condition is. Most research has looked at people in clinics, not in the wider population. Because of this, the exact number of cases, who gets it, and what it looks like are still not well understood.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Idiopathic gastroparesis has been largely studied in clinical settings rather than in population-based settings, and as such, the exact prevalence, epidemiology and clinical features remain poorly understood."
+        }
+      ]
+    }
+  ]
+}

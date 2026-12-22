@@ -1,0 +1,608 @@
+{
+  "hub": "cytoreductive-surgery",
+  "orpha": "290",
+  "slug": "congenital-rubella-syndrome",
+  "name": "Congenital rubella syndrome",
+  "synonyms": [
+    "CRS",
+    "Fetal rubella syndrome",
+    "Mother-to-child transmission of rubella syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:290",
+      "url": "https://www.orpha.net/en/disease/detail/290",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "McLean 2013: Prevention of measles, rubella, congenital rubella syndrome, and mumps, 2013: summary recommendations of the Advisory Committee on Immunization Practices (ACIP)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23760231/",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Bhatia 2012: Congenital Rubella Syndrome: dental manifestations and management in a 5 year old child",
+      "url": "https://doi.org/10.17796/jcpd.37.1.m8281502231550u2",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Roy 2022: Transcatheter management of combined patent ductus arteriosus and left pulmonary artery stenosis in congenital rubella syndrome: A series of three patients and an insight into case selection for intervention",
+      "url": "https://doi.org/10.4103/apc.apc_232_20",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Yazigi 2017: Fetal and neonatal abnormalities due to congenital rubella syndrome: a review of literature",
+      "url": "https://doi.org/10.3109/14767058.2016.1169526",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Mangtani 2020: Safety profile of rubella vaccine administered to pregnant women: A systematic review of pregnancy related adverse events following immunisation, including congenital rubella syndrome and congenital rubella infection in the foetus or infant",
+      "url": "https://doi.org/10.1016/j.vaccine.2019.11.070",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Toizumi 2019: Clinical manifestations of congenital rubella syndrome: A review of our experience in Vietnam",
+      "url": "https://doi.org/10.1016/j.vaccine.2018.11.046",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "De 2025: Congenital Rubella Syndrome in the Post-Elimination Era: Why Vigilance Remains Essential",
+      "url": "https://doi.org/10.3390/jcm14113986",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Toizumi 2017: Sensory defects and developmental delay among children with congenital rubella syndrome",
+      "url": "https://doi.org/10.1038/srep46483",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Bouthry 2023: Congenital Rubella Syndrome Following Rubella Vaccination During Pregnancy",
+      "url": "https://doi.org/10.1542/peds.2022-057627",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Congenital rubella syndrome is a group of birth defects caused by a mother catching rubella in early pregnancy. It can affect the baby's heart, eyes, ears, and brain, and the problems can change or become more obvious as the child grows.",
+    "evidence": [
+      {
+        "src": "S18",
+        "quote": "Congenital Rubella Syndrome (CRS) results from maternal infection with the rubella virus during pregnancy, particularly in the first trimester, when the risk of vertical transmission and severe fetal damage is highest. CRS is characterized by a broad spectrum of congenital anomalies, including sensorineural hearing loss, congenital heart defects, cataracts, neurodevelopmental delay, and behavioral disorders."
+      },
+      {
+        "src": "S14",
+        "quote": "This review shows that children with CRS have a variety of disabilities such as hearing, visual, developmental, behavioral, cardiac, and endocrine impairments, which have variable severity and may appear in different combinations. Some of these impairments can appear or worsen later in the lives of these children."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital rubella syndrome (CRS) is a rare condition that develops when a mother is infected with the rubella virus during pregnancy, especially in the first trimester. The virus crosses the placenta and infects the developing baby, causing damage to vital organs such as the heart, eyes, ears, brain, and endocrine system. The severity of the damage depends on how far along the pregnancy is when the mother is infected.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Congenital Rubella Syndrome (CRS) results from maternal infection with the rubella virus during pregnancy, particularly in the first trimester, when the risk of vertical transmission and severe fetal damage is highest."
+        },
+        {
+          "src": "S6",
+          "quote": "Congenital Rubella Syndrome is a rare disorder comprised of a constellation of physical abnormalities that develop in infants as a result of maternal infection and subsequent fetal infection with rubella virus. The congenital lesions involve vital organs such as heart, eye, ear, brain and endocrine system and less frequently, teeth. The severity of systemic involvement depends on the stage of gestation at which maternal rubella infection occurs."
+        }
+      ]
+    },
+    {
+      "text": "Very frequent features of CRS include sensorineural hearing loss, cataracts, and growth retardation. Frequent features include congenital heart defects, microcephaly, visual impairment, and intellectual disability. Less common features can include diabetes and seizures.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cataract: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intrauterine growth retardation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ventricular septal defect: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Atrial septal defect: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Patent ductus arteriosus: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Type I diabetes mellitus: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be made before birth using fetal imaging to look for specific signs such as heart defects, cataracts, and small head size. After birth, diagnosis relies on testing the mother's and baby's blood for rubella antibodies and using molecular techniques to detect the virus. A full assessment by a team of specialists is needed soon after birth.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The most frequently reported malformations accessible to prenatal diagnosis were: cardiac septal defects, pulmonary artery stenosis, microcephaly, cataract, microphtalmia, and hepatosplenomegaly."
+        },
+        {
+          "src": "S18",
+          "quote": "Diagnosis relies on maternal serology, fetal imaging, postnatal antibody testing, and molecular techniques."
+        },
+        {
+          "src": "S14",
+          "quote": "Physicians should thus complete pediatric, cardiac, auditory, ophthalmologic, and neurologic examinations along with laboratory diagnostic testing soon after birth."
+        }
+      ]
+    },
+    {
+      "text": "There is no specific medicine to treat the virus itself. Management focuses on treating the individual problems the baby has, such as intervention for heart defects. A long-term, multi-disciplinary team is needed to support the child's development and quality of life. Some problems may become more obvious or worsen as the child gets older.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Despite the absence of specific antiviral therapies, active immunization remains the only effective strategy to prevent rubella infection and its congenital consequences."
+        },
+        {
+          "src": "S14",
+          "quote": "Timely intervention for cardiac defects can be lifesaving. Early introduction and continuation of speech, occupational, physical, and behavior therapies and training with appropriate medical interventions by a multidisciplinary team approach are required to maximize quality of life."
+        },
+        {
+          "src": "S14",
+          "quote": "Some of these impairments can appear or worsen later in the lives of these children."
+        }
+      ]
+    },
+    {
+      "text": "The best way to prevent CRS is to vaccinate women before they become pregnant. Because the vaccine contains a live virus, it should not be given during pregnancy. However, if a woman is accidentally vaccinated while pregnant, it is not a reason to end the pregnancy.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Despite the absence of specific antiviral therapies, active immunization remains the only effective strategy to prevent rubella infection and its congenital consequences."
+        },
+        {
+          "src": "S23",
+          "quote": "Because it contains live attenuated virus, its use is contraindicated during pregnancy."
+        },
+        {
+          "src": "S13",
+          "quote": "The data confirm previous recommendations that inadvertent vaccination during pregnancy is not an indication for termination of pregnancy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 in 1,000,000"
+    },
+    {
+      "text": "A very frequent feature of CRS is sensorineural hearing impairment, occurring in 80 to 99% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Hearing loss"
+    },
+    {
+      "text": "How it is prevented",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "active immunization remains the only effective strategy to prevent rubella infection and its congenital consequences."
+        }
+      ],
+      "value": "Vaccination"
+    },
+    {
+      "text": "When it is most severe",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "particularly in the first trimester, when the risk of vertical transmission and severe fetal damage is highest."
+        }
+      ],
+      "value": "First trimester"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mother catches the rubella virus during her pregnancy.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Congenital Rubella Syndrome (CRS) results from maternal infection with the rubella virus during pregnancy"
+        }
+      ]
+    },
+    {
+      "text": "The virus passes from the mother to the baby, a process called vertical transmission.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "when the risk of vertical transmission and severe fetal damage is highest."
+        }
+      ]
+    },
+    {
+      "text": "The virus infects the baby's developing organs, such as the heart, eyes, and brain.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The congenital lesions involve vital organs such as heart, eye, ear, brain and endocrine system"
+        }
+      ]
+    },
+    {
+      "text": "This damage leads to a range of birth defects, including hearing loss, heart defects, cataracts, and neurodevelopmental delay.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "CRS is characterized by a broad spectrum of congenital anomalies, including sensorineural hearing loss, congenital heart defects, cataracts, neurodevelopmental delay, and behavioral disorders."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: The baby's organs are damaged by the virus. Problems like heart defects, cataracts, and a small head can sometimes be detected before birth.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The most frequently reported malformations accessible to prenatal diagnosis were: cardiac septal defects, pulmonary artery stenosis, microcephaly, cataract, microphtalmia, and hepatosplenomegaly."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Prenatal"
+    },
+    {
+      "text": "At birth: A check-up by a team of specialists is needed to look for problems.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Physicians should thus complete pediatric, cardiac, auditory, ophthalmologic, and neurologic examinations along with laboratory diagnostic testing soon after birth."
+        }
+      ],
+      "age": "At birth",
+      "title": "Neonatal"
+    },
+    {
+      "text": "In childhood: Some problems, like hearing loss or developmental delays, may become more obvious or get worse as the child grows. Ongoing support from therapists and other specialists is important.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Some of these impairments can appear or worsen later in the lives of these children."
+        },
+        {
+          "src": "S14",
+          "quote": "Early introduction and continuation of speech, occupational, physical, and behavior therapies and training with appropriate medical interventions by a multidisciplinary team approach are required to maximize quality of life."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The virus can cause holes in the heart (like a ventricular septal defect) or a blood vessel that should close after birth to stay open (patent ductus arteriosus). It can also cause an abnormality of the pulmonary artery.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ventricular septal defect: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Atrial septal defect: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Patent ductus arteriosus: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the pulmonary artery: Frequent (79-30%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Cardiac"
+    },
+    {
+      "text": "Problems can include cataracts (clouding of the lens), a small eye, and an abnormality of retinal pigmentation. These can lead to poor vision.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cataract: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microphthalmia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of retinal pigmentation: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Hearing loss is one of the most common problems. It is usually a type where the inner ear is damaged (sensorineural hearing loss).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "The virus can cause a small head (microcephaly), learning difficulties, and speech problems. Some children may also develop autism.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of speech or vocalization: Very frequent (99-80%)."
+        },
+        {
+          "src": "S19",
+          "quote": "Developmental difficulties were suspected in most children with CRS, including autism largely combined with sensory dysfunction."
+        }
+      ],
+      "part": "Brain and development",
+      "name": "Brain and development"
+    },
+    {
+      "text": "Babies with CRS are often small at birth and may continue to be short as they grow up.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intrauterine growth retardation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short stature: Frequent (79-30%)."
+        }
+      ],
+      "part": "Growth",
+      "name": "Growth"
+    },
+    {
+      "text": "The virus can also affect the liver and spleen, making them larger than normal. It can also cause a type of diabetes and problems with blood clotting.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Splenomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Type I diabetes mellitus: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thrombocytopenia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Other organs",
+      "name": "Other organs"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A full check-up by a team of specialists, including a heart doctor, eye doctor, and hearing specialist, should be done soon after birth.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Physicians should thus complete pediatric, cardiac, auditory, ophthalmologic, and neurologic examinations along with laboratory diagnostic testing soon after birth."
+        }
+      ],
+      "organ": "Whole body",
+      "test": "Specialist examinations",
+      "who": "Newborn",
+      "start": "Soon after birth",
+      "repeat": "Soon after birth"
+    },
+    {
+      "text": "If a newborn is thought to have been infected with rubella before birth, these tests should be done again during follow-up visits.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "These assessments should be repeated during follow-up if congenital rubella infection is suspected in a neonate."
+        }
+      ],
+      "organ": "Whole body",
+      "test": "Specialist examinations",
+      "who": "Child",
+      "start": "Follow-up",
+      "repeat": "During follow-up"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Before birth, an ultrasound scan can sometimes show signs of CRS, such as heart defects, cataracts, or a small head.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The most frequently reported malformations accessible to prenatal diagnosis were: cardiac septal defects, pulmonary artery stenosis, microcephaly, cataract, microphtalmia, and hepatosplenomegaly."
+        }
+      ]
+    },
+    {
+      "text": "After birth, the diagnosis is confirmed by testing the mother's and baby's blood for rubella antibodies. Other tests, like looking for the virus's genetic material, can also be used.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Diagnosis relies on maternal serology, fetal imaging, postnatal antibody testing, and molecular techniques."
+        }
+      ]
+    },
+    {
+      "text": "A full assessment by a team of specialists is needed soon after birth.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Physicians should thus complete pediatric, cardiac, auditory, ophthalmologic, and neurologic examinations along with laboratory diagnostic testing soon after birth."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "A blood vessel that stays open (patent ductus arteriosus) can be treated with a procedure done through a catheter. Treating these problems early can be life-saving.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Timely intervention for cardiac defects can be lifesaving."
+        },
+        {
+          "src": "S7",
+          "quote": "Transcatheter closure of patent ductus arteriosus (PDA) is now the standard of care with some exceptions."
+        }
+      ],
+      "name": "Cardiac intervention",
+      "use": "To treat heart defects",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Problems with speech, movement, and behaviour are managed with long-term support from a team of therapists, including speech, occupational, physical, and behavior therapists.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Early introduction and continuation of speech, occupational, physical, and behavior therapies and training with appropriate medical interventions by a multidisciplinary team approach are required to maximize quality of life."
+        }
+      ],
+      "name": "Multidisciplinary therapy",
+      "use": "To maximize quality of life",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "The measles, mumps, and rubella vaccine is recommended to prevent rubella infection and CRS. It is given to children. Because it contains a live virus, it should not be given to pregnant women.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Currently, ACIP recommends 2 doses of MMR vaccine routinely for children with the first dose administered at age 12 through 15 months and the second dose administered at age 4 through 6 years before school entry."
+        },
+        {
+          "src": "S23",
+          "quote": "Because it contains live attenuated virus, its use is contraindicated during pregnancy."
+        }
+      ],
+      "name": "MMR vaccine",
+      "use": "To prevent rubella infection and CRS",
+      "watch": "Should not be given during pregnancy.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "CRS is not inherited. It is caused by a mother catching the rubella virus during pregnancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S18",
+          "quote": "Congenital Rubella Syndrome (CRS) results from maternal infection with the rubella virus during pregnancy"
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with CRS need long-term support from a team of specialists to help them maximize their quality of life. This includes ongoing therapy.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Early introduction and continuation of speech, occupational, physical, and behavior therapies and training with appropriate medical interventions by a multidisciplinary team approach are required to maximize quality of life."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Some problems may become more obvious or get worse as the child grows.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Some of these impairments can appear or worsen later in the lives of these children."
+        }
+      ],
+      "title": "Growing up"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific problems does my child have?",
+        "Which specialists will be involved in my child's care?",
+        "What tests will be done to check for other problems?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the options for treating my child's heart defect?",
+        "What kind of therapy will my child need, and how often?",
+        "What should we watch for at home?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "How will my child's condition change as they grow?",
+        "What support is available for our family?",
+        "How can we protect our other children from rubella?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

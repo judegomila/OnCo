@@ -1,0 +1,696 @@
+{
+  "orpha": "3099",
+  "slug": "rheumatic-fever",
+  "name": "Rheumatic fever",
+  "synonyms": [
+    "Acute rheumatic fever"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3099",
+      "url": "https://www.orpha.net/en/disease/detail/3099",
+      "kind": "orphanet"
+    },
+    "S6": {
+      "label": "Authors 1992: Guidelines for the diagnosis of rheumatic fever. Jones Criteria, 1992 update. Special Writing Group of the Committee on Rheumatic Fever, Endocarditis, and Kawasaki Disease of the Council on Cardiovascular Disease in the Young of the American Heart Association",
+      "url": "https://doi.org/10.1001/jama.268.15.2069",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Ralph 2021: The 2020 Australian guideline for prevention, diagnosis and management of acute rheumatic fever and rheumatic heart disease",
+      "url": "https://doi.org/10.5694/mja2.50851",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Carapetis 2016: Acute rheumatic fever and rheumatic heart disease",
+      "url": "https://doi.org/10.1038/nrdp.2015.84",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Karthikeyan 2018: Acute rheumatic fever",
+      "url": "https://doi.org/10.1016/s0140-6736(18)30999-1",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Coffey 2018: The role of social determinants of health in the risk and prevention of group A streptococcal infection, acute rheumatic fever and rheumatic heart disease: A systematic review",
+      "url": "https://doi.org/10.1371/journal.pntd.0006577",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Zühlke 2017: Group A Streptococcus, Acute Rheumatic Fever and Rheumatic Heart Disease: Epidemiology and Clinical Considerations",
+      "url": "https://doi.org/10.1007/s11936-017-0513-y",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Muhamed 2020: Genetics of rheumatic fever and rheumatic heart disease",
+      "url": "https://doi.org/10.1038/s41569-019-0258-2",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Buonsenso 2020: Pediatric Inflammatory Multisystem Syndrome Temporally Related With SARS-CoV-2: Immunological Similarities With Acute Rheumatic Fever and Toxic Shock Syndrome",
+      "url": "https://doi.org/10.3389/fped.2020.00574",
+      "kind": "review"
+    },
+    "S21": {
+      "label": "Voss 2001: Intravenous immunoglobulin in acute rheumatic fever: a randomized controlled trial",
+      "url": "https://doi.org/10.1161/01.cir.103.3.401",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Lue 1986: Rheumatic fever recurrences: controlled study of 3-week versus 4-week benzathine penicillin prevention programs",
+      "url": "https://doi.org/10.1016/s0022-3476(86)81009-5",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Hashkes 2003: Naproxen as an alternative to aspirin for the treatment of arthritis of rheumatic fever: a randomized trial",
+      "url": "https://doi.org/10.1067/s0022-3476(03)00388-3",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "NCT07625228: Improving Management and Secondary Prevention Through Azithromycin Comparative Trial in Rheumatic Heart Disease in Nigeria)- IMPACT-RHD Nigeria",
+      "url": "https://clinicaltrials.gov/study/NCT07625228",
+      "kind": "trial"
+    },
+    "S31": {
+      "label": "FDA label: Clarithromycin",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00038c95-b2c8-4245-b671-6af177b3a00e",
+      "kind": "label"
+    },
+    "S32": {
+      "label": "FDA label: Cefazolin",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00dd6da7-50a8-44c9-b2dc-7948973df392",
+      "kind": "label"
+    },
+    "S34": {
+      "label": "FDA label: BICILLIN L-A",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=012d46f1-d0a0-4676-a879-cd320297ab16",
+      "kind": "label"
+    },
+    "S35": {
+      "label": "FDA label: Cefpodoxime",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0142f54e-3269-4c56-a7ab-188065853877",
+      "kind": "label"
+    },
+    "S36": {
+      "label": "FDA label: Penicillin V Potassium",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0151c742-7525-4707-af03-bd48d50cd586",
+      "kind": "label"
+    },
+    "S37": {
+      "label": "FDA label: ERY-TAB",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01687c45-e4cd-a3e9-e063-6294a90a1e64",
+      "kind": "label"
+    },
+    "S38": {
+      "label": "FDA label: Cefadroxil",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02566385-46f3-255a-e063-6294a90a1d1c",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Rheumatic fever is an inflammatory condition that follows a throat infection with group A streptococcus. It can cause fever, joint pain, and heart inflammation, which may lead to permanent valve damage.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Acute rheumatic fever (ARF) is the result of an autoimmune response to pharyngitis caused by infection with group A Streptococcus. The long-term damage to cardiac valves caused by ARF, which can result from a single severe episode or from multiple recurrent episodes of the illness, is known as rheumatic heart disease (RHD)"
+      },
+      {
+        "src": "S1",
+        "quote": "Fever: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Arthritis: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Myocarditis: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Rheumatic fever is an autoimmune reaction to a group A streptococcal throat infection. It is not a genetic condition. The disease is a significant public health issue in low-income countries, where household crowding and poverty are associated with an increased prevalence of the disease.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Acute rheumatic fever (ARF) is the result of an autoimmune response to pharyngitis caused by infection with group A Streptococcus."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S11",
+          "quote": "Poverty and household overcrowding are associated with an increased prevalence of acute rheumatic fever and rheumatic heart disease, both of which remain a public health problem in many low-income countries."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is clinical, based on the Jones Criteria. Echocardiography is now included in the criteria for diagnosing heart involvement.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The diagnosis of acute rheumatic fever is entirely clinical, without any laboratory gold standard"
+        },
+        {
+          "src": "S6",
+          "quote": "The Jones Criteria for guidance in the diagnosis of acute rheumatic fever were first published by T. Duckett Jones, MD, in 1944 and have been revised over the years by the American Heart Association."
+        },
+        {
+          "src": "S13",
+          "quote": "The 2015 Jones criteria include several important changes to previous iterations including the inclusion of echocardiography for the diagnosis of carditis"
+        }
+      ]
+    },
+    {
+      "text": "Management focuses on treating the acute inflammation, eradicating the streptococcal infection, and preventing recurrences. Long-term secondary prophylaxis with regular intramuscular benzathine penicillin injections is the standard of care to prevent further heart damage.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Management of ARF involves controlling inflammation, managing carditis, eradicating GAS and preventing recurrences"
+        },
+        {
+          "src": "S13",
+          "quote": "Secondary prevention comprises 4-weekly intramuscular benzathine penicillin injections"
+        }
+      ]
+    },
+    {
+      "text": "Penicillin is the main treatment. It has been used for many years. No other treatment has been shown to change the chance or the seriousness of rheumatic heart disease after an episode of acute rheumatic fever. Because penicillin is the main way to prevent the disease and stop it coming back, more research is needed on how to keep a steady supply, on other forms of the drug, and on different ways to give it.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "penicillin has been the mainstay of treatment for decades and there is no other treatment that has been proven to alter the likelihood or the severity of RHD after an episode of ARF."
+        },
+        {
+          "src": "S13",
+          "quote": "As penicillin is the mainstay of primary and secondary prevention, further research into penicillin supply chains, alternate preparations and modes of delivery is required."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Rheumatic fever is not a genetic disease.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Non-hereditary"
+    },
+    {
+      "text": "The condition is most common in children and young adults, with incidence peaking between ages 5 and 15.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The incidence of ARF peaks between 5 and 15 years of age and is rare over 30 years of age"
+        }
+      ],
+      "value": "Ages 5-15"
+    },
+    {
+      "text": "Household crowding is a major environmental risk factor that increases the chance of catching the streptococcal infection.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Crowding as a cause of GAS infection and ARF/RHD presents a practical target for prevention actions."
+        }
+      ],
+      "value": "Crowding"
+    },
+    {
+      "text": "Regular benzathine penicillin injections can significantly reduce the risk of the illness returning and causing more heart damage.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Secondary prevention comprises 4-weekly intramuscular benzathine penicillin injections (Table ). This treatment regimen significantly reduces ARF recurrence rates and can reduce the severity of rheumatic valvular lesions, or be associated with their regression of valve lesions, over time."
+        }
+      ],
+      "value": "Prevention"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child catches a group A streptococcal throat infection, which may be mild or even have no symptoms.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "It is an immune-mediated consequence of group A beta-hemolytic streptococcal (GAS) infection which causes pharingotonsillitis, or even a paucy or asymptomatic first infection."
+        }
+      ]
+    },
+    {
+      "text": "In some people, the immune system reacts to the bacteria in a way that causes it to attack the body's own tissues.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Acute rheumatic fever (ARF) is the result of an autoimmune response to pharyngitis caused by infection with group A Streptococcus."
+        }
+      ]
+    },
+    {
+      "text": "This autoimmune response causes a systemic inflammatory reaction, typically appearing two to four weeks after the throat infection.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "ARF is a systemic inflammatory autoimmune reaction that appears 2–4 weeks after GAS pharyngitis"
+        }
+      ]
+    },
+    {
+      "text": "If the heart valves are inflamed, they can become permanently damaged, leading to a chronic condition known as rheumatic heart disease.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The long-term damage to cardiac valves caused by ARF, which can result from a single severe episode or from multiple recurrent episodes of the illness, is known as rheumatic heart disease (RHD)"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The illness most often starts in childhood, with the highest rates between the ages of 5 and 15.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The incidence of ARF peaks between 5 and 15 years of age"
+        }
+      ],
+      "age": "5-15 years",
+      "title": "Childhood"
+    },
+    {
+      "text": "New cases are rare in people over 30, but those with existing valve damage may develop symptoms of heart failure or irregular heartbeats as they get older.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The incidence of ARF peaks between 5 and 15 years of age and is rare over 30 years of age"
+        },
+        {
+          "src": "S12",
+          "quote": "RHD is a chronic and debilitating condition characterised by complications such as arrhythmias and heart failure."
+        }
+      ],
+      "age": "Over 30 years",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Inflammation of the heart (carditis) is a major feature of the illness, with valve inflammation being the most common presentation.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "ARF is a systemic inflammatory autoimmune reaction that appears 2–4 weeks after GAS pharyngitis with major manifestations including carditis (50–78%), arthritis (35–88%),, erythema marginatum (<6%), and subcutaneous nodules (<1–13%)."
+        },
+        {
+          "src": "S13",
+          "quote": "The carditis of ARF is a pancarditis, with valvulitis being the most common presentation."
+        }
+      ],
+      "part": "Heart",
+      "name": "Carditis"
+    },
+    {
+      "text": "Joints often become painful. This usually moves from one large joint to another and improves dramatically with anti-inflammatory treatment.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The arthritis of ARF is most classically a painful large joint migratory polyarthritis. The arthritis improves dramatically with anti-inflammatory therapy"
+        }
+      ],
+      "part": "Joints",
+      "name": "Arthritis"
+    },
+    {
+      "text": "A condition called Sydenham's chorea causes involuntary, non-rhythmic movements.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Sydenham’s chorea occurs 1–8 months after GAS infection. Choreiform movements are non-rhythmic, involuntary, often asymmetrical, and disappear with sleep."
+        }
+      ],
+      "part": "Brain",
+      "name": "Chorea"
+    },
+    {
+      "text": "A rash called erythema marginatum is a major manifestation, though it is not very common.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "major manifestations including carditis (50–78%), arthritis (35–88%),, erythema marginatum (<6%), and subcutaneous nodules (<1–13%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Rash"
+    }
+  ],
+  "checks": [
+    {
+      "text": "People with the condition need regular heart scans (echocardiograms) to check for any changes or progression of valve damage.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "It is recommended that, when possible, all patients with confirmed or suspected ARF undergo echocardiography to evaluate for carditis, with those who are negative on first evaluation undergoing repeated study to assess for evolving cardiac disease."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Echocardiography",
+      "who": "All patients with confirmed or suspected ARF",
+      "start": "At diagnosis",
+      "repeat": "Repeated study if first evaluation is negative"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "There is no single blood test to confirm the illness. Doctors use the Jones Criteria to make the diagnosis.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "ARF remains a clinical diagnosis, with no single confirmatory test. The most widely used diagnostic criteria (The Jones Criteria) were first proposed in 1944 (Jones, 1944), and were recently modified in 2015."
+        }
+      ]
+    },
+    {
+      "text": "Echocardiography is now a major part of the diagnosis because it can find heart valve problems that a stethoscope might miss. A normal scan can also help rule out heart involvement.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Additionally, echocardiography is considered more specific than auscultation, and a normal echocardiogram excludes the diagnosis of clinical carditis."
+        }
+      ]
+    },
+    {
+      "text": "In areas where the disease is common, doctors are more likely to look for it. In low-risk areas, it is important to avoid over-diagnosing the condition in children who have other causes for their symptoms.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The 2015 Jones criteria distinguish low-risk populations, where it is important to avoid over-diagnosis of ARF, from moderate-to-high risk populations, where it is most important to ensure ARF is not missed."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Sydenham's chorea can occur alongside emotional disturbances, and other causes must be ruled out.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Sydenham’s chorea occurs 1–8 months after GAS infection. Choreiform movements are non-rhythmic, involuntary, often asymmetrical, and disappear with sleep. Concurrent muscular weakness and emotional disturbances (crying, restlessness, obsessive-compulsive symptoms, rare psychosis) can occur. Alternate diagnoses should be excluded."
+        }
+      ],
+      "name": "Neurological conditions"
+    },
+    {
+      "text": "The joint pain of rheumatic fever is classically a painful, moving polyarthritis. A history of self-medication before presentation can mask its recognition.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The arthritis of ARF is most classically a painful large joint migratory polyarthritis. The arthritis improves dramatically with anti-inflammatory therapy and a history of self-medication prior to presentation can mask recognition."
+        }
+      ],
+      "name": "Other causes of joint pain"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Benzathine penicillin has been shown to be effective in preventing the illness from coming back. It can also reduce the severity of valve damage or be associated with its regression over time.",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "Rheumatic fever and/or chorea —Prophylaxis with penicillin G benzathine has proven effective in preventing recurrence of these conditions."
+        },
+        {
+          "src": "S13",
+          "quote": "This treatment regimen significantly reduces ARF recurrence rates and can reduce the severity of rheumatic valvular lesions, or be associated with their regression of valve lesions, over time."
+        }
+      ],
+      "name": "Benzathine penicillin",
+      "use": "Prevention of recurrence",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Oral penicillin is an alternative for long-term prevention, though it must be taken regularly to be effective.",
+      "evidence": [
+        {
+          "src": "S36",
+          "quote": "For the prevention of recurrence following rheumatic fever and/or chorea: Prophylaxis with oral penicillin on a continuing basis has proven effective in preventing recurrence of these conditions."
+        }
+      ],
+      "name": "Penicillin V",
+      "use": "Prevention of recurrence",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Aspirin is commonly used as the mainstay of anti-inflammatory treatment during an acute attack.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Aspirin has been the mainstay of anti-inflammatory treatment and is most commonly used in practice."
+        }
+      ],
+      "name": "Aspirin",
+      "use": "Treatment of joint inflammation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Naproxen is an alternative to aspirin for joint pain. A study found it was as effective and safer than aspirin.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "We conclude that naproxen is as effective, is easier to use, and is safer than aspirin in the treatment of the arthritis of rheumatic fever."
+        }
+      ],
+      "name": "Naproxen",
+      "use": "Treatment of joint inflammation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravenous immunoglobulin (IVIG) was tested to see if it could change the course of the illness, but a trial showed it did not improve heart outcomes.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Conclusions IVIG did not alter the natural history of ARF, with no detectable difference in the clinical, laboratory, or echocardiographic parameters of the disease process during the subsequent 12 months."
+        }
+      ],
+      "name": "Intravenous immunoglobulin (IVIG)",
+      "use": "Investigated for acute treatment",
+      "watch": "Shown not to work for this condition.",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Azithromycin is being studied as an oral alternative for prevention, as it might be more acceptable and sustainable.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "Oral Azithromycin offers a potential alternative by overcoming these barriers, providing an effective, acceptable, affordable and sustainable preventive strategy in Nigeria."
+        }
+      ],
+      "name": "Azithromycin",
+      "use": "Prevention of recurrence (trial)",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Heart surgery may be needed if the valves become too damaged to work properly.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Once symptomatic, cardiac surgery becomes the only life-saving option for the majority of patients with RHD"
+        }
+      ],
+      "name": "Cardiac surgery",
+      "use": "Treatment of severe valve damage",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Clarithromycin is an antibiotic that can clear group A streptococcus from the throat. Its label says it is generally effective at removing the germ, but there are no data showing it prevents rheumatic fever afterwards. Penicillin remains the usual drug of choice for treating streptococcal infections and preventing rheumatic fever.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "The usual drug of choice in the treatment and prevention of streptococcal infections and the prophylaxis of rheumatic fever is penicillin administered by either the intramuscular or the oral route. Clarithromycin is generally effective in the eradication of S. pyogenes from the nasopharynx; however, data establishing the efficacy of clarithromycin in the subsequent prevention of rheumatic fever are not available at present."
+        }
+      ],
+      "name": "Clarithromycin",
+      "use": "Treatment of pharyngitis/tonsillitis due to Streptococcus pyogenes",
+      "watch": "Data establishing the efficacy of clarithromycin in the subsequent prevention of rheumatic fever are not available at present.",
+      "standing": "In use"
+    },
+    {
+      "text": "Cefazolin is an injectable antibiotic that can clear streptococci from the throat. Its label notes that injectable benzathine penicillin is considered the drug of choice for treating and preventing streptococcal infections, including preventing rheumatic fever. There are no data showing cefazolin prevents rheumatic fever afterwards.",
+      "evidence": [
+        {
+          "src": "S32",
+          "quote": "Injectable benzathine penicillin is considered the drug of choice in treatment and prevention of streptococcal infections, including the prophylaxis of rheumatic fever. Cefazolin for Injection, USP is effective in the eradication of streptococci from the nasopharynx; however, data establishing the efficacy of Cefazolin for Injection, USP in the subsequent prevention of rheumatic fever are not available at present."
+        }
+      ],
+      "name": "Cefazolin",
+      "use": "Treatment of respiratory tract infections due to group A beta-hemolytic streptococci",
+      "watch": "Data establishing the efficacy of Cefazolin for Injection, USP in the subsequent prevention of rheumatic fever are not available at present.",
+      "standing": "In use"
+    },
+    {
+      "text": "Cefpodoxime is an antibiotic that can clear streptococci from the throat. Its label states that only penicillin given by injection has been shown to be effective in preventing rheumatic fever. There are no data showing cefpodoxime prevents rheumatic fever afterwards.",
+      "evidence": [
+        {
+          "src": "S35",
+          "quote": "Only penicillin by the intramuscular route of administration has been shown to be effective in the prophylaxis of rheumatic fever. Cefpodoxime proxetil tablets are generally effective in the eradication of streptococci from the oropharynx. However, data establishing the efficacy of cefpodoxime proxetil tablets for the prophylaxis of subsequent rheumatic fever are not available."
+        }
+      ],
+      "name": "Cefpodoxime",
+      "use": "Treatment of pharyngitis and/or tonsillitis caused by Streptococcus pyogenes",
+      "watch": "Data establishing the efficacy of cefpodoxime proxetil tablets for the prophylaxis of subsequent rheumatic fever are not available.",
+      "standing": "In use"
+    },
+    {
+      "text": "Erythromycin is an antibiotic that can clear group A streptococcus from the throat, making people non-infectious.",
+      "evidence": [
+        {
+          "src": "S37",
+          "quote": "Erythromycin is effective in eliminating the organism from the nasopharynx of infected individuals, rendering them noninfectious."
+        }
+      ],
+      "name": "Erythromycin",
+      "use": "Treatment of upper respiratory tract infections of mild to moderate degree caused by Streptococcus pyogenes",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cefadroxil is an antibiotic that can clear streptococci from the throat. Its label states that only penicillin given by injection has been shown to be effective in preventing rheumatic fever. There are no data showing cefadroxil prevents rheumatic fever afterwards.",
+      "evidence": [
+        {
+          "src": "S38",
+          "quote": "Only penicillin by the intramuscular route of administration has been shown to be effective in the prophylaxis of rheumatic fever. Cefadroxil is generally effective in the eradication of streptococci from the oropharynx. However, data establishing the efficacy of cefadroxil for the prophylaxis of subsequent rheumatic fever are not available."
+        }
+      ],
+      "name": "Cefadroxil",
+      "use": "Treatment of pharyngitis and/or tonsillitis caused by Streptococcus pyogenes (Group A beta-hemolytic streptococci)",
+      "watch": "Data establishing the efficacy of cefadroxil for the prophylaxis of subsequent rheumatic fever are not available.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Rheumatic fever is not inherited. It is not passed down from parents to children through genes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it genetic?"
+    },
+    {
+      "text": "While the disease itself isn't genetic, some research suggests that certain genes may make a person more likely to develop it after a strep infection.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Rheumatic heart disease (RHD) is a complication of group A streptococcal infection that results from a complex interaction between the genetic make-up of the host, the infection itself and several other environmental factors"
+        }
+      ],
+      "q": "Does genetics play a role?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Women with rheumatic heart disease or acute rheumatic fever need extra care during pregnancy. Guidelines now provide specific advice on managing the illness before and during pregnancy, and stratify pregnancy risks according to the severity of the disease.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "expanded management guidance for women with RHD or ARF to cover contraception, antenatal, delivery and postnatal care, and to stratify pregnancy risks according to RHD severity"
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "The disease is strongly linked to living conditions. Reducing crowding in the home can help protect the family from the strep infection that causes it.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Crowding as a cause of GAS infection and ARF/RHD presents a practical target for prevention actions."
+        }
+      ],
+      "title": "Home environment"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How often should penicillin injections be given?",
+      "a": {
+        "text": "Some guidelines and studies suggest that injections every 3 weeks are more effective at preventing recurrences than every 4 weeks, especially for those at high risk.",
+        "evidence": [
+          {
+            "src": "S24",
+            "quote": "We recommended that for RF chemoprophylaxis in individuals at great risk, regardless of age, benzathine penicillin injections should be administered every 3 rather than every 4 weeks."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other standard practices and guidelines recommend a 4-weekly schedule as the primary approach for secondary prevention.",
+        "evidence": [
+          {
+            "src": "S13",
+            "quote": "Secondary prevention comprises 4-weekly intramuscular benzathine penicillin injections"
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the likelihood that my child's heart valves are affected?",
+        "How will we know if the strep infection has been fully cleared?",
+        "What are the signs of a recurrence that we should watch for at home?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the most common side effects of the long-term injections?",
+        "What should we do if we miss a scheduled injection appointment?",
+        "Are there any activities my child should avoid while their heart is healing?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "How long will my child need to continue with the prevention injections?",
+        "What kind of heart scans will be needed and how often?",
+        "How can we reduce the risk of other family members catching the strep infection?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact molecular pathways that link the strep infection to the body's immune response are still not fully understood.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Although epidemiological and immunological studies have clearly identified group A β-hemolytic streptococcus (GAS) as the etiologic agent triggering ARF in a susceptible host, the molecular pathways linking GAS to ARF are still poorly understood."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known which specific genetic factors make some people more susceptible to developing the disease after an infection.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The disease has long been considered heritable but still little is known about the host genetic factors that increase or reduce the risk of developing RHD."
+        }
+      ]
+    }
+  ]
+}

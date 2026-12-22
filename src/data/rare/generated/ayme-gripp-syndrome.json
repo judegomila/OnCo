@@ -1,0 +1,430 @@
+{
+  "orpha": "1272",
+  "slug": "ayme-gripp-syndrome",
+  "name": "Aymé-Gripp syndrome",
+  "synonyms": [
+    "Brachycephaly-deafness-cataract-intellectual disability syndrome",
+    "Brachycephaly-hearing loss-cataract-intellectual disability syndrome",
+    "Fine-Lubinsky syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1272",
+      "url": "https://www.orpha.net/en/disease/detail/1272",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Esposito 2024: Massive pericardial effusion in an infant with Aymé-Gripp syndrome: A case report and review of the literature",
+      "url": "https://doi.org/10.1002/ajmg.a.63586",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Ates 2026: Clinical and Genetic Insights Into Aymé-Gripp Syndrome: Two Unrelated Cases With Additional Clinical Findings and Paternal Mosaicism",
+      "url": "https://doi.org/10.1002/dneu.70044",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Chauhan 2026: A Case of Aymé-Gripp Syndromic Congenital Cataracts and Pigmentary Retinopathy Caused by a Novel MAF Variant in the N-Terminal Transactivation Domain-A Case Report and Literature Review",
+      "url": "https://doi.org/10.3390/genes17040380",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Aymé-Gripp syndrome is a condition that affects several parts of the body. It is caused by certain harmful changes in the MAF gene. It starts in infancy or in the neonatal period.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Aymé-Gripp syndrome (AYGRPS) is a multisystemic disorder caused by a subset of pathogenic variants in the MAF gene."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy, Neonatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Aymé-Gripp syndrome is an extremely rare condition that affects many body systems. It is caused by harmful changes in the MAF gene. These changes usually happen in the N-terminal transactivation domain. The condition is inherited in an autosomal dominant pattern. Key features include unusual facial features, cataracts that appear early in life, and hearing loss due to nerve damage. Children may also have delays in development or intellectual disabilities. Some people have other neurological or skeletal problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Aymé-Gripp syndrome is an ultra-rare autosomal dominant multisystem disorder caused by pathogenic variants in the MAF gene, typically affecting the N-terminal transactivation domain."
+        },
+        {
+          "src": "S3",
+          "quote": "It is characterized by craniofacial dysmorphism, early-onset cataracts, sensorineural hearing loss, developmental delay or intellectual disability, and variable neurological or skeletal anomalies."
+        }
+      ]
+    },
+    {
+      "text": "The condition is caused by heterozygous pathogenic variants, usually de novo. Cases of paternal mosaicism have been reported, which is important for recurrence risk assessment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Aymé-Gripp syndrome is a rare condition caused by heterozygous pathogenic variants, usually de novo, in the N-terminus of MAF."
+        },
+        {
+          "src": "S3",
+          "quote": "The detected variant in this patient was inherited from his asymptomatic father with low-level mosaicism (16% variant allele frequency in blood and 22% in buccal mucosa), representing the first reported case suggestive of paternal germline mosaicism in Aymé-Gripp syndrome."
+        },
+        {
+          "src": "S3",
+          "quote": "These findings provide clinically and molecularly relevant insights into Aymé-Gripp syndrome and highlight the importance of molecular diagnosis and the detection of parental mosaicism for accurate recurrence risk assessment and genetic counseling."
+        }
+      ]
+    },
+    {
+      "text": "Cardiac involvement, particularly pericarditis and pericardial effusion, can be a severe feature in neonatal or infantile age. Dedicated cardiac surveillance may help reduce morbidity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pericarditis resulting in pericardial effusion of varying degree has been observed in a subset of affected individuals and could represent a severe feature in neonatal or infantile age."
+        },
+        {
+          "src": "S2",
+          "quote": "A dedicated cardiac surveillance of these findings may help reduce the morbidity and mortality of this rare condition."
+        }
+      ]
+    },
+    {
+      "text": "Ocular features beyond cataracts, such as pigmentary retinopathy, have been reported, expanding the known phenotypic spectrum of the syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The purpose of this report is to expand the ocular phenotypic spectrum of Aymé-Gripp syndrome by describing a patient with MAF variant c.185C>G, p.Thr62Arg, and the traditional systemic findings and congenital cataracts as well as an unusual feature of pigmentary retinopathy, which has not been previously reported in Aymé-Gripp syndrome."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: MAF."
+        }
+      ],
+      "value": "MAF gene"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Aymé-Gripp syndrome is an ultra-rare autosomal dominant multisystem disorder caused by pathogenic variants in the MAF gene, typically affecting the N-terminal transactivation domain."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or Neonatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the MAF gene affects how the body develops.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Aymé-Gripp syndrome (AYGRPS) is a multisystemic disorder caused by a subset of pathogenic variants in the MAF gene."
+        }
+      ]
+    },
+    {
+      "text": "This leads to problems in the eyes, ears, and brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is characterized by craniofacial dysmorphism, early-onset cataracts, sensorineural hearing loss, developmental delay or intellectual disability, and variable neurological or skeletal anomalies."
+        }
+      ]
+    },
+    {
+      "text": "In one reported case, the baby was born with cataracts and hearing loss.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A 5-day old full-term male was referred to the Division of Ophthalmology at Lurie Children’s Hospital for abnormal red reflex in both eyes diagnosed by a pediatrician at birth."
+        },
+        {
+          "src": "S5",
+          "quote": "In addition to the retinal findings, the proband failed the newborn hearing screen twice"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In one reported case, the baby was born with cataracts and hearing loss.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A 5-day old full-term male was referred to the Division of Ophthalmology at Lurie Children’s Hospital for abnormal red reflex in both eyes diagnosed by a pediatrician at birth."
+        },
+        {
+          "src": "S5",
+          "quote": "In addition to the retinal findings, the proband failed the newborn hearing screen twice"
+        }
+      ],
+      "age": "Birth",
+      "title": "Birth"
+    },
+    {
+      "text": "In the first months of life, pericardial effusion can occur and may be severe.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pericardial effusion was first observed prenatally and documented to be recurrent, progressive, and severe in the first months of life, thus requiring pericardiocentesis and surgical procedures."
+        }
+      ],
+      "age": "First months of life",
+      "title": "First months of life"
+    },
+    {
+      "text": "By 8 months, retinal findings and risk for seizures may be noted.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "At 8 months old he was noted to have optic nerve pallor with pigmentary mottling and macular atrophy present in both eyes, along with chorioretinal scarring."
+        },
+        {
+          "src": "S5",
+          "quote": "At 8 months old, an EEG showed risk for the development of seizures, and a regimen of anti-seizure medication was commenced at 1 year old."
+        }
+      ],
+      "age": "8 months",
+      "title": "8 months"
+    }
+  ],
+  "body": [
+    {
+      "text": "Early bilateral cataracts are a hallmark feature. Other eye problems include optic nerve anomalies, macular hypoplasia, and retinal hemorrhages and neovascularization.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In addition to variable, often severe, systemic manifestations, pediatric cataracts are a hallmark feature of this syndrome."
+        },
+        {
+          "src": "S5",
+          "quote": "Other previously reported ocular features include optic nerve anomalies, macular hypoplasia, and retinal hemorrhages and neovascularization; however, retinal degeneration has not been previously reported."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Sensorineural hearing loss is a major clinical feature.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Major clinical features include bilateral early cataracts, sensorineural hearing loss (SNHL), and a characteristic facial appearance along with variable neurodevelopmental delay."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "Intellectual disability is very frequent. Seizures are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Pericarditis and pericardial effusion can occur and may be severe in infancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pericarditis resulting in pericardial effusion of varying degree has been observed in a subset of affected individuals and could represent a severe feature in neonatal or infantile age."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Facial features include flat face, narrow mouth, and cleft palate.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Flat face: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Narrow mouth: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cleft palate: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Dedicated cardiac surveillance may help reduce morbidity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A dedicated cardiac surveillance of these findings may help reduce the morbidity and mortality of this rare condition."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Cardiac surveillance",
+      "who": "Infants and children with Aymé-Gripp syndrome",
+      "start": "Neonatal or infantile age",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors diagnose Aymé-Gripp syndrome by finding a specific genetic change. This is a single, harmful variant in the N-terminus transactivation domain of the MAF gene. The test is done in people whose symptoms suggest this condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diagnosis of Aymé-Gripp syndrome is made by identification of a heterozygous pathogenic variant in the N-terminus transactivation domain of the MAF gene in individuals with a clinically suspicious phenotype."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Cataract removal surgery is used to treat the cataracts that are a hallmark of the syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The patient underwent cataract removal surgery of the right eye at 4 weeks and the left eye at 6 weeks old."
+        }
+      ],
+      "name": "Cataract removal surgery",
+      "use": "To treat cataracts",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Pericardiocentesis and surgical procedures are used to treat severe pericardial effusion.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pericardial effusion was first observed prenatally and documented to be recurrent, progressive, and severe in the first months of life, thus requiring pericardiocentesis and surgical procedures."
+        }
+      ],
+      "name": "Pericardiocentesis and surgical procedures",
+      "use": "To treat severe pericardial effusion",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is caused by heterozygous pathogenic variants, usually de novo. Cases of paternal mosaicism have been reported, which is important for recurrence risk assessment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Aymé-Gripp syndrome is a rare condition caused by heterozygous pathogenic variants, usually de novo, in the N-terminus of MAF."
+        },
+        {
+          "src": "S3",
+          "quote": "The detected variant in this patient was inherited from his asymptomatic father with low-level mosaicism (16% variant allele frequency in blood and 22% in buccal mucosa), representing the first reported case suggestive of paternal germline mosaicism in Aymé-Gripp syndrome."
+        },
+        {
+          "src": "S3",
+          "quote": "These findings provide clinically and molecularly relevant insights into Aymé-Gripp syndrome and highlight the importance of molecular diagnosis and the detection of parental mosaicism for accurate recurrence risk assessment and genetic counseling."
+        }
+      ],
+      "q": "What is the chance of having another child with this condition?"
+    }
+  ],
+  "living": [],
+  "differ": [
+    {
+      "q": "Is the inheritance pattern autosomal recessive or autosomal dominant?",
+      "a": {
+        "text": "Orphanet states the inheritance is autosomal recessive.",
+        "evidence": [
+          {
+            "src": "S1",
+            "quote": "Inheritance: Autosomal recessive."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources state the inheritance is autosomal dominant.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Aymé-Gripp syndrome is an ultra-rare autosomal dominant multisystem disorder caused by pathogenic variants in the MAF gene, typically affecting the N-terminal transactivation domain."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific gene change caused this condition?",
+        "What are the main health issues we should watch for?",
+        "Who should we see for regular check-ups?"
+      ]
+    },
+    {
+      "when": "For the child's care",
+      "qs": [
+        "What kind of support will my child need for their development?",
+        "How often will we need to see an eye specialist?",
+        "What should we do if my child has a seizure?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "What is the chance of having another child with this condition?",
+        "Should other family members be tested?",
+        "Where can we find support for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet certain if MAF gene changes are linked to retinal dystrophies. This is in addition to known issues with the lens, eye socket structure, and other body systems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We suggest that N-terminus transactivation domain MAF variants may be associated with retinal dystrophies in addition to the previously reported lens changes, orbital anatomical differences, and systemic diseases."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,576 @@
+{
+  "orpha": "767",
+  "slug": "polyarteritis-nodosa",
+  "name": "Polyarteritis nodosa",
+  "synonyms": [
+    "Küssmaul-Maier disease",
+    "PAN",
+    "Periarteritis nodosa"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:767",
+      "url": "https://www.orpha.net/en/disease/detail/767",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Akova 1993: Ocular presentation of polyarteritis nodosa. Clinical course and management with steroid and cytotoxic therapy",
+      "url": "https://doi.org/10.1016/s0161-6420(93)31405-3",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Terrier 2020: French recommendations for the management of systemic necrotizing vasculitides (polyarteritis nodosa and ANCA-associated vasculitides)",
+      "url": "https://doi.org/10.1186/s13023-020-01621-3",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Chung 2021: 2021 American College of Rheumatology/Vasculitis Foundation Guideline for the Management of Polyarteritis Nodosa",
+      "url": "https://doi.org/10.1002/art.41776",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Human 2019: Diagnosis and management of ADA2 deficient polyarteritis nodosa",
+      "url": "https://doi.org/10.1111/1756-185x.13283",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Sellke 1986: Management of intra-abdominal aneurysms associated with periarteritis nodosa",
+      "url": "https://doi.org/10.1067/mva.1986.avs0040294",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Karp 1988: Successful management of catastrophic gastrointestinal involvement in polyarteritis nodosa",
+      "url": "https://doi.org/10.1002/art.1780310516",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "De 2016: Polyarteritis nodosa: A contemporary overview",
+      "url": "https://doi.org/10.1016/j.autrev.2016.02.015",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Ozen 2017: The changing face of polyarteritis nodosa and necrotizing vasculitis",
+      "url": "https://doi.org/10.1038/nrrheum.2017.68",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Hočevar 2021: Clinical Approach to Diagnosis and Therapy of Polyarteritis Nodosa",
+      "url": "https://doi.org/10.1007/s11926-021-00983-2",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "de 2019: Polyarteritis Nodosa Neurologic Manifestations",
+      "url": "https://doi.org/10.1016/j.ncl.2019.01.007",
+      "kind": "review"
+    },
+    "S22": {
+      "label": "Puéchal 2017: Adding Azathioprine to Remission-Induction Glucocorticoids for Eosinophilic Granulomatosis With Polyangiitis (Churg-Strauss), Microscopic Polyangiitis, or Polyarteritis Nodosa Without Poor Prognosis Factors: A Randomized, Controlled Trial",
+      "url": "https://doi.org/10.1002/art.40205",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Ribi 2010: Treatment of polyarteritis nodosa and microscopic polyangiitis without poor-prognosis factors: A prospective randomized study of one hundred twenty-four patients",
+      "url": "https://doi.org/10.1002/art.27340",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Guillevin 1992: Treatment of polyarteritis nodosa and Churg-Strauss syndrome. A meta-analysis of 3 prospective controlled trials including 182 patients over 12 years",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1363508/",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "Owen 1989: Polyarteritis nodosa in pregnancy: a case report and brief literature review",
+      "url": "https://doi.org/10.1016/s0002-9378(89)80039-0",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Polyarteritis nodosa is a condition that causes inflammation and damage to the walls of medium-sized blood vessels. This can affect many parts of the body, including the skin, nerves, kidneys, and gut, but it does not affect the lungs.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Polyarteritis nodosa (PAN) is a systemic necrotizing vasculitis predominantly targeting medium-sized arteries."
+      },
+      {
+        "src": "S10",
+        "quote": "Any organ might be affected; however, for reasons that are not understood, PAN does not affect the lungs."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Polyarteritis nodosa is a systemic condition that causes inflammation and damage to the walls of medium-sized blood vessels. It can affect almost any organ in the body, but it does not affect the lungs. The condition is not inherited, though a similar condition is caused by a gene change.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Polyarteritis nodosa (PAN) is a systemic necrotizing vasculitis predominantly targeting medium-sized arteries."
+        },
+        {
+          "src": "S10",
+          "quote": "Any organ might be affected; however, for reasons that are not understood, PAN does not affect the lungs."
+        },
+        {
+          "src": "S11",
+          "quote": "although 'classic' PAN is not an inherited disease, mutations in specific genes, such as ADA2 (also known as CECR1), can result in a necrotizing vasculopathy similar to PAN."
+        }
+      ]
+    },
+    {
+      "text": "The main environmental factor linked to this condition is infection with the hepatitis B virus. The cause of the form called idiopathic PAN is not known, but the fact that it responds to medicines that calm the immune system suggests that the immune system is involved in causing the damage.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The major environmental factor associated with PAN is HBV infection."
+        },
+        {
+          "src": "S10",
+          "quote": "The pathogenesis of \"idiopathic PAN\" remains enigmatic, although the clinical responses to immunosuppressive therapy support the concept that immunological mechanisms play an active pathogenic role."
+        }
+      ]
+    },
+    {
+      "text": "There are different forms of the condition. There is a general form that affects many parts of the body, a form that only affects the skin, and a form caused by hepatitis B virus infection. The skin form needs a less aggressive treatment.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In addition to the systemic idiopathic form, called \"idiopathic generalized PAN,\" there are 2 clinical variants of this disease: \"cutaneous PAN\" and \"hepatitis B virus (HBV)-associated PAN\"."
+        },
+        {
+          "src": "S10",
+          "quote": "The therapy for cutaneous PAN requires a less aggressive approach based on the administration of non-steroidal anti-inflammatory drugs over short periods of time."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is made by combining the person's symptoms, pictures of the blood vessels taken with special scans, and a small sample of tissue taken for testing. Doctors also do microbiological and genetic tests as part of the work-up.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Diagnosis requires the integration of clinical, angiographic, and biopsy findings."
+        },
+        {
+          "src": "S14",
+          "quote": "Microbiological and genetic investigations complement the diagnostic work-up."
+        }
+      ]
+    },
+    {
+      "text": "Treatment depends on which form it is. For the general form, treatment usually involves medicines called glucocorticoids and an immunosuppressant called cyclophosphamide. For the form caused by hepatitis B virus, the main treatment is an antiviral medicine.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Idiopathic generalized PAN should be treated with a combination of glucocorticoids and cyclophosphamide."
+        },
+        {
+          "src": "S10",
+          "quote": "The treatment of HBV-associated PAN involves a different approach, centered on the use of an antiviral agent to control the infection."
+        }
+      ]
+    },
+    {
+      "text": "The outlook for this condition has improved in recent years, mainly because it is found earlier and treatments are more effective. Regular check-ups are important to see how the condition is going, to catch any flare-ups early, and to manage any side effects from the treatment.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The overall prognosis of this disease has been improved in recent decades, primarily reflecting early diagnosis and more effective treatments."
+        },
+        {
+          "src": "S4",
+          "quote": "Follow-up clinical and paraclinical examinations must be carried out regularly to clarify the progression of the disease, detect and manage treatment failures and possible relapses early on, and limit sequelae and complications (early then late) related to the disease or treatment."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1 to 9 in 100,000"
+    },
+    {
+      "text": "What it affects",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Polyarteritis nodosa (PAN) is a systemic necrotizing vasculitis predominantly targeting medium-sized arteries."
+        }
+      ],
+      "value": "Medium-sized blood vessels"
+    },
+    {
+      "text": "A major environmental factor",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The major environmental factor associated with PAN is HBV infection."
+        }
+      ],
+      "value": "Hepatitis B virus"
+    },
+    {
+      "text": "Damage to the nerves in the arms and legs is a common early sign. It affects 50% to 75% of people with polyarteritis nodosa.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Peripheral neuropathy is one of the most frequent and earliest symptoms, affecting 50% to 75% of PAN patients."
+        }
+      ],
+      "value": "Nerve damage"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The immune system or a virus like hepatitis B is linked to the inflammation that damages the blood vessels.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The major environmental factor associated with PAN is HBV infection."
+        },
+        {
+          "src": "S10",
+          "quote": "the clinical responses to immunosuppressive therapy support the concept that immunological mechanisms play an active pathogenic role."
+        }
+      ]
+    },
+    {
+      "text": "The condition is frequently associated with the formation of bulges called aneurysms in the blood vessels.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Periarteritis nodosa is a disease of small and medium-sized arteries, frequently associated with multiple visceral artery aneurysms."
+        }
+      ]
+    },
+    {
+      "text": "The inflammation causes damage and death of the cells in the blood vessel walls.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "necrotizing vasculitis - inflammatory lesions in blood vessels that lead to vessel wall necrosis."
+        }
+      ]
+    },
+    {
+      "text": "Damage to the nerves outside the brain and spinal cord is one of the most common and earliest signs.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Peripheral neuropathy is one of the most frequent and earliest symptoms, affecting 50% to 75% of PAN patients."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "This condition can start at any age, from childhood to old age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Changes to the skin are one of the most common signs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal skin morphology: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Damage to the nerves outside the brain and spinal cord is one of the most common and earliest signs.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Peripheral neuropathy is one of the most frequent and earliest symptoms, affecting 50% to 75% of PAN patients."
+        }
+      ],
+      "part": "Nerves",
+      "name": "Nerves"
+    },
+    {
+      "text": "The kidneys can be affected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the kidney: Frequent (79-30%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "The gut can be damaged, which in serious cases can lead to a hole in the bowel.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the gastrointestinal tract: Occasional (29-5%)."
+        },
+        {
+          "src": "S9",
+          "quote": "the patient developed bowel infarctions and perforations that necessitated bowel resection."
+        }
+      ],
+      "part": "Gut",
+      "name": "Gut"
+    },
+    {
+      "text": "The heart muscle can be affected, though this is very rare.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cardiomyopathy: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The eyes can be affected, which can cause inflammation. Eye problems can sometimes be the first sign of the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "ocular inflammation can be the earliest presenting manifestation of polyarteritis nodosa"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular check-ups are needed to see how the condition is going, to catch any flare-ups early, and to manage any side effects from the treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Follow-up clinical and paraclinical examinations must be carried out regularly to clarify the progression of the disease, detect and manage treatment failures and possible relapses early on, and limit sequelae and complications (early then late) related to the disease or treatment."
+        }
+      ],
+      "organ": "General",
+      "test": "Clinical and blood tests",
+      "who": "Anyone with the condition",
+      "start": "After diagnosis",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made by combining the person's symptoms, pictures of the blood vessels taken with special scans, and a small sample of tissue taken for testing.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Diagnosis requires the integration of clinical, angiographic, and biopsy findings."
+        }
+      ]
+    },
+    {
+      "text": "Hepatitis B virus infection is the main environmental factor linked to this condition.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The major environmental factor associated with PAN is HBV infection."
+        }
+      ]
+    },
+    {
+      "text": "Doctors may look for a condition called DADA2 when evaluating patients with a condition that looks like this one.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "raise awareness among rheumatologists to consider DADA2 when evaluating patients presenting with PAN-like disease."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "A condition called DADA2 can look very similar to this condition, but it is caused by a gene change.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Deficiency of ADA2 (DADA2) is a recently described systemic inflammatory vasculopathy caused by mutations in the CERC1 gene that often, but not always, clinically resembles polyarteritis nodosa (PAN)."
+        }
+      ],
+      "name": "DADA2"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "These are used to treat severe cases of the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "These recommendations support early treatment of severe PAN with cyclophosphamide and glucocorticoids"
+        }
+      ],
+      "name": "Glucocorticoids",
+      "use": "To treat severe cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "This is used to treat severe cases of the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "These recommendations support early treatment of severe PAN with cyclophosphamide and glucocorticoids"
+        }
+      ],
+      "name": "Cyclophosphamide",
+      "use": "To treat severe cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "These are medicines that stop the hepatitis B virus from multiplying. They are the main treatment for the form of the condition caused by this virus.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The treatment of HBV-associated PAN involves a different approach, centered on the use of an antiviral agent to control the infection."
+        }
+      ],
+      "name": "Antiviral medicines",
+      "use": "To treat the form caused by hepatitis B virus",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "This is sometimes used along with other treatments, especially for the form caused by hepatitis B virus.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "in PAN related to HBV: The first-line treatment should be the association of anti-viral agents and PE."
+        }
+      ],
+      "name": "Plasma exchange",
+      "use": "To treat the form caused by hepatitis B virus",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "These are medicines that are not as strong as the ones used for severe cases. They are used for the form of the condition that only affects the skin.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The therapy for cutaneous PAN requires a less aggressive approach based on the administration of non-steroidal anti-inflammatory drugs over short periods of time."
+        }
+      ],
+      "name": "Non-steroidal anti-inflammatory drugs",
+      "use": "To treat the skin-only form",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Azathioprine is a medicine that can be added to steroids when the disease is not severe, or used when steroids alone do not control it. In a trial of 95 people with non-severe disease, adding it to steroids did not improve remission rates or lower the risk of relapse compared with a placebo. In a trial of 124 people without poor-prognosis factors, azathioprine or pulse cyclophosphamide was fairly effective for treating disease that did not respond to steroids or major relapses.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Ninety-five patients (51 with EGPA, 25 with MPA, and 19 with PAN) met the inclusion criteria, were randomized, and received at least 1 dose of AZA (n = 46) or placebo (n = 49)."
+        },
+        {
+          "src": "S22",
+          "quote": "Conclusion Addition of AZA to glucocorticoids for the induction of remission of nonsevere SNVs does not improve remission rates, lower relapse risk, spare steroids, or diminish the EGPA asthma/rhinosinusitis exacerbation rate."
+        },
+        {
+          "src": "S23",
+          "quote": "This prospective, multicenter, therapeutic trial included 124 patients with newly diagnosed PAN or MPA (FFS of 0) treated with corticosteroids alone."
+        },
+        {
+          "src": "S23",
+          "quote": "Azathioprine or pulse cyclophosphamide was fairly effective for treating corticosteroid-resistant disease or major relapses."
+        }
+      ],
+      "name": "Azathioprine",
+      "use": "For non-severe disease, or when steroids alone do not control the disease",
+      "watch": "In a trial of 95 people, it did not improve remission rates or lower relapse risk compared with a placebo",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not inherited. However, a similar condition is caused by a gene change.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "although 'classic' PAN is not an inherited disease, mutations in specific genes, such as ADA2 (also known as CECR1), can result in a necrotizing vasculopathy similar to PAN."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "If a person becomes pregnant while the condition is under control, the chance of a good outcome is reasonable.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "it appears that if a patient becomes pregnant while in remission the chance of a successful pregnancy outcome is reasonable."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Which form of the condition do I have?",
+        "What tests do I need to confirm the diagnosis?",
+        "Do I need to be checked for hepatitis B virus or a gene change?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the main side effects of the medicines I am being given?",
+        "How will we know if the treatment is working?",
+        "What should I do if I think I am having a flare-up?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "Can I go back to work or school?",
+        "What kind of check-ups will I need, and how often?",
+        "Is it safe to become pregnant?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the form called idiopathic PAN is not known.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The pathogenesis of \"idiopathic PAN\" remains enigmatic"
+        }
+      ]
+    },
+    {
+      "text": "It is not known why the condition does not affect the lungs.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "for reasons that are not understood, PAN does not affect the lungs."
+        }
+      ]
+    }
+  ]
+}

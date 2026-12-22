@@ -1,0 +1,706 @@
+{
+  "hub": "tumour-marker",
+  "orpha": "398147",
+  "slug": "persistent-idiopathic-facial-pain",
+  "name": "Persistent idiopathic facial pain",
+  "synonyms": [
+    "AFP",
+    "Atypical facial pain",
+    "PIFP"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:398147",
+      "url": "https://www.orpha.net/en/disease/detail/398147",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Klein 2001: Anatomically and physiologically based guidelines for use of the sphenopalatine ganglion block versus the stellate ganglion block to reduce atypical facial pain",
+      "url": "https://doi.org/10.1080/08869634.2001.11746151",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Hassona 2019: Diagnostic delay and suboptimal management in persistent idiopathic facial pain and persistent dentoalveolar pain; a cross-sectional study",
+      "url": "https://doi.org/10.1016/j.oooo.2019.02.013",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Lindfors 2025: Management of persistent idiopathic facial pain (PIFP) - An international Delphi study",
+      "url": "https://doi.org/10.1177/03331024251399927",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Maier 1989: [Management and treatment of patients with atypical facial pain]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2700719/",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Bae 2025: Diagnosis and management of persistent idiopathic facial pain following dental procedures: a retrospective study",
+      "url": "https://doi.org/10.5125/jkaoms.2025.51.5.269",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Benoliel 2017: Persistent idiopathic facial pain",
+      "url": "https://doi.org/10.1177/0333102417706349",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Weiss 2017: Atypical Facial Pain: a Comprehensive, Evidence-Based Review",
+      "url": "https://doi.org/10.1007/s11916-017-0609-9",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Gerwin 2020: Chronic Facial Pain: Trigeminal Neuralgia, Persistent Idiopathic Facial Pain, and Myofascial Pain Syndrome-An Evidence-Based Narrative Review and Etiological Hypothesis",
+      "url": "https://doi.org/10.3390/ijerph17197012",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Zakrzewska 2016: Chronic/Persistent Idiopathic Facial Pain",
+      "url": "https://doi.org/10.1016/j.nec.2016.02.012",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Clarkson 2020: Atypical Facial Pain",
+      "url": "https://doi.org/10.1016/j.cden.2019.08.014",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Alshammari 2025: Systematic review of pharmacotherapy for atypical facial pain: evaluation of pain reduction, depression, anxiety and quality of life",
+      "url": "https://doi.org/10.1080/07853890.2025.2476050",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Forssell 2004: Venlafaxine in the treatment of atypical facial pain: a randomized controlled trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15250433/",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Galhardoni 2019: Altered cortical excitability in persistent idiopathic facial pain",
+      "url": "https://doi.org/10.1177/0333102418780426",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Jamtøy 2023: Onabotulinum toxin A block of the sphenopalatine ganglion in patients with persistent idiopathic facial pain: a randomized, triple-blind, placebo-controlled, exploratory, cross-over study",
+      "url": "https://doi.org/10.1177/03331024231187132",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "NCT07791004: Deciphering Persistent Orofacial Pain - PIFP",
+      "url": "https://clinicaltrials.gov/study/NCT07791004",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Persistent idiopathic facial pain is a rare, chronic condition causing daily facial pain with no identifiable cause. It is not inherited and usually begins in adulthood.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Persistent idiopathic facial pain (PIFP) is a rare condition with a lifetime prevalence of approximately 0.03%. It is characterized by persistent daily facial pain without identifiable cause"
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adult. Inheritance: Not applicable."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Persistent idiopathic facial pain is a chronic disorder of the face and mouth, defined by pain recurring daily for more than two hours a day over more than three months, without any clinical neurological deficit or identifiable cause. It is the current terminology for atypical facial pain. The pain is typically dull, aching, or nagging, and is poorly localized, not following the distribution of a single peripheral nerve. It may initially be confined to one area but can subsequently spread.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Persistent idiopathic facial pain (PIFP) is a chronic disorder recurring daily for more than two hours per day over more than three months, in the absence of clinical neurological deficit. PIFP is the current terminology for Atypical Facial Pain and is characterized by daily or near daily pain that is initially confined but may subsequently spread."
+        },
+        {
+          "src": "S11",
+          "quote": "A. Facial and/or oral pain fulling criteria B and C B. Recurring daily for >2 h per day for >3 months C. Pain has both of the following characteristics 1. poorly localized, and not following the distribution of a peripheral nerve 2. dull, aching or nagging quality D. Clinical neurological examination is normal E. A dental cause has been excluded by appropriate investigations. F. Not better accounted for by another ICHD-3 diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "The condition is rare, with a lifetime prevalence estimated at approximately 0.03% in Germany. It is a diagnosis of exclusion, meaning other causes of facial pain, such as trigeminal neuralgia, dental problems, and other neurological or systemic conditions, must be ruled out. The underlying pathophysiology remains unknown, though neuropathic mechanisms are suspected, and some research suggests changes in central nervous system processing of pain signals.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The lifetime prevalence for TN and for PIFP in Germany was estimated to be 0.3% (95% CI 0.1–5%) for TN versus 0.03% (95% CI < 0.08%) for PIFP."
+        },
+        {
+          "src": "S12",
+          "quote": "Persistent or chronic idiopathic facial pain, often called atypical facial pain, is often used as a diagnosis of exclusion."
+        },
+        {
+          "src": "S9",
+          "quote": "The underlying pathophysiology in PIFP is still enigmatic, however neuropathic mechanisms may be relevant."
+        },
+        {
+          "src": "S26",
+          "quote": "persistent idiopathic facial pain (PIFP), in which peripheral findings are typically absent - pointing to an altered central processing of trigeminal nociceptive input."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is frequently delayed, with an average of 19.3 months from symptom onset to correct diagnosis in one study. Patients often receive several misdiagnoses before the correct diagnosis is made. This can lead to unnecessary dental or surgical interventions. The condition is often confused with trigeminal neuralgia, but unlike trigeminal neuralgia, the pain in persistent idiopathic facial pain is persistent rather than intermittent, and is usually without autonomic signs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The average time between the onset of symptoms to correct diagnosis was 19.3 ± 11.1 months."
+        },
+        {
+          "src": "S4",
+          "quote": "On average, patients were given 2.3 ± 0.24 misdiagnoses before the correct diagnosis was determined and were prescribed 3.5 ± 2.4 classes of drugs. Twenty-five patients (73.5%) underwent unnecessary surgical/dental interventions."
+        },
+        {
+          "src": "S10",
+          "quote": "PIFP is an excruciating disorder of the face often misdiagnosed as trigeminal neuralgia (TN) However, unlike TN symptoms, the pain is persistent rather than intermittent, usually unilateral, and without autonomic signs or symptoms."
+        }
+      ]
+    },
+    {
+      "text": "Management is multidisciplinary and focuses on improving quality of life. International consensus guidelines recommend a multi- or interdisciplinary approach, prioritizing patient education and behavioral therapies. Pharmacological treatments may include tricyclic antidepressants, serotonin-norepinephrine reuptake inhibitors, and gabapentinoids. Opioids should generally be avoided. Invasive procedures are not recommended.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Consensus was reached in 35 out of the 42 statements (83%), emphasizing multidisciplinary collaboration and avoidance of invasive procedures in the treatment of PIFP."
+        },
+        {
+          "src": "S6",
+          "quote": "Pharmacological treatments, including tricyclic antidepressants, serotonin-norepinephrine reuptake inhibitors, and gabapentinoids, may be considered; however, opioids should generally be avoided in the treatment of PIFP. Patient education and behavioral therapies are important interventions, and the most important measure of therapeutic success is improved quality of life"
+        }
+      ]
+    },
+    {
+      "text": "Psychiatric comorbidities, including depression and anxiety, are common in people with this condition and should be screened for early in the disease course. These psychological factors can significantly impact quality of life, reinforcing a cycle of pain and psychological burden. A biopsychosocial approach that addresses both physical and psychological aspects is considered the best chance for pain relief and improved well-being.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Burden of disease and psychiatric comorbidity screening is recommended at an early stage of disease, and should be addressed in the management plan."
+        },
+        {
+          "src": "S18",
+          "quote": "Studies suggest that up to 50% of patients with chronic orofacial pain, including AFP, experience significant depressive or anxiety symptoms. Contributing to emotional distress, social withdrawal, and decreased overall well-being, reinforcing a cycle of pain and psychological burden."
+        },
+        {
+          "src": "S12",
+          "quote": "A multidisciplinary biopsychosocial approach with the use of antidepressants and cognitive behavior therapy provides the best chance of pain relief and improved quality of life."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Persistent idiopathic facial pain (PIFP) is a rare condition with a lifetime prevalence of approximately 0.03%."
+        }
+      ],
+      "value": "0.03% lifetime prevalence"
+    },
+    {
+      "text": "Time to diagnosis",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The average time between the onset of symptoms to correct diagnosis was 19.3 ± 11.1 months."
+        }
+      ],
+      "value": "19.3 months average delay"
+    },
+    {
+      "text": "Pain pattern",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "B. Recurring daily for >2 h per day for >3 months C. Pain has both of the following characteristics 1. poorly localized, and not following the distribution of a peripheral nerve 2. dull, aching or nagging quality"
+        }
+      ],
+      "value": "Daily for >2 hours, >3 months"
+    },
+    {
+      "text": "Neurological exam",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "D. Clinical neurological examination is normal"
+        }
+      ],
+      "value": "Normal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause is unknown, but it is suspected that nerve-related (neuropathic) mechanisms may be involved, possibly triggered by trauma to facial tissues.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Pain cannot be attributed to any pathological process, although traumatic neuropathic mechanisms are suspected."
+        },
+        {
+          "src": "S7",
+          "quote": "As a rule atypical facial pain is induced by a peripheral tissue trauma not necessarily associated with nerve lesions."
+        }
+      ]
+    },
+    {
+      "text": "The pain becomes persistent, occurring daily for more than two hours a day. It may start in one area and then spread to other parts of the face or mouth.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "characterized by daily or near daily pain that is initially confined but may subsequently spread."
+        },
+        {
+          "src": "S11",
+          "quote": "B. Recurring daily for >2 h per day for >3 months"
+        }
+      ]
+    },
+    {
+      "text": "The condition is often mistaken for other conditions like trigeminal neuralgia, leading to a delay in correct diagnosis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "PIFP is an excruciating disorder of the face often misdiagnosed as trigeminal neuralgia (TN)"
+        },
+        {
+          "src": "S4",
+          "quote": "Patients with PIFP are frequently misdiagnosed, leading to prescription of ineffective medications and unnecessary investigations and surgical interventions."
+        }
+      ]
+    },
+    {
+      "text": "This leads to emotional distress, social withdrawal, and lower overall well-being. It creates a cycle where pain and psychological burden feed into each other.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Contributing to emotional distress, social withdrawal, and decreased overall well-being, reinforcing a cycle of pain and psychological burden."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition typically begins in adulthood. There is no specific age of onset given, but it is not a childhood condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adult",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main feature is persistent, dull, aching, or nagging pain in the face and/or oral region. The pain is poorly localized and does not follow the distribution of a single nerve. It may be confined to one area initially but can spread. Some people may also experience a burning sensation in the mouth.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "A. Facial and/or oral pain fulling criteria B and C B. Recurring daily for >2 h per day for >3 months C. Pain has both of the following characteristics 1. poorly localized, and not following the distribution of a peripheral nerve 2. dull, aching or nagging quality"
+        },
+        {
+          "src": "S9",
+          "quote": "characterized by daily or near daily pain that is initially confined but may subsequently spread."
+        },
+        {
+          "src": "S1",
+          "quote": "Burning mouth: Occasional (29-5%)."
+        }
+      ],
+      "part": "Face and mouth",
+      "name": "Pain"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made by exclusion. This means a doctor must rule out other known causes of facial pain. There are no positive tests that confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Nevertheless, there are no positive findings that confirm the diagnosis of PIFP, and the diagnosis remains one of exclusion."
+        },
+        {
+          "src": "S15",
+          "quote": "Diagnosis of this condition is made by exclusion of other known etiologies."
+        }
+      ]
+    },
+    {
+      "text": "A key part of the diagnosis is a normal clinical neurological examination. If a neurological deficit is found, the pain is no longer considered idiopathic and may be classified as a trigeminal neuropathy.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "D. Clinical neurological examination is normal"
+        },
+        {
+          "src": "S11",
+          "quote": "If a neuropathic cause is found, the facial pain is no longer idiopathic, but should be termed trigeminal neuropathy of such and such origin, such as traumatic or post-viral."
+        }
+      ]
+    },
+    {
+      "text": "Dental causes must be excluded through appropriate investigations. This is important because pain after dental procedures, especially dental implants, can be a trigger for the condition.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "E. A dental cause has been excluded by appropriate investigations."
+        },
+        {
+          "src": "S8",
+          "quote": "Since PIFP after dental treatment is highly related to dental implant treatment, differential diagnosis of the PIFP is important for patients who complain of persistent implant pain with no clear cause."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often missed or misdiagnosed. In one study, patients saw an average of 3.7 healthcare professionals and received 2.3 misdiagnoses before the correct diagnosis was made. The pain in this condition is persistent rather than intermittent.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The average number of health care professionals consulted before correct diagnosis was 3.7 ± 2.3."
+        },
+        {
+          "src": "S4",
+          "quote": "On average, patients were given 2.3 ± 0.24 misdiagnoses before the correct diagnosis was determined"
+        },
+        {
+          "src": "S10",
+          "quote": "However, unlike TN symptoms, the pain is persistent rather than intermittent, usually unilateral, and without autonomic signs or symptoms."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Trigeminal neuralgia is a condition persistent idiopathic facial pain is often misdiagnosed as. Trigeminal neuralgia causes very short bursts of unilateral, lightning, electric-like sensations. In persistent idiopathic facial pain, the pain is persistent rather than intermittent.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "PIFP is an excruciating disorder of the face often misdiagnosed as trigeminal neuralgia (TN) However, unlike TN symptoms, the pain is persistent rather than intermittent, usually unilateral, and without autonomic signs or symptoms."
+        },
+        {
+          "src": "S11",
+          "quote": "Trigeminal neuralgia is characterized by very short bursts of unilateral, lightning, electric-like sensations."
+        }
+      ],
+      "name": "Trigeminal neuralgia"
+    },
+    {
+      "text": "Pain from trigger points in the head and neck muscles can refer pain to the face, mimicking this condition. However, myofascial pain may refer to areas like the eye, jaw, or teeth, which should prompt consideration of another cause.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The authors also say that the clinical presentation of PIFP “is often difficult to distinguish from a chronic myofascial pain…”. It is this last point that seems to be worthy of further investigation."
+        },
+        {
+          "src": "S11",
+          "quote": "However, they say that the referred pain patterns from these muscles may refer pain to areas that should not be seen with PIFP, such as the eye, jaw or teeth, implying that if there is pain in those areas, some other cause should be considered than myofascial pain."
+        }
+      ],
+      "name": "Myofascial pain syndrome"
+    },
+    {
+      "text": "Conditions like trigeminal autonomic cephalalgias (which include cluster headache) can also cause facial pain. These can be distinguished by their timing and the presence of other symptoms like tearing or conjunctival injection (redness of the eye), which are not seen in this condition.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Migraine headache, cluster headache, as well as the trigeminal autonomic cephalalgias, can also have facial pain complaints, but the timing and the associated tearing or conjunctival injection, for example, separate them from TN and from PIFP."
+        }
+      ],
+      "name": "Trigeminal autonomic cephalalgias"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Some medicines known as tricyclic antidepressants, including amitriptyline, dothiepin, and clomipramine, have been shown to lower pain in people with this condition. In one study, dothiepin worked significantly better than a dummy treatment for pain relief. After nine weeks, 71% of patients on dothiepin had no pain, compared to 47% in the placebo group. Side effects were reported for several treatments. These ranged from mild issues like dry mouth and nausea to severe reactions such as double vision and uneven facial muscles, which made it harder for patients to keep taking the medicine.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Despite the limitations of evidence-based literature, tricyclic antidepressants have proved effective and are considered the treatment choice for AFP."
+        },
+        {
+          "src": "S18",
+          "quote": "Antidepressants such as dothiepin and clomipramine demonstrated significant pain reduction"
+        },
+        {
+          "src": "S18",
+          "quote": "Amitriptyline significantly reduced chronic oral-facial pain compared to placebo, with the analgesic effect being independent of its antidepressant properties."
+        },
+        {
+          "src": "S18",
+          "quote": "Dothiepin was significantly more effective than placebo in achieving pain relief, with 71% of patients in the dothiepin group pain-free at nine weeks compared to 47% in the placebo group."
+        },
+        {
+          "src": "S18",
+          "quote": "Adverse events were reported across multiple treatments, ranging from mild side effects such as dry mouth and nausea to severe reactions like diplopia and facial asymmetry, which impacted adherence."
+        }
+      ],
+      "name": "Tricyclic antidepressants",
+      "use": "Pain relief",
+      "watch": "Side effects can include dry mouth, nausea, double vision, and uneven facial muscles.",
+      "standing": "In use"
+    },
+    {
+      "text": "Serotonin-norepinephrine reuptake inhibitors such as venlafaxine may be considered for pain relief, but evidence for their effectiveness is limited. In a randomized controlled trial, venlafaxine was only modestly effective.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pharmacological treatments, including tricyclic antidepressants, serotonin-norepinephrine reuptake inhibitors, and gabapentinoids, may be considered"
+        },
+        {
+          "src": "S20",
+          "quote": "Venlafaxine was only modestly effective in the treatment of AFP."
+        },
+        {
+          "src": "S18",
+          "quote": "whereas venlafaxine showed limited efficacy."
+        }
+      ],
+      "name": "Serotonin-norepinephrine reuptake inhibitors",
+      "use": "Pain relief",
+      "watch": "Evidence for effectiveness is limited.",
+      "standing": "In use"
+    },
+    {
+      "text": "Gabapentinoids such as gabapentin and pregabalin may be considered for pain relief. In one retrospective study, gabapentin was effective in 57.1% and pregabalin in 55.6% of patients.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pharmacological treatments, including tricyclic antidepressants, serotonin-norepinephrine reuptake inhibitors, and gabapentinoids, may be considered"
+        },
+        {
+          "src": "S8",
+          "quote": "The responsiveness to these medications was found to be tricyclic antidepressants (100%), gabapentin (57.1%), pregabalin (55.6%)"
+        }
+      ],
+      "name": "Gabapentinoids",
+      "use": "Pain relief",
+      "watch": "In one retrospective study, gabapentin was effective in 57.1% and pregabalin in 55.6% of patients.",
+      "standing": "In use"
+    },
+    {
+      "text": "Cognitive behavioral therapy is part of a team-based approach that looks at biological, psychological, and social factors. This method offers the best chance of reducing pain and improving quality of life. Teaching patients about their condition and using behavioral therapies are key steps in treatment.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "A multidisciplinary biopsychosocial approach with the use of antidepressants and cognitive behavior therapy provides the best chance of pain relief and improved quality of life."
+        },
+        {
+          "src": "S6",
+          "quote": "Patient education and behavioral therapies are important interventions"
+        }
+      ],
+      "name": "Cognitive behavioral therapy",
+      "use": "To improve coping with pain and quality of life",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Sphenopalatine ganglion blockade gives moderately good relief in refractory cases. International consensus guidelines recommend avoiding invasive procedures in the treatment of this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This literature review is designed to develop guidelines needed for the use of a sphenopalatine ganglion block versus a stellate ganglion block to reduce atypical facial pain."
+        },
+        {
+          "src": "S11",
+          "quote": "Sphenopalatine ganglion blockade gives moderately good relief in refractory cases."
+        },
+        {
+          "src": "S6",
+          "quote": "Consensus was reached in 35 out of the 42 statements (83%), emphasizing multidisciplinary collaboration and avoidance of invasive procedures in the treatment of PIFP."
+        }
+      ],
+      "name": "Sphenopalatine ganglion block",
+      "use": "Pain relief in refractory cases",
+      "watch": "International consensus guidelines recommend avoiding invasive procedures in the treatment of this condition.",
+      "standing": "In use"
+    },
+    {
+      "text": "Onabotulinum toxin A has been studied for pain relief, but a randomized, triple-blind, placebo-controlled study found no significant difference in pain reduction compared to placebo.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Newer interventional modalities such as pulsed radiofrequency ablation (PFR) of the sphenopalatine ganglion, peripheral nerve field stimulators (PNFS), and botulinum toxin injections have promising results."
+        },
+        {
+          "src": "S25",
+          "quote": "In weeks 5-8, there was no statistically significant difference in average pain intensity between BTA versus placebo (0.00; 95% CI = -0.57 to 0.57) ( P = 0.996)."
+        },
+        {
+          "src": "S18",
+          "quote": "onabotulinum toxin A and sumatriptan exhibited inconsistent or minimal effects on AFP pain intensity."
+        }
+      ],
+      "name": "Onabotulinum toxin A",
+      "use": "Pain relief",
+      "watch": "A randomized, triple-blind, placebo-controlled study found no significant difference in pain reduction compared to placebo.",
+      "standing": "In use"
+    },
+    {
+      "text": "Opioids should generally be avoided in the treatment of this condition due to the risk of addiction and misuse.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "opioids should generally be avoided in the treatment of PIFP."
+        },
+        {
+          "src": "S11",
+          "quote": "Though opiate therapy is mentioned as a possible approach, caution must be exercised because addiction and misuse are major concerns in a chronic condition of unknown etiology."
+        }
+      ],
+      "name": "Opioids",
+      "use": "Not recommended",
+      "watch": "Should generally be avoided due to the risk of addiction and misuse.",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Physical therapy is listed as a non-pharmacological intervention used in the management of atypical facial pain.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Nonpharmacological interventions such as cognitive behavioral therapy (CBT), physical therapy, and acupuncture are also used in the management of AFP."
+        }
+      ],
+      "name": "Physical therapy",
+      "use": "Management of atypical facial pain",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not inherited. It is not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Facial pain can be very disabling. It can lower a person's quality of life. It may cause emotional upset, social withdrawal, and trouble with everyday tasks. The main sign that treatment is working is better quality of life, not just less pain.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Facial pain can be a debilitating disorder that affects patients' quality of life."
+        },
+        {
+          "src": "S18",
+          "quote": "Contributing to emotional distress, social withdrawal, and decreased overall well-being"
+        },
+        {
+          "src": "S6",
+          "quote": "the most important measure of therapeutic success is improved quality of life"
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "Depression and anxiety are common and should be addressed as part of the treatment plan. A multidisciplinary approach that includes psychological support is recommended.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Burden of disease and psychiatric comorbidity screening is recommended at an early stage of disease, and should be addressed in the management plan."
+        },
+        {
+          "src": "S12",
+          "quote": "A multidisciplinary biopsychosocial approach with the use of antidepressants and cognitive behavior therapy provides the best chance of pain relief and improved quality of life."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the pain neuropathic?",
+      "a": {
+        "text": "Some sources suggest neuropathic mechanisms are relevant, with evidence of altered central nervous system processing and changes in cortical excitability.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "The underlying pathophysiology in PIFP is still enigmatic, however neuropathic mechanisms may be relevant."
+          },
+          {
+            "src": "S22",
+            "quote": "Persistent idiopathic facial pain is associated with changes in intracortical modulation involving GABAergic mechanisms, which may be related to certain aspects of the pathophysiology of this chronic pain condition."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources argue that if a neuropathic cause is found, the diagnosis should be changed to trigeminal neuropathy, and that non-neurologic causes like myofascial pain syndrome may be overlooked if the condition is assumed to be neuropathic.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "If a neuropathic cause is found, the facial pain is no longer idiopathic, but should be termed trigeminal neuropathy of such and such origin, such as traumatic or post-viral."
+          },
+          {
+            "src": "S11",
+            "quote": "I would argue, however, that in the cases of trauma with subclinical sensory changes, the diagnosis should be traumatic trigeminal neuralgia or neuropathy, and not PIFP. While it may seem trivial to make this point, the danger is that in considering PIFP patients as having neuropathic pain, non-neurologic causes, particularly myofascial pain syndrome (MPS), may be either overlooked or dismissed."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What other causes of facial pain have been ruled out?",
+        "Could my pain be related to a dental problem or a muscle issue?",
+        "What tests can help confirm or exclude a nerve problem?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Which type of medication is most likely to help my specific type of pain?",
+        "What are the possible side effects of the suggested treatment?",
+        "How long should I try a medication before we decide if it is working?"
+      ]
+    },
+    {
+      "when": "Support",
+      "qs": [
+        "Can I be referred to a psychologist or pain specialist for support?",
+        "What can I do at home to manage my pain between appointments?",
+        "Who should I contact if my pain suddenly gets much worse?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause and underlying pathophysiology of the condition are still unknown.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The underlying pathophysiology in PIFP is still enigmatic"
+        },
+        {
+          "src": "S11",
+          "quote": "The cause of PIFP remains unknown."
+        }
+      ]
+    },
+    {
+      "text": "There is a lack of clear, evidence-based treatment protocols. More research, including randomized controlled trials, is needed to establish effective treatment strategies.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Specific disease modalities cannot be targeted, resulting in a deficiency of clear treatment protocol."
+        },
+        {
+          "src": "S10",
+          "quote": "In summary, more prospective studies such as randomized controlled trials are necessary to explore the possibility of their more widespread use as viable procedures for the treatment of PIFP."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "orpha": "397587",
+  "slug": "deep-dermatophytosis",
+  "name": "Deep dermatophytosis",
+  "synonyms": [
+    "Disseminated granulomatous dermatophytosis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S2": {
+      "label": "El 2023: Surgical management of deep dermatophytosis in a patient with CARD9 deficiency",
+      "url": "https://doi.org/10.1093/jscr/rjad388",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Wang 2020: CARD9 Deficiency in a Chinese Man with Cutaneous Mucormycosis, Recurrent Deep Dermatophytosis and a Review of the Literature",
+      "url": "https://doi.org/10.1007/s11046-020-00487-0",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Shaw 2026: Unraveling CARD9 Mutations in Deep Dermatophytosis: A Genetic Gateway to Fungal Invasion and Immune Dysfunction",
+      "url": "https://doi.org/10.3390/jof12060451",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Castellanos 2021: Unusual Inflammatory Tinea Infections: Majocchi's Granuloma and Deep/Systemic Dermatophytosis",
+      "url": "https://doi.org/10.3390/jof7110929",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Gupta 2026: Deep and disseminated dermatophytosis in immunocompromised populations-A systematic review",
+      "url": "https://doi.org/10.1111/jdv.70115",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Deep dermatophytosis is a rare fungal infection that spreads from the skin's surface into deeper layers. It is often linked to a genetic weakness in the immune system called CARD9 deficiency, which is inherited from both parents.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Deep dermatophytosis is a rare, life-threatening fungal infection characterised by the invasion of dermatophytes beyond the superficial layers of keratinised tissue into the dermis and subcutaneous tissues."
+      },
+      {
+        "src": "S3",
+        "quote": "Deficiency of caspase recruitment domain-containing protein 9 (CARD9) is an autosomal recessive primary immunodeficiency disorder, which typically predisposes immunocompetent individuals to single fungal infections and multiple fungal infections are very rare."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Deep dermatophytosis is an invasive fungal infection where dermatophytes penetrate the dermis and subcutaneous tissue. It is distinct from superficial ringworm and can progress to involve lymph nodes and internal organs. The condition is frequently associated with CARD9 deficiency, an autosomal recessive immunodeficiency that impairs the body's ability to fight fungal pathogens.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Deep dermatophytosis is the invasion of fungi into the dermis, subcutaneous tissues, lymph nodes, and visceral organs beyond the epidermis."
+        },
+        {
+          "src": "S3",
+          "quote": "Deficiency of caspase recruitment domain-containing protein 9 (CARD9) is an autosomal recessive primary immunodeficiency disorder, which typically predisposes immunocompetent individuals to single fungal infections and multiple fungal infections are very rare."
+        }
+      ]
+    },
+    {
+      "text": "In these patients, a deep skin infection from a fungus is often long-lasting and hard to treat. It can show up as red bumps, lumps, thick patches, sores, or dead tissue. These marks are most often on the lower legs. In people with a CARD9 gene problem, the infection is usually long-lasting, comes back, and affects many places. It can involve the skin, nails, scalp, mouth, lymph nodes, and sometimes the brain, spinal cord, or bone.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Deep dermatophytosis in these patients is usually chronic, treatment-resistant, and characterized by erythematous papules, nodules, plaques, ulcers, or necrotic lesions, most of which occur on the lower limbs."
+        },
+        {
+          "src": "S5",
+          "quote": "The infections are usually chronic, recurrent, and multifocal, involving the skin, nails, scalp, mouth, lymph nodes, and, in some instances, the central nervous system (CNS) or bone."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is complex and often does not work with standard antifungal drugs alone. A tailored plan may include antifungal drugs taken through the body, a check of the immune system, and surgery. In some cases, a bone marrow transplant can be a lasting cure for chosen patients with CARD9 deficiency. Antifungal treatment often needs to continue for several years. Liver checks are needed because these drugs can harm the liver.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Deep and disseminated dermatophytosis requires a personalized, aggressive treatment strategy that may include systemic antifungal therapy, immune status evaluation, and, in some cases, surgery."
+        },
+        {
+          "src": "S5",
+          "quote": "Although antifungal therapy is essential, hematopoietic stem cell transplantation can be a definitive treatment for selected patients with CARD9 deficiency."
+        },
+        {
+          "src": "S2",
+          "quote": "Since the antifungal treatment must be maintained for several years, hepatic monitoring is essential because of the hepatotoxicity of these molecules."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common pathogen",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Trichophyton rubrum is the most frequently isolated pathogen."
+        }
+      ],
+      "value": "Trichophyton rubrum"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Deficiency of caspase recruitment domain-containing protein 9 (CARD9) is an autosomal recessive primary immunodeficiency disorder, which typically predisposes immunocompetent individuals to single fungal infections and multiple fungal infections are very rare."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Geographic clustering",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There have been instances of geographic clustering of CARD9 deficiency in Asia, North Africa, and the Middle East."
+        }
+      ],
+      "value": "Asia, North Africa, and the Middle East"
+    },
+    {
+      "text": "Male to female ratio",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Deep dermatophytosis is more commonly reported in males, with a male-to-female ratio of 2.43:1."
+        }
+      ],
+      "value": "2.43:1"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the CARD9 gene disrupts the signalling pathways that activate the immune response against fungal pathogens.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Mutations in the CARD9 gene disrupt these signaling pathways, leading to impaired cytokine production, defective neutrophil recruitment, and compromised antifungal immunity."
+        }
+      ]
+    },
+    {
+      "text": "Mutations in the CARD9 gene lead to impaired cytokine production, defective neutrophil recruitment, and compromised antifungal immunity.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Mutations in the CARD9 gene disrupt these signaling pathways, leading to impaired cytokine production, defective neutrophil recruitment, and compromised antifungal immunity."
+        }
+      ]
+    },
+    {
+      "text": "The fungi, which normally stay on the skin's surface, are able to penetrate deeper into the dermis and subcutaneous tissue.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Deep dermatophytosis is the invasion of fungi into the dermis, subcutaneous tissues, lymph nodes, and visceral organs beyond the epidermis."
+        }
+      ]
+    },
+    {
+      "text": "This deep invasion causes the formation of granulomatous lesions, hard nodules, lymphadenitis, and abscesses.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The clinical manifestations of deep dermatophytosis include granulomatous lesions, hard nodules, lymphadenitis, and abscesses."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In early childhood, the condition often begins as recurrent scalp ringworm or tinea corporis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Appearing during early childhood, lesions frequently begin as recurrent scalp ringworms (51, 7%), tinea corporis (41, 4%) or onychomycosis (6, 8%)."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Initial Presentation"
+    },
+    {
+      "text": "As the illness progresses, the subcutaneous extension of nodules of various sizes can mimic cutaneous tuberculosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The evolution is then marked by subcutaneous extension of nodules of various sizes mimicking cutaneous tuberculosis as the illness progresses."
+        }
+      ],
+      "age": "Progression",
+      "title": "Subcutaneous Extension"
+    },
+    {
+      "text": "The condition usually occurs in adulthood and is more common in males.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It usually occurs in adulthood and is more common in males."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Age and Sex Distribution"
+    }
+  ],
+  "body": [
+    {
+      "text": "The marks on the skin can look different. They may be bumps, lumps, thick patches, sores, pus-filled spots, abscesses, or tumours.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The lesions may take various forms, including papules, nodules, plaques, ulcers, pustules, abscesses, and tumours."
+        }
+      ],
+      "part": "Skin and subcutaneous tissue",
+      "name": "Lesion Forms"
+    },
+    {
+      "text": "Lymph nodes can become inflamed and enlarged, a condition known as lymphadenitis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The clinical manifestations of deep dermatophytosis include granulomatous lesions, hard nodules, lymphadenitis, and abscesses."
+        }
+      ],
+      "part": "Lymph nodes",
+      "name": "Lymphadenitis"
+    },
+    {
+      "text": "In some instances, the infection can involve the central nervous system or bone.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The infections are usually chronic, recurrent, and multifocal, involving the skin, nails, scalp, mouth, lymph nodes, and, in some instances, the central nervous system (CNS) or bone."
+        }
+      ],
+      "part": "Bones and internal organs",
+      "name": "Systemic Dissemination"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Hepatic monitoring is essential because of the hepatotoxicity of antifungal molecules, which must be maintained for several years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Since the antifungal treatment must be maintained for several years, hepatic monitoring is essential because of the hepatotoxicity of these molecules."
+        }
+      ],
+      "organ": "Liver",
+      "test": "Hepatic monitoring",
+      "who": "Patients on long-term antifungal therapy",
+      "start": "During treatment",
+      "repeat": "Essential"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A specialist stain test on a skin sample is used to find fungal parts in the deeper skin layer. Stains such as PAS and GMS are used. Growing the fungus from a sample is vital to find the cause.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "For identification of fungal elements in the dermal layer, various specialised stains such as Periodic Acid-Schiff (PAS), Gomori Methenamine Silver (GMS), Haematoxylin and Eosin (H&E), May-Grünwald-Giemsa, and Papanicolaou can be used."
+        },
+        {
+          "src": "S5",
+          "quote": "Culturing biopsy tissue or aspirated material is vital for identifying the causative agent in deep dermatophytic infection."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing for CARD9 changes is essential in patients with deep dermatophytosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Genetic testing for CARD9 mutations is essential in patients with deep dermatophytosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Deep dermatophytosis can be mistaken for cutaneous tuberculosis, deep fungal infections like sporotrichosis and chromoblastomycosis, and atypical mycobacterial infections.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Lesions in cases of deep dermatophytosis often present as indurated nodules, plaques, or abscess-like swellings that can mimic cutaneous tuberculosis, deep fungal infections (such as sporotrichosis and chromoblastomycosis), and atypical mycobacterial infections."
+        }
+      ],
+      "name": "Cutaneous tuberculosis and deep fungal infections"
+    },
+    {
+      "text": "The condition can also resemble cutaneous lymphoma or Kaposi sarcoma, especially in HIV-positive individuals, as well as pyoderma gangrenosum and sarcoidosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The infiltrated violaceous plaques in cases of cutaneous lymphoma or Kaposi sarcoma may raise concern, especially in HIV-positive individuals. Pyoderma gangrenosum and sarcoidosis may also be included in the differential diagnosis when ulceration or granulomatous features predominate."
+        }
+      ],
+      "name": "Cutaneous lymphoma and Kaposi sarcoma"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Griseofulvin is the antifungal medicine doctors use most often. They usually give it along with creams or other local treatments. The usual dose is 1 gram every day.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Griseofulvin is the most commonly administered antifungal drug often combined with local treatments. It is prescribed at a dose of 1 g/d."
+        },
+        {
+          "src": "S2",
+          "quote": "Since the antifungal treatment must be maintained for several years, hepatic monitoring is essential because of the hepatotoxicity of these molecules."
+        }
+      ],
+      "name": "Griseofulvin",
+      "use": "Antifungal treatment",
+      "watch": "Hepatotoxicity",
+      "standing": "In use"
+    },
+    {
+      "text": "Terbinafine, fluconazole, and itraconazole have proven to be more effective but are much more expensive than griseofulvin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, more recent molecules such as terbinafine, fluconazole and itraconazole have proven to be more effective but much more expensive."
+        },
+        {
+          "src": "S2",
+          "quote": "Since the antifungal treatment must be maintained for several years, hepatic monitoring is essential because of the hepatotoxicity of these molecules."
+        }
+      ],
+      "name": "Terbinafine, fluconazole, and itraconazole",
+      "use": "Antifungal treatment",
+      "watch": "Cost and potential hepatotoxicity",
+      "standing": "In use"
+    },
+    {
+      "text": "In very severe cases, surgery may be suggested. This can be because antifungal medicines do not spread well into collected pus, or because of pain or how the area looks.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surgical treatment can be proposed in particularly severe cases due to poor diffusion of the antifungal agents in the collected abscesses, discomfort and esthetics."
+        }
+      ],
+      "name": "Surgical treatment",
+      "use": "Management of severe cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A bone marrow transplant can be a lasting cure for chosen patients with CARD9 deficiency.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although antifungal therapy is essential, hematopoietic stem cell transplantation can be a definitive treatment for selected patients with CARD9 deficiency."
+        }
+      ],
+      "name": "Hematopoietic stem cell transplantation",
+      "use": "Definitive treatment for CARD9 deficiency",
+      "watch": "Transplant-related risks",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "CARD9 deficiency is an autosomal recessive condition. This means a child must inherit two copies of the changed gene, one from each parent, to be affected. A high rate of marriages between close relatives has been seen in most of these cases. This gives clear evidence for this pattern of inheritance.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Deficiency of caspase recruitment domain-containing protein 9 (CARD9) is an autosomal recessive primary immunodeficiency disorder, which typically predisposes immunocompetent individuals to single fungal infections and multiple fungal infections are very rare."
+        },
+        {
+          "src": "S5",
+          "quote": "Notably, a high incidence of consanguineous marriages has been observed in most of these cases, particularly in patients from Algeria, Iran, Tunisia, and Morocco, where consanguineous marriages are a cultural norm. Of the 31 cases, 26 had a proven history of consanguineous marriage. Hence, this provides definitive evidence for the autosomal recessive pattern of inheritance of CARD9 gene mutations."
+        }
+      ],
+      "q": "How is the condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The disease affects the social life of patients because of the visible lesions. It also affects the vital prognosis because of the steady progression toward deep and internal damage.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dermatophytic disease not only affects the social life of patients because of the displaying lesions, but also the vital prognosis because of the inexorable evolution toward deep and visceral damage."
+        }
+      ],
+      "title": "Social and Vital Impact"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the condition primarily a result of immunodeficiency or environmental factors?",
+      "a": {
+        "text": "Some sources emphasize the role of CARD9 deficiency as a primary genetic cause, while others note that the condition can also occur in immunocompromised individuals due to other factors such as HIV or immunosuppressive therapy.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "The primary risk factors for deep dermatophytosis include underlying primary immunodeficiencies, and not exposure or secondary immunodeficiency."
+          },
+          {
+            "src": "S6",
+            "quote": "This has also been reported in immunocompromised patients with HIV infection or in patients undergoing immunosuppressive therapy."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say the condition is mostly seen in people whose immune systems are weak. This group makes up 92.7% of all reported cases.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "It is mainly observed in immunocompromised patients, accounting for 92.7% of all reported cases."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis of deep dermatophytosis?",
+        "How can we determine if my child has a CARD9 mutation?",
+        "What is the role of genetic testing in managing this condition?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the long-term risks of antifungal therapy?",
+        "How often will my child need liver function tests?",
+        "Is surgery an option for managing abscesses?"
+      ]
+    },
+    {
+      "when": "Family Planning",
+      "qs": [
+        "What is the chance of my other children being affected?",
+        "Should my siblings be tested for CARD9 mutations?",
+        "What support is available for families with this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact prevalence of deep dermatophytosis cases is not yet known, and a cost-effective genetic screening strategy is needed among endemic regions.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "To identify the exact prevalence of deep dermatophytosis cases, a cost-effective genetic screening strategy is needed among endemic regions such as Algeria, Tunisia, Iran, Brazil, Turkey, the USA, and Egypt."
+        }
+      ]
+    }
+  ]
+}

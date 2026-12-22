@@ -1,0 +1,920 @@
+{
+  "orpha": "60014",
+  "slug": "argyria",
+  "name": "Argyria",
+  "synonyms": [
+    "Silver staining"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:60014",
+      "url": "https://www.orpha.net/en/disease/detail/60014",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Rusch-Behrend 1995: Management of diffuse tissue argyria subsequent to endodontic therapy: report of a case",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8602431/",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Mota 2021: Clinical and Forensic Aspects of the Different Subtypes of Argyria",
+      "url": "https://doi.org/10.3390/jcm10102086",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Almurayshid 2020: Effective laser treatment options for argyria: Review of literatures",
+      "url": "https://doi.org/10.1111/jocd.13549",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Beutler 2016: Localized cutaneous argyria: Report of two patients and literature review",
+      "url": "https://doi.org/10.5070/d32211033151",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Gill 2021: Localized cutaneous argyria: Review of a rare clinical mimicker of melanocytic lesions",
+      "url": "https://doi.org/10.1016/j.anndiagpath.2021.151776",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Argyria is a condition in which silver builds up in the body after cumulative exposure and stains the skin a blue-grey colour. It is not inherited and is mainly a cosmetic problem, though the colouring is permanent without treatment.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Argyria encompasses the different cosmetic alterations that can develop if enough silver particles deposit in a specific tissue, typically in the skin, ranging from localized dark-blue macules to a generalized slate-gray/bluish tinge following systemic absorption."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Not applicable."
+      },
+      {
+        "src": "S3",
+        "quote": "Spontaneous argyria regression or any kind of intermittence cannot be expected, as the silver remains inert in the deposition sites indefinitely; in order words, the pigmentation is permanent without treatment."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Argyria means silver particles build up in body tissue, usually the skin, after repeated exposure. It is not a genetic condition. It has been diagnosed in many ages, both sexes and different ethnicities, with no known personal risk factors. It is mainly a cosmetic issue.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Argyria refers to inert silver deposition in a tissue, typically the skin, resulting in characteristic blue/gray spots or a diffuse hue, but also possibly darker or brownish. It occurs following excessive accidental voluntary cumulative silver exposure by the most varied causes. It is mainly a cosmetic condition whose clinical presentation will vary according to the subtype as describe below."
+        },
+        {
+          "src": "S3",
+          "quote": "Argyria has been diagnosed in a wide range of ages, both sexes and varied ethnicities, with no known individual predisposing factors."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ]
+    },
+    {
+      "text": "Silver is absorbed mainly through the gut, lungs and skin. Once in the body it travels in the blood bound to proteins and deposits in connective tissue, especially around sweat glands, blood vessels and elastic fibres. In the skin, ultraviolet light turns silver ions into stable silver compounds.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Silver is primarily absorbed by the gastrointestinal tract, lung, and skin."
+        },
+        {
+          "src": "S3",
+          "quote": "Silver is transported in the bloodstream as a colloid, in its ionic form (Ag + ), stabilized by complexing with proteins, mainly albumin but also globulins."
+        },
+        {
+          "src": "S3",
+          "quote": "Typically, the silver particles settle in the connective tissue underlying epithelial surfaces, arranged in rows of granules, with a propensity for the basement membranes of blood vessels, eccrine sweat glands, and other dermal adnexa, but also depositing along dermal elastic fibers and the dermo-epidermal junction, while staying clear of the epidermis."
+        },
+        {
+          "src": "S3",
+          "quote": "Discoloration develops following ultraviolet exposure since silver ions undergo photoreduction to atomic silver, which can be oxidized mainly to low-solubility and chemically stable compounds such as silver sulfide (Ag 2 S) and silver selenide (Ag 2 Se)."
+        }
+      ]
+    },
+    {
+      "text": "Argyria typically has an occupational or iatrogenic etiology. Generalized argyria emerges following silver systemic exposure, while localized argyria is caused by local silver deposition following skin incisions or percutaneous absorption. The time from exposure to visible staining can range from days to several years, and once it appears it is permanent.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In conclusion, argyria typically has an occupational or iatrogenic etiology."
+        },
+        {
+          "src": "S3",
+          "quote": "Generalized argyria (GA; ) emerges following silver systemic exposure and its uptake by the dermis. This leads to a gray/blue saltish or metallic diffuse skin pigmentation, which becomes evident predominantly in sun-exposed areas."
+        },
+        {
+          "src": "S3",
+          "quote": "Localized argyria (LA; ) is less commonly seen, being caused by local silver deposition following skin incisions or percutaneous absorption via sweat gland pores."
+        },
+        {
+          "src": "S3",
+          "quote": "The timespan for the onset of the pigmentation might vary from days to several years, and it then becomes ever lasting, making the diagnosis of argyria not discardable regardless of the amount of time passed since exposition and first-time pigmentation observation."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually suggested by the appearance of the skin or eyes together with a history of silver exposure. A skin biopsy can show silver granules under the microscope, but a definitive diagnosis requires Energy-Dispersive X-ray Spectroscopy (EDXS) of the tissue, which identifies the chemical elements in the deposits. Slit-lamp eye examination can detect early silver deposits in the cornea.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Physical examination and silver exposure in the anamnesis can be highly suggestive of the diagnosis, but a histopathological analysis with Energy-Dispersive X-ray Spectroscopy is required to unequivocally determine the discoloration etiology."
+        },
+        {
+          "src": "S3",
+          "quote": "To establish an unequivocal diagnosis, an Energy-Dispersive X-ray Spectroscopy (EDXS) must be undertaken as this technique, whose apparatus is generally attached to electron microscopes, allows identification of the chemical elements found in the granules via analysis of their emitted energy spectrum, making it the gold-standard tool for argyria definite diagnosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Slit-lamp biomicroscopy is the first step in the diagnostic approach of OA, revealing a particulate pattern in the cornea, but this technique, possibly complemented with confocal microscopy, should be employed for exposure monitoring, or if GA is suspected even without clinical evidence of OA, since cornea’s Descemet’s membrane displays silver deposits quite early following either systemic or local exposition, making slit-lamp examination a sensitive index for both GA and OA."
+        }
+      ]
+    },
+    {
+      "text": "Silver deposits in the skin do not appear to cause harm to surrounding tissues. Most people with argyria have no symptoms other than the discolouration, though the cosmetic effect can cause significant embarrassment and social withdrawal. There are rare reports of kidney or neurological problems in people with argyria, but a causal link with the silver has not been established. In the eye, silver deposits are generally considered harmless, although some patients have reported visual symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Signs and symptoms derived from silver exposure other than the cosmetic changes are usually absent, even after systemic absorption, suggesting that silver has low toxicity in humans."
+        },
+        {
+          "src": "S3",
+          "quote": "The silver deposits in the skin do not seem to cause any harm to the surrounding tissues, being the psychosocial embarrassment derived from the aesthetic impact usually the most negative consequence, sometimes even leading to social withdrawal."
+        },
+        {
+          "src": "S3",
+          "quote": "Regarding the kidney, a decrease in the glomerular filtration rate has been suggested, after reports of nephrotic syndrome, membranous nephropathy, and acute or chronic renal failure following argyria, but a causal relationship could not be indisputably defined."
+        },
+        {
+          "src": "S3",
+          "quote": "There have been reports of argyric patients presenting with diverse neurological clinical pictures, ranging from acute seizures to neurodegenerative disorders or even peripheral neuropathy, but the potential causal relationship remains inconclusive as the cases reported are rare and do not allow extrapolation."
+        },
+        {
+          "src": "S3",
+          "quote": "This inconsistency, alongside several OA patients lacking any visual complaints, has contributed to some consensus regarding the seemingly innocuous silver deposition in the eye, though this claim still needs a more robust foundation."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "What it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Argyria refers to inert silver deposition in a tissue, typically the skin, resulting in characteristic blue/gray spots or a diffuse hue, but also possibly darker or brownish."
+        }
+      ],
+      "value": "Silver deposition in tissues"
+    },
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown worldwide prevalence"
+    },
+    {
+      "text": "Is it inherited?",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Not inherited"
+    },
+    {
+      "text": "Can the colour be reversed?",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Spontaneous argyria regression or any kind of intermittence cannot be expected, as the silver remains inert in the deposition sites indefinitely; in order words, the pigmentation is permanent without treatment."
+        }
+      ],
+      "value": "Permanent without treatment"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Silver enters the body through the gut, lungs or skin, following excessive accidental or voluntary cumulative silver exposure by the most varied causes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Silver is primarily absorbed by the gastrointestinal tract, lung, and skin."
+        },
+        {
+          "src": "S3",
+          "quote": "It occurs following excessive accidental voluntary cumulative silver exposure by the most varied causes."
+        }
+      ]
+    },
+    {
+      "text": "Once absorbed, silver travels in the blood bound to proteins and settles in connective tissue, especially around sweat glands, blood vessels and elastic fibres in the skin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Silver is transported in the bloodstream as a colloid, in its ionic form (Ag + ), stabilized by complexing with proteins, mainly albumin but also globulins."
+        },
+        {
+          "src": "S3",
+          "quote": "Typically, the silver particles settle in the connective tissue underlying epithelial surfaces, arranged in rows of granules, with a propensity for the basement membranes of blood vessels, eccrine sweat glands, and other dermal adnexa, but also depositing along dermal elastic fibers and the dermo-epidermal junction, while staying clear of the epidermis."
+        }
+      ]
+    },
+    {
+      "text": "Ultraviolet light from the sun turns the silver ions into stable, dark compounds, which is why the staining is most noticeable in sun-exposed areas.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Discoloration develops following ultraviolet exposure since silver ions undergo photoreduction to atomic silver, which can be oxidized mainly to low-solubility and chemically stable compounds such as silver sulfide (Ag 2 S) and silver selenide (Ag 2 Se)."
+        },
+        {
+          "src": "S3",
+          "quote": "This photoreduction process is equivalent to the darkening of photographic film following light exposure and leads to argyria and explains its greater notoriety in sun-exposed areas."
+        }
+      ]
+    },
+    {
+      "text": "The visible discolouration can appear within days or take several years to develop, and once it is established it does not fade on its own.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The timespan for the onset of the pigmentation might vary from days to several years, and it then becomes ever lasting, making the diagnosis of argyria not discardable regardless of the amount of time passed since exposition and first-time pigmentation observation."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Argyria can occur at any age. There is no specific age at which it starts, and the time from first exposure to visible staining can range from days to several years.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S3",
+          "quote": "Argyria has been diagnosed in a wide range of ages, both sexes and varied ethnicities, with no known individual predisposing factors."
+        },
+        {
+          "src": "S3",
+          "quote": "The timespan for the onset of the pigmentation might vary from days to several years, and it then becomes ever lasting, making the diagnosis of argyria not discardable regardless of the amount of time passed since exposition and first-time pigmentation observation."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Generalized argyria causes a diffuse blue-grey or slate-grey tint, especially in sun-exposed areas. Localized argyria causes darker, well-defined spots or patches where silver made direct contact with the skin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Generalized argyria (GA; ) emerges following silver systemic exposure and its uptake by the dermis. This leads to a gray/blue saltish or metallic diffuse skin pigmentation, which becomes evident predominantly in sun-exposed areas."
+        },
+        {
+          "src": "S3",
+          "quote": "Localized argyria (LA; ) is less commonly seen, being caused by local silver deposition following skin incisions or percutaneous absorption via sweat gland pores. This results in macular lesions or spots-clusters, confined to where the silver impregnation occurred and with coherent morphology, whose color, compared to GA’s, tends to be darker, sometimes almost black."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Silver can deposit in the cornea, conjunctiva and other parts of the eye, a condition called argyrosis. It may appear as small dark spots or a more diffuse grey or bluish tint. In some cases it can look like a conjunctival melanoma. Some patients have reported visual symptoms such as difficulty seeing in the dark, but these are not directly linked to the silver deposition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Argyrosis is a particular argyric manifestation evidenced by the ocular silver deposition that can occur in GA, but also as a LA form. It is mostly detected in the cornea, bulbar and palpebral conjunctivae, and lacrimal caruncle."
+        },
+        {
+          "src": "S3",
+          "quote": "Its appearance ranges from small, darker lesions to a more disperse tinge, somewhat parallelly to LA and GA, and with greater heterogeneity concerning coloration, as greenish and brownish tones might be displayed other than the typical gray/blue."
+        },
+        {
+          "src": "S3",
+          "quote": "mimicking a conjunctival melanoma"
+        },
+        {
+          "src": "S3",
+          "quote": "Patients with OA have reported visual symptoms, most commonly nyctalopia, and presented with concomitant comorbidities, such as glaucoma, cataract, diabetic retinopathy, as well as posterior eye segment changes somewhat coherent with the functional complaints, but without direct link to the silver deposition itself."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Silver can deposit in the gums and oral mucosa, causing a diffuse grey or blue tint. This is different from an amalgam tattoo, which is a flat, dark-blue spot near a restored tooth. A biopsy might be useful to rule out melanoma.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Another possible early sign of GA is acquired pigmentation of the oral mucosa; unlike amalgam tattoos, a diffuse gray/blue tinge will be seen."
+        },
+        {
+          "src": "S3",
+          "quote": "Amalgam tattoo is probably the most common form of LA. It is is a common and easily recognizable entity that results from the impregnation of silver-contained dental amalgam into oral mucosa following tooth restoration procedures. A flat, dark-blue mucosal lesion near a restored tooth is highly indicative of an amalgam tattoo"
+        },
+        {
+          "src": "S3",
+          "quote": "A biopsy might be useful, especially to rule out melanoma."
+        }
+      ],
+      "part": "Mouth",
+      "name": "Mouth"
+    },
+    {
+      "text": "A bluish discolouration of the lunula, the white half-moon at the base of the fingernail, called azure lunula, can be an early sign of generalized argyria. The discolouration may extend to the proximal half of the nail.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Azure lunula is a bluish discoloration of the fingernails, more precisely of the lunula, but with the possible extent to the proximal half of the fingernail that was frequently accompanying GA."
+        }
+      ],
+      "part": "Nails",
+      "name": "Nails"
+    },
+    {
+      "text": "Silver has been found in the kidneys and liver, and there are rare reports of kidney problems such as reduced filtration or nephrotic syndrome in people with argyria. However, a clear causal link between the silver and these problems has not been established. Most people with argyria have normal blood and urine tests.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Silver deposition has been documented in several anatomic places such as the skin, eyes, kidneys, and liver, but it might happen in virtually every organ, which is coherent with silver’s general affinity for stromal tissue and basement membranes and, as in the skin, this deposition has not been definitely associated with any harmful effects."
+        },
+        {
+          "src": "S3",
+          "quote": "Regarding the kidney, a decrease in the glomerular filtration rate has been suggested, after reports of nephrotic syndrome, membranous nephropathy, and acute or chronic renal failure following argyria, but a causal relationship could not be indisputably defined."
+        },
+        {
+          "src": "S3",
+          "quote": "Indeed, most argyric patients, as well as individuals exposed to silver without clinical signs of argyria, present with corresponding laboratory parameters within reference values for healthy people."
+        }
+      ],
+      "part": "Kidneys and liver",
+      "name": "Kidneys and liver"
+    },
+    {
+      "text": "Silver has been detected in the brain in some studies, and there are rare case reports of neurological symptoms in people with argyria. However, the evidence is very limited and a causal relationship has not been proven.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is not clear whether silver crosses the blood-brain barrier, although several studies indicate accumulation in specific areas of the brain."
+        },
+        {
+          "src": "S3",
+          "quote": "There have been reports of argyric patients presenting with diverse neurological clinical pictures, ranging from acute seizures to neurodegenerative disorders or even peripheral neuropathy, but the potential causal relationship remains inconclusive as the cases reported are rare and do not allow extrapolation."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    }
+  ],
+  "checks": [
+    {
+      "text": "For people who work with silver, periodic slit-lamp eye examinations and monitoring of silver concentration in the air have been suggested to ensure safety.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At the occupational level, periodic slit-lamp biomicroscopy and monitoring of silver aerial concentration have been suggested to ensure the employees’ safety."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Slit-lamp biomicroscopy",
+      "who": "Occupational exposure",
+      "start": "Not specified",
+      "repeat": "Periodic"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is often suggested by the appearance of the skin or eyes together with a history of silver exposure. A thorough medical history is important, as the time from exposure to visible staining can be very long, and the diagnosis should not be ruled out simply because many years have passed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Physical examination and silver exposure in the anamnesis can be highly suggestive of the diagnosis, but a histopathological analysis with Energy-Dispersive X-ray Spectroscopy is required to unequivocally determine the discoloration etiology."
+        },
+        {
+          "src": "S3",
+          "quote": "The timespan for the onset of the pigmentation might vary from days to several years, and it then becomes ever lasting, making the diagnosis of argyria not discardable regardless of the amount of time passed since exposition and first-time pigmentation observation."
+        }
+      ]
+    },
+    {
+      "text": "A skin biopsy can show dark silver granules under the microscope. Dark-field microscopy is more sensitive than standard staining.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "After conventional tissue section processing and staining with hematoxylin and eosin, the dark deposits may be seen both in bright and dark field microscopy, with the latter being more sensitive as they appear refractile, arranged as described above in the pathophysiology section."
+        },
+        {
+          "src": "S3",
+          "quote": "Ultrastructural analysis of skin biopsies, but also of the kidney and choroid plexus, allows visualization of electron-dense particles, typically round or ovoid in shape but sometimes more irregular, and with a greater axis ranging from 10 to 1000 nanometers."
+        }
+      ]
+    },
+    {
+      "text": "The gold standard for a definite diagnosis is Energy-Dispersive X-ray Spectroscopy (EDXS) of the tissue sample. This technique identifies the chemical elements in the deposits and can confirm that they are silver. It has a detection limit of 3 to 4 parts per million.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "To establish an unequivocal diagnosis, an Energy-Dispersive X-ray Spectroscopy (EDXS) must be undertaken as this technique, whose apparatus is generally attached to electron microscopes, allows identification of the chemical elements found in the granules via analysis of their emitted energy spectrum, making it the gold-standard tool for argyria definite diagnosis."
+        },
+        {
+          "src": "S3",
+          "quote": "While being non-invasive, it presents remarkable specificity and sensitivity (estimated limit of detection of 3 to 4 ppm) for silver, as well as for other chemical elements such as selenium and sulfur, and it might even allow monitoring of subclinical silver deposition in occupationally exposed workers."
+        }
+      ]
+    },
+    {
+      "text": "For eye involvement, slit-lamp examination is the first step. It can detect silver deposits in the cornea quite early following exposure. This makes it a sensitive test for both generalized argyria and ocular argyrosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Slit-lamp biomicroscopy is the first step in the diagnostic approach of OA, revealing a particulate pattern in the cornea, but this technique, possibly complemented with confocal microscopy, should be employed for exposure monitoring, or if GA is suspected even without clinical evidence of OA, since cornea’s Descemet’s membrane displays silver deposits quite early following either systemic or local exposition, making slit-lamp examination a sensitive index for both GA and OA."
+        }
+      ]
+    },
+    {
+      "text": "Argyria is often overlooked as a cause of pigmented lesions because it is rare. It can be mistaken for other conditions, including melanocytic lesions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Argyria is often overlooked as a differential diagnosis of pigmented lesions, given its rarity."
+        },
+        {
+          "src": "S6",
+          "quote": "Our review aims serve as a reminder to clinicians and pathologists of the importance of including localized cutaneous argyria in the clinical and histological differential diagnosis of pigmented lesions."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "A pigmented lesion that is usually asymmetric, has heterogeneous colour, and changes over time. A biopsy might be useful to rule out melanoma.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Melanoma of the skin/conjunctiva/oral mucosa Pigmented lesion, usually asymmetric, with heterogenous color and time-evolving (LA/amalgam tattoo)"
+        },
+        {
+          "src": "S3",
+          "quote": "A biopsy might be useful, especially to rule out melanoma."
+        }
+      ],
+      "name": "Melanoma"
+    },
+    {
+      "text": "A flat or raised pigmented skin lesion that can look similar to localized argyria.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Nevus Flat or raised pigmented skin lesion (LA)"
+        },
+        {
+          "src": "S5",
+          "quote": "It presents as asymptomatic gray or blue-gray macules that appear similar to blue nevi."
+        }
+      ],
+      "name": "Blue nevus"
+    },
+    {
+      "text": "A flat, dark-blue spot on the oral mucosa near a restored tooth, caused by dental amalgam. It is different from the diffuse grey-blue tint of generalized argyria in the mouth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Amalgam tattoo is probably the most common form of LA. It is is a common and easily recognizable entity that results from the impregnation of silver-contained dental amalgam into oral mucosa following tooth restoration procedures. A flat, dark-blue mucosal lesion near a restored tooth is highly indicative of an amalgam tattoo"
+        },
+        {
+          "src": "S3",
+          "quote": "Another possible early sign of GA is acquired pigmentation of the oral mucosa; unlike amalgam tattoos, a diffuse gray/blue tinge will be seen."
+        }
+      ],
+      "name": "Amalgam tattoo"
+    },
+    {
+      "text": "Several drugs, including minocycline, chlorpromazine, amiodarone and antimalarial agents, can cause blue-grey skin discolouration that looks similar to generalized argyria.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Minocycline Blue staining of teeth or blue-gray skin lesions (GA)"
+        },
+        {
+          "src": "S3",
+          "quote": "Chlorpromazine/Phenothiazines Slate gray-bluish skin discoloration in sun-exposed areas (GA)"
+        },
+        {
+          "src": "S3",
+          "quote": "Amiodarone Slate gray-bluish skin discoloration in sun-exposed areas (GA)"
+        },
+        {
+          "src": "S3",
+          "quote": "Antimalarial agents Blue-gray discolorations of the mouth and skin (LA, GA)"
+        }
+      ],
+      "name": "Drug-induced pigmentation"
+    },
+    {
+      "text": "Chrysiasis can cause slate-grey to blue pigmentation, especially in sun-exposed areas, and nail pigmentation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Chrysiasis Slate-gray to blue skin pigmentation, especially in sun-exposed areas, nail pigmentation (LA, GA, azure lunula)"
+        }
+      ],
+      "name": "Chrysiasis"
+    },
+    {
+      "text": "Cyanosis or cyanotic heart disease: Generalized brownish-blue to grey skin pigmentation that can be mistaken for generalized argyria.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cyanosis/cyanotic heart disease Generalized skin brownish-blue to gray pigmentation (GA)"
+        }
+      ],
+      "name": "Cyanosis"
+    },
+    {
+      "text": "Generalized bronze-like skin pigmentation with diffuse pigmentation of the gums, tongue and mouth lining, which can overlap with the appearance of argyria.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Addison’s disease Generalized bronze-like skin pigmentation, diffuse pigmentation of gingiva, tongue, and buccal mucosa (GA)"
+        }
+      ],
+      "name": "Addison's disease"
+    },
+    {
+      "text": "Dark-blue or black macules or patterns on the skin that can mimic localized argyria.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Accidental tattoo Dark-blue/black macules/patterns (LA)"
+        }
+      ],
+      "name": "Accidental tattoo"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A laser treatment that has been reported to produce immediate lightening of argyria-affected skin, restoring the expected skin colour in the treated areas. The effect has been reported to last up to one year. However, the evidence comes from a small number of case reports, and the procedure is very painful. There is one report of the pigmentation returning 11 months after treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Both Q-Switched 1064 nanometers Neodymium-doped Yttrium Aluminum Garnet Laser (Q-S 1064 nm Nd:YAG laser) and Q-Switched Picosecond 755 nanometers Alexandrite Laser (Q-S P 755 nm Alexandrite Laser) have been reported to yield satisfactory results."
+        },
+        {
+          "src": "S3",
+          "quote": "The former, ranging from a fluence of 0.7 to 8 J/cm 2 , a pulse duration of 5 to 50 ns, a frequency of 5 to 10 Hz, and a spot size of 2 to 8 mm, produced immediate results, restoring the expected skin coloration for each subject in the targeted areas."
+        },
+        {
+          "src": "S3",
+          "quote": "The persistence of restored skin coloration has been reported up to one year after treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "Otherwise, there has been one report of argyria pigmentation recurrence 11 months after Q-S 1064 nm Nd:YAG laser treatment, despite the patient stating discontinuation of silver exposure, use of facial and body sunscreen with a sun protection factor superior or equal to 30, and resort to physical sun-protective barriers."
+        },
+        {
+          "src": "S3",
+          "quote": "Both procedures provoke very intense pain, seemingly greater as fluence increases and more area is to be depigmented."
+        },
+        {
+          "src": "S4",
+          "quote": "We found 11 studies that reported laser treatment for argyria. All of the studies were case reports demonstrating treatment responses of laser devices such as 1064 nm Nd:Yag laser and 755 nm alexandrite laser."
+        }
+      ],
+      "name": "Q-switched 1064 nm Nd:YAG laser",
+      "use": "To lighten or remove the blue-grey skin discolouration caused by argyria",
+      "watch": "Very intense pain during the procedure; evidence is limited to small case reports; one report of recurrence 11 months after treatment",
+      "standing": "In use"
+    },
+    {
+      "text": "Another laser that has been reported to produce satisfactory results in argyria, with efficacy similar to the 1064 nm Nd:YAG laser. The evidence is from small case reports. The procedure is very painful.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Both Q-Switched 1064 nanometers Neodymium-doped Yttrium Aluminum Garnet Laser (Q-S 1064 nm Nd:YAG laser) and Q-Switched Picosecond 755 nanometers Alexandrite Laser (Q-S P 755 nm Alexandrite Laser) have been reported to yield satisfactory results."
+        },
+        {
+          "src": "S3",
+          "quote": "As with the latter, at least similar efficacy was obtained within reported values of 0.71 to 2.83 J/cm 2 regarding fluence, 0.75 ns regarding pulse duration, 3 to 5.5 mm regarding spot size, and 10 Hz regarding frequency."
+        },
+        {
+          "src": "S3",
+          "quote": "Both procedures provoke very intense pain, seemingly greater as fluence increases and more area is to be depigmented."
+        },
+        {
+          "src": "S4",
+          "quote": "We found 11 studies that reported laser treatment for argyria. All of the studies were case reports demonstrating treatment responses of laser devices such as 1064 nm Nd:Yag laser and 755 nm alexandrite laser."
+        }
+      ],
+      "name": "Q-switched picosecond 755 nm Alexandrite laser",
+      "use": "To lighten or remove the blue-grey skin discolouration caused by argyria",
+      "watch": "Very intense pain during the procedure; evidence is limited to small case reports",
+      "standing": "In use"
+    },
+    {
+      "text": "For localized argyria, especially amalgam tattoos, surgical removal of the affected tissue followed by grafting of oral mucosa or free gingival tissue has been reported. Results are mixed, and the final cosmetic outcome may not be optimal even if the argyria is resolved. Periradicular surgery to remove amalgam restorations before grafting has also been described.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "After LA develops, if the lesion is cosmetically unacceptable, surgical excision and transplantation of oral mucosal tissue/free gingival grafting, as well as subepithelial connective tissue grafts, have been reported, with heterogenous results (even with LA resolution, the final aesthetic outcome might not be optimal)."
+        },
+        {
+          "src": "S3",
+          "quote": "Regarding secondary prevention, periradicular surgery to remove the amalgam restorations and reduce the amount of dispersed silver particles before grafting the affected tissue has been reported."
+        },
+        {
+          "src": "S2",
+          "quote": "Following removal of the silver points and re-treatment of the root canals, periradicular surgery was performed to remove the amalgam root-end restorations and reduce the amount of dispersed metallic particles in the subcutaneous tissues. Subsequent free gingival grafting created an esthetically pleasing and biologically acceptable result."
+        }
+      ],
+      "name": "Surgical excision and grafting",
+      "use": "To remove localized argyria lesions, especially amalgam tattoos, when they are cosmetically unacceptable",
+      "watch": "Results are mixed; final cosmetic outcome may not be optimal even if the argyria is resolved",
+      "standing": "In use"
+    },
+    {
+      "text": "A laser procedure used in the eye. In one report, Q-switched Nd:YAG laser iridotomy was used in a patient with ocular argyrosis who had acute angle-closure glaucoma. Each laser shot cleared the silver deposits in front of the iridotomy site. The cleared areas remained unchanged for at least eight months.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Following acute angle-closure glaucoma, the use of Q-S Nd:YAG laser iridotomy in a patient with ocular argyrosis was reported, with each laser shot causing clearance of the argyrotic deposits anterior to the iridotomy site; the procedure was also performed in the contralateral eye as a preventive measure."
+        },
+        {
+          "src": "S3",
+          "quote": "The cleared cornea areas remained unchanged for at least eight months, the follow-up period."
+        }
+      ],
+      "name": "Laser iridotomy",
+      "use": "To clear silver deposits in the cornea in a patient with ocular argyrosis and acute angle-closure glaucoma",
+      "watch": "Evidence is from a single case report; follow-up was eight months",
+      "standing": "In use"
+    },
+    {
+      "text": "Drugs such as dimercaprol, DMPS, sodium thiosulfate, potassium ferrocyanide, potassium iodide, EDTA, methenamine, D-penicillamine and N-acetyl-DL-penicillamine have been tried to remove silver from the body. None have been effective in removing silver deposits. Some chelating agents, particularly sodium thiosulfate and potassium ferrocyanide, have been reported to lighten small areas of skin after injection, but results are inconsistent and the risks outweigh the unlikely benefits for larger areas.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Numerous approaches to remove the coloration are reported in the literature, but none with appreciable success: depigmenting creams, chelation therapy with different drugs such as 2,3-dimercapto-1-propanol (i.e., dimercaprol), 2,3-dimercapto-1-propanesulfonic acid (DMPS), sodium thiosulfate, potassium ferrocyanide, potassium iodide, ethylenediaminetetraacetic acid (EDTA), methenamine and D-penicillamine/ N -acetyl-DL-penicillamine, hydroquinone and dermal abrasion all proved ineffective in removing silver deposits from the body."
+        },
+        {
+          "src": "S3",
+          "quote": "Some of these chelating agents have been reported to lighten the pigmentation in small skin areas after intradermal injection, particularly sodium thiosulfate and potassium ferrocyanide, but results are inconsistent, and their application to larger areas would be quite incommodious and burdensome, with the risks associated far outweighing the unlikely benefits."
+        }
+      ],
+      "name": "Chelation therapy",
+      "use": "To attempt to remove silver from the body",
+      "watch": "Ineffective in removing silver deposits; risks outweigh benefits for larger areas",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Topical creams and physical abrasion of the skin have been tried but have not been effective in removing the silver deposits or the discolouration.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Numerous approaches to remove the coloration are reported in the literature, but none with appreciable success: depigmenting creams, chelation therapy with different drugs such as 2,3-dimercapto-1-propanol (i.e., dimercaprol), 2,3-dimercapto-1-propanesulfonic acid (DMPS), sodium thiosulfate, potassium ferrocyanide, potassium iodide, ethylenediaminetetraacetic acid (EDTA), methenamine and D-penicillamine/ N -acetyl-DL-penicillamine, hydroquinone and dermal abrasion all proved ineffective in removing silver deposits from the body."
+        }
+      ],
+      "name": "Depigmenting creams and dermal abrasion",
+      "use": "To attempt to lighten the skin discolouration",
+      "watch": "Ineffective in removing silver deposits",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Stopping silver exposure is critical to prevent the discolouration from worsening. Sunscreens can help prevent further pigmentation when sun exposure is unavoidable. Cosmetics can be used to mask the discolouration.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the degree of sun exposition will determine the discoloration aggravation, with cessation of silver exposure being critical to avoid worsening of the aesthetical alteration, but seemingly futile in what concerns reverting it."
+        },
+        {
+          "src": "S3",
+          "quote": "Therefore, the use of cosmetics can help to mask the discoloration, and sunscreens might be beneficial in preventing further pigmentation when sun exposure is unavoidable."
+        }
+      ],
+      "name": "Sun protection and cosmetics",
+      "use": "To prevent worsening of the discolouration and to mask its appearance",
+      "watch": "Cannot reverse existing discolouration",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Argyria is not inherited. It has been diagnosed in many ages, both sexes and different ethnicities, with no known personal risk factors.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "Argyria has been diagnosed in a wide range of ages, both sexes and varied ethnicities, with no known individual predisposing factors."
+        }
+      ],
+      "q": "Is argyria inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The main impact of argyria is cosmetic. The discolouration is permanent and can cause significant embarrassment and social withdrawal, especially once a person realizes the colour will not fade on its own.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The silver deposits in the skin do not seem to cause any harm to the surrounding tissues, being the psychosocial embarrassment derived from the aesthetic impact usually the most negative consequence, sometimes even leading to social withdrawal."
+        },
+        {
+          "src": "S3",
+          "quote": "What brings them forth is the aesthetical nuisance, which can lead to significant embarrassment and social withdrawal, even more after realizing that the pigmentation is permanent."
+        }
+      ],
+      "title": "Social and emotional impact"
+    },
+    {
+      "text": "People with argyria should avoid further silver exposure to prevent the discolouration from worsening. For those with occupational exposure, work conditions have improved with adequate ventilation and proper protective equipment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "cessation of silver exposure being critical to avoid worsening of the aesthetical alteration"
+        },
+        {
+          "src": "S3",
+          "quote": "Work conditions have also improved, with the advent of adequate ventilation and proper protective equipment, making the onset of argyria following occupational exposure a much rarer event."
+        }
+      ],
+      "title": "Avoiding further exposure"
+    },
+    {
+      "text": "Sun protection is important because ultraviolet light can make the discolouration worse. Sunscreens may help prevent further pigmentation if sun exposure cannot be avoided.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ultraviolet radiation with subsequence increases of melanin production aggravates the discoloration due to a reduction in the silver deposits."
+        },
+        {
+          "src": "S3",
+          "quote": "sunscreens might be beneficial in preventing further pigmentation when sun exposure is unavoidable."
+        }
+      ],
+      "title": "Sun protection"
+    },
+    {
+      "text": "Most people with argyria have no physical symptoms other than the discolouration. There are rare reports of neurological symptoms, but it is not yet clear whether these are related to the silver.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Signs and symptoms derived from silver exposure other than the cosmetic changes are usually absent, even after systemic absorption, suggesting that silver has low toxicity in humans."
+        },
+        {
+          "src": "S3",
+          "quote": "There have been reports of argyric patients presenting with diverse neurological clinical pictures, ranging from acute seizures to neurodegenerative disorders or even peripheral neuropathy, but the potential causal relationship remains inconclusive as the cases reported are rare and do not allow extrapolation."
+        }
+      ],
+      "title": "Monitoring for other symptoms"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is laser treatment effective for argyria?",
+      "a": {
+        "text": "Laser treatment has shown promising results in small case reports, with near-complete clearing of the pigment in some patients. The 1064 nm Nd:YAG laser and 755 nm Alexandrite laser have both been reported to produce satisfactory results, and one case achieved excellent results in a single session.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "In the last few years, cases of successful skin pigmentation resolution with conventional tattoo-removal laser techniques have been reported, offering insight in a promising treatment modality that might revolutionize argyria’s natural disease progression and the psychological burden."
+          },
+          {
+            "src": "S4",
+            "quote": "Laser therapies resulted in almost complete clearing of pigment in argyria. Earlier reports showed that 1064 nm Nd:Yag laser successfully treated argyria but recent studies suggested 755 nm alexandrite was also a good treatment option for argyria."
+          },
+          {
+            "src": "S4",
+            "quote": "our case achieved excellent results even in one session of low fluence Q-switched Nd:Yag laser, though we need to ensure pain control during the laser treatment."
+          }
+        ]
+      },
+      "b": {
+        "text": "The evidence for laser treatment is limited, with only a few cases reported and limited follow-up time. There is one report of the pigmentation returning 11 months after treatment. The precise mechanism by which the laser works is not fully understood, and the silver is not actually removed from the skin.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Safe and effective treatment has only been accomplished with laser techniques, though only a few cases have been reported and with limited follow-up time."
+          },
+          {
+            "src": "S3",
+            "quote": "Otherwise, there has been one report of argyria pigmentation recurrence 11 months after Q-S 1064 nm Nd:YAG laser treatment, despite the patient stating discontinuation of silver exposure, use of facial and body sunscreen with a sun protection factor superior or equal to 30, and resort to physical sun-protective barriers."
+          },
+          {
+            "src": "S3",
+            "quote": "The precise mechanism behind the disappearance of the pigmentation is not totally clear."
+          },
+          {
+            "src": "S3",
+            "quote": "Electron microscopy showed that the silver had not been removed from the skin but rather remained in similar locations, only now fragmented; particles went from approximately 25–100 nanometers to 4–15 nanometers, arranged in clusters."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What is the most likely cause of the silver exposure in my case?",
+        "Do I need a biopsy and EDXS to confirm the diagnosis, or is the clinical picture and history enough?",
+        "Could this pigmentation be caused by something else, such as a medication or another condition?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Is laser treatment appropriate for my type and extent of argyria?",
+        "What are the realistic expectations for how much the colour can be improved with laser treatment?",
+        "What are the risks and side effects of the laser procedure, and how is the pain managed?"
+      ]
+    },
+    {
+      "when": "Daily life and monitoring",
+      "qs": [
+        "What steps can I take to prevent the discolouration from getting worse?",
+        "Are there any silver-containing products or supplements I should avoid?",
+        "Do I need any regular check-ups or tests to monitor my health, given the silver in my body?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not known exactly how much silver a person needs to ingest before generalized argyria develops. Different amounts have been suggested, ranging from 2 to 30 grams, but these figures are not paired with a time frame and do not give a clear threshold.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Different minimal amounts of elemental silver cumulative oral intake able to produce GA have been suggested, ranging from 2 to 30 g, but such values provide incomplete information unpaired with a time window."
+        },
+        {
+          "src": "S3",
+          "quote": "A precise cut point for silver ingested after which GA development should be expected has not been determined, for which contributes to the rarity of this occurrence but also the unawareness of argyric patients regarding the silver products’ composition and their consumption magnitude."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear whether silver crosses the blood-brain barrier and whether the silver found in the brain causes any neurological or psychiatric symptoms. The evidence is based on rare cases, and a causal link has not been established.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is not clear whether silver crosses the blood-brain barrier, although several studies indicate accumulation in specific areas of the brain."
+        },
+        {
+          "src": "S3",
+          "quote": "There have been reports of argyric patients presenting with diverse neurological clinical pictures, ranging from acute seizures to neurodegenerative disorders or even peripheral neuropathy, but the potential causal relationship remains inconclusive as the cases reported are rare and do not allow extrapolation."
+        }
+      ]
+    },
+    {
+      "text": "The precise mechanism by which laser treatment lightens the skin in argyria is not fully understood. It is not clear whether the silver is fragmented and removed, or whether the laser changes the way the silver particles reflect light. The silver has been shown to remain in the skin after treatment, which raises the possibility of the discolouration returning.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The precise mechanism behind the disappearance of the pigmentation is not totally clear."
+        },
+        {
+          "src": "S3",
+          "quote": "Electron microscopy showed that the silver had not been removed from the skin but rather remained in similar locations, only now fragmented; particles went from approximately 25–100 nanometers to 4–15 nanometers, arranged in clusters."
+        },
+        {
+          "src": "S3",
+          "quote": "these data, along with Mock et al. findings that heat treatment can modify silver nanoparticles’ geometrical shape, altering their emitted light spectrum wavelength, help put together the most robust explanation so far as to why clinical argyria provisional resolution, at least, can be obtained despite silver persistence in the skin and emphasizes the need not discard the possibility of argyria relapse even with silver exposure discontinuation."
+        }
+      ]
+    },
+    {
+      "text": "It is not known why the lunula, the white half-moon at the base of the fingernail, is particularly affected in azure lunula, compared to the rest of the nail bed. The exact reason for this pattern of discolouration is not yet clarified.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Regarding azure lunula, the pathophysiology explaining the prevalence of discoloration in the lunula in comparison to nail beds is not yet clarified."
+        }
+      ]
+    },
+    {
+      "text": "It is not known whether the kidney or liver problems reported in some people with argyria are caused by the silver or by other factors. A causal relationship has not been established.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Regarding the kidney, a decrease in the glomerular filtration rate has been suggested, after reports of nephrotic syndrome, membranous nephropathy, and acute or chronic renal failure following argyria, but a causal relationship could not be indisputably defined."
+        },
+        {
+          "src": "S3",
+          "quote": "Liver toxicity following silver deposition has also been suggested but, apart from transient hepatic enzyme elevation with no clinical significance, no evidence of pathological liver processes caused by silver accumulation has been found."
+        }
+      ]
+    }
+  ]
+}

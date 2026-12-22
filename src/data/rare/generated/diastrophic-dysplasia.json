@@ -1,0 +1,447 @@
+{
+  "orpha": "628",
+  "slug": "diastrophic-dysplasia",
+  "name": "Diastrophic dysplasia",
+  "synonyms": [
+    "Diastrophic dwarfism"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:628",
+      "url": "https://www.orpha.net/en/disease/detail/628",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Assiry 2023: Recommendations for dental management of diastrophic dysplasia: a rare case report",
+      "url": "https://doi.org/10.26355/eurrev_202302_31181",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Härkönen 2021: SLC26A2 -Associated Diastrophic Dysplasia and rMED-Clinical Features in Affected Finnish Children and Review of the Literature",
+      "url": "https://doi.org/10.3390/genes12050714",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Krüger 2013: Health-related quality of life and socioeconomic situation among diastrophic dysplasia patients in Finland",
+      "url": "https://doi.org/10.2340/16501977-1116",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Vaara 1999: Health-related quality of life in patients with diastrophic dysplasia",
+      "url": "https://doi.org/10.1177/14034948990270011401",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "de 2021: Prenatal diagnosis of diastrophic dysplasia in the second trimester of pregnancy: Two- and three- dimensional ultrasonographic findings",
+      "url": "https://doi.org/10.4274/tjod.galenos.2021.35033",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "Sidhu 2021: 3D printed models can guide safe halo pin placement in patients with diastrophic dysplasia",
+      "url": "https://doi.org/10.1007/s43390-020-00269-0",
+      "kind": "study"
+    },
+    "S9": {
+      "label": "Remes 2004: Walking ability in patients with diastrophic dysplasia: a clinical, electroneurophysiological, treadmill, and MRI analysis",
+      "url": "https://doi.org/10.1097/00004694-200409000-00016",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Diastrophic dysplasia is a rare bone-growth condition. It causes short limbs and joint problems.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Diastrophic dysplasia (DTD) is a rare osteochondrodysplasia characterized by short-limbed short stature and joint dysplasia."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Diastrophic dysplasia is a rare genetic condition of bone and cartilage development. It is caused by changes in the SLC26A2 gene and is passed down in an autosomal recessive pattern. It is especially common in Finland. Most children are healthy in terms of intelligence, but they face lifelong physical challenges related to their skeleton and joints.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S4",
+          "quote": "DTD is caused by mutations in SLC26A2 and is particularly common in the Finnish population."
+        },
+        {
+          "src": "S6",
+          "quote": "Diastrophic dysplasia (DD), a congenital skeletal dysplasia, is characterized by short, disproportionate stature, multiple severe spinal and joint deformities, and normal mental status."
+        }
+      ]
+    },
+    {
+      "text": "Babies typically have short arms and legs, a curved spine, and short fingers. The hands often show a \"hitchhiker thumb\". Facial features include a flat mid-face, narrow nostrils, and large earlobes. Some babies get chest infections.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Micromelia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short finger: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hitchhiker thumb: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Midface retrusion: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Underdeveloped nasal alae: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Large earlobe: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent respiratory infections: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "As children grow, their joints can become stiff. Many develop arthritis much earlier than usual. The spine can curve severely (kyphoscoliosis), which sometimes requires surgery. Walking is difficult for many people with this condition because of tight knees, foot deformities, and extra weight.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The walking difficulties seem to have a multifactorial etiology: flexion contractures of the knees, early and rapid osteoarthrosis, equinus or equinovarus foot deformities, and obesity, but only rarely spinal stenosis."
+        },
+        {
+          "src": "S8",
+          "quote": "Two sisters aged 8 (ML) and 4 (BL) with DTD were planned for staged fusion for progressive kyphoscoliosis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Short stature",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Joint stiffness",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Joint stiffness: Frequent (79-30%)."
+        }
+      ],
+      "value": "Frequent"
+    },
+    {
+      "text": "Normal intelligence",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "multiple severe spinal and joint deformities, and normal mental status."
+        }
+      ],
+      "value": "Typical"
+    },
+    {
+      "text": "SLC26A2 gene",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "caused by mutations in SLC26A2"
+        }
+      ],
+      "value": "Cause"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the SLC26A2 gene causes diastrophic dysplasia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "DTD is caused by mutations in SLC26A2"
+        }
+      ]
+    },
+    {
+      "text": "Short limbs are very common in babies with this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Neonatal short-limb short stature: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The spine can form in unusual shapes, and the back can curve.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal form of the vertebral bodies: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "In a study of 87 people, the average distance walked on a treadmill was 638 metres, with some walking as little as 0 metres and others up to 1,618 metres.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "physical examination, treadmill, magnetic resonance imaging (MRI), and electroneurophysiologic studies were performed on 87 patients (56 females, 31 males) with an average age of 31 (range 3-56) years."
+        },
+        {
+          "src": "S9",
+          "quote": "In the treadmill study, patients were able to walk an average of 638 m (range 0-1,618 m)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth, doctors may notice short limbs on an ultrasound scan.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "She underwent the first 2D obstetric ultrasound examination at 27 weeks, showing bilaterally upper and lower limb micromelia"
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Breathing may be hard at first after birth.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "At birth, the newborn presented transient respiratory distress and neonatal sepsis."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Birth"
+    },
+    {
+      "text": "Dental problems can occur in childhood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Here is a case of 9 years old Saudi child who was reported with dental problems."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Growing up"
+    },
+    {
+      "text": "In people over 18, physical difficulties can affect quality of life, participation in society, and financial situation.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The study sample comprised 115 patients with diastrophic dysplasia, aged over 18 years."
+        },
+        {
+          "src": "S5",
+          "quote": "In their daily living, patients with diastrophic dysplasia have marked physical difficulties, which affect their quality of life, participation in society and their financial situation."
+        }
+      ],
+      "age": "Adult",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Bones and Joints: Limbs are often bowed.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Bowing of the long bones: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Musculoskeletal system",
+      "name": "Limbs and Joints"
+    },
+    {
+      "text": "The spine often curves sideways (scoliosis).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Spine",
+      "name": "Back"
+    },
+    {
+      "text": "Face: There is a flat area in the middle of the face.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Midface retrusion: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Head and Face",
+      "name": "Facial Features"
+    },
+    {
+      "text": "Eyes may appear blue (blue sclerae).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Blue sclerae: Frequent (79-30%)."
+        }
+      ],
+      "part": "Senses",
+      "name": "Eyes and Ears"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors may spot the condition during an ultrasound in the second half of pregnancy.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "To present a prenatal diagnosis of diastrophic dysplasia in the second trimester of pregnancy using two- (2D) and three-dimensional (3D) ultrasonography."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Rehabilitation and supportive therapy are important parts of managing the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Overall, the pieces of information in the present study are of high importance when designing and reorganizing rehabilitation and in supportive therapy and treatment of patients with diastrophic dysplasia."
+        }
+      ],
+      "name": "Supportive Care and Rehabilitation",
+      "use": "Managing mobility and comfort",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Specialist dentists need to plan care carefully for people with a curved back.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "When treated in a dental chair, patients with deformities such as scoliosis often require special consideration."
+        }
+      ],
+      "name": "Dental Management",
+      "use": "Treating teeth and gums",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Diastrophic dysplasia is autosomal recessive.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "25 women (58%) and 17 men (68%) said their money situation got worse because of diastrophic dysplasia.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Some or clear worsening of economic situation due to diastrophic dysplasia was reported by 25 (58%) female and 17 (68%) male patients."
+        }
+      ],
+      "title": "Employment"
+    },
+    {
+      "text": "Mental Health: People with this condition show greater adaptability to deviations in health status than controls.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "the patients showed greater adaptability to deviations in health status than did the controls."
+        }
+      ],
+      "title": "Emotional Well-being"
+    },
+    {
+      "text": "Movement: Walking is limited for many. Obesity is one of the factors that can make walking more difficult.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The walking difficulties seem to have a multifactorial etiology: flexion contractures of the knees, early and rapid osteoarthrosis, equinus or equinovarus foot deformities, and obesity"
+        }
+      ],
+      "title": "Mobility"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About Daily Life",
+      "qs": [
+        "What are the best ways to keep our child’s joints flexible?",
+        "Do we need a specialist wheelchair or seating system for school?",
+        "Who can help us with the costs of special equipment?"
+      ]
+    },
+    {
+      "when": "About Growth and Pain",
+      "qs": [
+        "How do we know if the curve in the spine is getting worse?",
+        "What are the signs that a joint is becoming too stiff or painful?",
+        "Can we try new exercises at home to help with walking?"
+      ]
+    },
+    {
+      "when": "About the Future",
+      "qs": [
+        "What surgeries might be needed as my child gets older?",
+        "How can we prepare for the physical changes that come in adulthood?",
+        "Where can we find a support group for families with similar experiences?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not yet know exactly why the walking difficulties are so varied.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Patients with diastrophic dysplasia have walking difficulties of obscure etiology; some are even wheelchair-bound."
+        }
+      ]
+    },
+    {
+      "text": "Long-term psychological effects are still being looked into. Experts want more detailed studies to truly understand the emotional impact of living with the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "a more detailed study is needed to evaluate and illuminate the psychological consequences of this severe skeletal dysplasia."
+        }
+      ]
+    }
+  ]
+}

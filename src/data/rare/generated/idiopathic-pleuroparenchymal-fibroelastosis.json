@@ -1,0 +1,467 @@
+{
+  "orpha": "494428",
+  "slug": "idiopathic-pleuroparenchymal-fibroelastosis",
+  "name": "Idiopathic pleuroparenchymal fibroelastosis",
+  "synonyms": [
+    "IPPFE",
+    "Idiopathic pleuropulmonary fibroelastosis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:494428",
+      "url": "https://www.orpha.net/en/disease/detail/494428",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ishii 2025: Idiopathic pleuroparenchymal fibroelastosis: diagnosis and management",
+      "url": "https://doi.org/10.1080/17476348.2025.2499651",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Watanabe 2019: Criteria for the diagnosis of idiopathic pleuroparenchymal fibroelastosis: A proposal",
+      "url": "https://doi.org/10.1016/j.resinv.2019.02.007",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Bonifazi 2017: Idiopathic Pleuroparenchymal Fibroelastosis",
+      "url": "https://doi.org/10.1007/s13665-017-0160-5",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Suzuki 2025: Idiopathic pleuroparenchymal fibroelastosis: A review of the previous literature and current knowledge",
+      "url": "https://doi.org/10.1016/j.resinv.2024.12.009",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Cueto-Robledo 2022: Pulmonary Hypertension or Pulmonary Arterial Hypertension in Idiopathic Pleuroparenchymal Fibroelastosis: An Updated Comprehensive Review",
+      "url": "https://doi.org/10.1016/j.cpcardiol.2022.101368",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Sekine 2020: A case report of idiopathic pleuroparenchymal fibroelastosis with severe respiratory failure in pregnancy",
+      "url": "https://doi.org/10.1186/s12890-020-01308-2",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Idiopathic pleuroparenchymal fibroelastosis is a rare lung disease that causes scarring in the upper lungs and the lining around them. It is not inherited and is very rare worldwide.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Idiopathic pleuroparenchymal fibroelastosis. ORPHA:494428. Also called: IPPFE; Idiopathic pleuropulmonary fibroelastosis."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Not applicable."
+      },
+      {
+        "src": "S1",
+        "quote": "how common: point prevalence, worldwide: &lt;1 / 1 000 000."
+      },
+      {
+        "src": "S2",
+        "quote": "Idiopathic pleuroparenchymal fibroelastosis (iPPFE) is a rare progressive interstitial lung disease characterized by upper-lobe fibrosis, severe restrictive impairment, and poor prognosis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Idiopathic pleuroparenchymal fibroelastosis is a rare, progressive lung disease. It causes scarring in the upper parts of the lungs and the thin membrane covering them. Unlike some other lung diseases, it often leads to a gradual loss of lung function rather than sudden flare-ups.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Idiopathic pleuroparenchymal fibroelastosis (iPPFE) is a rare progressive interstitial lung disease characterized by upper-lobe fibrosis, severe restrictive impairment, and poor prognosis."
+        },
+        {
+          "src": "S2",
+          "quote": "Unlike idiopathic pulmonary fibrosis, in which acute exacerbations, chronic respiratory failure, and lung cancer are the major causes of death, iPPFE primarily leads to progressive respiratory failure, often complicated by malnutrition and recurrent pneumothorax."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause is not known. It is not caused by smoking, and it is not inherited. It can sometimes be linked to previous lung or bone marrow transplants, certain chemotherapy drugs, or repeated lung infections.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The etiology has yet to be clearly established, but a large proportion of reported PPFE cases has been described in association with lung, bone marrow, and hematopoietic cell transplantations, in association with a number of chemotherapy drugs, as well as with occupational exposures such as aluminosilicate dust."
+        },
+        {
+          "src": "S4",
+          "quote": "Cigarette smoking does not appear to be a risk factor. Indeed, PPFE mostly occurs in non-smokers."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S4",
+          "quote": "In the case series by Reddy et al. [••], approximately half of cases reported a history of recurrent lower respiratory tract infections, suggesting that repeated inflammatory damage caused by pulmonary infections may contribute to the development/progression of PPFE in a proportion of patients."
+        }
+      ]
+    },
+    {
+      "text": "A CT scan of the chest is a key part of diagnosis, and a lung biopsy is not always needed. The disease can be mistaken for other lung conditions, such as tuberculosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Therefore, diagnostic criteria for IPPFE that do not require SLB must be established."
+        },
+        {
+          "src": "S7",
+          "quote": "Because iPPFE can be easily confused and misdiagnosed with infectious pathologies, such as pulmonary tuberculosis, and easily confuse physicians with little expertise in diffuse interstitial lung diseases, knowing the differential diagnoses, clinical presentation, imaging, and complications of the iPPFE allows for an early diagnosis and gives patients who suffer from it a better quality of life."
+        },
+        {
+          "src": "S4",
+          "quote": "Chest high resolution CT (HRCT) findings are highly suggestive and include bilateral, irregular pleural thickening and dense reticular fibrosis of subjacent lung parenchyma with upper lobe predominance."
+        }
+      ]
+    },
+    {
+      "text": "There is no medicine that has been proven to stop the disease from getting worse. Care focuses on supporting the person, such as with breathing exercises, good nutrition, and preventing air leaks in the lung. Lung transplant is an option for some people.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Despite growing recognition, its pathogenesis remains unclear and no effective treatments exist."
+        },
+        {
+          "src": "S2",
+          "quote": "Although antifibrotic agents show limited efficacy, supportive care - pulmonary rehabilitation, nutritional management, and pneumothorax prevention - remains essential."
+        },
+        {
+          "src": "S2",
+          "quote": "Lung transplantation may be an option for select patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: point prevalence, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "Where it affects the body",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Idiopathic pleuroparenchymal fibroelastosis (iPPFE) is a rare progressive interstitial lung disease characterized by upper-lobe fibrosis, severe restrictive impairment, and poor prognosis."
+        }
+      ],
+      "value": "Upper lungs"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Not inherited"
+    },
+    {
+      "text": "Treatment option",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Lung transplantation may be an option for select patients."
+        }
+      ],
+      "value": "Lung transplant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause is unknown, but the disease involves scarring in the upper lungs and the lining around them.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Idiopathic pleuroparenchymal fibroelastosis (iPPFE) is a rare progressive interstitial lung disease characterized by upper-lobe fibrosis, severe restrictive impairment, and poor prognosis."
+        },
+        {
+          "src": "S4",
+          "quote": "The etiology has yet to be clearly established, but a large proportion of reported PPFE cases has been described in association with lung, bone marrow, and hematopoietic cell transplantations, in association with a number of chemotherapy drugs, as well as with occupational exposures such as aluminosilicate dust."
+        }
+      ]
+    },
+    {
+      "text": "In advanced stages, the chest may become flattened, a finding called platythorax.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients are often slender and may present with plathythorax, especially in advanced stages."
+        }
+      ]
+    },
+    {
+      "text": "Shortness of breath during activity is a common feature of the disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinical features include exertional dyspnoea, cough, weight loss, and chronic dull pleuritic pain, which may intensify over time, even in absence of an underlying pneumothorax."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the disease can lead to a gradual loss of lung function and, in some cases, a collapsed lung.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "iPPFE primarily leads to progressive respiratory failure, often complicated by malnutrition and recurrent pneumothorax."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The disease can start at any age, from the teenage years to old age. The average age at diagnosis is around 53.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "IPPFE usually presents in adults, but the age at onset is highly heterogeneous, ranging from 13 to 87 years, with a median value of approximately 53 years."
+        }
+      ],
+      "age": "13 to 87 years",
+      "title": "Age at onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main part of the body affected is the lungs, especially the upper parts. The disease causes scarring and stiffness.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Idiopathic pleuroparenchymal fibroelastosis (iPPFE) is a rare progressive interstitial lung disease characterized by upper-lobe fibrosis, severe restrictive impairment, and poor prognosis."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "The disease can cause the chest to become flatter than usual, a condition called platythorax.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients are often slender and may present with plathythorax, especially in advanced stages."
+        }
+      ],
+      "part": "Chest wall",
+      "name": "Chest wall"
+    },
+    {
+      "text": "In some people, the disease can lead to high blood pressure in the arteries of the lungs.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Up to 20% of patients might develop pulmonary hypertension (PH); transthoracic echocardiography is used as a screening test for PH; right heart catheterization performed in a tertiary-care hospital will confirm the diagnosis."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A heart ultrasound (echocardiography) is used to check for high blood pressure in the lungs.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "transthoracic echocardiography is used as a screening test for PH"
+        }
+      ],
+      "organ": "Heart and lungs",
+      "test": "Echocardiography",
+      "who": "People with the disease",
+      "start": "When the disease is diagnosed",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A CT scan of the chest is the main way to look for the disease. It can show the typical scarring in the upper lungs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnostic criteria for IPPFE with SLB are histological, based on computed tomography (CT) lesions compatible with PPFE, predominantly in the upper lobes."
+        }
+      ]
+    },
+    {
+      "text": "A lung biopsy is not always needed. Doctors can make a diagnosis based on the CT scan and lung function tests.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Therefore, diagnostic criteria for IPPFE that do not require SLB must be established."
+        },
+        {
+          "src": "S3",
+          "quote": "The three diagnostic criteria for IPPFE without SLB are as follows: (1) radiologically possible IPPFE (a radiological criterion confirming CT lesions in both lung apexes, regardless of the lower lobe lesions); (2) radiologically probable IPPFE (also a radiological criterion, but mandatory to confirm chest radiograph findings of bilateral upward shift of the hilar structures and/or CT findings of volume loss of the upper lobes); (3) radiologically and physiologically probable IPPFE."
+        }
+      ]
+    },
+    {
+      "text": "The disease can be missed or mistaken for other conditions, such as tuberculosis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Because iPPFE can be easily confused and misdiagnosed with infectious pathologies, such as pulmonary tuberculosis, and easily confuse physicians with little expertise in diffuse interstitial lung diseases, knowing the differential diagnoses, clinical presentation, imaging, and complications of the iPPFE allows for an early diagnosis and gives patients who suffer from it a better quality of life."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for tuberculosis, a lung infection.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Because iPPFE can be easily confused and misdiagnosed with infectious pathologies, such as pulmonary tuberculosis, and easily confuse physicians with little expertise in diffuse interstitial lung diseases, knowing the differential diagnoses, clinical presentation, imaging, and complications of the iPPFE allows for an early diagnosis and gives patients who suffer from it a better quality of life."
+        }
+      ],
+      "name": "Tuberculosis"
+    },
+    {
+      "text": "It can also be mistaken for other types of lung scarring, such as idiopathic pulmonary fibrosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Our data from 41 patients with IPPFE and 97 with idiopathic pulmonary fibrosis (IPF) showed that the percentage of the predicted values of the ratio of residual volume to total lung capacity (RV/TLC %pred.) ≥115% and body mass index (BMI) ≤20 kg/m 2 plus RV/TLC %pred. ≥80% performed well for discriminating IPPFE from IPF."
+        },
+        {
+          "src": "S4",
+          "quote": "The main mimic in this context is a UIP pattern, be it idiopathic or secondary."
+        }
+      ],
+      "name": "Idiopathic pulmonary fibrosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Lung transplant is the only treatment that can cure the disease, but it is only an option for some people.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Lung transplantation may be an option for select patients."
+        },
+        {
+          "src": "S4",
+          "quote": "At present, lung transplantation remains the only curative option."
+        }
+      ],
+      "name": "Lung transplant",
+      "use": "To replace the damaged lungs",
+      "watch": "It is a major operation and not suitable for everyone.",
+      "standing": "In use"
+    },
+    {
+      "text": "Supportive care, such as breathing exercises (pulmonary rehabilitation) and good nutrition, is an important part of managing the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although antifibrotic agents show limited efficacy, supportive care - pulmonary rehabilitation, nutritional management, and pneumothorax prevention - remains essential."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To help with breathing and keep the body strong",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines that slow down scarring (antifibrotics) have been tried, but they have not been shown to be very effective.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although antifibrotic agents show limited efficacy, supportive care - pulmonary rehabilitation, nutritional management, and pneumothorax prevention - remains essential."
+        }
+      ],
+      "name": "Antifibrotic medicines",
+      "use": "To try to slow down the scarring",
+      "watch": "They have limited effect.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The disease is not inherited. It is not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "There is one report of a woman whose disease got worse during pregnancy. She had a baby and later had a lung transplant. This shows that pregnancy can be a time of rapid change for the disease.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Our experience suggested that when pregnancy is complicated by PPFE, the disease may deteriorate rapidly."
+        },
+        {
+          "src": "S8",
+          "quote": "In this case, even though IPPFE with acute exacerbation was diagnosed during pregnancy, live birth was achieved, and the mother survived after lung transplantation."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my lung scarring?",
+        "Do I need a lung biopsy, or can you tell from the CT scan?",
+        "What are the signs that the disease is getting worse?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What can I do to keep my lungs as strong as possible?",
+        "How will you monitor my heart and lungs?",
+        "What should I do if I have a sudden chest pain or breathlessness?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "Am I a candidate for a lung transplant?",
+        "What are the new treatments being researched for this disease?",
+        "How can I get support for my family and me?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the disease is not known.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Despite growing recognition, its pathogenesis remains unclear and no effective treatments exist."
+        }
+      ]
+    },
+    {
+      "text": "It is not known which medicines will work to stop the disease from getting worse.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The efficacy of antifibrotic therapy, nutrition intervention, and pulmonary rehabilitation has not been determined."
+        }
+      ]
+    }
+  ]
+}

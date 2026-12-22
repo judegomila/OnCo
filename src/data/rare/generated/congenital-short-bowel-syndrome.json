@@ -1,0 +1,485 @@
+{
+  "orpha": "2301",
+  "slug": "congenital-short-bowel-syndrome",
+  "name": "Congenital short bowel syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2301",
+      "url": "https://www.orpha.net/en/disease/detail/2301",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Wales 2013: Delayed primary serial transverse enteroplasty as a novel management strategy for infants with congenital ultra-short bowel syndrome",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2013.02.015",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Negri 2020: Congenital short bowel syndrome: systematic review of a rare condition",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2020.03.009",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Rathjen 2023: The IgSF Cell Adhesion Protein CLMP and Congenital Short Bowel Syndrome (CSBS)",
+      "url": "https://doi.org/10.3390/ijms24065719",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Congenital short bowel syndrome is a rare condition where the small intestine is unusually short from birth, which limits how well the body can absorb food and fluids. It usually causes severe diarrhea, vomiting, and poor weight gain in newborns. Changes in the CLMP or FLNA genes have been found in some patients.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Congenital short bowel syndrome (CSBS) is a rare gastrointestinal disorder caused by intrauterine reduction of small bowel length whose etiology is still unknown. Chronic diarrhea, vomiting, and failure to thrive are the most important complications, arising from less absorptive intestinal surface."
+      },
+      {
+        "src": "S3",
+        "quote": "Interestingly, 18 patients were genetically analyzed, finding mutations either in FLNA gene (38.8%) or in CLMP gene (61.1%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital short bowel syndrome is a rare gastrointestinal condition in which the small intestine is abnormally short at birth. A systematic review of 61 patients found a mean bowel length of 58.24 cm, compared with 190 to 280 cm in healthy babies. The condition is associated with mutations in the CLMP gene (autosomal recessive) or the FLNA gene (X-linked recessive), and it is thought to result from a failure of intestinal elongation during embryonic development.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Sixty-one patients were identified (38 males, 23 females) from 1969 to date. Mean bowel length was 58.24 cm (IQR 37.5)."
+        },
+        {
+          "src": "S4",
+          "quote": "They have a dramatically shortened small intestine with a length of approximately 50–70 cm at birth compared to 190–280 cm in healthy babies."
+        },
+        {
+          "src": "S3",
+          "quote": "CSBS is a condition that seems to be related to an autosomal recessive (CLMP) or an X linked (FLNA) type of inheritance."
+        },
+        {
+          "src": "S4",
+          "quote": "These data indicate that CSBS is characterized by a defect in intestinal elongation during embryonic development and impaired peristalsis."
+        }
+      ]
+    },
+    {
+      "text": "The main clinical features are severe malnutrition, poor weight gain, diarrhea, and bilious vomiting. Malnutrition is due to a decreased absorptive capacity. Malrotation of the midgut was seen in 98.4% of cases in the systematic review. Some patients also have reduced intestinal motility and intestinal atresia. Standard histological staining of intestinal biopsies typically shows no obvious changes in the intestinal wall.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The disease is further clinically characterized by severe malnutrition due to a decreased absorptive capacity, severe delay to thrive, poor weight gain, dilatation of the intestine, diarrhea, and bilious vomiting."
+        },
+        {
+          "src": "S3",
+          "quote": "Malrotation of the midgut was seen in 98.4% of cases."
+        },
+        {
+          "src": "S4",
+          "quote": "Some CSBS patients also show reduced intestinal motility and intestinal atresia."
+        },
+        {
+          "src": "S4",
+          "quote": "In cases where intestinal biopsies were taken, standard histological staining methods revealed no obvious changes in the intestinal wall."
+        }
+      ]
+    },
+    {
+      "text": "The underlying mechanism involves a defect in cell-cell communication in the intestinal smooth muscle. In a mouse model lacking the CLMP protein, there was a severe reduction in connexin-43 and connexin-45, the building blocks of gap junctions, leading to uncoordinated calcium signaling and impaired peristalsis. This lack of coordinated contraction prevents effective transport of nutrients through the intestine, resulting in malnutrition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The amounts of connexin-43 and 45—the building blocks of gap junctions in the circular smooth muscle layer—were also severely reduced at the protein level in the CLMP-deficient mouse."
+        },
+        {
+          "src": "S4",
+          "quote": "The Clmp −/− mouse lacked coordinated waves of contraction in the intestine, which are essential for effective nutrient transport."
+        },
+        {
+          "src": "S4",
+          "quote": "Overall, we conclude from the mouse studies that a lack of coordinated peristalsis due to the diminished expression of gap junctions in the circular smooth muscle layer is a major phenotype of CSBS. This affects cell-cell communication and coordinated calcium signaling, and consequently results in malnutrition and severe delay to thrive."
+        }
+      ]
+    },
+    {
+      "text": "CLMP mutations can also affect other organs. In two human patients, ureteropelvic junction obstructions were identified, possibly due to impaired ureteral peristalsis. In mice that reach the post-weaning phase, a severe bilateral hydronephrosis developed due to defects in the contraction of the ureter. One patient with a CLMP mutation was also described as having very mild mental retardation, suggesting a possible role for CLMP in brain development.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Ureteropelvic junction obstructions were identified in two human patients with CLMP mutations, possibly due to impaired ureteral peristalsis."
+        },
+        {
+          "src": "S4",
+          "quote": "Mice that reach the post-weaning phase develop a severe bilateral hydronephrosis due to defects in the contraction of the ureter."
+        },
+        {
+          "src": "S4",
+          "quote": "Importantly, one CSBS patient with a mutation in the CLMP gene has been described who had very mild mental retardation, suggesting that CLMP might be important for the development or the function of the brain."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "Typical bowel length at birth",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "They have a dramatically shortened small intestine with a length of approximately 50–70 cm at birth compared to 190–280 cm in healthy babies."
+        }
+      ],
+      "value": "50 to 70 cm (healthy: 190 to 280 cm)"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Interestingly, 18 patients were genetically analyzed, finding mutations either in FLNA gene (38.8%) or in CLMP gene (61.1%)."
+        }
+      ],
+      "value": "CLMP and FLNA"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This leads to a reduction in the proteins that form gap junctions (connexin-43 and connexin-45) in the smooth muscle layer of the intestine.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The amounts of connexin-43 and 45—the building blocks of gap junctions in the circular smooth muscle layer—were also severely reduced at the protein level in the CLMP-deficient mouse."
+        }
+      ]
+    },
+    {
+      "text": "The baby is born with a very short small intestine (around 50 to 70 cm instead of 190 to 280 cm).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "They have a dramatically shortened small intestine with a length of approximately 50–70 cm at birth compared to 190–280 cm in healthy babies."
+        }
+      ]
+    },
+    {
+      "text": "The disease is characterized by severe malnutrition due to a decreased absorptive capacity, poor weight gain, diarrhea, and bilious vomiting.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The disease is further clinically characterized by severe malnutrition due to a decreased absorptive capacity, severe delay to thrive, poor weight gain, dilatation of the intestine, diarrhea, and bilious vomiting."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, the baby has a very short small intestine.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "They have a dramatically shortened small intestine with a length of approximately 50–70 cm at birth compared to 190–280 cm in healthy babies."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Short intestine"
+    },
+    {
+      "text": "The baby typically develops diarrhea, bilious vomiting, and poor weight gain, which usually leads to hospitalization.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most CSBS patients are identified following hospitalization with bilious vomiting, diarrhea, and poor weight gain, and are diagnosed by radiological examination and exploratory laparotomy."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Feeding difficulties and failure to thrive"
+    },
+    {
+      "text": "In CLMP-deficient mice that survive to the post-weaning phase, a severe bilateral hydronephrosis (swelling of the kidneys) develops due to defects in the contraction of the ureter. In humans, ureteropelvic junction obstructions have been identified in two patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Mice that reach the post-weaning phase develop a severe bilateral hydronephrosis due to defects in the contraction of the ureter."
+        },
+        {
+          "src": "S4",
+          "quote": "Ureteropelvic junction obstructions were identified in two human patients with CLMP mutations, possibly due to impaired ureteral peristalsis."
+        }
+      ],
+      "age": "Later childhood (uncertain in humans)",
+      "title": "Possible kidney and ureter problems"
+    }
+  ],
+  "body": [
+    {
+      "text": "The small intestine is much shorter than usual. At birth, it measures about 50 to 70 centimetres. In healthy babies, it is 190 to 280 centimetres long. This can lead to poor nutrition. The intestine may also be wider than normal.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "They have a dramatically shortened small intestine with a length of approximately 50–70 cm at birth compared to 190–280 cm in healthy babies."
+        },
+        {
+          "src": "S4",
+          "quote": "The disease is further clinically characterized by severe malnutrition due to a decreased absorptive capacity, severe delay to thrive, poor weight gain, dilatation of the intestine, diarrhea, and bilious vomiting."
+        }
+      ],
+      "part": "Small intestine",
+      "name": "Shortened and poorly functioning intestine"
+    },
+    {
+      "text": "Malrotation of the midgut, which is a broad term for rotational and fixation abnormalities of the intestines, is a hallmark feature seen in most case reports and in 98.4% of cases in the systematic review.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Malrotation of the intestine—a broad term that encompasses several rotational and fixation abnormalities of the intestines, including mis-positionings—is another hallmark in most case reports of CSBS."
+        },
+        {
+          "src": "S3",
+          "quote": "Malrotation of the midgut was seen in 98.4% of cases."
+        }
+      ],
+      "part": "Midgut",
+      "name": "Malrotation"
+    },
+    {
+      "text": "One patient with a CLMP mutation was described as having very mild mental retardation, suggesting that CLMP might be important for brain development or function.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Importantly, one CSBS patient with a mutation in the CLMP gene has been described who had very mild mental retardation, suggesting that CLMP might be important for the development or the function of the brain."
+        }
+      ],
+      "part": "Brain",
+      "name": "Possible mild cognitive effects"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Most patients are identified after hospitalization with bilious vomiting, diarrhea, and poor weight gain. The diagnosis is made by radiological examination and exploratory laparotomy (a surgical operation to look inside the abdomen).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most CSBS patients are identified following hospitalization with bilious vomiting, diarrhea, and poor weight gain, and are diagnosed by radiological examination and exploratory laparotomy."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can identify mutations in the CLMP or FLNA genes. In a systematic review, 18 patients were genetically analyzed, and mutations were found in either the FLNA gene (38.8%) or the CLMP gene (61.1%).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Interestingly, 18 patients were genetically analyzed, finding mutations either in FLNA gene (38.8%) or in CLMP gene (61.1%)."
+        }
+      ]
+    },
+    {
+      "text": "Intestinal biopsies, when taken, show no obvious changes in the intestinal wall using standard histological staining methods.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In cases where intestinal biopsies were taken, standard histological staining methods revealed no obvious changes in the intestinal wall."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Some people with CSBS also have a closed-off section of the gut. The review left out people who had a history of this, or who had a large part of their gut removed in surgery.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Exclusion criteria were history of atresia of any part of the gastrointestinal tract and extensive surgical bowel resections."
+        },
+        {
+          "src": "S4",
+          "quote": "Some CSBS patients also show reduced intestinal motility and intestinal atresia."
+        }
+      ],
+      "name": "Intestinal atresia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Parenteral nutrition (feeding through a vein) is used to provide nutrients while the gut adapts. The review notes that despite longer parental nutrition, most patients historically died of starvation or sepsis, but survival has improved in recent years.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CSBS patients typically have a very poor prognosis, and despite longer parental nutrition, most die of starvation or sepsis."
+        },
+        {
+          "src": "S3",
+          "quote": "Advance in medical management seems to have improved survival of these children in recent years."
+        }
+      ],
+      "name": "Parenteral nutrition",
+      "use": "To provide nutrients and fluids when the gut cannot absorb enough",
+      "watch": "Risk of sepsis",
+      "standing": "In use"
+    },
+    {
+      "text": "A small study of five neonates with ultra-short bowel syndrome found that delaying surgical correction and using sham feeds (feeding without nutrients) to stimulate bowel growth before a lengthening procedure (STEP) allowed the bowel to grow from a mean of 19 cm at birth to 70 cm after the procedure. Four out of five children achieved more than 50% of their calories from the gut.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients were born with a mean residual SBL of 19 ± 7.6 cm (14.8% of expected). Median duration of sham feeds prior to STEP was 108 (range 27-232)days. Mean SBL at STEP was 47 ± 12.1cm, which increased post-STEP to 70 ± 12.7 cm (a mean increase of 296% from birth, representing 36.4% ± 13.1% of expected gut length)."
+        },
+        {
+          "src": "S2",
+          "quote": "With a median follow-up time of 20 months (range 8-28), 4/5 achieved >50% enteral calories and have normal liver function."
+        }
+      ],
+      "name": "Delayed surgical correction with sham feeds and STEP",
+      "use": "To stimulate bowel growth before a lengthening procedure in infants with ultra-short bowel syndrome",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can be inherited in an autosomal recessive pattern (linked to the CLMP gene) or an X-linked recessive pattern (linked to the FLNA gene).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CSBS is a condition that seems to be related to an autosomal recessive (CLMP) or an X linked (FLNA) type of inheritance."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive, X-linked recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A review of studies found that some people have lived for a long time. One person was checked and had a good outlook for their health.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, some long-term survivors of CSBS have been reported, and one patient was evaluated with a good clinical prognosis."
+        }
+      ],
+      "title": "Long-term survival"
+    },
+    {
+      "text": "One person with congenital short bowel syndrome had a change in the CLMP gene. This person had very mild learning difficulties. This suggests the CLMP gene may help the brain grow or work.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Importantly, one CSBS patient with a mutation in the CLMP gene has been described who had very mild mental retardation, suggesting that CLMP might be important for the development or the function of the brain."
+        }
+      ],
+      "title": "Cognitive development"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does the CLMP gene cause the intestine to be short in humans?",
+      "a": {
+        "text": "In human patients, the small bowel fails to elongate.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Whereas in human patients the small bowel fails to elongate, the intestine in the Clmp −/− mouse is of normal length relative to body size."
+          }
+        ]
+      },
+      "b": {
+        "text": "In the CLMP-deficient mouse model, the intestine is of normal length relative to body size.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Whereas in human patients the small bowel fails to elongate, the intestine in the Clmp −/− mouse is of normal length relative to body size."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the exact length of my child's small intestine, and how does that compare to what is expected for their age?",
+        "Has my child been tested for mutations in the CLMP and FLNA genes, and what do the results mean for our family?",
+        "What is the plan for feeding my child, and how will we know if the gut is adapting?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the signs of sepsis or other serious infections that we should watch for at home?",
+        "How often will my child need to be checked for liver function and other complications of long-term feeding through a vein?",
+        "Is my child a candidate for a bowel lengthening procedure, and what would that involve?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the chances of another child in our family being affected, and can we have genetic counseling?",
+        "Are there any clinical trials or new treatments that we should know about?",
+        "What kind of long-term support will my child need as they grow older, and who will be involved in their care?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is still unknown.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Congenital short bowel syndrome (CSBS) is a rare gastrointestinal disorder caused by intrauterine reduction of small bowel length whose etiology is still unknown."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known why the CLMP-deficient mouse has a normal intestinal length while human patients have a severely shortened intestine.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is unclear why the Clmp −/− mouse model exhibits normal intestinal length while the intestine is severely shortened in human patients."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether the impaired peristalsis observed in the mouse model correlates with the process of intestinal elongation in humans.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Whether the impaired peristalsis observed upon the ablation of Clmp correlates with the process of intestinal elongation in humans is not yet known."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether CLMP is made in the smooth muscle cells of blood vessels.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is currently not known whether CLMP is also expressed in these cells in the vascular system."
+        },
+        {
+          "src": "S4",
+          "quote": "Smooth muscle cells in general are located in the walls of hollow visceral organs, including arteries, veins, and lymphatic vessels."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether the shortened forms of the CLMP protein made by some mutations are released from the cell, broken down inside the cell, or removed by a process called nonsense-mediated mRNA decay.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Whether these truncated forms of CLMP are secreted, intracellularly degraded or whether the process of nonsense-mediated mRNA decay eliminates these transcripts with a premature stop is not yet known."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,626 @@
+{
+  "orpha": "636955",
+  "slug": "endemic-pemphigus-foliaceus",
+  "name": "Endemic pemphigus foliaceus",
+  "synonyms": [
+    "Fogo selvagem"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:636955",
+      "url": "https://www.orpha.net/en/disease/detail/636955",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Hans-Filho 2018: Fogo selvagem: endemic pemphigus foliaceus",
+      "url": "https://doi.org/10.1590/abd1806-4841.20188235",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Li 2022: From Insect Bites to a Skin Autoimmune Disease: A Conceivable Pathway to Endemic Pemphigus Foliaceus",
+      "url": "https://doi.org/10.3389/fimmu.2022.907424",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Masmoudi 2019: Update on immunogenetics of Tunisian endemic pemphigus foliaceus",
+      "url": "https://doi.org/10.1002/jlb.mr0318-132r",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Endemic pemphigus foliaceus is an autoimmune skin disease that causes flaccid blisters and crusted sores, mainly on the scalp, face and upper trunk. It is found in specific regions, such as parts of Brazil and Tunisia, and can run in families.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Fogo selvagem or endemic pemphigus foliaceus is an autoimmune acantholytic anti-cadherin bullous disease that primarily affects seborrheic areas, which might disseminate."
+      },
+      {
+        "src": "S2",
+        "quote": "Brazil has the world's largest number of patients, mainly in the Central-West region, but the disease has also been reported in other South American countries."
+      },
+      {
+        "src": "S2",
+        "quote": "It affects young people and adults who have been exposed to rural areas, with occurrence of familial cases."
+      },
+      {
+        "src": "S2",
+        "quote": "Flaccid blisters readily rupture to yield erosive-crusty lesions that sometimes resemble seborrheic dermatitis, actinic keratosis, and chronic cutaneous lupus erythematosus."
+      },
+      {
+        "src": "S2",
+        "quote": "The lesions are located in seborrheic areas, namely on the scalp, face, and upper central region of the trunk, and tend to spread distally."
+      },
+      {
+        "src": "S4",
+        "quote": "The endemic form of PF observed in the south of Tunisia is characterized by a significantly higher incidence rate compared to the sporadic form in northern countries, occurrence mainly in young women and the absence of cases during childhood."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Endemic pemphigus foliaceus, also known as fogo selvagem, is a chronic autoimmune blistering disease. The immune system produces antibodies against desmoglein 1, a protein that holds skin cells together. This causes the top layers of the skin to separate, forming fragile blisters that break easily and leave raw, crusted areas.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fogo selvagem or endemic pemphigus foliaceus is an autoimmune acantholytic anti-cadherin bullous disease that primarily affects seborrheic areas, which might disseminate."
+        },
+        {
+          "src": "S2",
+          "quote": "Anti-desmoglein-1 autoantibodies are directed against desmosomal structures, with loss of adhesion of the upper layers of the epidermis, causing superficial blisters."
+        },
+        {
+          "src": "S2",
+          "quote": "Flaccid blisters readily rupture to yield erosive-crusty lesions that sometimes resemble seborrheic dermatitis, actinic keratosis, and chronic cutaneous lupus erythematosus."
+        }
+      ]
+    },
+    {
+      "text": "The disease is linked to a mix of genetic, immune and environmental factors. It is found in specific rural areas of Brazil and Tunisia. In these regions, repeated bites from insects such as sandflies may trigger the immune response in people who are genetically susceptible. Certain genes, particularly HLA-DRB1 variants, increase the risk of developing the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The etiology is multifactorial and includes genetic, immune, and environmental factors, highlighting hematophagous insect bites; drug-related factors are occasionally involved."
+        },
+        {
+          "src": "S2",
+          "quote": "The expression of the DRB1*0404, DRB1*1402 and DRB1*1406 alleles shows significant association with FS (relative risk = 14)."
+        },
+        {
+          "src": "S3",
+          "quote": "FS shows several unique epidemiologic features, such as the geographic and temporal clustering of patients, an increased frequency of familial patients among young adults and children, and an association with certain distinct HLA-DR alleles DRB1*0404, 1402, or 1406."
+        },
+        {
+          "src": "S4",
+          "quote": "The endemic form of PF observed in the south of Tunisia is characterized by a significantly higher incidence rate compared to the sporadic form in northern countries, occurrence mainly in young women and the absence of cases during childhood."
+        },
+        {
+          "src": "S3",
+          "quote": "In the endemic variants of pemphigus foliaceus (PF), in Brazil and Tunisia, patients generate pathogenic IgG4 anti-desmoglein 1 autoantibodies. Additionally, these patients possess antibodies against salivary proteins from sand flies that react with Dsg1, which may lead to skin disease in susceptible individuals living in endemic areas."
+        }
+      ]
+    },
+    {
+      "text": "Unlike some other forms of pemphigus, this condition does not affect the mouth or other mucous membranes. The blisters are usually found on the scalp, face and upper chest. In severe cases, the rash can spread over the whole body. The disease often starts slowly, with new sores appearing over weeks or months, though it can occasionally start suddenly and spread rapidly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The lesions are located in seborrheic areas, namely on the scalp, face, and upper central region of the trunk, and tend to spread distally."
+        },
+        {
+          "src": "S2",
+          "quote": "No mucosal blisters or erosions are observed, even in patients with disseminated disease."
+        },
+        {
+          "src": "S2",
+          "quote": "The disease begins gradually in most patients, with cutaneous lesions appearing over a period of weeks to months."
+        },
+        {
+          "src": "S2",
+          "quote": "Rarely, FS can be acute or fulminating, with extensive and widespread blisters eroding over a period of 1 to 3 weeks."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis requires a skin biopsy to look at the tissue under a microscope, along with tests to find the specific antibodies. Treatment usually involves strong anti-inflammatory medicines, such as corticosteroids, often combined with other drugs to reduce the side effects of long-term steroid use. Many people can get the disease under control and eventually reduce their medication, though some may need treatment for a long time.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinical suspicion should be confirmed with histopathological and immunofluorescence tests, among others."
+        },
+        {
+          "src": "S2",
+          "quote": "The progression is usually chronic, and therapy varies according to clinical presentation, but generally requires systemic corticosteroid therapy associated with adjuvant immunosuppressive treatment to decrease the adverse effects of corticosteroids."
+        },
+        {
+          "src": "S2",
+          "quote": "Once the disease is under control, many patients remain stable on low-dose medication, and a significant proportion achieve remission."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Where it is most common",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Brazil has the world's largest number of patients, mainly in the Central-West region, but the disease has also been reported in other South American countries."
+        },
+        {
+          "src": "S4",
+          "quote": "The endemic form of PF observed in the south of Tunisia is characterized by a significantly higher incidence rate compared to the sporadic form in northern countries, occurrence mainly in young women and the absence of cases during childhood."
+        }
+      ],
+      "value": "Brazil and Tunisia"
+    },
+    {
+      "text": "Who it usually affects",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It affects young people and adults who have been exposed to rural areas, with occurrence of familial cases."
+        }
+      ],
+      "value": "Young people and adults"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Up to 20% of genetically related family members can develop FS (up to 60% in the Limão Verde village)."
+        }
+      ],
+      "value": "Familial cases"
+    },
+    {
+      "text": "What it does not affect",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "No mucosal blisters or erosions are observed, even in patients with disseminated disease."
+        }
+      ],
+      "value": "Mucous membranes"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "In severe, widespread cases, the skin barrier can break down, leading to a loss of fluid and protein. This can cause an imbalance in the body's salts and a higher risk of serious infections. The medicines used to treat severe cases can also weaken the immune system, making people more vulnerable to infections that can be life-threatening.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In extensive forms, alteration of the skin barrier may result in protein and fluid loss, electrolyte imbalance, accelerated catabolism, and increased risk of local and systemic infections."
+        },
+        {
+          "src": "S2",
+          "quote": "The immunosuppressive treatment used in patients with severe onset FS may predispose to opportunistic infections, sometimes fatal."
+        }
+      ],
+      "sign": "Widespread skin sores, signs of infection, or feeling very unwell"
+    }
+  ],
+  "how": [
+    {
+      "text": "A person with certain genes lives in an area where the disease is common.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The etiology is multifactorial and includes genetic, immune, and environmental factors, highlighting hematophagous insect bites; drug-related factors are occasionally involved."
+        },
+        {
+          "src": "S2",
+          "quote": "The expression of the DRB1*0404, DRB1*1402 and DRB1*1406 alleles shows significant association with FS (relative risk = 14)."
+        },
+        {
+          "src": "S3",
+          "quote": "FS shows several unique epidemiologic features, such as the geographic and temporal clustering of patients, an increased frequency of familial patients among young adults and children, and an association with certain distinct HLA-DR alleles DRB1*0404, 1402, or 1406."
+        }
+      ]
+    },
+    {
+      "text": "Repeated bites from insects like sandflies expose the skin to proteins in the insect's saliva.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "During chronic exposure to sand fly L. longipalpis bites, insect salivary proteins including LJM17 and LJM11 are injected into the upper dermis of human skin and elicit a host anti-saliva immune response."
+        }
+      ]
+    },
+    {
+      "text": "The immune system makes antibodies against these proteins, which also start to attack a protein in the skin called desmoglein 1.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Some of the non-pathogenic anti-LJM17 and anti-LJM11 antibodies (Abs) cross-react with human Dsg1 through molecular mimicry."
+        }
+      ]
+    },
+    {
+      "text": "These antibodies cause the skin cells in the top layers to lose their grip on each other.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Anti-desmoglein-1 autoantibodies are directed against desmosomal structures, with loss of adhesion of the upper layers of the epidermis, causing superficial blisters."
+        }
+      ]
+    },
+    {
+      "text": "This leads to fragile blisters that break easily, leaving raw, crusted sores on the skin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Flaccid blisters readily rupture to yield erosive-crusty lesions that sometimes resemble seborrheic dermatitis, actinic keratosis, and chronic cutaneous lupus erythematosus."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The disease can start at any age, but it is most common in young people in the areas where it is found.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S2",
+          "quote": "It affects young people and adults who have been exposed to rural areas, with occurrence of familial cases."
+        },
+        {
+          "src": "S3",
+          "quote": "FS shows several unique epidemiologic features, such as the geographic and temporal clustering of patients, an increased frequency of familial patients among young adults and children, and an association with certain distinct HLA-DR alleles DRB1*0404, 1402, or 1406."
+        }
+      ],
+      "age": "All ages, mainly young people",
+      "title": "Onset"
+    },
+    {
+      "text": "In rare cases, a baby can be born with skin sores if the mother has a severe form of the disease and high levels of antibodies. This is a temporary condition that goes away as the baby's own antibodies fade.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Neonatal pemphigus foliaceus is a rare transient condition, in which neonates present clinical, histological, and immunological alterations (on DIF and IIF) consistent with pemphigus."
+        },
+        {
+          "src": "S2",
+          "quote": "The cutaneous alterations are erythematous-erosive-desquamative and result from transplacental autoantibodies from the mother with pemphigus."
+        },
+        {
+          "src": "S2",
+          "quote": "Pregnant women with FS bear normal children, except when they have the disseminated form of the disease with high autoantibody titers."
+        }
+      ],
+      "age": "Newborns",
+      "title": "Newborns"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main effect is on the skin. Blisters and sores appear on the scalp, face and upper trunk, and can spread to the arms and legs. The sores may become infected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The lesions are located in seborrheic areas, namely on the scalp, face, and upper central region of the trunk, and tend to spread distally."
+        },
+        {
+          "src": "S2",
+          "quote": "In extensive forms, alteration of the skin barrier may result in protein and fluid loss, electrolyte imbalance, accelerated catabolism, and increased risk of local and systemic infections."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The mouth, lips and other mucous membranes are not affected, even when the skin disease is widespread.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "No mucosal blisters or erosions are observed, even in patients with disseminated disease."
+        }
+      ],
+      "part": "Mucous membranes",
+      "name": "Mucous membranes"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular check-ups of the skin and mouth are needed to see if the disease is active or if it is coming back. Blood tests to measure the antibodies can also be used to monitor the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinical reassessment of the skin and mucous membranes should be performed every 2 weeks and then monthly after the disease is controlled."
+        },
+        {
+          "src": "S2",
+          "quote": "Serological monitoring: serology (IIF and/or ELISA) should be performed at the start of treatment, at 3 months, and then according to evolution of the disease."
+        }
+      ],
+      "organ": "Skin and blood",
+      "test": "Clinical examination and antibody tests",
+      "who": "People with the condition",
+      "start": "At diagnosis",
+      "repeat": "Every 2 weeks, then monthly; antibody tests at start, 3 months, and as needed"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A small piece of skin is taken for a biopsy. This is looked at under a microscope to see if the skin cells have separated in a way that is typical of this disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinical suspicion should be confirmed with histopathological and immunofluorescence tests, among others."
+        },
+        {
+          "src": "S2",
+          "quote": "Histopathology: Subcorneal cleavage occurs (within or below the granular layer) with presence of acantholytic keratinocytes, and mixed inflammatory infiltration in the superficial dermis with eosinophils and neutrophils (eosinophils predominate in drug-induced pemphigus)."
+        },
+        {
+          "src": "S2",
+          "quote": "Since the vesicle-blisters are superficial and flaccid, it is difficult to obtain an intact vesicle; it is recommended to collect a fresh edge biopsy (that is, part erosion and part perilesional skin) with a 4mm punch."
+        }
+      ]
+    },
+    {
+      "text": "A special test called direct immunofluorescence is done on a piece of skin taken from next to a sore, not from the sore itself. This test looks for the antibodies in the skin and is considered the most reliable way to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Direct immunofluorescence (DIF): This test is the gold standard, showing deposits of IgG and/or IgG4, and C3 in the intercellular spaces of the epidermis in 100% of cases with active disease."
+        },
+        {
+          "src": "S2",
+          "quote": "The biopsy must be taken from apparently normal skin, close to the FS lesion."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests can also be used to find the antibodies in the blood. These tests are very accurate and can be used to follow the disease over time. It is important to check what medicines a person is taking, as some drugs can cause a similar skin condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "ELISA (enzyme-linked immunosorbent assay): the patient's serum is examined using recombinant desmoglein-1 as the antigen source, which has a high level of sensitivity (greater than 90%) and specificity, superior to IIF."
+        },
+        {
+          "src": "S2",
+          "quote": "A complete review of medications should be done to exclude the possibility of drug-induced pemphigus foliaceus."
+        },
+        {
+          "src": "S2",
+          "quote": "Serological monitoring: serology (IIF and/or ELISA) should be performed at the start of treatment, at 3 months, and then according to evolution of the disease."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The sores can look like seborrhoeic dermatitis, impetigo, or a type of lupus that affects the skin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Localized forms of FS may resemble seborrhoeic dematitis, impetigo or chronic cutaneous lupus erythematosus."
+        }
+      ],
+      "name": "Seborrhoeic dermatitis, impetigo, lupus"
+    },
+    {
+      "text": "When the rash is widespread, it needs to be distinguished from other blistering diseases, including other types of pemphigus. A skin biopsy and antibody tests are needed to tell them apart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Disseminated forms of FS should be distinguished from impetigo, subcorneal pustular dermatosis, subacute lupus erythematosus, bullous lupus erythematosus, IgA pemphigus, and other autoimmune bullous diseases, particularly pemphigus vulgaris."
+        },
+        {
+          "src": "S2",
+          "quote": "Clinical suspicion should be confirmed with histopathological and immunofluorescence tests, among others."
+        }
+      ],
+      "name": "Other blistering diseases"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "These are strong anti-inflammatory medicines that are the main treatment for this disease. They can be given as creams for mild cases or as tablets for more widespread disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Systemic corticosteroid therapy is still the most widely used and recognized treatment option."
+        },
+        {
+          "src": "S2",
+          "quote": "In localized forms with a limited number of lesions (up to 1% of body surface area), topical corticosteroids (from moderate to high potency), intralesional corticosteroids (triamcinolone acetonide 2-3mg/ml) or calcineurin inhibitors are used."
+        },
+        {
+          "src": "S2",
+          "quote": "Considering that prolonged therapy with high-dose systemic corticosteroids can lead to serious or even fatal adverse effects, the early association of corticosteroid-sparing drugs (adjuvants) such as methotrexate, azathioprine, and mycophenolate mofetil is important in patients with disseminated disease."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "To treat the disease",
+      "watch": "Long-term use can cause serious side effects.",
+      "standing": "In use"
+    },
+    {
+      "text": "These are medicines that suppress the immune system. They are used alongside corticosteroids to help reduce the dose of steroids needed, which lowers the risk of side effects. They are usually started when the disease is widespread.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Considering that prolonged therapy with high-dose systemic corticosteroids can lead to serious or even fatal adverse effects, the early association of corticosteroid-sparing drugs (adjuvants) such as methotrexate, azathioprine, and mycophenolate mofetil is important in patients with disseminated disease."
+        },
+        {
+          "src": "S2",
+          "quote": "Azathioprine (AZA) is used at 1-3mg/kg/d, starting at 50mg/day and escalating gradually; whenever possible, thiopurine-methyl transferase activity should be verified before initiating treatment, because low levels of the medication can compromise the bone marrow."
+        },
+        {
+          "src": "S2",
+          "quote": "Methotrexate (MTX) is an interesting option due to its low cost and easy availability, but it is hepatotoxic."
+        }
+      ],
+      "name": "Immunosuppressants (e.g. azathioprine, mycophenolate mofetil, methotrexate)",
+      "use": "To reduce the dose of corticosteroids needed",
+      "watch": "They can affect the liver and blood cells. Some require specific blood tests before starting.",
+      "standing": "In use"
+    },
+    {
+      "text": "This is a medicine that targets a specific type of immune cell. It is used when the disease has not responded to other treatments, or when a person needs a high dose of corticosteroids for a long time.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Rituximab (anti-CD20 monoclonal antibody) is indicated when the patient shows previous treatment resistance or if prednisone is required at doses greater than 100mg/d associated with immunosuppressive therapy for more than 6 months."
+        },
+        {
+          "src": "S2",
+          "quote": "Adverse effects include infections (about 10%) and rarely Stevens- Johnson syndrome and progressive multifocal leukoencephalopathy have been reported (the latter is a potentially fatal complication)."
+        }
+      ],
+      "name": "Rituximab",
+      "use": "For disease that has not responded to other treatments",
+      "watch": "It can increase the risk of infections and, very rarely, cause a serious brain infection.",
+      "standing": "In use"
+    },
+    {
+      "text": "This is a treatment where antibodies are given through a drip into the vein. It is used for severe cases that have not responded to other treatments, or for people who cannot take other medicines because of side effects.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Intravenous immunoglobulin (IVIg) is also indicated in patients with severe treatment resistance or those experiencing significant adverse effects."
+        },
+        {
+          "src": "S2",
+          "quote": "As a rare side effect, aseptic meningitis has been reported."
+        },
+        {
+          "src": "S2",
+          "quote": "IgA deficiency should be ruled out before starting this treatment."
+        }
+      ],
+      "name": "Intravenous immunoglobulin (IVIg)",
+      "use": "For severe, treatment-resistant cases",
+      "watch": "A rare side effect is a type of headache and neck stiffness called aseptic meningitis. It should not be given to people with a low level of a certain antibody (IgA).",
+      "standing": "In use"
+    },
+    {
+      "text": "This is a medicine that can be used for mild forms of the disease. It helps to reduce the need for corticosteroids.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For mild forms, dapsone (DDS)100mg/d or up to 1.5mg/kg/d can be used, since it also has a corticosteroid-sparing effect; however, glucose-6-phosphate dehydrogenase (G6PD) activity should be verified first."
+        }
+      ],
+      "name": "Dapsone",
+      "use": "For mild forms of the disease",
+      "watch": "A blood test is needed before starting.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The disease can run in families. In some areas, a high percentage of close relatives of a person with the condition will also develop it. This suggests that a person's genes play a big part in whether they get the disease, but it is not caused by a single gene. It is a mix of genes and environment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Up to 20% of genetically related family members can develop FS (up to 60% in the Limão Verde village)."
+        },
+        {
+          "src": "S2",
+          "quote": "The etiology is multifactorial and includes genetic, immune, and environmental factors, highlighting hematophagous insect bites; drug-related factors are occasionally involved."
+        }
+      ],
+      "q": "What is the chance of my child getting this?"
+    },
+    {
+      "text": "Pregnant women with the condition can have healthy babies. However, if the mother has a severe, widespread form of the disease with high levels of antibodies, the baby may be born with temporary skin sores. This is rare and goes away on its own.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pregnant women with FS bear normal children, except when they have the disseminated form of the disease with high autoantibody titers."
+        },
+        {
+          "src": "S2",
+          "quote": "Neonatal pemphigus foliaceus is a rare transient condition, in which neonates present clinical, histological, and immunological alterations (on DIF and IIF) consistent with pemphigus."
+        }
+      ],
+      "q": "Can I have a healthy baby?"
+    }
+  ],
+  "living": [],
+  "differ": [
+    {
+      "q": "What is the main cause of the disease?",
+      "a": {
+        "text": "One view is that the disease is caused by a mix of genetic and environmental factors, with insect bites playing a key role in triggering the immune response in people who are susceptible.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "The etiology is multifactorial and includes genetic, immune, and environmental factors, highlighting hematophagous insect bites; drug-related factors are occasionally involved."
+          },
+          {
+            "src": "S3",
+            "quote": "In the endemic variants of pemphigus foliaceus (PF), in Brazil and Tunisia, patients generate pathogenic IgG4 anti-desmoglein 1 autoantibodies. Additionally, these patients possess antibodies against salivary proteins from sand flies that react with Dsg1, which may lead to skin disease in susceptible individuals living in endemic areas."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another view is that the link between insect bites and the disease is not yet proven. The research is still in early stages and has not met the strict criteria needed to say that the insect saliva causes the disease.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Although these research studies are exciting, they are preliminary and have not yet fulfilled the criteria for environmentally associated autoimmune diseases (Koch’s postulates) to attribute an etiologic role to the sand fly salivary antigens for EPF."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do I need to confirm the diagnosis?",
+        "Could any of my current medicines be causing or making the skin condition worse?",
+        "What does the disease mean for my day-to-day life?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the main side effects of the medicines I am being given?",
+        "How will we know if the treatment is working?",
+        "What should I do if I get a fever or feel unwell while on these medicines?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "Is there a chance the disease will come back after I stop the treatment?",
+        "What are the signs that the disease is becoming active again?",
+        "Can I have a healthy pregnancy?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood exactly how insect bites lead to the disease. The research is still in early stages and has not met the strict criteria needed to prove that the insect saliva causes the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although these research studies are exciting, they are preliminary and have not yet fulfilled the criteria for environmentally associated autoimmune diseases (Koch’s postulates) to attribute an etiologic role to the sand fly salivary antigens for EPF."
+        }
+      ]
+    },
+    {
+      "text": "The exact role of certain immune system signals, called interleukins, in the development of the disease is not yet clear. Studies have given different results, and their role in the disease process is unknown.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Several studies have pointed to the role of different pro and anti-inflammatory chemokines and cytokines in the immune response of pemphigus, whose results are still controversial, while their role in the pathophysiology is unknown."
+        },
+        {
+          "src": "S2",
+          "quote": "Timóteo et al. (2017) detected higher levels of IL-22 and CXCL8 and lower levels of IFN-γ, IL-2, IL-15, and CCL-11 in untreated FS patients, and maintained reduction of IL-22 and CXCL-10 and increased levels of IFN-γ, IL-2, CCL-5 and CCl-11 in patients undergoing treatment, suggesting that IL-22 may also play a role in the pathogenesis of FS."
+        }
+      ]
+    }
+  ]
+}

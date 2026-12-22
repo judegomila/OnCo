@@ -1,0 +1,359 @@
+{
+  "orpha": "357058",
+  "slug": "autosomal-recessive-cutis-laxa-type-2a",
+  "name": "Autosomal recessive cutis laxa type 2A",
+  "synonyms": [
+    "ARCL2A"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:357058",
+      "url": "https://www.orpha.net/en/disease/detail/357058",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kariminejad 2017: Discriminative Features in Three Autosomal Recessive Cutis Laxa Syndromes: Cutis Laxa IIA, Cutis Laxa IIB, and Geroderma Osteoplastica",
+      "url": "https://doi.org/10.3390/ijms18030635",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Morlino 2021: Review of clinical and molecular variability in autosomal recessive cutis laxa 2A",
+      "url": "https://doi.org/10.1002/ajmg.a.62047",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Autosomal recessive cutis laxa type 2A is an inherited condition that affects the skin, brain, and body. It causes loose skin and often leads to developmental delays and intellectual disability.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Autosomal recessive cutis laxa type 2A. ORPHA:357058. Also called: ARCL2A."
+      },
+      {
+        "src": "S2",
+        "quote": "ARCL2A is characterized by generalized cutis laxa, persistent open fontanel, oxycephaly, and hyperextensible joints, with varying neurological, facial, and congenital abnormalities."
+      },
+      {
+        "src": "S1",
+        "quote": "Intellectual disability: Very frequent (99-80%). Global developmental delay: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Autosomal recessive cutis laxa type 2A (ARCL2A) is a genetic disorder caused by mutations in the ATP6V0A2 gene. It is characterized by loose skin, facial features, and neurological involvement. The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Type II is divided into type IIA (ARCL2A, OMIM#219200) and IIB (ARCL2B, OMIM#612940) caused by abnormal ATP6V0A2 and PYCR1 genes, respectively"
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "ARCL2A is characterized by generalized cutis laxa, persistent open fontanel, oxycephaly, and hyperextensible joints, with varying neurological, facial, and congenital abnormalities."
+        }
+      ]
+    },
+    {
+      "text": "A key biochemical feature of ARCL2A is a combined defect in N- and O-glycosylation of serum proteins. This is detected through abnormal isoelectric focusing of serum transferrin, which shows a reduction in the main protein band and increased amounts of disialo- and trisialo-transferrin. This biochemical test is useful for identifying ARCL2A but cannot distinguish it from other similar conditions like ARCL2B or GO.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Biochemical analysis revealed that these patients have a combined defect of N- and O-glycosylation of serum proteins."
+        },
+        {
+          "src": "S2",
+          "quote": "Affected individuals show a reduction in the isoeclectric focusing main protein band, corresponding to transferrin containing four sialic acid residues and increased amounts of disialo- and trisialo-transferrin that indicate altered N glycosylation over the normal range."
+        },
+        {
+          "src": "S2",
+          "quote": "Biochemical analysis is good for identification of ARCL2A patients but it cannot be used for identification of ARCL2B and GO cases."
+        }
+      ]
+    },
+    {
+      "text": "Neurological findings are common and include developmental delay, intellectual disability, hypotonia, microcephaly, seizures, and a cobble-like dysgenesis of the brain seen on MRI. Eye abnormalities such as myopia and strabismus may also be present. Facial features often include frontal bossing, downslanting palpebral fissures, and a long philtrum.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Neurological findings typically observed include developmental delay, intellectual disability, hypotonia, microcephaly, hearing loss, seizures, and a cobble-like dysgenesis demonstrated by MRI of the brain."
+        },
+        {
+          "src": "S2",
+          "quote": "Eye abnormalities, such as myopia and strabismus, may also be present."
+        },
+        {
+          "src": "S2",
+          "quote": "Facial dysmorphic features include frontal bossing, reverse V eyebrows, downslanting palpebral fissures, a long philtrum, and sagging cheeks with anteverted nares."
+        }
+      ]
+    },
+    {
+      "text": "The clinical presentation of ARCL2A can vary in severity. Some individuals may have a less severe phenotype dominated by skin involvement, while others have significant neurological and facial abnormalities. Age at diagnosis can influence which features are more prominent, with earlier diagnosis often associated with more facial dysmorphism and intellectual disability.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The associated clinical spectrum subsequently expanded to a less severe phenotype dominated by cutaneous involvement."
+        },
+        {
+          "src": "S4",
+          "quote": "Age at ascertainment appeared as the unique phenotypic discriminator with earlier age more commonly associated with facial dysmorphism (p .02), high/cleft palate (p .005), intellectual disability/global developmental delay (p .013), and seizures (p .024)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "value": "Neonatal"
+    },
+    {
+      "text": "Key biochemical marker",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The characteristic features for ARCL2A are abnormal isoelectric focusing and facial features, including downslanting palpebral fissures and a long philtrum."
+        },
+        {
+          "src": "S2",
+          "quote": "Affected individuals show a reduction in the isoeclectric focusing main protein band, corresponding to transferrin containing four sialic acid residues and increased amounts of disialo- and trisialo-transferrin that indicate altered N glycosylation over the normal range."
+        }
+      ],
+      "value": "Abnormal transferrin isoelectric focusing"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child inherits two copies of a faulty ATP6V0A2 gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "Type II is divided into type IIA (ARCL2A, OMIM#219200) and IIB (ARCL2B, OMIM#612940) caused by abnormal ATP6V0A2 and PYCR1 genes, respectively"
+        }
+      ]
+    },
+    {
+      "text": "The faulty gene leads to a problem with how proteins are modified with sugar chains (glycosylation). The skin often shows abnormal elastic fibers.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Biochemical analysis revealed that these patients have a combined defect of N- and O-glycosylation of serum proteins."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal cutaneous elastic fiber morphology: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "This causes the skin to become loose, wrinkled, and inelastic, giving it a sagging appearance.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cutis laxa is a heterogeneous condition characterized by redundant, sagging, inelastic, and wrinkled skin."
+        }
+      ]
+    },
+    {
+      "text": "The same genetic problem also affects the brain and other organs, leading to developmental delays, intellectual disability, and other neurological issues.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Neurological findings typically observed include developmental delay, intellectual disability, hypotonia, microcephaly, hearing loss, seizures, and a cobble-like dysgenesis demonstrated by MRI of the brain."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, a baby may have loose skin and a large, open soft spot on the head (fontanel).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Persistent open anterior fontanelle: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "ARCL2A is characterized by generalized cutis laxa, persistent open fontanel, oxycephaly, and hyperextensible joints, with varying neurological, facial, and congenital abnormalities."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin is loose, wrinkled, and inelastic. It may look sagging.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cutis laxa is a heterogeneous condition characterized by redundant, sagging, inelastic, and wrinkled skin."
+        },
+        {
+          "src": "S1",
+          "quote": "Excessive wrinkled skin: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Intellectual disability, developmental delay, seizures, and low muscle tone are common. Brain scans may show a cobblestone-like pattern.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Neurological findings typically observed include developmental delay, intellectual disability, hypotonia, microcephaly, hearing loss, seizures, and a cobble-like dysgenesis demonstrated by MRI of the brain."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "High myopia (nearsightedness) and strabismus (crossed eyes) are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "High myopia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Strabismus: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Joints may be very flexible (hypermobility). There can also be issues with the skull, such as a persistent open fontanel and delayed closure of the skull bones.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Joint hypermobility: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed cranial suture closure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Persistent open anterior fontanelle: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Joints and bones",
+      "name": "Joints and bones"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "It can be difficult to diagnose ARCL2A based on appearance alone because it looks very similar to other conditions like ARCL2B and geroderma osteodysplastica.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Three of the autosomal recessive cutis laxa syndromes, namely cutis laxa IIA (ARCL2A), cutis laxa IIB (ARCL2B), and geroderma osteodysplastica (GO), have very similar clinical features, complicating accurate diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "ARCL2A can be mistaken for ARCL2B or geroderma osteodysplastica (GO). ARCL2A is distinguished by abnormal isoelectric focusing and specific facial features like downslanting eyes and a long philtrum. ARCL2B often has severe wrinkling on the hands and feet and a thin, triangular face. GO usually has normal intelligence and bone thinning that can lead to fractures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The characteristic features for ARCL2A are abnormal isoelectric focusing and facial features, including downslanting palpebral fissures and a long philtrum."
+        },
+        {
+          "src": "S2",
+          "quote": "Rather, the clinical phenotype of ARCL2B includes severe wrinkling of the dorsum of the hands and feet, wormian bones, athetoid movements, lipodystrophy, cataract and corneal clouding, a thin triangular face, and a pinched nose."
+        },
+        {
+          "src": "S2",
+          "quote": "Normal cognition and osteopenia leading to pathological fractures, maxillary hypoplasia, and oblique furrowing from the outer canthus to the lateral border of the supraorbital ridge are discriminative features for GO."
+        }
+      ],
+      "name": "ARCL2B and Geroderma Osteodysplastica"
+    }
+  ],
+  "treatments": [],
+  "family": [],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "What does the genetic test for ATP6V0A2 involve?",
+        "How will we know if the diagnosis is correct?"
+      ]
+    },
+    {
+      "when": "For daily care",
+      "qs": [
+        "What kind of therapy or support will my child need for their development?",
+        "How often should we see an eye doctor?",
+        "What should we watch for at home?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Can my other children be tested?",
+        "What are the chances of this happening again in our family?",
+        "Who can we talk to for support?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully known why some people with ARCL2A have a milder form of the condition, affecting mostly the skin, while others have more severe neurological problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The associated clinical spectrum subsequently expanded to a less severe phenotype dominated by cutaneous involvement."
+        },
+        {
+          "src": "S4",
+          "quote": "No specific genotype-phenotype correlations were identified."
+        }
+      ]
+    }
+  ]
+}

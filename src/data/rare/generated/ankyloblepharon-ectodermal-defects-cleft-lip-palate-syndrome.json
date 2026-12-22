@@ -1,0 +1,490 @@
+{
+  "orpha": "1071",
+  "slug": "ankyloblepharon-ectodermal-defects-cleft-lip-palate-syndrome",
+  "name": "Ankyloblepharon-ectodermal defects-cleft lip/palate syndrome",
+  "synonyms": [
+    "AEC syndrome",
+    "Hay-Wells syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1071",
+      "url": "https://www.orpha.net/en/disease/detail/1071",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Thomas 2026: Management of Severe Maxillary Atrophy in a Patient With Hay-Wells Syndrome",
+      "url": "https://doi.org/10.1097/scs.0000000000012027",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Khalfi 2016: [Hay-Wells syndrome: A case report]",
+      "url": "https://doi.org/10.1016/j.arcped.2015.11.016",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Rinne 2009: Spectrum of p63 mutations in a selected patient cohort affected with ankyloblepharon-ectodermal defects-cleft lip/palate syndrome (AEC)",
+      "url": "https://doi.org/10.1002/ajmg.a.32793",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Sutton 2009: Craniofacial and anthropometric phenotype in ankyloblepharon-ectodermal defects-cleft lip/palate syndrome (Hay-Wells syndrome) in a cohort of 17 patients",
+      "url": "https://doi.org/10.1002/ajmg.a.32791",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Lane 2009: Psychosocial functioning and quality of life in children and families affected by AEC syndrome",
+      "url": "https://doi.org/10.1002/ajmg.a.32835",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "AEC syndrome is a rare genetic condition that affects the development of the skin, hair, nails, and teeth. It can also cause cleft lip or palate and other facial differences. It is present from birth and is inherited in an autosomal dominant pattern.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Ankyloblepharon-ectodermal defects-cleft lip/palate (AEC) syndrome, also known as Hay-Wells syndrome, is a rare genetic condition that results in abnormalities of the skin, hair, nails, and teeth and requires frequent self-management and medical care."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Neonatal."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "AEC syndrome is a rare systemic disorder that affects the development of ectodermal tissues. It is caused by heterozygous mutations in the p63 gene, specifically in the 3' end of the gene. The condition is characterized by a wide range of clinical features, including ectodermal dysplasia, orofacial clefting, and limb malformations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ankyloblepharon-ectodermal defects-cleft lip/palate syndrome (AEC), also known as Hay-Wells syndrome, is a rare systemic disorder that affects the development of derivatives of ectodermal tissues, which in some cases results in the development of severe maxillary atrophy."
+        },
+        {
+          "src": "S4",
+          "quote": "Heterozygous mutations in the p63 gene underlie a group of at least seven allelic syndromes, including ankyloblepharon-ectodermal defects-cleft lip/palate syndrome (AEC) and Rapp Hodgkin syndrome (RHS), which involves varying degrees of ectodermal dysplasia, orofacial clefting and limb malformations."
+        },
+        {
+          "src": "S4",
+          "quote": "Mutations in the AEC and Rapp Hodgkin syndromes cluster in the 3' end of the p63 gene."
+        }
+      ]
+    },
+    {
+      "text": "The clinical presentation of AEC syndrome is highly variable. A study of 17 patients identified new features such as short stature and poor weight gain, while preserving head circumference. Other frequent features include trismus and hypospadias in males. The condition is considered a clinical continuum with Rapp-Hodgkin syndrome rather than a distinct disorder.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We have evaluated 17 patients with AEC syndrome using a systematic clinical approach. In our study, we have identified new features and others that were thought to occur only rarely. These include short stature and poor weight gain with preservation of head circumference in nearly all subjects, trismus in 35% and hypospadias in 78% of males."
+        },
+        {
+          "src": "S5",
+          "quote": "While AEC and Rapp-Hodgkin had been thought to be clinically distinct entities, the elucidation of their molecular etiology confirmed that they are a clinical continuum as opposed to distinct disorders."
+        }
+      ]
+    },
+    {
+      "text": "Management of AEC syndrome often requires frequent self-management and medical care. This can include surgical repair of cleft palate. The condition can have a significant impact on the quality of life of children and their families, with some reporting reduced quality of life and negative impacts on functioning.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Ankyloblepharon-ectodermal defects-cleft lip/palate (AEC) syndrome, also known as Hay-Wells syndrome, is a rare genetic condition that results in abnormalities of the skin, hair, nails, and teeth and requires frequent self-management and medical care."
+        },
+        {
+          "src": "S3",
+          "quote": "The patient had a cleft palate, which is considered one of cardinal signs of this syndrome. She underwent Veau-Wardill-Kilner palatoplasty with satisfactory results."
+        },
+        {
+          "src": "S6",
+          "quote": "Overall, results reflected a range of functioning across children and families, with some families reporting few ill effects of the condition and others describing reduced quality of life and negative impact on child and family."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Heterozygous mutations in the p63 gene underlie a group of at least seven allelic syndromes, including ankyloblepharon-ectodermal defects-cleft lip/palate syndrome (AEC) and Rapp Hodgkin syndrome (RHS), which involves varying degrees of ectodermal dysplasia, orofacial clefting and limb malformations."
+        }
+      ],
+      "value": "p63 gene mutation"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "value": "Neonatal"
+    },
+    {
+      "text": "Clinical variability",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In addition, we describe the frequency of phenotypic features and demonstrate the extreme clinical variability in the largest cohort of AEC individuals reported in the literature thus far."
+        }
+      ],
+      "value": "Extreme clinical variability"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the p63 gene occurs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Heterozygous mutations in the p63 gene underlie a group of at least seven allelic syndromes, including ankyloblepharon-ectodermal defects-cleft lip/palate syndrome (AEC) and Rapp Hodgkin syndrome (RHS), which involves varying degrees of ectodermal dysplasia, orofacial clefting and limb malformations."
+        }
+      ]
+    },
+    {
+      "text": "This mutation affects the development of ectodermal tissues.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ankyloblepharon-ectodermal defects-cleft lip/palate syndrome (AEC), also known as Hay-Wells syndrome, is a rare systemic disorder that affects the development of derivatives of ectodermal tissues, which in some cases results in the development of severe maxillary atrophy."
+        }
+      ]
+    },
+    {
+      "text": "This leads to abnormalities in the skin, hair, nails, and teeth.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Ankyloblepharon-ectodermal defects-cleft lip/palate (AEC) syndrome, also known as Hay-Wells syndrome, is a rare genetic condition that results in abnormalities of the skin, hair, nails, and teeth and requires frequent self-management and medical care."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Neonatal: The condition is present from birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Birth"
+    },
+    {
+      "text": "Failure to thrive can occur in infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Failure to thrive in infancy: Frequent (79-30%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Delayed speech and language development can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Frequent (79-30%)."
+        }
+      ],
+      "age": "",
+      "title": ""
+    }
+  ],
+  "body": [
+    {
+      "text": "Thin skin, erythroderma, hypopigmented skin patches, scarring, and skin erosion are very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Thin skin: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Erythroderma: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypopigmented skin patches: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scarring: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Skin erosion: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Sparse hair, brittle hair, and generalized hypotrichosis are very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sparse hair: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Brittle hair: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Generalized hypotrichosis: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Hair",
+      "name": "Hair"
+    },
+    {
+      "text": "Nail dystrophy and hyperconvex nail are very frequent. Anonychia is frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Nail dystrophy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hyperconvex nail: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anonychia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Nails",
+      "name": "Nails"
+    },
+    {
+      "text": "Hypodontia and widely spaced teeth are very frequent. Localized hypoplasia of dental enamel is frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypodontia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Widely spaced teeth: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Localized hypoplasia of dental enamel: Frequent (79-30%)."
+        }
+      ],
+      "part": "Teeth",
+      "name": "Teeth"
+    },
+    {
+      "text": "Cleft lip and cleft palate are frequent. Hypoplasia of the maxilla is very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cleft lip: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cleft palate: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoplasia of the maxilla: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "Sparse eyelashes and absent lacrimal punctum are very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sparse eyelashes: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Absent lacrimal punctum: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Conductive hearing impairment is very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Conductive hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "2-3 toe cutaneous syndactyly and hammertoe are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "2-3 toe cutaneous syndactyly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hammertoe: Frequent (79-30%)."
+        }
+      ],
+      "part": "Limbs",
+      "name": "Limbs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is confirmed by molecular analysis of the p63 gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Molecular analysis confirmed diagnosis."
+        },
+        {
+          "src": "S4",
+          "quote": "Twenty-one of the 24 participants from 12 families were found to have mutations in the p63 gene."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "AEC syndrome can be mistaken for Rapp-Hodgkin syndrome, but they are now considered a clinical continuum rather than distinct disorders.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "While AEC and Rapp-Hodgkin had been thought to be clinically distinct entities, the elucidation of their molecular etiology confirmed that they are a clinical continuum as opposed to distinct disorders."
+        }
+      ],
+      "name": "Rapp-Hodgkin syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Veau-Wardill-Kilner palatoplasty is a surgical procedure used to repair cleft palate.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The patient had a cleft palate, which is considered one of cardinal signs of this syndrome. She underwent Veau-Wardill-Kilner palatoplasty with satisfactory results."
+        }
+      ],
+      "name": "Veau-Wardill-Kilner palatoplasty",
+      "use": "Cleft palate repair",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "This is a short report about one person with AEC and a badly shrunken upper jaw. A custom-made implant was placed under the gum to help with teeth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This brief clinical report illustrates the use of a patient-specific subperiosteal implant to perform dental rehabilitation in a patient with AEC."
+        }
+      ],
+      "name": "Patient-specific subperiosteal implant",
+      "use": "Dental rehabilitation",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "AEC syndrome is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "Inheritance"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition requires frequent self-management and medical care.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Ankyloblepharon-ectodermal defects-cleft lip/palate (AEC) syndrome, also known as Hay-Wells syndrome, is a rare genetic condition that results in abnormalities of the skin, hair, nails, and teeth and requires frequent self-management and medical care."
+        }
+      ],
+      "title": "Self-management"
+    },
+    {
+      "text": "The condition can have a significant impact on the quality of life of children and their families.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Overall, results reflected a range of functioning across children and families, with some families reporting few ill effects of the condition and others describing reduced quality of life and negative impact on child and family."
+        }
+      ],
+      "title": "Quality of life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis?",
+        "What are the specific features of AEC syndrome in my child?",
+        "How will the diagnosis affect future medical care?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the treatment options for my child's specific symptoms?",
+        "What are the risks and benefits of the recommended treatments?",
+        "How will the treatments affect my child's daily life?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of my other children having AEC syndrome?",
+        "What genetic counseling is available for our family?",
+        "How can we support my child's emotional and social development?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not yet know how changes in the SAM and TI parts of the protein affect the body. More research is needed to learn how these changes cause the disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The effects of the mutations in the SAM and TI domains are poorly understood and functional studies are required to understand the pathological mechanisms."
+        }
+      ]
+    }
+  ]
+}

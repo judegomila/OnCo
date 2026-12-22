@@ -1,0 +1,486 @@
+{
+  "orpha": "1369",
+  "slug": "congenital-cataract-hypertrophic-cardiomyopathy-mitochondrial-myopathy-syndrome",
+  "name": "Congenital cataract-hypertrophic cardiomyopathy-mitochondrial myopathy syndrome",
+  "synonyms": [
+    "Sengers syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1369",
+      "url": "https://www.orpha.net/en/disease/detail/1369",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Perelló 2026: Anaesthethic management on a pediatric patient with Sengers syndrome. Case report",
+      "url": "https://doi.org/10.1016/j.redare.2026.502024",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Wu 2023: Sengers syndrome and AGK-related disorders - Minireview of phenotypic variability and clinical outcomes in molecularly confirmed cases",
+      "url": "https://doi.org/10.1016/j.ymgme.2023.107626",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Shalata 2025: Sengers syndrome caused by biallelic TIMM29 variants and RNAi silencing in Drosophila orthologue recapitulates the human phenotype",
+      "url": "https://doi.org/10.1186/s40246-025-00723-y",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Sengers syndrome is a rare inherited mitochondrial condition that affects the eyes, heart and muscles. It usually starts in infancy, with no formalised treatment yet.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Sengers Syndrome is an autosomal recessive mitochondrial myopathy caused by mutations of the acylglycerol kinase gene, which leads to an abnormal musculoskeletal and myocardial lipid and glycogen accumulation. It is characterized by congenital cataracts, hypertrophic cardiomyopathy, skeletal myopathy and lactic acidosis (especially under stress condition)."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy, Neonatal."
+      },
+      {
+        "src": "S2",
+        "quote": "Currently there is no treatment or management formalised for this disease, meaning it is a challenge in clinical practice."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Sengers syndrome is a rare inherited mitochondrial disease. It was first described by three main signs: a thickened heart muscle, cataracts, and high lactate in the blood. Some people also have weak muscles. Cases are caused by two faulty copies of the AGK gene, which makes the acylglycerol kinase enzyme. A second gene, TIMM29, has also been found as a novel cause.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Sengers syndrome (OMIM# 212350) is a rare autosomal recessive mitochondrial disease caused by biallelic pathogenic variants in the AGK gene, which encodes the acylglycerol kinase enzyme. The syndrome was originally defined as a \"triad\" of hypertrophic cardiomyopathy, cataracts, and lactic acidosis, with or without skeletal myopathy."
+        },
+        {
+          "src": "S5",
+          "quote": "We herein report a pathogenic variant in TIMM29 gene, encoding Tim29 protein, as a novel cause of S.S."
+        }
+      ]
+    },
+    {
+      "text": "The disease can look very different in each person. A severe form can cause death before the third birthday in about 86% of cases. A milder form allows people to live into adulthood. Some people have only cataracts present at birth. A review of AGK cases confirmed by genetic testing found cataracts in 98%, heart muscle thickening in 88%, high blood lactate in 88%, and weak muscles in 74%.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The clinical course of the disease can vary widely, ranging from a severe fatal form- leading to death within the third year of age in around 86% of cases- to a more benign form that allows survival into adulthood. There is also an isolated form of congenital cataract."
+        },
+        {
+          "src": "S3",
+          "quote": "Our analysis demonstrates the variable expressivity and penetrance of the central features of Sengers syndrome, as follows: cataracts (98%), cardiomyopathy (88%), lactic acidosis (adjusted 88%), and skeletal myopathy (adjusted 74%) (Table 1)."
+        }
+      ]
+    },
+    {
+      "text": "The AGK and Tim29 proteins are both components of the TIM22 complex, which imports carrier proteins into the inner mitochondrial membrane. In the TIMM29 cohort, markedly elevated serum creatine phosphokinase (hyperCKemia) was a constant finding, which has not been reported in AGK cases except for one recently reported patient.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Notably, AGK and Tim29 proteins are components of the TIM22 complex, which is responsible for importing carrier proteins into the inner mitochondrial membrane."
+        },
+        {
+          "src": "S5",
+          "quote": "The most striking biochemical difference between S.S- TIMM29 and S.S- AGK patients was the constant finding of elevated levels of serum creatine phosphokinase (CK) (HyperCPkemia) in S.S- TIMM29 , which could progress to rhabdomyolysis (Table ). HyperCPKemia has not been reported in S.S- AGK patients, except for one recently reported S.S- AGK patient."
+        }
+      ]
+    },
+    {
+      "text": "The type of genetic change can affect the outlook. People with two copies of a nonsense change in AGK are more likely to die in infancy and die at a younger age. Where the change sits in the AGK protein was not linked to death in infancy. There is a borderline link between not having high blood lactate and living longer.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Our findings reveal that patients carrying homozygous nonsense variants have a higher incidence of infant mortality and a lower median age of death (p = 0.005 and p = 0.02, Table 2a). However, the location of pathogenic variants within the AGK domains was not significantly associated with infantile death (p = 0.62, Table 2b). Additionally, we observe a borderline association between the absence of lactic acidosis and longer survival (p = 0.053, Table 2c)."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no formalised treatment or management for Sengers syndrome. Anaesthetic management is a challenge, with one of the first known cases undergoing general anaesthesia reported in the literature. Brain MRI and magnetic resonance spectroscopy should be added routinely to the study of patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Currently there is no treatment or management formalised for this disease, meaning it is a challenge in clinical practice. We introduce a case of perioperative anaesthetic management on a patient with Sengers Syndrome, considering its interest as it is one of the first known cases undergoing general anaesthesia."
+        },
+        {
+          "src": "S5",
+          "quote": "In order to substantiate this possibility, brain MRI and MRS should be added routinely to the study of S.S patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SLC25A4, AGK, TKFC."
+        }
+      ],
+      "value": "SLC25A4, AGK, TKFC"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or neonatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child inherits two faulty copies of a gene (AGK or TIMM29), one from each parent. This means the protein that helps move other proteins into the mitochondria (the cell's energy factory) does not work properly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Sengers syndrome (OMIM# 212350) is a rare autosomal recessive mitochondrial disease caused by biallelic pathogenic variants in the AGK gene, which encodes the acylglycerol kinase enzyme."
+        },
+        {
+          "src": "S5",
+          "quote": "Notably, AGK and Tim29 proteins are components of the TIM22 complex, which is responsible for importing carrier proteins into the inner mitochondrial membrane."
+        }
+      ]
+    },
+    {
+      "text": "The body builds up lactic acid, especially under stress. The condition is also characterized by cataracts, thickened heart muscle, and weak muscles.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is characterized by congenital cataracts, hypertrophic cardiomyopathy, skeletal myopathy and lactic acidosis (especially under stress condition)."
+        }
+      ]
+    },
+    {
+      "text": "The heart muscle thickens (hypertrophic cardiomyopathy), the eye lenses become cloudy (cataracts), and the muscles become weak (myopathy). These features can appear in infancy or even at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S5",
+          "quote": "Hypertrophic cardiomyopathy was diagnosed in 14 individuals among the studied group. Out of these14 individuals, 2 were diagnosed with hypertrophic cardiomyopathy during the first week of their life, while the remaining 12 were diagnosed with hypertrophic cardiomyopathy between the ages of 2–12 months."
+        },
+        {
+          "src": "S5",
+          "quote": "10 participants displayed cataract. Among these 10, two were diagnosed with cataract at birth, while cataract was diagnosed in the remaining 8 before they reached the age of three months."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Neonatal period: Some babies are born with cataracts or develop them before three months. Cardiomyopathy can be diagnosed in the first week of life. Severe cases may present with apnoea and cardiac arrest in the first days.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "10 participants displayed cataract. Among these 10, two were diagnosed with cataract at birth, while cataract was diagnosed in the remaining 8 before they reached the age of three months."
+        },
+        {
+          "src": "S5",
+          "quote": "Hypertrophic cardiomyopathy was diagnosed in 14 individuals among the studied group. Out of these14 individuals, 2 were diagnosed with hypertrophic cardiomyopathy during the first week of their life"
+        },
+        {
+          "src": "S5",
+          "quote": "Age 2 h: apneic spells& cardiac arrest"
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn"
+    },
+    {
+      "text": "In milder forms, children may survive into adulthood. Long-term follow-up of people with AGK changes found developmental challenges such as intellectual disability, delayed movement and speech, and delayed or absent language. Cataract surgery may be needed.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "to a more benign form that allows survival into adulthood."
+        },
+        {
+          "src": "S5",
+          "quote": "Long-term follow-up of the S.S- AGK participants revealed several developmental challenges, such as intellectual disability, psychomotor delay and language acquisition delay or absence."
+        },
+        {
+          "src": "S2",
+          "quote": "Therefore, cataract surgery might be indicated."
+        }
+      ],
+      "age": "Childhood and beyond",
+      "title": "Childhood and beyond"
+    }
+  ],
+  "body": [
+    {
+      "text": "Cloudy lenses are very common. In 98% of cases where genetic testing confirmed the AGK gene, they were present. Other eye problems can include squint, involuntary eye movements, short-sightedness, glaucoma, corneal dystrophy, and an abnormal electroretinogram.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Our analysis demonstrates the variable expressivity and penetrance of the central features of Sengers syndrome, as follows: cataracts (98%), cardiomyopathy (88%), lactic acidosis (adjusted 88%), and skeletal myopathy (adjusted 74%) (Table 1)."
+        },
+        {
+          "src": "S1",
+          "quote": "Strabismus: Very frequent (99-80%). Glaucoma: Occasional (29-5%). Abnormal electroretinogram: Occasional (29-5%). Cataract: Very frequent (99-80%). Myopia: Frequent (79-30%). Nystagmus: Very frequent (99-80%). Corneal dystrophy: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Thickened heart muscle is very common. It was present in 88% of cases where genetic testing confirmed the AGK gene. Heart rhythm problems and sudden death have also been reported.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Our analysis demonstrates the variable expressivity and penetrance of the central features of Sengers syndrome, as follows: cataracts (98%), cardiomyopathy (88%), lactic acidosis (adjusted 88%), and skeletal myopathy (adjusted 74%) (Table 1)."
+        },
+        {
+          "src": "S5",
+          "quote": "Cardiac arrythmia: One S.S- TIMM29 participant (VII-11) died at home suddenly. We assume that cardiac arrythmia was the cause of his \"sudden death\" although he did not display cardiomyopathy."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Weak muscles occur in 74% of AGK cases confirmed by genetic testing. Low muscle tone that gets worse over time is common. In the group with TIMM29 changes, very high creatine kinase in the blood was always found. This could lead to muscle breakdown.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "skeletal myopathy (adjusted 74%)"
+        },
+        {
+          "src": "S5",
+          "quote": "16 out of the 17 studied participants displayed progressive hypotonia"
+        },
+        {
+          "src": "S5",
+          "quote": "The most striking biochemical difference between S.S- TIMM29 and S.S- AGK patients was the constant finding of elevated levels of serum creatine phosphokinase (CK) (HyperCPkemia) in S.S- TIMM29 , which could progress to rhabdomyolysis (Table )."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "Both types of Sengers syndrome can be described as mitochondrial diseases affecting the brain, heart and muscles. Brain scans in AGK cases show underdevelopment of the brainstem and the lower part of the cerebellum, poor myelination of the brain, and strokes in the brainstem and cortex. High lactate in the spinal fluid suggests the central nervous system is involved.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The developmental delay, neuroradiological findings and elevated CSF lactate in the S.S participants suggest that both S.S types can be described as mitochondrial Encephalo-Cardio-Myopathies."
+        },
+        {
+          "src": "S5",
+          "quote": "The most common neuroradiological manifestations in the S.S- AGK participants include hypoplasia of the brainstem and inferior cerebellar vermis, impaired myelination of the cerebral hemispheres, and brainstem, and cortical infarctions."
+        },
+        {
+          "src": "S5",
+          "quote": "Lactate level was elevated in the cerebrospinal fluid (CSF) of two out of three participants (VI-10 and VII-5) who underwent lumbar puncture, which is suggestive of the involvement of the central nervous system (CNS)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Brain MRI and magnetic resonance spectroscopy (MRS) should be added routinely to the study of patients with Sengers syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In order to substantiate this possibility, brain MRI and MRS should be added routinely to the study of S.S patients."
+        }
+      ],
+      "organ": "Brain",
+      "test": "Brain MRI and MRS",
+      "who": "All patients",
+      "start": "At diagnosis",
+      "repeat": "Routinely"
+    }
+  ],
+  "diagnosis": [],
+  "alike": [
+    {
+      "text": "Sengers syndrome can be mistaken for other mitochondrial disorders, as the abnormal mitochondria seen under a microscope are not unique to Sengers syndrome and have been found in other mitochondrial disorders. It can also be confused with isolated cataracts, as two faulty copies of the AGK gene have been found in a family with cataracts alone.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Such mitochondrial ultrastructural changes are not pathognomonic for S.S- AGK nor for S.S- TIMM29 since it has been found in other mitochondrial disorders."
+        },
+        {
+          "src": "S3",
+          "quote": "Further, biallelic AGK pathogenic variants have also been identified in a familial case of non-syndromic isolated cataract (OMIM# 614691), expanding our understanding of the gene's influence beyond the originally defined syndrome."
+        }
+      ],
+      "name": "Other mitochondrial disorders"
+    },
+    {
+      "text": "Isolated cataracts: Two faulty copies of the AGK gene have been found in a family with cataracts alone. This expands the understanding of the gene's influence beyond the originally defined syndrome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Further, biallelic AGK pathogenic variants have also been identified in a familial case of non-syndromic isolated cataract (OMIM# 614691), expanding our understanding of the gene's influence beyond the originally defined syndrome."
+        }
+      ],
+      "name": "Isolated cataract"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Cataract surgery may be indicated. However, anaesthetic management is a challenge, and one of the first known cases undergoing general anaesthesia has been reported. There is a risk of cardiorespiratory failure under stress, including surgery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Therefore, cataract surgery might be indicated. Currently there is no treatment or management formalised for this disease, meaning it is a challenge in clinical practice. We introduce a case of perioperative anaesthetic management on a patient with Sengers Syndrome, considering its interest as it is one of the first known cases undergoing general anaesthesia."
+        },
+        {
+          "src": "S5",
+          "quote": "A few hours following cataract operation, she developed cardiorespiratory failure necessitating mechanical ventilation. Only then, CM was diagnosed. She died 2 days later with severe metabolic and lactic acidosis"
+        }
+      ],
+      "name": "Cataract surgery",
+      "use": "To improve vision",
+      "watch": "Risk of cardiorespiratory failure under anaesthesia",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Long-term follow-up of people with Sengers syndrome caused by AGK changes showed developmental problems. These included intellectual disability, delayed movement and coordination, and delayed or absent speech.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Long-term follow-up of the S.S- AGK participants revealed several developmental challenges, such as intellectual disability, psychomotor delay and language acquisition delay or absence."
+        }
+      ],
+      "title": "Development"
+    },
+    {
+      "text": "Cataracts are very common. Cataract surgery may be needed. Other eye problems such as strabismus, nystagmus and myopia are also frequent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Therefore, cataract surgery might be indicated."
+        },
+        {
+          "src": "S1",
+          "quote": "Strabismus: Very frequent (99-80%). Glaucoma: Occasional (29-5%). Abnormal electroretinogram: Occasional (29-5%). Cataract: Very frequent (99-80%). Myopia: Frequent (79-30%). Nystagmus: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Vision"
+    },
+    {
+      "text": "In the TIMM29 cohort, motor developmental delay and muscle weakness were attributed to the progressive mitochondrial myopathy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "On follow-up, most of the participants had motor developmental delay and muscle weakness to various extents attributed to the progressive mitochondrial myopathy."
+        }
+      ],
+      "title": "Physical activity"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Which genes cause Sengers syndrome?",
+      "a": {
+        "text": "Cases are caused by two faulty copies of the AGK gene. A review of cases confirmed by genetic testing focused on AGK changes.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Sengers syndrome (OMIM# 212350) is a rare autosomal recessive mitochondrial disease caused by biallelic pathogenic variants in the AGK gene, which encodes the acylglycerol kinase enzyme."
+          }
+        ]
+      },
+      "b": {
+        "text": "A second gene, TIMM29, has been found as a new cause of Sengers syndrome. In the group with TIMM29 changes, blood tests always showed high creatine kinase. This was not seen in AGK cases, except for one recently reported patient.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "We herein report a pathogenic variant in TIMM29 gene, encoding Tim29 protein, as a novel cause of S.S."
+          },
+          {
+            "src": "S5",
+            "quote": "The most striking biochemical difference between S.S- TIMM29 and S.S- AGK patients was the constant finding of elevated levels of serum creatine phosphokinase (CK) (HyperCPkemia) in S.S- TIMM29 , which could progress to rhabdomyolysis (Table ). HyperCPKemia has not been reported in S.S- AGK patients, except for one recently reported S.S- AGK patient."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific gene variant has been found, and what does it mean for my child's prognosis?",
+        "What is the plan for monitoring my child's heart, and how often will we need echocardiograms?",
+        "What signs should we watch for at home that would mean we need to seek urgent help?"
+      ]
+    },
+    {
+      "when": "For daily care",
+      "qs": [
+        "What can we do to support my child's vision, and when would cataract surgery be considered?",
+        "How should we manage my child's energy levels and avoid stress that could raise lactic acid?",
+        "What support is available for developmental delay, and who should we contact for therapy?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Can our siblings and extended family be tested for carrier status?",
+        "What are the chances of this happening again in a future pregnancy?",
+        "Is there a specialist centre or support group you can recommend for families with Sengers syndrome?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact molecular mechanism behind these differences is not yet known. It is still unclear whether the difference in how often pyruvate dehydrogenase complex deficiency occurs in the two types of Sengers syndrome reveals a specific, not yet defined function where Tim29 differs from AGK.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The precise molecular pathomechanism underlying these differences is yet to be elucidated."
+        },
+        {
+          "src": "S5",
+          "quote": "We still do not know if the difference in the frequency of PDHc deficiency in the two S.S types uncovers a specific, not yet defined function , whereby Tim29 differs from AGK."
+        }
+      ]
+    },
+    {
+      "text": "The role of Tim29 deficiency in causing rhabdomyolysis is not yet known. It is also unclear how much the biochemical differences between the two types of Sengers syndrome reveal new specific functions of Tim29.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Thus, the role of Tim29 deficiency in the causation of rhabdomyolysis remains to be elucidated."
+        },
+        {
+          "src": "S5",
+          "quote": "It also remains unclear the extent to which the biochemical differences between S.S- TIMM29 and S.S- AGK individuals uncover novel specific functions of Tim29."
+        }
+      ]
+    }
+  ]
+}

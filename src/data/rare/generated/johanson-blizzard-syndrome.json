@@ -1,0 +1,555 @@
+{
+  "orpha": "2315",
+  "slug": "johanson-blizzard-syndrome",
+  "name": "Johanson-Blizzard syndrome",
+  "synonyms": [
+    "JBS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2315",
+      "url": "https://www.orpha.net/en/disease/detail/2315",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Santhosh 2013: Johanson-Blizzard syndrome: dental findings and management",
+      "url": "https://doi.org/10.5005/jp-journals-10024-1359",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Corona-Rivera 2016: Oblique facial clefts in Johanson-Blizzard syndrome",
+      "url": "https://doi.org/10.1002/ajmg.a.37630",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Li 2025: Glutamate metabolism disruption in Johanson-Blizzard syndrome: Insights from <i>C. elegans ubr-1</i> model",
+      "url": "https://doi.org/10.1007/s12038-024-00489-w",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Schoner 2012: Recurrent Johanson-Blizzard syndrome in a triplet pregnancy complicated by urethral obstruction sequence: a clinical, molecular, and immunohistochemical approach",
+      "url": "https://doi.org/10.2350/11-04-1020-oa.1",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Johanson-Blizzard syndrome is a rare inherited condition that affects the nose and teeth. It is passed from parents in an autosomal recessive way.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S2",
+        "quote": "JBS is an extremely rare inherited disorder characterized by unusually small nose that appears 'beak shaped' due to the absence (aplasia) or underdevelopment (hypoplasia) of the nostrils (nasal alae), abnormally small, malformed primary (deciduous) teeth and misshapen or absent secondary (permanent) teeth, hearing disorder, hypothyroidism, dwarfism, malabsorption and mental retardation."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Johanson-Blizzard syndrome (JBS) is a rare autosomal recessive disorder caused by mutations in the UBR1 gene. It is characterized by a distinctive facial appearance, including underdeveloped nostrils, and a range of other health issues such as pancreatic insufficiency, dental abnormalities, and hearing loss.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Abnormal hair pattern: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the vagina: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Lacrimation abnormality: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Oligodontia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed eruption of teeth: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microdontia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Absent lacrimal punctum: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anteriorly placed anus: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anemia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anal atresia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed skeletal maturation: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoproteinemia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the female genitalia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypospadias: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hydronephrosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Diabetes mellitus: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Edema: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Death in infancy: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dextrocardia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal cardiac septum morphology: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the nares: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoplasia of penis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal cardiovascular system morphology: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the dentition: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Underdeveloped nasal alae: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Failure to thrive: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intrauterine growth retardation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Alopecia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the pancreas: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Exocrine pancreatic insufficiency: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Malabsorption: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short nose: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Johanson-Blizzard syndrome (JBS) is considered as an infrequent, but clinically easily recognizable autosomal recessive entity by the pathognomonic combination of congenital exocrine pancreatic insufficiency and hypoplastic alae nasi, in addition to other distinctive findings such as scalp defects, hypothyroidism, and rectourogenital malformations."
+        },
+        {
+          "src": "S5",
+          "quote": "JBS maps to chromosome 15q15-q21.1 and is associated with mutations in the UBR1 gene."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often recognizable at birth or in early infancy. Key features include a short nose with underdeveloped nostrils, which can give a 'beak-shaped' appearance, and significant dental problems such as missing or malformed teeth. Many people with JBS also have difficulty absorbing nutrients due to pancreatic issues.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        },
+        {
+          "src": "S2",
+          "quote": "JBS is an extremely rare inherited disorder characterized by unusually small nose that appears 'beak shaped' due to the absence (aplasia) or underdevelopment (hypoplasia) of the nostrils (nasal alae), abnormally small, malformed primary (deciduous) teeth and misshapen or absent secondary (permanent) teeth, hearing disorder, hypothyroidism, dwarfism, malabsorption and mental retardation."
+        },
+        {
+          "src": "S1",
+          "quote": "Exocrine pancreatic insufficiency: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is typically confirmed by genetic testing for mutations in the UBR1 gene. The condition is rare, with an estimated prevalence of 1-9 per 1,000,000 births in Europe.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In all of them, the diagnosis of JBS was confirmed by the demonstration of homozygous or compound-heterozygous mutations in the UBR1 gene."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Prevalence at birth, Europe: 1-9 / 1 000 000."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Prevalence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Prevalence at birth, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Key facial feature",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "unusually small nose that appears 'beak shaped' due to the absence (aplasia) or underdevelopment (hypoplasia) of the nostrils (nasal alae)"
+        }
+      ],
+      "value": "Underdeveloped nostrils"
+    },
+    {
+      "text": "Common digestive issue",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Exocrine pancreatic insufficiency: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Pancreatic insufficiency"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the UBR1 gene is passed from both parents.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "This change affects how the body develops before birth, particularly the nose, teeth, and pancreas.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        },
+        {
+          "src": "S2",
+          "quote": "JBS is an extremely rare inherited disorder characterized by unusually small nose that appears 'beak shaped' due to the absence (aplasia) or underdevelopment (hypoplasia) of the nostrils (nasal alae), abnormally small, malformed primary (deciduous) teeth and misshapen or absent secondary (permanent) teeth"
+        }
+      ]
+    },
+    {
+      "text": "Exocrine pancreatic insufficiency and malabsorption are very frequent signs of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Exocrine pancreatic insufficiency: Very frequent (99-80%). Malabsorption: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Other parts of the body, such as the ears, thyroid, and genitals, can also be affected, leading to a range of symptoms.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the vagina: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anteriorly placed anus: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "in addition to other distinctive findings such as scalp defects, hypothyroidism, and rectourogenital malformations."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can be detected before birth, and key features like the facial appearance and pancreatic issues are present from the start.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        },
+        {
+          "src": "S3",
+          "quote": "pathognomonic combination of congenital exocrine pancreatic insufficiency and hypoplastic alae nasi"
+        }
+      ],
+      "age": "Antenatal, Infancy, Neonatal",
+      "title": "Before birth and at birth"
+    },
+    {
+      "text": "Permanent teeth may be missing or malformed. Other conditions like diabetes may develop or become more apparent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "misshapen or absent secondary (permanent) teeth"
+        },
+        {
+          "src": "S1",
+          "quote": "Diabetes mellitus: Occasional (29-5%)."
+        }
+      ],
+      "age": "Later childhood and beyond",
+      "title": "Later childhood and beyond"
+    }
+  ],
+  "body": [
+    {
+      "text": "The nose is often short with underdeveloped nostrils, which can look 'beak-shaped'. Facial clefts are a possible feature.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "unusually small nose that appears 'beak shaped' due to the absence (aplasia) or underdevelopment (hypoplasia) of the nostrils (nasal alae)"
+        },
+        {
+          "src": "S3",
+          "quote": "We describe the clinical aspects in four patients with JBS and extensive OFCs."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "Teeth are often small, malformed, or missing. This can affect both the first (baby) teeth and the permanent teeth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "abnormally small, malformed primary (deciduous) teeth and misshapen or absent secondary (permanent) teeth"
+        },
+        {
+          "src": "S1",
+          "quote": "Oligodontia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microdontia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Mouth and teeth",
+      "name": "Mouth and teeth"
+    },
+    {
+      "text": "The pancreas often does not work properly, leading to difficulty digesting food and absorbing nutrients. This can cause poor growth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Exocrine pancreatic insufficiency: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Malabsorption: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Failure to thrive: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Digestive system",
+      "name": "Digestive system"
+    },
+    {
+      "text": "Hearing loss, specifically sensorineural hearing impairment, is a common feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "There can be abnormalities of the genitals and urinary tract, such as issues with the vagina and penis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the vagina: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypospadias: Occasional (29-5%)."
+        }
+      ],
+      "part": "Genitals and urinary system",
+      "name": "Genitals and urinary system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is often recognized by its distinctive physical features, especially the facial appearance and pancreatic problems. A definitive diagnosis is made by genetic testing that finds changes in the UBR1 gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Johanson-Blizzard syndrome (JBS) is considered as an infrequent, but clinically easily recognizable autosomal recessive entity by the pathognomonic combination of congenital exocrine pancreatic insufficiency and hypoplastic alae nasi"
+        },
+        {
+          "src": "S3",
+          "quote": "In all of them, the diagnosis of JBS was confirmed by the demonstration of homozygous or compound-heterozygous mutations in the UBR1 gene."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Oral rehabilitation is a key part of management, focusing on improving the function, appearance, and psychological well-being of the child.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Oral rehabilitation in this case had a very positive impact on the child's mind."
+        },
+        {
+          "src": "S2",
+          "quote": "Early identification and treatment of this disease is of great importance to rehabilitate the patient on functional, esthetic and psychological front."
+        }
+      ],
+      "name": "Oral rehabilitation",
+      "use": "To improve dental function, appearance, and psychological well-being",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Johanson-Blizzard syndrome is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can have an emotional impact on individuals from an early age. Supportive care, including dental rehabilitation, can have a positive effect on a child's mental well-being.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "JBS has an emotional consequence for the affected individuals at early ages."
+        },
+        {
+          "src": "S2",
+          "quote": "Oral rehabilitation in this case had a very positive impact on the child's mind."
+        }
+      ],
+      "title": "Emotional well-being"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific changes in the UBR1 gene were found?",
+        "What are the main health issues we should expect to manage?",
+        "Who are the specialists we should see for regular check-ups?"
+      ]
+    },
+    {
+      "when": "Managing daily life",
+      "qs": [
+        "How can we best support our child's nutrition and growth?",
+        "What are the options for dental care and rehabilitation?",
+        "How often should we check our child's hearing and thyroid function?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What support is available for our child's education and development?",
+        "What are the chances of other family members being affected or being carriers?",
+        "What should we watch for as our child gets older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not yet fully understand how the UBR1 protein causes the different signs of JBS. Scientists are still studying how changes in this gene lead to the health problems seen in the syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Despite its clinical significance, the molecular intricacies of UBR-1's role in JBS remain largely elusive, presenting a formidable challenge in devising targeted treatments."
+        }
+      ]
+    }
+  ]
+}

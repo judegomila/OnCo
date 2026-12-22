@@ -1,0 +1,291 @@
+{
+  "orpha": "1377",
+  "slug": "cataract-microcornea-syndrome",
+  "name": "Cataract-microcornea syndrome",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1377",
+      "url": "https://www.orpha.net/en/disease/detail/1377",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Daniel 2019: Medical Management of Children With Congenital/Infantile Cataract Associated With Microphthalmia, Microcornea, or Persistent Fetal Vasculature",
+      "url": "https://doi.org/10.3928/1081597x-20180924-01",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Chandran 2025: Mini Lens for Mini Eyes: Management of Congenital Cataract With Microcornea",
+      "url": "https://doi.org/10.3928/01913913-20250227-01",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Reddy 2003: A clinical and molecular genetic study of a rare dominantly inherited syndrome (MRCS) comprising of microcornea, rod-cone dystrophy, cataract, and posterior staphyloma",
+      "url": "https://doi.org/10.1136/bjo.87.2.197",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Cataract-microcornea syndrome is an eye condition that starts in the first month of life. It is very often linked with a smaller-than-normal cornea and clouding of the lens.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Age of onset: Neonatal."
+      },
+      {
+        "src": "S1",
+        "quote": "Signs and how often they occur: Microcornea: Very frequent (99-80%). Cataract: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cataract-microcornea syndrome typically presents in the neonatal period. It is characterised by a smaller-than-normal cornea (microcornea) and clouding of the lens (cataract). The condition can be inherited in either an autosomal dominant or autosomal recessive pattern, and it is associated with mutations in several genes, including CRYAA, CRYBA4, CRYBB2, CRYGC, CRYGD, GJA8, CRYBB1, and MAF.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: CRYAA, CRYBA4, CRYBB2, CRYGC, CRYGD, GJA8, CRYBB1, MAF."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Microcornea: Very frequent (99-80%). Cataract: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The prevalence of the syndrome is unknown, with only cases and families reported worldwide. Microcornea and cataract are very frequent features, occurring in 80-99% of cases. Myopia is a frequent feature, occurring in 30-79% of cases. Other less common features include iris coloboma, nystagmus, corneal dystrophy, and corneal opacity, each occurring in 5-29% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: Unknown."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Microcornea: Very frequent (99-80%). Cataract: Very frequent (99-80%). Myopia: Frequent (79-30%). Iris coloboma: Occasional (29-5%). Nystagmus: Occasional (29-5%). Corneal dystrophy: Occasional (29-5%). Corneal opacity: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "Treating a birth cataract when the eye is also small is hard, especially because it is not always possible to put in an artificial lens. A report on one child used a small lens held by the iris at the back of the eye. This helped the child see much better. In children with a cataract linked to a small eye, a small cornea, or a persistent fetal blood vessel (MMP), 28% had glaucoma. Doing the cataract operation early in these children carries a high risk of glaucoma after the lens is removed, but it does not seem to give better vision.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Management of congenital cataract associated with microcornea is challenging, often due to limited options for intraocular lens implantation. This case report describes the use of a small posterior-fixated iris claw lens for optical rehabilitation of cataract with microcornea, which resulted in significant improvement in the child's visual acuity."
+        },
+        {
+          "src": "S2",
+          "quote": "Children with cataract associated with MMP had a high prevalence of glaucoma (28%). Glaucoma prevalence was lower in the later intervention group."
+        },
+        {
+          "src": "S2",
+          "quote": "Conclusions In the presence of MMP, early cataract surgery is associated with a high risk of post-lensectomy glaucoma, but does not offer the benefit of better visual outcomes."
+        }
+      ]
+    },
+    {
+      "text": "A rare dominantly inherited syndrome comprising microcornea, rod-cone dystrophy, cataract, and posterior staphyloma (MRCS) has been described. This condition shows phenotypic similarities to nanophthalmos and may map to a locus within the genetic interval encompassing the NNO1 locus.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The disorder is inherited as an autosomal dominant trait with variable expressivity and has a complex phenotype. Affected individuals had bilateral microcornea, pulverulent-like lens opacities, a rod-cone dystrophy and posterior staphyloma (MRCS)."
+        },
+        {
+          "src": "S4",
+          "quote": "This rare developmental disorder has some phenotypic similarities to nanophthalmos and possibly maps to a locus within the genetic interval encompassing the NNO1 locus."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "value": "Neonatal"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal dominant or recessive"
+    },
+    {
+      "text": "Frequency of microcornea",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcornea: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    },
+    {
+      "text": "Frequency of cataract",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cataract: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This condition is linked with changes in genes such as CRYAA, CRYBA4, CRYBB2, CRYGC, CRYGD, GJA8, CRYBB1, or MAF.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: CRYAA, CRYBA4, CRYBB2, CRYGC, CRYGD, GJA8, CRYBB1, MAF."
+        }
+      ]
+    },
+    {
+      "text": "Some people may also develop other eye features such as myopia, iris coloboma, nystagmus, corneal dystrophy, or corneal opacity.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Myopia: Frequent (79-30%). Iris coloboma: Occasional (29-5%). Nystagmus: Occasional (29-5%). Corneal dystrophy: Occasional (29-5%). Corneal opacity: Occasional (29-5%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Neonatal period: The condition is present from birth, with microcornea and cataract being very frequent features.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Microcornea: Very frequent (99-80%). Cataract: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition primarily affects the eye, causing a smaller-than-normal cornea (microcornea) and clouding of the lens (cataract). Other eye features may include myopia, iris coloboma, nystagmus, corneal dystrophy, and corneal opacity.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Microcornea: Very frequent (99-80%). Cataract: Very frequent (99-80%). Myopia: Frequent (79-30%). Iris coloboma: Occasional (29-5%). Nystagmus: Occasional (29-5%). Corneal dystrophy: Occasional (29-5%). Corneal opacity: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eye",
+      "name": "Eye"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [
+    {
+      "text": "A rare dominantly inherited syndrome comprising microcornea, rod-cone dystrophy, cataract, and posterior staphyloma (MRCS) has phenotypic similarities to nanophthalmos and may map to a locus within the genetic interval encompassing the NNO1 locus.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This rare developmental disorder has some phenotypic similarities to nanophthalmos and possibly maps to a locus within the genetic interval encompassing the NNO1 locus."
+        }
+      ],
+      "name": "Nanophthalmos"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Removing the cataract is one treatment. In children with a cataract linked to a small eye, a small cornea, or a persistent fetal blood vessel (MMP), doing the surgery early carries a high risk of glaucoma after the lens is removed, but it does not seem to give better vision.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Conclusions In the presence of MMP, early cataract surgery is associated with a high risk of post-lensectomy glaucoma, but does not offer the benefit of better visual outcomes."
+        }
+      ],
+      "name": "Cataract surgery",
+      "use": "To remove the clouded lens",
+      "watch": "High risk of post-lensectomy glaucoma",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can be inherited in an autosomal dominant or autosomal recessive pattern. In autosomal dominant inheritance, one copy of the changed gene is enough to cause the condition. In autosomal recessive inheritance, two copies of the changed gene are needed.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis?",
+        "Which genes should be tested?",
+        "What other eye features should we watch for?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the options for cataract surgery in my child?",
+        "What are the risks of glaucoma after surgery?",
+        "What type of intraocular lens is best for a small eye?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of other family members being affected?",
+        "Should siblings be tested?",
+        "What does the inheritance pattern mean for future children?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The prevalence of cataract-microcornea syndrome is unknown, with only cases and families reported worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "The exact genetic cause in some families may not be identified, as screening of candidate genes within certain regions continues.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Screening of candidate genes within this region continues."
+        }
+      ]
+    }
+  ]
+}

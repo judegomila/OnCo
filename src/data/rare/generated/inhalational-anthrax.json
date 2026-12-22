@@ -1,0 +1,580 @@
+{
+  "orpha": "247257",
+  "slug": "inhalational-anthrax",
+  "name": "Inhalational anthrax",
+  "synonyms": [
+    "Inhalation anthrax disease",
+    "Pulmonary anthrax",
+    "Respiratory anthrax",
+    "Respiratory anthrax disease"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:247257",
+      "url": "https://www.orpha.net/en/disease/detail/247257",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Shafazand 1999: Inhalational anthrax: epidemiology, diagnosis, and management",
+      "url": "https://doi.org/10.1378/chest.116.5.1369",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Meyerhoff 2004: US Food and Drug Administration approval of ciprofloxacin hydrochloride for management of postexposure inhalational anthrax",
+      "url": "https://doi.org/10.1086/421491",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Place 2007: Bioterrorism-related inhalational anthrax: can extrapolated adult guidelines be applied to a pediatric population?",
+      "url": "https://doi.org/10.1089/bsp.2006.0011",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Shafazand 2003: When bioterrorism strikes: diagnosis and management of inhalational anthrax",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14505276/",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Vietri 2018: Does anthrax antitoxin therapy have a role in the treatment of inhalational anthrax?",
+      "url": "https://doi.org/10.1097/qco.0000000000000446",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Migone 2009: Raxibacumab for the treatment of inhalational anthrax",
+      "url": "https://doi.org/10.1056/nejmoa0810603",
+      "kind": "study"
+    },
+    "S11": {
+      "label": "Li 2010: Pharmacometrics-based dose selection of levofloxacin as a treatment for postexposure inhalational anthrax in children",
+      "url": "https://doi.org/10.1128/aac.00667-09",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Temte 2004: The primary care differential diagnosis of inhalational anthrax",
+      "url": "https://doi.org/10.1370/afm.125",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Kammanadiminti 2023: Efficacy of ANTHRASIL (Anthrax Immune Globulin Intravenous (Human)) in rabbit and nonhuman primate models of inhalational anthrax: Data supporting approval under animal rule",
+      "url": "https://doi.org/10.1371/journal.pone.0283164",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "FDA label: DOXYCYCLINE",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=003dd45b-1e86-4261-8bf8-f572414b59a6",
+      "kind": "label"
+    },
+    "S17": {
+      "label": "FDA label: Penicillin",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=014bfd30-4c79-4d62-f792-6d41b9289eaa",
+      "kind": "label"
+    },
+    "S18": {
+      "label": "FDA label: Ciprofloxacin",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=024e474f-63bd-4f1b-9a26-cbbcfb1f72ae",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Inhalational anthrax is a form of pulmonary disease caused by inhalation of anthrax spores. It can begin with mild, flu-like symptoms and then quickly become life-threatening, with severe breathing difficulty, low blood pressure, and bleeding within days of exposure.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "The common clinical manifestations of anthrax are cutaneous disease, pulmonary disease from inhalation of anthrax spores, and GI disease."
+      },
+      {
+        "src": "S2",
+        "quote": "The course of inhalational anthrax is dramatic, from the insidious onset of nonspecific influenza-like symptoms to severe dyspnea, hypotension, and hemorrhage within days of exposure."
+      },
+      {
+        "src": "S7",
+        "quote": "Inhalational anthrax has the highest mortality and is the main focus of this report."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Inhalational anthrax is caused by Bacillus anthracis, a rod-shaped, spore-forming bacterium that primarily infects herbivores. Humans can acquire the disease through agricultural or industrial exposure to infected animals or animal products, or through intentional release of spores.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bacillus anthracis, a rod-shaped, spore-forming bacterium, primarily infects herbivores. Humans can acquire anthrax by agricultural or industrial exposure to infected animals or animal products."
+        },
+        {
+          "src": "S7",
+          "quote": "Recent events saw the intentional release of anthrax spores, using the U.S. postal system as an unlikely and unwilling agent."
+        }
+      ]
+    },
+    {
+      "text": "In Europe, fewer than 1 in 1,000,000 people have this condition at a point in time. It can affect people of all ages.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: point prevalence, europe: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ]
+    },
+    {
+      "text": "The clinical course is dramatic, starting with nonspecific influenza-like symptoms and progressing to severe dyspnea, hypotension, and hemorrhage within days. A rapid decline culminating in septic shock and death within 24 hours is not uncommon.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The course of inhalational anthrax is dramatic, from the insidious onset of nonspecific influenza-like symptoms to severe dyspnea, hypotension, and hemorrhage within days of exposure."
+        },
+        {
+          "src": "S2",
+          "quote": "A rapid decline, culminating in septic shock, respiratory distress, and death within 24 h is not uncommon."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is difficult because initial symptoms are nonspecific and resemble common illnesses. Classic chest radiograph findings include widening of the mediastinum and pleural effusions. A high index of suspicion is required.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Classic findings on the chest radiograph include widening of the mediastinum as well as pleural effusions."
+        },
+        {
+          "src": "S2",
+          "quote": "Diagnosis requires a high index of suspicion."
+        },
+        {
+          "src": "S12",
+          "quote": "Inhalational anthrax is an extremely rare infectious disease with nonspecific initial symptoms, thus making diagnosis on clinical grounds difficult."
+        }
+      ]
+    },
+    {
+      "text": "Treatment involves supportive care in an intensive care facility and antibiotics. The FDA has approved several antimicrobial drugs for post-exposure inhalational anthrax, including ciprofloxacin, doxycycline, penicillin, and levofloxacin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment involves supportive care in an intensive care facility and high doses of penicillin."
+        },
+        {
+          "src": "S3",
+          "quote": "In August 2000, the US Food and Drug Administration (FDA) approved ciprofloxacin hydrochloride (Cipro; Bayer) for management of postexposure inhalational anthrax."
+        },
+        {
+          "src": "S16",
+          "quote": "Anthrax due to Bacillus anthracis , including inhalational anthrax (post-exposure): to reduce the incidence or progression of disease following exposure to aerosolized Bacillus anthracis ."
+        },
+        {
+          "src": "S17",
+          "quote": "Anthrax due to Bacillus anthracis, including inhalational anthrax (post-exposure): to reduce the incidence or progression of the disease following exposure to aerosolized Bacillus anthracis."
+        },
+        {
+          "src": "S11",
+          "quote": "Levofloxacin was recently (May 2008) approved by the U.S. Food and Drug Administration as a treatment for children following inhalational exposure to anthrax."
+        }
+      ]
+    },
+    {
+      "text": "Anthrax antitoxins were approved by the FDA in 2012, 2015, and 2016. While efficacy is high when given early, it diminishes quickly after the development of bacteremia. There is no conclusive evidence that antitoxin therapy combined with antibiotics provides a survival benefit.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The U.S. Food and Drug Administration-approved anthrax antitoxins in 2012, 2015, and 2016."
+        },
+        {
+          "src": "S8",
+          "quote": "Although efficacy is high when given early, their efficacy diminishes quickly when given after the development of bacteremia."
+        },
+        {
+          "src": "S8",
+          "quote": "There is no conclusive evidence demonstrating that anthrax antitoxin therapy, when combined with a therapeutic course of antibiotics provides a survival benefit in inhalational anthrax."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: point prevalence, europe: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "The bacterium that causes it",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bacillus anthracis, a rod-shaped, spore-forming bacterium, primarily infects herbivores."
+        }
+      ],
+      "value": "Bacillus anthracis"
+    },
+    {
+      "text": "How it is spread to humans",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Humans can acquire anthrax by agricultural or industrial exposure to infected animals or animal products."
+        }
+      ],
+      "value": "Exposure to infected animals or products"
+    },
+    {
+      "text": "A key finding on chest X-ray",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Classic findings on the chest radiograph include widening of the mediastinum as well as pleural effusions."
+        }
+      ],
+      "value": "Widening of the mediastinum"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A rapid decline to septic shock and death within 24 hours is not uncommon.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A rapid decline, culminating in septic shock, respiratory distress, and death within 24 h is not uncommon."
+        }
+      ],
+      "sign": "Rapid decline to septic shock"
+    }
+  ],
+  "how": [
+    {
+      "text": "A person can get anthrax if they work with animals or animal products that are infected, in farming or industry.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Humans can acquire anthrax by agricultural or industrial exposure to infected animals or animal products."
+        }
+      ]
+    },
+    {
+      "text": "The infection can spread into the bloodstream, causing sepsis and shock.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A rapid decline, culminating in septic shock, respiratory distress, and death within 24 h is not uncommon."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Inhalational anthrax can affect people of all ages.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    }
+  ],
+  "body": [
+    {
+      "text": "The infection causes severe inflammation and bleeding in the chest. Shortness of breath and respiratory distress are frequent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "key pathologic manifestations include severe hemorrhagic mediastinitis, diffuse hemorrhagic lymphadenitis, and edema."
+        },
+        {
+          "src": "S1",
+          "quote": "Dyspnea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory distress: Frequent (79-30%)."
+        }
+      ],
+      "part": "Lungs and chest",
+      "name": "Lungs and chest"
+    },
+    {
+      "text": "The disease can cause low blood pressure and internal bleeding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypotension: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Internal hemorrhage: Frequent (79-30%)."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Blood vessels"
+    },
+    {
+      "text": "Confusion and incomprehensible speech can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Confusion: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Incomprehensible speech: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Stomach and intestines: Vomiting can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Vomiting: Frequent (79-30%)."
+        }
+      ],
+      "part": "Stomach and intestines",
+      "name": "Stomach and intestines"
+    },
+    {
+      "text": "Abnormalities of the sweat glands are very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the sweat gland: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is difficult because the initial symptoms are nonspecific. A high index of suspicion is required.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Inhalational anthrax is an extremely rare infectious disease with nonspecific initial symptoms, thus making diagnosis on clinical grounds difficult."
+        },
+        {
+          "src": "S2",
+          "quote": "Diagnosis requires a high index of suspicion."
+        }
+      ]
+    },
+    {
+      "text": "Classic findings on a chest X-ray include widening of the mediastinum and pleural effusions. Pneumonia is less common.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Classic findings on the chest radiograph include widening of the mediastinum as well as pleural effusions."
+        },
+        {
+          "src": "S2",
+          "quote": "Pneumonia is less common"
+        }
+      ]
+    },
+    {
+      "text": "In children, existing guidelines are likely to be unreliable as a screening tool because children may not be able to adequately communicate their symptoms.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Conclusions Existing guidelines are likely to be unreliable as a screening tool for inhalational anthrax in children, largely because of the children's inability to adequately communicate a suggestive symptom complex."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Inhalational anthrax can be mistaken for pneumonia, influenza, viral syndrome, septicemia, bronchitis, central nervous system infection, and gastroenteritis.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Diagnoses for inhalational anthrax were grouped into 35 diagnostic categories, with pneumonia (42%), influenza (10%), viral syndrome (9%), septicemia (8%), bronchitis (7%), central nervous system infection (6%), and gastroenteritis (4%) accounting for 86% of all diagnoses."
+        }
+      ],
+      "name": "Pneumonia, influenza, viral syndrome, septicemia, bronchitis, central nervous system infection, and gastroenteritis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Ciprofloxacin is an antibiotic approved by the FDA for the management of post-exposure inhalational anthrax in adults and children.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In August 2000, the US Food and Drug Administration (FDA) approved ciprofloxacin hydrochloride (Cipro; Bayer) for management of postexposure inhalational anthrax."
+        },
+        {
+          "src": "S18",
+          "quote": "Ciprofloxacin tablets are indicated in adults and pediatric patients from birth to 17 years of age for inhalational anthrax (post-exposure) to reduce the incidence or progression of disease following exposure to aerosolized Bacillus anthracis ."
+        }
+      ],
+      "name": "Ciprofloxacin",
+      "use": "To reduce the incidence or progression of disease following exposure to aerosolized Bacillus anthracis",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Doxycycline is an antibiotic indicated for the treatment of anthrax due to Bacillus anthracis, including inhalational anthrax (post-exposure).",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Anthrax due to Bacillus anthracis , including inhalational anthrax (post-exposure): to reduce the incidence or progression of disease following exposure to aerosolized Bacillus anthracis ."
+        }
+      ],
+      "name": "Doxycycline",
+      "use": "To reduce the incidence or progression of disease following exposure to aerosolized Bacillus anthracis",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Penicillin is indicated for the treatment of anthrax due to Bacillus anthracis, including inhalational anthrax (post-exposure).",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Anthrax due to Bacillus anthracis, including inhalational anthrax (post-exposure): to reduce the incidence or progression of the disease following exposure to aerosolized Bacillus anthracis."
+        }
+      ],
+      "name": "Penicillin",
+      "use": "To reduce the incidence or progression of the disease following exposure to aerosolized Bacillus anthracis",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Levofloxacin was approved by the FDA as a treatment for children following inhalational exposure to anthrax.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Levofloxacin was recently (May 2008) approved by the U.S. Food and Drug Administration as a treatment for children following inhalational exposure to anthrax."
+        }
+      ],
+      "name": "Levofloxacin",
+      "use": "Treatment for children following inhalational exposure to anthrax",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Raxibacumab is a human monoclonal antibody that targets protective antigen, a part of the anthrax toxin. In animal studies, a single dose improved survival in rabbits and monkeys with symptomatic inhalational anthrax. Safety studies were conducted in 333 healthy human volunteers.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Raxibacumab is a human IgG1lambda monoclonal antibody directed against protective antigen, a component of the anthrax toxin."
+        },
+        {
+          "src": "S10",
+          "quote": "A single dose of raxibacumab improved survival in rabbits and monkeys with symptomatic inhalational anthrax."
+        },
+        {
+          "src": "S10",
+          "quote": "Safety studies were conducted with intravenous raxibacumab (40 mg per kilogram) in 333 healthy human volunteers."
+        }
+      ],
+      "name": "Raxibacumab",
+      "use": "Treatment of inhalational anthrax",
+      "watch": "Efficacy was evaluated in rabbits and monkeys. Safety studies were conducted in 333 healthy human volunteers.",
+      "standing": "In trials"
+    },
+    {
+      "text": "ANTHRASIL is an anthrax immune globulin. In rabbit and nonhuman primate models, ANTHRASIL improved survival rates compared to a control group. These studies formed the basis for approval of ANTHRASIL by the FDA under the Animal Rule.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "To meet the requirements of the Animal Rule, the efficacy of monotherapy with ANTHRASIL® (Anthrax Immune Globulin Intravenous (Human)) for inhalational anthrax was evaluated in blinded studies using rabbit and nonhuman primate models."
+        },
+        {
+          "src": "S13",
+          "quote": "At the end of the study, survival rates were 2% (1 of 48) in the IGIV control group, and 26% (13 of 50) in the ANTHRASIL-treated group (p = 0.0009)."
+        },
+        {
+          "src": "S13",
+          "quote": "These studies formed the basis for approval of ANTHRASIL by FDA under the Animal Rule."
+        }
+      ],
+      "name": "ANTHRASIL (Anthrax Immune Globulin Intravenous (Human))",
+      "use": "Treatment of inhalational anthrax",
+      "watch": "Efficacy was evaluated in rabbit and nonhuman primate models. These studies formed the basis for approval of ANTHRASIL by FDA under the Animal Rule.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Supportive care in an intensive care facility is part of the treatment for inhalational anthrax.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment involves supportive care in an intensive care facility and high doses of penicillin."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "Treatment of inhalational anthrax",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inhalational anthrax is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What are the signs that this is inhalational anthrax and not another illness?",
+        "What tests are needed to confirm the diagnosis?",
+        "How quickly should treatment be started?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the possible side effects of the antibiotics or antitoxins?",
+        "How will you monitor my child's progress?",
+        "What should we do if the symptoms get worse?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "How long will the treatment last?",
+        "Are there any long-term effects we should watch for?",
+        "When can we expect a full recovery?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is no conclusive evidence that anthrax antitoxin therapy, when used with a full course of antibiotics, improves survival in inhalational anthrax.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "There is no conclusive evidence demonstrating that anthrax antitoxin therapy, when combined with a therapeutic course of antibiotics provides a survival benefit in inhalational anthrax."
+        }
+      ]
+    },
+    {
+      "text": "We do not know the usual chance of serious birth problems or miscarriage for the people who take this medicine.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The estimated background risk of major birth defects and miscarriage for the indicated population is unknown."
+        }
+      ]
+    }
+  ]
+}

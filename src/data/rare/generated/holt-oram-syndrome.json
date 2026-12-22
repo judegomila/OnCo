@@ -1,0 +1,504 @@
+{
+  "orpha": "392",
+  "slug": "holt-oram-syndrome",
+  "name": "Holt-Oram syndrome",
+  "synonyms": [
+    "Atriodigital dysplasia type 1",
+    "HOS",
+    "Heart-hand syndrome type 1"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:392",
+      "url": "https://www.orpha.net/en/disease/detail/392",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bartolomei 1987: The Holt-Oram syndrome: a case presentation and review of management parameters",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3800624/",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Girish 2010: Anaesthetic management of emergency cesarean section in a patient with holt oram syndrome",
+      "url": "https://doi.org/10.4103/0970-9185.74608",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Goyal 2024: Anesthetic management of an infant with Holt-Oram syndrome",
+      "url": "https://doi.org/10.4103/joacp.joacp_74_23",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Osonuga 2019: Possible Holt-Oram Syndrome: Missed Prenatal Diagnosis and Sub-Optimal Management in a Poor-Resourced Hospital",
+      "url": "https://doi.org/10.4274/balkanmedj.galenos.2019.2018.12.48",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Shetti 2014: Anesthetic management of a patient with Holt-Oram syndrome undergoing right radial head excision",
+      "url": "https://doi.org/10.4103/0259-1162.128917",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Arkoumanis 2018: Holt-Oram Syndrome in a Patient with Crohn's Disease: a Rare Case Report and Literature Review",
+      "url": "https://doi.org/10.5455/medarh.2018.72.292-294",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Barisic 2014: Holt Oram syndrome: a registry-based study in Europe",
+      "url": "https://doi.org/10.1186/s13023-014-0156-y",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Holt-Oram syndrome is an inherited condition that affects the arms and the heart. It can cause arm deformities, heart defects, or problems with the heart's electrical system.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Holt-Oram syndrome (HOS) is a dominant inherited disorder which causes skeletal defects of the arms and heart disease."
+      },
+      {
+        "src": "S3",
+        "quote": "Holt-Oram syndrome (HOS) is an autosomal dominant condition with complete penetrance. manifested in 1:100000 live births and characterized by forelimb deformities , congenital heart disease and/or cardiac conduction abnormalities."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Holt-Oram syndrome is an autosomal dominant condition linked to a mutation in the TBX5 gene on chromosome 12. It is the most common of the heart-hand syndromes, affecting the forelimbs and the heart. The condition shows variation in severity, ranging from subclinical findings to life-threatening diseases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Holt-Oram syndrome (HOS) is an autosomal dominant condition with complete penetrance. manifested in 1:100000 live births and characterized by forelimb deformities , congenital heart disease and/or cardiac conduction abnormalities. It is linked to a single-gene TBX5 “protein-producing” mutation with gene map locus 12q24 and is the most commonly occurring heart-hand syndrome."
+        },
+        {
+          "src": "S4",
+          "quote": "HOS is characterized by a triad of congenital heart anomalies, conduction defects, and skeletal malformation. Clinical manifestation of this disease ranges from subclinical radiologic findings to overt, life-threatening diseases."
+        }
+      ]
+    },
+    {
+      "text": "Atrial septal defects are the most frequent structural heart defect, followed by ventricular septal defects. Conduction abnormalities, such as atrioventricular block, are also reported. Patients may have various types of arrhythmias.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most common cardiac disorder is an ostium secundum ASD, followed VSD and ostium primum ASD. ECG abnormalities such as various degrees of AV block have also been reported."
+        },
+        {
+          "src": "S4",
+          "quote": "Ostium secundum type of Atrial septal defect (ASD) (34%) is the most common structural cardiac defect in HOS, followed by a ventricular septal defect (25%) and other anomalies like PDA, hypoplastic left heart, endocardial cushion defects, truncus arteriosus, and almost all types of arrhythmias."
+        }
+      ]
+    },
+    {
+      "text": "Skeletal abnormalities primarily affect the upper limbs, with thumb and radius anomalies being the most common. These can range from a small or missing thumb to more severe conditions like phocomelia.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The criteria for diagnosing this syndrome include abnormalities of the thumb (triphalangia, hypoplasia, or aplasia) and congenital heart disease. The most frequent cardiac abnormalities are atrial-septal defects (ASDs) associated with conduction problems."
+        },
+        {
+          "src": "S9",
+          "quote": "Thumb anomalies were reported in all cases. Agenesis/hypoplasia of radius was present in 49.2% (30/61), ulnar aplasia/hypoplasia in 24.6% (15/61) and humerus hypoplasia/phocomelia in 42.6% (26/61) of patients."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often made at birth or in the first year of life, though it can be detected prenatally. Genetic testing for the TBX5 gene can confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Out of 73 HOS cases, 30.8% (20/65) were suspected prenatally, 55.4% (36/65) at birth, 10.7% (7/65) in the first week of life, and 3.1% (2/65) in the first year of life."
+        },
+        {
+          "src": "S5",
+          "quote": "The diagnosis is confirmed by TBX5 gene analysis."
+        }
+      ]
+    },
+    {
+      "text": "Management involves a comprehensive evaluation and consideration of surgery. Careful planning is required for any procedures due to the risk of arrhythmias and difficulties with anesthesia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A comprehensive evaluation of the child, which included radiographic, cardiac, gross and fine motor assessment, electrodiagnosis and consideration of surgery, resulted in a carefully formulated treatment plan."
+        },
+        {
+          "src": "S3",
+          "quote": "The anaesthetic implications in such patients include difficulty in catheterizing vessels, difficulty in tracheal intubation, lung ventilation and problems with blood pressure monitoring. There is a potential susceptibility to arrhythmias, hemodynamic instability and even cardiac arrest in the perioperative period."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "manifested in 1:100000 live births"
+        }
+      ],
+      "value": "1 in 100,000"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Most common heart defect",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most common cardiac disorder is an ostium secundum ASD"
+        }
+      ],
+      "value": "Atrial septal defect"
+    },
+    {
+      "text": "Gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: TBX5."
+        }
+      ],
+      "value": "TBX5"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the TBX5 gene is linked to this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is linked to a single-gene TBX5 “protein-producing” mutation with gene map locus 12q24"
+        }
+      ]
+    },
+    {
+      "text": "This change causes anomalies in the bony segment of the upper limbs and the cardiovascular system.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Holt–Oram syndrome is a rare autosomal dominant condition resulting from a gene mutation on 12q24.1 (TBX5) and causes anomalies in bony segment of the upper limbs and the cardiovascular system."
+        }
+      ]
+    },
+    {
+      "text": "The thumb may be small or missing.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The criteria for diagnosing this syndrome include abnormalities of the thumb (triphalangia, hypoplasia, or aplasia)"
+        }
+      ]
+    },
+    {
+      "text": "The heart may develop congenital anomalies or problems with its electrical system.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "HOS is characterized by a triad of congenital heart anomalies, conduction defects, and skeletal malformation."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can sometimes be seen on a pregnancy scan, but it is often missed.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "It is often missed prenatally, in spite of the existence of major structural anomalies."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Most babies are diagnosed when they are born.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "55.4% (36/65) at birth"
+        }
+      ],
+      "age": "Neonatal",
+      "title": "At birth"
+    },
+    {
+      "text": "Some children are diagnosed in their first year of life.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "3.1% (2/65) in the first year of life"
+        }
+      ],
+      "age": "Infancy",
+      "title": "First year"
+    },
+    {
+      "text": "Heart rhythm problems, such as atrioventricular block, have been reported.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "ECG abnormalities such as various degrees of AV block have also been reported."
+        }
+      ],
+      "age": "",
+      "title": ""
+    }
+  ],
+  "body": [
+    {
+      "text": "Frequent signs include a missing thumb and a shortened or missing radius (one of the forearm bones).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Absent thumb: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Aplasia/Hypoplasia of the radius: Frequent (79-30%)."
+        }
+      ],
+      "part": "Arms and hands",
+      "name": "Upper limbs"
+    },
+    {
+      "text": "Holes in the heart (atrial or ventricular septal defects) are very common, as are problems with the heart's electrical system (conduction blocks).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Atrial septal defect: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ventricular septal defect: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Atrioventricular block: Frequent (79-30%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Cardiovascular system"
+    },
+    {
+      "text": "Some people may have a curved spine (scoliosis) or a hunchback (kyphosis).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%). Kyphosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Spine",
+      "name": "Skeletal system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Newborns with upper limb anomalies need cardiovascular examination and investigation.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "These findings emphasize the importance prenatal diagnosis, cardiovascular examination, and investigation in newborns with upper limb anomalies."
+        }
+      ]
+    },
+    {
+      "text": "An ultrasound of the heart (echocardiogram) is used to look for heart defects.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The echocardiography showed large ostium primum ASD with left to right shunt, with cleft in anterior mitral leaflet, mild mitral regurgitation, moderate tricuspid regurgitation, moderate pulmonary artery hypertension, dilated right atrium, and ventricle with mild left ventricular dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "A test can check for changes in the TBX5 gene to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diagnosis is confirmed by TBX5 gene analysis."
+        }
+      ]
+    },
+    {
+      "text": "Doctors may not spot the condition before birth, even when the baby has major body problems.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "It is often missed prenatally, in spite of the existence of major structural anomalies."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition is one of the differentials to be considered.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Other differentials to be considered include Fanconi anemia, TAR syndrome, Baller Gerold syndrome, and Nager syndrome."
+        }
+      ],
+      "name": "Fanconi anemia"
+    },
+    {
+      "text": "This condition is one of the differentials to be considered.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Other differentials to be considered include Fanconi anemia, TAR syndrome, Baller Gerold syndrome, and Nager syndrome."
+        }
+      ],
+      "name": "TAR syndrome"
+    },
+    {
+      "text": "This condition is one of the differentials to be considered.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Other differentials to be considered include Fanconi anemia, TAR syndrome, Baller Gerold syndrome, and Nager syndrome."
+        }
+      ],
+      "name": "Nager syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to close holes in the heart has been used for the cardiac defects seen in this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Our patient had undergone closure of ASD by open heart technique 3 yrs back presently not on any medication."
+        }
+      ],
+      "name": "Heart surgery",
+      "use": "To fix holes in the heart",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Orthopedic surgery can be used to improve the function or appearance of the arms and hands.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Review of the literature emphasizes the importance of selectively balancing conservative management with surgery for a satisfactory cosmetic result and optimal function."
+        }
+      ],
+      "name": "Limb surgery",
+      "use": "To improve arm and hand function",
+      "watch": "The decision to operate is carefully balanced to achieve the best result for the child.",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines may be used to control heart rhythm problems if they occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Inj Amiodarone 300mg given to control the arrhythmia."
+        }
+      ],
+      "name": "Amiodarone",
+      "use": "To control heart rhythm problems",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Many cases are new, meaning the gene change happened for the first time in the child and was not passed down from a parent.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This condition with a high rate (30-85%) of new nonfamilial cases was first described by Holt and Oram in 1960"
+        }
+      ],
+      "q": "Could this happen again in our family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In one report, a 2-year-old child's arm differences affected his ability to use his hands and his development.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This report describes a 2-year-old child with HOS whose skeletal anomalies affected his functional capabilities and developmental sequence."
+        }
+      ],
+      "title": "School and daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the condition always passed down from a parent?",
+      "a": {
+        "text": "A high percentage of cases are new and not from a parent.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "This condition with a high rate (30-85%) of new nonfamilial cases was first described by Holt and Oram in 1960"
+          }
+        ]
+      },
+      "b": {
+        "text": "Some sources describe it as a dominant inherited disorder.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Holt-Oram syndrome (HOS) is a dominant inherited disorder which causes skeletal defects of the arms and heart disease."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About the heart",
+      "qs": [
+        "What kind of heart defect does my child have?",
+        "Will my child need heart surgery?",
+        "How often will we need to check the heart's rhythm?"
+      ]
+    },
+    {
+      "when": "About the arms and hands",
+      "qs": [
+        "Will my child's arm or hand differences get better with time?",
+        "What kind of therapy can help my child use their hands?",
+        "Is surgery an option for my child's hands?"
+      ]
+    },
+    {
+      "when": "About the family",
+      "qs": [
+        "Can we have a genetic test to confirm the diagnosis?",
+        "What are the chances of this happening again?",
+        "Should my other children be checked for this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact link between Holt-Oram syndrome and other conditions, such as Crohn's disease, is not yet understood.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Therefore, a possible genetic connection between Holt-Oram syndrome and Crohn's disease remains to be determined."
+        }
+      ]
+    }
+  ]
+}

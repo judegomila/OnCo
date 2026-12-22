@@ -1,0 +1,783 @@
+{
+  "orpha": "3392",
+  "slug": "tularemia",
+  "name": "Tularemia",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3392",
+      "url": "https://www.orpha.net/en/disease/detail/3392",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Dennis 2001: Tularemia as a biological weapon: medical and public health management",
+      "url": "https://doi.org/10.1001/jama.285.21.2763",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Weber 2012: Clinical recognition and management of tularemia in Missouri: a retrospective records review of 121 cases",
+      "url": "https://doi.org/10.1093/cid/cis706",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Nelson 2025: Tularemia Antimicrobial Treatment and Prophylaxis: CDC Recommendations for Naturally Acquired Infections and Bioterrorism Response - United States, 2025",
+      "url": "https://doi.org/10.15585/mmwr.rr7402a1",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Kızıl 2012: Characteristics and management of intractable neck involvement in tularemia: report of 19 patients",
+      "url": "https://doi.org/10.1007/s00405-011-1830-5",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Maurin 2020: Francisella tularensis , Tularemia and Serological Diagnosis",
+      "url": "https://doi.org/10.3389/fcimb.2020.512090",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Hennebique 2019: Tularemia as a waterborne disease: a review",
+      "url": "https://doi.org/10.1080/22221751.2019.1638734",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Yeni 2021: Tularemia: a re-emerging tick-borne infectious disease",
+      "url": "https://doi.org/10.1007/s12223-020-00827-z",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Faber 2018: Tularemia in Germany-A Re-emerging Zoonosis",
+      "url": "https://doi.org/10.3389/fcimb.2018.00040",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Nelson 2024: Systematic Review: Clinical Features, Antimicrobial Treatment, and Outcomes of Human Tularemia, 1993-2023",
+      "url": "https://doi.org/10.1093/cid/ciad736",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Appelt 2020: Francisella tularensis Subspecies holarctica and Tularemia in Germany",
+      "url": "https://doi.org/10.3390/microorganisms8091448",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Plymoth 2024: Targeting Tularemia: Clinical, Laboratory, and Treatment Outcomes From an 11-year Retrospective Observational Cohort in Northern Sweden",
+      "url": "https://doi.org/10.1093/cid/ciae098",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Kaya 2011: Treatment failure of gentamicin in pediatric patients with oropharyngeal tularemia",
+      "url": "https://doi.org/10.12659/msm.881848",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Ata 2013: Tularemia during pregnancy",
+      "url": "https://doi.org/10.1007/s15010-013-0456-5",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Fleck-Derderian 2024: Systematic Review of Tularemia During Pregnancy",
+      "url": "https://doi.org/10.1093/cid/ciad686",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Johnsrud 2019: Serendipitous Treatment of Tularemia in Pregnancy",
+      "url": "https://doi.org/10.1093/ofid/ofz413",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Arnold 2025: Clinical Characteristics and Treatment Strategies in a Cohort of Patients with Tularemia: A Retrospective Multicenter Analysis of 65 Cases in Germany",
+      "url": "https://doi.org/10.3390/antibiotics14111169",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "FDA label: DOXYCYCLINE",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=003dd45b-1e86-4261-8bf8-f572414b59a6",
+      "kind": "label"
+    },
+    "S30": {
+      "label": "FDA label: Tetracycline Hydrochloride",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00acf413-c5d2-4a54-9d0d-56266cbc9edc",
+      "kind": "label"
+    },
+    "S31": {
+      "label": "FDA label: Minocycline",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00bf1ab3-dd22-439d-85fb-966dbb76c900",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Tularemia is a bacterial infection. It is caught from animals, insect bites, or contaminated water, and it is treated with antibiotics.",
+    "evidence": [
+      {
+        "src": "S7",
+        "quote": "Tularemia is a zoonotic disease caused by the bacterium Francisella tularensis ."
+      },
+      {
+        "src": "S7",
+        "quote": "Human tularemia cases usually occur through contact with wild animals (especially hares and small rodents), arthropod bites (mainly Ixodidae ticks, and mosquitoes in Sweden and Finland), and the contaminated hydro-telluric environment."
+      },
+      {
+        "src": "S12",
+        "quote": "Aminoglycosides, tetracyclines, and, more recently, fluoroquinolones are used for treatment of tularemia"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Tularemia is a zoonotic infection caused by the bacterium Francisella tularensis. It is not spread from person to person. The two main subspecies are type A, which is mainly found in North America, and type B, which is found across the Northern Hemisphere.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Tularemia is a zoonosis caused by two subspecies of Francisella tularensis , a Gram-negative facultative intracellular bacterium."
+        },
+        {
+          "src": "S7",
+          "quote": "F. tularensis subsp. tularensis (type A) is mainly restricted to North America, although a few strains have been isolated in Slovakia and Austria."
+        },
+        {
+          "src": "S7",
+          "quote": "F. tularensis subsp. holarctica (type B) is spread throughout the Northern hemisphere but has recently been isolated in Australia."
+        },
+        {
+          "src": "S9",
+          "quote": "Person-to-person transmission has not been reported."
+        }
+      ]
+    },
+    {
+      "text": "People usually catch the infection by handling infected animals, being bitten by an arthropod, drinking contaminated water, or breathing in the bacteria. The type of illness that develops depends on how the bacteria entered the body. The most common forms are ulceroglandular, glandular, oropharyngeal, and pneumonic.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Infection may occur through the skin ( e.g. , contact with animals and arthropod bites), the conjunctiva ( e.g. , finger-to-eye contamination), the oral route ( e.g. , ingestion of contaminated food or water), or the respiratory tract ( e.g. , inhalation of a contaminated aerosol)."
+        },
+        {
+          "src": "S7",
+          "quote": "Depending on the route of infection, the disease may then evolve to one of the six classical clinical forms."
+        },
+        {
+          "src": "S12",
+          "quote": "The most common clinical forms were ulceroglandular, oropharyngeal, glandular, and pneumonic disease."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often delayed because the symptoms are not specific and the bacteria are hard to grow in the laboratory. Doctors usually rely on blood tests that look for antibodies, but these can stay positive for a long time after an infection. A fourfold rise in antibody levels between two blood samples is the most reliable way to confirm a recent infection.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Tularemia diagnosis is often delayed due to late consultation of patients who suffer from mild symptoms and late clinical suspicion of tularemia by physicians because of poor specificity of clinical symptoms."
+        },
+        {
+          "src": "S7",
+          "quote": "The isolation of F. tularensis from clinical samples is tedious and usually obtained in less than 10% of patients."
+        },
+        {
+          "src": "S7",
+          "quote": "The long-term persistence of anti- F. tularensis antibodies in patients with past tularemia infection hampers the diagnostic specificity of all these tests."
+        },
+        {
+          "src": "S7",
+          "quote": "Thus, tularemia diagnosis can be considered confirmed only when a seroconversion or a significant (fourfold or higher) rise in antibody titers is observed between acute and convalescence phase sera."
+        }
+      ]
+    },
+    {
+      "text": "The disease is rare in Europe, with an annual incidence of 1 to 9 per million people. In Germany, reported cases have risen steadily over the last 15 years. There is no licensed vaccine for humans.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Europe: 1-9 / 1 000 000."
+        },
+        {
+          "src": "S15",
+          "quote": "In the last 15 years, the yearly number of notified cases of tularemia has increased steadily in Germany, suggesting that the disease is re-emerging."
+        },
+        {
+          "src": "S9",
+          "quote": "Currently, no vaccine against tularemia is available or approved for humans."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per million per year"
+    },
+    {
+      "text": "How long it takes for symptoms to appear after exposure",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "After a short incubation period (3–5 days on average, up to 2 weeks), patients usually suffer from flu-like symptoms."
+        }
+      ],
+      "value": "3 to 5 days on average"
+    },
+    {
+      "text": "In a study in Northern Sweden, the most common form of the illness",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Although ulceroglandular tularemia was the predominant form (n = 215, 65.7%), there were several cases of pulmonary tularemia (n = 40; 12.2%)."
+        }
+      ],
+      "value": "Ulceroglandular"
+    },
+    {
+      "text": "How often the bacteria can be grown from a patient sample",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The isolation of F. tularensis from clinical samples is tedious and usually obtained in less than 10% of patients."
+        }
+      ],
+      "value": "Less than 10%"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Without treatment, the illness can progress to breathing failure, shock, and death, so anyone with severe breathing problems or signs of shock after a possible exposure needs urgent medical help.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Without treatment, the clinical course could progress to respiratory failure, shock, and death."
+        }
+      ],
+      "sign": "Severe breathing difficulty or signs of shock after a possible exposure"
+    }
+  ],
+  "how": [
+    {
+      "text": "The bacterium Francisella tularensis is found in wild animals such as hares and rodents, and in the environment, including water and soil.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Human tularemia cases usually occur through contact with wild animals (especially hares and small rodents), arthropod bites (mainly Ixodidae ticks, and mosquitoes in Sweden and Finland), and the contaminated hydro-telluric environment."
+        }
+      ]
+    },
+    {
+      "text": "A person can be infected through the skin (for example, from handling an animal or a tick bite), the eyes, the mouth (from contaminated food or water), or the lungs (from breathing in the bacteria).",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Infection may occur through the skin ( e.g. , contact with animals and arthropod bites), the conjunctiva ( e.g. , finger-to-eye contamination), the oral route ( e.g. , ingestion of contaminated food or water), or the respiratory tract ( e.g. , inhalation of a contaminated aerosol)."
+        }
+      ]
+    },
+    {
+      "text": "After an incubation period of 3 to 5 days on average, the person develops flu-like symptoms.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "After a short incubation period (3–5 days on average, up to 2 weeks), patients usually suffer from flu-like symptoms."
+        }
+      ]
+    },
+    {
+      "text": "The illness then takes a particular form depending on the entry route: a skin ulcer with swollen lymph nodes, swollen lymph nodes alone, a red eye with swollen lymph nodes, a sore throat with swollen neck glands, a lung infection, or a severe whole-body infection.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Depending on the route of infection, the disease may then evolve to one of the six classical clinical forms. These include the ulceroglandular and glandular forms (regional lymphadenopathy with or without a skin inoculation lesion, respectively), the oculoglandular form (a conjunctivitis with cervical or pretragial lymphadenopathy), the oropharyngeal form (a pharyngitis with cervical lymphadenopathy), the pneumonic form (acute or subacute pneumonia), and the typhoidal form (severe sepsis with confusion)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Tularemia can affect people of all ages. In water-borne outbreaks, both children and adults are involved.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S8",
+          "quote": "In addition, cases were observed in the whole population, with a male/female sex ratio close to 1 or even lower, and both children and adults involved."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    },
+    {
+      "text": "In a study of 121 patients in Missouri, the median age was 37 years and 65% were male. In a German cohort of 65 patients, the median age was 48.5 years and 66.2% were male. In a Swedish cohort, the median age was 54 years and 49.2% were female.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We reviewed records of 121 of 190 patients (64%) reported with tularemia; 79 (65%) were males; the median age was 37 years."
+        },
+        {
+          "src": "S27",
+          "quote": "A total of 65 patients (median age: 48.5 years; 66.2% male) were identified."
+        },
+        {
+          "src": "S20",
+          "quote": "Median age of participants was 54 years (interquartile range [IQR], 41.5-65) and 49.2% were female."
+        }
+      ],
+      "age": "Adults",
+      "title": "Adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "A sore or ulcer can appear where the bacteria entered. A skin rash is occasional, and a condition called erythema nodosum (painful lumps under the skin) is very rare.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "the ulceroglandular and glandular forms (regional lymphadenopathy with or without a skin inoculation lesion, respectively)"
+        },
+        {
+          "src": "S1",
+          "quote": "Skin rash: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Erythema nodosum: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The pneumonic form causes pneumonia. This form can be life-threatening without treatment.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "the pneumonic form (acute or subacute pneumonia)"
+        },
+        {
+          "src": "S1",
+          "quote": "Pneumonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Without treatment, the clinical course could progress to respiratory failure, shock, and death."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "The oropharyngeal form causes a sore throat and swollen glands in the neck.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "the oropharyngeal form (a pharyngitis with cervical lymphadenopathy)"
+        },
+        {
+          "src": "S1",
+          "quote": "Oral ulcer: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pharyngitis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Throat and mouth",
+      "name": "Throat and mouth"
+    },
+    {
+      "text": "The oculoglandular form causes a red eye (conjunctivitis) along with swollen lymph nodes in the neck or in front of the ear.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "the oculoglandular form (a conjunctivitis with cervical or pretragial lymphadenopathy)"
+        },
+        {
+          "src": "S1",
+          "quote": "Conjunctivitis: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The typhoidal form is a severe whole-body infection (sepsis) that can cause confusion. Fever, a fast heartbeat, and muscle aches are common.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "the typhoidal form (severe sepsis with confusion)"
+        },
+        {
+          "src": "S1",
+          "quote": "Fever: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tachycardia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myalgia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Whole body",
+      "name": "Whole body"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors suspect tularemia when a person has fever and swollen lymph nodes, especially after contact with animals or a tick bite. The disease is often misdiagnosed at first.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Tularemia is suspected when fever along with lymphadenopathy is reported in a patient, especially with a history of contact with animals, e.g., rabbit, deer, or ticks."
+        },
+        {
+          "src": "S3",
+          "quote": "Tularemia is frequently initially misdiagnosed."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests that look for antibodies (serology) are the most frequently used way to confirm the diagnosis. The microagglutination test, the indirect immunofluorescence assay, and enzyme-linked immunosorbent assay (ELISA) are the most commonly used. ELISA can detect antibodies within two weeks of disease evaluation, while the others usually take two to three weeks.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The microagglutination test (MAT), the indirect immunofluorescence assay (IFA), and ELISA tests are currently the most frequently used techniques."
+        },
+        {
+          "src": "S7",
+          "quote": "ELISA tests detect specific antibodies within two weeks of disease evaluation, compared to 2-3 weeks for MAT and IFA."
+        }
+      ]
+    },
+    {
+      "text": "Growing the bacteria in the laboratory (culture) is difficult and usually succeeds in less than 10% of patients. A test called polymerase chain reaction (PCR) can detect the bacteria's genetic material in tissue samples and is useful in localized forms of the illness.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The isolation of F. tularensis from clinical samples is tedious and usually obtained in less than 10% of patients."
+        },
+        {
+          "src": "S7",
+          "quote": "PCR-based methods are useful in localized forms of tularemia when exudates or tissue samples can be obtained."
+        }
+      ]
+    },
+    {
+      "text": "A single positive antibody test is not enough to confirm a recent infection. Doctors need to see a fourfold rise in antibody levels between two blood samples taken weeks apart, or a negative test that turns positive (seroconversion).",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Thus, tularemia diagnosis can be considered confirmed only when a seroconversion or a significant (fourfold or higher) rise in antibody titers is observed between acute and convalescence phase sera."
+        }
+      ]
+    },
+    {
+      "text": "Antibody tests can give false-positive results because of cross-reactions with other bacteria, especially Brucella and Yersinia species. A test called immunoblotting (Western blot) can help sort out these cross-reactions.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "cross-reacting antibodies have been described (especially with Brucella and Yersinia species), although usually at a low level."
+        },
+        {
+          "src": "S7",
+          "quote": "The immunoblotting technique can highlight these serological cross-reactions."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Tularemia can be mistaken for Q fever, plague, and psittacosis (a lung infection from birds). It can also be confused with other causes of fever and swollen lymph nodes, such as lung cancer or tuberculosis, especially in the lung form.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "However, its differential diagnosis from Q fever, plague, and psittacosis is required."
+        },
+        {
+          "src": "S10",
+          "quote": "In the case of pulmonary tularemia, lung cancer or tuberculosis are often the first choice of diagnoses."
+        }
+      ],
+      "name": "Q fever, plague, psittacosis, lung cancer, tuberculosis"
+    },
+    {
+      "text": "The oropharyngeal form, with a sore throat and swollen neck glands, can look like a common throat infection. In areas where water-borne tularemia is common, doctors are advised to consider it in anyone with a sore throat and neck swelling that does not get better.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "it is of primary interest for practitioners to keep in mind that tularemia may correspond to sub-acute or chronic pharyngitis associated with cervical lymphadenopathy, especially in patients living or traveling in countries where water-borne tularemia cases are frequent."
+        }
+      ],
+      "name": "Common throat infection"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Doxycycline is a first-line treatment option for tularemia according to the US guidelines. It is listed on the FDA label for tularemia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "designation of fluoroquinolones (ciprofloxacin or levofloxacin) and doxycycline as first-line treatment options for outbreaks of any size"
+        },
+        {
+          "src": "S29",
+          "quote": "Tularemia due to Francisella tularensis ."
+        }
+      ],
+      "name": "Doxycycline",
+      "use": "Treatment of tularemia",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Tetracycline is listed on the FDA label for tularemia.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "Tularemia caused by Francisella tularensis."
+        }
+      ],
+      "name": "Tetracycline",
+      "use": "Treatment of tularemia",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Minocycline is listed on the FDA label for tularemia.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "Tularemia due to Francisella tularensis."
+        }
+      ],
+      "name": "Minocycline",
+      "use": "Treatment of tularemia",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Gentamicin is the preferred aminoglycoside for children. In a small study of 11 children, gentamicin failed and they were switched to streptomycin, which worked.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Gentamicin is the preferred aminoglycoside for the treatment of tularemia in children"
+        },
+        {
+          "src": "S21",
+          "quote": "We evaluated 11 patients retrospectively."
+        },
+        {
+          "src": "S21",
+          "quote": "All patients were first treated with gentamicin, but were than given streptomycin after failure of gentamicin. This treatment was successful in all patients."
+        }
+      ],
+      "name": "Gentamicin",
+      "use": "Treatment of tularemia in children",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Azithromycin is an antibiotic. It has been used to treat tularemia in pregnancy. In one case report, a pregnant woman recovered after being treated with azithromycin.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Azithromycin represents a first-line treatment option for tularemia during pregnancy by overcoming the side effects of gentamicin and ciprofloxacin"
+        },
+        {
+          "src": "S25",
+          "quote": "she was treated with azithromycin, with resolution of fever and axillary tenderness."
+        }
+      ],
+      "name": "Azithromycin",
+      "use": "Treatment of tularemia in pregnancy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In a study of 19 patients with neck involvement, a procedure called superselective neck dissection gave complete and immediate cure in all patients who had it.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The medical records of 19 tularemia patients with neck involvement were reviewed retrospectively."
+        },
+        {
+          "src": "S5",
+          "quote": "Complete and immediate cure, and better tissue healing with less scarring could be achieved in all patients who underwent superselective neck dissections."
+        }
+      ],
+      "name": "Superselective neck dissection",
+      "use": "Treatment of persistent neck involvement",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Chloramphenicol is an antibiotic used to treat tularemia. It is frequently used in treatment, and can be combined with an aminoglycoside to manage meningitis and endocarditis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Aminoglycosides, tetracyclines, quinolones, and chloramphenicol are frequently used in the treatment of tularemia (Tärnvik and Chu ; Sjöstedt )."
+        },
+        {
+          "src": "S9",
+          "quote": "These two drugs and chloramphenicol combined with an aminoglycoside can be used for the management of meningitis and endocarditis (Barbaz et al. )."
+        }
+      ],
+      "name": "Chloramphenicol",
+      "use": "Treatment of tularemia",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Tularemia is not inherited. It is not spread from person to person.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S9",
+          "quote": "Person-to-person transmission has not been reported."
+        }
+      ],
+      "q": "Is tularemia inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Tularemia during pregnancy is very rare, with only a small number of cases reported in the medical literature. A review of 52 cases found that pregnancy loss and other complications have been reported, but the risk may be lower when effective antibiotics are used. Without treatment, the bacteria can pass from mother to baby through the placenta.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "30 articles describing 52 cases of tularemia in pregnant patients met inclusion criteria."
+        },
+        {
+          "src": "S24",
+          "quote": "Pregnancy loss and other complications have been reported among cases of tularemia during pregnancy. However, risk of adverse outcomes may be lower when antimicrobials known to be effective are used. Without treatment, transplacental transmission appears possible."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "The time to recover can be long, especially if the diagnosis is delayed. In a German study of 65 patients, the median time to recovery was 56 days for those diagnosed and treated early, compared with 84 days for those diagnosed late. Some people experience a prolonged or relapsing course, with symptoms lasting months.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "A total of 65 patients (median age: 48.5 years; 66.2% male) were identified."
+        },
+        {
+          "src": "S27",
+          "quote": "Median time to recovery was 56 days (IQR: 37-80) in patients diagnosed and treated early (≤3 weeks after symptom onset), compared to 84 days (IQR: 66-182) in patients with late diagnosis (>3 weeks after symptom onset; p = 0.015)."
+        },
+        {
+          "src": "S10",
+          "quote": "F. tularensis ssp. holarctica can cause long-lasting clinical courses of disease. Tularemia can also occur as a recurrent disease over several months."
+        }
+      ],
+      "title": "Recovery"
+    },
+    {
+      "text": "There is no licensed vaccine for humans. People can reduce their risk by wearing protective clothing when handling animals, and not drinking untreated water from areas where tularemia is common.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Currently, no vaccine against tularemia is available or approved for humans."
+        },
+        {
+          "src": "S9",
+          "quote": "Avoid drinking, bathing, swimming, or working in untreated water where infection may be common among wild animals."
+        },
+        {
+          "src": "S9",
+          "quote": "Use impervious gloves and clothes when skinning, handling, or dressing wild animals, especially rabbits."
+        }
+      ],
+      "title": "Prevention"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Which antibiotic is best for severe tularemia?",
+      "a": {
+        "text": "The US guidelines say fluoroquinolones (ciprofloxacin or levofloxacin) and doxycycline are first-line treatment options for outbreaks of any size.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "designation of fluoroquinolones (ciprofloxacin or levofloxacin) and doxycycline as first-line treatment options for outbreaks of any size"
+          }
+        ]
+      },
+      "b": {
+        "text": "For severe infection, such as sepsis, typhoidal tularemia, and symptomatic pneumonic tularemia, the aminoglycosides (gentamicin and streptomycin) are the drugs of the first choice.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "in severe infection, such as prolonged or extensive systemic symptoms, sepsis with or without renal failure, typhoidal tularemia, and symptomatic pneumonic tularemia, the aminoglycosides (gentamycin and streptomycin) are the drugs of the first choice"
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "Could my symptoms be tularemia, and what other conditions could they be?",
+        "What tests do you need to do to confirm or rule out tularemia?",
+        "How long will it take to get the test results, and what should I do in the meantime?"
+      ]
+    },
+    {
+      "when": "When starting treatment",
+      "qs": [
+        "Which antibiotic do you recommend, and why?",
+        "How long will I need to take the antibiotic, and what should I watch out for?",
+        "What should I do if my symptoms do not improve or get worse?"
+      ]
+    },
+    {
+      "when": "After recovery",
+      "qs": [
+        "Do I need any follow-up tests to make sure the infection has gone?",
+        "Is there a risk of the infection coming back, and what signs should I look for?",
+        "How can I protect my family and myself from getting it again?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how the bacteria survive for long periods in water. Several mechanisms have been proposed, such as forming biofilms, living inside amoebae, and entering a state where they are alive but cannot be grown in the laboratory, but their relative importance is unclear.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The mechanisms of F. tularensis survival in water may include the formation of biofilms, interactions with free-living amoebae, and the transition to a 'viable but nonculturable' state, but the relative contribution of these possible mechanisms remains unknown."
+        }
+      ]
+    },
+    {
+      "text": "The main animal reservoir that allows the bacteria to persist in the wild is still unknown.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The main animal reservoir allowing the persistence and survival of Francisella in the wild is still unknown."
+        }
+      ]
+    },
+    {
+      "text": "We do not know if tularemia makes bad pregnancy results more likely. There are not enough reported cases to be certain.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "In view of the sparse literature, it is not clear whether tularemia increases the risk of adverse pregnancy outcomes."
+        }
+      ]
+    }
+  ]
+}

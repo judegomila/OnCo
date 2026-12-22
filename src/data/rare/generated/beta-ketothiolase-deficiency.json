@@ -1,0 +1,485 @@
+{
+  "orpha": "134",
+  "slug": "beta-ketothiolase-deficiency",
+  "name": "Beta-ketothiolase deficiency",
+  "synonyms": [
+    "3-ketothiolase deficiency",
+    "3-oxothiolase deficiency",
+    "Alpha methylacetoacetic aciduria",
+    "Alpha-methyl-acetoacetyl-CoA thiolase deficiency",
+    "Mitochondrial acetoacetyl-coenzyme A thiolase deficiency",
+    "T2 deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:134",
+      "url": "https://www.orpha.net/en/disease/detail/134",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Zhen 2024: Diabetic ketoacidosis in an adult with beta-ketothiolase deficiency (BKD) involving a novel ACAT1 variant : first report of established diabetes in BKD and a review of the literature",
+      "url": "https://doi.org/10.1186/s40842-024-00174-9",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Deng 2026: Beta-ketothiolase deficiency: two novel ACAT1 variants and a retrospective study of 76 cases in China",
+      "url": "https://doi.org/10.1016/j.ymgme.2026.110242",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Fukao 2019: Recent advances in understanding beta-ketothiolase (mitochondrial acetoacetyl-CoA thiolase, T2) deficiency",
+      "url": "https://doi.org/10.1038/s10038-018-0524-x",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Beta-ketothiolase deficiency is a rare inherited condition that affects how the body breaks down the amino acid isoleucine and certain ketone bodies. It is characterized by intermittent episodes of ketoacidosis, which can be life-threatening.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Beta-ketothiolase deficiency (BKD) is a rare, autosomal recessive condition affecting isoleucine catabolism and ketone body metabolism"
+      },
+      {
+        "src": "S3",
+        "quote": "It can induce severe metabolic acidosis, which may be life-threatening."
+      },
+      {
+        "src": "S4",
+        "quote": "This disorder is clinically characterized by intermittent ketoacidotic crises under ketogenic stresses."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Beta-ketothiolase deficiency (BKD) is an autosomal recessive inborn error of metabolism caused by variants in the ACAT1 gene. It disrupts the breakdown of isoleucine and the metabolism of ketone bodies. The hallmark of the disease is intermittent episodes of severe ketoacidosis, which are typically triggered by metabolic stress such as infection, prolonged fasting, or a ketogenic diet.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Beta-ketothiolase deficiency (BKD) is a rare, autosomal recessive condition affecting isoleucine catabolism and ketone body metabolism"
+        },
+        {
+          "src": "S2",
+          "quote": "BKD is caused by mutations in the acetyl-CoA acetyltransferase 1 ( ACAT1 ) gene."
+        },
+        {
+          "src": "S4",
+          "quote": "This disorder is clinically characterized by intermittent ketoacidotic crises under ketogenic stresses."
+        },
+        {
+          "src": "S2",
+          "quote": "Acute ketoacidosis episodes in people with BKD are usually triggered by infection, prolonged fasting, or consumption of a ketogenic diet."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms usually begin in early childhood, with most patients experiencing their first crisis between 6 months and 3 years of age. The frequency of these episodes tends to decrease with age, and they are rare after the age of 10. Most patients have fewer than three crises, and some may present with neurological symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In these series, most T2-deficient patients developed their first ketoacidotic crises between the ages of 6 months and 3 years."
+        },
+        {
+          "src": "S2",
+          "quote": "Episodes of ketoacidosis are reported to become less frequent with age, and are rare after the age of 10 years."
+        },
+        {
+          "src": "S4",
+          "quote": "Most patients experienced less than three metabolic crises."
+        },
+        {
+          "src": "S3",
+          "quote": "The retrospective cohort study indicated that 38.0% (19/50) of the patients had neurological involvement, but only a few had permanent sequelae."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed through genetic testing for ACAT1 variants or enzyme activity assays. Metabolic testing often shows elevated levels of tiglylcarnitine and 2-methyl-3-hydroxybutyryl-carnitine in the blood, and elevated tiglylglycine, 2-methyl-3-hydroxybutyrate, and 2-methylacetoacetate in the urine. However, these markers can be normal when the patient is clinically well.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Confirmatory testing for BKD can be performed by assessing for ACAT1 gene mutations or conducting enzyme activity assays in patient cells."
+        },
+        {
+          "src": "S2",
+          "quote": "Characteristic abnormalities on metabolic testing include elevated tiglylcarnitine and 2-methyl-3-hydroxybutyryl-carnitine on blood acylcarnitine analysis, and elevated tiglylglycine, 2-methyl-3-hydroxybutyrate, and 2-methylacetoacetate on assessment of urinary organic acid profile"
+        },
+        {
+          "src": "S2",
+          "quote": "Although rare, it has been shown that even those with compound heterozygosity for null mutations (with no beta-ketothiolase activity) can have normal urinary organic acid, and normal blood and plasma acylcarnitine profiles when clinically well."
+        }
+      ]
+    },
+    {
+      "text": "Management of acute crises involves intravenous dextrose to suppress ketone production, fluid and electrolyte replacement, and supportive care. Long-term prevention focuses on avoiding fasting and ketogenic diets, ensuring regular carbohydrate intake, and using carnitine supplementation if a deficiency is present. In rare cases, patients may develop co-existing conditions such as diabetes, which requires careful monitoring of HbA1c levels.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Management of acute crises in those with BKD includes treatment with intravenous dextrose infusions to suppress ketogenesis (even if euglycemic), fluid and electrolyte replacement, and supportive measures as required."
+        },
+        {
+          "src": "S2",
+          "quote": "Proposed strategies for the prevention of further ketoacidosis episodes include ensuring regular and frequent carbohydrate intake, and the avoidance of ketogenic diets."
+        },
+        {
+          "src": "S2",
+          "quote": "Carnitine supplementation can be considered especially in those with carnitine deficiency."
+        },
+        {
+          "src": "S2",
+          "quote": "This case highlights the importance of checking HbA1c in people with BKD and hyperglycemia in order to uncover potential coexisting diabetes"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In these series, most T2-deficient patients developed their first ketoacidotic crises between the ages of 6 months and 3 years."
+        }
+      ],
+      "value": "6 months to 3 years"
+    },
+    {
+      "text": "Common triggers",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Acute ketoacidosis episodes in people with BKD are usually triggered by infection, prolonged fasting, or consumption of a ketogenic diet."
+        }
+      ],
+      "value": "Infection, fasting, ketogenic diet"
+    },
+    {
+      "text": "Neurological involvement",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The retrospective cohort study indicated that 38.0% (19/50) of the patients had neurological involvement, but only a few had permanent sequelae."
+        }
+      ],
+      "value": "38.0% (19/50)"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Severe metabolic acidosis can be life-threatening.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It can induce severe metabolic acidosis, which may be life-threatening."
+        }
+      ],
+      "sign": "Severe metabolic acidosis"
+    }
+  ],
+  "how": [
+    {
+      "text": "A person inherits two copies of a variant in the ACAT1 gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: ACAT1."
+        }
+      ]
+    },
+    {
+      "text": "The condition affects how the body breaks down the amino acid isoleucine and certain ketone bodies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Beta-ketothiolase deficiency (BKD) is a rare, autosomal recessive condition affecting isoleucine catabolism and ketone body metabolism"
+        }
+      ]
+    },
+    {
+      "text": "When the body is under stress, such as from an infection or fasting, episodes of ketoacidosis can occur.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Acute ketoacidosis episodes in people with BKD are usually triggered by infection, prolonged fasting, or consumption of a ketogenic diet."
+        }
+      ]
+    },
+    {
+      "text": "The condition can lead to a state of severe metabolic acidosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It can induce severe metabolic acidosis, which may be life-threatening."
+        }
+      ]
+    },
+    {
+      "text": "This results in symptoms such as vomiting, fever, and rapid breathing.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Acidosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Metabolic acidosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fever: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Vomiting: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tachypnea: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Neonatal period: Some infants may be identified through newborn screening, though some are missed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Newborn screening (NBS) for T2 deficiency is performed in some countries but some T2-deficient patients have been missed by NBS."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn"
+    },
+    {
+      "text": "Early childhood (6 months to 3 years): Most patients have their first ketoacidotic crisis during this period.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In these series, most T2-deficient patients developed their first ketoacidotic crises between the ages of 6 months and 3 years."
+        }
+      ],
+      "age": "6 months to 3 years",
+      "title": "Early childhood"
+    },
+    {
+      "text": "After age 10: Episodes of ketoacidosis become rare.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Episodes of ketoacidosis are reported to become less frequent with age, and are rare after the age of 10 years."
+        }
+      ],
+      "age": "After 10 years",
+      "title": "Older childhood and adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain and nervous system can be affected, leading to movement problems. These can occur as a result of severe acidosis, or they can occur without an apparent metabolic crisis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Neurological manifestations, especially extrapyramidal manifestations, can occur as sequelae to severe metabolic acidosis; however, this can also occur in patients without any apparent metabolic crisis or before the onset of metabolic crisis."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Neurological"
+    },
+    {
+      "text": "The condition can lead to a state of severe metabolic acidosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It can induce severe metabolic acidosis, which may be life-threatening."
+        }
+      ],
+      "part": "Whole body",
+      "name": "Metabolic"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Newborn screening is performed in some countries to identify the condition early, though it is not perfect.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Newborn screening (NBS) for T2 deficiency is performed in some countries but some T2-deficient patients have been missed by NBS."
+        }
+      ],
+      "organ": "Newborn",
+      "test": "Newborn screening",
+      "who": "Newborns",
+      "start": "At birth",
+      "repeat": "Once"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition should be considered when a child has severe metabolic acidosis. It can be missed if the child is clinically well at the time of testing.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Therefore, T2 deficiency should be considered in patients with severe metabolic acidosis, even in regions where NBS for T2 deficiency is performed."
+        },
+        {
+          "src": "S2",
+          "quote": "Although rare, it has been shown that even those with compound heterozygosity for null mutations (with no beta-ketothiolase activity) can have normal urinary organic acid, and normal blood and plasma acylcarnitine profiles when clinically well."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "BKD can be mistaken for Type 1 Diabetes Mellitus (T1DM) because both can present with ketoacidosis and high blood sugar. In one reported case, a child with BKD had a normal HbA1c during an acute episode and did not have the antibodies seen in T1DM.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Al-Hakami et al. described a 1-year-old boy with BKD who presented with a significantly elevated BGL of 22 mmol/L and ketoacidosis, mimicking T1DM. This child had a normal HbA1c of 4.4% at presentation and did not have autoimmune diabetes."
+        }
+      ],
+      "name": "Type 1 Diabetes Mellitus"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Intravenous dextrose is used during acute crises to stop the body from making more ketones, even if the blood sugar is normal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Management of acute crises in those with BKD includes treatment with intravenous dextrose infusions to suppress ketogenesis (even if euglycemic), fluid and electrolyte replacement, and supportive measures as required."
+        }
+      ],
+      "name": "Intravenous dextrose",
+      "use": "Acute crisis management",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Carnitine can be given to people who are found to have a deficiency, which may help in managing the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Carnitine supplementation can be considered especially in those with carnitine deficiency."
+        }
+      ],
+      "name": "Carnitine",
+      "use": "Carnitine deficiency",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Avoiding fasting and ketogenic diets is a key part of long-term management to prevent episodes of ketoacidosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Proposed strategies for the prevention of further ketoacidosis episodes include ensuring regular and frequent carbohydrate intake, and the avoidance of ketogenic diets."
+        }
+      ],
+      "name": "Dietary management",
+      "use": "Prevention of crises",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern, which means a person must inherit two copies of the variant gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with BKD need to be careful about long periods without food, as fasting can trigger a crisis. Strategies for prevention include ensuring regular and frequent carbohydrate intake.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Proposed strategies for the prevention of further ketoacidosis episodes include ensuring regular and frequent carbohydrate intake, and the avoidance of ketogenic diets."
+        },
+        {
+          "src": "S2",
+          "quote": "Acute ketoacidosis episodes in people with BKD are usually triggered by infection, prolonged fasting, or consumption of a ketogenic diet."
+        }
+      ],
+      "title": "Daily life and diet"
+    },
+    {
+      "text": "In rare cases, people with BKD may develop other conditions like diabetes. If blood sugar is high, checking HbA1c is important to uncover potential coexisting diabetes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This case highlights the importance of checking HbA1c in people with BKD and hyperglycemia in order to uncover potential coexisting diabetes"
+        }
+      ],
+      "title": "Long-term health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What are the specific triggers for my child's crises?",
+        "How often should we check blood and urine for metabolic markers?",
+        "What should we do if my child gets a fever or is unwell?"
+      ]
+    },
+    {
+      "when": "During a crisis",
+      "qs": [
+        "What are the signs that my child is going into a crisis?",
+        "When should we go to the hospital?",
+        "What treatments will be given in the hospital?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "Does my child need carnitine supplements?",
+        "How can we manage this condition at school or during travel?",
+        "What are the long-term risks for my child's development?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known if the ACAT1 variants play a role in the development of diabetes in people with BKD.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is unknown whether this variant may play a role in the development of diabetes."
+        }
+      ]
+    },
+    {
+      "text": "There is a lack of data on the long-term outcomes and natural history of BKD into adulthood, particularly regarding the recurrence of blood sugar issues.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nor are there reports of the natural history of BKD into adulthood with respect to recurrence of dysglycemia."
+        }
+      ]
+    }
+  ]
+}

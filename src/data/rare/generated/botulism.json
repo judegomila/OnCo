@@ -1,0 +1,648 @@
+{
+  "orpha": "1267",
+  "slug": "botulism",
+  "name": "Botulism",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1267",
+      "url": "https://www.orpha.net/en/disease/detail/1267",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Rao 2021: Clinical Guidelines for Diagnosis and Treatment of Botulism, 2021",
+      "url": "https://doi.org/10.15585/mmwr.rr7002a1",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Robinson 2003: Management of botulism",
+      "url": "https://doi.org/10.1345/aph.1c034",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Lonati 2020: Foodborne Botulism: Clinical Diagnosis and Medical Treatment",
+      "url": "https://doi.org/10.3390/toxins12080509",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Arnon 2006: Human botulism immune globulin for the treatment of infant botulism",
+      "url": "https://doi.org/10.1056/nejmoa051926",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Badell 2017: Botulism During Pregnancy and the Postpartum Period: A Systematic Review",
+      "url": "https://doi.org/10.1093/cid/cix813",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "FDA label: Penicillin G Potassium",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1442486a-05d6-4dce-8b95-857a30f478c2",
+      "kind": "label"
+    },
+    "S29": {
+      "label": "FDA label: BabyBIG",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9ec59262-35c1-4d8e-8451-a7cfbacb0675",
+      "kind": "label"
+    },
+    "S30": {
+      "label": "FDA label: BAT",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9f3c4292-8773-4781-8264-d71c80d3eabd",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Botulism is a rare, life-threatening poisoning caused by a toxin that blocks nerve signals to muscles. It causes a flaccid, descending paralysis that starts in the head and neck and can progress to the arms, legs, and breathing muscles.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Botulism is a rare, neurotoxin-mediated, life-threatening disease characterized by flaccid descending paralysis that begins with cranial nerve palsies and might progress to extremity weakness and respiratory failure."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Botulism is a rare, life-threatening poisoning caused by botulinum neurotoxin, a substance produced by the bacterium Clostridium botulinum and, rarely, by related species. The toxin blocks the release of a chemical messenger called acetylcholine at the junction where nerves meet muscles, which stops the muscles from receiving the signal to contract. This results in a flaccid, descending paralysis that begins with the nerves controlling the eyes, face, and throat and can progress to the arms, legs, and breathing muscles.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Botulism is a rare, neurotoxin-mediated, life-threatening disease characterized by flaccid descending paralysis that begins with cranial nerve palsies and might progress to extremity weakness and respiratory failure."
+        },
+        {
+          "src": "S2",
+          "quote": "Botulinum neurotoxin, which inhibits acetylcholine release at the neuromuscular junction, is produced by the anaerobic, gram-positive bacterium Clostridium botulinum and, rarely, by related species (C. baratii and C. butyricum)."
+        },
+        {
+          "src": "S2",
+          "quote": "The characteristic flaccid paralysis results from blocking acetylcholine transmission across the neuromuscular junction by inhibition of acetylcholine release from the presynaptic motor neuron terminal."
+        }
+      ]
+    },
+    {
+      "text": "There are several forms of botulism, depending on how the toxin enters the body. Foodborne botulism occurs when pre-formed toxin is eaten. Wound botulism happens when the bacteria grow in a wound and produce toxin. Infant botulism occurs when the bacteria grow in the infant's intestine. Iatrogenic botulism is a rare form caused by high-dose cosmetic or therapeutic injections of the toxin. Inhalational botulism is a theoretical form that could result from intentional contamination.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Exposure to the neurotoxin occurs through ingestion of toxin (foodborne botulism), bacterial colonization of a wound (wound botulism) or the intestines (infant botulism and adult intestinal colonization botulism), and high-concentration cosmetic or therapeutic injections of toxin (iatrogenic botulism)."
+        },
+        {
+          "src": "S2",
+          "quote": "In addition, concerns have been raised about the possibility of a bioterrorism event involving toxin exposure through intentional contamination of food or drink or through aerosolization."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is primarily clinical and relies on a high index of suspicion and a thorough neurological examination. The condition is often misdiagnosed as other neurological disorders, most commonly myasthenia gravis and Guillain-Barré syndrome. Because the specific treatment, botulinum antitoxin, is most effective when given early, it should be administered as soon as botulism is suspected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis of botulism depends on high clinical suspicion and a thorough neurologic examination."
+        },
+        {
+          "src": "S2",
+          "quote": "In recent literature reviews and a classical case series, botulism was most commonly misdiagnosed as myasthenia gravis and Guillain-Barré syndrome."
+        },
+        {
+          "src": "S2",
+          "quote": "The timeliness of diagnosis is crucial to successful treatment because botulinum antitoxin, the only specific therapy for botulism, must be administered to patients as quickly as possible."
+        }
+      ]
+    },
+    {
+      "text": "Treatment involves supportive care, including intubation and mechanical ventilation when necessary, and the administration of botulinum antitoxin. The antitoxin limits the extent of paralysis but cannot reverse it. Recovery depends on the growth of new nerve endings, a process that can take weeks to months. In the United States, botulinum antitoxin is available for all forms of botulism except infant botulism, for which a specific antitoxin is used.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment involves supportive care, intubation and mechanical ventilation when necessary, and administration of botulinum antitoxin."
+        },
+        {
+          "src": "S4",
+          "quote": "Early initiation of antitoxin limits the extent of paralysis, but does not reverse it."
+        },
+        {
+          "src": "S2",
+          "quote": "Recovery, which takes weeks to months, occurs after sprouting of new nerve terminals."
+        },
+        {
+          "src": "S2",
+          "quote": "In the United States, botulinum antitoxin (to treat suspected botulism, other than infant botulism) is available emergently and free of charge from the federal government."
+        },
+        {
+          "src": "S2",
+          "quote": "For suspected cases of infant botulism, the California Department of Public Health Infant Botulism Treatment and Prevention Program provides clinical consultation and access to the specific antitoxin licensed for treatment of infant botulism."
+        }
+      ]
+    },
+    {
+      "text": "Botulism is not contagious and is not spread from person to person. Patients do not require isolation. The disease is a public health concern, and any suspected case should be reported to public health authorities.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Botulism patients are considered noncontagious and do not require isolation, but exposure derived from hypothetical aerial dispersion (e.g., terrorist attack) could be a potential source of contamination for rescuers."
+        },
+        {
+          "src": "S8",
+          "quote": "No case of person-to-person transmission of botulinum has ever been described, including in patient care settings."
+        },
+        {
+          "src": "S8",
+          "quote": "every case of botulism may be also a public health emergency in case of suspected commercial product ingestion and immediately upon suspecting the diagnosis, the clinician should report the suspected case to Ministry of Health or to the national reference Agencies."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Botulism is a rare poisoning.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Annual incidence, Europe: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Rare"
+    },
+    {
+      "text": "The paralysis typically starts in the head and neck and moves down the body.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Botulism is a rare, neurotoxin-mediated, life-threatening disease characterized by flaccid descending paralysis that begins with cranial nerve palsies and might progress to extremity weakness and respiratory failure."
+        }
+      ],
+      "value": "Descending paralysis"
+    },
+    {
+      "text": "The specific treatment is an antitoxin, which is most effective when given early.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The timeliness of diagnosis is crucial to successful treatment because botulinum antitoxin, the only specific therapy for botulism, must be administered to patients as quickly as possible."
+        }
+      ],
+      "value": "Antitoxin"
+    },
+    {
+      "text": "Recovery can take weeks to months as new nerve endings grow.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recovery, which takes weeks to months, occurs after sprouting of new nerve terminals."
+        }
+      ],
+      "value": "Weeks to months"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The bacterium Clostridium botulinum, or a related species, produces a potent toxin. This can happen in food, in a wound, or in the intestine of an infant.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Botulinum neurotoxin, which inhibits acetylcholine release at the neuromuscular junction, is produced by the anaerobic, gram-positive bacterium Clostridium botulinum and, rarely, by related species (C. baratii and C. butyricum)."
+        },
+        {
+          "src": "S2",
+          "quote": "Exposure to the neurotoxin occurs through ingestion of toxin (foodborne botulism), bacterial colonization of a wound (wound botulism) or the intestines (infant botulism and adult intestinal colonization botulism), and high-concentration cosmetic or therapeutic injections of toxin (iatrogenic botulism)."
+        }
+      ]
+    },
+    {
+      "text": "The toxin enters the body through the digestive system, a wound, the intestine, inhalation, or injection, and travels through the bloodstream to the nerves that control the muscles.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Botulinum neurotoxin enters the vascular circulation (through ingestion, absorption from colonized wound or intestine, inhalation, or injection) and is transported to peripheral cholinergic nerve terminals, including neuromuscular junctions, postganglionic parasympathetic nerve endings, and peripheral ganglia."
+        }
+      ]
+    },
+    {
+      "text": "At the nerve endings, the toxin blocks the release of acetylcholine, the chemical that tells the muscle to contract. This causes the muscle to become weak and flaccid.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The characteristic flaccid paralysis results from blocking acetylcholine transmission across the neuromuscular junction by inhibition of acetylcholine release from the presynaptic motor neuron terminal."
+        }
+      ]
+    },
+    {
+      "text": "The paralysis typically starts in the muscles of the head and neck, causing symptoms like double vision, droopy eyelids, and difficulty speaking or swallowing. It then moves down the body to the arms, legs, and breathing muscles.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Botulism typically produces a distinctive syndrome of cranial nerve palsies that can be followed by bilateral, symmetric, descending flaccid paralysis, affecting proximal before distal limb musculature, that might progress to respiratory failure and death."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Botulism can occur at any age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    },
+    {
+      "text": "In infants, symptoms can include constipation, a weak cry, poor feeding, and floppiness.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Constipation is often reported as an early symptom among children. Infants and young children might not be able to describe symptoms such as double vision; signs were more commonly reported than symptoms among children."
+        },
+        {
+          "src": "S2",
+          "quote": "in one analysis, hypotonia, weak cry, and poor feeding were reported among the three infants with foodborne botulism but not in other children."
+        }
+      ],
+      "age": "Infants",
+      "title": "Infants"
+    },
+    {
+      "text": "In infants and young children, signs are more commonly reported than symptoms, and they may not be able to describe what they are feeling.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Infants and young children might not be able to describe symptoms such as double vision; signs were more commonly reported than symptoms among children."
+        }
+      ],
+      "age": "Infants and young children",
+      "title": "Infants and young children"
+    }
+  ],
+  "body": [
+    {
+      "text": "The eyes and face are often the first to be affected. This can cause double vision, blurred vision, droopy eyelids, and a fixed, dilated pupil. The face may become weak, making it hard to smile or close the eyes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common signs were descending paralysis, ptosis, and ophthalmoplegia."
+        },
+        {
+          "src": "S8",
+          "quote": "The most characteristic clinical examination of a patient with a typical toxidrome consequently shows diplopia, blurred vision, mydriasis (often fixed), lateral rectus palsy, external ophthalmoplegia and bilateral ptosis that may be prominent."
+        }
+      ],
+      "part": "Eyes and face",
+      "name": "Eyes and face"
+    },
+    {
+      "text": "The muscles of the throat and tongue can become weak, leading to difficulty speaking (slurred speech) and difficulty swallowing. A dry mouth is also a common symptom. This can make it hard to eat and drink safely.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most commonly reported symptoms among patients with botulism were dysphagia; blurred vision; slurred speech, difficulty speaking, and hoarse voice; gastrointestinal symptoms; dry mouth; shortness of breath; and diplopia."
+        },
+        {
+          "src": "S8",
+          "quote": "The main symptoms are dysarthria (frequent), rhinolalia, dysphonia and dysphagia (as involvement of IX nerve) preceded by gastrointestinal discomfort (such as diarrhea followed by constipation) and frequently associated with autonomic dysfunction (i.e., dry or sore mouth and throat) in patients with normal mental status and reflexes, without sensitivity disorders."
+        }
+      ],
+      "part": "Throat and tongue",
+      "name": "Throat and tongue"
+    },
+    {
+      "text": "The arms and legs can become weak and flaccid. The weakness typically starts in the muscles closest to the body (proximal) and moves to the muscles further away (distal). This can make it hard to walk or use the hands.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Botulism typically produces a distinctive syndrome of cranial nerve palsies that can be followed by bilateral, symmetric, descending flaccid paralysis, affecting proximal before distal limb musculature, that might progress to respiratory failure and death."
+        }
+      ],
+      "part": "Arms and legs",
+      "name": "Arms and legs"
+    },
+    {
+      "text": "The muscles that control breathing can become weak. This can lead to respiratory failure, which is a life-threatening emergency that may require a machine to help the person breathe.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Botulism is a rare, neurotoxin-mediated, life-threatening disease characterized by flaccid descending paralysis that begins with cranial nerve palsies and might progress to extremity weakness and respiratory failure."
+        },
+        {
+          "src": "S8",
+          "quote": "In severe cases, the clinical features may worsen rapidly to respiratory failure (e.g., without gasping or agitation due to muscle paralysis) and, despite administration of supportive and specific therapy, mechanical ventilation is required."
+        }
+      ],
+      "part": "Breathing muscles",
+      "name": "Breathing muscles"
+    },
+    {
+      "text": "The digestive system can be affected, causing nausea, vomiting, abdominal pain, and diarrhea, especially in the early stages of foodborne botulism. This is often followed by constipation.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "When present, the early gastrointestinal signs and symptoms consist of nausea, vomiting, abdominal discomfort, pain and diarrhea and are frequently linked to the presence and ingestion of other bacteria or their toxins in the improperly preserved food. These symptoms often precede or accompany the neurological toxidrome and, once these first gastrointestinal symptoms are resolved about 70% of patients manifest constipation."
+        }
+      ],
+      "part": "Digestive system",
+      "name": "Digestive system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis of botulism is mainly based on the signs and symptoms and a thorough neurological examination.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis of botulism depends on high clinical suspicion and a thorough neurologic examination."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often misdiagnosed as other neurological problems, such as myasthenia gravis or Guillain-Barré syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In recent literature reviews and a classical case series, botulism was most commonly misdiagnosed as myasthenia gravis and Guillain-Barré syndrome."
+        }
+      ]
+    },
+    {
+      "text": "Laboratory tests can confirm the diagnosis by finding the toxin in clinical specimens or a food sample, or by finding the bacteria in the stool. However, these tests can take several days, so treatment should not be delayed while waiting for the results.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Laboratory confirmation can take several days, and delaying administration of antitoxin to a patient with a high or medium likelihood of botulism while awaiting laboratory results can worsen the patient’s outcome."
+        },
+        {
+          "src": "S8",
+          "quote": "The laboratory confirmation of foodborne botulism is possible with the detection of BoNTs in clinical specimens or food samples and on the isolation of BoNT producing clostridia from stools."
+        }
+      ]
+    },
+    {
+      "text": "Other tests, such as nerve conduction studies and electromyography, can help support the diagnosis but can be normal in the early stages of the illness.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Electrodiagnostic studies such as repetitive nerve stimulation (RNS), electromyography (EMG), and nerve conduction studies (NCSs) can help elucidate the etiology of muscle weakness."
+        },
+        {
+          "src": "S2",
+          "quote": "Early in the disease course, electrodiagnostic studies might be normal or almost normal and therefore not helpful."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Myasthenia gravis is a condition that can be mistaken for botulism. A test called the Tensilon test is usually negative in botulism.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Certain neurological diseases (e.g., myasthenia gravis and Guillain-Barré syndrome) have signs and symptoms that overlap with botulism."
+        },
+        {
+          "src": "S2",
+          "quote": "The Tensilon (edrophonium) test, historically used to help diagnose myasthenia gravis, is usually negative in patients with botulism, although minimal responses have been reported."
+        }
+      ],
+      "name": "Myasthenia gravis"
+    },
+    {
+      "text": "Guillain-Barré syndrome is a condition that can be mistaken for botulism. In Guillain-Barré syndrome, a test of the fluid around the brain and spinal cord (cerebrospinal fluid) often shows a high level of protein, which is not usually seen in botulism.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Certain neurological diseases (e.g., myasthenia gravis and Guillain-Barré syndrome) have signs and symptoms that overlap with botulism."
+        },
+        {
+          "src": "S2",
+          "quote": "In Guillain-Barré syndrome, CSF protein concentrations are often elevated, especially by the second week of illness. In patients with botulism, mild increases in CSF protein concentrations are not reported frequently."
+        }
+      ],
+      "name": "Guillain-Barré syndrome"
+    },
+    {
+      "text": "A stroke can be mistaken for botulism. Brain imaging can help rule out a stroke.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Brain imaging might help exclude brainstem strokes that can produce nonlateralizing symptoms."
+        }
+      ],
+      "name": "Stroke"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Botulism Antitoxin Heptavalent (BAT) is a medicine made from horse plasma that neutralizes all seven types of botulinum toxin. It is used to treat symptomatic botulism in adults and children. It works by binding to the toxin in the blood before it can attach to the nerves. It does not reverse paralysis that has already occurred.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "BAT [Botulism Antitoxin Heptavalent (A, B, C, D, E, F, G) – (Equine)] is a mixture of immune globulin fragments indicated for the treatment of symptomatic botulism following documented or suspected exposure to botulinum neurotoxin serotypes A, B, C, D, E, F, or G in adults and pediatric patients."
+        },
+        {
+          "src": "S8",
+          "quote": "The main goal of the antitoxin treatment is to neutralize the free circulating toxins still unbound at presynaptic level of nerve endings."
+        },
+        {
+          "src": "S4",
+          "quote": "Early initiation of antitoxin limits the extent of paralysis, but does not reverse it."
+        },
+        {
+          "src": "S30",
+          "quote": "Hypersensitivity reactions including anaphylaxis. Prepare for monitoring and management of allergic reactions ( 5.1 )."
+        },
+        {
+          "src": "S30",
+          "quote": "Delayed allergic reactions (serum sickness). Patient monitoring is recommended ( 5.2 )."
+        }
+      ],
+      "name": "Botulism Antitoxin Heptavalent (BAT)",
+      "use": "To treat symptomatic botulism in adults and children",
+      "watch": "Can cause allergic reactions, including a severe reaction called anaphylaxis, and a delayed reaction called serum sickness.",
+      "standing": "Approved"
+    },
+    {
+      "text": "BabyBIG (Botulism Immune Globulin Intravenous [Human]) is a medicine made from human plasma that is used to treat infant botulism caused by toxin type A or B in babies under one year of age. It works by neutralizing the toxin in the body.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "BabyBIG ® , Botulism Immune Globulin Intravenous (Human), is indicated for the treatment of infant botulism caused by toxin type A or B in patients below one year of age."
+        },
+        {
+          "src": "S17",
+          "quote": "We created the orphan drug Human Botulism Immune Globulin Intravenous (Human) (BIG-IV), which neutralizes botulinum toxin, and evaluated its safety and efficacy in treating infant botulism, the intestinal-toxemia form of human botulism."
+        },
+        {
+          "src": "S29",
+          "quote": "Anaphylaxis and hypersensitivity reactions may occur ( 5.4 )."
+        },
+        {
+          "src": "S29",
+          "quote": "Assess renal function prior to and following administration ( 5.1 , 5.2 )."
+        }
+      ],
+      "name": "BabyBIG (Botulism Immune Globulin Intravenous [Human])",
+      "use": "To treat infant botulism caused by toxin type A or B in babies under one year of age",
+      "watch": "Can cause allergic reactions, kidney problems, and other side effects. It is only for use in babies under one year of age.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Penicillin G is an antibiotic that can be used as an adjunctive therapy to antitoxin in the treatment of botulism.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "Botulism (adjunctive therapy to antitoxin), gas gangrene, and tetanus (adjunctive therapy to human tetanus immune globulin) Clostridium species"
+        }
+      ],
+      "name": "Penicillin G",
+      "use": "As an adjunctive therapy to antitoxin for botulism",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Supportive care is a key part of treatment. This includes providing a machine to help with breathing (mechanical ventilation) if needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment involves supportive care, intubation and mechanical ventilation when necessary, and administration of botulinum antitoxin."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To support breathing",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Gastrointestinal decontamination may be used in foodborne botulism to remove the toxin from the gut. This can include washing out the stomach, but it is only useful if done very soon after the food was eaten.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "gastrointestinal decontamination should be performed in all case of foodborne botulism, in order to remove the spores and toxin from the gut. Most patients manifest the first clinical signs some days after consumption of contaminated meal; for this reason, gastric lavage (or induced emesis) should be considered only in cases in which the ingestion of possible contaminated food is recent."
+        }
+      ],
+      "name": "Gastrointestinal decontamination",
+      "use": "To remove toxin from the gut in foodborne botulism",
+      "watch": "Only useful if done very soon after exposure.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Botulism is not a genetic condition and is not inherited. A person cannot pass it on to their children.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is botulism inherited?"
+    },
+    {
+      "text": "Botulism is not contagious. It cannot be spread from one person to another.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "No case of person-to-person transmission of botulinum has ever been described, including in patient care settings."
+        }
+      ],
+      "q": "Can I catch botulism from a family member who has it?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Recovery from botulism can take a long time, from weeks to months.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recovery, which takes weeks to months, occurs after sprouting of new nerve terminals."
+        }
+      ],
+      "title": "Recovery"
+    },
+    {
+      "text": "Many people have some symptoms that last for a long time after the acute illness. These can include feeling tired, getting out of breath easily, and problems with blood pressure when standing up.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "most patients have residual symptoms at one-year follow-up, including easy fatigability, exertional dyspnea, loss of responsiveness to postural change (orthostatic hypotension), hypothermia, alterations in the resting heart rate and urinary retention."
+        }
+      ],
+      "title": "Long-term symptoms"
+    },
+    {
+      "text": "The toxin does not appear to cross the placenta to the baby. However, the illness can be severe for the mother and may require intensive care, including a machine to help with breathing. Antitoxin can be given during pregnancy.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Clinical and experimental data suggests that the large molecular weight of the toxin (150 kDa) not permits the passive diffusion through the placenta; no cases of clinical or serum evidence of botulism in infants born from mothers poisoned were observed."
+        },
+        {
+          "src": "S19",
+          "quote": "Eleven women with botulism had progressive neurologic deterioration and respiratory failure, requiring intensive care unit admission."
+        },
+        {
+          "src": "S8",
+          "quote": "pregnancy is not considered a contraindication to antidote administration. Antitoxin has been administered with positive outcome."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What other conditions could be causing these symptoms?",
+        "What tests are needed to confirm botulism?",
+        "How quickly can we get the test results?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "When should the antitoxin be given?",
+        "What are the risks of the antitoxin?",
+        "What kind of supportive care will my family member need?"
+      ]
+    },
+    {
+      "when": "About recovery",
+      "qs": [
+        "How long will recovery take?",
+        "What kind of therapy will be needed to rebuild strength?",
+        "What long-term symptoms should we expect?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact amount of toxin that is lethal to a human is not known. Estimates have been made from studies in other animals.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although the precise lethal dose for humans is unknown, extrapolations have been made from primate studies."
+        }
+      ]
+    },
+    {
+      "text": "It is not known whether the gastrointestinal symptoms of foodborne botulism are caused by the botulinum toxin itself, by other substances produced by the bacteria, or by other bacteria in the spoiled food.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Whether gastrointestinal signs and symptoms are caused by botulinum neurotoxin, other clostridial products, or nonclostridial substances related to food spoilage is unknown."
+        }
+      ]
+    },
+    {
+      "text": "The sensitivity and specificity of nerve conduction studies and electromyography for diagnosing botulism are not known.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The sensitivity and specificity of EMG, RNS, and NCSs for diagnosing botulism are unknown."
+        }
+      ]
+    }
+  ]
+}

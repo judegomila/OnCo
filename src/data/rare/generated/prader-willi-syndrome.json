@@ -1,0 +1,1170 @@
+{
+  "orpha": "739",
+  "slug": "prader-willi-syndrome",
+  "name": "Prader-Willi syndrome",
+  "synonyms": [
+    "Prader-Labhart-Willi syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:739",
+      "url": "https://www.orpha.net/en/disease/detail/739",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Holm 1993: Prader-Willi syndrome: consensus diagnostic criteria",
+      "url": "https://doi.org/10.1542/peds.91.2.398",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Goldstone 2008: Recommendations for the diagnosis and management of Prader-Willi syndrome",
+      "url": "https://doi.org/10.1210/jc.2008-0649",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Soni 2007: The course and outcome of psychiatric illness in people with Prader-Willi syndrome: implications for management and treatment",
+      "url": "https://doi.org/10.1111/j.1365-2788.2006.00895.x",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Crinò 2018: Obesity management in Prader-Willi syndrome: current perspectives",
+      "url": "https://doi.org/10.2147/dmso.s141352",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Dykens 2003: Psychiatric disorders in Prader-Willi syndrome: epidemiology and management",
+      "url": "https://doi.org/10.2165/00023210-200317030-00003",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Emerick 2013: Endocrine manifestations and management of Prader-Willi syndrome",
+      "url": "https://doi.org/10.1186/1687-9856-2013-14",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Schwartz 2021: Behavioral features in Prader-Willi syndrome (PWS): consensus paper from the International PWS Clinical Trial Consortium",
+      "url": "https://doi.org/10.1186/s11689-021-09373-2",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Butler 2019: Prader-Willi Syndrome - Clinical Genetics, Diagnosis and Treatment Approaches: An Update",
+      "url": "https://doi.org/10.2174/1573396315666190716120925",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Tauber 2021: Endocrine disorders in Prader-Willi syndrome: a model to understand and treat hypothalamic dysfunction",
+      "url": "https://doi.org/10.1016/s2213-8587(21)00002-4",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Cheon 2016: Genetics of Prader-Willi syndrome and Prader-Will-Like syndrome",
+      "url": "https://doi.org/10.6065/apem.2016.21.3.126",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Muscogiuri 2021: Obesity in Prader-Willi syndrome: physiopathological mechanisms, nutritional and pharmacological approaches",
+      "url": "https://doi.org/10.1007/s40618-021-01574-9",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Fountain 2016: Prader-Willi Syndrome and Schaaf-Yang Syndrome: Neurodevelopmental Diseases Intersecting at the MAGEL2 Gene",
+      "url": "https://doi.org/10.3390/diseases4010002",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Butler 2019: Molecular genetic classification in Prader-Willi syndrome: a multisite cohort study",
+      "url": "https://doi.org/10.1136/jmedgenet-2018-105301",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Tauber 2017: The Use of Oxytocin to Improve Feeding and Social Skills in Infants With Prader-Willi Syndrome",
+      "url": "https://doi.org/10.1542/peds.2016-2976",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Carrel 1999: Growth hormone improves body composition, fat utilization, physical strength and agility, and growth in Prader-Willi syndrome: A controlled study",
+      "url": "https://doi.org/10.1016/s0022-3476(99)70418-x",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Einfeld 2014: A double-blind randomized controlled trial of oxytocin nasal spray in Prader Willi syndrome",
+      "url": "https://doi.org/10.1002/ajmg.a.36653",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "McCandless 2017: Effects of MetAP2 inhibition on hyperphagia and body weight in Prader-Willi syndrome: A randomized, double-blind, placebo-controlled trial",
+      "url": "https://doi.org/10.1111/dom.13021",
+      "kind": "study"
+    },
+    "S32": {
+      "label": "NCT06366464: A Study of Pitolisant in Patients With Prader-Willi Syndrome",
+      "url": "https://clinicaltrials.gov/study/NCT06366464",
+      "kind": "trial"
+    },
+    "S33": {
+      "label": "NCT07348601: A Study of CSTI-500 in Patients With Prader-Willi Syndrome",
+      "url": "https://clinicaltrials.gov/study/NCT07348601",
+      "kind": "trial"
+    },
+    "S39": {
+      "label": "NCT06772597: A Study of Setmelanotide in Patients With Prader-Willi Syndrome",
+      "url": "https://clinicaltrials.gov/study/NCT06772597",
+      "kind": "trial"
+    },
+    "S40": {
+      "label": "NCT05938543: Cerebellar TMS and Satiety in Prader-Willi Syndrome",
+      "url": "https://clinicaltrials.gov/study/NCT05938543",
+      "kind": "trial"
+    },
+    "S41": {
+      "label": "NCT05939453: Impact of Bright Light Therapy on Prader-Willi Syndrome",
+      "url": "https://clinicaltrials.gov/study/NCT05939453",
+      "kind": "trial"
+    },
+    "S42": {
+      "label": "NCT07266324: A 2-Part Study to Assess Efficacy, Safety and Tolerability of BMB-101 for the Treatment of Patients With Prader-Willi Syndrome.",
+      "url": "https://clinicaltrials.gov/study/NCT07266324",
+      "kind": "trial"
+    },
+    "S43": {
+      "label": "NCT07607730: Regulating Together for Prader-Willi Syndrome: A Group Behavioral Therapy for Emotion Dysregulation",
+      "url": "https://clinicaltrials.gov/study/NCT07607730",
+      "kind": "trial"
+    },
+    "S44": {
+      "label": "NCT05791604: The Intervention of Obesity in Children With Prader-Willi Syndrome Using Prebiotics and Probiotics",
+      "url": "https://clinicaltrials.gov/study/NCT05791604",
+      "kind": "trial"
+    },
+    "S45": {
+      "label": "NCT06901245: Tirzepatide in PWS, HO and GNSO",
+      "url": "https://clinicaltrials.gov/study/NCT06901245",
+      "kind": "trial"
+    },
+    "S50": {
+      "label": "NCT06144645: A Clinical Evaluation of Non-Invasive Vagus Nerve Stimulation for Temper Outbursts in People With PWS",
+      "url": "https://clinicaltrials.gov/study/NCT06144645",
+      "kind": "trial"
+    },
+    "S52": {
+      "label": "FDA label: VYKAT XR",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0e745e85-9512-e360-e063-6394a90aebf1",
+      "kind": "label"
+    },
+    "S53": {
+      "label": "FDA label: Norditropin",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1058e17c-9261-459c-a3e6-fae38d196c14",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Prader-Willi syndrome is a rare genetic condition that affects brain development. Babies with this condition often have weak muscles, trouble feeding, and little interest in food. Later, usually after age 2 or 3, they may gain weight, not feel full, and have an uncontrolled appetite.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Its main characteristics include neonatal hypotonia, poor feeding, and lack of appetite in infancy, followed by weight gain, lack of satiety, and uncontrolled appetite, frequently after the age of 2-3 years."
+      },
+      {
+        "src": "S11",
+        "quote": "Prader-Willi syndrome is a rare genetic neurodevelopmental disorder resulting from the loss of expression of maternally imprinted genes located in the paternal chromosomal region, 15q11-13."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Prader-Willi syndrome is a genetic imprinting disorder caused by loss of expression of genes on the paternal chromosome 15q11-q13. In a large study of 510 people, 60% had a deletion, 36% had maternal uniparental disomy, and 4% had an imprinting defect.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Prader-Willi Syndrome (PWS) is a neurodevelopmental genomic imprinting disorder with lack of expression of genes inherited from the paternal chromosome 15q11-q13 region usually from paternal 15q11-q13 deletions (about 60%) or maternal uniparental disomy 15 or both 15s from the mother (about 35%)."
+        },
+        {
+          "src": "S18",
+          "quote": "We summarised genetic data from 510 individuals with PWS and 303 (60%) had the 15q11-q13 deletion; 185 (36%) with UPD15 and 22 (4%) with imprinting defects."
+        }
+      ]
+    },
+    {
+      "text": "The condition has two main phases. In infancy, there is low muscle tone, feeding difficulties, and failure to thrive. From as early as age 2, severe overeating behaviour begins, and people will become severely obese unless their food intake is strictly controlled.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "In infancy there is a failure to thrive, muscular hypotonia, genital hypoplasia, respiratory problems, and feeding difficulties. From as early as 2 years of age, an altered phenotype becomes apparent with evidence of mild developmental delay and learning disabilities and the onset of severe overeating behavior resulting from an abnormal satiety response to food intake."
+        },
+        {
+          "src": "S6",
+          "quote": "Subjects with PWS will become severely obese unless their food intake is strictly controlled."
+        }
+      ]
+    },
+    {
+      "text": "Problems with the hypothalamus (a part of the brain) are thought to cause many features of the condition. These include overeating, unstable temperature, high pain threshold, breathing problems during sleep, and several hormone problems such as low growth hormone, low adrenal hormones, low sex hormones, and low thyroid hormones.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Hypothalamic dysfunction has been implicated in many manifestations of this syndrome including hyperphagia, temperature instability, high pain threshold, sleep disordered breathing, and multiple endocrine abnormalities. These include growth hormone deficiency, central adrenal insufficiency, hypogonadism, hypothyroidism, and complications of obesity such as type 2 diabetes mellitus."
+        }
+      ]
+    },
+    {
+      "text": "Caring for someone with this condition needs a team approach. Key steps include early diagnosis with genetic tests, starting and monitoring growth hormone therapy in early childhood, managing the food environment, regular exercise, and planning the move from child to adult services.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis and management of this complex disorder requires a multidisciplinary approach with particular emphasis on the importance of early diagnosis using accredited genetic testing, use and monitoring of GH therapy from early childhood, control of the food environment and regular exercise, appropriate management of transition, consideration of group home placement in adulthood, and distinction of behavioral problems from psychiatric illness."
+        }
+      ]
+    },
+    {
+      "text": "PWS is associated with a characteristic behavioural pattern that includes severe overeating and other challenges such as temper outbursts and anxiety. Psychiatric illness in people with PWS resembles an affective disorder, and those with the maternal uniparental disomy subtype may have a more severe course.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Prader-Willi syndrome (PWS) is a rare neurodevelopmental genetic disorder associated with a characteristic behavioral phenotype that includes severe hyperphagia and a variety of other behavioral challenges such as temper outbursts and anxiety."
+        },
+        {
+          "src": "S5",
+          "quote": "The results confirm previous findings that psychiatric illness in people with PWS resembles an affective disorder. Individuals with the maternal uniparental disomy genetic subtype had a more severe course of illness than those with the deletion genetic subtype in terms of a greater risk of recurrence, more episodes, higher incidence and a possibly poorer response to medication with more side-effects."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth worldwide",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "We summarised genetic data from 510 individuals with PWS and 303 (60%) had the 15q11-q13 deletion; 185 (36%) with UPD15 and 22 (4%) with imprinting defects."
+        }
+      ],
+      "value": "60% deletion, 36% UPD, 4% imprinting defect"
+    },
+    {
+      "text": "Hypotonia is very frequent",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Hypotonia in 80-99%"
+    },
+    {
+      "text": "Obesity",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The syndrome is considered the most common genetic cause of obesity, occurring in 1:10,000-1:30,000 live births."
+        }
+      ],
+      "value": "Most common genetic cause of obesity"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Sudden death has been reported in children with Prader-Willi syndrome (PWS) who started growth hormone and had risk factors such as severe obesity, a history of blocked airway or sleep apnoea, or an unexplained chest infection. Children should be checked for airway problems before starting treatment, and treatment should be paused if increased snoring or new sleep apnoea appears during treatment.",
+      "evidence": [
+        {
+          "src": "S53",
+          "quote": "There have been reports of sudden death after initiating therapy with somatropin in pediatric patients with Prader-Willi syndrome who had one or more of the following risk factors: severe obesity, history of upper airway obstruction or sleep apnea, or unidentified respiratory infection. Male patients with one or more of these factors may be at greater risk than females. Patients with Prader-Willi syndrome should be evaluated for signs of upper airway obstruction and sleep apnea before initiation of treatment with somatropin. If, during treatment with NORDITROPIN, patients show signs of upper airway obstruction (including onset of or increased snoring) and/or new onset sleep apnea, treatment should be interrupted."
+        }
+      ],
+      "sign": "Increased snoring or new sleep apnoea during growth hormone treatment"
+    },
+    {
+      "text": "High blood sugar, including a serious condition called diabetic ketoacidosis, has been reported with VYKAT XR. Signs of ketoacidosis include nausea, vomiting, stomach pain, feeling unwell, and shortness of breath. Blood sugar and HbA1c should be checked during treatment.",
+      "evidence": [
+        {
+          "src": "S52",
+          "quote": "Hyperglycemia, including diabetic ketoacidosis, has been reported. During treatment, monitor fasting glucose and HbA1c. Monitor fasting glucose more frequently during first few weeks of treatment in patients with risk factors for hyperglycemia."
+        },
+        {
+          "src": "S52",
+          "quote": "Signs and symptoms of ketoacidosis include nausea, vomiting, abdominal pain, generalized malaise and shortness of breath."
+        }
+      ],
+      "sign": "Nausea, vomiting, abdominal pain, malaise, or shortness of breath during VYKAT XR treatment"
+    }
+  ],
+  "how": [
+    {
+      "text": "Prader-Willi syndrome is a complex condition affecting many body systems. It happens because certain genes on chromosome 15, in the area called 15q11.2-q13, do not work as they should. These are the genes that are normally active from the father.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Prader-Willi syndrome (PWS) is a complex multisystem disorder due to the absent expression of the paternally active genes in the PWS critical region on chromosome 15 (15q11.2-q13)."
+        }
+      ]
+    },
+    {
+      "text": "Problems with the development and function of the hypothalamus cause most features of Prader-Willi syndrome. This includes poor feeding at birth, excessive weight gain, early severe obesity, hormonal deficiencies, behavioural problems, and dysautonomia.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Impaired hypothalamic development and function is the cause of most of the phenotypes comprising the developmental trajectory of Prader-Willi syndrome: from anorexia at birth to excessive weight gain preceding hyperphagia, and early severe obesity with hormonal deficiencies, behavioural problems, and dysautonomia."
+        }
+      ]
+    },
+    {
+      "text": "In infancy, this causes hypotonia, poor suck, and failure to thrive.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In infancy it is characterized by hypotonia with poor suck resulting in failure to thrive."
+        }
+      ]
+    },
+    {
+      "text": "From as early as age 2, severe overeating behaviour begins, resulting from an abnormal satiety response to food intake.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "From as early as 2 years of age, an altered phenotype becomes apparent with evidence of mild developmental delay and learning disabilities and the onset of severe overeating behavior resulting from an abnormal satiety response to food intake."
+        }
+      ]
+    },
+    {
+      "text": "As the child ages, developmental delay, cognitive disability, and behaviour problems become evident.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "As the child ages, other manifestations such as developmental delay, cognitive disability, and behavior problems become evident."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Decreased fetal movement and growth restriction may be observed.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Before birth, decreased fetal movements and growth restriction are observed with lower birth weight than siblings (phase 0)."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "In early infancy (0-9 months), hypotonia, poor suck, and failure to thrive lead to poor feeding and reduced appetite.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In early infancy (phase 1), hypotonia, poor suck and failure to thrive led to poor feeding and reduced appetite initially (0–9 months of age); from 9 to around 24 months of life, both feeding and appetite improve and weight increases at a normal rate."
+        }
+      ],
+      "age": "0-9 months",
+      "title": "Early infancy"
+    },
+    {
+      "text": "From 9 to around 24 months, feeding and appetite improve and weight increases at a normal rate.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In early infancy (phase 1), hypotonia, poor suck and failure to thrive led to poor feeding and reduced appetite initially (0–9 months of age); from 9 to around 24 months of life, both feeding and appetite improve and weight increases at a normal rate."
+        }
+      ],
+      "age": "9-24 months",
+      "title": "Late infancy"
+    },
+    {
+      "text": "From about age 2, appetite and interest in food increase, and weight gain begins. Overeating, not feeling full, and obesity become more obvious by school age.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Starting from 2 years (phase 2), patients begin to gain weight due to a progressive increase in appetite and food interest. Hyperphagia, lack of satiety and obesity become prominent by school age (median age of onset: 8 years) and predominate during childhood (phase 3) through adulthood, although most but not all adults may develop satiety and resolution of food seeking (phase 4)."
+        }
+      ],
+      "age": "2 years and older",
+      "title": "Childhood and beyond"
+    }
+  ],
+  "body": [
+    {
+      "text": "Hypothalamic dysfunction affects satiety control, leading to hyperphagia. There is also impaired development of the ghrelin and oxytocin systems.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Impaired hypothalamic development and function is the cause of most of the phenotypes comprising the developmental trajectory of Prader-Willi syndrome: from anorexia at birth to excessive weight gain preceding hyperphagia, and early severe obesity with hormonal deficiencies, behavioural problems, and dysautonomia."
+        },
+        {
+          "src": "S11",
+          "quote": "Additionally, as a result of hypothalamic dysfunction, oxytocin and ghrelin systems are impaired in most patients."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Hypotonia is very frequent (80-99%), and motor delay is also very frequent (80-99%).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Motor delay: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "Growth hormone deficiency, hypogonadism, hypothyroidism, and central adrenal insufficiency are common.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "These include growth hormone deficiency, central adrenal insufficiency, hypogonadism, hypothyroidism, and complications of obesity such as type 2 diabetes mellitus."
+        }
+      ],
+      "part": "Endocrine system",
+      "name": "Endocrine system"
+    },
+    {
+      "text": "People with PWS have lower lean body mass and higher fat mass compared with people with simple obesity at similar body mass index. Fat is typically distributed to the trunk and proximal limbs, with less visceral fat.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Lean body mass is lower while fat mass is higher in subjects with PWS compared with subjects with simple obesity having similar body mass index (BMI)."
+        },
+        {
+          "src": "S14",
+          "quote": "The excessive fat mass in subjects with PWS is typically distributed to the trunk and to the proximal extremity of the limbs, with a lower trunk-to-appendicular fat mass ratio and prevalent subcutaneous and less visceral fat accumulation."
+        }
+      ],
+      "part": "Body composition",
+      "name": "Body composition"
+    },
+    {
+      "text": "Cryptorchidism (undescended testicles) is very frequent (80-99%), and small scrotum and hypoplastic labia majora are frequent (30-79%).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cryptorchidism: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Small scrotum: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoplastic labia majora: Frequent (79-30%)."
+        }
+      ],
+      "part": "Genitals",
+      "name": "Genitals"
+    },
+    {
+      "text": "Short stature, scoliosis, osteoporosis, and increased susceptibility to fractures are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Osteoporosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Increased susceptibility to fractures: Frequent (79-30%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "Obstructive sleep apnea, central sleep apnea, and abnormal rapid eye movement sleep are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Obstructive sleep apnea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Central sleep apnea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal rapid eye movement sleep: Frequent (79-30%)."
+        }
+      ],
+      "part": "Sleep",
+      "name": "Sleep"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Blood sugar, HbA1c, cholesterol, and blood pressure should be checked regularly from childhood in everyone with PWS. A glucose tolerance test should be done in people with PWS and obesity at puberty and in adulthood.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Periodic and regular evaluation of glucose levels, glycosylated hemoglobin (HbA1c), lipid profile and blood pressure should be recommended in all subjects with PWS since childhood. An oral glucose tolerance test (OGTT) should be performed in subjects with PWS and obesity at pubertal and adult age."
+        }
+      ],
+      "organ": "Metabolic",
+      "test": "Glucose, HbA1c, lipid profile, blood pressure",
+      "who": "All people with PWS",
+      "start": "Since childhood",
+      "repeat": "Periodic and regular"
+    },
+    {
+      "text": "Once type 2 diabetes is diagnosed, people with PWS should have yearly checks for eye, kidney, and nerve problems, high blood pressure, and heart disease.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "However, at the time of diagnosis of T2DM and thereafter, screening for microvascular complications (retinopathy, nephropathy and neuropathy), hypertension and cardiovascular disease should be carried out annually."
+        }
+      ],
+      "organ": "Diabetic complications",
+      "test": "Retinopathy, nephropathy, neuropathy, hypertension, cardiovascular disease",
+      "who": "People with PWS and type 2 diabetes",
+      "start": "At diagnosis of type 2 diabetes",
+      "repeat": "Annually"
+    },
+    {
+      "text": "People with PWS should be checked for airway blockage and sleep apnoea before starting growth hormone. If these signs appear during treatment, the treatment should be paused.",
+      "evidence": [
+        {
+          "src": "S53",
+          "quote": "Patients with Prader-Willi syndrome should be evaluated for signs of upper airway obstruction and sleep apnea before initiation of treatment with somatropin. If, during treatment with NORDITROPIN, patients show signs of upper airway obstruction (including onset of or increased snoring) and/or new onset sleep apnea, treatment should be interrupted."
+        }
+      ],
+      "organ": "Respiratory",
+      "test": "Upper airway obstruction and sleep apnea",
+      "who": "People with PWS starting or on growth hormone",
+      "start": "Before starting growth hormone",
+      "repeat": "During treatment"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on clinical features that change as the person gets older. In infancy, low muscle tone is the main sign. In adolescence and adulthood, obesity, mild learning difficulties, and behaviour problems (especially around food) cause physical and developmental disability.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis of Prader-Willi syndrome (PWS) is based on clinical findings that change with age. Hypotonia is prominent in infancy. Obesity, mild mental retardation or learning disability, and behavior problems, especially in association with food and eating, result in a debilitating physical and developmental disability in adolescence and adulthood."
+        }
+      ]
+    },
+    {
+      "text": "DNA methylation analysis is the best first test if PWS is suspected. It is the only test that can diagnose PWS in all three genetic types and can tell PWS apart from Angelman syndrome in deletion cases. A positive result is enough for a clinical diagnosis.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "DNA methylation analysis is the most efficient way to start the genetic workup if PWS is suspected clinically. DNA methylation analysis is the only technique that will diagnose PWS in all 3 molecular classes and differentiate PWS from AS in deletion cases, and a methylation analysis consistent with PWS is sufficient for clinical diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Although methylation analysis is the standard test, it cannot tell which genetic type is present (deletion, uniparental disomy, or imprinting defect). So chromosome analysis should also be done to look for a deletion and to find any other chromosome problems.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Although, the methylation analysis is the gold standard technique for detecting PWS, it cannot distinguish the molecular class (i.e., deletion, UPD, or ID). Therefore, cytogenetic analysis should also be performed, not only to look for a 15q11-q13 deletion, but to find other chromosomal abnormalities."
+        }
+      ]
+    },
+    {
+      "text": "PWS is Prader-Willi syndrome. In 1993, doctors agreed on a set of signs to diagnose it. But in a group of 90 people whose DNA confirmed PWS, 17% did not meet those signs. So the researchers suggested new signs to lead doctors to do DNA tests. These signs are learning difficulties, eating too much, weight around the middle, and underactive sex hormones from the brain.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Even though consensus clinical diagnostic criteria for PWS were established in 1993, 17% of 90 patients with a molecular PWS diagnosis did not fulfill the consensus clinical diagnostic criteria. Therefore, they suggested new criteria to prompt DNA testing for PWS (cognitive impairment, excessive eating, central obesity, and hypothalamic hypogonadism)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Prader-Willi-like syndrome (PWLS) has some of the same features as PWS. But the genetic causes of these rare conditions are different. This means the broken gene functions in PWLS are likely in pathways that matter for PWS features. The main signs reported in PWLS are low muscle tone, obesity, short limbs, and delayed development. But the PWLS look and genetic causes vary widely.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "PWLS share features of the PWS phenotype, however the genetic basis of these rare disorders differs. The implication is that the gene functions disrupted in PWLS are likely to lie in genetic pathways that are important for the development of PWS phenotypes. The main clinical manifestations of PWLS were reported including hypotonia, obesity, short extremities, and delayed development. However, PWLS phenotype is clinically and genetically heterogeneous."
+        }
+      ],
+      "name": "Prader-Will-Like syndrome"
+    },
+    {
+      "text": "Schaaf-Yang syndrome is caused by certain changes in the father’s copy of the MAGEL2 gene. It shares many features with PWS, but it is also different. It is marked by tight joints and a very high rate of autism spectrum disorder, up to 75% of people affected.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Truncating point mutations of the paternal allele of MAGEL2 cause Schaaf-Yang syndrome, which has significant phenotypic overlap with PWS, but is also clinically distinct; based on the presence of joint contractures, and a particularly high prevalence of autism spectrum disorder (up to 75% of affected individuals)."
+        }
+      ],
+      "name": "Schaaf-Yang syndrome"
+    },
+    {
+      "text": "A single missing copy of the USP7 gene causes low muscle tone, underactive sex hormones, and delayed development or learning difficulties. These are similar to PWS and Schaaf-Yang syndrome. These people also had a high rate of autism spectrum disorder, like in Schaaf-Yang syndrome. Also, five of the seven people with a USP7 change had seizures. This is a higher rate than in PWS (10% to 20%) or Schaaf-Yang syndrome (only one reported case).",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The seven individuals with USP7 haploinsufficiency manifested hypotonia, hypogonadism, and developmental delay/intellectual disability, similar to both PWS and Schaaf-Yang syndrome. A high prevalence of ASD, similar to that seen in Schaaf-Yang syndrome, was noted in these individuals. In addition, five out of seven individuals with USP7 mutation had seizures, indicating a higher prevalence than in PWS (10%–20%) or Schaaf-Yang syndrome (only one described case)."
+        }
+      ],
+      "name": "USP7 haploinsufficiency"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "VYKAT XR (diazoxide) is used to treat overeating in adults and children aged 4 and older with Prader-Willi syndrome. High blood sugar, including a serious condition called diabetic ketoacidosis, has been reported. Swelling, including serious reactions from too much fluid in the body, has been reported.",
+      "evidence": [
+        {
+          "src": "S52",
+          "quote": "VYKAT XR is indicated for the treatment of hyperphagia in adults and pediatric patients 4 years of age and older with Prader-Willi syndrome (PWS)."
+        },
+        {
+          "src": "S52",
+          "quote": "Hyperglycemia, including diabetic ketoacidosis, has been reported. During treatment, monitor fasting glucose and HbA1c."
+        },
+        {
+          "src": "S52",
+          "quote": "Risk of Fluid Overload : Edema, including severe reactions associated with fluid overload, has been reported. Monitor for signs or symptoms of edema or fluid overload."
+        }
+      ],
+      "name": "VYKAT XR (diazoxide)",
+      "use": "Hyperphagia",
+      "watch": "Hyperglycemia, including diabetic ketoacidosis; fluid overload",
+      "standing": "Approved"
+    },
+    {
+      "text": "NORDITROPIN (recombinant human growth hormone) is used to treat poor growth in children with Prader-Willi syndrome. There have been reports of sudden death after starting somatropin (growth hormone) in children with PWS who had one or more of these risk factors: severe obesity, a history of blocked upper airway or sleep apnoea, or an unexplained chest infection.",
+      "evidence": [
+        {
+          "src": "S53",
+          "quote": "NORDITROPIN is a recombinant human growth hormone indicated for: • Pediatric : Treatment of pediatric patients with growth failure due to inadequate secretion of endogenous growth hormone (GH), short stature associated with Noonan syndrome, short stature associated with Turner syndrome, short stature born small for gestational age (SGA) with no catch-up growth by age 2 to 4 years, Idiopathic Short Stature (ISS), and growth failure due to Prader-Willi Syndrome ( 1.1 )"
+        },
+        {
+          "src": "S53",
+          "quote": "There have been reports of sudden death after initiating therapy with somatropin in pediatric patients with Prader-Willi syndrome who had one or more of the following risk factors: severe obesity, history of upper airway obstruction or sleep apnea, or unidentified respiratory infection."
+        }
+      ],
+      "name": "NORDITROPIN (recombinant human growth hormone)",
+      "use": "Growth failure due to Prader-Willi syndrome",
+      "watch": "Sudden death in children with risk factors",
+      "standing": "Approved"
+    },
+    {
+      "text": "Growth hormone treatment in children with PWS sped up growth, lowered body fat percentage, and increased the body’s use of fat for energy. It did not clearly raise the total energy the body uses at rest. It also improved the strength of breathing muscles, physical strength, and agility.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "GH treatment of children with PWS accelerated growth, decreased percent body fat, and increased fat oxidation but did not significantly increase total REE. Improvements in respiratory muscle strength, physical strength, and agility also occurred, suggesting that GH treatment may have value in reducing some physical disabilities experienced by children with PWS."
+        }
+      ],
+      "name": "Growth hormone (study evidence)",
+      "use": "Body composition, growth, physical function",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Eating less, being active, and managing behaviour are key to preventing and managing obesity in PWS. But even with all the treatments available, losing weight and keeping it off is very hard to achieve.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Consequently, dietary restriction, physical activity, and behavior management are fundamental in the prevention and management of obesity in PWS. In spite of all available therapeutic tools, however, successful weight loss and maintenance are hardly accomplished."
+        }
+      ],
+      "name": "Dietary restriction, physical activity, behavior management",
+      "use": "Obesity prevention and management",
+      "watch": "Successful weight loss and maintenance are hardly accomplished",
+      "standing": "In use"
+    },
+    {
+      "text": "A type of antidepressant called a selective serotonin reuptake inhibitor is often used. Any helpful effects may reflect basic disease processes in PWS. Mood-stabilising drugs were found to help little, and the reasons for this are looked at.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Selective serotonin reuptake inhibitor medication is frequently used, and beneficial effects may reflect fundamental pathological processes in PWS. Mood-stabilizing medication was found to be of little benefit and reasons for this are examined."
+        }
+      ],
+      "name": "Selective serotonin reuptake inhibitors",
+      "use": "Psychiatric illness",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Although proper drug trials have not yet been done, SSRIs (a type of antidepressant) have helped reduce skin picking, compulsive behaviour, and aggressive outbursts in some people with Prader-Willi syndrome. Atypical antipsychotic drugs have also helped people with psychotic features or extreme aggression and impulsivity.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Although formal drug studies have yet to be conducted, SSRIs have been effective in reducing skin picking, compulsivity and aggressive episodes in some individuals with Prader-Willi syndrome. Atypical antipsychotics have also proven helpful in persons with psychotic features or extreme aggression and impulsivity."
+        }
+      ],
+      "name": "SSRIs and atypical antipsychotics",
+      "use": "Skin picking, compulsivity, aggression, psychotic features",
+      "watch": "Formal drug studies have yet to be conducted",
+      "standing": "In use"
+    },
+    {
+      "text": "Two types of medicine may help people with PWS manage their weight and blood sugar. These are drugs that work like a hormone called glucagon-like peptide-1, and drugs that block an enzyme called DPP-4. They are described as valid and effective options for weight management and HbA1c control.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs) and dipeptidyl peptidase-4 (DPP-4) inhibitors represent both valid and effective options to enhance weight management and HbA1c control in subjects with PWS."
+        }
+      ],
+      "name": "GLP-1 receptor agonists and DPP-4 inhibitors",
+      "use": "Weight management and HbA1c control",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In a small early study, 21 children and young people with PWS took metformin. They had signs of insulin resistance and high blood sugar on a glucose test. The study found that their food-related worry and anxiety got better, but their weight did not go down. Also, 7 out of 10 boys had to stop the medicine after 1 to 2 days because their behaviour got much worse.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In a pilot study of 21 children and adolescents with PWS with insulin resistance and glucose intolerance on OGTT that started for this reason treatment with metformin, it has been observed an improvement of food-related distress and anxiety, evaluated by Hyperphagia Questionnaire (HQ) however without a reduction in body weight. In addition, 7 out of 10 males had to stop metformin after 1–2 days for a marked deterioration in behavior."
+        }
+      ],
+      "name": "Metformin (pilot study for hyperphagia)",
+      "use": "Food-related distress and anxiety",
+      "watch": "No reduction in body weight; marked deterioration in behavior in some males",
+      "standing": "In trials"
+    },
+    {
+      "text": "In an 8-week trial, 62 people with PWS took either topiramate or a dummy pill. The researchers did not know who was taking which. They found that behaviour and food-related scores improved more with topiramate than with the dummy pill. The improvement was greater with a higher dose. However, there was no significant drop in body mass index (BMI).",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "A double-blind randomised placebo-controlled 8-weeks trial was conducted on 62 subjects with PWS to study the efficacy and tolerance of the topiramate on behavioural disorders and it was observed that behaviour and severity scores evaluated by Dykens Hyperphagia Questionnaire (DHK) improved significantly more over time in topiramate group versus placebo group, with a significant dose–effect relationship, however, without a significant reduction of BMI."
+        }
+      ],
+      "name": "Topiramate",
+      "use": "Behavioral disorders and hyperphagia",
+      "watch": "No significant reduction of BMI",
+      "standing": "In trials"
+    },
+    {
+      "text": "A medicine called beloranib blocks a protein called MetAP2. In people with PWS, it caused a real and meaningful drop in weight and in food-related behaviours. Research into beloranib has stopped. However, blocking MetAP2 is a new way to treat overeating and obesity.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "MetAP2 inhibition with beloranib produced statistically significant and clinically meaningful improvements in hyperphagia-related behaviours and weight loss in participants with PWS. Although investigation of beloranib has ceased, inhibition of MetAP2 is a novel mechanism for treating hyperphagia and obesity."
+        }
+      ],
+      "name": "Beloranib",
+      "use": "Hyperphagia and obesity",
+      "watch": "Investigation has ceased",
+      "standing": "Stopped"
+    },
+    {
+      "text": "In a trial of 30 people aged 12 to 30, intranasal oxytocin did not improve the measures tested. The only clear difference was more temper outbursts with the higher dose. The authors suggest the spray may not work because the body's own release of oxytocin matters.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Thirty individuals with PWS aged 12-30 years participated in an 18-week randomized double-blind placebo-controlled crossover trial."
+        },
+        {
+          "src": "S24",
+          "quote": "Oxytocin had little impact on any measure. The only significant difference found between the baseline, oxytocin, and placebo measures was an increase in temper outbursts (P = 0.023) with higher dose oxytocin. The lack of effect of oxytocin nasal spray may reflect the importance of endogenous release of oxytocin in response to exogenous oxytocin."
+        }
+      ],
+      "name": "Oxytocin nasal spray (older study)",
+      "use": "PWS symptoms",
+      "watch": "Increase in temper outbursts with higher dose",
+      "standing": "In trials"
+    },
+    {
+      "text": "In a small study of 18 babies under 6 months, a short course of intranasal oxytocin was well tolerated. Sucking improved in most babies, and social skills also improved.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "We enrolled 18 infants with PWS under 6 months old (6 infants in each step) who received 4 IU of OXT either every other day, daily, or twice daily."
+        },
+        {
+          "src": "S19",
+          "quote": "No adverse events were reported. No dose effect was observed. Sucking assessed by the Neonatal Oral-Motor Scale was abnormal in all infants at baseline and normalized in 88% after treatment."
+        },
+        {
+          "src": "S19",
+          "quote": "OXT is well tolerated in infants with PWS and improves feeding and social skills. These results open perspectives for early treatment in neurodevelopment diseases with feeding problems."
+        }
+      ],
+      "name": "Oxytocin (infant study)",
+      "use": "Feeding and social skills in infants",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Bariatric surgery can be considered, especially for people with PWS who have life-threatening health problems. It helps lower ghrelin levels and increase the hormone GLP-1. However, long-term weight loss is less effective than in obesity not caused by a syndrome. It should only be considered for selected people with PWS who have psychological support, and only when other treatments have failed or are not available.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "On the other hand, until well-proven medical treatments are available, bariatric surgery can be taken into consideration, especially in PWS patients with life-threatening comorbidities."
+        },
+        {
+          "src": "S14",
+          "quote": "It helps to reduce ghrelin levels and increase Glucagon-like peptide 1 (GLP-1) secretion, even if long-term effects on weight loss are less effective than in non-syndromic obesity. It should be considered only in selected subjects with PWS on psychological support when other therapeutic strategies have failed or are not available."
+        }
+      ],
+      "name": "Bariatric surgery",
+      "use": "Severe obesity with life-threatening comorbidities",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "This is a Phase 3, randomised, double-blind, placebo-controlled, multicentre, global study. It looks at the effectiveness and safety of pitolisant in people with Prader-Willi syndrome. The main goal is to see if pitolisant treats excessive daytime sleepiness (EDS) in people aged 6 and over with Prader-Willi syndrome.",
+      "evidence": [
+        {
+          "src": "S32",
+          "quote": "This is a Phase 3, randomized, double-blind, placebo-controlled, multicenter, global clinical study to assess the efficacy and safety of pitolisant in patients living with Prader-Willi syndrome. The primary objective of this study is to evaluate the efficacy of pitolisant in treating excessive daytime sleepiness (EDS) in patients ≥6 years of age with Prader-Willi syndrome."
+        }
+      ],
+      "name": "Pitolisant",
+      "use": "Excessive daytime sleepiness",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "This is a proof-of-concept, open-label, dose-escalation study. It looks at the safety, tolerability, how the body handles the drug, and the effectiveness of CSTI-500. It is for people aged 13 to 50 with genetically confirmed Prader-Willi syndrome (PWS).",
+      "evidence": [
+        {
+          "src": "S33",
+          "quote": "This is a proof-of-concept, open-label, dose-escalation study to evaluate the safety, tolerability, pharmacokinetics, and efficacy of CSTI-500 in participants with genetically confirmed Prader-Willi Syndrome (PWS) who are 13 to 50 years of age."
+        }
+      ],
+      "name": "CSTI-500",
+      "use": "PWS",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "This is a Phase 2, open-label study. It looks at the safety and effectiveness of setmelanotide. It is for people aged 6 to 65 with obesity caused by Prader-Willi syndrome (PWS).",
+      "evidence": [
+        {
+          "src": "S39",
+          "quote": "This is a Phase 2, open-label study designed to assess the safety and efficacy of setmelanotide in patients with obesity due to Prader-Willi Syndrome (PWS) who are 6 to 65 years of age."
+        }
+      ],
+      "name": "Setmelanotide",
+      "use": "Obesity due to PWS",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "This study compares the effectiveness of a weight loss medicine called Tirzepatide. It is given to young adults with Prader-Willi syndrome and/or hypothalamic obesity. It is compared with young adults who have obesity not caused by a genetic syndrome or medical condition.",
+      "evidence": [
+        {
+          "src": "S45",
+          "quote": "This research study is comparing the effectiveness of a weight loss medication called Tirzepatide in young adults with Prader-Willi Syndrome and/or hypothalamic obesity, as compared to young adults with obesity that is unrelated to a genetic syndrome or underlying medical cause."
+        }
+      ],
+      "name": "Tirzepatide",
+      "use": "Weight loss",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "The goal of this clinical trial is to look at the safety and effects of a new drug called BMB-101. It is for people with Prader-Willi syndrome (PWS).",
+      "evidence": [
+        {
+          "src": "S42",
+          "quote": "The goal of this clinical trial is to evaluate the safety and effects of a new drug called BMB-101 in people with Prader-Willi Syndrome (PWS)."
+        }
+      ],
+      "name": "BMB-101",
+      "use": "PWS",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "The goal of the VNS4PWS study is to test the effectiveness, safety, and acceptability of a treatment called transcutaneous vagus nerve stimulation (tVNS). It is for people with PWS.",
+      "evidence": [
+        {
+          "src": "S50",
+          "quote": "The goal of the VNS4PWS clinical study is to test the efficacy, safety, and acceptability of transcutaneous vagus nerve stimulation (tVNS) treatment in people with PWS."
+        }
+      ],
+      "name": "Transcutaneous vagus nerve stimulation",
+      "use": "Temper outbursts",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "This study uses a non-invasive technique called transcranial magnetic stimulation (TMS). It looks at overeating and fullness in Prader-Willi syndrome. TMS is a non-invasive way to stimulate the brain. It uses a magnetic field to change brain activity.",
+      "evidence": [
+        {
+          "src": "S40",
+          "quote": "This study uses a noninvasive technique called transcranial magnetic stimulation (TMS) to study hyperphagia and satiety in Prader-Willi syndrome. TMS is a noninvasive way of stimulating the brain, using a magnetic field to change activity in the brain."
+        }
+      ],
+      "name": "Transcranial magnetic stimulation",
+      "use": "Hyperphagia and satiety",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "This is a clinical trial with a placebo. It will test whether light therapy can be enough to treat excessive daytime sleepiness in people with Prader-Willi Syndrome.",
+      "evidence": [
+        {
+          "src": "S41",
+          "quote": "This is a placebo controlled clinical trial to assess the utility of light therapy as a sufficient treatment for excessive daytime sleepiness in patients with Prader-Willi Syndrome"
+        }
+      ],
+      "name": "Bright light therapy",
+      "use": "Excessive daytime sleepiness",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "This study aims to help teenagers with Prader-Willi Syndrome and their families learn practical ways to manage irritability, meltdowns, and anxiety. Its main goal is to adapt existing Regulating Together materials into an outpatient group program for emotion dysregulation in Prader-Willi Syndrome. This is intended to improve social and emotional outcomes for young people with the condition.",
+      "evidence": [
+        {
+          "src": "S43",
+          "quote": "The goal of this study is to help teens with Prader-Willi Syndrome (PWS) and their families learn practical strategies for managing issues like irritability, meltdowns, and anxiety. The main objective of the study is: To adapt current Regulating Together materials to create an outpatient group program for emotion dysregulation in Prader-Willi Syndrome (PWS) that will improve psychosocial outcomes for youth with PWS."
+        }
+      ],
+      "name": "Regulating Together group therapy",
+      "use": "Emotion dysregulation, irritability, meltdowns, anxiety",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "This study aims to explore how effective and safe probiotics and prebiotics are for controlling appetite and weight gain in children with Prader-Willi Syndrome.",
+      "evidence": [
+        {
+          "src": "S44",
+          "quote": "Therefore, this study intends to explore the effectiveness and safety of probiotics and prebiotics in controlling appetite and weight gain of PWS children."
+        }
+      ],
+      "name": "Probiotics and prebiotics",
+      "use": "Appetite and weight gain",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "A deletion in the 15q11.2, q13 region is usually sporadic, meaning the chance of it happening again in a family is less than 1%. This is except in rare cases where the father has a balanced chromosomal rearrangement, such as a translocation or inversion. In those cases, the theoretical chance of recurrence can be as high as 25% to 50%.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Deletion 15q11.2–q13 is sporadic (recurrence risk<1%) except in the rare cases where a chromosomal balanced rearrangement (translocation or inversion) is present in the father. In these cases, there is a theoretical recurrence risk as high as 25%–50%."
+        }
+      ],
+      "q": "What is the chance of having another child with PWS if the cause is a deletion?"
+    },
+    {
+      "text": "Maternal uniparental disomy 15 is usually new, with a recurrence risk of less than 1%. This is except when a Robertsonian translocation is present in either parent.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Maternal UPD 15 is typically de novo (recurrence <1%) except if a Robertsonian translocation is present in either parent."
+        }
+      ],
+      "q": "What is the chance of having another child with PWS if the cause is maternal uniparental disomy?"
+    },
+    {
+      "text": "About 15% of people with an imprinting defect have a small deletion in the imprinting centre. This can run in families and has a 50% chance of being passed on when it does. Fathers of children with this deletion should have genetic testing to check whether they carry it. Most people with an imprinting defect have an epigenetic mutation, and the chance of having another child with PWS in this group is less than 1%.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Approximately 15% of those with an imprinting defect have a microdeletion in the IC; this can be familial and has a 50% recurrence risk when it is. Therefore, fathers of children with an IC deletion should have DNA methylation and dosing analysis (or sequence analysis) to determine whether they carry the IC deletion. However, the greater proportion of those with an imprinting defect have an epigenetic mutation and the recurrence risk is <1% for this group."
+        }
+      ],
+      "q": "What is the chance of having another child with PWS if the cause is an imprinting defect?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Always wanting to eat can be very hard for families and those who look after the child. It is vital to stop weight gain from the start. If a child becomes overweight, it is very hard to control how much they eat.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Constant and obsessive food seeking behavior can make life very difficult for both the family and caretakers. Prevention of obesity is mandatory in these patients from the first years of life, because once obesity develops it is difficult to maintain the control of food intake."
+        }
+      ],
+      "title": "Food and daily life"
+    },
+    {
+      "text": "Food plans include eating fewer calories and moving more. You must also watch the child closely around food and keep food locked away.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Dietary approaches include a reduced-calorie diet and increased physical activity, as well as close supervision around food and keeping food locked away."
+        }
+      ],
+      "title": "Food management"
+    },
+    {
+      "text": "Treatment for compulsive and maladaptive behaviours includes behavioural programming, a structured and predictable routine, extra help with transitions, family support, and medication.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Treatment for compulsivity and maladaptive behaviours include: behavioural programming; a structured, predictable routine; extra help with transitions; family support; and pharmacotherapy."
+        }
+      ],
+      "title": "Behavior management"
+    },
+    {
+      "text": "Physical activity and muscle strength training need to be an important part of daily life for people with Prader-Willi Syndrome of all ages. It has been shown that young people with Prader-Willi Syndrome do less overall physical activity than people with obesity without Prader-Willi Syndrome, on both weekends and throughout the week.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Physical activity and muscle force training need to be an important part of daily life in subjects with PWS of all ages. It has been demonstrated that young subjects with PWS engaged in less overall physical activity than subjects with obesity without PWS, on both weekends and throughout the week."
+        }
+      ],
+      "title": "Physical activity"
+    },
+    {
+      "text": "Diagnosing and managing this complex disorder requires a multidisciplinary approach. This places particular emphasis on early diagnosis using accredited genetic testing, using and monitoring growth hormone therapy from early childhood, controlling the food environment and regular exercise, appropriate management of transition, considering group home placement in adulthood, and distinguishing behavioural problems from psychiatric illness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis and management of this complex disorder requires a multidisciplinary approach with particular emphasis on the importance of early diagnosis using accredited genetic testing, use and monitoring of GH therapy from early childhood, control of the food environment and regular exercise, appropriate management of transition, consideration of group home placement in adulthood, and distinction of behavioral problems from psychiatric illness."
+        }
+      ],
+      "title": "Transition to adulthood"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does oxytocin help in PWS?",
+      "a": {
+        "text": "In a small study of 18 babies under 6 months, a short course of intranasal oxytocin was well tolerated. Sucking improved in most babies, and social skills also improved.",
+        "evidence": [
+          {
+            "src": "S19",
+            "quote": "We enrolled 18 infants with PWS under 6 months old (6 infants in each step) who received 4 IU of OXT either every other day, daily, or twice daily."
+          },
+          {
+            "src": "S19",
+            "quote": "No adverse events were reported. No dose effect was observed. Sucking assessed by the Neonatal Oral-Motor Scale was abnormal in all infants at baseline and normalized in 88% after treatment."
+          },
+          {
+            "src": "S19",
+            "quote": "OXT is well tolerated in infants with PWS and improves feeding and social skills. These results open perspectives for early treatment in neurodevelopment diseases with feeding problems."
+          }
+        ]
+      },
+      "b": {
+        "text": "In a trial of 30 people aged 12 to 30, intranasal oxytocin did not improve the measures tested. The only clear difference was more temper outbursts with the higher dose. The authors suggest the spray may not work because the body's own release of oxytocin matters.",
+        "evidence": [
+          {
+            "src": "S24",
+            "quote": "Thirty individuals with PWS aged 12-30 years participated in an 18-week randomized double-blind placebo-controlled crossover trial."
+          },
+          {
+            "src": "S24",
+            "quote": "Oxytocin had little impact on any measure. The only significant difference found between the baseline, oxytocin, and placebo measures was an increase in temper outbursts (P = 0.023) with higher dose oxytocin. The lack of effect of oxytocin nasal spray may reflect the importance of endogenous release of oxytocin in response to exogenous oxytocin."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the prevalence of PWS?",
+      "a": {
+        "text": "Prevalence at birth, Worldwide: 1-9 / 100 000.",
+        "evidence": [
+          {
+            "src": "S1",
+            "quote": "Prevalence at birth, Worldwide: 1-9 / 100 000."
+          }
+        ]
+      },
+      "b": {
+        "text": "Prader-Willi syndrome is the most common genetic cause of obesity. It occurs in about 1 in 10,000 to 1 in 30,000 live births.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "The syndrome is considered the most common genetic cause of obesity, occurring in 1:10,000-1:30,000 live births."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What genetic test confirmed the diagnosis, and which subtype does my child have?",
+        "What does the genetic subtype mean for my child's health and behavior?",
+        "What other tests are needed to check for endocrine problems?"
+      ]
+    },
+    {
+      "when": "Daily care",
+      "qs": [
+        "How should we manage food at home to prevent overeating?",
+        "What kind of physical activity is best for my child?",
+        "How can we help with temper outbursts and anxiety?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Is growth hormone right for my child, and what are the risks?",
+        "What medicines are available for hyperphagia, and what are their side effects?",
+        "How often should we check for diabetes and other health problems?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "No consistent biological marker is yet available for Prader-Willi Syndrome, despite recent research activity in cytogenetics and molecular genetics.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "No consistent biological marker is yet available for PWS in spite of recent research activity in cytogenetics and molecular genetics."
+        }
+      ]
+    },
+    {
+      "text": "We do not fully know why people with Prader-Willi Syndrome eat so much. So far, no medicines have been shown to work well for controlling appetite.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The mechanisms underlying hyperphagia in PWS are not completely known, and to date no drugs have proven their efficacy in controlling appetite."
+        }
+      ]
+    },
+    {
+      "text": "We still do not know exactly what each gene does in Prader-Willi Syndrome. However, studies using mice have given us some clues.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The exact function of each of the genes in determining the PWS phenotype remains to be elucidated, although possible insight has been gained by work with mouse models by multiple investigators."
+        }
+      ]
+    },
+    {
+      "text": "More research is needed on how these medicines affect the body. This is especially true for drugs that help steady mood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Further research is needed regarding the effect of psychotropic medications, particularly mood-stabilizing medication."
+        }
+      ]
+    },
+    {
+      "text": "We need more drug trials. They should go beyond small reports of single patients. They should compare how well behaviour therapies work on their own, or when used with drugs.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Drug trials that move beyond case studies and that assess the relative efficacy of behavioural treatments alone or in combination with pharmacotherapy are sorely needed."
+        }
+      ]
+    }
+  ]
+}

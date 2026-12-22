@@ -1,0 +1,583 @@
+{
+  "orpha": "69061",
+  "slug": "idiopathic-steroid-sensitive-nephrotic-syndrome",
+  "name": "Idiopathic steroid-sensitive nephrotic syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:69061",
+      "url": "https://www.orpha.net/en/disease/detail/69061",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ehren 2021: Pediatric idiopathic steroid-sensitive nephrotic syndrome: diagnosis and therapy -short version of the updated German best practice guideline (S2e) - AWMF register no. 166-001, 6/2020",
+      "url": "https://doi.org/10.1007/s00467-021-05135-3",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ehren 2021: Commentary on \"Pediatric Idiopathic Steroid-sensitive Nephrotic Syndrome Diagnosis and Therapy - Short version of the updated German Best Practice Guideline (S2e)\"",
+      "url": "https://doi.org/10.1007/s00467-021-05136-2",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Benz 2026: Mycophenolate mofetil versus prednisone for the initial treatment of idiopathic steroid-sensitive nephrotic syndrome in children in Germany (INTENT): a multicentre, open-label, randomised, controlled, parallel-group, non-inferiority, phase 3 trial",
+      "url": "https://doi.org/10.1016/s2352-4642(25)00373-6",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Idiopathic steroid-sensitive nephrotic syndrome is a kidney condition defined by heavy protein loss in the urine and low albumin in the blood. Swelling is the leading symptom, though not always present. It usually responds to steroid treatment, but relapses are common. Most children keep normal kidney function, even with frequent relapses.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Idiopathic nephrotic syndrome is the most frequent glomerular disease in children in most parts of the world. Children with steroid-sensitive nephrotic syndrome (SSNS) generally have a good prognosis regarding the maintenance of normal kidney function even in the case of frequent relapses."
+      },
+      {
+        "src": "S2",
+        "quote": "Childhood nephrotic syndrome (NS) is defined as the occurrence of heavy proteinuria (≥ 40 mg/m 2 body surface area (BSA)/h or ≥ 1 g/m 2 BSA/day) combined with hypalbuminemia (< 25 g/L) in serum. Edema is the clinically leading symptom of the disease, but is not obligatory."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Idiopathic nephrotic syndrome is the most common glomerular disease in children. It is defined by heavy protein loss in the urine and low albumin in the blood. Swelling is the leading symptom, though not always present. About 90% of children with idiopathic nephrotic syndrome respond to steroids, but around 80% of those will have relapses.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Idiopathic nephrotic syndrome is the most frequent glomerular disease in children in most parts of the world."
+        },
+        {
+          "src": "S2",
+          "quote": "Childhood nephrotic syndrome (NS) is defined as the occurrence of heavy proteinuria (≥ 40 mg/m 2 body surface area (BSA)/h or ≥ 1 g/m 2 BSA/day) combined with hypalbuminemia (< 25 g/L) in serum. Edema is the clinically leading symptom of the disease, but is not obligatory."
+        },
+        {
+          "src": "S2",
+          "quote": "Approximately 90% of all cases are steroid-sensitive with an initial episode successfully treated with a standardized treatment protocol of glucocorticoids (steroids). However, about 80% of these patients experience further relapses."
+        }
+      ]
+    },
+    {
+      "text": "The standard first treatment is prednisone for 12 weeks. Longer courses have not been shown to help. When relapses are frequent or the child becomes steroid-dependent, other medicines that reduce the need for steroids are used.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We recommend treatment of the initial manifestation of an idiopathic NS (iNS) with prednisone in the dosage of 60 mg/m 2 body surface area (BSA)/d orally (administered in a single daily dose, maximum 80 mg/d) for 6 weeks, followed by the alternating administration of prednisone at a dose of 40 mg/m 2 BSA/d orally (in a single daily dose, maximum 60 mg/d) for another 6 weeks (level of evidence 1B for therapy duration of 12 weeks)."
+        },
+        {
+          "src": "S2",
+          "quote": "In summary, there is little rationale for a duration of prednisone therapy longer than 12 weeks in the treatment of the initial manifestation of a SSNS, which thus appears unnecessary according to the principle of primum nihil nocere."
+        },
+        {
+          "src": "S2",
+          "quote": "To minimize steroid toxicity in patients with steroid-dependent nephrotic syndrome (SDNS) and frequently relapsing nephrotic syndrome (FRNS), a number of immunosuppressive agents other than glucocorticoids are recommended as maintenance therapeutic agents. Among these are cyclosporine, tacrolimus, mycophenolate mofetil (MMF), cyclophosphamide, levamisole, and rituximab."
+        }
+      ]
+    },
+    {
+      "text": "Kidney function is usually preserved, but long-term steroid use can cause growth problems, bone thinning, high blood pressure, and obesity. Complications of the disease itself include blood clots, infections, and fluid in the lungs. Children with frequent relapses or steroid dependence are at higher risk of ongoing disease into adulthood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Impaired kidney function is not typically expected and, if so, usually results from nephrotoxic side effects of calcineurin inhibitors."
+        },
+        {
+          "src": "S2",
+          "quote": "Long-term use of glucocorticoids or intensified immunosuppressive therapy can lead to growth failure (15%), osteoporosis (13–63%), obesity (5–23%), cataract (6–20%), and arterial hypertension (6–46%) in a significant proportion of patients."
+        },
+        {
+          "src": "S2",
+          "quote": "NS can be accompanied by serious complications, especially in steroid-resistant forms with prolonged hypoalbuminemia. A distinction is made between acute complications in the phase of nephrotic proteinuria (e.g., thromboembolism, infections, pre-renal acute kidney failure, pulmonary edema) and complications that are caused by the long-term course or its therapy (e.g., osteoporosis, dwarfism, and increased cardiovascular risk)."
+        },
+        {
+          "src": "S2",
+          "quote": "Approximately one-third of all patients who develop SSNS in childhood continue to have active disease in early adulthood, and patients with SDNS or FRNS are particularly at risk for persistent disease."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common kidney filter disease in children",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Idiopathic nephrotic syndrome is the most frequent glomerular disease in children in most parts of the world."
+        }
+      ],
+      "value": "Most common"
+    },
+    {
+      "text": "About 90% of children respond to steroid treatment for the first episode",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Approximately 90% of all cases are steroid-sensitive with an initial episode successfully treated with a standardized treatment protocol of glucocorticoids (steroids)."
+        }
+      ],
+      "value": "90%"
+    },
+    {
+      "text": "Around 80% of those who respond will have at least one relapse",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, about 80% of these patients experience further relapses."
+        }
+      ],
+      "value": "80%"
+    },
+    {
+      "text": "Kidney function is usually maintained even with frequent relapses",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Children with steroid-sensitive nephrotic syndrome (SSNS) generally have a good prognosis regarding the maintenance of normal kidney function even in the case of frequent relapses."
+        }
+      ],
+      "value": "Good prognosis"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Signs of acute adrenal crisis can appear in the first 8 to 12 weeks after stopping steroid treatment, especially during an illness with fever. These include vomiting, diarrhea, fever, acute dehydration, low blood pressure, low blood sugar, shock, and coma. This is a medical emergency requiring high-dose intravenous hydrocortisone.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Signs of acute adrenal crisis may include vomiting, diarrhea, fever, acute dehydration, hypotension, hypoglycemia, shock, and coma. Especially in the case of infections and fever, signs of central adrenal insufficiency should be considered in the first 8 (-12) weeks after termination of steroid therapy and, if necessary, substitution should be considered with hydrocortisone in “stress dose” of 30 mg/m 2 BSA per day in 3 doses. If there is evidence of an acute adrenal crisis, high-dose intravenous hydrocortisone (under regular electrolyte control) should be administered."
+        }
+      ],
+      "sign": "Vomiting, diarrhea, fever, acute dehydration, low blood pressure, low blood sugar, shock, or coma in the first 8 to 12 weeks after stopping steroids"
+    }
+  ],
+  "how": [],
+  "ages": [
+    {
+      "text": "The condition can start at any age. The INTENT trial included children aged 1 to 10 years.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S5",
+          "quote": "Patients aged 1-10 years with a first episode of steroid-sensitive nephrotic syndrome were randomly assigned (1:1) by a centralised web-based tool to receive either mycophenolate mofetil or prednisone (standard treatment)"
+        }
+      ],
+      "age": "1-10 years (trial); all ages (Orphanet)",
+      "title": "Onset"
+    },
+    {
+      "text": "About one-third of children who develop the condition in childhood still have active disease in early adulthood. Those with frequent relapses or steroid dependence are at particular risk.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Approximately one-third of all patients who develop SSNS in childhood continue to have active disease in early adulthood, and patients with SDNS or FRNS are particularly at risk for persistent disease."
+        }
+      ],
+      "age": "Early adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The kidneys lose large amounts of protein in the urine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Childhood nephrotic syndrome (NS) is defined as the occurrence of heavy proteinuria (≥ 40 mg/m 2 body surface area (BSA)/h or ≥ 1 g/m 2 BSA/day) combined with hypalbuminemia (< 25 g/L) in serum."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Protein loss"
+    },
+    {
+      "text": "Swelling (edema) is the main visible sign. It can affect the whole body, the belly (ascites), the space around the lungs (pleural effusion), or the space around the heart (pericardial effusion).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Edema is the clinically leading symptom of the disease, but is not obligatory."
+        },
+        {
+          "src": "S2",
+          "quote": "Drug treatment of iNS is imperative, as increasing edema (e.g., ascites, pleural effusion, pericardial effusion, pulmonary edema) can become life-threatening"
+        }
+      ],
+      "part": "Whole body",
+      "name": "Swelling"
+    },
+    {
+      "text": "Blood fat levels, especially cholesterol, are usually raised. This is a secondary effect of the protein loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Secondary hyperlipidemia with an increase in total and low-density lipoprotein (LDL) cholesterol, in severe cases in triglycerides, is usually present."
+        }
+      ],
+      "part": "Blood",
+      "name": "High cholesterol"
+    },
+    {
+      "text": "The risk of blood clots is significantly increased. Clots can form in the sinus veins, pulmonary veins, right atrium, deep leg veins, and kidney veins.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The risk of thromboembolism is significantly increased in children with NS. The incidence is reported to be as high as 2–5%, and even higher in complicated NS."
+        },
+        {
+          "src": "S2",
+          "quote": "Typical locations of thrombosis are the sinus veins, pulmonary veins and right atrium, deep leg veins, and kidney veins."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Blood clots"
+    },
+    {
+      "text": "Infections are rare but often serious, especially pneumonia, skin infections, and infections of the fluid in the belly or chest.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Infections due to secondary antibody deficiency, reduced cellular and humoral immunity, and possibly immunosuppressive therapy are rare but often serious."
+        },
+        {
+          "src": "S2",
+          "quote": "Favored by accumulation of serous fluid, there is an increased risk of dermal phlegmons, empyema, and ascites peritonitis, caused mainly by Staphylococcus aureus and Streptococcus pneumonia."
+        }
+      ],
+      "part": "Immune system",
+      "name": "Infections"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Children with nephrotic syndrome should be vaccinated with the pneumococcal conjugate vaccine and the 23-valent pneumococcal polysaccharide vaccine, and against influenza annually.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Children with NS should be vaccinated sequentially with the pneumococcal conjugate vaccine as well as with the 23-valent pneumococcal polysaccharide vaccine and annually against influenza."
+        }
+      ],
+      "organ": "Immune system",
+      "test": "Vaccinations",
+      "who": "All children with the condition",
+      "start": "",
+      "repeat": "Influenza annually"
+    },
+    {
+      "text": "Regular examination by an adult nephrologist is recommended after puberty, even without relapses, because of an increased risk of developing chronic kidney disease in adulthood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As there is an increased risk of developing chronic kidney disease in adulthood even without recurrence after puberty, regular examination by an adult nephrologist is recommended."
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Adult nephrology review",
+      "who": "All patients after puberty",
+      "start": "After puberty",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made by finding heavy protein in the urine and low albumin in the blood. Swelling is the main clinical sign but is not always present. A kidney biopsy is not needed for a typical case in a child of typical age who responds to steroids.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Childhood nephrotic syndrome (NS) is defined as the occurrence of heavy proteinuria (≥ 40 mg/m 2 body surface area (BSA)/h or ≥ 1 g/m 2 BSA/day) combined with hypalbuminemia (< 25 g/L) in serum. Edema is the clinically leading symptom of the disease, but is not obligatory."
+        },
+        {
+          "src": "S2",
+          "quote": "Kidney biopsy: Not initially indicated for typical age of NS manifestation and characteristic course with response to steroids."
+        }
+      ]
+    },
+    {
+      "text": "It is important to rule out other causes of protein loss, such as systemic diseases, infections, or tumors. Findings like blood in the urine, high blood pressure, or impaired kidney function should prompt a search for a secondary cause.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is important to exclude other causes of proteinuria, especially secondary forms of NS (Table ). Gross hematuria, arterial hypertension, impaired kidney function, or skin lesions are findings that may be indicative of a secondary form of nephrotic syndrome."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Secondary causes of nephrotic syndrome include systemic lupus erythematosus, infections such as hepatitis B and C, and tumors like leukemia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Table 2 Possible causes of secondary nephrotic syndrome according to Benz et al. Immunological systemic diseases Systemic lupus erythematosus (SLE), IgA vasculitis with nephritis, IgA nephropathy, granulomatosis with polyangiitis, panarteriitis nodosa, Goodpasture's syndrome, rheumatic fever, sarcoidosis, and others Infections Chronic bacteremia (e.g., endocarditis lenta, foreign body infections), hepatitis B and C, infections with cytomegalovirus (CMV) and Epstein-Barr virus (EBV), human immunodeficiency virus (HIV), malaria, schistosomiasis Tumors Leukemia, non-Hodgkin’s lymphomas"
+        }
+      ],
+      "name": "Secondary nephrotic syndrome"
+    },
+    {
+      "text": "Other conditions that cause swelling and protein loss include congestive heart failure, liver cirrhosis, and protein-losing enteropathy. These are part of the differential diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Differential diagnosis: Exclusion of other diseases, e.g., congestive cardiomyopathy, liver cirrhosis, amyloidosis, protein loss enteropathy, other causes of secondary NS."
+        }
+      ],
+      "name": "Other causes of swelling and protein loss"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Prednisone is the standard first-line treatment for the initial episode and for relapses. It is given for 12 weeks for the first episode. For relapses, it is given until the urine is protein-free for 3 days, then continued for 4 weeks on alternate days.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We recommend treatment of the initial manifestation of an idiopathic NS (iNS) with prednisone in the dosage of 60 mg/m 2 body surface area (BSA)/d orally (administered in a single daily dose, maximum 80 mg/d) for 6 weeks, followed by the alternating administration of prednisone at a dose of 40 mg/m 2 BSA/d orally (in a single daily dose, maximum 60 mg/d) for another 6 weeks (level of evidence 1B for therapy duration of 12 weeks)."
+        },
+        {
+          "src": "S2",
+          "quote": "We suggest that children and adolescents with infrequent steroid-sensitive NS (SSNS) be treated with oral prednisone at the dose of 60 mg/m 2 BSA/d (in a single daily dose, maximum 80 mg/d) until the urine is protein-free for 3 consecutive days (level of evidence 2D). Prednisone therapy is then to be continued for 4 weeks at 40 mg/m 2 BSA/48 h (in a single alternating dose, maximum 60 mg) (level of evidence 2C)."
+        },
+        {
+          "src": "S2",
+          "quote": "Young patients are, for instance, at risk for developing obesity, growth impairment, behavioral alterations and attention problems, as well as reduced quality of life and family stress."
+        },
+        {
+          "src": "S2",
+          "quote": "There is no need to taper the steroids at the end of the recommended alternating therapy. However, supraphysiological steroid therapy, as performed in the treatment of iNS, carries the risk of suppression of the hypothalamic-pituitary-adrenal axis with transient central adrenal insufficiency after termination of prednisone therapy."
+        }
+      ],
+      "name": "Prednisone",
+      "use": "First-line treatment for initial episode and relapses",
+      "watch": "Side effects include obesity, growth impairment, behavioral changes, and suppression of the adrenal gland after stopping.",
+      "standing": "In use"
+    },
+    {
+      "text": "Cyclosporine is recommended for frequently relapsing and steroid-dependent nephrotic syndrome. It can cause kidney damage, so blood levels and kidney function must be monitored.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We recommend the administration of cyclosporine in the treatment of frequently relapsing and steroid-dependent NS (level of evidence 1B)."
+        },
+        {
+          "src": "S2",
+          "quote": "Kidney dysfunction, tremor, hypertrichosis, hypertension, diarrhea, anorexia, nausea and vomiting, gingival hyperplasia"
+        },
+        {
+          "src": "S2",
+          "quote": "Blood trough level (80–120 ng/mL initial, later lower, 50–80 ng/mL) Serum Creatinine 1–4 years Good effectiveness in long-term therapy"
+        }
+      ],
+      "name": "Cyclosporine",
+      "use": "Steroid-sparing maintenance for frequent relapses or steroid dependence",
+      "watch": "Kidney damage, tremor, high blood pressure, gum overgrowth, excess hair growth.",
+      "standing": "In use"
+    },
+    {
+      "text": "Tacrolimus is recommended for frequently relapsing or steroid-dependent nephrotic syndrome. It has fewer cosmetic side effects than cyclosporine but can still cause kidney problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We recommend the administration of tacrolimus in the treatment of frequently relapsing NS or steroid-dependent NS (level of evidence 2B)."
+        },
+        {
+          "src": "S2",
+          "quote": "Kidney dysfunction, tremor, hypertension, diarrhea, anorexia, nausea, vomiting, diabetes mellitus"
+        },
+        {
+          "src": "S2",
+          "quote": "Good effectiveness in long-term therapy, fewer cosmetic side effects (gingival hyperplasia, hypertrichosis)"
+        }
+      ],
+      "name": "Tacrolimus",
+      "use": "Steroid-sparing maintenance for frequent relapses or steroid dependence",
+      "watch": "Kidney damage, tremor, high blood pressure, diabetes.",
+      "standing": "In use"
+    },
+    {
+      "text": "Levamisole is suggested for frequently relapsing nephrotic syndrome, especially when there is no steroid dependence. It is given every second day.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We suggest considering the use of levamisole in the treatment of frequently relapsing NS, especially when there is no steroid dependence (level of evidence 1B)."
+        },
+        {
+          "src": "S2",
+          "quote": "Leukocytopenia, allergic reactions, gastrointestinal disorders, skin necrosis, ANCA-positive vasculitis"
+        },
+        {
+          "src": "S2",
+          "quote": "2–2.5 mg/kg every second day as a single oral dose (max. 150 mg)"
+        }
+      ],
+      "name": "Levamisole",
+      "use": "Steroid-sparing maintenance for frequent relapses",
+      "watch": "Low white blood cell count, allergic reactions, skin problems.",
+      "standing": "In use"
+    },
+    {
+      "text": "Cyclophosphamide can be considered in individual cases of frequent relapses or steroid dependence if other options have failed. It is used for a short course of 8 to 12 weeks.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We suggest considering the use of cyclophosphamide in individual cases of frequent relapses or steroid-dependence if other alternatives with fewer side effects have been used unsuccessfully."
+        },
+        {
+          "src": "S2",
+          "quote": "Cyclophosphamide should be given at a dose of 2–3 mg/kg/day in a single oral dose for 8 to 12 weeks; the maximum cumulative dose of 168 mg/kg should not be exceeded (level of evidence 2C)."
+        },
+        {
+          "src": "S2",
+          "quote": "Myelosuppression especially leukocytopenia, hemorrhagic cystitis"
+        },
+        {
+          "src": "S2",
+          "quote": "The major concern is the dose-dependent impairment of spermatogenesis up to azoospermia in male patients."
+        }
+      ],
+      "name": "Cyclophosphamide",
+      "use": "Short-course treatment for frequent relapses or steroid dependence when other options fail",
+      "watch": "Bone marrow suppression, bladder inflammation, and risk of infertility in males.",
+      "standing": "In use"
+    },
+    {
+      "text": "Rituximab is suggested for complicated courses of steroid-sensitive nephrotic syndrome, especially when other steroid-sparing drugs have not worked or have caused severe side effects. It is given as an intravenous infusion.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We suggest the administration of rituximab only in patients with complicated courses of a steroid-sensitive iNS (especially relapses under immunosuppressive maintenance therapy with calcineurin inhibitors and/or MMF) or severe side effects under these drugs (level of evidence 1B)."
+        },
+        {
+          "src": "S2",
+          "quote": "Potentially fatal infections, neutropenia, drop in IgG and IgM, skin reactions, cytokine release syndrome, progressive multifocal leukoencephalopathy"
+        },
+        {
+          "src": "S2",
+          "quote": "375 mg/m 2 intravenously as a single dose"
+        },
+        {
+          "src": "S2",
+          "quote": "Rituximab should not be given during an acute infection."
+        }
+      ],
+      "name": "Rituximab",
+      "use": "For complicated courses when other steroid-sparing drugs fail or cause severe side effects",
+      "watch": "Serious infections, low white blood cell count, low antibody levels. It should not be given during an acute infection.",
+      "standing": "In use"
+    },
+    {
+      "text": "For severe swelling, reducing salt and fluid intake is basic. Diuretics like furosemide may be needed, sometimes with an albumin infusion to pull fluid back into the blood vessels.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Edematous patients are overfilled with sodium and water, so that, especially in the case of pronounced edema, a reduction of saline and fluid are basic components of the therapy in order to prevent further edema formation."
+        },
+        {
+          "src": "S2",
+          "quote": "Furosemide (dosing range 1–2–5 mg/kg/d) is administered orally or intravenously; in more severe cases (oligoanuria, therapy-resistant edema, pronounced ascites, anasarca, or nephrotic crisis) following an albumin infusion, a dose of 1 g/kg albumin 20% intravenously over 1–2 h), followed by 0.5–1 mg/kg BW i.v. furosemide."
+        }
+      ],
+      "name": "Supportive care for swelling",
+      "use": "To manage severe edema",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Vaccinations are important. Children should have pneumococcal and annual influenza vaccines. Live vaccines are usually not given while on immunosuppressive treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Children with NS should be vaccinated sequentially with the pneumococcal conjugate vaccine as well as with the 23-valent pneumococcal polysaccharide vaccine and annually against influenza. Live vaccinations under immunosuppressive therapy are usually contraindicated."
+        }
+      ],
+      "name": "Vaccinations",
+      "use": "To prevent serious infections",
+      "watch": "Live vaccines are usually contraindicated during immunosuppressive therapy.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children should be encouraged to take part fully in school and activities outside school. The quality of life for children and their families can be reduced by the chronic and relapsing nature of the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Actually, the full participation of affected children in school and out-of-school life should be aimed for. Regardless of the therapy, in the case of chronic recurrent disease, the quality of life of children with NS and their families is reduced and the psychosocial burden is increased."
+        }
+      ],
+      "title": "School and daily life"
+    },
+    {
+      "text": "The transition to adult care should be planned early. Regular follow-up with an adult nephrologist is recommended after puberty, even if the disease has gone into remission, because of a risk of kidney problems later in life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The transition process, which is completed with the transfer to adult nephrology, should be planned early, ideally including family training at various ages. As there is an increased risk of developing chronic kidney disease in adulthood even without recurrence after puberty, regular examination by an adult nephrologist is recommended."
+        }
+      ],
+      "title": "Growing up"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my child's protein loss, and do we need to rule out other conditions?",
+        "How will we know if the steroid treatment is working?",
+        "What side effects should we watch for during steroid treatment, and what should we do if we see them?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How will we manage my child's swelling at home?",
+        "Which vaccines are safe for my child while on this treatment, and which should we avoid?",
+        "What are the signs of a serious infection or a blood clot that should make us seek urgent help?"
+      ]
+    },
+    {
+      "when": "Looking ahead",
+      "qs": [
+        "If my child has frequent relapses, what are the options for reducing the amount of steroid they need?",
+        "How will my child's growth and development be monitored during long-term treatment?",
+        "What will the transition to adult care look like, and when should it start?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is little rationale for extending the initial steroid treatment beyond 12 weeks. The optimal duration of steroid-sparing maintenance therapy is also currently unknown.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In summary, there is little rationale for a duration of prednisone therapy longer than 12 weeks in the treatment of the initial manifestation of a SSNS, which thus appears unnecessary according to the principle of primum nihil nocere."
+        },
+        {
+          "src": "S3",
+          "quote": "The same holds true for the duration of alternative treatment. Its optimal duration is currently unknown."
+        }
+      ]
+    },
+    {
+      "text": "The INTENT trial is a new finding that may change practice.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "These findings could modify the initial standard of care for patients with steroid-sensitive nephrotic syndrome."
+        }
+      ]
+    }
+  ]
+}

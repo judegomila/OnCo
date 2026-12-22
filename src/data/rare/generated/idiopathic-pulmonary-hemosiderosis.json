@@ -1,0 +1,560 @@
+{
+  "orpha": "99931",
+  "slug": "idiopathic-pulmonary-hemosiderosis",
+  "name": "Idiopathic pulmonary hemosiderosis",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:99931",
+      "url": "https://www.orpha.net/en/disease/detail/99931",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Chin 2015: A physician survey reveals differences in management of idiopathic pulmonary hemosiderosis",
+      "url": "https://doi.org/10.1186/s13023-015-0319-5",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Saha 2021: Idiopathic pulmonary hemosiderosis: A state of the art review",
+      "url": "https://doi.org/10.1016/j.rmed.2020.106234",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Chen 2017: Idiopathic pulmonary hemosiderosis in adults: review of cases reported in the latest 15 years",
+      "url": "https://doi.org/10.1111/crj.12440",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Saha 2021: Idiopathic pulmonary hemosiderosis: a review of the treatments used during the past 30 years and future directions",
+      "url": "https://doi.org/10.1007/s10067-020-05507-4",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Saha 2022: Differentiation of idiopathic pulmonary hemosiderosis from rheumatologic and autoimmune diseases causing diffuse alveolar hemorrhage: establishing a diagnostic approach",
+      "url": "https://doi.org/10.1007/s10067-021-05895-1",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Saha 2023: Updates in idiopathic pulmonary hemosiderosis in 2022: A state of the art review",
+      "url": "https://doi.org/10.1002/ppul.26230",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Saha 2022: Association between idiopathic pulmonary hemosiderosis and celiac disease in pediatric patients: A scoping review of the literature over the past 50 years",
+      "url": "https://doi.org/10.1002/ppul.25847",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Saha 2022: Proposed Pathogenesis of Diffuse Alveolar Hemorrhage in Idiopathic Pulmonary Hemosiderosis",
+      "url": "https://doi.org/10.1007/s00408-022-00523-4",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Saha 2022: Lung transplant to manage end-stage lung disease due to idiopathic pulmonary hemosiderosis: A review of the literature",
+      "url": "https://doi.org/10.1016/j.resinv.2021.06.009",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Taytard 2013: New insights into pediatric idiopathic pulmonary hemosiderosis: the French RespiRare(®) cohort",
+      "url": "https://doi.org/10.1186/1750-1172-8-161",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Michaeli 1987: Exacerbation of idiopathic pulmonary hemosiderosis in pregnancy",
+      "url": "https://doi.org/10.1016/0028-2243(87)90119-5",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "NCT05937191: Leflunomide for Idiopathic Pulmonary Hemosiderosis in Children",
+      "url": "https://clinicaltrials.gov/study/NCT05937191",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Idiopathic pulmonary hemosiderosis is a rare lung condition where the air sacs bleed, causing coughing up blood, changes on a chest scan, and a type of anemia. It is often found after other causes of lung bleeding are ruled out.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Idiopathic pulmonary hemosiderosis (IPH) is a rare disorder of unknown etiology characterized by chronic pulmonary hemorrhage and presents with a triad of anemia, hemoptysis and pulmonary infiltrates."
+      },
+      {
+        "src": "S2",
+        "quote": "IPH is a diagnosis of exclusion with a variable and disparate clinical course."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Idiopathic pulmonary hemosiderosis is a rare lung disease where the air sacs bleed repeatedly. This bleeding often leads to a type of anemia where the body lacks iron. The exact cause is unknown, but it is believed to involve an abnormal immune response.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Idiopathic pulmonary hemosiderosis (IPH) is a rare disorder of unknown etiology characterized by chronic pulmonary hemorrhage and presents with a triad of anemia, hemoptysis and pulmonary infiltrates."
+        },
+        {
+          "src": "S3",
+          "quote": "Since IPH appears to be responsive to corticosteroids, the autoimmune hypothesis is considered to play a crucial role."
+        },
+        {
+          "src": "S1",
+          "quote": "Iron deficiency anemia: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is more common in children than adults, with many cases appearing before the age of 10. Diagnosis can be delayed, especially in young children who swallow their sputum and do not cough up blood. It is a diagnosis of exclusion, meaning doctors must first rule out other causes of lung bleeding, such as autoimmune diseases, heart problems, or infections.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "IPH is more common in children than adults with patients often presenting prior to 10 years of age."
+        },
+        {
+          "src": "S2",
+          "quote": "However, the diagnosis can be delayed in young children who swallow their sputum and do not present with hemoptysis."
+        },
+        {
+          "src": "S2",
+          "quote": "IPH is a diagnosis of exclusion and other etiologies such as autoimmune, cardiac, and infectious disease must be assessed first."
+        }
+      ]
+    },
+    {
+      "text": "Treatment usually starts with corticosteroids, which are the most common approach. Other medicines, such as hydroxychloroquine, azathioprine, and cyclophosphamide, have been proposed in small studies. A gluten-free diet should be tried as the initial therapy for patients with celiac disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment with corticosteroids is the most common approach, but other treatments, such as hydroxychloroquine (HCQ), azathioprine (AZA) and cyclophosphamide (CYC) have been proposed in small pediatric case studies and adult trials."
+        },
+        {
+          "src": "S8",
+          "quote": "Strict GFD should be tried as the initial therapy."
+        },
+        {
+          "src": "S8",
+          "quote": "All pediatric patients with IPH should undergo screening for CD."
+        }
+      ]
+    },
+    {
+      "text": "The long-term outlook varies. Some children achieve full remission, while others have repeated bleeding, progressive lung damage, and may face serious complications. A small number of patients may develop end-stage lung disease that requires a lung transplant. The severity of the first episode does not always predict the future course of the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Despite existing therapies, few children achieve full remission while others have recurrent hemorrhage, progressive lung damage, and premature death."
+        },
+        {
+          "src": "S7",
+          "quote": "Patients may progress to end-stage lung disease despite all measures, and lung transplantation may be the only viable option."
+        },
+        {
+          "src": "S3",
+          "quote": "The severity of the initial presentation does not predict future outcomes."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "In Europe, fewer than 1 in 1,000,000 people are diagnosed each year.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Annual incidence, Europe: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 per million per year in Europe"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "value": "Childhood"
+    },
+    {
+      "text": "Most frequent sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Iron deficiency anemia: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Iron deficiency anemia"
+    },
+    {
+      "text": "Common diagnostic delay",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most patients were diagnosed more than 2 months after presentation ( n = 112, 47.7 %)"
+        }
+      ],
+      "value": "Over 2 months"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "One hypothesis is that the bleeding is caused by histamine, eosinophilic cationic protein, and possibly vascular endothelial growth factor, rather than an immune complex.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "We hypothesize that DAH in IPH is not immunocomplex mediated but due to histamine, eosinophilic cationic protein (ECP), and possibly vascular endothelial growth factor (VEGF)."
+        }
+      ]
+    },
+    {
+      "text": "Blood leaks into the air sacs of the lungs, which is called diffuse alveolar hemorrhage.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Idiopathic pulmonary hemosiderosis (IPH) is a rare disorder characterized by diffuse alveolar hemorrhage."
+        }
+      ]
+    },
+    {
+      "text": "The body breaks down the leaked blood, leaving behind iron-rich cells that build up in the lungs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Histologically, IPH is characterized by the presence of hemosiderin-laden macrophages in the alveolar space without any evidence of vasculitis or immunocomplex deposition."
+        }
+      ]
+    },
+    {
+      "text": "The condition presents with a triad of anemia, coughing up blood, and changes on a chest scan.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Idiopathic pulmonary hemosiderosis (IPH) is a rare disorder of unknown etiology characterized by chronic pulmonary hemorrhage and presents with a triad of anemia, hemoptysis and pulmonary infiltrates."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Patients often present before the age of 10.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "IPH is more common in children than adults with patients often presenting prior to 10 years of age."
+        }
+      ],
+      "age": "Before 10 years",
+      "title": "Early childhood"
+    },
+    {
+      "text": "In adults, the condition is extremely rare, with a median age of diagnosis around 34 years.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In adults, however, it is extremely rare."
+        },
+        {
+          "src": "S4",
+          "quote": "Upon diagnosis, median age was 34 years."
+        }
+      ],
+      "age": "Around 34 years",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The lungs are the main part of the body affected. Repeated bleeding can lead to scarring (fibrosis) and, in some cases, end-stage lung disease.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Still, uncontrolled and frequent episodes of DAH can eventually cause pulmonary fibrosis, leading to end-stage lung disease (ESLD)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Iron deficiency anemia is very frequent in this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Iron deficiency anemia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    },
+    {
+      "text": "The liver and spleen may become enlarged in some cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatosplenomegaly: Frequent (79-30%)."
+        }
+      ],
+      "part": "Liver and spleen",
+      "name": "Liver and spleen"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often delayed and can take more than two months after the first symptoms. It is a diagnosis of exclusion, meaning other causes of lung bleeding must be ruled out first.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most patients were diagnosed more than 2 months after presentation ( n = 112, 47.7 %)"
+        },
+        {
+          "src": "S2",
+          "quote": "IPH is a diagnosis of exclusion and other etiologies such as autoimmune, cardiac, and infectious disease must be assessed first."
+        }
+      ]
+    },
+    {
+      "text": "Common tests include a chest scan, a procedure to wash the lungs, and blood tests. A lung biopsy may be used to confirm the diagnosis and rule out other conditions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Basic diagnostic studies can include hemoglobin content, reticulocyte count, chest radiography, bronchoalveolar lavage, chest CT, and lung biopsy."
+        },
+        {
+          "src": "S2",
+          "quote": "Respondents were divided on whether to perform lung biopsy which can assess for other etiologies of diffuse alveolar hemorrhage like capillaritis."
+        }
+      ]
+    },
+    {
+      "text": "Doctors also check for celiac disease and cow's milk allergy, as these can be linked to the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Evaluation for milk protein allergy (Heiner Syndrome) and celiac disease (Lane Hamilton Syndrome) can also be part of the diagnostic evaluation."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for anemia, gastrointestinal bleeding, pneumonia, or asthma.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Misdiagnoses included anemia ( n = 33, 60.0 %), gastrointestinal bleeding ( n = 10, 18.2 %), pneumonia ( n = 6, 10.9 %), and asthma ( n = 3, 5.5 %)."
+        }
+      ],
+      "name": "Anemia, gastrointestinal bleeding, pneumonia, asthma"
+    },
+    {
+      "text": "The presence of small vessel vasculitis points towards immunologic or rheumatologic diseases, which helps differentiate them from this condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The presence of small vessel vasculitis points towards immunologic, well-differentiated, or sometimes undifferentiated rheumatologic diseases."
+        },
+        {
+          "src": "S6",
+          "quote": "This narrative review provides an overview of diffuse alveolar hemorrhage (DAH) associated with rheumatologic and autoimmune diseases and their differentiation from idiopathic pulmonary hemosiderosis (IPH)."
+        }
+      ],
+      "name": "Vasculitis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Corticosteroids are the most common approach and represent the first line of treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment with corticosteroids is the most common approach"
+        },
+        {
+          "src": "S5",
+          "quote": "Corticosteroid therapy represents the first line of treatment"
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "First line of treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Hydroxychloroquine is sometimes used as a long-term maintenance medicine, often alongside corticosteroids.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common medications respondents used for maintenance therapy were corticosteroids ( n = 63, 84.0 %), HCQ ( n = 48, 64.0 %), AZA ( n = 28, 37.3 %), and CYC ( n = 12, 16.0 %)."
+        }
+      ],
+      "name": "Hydroxychloroquine",
+      "use": "Long-term maintenance",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Azathioprine is one of the most common medications used for maintenance therapy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common medications respondents used for maintenance therapy were corticosteroids ( n = 63, 84.0 %), HCQ ( n = 48, 64.0 %), AZA ( n = 28, 37.3 %), and CYC ( n = 12, 16.0 %)."
+        }
+      ],
+      "name": "Azathioprine",
+      "use": "Maintenance therapy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cyclophosphamide was shown to save the lives of adults with vasculitis and alveolar haemorrhage in the 1970s, even though it caused harmful effects such as bleeding in the bladder, infertility, cancer and lung scarring.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CYC was demonstrated to be lifesaving for adults with vasculitis and alveolar hemorrhage in the 1970’s despite toxicities such as hemorrhagic cystitis, infertility, malignancy and pulmonary fibrosis."
+        },
+        {
+          "src": "S2",
+          "quote": "Common medications respondents used for treatment at initial presentation and chronic maintenance therapy were corticosteroids (98.7 and 84.0 %, initial and chronic therapy respectively), hydroxychloroquine (33.3 and 64.0 %), azathioprine (8.0 and 37.3 %), and cyclophosphamide (4.0 and 16.0 %)."
+        }
+      ],
+      "name": "Cyclophosphamide",
+      "use": "For adults with vasculitis and alveolar hemorrhage",
+      "watch": "It can cause serious side effects like bladder problems, infertility, and cancer.",
+      "standing": "In use"
+    },
+    {
+      "text": "A gluten-free diet is used for people who have both this condition and celiac disease. It can help control the lung bleeding in these cases.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The introduction of gluten free diet (GFD) was associated with a positive response in 20/23 patients."
+        }
+      ],
+      "name": "Gluten-free diet",
+      "use": "For people with celiac disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Lung transplant is an option for people who develop end-stage lung disease that cannot be treated with other methods.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Patients may progress to end-stage lung disease despite all measures, and lung transplantation may be the only viable option."
+        }
+      ],
+      "name": "Lung transplant",
+      "use": "For end-stage lung disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Leflunomide is being studied in a clinical trial to see if it can help treat this condition in children.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "The goal of this clinical trial is to compare Leflunomide in Idiopathic pulmonary hemosiderosis."
+        }
+      ],
+      "name": "Leflunomide",
+      "use": "Being studied for treatment",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Looking at possible causes supports the idea that the body attacking itself plays a part in the disease developing, and shows that genes are important.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Analysis of potential contributors supports a role of auto-immunity in disease development and highlights the importance of genetic factors."
+        }
+      ],
+      "q": "Is there a genetic link?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy can be a time of increased risk for people with this condition. The changes in the body during pregnancy can sometimes make the lung bleeding worse.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The deterioration of the IPH is most probably related to the hemodynamic alterations which are at their maximum during the seventh month of pregnancy."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is a lung biopsy necessary for diagnosis?",
+      "a": {
+        "text": "Studies suggest a lung biopsy is essential to rule out other causes of lung bleeding, such as capillaritis.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "These studies suggest that lung biopsy is essential to exclude capillaritis in the absence of positive autoimmune serologies and to exclude other disease processes such as infection or other forms of interstitial lung disease requiring different interventions."
+          }
+        ]
+      },
+      "b": {
+        "text": "Doctors who do not perform a lung biopsy may rely on blood tests to make the diagnosis.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "We speculate that respondents who did not pursue lung biopsy relied on autoimmune serology results to exclude capillaritis and diagnose IPH."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to do to rule out other causes of lung bleeding?",
+        "How often will my child need to have their blood checked for iron levels?",
+        "What are the signs that the condition is getting worse?"
+      ]
+    },
+    {
+      "when": "When starting treatment",
+      "qs": [
+        "What are the possible side effects of the medicines we are being given?",
+        "How will we know if the treatment is working?",
+        "What should we do if my child has a bad episode at home?"
+      ]
+    },
+    {
+      "when": "For long-term care",
+      "qs": [
+        "How often will we need to have a chest scan?",
+        "Are there any activities my child should avoid?",
+        "Who should we contact if we have questions or concerns?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is still unknown. Researchers are still trying to understand the immune processes that lead to the lung bleeding.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "However, the exact immunologic mechanism has remained elusive for nearly eight decades despite extensive research, including detailed histopathologic analysis."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known which factors make the condition more likely to get worse or lead to a poorer outcome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Which risk factors and patient characteristics are associated with a poor outcome are also unknown."
+        }
+      ]
+    }
+  ]
+}

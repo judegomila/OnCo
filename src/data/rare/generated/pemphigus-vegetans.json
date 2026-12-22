@@ -1,0 +1,439 @@
+{
+  "orpha": "79479",
+  "slug": "pemphigus-vegetans",
+  "name": "Pemphigus vegetans",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:79479",
+      "url": "https://www.orpha.net/en/disease/detail/79479",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Suwarsa 2017: The Rare Case of Pemphigus Vegetans in Association with Malnutrition Children in the Multidisciplinary Management",
+      "url": "https://doi.org/10.1159/000473875",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Mergler 2017: Atypical Clinical and Serological Manifestation of Pemphigus Vegetans: A Case Report and Review of the Literature",
+      "url": "https://doi.org/10.1159/000468919",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Tham 2020: Deep pemphigus (pemphigus vulgaris, pemphigus vegetans and paraneoplastic pemphigus) in dogs, cats and horses: a comprehensive review",
+      "url": "https://doi.org/10.1186/s12917-020-02677-w",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Kaushal 2026: Pemphigus vegetans: insights from a systematic review of the literature",
+      "url": "https://doi.org/10.1093/ced/llag110",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Ji 2025: Pemphigus vegetans successfully treated with systemic corticosteroid and rituximab: a rare case report with 15-month follow-up and literature review",
+      "url": "https://doi.org/10.3389/fimmu.2025.1701439",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Pemphigus vegetans is a rare autoimmune blistering disease of the skin and mouth. It causes warty, raised growths and blisters, often in body folds and around the mouth.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Pemphigus vegetans (PVeg) is a rare variant of pemphigus vulgaris characterized by pustules and/or papillomatous vegetations, preferentially affecting intertriginous and periorificial areas."
+      },
+      {
+        "src": "S2",
+        "quote": "Pemphigus is an autoimmune disease of the skin and mucous membrane characterized by blisters."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pemphigus vegetans is a rare variant of pemphigus vulgaris, an autoimmune disease of the skin and mucous membranes. It accounts for 1% to 2% of all pemphigus cases. It is characterized by warty, raised growths (vegetations) and blisters, typically in skin folds like the armpits and groin, and around the mouth and anus.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pemphigus vegetans accounts for 1 to 2% of all cases of human pemphigus."
+        },
+        {
+          "src": "S2",
+          "quote": "Pemphigus is an autoimmune disease of the skin and mucous membrane characterized by blisters."
+        },
+        {
+          "src": "S2",
+          "quote": "It is characterized by vegetative plaques in the inguinal folds, flexural areas, and oral mucosa accompanied by the presence of autoantibodies against desmoglein 3."
+        },
+        {
+          "src": "S3",
+          "quote": "Pemphigus vegetans (PVeg) is a rare variant of pemphigus vulgaris characterized by pustules and/or papillomatous vegetations, preferentially affecting intertriginous and periorificial areas."
+        }
+      ]
+    },
+    {
+      "text": "There are two main subtypes: the Neumann type, which shows warty growths around the mouth and other openings, and the Hallopeau type, which starts with pus-filled blisters that turn into warty growths in skin folds. In a review of 89 patients where the subtype was recorded, the Hallopeau type was found in 53%.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The more frequent Neumann type displays periorificial papillomatous vegetations, whereas the Hallopeau type is characterized by pustules evolving into vegetations particularly affecting the intertriginous areas."
+        },
+        {
+          "src": "S5",
+          "quote": "In 89 patients where clinical subtypes were reported, the Hallopeau variant was found in 47 (53%)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed by direct and indirect immunofluorescence tests and by blood tests for antibodies against desmoglein 3 and desmoglein 1. The antibody results do not always match the body parts affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As in PV, the diagnosis of PVeg is confirmed via direct and indirect immunofluorescence (IF) microscopy and detection of anti-desmoglein (Dsg) 3 and/or anti-Dsg1 antibodies."
+        },
+        {
+          "src": "S3",
+          "quote": "Notably, the detection of anti-Dsg1 and anti-Dsg3 antibodies does not necessarily correlate with the involvement of skin and/or mucous membranes."
+        }
+      ]
+    },
+    {
+      "text": "Systemic corticosteroids are the first-line treatment. Other medicines that suppress the immune system, such as azathioprine or mycophenolate mofetil, can be used to improve remission rates. Rituximab, an antibody that targets B cells, has been used in a small number of reported patients with pemphigus vegetans.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Systemic corticosteroid is the first-line therapy for PVeg, and immunosuppressive treatments such as azathioprine, mycophenolate mofetil, and intravenous immunoglobulins can be used to improve remission rates."
+        },
+        {
+          "src": "S6",
+          "quote": "Rituximab is a genetically engineered (chimeric murine/human) monoclonal antibody that targets CD20-positive B cells and induces their depletion in vivo , thus reducing the production of autoantibodies."
+        },
+        {
+          "src": "S6",
+          "quote": "Among the seven patients, six (85.7%) responded to rituximab therapy, and there were no fatalities."
+        }
+      ]
+    },
+    {
+      "text": "The disease can be severe, particularly when it affects the mouth, causing pain that makes eating difficult and can lead to weight loss and malnutrition. Relapses are common, occurring in about a quarter of patients who achieve remission. The Hallopeau type tends to have a better outlook than the Neumann type.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The involvement of oral mucosa is usually associated with severe pain, eventually leading to weight loss and malnutrition."
+        },
+        {
+          "src": "S5",
+          "quote": "Relapse occurred in 23.0% (35/152) of patients achieving remission."
+        },
+        {
+          "src": "S5",
+          "quote": "patients with the Hallopeau variant demonstrated higher sustained remission rates (68%, 28/41) and lower mortality (2%, 1/41) compared with those with the Neumann variant [52% (16/31) sustained remission; 16% (5/31) mortality]."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pemphigus vegetans is the rarest form of pemphigus, occurring only in 1–2% of all cases."
+        }
+      ],
+      "value": "1-2% of pemphigus cases"
+    },
+    {
+      "text": "Where it usually starts",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Oral mucosa was the commonest initial site (44.7%, 73/163); flexural areas such as the groin and axilla were frequently involved."
+        }
+      ],
+      "value": "Mouth or skin folds"
+    },
+    {
+      "text": "Very frequent antibody found",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Anti-desmoglein-3 antibody positivity: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Anti-desmoglein 3"
+    },
+    {
+      "text": "Chance of relapse after remission",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Relapse occurred in 23.0% (35/152) of patients achieving remission."
+        }
+      ],
+      "value": "23%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The immune system makes antibodies that attack desmoglein, a protein that acts like glue holding skin cells together.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This lesion was caused by intercellular autoantibodies against desmoglein 1 and 3 as adhesion molecules in the desmosomes of keratinocytes."
+        }
+      ]
+    },
+    {
+      "text": "If a disease damages or weakens the tiny structures that glue skin cells together, the cells can stop sticking. This separation is known as acantholysis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diseases that disrupt or weaken desmosomes may lead to loss of cell-cell adhesion, a process called acantholysis."
+        }
+      ]
+    },
+    {
+      "text": "In the skin folds and around the mouth, the sores do not heal normally. Instead, they build up extra tissue, forming vegetative lesions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In certain patients, erosions have a tendency to develop into granulation tissue and crusting, known as vegetative lesions, often found on the groin, armpits, thighs, hands, eyelids, and in the perioral region."
+        }
+      ]
+    },
+    {
+      "text": "The sores in the mouth are usually very painful, which can lead to weight loss and malnutrition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The involvement of oral mucosa is usually associated with severe pain, eventually leading to weight loss and malnutrition."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start at any age. In a review of 197 patients, the average age was 52.2 years.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S5",
+          "quote": "In total, 197 patients with the condition from 148 studies were identified. The mean age was 52.2 (SD 20.2) years with near-equal sex distribution."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Warty, raised growths (vegetations), most often in skin folds like the armpits and groin, and around the mouth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is characterized by vegetative plaques in the inguinal folds, flexural areas, and oral mucosa accompanied by the presence of autoantibodies against desmoglein 3."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "When the lining of the mouth is affected, it usually causes intense pain. This pain can eventually cause the person to lose weight and not get enough nutrients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The involvement of oral mucosa is usually associated with severe pain, eventually leading to weight loss and malnutrition."
+        }
+      ],
+      "part": "Mouth",
+      "name": "Mouth"
+    },
+    {
+      "text": "Changes to the nails, such as brittleness or inflammation of the nail fold (paronychia), can occur occasionally.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal nail morphology: Occasional (29-5%). Fragile nails: Occasional (29-5%). Paronychia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Nails",
+      "name": "Nails"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made by looking at the skin lesions, taking a biopsy for a microscope test (histopathology), and doing a direct immunofluorescence test on the skin.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The diagnosis of PVeg depends on clinical grounds, histopathology, and direct immunofluorescence."
+        }
+      ]
+    },
+    {
+      "text": "Unusual or limited symptoms can be mistaken for other skin problems, which can delay the correct diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Unusual or atypical manifestations of PVeg may pose a diagnostic challenge resulting in delayed diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for bacterial, fungal, or viral skin infections, or skin cancers like squamous cell carcinoma.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In addition to bacterial and fungal infections, differential diagnoses including vegetating herpes simplex infection, acrodermatitis continua suppurativa, pyoderma gangraenosum, Bowen's disease, and squamous cell carcinoma were considered and excluded."
+        }
+      ],
+      "name": "Infections and other skin conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Systemic corticosteroids are the main first-line treatment to control the disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Systemic corticosteroid is the first-line therapy for PVeg, and immunosuppressive treatments such as azathioprine, mycophenolate mofetil, and intravenous immunoglobulins can be used to improve remission rates."
+        }
+      ],
+      "name": "Systemic corticosteroids",
+      "use": "First-line treatment to control the disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines like azathioprine and mycophenolate mofetil can be used to improve remission rates.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Immunosuppressive treatments such as azathioprine, mycophenolate mofetil, and intravenous immunoglobulins can be used to improve remission rates."
+        }
+      ],
+      "name": "Azathioprine and mycophenolate mofetil",
+      "use": "To improve remission rates",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Rituximab is an antibody that targets and removes B cells from the immune system. It has been used in a small number of people with pemphigus vegetans, with good results reported.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Rituximab is a genetically engineered (chimeric murine/human) monoclonal antibody that targets CD20-positive B cells and induces their depletion in vivo , thus reducing the production of autoantibodies."
+        },
+        {
+          "src": "S6",
+          "quote": "Among the seven patients, six (85.7%) responded to rituximab therapy, and there were no fatalities."
+        }
+      ],
+      "name": "Rituximab",
+      "use": "For pemphigus vegetans",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Painful mouth sores can lead to weight loss and poor nutrition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The involvement of oral mucosa is usually associated with severe pain, eventually leading to weight loss and malnutrition."
+        }
+      ],
+      "title": "Eating and nutrition"
+    },
+    {
+      "text": "One patient reported having episodes of depression linked to a pre-existing panic disorder.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In addition, the patient experienced several depressive episodes linked to his preexisting panic disorder."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the Hallopeau type more common?",
+      "a": {
+        "text": "A systematic review found the Hallopeau variant was more common, present in 53% of patients where the subtype was recorded.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "In 89 patients where clinical subtypes were reported, the Hallopeau variant was found in 47 (53%)."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another source describes the Neumann type as the more frequent of the two subtypes.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "The more frequent Neumann type displays periorificial papillomatous vegetations, whereas the Hallopeau type is characterized by pustules evolving into vegetations particularly affecting the intertriginous areas."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Which subtype of pemphigus vegetans do I have, and what does that mean for my treatment?",
+        "What are the signs of a relapse that I should watch for at home?",
+        "How will my treatment affect my ability to eat, and what can I do to manage mouth pain?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the most common side effects of my medicines, and how can I reduce them?",
+        "How often will I need blood tests to monitor my treatment?",
+        "What should I do if I get a skin infection while on immunosuppressant therapy?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "How long will I need to be on treatment, and how will we know when it is safe to stop?",
+        "What are the chances of the disease coming back, and how can I lower that risk?",
+        "Are there any lifestyle changes or precautions I should take to protect my skin and health?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Pemphigus vegetans, a specific skin condition, can happen in children who are not getting enough food. However, we do not yet know why malnutrition leads to these immune system problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although pemphigus vegetans may occur in children with malnutrition, the underlying mechanism for the development of autoimmune diseases in malnutrition remains unclear."
+        }
+      ]
+    },
+    {
+      "text": "The best dose and long-term effectiveness of rituximab for pemphigus vegetans are not yet known.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "As we can see, the optimal dosing regimen of rituximab in the management of PVeg remains unknown. Variation exists regarding the efficacy of rituximab treatment, and its long-term efficacy remains unclear."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,553 @@
+{
+  "orpha": "293208",
+  "slug": "celiac-artery-compression-syndrome",
+  "name": "Celiac artery compression syndrome",
+  "synonyms": [
+    "Dunbar syndrome",
+    "MALS",
+    "Median arcuate ligament syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:293208",
+      "url": "https://www.orpha.net/en/disease/detail/293208",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Duffy 2009: Management of median arcuate ligament syndrome: a new paradigm",
+      "url": "https://doi.org/10.1016/j.avsg.2008.11.005",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "van 2009: Retroperitoneal endoscopic release in the management of celiac artery compression syndrome",
+      "url": "https://doi.org/10.1016/j.jvs.2008.12.077",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Sultan 2013: Eight years experience in the management of median arcuate ligament syndrome by decompression, celiac ganglion sympathectomy, and selective revascularization",
+      "url": "https://doi.org/10.1177/1538574413500536",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Skelly 2021: Median arcuate ligament syndrome - Current state of management",
+      "url": "https://doi.org/10.1016/j.sempedsurg.2021.151129",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Kim 2016: Median Arcuate Ligament Syndrome-Review of This Rare Disease",
+      "url": "https://doi.org/10.1001/jamasurg.2016.0002",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Goodall 2020: Median arcuate ligament syndrome",
+      "url": "https://doi.org/10.1016/j.jvs.2019.11.012",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Iqbal 2021: Median arcuate ligament syndrome (Dunbar syndrome)",
+      "url": "https://doi.org/10.21037/cdt-20-846",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Chaum 2021: Clinico-pathologic findings in patients with median arcuate ligament syndrome (celiac artery compression syndrome)",
+      "url": "https://doi.org/10.1016/j.anndiagpath.2021.151732",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "San 2019: Laparoscopic treatment of median arcuate ligament syndrome: a systematic review",
+      "url": "https://doi.org/10.23736/s0392-9590.19.04161-0",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Mak 2016: Pediatric Chronic Abdominal Pain and Median Arcuate Ligament Syndrome: A Review and Psychosocial Comparison",
+      "url": "https://doi.org/10.3928/00904481-20160613-01",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Mensink 2006: Gastric exercise tonometry: the key investigation in patients with suspected celiac artery compression syndrome",
+      "url": "https://doi.org/10.1016/j.jvs.2006.03.038",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Stiles-Shields 2018: Psychological Factors and Outcomes in the Surgical Treatment of Pediatric Patients With Median Arcuate Ligament Syndrome",
+      "url": "https://doi.org/10.1097/mpg.0000000000001900",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Kozhimala 2023: Prevalence and Characteristics of Patients with Median Arcuate Ligament Syndrome in a Cohort Diagnosed with Celiac Artery Compression",
+      "url": "https://doi.org/10.1097/xcs.0000000000000500",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "NCT05468580: Coeliac Artery Release or Sham Operation",
+      "url": "https://clinicaltrials.gov/study/NCT05468580",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Celiac artery compression syndrome is a condition where the median arcuate ligament presses on the celiac artery. This can cause pain after eating, vomiting, and weight loss. It is not inherited and can appear at any age.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Celiac artery compression syndrome. ORPHA:293208. Also called: Dunbar syndrome; MALS; Median arcuate ligament syndrome."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Not applicable."
+      },
+      {
+        "src": "S2",
+        "quote": "Median arcuate ligament (MAL) syndrome is an anatomic and clinical entity characterized by extrinsic compression on the celiac axis, which leads to postprandial epigastric pain, vomiting, and weight loss."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Celiac artery compression syndrome, also known as median arcuate ligament syndrome, is a condition where the median arcuate ligament presses on the celiac artery. This compression can cause pain after eating, vomiting, and weight loss. The exact cause of the symptoms is debated, with some evidence pointing to reduced blood flow and other evidence suggesting nerve compression plays a role.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Median arcuate ligament (MAL) syndrome is an anatomic and clinical entity characterized by extrinsic compression on the celiac axis, which leads to postprandial epigastric pain, vomiting, and weight loss."
+        },
+        {
+          "src": "S14",
+          "quote": "Symptoms have been attributed to vascular compression (celiac artery compression syndrome, CACS), but it remains controversial whether they could be secondary to neural compression."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is challenging and is typically made by ruling out other causes of abdominal pain. Doctors use several tests, including ultrasound, CT scans, and sometimes a test called gastric exercise tonometry, to confirm the compression and check for reduced blood flow. Because the condition is rare and symptoms can be vague, diagnosis is often delayed.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Typically a diagnosis of exclusion, MAL syndrome involves a vague constellation of symptoms including epigastric pain, postprandial pain, nausea, vomiting, and weight loss."
+        },
+        {
+          "src": "S8",
+          "quote": "Symptomatic celiac artery compression syndrome (CACS) or median arcuate ligament syndrome (MALS) is a controversial diagnosis that should be considered in patients with chronic abdominal pain of unknown etiology despite an extensive medical evaluation."
+        },
+        {
+          "src": "S11",
+          "quote": "Consideration of MALS in patients' diagnostic workup is typically delayed."
+        },
+        {
+          "src": "S8",
+          "quote": "Once suspected, patients should undergo mesenteric duplex ultrasound. Diagnosis is confirmed with elevated celiac artery velocities which normalize with deep inspiration followed by CT angiogram showing the typical \"J-hook\" conformation of the celiac artery."
+        },
+        {
+          "src": "S4",
+          "quote": "All patients with symptoms suggestive of CACS were evaluated using splanchnic duplex ultrasound scanning, gastric exercise tonometry (GET), and multiplane selective splanchnic angiography."
+        }
+      ]
+    },
+    {
+      "text": "Treatment usually involves surgery to release the ligament pressing on the artery. This can be done through open surgery, laparoscopy (small cuts), or robotic surgery. Some patients also need a procedure to open the artery if it has narrowed permanently. Most people report improvement in their symptoms after treatment, but some may need further procedures or continue to have pain.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The goal of treatment is decompression of celiac trunk either by open, laparoscopic or robotic method along with adjuvant interventional procedures like percutaneous transluminal angioplasty (PTA) and stenting."
+        },
+        {
+          "src": "S8",
+          "quote": "Surgical treatment has an overall success rate of 70-80% with patients reporting improved abdominal pain and quality of life."
+        },
+        {
+          "src": "S8",
+          "quote": "Post-operatively, patients can have persistent or recurrent abdominal pain and should undergo re-evaluation for possible need for a revascularization procedure for stenosis of the celiac artery or celiac plexus block if the celiac artery flow is normalized."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "Who it affects",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Patients in our study with MALS were more likely to be younger, women, and presenting with epigastric pain."
+        }
+      ],
+      "value": "More common in women"
+    },
+    {
+      "text": "Treatment success",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Surgical treatment has an overall success rate of 70-80% with patients reporting improved abdominal pain and quality of life."
+        }
+      ],
+      "value": "70-80%"
+    },
+    {
+      "text": "Main symptom",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Median arcuate ligament (MAL) syndrome is an anatomic and clinical entity characterized by extrinsic compression on the celiac axis, which leads to postprandial epigastric pain, vomiting, and weight loss."
+        }
+      ],
+      "value": "Pain after eating"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A band of tissue called the median arcuate ligament sits too low and presses on the celiac artery.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Median arcuate ligament syndrome (MALS) is a rare condition which is due to the compression of celiac trunk by low riding of fibrous attachments of median arcuate ligament and diaphragmatic crura."
+        }
+      ]
+    },
+    {
+      "text": "The reduced blood flow and possible nerve compression can cause pain, especially after eating.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Symptoms have been attributed to vascular compression (celiac artery compression syndrome, CACS), but it remains controversial whether they could be secondary to neural compression."
+        },
+        {
+          "src": "S2",
+          "quote": "Median arcuate ligament (MAL) syndrome is an anatomic and clinical entity characterized by extrinsic compression on the celiac axis, which leads to postprandial epigastric pain, vomiting, and weight loss."
+        }
+      ]
+    },
+    {
+      "text": "The compression can lead to pain after eating, vomiting, and weight loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Median arcuate ligament (MAL) syndrome is an anatomic and clinical entity characterized by extrinsic compression on the celiac axis, which leads to postprandial epigastric pain, vomiting, and weight loss."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Children and adolescents can develop the condition, with chronic abdominal pain that is hard to explain.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Median arcuate ligament syndrome (MALS) is a vascular compression syndrome of the celiac artery that may cause symptoms of epigastric pain and weight loss and is a frequently overlooked cause of CAP in the pediatric population."
+        }
+      ],
+      "age": "Childhood and adolescence",
+      "title": "Childhood and adolescence"
+    },
+    {
+      "text": "The condition can also appear in older adults.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly."
+        }
+      ],
+      "age": "Elderly",
+      "title": "Elderly"
+    }
+  ],
+  "body": [
+    {
+      "text": "The celiac artery is compressed by the median arcuate ligament.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Median arcuate ligament syndrome (MALS) is an uncommon condition caused by the extrinsic compression of the celiac trunk (CT) and celiac ganglion, secondary to an anatomical abnormality of the median arcuate ligament fibers."
+        }
+      ],
+      "part": "Celiac artery",
+      "name": "Celiac artery"
+    },
+    {
+      "text": "The celiac ganglion, a cluster of nerves near the artery, can also be compressed.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "At intraoperative exploration, the celiac artery and adjacent nerves and ganglia were encased and partially compressed by fibrotic tissue in each patient."
+        }
+      ],
+      "part": "Celiac ganglion",
+      "name": "Celiac ganglion"
+    },
+    {
+      "text": "The stomach and nearby organs may not get enough blood after eating, causing pain and discomfort.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Individuals with MALS present with signs and symptoms of foregut ischemia, including exercise-induced or postprandial epigastric pain, nausea, vomiting, and weight loss."
+        }
+      ],
+      "part": "Stomach and foregut",
+      "name": "Stomach and foregut"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors usually suspect the condition when a person has chronic abdominal pain that cannot be explained by other tests. It is often a diagnosis of exclusion, meaning other causes must be ruled out first.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Typically a diagnosis of exclusion, MAL syndrome involves a vague constellation of symptoms including epigastric pain, postprandial pain, nausea, vomiting, and weight loss."
+        },
+        {
+          "src": "S8",
+          "quote": "Symptomatic celiac artery compression syndrome (CACS) or median arcuate ligament syndrome (MALS) is a controversial diagnosis that should be considered in patients with chronic abdominal pain of unknown etiology despite an extensive medical evaluation."
+        }
+      ]
+    },
+    {
+      "text": "Ultrasound is often the first test used. It can show if the artery is narrowed and if blood flow changes with breathing.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Once suspected, patients should undergo mesenteric duplex ultrasound. Diagnosis is confirmed with elevated celiac artery velocities which normalize with deep inspiration followed by CT angiogram showing the typical \"J-hook\" conformation of the celiac artery."
+        }
+      ]
+    },
+    {
+      "text": "A CT scan can show the shape of the artery and confirm the compression. A CT scan often shows a characteristic \"J-hook\" shape.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Diagnosis is confirmed with elevated celiac artery velocities which normalize with deep inspiration followed by CT angiogram showing the typical \"J-hook\" conformation of the celiac artery."
+        }
+      ]
+    },
+    {
+      "text": "Some doctors use a test called gastric exercise tonometry to check if the stomach is not getting enough blood. This test can help confirm that the compression is causing the symptoms.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "The recently introduced gastric exercise tonometry test is able to identify patients with actual gastrointestinal ischemia."
+        }
+      ]
+    },
+    {
+      "text": "Because the symptoms can be vague and the condition is rare, diagnosis is often delayed. Some people may be misdiagnosed with other stomach or bowel problems first.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Consideration of MALS in patients' diagnostic workup is typically delayed."
+        },
+        {
+          "src": "S19",
+          "quote": "Median arcuate ligament syndrome (MALS) is a vascular compression syndrome of the celiac artery that may cause symptoms of epigastric pain and weight loss and is a frequently overlooked cause of CAP in the pediatric population."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The condition can be mistaken for other causes of chronic abdominal pain. This is because the symptoms are similar and the condition is rare.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Median arcuate ligament syndrome (MALS) is a vascular compression syndrome of the celiac artery that may cause symptoms of epigastric pain and weight loss and is a frequently overlooked cause of CAP in the pediatric population."
+        },
+        {
+          "src": "S23",
+          "quote": "Median arcuate ligament syndrome (MALS) is a frequently overlooked cause of chronic abdominal pain (CAP), and results in many symptoms that mimic other gastrointestinal conditions that result in CAP."
+        }
+      ],
+      "name": "Other causes of chronic abdominal pain"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to release the ligament pressing on the artery is the main treatment. This can be done through open surgery, laparoscopy (small cuts), or robotic surgery.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The goal of treatment is decompression of celiac trunk either by open, laparoscopic or robotic method along with adjuvant interventional procedures like percutaneous transluminal angioplasty (PTA) and stenting."
+        },
+        {
+          "src": "S8",
+          "quote": "Surgical options include release of the median arcuate ligament, with or without neurolysis of the celiac nerve plexus, and with or without concomitant revascularization procedures. Approaches can be open, laparoscopic, or robotic."
+        }
+      ],
+      "name": "Ligament release surgery",
+      "use": "To relieve compression of the celiac artery",
+      "watch": "Some patients may need further procedures if the artery remains narrowed or if symptoms return.",
+      "standing": "In use"
+    },
+    {
+      "text": "If the artery has narrowed permanently, a procedure called angioplasty or stenting may be needed to open it up. This is usually done after the ligament is released.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The goal of treatment is decompression of celiac trunk either by open, laparoscopic or robotic method along with adjuvant interventional procedures like percutaneous transluminal angioplasty (PTA) and stenting."
+        },
+        {
+          "src": "S8",
+          "quote": "Post-operatively, patients can have persistent or recurrent abdominal pain and should undergo re-evaluation for possible need for a revascularization procedure for stenosis of the celiac artery or celiac plexus block if the celiac artery flow is normalized."
+        }
+      ],
+      "name": "Angioplasty or stenting",
+      "use": "To open a narrowed celiac artery",
+      "watch": "This does not fix the original compression, so it is usually done after the ligament is released.",
+      "standing": "In use"
+    },
+    {
+      "text": "Some doctors also cut the nerves around the artery (celiac ganglionectomy) during surgery, as nerve compression may contribute to the pain.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The MALS is not solely a vascular compression syndrome. The neurological component requires careful celiac plexus sympathectomy in addition to arcuate ligament decompression."
+        },
+        {
+          "src": "S14",
+          "quote": "In each case laparoscopic excision of fibrotic tissue, celiac plexus and ligament division and was performed; celiac plexus nerve block was also performed in one patient."
+        }
+      ],
+      "name": "Celiac ganglionectomy",
+      "use": "To relieve nerve compression that may cause pain",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For people who still have pain after surgery, a celiac plexus block may be tried.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Post-operatively, patients can have persistent or recurrent abdominal pain and should undergo re-evaluation for possible need for a revascularization procedure for stenosis of the celiac artery or celiac plexus block if the celiac artery flow is normalized."
+        }
+      ],
+      "name": "Celiac plexus block",
+      "use": "To manage persistent pain after surgery",
+      "watch": "This is used when the artery flow is normal but pain continues.",
+      "standing": "In use"
+    },
+    {
+      "text": "There are clinical trials looking at new ways to treat the condition, including a trial comparing real surgery to a fake operation (sham).",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "Coeliac Artery Release or Sham Operation. Status: RECRUITING. Phase: NA. Tests: Endoscopic Coeliac Artery Release (eCAR), Sham Operation."
+        }
+      ],
+      "name": "Clinical trials",
+      "use": "To test new treatments",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [
+    {
+      "q": "What causes the symptoms?",
+      "a": {
+        "text": "Some doctors believe the symptoms are caused by reduced blood flow to the stomach and nearby organs.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "Individuals with MALS present with signs and symptoms of foregut ischemia, including exercise-induced or postprandial epigastric pain, nausea, vomiting, and weight loss."
+          }
+        ]
+      },
+      "b": {
+        "text": "Some doctors think that nerve compression is a contributing factor in causing the pain.",
+        "evidence": [
+          {
+            "src": "S14",
+            "quote": "Our findings support neurogenic compression as a contributing factor in the development of pain and other MALS symptoms, and favor the use of MALS rather than CACS as diagnostic terminology."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Before diagnosis",
+      "qs": [
+        "Could my symptoms be caused by celiac artery compression syndrome?",
+        "What tests do I need to rule out other causes of my pain?",
+        "How long does it usually take to get a diagnosis?"
+      ]
+    },
+    {
+      "when": "Before treatment",
+      "qs": [
+        "What are the different surgical options, and which one is best for me?",
+        "What are the risks of surgery, and what should I expect during recovery?",
+        "Is there a chance I will need more than one procedure?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "What should I do if my symptoms come back?",
+        "How often will I need follow-up appointments?",
+        "When can I return to work or school?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood why some people develop the condition and others do not.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The poorly understood pathophysiologic mechanism, variable symptom severity, and unpredictable response to treatment make MALS a controversial diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear whether the symptoms are caused by reduced blood flow, nerve compression, or a combination of both.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Symptoms have been attributed to vascular compression (celiac artery compression syndrome, CACS), but it remains controversial whether they could be secondary to neural compression."
+        }
+      ]
+    },
+    {
+      "text": "There is no agreed-upon set of tests that can definitively diagnose the condition, so doctors use different combinations of tests.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Currently, no group consensus agreement as to the diagnostic criteria for MALS exists; duplex ultrasound, angiography, and gastric exercise tonometry are used in different combinations and with varying diagnostic values throughout the literature."
+        }
+      ]
+    },
+    {
+      "text": "It is not known how well treatments work in the long term.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Surgical management involves decompression of the median arcuate ligament's constriction of the celiac artery; robotic, laparoscopic, endoscopic retroperitoneal, and open surgical intervention can provide effective symptom relief, but long-term follow-up data (>5 years) are lacking."
+        }
+      ]
+    }
+  ]
+}

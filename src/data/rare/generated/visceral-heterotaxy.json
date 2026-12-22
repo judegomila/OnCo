@@ -1,0 +1,686 @@
+{
+  "orpha": "450",
+  "slug": "visceral-heterotaxy",
+  "name": "Visceral heterotaxy",
+  "synonyms": [
+    "Heterotaxy",
+    "Heterotaxy syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:450",
+      "url": "https://www.orpha.net/en/disease/detail/450",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Shiraishi 2012: Human heterotaxy syndrome: from molecular genetics to clinical features, management, and prognosis: ",
+      "url": "https://doi.org/10.1253/circj.cj-12-0957",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Agarwal 2021: The heterotaxy syndrome: associated congenital heart defects and management",
+      "url": "https://doi.org/10.1007/s12055-020-00935-y",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Saba 2022: A multi-disciplinary, comprehensive approach to management of children with heterotaxy",
+      "url": "https://doi.org/10.1186/s13023-022-02515-2",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Loomba 2016: Impact of Era, Type of Isomerism, and Ventricular Morphology on Survival in Heterotaxy: Implications for Therapeutic Management",
+      "url": "https://doi.org/10.1177/2150135115601831",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Serraf 2010: Surgical management of congenital heart defects associated with heterotaxy syndrome",
+      "url": "https://doi.org/10.1016/j.ejcts.2010.02.044",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Alongi 2020: Surgical Management of Heterotaxy Syndrome: Current Challenges and Opportunities",
+      "url": "https://doi.org/10.1177/2150135119893650",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Jonas 2011: Surgical management of the neonate with heterotaxy and long-term outcomes of heterotaxy",
+      "url": "https://doi.org/10.1177/2150135110396908",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Duncan 2016: Xenopus as a model organism for birth defects-Congenital heart disease and heterotaxy",
+      "url": "https://doi.org/10.1016/j.semcdb.2016.02.022",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Buca 2018: Outcome of prenatally diagnosed fetal heterotaxy: systematic review and meta-analysis",
+      "url": "https://doi.org/10.1002/uog.17546",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Loomba 2016: Chronic Arrhythmias in the Setting of Heterotaxy: Differences between Right and Left Isomerism",
+      "url": "https://doi.org/10.1111/chd.12288",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Bellchambers 2018: ZIC3 in Heterotaxy",
+      "url": "https://doi.org/10.1007/978-981-10-7311-3_15",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Marathe 2020: Outcomes of the Fontan Operation for Patients With Heterotaxy: A Meta-Analysis of 848 Patients",
+      "url": "https://doi.org/10.1016/j.athoracsur.2019.11.027",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Gabriel 2020: Left-right patterning in congenital heart disease beyond heterotaxy",
+      "url": "https://doi.org/10.1002/ajmg.c.31768",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Anderson 2018: Is an Appreciation of Isomerism the Key to Unlocking the Mysteries of the Cardiac Findings in Heterotaxy?",
+      "url": "https://doi.org/10.3390/jcdd5010011",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Shapiro 2014: Laterality defects other than situs inversus totalis in primary ciliary dyskinesia: insights into situs ambiguus and heterotaxy",
+      "url": "https://doi.org/10.1378/chest.13-1704",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Yi 2022: Genetic and Clinical Features of Heterotaxy in a Prenatal Cohort",
+      "url": "https://doi.org/10.3389/fgene.2022.818241",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Suman-Horduna 2013: Magnetic navigation in adults with atrial isomerism (heterotaxy syndrome) and supraventricular arrhythmias",
+      "url": "https://doi.org/10.1093/europace/eus384",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Al-Korashy 2025: Genetic Analysis of Heterotaxy in a Consanguineous Cohort",
+      "url": "https://doi.org/10.1111/cge.14641",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Changlani 2012: Visceral heterotaxy in the developing world",
+      "url": "https://doi.org/10.1016/j.hlc.2012.05.739",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Epperla 2015: An unusual occurrence: a case of venous thromboembolism in pregnancy associated with heterotaxy syndrome",
+      "url": "https://doi.org/10.1186/s12878-015-0025-5",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "NCT02432079: Molecular Genetics of Heterotaxy and Related Congenital Heart Defects",
+      "url": "https://clinicaltrials.gov/study/NCT02432079",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Visceral heterotaxy is a rare birth condition where the internal organs are arranged abnormally across the left-right axis of the body. It is often associated with complex heart defects and can affect other organs like the lungs and intestines.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Heterotaxy (HTX) is a rare condition of abnormal thoraco-abdominal organ arrangement across the left-right axis of the body."
+      },
+      {
+        "src": "S2",
+        "quote": "Human heterotaxy syndrome is characterized by a wide variety of cardiac and extracardiac congenital malformations that are primarily induced by disorders of the left-right axis determination during early embryonic development."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Visceral heterotaxy is a developmental disorder. It happens because of errors in setting the left-right axis during early embryo growth. This causes the chest and belly organs to sit in the wrong places. The syndrome involves many different heart and non-heart birth defects.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Human heterotaxy syndrome is characterized by a wide variety of cardiac and extracardiac congenital malformations that are primarily induced by disorders of the left-right axis determination during early embryonic development."
+        },
+        {
+          "src": "S3",
+          "quote": "Heterotaxy syndrome (HS) constitutes a spectrum of anomalies arising from embryological errors that result in abnormalities of lateralization involving thoraco-abdominal viscera and culminate in loss of normal asymmetric arrangement of these organs."
+        }
+      ]
+    },
+    {
+      "text": "The condition is primarily defined by isomerism of the atrial appendages, which can be either right atrial isomerism (RAI) or left atrial isomerism (LAI). These two subsets have different clinical features and outcomes. For example, RAI is more commonly associated with complex heart defects and a higher need for univentricular repair, while LAI is more often associated with atrioventricular block and a higher chance of biventricular repair.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Pediatric cardiologists treating patients with severe congenital cardiac defects define \"visceral heterotaxy\" on the basis of isomerism of the atrial appendages."
+        },
+        {
+          "src": "S10",
+          "quote": "Biventricular repair was common in LAI while univentricular repair was required in the majority of children affected by RAI."
+        },
+        {
+          "src": "S11",
+          "quote": "Those with right isomerism were found to be more likely to have atrial flutter, atrial tachycardia, junctional tachycardia, and ventricular tachycardia. Those with left isomerism were more likely to have atrioventricular block, intraventricular conduction delay, sick sinus syndrome, and atrioventricular nodal reentry tachycardia."
+        }
+      ]
+    },
+    {
+      "text": "The genetic basis of heterotaxy is complex and heterogeneous. It can be inherited as an autosomal dominant, autosomal recessive, or X-linked recessive disorder. In a consanguineous cohort, genetic testing identified variants in 8 genes known to be implicated in the autosomal recessive form of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, X-linked recessive."
+        },
+        {
+          "src": "S19",
+          "quote": "Genetic analysis, with exome sequencing, genome sequencing, or multigene panel, detected 9 unique variants, 7 of which were novel, in 8 genes known to be implicated in autosomal recessive form of HTX (C1orf127, CCDC39, CIROP, DNAAF3, DNAH5, DNAH9, MMP21, and MNS1) providing a yield of 42.1%."
+        }
+      ]
+    },
+    {
+      "text": "Management is complex and requires a multidisciplinary team. Most patients have complex cardiovascular malformations that require surgical intervention. The surgical approach can be either biventricular repair or a univentricular pathway, which may culminate in a Fontan procedure. The choice of pathway and the timing of surgery are critical for long-term outcomes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most patients with HTX have complex cardiovascular malformations requiring surgical intervention."
+        },
+        {
+          "src": "S6",
+          "quote": "Early decision to track the patient in either uni- or biventricular repair programme should avoid long-lasting deleterious palliation."
+        },
+        {
+          "src": "S13",
+          "quote": "When heterotaxy patients are successfully transitioned to Fontan, subsequent survival is acceptable and predictable."
+        }
+      ]
+    },
+    {
+      "text": "Beyond the heart, patients with heterotaxy are at risk for other serious complications. These include a high risk of sepsis due to asplenia or hyposplenism, intestinal malrotation which can lead to volvulus, and chronic lung disease. Mental health and neurodevelopmental conditions also need careful consideration.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Asplenia or functional hyposplenism significantly increase the risk for sepsis and therefore require antimicrobial prophylaxis and immediate medical attention with fever."
+        },
+        {
+          "src": "S4",
+          "quote": "Intestinal rotation abnormalities are common among patients with HTX, although volvulus is rare and surgical correction carries substantial risk."
+        },
+        {
+          "src": "S4",
+          "quote": "Many patients with HTX have chronic lung disease and should be screened for primary ciliary dyskinesia, a condition of respiratory cilia impairment leading to bronchiectasis."
+        },
+        {
+          "src": "S4",
+          "quote": "Mental health and neurodevelopmental conditions need to be carefully considered among this population of patients living with a substantial medical burden."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth in the United States is estimated to be 1 to 5 per 10,000.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, United States: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 / 10 000"
+    },
+    {
+      "text": "The condition is often associated with complex congenital heart disease, which is the main reason for its poor prognosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, prognosis of the disease still remains unsatisfactory because the syndrome is often associated with a combination of complicated congenital heart diseases."
+        }
+      ],
+      "value": "Complex heart disease"
+    },
+    {
+      "text": "In a study of 72 fetuses, 75% had right atrial isomerism and 25% had left atrial isomerism.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Of the 72 fetuses, 18 (25%) and 54 (75%) had left and right isomerism, respectively."
+        }
+      ],
+      "value": "75% right isomerism"
+    },
+    {
+      "text": "In a consanguineous cohort, genetic testing found a cause in 42.1% of cases.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Genetic analysis, with exome sequencing, genome sequencing, or multigene panel, detected 9 unique variants, 7 of which were novel, in 8 genes known to be implicated in autosomal recessive form of HTX (C1orf127, CCDC39, CIROP, DNAAF3, DNAH5, DNAH9, MMP21, and MNS1) providing a yield of 42.1%."
+        }
+      ],
+      "value": "42.1% genetic yield"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A fever in a child with heterotaxy and asplenia or hyposplenism is a medical emergency due to the high risk of sepsis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Asplenia or functional hyposplenism significantly increase the risk for sepsis and therefore require antimicrobial prophylaxis and immediate medical attention with fever."
+        }
+      ],
+      "sign": "Fever"
+    },
+    {
+      "text": "Symptoms concerning for intestinal volvulus require prompt medical attention as it is a serious complication.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "providers and families should promptly address symptoms concerning for volvulus and biliary atresia, another serious morbidity more common among patients with HTX."
+        }
+      ],
+      "sign": "Symptoms concerning for intestinal volvulus"
+    }
+  ],
+  "how": [
+    {
+      "text": "The condition is caused by a disruption in the complex signaling at the left-right organizer early in embryonic development, which involves motile and non-motile cilia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The pathogenesis of HTX includes a derangement of the complex signaling at the left-right organizer early in embryogenesis involving motile and non-motile cilia."
+        }
+      ]
+    },
+    {
+      "text": "In heterotaxy, this signaling process is disrupted, involving defects in motile or non-motile cilia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The pathogenesis of HTX includes a derangement of the complex signaling at the left-right organizer early in embryogenesis involving motile and non-motile cilia."
+        }
+      ]
+    },
+    {
+      "text": "This disruption leads to an abnormal arrangement of the thoraco-abdominal organs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Heterotaxy syndrome (HS) constitutes a spectrum of anomalies arising from embryological errors that result in abnormalities of lateralization involving thoraco-abdominal viscera and culminate in loss of normal asymmetric arrangement of these organs."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can be detected prenatally on ultrasound, with associated anomalies like atrioventricular septal defect being common findings.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The main aim of this systematic review was to evaluate the prevalence and type of associated anomalies in fetuses with heterotaxy diagnosed prenatally on ultrasound"
+        },
+        {
+          "src": "S10",
+          "quote": "Atrioventricular septal defect was the most common associated major cardiac anomaly found both in fetuses with LAI (pooled proportion (PP), 59.3% (95% CI, 44.0-73.7%))"
+        }
+      ],
+      "age": "Prenatal",
+      "title": "Prenatal Diagnosis"
+    },
+    {
+      "text": "The condition can be diagnosed in the neonatal period, and the first cardiac surgery has a mean age of 1.0 year.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        },
+        {
+          "src": "S7",
+          "quote": "with first cardiac operation at a mean 1.0 year (standard deviation ±3.0 years) of age."
+        }
+      ],
+      "age": "Neonatal/Infancy",
+      "title": "Neonatal Diagnosis and Surgery"
+    },
+    {
+      "text": "In childhood, patients are at risk for developing arrhythmias. The median age of onset for all arrhythmias is 4 years.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Median age of onset for all arrhythmias was 4 years with no difference by specific arrhythmia or isomerism."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Arrhythmia Risk"
+    },
+    {
+      "text": "In adulthood, patients may continue to face challenges such as arrhythmias that can be treated with catheter ablation.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "We analysed the type and mechanism of supraventricular arrhythmias encountered in a series of symptomatic adults with atrial isomerism undergoing catheter ablation procedures."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adult Management"
+    }
+  ],
+  "body": [
+    {
+      "text": "The lungs can be affected by long-term lung disease. People with this condition who have chronic lung disease should be checked for primary ciliary dyskinesia, a problem with the tiny hair-like structures in the airways that can lead to bronchiectasis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Many patients with HTX have chronic lung disease and should be screened for primary ciliary dyskinesia, a condition of respiratory cilia impairment leading to bronchiectasis."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Chronic Lung Disease"
+    },
+    {
+      "text": "The intestines are often affected by malrotation, which can lead to a serious complication called volvulus. Biliary atresia is also a more common serious morbidity in this population.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Intestinal rotation abnormalities are common among patients with HTX, although volvulus is rare and surgical correction carries substantial risk."
+        },
+        {
+          "src": "S4",
+          "quote": "providers and families should promptly address symptoms concerning for volvulus and biliary atresia, another serious morbidity more common among patients with HTX."
+        }
+      ],
+      "part": "Intestines",
+      "name": "Intestinal Malrotation"
+    },
+    {
+      "text": "The spleen may be absent (asplenia) or not function properly (hyposplenism), which significantly increases the risk of severe infections like sepsis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Asplenia or functional hyposplenism significantly increase the risk for sepsis and therefore require antimicrobial prophylaxis and immediate medical attention with fever."
+        }
+      ],
+      "part": "Spleen",
+      "name": "Asplenia/Hyposplenism"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Patients with asplenia or hyposplenism require antimicrobial prophylaxis and immediate medical attention with fever to prevent sepsis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Asplenia or functional hyposplenism significantly increase the risk for sepsis and therefore require antimicrobial prophylaxis and immediate medical attention with fever."
+        }
+      ],
+      "organ": "Spleen",
+      "test": "Antimicrobial prophylaxis and fever management",
+      "who": "Patients with asplenia or hyposplenism",
+      "start": "",
+      "repeat": ""
+    },
+    {
+      "text": "People with this condition who have chronic lung disease should be screened for primary ciliary dyskinesia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Many patients with HTX have chronic lung disease and should be screened for primary ciliary dyskinesia, a condition of respiratory cilia impairment leading to bronchiectasis."
+        }
+      ],
+      "organ": "Lungs",
+      "test": "Screening for primary ciliary dyskinesia",
+      "who": "People with this condition who have chronic lung disease",
+      "start": "",
+      "repeat": ""
+    },
+    {
+      "text": "Providers and families should promptly address symptoms that may point to intestinal volvulus or biliary atresia, which are more common in people with this condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "providers and families should promptly address symptoms concerning for volvulus and biliary atresia, another serious morbidity more common among patients with HTX."
+        }
+      ],
+      "organ": "Intestines",
+      "test": "Addressing symptoms of volvulus and biliary atresia",
+      "who": "Providers and families of people with this condition",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition can be diagnosed prenatally on ultrasound, with associated anomalies such as atrioventricular septal defect being common findings.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The main aim of this systematic review was to evaluate the prevalence and type of associated anomalies in fetuses with heterotaxy diagnosed prenatally on ultrasound"
+        },
+        {
+          "src": "S10",
+          "quote": "Atrioventricular septal defect was the most common associated major cardiac anomaly found both in fetuses with LAI (pooled proportion (PP), 59.3% (95% CI, 44.0-73.7%))"
+        }
+      ]
+    },
+    {
+      "text": "In the postnatal period, diagnosis is typically made by echocardiography, which can be supplemented with other imaging like Multi-Detector Computed Tomography (MDCT) angiogram and blood smears to check for Howell Jolly bodies (a sign of asplenia).",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Diagnosis was made by echocardiography supplemented with blood smear (Howell Jolly bodies), Multi-Detector Computed Tomography (MDCT) angiogram and/or surgical inspection."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing, including whole-exome sequencing, can identify the genetic cause in some patients. In a fetal cohort, whole-exome sequencing identified a cause in 11.1% of cases.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The diagnostic genetic variant rate identified using WES was 11.1% (8/72), in which primary ciliary dyskinesia (PCD)-associated gene mutations (CCDC40, CCDC114, DNAH5, DNAH11, and ARMC4) accounted for the vast majority (n = 5)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The same genetic mutations that cause this condition can also lead to normal organ arrangement or situs inversus totalis, a mirror-image arrangement of the organs. The condition is also associated with primary ciliary dyskinesia.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "many of the mutations causing CHD with heterotaxy can give rise to three laterality outcomes comprising normal situs solitus, mirror symmetric situs inversus totalis, or randomized situs with heterotaxy."
+        },
+        {
+          "src": "S16",
+          "quote": "A spectrum of laterality defects was identified with classic PCD, including 2.6% and 2.3% with SA plus complex or simple cardiac defects, respectively; 4.6% with SA but no cardiac defect; and 2.6% with an isolated possible laterality defect."
+        }
+      ],
+      "name": "Situs inversus totalis / Primary ciliary dyskinesia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgical repair of the heart is a key part of treatment. The approach can be either a biventricular repair programme or a univentricular repair programme. When patients are successfully transitioned to a Fontan procedure, subsequent survival is acceptable and predictable.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Early decision to track the patient in either uni- or biventricular repair programme should avoid long-lasting deleterious palliation."
+        },
+        {
+          "src": "S13",
+          "quote": "When heterotaxy patients are successfully transitioned to Fontan, subsequent survival is acceptable and predictable."
+        }
+      ],
+      "name": "Cardiac Surgery",
+      "use": "To correct complex congenital heart defects",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Patients with asplenia or hyposplenism require antimicrobial prophylaxis to prevent sepsis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Asplenia or functional hyposplenism significantly increase the risk for sepsis and therefore require antimicrobial prophylaxis and immediate medical attention with fever."
+        }
+      ],
+      "name": "Antimicrobial Prophylaxis",
+      "use": "To prevent sepsis in patients with asplenia or hyposplenism",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Catheter ablation is a procedure that can be used to treat arrhythmias in adults with heterotaxy.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "We analysed the type and mechanism of supraventricular arrhythmias encountered in a series of symptomatic adults with atrial isomerism undergoing catheter ablation procedures."
+        }
+      ],
+      "name": "Catheter Ablation",
+      "use": "To treat supraventricular arrhythmias",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Heterotaxy can be inherited in different ways, including autosomal dominant, autosomal recessive, and X-linked recessive patterns.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, X-linked recessive."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    },
+    {
+      "text": "Genetic testing can help identify the specific genetic cause, which is important for providing accurate genetic counseling to the family.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "The knowledge gained from the analysis of this information will provide the basis for future genetic counseling as well as contribute to knowledge about the biology of normal and abnormal development of left-right anatomic asymmetry."
+        }
+      ],
+      "q": "What does genetic testing mean for our family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Living with heterotaxy involves a substantial medical burden. Mental health and neurodevelopmental conditions need to be carefully considered for these patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Mental health and neurodevelopmental conditions need to be carefully considered among this population of patients living with a substantial medical burden."
+        }
+      ],
+      "title": "Mental Health"
+    },
+    {
+      "text": "Pregnancy in a woman with heterotaxy can be complicated. There is a case report of a woman with heterotaxy who experienced a massive pulmonary embolism during pregnancy, which required thrombolytic therapy.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "A 26 year-old pregnant female at 13 weeks gestation suffered cardiac arrest with successful cardiac resuscitation and return of spontaneous circulation. The cardiac arrest was secondary to massive pulmonary embolism requiring thrombolytic therapy and stabilization of hemodynamics."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Which isomerism has a better long-term survival?",
+      "a": {
+        "text": "One study found that children with left isomerism tended to live longer than those with right isomerism until about 16 years of age. After that, children with right isomerism tended to live longer.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Those with left isomerism tended to have a survival benefit compared to those with right isomerism until about 16 years of age, beyond which those with right isomerism developed a survival benefit."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another study found that left isomerism had better surgical outcome and higher long term survival.",
+        "evidence": [
+          {
+            "src": "S20",
+            "quote": "LI had better surgical outcome and higher long term survival."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the main risk factor for early death after surgery?",
+      "a": {
+        "text": "One study identified repair of total anomalous pulmonary venous connection (TAPVC) at the first cardiac operation as the major risk factor for early death.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "By multivariable analysis, the only risk factor for death during the early phase (hazard model) was repair of TAPVC at the first cardiac operation (hazard ratio [HR]: 4.4, P = .01)"
+          }
+        ]
+      },
+      "b": {
+        "text": "One review looked at the difficulties for newborns with heterotaxy. It lists total anomalous pulmonary venous connection, atrioventricular valve problems, pulmonary atresia, and heart rhythm issues like heart block. These are specific risk factors for a child who will follow a single-ventricle treatment path.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "A review of the many challenges facing the neonate with heterotaxy has identified total anomalous pulmonary venous connection, atrioventricular valve abnormalities, pulmonary atresia, and arrhythmias including heart block as particular risk factors for the child who will pursue a single-ventricle pathway."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of isomerism does my child have, and what does that mean for their heart?",
+        "What are the specific heart defects, and what is the plan for surgery?",
+        "What other organs might be affected, and how will we monitor them?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What are the risks and benefits of the proposed surgical approach?",
+        "What is the difference between a biventricular repair and a univentricular pathway?",
+        "What should we expect in the recovery period after surgery?"
+      ]
+    },
+    {
+      "when": "For long-term care",
+      "qs": [
+        "What are the signs of a serious infection that we should watch for?",
+        "How will we monitor for arrhythmias, and what are the treatment options?",
+        "What support is available for my child's mental health and development?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The underlying mechanisms of how mutations in candidate genes for heterotaxy cause the condition remain unknown.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Recent genetic analysis of affected patients has found novel candidate genes for heterotaxy although their underlying mechanisms remain unknown."
+        }
+      ]
+    },
+    {
+      "text": "We do not know the molecular reason why losing ZIC3 function damages the node and cilia. Data supports abnormalities of the node and cilia as underlying causes of ZIC3-related heterotaxy.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Although there are data to support abnormalities of the node and cilia as underlying causes, it is unclear at the molecular level why loss of ZIC3 function causes such these defects."
+        }
+      ]
+    },
+    {
+      "text": "In the vast majority of cases, the etiology of heterotaxy remains elusive.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "However, in the vast majority of cases, the etiology of HTX remains elusive."
+        }
+      ]
+    }
+  ]
+}

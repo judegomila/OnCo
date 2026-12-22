@@ -1,0 +1,335 @@
+{
+  "orpha": "477",
+  "slug": "kid-syndrome",
+  "name": "KID syndrome",
+  "synonyms": [
+    "Ichthyosis hystrix Rheydt type",
+    "KID/HID syndrome",
+    "Keratitis-ichthyosis-deafness/Hystrix-like ichthyosis-deafness syndrome",
+    "Keratitis-ichthyosis-hearing loss/Hystrix-like ichthyosis-hearing loss syndrome",
+    "Senter syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:477",
+      "url": "https://www.orpha.net/en/disease/detail/477",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Hazen 1992: Keratitis, ichthyosis, and deafness (KID) syndrome: management with chronic oral ketoconazole therapy",
+      "url": "https://doi.org/10.1111/j.1365-4362.1992.tb03524.x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Estévez-Domínguez 2025: Ophthalmologic management in KID syndrome: Long-term clinical experience",
+      "url": "https://doi.org/10.1016/j.oftale.2025.07.013",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Cammarata-Scalisi 2020: Clinical, etiopathogenic, and therapeutic aspects of KID syndrome",
+      "url": "https://doi.org/10.1111/dth.13507",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "KID syndrome is a rare condition caused by changes in the GJB2 gene. It affects the skin, eyes and hearing, and starts in the neonatal period.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Keratitis-ichthyosis-deafness (KID) syndrome is a rare disease caused by mutations in the GJB2 gene. This gene encodes the protein connexin 26, which is essential for gap junctions in the epidermis, inner ear and corneal epithelium. Clinically, it is characterised by dermal hyperkeratotic lesions, sensorineural deafness and chronic keratitis that is difficult to manage."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Neonatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "KID syndrome is a syndromic ichthyosis that is clinically and genetically heterogeneous. It requires early and long-term multidisciplinary monitoring of affected individuals.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Keratitis-ichthyosis-deafness (KID syndrome) is a syndromes ichthyoses that is clinically and genetically heterogeneous requiring early and long-term multidisciplinary monitoring of affected individuals."
+        }
+      ]
+    },
+    {
+      "text": "Changes in the GJB2 gene cause this condition. This gene makes a protein called connexin 26. That protein is vital for gap junctions in the skin, inner ear, and the clear front layer of the eye.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Keratitis-ichthyosis-deafness (KID) syndrome is a rare disease caused by mutations in the GJB2 gene. This gene encodes the protein connexin 26, which is essential for gap junctions in the epidermis, inner ear and corneal epithelium."
+        }
+      ]
+    },
+    {
+      "text": "Signs include thickened skin patches, nerve-related hearing loss, and long-term eye inflammation that is hard to treat. Eye problems can be serious. They may need several cornea transplants, drugs to lower the immune system, or an artificial cornea.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinically, it is characterised by dermal hyperkeratotic lesions, sensorineural deafness and chronic keratitis that is difficult to manage. We describe two siblings diagnosed with KID syndrome who were followed up in our department for more than 15 years. Both developed numerous ocular complications associated with chronic keratitis and limbar insufficiency that required multiple keratoplasties, systemic immunosuppression and even keratoprosthesis."
+        }
+      ]
+    },
+    {
+      "text": "Widespread fungal skin infections have been reported in people with KID syndrome. In one case, a 48-year-old woman saw her scaly skin improve. Her eye disease stayed stable. It also seemed to partly stop more skin cancers from forming. This happened while she took ketoconazole.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Extensive cutaneous mycoses have been described in patients with the keratitis, ichthyosis, and deafness (KID) syndrome. We present a case occurring in a 48-year-old woman where improvement in the ichthyosiform dermatosis, stabilization of her ocular disease, and apparent partial prevention of further cutaneous malignancies occurred in association with ketoconazole therapy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Fewer than 1 in 1,000,000 people are affected worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "value": "Neonatal"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: GJB2, GJB6."
+        }
+      ],
+      "value": "GJB2, GJB6"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Not applicable."
+        }
+      ],
+      "value": "Autosomal dominant, Autosomal recessive, Not applicable"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "KID syndrome is caused by changes in the GJB2 gene, which makes the protein connexin 26.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Keratitis-ichthyosis-deafness (KID) syndrome is a rare disease caused by mutations in the GJB2 gene. This gene encodes the protein connexin 26, which is essential for gap junctions in the epidermis, inner ear and corneal epithelium."
+        }
+      ]
+    },
+    {
+      "text": "This protein is vital for gap junctions in the skin, inner ear, and the clear front layer of the eye.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This gene encodes the protein connexin 26, which is essential for gap junctions in the epidermis, inner ear and corneal epithelium."
+        }
+      ]
+    },
+    {
+      "text": "The condition leads to dermal hyperkeratotic lesions, sensorineural deafness and chronic keratitis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinically, it is characterised by dermal hyperkeratotic lesions, sensorineural deafness and chronic keratitis that is difficult to manage."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition starts in the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Early life"
+    }
+  ],
+  "body": [
+    {
+      "text": "Scaling skin, skin plaques, and recurrent skin infections are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Scaling skin: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Skin plaque: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent skin infections: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Chronic keratitis, conjunctivitis, visual loss, photophobia, and corneal erosion are frequent. Ocular complications can require multiple keratoplasties, systemic immunosuppression and even keratoprosthesis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Both developed numerous ocular complications associated with chronic keratitis and limbar insufficiency that required multiple keratoplasties, systemic immunosuppression and even keratoprosthesis."
+        },
+        {
+          "src": "S1",
+          "quote": "Keratitis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Conjunctivitis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Visual loss: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Photophobia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Corneal erosion: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Prelingual sensorineural hearing impairment and severe sensorineural hearing impairment are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prelingual sensorineural hearing impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Severe sensorineural hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "Sparse hair, sparse eyelashes, sparse eyebrow, scarring alopecia of scalp, and nail dystrophy are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sparse eyelashes: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scarring alopecia of scalp: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Sparse hair: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nail dystrophy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Sparse eyebrow: Frequent (79-30%)."
+        }
+      ],
+      "part": "Hair and nails",
+      "name": "Hair and nails"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is characterised by dermal hyperkeratotic lesions, sensorineural deafness and chronic keratitis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinically, it is characterised by dermal hyperkeratotic lesions, sensorineural deafness and chronic keratitis that is difficult to manage."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Ocular management may require multiple keratoplasties, systemic immunosuppression and even keratoprosthesis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Both developed numerous ocular complications associated with chronic keratitis and limbar insufficiency that required multiple keratoplasties, systemic immunosuppression and even keratoprosthesis."
+        }
+      ],
+      "name": "Keratoplasties, systemic immunosuppression, keratoprosthesis",
+      "use": "Ocular complications",
+      "watch": "Difficult ocular management",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern can be autosomal dominant, autosomal recessive, or not applicable.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Not applicable."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests confirm the diagnosis?",
+        "What genes are involved?",
+        "What is the inheritance pattern?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What treatments are available for the skin?",
+        "How is the eye disease managed?",
+        "What is the role of ketoconazole?"
+      ]
+    },
+    {
+      "when": "Monitoring",
+      "qs": [
+        "How often should we see a specialist?",
+        "What complications should we watch for?",
+        "What is the long-term outlook?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

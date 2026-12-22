@@ -1,0 +1,545 @@
+{
+  "orpha": "888",
+  "slug": "van-der-woude-syndrome",
+  "name": "Van der Woude syndrome",
+  "synonyms": [
+    "Cleft lip/palate with mucous cysts of lower lip",
+    "Lip-pit syndrome",
+    "VWS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:888",
+      "url": "https://www.orpha.net/en/disease/detail/888",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bertin 2018: Surgical management of lower lip pits in Van der Woude syndrome",
+      "url": "https://doi.org/10.1016/j.jormas.2017.09.003",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Tehranchi 2017: Multidisciplinary management of a patient with van der Woude syndrome: A case report",
+      "url": "https://doi.org/10.1016/j.ijscr.2016.11.032",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Agarwal 2013: Van der Woude syndrome: Management in the mixed dentition",
+      "url": "https://doi.org/10.4103/0976-237x.111627",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Alade 2020: Non-random distribution of deleterious mutations in the DNA and protein-binding domains of IRF6 are associated with Van Der Woude syndrome",
+      "url": "https://doi.org/10.1002/mgg3.1355",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Peralta-Mamani 2018: Treatment of lower lip pits in Van der Woude syndrome: a systematic review",
+      "url": "https://doi.org/10.1016/j.ijom.2017.10.002",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Wang 2016: Association study between Van der Woude Syndrome causative gene GRHL3 and nonsyndromic cleft lip with or without cleft palate in a Chinese cohort",
+      "url": "https://doi.org/10.1016/j.gene.2016.04.045",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Van der Woude syndrome is a genetic condition that can cause cleft lip or palate and small pits in the lower lip. It is passed from parent to child.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Van der Woude syndrome. ORPHA:888. Also called: Cleft lip/palate with mucous cysts of lower lip; Lip-pit syndrome; VWS."
+      },
+      {
+        "src": "S5",
+        "quote": "Van der Woude syndrome is an autosomal dominant syndrome characterized by cleft lip or cleft palate, distinctive pits of the lower lips, or both."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Van der Woude syndrome is the most common form of syndromic cleft lip and palate, accounting for about 2% of all cleft lip and palate cases. It is an autosomal dominant condition. The genes involved are IRF6 and GRHL3.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Van der Woude syndrome (VWS) is the most frequent form of syndromic cleft lip and palate (SCLP) accounting for 2% of all patients with CLP."
+        },
+        {
+          "src": "S5",
+          "quote": "Van der Woude syndrome is an autosomal dominant syndrome characterized by cleft lip or cleft palate, distinctive pits of the lower lips, or both."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: IRF6, GRHL3."
+        }
+      ]
+    },
+    {
+      "text": "Lip pits are very frequent, occurring in 80% to 99% of people with the condition. Cleft palate is frequent, occurring in 30% to 79% of cases. Other features can include a split uvula, cleft upper lip, missing teeth, and changes to the salivary glands.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Lip pit: Very frequent (99-80%). Cleft palate: Frequent (79-30%). Lower lip pit: Frequent (79-30%). Bifid uvula: Occasional (29-5%). Cleft upper lip: Occasional (29-5%). Hypodontia: Occasional (29-5%). Abnormal salivary gland morphology: Occasional (29-5%). Ankyloglossia: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "The condition can vary widely, even within the same family. Some people may have only small pits in the lower lip, while others may have a cleft lip and palate. It can also skip a generation or appear with only minor signs. A family history of any of these findings should raise suspicion.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is one of a few clefting syndromes in which a cleft lip with or without a cleft palate or a cleft palate occur in different members of the same family. It may also skip a generation or only manifest with small paramedian lower lip pits or mounds of tissue. Thus, a family history of any of these findings should raise suspicion."
+        },
+        {
+          "src": "S5",
+          "quote": "The degree to which individuals who carry the gene are affected widely varies, even within families."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is usually managed by a team of specialists. This can include surgery to repair a cleft lip or palate, orthodontic treatment for teeth and jaw alignment, and surgery to remove lower lip pits. The goal is to improve speech, appearance, and quality of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Comprehensive orthodontic treatment, secondary bone graft, distraction osteogenesis (for a deficient maxilla), secondary palatoplasty and excision of lower lip pits, as well as orthodontic and prosthetic procedures may provide a satisfactory outcome."
+        },
+        {
+          "src": "S3",
+          "quote": "The ultimate goal of treatment should be to achieve intelligible speech and normal appearance with good balance of facial skeleton, soft tissues and occlusion, aiming to help the child develop into a confident young adult."
+        }
+      ]
+    },
+    {
+      "text": "Mutations in the IRF6 gene account for about 70% of cases. The condition is not associated with life-threatening systemic problems, and intelligence is usually normal.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Mutations in the IRF6 gene account for 70% of cases with the majority of these mutations located in the DNA-binding (exon 3, 4) or protein-binding domains (exon 7-9)."
+        },
+        {
+          "src": "S3",
+          "quote": "Other characteristics of this syndrome include normal intelligence, an autosomal-dominant mode of transmission and a high degree of penetrance ."
+        },
+        {
+          "src": "S3",
+          "quote": "This condition is treatable in the absence of life threatening systemic anomalies."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common cause of syndromic cleft lip and palate",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Van der Woude syndrome (VWS) is the most frequent form of syndromic cleft lip and palate (SCLP) accounting for 2% of all patients with CLP."
+        }
+      ],
+      "value": "2% of cleft cases"
+    },
+    {
+      "text": "Lip pits are very frequent",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Lip pit: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99% of people"
+    },
+    {
+      "text": "Passed from parent to child",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Main gene involved",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Mutations in the IRF6 gene account for 70% of cases"
+        }
+      ],
+      "value": "IRF6 gene"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This can lead to a cleft in the lip or palate, or small pits forming in the lower lip.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Van der Woude syndrome is an autosomal dominant syndrome characterized by cleft lip or cleft palate, distinctive pits of the lower lips, or both."
+        }
+      ]
+    },
+    {
+      "text": "The pits in the lower lip can leak saliva, which may cause discomfort.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The presence of lower lip pits in individuals with Van der Woude syndrome (VWS) may cause discomfort due to saliva secretion."
+        }
+      ]
+    },
+    {
+      "text": "A cleft palate can affect speech, causing a nasal-sounding voice.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Observation of airflow using a mirror upon nasal pinching showed abnormal velopharyngeal function. The patient had no learning disability and she could speak both Persian and English; however, she had severe hypernasality."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: The condition starts during early development of the face in the womb.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Development begins"
+    },
+    {
+      "text": "At birth: Cleft lip or palate and lower lip pits are present from birth. Parents may notice the pits before the baby's teeth come in.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Parents often mistake these pits as depressions caused by the maxillary central incisors, even though the pits are present from birth before eruption of maxillary incisors ."
+        }
+      ],
+      "age": "At birth",
+      "title": "Signs are visible"
+    },
+    {
+      "text": "In one case, surgery to repair a cleft lip was done 4 months after birth. Palate repair followed around 12 months.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The case history revealed that she had undergone primary lip repair in a charity dentofacial center 4 months after birth. The process of soft and hard palate repair was also performed simultaneously, at around 12 months of age."
+        }
+      ],
+      "age": "Infancy",
+      "title": "First surgeries"
+    },
+    {
+      "text": "Bone grafting may be needed shortly before the canine teeth erupt. This is typically done when the child is around 9 to 11 years old.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Bone grafting is typically performed between the ages of 9 and 11 years of age shortly before canine eruption."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Jaw and teeth care"
+    },
+    {
+      "text": "In late childhood and adolescence, treatment may focus on the bite, appearance, and psychosocial concerns.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The procedures in late childhood and adolescence should focus on occlusion, aesthetics and psychosocial concerns."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Appearance and confidence"
+    }
+  ],
+  "body": [
+    {
+      "text": "Small pits can form in the lower lip. These may leak saliva and can be a concern for appearance.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The presence of lower lip pits in individuals with Van der Woude syndrome (VWS) may cause discomfort due to saliva secretion. Furthermore, one of the main complaints in relation to lip pits is poor aesthetics, which often affects quality of life."
+        }
+      ],
+      "part": "Lips",
+      "name": "Lower lip pits"
+    },
+    {
+      "text": "A cleft in the lip or roof of the mouth (palate) can affect the shape of the face and a person's psychosocial status.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "SCLP has significant effects on facial aesthetics and the psychosocial status."
+        }
+      ],
+      "part": "Mouth and palate",
+      "name": "Cleft lip or palate"
+    },
+    {
+      "text": "Some people may be missing teeth (hypodontia).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Hypodontia (absent teeth) also has been increasingly recognized as a frequently associated anomaly."
+        }
+      ],
+      "part": "Teeth",
+      "name": "Missing teeth"
+    },
+    {
+      "text": "The upper jaw (maxilla) may be smaller than usual, which is a deformity that requires a multidisciplinary approach.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Severe maxillary deficiency is another deformity in patients with VWS and requires a multidisciplinary approach for successful results ."
+        }
+      ],
+      "part": "Jaw",
+      "name": "Small upper jaw"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Lower lip pits are present from birth, though parents sometimes mistake them for marks from teeth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Parents often mistake these pits as depressions caused by the maxillary central incisors, even though the pits are present from birth before eruption of maxillary incisors ."
+        }
+      ]
+    },
+    {
+      "text": "A family history of cleft lip, cleft palate, or lower lip pits can help point to the diagnosis. The condition can appear differently in different family members.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is one of a few clefting syndromes in which a cleft lip with or without a cleft palate or a cleft palate occur in different members of the same family. It may also skip a generation or only manifest with small paramedian lower lip pits or mounds of tissue. Thus, a family history of any of these findings should raise suspicion."
+        }
+      ]
+    },
+    {
+      "text": "Mutations in the IRF6 gene are found in about 70% of cases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Mutations in the IRF6 gene account for 70% of cases with the majority of these mutations located in the DNA-binding (exon 3, 4) or protein-binding domains (exon 7-9)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is another condition caused by changes in the IRF6 gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In humans, mutations in the IRF6 gene can cause both autosomal dominant VWS and the popliteal pterygium syndrome ."
+        }
+      ],
+      "name": "Popliteal pterygium syndrome"
+    },
+    {
+      "text": "This is a cleft that happens on its own, without other features of a syndrome. It is much more common than syndromic clefts.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "However, >70% of CL/P cases are nonsyndromic, characterized by isolated orofacial cleft without any known syndrome."
+        }
+      ],
+      "name": "Nonsyndromic cleft lip and palate"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "In one case, surgery to repair a cleft lip was done 4 months after birth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The case history revealed that she had undergone primary lip repair in a charity dentofacial center 4 months after birth."
+        }
+      ],
+      "name": "Cleft lip repair",
+      "use": "To close a cleft in the upper lip",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In one case, surgery to repair the palate (roof of the mouth) was done around 12 months of age.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The process of soft and hard palate repair was also performed simultaneously, at around 12 months of age."
+        }
+      ],
+      "name": "Cleft palate repair",
+      "use": "To close a cleft in the roof of the mouth",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to remove lower lip pits can be done to improve appearance and function. Fusiform excision is the most commonly used procedure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fusiform excision with dissection of the entire pit is still the most commonly used procedure and it generally yields good functional and aesthetic outcomes."
+        }
+      ],
+      "name": "Lower lip pit removal",
+      "use": "To remove pits in the lower lip",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Orthodontic treatment can be part of a plan to provide a satisfactory outcome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Comprehensive orthodontic treatment, secondary bone graft, distraction osteogenesis (for a deficient maxilla), secondary palatoplasty and excision of lower lip pits, as well as orthodontic and prosthetic procedures may provide a satisfactory outcome."
+        }
+      ],
+      "name": "Orthodontic treatment",
+      "use": "To straighten teeth and align the jaw",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Bone grafting is typically done when the child is around 9 to 11 years old, before the canine teeth come in.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Bone grafting is typically performed between the ages of 9 and 11 years of age shortly before canine eruption."
+        }
+      ],
+      "name": "Alveolar bone grafting",
+      "use": "To fill a gap in the jawbone",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Distraction osteogenesis can be used to treat patients with severe maxillary deficiencies at almost any age.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Besides, previously described benefits of maxillary distraction osteogenesis with the RED appliance allows for treatment of patients with severe maxillary deficiencies at almost any age ."
+        }
+      ],
+      "name": "Distraction osteogenesis",
+      "use": "To move the upper jaw forward",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Van der Woude syndrome is passed from parent to child in an autosomal dominant way. This means one copy of a changed gene is enough to cause the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "Other characteristics of this syndrome include normal intelligence, an autosomal-dominant mode of transmission and a high degree of penetrance ."
+        }
+      ],
+      "q": "How is it passed in the family?"
+    },
+    {
+      "text": "The condition can look different in different family members. One person may have a cleft lip and palate, while another may only have small pits in the lower lip. It can also skip a generation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is one of a few clefting syndromes in which a cleft lip with or without a cleft palate or a cleft palate occur in different members of the same family. It may also skip a generation or only manifest with small paramedian lower lip pits or mounds of tissue."
+        }
+      ],
+      "q": "Why does it look different in each person?"
+    },
+    {
+      "text": "Genetic testing can look for changes in the IRF6 gene. This can help with diagnosis and counseling.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Overall, these findings expand the range of VWS mutations and are important for diagnostic and counseling purposes."
+        }
+      ],
+      "q": "Can we do a genetic test?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Treatment in childhood and adolescence aims to help a child develop into a confident young adult.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The ultimate goal of treatment should be to achieve intelligible speech and normal appearance with good balance of facial skeleton, soft tissues and occlusion, aiming to help the child develop into a confident young adult."
+        }
+      ],
+      "title": "Work"
+    },
+    {
+      "text": "The condition can affect a person's psychosocial status, especially if they have visible features like a cleft.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "SCLP has significant effects on facial aesthetics and the psychosocial status."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis?",
+        "Could other family members be affected?",
+        "What does the genetic result mean for our family?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What surgeries will my child need, and when?",
+        "How will treatment help with speech and appearance?",
+        "What are the risks of each procedure?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "How can we support my child's confidence at school?",
+        "What should we expect after surgery?",
+        "Who can help with speech or emotional support?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "How much the condition affects a person can differ a lot. This is true even for family members who carry the same gene.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The degree to which individuals who carry the gene are affected widely varies, even within families."
+        }
+      ]
+    },
+    {
+      "text": "The contribution of the GRHL3 gene to nonsyndromic cleft lip with or without cleft palate should be interpreted with caution. More studies are needed to validate this association.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "As the first study between GRHL3 and NSCL/P, the contribution of this gene to NSCL/P etiology should be interpreted with caution based on existing evidence. Further, the robustness of association between GRHL3 and NSCL/P should be further validated in expanded cohorts."
+        }
+      ]
+    }
+  ]
+}

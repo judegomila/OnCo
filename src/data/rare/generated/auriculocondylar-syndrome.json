@@ -1,0 +1,424 @@
+{
+  "orpha": "137888",
+  "slug": "auriculocondylar-syndrome",
+  "name": "Auriculocondylar syndrome",
+  "synonyms": [
+    "Question mark ear syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:137888",
+      "url": "https://www.orpha.net/en/disease/detail/137888",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bukowska-Olech 2021: Further phenotypic delineation of the auriculocondylar syndrome type 2 with literature review",
+      "url": "https://doi.org/10.1007/s13353-020-00591-3",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Li 2023: Auriculocondylar syndrome: Pathogenesis, clinical manifestations and surgical therapies",
+      "url": "https://doi.org/10.1016/j.jfma.2023.04.024",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Zhang 2024: Auriculocondylar syndrome 2 caused by a novel PLCB4 variant in a male Chinese neonate: A case report and review of the literature",
+      "url": "https://doi.org/10.1002/mgg3.2441",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Auriculocondylar syndrome is a rare genetic condition affecting the face and jaw. It causes distinctive ear shapes, a small lower jaw, and other less-frequent features.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Auriculocondylar syndrome (ARCND) is a genetic and rare craniofacial condition caused by abnormal development of the first and second pharyngeal arches during the embryonic stage and is characterized by peculiar auricular malformations (question mark ears), mandibular condyle hypoplasia, micrognathia and other less-frequent features."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Auriculocondylar syndrome is an ultra-rare disorder caused by developmental defects in the first and second pharyngeal arches. Mutations in the GNAI3, PLCB4, or EDN1 genes have been identified as pathogenic in this syndrome, and all of these genes are implicated in the EDN1-EDNRA signal pathway.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Auriculocondylar syndrome (ACS) is an ultra-rare disorder that arises from developmental defects of the first and second pharyngeal arches."
+        },
+        {
+          "src": "S3",
+          "quote": "GNAI3, PLCB4 and EDN1 have been identified as pathogenic genes in this syndrome so far, all of which are implicated in the EDN1-EDNRA signal pathway."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal dominant or recessive manner. It shows significant variation in symptoms between and within families, and incomplete penetrance, which makes diagnosis challenging.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "ARCND is inherited in an autosomal dominant or recessive mode with significant intra- and interfamilial phenotypic variation and incomplete penetrance, rendering its diagnosis difficult and therapies individualized."
+        }
+      ]
+    },
+    {
+      "text": "Core clinical features include micrognathia (small lower jaw), temporomandibular joint ankylosis, cleft palate, and distinctive ear malformations with a cleft or notch in the helix that gives a 'question mark' appearance. Other frequent features include facial asymmetry, hearing impairment, prominent cheeks, preauricular tags, and microstomia (small mouth).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, the core features include the variable degree of micrognathia, often associated by temporomandibular joint ankylosis, cleft palate, and distinctive ear malformations in the form of cleft or notch within the helix, giving the appearance of a question mark."
+        },
+        {
+          "src": "S2",
+          "quote": "Other frequently noted features comprise facial asymmetry, hearing impairment, prominent cheeks, preauricular tags, and microstomia"
+        }
+      ]
+    },
+    {
+      "text": "The majority of patients are affected by ACS2, which results from mutations in the PLCB4 gene. The condition is estimated to have a prevalence of less than 1 in 1,000,000.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The majority of patients, however, are affected by ACS2, which results from the mutations in the PLCB4 gene."
+        },
+        {
+          "src": "S2",
+          "quote": "infrequent occurrence, which is estimated to be < 1 per 1,000,000"
+        }
+      ]
+    },
+    {
+      "text": "Most people with ACS2 have normal movement and thinking skills, though long-term follow-up and assessment are still required. Breathing problems are common.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although, motor and intellectual development are in the normal range in the vast majority of patients with ARCND2, long-term follow-up and assessment are still required."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory distress: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 / 1 000 000"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: GNAI3, PLCB4, EDN1."
+        }
+      ],
+      "value": "GNAI3, PLCB4, EDN1"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal dominant, Autosomal recessive"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy, Neonatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Genetic mutations in the GNAI3, PLCB4, or EDN1 genes occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "GNAI3, PLCB4 and EDN1 have been identified as pathogenic genes in this syndrome so far"
+        }
+      ]
+    },
+    {
+      "text": "These genes work together in a system called EDN1-EDNRA. This condition happens when the first and second jaw and face areas do not form properly in the embryo.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "all of which are implicated in the EDN1-EDNRA signal pathway."
+        },
+        {
+          "src": "S3",
+          "quote": "caused by abnormal development of the first and second pharyngeal arches during the embryonic stage"
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by malformations of the ears and jaw, and other less-frequent features.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "characterized by peculiar auricular malformations (question mark ears), mandibular condyle hypoplasia, micrognathia and other less-frequent features."
+        }
+      ]
+    },
+    {
+      "text": "Core features include a small lower jaw, often associated with temporomandibular joint ankylosis, cleft palate, and distinctive ear malformations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the core features include the variable degree of micrognathia, often associated by temporomandibular joint ankylosis, cleft palate, and distinctive ear malformations in the form of cleft or notch within the helix, giving the appearance of a question mark."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Neonatal: The condition is present at birth. Newborns may present with respiratory distress, micrognathia, and distinctive ear malformations.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S4",
+          "quote": "The proband, a 5-day-old male neonate, was referred to our hospital for respiratory distress. Micrognathia, microstomia, distinctive question mark ears, as well as mandibular condyle hypoplasia were identified."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "At birth"
+    },
+    {
+      "text": "Infancy: Feeding difficulties and developmental milestones may be affected. Speech development can be delayed due to conductive hearing loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The patient spoke first words at 12 months of age, but further speech development was delayed due to conductive hypoacusis."
+        },
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties: Occasional (29-5%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "In infancy"
+    },
+    {
+      "text": "Childhood: Motor and intellectual development are typically normal in the majority of patients. However, long-term follow-up is required to monitor for any changes or complications.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although, motor and intellectual development are in the normal range in the vast majority of patients with ARCND2, long-term follow-up and assessment are still required."
+        }
+      ],
+      "age": "Childhood",
+      "title": "In childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Distinctive malformations, including a cleft or notch in the helix giving a 'question mark' appearance, posteriorly rotated ears, and preauricular skin tags.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "distinctive ear malformations in the form of cleft or notch within the helix, giving the appearance of a question mark."
+        },
+        {
+          "src": "S1",
+          "quote": "Posteriorly rotated ears: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Preauricular skin tag: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ear malformations"
+    },
+    {
+      "text": "Micrognathia (small lower jaw), mandibular condyle hypoplasia, and facial asymmetry.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the core features include the variable degree of micrognathia, often associated by temporomandibular joint ankylosis"
+        },
+        {
+          "src": "S1",
+          "quote": "Mandibular condyle hypoplasia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Facial asymmetry: Frequent (79-30%)."
+        }
+      ],
+      "part": "Jaw and Face",
+      "name": "Jaw and facial abnormalities"
+    },
+    {
+      "text": "Microstomia (small mouth), cleft palate, and dental crowding.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Other frequently noted features comprise facial asymmetry, hearing impairment, prominent cheeks, preauricular tags, and microstomia"
+        },
+        {
+          "src": "S1",
+          "quote": "Cleft palate: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dental crowding: Frequent (79-30%)."
+        }
+      ],
+      "part": "Mouth and Palate",
+      "name": "Mouth and palate issues"
+    },
+    {
+      "text": "Respiratory distress and obstructive sleep apnea are frequent complications.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Respiratory distress: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Obstructive sleep apnea: Frequent (79-30%)."
+        }
+      ],
+      "part": "Respiratory System",
+      "name": "Respiratory complications"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis can be challenging due to the high phenotypic variability and infrequent occurrence of the syndrome. Clinical diagnosis is based on the core features of micrognathia, temporomandibular joint ankylosis, cleft palate, and distinctive ear malformations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical diagnosis of ACS may be challenging due to its high intra- and interfamilial phenotypic variability and infrequent occurrence"
+        },
+        {
+          "src": "S2",
+          "quote": "However, the core features include the variable degree of micrognathia, often associated by temporomandibular joint ankylosis, cleft palate, and distinctive ear malformations in the form of cleft or notch within the helix, giving the appearance of a question mark."
+        }
+      ]
+    },
+    {
+      "text": "Molecular diagnosis can be confirmed through genetic testing, such as whole-exome sequencing, to identify pathogenic variants in the PLCB4 gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The mutation was detected using whole-exome sequencing (WES)."
+        },
+        {
+          "src": "S4",
+          "quote": "Trio-based whole-exome sequencing identified a novel missense variant of NM_001377142.1:c.1928C>T (NP_001364071.1:p.Ser643Phe) in the PLCB4 gene"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The clinical spectrum of this condition is heterogeneous and may overlap with other syndromes that result from developmental defects of the first and second pharyngeal arches.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical spectrum of this Mendelian disease is heterogeneous and may overlap with other syndromes that result from the developmental defects of the first and second pharyngeal arches."
+        }
+      ],
+      "name": "Other pharyngeal arch syndromes"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "There is significant intra- and interfamilial phenotypic variation, meaning that symptoms can vary widely even within the same family. Incomplete penetrance has also been observed, where some individuals with the genetic variant do not show symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "ARCND is inherited in an autosomal dominant or recessive mode with significant intra- and interfamilial phenotypic variation and incomplete penetrance"
+        }
+      ],
+      "q": "Why do symptoms vary so much between family members?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Most people have normal movement and thinking skills. We still need to check them over time.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although, motor and intellectual development are in the normal range in the vast majority of patients with ARCND2, long-term follow-up and assessment are still required."
+        }
+      ],
+      "title": "Development"
+    },
+    {
+      "text": "Feeding difficulties and speech articulation issues can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties: Occasional (29-5%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Speech articulation difficulties + ? + + − − +"
+        }
+      ],
+      "title": "Feeding and Speech"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific genetic test confirmed the diagnosis?",
+        "Which subtype of auriculocondylar syndrome does my child have?",
+        "What are the core features we should look for in our child?"
+      ]
+    },
+    {
+      "when": "Managing symptoms",
+      "qs": [
+        "What are the best ways to manage breathing difficulties?",
+        "How can we help with feeding and speech development?",
+        "What surgical options are available for the jaw and ears?"
+      ]
+    },
+    {
+      "when": "Family planning",
+      "qs": [
+        "What is the chance of having another child with this condition?",
+        "Is genetic counseling available for our family?",
+        "What does incomplete penetrance mean for our family members?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The main problem with all studies of PLCB4 is that they have not tested how the gene works. This would help us understand the results better.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The main limitation of all PLCB4 studies, however, seems to be the lack of functional analyses, which would allow for a better understanding of the data described above."
+        }
+      ]
+    }
+  ]
+}

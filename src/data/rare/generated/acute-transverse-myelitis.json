@@ -1,0 +1,642 @@
+{
+  "orpha": "139417",
+  "slug": "acute-transverse-myelitis",
+  "name": "Acute transverse myelitis",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:139417",
+      "url": "https://www.orpha.net/en/disease/detail/139417",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Schulz 2012: Initial presentation of acute transverse myelitis in systemic lupus erythematosus: demographics, diagnosis, management and comparison to idiopathic cases",
+      "url": "https://doi.org/10.1007/s00296-011-2053-1",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Tisavipat 2023: Current perspectives on the diagnosis and management of acute transverse myelitis",
+      "url": "https://doi.org/10.1080/14737175.2023.2195095",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Wu 2013: Effective management of intractable neuropathic pain using an intrathecal morphine pump in a patient with acute transverse myelitis",
+      "url": "https://doi.org/10.2147/ndt.s47014",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Onyekere 2022: Physiotherapy management of acute transverse myelitis in a pediatric patient in a Nigerian hospital: a case report",
+      "url": "https://doi.org/10.1186/s13256-022-03301-1",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Román 2021: Acute Transverse Myelitis (ATM):Clinical Review of 43 Patients With COVID-19-Associated ATM and 3 Post-Vaccination ATM Serious Adverse Events With the ChAdOx1 nCoV-19 Vaccine (AZD1222)",
+      "url": "https://doi.org/10.3389/fimmu.2021.653786",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Khan 2022: Acute transverse myelitis following SARS-CoV-2 vaccination: a case report and review of literature",
+      "url": "https://doi.org/10.1007/s00415-021-10785-2",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Tavasoli 2018: Acute Transverse Myelitis in Children, Literature Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29696041/",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Fiani 2021: Neuroimmunology and Novel Methods of Treatment for Acute Transverse Myelitis",
+      "url": "https://doi.org/10.7759/cureus.17043",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "de 2005: Idiopathic acute transverse myelitis: application of the recent diagnostic criteria",
+      "url": "https://doi.org/10.1212/01.wnl.0000188896.48308.26",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Kalita 1999: Clinical and evoked potential changes in acute transverse myelitis following methyl prednisolone",
+      "url": "https://doi.org/10.1038/sj.sc.3100894",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Wang 2020: Clinical efficacy of γ-globulin combined with dexamethasone and methylprednisolone, respectively, in the treatment of acute transverse myelitis and its effects on immune function and quality of life",
+      "url": "https://doi.org/10.3892/etm.2020.9234",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Chaves 2012: [Acute transverse myelitis in Buenos Aires, Argentina. A retrospective cohort study of 8 years follow up]",
+      "url": "https://doi.org/10.1016/j.nrl.2011.09.014",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Benjilany 2026: Acute Transverse Myelitis Complicating the Third Trimester of Pregnancy: A Rare Case of Progressive Neurological Recovery and Favorable Obstetric Outcome",
+      "url": "https://doi.org/10.7759/cureus.116898",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Hashemi 2026: Acute transverse myelitis excluding MS, NMOSD and MOGAD: A 15-year real-world cohort from Iran",
+      "url": "https://doi.org/10.1016/j.msard.2026.107398",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Lu 2025: Acute transverse myelitis and associate vaccine complication in SARS-CoV-2 patients: a retrospective cohort analysis in real-world database",
+      "url": "https://doi.org/10.1186/s12985-025-02905-5",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Acute transverse myelitis is a rare inflammatory demyelinating disorder with a relatively acute onset of motor, sensory, and autonomic dysfunction. Some cases remain of unknown etiology and are referred to as idiopathic.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Acute transverse myelitis (ATM) is a rare inflammatory demyelinating disorder characterized by relatively acute onset of motor, sensory, and autonomic dysfunction."
+      },
+      {
+        "src": "S14",
+        "quote": "Despite an extensive diagnostic workup, some cases of acute transverse myelitis (ATM) remain of unknown etiology and have been referred to as \"idiopathic\" by the Transverse Myelitis Consortium group."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Acute transverse myelitis is a rare inflammatory demyelinating disorder with a relatively acute onset of motor, sensory, and autonomic dysfunction. In children, it is a heterogeneous disorder with a broad spectrum of clinical presentation, etiology, and outcome.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Acute transverse myelitis (ATM) is a rare inflammatory demyelinating disorder characterized by relatively acute onset of motor, sensory, and autonomic dysfunction."
+        },
+        {
+          "src": "S10",
+          "quote": "ATM is a heterogeneous disorder in children with a broad spectrum of clinical presentation, etiology, and outcome."
+        }
+      ]
+    },
+    {
+      "text": "The term acute transverse myelitis encompasses a wide range of etiologies from immune-mediated to infectious. Determining the disease-specific diagnosis is crucial because management and prognosis differ for each specific etiology.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Acute transverse myelitis (ATM) is a term that encompasses a wide range of etiologies from immune-mediated to infectious. Management and prognosis differ for each specific etiology, and thus determining the disease-specific diagnosis of ATM is crucial."
+        }
+      ]
+    },
+    {
+      "text": "A study looked back at 288 patients who had acute transverse myelitis. In 45 of them (15.6%), the cause was unknown. These patients were similar in their symptoms and scan results, but their outlook varied a lot.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In a retrospective study of 288 patients with ATM, 45 cases (15.6%) met the criteria for idiopathic ATM. The patients formed a relatively homogeneous group in terms of clinical and MRI data, but the prognosis was highly variable."
+        }
+      ]
+    },
+    {
+      "text": "In a study of 40 patients in Buenos Aires, the main cause found was acute transverse myelitis caused by a demyelinating disease (55%). In 15 patients (37.5%), the cause was unknown.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "A total of 40 patients diagnosed with ATM, (24 females, 60%) were included."
+        },
+        {
+          "src": "S18",
+          "quote": "The principal cause of myelitis found was ATM secondary to demyelinating disease (55%). Idiopathic ATM was diagnosed in 15 (37.5%) cases in the sample."
+        }
+      ]
+    },
+    {
+      "text": "In a review of 43 patients with acute transverse myelitis linked to COVID-19, most (68%) had a gap of 10 days to 6 weeks before symptoms. This may point to a post-infection problem caused by the body’s response to the virus. In 32%, a short gap (15 hours to 5 days) suggested the virus may have directly affected the nerves.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "We report a patient from Panama with SARS-CoV-2 infection complicated by ATM and present a comprehensive clinical review of 43 patients with COVID-19-associated ATM from 21 countries published from March 2020 to January 2021."
+        },
+        {
+          "src": "S7",
+          "quote": "Most cases (68%) had a latency of 10 days to 6 weeks that may indicate post-infectious neurological complications mediated by the host's response to the virus. In 32% a brief latency (15 hours to 5 days) suggested a direct neurotropic effect of SARS-CoV-2."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, United States: 1-9 / 100 000. Point prevalence, United States: 1-9 / 100 000. Annual incidence, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000 per year"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly, Infancy."
+        }
+      ],
+      "value": "Any age"
+    },
+    {
+      "text": "Children's share of cases",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Children comprise 20% of total cases of ATM."
+        }
+      ],
+      "value": "20%"
+    },
+    {
+      "text": "In a retrospective study of 288 patients with acute transverse myelitis, 45 cases (15.6%) met the criteria for idiopathic acute transverse myelitis.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In a retrospective study of 288 patients with ATM, 45 cases (15.6%) met the criteria for idiopathic ATM."
+        }
+      ],
+      "value": "15.6%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Acute transverse myelitis encompasses a wide range of etiologies from immune-mediated to infectious.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Acute transverse myelitis (ATM) is a term that encompasses a wide range of etiologies from immune-mediated to infectious."
+        }
+      ]
+    },
+    {
+      "text": "The inflammation damages the myelin sheath, which is the protective covering of the nerves in the spinal cord.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Transverse myelitis is a rare neurological disorder of the spinal cord, caused by inflammation and damage of the myelin sheath of the neurons of the spinal cord across one or more spinal segments."
+        }
+      ]
+    },
+    {
+      "text": "In acute transverse myelitis, swelling and damage to the protective covering of the spinal cord stop nerve messages from passing, causing problems with movement, feeling, and body functions such as bladder control.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Transverse myelitis is a rare neurological disorder of the spinal cord, caused by inflammation and damage of the myelin sheath of the neurons of the spinal cord across one or more spinal segments."
+        },
+        {
+          "src": "S6",
+          "quote": "This causes a disruption in the passage of nervous signals leading to motor, sensory, and autonomic dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "Acute transverse myelitis is characterized by a relatively acute onset of motor, sensory, and autonomic dysfunction.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Acute transverse myelitis (ATM) is a rare inflammatory demyelinating disorder characterized by relatively acute onset of motor, sensory, and autonomic dysfunction."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Acute transverse myelitis can occur at any age, from infancy to old age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly, Infancy."
+        }
+      ],
+      "age": "Any age",
+      "title": "Age of onset"
+    },
+    {
+      "text": "Children make up about 20% of all cases of acute transverse myelitis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Children comprise 20% of total cases of ATM."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Children"
+    },
+    {
+      "text": "A review of 43 people with acute transverse myelitis linked to COVID-19 found an average age of 49 years. The ages peaked at 29 and 58 years.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "We report a patient from Panama with SARS-CoV-2 infection complicated by ATM and present a comprehensive clinical review of 43 patients with COVID-19-associated ATM from 21 countries published from March 2020 to January 2021."
+        },
+        {
+          "src": "S7",
+          "quote": "There were 23 males (53%) and 20 females (47%) ranging from ages 21- to 73- years-old (mean age, 49 years), with two peaks at 29 and 58 years, excluding 3 pediatric cases."
+        }
+      ],
+      "age": "Adults",
+      "title": "Adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "The spinal cord is the main part of the body affected. Inflammation and damage to the protective covering of the nerves in the spinal cord, across one or more sections, leads to problems with movement, feeling, and body functions like bladder control.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Transverse myelitis is a rare neurological disorder of the spinal cord, caused by inflammation and damage of the myelin sheath of the neurons of the spinal cord across one or more spinal segments. This causes a disruption in the passage of nervous signals leading to motor, sensory, and autonomic dysfunction."
+        }
+      ],
+      "part": "Spinal cord",
+      "name": "Spinal cord"
+    },
+    {
+      "text": "The bladder and bowel can be affected, causing urinary retention, incontinence, and constipation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Urinary retention: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Urinary incontinence: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Constipation: Occasional (29-5%)."
+        }
+      ],
+      "part": "Bladder and bowel",
+      "name": "Bladder and bowel"
+    },
+    {
+      "text": "The legs and arms can become weak, with muscle weakness being a frequent symptom.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Muscle weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Upper limb muscle weakness: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Distal lower limb muscle weakness: Occasional (29-5%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "Sensation can be affected, with somatic sensory dysfunction being a frequent symptom.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Somatic sensory dysfunction: Frequent (79-30%)."
+        }
+      ],
+      "part": "Sensation",
+      "name": "Sensation"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made based on the patient’s symptoms, scan results, ruling out other conditions, and how they respond to treatment.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Diagnosis was made based on the Transverse Myelitis Consortium Working Group (TMCWG) criteria and/or expert clinical judgment reflecting real-world practice, supported by clinical presentation, neuroimaging findings, exclusion of alternative diagnoses, and response to treatment."
+        }
+      ]
+    },
+    {
+      "text": "Magnetic resonance imaging (MRI) is used to detect lesions in the spinal cord. In a study of 40 patients, the majority had an extensive cord lesion (50%) detectable with spinal MRI.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "A total of 40 patients diagnosed with ATM, (24 females, 60%) were included."
+        },
+        {
+          "src": "S18",
+          "quote": "The majority of patients had an extensive cord lesion (50%) detectable with spinal MRI."
+        }
+      ]
+    },
+    {
+      "text": "Cerebrospinal fluid analysis may show increased protein concentration and pleocytosis, which are frequent findings.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Increased CSF protein concentration: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "CSF pleocytosis: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Anti-GFAP antibody is a frequent finding in acute transverse myelitis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Anti-GFAP antibody: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Acute transverse myelitis can be mistaken for multiple sclerosis, aquaporin-4-IgG-positive neuromyelitis optica spectrum disorder, myelin oligodendrocyte glycoprotein antibody-associated disease, and spinal cord sarcoidosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The distinguishing clinical, radiologic, serologic, and cerebrospinal fluid features for common etiologies of ATM, such as multiple sclerosis, aquaporin-4-IgG-positive neuromyelitis optica spectrum disorder (AQP4+NMOSD), myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD), and spinal cord sarcoidosis, are covered."
+        }
+      ],
+      "name": "Multiple sclerosis, neuromyelitis optica spectrum disorder, myelin oligodendrocyte glycoprotein antibody-associated disease, spinal cord sarcoidosis"
+    },
+    {
+      "text": "It must also be distinguished from compressive and non-inflammatory myelopathies.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "It may be the first presentation of relapsing acquired demyelinating syndromes and also must be distinguished from compressive and noninflamatory myelopathies."
+        }
+      ],
+      "name": "Compressive and non-inflammatory myelopathies"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "High-dose steroids are used to treat acute transverse myelitis. In a study of 15 patients with lupus-related acute transverse myelitis and 39 with an unknown cause, high-dose steroids were given to both groups.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We identified 15 patients with SLE-related acute transverse myelitis (SLE-ATM) and 39 idiopathic (I-ATM) cases between 1994 and 2007."
+        },
+        {
+          "src": "S2",
+          "quote": "Treatment with high-dose steroids was instituted in both groups of patients, though SLE patients had a longer hospital stay by an average of 5 days."
+        }
+      ],
+      "name": "High-dose steroids",
+      "use": "Acute treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Methylprednisolone is used to treat acute transverse myelitis. In a study of 9 patients, after methylprednisolone treatment, both feeling and movement improved. The improvement was clearer and more common at 3 months than on the seventh day.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "In the present study, nine patients with ATM whose age ranged between 12 and 42 years and three of whom were females have been included."
+        },
+        {
+          "src": "S16",
+          "quote": "Following methyl prednisolone therapy, both sensory and motor functions improved, but the improvement was more pronounced and more frequent at 3 months compared to that on seventh day."
+        }
+      ],
+      "name": "Methylprednisolone",
+      "use": "Acute treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Gamma-globulin combined with methylprednisolone is used to treat acute transverse myelitis. In a retrospective analysis of 136 patients, this combination showed clearly fewer side effects, which can improve immune function and quality of life.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "A retrospective analysis of medical records from 136 ATM patients admitted to Linzi District People's Hospital from July 2014 to September 2017 was performed."
+        },
+        {
+          "src": "S17",
+          "quote": "In conclusion, clinical efficacy of γ-globulin combined with methylprednisolone in the treatment of ATM patients shows definitely fewer adverse reactions, which can improve their immune function and quality of life."
+        }
+      ],
+      "name": "Gamma-globulin combined with methylprednisolone",
+      "use": "Acute treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In a case report of a patient with acute transverse myelitis after SARS-CoV-2 vaccination, the patient responded well to plasmapheresis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "To our knowledge, this is the one of early reported case of transverse myelitis and with post SARS-CoV-2 vaccination, who responded well to plasmapheresis."
+        }
+      ],
+      "name": "Plasmapheresis",
+      "use": "Acute treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "An intrathecal morphine pump can be used to manage severe nerve pain after acute transverse myelitis. In a case report, implanting this pump controlled the pain successfully without side effects, and allowed the patient to start intensive rehabilitation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Implantation of an intrathecal morphine pump controlled the pain successfully without side effects, and enabled the patient to embark on intensive rehabilitation."
+        }
+      ],
+      "name": "Intrathecal morphine pump",
+      "use": "Pain management",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In one case report, a young patient improved in muscle spasm, spasticity, sensation, and muscle strength after 23 days of physiotherapy and exercises.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The patient tolerated and participated in the physiotherapy interventions (cryotherapy, soft tissue mobilization, splinting) and exercises (free active, resistance and functional exercises) in the ward and outpatient clinic, as well as subsequent home programmes (free active, resistance and functional exercises)."
+        },
+        {
+          "src": "S6",
+          "quote": "After 23 days of therapy, the patient improved in all clinical outcomes, including muscle spasm and hypertonicity, spasticity (modified Ashworth scale: 0 bilaterally), sensation, and muscle strength (Oxford muscle grading: 5/5 bilaterally)."
+        },
+        {
+          "src": "S6",
+          "quote": "Conclusions Physiotherapy improved the symptoms of acute transverse myelitis in this patient. Randomized controlled trials are required to replicate these findings."
+        }
+      ],
+      "name": "Physical therapy and rehabilitation",
+      "use": "to improve muscle spasm, spasticity, sensation, and muscle strength",
+      "watch": "This is based on a single case report, so more studies are needed to confirm the results.",
+      "standing": "In use"
+    },
+    {
+      "text": "In one case report, a young patient improved in muscle spasm, spasticity, sensation, and muscle strength after 23 days of physiotherapy and exercises.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The patient tolerated and participated in the physiotherapy interventions (cryotherapy, soft tissue mobilization, splinting) and exercises (free active, resistance and functional exercises) in the ward and outpatient clinic, as well as subsequent home programmes (free active, resistance and functional exercises)."
+        },
+        {
+          "src": "S6",
+          "quote": "After 23 days of therapy, the patient improved in all clinical outcomes, including muscle spasm and hypertonicity, spasticity (modified Ashworth scale: 0 bilaterally), sensation, and muscle strength (Oxford muscle grading: 5/5 bilaterally)."
+        },
+        {
+          "src": "S6",
+          "quote": "Conclusions Physiotherapy improved the symptoms of acute transverse myelitis in this patient. Randomized controlled trials are required to replicate these findings."
+        }
+      ],
+      "name": "Physiotherapy",
+      "use": "to improve muscle spasm, spasticity, sensation, and muscle strength",
+      "watch": "This is based on a single case report, so more studies are needed to confirm the results.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The exact cause of acute transverse myelitis is not well understood. There are no clear differences in age, ethnicity, or race, and the scan and clinical findings vary.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The pathophysiology of ATM is poorly understood, with no apparent differences in age, ethnicities, or race, along with variable radiographic and clinical presentation."
+        }
+      ],
+      "q": "Is there a genetic component to acute transverse myelitis?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Long-lasting nerve pain can upset a person’s feelings. It can do this by disturbing sleep, work, hobbies, and mood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Persistent neuropathic pain can cause emotional distress by affecting sleep, work, recreation, and emotional well-being."
+        }
+      ],
+      "title": "Pain and emotional well-being"
+    },
+    {
+      "text": "Acute transverse myelitis can occur during pregnancy and presents specific diagnostic, therapeutic, obstetric, and anesthetic challenges.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Its occurrence during pregnancy is uncommon and presents specific diagnostic, therapeutic, obstetric, and anesthetic challenges."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "In a report about a 24-year-old woman who developed acute transverse myelitis at 30 weeks of pregnancy, she was nearly fully recovered by six weeks after giving birth. She could walk on her own. Her movement and feeling had improved a lot. Her bladder and bowel control was almost back to normal.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "We report the case of a 24-year-old para 2 woman who developed an acute febrile spinal cord syndrome at 30 weeks of gestation, characterized by rapidly progressive tetraparesis, sensory impairment, and sphincter dysfunction."
+        },
+        {
+          "src": "S20",
+          "quote": "At six weeks postpartum, the patient had achieved near-complete motor recovery, with autonomous walking, marked improvement in motor and sensory function, and almost complete resolution of sphincter dysfunction."
+        }
+      ],
+      "title": "Recovery"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my acute transverse myelitis?",
+        "What tests are needed to rule out other conditions?",
+        "What is the expected course of my condition?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the benefits and risks of the proposed treatment?",
+        "How will we know if the treatment is working?",
+        "What side effects should I watch for?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "What is the risk of relapse?",
+        "What follow-up tests are needed?",
+        "How can I manage long-term symptoms?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The pathogenesis of acute transverse myelitis remains unknown.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The pathogenesis of ATM remains unknown, but it is conceivable that SARS-CoV-2 antigens -perhaps also present in the AZD1222 COVID-19 vaccine or its chimpanzee adenovirus adjuvant- may induce immune mechanisms leading to the myelitis."
+        }
+      ]
+    },
+    {
+      "text": "During the coronavirus pandemic, cases of acute transverse myelitis seemed to rise. But it is not yet clear if the virus causes it. This is because follow-up care was short and case reports varied.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "During the COVID-19 pandemic, the incidence of ATM appeared to increase; however, the causal relationship remains uncertain due to limited follow-up and variability in case reporting."
+        }
+      ]
+    },
+    {
+      "text": "There are few clinical trials. These trials have not yet shown how the immune system causes acute transverse myelitis. They have also not shown which treatments work.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Nevertheless, despite these novel methods, there is a paucity of clinical trials establishing ATM's immunopathology and the therapeutic role of potential treatment methods."
+        }
+      ]
+    }
+  ]
+}

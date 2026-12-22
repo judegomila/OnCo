@@ -1,0 +1,746 @@
+{
+  "orpha": "2697",
+  "slug": "arthrogryposis-renal-dysfunction-cholestasis-syndrome",
+  "name": "Arthrogryposis-renal dysfunction-cholestasis syndrome",
+  "synonyms": [
+    "ARC syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2697",
+      "url": "https://www.orpha.net/en/disease/detail/2697",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Rosales 2018: Severe renal Fanconi and management strategies in Arthrogryposis-Renal dysfunction-Cholestasis syndrome: a case report",
+      "url": "https://doi.org/10.1186/s12882-018-0926-1",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Kafol 2024: VIPAS39 related arthrogryposis-renal dysfunction-cholestasis syndrome-case report and systematic review",
+      "url": "https://doi.org/10.1186/s13023-024-03486-2",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Moustafa 2026: Histomorphological Features of a Liver Explant From an Adult With Arthrogryposis-Renal Dysfunction-Cholestasis Syndrome: A Case Report and Literature Review",
+      "url": "https://doi.org/10.1177/10668969261437755",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "ARC syndrome is a rare inherited condition. It affects the joints, kidneys, and liver from birth. It can cause stiff joints, kidney problems, and liver disease. It can also affect the skin and blood.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Arthrogryposis–renal dysfunction–cholestasis (ARC) syndrome is a rare autosomal recessive disorder, which was initially observed in consanguineous families. It is characterised by a classic triad of symptoms: arthrogryposis, renal dysfunction, and cholestasis."
+      },
+      {
+        "src": "S4",
+        "quote": "In addition to the classic array of symptoms, the clinical presentation of ARC syndrome often includes faltering growth and recurrent infections. Common skin manifestations encompass ichthyosis and hyperkeratosis, along with dysmorphic features (large hands, proximally placed thumbs, low-set ears, high-arched palate, sloping forehead), and hirsutism. Additional features may include congenital heart defects, hypothyroidism, Anaemia, bleeding disorder due to abnormal platelet function, hearing loss, and corpus callosum agenesis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "ARC syndrome is a rare, inherited multisystem disorder caused by changes in the VPS33B or VIPAS39 genes. The VPS33B gene helps cells sort and move proteins correctly, and when it does not work, several organs are affected. The condition is passed down in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Arthrogryposis–renal dysfunction–cholestasis (ARC) syndrome is a rare autosomal recessive disorder, which was initially observed in consanguineous families. It is characterised by a classic triad of symptoms: arthrogryposis, renal dysfunction, and cholestasis."
+        },
+        {
+          "src": "S4",
+          "quote": "VPS33B plays a crucial role in intracellular protein sorting and vesicular trafficking, thus pathological variants in VPS33B result in multifaceted systemic dysfunction."
+        },
+        {
+          "src": "S4",
+          "quote": "Moreover, in 25% of cases of ARC syndrome, VPS33B -interacting protein (VIPAS39; also known as VIPAR ) was identified as a causative gene—ARC syndrome type 2 (ARCS2; OMIM: # 613,404)."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The classic signs are arthrogryposis (stiff joints present at birth), kidney problems, and cholestasis (bile not flowing properly from the liver). Many people also have skin changes like ichthyosis (dry, scaly skin), poor growth, and bleeding problems because their blood platelets do not work well. Some people have brain differences, hearing loss, or thyroid problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Arthrogryposis–renal dysfunction–cholestasis (ARC) syndrome is a rare autosomal recessive disorder, which was initially observed in consanguineous families. It is characterised by a classic triad of symptoms: arthrogryposis, renal dysfunction, and cholestasis."
+        },
+        {
+          "src": "S4",
+          "quote": "In addition to the classic array of symptoms, the clinical presentation of ARC syndrome often includes faltering growth and recurrent infections. Common skin manifestations encompass ichthyosis and hyperkeratosis, along with dysmorphic features (large hands, proximally placed thumbs, low-set ears, high-arched palate, sloping forehead), and hirsutism. Additional features may include congenital heart defects, hypothyroidism, Anaemia, bleeding disorder due to abnormal platelet function, hearing loss, and corpus callosum agenesis."
+        }
+      ]
+    },
+    {
+      "text": "The condition is very rare, with fewer than 1 in 1,000,000 people affected worldwide. It is more common in some regions, such as Saudi Arabia and Pakistan.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S4",
+          "quote": "In Western countries it is estimated to be less than 1 in a million, however, it is more prevalent in Saudi Arabia and Pakistan."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for ARC syndrome. Treatment focuses on managing the symptoms, such as giving fluids and vitamins, treating infections, and helping with feeding. Some people need surgery for joint problems or liver disease. Because the condition can be serious, families are offered genetic counselling and testing for future pregnancies.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the absence of causal treatment of ARC syndrome, symptomatic and supportive treatment strategies include fluid supplementation, infection management, enteral nutrition, ursodeoxycholic acid, fat-soluble vitamins, calcium glubionate, L-thyroxine, and phosphate. Surgery is often necessary to alleviate orthopaedic manifestations but should be avoided if long-term survival is not anticipated. Liver transplant may be considered in cases of severe cholestasis and pruritus. An essential aspect of the therapeutic approach is genetic counselling and prenatal genetic testing for families experiencing ARC syndrome."
+        }
+      ]
+    },
+    {
+      "text": "The outlook varies widely. Many people with ARC syndrome do not survive beyond the first year of life, but some with milder forms live into their teens or even adulthood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the absence of causal treatment, the prognosis for ARC syndrome is generally poor, with most patients not surviving beyond the first year of life."
+        },
+        {
+          "src": "S4",
+          "quote": "Prognostically, patients could be differentiated into two groups: one with a very poor prognosis, with a lifespan under 1 year, and a second group with a milder disease presentation and noticeably better survival, with individuals reaching adolescence. The longest-living patient was still alive at the age of 24 years."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "The three main signs that give the condition its name",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is characterised by a classic triad of symptoms: arthrogryposis, renal dysfunction, and cholestasis."
+        }
+      ],
+      "value": "Stiff joints, kidney problems, liver bile flow issues"
+    },
+    {
+      "text": "How it is passed down in families",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "value": "At birth or in the first weeks of life"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Bleeding that does not stop easily, especially after a cut, dental work, or a procedure. Bleeding can be a serious problem in people with ARC syndrome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Besides severe infections, bleeding is one of the most relevant factors affecting mortality in ARC patients, and indeed constituted one major morbidity factor in our patient before her specific diagnosis was identified."
+        },
+        {
+          "src": "S4",
+          "quote": "Pathological confirmation through biopsy is discouraged due to the serious risk of fatal bleeding complications, instead, genetic sequencing of VPS33B and VIPAS39 is a much safer alternative."
+        }
+      ],
+      "sign": "Bleeding that is hard to stop"
+    }
+  ],
+  "how": [
+    {
+      "text": "A change in the VPS33B gene means the protein it makes does not work properly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "VPS33B plays a crucial role in intracellular protein sorting and vesicular trafficking, thus pathological variants in VPS33B result in multifaceted systemic dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "When the kidneys cannot do their job, they lose important substances.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The PT is the site of reabsorption of valuable solutes. Disruption of endocytosis and intracellular trafficking can lead to impaired PT function and present as RFS."
+        }
+      ]
+    },
+    {
+      "text": "This leads to the main signs: stiff joints, kidney problems, and liver disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is characterised by a classic triad of symptoms: arthrogryposis, renal dysfunction, and cholestasis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth or in the first weeks: Stiff joints may be noticed. Some babies are born with hip problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Arthrogryposis multiplex congenita: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Congenital bilateral hip dislocation: Frequent (79-30%)."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn"
+    },
+    {
+      "text": "In the first year: Kidney problems, liver issues, and poor growth often become clear. Some babies have trouble gaining weight.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Failure to thrive in infancy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Renal tubular dysfunction: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Neonatal cholestatic liver disease: Frequent (79-30%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "In childhood: If a child survives the first year, they may continue to have kidney and liver problems, and skin changes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The patient is now 6 years old, with impaired renal function - eGFR of ~ 30 mL/min/1, 73 m2 - and severe RFS with polyuria requiring high amounts of fluids and electrolytes. Skin lesions and pruritus remain one of the leading symptoms with persistent transaminitis and normal liver synthesis function."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In adolescence and adulthood: A small number of people with milder forms live into their teens or twenties.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Prognostically, patients could be differentiated into two groups: one with a very poor prognosis, with a lifespan under 1 year, and a second group with a milder disease presentation and noticeably better survival, with individuals reaching adolescence. The longest-living patient was still alive at the age of 24 years."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Adolescence and adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Stiff joints (arthrogryposis) are present at birth. This can affect the hips. Some people have weak muscles.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Arthrogryposis multiplex congenita: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Congenital bilateral hip dislocation: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Skeletal muscle atrophy: Occasional (29-5%)."
+        }
+      ],
+      "part": "Joints and muscles",
+      "name": "Joints and muscles"
+    },
+    {
+      "text": "Bile may not flow properly from the liver (cholestasis). In some cases, this can lead to liver scarring (cirrhosis).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Neonatal cholestatic liver disease: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Histological examination of the explanted liver revealed well-established cirrhosis with focal interlobular bile duct loss, marked cholestasis, feathery degeneration, and copper deposits."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Dry, scaly skin (ichthyosis) and thickened skin (hyperkeratosis) are common. In one case, the scaly skin was mainly on the hands and feet.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hyperkeratosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ichthyosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Over time, she developed increasing cutaneous changes in terms of ichthyosis, characteristically mainly involving feet and hands, nails and with time plantar and palmar oedema (Fig. ). Skin biopsy showed pronounced hyperkeratosis."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Platelets, the cells that help blood clot, may not work well. This can lead to bleeding problems, especially after cuts or procedures.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal platelet count: Frequent (79-30%). Abnormal alpha granules: Frequent (79-30%). Abnormal platelet aggregation: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Bleeding episodes were observed in the course of minor procedures and could be successfully managed with platelet transfusions."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    },
+    {
+      "text": "Some people have differences in the brain, such as a thin or missing part called the corpus callosum. Some people also have learning delays.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Aplasia/Hypoplasia of the corpus callosum: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors suspect ARC syndrome when a baby has stiff joints, kidney problems, and liver issues together. The diagnosis is confirmed with genetic testing that looks for changes in the VPS33B or VIPAS39 genes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnosis of ARC syndrome relies on the clinical presentation of the classic triad of symptoms. Pathological confirmation through biopsy is discouraged due to the serious risk of fatal bleeding complications, instead, genetic sequencing of VPS33B and VIPAS39 is a much safer alternative."
+        }
+      ]
+    },
+    {
+      "text": "Some people have milder or unusual signs, which can make the diagnosis harder. In these cases, the diagnosis may be delayed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The diagnosis of ARC syndrome in our two cases was delayed due to their atypical presentation. Neither patient exhibited the full classic triad of symptoms, and the primary guideline in the diagnosis was global developmental delay."
+        }
+      ]
+    },
+    {
+      "text": "A liver or kidney biopsy is not recommended because of the risk of serious bleeding. Genetic testing is the safer way to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pathological confirmation through biopsy is discouraged due to the serious risk of fatal bleeding complications, instead, genetic sequencing of VPS33B and VIPAS39 is a much safer alternative."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is another condition that can cause kidney Fanconi syndrome. It can be ruled out by checking the level of a substance called cystine in the blood cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cystinosis, the most common cause of RFS, could be rapidly ruled out after establishing the presence of a normal leukocyte cystine level."
+        }
+      ],
+      "name": "Cystinosis"
+    },
+    {
+      "text": "Other inherited conditions can cause similar kidney problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Other causes of inherited RFS were excluded."
+        }
+      ],
+      "name": "Other inherited kidney conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "This medicine can be used to help with liver problems in ARC syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the absence of causal treatment of ARC syndrome, symptomatic and supportive treatment strategies include fluid supplementation, infection management, enteral nutrition, ursodeoxycholic acid, fat-soluble vitamins, calcium glubionate, L-thyroxine, and phosphate."
+        },
+        {
+          "src": "S3",
+          "quote": "administration of high doses of ursodeoxycholic acid could achieve a partial response, supporting the pathogenic role of cholestasis in dermatologic abnormalities."
+        }
+      ],
+      "name": "Ursodeoxycholic acid",
+      "use": "To help with liver problems",
+      "watch": "It may only give a partial response.",
+      "standing": "In use"
+    },
+    {
+      "text": "People with ARC syndrome may need extra fluids.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the absence of causal treatment of ARC syndrome, symptomatic and supportive treatment strategies include fluid supplementation, infection management, enteral nutrition, ursodeoxycholic acid, fat-soluble vitamins, calcium glubionate, L-thyroxine, and phosphate."
+        }
+      ],
+      "name": "Fluids",
+      "use": "As a supportive treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Supplements may be needed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the absence of causal treatment of ARC syndrome, symptomatic and supportive treatment strategies include fluid supplementation, infection management, enteral nutrition, ursodeoxycholic acid, fat-soluble vitamins, calcium glubionate, L-thyroxine, and phosphate."
+        }
+      ],
+      "name": "Fat-soluble vitamins",
+      "use": "As a supportive treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "This medicine can be given.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the absence of causal treatment of ARC syndrome, symptomatic and supportive treatment strategies include fluid supplementation, infection management, enteral nutrition, ursodeoxycholic acid, fat-soluble vitamins, calcium glubionate, L-thyroxine, and phosphate."
+        }
+      ],
+      "name": "L-thyroxine",
+      "use": "As a supportive treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Supplements may be needed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the absence of causal treatment of ARC syndrome, symptomatic and supportive treatment strategies include fluid supplementation, infection management, enteral nutrition, ursodeoxycholic acid, fat-soluble vitamins, calcium glubionate, L-thyroxine, and phosphate."
+        }
+      ],
+      "name": "Phosphate",
+      "use": "As a supportive treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "This is a form of calcium that may be given.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the absence of causal treatment of ARC syndrome, symptomatic and supportive treatment strategies include fluid supplementation, infection management, enteral nutrition, ursodeoxycholic acid, fat-soluble vitamins, calcium glubionate, L-thyroxine, and phosphate."
+        }
+      ],
+      "name": "Calcium glubionate",
+      "use": "As a supportive treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A feeding tube may be used to make sure a person gets enough food and fluids.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the absence of causal treatment of ARC syndrome, symptomatic and supportive treatment strategies include fluid supplementation, infection management, enteral nutrition, ursodeoxycholic acid, fat-soluble vitamins, calcium glubionate, L-thyroxine, and phosphate."
+        },
+        {
+          "src": "S3",
+          "quote": "In order to fulfil nutritional requirements, and to replace fluid- and electrolyte losses, tube feeding and finally gastrostomy became necessary."
+        }
+      ],
+      "name": "Enteral nutrition (feeding tube)",
+      "use": "To provide food and fluids",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Infections need to be managed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the absence of causal treatment of ARC syndrome, symptomatic and supportive treatment strategies include fluid supplementation, infection management, enteral nutrition, ursodeoxycholic acid, fat-soluble vitamins, calcium glubionate, L-thyroxine, and phosphate."
+        }
+      ],
+      "name": "Infection management",
+      "use": "To manage infections",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery for joints: Operations may be needed to help with stiff joints. However, surgery is usually avoided if long-term survival is not expected.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Surgery is often necessary to alleviate orthopaedic manifestations but should be avoided if long-term survival is not anticipated."
+        }
+      ],
+      "name": "Orthopaedic surgery",
+      "use": "To help with stiff joints",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In cases of severe liver disease and itching that does not respond to other treatments, a liver transplant may be considered.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Liver transplant may be considered in cases of severe cholestasis and pruritus."
+        },
+        {
+          "src": "S5",
+          "quote": "The patient's liver dysfunction progressed to decompensation and subsequently she underwent a liver transplant."
+        }
+      ],
+      "name": "Liver transplant",
+      "use": "For severe liver disease and itching",
+      "watch": "It is a major operation and is only considered in severe cases.",
+      "standing": "In use"
+    },
+    {
+      "text": "This is a procedure that has been used in one case to help with itching caused by liver problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "we report on the successful use of LDL-Apheresis and biliodigestive derivation for treatment of cholestatic pruritus with encouraging results."
+        },
+        {
+          "src": "S3",
+          "quote": "A significant decrease in tBA levels before and after treatment with LDL-apheresis was achieved ( p < 0.001 (t test), Table ), with median pre-treatment tBA of 41 μmol/L (IQR 19.5) and post-treatment tBA of 20.7 μmol/L (IQR 8.4). Reduction of the pruritus could be achieved, and skin lesions improved partially too, under pharmacological treatment with ursodesoxycholic acid."
+        }
+      ],
+      "name": "LDL-apheresis",
+      "use": "To help with itching from liver problems",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "This is a surgery that has been used in one case to help with itching and skin problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "we report on the successful use of LDL-Apheresis and biliodigestive derivation for treatment of cholestatic pruritus with encouraging results."
+        },
+        {
+          "src": "S3",
+          "quote": "Driven by that result, in January 2017 an entero-biliary anastomosis was performed. Shortly after the intervention we observed a significant improvement of pruritus, regression of skin lesions, and significant improvement in quality of life (Fig. )."
+        }
+      ],
+      "name": "Biliodigestive anastomosis",
+      "use": "To help with itching and skin problems from liver disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If bleeding is a problem, platelets can be given. This is often done before a procedure or to treat a bleed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Currently we are avoiding bleeding complications using preventive platelet transfusions before invasive procedures in our patient, or as early treatment of haemorrhage episodes, with good outcome."
+        }
+      ],
+      "name": "Platelet transfusions",
+      "use": "To help with bleeding problems",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "ARC syndrome is inherited in an autosomal recessive way. This means a child needs to inherit two changed copies of the gene (one from each parent) to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S4",
+          "quote": "Described variants caused ARCS2, which is inherited autosomal recessively. The first variant was inherited from patients’ mother and the second from their father."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Families can be offered genetic counselling. Prenatal genetic testing is also available for future pregnancies.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "An essential aspect of the therapeutic approach is genetic counselling and prenatal genetic testing for families experiencing ARC syndrome."
+        }
+      ],
+      "q": "What support is available for families?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some people with ARC syndrome have learning delays or intellectual disability. They may need support at school, such as a special needs class.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%)."
+        },
+        {
+          "src": "S4",
+          "quote": "She experienced global developmental delay and attended a special needs school."
+        }
+      ],
+      "title": "School and learning"
+    },
+    {
+      "text": "The skin can be dry, scaly, and itchy. Itching can be very distressing and may need treatment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ichthyosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hyperkeratosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "At the end of the second year of life, progressively, the patient had developed refractory pruritus that prevented her from sleeping and provoked severe anxiety, explaining in part the developmental delay, and bleeding episodes due continuous scratching."
+        }
+      ],
+      "title": "Skin care"
+    },
+    {
+      "text": "Itching can affect mood and sleep.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At the end of the second year of life, progressively, the patient had developed refractory pruritus that prevented her from sleeping and provoked severe anxiety, explaining in part the developmental delay, and bleeding episodes due continuous scratching."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Genetic counselling and prenatal genetic testing are part of the care for families with ARC syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "An essential aspect of the therapeutic approach is genetic counselling and prenatal genetic testing for families experiencing ARC syndrome."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is there a difference between the two types of ARC syndrome (VPS33B and VIPAS39)?",
+      "a": {
+        "text": "Some sources say there is no clear difference in how the two types look or how they progress.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Notably, Cullinane et al. found no observable difference in symptomatic presentation and disease course between subjects with VIPAS39 and VPS33B pathological variants. Our review similarly failed to identify any distinct clinical characteristics that would differentiate the mentioned pathological variants."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources note that the specific gene changes can influence how severe the condition is, with some changes linked to milder forms.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "However, it has been described that affected individuals with the VPS33B c.1225 + 5G-C mutation, may present a somehow milder phenotype."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the exact diagnosis, and which gene is involved?",
+        "What are the main health risks for my child, and how will we monitor them?",
+        "Who will be part of the care team, and how often will we see them?"
+      ]
+    },
+    {
+      "when": "When planning daily care",
+      "qs": [
+        "What should we do at home to help with the skin, feeding, and kidney problems?",
+        "What signs should make us call the team or go to hospital?",
+        "How can we help with itching, pain, or movement difficulties?"
+      ]
+    },
+    {
+      "when": "Thinking about the future",
+      "qs": [
+        "What are the chances for my other children, and what testing is available?",
+        "What support is there for the family, such as counselling or respite care?",
+        "How will care change as my child gets older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood why some people with ARC syndrome have a milder course and live longer than others. The specific gene changes may play a part, but there is no clear rule that predicts the outcome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "While the severity of symptoms and survival may be influenced by the type of pathological variant and the residual function of the VIPAS39 protein, our findings demonstrate that these factors do not consistently predict phenotype, highlighting the lack of a clear genotype–phenotype correlation."
+        }
+      ]
+    },
+    {
+      "text": "The exact link between the gene changes and the different signs of the condition is not well described.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The correlation between mutations and phenotype in the ARC Syndrome is not well described."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,513 @@
+{
+  "orpha": "1452",
+  "slug": "cleidocranial-dysplasia",
+  "name": "Cleidocranial dysplasia",
+  "synonyms": [
+    "Cleidocranial dysostosis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1452",
+      "url": "https://www.orpha.net/en/disease/detail/1452",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Farrow 2018: Cleidocranial Dysplasia: A Review of Clinical, Radiological, Genetic Implications and a Guidelines Proposal",
+      "url": "https://doi.org/10.1097/scs.0000000000004200",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Inchingolo 2021: Genetic Pattern, Orthodontic and Surgical Management of Multiple Supplementary Impacted Teeth in a Rare, Cleidocranial Dysplasia Patient: A Case Report",
+      "url": "https://doi.org/10.3390/medicina57121350",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Jirapinyo 2020: Cleidocranial Dysplasia: Management of the Multiple Craniofacial and Skeletal Anomalies",
+      "url": "https://doi.org/10.1097/scs.0000000000006306",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Farrar 1983: Early surgical management of cleidocranial dysplasia: a preliminary report",
+      "url": "https://doi.org/10.1016/0278-2391(83)90245-8",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Angle 2005: Dental team management for a patient with cleidocranial dysostosis",
+      "url": "https://doi.org/10.1016/j.ajodo.2004.05.019",
+      "kind": "guideline"
+    },
+    "S12": {
+      "label": "Pan 2017: Craniofacial features of cleidocranial dysplasia",
+      "url": "https://doi.org/10.1016/j.jds.2017.07.002",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Impellizzeri 2018: Delayed Eruption of Permanent Dentition and Maxillary Contraction in Patients with Cleidocranial Dysplasia: Review and Report of a Family",
+      "url": "https://doi.org/10.1155/2018/6591414",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Hsueh 2017: A limb-girdle myopathy phenotype of RUNX2 mutation in a patient with cleidocranial dysplasia: a case study and literature review",
+      "url": "https://doi.org/10.1186/s12883-016-0781-2",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Baumert 2006: [Cleidocranial dysplasia. Description and analysis of a patient cohort]",
+      "url": "https://doi.org/10.1007/s10006-006-0029-1",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Zinn 2026: Oral health-related quality of life in patients with cleidocranial dysplasia: Impact of malocclusion traits and treatment modality",
+      "url": "https://doi.org/10.1016/j.ajodo.2025.10.013",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Cleidocranial dysplasia is an inherited condition that affects how bones and teeth form. It often causes underdeveloped collarbones, delayed closure of the skull bones, and problems with teeth coming through.",
+    "evidence": [
+      {
+        "src": "S12",
+        "quote": "Cleidocranial dysplasia (CCD) is an autosomal-dominant malformation syndrome affecting bones and teeth."
+      },
+      {
+        "src": "S12",
+        "quote": "The most common skeletal and dental abnormalities in affected individuals are hypoplastic/aplastic clavicles, open fontanelles, short stature, retention of primary teeth, delayed eruption of permanent teeth, supernumerary teeth, and multiple impacted teeth."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cleidocranial dysplasia is a rare, autosomal dominant skeletal dysplasia caused by mutations in the RUNX2 gene. It is characterized by underdeveloped or absent collarbones, delayed closure of the skull bones, and significant dental abnormalities, including supernumerary and impacted teeth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cleidocranial dysplasia (CCD) is a rare, autosomal dominant skeletal dysplasia with a prevalence of one per million births."
+        },
+        {
+          "src": "S3",
+          "quote": "The main causes of CCD are mutations in the core-binding factor alpha-1 (CBFA1) or runt-related transcription factor-2 (RUNX2), located at the 6p21 chromosomal region."
+        },
+        {
+          "src": "S3",
+          "quote": "The disease is characterized by clavicular aplasia or hypoplasia, Wormian bones, delayed closure of cranial suture, brachycephalic head, maxillary deficiency, retention of primary teeth, inclusion of permanent teeth, and multiple supernumerary teeth."
+        }
+      ]
+    },
+    {
+      "text": "The condition affects multiple body systems, requiring a multidisciplinary approach for management. Common features include midface hypoplasia, abnormal dentition, and underdeveloped or absent collarbones.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The characteristic findings of patients with CCD involving multiple regions of the body should draw clinicians' attention to the need for multidisciplinary management of these patients."
+        },
+        {
+          "src": "S7",
+          "quote": "All patients had clinical features of frontal bossing, a patent anterior fontanelle, multiple Wormian bones, midface hypoplasia, abnormal dentition, clavicular hypoplasia/aplasia, and normal intellect."
+        }
+      ]
+    },
+    {
+      "text": "Early diagnosis is critical to provide the best treatment options and improve quality of life.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Early diagnosis is extremely important to give the patient the best treatment options."
+        },
+        {
+          "src": "S12",
+          "quote": "Early diagnosis of this condition enables application of the treatment strategy that provides the best quality of life to such patients."
+        }
+      ]
+    },
+    {
+      "text": "While the condition is inherited, it can also arise from spontaneous genetic mutations. The severity of symptoms can vary widely between individuals, even within the same family.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "This pathology, autosomal dominant or caused by a spontaneous genetic mutation, is present in one in one million individuals, with complete penetrance and widely variable expressivity."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genetic Cause",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "RUNX2 is the only gene in which mutation is known to cause CCD, but mutations are detected in only 65% of all patients with a clinical diagnosis of CCD."
+        }
+      ],
+      "value": "RUNX2"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Common Feature",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short clavicles: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Short clavicles"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the RUNX2 gene affects how bone cells develop.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "RUNX2 plays important roles in osteoblast differentiation, chondrocyte proliferation and differentiation, and tooth formation."
+        }
+      ]
+    },
+    {
+      "text": "Common features include underdeveloped or missing collarbones, soft spots on the skull that have not closed, short height, baby teeth that stay in place, adult teeth that come in late, extra teeth, and several teeth stuck under the gums.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The most common skeletal and dental abnormalities in affected individuals are hypoplastic/aplastic clavicles, open fontanelles, short stature, retention of primary teeth, delayed eruption of permanent teeth, supernumerary teeth, and multiple impacted teeth."
+        }
+      ]
+    },
+    {
+      "text": "The failure of permanent teeth to come through is due to mechanical obstruction and a lack of resorption of the overlying bone.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The failure of eruption of the permanent teeth is secondary to both a mechanical obstruction and a lack of resorption of the overlying bone."
+        }
+      ]
+    },
+    {
+      "text": "This results in the characteristic signs of the condition, such as open skull bones and dental problems.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "All patients had clinical features of frontal bossing, a patent anterior fontanelle, multiple Wormian bones, midface hypoplasia, abnormal dentition, clavicular hypoplasia/aplasia, and normal intellect."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can be present from before birth, with some features visible at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Antenatal/Neonatal",
+      "title": "Before and at birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skull may have delayed closure of the soft spots (fontanelles) and extra small bones called Wormian bones.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Large fontanelles: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Wormian bones: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skull",
+      "name": "Skull"
+    },
+    {
+      "text": "The jaw and face may be underdeveloped, leading to a receding midface and a protruding chin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "a general midface retrusion, and a mandible prognathism"
+        }
+      ],
+      "part": "Face and jaw",
+      "name": "Face and jaw"
+    },
+    {
+      "text": "Teeth may be extra in number or fail to come through.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Supernumerary tooth: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed eruption of teeth: Frequent (79-30%)."
+        }
+      ],
+      "part": "Teeth",
+      "name": "Teeth"
+    },
+    {
+      "text": "The spine may curve sideways (scoliosis) and the chest may be narrow.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Narrow chest: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Spine and chest",
+      "name": "Spine and chest"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A team of specialists should look after the patient. The team should include craniofacial surgeons, ear, nose and throat surgeons, and orthopaedic surgeons.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "All patients were evaluated and managed by the multidisciplinary team, which consisted of craniofacial surgeons, pediatric dentists, orthodontists, ENT surgeons, pediatricians, clinical geneticists, radiologists, orthopedic surgeons, and social workers."
+        }
+      ],
+      "organ": "Multiple systems",
+      "test": "Multidisciplinary review",
+      "who": "Multidisciplinary team",
+      "start": "Diagnosis",
+      "repeat": "As needed"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition may be diagnosed based on dental findings alone.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "CCD is possibly the only general syndrome that can be diagnosed based on the dental findings alone."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing for mutations in the RUNX2 gene can confirm the diagnosis, although not all patients with the condition have a detectable mutation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "RUNX2 is the only gene in which mutation is known to cause CCD, but mutations are detected in only 65% of all patients with a clinical diagnosis of CCD."
+        }
+      ]
+    },
+    {
+      "text": "Panoramic dental X-rays are useful for confirming the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Panoramic radiography is a valuable adjunct in confirming the diagnosis of CCD."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Orthodontic treatment is used to help teeth erupt.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "orthodontically aided eruption should always be attempted"
+        }
+      ],
+      "name": "Orthodontics",
+      "use": "To help teeth erupt",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery may be needed to uncover teeth that are stuck under the bone.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "early surgical management with serial uncovering of the permanent teeth is the best choice"
+        }
+      ],
+      "name": "Surgical exposure of teeth",
+      "use": "To uncover impacted teeth",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Orthognathic surgery can be used to stabilize the occlusion and improve facial esthetics.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, to stabilize the occlusion and to improve facial esthetics, we recommend associated orthognathic surgery."
+        }
+      ],
+      "name": "Orthognathic surgery",
+      "use": "To stabilize occlusion and improve facial esthetics",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If braces only partly work, false teeth can give good results for how the teeth fit together.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "When orthodontic treatment is partially efficient, prosthetic treatment options bring satisfactory results, in terms of occlusion."
+        }
+      ],
+      "name": "Prosthetic treatment",
+      "use": "To improve occlusion when orthodontic treatment is partially efficient",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ventilation tubes may be inserted to treat recurrent ear infections.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Seven patients who had recurrent ear infection underwent ventilation tube insertion."
+        }
+      ],
+      "name": "Ventilation tube insertion",
+      "use": "To treat recurrent ear infections",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Adenotonsillectomy (removal of the adenoids and tonsils) may be performed to treat obstructive sleep apnea.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Seven of 11 patients who had obstructive sleep apnea underwent adenotonsillectomy."
+        }
+      ],
+      "name": "Adenotonsillectomy",
+      "use": "To treat obstructive sleep apnea",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern, meaning one copy of the changed gene is enough to cause the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "It can also be caused by a new (spontaneous) genetic mutation, so it may occur in a family with no previous history.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "This pathology, autosomal dominant or caused by a spontaneous genetic mutation, is present in one in one million individuals, with complete penetrance and widely variable expressivity."
+        }
+      ],
+      "q": "Can it happen with no family history?"
+    },
+    {
+      "text": "The severity of the condition can vary widely, even between family members with the same genetic change.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "This pathology, autosomal dominant or caused by a spontaneous genetic mutation, is present in one in one million individuals, with complete penetrance and widely variable expressivity."
+        }
+      ],
+      "q": "Will my child be as affected as me?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with the condition have normal intelligence.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "All patients had clinical features of frontal bossing, a patent anterior fontanelle, multiple Wormian bones, midface hypoplasia, abnormal dentition, clavicular hypoplasia/aplasia, and normal intellect."
+        }
+      ],
+      "title": "Intelligence"
+    },
+    {
+      "text": "Some people may experience speech difficulties or hearing problems.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Speech issues were found in 6 patients and abnormal hearing was found in 4 patients."
+        }
+      ],
+      "title": "Speech and hearing"
+    },
+    {
+      "text": "The condition can affect quality of life, particularly due to dental and facial features.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Patients with CCD who have anterior crossbites, posterior crossbites, or anterior open bites have worse OHRQoL in specific domains compared with those without these malocclusions."
+        }
+      ],
+      "title": "Quality of life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic change in my child's RUNX2 gene?",
+        "How will this affect my child's development?",
+        "What kind of team will be involved in my child's care?"
+      ]
+    },
+    {
+      "when": "During dental treatment",
+      "qs": [
+        "What is the plan for my child's teeth?",
+        "How many surgeries will be needed?",
+        "What are the risks and benefits of each treatment option?"
+      ]
+    },
+    {
+      "when": "For long-term care",
+      "qs": [
+        "How often will my child need check-ups?",
+        "What should we watch out for as my child grows?",
+        "How can we support my child's emotional well-being?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We need more research to learn what causes this disease.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Further studies are required to better understand the cause of this disease."
+        }
+      ]
+    },
+    {
+      "text": "The role of the RUNX2 gene in muscle development is not well understood, as some people with the condition have been found to have muscle weakness.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The role of RUNX2 in myogenic development merits future studies."
+        }
+      ]
+    }
+  ]
+}

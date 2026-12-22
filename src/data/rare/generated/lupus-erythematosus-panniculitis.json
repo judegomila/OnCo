@@ -1,0 +1,610 @@
+{
+  "orpha": "90285",
+  "slug": "lupus-erythematosus-panniculitis",
+  "name": "Lupus erythematosus panniculitis",
+  "synonyms": [
+    "Lupus erythematosus profundus"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:90285",
+      "url": "https://www.orpha.net/en/disease/detail/90285",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "AlQadri 2020: Intravenous Immunoglobulin in the Management of Lupus Erythematosus Panniculitis",
+      "url": "https://doi.org/10.7759/cureus.6790",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Zhao 2016: Lupus Panniculitis as an Initial Manifestation of Systemic Lupus Erythematosus: A Case Report",
+      "url": "https://doi.org/10.1097/md.0000000000003429",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Gondane 2015: Lupus Erythematosus Panniculitis in Pregnancy",
+      "url": "https://doi.org/10.4103/0019-5154.169164",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Chen 2024: A double-blind pilot study of oral baricitinib in adult patients with lupus erythematosus panniculitis",
+      "url": "https://doi.org/10.1111/1346-8138.17354",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Garza 2025: Association of truncal involvement in lupus erythematosus panniculitis patients with calcinosis cutis: A retrospective cohort study",
+      "url": "https://doi.org/10.1177/09612033251349451",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Verdier 2019: Panniculitis in childhood-onset systemic lupus erythematosus: a multicentric cohort study",
+      "url": "https://doi.org/10.1186/s42358-019-0049-9",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Lupus erythematosus panniculitis is a rare form of lupus that causes deep lumps in the fat under the skin. It can appear on its own or alongside other lupus types, and healing often leaves dents in the skin.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Lupus erythematosus panniculitis (LEP) is a rare variant of cutaneous lupus erythematosus (CLE). It is characterized by the presence of a chronic inflammatory process involving the deep dermis and subcutaneous tissues. It commonly presents as deep indurated nodules or sharply demarcated plaques."
+      },
+      {
+        "src": "S2",
+        "quote": "It can either present as the sole manifestation of the disease or in association with discoid lupus erythematosus (DLE) or systemic lupus erythematosus (SLE)."
+      },
+      {
+        "src": "S2",
+        "quote": "The healing of the lesions leaves behind irreversible lipoatrophy, which can be a major source of disfigurement and depression."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Lupus erythematosus panniculitis is a rare form of chronic cutaneous lupus erythematosus. It accounts for 1% to 3% of cutaneous lupus cases. It is a long-term inflammatory condition that mainly affects the deep dermis and the fat under the skin. It usually appears as deep, hardened lumps or clearly defined patches.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Lupus erythematosus panniculitis (LEP), also known as lupus profundus (LP), is a rare subtype of lupus erythematosus (LE) consisting of 1%-3% of patients with cutaneous lupus erythematosus (CLE). LEP is a chronic inflammatory process that mainly involves the deep dermis and subcutaneous tissues, usually presenting as deep indurated nodules or sharply demarcated plaques."
+        }
+      ]
+    },
+    {
+      "text": "This condition most often affects women aged 30 to 60. The areas most often affected are the outer sides of the arms and shoulders, the buttocks, the trunk, the breast, the face, and the scalp. It can be the only sign of the disease, or it can occur with discoid lupus erythematosus or systemic lupus erythematosus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LEP most commonly affects women between the ages of 30 and 60 years. It is characterized by the presence of deep, tender subcutaneous nodules or plaques located in adipose-rich areas such as the arms and buttocks."
+        },
+        {
+          "src": "S2",
+          "quote": "The most commonly involved areas include the lateral aspects of the arms and shoulders, buttocks, trunk, breast, face, and scalp."
+        },
+        {
+          "src": "S2",
+          "quote": "It can either present as the sole manifestation of the disease or in association with discoid lupus erythematosus (DLE) or systemic lupus erythematosus (SLE)."
+        }
+      ]
+    },
+    {
+      "text": "A diagnosis is confirmed by looking at a sample of the affected skin under a microscope. This is the gold standard. Under the microscope, it shows lymphocytes and hyaline necrosis of the fat lobules. The diagnosis is confirmed by matching the clinical findings with the microscopic findings.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The gold standard for establishing a diagnosis is by a histopathological examination of a lesional skin specimen."
+        },
+        {
+          "src": "S2",
+          "quote": "Histopathologically, it is characterized by the presence of lymphocytic infiltrates and hyaline necrosis of the fat lobules."
+        },
+        {
+          "src": "S3",
+          "quote": "The diagnosis of LEP is confirmed by clinicopathologic correlation."
+        }
+      ]
+    },
+    {
+      "text": "Antimalarial medications are considered first-line therapy for most cases, while systemic corticosteroids are saved for more resistant lesions. In refractory cases, methotrexate, cyclosporine A, cyclophosphamide, thalidomide, and rituximab have been used. Intravenous immunoglobulin can be used when other standard therapies have failed, though large clinical trials are needed to prove its efficacy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Antimalarial medications are considered first-line therapy for most cases of LEP; meanwhile, systemic corticosteroids are saved for resistant lesions."
+        },
+        {
+          "src": "S2",
+          "quote": "In refractory cases, methotrexate, cyclosporine A, cyclophosphamide, thalidomide, and the monoclonal antibody rituximab have been used."
+        },
+        {
+          "src": "S2",
+          "quote": "IVIG can be used when other standard therapy modalities have failed to control the disease. However, large clinical trials are needed to prove the efficacy of IVIG in the treatment of LEP."
+        }
+      ]
+    },
+    {
+      "text": "The disease comes and goes, and new lesions may appear in areas that were affected before or in new areas. When the lesions heal, they leave behind permanent loss of fat, which can be a major cause of disfigurement and depression. People with lupus erythematosus panniculitis should have regular check-ups because systemic lupus erythematosus can develop.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LEP has a relapsing course and new lesions may develop in previously affected areas or in new areas."
+        },
+        {
+          "src": "S2",
+          "quote": "The healing of the lesions leaves behind irreversible lipoatrophy, which can be a major source of disfigurement and depression."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients with LEP should have regular follow-ups because the development of SLE is possible."
+        }
+      ]
+    },
+    {
+      "text": "Calcinosis cutis is a potential complication with limited treatment modalities and significant quality of life complications. In a retrospective cohort of 27 patients, over a third developed calcinosis cutis. LEP patients with calcinosis cutis had a higher rate of truncal involvement and a lower rate of head and neck involvement compared to those without.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Calcinosis cutis (CC) is a potential complication of this disease with limited treatment modalities and significant quality of life complications."
+        },
+        {
+          "src": "S6",
+          "quote": "10/27 (37%) LEP patients had CC during the evaluation period."
+        },
+        {
+          "src": "S6",
+          "quote": "LEP patients with CC had a higher rate of truncal involvement (9/10 (90%) versus 7/17 (41.2%); p = .02) and a lower rate of head & neck involvement (3/10 (30%) versus 13/17 (76.5%); p = .04) of their LEP lesions compared to those without CC."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in the United States",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "annual incidence, united states: &lt;1 / 1 000 000. point prevalence, united states: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Share of cutaneous lupus cases",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Lupus erythematosus panniculitis (LEP), also known as lupus profundus (LP), is a rare subtype of lupus erythematosus (LE) consisting of 1%-3% of patients with cutaneous lupus erythematosus (CLE)."
+        }
+      ],
+      "value": "1% to 3%"
+    },
+    {
+      "text": "Typical age and sex of onset",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LEP most commonly affects women between the ages of 30 and 60 years."
+        }
+      ],
+      "value": "Women aged 30-60"
+    },
+    {
+      "text": "Rate of calcinosis cutis in one cohort",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "10/27 (37%) LEP patients had CC during the evaluation period."
+        }
+      ],
+      "value": "37% in one study"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A chronic inflammatory process develops in the deep dermis and subcutaneous tissues.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is characterized by the presence of a chronic inflammatory process involving the deep dermis and subcutaneous tissues."
+        }
+      ]
+    },
+    {
+      "text": "This inflammation causes deep, tender lumps or sharply demarcated plaques to form in fatty areas of the skin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It commonly presents as deep indurated nodules or sharply demarcated plaques."
+        },
+        {
+          "src": "S2",
+          "quote": "It is characterized by the presence of deep, tender subcutaneous nodules or plaques located in adipose-rich areas such as the arms and buttocks."
+        }
+      ]
+    },
+    {
+      "text": "The disease follows a relapsing course, with new lesions developing in previously affected or new areas.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LEP has a relapsing course and new lesions may develop in previously affected areas or in new areas."
+        }
+      ]
+    },
+    {
+      "text": "As lesions heal, they leave behind irreversible lipoatrophy, which can cause disfigurement.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The healing of the lesions leaves behind irreversible lipoatrophy, which can be a major source of disfigurement and depression."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset can occur in infancy, childhood, adolescence, adulthood, and old age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly, Infancy."
+        }
+      ],
+      "age": "Any age",
+      "title": "Onset"
+    },
+    {
+      "text": "This condition most often affects women aged 30 to 60.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LEP most commonly affects women between the ages of 30 and 60 years."
+        }
+      ],
+      "age": "30-60 years",
+      "title": "Most common onset"
+    },
+    {
+      "text": "In childhood-onset systemic lupus erythematosus, panniculitis occurs in the first three years of disease.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Panniculitis is a rare skin manifestation of cSLE occurring in the first three years of disease with considerable sequelae."
+        }
+      ],
+      "age": "First 3 years of disease",
+      "title": "Childhood-onset lupus"
+    }
+  ],
+  "body": [
+    {
+      "text": "The areas most often affected are the outer sides of the arms and shoulders, the buttocks, the trunk, the breast, the face, and the scalp.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most commonly involved areas include the lateral aspects of the arms and shoulders, buttocks, trunk, breast, face, and scalp."
+        }
+      ],
+      "part": "Skin and subcutaneous tissue",
+      "name": "Common sites"
+    },
+    {
+      "text": "The condition involves a chronic inflammatory process in the deep dermis and subcutaneous tissues, presenting as deep indurated nodules or sharply demarcated plaques.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is characterized by the presence of a chronic inflammatory process involving the deep dermis and subcutaneous tissues. It commonly presents as deep indurated nodules or sharply demarcated plaques."
+        }
+      ],
+      "part": "Deep dermis and subcutaneous tissue",
+      "name": "Inflammation"
+    },
+    {
+      "text": "When the lesions heal, they leave behind permanent loss of fat, which can be a major cause of disfigurement.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The healing of the lesions leaves behind irreversible lipoatrophy, which can be a major source of disfigurement and depression."
+        }
+      ],
+      "part": "Subcutaneous fat",
+      "name": "Lipoatrophy"
+    },
+    {
+      "text": "Calcinosis cutis is a potential complication with limited treatment modalities and significant quality of life complications.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Calcinosis cutis (CC) is a potential complication of this disease with limited treatment modalities and significant quality of life complications."
+        }
+      ],
+      "part": "Skin",
+      "name": "Calcinosis cutis"
+    }
+  ],
+  "checks": [
+    {
+      "text": "People with lupus erythematosus panniculitis, especially those with positive antinuclear antibody tests, should have regular check-ups. This includes watching for symptoms and signs, regular blood tests, and immunologic tests.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients with LEP, especially in those with positive ANA, should have regular follow-ups, including the observation of symptoms and signs, regular blood tests, and immunologic tests."
+        }
+      ],
+      "organ": "Whole body",
+      "test": "Regular follow-ups, blood tests, and immunologic tests",
+      "who": "People with LEP, especially those with positive ANA",
+      "start": "At diagnosis",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The gold standard for making a diagnosis is looking at a sample of the affected skin under a microscope. The diagnosis is confirmed by matching the clinical findings with the microscopic findings.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The gold standard for establishing a diagnosis is by a histopathological examination of a lesional skin specimen."
+        },
+        {
+          "src": "S3",
+          "quote": "The diagnosis of LEP is confirmed by clinicopathologic correlation."
+        }
+      ]
+    },
+    {
+      "text": "Under the microscope, it shows lymphocytes and hyaline necrosis of the fat lobules. Lymphoid follicles next to the fibrous septa, sometimes with germinal centers, are present in about 50% of cases and are considered characteristic of lupus erythematosus panniculitis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Histopathologically, it is characterized by the presence of lymphocytic infiltrates and hyaline necrosis of the fat lobules."
+        },
+        {
+          "src": "S3",
+          "quote": "Lymphoid follicles adjacent to the fibrous septa, sometimes with germinal centers, are present in ∼50% of cases and are considered characteristic of LEP."
+        }
+      ]
+    },
+    {
+      "text": "Doctors must rule out other conditions that cause inflammation in the fat under the skin. These include erythema nodosum and erythema induratum of Bazin. They tell these apart using standard tissue tests, a test that uses fluorescent markers, and a test for antinuclear antibodies. A very hard condition to tell apart is a type of cancer called subcutaneous panniculitis-like T-cell lymphoma.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The differential diagnosis includes the inflammatory diseases of subcutaneous fat: erythema nodosum and erythema induratum of Bazin. The distinction is based on routine histology, immunofluorescence, and ANA test."
+        },
+        {
+          "src": "S3",
+          "quote": "The particularly troublesome differential diagnosis is subcutaneous panniculitis-like T-cell lymphoma (SPTCL)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Erythema nodosum and erythema induratum of Bazin are inflammatory diseases of the fat under the skin that can be mistaken for lupus erythematosus panniculitis. The distinction is based on routine histology, immunofluorescence, and the ANA test.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The differential diagnosis includes the inflammatory diseases of subcutaneous fat: erythema nodosum and erythema induratum of Bazin. The distinction is based on routine histology, immunofluorescence, and ANA test."
+        }
+      ],
+      "name": "Erythema nodosum and erythema induratum of Bazin"
+    },
+    {
+      "text": "Subcutaneous panniculitis-like T-cell lymphoma is a hard condition to distinguish from others. It shows unusual immune cells. These cells carry specific markers called CD3 and CD8. They also have a specific type of receptor. These cells form a ring around each fat cell. This cancer usually lacks plasma cells. This feature can help doctors tell it apart from lupus erythematosus panniculitis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The particularly troublesome differential diagnosis is subcutaneous panniculitis-like T-cell lymphoma (SPTCL). SPTCL has atypical CD3 + and CD8 + T lymphocytes expressing clonal α/β T-cell receptor and arranged in a rim-like fashion around the individual adipocytes. The absence of plasma cells in SPCTL could distinguish it from LEP."
+        }
+      ],
+      "name": "Subcutaneous panniculitis-like T-cell lymphoma"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Antimalarial medications, such as hydroxychloroquine and chloroquine, are considered first-line treatment for most cases of lupus erythematosus panniculitis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Antimalarial medications are considered first-line therapy for most cases of LEP; meanwhile, systemic corticosteroids are saved for resistant lesions."
+        },
+        {
+          "src": "S3",
+          "quote": "The first therapy option of LEP is antimalarials, such as hydroxychloroquine and chloroquine."
+        }
+      ],
+      "name": "Antimalarials (hydroxychloroquine, chloroquine)",
+      "use": "First-line therapy for most cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Systemic corticosteroids are saved for more resistant lesions. They are often useful for severe cases accompanied by systemic lupus erythematosus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Antimalarial medications are considered first-line therapy for most cases of LEP; meanwhile, systemic corticosteroids are saved for resistant lesions."
+        },
+        {
+          "src": "S3",
+          "quote": "Systemic corticosteroids are often useful for severe cases accompanied by SLE."
+        }
+      ],
+      "name": "Systemic corticosteroids",
+      "use": "Resistant lesions or severe cases with systemic lupus erythematosus",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Topical and intralesional corticosteroids are also used for treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Topical and intralesional corticosteroids are also used."
+        }
+      ],
+      "name": "Topical and intralesional corticosteroids",
+      "use": "Treatment of lesions",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravenous immunoglobulin is made from the blood of healthy donors. It contains a concentrated form of a type of antibody called immunoglobulin G. It is not officially approved for many conditions, but doctors sometimes use it for a range of autoimmune and inflammatory diseases. In one report of a single patient, it cleared the skin lesions of lupus erythematosus profundus when other standard treatments had not worked. However, large clinical trials are needed to prove that it works for this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Intravenous immunoglobulin (IVIG) is derived from the blood of healthy blood donors and is made up of concentrated polyclonal immunoglobulin G (IgG). It was initially used as a treatment for patients with immunodeficiency. Nowadays, it is used as an off-label therapy for a wide variety of autoimmune and systemic inflammatory diseases, especially in dermatology."
+        },
+        {
+          "src": "S2",
+          "quote": "IVIG resulted in complete resolution of LEP lesions; however, DLE lesions required more aggressive immunosuppression using mycophenolate mofetil, which was added later."
+        },
+        {
+          "src": "S2",
+          "quote": "IVIG can be used when other standard therapy modalities have failed to control the disease. However, large clinical trials are needed to prove the efficacy of IVIG in the treatment of LEP."
+        }
+      ],
+      "name": "Intravenous immunoglobulin (IVIG)",
+      "use": "When other standard therapy modalities have failed",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A small study looked at a tablet called baricitinib in five patients with active lupus erythematosus profundus who had not responded to, or could not tolerate, usual treatments. The study was double-blind, meaning neither the patients nor the doctors knew who got the real drug. Two patients who took baricitinib had a clear improvement in a skin disease score at week 12 and week 24. No new safety problems were seen. The treatment was effective and well tolerated in these patients.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This study aimed to explore the efficacy of oral baricitinib in patients with LEP who are recalcitrant or intolerant to conventional therapies."
+        },
+        {
+          "src": "S5",
+          "quote": "Five patients were enrolled. Three patients received baricitinib (4 mg), and two patients were treated with placebo."
+        },
+        {
+          "src": "S5",
+          "quote": "Two patients in the baricitinib treatment group showed a significant RCLASI-A decrease at week 12 and week 24."
+        },
+        {
+          "src": "S5",
+          "quote": "No new safety events were observed. Treatment with baricitinib was effective and well tolerated in patients with LEP."
+        }
+      ],
+      "name": "Oral baricitinib",
+      "use": "Patients with LEP who are recalcitrant or intolerant to conventional therapies",
+      "watch": "Based on a small pilot study of five patients",
+      "standing": "In trials"
+    },
+    {
+      "text": "In one case, a drug called mycophenolate mofetil was added later because the lupus lesions needed stronger immune-suppressing treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "IVIG resulted in complete resolution of LEP lesions; however, DLE lesions required more aggressive immunosuppression using mycophenolate mofetil, which was added later."
+        }
+      ],
+      "name": "Mycophenolate mofetil",
+      "use": "More aggressive immunosuppression for associated discoid lupus erythematosus lesions",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "When the lesions heal, they can leave permanent thinning of the fat under the skin. This can cause noticeable disfigurement and depression.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The healing of the lesions leaves behind irreversible lipoatrophy, which can be a major source of disfigurement and depression."
+        }
+      ],
+      "title": "Mental health and appearance"
+    },
+    {
+      "text": "Calcinosis cutis is a potential complication with limited treatment modalities and significant quality of life complications.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Calcinosis cutis (CC) is a potential complication of this disease with limited treatment modalities and significant quality of life complications."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "A case of lupus erythematosus panniculitis in pregnancy without any lesions of discoid lupus erythematosus or systemic lupus erythematosus was reported. The condition responded favorably to systemic steroid therapy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A case of lupus erythematosus (LE) panniculitis in pregnancy without any lesions of discoid LE or systemic LE is being reported. There were no systemic symptoms."
+        },
+        {
+          "src": "S4",
+          "quote": "The condition responded favorably to systemic steroid therapy."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis and rule out other conditions?",
+        "How often will I need follow-up appointments and blood tests?",
+        "What signs should I watch for that might suggest systemic lupus erythematosus is developing?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the expected benefits and side effects of the treatment plan?",
+        "How will we know if the treatment is working?",
+        "What should I do if my symptoms get worse or new lesions appear?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "What can be done to manage the lipoatrophy and disfigurement that may occur?",
+        "How can I reduce the risk of complications like calcinosis cutis?",
+        "What support is available for the emotional impact of the condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The mechanism of action of intravenous immunoglobulin is unknown.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, its mechanism of action is unknown."
+        }
+      ]
+    },
+    {
+      "text": "The rate and risk factors of calcinosis cutis in lupus erythematosus panniculitis are not well understood. Prospective multicenter studies are needed to confirm findings and better understand the predictive factors for the development of calcinosis cutis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The rate and risk factors of CC in LEP are not well understood."
+        },
+        {
+          "src": "S6",
+          "quote": "Prospective multicenter studies are needed to confirm these findings and better understand the predictive factors for the development of CC in LEP patients."
+        }
+      ]
+    },
+    {
+      "text": "Large clinical trials are needed to prove the efficacy of intravenous immunoglobulin in the treatment of lupus erythematosus panniculitis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, large clinical trials are needed to prove the efficacy of IVIG in the treatment of LEP."
+        }
+      ]
+    }
+  ]
+}

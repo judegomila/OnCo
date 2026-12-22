@@ -1,0 +1,491 @@
+{
+  "orpha": "2790",
+  "slug": "endosteal-hyperostosis-worth-type",
+  "name": "Endosteal hyperostosis, Worth type",
+  "synonyms": [
+    "Autosomal dominant osteosclerosis, Worth type",
+    "Worth syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2790",
+      "url": "https://www.orpha.net/en/disease/detail/2790",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Shafarenko 2023: Worth Syndrome-Patient Report, Diagnostic Work-Up, and Surgical Management of a Rare Craniofacial Entity",
+      "url": "https://doi.org/10.1097/scs.0000000000009259",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Thompson 2018: Worth syndrome \"mandibular osteosclerosis\" as an incidental finding: a report of 2 cases",
+      "url": "https://doi.org/10.1259/dmfr.20180171",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Higham 2025: Neuro-ophthalmic complications of endosteal hyperostosis, Worth type: the importance of ophthalmic monitoring",
+      "url": "https://doi.org/10.1080/13816810.2025.2535985",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "De 2023: LRP5 high bone mass (Worth-type autosomal dominant endosteal hyperostosis): case report and historical review of the literature",
+      "url": "https://doi.org/10.1007/s11657-023-01319-6",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Endosteal hyperostosis, Worth type is a rare inherited bone condition that causes bones to become thicker and denser than usual. It often affects the jaw and skull, and can sometimes lead to nerve problems.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Endosteal hyperostosis, Worth type. ORPHA:2790. Also called: Autosomal dominant osteosclerosis, Worth type; Worth syndrome."
+      },
+      {
+        "src": "S5",
+        "quote": "LRP5 high bone mass (HBM) is an autosomal dominant endosteal hyperostosis caused by mutations of the low-density lipoprotein receptor-related protein 5 (LRP5) gene."
+      },
+      {
+        "src": "S5",
+        "quote": "The available literature shows that this rare bone disorder is characterized by radiographically evident and generalized endosteal hyperostosis causing cortical thickening of diaphyses of long bones and osteosclerosis of ribs, clavicles, vertebrae, hip, metacarpals, and calvaria with loss of the diploë."
+      },
+      {
+        "src": "S5",
+        "quote": "Bilateral broadening and prognathism of the mandible with increased gonial angle are often described and may lead to malocclusion."
+      },
+      {
+        "src": "S5",
+        "quote": "Neurological manifestations, previously considered absent in the disease, affect 19.4% of the patients."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Endosteal hyperostosis, Worth type, also known as LRP5 high bone mass, is a rare autosomal dominant condition caused by mutations in the LRP5 gene. It is characterized by increased bone density and cortical thickening, particularly in the long bones and skull. The condition was first described in 1966 and has been known by several names, including Worth disease.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "LRP5 high bone mass (HBM) is an autosomal dominant endosteal hyperostosis caused by mutations of the low-density lipoprotein receptor-related protein 5 (LRP5) gene."
+        },
+        {
+          "src": "S5",
+          "quote": "This autosomal dominant HBM phenotype, described for the first time by Worth and Wollin in 1966 and hence sometimes historically called with the eponym “Worth disease” or “Worth-type endosteal hyperostosis,” has been initially described as a milder form of hyperostosis characterized by torus palatinus, normal levels of serum ALP, and absence of neurological manifestations until the first report of neurological involvement in 1976."
+        },
+        {
+          "src": "S5",
+          "quote": "The available literature shows that this rare bone disorder is characterized by radiographically evident and generalized endosteal hyperostosis causing cortical thickening of diaphyses of long bones and osteosclerosis of ribs, clavicles, vertebrae, hip, metacarpals, and calvaria with loss of the diploë."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often asymptomatic and may be discovered incidentally on imaging. However, neurological complications, previously thought to be absent, have been reported in about 19.4% of cases. These can include cranial nerve deficits, intracranial hypertension, and papilledema. Facial changes usually begin at puberty.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This condition may be discovered incidentally, and in many cases, it is asymptomatic."
+        },
+        {
+          "src": "S5",
+          "quote": "Neurological manifestations, previously considered absent in the disease, affect 19.4% of the patients."
+        },
+        {
+          "src": "S5",
+          "quote": "Cranial nerve deficits and/or other neurologic complications (e.g., intracranial hypertension, headache, spinal canal stenosis, sensitive neuropathy, papilledema, type I Chiari malformation, nausea and/or vomiting, migraine, and cerebellar tonsillar herniation) were present in 30 patients."
+        },
+        {
+          "src": "S5",
+          "quote": "Facial changes usually start at puberty, are often evident by the end of adolescence, and cease with growth, like in our case."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed by genetic testing for LRP5 mutations. The condition can be mistaken for other bone disorders such as osteopetrosis, progressive diaphyseal dysplasia, Paget’s disease of the bone, and pycnodysostosis. The absence of syndactyly or nail dysplasia, which are seen in sclerosteosis, can help distinguish it.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diagnosis of LRP5 HBM in patients with HBM detected by DEXA scan is nowadays possible thanks to genetic analysis of the LRP5 gene."
+        },
+        {
+          "src": "S5",
+          "quote": "Importantly, the identification of these mutations has facilitated the differential diagnosis of LRP5 HBM with other disorders such as osteopetrosis, progressive diaphyseal dysplasia (Camurati-Engelmann disease), Paget’s disease of the bone, and pycnodysostosis, all of which are often characterized by localized lesions."
+        },
+        {
+          "src": "S5",
+          "quote": "Nail hypoplasia and syndactyly have never been reported; instead, these clinical findings are present in sclerosteosis."
+        }
+      ]
+    },
+    {
+      "text": "There is no agreed treatment plan. Surgery has been used for neurological complications and facial deformities. Regular eye checks are recommended to detect complications early.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "No consensus on treatment is available. A few reports described surgical treatment of neurologic complications and of facial deformities."
+        },
+        {
+          "src": "S4",
+          "quote": "We recommend regular ophthalmic review to facilitate early detection of potential complications, as part of the multidisciplinary care."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Prevalence of neurological complications",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Neurological manifestations, previously considered absent in the disease, affect 19.4% of the patients."
+        }
+      ],
+      "value": "19.4%"
+    },
+    {
+      "text": "Common facial feature",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Facial changes and torus palatinus were observed in 93 and 58 patients, respectively."
+        },
+        {
+          "src": "S5",
+          "quote": "Facial changes and torus palatinus were observed in 61% and 41% of cases, respectively."
+        }
+      ],
+      "value": "Facial changes in 61% of cases"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent."
+        }
+      ],
+      "value": "Adolescent"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the LRP5 gene causes the body to make too much bone.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Thus, the mutation in the first β-propeller domain of LRP5 results in the constitutive activation of the Wnt/β-catenin pathway and in increased bone formation, consistently with the phenotype seen in LRP5 HBM."
+        }
+      ]
+    },
+    {
+      "text": "The extra bone builds up inside the bones, making them thicker and denser.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The available literature shows that this rare bone disorder is characterized by radiographically evident and generalized endosteal hyperostosis causing cortical thickening of diaphyses of long bones and osteosclerosis of ribs, clavicles, vertebrae, hip, metacarpals, and calvaria with loss of the diploë."
+        }
+      ]
+    },
+    {
+      "text": "As the bones thicken, they can narrow the spaces where nerves pass through the skull.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "neurological involvement may occur because of nerve tissue compression by hyperostotic bone, cerebellar disturbances due to a reduction in size of the posterior cranial fossa or tonsillar herniation, and chronic intracranial hypertension."
+        }
+      ]
+    },
+    {
+      "text": "One patient reported symptoms such as hearing loss, facial weakness, and problems with smell.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Our patient reported complete and bilateral hearing loss, trigeminal neuralgia, transient facial palsy, and hypo-/anosmia, thus indicating deficits of the first, fifth, seventh, and eight cranial nerves."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Adolescence: Facial changes often begin to appear.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Facial changes usually start at puberty, are often evident by the end of adolescence, and cease with growth, like in our case."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Facial changes begin"
+    },
+    {
+      "text": "Adulthood: Neuro-ophthalmic complications can develop later in life.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Here, we show that WEH can be associated with serious and late onset neuro-ophthalmic manifestations and secondary sagittal synostosis."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Neurological complications may appear"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition causes bones to become thicker and denser, particularly in the long bones, skull, ribs, and spine.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The available literature shows that this rare bone disorder is characterized by radiographically evident and generalized endosteal hyperostosis causing cortical thickening of diaphyses of long bones and osteosclerosis of ribs, clavicles, vertebrae, hip, metacarpals, and calvaria with loss of the diploë."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bone thickening"
+    },
+    {
+      "text": "The jaw can become wider and more prominent, and the forehead may appear larger. A bony growth on the roof of the mouth (torus palatinus) is also common.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Bilateral broadening and prognathism of the mandible with increased gonial angle are often described and may lead to malocclusion. Other common craniofacial changes include frontal bossing, flat nasal bridge, abnormal bony outgrowths in the hard palate and mandible, called torus palatinus and mandibularis, respectively, and more rarely hypertelorism."
+        }
+      ],
+      "part": "Jaw and face",
+      "name": "Facial changes"
+    },
+    {
+      "text": "The thickened bones can press on nerves, leading to hearing loss, facial weakness, or problems with smell and taste.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Our patient reported complete and bilateral hearing loss, trigeminal neuralgia, transient facial palsy, and hypo-/anosmia, thus indicating deficits of the first, fifth, seventh, and eight cranial nerves."
+        },
+        {
+          "src": "S5",
+          "quote": "neurological involvement may occur because of nerve tissue compression by hyperostotic bone, cerebellar disturbances due to a reduction in size of the posterior cranial fossa or tonsillar herniation, and chronic intracranial hypertension."
+        }
+      ],
+      "part": "Nerves",
+      "name": "Nerve compression"
+    },
+    {
+      "text": "Raised pressure inside the skull can affect the optic nerves, causing swelling (papilledema).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, her three affected children developed papilledema due to elevated intracranial pressure, requiring calvarial expansion."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Optic nerve swelling"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular eye examinations are recommended to check for signs of raised pressure in the skull, such as swelling of the optic nerve.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We recommend regular ophthalmic review to facilitate early detection of potential complications, as part of the multidisciplinary care."
+        },
+        {
+          "src": "S4",
+          "quote": "In two cases, intracranial hypertension was detected only after routine ophthalmic monitoring revealed papilledema."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmic review",
+      "who": "People with the condition",
+      "start": "",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition can be found by chance on X-rays or other imaging tests. It can be mistaken for other bone disorders, so genetic testing for LRP5 mutations is needed to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This report presents two cases of Worth syndrome involving the mandible which were identified as an incidental finding on radiologic evaluation."
+        },
+        {
+          "src": "S5",
+          "quote": "The diagnosis of LRP5 HBM in patients with HBM detected by DEXA scan is nowadays possible thanks to genetic analysis of the LRP5 gene."
+        },
+        {
+          "src": "S5",
+          "quote": "Importantly, the identification of these mutations has facilitated the differential diagnosis of LRP5 HBM with other disorders such as osteopetrosis, progressive diaphyseal dysplasia (Camurati-Engelmann disease), Paget’s disease of the bone, and pycnodysostosis, all of which are often characterized by localized lesions."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition also causes dense bones, but it can cause anemia and bone deformities, which are not typical of Worth type.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "On this regard, this disorder is different from osteopetrosis, which is characterized by deformities attributable to defects in bone remodeling and often by anemia."
+        }
+      ],
+      "name": "Osteopetrosis"
+    },
+    {
+      "text": "This is a similar bone condition, but it is more often associated with high levels of a blood enzyme called alkaline phosphatase and neurological problems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Van Buchem’s disease and sclerosteosis feature elevated levels of ALP in more than half of the cases and a higher rate of neurological complications, with sclerosteosis also being characterized by syndactyly of the second and third fingers and nail dysplasia."
+        }
+      ],
+      "name": "Van Buchem’s disease"
+    },
+    {
+      "text": "This condition also causes dense bones and neurological problems, but it is associated with webbed fingers and nail problems, which are not seen in Worth type.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Nail hypoplasia and syndactyly have never been reported; instead, these clinical findings are present in sclerosteosis."
+        },
+        {
+          "src": "S5",
+          "quote": "Van Buchem’s disease and sclerosteosis feature elevated levels of ALP in more than half of the cases and a higher rate of neurological complications, with sclerosteosis also being characterized by syndactyly of the second and third fingers and nail dysplasia."
+        }
+      ],
+      "name": "Sclerosteosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery has been used to treat neurological complications and facial deformities, including reducing the size of the jaw.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "No consensus on treatment is available. A few reports described surgical treatment of neurologic complications and of facial deformities."
+        },
+        {
+          "src": "S2",
+          "quote": "The authors report the preoperative considerations in a young female with Worth syndrome, operative planning, and successful mandibular reduction using cutting guides."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To treat neurological complications or facial deformities",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Regular eye checks are recommended to catch early signs of raised pressure in the skull.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We recommend regular ophthalmic review to facilitate early detection of potential complications, as part of the multidisciplinary care."
+        },
+        {
+          "src": "S4",
+          "quote": "In two cases, intracranial hypertension was detected only after routine ophthalmic monitoring revealed papilledema."
+        }
+      ],
+      "name": "Ophthalmic monitoring",
+      "use": "To detect early signs of intracranial hypertension",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant way. This means that one copy of the changed gene is enough to cause the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with the condition may need to adjust to changes in their appearance, such as a wider jaw. They may also need to manage symptoms like hearing loss.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Bilateral broadening and prognathism of the mandible with increased gonial angle are often described and may lead to malocclusion."
+        },
+        {
+          "src": "S5",
+          "quote": "Our patient reported complete and bilateral hearing loss, trigeminal neuralgia, transient facial palsy, and hypo-/anosmia, thus indicating deficits of the first, fifth, seventh, and eight cranial nerves."
+        }
+      ],
+      "title": "Appearance and daily life"
+    },
+    {
+      "text": "Regular eye checks are important to monitor for potential complications.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We recommend regular ophthalmic review to facilitate early detection of potential complications, as part of the multidisciplinary care."
+        }
+      ],
+      "title": "Ongoing monitoring"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Are neurological complications common?",
+      "a": {
+        "text": "Some older sources suggested that neurological problems were not part of this condition.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "the absence of neurological involvement has long been considered one of the identifying aspects of Worth-type endosteal hyperostosis as mentioned in some of the oldest case reports."
+          }
+        ]
+      },
+      "b": {
+        "text": "More recent reviews have found that neurological complications occur in about 19.4% of cases.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Neurological manifestations, previously considered absent in the disease, affect 19.4% of the patients."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis?",
+        "How often should we have eye checks?",
+        "What symptoms should we watch for at home?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Is surgery ever needed, and when?",
+        "Are there any medicines that can help with symptoms?",
+        "What are the risks of not treating a complication?"
+      ]
+    },
+    {
+      "when": "About family",
+      "qs": [
+        "Can other family members be tested?",
+        "What are the chances of my children being affected?",
+        "Is there a support group for families with this condition?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

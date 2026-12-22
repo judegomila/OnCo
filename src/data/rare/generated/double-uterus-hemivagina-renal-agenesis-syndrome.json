@@ -1,0 +1,543 @@
+{
+  "orpha": "3411",
+  "slug": "double-uterus-hemivagina-renal-agenesis-syndrome",
+  "name": "Double uterus-hemivagina-renal agenesis syndrome",
+  "synonyms": [
+    "Double uterus and obstructed hemivagina syndrome",
+    "HWW syndrome",
+    "Herlyn-Werner-Wunderlich syndrome",
+    "OHVIRA syndrome",
+    "Obstructed hemivagina and ipsilateral renal anomaly"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3411",
+      "url": "https://www.orpha.net/en/disease/detail/3411",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Smith 2007: Obstructed hemivagina and ipsilateral renal anomaly (OHVIRA) syndrome: management and follow-up",
+      "url": "https://doi.org/10.1016/j.fertnstert.2006.11.015",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Gholoum 2006: Management and outcome of patients with combined vaginal septum, bifid uterus, and ipsilateral renal agenesis (Herlyn-Werner-Wunderlich syndrome)",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2006.01.021",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Gungor 2020: Diagnosis, management, and outcome of obstructed hemivagina and ipsilateral renal agenesis (OHVIRA syndrome): Is there a correlation between MRI findings and outcome?",
+      "url": "https://doi.org/10.1016/j.clinimag.2019.11.013",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Tan 2020: Preventing the O in OHVIRA (Obstructed Hemivagina Ipsilateral Renal Agenesis): Early Diagnosis and Management of Asymptomatic Herlyn-Werner-Wunderlich Syndrome",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2019.06.006",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Zarfati 2022: OHVIRA (Obstructed Hemivagina and Ipsilateral Renal Anomaly or Herlyn-Werner-Wunderlich syndrome): Is it time for age-specific management?",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2022.04.002",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Tuna 2019: Herlyn-Werner-Wunderlich Syndrome: Report of a Prenatally Recognised Case and Review of the Literature",
+      "url": "https://doi.org/10.1016/j.urology.2018.12.022",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Liu 2023: Anatomical variations, treatment and outcomes of Herlyn-Werner-Wunderlich syndrome: a literature review of 1673 cases",
+      "url": "https://doi.org/10.1007/s00404-022-06856-y",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Albulescu 2018: The Herlyn-Werner-Wunderlich triad (OHVIRA syndrome) with good pregnancy outcome - two cases and literature review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30845309/",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Bonetti 2025: Clinical features and surgical options of obstructed hemivagina and ipsilateral renal agenesis (OHVIRA) syndrome: A systematic review and a meta-analysis of prevalence",
+      "url": "https://doi.org/10.1002/ijgo.70164",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Lecka-Ambroziak 2023: The Need for Earlier Diagnosis of Obstructed Hemivagina and Ipsilateral Renal Agenesis/Anomaly (OHVIRA) Syndrome in Case of Renal Agenesis in Girls-Case Report and Review of the Literature",
+      "url": "https://doi.org/10.3390/jcm12237284",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Zhang 2022: Preoperative MRI presentations of Herlyn-Werner-Wunderlich syndrome",
+      "url": "https://doi.org/10.1111/cga.12489",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Parisi 2026: Gynecologic Malignancies in Obstructed Hemivagina and Ipsilateral Renal Anomaly (OHVIRA) Syndrome: A Systematic Review",
+      "url": "https://doi.org/10.3390/jcm15082824",
+      "kind": "review"
+    },
+    "S22": {
+      "label": "Lim 2023: Obstructed Hemivagina Ipsilateral Renal Agenesis (OHVIRA) Syndrome-A Retrospective Cohort Analysis of the Sabah Population",
+      "url": "https://doi.org/10.1016/j.jpag.2023.07.002",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Oishi 2025: Different interventions for OHVIRA/Herlyn-Werner-Wunderlich syndrome based on age and symptoms: a single-institution cohort study",
+      "url": "https://doi.org/10.1186/s12905-025-03905-x",
+      "kind": "study"
+    },
+    "S31": {
+      "label": "Mazur-Ejankowska 2026: Fertility, Pregnancy, and Psychological Burden in OHVIRA Syndrome: Clinical Case Study and Review of the Literature",
+      "url": "https://doi.org/10.3390/jcm15124806",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Double uterus-hemivagina-renal agenesis syndrome is a rare birth defect of the female reproductive and urinary systems. It involves a double uterus, a blocked half-vagina, and a missing or abnormal kidney on the same side.",
+    "evidence": [
+      {
+        "src": "S15",
+        "quote": "It is characterized by the presence of a double uterus (didelphys, bicornuate, or septate uterus, complete or partial), unilateral cervico-vaginal obstruction (obstructed hemivagina, communicant, non-communicant, or unilateral cervical atresia) and ipsilateral renal anomalies (renal agenesis/anomaly and/or other urinary tract anomalies)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "This is a rare birth defect of the female urinary and reproductive organs. It happens when the Müllerian ducts do not develop normally around the eighth week of pregnancy. The exact cause is not known.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "OHVIRA syndrome is a congenital anomaly of the genitourinary system, a result of the abnormal development of the Müllerian ducts around the eighth week of gestation, although the exact pathogenesis is not explained."
+        }
+      ]
+    },
+    {
+      "text": "Common presenting complaints include progressive abdominal or pelvic pain and painful periods (dysmenorrhea). In some cases, the condition is diagnosed prenatally or in infancy if a kidney anomaly is found on ultrasound.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The most common symptoms were abdominal pain (67%, 95% CI 54-77, I 2 = 66%) and dysmenorrhea (64%, 95% CI 55-72, I 2 = 46%)."
+        },
+        {
+          "src": "S5",
+          "quote": "We recommend that female babies with renal agenesis should be screened for HWWS syndrome with ultrasound."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is primarily made using ultrasound and magnetic resonance imaging (MRI). A detailed preoperative evaluation is needed.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Ultrasound (86%, 95% CI 76-92, I 2 = 58%) and pelvic magnetic resonance imaging (61%, 95% CI 46-74, I 2 = 72%) were primary imaging modalities."
+        },
+        {
+          "src": "S16",
+          "quote": "Therefore, a detailed and comprehensive preoperative evaluation is needed."
+        }
+      ]
+    },
+    {
+      "text": "The mainstay of treatment is surgical resection of the obstructing vaginal septum. In rare, severe cases involving infection or complex anatomy, a hemihysterectomy (removal of one half of the uterus) may be required.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Vaginal septum resection (83%, 95% CI 75-89, I 2 = 48%) was the most common surgical treatment, often accompanied by laparoscopic endometriosis excision."
+        },
+        {
+          "src": "S4",
+          "quote": "Hemihysterectomy may be an alternative for extreme proximal vaginal septum or infectious complications."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Most common kidney finding",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The principal anomalies were right-obstructed hemivagina (57.3%), haematocolpos (81.7%), uterus didelphys (88.8%), and ipsilateral renal agenesis (93.1%)."
+        }
+      ],
+      "value": "93.1% renal agenesis"
+    },
+    {
+      "text": "Most common side affected",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The principal anomalies were right-obstructed hemivagina (57.3%), haematocolpos (81.7%), uterus didelphys (88.8%), and ipsilateral renal agenesis (93.1%)."
+        }
+      ],
+      "value": "Right side (57.3%)"
+    },
+    {
+      "text": "Typical age of diagnosis",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Average symptom onset was 14.45 years, and diagnosis at 16.36 years suggests potential delays."
+        }
+      ],
+      "value": "16.36 years"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During early pregnancy, the ducts that form the uterus and vagina develop abnormally.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "OHVIRA syndrome is a congenital anomaly of the genitourinary system, a result of the abnormal development of the Müllerian ducts around the eighth week of gestation, although the exact pathogenesis is not explained."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a double uterus and a half-vagina that is blocked.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "It is characterized by the presence of a double uterus (didelphys, bicornuate, or septate uterus, complete or partial), unilateral cervico-vaginal obstruction (obstructed hemivagina, communicant, non-communicant, or unilateral cervical atresia) and ipsilateral renal anomalies (renal agenesis/anomaly and/or other urinary tract anomalies)."
+        }
+      ]
+    },
+    {
+      "text": "On the same side as the blockage, the kidney may fail to form, leading to renal agenesis.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Wolffian duct anomalies may impair both renal formation and Müllerian development: the Wolffian ducts contribute to renal development and induce normal Müllerian tract development, and their abnormal development has been linked to unilateral renal agenesis with an imperforated hemivagina."
+        },
+        {
+          "src": "S15",
+          "quote": "It is characterized by the presence of a double uterus (didelphys, bicornuate, or septate uterus, complete or partial), unilateral cervico-vaginal obstruction (obstructed hemivagina, communicant, non-communicant, or unilateral cervical atresia) and ipsilateral renal anomalies (renal agenesis/anomaly and/or other urinary tract anomalies)."
+        }
+      ]
+    },
+    {
+      "text": "When a girl starts her periods, blood cannot drain from the blocked side, causing it to build up and leading to progressive symptoms.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Clinically, OHVIRA syndrome is most often recognized after menarche, when menstrual outflow obstruction leads to progressive symptoms."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Prenatal or neonatal: The condition may be found on a scan if a missing kidney is seen in the womb or shortly after birth.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Rarely, this malformation is diagnosed in the neonatal period, normally following prenatal diagnosis of renal agenesis."
+        }
+      ],
+      "age": "Prenatal/Neonatal",
+      "title": "Prenatal/Neonatal"
+    },
+    {
+      "text": "If a kidney anomaly is found, girls can be screened with ultrasound to check for the syndrome before symptoms start.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We recommend that female babies with renal agenesis should be screened for HWWS syndrome with ultrasound."
+        }
+      ],
+      "age": "Pre-puberty",
+      "title": "Pre-puberty"
+    },
+    {
+      "text": "Symptoms usually appear after the first period. This is the most common time for diagnosis.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Usually, OHVIRA syndrome is diagnosed during adolescence after menarche or in young adults."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    },
+    {
+      "text": "Some women are not diagnosed until they are older, sometimes during pregnancy or in labour.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "There are also described cases of very early prenatal diagnosis, as well as delayed diagnosis during pregnancy or in labour."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The uterus is doubled (didelphys), though other shapes like a septate or bicornuate uterus can occur.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "It is characterized by the presence of a double uterus (didelphys, bicornuate, or septate uterus, complete or partial), unilateral cervico-vaginal obstruction (obstructed hemivagina, communicant, non-communicant, or unilateral cervical atresia) and ipsilateral renal anomalies (renal agenesis/anomaly and/or other urinary tract anomalies)."
+        }
+      ],
+      "part": "Uterus",
+      "name": "Uterus"
+    },
+    {
+      "text": "One half of the vagina is blocked.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "It is characterized by the presence of a double uterus (didelphys, bicornuate, or septate uterus, complete or partial), unilateral cervico-vaginal obstruction (obstructed hemivagina, communicant, non-communicant, or unilateral cervical atresia) and ipsilateral renal anomalies (renal agenesis/anomaly and/or other urinary tract anomalies)."
+        }
+      ],
+      "part": "Vagina",
+      "name": "Vagina"
+    },
+    {
+      "text": "The kidney on the same side as the blockage is often missing (agenesis) or abnormal.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "It is characterized by the presence of a double uterus (didelphys, bicornuate, or septate uterus, complete or partial), unilateral cervico-vaginal obstruction (obstructed hemivagina, communicant, non-communicant, or unilateral cervical atresia) and ipsilateral renal anomalies (renal agenesis/anomaly and/or other urinary tract anomalies)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Girls with a known kidney anomaly should have an ultrasound to check for the syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We recommend that female babies with renal agenesis should be screened for HWWS syndrome with ultrasound."
+        }
+      ],
+      "organ": "Pelvis/Kidneys",
+      "test": "Ultrasound",
+      "who": "Girls with renal agenesis",
+      "start": "Pre-puberty",
+      "repeat": "At diagnosis of renal agenesis"
+    },
+    {
+      "text": "After surgery, long-term follow-up is needed to check for gynecological or renal issues.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Post-operative, long-term follow-up is required, evaluating both renal and gynecological issues."
+        }
+      ],
+      "organ": "Pelvis/Kidneys",
+      "test": "Clinical review and imaging",
+      "who": "Post-surgery patients",
+      "start": "Post-surgery",
+      "repeat": "Long-term"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "It is important to check the pelvis if a kidney is missing.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "It appears to be useful to perform a diagnostic pelvic imaging at the time of diagnosis of renal agenesis or to plan to perform it at the beginning of puberty, to prevent the need for urgent surgery."
+        }
+      ]
+    },
+    {
+      "text": "MRI is often used to provide details of other organs.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Imaging has a paramount importance in the diagnosis of HWWS∕OHVIRA, with magnetic resonance (MR) usually superseding the ultrasound (US) method, and providing other viscera details."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for other gynecologic or surgical conditions.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Presenting symptoms vary and are often mimicked other gynecologic or surgical conditions, making the diagnosis difficult and delayed."
+        }
+      ],
+      "name": "Other pelvic conditions"
+    },
+    {
+      "text": "In the past, some cases were misdiagnosed, leading to unnecessary surgery before the correct diagnosis was made.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Some patients were incidentally diagnosed while being managed for other problems, and it was not uncommon to have unnecessary surgery before the correct diagnosis was made."
+        }
+      ],
+      "name": "Misdiagnosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Hysteroscopic surgery is a minimally invasive way to cut the septum.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Hysteroscopic septum resection emerged as a minimally invasive option (78%, 95% CI 46-93, I 2 = 54%), with high success rate."
+        }
+      ],
+      "name": "Hysteroscopic septum resection",
+      "use": "Minimally invasive removal of the septum",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Hormone therapy has been used in some cases to manage symptoms without surgery.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Minimally invasive management approaches, such as hormone therapy without surgery or vaginoscopic incision, can be effective."
+        }
+      ],
+      "name": "Hormone therapy",
+      "use": "To manage symptoms without surgery",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Vaginoplasty is the main operation for this condition, and most people can be treated with a single stage. It is usually done by removing the wall between the two vaginal halves and draining any trapped blood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most patients with OHVIRA syndrome can be treated solely with single-stage vaginoplasty."
+        },
+        {
+          "src": "S3",
+          "quote": "Operative management included vaginal septectomy and drainage of the hematocolpos/hematometrocolpos."
+        },
+        {
+          "src": "S12",
+          "quote": "The mainstay of treatment was vaginal septum excision (91.8%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Vaginal stenosis is a postoperative possibility, and may be associated with vaginal adenosis."
+        },
+        {
+          "src": "S2",
+          "quote": "Six required a two-stage vaginoplasty because of incomplete previous resection (n = 1), infection or anatomic distortion (n = 4), or restenosis (n = 2)."
+        }
+      ],
+      "name": "Vaginoplasty",
+      "use": "to relieve the blocked half of the vagina and drain trapped blood",
+      "watch": "The vaginal opening can narrow again after surgery, and a second operation may be needed.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The way this condition is passed down in families is not known.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can cause anxiety about fertility and pregnancy. Counseling and support can help improve quality of life.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "Evidence-based counseling contributed to improvement of quality of life and reduction of pregnancy-related anxiety of the reported patient with OHVIRA syndrome."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should surgery be done before the first period?",
+      "a": {
+        "text": "Some experts suggest regular follow-up until the first period if the girl has no symptoms.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Pre-menarche OHVIRA patients, without symptoms, should undergo regular follow-up until the onset of menarche."
+          }
+        ]
+      },
+      "b": {
+        "text": "Others suggest early surgery before symptoms start to prevent complications that cause fertility and renal impairment.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Early diagnosis and presymptomatic elective surgery may prevent urogynecological complications that cause fertility and renal impairment."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the exact shape of my daughter's uterus and vagina?",
+        "Does she need an MRI to plan the surgery?",
+        "What are the risks of waiting for surgery until after her first period?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What type of surgery is best for her specific anatomy?",
+        "Will the surgery affect her ability to have children in the future?",
+        "What are the signs of infection we should watch for after the operation?"
+      ]
+    },
+    {
+      "when": "Long-term follow-up",
+      "qs": [
+        "How often will she need to see a gynecologist and a kidney specialist?",
+        "What are the signs of endometriosis we should look out for?",
+        "What should we expect if she wants to have a baby in the future?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact reason why the ducts develop abnormally is not fully explained.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "OHVIRA syndrome is a congenital anomaly of the genitourinary system, a result of the abnormal development of the Müllerian ducts around the eighth week of gestation, although the exact pathogenesis is not explained."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how common gynecological cancers are in women with this condition compared to the general population.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Finally, the currently available data do not allow any meaningful comparison of the incidence of gynecologic malignancies between patients with OHVIRA/HWWS and the general population."
+        }
+      ]
+    }
+  ]
+}

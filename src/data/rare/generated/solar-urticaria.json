@@ -1,0 +1,389 @@
+{
+  "orpha": "97230",
+  "slug": "solar-urticaria",
+  "name": "Solar urticaria",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:97230",
+      "url": "https://www.orpha.net/en/disease/detail/97230",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bilsland 1991: A comparison of cetirizine and terfenadine in the management of solar urticaria",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1684515/",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Gaebelein-Wissing 2020: Solar urticaria: Clinic, diagnostic, course and therapy management in 27 patients",
+      "url": "https://doi.org/10.1111/ddg.14309",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Hochstadter 2014: Solar urticaria in a 1-year-old infant: diagnosis and management",
+      "url": "https://doi.org/10.1136/bcr-2013-202333",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Bighetti 2026: Real-life experience from a tertiary phototherapy center on solar urticaria: clinical features, management, and long-term outcomes from a twenty-year cohort",
+      "url": "https://doi.org/10.23736/s2784-8671.26.08542-7",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "McSweeney 2022: Pathogenesis of solar urticaria: Classic perspectives and emerging concepts",
+      "url": "https://doi.org/10.1111/exd.14493",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Engler 2025: Efficacy of Therapies for Solar Urticaria: A Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.3390/jcm14165736",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Kothari 2026: Sunlight, mast cells, and photosensitivity: rethinking disease mechanisms in solar urticaria",
+      "url": "https://doi.org/10.1097/aci.0000000000001191",
+      "kind": "review"
+    },
+    "S21": {
+      "label": "Parkin 2026: Omalizumab Therapy Results in Defined Behavioural Changes and Improvements in Quality of Life in Solar Urticaria",
+      "url": "https://doi.org/10.1111/phpp.70088",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Solar urticaria is a rare skin condition where sunlight triggers itchy, raised welts and swelling. It can affect anyone at any age and is not inherited.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Age of onset: All ages. Inheritance: Not applicable."
+      },
+      {
+        "src": "S4",
+        "quote": "Solar urticaria is a type of inducible urticaria triggered by sun exposure resulting in hives on exposed skin as well as risk of developing systemic symptoms."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Solar urticaria is a rare photodermatosis classified as a subtype of inducible urticaria. It is characterized by the rapid onset of itchy redness and wheals within minutes of exposure to light, most commonly ultraviolet A or visible light.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Solar urticaria is a rare and debilitating photodermatosis classified as a subtype of inducible (physical) urticaria. It is characterized by the rapid onset of pruritic erythema and wheals within minutes of exposure to light."
+        },
+        {
+          "src": "S9",
+          "quote": "In affected individuals, symptoms are reproducibly triggered by specific wavelengths of radiation, most commonly within the ultraviolet A (UVA) and visible light (VL) spectra, as determined by phototesting."
+        }
+      ]
+    },
+    {
+      "text": "The condition is immunologically mediated, involving the activation of skin mast cells by specific wavelengths of solar radiation. The exact mechanisms are not fully understood, though a photoallergy model involving IgE-dependent mast cell activation is supported by historic experiments.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Solar urticaria is a rare, immunologically mediated photodermatosis in which activation of cutaneous mast cells is triggered by specific wavelengths of solar electromagnetic radiation."
+        },
+        {
+          "src": "S7",
+          "quote": "Disease mechanisms in solar urticaria remain incompletely elucidated and there have been few recent investigations of its pathobiology."
+        },
+        {
+          "src": "S7",
+          "quote": "Historic passive transfer experiments performed during the twentieth century provide support for a 'photoallergy' model of disease pathogenesis, wherein molecular alteration of a putative chromophore by solar electromagnetic radiation produces mast cell activation via an IgE-dependent mechanism."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed through phototesting, which identifies the specific wavelengths of light that trigger the reaction. In a cohort of 27 patients, the most common action spectra were UVA-1 (89%), UVA (70%), and UVB (44%).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In a longitudinal study, 27 patients with solar urticaria were examined over 13 years. With a characteristic anamnesis, the diagnosis was confirmed with phototesting (photoprovocation) from various radiation sources (UVB, UVB311nm, UVA, UVA-1, green light, red light) and a therapy step scheme was designed consisting of light protection, antihistamines, rush hardening with UVA-1, and administration of omalizumab."
+        },
+        {
+          "src": "S3",
+          "quote": "Action spectrum: UVB 44 %, UVA 70 %, UVA-1 89 %, green light 37 % and red light 22 %."
+        }
+      ]
+    },
+    {
+      "text": "Management typically follows a stepwise approach. First-line treatment involves high-dose H1 antihistamines. For patients who do not respond, phototherapy or omalizumab may be used.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "A stepwise approach is suggested: high-dose H 1 antihistamines as first-line therapy, phototherapy as an alternative option in patients with access to treatment centers, and omalizumab for those with insufficient response."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence in the UK",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, United Kingdom: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "All ages"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Not applicable"
+    },
+    {
+      "text": "Most common trigger",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In affected individuals, symptoms are reproducibly triggered by specific wavelengths of radiation, most commonly within the ultraviolet A (UVA) and visible light (VL) spectra, as determined by phototesting."
+        }
+      ],
+      "value": "UVA and visible light"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Sunlight hits the skin.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Solar urticaria is a rare, immunologically mediated photodermatosis in which activation of cutaneous mast cells is triggered by specific wavelengths of solar electromagnetic radiation."
+        }
+      ]
+    },
+    {
+      "text": "Specific wavelengths of light trigger the activation of mast cells in the skin.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "activation of cutaneous mast cells is triggered by specific wavelengths of solar electromagnetic radiation"
+        }
+      ]
+    },
+    {
+      "text": "This leads to the rapid development of itch, redness, and wheals.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "This manifests clinically as the rapid development of cutaneous itch, erythema and wheal formation after several minutes of sun exposure."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Solar urticaria can occur at any age, including in infants.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S4",
+          "quote": "We present a case of visible light induced urticaria in a 12-month-old girl that demonstrates the need for accurate diagnosis and appropriate management."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Itchy, red welts (hives) and swelling (angioedema) appear on exposed areas.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Urticaria: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Angioedema: Very frequent (99-80%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Solar urticaria is a type of inducible urticaria triggered by sun exposure resulting in hives on exposed skin as well as risk of developing systemic symptoms."
+        },
+        {
+          "src": "S7",
+          "quote": "This manifests clinically as the rapid development of cutaneous itch, erythema and wheal formation after several minutes of sun exposure."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is confirmed by phototesting, which involves exposing the skin to different wavelengths of light to see which ones trigger a reaction.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the diagnosis was confirmed with phototesting (photoprovocation) from various radiation sources (UVB, UVB311nm, UVA, UVA-1, green light, red light)"
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Omalizumab is an anti-IgE antibody used for patients who do not respond to other treatments. It is highly effective but is currently used off-label for this condition.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Omalizumab, evaluated in nine studies (76 patients), demonstrated the highest efficacy, with 93.2% (95% CI, 73.8-98.5%) achieving response and 68.4% (95% CI, 48.5-83.2%) complete remission."
+        },
+        {
+          "src": "S3",
+          "quote": "Omalizumab as the last therapy option is effective, but currently only possible in off-label use."
+        }
+      ],
+      "name": "Omalizumab",
+      "use": "For patients who do not respond to other treatments",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Antihistamines have a pooled response rate of 83.0% and a complete response rate of 7.7% across 21 studies of 376 patients. In a small study of six patients, cetirizine and terfenadine were equally effective in raising the threshold of sensitivity in four patients, while two patients failed to respond to either therapy.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Antihistamines were evaluated in 21 studies (376 patients), with a pooled response rate (partial or complete) of 83.0% (95% CI, 70.4-91.1%) and a complete response rate of 7.7% (95% CI, 1.7-28.3%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Six patients with idiopathic solar urticaria were entered into a double-blind, phototest study to compare cetirizine and terfenadine. Using the minimal urticarial dose as a phototest end-point, both drugs were equally effective in raising the threshold of sensitivity in 4 patients. Two patients failed to respond to either therapy, which is in keeping with the known variable response to histamine blockade in solar urticaria."
+        }
+      ],
+      "name": "Antihistamines",
+      "use": "Treatment for solar urticaria",
+      "watch": "Variable response to histamine blockade; complete response is rare",
+      "standing": "In use"
+    },
+    {
+      "text": "Sun protection is part of the therapy step scheme for solar urticaria, but sunscreens are of limited effectiveness in protecting against the ultraviolet A and visible light spectra.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "a therapy step scheme was designed consisting of light protection, antihistamines, rush hardening with UVA-1, and administration of omalizumab."
+        },
+        {
+          "src": "S9",
+          "quote": "Due to the limited effectiveness of sunscreens in protecting against UVA and VL, management of solar urticaria includes non-sedating H 1 antihistamines as first-line treatment"
+        }
+      ],
+      "name": "Sun protection",
+      "use": "Part of the therapy step scheme for solar urticaria",
+      "watch": "Sunscreens have limited effectiveness against ultraviolet A and visible light",
+      "standing": "In use"
+    },
+    {
+      "text": "Light treatment is a safe and very effective first choice for solar urticaria. It uses either narrowband UVB or a quick UVA hardening method. In 11 studies of 145 patients, 89.8% of people responded, and 39.8% had a complete response. In one group of 20 patients, the quick UVA-1 hardening method adequately protected 17.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Phototherapy was assessed in 11 studies (145 patients), showing a similar overall response (89.8%; 95% CI, 77.9-95.3%) but a higher complete response rate (39.8%; 95% CI, 18.3-66.1%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Tolerance-induction phototherapy with UVA or NB-UVB is a safe and highly effective first-line treatment for solar urticaria, providing durable phototolerance and long-term remission in most patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Rush hardening with subsequent maintenance therapy was performed on 20 patients, 17 of whom were hereby adequately protected."
+        }
+      ],
+      "name": "Phototherapy",
+      "use": "First-line treatment for solar urticaria",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Solar urticaria is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can have a significant impact on quality of life, requiring behavioural adaptations such as spending less time outdoors in sunny conditions.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Solar urticaria is a rare photodermatosis in which exquisite photosensitivity can require extreme behavioural adaptations, resulting in a substantial impact on quality of life (QoL)."
+        },
+        {
+          "src": "S21",
+          "quote": "Prior to omalizumab, patients spent less time outdoors in sunny vs. non-sunny conditions in spring (mean 10 vs. 29 min/day, p"
+        }
+      ],
+      "title": "Quality of life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific wavelengths of light trigger my condition?",
+        "How will phototesting be performed?",
+        "What are the signs of a severe reaction?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Which antihistamines are most likely to work for me?",
+        "Is phototherapy a suitable option for my case?",
+        "What are the risks and benefits of omalizumab?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "What type of sun protection is most effective for my action spectrum?",
+        "How can I manage my condition at work or school?",
+        "What should I do if I have a severe reaction?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanisms that link sunlight exposure to mast cell activation are not fully understood.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Although mast cell degranulation is the key causal event in solar urticaria, upstream mechanisms linking sunlight exposure to mast cell activation remain unclear."
+        }
+      ]
+    }
+  ]
+}

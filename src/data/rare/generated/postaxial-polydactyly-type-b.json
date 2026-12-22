@@ -1,0 +1,577 @@
+{
+  "orpha": "93335",
+  "slug": "postaxial-polydactyly-type-b",
+  "name": "Postaxial polydactyly type B",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:93335",
+      "url": "https://www.orpha.net/en/disease/detail/93335",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ismiarto 2024: Surgical management of bilateral preaxial and postaxial polydactyly with syndactyly: A case report",
+      "url": "https://doi.org/10.1016/j.ijscr.2024.110064",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Rathjen 2017: Management of Postaxial Polydactyly in the Neonatal Unit",
+      "url": "https://doi.org/10.7556/jaoa.2017.138",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Dwivedi 2013: Management of postaxial polydactyly by \"Ksharsutra\": A minimally invasive Ayurvedic parasurgical procedure",
+      "url": "https://doi.org/10.4103/0975-9476.113876",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Mosa 2024: Comparison of Surgical Wait Times and Procedure Length in the Management of Postaxial Polydactyly Using Local or General Anesthesia",
+      "url": "https://doi.org/10.1177/22925503221134813",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Aljefri 2026: Bilateral Postaxial Polydactyly of the Feet in an Adult: Surgical Management and Outcomes",
+      "url": "https://doi.org/10.7759/cureus.101428",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Yared 2024: Postaxial polydactyly: A case report highlighting genetic context, epidemiological trends, and management options",
+      "url": "https://doi.org/10.1177/2050313x241282215",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Gauta 2026: Postaxial Polydactyly Type B in Infants: A Narrative Review of Outcomes and Family-Centered Care",
+      "url": "https://doi.org/10.7759/cureus.117353",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Ahmad 2023: Genetic overview of postaxial polydactyly: Updated classification",
+      "url": "https://doi.org/10.1111/cge.14224",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Chopan 2020: To Tie or Not to Tie: A Systematic Review of Postaxial Polydactyly and Outcomes of Suture Ligation Versus Surgical Excision",
+      "url": "https://doi.org/10.1177/1558944718810885",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Chen 2021: Rapid diagnosis of trisomy 13 of maternal origin by quantitative fluorescent polymerase chain reaction analysis in a pregnancy with fetal holoprosencephaly, premaxillary agenesis, postaxial polydactyly of left hand and overriding aorta",
+      "url": "https://doi.org/10.1016/j.tjog.2021.07.020",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Postaxial polydactyly type B is a birth condition where a small, soft-tissue extra digit grows on the fifth digit side. It is inherited in an autosomal dominant pattern and can be present before birth.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Postaxial type B polydactyly is the presence of a supernumerary digit attached by soft tissue in a pedunculated fashion to the fifth digit."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Antenatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Postaxial polydactyly type B is a birth defect where a soft-tissue digit is attached to the fifth digit. Postaxial polydactyly is the most common form of polydactyly, making up about 80% of reported cases. The condition can happen on its own or as part of a syndrome. The severity and how it looks vary widely among people who have it.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Postaxial type B polydactyly is the presence of a supernumerary digit attached by soft tissue in a pedunculated fashion to the fifth digit."
+        },
+        {
+          "src": "S2",
+          "quote": "Postaxial polydactyly is where the extra digit grows lateral to the fifth digit. It is the most prevalent polydactyly type, constituting around 80 % of reported instances."
+        },
+        {
+          "src": "S2",
+          "quote": "Polydactyly can occur as an isolated deformity or as part of a syndrome, and the severity and appearance vary widely among affected individuals."
+        }
+      ]
+    },
+    {
+      "text": "The condition is usually inherited in an autosomal dominant manner, though it can also manifest sporadically. Mutations in several genes, including GLI3, GLI1, and FAM92A, have been associated with non-syndromic postaxial polydactyly. The exact underlying cause and disease mechanisms are still being explored, suggesting a multi-factorial origin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Polydactyly is usually inherited in an autosomal dominant manner but can also manifest sporadically without family occurrences."
+        },
+        {
+          "src": "S9",
+          "quote": "So far, 11 loci (PAPA1-PAPA11) and seven human genes have been reported to cause non-syndromic postaxial polydactyly in humans, including the ZNF141, GLI3, IQCE, GLI1, FAM92A1, KIAA0825, and DACH1."
+        },
+        {
+          "src": "S9",
+          "quote": "Although mutations in several genes have been associated with polydactyly; however, the exact underlying cause, pathways, and disease mechanisms are still unexplored, thus making it of multi-factorial origin."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is typically made through physical examination and plain radiography. Radiographs are essential for pre-operative planning to determine if the extra digit contains bone, which influences the choice of treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Polydactyly and syndactyly are diagnosed by physical examination and plain radiography."
+        },
+        {
+          "src": "S2",
+          "quote": "Suture ligation is conducted when the extra digit doesn't contain bones. Therefore, obtaining a plain radiograph is necessary in pre-operative planning."
+        }
+      ]
+    },
+    {
+      "text": "Doctors can treat the extra digit by tying it off with a suture or cutting it out. Tying it off is used when the extra digit has no bone in it. Cutting it out might lead to fewer problems. Most experts think the best time for surgery is between 12 and 18 months old. This is because the risk from anaesthesia is lower at that age.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Suture ligation is conducted when the extra digit doesn't contain bones."
+        },
+        {
+          "src": "S3",
+          "quote": "Although suture ligation has been common practice, surgical excision is an acceptable option that can be performed in the neonatal unit and may result in fewer complications than suture ligation."
+        },
+        {
+          "src": "S2",
+          "quote": "Most experts agree that 12 to 18 months of age is optimal for surgery, considering the lower anesthetic risk."
+        }
+      ]
+    },
+    {
+      "text": "After the operation, problems can include scarring, stiffness, looseness, and late changes in shape. These may need more surgery to restore full use and improve how the hand looks. Regular long-term follow-up is important to deal with any new problems quickly. The outlook is usually good if the extra finger is the only issue, though problems are not unheard of.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Prognosis after removal of extra digit is good if it occurs in isolation though not devoid of complications like scar formation, stiffness, instability, and late deformity which may need additional reconstructive surgery to recover full function and improve the hand's appearance."
+        },
+        {
+          "src": "S2",
+          "quote": "Regular long-term follow-up is crucial to address any developing issues promptly."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common type of polydactyly",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Postaxial polydactyly is where the extra digit grows lateral to the fifth digit. It is the most prevalent polydactyly type, constituting around 80 % of reported instances."
+        }
+      ],
+      "value": "80%"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal."
+        }
+      ],
+      "value": "Antenatal"
+    },
+    {
+      "text": "Prevalence in Mexico",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Mexico: 1-5 / 10 000. Prevalence at birth, Mexico: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 / 10 000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Genetic changes in genes such as GLI3 or GLI1 are linked to non-syndromic postaxial polydactyly. During early development, polydactyly happens because of problems in the SHH signaling pathway. This pathway controls the front-to-back axis of limb growth.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "So far, 11 loci (PAPA1-PAPA11) and seven human genes have been reported to cause non-syndromic postaxial polydactyly in humans, including the ZNF141, GLI3, IQCE, GLI1, FAM92A1, KIAA0825, and DACH1."
+        },
+        {
+          "src": "S6",
+          "quote": "Embryologically, polydactyly arises from disruptions in the SHH signaling pathway, which regulates the anterior-posterior axis of limb development."
+        }
+      ]
+    },
+    {
+      "text": "This disruption leads to the formation of an extra digit in the postaxial (fibular) regions.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Misregulation of this pathway can lead to the formation of extra digits in the postaxial (fibular) regions."
+        }
+      ]
+    },
+    {
+      "text": "The extra digit is typically small and attached by a soft-tissue pedicle, though it may occasionally contain rudimentary bone.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Postaxial type B polydactyly is the presence of a supernumerary digit attached by soft tissue in a pedunculated fashion to the fifth digit."
+        },
+        {
+          "src": "S7",
+          "quote": "Radiographic and physical examination revealed vestigial sixth digits with rudimentary phalanges, influencing the surgical approach."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be identified through physical examination and radiography.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Polydactyly and syndactyly are diagnosed by physical examination and plain radiography."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Antenatal: The condition is present before birth and can sometimes be detected on prenatal ultrasound.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal."
+        },
+        {
+          "src": "S13",
+          "quote": "Prenatal ultrasound at 23 weeks of gestation revealed holoprosencephaly, premaxillary agenesis, postaxial polydactyly of the left hand and overriding aorta."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Newborn: The extra digit is visible at birth and can be treated with suture ligation or surgical excision in the neonatal unit.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In the present case, a newborn with bilateral postaxial type B polydactyly underwent suture ligation to remove the supernumerary digit, but multiple ligation attempts were required."
+        },
+        {
+          "src": "S3",
+          "quote": "surgical excision is an acceptable option that can be performed in the neonatal unit and may result in fewer complications than suture ligation."
+        }
+      ],
+      "age": "Newborn",
+      "title": "At birth"
+    },
+    {
+      "text": "Toddlerhood (12-18 months): Many experts consider this age optimal for surgery, considering the lower anesthetic risk.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most experts agree that 12 to 18 months of age is optimal for surgery, considering the lower anesthetic risk."
+        }
+      ],
+      "age": "Toddlerhood (12-18 months)",
+      "title": "Toddlerhood"
+    },
+    {
+      "text": "In some cases, the condition may remain asymptomatic until adulthood, when it can cause discomfort or functional limitations due to footwear pressure or altered biomechanics.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "even long-standing, asymptomatic anomalies can become symptomatic in adulthood due to footwear pressure or altered biomechanics."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The extra digit is typically found on the little finger side (ulnar side) of the hand. It can be small and soft-tissue only.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Postaxial polydactyly is where the extra digit grows lateral to the fifth digit."
+        },
+        {
+          "src": "S3",
+          "quote": "Postaxial type B polydactyly is the presence of a supernumerary digit attached by soft tissue in a pedunculated fashion to the fifth digit."
+        }
+      ],
+      "part": "Hands",
+      "name": "Hands"
+    },
+    {
+      "text": "The extra digit can also occur on the little toe side (lateral side) of the foot. Bilateral postaxial polydactyly of the feet is a rare congenital anomaly.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Bilateral postaxial polydactyly of the feet is a rare congenital anomaly characterized by the presence of extra digits on the lateral aspect of both feet."
+        }
+      ],
+      "part": "Feet",
+      "name": "Feet"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Physical examination and plain radiography are the primary methods for diagnosing postaxial polydactyly. Radiographs help determine if the extra digit contains bone, which is crucial for planning the appropriate treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Polydactyly and syndactyly are diagnosed by physical examination and plain radiography."
+        },
+        {
+          "src": "S2",
+          "quote": "Suture ligation is conducted when the extra digit doesn't contain bones. Therefore, obtaining a plain radiograph is necessary in pre-operative planning."
+        }
+      ]
+    },
+    {
+      "text": "Genetic counseling is important in cases of consanguinity and is part of the multidisciplinary strategy for managing polydactyly.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "This report underscores the importance of genetic counseling in cases of consanguinity and illustrates the multidisciplinary strategy necessary for managing polydactyly, from surgical considerations to genetic evaluation."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition involves an extra digit on the thumb side (medial to the hallux). It is less common than postaxial polydactyly, accounting for about 15% of cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Preaxial polydactyly refers to the condition where the extra digit is positioned medially to the hallux. It is less prevalent, accounting for about 15 % of cases."
+        }
+      ],
+      "name": "Preaxial polydactyly"
+    },
+    {
+      "text": "This condition involves the fusion or webbing of two or more digits. It can occur concurrently with polydactyly, as seen in some complex cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Syndactyly is a congenital disorder characterized by the fusion or webbing of two or more fingers or toes."
+        }
+      ],
+      "name": "Syndactyly"
+    },
+    {
+      "text": "Polydactyly can be a feature of syndromes such as Ellis-van Creveld, Bardet-Biedl, or Meckel-Gruber syndrome, which include additional systemic anomalies.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Polydactyly may occur in isolation or as part of syndromes such as Ellis-van Creveld syndrome, Bardet-Biedl syndrome, or Meckel-Gruber syndrome, where additional systemic anomalies such as cardiac, renal, or neurological defects may be present."
+        }
+      ],
+      "name": "Syndromic polydactyly"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Suture ligation is used when the extra digit does not contain bone. It may require multiple attempts.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Suture ligation is conducted when the extra digit doesn't contain bones."
+        },
+        {
+          "src": "S3",
+          "quote": "In the present case, a newborn with bilateral postaxial type B polydactyly underwent suture ligation to remove the supernumerary digit, but multiple ligation attempts were required."
+        }
+      ],
+      "name": "Suture ligation",
+      "use": "Removal of extra digit without bone",
+      "watch": "May require multiple attempts",
+      "standing": "In use"
+    },
+    {
+      "text": "Cutting out the extra finger is a reasonable choice. It can be done in the newborn unit, or later under a general anaesthetic. It may cause fewer problems than tying off the blood supply with a thread.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "surgical excision is an acceptable option that can be performed in the neonatal unit and may result in fewer complications than suture ligation."
+        },
+        {
+          "src": "S5",
+          "quote": "Surgical removal of the extra digit in ulnar polydactyly can be performed under local anesthetic shortly after birth, or under general anesthetic (GA) at around six to twelve months of age."
+        }
+      ],
+      "name": "Surgical excision",
+      "use": "Removal of extra digit with or without bone",
+      "watch": "Requires anesthesia and surgical expertise",
+      "standing": "In use"
+    },
+    {
+      "text": "Ksharsutra is a minimally invasive Ayurvedic parasurgical procedure that uses a medicated thread to remove the extra digit. It has shown excellent results in some cases, with the digit sloughing out within 9 days and minimal scar formation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "I have used \"Ksharsutra,\" an Ayurvedic-medicated thread coated with herbal alkaline drugs having simultaneous cutting and healing property, to remove extra finger in a child, whose parents were not willing to undergo surgery and asked for alternative treatment."
+        },
+        {
+          "src": "S4",
+          "quote": "The extra finger started necrosing within 24 hours and sloughed out in just 9 days with minimal scar formation."
+        }
+      ],
+      "name": "Ksharsutra",
+      "use": "Alternative to surgical removal",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Polydactyly is usually inherited in an autosomal dominant manner, meaning one copy of the altered gene is enough to cause the condition. However, it can also manifest sporadically without family occurrences.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Polydactyly is usually inherited in an autosomal dominant manner but can also manifest sporadically without family occurrences."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    },
+    {
+      "text": "Genetic counseling is important in cases of consanguinity and is part of the multidisciplinary strategy for managing polydactyly.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "This report underscores the importance of genetic counseling in cases of consanguinity and illustrates the multidisciplinary strategy necessary for managing polydactyly, from surgical considerations to genetic evaluation."
+        }
+      ],
+      "q": "Should we have genetic counseling?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with postaxial polydactyly may experience psychological issues or discomfort when walking, which can affect their social interactions and self-esteem. Treatment can help improve cosmetic appearance and reduce these concerns.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinically, the patients may report discomfort when walking, trouble putting on shoes, psychological problems, and bad cosmetics."
+        },
+        {
+          "src": "S5",
+          "quote": "The shorter wait times achieved in our study provide the opportunity for earlier intervention which may reduce parental anxiety and the negative consequences associated with perceived or actual stigma."
+        }
+      ],
+      "title": "School and social life"
+    },
+    {
+      "text": "In adulthood, the condition may cause symptoms due to pressure from shoes or changes in how the foot moves. Cutting out the extra digit can give excellent results for both function and appearance. It usually causes very few health problems.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "even long-standing, asymptomatic anomalies can become symptomatic in adulthood due to footwear pressure or altered biomechanics."
+        },
+        {
+          "src": "S6",
+          "quote": "Surgical excision can offer excellent functional and cosmetic outcomes with minimal morbidity."
+        }
+      ],
+      "title": "Work and daily activities"
+    },
+    {
+      "text": "Studies of carers support talking about when to treat, worries about anaesthesia, and satisfaction with the appearance. However, they do not prove that cutting out the extra finger prevents childhood bullying, anxiety, or depression. A visible leftover, carer dissatisfaction, and child distress should be checked separately.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Caregiver studies support discussing treatment timing, anesthesia concerns, and satisfaction with appearance; they do not establish that excision prevents childhood bullying, anxiety, or depression."
+        },
+        {
+          "src": "S8",
+          "quote": "A visible remnant, caregiver dissatisfaction, and child distress should therefore be assessed separately."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is suture ligation or surgical excision the better treatment?",
+      "a": {
+        "text": "Some practitioners advocate for primary surgical excision due to concerns about complications associated with suture ligation.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "However, growing concern about the complications associated with suture ligation has led some practitioners to advocate for primary surgical excision instead."
+          }
+        ]
+      },
+      "b": {
+        "text": "Cutting out the extra finger is a reasonable choice. It can be done in the newborn unit. It may cause fewer problems than tying off the blood supply with a thread.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "surgical excision is an acceptable option that can be performed in the neonatal unit and may result in fewer complications than suture ligation."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Before treatment",
+      "qs": [
+        "What are the risks and benefits of suture ligation versus surgical excision for our child?",
+        "At what age is the best time to have the surgery, and why?",
+        "What type of anesthesia will be used, and what are the risks associated with it?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "What signs of complications should we watch for after the procedure?",
+        "How long will the recovery period be, and what activities should we avoid?",
+        "When should we schedule follow-up appointments to monitor the healing process?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What are the chances of the condition recurring or affecting other parts of the body?",
+        "How can we support our child's emotional well-being and self-esteem related to the condition?",
+        "Are there any long-term effects on our child's hand or foot function that we should be aware of?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact underlying cause, pathways, and disease mechanisms of postaxial polydactyly are still unexplored, making it of multi-factorial origin.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Although mutations in several genes have been associated with polydactyly; however, the exact underlying cause, pathways, and disease mechanisms are still unexplored, thus making it of multi-factorial origin."
+        }
+      ]
+    },
+    {
+      "text": "There is little research comparing tying off the blood supply with a thread and cutting out the extra finger for ulnar polydactyly. More studies are needed to find the best treatment.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "There is a paucity of literature limiting the comparison of suture ligation and surgical excision for ulnar polydactyly. Further studies are required to determine the optimal treatment."
+        }
+      ]
+    }
+  ]
+}

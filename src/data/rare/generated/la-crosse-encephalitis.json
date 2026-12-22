@@ -1,0 +1,342 @@
+{
+  "orpha": "83483",
+  "slug": "la-crosse-encephalitis",
+  "name": "La Crosse encephalitis",
+  "synonyms": [
+    "Californian encephalitis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:83483",
+      "url": "https://www.orpha.net/en/disease/detail/83483",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Singh 2026: Neuropsychological and Functional Outcome after La Crosse Encephalitis in Marine Recruit: A Case Report and Literature Review",
+      "url": "https://doi.org/10.1093/milmed/usaf463",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Ouellette 2024: La Crosse virus encephalitis in children",
+      "url": "https://doi.org/10.1097/qco.0000000000001042",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Erwin 2002: La Crosse encephalitis in Eastern Tennessee: clinical, environmental, and entomological characteristics from a blinded cohort study",
+      "url": "https://doi.org/10.1093/aje/155.11.1060",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "McJunkin 2011: Safety and pharmacokinetics of ribavirin for the treatment of la crosse encephalitis",
+      "url": "https://doi.org/10.1097/inf.0b013e31821c922c",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "La Crosse encephalitis is a brain infection caused by a virus spread by arthropods. It mainly affects children, causing headaches, seizures, and confusion.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "La Crosse virus encephalitis (LACV-E) is among the most common neuroinvasive arthropod-borne viral infections of childhood in North America."
+      },
+      {
+        "src": "S3",
+        "quote": "Infection results frequently in neurologic symptomatology including headaches, seizures, and altered mentation, often necessitating hospitalization and significant diagnostic evaluation."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "La Crosse virus encephalitis is a serious infection of the brain and nervous system. It is one of the most common arthropod-borne viral infections that cause brain disease in children in North America, though symptomatic adult infections remain uncommon.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "La Crosse virus encephalitis (LACV-E) is among the most common neuroinvasive arthropod-borne viral infections of childhood in North America."
+        },
+        {
+          "src": "S3",
+          "quote": "Children are uniquely predisposed to symptomatic disease, whereas symptomatic adult infections remain uncommon."
+        }
+      ]
+    },
+    {
+      "text": "The infection is spread by mosquitoes. A study in Tennessee found that living near tree holes and having a high number of a specific mosquito species, Aedes albopictus, around the home were linked to a higher risk of infection.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Factors significantly associated with La Crosse infection included average number of hours per day spent outdoors (5.9 for La Crosse virus cases vs. 4.0 for noncases, p = 0.049); living in a residence with one or more tree holes within 100 m (relative risk = 3.96 vs. no tree holes within 100 m, p = 0.028); and total burden of Aedes albopictus (number of female and male larvae and adults collected at a site), which was more than three times greater around the residences of La Crosse virus cases versus noncases (p = 0.013)."
+        }
+      ]
+    },
+    {
+      "text": "When a child is infected, they often present with seizures and changes in their mental state, such as confusion or lethargy. These symptoms at the start of the illness are strong predictors of how severe the disease will be.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Common clinical manifestations at presentation, specifically seizure activity and altered mental status, are independent predictors of disease severity."
+        }
+      ]
+    },
+    {
+      "text": "A study of the antiviral drug ribavirin found that moderate doses did not reach high enough levels in the brain to be effective, and higher doses caused side effects, so the trial was stopped.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In a group of 15 children treated in phase I and phase IIA, RBV appeared safe at moderate dose, but based on steady-state RBV levels of 9.3 μM, estimated cerebrospinal fluid levels were less than 20% of the EC50 of RBV for LACVE."
+        },
+        {
+          "src": "S5",
+          "quote": "At the escalated dose used in phase IIB, adverse events occurred, likely related to RBV, and therefore the trial was discontinued."
+        },
+        {
+          "src": "S5",
+          "quote": "Although the results do not support the use of RBV for LACVE, this nevertheless is the largest study of antiviral treatment for LACVE to date and the largest pharmacokinetic analysis of IV RBV in children for any indication."
+        }
+      ]
+    },
+    {
+      "text": "Some children may have lasting problems with thinking and movement. A young adult with severe illness showed significant long-term recovery in thinking and daily tasks.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This case highlights the potential for significant long-term functional and cognitive recovery following severe La Crosse encephalitis with global impairment acutely."
+        },
+        {
+          "src": "S3",
+          "quote": "long-term neurologic sequelae from acute infection is persistent and likely under-recognized among children with LACV-E."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common in children",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Children are uniquely predisposed to symptomatic disease, whereas symptomatic adult infections remain uncommon."
+        }
+      ],
+      "value": "Childhood"
+    },
+    {
+      "text": "Spread by mosquitoes",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Evidence is accumulating that the newly introduced mosquito species Ae. albopictus may be involved in the emergence of La Crosse virus infection in eastern Tennessee."
+        }
+      ],
+      "value": "Mosquito-borne"
+    },
+    {
+      "text": "Long-term effects",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "long-term neurologic sequelae from acute infection is persistent and likely under-recognized among children with LACV-E."
+        }
+      ],
+      "value": "Possible"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The virus can invade the brain and nervous system.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "La Crosse virus encephalitis (LACV-E) is among the most common neuroinvasive arthropod-borne viral infections of childhood in North America."
+        }
+      ]
+    },
+    {
+      "text": "The brain becomes inflamed, causing symptoms like headache and seizures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Infection results frequently in neurologic symptomatology including headaches, seizures, and altered mentation, often necessitating hospitalization and significant diagnostic evaluation."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Children are most likely to get seriously ill from the virus.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Children are uniquely predisposed to symptomatic disease, whereas symptomatic adult infections remain uncommon."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Most at risk"
+    },
+    {
+      "text": "Adults can get the virus, but they are less likely to have serious symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Children are uniquely predisposed to symptomatic disease, whereas symptomatic adult infections remain uncommon."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Less common"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain and nervous system are the main parts of the body affected, leading to seizures and confusion.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Infection results frequently in neurologic symptomatology including headaches, seizures, and altered mentation, often necessitating hospitalization and significant diagnostic evaluation."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Neurological"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors look for symptoms like seizures and confusion, and use tests to confirm the virus is in the body.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Infection results frequently in neurologic symptomatology including headaches, seizures, and altered mentation, often necessitating hospitalization and significant diagnostic evaluation."
+        }
+      ]
+    },
+    {
+      "text": "A diagnosis can be confirmed by checking for a fourfold increase in antibody levels in blood samples taken at the start of the illness and again later on.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Sixteen of the 40 children included in the final analysis were confirmed to have La Crosse infection by a fourfold increase in antibody titers between collection of acute- and convalescent-phase sera."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Ribavirin is an antiviral medicine that was tested to see if it could treat La Crosse encephalitis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This report summarizes 3 phases of clinical studies of children treated with intravenous (IV) ribavirin (RBV), each one exploring a different phase (I, IIA, IIB) of clinical trial development."
+        },
+        {
+          "src": "S5",
+          "quote": "In a group of 15 children treated in phase I and phase IIA, RBV appeared safe at moderate dose, but based on steady-state RBV levels of 9.3 μM, estimated cerebrospinal fluid levels were less than 20% of the EC50 of RBV for LACVE."
+        },
+        {
+          "src": "S5",
+          "quote": "At the escalated dose used in phase IIB, adverse events occurred, likely related to RBV, and therefore the trial was discontinued."
+        }
+      ],
+      "name": "Ribavirin",
+      "use": "To treat the virus",
+      "watch": "It did not reach high enough levels in the brain to be effective, and higher doses caused side effects.",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Neurorehabilitation is used to help people recover after the acute illness.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "After improvements in alertness and command following, he was transferred from acute care to an inpatient neurorehabilitation unit."
+        }
+      ],
+      "name": "Neurorehabilitation",
+      "use": "To help with recovery",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "La Crosse encephalitis is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this genetic?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People who have had the infection may need ongoing support with their thinking, and regular check-ups to see how they are doing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Importantly, an emphasis on long term neurobehavioral follow up is necessary to better identify and provide support of affected individuals."
+        }
+      ],
+      "title": "Long-term support"
+    },
+    {
+      "text": "Some people may have lasting effects on how quickly they can do things and their motor dexterity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Persistent deficits in processing speed and motor dexterity remained."
+        }
+      ],
+      "title": "Recovery"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "How long will my child need to be in hospital?",
+        "What are the signs of a more serious illness?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What kind of support will we need at home?",
+        "How can we protect my child from mosquito bites?",
+        "What should we do if my child has a seizure?"
+      ]
+    },
+    {
+      "when": "After recovery",
+      "qs": [
+        "How often will my child need follow-up appointments?",
+        "What kind of therapy will help with recovery?",
+        "When can my child go back to school?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known how the body's immune system responds to the virus, or what the best treatments are.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Future research in identifying host immune responses to LACV infection, as well as therapeutic options, are needed."
+        }
+      ]
+    },
+    {
+      "text": "The long-term effects on adults are not well understood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "While pediatric outcomes have been studied, long-term neuropsychological and functional outcomes in adults remain undocumented."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "orpha": "300319",
+  "slug": "charcot-marie-tooth-disease-type-2p",
+  "name": "Charcot-Marie-Tooth disease type 2P",
+  "synonyms": [
+    "CMT2P"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:300319",
+      "url": "https://www.orpha.net/en/disease/detail/300319",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Pareyson 2009: Diagnosis, natural history, and management of Charcot-Marie-Tooth disease",
+      "url": "https://doi.org/10.1016/s1474-4422(09)70110-3",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Laurá 2018: Prevalence and orthopedic management of foot and ankle deformities in Charcot-Marie-Tooth disease",
+      "url": "https://doi.org/10.1002/mus.25724",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Hoyle 2015: The genetics of Charcot-Marie-Tooth disease: current trends and future implications for diagnosis and management",
+      "url": "https://doi.org/10.2147/tacg.s69969",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Chetlin 2004: Resistance training effectiveness in patients with Charcot-Marie-Tooth disease: recommendations for exercise prescription",
+      "url": "https://doi.org/10.1016/j.apmr.2003.12.025",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Corrado 2016: Rehabilitation Management of the Charcot-Marie-Tooth Syndrome: A Systematic Review of the Literature",
+      "url": "https://doi.org/10.1097/md.0000000000003278",
+      "kind": "guideline"
+    }
+  },
+  "tldr": {
+    "text": "Charcot-Marie-Tooth disease type 2P is a rare inherited nerve condition caused by changes in the LRSAM1 gene. It causes slowly progressive weakness and sensory loss in the limbs, usually starting in adolescence or adulthood.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "charcot-marie-tooth disease type 2p. orpha:300319. also called: cmt2p. genes: lrsam1. age of onset: adolescent, adult. inheritance: autosomal dominant, autosomal recessive. how common: cases/families, worldwide: &lt;1 / 1 000 000."
+      },
+      {
+        "src": "S4",
+        "quote": "Clinically, it is characterized by slowly progressive distal wasting, weakness, and sensory loss affecting the lower and upper limbs."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "CMT2P is a very rare axonal form of Charcot-Marie-Tooth disease. It is caused by mutations in the LRSAM1 gene and can be inherited in either an autosomal dominant or autosomal recessive pattern. The condition is extremely rare, with fewer than one case per million people worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "charcot-marie-tooth disease type 2p. orpha:300319. also called: cmt2p. genes: lrsam1. age of onset: adolescent, adult. inheritance: autosomal dominant, autosomal recessive. how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S8",
+          "quote": "The CMT2 (divided from 2A to 2P), on the other hand, is associated with an autosomal pattern, and features axonal degeneration"
+        }
+      ]
+    },
+    {
+      "text": "The disease typically begins in adolescence or adulthood. It is characterised by slowly progressive weakness and wasting of the muscles at the ends of the limbs, along with sensory loss. Early symptoms can include tripping or ankle twisting.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "age of onset: adolescent, adult."
+        },
+        {
+          "src": "S4",
+          "quote": "Clinically, it is characterized by slowly progressive distal wasting, weakness, and sensory loss affecting the lower and upper limbs."
+        },
+        {
+          "src": "S8",
+          "quote": "the first symptoms are: tripping on the forefoot, ankle twisting, clumsiness when walking, calves cramps"
+        }
+      ]
+    },
+    {
+      "text": "There is currently no specific drug therapy that cures or stops the progression of CMT2P. Management is supportive and focuses on maintaining mobility and independence. This includes physiotherapy, resistance training, and the use of orthoses such as ankle-foot orthoses to help with walking and balance. Surgical correction of foot deformities may be considered if conservative measures fail.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there is no drug therapy for Charcot-Marie-Tooth disease, and rehabilitation therapy and surgical procedures for skeletal deformities are the only available treatments, although best practice has not been defined."
+        },
+        {
+          "src": "S6",
+          "quote": "Resistance training improved strength and ADLs equally in men and women."
+        },
+        {
+          "src": "S4",
+          "quote": "The indication for surgery is usually determined by failure of conservative measures, such as physical therapy and use of orthoses, which are first‐line treatments for foot deformities in CMT."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "CMT2P is caused by mutations in the LRSAM1 gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: LRSAM1."
+        }
+      ],
+      "value": "LRSAM1"
+    },
+    {
+      "text": "The condition is extremely rare, affecting fewer than one in a million people worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 / 1 000 000"
+    },
+    {
+      "text": "Symptoms usually begin in adolescence or adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult."
+        }
+      ],
+      "value": "Adolescent, Adult"
+    },
+    {
+      "text": "It can be inherited in an autosomal dominant or autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal dominant, Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This leads to axonal degeneration.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The CMT2 (divided from 2A to 2P), on the other hand, is associated with an autosomal pattern, and features axonal degeneration"
+        }
+      ]
+    },
+    {
+      "text": "The muscles at the ends of the limbs, particularly the feet and hands, become weak and waste away.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinically, it is characterized by slowly progressive distal wasting, weakness, and sensory loss affecting the lower and upper limbs."
+        }
+      ]
+    },
+    {
+      "text": "Early signs of CMT can include tripping on the front of the foot, twisting an ankle, walking clumsily, and cramps in the calf muscles.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "the first symptoms are: tripping on the forefoot, ankle twisting, clumsiness when walking, calves cramps"
+        }
+      ]
+    },
+    {
+      "text": "Over time, foot deformities such as high-arched feet (pes cavus) and clawtoes can develop.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Foot deformities, namely forefoot cavus, clawtoes, hindfoot varus, and ankle instability, are frequently observed and are a major source of the disability associated with CMT"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms usually start in the teenage years or in adult life.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "age of onset: adolescent, adult."
+        }
+      ],
+      "age": "Adolescence/Adulthood",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The lower limbs are usually affected first, with weakness in the feet and lower legs.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The disease starts in the first decade, with a distal involvement of the lower limbs, associated with hypotony and hyposthenia"
+        }
+      ],
+      "part": "Lower limbs",
+      "name": "Legs and feet"
+    },
+    {
+      "text": "The upper limbs can also be affected, leading to weakness in the hands.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "slowly progressive distal wasting, weakness, and sensory loss affecting the lower and upper limbs"
+        }
+      ],
+      "part": "Upper limbs",
+      "name": "Arms and hands"
+    },
+    {
+      "text": "Foot deformities such as high-arched feet (pes cavus), clawtoes, and ankle instability are common and can be a major source of disability.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Foot deformities, namely forefoot cavus, clawtoes, hindfoot varus, and ankle instability, are frequently observed and are a major source of the disability associated with CMT"
+        }
+      ],
+      "part": "Feet",
+      "name": "Foot structure"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "To diagnose CMT, doctors need to carefully look at the symptoms and how the condition runs in the family. They also use nerve-conduction tests and DNA tests.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnostic approach requires careful assessment of clinical presentation and mode of inheritance, nerve-conduction studies, and DNA testing"
+        }
+      ]
+    },
+    {
+      "text": "CMT2P is a type of CMT2, which features axonal degeneration.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The CMT2 (divided from 2A to 2P), on the other hand, is associated with an autosomal pattern, and features axonal degeneration"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "CMT2P can be mistaken for other forms of Charcot-Marie-Tooth disease, as the clinical features are very similar. Genetic testing is needed to distinguish between them.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Generally speaking, however, CMT clinical presentations are remarkably similar, and there is not enough phenotypic discriminatory value to rely on clinical clues alone for diagnosis of genetic type."
+        }
+      ],
+      "name": "Other CMT types"
+    },
+    {
+      "text": "When there is clear weakness in the hands or feet, doctors think more about causes like inflammation, exposure to toxins, or certain vitamin deficiencies. Genetic causes also become more relevant.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In cases with notable distal motor involvement, acquired inflammatory etiologies, significant toxic exposures (such as lead or chemotherapeutic agents like vincristine) or certain vitamin deficiencies (such as thiamine, B12, or copper), and genetic causes become more relevant on the differential."
+        }
+      ],
+      "name": "Acquired neuropathies"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Resistance training is recommended to maintain strength and function. Studies have shown that resistance training can improve muscle strength and the ability to perform daily activities.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Resistance training improved strength and ADLs equally in men and women."
+        },
+        {
+          "src": "S8",
+          "quote": "strength or endurance trainings improve functionality and ADLs of affected patients"
+        }
+      ],
+      "name": "Resistance training",
+      "use": "To maintain strength and function",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ankle-foot orthoses (AFOs) are braces worn on the leg and foot to help with walking and balance. They can improve walking efficiency.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ankle foot orthoses can improve walking economy in patients with significant ankle dorsiflexion weakness."
+        },
+        {
+          "src": "S8",
+          "quote": "The results showed that AFO prescription is relevant for improving walking balance and performance."
+        }
+      ],
+      "name": "Ankle-foot orthoses (AFOs)",
+      "use": "To improve walking and balance",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery may be considered to correct foot deformities if conservative treatments like physiotherapy and orthoses are not enough. Procedures can include tendon transfers, plantar fascia release, and tendon lengthening.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The indication for surgery is usually determined by failure of conservative measures, such as physical therapy and use of orthoses, which are first‐line treatments for foot deformities in CMT."
+        },
+        {
+          "src": "S4",
+          "quote": "Several procedures have been described in isolation and in combination for the correction of foot deformities. These include soft tissue procedures, such as plantar fascia release, tendon transfers, and tendon lengthening, which are usually performed for mild flexible deformities."
+        }
+      ],
+      "name": "Foot surgery",
+      "use": "To correct foot deformities",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "CMT2P can be inherited in an autosomal dominant or autosomal recessive pattern. This means the chance of passing it to a child depends on whether one or both parents carry the mutation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "inheritance: autosomal dominant, autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Resistance training improved strength and daily activities in people with CMT. The data is limited, but exercise appears to be a safe treatment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although data is limited, exercise appears to be a safe therapeutic intervention."
+        },
+        {
+          "src": "S6",
+          "quote": "Resistance training improved strength and ADLs equally in men and women."
+        }
+      ],
+      "title": "Movement and exercise"
+    },
+    {
+      "text": "Foot problems are common in CMT. These include a high arch in the front of the foot, curled toes, a heel that turns inward, and an unstable ankle. These problems are a major cause of disability.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Foot deformities, namely forefoot cavus, clawtoes, hindfoot varus, and ankle instability, are frequently observed and are a major source of the disability associated with CMT"
+        }
+      ],
+      "title": "Foot care"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific genetic test is needed to confirm CMT2P?",
+        "Will standard CMT gene panels detect the LRSAM1 mutation?",
+        "How often should we have nerve conduction studies to monitor the disease?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What type of physiotherapy is best for someone with CMT2P?",
+        "When would foot surgery be considered, and what are the risks?",
+        "Are there any clinical trials for CMT2P that we could join?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of our children inheriting CMT2P?",
+        "Should other family members be tested for the LRSAM1 mutation?",
+        "Can we get genetic counselling to understand the inheritance pattern?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is currently no drug therapy for Charcot-Marie-Tooth disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there is no drug therapy for Charcot-Marie-Tooth disease, and rehabilitation therapy and surgical procedures for skeletal deformities are the only available treatments, although best practice has not been defined."
+        }
+      ]
+    }
+  ]
+}

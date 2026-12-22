@@ -1,0 +1,378 @@
+{
+  "orpha": "79273",
+  "slug": "hereditary-coproporphyria",
+  "name": "Hereditary coproporphyria",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:79273",
+      "url": "https://www.orpha.net/en/disease/detail/79273",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Van 2026: Givosiran for the Treatment of Hereditary Coproporphyria in Pregnancy: A Case Report",
+      "url": "https://doi.org/10.7759/cureus.115402",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "FDA label: Panhematin",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b48d3939-a085-460e-9301-85ef56193766",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Hereditary coproporphyria is a rare inherited disorder of heme production that causes acute attacks affecting the nerves and organs. It is passed from parent to child in an autosomal dominant pattern and usually appears in adolescence or adulthood.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Hereditary coproporphyria. ORPHA:79273.\nGenes: CPOX.\nAge of onset: Adolescent, Adult.\nInheritance: Autosomal dominant."
+      },
+      {
+        "src": "S3",
+        "quote": "Hereditary coproporphyria (HCP) is a rare autosomal dominant disorder of heme synthesis characterized by acute neurovisceral attacks that are often precipitated by exposure to medications or hormones."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hereditary coproporphyria is a rare autosomal dominant condition linked to the CPOX gene. It affects the body's ability to make heme. The condition typically begins in adolescence or adulthood and is present in 1 to 9 people per million in Europe.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hereditary coproporphyria. ORPHA:79273.\nGenes: CPOX.\nAge of onset: Adolescent, Adult.\nInheritance: Autosomal dominant.\nHow common: Point prevalence, Europe: 1-9 / 1 000 000."
+        },
+        {
+          "src": "S3",
+          "quote": "Hereditary coproporphyria (HCP) is a rare autosomal dominant disorder of heme synthesis characterized by acute neurovisceral attacks that are often precipitated by exposure to medications or hormones."
+        }
+      ]
+    },
+    {
+      "text": "The most common symptoms are severe abdominal pain, high levels of delta-aminolevulinic acid in the urine, and abnormal porphyrin levels in the blood. These occur in 80 to 99% of people with the condition. Other frequent symptoms include nausea, vomiting, muscle weakness in the arms and legs, and dark urine.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Abdominal pain: Very frequent (99-80%). Elevated urinary delta-aminolevulinic acid: Very frequent (99-80%). Abnormal circulating porphyrin concentration: Very frequent (99-80%). Atypical scarring of skin: Frequent (79-30%). Nausea: Frequent (79-30%). Distal muscle weakness: Frequent (79-30%). Episodic vomiting: Frequent (79-30%). Proximal muscle weakness in lower limbs: Frequent (79-30%). Proximal muscle weakness in upper limbs: Frequent (79-30%). Limb pain: Frequent (79-30%). Porphyrinuria: Frequent (79-30%). Abnormal skin morphology: Frequent (79-30%). Increased urinary porphobilinogen: Frequent (79-30%). Dark urine: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Some people experience skin changes, such as fragile skin, blisters, and scarring, especially after sun exposure. Less common symptoms can include fast heart rate, low sodium levels, and problems with the kidneys. A small number of people may develop liver cancer.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Atypical scarring of skin: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nephropathy: Occasional (29-5%). Psychosis: Occasional (29-5%). Cutaneous photosensitivity: Occasional (29-5%). Fragile skin: Occasional (29-5%). Seizure: Occasional (29-5%). Hepatocellular carcinoma: Occasional (29-5%). Tachycardia: Occasional (29-5%). Respiratory insufficiency: Occasional (29-5%). Hyponatremia: Occasional (29-5%). Back pain: Occasional (29-5%). Extension of hair growth on temples to lateral eyebrow: Occasional (29-5%). Motor polyneuropathy: Occasional (29-5%). Abnormal blistering of the skin: Occasional (29-5%). Long hairs growing from helix of pinna: Occasional (29-5%). Facial hirsutism: Occasional (29-5%). Small intestinal dysmotility: Occasional (29-5%). Intrusion symptom: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "Attacks are often triggered by certain medications or hormones. During pregnancy, people with hereditary coproporphyria have a higher risk of more frequent attacks and other complications. Givosiran is considered the standard preventive treatment, but its safety in pregnancy has not been fully studied, though one case report describes a patient who continued it successfully.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hereditary coproporphyria (HCP) is a rare autosomal dominant disorder of heme synthesis characterized by acute neurovisceral attacks that are often precipitated by exposure to medications or hormones."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients with HCP who become pregnant have an elevated risk of more frequent neurovisceral attacks and other obstetric complications. Givosiran, a small interfering RNA therapeutic, is considered the gold-standard prophylactic treatment for acute hepatic porphyrias, but its use has not been studied during pregnancy. We describe our patient who successfully continued givosiran throughout pregnancy."
+        }
+      ]
+    },
+    {
+      "text": "Hemin is an FDA-approved medicine used to treat acute attacks. It can help control pain, high blood pressure, fast heart rate, and nerve symptoms in selected patients. However, it can cause vein inflammation, kidney problems if given in high doses, and changes in blood clotting.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "PANHEMATIN (hemin for injection) is indicated for the amelioration of recurrent attacks of acute intermittent porphyria temporally related to the menstrual cycle in susceptible women. Manifestations such as pain, hypertension, tachycardia, abnormal mental status and mild to progressive neurologic signs may be controlled in selected patients with this disorder. Similar findings have been reported in other patients with acute intermittent porphyria, porphyria variegata and hereditary coproporphyria. PANHEMATIN is not indicated in porphyria cutanea tarda. ADVERSE REACTIONS Clinical Trials Experience Phlebitis with or without leucocytosis and with or without mild pyrexia has occurred after administration of hematin through small arm veins. Post-marketing Experience Reversible renal shutdown has occurred with administration of excessive doses (See \" PRECAUTIONS \" section). There have been post-marketing literature reports of thrombocytopenia and coagulopathy (including prolonged prothrombin time and prolonged partial thromboplastin time) in patients receiving PANHEMATIN. 8 Iron overload and serum ferritin increased have also been reported (See \" PRECAUTIONS \" section)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "How it is passed down in families",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "A very common symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abdominal pain: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Abdominal pain"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult."
+        }
+      ],
+      "value": "Adolescence or adulthood"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The CPOX gene helps the body make heme. A problem with this gene can cause hereditary coproporphyria. This is a rare condition passed from a parent to a child. It can cause sudden attacks that affect the nerves and organs. Some medicines or hormones may bring on these attacks.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: CPOX."
+        },
+        {
+          "src": "S3",
+          "quote": "Hereditary coproporphyria (HCP) is a rare autosomal dominant disorder of heme synthesis characterized by acute neurovisceral attacks that are often precipitated by exposure to medications or hormones."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a build-up of porphyrins in the blood and urine.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal circulating porphyrin concentration: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Porphyrinuria: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Acute attacks of pain and nerve problems are often triggered by exposure to medications or hormones.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hereditary coproporphyria (HCP) is a rare autosomal dominant disorder of heme synthesis characterized by acute neurovisceral attacks that are often precipitated by exposure to medications or hormones."
+        }
+      ]
+    },
+    {
+      "text": "Attacks are often triggered by certain medications or hormones.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hereditary coproporphyria (HCP) is a rare autosomal dominant disorder of heme synthesis characterized by acute neurovisceral attacks that are often precipitated by exposure to medications or hormones."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition usually starts in adolescence or adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult."
+        }
+      ],
+      "age": "Adolescence or adulthood",
+      "title": "Typical onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The abdomen is often affected, with pain, nausea, and vomiting.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abdominal pain: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nausea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Episodic vomiting: Frequent (79-30%)."
+        }
+      ],
+      "part": "Abdomen",
+      "name": "Abdominal symptoms"
+    },
+    {
+      "text": "The nerves can be affected, causing muscle weakness in the arms and legs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Distal muscle weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Proximal muscle weakness in lower limbs: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Proximal muscle weakness in upper limbs: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Motor polyneuropathy: Occasional (29-5%)."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nerve problems"
+    },
+    {
+      "text": "The skin can become fragile, blister, and scar, especially after sun exposure.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Atypical scarring of skin: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cutaneous photosensitivity: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fragile skin: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal blistering of the skin: Occasional (29-5%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin changes"
+    },
+    {
+      "text": "The liver and kidneys can be affected, and a small number of people may develop liver cancer.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Nephropathy: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatocellular carcinoma: Occasional (29-5%)."
+        }
+      ],
+      "part": "Liver and kidneys",
+      "name": "Liver and kidney problems"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "The FDA label indicates hemin for acute intermittent porphyria. Similar findings have been reported in patients with hereditary coproporphyria.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "PANHEMATIN (hemin for injection) is indicated for the amelioration of recurrent attacks of acute intermittent porphyria temporally related to the menstrual cycle in susceptible women. Manifestations such as pain, hypertension, tachycardia, abnormal mental status and mild to progressive neurologic signs may be controlled in selected patients with this disorder. Similar findings have been reported in other patients with acute intermittent porphyria, porphyria variegata and hereditary coproporphyria."
+        },
+        {
+          "src": "S5",
+          "quote": "Phlebitis with or without leucocytosis and with or without mild pyrexia has occurred after administration of hematin through small arm veins. Post-marketing Experience Reversible renal shutdown has occurred with administration of excessive doses (See \" PRECAUTIONS \" section). There have been post-marketing literature reports of thrombocytopenia and coagulopathy (including prolonged prothrombin time and prolonged partial thromboplastin time) in patients receiving PANHEMATIN."
+        }
+      ],
+      "name": "Hemin",
+      "use": "To treat acute attacks of acute intermittent porphyria; similar findings have been reported in hereditary coproporphyria",
+      "watch": "Vein inflammation, kidney problems if given in high doses, and changes in blood clotting",
+      "standing": "In use"
+    },
+    {
+      "text": "Givosiran is considered the standard preventive treatment for acute hepatic porphyrias, but its safety in pregnancy has not been fully studied.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Givosiran, a small interfering RNA therapeutic, is considered the gold-standard prophylactic treatment for acute hepatic porphyrias, but its use has not been studied during pregnancy."
+        }
+      ],
+      "name": "Givosiran",
+      "use": "To prevent acute attacks",
+      "watch": "Safety in pregnancy has not been fully studied",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Hereditary coproporphyria is passed down in an autosomal dominant pattern, meaning a child can inherit it if one parent has the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "During pregnancy, people with hereditary coproporphyria have a higher risk of more frequent attacks and other complications.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients with HCP who become pregnant have an elevated risk of more frequent neurovisceral attacks and other obstetric complications."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Before starting a new medicine",
+      "qs": [
+        "Is this medicine safe for someone with hereditary coproporphyria?",
+        "Could this medicine trigger an attack?",
+        "What should I watch for if I take this medicine?"
+      ]
+    },
+    {
+      "when": "During an acute attack",
+      "qs": [
+        "What are the signs that an attack is getting worse?",
+        "When should I go to the hospital?",
+        "What treatments are available to stop an attack?"
+      ]
+    },
+    {
+      "when": "Planning a pregnancy",
+      "qs": [
+        "How might pregnancy affect my attacks?",
+        "Is it safe to continue my current treatment during pregnancy?",
+        "What extra monitoring will I need during pregnancy?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The safety of givosiran during pregnancy has not been fully studied.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Givosiran, a small interfering RNA therapeutic, is considered the gold-standard prophylactic treatment for acute hepatic porphyrias, but its use has not been studied during pregnancy."
+        }
+      ]
+    }
+  ]
+}

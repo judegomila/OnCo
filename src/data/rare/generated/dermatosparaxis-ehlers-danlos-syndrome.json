@@ -1,0 +1,523 @@
+{
+  "orpha": "1901",
+  "slug": "dermatosparaxis-ehlers-danlos-syndrome",
+  "name": "Dermatosparaxis Ehlers-Danlos syndrome",
+  "synonyms": [
+    "Dermatosparaxis EDS",
+    "Ehlers-Danlos syndrome type 7C",
+    "Human dermatosparaxis EDS VIIC",
+    "dEDS"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1901",
+      "url": "https://www.orpha.net/en/disease/detail/1901",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Al 2024: Dermatologic, Orthopedic, and Cardiovascular Manifestations and Management in a Geriatric Patient With Dermatosparaxis-Type Ehlers-Danlos Syndrome: A Case Report",
+      "url": "https://doi.org/10.7759/cureus.73211",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Malfait 2026: ADAMTS2-Related Dermatosparaxis Ehlers-Danlos Syndrome",
+      "url": "https://doi.org/10.1002/ajmg.c.70050",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Reardon 1995: The natural history of human dermatosparaxis (Ehlers-Danlos syndrome type VIIC)",
+      "url": "https://doi.org/10.1097/00019605-199501000-00001",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Angwin 2025: The Natural History of Dermatosparaxis Ehlers Danlos Syndrome: An Adult Case Series",
+      "url": "https://doi.org/10.1002/ajmg.a.63957",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Malfait 2004: The natural history, including orofacial features of three patients with Ehlers-Danlos syndrome, dermatosparaxis type (EDS type VIIC)",
+      "url": "https://doi.org/10.1002/ajmg.a.30299",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Solomons 2013: Dermatosparaxis (Ehlers-Danlos type VIIC): prenatal diagnosis following a previous pregnancy with unexpected skull fractures at delivery",
+      "url": "https://doi.org/10.1002/ajmg.a.35802",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Dermatosparaxis Ehlers-Danlos syndrome is a rare inherited connective tissue disorder that makes the skin and other tissues very fragile. It is caused by changes in the ADAMTS2 gene and is passed from both parents.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "ADAMTS2-related dermatosparaxis Ehlers-Danlos syndrome (dEDS) is an ultra-rare autosomal recessive connective tissue disorder caused by biallelic causative variants in ADAMTS2, which encodes the principal procollagen I N-proteinase ADAMTS-2. Deficient processing of procollagen leads to retention of the aminoterminal propeptide, abnormal collagen fibrillogenesis and marked connective tissue fragility."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Dermatosparaxis Ehlers-Danlos syndrome (dEDS) is a very rare inherited condition of the body’s connective tissue. It is passed down in an autosomal recessive way, meaning a child needs two faulty copies of the ADAMTS2 gene to be affected. This gene makes an enzyme called procollagen I N-proteinase. The enzyme helps turn type I procollagen into mature type I collagen. If the enzyme is missing, the amino-terminal propeptide stays attached. This leads to abnormal collagen fibril formation and very fragile connective tissues.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "ADAMTS2-related dermatosparaxis Ehlers-Danlos syndrome (dEDS) is an ultra-rare autosomal recessive connective tissue disorder caused by biallelic causative variants in ADAMTS2, which encodes the principal procollagen I N-proteinase ADAMTS-2. Deficient processing of procollagen leads to retention of the aminoterminal propeptide, abnormal collagen fibrillogenesis and marked connective tissue fragility."
+        },
+        {
+          "src": "S2",
+          "quote": "The ADAMTS2 gene encodes for procollagen I N-proteinase, a critical enzyme in the correct processing of type I procollagen into type I collagen, a major structural protein in the extracellular matrix. This defective collagen forms ribbon-like fibrils that are unable to support the structural integrity or provide the normal tensile strength of the skin and other connective tissues."
+        }
+      ]
+    },
+    {
+      "text": "So far, only 16 people with confirmed genetic changes from 15 separate families have been reported. The condition has a very clear pattern. The skin is extremely fragile and can tear with very little injury. Bruising is marked. The skin is loose and has extra folds. Other key features include a birth umbilical hernia, distinctive facial features, slower growth after birth, and short limbs and fingers.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "To date, only 16 molecularly confirmed individuals from 15 independent families have been reported. This review synthesizes the available literature and expert consensus to provide updated guidance on the diagnosis, natural history, and management of ADAMTS2-related dEDS. Core clinical features include severe skin fragility with lacerations following minimal trauma, marked bruising and hematoma formation, lax and redundant skin, congenital umbilical hernia, characteristic craniofacial features, postnatal growth restriction, and short limbs and digits."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is typically suspected on clinical grounds due to the striking skin fragility. Definitive diagnosis requires molecular confirmation of biallelic causative ADAMTS2 variants. The extended classification provides major and minor clinical criteria, requiring extreme skin fragility and characteristic craniofacial features, plus one other major or three minor criteria.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The striking skin fragility which attends the phenotype is highly distinctive, so that the diagnosis may be suspected on clinical grounds."
+        },
+        {
+          "src": "S3",
+          "quote": "Molecular confirmation of biallelic causative ADAMTS2 variants is essential for definitive diagnosis and genetic counseling."
+        },
+        {
+          "src": "S2",
+          "quote": "To meet the minimum diagnostic criteria for dEDS, a patient must present with extreme skin fragility (major clinical criterion 1) and characteristic craniofacial features (major clinical criterion 2) in addition to one other major clinical criterion or three minor clinical criteria."
+        }
+      ]
+    },
+    {
+      "text": "Care is supportive and involves a team of specialists. It focuses on preventing skin injury, giving the best wound care, and watching for problems in the bones, eyes, internal organs, and heart and blood vessels. Personalised rehabilitation is also an important part of care. We still do not know enough about long-term outcomes, pregnancy, ageing, and how the genetic changes link to the symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Management is supportive and multidisciplinary, focusing on prevention of skin injury, optimized wound care, surveillance for skeletal, ocular, visceral, and cardiovascular complications, and individualized rehabilitation. Major knowledge gaps remain regarding long-term outcomes, pregnancy, aging, and genotype-phenotype correlations, highlighting the need for collaborative natural-history studies and future therapeutic research."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ADAMTS2, ADAMTSL2."
+        }
+      ],
+      "value": "ADAMTS2, ADAMTSL2"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 / 1 000 000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy, Neonatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Changes in the ADAMTS2 gene lead to a deficiency in the enzyme procollagen I N-proteinase.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "ADAMTS2-related dermatosparaxis Ehlers-Danlos syndrome (dEDS) is an ultra-rare autosomal recessive connective tissue disorder caused by biallelic causative variants in ADAMTS2, which encodes the principal procollagen I N-proteinase ADAMTS-2. Deficient processing of procollagen leads to retention of the aminoterminal propeptide, abnormal collagen fibrillogenesis and marked connective tissue fragility."
+        }
+      ]
+    },
+    {
+      "text": "This enzyme deficiency prevents the correct processing of procollagen, leading to the retention of the amino-terminal propeptide.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Deficient processing of procollagen leads to retention of the aminoterminal propeptide, abnormal collagen fibrillogenesis and marked connective tissue fragility."
+        }
+      ]
+    },
+    {
+      "text": "The defective collagen forms abnormal fibrils that cannot provide normal structural integrity or tensile strength.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This defective collagen forms ribbon-like fibrils that are unable to support the structural integrity or provide the normal tensile strength of the skin and other connective tissues."
+        }
+      ]
+    },
+    {
+      "text": "This results in marked fragility of connective tissues, particularly the skin, leading to extreme skin fragility and laxity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Consequently, individuals with dEDS experience profound skin fragility and sagging."
+        },
+        {
+          "src": "S3",
+          "quote": "Deficient processing of procollagen leads to retention of the aminoterminal propeptide, abnormal collagen fibrillogenesis and marked connective tissue fragility."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In newborns and babies: the waters may break early. The skin is extremely fragile and bruises easily. The soft spots on the head are large. The whites of the eyes may be blue. The eyelids may be puffy. The lower jaw may be small. There may be an umbilical hernia and short fingers. Skull fractures and skin tears at birth may happen.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The most consistent anomalies during the first years of life are premature rupture of the membranes, extreme skin fragility and easy bruising, large fontanels, blue sclerae, puffy eyelids, micrognathia, umbilical hernia, and short fingers."
+        },
+        {
+          "src": "S7",
+          "quote": "Here we report a second patient with EDS VIIC presenting with congenital skull fractures and skin lacerations at birth, complications which may occur more frequently than previously thought in this condition."
+        }
+      ],
+      "age": "Neonatal/Infancy",
+      "title": "Early signs"
+    },
+    {
+      "text": "In childhood: loose joints become more noticeable as the child gets older. Children are at risk of internal organs tearing because the soft tissues are fragile. Facial and mouth features can include a small lower jaw, a front open bite, and overgrown gums.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Joint hypermobility becomes more important with age. The children are at risk for rupture of internal organs due to soft tissue fragility, as is illustrated by different internal events in two of the three patients described here. Orofacial features include micrognathia, a frontal open bite, and gingival hyperplasia with varying degrees of hyperkeratosis."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Progression"
+    },
+    {
+      "text": "In adulthood: complications can include very fragile skin that causes injury from medical procedures, loose skin folds that often need surgery to remove, serious problems after the stomach twists because of a diaphragmatic hernia, and multiple fractures. It is recommended to check for lower bone density after a fracture from a low-impact fall and/or after menopause.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Complications include extreme skin fragility resulting in iatrogenic injury, redundant skin folds often requiring surgical resection, severe complications following a gastric volvulus secondary to a diaphragmatic hernia, and multiple fractures. Discussion of management considerations includes thorough investigations of acute pain, careful consideration of skin closure techniques and manual handling, as well as monitoring for reduced bone mineral density after low-impact fracture and/or post-menopause."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adult complications"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin is very fragile and can tear with very little injury. Bruising is marked, and blood can collect under the skin. The skin is loose and has extra folds. Scars can be thin and sunken. There can be too much skin folding.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Core clinical features include severe skin fragility with lacerations following minimal trauma, marked bruising and hematoma formation, lax and redundant skin, congenital umbilical hernia, characteristic craniofacial features, postnatal growth restriction, and short limbs and digits. Additional manifestations may include joint hypermobility, atrophic scarring, ocular involvement, dental anomalies, and gingival hyperplasia."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin fragility"
+    },
+    {
+      "text": "Generalized joint hypermobility, which becomes more important with age, increasing the risk of subluxation, dislocation, and tendon rupture.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Joint hypermobility becomes more important with age."
+        },
+        {
+          "src": "S2",
+          "quote": "The increased length and elasticity of the connective tissues seen in EDS are responsible for the increased range of motion and distractibility of joints, which in turn elevate the risk of orthopedic complications such as subluxation, dislocation, and tendon rupture."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joint hypermobility"
+    },
+    {
+      "text": "Blue sclerae, puffy eyelids, astigmatism, strabismus, and myopia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Blue sclerae: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Astigmatism: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Strabismus: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myopia: Frequent (79-30%)."
+        },
+        {
+          "src": "S6",
+          "quote": "The most consistent anomalies during the first years of life are premature rupture of the membranes, extreme skin fragility and easy bruising, large fontanels, blue sclerae, puffy eyelids, micrognathia, umbilical hernia, and short fingers."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Ocular involvement"
+    },
+    {
+      "text": "The teeth can be abnormal. The gums can overgrow. Some teeth may be missing. Teeth can be crowded. The molars can have an abnormal shape. The tooth pulp can be lost. The enamel can wear away severely.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the dentition: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gingival overgrowth: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypodontia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dental crowding: Occasional (29-5%)."
+        },
+        {
+          "src": "S6",
+          "quote": "Orofacial features include micrognathia, a frontal open bite, and gingival hyperplasia with varying degrees of hyperkeratosis. The deciduous dentition shows abnormal morphology of the molars, obliteration of the tooth pulp, and severe enamel attrition. The permanent dentition shows agenesis and microdontia of several teeth."
+        }
+      ],
+      "part": "Teeth and gums",
+      "name": "Dental anomalies"
+    },
+    {
+      "text": "Osteoporosis, osteopenia, recurrent fractures, and postnatal growth retardation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Osteoporosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Osteopenia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent fractures: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Postnatal growth retardation: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Skeletal issues"
+    },
+    {
+      "text": "The internal organs can be fragile. This can lead to the bladder tearing, the rectum or haemorrhoids slipping out, or a hole or tear in the diaphragm. Acid reflux and a hiatus hernia are also common.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Occasional but clinically important complications include fractures, including congenital skull fractures with hemorrhage, pneumothorax, and visceral fragility resulting in bladder rupture, rectal or hemorrhoidal prolapse, and diaphragmatic hernia or rupture."
+        },
+        {
+          "src": "S1",
+          "quote": "Gastroesophageal reflux: Very frequent (99-80%). Hiatus hernia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Internal organs",
+      "name": "Visceral fragility"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [
+    {
+      "text": "Unlike cutis laxa, which also has loose facial skin, dEDS has fragile skin and bruising in the skin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Unlike cutis laxa, which also presents with facial skin redundancy, dEDS presents with skin fragility and dermal bruising, features that are present in this patient."
+        }
+      ],
+      "name": "Cutis laxa"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Preventative steps to limit skin injury include avoiding tension on wounds, using dressings that do not stick strongly, avoiding high-impact sports, and using protective equipment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The management of the dermatologic manifestations of EDS involves the utilization of preventative measures that limit the skin injury, including avoidance of wound tension, use of low-adherence dressings, avoidance of high-impact sports, and use of protective equipments, such as shin guards."
+        }
+      ],
+      "name": "Skin injury prevention",
+      "use": "To prevent skin tears and bruising",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Compression bandages and pharmacologic treatment for bruising.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Additionally, in patients who present with bruising, compression bandages and pharmacologic treatment ought to be considered in the management plan."
+        }
+      ],
+      "name": "Bruising management",
+      "use": "To manage bruising and subcutaneous hematomas",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Nonsurgical management options, including low-impact, low-resistance exercise programs such as aquatic therapy, physiotherapy directed toward strengthening core muscles and stabilizing the spine, shoulder, and knees, and the use of supportive devices such as braces.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nonsurgical management should include low-impact, low-resistance exercise programs, such as aquatic therapy, that emphasize joint stability, isometric and eccentric muscle strengthening, proprioception, and improved posture. Additionally, physiotherapy directed toward strengthening the core muscles and stabilizing the spine, shoulder, and knees can significantly improve outcomes. The use of supportive devices such as braces may be helpful in reducing joint instability as well."
+        }
+      ],
+      "name": "Orthopedic management",
+      "use": "To manage joint hypermobility and instability",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surveillance for skeletal, ocular, visceral, and cardiovascular complications, and individualized rehabilitation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Management is supportive and multidisciplinary, focusing on prevention of skin injury, optimized wound care, surveillance for skeletal, ocular, visceral, and cardiovascular complications, and individualized rehabilitation."
+        }
+      ],
+      "name": "Multidisciplinary surveillance",
+      "use": "To monitor for and manage complications",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Dermatosparaxis Ehlers-Danlos syndrome is inherited in an autosomal recessive pattern. This means a person must inherit two copies of the mutated ADAMTS2 gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S3",
+          "quote": "ADAMTS2-related dermatosparaxis Ehlers-Danlos syndrome (dEDS) is an ultra-rare autosomal recessive connective tissue disorder caused by biallelic causative variants in ADAMTS2, which encodes the principal procollagen I N-proteinase ADAMTS-2."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Premature rupture of membranes is a frequent complication. Prenatal diagnosis can be considered in subsequent pregnancies.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Premature rupture of membranes: Frequent (79-30%)."
+        },
+        {
+          "src": "S7",
+          "quote": "We also discuss the role of prenatal diagnosis in the management of a subsequent normal pregnancy."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Joint laxity seems to become a major clinical feature with increasing age. Monitoring for reduced bone mineral density is recommended after low-impact fracture and/or post-menopause.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Joint laxity, in particular, seems to become a major clinical feature with increasing age."
+        },
+        {
+          "src": "S5",
+          "quote": "as well as monitoring for reduced bone mineral density after low-impact fracture and/or post-menopause."
+        }
+      ],
+      "title": "Aging"
+    },
+    {
+      "text": "Low-impact, low-resistance exercise programs such as aquatic therapy are recommended to emphasize joint stability, muscle strengthening, and improved posture. High-impact sports should be avoided.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nonsurgical management should include low-impact, low-resistance exercise programs, such as aquatic therapy, that emphasize joint stability, isometric and eccentric muscle strengthening, proprioception, and improved posture."
+        },
+        {
+          "src": "S2",
+          "quote": "avoidance of high-impact sports"
+        }
+      ],
+      "title": "Movement"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis and genetic testing",
+      "qs": [
+        "What specific genetic tests are needed to confirm the diagnosis?",
+        "What are the chances of my other children having this condition?",
+        "Can we have genetic counseling to understand the inheritance pattern?"
+      ]
+    },
+    {
+      "when": "Daily care and skin management",
+      "qs": [
+        "What are the best ways to prevent skin tears and bruising in daily life?",
+        "What types of dressings and protective equipment should we use?",
+        "How should we manage wounds if they do occur?"
+      ]
+    },
+    {
+      "when": "Long-term monitoring and complications",
+      "qs": [
+        "What regular check-ups are needed to monitor for complications?",
+        "What signs should we watch for that might indicate a serious complication?",
+        "How can we manage joint hypermobility and prevent injuries?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We still do not know enough about long-term outcomes, pregnancy, ageing, and how the genetic changes link to the symptoms. This shows the need for joint studies of how the condition develops and for future research into treatments.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Major knowledge gaps remain regarding long-term outcomes, pregnancy, aging, and genotype-phenotype correlations, highlighting the need for collaborative natural-history studies and future therapeutic research."
+        }
+      ]
+    }
+  ]
+}

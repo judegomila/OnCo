@@ -1,0 +1,395 @@
+{
+  "orpha": "97567",
+  "slug": "immunotactoid-glomerulopathy",
+  "name": "Immunotactoid glomerulopathy",
+  "synonyms": [
+    "Immunotactoid glomerulonephritis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:97567",
+      "url": "https://www.orpha.net/en/disease/detail/97567",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Abramson 2024: Immunotactoid Glomerulopathy",
+      "url": "https://doi.org/10.1053/j.akdh.2024.03.003",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Lafargue 2024: [Latest updates on immunotactoid glomerulopathy and fibrillary glomerulonephritis]",
+      "url": "https://doi.org/10.1016/j.bulcan.2022.12.014",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Javaugue 2021: Results of a nation-wide cohort study suggest favorable long-term outcomes of clone-targeted chemotherapy in immunotactoid glomerulopathy",
+      "url": "https://doi.org/10.1016/j.kint.2020.06.039",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Mallett 2015: End-Stage Kidney Disease Due to Fibrillary Glomerulonephritis and Immunotactoid Glomerulopathy - Outcomes in 66 Consecutive ANZDATA Registry Cases",
+      "url": "https://doi.org/10.1159/000440815",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Immunotactoid glomerulopathy is a rare kidney condition in adults. It typically presents with protein in the urine, blood in the urine, and kidney dysfunction. In two out of three cases of the monoclonal type, there is also a blood or bone marrow problem.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Immunotactoid glomerulopathy (ITG) is a rare glomerular disease that typically presents with proteinuria, hematuria, and kidney dysfunction."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adult."
+      },
+      {
+        "src": "S2",
+        "quote": "Monoclonal ITG is associated with an underlying hematologic disorder in two-thirds of the cases, lymphoma and plasma cell dyscrasias being the most common."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Immunotactoid glomerulopathy (ITG) is a rare kidney disease. It is defined by microtubular immunoglobulin deposits in the glomeruli. Biopsy results show whether the deposits are monoclonal or polyclonal. Monoclonal ITG is linked to underlying hematologic disorders, such as lymphoma or plasma cell dyscrasias. Polyclonal ITG is linked to autoimmune diseases, but it can also occur with hematologic disorders and chronic infections.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "ITG is characterized by glomerular electron-dense immunoglobulin deposits with hollow-cored microtubules. ITG is classified as either monoclonal or polyclonal based on immunofluorescence staining of the immunoglobulin deposits."
+        },
+        {
+          "src": "S2",
+          "quote": "Monoclonal ITG is associated with an underlying hematologic disorder in two-thirds of the cases, lymphoma and plasma cell dyscrasias being the most common. Polyclonal ITG is associated with autoimmune diseases but can be seen with hematologic disorders and chronic infections."
+        }
+      ]
+    },
+    {
+      "text": "Treatment for monoclonal ITG with a detectable clone focuses on clone-directed therapy to achieve hematologic remission, as kidney response depends on this. In a study of 21 patients receiving chemotherapy, 18 achieved a kidney response. For polyclonal ITG without a hematologic disorder, management is poorly defined, and these patients have a higher risk of progression to end-stage kidney disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In monoclonal ITG with a detectable clone, clone-directed therapy is administered to achieve hematologic remission, as the renal response is highly dependent on the hematologic response."
+        },
+        {
+          "src": "S4",
+          "quote": "Among 21 patients who received alkylating agents, rituximab-based or bortezomib-based chemotherapy, 18 achieved a kidney response."
+        },
+        {
+          "src": "S2",
+          "quote": "Management of polyclonal ITG without an underlying hematologic disorder is poorly defined. Compared to monoclonal ITG, patients with polyclonal ITG have a higher risk of progression to end-stage kidney disease."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "value": "Adult"
+    },
+    {
+      "text": "Link to blood disorders",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Monoclonal ITG is associated with an underlying hematologic disorder in two-thirds of the cases, lymphoma and plasma cell dyscrasias being the most common."
+        }
+      ],
+      "value": "Two-thirds of monoclonal cases"
+    },
+    {
+      "text": "Kidney response to treatment",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Among 21 patients who received alkylating agents, rituximab-based or bortezomib-based chemotherapy, 18 achieved a kidney response."
+        }
+      ],
+      "value": "18 of 21 patients"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The monoclonal type is associated with a blood or bone marrow disorder in two out of three cases. The polyclonal type is associated with autoimmune diseases, but can also be seen with blood disorders and chronic infections.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Monoclonal ITG is associated with an underlying hematologic disorder in two-thirds of the cases, lymphoma and plasma cell dyscrasias being the most common. Polyclonal ITG is associated with autoimmune diseases but can be seen with hematologic disorders and chronic infections."
+        }
+      ]
+    },
+    {
+      "text": "These proteins form hollow-cored microtubules that build up in the kidney's filtering units.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "ITG is characterized by glomerular electron-dense immunoglobulin deposits with hollow-cored microtubules."
+        }
+      ]
+    },
+    {
+      "text": "The condition typically presents with protein in the urine, blood in the urine, and kidney dysfunction.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Immunotactoid glomerulopathy (ITG) is a rare glomerular disease that typically presents with proteinuria, hematuria, and kidney dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the damage can reduce the kidney's ability to clean the blood, leading to kidney failure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Compared to monoclonal ITG, patients with polyclonal ITG have a higher risk of progression to end-stage kidney disease."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition typically begins in adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adult",
+      "title": "Onset"
+    },
+    {
+      "text": "In a study, the median follow-up was 40 months, during which some patients reached kidney failure.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "After a median follow-up of 40 months, 16 patients had sustained kidney response, 7 had reached end-stage kidney disease, and 6 died."
+        }
+      ],
+      "age": "40 months",
+      "title": "Progression"
+    }
+  ],
+  "body": [
+    {
+      "text": "The disease affects the glomeruli. This leads to protein in the urine, blood in the urine, high blood pressure, and kidney dysfunction.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Immunotactoid glomerulopathy (ITG) is a rare glomerular disease that typically presents with proteinuria, hematuria, and kidney dysfunction."
+        },
+        {
+          "src": "S4",
+          "quote": "Baseline manifestations of this cohort included: proteinuria (median 6.0 g/day), nephrotic syndrome (70%), microscopic hematuria (74%) and hypertension (56%) with a median serum creatinine of 1.5 mg/dL."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney function"
+    },
+    {
+      "text": "The condition is often linked to underlying disorders of the blood or bone marrow, such as lymphoma or plasma cell dyscrasias.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Monoclonal ITG is associated with an underlying hematologic disorder in two-thirds of the cases, lymphoma and plasma cell dyscrasias being the most common."
+        }
+      ],
+      "part": "Blood and bone marrow",
+      "name": "Hematologic disorders"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A kidney biopsy is essential to confirm the diagnosis. It looks for specific protein deposits that have a microtubular structure and do not stain with Congo red.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A kidney biopsy is essential to establish the diagnosis of ITG."
+        },
+        {
+          "src": "S4",
+          "quote": "Inclusion criteria were presence of glomerular Congo red-negative monotypic immunoglobulin deposits with ultrastructural microtubular organization, without evidence for cryoglobulinemic glomerulonephritis."
+        }
+      ]
+    },
+    {
+      "text": "A thorough hematologic workup is required for all cases to check for underlying blood disorders, as these are common in both monoclonal and polyclonal forms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Due to the preponderance of hematologic disorders in both monoclonal and polyclonal ITG, a thorough hematologic workup must be performed in all cases of ITG."
+        }
+      ]
+    },
+    {
+      "text": "Detecting the specific clone responsible for the disease can be difficult with routine techniques, particularly in cases of monoclonal gammopathy of renal significance.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Chronic/small lymphocytic lymphoma appears as a common underlying condition in immunotactoid glomerulopathy, but clonal detection remains inconstant with routine techniques in patients with monoclonal gammopathy of renal significance."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Fibrillary glomerulonephritis is a separate disease with different causes and treatment. In immunotactoid glomerulopathy, the deposits are usually made by one type of abnormal cell. In fibrillary glomerulonephritis, the deposits are usually made by many types of cells. A test called DNAJB9 can identify fibrillary glomerulonephritis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Immunotactoid glomerulopathy is most often associated with monoclonal gammopathy or chronic lymphocytic leukemia, the deposits on renal biopsy are monotypic, and treatment is therefore based on clone targeting. Fibrillary glomerulonephritis, on the other hand, is caused by autoimmune diseases or solid cancers. Deposits on renal biopsy are in the vast majority polyclonal. There is a specific immunohistochemical marker, DNAJB9, and treatment is less well established."
+        }
+      ],
+      "name": "Fibrillary glomerulonephritis"
+    },
+    {
+      "text": "This condition must be ruled out during diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Inclusion criteria were presence of glomerular Congo red-negative monotypic immunoglobulin deposits with ultrastructural microtubular organization, without evidence for cryoglobulinemic glomerulonephritis."
+        }
+      ],
+      "name": "Cryoglobulinemic glomerulonephritis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "If a specific clone is found in monoclonal ITG, doctors use chemotherapy aimed at that clone. In a study of 21 people, 18 had a kidney response after treatment with alkylating agents, rituximab-based, or bortezomib-based chemotherapy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In monoclonal ITG with a detectable clone, clone-directed therapy is administered to achieve hematologic remission, as the renal response is highly dependent on the hematologic response."
+        },
+        {
+          "src": "S4",
+          "quote": "Among 21 patients who received alkylating agents, rituximab-based or bortezomib-based chemotherapy, 18 achieved a kidney response."
+        }
+      ],
+      "name": "Clone-directed chemotherapy",
+      "use": "Monoclonal ITG with a detectable clone",
+      "watch": "Kidney response depends on hematologic response",
+      "standing": "In use"
+    },
+    {
+      "text": "When no clone can be found in monoclonal ITG, anti-B cell therapy is often used as the first treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In clone-negative monoclonal ITG, anti-B cell therapy is often used as a first-line therapy."
+        }
+      ],
+      "name": "Anti-B cell therapy",
+      "use": "Monoclonal ITG without a detectable clone",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "It is not well known how to treat polyclonal ITG when there is no underlying blood disorder.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Management of polyclonal ITG without an underlying hematologic disorder is poorly defined."
+        }
+      ],
+      "name": "Polyclonal ITG management",
+      "use": "Polyclonal ITG without a hematologic disorder",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with ITG who reach kidney failure may need dialysis or a kidney transplant. Transplant results are acceptable, but the disease can come back in the new kidney, often if the underlying blood disorder also returns.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "IG patients have inferior survival on dialysis, although renal transplant outcomes are acceptable."
+        },
+        {
+          "src": "S2",
+          "quote": "Recurrence of ITG following kidney transplantation is common and is often associated with hematologic relapse."
+        }
+      ],
+      "title": "Kidney failure and transplant"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Is my case monoclonal or polyclonal?",
+        "Do I have an underlying blood or bone marrow disorder?",
+        "What further tests are needed to check my blood?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What is the goal of the chemotherapy I am receiving?",
+        "How will we know if the treatment is working for my kidneys?",
+        "What are the main side effects I should watch for?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "How often will I need to have my kidney function checked?",
+        "If I need a transplant, what is the risk of the disease coming back?",
+        "Who should I contact if I notice new symptoms like swelling or changes in my urine?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The best way to manage polyclonal ITG when there is no underlying blood disorder is not yet clear.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Management of polyclonal ITG without an underlying hematologic disorder is poorly defined."
+        }
+      ]
+    },
+    {
+      "text": "Long-term outcomes and the best management strategies for the condition remain poorly described.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Since management and long-term outcomes remain poorly described, we retrospectively analyzed results of 27 adults from 21 departments of nephrology in France accrued over 19 years."
+        }
+      ]
+    }
+  ]
+}

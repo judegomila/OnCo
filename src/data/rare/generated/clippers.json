@@ -1,0 +1,725 @@
+{
+  "orpha": "284448",
+  "slug": "clippers",
+  "name": "CLIPPERS",
+  "synonyms": [
+    "Chronic lymphocytic inflammation with pontine perivascular enhancement responsive to steroids"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:284448",
+      "url": "https://www.orpha.net/en/disease/detail/284448",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Al-Chalabi 2022: Clinical characteristics, management, and outcomes of CLIPPERS: A comprehensive systematic review of 140 patients from 100 studies",
+      "url": "https://doi.org/10.1016/j.msard.2022.104112",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Encarnación 2025: Probable chronic lymphocytic inflammation with pontine perivascular enhancement responsive to steroids syndrome: management with corticosteroids and intravenous immunoglobulin-a case report",
+      "url": "https://doi.org/10.1186/s13256-025-05402-z",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Taieb 2017: Therapeutic Approaches in CLIPPERS",
+      "url": "https://doi.org/10.1007/s11940-017-0455-4",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Zalewski 2017: CLIPPERS",
+      "url": "https://doi.org/10.1007/s11910-017-0773-7",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Zhang 2019: Chronic lymphocytic inflammation with pontine perivascular enhancement responsive to steroids (CLIPPERS) associated with or without lymphoma: Comparison of clinical features and risk factors suggestive of underlying lymphomas",
+      "url": "https://doi.org/10.1016/j.jocn.2019.04.022",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Hou 2016: Horizontal eyeball akinesia as an initial manifestation of CLIPPERS: Case report and review of literature",
+      "url": "https://doi.org/10.1097/md.0000000000004640",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Cao 2023: The pathogenesis hypothesis and research progress of CLIPPERS: A literature review",
+      "url": "https://doi.org/10.1097/md.0000000000033211",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Axelerad 2021: CLIPPERS, chronic lymphocytic inflammation with pontine perivascular enhancement responsive to steroids: A challenge in neurological practice, clinical landmarks (Review)",
+      "url": "https://doi.org/10.3892/etm.2021.10625",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Li 2024: Chronic lymphocytic inflammation with pontine perivascular enhancement responsive to steroids (CLIPPERS): contemporary advances and current controversies",
+      "url": "https://doi.org/10.1007/s00415-024-12189-4",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "CLIPPERS is a rare inflammatory condition of the brainstem and cerebellum that causes unsteady walking, double vision, and slurred speech. It usually responds well to steroid treatment, but relapses are common.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Chronic lymphocytic inflammation with pontine perivascular enhancement responsive to steroids (CLIPPERS) is a rare inflammatory disorder of the central nervous system, characterized by symptoms referable to the brainstem and cerebellum such as, diplopia, gait ataxia and cerebellar dysarthria."
+      },
+      {
+        "src": "S3",
+        "quote": "The condition typically demonstrates a favorable response to corticosteroid therapy."
+      },
+      {
+        "src": "S2",
+        "quote": "The overall relapse rate was 59.2%"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "CLIPPERS is a rare inflammatory disorder of the central nervous system, predominantly affecting the pons and cerebellum. It is characterized by brainstem and cerebellar symptoms, including ataxia, diplopia, and dysarthria. The condition is defined by its clinical features, characteristic MRI findings of punctate perivascular enhancement, and histopathological evidence of perivascular lymphocytic infiltration. It requires careful differentiation from mimics such as CNS lymphoma.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Chronic lymphocytic inflammation with pontine perivascular enhancement responsive to steroids (CLIPPERS) is a rare inflammatory disorder of the central nervous system, characterized by symptoms referable to the brainstem and cerebellum such as, diplopia, gait ataxia and cerebellar dysarthria."
+        },
+        {
+          "src": "S3",
+          "quote": "It is characterized by distinct clinical (diplopia, ataxia, dysarthria, and altered facial sensation), radiological (punctiform lesions detected on magnetic resonance imaging), and histopathological (predominantly perivascular lymphocytic infiltration, mainly affecting the pons and cerebellum) features."
+        },
+        {
+          "src": "S3",
+          "quote": "The main differential diagnosis is performed with primary cerebral lymphoma (PCNSL)."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis is based on three pillars: clinical presentation of subacute pontocerebellar dysfunction, characteristic MRI findings, and histopathology. MRI typically shows homogeneous, punctiform, and curvilinear lesions, usually less than 3 mm, predominantly in the pons. Definite CLIPPERS requires meeting all three criteria, while probable CLIPPERS is diagnosed when clinical and radiological criteria are met but biopsy is not available. Red flags such as lack of steroid response, rapid onset, or the absence of lesions predominantly located in the brainstem should prompt reconsideration of the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinical presentation, neuroimaging, and histopathology are the three fundamental pillars of CLIPPERS diagnosis."
+        },
+        {
+          "src": "S3",
+          "quote": "It is characterized by the presence of homogeneous, punctiform, and curvilinear lesions that usually measure less than 3 mm but can reach 9 mm. They are often symmetrical and are mainly located in the pons of the brainstem"
+        },
+        {
+          "src": "S3",
+          "quote": "Definite CLIPPERS : patients who meet all clinical, radiological, and histopathological criteria. Probable CLIPPERS : patients who meet clinical and radiological criteria, but may or may not meet histopathological criteria as no biopsy is available"
+        },
+        {
+          "src": "S3",
+          "quote": "Several clinical and radiological features should prompt reconsideration of the diagnosis. These include a lack of response to steroid therapy, the absence of lesions predominantly located in the brainstem, and the rapid onset—within days—of severe neurological deficits."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on high-dose corticosteroids. This usually means giving methylprednisolone through a vein first. Then, patients take prednisolone by mouth. The condition responds well to steroids. However, patients often need them for a long time. To prevent the disease from coming back, doctors recommend long-term corticosteroid therapy. This is often combined with other drugs that reduce the need for steroids. These drugs include methotrexate, azathioprine, or mycophenolate mofetil. This combined treatment should continue for at least 12 months.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "CLIPPERS for chronic lymphocytic inflammation with pontine perivascular enhancement responsive to steroids, is a steroid-sensitive and steroid-dependent brainstem inflammatory disease of unknown origin."
+        },
+        {
+          "src": "S3",
+          "quote": "Treatment begins with the administration of intravenous methylprednisolone at a dose of 1 g per day for five consecutive days. Following this initial phase, oral prednisolone should be introduced at a dosage of 1 mg/kg/day."
+        },
+        {
+          "src": "S3",
+          "quote": "At this stage, the addition of a steroid-sparing agent, such as methotrexate (MTX), azathioprine (AZA), or mycophenolate mofetil (MMF), is recommended to maintain disease control. This combined treatment should be continued for a minimum duration of 12 months."
+        }
+      ]
+    },
+    {
+      "text": "Sixteen percent of the cases in one review were associated with malignancy, mostly hematologic malignancies. In a small study, hyperreflexia, elevated protein in the cerebrospinal fluid, and recurrences between 2 months and 1 year after treatment were found to be risk factors for an underlying lymphoma. At least 2-year clinical and radiological follow-up is recommended to detect any progression to lymphoma.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sixteen percent of the cases were associated with malignancy, mostly hematologic malignancies."
+        },
+        {
+          "src": "S7",
+          "quote": "Using multivariate logistic analysis, the following 3 independent risk factors were found to be related to a final diagnosis of lymphoma: hyperreflexia (HR 16.56; 95% CI 1.03-265.29; p = 0.032), elevated protein in CSF (HR 11.59; 95% CI 1.24-108.39; p = 0.047), and recurrences between 2 months and 1 year after treatment (HR 29.27; 95% CI 2.09-409.58; p = 0.012)."
+        },
+        {
+          "src": "S11",
+          "quote": "The potential progression of CLIPPERS to lymphoma has been suggested in some cases; therefore, at least 2-year clinical and radiological follow-up is essential."
+        }
+      ]
+    },
+    {
+      "text": "Most people with CLIPPERS get better with steroid tablets or injections, and their outlook is usually good. In people who were not taking steroids every day or other medicines that calm the immune system, the illness came and went. On average, there were 0.5 relapses a year. During a flare, high-dose steroids usually helped the symptoms and the scans. But some people later had lasting disability or shrinkage of the back part of the brain. We need studies that follow more people over time to check these results and to help doctors care for them.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Most patients with CLIPPERS respond well to corticosteroids and have a good prognosis."
+        },
+        {
+          "src": "S5",
+          "quote": "In patients without chronic corticosteroid therapy or immunosuppressive agents, the disease had a relapsing remitting course, and the mean annualized relapse rate was 0.5."
+        },
+        {
+          "src": "S5",
+          "quote": "During attacks, although clinical and radiological improvement after high doses of corticosteroids was systematically observed, patients could display subsequent disability and hindbrain atrophy."
+        },
+        {
+          "src": "S2",
+          "quote": "Prospective studies with a larger sample size are needed to validate our findings and guide the clinical care of these patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Typical age and sex",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We identified 100 case reports and series including a total of 140 patients with CLIPPERS (mean age: 46±18 years and males were 60%)."
+        }
+      ],
+      "value": "Middle-aged, more common in men"
+    },
+    {
+      "text": "Relapse rate",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The overall relapse rate was 59.2%"
+        }
+      ],
+      "value": "59.2%"
+    },
+    {
+      "text": "Association with cancer",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sixteen percent of the cases were associated with malignancy, mostly hematologic malignancies."
+        }
+      ],
+      "value": "16%"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Rapid onset of severe neurological deficits within days, fever, or a decrease in the level of consciousness are warning signs that should prompt reconsideration of the diagnosis of CLIPPERS.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Several clinical and radiological features should prompt reconsideration of the diagnosis. These include a lack of response to steroid therapy, the absence of lesions predominantly located in the brainstem, and the rapid onset—within days—of severe neurological deficits. Additional warning signs include the presence of fever or B symptoms, early-onset seizures, a decrease in the level of consciousness, and the appearance of systemic manifestations outside the central nervous system (CNS)."
+        }
+      ],
+      "sign": "Sudden severe symptoms, fever, or confusion"
+    }
+  ],
+  "how": [
+    {
+      "text": "The exact cause of CLIPPERS is unknown, but it is believed to be an immune-mediated inflammatory condition, possibly an organ-specific autoimmunity targeting the perivascular regions of the brainstem.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "It is proposed that CLIPPERS is an immune-mediated inflammatory condition characteristic of T-cell-predominant infiltrates and good responsiveness to corticosteroids."
+        },
+        {
+          "src": "S9",
+          "quote": "The organ-specific autoimmunity theory was put forth by Pittock et al and Dudesek et al, who believed that target autoantigens are concentrated in the perivascular region and cause perivascular inflammatory responses."
+        }
+      ]
+    },
+    {
+      "text": "This inflammation leads to a build-up of lymphocytes, a type of white blood cell, around the small blood vessels in the pons and the cerebellum.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Histopathology observes intense, largely perivascular lymphocytic inflammation accompanied by diffuse infiltration of the parenchyma."
+        },
+        {
+          "src": "S3",
+          "quote": "It is characterized by distinct clinical (diplopia, ataxia, dysarthria, and altered facial sensation), radiological (punctiform lesions detected on magnetic resonance imaging), and histopathological (predominantly perivascular lymphocytic infiltration, mainly affecting the pons and cerebellum) features."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by symptoms of unsteady walking (ataxia), slurred speech (dysarthria), and double vision (diplopia).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "characterized by symptoms referable to the brainstem and cerebellum such as, diplopia, gait ataxia and cerebellar dysarthria."
+        }
+      ]
+    },
+    {
+      "text": "On an MRI scan, the inflamed areas show up as areas of enhancement, giving the brainstem a 'salt and pepper' appearance.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Following the administration of IV contrast, homogeneous enhancement can be seen and the damaged areas therefore take on the characteristic heterogeneous “salt and pepper” appearance."
+        }
+      ]
+    },
+    {
+      "text": "In patients not taking long-term corticosteroids or immunosuppressive drugs, the disease followed a pattern of flares and quiet periods.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In patients without chronic corticosteroid therapy or immunosuppressive agents, the disease had a relapsing remitting course, and the mean annualized relapse rate was 0.5."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "CLIPPERS typically affects middle-aged adults, with a median age at diagnosis of approximately 45 to 50 years. While it is most common in this age group, cases have been reported in people as young as 13 and as old as 86.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The median age at diagnosis is approximately 45–50 years."
+        },
+        {
+          "src": "S8",
+          "quote": "According to the cases which have been reported, the onset age of CLIPPERS ranges from 13 to 86 years."
+        }
+      ],
+      "age": "Middle-aged adults (45-50 years)",
+      "title": "Typical onset"
+    },
+    {
+      "text": "The condition is more common in men than in women, with a male predominance of about 60% in a large review of 140 patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We identified 100 case reports and series including a total of 140 patients with CLIPPERS (mean age: 46±18 years and males were 60%)."
+        }
+      ],
+      "age": "All ages",
+      "title": "Sex difference"
+    }
+  ],
+  "body": [
+    {
+      "text": "Brainstem (Pons): The pons is the most commonly affected area. Inflammation here causes problems with balance, coordination, and eye movements, leading to symptoms like unsteady walking, double vision, and slurred speech.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "They are often symmetrical and are mainly located in the pons of the brainstem"
+        },
+        {
+          "src": "S2",
+          "quote": "characterized by symptoms referable to the brainstem and cerebellum such as, diplopia, gait ataxia and cerebellar dysarthria."
+        }
+      ],
+      "part": "Brainstem",
+      "name": "Pons"
+    },
+    {
+      "text": "The cerebellum, which is responsible for coordination and balance, is also involved, although less frequently than the pons.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "They are often symmetrical and are mainly located in the pons of the brainstem, although they can less frequently be found in the cerebellar hemispheres"
+        }
+      ],
+      "part": "Cerebellum",
+      "name": "Cerebellum"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular MRI scans of the brain are recommended to monitor for disease activity and relapse, as imaging changes can often appear before new symptoms.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Physical indicators should be observed during continuous steroid use, and brain MRI should be performed every 3 months, as imaging progress often precedes clinical findings."
+        }
+      ],
+      "organ": "Brain",
+      "test": "MRI",
+      "who": "Patients on continuous steroid use",
+      "start": "During treatment",
+      "repeat": "Every 3 months"
+    },
+    {
+      "text": "Long-term clinical and radiological follow-up is essential, especially for at least 2 years, to monitor for any potential progression to lymphoma.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The potential progression of CLIPPERS to lymphoma has been suggested in some cases; therefore, at least 2-year clinical and radiological follow-up is essential."
+        }
+      ],
+      "organ": "Central nervous system",
+      "test": "Clinical and radiological follow-up",
+      "who": "All patients",
+      "start": "After diagnosis",
+      "repeat": "For at least 2 years"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is based on a combination of clinical features, MRI findings, and, when possible, a brain biopsy. It is a diagnosis of exclusion, meaning other conditions that can look similar must be carefully ruled out.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis is based on a combination of clinical features, neuroimaging, and histopathology, although brain biopsy is not always feasible."
+        },
+        {
+          "src": "S3",
+          "quote": "Therefore, it is necessary to perform a thorough differential diagnosis to reach a diagnosis of exclusion."
+        }
+      ]
+    },
+    {
+      "text": "MRI is the key diagnostic test. It typically shows small, dot-like ('punctate') and curvilinear areas of enhancement in the pons, giving a 'salt and pepper' appearance. These lesions usually do not cause mass effect, but may present mild swelling (vasogenic edema).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is characterized by the presence of homogeneous, punctiform, and curvilinear lesions that usually measure less than 3 mm but can reach 9 mm. They are often symmetrical and are mainly located in the pons of the brainstem"
+        },
+        {
+          "src": "S3",
+          "quote": "Following the administration of IV contrast, homogeneous enhancement can be seen and the damaged areas therefore take on the characteristic heterogeneous “salt and pepper” appearance."
+        },
+        {
+          "src": "S3",
+          "quote": "They do not exert mass effects but may present mild vasogenic edema"
+        }
+      ]
+    },
+    {
+      "text": "Other tests, such as a lumbar puncture (spinal tap) to look at the fluid around the brain and spinal cord, and blood tests, are used to rule out other conditions. The fluid may show mild changes, but there is no single test that confirms CLIPPERS.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A lumbar puncture (LP) was performed, with cytological analysis revealing a serous-based smear in which highly occasional and isolated mature lymphoid elements were observed, without epithelial representation or the presence of neoplastic cells."
+        },
+        {
+          "src": "S9",
+          "quote": "Although the CSF and blood of CLIPPERS patients showed mild abnormalities, there was no specific significance."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is the most important condition to rule out. Lymphoma can have symptoms outside the brain like fever and weight loss, and tends to come back early despite steroid treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The main differential diagnosis is performed with primary cerebral lymphoma (PCNSL). Both PCNSL and CLIPPERS have subacute and progressive presentation, but the clinical manifestations of lymphoma are more variable."
+        },
+        {
+          "src": "S3",
+          "quote": "Another important difference is the appearance of symptoms outside of the CNS in the case of lymphoma such as B symptoms (fever, weight loss, and sweating), while there are no nonneurological symptoms with CLIPPERS."
+        },
+        {
+          "src": "S3",
+          "quote": "The main difference lies in early recurrence despite steroid treatment in the case of PCNSL."
+        }
+      ],
+      "name": "Primary CNS Lymphoma"
+    },
+    {
+      "text": "This is an infection of the brainstem, often caused by bacteria like Listeria. It typically has a more sudden onset, is accompanied by fever, and can cause confusion.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Infectious rhombencephalitis is caused by bacteria such as Listeria , viruses, fungi, or parasites, and typically presents with fever, confusion, difficulty speaking or moving, and sometimes neck stiffness."
+        },
+        {
+          "src": "S3",
+          "quote": "The key to differentiating them is that infectious rhombencephalitis has a more abrupt onset with fever and potential consciousness impairment, whereas CLIPPERS is more progressive and responds well to corticosteroids."
+        }
+      ],
+      "name": "Infectious Rhombencephalitis"
+    },
+    {
+      "text": "This is another condition of the central nervous system. The MRI lesions in MS are typically more widespread in the white matter. MS is also associated with specific markers in the CSF, such as oligoclonal bands.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Multiple sclerosis Demyelinating lesions on MRI, multifocal involvement, oligoclonal bands in CSF More extensive demyelinating lesions, white matter involvement, oligoclonal bands in CSF"
+        }
+      ],
+      "name": "Multiple Sclerosis"
+    },
+    {
+      "text": "Other conditions: CLIPPERS can also be mistaken for a range of other diseases, including neurosarcoidosis, CNS vasculitis, Bickerstaff brainstem encephalitis, and various antibody-mediated autoimmune diseases like MOGAD and anti-NMDA receptor encephalitis. A thorough workup is needed to exclude these.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "In addition, CLIPPERS-mimics, such as central nervous system (CNS) lymphoma, and several antibody-associated autoimmune CNS diseases (e.g., myelin oligodendrocyte glycoprotein antibody-associated disease, autoimmune glial fibrillary acidic protein astrocytopathy, and anti-N-methyl-D-aspartate receptor encephalitis), should be extensively excluded."
+        },
+        {
+          "src": "S8",
+          "quote": "Differential diagnoses of CLIPPERS include CNS lymphoma, lymphomatoid granulomatosis, CNS infections, neurosarcoidosis, neuro-Behçet's disease, Sjögren's syndrome, MS, NMO, primary angiitis of the CNS, CNS histiocytosis, acute disseminated encephalomyelitis, Bickerstaff brainstem encephalitis, other inflammatory demyelinating CNS diseases, other autoimmune encephalitides, brainstem tumors, and paraneoplastic disorders."
+        }
+      ],
+      "name": "Other mimics"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Corticosteroids (e.g., methylprednisolone, prednisolone) are the main treatment for CLIPPERS. They are used to reduce the inflammation in the brain. Treatment usually starts with high-dose intravenous steroids, followed by a course of oral steroids.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment begins with the administration of intravenous methylprednisolone at a dose of 1 g per day for five consecutive days. Following this initial phase, oral prednisolone should be introduced at a dosage of 1 mg/kg/day."
+        },
+        {
+          "src": "S3",
+          "quote": "The cornerstone of treatment is immunosuppressive therapy, primarily with corticosteroids"
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "To treat active inflammation and prevent relapse",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Steroid-sparing agents are other immunosuppressive medicines that can be added to the treatment. They are used to help control the disease. Examples include methotrexate, azathioprine, and mycophenolate mofetil.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At this stage, the addition of a steroid-sparing agent, such as methotrexate (MTX), azathioprine (AZA), or mycophenolate mofetil (MMF), is recommended to maintain disease control."
+        },
+        {
+          "src": "S5",
+          "quote": "Corticosteroid-sparing agents whose efficiency is \"probable\" are methotrexate in two cases, cyclophosphamide in one case and hydroxychloroquine in one case."
+        }
+      ],
+      "name": "Steroid-sparing agents (e.g., methotrexate, azathioprine)",
+      "use": "To maintain disease control",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravenous immunoglobulin (IVIG) is a treatment that involves giving antibodies through a vein. It has been used in some cases of CLIPPERS, but the evidence for its effectiveness is limited. In one case report, it was used alongside steroids but did not prevent a relapse when steroids were tapered.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "it was decided to initiate pulse treatment with steroids and intravenous immunoglobulin (IVIG) at a dose of 0.4 g/kg/day for five consecutive days, after which the patient showed relative improvement."
+        },
+        {
+          "src": "S8",
+          "quote": "Gabilondo et al tried to taper GCS to 5 mg/day and to use intravenous immunoglobulins (0.4 g/kg/day for 5 days) on a patient, while failed to prevent relapses; cerebellar symptoms reappeared in 2 days after the last dose of intravenous immunoglobulins."
+        }
+      ],
+      "name": "Intravenous immunoglobulin (IVIG)",
+      "use": "As an alternative or add-on treatment",
+      "watch": "Evidence is from small case reports. It may not be effective on its own to prevent relapse.",
+      "standing": "In use"
+    },
+    {
+      "text": "Hydroxychloroquine is a medicine that has been used in a few cases of CLIPPERS. One patient was successfully treated with it for 4 years, but in another case, it was not effective and the disease progressed on MRI. Its role in CLIPPERS is uncertain.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "It is debatable whether oral hydroxychloroquine is effective. Pittock et al attempted to use oral hydroxychloroquine instead of prednisone to maintain the remission of the symptoms, whereas brain MRI showed radiological progression of the inflammatory lesions. However, Tan et al reported a case who was successfully treated with hydroxychloroquine to induce and maintain remission for 4 years."
+        }
+      ],
+      "name": "Hydroxychloroquine",
+      "use": "As a steroid-sparing agent",
+      "watch": "Effectiveness is uncertain, based on conflicting case reports.",
+      "standing": "In use"
+    },
+    {
+      "text": "Antituberculosis drugs, such as rifampicin, have been reported to be effective in a small number of patients with CLIPPERS, even when they did not have tuberculosis. This has led to a hypothesis that the disease may be related to a specific type of immune response (Th17-mediated) that these drugs can inhibit. However, this is based on very limited evidence.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Mele et al found that CLIPPERS syndrome is an autoimmune disease mediated by Th17, and found that NF-κB can promote the differentiation and function of Th17, while rifampicin can inhibit the NF-κB pathway and thus inhibit the function of Th17. It was also found that in the absence of corticosteroids, only 3 anti-tuberculosis drugs (rifampicin, isoniazid, and pyrazinamide) could significantly improve the clinical symptoms and imaging changes in patients with CLIPPERS."
+        }
+      ],
+      "name": "Antituberculosis drugs (e.g., rifampicin)",
+      "use": "As a potential treatment based on a theoretical mechanism",
+      "watch": "Evidence is from a very small number of cases. It is not a standard treatment.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "CLIPPERS is not considered to be an inherited condition. There is no known genetic predisposition, and it typically occurs sporadically, meaning it happens by chance and is not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S9",
+          "quote": "There is no genetic predisposition for CLIPPERS"
+        },
+        {
+          "src": "S3",
+          "quote": "It may occur sporadically worldwide, without a clear geographical or ethnic predisposition."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "Because it is not inherited, there is no increased risk for other family members to develop the condition. It is not linked to a specific gene that can be passed down.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "There is no genetic predisposition for CLIPPERS"
+        }
+      ],
+      "q": "What is the risk for my children or siblings?"
+    }
+  ],
+  "living": [
+    {
+      "text": "CLIPPERS is a chronic condition that requires long-term treatment and monitoring. People with CLIPPERS need to take their medicines as prescribed and attend regular follow-up appointments, including MRI scans, to check for any signs of relapse.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For long-term management, sustained immunosuppression is usually required to prevent relapses."
+        },
+        {
+          "src": "S9",
+          "quote": "The therapeutic effect can be monitored by regular clinical examination and continuous head MRI (once every 3 months)."
+        }
+      ],
+      "title": "Long-term management"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is CLIPPERS a disease in its own right?",
+      "a": {
+        "text": "Some experts believe CLIPPERS is a distinct, independent inflammatory disorder.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "Due to the lack of specific biomarkers, it remains a debated issue whether CLIPPERS is an independent new disorder."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other experts think it might not be a single disease, but rather a syndrome that can be caused by several different underlying conditions, or even a pre-malignant state that can progress to lymphoma.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "As a result, some have proposed that CLIPPERS might represent a pre-malignancy state or simply an initial clinical syndrome of a variety of possible etiologies."
+          },
+          {
+            "src": "S9",
+            "quote": "They also presented 3 hypotheses for CLIPPERS: CLIPPERS only is a clinical preexisting or abnormal manifestation of definite diseases, such as autoimmune gliosis, primary angiitis of central nervous system, systemic and localized CNS lymphoma, and possibly other diseases; CLIPPERS may be a pre-lymphoma state that may progress to high-grade lymphoma with similar or similar pathophysiological processes as described in lymphomatous granulomatosis; and CLIPPERS may correspond to an unknown inflammatory disease."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the best long-term treatment strategy?",
+      "a": {
+        "text": "In published reports, no relapses happened when people kept taking more than 20 mg of steroids a day.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "In the literature, no relapse occurred when chronic corticosteroid therapy was maintained above 20 mg per day."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another view is that the side effects of long-term steroids are too great, and that steroid-sparing agents should be used to allow for a lower steroid dose or even complete withdrawal.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "However, steroids side effects led to propose corticosteroid-sparing therapies."
+          },
+          {
+            "src": "S8",
+            "quote": "Azathioprine without GCS may be effective to maintain remission."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the chance that this is CLIPPERS and not another condition like lymphoma or an infection?",
+        "Do I need a brain biopsy to confirm the diagnosis, and what are the risks?",
+        "What tests will you do to check for any associated cancer?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How quickly should I expect to see an improvement in my symptoms?",
+        "What are the main side effects of the steroids I am taking, and how can I manage them?",
+        "When will you start a steroid-sparing medicine, and what are its benefits and risks?"
+      ]
+    },
+    {
+      "when": "For long-term care",
+      "qs": [
+        "How will we know if the disease is coming back, and what should I do if I notice new symptoms?",
+        "How often will I need MRI scans and blood tests?",
+        "Is there a support group or other resources you can recommend for people with CLIPPERS?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of CLIPPERS is not known. It is thought to be an autoimmune condition, but the specific trigger and the exact target of the immune attack have not been identified.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Chronic lymphocytic inflammation with pontine perivascular enhancement responsive to steroids is a rare, subacute inflammatory disorder of the central nervous system with an unknown etiology."
+        },
+        {
+          "src": "S9",
+          "quote": "Since specific antibodies and target autoantigens have not been found so far, it is presumed to be an organ autoimmune disease."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear whether CLIPPERS is a single, distinct disease or a syndrome that can be caused by several different underlying problems.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The pathophysiology of this condition is not fully elucidated, and it is not yet clear whether CLIPPERS is a disease in its own right or is the culmination of several already known syndromes."
+        }
+      ]
+    },
+    {
+      "text": "There is no specific blood test or cerebrospinal fluid test that can diagnose CLIPPERS.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "A specific biomarker of serum or cerebrospinal fluid (CSF) for this condition has not been discovered."
+        },
+        {
+          "src": "S11",
+          "quote": "The exact pathogenesis of CLIPPERS remains unclear, and specific diagnostic biomarkers are not available."
+        }
+      ]
+    },
+    {
+      "text": "The best long-term treatment plan is not standardized.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Unfortunately, no controlled therapy studies for CLIPPERS have been performed yet, and no therapeutic recommendations exist."
+        },
+        {
+          "src": "S9",
+          "quote": "There are currently no CLIPPERS treatment guidelines."
+        }
+      ]
+    }
+  ]
+}

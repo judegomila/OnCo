@@ -1,0 +1,574 @@
+{
+  "orpha": "289560",
+  "slug": "mitochondrial-membrane-protein-associated-neurodegeneration",
+  "name": "Mitochondrial membrane protein-associated neurodegeneration",
+  "synonyms": [
+    "MPAN",
+    "NBIA due to C19orf12 mutation",
+    "NBIA4",
+    "Neurodegeneration with brain iron accumulation due to C19orf12 mutation",
+    "Neurodegeneration with brain iron accumulation type 4"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S3": {
+      "label": "Gnutti 2025: An Update and Perspectives on Mitochondrial Membrane Protein-Associated Neurodegeneration and <i>C19orf12</i> Research",
+      "url": "https://doi.org/10.3390/brainsci15080777",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Iankova 2024: Phenotype and natural history of mitochondrial membrane protein-associated neurodegeneration",
+      "url": "https://doi.org/10.1093/brain/awad357",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "MPAN is a rare inherited condition that causes iron to build up in the brain. It usually starts in childhood or early adulthood and slowly affects walking, speech, and thinking over many years.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Mitochondrial Membrane Protein-associated Neurodegeneration is a rare monogenic form of neurodegeneration characterized by iron accumulation in the brain."
+      },
+      {
+        "src": "S3",
+        "quote": "The onset occurs in childhood (juvenile form) or in early adulthood (adult form); the progression is slow; and most patients survive well into adulthood."
+      },
+      {
+        "src": "S3",
+        "quote": "Common symptoms at the onset are walking and gait changes such as toe walking, spastic gait, and frequent falls; spasticity, predominantly in the lower limbs; psychiatric abnormalities including anxiety, inattention, and hyperactivity; and vision impairment associated with optic atrophy."
+      },
+      {
+        "src": "S3",
+        "quote": "Progressive dystonia involving hands and feet or more generalized, dysarthria, dysphagia, cognitive decline, and parkinsonism are common clinical features, with severe dementia, spasticity, hyper-reflexia, dystonia, and parkinsonism being most prominent in the end stage of the disorder."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "MPAN is a very rare inherited neurologic disorder in the neurodegeneration with brain iron accumulation (NBIA) group. It is caused by changes in the C19orf12 gene, which makes a protein found in the outer membrane of mitochondria. Most people inherit two changed copies, one from each parent, but a smaller group has one changed copy that acts in a dominant way.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "MPAN is a very rare inherited neurologic disorder with an estimated prevalence of one in 1,000,000 and a lifetime risk of 0.01 per 100,000."
+        },
+        {
+          "src": "S3",
+          "quote": "The disorder is included in the NBIA category, representing about 5–10% of all NBIA patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Generally, it is due to biallelic, loss-of-function (LOF) variants (autosomal recessive pattern, AR-MPAN) in the C19orf12 gene, even though patients with autosomal dominant transmission (AD-MPAN) or de novo heterozygous variants have been described."
+        },
+        {
+          "src": "S3",
+          "quote": "Cellular fractionation and in vitro import approaches indicated the association with the outer membrane of mitochondria and the localization in membrane-associated mitochondria (MAM), regions of tight contact between ER and mitochondria."
+        }
+      ]
+    },
+    {
+      "text": "The first signs are often walking changes such as toe walking, a stiff gait, and frequent falls, along with stiffness in the legs. Behavioural changes such as anxiety, inattention, and hyperactivity, and vision problems from optic atrophy are also common early features. Over time, people may develop dystonia, speech and swallowing difficulties, cognitive decline, and parkinsonism.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Common symptoms at the onset are walking and gait changes such as toe walking, spastic gait, and frequent falls; spasticity, predominantly in the lower limbs; psychiatric abnormalities including anxiety, inattention, and hyperactivity; and vision impairment associated with optic atrophy."
+        },
+        {
+          "src": "S3",
+          "quote": "Progressive dystonia involving hands and feet or more generalized, dysarthria, dysphagia, cognitive decline, and parkinsonism are common clinical features, with severe dementia, spasticity, hyper-reflexia, dystonia, and parkinsonism being most prominent in the end stage of the disorder."
+        }
+      ]
+    },
+    {
+      "text": "A brain scan is a vital part of finding the cause. It usually shows dark spots in the globus pallidus and substantia nigra on specific images. This darkness shows iron building up. A bright line inside the globus pallidus, known as the internal medullary lamina, is a strong sign of MPAN. It can look like the “eye of the tiger” sign found in another NBIA type. A genetic test then proves the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The detection of signs indicative of iron accumulation in the basal ganglia is an essential step for the diagnosis of MPAN (or more generally of NBIA), then confirmed by the genetic workup."
+        },
+        {
+          "src": "S3",
+          "quote": "Typical MRI features observed on T2/T2*-weighted images or susceptibility-weighted imaging sequences are bilaterally symmetric hypointensities of the globus pallidus (GP) and the substantia nigra (SN)."
+        },
+        {
+          "src": "S3",
+          "quote": "A typical radiological sign of MPAN is the presence of a band of high signal intensity in the GP, called the internal medullary lamina. This sign, although not pathognomonic, is highly specific to MPAN and can be mistaken for the “eye of the tiger” sign, a typical finding in PKAN."
+        }
+      ]
+    },
+    {
+      "text": "In a study of 85 people with MPAN, the middle age at start was 9 years. The middle time before diagnosis was 5 years. The most common signs were walking problems (99%), pyramidal involvement (95%), slurred speech (90%), and vision issues (82%). After 16 years with the condition, half the patients needed a wheelchair. The disease usually gets worse slowly and then stops getting worse.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We investigated 85 MPAN patients cross-sectionally, with functional outcome data collected in 45. Median age at onset was 9 years and the median diagnostic delay was 5 years."
+        },
+        {
+          "src": "S4",
+          "quote": "The most common findings were gait disturbance (99%), pyramidal involvement (95%), dysarthria (90%), vision disturbances (82%), with all but dysarthria presenting early in the disease course."
+        },
+        {
+          "src": "S4",
+          "quote": "After 16 years with the disease, 50% of patients were wheelchair dependent."
+        },
+        {
+          "src": "S3",
+          "quote": "The onset occurs in childhood (juvenile form) or in early adulthood (adult form); the progression is slow; and most patients survive well into adulthood."
+        },
+        {
+          "src": "S3",
+          "quote": "Subsequently, a plateau phase occurs, marked by a stabilization of the symptoms."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is currently aimed at symptoms rather than the underlying cause. Medicines such as baclofen and trihexyphenidyl, botulinum toxin injections, and deep brain stimulation of the globus pallidus are used to ease dystonia and spasticity. Levodopa may help parkinsonism in some people. An iron-removing medicine called deferiprone has been tried in a few patients, and it was given as compassionate therapy rather than in a formal trial.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment is generally symptomatic."
+        },
+        {
+          "src": "S3",
+          "quote": "Baclofen, trihexyphenidyl, intramuscular botulinum toxin, and bilateral pallidal deep brain stimulation are used to mitigate dystonia and spasticity."
+        },
+        {
+          "src": "S3",
+          "quote": "Levodopa can be used for parkinsonism with variable response."
+        },
+        {
+          "src": "S3",
+          "quote": "A few patients have been treated with deferiprone, an iron-chelating agent that permeates the blood–brain barrier."
+        },
+        {
+          "src": "S3",
+          "quote": "It is important to emphasize that deferiprone was administered as compassionate therapy, not within the framework of a clinical trial."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "MPAN is a very rare inherited neurologic disorder with an estimated prevalence of one in 1,000,000 and a lifetime risk of 0.01 per 100,000."
+        }
+      ],
+      "value": "1 in 1,000,000"
+    },
+    {
+      "text": "Typical age at onset",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Median age at onset was 9 years and the median diagnostic delay was 5 years."
+        }
+      ],
+      "value": "9 years (median)"
+    },
+    {
+      "text": "Time to diagnosis",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Median age at onset was 9 years and the median diagnostic delay was 5 years."
+        }
+      ],
+      "value": "5 years (median delay)"
+    },
+    {
+      "text": "Wheelchair use after 16 years",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "After 16 years with the disease, 50% of patients were wheelchair dependent."
+        }
+      ],
+      "value": "50% of patients"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the C19orf12 gene means the protein it makes does not work properly. This protein is found in the outer membrane of mitochondria and is thought to help move lipids between parts of the cell.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Generally, it is due to biallelic, loss-of-function (LOF) variants (autosomal recessive pattern, AR-MPAN) in the C19orf12 gene, even though patients with autosomal dominant transmission (AD-MPAN) or de novo heterozygous variants have been described."
+        },
+        {
+          "src": "S3",
+          "quote": "Cellular fractionation and in vitro import approaches indicated the association with the outer membrane of mitochondria and the localization in membrane-associated mitochondria (MAM), regions of tight contact between ER and mitochondria."
+        },
+        {
+          "src": "S3",
+          "quote": "Data from co-immunoprecipitation and silencing experiments revealed a possible role as a lipid droplet–mitochondrial connector, participating in the control of lipid turnover and FA utilization in mitochondria."
+        }
+      ]
+    },
+    {
+      "text": "Without enough working protein, cells show problems with lipid handling, mitochondrial function, and iron balance. Iron then builds up in certain areas of the brain, especially the globus pallidus and substantia nigra.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "They indicate that defective C19orf12 affects lipid metabolism, mitochondrial function, autophagy flux, and intracellular iron homeostasis."
+        },
+        {
+          "src": "S3",
+          "quote": "The first examination of a brain from a MPAN patient reported the presence of iron deposits, enriched in the GP and SN."
+        }
+      ]
+    },
+    {
+      "text": "MPAN is a rare inherited form of brain degeneration. It is caused by a single gene. Iron builds up in the brain. Early signs can include changes in walking and gait, such as toe walking, a stiff gait, and frequent falls. Stiffness, mostly in the legs, is common. Mental health problems, such as anxiety, inattention, and hyperactivity, can occur. Vision problems, linked to optic nerve damage, are also common. Over time, people may develop progressive twisting movements in the hands and feet, or more widespread. Slurred speech, difficulty swallowing, and cognitive decline are common. Parkinsonism is also common. In the later stages, severe dementia, stiffness, exaggerated reflexes, twisting movements, and parkinsonism are most prominent.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mitochondrial Membrane Protein-associated Neurodegeneration is a rare monogenic form of neurodegeneration characterized by iron accumulation in the brain."
+        },
+        {
+          "src": "S3",
+          "quote": "Common symptoms at the onset are walking and gait changes such as toe walking, spastic gait, and frequent falls; spasticity, predominantly in the lower limbs; psychiatric abnormalities including anxiety, inattention, and hyperactivity; and vision impairment associated with optic atrophy."
+        },
+        {
+          "src": "S3",
+          "quote": "Progressive dystonia involving hands and feet or more generalized, dysarthria, dysphagia, cognitive decline, and parkinsonism are common clinical features, with severe dementia, spasticity, hyper-reflexia, dystonia, and parkinsonism being most prominent in the end stage of the disorder."
+        }
+      ]
+    },
+    {
+      "text": "Over many years, the damage spreads and more symptoms appear, such as dystonia, swallowing problems, and cognitive decline. The disease usually progresses slowly and then reaches a plateau, though some people progress faster.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The onset occurs in childhood (juvenile form) or in early adulthood (adult form); the progression is slow; and most patients survive well into adulthood. However, some adult patients with rapid progression have been described."
+        },
+        {
+          "src": "S3",
+          "quote": "Subsequently, a plateau phase occurs, marked by a stabilization of the symptoms."
+        },
+        {
+          "src": "S3",
+          "quote": "Progressive dystonia involving hands and feet or more generalized, dysarthria, dysphagia, cognitive decline, and parkinsonism are common clinical features, with severe dementia, spasticity, hyper-reflexia, dystonia, and parkinsonism being most prominent in the end stage of the disorder."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The juvenile form usually starts between 3 and 16 years. Early signs are often walking changes, leg stiffness, and behavioural or attention problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Age of onset Typically, between 3 and 16 years (juvenile form), but can also occur in early adulthood."
+        },
+        {
+          "src": "S3",
+          "quote": "Common symptoms at the onset are walking and gait changes such as toe walking, spastic gait, and frequent falls; spasticity, predominantly in the lower limbs; psychiatric abnormalities including anxiety, inattention, and hyperactivity; and vision impairment associated with optic atrophy."
+        }
+      ],
+      "age": "Childhood (3 to 16 years)",
+      "title": "Childhood"
+    },
+    {
+      "text": "The adult form can start in early adulthood. Some adults may have a faster progression than others.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Age of onset Typically, between 3 and 16 years (juvenile form), but can also occur in early adulthood."
+        },
+        {
+          "src": "S3",
+          "quote": "However, some adult patients with rapid progression have been described."
+        }
+      ],
+      "age": "Early adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Brain: Iron builds up in the globus pallidus and substantia nigra, and in some people also in the caudate and putamen. The optic nerve can also be affected, leading to vision loss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Typical MRI features observed on T2/T2*-weighted images or susceptibility-weighted imaging sequences are bilaterally symmetric hypointensities of the globus pallidus (GP) and the substantia nigra (SN)."
+        },
+        {
+          "src": "S3",
+          "quote": "In older patients with long disease duration and/or late onset, signs of iron deposits were observed also in the caudate nucleus and putamen together with cerebellar and cortical atrophy."
+        },
+        {
+          "src": "S3",
+          "quote": "Loss of myelin was seen in the pyramidal tracts of the spinal cord and optic nerve."
+        },
+        {
+          "src": "S3",
+          "quote": "Vision impairment due to optic atrophy"
+        }
+      ],
+      "part": "Brain and eyes",
+      "name": "Brain and eyes"
+    },
+    {
+      "text": "Stiffness (spasticity), dystonia, and parkinsonism affect walking and daily tasks. Frequent falls are common.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Common symptoms at the onset are walking and gait changes such as toe walking, spastic gait, and frequent falls; spasticity, predominantly in the lower limbs; psychiatric abnormalities including anxiety, inattention, and hyperactivity; and vision impairment associated with optic atrophy."
+        },
+        {
+          "src": "S3",
+          "quote": "Progressive dystonia involving hands and feet or more generalized, dysarthria, dysphagia, cognitive decline, and parkinsonism are common clinical features, with severe dementia, spasticity, hyper-reflexia, dystonia, and parkinsonism being most prominent in the end stage of the disorder."
+        }
+      ],
+      "part": "Muscles and movement",
+      "name": "Muscles and movement"
+    },
+    {
+      "text": "Other body systems can be affected. Problems with the heart, muscles, gut, and urinary or reproductive systems can occur. People with advanced disease often have significant weight loss. They may also have bowel and/or bladder incontinence. They may need a wheelchair.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A multisystem involvement can appear, with the presence of heart, muscle, gastro-intestinal, and urogenital tract problems."
+        },
+        {
+          "src": "S3",
+          "quote": "People with advanced disease often present with marked weight loss and bowel and/or bladder incontinence, and may require the use of a wheelchair."
+        }
+      ],
+      "part": "Heart, gut, and bladder",
+      "name": "Heart, gut, and bladder"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A brain scan is a key step in diagnosis. It shows dark areas in the globus pallidus and substantia nigra on certain sequences, and a bright band inside the globus pallidus that is highly specific for MPAN. This can be mistaken for the “eye of the tiger” sign of another NBIA type, so genetic testing is needed to confirm.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The detection of signs indicative of iron accumulation in the basal ganglia is an essential step for the diagnosis of MPAN (or more generally of NBIA), then confirmed by the genetic workup."
+        },
+        {
+          "src": "S3",
+          "quote": "Typical MRI features observed on T2/T2*-weighted images or susceptibility-weighted imaging sequences are bilaterally symmetric hypointensities of the globus pallidus (GP) and the substantia nigra (SN)."
+        },
+        {
+          "src": "S3",
+          "quote": "A typical radiological sign of MPAN is the presence of a band of high signal intensity in the GP, called the internal medullary lamina. This sign, although not pathognomonic, is highly specific to MPAN and can be mistaken for the “eye of the tiger” sign, a typical finding in PKAN."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing looks for changes in the C19orf12 gene. Most people have two changed copies (one from each parent), but some have one changed copy that acts in a dominant way. In a study of 85 people, the median delay to diagnosis was 5 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Generally, it is due to biallelic, loss-of-function (LOF) variants (autosomal recessive pattern, AR-MPAN) in the C19orf12 gene, even though patients with autosomal dominant transmission (AD-MPAN) or de novo heterozygous variants have been described."
+        },
+        {
+          "src": "S4",
+          "quote": "We investigated 85 MPAN patients cross-sectionally, with functional outcome data collected in 45. Median age at onset was 9 years and the median diagnostic delay was 5 years."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "MPAN can be mistaken for several other conditions, including Behr syndrome, pallido-pyramidal syndrome, amyotrophic lateral sclerosis, and hereditary spastic paraplegia. The brain scan finding of iron build-up in the basal ganglia helps point the diagnosis in the right direction, and genetic testing confirms it.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Noteworthy, MPAN clinical features may show a great variability among patients, and the symptomatology may mimic other disorders, such as Behr syndrome, pallido-pyramidal syndrome, amyotrophic lateral sclerosis, or hereditary spastic paraplegia."
+        },
+        {
+          "src": "S3",
+          "quote": "The MRI finding of iron accumulation in the basal ganglia is relevant to orient the diagnosis correctly."
+        },
+        {
+          "src": "S3",
+          "quote": "The detection of signs indicative of iron accumulation in the basal ganglia is an essential step for the diagnosis of MPAN (or more generally of NBIA), then confirmed by the genetic workup."
+        }
+      ],
+      "name": "Behr syndrome, pallido-pyramidal syndrome, ALS, hereditary spastic paraplegia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Baclofen is used in MPAN to ease spasticity and dystonia.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Baclofen, trihexyphenidyl, intramuscular botulinum toxin, and bilateral pallidal deep brain stimulation are used to mitigate dystonia and spasticity."
+        }
+      ],
+      "name": "Baclofen",
+      "use": "To ease spasticity and dystonia",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Trihexyphenidyl is a medicine that can help with movement problems. It is used in MPAN to ease dystonia and spasticity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Baclofen, trihexyphenidyl, intramuscular botulinum toxin, and bilateral pallidal deep brain stimulation are used to mitigate dystonia and spasticity."
+        }
+      ],
+      "name": "Trihexyphenidyl",
+      "use": "To ease dystonia and spasticity",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Botulinum toxin is injected into muscles to reduce stiffness and abnormal postures. It is used in MPAN to ease dystonia and spasticity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Baclofen, trihexyphenidyl, intramuscular botulinum toxin, and bilateral pallidal deep brain stimulation are used to mitigate dystonia and spasticity."
+        }
+      ],
+      "name": "Botulinum toxin",
+      "use": "To ease dystonia and spasticity",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Deep brain stimulation of the globus pallidus is a surgical procedure that uses electrical signals to help control movement problems. It is used in MPAN to ease dystonia and spasticity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Baclofen, trihexyphenidyl, intramuscular botulinum toxin, and bilateral pallidal deep brain stimulation are used to mitigate dystonia and spasticity."
+        }
+      ],
+      "name": "Bilateral pallidal deep brain stimulation",
+      "use": "To ease dystonia and spasticity",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Levodopa is a medicine that can help with parkinsonism. In MPAN, the response is variable, meaning it helps some people more than others.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Levodopa can be used for parkinsonism with variable response."
+        }
+      ],
+      "name": "Levodopa",
+      "use": "To help with parkinsonism",
+      "watch": "Variable response",
+      "standing": "In use"
+    },
+    {
+      "text": "Deferiprone is an iron-removing medicine that can cross into the brain. It has been tried in a few people with MPAN as compassionate therapy, not in a formal trial. In two people it was associated with stable symptoms, but in others there was no benefit or it had to be stopped because of side effects or worsening.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A few patients have been treated with deferiprone, an iron-chelating agent that permeates the blood–brain barrier."
+        },
+        {
+          "src": "S3",
+          "quote": "In two patients, the treatment was associated with stabilization of the symptomatology; in the others, there was no benefit, even in the presence of reduction of iron content in the SN, or the drug had to be discontinued because of side effects or worsening of the clinical features."
+        },
+        {
+          "src": "S3",
+          "quote": "It is important to emphasize that deferiprone was administered as compassionate therapy, not within the framework of a clinical trial."
+        }
+      ],
+      "name": "Deferiprone",
+      "use": "To remove iron from the brain",
+      "watch": "Side effects or worsening in some; no benefit in others; given as compassionate therapy, not in a trial",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Most people with MPAN inherit two changed copies of the C19orf12 gene, one from each parent. This is called autosomal recessive inheritance. A smaller group has one changed copy that acts in a dominant way, and some of these changes are new or come from a parent with a mosaic pattern.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Generally, it is due to biallelic, loss-of-function (LOF) variants (autosomal recessive pattern, AR-MPAN) in the C19orf12 gene, even though patients with autosomal dominant transmission (AD-MPAN) or de novo heterozygous variants have been described."
+        },
+        {
+          "src": "S3",
+          "quote": "These variants are indels or nonsense changes that induce premature termination of the coding sequence and localize on the last exon of the gene. They are associated with a dominant pattern of inheritance or are de novo variants, as confirmed by the description of heterozygous MPAN patients that are offspring of mosaic individuals."
+        }
+      ],
+      "q": "How is MPAN inherited, and what does that mean for my family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The disease usually progresses slowly and then reaches a plateau. Some people may need a wheelchair after many years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The onset occurs in childhood (juvenile form) or in early adulthood (adult form); the progression is slow; and most patients survive well into adulthood."
+        },
+        {
+          "src": "S3",
+          "quote": "Subsequently, a plateau phase occurs, marked by a stabilization of the symptoms."
+        },
+        {
+          "src": "S4",
+          "quote": "After 16 years with the disease, 50% of patients were wheelchair dependent."
+        }
+      ],
+      "title": "Daily life and planning"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What are the most likely next steps to confirm the diagnosis?",
+        "Which brain scan findings are most helpful for MPAN?",
+        "How soon can we start genetic testing, and what will it show?"
+      ]
+    },
+    {
+      "when": "When planning treatment",
+      "qs": [
+        "Which symptoms can be treated, and which medicines are most likely to help?",
+        "What are the main risks or limits of the treatments being considered?",
+        "How will we know if a treatment is working, and how often should we review it?"
+      ]
+    },
+    {
+      "when": "For the family and future",
+      "qs": [
+        "What does the inheritance pattern mean for my siblings and future children?",
+        "What support services are available for school, work, or daily living?",
+        "Are there any clinical trials or research studies we could consider?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact biological function of the C19orf12 protein is not yet known. Researchers do not fully understand how the protein connects to the biological processes it affects, and this is a major limit in finding targeted treatments.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We do not know the biological function of the C19orf12 protein yet."
+        },
+        {
+          "src": "S3",
+          "quote": "The molecular connection linking the protein with these biological processes is poorly understood, and this is a major limitation in the search for targeted therapeutic strategies for the disease."
+        }
+      ]
+    },
+    {
+      "text": "More research is needed to understand how the biochemical changes in neural cells lead to cell death and to find new treatment targets.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Future studies will have to investigate the relevance and impact of these biochemical changes in neural cells and their connection with neural cell death, hopefully identifying molecular targets amenable to drug discovery."
+        }
+      ]
+    }
+  ]
+}

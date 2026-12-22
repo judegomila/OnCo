@@ -1,0 +1,562 @@
+{
+  "orpha": "2131",
+  "slug": "alternating-hemiplegia-of-childhood",
+  "name": "Alternating hemiplegia of childhood",
+  "synonyms": [
+    "AHC"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2131",
+      "url": "https://www.orpha.net/en/disease/detail/2131",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Samanta 2020: Management of Alternating Hemiplegia of Childhood: A Review",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2019.10.003",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Jasien 2019: Cognitive, adaptive, and behavioral profiles and management of alternating hemiplegia of childhood",
+      "url": "https://doi.org/10.1111/dmcn.14077",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Cordani 2025: Practical management of repeated life-threatening status epilepticus in Alternating Hemiplegia of Childhood: Case report and literature review",
+      "url": "https://doi.org/10.1002/epd2.70031",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "B 2026: Case Report: Dental management of an 8-year-old child with alternating hemiplegia of childhood under general anesthesia: clinical challenges and multidisciplinary considerations",
+      "url": "https://doi.org/10.3389/fdmed.2026.1940425",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Capuano 2020: Alternating Hemiplegia of Childhood: Understanding the Genotype-Phenotype Relationship of ATP1A3 Variations",
+      "url": "https://doi.org/10.2147/tacg.s210325",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Pavone 2022: Alternating hemiplegia of childhood: a distinct clinical entity and ATP1A3-related disorders: A narrative review",
+      "url": "https://doi.org/10.1097/md.0000000000029413",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Maas 2018: Benign nocturnal alternating hemiplegia of childhood: A clinical and nomenclatural reappraisal",
+      "url": "https://doi.org/10.1016/j.ejpn.2018.07.012",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Ananthavarathan 2023: Alternating hemiplegia of childhood",
+      "url": "https://doi.org/10.1016/b978-0-12-823356-6.00005-6",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Panagiotakaki 2010: Evidence of a non-progressive course of alternating hemiplegia of childhood: study of a large cohort of children and adults",
+      "url": "https://doi.org/10.1093/brain/awq295",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Patel 2025: Natural History of Alternating Hemiplegia of Childhood: Vulnerabilities in Early Childhood and Predictive Factors for Long-Term Outcomes",
+      "url": "https://doi.org/10.1002/cns3.70037",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Alternating Hemiplegia of Childhood (AHC) is a serious brain disorder. It starts in infancy with repeated episodes of weakness on one side of the body. Other sudden events can also happen, such as seizures, muscle stiffness, stiffening spells, strange eye movements, or problems with automatic body functions.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Alternating hemiplegia of childhood is a severe neurological disorder with infantile-onset recurrent episodes of hemiplegia on either side of the body and other paroxysmal events such as seizures, dystonia, tonic episodes, abnormal eye movements or autonomic dysfunction, primarily due to de novo pathogenic mutations in the ATP1A3 gene."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Alternating hemiplegia of childhood (AHC) is a serious brain and nerve condition. It starts in early childhood. It causes repeated attacks of weakness on one side of the body. The side can change. Other sudden events can also happen. These include seizures, stiff or twisted movements, abnormal eye movements, or problems with automatic body functions. Most cases are caused by a new harmful change in the ATP1A3 gene. This gene makes part of a pump that keeps the balance of ions in nerve cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Alternating hemiplegia of childhood is a severe neurological disorder with infantile-onset recurrent episodes of hemiplegia on either side of the body and other paroxysmal events such as seizures, dystonia, tonic episodes, abnormal eye movements or autonomic dysfunction, primarily due to de novo pathogenic mutations in the ATP1A3 gene."
+        },
+        {
+          "src": "S5",
+          "quote": "In over 80% of patients, de novo heterozygous mutations in the ATP1A3 gene, encoding the alpha3 subunit of the Na+/K+ ATPase pump, critical for maintaining neuronal ion balance, is the primary cause."
+        }
+      ]
+    },
+    {
+      "text": "Sudden attacks can include stiffening or twisting spells, eye movement problems, and changes in automatic body functions like pupil size, flushing, or pale skin. These may happen alone or with one-sided weakness. Water, temperature changes, or stress often trigger these episodes, which usually stop when the child sleeps. Apart from these attacks, AHC also involves lasting brain and nerve problems that become more common as the child gets older.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Paroxysmal manifestations include tonic or dystonic spells (either of one limb, one hemibody or generalized), oculomotor abnormalities and dysautonomic phenomena (uni- or bilateral mydriasis, flushing, pallor) may occur alone or in association with hemiplegic attacks."
+        },
+        {
+          "src": "S5",
+          "quote": "Episodes are often triggered by water contact, temperature changes, or stress and usually resolve with sleep."
+        },
+        {
+          "src": "S8",
+          "quote": "Beyond paroxysmal manifestations, AHC is also characterized by persistent, interictal neurological abnormalities, whose prevalence increases with age."
+        }
+      ]
+    },
+    {
+      "text": "Epilepsy affects about 50% of people with AHC, and a subset may develop refractory or super-refractory status epilepticus. The p.Glu815Lys mutation is associated with a more severe phenotype, including drug-resistant epilepsy, profound intellectual disability, and severe dystonia.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "About 50% of AHC patients have epilepsy, and a subset of them may develop refractory or super-refractory status epilepticus."
+        },
+        {
+          "src": "S8",
+          "quote": "Glu815Lys was associated with a more severe phenotype, with drug-resistant epilepsy, profound intellectual disability and severe dystonia as neurological main findings."
+        }
+      ]
+    },
+    {
+      "text": "There is no treatment that changes the course of Alternating Hemiplegia of Childhood (AHC). Flunarizine is the most common drug used to lower how often and how strong the sudden attacks are. Caring for AHC in intensive care is hard because it is unclear how well drugs work. This is especially true for patients with ATP1A3 gene changes that can cause heart issues, such as a short QTc interval. Doctors must choose drugs carefully and watch heart function closely.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Disease-modifying therapy of alternating hemiplegia of childhood does not exist, and several agents such as benzodiazepines, flunarizine, topiramate, ketogenic diet, triheptanoin, steroid, amantadine, memantine, aripiprazole, oral ATP, coenzyme Q, acetazolamide, dextromethorphan, and vagus nerve stimulator have been tried with various rates of success by aborting attacks or reducing the frequency or severity of paroxysmal spells."
+        },
+        {
+          "src": "S10",
+          "quote": "Flunarizine is the most commonly used drug for reducing the frequency and intensity of paroxysmal events."
+        },
+        {
+          "src": "S5",
+          "quote": "Managing AHC in intensive care is challenging due to uncertain drug efficacy, especially in patients with ATP1A3 variants prone to cardiac abnormalities (e.g., short QTc), requiring careful selection of drugs and close monitoring of cardiac function."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "AHC is a rare condition with an estimated prevalence of about 1 in 1,000,000 individuals.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Alternating Hemiplegia of Childhood (AHC) is a rare and complex neurodevelopmental disorder with an estimated prevalence of 1 in 1,000,000 individuals and an annual incidence of less than 1 in 100,000 newborns."
+        }
+      ],
+      "value": "1 in 1,000,000"
+    },
+    {
+      "text": "Changes in the ATP1A3 gene cause more than 70% of Alternating Hemiplegia of Childhood (AHC) cases. Specifically, three common gene changes account for about 60% of all cases. Large studies of the population have confirmed these findings.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "ATP1A3 mutations account for more than 70% of cases of AHC. In particular, three hotspot mutations account for about 60% of all cases, and these data have been confirmed in large population studies."
+        }
+      ],
+      "value": "ATP1A3"
+    },
+    {
+      "text": "About half of people with AHC develop epilepsy. This can be hard to control with medicine.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "About 50% of AHC patients have epilepsy, and a subset of them may develop refractory or super-refractory status epilepticus."
+        }
+      ],
+      "value": "50%"
+    },
+    {
+      "text": "Paroxysmal episodes are frequently triggered by environmental factors such as water, temperature changes, or emotional stress.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Episodes are often triggered by water contact, temperature changes, or stress and usually resolve with sleep."
+        }
+      ],
+      "value": "Triggers"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Sudden heart events, such as irregular heartbeats or the heart stopping, can be life-threatening. This may be due to underlying heart problems or issues with automatic body control.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Sudden cardiac events, like arrhythmias or cardiac arrest, can be life‐threatening, potentially due to underlying cardiac abnormalities or dysautonomia."
+        }
+      ],
+      "sign": "Irregular heartbeat or sudden collapse"
+    }
+  ],
+  "how": [
+    {
+      "text": "A new mutation occurs in the ATP1A3 gene, which provides instructions for making a protein that helps maintain the electrical balance in nerve cells.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In over 80% of patients, de novo heterozygous mutations in the ATP1A3 gene, encoding the alpha3 subunit of the Na+/K+ ATPase pump, critical for maintaining neuronal ion balance, is the primary cause."
+        }
+      ]
+    },
+    {
+      "text": "This mutation disrupts the sodium-potassium pump, leading to an imbalance of ions and an overly excited state in the brain's nerve networks.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Pathogenic ATP1A3 variants perturb Na+‐K+ ATPase pump function, potentially increasing intracellular calcium levels, leading to cell death, and inhibiting KATP channels, resulting in an excitatory state."
+        }
+      ]
+    },
+    {
+      "text": "Lower activity of the alpha 3 part of the sodium-potassium pump is believed to mess with how brain cells take back chemicals. This leads to abnormal nerve firing. Doctors think this process causes the sudden attacks seen in AHC.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Functionally, reduced α 3 subunit activity impairs the maintenance of physiological sodium and potassium gradients across neuronal membranes, thereby disrupting neurotransmitter reuptake including that of glutamate and γ -aminobutyric acid (GABA) and promoting abnormal neuronal excitability, which is hypothesized to underlie the paroxysmal manifestations of AHC."
+        }
+      ]
+    },
+    {
+      "text": "These episodes are often set off by external triggers like stress or water, and they typically stop when the person falls asleep.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Episodes are often triggered by water contact, temperature changes, or stress and usually resolve with sleep."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Sudden episodes usually start before the child is 18 months old. The typical starting age is between 3 and 5 months. Strange eye movements are often the first sign of the condition. These eye issues can happen on their own before other sudden attacks begin.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Paroxysmal episodes usually occur before 18 months of age, with a median age of onset of 3–5 months."
+        },
+        {
+          "src": "S8",
+          "quote": "Paroxysmal abnormal ocular movements (including monocular and binocular nystagmus, strabismus, disconjugate gaze, ocular bobbing, ocular flutter) are often the first neurological manifestations, occurring in isolation before the onset of other paroxysmal spells."
+        }
+      ],
+      "age": "Infancy (3-5 months)",
+      "title": "Early Onset"
+    },
+    {
+      "text": "Seizures are uncommon when Alternating Hemiplegia of Childhood (AHC) first starts. However, as the condition progresses, about half of people with AHC report having seizures.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Epileptic seizures are rarely observed at the onset of AHC signs, but during the course of the disorder, they are reported in about 50% of the cases."
+        }
+      ],
+      "age": "Early Childhood",
+      "title": "Seizures"
+    },
+    {
+      "text": "One-sided weakness episodes tend to become less frequent as the child grows older. In one study, cognitive impairment developed slowly during the first two years of life. It then became more noticeable later, reaching a stable level before the age of 10.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The episodes of hemiplegic episodes tend to decrease as the child gets older, and in a recent study by Cordani et al., epileptic seizures were found in 24/39 (62%) of AHC patients, which may have a deleterious role in the course of the disorder."
+        },
+        {
+          "src": "S10",
+          "quote": "According to this study, the cognitive impairment was slow during the first 2 years of life and became more marked subsequently to finally reach a plateau before age 10."
+        }
+      ],
+      "age": "Later Childhood",
+      "title": "Stabilization"
+    }
+  ],
+  "body": [
+    {
+      "text": "Harmful changes in the ATP1A3 gene disturb how the sodium-potassium pump works. This may raise calcium levels inside cells, leading to cell death. It also blocks certain potassium channels, which results in an overactive state.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Pathogenic ATP1A3 variants perturb Na+‐K+ ATPase pump function, potentially increasing intracellular calcium levels, leading to cell death, and inhibiting KATP channels, resulting in an excitatory state."
+        }
+      ],
+      "part": "Brain and Nervous System",
+      "name": "Neurological"
+    },
+    {
+      "text": "The eyes often show abnormal movements, such as nystagmus (involuntary eye shaking) or strabismus (crossed eyes), which can be the first sign of the condition.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Paroxysmal abnormal ocular movements (including monocular and binocular nystagmus, strabismus, disconjugate gaze, ocular bobbing, ocular flutter) are often the first neurological manifestations, occurring in isolation before the onset of other paroxysmal spells."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Ocular"
+    },
+    {
+      "text": "Sudden heart events, like irregular heartbeats or the heart stopping, can be life-threatening. This may be caused by underlying heart problems or issues with automatic body control.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Sudden cardiac events, like arrhythmias or cardiac arrest, can be life‐threatening, potentially due to underlying cardiac abnormalities or dysautonomia."
+        }
+      ],
+      "part": "Heart",
+      "name": "Cardiac"
+    },
+    {
+      "text": "Gastrointestinal dysmotility is very frequent (99-80%).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gastrointestinal dysmotility: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Gastrointestinal Tract",
+      "name": "Gastrointestinal"
+    }
+  ],
+  "checks": [
+    {
+      "text": "People with Alternating Hemiplegia of Childhood (AHC) may develop a condition called Sleep-Induced Spike-Wave Activation Syndrome (SWAS). This was previously known as Electrical Status Epilepticus During Sleep (ESES). Doctors must identify this using EEG monitoring and treat it specifically.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Moreover, subjects with AHC may develop Sleep‐Induced Spike–Wave Activation Syndrome (SWAS, previously termed Electrical Status Epilepticus During Sleep, ESES), which must be identified through EEG monitoring and specifically treated."
+        }
+      ],
+      "organ": "Brain",
+      "test": "EEG monitoring",
+      "who": "People with AHC",
+      "start": "Diagnosis",
+      "repeat": "As needed"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is usually based on the patient's history and clinical signs, using the Aicardi criteria. In more than 80% of patients, the main cause is a new, single-copy mutation in the ATP1A3 gene. This gene makes the alpha3 part of the sodium-potassium pump, which is vital for keeping ion balance in nerve cells.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Diagnosis is usually based on history and clinical grounds using the Aicardi criteria."
+        },
+        {
+          "src": "S5",
+          "quote": "In over 80% of patients, de novo heterozygous mutations in the ATP1A3 gene, encoding the alpha3 subunit of the Na+/K+ ATPase pump, critical for maintaining neuronal ion balance, is the primary cause."
+        }
+      ]
+    },
+    {
+      "text": "As is often seen in people with AHC, tests for metabolic disorders, brain scans, and spinal fluid tests are normal.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Besides, as usually reported in AHC individuals, the results of laboratory analysis for metabolic disorders, brain magnetic resonance imaging (MRI), angiographic MRI, CT scan, and liquoral examination are normal."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "AHC can be mistaken for other conditions that cause episodic weakness or neurological symptoms, such as moyamoya angiopathy or mitochondrial diseases like MELAS.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In the differential diagnosis, moyamoya angiopathy and mitochondrial diseases, such as Kearns Sayre syndrome (KSS), mitochondrial encephalomyopathy, lactic acidosis, and stroke-like episodes (MELAS) should be excluded."
+        }
+      ],
+      "name": "Moyamoya angiopathy and mitochondrial diseases"
+    },
+    {
+      "text": "All patients, which included two new cases and twelve from earlier reports (13 boys, 1 girl, starting between four months and three years old), had episodes of one-sided weakness during sleep. These episodes often started with crying that could not be stopped.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "All patients, i.e. two novel cases and twelve patients identified in the literature (13 boys, 1 girl, age at onset four months to three years), experienced episodes of hemiplegia during nocturnal or daytime sleep heralded by inconsolable crying."
+        }
+      ],
+      "name": "Benign nocturnal alternating hemiplegia of childhood (BNAHC)"
+    },
+    {
+      "text": "When diagnosing Alternating Hemiplegia of Childhood (AHC), doctors should consider other conditions linked to the ATP1A3 gene. These include early-onset infantile epileptic encephalopathy, rapid-onset dystonia-parkinsonism, and others.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Clinical differentiation of AHC should include other disorders of the group of ATP1A3 -related disorders such as early-onset infantile epileptic encephalopathy, rapid-onset dystonia-parkinsonism, and others."
+        }
+      ],
+      "name": "ATP1A3-related disorders"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Flunarizine is the most commonly used drug to reduce how often and how severe the sudden attacks are. Its apparent benefit is based on its use in hundreds of patients, though in studies without a control group. Most reports of other drugs working come from single case reports or small groups of patients.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Flunarizine is the most commonly used drug for reducing the frequency and intensity of paroxysmal events."
+        },
+        {
+          "src": "S3",
+          "quote": "The apparent efficacy of flunarizine is based on its use in hundreds of patients, albeit in open-label experience, but most of the other agents' reports of efficacy were from single case reports or case series of only a handful of patients."
+        }
+      ],
+      "name": "Flunarizine",
+      "use": "To reduce the frequency and severity of paroxysmal events",
+      "watch": "Evidence is based on open-label experience.",
+      "standing": "In use"
+    },
+    {
+      "text": "Treatment of epilepsy in AHC is based on tailored antiepileptic medications, but no single drug has proven definitively effective in controlling epilepsy and status epilepticus.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Treatment is based on tailored antiepileptic medications; however, no single drug has proven definitively effective in controlling epilepsy and SE."
+        },
+        {
+          "src": "S5",
+          "quote": "About 50% of AHC patients have epilepsy, and a subset of them may develop refractory or super-refractory status epilepticus."
+        }
+      ],
+      "name": "Antiepileptic drugs",
+      "use": "To manage epilepsy",
+      "watch": "No single drug is definitively effective for all.",
+      "standing": "In use"
+    },
+    {
+      "text": "For immediate care, doctors remove known triggers and help the child fall asleep early.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Acute treatment consists of removing the known triggers and facilitating early sleep."
+        }
+      ],
+      "name": "Trigger avoidance and sleep induction",
+      "use": "To manage acute paroxysmal events",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "AHC is usually caused by a new (de novo) mutation, meaning it is not inherited from a parent. However, in rare cases, it can be inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Although AHC is a sporadic disorder due to de novo variants, few autosomal dominant inherited cases have been reported."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    },
+    {
+      "text": "Although AHC usually happens by chance from new gene changes, a small number of cases passed from parent to child have been reported.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Although AHC is a sporadic disorder due to de novo variants, few autosomal dominant inherited cases have been reported."
+        }
+      ],
+      "q": "What is the risk for future children?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with AHC also face various mental health and brain issues. The most common is ADHD, which can be treated with medicine.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients with AHC also have a range of neuropsychiatric diagnoses, the most common being ADHD which responds to pharmacotherapy."
+        }
+      ],
+      "title": "Behavioral Health"
+    },
+    {
+      "text": "Besides these, stiffening, twisting, and one-sided or two-sided sudden attacks often bring strong, painful feelings.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In addition to these, tonic, dystonic, and unilateral or bilateral paroxysms often present with high-intensity and painful sensations."
+        }
+      ],
+      "title": "Movement and Mobility"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is AHC a progressive condition?",
+      "a": {
+        "text": "Some studies suggest that the severity of symptoms does not change over time, indicating a non-progressive course.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "When data over the course of the illness were examined for the whole cohort, the severity of symptoms did not appear to change, with the exception of abnormal ocular movements and hypotonia that regressed, but did not disappear into adulthood (from 86 to 36% and 76 to 36%, respectively)."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies indicate that intellectual and non-paroxysmal disability scores worsen during early childhood, suggesting a progressive aspect.",
+        "evidence": [
+          {
+            "src": "S25",
+            "quote": "Intellectual and non-paroxysmal disability indexes (IDS, NPDI) scores as well as the Vineland Adaptive Behavior Composite and its subscales worsened during early childhood, but not in the period after that."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific genetic test confirmed the diagnosis, and what does the mutation mean for my child's health?",
+        "How can we manage the triggers for episodes at home and school?",
+        "What should we do if an episode does not stop with sleep?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the goals of the current medication, and how will we know if it is working?",
+        "Are there any side effects we should watch for with the prescribed drugs?",
+        "How often should we review the treatment plan with the medical team?"
+      ]
+    },
+    {
+      "when": "Long-term Care",
+      "qs": [
+        "What kind of support services are available for my child's development and education?",
+        "How can we prepare for potential emergencies, such as status epilepticus or cardiac events?",
+        "What are the long-term outlooks for my child's independence and quality of life?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not fully understand how AHC links to epilepsy. However, problems with the ATP1A3 gene that stop ions moving correctly may make seizures more likely.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although the precise mechanisms connecting AHC and epilepsy are not entirely understood, the dysfunction of the ATP1A3 gene disrupting ion transport may heighten the susceptibility to seizures."
+        }
+      ]
+    },
+    {
+      "text": "There are no clear treatment plans for managing dangerous sudden attacks or epileptic fits in the intensive care unit.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Currently, there are no specific available therapeutic guidelines, particularly for managing life-threatening paroxysmal and epileptic episodes in the Intensive Care Unit (ICU)."
+        }
+      ]
+    },
+    {
+      "text": "Our findings show that the course of alternating hemiplegia changes a lot and is hard to predict for each person.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Our results provide evidence that the natural history of alternating hemiplegia is highly variable and unpredictable for individual patients."
+        }
+      ]
+    }
+  ]
+}

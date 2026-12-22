@@ -1,0 +1,516 @@
+{
+  "orpha": "480",
+  "slug": "kearns-sayre-syndrome",
+  "name": "Kearns-Sayre syndrome",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S4": {
+      "label": "Al 2018: Anesthetic management of a parturient with Kearns-Sayre syndrome, dual-chamber and VVI implantable defibrillator pacemaker/defibrillator, and preeclampsia for cesarean delivery: A case report and review of the literature",
+      "url": "https://doi.org/10.4103/sja.sja_630_17",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Tsang 2018: Mitochondrial Disorder: Kearns-Sayre Syndrome",
+      "url": "https://doi.org/10.1007/978-3-319-95046-4_30",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Imamura 2019: The necessity of implantable cardioverter defibrillators in patients with Kearns-Sayre syndrome - systematic review of the articles",
+      "url": "https://doi.org/10.1016/j.ijcard.2018.12.064",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Yazdani 2024: Cellular and Molecular Responses to Mitochondrial DNA Deletions in Kearns-Sayre Syndrome: Some Underlying Mechanisms",
+      "url": "https://doi.org/10.1007/s12035-024-03938-7",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Quintos 2016: Efficacy of growth hormone therapy in Kearns-Sayre syndrome: the KIGS experience",
+      "url": "https://doi.org/10.1515/jpem-2016-0172",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Poulton 1994: Are duplications of mitochondrial DNA characteristic of Kearns-Sayre syndrome?",
+      "url": "https://doi.org/10.1093/hmg/3.6.947",
+      "kind": "study"
+    },
+    "S11": {
+      "label": "Yu 2016: Clinical and Brain Magnetic Resonance Imaging Features in a Cohort of Chinese Patients with Kearns-Sayre Syndrome",
+      "url": "https://doi.org/10.4103/0366-6999.183417",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Wiseman 2022: Ventricular arrhythmias in Kearns-Sayre syndrome: A cohort study using the National Inpatient Sample database 2016-2019",
+      "url": "https://doi.org/10.1111/pace.14607",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "Agrawal 2013: Natural history of conduction abnormalities in a patient with Kearns-Sayre syndrome",
+      "url": "https://doi.org/10.1007/s00246-012-0365-x",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Kearns-Sayre syndrome is a rare mitochondrial condition that usually starts before age 20. It weakens the muscles that move the eyes, causes pigment changes in the retina, and can lead to serious heart rhythm problems.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "The onset is usually before 20 years of age."
+      },
+      {
+        "src": "S4",
+        "quote": "Kearns-Sayre syndrome (KSS), a rare form of mitochondrial myopathy, is a triad of chronic progressive external ophthalmoplegia, bilateral pigmentary retinopathy, and cardiac conduction abnormalities."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Kearns-Sayre syndrome is a rare multisystem mitochondrial disorder caused by large-scale deletions of mitochondrial DNA. These deletions impair energy production, particularly affecting tissues with high energy demands such as the brain and muscles.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Kearns-Sayre syndrome (KSS) is a rare multisystem mitochondrial disorder. It is caused by mitochondrial DNA (mtDNA) rearrangements, mostly large-scale deletions of 1.1-10 kb. These deletions primarily affect energy supply through impaired oxidative phosphorylation and reduced ATP production. This impairment gives rise to dysfunction of several tissues, in particular those with high energy demand like brain and muscles."
+        }
+      ]
+    },
+    {
+      "text": "Kearns-Sayre syndrome is a rare muscle disease caused by problems in the cell's energy units, the mitochondria. It is defined by three main signs: slow, ongoing weakness of the eye muscles; a speckled, pigment-changed lining of the back of both eyes; and faults in the heart's electrical conduction. It usually starts before the age of 20. It can also be linked with short height, balance or coordination problems from the cerebellum, and gradually worsening hearing.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Kearns-Sayre syndrome (KSS), a rare form of mitochondrial myopathy, is a triad of chronic progressive external ophthalmoplegia, bilateral pigmentary retinopathy, and cardiac conduction abnormalities."
+        },
+        {
+          "src": "S6",
+          "quote": "The onset is usually before 20 years of age. The fundus shows pigmentary retinopathy, with a salt-and-pepper appearance (Fig. 30.1), but vision remains good in most patients. Systemic involvement includes chronic progressive external ophthalmoplegia (CPEO), with ptosis being the most common complaint, and cardiomyopathy. Other variable features are short stature; cerebellar symptoms; weakness of muscles of the face, pharynx, trunk, or extremities; and progressive hearing loss."
+        }
+      ]
+    },
+    {
+      "text": "Atrioventricular block is the most common cardiac feature, and pacemaker implantation is recommended for advanced block. Some patients may still develop fatal arrhythmias such as ventricular fibrillation.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The most common cardiac feature of Kearns-Sayre syndrome (KSS) is atrioventricular block (AVB), and pacemaker implantations (PMIs) are recommended for KSS patients with advanced AVB. However, some KSS patients develop fatal arrhythmias such as polymorphic ventricular tachycardia (PMVT) and ventricular fibrillation (VF) and die suddenly even after PMIs."
+        }
+      ]
+    },
+    {
+      "text": "Management includes the use of pacemakers or implantable cardioverter-defibrillators for heart rhythm issues, and growth hormone therapy for short stature, though responses to treatment can be variable.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Therefore, a PMI alone may not be sufficient to prevent sudden death, and an ICD implantation should be necessary."
+        },
+        {
+          "src": "S9",
+          "quote": "Our data shows improvement in height SDS in our patient and mixed results in eight additional patients from the KIGS database after treatment with GH."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The onset is usually before 20 years of age."
+        }
+      ],
+      "value": "Usually before 20"
+    },
+    {
+      "text": "Classic triad",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Kearns-Sayre syndrome (KSS), a rare form of mitochondrial myopathy, is a triad of chronic progressive external ophthalmoplegia, bilateral pigmentary retinopathy, and cardiac conduction abnormalities."
+        }
+      ],
+      "value": "Eye muscle weakness, retinal pigment changes, heart block"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "It is caused by mitochondrial DNA (mtDNA) rearrangements, mostly large-scale deletions of 1.1-10 kb."
+        }
+      ],
+      "value": "Mitochondrial DNA deletions"
+    },
+    {
+      "text": "Cardiac risk",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The most common cardiac feature of Kearns-Sayre syndrome (KSS) is atrioventricular block (AVB), and pacemaker implantations (PMIs) are recommended for KSS patients with advanced AVB."
+        }
+      ],
+      "value": "Atrioventricular block"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Sudden death can occur due to fatal heart arrhythmias, even in patients who already have a pacemaker, so any new heart symptoms should be treated as an emergency.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "However, some KSS patients develop fatal arrhythmias such as polymorphic ventricular tachycardia (PMVT) and ventricular fibrillation (VF) and die suddenly even after PMIs."
+        }
+      ],
+      "sign": "New heart symptoms or sudden collapse"
+    }
+  ],
+  "how": [
+    {
+      "text": "Large-scale deletions occur in the mitochondrial DNA.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "It is caused by mitochondrial DNA (mtDNA) rearrangements, mostly large-scale deletions of 1.1-10 kb."
+        }
+      ]
+    },
+    {
+      "text": "These deletions impair the cell's ability to produce energy (ATP) through oxidative phosphorylation.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "These deletions primarily affect energy supply through impaired oxidative phosphorylation and reduced ATP production."
+        }
+      ]
+    },
+    {
+      "text": "Tissues that require a lot of energy, such as the brain and muscles, are particularly affected by this energy shortage.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "This impairment gives rise to dysfunction of several tissues, in particular those with high energy demand like brain and muscles."
+        }
+      ]
+    },
+    {
+      "text": "This leads to the classic symptoms of eye muscle weakness, retinal pigment changes, and heart conduction problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Kearns-Sayre syndrome (KSS), a rare form of mitochondrial myopathy, is a triad of chronic progressive external ophthalmoplegia, bilateral pigmentary retinopathy, and cardiac conduction abnormalities."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In one cohort of patients, the mean age of onset was around 9.6 years.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The mean age of onset was 9.6 ± 4.3 years, with all developing the classic triad at the time of diagnosis."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Early onset"
+    },
+    {
+      "text": "The classic triad of symptoms is typically present at the time of diagnosis, which usually occurs before the age of 20.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The mean age of onset was 9.6 ± 4.3 years, with all developing the classic triad at the time of diagnosis."
+        },
+        {
+          "src": "S6",
+          "quote": "The onset is usually before 20 years of age."
+        }
+      ],
+      "age": "Before 20 years",
+      "title": "Diagnosis"
+    },
+    {
+      "text": "Heart conduction problems can progress over time, with some patients developing complete heart block months to years after an initial bundle branch block.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Heart conduction block was detected in 63.2%, with four initially presenting as bundle branch block and developing into complete atrioventricular block over 3-72 months."
+        }
+      ],
+      "age": "Progressive",
+      "title": "Cardiac progression"
+    }
+  ],
+  "body": [
+    {
+      "text": "The eyes are affected by chronic progressive external ophthalmoplegia and pigmentary retinopathy, though vision often remains good.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The fundus shows pigmentary retinopathy, with a salt-and-pepper appearance (Fig. 30.1), but vision remains good in most patients. Systemic involvement includes chronic progressive external ophthalmoplegia (CPEO), with ptosis being the most common complaint"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eye muscle weakness and retinal changes"
+    },
+    {
+      "text": "The heart is commonly affected by conduction abnormalities, most notably atrioventricular block, for which pacemaker implantation is recommended in advanced cases.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The most common cardiac feature of Kearns-Sayre syndrome (KSS) is atrioventricular block (AVB), and pacemaker implantations (PMIs) are recommended for KSS patients with advanced AVB."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart conduction problems"
+    },
+    {
+      "text": "The brain and central nervous system can show characteristic changes on brain MRI.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Brain MRI showed symmetric high-T2 signals in 100% of cerebral and cerebellar white matter, as well as brainstem, 46.7% of basal ganglia, and 53.3% of thalamus."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain and nervous system changes"
+    },
+    {
+      "text": "Skeletal muscles can show ragged red fibers on biopsy, which are signs of mitochondrial dysfunction.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Skeletal muscle biopsy shows ragged red fibers and abnormal mitochondria."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle weakness and changes"
+    },
+    {
+      "text": "The endocrine system may be affected, leading to short stature and growth hormone deficiency.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Short stature and growth hormone (GH) deficiency have been reported in KSS, but data on GH treatment is limited."
+        }
+      ],
+      "part": "Endocrine system",
+      "name": "Growth and hormonal issues"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is supported by muscle biopsy showing ragged red fibers and genetic testing for mitochondrial DNA deletions.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Skeletal muscle biopsy shows ragged red fibers and abnormal mitochondria."
+        },
+        {
+          "src": "S11",
+          "quote": "Nineteen patients confirmed by muscle biopsy and mtDNA analysis were enrolled."
+        }
+      ]
+    },
+    {
+      "text": "Brain MRI can show characteristic symmetric high-T2 signals in the white matter and deep gray nuclei.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Brain MRI showed symmetric high-T2 signals in 100% of cerebral and cerebellar white matter, as well as brainstem, 46.7% of basal ganglia, and 53.3% of thalamus."
+        }
+      ]
+    },
+    {
+      "text": "Heart conduction problems can be subtle at first.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Neuromuscular and cardiac conduction abnormalities are most commonly involved in these patients, which may have subtle presenting signs."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Chronic progressive external ophthalmoplegia is closely linked to Kearns-Sayre syndrome, but it usually lacks the specific extra copies of mitochondrial DNA found in Kearns-Sayre syndrome.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The phenotypes of Kearns-Sayre syndrome (KSS) and chronic progressive external ophthalmoplegia (CPEO) are closely associated with deletions of mitochondrial DNA (mtDNA). Recent evidence suggesting that more than one type of rearrangement may be present in KSS led us to reinvestigate 18 patients with KSS or CPEO for the presence of mtDNA rearrangements other than deletion. mtDNA duplication was detectable in 10 of 10 patients with KSS, while deletion monomers were the only recombinant mtDNA easily detectable in eight of eight patients with CPEO."
+        }
+      ],
+      "name": "Chronic progressive external ophthalmoplegia (CPEO)"
+    },
+    {
+      "text": "Myotonic dystrophy is a more common genetic disorder that can have similar cardiac features, but it is a different condition.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "We compared the outcomes of KSS to myotonic dystrophy (MD), a more common genetic disorder with similar clinical cardiac features and course."
+        }
+      ],
+      "name": "Myotonic dystrophy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Pacemaker implantation is recommended for patients with advanced atrioventricular block to help manage heart rhythm problems.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The most common cardiac feature of Kearns-Sayre syndrome (KSS) is atrioventricular block (AVB), and pacemaker implantations (PMIs) are recommended for KSS patients with advanced AVB."
+        }
+      ],
+      "name": "Pacemaker implantation",
+      "use": "Heart conduction problems",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Implantable cardioverter-defibrillators (ICDs) may be necessary for some patients because pacemakers alone may not be sufficient to prevent sudden death.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Therefore, a PMI alone may not be sufficient to prevent sudden death, and an ICD implantation should be necessary."
+        }
+      ],
+      "name": "Implantable cardioverter-defibrillator (ICD)",
+      "use": "Prevention of sudden death",
+      "watch": "May be needed in addition to a pacemaker.",
+      "standing": "In use"
+    },
+    {
+      "text": "Growth hormone therapy can be used to treat short stature, though the response to treatment can be mixed.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Our data shows improvement in height SDS in our patient and mixed results in eight additional patients from the KIGS database after treatment with GH."
+        }
+      ],
+      "name": "Growth hormone therapy",
+      "use": "Short stature",
+      "watch": "Response can be variable.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Kearns-Sayre syndrome is usually not inherited from a parent. The mitochondrial DNA deletions that cause it typically occur spontaneously, either at the germ cell level or very early in embryonic development.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Kearns-Sayre syndrome is a rare mitochondrial disorder characterized by large-scale deletion or rearrangement of mitochondrial DNA, which is usually not inherited but occur spontaneously probably at the germ cell level or very early in embryonic development by Mehndiratta et al. (Neurol India 50:162-167, 2002)."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "The condition is usually not inherited but occurs spontaneously.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Kearns-Sayre syndrome is a rare mitochondrial disorder characterized by large-scale deletion or rearrangement of mitochondrial DNA, which is usually not inherited but occur spontaneously probably at the germ cell level or very early in embryonic development by Mehndiratta et al. (Neurol India 50:162-167, 2002)."
+        }
+      ],
+      "q": "What is the chance for a child?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy and delivery can be managed with careful planning, including the use of specific types of anesthesia, for women with Kearns-Sayre syndrome who also have heart devices.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In this report, we show how a combined spinal epidural anesthesia can be useful for cesarean delivery, as we illustrate in a dual-chamber and VVI implantable defibrillator pacemaker/defibrillator parturient with a KSS and preeclampsia."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Regular monitoring of heart rhythm is important, as conduction problems can progress over time.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The clinical features of KSS evolve dynamically, affecting the cardiac conduction system predominantly, highlighting the significance of ECG monitoring."
+        }
+      ],
+      "title": "Heart monitoring"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is a pacemaker enough to prevent sudden death?",
+      "a": {
+        "text": "Some sources suggest that a pacemaker is the main treatment for heart block, but others point out that it may not be enough to prevent all fatal arrhythmias.",
+        "evidence": [
+          {
+            "src": "S13",
+            "quote": "Degeneration of the cardiac conduction system resulting in complete heart block (CHB), ventricular arrhythmias (VA), and sudden cardiac death (SCD) is recognized in patients with Kearns-Sayre syndrome (KSS) and is potentially preventable with permanent pacemaker (PPM) implantation."
+          },
+          {
+            "src": "S7",
+            "quote": "Therefore, a PMI alone may not be sufficient to prevent sudden death, and an ICD implantation should be necessary."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources argue that an implantable cardioverter-defibrillator (ICD) may be necessary because pacemakers alone do not fully prevent sudden death from ventricular arrhythmias.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "Therefore, a PMI alone may not be sufficient to prevent sudden death, and an ICD implantation should be necessary."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "How often will we need to check the heart rhythm?",
+        "What are the signs that the heart condition is getting worse?"
+      ]
+    },
+    {
+      "when": "For heart care",
+      "qs": [
+        "Does my child need a pacemaker or a defibrillator?",
+        "What are the risks of having a heart device?",
+        "How will the heart device affect daily activities?"
+      ]
+    },
+    {
+      "when": "For daily life",
+      "qs": [
+        "What kind of exercise is safe for my child?",
+        "How can we support my child's vision and balance?",
+        "What should we tell the school about my child's condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood why some patients respond to growth hormone therapy while others do not, though it may be related to the presence of growth hormone deficiency or the severity of the mitochondrial dysfunction.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Heterogeneity in responsiveness may relate to presence of GH deficiency or severity of underlying mitochondrial dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "The exact mechanisms behind some of the brain and nerve changes in Kearns-Sayre syndrome are still being studied and are not fully clarified.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Therefore, this paper draws attention towards these relatively underemphasized findings that might further clarify the pathologic cascades following deletions in the mtDNA."
+        }
+      ]
+    }
+  ]
+}

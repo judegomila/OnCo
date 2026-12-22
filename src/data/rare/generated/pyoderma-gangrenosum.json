@@ -1,0 +1,955 @@
+{
+  "orpha": "48104",
+  "slug": "pyoderma-gangrenosum",
+  "name": "Pyoderma gangrenosum",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:48104",
+      "url": "https://www.orpha.net/en/disease/detail/48104",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Maverakis 2018: Diagnostic Criteria of Ulcerative Pyoderma Gangrenosum: A Delphi Consensus of International Experts",
+      "url": "https://doi.org/10.1001/jamadermatol.2017.5980",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Ahronowitz 2012: Etiology and management of pyoderma gangrenosum: a comprehensive review",
+      "url": "https://doi.org/10.2165/11595240-000000000-00000",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Reichrath 2005: Treatment recommendations for pyoderma gangrenosum: an evidence-based review of the literature based on more than 350 patients",
+      "url": "https://doi.org/10.1016/j.jaad.2004.10.006",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "George 2019: Pyoderma gangrenosum - a guide to diagnosis and management ",
+      "url": "https://doi.org/10.7861/clinmedicine.19-3-224",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Zuo 2015: A systematic review of post-surgical pyoderma gangrenosum: identification of risk factors and proposed management strategy",
+      "url": "https://doi.org/10.1016/j.bjps.2014.12.036",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Wollina 2002: Clinical management of pyoderma gangrenosum",
+      "url": "https://doi.org/10.2165/00128071-200203030-00002",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Maverakis 2020: Pyoderma gangrenosum",
+      "url": "https://doi.org/10.1038/s41572-020-0213-x",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Alavi 2017: Pyoderma Gangrenosum: An Update on Pathophysiology, Diagnosis and Treatment",
+      "url": "https://doi.org/10.1007/s40257-017-0251-7",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Maronese 2022: Pyoderma Gangrenosum: An Updated Literature Review on Established and Emerging Pharmacological Treatments",
+      "url": "https://doi.org/10.1007/s40257-022-00699-8",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Marzano 2016: Pyoderma gangrenosum and its syndromic forms: evidence for a link with autoinflammation",
+      "url": "https://doi.org/10.1111/bjd.14691",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Ahn 2018: Pyoderma gangrenosum: a review of pathogenesis and treatment",
+      "url": "https://doi.org/10.1080/1744666x.2018.1438269",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Tolkachjov 2016: Postoperative Pyoderma Gangrenosum: A Clinical Review of Published Cases",
+      "url": "https://doi.org/10.1016/j.mayocp.2016.05.001",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Kridin 2018: Underlying Systemic Diseases in Pyoderma Gangrenosum: A Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.1007/s40257-018-0356-7",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Dissemond 2023: Pyoderma Gangrenosum: Treatment Options",
+      "url": "https://doi.org/10.1007/s40265-023-01931-3",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Brooklyn 2006: Infliximab for the treatment of pyoderma gangrenosum: a randomised, double blind, placebo controlled trial",
+      "url": "https://doi.org/10.1136/gut.2005.074815",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Ormerod 2015: Comparison of the two most commonly used treatments for pyoderma gangrenosum: results of the STOP GAP randomised controlled trial",
+      "url": "https://doi.org/10.1136/bmj.h2958",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Thomas 2016: Clinical outcomes and response of patients applying topical therapy for pyoderma gangrenosum: A prospective cohort study",
+      "url": "https://doi.org/10.1016/j.jaad.2016.06.016",
+      "kind": "study"
+    },
+    "S31": {
+      "label": "Vacas 2017: Pyoderma gangrenosum: clinical characteristics, associated diseases, and responses to treatment in a retrospective cohort study of 31 patients",
+      "url": "https://doi.org/10.1111/ijd.13591",
+      "kind": "study"
+    },
+    "S34": {
+      "label": "NCT06624670: A Study to Test Whether Spesolimab Helps People With a Skin Condition Called Pyoderma Gangrenosum",
+      "url": "https://clinicaltrials.gov/study/NCT06624670",
+      "kind": "trial"
+    },
+    "S35": {
+      "label": "NCT06563323: Guselkumab in the Treatment of Adults With Pyoderma Gangrenosum (PG)",
+      "url": "https://clinicaltrials.gov/study/NCT06563323",
+      "kind": "trial"
+    },
+    "S37": {
+      "label": "NCT07444684: A Study to Evaluate SHR-1139 Injection in Patients With Pyoderma Gangrenosum",
+      "url": "https://clinicaltrials.gov/study/NCT07444684",
+      "kind": "trial"
+    },
+    "S39": {
+      "label": "NCT07337564: A Clinical Study Evaluating the Efficacy and Safety of SHR-1139 Injection in Adult Patients With Ulcerative Pyoderma Gangrenosum",
+      "url": "https://clinicaltrials.gov/study/NCT07337564",
+      "kind": "trial"
+    },
+    "S40": {
+      "label": "NCT07767864: Efficacy of Bimekizumab in Adults With Pyoderma Gangrenosum",
+      "url": "https://clinicaltrials.gov/study/NCT07767864",
+      "kind": "trial"
+    },
+    "S41": {
+      "label": "FDA label: Gentamicin Sulfate",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=16474069-510b-0754-9d78-9bc0354f6549",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Pyoderma gangrenosum is a rare inflammatory skin condition that causes painful, rapidly worsening ulcers, usually on the legs. It is not an infection, and it often occurs alongside other immune-related diseases such as inflammatory bowel disease or arthritis.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Pyoderma gangrenosum (PG) is a rare neutrophilic dermatosis characterized by painful, necrotic ulceration."
+      },
+      {
+        "src": "S4",
+        "quote": "PG occurs most frequently on the lower extremities."
+      },
+      {
+        "src": "S10",
+        "quote": "PG is often associated with a variety of other immune-mediated diseases, most commonly inflammatory bowel disease and rheumatoid arthritis."
+      },
+      {
+        "src": "S6",
+        "quote": "Pyoderma gangrenosum (PG) is a reactive non-infectious inflammatory dermatosis falling under the spectrum of the neutrophilic dermatoses."
+      },
+      {
+        "src": "S6",
+        "quote": "This presents as an extremely painful erythematous lesion which rapidly progresses to a blistered or necrotic ulcer."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pyoderma gangrenosum is a rare neutrophilic dermatosis, meaning the immune cells called neutrophils attack the skin without an infection being present. It is generally considered an autoinflammatory disorder, where the body's innate immune system becomes overactive. The exact cause is not fully understood, but it involves a complex dysregulation of both innate and adaptive immunity in genetically predisposed individuals.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pyoderma gangrenosum (PG) is a rare neutrophilic dermatosis characterized by painful, necrotic ulceration."
+        },
+        {
+          "src": "S10",
+          "quote": "The cause of PG is not well understood, but PG is generally considered an autoinflammatory disorder."
+        },
+        {
+          "src": "S12",
+          "quote": "Pyoderma gangrenosum pathogenesis is complex and involves a profound dysregulation of components of both innate and adaptive immunity in genetically predisposed individuals"
+        },
+        {
+          "src": "S6",
+          "quote": "Pyoderma gangrenosum (PG) is a reactive non-infectious inflammatory dermatosis falling under the spectrum of the neutrophilic dermatoses."
+        }
+      ]
+    },
+    {
+      "text": "The condition typically presents as an extremely painful, red lesion that rapidly progresses to a blistered or necrotic ulcer. A hallmark feature is a ragged, undermined edge with a purple or red border. While the lower legs are the most common site, the condition can appear on any part of the body with hair-bearing skin. There are several subtypes, with the classic ulcerative form being the most common, accounting for approximately 85% of cases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This presents as an extremely painful erythematous lesion which rapidly progresses to a blistered or necrotic ulcer."
+        },
+        {
+          "src": "S6",
+          "quote": "There is often a ragged undermined edge with a violaceous/erythematous border."
+        },
+        {
+          "src": "S6",
+          "quote": "The lower legs are most frequently affected although PG can present at any body site."
+        },
+        {
+          "src": "S6",
+          "quote": "There are several subtypes, with 'classical PG' as the most common form in approximately 85% cases."
+        },
+        {
+          "src": "S17",
+          "quote": "However, any hair-bearing skin on the body has the potential to develop PG."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis remains a significant clinical challenge because there are no specific laboratory or histopathological tests that can confirm the condition on their own. It is often a diagnosis of exclusion, meaning other causes of skin ulceration, such as infections, vascular problems, or other autoimmune diseases, must be ruled out. Misdiagnosis is common, with rates reported as high as 39%, which can lead to delays in appropriate treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "PG is often a diagnosis of exclusion, as there are no specific laboratory or histopathologic findings to confirm the diagnosis."
+        },
+        {
+          "src": "S17",
+          "quote": "With a misdiagnosis rate of up to 39%, it is considered the prototype of misdiagnosis among other skin ulcerations where the initial diagnosis was PG."
+        },
+        {
+          "src": "S4",
+          "quote": "Mimickers include infection, vascular insufficiency ulcers, systemic vasculitides, autoimmune disease, cancer, and exogenous tissue injury, among others."
+        }
+      ]
+    },
+    {
+      "text": "Up to half of all cases are associated with an underlying systemic disease. Inflammatory bowel disease and arthritis are the most frequently linked conditions, followed by hematological malignancies and solid malignancies. It is important for clinicians to investigate thoroughly for these associated conditions once a diagnosis is made.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Half of PG cases are seen in association with systemic disease."
+        },
+        {
+          "src": "S16",
+          "quote": "The leading underlying disease was inflammatory bowel disease (17.6%; 95% confidence interval 13.0-22.7), followed by arthritis (12.8%; 95% confidence interval 9.2-16.9), hematological malignancies (8.9%; 95% confidence interval 6.5-11.6), and solid malignancies (7.4%; 95% confidence interval 5.8-9.1)."
+        },
+        {
+          "src": "S6",
+          "quote": "Underlying systemic conditions are found in up to 50% of cases and thus clinicians should investigate thoroughly for such conditions once a diagnosis of PG has been made."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is primarily aimed at reducing inflammation and is usually multimodal. Systemic corticosteroids and cyclosporine are considered first-line therapies. Biologic therapies such as tumor necrosis factor-alpha inhibitors are increasingly used at an early stage in the disease, particularly in patients with underlying inflammatory comorbidities. Wound care and pain management are also essential components of the overall treatment plan.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We conclude that therapeutic efficacy of systemic treatment with corticosteroids and cyclosporine is best documented in the literature for disseminated as well as for localized disease and should be considered first-line therapy."
+        },
+        {
+          "src": "S10",
+          "quote": "Treatment of PG typically starts with fast-acting immunosuppressive drugs (corticosteroids and/or cyclosporine) to reduce inflammation followed by the addition of more slowly acting immunosuppressive drugs with superior adverse event profiles, including biologics (in particular, anti-tumour necrosis factor (TNF) agents)."
+        },
+        {
+          "src": "S17",
+          "quote": "In addition, concomitant topical pharmacologic therapy, wound management and pain control should always be addressed."
+        },
+        {
+          "src": "S17",
+          "quote": "Biologics have now become the drug of choice in certain scenarios, particularly in patients with underlying inflammatory comorbidities, and are increasingly used at an early stage in the disease rather than in therapy refractory patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "with a worldwide estimated incidence of 3–10 cases/million people/year"
+        }
+      ],
+      "value": "3-10 per million"
+    },
+    {
+      "text": "Most common location",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "PG occurs most frequently on the lower extremities."
+        }
+      ],
+      "value": "Lower legs"
+    },
+    {
+      "text": "Misdiagnosis rate",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "With a misdiagnosis rate of up to 39%, it is considered the prototype of misdiagnosis among other skin ulcerations where the initial diagnosis was PG."
+        }
+      ],
+      "value": "Up to 39%"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A rapidly expanding ulcer at a surgical site can be a sign of post-surgical pyoderma gangrenosum, which can have devastating consequences if not managed correctly. Debridement should not be performed before a dermatologist assesses the wound, as this can make the condition worse due to a reaction called pathergy.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Post-surgical pyoderma gangrenosum (PSPG) presents as a rapidly expanding cutaneous ulcer at a site of surgery with potentially devastating consequences."
+        },
+        {
+          "src": "S7",
+          "quote": "Debridement should not be performed before dermatologic consultation to assess for PSPG."
+        },
+        {
+          "src": "S15",
+          "quote": "Postoperative pyoderma gangrenosum (PG) is a neutrophilic dermatosis characterized by PG at surgical incisions. It is often misdiagnosed as wound infection, and pathergy may complicate wound debridement."
+        }
+      ],
+      "sign": "A rapidly expanding ulcer at a surgical site"
+    }
+  ],
+  "how": [
+    {
+      "text": "In a person with a genetic predisposition, the immune system becomes dysregulated, leading to an overactive innate immune response.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Pyoderma gangrenosum pathogenesis is complex and involves a profound dysregulation of components of both innate and adaptive immunity in genetically predisposed individuals"
+        },
+        {
+          "src": "S10",
+          "quote": "PG is generally considered an autoinflammatory disorder."
+        }
+      ]
+    },
+    {
+      "text": "This dysregulation leads to high levels of inflammatory chemicals, or cytokines, including interleukin-1 beta.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "T helper 17/T helper 1-skewed inflammation and exaggerated inflammasome activation lead to a dysregulated neutrophil-dominant milieu with high levels of tumor necrosis factor-α, interleukin (IL)-1β, IL-1α, IL-8, IL-12, IL-15, IL-17, IL-23, and IL-36."
+        }
+      ]
+    },
+    {
+      "text": "These chemicals recruit and activate large numbers of neutrophils, a type of white blood cell, to the skin.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The overproduction of IL-1β triggers the release of a number of proinflammatory cytokines and chemokines, which are responsible for the recruitment and activation of neutrophils, leading to neutrophil-mediated inflammation."
+        }
+      ]
+    },
+    {
+      "text": "The uncontrolled neutrophilic inflammation causes tissue damage, starting as a sterile pustule.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Pyoderma gangrenosum is a noninfectious neutrophilic dermatosis that usually starts with sterile pustules which rapidly progress to painful ulcers of variable depth and size with undermined violaceous borders."
+        },
+        {
+          "src": "S11",
+          "quote": "Uncontrolled cutaneous neutrophilic inflammation is the cornerstone in a genetically predisposed individual."
+        }
+      ]
+    },
+    {
+      "text": "The lesion rapidly progresses into a painful ulcer with a characteristic undermined border. Minor trauma, such as a needle prick, can trigger new ulcers through a phenomenon called pathergy.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The pathergy phenomenon has been reported in up to 30% of patients with PG and describes the formation of new ulcers after minor trauma (e.g. needle injury)."
+        },
+        {
+          "src": "S8",
+          "quote": "Pyoderma gangrenosum is a noninfectious neutrophilic dermatosis that usually starts with sterile pustules which rapidly progress to painful ulcers of variable depth and size with undermined violaceous borders."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can occur at any age, from childhood to the elderly. The average age of onset is in the mid-40s, and it typically affects people in their third to sixth decades of life.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly."
+        },
+        {
+          "src": "S10",
+          "quote": "Epidemiological studies indicate that the average age of PG onset is in the mid-40s"
+        },
+        {
+          "src": "S4",
+          "quote": "It typically affects patients in the third to sixth decades of life"
+        }
+      ],
+      "age": "Mid-40s (average)",
+      "title": "Typical onset"
+    },
+    {
+      "text": "Post-surgical pyoderma gangrenosum, a specific form that occurs after an operation, has been reported in patients with a mean age of 52.8 years, with a range from 5 to 85 years.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "We identified 220 cases of PSPG (mean age 52.8 years, range 5-85 years)."
+        }
+      ],
+      "age": "5-85 years",
+      "title": "Post-surgical form"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin is the primary site affected, presenting with painful, rapidly evolving ulcers that have undermined, irregular, and red or purple edges. These ulcers can occur on any part of the body with hair-bearing skin, but they most commonly affect the lower legs.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "clinically characterized by painful, rapidly evolving cutaneous ulcers with undermined, irregular, erythematous-violaceous edges."
+        },
+        {
+          "src": "S17",
+          "quote": "any hair-bearing skin on the body has the potential to develop PG."
+        },
+        {
+          "src": "S4",
+          "quote": "PG occurs most frequently on the lower extremities."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The condition is frequently associated with other systemic diseases. The most common of these are inflammatory bowel disease (such as Crohn's disease and ulcerative colitis) and rheumatoid arthritis. It can also be linked to blood disorders like leukemia or myelodysplasia, and other cancers.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The leading underlying disease was inflammatory bowel disease (17.6%; 95% confidence interval 13.0-22.7), followed by arthritis (12.8%; 95% confidence interval 9.2-16.9), hematological malignancies (8.9%; 95% confidence interval 6.5-11.6), and solid malignancies (7.4%; 95% confidence interval 5.8-9.1)."
+        },
+        {
+          "src": "S1",
+          "quote": "Rheumatoid arthritis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Inflammation of the large intestine: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myelodysplasia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myeloid leukemia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Systemic (Gut, Joints, Blood)",
+      "name": "Systemic"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is difficult and is often a diagnosis of exclusion, meaning other causes of ulcers must be ruled out first. There are no specific blood tests or skin biopsy results that can confirm the diagnosis on their own. A biopsy of the ulcer edge may show a neutrophilic infiltrate, which is a major diagnostic criterion, but this finding is not unique to this condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "PG is often a diagnosis of exclusion, as there are no specific laboratory or histopathologic findings to confirm the diagnosis."
+        },
+        {
+          "src": "S2",
+          "quote": "Delphi exercise yielded 1 major criterion-biopsy of ulcer edge demonstrating neutrophilic infiltrate"
+        }
+      ]
+    },
+    {
+      "text": "To improve accuracy, a set of diagnostic criteria has been developed. These include one major criterion (a specific biopsy finding) and eight minor criteria, such as the exclusion of infection, a history of inflammatory bowel disease, and the presence of a characteristic undermined border. Meeting four of the eight minor criteria provides the best balance of sensitivity and specificity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Delphi exercise yielded 1 major criterion-biopsy of ulcer edge demonstrating neutrophilic infiltrate-and 8 minor criteria: (1) exclusion of infection; (2) pathergy; (3) history of inflammatory bowel disease or inflammatory arthritis; (4) history of papule, pustule, or vesicle ulcerating within 4 days of appearing; (5) peripheral erythema, undermining border, and tenderness at ulceration site; (6) multiple ulcerations, at least 1 on an anterior lower leg; (7) cribriform or \"wrinkled paper\" scar(s) at healed ulcer sites; and (8) decreased ulcer size within 1 month of initiating immunosuppressive medication(s)."
+        },
+        {
+          "src": "S2",
+          "quote": "Receiver operating characteristic analysis revealed that 4 of 8 minor criteria maximized discrimination, yielding sensitivity and specificity of 86% and 90%, respectively."
+        }
+      ]
+    },
+    {
+      "text": "The condition is frequently misdiagnosed, with rates as high as 39%. It can be mistaken for many other conditions that cause skin ulcers, including venous leg ulcers, infections, vasculitis, and cancer. A high misdiagnosis rate means that if a patient does not respond to treatment, the diagnosis should be critically re-evaluated.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "With a misdiagnosis rate of up to 39%, it is considered the prototype of misdiagnosis among other skin ulcerations where the initial diagnosis was PG."
+        },
+        {
+          "src": "S17",
+          "quote": "The most common clinical mimickers are venous leg ulcers, vasculitis, vasculopathies and factitial ulcers"
+        },
+        {
+          "src": "S17",
+          "quote": "Moreover, in the event of unsuccessful therapy, the PG diagnosis should also be critically questioned and, if necessary, re-examined."
+        },
+        {
+          "src": "S4",
+          "quote": "Mimickers include infection, vascular insufficiency ulcers, systemic vasculitides, autoimmune disease, cancer, and exogenous tissue injury, among others."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Venous leg ulcers are one of the most common conditions this disease is mistaken for.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The most common clinical mimickers are venous leg ulcers, vasculitis, vasculopathies and factitial ulcers"
+        },
+        {
+          "src": "S12",
+          "quote": "Another set of criteria, the PARACELSUS score, has been proposed by a German group, particularly for the differential diagnosis with venous leg ulcers."
+        }
+      ],
+      "name": "Venous leg ulcers"
+    },
+    {
+      "text": "Infections, such as bacterial or fungal ulcers, can look similar. However, this condition is non-infectious, and a key part of the diagnosis is to rule out infection.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Mimickers include infection, vascular insufficiency ulcers, systemic vasculitides, autoimmune disease, cancer, and exogenous tissue injury, among others."
+        },
+        {
+          "src": "S2",
+          "quote": "(1) exclusion of infection"
+        },
+        {
+          "src": "S6",
+          "quote": "Pyoderma gangrenosum (PG) is a reactive non-infectious inflammatory dermatosis falling under the spectrum of the neutrophilic dermatoses."
+        }
+      ],
+      "name": "Infections"
+    },
+    {
+      "text": "Vasculitis is a common mimic. A skin biopsy can help distinguish between the two.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The most common clinical mimickers are venous leg ulcers, vasculitis, vasculopathies and factitial ulcers"
+        },
+        {
+          "src": "S17",
+          "quote": "In addition, skin biopsy can rule out many other differential diagnoses."
+        }
+      ],
+      "name": "Vasculitis"
+    },
+    {
+      "text": "Post-surgical pyoderma gangrenosum is often misdiagnosed as a simple wound infection after an operation. The key difference is that it is a non-infectious inflammatory condition, and debridement (cleaning the wound) can make it worse.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Postoperative pyoderma gangrenosum (PG) is a neutrophilic dermatosis characterized by PG at surgical incisions. It is often misdiagnosed as wound infection, and pathergy may complicate wound debridement."
+        }
+      ],
+      "name": "Wound infection (post-surgical)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Corticosteroids are a first-line systemic treatment used to reduce inflammation. They are effective in about half of cases. They are often combined with other drugs to help control the disease.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We conclude that therapeutic efficacy of systemic treatment with corticosteroids and cyclosporine is best documented in the literature for disseminated as well as for localized disease and should be considered first-line therapy."
+        },
+        {
+          "src": "S12",
+          "quote": "Treatment with systemic CS (dose 0.5–1 mg/kg/day) induces a clinical response in about 40–50% of cases"
+        },
+        {
+          "src": "S12",
+          "quote": "As complete remission is achieved only in 40% and relapse prevention only in 20% of those with multi-lesional PG, it is recommended to combine systemic CS with immunosuppressive/immunomodulatory adjuvants in severe cases, with the most common agent being cyclosporine."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "First-line systemic treatment to reduce inflammation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cyclosporine is another first-line systemic treatment. A large randomized trial showed it was no more effective than prednisolone (a corticosteroid) in healing ulcers, but the choice between the two depends on a patient's other health conditions and the side effect profile of each drug.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We conclude that therapeutic efficacy of systemic treatment with corticosteroids and cyclosporine is best documented in the literature for disseminated as well as for localized disease and should be considered first-line therapy."
+        },
+        {
+          "src": "S21",
+          "quote": "Prednisolone and ciclosporin did not differ across a range of objective and patient reported outcomes. Treatment decisions for individual patients may be guided by the different side effect profiles of the two drugs and patient preference."
+        },
+        {
+          "src": "S12",
+          "quote": "Pre-existing conditions favoring prednisolone over cyclosporine include renal insufficiency or malignancy."
+        }
+      ],
+      "name": "Cyclosporine",
+      "use": "First-line systemic treatment to reduce inflammation",
+      "watch": "Side effects; choice depends on patient's other health conditions",
+      "standing": "In use"
+    },
+    {
+      "text": "Infliximab is a type of medicine called a biologic. It works by blocking a chemical in the body called tumor necrosis factor-alpha, which causes inflammation. It is the only medicine of this type to have been tested in a trial where patients were randomly given either the drug or a dummy treatment, and neither the patients nor the doctors knew who had which. In that trial, 69% of the patients (20 out of 29) had a useful response. It is often used when other first-choice treatments have not worked.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Overall, 29 patients received infliximab with 69% (20/29) demonstrating a beneficial clinical response."
+        },
+        {
+          "src": "S12",
+          "quote": "To date, infliximab remains the sole anti-TNF-α agent of demonstrated efficacy in classic PG, as shown in a randomized double-blind controlled trial."
+        },
+        {
+          "src": "S12",
+          "quote": "In our experience, anti-TNF-α agents, especially infliximab and adalimumab, represent the best options in cases resistant to systemic CS, cyclosporine, or combination therapy with both."
+        }
+      ],
+      "name": "Infliximab",
+      "use": "For cases that do not respond to first-line treatments",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ustekinumab is a biologic drug that blocks interleukin-12 and interleukin-23. In a semi-systematic review, it was effective in 71% of patients treated with this biologic. It has been used for refractory cases and appears to work across different subtypes of the condition.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "In a semi-systematic review, ustekinumab proved effective in 71% of patients treated with this biologic."
+        },
+        {
+          "src": "S12",
+          "quote": "Use of ustekinumab 90 mg every 2–3 months for refractory PG has been seen to improve all subtypes of PG including ulcerative, peristomal, pustular, and vegetant subtypes."
+        },
+        {
+          "src": "S12",
+          "quote": "ustekinumab (which blocks common p40 subunit of IL-12 and IL-23)"
+        }
+      ],
+      "name": "Ustekinumab",
+      "use": "For refractory cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Topical corticosteroids, such as clobetasol, can be used for mild or localized cases. In a prospective cohort study, 43.8% of ulcers healed by 6 months with topical therapy alone. This approach can help avoid the side effects of systemic treatment.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Overall, 28 of 66 (43.8%) ulcers healed by 6 months."
+        },
+        {
+          "src": "S25",
+          "quote": "Topical therapy is potentially an effective first-line treatment for PG that avoids the possible side effects associated with systemic therapy."
+        },
+        {
+          "src": "S12",
+          "quote": "Topical CS can be effective for the treatment of mild or localized/unilesional PG."
+        },
+        {
+          "src": "S12",
+          "quote": "Typically, high-potency CS, such as clobetasol propionate, are used"
+        }
+      ],
+      "name": "Topical corticosteroids",
+      "use": "For mild or localized cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Topical tacrolimus is a calcineurin inhibitor that can be used for mild, localized cases. In a retrospective review, five patients with recent-onset localized disease achieved a complete response with an average healing time of 6 weeks when using topical tacrolimus alone.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "In a retrospective review, five patients with recent-onset localized idiopathic PG were successfully treated with topical tacrolimus alone."
+        },
+        {
+          "src": "S12",
+          "quote": "All five patients achieved a complete response with an average time to healing of 6 weeks."
+        },
+        {
+          "src": "S12",
+          "quote": "Topical calcineurin inhibitors include tacrolimus, pimecrolimus, and cyclosporine."
+        }
+      ],
+      "name": "Topical tacrolimus",
+      "use": "For mild, localized cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Wound care is a crucial part of management. During the inflammatory phase, surgical debridement should be avoided due to the risk of pathergy, where trauma makes the condition worse.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Wound care is crucial for the appropriate management of PG cases."
+        },
+        {
+          "src": "S17",
+          "quote": "First, surgical debridement should not be performed during the inflammatory phase due to the pathergy phenomenon."
+        }
+      ],
+      "name": "Wound care",
+      "use": "To manage the wound",
+      "watch": "Avoid surgical debridement during the inflammatory phase",
+      "standing": "In use"
+    },
+    {
+      "text": "Pain is a key part of how serious the disease is. The sores are said to be very painful.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Pain remains an important aspect to take into consideration when addressing the severity of PG."
+        },
+        {
+          "src": "S6",
+          "quote": "This presents as an extremely painful erythematous lesion"
+        }
+      ],
+      "name": "Pain management",
+      "use": "To control the severe pain associated with the ulcers",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Spesolimab is an experimental drug being tested in a phase 3 trial to see if it helps close ulcers in people with ulcerative pyoderma gangrenosum. The study is currently recruiting participants.",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "The purpose of this study is to find out whether a medicine called spesolimab helps people with pyoderma gangrenosum (PG). The main aim is to see whether spesolimab leads to closure of PG ulcers."
+        },
+        {
+          "src": "S34",
+          "quote": "Status: RECRUITING. Phase: PHASE3."
+        }
+      ],
+      "name": "Spesolimab",
+      "use": "Being tested to see if it helps close ulcers",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Guselkumab is being studied in a phase 2 trial to assess its short-term and long-term efficacy in adults with this condition. The study is active but no longer recruiting new participants.",
+      "evidence": [
+        {
+          "src": "S35",
+          "quote": "A single-arm open-label study assessing short-term (week 6, 16) and long-term (week 32) efficacy of guselkumab in adult participants with pyoderma gangrenosum (PG)"
+        },
+        {
+          "src": "S35",
+          "quote": "Status: ACTIVE_NOT_RECRUITING. Phase: PHASE2."
+        }
+      ],
+      "name": "Guselkumab",
+      "use": "Being studied for its efficacy in this condition",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "SHR-1139 is a drug given by injection. It is being tested in two separate phase 2 trials to see how well it works, how safe it is, and how the body handles it in people with this condition. One trial is currently looking for patients. The other has not yet started looking for patients.",
+      "evidence": [
+        {
+          "src": "S37",
+          "quote": "This study aims to evaluate the efficacy, safety, pharmacokinetics (PK) and immunogenicity of SHR-1139 Injection in patients with Pyoderma Gangrenosum."
+        },
+        {
+          "src": "S39",
+          "quote": "This study was designed to assess the therapeutic efficacy and safety of SHR-1139 Injection in adult patients with ulcerative pyoderma gangrenosum."
+        },
+        {
+          "src": "S37",
+          "quote": "Status: NOT_YET_RECRUITING. Phase: PHASE2."
+        },
+        {
+          "src": "S39",
+          "quote": "Status: RECRUITING. Phase: PHASE2."
+        }
+      ],
+      "name": "SHR-1139",
+      "use": "Being evaluated for its efficacy and safety",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Bimekizumab is an experimental drug being studied in a phase 2 trial to learn more about its potential to be helpful for this condition. It is approved by the FDA for other conditions but not for this one. The trial has not yet started recruiting.",
+      "evidence": [
+        {
+          "src": "S40",
+          "quote": "The purpose of the study is to learn more about an experimental drug bimekizumab that may be helpful for Pyoderma Gangrenosum (PG)."
+        },
+        {
+          "src": "S40",
+          "quote": "It has been approved by the FDA for use in adults with psoriatic conditions but not for Pyoderma Gangrenosum (PG)."
+        },
+        {
+          "src": "S40",
+          "quote": "Status: NOT_YET_RECRUITING. Phase: PHASE2."
+        }
+      ],
+      "name": "Bimekizumab",
+      "use": "Being studied to see if it is helpful",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Gentamicin sulfate is a topical antibiotic that has an FDA label for the treatment of pyoderma gangrenosum as a primary skin infection. It is a bactericidal agent, meaning it kills bacteria, and is not effective against viruses or fungi.",
+      "evidence": [
+        {
+          "src": "S41",
+          "quote": "INDICATIONS AND USAGE Primary skin infections: Impetigo contagiosa, superficial folliculitis, ecthyma, furunculosis, sycosis barbae, and pyoderma gangrenosum."
+        },
+        {
+          "src": "S41",
+          "quote": "NOTE: Gentamicin Sulfate is a bactericidal agent that is not effective against viruses or fungi in skin infections."
+        },
+        {
+          "src": "S41",
+          "quote": "In patients with dermatoses treated with Gentamicin Sulfate, irritation (erythema and pruritus) that did not usually require discontinuance of treatment has been reported in a small percentage of cases."
+        }
+      ],
+      "name": "Gentamicin sulfate",
+      "use": "For pyoderma gangrenosum as a primary skin infection",
+      "watch": "Irritation (redness and itching) has been reported in a small percentage of cases",
+      "standing": "Approved"
+    }
+  ],
+  "family": [
+    {
+      "text": "It is not known how this condition is passed from parents to children. However, it can happen as part of a group of inherited inflammatory conditions. These include PAPA syndrome, which involves pyogenic arthritis, pyoderma gangrenosum, and acne, and PASH, which involves pyoderma gangrenosum, acne, and suppurative hidradenitis. In these inherited forms, changes in specific genes have been found.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S13",
+          "quote": "It may occur in the context of classic syndromes like PAPA (pyogenic arthritis, pyoderma gangrenosum and acne) and SAPHO (synovitis, acne, pustulosis, hyperostosis, osteitis), as well as in a recently described entity named PASH (pyoderma gangrenosum, acne and suppurative hidradenitis)."
+        },
+        {
+          "src": "S13",
+          "quote": "In PAPA syndrome, different mutations involving the PSTPIP1 gene, via an increased binding affinity to pyrin, induce the assembly of inflammasomes."
+        },
+        {
+          "src": "S13",
+          "quote": "Patients with PASH have recently been reported to present alterations of genes involved in well-known autoinflammatory diseases, such as PSTPIP1, MEFV, NOD2 and NLRP3."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition significantly impacts a person's quality of life, mental health, and ability to work. Pain is a key factor in assessing the severity of the disease.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "It has been demonstrated that a PG significantly limits patients’ quality of life, mental health and ability to work."
+        },
+        {
+          "src": "S17",
+          "quote": "Pain remains an important aspect to take into consideration when addressing the severity of PG."
+        }
+      ],
+      "title": "Quality of life and work"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is it still a diagnosis of exclusion?",
+      "a": {
+        "text": "Some sources state that the condition is a diagnosis of exclusion, meaning other causes must be ruled out first, as there are no specific tests to confirm it.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "PG is often a diagnosis of exclusion, as there are no specific laboratory or histopathologic findings to confirm the diagnosis."
+          }
+        ]
+      },
+      "b": {
+        "text": "Newer sources say it is no longer a diagnosis of exclusion. This is because it can now be made using validated scoring systems.",
+        "evidence": [
+          {
+            "src": "S17",
+            "quote": "Despite the limited understanding of the pathogenesis, it is no longer a diagnosis of exclusion, as it can now be made on the basis of validated scoring systems."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What other conditions have been ruled out to confirm this diagnosis?",
+        "What tests are needed to check for an underlying condition like inflammatory bowel disease or arthritis?",
+        "What are the specific diagnostic criteria that have been met in my case?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What is the goal of the proposed treatment, and how will we know if it is working?",
+        "What are the main side effects of the medication, and how will they be monitored?",
+        "What should I do if the ulcer does not improve or gets worse after a few weeks of treatment?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "What type of wound care should I be doing at home, and how often should the dressings be changed?",
+        "Are there any activities or types of trauma I should avoid to prevent making the ulcers worse?",
+        "How can I best manage the pain, and what should I expect in terms of my quality of life during treatment?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not well understood. While it is considered an autoinflammatory disorder, the specific trigger for the immune dysregulation and all the contributing components of the immune system are still unknown.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The cause of PG is not well understood, but PG is generally considered an autoinflammatory disorder."
+        },
+        {
+          "src": "S14",
+          "quote": "there are still several unknown factors, including the trigger for immune dysregulation and additional contributory components of the immune system."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known what stimulates the movement of neutrophils to the skin to cause the ulcerations.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "It is still not known what stimulates neutrophil trafficking to cause skin ulcerations."
+        }
+      ]
+    },
+    {
+      "text": "The optimal way to follow up patients after a diagnosis has been made is unclear. More research, including randomized-controlled trials, is needed to determine the most appropriate and effective ways of monitoring the condition.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "we are still unclear as to the optimal way in which patients should be followed up once the diagnosis is made."
+        },
+        {
+          "src": "S31",
+          "quote": "It is essential to design randomized-controlled trials to understand the most appropriate and effective ways of following up patients with pyoderma gangrenosum."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,722 @@
+{
+  "orpha": "444490",
+  "slug": "familial-chylomicronemia-syndrome",
+  "name": "Familial chylomicronemia syndrome",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:444490",
+      "url": "https://www.orpha.net/en/disease/detail/444490",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Williams 2018: Familial chylomicronemia syndrome: Bringing to life dietary recommendations throughout the life span",
+      "url": "https://doi.org/10.1016/j.jacl.2018.04.010",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Brown 2018: Roundtable discussion: Familial chylomicronemia syndrome: Diagnosis and management",
+      "url": "https://doi.org/10.1016/j.jacl.2018.02.018",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Santos 2021: Challenges in familial chylomicronemia syndrome diagnosis and management across Latin American countries: An expert panel discussion",
+      "url": "https://doi.org/10.1016/j.jacl.2021.10.004",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Yin 2027: ApoC[III] You Later: A Review of Plozasiran for the Management of Familial Chylomicronemia Syndrome",
+      "url": "https://doi.org/10.1177/10600280261452675",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Chan 2026: Monogenic Familial Chylomicronemia Syndrome in Children: Clinical Divergences and Management Paradigms",
+      "url": "https://doi.org/10.7759/cureus.114010",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Aguilar-Salinas 2025: A multi-society Delphi consensus statement on the diagnosis of familial chylomicronemia syndrome",
+      "url": "https://doi.org/10.20945/2359-4292-2025-0071",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Baass 2020: Familial chylomicronemia syndrome: an under-recognized cause of severe hypertriglyceridaemia",
+      "url": "https://doi.org/10.1111/joim.13016",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Esan 2020: Volanesorsen in the Treatment of Familial Chylomicronemia Syndrome or Hypertriglyceridaemia: Design, Development and Place in Therapy",
+      "url": "https://doi.org/10.2147/dddt.s224771",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Falko 2018: Familial Chylomicronemia Syndrome: A Clinical Guide For Endocrinologists",
+      "url": "https://doi.org/10.4158/ep-2018-0157",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Javed 2025: Familial chylomicronemia syndrome: An expert clinical review from the National Lipid Association",
+      "url": "https://doi.org/10.1016/j.jacl.2025.03.013",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Chyzhyk 2020: Familial chylomicronemia syndrome: A rare but devastating autosomal recessive disorder characterized by refractory hypertriglyceridemia and recurrent pancreatitis",
+      "url": "https://doi.org/10.1016/j.tcm.2019.03.001",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Stroes 2024: Olezarsen, Acute Pancreatitis, and Familial Chylomicronemia Syndrome",
+      "url": "https://doi.org/10.1056/nejmoa2400201",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Larouche 2026: Course of Pregnancy in a Woman With Familial Chylomicronemia Syndrome Treated With Plozasiran, a Small Interfering RNA Against ApoC3",
+      "url": "https://doi.org/10.1002/jmd2.70052",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "Sikora 2025: Patient experience with familial chylomicronemia syndrome before and after olezarsen treatment: Qualitative interviews with clinical trial participants",
+      "url": "https://doi.org/10.1016/j.jacl.2025.06.014",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Familial chylomicronemia syndrome is a rare inherited disorder in which the body cannot break down fat particles called chylomicrons. This causes very high blood triglycerides and can lead to severe attacks of pancreatitis, an inflammation of the pancreas.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Familial chylomicronemia syndrome (FCS) is a rare autosomal recessive disorder with loss of function mutations of lipoprotein lipase resulting in hypertriglyceridemia and accumulation of chylomicrons in plasma, often leading to acute pancreatitis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Familial chylomicronemia syndrome (FCS) is a rare autosomal recessive disorder caused by biallelic loss-of-function variants in genes encoding lipoprotein lipase (LPL) or its cofactors, including GPIHBP1, APOC2, APOA5, and LMF1. This results in impaired clearance of chylomicrons from the plasma, leading to severe and persistent hypertriglyceridemia, typically defined as fasting triglyceride levels of 10 mmol/L (885 mg/dL) or higher.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This autosomal recessive disorder is caused by biallelic loss-of-function variants within the lipoprotein lipase (LPL) gene or other genes that code for necessary components of LPL activity. This reduction in LPL function results in elevated triglyceride (TG) levels due to reduced chylomicron degradation."
+        },
+        {
+          "src": "S11",
+          "quote": "FCS typically manifests at a young age with persistent severe hypertriglyceridemia-defined as ≥10 mmol/L (≥885 mg/dL), or ≥1000 mg/dL (≥11.2 mmol/L) depending on region and whether Systeme International (SI) units are utilized-in the absence of secondary factors, resistance to conventional lipid-lowering therapies, and a high lifetime risk of acute pancreatitis. It is caused by biallelic pathogenic variants in the LPL gene encoding LPL, or 1 of 4 other related genes that encode proteins that interact with LPL."
+        },
+        {
+          "src": "S7",
+          "quote": "[4.1] LPL. Strong expert consensus recommendation/statement (agreement: 91.7%). [4.2] GPIHBP1. Strong expert consensus recommendation/statement (agreement: 91.7%). [4.3] APOA5. Strong expert consensus recommendation/statement (agreement: 83.3%). [4.4] APOC2. Expert consensus recommendation/statement (agreement: 75%). [4.5] LMF1. Expert consensus recommendation/statement (agreement: 75%)."
+        }
+      ]
+    },
+    {
+      "text": "The clinical presentation is heterogeneous, with symptoms ranging from eruptive xanthomas and lipemia retinalis to life-threatening acute pancreatitis. Because early manifestations can be subtle or non-specific, diagnosis is often delayed, with a reported median age of diagnosis of 24 years. The condition is characterized by a significant risk of recurrent acute pancreatitis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Presentation is heterogeneous, ranging from eruptive xanthomas, lipemia retinalis, and hepatosplenomegaly to life-threatening acute pancreatitis, and features may be absent or nonspecific in early life; diagnosis is consequently often delayed at a reported median age of 24 years."
+        },
+        {
+          "src": "S8",
+          "quote": "This condition is associated with a significant risk of recurrent acute pancreatitis (AP). AP caused by hypertriglyceridaemia (HTG) has been associated with a worse prognosis and higher mortality rates compared to pancreatitis of other aetiology."
+        }
+      ]
+    },
+    {
+      "text": "Doctors use a set of signs to spot the disease. These include very high fat levels in the blood that do not fall with usual medicines, and no other cause. A scoring tool called the North American Familial Chylomicronemia Score (NAFCS) can help. But a blood test for gene changes is the recommended way to confirm it under ideal circumstances. This test finds the cause in about 77 in 100 people. If the gene test is negative, a test for the activity of the LPL enzyme may help.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Clinical scoring systems such as the North American FCS (NAFCS) Score offer objective diagnostic criteria, incorporating persistently elevated triglycerides (>10 mmol/L, 880 mg/dL) refractory to conventional lipid-lowering therapy, a triglyceride-to-total-cholesterol ratio >8 (in mg/dL), apolipoprotein B below 1.0 g/L, current age, age at onset, body mass index, pancreatitis history, and secondary contributors to hypertriglyceridemia. A score ≥60 indicates definite FCS with 100% specificity and 67% sensitivity. Diagnosis should nonetheless be confirmed genetically whenever possible, although causal biallelic variants are identified in only approximately 77% of clinically defined cases."
+        },
+        {
+          "src": "S7",
+          "quote": "The expert panel states that, under ideal circumstances, genetic testing is the recommended method to confirm the diagnosis of FCS."
+        },
+        {
+          "src": "S7",
+          "quote": "the expert panel considers that measuring LPL activity - if available - is the most adequate approach for patients with a clinical presentation suggestive of FCS who tested negative for monogenic mutations."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is a lifelong diet with very little fat. Fat should be under 10 to 15% of daily energy. The diet is added to with medium-chain triglycerides (MCTs) and vitamins that dissolve in fat. Usual medicines like fibrates and omega-3 fats have not been shown to lower fat levels much or stop pancreatitis. New drugs that target a protein called apo-CIII, such as olezarsen and plozasiran, have been approved by the US Food and Drug Administration (FDA). They are used with the diet to lower fat levels.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Management remains lifelong dietary fat restriction to 10-15% of total energy intake, supplemented with medium-chain triglycerides and fat-soluble vitamins."
+        },
+        {
+          "src": "S5",
+          "quote": "Pharmacologic agents such as fibrates and omega-3 fatty acids have not been found to significantly lower TGs in patients with FCS, or decrease the incidence of acute pancreatitis."
+        },
+        {
+          "src": "S5",
+          "quote": "In December 2024, the FDA approved olezarsen (Tryngolza) as an adjunct to diet to decrease TGs in adults with FCS."
+        },
+        {
+          "src": "S5",
+          "quote": "In November 2025, the FDA approved the newest apo-CIII targeting medication, plozasiran (Redemplo), as an adjunct to diet in patients with FCS to decrease TGs."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Annual incidence, United States: 1-9 / 1 000 000. Point prevalence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Most common cause",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "loss of function variants on the lipoprotein lipase gene are apparently the most frequent etiology."
+        }
+      ],
+      "value": "Lipoprotein lipase (LPL) gene mutations"
+    },
+    {
+      "text": "Typical age at diagnosis",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "diagnosis is consequently often delayed at a reported median age of 24 years."
+        }
+      ],
+      "value": "24 years"
+    },
+    {
+      "text": "Key complication",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Acute pancreatitis: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Acute pancreatitis"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two non-working copies of a gene needed for the enzyme lipoprotein lipase (LPL) or one of its helper proteins.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S5",
+          "quote": "This autosomal recessive disorder is caused by biallelic loss-of-function variants within the lipoprotein lipase (LPL) gene or other genes that code for necessary components of LPL activity."
+        }
+      ]
+    },
+    {
+      "text": "If there is not enough working LPL, the body cannot break down chylomicrons. These are large particles that carry food fat through the blood.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Lipoprotein lipase(LPL) is responsible for removing triglycerides from chylomicrons and other triglyceride rich lipoproteins in the circulation, breaking them down into free fatty acids for use as energy. Patients with FCS have loss of function of their LPL leading to severely elevated chylomicrons in the circulation and hence, severe hypertriglyceridemia."
+        }
+      ]
+    },
+    {
+      "text": "Chylomicrons build up in the blood, causing triglyceride levels to rise to very high levels.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "loss of function mutations of lipoprotein lipase resulting in hypertriglyceridemia and accumulation of chylomicrons in plasma"
+        }
+      ]
+    },
+    {
+      "text": "The very high triglycerides can cause symptoms like skin bumps (eruptive xanthomas), a milky appearance in the blood vessels of the eye (lipemia retinalis), and a swollen liver or spleen.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Presentation is heterogeneous, ranging from eruptive xanthomas, lipemia retinalis, and hepatosplenomegaly to life-threatening acute pancreatitis"
+        }
+      ]
+    },
+    {
+      "text": "The most serious risk is that the high triglycerides can trigger inflammation of the pancreas, known as acute pancreatitis, which can be severe and life-threatening.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "often leading to acute pancreatitis."
+        },
+        {
+          "src": "S3",
+          "quote": "The diagnosis and management of these disorders is of importance since they can lead to critical clinical syndromes including death from acute hemorrhagic pancreatitis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms can appear soon after birth or in early childhood. They may be subtle, such as a milky appearance in the blood, or more obvious, like a rash that is actually eruptive xanthomas.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        },
+        {
+          "src": "S6",
+          "quote": "Case 1 describes a 21-month-old girl with eruptive xanthomas, which was initially misdiagnosed as an infectious rash"
+        },
+        {
+          "src": "S6",
+          "quote": "Case 2 describes a 2-day-old neonate with incidental finding of lipemia during jaundice evaluation"
+        }
+      ],
+      "age": "Infancy and childhood",
+      "title": "Infancy and childhood"
+    },
+    {
+      "text": "Dietary adherence can become more challenging due to peer influence and a desire for autonomy, which can lead to a rise in triglyceride levels. Long-term management requires ongoing support from a multidisciplinary team.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "As patients transition into adolescence (Case 2), autonomy and peer influence often supersede parental oversight, leading to diminished dietary stringency."
+        },
+        {
+          "src": "S6",
+          "quote": "During adolescence, a transient rise in triglyceride to 5-6 mmol/L occurred, secondary to peer-related dietary non-compliance and diminished parental oversight."
+        },
+        {
+          "src": "S6",
+          "quote": "To mitigate these multifaceted barriers, a robust multidisciplinary framework comprising clinicians, specialized dietitians, and medical interpreters is essential to deliver culturally sensitive, longitudinal education and reinforced nutritional guidance."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "The hallmark of the condition is extremely high levels of triglycerides in the blood, a condition called hypertriglyceridemia. The blood may appear milky or creamy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypertriglyceridemia: Obligate (100%)."
+        },
+        {
+          "src": "S6",
+          "quote": "the clinical team visually inspected the spun serum tube, which revealed a thick, milky supernatant resembling strawberry cream"
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    },
+    {
+      "text": "A major problem is acute pancreatitis, which is inflammation of the pancreas. People with FCS have a high risk of repeated episodes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Acute pancreatitis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S8",
+          "quote": "This condition is associated with a significant risk of recurrent acute pancreatitis (AP)."
+        }
+      ],
+      "part": "Pancreas",
+      "name": "Pancreas"
+    },
+    {
+      "text": "People with FCS can get eruptive xanthomas, which are bumps on the skin.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Eruptive xanthomas: Frequent (79-30%)."
+        },
+        {
+          "src": "S6",
+          "quote": "the realization that the mysterious \"infectious\" lesions were, in fact, atypical eruptive xanthomas."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Lipemia retinalis is a very frequent sign of FCS.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Lipemia retinalis: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The liver and spleen can become enlarged (hepatosplenomegaly). Fatty liver (hepatic steatosis) is also a common finding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatosplenomegaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatic steatosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Liver and Spleen",
+      "name": "Liver and Spleen"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis often begins with a blood test that shows very high triglyceride levels. A key feature is that these levels do not respond well to standard cholesterol-lowering treatments.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "the diagnostic process begins with the detection of severe hypertriglyceridemia (HTG)."
+        },
+        {
+          "src": "S7",
+          "quote": "A poor response to conventional lipid-lowering therapies is common among these patients because of impaired lipid clearance."
+        }
+      ]
+    },
+    {
+      "text": "Doctors will look for other signs. These include a history of pancreatitis and a low level of a protein called apolipoprotein B. A scoring tool, like the North American Familial Chylomicronemia Score (NAFCS), can help find people who may have FCS.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "the expert panel recommends the use of clinical scores for the diagnosis of FCS."
+        },
+        {
+          "src": "S6",
+          "quote": "Clinical scoring systems such as the North American FCS (NAFCS) Score offer objective diagnostic criteria, incorporating persistently elevated triglycerides (>10 mmol/L, 880 mg/dL) refractory to conventional lipid-lowering therapy, a triglyceride-to-total-cholesterol ratio >8 (in mg/dL), apolipoprotein B below 1.0 g/L, current age, age at onset, body mass index, pancreatitis history, and secondary contributors to hypertriglyceridemia."
+        }
+      ]
+    },
+    {
+      "text": "If the gene test is negative, measuring the activity of the LPL enzyme in the blood can help. It is important to rule out other causes of high fat levels, such as uncontrolled diabetes, alcohol use, or certain medicines.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "the expert panel considers that measuring LPL activity - if available - is the most adequate approach for patients with a clinical presentation suggestive of FCS who tested negative for monogenic mutations."
+        },
+        {
+          "src": "S10",
+          "quote": "Secondary factors to be excluded are pregnancy, alcohol abuse, uncontrolled diabetes, and use of certain medications."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition also causes very high fat levels. People with FCS have low or normal levels of a protein called VLDL. People with MCS have high VLDL levels. FCS is also more strongly linked to acute pancreatitis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Importantly, FCS should be differentiated from multifactorial chylomicronemia syndrome (MCS), both of which result in elevated TGs."
+        },
+        {
+          "src": "S5",
+          "quote": "Patients with FCS have decreased or normal levels of very-low-density lipoproteins (VLDL), whereas patients with MCS have elevated VLDL levels. In addition, acute pancreatitis has been found to occur at a higher incidence in patients with FCS compared to MCS (81.8% and 35.2%, respectively)."
+        }
+      ],
+      "name": "Multifactorial chylomicronemia syndrome (MCS)"
+    },
+    {
+      "text": "This is an acquired form. It is caused by the body's immune system making antibodies against a protein called GPIHBP1. It can be considered if fat levels come and go.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Autoimmune chylomicronemia can be caused by the presence of anti- GPIHBP1 antibodies. This form of acquired chylomicronemia is usually characterized by intermittent HTG and may be associated with a previous autoimmune condition (including detectable antinuclear antibodies)."
+        }
+      ],
+      "name": "Autoimmune chylomicronemia"
+    },
+    {
+      "text": "Other causes of high fat levels: Conditions like uncontrolled diabetes, too much alcohol, hypothyroidism, and certain medicines can all cause high fat levels. These secondary causes must be ruled out before a diagnosis of FCS is made.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Secondary factors to be excluded are pregnancy, alcohol abuse, uncontrolled diabetes, and use of certain medications."
+        },
+        {
+          "src": "S6",
+          "quote": "systematically exclude secondary causes including hypothyroidism or type 1 diabetes mellitus."
+        }
+      ],
+      "name": "Secondary causes of high triglycerides"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A very-low-fat diet is the foundation of treatment for all people with FCS. This means getting less than 10 to 15% of daily calories from fat. Medium-chain triglycerides (MCTs) are often added. Fat-soluble vitamins are also given.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Management remains lifelong dietary fat restriction to 10-15% of total energy intake, supplemented with medium-chain triglycerides and fat-soluble vitamins."
+        },
+        {
+          "src": "S9",
+          "quote": "The only universal long-term therapy is restriction of total dietary fat intake to <10-15% of daily calories (15 to 20g per day)."
+        }
+      ],
+      "name": "Very-low-fat diet with MCTs",
+      "use": "First-line, lifelong management to lower triglycerides and prevent pancreatitis",
+      "watch": "Can be difficult to adhere to and may not fully prevent pancreatitis in all patients.",
+      "standing": "In use"
+    },
+    {
+      "text": "Olezarsen (Tryngolza) is an injection given once a month. In a phase 3 trial, it significantly reduced triglyceride levels in adults with FCS.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In December 2024, the FDA approved olezarsen (Tryngolza) as an adjunct to diet to decrease TGs in adults with FCS."
+        },
+        {
+          "src": "S19",
+          "quote": "In a phase 3, double-blind, placebo-controlled trial, we randomly assigned patients with genetically identified familial chylomicronemia syndrome to receive olezarsen at a dose of 80 mg or 50 mg or placebo subcutaneously every 4 weeks for 49 weeks."
+        },
+        {
+          "src": "S19",
+          "quote": "Triglyceride levels at 6 months were significantly reduced with the 80-mg dose of olezarsen as compared with placebo (-43.5 percentage points; 95% confidence interval [CI], -69.1 to -17.9; P"
+        }
+      ],
+      "name": "Olezarsen (Tryngolza)",
+      "use": "To reduce triglycerides in adults with familial chylomicronemia syndrome (FCS), as an adjunct to diet.",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Plozasiran is an injection given once every 3 months. In a trial, it led to a large reduction in triglycerides and a lower rate of acute pancreatitis compared to a placebo in people with persistent chylomicronemia.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In November 2025, the FDA approved the newest apo-CIII targeting medication, plozasiran (Redemplo), as an adjunct to diet in patients with FCS to decrease TGs."
+        },
+        {
+          "src": "S5",
+          "quote": "Plozasiran received its FDA approval based on the PALISADE trial (2025) in patients with persistent chylomicronemia."
+        },
+        {
+          "src": "S5",
+          "quote": "Median relative reduction from baseline in fasting triglycerides was −80% in the 25 mg group, -78% in the 50 mg group, and −17% in the placebo at 10 months"
+        },
+        {
+          "src": "S5",
+          "quote": "Acute pancreatitis occurred in 4% in the plozasiran group vs 20% in the placebo group"
+        },
+        {
+          "src": "S5",
+          "quote": "For treatment of FCS when used in combination with a low-fat diet (<20 g of fat per day), plozasiran is given as a 25 mg SQ injection once every 3 months, administered into the abdomen, front of the thigh, or the upper arm."
+        }
+      ],
+      "name": "Plozasiran (Redemplo)",
+      "use": "To reduce triglycerides in patients with FCS, as an adjunct to diet.",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Fibrates (like gemfibrozil) and omega-3 fatty acids are sometimes used, but they are not very effective in FCS because the main problem is a lack of the LPL enzyme. They may offer a small additional benefit in some people but are not a substitute for diet or the newer targeted therapies.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Pharmacologic agents such as fibrates and omega-3 fatty acids have not been found to significantly lower TGs in patients with FCS, or decrease the incidence of acute pancreatitis."
+        },
+        {
+          "src": "S6",
+          "quote": "Fibrates, such as gemfibrozil, act via activation of peroxisome proliferator-activated receptor-α and enhancement of lipolytic pathways; however, their efficacy is attenuated in FCS due to the underlying defect in lipoprotein lipase function."
+        },
+        {
+          "src": "S6",
+          "quote": "careful counselling and monitoring are required given potential side effects, including hepatotoxicity, myopathy, and cholelithiasis."
+        }
+      ],
+      "name": "Fibrates and Omega-3 fatty acids",
+      "use": "Adjunctive therapy to modestly lower triglycerides.",
+      "watch": "Limited effectiveness in FCS. Fibrates can cause liver problems, muscle pain, and gallstones.",
+      "standing": "In use"
+    },
+    {
+      "text": "In a medical emergency with very high triglycerides, an infusion of insulin can be used to rapidly lower triglyceride levels. This works by activating any remaining LPL enzyme. Plasmapheresis, a procedure to filter the blood, is another option for severe cases, but evidence for its benefit is limited.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In the acute setting of severe hypertriglyceridemia, insulin infusion is effective in rapidly reducing triglyceride levels, as illustrated in Case 1, through upregulation of residual lipoprotein lipase activity."
+        },
+        {
+          "src": "S6",
+          "quote": "While plasmapheresis is considered an alternative to achieve rapid triglyceride reduction, evidence supporting its clinical benefit is limited, particularly in paediatric populations, and its use is generally reserved for severe or refractory cases."
+        }
+      ],
+      "name": "Insulin infusion and Plasmapheresis",
+      "use": "For rapid reduction of triglycerides in acute, severe cases.",
+      "watch": "Plasmapheresis is reserved for severe or refractory cases due to limited evidence of benefit.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "FCS is inherited in an autosomal recessive pattern. This means a person must inherit two non-working copies of the gene, one from each parent, to have the condition. Parents who carry one copy are called carriers and typically do not have symptoms.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S6",
+          "quote": "Familial screening Both parents asymptomatic heterozygous carriers, consistent with autosomal recessive inheritance"
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Genetic testing can be offered to family members to identify carriers. This is known as cascade screening.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Confirmation of causative variants within LPL, GPIHBP1, APOC2, APOA5, or LMF1 is mandatory to direct genotype-tailored care, establish precise long-term prognoses, and initiate cascade family screening and genetic counselling in regions with high consanguinity or strong family histories."
+        }
+      ],
+      "q": "Should my family members be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The strict diet can be challenging in social situations. The condition can also affect energy levels and concentration.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "All participants reported having experienced FCS-related symptoms before trial enrollment (most commonly, abdominal pain [94.4%], physical fatigue [66.7%], diarrhea [55.6%], vomiting [50.0%], nausea [33.3%], and difficulty thinking [27.8%]) and impacts (most commonly, dietary restrictions [100%], mood/emotions [94.4%], hospitalizations [77.8%], and social activities [77.8%])."
+        }
+      ],
+      "title": "School and work"
+    },
+    {
+      "text": "Triglyceride levels naturally rise during pregnancy, which can significantly increase the risk of acute pancreatitis in women with FCS. There is limited data on the safety of the newer medications during pregnancy, and one case report suggests plozasiran may be safe, but more research is needed.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "During the second and third trimester of pregnancy, TG levels significantly increase, which represents a serious risk of AP in women with preexisting chylomicronemia."
+        },
+        {
+          "src": "S28",
+          "quote": "This case suggests that plozasiran might be safe for the mother and the fetus and could prevent incremental pregnancy-driven TG elevation and occurrence of AP in women with sHTG."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Living with a rare and serious condition can take an emotional toll.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Thus, having FCS has profound effects on employment status, emotional/mental well-being, and social relationship."
+        },
+        {
+          "src": "S1",
+          "quote": "Depression: Very rare (<4-1%)."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Being active is part of managing the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Management of FCS has been centered on dietary restriction strategies that include a reduction in dietary fat, avoiding alcohol, consuming complex carbohydrates, and meeting physical activity goals."
+        }
+      ],
+      "title": "Movement and getting older"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is genetic testing always necessary for diagnosis?",
+      "a": {
+        "text": "Yes, genetic testing is the recommended method to confirm the diagnosis under ideal circumstances.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "the expert panel states that, under ideal circumstances, genetic testing is the recommended method to confirm the diagnosis of FCS."
+          }
+        ]
+      },
+      "b": {
+        "text": "In real-world situations, clinical evaluation using scoring systems is the best diagnostic method.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "the expert panel states that, under real-world circumstances, the clinical evaluation of the patient (including clinical scores) is the best diagnostic method for FCS."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic cause of my child's FCS, and what does that mean for their long-term health?",
+        "How will we know if the very-low-fat diet is working, and how often will we need to check triglyceride levels?",
+        "Who should we contact in an emergency if my child has severe abdominal pain?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Is my child a candidate for the newer medications like olezarsen or plozasiran, and what are the main risks?",
+        "How will the dietitian help us manage the diet at school and during social events?",
+        "What are the signs of a pancreatitis attack, and what should we do if we see them?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "How will this condition affect my child's growth and development?",
+        "What should we expect as my child gets older and becomes more independent with their diet?",
+        "How can we support my child's emotional well-being while living with FCS?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The long-term outcomes and safety of the newer medications, olezarsen and plozasiran, are not yet fully known. More data is needed to understand their effects over many years.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Currently, there are limited data evaluating the long-term outcomes of plozasiran use in patients with FCS."
+        },
+        {
+          "src": "S6",
+          "quote": "Long-term safety, efficacy, and accessibility of these novel agents in this age group are yet to be established."
+        }
+      ]
+    },
+    {
+      "text": "The relationship between the specific gene mutation and the severity of the disease (genotype-phenotype correlation) is not well understood. Two people with the same mutation can have very different symptoms.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Genotype-phenotype correlation remains poorly defined. Age at presentation, presenting features, and severity vary considerably between patients, yet this variability does not track with the causative gene: the molecular subtypes are largely similar phenotypically, and marked differences are seen even among individuals sharing a genotype."
+        }
+      ]
+    },
+    {
+      "text": "We do not yet know if the newer medicines that target apo-CIII are safe or work well in children. They are not approved for use in children right now.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "However, neither olezarsen nor plozasiran is currently approved for paediatric use, and experience with these agents in children remains very limited."
+        }
+      ]
+    }
+  ]
+}

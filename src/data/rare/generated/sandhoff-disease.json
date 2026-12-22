@@ -1,0 +1,464 @@
+{
+  "orpha": "796",
+  "slug": "sandhoff-disease",
+  "name": "Sandhoff disease",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:796",
+      "url": "https://www.orpha.net/en/disease/detail/796",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Liu 2020: Clinical and Molecular Characteristics of Two Chinese Children with Infantile Sandhoff Disease and Review of the Literature",
+      "url": "https://doi.org/10.1007/s12031-019-01409-6",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Zampieri 2012: Sequence and copy number analyses of HEXB gene in patients affected by Sandhoff disease: functional characterization of 9 novel sequence variants",
+      "url": "https://doi.org/10.1371/journal.pone.0041516",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "NCT03333200: Longitudinal Study of Neurodegenerative Disorders",
+      "url": "https://clinicaltrials.gov/study/NCT03333200",
+      "kind": "trial"
+    },
+    "S6": {
+      "label": "NCT06614569: Long-Term Follow-Up of Subjects Treated With AXO-AAV-GM2 for Tay-Sachs or Sandhoff Disease",
+      "url": "https://clinicaltrials.gov/study/NCT06614569",
+      "kind": "trial"
+    },
+    "S8": {
+      "label": "NCT02254863: UCB Transplant of Inherited Metabolic Diseases With Administration of Intrathecal UCB Derived Oligodendrocyte-Like Cells",
+      "url": "https://clinicaltrials.gov/study/NCT02254863",
+      "kind": "trial"
+    },
+    "S9": {
+      "label": "NCT07740512: Safety, Tolerability, Pharmacokinetics, and Preliminary Efficacy of PLX-200 in Pediatric Patients (Master Protocol)",
+      "url": "https://clinicaltrials.gov/study/NCT07740512",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Sandhoff disease is an inherited condition that causes a build-up of fatty substances in the brain and body. It leads to loss of movement and thinking skills, often starting in infancy.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Infantile Sandhoff disease is an autosomal recessive inherited disease primarily characterized by cherry red spots in the retina, muscle weakness, seizure, truncal hypotonia, hyperacusis, developmental delay and regression."
+      },
+      {
+        "src": "S2",
+        "quote": "The pathogenic genetic defects of the HEXB gene, which encodes the β subunit of the hexosaminidase A (ɑβ) and hexosaminidase B (ββ) enzymes, cause deficiency of both the Hex A and Hex B enzymes, resulting in the deposition of GM2 ganglion glycerides in the lysosomes of the central nervous system and somatic cells."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Sandhoff disease is an inherited lysosomal disorder. It is caused by changes in the HEXB gene, which leads to a shortage of two enzymes: hexosaminidase A and hexosaminidase B. Without these enzymes, a fatty substance called GM2 ganglion glycerides builds up in the cells of the brain and body.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Infantile Sandhoff disease is an autosomal recessive inherited disease primarily characterized by cherry red spots in the retina, muscle weakness, seizure, truncal hypotonia, hyperacusis, developmental delay and regression."
+        },
+        {
+          "src": "S2",
+          "quote": "The pathogenic genetic defects of the HEXB gene, which encodes the β subunit of the hexosaminidase A (ɑβ) and hexosaminidase B (ββ) enzymes, cause deficiency of both the Hex A and Hex B enzymes, resulting in the deposition of GM2 ganglion glycerides in the lysosomes of the central nervous system and somatic cells."
+        },
+        {
+          "src": "S3",
+          "quote": "Sandhoff disease (SD) is a lysosomal disorder caused by mutations in the HEXB gene."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "Infantile Sandhoff disease is an autosomal recessive inherited disease primarily characterized by cherry red spots in the retina, muscle weakness, seizure, truncal hypotonia, hyperacusis, developmental delay and regression."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms can begin in infancy, childhood, adolescence, or adulthood. Common early signs include muscle weakness, poor growth, and a delay in reaching developmental milestones. As the disease progresses, children lose the ability to move and think clearly. Other frequent signs include seizures, hearing loss, and a red spot in the centre of the eye.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Macrocephaly: Very frequent (99-80%). Full cheeks: Frequent (79-30%). Hearing impairment: Very frequent (99-80%). Blindness: Very frequent (99-80%). Seizure: Very frequent (99-80%). Ataxia: Very frequent (99-80%). Muscle weakness: Frequent (79-30%). Failure to thrive: Very frequent (99-80%). Congestive heart failure: Occasional (29-5%). Splenomegaly: Frequent (79-30%). Recurrent respiratory infections: Frequent (79-30%). Hepatomegaly: Frequent (79-30%). Motor deterioration: Very frequent (99-80%). Skeletal dysplasia: Occasional (29-5%). Kyphosis: Very frequent (99-80%). Abnormal glycosphingolipid metabolism: Very frequent (99-80%). Progressive psychomotor deterioration: Very frequent (99-80%). Cherry red spot of the macula: Very frequent (99-80%). Abnormality of movement: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Infantile Sandhoff disease is an autosomal recessive inherited disease primarily characterized by cherry red spots in the retina, muscle weakness, seizure, truncal hypotonia, hyperacusis, developmental delay and regression."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can include genetic testing to find changes in the HEXB gene. Brain scans can show changes, but not every child with the disease has these specific scan findings, so they are only used as extra information to help with the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Furthermore, not all patients diagnosed with infantile Sandhoff disease had characteristic cranial imaging findings, which can only be used as supplementary information for diagnosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Sandhoff disease (SD) is a lysosomal disorder caused by mutations in the HEXB gene."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 in 1,000,000"
+    },
+    {
+      "text": "A sign seen in the eye",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cherry red spot of the macula: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Cherry red spot"
+    },
+    {
+      "text": "When it can start",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        }
+      ],
+      "value": "Infancy to adulthood"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The changed gene means the body cannot make enough of two important enzymes, hexosaminidase A and B.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The pathogenic genetic defects of the HEXB gene, which encodes the β subunit of the hexosaminidase A (ɑβ) and hexosaminidase B (ββ) enzymes, cause deficiency of both the Hex A and Hex B enzymes"
+        }
+      ]
+    },
+    {
+      "text": "Without these enzymes, a fatty substance called GM2 ganglioside builds up inside the cells of the brain and body.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "resulting in the deposition of GM2 ganglion glycerides in the lysosomes of the central nervous system and somatic cells."
+        }
+      ]
+    },
+    {
+      "text": "This build-up damages the cells, leading to a loss of movement, thinking skills, and other body functions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Infantile Sandhoff disease is an autosomal recessive inherited disease primarily characterized by cherry red spots in the retina, muscle weakness, seizure, truncal hypotonia, hyperacusis, developmental delay and regression."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy: Symptoms often begin in the first year of life, with poor growth, muscle weakness, and a delay in reaching milestones like sitting or crawling.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        },
+        {
+          "src": "S1",
+          "quote": "Failure to thrive: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Infantile Sandhoff disease is an autosomal recessive inherited disease primarily characterized by cherry red spots in the retina, muscle weakness, seizure, truncal hypotonia, hyperacusis, developmental delay and regression."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early signs"
+    },
+    {
+      "text": "Childhood: As the disease progresses, children lose the skills they have already learned. They may develop seizures, lose their hearing, and have trouble moving.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Motor deterioration: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Loss of skills"
+    },
+    {
+      "text": "Adolescence and Adulthood: Some people have a later form of the disease that starts in their teens or as adults.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        }
+      ],
+      "age": "Adolescence and Adulthood",
+      "title": "Later onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The build-up of fatty substances damages the brain and nerves, leading to a loss of movement, thinking, and coordination. Seizures are also common.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "resulting in the deposition of GM2 ganglion glycerides in the lysosomes of the central nervous system and somatic cells."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ataxia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Progressive psychomotor deterioration: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Nervous system"
+    },
+    {
+      "text": "A red spot can be seen in the centre of the eye (the macula). This can lead to a loss of sight.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cherry red spot of the macula: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Blindness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Infantile Sandhoff disease is an autosomal recessive inherited disease primarily characterized by cherry red spots in the retina"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Hearing loss is very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "Muscle weakness is frequent, and some people may have changes in their bones, such as a curve in the back (kyphosis).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Muscle weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Kyphosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Skeletal dysplasia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Muscles and bones",
+      "name": "Muscles and bones"
+    },
+    {
+      "text": "Some people have frequent chest infections. In a smaller number of cases, the heart can become weak (congestive heart failure).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Recurrent respiratory infections: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Congestive heart failure: Occasional (29-5%)."
+        }
+      ],
+      "part": "Lungs and heart",
+      "name": "Lungs and heart"
+    },
+    {
+      "text": "The liver and spleen can become enlarged in some people.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Splenomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Frequent (79-30%)."
+        }
+      ],
+      "part": "Liver and spleen",
+      "name": "Liver and spleen"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Brain scans can show changes, but not every child with the disease has these specific scan findings. Because of this, scans are only used as extra information to help with the diagnosis, not as the main test.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Furthermore, not all patients diagnosed with infantile Sandhoff disease had characteristic cranial imaging findings, which can only be used as supplementary information for diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "AXO-AAV-GM2 is a gene therapy. A study is following people who had this treatment to see how it works over five years.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This study is to continue Long-Term Follow-Up of Patients who were previously treated with AXO-AAV-GM2 Gene Therapy as treatment for Tay-Sachs or Sandhoff Disease to follow the subjects through 5 years after their initial gene therapy treatment."
+        }
+      ],
+      "name": "AXO-AAV-GM2",
+      "use": "Gene therapy for Sandhoff disease",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "DUOC-01 is a treatment being tested in a clinical trial. It is given into the fluid around the brain and spine to people who are also having a stem cell transplant.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The primary objective of the study is to determine the safety and feasibility of intrathecal administration of DUOC-01 in patients who are undergoing standard treatment with umbilical cord blood transplant (UCBT) for inborn errors of metabolism and who have evidence of early demyelinating disease in the central nervous system (CNS)."
+        }
+      ],
+      "name": "DUOC-01",
+      "use": "Treating damage to the nerves in the brain and spine",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "PLX-200 is a medicine being tested in a clinical trial for children with lysosomal storage disorders.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The purpose of this study is to evaluate the safety, tolerability and clinical activity of PLX-200 in pediatric patients with lysosomal storage disorders."
+        }
+      ],
+      "name": "PLX-200",
+      "use": "Treating lysosomal storage disorders",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Sandhoff disease is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "Infantile Sandhoff disease is an autosomal recessive inherited disease primarily characterized by cherry red spots in the retina, muscle weakness, seizure, truncal hypotonia, hyperacusis, developmental delay and regression."
+        }
+      ],
+      "q": "How is Sandhoff disease passed down in a family?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "What does the genetic result mean for our family?",
+        "Who can we talk to about genetic counselling?"
+      ]
+    },
+    {
+      "when": "When planning care",
+      "qs": [
+        "What symptoms should we watch for at home?",
+        "How can we help with my child's daily needs?",
+        "What kind of support is available for our family?"
+      ]
+    },
+    {
+      "when": "When thinking about the future",
+      "qs": [
+        "Are there any clinical trials we could join?",
+        "How will the care plan change as my child grows?",
+        "Who can we contact if we have new worries?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known how well the new treatments being tested, such as gene therapy, will work for Sandhoff disease. More research is needed to understand their long-term effects and benefits.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The purpose of this study is to understand the course of rare genetic disorders that affect the brain. This data is being analyzed to gain a better understanding of the progression of the rare neurodegenerative disorders and the effects of interventions."
+        },
+        {
+          "src": "S6",
+          "quote": "This study is to continue Long-Term Follow-Up of Patients who were previously treated with AXO-AAV-GM2 Gene Therapy as treatment for Tay-Sachs or Sandhoff Disease to follow the subjects through 5 years after their initial gene therapy treatment."
+        }
+      ]
+    }
+  ]
+}

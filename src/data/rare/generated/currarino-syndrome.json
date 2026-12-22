@@ -1,0 +1,597 @@
+{
+  "orpha": "1552",
+  "slug": "currarino-syndrome",
+  "name": "Currarino syndrome",
+  "synonyms": [
+    "Currarino triad"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1552",
+      "url": "https://www.orpha.net/en/disease/detail/1552",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Isik 2010: Currarino triad: surgical management and follow-up results of four [correction of three] cases",
+      "url": "https://doi.org/10.1159/000319007",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Tucker 2019: Neurosurgical management of Currarino syndrome: A case series and review of literature",
+      "url": "https://doi.org/10.25259/sni-26-2019",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Shah 2025: Neurosurgical management of a giant anterior sacral meningocele in a patient with combined Currarino syndrome and caudal duplication anomaly: illustrative case",
+      "url": "https://doi.org/10.3171/case2572",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Saway 2022: Surgical management of Currarino syndrome in elderly patient with infected pre-sacral mass: Technical nuances and review of literature",
+      "url": "https://doi.org/10.1016/j.clineuro.2022.107470",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Shilikale 2026: Multidisciplinary Approach in Management of Currarino Syndrome in a Female Infant: A Case Report on Rare Congenital Triad and Focused Literature Review",
+      "url": "https://doi.org/10.1002/ccr3.73257",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Dworschak 2021: Currarino syndrome: a comprehensive genetic review of a rare congenital disorder",
+      "url": "https://doi.org/10.1186/s13023-021-01799-0",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Caro-Domínguez 2017: Currarino Syndrome in a Fetus, Infant, Child, and Adolescent: Spectrum of Clinical Presentations and Imaging Findings",
+      "url": "https://doi.org/10.1016/j.carj.2016.05.007",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Dworschak 2017: Comprehensive review of the duplication 3q syndrome and report of a patient with Currarino syndrome and de novo duplication 3q26.32-q27.2",
+      "url": "https://doi.org/10.1111/cge.12848",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Cuturilo 2016: Phenotype analysis impacts testing strategy in patients with Currarino syndrome",
+      "url": "https://doi.org/10.1111/cge.12572",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Jeltema 2019: Severe bacterial meningitis due to an enterothecal fistula in a 6-year-old child with Currarino syndrome: evaluation of surgical strategy with review of the literature",
+      "url": "https://doi.org/10.1007/s00381-019-04138-8",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Ferreira 2022: Currarino syndrome - a pre and post natal diagnosis correlation: case report and literature review",
+      "url": "https://doi.org/10.1080/14767058.2021.1876021",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Serratrice 2018: Multiple neurosurgical treatments for different members of the same family with Currarino syndrome",
+      "url": "https://doi.org/10.1016/j.neuchi.2018.01.009",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Behera 2024: Currarino syndrome with immature teratoma: A case report with review of literature",
+      "url": "https://doi.org/10.4103/jcrt.jcrt_1142_19",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Currarino syndrome is a condition that affects the lower spine, bowel and bladder. It is characterised by a missing or underdeveloped sacrum, a mass in front of the sacrum, and a problem with the anus or rectum.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Currarino syndrome. ORPHA:1552. Also called: Currarino triad."
+      },
+      {
+        "src": "S1",
+        "quote": "Aplasia/Hypoplasia of the sacrum: Very frequent (99-80%). Sacrococcygeal teratoma: Very frequent (99-80%). Anal atresia: Frequent (79-30%). Anal stenosis: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Neurogenic bladder: Occasional (29-5%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Currarino syndrome is a rare congenital disorder defined by a triad of findings: a sacral bone defect, an anorectal malformation, and a presacral mass. The condition is caused by errors in the development of the lower spine and bowel during pregnancy. It is usually inherited in an autosomal dominant pattern, meaning one copy of a changed gene is enough to cause the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The Currarino syndrome is a rare triad that is a combination of a presacral mass, a congenital sacral bony abnormality and an anorectal malformation."
+        },
+        {
+          "src": "S9",
+          "quote": "The triad of a presacral mass, sacral agenesis and an anorectal anomaly constitutes the rare Currarino syndrome (CS), which is caused by dorsal-ventral patterning defects during embryonic development."
+        },
+        {
+          "src": "S6",
+          "quote": "Currarino Syndrome (CS) is a rare autosomal dominant genetic disorder that is defined by a triad of: presacral mass, anorectal malformations, and sacral bone dysplasia."
+        }
+      ]
+    },
+    {
+      "text": "The most common gene involved is MNX1. Changes in this gene cause nearly all family cases and about 30% of cases that appear without a family history. However, some people with the condition do not have a detectable change in this gene, suggesting other genes or areas of DNA may also be involved.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The major causative CS gene is MNX1, encoding a homeobox protein."
+        },
+        {
+          "src": "S12",
+          "quote": "Autosomal dominant loss-of-function mutations in the MNX1 gene cause nearly all familial and 30% of sporadic cases."
+        },
+        {
+          "src": "S9",
+          "quote": "Aside from MNX1, other genes or regulatory regions may contribute to CS and we discuss several cytogenetic studies and whole-exome sequencing data that have implicated further loci/genes in its etiology."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms can appear at any age. Babies may be born with a blocked anus, while infants and older children often present with long-standing constipation or neurologic symptoms.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Currarino syndrome exhibits variable expressivity and the clinical presentation tends to vary with the age of the subject such as spinal anomaly detected in the fetus, imperforate anus in the newborn, and intractable constipation or neurologic symptoms in the infant and older child."
+        },
+        {
+          "src": "S6",
+          "quote": "As this syndrome is usually diagnosed in childhood, accurate diagnosis in adults presenting with this syndrome can be challenging and delay treatment."
+        }
+      ]
+    },
+    {
+      "text": "The presacral mass is usually a meningocele (a sac of fluid around the spinal cord) or a teratoma (a type of tumour made of different tissue types). In rare cases, a teratoma can become cancerous, and meningitis is a serious potential complication.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Meningitis, sepsis, urinary tract infections, and, rarely, malignant transformation of a teratoma are serious potential complications."
+        },
+        {
+          "src": "S18",
+          "quote": "The presacral mass in CS is mostly an anterior myelomeningocele or presacral teratoma."
+        },
+        {
+          "src": "S13",
+          "quote": "Meningitis is a rare but serious complication in patients with Currarino syndrome."
+        }
+      ]
+    },
+    {
+      "text": "Treatment usually involves a team of doctors. Surgery is often needed to remove the mass. The goal is to prevent serious complications. Long-term follow-up is important.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Here, we describe utilizing a combined anterior and posterior approach for resecting these lesions in four patients."
+        },
+        {
+          "src": "S15",
+          "quote": "The follow-up of these patients should be done in a spina bifida clinic."
+        },
+        {
+          "src": "S7",
+          "quote": "Early diagnosis using appropriate imaging and multidisciplinary surgical management is essential to prevent serious complications such as bowel obstruction, infection, and neurological impairment."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "The three main signs",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The Currarino syndrome is a rare triad that is a combination of a presacral mass, a congenital sacral bony abnormality and an anorectal malformation."
+        }
+      ],
+      "value": "Sacral defect, presacral mass, anorectal malformation"
+    },
+    {
+      "text": "The main gene",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The major causative CS gene is MNX1, encoding a homeobox protein."
+        }
+      ],
+      "value": "MNX1"
+    },
+    {
+      "text": "How it is passed on",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Currarino Syndrome (CS) is a rare autosomal dominant genetic disorder that is defined by a triad of: presacral mass, anorectal malformations, and sacral bone dysplasia."
+        }
+      ],
+      "value": "Autosomal dominant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During early pregnancy, the cells that form the lower spine and bowel do not develop correctly.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The triad of a presacral mass, sacral agenesis and an anorectal anomaly constitutes the rare Currarino syndrome (CS), which is caused by dorsal-ventral patterning defects during embryonic development."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a missing or underdeveloped sacrum (the bone at the base of the spine).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Aplasia/Hypoplasia of the sacrum: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "A mass, such as a meningocele or teratoma, forms in front of the sacrum.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In 1981, Currarino et al described a triad of findings that consist of partial sacral dysgenesis, presacral mass (anterior meningocele, enteric cyst, or presacral teratoma) and anorectal malformation."
+        }
+      ]
+    },
+    {
+      "text": "The bowel or anus may not form properly, causing a blockage or a narrow opening.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Anal atresia: Frequent (79-30%). Anal stenosis: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "As the person grows, symptoms can include intractable constipation or neurologic symptoms.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Currarino syndrome exhibits variable expressivity and the clinical presentation tends to vary with the age of the subject such as spinal anomaly detected in the fetus, imperforate anus in the newborn, and intractable constipation or neurologic symptoms in the infant and older child."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can sometimes be seen on a scan during pregnancy.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Currarino syndrome exhibits variable expressivity and the clinical presentation tends to vary with the age of the subject such as spinal anomaly detected in the fetus, imperforate anus in the newborn, and intractable constipation or neurologic symptoms in the infant and older child."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Before birth"
+    },
+    {
+      "text": "Babies may be born with a blocked anus.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Currarino syndrome exhibits variable expressivity and the clinical presentation tends to vary with the age of the subject such as spinal anomaly detected in the fetus, imperforate anus in the newborn, and intractable constipation or neurologic symptoms in the infant and older child."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn"
+    },
+    {
+      "text": "Some people are not diagnosed until they are adults, and accurate diagnosis in adults can be challenging and delay treatment.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "As this syndrome is usually diagnosed in childhood, accurate diagnosis in adults presenting with this syndrome can be challenging and delay treatment."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The sacrum (the bone at the base of the spine) may be missing or underdeveloped. A tethered cord can also occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Aplasia/Hypoplasia of the sacrum: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tethered cord: Occasional (29-5%)."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spine"
+    },
+    {
+      "text": "The anus may be blocked or narrow, and the bowel may not work properly, leading to chronic constipation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Anal atresia: Frequent (79-30%). Anal stenosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Chronic constipation: Frequent (79-30%)."
+        }
+      ],
+      "part": "Bowel and anus",
+      "name": "Bowel and anus"
+    },
+    {
+      "text": "The bladder may be affected (neurogenic bladder), and the kidneys can be in the wrong place (pelvic kidney).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Neurogenic bladder: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pelvic kidney: Occasional (29-5%)."
+        }
+      ],
+      "part": "Bladder and kidneys",
+      "name": "Bladder and kidneys"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Follow-up in a spina bifida clinic",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The follow-up of these patients should be done in a spina bifida clinic."
+        }
+      ],
+      "organ": "General",
+      "test": "Follow-up in a spina bifida clinic",
+      "who": "People with Currarino syndrome",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition can be found by doing a scan, such as an MRI.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We present 4 children with complete Currarino triad who were diagnosed using MRI."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test can look for changes in the MNX1 gene, but this test does not always find a change, even in people who have the condition.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Overall, MNX1 mutation analysis was successful in only 57.4% of all CS patients investigated, with no mutation detected in 7.7% of the familial and 68% of the sporadic patients."
+        }
+      ]
+    },
+    {
+      "text": "If the person has other features, such as a delay in growth or learning, a different type of genetic test may be needed.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "In contrast, if growth delay and/or facial dysmorphy and/or intellectual disability are present, chromosomal microarray should be the first method of choice for genetic testing."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Caudal regression syndrome",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "We emphasize the inclusion of this rare syndrome in the differential diagnosis of fetal neural tube defects and caudal regression syndrome."
+        }
+      ],
+      "name": "Caudal regression syndrome"
+    },
+    {
+      "text": "Fetal neural tube defects",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "We emphasize the inclusion of this rare syndrome in the differential diagnosis of fetal neural tube defects and caudal regression syndrome."
+        }
+      ],
+      "name": "Fetal neural tube defects"
+    },
+    {
+      "text": "Duplication 3q syndrome",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Our comprehensive search for candidate genes located in the critical region of the duplication 3q syndrome, 3q26.3-q27, revealed a so far neglected phenotypic overlap of dup(3q) and the Pierpont syndrome, associated with a mutation of the TBL1XR1 gene on 3q26.32."
+        }
+      ],
+      "name": "Duplication 3q syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "In four patients, a combined front and back operation removed the mass completely and all patients improved.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Gross total resection of all four presacral masses was accomplished without intraoperative complication; all patients clinically improved."
+        },
+        {
+          "src": "S4",
+          "quote": "Here, we describe utilizing a combined anterior and posterior approach for resecting these lesions in four patients."
+        }
+      ],
+      "name": "Surgery to remove the presacral mass",
+      "use": "To remove the mass in front of the sacrum",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Anal dilatation was used to treat a narrow anal canal, and all patients improved and stabilised.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Anal stenosis was treated by anal dilatation."
+        },
+        {
+          "src": "S2",
+          "quote": "All patients improved and stabilized."
+        }
+      ],
+      "name": "Surgery to fix the bowel or anus",
+      "use": "To fix a blocked or narrow anus",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In one patient, surgery to release the spinal cord and disconnect the meningocele led to significant improvement in headache, tingling, and back pain, and improved kidney function.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Surgical intervention included sacral laminectomy, spinal cord untethering, sectioning of the filum terminale, and disconnection of the fistulous connection between the spinal cord and the sacral meningocele."
+        },
+        {
+          "src": "S5",
+          "quote": "Postoperatively, her renal function improved, and her headache, paresthesia, and back pain significantly resolved."
+        }
+      ],
+      "name": "Surgery to release the spinal cord",
+      "use": "To release the spinal cord if it is stuck",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is passed on in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Currarino Syndrome (CS) is a rare autosomal dominant genetic disorder that is defined by a triad of: presacral mass, anorectal malformations, and sacral bone dysplasia."
+        }
+      ],
+      "q": "How is it passed on?"
+    },
+    {
+      "text": "If a person has the condition, it is important to have a geneticist evaluation and a clinical evaluation of relatives, including parents and siblings.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "A geneticist evaluation must be offered to the patient in the case of a CS as well as a clinical evaluation of the relatives (parents, siblings)."
+        }
+      ],
+      "q": "Should family members be tested?"
+    },
+    {
+      "text": "In the majority of patients, the condition occurs as an autosomal dominant trait, but a female predominance implies that it may underlie an additional mode of inheritance.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In the majority of patients, CS occurs as an autosomal dominant trait; however, a female predominance observed, implies that CS may underlie an additional mode(s) of inheritance."
+        }
+      ],
+      "q": "Can it appear for the first time in a family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Knowing who is at risk helps plan the pregnancy better. It also allows for proper care of the baby when they are born.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The recognition of at-risk subjects should lead to better planning of pregnancies and appropriate management of affected children at birth."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Which gene is the main cause?",
+      "a": {
+        "text": "MNX1 is the main gene.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "The major causative CS gene is MNX1, encoding a homeobox protein."
+          }
+        ]
+      },
+      "b": {
+        "text": "Mutations in the HLXB9 gene have been identified in most cases of Currarino syndrome.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "Mutations of the HLXB9 gene have been identified in most CS cases, but a precise genotype-phenotype correlation has not been described so far."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of mass do we have, and what does that mean for us?",
+        "What are the chances of our child having the condition?",
+        "Who will be on the team looking after us?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What are the risks and benefits of the surgery?",
+        "What will the recovery be like?",
+        "What will we need to do at home after the surgery?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "How often will we need to come back for check-ups?",
+        "What signs should we look out for that mean we need to come back sooner?",
+        "How can we help our child with their bowel and bladder?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Other genes or regulatory regions may contribute to the condition.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Aside from MNX1, other genes or regulatory regions may contribute to CS and we discuss several cytogenetic studies and whole-exome sequencing data that have implicated further loci/genes in its etiology."
+        }
+      ]
+    },
+    {
+      "text": "The condition affects women more often than men, which implies that it may underlie an additional mode of inheritance.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In the majority of patients, CS occurs as an autosomal dominant trait; however, a female predominance observed, implies that CS may underlie an additional mode(s) of inheritance."
+        }
+      ]
+    }
+  ]
+}

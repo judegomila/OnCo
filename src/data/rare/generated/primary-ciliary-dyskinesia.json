@@ -1,0 +1,571 @@
+{
+  "orpha": "244",
+  "slug": "primary-ciliary-dyskinesia",
+  "name": "Primary ciliary dyskinesia",
+  "synonyms": [
+    "PCD"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:244",
+      "url": "https://www.orpha.net/en/disease/detail/244",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Lucas 2017: European Respiratory Society guidelines for the diagnosis of primary ciliary dyskinesia",
+      "url": "https://doi.org/10.1183/13993003.01090-2016",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Barbato 2009: Primary ciliary dyskinesia: a consensus statement on diagnostic and treatment approaches in children",
+      "url": "https://doi.org/10.1183/09031936.00176608",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Shapiro 2016: Diagnosis, monitoring, and treatment of primary ciliary dyskinesia: PCD foundation consensus recommendations based on state of the art review",
+      "url": "https://doi.org/10.1002/ppul.23304",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Lucas 2014: Diagnosis and management of primary ciliary dyskinesia",
+      "url": "https://doi.org/10.1136/archdischild-2013-304831",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Werner 2015: Diagnosis and management of primary ciliary dyskinesia",
+      "url": "https://doi.org/10.1186/s13630-014-0011-8",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Lucas 2020: Primary ciliary dyskinesia in the genomics age",
+      "url": "https://doi.org/10.1016/s2213-2600(19)30374-1",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Sironen 2020: Sperm defects in primary ciliary dyskinesia and related causes of male infertility",
+      "url": "https://doi.org/10.1007/s00018-019-03389-7",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Mirra 2017: Primary Ciliary Dyskinesia: An Update on Clinical Aspects, Genetics, Diagnosis, and Future Treatment Strategies",
+      "url": "https://doi.org/10.3389/fped.2017.00135",
+      "kind": "review"
+    },
+    "S21": {
+      "label": "Kobbernagel 2020: Efficacy and safety of azithromycin maintenance therapy in primary ciliary dyskinesia (BESTCILIA): a multicentre, double-blind, randomised, placebo-controlled phase 3 trial",
+      "url": "https://doi.org/10.1016/s2213-2600(20)30058-8",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Paff 2017: A randomised controlled trial on the effect of inhaled hypertonic saline on quality of life in primary ciliary dyskinesia",
+      "url": "https://doi.org/10.1183/13993003.01770-2016",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Primary ciliary dyskinesia is a rare inherited condition in which tiny hair-like structures called cilia do not move properly. This causes mucus to build up in the airways, leading to chronic chest and ear infections, and can affect fertility and organ placement.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Primary ciliary dyskinesia (PCD) is associated with abnormal ciliary structure and function, which results in retention of mucus and bacteria in the respiratory tract, leading to chronic oto-sino-pulmonary disease, situs abnormalities and abnormal sperm motility."
+      },
+      {
+        "src": "S6",
+        "quote": "Primary ciliary dyskinesia (PCD) is an inherited autosomal-recessive disorder of motile cilia characterised by chronic lung disease, rhinosinusitis, hearing impairment and subfertility."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Primary ciliary dyskinesia is a condition affecting the structure or function of motile cilia. These cilia are found in the respiratory tract, the brain, the oviducts, and in sperm. When they malfunction, mucus and bacteria are retained, leading to chronic infections of the ears, nose, and lungs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Primary ciliary dyskinesia (PCD) is associated with abnormal ciliary structure and function, which results in retention of mucus and bacteria in the respiratory tract, leading to chronic oto-sino-pulmonary disease, situs abnormalities and abnormal sperm motility."
+        },
+        {
+          "src": "S15",
+          "quote": "Motile cilia are found in the apical surface of the upper and lower respiratory tract, on the ependymal cells that line the ventricles of the central nervous system, in the oviducts of the female reproductive system, and in the flagellum of male spermatozoa."
+        }
+      ]
+    },
+    {
+      "text": "The condition is usually inherited in an autosomal recessive pattern, meaning a person must inherit two copies of a mutated gene. Mutations in over 40 different genes have been identified as causes. In about 50% of cases, the condition is associated with situs inversus, where internal organs are mirrored from their normal positions.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Approximately 50% of patients have situs inversus, and infertility is common."
+        },
+        {
+          "src": "S10",
+          "quote": "mutations in more than 40 genes have been reported to cause primary ciliary dyskinesia, with many other genes likely to be discovered."
+        },
+        {
+          "src": "S6",
+          "quote": "Primary ciliary dyskinesia (PCD) is an inherited autosomal-recessive disorder of motile cilia characterised by chronic lung disease, rhinosinusitis, hearing impairment and subfertility."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is complex and there is no single gold standard test. It typically involves a combination of clinical assessment, measurement of nasal nitric oxide, analysis of ciliary function and ultrastructure, and genetic testing. A low level of nasal nitric oxide is a helpful tool for screening.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is no \"gold standard\" reference test."
+        },
+        {
+          "src": "S8",
+          "quote": "Diagnosing PCD requires a combined approach utilizing characteristic phenotypes and complementary methods for detection of defects of ciliary function and ultrastructure, measurement of nasal nitric oxide and genetic testing."
+        },
+        {
+          "src": "S15",
+          "quote": "No diagnostic test is perfect for confirming PCD. Diagnosis can be challenging and relies on a combination of clinical data, nasal nitric oxide levels plus cilia ultrastructure and function analysis."
+        },
+        {
+          "src": "S15",
+          "quote": "Measurement of nNO is a helpful tool for screening PCD."
+        }
+      ]
+    },
+    {
+      "text": "Management includes daily airway clearance, prompt treatment of infections with antibiotics, and regular monitoring of lung function. Azithromycin has been shown in a randomized trial to reduce the rate of respiratory exacerbations. Early referral to specialized multidisciplinary centers is likely to improve outcomes.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Management includes surveillance of pulmonary function, imaging, and microbiology of upper and lower airways in addition to daily airway clearance and prompt antibiotic treatment of infections."
+        },
+        {
+          "src": "S21",
+          "quote": "This first multinational randomised controlled trial on pharmacotherapy in PCD showed that azithromycin maintenance therapy for 6 months was well tolerated and halved the rate of respiratory exacerbations."
+        },
+        {
+          "src": "S8",
+          "quote": "Early referral to specialized centers that use a multidisciplinary approach is likely to improve outcomes."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The estimated prevalence of PCD is up to ∼1 per 10,000 births, but it is more common in populations where consanguinity is common."
+        }
+      ],
+      "value": "Up to 1 in 10,000 births"
+    },
+    {
+      "text": "Situs inversus",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Approximately 50% of patients have situs inversus, and infertility is common."
+        }
+      ],
+      "value": "50%"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "a genetic cause can be identified in approximately 70% of patients known to have primary ciliary dyskinesia."
+        }
+      ],
+      "value": "70%"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Primary ciliary dyskinesia (PCD) is an inherited autosomal-recessive disorder of motile cilia characterised by chronic lung disease, rhinosinusitis, hearing impairment and subfertility."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits mutations in one of many genes that cause the condition.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "mutations in more than 40 genes have been reported to cause primary ciliary dyskinesia, with many other genes likely to be discovered."
+        }
+      ]
+    },
+    {
+      "text": "The cilia do not beat correctly, so they cannot clear mucus as they should.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Impaired function of motile cilia causes failure of mucociliary clearance."
+        }
+      ]
+    },
+    {
+      "text": "Mucus and bacteria build up in the respiratory tract, leading to frequent infections of the chest, nose, and ears.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "abnormal ciliary structure and function, which results in retention of mucus and bacteria in the respiratory tract, leading to chronic oto-sino-pulmonary disease"
+        }
+      ]
+    },
+    {
+      "text": "Over time, repeated infections can cause scarring of the lungs, known as bronchiectasis.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "progressing in childhood to recurrent ear, nose and chest infections and eventual scarring of the lungs in the form of bronchiectasis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns may have breathing difficulties that are not explained by other causes.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Patients typically present with neonatal respiratory distress of unknown cause"
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn"
+    },
+    {
+      "text": "By adulthood, bronchiectasis is present in almost everyone with the condition, and fertility problems may become apparent.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "by adulthood bronchiectasis is invariable."
+        },
+        {
+          "src": "S12",
+          "quote": "many patients experience fertility problems when trying to start a family."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Chronic infections lead to bronchiectasis, a scarring of the lungs. People often have a wet cough.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "progressing in childhood to recurrent ear, nose and chest infections and eventual scarring of the lungs in the form of bronchiectasis."
+        },
+        {
+          "src": "S1",
+          "quote": "Productive cough: Frequent (79-30%)."
+        }
+      ],
+      "part": "Lungs and airways",
+      "name": "Lungs and airways"
+    },
+    {
+      "text": "Frequent ear infections (otitis media) and chronic rhinitis are common. Hearing impairment is also a feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Chronic otitis media: Frequent (79-30%). Recurrent otitis media: Frequent (79-30%). Nasal congestion: Frequent (79-30%). Chronic rhinitis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Occasional (29-5%)."
+        }
+      ],
+      "part": "Ears, nose, and sinuses",
+      "name": "Ears, nose, and sinuses"
+    },
+    {
+      "text": "In males, sperm may not move correctly, causing infertility. In females, ectopic pregnancy is a possible feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Male infertility: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal sperm motility: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ectopic pregnancy: Occasional (29-5%)."
+        }
+      ],
+      "part": "Reproductive system",
+      "name": "Reproductive system"
+    },
+    {
+      "text": "In about half of people, the internal organs are mirrored from their usual positions (situs inversus).",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Approximately 50% of patients have situs inversus"
+        }
+      ],
+      "part": "Organ placement",
+      "name": "Organ placement"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular visits for lung function tests (spirometry) and sputum cultures to monitor for infections.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "All patients with PCD should have routine clinical visits for spirometry monitoring and respiratory culture surveillance through sputum or oropharyngeal cultures. At any age, a minimum of two to four visits per year are recommended"
+        }
+      ],
+      "organ": "Lungs",
+      "test": "Spirometry and sputum cultures",
+      "who": "All patients",
+      "start": "Diagnosis",
+      "repeat": "Two to four times per year"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Many physicians incorrectly diagnose the condition or eliminate it from their differential diagnosis due to inexperience with diagnostic testing methods. It requires a combination of tests, including nasal nitric oxide measurement, ciliary analysis, and genetic testing.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Many physicians incorrectly diagnose PCD or eliminate PCD from their differential diagnosis due to inexperience with diagnostic testing methods."
+        },
+        {
+          "src": "S8",
+          "quote": "Diagnosing PCD requires a combined approach utilizing characteristic phenotypes and complementary methods for detection of defects of ciliary function and ultrastructure, measurement of nasal nitric oxide and genetic testing."
+        }
+      ]
+    },
+    {
+      "text": "A low nasal nitric oxide level is a strong indicator, but some people with the condition have normal levels, so it cannot be used alone.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "It has been reported that nNO cutoff value less than 77 nl/min strongly suggest PCD, with 98% sensitivity and 99% specificity. However, cases with demonstrated PCD may exhibit normal or even raised nNO levels."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can identify a cause in about 70% of cases.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "a genetic cause can be identified in approximately 70% of patients known to have primary ciliary dyskinesia."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Antibiotics are given promptly to treat infections.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Management includes surveillance of pulmonary function, imaging, and microbiology of upper and lower airways in addition to daily airway clearance and prompt antibiotic treatment of infections."
+        }
+      ],
+      "name": "Antibiotics",
+      "use": "To treat respiratory infections",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Inhaled hypertonic saline was tested for its effect on quality of life, but a small trial found it did not improve quality of life.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "12 weeks of inhaled hypertonic saline did not improve SGRQ total score in adult PCD patients in this RCT, but the sample size was small."
+        },
+        {
+          "src": "S27",
+          "quote": "Adverse events occurred more frequently with hypertonic saline, but were mild."
+        }
+      ],
+      "name": "Inhaled hypertonic saline",
+      "use": "To improve quality of life",
+      "watch": "Adverse events occurred more frequently, though they were mild.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Airway clearance techniques are a daily routine recommended for people with primary ciliary dyskinesia to help clear mucus from the airways.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Management includes surveillance of pulmonary function, imaging, and microbiology of upper and lower airways in addition to daily airway clearance and prompt antibiotic treatment of infections."
+        },
+        {
+          "src": "S15",
+          "quote": "The mainstay of treatment for PCD involves airway clearance, infection control and prevention, and the elimination of exposure to inflammatory triggers, also including passive smoke."
+        }
+      ],
+      "name": "Airway clearance techniques",
+      "use": "To clear mucus from the airways",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Chest physiotherapy is a daily routine recommended for people with primary ciliary dyskinesia to help clear mucus from the airways.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Different techniques guarantee airway clearance, including manual chest physiotherapy, postural drainage, autogenic drainage, active cycle breathing, and exercise."
+        },
+        {
+          "src": "S15",
+          "quote": "In conclusion, irrespective of the chosen modality and despite the lack of evidence-based comparisons of the various techniques, routine daily physiotherapy is strongly recommended in PCD."
+        }
+      ],
+      "name": "Chest physiotherapy",
+      "use": "To clear mucus from the airways",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Postural drainage is a daily routine recommended for people with primary ciliary dyskinesia to help clear mucus from the airways.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Different techniques guarantee airway clearance, including manual chest physiotherapy, postural drainage, autogenic drainage, active cycle breathing, and exercise."
+        },
+        {
+          "src": "S15",
+          "quote": "In conclusion, irrespective of the chosen modality and despite the lack of evidence-based comparisons of the various techniques, routine daily physiotherapy is strongly recommended in PCD."
+        }
+      ],
+      "name": "Postural drainage",
+      "use": "To clear mucus from the airways",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Primary ciliary dyskinesia (PCD) is an inherited autosomal-recessive disorder of motile cilia characterised by chronic lung disease, rhinosinusitis, hearing impairment and subfertility."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some people with the condition have limitations in doing vigorous physical activities.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "It has been reported that a high proportion of PCD cases (79%) have limitations in performing vigorous activities, and approximately 50% spend less than 3 h per week doing physical activity"
+        }
+      ],
+      "title": "School and work"
+    },
+    {
+      "text": "Pregnancy: Women with the condition may have an increased risk of ectopic pregnancy due to cilia not working properly in the fallopian tubes. Fertility can also be affected in men.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Females with PCD may experience an increased rate of ectopic pregnancy and decreased fertilization ability, because of impaired ciliary function in the oviduct."
+        },
+        {
+          "src": "S12",
+          "quote": "many patients experience fertility problems when trying to start a family."
+        }
+      ],
+      "title": "Pregnancy and fertility"
+    },
+    {
+      "text": "Living with this condition can be stressful, especially during adolescence and young adulthood.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "As a chronic disorder, PCD is a stressful condition particular during adolescence and young adulthood because of the psychological effects of the chronic burden on the intrafamiliar relationships."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is inhaled hypertonic saline effective?",
+      "a": {
+        "text": "One small trial found it did not improve quality of life.",
+        "evidence": [
+          {
+            "src": "S27",
+            "quote": "12 weeks of inhaled hypertonic saline did not improve SGRQ total score in adult PCD patients in this RCT, but the sample size was small."
+          }
+        ]
+      },
+      "b": {
+        "text": "A salty salt solution breathed in through the nose or mouth can help clear mucus from the airways in people with bronchiectasis.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "Inhaled hypertonic saline is used in the treatment of bronchiectasis for enhancing mucociliary clearance."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "Which genes were tested, and what were the results?",
+        "Who should we see for specialist care, and how often?"
+      ]
+    },
+    {
+      "when": "During routine care",
+      "qs": [
+        "How are we doing with clearing mucus from the lungs?",
+        "Are there any signs of new infections we should watch for?",
+        "Do we need to change any of our current treatments?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What are the chances of passing this on to future children?",
+        "How might this condition affect fertility or pregnancy?",
+        "What new treatments are being researched that we could join a trial for?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact effect of specific gene mutations on fertility is not fully understood.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "the exact effect of these mutations on spermatogenesis is poorly understood."
+        }
+      ]
+    },
+    {
+      "text": "Gene therapies are unlikely to be available in the near future.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Groups are now investigating novel and personalised treatments, although gene therapies are unlikely to be available in the near future."
+        }
+      ]
+    }
+  ]
+}

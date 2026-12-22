@@ -1,0 +1,479 @@
+{
+  "orpha": "2065",
+  "slug": "galloway-mowat-syndrome",
+  "name": "Galloway-Mowat syndrome",
+  "synonyms": [
+    "Galloway syndrome",
+    "Microcephaly-hiatus hernia-nephrotic syndrome",
+    "Nephrosis-neuronal dysmigration syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2065",
+      "url": "https://www.orpha.net/en/disease/detail/2065",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Domingo-Gallego 2019: Novel homozygous OSGEP gene pathogenic variants in two unrelated patients with Galloway-Mowat syndrome: case report and review of the literature",
+      "url": "https://doi.org/10.1186/s12882-019-1317-y",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Al-Rakan 2018: Extending the ophthalmological phenotype of Galloway-Mowat syndrome with distinct retinal dysfunction: a report and review of ocular findings",
+      "url": "https://doi.org/10.1186/s12886-018-0820-4",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Huang 2025: Genetics and phenotypic heterogeneity of Galloway-Mowat syndrome",
+      "url": "https://doi.org/10.1186/s12964-025-02307-8",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Galloway-Mowat syndrome is a rare inherited condition that affects the brain and kidneys. It usually causes a small head, brain changes, and kidney problems that can lead to protein in the urine.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Galloway-Mowat syndrome (GAMOS) is a rare autosomal recessive disorder characterized by early-onset nephrotic syndrome and microcephaly with brain anomalies."
+      },
+      {
+        "src": "S1",
+        "quote": "Proteinuria: Very frequent (99-80%). Nephrotic syndrome: Very frequent (99-80%). Nephropathy: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Galloway-Mowat syndrome is a rare genetic condition. It is inherited in an autosomal recessive pattern. The condition was first described in 1968.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Galloway-Mowat syndrome (GAMOS) (OMIM #251300) is a rare autosomal recessive syndrome first described in 1968."
+        },
+        {
+          "src": "S4",
+          "quote": "Galloway-Mowat syndrome (GAMOS) is a rare autosomal recessive genetic disorder that is underrecognized."
+        }
+      ]
+    },
+    {
+      "text": "The main features are a small head size (microcephaly), brain abnormalities, and kidney disease that starts early. The kidney problem is usually nephrotic syndrome. Some people also have a hiatal hernia, but this is no longer considered essential for a diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is a clinically heterogeneous condition characterized by early-onset nephrotic syndrome associated with microcephaly, gyral abnormalities of the brain, and delayed psychomotor development."
+        },
+        {
+          "src": "S3",
+          "quote": "However, hiatal hernia is not an essential sign for diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "The severity of the condition can vary. People with changes in the OSGEP gene tend to have kidney problems that start earlier than those with changes in the WDR73 gene. Some people have very severe forms, while others may have milder forms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These two cases, in conjunction with the findings of a literature review, indicate that OSGEP pathogenic variants are associated with an earlier onset of nephrotic syndrome and shorter life expectancy than WDR73 pathogenic variants."
+        },
+        {
+          "src": "S4",
+          "quote": "Arrondel et al. reported that mutations in YRDC lead to extremely severe forms of GAMOS, whereas mutations in GON7, which encodes the fifth KEOPS subunit, result in milder forms of the disease."
+        }
+      ]
+    },
+    {
+      "text": "Because the features can be mild or appear at different times, the condition can be missed or mistaken for other diseases. A kidney biopsy may be done, but it does not always give a clear answer about the cause or the future course of the disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although glomerular injury is frequently documented in biopsies of patients with Galloway-Mowat syndrome, there is currently no reliable evidence that renal biopsy has diagnostic or prognostic value."
+        },
+        {
+          "src": "S4",
+          "quote": "This phenotypic diversity is the dark side of Galloway–Mowat syndrome, as it can lead to it being missed diagnosis or misdiagnosed and poorly treated or even leading to pointless kidney biopsies."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is supportive, meaning it focuses on managing the symptoms rather than curing the condition. Early genetic diagnosis is important for genetic counseling and family planning.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Like many other genetic diseases, the clinical management of GAMOS patients focuses on symptoms rather than any specific treatment method."
+        },
+        {
+          "src": "S2",
+          "quote": "Early genetic diagnosis of GAMOS is of paramount importance for genetic counseling and family planning."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The estimated prevalence is < 1/1,000,000 but it is likely that many cases remain misdiagnosed or undiagnosed."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "Main kidney feature",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Nephrotic syndrome: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Nephrotic syndrome"
+    },
+    {
+      "text": "Main brain feature",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Microcephaly"
+    },
+    {
+      "text": "Most common gene",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "To date, the genetic cause of GAMOS has been reported in 54 families: OSGEP in 26 (48.15%), WDR73 in 19 (35.18%), TP53RK in 4 (7.40%), LAGE3 in 3 (5.55%), and TPRKB in 2 (3.70%)."
+        }
+      ],
+      "value": "OSGEP"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child inherits two copies of a changed gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Galloway-Mowat syndrome (GAMOS) (OMIM #251300) is a rare autosomal recessive syndrome first described in 1968."
+        }
+      ]
+    },
+    {
+      "text": "The changed genes affect how cells in the brain and kidneys grow and work.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These genes encode four subunits of the evolutionary highly conserved KEOPS (kinase, endopeptidase, and other proteins of small size) complex. This complex plays an important role in brain and renal development ."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a smaller-than-usual head and changes in the structure of the brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is a clinically heterogeneous condition characterized by early-onset nephrotic syndrome associated with microcephaly, gyral abnormalities of the brain, and delayed psychomotor development."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the brain and kidney problems can get worse, affecting development and health.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The patient progressed to end-stage renal disease and required peritoneal dialysis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Some children are smaller than expected or are born early.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intrauterine growth retardation: Frequent (79-30%). Premature birth: Frequent (79-30%)."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Before birth"
+    },
+    {
+      "text": "Kidney problems, such as protein in the urine, can start very early, sometimes within the first few weeks of life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Forty-five days after birth, the patient was diagnosed as having congenital nephrotic syndrome with severe proteinuria, hypertension, and hypothyroidism."
+        }
+      ],
+      "age": "Newborn period",
+      "title": "Newborn period"
+    },
+    {
+      "text": "The head may be smaller than expected, and there may be severe delays in development and weak muscle tone.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At 5 months of age, the neurological examination revealed microcephaly with a head circumference of 38.5 cm (percentile < 1, − 4.72 SD), severe psychomotor delay for his age, and axial hypotonia."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Kidney disease can progress, and some children may need dialysis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The patient progressed to end-stage renal disease and required peritoneal dialysis."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain may have changes in its structure, such as shrinkage or problems with the way it is covered in protective material.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cranial magnetic resonance imaging (CMRI) revealed brain atrophy and absence of normal myelination of the brainstem, cerebellar white matter, bilateral hemispheric white matter, internal capsules, and corpus callosum as well as abnormal intensity signal in the dentate nucleus and thalamus (Fig. D)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The kidneys may leak protein into the urine (proteinuria), which can lead to nephrotic syndrome. Some people may have no kidney problems at all.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Renal manifestations described in GAMOS patients vary from isolated proteinuria to steroid-resistant nephrotic syndrome, and some patients even have no renal alterations during follow-up period."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Some people have eye problems, such as optic atrophy (damage to the nerve that carries information from the eye to the brain), nystagmus (involuntary eye movements), or strabismus (crossed eyes).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The ophthalmological findings associated with GMS include optic atrophy, nystagmus, strabismus, oculomotor apraxia, myopia, microphthalmia, and corneal opacities."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Some people have facial features such as widely spaced eyes (hypertelorism), a small jaw (micrognathia), or ear abnormalities.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most patients also present dysmorphic facial features, including hypertelorism, ear abnormalities, and micrognathia."
+        }
+      ],
+      "part": "Face and body",
+      "name": "Face and body"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is often suspected when a child has both kidney problems (like protein in the urine) and brain problems (like a small head or developmental delays).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In view of the congenital nephrotic syndrome and microcephaly with brain anomalies, a clinical diagnosis of GAMOS was suspected."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can be done to confirm the diagnosis. This can involve testing a panel of genes known to cause the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Variant analyses of patients 1 and 2 were performed by targeted massive parallel sequencing using an updated version of our kidney disease gene panel that includes more than 200 genes causative of or associated with inherited kidney diseases (including WDR73 , TPRKB , TP53RK , LARGE3 , and OSGEP genes)."
+        }
+      ]
+    },
+    {
+      "text": "A kidney biopsy may be done to look at the kidney tissue under a microscope, but it does not always show a specific pattern that points to this condition. It also does not reliably predict how the disease will progress.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although glomerular injury is frequently documented in biopsies of patients with Galloway-Mowat syndrome, there is currently no reliable evidence that renal biopsy has diagnostic or prognostic value."
+        }
+      ]
+    },
+    {
+      "text": "Some people may be diagnosed only in adulthood, often when they are seen for kidney problems of unknown cause.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "When patients are diagnosed in adulthood, this usually occurs when they are referred to a nephrologist for treatment of idiopathic CKD."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The kidney problems can look like other conditions, such as focal segmental glomerulosclerosis (FSGS) or minimal change disease (MCD). These are usually diagnosed before the genetic cause is found.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "GAMOS is a type of glomerular disease, but steroid-resistant nephrotic syndrome (SRNS), focal segmental glomerulosclerosis (FSGS), and minimal change disease (MCD) are typical consequences of glomerular dysfunction and are most commonly diagnosed clinically before the molecular diagnosis of GAMOS in childhood."
+        }
+      ],
+      "name": "Other kidney diseases"
+    },
+    {
+      "text": "The condition can be missed or mistaken for other diseases because its features can vary widely.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The significant heterogeneity of the clinical manifestations of this disease means that it is not uncommon for patients to be undetected or be misdiagnosed."
+        }
+      ],
+      "name": "Other brain conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Treatment focuses on managing the symptoms rather than using a specific treatment method.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Like many other genetic diseases, the clinical management of GAMOS patients focuses on symptoms rather than any specific treatment method."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To manage symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Kidney treatment: If the kidneys fail, dialysis may be needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The patient progressed to end-stage renal disease and required peritoneal dialysis."
+        }
+      ],
+      "name": "Dialysis",
+      "use": "To treat kidney failure",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern. This means a child needs to inherit two copies of a changed gene, one from each parent, to be affected. Parents who carry one copy of a changed gene are usually healthy but can pass it on to their children.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Galloway-Mowat syndrome (GAMOS) (OMIM #251300) is a rare autosomal recessive syndrome first described in 1968."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Genetic testing can be done before a baby is born to check if a child has the condition. This is called prenatal genetic testing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In particular, it allowed prenatal diagnosis of a baby girl without GAMOS for the parents of patient 1."
+        }
+      ],
+      "q": "What options are there for future pregnancies?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Doctors must talk to parents very carefully. This is to stop them from having hopes that are not realistic.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Finally, the treatment for this syndrome is supportive and counseling of the parents has to be performed very carefully to avoid raising false hopes."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is a hiatal hernia a required feature for diagnosis?",
+      "a": {
+        "text": "A hiatal hernia is not an essential sign for diagnosis.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "However, hiatal hernia is not an essential sign for diagnosis."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources list it as a frequent feature, but do not say it is required.",
+        "evidence": [
+          {
+            "src": "S1",
+            "quote": "Hiatus hernia: Frequent (79-30%)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What tests were done to confirm the diagnosis?",
+        "Which gene was found to be changed?",
+        "What does this mean for my child's future?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the goals of treatment?",
+        "How will we know if the treatment is working?",
+        "What are the side effects of the treatment?"
+      ]
+    },
+    {
+      "when": "About the family",
+      "qs": [
+        "What are the chances of my other children being affected?",
+        "Can we have genetic testing for future pregnancies?",
+        "Who can we talk to for support?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact way in which the changed genes cause the condition is not fully understood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although many mutations have been identified, the correlation between the type of mutation or protein domain affecting, on the one hand, protein function/expression, on the other hand, has not been determined."
+        }
+      ]
+    },
+    {
+      "text": "The genetic cause of the condition has not been found in all people who have it. This means there are likely to be other genes that can cause it, which have not yet been discovered.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, the genetic etiology of more than three-quarters of patients with a clinical diagnosis of GAMOS remains elusive, suggesting that additional causative genes remain to be identified."
+        }
+      ]
+    }
+  ]
+}

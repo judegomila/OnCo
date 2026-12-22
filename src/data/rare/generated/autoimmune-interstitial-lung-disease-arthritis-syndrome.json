@@ -1,0 +1,603 @@
+{
+  "orpha": "444092",
+  "slug": "autoimmune-interstitial-lung-disease-arthritis-syndrome",
+  "name": "Autoimmune interstitial lung disease-arthritis syndrome",
+  "synonyms": [
+    "COPA syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:444092",
+      "url": "https://www.orpha.net/en/disease/detail/444092",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ayyar 2022: Management of a Novel Autoimmune Disease, COPA Syndrome, in Pregnancy",
+      "url": "https://doi.org/10.1155/2022/4865985",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Vece 2016: Copa Syndrome: a Novel Autosomal Dominant Immune Dysregulatory Disease",
+      "url": "https://doi.org/10.1007/s10875-016-0271-8",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Simchoni 2023: COPA Syndrome from Diagnosis to Treatment: A Clinician's Guide",
+      "url": "https://doi.org/10.1016/j.rdc.2023.06.005",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Kumrah 2019: Genetics of COPA syndrome",
+      "url": "https://doi.org/10.2147/tacg.s153600",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Matsubayashi 2022: Allograft dysfunction after lung transplantation for COPA syndrome: A case report and literature review",
+      "url": "https://doi.org/10.1093/mrcr/rxac004",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Padureanu 2024: COPA Syndrome-From Pathogenesis to Treatment",
+      "url": "https://doi.org/10.3390/diagnostics14242819",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Villarreal 2026: Baricitinib in two paediatric patients with coatomer subunit alpha (COPA) syndrome: A case series and literature review",
+      "url": "https://doi.org/10.1093/mrcr/rxag052",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "COPA syndrome is a rare inherited immune disorder. It causes inflammation in the lungs, joints, and sometimes kidneys. It usually starts in early childhood. A parent passes it on in an autosomal dominant pattern.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Autoimmune interstitial lung disease-arthritis syndrome. ORPHA:444092. Also called: COPA syndrome.\nGenes: COPA.\nAge of onset: Childhood, Infancy.\nInheritance: Autosomal dominant."
+      },
+      {
+        "src": "S5",
+        "quote": "COPA syndrome is a recently described autosomal dominant inborn error of immunity characterized by high titer autoantibodies and interstitial lung disease, with many individuals also having arthritis and nephritis. Onset is usually in early childhood"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "COPA syndrome is a rare autosomal dominant inborn error of immunity caused by mutations in the COPA gene. The gene encodes the alpha subunit of the coatomer complex I, which is responsible for transporting proteins from the Golgi complex back to the endoplasmic reticulum. When this transport is defective, a protein called STING becomes trapped in the Golgi, leading to a skewed type I interferon inflammatory response.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "COPA syndrome, named after its affected COP α protein, is a recently identified, heritable immunodeficiency marked by dysfunctional protein transport between the Golgi complex and endoplasmic reticulum. Under physiologic circumstances, COP α regulates the retrograde movement of proteins from the Golgi complex to the endoplasmic reticulum. One of these proteins is the stimulator of interferon gene (STING), which provides immune system equilibrium. Dysfunctional transport by mutated COP α in COPA syndrome leads to trapping of STING within the Golgi which facilitates a skewed type I interferon inflammatory response."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S3",
+          "quote": "Copa syndrome is named for the gene mutated in the disease, which encodes the alpha subunit of the coatomer complex-I that, in aggregate, is devoted to transiting molecular cargo from the Golgi complex to the endoplasmic reticulum (ER)."
+        }
+      ]
+    },
+    {
+      "text": "The condition typically presents in early childhood, with an average age of onset of 3.5 years. The core clinical features include interstitial lung disease, often with diffuse alveolar hemorrhage, and arthritis. Kidney involvement, such as glomerulonephritis, is also characteristic but less frequent. Patients often have autoantibodies, including antinuclear antibodies, antineutrophil cytoplasmic antibodies, and rheumatoid factor.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The onset of clinical symptoms typically occurs in early childhood, with 3.5 years being the average age at presentation."
+        },
+        {
+          "src": "S8",
+          "quote": "Pulmonary involvement is almost universal, usually presenting as ILD or DAH. Joint involvement is the most common extra-pulmonary manifestation, usually presenting as non-erosive arthritis. Renal involvement in the form of glomerulonephritis is characteristic, although less frequent than the other two primary manifestations."
+        },
+        {
+          "src": "S8",
+          "quote": "Autoantibodies are usually present in the form of antinuclear antibodies (ANA), antineutrophil cytoplasmic antibodies (ANCA), or anti-cyclic citrullinated peptides (anti-CCP) antibodies/rheumatoid factor (RF)"
+        }
+      ]
+    },
+    {
+      "text": "Genetic sequencing of the COPA gene confirms the diagnosis. A high titer of autoantibodies in a patient with pulmonary disease, or refractory pulmonary symptoms in patients already diagnosed with rheumatoid arthritis, ANCA vasculitis, or systemic lupus erythematosus, should prompt testing for COPA syndrome.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Genetic sequencing COPA confirms the diagnosis."
+        },
+        {
+          "src": "S8",
+          "quote": "A high titer of autoantibodies in a patient with pulmonary disease and refractory pulmonary symptoms in patients already diagnosed with RA, ANCA vasculitis, or SLE should present diagnostic red flags and guide the clinician toward testing for COPA syndrome."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is currently based on immunosuppressive therapies used for other autoimmune conditions, as there is no specific treatment for COPA syndrome. Janus kinase (JAK) inhibitors, such as baricitinib, appear to be the most promising therapeutic choice, showing efficacy in treating both joint and lung manifestations. Acute exacerbations, particularly life-threatening alveolar hemorrhage, are generally managed with pulse-dose intravenous steroids, intravenous immunoglobulin, cyclophosphamide, or rituximab.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Since there is currently no specific treatment for COPA syndrome, immunosuppressives derived from the treatment of other immunological illnesses that share characteristics are used to treat its manifestations."
+        },
+        {
+          "src": "S8",
+          "quote": "JAK-inhibitor therapy seems to be the most promising therapeutic choice at this moment as there are multiple cases of successful treatment with baricitinib, one with tofactinib, and two with ruxolitinib, efficient in treating both joint and lung manifestations"
+        },
+        {
+          "src": "S8",
+          "quote": "Exacerbations and life-threatening alveolar hemorrhage are generally controlled with pulse-dose IV steroids, intravenous immunoglobulin (IVIG), pulse-dose cyclophosphamide, or rituximab."
+        }
+      ]
+    },
+    {
+      "text": "Immunosuppressive medication has been effective in controlling arthritis, but data on long-term lung disease control remains scarce. Lung transplantation has been performed in severe cases of intractable interstitial lung disease and respiratory failure; in one report, both of the two transplanted patients died after the operation, one from sepsis and one from graft failure possibly caused by the lung disease returning.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "While immunosuppressive medication has been effective in controlling arthritis, data on long-term lung disease control remains scarce"
+        },
+        {
+          "src": "S7",
+          "quote": "Two out of four patients required lung transplantation due to intractable interstitial lung disease and respiratory failure. Both of them deceased after lung transplantation, one due to sepsis and the other due to allograft dysfunction possibly caused by the reccurent interstitial lung disease."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Average age of onset",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The onset of clinical symptoms typically occurs in early childhood, with 3.5 years being the average age at presentation."
+        }
+      ],
+      "value": "3.5 years"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Most common joint symptom",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The most common clinical symptom of COPA is arthritis, which affects 95% of patients."
+        }
+      ],
+      "value": "Arthritis (95%)"
+    },
+    {
+      "text": "Pulmonary involvement",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Almost all reports, involving 59 persons for whom clinical details are available, show pulmonary involvement in 98% of cases."
+        }
+      ],
+      "value": "98% of cases"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the COPA gene causes dysfunctional protein transport between the Golgi complex and endoplasmic reticulum.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "COPA syndrome, named after its affected COP α protein, is a recently identified, heritable immunodeficiency marked by dysfunctional protein transport between the Golgi complex and endoplasmic reticulum."
+        }
+      ]
+    },
+    {
+      "text": "This defect traps the STING protein in the Golgi complex.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dysfunctional transport by mutated COP α in COPA syndrome leads to trapping of STING within the Golgi which facilitates a skewed type I interferon inflammatory response."
+        }
+      ]
+    },
+    {
+      "text": "The trapped STING protein facilitates a skewed type I interferon inflammatory response and the release of proinflammatory cytokines.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dysfunctional transport by mutated COP α in COPA syndrome leads to trapping of STING within the Golgi which facilitates a skewed type I interferon inflammatory response."
+        },
+        {
+          "src": "S2",
+          "quote": "This leads to the release of proinflammatory cytokines and abnormal cellular autophagy, manifesting clinically as diffuse alveolar hemorrhage (DAH), arthritis, and renal disease"
+        }
+      ]
+    },
+    {
+      "text": "This chronic inflammation and immune dysregulation leads to damage in the lungs, joints, and kidneys, causing symptoms like diffuse alveolar hemorrhage, arthritis, and renal disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dysfunctional transport by mutated COP α in COPA syndrome leads to trapping of STING within the Golgi which facilitates a skewed type I interferon inflammatory response. This leads to the release of proinflammatory cytokines and abnormal cellular autophagy, manifesting clinically as diffuse alveolar hemorrhage (DAH), arthritis, and renal disease—often beginning before five years of age and progressing into adulthood."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy and early childhood: Symptoms often begin in early childhood, with an average age at presentation of 3.5 years. Infants may show generic lethargy, inability to thrive, or anemia from hidden alveolar hemorrhage.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The onset of clinical symptoms typically occurs in early childhood, with 3.5 years being the average age at presentation."
+        },
+        {
+          "src": "S8",
+          "quote": "Years before they displayed localizing signs, a number of infants and toddlers had generic lethargy, inability to thrive, and/or anemia (caused by occult alveolar hemorrhage)."
+        }
+      ],
+      "age": "Infancy and early childhood",
+      "title": "Early onset"
+    },
+    {
+      "text": "Adulthood: Some individuals with later-onset disease (in their 50s) have been described, typically with milder symptoms found through family testing.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Following the discovery of mutations in young probands, four people with symptom onset in their 50s have been described; they typically had milder disease and were found through familial sequencing."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Later onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Pulmonary involvement is almost universal, presenting as interstitial lung disease or diffuse alveolar hemorrhage. This can lead to progressive pulmonary fibrosis and pulmonary cyst formation.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Pulmonary involvement is almost universal, usually presenting as ILD or DAH."
+        },
+        {
+          "src": "S5",
+          "quote": "Onset is usually in early childhood, with unique disease features including alveolar hemorrhage, which can be insidious, pulmonary cyst formation, and progressive pulmonary fibrosis in nonspecific interstitial pneumonia or lymphocytic interstitial pneumonia patterns."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Pulmonary involvement"
+    },
+    {
+      "text": "Arthritis is the most common extra-pulmonary manifestation, affecting 95% of patients. It is usually non-erosive but can be deforming.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The most common clinical symptom of COPA is arthritis, which affects 95% of patients."
+        },
+        {
+          "src": "S8",
+          "quote": "In 88% of the 17 individuals for whom a kind of arthritis was described, non-erosive arthritis was almost always present; however, it can be extremely deformative."
+        }
+      ],
+      "part": "Joints",
+      "name": "Arthritis"
+    },
+    {
+      "text": "Renal involvement, such as glomerulonephritis, is characteristic but less frequent than lung and joint disease. It can present with proteinuria and decreased kidney function.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Renal involvement in the form of glomerulonephritis is characteristic, although less frequent than the other two primary manifestations."
+        },
+        {
+          "src": "S6",
+          "quote": "Glomerular disease (44%) with or without immune complex deposition, proteinuria, and decreased kidney function have been documented in patients with COPA."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Renal involvement"
+    }
+  ],
+  "checks": [
+    {
+      "text": "When you first start prenatal care, your team should do a baseline check. This includes X-rays or other scans, a full blood count, a full metabolic panel, a lactate dehydrogenase test, and a 24-hour urine protein collection.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At time of entry to care, patients should have a baseline work-up including a radiographic imaging, complete blood count, complete metabolic panel, lactate dehydrogenase, and a 24-hour urine protein collection for baseline."
+        }
+      ],
+      "organ": "General",
+      "test": "Baseline work-up",
+      "who": "Pregnant patients",
+      "start": "Entry to prenatal care",
+      "repeat": "At entry to care"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A test that reads the DNA of the COPA gene can confirm the diagnosis. If someone has lung disease and a high level of autoantibodies in the blood, or if someone already has rheumatoid arthritis, ANCA vasculitis, or systemic lupus erythematosus and their lung symptoms do not improve, these signs should make a doctor think about COPA syndrome and test for it.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Genetic sequencing COPA confirms the diagnosis."
+        },
+        {
+          "src": "S8",
+          "quote": "A high titer of autoantibodies in a patient with pulmonary disease and refractory pulmonary symptoms in patients already diagnosed with RA, ANCA vasculitis, or SLE should present diagnostic red flags and guide the clinician toward testing for COPA syndrome."
+        }
+      ]
+    },
+    {
+      "text": "Alveolar hemorrhage is frequently delayed in detection, especially in young children who are often misdiagnosed with pulmonary infections.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Since hemoptysis is uncommon in young children, who are frequently diagnosed with pulmonary infections in the context of respiratory symptoms and patchy ground glass opacities (GGOs) on imaging, AH detection is frequently delayed."
+        }
+      ]
+    },
+    {
+      "text": "Red flags that should prompt testing include a high titer of autoantibodies in a patient with pulmonary disease, or refractory pulmonary symptoms in patients already diagnosed with rheumatoid arthritis, ANCA vasculitis, or systemic lupus erythematosus.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "A high titer of autoantibodies in a patient with pulmonary disease and refractory pulmonary symptoms in patients already diagnosed with RA, ANCA vasculitis, or SLE should present diagnostic red flags and guide the clinician toward testing for COPA syndrome."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "COPA can be mistaken for rheumatoid arthritis due to the presence of anti-CCP antibodies and rheumatoid factor with arthritis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "antiCCP antibodies/RF with arthritis is suggestive of rheumatoid arthritis (RA)"
+        }
+      ],
+      "name": "Rheumatoid arthritis"
+    },
+    {
+      "text": "The presence of ANCA autoantibodies and lung hemorrhaging or glomerulonephritis can suggest ANCA vasculitis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "ANCA autoantibodies and lung hemorrhaging or glomerulonephritis are suggestive of ANCA vasculitis"
+        }
+      ],
+      "name": "ANCA-associated vasculitis"
+    },
+    {
+      "text": "ANA autoantibodies and joint, lung, and kidney involvement can suggest systemic lupus erythematosus.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "ANA autoantibodies and joint/lung/kidney involvement is suggestive of systemic lupus erythematosus (SLE)"
+        }
+      ],
+      "name": "Systemic lupus erythematosus"
+    },
+    {
+      "text": "COPA shares clinical features with SAVI syndrome, such as interstitial lung disease and an upregulated interferon signature.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Patients with COPA syndrome share some of the clinical features with SAVI syndrome, such as ILD and an upregulated IFN signature."
+        }
+      ],
+      "name": "SAVI syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Baricitinib is a Janus kinase (JAK) inhibitor that has shown promising efficacy in treating both joint and lung manifestations of COPA syndrome.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "JAK-inhibitor therapy seems to be the most promising therapeutic choice at this moment as there are multiple cases of successful treatment with baricitinib, one with tofactinib, and two with ruxolitinib, efficient in treating both joint and lung manifestations"
+        },
+        {
+          "src": "S9",
+          "quote": "Both cases exhibited early onset interstitial lung disease and systemic inflammation. Genetic testing identified pathogenic variants in the COPA gene. Conventional immunosuppressants provided only partial and temporary relief with disease flares occurring when immunosuppression was tapered. Baricitinib was initiated, and both patients showed a rapid clinical response, improved pulmonary function, reduced systemic inflammation, lung parenchymal radiographic stabilisation, and improvement of interstitial lung disease symptoms."
+        }
+      ],
+      "name": "Baricitinib",
+      "use": "Treatment of joint and lung manifestations",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Pulse-dose intravenous steroids, intravenous immunoglobulin, cyclophosphamide, or rituximab are generally used to control exacerbations and life-threatening alveolar hemorrhage.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Exacerbations and life-threatening alveolar hemorrhage are generally controlled with pulse-dose IV steroids, intravenous immunoglobulin (IVIG), pulse-dose cyclophosphamide, or rituximab."
+        }
+      ],
+      "name": "Pulse-dose IV steroids, IVIG, cyclophosphamide, or rituximab",
+      "use": "Control of exacerbations and life-threatening alveolar hemorrhage",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Maintenance therapy has been tried with oral corticosteroids, synthetic immunosuppressives, and biological therapies, but the efficacy is difficult to ascertain due to a lack of long-term follow-up data.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Maintenance therapy has been tried with oral corticoids, varying classes of synthetic immunosuppressives, and biological therapies."
+        },
+        {
+          "src": "S8",
+          "quote": "The efficacy of maintenance therapy is difficult to ascertain as there are not enough long-term follow-up data currently reported."
+        }
+      ],
+      "name": "Oral corticosteroids, synthetic immunosuppressives, and biological therapies",
+      "use": "Maintenance therapy",
+      "watch": "Efficacy is difficult to ascertain due to a lack of long-term follow-up data.",
+      "standing": "In use"
+    },
+    {
+      "text": "Lung transplant has been used for people with COPA syndrome whose lung disease is severe. Outcomes have been mixed, with some people dying after transplant, including from graft failure possibly caused by the lung disease returning.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Two out of four patients required lung transplantation due to intractable interstitial lung disease and respiratory failure. Both of them deceased after lung transplantation, one due to sepsis and the other due to allograft dysfunction possibly caused by the reccurent interstitial lung disease."
+        },
+        {
+          "src": "S8",
+          "quote": "A number of COPA syndrome patients have advanced to bilateral lung transplantation (BLTx). There have been nine recorded transplant surgeries, several with short follow-up times. Patient outcomes range from a typical post-transplant course to death; among them are three patients who died in the first year following their transplant and one who died later in her post-transplant journey."
+        }
+      ],
+      "name": "Lung transplantation",
+      "use": "Severe lung disease",
+      "watch": "Outcomes have been mixed, with some people dying after transplant, including from graft failure possibly caused by the lung disease returning.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "COPA syndrome is inherited in an autosomal dominant pattern. The condition has variable penetrance, meaning not everyone with the mutation will show symptoms.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S8",
+          "quote": "When a mutation is found, familial testing for healthy at-risk persons should be taken into consideration because the non-penetrance rate is at least 15%."
+        }
+      ],
+      "q": "What is the chance my child will inherit the condition?"
+    },
+    {
+      "text": "The condition is more common in females than males, and there is a gender bias in the expressivity and penetrance of the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "COPA syndrome is a rare autoimmune disease, demonstrating an autosomal dominant inheritance pattern with variable penetration that occurs more frequently in females than males."
+        },
+        {
+          "src": "S6",
+          "quote": "Gender bias has been reported in the expressivity and penetrance of the disease with 13 of the 14 females with COPA mutations showing clinical signs of the disease."
+        }
+      ],
+      "q": "Why does the condition affect females more than males?"
+    }
+  ],
+  "living": [
+    {
+      "text": "For pregnancy, a team of specialists should manage COPA syndrome. This team includes maternal-fetal medicine, rheumatology, and pulmonology experts. It is recommended to have counseling before you get pregnant. This helps ensure you are on safe medications and gives you information on how the disease is passed down genetically.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Management of COPA syndrome should be performed by a multidisciplinary team including maternal-fetal medicine, rheumatology, and pulmonology specialists."
+        },
+        {
+          "src": "S2",
+          "quote": "Preconception counseling is recommended both to ensure pregnancy safe medications being prescribed and to provide information on the genetic inheritance of this disease."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Many traditional immunomodulator therapies used for autoimmune syndromes are not well studied or are contraindicated in pregnancy. Methotrexate is contraindicated during pregnancy, while other medications may be considered on an individual basis after discussion with specialists.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Traditionally, COPA syndrome is treated with immunomodulator therapy often used to treat autoimmune syndromes. However, many of these medications are not well studied or contraindicated in pregnancy."
+        },
+        {
+          "src": "S2",
+          "quote": "While methotrexate is contraindicated during pregnancy, the other medications may be considered on an individual basis after appropriate discussion with specialists and patient counseling."
+        }
+      ],
+      "title": "Medications"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is COPA syndrome more common in females or males?",
+      "a": {
+        "text": "Some sources say COPA syndrome is more common in females than males. They also report a gender bias in how strongly the disease shows and in how many people with the mutation show signs.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "COPA syndrome is a rare autoimmune disease, demonstrating an autosomal dominant inheritance pattern with variable penetration that occurs more frequently in females than males."
+          },
+          {
+            "src": "S6",
+            "quote": "Gender bias has been reported in the expressivity and penetrance of the disease with 13 of the 14 females with COPA mutations showing clinical signs of the disease."
+          }
+        ]
+      },
+      "b": {
+        "text": "Some reports say the condition affects males and females about equally. Among patients with core COPA syndrome characteristics, there were 39 males and 40 females.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "There is no preference for one gender over another among patients with core COPA syndrome characteristics (39 males and 40 females)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What are the specific red flags that suggest COPA syndrome in our child?",
+        "How can we confirm the diagnosis with genetic testing?",
+        "What other conditions could be causing these symptoms?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the most effective treatments for managing the lung and joint symptoms?",
+        "What are the potential side effects of the recommended medications?",
+        "How often will we need to monitor the disease's progression?"
+      ]
+    },
+    {
+      "when": "Family and Future",
+      "qs": [
+        "What is the chance that my other children or future children will inherit the condition?",
+        "How might this condition affect pregnancy?",
+        "What support services are available for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "For a long time, doctors did not know how a problem with moving things backwards inside cells causes the usual signs of COPA syndrome. This is only starting to be understood now.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The exact mechanism of how the impaired retrograde transport caused the typical manifestations of COPA syndrome remained largely unknown until relatively recently."
+        }
+      ]
+    },
+    {
+      "text": "It is not known if people who have a transplant because of COPA syndrome do worse than people who have a transplant for other reasons.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "As a result, it is unclear if individuals who receive transplants for COPA syndrome will fare worse than those who receive them for other reasons."
+        }
+      ]
+    },
+    {
+      "text": "There is some evidence that interferon scores go down with JAK-inhibitor treatment. But it is not known if the interferon score test can be used to track how active the disease is.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Even though there is evidence of interferon scores decreasing under JAK-inhibitor treatment, it is unclear whether the interferon score assay could be used as marker when it comes to monitoring disease activity."
+        }
+      ]
+    }
+  ]
+}

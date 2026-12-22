@@ -1,0 +1,532 @@
+{
+  "orpha": "131",
+  "slug": "budd-chiari-syndrome",
+  "name": "Budd-Chiari syndrome",
+  "synonyms": [
+    "BCS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:131",
+      "url": "https://www.orpha.net/en/disease/detail/131",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Darwish 2009: Etiology, management, and outcome of the Budd-Chiari syndrome",
+      "url": "https://doi.org/10.7326/0003-4819-151-3-200908040-00004",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Hernández-Gea 2019: Current knowledge in pathophysiology and management of Budd-Chiari syndrome and non-cirrhotic non-tumoral splanchnic vein thrombosis",
+      "url": "https://doi.org/10.1016/j.jhep.2019.02.015",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Valla 2018: Budd-Chiari syndrome/hepatic venous outflow tract obstruction",
+      "url": "https://doi.org/10.1007/s12072-017-9810-5",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Li 2019: Epidemiology of Budd-Chiari syndrome: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1016/j.clinre.2018.10.014",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Bansal 2018: Budd-Chiari syndrome: imaging review",
+      "url": "https://doi.org/10.1259/bjr.20180441",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Sharma 2021: An Update on the Management of Budd-Chiari Syndrome",
+      "url": "https://doi.org/10.1007/s10620-020-06485-y",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Parekh 2017: Budd-chiari syndrome causing acute liver failure: A multicenter case series",
+      "url": "https://doi.org/10.1002/lt.24643",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Khan 2019: Review article: a multidisciplinary approach to the diagnosis and management of Budd-Chiari syndrome",
+      "url": "https://doi.org/10.1111/apt.15149",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Van 2018: Diagnosis of Budd-Chiari syndrome",
+      "url": "https://doi.org/10.1007/s00261-017-1447-2",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Hernández-Guerra 2004: PTFE-covered stents improve TIPS patency in Budd-Chiari syndrome",
+      "url": "https://doi.org/10.1002/hep.20436",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Segev 2007: Twenty years of liver transplantation for Budd-Chiari syndrome: a national registry analysis",
+      "url": "https://doi.org/10.1002/lt.21220",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Rautou 2009: Pregnancy in women with known and treated Budd-Chiari syndrome: maternal and fetal outcomes",
+      "url": "https://doi.org/10.1016/j.jhep.2009.02.028",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Wang 2019: Angioplasty with versus without routine stent placement for Budd-Chiari syndrome: a randomised controlled trial",
+      "url": "https://doi.org/10.1016/s2468-1253(19)30177-3",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Ren 2015: Prevalence of Budd-Chiari Syndrome during Pregnancy or Puerperium: A Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.1155/2015/839875",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Khan 2017: Outcomes of pregnancy in patients with known Budd-Chiari syndrome",
+      "url": "https://doi.org/10.4254/wjh.v9.i21.945",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Wiegers 2022: Pregnancy outcomes in women with Budd-Chiari syndrome or portal vein thrombosis - a multicentre retrospective cohort study",
+      "url": "https://doi.org/10.1111/1471-0528.16915",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Budd-Chiari syndrome is a rare condition where blood cannot flow out of the liver because the hepatic veins are blocked. This causes fluid to build up in the belly. It is often linked to blood-clotting disorders.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Budd-Chiari syndrome and non-cirrhotic non-tumoral portal vein thrombosis are 2 rare disorders"
+      },
+      {
+        "src": "S2",
+        "quote": "The Budd-Chiari syndrome (BCS) is hepatic venous outflow obstruction."
+      },
+      {
+        "src": "S1",
+        "quote": "Ascites: Very frequent (99-80%)."
+      },
+      {
+        "src": "S2",
+        "quote": "Most patients (84%) had at least 1 thrombotic risk factor"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Budd-Chiari syndrome is a rare vascular liver disease defined by obstruction of the hepatic venous outflow tract. It is primarily caused by thrombosis, though secondary causes include tumor invasion or extrinsic compression. The condition is frequently associated with underlying prothrombotic disorders, with myeloproliferative neoplasms being the most common etiology in Western populations.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Evidence from meta-analyses of existing literature confirmed that BCS should be a rare vascular liver disease."
+        },
+        {
+          "src": "S15",
+          "quote": "Primary BCS is the most frequent type and is a complication of hypercoagulable states, in particular myeloproliferative neoplasms. Secondary BCS involves tumor invasion or extrinsic compression."
+        },
+        {
+          "src": "S14",
+          "quote": "Myeloproliferative neoplasms are present in 35%-50% of European patients and are usually associated with the JAK2-V617F mutation."
+        },
+        {
+          "src": "S11",
+          "quote": "Myeloproliferative neoplasm (MPN) is the most common etiology"
+        }
+      ]
+    },
+    {
+      "text": "Clinical presentation is diverse and can range from acute liver failure to chronic non-cirrhotic liver disease. Common signs include abdominal pain, ascites, and jaundice. Because the symptoms are non-specific, BCS should be considered in any patient with unexplained portal hypertension or acute and chronic liver disease.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Budd-Chiari syndrome (BCS) is a rare disease resulting from obstruction of the hepatic venous outflow tract that typically presents with abdominal pain, jaundice, and ascites without frank liver failure."
+        },
+        {
+          "src": "S12",
+          "quote": "However, BCS may also evolve more rapidly to acute liver failure (ALF)."
+        },
+        {
+          "src": "S15",
+          "quote": "Most patients present with chronic BCS including a non-cirrhotic, dysmorphic, chronic liver disease with various degrees of fibrosis deposition."
+        },
+        {
+          "src": "S11",
+          "quote": "It is largely underdiagnosed, and a high index of suspicion is required for any patient with unexplained portal hypertension."
+        },
+        {
+          "src": "S8",
+          "quote": "Presentation and symptoms vary, thus this diagnosis must be considered in any patient with acute or chronic liver disease."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on a combination of clinical and imaging features. Non-invasive imaging, including Doppler ultrasound, computed tomography, and magnetic resonance imaging, is usually successful in identifying the obstruction or its consequences. Liver biopsy may be required if small vessel involvement is suspected.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Diagnosis of BCS is based on a combination of clinical and imaging features."
+        },
+        {
+          "src": "S8",
+          "quote": "Doppler ultrasound, computed tomography, or magnetic resonance imaging of the hepatic veins and inferior vena cava usually successfully provide noninvasive identification of the obstruction or its consequences in the collaterals of hepatic veins or the inferior vena cava."
+        },
+        {
+          "src": "S14",
+          "quote": "Liver biopsy should be obtained if small vessel BCS is suspected."
+        }
+      ]
+    },
+    {
+      "text": "Management follows a step-wise approach based on the patient's response to therapy. Initial treatment involves anticoagulation, correction of risk factors, and diuretics. If medical therapy is insufficient, percutaneous revascularisation such as angioplasty or transjugular intrahepatic portosystemic shunt (TIPS) is considered. Liver transplantation is reserved for patients who do not respond to other interventions.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The therapeutic strategy includes first, anticoagulation, correction of risk factors, diuretics, and prophylaxis for portal hypertension, then angioplasty for short-length venous stenosis followed by transjugular intrahepatic portosystemic shunt (TIPS) and finally liver transplantation."
+        },
+        {
+          "src": "S14",
+          "quote": "Stepwise management strategy includes anticoagulation, treatment of identified prothrombotic risk factors, percutaneous revascularisation and transjugular intrahepatic portosystemic stent shunt to re-establish hepatic venous drainage, and liver transplantation in unresponsive patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The pooled prevalence of BCS was 11 per million (95% CI = 4-21 per million)."
+        }
+      ],
+      "value": "11 per million"
+    },
+    {
+      "text": "Most common cause",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Myeloproliferative neoplasm (MPN) is the most common etiology"
+        }
+      ],
+      "value": "Myeloproliferative neoplasms"
+    },
+    {
+      "text": "Pregnancy-related prevalence",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "The pooled prevalence was 6.8% (95% CI: 3.9-10.5%) in all BCS patients"
+        }
+      ],
+      "value": "6.8%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A blood clot or other blockage forms in the hepatic veins or the inferior vena cava.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Budd-Chiari syndrome (BCS), also known as hepatic venous outflow tract obstruction includes a group of conditions characterized by obstruction to the outflow of blood from the liver secondary to involvement of one or more hepatic veins (HVs), inferior vena cava (IVC) or the right atrium."
+        },
+        {
+          "src": "S15",
+          "quote": "Primary BCS is the most frequent type and is a complication of hypercoagulable states, in particular myeloproliferative neoplasms."
+        }
+      ]
+    },
+    {
+      "text": "Blood is unable to flow out of the liver, causing pressure to build up inside the organ.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The Budd-Chiari syndrome (BCS) is hepatic venous outflow obstruction."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Budd-Chiari syndrome can occur at any age, though it often affects young adults.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S5",
+          "quote": "They can cause severe portal hypertension and usually affect young patients"
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    },
+    {
+      "text": "Pregnancy and the period after childbirth are known risk factors for developing the condition.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Women during pregnancy or puerperium are likely to develop Budd-Chiari syndrome (BCS)."
+        }
+      ],
+      "age": "Childbearing age",
+      "title": "Pregnancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver is the primary organ affected, with symptoms including swelling.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Frequent (79-30%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Fluid can build up in the abdominal cavity.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ascites: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Abdomen",
+      "name": "Abdomen"
+    },
+    {
+      "text": "The spleen may become enlarged.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Splenomegaly: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Spleen",
+      "name": "Spleen"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on a combination of clinical and imaging features. Non-invasive imaging such as Doppler ultrasound, computed tomography, or magnetic resonance imaging is usually successful in identifying the obstruction.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Diagnosis of BCS is based on a combination of clinical and imaging features."
+        },
+        {
+          "src": "S8",
+          "quote": "Doppler ultrasound, computed tomography, or magnetic resonance imaging of the hepatic veins and inferior vena cava usually successfully provide noninvasive identification of the obstruction or its consequences in the collaterals of hepatic veins or the inferior vena cava."
+        }
+      ]
+    },
+    {
+      "text": "This condition is often missed. Doctors need to think about it carefully in anyone with unexplained high blood pressure in the liver veins.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "It is largely underdiagnosed, and a high index of suspicion is required for any patient with unexplained portal hypertension."
+        }
+      ]
+    },
+    {
+      "text": "In up to 25% of patients, no underlying disorder is identified, making the cause of the condition unknown.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In up to 25% patients, no underlying disorder is identified."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Budd-Chiari syndrome can look like other liver problems or high blood pressure in the liver veins. It should be ruled out in anyone with sudden or long-term liver disease.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Clinical presentation is diverse and BCS should be excluded in any patient with acute or chronic liver disease."
+        }
+      ],
+      "name": "Acute or chronic liver disease"
+    },
+    {
+      "text": "Budd-Chiari syndrome is a condition where blood cannot drain properly from the liver. This blockage can be partial or total. The diagnosis relies on physical symptoms and blood test results. It is only called Budd-Chiari syndrome if the problem is not caused by right-sided heart failure or a stiffened heart lining.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Budd-Chiari syndrome (BCS) is defined by clinical and laboratory signs associated with partial or complete impairment of hepatic venous drainage in the absence of right heart failure or constrictive pericarditis."
+        }
+      ],
+      "name": "Right heart failure or constrictive pericarditis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Anticoagulation is the first-line treatment and is used in the majority of patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients were mainly treated with anticoagulation (140 patients [86%])"
+        },
+        {
+          "src": "S8",
+          "quote": "The therapeutic strategy includes first, anticoagulation, correction of risk factors, diuretics, and prophylaxis for portal hypertension"
+        }
+      ],
+      "name": "Anticoagulation",
+      "use": "First-line treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Diuretics are used as part of the therapeutic strategy.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The therapeutic strategy includes first, anticoagulation, correction of risk factors, diuretics, and prophylaxis for portal hypertension"
+        }
+      ],
+      "name": "Diuretics",
+      "use": "Part of the therapeutic strategy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Transjugular intrahepatic portosystemic shunt (TIPS) is a procedure that creates a new channel for blood to flow, reducing pressure in the liver. It is used when medical therapy is not enough.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Transjugular intrahepatic portosystemic shunt (TIPS) have been shown to be an efficient portal-systemic derivative treatment for Budd-Chiari syndrome (BCS) patients uncontrolled by medical therapy."
+        },
+        {
+          "src": "S16",
+          "quote": "However, the main drawback of TIPS for this condition is a very high rate of shunt dysfunction."
+        }
+      ],
+      "name": "Transjugular intrahepatic portosystemic shunt (TIPS)",
+      "use": "Reducing liver pressure",
+      "watch": "High rate of shunt dysfunction",
+      "standing": "In use"
+    },
+    {
+      "text": "Liver transplantation is used for patients with Budd-Chiari syndrome. Outcomes are excellent, with further improvements since 2002.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "In conclusion, outcomes of LT for BCS are excellent, with further improvements since 2002 associated with a selection shift imposed by MELD-based organ allocation."
+        },
+        {
+          "src": "S14",
+          "quote": "liver transplantation in unresponsive patients"
+        }
+      ],
+      "name": "Liver transplantation",
+      "use": "For unresponsive patients",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A small metal tube called a stent is often used with a balloon procedure to keep the vein open. A randomised controlled trial showed that using a stent with the balloon procedure is better than the balloon alone for stopping the vein from narrowing again.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "Routine stenting with angioplasty is superior to angioplasty alone for preventing restenosis in patients with Budd-Chiari syndrome with short-length stenosis and is safe to use as part of first-line invasive treatment."
+        }
+      ],
+      "name": "Stenting",
+      "use": "Preventing restenosis",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern is multigenic or multifactorial, meaning it can be caused by a combination of genetic and environmental factors.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy is not an absolute contraindication for women with Budd-Chiari syndrome.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "Budd-Chiari syndrome and/or portal vein thrombosis should not be considered as an absolute contraindication for pregnancy."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Patients should be managed in centres experienced in treating high-risk pregnancies.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "These patients should be managed in centers experienced in treating high-risk pregnancies."
+        }
+      ],
+      "title": "Pregnancy care"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my blood clot?",
+        "What tests do I need to check for underlying blood disorders?",
+        "How will my condition be monitored in the first few months?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the signs that my treatment is not working?",
+        "What are the risks of the procedures I am being offered?",
+        "How will my blood clotting be managed?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the long-term risks of my condition?",
+        "How will my condition affect my ability to have children?",
+        "What lifestyle changes can I make to support my liver health?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "In up to 25% of patients, no underlying disorder is identified, meaning the cause of the condition remains unknown.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In up to 25% patients, no underlying disorder is identified."
+        }
+      ]
+    },
+    {
+      "text": "The risk-benefit ratio of anticoagulant therapy during pregnancy needs to be further clarified.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "The risk-benefit ratio of anticoagulant therapy needs to be further clarified."
+        }
+      ]
+    }
+  ]
+}

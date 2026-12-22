@@ -1,0 +1,606 @@
+{
+  "orpha": "2388",
+  "slug": "choreoacanthocytosis",
+  "name": "Choreoacanthocytosis",
+  "synonyms": [
+    "ChAc",
+    "Chorea-acanthocytosis",
+    "Levine-Critchley syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2388",
+      "url": "https://www.orpha.net/en/disease/detail/2388",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ortega 2016: Management of oromandibular dystonia on a chorea acanthocytosis: a brief review of the literature and a clinical case",
+      "url": "https://doi.org/10.1179/2151090315y.0000000027",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Liu 2018: Progress in the Diagnosis and Management of Chorea-acanthocytosis",
+      "url": "https://doi.org/10.24920/21802",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Peikert 2018: Current state of knowledge in Chorea-Acanthocytosis as core Neuroacanthocytosis syndrome",
+      "url": "https://doi.org/10.1016/j.ejmg.2017.12.007",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Huang 2022: Two case reports of chorea-acanthocytosis and review of literature",
+      "url": "https://doi.org/10.1186/s40001-022-00646-7",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Wu 2022: Deep brain stimulation for chorea-acanthocytosis: a systematic review",
+      "url": "https://doi.org/10.1007/s10143-022-01735-1",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "He 2022: Pallidus Stimulation for Chorea-Acanthocytosis: A Systematic Review and Meta-Analysis of Individual Data",
+      "url": "https://doi.org/10.14802/jmd.22003",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Jin 2024: A chorea-acanthocytosis patient with novel mutations in the VPS13A gene without acanthocyte",
+      "url": "https://doi.org/10.1007/s10072-023-07174-0",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Zamora 2022: Orofacial manifestations of chorea-acanthocytosis: case presentation and literature review",
+      "url": "https://doi.org/10.3290/j.qi.b2407809",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Kyhle 2026: Feeding dystonia in familial chorea, emphasis on VPS13A disease (chorea-acanthocytosis): Clinical course and a scoping review",
+      "url": "https://doi.org/10.1016/j.jns.2026.126225",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Ouskri 2026: Progressive ataxia and orolingual chorea revealing a novel VPS13A variant: a case report of chorea-acanthocytosis without peripheral acanthocytosis with a literature review",
+      "url": "https://doi.org/10.1007/s10048-026-00928-w",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Chorea-acanthocytosis is a rare inherited condition that causes involuntary movements and changes to red blood cells. It usually starts in adulthood and is passed down in an autosomal recessive way.",
+    "evidence": [
+      {
+        "src": "S12",
+        "quote": "Chorea-acanthocytosis (ChAc), also referred to as VPS13A-related disease, is a rare autosomal recessive neurodegenerative disorder caused by biallelic pathogenic variants in VPS13A."
+      },
+      {
+        "src": "S10",
+        "quote": "Chorea-acanthocytosis is a rare neurological disorder that produces involuntary body movements, along with a condition of misshapen red blood cells that is characterized by appearing in early adulthood."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Chorea-acanthocytosis is a rare, inherited neurodegenerative condition caused by changes in the VPS13A gene. It is the most common type of a group of disorders called neuroacanthocytosis syndromes. The condition typically begins in adulthood, with an average age of onset around 35 years, though it can rarely appear before age 20 or after age 50.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Chorea-acanthocytosis (ChAc) is the most common subtype of neuroacanthocytosis syndrome, characterized by the presence of acanthocytes and neurological disorders. It is thought to be caused by VPS13A mutations."
+        },
+        {
+          "src": "S6",
+          "quote": "The ChAc mainly occurs in adulthood with an average age of about 35 years, and rarely occurs before the age of 20 years or after the age of 50 years."
+        }
+      ]
+    },
+    {
+      "text": "The main features are involuntary, dance-like movements (chorea) that affect the trunk and limbs, along with prominent movements of the mouth and tongue. Some people also develop Parkinsonism, a condition where movements become slow and stiff, in later stages.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Characteristic movement disorders in ChAc is choreiform movements affecting both trunk and extremities and prominent orolingual dyskinesia is pathognomonic."
+        },
+        {
+          "src": "S6",
+          "quote": "Progression of clinical symptoms such as chorea, orofaciolingual dyskinesias (involuntary movements of eyes, mouth, tongue including vocalization), limb or facial dystonia is the main clinical characteristic."
+        },
+        {
+          "src": "S6",
+          "quote": "Patients can develop Parkinsonism in the late stage, which may be related with involvement of nigrostriatal pathways as disease progresses."
+        }
+      ]
+    },
+    {
+      "text": "Beyond movement, the condition can affect the nerves, muscles, and brain. People may experience seizures and neuromuscular manifestations. Blood tests often show a high level of a muscle enzyme called creatine kinase. Brain scans typically show shrinkage of the caudate nucleus, a part of the brain involved in movement control.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Clinical manifestations of ChAc include progressive chorea, orofacial lingual dyskinesia, seizures, cognitive impairment, psychiatric symptoms, and neuromuscular manifestations with elevated serum biochemical indicators and increased acanthocytes in peripheral blood."
+        },
+        {
+          "src": "S6",
+          "quote": "Elevated serum creatine kinase can be seen in most patients with ChAc, which may be used as a sign of subclinical myopathy before the onset of clinical neurological symptoms."
+        },
+        {
+          "src": "S6",
+          "quote": "In neuroimaging, MRI of the brain showed atrophy of heads of caudate nuclei and dilation of the anterior horn of the lateral ventricles."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed by genetic testing for changes in the VPS13A gene or by a test that checks for a missing protein. While misshapen red blood cells (acanthocytes) are a classic sign, they are not always present, and their absence does not rule out the condition. A thorough clinical and genetic evaluation is required for a definitive diagnosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The final diagnosis of the ChAc can be established by either genetic analysis or protein expression by Western blotting."
+        },
+        {
+          "src": "S9",
+          "quote": "We consider that an acanthocyte negative blood smear cannot rule out ChAC diagnosis, and genetic testing is the \"gold standard\" for the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no cure for chorea-acanthocytosis, so treatment focuses on managing symptoms. For severe mouth and jaw movements, injections of botulinum toxin can be used. Deep brain stimulation is a surgical treatment option.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Currently, there is no effective primary treatment for the ChAc and symptomatic supportive treatments are adopted."
+        },
+        {
+          "src": "S2",
+          "quote": "The therapeutic approach adopted to reduce the severe oromandibular movements, dysphagia, and the numerous oral ulcers was selective electromyography (EMG)-guided botulinum toxin application to the inferior head of the lateral pterygoid muscles and masseters."
+        },
+        {
+          "src": "S3",
+          "quote": "Deep brain stimulation is a novel surgical treatment modality."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: VPS13A."
+        }
+      ],
+      "value": "VPS13A"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The ChAc mainly occurs in adulthood with an average age of about 35 years, and rarely occurs before the age of 20 years or after the age of 50 years."
+        }
+      ],
+      "value": "Average 35 years"
+    },
+    {
+      "text": "A classic blood finding",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Acanthocytosis: Frequent (79-30%)."
+        }
+      ],
+      "value": "Acanthocytosis"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two changed copies of the VPS13A gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Chorea-acanthocytosis (ChAc), also referred to as VPS13A-related disease, is a rare autosomal recessive neurodegenerative disorder caused by biallelic pathogenic variants in VPS13A."
+        }
+      ]
+    },
+    {
+      "text": "These changes mean the body does not make enough of a protein called chorein.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The absence of chorein or significant reduction of chorein protein level can be shown using Western blots."
+        }
+      ]
+    },
+    {
+      "text": "Nerve cells in the brain that control movement can break down.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Neuropathological examination showed neuron loss and glial hyperplasia in the putamen, globus pallidus, and substantia nigra, and these changes were more obvious in the caudate nucleus."
+        }
+      ]
+    },
+    {
+      "text": "This condition causes involuntary movements and changes to the shape of red blood cells.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Chorea-acanthocytosis is a rare neurological disorder that produces involuntary body movements, along with a condition of misshapen red blood cells that is characterized by appearing in early adulthood."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition rarely appears before the age of 20.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The ChAc mainly occurs in adulthood with an average age of about 35 years, and rarely occurs before the age of 20 years or after the age of 50 years."
+        }
+      ],
+      "age": "Under 20",
+      "title": "Rare onset"
+    },
+    {
+      "text": "Symptoms usually begin in early to middle adulthood, with an average age of onset around 35 years.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The ChAc mainly occurs in adulthood with an average age of about 35 years, and rarely occurs before the age of 20 years or after the age of 50 years."
+        }
+      ],
+      "age": "20-50",
+      "title": "Typical onset"
+    },
+    {
+      "text": "It is rare for the condition to start after the age of 50.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The ChAc mainly occurs in adulthood with an average age of about 35 years, and rarely occurs before the age of 20 years or after the age of 50 years."
+        }
+      ],
+      "age": "Over 50",
+      "title": "Late onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain is affected, leading to changes in mood and behaviour, and in some cases, a gradual loss of thinking skills.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Mental deterioration: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Depression: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The muscles can be affected, causing weakness and a high level of a muscle enzyme in the blood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Distal muscle weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated circulating creatine kinase concentration: Frequent (79-30%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "The blood may contain misshapen red blood cells called acanthocytes, though this is not always present.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Acanthocytosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    },
+    {
+      "text": "The mouth and throat can be affected by involuntary movements, which can cause biting of the lips and tongue, and difficulty swallowing.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Self-mutilation of tongue and lips due to involuntary movements: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysphagia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Mouth and throat",
+      "name": "Mouth and throat"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A diagnosis is suspected when a person has a combination of involuntary movements, seizures, and a high level of creatine kinase in the blood.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "When the triad of orofacial dyskinesia, epileptic seizures, and elevated creatine kinase, neuro-physicians should be alerted to the diagnosis of ChAc."
+        }
+      ]
+    },
+    {
+      "text": "A blood test can look for misshapen red blood cells (acanthocytes), but they are not always found, so a negative result does not rule out the condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Acanthocyte detection in peripheral blood smear has been shown to be helpful for diagnosis of ChAc, while it is very insensitive (positive rates as low as 5%–50%) and acanthocytes may only appear late in the disease course and may occasionally be detected in other diseases, such as mitochondrial diseases and metabolic disorders."
+        }
+      ]
+    },
+    {
+      "text": "Brain scans (MRI) can show shrinkage of the caudate nucleus, which supports the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Acanthocytosis in peripheral blood smear, elevated serum creatine kinase and atrophy of heads of caudate nuclei and dilation of the anterior horn of the lateral ventricles in magnetic resonance imaging could assist the diagnosis of ChAc."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis is confirmed by genetic testing or a test that checks for a missing protein.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The final diagnosis of the ChAc can be established by either genetic analysis or protein expression by Western blotting."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Huntington's disease can look very similar, but it is inherited in a different way (autosomal dominant), and seizures and nerve problems are rare. The level of creatine kinase in the blood is usually normal in Huntington's disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Huntington disease (HD) is a classic differential diagnosis of ChAc, which is an autosomal dominant inherited disorder associated with gene IT15 mutation. HD has a common onset age of 35 to 45 years. Epileptic seizure and peripheral nerve impairments are rarely seen. Myopathy is not common and serum creatine kinase level is usually normal."
+        }
+      ],
+      "name": "Huntington's disease"
+    },
+    {
+      "text": "McLeod syndrome is a similar condition that is passed on through the X chromosome and mostly affects men. It is more likely to cause heart problems than chorea-acanthocytosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "MLS is a rare disease of the nervous system, which is X-linked recessive associated with gene XK. Most are male patients aged 25–60 years. Patients with McLeod syndrome have a distinct hematologic presentation with specific transfusion requirements. The symptoms of central nervous system and radiological features of ChAc and McLeod syndrome are not easy to distinguish. The clinical course of MLS patients is longer, and the prevalence of arrhythmia and dilated cardiomyopathy is higher."
+        }
+      ],
+      "name": "McLeod syndrome"
+    },
+    {
+      "text": "Wilson's disease can cause similar movement problems, but it can be ruled out by checking for a ring in the eye (K-F ring), liver function, and a protein called ceruloplasmin, all of which are normal in chorea-acanthocytosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "ChAc patients were characterized by chorea, orofaciolingual dyskinesias (involuntary movements of eyes, mouth, tongue including vocalization) should be different from Wilson's disease. There is no \"K-F ring\" in cornea, the liver function is normal, and the content of ceruloplasmin is normal, which can be excluded."
+        }
+      ],
+      "name": "Wilson's disease"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Medicines called dopamine antagonists can be used to help reduce involuntary movements.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Involuntary movement can be treated with dopamine antagonists or consumptive agents such as thiacloprid and clozapine."
+        }
+      ],
+      "name": "Dopamine antagonists",
+      "use": "To reduce involuntary movements",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Botulinum toxin injections can be used to treat severe movements of the mouth and jaw. This can temporarily improve the ability to chew, swallow, and speak.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Through this procedure, the authors were able to reduce these severe oral manifestations, which had a major impact on the patient's quality of life, and temporarily improve vital functions, such as mastication, deglutition, and speech articulation."
+        }
+      ],
+      "name": "Botulinum toxin",
+      "use": "To treat severe mouth and jaw movements",
+      "watch": "The effect is temporary.",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines for seizures, such as valproate and levetiracetam, can be used. However, some seizure medicines can make the involuntary movements worse, so they must be chosen carefully.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Epilepsy can be treated with valproate and levetiracetam. The treatment of epilepsy in patients with chuck is a challenge because the symptoms of epilepsy in these patients are difficult to control. Besides, some antiepileptic drugs can aggravate chorea."
+        }
+      ],
+      "name": "Antiepileptic drugs",
+      "use": "To treat seizures",
+      "watch": "Some can make involuntary movements worse.",
+      "standing": "In use"
+    },
+    {
+      "text": "A large dose of vitamin E can be given to help change the fluidity of the red blood cell membrane and lessen symptoms.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A large dose of vitamin E can change the fluidity of the erythrocyte membrane and lessen the symptoms."
+        }
+      ],
+      "name": "Vitamin E",
+      "use": "To lessen symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Deep brain stimulation is a reversible treatment. In reviews of small studies, it reduced chorea and dystonia in most people, but it did not help slurred speech in most, and some had side effects.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Deep brain stimulation (DBS) is a reversible treatment for chorea-acanthocytosis (ChAc)."
+        },
+        {
+          "src": "S7",
+          "quote": "Symptoms seemed to be easier relieved in chorea (88.5%) and dystonia (76.9%) but dysarthria of most patients (85.7%) was no response after DBS."
+        },
+        {
+          "src": "S7",
+          "quote": "Of 24 patients with data on adverse events, complications occurred in 9 patients (37.5%; mostly transient and mild events)."
+        },
+        {
+          "src": "S7",
+          "quote": "Twenty studies with 34 patients were included."
+        }
+      ],
+      "name": "Deep brain stimulation",
+      "use": "movement symptoms such as chorea and dystonia",
+      "watch": "It did not help slurred speech in most people, and some had side effects. The evidence comes from small studies.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Chorea-acanthocytosis is inherited in an autosomal recessive way. This means a person must inherit two changed copies of the VPS13A gene to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S12",
+          "quote": "Chorea-acanthocytosis (ChAc), also referred to as VPS13A-related disease, is a rare autosomal recessive neurodegenerative disorder caused by biallelic pathogenic variants in VPS13A."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The involuntary movements of the mouth and tongue can make eating and drinking difficult, which can lead to weight loss. A feeding tube (gastrostomy) may be needed in some cases to help with nutrition.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Variable dysphagia occurred in all; all but two with VPS13A disease had a gastrostomy and botulinum toxin injections in the tongue base attenuated FD in two. Weight loss was common and biting of the tongue and lips affected half of the patients"
+        }
+      ],
+      "title": "Eating and drinking"
+    },
+    {
+      "text": "The condition can affect mood and behaviour, with symptoms like anxiety, depression, and emotional instability. These can sometimes appear before the movement problems start, which can make an early diagnosis difficult.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Psychiatric symptoms are mainly characterized by emotional instability, apathy, anxiety, depression, and mania. About half of the patients have mild-to-moderate mental disorders. Remarkably, psychiatric manifestations often precede movement disorders, leading to high risk of misdiagnosis sans thorough examination and continuous follow-up."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "People with this condition may have self-injurious behaviours, such as pulling out teeth or biting things like sticks, towels and other objects. Helping with this behaviour is an important part of caring for them.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is also necessary to manage patients' self-mutilation behaviors, such as pulling out teeth or biting sticks, towels, and other items."
+        }
+      ],
+      "title": "Self-injury"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is deep brain stimulation effective for slurred speech?",
+      "a": {
+        "text": "One review found that deep brain stimulation did not improve slurred speech in most patients.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "dysarthria of most patients (85.7%) was no response after DBS."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another review found that some patients did see an improvement in their slurred speech after the procedure.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "In this study, the dysarthria of five patients receiving GPi-DBS improved postoperatively."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "What are the chances of my other children being affected?",
+        "Who can help us with genetic counselling?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "Which medicines are most likely to help with the movement problems?",
+        "Are botulinum toxin injections an option for the mouth and jaw movements?",
+        "Is deep brain stimulation something we should consider, and what are the risks?"
+      ]
+    },
+    {
+      "when": "For day-to-day care",
+      "qs": [
+        "How can we help with safe eating and drinking?",
+        "What should we do if a seizure happens?",
+        "Who can help with the mood and behaviour changes?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known what the best target in the brain is for deep brain stimulation, or what the long-term effects of the procedure are.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Currently, the GPi is the target of most DBS for ChAc; however, the best target is still unknown."
+        },
+        {
+          "src": "S3",
+          "quote": "More evidence of long-term outcomes is warranted."
+        }
+      ]
+    },
+    {
+      "text": "The exact mechanisms of the disease are not fully understood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Even though these are long noted disease conditions, we still know only little on the underlying disease mechanisms."
+        }
+      ]
+    }
+  ]
+}

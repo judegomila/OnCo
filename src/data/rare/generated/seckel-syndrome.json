@@ -1,0 +1,566 @@
+{
+  "orpha": "808",
+  "slug": "seckel-syndrome",
+  "name": "Seckel syndrome",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:808",
+      "url": "https://www.orpha.net/en/disease/detail/808",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Shiraishi 1995: [Anesthetic management of Seckel syndrome: a case report]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7609307/",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Arora 2012: Anesthetic management of a child with Seckel syndrome for multiple extractions and restoration of teeth",
+      "url": "https://doi.org/10.4103/0970-9185.98361",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Khojah 2021: Central nervous system vasculopathy and Seckel syndrome: case illustration and systematic review",
+      "url": "https://doi.org/10.1007/s00381-021-05284-8",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Akkurt 2019: Prenatal diagnosis of Seckel syndrome at 21 weeks' gestation and review of the literature",
+      "url": "https://doi.org/10.1080/14767058.2017.1419467",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Donmez 2022: Cardiovascular anomalies in Seckel syndrome: report of two patients and review of the literature",
+      "url": "https://doi.org/10.1017/s1047951121003097",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Jung 2018: Nephrolithiasis in a 17-Year-Old Male With Seckel Syndrome and Horseshoe Kidneys: Case Report and Review of the Literature",
+      "url": "https://doi.org/10.1016/j.urology.2018.05.023",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Seckel syndrome is a rare inherited condition that causes very slow growth before and after birth, a small head, and a distinctive bird-like face. It is passed from parents in an autosomal recessive way, meaning both parents must carry a copy of the changed gene.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S3",
+        "quote": "It is characterized by severe intrauterine and postnatal growth retardation, low birth weight, severe microcephaly, craniofacial dysmorphism with characteristic bird headed appearance, prominent beaked triangular nose, micrognathia and variable mental retardation."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Seckel syndrome is a rare condition. It affects how the body grows. Babies are much smaller than expected before and after birth. They have a very small head and a face that looks like a bird’s head. The nose is long and pointed, the lower jaw is small, and learning difficulties can vary from person to person.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Seckel syndrome is a rare syndrome of chromosome aberration, in which bird-headed dwarfism, microcephalus and other minor deformities are recognized."
+        },
+        {
+          "src": "S3",
+          "quote": "It is characterized by severe intrauterine and postnatal growth retardation, low birth weight, severe microcephaly, craniofacial dysmorphism with characteristic bird headed appearance, prominent beaked triangular nose, micrognathia and variable mental retardation."
+        }
+      ]
+    },
+    {
+      "text": "The condition can affect many parts of the body. Problems may include a split in the lip or roof of the mouth, a foot that turns inward, a curved spine, gut problems, bone problems, and issues with the heart, hormones, blood, or brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Other multiple anomalies associated are cleft lip and palate, club foot, scoliosis, gastrointestinal malformations, multiple skeletal malformations, cardiovascular, endocrine, hematopoietic and central nervous systems abnormalities."
+        }
+      ]
+    },
+    {
+      "text": "A review of 253 cases found that 3.16% of people with Seckel syndrome have a blood vessel problem in the brain. Moyamoya disease, where blood vessels at the base of the brain narrow, was found in 1.97% of cases. The most common symptoms were headache and seizure, then weakness or coma.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The overall rate of CNS vasculopathy in SS patients is 3.16% (n = 8/253), where moyamoya disease (MMD) accounted for 1.97%."
+        },
+        {
+          "src": "S4",
+          "quote": "The most common presenting symptoms were headache and seizure followed by weakness or coma."
+        }
+      ]
+    },
+    {
+      "text": "A review reported two people with Seckel syndrome: one had a weak, enlarged heart, and the other had several holes in the wall between the heart’s lower chambers. The authors say every person with Seckel syndrome should have a heart check.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We report two patients with Seckel syndrome, one with dilated cardiomyopathy and the other with multiple ventricular septal defects."
+        },
+        {
+          "src": "S6",
+          "quote": "Cardiovascular evaluation should be performed in all patients with Seckel syndrome."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be found before birth. A review said 3D ultrasound can help with the usual 2D ultrasound. It can show the unusual shape of the baby’s head, especially the bird-like profile.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "3D ultrasound is a useful adjuvant to routine 2D sonography for prenatal diagnosis of the syndrome and can delineate abnormal fetal head appearance (a bird-headed profile)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: 1-5 / 10 000. Prevalence at birth, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-5 / 10 000"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal."
+        }
+      ],
+      "value": "Antenatal"
+    },
+    {
+      "text": "The overall rate of brain blood vessel problems in Seckel syndrome is 3.16% (8 out of 253 people). Moyamoya disease, where blood vessels at the base of the brain narrow, accounted for 1.97%.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The overall rate of CNS vasculopathy in SS patients is 3.16% (n = 8/253), where moyamoya disease (MMD) accounted for 1.97%."
+        }
+      ],
+      "value": "3.16%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in one of the genes associated with Seckel syndrome is passed from both parents.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The child is born with a small head (microcephaly), a bird-like face, and a low birth weight.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is characterized by severe intrauterine and postnatal growth retardation, low birth weight, severe microcephaly, craniofacial dysmorphism with characteristic bird headed appearance, prominent beaked triangular nose, micrognathia and variable mental retardation."
+        }
+      ]
+    },
+    {
+      "text": "Growth retardation continues after birth, and the child may develop intellectual disability.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is characterized by severe intrauterine and postnatal growth retardation, low birth weight, severe microcephaly, craniofacial dysmorphism with characteristic bird headed appearance, prominent beaked triangular nose, micrognathia and variable mental retardation."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present antenatally, with severe intrauterine growth retardation and a bird-headed appearance visible on ultrasound.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal."
+        },
+        {
+          "src": "S5",
+          "quote": "Detailed 2- and 3-dimensional sonography scan revealed a bird-headed appearance, prominent eyes with hypotelorism, a severe microcephaly (bi-parietal diameter and head circumference were both 95th percentile), low-set and prominent ears."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Birth: The child is born with low birth weight, severe microcephaly, and characteristic facial features.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is characterized by severe intrauterine and postnatal growth retardation, low birth weight, severe microcephaly, craniofacial dysmorphism with characteristic bird headed appearance, prominent beaked triangular nose, micrognathia and variable mental retardation."
+        }
+      ],
+      "age": "Birth",
+      "title": "At birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "Very frequent features include microcephaly, narrow face, micrognathia (small lower jaw), and a convex nasal ridge. Frequent features include glaucoma, abnormality of dental enamel, and absent earlobe.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Very frequent (99-80%). Narrow face: Very frequent (99-80%). Micrognathia: Very frequent (99-80%). Convex nasal ridge: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Glaucoma: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of dental enamel: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Absent earlobe: Frequent (79-30%)."
+        }
+      ],
+      "part": "Head and face",
+      "name": "Head and face"
+    },
+    {
+      "text": "Learning difficulties and mild delays in development are very common. Brain blood vessel problems, including moyamoya disease, occur in a small percentage of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Mild global developmental delay: Very frequent (99-80%)."
+        },
+        {
+          "src": "S4",
+          "quote": "The overall rate of CNS vasculopathy in SS patients is 3.16% (n = 8/253), where moyamoya disease (MMD) accounted for 1.97%."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "Very frequent features include short stature, delayed skeletal maturation, and craniosynostosis (premature fusion of skull bones). Frequent features include joint hypermobility and hip dysplasia. Scoliosis is occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed skeletal maturation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Craniosynostosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint hypermobility: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hip dysplasia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skeleton",
+      "name": "Skeleton"
+    },
+    {
+      "text": "Cardiovascular features are rarely associated with Seckel syndrome, but cases of dilated cardiomyopathy and ventricular septal defects have been reported.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Cardiovascular features very rarely associate with Seckel syndrome."
+        },
+        {
+          "src": "S6",
+          "quote": "We report two patients with Seckel syndrome, one with dilated cardiomyopathy and the other with multiple ventricular septal defects."
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Heart and blood vessels"
+    },
+    {
+      "text": "A case of nephrolithiasis (kidney stones) in a person with Seckel syndrome and horseshoe kidneys has been reported.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "We report the case of a 17-year-old male with Seckel syndrome and horseshoe kidneys which had a 7 mm kidney stone in the lower pole calyx of the right moiety."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Screening for brain blood vessel problems using imaging is recommended. The review suggests screening should happen yearly until age 10, then every 2 years, to find aneurysms. This approach is supported to be lifelong.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Imaging should be on a yearly interval up to 10 years of age and thereafter widened to every 2 years with the goal of detecting aneurysms. Current data suggest this approach to be lifelong."
+        }
+      ],
+      "organ": "Brain blood vessels",
+      "test": "Imaging",
+      "who": "People with Seckel syndrome",
+      "start": "Not specified",
+      "repeat": "Yearly up to 10 years, then every 2 years"
+    },
+    {
+      "text": "Cardiovascular evaluation should be performed in all patients with Seckel syndrome.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Cardiovascular evaluation should be performed in all patients with Seckel syndrome."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Cardiovascular evaluation",
+      "who": "All patients with Seckel syndrome",
+      "start": "Not specified",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Prenatal diagnosis can be made using 2D and 3D ultrasound, which can reveal a bird-headed appearance, severe microcephaly, and low-set prominent ears.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Detailed 2- and 3-dimensional sonography scan revealed a bird-headed appearance, prominent eyes with hypotelorism, a severe microcephaly (bi-parietal diameter and head circumference were both 95th percentile), low-set and prominent ears."
+        }
+      ]
+    },
+    {
+      "text": "Molecular testing can confirm the diagnosis by identifying mutations in associated genes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "our case was confirmed to have SS via molecular testing and presence of PCNT mutation."
+        }
+      ]
+    },
+    {
+      "text": "Moyamoya disease, a type of brain blood vessel problem, is diagnosed using digital subtraction angiography. This test is considered the best for diagnosis and evaluation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The gold standard for diagnosis and evaluation of MMD is digital subtraction angiography."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Microcephalic osteodysplastic primordial dwarfism type II is often mistaken for Seckel syndrome because they look similar. One way to tell them apart is to look at how the body grows. Seckel syndrome has proportionate growth retardation, while MOPD II has disproportionate growth retardation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is important to note that MOPD II is frequently misdiagnosed as SS due to the similarities between them."
+        },
+        {
+          "src": "S4",
+          "quote": "One way to differentiate is to examine the proportionality as SS exhibits proportionate growth retardation and MOPD II exhibits disproportionate growth retardation."
+        }
+      ],
+      "name": "Microcephalic osteodysplastic primordial dwarfism type II (MOPD II)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Endovascular management is used to treat aneurysms in people with Seckel syndrome and moyamoya disease. In a small review, 2 out of 4 cases managed endovascularly had acceptable outcomes, while 2 had rebleeding causing death.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the case of SS-associated aneurysms, our review included a single case with surgical clipping that resulted in relatively good recovery and aneurysm control. The other four cases (including our case) were managed endovascularly with acceptable outcomes in 2 cases (50%), and rebleeding causing death in the remaining two cases (50%)."
+        },
+        {
+          "src": "S4",
+          "quote": "There were a total of three cases of SS-associated aneurysms with a background of confirmed MMD and were all managed endovascularly with 2 out of 3 cases resulting in a rebleeding and death (Table )."
+        }
+      ],
+      "name": "Endovascular management",
+      "use": "Treatment of aneurysms",
+      "watch": "Risk of rebleeding",
+      "standing": "In use"
+    },
+    {
+      "text": "Pial synangiosis is a procedure used to treat moyamoya disease. In a review of 143 children, perioperative stroke frequency was reduced from 67% down to 3.2% after at least 1 year postoperatively.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A review of 143 children who underwent pial synangiosis demonstrated that perioperative stroke frequency was reduced from 67% down to 3.2% after ≥ 1 year postoperatively."
+        },
+        {
+          "src": "S4",
+          "quote": "Management of MMD is aimed to improve perfusion of the affected region of the brain. This improvement has the potential of reducing risk of future stroke as well as mitigating symptoms."
+        },
+        {
+          "src": "S4",
+          "quote": "Indirect revascularization is achieved by promoting new vessel formation by placing a tissue perfused by the external carotid in direct contact with the brain."
+        }
+      ],
+      "name": "Pial synangiosis",
+      "use": "Treatment of moyamoya disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Conservative medical treatment is used for moyamoya disease when the patient is considered high risk for invasive procedures or if the condition is mild.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Conservative medical treatment is used when the patient is deemed high risk for invasive procedures or in case the condition is mild."
+        }
+      ],
+      "name": "Conservative medical treatment",
+      "use": "Treatment of moyamoya disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Anesthesia can be difficult because of problems with the airway and veins. A face with a receding chin and a large nose can make mask ventilation hard. Tooth misalignment, a receding chin, and a high roof of the mouth can be warning signs of difficult intubation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Anesthesia may be challenging primarily because of the difficulty in airway and venous access."
+        },
+        {
+          "src": "S3",
+          "quote": "A dysmorphic face with a receding chin and a relatively big nose could also render mask ventilation difficult."
+        },
+        {
+          "src": "S3",
+          "quote": "Dental malocclusion, receding chin, high palatal arch could be the warning signs for the possibility of difficult intubation."
+        }
+      ],
+      "name": "Anesthetic management",
+      "use": "Management during surgery",
+      "watch": "Difficult airway and venous access",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Seckel syndrome is inherited in an autosomal recessive pattern. This means a child must inherit two copies of the changed gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is Seckel syndrome inherited?"
+    },
+    {
+      "text": "The condition has been reported in families with consanguinity, where parents are related by blood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This is an 8-year-old male patient, who is the second child of consanguineous parents"
+        },
+        {
+          "src": "S5",
+          "quote": "The couple was third degree consanguineous."
+        }
+      ],
+      "q": "Does being related to my partner increase the risk?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with Seckel syndrome may require general anesthesia for dental procedures due to dental malformations. Anesthetic management can be challenging due to airway and venous access issues.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There are several reported dental malformations in this syndrome for which patients may frequently require general anesthesia."
+        },
+        {
+          "src": "S3",
+          "quote": "Anesthesia may be challenging primarily because of the difficulty in airway and venous access."
+        }
+      ],
+      "title": "Dental care"
+    },
+    {
+      "text": "People with Seckel syndrome may have kidney stones, particularly if they have abnormal renal anatomy such as horseshoe kidneys. This can make endoscopic treatments difficult.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "This case highlights the difficulties of endoscopic treatments of renal calculi in patients with abnormal renal anatomy and dysmorphia."
+        }
+      ],
+      "title": "Kidney health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific gene change caused my child's Seckel syndrome?",
+        "What other body systems should we check for problems?",
+        "What kind of support services are available for my child's development?"
+      ]
+    },
+    {
+      "when": "For ongoing care",
+      "qs": [
+        "How often should we have brain scans to check for blood vessel problems?",
+        "What signs should we look for that might mean a heart or blood vessel problem?",
+        "How can we manage my child's dental needs safely?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "What are the chances of having another child with Seckel syndrome?",
+        "Can other family members be tested for the gene change?",
+        "Where can we find a support group for families with Seckel syndrome?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "More data are still needed to find the best management plan for people with Seckel syndrome and brain blood vessel problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Further data are still needed to identify the most appropriate management plan in these cases."
+        }
+      ]
+    },
+    {
+      "text": "The difference in outcomes, or lack thereof, between different treatment modalities is not yet known.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Additional studies are needed to delineate the difference in outcomes, or lack thereof, between different treatment modalities."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,586 @@
+{
+  "orpha": "98809",
+  "slug": "paroxysmal-kinesigenic-dyskinesia",
+  "name": "Paroxysmal kinesigenic dyskinesia",
+  "synonyms": [
+    "Familial PKD",
+    "Familial paroxysmal kinesigenic dyskinesia",
+    "Paroxysmal kinesigenic choreathetosis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S2": {
+      "label": "Cao 2021: Recommendations for the diagnosis and treatment of paroxysmal kinesigenic dyskinesia: an expert consensus in China",
+      "url": "https://doi.org/10.1186/s40035-021-00231-8",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ding 2026: Multidisciplinary perinatal management of paroxysmal kinesigenic dyskinesia in pregnancy: a case report and a proposed structured pathway",
+      "url": "https://doi.org/10.3389/fmed.2026.1795479",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Xu 2024: Paroxysmal Kinesigenic Dyskinesia: Genetics and Pathophysiological Mechanisms",
+      "url": "https://doi.org/10.1007/s12264-023-01157-z",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Li 2023: The Pathogenesis of Paroxysmal Kinesigenic Dyskinesia: Current Concepts",
+      "url": "https://doi.org/10.1002/mds.29326",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Li 2026: Clinical and Genetic Characteristics of Paroxysmal Kinesigenic Dyskinesia: A Single-Center Study and Literature Review",
+      "url": "https://doi.org/10.1096/fj.202502596r",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Paroxysmal kinesigenic dyskinesia is a movement disorder causing brief, sudden episodes of involuntary movements, usually triggered by starting to move. It is often inherited and many people find attacks become less frequent as they get older.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Clinically, PKD is characterized by recurrent and transient attacks of involuntary movements precipitated by a sudden voluntary action."
+      },
+      {
+        "src": "S2",
+        "quote": "The primary PKD is mainly an inherited condition, with most cases having an inheritance pattern of autosomal-dominant with incomplete penetrance."
+      },
+      {
+        "src": "S2",
+        "quote": "The frequency of PKD attacks usually peaks during puberty and decreases after the age of 20 years."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Paroxysmal kinesigenic dyskinesia (PKD) is the most common type of paroxysmal dyskinesia, a group of neurological conditions marked by intermittent, involuntary movements. Attacks are brief, typically lasting under one minute, and are triggered by sudden voluntary actions such as standing up or starting to run. People remain fully conscious during an episode.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "PKD is the most common type of paroxysmal dyskinesia and was first described by Kertesz in 1976. Clinically, PKD is characterized by recurrent and transient episodes of involuntary movements precipitated by a sudden voluntary action."
+        },
+        {
+          "src": "S2",
+          "quote": "The duration of PKD attacks is < 1 min in over 98% of patients."
+        },
+        {
+          "src": "S2",
+          "quote": "Typical PKD attacks are induced by sudden voluntary actions, such as sudden standing, starting to run, getting on and off a car, and encountering traffic lights."
+        },
+        {
+          "src": "S4",
+          "quote": "Attacks last less than one minute, and consciousness is usually normal for the whole episode."
+        }
+      ]
+    },
+    {
+      "text": "Most cases are primary, meaning they are inherited rather than caused by another disease. The inheritance pattern is usually autosomal dominant with incomplete penetrance, which means not everyone who carries the gene change will show symptoms. The PRRT2 gene is the most common cause, accounting for the majority of cases worldwide, though other genes such as TMEM151A and KCNJ10 have also been linked to the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The primary PKD is mainly an inherited condition, with most cases having an inheritance pattern of autosomal-dominant with incomplete penetrance."
+        },
+        {
+          "src": "S2",
+          "quote": "Proline-rich transmembrane protein 2 ( PRRT2 ) was the first identified causative gene in 2011, accounting for the majority of PKD patients worldwide."
+        },
+        {
+          "src": "S4",
+          "quote": "In the past decades, two genes, PRRT2 and TMEM151A , have been described as the causative genes for PKD."
+        },
+        {
+          "src": "S10",
+          "quote": "Recently, TMEM151A and KCNJ10 have emerged as additional PKD-associated genes."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on reducing the frequency and severity of attacks. Sodium channel blockers, particularly carbamazepine and oxcarbazepine, are the first-line medications and are highly effective, with most patients achieving complete or significant relief. Because mental stress can worsen attacks, education about the benign nature of the condition is also an important component of care. For secondary PKD, treating the underlying cause is essential.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Primary PKD has a dramatic response to anticonvulsants, particularly the sodium channel blockers, of which carbamazepine/oxcarbazepine are preferred."
+        },
+        {
+          "src": "S2",
+          "quote": "Approximately 97% of patients receiving carbamazepine/oxcarbazepine treatment have reported a complete or partial relief of attacks."
+        },
+        {
+          "src": "S2",
+          "quote": "Mental stress can increase the frequency and severity of PKD attacks."
+        },
+        {
+          "src": "S2",
+          "quote": "education among patients is particularly necessary to help them understand that PKD is a benign disease with a tendency toward natural remission to eliminate the psychological effects on patients’ lives and work."
+        },
+        {
+          "src": "S2",
+          "quote": "For patients with secondary PKD, etiological treatment is crucial."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The prevalence of PKD has been estimated to be 1:150,000 individuals."
+        }
+      ],
+      "value": "1 in 150,000"
+    },
+    {
+      "text": "How long attacks last",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The duration of PKD attacks is < 1 min in over 98% of patients."
+        }
+      ],
+      "value": "Under 1 minute"
+    },
+    {
+      "text": "Most common trigger",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Typical PKD attacks are induced by sudden voluntary actions, such as sudden standing, starting to run, getting on and off a car, and encountering traffic lights."
+        }
+      ],
+      "value": "Sudden voluntary movement"
+    },
+    {
+      "text": "Response to first-line medication",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Approximately 97% of patients receiving carbamazepine/oxcarbazepine treatment have reported a complete or partial relief of attacks."
+        },
+        {
+          "src": "S2",
+          "quote": "Primary PKD has a dramatic response to anticonvulsants, particularly the sodium channel blockers, of which carbamazepine/oxcarbazepine are preferred."
+        }
+      ],
+      "value": "97% relief"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A gene change, most often in the PRRT2 gene, affects how certain brain cells control electrical signals.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The major causative PRRT2 gene encodes a transmembrane protein in neurons but not neuroglia cells."
+        },
+        {
+          "src": "S4",
+          "quote": "PRRT2 influences neural excitability by interacting with ion channels in neurons (Fig. A)."
+        }
+      ]
+    },
+    {
+      "text": "This leads to disturbed excitability in brain circuits, particularly in the cerebellum.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The lack of PRRT2 leads to disturbed cellular excitability and network instability."
+        },
+        {
+          "src": "S4",
+          "quote": "In addition, the cerebellum is regarded as the key pathogenic area."
+        }
+      ]
+    },
+    {
+      "text": "When a person suddenly starts a voluntary movement, such as standing up or starting to run, this overexcitable circuit is triggered.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Typical PKD attacks are induced by sudden voluntary actions, such as sudden standing, starting to run, getting on and off a car, and encountering traffic lights."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Some children may have infantile convulsions or seizures, particularly if they have a PRRT2 mutation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Notably, not only PKD but also other neurological disorders including benign family infantile epilepsy and infantile convulsions with choreoathetosis, are associated with PRRT2 mutations (Fig. )."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "This is the most common age for PKD to start, with a particularly high incidence between 7 and 15 years. Attacks often peak in frequency during puberty.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The age at onset of primary PKD generally ranges from several months to 20 years, with a particularly high incidence among 7- to 15-year-old children and adolescents."
+        },
+        {
+          "src": "S2",
+          "quote": "The frequency of PKD attacks usually peaks during puberty and decreases after the age of 20 years."
+        }
+      ],
+      "age": "Childhood and adolescence",
+      "title": "Childhood and adolescence"
+    },
+    {
+      "text": "Attacks often become less frequent after age 20. Some people experience spontaneous remission, meaning their attacks stop on their own, especially after age 30.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The frequency of PKD attacks usually peaks during puberty and decreases after the age of 20 years."
+        },
+        {
+          "src": "S2",
+          "quote": "Some patients rarely experience attacks or even experience spontaneous remission of the disease after the age of 30 years."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition is thought to involve abnormal activity in the cerebellum and the basal ganglia-thalamo-cortical circuit, which are parts of the brain that control movement.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In addition, the cerebellum is regarded as the key pathogenic area."
+        },
+        {
+          "src": "S5",
+          "quote": "Disturbance of the basal ganglia-thalamo-cortical circuit has long been considered the cause of involuntary movements."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Attacks cause sudden, involuntary movements that can affect one side or both sides of the body. These may include twisting postures (dystonia), jerking or dance-like movements (chorea), or large flinging movements (ballism). The face is involved in about 70% of people, which can cause twitching, stiffness, or slurred speech.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The forms of a PKD attack include unilateral or bilateral dystonia, chorea, ballism or a mixture of them."
+        },
+        {
+          "src": "S2",
+          "quote": "Face involvement has been reported by approximately 70% of patients, mainly manifesting as face twitching, rigidity of facial muscles and dysarthria, which may be related to the dystonia of facial or laryngeal muscles."
+        }
+      ],
+      "part": "Muscles and movement",
+      "name": "Muscles and movement"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is mainly based on the clinical features: brief attacks of involuntary movements triggered by sudden voluntary action, with the person remaining conscious. A high-knee exercise test, where the person performs high-knee exercises in place, can help confirm the diagnosis by inducing an attack for the doctor to observe.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis of PKD is based mainly on clinical features, and necessary evaluations are needed to exclude secondary etiologies."
+        },
+        {
+          "src": "S2",
+          "quote": "it is recommended that PKD attacks be induced through a high-knee exercise test."
+        },
+        {
+          "src": "S2",
+          "quote": "Clinically, PKD is characterized by recurrent and transient attacks of involuntary movements precipitated by a sudden voluntary action."
+        },
+        {
+          "src": "S4",
+          "quote": "Attacks last less than one minute, and consciousness is usually normal for the whole episode."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can identify mutations in genes such as PRRT2 or TMEM151A, but it is not mandatory for diagnosis. A negative genetic test does not rule out PKD, as many people with the condition do not have a known gene change. Genetic screening is not recommended for unborn babies or asymptomatic people.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "genetic screening is not mandatory and is recommended depending on the patients’ willingness."
+        },
+        {
+          "src": "S2",
+          "quote": "the diagnosis of PKD is mainly based on clinical features rather than laboratory examinations; thus, negative genetic findings cannot exclude a diagnosis of PKD."
+        },
+        {
+          "src": "S2",
+          "quote": "genetic screening is not recommended in asymptomatic populations, infants, or unborn babies."
+        },
+        {
+          "src": "S4",
+          "quote": "In the past decades, two genes, PRRT2 and TMEM151A , have been described as the causative genes for PKD."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "PKD attacks can look like seizures, especially frontal lobe epilepsy. However, in PKD the person remains fully conscious and the attack is triggered by sudden movement, whereas seizures can happen during sleep and may involve a loss of awareness. An EEG can help tell them apart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Unlike the frontal lobe epilepsy, however, the PKD attacks have a clear kinesigenic trigger and the individuals remain conscious during the attack, which can be used to distinguish between the two disorders."
+        },
+        {
+          "src": "S2",
+          "quote": "In addition, seizures of the frontal lobe can occur both during wakefulness and more commonly in sleep, while PKD is only evident when patients are awake."
+        },
+        {
+          "src": "S2",
+          "quote": "Patients with seizure disorders present with an abnormal ictal or interictal electroencephalogram (EEG) or no EEG change."
+        }
+      ],
+      "name": "Epilepsy (seizures)"
+    },
+    {
+      "text": "This is a similar condition, but attacks are triggered by things like coffee, alcohol, or stress, rather than sudden movement. PNKD attacks also last longer, typically 10 minutes to an hour, compared to under a minute in PKD.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The onset of PNKD usually occurs in childhood, with clinical features of involuntary movements triggered by nonkinesigenic factors such as tea, coffee, alcohol, psychological stress and fatigue."
+        },
+        {
+          "src": "S2",
+          "quote": "PNKD attacks usually last longer than PKD attacks, ranging from 10 min to 1 h."
+        },
+        {
+          "src": "S2",
+          "quote": "The duration of PKD attacks is < 1 min in over 98% of patients."
+        }
+      ],
+      "name": "Paroxysmal nonkinesigenic dyskinesia (PNKD)"
+    },
+    {
+      "text": "In this condition, attacks are triggered by long or continuous exercise (5 to 30 minutes), not by a sudden start. The attacks also last longer, from 5 to 45 minutes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "PED attack is induced by long or continuous exercise (5–30 min), but not by nonkinesigenic factors such as cold, alcohol, or coffee."
+        },
+        {
+          "src": "S2",
+          "quote": "The duration of the attack ranges from 5 min to 45 min, typically not exceeding 2 h."
+        }
+      ],
+      "name": "Paroxysmal exercise-induced dyskinesia (PED)"
+    },
+    {
+      "text": "These can look like PKD, but they often have features like distractibility, changing symptoms, or a response to suggestion. Other red flags include an adult age of onset or changes in awareness during the episode.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Psychogenic disorders have features of distractibility, variability of clinical presentations of different paroxysms, and suggestibility."
+        },
+        {
+          "src": "S2",
+          "quote": "Other red flags for suspecting psychogenic disorder include adult age of onset, altered level of responsiveness during attacks, additional psychogenic physical signs, medically unexplained somatic symptoms, and an atypical response to medications."
+        }
+      ],
+      "name": "Psychological movement disorders"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Carbamazepine is a sodium channel blocker and is a preferred first-line medication for PKD. It is highly effective, with most patients achieving complete or significant relief of attacks. It is usually started at a low dose and can be adjusted based on the person's response.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Primary PKD has a dramatic response to anticonvulsants, particularly the sodium channel blockers, of which carbamazepine/oxcarbazepine are preferred."
+        },
+        {
+          "src": "S2",
+          "quote": "Approximately 97% of patients receiving carbamazepine/oxcarbazepine treatment have reported a complete or partial relief of attacks."
+        },
+        {
+          "src": "S2",
+          "quote": "More than 85% of patients can achieve complete remission with low-dose carbamazepine (50–200 mg/day) or oxcarbazepine (75–300 mg/day), and approximately 10% of patients can achieve partial control (frequency reduced by at least 75%)."
+        },
+        {
+          "src": "S2",
+          "quote": "The initial dosage of carbamazepine for PKD treatment is recommended to be 50 mg and can be adjusted according to the practical effect."
+        },
+        {
+          "src": "S2",
+          "quote": "the dizziness caused by carbamazepine may disturb the patients’ daily activities."
+        },
+        {
+          "src": "S2",
+          "quote": "as carbamazepine may result in Steven-Johnson syndrome/toxic epidermal necrolysis particularly in the Han Chinese population, HLA-B*15:02 screening should be implemented before initiating treatment to reduce the risk of adverse cutaneous reactions."
+        }
+      ],
+      "name": "Carbamazepine",
+      "use": "First-line treatment to control attacks",
+      "watch": "Can cause dizziness, which may disturb daily activities. In some populations, it can cause a serious skin reaction (Steven-Johnson syndrome), so a blood test (HLA-B*15:02 screening) is recommended before starting.",
+      "standing": "In use"
+    },
+    {
+      "text": "Psychotherapy and education are important parts of care. Learning about the condition and understanding that it is benign and often improves with age can reduce the anxiety and stress that may worsen attacks. Managing mental health is especially important for adolescents.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mental stress can increase the frequency and severity of PKD attacks."
+        },
+        {
+          "src": "S2",
+          "quote": "education among patients is particularly necessary to help them understand that PKD is a benign disease with a tendency toward natural remission to eliminate the psychological effects on patients’ lives and work."
+        },
+        {
+          "src": "S2",
+          "quote": "research on the psychological status of PKD patients revealed that PKD attacks can cause a certain degree of negative effect on patients, particularly adolescent patients."
+        }
+      ],
+      "name": "Psychotherapy and education",
+      "use": "To reduce stress and anxiety that can worsen attacks",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For secondary PKD, where the condition is caused by another underlying problem such as multiple sclerosis or a metabolic disorder, treating that underlying cause is the main approach.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For patients with secondary PKD, etiological treatment is crucial."
+        },
+        {
+          "src": "S2",
+          "quote": "In a few cases, PKD may be secondary to other factors, such as demyelinating diseases of the central nervous system, cerebrovascular diseases, traumatic brain injury, or metabolic abnormalities."
+        }
+      ],
+      "name": "Treatment of underlying cause",
+      "use": "For secondary PKD",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "PKD is usually inherited in an autosomal dominant pattern. It has incomplete penetrance, meaning not everyone who inherits the change will develop symptoms. Some people with the gene change may have no symptoms at all.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The primary PKD is mainly an inherited condition, with most cases having an inheritance pattern of autosomal-dominant with incomplete penetrance."
+        },
+        {
+          "src": "S4",
+          "quote": "Of note, quite a few people carrying pathogenic PRRT2 mutations have no symptoms."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "The same gene change can cause different symptoms in different family members. For example, one person may have PKD, while another with the same change may have infantile seizures or migraine. This is called variable expressivity.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Indeed, family members carrying identical PRRT2 mutations may exhibit variable phenotypes."
+        },
+        {
+          "src": "S4",
+          "quote": "In a pedigree with c.649dupC mutation, the proband had transient infantile paroxysmal torticollis followed by BIE, his father developed PKD and migraine, and his brothers presented hemiplegic migraine."
+        }
+      ],
+      "q": "Why do family members have different symptoms?"
+    }
+  ],
+  "living": [
+    {
+      "text": "PKD in pregnancy is very rare, and there is limited evidence to guide management. Some women report that their attacks improve during pregnancy. A multidisciplinary team, including neurology and obstetrics, is recommended to plan care, including medication adjustments and delivery mode, to minimize triggers like pain and stress.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pregnancy complicated by PKD is extremely rare, and evidence guiding perinatal decision-making, especially regarding delivery mode and anesthetic management remains scarce."
+        },
+        {
+          "src": "S3",
+          "quote": "During pregnancy, symptoms improved or remitted in the majority of cases, with exacerbation rarely reported."
+        },
+        {
+          "src": "S3",
+          "quote": "Given the high risk of pain, stress, or movement-triggered dystonic attacks with transient loss of voluntary motor control during labor, elective cesarean delivery was planned."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the main brain area involved in PKD?",
+      "a": {
+        "text": "The basal ganglia-thalamo-cortical circuit has long been considered the main cause of the involuntary movements in PKD.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Disturbance of the basal ganglia-thalamo-cortical circuit has long been considered the cause of involuntary movements."
+          }
+        ]
+      },
+      "b": {
+        "text": "Recent studies have highlighted the cerebellum as the key pathogenic area, with spreading depolarization in the cerebellum closely linked to the dyskinetic episodes.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "In addition, the cerebellum is regarded as the key pathogenic area."
+          },
+          {
+            "src": "S4",
+            "quote": "Spreading depolarization in the cerebellum is tightly associated with dyskinetic episodes."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do we need to rule out other causes of these movements?",
+        "Is genetic testing recommended for my child, and what would it tell us?",
+        "How can we tell if an episode is a PKD attack or something else, like a seizure?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the benefits and risks of the medication you are suggesting?",
+        "How will we know if the medication is working, and how long should we try it?",
+        "What should we do if an attack happens while my child is on medication?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "Are there any activities my child should avoid because they might trigger an attack?",
+        "How can we help my child manage the stress and anxiety that might come with this condition?",
+        "What should we tell teachers or other caregivers about what happens during an attack?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact pathophysiological mechanisms of PKD remain unclear. It is not yet fully understood whether the condition is primarily a problem with ion channels, synaptic transmission, or both.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The exact pathophysiological mechanisms of PKD remain unclear, although the function of PRRT2 protein has been well characterized in the last decade."
+        },
+        {
+          "src": "S4",
+          "quote": "Based on abnormal ion channels and disturbed synaptic transmission in the absence of PRRT2, PKD may be channelopathy or synaptopathy, or both."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,470 @@
+{
+  "orpha": "97297",
+  "slug": "bohring-opitz-syndrome",
+  "name": "Bohring-Opitz syndrome",
+  "synonyms": [
+    "BOS syndrome",
+    "Bohring syndrome",
+    "C-like syndrome",
+    "Oberklaid-Danks syndrome",
+    "Opitz trigonocephaly-like syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:97297",
+      "url": "https://www.orpha.net/en/disease/detail/97297",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Russell 2015: Clinical management of patients with ASXL1 mutations and Bohring-Opitz syndrome, emphasizing the need for Wilms tumor surveillance",
+      "url": "https://doi.org/10.1002/ajmg.a.37131",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Carlston 2017: Pathogenic ASXL1 somatic variants in reference databases complicate germline variant interpretation for Bohring-Opitz Syndrome",
+      "url": "https://doi.org/10.1002/humu.23203",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Russell 2023: Clinical findings in 39 individuals with Bohring-Opitz syndrome from a global patient-driven registry with implications for tumor surveillance and recurrence risk",
+      "url": "https://doi.org/10.1002/ajmg.a.63125",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Bohring-Opitz syndrome is a rare genetic condition caused by changes in the ASXL1 gene. It affects the brain, face, and body, causing severe learning difficulties and a distinctive posture.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Bohring-Opitz syndrome is a rare genetic condition characterized by distinctive facial features, variable microcephaly, hypertrichosis, nevus flammeus, severe myopia, unusual posture (flexion at the elbows with ulnar deviation, and flexion of the wrists and metacarpophalangeal joints), severe intellectual disability, and feeding issues."
+      },
+      {
+        "src": "S4",
+        "quote": "Bohring-Opitz syndrome (BOS) is a rare genetic condition caused by pathogenic variants in ASXL1, which is a gene involved in chromatin regulation."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Bohring-Opitz syndrome (BOS) is a rare autosomal dominant condition caused by pathogenic variants in the ASXL1 gene, which is involved in chromatin regulation. It is characterized by distinctive facial features, variable microcephaly, hypertrichosis, and an unusual posture involving flexion at the elbows with ulnar deviation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Bohring-Opitz syndrome (BOS) is a rare genetic condition caused by pathogenic variants in ASXL1, which is a gene involved in chromatin regulation."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S2",
+          "quote": "Bohring-Opitz syndrome is a rare genetic condition characterized by distinctive facial features, variable microcephaly, hypertrichosis, nevus flammeus, severe myopia, unusual posture (flexion at the elbows with ulnar deviation, and flexion of the wrists and metacarpophalangeal joints), severe intellectual disability, and feeding issues."
+        }
+      ]
+    },
+    {
+      "text": "Clinical management focuses on addressing feeding issues, cyclic vomiting, respiratory infections, insomnia, and tumor predisposition. Patients often have distinctive personalities, described as interactive, happy, and curious, along with rapid hair growth. Wilms tumor has been reported in two patients in one report and in two individuals in a larger registry.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We discuss clinical management with a focus on their feeding issues, cyclic vomiting, respiratory infections, insomnia, and tumor predisposition. Many patients are noted to have distinctive personalities (interactive, happy, and curious) and rapid hair growth; features not previously reported."
+        },
+        {
+          "src": "S2",
+          "quote": "Of note, two patients developed bilateral Wilms tumors."
+        },
+        {
+          "src": "S4",
+          "quote": "Wilms tumor has also been reported in two individuals."
+        }
+      ]
+    },
+    {
+      "text": "In healthy people, aging can lead to acquired somatic mosaicism of ASXL1 variants, including pathogenic ones, during hematopoietic clonal expansion. If clinicians overlook somatic mosaicism, they might incorrectly assume that conditions like BOS have reduced penetrance or misclassify potentially pathogenic variants.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Review of the literature revealed that acquired somatic mosaicism of ASXL1 variants (including pathogenic variants) during hematopoietic clonal expansion can occur with aging in healthy individuals."
+        },
+        {
+          "src": "S3",
+          "quote": "Failure to consider somatic mosaicism may lead to the inaccurate assumption that conditions like BOS have reduced penetrance, or the misclassification of potentially pathogenic variants."
+        }
+      ]
+    },
+    {
+      "text": "A global patient-driven registry reported on 34 participants from the ASXL Patient-Driven Registry and five additional individuals with notable findings. Important or novel findings included hepatoblastoma, an additional individual with Wilms tumor, and two families with a parent who is mosaic. No phenotype-genotype correlation could be identified.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We report survey data from the largest known cohort of individuals with BOS with 34 participants from the ASXL Patient-Driven Registry and data on five additional individuals with notable findings."
+        },
+        {
+          "src": "S4",
+          "quote": "Important or novel findings include hepatoblastoma (n = 1), an additional individual with Wilms tumor, two families with a parent who is mosaic including a pair of siblings, birth weights within the normal range for the majority of participants, as well as presence of craniosynostosis and hernias."
+        },
+        {
+          "src": "S4",
+          "quote": "No phenotype-genotype correlation could be identified."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ASXL1."
+        }
+      ],
+      "value": "ASXL1 gene"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 in 1,000,000"
+    },
+    {
+      "text": "Tumor risk",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Of note, two patients developed bilateral Wilms tumors."
+        }
+      ],
+      "value": "Wilms tumor"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the ASXL1 gene affects how the body's cells manage their DNA.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Bohring-Opitz syndrome (BOS) is a rare genetic condition caused by pathogenic variants in ASXL1, which is a gene involved in chromatin regulation."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a specific set of physical features, including a distinctive face and a typical posture with bent elbows and wrists.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bohring-Opitz syndrome is a rare genetic condition characterized by distinctive facial features, variable microcephaly, hypertrichosis, nevus flammeus, severe myopia, unusual posture (flexion at the elbows with ulnar deviation, and flexion of the wrists and metacarpophalangeal joints), severe intellectual disability, and feeding issues."
+        }
+      ]
+    },
+    {
+      "text": "The condition also causes severe intellectual disability and feeding issues.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We discuss clinical management with a focus on their feeding issues, cyclic vomiting, respiratory infections, insomnia, and tumor predisposition."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, profound: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Somatic mutations in ASXL1 are linked to myeloid malignancies. These reports highlight the need for Wilms tumor screening in patients with ASXL1 mutations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Somatic mutations in ASXL1 are associated with myeloid malignancies, and these reports emphasize the need for Wilms tumor screening in patients with ASXL1 mutations."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth and at birth, babies may be smaller than expected and have breathing pauses.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Intrauterine growth retardation: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Apnea: Frequent (79-30%)."
+        }
+      ],
+      "age": "Antenatal, Neonatal",
+      "title": "Before birth and at birth"
+    },
+    {
+      "text": "In infancy, children often have feeding difficulties, vomiting, and a distinctive posture with bent elbows and wrists.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Vomiting: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "unusual posture (flexion at the elbows with ulnar deviation, and flexion of the wrists and metacarpophalangeal joints)"
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "People with this condition may show severe intellectual disability, severe expressive language delay, and may have seizures.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, profound: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Severe expressive language delay: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Occasional (29-5%)."
+        }
+      ],
+      "age": "Not specified",
+      "title": "Developmental features"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain and nerves are affected, causing severe learning difficulties, small head size, and sometimes seizures.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Neurodevelopmental delay: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "The face has distinctive features, including a triangular shape, full cheeks, and a lot of hair.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Trigonocephaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Full cheeks: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertrichosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "The body may have short stature and an unusual posture with bent elbows and wrists.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "unusual posture (flexion at the elbows with ulnar deviation, and flexion of the wrists and metacarpophalangeal joints)"
+        }
+      ],
+      "part": "Body",
+      "name": "Body"
+    },
+    {
+      "text": "Feeding problems and vomiting are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Vomiting: Frequent (79-30%)."
+        }
+      ],
+      "part": "Stomach and bowels",
+      "name": "Stomach and bowels"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular checks for Wilms tumor are recommended for people with ASXL1 mutations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "these reports emphasize the need for Wilms tumor screening in patients with ASXL1 mutations."
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Wilms tumor screening",
+      "who": "People with ASXL1 mutations",
+      "start": "Not specified",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Nine people with Bohring-Opitz syndrome have been found to have a change in the ASXL1 gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nine patients with Bohring-Opitz syndrome have been identified as having a mutation in ASXL1."
+        }
+      ]
+    },
+    {
+      "text": "Interpreting the genetic results can be tricky because some changes in the ASXL1 gene can happen by chance in healthy people as they get older.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Review of the literature revealed that acquired somatic mosaicism of ASXL1 variants (including pathogenic variants) during hematopoietic clonal expansion can occur with aging in healthy individuals."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Care focuses on managing feeding issues, cyclic vomiting, respiratory infections, insomnia, and tumor predisposition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We discuss clinical management with a focus on their feeding issues, cyclic vomiting, respiratory infections, insomnia, and tumor predisposition."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "Managing symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Screening for Wilms tumor is an important part of care for people with ASXL1 mutations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "these reports emphasize the need for Wilms tumor screening in patients with ASXL1 mutations."
+        }
+      ],
+      "name": "Wilms tumor screening",
+      "use": "Early detection of cancer",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is passed down in an autosomal dominant way. Some parents can carry the change in some of their cells.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S4",
+          "quote": "two families with a parent who is mosaic including a pair of siblings"
+        }
+      ],
+      "q": "Inheritance"
+    },
+    {
+      "text": "If a parent has the change in some of their cells, there is a chance of passing it on to more than one child.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "two families with a parent who is mosaic including a pair of siblings"
+        }
+      ],
+      "q": "Recurrence risk"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with this condition often have a happy and curious personality, which can help them interact with others.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Many patients are noted to have distinctive personalities (interactive, happy, and curious) and rapid hair growth; features not previously reported."
+        }
+      ],
+      "title": "Personality"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis?",
+        "How will we know if the genetic result is reliable?",
+        "What should we look out for in the first few years?"
+      ]
+    },
+    {
+      "when": "Daily care",
+      "qs": [
+        "How can we help with feeding and breathing problems?",
+        "What can we do to help with sleep?",
+        "How often should we see the hospital team?"
+      ]
+    },
+    {
+      "when": "Family planning",
+      "qs": [
+        "What is the chance of having another child with this condition?",
+        "Can we have genetic testing for future pregnancies?",
+        "Who can we talk to for support?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known how the specific change in the gene affects the severity of the condition, as no link between the gene change and the symptoms could be found in a large group of people.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "No phenotype-genotype correlation could be identified."
+        }
+      ]
+    }
+  ]
+}

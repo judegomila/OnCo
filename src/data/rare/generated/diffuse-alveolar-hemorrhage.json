@@ -1,0 +1,778 @@
+{
+  "orpha": "90060",
+  "slug": "diffuse-alveolar-hemorrhage",
+  "name": "Diffuse alveolar hemorrhage",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:90060",
+      "url": "https://www.orpha.net/en/disease/detail/90060",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Abrams 2015: Extracorporeal membrane oxygenation in the management of diffuse alveolar hemorrhage",
+      "url": "https://doi.org/10.1097/mat.0000000000000183",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Kimura 2015: Management of massive diffuse alveolar hemorrhage in a child with systemic lupus erythematosus",
+      "url": "https://doi.org/10.1186/s40560-015-0076-5",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Picard 2009: [Diffuse alveolar hemorrhage in the immunocompetent host: diagnostic and therapeutic management]",
+      "url": "https://doi.org/10.1016/j.lpm.2008.07.008",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Loecher 2021: Management of diffuse alveolar hemorrhage in the hematopoietic stem cell transplantation population: A systematic review",
+      "url": "https://doi.org/10.1002/phar.2630",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Al-Adhoubi 2020: Systemic lupus erythematosus and diffuse alveolar hemorrhage, etiology and novel treatment strategies",
+      "url": "https://doi.org/10.1177/0961203320903798",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Park 2021: Treatment of Diffuse Alveolar Hemorrhage: Controlling Inflammation and Obtaining Rapid and Effective Hemostasis",
+      "url": "https://doi.org/10.3390/ijms22020793",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Martínez-Martínez 2017: Diffuse Alveolar Hemorrhage in Autoimmune Diseases",
+      "url": "https://doi.org/10.1007/s11926-017-0651-y",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Aguilera-Pickens 2018: Pulmonary manifestations in systemic lupus erythematosus: pleural involvement, acute pneumonitis, chronic interstitial lung disease and diffuse alveolar hemorrhage",
+      "url": "https://doi.org/10.1016/j.reuma.2018.03.012",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Stoots 2019: Clinical Insights into Diffuse Alveolar Hemorrhage in Antiphospholipid Syndrome",
+      "url": "https://doi.org/10.1007/s11926-019-0852-7",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Jiang 2021: Risk factors for mortality of diffuse alveolar hemorrhage in systemic lupus erythematosus: a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1186/s13075-021-02435-9",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Fan 2020: Diffuse Alveolar Hemorrhage After Pediatric Hematopoietic Stem Cell Transplantation",
+      "url": "https://doi.org/10.3389/fonc.2020.01757",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Saha 2021: Diffuse Alveolar Hemorrhage in Cardiac Diseases",
+      "url": "https://doi.org/10.1007/s00408-021-00433-x",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Saha 2022: Differentiation of idiopathic pulmonary hemosiderosis from rheumatologic and autoimmune diseases causing diffuse alveolar hemorrhage: establishing a diagnostic approach",
+      "url": "https://doi.org/10.1007/s10067-021-05895-1",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Heslet 2006: Successful pulmonary administration of activated recombinant factor VII in diffuse alveolar hemorrhage",
+      "url": "https://doi.org/10.1186/cc5132",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Bafaqih 2015: Pilot trial of a novel two-step therapy protocol using nebulized tranexamic acid and recombinant factor VIIa in children with intractable diffuse alveolar hemorrhage",
+      "url": "https://doi.org/10.5144/0256-4947.2015.231",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Chu 2023: Abnormal presentation of pregnancy and postpartum initial-onset systemic lupus erythematosus combined with diffuse alveolar hemorrhage: A case report",
+      "url": "https://doi.org/10.1177/09612033231210060",
+      "kind": "study"
+    },
+    "S31": {
+      "label": "Rauniyar 2025: Diffuse Alveolar Hemorrhage as a Rare Initial Presentation of Systemic Lupus Erythematosus in Early Pregnancy: A Case Report",
+      "url": "https://doi.org/10.1002/ccr3.70839",
+      "kind": "study"
+    },
+    "S33": {
+      "label": "Soltanmohammadi 2026: A case report of pregnancy complicated by diffuse alveolar hemorrhage: An unexpected link to untreated Graves' disease",
+      "url": "https://doi.org/10.1016/j.rmcr.2026.102471",
+      "kind": "study"
+    },
+    "S34": {
+      "label": "NCT07556484: Pharmacokinetics Of Emulsified Avacopan Applied By NG Tube",
+      "url": "https://clinicaltrials.gov/study/NCT07556484",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Diffuse alveolar hemorrhage is a condition where bleeding spreads into the tiny air sacs of the lungs. It can happen at any age and has both immune and non-immune causes.",
+    "evidence": [
+      {
+        "src": "S7",
+        "quote": "Diffuse alveolar hemorrhage is a bleeding originating from the pulmonary acinus."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly, Infancy."
+      },
+      {
+        "src": "S7",
+        "quote": "Number of causes are possible, that can be divided in immune and non immune causes."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Diffuse alveolar hemorrhage (DAH) is a medical emergency involving bleeding from the pulmonary acinus into the air sacs.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Diffuse alveolar hemorrhage is a bleeding originating from the pulmonary acinus."
+        },
+        {
+          "src": "S7",
+          "quote": "Whatever is the cause, diffuse alveolar hemorrhage is an emergency associated with an intrahospital mortality rate of approximately 20 percent."
+        }
+      ]
+    },
+    {
+      "text": "The causes of DAH are divided into immune and non-immune categories. Immune-mediated cases are mainly due to small vessel vasculitis, systemic lupus erythematosus, and antiglomerular basement membrane antibody disease. Non-immune causes include cardiac failure, severe dyscrasia, and idiopathic cases.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Number of causes are possible, that can be divided in immune and non immune causes."
+        },
+        {
+          "src": "S7",
+          "quote": "Immune mediated diffuse alveolar hemorrhages are mainly due to small vessels vasculitis (Wegener granulomatosis, microscopic polyangiitis), systemic lupus erythematosus and antiglomerular basement membrane antibody disease."
+        },
+        {
+          "src": "S7",
+          "quote": "Non immune mediated diffuse alveolar hemorrhages are mainly due to cardiac failure, severe dyscrasia and idiopathic diffuse alveolar hemorrhage."
+        }
+      ]
+    },
+    {
+      "text": "Common clinical features include pulmonary infiltrates, weight loss, anemia, fever, hemoptysis, autoimmunity, elevated erythrocyte sedimentation rate, cough, and ground-glass opacification on pulmonary high-resolution computed tomography. Dyspnea and hypoxemia are also reported.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pulmonary infiltrates: Very frequent (99-80%). Weight loss: Frequent (79-30%). Anemia: Frequent (79-30%). Fever: Frequent (79-30%). Hemoptysis: Frequent (79-30%). Autoimmunity: Frequent (79-30%). Elevated erythrocyte sedimentation rate: Frequent (79-30%). Cough: Frequent (79-30%). Ground-glass opacification on pulmonary HRCT: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dyspnea: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoxemia: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis often involves bronchoscopy with bronchoalveolar lavage, which may show progressively bloodier returns or hemosiderin-laden macrophages. Chest imaging typically reveals diffuse infiltrates. In adults, a definitive diagnosis of idiopathic pulmonary hemosiderosis requires a lung biopsy.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Diagnosis is most commonly confirmed with bronchoscopy findings of progressively bloodier bronchoalveolar lavage or the presence of hemosiderin-laden macrophages on microscopy."
+        },
+        {
+          "src": "S1",
+          "quote": "Pulmonary infiltrates: Very frequent (99-80%)."
+        },
+        {
+          "src": "S18",
+          "quote": "In adults, a definitive diagnosis of IPH requires a lung biopsy and histopathologic examination demonstrating intraalveolar hemorrhage, hemosiderin-laden macrophages, and a variable degree of fibrosis in the absence of both capillaritis and cellular inflammation."
+        }
+      ]
+    },
+    {
+      "text": "Doctors must start strong immune-suppressing drugs quickly. This usually means giving high-dose methylprednisolone and cyclophosphamide. For specific conditions like anti-GBM disease or hard-to-treat lupus, they may also use plasmapheresis. If breathing fails badly, a machine called ECMO might be needed to help the lungs work.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Early immunosuppressive treatment is required, mostly with pulse methylprednisolone and cyclophosphamide."
+        },
+        {
+          "src": "S7",
+          "quote": "Plasmapheresis are added in antiglomerular basement membrane antibody disease and refractory systemic lupus erythematosus."
+        },
+        {
+          "src": "S2",
+          "quote": "Extracorporeal membrane oxygenation (ECMO) may be used to support patients with severe hypoxemic respiratory failure refractory to conventional mechanical ventilation."
+        }
+      ]
+    },
+    {
+      "text": "In patients with hematopoietic stem cell transplantation, DAH can occur in 2% to 14% of patients. Treatment primarily involves systemic corticosteroids, with adjunctive agents like aminocaproic acid and recombinant factor VIIa sometimes considered.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Pulmonary complications post-hematopoietic stem cell transplantation (HSCT) such as diffuse alveolar hemorrhage (DAH) can occur in 2% to 14% of HSCT patients and have a mortality greater than 80%."
+        },
+        {
+          "src": "S9",
+          "quote": "HSCT patients are primarily treated with different types of systemic corticosteroids with varying dosages."
+        },
+        {
+          "src": "S9",
+          "quote": "Other treatments currently reported in the literature in conjunction with corticosteroids include aminocaproic acid, recombinant factor VIIa (rFVIIa), and etanercept."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pulmonary infiltrates: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Pulmonary infiltrates in 80-99% of cases"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly, Infancy."
+        }
+      ],
+      "value": "Any age from infancy to elderly"
+    },
+    {
+      "text": "Prevalence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000 in Europe"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Coughing up blood is a frequent sign of active bleeding in the lungs and requires urgent medical assessment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hemoptysis: Frequent (79-30%)."
+        },
+        {
+          "src": "S7",
+          "quote": "Whatever is the cause, diffuse alveolar hemorrhage is an emergency associated with an intrahospital mortality rate of approximately 20 percent."
+        }
+      ],
+      "sign": "Coughing up blood or blood-stained sputum"
+    }
+  ],
+  "how": [
+    {
+      "text": "Diffuse alveolar hemorrhage has many possible causes, which can be divided into immune and non-immune causes.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Number of causes are possible, that can be divided in immune and non immune causes."
+        }
+      ]
+    },
+    {
+      "text": "Bleeding occurs from the pulmonary acinus, the tiny air sacs where oxygen normally enters the blood.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Diffuse alveolar hemorrhage is a bleeding originating from the pulmonary acinus."
+        }
+      ]
+    },
+    {
+      "text": "Chest scans often show pulmonary infiltrates or ground-glass opacification.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pulmonary infiltrates: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ground-glass opacification on pulmonary HRCT: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Low oxygen levels and shortness of breath are reported in this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypoxemia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dyspnea: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "A drop in blood hemoglobin is the most prominent feature, and anemia is frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Anemia: Frequent (79-30%)."
+        },
+        {
+          "src": "S10",
+          "quote": "a drop in blood hemoglobin the most prominent"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Diffuse alveolar hemorrhage can begin in infancy, childhood, adolescence, adulthood, or old age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly, Infancy."
+        }
+      ],
+      "age": "Any age",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The bleeding originates from the pulmonary acinus. This is associated with pulmonary infiltrates and, very rarely, pulmonary fibrosis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Diffuse alveolar hemorrhage is a bleeding originating from the pulmonary acinus."
+        },
+        {
+          "src": "S1",
+          "quote": "Pulmonary infiltrates: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pulmonary fibrosis: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lung involvement"
+    },
+    {
+      "text": "The kidneys can be affected, with protein in the urine, blood in the urine, and elevated creatinine levels.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Proteinuria: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hematuria: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated circulating creatinine concentration: Occasional (29-5%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney involvement"
+    },
+    {
+      "text": "The whole body may show signs of inflammation or immune activity, including fever, weight loss, and elevated inflammatory markers.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fever: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Weight loss: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated erythrocyte sedimentation rate: Frequent (79-30%)."
+        }
+      ],
+      "part": "Whole body",
+      "name": "Systemic signs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Bronchoscopy with bronchoalveolar lavage is the most common way to confirm the diagnosis, looking for progressively bloodier fluid or hemosiderin-laden macrophages under a microscope.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Diagnosis is most commonly confirmed with bronchoscopy findings of progressively bloodier bronchoalveolar lavage or the presence of hemosiderin-laden macrophages on microscopy."
+        }
+      ]
+    },
+    {
+      "text": "Chest imaging typically shows pulmonary infiltrates or ground-glass opacification on high-resolution computed tomography.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pulmonary infiltrates: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ground-glass opacification on pulmonary HRCT: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests may show anemia and elevated inflammatory markers. Infections and other causes of bleeding must be excluded.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Anemia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated erythrocyte sedimentation rate: Frequent (79-30%)."
+        },
+        {
+          "src": "S10",
+          "quote": "Infections and other causes of hemorrhage have to be excluded as these require different treatment strategies."
+        }
+      ]
+    },
+    {
+      "text": "In adults, a definitive diagnosis of idiopathic pulmonary hemosiderosis requires a lung biopsy showing intraalveolar hemorrhage, hemosiderin-laden macrophages, and a variable degree of fibrosis without capillaritis or cellular inflammation.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "In adults, a definitive diagnosis of IPH requires a lung biopsy and histopathologic examination demonstrating intraalveolar hemorrhage, hemosiderin-laden macrophages, and a variable degree of fibrosis in the absence of both capillaritis and cellular inflammation."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Many rheumatologic diseases can mimic idiopathic pulmonary hemosiderosis in their initial phase, but a lung biopsy is needed to tell them apart. In idiopathic pulmonary hemosiderosis, there is no capillaritis or cellular inflammation.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "In adults, a definitive diagnosis of IPH requires a lung biopsy and histopathologic examination demonstrating intraalveolar hemorrhage, hemosiderin-laden macrophages, and a variable degree of fibrosis in the absence of both capillaritis and cellular inflammation."
+        },
+        {
+          "src": "S18",
+          "quote": "it is essential to recognize that many rheumatologic diseases may in the initial phase present with DAH without any evidence of capillaritis, thus mimicking IPH"
+        }
+      ],
+      "name": "Idiopathic pulmonary hemosiderosis"
+    },
+    {
+      "text": "Infections can cause similar lung findings and must be ruled out because they require different treatment. Bacterial infection is a common cause of lung involvement in systemic lupus erythematosus.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Infections and other causes of hemorrhage have to be excluded as these require different treatment strategies."
+        },
+        {
+          "src": "S13",
+          "quote": "Bacterial infection is most frequently the cause of lung involvement in lupus and is one of the most important causes of death."
+        }
+      ],
+      "name": "Lung infections"
+    },
+    {
+      "text": "Heart failure and mitral valve diseases can cause bleeding into the lungs through pulmonary venous hypertension.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Heart failure and mitral valve diseases are the most common cardiac causes of DAH."
+        },
+        {
+          "src": "S17",
+          "quote": "The DAH results from pulmonary venous hypertension leading to stress failure of the pulmonary capillaries."
+        }
+      ],
+      "name": "Heart failure and valve disease"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Methylprednisolone is a high-dose steroid used to reduce inflammation in immune-mediated cases. It is often given as a pulse infusion.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Early immunosuppressive treatment is required, mostly with pulse methylprednisolone and cyclophosphamide."
+        },
+        {
+          "src": "S3",
+          "quote": "medical treatment including high-dose methylprednisolone, cyclophosphamide, intravenous immunoglobulin, and plasmapheresis"
+        }
+      ],
+      "name": "Methylprednisolone",
+      "use": "To reduce inflammation in immune-mediated cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cyclophosphamide is an immunosuppressant used alongside steroids to control the immune system's attack on the lung blood vessels.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Early immunosuppressive treatment is required, mostly with pulse methylprednisolone and cyclophosphamide."
+        },
+        {
+          "src": "S12",
+          "quote": "The cornerstone of therapy includes glucocorticoids and cyclophosphamide"
+        }
+      ],
+      "name": "Cyclophosphamide",
+      "use": "To suppress the immune system in immune-mediated cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Plasmapheresis filters bad antibodies out of the blood. Doctors add this treatment for anti-GBM disease or lupus that does not respond to other care. Rituximab is another option that can help.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Plasmapheresis are added in antiglomerular basement membrane antibody disease and refractory systemic lupus erythematosus."
+        },
+        {
+          "src": "S10",
+          "quote": "Plasmapheresis and rituximab are other beneficial treatment options."
+        }
+      ],
+      "name": "Plasmapheresis",
+      "use": "To remove harmful antibodies in specific immune conditions",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Rituximab is a biological therapy that has shown benefit mainly in patients with ANCA-associated vasculitis.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Biological therapies like rituximab have demonstrated benefit mainly in patients with ANCA-associated vasculitis."
+        },
+        {
+          "src": "S10",
+          "quote": "Plasmapheresis and rituximab are other beneficial treatment options."
+        }
+      ],
+      "name": "Rituximab",
+      "use": "To treat ANCA-associated vasculitis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Extracorporeal membrane oxygenation may be used to support patients with severe hypoxemic respiratory failure that does not respond to a ventilator. In one small study, all four patients survived to decannulation, and three survived to discharge.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Extracorporeal membrane oxygenation (ECMO) may be used to support patients with severe hypoxemic respiratory failure refractory to conventional mechanical ventilation."
+        },
+        {
+          "src": "S2",
+          "quote": "All four subjects (100%) survived to decannulation, and three subjects (75%) survived to discharge."
+        }
+      ],
+      "name": "Extracorporeal membrane oxygenation",
+      "use": "To support breathing in severe respiratory failure",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A blood-clotting medicine called activated recombinant factor VIIa can be put into the lungs to stop bleeding. In a small study of six patients, it had a good to excellent effect on stopping the bleeding. However, no randomised controlled trial has looked at how well it works or whether it is safe, so its use in this condition is still debated.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Symptomatic therapy of DAH after intrapulmonary administration of one or more doses of rFVIIa was found to have a good to excellent hemostatic effect in six consecutive patients with DAH."
+        },
+        {
+          "src": "S11",
+          "quote": "Activated recombinant factor VII (FVIIa) can achieve rapid local hemostasis and has been administered either systemically or intrapulmonary for the treatment of DAH."
+        },
+        {
+          "src": "S11",
+          "quote": "However, there is no randomized controlled study to evaluate the efficacy and safety, and the use of FVIIa for DAH remains open to debate."
+        }
+      ],
+      "name": "Activated recombinant factor VIIa",
+      "use": "To stop bleeding in the lungs",
+      "watch": "There is no randomized controlled study to evaluate the efficacy and safety",
+      "standing": "In use"
+    },
+    {
+      "text": "In a pilot trial, nebulized tranexamic acid stopped the bleeding in 55.6% of children with intractable cases.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "n-TXA (250 mg/dose for children 25 kg) was administered to 18 children (median age [interquartile range]; 24.0 months [11.3, 58.5]) with intractable DAH."
+        },
+        {
+          "src": "S21",
+          "quote": "DAH was stopped in 10 (55.6%) children with n-TXA alone within 24 hours of therapy."
+        },
+        {
+          "src": "S21",
+          "quote": "n-TXA and n-rFVIIa were effective and safe when used in a two-step-therapy protocol to control intractable DAH in pediatric patients in intensive care settings."
+        }
+      ],
+      "name": "Nebulized tranexamic acid",
+      "use": "To stop bleeding in children with intractable cases",
+      "watch": "This was a pilot trial, so more research is needed",
+      "standing": "In trials"
+    },
+    {
+      "text": "Aminocaproic acid is a medicine that can be given intravenously as an adjunctive treatment in patients who do not respond to steroids.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Intrapulmonary administration of rFVIIa and intravenous administration of aminocaproic acid could be considered as adjunctive agents in those patients who do not promptly respond to corticosteroid therapy."
+        }
+      ],
+      "name": "Aminocaproic acid",
+      "use": "As an adjunctive treatment when steroids do not work",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Avacopan is being studied in a clinical trial for people with severe granulomatosis with polyangiitis or microscopic polyangiitis who have this condition and need a ventilator.",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "The purpose of this study is to determine the 72-hour pharmacokinetics of emulsified avacopan at a dose of 30 mg twice daily given to up to 6 patients with active severe GPA or MPA with diffuse alveolar hemorrhage (DAH) requiring mechanical ventilation for respiratory support."
+        },
+        {
+          "src": "S34",
+          "quote": "Status: RECRUITING. Phase: PHASE1."
+        }
+      ],
+      "name": "Avacopan",
+      "use": "Being studied for severe cases needing a ventilator",
+      "watch": "This is a phase 1 trial with up to 6 patients",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy can be complicated by this condition. Cases have been reported where it was the first sign of an underlying immune disease, and treatment must be carefully managed to protect both the mother and the baby.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "cases of SLE with abnormal pregnancy as the initial manifestation, involving the development of diffuse alveolar hemorrhage (DAH), have rarely been reported"
+        },
+        {
+          "src": "S31",
+          "quote": "DAH itself as a presenting symptom is quite rare."
+        },
+        {
+          "src": "S33",
+          "quote": "Early identification and management of underlying causes can significantly improve maternal and fetal outcomes."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is plasmapheresis helpful or harmful?",
+      "a": {
+        "text": "Some sources suggest plasmapheresis is a beneficial treatment option for immune-mediated cases.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "Plasmapheresis and rituximab are other beneficial treatment options."
+          }
+        ]
+      },
+      "b": {
+        "text": "A meta-analysis found that plasmapheresis treatment was associated with poor survival, though the authors note that severe disease itself requires this treatment.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "plasmapheresis treatment (OR = 1.96, 95% CI (1.04, 3.70), P = 0.038, I 2 = 14.6%), and mechanical ventilation (OR = 6.11, 95% CI (3.27, 11.39), P 2 = 23.3%) were also related to poor survival"
+          },
+          {
+            "src": "S15",
+            "quote": "severe diseases rendered the requirement of plasmapheresis treatment and mechanical ventilation are themselves associated with poor outcome"
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of the bleeding in our case?",
+        "Which tests are needed to rule out infection or other causes?",
+        "How quickly should treatment start, and what is the first-line medicine?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the main side effects of the immunosuppressants we are being given?",
+        "How will you monitor whether the bleeding has stopped?",
+        "When would you consider using a machine like extracorporeal membrane oxygenation?"
+      ]
+    },
+    {
+      "when": "After discharge",
+      "qs": [
+        "What signs should we watch for that might mean the bleeding is coming back?",
+        "How long will the immunosuppressant treatment continue?",
+        "What follow-up scans or blood tests are needed, and how often?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of this condition is not completely understood in many cases. The pathogenesis remains unclear in the majority of cases, and there is an unmet need for better definition of its etiology and pathology.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "in the majority of cases, pathogenesis remains unclear"
+        },
+        {
+          "src": "S10",
+          "quote": "There is an unmet need of better definition of diffuse alveolar hemorrhages etiology and pathology for development of improved treatment strategies."
+        }
+      ]
+    },
+    {
+      "text": "It is not known why certain patients achieve full remission with steroids while others require immunosuppressive agents.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Why certain patients achieve full remission with corticosteroids while others require immunosuppressive agents is unknown"
+        }
+      ]
+    },
+    {
+      "text": "No randomised trial has tested if activated recombinant factor VIIa works or is safe for this condition. Because of this, doctors still debate whether to use it.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "However, there is no randomized controlled study to evaluate the efficacy and safety, and the use of FVIIa for DAH remains open to debate."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,773 @@
+{
+  "orpha": "810",
+  "slug": "shigellosis",
+  "name": "Shigellosis",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:810",
+      "url": "https://www.orpha.net/en/disease/detail/810",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Williams 2018: Guidelines for the treatment of dysentery (shigellosis): a systematic review of the evidence",
+      "url": "https://doi.org/10.1080/20469047.2017.1409454",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Sur 2004: Shigellosis : challenges & management issues",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15591629/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Arvelo 2009: Transmission risk factors and treatment of pediatric shigellosis during a large daycare center-associated outbreak of multidrug resistant Shigella sonnei: implications for the management of shigellosis outbreaks among children",
+      "url": "https://doi.org/10.1097/inf.0b013e3181a76eab",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Roy 2008: Zinc supplementation in the management of shigellosis in malnourished children in Bangladesh",
+      "url": "https://doi.org/10.1038/sj.ejcn.1602795",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Tai 2016: A review of the public health management of shigellosis in Australia in the era of culture-independent diagnostic testing",
+      "url": "https://doi.org/10.1111/1753-6405.12590",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Kotloff 2018: Shigellosis",
+      "url": "https://doi.org/10.1016/s0140-6736(17)33296-8",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Taneja 2016: Shigellosis: Epidemiology in India",
+      "url": "https://doi.org/10.4103/0971-5916.187104",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Cohen 2019: Serum IgG antibodies to Shigella lipopolysaccharide antigens - a correlate of protection against shigellosis",
+      "url": "https://doi.org/10.1080/21645515.2019.1606971",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Hendrick 2025: Shigellosis",
+      "url": "https://doi.org/10.1016/s0140-6736(25)01033-5",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Khan 1997: Treatment of shigellosis: V. Comparison of azithromycin and ciprofloxacin. A double-blind, randomized, controlled trial",
+      "url": "https://doi.org/10.7326/0003-4819-126-9-199705010-00004",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Raqib 2012: Efficacy of sodium butyrate adjunct therapy in shigellosis: a randomized, double-blind, placebo-controlled clinical trial",
+      "url": "https://doi.org/10.1186/1471-2334-12-111",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Salam 1998: Randomised comparison of ciprofloxacin suspension and pivmecillinam for childhood shigellosis",
+      "url": "https://doi.org/10.1016/s0140-6736(97)11457-x",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Taylor 2006: Rifaximin, a nonabsorbed oral antibiotic, prevents shigellosis after experimental challenge",
+      "url": "https://doi.org/10.1086/503039",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "NCT05182749: Safety and Efficacy of the Bacteriophage Preparation, ShigActive™, in a Human Experimental Model of Shigellosis",
+      "url": "https://clinicaltrials.gov/study/NCT05182749",
+      "kind": "trial"
+    },
+    "S31": {
+      "label": "FDA label: Sulfamethoxazole",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=002e3d65-894e-4778-8945-01e71e29e288",
+      "kind": "label"
+    },
+    "S32": {
+      "label": "FDA label: Bactrim",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0138a156-859a-48a3-bf5a-e2db0cc7f2f9",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Shigellosis is an acute intestinal infection caused by Shigella bacteria. It causes fever, stomach cramps, and diarrhea that often contains blood and mucus. It can affect people of any age but is most common in young children.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Shigellosis, also known as acute bacillary dysentery, is characterized by the passage of loose stools mixed with blood and mucus and accompanied by fever, abdominal cramps and tenesmus."
+      },
+      {
+        "src": "S3",
+        "quote": "Shigellosis is caused by Shigella spp. which can be subdivided into four serogroups namely S.sonnei, S.boydii, S.flexneri and S.dysenteriae."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: All ages."
+      },
+      {
+        "src": "S8",
+        "quote": "Although infections occur globally, and in people of all ages, endemic infections among children aged 1-4 years living in low-income and middle-income settings constitute most of the disease burden."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Shigellosis is an invasive bacterial infection of the lower gut caused by Shigella species. The bacteria invade the lining of the colon and rectum. It is highly contagious, with as few as 10 to 100 organisms needed to cause infection.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Shigellosis is a clinical syndrome caused by invasion of the epithelium lining the terminal ileum, colon, and rectum by Shigella species."
+        },
+        {
+          "src": "S2",
+          "quote": "Transmission occurs via a number of mechanisms – the faecal/oral route, person-to-person contact, household flies, infected water, or inanimate objects following exposure to as few as 10–100 organisms."
+        }
+      ]
+    },
+    {
+      "text": "The disease is a major cause of childhood diarrhea worldwide, particularly in low- and middle-income countries. It is estimated to cause 165 million episodes of diarrhea annually, with 99% of cases occurring in these regions. Infants, children who are not breastfed, and malnourished children are at higher risk of severe illness.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Of the estimated 165 million shigella diarrhoeal episodes every year, 99% of cases occur in low- and middle-income countries (LMIC), mainly (69%) in children."
+        },
+        {
+          "src": "S2",
+          "quote": "Infants, non-breast fed or malnourished children and adults >50 years have a more severe illness and a greater risk of death."
+        }
+      ]
+    },
+    {
+      "text": "Treatment typically involves antibiotics. Effective antibiotic therapy leads to clinical improvement within 48 hours and reduces the duration of symptoms and transmission. However, antimicrobial resistance is a growing challenge, with increasing resistance to fluoroquinolones, cephalosporins, and azithromycin reported globally.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "With effective antibiotic therapy, clinical improvement occurs within 48 h, resulting in a decreased risk of serious complications and death, shorter duration of symptoms, and the elimination of shigella from the stool."
+        },
+        {
+          "src": "S2",
+          "quote": "This results in diminished transmission of infection by decreasing the duration of faecal carriage from approximately 4 weeks to 3 days, conferring significant public health benefits."
+        },
+        {
+          "src": "S9",
+          "quote": "Especially important is the global emergence of multidrug resistant Shigellae, notably the increasing resistance to third generation cephalosporins and fluoroquinolones, and also azithromycin."
+        }
+      ]
+    },
+    {
+      "text": "Complications can be serious, including hemolytic-uremic syndrome (HUS), sepsis, and intestinal perforation. HUS is considered the most serious complication. Other complications include seizures, electrolyte imbalances, and joint pain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It may be associated with a number of complications of which haemolytic uraemic syndrome is the most serious."
+        },
+        {
+          "src": "S2",
+          "quote": "Other complications of shigellosis include sepsis, rectal prolapse, arthralgia, intestinal perforation, toxic megacolon, electrolyte imbalance, seizures and leukaemoid reactions."
+        }
+      ]
+    },
+    {
+      "text": "Prevention focuses on handwashing. There is currently no licensed vaccine for shigellosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hand-washing is the single most important strategy for prevention of transmission of shigellosis from person to person."
+        },
+        {
+          "src": "S10",
+          "quote": "To date, no licensed Shigella vaccine exists."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Infectious dose",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Humans are the only natural reservoir and an inoculum of only 10-100 organisms is required for infection."
+        }
+      ],
+      "value": "10-100 organisms"
+    },
+    {
+      "text": "Global burden",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Of the estimated 165 million shigella diarrhoeal episodes every year, 99% of cases occur in low- and middle-income countries (LMIC), mainly (69%) in children."
+        }
+      ],
+      "value": "165 million episodes/year"
+    },
+    {
+      "text": "Most common species",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "While S. sonnei is the predominant species worldwide, S. flexneri is more prominent in low-income settings in Africa and Asia while the less virulent S. sonnei predominates in higher-income settings."
+        }
+      ],
+      "value": "S. sonnei worldwide"
+    },
+    {
+      "text": "Treatment response",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "With effective antibiotic therapy, clinical improvement occurs within 48 h, resulting in a decreased risk of serious complications and death, shorter duration of symptoms, and the elimination of shigella from the stool."
+        }
+      ],
+      "value": "48 hours"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Shigella bacteria enter the body through the mouth, usually via contaminated food, water, or contact with an infected person's stool.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Transmission occurs via a number of mechanisms – the faecal/oral route, person-to-person contact, household flies, infected water, or inanimate objects following exposure to as few as 10–100 organisms."
+        }
+      ]
+    },
+    {
+      "text": "The bacteria survive stomach acid.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Shigella is a Gram-negative, facultative intracellular, gastric acid-resistant bacterium of the Enterobacteriaceae family"
+        }
+      ]
+    },
+    {
+      "text": "The bacteria invade the cells lining the colon and rectum, causing inflammation and destruction of the gut lining.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Once infected, all shigella species multiply and cause acute bloody diarrhoea by invading the colonic epithelium where pro-inflammatory cytokines are released, and the subsequent inflammatory reaction (recruiting a number of polymorphonuclear cells) destroys the epithelial cells which line the gut mucosa"
+        }
+      ]
+    },
+    {
+      "text": "This inflammation leads to the classic symptoms: fever, stomach cramps, and diarrhea that often contains blood and mucus.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Shigellosis, also known as acute bacillary dysentery, is characterized by the passage of loose stools mixed with blood and mucus and accompanied by fever, abdominal cramps and tenesmus."
+        }
+      ]
+    },
+    {
+      "text": "The infection causes loss of water and salts, which can lead to dehydration if not treated.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The resultant infectious diarrhoea causes a loss of water and electrolytes with a clinical picture of abdominal cramping, fever, and bloody/mucoid stools."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Children aged 3 months to 6 years may occasionally experience febrile seizures (fever-related fits) as a complication of the infection.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Febrile seizure (within the age range of 3 months to 6 years): Occasional (29-5%)."
+        }
+      ],
+      "age": "3 months to 6 years",
+      "title": "Toddlers and young children"
+    },
+    {
+      "text": "People aged over 50 tend to get sicker. They also have a higher chance of dying.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Infants, non-breast fed or malnourished children and adults >50 years have a more severe illness and a greater risk of death."
+        }
+      ],
+      "age": "Over 50 years",
+      "title": "Older adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main effects are in the gut: it causes bloody, mucoid diarrhea, stomach cramps, and a feeling of needing to pass stool even when little comes out (tenesmus).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Shigellosis, also known as acute bacillary dysentery, is characterized by the passage of loose stools mixed with blood and mucus and accompanied by fever, abdominal cramps and tenesmus."
+        },
+        {
+          "src": "S1",
+          "quote": "Bloody mucoid diarrhea: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abdominal cramps: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tenesmus: Frequent (79-30%)."
+        }
+      ],
+      "part": "Gut (colon and rectum)",
+      "name": "Intestinal effects"
+    },
+    {
+      "text": "The infection can cause fever, fatigue, and loss of appetite. Dehydration from fluid loss is a common concern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fever: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fatigue: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anorexia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dehydration: Frequent (79-30%)."
+        }
+      ],
+      "part": "Whole body",
+      "name": "General effects"
+    },
+    {
+      "text": "In rare cases, the infection can spread to the blood (bacteremia) or cause serious complications in other organs, including the kidneys (hemolytic-uremic syndrome) and joints.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Bacteremia: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hemolytic-uremic syndrome: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arthritis: Very rare (<4-1%)."
+        },
+        {
+          "src": "S3",
+          "quote": "It may be associated with a number of complications of which haemolytic uraemic syndrome is the most serious."
+        }
+      ],
+      "part": "Other organs",
+      "name": "Rare complications"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often based on symptoms and a clinical examination. A stool sample is usually sent for culture to confirm the presence of Shigella bacteria.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis of shigellosis is essentially clinical. Laboratory diagnosis includes stool culture and polymerase chain reaction (PCR)."
+        },
+        {
+          "src": "S2",
+          "quote": "however, microbiological culture is required to differentiate between shigella and other causes of colitis."
+        }
+      ]
+    },
+    {
+      "text": "Stool microscopy can show white blood cells, which suggests an inflammatory cause, but it cannot distinguish Shigella from other bacteria. Culture is needed for a definitive diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Stool microscopy – a cheap, rapid and simple diagnostic test – demonstrates numerous polymorphonuclear cells on methylene blue stain; however, microbiological culture is required to differentiate between shigella and other causes of colitis."
+        }
+      ]
+    },
+    {
+      "text": "Polymerase chain reaction (PCR) tests are available, but they may not be available in all healthcare settings. PCR-positive results should be considered in public health risk assessments.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Multiplex polymerase chain reaction (PCR) platforms for the detection of shigella are commercially available but in most health-care settings their availability is limited."
+        },
+        {
+          "src": "S7",
+          "quote": "All jurisdictions must consider the public health significance of PCR positive only results in their surveillance risk assessments to inform management of shigellosis cases."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Shigellosis can be mistaken for other causes of colitis. Stool culture is needed to tell them apart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "however, microbiological culture is required to differentiate between shigella and other causes of colitis."
+        }
+      ],
+      "name": "Other causes of colitis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Azithromycin is a macrolide antibiotic used as a second-line treatment, particularly in areas where ciprofloxacin resistance is high. It is effective against multidrug-resistant Shigella strains.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Azithromycin is appropriate as a second-line therapy in regions where the rate of non-susceptibility of ciprofloxacin is known to be high, and research suggests that, from a cardiac point of view, azithromycin is safer than other macrolide antibiotics."
+        },
+        {
+          "src": "S19",
+          "quote": "Conclusion Azithromycin is effective in the treatment of moderate to severe shigellosis caused by multidrug-resistant Shigella strains."
+        },
+        {
+          "src": "S2",
+          "quote": "More recently, however, increasing reports of azithromycin-resistant strains of shigella spp. have been documented, including by the Centers for Disease Control and Prevention (CDC)."
+        },
+        {
+          "src": "S2",
+          "quote": "Macrolides use not advised with other drugs which prolong the QT interval, (including anti-malarial medications such as artemether-lumefantrine) owing to the risk of ventricular arrhythmias."
+        }
+      ],
+      "name": "Azithromycin",
+      "use": "Second-line antibiotic treatment",
+      "watch": "Resistance to azithromycin is increasing. It can affect the heart's electrical activity, especially when taken with other drugs that have the same effect.",
+      "standing": "In use"
+    },
+    {
+      "text": "Pivmecillinam is an oral antibiotic that has been used as a second-line treatment for shigellosis. It is effective against multidrug-resistant strains.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The guidelines also noted that pivmecillinam (amdinocillin pivoxil) and ceftriaxone were ‘the only antimicrobials that are usually effective for the treatment of multi-resistant strains of Shigella in all age groups’"
+        },
+        {
+          "src": "S23",
+          "quote": "Interpretation In our trial, ciprofloxacin suspension and pivmecillinam had the same clinical efficacy."
+        },
+        {
+          "src": "S2",
+          "quote": "2nd-line: pivmecillinam 20 mg/kg orally 4 times daily for 5 days Cost No paediatric formulation Four times daily dosing Resistance emerging"
+        }
+      ],
+      "name": "Pivmecillinam",
+      "use": "Second-line antibiotic treatment",
+      "watch": "It needs to be taken four times a day. There is no pediatric formulation available.",
+      "standing": "In use"
+    },
+    {
+      "text": "Cefixime is an oral cephalosporin antibiotic that has been shown to be effective for shigellosis in both adults and children. It may be useful when fluoroquinolones and other beta-lactams are not suitable.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cefixime has been demonstrated to be effective (at 8 mg/kg/day in two divided doses) for shigellosis in adults and paediatric patients, although one study documented inferior efficacy to that of azithromycin."
+        },
+        {
+          "src": "S2",
+          "quote": "Cefixime may be useful for paediatric patients when cephalosporin is necessary owing to high resistance to fluoroquinolones and β-lactams, and it can be taken orally."
+        },
+        {
+          "src": "S2",
+          "quote": "Cefixime is also a reasonable alternative, although its use must be weighed against the risk of dissemination of extended-spectrum β-lactamase-producing organisms."
+        }
+      ],
+      "name": "Cefixime",
+      "use": "Alternative antibiotic treatment",
+      "watch": "Its use must be weighed against the risk of spreading bacteria that produce extended-spectrum beta-lactamases (ESBLs), which are resistant to many antibiotics.",
+      "standing": "In use"
+    },
+    {
+      "text": "The US Food and Drug Administration has approved sulfamethoxazole and trimethoprim for treating enteritis caused by susceptible strains of Shigella flexneri and Shigella sonnei. It has been removed from the World Health Organization guidelines on dysentery because of extensive resistance.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "Shigellosis: For the treatment of enteritis caused by susceptible strains of Shigella flexneri and Shigella sonnei when antibacterial therapy is indicated."
+        },
+        {
+          "src": "S32",
+          "quote": "Bactrim (sulfamethoxazole and trimethoprim)"
+        },
+        {
+          "src": "S2",
+          "quote": "Previously effective agents (including nalidixic acid, amoxicillin and co-trimoxazole) have been removed from the WHO guidelines on dysentery because of extensive resistance"
+        }
+      ],
+      "name": "Sulfamethoxazole and trimethoprim",
+      "use": "Treatment of enteritis caused by susceptible strains of Shigella flexneri and Shigella sonnei",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Rehydration therapy is a key part of treatment if there is dehydration.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment includes use of an effective antibiotic, rehydration therapy (if there is dehydration) and appropriate feeding during and after an episode of shigellosis."
+        }
+      ],
+      "name": "Rehydration therapy",
+      "use": "To treat dehydration",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Sodium butyrate given as an enema has been studied as an adjunct to antibiotics. A trial in adults found it reduced inflammation in the rectum earlier than placebo.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Conclusion Adjunct therapy with butyrate during shigellosis led to early reduction of inflammation and enhanced LL-37 expression in the rectal epithelia with prolonged release of LL-37 in the stool."
+        },
+        {
+          "src": "S20",
+          "quote": "Eighty adult patients with shigellosis were randomized to either the Intervention group (butyrate, n = 40) or the Placebo group (normal saline, n = 40)."
+        },
+        {
+          "src": "S20",
+          "quote": "The Intervention group was given an enema containing sodium butyrate (80 mM), twice daily for 3 days, while the Placebo group received the same dose of normal saline."
+        }
+      ],
+      "name": "Sodium butyrate",
+      "use": "Adjunct therapy to reduce inflammation",
+      "watch": "This comes from one trial in adults, so more research is needed.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Rifaximin is a non-absorbed oral antibiotic that was tested in a study of volunteers who were deliberately infected with Shigella. It prevented diarrhea in all volunteers who took it, compared to 60% in the placebo group.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Results The incidence of diarrhea was 0 with rifaximin, compared with 60% with placebo (P = .001)."
+        },
+        {
+          "src": "S25",
+          "quote": "Conclusions Rifaximin was effective and well tolerated, compared with placebo, in preventing shigellosis in this double-blind study of volunteers challenged with S. flexneri 2a."
+        },
+        {
+          "src": "S25",
+          "quote": "Background This double-blind, placebo-controlled study was conducted to assess the efficacy of the nonabsorbed oral antibiotic rifaximin to prevent shigellosis in volunteers challenged with Shigella flexneri."
+        }
+      ],
+      "name": "Rifaximin",
+      "use": "Prevention after exposure (studied in volunteers)",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "A bacteriophage preparation called ShigActive is being tested in a phase 1/2 trial to see if it is safe and effective in healthy adults who are deliberately infected with Shigella.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "The study is a first-in-human Phase 1/2a randomized, double-blind, placebo-controlled trial to assess the clinical safety and efficacy of ShigActive in healthy adults with experimental Shigella challenge."
+        }
+      ],
+      "name": "ShigActive (bacteriophage)",
+      "use": "Experimental treatment",
+      "watch": "This is an early-stage trial in healthy volunteers. It is not available for routine use.",
+      "standing": "In trials"
+    },
+    {
+      "text": "The World Health Organization (WHO) 2005 guidelines say ciprofloxacin is the first-choice medicine for shigellosis in children. It is a type of antibiotic called a fluoroquinolone. A review of studies found that treating shigella dysentery with ciprofloxacin, pivmecillinam, or ceftriaxone cut the chance of treatment failure by 82%. It also cleared the shigella germs in 96% of cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The WHO 2005 Guidelines for the Control of Shigellosis, Including Epidemics due to Shigella Dysenteriae Type 1 listed the fluoroquinolone ciprofloxacin (15 mg/kg orally twice daily for 3 days) as first-line treatment for shigellosis in children"
+        },
+        {
+          "src": "S2",
+          "quote": "It demonstrated that current WHO guidelines for treatment with either ciprofloxacin, pivmecillinam or ceftriaxone reduced clinical failure rates (which the authors postulated were a proxy for shigella deaths) by 82% (95% CI 67–99%)."
+        },
+        {
+          "src": "S2",
+          "quote": "It was reported that ciprofloxacin, pivmecillinam or ceftriaxone successfully cleared shigella pathogens in 96% of cases (95% CI 88–99%)."
+        },
+        {
+          "src": "S2",
+          "quote": "A third systematic review assessed changing patterns of resistance to ciprofloxacin (alone) and found resistance to be increasing in the Asia–Africa regions (analysed together), from 0.6% in 1998–2000 (95% CI 0.2–1.3%) to 29.1% in 2007–2009 (95% CI 0.9–74.8%) – a 49-fold increase over 12 years."
+        },
+        {
+          "src": "S2",
+          "quote": "Because of the risk of permanent peripheral neuropathy resulting from fluoroquinolone use, the FDA’s most recent advice warns against the use of fluoroquinolone except when no other treatment is available; yet, in the setting of global shigella spp. non-susceptibility, the public health benefits of treatment outweigh the small yet statistically significant risk of this adverse event."
+        },
+        {
+          "src": "S2",
+          "quote": "All fluoroquinolones should be used with caution in patients receiving drugs known to prolong the QT interval"
+        }
+      ],
+      "name": "Ciprofloxacin",
+      "use": "First-line treatment for shigellosis in children",
+      "watch": "Resistance is increasing, particularly in Asia and Africa, and there is a risk of peripheral neuropathy and prolonged QT interval.",
+      "standing": "In use"
+    },
+    {
+      "text": "Zinc supplementation is a treatment that has been shown to shorten the duration of acute shigellosis in malnourished children. A randomized trial in Bangladesh found that children receiving zinc recovered from acute illness significantly faster than control children and had better weight gain during recovery.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Zinc supplementation significantly shortens the duration of acute shigellosis, promotes better weight gain during recovery and reduces diarrhoeal morbidity during the subsequent 6 months."
+        },
+        {
+          "src": "S5",
+          "quote": "Children receiving zinc recovered from acute illness significantly faster than the control children (P"
+        }
+      ],
+      "name": "Zinc supplementation",
+      "use": "Adjunct therapy for shigellosis in malnourished children",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Shigellosis is an infectious disease, not a genetic one. It is spread from person to person, through the fecal-oral route. There is no inheritance pattern, and it is not passed from parent to child through genes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S2",
+          "quote": "Transmission occurs via a number of mechanisms – the faecal/oral route, person-to-person contact, household flies, infected water, or inanimate objects following exposure to as few as 10–100 organisms."
+        }
+      ],
+      "q": "Is shigellosis inherited?"
+    },
+    {
+      "text": "Infected people can spread the bacteria for several weeks.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This results in diminished transmission of infection by decreasing the duration of faecal carriage from approximately 4 weeks to 3 days, conferring significant public health benefits."
+        }
+      ],
+      "q": "Can other family members catch it?"
+    },
+    {
+      "text": "Immunity after an infection is specific to the type (serotype) of Shigella that caused it. This means a person can get shigellosis again from a different type of the bacteria.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Acquired immunity to shigella is serotype-specific."
+        }
+      ],
+      "q": "Can a person get it again?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Handwashing is the single most important way to prevent spreading shigellosis to others. In daycare centers, having a sink in every room and a dedicated diapering station can reduce spread.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hand-washing is the single most important strategy for prevention of transmission of shigellosis from person to person."
+        },
+        {
+          "src": "S4",
+          "quote": "LDCs with >or=1 sink in every room (odds ratio [OR]: 0.1; 95% confidence interval [CI]: 0.02-0.5) or a diapering station in every room (OR: 0.1; 95% CI: 0.01-0.6) were less likely to be case-LDCs."
+        }
+      ],
+      "title": "Prevention and hygiene"
+    },
+    {
+      "text": "Safe water and good sanitation are crucial for preventing shigellosis. This includes washing and cooking food properly and avoiding food prepared by people who change diapers in daycare centres.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Public health measures like provision of safe water and adequate sanitation are of immense importance to reduce the burden of shigellosis"
+        },
+        {
+          "src": "S9",
+          "quote": "Better awareness about general measures such as washing, peeling and cooking of all fruits and vegetables, avoidance of food preparation by personnel who change diapers in daycare centres, proper handling and refrigeration of food, encouraging prolonged breastfeeding in infants, and appropriate case reporting to health authorities may be helpful to prevent further transmission."
+        }
+      ],
+      "title": "Food and water safety"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is ciprofloxacin still the best first-line treatment?",
+      "a": {
+        "text": "The World Health Organization and most other international health groups still say fluoroquinolones, such as ciprofloxacin, are the first-choice treatment. This is because there is not enough strong proof to change this advice.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Current WHO guidelines support the use of fluoroquinolones (first-line), β-lactams (second-line) and cephalosporins (second-line) which accords with currently available evidence and other international guidelines, and there is no strong evidence for changing this guidance."
+          }
+        ]
+      },
+      "b": {
+        "text": "However, in some regions like India, fluoroquinolones are no longer the preferred group of drugs for managing shigellosis.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "Fluoroquinolones are thus no longer the preferred group of drugs for managing shigellosis in India."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of Shigella caused the infection, and is it resistant to any antibiotics?",
+        "How long will the infection last, and when can we expect to feel better?",
+        "What signs should we watch for that would mean we need to go back to the hospital?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "Which antibiotic is best for this infection, and why?",
+        "How do we prevent dehydration at home?",
+        "When can we stop taking the antibiotic, and how do we know it is working?"
+      ]
+    },
+    {
+      "when": "After recovery",
+      "qs": [
+        "How long can we spread the infection to others, even after we feel better?",
+        "What hygiene steps are most important to protect the rest of the family?",
+        "When can my child go back to school or daycare?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is a lack of current research on the clinical treatment of shigellosis in both children and adults, despite rising antimicrobial resistance worldwide. Most published research is based on hospital settings, so we do not know much about resistance patterns in community-acquired infections.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is a lack of current research regarding the clinical treatment of shigellosis in paediatric and adult patients, despite rising antimicrobial resistance worldwide. In particular, there is a lack of studies assessing the non-susceptibility of community-acquired strains, with almost all published research pertaining to microbiological data from hospital-based settings."
+        }
+      ]
+    },
+    {
+      "text": "There is no licensed vaccine for shigellosis. While several vaccine candidates are in development, none have been approved for routine use.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "To date, no licensed Shigella vaccine exists."
+        },
+        {
+          "src": "S9",
+          "quote": "thus, the goal for an effective, safe and successful multivalent vaccine targeting prevalent species and serotypes is yet to be achieved,."
+        },
+        {
+          "src": "S8",
+          "quote": "Awareness of disease burden and the emerging threats posed by shigella have accelerated interest in development of shigella vaccines, many of which are being tested in clinical trials."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "orpha": "118",
+  "slug": "beta-mannosidosis",
+  "name": "Beta-mannosidosis",
+  "synonyms": [
+    "Beta-mannosidase deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:118",
+      "url": "https://www.orpha.net/en/disease/detail/118",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Lovell 1997: Biochemical and morphological expression of early prenatal caprine beta-mannosidosis",
+      "url": "https://doi.org/10.1002/(sici)1097-0223(199706)17:6<551::aid-pd109>3.0.co;2-1",
+      "kind": "study"
+    },
+    "S3": {
+      "label": "Kleijer 1992: Prenatal analyses in a pregnancy at risk for beta-mannosidosis",
+      "url": "https://doi.org/10.1002/pd.1970121011",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Beta-mannosidosis is a rare inherited condition. It can affect the brain, hearing, and other parts of the body, causing intellectual disability, seizures, and other health problems.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Beta-mannosidosis. ORPHA:118. Also called: Beta-mannosidase deficiency."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S1",
+        "quote": "signs and how often they occur: hearing impairment: very frequent (99-80%). intellectual disability: very frequent (99-80%). seizure: very frequent (99-80%). abnormal facial shape: very frequent (99-80%). recurrent respiratory infections: very frequent (99-80%). hypoplasia of the abdominal wall musculature: very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Beta-mannosidosis is a rare autosomal recessive condition linked to the MANBA gene. It is also called beta-mannosidase deficiency.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: MANBA."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Beta-mannosidosis. ORPHA:118. Also called: Beta-mannosidase deficiency."
+        }
+      ]
+    },
+    {
+      "text": "The condition is very rare, with a prevalence at birth estimated at 1-9 per 1,000,000 in several European countries including the Czech Republic, Netherlands, and Portugal. The worldwide point prevalence is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Prevalence at birth, Europe: 1-9 / 1 000 000. Prevalence at birth, Czech Republic: 1-9 / 1 000 000. Prevalence at birth, Netherlands: 1-9 / 1 000 000. Prevalence at birth, Portugal: 1-9 / 1 000 000. Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "Clinical features are highly variable, with onset ranging from the neonatal period to adulthood. Very frequent signs include hearing impairment, intellectual disability, seizures, abnormal facial shape, recurrent respiratory infections, and hypoplasia of the abdominal wall musculature, each occurring in 80-99% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Hearing impairment: Very frequent (99-80%). Intellectual disability: Very frequent (99-80%). Seizure: Very frequent (99-80%). Abnormal facial shape: Very frequent (99-80%). Recurrent respiratory infections: Very frequent (99-80%). Hypoplasia of the abdominal wall musculature: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Prenatal diagnosis is possible through analysis of chorionic villi or amniocentesis, which can detect partial deficiency of beta-mannosidase activity indicative of a heterozygous fetus. Research in animal models has shown that biochemical and morphological changes, including cytoplasmic vacuolation, are present in affected fetuses as early as 62 days of gestation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Prenatal analyses were performed in the pregnancy of the mother of a patient with beta-mannosidase deficiency. Partial deficiency of beta-mannosidase activity in the chorionic villi indicated a heterozygous fetus and this first-trimester diagnosis was subsequently confirmed by amniocentesis."
+        },
+        {
+          "src": "S2",
+          "quote": "The present investigation determined the extent of expression of beta-mannosidase deficiency in the caprine fetus at 62 days of gestation, near the end of the period of immunotolerance when donor cells can engraft in various organs without immune rejection and supply missing enzyme."
+        },
+        {
+          "src": "S2",
+          "quote": "Morphological analysis revealed cytoplasmic vacuolation typical of beta-mannosidosis in V385; in thyroid, spinal cord, and kidney, the pattern of vacuolation was similar to, but less severe than, that observed previously in newborn affected goats."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Very common signs",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Hearing impairment: Very frequent (99-80%). Intellectual disability: Very frequent (99-80%). Seizure: Very frequent (99-80%). Abnormal facial shape: Very frequent (99-80%). Recurrent respiratory infections: Very frequent (99-80%). Hypoplasia of the abdominal wall musculature: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99% of people"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Prevalence at birth in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Prevalence at birth, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: MANBA."
+        }
+      ],
+      "value": "MANBA"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two copies of a faulty MANBA gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: MANBA."
+        }
+      ]
+    },
+    {
+      "text": "The condition is also called beta-mannosidase deficiency.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Beta-mannosidosis. ORPHA:118. Also called: Beta-mannosidase deficiency."
+        }
+      ]
+    },
+    {
+      "text": "The condition can cause intellectual disability, hearing impairment, and seizures.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "signs and how often they occur: hearing impairment: very frequent (99-80%). intellectual disability: very frequent (99-80%). seizure: very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Neonatal period: Symptoms can begin in the newborn period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy, Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn"
+    },
+    {
+      "text": "The condition can also present during infancy and childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy, Childhood",
+      "title": "Infancy and Childhood"
+    },
+    {
+      "text": "Onset can also occur in adolescence or adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy, Neonatal."
+        }
+      ],
+      "age": "Adolescent, Adult",
+      "title": "Adolescence and Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Can cause intellectual disability and seizures.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "signs and how often they occur: hearing impairment: very frequent (99-80%). intellectual disability: very frequent (99-80%). seizure: very frequent (99-80%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "Can cause hearing impairment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "Can cause an abnormal facial shape.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "abnormal facial shape: very frequent (99-80%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "Can cause recurrent respiratory infections.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "recurrent respiratory infections: very frequent (99-80%)."
+        }
+      ],
+      "part": "Lungs and airways",
+      "name": "Lungs and airways"
+    },
+    {
+      "text": "Can cause underdevelopment of the abdominal wall muscles.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "hypoplasia of the abdominal wall musculature: very frequent (99-80%)."
+        }
+      ],
+      "part": "Abdomen",
+      "name": "Abdomen"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Prenatal diagnosis can be performed using chorionic villus sampling or amniocentesis to measure beta-mannosidase activity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Prenatal analyses were performed in the pregnancy of the mother of a patient with beta-mannosidase deficiency. Partial deficiency of beta-mannosidase activity in the chorionic villi indicated a heterozygous fetus and this first-trimester diagnosis was subsequently confirmed by amniocentesis."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Beta-mannosidosis is inherited in an autosomal recessive pattern, meaning a person needs to inherit two copies of the faulty gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of genetic testing can confirm the diagnosis?",
+        "What are the expected symptoms for my child's specific age of onset?",
+        "How often should we monitor for hearing and developmental changes?"
+      ]
+    },
+    {
+      "when": "Managing symptoms",
+      "qs": [
+        "What therapies are available to help with seizures or developmental delays?",
+        "How can we support my child's hearing and communication?",
+        "What should we do if my child has frequent respiratory infections?"
+      ]
+    },
+    {
+      "when": "Family planning",
+      "qs": [
+        "What are the chances of having another child with this condition?",
+        "What prenatal testing options are available for future pregnancies?",
+        "Can genetic counselling help us understand the risks?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The worldwide point prevalence of beta-mannosidosis is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

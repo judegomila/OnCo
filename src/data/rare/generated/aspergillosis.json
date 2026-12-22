@@ -1,0 +1,705 @@
+{
+  "orpha": "1163",
+  "slug": "aspergillosis",
+  "name": "Aspergillosis",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1163",
+      "url": "https://www.orpha.net/en/disease/detail/1163",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Denning 2016: Chronic pulmonary aspergillosis: rationale and clinical guidelines for diagnosis and management",
+      "url": "https://doi.org/10.1183/13993003.00583-2015",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Koehler 2021: Defining and managing COVID-19-associated pulmonary aspergillosis: the 2020 ECMM/ISHAM consensus criteria for research and clinical guidance",
+      "url": "https://doi.org/10.1016/s1473-3099(20)30847-1",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Stevens 2003: Allergic bronchopulmonary aspergillosis in cystic fibrosis--state of the art: Cystic Fibrosis Foundation Consensus Conference",
+      "url": "https://doi.org/10.1086/376525",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Tissot 2017: ECIL-6 guidelines for the treatment of invasive candidiasis, aspergillosis and mucormycosis in leukemia and hematopoietic stem cell transplant patients",
+      "url": "https://doi.org/10.3324/haematol.2016.152900",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Caillot 1997: Improved management of invasive pulmonary aspergillosis in neutropenic patients using early thoracic computed tomographic scan and surgery",
+      "url": "https://doi.org/10.1200/jco.1997.15.1.139",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Latgé 2019: Aspergillus fumigatus and Aspergillosis in 2019",
+      "url": "https://doi.org/10.1128/cmr.00140-18",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Arastehfar 2020: COVID-19 Associated Pulmonary Aspergillosis (CAPA)-From Immunology to Treatment",
+      "url": "https://doi.org/10.3390/jof6020091",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Paulussen 2017: Ecology of aspergillosis: insights into the pathogenic potency of Aspergillus fumigatus and some other Aspergillus species",
+      "url": "https://doi.org/10.1111/1751-7915.12367",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Chowdhary 2017: Azole-Resistant Aspergillosis: Epidemiology, Molecular Mechanisms, and Treatment",
+      "url": "https://doi.org/10.1093/infdis/jix210",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Rudramurthy 2019: Invasive Aspergillosis by Aspergillus flavus : Epidemiology, Diagnosis, Antifungal Resistance, and Management",
+      "url": "https://doi.org/10.3390/jof5030055",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Arastehfar 2021: <i>Aspergillus fumigatus</i> and aspergillosis: From basics to clinics",
+      "url": "https://doi.org/10.1016/j.simyco.2021.100115",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Cadena 2021: Aspergillosis: Epidemiology, Diagnosis, and Treatment",
+      "url": "https://doi.org/10.1016/j.idc.2021.03.008",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Herbrecht 2002: Voriconazole versus amphotericin B for primary therapy of invasive aspergillosis",
+      "url": "https://doi.org/10.1056/nejmoa020191",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Maertens 2004: Efficacy and safety of caspofungin for treatment of invasive aspergillosis in patients refractory to or intolerant of conventional antifungal therapy",
+      "url": "https://doi.org/10.1086/423381",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Stevens 2000: A randomized trial of itraconazole in allergic bronchopulmonary aspergillosis",
+      "url": "https://doi.org/10.1056/nejm200003163421102",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Steinbach 2012: Clinical epidemiology of 960 patients with invasive aspergillosis from the PATH Alliance registry",
+      "url": "https://doi.org/10.1016/j.jinf.2012.08.003",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Lestrade 2019: Voriconazole Resistance and Mortality in Invasive Aspergillosis: A Multicenter Retrospective Cohort Study",
+      "url": "https://doi.org/10.1093/cid/ciy859",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "Maertens 2021: Posaconazole versus voriconazole for primary treatment of invasive aspergillosis: a phase 3, randomised, controlled, non-inferiority trial",
+      "url": "https://doi.org/10.1016/s0140-6736(21)00219-1",
+      "kind": "study"
+    },
+    "S31": {
+      "label": "Singh 2006: Combination of voriconazole and caspofungin as primary therapy for invasive aspergillosis in solid organ transplant recipients: a prospective, multicenter, observational study",
+      "url": "https://doi.org/10.1097/01.tp.0000202421.94822.f7",
+      "kind": "study"
+    },
+    "S52": {
+      "label": "FDA label: Prednisone delayed release",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01bdc479-1f1f-af94-837c-12e7e861321a",
+      "kind": "label"
+    },
+    "S53": {
+      "label": "FDA label: voriconazole",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=03e8f9c9-c697-4e7d-9b91-57d6a42f441a",
+      "kind": "label"
+    },
+    "S54": {
+      "label": "FDA label: SPORANOX",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0453920a-413c-4818-8678-029209c5e616",
+      "kind": "label"
+    },
+    "S55": {
+      "label": "FDA label: Prednisolone",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06caccd6-07df-4ca5-a5ca-3564bde3192a",
+      "kind": "label"
+    },
+    "S56": {
+      "label": "FDA label: Caspofungin Acetate",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08fb61ee-a05a-4ce1-934c-8cd26c5733db",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Aspergillosis is a group of infections caused by Aspergillus moulds that can attack the lungs. It ranges from an allergic reaction to a slow lung disease to an invasive infection.",
+    "evidence": [
+      {
+        "src": "S9",
+        "quote": "Aspergillus fumigatus is a saprotrophic fungus; its primary habitat is the soil. In its ecological niche, the fungus has learned how to adapt and proliferate in hostile environments. This capacity has helped the fungus to resist and survive against human host defenses and, further, to be responsible for one of the most devastating lung infections in terms of morbidity and mortality."
+      },
+      {
+        "src": "S12",
+        "quote": "The manifestations of Aspergillus infections include invasive aspergillosis, chronic pulmonary aspergillosis and bronchitis. Allergic manifestations of inhaled Aspergillus include allergic bronchopulmonary aspergillosis and severe asthma with fungal sensitization."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Aspergillosis covers several different ways the body can react to Aspergillus mould, most often Aspergillus fumigatus, which lives in soil. The lung is the usual place of trouble. The main forms are allergic bronchopulmonary aspergillosis, chronic pulmonary aspergillosis, and invasive aspergillosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Aspergillus fumigatus is a saprotrophic fungus; its primary habitat is the soil."
+        },
+        {
+          "src": "S12",
+          "quote": "The manifestations of Aspergillus infections include invasive aspergillosis, chronic pulmonary aspergillosis and bronchitis. Allergic manifestations of inhaled Aspergillus include allergic bronchopulmonary aspergillosis and severe asthma with fungal sensitization."
+        },
+        {
+          "src": "S27",
+          "quote": "The lung was most frequently affected."
+        }
+      ]
+    },
+    {
+      "text": "Treatment depends on the type. For invasive aspergillosis, the azole antifungals voriconazole and isavuconazole are first-line, and caspofungin is licensed for people who are refractory to or intolerant of other treatments. For chronic pulmonary aspergillosis, long-term oral antifungal treatment is recommended, and surgery is recommended for a simple aspergilloma (a lump of mould in a cavity). For allergic bronchopulmonary aspergillosis, corticosteroids are the main treatment, with itraconazole sometimes added. Some Aspergillus strains are resistant to azoles, and these infections have much worse outcomes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Aspergillus guidelines now recommend the use of either voriconazole or isavuconazole for first-line treatment of invasive aspergillosis, while first-line combination antifungal therapy is not routinely recommended."
+        },
+        {
+          "src": "S56",
+          "quote": "Treatment of invasive aspergillosis in patients who are refractory to or intolerant of other therapies. ( 1 )"
+        },
+        {
+          "src": "S3",
+          "quote": "Long-term oral antifungal therapy is recommended for CCPA to improve overall health status and respiratory symptoms, arrest haemoptysis and prevent progression."
+        },
+        {
+          "src": "S3",
+          "quote": "Surgical excision of simple aspergilloma is recommended, if technically possible, and preferably via video-assisted thoracic surgery technique."
+        },
+        {
+          "src": "S24",
+          "quote": "For patients with corticosteroid-dependent allergic bronchopulmonary aspergillosis, the addition of itraconazole can lead to improvement in the condition without added toxicity."
+        },
+        {
+          "src": "S29",
+          "quote": "Compared with voriconazole-susceptible cases, voriconazole resistance was associated with an increase in overall mortality of 21% on day 42 (49% vs 28%; P = .017) and 25% on day 90 (62% vs 37%; P = .0038)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common cause",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "Identified isolates included Aspergillus fumigatus (72.6%), Aspergillus flavus (9.9%), Aspergillus niger (8.7%) and Aspergillus terreus (4.3%)."
+        },
+        {
+          "src": "S13",
+          "quote": "A. flavus is the cause of a broad spectrum of human diseases predominantly in Asia, the Middle East, and Africa possibly due to its ability to survive better in hot and arid climatic conditions compared to other Aspergillus spp."
+        }
+      ],
+      "value": "Aspergillus fumigatus"
+    },
+    {
+      "text": "Forms of disease",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The manifestations of Aspergillus infections include invasive aspergillosis, chronic pulmonary aspergillosis and bronchitis. Allergic manifestations of inhaled Aspergillus include allergic bronchopulmonary aspergillosis and severe asthma with fungal sensitization."
+        }
+      ],
+      "value": "Several distinct illnesses"
+    },
+    {
+      "text": "Common symptoms in the lung",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cough: Very frequent (99-80%). Positive blood 1,3 beta glucan test: Very frequent (99-80%)."
+        },
+        {
+          "src": "S7",
+          "quote": "The most frequent clinical signs associated with IPA were cough (92%), chest pain (76%), and hemoptysis (54%)."
+        }
+      ],
+      "value": "Cough, chest pain, coughing up blood"
+    },
+    {
+      "text": "First-line drugs for invasive disease",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Aspergillus guidelines now recommend the use of either voriconazole or isavuconazole for first-line treatment of invasive aspergillosis, while first-line combination antifungal therapy is not routinely recommended."
+        }
+      ],
+      "value": "Voriconazole or isavuconazole"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "When the immune system is weak, or the airways are badly damaged by a virus, the spores can settle and grow in the lung instead of being cleared away.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Respiratory viruses cause direct damage to the airway epithelium, enabling aspergillus to invade tissue."
+        },
+        {
+          "src": "S11",
+          "quote": "Invasive aspergillosis occurs primarily in patients with severe immunodeficiency, and has dramatically increased in recent years."
+        }
+      ]
+    },
+    {
+      "text": "Some Aspergillus strains have developed resistance to the main antifungal drugs, which makes the infection harder to kill and raises the chance of dying from it.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The global emergence of azole-resistant A . fumigatus isolates in clinic and environment, however, notoriously limits the therapeutic options of mould-active antifungals and potentially can be attributed to a mortality rate reaching up to 100 %."
+        }
+      ]
+    }
+  ],
+  "ages": [],
+  "body": [
+    {
+      "text": "Lungs: cough, coughing up blood, and shadows on scans. The lung is the most common site.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cough: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hemoptysis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pulmonary infiltrates: Frequent (79-30%)."
+        },
+        {
+          "src": "S27",
+          "quote": "The lung was most frequently affected."
+        }
+      ],
+      "part": "Lungs (most common)",
+      "name": "Lung infection"
+    },
+    {
+      "text": "Nasal blockage and sinusitis can occur, and Aspergillus flavus is a common cause of allergic rhinosinusitis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sinusitis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nasal congestion: Occasional (29-5%)."
+        },
+        {
+          "src": "S12",
+          "quote": "followed by Aspergillus flavus which is a common cause of allergic rhinosinusitis"
+        }
+      ],
+      "part": "Sinuses and nose",
+      "name": "Sinus infection"
+    },
+    {
+      "text": "Eye inflammation, soreness and blurred vision are occasional findings.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Keratitis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ocular pain: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eye inflammation"
+    },
+    {
+      "text": "Localised skin lesions are an occasional finding, and outbreaks have caused skin and soft-tissue forms in people with intact immune systems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Localized skin lesion: Occasional (29-5%)."
+        },
+        {
+          "src": "S13",
+          "quote": "Outbreaks have usually been associated with construction activities as invasive pulmonary aspergillosis in immunocompromised patients and cutaneous, subcutaneous, and mucosal forms in immunocompetent individuals."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin lesions"
+    },
+    {
+      "text": "Seizures, meningitis, stroke and brain bleeding are very rare findings.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Meningitis: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Stroke: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intracranial hemorrhage: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Spread to the brain"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors combine several clues. A CT scan of the chest can show a ring around a spot (the halo sign), though this is not unique to aspergillosis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Since October 1991, early thoracic computed tomographic (CT) scans were systematically performed in febrile neutropenic patients with pulmonary x-ray infiltrates. This approach allowed us to recognize suggestive CT halo signs in 92% of patients, compared with 13% before this date, and the mean time to IPA diagnosis was reduced dramatically from 7 to 1.9 days."
+        },
+        {
+          "src": "S4",
+          "quote": "Frequently observed radiological features of IPA, such as the halo sign, are not sufficient to define CAPA without mycological evidence."
+        }
+      ]
+    },
+    {
+      "text": "Galactomannan, a test for a piece of the fungal wall, is more useful in lung fluid than in blood for people with SARS-CoV-2.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Detection of galactomannan in bronchoalveolar lavage fluid is highly indicative of IPA, as the antigen is released during active fungal growth."
+        },
+        {
+          "src": "S4",
+          "quote": "Overall, serum galactomannan has decreased value for excluding CAPA."
+        }
+      ]
+    },
+    {
+      "text": "Proven infection needs a biopsy showing the mould growing into tissue, but biopsy is risky in very unwell people, so doctors often settle for probable or possible cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Tissue culture and tissue microscopy showing invasive growth of septate fungal hyphae of primarily sterile specimens represent the diagnostic gold standard in proving infection. However, biopsies are high-risk procedures in this patient population and, therefore, are avoided by many clinicians."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Mucormycosis is another mould infection that can be confused with aspergillosis. Clues that point toward mucormycosis include nose or sinus disease, diabetes, appearing while on voriconazole, and a reverse halo sign on a chest CT, but biopsy is often needed to be sure.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "While epidemiological aspects and some clinical (sinus disease, concomitant diabetes, occurrence under voriconazole therapy) and radiological (reverse halo sign on chest CT-scan) factors may help to suspect mucormycosis, the diagnosis remains difficult and biopsy of the lesion is often required."
+        }
+      ],
+      "name": "Mucormycosis (another mould infection)"
+    },
+    {
+      "text": "Allergic forms of aspergillosis have overlapping features with other conditions, which makes recognition tricky, especially in people with cystic fibrosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Because of the difficulties of recognizing allergic bronchopulmonary aspergillosis (ABPA) in the context of cystic fibrosis (because of overlapping clinical, radiographic, microbiologic, and immunologic features), advances in our understanding of the pathogenesis of allergic aspergillosis, new possibilities in therapy, and the need for agreed-upon definitions, an international consensus conference was convened."
+        }
+      ],
+      "name": "Cystic fibrosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Voriconazole is a type of antifungal medicine called an azole. It is used to treat invasive aspergillosis, a serious fungal infection. In people with this infection, starting treatment with voriconazole gave better results and helped more people survive than starting with amphotericin B, the usual first treatment. It also caused fewer serious side effects.",
+      "evidence": [
+        {
+          "src": "S53",
+          "quote": "1 INDICATIONS AND USAGE Voriconazole is an azole antifungal drug indicated for use in the treatment of: Invasive aspergillosis ( 1.1 )"
+        },
+        {
+          "src": "S18",
+          "quote": "In patients with invasive aspergillosis, initial therapy with voriconazole led to better responses and improved survival and resulted in fewer severe side effects than the standard approach of initial therapy with amphotericin B."
+        }
+      ],
+      "name": "Voriconazole",
+      "use": "Invasive aspergillosis",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Antifungal used for people who cannot take other treatments for invasive aspergillosis. In one study of 83 people, 45% had a good response.",
+      "evidence": [
+        {
+          "src": "S56",
+          "quote": "Treatment of invasive aspergillosis in patients who are refractory to or intolerant of other therapies. ( 1 )"
+        },
+        {
+          "src": "S22",
+          "quote": "A favorable response to caspofungin therapy was observed in 37 (45%) of 83 patients, including 32 (50%) of 64 with pulmonary aspergillosis and 3 (23%) of 13 with disseminated aspergillosis."
+        },
+        {
+          "src": "S56",
+          "quote": "5 WARNINGS AND PRECAUTIONS Hypersensitivity : Anaphylaxis, possible histamine-mediated adverse reactions, including rash, facial swelling, angioedema, pruritus, sensation of warmth or bronchospasm, and cases of Stevens-Johnson syndrome (SJS) and toxic epidermal necrolysis (TEN) have been reported with use of caspofungin. Discontinue caspofungin at the first sign or symptom of a hypersensitivity reaction and administer appropriate treatment. ( 5.1 ) Hepatic Effects : Can cause abnormalities in liver enzymes. Isolated cases of hepatic dysfunction, hepatitis, or hepatic failure have been reported. Monitor patients who develop abnormal liver enzymes for evidence of worsening hepatic function, and evaluate risk/benefit of continuing caspofungin. ( 5.2 )"
+        },
+        {
+          "src": "S56",
+          "quote": "Limitations of Use : Caspofungin acetate for injection has not been studied as initial therapy for invasive aspergillosis."
+        }
+      ],
+      "name": "Caspofungin",
+      "use": "Invasive aspergillosis, when other therapies fail or cannot be taken",
+      "watch": "Can cause allergic reactions and liver enzyme changes; the label notes it has not been studied as initial therapy for invasive aspergillosis.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Antifungal. The current European guidelines recommend against it for invasive aspergillosis because more effective, less toxic drugs work better, and it has a poor safety profile.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Currently, amphotericin B deoxycholate is considered to have no role in the treatment of invasive aspergillosis when more effective and less toxic agents are available. Its limited efficacy and its poor safety profile led to a recommendation against its use."
+        },
+        {
+          "src": "S4",
+          "quote": "Liposomal amphotericin B is the primary alternative option for treatment of IPA in the ICU; however, the drug is nephrotoxic and might result in a further decline of renal function, especially in patients who already have acute kidney injury."
+        }
+      ],
+      "name": "Amphotericin B (deoxycholate)",
+      "use": "Invasive aspergillosis",
+      "watch": "Poor safety profile; a recommendation against its use when better drugs exist.",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Antifungal for people who cannot take amphotericin B, and for allergic bronchopulmonary aspergillosis. In a trial of 28 people with allergic disease, adding itraconazole doubled the chance of improving (46% versus 19%).",
+      "evidence": [
+        {
+          "src": "S54",
+          "quote": "Aspergillosis, pulmonary and extrapulmonary, in patients who are intolerant of or who are refractory to amphotericin B therapy."
+        },
+        {
+          "src": "S24",
+          "quote": "There were responses in 13 of 28 patients in the itraconazole group (46 percent), as compared with 5 of 27 patients in the placebo group (19 percent, P=0.04)."
+        }
+      ],
+      "name": "Itraconazole",
+      "use": "Aspergillosis when amphotericin B cannot be used; allergic bronchopulmonary aspergillosis",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Corticosteroid, the main treatment for allergic bronchopulmonary aspergillosis.",
+      "evidence": [
+        {
+          "src": "S55",
+          "quote": "Studies support the efficacy of systemic corticosteroids for the treatment of these conditions: allergic bronchopulmonary aspergillosis, idiopathic bronchiolitis obliterans with organizing pneumonia."
+        },
+        {
+          "src": "S52",
+          "quote": "Prednisone delayed-release tablets are a corticosteroid indicated as an anti-inflammatory or immunosuppressive agent for certain allergic, dermatologic, gastrointestinal, hematologic, ophthalmologic, nervous system, renal, respiratory, rheumatologic, specific infectious diseases or conditions and organ transplantation ( 1 ) for the treatment of certain endocrine conditions ( 1 ) for palliation of certain neoplastic conditions ( 1 )"
+        },
+        {
+          "src": "S24",
+          "quote": "The main treatment is systemic corticosteroids, but data from uncontrolled studies suggest that itraconazole, an orally administered antifungal agent, may be an effective adjunctive therapy."
+        }
+      ],
+      "name": "Prednisone / prednisolone",
+      "use": "Allergic bronchopulmonary aspergillosis",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Cutting out a simple aspergilloma (a mould ball inside a hole in the lung) is recommended when it can be done safely, ideally with a camera-guided operation. It can also be used with drug treatment for invasive disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Surgical excision of simple aspergilloma is recommended, if technically possible, and preferably via video-assisted thoracic surgery technique."
+        },
+        {
+          "src": "S7",
+          "quote": "In 15 of 16 cases, surgical resection was combined successfully with medical treatment."
+        }
+      ],
+      "name": "Surgery (removing a fungal ball or diseased lung)",
+      "use": "Simple aspergilloma; sometimes alongside drugs for invasive disease",
+      "watch": "It is an operation, so it carries the usual surgical risks, and it is only done when technically possible.",
+      "standing": "In use"
+    },
+    {
+      "text": "Antifungals being tested for invasive aspergillosis, including fosmanogepix and ibrexafungerp, which are in clinical trials.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The inositol acylase inhibitor, fosmanogepix, is in clinical trials for invasive aspergillosis, and the oral triterpenoid beta-glucan inhibitor, ibrexafungerp, is also in clinical trials for invasive aspergillosis and invasive candidiasis."
+        }
+      ],
+      "name": "Fosmanogepix, ibrexafungerp",
+      "use": "Invasive aspergillosis (research)",
+      "watch": "These are still being studied, so their benefits and risks are not yet fully known.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Guidelines recommend isavuconazole, along with voriconazole, as first-line treatment for invasive aspergillosis. In the data reviewed by these guidelines, isavuconazole appeared to be as effective as voriconazole and had a better safety profile.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Aspergillus guidelines now recommend the use of either voriconazole or isavuconazole for first-line treatment of invasive aspergillosis, while first-line combination antifungal therapy is not routinely recommended."
+        },
+        {
+          "src": "S6",
+          "quote": "Isavuconazole appears to be as effective as voriconazole for the treatment of invasive aspergillosis and has a better safety profile."
+        }
+      ],
+      "name": "Isavuconazole",
+      "use": "First-line treatment of invasive aspergillosis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In a randomised trial of people with invasive aspergillosis, posaconazole was not worse than voriconazole for deaths from any cause up to day 42. It was well tolerated, and people taking it had fewer side effects caused by the treatment than those taking voriconazole.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "Posaconazole was non-inferior to voriconazole for all-cause mortality up until day 42 in participants with invasive aspergillosis."
+        },
+        {
+          "src": "S30",
+          "quote": "Posaconazole was well tolerated, and participants had fewer treatment-related adverse events than in the voriconazole group."
+        }
+      ],
+      "name": "Posaconazole",
+      "use": "Primary treatment of invasive aspergillosis",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Orphanet lists inheritance as not applicable.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "Certain types of Aspergillus fungus, especially Aspergillus fumigatus, can cause different allergic reactions in people. They can also cause serious infections that spread through the body and may be fatal. Invasive aspergillosis is a type of infection that mainly affects people whose immune systems are very weak. This condition has become much more common in recent years.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Some Aspergillus species, most commonly Aspergillus fumigatus, may lead to a variety of allergic reactions and life-threatening systemic infections in humans."
+        },
+        {
+          "src": "S11",
+          "quote": "Invasive aspergillosis occurs primarily in patients with severe immunodeficiency, and has dramatically increased in recent years."
+        }
+      ],
+      "q": "Who is at risk in the family?"
+    }
+  ],
+  "living": [],
+  "differ": [
+    {
+      "q": "Should voriconazole or isavuconazole be chosen first for invasive aspergillosis?",
+      "a": {
+        "text": "Guidelines list both as acceptable first-line choices, saying either can be used.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Aspergillus guidelines now recommend the use of either voriconazole or isavuconazole for first-line treatment of invasive aspergillosis, while first-line combination antifungal therapy is not routinely recommended."
+          }
+        ]
+      },
+      "b": {
+        "text": "One review states voriconazole remains the treatment of choice, with isavuconazole and posaconazole as equally effective but less toxic alternatives.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "Voriconazole remains the treatment of choice but isavuconazole and posaconazole have similar efficacy with less toxicity."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "Which type of aspergillosis does my family member have, and how sure are we of that?",
+        "Which tests have been done or are still needed, and what would each one show?",
+        "How soon should treatment start, and what are the options?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "Which antifungal is best for us, and why?",
+        "What side effects should we watch for at home, and when should we call?",
+        "How will we know the treatment is working?"
+      ]
+    },
+    {
+      "when": "Looking ahead",
+      "qs": [
+        "How long will treatment last, and what happens after it ends?",
+        "What warning signs mean we should go back straight away?",
+        "Who should we contact if the mould turns out to be resistant to the drugs?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "How long to treat invasive aspergillosis is not settled; one panel suggests 6 to 12 weeks, but says the optimal length is unknown, and that scans may not be a reliable guide.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The optimal duration of therapy is unknown and radiological lung imaging might not be a helpful gauge, but the expert panel suggest 6–12 weeks as a treatment course."
+        }
+      ]
+    },
+    {
+      "text": "Whether treating aspergillosis in SARS-CoV-2 actually saves lives is not yet proven, because there are still too few confirmed cases to compare treatments properly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although there are still too few cases of documented CAPA to compare the effectiveness of antifungal treatments, there are also no data to suggest that treatment would be different than that for patients without COVID-19."
+        },
+        {
+          "src": "S10",
+          "quote": "While it is currently unknown whether antifungal treatment of COVID-19 associated IPA translates into a survival benefit, diagnosis should in most cases trigger early antifungal treatment."
+        }
+      ]
+    },
+    {
+      "text": "Why some people get aspergillosis after SARS-CoV-2 is not fully understood; it is unclear whether the virus itself is the main risk, or whether things like steroid treatment add to the risk.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, it is unclear whether severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection itself is the main risk factor for CAPA, or whether additional risk factors, such as corticosteroid therapy, further increase the risk for disease progression."
+        }
+      ]
+    }
+  ]
+}

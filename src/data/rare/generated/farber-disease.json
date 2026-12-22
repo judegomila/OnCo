@@ -1,0 +1,743 @@
+{
+  "orpha": "333",
+  "slug": "farber-disease",
+  "name": "Farber disease",
+  "synonyms": [
+    "Acid ceramidase deficiency",
+    "Farber lipogranulomatosis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:333",
+      "url": "https://www.orpha.net/en/disease/detail/333",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Yu 2018: Acid ceramidase deficiency: Farber disease and SMA-PME",
+      "url": "https://doi.org/10.1186/s13023-018-0845-z",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Kleynerman 2023: Acid Ceramidase Deficiency: Bridging Gaps between Clinical Presentation, Mouse Models, and Future Therapeutic Interventions",
+      "url": "https://doi.org/10.3390/biom13020274",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Zielonka 2018: A cross-sectional quantitative analysis of the natural history of Farber disease: an ultra-orphan condition with rheumatologic and neurological cardinal disease features",
+      "url": "https://doi.org/10.1038/gim.2017.133",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Farber disease is an inherited disorder in which a reduced enzyme lets a fatty substance called ceramide build up in the body. It often causes painful, swollen joints, lumps under the skin, and a hoarse voice.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Typical textbook manifestations of classical FD include the formation of subcutaneous nodules, accumulation of joint contractures, and development of a hoarse voice."
+      },
+      {
+        "src": "S2",
+        "quote": "It is caused by mutations in ASAH1 , which lead to decreased ACDase activity and in turn, to ceramide accumulation and various pathological manifestations"
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Farber disease is an ultra-rare, autosomal recessive lysosomal storage disorder caused by mutations in the ASAH1 gene. The gene makes an enzyme called acid ceramidase. When the enzyme does not work, ceramide builds up in many tissues.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Farber disease (FD; OMIM #228000), also known as Farber’s lipogranulomatosis, is an ultra-rare lysosomal storage disorder (LSD). It is caused by mutations in ASAH1 , which lead to decreased ACDase activity and in turn, to ceramide accumulation and various pathological manifestations"
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "Acid ceramidase (ACDase) deficiency is a spectrum of disorders that includes a rare lysosomal storage disorder called Farber disease (FD) and a rare epileptic disorder called spinal muscular atrophy with progressive myoclonic epilepsy (SMA-PME). Both disorders are caused by mutations in the ASAH1 gene that encodes the lysosomal hydrolase that breaks down the bioactive lipid ceramide."
+        }
+      ]
+    },
+    {
+      "text": "The classic form usually starts in infancy and is marked by three main signs: lumps under the skin, painful and swollen joints, and a hoarse voice or cry. Some people have a milder form that is not recognised until later in life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The classical triad of symptoms that manifest in FD is the formation of subcutaneous nodules, painful and swollen joints, and the development of a hoarse voice and aphonia."
+        },
+        {
+          "src": "S2",
+          "quote": "Patients may develop severe pathologies leading to death in infancy or may develop attenuated forms of the disorder wherein they are often misdiagnosed or not diagnosed until adulthood."
+        },
+        {
+          "src": "S2",
+          "quote": "Traditionally, Type 1 FD patients exhibit symptoms during infancy and typically do not live past the age of 2–3 years."
+        }
+      ]
+    },
+    {
+      "text": "A related condition caused by the same gene is spinal muscular atrophy with progressive myoclonic epilepsy (SMA-PME). It causes muscle weakness and jerking seizures, but usually not the lumps and joint problems of Farber disease. The two conditions are now seen as part of one spectrum of acid ceramidase deficiency.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A new variant of ACDase deficiency has emerged that shares no classical signs and symptoms of FD. These patients have a separate disease called spinal muscular atrophy with progressive myoclonic epilepsy (SMA-PME) (OMIM #159950)."
+        },
+        {
+          "src": "S3",
+          "quote": "Recently, we have characterized FD and SMA-PME as a spectrum of disorders rather than distinct subgroups."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure. Treatment is aimed at controlling symptoms, such as anti-inflammatory medicines, physical therapy, and sometimes surgery. Stem cell transplant can help some people, especially those without brain involvement, but it does not fix nerve problems. New treatments, including enzyme replacement and gene therapy, are being studied.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Currently, there is no known cure for FD or for SMA-PME. The main treatment is symptom management. In rare cases, treatment may include surgery or hematopoietic stem cell transplantation."
+        },
+        {
+          "src": "S2",
+          "quote": "Anti-inflammatory medications and physical therapy can help address pain and mobility issues."
+        },
+        {
+          "src": "S2",
+          "quote": "HSCT is another therapeutic option and has been demonstrated to substantially improve mobility and pain in a number of FD patients lacking CNS involvement."
+        },
+        {
+          "src": "S2",
+          "quote": "However, in both cases, HSCT did not reverse the neurological phenotypes, and the patients deteriorated over time."
+        },
+        {
+          "src": "S2",
+          "quote": "Ongoing work is being conducted to evaluate the use of recombinant human ACDase (rhACDase) for the treatment of FD."
+        },
+        {
+          "src": "S2",
+          "quote": "Finally, gene therapy strategies for the treatment of ACDase deficiency are actively being pursued."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be delayed because the disease can look like other conditions, especially juvenile idiopathic arthritis. It is confirmed by biochemical assays and exome sequencing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In fact, one cohort study demonstrated that as many as 71% of FD with mild to intermediate variants of FD were initially misdiagnosed as JIA."
+        },
+        {
+          "src": "S2",
+          "quote": "Exome sequencing is now commonly performed and, in conjunction with biochemical assays, provides a conclusive diagnosis of ACDase deficiency."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Fewer than 1 in 1,000,000 people are thought to have this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Fewer than 1 in 1,000,000"
+    },
+    {
+      "text": "The classic signs are lumps under the skin, painful and swollen joints, and a hoarse voice.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The classical triad of symptoms that manifest in FD is the formation of subcutaneous nodules, painful and swollen joints, and the development of a hoarse voice and aphonia."
+        }
+      ],
+      "value": "Three main signs"
+    },
+    {
+      "text": "It is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "In a study of 96 published cases, the median age at diagnosis was 17 months, with a median delay of 13.75 months after symptoms began.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We quantitatively analyzed published cases with Farber disease (N = 96)."
+        },
+        {
+          "src": "S5",
+          "quote": "The median age at disease onset was 3 months, and the median age at diagnosis was 17 months. The median diagnostic delay was 13.75 months."
+        }
+      ],
+      "value": "17 months"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Severe breathing trouble can happen when lumps form in the airway. This can be extreme and may need a tracheostomy as a lifesaving procedure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Laryngeal and upper airway nodule formation causes extreme respiratory distress, often requiring tracheostomy as a lifesaving procedure."
+        }
+      ],
+      "sign": "Trouble breathing, noisy breathing, or a very weak cry that gets worse"
+    },
+    {
+      "text": "In the severe neonatal form, the liver can fail. Liver failure, jaundice and fluid in the belly are part of this serious picture.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Infants have presented with cholestatic jaundice, ascites, liver fibrosis, and elevated liver enzymes."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatic failure: Very rare (<4-1%)."
+        }
+      ],
+      "sign": "Yellow skin or eyes, a swollen belly, or a very ill baby"
+    }
+  ],
+  "how": [
+    {
+      "text": "It is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The faulty gene means the body makes less acid ceramidase, an enzyme that works inside cells.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is caused by mutations in ASAH1 , which lead to decreased ACDase activity and in turn, to ceramide accumulation and various pathological manifestations"
+        },
+        {
+          "src": "S2",
+          "quote": "Both disorders are caused by mutations in the ASAH1 gene that encodes the lysosomal hydrolase that breaks down the bioactive lipid ceramide."
+        }
+      ]
+    },
+    {
+      "text": "Without the enzyme, a fatty substance called ceramide builds up in tissues such as the joints, skin, voice box, lungs, liver and brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is caused by mutations in ASAH1 , which lead to decreased ACDase activity and in turn, to ceramide accumulation and various pathological manifestations"
+        },
+        {
+          "src": "S2",
+          "quote": "The classical triad of symptoms that manifest in FD is the formation of subcutaneous nodules, painful and swollen joints, and the development of a hoarse voice and aphonia."
+        },
+        {
+          "src": "S2",
+          "quote": "Pulmonary complications are one of the more common occurrences in both classic and attenuated variants of FD."
+        },
+        {
+          "src": "S2",
+          "quote": "A palpable liver and hepatomegaly are commonly reported in patients with the classic variant of FD."
+        },
+        {
+          "src": "S2",
+          "quote": "Neurological manifestations are usually only seen in patients with Type 5 or classical FD"
+        }
+      ]
+    },
+    {
+      "text": "The build-up causes lumps, and can lead to signs such as joint pain, hoarse voice and breathing problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The classical triad of symptoms that manifest in FD is the formation of subcutaneous nodules, painful and swollen joints, and the development of a hoarse voice and aphonia."
+        },
+        {
+          "src": "S2",
+          "quote": "The formation of the nodules in the upper airway may also expand to the epiglottis and cause swelling, which results in feeding and respiratory difficulties."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In one reported case, the condition was seen in a stillborn baby with fluid around the body.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "One report is of a 29-week-old stillborn fetus with mild internal hydrops, a well-preserved spleen, and the presence of foamy cells."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Before birth"
+    },
+    {
+      "text": "The classic form usually starts in the first months of life, with a weak or hoarse cry, feeding problems, and lumps and joint swelling appearing.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The median age at disease onset was 3 months, and the median age at diagnosis was 17 months."
+        },
+        {
+          "src": "S2",
+          "quote": "Infants are often reported to have a weak cry, which progresses to dysphonia and eventually an inability to speak."
+        },
+        {
+          "src": "S2",
+          "quote": "The formation of the nodules in the upper airway may also expand to the epiglottis and cause swelling, which results in feeding and respiratory difficulties."
+        },
+        {
+          "src": "S2",
+          "quote": "The classical triad of symptoms that manifest in FD is the formation of subcutaneous nodules, painful and swollen joints, and the development of a hoarse voice and aphonia."
+        }
+      ],
+      "age": "Newborn and early infancy",
+      "title": "Newborn and early infancy"
+    },
+    {
+      "text": "In the milder forms, symptoms may be missed and the person may be thought to have a joint disease like juvenile idiopathic arthritis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In fact, one cohort study demonstrated that as many as 71% of FD with mild to intermediate variants of FD were initially misdiagnosed as JIA."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Some people with the mildest forms are not diagnosed until they are adults, and may have shortened fingers and toes and loose skin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These patients had longer than average lifespans and were not formally diagnosed with FD until well into adulthood, which indicates that such milder cases may be underrepresented."
+        },
+        {
+          "src": "S2",
+          "quote": "The patients all had shortened fingers and toes, as well as redundant skin."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Joints can become swollen, painful and stiff, and may not straighten. Bones near the joints can be damaged, and fingers and toes can become short.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Joint contractures can manifest in a number of locations, ranging from the interphalangeal, metacarpal, wrist, elbow, knee, ankle, and facet joints of the spine."
+        },
+        {
+          "src": "S2",
+          "quote": "The classical triad of symptoms that manifest in FD is the formation of subcutaneous nodules, painful and swollen joints, and the development of a hoarse voice and aphonia."
+        },
+        {
+          "src": "S2",
+          "quote": "When joint involvement is present in FD patients, there may also be juxta-articular bone erosion and demineralization."
+        },
+        {
+          "src": "S3",
+          "quote": "Progressively shortening fingers and toes have been described in several cases."
+        }
+      ],
+      "part": "Joints and bones",
+      "name": "Joints and bones"
+    },
+    {
+      "text": "Lumps can form under the skin, often over joints and pressure points. They can grow and become more numerous.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nodules typically appear on joints and over pressure points. With time, the nodules may thicken and increase in size and number, causing significant swelling."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Lumps in the voice box can cause a hoarse voice, a weak cry, and trouble breathing or feeding.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The development of a hoarse voice also occurs as a result of nodule formation in the larynx. Infants are often reported to have a weak cry, which progresses to dysphonia and eventually an inability to speak."
+        },
+        {
+          "src": "S2",
+          "quote": "The formation of the nodules in the upper airway may also expand to the epiglottis and cause swelling, which results in feeding and respiratory difficulties."
+        }
+      ],
+      "part": "Voice and airway",
+      "name": "Voice and airway"
+    },
+    {
+      "text": "The lungs can be affected, with inflammation, which can cause breathing problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pulmonary complications are one of the more common occurrences in both classic and attenuated variants of FD."
+        },
+        {
+          "src": "S2",
+          "quote": "Bronchial alveolar lavage and post-mortem analyses of patients have revealed significant inflammation with large lipid-laden macrophages and cellular infiltration throughout the bronchioles and alveoli."
+        },
+        {
+          "src": "S2",
+          "quote": "Clinical signs may include sternal retraction, expiratory stridor, aphonia, and labored breathing."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "The liver can become enlarged, and in severe cases there can be liver damage, jaundice and fluid in the belly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Infants have presented with cholestatic jaundice, ascites, liver fibrosis, and elevated liver enzymes."
+        },
+        {
+          "src": "S2",
+          "quote": "A palpable liver and hepatomegaly are commonly reported in patients with the classic variant of FD."
+        }
+      ],
+      "part": "Liver and spleen",
+      "name": "Liver and spleen"
+    },
+    {
+      "text": "The brain and nerves can be affected, causing developmental delay, intellectual disability, seizures, weak muscles and the need for a wheelchair.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A number of case reports have documented the occurrence of seizures and developmental delay leading to intellectual disability."
+        },
+        {
+          "src": "S2",
+          "quote": "Due to the pathology in the anterior horn cells and peripheral neuropathy, patients may also present with hypotonia, muscle weakness, and atrophy, leading to them requiring wheelchairs."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "The eyes can show a cherry red spot, clouding of the clear front part, and problems with the back of the eye.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A variety of ophthalmic findings have been documented in the literature; the most common sign is a cherry red spot."
+        },
+        {
+          "src": "S2",
+          "quote": "Additional ocular manifestations include retinal opacification, corneal opacities, and macular degeneration."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors often suspect the disease from the three main signs: lumps under the skin, joint pain and swelling, and a hoarse voice. In milder cases, one or more of these may be missing, which makes it harder to spot.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Consideration of FD is typically based on the manifestation of the cardinal triad symptoms: 1) subcutaneous nodules, 2) joint pain, and 3) voice hoarseness."
+        },
+        {
+          "src": "S2",
+          "quote": "Diagnosis of the mild and attenuated variants of FD is more troublesome since one or more of the featured symptoms may be absent or missed at the time of diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis is confirmed by measuring the enzyme acid ceramidase in cells from the body, usually skin cells, and by genetic testing of the ASAH1 gene. Enzyme activity is usually very low in Farber disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common biochemical method in use for a definitive diagnosis of FD is an enzyme activity assay using cultured patient fibroblasts. Enzyme activity in FD cells is typically < 10% of normal controls"
+        },
+        {
+          "src": "S2",
+          "quote": "Exome sequencing is now commonly performed and, in conjunction with biochemical assays, provides a conclusive diagnosis of ACDase deficiency."
+        }
+      ]
+    },
+    {
+      "text": "A biopsy of a lump can show characteristic cells and structures. C26:0 ceramide from dried blood spots and MCP-1 are potential biomarkers that may help in the future.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Morphologic characterization is often achieved through analyses of subcutaneous nodules or other biopsied tissue. Common features reported include the presence of granulomas and large lipid-laden macrophages."
+        },
+        {
+          "src": "S2",
+          "quote": "Another potential biomarker for the diagnosis of FD is C26:0 ceramide, which was identified by lipid MS quantification of ceramides from lipids extracted from dried blood spots."
+        },
+        {
+          "src": "S2",
+          "quote": "Recent studies from our laboratories identified monocyte chemoattractant protein 1 (MCP-1) as a potential biomarker."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Farber disease can be mistaken for juvenile idiopathic arthritis, and one study found that up to 71% of mild to intermediate Farber disease was first thought to be this condition. The lumps under the skin and the hoarse voice are clues that point away from it.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In fact, one cohort study demonstrated that as many as 71% of FD with mild to intermediate variants of FD were initially misdiagnosed as JIA."
+        },
+        {
+          "src": "S2",
+          "quote": "Consideration of FD is typically based on the manifestation of the cardinal triad symptoms: 1) subcutaneous nodules, 2) joint pain, and 3) voice hoarseness."
+        }
+      ],
+      "name": "Juvenile idiopathic arthritis"
+    },
+    {
+      "text": "These can also cause joint and lump problems and are in the list of conditions to think about.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In addition to JIA, the differential diagnosis includes rheumatoid arthritis, juvenile hyaline fibromatosis, and multi-centric histiocytosis, due to the similarity in joint and subcutaneous manifestations."
+        }
+      ],
+      "name": "Rheumatoid arthritis, juvenile hyaline fibromatosis, and multi-centric histiocytosis"
+    },
+    {
+      "text": "In the severe form, liver problems can look like neonatal hepatitis. One baby was treated for it and had a liver transplant before Farber disease was found.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In a unique case, a 6-month-old infant showed significant liver failure and was misdiagnosed with neonatal hepatitis; he/she underwent liver transplantation, which subsequently normalized the liver function."
+        },
+        {
+          "src": "S2",
+          "quote": "FD was properly diagnosed in that instance after the appearance of nodules and histiocytic infiltrates."
+        }
+      ],
+      "name": "Neonatal hepatitis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Anti-inflammatory medicines are used to help with pain. Physical therapy helps address mobility issues.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Anti-inflammatory medications and physical therapy can help address pain and mobility issues."
+        }
+      ],
+      "name": "Anti-inflammatory medicines, and physical therapy",
+      "use": "To control pain and mobility issues",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery can be used to remove lumps, for example in the hands or mouth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surgical intervention may occasionally be applied for the removal of nodules in the hands and oral cavity."
+        }
+      ],
+      "name": "Surgery to remove lumps",
+      "use": "To remove lumps",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Stem cell transplant can help some people with Farber disease, especially those without brain involvement. In a long-term study of 10 people, 8 were still alive after a mean of 10.4 years, and their joint inflammation had settled, but nerve problems stayed or got worse.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A recent article has provided long-term follow-up data on 10 FD patients who underwent HSCT within the last 15 years. Eight of the 10 transplanted FD patients in that study are still alive with a mean survival time to date of 10.4 years."
+        },
+        {
+          "src": "S2",
+          "quote": "Inflammatory joint disease was resolved in all the surviving patients, respiratory findings were variable, and the neurological deficits persisted (and even progressed in some of the patients)."
+        },
+        {
+          "src": "S2",
+          "quote": "HSCT is another therapeutic option and has been demonstrated to substantially improve mobility and pain in a number of FD patients lacking CNS involvement."
+        }
+      ],
+      "name": "Stem cell transplant",
+      "use": "For Farber disease, especially without brain involvement",
+      "watch": "It does not fix nerve problems, which can stay or get worse",
+      "standing": "In use"
+    },
+    {
+      "text": "For SMA-PME, anti-epileptic medicines are used to try to control the seizures, with mixed results. Some people also need help with breathing and feeding.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For SMA-PME, most patients are prescribed anti-epileptic drugs to assist with seizure control, with mixed efficacy."
+        },
+        {
+          "src": "S2",
+          "quote": "Since respiratory complications are progressive, some patients may also require mechanical ventilation and gastric feeding."
+        }
+      ],
+      "name": "Anti-epileptic medicines",
+      "use": "To control seizures in SMA-PME",
+      "watch": "They work with mixed results",
+      "standing": "In use"
+    },
+    {
+      "text": "Enzyme replacement therapy with a lab-made version of the missing enzyme is being studied. In a mouse model it reduced the build-up of ceramide and the inflammation, but it is not clear how well it reaches the brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ongoing work is being conducted to evaluate the use of recombinant human ACDase (rhACDase) for the treatment of FD."
+        },
+        {
+          "src": "S2",
+          "quote": "A recent proof-of-concept study using the CHO-derived rhACDase as treatment in the P361R FD mouse model has shown promise. Treatment with the recombinant enzyme resulted in decreased ceramide accumulation, less macrophage infiltration, lower MCP-1 expression, and a normalized spleen weight in FD mice."
+        },
+        {
+          "src": "S3",
+          "quote": "ERT does not yet have the full capacity to penetrate the blood–brain barrier."
+        }
+      ],
+      "name": "Enzyme replacement therapy",
+      "use": "To replace the missing enzyme and reduce the build-up of ceramide",
+      "watch": "It is not clear how well it reaches the brain",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Farber disease is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "What is the chance for another child?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Weak muscles and loss of movement can limit movement, and some people need a wheelchair or other help to get around.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Due to the pathology in the anterior horn cells and peripheral neuropathy, patients may also present with hypotonia, muscle weakness, and atrophy, leading to them requiring wheelchairs."
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "Lumps in the airway can make feeding and breathing difficult, and in severe cases a tube for breathing may be needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The formation of the nodules in the upper airway may also expand to the epiglottis and cause swelling, which results in feeding and respiratory difficulties."
+        },
+        {
+          "src": "S2",
+          "quote": "If the nodule formation is extreme, tracheostomy may be required."
+        }
+      ],
+      "title": "Feeding and breathing"
+    },
+    {
+      "text": "Some children have developmental delay or learning difficulties.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%). Global developmental delay: Frequent (79-30%)."
+        }
+      ],
+      "title": "Learning and behaviour"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What tests confirm the diagnosis, and have they all been done?",
+        "Could this be a milder form, and what does that mean for my child?",
+        "Should we have genetic testing for the whole family?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What can we do at home to ease the pain and keep the joints moving?",
+        "Is stem cell transplant an option for my child, and what are the risks?",
+        "Are there any new treatments being studied that we could join?"
+      ]
+    },
+    {
+      "when": "About day to day life",
+      "qs": [
+        "What signs should make us go to hospital quickly?",
+        "How can we help with feeding and breathing at home?",
+        "What support is available for school and for the family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact number of people with the condition is not known.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "FD is an ultra-rare disease where the prevalence and incidence are not accurately known."
+        }
+      ]
+    },
+    {
+      "text": "It is not fully understood why the same gene change can cause very different symptoms in different people.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is currently no definitive genotype-to-phenotype relationship in the noted mutations"
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether new treatments such as enzyme replacement will work in people, or how well they will reach the brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Translating the treatment to humans and determining the proper dosage remain key challenges."
+        },
+        {
+          "src": "S3",
+          "quote": "ERT does not yet have the full capacity to penetrate the blood–brain barrier."
+        }
+      ]
+    }
+  ]
+}

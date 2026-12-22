@@ -1,0 +1,478 @@
+{
+  "orpha": "97560",
+  "slug": "primary-membranous-glomerulonephritis",
+  "name": "Primary membranous glomerulonephritis",
+  "synonyms": [
+    "Idiopathic membranous glomerulonephritis",
+    "Primary membranous nephropathy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:97560",
+      "url": "https://www.orpha.net/en/disease/detail/97560",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Teisseyre 2022: Advances in the Management of Primary Membranous Nephropathy and Rituximab-Refractory Membranous Nephropathy",
+      "url": "https://doi.org/10.3389/fimmu.2022.859419",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Stangou 2019: Histological grading in primary membranous nephropathy is essential for clinical management and predicts outcome of patients",
+      "url": "https://doi.org/10.1111/his.13955",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "So 2021: B Cells in Primary Membranous Nephropathy: Escape from Immune Tolerance and Implications for Patient Management",
+      "url": "https://doi.org/10.3390/ijms222413560",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Obrisca 2015: Antiphospholipase A2 Receptor Autoantibodies: A Step Forward in the Management of Primary Membranous Nephropathy",
+      "url": "https://doi.org/10.1155/2015/249740",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Couser 2017: Primary Membranous Nephropathy",
+      "url": "https://doi.org/10.2215/cjn.11761116",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "von 2021: Immunosuppressive treatment for primary membranous nephropathy in adults with nephrotic syndrome",
+      "url": "https://doi.org/10.1002/14651858.cd004293.pub4",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Fernández-Juárez 2021: The STARMEN trial indicates that alternating treatment with corticosteroids and cyclophosphamide is superior to sequential treatment with tacrolimus and rituximab in primary membranous nephropathy",
+      "url": "https://doi.org/10.1016/j.kint.2020.10.014",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Al-Rabadi 2016: Pregnancy in a Patient With Primary Membranous Nephropathy and Circulating Anti-PLA2R Antibodies: A Case Report",
+      "url": "https://doi.org/10.1053/j.ajkd.2015.10.031",
+      "kind": "study"
+    },
+    "S33": {
+      "label": "FDA label: Gazyva",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=df12ceb2-5b4b-4ab5-a317-2a36bf2a3cda",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Primary membranous glomerulonephritis is an autoimmune disease that attacks the filters in the kidneys. It begins in adulthood and causes the kidneys to leak protein into the urine.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Primary membranous nephropathy (pMN) is an auto-immune disease characterized by auto-antibodies targeting podocyte antigens resulting in activation of complement and damage to the glomerular basement membrane."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adult."
+      },
+      {
+        "src": "S2",
+        "quote": "The formation of subepithelial immune deposits and complement activation are responsible for the functional impairment of the podocyte, leading to the onset of the nephrotic syndrome."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "This condition is caused by the immune system producing antibodies that attach to proteins on the surface of podocytes, the specialist cells in the kidney's filtering units. This triggers a chain reaction that damages the filter, allowing protein to pass into the urine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Primary membranous nephropathy (pMN) is an auto-immune disease characterized by auto-antibodies targeting podocyte antigens resulting in activation of complement and damage to the glomerular basement membrane."
+        },
+        {
+          "src": "S2",
+          "quote": "The formation of subepithelial immune deposits and complement activation are responsible for the functional impairment of the podocyte, leading to the onset of the nephrotic syndrome."
+        }
+      ]
+    },
+    {
+      "text": "Primary membranous nephropathy (pMN) is the main cause of nephrotic syndrome in adults who do not have diabetes. The disease can follow an unpredictable path, from spontaneous remission to persistent proteinuria or end-stage renal disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "pMN is the most common cause of nephrotic syndrome in adults without diabetes."
+        },
+        {
+          "src": "S2",
+          "quote": "The course of the disease is highly variable, ranging from spontaneous remission to persistent proteinuria or end-stage renal disease."
+        }
+      ]
+    },
+    {
+      "text": "Modern treatment uses blood tests to check for specific antibodies, such as anti-PLA2R1, which tells doctors how active the disease is. This helps tailor treatment and avoid unnecessary medication.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The identification of prognostic markers has radically changed the vision of pMN and allowed KDIGO guidelines to evolve in 2021 towards a more personalized management based on the assessment of the risk of progressive loss of kidney function."
+        },
+        {
+          "src": "S2",
+          "quote": "Low baseline and decreasing anti-PLA2R1 antibody titers during follow-up strongly predict spontaneous remission, thus favoring supportive therapy alone."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common cause of nephrotic syndrome in adults without diabetes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "pMN is the most common cause of nephrotic syndrome in adults without diabetes."
+        }
+      ],
+      "value": "Nephrotic syndrome in adults without diabetes"
+    },
+    {
+      "text": "Blood test result",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Anti-phospholipase A2 receptor antibody positivity: Frequent (79-30%)."
+        }
+      ],
+      "value": "79-30%"
+    },
+    {
+      "text": "Annual new cases",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per million"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The immune system loses its tolerance to a protein on the kidney's filter cells.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "MN is a kidney-specific autoimmune disease, arising from a loss of normal immune tolerance to podocyte antigens, with formation of disease-causing antibodies that result in a pathognomonic pattern of injury in glomeruli."
+        }
+      ]
+    },
+    {
+      "text": "These antibodies stick to the surface of the podocytes in the kidney.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "IgG4 will bind to the conformational epitope of PLA2R1 located on the podocyte surface, forming the characteristic subepithelial immune complexes."
+        }
+      ]
+    },
+    {
+      "text": "This causes the complement system to activate, which disrupts the functional integrity of the glomerular filtration barrier.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The formation of immune complexes and their accumulation in electron-dense deposits disrupt the functional integrity of the glomerular filtration barrier by a complement-dependent process."
+        }
+      ]
+    },
+    {
+      "text": "The damaged filter lets large amounts of protein leak into the urine.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "All these changes alter the glomerular filtration barrier and result in heavy proteinuria, the main clinical manifestation of MN."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Usually starts in adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adult",
+      "title": "Onset"
+    },
+    {
+      "text": "Older adults over 50 are more commonly affected.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Adults over the age of 50 are more commonly affected."
+        }
+      ],
+      "age": "Over 50",
+      "title": "Higher risk"
+    }
+  ],
+  "body": [
+    {
+      "text": "The filter is damaged, causing protein to leak into the urine.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "All these changes alter the glomerular filtration barrier and result in heavy proteinuria, the main clinical manifestation of MN."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Protein leakage"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Check antibody levels three months after starting treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The KDIGO 2021 guidelines recommend monitoring of anti-PLA2R1 antibody titers with a first assessment three months after the start of therapy."
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Anti-PLA2R1 antibody titers",
+      "who": "Patients on treatment",
+      "start": "At start of therapy",
+      "repeat": "Three months after start of therapy"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors usually diagnose this disease by taking a small piece of kidney tissue to look at under a microscope. However, if someone has nephrotic syndrome, a type of kidney problem where the body loses too much protein, and a blood test shows they have anti-PLA2R1 antibodies, then a kidney biopsy may not be needed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis of primary membranous nephropathy (PMN) is mainly based on immunofluorescence/immunohistochemistry findings."
+        },
+        {
+          "src": "S2",
+          "quote": "According to the KDIGO 2021 guidelines, a kidney biopsy is not required to confirm the diagnosis of pMN in patients with nephrotic syndrome and a positive anti-PLA2R1 antibody test."
+        }
+      ]
+    },
+    {
+      "text": "A positive anti-PLA2R1 antibody test can sometimes avoid the need for a biopsy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "According to the KDIGO 2021 guidelines, a kidney biopsy is not required to confirm the diagnosis of pMN in patients with nephrotic syndrome and a positive anti-PLA2R1 antibody test."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Membranous nephropathy can be caused by other conditions such as cancer, infections, autoimmune diseases, or drugs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Common secondary causes of MN include malignancy, infections (such as hepatitis B and C), other systemic autoimmune diseases (such as systemic lupus erythematosus and sarcoidosis), and drugs; the label of “primary MN” was reserved for idiopathic cases for which extensive workup has not revealed an underlying cause."
+        }
+      ],
+      "name": "Secondary MN"
+    },
+    {
+      "text": "About 20% of cases are linked to other systemic diseases or exposures, known as secondary MN.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "About 80% of cases are renal limited (primary MN, PMN) and 20% are associated with other systemic diseases or exposures (secondary MN)."
+        }
+      ],
+      "name": "Secondary MN"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Obinutuzumab (Gazyva) is an antibody that has been approved to induce remission of proteinuria in adults with primary membranous nephropathy at risk of disease progression.",
+      "evidence": [
+        {
+          "src": "S33",
+          "quote": "GAZYVA is indicated for the treatment of adult patients with primary membranous nephropathy at risk of disease progression, to induce remission of proteinuria."
+        },
+        {
+          "src": "S33",
+          "quote": "Primary Membranous Nephropathy : infusion-related reactions and upper respiratory tract infection."
+        }
+      ],
+      "name": "Obinutuzumab (Gazyva)",
+      "use": "To induce remission of proteinuria in adults at risk of disease progression.",
+      "watch": "Can cause infusion-related reactions and upper respiratory tract infection.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Rituximab is a first-line treatment that has been shown to achieve remission in 60-80% of patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Rituximab is now a first line immunosuppressive therapy for patients with pMN with proven safety and efficacy achieving remission in 60-80% of patients."
+        },
+        {
+          "src": "S2",
+          "quote": "However, 20 to 40% of patients do not respond to the first course of rituximab"
+        }
+      ],
+      "name": "Rituximab",
+      "use": "First-line treatment to reduce protein in the urine.",
+      "watch": "Some patients do not respond to the first course.",
+      "standing": "In use"
+    },
+    {
+      "text": "Supportive care is given to all patients from the time of diagnosis to minimize protein excretion.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "All patients with PMN should be treated with supportive care from the time of diagnosis to minimize protein excretion."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "For everyone, to reduce protein loss.",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Corticosteroids are used in combination with other immunosuppressive drugs, such as cyclophosphamide, to treat primary membranous nephropathy. They are part of regimens that have shown short- and long-term benefits.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "An alkylating agent (cyclophosphamide or chlorambucil) combined with a corticosteroid regimen had short- and long-term benefits, but this was associated with a higher rate of adverse events."
+        },
+        {
+          "src": "S19",
+          "quote": "A cyclical corticosteroid-cyclophosphamide regimen is recommended for patients with primary membranous nephropathy at high risk of progression."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Combined with an alkylating agent such as cyclophosphamide in primary membranous nephropathy",
+      "watch": "Part of regimens associated with a higher rate of adverse events",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Genetic factors may play a role, as genetic variants within the coding region of the PLA2R gene are strongly associated with the development of MN.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Genetic variants within the coding region of the PLA2R gene on chromosome 2 strongly associated with the development of MN were identified by genome-wide analyses."
+        }
+      ],
+      "q": "Is this inherited?"
+    },
+    {
+      "text": "Environmental factors are also thought to be involved.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The intervention of environmental factors, not yet identified, could induce structural changes of PLA2R or expression of its hidden epitopes, making it antigenic."
+        }
+      ],
+      "q": "Could lifestyle affect it?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy outcomes are not well understood, but a successful case of pregnancy in a woman with active membranous nephropathy has been reported.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "There is little information about pregnancy outcomes in patients with active membranous nephropathy (MN), especially those with circulating autoantibodies to M-type phospholipase A₂receptor (PLA₂R), the major autoantigen in primary MN."
+        },
+        {
+          "src": "S22",
+          "quote": "We present what we believe to be the first known case of successful pregnancy in a 39-year-old woman with PLA₂R-associated MN."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "A low-sodium diet and managing blood pressure are important.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It should include a renin-angiotensin-aldosterone system inhibitor (angiotensin-converting enzyme inhibitor or angiotensin II receptor blocker), a diuretic as well as a low-sodium diet (< 2 g/d)."
+        },
+        {
+          "src": "S2",
+          "quote": "The control of extracellular overload and arterial blood pressure are major components of the management of the nephrotic syndrome; systolic blood pressure should be < 120 mmHg."
+        }
+      ],
+      "title": "Daily habits"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Which treatment works best?",
+      "a": {
+        "text": "Rituximab is a first-line treatment that has remarkable efficacy and limited side effects compared to cyclophosphamide or cyclosporine.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "All these studies show remarkable efficacy of rituximab with limited side effects compared to cyclophosphamide or cyclosporine. This supports the use of rituximab as a first-line treatment for pMN."
+          }
+        ]
+      },
+      "b": {
+        "text": "Traditional steroids and cyclophosphamide induced remission in a significantly greater number of patients than tacrolimus-rituximab in the STARMEN trial.",
+        "evidence": [
+          {
+            "src": "S19",
+            "quote": "Thus, treatment with corticosteroid-cyclophosphamide induced remission in a significantly greater number of patients with primary membranous nephropathy than tacrolimus-rituximab."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Before starting treatment",
+      "qs": [
+        "What is my specific risk of the disease getting worse?",
+        "Do I need a kidney biopsy to find out the exact type?",
+        "How often will I need to have my blood checked for antibodies?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What side effects should I watch out for?",
+        "How will we know if the treatment is working?",
+        "Should I change my diet or exercise routine?"
+      ]
+    },
+    {
+      "when": "Long-term planning",
+      "qs": [
+        "What happens if the first treatment doesn't work?",
+        "Are there any restrictions on my work or social life?",
+        "Who should I call if my swelling gets worse?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We don't know exactly what triggers the immune system to attack the kidney.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, it is still unknown what sets up the immunogenicity of this antigen."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet clear what antibody level defines a 'high' risk for everyone.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "it therefore remains unclear what specific antibody level should be used to predict the risk of disease progression."
+        }
+      ]
+    }
+  ]
+}

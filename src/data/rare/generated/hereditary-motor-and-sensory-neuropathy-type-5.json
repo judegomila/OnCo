@@ -1,0 +1,266 @@
+{
+  "orpha": "64751",
+  "slug": "hereditary-motor-and-sensory-neuropathy-type-5",
+  "name": "Hereditary motor and sensory neuropathy type 5",
+  "synonyms": [
+    "Charcot-Marie-Tooth disease-pyramidal features syndrome",
+    "HMSN 5",
+    "HMSN V",
+    "Hereditary motor and sensory neuropathy type V"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:64751",
+      "url": "https://www.orpha.net/en/disease/detail/64751",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Uygur 2001: Orthotic management of the lower limb in children with hereditary motor sensory neuropathy (HMSN)",
+      "url": "https://doi.org/10.1080/03093640108726587",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Lindeman 1995: Strength training in patients with myotonic dystrophy and hereditary motor and sensory neuropathy: a randomized clinical trial",
+      "url": "https://doi.org/10.1016/s0003-9993(95)80629-6",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Matjacić 2006: Effects of dynamic balance training during standing and stepping in patients with hereditary sensory motor neuropathy",
+      "url": "https://doi.org/10.1080/09638280600646169",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Hereditary motor and sensory neuropathy type 5 is an inherited nerve condition. It is passed down in families and usually begins in adulthood.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Hereditary motor and sensory neuropathy type 5. ORPHA:64751. Also called: Charcot-Marie-Tooth disease-pyramidal features syndrome; HMSN 5; HMSN V; Hereditary motor and sensory neuropathy type V."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adult."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hereditary motor and sensory neuropathy type 5 (HMSN5) is a genetic disorder. It is associated with the MFN2 gene and is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: MFN2."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "The condition is also known as Charcot-Marie-Tooth disease with pyramidal features. It is very rare, with fewer than one case per million people worldwide. Symptoms typically begin in adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Also called: Charcot-Marie-Tooth disease-pyramidal features syndrome; HMSN 5; HMSN V; Hereditary motor and sensory neuropathy type V."
+        },
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: MFN2."
+        }
+      ],
+      "value": "MFN2 gene"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "value": "Adult"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 per 1,000,000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is associated with the MFN2 gene and is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: MFN2."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "The condition usually starts in adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms typically begin in adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adult",
+      "title": "Adult onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition is a motor and sensory neuropathy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hereditary motor and sensory neuropathy type 5. ORPHA:64751."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nerves"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [
+    {
+      "text": "The condition is also called Charcot-Marie-Tooth disease-pyramidal features syndrome. It is associated with the MFN2 gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Also called: Charcot-Marie-Tooth disease-pyramidal features syndrome; HMSN 5; HMSN V; Hereditary motor and sensory neuropathy type V."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: MFN2."
+        }
+      ],
+      "name": "Charcot-Marie-Tooth disease"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A study found that strength training increased knee torques and improved self-reported upper-leg function in patients with hereditary motor and sensory neuropathy, though timed motor performance did not change.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In the HMSN group, knee torques increased. Timed motor performance did not change, although the questionnaires showed an improvement on items related to upper-leg function."
+        }
+      ],
+      "name": "Strength training",
+      "use": "To increase strength and upper-leg function",
+      "watch": "Timed motor performance did not change",
+      "standing": "In use"
+    },
+    {
+      "text": "Orthotic devices can be used to support the lower limbs in patients with hereditary motor sensory neuropathy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The lower limbs of 55 paediatric patients, with the diagnosis of hereditary motor sensory neuropathy (HMSN) referred to the Orthotics and Biomechanics Department of Hacettepe University, were assessed for appropriate orthotic intervention."
+        }
+      ],
+      "name": "Orthotics",
+      "use": "To support the lower limbs",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A study showed that dynamic balance training is a useful training modality for patients with hereditary sensory motor neuropathy.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Dynamic balance training is useful training modality for patients with HSMN."
+        }
+      ],
+      "name": "Dynamic balance training",
+      "use": "To improve balance and mobility",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific tests can confirm the diagnosis of HMSN5?",
+        "How will this condition affect my child's development and daily activities?",
+        "What genetic counselling options are available for our family?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What type of physiotherapy or strength training is recommended for this condition?",
+        "Are orthotic devices suitable for my child, and how often should they be worn?",
+        "How can we manage fatigue and maintain a good quality of life?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "How often should we have follow-up appointments to monitor the condition?",
+        "What signs should we watch for that might indicate the condition is progressing?",
+        "Are there any new treatments or clinical trials that we should be aware of?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

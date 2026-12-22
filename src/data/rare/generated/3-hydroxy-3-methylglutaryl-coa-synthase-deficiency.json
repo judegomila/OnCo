@@ -1,0 +1,351 @@
+{
+  "orpha": "35701",
+  "slug": "3-hydroxy-3-methylglutaryl-coa-synthase-deficiency",
+  "name": "3-hydroxy-3-methylglutaryl-CoA synthase deficiency",
+  "synonyms": [
+    "HMG-CoA synthase deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:35701",
+      "url": "https://www.orpha.net/en/disease/detail/35701",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kılıç 2020: Expanding the clinical spectrum of mitochondrial 3-hydroxy-3-methylglutaryl-CoA synthase deficiency with Turkish cases harboring novel HMGCS2 gene mutations and literature review",
+      "url": "https://doi.org/10.1002/ajmg.a.61590",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Ma 2018: [Mitochondrial 3-hydroxy-3-methylglutaryl CoA synthase deficiency: a case report and literature review]",
+      "url": "https://doi.org/10.7499/j.issn.1008-8830.2018.11.010",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Decru 2025: Mitochondrial HMG-CoA synthase deficiency",
+      "url": "https://doi.org/10.1016/j.ymgme.2024.109007",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "This is a very rare inherited condition that stops the body from making ketones. It can cause low blood sugar and acid build-up during illness.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Mitochondrial 3-hydroxy-3-methylglutaryl-CoA synthase (mHS) deficiency is a very rare autosomal recessive inborn error of ketone body synthesis and presents with hypoketotic hypoglycemia, metabolic acidosis, lethargy, encephalopathy, and hepatomegaly with fatty liver precipitated by catabolic stress."
+      },
+      {
+        "src": "S4",
+        "quote": "Mitochondrial 3-hydroxy-3-methylglutaryl-CoA synthase 2 (HMGCS2) deficiency is a rare, potentially life-threatening autosomal recessive disorder resulting from mutations in the HMGCS2 gene, leading to impaired ketogenesis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "This condition is a very rare inherited problem with the HMGCS2 gene. It stops the body from making ketones. Because of this, the body cannot make this fuel during illness.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mitochondrial 3-hydroxy-3-methylglutaryl-CoA synthase (mHS) deficiency is a very rare autosomal recessive inborn error of ketone body synthesis and presents with hypoketotic hypoglycemia, metabolic acidosis, lethargy, encephalopathy, and hepatomegaly with fatty liver precipitated by catabolic stress."
+        },
+        {
+          "src": "S4",
+          "quote": "Mitochondrial 3-hydroxy-3-methylglutaryl-CoA synthase 2 (HMGCS2) deficiency is a rare, potentially life-threatening autosomal recessive disorder resulting from mutations in the HMGCS2 gene, leading to impaired ketogenesis."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern, meaning a child needs to inherit two copies of the changed gene, one from each parent. It is extremely rare, with fewer than one in a million people affected worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms usually start in early childhood, mostly before the age of three. The first serious episode is often triggered by a stomach bug or an infection. Babies under one year old are more likely to have a severe course.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Reported onset ages ranged from 3 months to 6 years, mostly before the age of 3."
+        },
+        {
+          "src": "S4",
+          "quote": "Children younger than one year old are more prone to a severe clinical course."
+        },
+        {
+          "src": "S4",
+          "quote": "In most patients, the initial metabolic decompensation occurs after an episode of gastroenteritis or gastroenteritis-like symptoms."
+        }
+      ]
+    },
+    {
+      "text": "During a crisis, the body cannot make enough ketones, leading to low blood sugar and a build-up of acids. This can cause the child to become very sleepy or confused. The liver may also become enlarged.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Affected patients had severe hypoketotic hypoglycemia, lethargy, encephalopathy, severe metabolic and lactic acidosis and hepatomegaly after infections."
+        },
+        {
+          "src": "S4",
+          "quote": "Most patients presented with acute metabolic decompensation with hypoglycemia, dicarboxyluria and inadequate ketonuria."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can involve looking for specific markers in the urine and blood. 4-hydroxy-6-methyl-2-pyrone (4HMP) in the urine and an abnormal C2/C0 ratio in the blood are signs of this condition. Genetic testing can find the gene change.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The organic acid 4-hydroxy-6-methyl-2-pyrone (4HMP) was detected in 33/35 urine samples taken during the acute episodes, but typically only retrospectively."
+        },
+        {
+          "src": "S4",
+          "quote": "The plasma C2/C0 acylcarnitine ratio was abnormal in 16/18 (88.9 %) of acute plasma samples, but only in 2/6 (33 %) of DBS samples."
+        },
+        {
+          "src": "S3",
+          "quote": "The new homozygous mutation c.1502G>A(p.R501Q) in the HMGCS2 gene was found in the infant by genetic testing."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Reported onset ages ranged from 3 months to 6 years, mostly before the age of 3."
+        }
+      ],
+      "value": "Early childhood"
+    },
+    {
+      "text": "What it affects",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mitochondrial 3-hydroxy-3-methylglutaryl-CoA synthase (mHS) deficiency is a very rare autosomal recessive inborn error of ketone body synthesis and presents with hypoketotic hypoglycemia, metabolic acidosis, lethargy, encephalopathy, and hepatomegaly with fatty liver precipitated by catabolic stress."
+        }
+      ],
+      "value": "Ketone production"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A sudden drop in energy or confusion during an illness is a medical emergency. This is because the body cannot make its backup fuel, leading to dangerous low blood sugar and acid build-up.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Mitochondrial 3-hydroxy-3-methylglutaryl-CoA synthase 2 (HMGCS2) deficiency is a rare, potentially life-threatening autosomal recessive disorder resulting from mutations in the HMGCS2 gene, leading to impaired ketogenesis."
+        },
+        {
+          "src": "S2",
+          "quote": "Affected patients had severe hypoketotic hypoglycemia, lethargy, encephalopathy, severe metabolic and lactic acidosis and hepatomegaly after infections."
+        }
+      ],
+      "sign": "Sudden sleepiness or confusion during an illness"
+    }
+  ],
+  "how": [
+    {
+      "text": "A child is born with two copies of a changed gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The body has a deficiency of the enzyme needed to produce ketones.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Mitochondrial 3-hydroxy-3-methylglutaryl-CoA synthase 2 (HMGCS2) deficiency is a rare, potentially life-threatening autosomal recessive disorder resulting from mutations in the HMGCS2 gene, leading to impaired ketogenesis."
+        }
+      ]
+    },
+    {
+      "text": "During an illness or when not eating, the body cannot switch to ketones for fuel.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mitochondrial 3-hydroxy-3-methylglutaryl-CoA synthase (mHS) deficiency is a very rare autosomal recessive inborn error of ketone body synthesis and presents with hypoketotic hypoglycemia, metabolic acidosis, lethargy, encephalopathy, and hepatomegaly with fatty liver precipitated by catabolic stress."
+        }
+      ]
+    },
+    {
+      "text": "Blood sugar drops and acids build up, causing symptoms like sleepiness and confusion.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Affected patients had severe hypoketotic hypoglycemia, lethargy, encephalopathy, severe metabolic and lactic acidosis and hepatomegaly after infections."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Most children show signs between 3 months and 6 years of age, with the majority starting before age 3.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Reported onset ages ranged from 3 months to 6 years, mostly before the age of 3."
+        }
+      ],
+      "age": "3 months to 6 years",
+      "title": "Early childhood"
+    },
+    {
+      "text": "Babies under one year old are more likely to have a severe course of the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Children younger than one year old are more prone to a severe clinical course."
+        }
+      ],
+      "age": "Under 1 year",
+      "title": "Infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver can become enlarged and fatty.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mitochondrial 3-hydroxy-3-methylglutaryl-CoA synthase (mHS) deficiency is a very rare autosomal recessive inborn error of ketone body synthesis and presents with hypoketotic hypoglycemia, metabolic acidosis, lethargy, encephalopathy, and hepatomegaly with fatty liver precipitated by catabolic stress."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "The brain can be affected during a crisis, leading to sleepiness and encephalopathy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Affected patients had severe hypoketotic hypoglycemia, lethargy, encephalopathy, severe metabolic and lactic acidosis and hepatomegaly after infections."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors look for high levels of 4-hydroxy-6-methyl-2-pyranone (4HMP) in the urine and a high C2/C0 ratio in the blood. These are often found during a crisis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The organic acid 4-hydroxy-6-methyl-2-pyrone (4HMP) was detected in 33/35 urine samples taken during the acute episodes, but typically only retrospectively."
+        },
+        {
+          "src": "S4",
+          "quote": "The plasma C2/C0 acylcarnitine ratio was abnormal in 16/18 (88.9 %) of acute plasma samples, but only in 2/6 (33 %) of DBS samples."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can find changes in the HMGCS2 gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The new homozygous mutation c.1502G>A(p.R501Q) in the HMGCS2 gene was found in the infant by genetic testing."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed if the child is not tested during a crisis, as some markers are only found retrospectively.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The organic acid 4-hydroxy-6-methyl-2-pyrone (4HMP) was detected in 33/35 urine samples taken during the acute episodes, but typically only retrospectively."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern. This means a child needs to inherit two copies of the changed gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "What does it mean to be a carrier?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What are the early signs of a metabolic crisis in my child?",
+        "How can we prevent a crisis during an illness?",
+        "What tests do we need to do if my child gets sick?"
+      ]
+    },
+    {
+      "when": "During a crisis",
+      "qs": [
+        "What should we do if my child becomes very sleepy or confused?",
+        "How quickly do we need to go to the hospital?",
+        "What treatments will the hospital give?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Can my other children be tested for this condition?",
+        "What are the chances of having another child with this condition?",
+        "Who can we talk to for support?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

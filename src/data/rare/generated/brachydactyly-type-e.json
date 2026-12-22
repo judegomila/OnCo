@@ -1,0 +1,585 @@
+{
+  "orpha": "93387",
+  "slug": "brachydactyly-type-e",
+  "name": "Brachydactyly type E",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:93387",
+      "url": "https://www.orpha.net/en/disease/detail/93387",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Thomas-Teinturier 2016: Report of two novel mutations in PTHLH associated with brachydactyly type E and literature review",
+      "url": "https://doi.org/10.1002/ajmg.a.37490",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Libianto 2019: KBG syndrome presenting with brachydactyly type E",
+      "url": "https://doi.org/10.1016/j.bone.2019.03.012",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Huang 2026: Case Report: A novel <i>PTHLH</i> nonsense variant in a mother-son pair with brachydactyly type E and short stature, with a genotype-stature review",
+      "url": "https://doi.org/10.3389/fendo.2026.1875896",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Brachydactyly type E is a bone condition present from birth. It causes small hands and feet because the bones in the hands and feet are shorter. It is inherited. A change in the PTHLH or HOXD13 genes can cause it. A child can inherit it from one parent.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Autosomal-dominant brachydactyly type E is a congenital limb malformation characterized by small hands and feet as a result of shortened metacarpals and metatarsals."
+      },
+      {
+        "src": "S1",
+        "quote": "Genes: HOXD13, PTHLH."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Brachydactyly type E is a rare bone condition present from birth. It causes shortening of the bones in the hands and feet. The finger and toe bones may also be affected. It is genetically varied. A single changed copy of the PTHLH gene is a known cause of the inherited form. It can appear on its own or as part of a wider condition. Symptoms vary between people.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Brachydactyly type E (BDE2; OMIM #613382) is a rare congenital skeletal disorder characterized by variable shortening of the metacarpals and/or metatarsals, often with involvement of the phalanges."
+        },
+        {
+          "src": "S4",
+          "quote": "Heterozygous pathogenic variants in PTHLH , which encodes parathyroid hormone-related protein, are a recognized cause of autosomal dominant PTHLH -associated brachydactyly type E, also referred to as BDE2."
+        },
+        {
+          "src": "S4",
+          "quote": "It is genetically heterogeneous and may occur as an isolated skeletal trait or as part of a syndromic phenotype."
+        }
+      ]
+    },
+    {
+      "text": "The PTHLH gene makes a protein called parathyroid hormone-related protein, or PTHrP. This protein is vital for cartilage turning into bone and for bones growing longer. In the growth plate, PTHrP works with a signalling system called Indian hedgehog. It helps keep the right balance between cells that multiply and cells that grow larger. If this system breaks down, cartilage cells may mature too fast. The growth plates may close early. This can stop bones from growing longer. It can also make the bones in the hands and feet shorter.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Heterozygous pathogenic variants in PTHLH , which encodes parathyroid hormone-related protein, are a recognized cause of autosomal dominant PTHLH -associated brachydactyly type E, also referred to as BDE2."
+        },
+        {
+          "src": "S4",
+          "quote": "Parathyroid hormone-related protein plays an essential role in endochondral ossification and longitudinal bone growth."
+        },
+        {
+          "src": "S4",
+          "quote": "In the growth plate, PTHrP interacts with the Indian hedgehog signaling pathway to regulate the balance between proliferating and hypertrophic chondrocytes."
+        },
+        {
+          "src": "S4",
+          "quote": "Disruption of this regulatory pathway may therefore lead to accelerated chondrocyte maturation, premature epiphyseal fusion, shortening of the metacarpals and metatarsals, and impaired linear growth."
+        }
+      ]
+    },
+    {
+      "text": "Being short is a common sign of PTHLH-related brachydactyly type E, but not everyone with the condition has it. A review of past case reports found that many, but not all, people affected were short. Certain genetic changes that stop the protein from working were more often linked to growth problems. These include changes that cut the protein short early on. However, family members can vary greatly. This makes it hard to predict exactly how tall a specific person will be.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our pooled descriptive review of previously published individual-level cases showed that short stature is common but incompletely penetrant in PTHLH -associated brachydactyly type E."
+        },
+        {
+          "src": "S4",
+          "quote": "Predicted loss-of-function variants, especially early truncating, frameshift, and signal peptide/initiation-region variants, were more often reported with growth impairment, whereas recurrent variants and familial cases showed marked inter- and intrafamilial variability."
+        },
+        {
+          "src": "S4",
+          "quote": "Variant consequence and protein location may help clinical risk stratification but are insufficient for reliable individual-level prediction of short stature."
+        }
+      ]
+    },
+    {
+      "text": "PTHLH-related brachydactyly type E can look very different in each person. Besides short bones in the hands and feet, people may also be short. They might have uneven growth. Their bones may have cone-shaped ends. They could have tooth problems, facial features, or developmental issues. Some may have breast, thyroid, or weight problems. These signs vary a lot between families and even within the same family.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical spectrum of PTHLH -associated brachydactyly type E is broad."
+        },
+        {
+          "src": "S4",
+          "quote": "In addition to shortening of the metacarpals and metatarsals, affected individuals may present with short stature, disproportionate growth, cone-shaped epiphyses, dental anomalies, craniofacial features, neurodevelopmental findings, mammary abnormalities, thyroid abnormalities, obesity, or other systemic manifestations."
+        },
+        {
+          "src": "S4",
+          "quote": "However, these features show marked inter- and intrafamilial variability."
+        }
+      ]
+    },
+    {
+      "text": "Doctors usually diagnose this by checking the patient, taking X-rays, and testing the genes. A child who is short with small hands or feet might first be checked for hormone problems. These include pseudohypoparathyroidism or acrodysostosis. If X-rays show short hand and foot bones, blood tests show normal calcium and phosphate levels, and other family members have bone issues, doctors should consider PTHLH-related brachydactyly type E. They should then test the genes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Children presenting with short stature and small hands or feet may initially be evaluated for endocrine disorders, especially pseudohypoparathyroidism, acrodysostosis, or other causes of Albright hereditary osteodystrophy-like phenotypes."
+        },
+        {
+          "src": "S4",
+          "quote": "This combination of metacarpal/metatarsal shortening, normal calcium-phosphate metabolism, and familial skeletal findings should prompt consideration of PTHLH -associated brachydactyly type E."
+        },
+        {
+          "src": "S4",
+          "quote": "Recognition of brachydactyly with short stature and normal biochemical findings should prompt consideration of PTHLH -related disease and molecular testing."
+        }
+      ]
+    },
+    {
+      "text": "There is no proven treatment for shortness caused by PTHLH-related brachydactyly type E. The growth problem is thought to come from how the growth plate is controlled, not from a main hormone problem. Because of this, growth hormone treatment is not recommended just because a PTHLH gene change is found. Doctors do recommend regular checks. These track how fast the child grows, their bone age, puberty, and their likely adult height.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At present, there is no established evidence-based treatment for short stature specifically caused by PTHLH -associated BDE."
+        },
+        {
+          "src": "S4",
+          "quote": "Growth impairment in this disorder is thought to result primarily from altered PTHrP-mediated growth-plate regulation rather than from a primary GH-IGF-1 axis defect."
+        },
+        {
+          "src": "S4",
+          "quote": "Therefore, recombinant GH therapy cannot currently be recommended solely on the basis of a PTHLH variant."
+        },
+        {
+          "src": "S4",
+          "quote": "longitudinal monitoring of growth velocity, bone age, pubertal development, and predicted adult height was recommended."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: HOXD13, PTHLH."
+        }
+      ],
+      "value": "HOXD13, PTHLH"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal."
+        }
+      ],
+      "value": "Antenatal"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the PTHLH gene affects the making of parathyroid hormone-related protein (PTHrP).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Alterations that predict haploinsufficiency of PTHLH, the gene coding for parathyroid hormone related protein (PTHrP), have been identified as a cause of this disorder in seven families."
+        }
+      ]
+    },
+    {
+      "text": "PTHrP normally helps regulate the growth plate by delaying the maturation of cartilage cells.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "By delaying hypertrophic differentiation, PTHrP helps maintain the proliferative zone of the growth plate and prevents premature epiphyseal maturation."
+        }
+      ]
+    },
+    {
+      "text": "When PTHrP function is reduced, cartilage cells may mature too quickly. The growth plates may close early.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Disruption of this regulatory pathway may therefore lead to accelerated chondrocyte maturation, premature epiphyseal fusion, shortening of the metacarpals and metatarsals, and impaired linear growth."
+        }
+      ]
+    },
+    {
+      "text": "This results in shortening of the bones in the hands and feet, and can also lead to short overall height.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Autosomal-dominant brachydactyly type E is a congenital limb malformation characterized by small hands and feet as a result of shortened metacarpals and metatarsals."
+        },
+        {
+          "src": "S4",
+          "quote": "Disruption of this regulatory pathway may therefore lead to accelerated chondrocyte maturation, premature epiphyseal fusion, shortening of the metacarpals and metatarsals, and impaired linear growth."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present from before birth (antenatal).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "Shortening of the metacarpals (hand bones) and metatarsals (foot bones), leading to small hands and feet. Shortening of the phalanges (finger and toe bones) may also occur.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Autosomal-dominant brachydactyly type E is a congenital limb malformation characterized by small hands and feet as a result of shortened metacarpals and metatarsals."
+        },
+        {
+          "src": "S4",
+          "quote": "Radiographs showed generalized shortening of the metacarpals, metatarsals, and phalanges, premature epiphyseal fusion, and metaphyseal widening."
+        }
+      ],
+      "part": "Hands and feet",
+      "name": "Hands and feet"
+    },
+    {
+      "text": "Short stature is common but not universal. Some individuals have normal height.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our pooled descriptive review of previously published individual-level cases showed that short stature is common but incompletely penetrant in PTHLH -associated brachydactyly type E."
+        }
+      ],
+      "part": "Overall growth",
+      "name": "Overall growth"
+    },
+    {
+      "text": "Some individuals may have craniofacial features, such as a depressed nasal bridge, short philtrum, and short neck. Macrocephaly and frontal bossing are occasional findings.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Craniofacial features included a depressed nasal bridge, short philtrum, and short neck."
+        },
+        {
+          "src": "S1",
+          "quote": "Macrocephaly: Occasional (29-5%). Frontal bossing: Occasional (29-5%)."
+        }
+      ],
+      "part": "Head and face",
+      "name": "Head and face"
+    },
+    {
+      "text": "Joint hypermobility is a frequent finding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Joint hypermobility: Frequent (79-30%)."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "Dental anomalies, such as dental crowding and caries, may occur.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Dental crowding and caries were also noted."
+        }
+      ],
+      "part": "Teeth",
+      "name": "Teeth"
+    },
+    {
+      "text": "Mild global developmental delay has been reported in some individuals.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The proband, a boy aged 7 years and 8 months, presented with short stature, brachydactyly involving both hands and feet, mild global developmental delay, and subtle craniofacial features."
+        }
+      ],
+      "part": "Development",
+      "name": "Development"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Doctors recommend regular checks. These track how fast the child grows, their bone age, puberty, and their likely adult height.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "longitudinal monitoring of growth velocity, bone age, pubertal development, and predicted adult height was recommended."
+        }
+      ],
+      "organ": "Growth",
+      "test": "Growth monitoring",
+      "who": "Children with PTHLH-associated brachydactyly type E",
+      "start": "Childhood",
+      "repeat": "Longitudinal"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "If a child is short and has small hands or feet, doctors may first check for hormone problems. These include pseudohypoparathyroidism or acrodysostosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Children presenting with short stature and small hands or feet may initially be evaluated for endocrine disorders, especially pseudohypoparathyroidism, acrodysostosis, or other causes of Albright hereditary osteodystrophy-like phenotypes."
+        }
+      ]
+    },
+    {
+      "text": "X-rays may show that the bones in the hands, feet, and fingers are generally short. The growth plates may close early. The ends of the bones may also be wider than usual.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Radiographs showed generalized shortening of the metacarpals, metatarsals, and phalanges, premature epiphyseal fusion, and metaphyseal widening."
+        }
+      ]
+    },
+    {
+      "text": "In one reported case, blood tests showed normal results. This included levels of calcium, phosphorus, and certain enzymes. Parathyroid hormone and thyroid levels were also normal. Tests for growth factors were in the normal range. There was no sign that the body was resisting hormones or that there was a major metabolic problem.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the present case, serum calcium, phosphorus, alkaline phosphatase, parathyroid hormone, thyroid function, IGF-1, and IGFBP-3 were within reference ranges, and no evidence of hormone resistance or major metabolic abnormality was identified."
+        }
+      ]
+    },
+    {
+      "text": "If a child has short hand and foot bones, normal calcium and phosphate levels, and other family members have bone issues, doctors should consider PTHLH-related brachydactyly type E. They should then test the genes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This combination of metacarpal/metatarsal shortening, normal calcium-phosphate metabolism, and familial skeletal findings should prompt consideration of PTHLH -associated brachydactyly type E."
+        },
+        {
+          "src": "S4",
+          "quote": "Recognition of brachydactyly with short stature and normal biochemical findings should prompt consideration of PTHLH -related disease and molecular testing."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Pseudopseudohypoparathyroidism (Albright hereditary osteodystrophy without hormone resistance) is a condition that can be considered in the differential diagnosis of brachydactyly type E.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Differential diagnoses considered included Albright hereditary osteodystrophy without hormone resistance (a.k.a pseudopseudohypoparathyroidism), 2q37 microdeletion syndrome and acrodysostosis."
+        }
+      ],
+      "name": "Pseudopseudohypoparathyroidism"
+    },
+    {
+      "text": "Acrodysostosis is a condition that can be considered in the differential diagnosis of brachydactyly type E.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Differential diagnoses considered included Albright hereditary osteodystrophy without hormone resistance (a.k.a pseudopseudohypoparathyroidism), 2q37 microdeletion syndrome and acrodysostosis."
+        }
+      ],
+      "name": "Acrodysostosis"
+    },
+    {
+      "text": "Doctors also considered 2q37 microdeletion syndrome. They ruled it out because FISH tests of the 2q37 area were normal.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Differential diagnoses considered included Albright hereditary osteodystrophy without hormone resistance (a.k.a pseudopseudohypoparathyroidism), 2q37 microdeletion syndrome and acrodysostosis."
+        },
+        {
+          "src": "S3",
+          "quote": "She had a normal karyotype and normal FISH of 2q37."
+        }
+      ],
+      "name": "2q37 microdeletion syndrome"
+    },
+    {
+      "text": "Doctors also looked at KBG syndrome. This condition can cause short fingers or toes of a type called brachydactyly type E, especially when short height and delayed development are also present. It is caused by changes in the ANKRD11 gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Whole genome sequencing (WGS) identified a mutation in the ANKRD11 gene associated with KBG syndrome."
+        },
+        {
+          "src": "S3",
+          "quote": "We review the clinical features of the genetic syndromes considered, and suggest KBG syndrome be considered in patients presenting with syndromic brachydactyly type E, especially if short stature and developmental delay are also present."
+        }
+      ],
+      "name": "KBG syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "We do not advise giving recombinant growth hormone just because a PTHLH change is found. The growth problem is thought to come from changed control of the growth plate. It is not thought to come from a main problem in the growth hormone and IGF-1 system.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Therefore, recombinant GH therapy cannot currently be recommended solely on the basis of a PTHLH variant."
+        },
+        {
+          "src": "S4",
+          "quote": "Growth impairment in this disorder is thought to result primarily from altered PTHrP-mediated growth-plate regulation rather than from a primary GH-IGF-1 axis defect."
+        }
+      ],
+      "name": "Recombinant growth hormone therapy",
+      "use": "Short stature",
+      "watch": "Not recommended solely on the basis of a PTHLH variant",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Long-term growth checks were advised. These include regular checks of how fast the child grows, bone age, puberty progress, and expected adult height.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "longitudinal monitoring of growth velocity, bone age, pubertal development, and predicted adult height was recommended."
+        }
+      ],
+      "name": "Longitudinal growth monitoring",
+      "use": "Monitoring growth",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Brachydactyly type E is inherited in an autosomal dominant pattern. This means that one copy of the changed gene is enough to cause the condition. Affected individuals have a 50% chance of passing the condition to each child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S4",
+          "quote": "Molecular diagnosis is valuable not only for confirming the etiology but also for genetic counseling, because affected individuals have a 50% recurrence risk for offspring."
+        }
+      ],
+      "q": "What is the chance of passing this to my children?"
+    }
+  ],
+  "living": [
+    {
+      "text": "One boy with brachydactyly type E attended regular school, though his teacher reported poor academic performance.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "He attended a regular first-grade primary school."
+        },
+        {
+          "src": "S4",
+          "quote": "According to the family, his teacher reported poor academic performance."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "Mild global developmental delay has been reported in one individual.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The proband, a boy aged 7 years and 8 months, presented with short stature, brachydactyly involving both hands and feet, mild global developmental delay, and subtle craniofacial features."
+        }
+      ],
+      "title": "Development"
+    },
+    {
+      "text": "Short stature is a common feature, which may affect a person's height and overall growth. Long-term monitoring is recommended.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our pooled descriptive review of previously published individual-level cases showed that short stature is common but incompletely penetrant in PTHLH -associated brachydactyly type E."
+        },
+        {
+          "src": "S4",
+          "quote": "longitudinal monitoring of growth velocity, bone age, pubertal development, and predicted adult height was recommended."
+        }
+      ],
+      "title": "Growth"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm brachydactyly type E?",
+        "Could this be mistaken for another condition, and how can we be sure?",
+        "What does the genetic test result mean for my child?"
+      ]
+    },
+    {
+      "when": "Treatment and monitoring",
+      "qs": [
+        "How often should my child's growth be monitored?",
+        "Is growth hormone therapy appropriate for my child?",
+        "What other treatments or therapies might help?"
+      ]
+    },
+    {
+      "when": "Family and future",
+      "qs": [
+        "What is the chance of passing this to my children?",
+        "Should other family members be tested?",
+        "What can we expect as my child grows older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact prevalence of brachydactyly type E worldwide is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet fully clear whether short height is linked to the type of change or to the part of the protein affected.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In particular, short stature has been reported in many but not all affected individuals, and whether stature impairment is related to variant consequence or protein region remains incompletely defined."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet clear how non-bone signs are linked to having one working copy of the PTHLH gene.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, these features were inconsistently reported across studies, and their relationship with PTHLH haploinsufficiency remains uncertain."
+        }
+      ]
+    }
+  ]
+}

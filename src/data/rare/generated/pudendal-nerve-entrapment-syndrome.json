@@ -1,0 +1,596 @@
+{
+  "orpha": "60039",
+  "slug": "pudendal-nerve-entrapment-syndrome",
+  "name": "Pudendal nerve entrapment syndrome",
+  "synonyms": [
+    "Alcock syndrome",
+    "Pudendal algia",
+    "Pudendal neuralgia",
+    "Pudendal neuralgia by pudendal nerve entrapment",
+    "Pudendal neuropathic pain syndrome",
+    "Pudendal neuropathy",
+    "Pudendalgia"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:60039",
+      "url": "https://www.orpha.net/en/disease/detail/60039",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Levesque 2022: Recommendations on the management of pudendal nerve entrapment syndrome: A formalised expert consensus",
+      "url": "https://doi.org/10.1002/ejp.1861",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Pérez-López 2014: Management of pudendal neuralgia",
+      "url": "https://doi.org/10.3109/13697137.2014.912263",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Hoang 2021: Initial experience using a novel nerve stimulator for the management of pudendal neuralgia",
+      "url": "https://doi.org/10.1002/nau.24735",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Ahmed 2026: The Diagnosis and Management of Pudendal Neuralgia",
+      "url": "https://doi.org/10.1007/s40122-025-00803-w",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Ran 2024: Efficacy of ganglion impar block combined with pudendal nerve pulsed radiofrequency for pudendal neuralgia management-a randomized clinical trial",
+      "url": "https://doi.org/10.1186/s13063-024-08152-3",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Aoun 2021: Sexual dysfunction due to pudendal neuralgia: a systematic review",
+      "url": "https://doi.org/10.21037/tau-21-13",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Robert 2005: Decompression and transposition of the pudendal nerve in pudendal neuralgia: a randomized controlled trial and long-term evaluation",
+      "url": "https://doi.org/10.1016/j.eururo.2004.09.003",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Labat 2017: Adding corticosteroids to the pudendal nerve block for pudendal neuralgia: a randomised, double-blind, controlled trial",
+      "url": "https://doi.org/10.1111/1471-0528.14222",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Pudendal neuralgia is a chronic nerve pain condition that causes pain in the perineum or pelvis, which is usually worse when sitting. It is more common in women than men.",
+    "evidence": [
+      {
+        "src": "S8",
+        "quote": "Pudendal neuralgia (PN) is a chronic neuropathic pain syndrome affecting the pudendal nerve, often presenting with perineal or pelvic pain exacerbated by sitting."
+      },
+      {
+        "src": "S8",
+        "quote": "The condition is noted to affect both genders, though it is notably more prevalent in women, at a ratio of 2:1."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pudendal neuralgia is a chronic nerve pain condition most commonly caused by entrapment of the pudendal nerve. The nerve travels from the sacral plexus through the pelvis to supply sensation to the external genitalia, anus, and perineum, and motor function to pelvic muscles. Entrapment can occur at several points along this path, including below the piriformis muscle, between the sacrospinous and sacrotuberous ligaments, within the Alcock canal, or at the terminal branches.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Pudendal neuralgia (PN) is a chronic neuropathic pain syndrome affecting the pudendal nerve, often presenting with perineal or pelvic pain exacerbated by sitting."
+        },
+        {
+          "src": "S8",
+          "quote": "The pudendal nerve derives from the anterior divisions of the S2 to S4 roots of the sacral plexus. After its merging, the nerve travels between the piriformis and ischiococcygeus muscle, leaving the pelvis via the greater sciatic foramen, crossing the sacrospinous ligament and re-entering via the lesser sciatic foramen. Once in the Alcock canal, the nerve divides into branches; first giving off the inferior rectal nerve, then the perineal nerve, before continuing as the dorsal nerve of the penis in males or the clitoris in females."
+        },
+        {
+          "src": "S8",
+          "quote": "It also provides motor innervation to various pelvic muscles, including the external urethral sphincter and the external anal sphincter."
+        },
+        {
+          "src": "S8",
+          "quote": "Pudendal neuralgia is most commonly caused by entrapment, which can be subdivided into four categories based on pathology; 1. Entrapment below the piriformis muscle, 2. Entrapment between the sacrospinous and sacrotuberous ligaments, 3. Entrapment in the Alcock canal, 4. Entrapment of the terminal branches."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is primarily clinical, relying on the Nantes criteria. These include pain in the pudendal nerve territory, pain predominantly while sitting, pain that does not wake the patient at night, no objective sensory impairment, and pain relieved by a diagnostic nerve block. Imaging and electrophysiological tests can provide supportive evidence but are not definitive. The condition is frequently overlooked or misdiagnosed because symptoms can be vague and mistaken for other pelvic conditions.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Diagnosis of PN is largely clinical, with the Nantes criteria providing a widely adopted framework."
+        },
+        {
+          "src": "S8",
+          "quote": "Five absolute inclusion criteria have been included: pain in the territory of the pudendal nerve (from the anus to the penis or clitoris); pain predominantly experienced while sitting; pain that does not wake the patient at night; pain with no objective sensory impairment, and pain relieved by diagnostic pudendal nerve block."
+        },
+        {
+          "src": "S8",
+          "quote": "Imaging modalities such as MRI and MR neurography, along with neurophysiological tests including quantitative sensory testing, have been explored as adjuncts, though their roles remain limited."
+        },
+        {
+          "src": "S8",
+          "quote": "Pudendal neuralgia is frequently overlooked or misdiagnosed because its symptoms can be vague and easily mistaken for other conditions."
+        }
+      ]
+    },
+    {
+      "text": "Management follows a stepwise approach. Initial treatment typically involves conservative therapies and medications like tricyclic antidepressants or gabapentinoids. Opiates have been found to lack effect. If conservative measures fail, pudendal nerve blocks are used, which can be both diagnostic and therapeutic. For refractory cases, options include neuromodulation and surgery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the preference for initial monotherapy with tri-tetracyclics or gabapentinoids; (iii) the lack of effect of opiates"
+        },
+        {
+          "src": "S8",
+          "quote": "Management follows a stepwise approach, beginning with conservative therapies and progressing to nerve blocks, and extending to neuromodulation or surgery when necessary."
+        },
+        {
+          "src": "S8",
+          "quote": "Pudendal nerve blocks are both diagnostic and therapeutic, with response rates up to 94%."
+        }
+      ]
+    },
+    {
+      "text": "Surgical decompression is considered a long-term effective treatment. Several techniques are described. A randomized controlled trial showed that surgical decompression provided significantly better outcomes than non-surgical treatment at 12 months. However, there is a lack of high-quality comparative studies and randomized controlled trials.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "surgery is a long term effective treatment"
+        },
+        {
+          "src": "S8",
+          "quote": "Surgical decompression remains the most common operative option, with several techniques described."
+        },
+        {
+          "src": "S17",
+          "quote": "At 12 months, 71.4% of the surgery group compared with 13.3% of the non-surgery group were improved, analyzing by treatment protocol (p=.0025)."
+        },
+        {
+          "src": "S8",
+          "quote": "Despite the established recognition of PN, there is a paucity of high-quality comparative studies and randomized controlled trials assessing diagnostic accuracy and treatment efficacy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The condition is more common in women than men.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The condition is noted to affect both genders, though it is notably more prevalent in women, at a ratio of 2:1."
+        }
+      ],
+      "value": "2:1 female to male ratio"
+    },
+    {
+      "text": "Pain is a defining feature, typically worsening with sitting and improving with standing or lying down.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinical characteristics include pelvic pain with sitting which increases throughout the day and decreases with standing or lying down"
+        }
+      ],
+      "value": "Pain worse when sitting"
+    },
+    {
+      "text": "The estimated incidence is low, but this is likely an underestimate due to diagnostic challenges.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The estimated incidence of PN is estimated to be 1 in 100,000 by the International Pudendal Neuropathy Association, though this is almost certainly an underestimate due to the complexity of diagnosing the condition."
+        }
+      ],
+      "value": "1 in 100,000"
+    },
+    {
+      "text": "Diagnosis relies on a set of clinical criteria known as the Nantes criteria.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Diagnosis of PN is largely clinical, with the Nantes criteria providing a widely adopted framework."
+        }
+      ],
+      "value": "Nantes criteria"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The pudendal nerve, which carries sensation from the genitals, anus, and perineum, can become compressed or inflamed at various points along its path through the pelvis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pudendal neuralgia is a painful condition caused by inflammation, compression or entrapment of the pudendal nerve"
+        },
+        {
+          "src": "S8",
+          "quote": "The nerve carries sensory innervation to the external genitalia—specifically the penile shaft and glans in males and the clitoris and glans in females—as well as to the skin around the anus, the anal canal, and the perineum."
+        }
+      ]
+    },
+    {
+      "text": "This compression can be caused by factors such as childbirth, pelvic surgery, intense cycling, or anatomical changes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "it may be related to or be secondary to childbirth, pelvic surgery, intense cycling, sacroiliac skeletal abnormalities or age-related changes"
+        }
+      ]
+    },
+    {
+      "text": "The trapped nerve sends abnormal pain signals, leading to chronic pain in the perineal and pelvic region.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Pudendal neuralgia (PN) is a chronic neuropathic pain syndrome affecting the pudendal nerve, often presenting with perineal or pelvic pain exacerbated by sitting."
+        }
+      ]
+    },
+    {
+      "text": "The pain is often worse when sitting, as this position increases pressure on the nerve, and may improve when standing or lying down.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinical characteristics include pelvic pain with sitting which increases throughout the day and decreases with standing or lying down"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition typically begins in adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adult",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition causes pain and discomfort in the perineum, which is the area between the genitals and the anus.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Pudendal neuralgia (PN) is a chronic neuropathic pain syndrome affecting the pudendal nerve, often presenting with perineal or pelvic pain exacerbated by sitting."
+        }
+      ],
+      "part": "Perineum",
+      "name": "Perineal pain"
+    },
+    {
+      "text": "It can cause pain in the genitals, including the scrotum and vulva.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Scrotal pain: Very frequent (99-80%). Vulvodynia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Genitals",
+      "name": "Genital pain"
+    },
+    {
+      "text": "Pain or discomfort in the anus and rectum is also a common feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Paroxysmal rectal pain: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anal pain: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Anus and rectum",
+      "name": "Anal and rectal pain"
+    },
+    {
+      "text": "The condition can affect bladder function, causing frequent urination and pain during urination.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pollakisuria: Very frequent (99-80%). Dysuria: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bladder",
+      "name": "Bladder symptoms"
+    },
+    {
+      "text": "Sexual dysfunction, including erectile dysfunction in men and pain during intercourse in both men and women, is very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dyspareunia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Erectile dysfunction: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Sexual function",
+      "name": "Sexual dysfunction"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is primarily made through a clinical assessment using the Nantes criteria. These criteria include pain in the pudendal nerve area, pain that is worse when sitting, pain that does not wake the person at night, no objective sensory loss, and pain that is relieved by a diagnostic nerve block.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Diagnosis of PN is largely clinical, with the Nantes criteria providing a widely adopted framework."
+        },
+        {
+          "src": "S8",
+          "quote": "Five absolute inclusion criteria have been included: pain in the territory of the pudendal nerve (from the anus to the penis or clitoris); pain predominantly experienced while sitting; pain that does not wake the patient at night; pain with no objective sensory impairment, and pain relieved by diagnostic pudendal nerve block."
+        }
+      ]
+    },
+    {
+      "text": "A diagnostic pudendal nerve block is a key part of the diagnosis. If the pain is significantly reduced after the injection, it supports the diagnosis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Pudendal nerve blocks are both diagnostic and therapeutic, with response rates up to 94%."
+        },
+        {
+          "src": "S8",
+          "quote": "pain relieved by diagnostic pudendal nerve block"
+        }
+      ]
+    },
+    {
+      "text": "Imaging tests like MRI and MR neurography, as well as neurophysiological tests, can be used to support the diagnosis but are not definitive on their own.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Imaging modalities such as MRI and MR neurography, along with neurophysiological tests including quantitative sensory testing, have been explored as adjuncts, though their roles remain limited."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often missed or misdiagnosed because its symptoms can be vague and overlap with other pelvic conditions. Symptoms may appear separately, such as isolated anal pain or vulvodynia, which can lead to a delay in correct diagnosis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Pudendal neuralgia is frequently overlooked or misdiagnosed because its symptoms can be vague and easily mistaken for other conditions."
+        },
+        {
+          "src": "S8",
+          "quote": "As symptoms often appear separately—such as isolated chronic anal pain or vulvodynia—the diagnosis of pudendal neuralgia is frequently missed."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Pudendal neuralgia is frequently missed because its symptoms can appear in isolation, such as isolated chronic anal pain or vulvodynia.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "As symptoms often appear separately—such as isolated chronic anal pain or vulvodynia—the diagnosis of pudendal neuralgia is frequently missed."
+        }
+      ],
+      "name": "Vulvodynia or chronic anal pain"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Tricyclic antidepressants (such as amitriptyline) and gabapentinoids (such as gabapentin) are recommended as initial monotherapy for pain relief.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the preference for initial monotherapy with tri-tetracyclics or gabapentinoids"
+        },
+        {
+          "src": "S9",
+          "quote": "Tricyclic antidepressants (amitriptyline), serotonin-norepinephrine reuptake inhibitors (duloxetine), and antiepileptics (gabapentin) are used as initial monotherapy for PN."
+        }
+      ],
+      "name": "Tricyclic antidepressants and gabapentinoids",
+      "use": "Initial pain management",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Physiotherapy is considered to have likely relevance in management, though more controlled studies are needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the likely relevance (pending more controlled studies) of physiotherapy"
+        }
+      ],
+      "name": "Physiotherapy",
+      "use": "Management",
+      "watch": "Pending more controlled studies",
+      "standing": "In use"
+    },
+    {
+      "text": "Transcutaneous electrical nerve stimulation (TENS) has shown likely relevance in management, pending more controlled studies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the likely relevance (pending more controlled studies) of physiotherapy, TENS and cognitive behavioural therapy"
+        }
+      ],
+      "name": "Transcutaneous electrical nerve stimulation (TENS)",
+      "use": "Pain management",
+      "watch": "Pending more controlled studies",
+      "standing": "In use"
+    },
+    {
+      "text": "Pudendal nerve blocks are used for both diagnosis and pain relief. A randomized controlled trial found that adding a corticosteroid to the local anesthetic provided no additional benefit.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Pudendal nerve blocks are both diagnostic and therapeutic, with response rates up to 94%."
+        },
+        {
+          "src": "S18",
+          "quote": "Corticosteroids provide no additional therapeutic benefits compared with local anaesthetic and should therefore no longer be used."
+        }
+      ],
+      "name": "Pudendal nerve block",
+      "use": "Diagnosis and pain relief",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical decompression is an operation to relieve pressure on the pudendal nerve. It is considered a long-term effective treatment for patients who have not responded to other therapies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "surgery is a long term effective treatment"
+        },
+        {
+          "src": "S17",
+          "quote": "In this study we demonstrate that decompression of the pudendal nerve is an effective and safe treatment for cases of chronic pudendal neuralgia that have been unresponsive to analgesia and nerve blocks."
+        }
+      ],
+      "name": "Surgical decompression",
+      "use": "Pain relief in refractory cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Pudendal nerve neuromodulation uses an implanted device to stimulate the nerve. In a small feasibility study of 13 people, 10 reported more than 50% pain improvement after a trial period, and 5 of the 9 who had a permanent implant reported continued benefit at their last visit.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This feasibility study reports on the initial experience of using a wireless system to power an implanted lead at the pudendal nerve, StimWave®, to treat pudendal neuralgia."
+        },
+        {
+          "src": "S6",
+          "quote": "After the trial period, 10/13 (76.9%) had >50% improvement in pain with 6/13 (46.1%) reporting 100% pain improvement. Nine underwent permanent lead placement. At last postoperative visit (range, 6-83 days), 5/9 patients reported >50% pain improvement."
+        }
+      ],
+      "name": "Pudendal nerve neuromodulation",
+      "use": "Pudendal neuralgia",
+      "watch": "Evidence comes from a small feasibility study of 13 people.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Pudendal nerve entrapment syndrome is not an inherited condition. It is not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can significantly impact quality of life, particularly the ability to sit for extended periods. Pain is often worse when sitting and improves with standing or lying down.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinical characteristics include pelvic pain with sitting which increases throughout the day and decreases with standing or lying down"
+        }
+      ],
+      "title": "Daily activities"
+    },
+    {
+      "text": "Sexual function can be affected, with pain during intercourse (dyspareunia) and erectile dysfunction being very frequent symptoms. The condition is a reversible cause of some sexual dysfunctions.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dyspareunia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Erectile dysfunction: Very frequent (99-80%)."
+        },
+        {
+          "src": "S10",
+          "quote": "Pudendal nerve and/or artery entrapment, or pudendal neuralgia, is a reversible cause of multiple sexual dysfunctions."
+        }
+      ],
+      "title": "Sexual health"
+    },
+    {
+      "text": "Bladder and bowel function can be affected, with symptoms including frequent urination, pain during urination, and issues with anal sphincter control.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pollakisuria: Very frequent (99-80%). Dysuria: Very frequent (99-80%)."
+        },
+        {
+          "src": "S8",
+          "quote": "Both genders can experience a feeling of a foreign object in the rectum or anus, or issues related to external anal sphincter control."
+        }
+      ],
+      "title": "Bladder and bowel"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Do my symptoms fully meet the Nantes criteria for pudendal nerve entrapment syndrome?",
+        "What other conditions could be causing my symptoms, and how have they been ruled out?",
+        "What is the role of the diagnostic nerve block in confirming my diagnosis?"
+      ]
+    },
+    {
+      "when": "Discussing treatment",
+      "qs": [
+        "What are the first-line treatments you recommend, and what are the expected benefits and side effects?",
+        "If medication is not effective, what are the next steps, such as nerve blocks or physiotherapy?",
+        "What are the risks and benefits of more invasive options like pulsed radiofrequency or surgery?"
+      ]
+    },
+    {
+      "when": "Living with the condition",
+      "qs": [
+        "What lifestyle changes or ergonomic adjustments can help reduce my pain, especially when sitting?",
+        "How can this condition affect my sexual health, and what support is available?",
+        "What should I do if my symptoms change or worsen, and when should I seek urgent help?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact prevalence of the condition worldwide is unknown, and the estimated incidence is likely an underestimate due to the difficulty of diagnosis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: Unknown."
+        },
+        {
+          "src": "S8",
+          "quote": "The estimated incidence of PN is estimated to be 1 in 100,000 by the International Pudendal Neuropathy Association, though this is almost certainly an underestimate due to the complexity of diagnosing the condition."
+        }
+      ]
+    },
+    {
+      "text": "The long-term durability of treatments like pulsed radiofrequency and neuromodulation remains uncertain.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Pulsed radiofrequency and nerve stimulation techniques demonstrate promising results, with reported pain reduction in up to 95% of refractory cases, though long-term durability remains uncertain."
+        }
+      ]
+    },
+    {
+      "text": "There is a lack of high-quality comparative studies and randomized controlled trials to determine the best management strategy for this condition.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Despite the established recognition of PN, there is a paucity of high-quality comparative studies and randomized controlled trials assessing diagnostic accuracy and treatment efficacy."
+        }
+      ]
+    }
+  ]
+}

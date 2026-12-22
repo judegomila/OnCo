@@ -1,0 +1,430 @@
+{
+  "orpha": "35093",
+  "slug": "non-syndromic-sagittal-craniosynostosis",
+  "name": "Non-syndromic sagittal craniosynostosis",
+  "synonyms": [
+    "Isolated sagittal craniosynostosis",
+    "Isolated scaphocephaly",
+    "Non-syndromic sagittal suture synostosis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:35093",
+      "url": "https://www.orpha.net/en/disease/detail/35093",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Lee 2017: Management options of non-syndromic sagittal craniosynostosis",
+      "url": "https://doi.org/10.1016/j.jocn.2017.02.042",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Bernardino 2025: Anaesthetic management of a patient with isolated non-syndromic sagittal craniosynostosis undergoing cranial vault reconstruction in the sphinx position",
+      "url": "https://doi.org/10.1136/bcr-2025-266735",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Spazzapan 2024: Isolated Sagittal Craniosynostosis: A Comprehensive Review",
+      "url": "https://doi.org/10.3390/diagnostics14040435",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Bille 2023: The current understanding of germline predisposition in non-syndromic sagittal craniosynostosis: a systematic review",
+      "url": "https://doi.org/10.1007/s00381-022-05736-9",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Non-syndromic sagittal craniosynostosis is a rare condition where the sagittal suture fuses too early, altering the normal growth pattern of the skull. It is not part of a wider syndrome.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Sagittal craniosynostosis, a rare but fascinating craniofacial anomaly, presents a unique challenge for both diagnosis and treatment. This condition involves premature fusion of the sagittal suture, which alters the normal growth pattern of the skull and can affect neurological development."
+      },
+      {
+        "src": "S1",
+        "quote": "Non-syndromic sagittal craniosynostosis. ORPHA:35093. Also called: Isolated sagittal craniosynostosis; Isolated scaphocephaly; Non-syndromic sagittal suture synostosis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Non-syndromic sagittal craniosynostosis is a rare craniofacial condition caused by the premature fusion of the sagittal suture. This alters the normal growth pattern of the skull, leading to a characteristic long, narrow head shape known as scaphocephaly. The condition is isolated, meaning it is not associated with other syndromic features.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Sagittal craniosynostosis, a rare but fascinating craniofacial anomaly, presents a unique challenge for both diagnosis and treatment. This condition involves premature fusion of the sagittal suture, which alters the normal growth pattern of the skull and can affect neurological development. Sagittal craniosynostosis is characterised by a pronounced head shape, often referred to as scaphocephaly."
+        },
+        {
+          "src": "S1",
+          "quote": "Non-syndromic sagittal craniosynostosis. ORPHA:35093. Also called: Isolated sagittal craniosynostosis; Isolated scaphocephaly; Non-syndromic sagittal suture synostosis."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause of non-syndromic sagittal craniosynostosis remains unclear, but genetic factors are thought to play a significant role. A systematic review of 829 children found that a likely pathogenic or pathogenic germline variant was reported in 9.8% of those who underwent genetic testing. These variants were distributed across 50 different genes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The 25 records in combination included 829 children with non-syndromic sagittal craniosynostosis. A likely pathogenic or pathogenic germline variant was reported for 9.8% of the 827 patients for whom germline genetic testing was performed. The reported variants were distributed across 50 different genes, with more than one variant detected in 13 genes."
+        },
+        {
+          "src": "S4",
+          "quote": "Although the exact cause remains unclear, genetic factors are thought to play an important role. Mutations in genes such as FGFR2 and FGFR3, which disrupt the normal development of the skull, are suspected."
+        }
+      ]
+    },
+    {
+      "text": "The signs can include a long, narrow head shape, called scaphocephaly. The face and head may look uneven. The soft spot on the skull may stick out. In some cases, pressure inside the skull may rise. Spotting these signs early is important so treatment can start soon and work better. This condition usually appears in babies or newborns.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Sagittal craniosynostosis is characterised by a pronounced head shape, often referred to as scaphocephaly. Asymmetry of the face and head, protrusion of the fontanel, and increased intracranial pressure are common clinical manifestations. Early recognition of these features is crucial for early intervention, and understanding the aetiology is, therefore, essential."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on a combination of physical examination, medical history, and imaging studies. Ultrasound, computed tomography, magnetic resonance imaging, and three-dimensional reconstructions are used to visualise the prematurely fused sagittal suture.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Imaging studies such as ultrasound, computed tomography, magnetic resonance imaging, and three-dimensional reconstructions play a crucial role in visualising the prematurely fused sagittal suture. Clinicians also rely on a physical examination and medical history to confirm the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Treatment requires a multidisciplinary approach involving neurosurgery, craniofacial surgery, and paediatric care. Traditional treatment involves open reconstruction of the cranial vault to release the fused suture and allow normal skull growth. Minimally invasive techniques, such as endoscopic strip craniectomy, are increasingly used due to lower morbidity and shorter recovery times. No definitive guidelines for management have been established.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The treatment of sagittal craniosynostosis requires a multidisciplinary approach that includes neurosurgery, craniofacial surgery, and paediatric care. Traditional treatment consists of an open reconstruction of the cranial vault, where the fused suture is surgically released to allow normal growth of the skull. However, advances in minimally invasive techniques, such as endoscopic strip craniectomy, are becoming increasingly popular due to their lower morbidity and shorter recovery times."
+        },
+        {
+          "src": "S2",
+          "quote": "There have been various effective surgical procedures for the treatment of non-syndromic sagittal craniosynostosis, but no definitive guidelines for management have been established."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Head shape",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Dolichocephaly: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Dolichocephaly in 80-99% of cases"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A likely pathogenic or pathogenic germline variant was reported for 9.8% of the 827 patients for whom germline genetic testing was performed."
+        }
+      ],
+      "value": "Genetic variant found in 9.8% of tested children"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or neonatal period"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Australia: 1-5 / 10 000. Prevalence at birth, Australia: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 per 10,000 births in Australia"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The sagittal suture fuses too early.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This condition involves premature fusion of the sagittal suture, which alters the normal growth pattern of the skull and can affect neurological development."
+        }
+      ]
+    },
+    {
+      "text": "The premature fusion alters the normal growth pattern of the skull.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This condition involves premature fusion of the sagittal suture, which alters the normal growth pattern of the skull and can affect neurological development."
+        }
+      ]
+    },
+    {
+      "text": "The head shape is characterised as dolichocephaly or scaphocephaly.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "dolichocephaly: very frequent (99-80%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Sagittal craniosynostosis is characterised by a pronounced head shape, often referred to as scaphocephaly."
+        }
+      ]
+    },
+    {
+      "text": "Increased pressure inside the skull is an occasional finding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Increased intracranial pressure: Occasional (29-5%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can begin in the neonatal period or infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "At birth"
+    },
+    {
+      "text": "This condition can start in early life, including in newborn babies. In open surgery, the operation was usually done when babies were around six months old.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S2",
+          "quote": "Open surgical management was most commonly performed at six months of age by neurosurgeons (46%) and also by craniofacial surgeons (35%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "First months of life"
+    }
+  ],
+  "body": [
+    {
+      "text": "The premature fusion of the sagittal suture causes the skull to grow in an abnormal pattern, resulting in a long, narrow head shape (dolichocephaly/scaphocephaly). The occiput (back of the head) and frontal bossing (forehead) may be prominent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Dolichocephaly: Very frequent (99-80%). Prominent occiput: Occasional (29-5%). Frontal bossing: Occasional (29-5%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Sagittal craniosynostosis is characterised by a pronounced head shape, often referred to as scaphocephaly."
+        }
+      ],
+      "part": "Skull",
+      "name": "Head shape changes"
+    },
+    {
+      "text": "Increased pressure inside the skull is an occasional finding. The condition can affect neurological development.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Increased intracranial pressure: Occasional (29-5%)."
+        },
+        {
+          "src": "S4",
+          "quote": "This condition involves premature fusion of the sagittal suture, which alters the normal growth pattern of the skull and can affect neurological development."
+        }
+      ],
+      "part": "Brain",
+      "name": "Intracranial pressure"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made through a combination of physical examination, medical history, and imaging studies.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Imaging studies such as ultrasound, computed tomography, magnetic resonance imaging, and three-dimensional reconstructions play a crucial role in visualising the prematurely fused sagittal suture. Clinicians also rely on a physical examination and medical history to confirm the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Imaging is essential to confirm the diagnosis. Ultrasound, computed tomography, magnetic resonance imaging, and three-dimensional reconstructions are used to visualise the fused sagittal suture.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Imaging studies such as ultrasound, computed tomography, magnetic resonance imaging, and three-dimensional reconstructions play a crucial role in visualising the prematurely fused sagittal suture."
+        }
+      ]
+    },
+    {
+      "text": "In 9.8% of 827 patients who had germline genetic testing, a likely harmful or harmful change in a gene was found. We do not know the exact cause, but changes in genes are thought to be important.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A likely pathogenic or pathogenic germline variant was reported for 9.8% of the 827 patients for whom germline genetic testing was performed."
+        },
+        {
+          "src": "S4",
+          "quote": "although the exact cause remains unclear, genetic factors are thought to play an important role."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Open cranial vault reconstruction is the traditional surgical treatment. It involves releasing the fused suture and reshaping the skull to allow normal growth. A survey found this was the most common approach, with neurosurgeons often performing it around six months of age.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Traditional treatment consists of an open reconstruction of the cranial vault, where the fused suture is surgically released to allow normal growth of the skull."
+        },
+        {
+          "src": "S2",
+          "quote": "Open surgical management was most commonly performed at six months of age by neurosurgeons (46%) and also by craniofacial surgeons (35%)."
+        }
+      ],
+      "name": "Open cranial vault reconstruction",
+      "use": "To release the fused suture and reshape the skull",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Endoscopic strip craniectomy is a minimally invasive alternative that is becoming more popular due to its lower morbidity and shorter recovery times. In a survey, endoscopic approach was favored by craniofacial surgeons (35%).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, advances in minimally invasive techniques, such as endoscopic strip craniectomy, are becoming increasingly popular due to their lower morbidity and shorter recovery times."
+        },
+        {
+          "src": "S2",
+          "quote": "Open surgical approach was favored for patients younger than four months of age by neurosurgeons (50%), but endoscopic approach was favored by craniofacial surgeons (35%)."
+        }
+      ],
+      "name": "Endoscopic strip craniectomy",
+      "use": "A minimally invasive alternative to open surgery",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Planning the anaesthetic for a cranial vault operation needs care. The team must secure the airway, position the child well, choose a ventilation plan, keep pressure inside the skull steady, and watch for problems such as air entering the veins.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Anaesthetic key considerations for cranial vault reconstruction for patients with craniosynostosis include securing the airway, proper positioning, ventilation strategies, maintaining intracranial homeostasis, and careful monitoring of haemodynamics, temperature, and the occurrence of venous air embolism."
+        }
+      ],
+      "name": "Anaesthetic management",
+      "use": "To ensure safety during cranial vault reconstruction surgery",
+      "watch": "Requires careful monitoring for complications such as venous air embolism.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Non-syndromic sagittal craniosynostosis can be passed from a parent in an autosomal dominant way. It can also happen with no known pattern of inheritance. A review found that a likely harmful or harmful change in a gene was reported in 9.8% of 827 patients who had germline genetic testing. The changes were spread across 50 different genes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        },
+        {
+          "src": "S5",
+          "quote": "A likely pathogenic or pathogenic germline variant was reported for 9.8% of the 827 patients for whom germline genetic testing was performed. The reported variants were distributed across 50 different genes, with more than one variant detected in 13 genes."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [
+    {
+      "q": "Which surgical approach is preferred?",
+      "a": {
+        "text": "A survey found that neurosurgeons preferred an open operation for patients under four months old (50%). Craniofacial surgeons preferred an endoscopic operation (35%).",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Open surgical approach was favored for patients younger than four months of age by neurosurgeons (50%), but endoscopic approach was favored by craniofacial surgeons (35%)."
+          }
+        ]
+      },
+      "b": {
+        "text": "The same survey showed that when performing open surgery, neurosurgeons preferred pi or reversed pi procedures, whereas craniofacial surgeons most commonly performed total cranial vault remodeling.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "When performing an open surgical intervention, most neurosurgeons preferred pi or reversed pi procedure (27%), whereas total cranial vault remodeling was the most commonly performed procedure by craniofacial surgeons (37%)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of imaging is needed to confirm the diagnosis?",
+        "Is genetic testing recommended for my child?",
+        "What are the signs of increased intracranial pressure that we should watch for?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "Which surgical approach do you recommend and why?",
+        "What are the risks and benefits of open versus endoscopic surgery?",
+        "What is the expected recovery time after surgery?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "How will my child's head shape be monitored after surgery?",
+        "What follow-up appointments are needed?",
+        "Are there any long-term effects we should be aware of?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not know the exact cause of non-syndromic sagittal craniosynostosis. Changes in genes are thought to be important. Faults in genes such as fgfr2 and fgfr3 may disturb how the skull grows. Things in the environment and problems during pregnancy may also help cause the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "although the exact cause remains unclear, genetic factors are thought to play an important role. mutations in genes such as fgfr2 and fgfr3, which disrupt the normal development of the skull, are suspected. environmental factors and various insults during pregnancy can also contribute to the occurrence of the disease."
+        }
+      ]
+    },
+    {
+      "text": "There are no definitive guidelines for the management of this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There have been various effective surgical procedures for the treatment of non-syndromic sagittal craniosynostosis, but no definitive guidelines for management have been established."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "orpha": "584",
+  "slug": "mucopolysaccharidosis-type-7",
+  "name": "Mucopolysaccharidosis type 7",
+  "synonyms": [
+    "Beta-glucuronidase deficiency",
+    "MPS7",
+    "MPSVII",
+    "Mucopolysaccharidosis type VII",
+    "Sly disease"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:584",
+      "url": "https://www.orpha.net/en/disease/detail/584",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Grant 2024: Mucopolysaccharidosis type VII (Sly syndrome) - What do we know?",
+      "url": "https://doi.org/10.1016/j.ymgme.2024.108145",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Lee 2022: The first mucopolysaccharidosis type VII in a Taiwanese girl: A case report and review of the literature",
+      "url": "https://doi.org/10.1016/j.jfma.2021.07.024",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Qi 2019: Pharmacokinetic and Pharmacodynamic Modeling to Optimize the Dose of Vestronidase Alfa, an Enzyme Replacement Therapy for Treatment of Patients with Mucopolysaccharidosis Type VII: Results from Three Trials",
+      "url": "https://doi.org/10.1007/s40262-018-0721-y",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Furlan 2018: A new case report of severe mucopolysaccharidosis type VII: diagnosis, treatment with haematopoietic cell transplantation and prenatal diagnosis in a second pregnancy",
+      "url": "https://doi.org/10.1186/s13052-018-0566-x",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Du 2024: A de novo homozygous missense mutation of the GUSB gene leads to mucopolysaccharidosis type VII identification in a family with twice adverse pregnancy outcomes due to non-immune hydrops fetalis",
+      "url": "https://doi.org/10.1016/j.ymgmr.2023.101033",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Mucopolysaccharidosis type 7 (MPS VII) is a very rare, life-threatening condition that gets worse over time. It is caused by changes in a person's genes. These changes affect a cell part called a lysosome. In MPS VII, a shortage of an enzyme called beta-glucuronidase means waste called glycosaminoglycans builds up inside the body's cells. This enzyme is made by a gene called GUSB.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Mucopolysaccharidosis type VII (MPS VII) is an ultra-rare, life-threatening, progressive disease caused by genetic mutations that affect lysosomal storage/function."
+      },
+      {
+        "src": "S2",
+        "quote": "In MPS VII, intracellular glycosaminoglycans accumulate due to a deficiency in the lysosomal enzyme that is responsible for their degradation, β-glucuronidase, which is encoded by the GUSB gene."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adolescent, Antenatal, Childhood, Infancy, Neonatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "MPS VII is an ultra-rare, progressive lysosomal storage disorder caused by mutations in the GUSB gene, which leads to a deficiency of the enzyme beta-glucuronidase. This deficiency causes glycosaminoglycans to accumulate in cells.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mucopolysaccharidosis type VII (MPS VII) is an ultra-rare, life-threatening, progressive disease caused by genetic mutations that affect lysosomal storage/function."
+        },
+        {
+          "src": "S2",
+          "quote": "In MPS VII, intracellular glycosaminoglycans accumulate due to a deficiency in the lysosomal enzyme that is responsible for their degradation, β-glucuronidase, which is encoded by the GUSB gene."
+        }
+      ]
+    },
+    {
+      "text": "The condition is highly variable in its presentation, age of onset, and progression. The most distinguishing feature is non-immune hydrops fetalis, which can be detected during pregnancy. Other key features include skeletal deformities, enlarged liver and spleen, coarse facial features, and cognitive impairment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "MPS VII has a heterogeneous presentation. Features can manifest across multiple systems and can vary in severity, age of onset and progression."
+        },
+        {
+          "src": "S2",
+          "quote": "The single most distinguishing clinical feature of MPS VII is non-immune hydrops fetalis (NIHF), which presents during pregnancy."
+        },
+        {
+          "src": "S2",
+          "quote": "key features are skeletal deformities, hepatosplenomegaly, coarse facies, and cognitive impairment, although phenotypic variation is a hallmark."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be delayed because the condition is not always included in the work-up for hydrops fetalis, and swelling at birth can hide typical facial features. Diagnosis is confirmed by measuring low enzyme activity in white blood cells. Genetic testing can identify the cause.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "MPS VII is a very rare disease but it is possible that some cases go undiagnosed for several reasons, including that MPS VII, and other lysosomal storage diseases, are not included in the work-up for NIHF in many institutions, and the presence of anasarca at birth may be confounding for the recognition of the typical facial characteristics of the disease."
+        },
+        {
+          "src": "S3",
+          "quote": "Then, we checked the leukocyte β-glucuronidase activity for MPS VII and showed extremely low, therefore confirmed the diagnosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Afterward, the molecular analysis showed two heterozygous genetic variants of c.104C > A and c.1454C > T in trans in the GUSB gene (NM_000181.4) which were the causes for MPS VII."
+        }
+      ]
+    },
+    {
+      "text": "Current treatments include enzyme replacement therapy with vestronidase alfa and hematopoietic stem cell transplantation. Vestronidase alfa is approved in the US and EU. The effectiveness of stem cell transplantation is not yet fully established, and treatment should be individualized for each patient.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Current treatments include hematopoietic stem cell transplantation and enzyme replacement therapy with vestronidase alfa."
+        },
+        {
+          "src": "S4",
+          "quote": "Vestronidase alfa, a recombinant human GUS, is an enzyme replacement therapy approved in the US and EU for the treatment of MPS VII."
+        },
+        {
+          "src": "S5",
+          "quote": "It is not possible to draw conclusions about the efficacy of HCT in MPS VII."
+        },
+        {
+          "src": "S2",
+          "quote": "Care should be individualized for each patient."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "MPS VII has an estimated prevalence of <1:1,000,000 and accounts for <3% of all MPS diagnoses."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Most distinguishing feature",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The single most distinguishing clinical feature of MPS VII is non-immune hydrops fetalis (NIHF), which presents during pregnancy."
+        }
+      ],
+      "value": "Non-immune hydrops fetalis"
+    },
+    {
+      "text": "Approved treatment",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Vestronidase alfa, a recombinant human GUS, is an enzyme replacement therapy approved in the US and EU for the treatment of MPS VII."
+        }
+      ],
+      "value": "Vestronidase alfa"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A shortage of the enzyme beta-glucuronidase is linked to the GUSB gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In MPS VII, intracellular glycosaminoglycans accumulate due to a deficiency in the lysosomal enzyme that is responsible for their degradation, β-glucuronidase, which is encoded by the GUSB gene."
+        }
+      ]
+    },
+    {
+      "text": "Without enough of this enzyme, waste products called glycosaminoglycans build up inside the body's cells.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In MPS VII, intracellular glycosaminoglycans accumulate due to a deficiency in the lysosomal enzyme that is responsible for their degradation, β-glucuronidase, which is encoded by the GUSB gene."
+        }
+      ]
+    },
+    {
+      "text": "This build-up affects multiple body systems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "MPS VII has a heterogeneous presentation. Features can manifest across multiple systems and can vary in severity, age of onset and progression."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Non-immune hydrops fetalis (fluid build-up) can present during pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The single most distinguishing clinical feature of MPS VII is non-immune hydrops fetalis (NIHF), which presents during pregnancy."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Symptoms usually become apparent within the first month of life, including coarse facial features and organ enlargement.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "MPS VII usually presents within one month of life and become more prominent at 3 to 4 years of age; key features are skeletal deformities, hepatosplenomegaly, coarse facies, and cognitive impairment, although phenotypic variation is a hallmark."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Features become more prominent between 3 and 4 years of age, including skeletal deformities and cognitive impairment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "MPS VII usually presents within one month of life and become more prominent at 3 to 4 years of age; key features are skeletal deformities, hepatosplenomegaly, coarse facies, and cognitive impairment, although phenotypic variation is a hallmark."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Early childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Scoliosis is very common, and joint stiffness is frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint stiffness: Frequent (79-30%)."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Skeletal system"
+    },
+    {
+      "text": "Enlargement of the liver and spleen (hepatosplenomegaly) is a frequent feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Splenomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "key features are skeletal deformities, hepatosplenomegaly, coarse facies, and cognitive impairment, although phenotypic variation is a hallmark."
+        }
+      ],
+      "part": "Liver and spleen",
+      "name": "Abdomen"
+    },
+    {
+      "text": "Cognitive impairment is very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "key features are skeletal deformities, hepatosplenomegaly, coarse facies, and cognitive impairment, although phenotypic variation is a hallmark."
+        }
+      ],
+      "part": "Brain and development",
+      "name": "Nervous system"
+    },
+    {
+      "text": "Recurrent respiratory infections are very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Recurrent respiratory infections: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Lungs and breathing",
+      "name": "Respiratory system"
+    },
+    {
+      "text": "Coarse facial features and a flat face are very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Coarse facial features: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Flat face: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Head and face"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Ultrasound is an ideal method for diagnosing hydrops fetalis during pregnancy.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The ultrasound is an ideal method for diagnosing hydrops fetalis during pregnancy."
+        }
+      ]
+    },
+    {
+      "text": "Urine tests can show elevated levels of glycosaminoglycans, which is a sign of the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "MPS was suspected and urine glycosaminoglycans (GAGs) elevated were noted."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis is confirmed by measuring very low levels of the enzyme β-glucuronidase in white blood cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Then, we checked the leukocyte β-glucuronidase activity for MPS VII and showed extremely low, therefore confirmed the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can find changes in the GUSB gene, which causes the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Afterward, the molecular analysis showed two heterozygous genetic variants of c.104C > A and c.1454C > T in trans in the GUSB gene (NM_000181.4) which were the causes for MPS VII."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be delayed because the condition is not always included in the work-up for hydrops fetalis, and swelling at birth can hide typical facial features.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "MPS VII is a very rare disease but it is possible that some cases go undiagnosed for several reasons, including that MPS VII, and other lysosomal storage diseases, are not included in the work-up for NIHF in many institutions, and the presence of anasarca at birth may be confounding for the recognition of the typical facial characteristics of the disease."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Enzyme tests can be used to check for other mucopolysaccharidoses (MPS I, II, IIIB, IVA, and VI).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The leukocyte enzymatic analyses for MPS I, MPS II, MPS IIIB, MPS IVA, and MPS VI were all normal."
+        }
+      ],
+      "name": "Other mucopolysaccharidoses"
+    },
+    {
+      "text": "Non-immune hydrops fetalis can be caused by many other genetic disorders.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Non-immune hydrops fetalis (NIHF) is a common and severe manifestation of many genetic disorders."
+        }
+      ],
+      "name": "Other causes of hydrops fetalis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Vestronidase alfa is an enzyme replacement therapy. It has been shown to reduce glycosaminoglycans in urine. It is approved in the US and EU for MPS VII.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Vestronidase alfa, a recombinant human GUS, is an enzyme replacement therapy approved in the US and EU for the treatment of MPS VII."
+        },
+        {
+          "src": "S4",
+          "quote": "A standard inhibitory maximal effect model reasonably explained the observed pharmacological PD responses of reduction in urinary GAGs from pretreatment baseline, which appeared to have reached the plateau of maximal effect at the 4 mg/kg QOW dose."
+        }
+      ],
+      "name": "Vestronidase alfa",
+      "use": "Enzyme replacement therapy",
+      "watch": "",
+      "standing": "Approved"
+    }
+  ],
+  "family": [
+    {
+      "text": "MPS VII is inherited in an autosomal recessive pattern. This means a child must inherit two copies of the mutated gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with MPS VII may experience cognitive impairment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Development and learning"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic mutation causing my child's MPS VII?",
+        "What are the expected symptoms and how will they progress?",
+        "What treatments are available and what are their benefits and risks?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How will we know if the treatment is working?",
+        "What side effects should we watch for?",
+        "How often will my child need check-ups and tests?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "What are the chances of my other children or future children having MPS VII?",
+        "What support services are available for our family?",
+        "How can we manage my child's condition at home?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not possible to draw conclusions about the effectiveness of hematopoietic stem cell transplantation in MPS VII.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is not possible to draw conclusions about the efficacy of HCT in MPS VII."
+        }
+      ]
+    },
+    {
+      "text": "Comprehensive information on the disease is limited due to its rarity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Given the rarity of MPS VII, comprehensive information on the disease is limited and we present a review of the current understanding."
+        }
+      ]
+    },
+    {
+      "text": "We need agreed-upon rules for managing and treating MPS VII. Bringing together expert knowledge and experience, such as through the MPS VII Disease Monitoring Program, could greatly benefit patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Development of consensus guidelines for MPS VII management and treatment is needed, as consolidation of expert knowledge and experience (for example, through the MPS VII Disease Monitoring Program) may provide a significant positive impact to patients."
+        }
+      ]
+    }
+  ]
+}

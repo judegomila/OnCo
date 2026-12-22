@@ -1,0 +1,660 @@
+{
+  "orpha": "95455",
+  "slug": "stevens-johnson-syndrome-toxic-epidermal-necrolysis-spectrum",
+  "name": "Stevens-Johnson syndrome/toxic epidermal necrolysis spectrum",
+  "synonyms": [
+    "Epidermal necrolysis",
+    "SJS-TEN"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:95455",
+      "url": "https://www.orpha.net/en/disease/detail/95455",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ferrell 2008: Carbamazepine, HLA-B*1502 and risk of Stevens-Johnson syndrome and toxic epidermal necrolysis: US FDA recommendations",
+      "url": "https://doi.org/10.2217/14622416.9.10.1543",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Frantz 2021: Stevens-Johnson Syndrome and Toxic Epidermal Necrolysis: A Review of Diagnosis and Management",
+      "url": "https://doi.org/10.3390/medicina57090895",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "John 2002: Amniotic membrane in the surgical management of acute toxic epidermal necrolysis",
+      "url": "https://doi.org/10.1016/s0161-6420(01)00900-9",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Lerch 2018: Current Perspectives on Stevens-Johnson Syndrome and Toxic Epidermal Necrolysis",
+      "url": "https://doi.org/10.1007/s12016-017-8654-z",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Lee 2017: Long-term complications of Stevens-Johnson syndrome/toxic epidermal necrolysis (SJS/TEN): the spectrum of chronic problems in patients who survive an episode of SJS/TEN necessitates multidisciplinary follow-up",
+      "url": "https://doi.org/10.1111/bjd.15360",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Hasegawa 2020: Recent advances in managing and understanding Stevens-Johnson syndrome and toxic epidermal necrolysis",
+      "url": "https://doi.org/10.12688/f1000research.24748.1",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Schneider 2017: Stevens-Johnson Syndrome and Toxic Epidermal Necrolysis: A Concise Review with a Comprehensive Summary of Therapeutic Interventions Emphasizing Supportive Measures",
+      "url": "https://doi.org/10.1007/s12325-017-0530-y",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "González-Herrada 2017: Cyclosporine Use in Epidermal Necrolysis Is Associated with an Important Mortality Reduction: Evidence from Three Different Approaches",
+      "url": "https://doi.org/10.1016/j.jid.2017.05.022",
+      "kind": "review"
+    },
+    "S25": {
+      "label": "Lee 2017: Cyclosporine treatment for Stevens-Johnson syndrome/toxic epidermal necrolysis: Retrospective analysis of a cohort treated in a specialized referral center",
+      "url": "https://doi.org/10.1016/j.jaad.2016.07.048",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Stevens-Johnson syndrome and toxic epidermal necrolysis are severe, usually drug-triggered reactions that cause the top layer of skin and the lining of the mouth, eyes and genitals to blister and peel. They can affect people of any age and are a medical emergency.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Stevens-Johnson syndrome (SJS) and toxic epidermal necrolysis (TEN) are considered a delayed-type hypersensitivity reaction to drugs. They represent true medical emergencies and an early recognition and appropriate management is decisive for the survival."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: All ages."
+      },
+      {
+        "src": "S3",
+        "quote": "Subsequent cutaneous and mucosal involvement is universal and typically appears as erythematous macules or atypical target lesions on the trunk that progress to become confluent areas of erythema with dusky centers, flaccid blisters with a positive Nikolsky sign, and sheets of denuded epidermis."
+      },
+      {
+        "src": "S10",
+        "quote": "SJS/TEN manifest with an \"influenza-like\" prodromal phase (malaise, fever), followed by painful cutaneous and mucous membrane (ocular, oral, and genital) lesions, and other systemic symptoms."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "SJS and TEN are severe, life-threatening mucocutaneous reactions on the same spectrum, classified by the percentage of body surface area where the skin detaches: less than 10% is SJS, 10-30% is overlap, and more than 30% is TEN. They are usually triggered by a drug, with infections such as Mycoplasma pneumoniae also implicated, and in up to 15-30% of cases no cause can be found.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "SJS/TEN are considered to be on the same spectrum of diseases with different severities. They are classified by the percentage of skin detachment area."
+        },
+        {
+          "src": "S14",
+          "quote": "SJS/TEN are mainly drug-induced diseases. The most frequently causative drugs include antibiotics, allopurinol, non-steroidal anti-inflammatory drugs, and antiepileptic drugs."
+        },
+        {
+          "src": "S3",
+          "quote": "Drugs are the most common trigger of SJS/TEN, but infection, most commonly Mycoplasma pneumonia , has also been implicated. In up to 15–30% of cases, no offending agent can be identified."
+        },
+        {
+          "src": "S14",
+          "quote": "Table 1. Classification of SJS/TEN. Diagnosis Skin detachment area (%) SJS <10 SJS/TEN overlap 10–30 TEN >30 SJS, Stevens-Johnson syndrome; TEN, toxic epidermal necrolysis"
+        }
+      ]
+    },
+    {
+      "text": "The reaction is believed to be a T-cell-mediated hypersensitivity in which drug-specific cytotoxic T cells kill skin cells (keratinocytes) through several pathways, including granulysin, the perforin/granzyme pathway, and a form of programmed cell death called necroptosis. The exact mechanism is not fully understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "They are believed to be T-cell-mediated, type IV hypersensitivity reactions."
+        },
+        {
+          "src": "S3",
+          "quote": "While the triggers of these diseases have been well-documented, their pathophysiology has still not been fully elucidated."
+        },
+        {
+          "src": "S14",
+          "quote": "Skin detachment in SJS/TEN skin lesions is caused by extensive epidermal cell death, which has been considered to be apoptosis via the Fas-FasL pathway or perforin/granzyme pathway. We reported that necroptosis, i.e. programmed necrosis, also contributes to epidermal cell death."
+        },
+        {
+          "src": "S3",
+          "quote": "Chung et al. analyzed the blister fluid of SJS/TEN patients and found that granulysin levels were 2–4 times higher than perforin, granzyme B, and sFasL."
+        }
+      ]
+    },
+    {
+      "text": "The disease begins with an influenza-like prodrome of fever, malaise, sore throat and cough, followed by a rash of atypical target lesions that progress to flaccid blisters and sheets of denuded skin. Mucosal involvement is nearly universal, with the mouth, eyes and genitals most commonly affected, and can lead to long-term complications such as dry eyes, scarring and strictures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cutaneous involvement is preceded by a prodromal stage of symptoms, such as fever, malaise, sore throat, and cough in a majority of cases."
+        },
+        {
+          "src": "S3",
+          "quote": "Subsequent cutaneous and mucosal involvement is universal and typically appears as erythematous macules or atypical target lesions on the trunk that progress to become confluent areas of erythema with dusky centers, flaccid blisters with a positive Nikolsky sign, and sheets of denuded epidermis."
+        },
+        {
+          "src": "S10",
+          "quote": "Nasopharyngeal, esophageal, and genital mucosal involvement with blisters, erosions as well as secondary development of strictures also play a role."
+        },
+        {
+          "src": "S14",
+          "quote": "The involvement of the eyes often relates to sequelae such as dry eyes, visual acuity, conjunctivitis, corneal erosions, and trichiasis."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on clinical assessment and skin biopsy, which shows full-thickness epidermal necrosis. It can be difficult to distinguish from erythema multiforme major, which can have identical histopathology, and from other blistering conditions. A severity score called SCORTEN is used to estimate prognosis.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Skin biopsy is often essential in distinguishing SJS/TEN from clinical mimics. The characteristic pathologic finding is full-thickness epidermal necrosis."
+        },
+        {
+          "src": "S3",
+          "quote": "The distinction between SJS/TEN and EMM is difficult to make because their histopathology can be identical."
+        },
+        {
+          "src": "S14",
+          "quote": "The severity-of-illness score for TEN (SCORTEN) is widely used to predict mortality for SJS/TEN."
+        }
+      ]
+    },
+    {
+      "text": "Management is a multidisciplinary emergency. The most important step is to stop the suspected drug and provide intensive supportive care in a specialized unit, including fluid and nutrition management, wound care, infection control and eye care. There is no agreed standard for drug therapy; cyclosporine and a combination of IVIg and corticosteroids have shown the most promise in studies.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The acute management of SJS/TEN requires a multidisciplinary approach. Immediate withdrawal of potentially causative drugs is mandatory. Prompt referral to an appropriate medical center for specific supportive treatment is of utmost importance."
+        },
+        {
+          "src": "S3",
+          "quote": "Removal of the offending agent and supportive care are the mainstays in treatment of SJS/TEN."
+        },
+        {
+          "src": "S3",
+          "quote": "The most efficacious treatments appear to be cyclosporine and a combination of corticosteroids with IVIg. Both have shown statistically significant improvements to patient mortality."
+        },
+        {
+          "src": "S15",
+          "quote": "Supportive care in a burn intensive care unit is recommended, with a focus on assessment and management of airway, renal function, fluid and electrolyte balance, nutrition, skin and ocular surfaces, pain control, and prevention of infection."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per million per year"
+    },
+    {
+      "text": "How it is classified",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "SJS/TEN are considered to be on the same spectrum of diseases with different severities. They are classified by the percentage of skin detachment area."
+        }
+      ],
+      "value": "By skin detachment"
+    },
+    {
+      "text": "Most common trigger",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Drugs are the most common trigger of SJS/TEN, but infection, most commonly Mycoplasma pneumonia , has also been implicated."
+        }
+      ],
+      "value": "Drugs"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Stevens-Johnson Syndrome (SJS) and Toxic Epidermal Necrolysis (TEN) are serious skin emergencies. They cause the top layer of skin to die and peel off. Getting help quickly is vital for survival. A fast-spreading, painful rash with blisters and peeling skin needs urgent medical care.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Stevens-Johnson Syndrome (SJS) and Toxic Epidermal Necrolysis (TEN) are dermatologic emergencies characterized by widespread epidermal necrolysis and sloughing."
+        },
+        {
+          "src": "S10",
+          "quote": "They represent true medical emergencies and an early recognition and appropriate management is decisive for the survival."
+        },
+        {
+          "src": "S3",
+          "quote": "Subsequent cutaneous and mucosal involvement is universal and typically appears as erythematous macules or atypical target lesions on the trunk that progress to become confluent areas of erythema with dusky centers, flaccid blisters with a positive Nikolsky sign, and sheets of denuded epidermis."
+        }
+      ],
+      "sign": "A rapidly spreading painful rash with blisters and skin peeling"
+    }
+  ],
+  "how": [
+    {
+      "text": "A trigger, usually a medicine but sometimes an infection, is introduced into the body.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Drugs are the most common trigger of SJS/TEN, but infection, most commonly Mycoplasma pneumonia , has also been implicated."
+        }
+      ]
+    },
+    {
+      "text": "The dead skin and mucous membranes blister and peel away, causing the characteristic widespread rash and mucosal sores.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Subsequent cutaneous and mucosal involvement is universal and typically appears as erythematous macules or atypical target lesions on the trunk that progress to become confluent areas of erythema with dusky centers, flaccid blisters with a positive Nikolsky sign, and sheets of denuded epidermis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can occur at any age, from infancy to old age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Any age"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin is the main part affected, with widespread blisters, red patches and areas where the top layer peels off. After healing, changes in skin colour and scarring can occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Subsequent cutaneous and mucosal involvement is universal and typically appears as erythematous macules or atypical target lesions on the trunk that progress to become confluent areas of erythema with dusky centers, flaccid blisters with a positive Nikolsky sign, and sheets of denuded epidermis."
+        },
+        {
+          "src": "S1",
+          "quote": "Hyperpigmentation of the skin: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Atypical scarring of skin: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The eyes are very commonly affected, with redness, dryness, sores on the cornea and, in severe cases, scarring that can lead to blindness. Early and ongoing eye care is essential.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ocular involvement also occurs frequently, with severity ranging from conjunctival hyperemia to complete epidermal sloughing of the ocular surface. Early consultation with an ophthalmologist is essential to prevent long-term ocular sequelae."
+        },
+        {
+          "src": "S14",
+          "quote": "The involvement of the eyes often relates to sequelae such as dry eyes, visual acuity, conjunctivitis, corneal erosions, and trichiasis. In severe cases, ocular sequelae can reach as far as blindness."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The mouth, throat and genitals are frequently involved, with sores and blisters. This can lead to scarring and narrowing (strictures) of the throat, esophagus and genitals.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Oral involvement is most common, with mucositis and ulceration occurring in up to 100% of cases."
+        },
+        {
+          "src": "S10",
+          "quote": "Nasopharyngeal, esophageal, and genital mucosal involvement with blisters, erosions as well as secondary development of strictures also play a role."
+        }
+      ],
+      "part": "Mouth, throat and genitals",
+      "name": "Mouth, throat and genitals"
+    },
+    {
+      "text": "Other organs can also be affected. The liver and kidneys can be damaged, and the lungs can become involved. In the acute phase, a serious bloodstream infection (sepsis) is a leading cause of illness and death.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Pulmonary and hepatic involvement is frequent."
+        },
+        {
+          "src": "S10",
+          "quote": "However, in the acute phase, septicemia is a leading cause of morbidity and fatality."
+        },
+        {
+          "src": "S14",
+          "quote": "SJS/TEN can also cause several complications in the liver, kidneys, and respiratory tract."
+        }
+      ],
+      "part": "Liver, kidneys and lungs",
+      "name": "Liver, kidneys and lungs"
+    }
+  ],
+  "checks": [
+    {
+      "text": "An eye specialist (ophthalmologist) should be consulted early, as eye problems can be long-lasting.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Early consultation with an ophthalmologist is essential to prevent long-term ocular sequelae."
+        },
+        {
+          "src": "S15",
+          "quote": "In addition to dermatologic consultation, ophthalmologic consultation is essential."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmology review",
+      "who": "All patients",
+      "start": "Early",
+      "repeat": "Early"
+    },
+    {
+      "text": "A severity score called SCORTEN should be calculated on day 1 and day 3 of hospitalization.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "SCORTEN should be assessed within the first 24 hours after admission and again on day 3."
+        },
+        {
+          "src": "S15",
+          "quote": "Calculate SCORTEN on days 1 and 3 of hospitalization"
+        }
+      ],
+      "organ": "Overall severity",
+      "test": "SCORTEN score",
+      "who": "All patients",
+      "start": "On admission",
+      "repeat": "On day 1 and day 3"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made by a doctor examining the skin and taking a skin biopsy. The biopsy shows widespread death of the top layer of skin (full-thickness epidermal necrosis).",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Skin biopsy is often essential in distinguishing SJS/TEN from clinical mimics. The characteristic pathologic finding is full-thickness epidermal necrosis."
+        },
+        {
+          "src": "S10",
+          "quote": "The diagnosis of different degrees of epidermal necrolysis is based on the clinical assessment in conjunction with the corresponding histopathology."
+        }
+      ]
+    },
+    {
+      "text": "It can be difficult to diagnose early, as the first symptoms can look like a mild drug rash or erythema multiforme. It can also be hard to tell apart from erythema multiforme major, which can look identical under the microscope.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Although SJS/TEN is a severe disease, clinical manifestations of early stage SJS/TEN are occasionally undistinguishable from those of maculopapular exanthema and erythema multiforme."
+        },
+        {
+          "src": "S3",
+          "quote": "The distinction between SJS/TEN and EMM is difficult to make because their histopathology can be identical."
+        }
+      ]
+    },
+    {
+      "text": "Finding the cause is a key part of the diagnosis. A careful history is taken, as symptoms usually appear within 8 weeks of starting a new drug. Specialized scoring tools can help identify the likely culprit drug.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A thorough history is important to identify the causative agent, as symptoms typically present within 8 weeks of beginning therapy, with most cases appearing between 4 days and 4 weeks of starting a drug."
+        },
+        {
+          "src": "S3",
+          "quote": "If history is not sufficient to ascertain the causative drug, a number of causality assessment tools (CATs) can be useful."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Erythema multiforme major (EMM) can look very much like SJS or TEN. Doctors once thought they were the same illness. They can look similar under a microscope. So, the diagnosis must be based on the overall clinical picture.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Importantly, EMM and SJS/TEN were historically classified as existing on the same disease spectrum, as the clinical and histopathologic presentation of these diseases can be similar, but were later determined to be distinct diseases. Thus, the diagnosis must be made on clinical parameters."
+        }
+      ],
+      "name": "Erythema multiforme major"
+    },
+    {
+      "text": "Staphylococcal scalded skin syndrome (SSSS) can look similar, but a skin biopsy can tell them apart. In SSSS, the skin splits at a higher level, just under the surface. In SJS or TEN, it splits at the junction between the skin and the layer below.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "SJS/TEN can be distinguished from SSSS by the level of epidermal detachment, which is subcorneal in SSSS and at the dermo-epidermal junction in SJS/TEN."
+        }
+      ],
+      "name": "Staphylococcal scalded skin syndrome"
+    },
+    {
+      "text": "Other blistering skin conditions, such as pemphigus vulgaris and linear IgA bullous dermatosis, can also look similar.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This includes other desquamating and vesiculobullous dermatoses, such as pemphigus vulgaris, linear IgA bullous dermatosis, staphylococcal scalded skin syndrome (SSSS), and erythema multiforme major (EMM)."
+        }
+      ],
+      "name": "Other blistering skin conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Stopping the medicine that caused the reaction is the single most important treatment. It should be done as soon as the reaction is suspected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The management of SJS/TEN is multifaceted and begins with identification and cessation of the causative agent."
+        },
+        {
+          "src": "S15",
+          "quote": "Identification and early withdrawal of the offending medication(s) is the most important action in caring for a patient with SJS/TEN"
+        }
+      ],
+      "name": "Stopping the causative drug",
+      "use": "To stop the reaction from getting worse",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Intensive supportive care in a specialized unit, such as a burn unit, is the foundation of treatment. This includes managing fluids and nutrition, careful wound care, pain relief and preventing infection.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Supportive care is the mainstay of treatment for patients with SJS/TEN and includes cessation of the causative drug, fluid and electrolyte management, infection control, and wound care."
+        },
+        {
+          "src": "S15",
+          "quote": "Supportive care in a burn intensive care unit is recommended, with a focus on assessment and management of airway, renal function, fluid and electrolyte balance, nutrition, skin and ocular surfaces, pain control, and prevention of infection."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To keep the patient stable and prevent complications while the skin heals",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Several studies and meta-analyses have found cyclosporine is associated with a lower death rate than expected. However, the studies are small and more research is needed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cyclosporine has shown positive results in a number of studies to this point."
+        },
+        {
+          "src": "S17",
+          "quote": "All three approaches consistently show that CsA reduces the mortality in epidermal necrolysis patients."
+        },
+        {
+          "src": "S14",
+          "quote": "However, the number of reported patients is small. Further studies are required to validate the efficacy of cyclosporine."
+        }
+      ],
+      "name": "Cyclosporine",
+      "use": "To reduce the severity of the reaction",
+      "watch": "The evidence is from small studies.",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravenous immunoglobulin (IVIg) is a treatment. Its use is controversial. Some studies show no benefit on its own. But one study found that combining IVIg with corticosteroids was associated with a lower death rate in SJS/TEN overlap and TEN.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The role of IVIg has also been controversial, and there appears to be no mortality benefit associated with monotherapy."
+        },
+        {
+          "src": "S3",
+          "quote": "The only therapy that showed statistically significant improvements in outcomes was the combination of IVIg and corticosteroids, with an SMR of 0.53 (95% CI, 0.31–0.93)."
+        }
+      ],
+      "name": "Intravenous immunoglobulin (IVIg)",
+      "use": "To treat the immune reaction, often combined with corticosteroids",
+      "watch": "Evidence for its benefit on its own is conflicting.",
+      "standing": "In use"
+    },
+    {
+      "text": "Amniotic membrane transplantation is a surgical procedure where a membrane is placed on the eye or eyelid to help it heal. It has been used successfully in cases of severe eye involvement.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Conclusions These are the first cases of acute toxic epidermal necrolysis treated with amniotic membrane transplantation and the first use of the procedure on external eyelid surfaces with good healing of the eyelids. This new treatment for acute toxic epidermal necrolysis preserves normal ocular and eyelid surfaces and may prevent blindness."
+        }
+      ],
+      "name": "Amniotic membrane transplantation",
+      "use": "To help the eye and eyelids heal and prevent blindness",
+      "watch": "Based on a small number of case reports.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "SJS or TEN is not an inherited condition. It is a reaction to a trigger, usually a medicine. However, some people have a genetic makeup that makes them more likely to have a severe reaction to certain drugs. For example, people with a specific gene called HLA-B*15:02 are at higher risk of a severe reaction to carbamazepine, a medicine for epilepsy. Because of this, testing for this gene is recommended for people of Asian descent before they are given carbamazepine.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S2",
+          "quote": "Owing to recent data implicating the HLA allele B*1502 as a marker for carbamazepine-induced Stevens-Johnson syndrome and toxic epidermal necrolysis in Han Chinese, the FDA recommends genotyping all Asians for the allele."
+        },
+        {
+          "src": "S14",
+          "quote": "In 2004, Chung et al. reported on a strong relationship between human leukocyte antigen (HLA)-B*15:02 and carbamazepine (CBZ)-induced SJS/TEN in a Han Chinese population."
+        }
+      ],
+      "q": "Is this condition inherited? Can my children get it?"
+    }
+  ],
+  "living": [
+    {
+      "text": "After the acute illness, survivors can have long-term problems that need ongoing care. These can include problems with the skin, mouth, genitals and eyes, as well as the lungs and gut. A multidisciplinary team is important for follow-up.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Studies of long-term SJS/TEN outcomes mostly focus on mucocutaneous and ocular complications. However, other internal organs, such as the respiratory tract and gastrointestinal tract, can be affected."
+        },
+        {
+          "src": "S13",
+          "quote": "An appreciation of the 'chronic' phase of SJS/TEN is needed by clinicians caring for individuals who have survived the acute illness."
+        }
+      ],
+      "title": "Long-term health"
+    },
+    {
+      "text": "The trauma of the illness and the visible changes to the skin can have a significant impact on a person's mental health. Depression and anxiety can occur.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Psychological sequelae are also frequent following the trauma of widespread epidermal necrolysis."
+        },
+        {
+          "src": "S1",
+          "quote": "Depression: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anxiety: Frequent (79-30%)."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "During the acute illness",
+      "qs": [
+        "What is the most likely cause of this reaction, and how certain are you?",
+        "What is the SCORTEN score, and what does it mean for the expected severity?",
+        "Which medicines have been stopped, and are there any others we should be aware of?",
+        "What is the plan for wound care and pain management?"
+      ]
+    },
+    {
+      "when": "Before discharge",
+      "qs": [
+        "What long-term problems should we watch for, and how will they be monitored?",
+        "Who will be involved in the follow-up care, and how often will we need to see them?",
+        "What signs of a new reaction or infection should make us seek urgent help?",
+        "Which medicines should be permanently avoided, and how will this be recorded?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Is there a genetic test that can show if other family members are at higher risk?",
+        "What support is available for the emotional and psychological impact of this illness?",
+        "How can we help with the long-term care and follow-up appointments?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact way in which a drug or infection triggers the immune reaction that leads to skin death is not fully understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "While the triggers of these diseases have been well-documented, their pathophysiology has still not been fully elucidated."
+        }
+      ]
+    },
+    {
+      "text": "There is no agreed-upon standard treatment. The best combination of medicines, if any, to use alongside supportive care is still a matter of debate.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Due to the rarity of the disease, few prospective studies have analyzed the efficacy of specific adjunctive therapies for SJS/TEN. As a result, there is no established standard of care pertaining to pharmacologic treatment."
+        },
+        {
+          "src": "S14",
+          "quote": "The optimal therapeutic strategy in SJS/TEN is still controversial."
+        }
+      ]
+    },
+    {
+      "text": "There are no reliable blood tests or other biomarkers that can be used to diagnose the condition early or predict how severe it will be. Several potential markers are being researched but are not yet used in the clinic.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Although SJS/TEN is a severe disease, clinical manifestations of early stage SJS/TEN are occasionally undistinguishable from those of maculopapular exanthema and erythema multiforme. However, useful biomarkers for the diagnosis or the prediction of severity have not been well established."
+        },
+        {
+          "src": "S14",
+          "quote": "These biomarkers are now in the research phase and have not been used in the clinic yet."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+  "orpha": "98977",
+  "slug": "juvenile-glaucoma",
+  "name": "Juvenile glaucoma",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:98977",
+      "url": "https://www.orpha.net/en/disease/detail/98977",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kotaniemi 2007: Occurrence and management of ocular hypertension and secondary glaucoma in juvenile idiopathic arthritis-associated uveitis: An observational series of 104 patients",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19668522/",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ciociola 2022: Juvenile open angle glaucoma: current diagnosis and management",
+      "url": "https://doi.org/10.1097/icu.0000000000000813",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Selvan 2022: Juvenile-onset open-angle glaucoma - A clinical and genetic update",
+      "url": "https://doi.org/10.1016/j.survophthal.2021.09.001",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Gupta 2017: The inheritance of juvenile onset primary open angle glaucoma",
+      "url": "https://doi.org/10.1111/cge.12906",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Wang 2025: Schlemm's Canal Surgery in Juvenile-Onset Open-Angle Glaucoma: A Narrative Review",
+      "url": "https://doi.org/10.1159/000547682",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Nadeem 2026: Juvenile open-angle glaucoma: a clinicopathological update and review",
+      "url": "https://doi.org/10.1007/s10792-026-04006-w",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Koraszewska-Matuszewska 1997: [Laser scanning laser ophthalmoscopy in diagnosis of juvenile glaucoma cases with myopia]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9685782/",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Olawoye 2025: Prevalence of Myocilin Mutations in a Cohort of Patients with Juvenile Open-Angle Glaucoma from sub-Saharan Africa",
+      "url": "https://doi.org/10.1016/j.ogla.2025.04.010",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Juvenile glaucoma is an eye condition causing raised pressure inside the eye in young people. It damages the optic nerve, leading to loss of peripheral vision.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Juvenile-onset open-angle glaucoma (JOAG) is a subset of primary open-angle glaucoma that is diagnosed before 40 years of age."
+      },
+      {
+        "src": "S4",
+        "quote": "JOAG is characterized by high intraocular pressures (IOP), with many patients needing surgery."
+      },
+      {
+        "src": "S4",
+        "quote": "The unique optic nerve head features include large discs with deep, steep cupping associated with high IOP-induced damage."
+      },
+      {
+        "src": "S1",
+        "quote": "Peripheral visual field loss: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Diagnosis relies on identifying characteristic clinical features alongside advanced imaging. Standard workups include tonometry, angle evaluation via gonioscopy, and assessment of the optic disc and retinal nerve fibre layer. Optical coherence tomography (OCT) and OCT angiography are critical for monitoring structural damage and vessel density, while automated perimetry tracks functional visual field loss. In myopic eyes, distinguishing glaucomatous changes from physiological myopic changes can be difficult.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "A diagnosis of JOAG is established on the basis of history and clinical examination, tonometry, angle evaluation by gonioscopy, central corneal thickness (CCT) evaluation, and slit lamp biomicroscopy for evaluation of optic disc changes and retinal nerve fiber layer (RNFL) loss."
+        },
+        {
+          "src": "S9",
+          "quote": "Structural [optical coherence tomography (OCT) and OCT angiography] and functional assessment [automated perimetry] is important in diagnosis and monitoring it."
+        },
+        {
+          "src": "S3",
+          "quote": "Vessel density is associated with structural damage and worsening visual acuity in JOAG and can be monitored with optical coherence tomography angiography."
+        },
+        {
+          "src": "S11",
+          "quote": "The diagnosis of the open angle glaucoma in myopic eyes remains one of the major problems, as the changes of the optic head in myopia may be similar to glaucomatous changes."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence in the United States",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, United States: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Onset",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Juvenile open-angle glaucoma is a rare type of primary open-angle glaucoma affecting individuals between 3 and 40 years of age."
+        }
+      ],
+      "value": "3 to 40 years"
+    },
+    {
+      "text": "Genetics",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Myocilin mutations are the most commonly associated."
+        }
+      ],
+      "value": "MYOC"
+    },
+    {
+      "text": "Treatment",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Medical treatment alone for JOAG is typically insufficient with patients requiring surgical management."
+        }
+      ],
+      "value": "Surgery"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Structural abnormalities affect the trabecular meshwork and Schlemm's canal, disrupting aqueous humour outflow.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "primarily characterized by structural abnormalities in the trabecular meshwork and Schlemm's canal."
+        },
+        {
+          "src": "S8",
+          "quote": "These abnormalities disrupt aqueous humor outflow, resulting in elevated intraocular pressure and progressive glaucomatous damage."
+        }
+      ]
+    },
+    {
+      "text": "This impairs the outflow of aqueous humour.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "These abnormalities disrupt aqueous humor outflow, resulting in elevated intraocular pressure and progressive glaucomatous damage."
+        }
+      ]
+    },
+    {
+      "text": "Disrupted aqueous humour outflow results in elevated intraocular pressure.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "These abnormalities disrupt aqueous humor outflow, resulting in elevated intraocular pressure and progressive glaucomatous damage."
+        }
+      ]
+    },
+    {
+      "text": "High pressure is associated with deep, steep cupping of the optic nerve head.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "who present with high intraocular pressure and deep steep cupping of the optic nerve head."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Babies and young children under 3: Juvenile open-angle glaucoma usually starts later.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Juvenile open-angle glaucoma is a rare type of primary open-angle glaucoma affecting individuals between 3 and 40 years of age."
+        }
+      ],
+      "age": "Under 3 years",
+      "title": "Early childhood"
+    },
+    {
+      "text": "Children and teenagers: This is the usual age range for juvenile open-angle glaucoma to start. It often comes with high pressure in the eye and short-sightedness.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Childhood."
+        },
+        {
+          "src": "S9",
+          "quote": "Juvenile open-angle glaucoma is a rare type of primary open-angle glaucoma affecting individuals between 3 and 40 years of age."
+        },
+        {
+          "src": "S4",
+          "quote": "JOAG is characterized by high intraocular pressures (IOP), with many patients needing surgery."
+        },
+        {
+          "src": "S4",
+          "quote": "Myopia is a common association."
+        }
+      ],
+      "age": "3 to 40 years",
+      "title": "Childhood and Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "Eyes: Characterised by high intraocular pressure, open angles, and specific optic nerve head changes such as deep, steep cupping.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Classically described as having an early age of onset, high intraocular pressures, normal-appearing angles on gonioscopy, optic disc cupping, and visual field loss"
+        },
+        {
+          "src": "S4",
+          "quote": "The unique optic nerve head features include large discs with deep, steep cupping associated with high IOP-induced damage."
+        }
+      ],
+      "part": "Eye",
+      "name": "Optic Nerve Head"
+    },
+    {
+      "text": "Loss of peripheral visual fields is frequent. Myopia is a common association.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Glaucomatous visual field defect: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Peripheral visual field loss: Frequent (79-30%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Myopia is a common association."
+        }
+      ],
+      "part": "Vision",
+      "name": "Visual Field"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Life-long monitoring plays an important role in preventing disease progression.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Early diagnosis, prompt management, and life-long monitoring play an important role in preventing disease progression."
+        }
+      ],
+      "organ": "Eye",
+      "test": "Monitoring",
+      "who": "Patients with JOAG",
+      "start": "",
+      "repeat": "Life-long"
+    },
+    {
+      "text": "Monitoring of intraocular pressure and fundoscopic examination remains the mainstay of diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although genetic advances may improve future screening, intraocular pressure monitoring and fundoscopic exam remain the current mainstay of diagnosis."
+        }
+      ],
+      "organ": "Eye",
+      "test": "Tonometry and Fundoscopy",
+      "who": "Patients with JOAG",
+      "start": "At diagnosis",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Clinical examination including tonometry, gonioscopy, and assessment of the optic disc and retinal nerve fibre layer.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "A diagnosis of JOAG is established on the basis of history and clinical examination, tonometry, angle evaluation by gonioscopy, central corneal thickness (CCT) evaluation, and slit lamp biomicroscopy for evaluation of optic disc changes and retinal nerve fiber layer (RNFL) loss."
+        }
+      ]
+    },
+    {
+      "text": "Structural and functional imaging such as optical coherence tomography (OCT) and automated perimetry.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Structural [optical coherence tomography (OCT) and OCT angiography] and functional assessment [automated perimetry] is important in diagnosis and monitoring it."
+        }
+      ]
+    },
+    {
+      "text": "Genetic tests can find specific molecular causes. These include changes in the MYOC, CYP1B1, and CPAMD8 genes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Genetic studies have revealed molecular causes of JOAG including variants in CPAMD8, MYOC, and CYP1B1."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Changes in the optic head caused by near-sightedness can look similar to glaucomatous damage, making diagnosis complex.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The diagnosis of the open angle glaucoma in myopic eyes remains one of the major problems, as the changes of the optic head in myopia may be similar to glaucomatous changes."
+        }
+      ],
+      "name": "Myopia"
+    },
+    {
+      "text": "Conditions like juvenile idiopathic arthritis-associated uveitis can cause secondary glaucoma.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "To describe the development and management of ocular hypertension (OHT) and secondary glaucoma (SG) in patients with juvenile idiopathic arthritis (JIA)-associated uveitis."
+        }
+      ],
+      "name": "Secondary Glaucoma"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A laser procedure used to delay or decrease the need for surgery.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Selective laser trabeculoplasty may delay or decrease the need for surgery."
+        }
+      ],
+      "name": "Selective Laser Trabeculoplasty",
+      "use": "Delaying or decreasing the need for surgery",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Trabeculectomy is a traditional operation that has worked well for juvenile open-angle glaucoma. Tube shunt surgery and microinvasive glaucoma surgery are other options that can also work.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Trabeculectomy has traditionally been shown to be effective in JOAG, but tube shunt surgery and microinvasive glaucoma surgery are effective alternatives."
+        }
+      ],
+      "name": "Trabeculectomy",
+      "use": "Controlling intraocular pressure",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Juvenile open-angle glaucoma was once thought to be passed down in an autosomal dominant way. Recent studies show it can also be autosomal recessive or appear without a family pattern in some families.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "While it was considered to be inherited in an autosomal dominant fashion, recent studies have shown an autosomal recessive pattern as well as sporadic occurrence of the disease in several families."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "Changes in the MYOC gene are the most common known genetic cause in sub-Saharan Africa. However, they account for only a minority of cases there.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Myocilin mutations are the most common known cause of JOAG in sub-Saharan Africa; however, they account for a minority of cases."
+        }
+      ],
+      "q": "What genes are involved?"
+    },
+    {
+      "text": "Screening of patients at risk or those with a family history may allow for earlier diagnosis and prevention of visual disability.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Screening of patients at risk or those with a family history or risk factors may allow for earlier diagnosis and prevent visual disability."
+        }
+      ],
+      "q": "Should siblings be checked?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Because the disease affects younger patients, the projected disability over a lifetime is higher than in adult-onset glaucoma.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Progression rates among JOAG patients are comparable to adult primary glaucomas, but as the disease affects younger patients, the projected disability from this disease is higher."
+        }
+      ],
+      "title": "Daily Life"
+    },
+    {
+      "text": "Patient compliance and prompt management are vital to prognosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Prognosis depends on the stage of diagnosis, patient compliance, and prompt appropriate management."
+        }
+      ],
+      "title": "Compliance"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is medical treatment usually enough?",
+      "a": {
+        "text": "Some reviews state that medical therapy is the first-line management, while selective laser trabeculoplasty also yields favourable outcomes.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "Medical therapy is the first-line management, but selective laser trabeculoplasty also yields favourable outcomes."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources note that pharmacological and laser therapies are generally ineffective, and that medical treatment alone is typically insufficient.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "Pharmacological and laser therapies are generally ineffective in managing JOAG."
+          },
+          {
+            "src": "S3",
+            "quote": "Medical treatment alone for JOAG is typically insufficient with patients requiring surgical management."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At Diagnosis",
+      "qs": [
+        "What is the likely cause of the raised pressure in my child's eye?",
+        "Could this be related to a genetic variation like MYOC or CYP1B1?",
+        "How will we distinguish these changes from those caused by myopia?"
+      ]
+    },
+    {
+      "when": "During Treatment",
+      "qs": [
+        "Why is surgery being recommended instead of just continuing with eye drops?",
+        "Which surgical option is best suited for my child's specific anatomy?",
+        "What are the expected benefits and risks of the proposed procedure?"
+      ]
+    },
+    {
+      "when": "Long-term Care",
+      "qs": [
+        "How often should we return for checks once the pressure is stable?",
+        "Are there any specific activities or sports we should avoid?",
+        "What warning signs should we watch for between appointments?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known whether the long-term safety and efficacy of Schlemm's canal surgeries are fully validated, as larger studies are needed.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "However, prospective and comparative studies with larger sample sizes and extended follow-up periods are needed to validate the long-term safety and efficacy of these surgical methods in managing JOAG."
+        }
+      ]
+    }
+  ]
+}

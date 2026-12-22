@@ -1,0 +1,565 @@
+{
+  "orpha": "94068",
+  "slug": "spondyloepiphyseal-dysplasia-congenita",
+  "name": "Spondyloepiphyseal dysplasia congenita",
+  "synonyms": [
+    "Congenital spondyloepiphyseal dysplasia",
+    "SEDC",
+    "Spranger-Wiedemann disease"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:94068",
+      "url": "https://www.orpha.net/en/disease/detail/94068",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Falls 2022: Management of Craniocervical Instability in Spondyloepiphyseal Dysplasia Congenita: Assessment of Literature and Presentation of Two Cases",
+      "url": "https://doi.org/10.7759/cureus.27020",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Vlaić 2023: COMBINED, NOVEL MANAGEMENT OF BILATERAL VARUS HIP DEFORMITY USING \"EIGHT-PLATE\" IN CHILDREN WITH SPONDYLOEPIPHYSEAL DYSPLASIA CONGENITA",
+      "url": "https://doi.org/10.20471/acc.2023.62.s3.2",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Toumia 2024: An original preoperative orthopaedic management of a complex spinal deformity in a 16-year-old patient with spondyloepiphyseal dysplasia congenita",
+      "url": "https://doi.org/10.1007/s43390-023-00781-z",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Nenna 2019: COL2A1 Gene Mutations: Mechanisms of Spondyloepiphyseal Dysplasia Congenita",
+      "url": "https://doi.org/10.2147/tacg.s197205",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Ueki 2026: Closely Monitored Successful Full-Term Delivery in a Woman With Spondyloepiphyseal Dysplasia Congenita: A Case Report and Literature Review",
+      "url": "https://doi.org/10.1111/jog.70409",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Larissa 2026: Prenatal Spectrum of COL2A1-Related Spondyloepiphyseal Dysplasia Congenita: A Review and Two Case Reports",
+      "url": "https://doi.org/10.1002/pd.70201",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Terhal 2015: A study of the clinical and radiological features in a cohort of 93 patients with a COL2A1 mutation causing spondyloepiphyseal dysplasia congenita or a related phenotype",
+      "url": "https://doi.org/10.1002/ajmg.a.36922",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Spondyloepiphyseal dysplasia congenita is a rare inherited bone disorder that mainly affects the spine and the ends of the long bones, causing short stature with a short trunk. It is caused by a change in the COL2A1 gene, which makes type II collagen, a protein needed for healthy cartilage and bone.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Spondyloepiphyseal dysplasia congenita (SEDC) is a rare autosomal dominant skeletal dysplasia resulting in impairment of type II collagen function."
+      },
+      {
+        "src": "S7",
+        "quote": "Spondyloephyseal dysplasia congenita was suggested for a short-trunk dwarfing condition affecting primarily the vertebrae and the proximal epiphyses of the long bones."
+      },
+      {
+        "src": "S3",
+        "quote": "Spondyloepiphyseal dysplasia congenita (SEDC), originally described by Spranger and Wiedemann in 1966, is a rare skeletal dysplasia resulting from a defect in the COL2A1 gene, the gene encoding for the alpha-1 chain of type II collagen."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Spondyloepiphyseal dysplasia congenita (SEDC) is a rare skeletal dysplasia caused by changes in the COL2A1 gene, which encodes the alpha-1 chain of type II collagen. Type II collagen is a key protein in cartilage, the nucleus pulposus of intervertebral discs, the vitreous humor of the eye, and the inner ear. It is inherited in an autosomal dominant pattern, though many cases arise from a new change in the person affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Spondyloepiphyseal dysplasia congenita (SEDC), originally described by Spranger and Wiedemann in 1966, is a rare skeletal dysplasia resulting from a defect in the COL2A1 gene, the gene encoding for the alpha-1 chain of type II collagen."
+        },
+        {
+          "src": "S7",
+          "quote": "The COL2A1 gene consists of 54 exons spanning over 31.5 kb and encodes for type II collagen. Type II collagen is the main component of hyaline cartilage extracellular matrix, nucleus pulposus of intervertebral discus, vitreous humor of the eye and inner ear structure."
+        },
+        {
+          "src": "S3",
+          "quote": "The disorder is most commonly de novo though it may be inherited in an autosomal dominant fashion."
+        }
+      ]
+    },
+    {
+      "text": "A serious concern is instability at the top of the spine, where the skull meets the neck (craniocervical instability). This can happen because the small bone at the top of the neck (odontoid) may be underdeveloped. This instability can press on the spinal cord (myelopathy). In one review of 53 cases, 18 people (34%) had myelopathy. Surgery to stabilize the top of the spine is often used to stop this from getting worse.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At the craniocervical junction, SEDC patients commonly exhibit odontoid hypoplasia and/or os odontoideum resulting in atlantoaxial instability. With myelopathy rates as high as 35% in these patients, craniocervical stabilization via operative fixation is frequently employed given concern for progressive instability and risk for myelopathy."
+        },
+        {
+          "src": "S3",
+          "quote": "An assessment of literature was carried out revealing a total of 53 cases from nine authors (Table ). Of the 53 cases, 18 presented with myelopathy (34%) with postsurgical improvement of symptoms in 15 of 18 cases (83%)."
+        }
+      ]
+    },
+    {
+      "text": "Eye and ear problems are common. Myopia (nearsightedness) was found in 45% of a group of 93 people, and retinal detachment (the retina pulling away from the back of the eye) occurred in 12%. Hearing loss was reported by 37% of people, and some needed hearing aids. These problems can be severe, especially in people with certain types of gene changes.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "We retrospectively investigated the clinical, radiological, and genotypic data in a group of 93 patients with molecularly confirmed SEDC or a related disorder."
+        },
+        {
+          "src": "S11",
+          "quote": "Myopia was found in 45% (95% CI 35-56), and retinal detachment had occurred in 12% (95% CI 6-21; median age 14 years; youngest age 3.5 years). Thirty-two patients complained of hearing loss (37%, 95% CI 27-48) of whom 17 required hearing aids."
+        },
+        {
+          "src": "S11",
+          "quote": "The ophthalmological features and possibly also hearing loss are often relatively frequent and severe in patients with splicing mutations."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is made by looking at the bones with X-rays and by a genetic test for changes in the COL2A1 gene. Because the signs can look like other bone disorders, the genetic test is important to be sure. In pregnancy, the condition can sometimes be seen on ultrasound, but the signs are not specific, so a genetic test is needed for a definite diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As there is vast phenotypic overlap in the type 2 collagenopathies and the prognosis/management of these disorders may greatly differ, molecular genetic confirmation testing should be carried out in all suspected individuals."
+        },
+        {
+          "src": "S10",
+          "quote": "Our findings highlight the nonspecific nature of prenatal manifestations in COL2A1-related SEDC, which despite being largely consistent across cases do not allow for a specific diagnosis without molecular confirmation or a known family history."
+        },
+        {
+          "src": "S10",
+          "quote": "Prenatal ultrasound consistently demonstrated limb shortening in all cases, representing the most common prenatal feature."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000 at birth in Europe"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: COL2A1."
+        }
+      ],
+      "value": "COL2A1"
+    },
+    {
+      "text": "How it is passed on",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "A serious spine problem",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "With myelopathy rates as high as 35% in these patients, craniocervical stabilization via operative fixation is frequently employed given concern for progressive instability and risk for myelopathy."
+        }
+      ],
+      "value": "Up to 35% myelopathy"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the COL2A1 gene means the body makes type II collagen that does not work properly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Various mutations, which may be de novo or inherited in an autosomal dominant fashion, have been described - all of which result in impairment of type II collagen function and thus skeletal, ligamentous, ocular, and otologic abnormalities."
+        }
+      ]
+    },
+    {
+      "text": "The condition affects the spine bones and the ends of the long bones, which leads to short stature with a short trunk.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Spondyloephyseal dysplasia congenita was suggested for a short-trunk dwarfing condition affecting primarily the vertebrae and the proximal epiphyses of the long bones."
+        }
+      ]
+    },
+    {
+      "text": "The small bone at the top of the neck may be underdeveloped, which can make the top of the spine unstable.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At the craniocervical junction, SEDC patients commonly exhibit odontoid hypoplasia and/or os odontoideum resulting in atlantoaxial instability."
+        }
+      ]
+    },
+    {
+      "text": "The hip bones can grow in a way that causes a waddling walk.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Characteristic features include dwarfism, flattened facies, waddling gait (secondary to bilateral coxa vara), scoliosis, and ligamentous laxity."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth, the condition can be seen on an ultrasound as short limbs.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Prenatal ultrasound consistently demonstrated limb shortening in all cases, representing the most common prenatal feature."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Before birth"
+    },
+    {
+      "text": "Some babies may have trouble breathing.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Neonatal respiratory compromise was rare, reported in one published case and observed in one of our patients."
+        }
+      ],
+      "age": "At birth",
+      "title": "At birth"
+    },
+    {
+      "text": "Myelopathy has been seen in children as young as three.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Myelopathy was noted in patients as young as three years of age, demonstrating the need for close clinical surveillance in these patients with a low threshold for operative management."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Early childhood"
+    },
+    {
+      "text": "Eye problems like myopia and retinal detachment can occur, with retinal detachment having a median age of 14 years.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Myopia was found in 45% (95% CI 35-56), and retinal detachment had occurred in 12% (95% CI 6-21; median age 14 years; youngest age 3.5 years)."
+        }
+      ],
+      "age": "Later childhood and adolescence",
+      "title": "Later childhood and adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "The spine can curve sideways (scoliosis) or curve forward (kyphosis). The top of the spine can be unstable.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Lumbar hyperlordosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Kyphosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "At the craniocervical junction, SEDC patients commonly exhibit odontoid hypoplasia and/or os odontoideum resulting in atlantoaxial instability."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spine"
+    },
+    {
+      "text": "The hips can have a varus deformity (coxa vara), which can cause a waddling walk, hip pain, and early wear of the hip joint. The legs can be short.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the major features of sedc are a femoral head ossification delay and a proximal femur varus deformity i.e. coxa vara (cv) (-). however, two types of cv were described in patients with sedc. a milder type with no progressive cv, and another group of sedc patients with a progressive cv with major disturbances in femoral head ossification and very short stature."
+        },
+        {
+          "src": "S3",
+          "quote": "Characteristic features include dwarfism, flattened facies, waddling gait (secondary to bilateral coxa vara), scoliosis, and ligamentous laxity."
+        },
+        {
+          "src": "S4",
+          "quote": "the progressive natural history of the cv, pain and early hip osteoarthritis are major reasons why surgical treatment is indicated (-)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short long bone: Occasional (29-5%). Short femur: Occasional (29-5%)."
+        }
+      ],
+      "part": "Hips and legs",
+      "name": "Hips and legs"
+    },
+    {
+      "text": "Myopia (nearsightedness) and retinal detachment (the retina pulling away from the back of the eye) can occur.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Myopia was found in 45% (95% CI 35-56), and retinal detachment had occurred in 12% (95% CI 6-21; median age 14 years; youngest age 3.5 years)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Hearing loss can occur, and some people need hearing aids.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Thirty-two patients complained of hearing loss (37%, 95% CI 27-48) of whom 17 required hearing aids."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "Breathing can be difficult, especially during pregnancy.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Spondyloepiphyseal dysplasia congenita (SEDC) is a rare skeletal dysplasia caused by heterozygous pathogenic variants in COL2A1, with short-trunk stature and respiratory compromise during pregnancy."
+        }
+      ],
+      "part": "Chest and breathing",
+      "name": "Chest and breathing"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular eye checks are important.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Although ophthalmologic evaluation in our patient was normal, this feature is age‐dependent, and periodic follow‐up assessments are planned, including evaluations at 6 months, 1 year, and annually thereafter, as recommended in prior reviews."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Eye check",
+      "who": "People with SEDC",
+      "start": "From infancy",
+      "repeat": "At 6 months, 1 year, and annually thereafter"
+    },
+    {
+      "text": "Regular hearing checks are important.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Hearing evaluation should therefore be considered an essential component of postnatal surveillance in all individuals with confirmed COL2A1-related SEDC, regardless of the variant identified."
+        }
+      ],
+      "organ": "Ears",
+      "test": "Hearing check",
+      "who": "People with SEDC",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A genetic test is needed to confirm the diagnosis, because the signs can look like other bone disorders.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As there is vast phenotypic overlap in the type 2 collagenopathies and the prognosis/management of these disorders may greatly differ, molecular genetic confirmation testing should be carried out in all suspected individuals."
+        }
+      ]
+    },
+    {
+      "text": "In pregnancy, the condition can sometimes be seen on an ultrasound, usually as short limbs. However, the signs are not specific, so a genetic test is needed for a definite diagnosis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Prenatal ultrasound consistently demonstrated limb shortening in all cases, representing the most common prenatal feature."
+        },
+        {
+          "src": "S10",
+          "quote": "Our findings highlight the nonspecific nature of prenatal manifestations in COL2A1-related SEDC, which despite being largely consistent across cases do not allow for a specific diagnosis without molecular confirmation or a known family history."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Spondyloepiphyseal dysplasia congenita can be mistaken for other bone disorders caused by changes in the COL2A1 gene, such as Kniest dysplasia and spondyloepimetaphyseal dysplasia. It can also be mistaken for other bone disorders like achondroplasia.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Prenatally, the most clinically relevant differential diagnoses include other conditions within this same group, particularly achondrogenesis type II and hypochondrogenesis, which present earlier and more severely, with markedly reduced bone ossification and a lethal course, as well as Kniest dysplasia (NOS 02–0060) and spondyloepimetaphyseal dysplasia COL2A1-related (NOS 02–0050), which may present with overlapping limb shortening and vertebral changes."
+        },
+        {
+          "src": "S10",
+          "quote": "Beyond Group 2, conditions such as FGFR3-related achondroplasia (NOS 01–0040) and thanatophoric dysplasia (NOS 01‐0010/0020) must be considered in the context of rhizomelic shortening, though the latter typically presents with more pronounced femoral bowing and platyspondyly."
+        }
+      ],
+      "name": "Other COL2A1-related disorders and other skeletal dysplasias"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to stabilize the skull and neck (craniocervical stabilization) is used to treat instability at the top of the spine. In a review of 53 cases, 18 people had myelopathy, and 15 of them (83%) improved after surgery. No one developed new myelopathy after the surgery.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "An assessment of literature was carried out revealing a total of 53 cases from nine authors (Table ). Of the 53 cases, 18 presented with myelopathy (34%) with postsurgical improvement of symptoms in 15 of 18 cases (83%)."
+        },
+        {
+          "src": "S3",
+          "quote": "No patients have developed myelopathy after craniocervical stabilization with a mean follow-up period of 71.9 months (range: 3-225 months)."
+        }
+      ],
+      "name": "Craniocervical stabilization",
+      "use": "To treat instability at the top of the spine and prevent pressure on the spinal cord",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to straighten the spine (spinal fusion) is used to treat severe curves in the spine. A preoperative protocol can be used to prepare for the surgery and reduce the risk to the nerves.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The preoperative protocol allowed a safer and a more effective surgical spine fusion, reducing neurological risks, improving the final correction, and offering better postoperative recovery."
+        }
+      ],
+      "name": "Spinal fusion",
+      "use": "To treat severe curves in the spine",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Hearing aids are used to help with hearing loss.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Thirty-two patients complained of hearing loss (37%, 95% CI 27-48) of whom 17 required hearing aids."
+        }
+      ],
+      "name": "Hearing aids",
+      "use": "To help with hearing loss",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Spondyloepiphyseal dysplasia congenita is inherited in an autosomal dominant pattern. Many cases arise from a new change in the person affected, so the parents may not have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S3",
+          "quote": "The disorder is most commonly de novo though it may be inherited in an autosomal dominant fashion."
+        }
+      ],
+      "q": "How is it passed on?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy may be harder for women with SEDC. Breathing needs close checking, and a birth plan should be made.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Spondyloepiphyseal dysplasia congenita (SEDC) is a rare skeletal dysplasia caused by heterozygous pathogenic variants in COL2A1, with short-trunk stature and respiratory compromise during pregnancy."
+        },
+        {
+          "src": "S9",
+          "quote": "This case highlights the utility of maternal genetic diagnosis in anticipating fetal skeletal dysplasia and demonstrates that with careful respiratory surveillance and perinatal planning, expectant management to term is feasible even in cases of maternal SEDC."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is a genetic test always needed for a diagnosis?",
+      "a": {
+        "text": "Yes, a genetic test is important because the signs can look like other bone disorders.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "As there is vast phenotypic overlap in the type 2 collagenopathies and the prognosis/management of these disorders may greatly differ, molecular genetic confirmation testing should be carried out in all suspected individuals."
+          }
+        ]
+      },
+      "b": {
+        "text": "In some cases, a working diagnosis can be made from the signs and X-rays, especially if there is a family history, but a genetic test is needed for a definite diagnosis.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "In most cases, a working prenatal suspicion of SEDC was documented by the attending clinicians based on a known family history of COL2A1-related disease, the combination of imaging findings including limb shortening, vertebral abnormalities, and/or delayed ossification of the pubic or ischial bones; however, a definitive confirmed diagnosis was not universally established before birth, with formal diagnosis achieved postnatally through skeletal survey and molecular confirmation in the remaining cases."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the exact type of gene change, and what does it mean for my child's health?",
+        "What are the main risks for my child, and how can we watch for them?",
+        "Which specialists should we see, and how often?"
+      ]
+    },
+    {
+      "when": "When planning for surgery",
+      "qs": [
+        "What are the benefits and risks of the surgery for my child?",
+        "What will the recovery be like, and how long will it take?",
+        "What are the chances that my child will need more surgery in the future?"
+      ]
+    },
+    {
+      "when": "For ongoing care",
+      "qs": [
+        "What signs should we watch for at home that mean we should call the doctor?",
+        "How can we help my child stay active and healthy?",
+        "What support is available for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how a specific gene change affects the severity of the condition. The same gene change can cause different signs in different people, even in the same family.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "A clear genotype-phenotype relationship is not yet known."
+        },
+        {
+          "src": "S10",
+          "quote": "Importantly, the same COL2A1 variant may occasionally result in different phenotypes across and even within families, as illustrated by the p.Arg275Cys variant, which has been reported in both Czech dysplasia, Spondyloepiphyseal dysplasia and early-onset osteoarthritis, further underscoring the absence of robust genotype–phenotype correlations in this group of disorders."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how well the newer hip surgery (Eight-plate guided growth) works in the long term. More research is needed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, since at initial surgery, the average age was 6.3 years, a longer follow-up and further comparative studies are needed to validate the broad applicability of this novel approach and to document its long-term outcome in comparison to currently used strategies."
+        }
+      ]
+    }
+  ]
+}

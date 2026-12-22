@@ -1,0 +1,457 @@
+{
+  "orpha": "139515",
+  "slug": "charcot-marie-tooth-disease-type-4j",
+  "name": "Charcot-Marie-Tooth disease type 4J",
+  "synonyms": [
+    "CMT4J"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:139515",
+      "url": "https://www.orpha.net/en/disease/detail/139515",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Pareyson 2009: Diagnosis, natural history, and management of Charcot-Marie-Tooth disease",
+      "url": "https://doi.org/10.1016/s1474-4422(09)70110-3",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Laurá 2018: Prevalence and orthopedic management of foot and ankle deformities in Charcot-Marie-Tooth disease",
+      "url": "https://doi.org/10.1002/mus.25724",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Hoyle 2015: The genetics of Charcot-Marie-Tooth disease: current trends and future implications for diagnosis and management",
+      "url": "https://doi.org/10.2147/tacg.s69969",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Corrado 2016: Rehabilitation Management of the Charcot-Marie-Tooth Syndrome: A Systematic Review of the Literature",
+      "url": "https://doi.org/10.1097/md.0000000000003278",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Pipis 2019: Next-generation sequencing in Charcot-Marie-Tooth disease: opportunities and challenges",
+      "url": "https://doi.org/10.1038/s41582-019-0254-5",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Morena 2019: Charcot-Marie-Tooth: From Molecules to Therapy",
+      "url": "https://doi.org/10.3390/ijms20143419",
+      "kind": "review"
+    },
+    "S33": {
+      "label": "NCT07447557: Study of Intrathecal ELP-02 for Charcot-Marie-Tooth Disease Type 4J (CMT4J)",
+      "url": "https://clinicaltrials.gov/study/NCT07447557",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Charcot-Marie-Tooth disease type 4J is a rare inherited nerve condition linked to the FIG4 gene. It causes muscle weakness and sensory loss, with onset in infancy, childhood, or adulthood.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Charcot-Marie-Tooth disease type 4J. ORPHA:139515. Also called: CMT4J.\nGenes: FIG4.\nAge of onset: Adult, Childhood, Infancy.\nInheritance: Autosomal recessive.\nHow common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+      },
+      {
+        "src": "S5",
+        "quote": "The symptoms and exam findings of CMT typically present insidiously and include distal predominant features of slowly progressive muscle weakness and wasting, most evident in the anterior leg and foot muscles, decreased reflexes, and vibratory sensory loss."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "CMT4J can mimic the clinical presentation of acquired demyelinating neuropathies. This can lead to misdiagnosis and potentially unnecessary treatment with immunosuppressive drugs.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Additionally, CMT4J may also mimic the clinical presentation of acquired demyelination."
+        },
+        {
+          "src": "S5",
+          "quote": "Informative genetic testing is particularly helpful in these cases to ultimately clarify the diagnosis and to avoid unnecessary, potentially toxic immunosuppressive treatments."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no approved disease-modifying treatment for CMT4J. Management is supportive and focuses on rehabilitation, physiotherapy, and orthopedic interventions for foot deformities. A phase 1/2 clinical trial is currently recruiting for a gene therapy called ELP-02, which is being tested in children and young adults with CMT4J.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there is no drug therapy for Charcot-Marie-Tooth disease, and rehabilitation therapy and surgical procedures for skeletal deformities are the only available treatments, although best practice has not been defined."
+        },
+        {
+          "src": "S33",
+          "quote": "Study of Intrathecal ELP-02 for Charcot-Marie-Tooth Disease Type 4J (CMT4J). Status: RECRUITING. Phase: PHASE1/PHASE2. Tests: ELP-02. Ages: 3 Years to 20 Years. First-in-human Phase 1/2, open-label study to evaluate the safety, tolerability, and efficacy of a single lumbar intrathecal dose of ELP-02 to individuals with CMT4J."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis requires a combination of clinical assessment, nerve conduction studies, and genetic testing. Because CMT4J is rare and can mimic other conditions, genetic testing is helpful to clarify the diagnosis and avoid inappropriate treatment. Next-generation sequencing panels are increasingly used for CMT.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnostic approach requires careful assessment of clinical presentation and mode of inheritance, nerve-conduction studies, and DNA testing, and current research is focused on assessing natural history and finding effective treatments."
+        },
+        {
+          "src": "S5",
+          "quote": "Informative genetic testing is particularly helpful in these cases to ultimately clarify the diagnosis and to avoid unnecessary, potentially toxic immunosuppressive treatments."
+        },
+        {
+          "src": "S11",
+          "quote": "In the past decade, next-generation sequencing (NGS) technologies have revolutionized genomic medicine and, as these technologies are being applied to clinical practice, they are changing our diagnostic approach to CMT."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "CMT4J is caused by mutations in the FIG4 gene and is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "charcot-marie-tooth disease type 4j. orpha:139515. also called: cmt4j. genes: fig4. age of onset: adult, childhood, infancy. inheritance: autosomal recessive. how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "FIG4 gene"
+    },
+    {
+      "text": "The condition is extremely rare, with fewer than 1 in 1,000,000 cases or families worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Charcot-Marie-Tooth disease type 4J. ORPHA:139515. Also called: CMT4J.\nGenes: FIG4.\nAge of onset: Adult, Childhood, Infancy.\nInheritance: Autosomal recessive.\nHow common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000 cases or families"
+    },
+    {
+      "text": "CMT4J can mimic acquired demyelinating neuropathies, which can lead to misdiagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Additionally, CMT4J may also mimic the clinical presentation of acquired demyelination."
+        }
+      ],
+      "value": "Mimics acquired demyelination"
+    },
+    {
+      "text": "A phase 1/2 clinical trial for a gene therapy (ELP-02) is currently recruiting participants aged 3 to 20 years.",
+      "evidence": [
+        {
+          "src": "S33",
+          "quote": "Status: RECRUITING. Phase: PHASE1/PHASE2. Tests: ELP-02. Ages: 3 Years to 20 Years."
+        }
+      ],
+      "value": "ELP-02 trial"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This leads to demyelination, a condition where the protective coating of the nerves is damaged.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "CMT4 again with a demyelinating subtype (but autosomal recessive)."
+        }
+      ]
+    },
+    {
+      "text": "Muscles in the legs and feet become weak and waste away, starting in the distal parts of the limbs.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The symptoms and exam findings of CMT typically present insidiously and include distal predominant features of slowly progressive muscle weakness and wasting, most evident in the anterior leg and foot muscles, decreased reflexes, and vibratory sensory loss."
+        }
+      ]
+    },
+    {
+      "text": "Over time, foot deformities such as high-arched feet and claw toes can develop, which are a major source of disability and often lead to referral for orthopedic surgery.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Foot deformities, namely forefoot cavus, clawtoes, hindfoot varus, and ankle instability, are frequently observed and are a major source of the disability associated with CMT and commonly result in patients being referred for orthopedic surgery."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset can occur in infancy, childhood, or adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "charcot-marie-tooth disease type 4j. orpha:139515. also called: cmt4j. genes: fig4. age of onset: adult, childhood, infancy. inheritance: autosomal recessive. how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "age": "Infancy to adulthood",
+      "title": "Variable onset"
+    },
+    {
+      "text": "In childhood, symptoms may include tripping, ankle twisting, and clumsiness when walking.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The disease starts in the first decade, with a distal involvement of the lower limbs, associated with hypotony and hyposthenia; the first symptoms are: tripping on the forefoot, ankle twisting, clumsiness when walking, calves cramps; in time, the stepping horse-like gait appears."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Early symptoms"
+    },
+    {
+      "text": "Foot deformities are frequently observed and are a major source of disability. In the upper limbs, fine motor skills decrease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Foot deformities, namely forefoot cavus, clawtoes, hindfoot varus, and ankle instability, are frequently observed and are a major source of the disability associated with CMT and commonly result in patients being referred for orthopedic surgery."
+        },
+        {
+          "src": "S8",
+          "quote": "As far as the upper limbs are concerned, fine motor skills decrease."
+        }
+      ],
+      "age": "",
+      "title": "Progression"
+    }
+  ],
+  "body": [
+    {
+      "text": "The legs and feet are typically affected first, with weakness and wasting of the muscles in the lower limbs.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The symptoms and exam findings of CMT typically present insidiously and include distal predominant features of slowly progressive muscle weakness and wasting, most evident in the anterior leg and foot muscles, decreased reflexes, and vibratory sensory loss."
+        }
+      ],
+      "part": "Legs and feet",
+      "name": "Lower limbs"
+    },
+    {
+      "text": "Foot deformities, such as high-arched feet (pes cavus) and claw toes, are common and are a major source of disability.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Foot deformities, namely forefoot cavus, clawtoes, hindfoot varus, and ankle instability, are frequently observed and are a major source of the disability associated with CMT and commonly result in patients being referred for orthopedic surgery."
+        }
+      ],
+      "part": "Feet",
+      "name": "Foot deformities"
+    },
+    {
+      "text": "The hands and upper limbs may be affected, with decreased fine motor skills.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "As far as the upper limbs are concerned, fine motor skills decrease."
+        }
+      ],
+      "part": "Hands and arms",
+      "name": "Upper limbs"
+    },
+    {
+      "text": "Sensory loss can affect the feet and legs, leading to pins and needles, burning pains, and a reduced sense of position.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "A sensorial deficit, at a superficial level, is characterized by pins and needles, burning pains, a needle-stick sensation in the distal parts of the limbs, while a deeper sensorial deficit alters the sense of position and can lead to lack of coordination and confidence when walking: sometimes, it develops into a magnetic gait on the ground and the supporting base may be extended."
+        }
+      ],
+      "part": "Feet and legs",
+      "name": "Sensory loss"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "To make a diagnosis, doctors must carefully look at the patient's symptoms and how the condition runs in the family. They also need to perform nerve tests and check the DNA. Current research is focused on understanding how the disease develops and finding treatments that work.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnostic approach requires careful assessment of clinical presentation and mode of inheritance, nerve-conduction studies, and DNA testing, and current research is focused on assessing natural history and finding effective treatments."
+        }
+      ]
+    },
+    {
+      "text": "Nerve conduction studies in CMT4J can show features of demyelination that mimic acquired conditions, which can lead to misdiagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This is confounded, though, by the observation that EDx findings mimicking acquired demyelinating disease may be seen occasionally, particularly in certain CMT subtypes, such as CMTX, CMT1B, CMT1C, and CMT4J.,– Additionally, CMT4J may also mimic the clinical presentation of acquired demyelination."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing is helpful to clarify the diagnosis. Next-generation sequencing panels are increasingly used for CMT.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Informative genetic testing is particularly helpful in these cases to ultimately clarify the diagnosis and to avoid unnecessary, potentially toxic immunosuppressive treatments."
+        },
+        {
+          "src": "S11",
+          "quote": "In the past decade, next-generation sequencing (NGS) technologies have revolutionized genomic medicine and, as these technologies are being applied to clinical practice, they are changing our diagnostic approach to CMT."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "CMT4J can be mistaken for an acquired immune disorder. This can lead to unnecessary and potentially harmful treatment with immunosuppressive drugs.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Informative genetic testing is particularly helpful in these cases to ultimately clarify the diagnosis and to avoid unnecessary, potentially toxic immunosuppressive treatments."
+        },
+        {
+          "src": "S12",
+          "quote": "The conduction slowing is typically uniform and symmetrical ( MPZ , GJB1 , Fig4 , and LITAF mutations, on the other hand, have more characteristically been reported to mimic an acquired immune disorder at times on the nerve conductions)."
+        }
+      ],
+      "name": "Acquired immune disorder"
+    },
+    {
+      "text": "In general, the symptoms of Charcot-Marie-Tooth disease look very much the same in different people. Because of this, doctors cannot rely on symptoms alone to figure out which specific genetic type a patient has.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Generally speaking, however, CMT clinical presentations are remarkably similar, and there is not enough phenotypic discriminatory value to rely on clinical clues alone for diagnosis of genetic type."
+        }
+      ],
+      "name": "Other CMT types"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "ELP-02 is being tested in a phase 1/2 clinical trial for CMT4J. It is given as a single intrathecal dose and is being evaluated for safety, tolerability, and efficacy in children and young adults aged 3 to 20 years.",
+      "evidence": [
+        {
+          "src": "S33",
+          "quote": "Study of Intrathecal ELP-02 for Charcot-Marie-Tooth Disease Type 4J (CMT4J). Status: RECRUITING. Phase: PHASE1/PHASE2. Tests: ELP-02. Ages: 3 Years to 20 Years. First-in-human Phase 1/2, open-label study to evaluate the safety, tolerability, and efficacy of a single lumbar intrathecal dose of ELP-02 to individuals with CMT4J."
+        }
+      ],
+      "name": "ELP-02",
+      "use": "Treatment for CMT4J",
+      "watch": "Safety and tolerability are being evaluated in the trial.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Physiotherapy and rehabilitation are available treatments for CMT. Physiotherapy is a useful tool to manage the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there is no drug therapy for Charcot-Marie-Tooth disease, and rehabilitation therapy and surgical procedures for skeletal deformities are the only available treatments, although best practice has not been defined."
+        },
+        {
+          "src": "S8",
+          "quote": "Physiotherapy treatment is a useful tool to manage CMT; more studies on a larger number of cases are needed to define orthosis utility and to establish the gold standard of the treatment."
+        }
+      ],
+      "name": "Physiotherapy",
+      "use": "Manage CMT",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Orthopedic surgery may be needed to correct foot deformities if conservative measures like physiotherapy and orthoses are not effective. There are no prospective, randomized studies on surgical management, and approaches vary between centers.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The indication for surgery is usually determined by failure of conservative measures, such as physical therapy and use of orthoses, which are first‐line treatments for foot deformities in CMT."
+        },
+        {
+          "src": "S4",
+          "quote": "However, there are no prospective, randomized studies on surgical management, and there is variation in the approaches among centers both within and between countries."
+        }
+      ],
+      "name": "Orthopedic surgery",
+      "use": "Correct foot deformities",
+      "watch": "Surgical approaches vary between centers.",
+      "standing": "In use"
+    },
+    {
+      "text": "Ankle-foot orthoses (AFOs) can improve walking economy in patients with significant ankle dorsiflexion weakness and are relevant for improving walking balance and performance.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ankle foot orthoses can improve walking economy in patients with significant ankle dorsiflexion weakness.–"
+        },
+        {
+          "src": "S8",
+          "quote": "The results showed that AFO prescription is relevant for improving walking balance and performance."
+        }
+      ],
+      "name": "Ankle-foot orthoses",
+      "use": "Improve walking balance",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "CMT4J is inherited in an autosomal recessive pattern. This means a child must inherit two copies of the mutated gene, one from each parent, to have the condition. Parents are usually carriers but do not have symptoms.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "charcot-marie-tooth disease type 4j. orpha:139515. also called: cmt4j. genes: fig4. age of onset: adult, childhood, infancy. inheritance: autosomal recessive. how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S5",
+          "quote": "Autosomal recessive inheritance is less common, but should be considered in consanguineous families or those with multiple affected siblings and asymptomatic parents, or in simplex cases."
+        }
+      ],
+      "q": "How is CMT4J inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis of CMT4J?",
+        "How can we avoid being misdiagnosed with an acquired condition like CIDP?",
+        "What genetic testing options are available for the FIG4 gene?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What rehabilitation options are available to help with strength and balance?",
+        "When might orthopedic surgery be considered for foot deformities?",
+        "Are there any clinical trials for CMT4J that we could join?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What are the chances of my siblings or future children having CMT4J?",
+        "Can my partner be tested to see if they are a carrier?",
+        "What support is available for genetic counseling?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The long-term outcomes of the ELP-02 gene therapy trial are not yet known, as the study is still recruiting participants.",
+      "evidence": [
+        {
+          "src": "S33",
+          "quote": "Status: RECRUITING. Phase: PHASE1/PHASE2. Tests: ELP-02. Ages: 3 Years to 20 Years. First-in-human Phase 1/2, open-label study to evaluate the safety, tolerability, and efficacy of a single lumbar intrathecal dose of ELP-02 to individuals with CMT4J."
+        }
+      ]
+    },
+    {
+      "text": "For Charcot-Marie-Tooth disease, best practice has not been defined.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there is no drug therapy for Charcot-Marie-Tooth disease, and rehabilitation therapy and surgical procedures for skeletal deformities are the only available treatments, although best practice has not been defined."
+        }
+      ]
+    }
+  ]
+}

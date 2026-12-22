@@ -1,0 +1,381 @@
+{
+  "orpha": "99952",
+  "slug": "charcot-marie-tooth-disease-type-4f",
+  "name": "Charcot-Marie-Tooth disease type 4F",
+  "synonyms": [
+    "CMT4F"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:99952",
+      "url": "https://www.orpha.net/en/disease/detail/99952",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Pareyson 2009: Diagnosis, natural history, and management of Charcot-Marie-Tooth disease",
+      "url": "https://doi.org/10.1016/s1474-4422(09)70110-3",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Laurá 2018: Prevalence and orthopedic management of foot and ankle deformities in Charcot-Marie-Tooth disease",
+      "url": "https://doi.org/10.1002/mus.25724",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Hoyle 2015: The genetics of Charcot-Marie-Tooth disease: current trends and future implications for diagnosis and management",
+      "url": "https://doi.org/10.2147/tacg.s69969",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Chetlin 2004: Resistance training effectiveness in patients with Charcot-Marie-Tooth disease: recommendations for exercise prescription",
+      "url": "https://doi.org/10.1016/j.apmr.2003.12.025",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Corrado 2016: Rehabilitation Management of the Charcot-Marie-Tooth Syndrome: A Systematic Review of the Literature",
+      "url": "https://doi.org/10.1097/md.0000000000003278",
+      "kind": "guideline"
+    },
+    "S28": {
+      "label": "Johnson 2014: Quality-of-life in Charcot-Marie-Tooth disease: the patient's perspective",
+      "url": "https://doi.org/10.1016/j.nmd.2014.06.433",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Charcot-Marie-Tooth disease type 4F is a hereditary nerve condition. It weakens the legs. Changes in the PRX gene cause it. It starts in childhood.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Charcot-Marie-Tooth disease type 4F. ORPHA:99952. Also called: CMT4F.\nGenes: PRX.\nAge of onset: Childhood.\nInheritance: Autosomal recessive."
+      },
+      {
+        "src": "S8",
+        "quote": "The disease starts in the first decade, with a distal involvement of the lower limbs, associated with hypotony and hyposthenia; the first symptoms are: tripping on the forefoot, ankle twisting, clumsiness when walking, calves cramps; in time, the stepping horse-like gait appears."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Charcot-Marie-Tooth disease type 4F is a form of an inherited group of nerve disorders. It is caused by changes in the PRX gene and is passed down in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Charcot-Marie-Tooth disease type 4F. ORPHA:99952. Also called: CMT4F.\nGenes: PRX.\nAge of onset: Childhood.\nInheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The condition is extremely rare, with a point prevalence of less than 1 in 1,000,000 people in Europe.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: &lt;1 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no medicine that can cure or stop the progression of Charcot-Marie-Tooth disease. Treatment focuses on supportive care, including physiotherapy, exercise, and the use of braces or splints to help with walking and prevent further foot problems. In some cases, surgery may be needed to correct severe foot deformities.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there is no drug therapy for Charcot-Marie-Tooth disease, and rehabilitation therapy and surgical procedures for skeletal deformities are the only available treatments, although best practice has not been defined."
+        },
+        {
+          "src": "S5",
+          "quote": "Treatment for patients with CMT is essentially supportive at this point. Ankle foot orthoses can improve walking economy in patients with significant ankle dorsiflexion weakness."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "This is a very rare condition, affecting fewer than 1 in 1,000,000 people in Europe.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: point prevalence, europe: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Extremely rare"
+    },
+    {
+      "text": "It is caused by changes in the PRX gene and is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: PRX.\nAge of onset: Childhood.\nInheritance: Autosomal recessive."
+        }
+      ],
+      "value": "PRX gene"
+    },
+    {
+      "text": "Symptoms usually begin in childhood, often with clumsiness, tripping, or ankle twisting.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        },
+        {
+          "src": "S8",
+          "quote": "The disease starts in the first decade, with a distal involvement of the lower limbs, associated with hypotony and hyposthenia; the first symptoms are: tripping on the forefoot, ankle twisting, clumsiness when walking, calves cramps; in time, the stepping horse-like gait appears."
+        }
+      ],
+      "value": "Childhood"
+    },
+    {
+      "text": "There is no cure, but supportive treatments like rehabilitation therapy can help.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there is no drug therapy for Charcot-Marie-Tooth disease, and rehabilitation therapy and surgical procedures for skeletal deformities are the only available treatments, although best practice has not been defined."
+        }
+      ],
+      "value": "Supportive care"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child gets two changed copies of the PRX gene. One copy comes from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: PRX.\nAge of onset: Childhood.\nInheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the nerves in the legs and feet become damaged, leading to weakness and reduced sensation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Charcot–Marie–Tooth disease (CMT) is the most common inherited peripheral neuropathy. Clinically, it is characterized by slowly progressive distal wasting, weakness, and sensory loss affecting the lower and upper limbs."
+        }
+      ]
+    },
+    {
+      "text": "Foot deformities, such as high-arched feet and curled toes, are frequently observed in this condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Foot deformities, namely forefoot cavus, clawtoes, hindfoot varus, and ankle instability, are frequently observed and are a major source of the disability associated with CMT and commonly result in patients being referred for orthopedic surgery."
+        }
+      ]
+    },
+    {
+      "text": "Early symptoms can include tripping on the forefoot, ankle twisting, and clumsiness when walking.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The disease starts in the first decade, with a distal involvement of the lower limbs, associated with hypotony and hyposthenia; the first symptoms are: tripping on the forefoot, ankle twisting, clumsiness when walking, calves cramps; in time, the stepping horse-like gait appears."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In childhood, the first signs are clumsiness, tripping, or ankle twisting.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        },
+        {
+          "src": "S8",
+          "quote": "The disease starts in the first decade, with a distal involvement of the lower limbs, associated with hypotony and hyposthenia; the first symptoms are: tripping on the forefoot, ankle twisting, clumsiness when walking, calves cramps; in time, the stepping horse-like gait appears."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Early signs"
+    }
+  ],
+  "body": [
+    {
+      "text": "The legs and feet are usually affected, with weakness and wasting of the muscles. High-arched feet and curled toes are frequently observed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Charcot–Marie–Tooth disease (CMT) is the most common inherited peripheral neuropathy. Clinically, it is characterized by slowly progressive distal wasting, weakness, and sensory loss affecting the lower and upper limbs. Foot deformities, namely forefoot cavus, clawtoes, hindfoot varus, and ankle instability, are frequently observed and are a major source of the disability associated with CMT and commonly result in patients being referred for orthopedic surgery."
+        }
+      ],
+      "part": "Legs and feet",
+      "name": "Lower limbs"
+    },
+    {
+      "text": "The arms and hands can also be affected, with reduced fine motor skills.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "As far as the upper limbs are concerned, fine motor skills decrease."
+        }
+      ],
+      "part": "Arms and hands",
+      "name": "Upper limbs"
+    },
+    {
+      "text": "The spine can sometimes be affected, with a sideways curve called scoliosis. This is less common but can happen in some people.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Scoliosis is less common but may occur in one-third to half of cases, usually with kyphoscoliosis."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spine"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Nerve conduction studies are done to see how fast electrical signals travel through the nerves. This can help to confirm that a nerve problem is present.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "EDx can be used to confirm a clinically suspected sensorimotor polyneuropathy and exclude other possible mimicking conditions such as hereditary motor neuropathy or distal myopathy."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Charcot-Marie-Tooth disease can be mistaken for other nerve conditions, such as hereditary motor neuropathy. Nerve conduction tests can help to tell them apart.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "EDx can be used to confirm a clinically suspected sensorimotor polyneuropathy and exclude other possible mimicking conditions such as hereditary motor neuropathy or distal myopathy."
+        }
+      ],
+      "name": "Hereditary motor neuropathy"
+    },
+    {
+      "text": "It can also be confused with acquired nerve conditions, such as chronic immune demyelinating polyneuropathy. However, the pattern of nerve damage in Charcot-Marie-Tooth disease is usually uniform and symmetric, which helps to distinguish it.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Features of demyelination on nerve conduction study in patients with CMT are usually uniform and symmetric without conduction blocks or temporal dispersion. Asymmetric involvement, temporal dispersion, and conduction block typically imply acquired diseases like chronic immune demyelinating polyneuropathy."
+        }
+      ],
+      "name": "Chronic immune demyelinating polyneuropathy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A 12-week home-based resistance exercise program was shown to improve strength and daily activities in people with Charcot-Marie-Tooth disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "To determine the effects of a 12-week, home-based resistance exercise program on strength, body composition, and activities of daily living (ADLs) in men and women with Charcot-Marie-Tooth (CMT) disease and to design an ADL-based resistance exercise prescription template."
+        },
+        {
+          "src": "S6",
+          "quote": "Resistance training improved strength and ADLs equally in men and women."
+        }
+      ],
+      "name": "Physiotherapy and exercise",
+      "use": "To improve strength and daily activities",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Braces or splints, like ankle-foot orthoses, can help people walk more easily. This is for patients with strong weakness in the ankle muscles that lift the foot.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ankle foot orthoses can improve walking economy in patients with significant ankle dorsiflexion weakness."
+        }
+      ],
+      "name": "Braces and splints",
+      "use": "To improve walking",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery may be needed to fix serious foot problems. The aims of surgery are to make the foot flat on the ground and to fix bone problems and muscle imbalance.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Orthopedic surgery is frequently required for CMT patients to correct severe foot deformities. The goals of surgical intervention for patients with CMT are to obtain a plantigrade foot and to correct the bony deformities and muscle imbalance."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To correct severe foot deformities",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Charcot-Marie-Tooth disease type 4F is inherited in an autosomal recessive pattern. This means that a child needs to inherit two changed copies of the PRX gene, one from each parent, to be affected. Parents who carry one changed copy are usually not affected themselves but can pass it on to their children.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: PRX.\nAge of onset: Childhood.\nInheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Poor knee control and frequent falls may lead the patient to need a wheelchair.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Poor knee control and frequent falls may lead he patient to need a wheelchair."
+        }
+      ],
+      "title": "School and work"
+    },
+    {
+      "text": "There are multiple symptoms that impact quality-of-life in adults with Charcot-Marie-Tooth disease.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "There are multiple symptoms that impact Charcot-Marie-Tooth quality-of-life in adults. These symptoms have different levels of importance, are readily recognized by patients, and represent critical areas of Charcot-Marie-Tooth health."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Resistance training improved strength and activities of daily living equally in men and women with Charcot-Marie-Tooth disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Resistance training improved strength and ADLs equally in men and women."
+        }
+      ],
+      "title": "Movement"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "How will the condition affect my child's development?",
+        "Who should we see for genetic counselling?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What physiotherapy exercises are best for my child?",
+        "When might braces or splints be needed?",
+        "Are there any clinical trials we could join?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "How can we help my child at school?",
+        "What should we do if my child falls often?",
+        "How can we support my child's mental health?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

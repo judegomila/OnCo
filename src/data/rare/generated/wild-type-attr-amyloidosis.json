@@ -1,0 +1,471 @@
+{
+  "orpha": "330001",
+  "slug": "wild-type-attr-amyloidosis",
+  "name": "Wild type ATTR amyloidosis",
+  "synonyms": [
+    "ATTRwt amyloidosis",
+    "ATTRwt-related amyloidosis",
+    "Senile systemic amyloidosis",
+    "Wild type ATTR-related amyloidosis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:330001",
+      "url": "https://www.orpha.net/en/disease/detail/330001",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Papagianni 2022: Clinical and apparative investigation of large and small nerve fiber impairment in mixed cohort of ATTR-amyloidosis: impact on patient management and new insights in wild-type",
+      "url": "https://doi.org/10.1080/13506129.2021.1976751",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Imamura 2022: Successful management of refractory constipation using Kampo medicine Mashiningan in a patient with wild-type ATTR cardiac amyloidosis",
+      "url": "https://doi.org/10.1016/j.jccase.2021.06.004",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Palladini 2026: Diagnosis and treatment of ATTR wild type amyloidosis: ISA guidelines",
+      "url": "https://doi.org/10.1080/13506129.2026.2774868",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Adam 2020: Severe Aortic Stenosis and ATTRwt Amyloidosis - Beware in the Aging: A Case Report and Review of the Literature",
+      "url": "https://doi.org/10.2147/cia.s265103",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Gupta 2017: Undiagnosed senile systemic amyloidosis with mesenteric angiopathy leading to fatal outcomes: Two case series with a review of literature",
+      "url": "https://doi.org/10.4103/ijpm.ijpm_278_16",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Sekijima 2018: First nationwide survey on systemic wild-type ATTR amyloidosis in Japan",
+      "url": "https://doi.org/10.1080/13506129.2017.1409706",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Wild-type ATTR amyloidosis is a condition where a normal protein builds up in organs, including the heart, kidneys, skin, and gut, causing heart failure. It predominantly affects older men.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Systemic wild-type amyloid transthyretin amyloidosis with cardiomyopathy (ATTRwt amyloidosis-CM) is an increasingly recognized cause of heart failure (HF), predominantly affecting older men."
+      },
+      {
+        "src": "S3",
+        "quote": "A wild-type ATTR amyloidosis is a systemic disease with multi-organ dysfunction, involving heart, kidney, skin, and gastrointestinal tract, due to deposition of wild-type transthyretin in each organ."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Wild-type ATTR amyloidosis is a systemic disease caused by the build-up of normal transthyretin protein in organs. It is an increasingly recognized cause of heart failure, predominantly affecting older men. Other organs such as the kidneys, skin, and gut can also be involved.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Systemic wild-type amyloid transthyretin amyloidosis with cardiomyopathy (ATTRwt amyloidosis-CM) is an increasingly recognized cause of heart failure (HF), predominantly affecting older men."
+        },
+        {
+          "src": "S3",
+          "quote": "A wild-type ATTR amyloidosis is a systemic disease with multi-organ dysfunction, involving heart, kidney, skin, and gastrointestinal tract, due to deposition of wild-type transthyretin in each organ."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis requires a high clinical suspicion, looking for warning signs such as thickened heart muscle, heart failure, or carpal tunnel syndrome. The workup starts by ruling out other types of amyloidosis, then uses a heart scan and genetic testing to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Early diagnosis requires high clinical suspicion prompted by 'red flags' (increased left ventricular wall thickness, HF, carpal tunnel syndrome, or other orthopedic manifestations). Workup begins with monoclonal protein screening to exclude AL amyloidosis, followed by bone-avid tracer cardiac scintigraphy (SPECT-confirmed grade 2-3 uptake) and TTR genetic testing."
+        }
+      ]
+    },
+    {
+      "text": "Nerve damage is common. A detailed nerve test program can find large and small nerve fiber problems in many people with the condition, which can change how they are managed. In one small study of 23 people with wild-type ATTR amyloidosis, 70% had large-fiber nerve damage and 78% had mixed small and large fiber problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Out of 30 study participants (7 ATTRv/asymptomatic gene carriers, 23 ATTRwt) large-fiber neuropathy was found in 43% patients with ATTRv and 70% with ATTRwt. QST revealed a mixed small and large fiber impairment in all ATTRv/asymptomatic gene carriers and in 78% of ATTRwt."
+        },
+        {
+          "src": "S2",
+          "quote": "This comprehensive test program gives new insights regarding the presence of neuropathy in ATTRv and ATTRwt, which impact on patient management."
+        }
+      ]
+    },
+    {
+      "text": "Treatments that change the course of the disease include medicines that stop the protein from breaking down and medicines that stop the body from making it. These have been shown to reduce deaths and hospital stays for heart problems. Supportive care focuses on managing fluid build-up with diuretics and other heart failure medicines.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Disease-modifying therapies (TTR stabilizers tafamidis and acoramidis; gene silencer vutrisiran) reduce all-cause mortality and cardiovascular hospitalizations."
+        },
+        {
+          "src": "S4",
+          "quote": "Supportive care centers on volume management with loop diuretics, mineralocorticoid receptor antagonists, and SGLT2 inhibitors."
+        }
+      ]
+    },
+    {
+      "text": "Regular monitoring is important to track how the disease is progressing and how well treatments are working. This includes checking heart function, blood markers, how far a person can walk in six minutes, and their quality of life. There is not yet enough evidence to say whether combining a stabilizer with a silencer is better than one alone.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Longitudinal multiparametric monitoring (clinical status, NT-proBNP, 6-minute walk test, quality-of-life scores, and echocardiography) assesses progression and treatment response."
+        },
+        {
+          "src": "S4",
+          "quote": "There is insufficient evidence to recommend for or against routine combination of a stabilizer and a silencer."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 in 10,000"
+    },
+    {
+      "text": "Who it affects",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Systemic wild-type amyloid transthyretin amyloidosis with cardiomyopathy (ATTRwt amyloidosis-CM) is an increasingly recognized cause of heart failure (HF), predominantly affecting older men."
+        }
+      ],
+      "value": "Older men"
+    },
+    {
+      "text": "Main heart problem",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Congestive heart failure: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Heart failure in 80-99%"
+    },
+    {
+      "text": "Nerve damage",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "large-fiber neuropathy was found in 43% patients with ATTRv and 70% with ATTRwt."
+        }
+      ],
+      "value": "70% with large-fiber nerve damage"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "In some people, this protein builds up in organs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A wild-type ATTR amyloidosis is a systemic disease with multi-organ dysfunction, involving heart, kidney, skin, and gastrointestinal tract, due to deposition of wild-type transthyretin in each organ."
+        }
+      ]
+    },
+    {
+      "text": "Heart failure is very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Congestive heart failure: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Other organs like the kidneys, skin, and gut can also be affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A wild-type ATTR amyloidosis is a systemic disease with multi-organ dysfunction, involving heart, kidney, skin, and gastrointestinal tract, due to deposition of wild-type transthyretin in each organ."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In one Japanese study, the average age when symptoms started was 71.6 years.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The mean age of onset and diagnosis were 71.6 and 73.6 years, respectively."
+        }
+      ],
+      "age": "71.6 years (average onset)",
+      "title": "Older adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Nerve damage can cause large and small nerve fiber problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "large-fiber neuropathy was found in 43% patients with ATTRv and 70% with ATTRwt. QST revealed a mixed small and large fiber impairment in all ATTRv/asymptomatic gene carriers and in 78% of ATTRwt."
+        }
+      ],
+      "part": "Nerves",
+      "name": "Nerves"
+    },
+    {
+      "text": "The kidneys can be affected, causing protein in the urine and reduced kidney function.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal insufficiency: Occasional (29-5%). Proteinuria: Occasional (29-5%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "The gut can be affected, causing diarrhea.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Chronic diarrhea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intermittent diarrhea: Frequent (79-30%)."
+        }
+      ],
+      "part": "Gut",
+      "name": "Gut"
+    },
+    {
+      "text": "Carpal tunnel syndrome and spinal canal narrowing can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Constrictive median neuropathy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Spinal canal stenosis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Joints and bones",
+      "name": "Joints and bones"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular monitoring of heart function, blood markers, walking ability, and quality of life is recommended to track the disease and treatment response.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Longitudinal multiparametric monitoring (clinical status, NT-proBNP, 6-minute walk test, quality-of-life scores, and echocardiography) assesses progression and treatment response."
+        }
+      ],
+      "organ": "Heart and overall health",
+      "test": "Clinical status, NT-proBNP, 6-minute walk test, quality-of-life scores, and echocardiography",
+      "who": "People with ATTRwt amyloidosis",
+      "start": "After diagnosis",
+      "repeat": "Longitudinal"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis starts with a high suspicion based on warning signs like thickened heart muscle, heart failure, or carpal tunnel syndrome. A blood test is done first to rule out other types of amyloidosis. Then a heart scan and genetic testing are used to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Early diagnosis requires high clinical suspicion prompted by 'red flags' (increased left ventricular wall thickness, HF, carpal tunnel syndrome, or other orthopedic manifestations). Workup begins with monoclonal protein screening to exclude AL amyloidosis, followed by bone-avid tracer cardiac scintigraphy (SPECT-confirmed grade 2-3 uptake) and TTR genetic testing."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often underdiagnosed. In Japan, it was only found in a limited number of hospitals, and the average age at diagnosis was 73.6 years.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "ATTRwt amyloidosis is diagnosed in a limited number of institutes in Japan and is therefore considered to be underdiagnosed."
+        },
+        {
+          "src": "S8",
+          "quote": "The mean age of onset and diagnosis were 71.6 and 73.6 years, respectively."
+        }
+      ]
+    },
+    {
+      "text": "Nerve damage is often missed. A detailed nerve test program can find problems that simple tests might miss, which can change how a person is managed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Neuropathy in transthyretin (ATTR) amyloidosis is frequently underdiagnosed, delaying effective treatment. Early detection of large- and small-nerve fiber damage via a comprehensive diagnostic algorithm impacts on clinical management."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "A screening test is done first to rule out AL amyloidosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Workup begins with monoclonal protein screening to exclude AL amyloidosis"
+        }
+      ],
+      "name": "AL amyloidosis"
+    },
+    {
+      "text": "It can occur together with common age-related heart problems, such as aortic valve disease. Both conditions are common in older people.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Since both of these diseases are considered a marker of ageing, there is a significant proportion of elderly patients who associate both severe AS and CA."
+        }
+      ],
+      "name": "Aortic valve disease"
+    },
+    {
+      "text": "Gut symptoms can be nonspecific and hard to diagnose, so systemic amyloidosis should be considered in older people with unexplained gut problems.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Systemic amyloidosis should be considered in the differential diagnoses when evaluating nonspecific and unexplained GI in patient population aged> 55 years to decrease the morbidity and fatal outcomes."
+        }
+      ],
+      "name": "Other gut conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Tafamidis is a medicine that stops the transthyretin protein from breaking down. It has been shown to reduce deaths and hospital stays for heart problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Disease-modifying therapies (TTR stabilizers tafamidis and acoramidis; gene silencer vutrisiran) reduce all-cause mortality and cardiovascular hospitalizations."
+        }
+      ],
+      "name": "Tafamidis",
+      "use": "To stop the protein from breaking down",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Acoramidis is another medicine that stops the transthyretin protein from breaking down. It has been shown to reduce deaths and hospital stays for heart problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Disease-modifying therapies (TTR stabilizers tafamidis and acoramidis; gene silencer vutrisiran) reduce all-cause mortality and cardiovascular hospitalizations."
+        }
+      ],
+      "name": "Acoramidis",
+      "use": "To stop the protein from breaking down",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Vutrisiran is a medicine that stops the body from making the transthyretin protein. It has been shown to reduce deaths and hospital stays for heart problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Disease-modifying therapies (TTR stabilizers tafamidis and acoramidis; gene silencer vutrisiran) reduce all-cause mortality and cardiovascular hospitalizations."
+        }
+      ],
+      "name": "Vutrisiran",
+      "use": "To stop the body from making the protein",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Loop diuretics, mineralocorticoid receptor antagonists, and SGLT2 inhibitors are used to manage fluid build-up and support heart function.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Supportive care centers on volume management with loop diuretics, mineralocorticoid receptor antagonists, and SGLT2 inhibitors."
+        }
+      ],
+      "name": "Loop diuretics, mineralocorticoid receptor antagonists, and SGLT2 inhibitors",
+      "use": "To manage fluid build-up and support heart function",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Regular monitoring of walking ability and quality of life is part of the care plan.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Longitudinal multiparametric monitoring (clinical status, NT-proBNP, 6-minute walk test, quality-of-life scores, and echocardiography) assesses progression and treatment response."
+        }
+      ],
+      "title": "Daily life and monitoring"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do I need to confirm the diagnosis and rule out other types of amyloidosis?",
+        "How long has this condition been present, and how was it missed before?",
+        "What are the warning signs I should watch for at home?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Which disease-modifying medicine is right for me, and why?",
+        "What are the side effects of the medicines I am taking?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "What changes should I make to my diet or fluid intake?",
+        "How often should I have my heart and other organs checked?",
+        "What should I do if I have new symptoms like fainting or severe shortness of breath?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is not enough evidence to say whether combining a protein-stopping medicine with a protein-breaking-down medicine is better than one alone.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There is insufficient evidence to recommend for or against routine combination of a stabilizer and a silencer."
+        }
+      ]
+    },
+    {
+      "text": "Newer treatments like antibody and gene-editing approaches need more data before they can be recommended.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Emerging antibody and gene-editing approaches require further data."
+        }
+      ]
+    }
+  ]
+}

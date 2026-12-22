@@ -1,0 +1,548 @@
+{
+  "orpha": "238468",
+  "slug": "hypohidrotic-ectodermal-dysplasia",
+  "name": "Hypohidrotic ectodermal dysplasia",
+  "synonyms": [
+    "HED"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:238468",
+      "url": "https://www.orpha.net/en/disease/detail/238468",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Aydinbelge 2013: Implants in children with hypohidrotic ectodermal dysplasia: an alternative approach to esthetic management: case report and review of the literature",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24290558/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Shigli 2005: Hypohidrotic ectodermal dysplasia: a unique approach to esthetic and prosthetic management: a case report",
+      "url": "https://doi.org/10.4103/0970-4388.16024",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Paschos 2002: Clinical management of hypohidrotic ectodermal dysplasia with anodontia: case report",
+      "url": "https://doi.org/10.17796/jcpd.27.1.345464t2535105x1",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Ladda 2013: Prosthodontic management of hypohidrotic ectodermal dysplasia with anodontia: a case report in pediatric patient and review of literature",
+      "url": "https://doi.org/10.4103/2141-9248.113679",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Reyes-Reali 2018: Hypohidrotic ectodermal dysplasia: clinical and molecular review",
+      "url": "https://doi.org/10.1111/ijd.14048",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Trzeciak 2016: Molecular basis of hypohidrotic ectodermal dysplasia: an update",
+      "url": "https://doi.org/10.1007/s13353-015-0307-4",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Schnabl 2018: Prosthetic rehabilitation of patients with hypohidrotic ectodermal dysplasia: A systematic review",
+      "url": "https://doi.org/10.1111/joor.12638",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Peña-Romero 2021: Clinical, trichoscopy, and light microscopic findings in hypohidrotic ectodermal dysplasia: Report of 21 patients and a review of the literature",
+      "url": "https://doi.org/10.1111/pde.14415",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Kablan 2024: Novel homozygous frameshift insertion variant in the last exon of the EDARADD causing hypohidrotic ectodermal dysplasia in two siblings: case report and review of the literature",
+      "url": "https://doi.org/10.1186/s13052-024-01681-2",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Callea 2022: Extended Overview of Ocular Phenotype with Recent Advances in Hypohidrotic Ectodermal Dysplasia",
+      "url": "https://doi.org/10.3390/children9091357",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Fete 2014: X-linked hypohidrotic ectodermal dysplasia (XLHED): clinical and diagnostic insights from an international patient registry",
+      "url": "https://doi.org/10.1002/ajmg.a.36436",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Hammersen 2011: Systematic evaluation of exertional hyperthermia in children and adolescents with hypohidrotic ectodermal dysplasia: an observational study",
+      "url": "https://doi.org/10.1203/pdr.0b013e318227503b",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Schneider 2023: Protocol for the Phase 2 EDELIFE Trial Investigating the Efficacy and Safety of Intra-Amniotic ER004 Administration to Male Subjects with X-Linked Hypohidrotic Ectodermal Dysplasia",
+      "url": "https://doi.org/10.3390/genes14010153",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Kaercher 2015: Diagnosis of X-Linked Hypohidrotic Ectodermal Dysplasia by Meibography and Infrared Thermography of the Eye",
+      "url": "https://doi.org/10.3109/02713683.2014.967869",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Schneider 2025: Attitudes of female carriers of X-linked hypohidrotic ectodermal dysplasia towards prenatal treatment and their decisions during a pregnancy with a male fetus",
+      "url": "https://doi.org/10.1186/s13023-025-03710-7",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "NCT04980638: Intraamniotic Administrations of ER004 to Male Subjects With X-linked Hypohidrotic Ectodermal Dysplasia",
+      "url": "https://clinicaltrials.gov/study/NCT04980638",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Hypohidrotic ectodermal dysplasia is a genetic condition that affects the development of structures of ectodermal origin, such as sweat glands, hair, and teeth. People with this condition often have reduced sweating, sparse hair, and missing or small teeth. It can be inherited in different ways, with the X-linked form being the most common.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Hypohidrotic ectodermal dysplasia. ORPHA:238468. Also called: HED."
+      },
+      {
+        "src": "S9",
+        "quote": "Hypohidrotic Ectodermal Dysplasia (HED) is a genetic human disorder which affects structures of ectodermal origin. Although there are autosomal recessive and dominant forms, X-linked (XL) is the most frequent form of the disease."
+      },
+      {
+        "src": "S11",
+        "quote": "Hypohidrotic ectodermal dysplasia (HED) comprises a large group of inherited disorders of ectodermal structures, characterised by hypo- or anhidrosis, hypotrichosis and hypo- or oligo- or anodontia."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hypohidrotic ectodermal dysplasia (HED) is a group of inherited disorders affecting structures derived from the ectoderm, including sweat glands, hair, teeth, and nails. The X-linked form is the most common, caused by mutations in the gene encoding ectodysplasin-1 (EDA1), a protein essential for signaling between the ectoderm and mesenchyme during fetal development. This signaling is critical for the development of ectodermal appendages.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Hypohidrotic Ectodermal Dysplasia (HED) is a genetic human disorder which affects structures of ectodermal origin. Although there are autosomal recessive and dominant forms, X-linked (XL) is the most frequent form of the disease. This XL-HED phenotype is associated with mutations in the gene encoding the transmembrane protein ectodysplasin-1 (EDA1), a member of the TNFα-related signaling pathway."
+        },
+        {
+          "src": "S10",
+          "quote": "Recent advances in understanding the molecular events underlying hypohidrotic ectodermal dysplasia (HED) caused by mutations of the genes encoding proteins of the tumor necrosis factor α (TNFα)-related signaling pathway have been presented. These proteins are involved in signal transduction from ectoderm to mesenchyme during development of the fetus and are indispensable for the differentiation of ectoderm-derived structures such as eccrine sweat glands, teeth, hair, skin, and/or nails."
+        }
+      ]
+    },
+    {
+      "text": "Management requires a multidisciplinary approach, particularly for dental rehabilitation. In children, removable dentures are the standard treatment, while dental implants can be considered as an alternative in young childhood. Prosthetic rehabilitation should begin in early childhood and be revised as the patient grows. Other supportive care includes strategies to prevent overheating, such as using cooling devices during physical activity.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "In children aged 2-17 years, removable full or partial (over)dentures represented standard treatment. In the mandible, implant-supported removable dentures on two interforaminal implants presented an alternative, already in young childhood. In cases with more than six teeth per jaw, also fixed (resin) bridges were used, frequently after orthodontic treatment. In adults, fixed or removable reconstructions with the help of up to eight implants per jaw, usually placed after bone augmentation procedures, were standard. Ten case reports/series with long-term follow-up illustrated the need for consistent maintenance including denture renewals. Prosthodontic rehabilitation should start in early childhood and needs to be revised in accordance with the patients' growth. Treatment should be carried out by a multidisciplinary team addressing variable demands in different age groups."
+        },
+        {
+          "src": "S19",
+          "quote": "Application of skin cooling devices led to a clinically relevant attenuation of exertional hyperthermia in XLHED patients, and a previous tendency toward lower performance disappeared. This first systematic study of the effects of physical exercise on HED patients demonstrates a rapid and lasting body temperature increase in XLHED subjects after cycling, posing them at risk of exercise-induced hyperthermia. External evaporative skin cooling attenuates exertional overheating in HED patients and may facilitate their participation in athletic activities and professional life."
+        }
+      ]
+    },
+    {
+      "text": "A novel prenatal treatment, ER004, is being investigated in a Phase 2 clinical trial (EDELIFE). ER004 is a protein replacement molecule designed to bind to the EDA1 receptor and activate the signaling pathway necessary for normal development. It is administered intra-amniotically to male fetuses with X-linked HED during the late second and third trimesters of pregnancy. Early named-patient use cases have shown potential, but the trial is ongoing to confirm efficacy and safety.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "ER004 represents a first-in-class protein replacement molecule designed for specific, high-affinity binding to the endogenous EDA1 receptor (EDAR). Its proposed mechanism of action is the replacement of missing EDA1 in yet unborn patients with XLHED. Once bound to EDAR, ER004 activates the EDA/NFκB signalling pathway, which triggers the transcription of genes involved in the normal development of multiple tissues. Following preclinical studies, named-patient use cases demonstrated significant potential of ER004 in affected males treated in utero during the late second and third trimesters of pregnancy. In order to confirm these results, we started the EDELIFE trial, a prospective, open-label, genotype-match controlled, multicentre clinical study to investigate the efficacy and safety of intra-amniotic ER004 administration as a prenatal treatment for male subjects with XLHED."
+        },
+        {
+          "src": "S25",
+          "quote": "Intraamniotic Administrations of ER004 to Male Subjects With X-linked Hypohidrotic Ectodermal Dysplasia. Status: RECRUITING. Phase: PHASE2. Tests: ER004. Ages: 18 Years to any. This is an open-label, prospective, genotype-match controlled for primary estimand, non randomized, multicenter, international Phase 2 clinical trial designed to investigate the efficacy and safety of ER004 administered intraamniotically as a treatment for unborn XLHED male subjects."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "HED is estimated to affect at least 1 in 17,000 people worldwide."
+        }
+      ],
+      "value": "At least 1 in 17,000"
+    },
+    {
+      "text": "Most common form",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Although there are autosomal recessive and dominant forms, X-linked (XL) is the most frequent form of the disease."
+        }
+      ],
+      "value": "X-linked"
+    },
+    {
+      "text": "Key features",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Hypohidrotic ectodermal dysplasia (HED) comprises a large group of inherited disorders of ectodermal structures, characterised by hypo- or anhidrosis, hypotrichosis and hypo- or oligo- or anodontia."
+        }
+      ],
+      "value": "Reduced sweating, sparse hair, missing teeth"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "While HED can be caused by various genes, the EDA, EDAR, EDARADD, and WNT10A genes account for approximately 90% of cases."
+        }
+      ],
+      "value": "EDA, EDAR, EDARADD, WNT10A"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in one of the genes (EDA, EDAR, EDARADD, or WNT10A) can cause defects in the signals needed for the body's outer tissues to form. These genes cause about 90% of cases. Problems in the EDA, EDAR, or EDARADD genes can look alike because they affect the same signal path.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "While HED can be caused by various genes, the EDA, EDAR, EDARADD, and WNT10A genes account for approximately 90% of cases. Notably, HED forms associated with variants in the EDA, EDAR, or EDARADD genes may exhibit similar phenotypes due to defects in a common signaling pathway."
+        }
+      ]
+    },
+    {
+      "text": "This disrupted signaling affects the development of sweat glands, hair follicles, and tooth buds during fetal life.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "These proteins are involved in signal transduction from ectoderm to mesenchyme during development of the fetus and are indispensable for the differentiation of ectoderm-derived structures such as eccrine sweat glands, teeth, hair, skin, and/or nails."
+        }
+      ]
+    },
+    {
+      "text": "People with HED are born with little or no sweat, thin hair, and missing or poorly formed teeth.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Hypohidrotic ectodermal dysplasia (HED) comprises a large group of inherited disorders of ectodermal structures, characterised by hypo- or anhidrosis, hypotrichosis and hypo- or oligo- or anodontia."
+        }
+      ]
+    },
+    {
+      "text": "The lack of sweat glands means the body cannot cool itself effectively, leading to overheating during physical activity.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "XLHED subjects experienced a significantly greater rise in body temperature after cycling than healthy controls, and their body temperature remained elevated longer. Maximum heart rates and lactate values did not differ significantly between XLHED and control groups. Application of skin cooling devices led to a clinically relevant attenuation of exertional hyperthermia in XLHED patients, and a previous tendency toward lower performance disappeared. This first systematic study of the effects of physical exercise on HED patients demonstrates a rapid and lasting body temperature increase in XLHED subjects after cycling, posing them at risk of exercise-induced hyperthermia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Childhood: Dental problems become more apparent as the child grows. Removable dentures are often provided. Children may experience recurrent sinus infections, eczema, and wheezing.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "In children aged 2-17 years, removable full or partial (over)dentures represented standard treatment. In the mandible, implant-supported removable dentures on two interforaminal implants presented an alternative, already in young childhood. In cases with more than six teeth per jaw, also fixed (resin) bridges were used, frequently after orthodontic treatment. In adults, fixed or removable reconstructions with the help of up to eight implants per jaw, usually placed after bone augmentation procedures, were standard. Ten case reports/series with long-term follow-up illustrated the need for consistent maintenance including denture renewals. Prosthodontic rehabilitation should start in early childhood and needs to be revised in accordance with the patients' growth. Treatment should be carried out by a multidisciplinary team addressing variable demands in different age groups."
+        },
+        {
+          "src": "S17",
+          "quote": "In general, XLHED is diagnosed by the triad of decreased sweating, reduced hair, and hypodontia (present in 89%, 74%, and 74% of XLHED respondents). Additionally, the registry dataset confirmed a spectrum of life-long XLHED clinical complications including recurrent sinus infections (49% males, 52% females), nasal congestion often foul smelling and interfering with feeding (73% males, 27% females), eczema (66% males, 40% females), wheezing (66% males, 45% females), and a hoarse, raspy voice (67% males, 23% females)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Dental and health issues"
+    },
+    {
+      "text": "Adolescence and adulthood: Adults may require fixed or removable reconstructions with multiple implants. Ongoing management of overheating is needed.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "In adults, fixed or removable reconstructions with the help of up to eight implants per jaw, usually placed after bone augmentation procedures, were standard. Ten case reports/series with long-term follow-up illustrated the need for consistent maintenance including denture renewals. Prosthodontic rehabilitation should start in early childhood and needs to be revised in accordance with the patients' growth. Treatment should be carried out by a multidisciplinary team addressing variable demands in different age groups."
+        },
+        {
+          "src": "S19",
+          "quote": "External evaporative skin cooling attenuates exertional overheating in HED patients and may facilitate their participation in athletic activities and professional life."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Long-term management"
+    }
+  ],
+  "body": [
+    {
+      "text": "Dry skin is very common. The skin may be prone to eczema.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dry skin: Very frequent (99-80%)."
+        },
+        {
+          "src": "S17",
+          "quote": "eczema (66% males, 40% females)"
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Sparse scalp hair is common. The hair may have variable diameter and short curly pigtail hairs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sparse scalp hair: Very frequent (99-80%). Sparse body hair: Very frequent (99-80%). Generalized hypotrichosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S14",
+          "quote": "Sixteen patients had decreased hair density, 6 of whom had hair loss mainly in the temporal and occipital regions. Fourteen patients had hair whorls. On trichoscopy, we observed: single-hair follicular units (n = 19, 90%), scalp hyperpigmentation (n = 13, 62%), variable diameter of the hair shafts (n = 12, 57%), perifollicular scales (n = 8, 38%), scalp erythema (n = 8, 38%), and short curly pigtail hairs (n = 6, 29%)."
+        }
+      ],
+      "part": "Hair",
+      "name": "Hair"
+    },
+    {
+      "text": "Missing teeth (hypodontia or anodontia) and malformed, small, or conical teeth are very common. The gums and jaw may be underdeveloped.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypodontia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal dental morphology: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anodontia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Conical tooth: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "In addition to its other symptoms, ED causes anadontia and hypodontia of the primary or permanent teeth, impacted teeth, malformed and widely spaced peg-shaped teeth, and underdeveloped alveolar ridges."
+        }
+      ],
+      "part": "Teeth",
+      "name": "Teeth"
+    },
+    {
+      "text": "Dry eyes are common due to abnormalities in the tear-producing glands. This can lead to discomfort, redness, and in severe cases, corneal damage.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The common ocular features of HED include madarosis, trichiasis, and ocular chronic surface disease due to dry eye syndrome, which manifests clinically with discomfort, photophobia, and redness. Dry eye is common in HED and results from a combination of ocular surface defects: mucus abnormalities (abnormal conjunctival mucinous glands), aqueous tear deficiency (abnormalities in the lacrimal gland) and lipid deficiency (due to the partial or total absence of the meibomian glands; modified sebaceous glands with the tarsal plate). Sight-threatening complications result from ocular surface disease, including corneal ulceration and perforation with subsequent corneal scarring and neovascularization."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Recurrent sinus infections and nasal congestion are common. People with HED may also experience a hoarse voice and wheezing.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "recurrent sinus infections (49% males, 52% females), nasal congestion often foul smelling and interfering with feeding (73% males, 27% females), eczema (66% males, 40% females), wheezing (66% males, 45% females), and a hoarse, raspy voice (67% males, 23% females)."
+        }
+      ],
+      "part": "Respiratory system",
+      "name": "Respiratory system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors often diagnose X-linked HED by looking for low sweating, thin hair, and missing teeth. These signs were seen in 89%, 74%, and 74% of people with X-linked HED. A genetic test can find a change in the EDA, EDAR, EDARADD, or WNT10A genes. These genes cause about 90% of cases.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "In general, XLHED is diagnosed by the triad of decreased sweating, reduced hair, and hypodontia (present in 89%, 74%, and 74% of XLHED respondents)."
+        },
+        {
+          "src": "S15",
+          "quote": "While HED can be caused by various genes, the EDA, EDAR, EDARADD, and WNT10A genes account for approximately 90% of cases."
+        }
+      ]
+    },
+    {
+      "text": "Meibography is an eye test. It found X-linked HED in 100% of cases, both when it was present and when it was not. Infrared thermography is a safe heat scan of the eye. It showed a typical pattern in affected males. It was less sensitive than meibography: 86% in adults and 67% in children. In adults, the OSDI test and NIBUT test were the best single routine tests, with sensitivities of 86% and 71%. High tear osmolarity was a less specific eye sign. In children, NIBUT was the most convincing routine test, with a sensitivity of 91%. Meibography is the most reliable eye test to make a clinical diagnosis in people with suspected HED, even before genetic test results are available.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Meibography had 100% sensitivity and specificity for identifying XLHED. Infrared thermography, a completely non-invasive procedure, revealed a typical pattern for male subjects with XLHED. It was, however, less sensitive (86% for adults and 67% for children) than meibography or a combination of established routine tests. In adults, OSDI and NIBUT were the best single routine tests (sensitivity of 86% and 71%, respectively), whereas increased tear osmolarity appeared as a rather unspecific ophthalmic symptom. In children, NIBUT was the most convincing routine test (sensitivity of 91%). Conclusions Meibography is the most reliable ophthalmic examination to establish a clinical diagnosis in individuals with suspected hypohidrotic ectodermal dysplasia, even before genetic test results are available."
+        }
+      ]
+    },
+    {
+      "text": "In a routine ultrasound scan in mid-pregnancy, the number of tooth germs in the fetus can be counted. This can identify affected fetuses.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Affected fetuses can be identified by the number of tooth germs during a routine ultrasound scan in mid-gestation."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "HED can be confused with other types of ectodermal dysplasia, such as those that do not cause low sweating. However, X-linked HED is set apart by how often babies or young children die. It is also marked by problems with limbs or fingers, feeding difficulties caused by nasal discharge, the use of dentures, and a diagnosis of asthma.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The Registry results also highlighted features consistently differentiating XLHED from the non-hypohidrotic ED syndromes including the frequency of infant/childhood deaths, the presence of limb/digit abnormalities, feeding issues related to nasal discharge, dentures, and a diagnosis of asthma."
+        }
+      ],
+      "name": "Non-hypohidrotic ectodermal dysplasia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "ER004 is a protein replacement. It is being tested in a Phase 2 clinical trial. The goal is to treat male fetuses with X-linked HED before birth. It is designed to replace the missing EDA1 protein. It binds to the EDAR receptor. This binding activates the EDA/NFκB signalling pathway. That pathway triggers the transcription of genes. These genes are involved in the normal development of multiple tissues. The drug is given into the amniotic fluid. This happens during the late second and third trimesters of pregnancy.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "ER004 represents a first-in-class protein replacement molecule designed for specific, high-affinity binding to the endogenous EDA1 receptor (EDAR). Its proposed mechanism of action is the replacement of missing EDA1 in yet unborn patients with XLHED. Once bound to EDAR, ER004 activates the EDA/NFκB signalling pathway, which triggers the transcription of genes involved in the normal development of multiple tissues. Following preclinical studies, named-patient use cases demonstrated significant potential of ER004 in affected males treated in utero during the late second and third trimesters of pregnancy. In order to confirm these results, we started the EDELIFE trial, a prospective, open-label, genotype-match controlled, multicentre clinical study to investigate the efficacy and safety of intra-amniotic ER004 administration as a prenatal treatment for male subjects with XLHED."
+        },
+        {
+          "src": "S25",
+          "quote": "Intraamniotic Administrations of ER004 to Male Subjects With X-linked Hypohidrotic Ectodermal Dysplasia. Status: RECRUITING. Phase: PHASE2. Tests: ER004. Ages: 18 Years to any. This is an open-label, prospective, genotype-match controlled for primary estimand, non randomized, multicenter, international Phase 2 clinical trial designed to investigate the efficacy and safety of ER004 administered intraamniotically as a treatment for unborn XLHED male subjects."
+        }
+      ],
+      "name": "ER004",
+      "use": "Prenatal treatment for male fetuses with X-linked HED",
+      "watch": "Efficacy and safety are still being investigated in a clinical trial.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Dental implants can be used to support dentures in children once growth has stabilized, and in adults for fixed or removable reconstructions. Bone augmentation procedures may be needed first.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dental implants are the treatment of choice when growth has stabilized, and implants can be used to support, retain, and stabilize the prosthesis."
+        },
+        {
+          "src": "S11",
+          "quote": "In adults, fixed or removable reconstructions with the help of up to eight implants per jaw, usually placed after bone augmentation procedures, were standard."
+        }
+      ],
+      "name": "Dental implants",
+      "use": "To support dentures in children and adults",
+      "watch": "Growth must be stabilized before placement in children. Bone augmentation may be needed.",
+      "standing": "In use"
+    },
+    {
+      "text": "In case reports, full dentures were provided to young children with anodontia to encourage normal psychological development and improve the function of the stomatognathic system.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Complete dentures were provided to encourage a normal psychological development and to improve the function of the stomatognathic system."
+        },
+        {
+          "src": "S7",
+          "quote": "We report a case of hypohidrotic ectodermal dysplasia in an 8-year-old boy who exhibited anodontia and was successfully rehabilitated with conventional complete dentures in both maxillary and mandibular arches."
+        }
+      ],
+      "name": "Full dentures",
+      "use": "To support normal psychological development and improve the function of the stomatognathic system in children with anodontia",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "HED can be inherited in different ways: autosomal dominant, autosomal recessive, or X-linked recessive. The X-linked form is the most common. In this form, the gene is carried by females and affects males.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, X-linked recessive."
+        },
+        {
+          "src": "S9",
+          "quote": "Although there are autosomal recessive and dominant forms, X-linked (XL) is the most frequent form of the disease."
+        },
+        {
+          "src": "S4",
+          "quote": "The condition is usually transmitted as an x-linked recessive trait, in which gene is carried by the females and manifested in males."
+        }
+      ],
+      "q": "How is HED inherited?"
+    },
+    {
+      "text": "Affected fetuses can be identified by the number of tooth germs. This is done during a routine ultrasound scan in mid-pregnancy.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Affected fetuses can be identified by the number of tooth germs during a routine ultrasound scan in mid-gestation."
+        }
+      ],
+      "q": "What options are available for prenatal testing?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with HED may feel different from their peers due to their appearance, particularly if they have missing teeth. Well-fitting dentures can help improve their appearance and boost their self-confidence during their school years.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Affected young children with anodontia not only have difficulties in eating and speaking but can also feel that they look different from their contemporaries. Well-fitting and functioning prosthesis could be a great help during their schooling years as it will improve appearance and thus boost their self confidence."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "People with HED are at risk of overheating during physical activity. Using skin cooling devices can help them take part in athletic activities and professional life.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "External evaporative skin cooling attenuates exertional overheating in HED patients and may facilitate their participation in athletic activities and professional life."
+        }
+      ],
+      "title": "Work and physical activity"
+    },
+    {
+      "text": "The appearance of HED, particularly missing teeth, can affect a person's self-image. Prosthetic treatment aims to restore appearance and help develop a positive self-image.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Prosthodontically, because of the typical oral deficiencies, and afflicted individuals are quite young to receive extensive prosthodontic treatment, which restores their appearance and helps them, for the development of positive self-image."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of HED does my child have, and how was it diagnosed?",
+        "What are the main health risks we should watch for?",
+        "Who will be involved in my child's care team?"
+      ]
+    },
+    {
+      "when": "Discussing dental treatment",
+      "qs": [
+        "What is the best dental treatment for my child at this age?",
+        "How often will the dentures need to be changed?",
+        "When can we consider dental implants?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "How can we help my child manage overheating during physical activity?",
+        "What support is available for my child's emotional well-being?",
+        "What are the options for genetic testing for future children?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not yet know whether ER004 is safe or effective when given before birth for X-linked hypohidrotic ectodermal dysplasia. A clinical trial is still looking into this.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "In order to confirm these results, we started the EDELIFE trial, a prospective, open-label, genotype-match controlled, multicentre clinical study to investigate the efficacy and safety of intra-amniotic ER004 administration as a prenatal treatment for male subjects with XLHED."
+        }
+      ]
+    }
+  ]
+}

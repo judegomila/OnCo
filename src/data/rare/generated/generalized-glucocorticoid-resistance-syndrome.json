@@ -1,0 +1,474 @@
+{
+  "orpha": "786",
+  "slug": "generalized-glucocorticoid-resistance-syndrome",
+  "name": "Generalized glucocorticoid resistance syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:786",
+      "url": "https://www.orpha.net/en/disease/detail/786",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Nicolaides 2021: Primary Generalized Glucocorticoid Resistance and Hypersensitivity Syndromes: A 2021 Update",
+      "url": "https://doi.org/10.3390/ijms221910839",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Güngör 2025: A novel pathogenic variant of the glucocorticoid receptor gene, causing generalized glucocorticoid resistance: a case report and review of the literature",
+      "url": "https://doi.org/10.1007/s42000-025-00659-x",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Generalized glucocorticoid resistance is a rare condition where the body's cells do not respond fully to cortisol. This causes the brain to overproduce hormones that stimulate the adrenal glands.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Primary generalized glucocorticoid resistance, or Chrousos syndrome, is an extremely rare endocrine disorder that affects all tissues expressing the hGR, and is characterized by a generalized, partial decreased sensitivity to glucocorticoids."
+      },
+      {
+        "src": "S2",
+        "quote": "In patients with Chrousos syndrome, the presence of defective hGRs in both hypothalamus and pituitary results in impaired glucocorticoid negative feedback loops, causing compensatory hypersecretion of corticotropin-releasing hormone (CRH), arginine vasopressin (AVP), and adrenocorticotropic hormone (ACTH)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Generalized glucocorticoid resistance, also known as Chrousos syndrome, is an extremely rare endocrine disorder characterized by a generalized, partial decreased sensitivity to glucocorticoids. It affects all tissues expressing the human glucocorticoid receptor (hGR). The condition can be inherited in an autosomal recessive or dominant fashion, or it may be sporadic due to de novo genetic defects in the NR3C1 gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Primary generalized glucocorticoid resistance, or Chrousos syndrome, is an extremely rare endocrine disorder that affects all tissues expressing the hGR, and is characterized by a generalized, partial decreased sensitivity to glucocorticoids."
+        },
+        {
+          "src": "S2",
+          "quote": "Chrousos syndrome can be inherited in an autosomal recessive or dominant fashion or may be sporadic due to de novo genetic defects (point mutations, deletions or insertions) in the NR3C1 gene."
+        }
+      ]
+    },
+    {
+      "text": "The cause of Chrousos syndrome is thought to be a faulty gene called NR3C1. This gene makes the glucocorticoid receptor, the body’s main receptor for cortisol. The fault can be passed down from a parent or can appear for the first time in the child. Because the faulty receptor does not work well in the brain, the body cannot sense that enough cortisol is present. This means the brain keeps telling the adrenal glands to make more. The adrenal glands then grow larger and release extra cortisol, male hormones, and other steroids.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The molecular basis of Chrousos syndrome has been attributed to inherited or de novo genetic defects in the NR3C1 gene, which are depicted in and presented in."
+        },
+        {
+          "src": "S2",
+          "quote": "In patients with Chrousos syndrome, the presence of defective hGRs in both hypothalamus and pituitary results in impaired glucocorticoid negative feedback loops, causing compensatory hypersecretion of corticotropin-releasing hormone (CRH), arginine vasopressin (AVP), and adrenocorticotropic hormone (ACTH)."
+        },
+        {
+          "src": "S2",
+          "quote": "The resultant high plasma ACTH concentrations lead to adrenal hyperplasia; stimulation of the adrenal cortex; activation of biosynthesis; and the release of cortisol, adrenal androgens (androstenedione, dehydroepiandrosterone (DHEA), and DHEA-sulfate (DHEAS)), and steroids with mineralocorticoid activity (corticosterone and deoxycorticosterone)."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms vary widely. Some people have no signs at all. Others show signs of too much salt-retaining hormone, such as high blood pressure and low potassium. Some have signs of too much male hormone. In girls and women, this can include unclear genitalia at birth, extra facial or body hair, acne, thinning hair on the scalp, early puberty, missed periods, difficulty getting pregnant, or irregular periods. In boys and men, it can mean a low sperm count. The extra brain chemicals may also cause anxiety and low mood, and the high cortisol may cause ongoing tiredness.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical phenotype of the condition ranges from asymptomatic cases to clinical manifestations of mineralocorticoid excess (hypertension and hypokalemic alkalosis) and/or androgen excess, including ambiguous genitalia at birth with 46, XX, hirsutism, acne, male-pattern hair loss, precocious puberty, amenorrhea, hypofertility and menstrual irregularities in females, and oligospermia in males."
+        },
+        {
+          "src": "S2",
+          "quote": "The increased secretion of CRH and AVP may cause anxiety and depression, while hypercortisolism may explain the chronic fatigue in these patients."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis involves a complete medical history, endocrinologic evaluation, and genetic testing. The initial evaluation includes measuring morning serum cortisol, plasma ACTH, serum aldosterone, plasma renin activity, androgens, and insulin. Confirmation depends on determining 24-hour urinary free cortisol excretion on a minimum of two consecutive days. A dexamethasone suppression test is used to evaluate how the hypothalamic-pituitary-adrenal axis responds to exogenous synthetic glucocorticoids. Genetic defects are identified by Sanger sequencing of the NR3C1 gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnostic workup of Chrousos syndrome includes a complete medical history with particular emphasis on symptoms and signs suggestive of impaired activity of the HPA axis or possible CNS dysfunction (e.g., visual impairment, headaches or seizures)."
+        },
+        {
+          "src": "S2",
+          "quote": "The initial endocrinologic evaluation includes the determination of the morning (08:00 h) concentrations of serum cortisol, plasma ACTH, serum aldosterone, plasma renin activity (recumbent and upright), androgens (androstenedione, testosterone, DHEA and DHEAS), and insulin."
+        },
+        {
+          "src": "S2",
+          "quote": "The confirmation of diagnosis of Chrousos syndrome depends on the determination of the 24 h urinary free cortisol (UFC) excretion on a minimum of two consecutive days."
+        },
+        {
+          "src": "S2",
+          "quote": "To evaluate how the HPA axis responds to exogenous synthetic glucocorticoids, patients with suspected Chrousos syndrome should undergo a dexamethasone suppression test."
+        },
+        {
+          "src": "S2",
+          "quote": "Finally, the identification of the genetic defects in patients with Chrousos syndrome is achieved by the Sanger sequencing of the NR3C1 gene, including the junctions of introns and exons."
+        }
+      ]
+    },
+    {
+      "text": "People who have symptoms are treated with a strong, synthetic form of cortisol called dexamethasone. It is given by mouth, usually once a day at night, in a high dose. The goal is to stop the brain from making too much ACTH. This lowers the levels of the adrenal steroids that cause the salt-retaining and male-hormone effects. The dose must be adjusted very carefully, based on the person’s symptoms and blood test results, to avoid causing a tumour that makes ACTH.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mineralocorticoid-sparing synthetic glucocorticoids, such as dexamethasone, should be administered per os at high doses only in symptomatic patients with Chrousos syndrome (1–3 mg given once daily at night)."
+        },
+        {
+          "src": "S2",
+          "quote": "The main aim of treatment in these patients is to effectively suppress the increased secretion of ACTH, thereby decreasing the concentrations of adrenal-derived steroids with mineralocorticoid or androgenic activity."
+        },
+        {
+          "src": "S2",
+          "quote": "To avoid the development of an ACTH-secreting adenoma, the dose of dexamethasone in affected patients should be strictly titrated, based on the clinical manifestations and biochemical findings of the patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In 2018, Vitellius et al. provided, for the first time, an estimation of the prevalence of NR3C1 mutations in 100 patients who had bilateral adrenal hyperplasia, increased arterial pressure, and/or hypercortisolism, but without any stigmata of Cushing’s syndrome."
+        },
+        {
+          "src": "S2",
+          "quote": "Notably, they found that five of these patients (5%) carried novel heterozygous NR3C1 mutations."
+        }
+      ],
+      "value": "5% in a specific patient group"
+    },
+    {
+      "text": "Genetic Cause",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "To date, 39 pathogenic variants of NR3C1 have been reported, primarily in the ligand-binding domain (LBD)."
+        }
+      ],
+      "value": "39 reported variants"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Not applicable."
+        }
+      ],
+      "value": "Autosomal dominant or recessive"
+    },
+    {
+      "text": "Common Signs",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hirsutism: Very frequent (99-80%). Increased circulating ACTH level: Very frequent (99-80%). Decreased circulating aldosterone level: Very frequent (99-80%). Increased urinary cortisol level: Very frequent (99-80%). Fatigue: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (80-99%)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The defective hGR in the hypothalamus and pituitary impairs the negative feedback loops for glucocorticoids.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In patients with Chrousos syndrome, the presence of defective hGRs in both hypothalamus and pituitary results in impaired glucocorticoid negative feedback loops, causing compensatory hypersecretion of corticotropin-releasing hormone (CRH), arginine vasopressin (AVP), and adrenocorticotropic hormone (ACTH)."
+        }
+      ]
+    },
+    {
+      "text": "This impairment causes the compensatory hypersecretion of adrenocorticotropic hormone (ACTH).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "causing compensatory hypersecretion of corticotropin-releasing hormone (CRH), arginine vasopressin (AVP), and adrenocorticotropic hormone (ACTH)."
+        }
+      ]
+    },
+    {
+      "text": "High levels of ACTH in the blood make the adrenal glands grow larger. They then release more cortisol, male hormones, and steroids with mineralocorticoid activity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The resultant high plasma ACTH concentrations lead to adrenal hyperplasia; stimulation of the adrenal cortex; activation of biosynthesis; and the release of cortisol, adrenal androgens (androstenedione, dehydroepiandrosterone (DHEA), and DHEA-sulfate (DHEAS)), and steroids with mineralocorticoid activity (corticosterone and deoxycorticosterone)."
+        }
+      ]
+    },
+    {
+      "text": "The excess of these steroids leads to clinical manifestations such as mineralocorticoid excess (hypertension, hypokalemic alkalosis) and androgen excess (hirsutism, acne, menstrual irregularities).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical phenotype of the condition ranges from asymptomatic cases to clinical manifestations of mineralocorticoid excess (hypertension and hypokalemic alkalosis) and/or androgen excess, including ambiguous genitalia at birth with 46, XX, hirsutism, acne, male-pattern hair loss, precocious puberty, amenorrhea, hypofertility and menstrual irregularities in females, and oligospermia in males."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, some individuals may present with ambiguous genitalia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical phenotype of the condition ranges from asymptomatic cases to clinical manifestations of mineralocorticoid excess (hypertension and hypokalemic alkalosis) and/or androgen excess, including ambiguous genitalia at birth with 46, XX, hirsutism, acne, male-pattern hair loss, precocious puberty, amenorrhea, hypofertility and menstrual irregularities in females, and oligospermia in males."
+        }
+      ],
+      "age": "Birth",
+      "title": "Birth"
+    },
+    {
+      "text": "In one childhood case, symptoms included hypertension, hypoglycemic seizures, and hypokalemia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Tatsi and coworkers recently described an interesting case of a female patient who initially presented at almost 3 years old with hypertension, hypoglycemic seizures, and hypokalemia."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In one adult case, symptoms included chronic fatigue, irregular menstrual cycles, and osteopenia.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The patient was a 21-year-old woman presenting with chronic fatigue, irregular menstrual cycles, and osteopenia, though without any clinical signs of Cushing's syndrome."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "High levels of ACTH in the blood make the adrenal glands grow larger.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The resultant high plasma ACTH concentrations lead to adrenal hyperplasia; stimulation of the adrenal cortex; activation of biosynthesis; and the release of cortisol, adrenal androgens (androstenedione, dehydroepiandrosterone (DHEA), and DHEA-sulfate (DHEAS)), and steroids with mineralocorticoid activity (corticosterone and deoxycorticosterone)."
+        }
+      ],
+      "part": "Adrenal glands",
+      "name": "Adrenal glands"
+    },
+    {
+      "text": "The cardiovascular system is affected by mineralocorticoid excess, leading to hypertension.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical phenotype of the condition ranges from asymptomatic cases to clinical manifestations of mineralocorticoid excess (hypertension and hypokalemic alkalosis) and/or androgen excess, including ambiguous genitalia at birth with 46, XX, hirsutism, acne, male-pattern hair loss, precocious puberty, amenorrhea, hypofertility and menstrual irregularities in females, and oligospermia in males."
+        }
+      ],
+      "part": "Cardiovascular system",
+      "name": "Cardiovascular system"
+    },
+    {
+      "text": "The skin and hair are affected by androgen excess, leading to hirsutism, acne, and male-pattern hair loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical phenotype of the condition ranges from asymptomatic cases to clinical manifestations of mineralocorticoid excess (hypertension and hypokalemic alkalosis) and/or androgen excess, including ambiguous genitalia at birth with 46, XX, hirsutism, acne, male-pattern hair loss, precocious puberty, amenorrhea, hypofertility and menstrual irregularities in females, and oligospermia in males."
+        }
+      ],
+      "part": "Skin and hair",
+      "name": "Skin and hair"
+    },
+    {
+      "text": "The reproductive system is affected by androgen excess, leading to menstrual irregularities, amenorrhea, hypofertility, and oligospermia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "precocious puberty, amenorrhea, hypofertility and menstrual irregularities in females, and oligospermia in males."
+        }
+      ],
+      "part": "Reproductive system",
+      "name": "Reproductive system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis starts with a full medical history, with special attention to signs that the body’s stress-hormone system is not working properly or that the brain may be affected, such as vision problems, headaches, or seizures. The first set of blood tests is done in the morning. It measures cortisol, ACTH, aldosterone, renin activity, male hormones, and insulin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnostic workup of Chrousos syndrome includes a complete medical history with particular emphasis on symptoms and signs suggestive of impaired activity of the HPA axis or possible CNS dysfunction (e.g., visual impairment, headaches or seizures)."
+        },
+        {
+          "src": "S2",
+          "quote": "The initial endocrinologic evaluation includes the determination of the morning (08:00 h) concentrations of serum cortisol, plasma ACTH, serum aldosterone, plasma renin activity (recumbent and upright), androgens (androstenedione, testosterone, DHEA and DHEAS), and insulin."
+        }
+      ]
+    },
+    {
+      "text": "Confirmation of diagnosis depends on determining 24-hour urinary free cortisol excretion on a minimum of two consecutive days. A dexamethasone suppression test is used to evaluate how the hypothalamic-pituitary-adrenal axis responds to exogenous synthetic glucocorticoids.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The confirmation of diagnosis of Chrousos syndrome depends on the determination of the 24 h urinary free cortisol (UFC) excretion on a minimum of two consecutive days."
+        },
+        {
+          "src": "S2",
+          "quote": "To evaluate how the HPA axis responds to exogenous synthetic glucocorticoids, patients with suspected Chrousos syndrome should undergo a dexamethasone suppression test."
+        }
+      ]
+    },
+    {
+      "text": "The faulty gene is found by a type of DNA test called Sanger sequencing. This looks at the NR3C1 gene, including the points where its sections join together. A broader DNA test called whole-exome sequencing is also suggested.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Finally, the identification of the genetic defects in patients with Chrousos syndrome is achieved by the Sanger sequencing of the NR3C1 gene, including the junctions of introns and exons."
+        },
+        {
+          "src": "S2",
+          "quote": "suggesting that it is better to use whole-exome sequencing when searching for NR3C1 genetic defects."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "People with Chrousos syndrome may have high cortisol levels on blood tests without showing the usual signs of Cushing’s syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "According to the pathophysiologic mechanisms discussed above, patients with Chrousos syndrome might present with biochemical hypercortisolism without manifestations of Cushing’s syndrome."
+        }
+      ],
+      "name": "Cushing's syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "People with symptoms are given a strong, synthetic form of cortisol called dexamethasone. It is taken by mouth in a high dose. The aim is to stop the brain from making too much ACTH. This lowers the levels of the adrenal steroids that cause the salt-retaining and male-hormone effects.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mineralocorticoid-sparing synthetic glucocorticoids, such as dexamethasone, should be administered per os at high doses only in symptomatic patients with Chrousos syndrome (1–3 mg given once daily at night)."
+        },
+        {
+          "src": "S2",
+          "quote": "The main aim of treatment in these patients is to effectively suppress the increased secretion of ACTH, thereby decreasing the concentrations of adrenal-derived steroids with mineralocorticoid or androgenic activity."
+        }
+      ],
+      "name": "Dexamethasone",
+      "use": "To suppress ACTH secretion",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can be inherited in an autosomal recessive or dominant fashion, or it may be sporadic due to de novo genetic defects in the NR3C1 gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Chrousos syndrome can be inherited in an autosomal recessive or dominant fashion or may be sporadic due to de novo genetic defects (point mutations, deletions or insertions) in the NR3C1 gene."
+        }
+      ],
+      "q": "Inheritance"
+    },
+    {
+      "text": "Genetic counseling is supported for affected individuals.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This case contributes to expanding the mutational spectrum of NR3C1 in glucocorticoid resistance syndrome, supporting more accurate diagnosis and genetic counseling for affected individuals."
+        }
+      ],
+      "q": "Genetic counseling"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with the condition may experience chronic fatigue.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "while hypercortisolism may explain the chronic fatigue in these patients."
+        }
+      ],
+      "title": "Fatigue"
+    },
+    {
+      "text": "Increased secretion of corticotropin-releasing hormone and arginine vasopressin may cause anxiety and depression.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The increased secretion of CRH and AVP may cause anxiety and depression, while hypercortisolism may explain the chronic fatigue in these patients."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Menstrual irregularities, amenorrhea, and hypofertility in females, and oligospermia in males, are listed as features of androgen excess.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical phenotype of the condition ranges from asymptomatic cases to clinical manifestations of mineralocorticoid excess (hypertension and hypokalemic alkalosis) and/or androgen excess, including ambiguous genitalia at birth with 46, XX, hirsutism, acne, male-pattern hair loss, precocious puberty, amenorrhea, hypofertility and menstrual irregularities in females, and oligospermia in males."
+        }
+      ],
+      "title": "Reproductive health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific tests are needed to confirm the diagnosis of generalized glucocorticoid resistance?",
+        "How will the dexamethasone suppression test be performed, and what are the expected results?",
+        "What genetic testing is recommended, and how will the results be interpreted?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What is the goal of treatment with dexamethasone, and how will the dose be adjusted?",
+        "What are the potential side effects of long-term dexamethasone use, and how can they be managed?",
+        "What other medications or supplements might be needed to manage symptoms like hypertension or hypokalemia?"
+      ]
+    },
+    {
+      "when": "Family and Future",
+      "qs": [
+        "What is the inheritance pattern of this condition in our family, and what are the risks for future children?",
+        "What genetic counseling services are available to help us understand the condition and its implications?",
+        "How might this condition affect my child's growth, development, and reproductive health in the future?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The molecular basis of primary generalized glucocorticoid hypersensitivity syndrome remains under investigation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The molecular basis of this condition remains under investigation."
+        }
+      ]
+    },
+    {
+      "text": "More research is needed to understand how the faulty receptor works.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Further studies are needed to investigate the function of the mutant receptor."
+        }
+      ]
+    },
+    {
+      "text": "Bigger studies are needed to confirm whether the drug mifepristone helps people with this rare condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Larger studies should confirm the therapeutic effects of mifepristone in patients with this rare condition."
+        }
+      ]
+    }
+  ]
+}

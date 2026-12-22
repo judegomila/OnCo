@@ -1,0 +1,598 @@
+{
+  "orpha": "157",
+  "slug": "carnitine-palmitoyltransferase-ii-deficiency",
+  "name": "Carnitine palmitoyltransferase II deficiency",
+  "synonyms": [
+    "CPT2",
+    "CPTII",
+    "Carnitine palmitoyltransferase deficiency type 2"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:157",
+      "url": "https://www.orpha.net/en/disease/detail/157",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Lilker 2006: Anesthetic management of a parturient with carnitine palmitoyltransferase II deficiency",
+      "url": "https://doi.org/10.1007/bf03022621",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Bo 2020: Need for strict clinical management of patients with carnitine palmitoyltransferase II deficiency: Experience with two cases detected by expanded newborn screening",
+      "url": "https://doi.org/10.1016/j.ymgmr.2020.100611",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Lehmann 2017: Muscle Carnitine Palmitoyltransferase II Deficiency: A Review of Enzymatic Controversy and Clinical Features",
+      "url": "https://doi.org/10.3390/ijms18010082",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Tajima 2019: Carnitine palmitoyltransferase II deficiency with a focus on newborn screening",
+      "url": "https://doi.org/10.1038/s10038-018-0530-z",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Mccormick 2021: Carnitine palmitoyltransferase-II deficiency: case presentation and review of the literature",
+      "url": "https://doi.org/10.2478/rjim-2021-0021",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Psarelis 2025: Migratory and intermittent polyarthritis as an atypical presentation of carnitine palmitoyltransferase II deficiency with positive response to treatment with Interleukin-1 receptor antagonist: a case presentation and case-based review",
+      "url": "https://doi.org/10.1007/s00296-025-05917-0",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Ørngreen 2003: Effect of diet on exercise tolerance in carnitine palmitoyltransferase II deficiency",
+      "url": "https://doi.org/10.1212/01.wnl.0000078195.05396.20",
+      "kind": "study"
+    },
+    "S9": {
+      "label": "Ørngreen 2002: Exercise tolerance in carnitine palmitoyltransferase II deficiency with IV and oral glucose",
+      "url": "https://doi.org/10.1212/wnl.59.7.1046",
+      "kind": "study"
+    },
+    "S10": {
+      "label": "Vladutiu 2002: Phenotypic variability among first-degree relatives with carnitine palmitoyltransferase II deficiency",
+      "url": "https://doi.org/10.1002/mus.10217",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Carnitine palmitoyltransferase II deficiency is a genetic condition that affects how the body breaks down fats for energy. It can cause muscle pain and red-brown urine, especially after prolonged exercise, infections, or exposure to cold. There are different forms, including a lethal neonatal type, an infantile type, and an adult type.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "CPT (carnitine palmitoyltransferase) II muscle deficiency is the most common form of muscle fatty acid metabolism disorders. In contrast to carnitine deficiency, it is clinically characterized by attacks of myalgia and rhabdomyolysis without persistent muscle weakness and lipid accumulation in muscle fibers."
+      },
+      {
+        "src": "S7",
+        "quote": "Carnitine palmitoyltransferase 2 (CPT2) deficiency is an autosomal recessive disorder affecting fatty-acid metabolism that manifests in three phenotypes: lethal neonatal, infantile and adult."
+      },
+      {
+        "src": "S4",
+        "quote": "The thermolability of the mutant enzyme might explain why symptoms in muscle CPT II deficiency mainly occur during prolonged exercise, infections and exposure to cold."
+      },
+      {
+        "src": "S1",
+        "quote": "Red-brown urine: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Carnitine palmitoyltransferase II (CPT2) deficiency is an autosomal recessive disorder affecting fatty-acid metabolism. It is the most common cause of recurrent rhabdomyolysis in adults. The condition is clinically variable, with phenotypes ranging from a lethal neonatal form to an infantile form and an adult form.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Carnitine palmitoyltransferase 2 (CPT2) deficiency is an autosomal recessive disorder affecting fatty-acid metabolism that manifests in three phenotypes: lethal neonatal, infantile and adult."
+        },
+        {
+          "src": "S6",
+          "quote": "Carnitine palmitoyltransferase-II deficiency, an autosomal recessive disorder, is the most common cause of recurrent rhabdomyolysis in adults."
+        }
+      ]
+    },
+    {
+      "text": "The biochemical basis of the disease is controversial. While some studies show reduced or absent CPT II activity, others show normal protein levels and activity but abnormal sensitivity to inhibition by malonyl-CoA and other metabolites. A recent study suggests that the mutated enzyme is thermolabile, which may explain why symptoms occur during prolonged exercise, infections, and exposure to cold.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The biochemical consequences of the disease-causing mutations are still discussed controversially. CPT activity in muscles of patients with CPT II deficiency ranged from not detectable to reduced to normal."
+        },
+        {
+          "src": "S4",
+          "quote": "A recent study on human recombinant CPT II enzymes (His₆- N - h CPT2 and His₆- N - h CPT2/S113L) revealed that the wild-type and the S113L variants showed the same enzymatic activity. However, the mutated enzyme showed an abnormal thermal destabilization at 40 and 45 °C and an abnormal sensitivity to inhibition by malony-CoA."
+        },
+        {
+          "src": "S4",
+          "quote": "The thermolability of the mutant enzyme might explain why symptoms in muscle CPT II deficiency mainly occur during prolonged exercise, infections and exposure to cold."
+        }
+      ]
+    },
+    {
+      "text": "Management of the adult muscle form focuses on avoiding triggers such as heavy exercise and stress. Treatment of acute episodes aims to avoid renal failure, correct electrolyte disturbances, and halt muscle breakdown. Glucose infusion has been shown to improve exercise tolerance, but many patients continue to experience periodic symptoms despite preventative measures.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Recognition and avoidance of triggers, such as heavy exercise and stress, is key in prevention of further episodes; however, even with preventative measures, many patients will continue to experience periodic symptoms, including rhabdomyolysis."
+        },
+        {
+          "src": "S6",
+          "quote": "Avoidance of renal failure, correction of electrolyte disturbances and halting further muscle breakdown are the goals of treatment."
+        },
+        {
+          "src": "S9",
+          "quote": "Conclusion Exercise tolerance is markedly improved by a glucose infusion in patients with CPT II deficiency, but because of lower glucose availability and higher insulin levels that inhibit muscle glycogenolysis, the patients cannot achieve this effect themselves by oral glucose ingestion."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common cause of recurrent rhabdomyolysis in adults",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Carnitine palmitoyltransferase-II deficiency, an autosomal recessive disorder, is the most common cause of recurrent rhabdomyolysis in adults."
+        }
+      ],
+      "value": "Most common cause of recurrent rhabdomyolysis in adults"
+    },
+    {
+      "text": "Three main clinical phenotypes",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Carnitine palmitoyltransferase 2 (CPT2) deficiency is an autosomal recessive disorder affecting fatty-acid metabolism that manifests in three phenotypes: lethal neonatal, infantile and adult."
+        }
+      ],
+      "value": "Lethal neonatal, infantile, and adult"
+    },
+    {
+      "text": "Prevalence in the United States",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, United States: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Slight fever or minor abdominal symptoms in an infant with CPT2 deficiency",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "we propose that strict monitoring and immediate medical attention, even in case of slight fever or minor abdominal symptoms, can help prevent sudden death in patients with CPTII deficiency."
+        }
+      ],
+      "sign": "Slight fever or minor abdominal symptoms"
+    }
+  ],
+  "how": [
+    {
+      "text": "The defective enzyme is abnormally sensitive to inhibition by malonyl-CoA and is thermolabile, meaning it breaks down at higher temperatures.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, the mutated enzyme showed an abnormal thermal destabilization at 40 and 45 °C and an abnormal sensitivity to inhibition by malony-CoA."
+        }
+      ]
+    },
+    {
+      "text": "This leads to muscle breakdown (rhabdomyolysis) and muscle pain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In contrast to carnitine deficiency, it is clinically characterized by attacks of myalgia and rhabdomyolysis without persistent muscle weakness and lipid accumulation in muscle fibers."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Neonatal: The lethal neonatal form can present with respiratory distress and liver failure.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Neonatal respiratory distress: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatic failure: Very rare (<4-1%)."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Lethal neonatal form"
+    },
+    {
+      "text": "Infantile: The severe infantile form can cause liver and heart problems, neurodevelopmental delay, and sudden death.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, many cases of the severe infantile hepatocardiomuscular form of CPTII deficiency showed severe neurodevelopmental delay or sudden death"
+        }
+      ],
+      "age": "Infantile",
+      "title": "Severe infantile form"
+    },
+    {
+      "text": "CPT2 deficiency is the most common cause of recurrent rhabdomyolysis in adults.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Carnitine palmitoyltransferase-II deficiency, an autosomal recessive disorder, is the most common cause of recurrent rhabdomyolysis in adults."
+        }
+      ],
+      "age": "Adult",
+      "title": "Adult"
+    }
+  ],
+  "body": [
+    {
+      "text": "Muscle weakness and pain are very frequent, while rhabdomyolysis (muscle breakdown) is occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Muscle weakness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myalgia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Rhabdomyolysis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Muscle",
+      "name": "Muscle"
+    },
+    {
+      "text": "Myoglobinuria (dark urine) and renal failure can occur as a result of muscle breakdown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Myoglobinuria: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Stage 5 chronic kidney disease: Occasional (29-5%)."
+        },
+        {
+          "src": "S6",
+          "quote": "Avoidance of renal failure, correction of electrolyte disturbances and halting further muscle breakdown are the goals of treatment."
+        }
+      ],
+      "part": "Kidney",
+      "name": "Kidney"
+    },
+    {
+      "text": "Hepatomegaly (enlarged liver) and liver failure can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatic failure: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Cardiomyopathy and arrhythmias are very rare but can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cardiomyopathy: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arrhythmia: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Seizures are occasional, while coma and brain abnormalities are very rare.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Coma: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of brain morphology: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Newborn screening using specific acylcarnitine ratios is recommended in Japan.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Based on these findings, nationwide NBS for CPT II deficiency using both (C16 + C18:1)/C2 and C14/C3 as indices was officially approved and started in April 2018."
+        }
+      ],
+      "organ": "General",
+      "test": "Newborn screening",
+      "who": "Newborns",
+      "start": "Birth",
+      "repeat": "Once at birth"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Newborn screening: In Japan, NBS uses the (C16 + C18:1)/C2 and C14/C3 ratios. It is effective for the infantile form but may miss the muscle form.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Based on these findings, nationwide NBS for CPT II deficiency using both (C16 + C18:1)/C2 and C14/C3 as indices was officially approved and started in April 2018."
+        },
+        {
+          "src": "S5",
+          "quote": "Although it is still difficult to detect all cases of the muscle form of CPT II deficiency in NBS, our system is expected to save many affected children in Japan with the severe infantile form predominating."
+        }
+      ]
+    },
+    {
+      "text": "Biochemical testing: Reduced carnitine O-palmitoyltransferase activity is very frequent. Elevated plasma acylcarnitine levels and decreased plasma carnitine are also common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Reduced carnitine O-palmitoyltransferase activity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated plasma acylcarnitine levels: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Decreased plasma free carnitine: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing: Mutations in the CPT2 gene can be identified. The c.338C > T (p.S113L) variant is common in Caucasians, while c.1148T > A (p.F383Y) is common in Japanese patients.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Among Caucasians, the muscle form predominates, and the c.338C > T (p.S113L) variant is detected in most cases, whereas among the Japanese, c.1148T > A (p.F383Y) is the variant allele occurring with the highest frequency and can apparently cause symptoms of the severe infantile form."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Carnitine deficiency is different. CPT2 deficiency causes sudden pain in the muscles and the breakdown of muscle tissue. It does not cause lasting muscle weakness or fat build-up in the muscle fibres.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In contrast to carnitine deficiency, it is clinically characterized by attacks of myalgia and rhabdomyolysis without persistent muscle weakness and lipid accumulation in muscle fibers."
+        }
+      ],
+      "name": "Carnitine deficiency"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "This is a conservative management strategy to improve exercise tolerance.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Management in typically conservative, involving dietary modification (high-carbohydrate, low-fat diet) and personalized exercise regimens."
+        },
+        {
+          "src": "S8",
+          "quote": "Exercise tolerance, assessed by exercise duration and perceived exertion, improved on the carbohydrate-rich diet."
+        }
+      ],
+      "name": "High-carbohydrate, low-fat diet",
+      "use": "To improve exercise tolerance",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravenous glucose has been shown to markedly improve exercise tolerance in patients with CPT2 deficiency.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Conclusion Exercise tolerance is markedly improved by a glucose infusion in patients with CPT II deficiency, but because of lower glucose availability and higher insulin levels that inhibit muscle glycogenolysis, the patients cannot achieve this effect themselves by oral glucose ingestion."
+        }
+      ],
+      "name": "Glucose infusion",
+      "use": "To improve exercise tolerance",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Recognizing and avoiding triggers such as heavy exercise, stress, infections, fasting, and fat-rich meals is key to prevention.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Recognition and avoidance of triggers, such as heavy exercise and stress, is key in prevention of further episodes"
+        },
+        {
+          "src": "S7",
+          "quote": "Attacks are most commonly triggered by infections, strenuous exercise, fasting and consumption of a fat-rich meal."
+        }
+      ],
+      "name": "Avoidance of triggers",
+      "use": "To prevent episodes",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "CPT2 deficiency is inherited in an autosomal recessive pattern. This means a child must inherit two copies of the mutated gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "Inheritance pattern"
+    },
+    {
+      "text": "Family members who share one parent with a person with the condition can have different symptoms. In one study, researchers looked at four sisters. These sisters had different mixes of changes in the CPT2 gene. The team wanted to find out why their symptoms varied.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Carnitine palmitoyltransferase (CPT) II deficiency disorders are clinically very variable. To examine the cause(s) of variable symptoms in first-degree relatives with CPT II deficiency, four sisters with various combinations of mutations and polymorphisms in the CPT2 gene were studied"
+        }
+      ],
+      "q": "Variable symptoms in relatives"
+    }
+  ],
+  "living": [
+    {
+      "text": "Personalized exercise regimens are recommended. Patients should avoid heavy exercise, which can trigger episodes.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Management in typically conservative, involving dietary modification (high-carbohydrate, low-fat diet) and personalized exercise regimens."
+        },
+        {
+          "src": "S6",
+          "quote": "Recognition and avoidance of triggers, such as heavy exercise and stress, is key in prevention of further episodes"
+        }
+      ],
+      "title": "Exercise"
+    },
+    {
+      "text": "A high-carbohydrate, low-fat diet is recommended as part of conservative management.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Management in typically conservative, involving dietary modification (high-carbohydrate, low-fat diet) and personalized exercise regimens."
+        }
+      ],
+      "title": "Diet"
+    },
+    {
+      "text": "Labour and delivery can be a potential precipitant of rhabdomyolysis. Management includes early epidural analgesia, continuous dextrose infusion, and frequent glucose monitoring.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Conclusion Labour and delivery is a potential precipitant of rhabdomyolysis in patients with carnitine palmitoyltransferase II deficiency."
+        },
+        {
+          "src": "S2",
+          "quote": "On the basis of the physiologic principles, institution of early epidural analgesia to blunt the stress response to labour and delivery, continuous dextrose infusion and frequent glucose monitoring during labour and postpartum are the mainstays of management."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Biochemical basis of the disease",
+      "a": {
+        "text": "Some studies suggest a lack of a form of CPT II that is not stopped by malonyl-CoA. In these cases, CPT activity in muscle can be very low, partly low, or normal.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Based on the observation that in patients, total CPT is completely inhibited by malony-CoA, a deficiency of malonyl-CoA-insensitive CPT II has been suggested."
+          },
+          {
+            "src": "S4",
+            "quote": "CPT activity in muscles of patients with CPT II deficiency ranged from not detectable to reduced to normal."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other research shows that the CPT II protein is present in normal amounts. It also works at a normal speed. However, in these cases, the protein stops working too easily when exposed to malonyl-CoA, Triton X-100, and fatty acid metabolites.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "In contrast, it has also been shown that in muscle CPT II deficiency, CPT II protein is present in normal concentrations with normal enzymatic activity. However, CPT II in patients is abnormally sensitive to inhibition by malonyl-CoA, Triton X-100 and fatty acid metabolites."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What form of CPT2 deficiency does my child have?",
+        "What triggers should we avoid to prevent episodes?",
+        "How often should we monitor my child's health?"
+      ]
+    },
+    {
+      "when": "During an acute episode",
+      "qs": [
+        "What are the signs of a severe episode that require immediate medical attention?",
+        "How should we manage muscle pain and dark urine at home?",
+        "What tests will you do to check for kidney damage?"
+      ]
+    },
+    {
+      "when": "For long-term management",
+      "qs": [
+        "What kind of exercise is safe for my child?",
+        "Are there any specific dietary supplements that might help?",
+        "How can we support my child's mental health and quality of life?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Doctors are still debating what the genetic changes that cause the disease do to the body's chemistry.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The biochemical consequences of the disease-causing mutations are still discussed controversially."
+        }
+      ]
+    },
+    {
+      "text": "Management of CPT2 deficiency in the acute phase remains to be studied in detail.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "which indicated that management of CPTII deficiency in the acute phase remains to be studied in detail."
+        }
+      ]
+    },
+    {
+      "text": "It remains hard to find every case of the muscle type of CPT II deficiency during newborn screening.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although it is still difficult to detect all cases of the muscle form of CPT II deficiency in NBS, our system is expected to save many affected children in Japan with the severe infantile form predominating."
+        }
+      ]
+    }
+  ]
+}

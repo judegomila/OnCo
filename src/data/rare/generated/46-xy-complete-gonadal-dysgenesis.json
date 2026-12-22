@@ -1,0 +1,696 @@
+{
+  "orpha": "242",
+  "slug": "46-xy-complete-gonadal-dysgenesis",
+  "name": "46,XY complete gonadal dysgenesis",
+  "synonyms": [
+    "46,XY CGD",
+    "46,XY pure gonadal dysgenesis",
+    "Swyer syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:242",
+      "url": "https://www.orpha.net/en/disease/detail/242",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Capito 2011: 46,XY pure gonadal dysgenesis: clinical presentations and management of the tumor risk",
+      "url": "https://doi.org/10.1016/j.jpurol.2010.01.010",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Malhotra 2015: The laparoscopic management of Swyer syndrome: Case series",
+      "url": "https://doi.org/10.5152/jtgga.2015.15061",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Krygere 2025: Infertility management in a patient with Swyer syndrome: a case report",
+      "url": "https://doi.org/10.1007/s10815-025-03442-4",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Errahali 2026: Clinical Presentation and Management of Swyer Syndrome: A Case Report",
+      "url": "https://doi.org/10.7759/cureus.100735",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Rudnicka 2024: A Risk of Gonadoblastoma in Familial Swyer Syndrome-A Case Report and Literature Review",
+      "url": "https://doi.org/10.3390/jcm13030785",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Yao 2017: Dysgerminoma and Gonadoblastoma with Para-aortic Lymph Node Metastasis in a Patient with Swyer Syndrome",
+      "url": "https://doi.org/10.4103/0366-6999.211548",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Liang 2026: Perspective on postoperative hormone replacement therapy and fertility preservation in Swyer syndrome with dysgerminoma: a case series and literature review",
+      "url": "https://doi.org/10.1016/j.ejogrb.2025.114857",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "46,XY complete gonadal dysgenesis is a rare difference of sex development where a person with a male chromosome pattern has female body features and underdeveloped gonads. It usually becomes apparent in adolescence when puberty is delayed or periods do not start, and the gonads carry a risk of tumour that is managed with surgery and hormone therapy.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Swyer syndrome, also known as 46 XY pure gonadal dysgenesis, is a rare endocrine disorder. Affected individuals are phenotypically female with female genitalia, normal Mullerian structures, absent testicular tissue, and a 46 XY chromosomal constitution."
+      },
+      {
+        "src": "S6",
+        "quote": "A complete gonadal dysgenesis (CGD) with 46,XY karyotype is known as the Swyer syndrome and belongs to the group of 46,XY differences of sex development (DSD)."
+      },
+      {
+        "src": "S6",
+        "quote": "Typically, Swyer syndrome is diagnosed in adolescence due to primary amenorrhea or delayed puberty."
+      },
+      {
+        "src": "S6",
+        "quote": "The management of such patients is based on preventive excision of dysgenetic gonads and long-term hormonal replacement therapy."
+      },
+      {
+        "src": "S4",
+        "quote": "In addition, streak gonads carry a 30% risk of developing gonadoblastoma and a 50–60% higher risk of germ cell malignancies, primarily dysgerminomas."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "46,XY complete gonadal dysgenesis, also known as Swyer syndrome, is a rare disorder of sex development in which a person with a 46,XY karyotype develops female external and internal genitalia but has streak gonads that cannot produce normal sex hormones. The gonads fail to make anti-Müllerian hormone and testosterone in early fetal life, so the Müllerian structures (uterus, fallopian tubes, upper vagina) are retained while the gonads remain undifferentiated.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "CGD with 46,XY karyotype involves the presence of underdeveloped and undifferentiated streak gonads, which are unable to secrete any testicular hormones, such as anti-Mullerian hormone (AMH) or testosterone. This condition in the early fetal period leads to the preservation of Mullerian ducts and the development of fallopian tubes, the uterus, and upper part of vagina."
+        },
+        {
+          "src": "S3",
+          "quote": "Swyer syndrome, also known as 46 XY pure gonadal dysgenesis, is a rare endocrine disorder. Affected individuals are phenotypically female with female genitalia, normal Mullerian structures, absent testicular tissue, and a 46 XY chromosomal constitution."
+        }
+      ]
+    },
+    {
+      "text": "Most people are recognised as female at birth and are diagnosed in adolescence or early adulthood when puberty is delayed or periods do not start. Typical findings include sparse pubic and axillary hair, underdeveloped breasts, a small or hypoplastic uterus, and streak gonads. Hormone tests show hypergonadotropic hypogonadism, with high follicle-stimulating hormone and luteinising hormone.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is typical that these children are recognized as female at birth and are usually diagnosed at pubertal age because of lack of gonadarche and primary amenorrhea."
+        },
+        {
+          "src": "S3",
+          "quote": "The chief presenting complaint was primary amenorrhea. Four girls also presented with a history of poor development of secondary sexual characters. The average age at presentation was 16.19±2.85 years. The average height was 158.33 ±4.63 cm, and the average weight was 49.33±8.44 kg. Breast development was either Tanner 2 or 3 in four girls, whereas three girls had a Tanner 1 underdeveloped breasts. Axillary and pelvic hair was sparse in all the girls."
+        },
+        {
+          "src": "S3",
+          "quote": "Hormonal evaluation revealed hypergonadotropic hypogonadism with a mean follicle-stimulating hormone (FSH) level of 95.81 mIU/L and a mean luteinizing (LH) level of 24.15 mIU/L."
+        },
+        {
+          "src": "S4",
+          "quote": "A normal vagina and fallopian tubes are usually found, along with a hypoplastic uterus and streak gonads."
+        }
+      ]
+    },
+    {
+      "text": "After gonadectomy, long-term hormone replacement therapy is needed to support pubertal development, bone health, cardiovascular risk, and menstrual cycles. Psychological support is an essential part of care, as the diagnosis can be distressing and some people report suicidal thoughts. Fertility is generally not possible with the person's own eggs, but pregnancy can be achieved using donor oocytes and assisted reproduction, although pregnancies carry a higher risk of complications such as pre-eclampsia and high blood pressure caused by pregnancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "HRT is crucial for developing secondary sexual characteristics, preventing uterine hypoplasia, managing osteoporosis, addressing cardiovascular risks, and regulating the menstrual cycle."
+        },
+        {
+          "src": "S4",
+          "quote": "The final challenge is infertility, with some patients reporting suicidal thoughts upon diagnosis, as noted in a Danish study. Consequently, the involvement of psychologists, psychiatrists, and psychotherapists is essential."
+        },
+        {
+          "src": "S4",
+          "quote": "Patients with 46,XY gonadal dysgenesis who achieve pregnancy through OD face an elevated risk of obstetric complications, such as preeclampsia and pregnancy-induced hypertension."
+        },
+        {
+          "src": "S4",
+          "quote": "Despite common infertility issues due to aplastic gonads and the inability to undergo gametogenesis, oocyte donation (OD) is an effective fertilisation method."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can identify the cause in some cases. Changes in the SRY gene are found in about 10 to 20% of cases, while other genes such as SOX9, NR5A1, DHH, WT1, and MAP3K1 have also been implicated. Most cases are sporadic, but familial cases do occur, and a review of familial cases suggested a higher tumour risk than in sporadic cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Deletions in the DNA-binding region of the SRY gene have been observed in 10–20% of women with Swyer syndrome. In the remaining 80–90% of cases, SRY remains intact, suggesting that mutations in other factors responsible for testis determination may be involved."
+        },
+        {
+          "src": "S6",
+          "quote": "A thorough review of familial CGD with 46,XY DSD in the literature from the last 15 years suggests that the risk of gonadal tumors could be increased in familial compared to sporadic cases (66.6% vs. 15-45%, respectively)."
+        },
+        {
+          "src": "S6",
+          "quote": "These genes include: SRY ( sex-determining region of Y chromosome ) , SOX9, NR5A1, WNT4, NR0B1, DHH, GATA4, MAP3K1, WT1, FOG21, (ARX, ATRX, CBX2, DMRT1, MAMLD1, WWOX) , FTHL17, FGF9, deletion of 9p, and duplication of Xp22."
+        },
+        {
+          "src": "S6",
+          "quote": "Swyer syndrome running in families is reported to be very rare. It is rather thought that most mutations arise de novo and are responsible for sporadic cases, especially those associated with the SRY gene."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The incidence of this rare condition is estimated to be approximately 1 in 80,000 births."
+        }
+      ],
+      "value": "1 in 80,000 births"
+    },
+    {
+      "text": "Risk of gonadoblastoma in streak gonads",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In addition, streak gonads carry a 30% risk of developing gonadoblastoma and a 50–60% higher risk of germ cell malignancies, primarily dysgerminomas."
+        }
+      ],
+      "value": "30%"
+    },
+    {
+      "text": "Typical age at diagnosis",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The average age at presentation was 16.19±2.85 years."
+        }
+      ],
+      "value": "16.19 years"
+    },
+    {
+      "text": "Tumour risk in familial cases",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A thorough review of familial CGD with 46,XY DSD in the literature from the last 15 years suggests that the risk of gonadal tumors could be increased in familial compared to sporadic cases (66.6% vs. 15-45%, respectively)."
+        }
+      ],
+      "value": "66.6% in familial cases"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The gonads do not develop into testes and cannot make testosterone or anti-Müllerian hormone.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "CGD with 46,XY karyotype involves the presence of underdeveloped and undifferentiated streak gonads, which are unable to secrete any testicular hormones, such as anti-Mullerian hormone (AMH) or testosterone."
+        }
+      ]
+    },
+    {
+      "text": "Without these hormones, the internal female structures (uterus, fallopian tubes, upper vagina) develop and are retained, while the gonads remain as streaks.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This condition in the early fetal period leads to the preservation of Mullerian ducts and the development of fallopian tubes, the uterus, and upper part of vagina."
+        }
+      ]
+    },
+    {
+      "text": "The person is raised as female and usually looks female, but the streak gonads cannot produce enough oestrogen for normal puberty.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Therefore, patients with Swyer syndrome are identified as females at the birth."
+        },
+        {
+          "src": "S4",
+          "quote": "The inability of the streak gonads to function as normal ovaries typically leads to hypergonadotropic hypogonadism."
+        }
+      ]
+    },
+    {
+      "text": "In adolescence, puberty is delayed or does not start, and periods do not begin, which leads to investigation and diagnosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is typical that these children are recognized as female at birth and are usually diagnosed at pubertal age because of lack of gonadarche and primary amenorrhea."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, the person usually has typical female external genitalia and is raised as female.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Therefore, patients with Swyer syndrome are identified as females at the birth."
+        }
+      ],
+      "age": "Birth",
+      "title": "At birth"
+    },
+    {
+      "text": "In adolescence, puberty may be delayed or incomplete. Breasts may not develop or may be underdeveloped, pubic and axillary hair may be sparse, and periods do not start. This is when the condition is usually found.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The chief presenting complaint was primary amenorrhea. Four girls also presented with a history of poor development of secondary sexual characters. The average age at presentation was 16.19±2.85 years."
+        },
+        {
+          "src": "S6",
+          "quote": "It is typical that these children are recognized as female at birth and are usually diagnosed at pubertal age because of lack of gonadarche and primary amenorrhea."
+        },
+        {
+          "src": "S3",
+          "quote": "Breast development was either Tanner 2 or 3 in four girls, whereas three girls had a Tanner 1 underdeveloped breasts. Axillary and pelvic hair was sparse in all the girls."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "In adolescence"
+    },
+    {
+      "text": "If the gonads have not been removed, there is a risk of gonadal tumour. Hormone replacement therapy is needed to maintain bone health and secondary sexual characteristics.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In addition, streak gonads carry a 30% risk of developing gonadoblastoma and a 50–60% higher risk of germ cell malignancies, primarily dysgerminomas."
+        },
+        {
+          "src": "S4",
+          "quote": "HRT is crucial for developing secondary sexual characteristics, preventing uterine hypoplasia, managing osteoporosis, addressing cardiovascular risks, and regulating the menstrual cycle."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "In adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The gonads are streaks of tissue that cannot make testicular hormones. They carry a risk of tumour, including gonadoblastoma and dysgerminoma.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "CGD with 46,XY karyotype involves the presence of underdeveloped and undifferentiated streak gonads, which are unable to secrete any testicular hormones, such as anti-Mullerian hormone (AMH) or testosterone."
+        },
+        {
+          "src": "S4",
+          "quote": "In addition, streak gonads carry a 30% risk of developing gonadoblastoma and a 50–60% higher risk of germ cell malignancies, primarily dysgerminomas."
+        }
+      ],
+      "part": "Gonads (ovaries/testes)",
+      "name": "Gonads"
+    },
+    {
+      "text": "The uterus is usually present but may be small (hypoplastic). With hormone therapy, it can grow to a more normal size.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A normal vagina and fallopian tubes are usually found, along with a hypoplastic uterus and streak gonads."
+        },
+        {
+          "src": "S9",
+          "quote": "uterine dimensions increased to near-normal adult size (Case 1: 3.2 × 3.1 × 1.6 cm → 4.4 × 3.6 × 2.1 cm; Case 2: 3.4 × 2.5 × 1.9 cm → 3.6 × 2.9 × 3.8 cm) with preserved secondary sexual characteristics."
+        }
+      ],
+      "part": "Uterus",
+      "name": "Uterus"
+    },
+    {
+      "text": "The fallopian tubes and vagina are usually normal in structure.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A normal vagina and fallopian tubes are usually found, along with a hypoplastic uterus and streak gonads."
+        }
+      ],
+      "part": "Fallopian tubes and vagina",
+      "name": "Fallopian tubes and vagina"
+    },
+    {
+      "text": "Breasts may be underdeveloped. With hormone therapy, breast development can progress.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Breast development was either Tanner 2 or 3 in four girls, whereas three girls had a Tanner 1 underdeveloped breasts."
+        },
+        {
+          "src": "S4",
+          "quote": "Following this treatment, our patient experienced menstrual bleeding, normalisation of uterine size, and progression of breast development to Tanner stage 3."
+        }
+      ],
+      "part": "Breasts",
+      "name": "Breasts"
+    },
+    {
+      "text": "Pubic and axillary hair may be sparse.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Axillary and pelvic hair was sparse in all the girls."
+        }
+      ],
+      "part": "Hair",
+      "name": "Pubic and axillary hair"
+    },
+    {
+      "text": "People with this condition are often tall, though some cases report short stature.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most patients present with tall stature, delayed puberty, and primary amenorrhoea."
+        },
+        {
+          "src": "S5",
+          "quote": "Our report features atypical characteristics, including partially spontaneous pubertal development and pronounced short stature, which may delay both diagnosis and treatment."
+        }
+      ],
+      "part": "Height",
+      "name": "Height"
+    },
+    {
+      "text": "Low oestrogen can lead to low bone density, increasing the risk of osteopenia or osteoporosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hypoestrogenism results in low bone mineral density, leading to osteopenia or osteoporosis."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Genetic tests can find changes in genes such as SRY, SOX9, NR5A1, DHH, WT1, and MAP3K1. In 10 to 20% of women with Swyer syndrome, a missing part of the SRY gene has been seen. In the other 80 to 90%, the SRY gene is intact, which suggests that changes in other factors that help make testes may be involved.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Deletions in the DNA-binding region of the SRY gene have been observed in 10–20% of women with Swyer syndrome. In the remaining 80–90% of cases, SRY remains intact, suggesting that mutations in other factors responsible for testis determination may be involved."
+        },
+        {
+          "src": "S6",
+          "quote": "These genes include: SRY ( sex-determining region of Y chromosome ) , SOX9, NR5A1, WNT4, NR0B1, DHH, GATA4, MAP3K1, WT1, FOG21, (ARX, ATRX, CBX2, DMRT1, MAMLD1, WWOX) , FTHL17, FGF9, deletion of 9p, and duplication of Xp22."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis can be missed or delayed if puberty starts partially on its own, or if the person has atypical features such as short stature. Some people are only diagnosed when a gonadal tumour is found.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Our report features atypical characteristics, including partially spontaneous pubertal development and pronounced short stature, which may delay both diagnosis and treatment."
+        },
+        {
+          "src": "S2",
+          "quote": "Primary amenorrhea or diagnosis of dysgerminoma should warrant karyotype, and familial study if 46,XY PGD is found."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Complete androgen insensitivity syndrome (CAIS) also presents with a male chromosome pattern, but it is usually accompanied by elevated oestrogen and androgen levels. In Swyer syndrome, there is a uterus and the gonads are streaks.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Swyer syndrome should be included in the differential diagnosis of complete androgen insensitivity syndrome (CAIS) and 17α-hydroxylase deficiency syndrome, which also present with a 46XY karyotype."
+        },
+        {
+          "src": "S7",
+          "quote": "CAIS is usually accompanied with elevated estrogen and androgen level."
+        },
+        {
+          "src": "S4",
+          "quote": "A normal vagina and fallopian tubes are usually found, along with a hypoplastic uterus and streak gonads."
+        }
+      ],
+      "name": "Complete androgen insensitivity syndrome (CAIS)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Hormone replacement therapy (HRT) is given to support pubertal development, bone health, and cardiovascular health. It usually starts with oestrogen and later adds a progestogen to bring on regular periods.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "HRT is crucial for developing secondary sexual characteristics, preventing uterine hypoplasia, managing osteoporosis, addressing cardiovascular risks, and regulating the menstrual cycle."
+        },
+        {
+          "src": "S5",
+          "quote": "Estrogen-only therapy was started initially for pubertal induction; progesterone was introduced later according to guidelines."
+        }
+      ],
+      "name": "Hormone replacement therapy (HRT)",
+      "use": "To support puberty, bone health, and cardiovascular health",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Psychological support is an important part of care. The diagnosis can be distressing, and some people need help adjusting.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Consequently, the involvement of psychologists, psychiatrists, and psychotherapists is essential."
+        },
+        {
+          "src": "S5",
+          "quote": "Psychological support, a key part of the management of DSD, was provided as part of multidisciplinary care."
+        },
+        {
+          "src": "S4",
+          "quote": "The initial shock for women comes from their diagnosis — the realization that genetically they are male, despite the absence of male physical traits."
+        }
+      ],
+      "name": "Psychological support",
+      "use": "To help people cope with the diagnosis and its effects",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If a person wants to have a baby, pregnancy can be achieved using donor oocytes and in vitro fertilisation (IVF).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Assisted reproductive technologies, particularly in vitro fertilisation (IVF) using oocyte donation, provide a feasible option for individuals diagnosed with Swyer syndrome to achieve parenthood."
+        },
+        {
+          "src": "S5",
+          "quote": "Fertility options, if desired, may include donor oocytes combined with assisted reproductive technologies."
+        }
+      ],
+      "name": "In vitro fertilisation (IVF) with donor oocytes",
+      "use": "To achieve pregnancy for people who want to have a baby",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "One case report describes a person with Swyer syndrome who had a dysgerminoma and was treated with surgery and chemotherapy, with no recurrence after three years.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "An open exploration was performed and detected a 12 cm × 10 cm × 9 cm solid pelvic mass with a purple capsule and an abundance of surface blood vessels, with poorly developed fallopian tubes."
+        },
+        {
+          "src": "S7",
+          "quote": "Four cycles of BEP chemotherapy were completed with no evidence of tumor recurrence after 3 years."
+        }
+      ],
+      "name": "Chemotherapy (for gonadal tumour)",
+      "use": "To treat a gonadal tumour such as dysgerminoma",
+      "watch": "This is based on a single case report, so it is not a general recommendation.",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical removal of both streak gonads is recommended because of the risk of gonadal cancer, and it is described as a minimally invasive option when done by laparoscopy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Considering the high incidence of gonadoblastoma and the early occurrence of dysgerminoma, early bilateral gonadectomy is recommended."
+        },
+        {
+          "src": "S3",
+          "quote": "Laparoscopy is a minimally invasive modality for the definitive diagnosis and treatment of cases with Swyer syndrome."
+        }
+      ],
+      "name": "Gonadectomy",
+      "use": "To remove streak gonads because of the risk of gonadal cancer",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Most cases are sporadic, meaning they happen by chance and are not inherited. However, familial cases do occur, and the condition can be inherited in different ways, including autosomal dominant, autosomal recessive, X-linked, or Y-linked, depending on the gene involved.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Usually the sporadic cases are observed, occurring singly in pedigrees. Familial cases are much more rare."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, X-linked recessive, Y-linked."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "If a person has a change in the SRY gene, it is usually a new change and is not passed from a parent. In family cases, the same gene change may be found in more than one family member. It could be assumed that all SRY-related differences in sex development are due to new changes. Therefore, a Y-linked inheritance pattern can be considered. In family cases, differences in sex development have been found due to changes in the genes DHH, FTHL17, STARD8, SOX9, MAP3K1, and NR5A1.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It could be assumed that all SRY -related CGD are due to de novo mutations. Therefore, such a Y-linked inheritance pattern can be considered."
+        },
+        {
+          "src": "S6",
+          "quote": "Among the familial presentation, there were identified CGDs due to mutations of following genes: DHH, FTHL17, STARD8, SOX9, MAP3K1, NR5A1."
+        }
+      ],
+      "q": "Can it be passed to children?"
+    },
+    {
+      "text": "If one person in a family is diagnosed, other family members may be at risk. A review of familial cases suggested a higher tumour risk in familial cases than in sporadic cases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A thorough review of familial CGD with 46,XY DSD in the literature from the last 15 years suggests that the risk of gonadal tumors could be increased in familial compared to sporadic cases (66.6% vs. 15-45%, respectively)."
+        },
+        {
+          "src": "S4",
+          "quote": "Approximately 4% of individuals with Swyer syndrome have family members with the same sexual development disorder."
+        }
+      ],
+      "q": "What does it mean for other family members?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with this condition who are raised as female generally maintain a stable female gender identity. The diagnosis can be emotionally difficult.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Individuals with Swyer syndrome who are raised as females generally maintain a stable female gender identity."
+        },
+        {
+          "src": "S4",
+          "quote": "The initial shock for women comes from their diagnosis — the realization that genetically they are male, despite the absence of male physical traits."
+        }
+      ],
+      "title": "Identity and mental health"
+    },
+    {
+      "text": "Hormone replacement therapy is needed. It helps with bone health, cardiovascular health, and secondary sexual characteristics. It also regulates the menstrual cycle.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "HRT is crucial for developing secondary sexual characteristics, preventing uterine hypoplasia, managing osteoporosis, addressing cardiovascular risks, and regulating the menstrual cycle."
+        }
+      ],
+      "title": "Daily life and hormone therapy"
+    },
+    {
+      "text": "Pregnancy is possible using donor eggs and in vitro fertilisation, but it carries a higher risk of complications such as pre-eclampsia and high blood pressure caused by pregnancy. Some people have had successful pregnancies and healthy babies.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients with 46,XY gonadal dysgenesis who achieve pregnancy through OD face an elevated risk of obstetric complications, such as preeclampsia and pregnancy-induced hypertension."
+        },
+        {
+          "src": "S4",
+          "quote": "The IVF treatment using donor oocytes led to a successful pregnancy without complications. The pregnancy culminated in the delivery of a healthy baby via caesarean section, marking a successful outcome for a patient with Swyer syndrome."
+        }
+      ],
+      "title": "Pregnancy and family planning"
+    },
+    {
+      "text": "People with this condition are often tall.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most patients present with tall stature, delayed puberty, and primary amenorrhoea."
+        }
+      ],
+      "title": "School and work"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the tumour risk higher in familial cases?",
+      "a": {
+        "text": "A review of familial cases suggested a higher tumour risk in familial cases (66.6%) compared to sporadic cases (15 to 45%).",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "A thorough review of familial CGD with 46,XY DSD in the literature from the last 15 years suggests that the risk of gonadal tumors could be increased in familial compared to sporadic cases (66.6% vs. 15-45%, respectively)."
+          }
+        ]
+      },
+      "b": {
+        "text": "In people without a family history of the condition, the tumour risk is in the range of 15 to 45%.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Among patients without familial history, the risk of malignancy ranged between 15–45% and the median age of diagnosis in these patients was 17 years (range 15–20)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What does the diagnosis mean for my child's future health?",
+        "What tests are needed to confirm the diagnosis and find the cause?",
+        "What is the risk of a gonadal tumour, and how is it managed?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "Why is gonadectomy recommended, and what are the risks of the operation?",
+        "Will the fallopian tubes also be removed, and why?",
+        "What will hormone replacement therapy involve, and how long will it be needed?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What are the options if we want to have a baby in the future?",
+        "What are the risks of pregnancy, and how can they be managed?",
+        "What kind of psychological support is available, and how can we access it?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Changes in the SRY gene are found in only 10 to 20% of cases. In the other 80 to 90%, the SRY gene is intact, which suggests that changes in other factors that help make testes may be involved.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Deletions in the DNA-binding region of the SRY gene have been observed in 10–20% of women with Swyer syndrome. In the remaining 80–90% of cases, SRY remains intact, suggesting that mutations in other factors responsible for testis determination may be involved."
+        }
+      ]
+    },
+    {
+      "text": "The long-term safety of hormone replacement therapy in people who have had a gonadal tumour is not fully clear, and more research is needed.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Vigilant long-term surveillance and large-scale prospective studies are needed to validate long-term safety."
+        }
+      ]
+    },
+    {
+      "text": "The exact mechanism by which some people with this condition become pregnant without assisted reproduction is not known.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In extremely rare cases, unassisted pregnancies have been reported; however, the exact mechanism remains unknown."
+        }
+      ]
+    }
+  ]
+}

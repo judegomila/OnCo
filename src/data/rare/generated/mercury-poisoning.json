@@ -1,0 +1,680 @@
+{
+  "orpha": "330021",
+  "slug": "mercury-poisoning",
+  "name": "Mercury poisoning",
+  "synonyms": [
+    "Hydrargyria",
+    "Mercurialism",
+    "Mercury intoxication"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:330021",
+      "url": "https://www.orpha.net/en/disease/detail/330021",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Rafati-Rahimzadeh 2014: Current approaches of the management of mercury poisoning: need of the hour",
+      "url": "https://doi.org/10.1186/2008-2231-22-46",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Ramli 2021: Clinical management of chronic mercury intoxication secondary to skin lightening products: A proposed algorithm",
+      "url": "https://doi.org/10.17305/bjbms.2020.4759",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Edgar-Whelan 2025: A Diagnostic and Management Challenge in Severe Fatal Mercury Poisoning Secondary to Homeopathic Medications",
+      "url": "https://doi.org/10.7759/cureus.86514",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Ye 2016: Evaluation of mercury exposure level, clinical diagnosis and treatment for mercury intoxication",
+      "url": "https://doi.org/10.1186/s40557-015-0086-8",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "de 2023: Neurotoxicity and the Global Worst Pollutants: Astroglial Involvement in Arsenic, Lead, and Mercury Intoxication",
+      "url": "https://doi.org/10.1007/s11064-022-03725-7",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Paduraru 2022: Comprehensive Review Regarding Mercury Poisoning and Its Complex Involvement in Alzheimer's Disease",
+      "url": "https://doi.org/10.3390/ijms23041992",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Unsal 2018: Natural Phytotherapeutic Antioxidants in the Treatment of Mercury Intoxication-A Review",
+      "url": "https://doi.org/10.15171/apb.2018.043",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Arrifano 2018: Role for apolipoprotein E in neurodegeneration and mercury intoxication",
+      "url": "https://doi.org/10.2741/e819",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Onwuzuligbo 2018: Mercury Intoxication as a Rare Cause of Membranous Nephropathy in a Child",
+      "url": "https://doi.org/10.1053/j.ajkd.2018.05.013",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "de 2023: Mercury intoxication and ophthalmic involvement: An update review",
+      "url": "https://doi.org/10.3389/ftox.2023.1148357",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Yildiz 2020: Mercury intoxication resembling pediatric rheumatic diseases: case series and literature review",
+      "url": "https://doi.org/10.1007/s00296-020-04589-2",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Lu 2017: Mercury poisoning through intravenous administration: Two case reports with literature review",
+      "url": "https://doi.org/10.1097/md.0000000000008643",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Barbosa 2024: Should ebselen be considered for the treatment of mercury intoxication? A minireview",
+      "url": "https://doi.org/10.1080/15376516.2023.2258958",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Sandborgh 1994: DMSA administration to patients with alleged mercury poisoning from dental amalgams: a placebo-controlled study",
+      "url": "https://doi.org/10.1177/00220345940730030701",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Schutzmeier 2018: Efficacy of N,N'bis-(2-mercaptoethyl) isophthalamide on mercury intoxication: a randomized controlled trial",
+      "url": "https://doi.org/10.1186/s12940-018-0358-1",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Merler 1994: A cohort study of workers compensated for mercury intoxication following employment in the fur hat industry",
+      "url": "https://doi.org/10.1097/00043764-199411000-00016",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Ortiz 1989: [Mercury poisoning in pregnancy. A case report and review of the literature]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2486855/",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "FDA label: medicine",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ED1FC15-CA74-400E-BFDB-64483B2C590B",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Mercury poisoning is a toxic condition caused by exposure to mercury in its various chemical forms. It can affect the nervous system, kidneys, lungs, and skin, causing symptoms like tremors and confusion.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Long term exposure to mercury compounds from different sources e.g. water, food, soil and air lead to toxic effects on cardiovascular, pulmonary, urinary, gastrointestinal, neurological systems and skin."
+      },
+      {
+        "src": "S1",
+        "quote": "Signs and how often they occur: Hypertension: Frequent (79-30%). Seizure: Frequent (79-30%). Confusion: Frequent (79-30%). Dystonia: Frequent (79-30%). Tremor: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Mercury poisoning is a toxic condition that can occur at any age and is not inherited. It results from exposure to elemental, inorganic, or organic mercury compounds from sources such as water, food, soil, air, or certain products like skin lightening creams and traditional medicines.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages. Inheritance: Not applicable."
+        },
+        {
+          "src": "S2",
+          "quote": "Mercury compounds are classified in different chemical types such as elemental, inorganic and organic forms. Long term exposure to mercury compounds from different sources e.g. water, food, soil and air lead to toxic effects on cardiovascular, pulmonary, urinary, gastrointestinal, neurological systems and skin."
+        },
+        {
+          "src": "S5",
+          "quote": "Mercury is a toxic substance that is commonly used in skin lightening products."
+        },
+        {
+          "src": "S7",
+          "quote": "Mercury poisoning was attributed to homeopathic Ayurvedic medicine which she took for arthritic pain."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by a multisystemic presentation, frequently involving the nervous, cardiovascular, respiratory, renal, and gastrointestinal systems. Common signs include tremor, confusion, seizures, hypertension, tachycardia, nausea, and acute kidney injury. The non-specific nature of these symptoms often leads to delayed diagnosis, with patients sometimes being misdiagnosed with rheumatic or infectious diseases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Hypertension: Frequent (79-30%). Seizure: Frequent (79-30%). Confusion: Frequent (79-30%). Dystonia: Frequent (79-30%). Tremor: Frequent (79-30%). Tachycardia: Frequent (79-30%). Acute kidney injury: Frequent (79-30%). Nausea: Frequent (79-30%)."
+        },
+        {
+          "src": "S16",
+          "quote": "Mercury intoxication can affect many systems such as skin, cardiovascular, genitourinary, central and peripheral nervous, respiratory, and musculoskeletal system. Consequently, the diagnosis of mercury intoxication can be challenging due to its non-specific and multisystemic presentation."
+        },
+        {
+          "src": "S16",
+          "quote": "As in our cases, reported patients were previously misdiagnosed as various infectious and/or rheumatic diseases before the diagnosis of mercury intoxication was established."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on a thorough history of exposure and measurement of mercury levels in blood, urine, feces, or hair. Urinary concentration is a good indicator for elemental and inorganic mercury, while organic mercury is easily detected in feces. A high index of suspicion is required, especially in children with unexplained nephrotic syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mercury level can be measured in plasma, urine, feces and hair samples. Urinary concentration is a good indicator of poisoning of elemental and inorganic mercury, but organic mercury (e.g. methyl mercury) can be detected easily in feces."
+        },
+        {
+          "src": "S5",
+          "quote": "A thorough history of mercury exposure is crucial. Physical assessment and relevant supporting tests are indicated to establish a diagnosis. Blood and urine mercury levels are an essential examination for diagnosis and monitoring of the progress and response to treatment."
+        },
+        {
+          "src": "S14",
+          "quote": "This case underscores the importance of a high index of suspicion for uncommon causes of nephrotic syndrome in pediatric patients with membranous nephropathy."
+        }
+      ]
+    },
+    {
+      "text": "The prognosis depends on the duration of exposure, the concentration of mercury, and the severity of clinical presentation. Delayed diagnosis and treatment can cause serious morbidities. Mercury is a known neurotoxin that can cause damage to the central nervous system and visual system.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The prognosis depends on the duration of the product use, concentration of mercury in the skin product, and the severity of clinical presentation."
+        },
+        {
+          "src": "S16",
+          "quote": "A delay in diagnosis and treatment can cause serious morbidities and even mortality."
+        },
+        {
+          "src": "S13",
+          "quote": "The Central Nervous System is the main target organ for mercury. Symptoms of intoxication include altered motor coordination, visual and tactile dysfunction and paralysis, caused by neurodegeneration with a key role for oxidative damage."
+        },
+        {
+          "src": "S15",
+          "quote": "Ophthalmic involvement includes impaired function of the extraocular muscles and the eyelids, as well as structural changes in the ocular surface, lens, retina, and optic nerve causing a potential irreversible damage to the visual system."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Point prevalence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Common neurological signs",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%). Confusion: Frequent (79-30%). Dystonia: Frequent (79-30%). Tremor: Frequent (79-30%)."
+        }
+      ],
+      "value": "Tremor, confusion, seizures"
+    },
+    {
+      "text": "Primary treatment for chronic exposure",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The primary treatment is the discontinuation of the skin lightening products. Chelation therapy is not mandatory and is usually indicated for symptomatic patients."
+        }
+      ],
+      "value": "Discontinuation of exposure"
+    },
+    {
+      "text": "Diagnostic test for organic mercury",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "organic mercury (e.g. methyl mercury) can be detected easily in feces."
+        }
+      ],
+      "value": "Fecal mercury levels"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Worsening breathlessness can be a sign of respiratory failure, which can be fatal.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "However, in case 2, the patient's dyspnea was getting worse and he finally died due to toxic encephalopathy and respiratory failure."
+        }
+      ],
+      "sign": "Trouble breathing"
+    }
+  ],
+  "how": [
+    {
+      "text": "Exposure to mercury compounds occurs from sources like contaminated food, water, soil, or air.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Long term exposure to mercury compounds from different sources e.g. water, food, soil and air lead to toxic effects on cardiovascular, pulmonary, urinary, gastrointestinal, neurological systems and skin."
+        }
+      ]
+    },
+    {
+      "text": "The central nervous system is a primary target for mercury.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The Central Nervous System is the main target organ for mercury."
+        }
+      ]
+    },
+    {
+      "text": "The toxic form of mercury disrupts proteins containing thiol or selenol groups. Mercury also causes oxidative stress to increase in individuals, leading to tissue damage.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The toxicity of electrophilic forms of Hg (E + Hg) is mediated by disruption of thiol (-SH)- or selenol (-SeH)-containing proteins."
+        },
+        {
+          "src": "S12",
+          "quote": "Mercury toxicity poses a serious threat to human health. It is an element that causes oxidative stress to increase in individuals, leading to tissue damage."
+        }
+      ]
+    },
+    {
+      "text": "This damage results in multisystemic symptoms, affecting the skin, cardiovascular, genitourinary, central and peripheral nervous, respiratory, and musculoskeletal systems.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Mercury intoxication can affect many systems such as skin, cardiovascular, genitourinary, central and peripheral nervous, respiratory, and musculoskeletal system."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Mercury poisoning can occur at all ages, from children to adults.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    },
+    {
+      "text": "In one reported case, a 14-year-old child developed membranous nephropathy due to mercury toxicity.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "We discuss an unusual presentation of new-onset membranous nephropathy due to mercury toxicity in a 14-year-old male with reflux nephropathy."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Pediatric presentation"
+    }
+  ],
+  "body": [
+    {
+      "text": "The central nervous system is the main target, causing symptoms like tremor, confusion, seizures, and altered motor coordination.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The Central Nervous System is the main target organ for mercury. Symptoms of intoxication include altered motor coordination, visual and tactile dysfunction and paralysis, caused by neurodegeneration with a key role for oxidative damage."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%). Confusion: Frequent (79-30%). Dystonia: Frequent (79-30%). Tremor: Frequent (79-30%)."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Neurological effects"
+    },
+    {
+      "text": "The kidneys can be severely affected, leading to acute kidney injury. In individual cases, mercury toxicity has been linked to nephrotic syndrome and membranous nephropathy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Acute kidney injury: Frequent (79-30%)."
+        },
+        {
+          "src": "S14",
+          "quote": "We discuss an unusual presentation of new-onset membranous nephropathy due to mercury toxicity in a 14-year-old male with reflux nephropathy."
+        },
+        {
+          "src": "S7",
+          "quote": "Initial investigations suggested a nephrotic syndrome of unknown aetiology. The patient's kidney function worsened, and she developed a hospital-acquired infection and deteriorated further with type 1 respiratory failure."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Renal effects"
+    },
+    {
+      "text": "The lungs can experience respiratory distress, respiratory failure, and interstitial pneumonitis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dyspnea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory distress: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory failure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Interstitial pneumonitis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Respiratory effects"
+    },
+    {
+      "text": "The skin can be affected, and the condition can also impact the cardiovascular system with hypertension and tachycardia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Long term exposure to mercury compounds from different sources e.g. water, food, soil and air lead to toxic effects on cardiovascular, pulmonary, urinary, gastrointestinal, neurological systems and skin."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertension: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tachycardia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skin and heart",
+      "name": "Dermatological and cardiovascular effects"
+    },
+    {
+      "text": "The eyes can suffer from impaired function of extraocular muscles and eyelids, as well as structural changes in the lens, retina, and optic nerve.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Ophthalmic involvement includes impaired function of the extraocular muscles and the eyelids, as well as structural changes in the ocular surface, lens, retina, and optic nerve causing a potential irreversible damage to the visual system."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Ophthalmic effects"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on a thorough history of mercury exposure, physical assessment, and supporting tests. Blood and urine mercury levels are essential for diagnosis and monitoring.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A thorough history of mercury exposure is crucial. Physical assessment and relevant supporting tests are indicated to establish a diagnosis. Blood and urine mercury levels are an essential examination for diagnosis and monitoring of the progress and response to treatment."
+        }
+      ]
+    },
+    {
+      "text": "Mercury levels can be measured in plasma, urine, feces, and hair. Urinary concentration is a good indicator for elemental and inorganic mercury, while organic mercury is detected in feces.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mercury level can be measured in plasma, urine, feces and hair samples. Urinary concentration is a good indicator of poisoning of elemental and inorganic mercury, but organic mercury (e.g. methyl mercury) can be detected easily in feces."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be challenging due to non-specific and multisystemic symptoms, leading to misdiagnosis as rheumatic or infectious diseases. A high index of suspicion is needed, especially in children with membranous nephropathy.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Consequently, the diagnosis of mercury intoxication can be challenging due to its non-specific and multisystemic presentation."
+        },
+        {
+          "src": "S16",
+          "quote": "As in our cases, reported patients were previously misdiagnosed as various infectious and/or rheumatic diseases before the diagnosis of mercury intoxication was established."
+        },
+        {
+          "src": "S14",
+          "quote": "This case underscores the importance of a high index of suspicion for uncommon causes of nephrotic syndrome in pediatric patients with membranous nephropathy."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Mercury intoxication can be mistaken for rheumatic disorders or infectious diseases.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "As in our cases, reported patients were previously misdiagnosed as various infectious and/or rheumatic diseases before the diagnosis of mercury intoxication was established."
+        }
+      ],
+      "name": "Rheumatic and infectious diseases"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Dimercaprol (BAL) is a chelating agent used for acute mercury poisoning. It is effective if started within one or two hours of ingestion of mercury salts.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Dimercaprol Injection USP is effective for use in acute poisoning by mercury salts if therapy is begun within one or two hours following ingestion."
+        },
+        {
+          "src": "S2",
+          "quote": "Besides supportive therapy, British anti lewisite, dimercaprol (BAL), 2,3-dimercaptosuccinic acid (DMSA. succimer) and dimercaptopropanesulfoxid acid (DMPS) are currently used as chelating agents in mercury poisoning."
+        },
+        {
+          "src": "S25",
+          "quote": "One of the most consistent responses to Dimercaprol Injection USP is a rise in blood pressure accompanied by tachycardia."
+        }
+      ],
+      "name": "Dimercaprol (BAL)",
+      "use": "Acute mercury poisoning",
+      "watch": "Rise in blood pressure and tachycardia",
+      "standing": "Approved"
+    },
+    {
+      "text": "DMSA, also called succimer, is a chelating medicine used for mercury poisoning. A placebo-controlled study found it increased mercury in urine but did not improve how patients felt, in people who thought they were poisoned by dental fillings.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "2,3-dimercaptosuccinic acid (DMSA. succimer) and dimercaptopropanesulfoxid acid (DMPS) are currently used as chelating agents in mercury poisoning."
+        },
+        {
+          "src": "S19",
+          "quote": "DMSA-treatment resulted in an average increase in urinary mercury excretion by 65% and a decrease in blood mercury levels of 0.04 microgram/L/day."
+        },
+        {
+          "src": "S19",
+          "quote": "No treatment effect of DMSA was apparent on subjective symptoms and mood state."
+        },
+        {
+          "src": "S19",
+          "quote": "Three subjects showed hypersensitive reactions, probably DMSA-specific, at the end of the treatment period."
+        }
+      ],
+      "name": "DMSA (succimer)",
+      "use": "Mercury poisoning",
+      "watch": "Hypersensitive reactions",
+      "standing": "In use"
+    },
+    {
+      "text": "DMPS is a chelating agent currently used in mercury poisoning.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "dimercaptopropanesulfoxid acid (DMPS) are currently used as chelating agents in mercury poisoning."
+        }
+      ],
+      "name": "DMPS",
+      "use": "Mercury poisoning",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical excision and plasma exchange may be used in severe cases of mercury poisoning from intravenous injection. Plasma exchange and hemodialysis are also therapies for symptomatic patients with mercury poisoning.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Surgical excision, continuous blood purification, plasma exchange, alveolar lavage, and chelation were performed successively in case 1."
+        },
+        {
+          "src": "S9",
+          "quote": "The therapy to symptomatic patients with mercury poisoning is chelating agents, combination therapy with chelating agents, plasma exchange, hemodialysis, plasmapheresis."
+        }
+      ],
+      "name": "Surgical excision and blood purification",
+      "use": "Severe mercury poisoning",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "NBMI is a new chelator being studied for long-term mercury poisoning. A randomised trial found it reduced physical tiredness and lowered mercury levels in urine.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "This study is part of a feasibility trial and the aim was to gather first information about the efficacy of the newly developed chelator N,N'bis-(2-mercaptoethyl) isophthalamide (NBMI) on chronic mercury intoxication."
+        },
+        {
+          "src": "S21",
+          "quote": "physical fatigue was significantly decreased in the 300 mg nbmi group compared to the control. mercury concentration in urine following 300 mg nbmi treatment was significantly lowered compared to control"
+        }
+      ],
+      "name": "NBMI",
+      "use": "Chronic mercury intoxication",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Mercury poisoning is not an inherited condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is mercury poisoning inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy can be affected by mercury exposure, with potential obstetrical and fetal consequences, including abruptio placentae.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "A review of medical literature about mercury intoxication during pregnancy and its obstetrical and fetal consequences, was carried out. Abruptio placentae was described as a manifestation not previously described."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Occupational exposure to mercury can lead to long-term health effects, including an increased risk of lung cancer in some studies.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "A significant excess of lung cancer was observed in women only. Whereas the excess of stomach cancer probably reflects elevated rates in the study area rather than exposure to mercury, the excess of lung cancer mortality does appear to be related to mercury exposure."
+        }
+      ],
+      "title": "Work and long-term health"
+    },
+    {
+      "text": "Mercury poisoning can harm the nervous system. This may lead to memory problems. It can also affect how you plan and make decisions. You might have trouble moving or seeing clearly.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Understanding how these alterations lead to neurological disturbances (including impaired memory, deficits in executive functions, and motor and visual disfunctions), by revisiting the current knowledge is essential for future research and development of therapies and prevention strategies."
+        }
+      ],
+      "title": "Daily life and cognitive function"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is chelation therapy always necessary?",
+      "a": {
+        "text": "Some sources suggest chelation therapy is usually indicated for symptomatic patients, while others note that indications for chelating agents have not yet been fully established.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Chelation therapy is not mandatory and is usually indicated for symptomatic patients."
+          },
+          {
+            "src": "S9",
+            "quote": "indications for the therapy of chelating agents with mercury exposure have not yet been fully established."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources list chelating agents as a primary therapy for symptomatic patients, alongside other treatments like plasma exchange and hemodialysis.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "The therapy to symptomatic patients with mercury poisoning is chelating agents, combination therapy with chelating agents, plasma exchange, hemodialysis, plasmapheresis."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the likely source of my mercury exposure?",
+        "Which tests are needed to confirm the diagnosis and measure my mercury levels?",
+        "How will my mercury levels be monitored over time?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the benefits and risks of chelation therapy for my specific case?",
+        "What symptoms should I watch for that might indicate the treatment is not working or causing side effects?",
+        "How long will I need to avoid the source of exposure?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "What long-term health effects should I be aware of?",
+        "How often will I need follow-up appointments and tests?",
+        "What lifestyle changes can help support my recovery?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mercury levels that affect health are still under active discussion and not fully determined.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "the issue of mercury toxicity according to the mercury exposure level, health effects as well as the determination of what mercury levels affect health are in the spotlight and under active discussion."
+        }
+      ]
+    },
+    {
+      "text": "It is still controversial whether visual manifestations of mercury intoxication occur secondary to brain damage or as a direct effect, and which ocular structure is primarily affected.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "there is still controversy about whether visual manifestations occur secondary to brain damage or as a direct affectation, and which ocular structure is primarily affected."
+        }
+      ]
+    },
+    {
+      "text": "The molecular level of mercury exposure in Alzheimer's disease has not been investigated in recent studies.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "However, recent studies did not investigate the molecular level of Hg exposure in AD."
+        }
+      ]
+    }
+  ]
+}

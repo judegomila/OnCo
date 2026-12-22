@@ -1,0 +1,631 @@
+{
+  "orpha": "34587",
+  "slug": "danon-disease",
+  "name": "Danon disease",
+  "synonyms": [
+    "GSD due to LAMP-2 deficiency",
+    "GSD, type 2B",
+    "GSD, type IIb",
+    "Glycogen storage disease due to LAMP-2 deficiency",
+    "Glycogen storage disease, type 2B",
+    "Glycogen storage disease, type IIb",
+    "Glycogenosis due to LAMP-2 deficiency",
+    "Lysosomal glycogen storage disease with normal acid maltase activity"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:34587",
+      "url": "https://www.orpha.net/en/disease/detail/34587",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Hong 2023: International Consensus on Differential Diagnosis and Management of Patients With Danon Disease: JACC State-of-the-Art Review",
+      "url": "https://doi.org/10.1016/j.jacc.2023.08.014",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Roos 2018: Heterogeneity in a large pedigree with Danon disease: Implications for pathogenesis and management",
+      "url": "https://doi.org/10.1016/j.ymgme.2017.06.008",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Zhao 2026: [A 14-year management of an early-onset female Danon disease carrier: analysis of family clinical phenotype and transplant efficacy]",
+      "url": "https://doi.org/10.3760/cma.j.cn112148-20250813-00574",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Cenacchi 2020: Review: Danon disease: Review of natural history and recent advances",
+      "url": "https://doi.org/10.1111/nan.12587",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Bottillo 2016: A novel LAMP2 mutation associated with severe cardiac hypertrophy and microvascular remodeling in a female with Danon disease: a case report and literature review",
+      "url": "https://doi.org/10.1016/j.carpath.2016.07.005",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Xu 2021: Danon disease: a case report and literature review",
+      "url": "https://doi.org/10.1186/s13000-021-01100-8",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Sugie 2024: History and Perspective of LAMP-2 Deficiency (Danon Disease)",
+      "url": "https://doi.org/10.3390/biom14101272",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Shalata 2023: Danon Disease: Entire LAMP2 Gene Deletion with Unusual Clinical Presentation-Case Report and Review of the Literature",
+      "url": "https://doi.org/10.3390/genes14081539",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Lotan 2020: Clinical Profile of Cardiac Involvement in Danon Disease: A Multicenter European Registry",
+      "url": "https://doi.org/10.1161/circgen.120.003117",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Zhang 2025: Clinical and Genetic Profile of Chinese Children With Danon Disease: A Single-Center Retrospective Cohort Study",
+      "url": "https://doi.org/10.1016/j.cjca.2024.10.005",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Danon disease is a rare inherited condition that mainly affects the heart muscle, causing it to thicken or weaken, and can also affect skeletal muscles, the brain, and the eyes. It is caused by a change in the LAMP2 gene on the X chromosome.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Danon disease is a rare X-linked autophagic vacuolar cardioskeletal myopathy associated with severe heart failure that can be accompanied with extracardiac neurologic, skeletal, and ophthalmologic manifestations. It is caused by loss of function variants in the LAMP2 gene and is among the most severe and penetrant of the genetic cardiomyopathies."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: X-linked dominant."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Danon disease is a rare X-linked condition caused by loss-of-function variants in the LAMP2 gene, which encodes lysosome-associated membrane protein 2. The deficiency disrupts autophagy, the cell's recycling process, leading to the accumulation of autophagic vacuoles containing glycogen in heart and skeletal muscle cells. It is one of the most severe genetic cardiomyopathies, with high penetrance.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is caused by loss of function variants in the LAMP2 gene and is among the most severe and penetrant of the genetic cardiomyopathies."
+        },
+        {
+          "src": "S7",
+          "quote": "The primary deficiency of lysosome-associated membrane protein-2 (LAMP-2) causes disruption of autophagy, leading to an impaired fusion of lysosomes to autophagosomes and biogenesis of lysosomes."
+        },
+        {
+          "src": "S11",
+          "quote": "It is caused by a defect in the lysosomal-associated membrane protein-2 (LAMP2) gene, which leads to the formation of autophagic vacuoles containing glycogen granule deposits in skeletal and cardiac muscle fibers."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed by genetic testing for LAMP2 variants, which is considered the gold standard. Genetic testing is essential, especially in females where protein levels may be normal or only mildly reduced. Early diagnosis is critical for genetic counseling and planning management.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Genetic analysis is the gold standard for the diagnosis of DD and is essential to determine appropriate treatment strategies and to confirm the genetic risk of family members."
+        },
+        {
+          "src": "S12",
+          "quote": "In female patients, LAMP-2 protein varies from deficient to normal, but LAMP-2 haploinsufficiency is also considered as a contributing factor."
+        },
+        {
+          "src": "S7",
+          "quote": "An early molecular diagnosis is of crucial importance for genetic counselling and for therapeutic interventions"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: LAMP2."
+        }
+      ],
+      "value": "LAMP2 gene"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked dominant."
+        }
+      ],
+      "value": "X-linked dominant"
+    },
+    {
+      "text": "Most common heart finding",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypertrophic cardiomyopathy: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Hypertrophic cardiomyopathy"
+    },
+    {
+      "text": "Common heart rhythm issue",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Wolff-Parkinson-White syndrome: Frequent (79-30%)."
+        }
+      ],
+      "value": "Wolff-Parkinson-White syndrome"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the LAMP2 gene causes a loss of function of the LAMP-2 protein.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is caused by loss of function variants in the LAMP2 gene"
+        }
+      ]
+    },
+    {
+      "text": "Without enough LAMP-2, the cell's recycling system (autophagy) breaks down, leading to an impaired fusion of lysosomes to autophagosomes.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The primary deficiency of lysosome-associated membrane protein-2 (LAMP-2) causes disruption of autophagy, leading to an impaired fusion of lysosomes to autophagosomes and biogenesis of lysosomes."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the heart muscle can weaken and stretch (dilate), leading to heart failure. Skeletal muscles may also weaken, and the brain and eyes can be affected.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "but progressed toward dilated pattern later."
+        },
+        {
+          "src": "S2",
+          "quote": "that can be accompanied with extracardiac neurologic, skeletal, and ophthalmologic manifestations."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Late teens and twenties: The heart condition can progress to heart failure. Without a transplant, many boys die from heart failure or a serious heart rhythm problem in their twenties.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Male individuals generally present earlier than women and die of either heart failure or arrhythmia or receive a heart transplant by the third decade of life."
+        }
+      ],
+      "age": "Late teens and twenties",
+      "title": "Progression to heart failure"
+    },
+    {
+      "text": "Thirties and beyond: Girls and women usually develop symptoms later than boys, often in their thirties or forties. Their heart disease can still be severe, and some may need a heart transplant.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "onset occurs later in females than in males, typically after age 30, and death occurs around age 40."
+        },
+        {
+          "src": "S4",
+          "quote": "The patient's mother carried the same genetic variant and underwent heart transplantation at 29 years old."
+        }
+      ],
+      "age": "Thirties and beyond",
+      "title": "Later onset in females"
+    }
+  ],
+  "body": [
+    {
+      "text": "Weakness, especially in the muscles near the body's center (proximal muscles), is common. Muscle enzymes in the blood are often high in males.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Progressive proximal muscle weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S11",
+          "quote": "In DD patients with skeletal muscle involvement, serum creatine kinase (CK) levels are always elevated in males (3 to 35 times higher than normal)"
+        }
+      ],
+      "part": "Skeletal muscles",
+      "name": "Skeletal muscles"
+    },
+    {
+      "text": "Learning difficulties and mild intellectual disability are common in boys.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%)."
+        },
+        {
+          "src": "S11",
+          "quote": "Neurologically and cognitively, mild to moderate deficits are found in 70–100% of male patients, while significant mental retardation is rare"
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "Vision problems can occur, including nearsightedness (myopia) and retinopathy (damage to the light-sensing layer at the back of the eye).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Myopia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Retinopathy: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The liver can be enlarged, and liver enzymes in the blood may be high, with preserved hepatic function.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Occasional (29-5%)."
+        },
+        {
+          "src": "S13",
+          "quote": "Some affected males may also exhibit hepatomegaly and elevated transaminases with preserved hepatic function"
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Heart check-up (ECG and echocardiogram)",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Cardiac evaluation includes annual electrocardiography and echocardiography"
+        }
+      ],
+      "organ": "Heart",
+      "test": "Electrocardiography and echocardiography",
+      "who": "People with Danon disease",
+      "start": "",
+      "repeat": "Annually"
+    },
+    {
+      "text": "Heart scan (cardiac MRI)",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "a cardiac MRI every one to two years"
+        }
+      ],
+      "organ": "Heart",
+      "test": "Cardiac MRI",
+      "who": "People with Danon disease",
+      "start": "",
+      "repeat": "Every one to two years"
+    },
+    {
+      "text": "Eye check-up",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "ophthalmologic evaluation at least every three to five years"
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmologic evaluation",
+      "who": "People with Danon disease",
+      "start": "",
+      "repeat": "At least every three to five years"
+    },
+    {
+      "text": "Neurological and developmental assessment",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "annual neurological assessment for muscle weakness and progression, monitoring of developmental progress, educational needs, and behavior at each visit with formal developmental assessments every three to five years during childhood"
+        }
+      ],
+      "organ": "Brain and nerves",
+      "test": "Neurological assessment and developmental assessments",
+      "who": "Children with Danon disease",
+      "start": "",
+      "repeat": "Annually for neurological assessment; every three to five years for formal developmental assessments during childhood"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Genetic analysis is the gold standard for the diagnosis of Danon disease.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Genetic analysis is the gold standard for the diagnosis of DD and is essential to determine appropriate treatment strategies and to confirm the genetic risk of family members."
+        }
+      ]
+    },
+    {
+      "text": "A muscle biopsy can show characteristic vacuoles (small bubbles) in the muscle cells that have features of the muscle cell membrane.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "In the biopsied muscles of individuals with Danon disease, muscle fibers with small vacuoles are scattered throughout the muscle fascicles. The membranes of these small vacuoles show acetylcholine esterase (AChE) activity and the expression of sarcolemmal proteins such as dystrophin and sarcoglycan"
+        }
+      ]
+    },
+    {
+      "text": "Heart tests like an ECG and echocardiogram are used to assess the heart. An ECG may show Wolff-Parkinson-White syndrome, and an echocardiogram will show a thickened heart muscle in the early stage of the disease.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The most common ECG abnormality was Wolff-Parkinson-White (WPW) syndrome (69% of patients)"
+        },
+        {
+          "src": "S11",
+          "quote": "Echocardiography always shows typical concentric left ventricular (LV) hypertrophy with preserved ejection fraction (EF) in the early stage of DD"
+        }
+      ]
+    },
+    {
+      "text": "Blood tests in males may show high levels of creatine kinase (a muscle enzyme) and liver enzymes.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "In DD patients with skeletal muscle involvement, serum creatine kinase (CK) levels are always elevated in males (3 to 35 times higher than normal)"
+        },
+        {
+          "src": "S19",
+          "quote": "Asymptomatic elevated liver transaminase or creatine kinase (CK) levels were initial manifestations detected in 10 male patients (48%)"
+        }
+      ]
+    },
+    {
+      "text": "The disease can be missed, especially in girls, because their symptoms can be milder or only involve the heart. It is often misdiagnosed as other forms of hypertrophic cardiomyopathy.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "DD is often misdiagnosed as HCM in the early symptomatic stage, leading to inappropriate treatment and further deterioration of the disease."
+        },
+        {
+          "src": "S16",
+          "quote": "Clinical diagnosis and management is extremely challenging in women due to phenotypic diversity and the absence of extracardiac manifestations."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Danon disease is often misdiagnosed as this. Genetic testing for LAMP2 is key to telling them apart.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "DD is often misdiagnosed as HCM in the early symptomatic stage"
+        },
+        {
+          "src": "S11",
+          "quote": "genetic analysis is the gold standard for determining the etiology of HCM."
+        }
+      ],
+      "name": "Hypertrophic cardiomyopathy (HCM) of other causes"
+    },
+    {
+      "text": "The muscle weakness can look like other muscle diseases.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Clinically, differential diagnosis includes other myopathies and muscular dystrophies and cardiomyopathies of other definite causes."
+        }
+      ],
+      "name": "Other myopathies and muscular dystrophies"
+    },
+    {
+      "text": "The buildup of material in cells can resemble other storage diseases. However, Danon disease has normal acid maltase activity.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Lysosomal glycogen storage disease with normal acid maltase activity."
+        }
+      ],
+      "name": "Other lysosomal storage diseases"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Heart transplantation is the only treatment that can change the course of the disease.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "only heart transplantation modifies the disease course."
+        },
+        {
+          "src": "S3",
+          "quote": "may quickly become ineligible for elective heart transplantation - the only life-saving therapy."
+        }
+      ],
+      "name": "Heart transplantation",
+      "use": "To modify the disease course",
+      "watch": "Not everyone is a candidate, especially if the disease progresses very quickly.",
+      "standing": "In use"
+    },
+    {
+      "text": "Doctors may consider ablating the area causing the irregular heartbeat. This option is for patients who have cardiac pre-excitation and ventricular arrhythmia.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Ablation of the arrhythmogenic focus may be considered in patients with cardiac pre-excitation and ventricular arrhythmia."
+        }
+      ],
+      "name": "Catheter ablation",
+      "use": "To treat cardiac pre-excitation and ventricular arrhythmia",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Physiotherapy may become beneficial for muscle weakness. Supportive care is important for managing developmental delay, intellectual disability, retinopathy, or neuropsychiatric manifestations.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "There is no specific treatment for muscle weakness, but physiotherapy should be attempted and may become beneficial."
+        },
+        {
+          "src": "S13",
+          "quote": "Similarly, supportive interventions for developmental delay/intellectual disability, retinopathy, or neuropsychiatric manifestations should be offered."
+        }
+      ],
+      "name": "Physiotherapy and supportive care",
+      "use": "To manage muscle weakness, learning difficulties, and other non-cardiac symptoms",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "About half of the mothers of affected boys are also symptomatic. The remainder are considered de novo mutations, meaning the gene change occurred spontaneously and was not inherited from the mother.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "about half of the mothers of boys with the disease are symptomatic. The remainder are considered de novo mutations."
+        }
+      ],
+      "q": "Who else in the family might be affected?"
+    },
+    {
+      "text": "Genetic counseling is recommended for families.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Genetic counseling to the patients and genetic testing of their relatives should be offered and undertaken."
+        }
+      ],
+      "q": "What are the chances of having another child with Danon disease?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Boys often have learning difficulties or mild intellectual disability. They may need extra support at school, such as a learning support plan or special educational needs assessment. Regular developmental assessments can help track progress and needs.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Neurologically and cognitively, mild to moderate deficits are found in 70–100% of male patients"
+        },
+        {
+          "src": "S13",
+          "quote": "monitoring of developmental progress, educational needs, and behavior at each visit with formal developmental assessments every three to five years during childhood"
+        }
+      ],
+      "title": "School and learning"
+    },
+    {
+      "text": "One 42-year-old man with Danon disease maintains a full-time job.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Today he is 42 years old, maintaining a full-time job as a storekeeper at a local industrial factory."
+        }
+      ],
+      "title": "Work"
+    },
+    {
+      "text": "Depression can occur. Some reports suggest that cognitive function may improve after a heart transplant, but this is not guaranteed.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Depression: Occasional (29-5%)."
+        },
+        {
+          "src": "S13",
+          "quote": "However, some preliminary evidence suggest that neuropsychiatric and intellectual function may improve after a successful heart transplantation."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Physiotherapy may become beneficial for muscle weakness.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "There is no specific treatment for muscle weakness, but physiotherapy should be attempted and may become beneficial."
+        }
+      ],
+      "title": "Movement and exercise"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How severe is the disease in females?",
+      "a": {
+        "text": "Some sources describe the female phenotype as generally milder, with cardiac disease often being the main feature, and onset typically after age 30.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "and by a milder phenotype (predominantly involving cardiac muscle) in female patients."
+          },
+          {
+            "src": "S12",
+            "quote": "onset occurs later in females than in males, typically after age 30"
+          }
+        ]
+      },
+      "b": {
+        "text": "Most women have late-onset cardiomyopathy with slow progression, but early-onset cases with an unfavorable prognosis have been reported. In some women, a skewed X-chromosome inactivation pattern can lead to early onset and severe cardiomyopathy and myopathy.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "Female patients most often present with late-onset cardiomyopathy and slow disease progression, but early-onset cases with unfavorable prognosis have been reported."
+          },
+          {
+            "src": "S13",
+            "quote": "when a skewed XCI favoring the mutant allele occurs, the majority of cardiomyocytes show LAMP2 deficiency, and the overlap of nuclear domains in skeletal muscle is insufficient, resulting in early onset and severe cardiomyopathy and myopathy."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific change in the LAMP2 gene has been found, and what does it mean for my child's condition?",
+        "How will this diagnosis change the plan for monitoring my child's heart?",
+        "Who in our family should be offered genetic testing, and how can we arrange it?"
+      ]
+    },
+    {
+      "when": "Managing the heart",
+      "qs": [
+        "What are the signs that my child's heart condition is getting worse?",
+        "Is my child a candidate for an implantable cardioverter defibrillator (ICD), and why or why not?",
+        "What are the signs that we should consider a heart transplant, and how is that process started?"
+      ]
+    },
+    {
+      "when": "Day-to-day life",
+      "qs": [
+        "What kind of exercise is safe for my child, and how much should they be doing?",
+        "What support can we get for my child's learning and behavior at school?",
+        "How can we talk to my child about their condition in an age-appropriate way?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "More recently, reports suggest that mitophagy defects, oxidative stress, and energy deficiency play important roles in the development of Danon disease. These factors work alongside autophagy dysfunction.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "More recently, in addition to autophagy dysfunction, the involvement of mitophagy defects, oxidative stress, and energy deficiency have been reported to play important pathophysiological roles in the development of Danon disease."
+        }
+      ]
+    }
+  ]
+}

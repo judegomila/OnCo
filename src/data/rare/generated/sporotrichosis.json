@@ -1,0 +1,575 @@
+{
+  "orpha": "826",
+  "slug": "sporotrichosis",
+  "name": "Sporotrichosis",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:826",
+      "url": "https://www.orpha.net/en/disease/detail/826",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Kauffman 2000: Practice guidelines for the management of patients with sporotrichosis. For the Mycoses Study Group. Infectious Diseases Society of America",
+      "url": "https://doi.org/10.1086/313751",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Aung 2013: Pulmonary sporotrichosis: case series and systematic analysis of literature on clinico-radiological patterns and management outcomes",
+      "url": "https://doi.org/10.3109/13693786.2012.751643",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Sharma 2022: Sporotrichosis: a Comprehensive Review on Recent Drug-Based Therapeutics and Management",
+      "url": "https://doi.org/10.1007/s13671-022-00358-5",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Gremião 2017: Zoonotic Epidemic of Sporotrichosis: Cat to Human Transmission",
+      "url": "https://doi.org/10.1371/journal.ppat.1006077",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Rodrigues 2022: Current Progress on Epidemiology, Diagnosis, and Treatment of Sporotrichosis and Their Future Trends",
+      "url": "https://doi.org/10.3390/jof8080776",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Bonifaz 2017: Cutaneous Disseminated and Extracutaneous Sporotrichosis: Current Status of a Complex Disease",
+      "url": "https://doi.org/10.3390/jof3010006",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Queiroz-Telles 2019: Sporotrichosis In Immunocompromised Hosts",
+      "url": "https://doi.org/10.3390/jof5010008",
+      "kind": "review"
+    },
+    "S22": {
+      "label": "Kauffman 1996: Treatment of lymphocutaneous and visceral sporotrichosis with fluconazole",
+      "url": "https://doi.org/10.1093/clinids/22.1.46",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Chapman 2004: Comparative evaluation of the efficacy and safety of two doses of terbinafine (500 and 1000 mg day(-1)) in the treatment of cutaneous or lymphocutaneous sporotrichosis",
+      "url": "https://doi.org/10.1046/j.1439-0507.2003.00953.x",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Francesconi 2011: Comparative study of 250 mg/day terbinafine and 100 mg/day itraconazole for the treatment of cutaneous sporotrichosis",
+      "url": "https://doi.org/10.1007/s11046-010-9380-8",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Fichman 2022: Pulmonary Sporotrichosis Caused by Sporothrix brasiliensis : A 22-Year, Single-Center, Retrospective Cohort Study",
+      "url": "https://doi.org/10.3390/jof8050536",
+      "kind": "study"
+    },
+    "S34": {
+      "label": "FDA label: GRISEOFULVIN MICROSIZE",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c26d7a6-17d9-4a95-a4ee-cfc5fe6bb95d",
+      "kind": "label"
+    },
+    "S37": {
+      "label": "FDA label: FUNGIZONE",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=426c9bf0-668e-46b2-ae2a-2def88a66269",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Sporotrichosis is a fungal infection that usually enters the skin. It most often causes sores, but it can also spread to the lungs, bones, or brain in people with weakened immunity.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Sporotrichosis is caused by the dimorphic fungus Sporothrix schenckii, which is found throughout the world in decaying vegetation, sphagnum moss, and soil. The usual mode of infection is by cutaneous inoculation of the organism."
+      },
+      {
+        "src": "S11",
+        "quote": "Most cases of human sporotrichosis manifest in the skin and subcutaneous tissues. The disease may vary according to the immune status of the infected host, with the lymphocutaneous form being the most common manifestation (~80% of cases). The fungus spread to bones and viscera is uncommon and occurs more frequently in immunosuppressed patients, especially in AIDS."
+      },
+      {
+        "src": "S14",
+        "quote": "Skin, eyes, lungs, liver, kidney, heart, central nervous system (CNS) and genitalia have already been described as affected sites."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Sporotrichosis is a subcutaneous fungal infection caused by species of the Sporothrix genus. The fungus is found in soil, decaying vegetation, and sphagnum moss. Infection typically occurs through traumatic inoculation of the skin, though it can also be transmitted from infected cats to humans.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Sporotrichosis is a subcutaneous mycosis caused by the dimorphic fungus Sporothrix schenckii and related species, which are found worldwide in vegetation, decaying organic matter, Sphagnum moss, and soil. Sporotrichosis is transmitted through traumatic inoculation of Sporothrix propagules into skin tissue."
+        },
+        {
+          "src": "S10",
+          "quote": "Alternatively, infection may occur during the animal transmission (cat–cat or cat–dog) and zoonotic transmission (cat–human), which has been mostly associated with scratches or bites from infected cats."
+        }
+      ]
+    },
+    {
+      "text": "The most common form is lymphocutaneous sporotrichosis. Fixed cutaneous sporotrichosis remains at the site of inoculation. Disseminated and extracutaneous forms are more likely to occur in people with weakened immune systems, such as those with HIV/AIDS or chronic alcoholism.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In humans, this lymphocutaneous type is the most prevalent manifestation of Sporothrix schenckii infection. Occasionally, at the site of inoculation, a dermal version of the disease persists."
+        },
+        {
+          "src": "S13",
+          "quote": "Sporotrichosis is an implantation or inoculation mycosis caused by species of Sporothrix schenckii complex; its main manifestations are limited to skin; however, cutaneous-disseminated, disseminated (visceral) and extracutaneous variants of sporotrichosis can be associated with immunosuppression, including HIV-AIDS, chronic alcoholism or more virulent strains."
+        }
+      ]
+    },
+    {
+      "text": "Itraconazole is the first-line treatment for most cutaneous and lymphocutaneous cases. Severe, disseminated, or life-threatening cases require amphotericin B, often followed by a long course of itraconazole.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Itraconazole is the drug of choice due to its effectiveness, safety, and posologic convenience for lymphocutaneous and cutaneous sporotrichosis."
+        },
+        {
+          "src": "S13",
+          "quote": "The treatment of choice for most cases is amphotericin B and subsequent itraconazole for maintenance therapy."
+        }
+      ]
+    },
+    {
+      "text": "Sporotrichosis is not spread from person to person. In Brazil, S. brasiliensis is associated with feline infection and has shown higher virulence during epizootics.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Because this infection is not spread from person-to-person, public health aspects of treatment are of minor importance."
+        },
+        {
+          "src": "S10",
+          "quote": "In Brazil, S. brasiliensis is repeatedly associated with feline infection and has consistently shown higher virulence during epizootics, as well as in murine models of sporotrichosis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common form",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The disease may vary according to the immune status of the infected host, with the lymphocutaneous form being the most common manifestation (~80% of cases)."
+        }
+      ],
+      "value": "Lymphocutaneous"
+    },
+    {
+      "text": "First-line treatment",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Itraconazole is the drug of choice due to its effectiveness, safety, and posologic convenience for lymphocutaneous and cutaneous sporotrichosis."
+        }
+      ],
+      "value": "Itraconazole"
+    },
+    {
+      "text": "Global prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "Transmission",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The usual mode of infection is by cutaneous inoculation of the organism."
+        }
+      ],
+      "value": "Traumatic inoculation"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The fungus lives in the environment, such as in soil, decaying plants, and moss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Sporotrichosis is caused by the dimorphic fungus Sporothrix schenckii, which is found throughout the world in decaying vegetation, sphagnum moss, and soil."
+        }
+      ]
+    },
+    {
+      "text": "The fungus enters the body through the skin, often from a scratch or contact with an infected cat.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The usual mode of infection is by cutaneous inoculation of the organism."
+        },
+        {
+          "src": "S10",
+          "quote": "Alternatively, infection may occur during the animal transmission (cat–cat or cat–dog) and zoonotic transmission (cat–human), which has been mostly associated with scratches or bites from infected cats."
+        }
+      ]
+    },
+    {
+      "text": "At the site of entry, the fungus changes into a yeast form that can survive at body temperature.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Second, the ability to change into a yeast phase after entering the skin through the puncture and cause local lesions and probably systemically in the mammalian host."
+        }
+      ]
+    },
+    {
+      "text": "A bump or sore forms at the site of infection.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "A pustule is developed and ulcerates after Sporothrix schenckii inoculation."
+        }
+      ]
+    },
+    {
+      "text": "The infection can spread through the lymphatic system, causing a series of new sores.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The infection spreads through the lymphatic circulation, causing a series of cutaneous ulcers."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Sporotrichosis can affect people of all ages, including newborns, depending on their exposure to the fungus.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S7",
+          "quote": "Remarkably, even newborns have been known to contract sporotrichosis if they are exposed."
+        }
+      ],
+      "age": "All ages",
+      "title": "Newborns to older adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin is the most common site of infection, presenting as ulcers, nodules, or verrucous plaques. The lymphocutaneous form causes a line of sores along the lymphatic channels.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It represents painful, linearly distributed, and pruriginous ulcerated nodules that might become verrucous plaques in chronic stages."
+        },
+        {
+          "src": "S11",
+          "quote": "Most cases of human sporotrichosis manifest in the skin and subcutaneous tissues."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin and lymph nodes"
+    },
+    {
+      "text": "The lungs can be affected if the fungus is inhaled or if the infection spreads from the skin. This is a rare form that can cause cavities in the lungs.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pulmonary infections by Sporothrix spp. manifest radiologically as cavitary or non-cavitary disease depending on whether the infection is primary pulmonary or multifocal sporotrichosis."
+        },
+        {
+          "src": "S29",
+          "quote": "Pulmonary sporotrichosis is a rare condition. It can present as a primary pulmonary disease, resulting from direct Sporothrix species (spp). conidia inhalation, or as part of multifocal sporotrichosis with multiple organ involvement, mainly in immunocompromised patients."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Bones and joints can be involved. This can cause pain, swelling, and damage to the bone.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It can affect joints and bones, causing minor to significant lytic lesions, joint effusions, osteomyelitis, edema, and acute pain."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Bones and joints"
+    },
+    {
+      "text": "The brain and spinal cord can be affected. This can cause headache, neck stiffness, fever, and confusion.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Meningoencephalitis and hydrocephalus are signs of central nervous system involvement; clinical symptoms include headache, neck stiffness, fever, vomiting, and mental disorientation"
+        }
+      ],
+      "part": "Brain and spinal cord",
+      "name": "Brain and spinal cord"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often a challenge. A doctor will look at the patient's history and epidemiological context.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Clinical suspicion and the patient’s epidemiological context are key to assembling this puzzle and thus promptly establishing the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "The gold standard for diagnosis is growing the fungus in a laboratory culture. This can take several weeks and is not always accurate.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Currently, the reference method for sporotrichosis diagnosis remains the isolation and identification of microorganisms in culture media and characterization of the agent by morphological parameters."
+        },
+        {
+          "src": "S11",
+          "quote": "Although it has been widely used in clinical routine, the method sensitivity is not 100%, which can generate false-negative results due to contamination of the samples with bacteria and anemophilous fungi and inadequate transport of the material."
+        }
+      ]
+    },
+    {
+      "text": "Looking at a skin sample under a microscope or taking a small piece of skin to test often does not help. This is because there are very few fungal cells in the skin.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Biological material obtained from human skin lesions and tissue fragments has a low fungal burden, and the yeast size (2–6 μm) hinders their visualization in the direct microscopic examination (DME) of fresh material."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Sporotrichosis can be mistaken for several other conditions that cause skin ulcers or granulomas, such as cutaneous leishmaniasis, tuberculosis, and other fungal infections.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The disease must be distinguished from other similar diseases like chromoblastomycosis, cutaneous leishmaniasis, cutaneous tuberculosis, blastomycosis, paracoccidioidomycosis, nocardiosis, and atypical mycobacteriosis."
+        }
+      ],
+      "name": "Other fungal and bacterial infections"
+    },
+    {
+      "text": "It can also be confused with non-infectious skin conditions like pyoderma gangrenosum.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Pyoderma gangrenosum also shows similar ulcerating lesions."
+        }
+      ],
+      "name": "Pyoderma gangrenosum"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Itraconazole is the first-line treatment for most cases of cutaneous and lymphocutaneous sporotrichosis. It is an oral antifungal.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Itraconazole is the drug of choice due to its effectiveness, safety, and posologic convenience for lymphocutaneous and cutaneous sporotrichosis."
+        },
+        {
+          "src": "S7",
+          "quote": "According to present guidelines from the Infectious Diseases Society of America, it is given as an oral dose of 200–400 mg for 3 to 6 months and 1 year for disseminated and osteoarticular forms."
+        }
+      ],
+      "name": "Itraconazole",
+      "use": "Cutaneous and lymphocutaneous sporotrichosis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Potassium iodide is a low-cost treatment for skin infections. It is not effective for infections that have spread beyond the skin.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Oral saturated solution of potassium iodide (SSKI) continues to be the first-line, low-cost treatment for cutaneous sporotrichosis, particularly when itraconazole is prohibitively expensive, though it is not useful in extracutaneous sporotrichosis."
+        }
+      ],
+      "name": "Potassium iodide",
+      "use": "Cutaneous sporotrichosis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Amphotericin B is an intravenous antifungal used for severe, life-threatening sporotrichosis. It is replaced with itraconazole once the patient improves.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "In severe life-threatening cases, amphotericin B (deoxycholate or, preferably, liposomal, because such formulation has fewer adverse effects) is recommended until clinical improvement has been achieved, when it should be replaced with itraconazole."
+        },
+        {
+          "src": "S37",
+          "quote": "FUNGIZONE Intravenous (Amphotericin B for Injection, USP) should be administered primarily to patients with progressive, potentially life-threatening fungal infections."
+        },
+        {
+          "src": "S37",
+          "quote": "FUNGIZONE Intravenous is specifically intended to treat potentially life-threatening fungal infections: aspergillosis, cryptococcosis (torulosis), North American blastomycosis, systemic candidiasis, coccidioido-mycosis, histoplasmosis, zygomycosis including mucormycosis due to susceptible species of the genera Absidia, Mucor, and Rhizopus, and infections due to related susceptible species of Conidiobolus and Basidiobolus , and sporotrichosis."
+        }
+      ],
+      "name": "Amphotericin B",
+      "use": "Severe, life-threatening sporotrichosis",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Terbinafine is an antifungal that can be used if itraconazole is not tolerated or is ineffective. It is particularly useful for cutaneous forms.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Terbinafine is another option for treating itraconazole-resistant cutaneous or lymphocutaneous sporotrichosis or when there is intolerance to itraconazole."
+        },
+        {
+          "src": "S23",
+          "quote": "Both doses of terbinafine were well-tolerated and effective for the treatment of sporotrichosis."
+        },
+        {
+          "src": "S24",
+          "quote": "Terbinafine administered at a daily dose of 250 mg is an effective and well-tolerated option for the treatment of cutaneous sporotrichosis."
+        }
+      ],
+      "name": "Terbinafine",
+      "use": "Cutaneous or lymphocutaneous sporotrichosis when itraconazole is not suitable",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Fluconazole is a second-line option for people who cannot take itraconazole. It is less effective than itraconazole for this condition.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Fluconazole is only modestly effective for treatment of sporotrichosis and should be considered second-line therapy for the occasional patient who is unable to take itraconazole."
+        }
+      ],
+      "name": "Fluconazole",
+      "use": "Second-line treatment for sporotrichosis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Griseofulvin is an antifungal medication that is not effective against Sporothrix and is not used to treat sporotrichosis.",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "Griseofulvin tablets, USP are not effective in the following: Bacterial infections Candidiasis (Moniliasis) Histoplasmosis Actinomycosis Sporotrichosis Chromoblastomycosis Coccidioidomycosis North American Blastomycosis Cryptococcosis (Torulosis) Tinea versicolor Nocardiosis"
+        }
+      ],
+      "name": "Griseofulvin",
+      "use": "Not used for sporotrichosis",
+      "watch": "Not effective against Sporothrix.",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "Sporotrichosis is not a genetic condition. It is not inherited and is not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with sporotrichosis can usually return to their normal activities once treatment has started and the infection is under control.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most forms of sporotrichosis are not life-threatening; thus, therapy is aimed at decreasing morbidity, improving quality of life, and allowing the patient to return to occupational and familial pursuits."
+        }
+      ],
+      "title": "Daily life and work"
+    },
+    {
+      "text": "Treatment may be delayed in pregnant patients because there is little risk of the infection worsening or spreading to the fetus.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It is recommended to postpone the treatment in pregnant patients because there is little risk of sporotrichosis intensifying or spreading to the fetus."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the best first-line treatment for cutaneous sporotrichosis?",
+      "a": {
+        "text": "Some guidelines recommend itraconazole as the treatment of choice for cutaneous and lymphocutaneous sporotrichosis.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "The treatment of choice for fixed cutaneous or lymphocutaneous sporotrichosis is itraconazole for 36 months."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources, particularly from areas where itraconazole is expensive, state that potassium iodide remains the first-line, low-cost treatment for cutaneous forms.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "Oral saturated solution of potassium iodide (SSKI) continues to be the first-line, low-cost treatment for cutaneous sporotrichosis, particularly when itraconazole is prohibitively expensive, though it is not useful in extracutaneous sporotrichosis."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of sporotrichosis do I have?",
+        "How will you confirm the diagnosis?",
+        "What are the risks of the recommended treatment?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How long will I need to take the medication?",
+        "What side effects should I watch out for?",
+        "Do I need any blood tests to monitor my liver or kidneys?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "How will we know if the infection is gone?",
+        "What should I do if the sores come back?",
+        "How can I prevent getting it again?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not know how common sporotrichosis is worldwide. This is because many countries do not require doctors to report cases.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The actual prevalence of sporotrichosis is unknown because it is not a reportable disease"
+        }
+      ]
+    },
+    {
+      "text": "It is not fully understood why some people who are exposed to the fungus get sick while others do not.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "a yet unknown number of the exposed individuals do not develop disease, suggesting the full list of predisposing factors is completely unknown."
+        }
+      ]
+    }
+  ]
+}

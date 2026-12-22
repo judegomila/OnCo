@@ -1,0 +1,731 @@
+{
+  "orpha": "3006",
+  "slug": "pyridoxine-dependent-developmental-and-epileptic-encephalopathy",
+  "name": "Pyridoxine-dependent-developmental and epileptic encephalopathy",
+  "synonyms": [
+    "Antiquitin deficiency",
+    "PD-DEE",
+    "Vitamin B6-dependent seizures"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3006",
+      "url": "https://www.orpha.net/en/disease/detail/3006",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Stockler 2011: Pyridoxine dependent epilepsy and antiquitin deficiency: clinical and molecular characteristics and recommendations for diagnosis, treatment and follow-up",
+      "url": "https://doi.org/10.1016/j.ymgme.2011.05.014",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Kaminiów 2021: Pyridoxine-Dependent Epilepsy and Antiquitin Deficiency Resulting in Neonatal-Onset Refractory Seizures",
+      "url": "https://doi.org/10.3390/brainsci12010065",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Footitt 2025: Use of lysine reduction therapies in patients with pyridoxine dependent epilepsy due to Antiquitin deficiency - A cohort study",
+      "url": "https://doi.org/10.1016/j.ymgme.2025.109170",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "This is a rare inherited disorder of the brain and nerves that causes seizures from before birth or early infancy. It is caused by a gene change that stops the body from breaking down an amino acid, which then harms the brain. Seizures usually respond to vitamin B6, but many people still have learning difficulties.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Pyridoxine-dependent-developmental and epileptic encephalopathy. ORPHA:3006. Also called: Antiquitin deficiency; PD-DEE; Vitamin B6-dependent seizures."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S2",
+        "quote": "Antiquitin (ATQ) deficiency is the main cause of pyridoxine dependent epilepsy characterized by early onset epileptic encephalopathy responsive to large dosages of pyridoxine. Despite seizure control most patients have intellectual disability."
+      },
+      {
+        "src": "S2",
+        "quote": "ATQ functions as an aldehyde dehydrogenase (ALDH7A1) in the lysine degradation pathway."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pyridoxine-dependent-developmental and epileptic encephalopathy is an autosomal recessive condition caused by changes in the ALDH7A1 or PLPBP genes. The ALDH7A1 gene makes an enzyme called antiquitin that helps break down the amino acid lysine. When this enzyme does not work, harmful chemicals build up in the blood, urine, and spinal fluid. These chemicals use up the active form of vitamin B6 in the brain, which leads to seizures and brain damage.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ALDH7A1, PLPBP."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "ATQ functions as an aldehyde dehydrogenase (ALDH7A1) in the lysine degradation pathway. Its deficiency results in accumulation of α-aminoadipic semialdehyde (AASA), piperideine-6-carboxylate (P6C) and pipecolic acid, which serve as diagnostic markers in urine, plasma, and CSF."
+        },
+        {
+          "src": "S3",
+          "quote": "The accumulated Δ1-P6C is postulated to bind the active vitamer of pyridoxine (pyridoxal 5′-phosphate) through a Knoevenagel condensation (forming P6C–PLP chemical complex), and pharmacologic doses of pyridoxine are used to overcome the secondary pyridoxal 5′-phosphate deficiency."
+        }
+      ]
+    },
+    {
+      "text": "The condition is rare. In Europe, the United Kingdom, and the Netherlands, it affects between 1 and 9 babies per 1,000,000 at birth. In Germany, the figure is between 1 and 9 per 100,000. Most babies are born with seizures, and many have breathing problems. Some mothers notice unusual movements of the baby in the womb.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 1 000 000. Prevalence at birth, United Kingdom: 1-9 / 1 000 000. Prevalence at birth, Netherlands: 1-9 / 1 000 000. Prevalence at birth, Germany: 1-9 / 100 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Obligate (100%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Neonatal respiratory distress: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Prenatal movement abnormality: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "There are two main forms: classical and atypical. The classical form starts in the first weeks or months of life with seizures that do not respond to usual anti-seizure medicines. The atypical form starts later, sometimes after two months of age or even in adolescence. In the atypical form, seizures may not respond to vitamin B6 at first, but can be controlled if treatment is continued for several months.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Classical PDE has its onset in the first weeks to months of life, usually manifesting with neonatal seizures, which do not respond to standard antiepileptic therapy."
+        },
+        {
+          "src": "S3",
+          "quote": "Atypical PDE is distinctively harder to diagnose; the seizures usually have later onset and begin after 2 months of age. The onset might be, however, delayed, in one case until adolescence, with the diagnosis, made first in early adulthood. They also initially do not respond to pyridoxine but can be controlled by it a few months later."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be difficult because the condition is rare and seizures may not occur until childhood or even late adolescence. A test with vitamin B6 given through a vein while watching the brain's electrical activity can show if the seizures stop. Blood, urine, and spinal fluid tests can find the harmful chemicals that build up. A gene test is the most reliable way to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis may pose a challenge mainly due to the rarity of the disorder and the fact that seizures may not occur until childhood or even late adolescence."
+        },
+        {
+          "src": "S3",
+          "quote": "The diagnostic and therapeutic procedure, in this case, is administering 100 mg of pyridoxine intravenously while monitoring the EEG, oxygen saturation, and vital signs."
+        },
+        {
+          "src": "S3",
+          "quote": "Their concentration can be determined in serum, urine, and CSF."
+        },
+        {
+          "src": "S3",
+          "quote": "Molecular genetic testing is the only reliable method for carrier screening of family members, prenatal diagnosis, and, importantly, confirming the clinical diagnosis of PDE."
+        }
+      ]
+    },
+    {
+      "text": "Treatment with vitamin B6 is the main way to control seizures. It must be given for life. Some babies may need a diet with less lysine, an amino acid, to help the brain develop better. A small study of 17 patients showed that a lysine-restricted diet can lower the harmful chemicals in the blood and urine, but it did not improve seizure control beyond what vitamin B6 alone does. Early treatment, even before birth, may help the brain develop better.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Effective treatment requires lifelong pharmacologic supplements of pyridoxine, and dietary lysine restriction and arginine enrichment should improve prognosis and avoid developmental delay and intellectual disability."
+        },
+        {
+          "src": "S4",
+          "quote": "We present the management and outcomes for a cohort of 17 PDE-ALDH7A1 patients from our centre."
+        },
+        {
+          "src": "S4",
+          "quote": "In this study we show that LRD leads to a reduction in plasma lysine levels and urine α-AASA concentrations and a correlation between these is seen in individual patients, supporting the treatment hypothesis."
+        },
+        {
+          "src": "S4",
+          "quote": "Lysine reduction therapies did not offer any additional benefit on seizure control over pyridoxine monotherapy but in keeping with previous studies, this study supports early initiation of LRD in patients under 6 months with cognitive function scores maintained in some, although longer term follow up is required and ongoing."
+        },
+        {
+          "src": "S2",
+          "quote": "Prenatal treatment with maternal pyridoxine supplementation possibly improves outcome."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 1 000 000. Prevalence at birth, United Kingdom: 1-9 / 1 000 000. Prevalence at birth, Netherlands: 1-9 / 1 000 000. Prevalence at birth, Germany: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000 in Europe, UK, and Netherlands; 1-9 per 100,000 in Germany"
+    },
+    {
+      "text": "Seizures are a defining feature",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Obligate (100%)."
+        }
+      ],
+      "value": "100%"
+    },
+    {
+      "text": "Most people have learning difficulties",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although epilepsy can be avoided in most patients following the aforementioned therapy, 75% of them display significant intellectual disability and developmental delay."
+        }
+      ],
+      "value": "75%"
+    },
+    {
+      "text": "It is inherited in a specific way",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A baby who has a seizure that does not stop, or who has trouble breathing, needs emergency help. This is because the condition can cause long-lasting seizures that are hard to control, and the first dose of vitamin B6 can sometimes cause breathing to stop.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "If untreated, PDE soon leads to recurrent status epilepticus and prolonged seizures, often with abnormal facial and eye movements."
+        },
+        {
+          "src": "S2",
+          "quote": "First administration may result in respiratory arrest in responders, and thus treatment should be performed with support of respiratory management."
+        }
+      ],
+      "sign": "A seizure that will not stop, or a baby who stops breathing"
+    }
+  ],
+  "how": [
+    {
+      "text": "A change in the ALDH7A1 gene means the body cannot make a working enzyme called antiquitin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It manifests as a result of mutations in the antiquitin gene ( ALDH7A1 ), which is a member of the aldehyde dehydrogenase (ALDH) gene family."
+        },
+        {
+          "src": "S3",
+          "quote": "Pyridoxine-dependent epilepsy (PDE) is an autosomal recessive neurometabolic disorder due to a deficiency of α-aminoadipic semialdehyde dehydrogenase (mutation in ALDH7A1 gene), more commonly known as antiquitin (ATQ)."
+        }
+      ]
+    },
+    {
+      "text": "Without this enzyme, the body cannot break down the amino acid lysine properly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "ATQ functions as an aldehyde dehydrogenase (ALDH7A1) in the lysine degradation pathway."
+        }
+      ]
+    },
+    {
+      "text": "Harmful chemicals build up in the blood, urine, and spinal fluid.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Its deficiency results in accumulation of α-aminoadipic semialdehyde (AASA), piperideine-6-carboxylate (P6C) and pipecolic acid, which serve as diagnostic markers in urine, plasma, and CSF."
+        },
+        {
+          "src": "S3",
+          "quote": "The accumulated Δ1-P6C is postulated to bind the active vitamer of pyridoxine (pyridoxal 5′-phosphate) through a Knoevenagel condensation (forming P6C–PLP chemical complex), and pharmacologic doses of pyridoxine are used to overcome the secondary pyridoxal 5′-phosphate deficiency."
+        }
+      ]
+    },
+    {
+      "text": "These chemicals use up the active form of vitamin B6 in the brain, which is needed to make calming brain signals.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The accumulated Δ1-P6C is postulated to bind the active vitamer of pyridoxine (pyridoxal 5′-phosphate) through a Knoevenagel condensation (forming P6C–PLP chemical complex), and pharmacologic doses of pyridoxine are used to overcome the secondary pyridoxal 5′-phosphate deficiency."
+        },
+        {
+          "src": "S3",
+          "quote": "PLP acts as a coenzyme in all transamination reactions and in certain decarboxylation, deamination, and racemization reactions of amino acids. Among others, it participates in metabolic pathways of transamination and decarboxylation of neurotransmitters (γ-aminobutyric acid (GABA), dopamine, serotonin), which is of great importance in the pathophysiology of seizures."
+        },
+        {
+          "src": "S3",
+          "quote": "Studies showed a significant reduction in PLP in cerebrospinal fluid (CSF) in patients with vitamin B6-related seizures, while plasma PLP levels were not different from normal controls and from patients with non-vitamin B6 related seizures. Thus depletion of PLP seems to be mainly occurring in the brain, and CSF to plasma PLP ratio might be an adjuvant marker for diagnosis and treatment monitoring."
+        }
+      ]
+    },
+    {
+      "text": "The brain becomes over-excited, which may cause seizures and brain dysfunction.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Increased levels of glutamate and decreased levels of GABA due to deficient activity of PLP-dependent glutamate decarboxylase may result in a subsequent imbalance between excitatory (glutamate) and inhibitory (GABA) neurotransmitters, which could in part account for the encephalopathy and seizure characteristics of PDE."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Some babies have unusual movements in the womb, and mothers may notice this from the second trimester.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Some mothers also observe unusual fetal movements, starting from the second trimester of pregnancy."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Babies can have seizures in the first weeks of life. They may also have trouble breathing.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Obligate (100%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Neonatal respiratory distress: Frequent (79-30%)."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn"
+    },
+    {
+      "text": "If not treated, seizures can become long-lasting and hard to control.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "If untreated, PDE soon leads to recurrent status epilepticus and prolonged seizures, often with abnormal facial and eye movements."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "People may have learning difficulties and speech problems. Some may have seizures that come back during fevers or illnesses.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients may have intellectual disabilities, especially affecting expressive language."
+        },
+        {
+          "src": "S3",
+          "quote": "Some patients with PDE can experience breakthrough seizures during febrile illnesses."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood and beyond"
+    }
+  ],
+  "body": [
+    {
+      "text": "Seizures, slow development, learning difficulties, and changes in the brain's structure such as a thin or missing part of the brain that connects the two halves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypoplasia of the corpus callosum: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients may have intellectual disabilities, especially affecting expressive language."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Obligate (100%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Neurodevelopmental delay: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Babies may have trouble breathing when they are born.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Neonatal respiratory distress: Frequent (79-30%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Some people have unusual eye movements.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of eye movement: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "High doses of vitamin B6 can damage the peripheral nerves, causing a reversible sensory nerve problem.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pyridoxine in excessive doses can damage the peripheral nervous system, which leads to reversible sensory neuropathy."
+        }
+      ],
+      "part": "Nerves",
+      "name": "Nerves"
+    }
+  ],
+  "checks": [
+    {
+      "text": "People on high doses of vitamin B6 should have their nerves checked for damage.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Therefore all patients treated with supplementation of this vitamin should have clinical screening for neuropathy. It includes electrodiagnostic testing, which should be conducted based on clinical suspect of neuropathy or every 1–2 years for patients on a high dose of pyridoxine (>500 mg/day)."
+        }
+      ],
+      "organ": "Nerves",
+      "test": "Nerve function test",
+      "who": "People on high doses of vitamin B6",
+      "start": "",
+      "repeat": "Every 1-2 years"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors may suspect the condition in babies with seizures that do not respond to usual medicines, especially if there is no obvious brain injury. A test with vitamin B6 given through a vein while watching the brain's electrical activity can show if the seizures stop.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "PDE is suspected in individuals with persistent seizures that cannot be controlled with antiepileptic drugs and who have no confirmed specific disorder that could be responsible for the seizures."
+        },
+        {
+          "src": "S3",
+          "quote": "The diagnostic and therapeutic procedure, in this case, is administering 100 mg of pyridoxine intravenously while monitoring the EEG, oxygen saturation, and vital signs."
+        }
+      ]
+    },
+    {
+      "text": "Blood and spinal fluid tests can find the abnormalities that build up. These tests should be done before starting vitamin B6, because the levels can go back to normal after treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Importantly, most of these abnormalities compensate during vitamin B6 administration, so do not delay in securing material for laboratory testing (e.g., serum or cerebrospinal fluid)."
+        }
+      ]
+    },
+    {
+      "text": "A gene test is the most reliable way to confirm the diagnosis. It can also be used to check family members and for testing before a baby is born.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Molecular genetic testing is the only reliable method for carrier screening of family members, prenatal diagnosis, and, importantly, confirming the clinical diagnosis of PDE."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed if seizures start later in life. Some people do not have a known gene change, so the cause is unknown.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis may pose a challenge mainly due to the rarity of the disorder and the fact that seizures may not occur until childhood or even late adolescence."
+        },
+        {
+          "src": "S3",
+          "quote": "It is also worth noting that some individuals with pyridoxine-dependent epilepsy do not have identified mutations in the ALDH7A1 gene. In these cases, the cause of the condition is unknown."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be confused with other rare disorders, such as a problem with the PNPO gene or a bone disorder called hypophosphatasia.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The differential diagnosis of PDE- ALDH7A1 includes: - PLP-responsive epileptic encephalopathy due to PNPO deficiency; - Neonatal/infantile hypophosphatasia (TNSALP deficiency); - Familial hyperphosphatasia (PIGV deficiency), although only a few patients have been reported presenting a response to pyridoxine or PLP as well as nutritional vitamin B6 deficiency and yet unidentified conditions."
+        }
+      ],
+      "name": "Other vitamin B6-responsive seizure disorders"
+    },
+    {
+      "text": "A gene test is the most reliable way to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Molecular genetic testing is the only reliable method for carrier screening of family members, prenatal diagnosis, and, importantly, confirming the clinical diagnosis of PDE."
+        }
+      ],
+      "name": "How to tell them apart"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Vitamin B6 (pyridoxine) is the main treatment. It is given for life to control seizures. It can be given through a vein in an emergency, or by mouth every day.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Effective treatment requires lifelong pharmacologic supplements of pyridoxine, and dietary lysine restriction and arginine enrichment should improve prognosis and avoid developmental delay and intellectual disability."
+        },
+        {
+          "src": "S2",
+          "quote": "To interrupt seizures a dose of 100 mg of pyridoxine-HCl is given intravenously, or orally/enterally with 30 mg/kg/day."
+        },
+        {
+          "src": "S2",
+          "quote": "First administration may result in respiratory arrest in responders, and thus treatment should be performed with support of respiratory management."
+        },
+        {
+          "src": "S3",
+          "quote": "Pyridoxine in excessive doses can damage the peripheral nervous system, which leads to reversible sensory neuropathy."
+        }
+      ],
+      "name": "Pyridoxine (vitamin B6)",
+      "use": "To control seizures",
+      "watch": "The first dose given through a vein can sometimes cause breathing to stop, so it must be given in a hospital with breathing support ready. High doses over a long time can damage the nerves.",
+      "standing": "In use"
+    },
+    {
+      "text": "A diet with less lysine, an amino acid, can be added to vitamin B6. A small study of 17 patients showed it can lower the harmful chemicals in the blood and urine, but it did not improve seizure control beyond what vitamin B6 alone does.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We present the management and outcomes for a cohort of 17 PDE-ALDH7A1 patients from our centre."
+        },
+        {
+          "src": "S4",
+          "quote": "In this study we show that LRD leads to a reduction in plasma lysine levels and urine α-AASA concentrations and a correlation between these is seen in individual patients, supporting the treatment hypothesis."
+        },
+        {
+          "src": "S4",
+          "quote": "Lysine reduction therapies did not offer any additional benefit on seizure control over pyridoxine monotherapy but in keeping with previous studies, this study supports early initiation of LRD in patients under 6 months with cognitive function scores maintained in some, although longer term follow up is required and ongoing."
+        }
+      ],
+      "name": "Lysine-restricted diet",
+      "use": "To lower harmful chemicals in the body and possibly help brain development",
+      "watch": "It is only an add-on to vitamin B6. It is easier to start in babies under 6 months.",
+      "standing": "In use"
+    },
+    {
+      "text": "Arginine, another amino acid, can be given to help improve the patient's state and motoric and verbal functions. It is used with or without a lysine-restricted diet.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Research has shown that supplementation of arginine and pyridoxine, even without a lysine-restricted diet, has led to the general improvement of patients’ state, as well as motoric and verbal functions."
+        }
+      ],
+      "name": "Arginine",
+      "use": "To help improve the patient's state and motoric and verbal functions",
+      "watch": "It is used as an add-on to vitamin B6.",
+      "standing": "In use"
+    },
+    {
+      "text": "Vitamin B6 can be given to the mother during pregnancy if the baby is known to have the condition. This may help prevent seizures before birth and improve the baby's development.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prenatal treatment with maternal pyridoxine supplementation possibly improves outcome."
+        },
+        {
+          "src": "S3",
+          "quote": "Prenatal supplementation of pyridoxine in the fetus at risk (when diagnostic was not pursued during pregnancy) or confirmed with PDE was shown to be effective in preventing seizures, and in some cases (missense mutation in gene E399Q), it resulted in suitable further development of patients."
+        }
+      ],
+      "name": "Prenatal vitamin B6",
+      "use": "To prevent seizures before birth and improve development",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If vitamin B6 does not work, another form of vitamin B6 called pyridoxal phosphate can be tried. This is often used if the problem is with a different gene called PNPO.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "If pyridoxine has failed to interrupt the initial acute status epilepticus in a patient suspected with pyridoxine responsive seizure, pyridoxal phosphate should be administered."
+        },
+        {
+          "src": "S3",
+          "quote": "Lack of response for pyridoxine is usually associated with PNPO (pyridoxal phosphate-responsive pyridoxine phosphate oxidase) deficiency, although the idiopathic reaction can also occur."
+        },
+        {
+          "src": "S3",
+          "quote": "It should be noted that a high dose of PLP may cause liver dysfunction and convulsions."
+        }
+      ],
+      "name": "Pyridoxal phosphate",
+      "use": "To control seizures if vitamin B6 does not work",
+      "watch": "High doses can cause liver problems and seizures.",
+      "standing": "In use"
+    },
+    {
+      "text": "Folic acid, a form of vitamin B, can be added if seizures are not fully controlled by vitamin B6. The reason it works is not known.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In the presence of incomplete pyridoxine responsiveness or breakthrough seizures, folic acid should be administered. The underlying mechanism of this therapy is unknown."
+        }
+      ],
+      "name": "Folic acid",
+      "use": "To help control seizures if vitamin B6 is not enough",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way. This means a child needs to inherit two changed copies of the gene, one from each parent, to have the condition. Parents who carry one changed copy do not have the condition themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "A gene test can be used to check if family members carry a changed copy of the gene. This can also be used for testing before a baby is born if a family already has a child with the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Molecular genetic testing is the only reliable method for carrier screening of family members, prenatal diagnosis, and, importantly, confirming the clinical diagnosis of PDE."
+        }
+      ],
+      "q": "Can family members be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People may have learning difficulties and speech problems, especially with finding words to say.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients may have intellectual disabilities, especially affecting expressive language."
+        }
+      ],
+      "title": "Learning and speech"
+    },
+    {
+      "text": "Some people may have seizures that come back during fevers or illnesses. The dose of vitamin B6 may need to be adjusted during these times.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Some patients with PDE can experience breakthrough seizures during febrile illnesses. During the first three days of such illness, the dose can be doubled."
+        }
+      ],
+      "title": "Illness and seizures"
+    },
+    {
+      "text": "If a baby is known to have the condition before birth, the mother may need to take vitamin B6 to protect the baby.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Prenatal supplementation of pyridoxine in the fetus at risk (when diagnostic was not pursued during pregnancy) or confirmed with PDE was shown to be effective in preventing seizures, and in some cases (missense mutation in gene E399Q), it resulted in suitable further development of patients."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does a lysine-restricted diet help?",
+      "a": {
+        "text": "One source says a lysine-restricted diet and arginine enrichment can help improve prognosis and avoid developmental delay and intellectual disability, and should be used with vitamin B6.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Effective treatment requires lifelong pharmacologic supplements of pyridoxine, and dietary lysine restriction and arginine enrichment should improve prognosis and avoid developmental delay and intellectual disability."
+          }
+        ]
+      },
+      "b": {
+        "text": "A small study of 17 patients found that a lysine-restricted diet did not improve seizure control beyond what vitamin B6 alone does.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "We present the management and outcomes for a cohort of 17 PDE-ALDH7A1 patients from our centre."
+          },
+          {
+            "src": "S4",
+            "quote": "Lysine reduction therapies did not offer any additional benefit on seizure control over pyridoxine monotherapy but in keeping with previous studies, this study supports early initiation of LRD in patients under 6 months with cognitive function scores maintained in some, although longer term follow up is required and ongoing."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "How will we know if the vitamin B6 is working?",
+        "What should we watch for after the first dose of vitamin B6?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "How much vitamin B6 does my child need, and how will we know if the dose is right?",
+        "Should we try a lysine-restricted diet, and when is the best time to start?",
+        "What are the signs of nerve damage from high doses of vitamin B6?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What kind of learning and speech support will my child need?",
+        "How will we manage seizures if my child gets a fever or illness?",
+        "Can we have genetic counselling for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known why some people do not have a known gene change, even though they have the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is also worth noting that some individuals with pyridoxine-dependent epilepsy do not have identified mutations in the ALDH7A1 gene. In these cases, the cause of the condition is unknown."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known if a lysine-restricted diet will improve long-term brain development. A small study found it helped maintain cognitive function scores in some, but more follow-up is needed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Lysine reduction therapies did not offer any additional benefit on seizure control over pyridoxine monotherapy but in keeping with previous studies, this study supports early initiation of LRD in patients under 6 months with cognitive function scores maintained in some, although longer term follow up is required and ongoing."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known why folic acid helps some people control their seizures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In the presence of incomplete pyridoxine responsiveness or breakthrough seizures, folic acid should be administered. The underlying mechanism of this therapy is unknown."
+        }
+      ]
+    }
+  ]
+}

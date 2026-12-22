@@ -1,0 +1,575 @@
+{
+  "orpha": "552",
+  "slug": "mody",
+  "name": "MODY",
+  "synonyms": [
+    "Maturity-onset diabetes of the young"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:552",
+      "url": "https://www.orpha.net/en/disease/detail/552",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ellard 2008: Best practice guidelines for the molecular genetic diagnosis of maturity-onset diabetes of the young",
+      "url": "https://doi.org/10.1007/s00125-008-0942-y",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Kavvoura 2012: Maturity onset diabetes of the young: clinical characteristics, diagnosis and management",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23539835/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Bacon 2015: The clinical management of hyperglycemia in pregnancy complicated by maturity-onset diabetes of the young",
+      "url": "https://doi.org/10.1016/j.ajog.2015.04.037",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Timsit 2005: Diagnosis and management of maturity-onset diabetes of the young",
+      "url": "https://doi.org/10.2165/00024677-200504010-00002",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Oliveira 2020: Maturity-onset diabetes of the young: From a molecular basis perspective toward the clinical phenotype and proper management",
+      "url": "https://doi.org/10.1016/j.endinu.2019.07.012",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Monsonego 2019: Management and Outcomes of Maturity-Onset Diabetes of the Young in Pregnancy",
+      "url": "https://doi.org/10.1016/j.jcjd.2019.07.004",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Urakami 2019: Maturity-onset diabetes of the young (MODY): current perspectives on diagnosis and treatment",
+      "url": "https://doi.org/10.2147/dmso.s179793",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Nkonge 2020: The epidemiology, molecular pathogenesis, diagnosis, and treatment of maturity-onset diabetes of the young (MODY)",
+      "url": "https://doi.org/10.1186/s40842-020-00112-5",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Firdous 2018: Genetic Testing of Maturity-Onset Diabetes of the Young Current Status and Future Perspectives",
+      "url": "https://doi.org/10.3389/fendo.2018.00253",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Peixoto-Barbosa 2020: Update on clinical screening of maturity-onset diabetes of the young (MODY)",
+      "url": "https://doi.org/10.1186/s13098-020-00557-9",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Aarthy 2021: Clinical features, complications and treatment of rarer forms of maturity-onset diabetes of the young (MODY) - A review",
+      "url": "https://doi.org/10.1016/j.jdiacomp.2020.107640",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Tosur 2022: Precision diabetes: Lessons learned from maturity-onset diabetes of the young (MODY)",
+      "url": "https://doi.org/10.1111/jdi.13860",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Horikawa 2018: Maturity-onset diabetes of the young as a model for elucidating the multifactorial origin of type 2 diabetes mellitus",
+      "url": "https://doi.org/10.1111/jdi.12812",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Amed 2016: Maturity-Onset Diabetes of the Young (MODY): Making the Right Diagnosis to Optimize Treatment",
+      "url": "https://doi.org/10.1016/j.jcjd.2016.03.002",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Besser 2011: Urinary C-peptide creatinine ratio is a practical outpatient tool for identifying hepatocyte nuclear factor 1-{alpha}/hepatocyte nuclear factor 4-{alpha} maturity-onset diabetes of the young from long-duration type 1 diabetes",
+      "url": "https://doi.org/10.2337/dc10-1293",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "MODY is a group of rare, inherited forms of diabetes caused by a change in one gene. It affects the cells in the pancreas that make insulin, so blood sugar is higher than usual, often from a young age.",
+    "evidence": [
+      {
+        "src": "S7",
+        "quote": "Maturity-onset diabetes of the young (MODY) comprises a heterogeneous group of monogenic disorders characterized by primary defect in pancreatic β-cell function, early onset and autosomal dominant inheritance, accounting for about 1-5% of all diabetes diagnoses."
+      },
+      {
+        "src": "S10",
+        "quote": "Clinical features of MODY include young-onset hyperglycemia, evidence of residual pancreatic function, and lack of beta cell autoimmunity or insulin resistance."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "MODY is often misdiagnosed as type 1 or type 2 diabetes. This is a significant problem because the treatment for MODY can be very different. For example, people with GCK-MODY usually do not need medication, while people with HNF1A-MODY are very sensitive to sulfonylureas, a type of oral diabetes medicine. Getting the right diagnosis is important for choosing the best treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Maturity Onset Diabetes of the Young (MODY), represents a rare cause of diabetes (1% of all cases), commonly misdiagnosed as Type 1 Diabetes (T1D) or Type 2 Diabetes (T2D)."
+        },
+        {
+          "src": "S2",
+          "quote": "A molecular genetic diagnosis often changes management, since patients with GCK mutations rarely require pharmacological treatment and HNF1A/4A mutation carriers are sensitive to sulfonylureas."
+        },
+        {
+          "src": "S16",
+          "quote": "MODY is commonly misdiagnosed as type 1 or type 2 diabetes and, as a result, patients are often inappropriately managed with insulin when they can be more effectively managed with oral sulfonylureas."
+        }
+      ]
+    },
+    {
+      "text": "The symptoms and course of the disease depend on which gene is changed. GCK-MODY causes a mild, stable rise in blood sugar from birth. HNF1A-MODY and HNF4A-MODY cause a more progressive form of diabetes that usually appears in adolescence or young adulthood. HNF1B-MODY is different, as it is often associated with problems with the kidneys and other organs besides the pancreas.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The most common causes are mutations in Glucokinase ( GCK ), presenting as mild non-progressive hyperglycemia since birth; hepatocyte nuclear factor-1 homeobox A ( HNF1A ) and hepatocyte nuclear factor-4 homeobox A ( HNF4A ), presenting as familial symptomatic diabetes whereby hyperglycemia usually becomes evident during adolescence or early adulthood and deteriorates throughout life; and hepatocyte nuclear factor-1 homeobox B ( HNF1B ), presenting mainly as renal alterations and diabetes."
+        },
+        {
+          "src": "S6",
+          "quote": "In patients with MODY5, due to mutations in hepatocyte nuclear factor-1beta, diabetes is associated with pancreatic atrophy, renal morphologic and functional abnormalities, and genital tract and liver test abnormalities."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed with a genetic test that looks for changes in the MODY genes. Before testing, doctors look for clues in the person's history and blood tests. These include a strong family history of diabetes, a lack of antibodies seen in type 1 diabetes, and evidence that the pancreas is still making some insulin. Newer tools, like measuring a protein called C-peptide in the urine, may help identify people who are likely to have MODY.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Candidates for genetic testing include nonobese subjects with hyperglycemia, no evidence of β-cell autoimmunity, sustained β-cell function, and a strong family history of similar-type diabetes among first-degree relatives."
+        },
+        {
+          "src": "S12",
+          "quote": "Overall, presence of pancreatic residual function and absence of islet autoimmunity seem the most promising clinical instruments to select patients for further investigation."
+        },
+        {
+          "src": "S19",
+          "quote": "UCPCR is a noninvasive outpatient tool that can be used to discriminate HNF1A and HNF4A MODY from long-duration type 1 diabetes."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The estimated prevalence of MODY from European cohorts is 1 per 10,000 in adults and 1 per 23,000 in children."
+        }
+      ],
+      "value": "1 in 10,000 adults"
+    },
+    {
+      "text": "Most common cause",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mutations in the GCK and HNF1A genes are the most frequent cause of MODY in all populations studied. They account for approximately 70% of cases (see Table )."
+        }
+      ],
+      "value": "GCK and HNF1A genes"
+    },
+    {
+      "text": "How it is passed on",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "First-degree relatives will be at 50% risk of inheriting the mutation and asymptomatic individuals may be offered predictive genetic testing (after appropriate genetic counselling) in order to provide reassurance (for those shown not to carry the mutation) or regular blood glucose monitoring with early diagnosis and appropriate treatment (for mutation carriers)."
+        }
+      ],
+      "value": "50% chance"
+    },
+    {
+      "text": "Common misdiagnosis",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Despite its high clinical impact, 50-90% of MODY cases are estimated to be misdiagnosed as type 1 or type 2 diabetes."
+        }
+      ],
+      "value": "50-90%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in one of the MODY genes is passed from a parent to a child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        }
+      ]
+    },
+    {
+      "text": "Because the beta cells do not work properly, they do not release enough insulin in response to food.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Genetic defects in the pancreatic β-cells result in the decrease of insulin production required for glucose utilization thereby lead to early-onset diabetes (often <25 years)."
+        }
+      ]
+    },
+    {
+      "text": "This leads to higher-than-normal blood sugar levels, which can cause symptoms like thirst and needing to urinate often.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Diabetes mellitus manifests usually at the age of 6–25 years with mild osmotic symptoms (polyuria, polydipsia) or as asymptomatic postprandial hyperglycemia without ketosis or ketoacidosis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In infancy: Babies with a change in the HNF4A gene may be larger than average at birth and have low blood sugar that goes away in early childhood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HNF4A mutations are associated with macrosomia (approximately 56% of mutation carriers) and transient neonatal hypoglycaemia (approximately 15% of mutation carriers)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Large birth size and low blood sugar"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main effect is on the beta cells, which make less insulin. In some forms, like HNF1B-MODY, the pancreas itself may be smaller than usual (pancreatic atrophy).",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Maturity-onset diabetes of the young (MODY) comprises a heterogeneous group of monogenic disorders characterized by primary defect in pancreatic β-cell function, early onset and autosomal dominant inheritance, accounting for about 1-5% of all diabetes diagnoses."
+        },
+        {
+          "src": "S6",
+          "quote": "In patients with MODY5, due to mutations in hepatocyte nuclear factor-1beta, diabetes is associated with pancreatic atrophy, renal morphologic and functional abnormalities, and genital tract and liver test abnormalities."
+        }
+      ],
+      "part": "Pancreas",
+      "name": "Insulin production and structure"
+    },
+    {
+      "text": "In HNF1B-MODY, the kidneys can be affected in many ways, including cysts, abnormal shape, or reduced function. People with HNF1A-MODY may also pass sugar in their urine at lower blood sugar levels than usual.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "HNF1B -MODY is often described as a syndrome of renal cysts and diabetes (RCAD), several different renal and urogenital phenotypes are now known to be associated with mutations in this gene."
+        },
+        {
+          "src": "S12",
+          "quote": "Presence of urogenital tract malformations, renal failure not explainable by diabetes progression, renal cysts, renal dysplasia, or hypoplastic glomerulocystic kidney disease in association with diabetes may prompt direct investigation of HNF1B , without necessarily investigating more common types of MODY beforehand."
+        },
+        {
+          "src": "S2",
+          "quote": "A low renal threshold for glucose is a feature of HNF1A mutations and may provide a useful method of screening at-risk family members during childhood."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney structure and function"
+    },
+    {
+      "text": "People with HNF1A-MODY can develop damage to the small blood vessels in the eyes (retinopathy), similar to other types of diabetes. This is less common in GCK-MODY.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Diabetic retinopathy and nephropathy frequently occur in patients with MODY3, making frequent follow-up mandatory."
+        },
+        {
+          "src": "S12",
+          "quote": "GCK -MODY is rarely associated with diabetes-related complications."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Retinopathy"
+    }
+  ],
+  "checks": [
+    {
+      "text": "For people with HNF1A-MODY, regular checks of the eyes and kidneys are needed because they can develop damage from high blood sugar, similar to other types of diabetes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Diabetic retinopathy and nephropathy frequently occur in patients with MODY3, making frequent follow-up mandatory."
+        }
+      ],
+      "organ": "Eyes and kidneys",
+      "test": "Screening for retinopathy and nephropathy",
+      "who": "People with HNF1A-MODY",
+      "start": "After diagnosis",
+      "repeat": "Frequently"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The definitive diagnosis is made with a genetic test that looks for changes in the known MODY genes. This is usually done after a doctor suspects the condition based on the person's symptoms, family history, and blood tests.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "MODY's early diagnosis remains a challenge, since this group of inherited disorders comprises a large clinical spectrum and it usually overlaps with other types of diabetes, requiring a high index of suspicion even if the definitive statement demands a molecular genetic study."
+        },
+        {
+          "src": "S9",
+          "quote": "Candidates for genetic testing include nonobese subjects with hyperglycemia, no evidence of β-cell autoimmunity, sustained β-cell function, and a strong family history of similar-type diabetes among first-degree relatives."
+        }
+      ]
+    },
+    {
+      "text": "MODY is often missed because it can look like type 1 or type 2 diabetes. It is estimated that 50% to 90% of cases are misdiagnosed. This is why it is important to consider MODY in young people with diabetes, especially if they have a strong family history and do not have the typical features of type 1 or type 2 diabetes.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Despite its high clinical impact, 50-90% of MODY cases are estimated to be misdiagnosed as type 1 or type 2 diabetes."
+        },
+        {
+          "src": "S3",
+          "quote": "Common reasons for misdiagnosis are limitations in physicians' awareness and restrictions in performing genetic testing."
+        },
+        {
+          "src": "S9",
+          "quote": "Candidates for genetic testing include nonobese subjects with hyperglycemia, no evidence of β-cell autoimmunity, sustained β-cell function, and a strong family history of similar-type diabetes among first-degree relatives."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "MODY can be mistaken for type 1 diabetes because both can start in young people. However, people with MODY do not have the antibodies that attack the pancreas in type 1 diabetes, and their pancreas continues to make some insulin for many years.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "GAD and IA2 islet autoantibodies discriminate well between type 1 and MODY, with cross sectional studies showing they are present in 80% of patients with type 1 diabetes and in less than 1% of patients with MODY."
+        },
+        {
+          "src": "S12",
+          "quote": "In type 1 diabetes, complete insulin deficiency ensues in most patients after 5 years of evolution. In MODY, since there is no direct destruction of beta-cells, residual endocrine pancreatic function may be observed after several years of evolution, therefore, detectable serum C-peptide outside the honeymoon period may indicate a diagnosis of MODY."
+        },
+        {
+          "src": "S9",
+          "quote": "Maturity-onset diabetes of the young (MODY) is characterized by autosomal dominant inheritance, onset before 25 years of age, absence of β-cell autoimmunity, and sustained pancreatic β-cell function."
+        }
+      ],
+      "name": "Type 1 diabetes"
+    },
+    {
+      "text": "MODY can be mistaken for type 2 diabetes, especially in people who are overweight. However, people with MODY usually do not have the strong signs of insulin resistance seen in type 2 diabetes, such as a condition called acanthosis nigricans (dark, velvety patches of skin).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Several features suggesting monogenic diabetes rather than a diagnosis of young-onset type 2 diabetes should be considered: no marked obesity or evidence of insulin resistance in diabetic family members, absence of acanthosis nigricans and whether the family is from an ethnic background with a low prevalence of type 2 diabetes (e.g. of European descent)."
+        },
+        {
+          "src": "S12",
+          "quote": "Superposition with type 2 diabetes has also to be considered, since monogenic diabetes does not usually show features of insulin resistance."
+        },
+        {
+          "src": "S12",
+          "quote": "Almost 30% of patients with HNF1A -MODY are overweight or obese, making differential diagnosis between HNF1A and familial young onset type 2 diabetes even more challenging."
+        }
+      ],
+      "name": "Type 2 diabetes"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Insulin is a hormone that helps the body use sugar from the blood for energy. It is used to treat MODY when other medicines are not enough, or in some cases from the start. For example, some people with HNF1B-MODY may need insulin early on because they do not respond well to sulfonylureas.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Patients present some degree of hepatic insulin resistance, explaining why approximately half of them do not respond to sulfonylureas, needing early insulin therapy."
+        },
+        {
+          "src": "S10",
+          "quote": "Management of MODY is subtype-specific and includes diet, oral antidiabetic drugs, or insulin."
+        },
+        {
+          "src": "S12",
+          "quote": "Diabetes in HNF1B -MODY develops during adolescence or early adulthood."
+        }
+      ],
+      "name": "Insulin",
+      "use": "To lower blood sugar when other treatments are not enough",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For people with GCK-MODY, no treatment is usually needed. The mild, stable high blood sugar does not usually lead to complications, and medicines do not typically lower the blood sugar level. However, treatment may be considered during pregnancy to protect the baby.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment with oral hypoglycaemic agents or insulin is not needed because it rarely changes HbA 1c."
+        },
+        {
+          "src": "S12",
+          "quote": "Pharmacological treatment is not usually recommended since hyperglycemia in GCK -MODY is resistant to oral medication due to a set point alteration of glucose homeostasis. Therefore, treatment does not generally alter glycemic control or prognosis, with the exception of pregnancy, where treatment of an affected mother is needed due the possibility of in utero accelerated growth when the fetus is unaffected."
+        }
+      ],
+      "name": "No treatment (for GCK-MODY)",
+      "use": "GCK-MODY is generally not treated",
+      "watch": "Treatment may be needed during pregnancy",
+      "standing": "In use"
+    },
+    {
+      "text": "Diet and lifestyle changes are a basic part of managing all types of diabetes, including MODY. For some people, especially in the early stages, diet alone may be enough to manage blood sugar levels.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Interestingly, MODY patients can be managed by diet alone for many years and may also require minimal doses of sulfonylureas."
+        },
+        {
+          "src": "S10",
+          "quote": "Management of MODY is subtype-specific and includes diet, oral antidiabetic drugs, or insulin."
+        }
+      ],
+      "name": "Diet and lifestyle",
+      "use": "To help manage blood sugar levels",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "MODY is passed from parent to child in an autosomal dominant pattern. This means that if one parent has the gene change, each child has a 50% chance of inheriting it. It is also possible for the change to happen for the first time in a child (a de novo mutation), even if neither parent has it.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "First-degree relatives will be at 50% risk of inheriting the mutation and asymptomatic individuals may be offered predictive genetic testing (after appropriate genetic counselling) in order to provide reassurance (for those shown not to carry the mutation) or regular blood glucose monitoring with early diagnosis and appropriate treatment (for mutation carriers)."
+        },
+        {
+          "src": "S10",
+          "quote": "MODY is characterized by autosomal dominant inheritance but de novo mutations have been reported."
+        }
+      ],
+      "q": "What is the chance my child will inherit this?"
+    },
+    {
+      "text": "Family members can be offered a genetic test to see if they have inherited the change. This is called predictive testing and is only offered to people who do not yet have symptoms. It is important to have a talk with a genetic counsellor before the test to understand what the results could mean.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genetic counselling should be provided for all asymptomatic individuals requesting predictive testing."
+        }
+      ],
+      "q": "Can my family members be tested?"
+    },
+    {
+      "text": "Knowing the specific gene change can help with family planning. For example, if a woman with GCK-MODY is pregnant, the baby's size can be monitored. If the baby has not inherited the change, it may be larger than average, which can affect how the pregnancy is managed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The identification of GCK mutations in women with gestational diabetes can be useful for obstetric management, since their babies who do not inherit the mutation are at risk of macrosomia, and it can guide follow-up in the mothers."
+        }
+      ],
+      "q": "How does this affect pregnancy?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy can be more complex for women with MODY. For women with GCK-MODY, the main concern is that the baby may be larger than average if it has not inherited the gene change. This can be managed with careful monitoring of the baby's growth. For women with HNF1A-MODY, blood sugar levels need to be carefully controlled. This is often done with insulin to protect the baby.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The birthweight in unaffected GCK offspring was significantly higher than in the affected GCK offspring (4.8 [4.1-5.2] kg vs 3.2 [3.1-3.7] kg; P = .01)."
+        },
+        {
+          "src": "S8",
+          "quote": "Important issues identified included monitoring of fetal growth and individualization of maternal glycemic control, particularly in cases where fetal mutation status is unknown."
+        },
+        {
+          "src": "S4",
+          "quote": "Hyperglycemia in HNF-1α pregnancies is easily managed with current insulin protocols; in contrast, glycemic excursions are difficult to manage in GCK pregnancies."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How common is MODY?",
+      "a": {
+        "text": "Some sources say MODY accounts for about 1% of all diabetes cases.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Maturity Onset Diabetes of the Young (MODY), represents a rare cause of diabetes (1% of all cases), commonly misdiagnosed as Type 1 Diabetes (T1D) or Type 2 Diabetes (T2D)."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources give a wider range, saying it accounts for 1% to 5% of all diabetes diagnoses.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "Maturity-onset diabetes of the young (MODY) comprises a heterogeneous group of monogenic disorders characterized by primary defect in pancreatic β-cell function, early onset and autosomal dominant inheritance, accounting for about 1-5% of all diabetes diagnoses."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Which specific gene is causing my child's MODY?",
+        "How will this change the treatment plan compared to type 1 or type 2 diabetes?",
+        "What are the long-term risks for my child's eyes, kidneys, and heart?"
+      ]
+    },
+    {
+      "when": "About family",
+      "qs": [
+        "What is the chance that my other children or siblings have inherited this gene change?",
+        "Can my family members be offered a genetic test, and what would that involve?",
+        "Who can we talk to for genetic counselling before making a decision about testing?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "Are there any changes we need to make to my child's diet or exercise routine?",
+        "How often will we need to check blood sugar levels, and what are the target numbers?",
+        "What signs of low or high blood sugar should we watch for at home or at school?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not know how common MODY is in people from Africa, Asia, South America, and the Middle East. More studies are needed in these groups to find out the true number of cases.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Since little is known about the prevalence of MODY in African, Asian, South American, and Middle Eastern populations, further research in non-European cohorts is needed to help elucidate MODY's exact prevalence."
+        }
+      ]
+    },
+    {
+      "text": "For some rare forms of MODY, we still know very little. Some experts think that not all 14 named forms are real MODY. They question whether some of the rarer types are MODY at all. More research is needed to understand these conditions.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Recently, there is a view that not all the 14 forms of 'MODY' are true MODY and the very existence of some of these rarer subtypes as MODY has been questioned."
+        },
+        {
+          "src": "S13",
+          "quote": "While much is known about the common subtypes of MODY (MODY-1, 2, 3 and 5) little is known about its rare subtypes (MODY4, 6-14)."
+        }
+      ]
+    },
+    {
+      "text": "It is not fully understood why the same gene change can cause different symptoms in different people, even within the same family. Researchers think that other genetic and environmental factors may play a role in how the condition appears.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "In addition, as there are differences in the clinical phenotypes caused by the same mutation even in the same family, other phenotypic modifying factors are thought to exist; MODY could well have characteristics of type 2 diabetes mellitus, which is of multifactorial origin."
+        },
+        {
+          "src": "S15",
+          "quote": "Here, we outline the effects of genetic and environmental factors on the known phenotypes of MODY, focusing mainly on the examples of MODY 5 and 6, which have low penetrance, as suggestive models for elucidating the multifactorial origin of type 2 diabetes mellitus."
+        }
+      ]
+    }
+  ]
+}

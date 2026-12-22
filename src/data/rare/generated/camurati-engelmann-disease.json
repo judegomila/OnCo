@@ -1,0 +1,423 @@
+{
+  "orpha": "1328",
+  "slug": "camurati-engelmann-disease",
+  "name": "Camurati-Engelmann disease",
+  "synonyms": [
+    "Progressive diaphyseal dysplasia"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1328",
+      "url": "https://www.orpha.net/en/disease/detail/1328",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Das 2022: Camurati-Engelmann Disease Complicated by Hypopituitarism: Management Challenges and Literature Review of Outcomes With Bisphosphonates",
+      "url": "https://doi.org/10.1016/j.aace.2021.10.002",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Van 2019: Camurati-Engelmann Disease",
+      "url": "https://doi.org/10.1007/s00223-019-00532-1",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Cui 2022: Improvement of Bone Health and Initiation of Puberty Development in Camurati-Engelmann Disease With Glucocorticoid and Losartan Treatment: A Case Report and Review of Literature",
+      "url": "https://doi.org/10.3389/fendo.2022.882144",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "De 1994: Progressive diaphyseal dysplasia (Camurati-Engelmann's disease). Improvement of clinical signs and of bone scintigraphy during pregnancy",
+      "url": "https://doi.org/10.1097/00003072-199402000-00005",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "Hughes 2019: Observations on the Natural History of Camurati-Engelmann Disease",
+      "url": "https://doi.org/10.1002/jbmr.3670",
+      "kind": "study"
+    },
+    "S9": {
+      "label": "Peláez 2025: Health-related quality of life in patients with Camurati-Engelmann disease: A case series study",
+      "url": "https://doi.org/10.1016/j.medcli.2025.107043",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Camurati-Engelmann disease is a rare inherited bone condition that causes the shafts of long bones and the skull to thicken. This thickening can lead to bone pain, muscle weakness, and difficulty walking.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Camurati-Engelmann disease or progressive diaphyseal dysplasia is a rare autosomal dominant sclerosing bone dysplasia. Mainly the skull and the diaphyses of the long tubular bones are affected. Clinically, the patients suffer from bone pain, easy fatigability, and decreased muscle mass and weakness in the proximal parts of the lower limbs resulting in gait disturbances."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Camurati-Engelmann disease, also called progressive diaphyseal dysplasia, is a rare bone condition. It is passed from a parent to a child in an autosomal dominant pattern. The condition causes extra bone to form and harden. Changes in the TGFB1 gene are thought to stop a protein called TGFβ1 from binding to its inactive partner. This may lead to too much TGFβ1 activity and faster bone change. The main feature is that the middle parts of the long bones and the flat bones are affected in the same way on both sides.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Camurati-Engelmann disease or progressive diaphyseal dysplasia is a rare autosomal dominant sclerosing bone dysplasia."
+        },
+        {
+          "src": "S3",
+          "quote": "The disease-causing mutations are located within the TGFβ-1 gene and expected to or thought to disrupt the binding between TGFβ1 and its latency-associated peptide resulting in an increased signaling of the pathway and subsequently accelerated bone turnover."
+        },
+        {
+          "src": "S2",
+          "quote": "The hallmark of this disease is a symmetrical diaphyseal involvement of the long and flat bones."
+        }
+      ]
+    },
+    {
+      "text": "In practice, people with this condition often have bone pain, get tired easily, and have less muscle and weakness in the upper parts of the legs. This can make walking hard. The disease may be mild, and symptoms often get less in adult life. However, a small number of people with the gene change can have a severe form that starts in childhood or affects the nerves in the head.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinically, the patients suffer from bone pain, easy fatigability, and decreased muscle mass and weakness in the proximal parts of the lower limbs resulting in gait disturbances."
+        },
+        {
+          "src": "S8",
+          "quote": "Our data suggest that the natural history of Camurati-Engelmann disease can be benign, and that disease activity commonly attenuates in adulthood. Severe cases of childhood onset and/or with cranial nerve involvement, may occur only in a minority of mutation carriers."
+        }
+      ]
+    },
+    {
+      "text": "As the disease gets worse, it may press on the nerves that leave the skull. This can affect sight or hearing. In rare cases, the base of the skull can become involved, and the brainstem may be pushed out of place. In one reported case, the most likely cause of underactive pituitary gland was hardening of the skull base and raised pressure inside the skull.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Progressive disease may cause compressive cranial neuropathies and result in visual or auditory compromise, and rarely, brainstem herniation due to the skull base involvement."
+        },
+        {
+          "src": "S2",
+          "quote": "The most plausible reason for his hypopituitarism was skull base osteosclerosis and intracranial hypertension (as proven by the radiology and papilledema)."
+        }
+      ]
+    },
+    {
+      "text": "Treatment options are currently mostly limited to corticosteroids, which may relieve pain and improve muscle weakness and fatigue. Other agents such as bisphosphonates, nonsteroidal anti-inflammatory drugs, and transforming growth factor beta 1 inhibitors (losartan) have been used, but evidence with each of these agents is equivocal.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In patients, treatment options are currently mostly limited to corticosteroids that may relieve the pain, and improve the muscle weakness and fatigue."
+        },
+        {
+          "src": "S2",
+          "quote": "Glucocorticoids, nonsteroidal anti-inflammatory drugs, bisphosphonates, and transforming growth factor β1 ( TGFβ1 ) inhibitors (losartan) have been used for its treatment., , , However, evidence with each of these agents is equivocal., , "
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 / 1 000 000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "value": "Childhood, Adolescent, Adult"
+    },
+    {
+      "text": "Genes",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: TGFB1."
+        }
+      ],
+      "value": "TGFB1"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Changes in the TGFB1 gene are thought to stop a protein called TGFβ1 from binding to its inactive partner. This may lead to too much TGFβ1 activity and faster bone change.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The disease-causing mutations are located within the TGFβ-1 gene and expected to or thought to disrupt the binding between TGFβ1 and its latency-associated peptide resulting in an increased signaling of the pathway and subsequently accelerated bone turnover."
+        }
+      ]
+    },
+    {
+      "text": "This extra protein speeds up the process of bone building, causing the bones to grow thicker and denser than normal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "TGFβ1 is released from the matrix after osteoclastic resorption and stimulates the proliferation and differentiation of osteoblast precursors besides inhibiting osteoclast differentiation. This makes CED an osteosclerotic bone remodeling disease."
+        }
+      ]
+    },
+    {
+      "text": "The main feature is that the middle parts of the long bones and the flat bones are affected in the same way on both sides. As the disease gets worse, it may press on the nerves that leave the skull. This can affect sight or hearing. In rare cases, the base of the skull can become involved, and the brainstem may be pushed out of place.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The hallmark of this disease is a symmetrical diaphyseal involvement of the long and flat bones. Progressive disease may cause compressive cranial neuropathies and result in visual or auditory compromise, and rarely, brainstem herniation due to the skull base involvement."
+        }
+      ]
+    },
+    {
+      "text": "In practice, people with this condition have bone pain. They tire easily. They also have less muscle and weaker muscles in the upper parts of the legs. This can make walking difficult.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinically, the patients suffer from bone pain, easy fatigability, and decreased muscle mass and weakness in the proximal parts of the lower limbs resulting in gait disturbances."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In a family studied, only one person had the usual childhood start, with bone pain in the legs and trouble walking.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In a large kindred carrying a TGFB1 gene mutation (c.653G > A; p.R218H) we have attempted to clarify the extent of phenotypic variability and the natural history of the disease through detailed individual histories of symptoms, and skeletal imaging by both radiography and scintigraphy. Only one subject had the classical childhood onset with bone pain in the legs and gait disturbance."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Leg pain may start or continue, and some people may develop cranial nerve palsies.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Eight subjects reported the onset of leg pain in their teenage years that, by their early 20s, had either resolved or persisted at a low level. Two of these eight later developed cranial nerve palsies."
+        }
+      ],
+      "age": "Teenage years",
+      "title": "Teenage years"
+    },
+    {
+      "text": "The natural history of Camurati-Engelmann disease can be benign, and disease activity commonly attenuates in adulthood.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Our data suggest that the natural history of Camurati-Engelmann disease can be benign, and that disease activity commonly attenuates in adulthood."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skull and the middle parts of the long bones are mainly affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mainly the skull and the diaphyses of the long tubular bones are affected."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "People with the condition often have muscle weakness and loss of muscle mass, especially in the legs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinically, the patients suffer from bone pain, easy fatigability, and decreased muscle mass and weakness in the proximal parts of the lower limbs resulting in gait disturbances."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "Thickening of the skull base can compress the nerves that control vision and hearing, leading to vision or hearing problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Progressive disease may cause compressive cranial neuropathies and result in visual or auditory compromise, and rarely, brainstem herniation due to the skull base involvement."
+        }
+      ],
+      "part": "Eyes and Ears",
+      "name": "Eyes and Ears"
+    },
+    {
+      "text": "In one reported case, the most plausible reason for hypopituitarism was skull base osteosclerosis and intracranial hypertension.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most plausible reason for his hypopituitarism was skull base osteosclerosis and intracranial hypertension (as proven by the radiology and papilledema)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "In one case, X-rays showed widespread areas of extra hard bone in the long bones and the base of the skull. This led to a likely diagnosis. A type of DNA test called Sanger sequencing then found a single-letter change in the TGFβ1 gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Radiographs showed diffuse osteosclerotic lesions in the long bones and skull base. A presumptive diagnosis of CED was made, and the boy was initiated on oral prednisolone (1 mg/k.), calcium, and cholecalciferol, resulting in clinical (improved gait and reduced pain) and scintigraphic improvement."
+        },
+        {
+          "src": "S2",
+          "quote": "Sanger sequencing revealed a missense mutation (p.R218C/c.652C>T) in exon 4 of the TGFβ1 gene."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Camurati-Engelmann disease can be mistaken for other bone conditions like juvenile Paget disease, Kenny-Caffey syndrome, and osteopetrosis. However, these other conditions do not have the same pattern of bone thickening in the shafts of the long bones and the skull base.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Other osteosclerotic diseases include juvenile Paget disease, Kenny-Caffey syndrome, and osteopetrosis. Juvenile Paget disease results from a genetic defect in the osteoprotegerin gene ( TNFRSF11B ) and is characterized by diffuse initial resorption followed by compensatory bone formation. Kenny-Caffey syndrome (infantile cortical hyperostosis) occurs due to genetic defects in the collagen gene ( COL1A1 ) and manifests as hyperostosis in the mandible, clavicle, scapula, skull, ilium, or long bones. Osteopetrosis is caused by defective osteoclastic resorption, leading to sclerotic, brittle bones. These disorders lack the preferential diaphyseal involvement of the long bones as well as the skull base involvement seen in CED."
+        }
+      ],
+      "name": "Other bone conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "For people with this condition, treatment options are currently mostly limited to corticosteroids. These may ease the pain and improve muscle weakness and tiredness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In patients, treatment options are currently mostly limited to corticosteroids that may relieve the pain, and improve the muscle weakness and fatigue."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "To relieve bone pain and improve muscle weakness and fatigue",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Bisphosphonates have been used to treat the condition, but the results are mixed, with some people finding them helpful and others not.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bisphosphonates have been used in these patients but with conflicting results."
+        }
+      ],
+      "name": "Bisphosphonates",
+      "use": "To treat the condition",
+      "watch": "Results are mixed, with some people finding them helpful and others not.",
+      "standing": "In use"
+    },
+    {
+      "text": "Losartan, a type of medicine that blocks a certain chemical in the body, has been used to treat the condition and may help relieve bone pain and improve muscle and fat tissue.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Glucocorticoids, nonsteroidal anti-inflammatory drugs, bisphosphonates, and transforming growth factor β1 ( TGFβ1 ) inhibitors (losartan) have been used for its treatment., , , However, evidence with each of these agents is equivocal., , "
+        },
+        {
+          "src": "S4",
+          "quote": "Angiotensin II receptor blocker (ARB) has also been reported to relieve bone pain and improve lean and adipose tissue in two CED cases."
+        }
+      ],
+      "name": "Losartan",
+      "use": "To relieve bone pain and improve muscle and fat tissue",
+      "watch": "Evidence is equivocal.",
+      "standing": "In use"
+    },
+    {
+      "text": "Nonsteroidal anti-inflammatory drugs can offer temporary relief from symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Glucocorticoids and nonsteroidal anti-inflammatory drugs can offer transient clinical relief."
+        }
+      ],
+      "name": "Nonsteroidal anti-inflammatory drugs",
+      "use": "To offer temporary relief from symptoms",
+      "watch": "Relief is only temporary.",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "People with the condition may have a lower physical quality of life due to the high prevalence of physically limiting problems, but mental health appears unaffected.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Conclusions CED patients have significantly lower physical quality of life than the general population, due to the high prevalence of physically limiting problems. However, mental health appears unaffected."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "In one reported case, pregnancy resulted in a progressive disappearance of symptoms, allowing withdrawal of steroid treatment. However, widespread pain recurred within 6 weeks after delivery.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "However, pregnancy resulted in a progressive disappearance of these symptoms, allowing withdrawal of steroid treatment. Tc-99m MDP scintigraphy performed immediately after delivery showed a decrease of the intense uptake in the forearms, tibiae, and skull, which had been documented prior to pregnancy. However, widespread pain recurred within 6 weeks after delivery, accompanied by a recurrence of multiple severely hyperactive foci on bone scintigraphy."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests do I need to confirm the diagnosis?",
+        "Is genetic testing necessary?",
+        "What are the signs that the condition is getting worse?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the benefits and risks of the suggested treatment?",
+        "How will we know if the treatment is working?",
+        "What should I do if the pain gets worse?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "Are there any activities I should avoid?",
+        "How can I manage the pain at home?",
+        "What kind of support is available for my family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known whether the condition is always progressive or if it can get better on its own.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In addition, aspects of the natural history of the disorder, in particular whether it is always progressive or can remit spontaneously, remain uncertain."
+        }
+      ]
+    }
+  ]
+}

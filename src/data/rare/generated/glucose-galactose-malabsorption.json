@@ -1,0 +1,541 @@
+{
+  "orpha": "35710",
+  "slug": "glucose-galactose-malabsorption",
+  "name": "Glucose-galactose malabsorption",
+  "synonyms": [
+    "CGGM",
+    "Congenital glucose-galactose malabsorption",
+    "GGM",
+    "SGLT1 deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:35710",
+      "url": "https://www.orpha.net/en/disease/detail/35710",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Abad-Sinden 1997: Nutrition management of congenital glucose-galactose malabsorption: a case study",
+      "url": "https://doi.org/10.1016/s0002-8223(97)00342-8",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ma 2019: Nutrition management of congenital glucose-galactose malabsorption: Case report of a Chinese infant",
+      "url": "https://doi.org/10.1097/md.0000000000016828",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Wang 2020: Literature review on congenital glucose-galactose malabsorption from 2001 to 2019",
+      "url": "https://doi.org/10.1111/jpc.14702",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Alruwaili 2023: Fructose Metabolism and Its Effect on Glucose-Galactose Malabsorption Patients: A Literature Review",
+      "url": "https://doi.org/10.3390/diagnostics13020294",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Glucose-galactose malabsorption is a rare inherited condition that stops the gut from absorbing glucose and galactose. This causes severe watery diarrhoea, dehydration and poor weight gain in babies. It is treated with a special diet that avoids these sugars.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Congenital glucose–galactose malabsorption (CGGM) is a genetic disease. Because the SLC5A1 mutation causes the structural and functional deletion of the sodium-dependent glucose cotransporter-1 (SGLT-1) in the intestinal mucosa, glucose and galactose are unable to be absorbed by the intestine, resulting in a series of clinical manifestations."
+      },
+      {
+        "src": "S3",
+        "quote": "CGGM manifests as severe diarrhea, hyperosmolar dehydration, and malnutrition."
+      },
+      {
+        "src": "S3",
+        "quote": "There is no specific therapy for CGGM, and the most effective treatment is long-term special dietary therapy that avoids foods containing glucose and galactose."
+      },
+      {
+        "src": "S3",
+        "quote": "CGGM is extremely rare and only approximately 300 cases have been reported worldwide."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Glucose-galactose malabsorption is a rare autosomal recessive disorder caused by mutations in the SLC5A1 gene, which encodes the sodium-dependent glucose cotransporter-1 (SGLT-1). This transporter is essential for absorbing glucose and galactose in the small intestine. When it is defective, these sugars remain in the gut, drawing in water and causing severe osmotic diarrhoea.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CGGM is an autosomal, recessive hereditary disease caused by an abnormal SGLT-1 in the human intestinal mucosa. Its pathogenic gene, SLC5A1, is located on chromosome 22."
+        },
+        {
+          "src": "S3",
+          "quote": "Because glucose and galactose cannot be absorbed in CGGM children, the large amount of unabsorbed water, electrolytes, and glucose that passes through the small intestine into the colon exceeds the absorption capacity of the intestinal tract and thus results in severe watery diarrhea."
+        },
+        {
+          "src": "S3",
+          "quote": "CGGM is extremely rare and only approximately 300 cases have been reported worldwide."
+        }
+      ]
+    },
+    {
+      "text": "The condition typically presents in the neonatal period with profuse, watery diarrhoea that does not respond to standard treatments such as lactose-free or amino acid formulas. This leads to hypertonic dehydration, metabolic acidosis, and failure to thrive. The stools are acidic and contain large amounts of glucose.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Because of defective sodium-coupled cotransport of glucose and galactose in the intestinal mucosa, infants with CGGM suffer from chronic, profuse, watery diarrhea that often leads to hypertonic dehydration."
+        },
+        {
+          "src": "S3",
+          "quote": "The feces of the CGGM patients are acidic and contain a large amount of glucose, resulting in malnutrition and even death."
+        },
+        {
+          "src": "S3",
+          "quote": "The infant was fed with a variety of formulas including lactose-free cow's milk formula (Similac Lactose Free, Abbott), amino acid formula (Neocate, Nutricia, the Netherlands), and extensively hydrolyzed formula (Pepti Junior, Nutricia, the Netherlands), but the stool weight was still 350 to 600 g/day."
+        },
+        {
+          "src": "S3",
+          "quote": "Admission diagnosis included persistent neonatal diarrhea, mild hypertonic dehydration, and metabolic acidosis."
+        },
+        {
+          "src": "S1",
+          "quote": "Failure to thrive: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often delayed because the symptoms are non-specific. Key diagnostic methods include a fasting test (where diarrhoea stops when the child is not fed) and genetic testing for SLC5A1 mutations. Stool analysis showing glucose and galactose is also supportive. In some cases, a bowel biopsy may be required.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical characteristics of CGGM are nonspecific, and the diagnosis method is not conventionally applied. Fasting and gene testing are the two most important diagnostic methods."
+        },
+        {
+          "src": "S5",
+          "quote": "GGM can be diagnosed through blood sugar levels and sugar chromatography tests, which show glucose and galactose in the stools."
+        },
+        {
+          "src": "S3",
+          "quote": "After fasting, the stool decreased significantly (0–30 g/day)."
+        },
+        {
+          "src": "S5",
+          "quote": "if the CGGM patient could not be diagnosed and treated immediately, there might be a need for a bowel biopsy and total parenteral nutrition."
+        }
+      ]
+    },
+    {
+      "text": "The mainstay of treatment is a lifelong diet that avoids glucose and galactose. This involves using special carbohydrate-free formulas supplemented with fructose, which is absorbed by a different transporter (GLUT5) and is therefore safe. As the child grows, low-carbohydrate solid foods can be introduced gradually under the guidance of a dietitian.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most direct and effective treatment for CGGM is avoidance of foods containing glucose and galactose."
+        },
+        {
+          "src": "S3",
+          "quote": "Because fructose enters into the blood via passive absorption and is not dependent on the SGLT-1, it can be used to replace glucose and galactose in foods."
+        },
+        {
+          "src": "S5",
+          "quote": "GLUT5 (SLC2A5) is the primary fructose transporter required to absorb fructose in the intestine."
+        },
+        {
+          "src": "S3",
+          "quote": "Once the CGGM infants are older than 4 months, infant foods with a low content of carbohydrates can be added gradually to ensure their gastrointestinal tolerance."
+        },
+        {
+          "src": "S3",
+          "quote": "The nutritionists can assist the treatment team of children with CGGM with the choice of appropriate liquid formula, fructose, and solid foods."
+        }
+      ]
+    },
+    {
+      "text": "With early diagnosis and strict dietary management, children with this condition can achieve normal growth and neurological development. However, long-term management is challenging and requires ongoing support to prevent accidental ingestion of glucose or galactose, which can trigger immediate diarrhoea.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most CGGM children can achieve normal growth as well as the normal development of nervous system if they are provided careful nutritional management."
+        },
+        {
+          "src": "S3",
+          "quote": "when she spontaneously chose to eat unsupervised foods with refined sugar, such as chocolate, biscuits, and cake, she immediately developed diarrhea."
+        },
+        {
+          "src": "S3",
+          "quote": "However, their ongoing nutritional management is still a great challenge that requires continuing guidance from child nutritionists and dietitians."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CGGM is extremely rare and only approximately 300 cases have been reported worldwide."
+        }
+      ],
+      "value": "Approximately 300 cases worldwide"
+    },
+    {
+      "text": "Onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Neonatal or infancy"
+    },
+    {
+      "text": "Main symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Diarrhea: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "CGGM manifests as severe diarrhea, hyperosmolar dehydration, and malnutrition."
+        }
+      ],
+      "value": "Severe watery diarrhoea"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the SLC5A1 gene means the body cannot make a working SGLT-1 protein. This protein normally helps the gut absorb glucose and galactose. Without it, the gut cannot take in these sugars.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Because the SLC5A1 mutation causes the structural and functional deletion of the sodium-dependent glucose cotransporter-1 (SGLT-1) in the intestinal mucosa, glucose and galactose are unable to be absorbed by the intestine"
+        }
+      ]
+    },
+    {
+      "text": "Without this transporter, glucose and galactose from food cannot be absorbed into the blood in the small intestine.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "glucose and galactose are unable to be absorbed by the intestine"
+        }
+      ]
+    },
+    {
+      "text": "The unabsorbed sugars stay in the gut and pull water and salts into the bowel.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the large amount of unabsorbed water, electrolytes, and glucose that passes through the small intestine into the colon exceeds the absorption capacity of the intestinal tract"
+        },
+        {
+          "src": "S5",
+          "quote": "The defect in the SGLT-1 leads to unabsorbed galactose, glucose, and sodium, which stay in the intestine, leading to dehydration and hyperosmotic diarrhea."
+        }
+      ]
+    },
+    {
+      "text": "This causes severe watery diarrhoea, which leads to dehydration and prevents the child from gaining weight.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "thus results in severe watery diarrhea."
+        },
+        {
+          "src": "S3",
+          "quote": "CGGM manifests as severe diarrhea, hyperosmolar dehydration, and malnutrition."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Some children with this condition develop kidney stones, renal tubular acidosis, and rickets due to long-term repeated dehydration.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Owing to long-term repeated dehydration, some CGGM children develop renal calculi, polyuria, renal tubular acidosis, rachitis, and gross hematuria."
+        }
+      ],
+      "age": "Infancy and beyond",
+      "title": "Potential complications"
+    },
+    {
+      "text": "With correct diagnosis and dietary management, children can achieve normal growth and development. Intolerance to glucose and galactose is expected to improve with age, but the diet must be maintained.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Because intolerance to glucose and galactose is expected to improve with age, patients with CGGM exhibit better prognosis if they are diagnosed and treated in the neonatal period."
+        },
+        {
+          "src": "S3",
+          "quote": "Most CGGM children can achieve normal growth as well as the normal development of nervous system if they are provided careful nutritional management."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Growth and development"
+    }
+  ],
+  "body": [
+    {
+      "text": "The small intestine cannot absorb glucose and galactose, leading to severe watery diarrhoea and malnutrition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "glucose and galactose are unable to be absorbed by the intestine, resulting in a series of clinical manifestations."
+        },
+        {
+          "src": "S3",
+          "quote": "CGGM manifests as severe diarrhea, hyperosmolar dehydration, and malnutrition."
+        }
+      ],
+      "part": "Gut",
+      "name": "Intestinal absorption"
+    },
+    {
+      "text": "Severe dehydration can lead to kidney problems, including kidney stones (nephrolithiasis), renal tubular acidosis, and in some cases, impaired renal function.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Owing to long-term repeated dehydration, some CGGM children develop renal calculi, polyuria, renal tubular acidosis, rachitis, and gross hematuria."
+        },
+        {
+          "src": "S5",
+          "quote": "Bilateral renal stones were reported in association with impaired renal function."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney complications"
+    },
+    {
+      "text": "Long-term repeated dehydration can lead to rickets (softening of the bones). Failure to thrive is very frequent in this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Owing to long-term repeated dehydration, some CGGM children develop renal calculi, polyuria, renal tubular acidosis, rachitis, and gross hematuria."
+        },
+        {
+          "src": "S1",
+          "quote": "Failure to thrive: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bone health"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often delayed, with more than half of cases diagnosed over a month after symptoms start. A key clue is that the diarrhoea decreases significantly when the child is not fed (fasting) and returns when feeding is increased.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Fifty-five cases (51.4%) were diagnosed for more than 1 month after the onset of symptoms."
+        },
+        {
+          "src": "S3",
+          "quote": "After fasting, the stool decreased significantly (0–30 g/day)."
+        },
+        {
+          "src": "S3",
+          "quote": "As the intake of enteral nutrition (EN) of Pepti Junior formula (Nutricia, the Netherlands) increased, the stool weight increased."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing for mutations in the SLC5A1 gene is one of the two most important diagnostic methods. More than 40 different mutations have been identified.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "To date, >40 SLC5A1 mutations have been identified in CGGM patients."
+        },
+        {
+          "src": "S4",
+          "quote": "Fasting and gene testing are the two most important diagnostic methods."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Cystic fibrosis and bacterial or viral gastroenteritis are conditions that can be ruled out during the diagnostic evaluation of this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnostic evaluations ruled out cystic fibrosis and bacterial or viral gastroenteritis."
+        },
+        {
+          "src": "S2",
+          "quote": "Diagnostic tests also revealed normal pancreatic exocrine function and normal villus architecture."
+        }
+      ],
+      "name": "Cystic fibrosis and gastroenteritis"
+    },
+    {
+      "text": "Other congenital diarrhoeal disorders can look similar, but in this condition, the diarrhoea decreases significantly when the child is not fed (fasting) and returns when feeding is increased.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This report highlights the importance of differential diagnosis of congenital diarrhea and enteropathies."
+        },
+        {
+          "src": "S3",
+          "quote": "After fasting, the stool decreased significantly (0–30 g/day)."
+        },
+        {
+          "src": "S3",
+          "quote": "As the intake of enteral nutrition (EN) of Pepti Junior formula (Nutricia, the Netherlands) increased, the stool weight increased."
+        }
+      ],
+      "name": "Other congenital diarrhoeal disorders"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Special carbohydrate-free formulas that do not contain glucose or galactose are used as a treatment. Fructose must be added to these formulas to meet energy and carbohydrate needs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The currently available special carbohydrate-free formulas without glucose and galactose mainly include Ross carbohydrate-free formula (Abbott) and 3232A (Mead Johnson). To meet the demand for energy and carbohydrates, fructose must be added to these 2 types of special formula."
+        }
+      ],
+      "name": "Carbohydrate-free formula with fructose",
+      "use": "Dietary treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Fructose moves into the blood on its own. It does not need a protein called SGLT-1. This means it can stand in for glucose and galactose in food.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Because fructose enters into the blood via passive absorption and is not dependent on the SGLT-1, it can be used to replace glucose and galactose in foods."
+        }
+      ],
+      "name": "Fructose supplementation",
+      "use": "Energy source",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "As the child grows, low-carbohydrate solid foods can be introduced gradually to ensure gastrointestinal tolerance. Nutritionists can assist with the choice of appropriate solid foods.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Once the CGGM infants are older than 4 months, infant foods with a low content of carbohydrates can be added gradually to ensure their gastrointestinal tolerance."
+        },
+        {
+          "src": "S3",
+          "quote": "The nutritionists can assist the treatment team of children with CGGM with the choice of appropriate liquid formula, fructose, and solid foods."
+        }
+      ],
+      "name": "Gradual introduction of low-carbohydrate foods",
+      "use": "Long-term dietary management",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern. This means a child must inherit two copies of the mutated gene, one from each parent, to have the condition. Parents are usually healthy carriers.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Families need to be careful about reading food labels to identify foods containing glucose and lactose. Foods to avoid include dairy products, glucose, maltodextrin, corn syrup, lactose, stevia, sugar, ice cream, desserts, candies, and chocolate.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The parents of CGGM children should monitor food labels and identify the foods containing glucose and lactose."
+        },
+        {
+          "src": "S3",
+          "quote": "The foods that should be avoided in the children diagnosed with CGGM include: all kinds of milk, butter, yogurt, cheese, and other dairy products; glucose, maltodextrin, corn syrup, lactose, and stevia; sugar (sucrose), ice cream, all desserts, candies, chocolate."
+        }
+      ],
+      "title": "Dietary management"
+    },
+    {
+      "text": "The condition can affect a family's social life, as they may be limited to a specific diet and unable to share meals with others. The cost of therapies and a permanent change in diet can also be a burden.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Metabolic disorders affect the nature of the life of the patients also the patient’s families in many ways, including the social life by being limited to a specific diet and losing the ability to consume meals regularly, and being unable to share meals with others."
+        },
+        {
+          "src": "S5",
+          "quote": "The cost of all types of therapies may affect the economic status, and the life binding of the patients may require a permanent change in the diet at a high price."
+        }
+      ],
+      "title": "Social and economic impact"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests confirmed the diagnosis?",
+        "How will we know if the treatment is working?",
+        "Who can help us with the diet?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What foods are safe for my child to eat?",
+        "What should we do if my child has diarrhoea?",
+        "How often should we see a doctor?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "Can my child have a normal life?",
+        "What are the long-term risks?",
+        "How can we support our child at school?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known what the long-term health effects of relying on fructose as the main source of carbohydrates are for people with this condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "None of the published studies included in this review discussed or specified the side effects of fructose consumption as a primary source of carbohydrates in congenital glucose-galactose malabsorption patients."
+        }
+      ]
+    },
+    {
+      "text": "The exact prevalence of the condition worldwide is unknown, although it is estimated that around 300 cases have been reported.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        },
+        {
+          "src": "S3",
+          "quote": "CGGM is extremely rare and only approximately 300 cases have been reported worldwide."
+        }
+      ]
+    }
+  ]
+}

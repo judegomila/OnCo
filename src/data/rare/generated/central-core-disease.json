@@ -1,0 +1,449 @@
+{
+  "orpha": "597",
+  "slug": "central-core-disease",
+  "name": "Central core disease",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:597",
+      "url": "https://www.orpha.net/en/disease/detail/597",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Jimi 2016: [Anesthetic Management of a Patient with Central Core Disease for Scoliosis Surgery]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27483668/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Baba 2024: Anesthetic Management of a Patient With Central Core Disease Undergoing Thoracoscopic Lung Resection: The Importance of Neuromuscular Monitoring at the Masseter Muscle",
+      "url": "https://doi.org/10.7759/cureus.52456",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Cheng 2025: Perioperative management of cesarean section in pregnant women complicated by central core disease: A case report and literature review",
+      "url": "https://doi.org/10.1097/md.0000000000042089",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Li 2024: Perioperative management of bronchoscopy in a child patient with central core disease: A case report and literature review",
+      "url": "https://doi.org/10.1016/j.ijscr.2024.109629",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Yamada 2011: [Anesthetic management for a patient with scoliosis combined with central core disease]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21520599/",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Ogasawara 2021: A review of core myopathy: central core disease, multiminicore disease, dusty core disease, and core-rod myopathy",
+      "url": "https://doi.org/10.1016/j.nmd.2021.08.015",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Zhao 2016: Next generation sequencing reveals ryanodine receptor 1 mutations in a Chinese central core disease cohort",
+      "url": "https://doi.org/10.1002/mus.25050",
+      "kind": "study"
+    },
+    "S11": {
+      "label": "NCT06791369: The Prevalence of RYR1-related Disease",
+      "url": "https://clinicaltrials.gov/study/NCT06791369",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Central core disease is a rare inherited muscle condition. It is caused by changes in the RYR1 gene and can lead to a dangerous reaction to some anaesthetic medicines called malignant hyperthermia.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Central core disease (CCD), also known as central core myopathy, is a rare inherited muscular disorder characterized by central cores in type I fibers and clinical features of a congenital myopathy."
+      },
+      {
+        "src": "S5",
+        "quote": "The major gene mutation encoding the skeletal muscle ryanodine receptor (RYR1 on chromosome 19q13.1) is implicated in this disease, which also results in susceptibility to malignant hyperthermia (MH), and reports an increased risk of MH in patients with CCD."
+      },
+      {
+        "src": "S6",
+        "quote": "Malignant hyperthermia (MH) is a rare life-threatening exaggerated hypermetabolic skeletal muscle response to anesthetic triggering agents (volatile anesthetics and depolarizing muscle relaxants)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Central core disease is a rare congenital myopathy caused by changes in the RYR1 gene, which encodes a calcium channel in skeletal muscle. It is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Central core disease (CCD), also known as central core myopathy, is a rare inherited muscular disorder characterized by central cores in type I fibers and clinical features of a congenital myopathy."
+        },
+        {
+          "src": "S11",
+          "quote": "The skeletal muscle ryanodine receptor (RYR1) gene encodes an important calcium channel in skeletal muscle, with an important role in muscle contraction."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "The condition typically presents in infancy or childhood with low muscle tone, delayed motor milestones, and weakness that is most noticeable in the hips. It is usually slow or non-progressive, but some people may need help with movement later in life.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CCD typically presents with hypotonia since birth and delayed motor milestones and it is characterized by proximal muscle weakness that is pronounced in the hip girdle, facial muscle weakness, and skeletal malformations including scoliosis and hip dislocation, but usually without significant bulbar or respiratory involvement."
+        },
+        {
+          "src": "S6",
+          "quote": "Central core disease is characterized by nonprogressive or slowly progressive disease that is autosomal dominant congenital myopathy. It presents highly variable from developmental delayed proximal hypotonia and skeletal deformities in childhood to muscle weakness sufficient to require assistance."
+        }
+      ]
+    },
+    {
+      "text": "Bone and joint problems are common and can include scoliosis, hip dislocation, and foot deformity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CCD is also associated with muscular and skeletal abnormalities such as abnormal curvature of the spine (scoliosis), hip dislocation, and joint deformities."
+        },
+        {
+          "src": "S7",
+          "quote": "Orthopedic complications are common with congenital dislocation of the hips, scoliosis and foot deformity."
+        }
+      ]
+    },
+    {
+      "text": "A major concern is the risk of malignant hyperthermia, a serious reaction to certain anaesthetic medicines. Anaesthetic teams should use special precautions, including a prepared machine and dantrolene ready.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Mutations in the RYR1 gene also result in susceptibility to malignant hyperthermia (MH), and an increased risk of MH in patients with CCD has been reported."
+        },
+        {
+          "src": "S6",
+          "quote": "Malignant hyperthermia (MH) is a rare life-threatening exaggerated hypermetabolic skeletal muscle response to anesthetic triggering agents (volatile anesthetics and depolarizing muscle relaxants)."
+        },
+        {
+          "src": "S5",
+          "quote": "Before surgery, replace the anesthesia breathing circuit and sodium hydroxide canister, remove the evaporator, and rinse the anesthesia machine with 10 L/min of air for 12 hours. The essential components for preparation include dantroline sodium, ice packs, saline solution, and continuous intraoperative monitoring of core body temperature."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually made through a combination of clinical features, muscle biopsy, and genetic testing. Muscle biopsy shows areas in the muscle fibres where certain structures are depleted, and genetic testing looks for changes in the RYR1 gene.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Histochemical staining of skeletal muscle biopsy specimens showed the central area of muscle with depletion (deficiency)of myofibrils, mitochondria, and glycogen."
+        },
+        {
+          "src": "S9",
+          "quote": "NGS is an efficient strategy to identify variants in RYR1 in CCD. However, genetic results revealed by NGS must be combined with clinicopathologic features to validate the diagnosis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, United Kingdom: 1-9 / 1 000 000. Point prevalence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: RYR1."
+        }
+      ],
+      "value": "RYR1"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "value": "Childhood"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The RYR1 gene makes a calcium channel in muscle cells. Changes in this gene are linked to central core disease.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The skeletal muscle ryanodine receptor (RYR1) gene encodes an important calcium channel in skeletal muscle, with an important role in muscle contraction."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: RYR1."
+        },
+        {
+          "src": "S5",
+          "quote": "The major gene mutation encoding the skeletal muscle ryanodine receptor (RYR1 on chromosome 19q13.1) is implicated in this disease"
+        }
+      ]
+    },
+    {
+      "text": "The muscle fibres develop areas where important structures are missing, called central cores.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Histochemical staining of skeletal muscle biopsy specimens showed the central area of muscle with depletion (deficiency)of myofibrils, mitochondria, and glycogen."
+        }
+      ]
+    },
+    {
+      "text": "This leads to weak muscles, low tone, and problems with bones and joints.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CCD typically presents with hypotonia since birth and delayed motor milestones and it is characterized by proximal muscle weakness that is pronounced in the hip girdle, facial muscle weakness, and skeletal malformations including scoliosis and hip dislocation, but usually without significant bulbar or respiratory involvement."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In infancy, babies may have low muscle tone and be slow to reach movement milestones like sitting or walking.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CCD typically presents with hypotonia since birth and delayed motor milestones and it is characterized by proximal muscle weakness that is pronounced in the hip girdle, facial muscle weakness, and skeletal malformations including scoliosis and hip dislocation, but usually without significant bulbar or respiratory involvement."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early signs"
+    },
+    {
+      "text": "The condition usually starts in childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Growing up"
+    },
+    {
+      "text": "Some people may need help with movement.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Central core disease is characterized by nonprogressive or slowly progressive disease that is autosomal dominant congenital myopathy. It presents highly variable from developmental delayed proximal hypotonia and skeletal deformities in childhood to muscle weakness sufficient to require assistance."
+        }
+      ],
+      "age": "",
+      "title": ""
+    }
+  ],
+  "body": [
+    {
+      "text": "Weakness is usually in the hips. Some people also have facial weakness.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CCD typically presents with hypotonia since birth and delayed motor milestones and it is characterized by proximal muscle weakness that is pronounced in the hip girdle, facial muscle weakness, and skeletal malformations including scoliosis and hip dislocation, but usually without significant bulbar or respiratory involvement."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle weakness"
+    },
+    {
+      "text": "Problems can include scoliosis, hip dislocation, and joint deformities.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CCD is also associated with muscular and skeletal abnormalities such as abnormal curvature of the spine (scoliosis), hip dislocation, and joint deformities."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Bone and joint problems"
+    },
+    {
+      "text": "Breathing problems are usually not a major issue.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CCD typically presents with hypotonia since birth and delayed motor milestones and it is characterized by proximal muscle weakness that is pronounced in the hip girdle, facial muscle weakness, and skeletal malformations including scoliosis and hip dislocation, but usually without significant bulbar or respiratory involvement."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Breathing"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors look at the person's clinical and pathological features. Genetic testing can find changes in the RYR1 gene.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "NGS is an efficient strategy to identify variants in RYR1 in CCD. However, genetic results revealed by NGS must be combined with clinicopathologic features to validate the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "In young children, a muscle biopsy may be hard to do.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diagnosis of CCD primarily relies on muscle biopsy to identify the presence of the centrally located nucleus and indicative clinical manifestations. However, in clinical practice, performing muscle biopsies can pose challenges due to the relatively low compliance among pediatric patients and their families."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Central core disease is one of several core myopathies, which are a group of related muscle diseases.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Core myopathies are clinically, pathologically, and genetically heterogeneous muscle diseases. Their onset and clinical severity are variable. Core myopathies are diagnosed by muscle biopsy showing focally reduced oxidative enzyme activity and can be pathologically divided into central core disease, multiminicore disease, dusty core disease, and core-rod myopathy."
+        }
+      ],
+      "name": "Other core myopathies"
+    },
+    {
+      "text": "Malignant hyperthermia susceptibility can occur in people without central core disease.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Mutations (i.e. disease-causing changes) in RYR1 are associated with an immensely wide range of clinical problems, ranging from inborn muscle conditions with profound weakness at birth (\"congenital myopathies\"), to a potentially fatal anaesthesia complication (\"Malignant Hyperthermia, MH\") in otherwise healthy individuals."
+        }
+      ],
+      "name": "Malignant hyperthermia susceptibility"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Dantrolene is a medicine used to treat malignant hyperthermia if it happens during surgery.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "When MH is confirmed, anesthesia should be stopped immediately, cooling measure and hyperventilation should be applied, and dantrolene should be given intravenously as soon as possible."
+        }
+      ],
+      "name": "Dantrolene",
+      "use": "To treat malignant hyperthermia",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Anaesthetic teams use special precautions to prevent malignant hyperthermia, including using a prepared machine and monitoring the patient closely.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Before surgery, replace the anesthesia breathing circuit and sodium hydroxide canister, remove the evaporator, and rinse the anesthesia machine with 10 L/min of air for 12 hours. The essential components for preparation include dantroline sodium, ice packs, saline solution, and continuous intraoperative monitoring of core body temperature."
+        }
+      ],
+      "name": "Anaesthetic precautions",
+      "use": "To prevent malignant hyperthermia during surgery",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Prenatal testing is possible for families who want to know before a baby is born.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Individuals affected by this condition should use second-generation genetic sequencing techniques for early genetic testing, genetic counseling, and prenatal diagnosis to disrupt the chain of inheritance and alleviate burdens on both families and society."
+        }
+      ],
+      "q": "Can we test other family members?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Weak muscles and bone problems can make a natural birth not feasible, so a caesarean section is necessary.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Due to weakened muscle strength, pelvic narrowing, and scoliosis, transvaginal delivery is not feasible for terminating the pregnancy in these cases; therefore, cesarean section becomes necessary."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "The anaesthetist needs to know about the diagnosis of central core disease to plan the anaesthetic management and avoid medicines that could trigger a dangerous reaction.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The anesthetist ought to be aware of the diagnosis of CCD and to plan anesthetic management accordingly, avoiding potentially MH-triggering agents."
+        }
+      ],
+      "title": "Seeing doctors"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "Can we have genetic testing for other family members?",
+        "What should we expect in the next few years?"
+      ]
+    },
+    {
+      "when": "Before any surgery",
+      "qs": [
+        "How will you protect us from malignant hyperthermia?",
+        "Which anaesthetic medicines will you avoid?",
+        "What should we do if we have a bad reaction?"
+      ]
+    },
+    {
+      "when": "For day-to-day life",
+      "qs": [
+        "What exercises or therapies can help with weakness?",
+        "How often should we check the bones and joints?",
+        "Who can help us with school or work if needed?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact number of people with RYR1-related conditions is not yet known.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Although RYR1-related conditions are believed to be amongst the most common neuromuscular disorders, their precise prevalence (i.e. the number of cases in a particular population at a given time) is currently unknown."
+        }
+      ]
+    },
+    {
+      "text": "There is not enough information yet about the best way to manage pregnancy in women with central core disease.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, there remains considerable debate regarding the optimal timing and methodology for pregnancy termination as well as the utilization of anesthesia or sedatives."
+        }
+      ]
+    }
+  ]
+}

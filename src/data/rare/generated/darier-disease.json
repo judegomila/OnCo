@@ -1,0 +1,628 @@
+{
+  "orpha": "218",
+  "slug": "darier-disease",
+  "name": "Darier disease",
+  "synonyms": [
+    "Darier-White disease",
+    "Keratosis follicularis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:218",
+      "url": "https://www.orpha.net/en/disease/detail/218",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ettinger 2025: Darier disease: Current insights and challenges in pathogenesis and management",
+      "url": "https://doi.org/10.1111/jdv.20448",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Haber 2021: Management of Darier disease: A review of the literature and update",
+      "url": "https://doi.org/10.25259/ijdvl_963_19",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Ueltschi 2024: The use of photodynamic therapy in the management of darier disease and Hailey-Hailey disease: a systematic review",
+      "url": "https://doi.org/10.1007/s00403-024-03356-8",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Has 2026: Consensus Recommendations for Management of Darier Disease: A Practical Approach",
+      "url": "https://doi.org/10.1007/s13555-026-01838-3",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Evruke 2023: Diagnosis and management of vulvar Darier disease: A case report",
+      "url": "https://doi.org/10.1016/j.crwh.2023.e00545",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Takagi 2016: Darier disease",
+      "url": "https://doi.org/10.1111/1346-8138.13230",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Nellen 2017: Mendelian Disorders of Cornification Caused by Defects in Intracellular Calcium Pumps: Mutation Update and Database for Variants in ATP2A2 and ATP2C1 Associated with Darier Disease and Hailey-Hailey Disease",
+      "url": "https://doi.org/10.1002/humu.23164",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Zhang 2016: Novel MBTPS2 missense mutation causes a keratosis follicularis spinulosa decalvans phenotype: mutation update and review of the literature",
+      "url": "https://doi.org/10.1111/ced.12889",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Ambur 2022: Impaired calcium signalling and neuropsychiatric disorders in Darier disease: An exploratory review",
+      "url": "https://doi.org/10.1111/exd.14642",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "O'Brien 2020: Laser Treatment of Darier Disease: Report of Two Cases and Systematic Review of the Literature",
+      "url": "https://doi.org/10.34172/jlms.2020.63",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Labbouz 2026: Darier disease-A review highlighting new insights from the Darier Disease International Task Force",
+      "url": "https://doi.org/10.1111/jdv.70483",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Dreyfus 2021: Botulinum toxin injections as an effective treatment for patients with intertriginous Hailey-Hailey or Darier disease: an open-label 6-month pilot interventional study",
+      "url": "https://doi.org/10.1186/s13023-021-01710-x",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Inci 2024: Patients with Darier disease have an increased risk of keratinocyte carcinoma: a Swedish registry-based nationwide cohort study",
+      "url": "https://doi.org/10.1186/s13023-024-03497-z",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Gaikwad 2024: A Rare Case of Darier Disease Flaring Up During Pregnancy",
+      "url": "https://doi.org/10.7759/cureus.72176",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Darier disease is a rare inherited skin condition that causes scaly bumps in oily areas of the body. It is passed down in families and usually starts after puberty.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Darier disease is a rare autosomal dominant genodermatosis caused by mutations in the ATP2A2 gene encoding for sarcoendoplasmic reticulum Ca 2+ ATPase isoform 2. The skin disease is characterized by a chronic relapsing course with recurrent reddish-brown keratotic papules and plaques located mainly in seborrhoeic areas."
+      },
+      {
+        "src": "S5",
+        "quote": "Disease onset typically occurs after puberty, with environmental triggers and variable expressivity."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Darier disease is a rare, inherited skin condition caused by changes in the ATP2A2 gene. This gene makes a protein that helps control calcium levels inside cells. When this protein does not work properly, skin cells do not stick together well, leading to the characteristic bumps and scaly patches.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Darier disease is a rare autosomal dominant genodermatosis caused by mutations in the ATP2A2 gene encoding for sarcoendoplasmic reticulum Ca 2+ ATPase isoform 2."
+        },
+        {
+          "src": "S13",
+          "quote": "The disease arises from pathogenic variants in the ATP2A2 gene, which encodes sarco/endoplasmic reticulum Ca 2+ -ATPase isoform 2 (SERCA2), leading to disrupted calcium homeostasis and impaired desmosomal integrity."
+        }
+      ]
+    },
+    {
+      "text": "The condition follows a chronic, relapsing course. Symptoms can be triggered by ultraviolet light, heat, or stress. Because the skin barrier is damaged, people with the condition are at higher risk for bacterial and viral skin infections.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The skin disease is characterized by a chronic relapsing course with recurrent reddish-brown keratotic papules and plaques located mainly in seborrhoeic areas. Due to chronic inflammation and epidermal barrier defects of the skin, patients often develop severe bacterial and viral superinfections."
+        },
+        {
+          "src": "S6",
+          "quote": "Lesions can be triggered by exposure to ultraviolet light, heat, or stress."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually made by looking at the skin and taking a small sample for a microscope. Genetic testing can confirm the diagnosis, but not everyone with the condition has a detectable change in the ATP2A2 gene. A family history of similar skin problems can also help point to the diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Diagnosis is primarily clinical, supported by family history, histopathology, cytodiagnosis, and, whenever possible, ATP2A2 genetic testing."
+        },
+        {
+          "src": "S8",
+          "quote": "In 12%-40% of DD patients and 12%-55% of HHD patients, no mutations in ATP2A2 or ATP2C1 are found."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on managing symptoms and preventing infections. Options include avoiding triggers, using moisturizers and antiseptics, and applying or taking certain medicines. For widespread skin problems, oral retinoids may be used. For localized and resistant skin lesions, physical therapies including laser therapy may be used.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "First-line management entails trigger avoidance, skin care using topical antiseptics, emollients, and anti-inflammatory agents, alongside symptomatic control. Topical treatments include corticosteroids, retinoids, and calcineurin inhibitors; systemic therapies (oral retinoids, immunomodulators) are indicated for moderate-to-severe or refractory disease."
+        },
+        {
+          "src": "S3",
+          "quote": "Oral retinoids were the most effective oral therapy and were prescribed in the cases of generalized Darier disease. For localized and resistant skin lesions, physical therapies including surgical excision, dermabrasion and CO2 laser ablation were the first line choices."
+        }
+      ]
+    },
+    {
+      "text": "Darier disease can affect more than just the skin. Some people experience neuropsychiatric disorders, such as intellectual disability, bipolar disorder, schizophrenia, and suicidality, and there is a higher risk of certain types of skin cancer.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "There is a high prevalence of neuropsychiatric disorders in patients affected by this condition, namely intellectual disability, bipolar disorder, schizophrenia, and suicidality."
+        },
+        {
+          "src": "S17",
+          "quote": "Patients with Darier disease had an increased relative risk of keratinocyte carcinoma (basal cell carcinoma and cutaneous squamous cell carcinoma combined) (hazard ratio [HR], 1.6, 95% confidence interval [CI], 1.0-2.5, P = 0.036)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, United Kingdom: 1-9 / 100 000. Point prevalence, Denmark: 1-9 / 100 000. Point prevalence, Slovenia: 1-9 / 100 000. Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Disease onset typically occurs after puberty, with environmental triggers and variable expressivity."
+        }
+      ],
+      "value": "After puberty"
+    },
+    {
+      "text": "A common symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pruritus: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Itching"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the ATP2A2 gene causes the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Darier disease is a rare autosomal dominant genodermatosis caused by mutations in the ATP2A2 gene encoding for sarcoendoplasmic reticulum Ca 2+ ATPase isoform 2."
+        }
+      ]
+    },
+    {
+      "text": "The disease arises from pathogenic variants in the ATP2A2 gene, leading to disrupted calcium homeostasis.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The disease arises from pathogenic variants in the ATP2A2 gene, which encodes sarco/endoplasmic reticulum Ca 2+ -ATPase isoform 2 (SERCA2), leading to disrupted calcium homeostasis and impaired desmosomal integrity."
+        }
+      ]
+    },
+    {
+      "text": "The disease arises from pathogenic variants in the ATP2A2 gene, leading to disrupted calcium homeostasis and impaired desmosomal integrity.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The disease arises from pathogenic variants in the ATP2A2 gene, which encodes sarco/endoplasmic reticulum Ca 2+ -ATPase isoform 2 (SERCA2), leading to disrupted calcium homeostasis and impaired desmosomal integrity."
+        }
+      ]
+    },
+    {
+      "text": "This leads to the build-up of scaly bumps on the skin, especially in areas that get oily or sweaty.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The skin disease is characterized by a chronic relapsing course with recurrent reddish-brown keratotic papules and plaques located mainly in seborrhoeic areas."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition often develops in childhood and persists through adolescence.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "DD often develops in childhood, persists through adolescence, and causes small papules predominantly in seborrheic areas such as the face, chest and back."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "The disease usually starts after puberty. It can be set off by things in the environment. How it shows can vary from person to person.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Disease onset typically occurs after puberty, with environmental triggers and variable expressivity."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    },
+    {
+      "text": "The condition follows a chronic, relapsing course.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The skin disease is characterized by a chronic relapsing course with recurrent reddish-brown keratotic papules and plaques located mainly in seborrhoeic areas."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main feature is the appearance of scaly bumps and patches, often in areas like the chest, back, face, and scalp.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Darier disease is an autosomal dominant disorder with hyperkeratotic papules affecting primarily seborrheic areas of the upper chest, back, forehead, scalp, nasolabial folds, ears, and, less frequently, the oral mucosa."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Changes to the nails are common, including abnormal nail morphology and subungual hyperkeratotic fragments.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal nail morphology: Very frequent (99-80%). Subungual hyperkeratotic fragments: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Nails",
+      "name": "Nails"
+    },
+    {
+      "text": "Some people may have hyperkeratotic papules inside their mouth.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Darier disease is an autosomal dominant disorder with hyperkeratotic papules affecting primarily seborrheic areas of the upper chest, back, forehead, scalp, nasolabial folds, ears, and, less frequently, the oral mucosa."
+        }
+      ],
+      "part": "Mouth",
+      "name": "Mouth"
+    },
+    {
+      "text": "There is a higher chance of experiencing neuropsychiatric disorders, such as intellectual disability, bipolar disorder, schizophrenia, and suicidality.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "There is a high prevalence of neuropsychiatric disorders in patients affected by this condition, namely intellectual disability, bipolar disorder, schizophrenia, and suicidality."
+        }
+      ],
+      "part": "Mental health",
+      "name": "Mental health"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular skin checks are important to look for signs of skin cancer, as people with Darier disease have a higher risk.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "In the meantime, dermatologists should be aware of the cancer risk in these patients and remain vigilant, as detecting cancer can be challenging in hyperkeratotic and/or eroded skin."
+        }
+      ],
+      "organ": "Skin",
+      "test": "Skin check",
+      "who": "Dermatologist",
+      "start": "Diagnosis",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A doctor will usually look at the skin and ask about family history to make a diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Diagnosis is primarily clinical, supported by family history, histopathology, cytodiagnosis, and, whenever possible, ATP2A2 genetic testing."
+        }
+      ]
+    },
+    {
+      "text": "A small sample of skin may be taken and looked at under a microscope to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A definitive diagnosis is obtained by a biopsy showing histological features such as acantholysis, suprabasal clefts, and \"corps rond and grains\"."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can be done, but it is not always positive. Some people with the condition do not have a detectable change in the ATP2A2 gene.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In 12%-40% of DD patients and 12%-55% of HHD patients, no mutations in ATP2A2 or ATP2C1 are found."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Hailey-Hailey disease is another condition. The major symptoms of Hailey-Hailey disease are vesicles and erosions in flexural skin.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "DD is mainly defined by warty papules in seborrheic and flexural areas, whereas the major symptoms of HHD are vesicles and erosions in flexural skin."
+        }
+      ],
+      "name": "Hailey-Hailey disease"
+    },
+    {
+      "text": "Keratosis follicularis spinulosa decalvans is a condition passed down through the X chromosome. It causes rough, scaly bumps around hair follicles and gradual hair loss. Changes in the MBTPS2 gene cause it.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Keratosis follicularis spinulosa decalvans (KFSD) is an X-linked condition characterized by keratotic follicular papules and progressive alopecia, which is caused by mutations in the MBTPS2 gene."
+        }
+      ],
+      "name": "Keratosis follicularis spinulosa decalvans"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Avoiding triggers like heat, humidity, and sunlight can help prevent flares.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients are advised to avoid aggravating factors such as high temperature, high humidity, UV radiation and mechanical irritation."
+        }
+      ],
+      "name": "Trigger avoidance",
+      "use": "Preventing flares",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "The first step in care is to avoid triggers. It also includes skin care with antiseptics, moisturisers, and anti-inflammatory creams. It helps control symptoms.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "First-line management entails trigger avoidance, skin care using topical antiseptics, emollients, and anti-inflammatory agents, alongside symptomatic control."
+        }
+      ],
+      "name": "Skin care",
+      "use": "First-line management",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Oral retinoids are the most effective tablets or capsules for this condition. They were given to people with widespread Darier disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Oral retinoids were the most effective oral therapy and were prescribed in the cases of generalized Darier disease."
+        }
+      ],
+      "name": "Oral retinoids",
+      "use": "Widespread skin problems",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Laser therapy can be used to treat stubborn, localized skin lesions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For localized and resistant skin lesions, physical therapies including surgical excision, dermabrasion and CO2 laser ablation were the first line choices."
+        },
+        {
+          "src": "S12",
+          "quote": "The most common adverse events came from CO 2 and Er:YAG lasers and included dyspigmentation, pain, and post-laser erythema and edema."
+        }
+      ],
+      "name": "Laser therapy",
+      "use": "Stubborn, localized lesions",
+      "watch": "Can cause changes in skin colour and pain",
+      "standing": "In use"
+    },
+    {
+      "text": "Botulinum toxin injections may help reduce sweating and improve symptoms in skin folds.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Botulinum toxin A proved effective within the first month in two-thirds of patients, taking all study parameters (itchiness, cutaneous pain, sweating and odour, infections, psychosocial impairment and quality of life) into account and persisted during the 6-month follow-up period."
+        }
+      ],
+      "name": "Botulinum toxin",
+      "use": "Reducing sweating in skin folds",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Darier disease is passed down in an autosomal dominant way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "What are the chances of my child inheriting this?"
+    },
+    {
+      "text": "Genetic counselling is recommended for people with the condition and their family members.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Genetic counseling should be offered to patients and at-risk relatives."
+        }
+      ],
+      "q": "Should I have genetic counselling?"
+    }
+  ],
+  "living": [
+    {
+      "text": "One woman reported that her skin condition flared up during each pregnancy.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "We report a unique case of multiple folliculitis encompassing the skin of the axilla, breasts, belly, and groin during pregnancy. This condition was associated with recurrent episodes of chronic DD that flared up during each pregnancy and was safely delivered vaginally."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Many people with this condition also have mental health or brain-related problems. These include learning difficulties, bipolar disorder, schizophrenia, and thoughts of suicide.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "There is a high prevalence of neuropsychiatric disorders in patients affected by this condition, namely intellectual disability, bipolar disorder, schizophrenia, and suicidality."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Avoiding triggers like heat and humidity can help manage symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients are advised to avoid aggravating factors such as high temperature, high humidity, UV radiation and mechanical irritation."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is there a cure?",
+      "a": {
+        "text": "Some sources say there is no cure, while others suggest that new treatments targeting the underlying cause may offer hope in the future.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Darier disease (DD) is a rare type of inherited keratinizing disorder with no definitive therapeutic approach."
+          },
+          {
+            "src": "S13",
+            "quote": "Emerging treatments that target the underlying molecular mechanisms offer promise for improved outcomes."
+          }
+        ]
+      },
+      "b": {
+        "text": "Some sources say there is no cure, while others suggest that new treatments targeting the underlying cause may offer hope in the future.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Darier disease (DD) is a rare type of inherited keratinizing disorder with no definitive therapeutic approach."
+          },
+          {
+            "src": "S13",
+            "quote": "Emerging treatments that target the underlying molecular mechanisms offer promise for improved outcomes."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the best treatment?",
+      "a": {
+        "text": "Some sources say oral retinoids are the most effective oral therapy, while others note that photodynamic therapy can induce remission but has many unanswered questions.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Oral retinoids were the most effective oral therapy and were prescribed in the cases of generalized Darier disease."
+          },
+          {
+            "src": "S4",
+            "quote": "Though results showed that PDT can induce disease remission for up to several months or years, there are many unanswered questions that need to be addressed before adopting PDT as a leading treatment option for those genodermatoses."
+          }
+        ]
+      },
+      "b": {
+        "text": "Some sources say oral retinoids are the most effective oral therapy, while others note that photodynamic therapy can induce remission but has many unanswered questions.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Oral retinoids were the most effective oral therapy and were prescribed in the cases of generalized Darier disease."
+          },
+          {
+            "src": "S4",
+            "quote": "Though results showed that PDT can induce disease remission for up to several months or years, there are many unanswered questions that need to be addressed before adopting PDT as a leading treatment option for those genodermatoses."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the chance of my child inheriting this condition?",
+        "What tests can confirm the diagnosis?",
+        "Who else in my family should be tested?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of this treatment?",
+        "How long will I need to take this medicine?",
+        "What should I do if my skin gets infected?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "How often should I have a skin check for cancer?",
+        "What can I do to look after my mental health?",
+        "Are there any new treatments being developed?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "In 12%-40% of Darier disease patients, no mutations in ATP2A2 are found.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In 12%-40% of DD patients and 12%-55% of HHD patients, no mutations in ATP2A2 or ATP2C1 are found."
+        }
+      ]
+    },
+    {
+      "text": "Large, randomised clinical trials are needed. These would compare how well and how safely all Darier disease treatments work. They would also help doctors agree on the best way to manage the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Large and randomized clinical trials are necessary for the comparison of the efficacy and the safety of all the treatments of Darier disease and settling a consensus for management."
+        }
+      ]
+    }
+  ]
+}

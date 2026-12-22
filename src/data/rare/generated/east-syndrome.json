@@ -1,0 +1,530 @@
+{
+  "orpha": "199343",
+  "slug": "east-syndrome",
+  "name": "EAST syndrome",
+  "synonyms": [
+    "Epilepsy-ataxia-sensorineural deafness-tubulopathy syndrome",
+    "Epilepsy-ataxia-sensorineural hearing loss-tubulopathy syndrome",
+    "SeSAME syndrome",
+    "Seizures-sensorineural deafness-ataxia-intellectual disability-electrolyte imbalance syndrome",
+    "Seizures-sensorineural hearing loss-ataxia-intellectual disability-electrolyte imbalance syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:199343",
+      "url": "https://www.orpha.net/en/disease/detail/199343",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Abdelhadi 2016: EAST syndrome: Clinical, pathophysiological, and genetic aspects of mutations in KCNJ10",
+      "url": "https://doi.org/10.1080/21675511.2016.1195043",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Celmina 2019: EAST/SeSAME syndrome: Review of the literature and introduction of four new Latvian patients",
+      "url": "https://doi.org/10.1111/cge.13374",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Lo 2022: EAST/SeSAME Syndrome and Beyond: The Spectrum of Kir4.1- and Kir5.1-Associated Channelopathies",
+      "url": "https://doi.org/10.3389/fphys.2022.852674",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "EAST syndrome is an inherited condition. It affects the brain, ears, and kidneys. It can cause seizures, unsteady movement, hearing loss, and the kidneys losing salt.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "EAST syndrome is a recently described autosomal recessive disorder secondary to mutations in KCNJ10 (Kir4.1), a gene encoding a potassium channel expressed in the brain, eye, ear and kidney. This condition is characterized by 4 cardinal features; Epilepsy, Ataxia, Sensorineural deafness, and (a renal salt-wasting) Tubulopathy, hence the acronym EAST syndrome."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "EAST syndrome is a rare inherited condition caused by changes in the KCNJ10 gene. It is defined by four main features: epilepsy, ataxia, sensorineural deafness, and a kidney problem that causes salt wasting.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "EAST syndrome is a recently described autosomal recessive disorder secondary to mutations in KCNJ10 (Kir4.1), a gene encoding a potassium channel expressed in the brain, eye, ear and kidney. This condition is characterized by 4 cardinal features; Epilepsy, Ataxia, Sensorineural deafness, and (a renal salt-wasting) Tubulopathy, hence the acronym EAST syndrome."
+        }
+      ]
+    },
+    {
+      "text": "Seizures typically begin in infancy, usually between 3 and 9 months of age. Ataxia, which is a lack of coordination, is present from early on and can make walking difficult. Some children have intellectual disability, though this can be hard to assess because of the other symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Seizures are typically infantile in onset with the first fit usually occurring between 3 to 9 months of age; however, there are reports of a possible episode in the neonatal period."
+        },
+        {
+          "src": "S2",
+          "quote": "Ataxia presented early in the majority of cases and was evident from when they were learning to walk, suggesting that ataxia from the outset is a feature of EAST syndrome."
+        },
+        {
+          "src": "S2",
+          "quote": "Intellectual disability, as discussed above, can be difficult to properly assessed due to the impaired communication in severely affected patients."
+        }
+      ]
+    },
+    {
+      "text": "The kidney problem is similar to Gitelman syndrome. The kidneys lose salt, potassium, and magnesium in the urine. This leads to low potassium levels and a condition called metabolic alkalosis. The body tries to compensate by increasing levels of renin and aldosterone.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "From a nephrological perspective EAST syndrome is very similar to Gitelman syndrome as biochemically there is hypokalaemic metabolic alkalosis, hypomagnesaemia and hypocalciuria as well as activation of the renin-angiotensin-aldosterone axis and loss of urinary sodium, potassium, chloride and magnesium."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for EAST syndrome. Treatment focuses on managing the symptoms, such as controlling seizures with medication and replacing the salt lost by the kidneys. The condition appears to be static, meaning it does not get worse, although one study reported a progressive course.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is no cure for this condition and management is focused on controlling seizure activity and on salt supplementation."
+        },
+        {
+          "src": "S2",
+          "quote": "EAST syndrome appears to be static or non-progressive in nature with no regression in attained milestones"
+        },
+        {
+          "src": "S3",
+          "quote": "In contrast to the majority of previous reports, we found a progressive course of the disorder in terms of hearing impairment and neurologic deficit."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 / 1 000 000"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: KCNJ10."
+        }
+      ],
+      "value": "KCNJ10"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or neonatal period"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child inherits two copies of a faulty KCNJ10 gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "EAST syndrome is an autosomal recessive disorder and all known EAST patients carry 2 mutant alleles of KCNJ10 ."
+        }
+      ]
+    },
+    {
+      "text": "In the brain, the faulty channel means potassium is not cleared properly, which lowers the threshold for seizures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Inadequate potassium clearance by these channels in glial cells of the brain lowers seizure threshold and thus epilepsy is a hallmark of EAST syndrome."
+        }
+      ]
+    },
+    {
+      "text": "In the inner ear, the faulty channel prevents the creation of the electrical potential needed for hearing, leading to deafness.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sensorineural hearing loss is the result of the failure to generate the endocochlear potential and high potassium concentration in the endolymph, a process vital for hearing."
+        }
+      ]
+    },
+    {
+      "text": "In the kidney, the faulty channel stops the tubules from reabsorbing salt and minerals, causing them to be lost in the urine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The renal salt-wasting seen in this condition is secondary to defective in potassium recycling and basolateral membrane depolarization in the distal nephron leading to impaired transepithelial electrolyte transport."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns may be well, but some have seizures in the neonatal period.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The majority were initially well with an uneventful neonatal period and first presentation to hospital was typically in the first few months of life either due to seizure activity, failure to thrive or an intercurrent illness with incidental biochemical abnormalities suggestive of a tubulopathy."
+        },
+        {
+          "src": "S2",
+          "quote": "Seizures are typically infantile in onset with the first fit usually occurring between 3 to 9 months of age; however, there are reports of a possible episode in the neonatal period."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborns"
+    },
+    {
+      "text": "Seizures usually start between 3 and 9 months of age.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Seizures are typically infantile in onset with the first fit usually occurring between 3 to 9 months of age; however, there are reports of a possible episode in the neonatal period."
+        }
+      ],
+      "age": "3-9 months",
+      "title": "Infancy"
+    },
+    {
+      "text": "Ataxia is evident when the child starts to learn to walk.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ataxia presented early in the majority of cases and was evident from when they were learning to walk, suggesting that ataxia from the outset is a feature of EAST syndrome."
+        }
+      ],
+      "age": "Toddler",
+      "title": "Toddler"
+    },
+    {
+      "text": "Biochemical problems with the kidneys are often noticed later in childhood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the majority of cases initial clinical presentation of this potassium channel defect is due to neurological symptoms (see above) with the biochemical aspects of this syndrome generally often noted only later in childhood."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Brain scans often show changes in the cerebellum, the part of the brain that controls balance.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the majority of cases, MRI of the brain detected pathological findings although normal brain MRI were reported in some."
+        },
+        {
+          "src": "S2",
+          "quote": "the majority showed abnormalities of the cerebellum which included subtle signal changes in the cerebellar dentate nuclei and cerebellar hypoplasia."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Causes sensorineural hearing loss, which means the inner ear or the nerve to the brain is affected. This can range from mild to severe.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sensorineural deafness is a consistent feature found in those with EAST syndrome."
+        },
+        {
+          "src": "S2",
+          "quote": "Severity of hearing impairment is variable from mild, in some cases undiagnosed until formal testing was undertaken as part of the study, to severe, necessitating bilateral hearing aids."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "The kidneys lose salt, potassium, and magnesium in the urine. This can lead to thirst and frequent urination.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "From a nephrological perspective EAST syndrome is very similar to Gitelman syndrome as biochemically there is hypokalaemic metabolic alkalosis, hypomagnesaemia and hypocalciuria as well as activation of the renin-angiotensin-aldosterone axis and loss of urinary sodium, potassium, chloride and magnesium."
+        },
+        {
+          "src": "S2",
+          "quote": "Other symptoms suggestive of renal salt wasting include salt craving, polydipsia, polyuria and enuresis."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "While vision is usually normal, tests of the electrical activity of the retina (electroretinograms) can be abnormal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is likely that KCNJ10 mutations impair the function of Müller cells also in humans as electroretinographic recordings in 4 EAST patients were reported as abnormal."
+        },
+        {
+          "src": "S4",
+          "quote": "However, no defects in vision have been reported in patients to date."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A diagnosis is made by genetic testing that finds mutations in the KCNJ10 gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "So far 26 patients have been reported, in whom mutations in the underlying gene KCNJ10 (also known as Kir4.1 ) have been identified."
+        }
+      ]
+    },
+    {
+      "text": "Brain scans may show subtle changes, but these can be missed if not looked for carefully. Hearing tests are needed to confirm the degree of hearing loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This highlights the difficulties of interpreting such subtle findings as normal variant or related to disease pathology when only seen in an isolated case."
+        },
+        {
+          "src": "S2",
+          "quote": "Severity of hearing impairment is variable from mild, in some cases undiagnosed until formal testing was undertaken as part of the study, to severe, necessitating bilateral hearing aids."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is another condition where the kidneys lose salt and minerals. It is very similar to the kidney problem in EAST syndrome, but it does not cause seizures, unsteady movement, or hearing loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The biochemical phenotype thus resembles Gitelman syndrome, another salt-losing tubulopathy of the distal convoluted tubule, and potentially also Bartter syndromes which are due to defective salt transport in the thick ascending limb of the loop of Henle."
+        },
+        {
+          "src": "S2",
+          "quote": "A key distinguishing feature between these conditions and EAST syndrome are the additional extrarenal manifestations, especially of the neurological system in the latter."
+        }
+      ],
+      "name": "Gitelman syndrome"
+    },
+    {
+      "text": "This is another salt-losing kidney condition. Like Gitelman syndrome, it does not have the brain and ear problems seen in EAST syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The biochemical phenotype thus resembles Gitelman syndrome, another salt-losing tubulopathy of the distal convoluted tubule, and potentially also Bartter syndromes which are due to defective salt transport in the thick ascending limb of the loop of Henle."
+        },
+        {
+          "src": "S2",
+          "quote": "A key distinguishing feature between these conditions and EAST syndrome are the additional extrarenal manifestations, especially of the neurological system in the latter."
+        }
+      ],
+      "name": "Bartter syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Antiepileptic drugs are used to control seizures. A range of different medicines have been used, and in some children the seizures are easily controlled, while in others they can be difficult to manage.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These generalized seizures, which may be primary or secondary generalized seizures, were mostly easily controlled by a broad-spectrum anticonvulsant."
+        },
+        {
+          "src": "S2",
+          "quote": "Seizure activity was controlled by a range of different anticonvulsants such as carbamazepine, oxcarbazepine, sodium valproate, lamotrigine, phenobarbital, phenytoin and diphenylhydantoin, however in a proportion of these children there was drug-resistant seizures of evident focal onset."
+        }
+      ],
+      "name": "Antiepileptic drugs",
+      "use": "To control seizures",
+      "watch": "Some children have drug-resistant seizures.",
+      "standing": "In use"
+    },
+    {
+      "text": "Salt, potassium, and magnesium supplements are given to replace what the kidneys lose. This helps to manage the low levels of these minerals in the blood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Oral sodium, potassium or magnesium supplementation is prescribed in almost all cases where serum levels were found to be low."
+        }
+      ],
+      "name": "Electrolyte supplementation",
+      "use": "To replace salt, potassium, and magnesium lost by the kidneys",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Hearing aids and mobility devices are used as part of the treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The treatment is based on antiepileptic drugs, electrolyte replacement, hearing aids and mobility devices."
+        }
+      ],
+      "name": "Hearing aids and mobility devices",
+      "use": "To support hearing and movement",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Potassium-sparing diuretics have been used in some patients to try to raise potassium levels. However, these can make the salt loss worse and may put patients at risk of low blood volume.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In attempt to normalize serum potassium levels, potassium sparing diuretics have been used in some patients. However such diuretic treatment compounds the renal salt loss and thus may put patients at risk of potentially life threatening hypovolemia."
+        }
+      ],
+      "name": "Potassium-sparing diuretics",
+      "use": "To try to normalize serum potassium levels",
+      "watch": "Can worsen salt loss and risk of low blood volume.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "EAST syndrome is inherited in an autosomal recessive way. This means a child must inherit two faulty copies of the KCNJ10 gene, one from each parent, to have the condition. Parents who carry one faulty copy are usually healthy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "EAST syndrome is an autosomal recessive disorder and all known EAST patients carry 2 mutant alleles of KCNJ10 ."
+        },
+        {
+          "src": "S2",
+          "quote": "As expected for most autosomal recessive conditions so far there is no reported symptomology or pathology in heterozygote relatives such as siblings and parents."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Most children need special support in school. Some children without intellectual disability can attend mainstream schools, but this is a minority.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In our experience, there are clearly patients without intellectual disability who attend mainstream schools without special support, but these are a minority."
+        },
+        {
+          "src": "S2",
+          "quote": "most patients do require special support in school."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "Ataxia can make walking unsteady and lead to falls. Some children are never able to walk independently because of the severity of their ataxia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In those that could walk, cerebellar dysfunction presented as characteristic broad-based ataxic gait, which resulted in unsteadiness and falls."
+        },
+        {
+          "src": "S2",
+          "quote": "Two children were never independently ambulant due to the severity of their ataxia."
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "The ataxia can make it hard for the child to communicate, which can be frustrating for them.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "in some patients the ataxia dramatically limits the ability of both oral and written communication, leading to enormous frustration of these patients and a potentially mistaken diagnosis of mental retardation."
+        }
+      ],
+      "title": "Communication"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does the condition get worse over time?",
+      "a": {
+        "text": "The condition appears to be static or non-progressive, meaning it does not get worse.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "EAST syndrome appears to be static or non-progressive in nature with no regression in attained milestones"
+          }
+        ]
+      },
+      "b": {
+        "text": "One study of four patients found a progressive course, with worsening hearing and neurological problems.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "In contrast to the majority of previous reports, we found a progressive course of the disorder in terms of hearing impairment and neurologic deficit."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "Could the symptoms be caused by a different condition, like Gitelman syndrome?",
+        "What does the genetic result mean for our family?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Which medicines are best for controlling the seizures?",
+        "How much salt and potassium does my child need to take?",
+        "What are the risks of the medicines we are using?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "Will my child's hearing or balance get worse over time?",
+        "What kind of support will my child need at school?",
+        "What should we watch out for at home?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood why some people with the same gene change have different symptoms. For example, some people with a specific mutation have mainly kidney problems, while others have the full set of symptoms including seizures and ataxia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the divergent clinical findings in the 3 patients identified so far with homozygous a167v mutations reflect this controversy, as 2 patients show predominantly renal manifestations (i.e., consistent with the heteromer hypothesis), whereas the other patient shows the complete EAST phenotype, including the neurological manifestations (i.e. consistent with the mistrafficking hypothesis)."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear what causes the ataxia. It may be due to subtle developmental effects, functional defects in potassium homeostasis, degenerative processes, or a combination thereof.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, it remains to be determined whether ataxia originates from subtle developmental effects, functional defects in K + homeostasis, degenerative processes, or, most likely, a combination thereof."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,560 @@
+{
+  "orpha": "2038",
+  "slug": "pulmonary-arteriovenous-malformation",
+  "name": "Pulmonary arteriovenous malformation",
+  "synonyms": [
+    "PAVM"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S2": {
+      "label": "Chick 2017: A Survey of Pulmonary Arteriovenous Malformation Screening, Management, and Follow-Up in Hereditary Hemorrhagic Telangiectasia Centers of Excellence",
+      "url": "https://doi.org/10.1007/s00270-017-1604-6",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Reichert 2016: Management of a solitary pulmonary arteriovenous malformation by video-assisted thoracoscopic surgery and anatomic lingula resection: video and review",
+      "url": "https://doi.org/10.1007/s00464-015-4337-0",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Lin 2020: Giant Neonatal Pulmonary Arteriovenous Malformation: An Imaging and Management Challenge",
+      "url": "https://doi.org/10.1016/j.case.2020.08.008",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Tuff-Gordon 2023: An analysis of sex differences in pulmonary arteriovenous malformation presentation, complications and management in a large, multinational registry of patients with hereditary haemorrhagic telangiectasia",
+      "url": "https://doi.org/10.1183/23120541.00751-2022",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Lee 2022: Pulmonary Arteriovenous Malformation and Its Vascular Mimickers",
+      "url": "https://doi.org/10.3348/kjr.2021.0417",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Hsu 2018: Embolisation for pulmonary arteriovenous malformation",
+      "url": "https://doi.org/10.1002/14651858.cd008017.pub5",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Li 2024: Massive hemothorax induced by pulmonary arteriovenous malformation rupture: a case report and literature review",
+      "url": "https://doi.org/10.1186/s13019-024-02867-9",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Hanley 2016: ACR Appropriateness Criteria Clinically Suspected Pulmonary Arteriovenous Malformation",
+      "url": "https://doi.org/10.1016/j.jacr.2016.03.020",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Yu 2025: Transarterial Embolization for Pulmonary Arteriovenous Malformation: A Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.1016/j.jvir.2025.03.011",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Lim 2025: Pulmonary arteriovenous malformation in children",
+      "url": "https://doi.org/10.1002/ppul.27354",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Anwar 2026: Evolving strategies in pulmonary arteriovenous malformation embolization",
+      "url": "https://doi.org/10.1186/s42155-026-00702-x",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Esplin 1997: Progression of pulmonary arteriovenous malformation during pregnancy: case report and review of the literature",
+      "url": "https://doi.org/10.1097/00006254-199704000-00022",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Pulmonary arteriovenous malformation is a blood vessel condition where arteries and veins in the lungs connect directly, bypassing the tiny capillaries. This causes blood to flow from the right side of the heart to the left without picking up oxygen, which can lead to low oxygen levels, bleeding, or paradoxical embolisation.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Pulmonary arteriovenous malformations (PAVMs) are direct connections of the pulmonary arterial and pulmonary venous systems. These abnormal connections bypass the pulmonary capillaries, where gas exchange occurs, and result in an intrapulmonary right-to-left shunt."
+      },
+      {
+        "src": "S7",
+        "quote": "Hypoxaemia, haemorrhage and paradoxical embolisation are some of the potentially serious complications associated with untreated PAVMs."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pulmonary arteriovenous malformations (PAVMs) are abnormal direct connections between the pulmonary artery and pulmonary vein that bypass the capillary network, creating a right-to-left shunt. They are frequently associated with hereditary hemorrhagic telangiectasia (HHT), with over 80% of PAVMs occurring in people with this condition.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Pulmonary arteriovenous malformation (AVM) is a vascular conglomerate that consists of feeding arteries, nidus, and draining veins. A nidus indicates a direct communication between the pulmonary artery and veins without a capillary network."
+        },
+        {
+          "src": "S8",
+          "quote": "Pulmonary AVMs affect 1 in 2500 (95% confidence interval: 1 in 1300 to 1 in 5600), and over 80% of these are associated with hereditary hemorrhagic telangiectasia."
+        }
+      ]
+    },
+    {
+      "text": "The condition can present at any age, from the neonatal period to late adulthood. Most cases are asymptomatic at the time of detection.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Depending on the size and number of PAVMs, the timing of presentation and symptoms can vary greatly from the neonatal period to late adulthood."
+        },
+        {
+          "src": "S14",
+          "quote": "A majority of patients are asymptomatic at the time of detection."
+        }
+      ]
+    },
+    {
+      "text": "Untreated pulmonary arteriovenous malformations carry risks of paradoxical embolism, leading to stroke or brain abscess. They can also cause low oxygen levels, coughing up blood, or bleeding into the chest cavity if the malformation ruptures.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "They are associated with substantial morbidity and mortality mainly from the effects of paradoxical emboli. Potential complications include stroke, cerebral abscess, pulmonary haemorrhage and hypoxaemia."
+        },
+        {
+          "src": "S11",
+          "quote": "PAVM can also rupture and penetrate into the lung parenchyma, bronchial trees, and pleural space, leading to corresponding symptoms such as hemoptysis, pulmonary hemorrhage, dyspnea, chest pain, and hemothorax."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is typically made using chest computed tomography. In people with hereditary haemorrhagic telangiectasia, screening is often done with a contrast bubble echocardiogram. If a shunt is detected, computed tomography is used for further investigation.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Pulmonary arteriovenous malformation screening in patients with HHT is commonly performed with transthoracic echocardiographic bubble study, followed by CT for positive cases."
+        },
+        {
+          "src": "S8",
+          "quote": "Multidetector CT is currently considered the most diagnostic and least invasive examination method."
+        }
+      ]
+    },
+    {
+      "text": "Transcatheter embolization is the standard treatment for pulmonary arteriovenous malformations. Surgery is an alternative option.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Endovascular embolization is the standard treatment, but long-term durability depends on anatomy, flow characteristics, device selection, embolization strategy, and follow-up definitions."
+        },
+        {
+          "src": "S3",
+          "quote": "Embolization is less invasive and has widely replaced surgery, but bears the risk of revascularization, recanalization and downstream migration of the device with paradoxical embolism."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Overall prevalence",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Pulmonary AVMs affect 1 in 2500 (95% confidence interval: 1 in 1300 to 1 in 5600), and over 80% of these are associated with hereditary hemorrhagic telangiectasia."
+        }
+      ],
+      "value": "1 in 2500"
+    },
+    {
+      "text": "Technical success of embolization",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Based on available data, technical successful malformation occlusion was achieved in 98.3% by the end of embolization procedures (95% confidence interval [CI], 97.4%-99.3%) among 1,468 patients for whom these data were reported."
+        }
+      ],
+      "value": "98.3%"
+    },
+    {
+      "text": "Risk of recurrence",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The pooled persistence rate during follow-up was 13.2% (95% CI, 9.8%-16.7%) based on 2,946 patients."
+        }
+      ],
+      "value": "13.2%"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A PAVM can burst. This can cause blood in the chest. This is rare but can be life-threatening. It needs quick hospital care.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Spontaneous hemothorax secondary to PAVM rupture is an uncommon complication that can be life-threatening if not promptly diagnosed and treated."
+        }
+      ],
+      "sign": "Blood in the chest (hemothorax)"
+    }
+  ],
+  "how": [
+    {
+      "text": "A genetic change in the ENG or ACVRL1 genes may be related to the development of abnormal links between lung arteries and veins.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "germline mutations in two major genes ( ENG and ACVRL1 ) in the transforming growth factor-beta pathway, which were recently discovered by genetic analyses of hereditary hemorrhagic telangiectasia, may be related to the development of abnormal communication between the pulmonary arteries and veins."
+        }
+      ]
+    },
+    {
+      "text": "These abnormal connections bypass the tiny capillaries where oxygen is normally added to the blood, creating a direct path from the high-pressure artery to the low-pressure vein.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "These abnormal connections bypass the pulmonary capillaries, where gas exchange occurs, and result in an intrapulmonary right-to-left shunt."
+        }
+      ]
+    },
+    {
+      "text": "Pulmonary arteriovenous malformations are associated with complications including stroke, brain abscess, pulmonary hemorrhage, and low oxygen levels.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "They are associated with substantial morbidity and mortality mainly from the effects of paradoxical emboli. Potential complications include stroke, cerebral abscess, pulmonary haemorrhage and hypoxaemia."
+        }
+      ]
+    },
+    {
+      "text": "A PAVM can rupture and penetrate into the lung tissue, airways, or chest cavity, leading to symptoms such as coughing up blood, pulmonary hemorrhage, shortness of breath, chest pain, and blood in the chest.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "PAVM can also rupture and penetrate into the lung parenchyma, bronchial trees, and pleural space, leading to corresponding symptoms such as hemoptysis, pulmonary hemorrhage, dyspnea, chest pain, and hemothorax."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Large pulmonary arteriovenous malformations can cause serious blood flow problems. This includes blood moving from the right side of the heart to the left side. It can also lead to a dangerous type of heart failure where the heart pumps too much blood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "When large, PAVMs can have severe hemodynamic consequences, including an obligatory right-to-left shunt and life-threatening high-output heart failure."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Neonatal"
+    },
+    {
+      "text": "In children, PAVMs are observed mainly in those with hereditary haemorrhagic telangiectasia (HHT). Most have no symptoms at the time of detection.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Pulmonary arteriovenous malformations (PAVMs) are rare abnormalities observed mainly in children with hereditary haemorrhagic telangiectasia (HHT). A majority of patients are asymptomatic at the time of detection."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Pulmonary arteriovenous malformations can grow during pregnancy. This happens because blood volume, heart output, and vein flexibility all increase.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Pulmonary arteriovenous malformations (PAVM) expand during pregnancy because of increases in blood volume, cardiac output, and venous distensibility."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "A pulmonary arteriovenous malformation may show signs like a heart murmur or a whooshing sound. The skin may turn blue. If the condition lasts a long time, fingers may become clubbed and blood cells may increase.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinically, this can manifest with a murmur, bruit, cyanosis, and if chronic as clubbing and polycythemia."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Potential complications of PAVM include stroke and cerebral abscess.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Potential complications include stroke, cerebral abscess, pulmonary haemorrhage and hypoxaemia."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The heart can be affected by the high volume of blood flowing through the shunt. In severe cases, this can lead to high-output heart failure, where the heart works too hard to pump blood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The large intrapulmonary right-to-left shunt and the left-to-right shunting at the PDA resulted in the unfavorable and life-threatening combination of ventilation-perfusion mismatch, systemic steal phenomenon, and progression to high-output heart failure."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "A PAVM can burst into the lung, airways, or chest space. This can cause coughing up blood, lung bleeding, shortness of breath, chest pain, or blood in the chest.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "PAVM can also rupture and penetrate into the lung parenchyma, bronchial trees, and pleural space, leading to corresponding symptoms such as hemoptysis, pulmonary hemorrhage, dyspnea, chest pain, and hemothorax."
+        }
+      ],
+      "part": "Chest cavity",
+      "name": "Chest cavity"
+    }
+  ],
+  "checks": [
+    {
+      "text": "For HHT patients with a negative bubble echo, 60% of experts suggest repeating the test in 5 years. 15% say no more screening is needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In HHT patients with initial negative screening echocardiogram, 60% recommended repeat screening contrast echocardiogram in 5 years, while 15% felt that no additional screening was necessary in these patients."
+        }
+      ],
+      "organ": "Lungs",
+      "test": "Contrast echocardiogram",
+      "who": "People with HHT and a negative initial screen",
+      "start": "After initial negative screen",
+      "repeat": "In 5 years"
+    },
+    {
+      "text": "Long-term checks are essential for people with pulmonary arteriovenous malformations. This helps find malformations early.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Longer term surveillance is also essential, to enable timely identification and management of PAVMs."
+        }
+      ],
+      "organ": "Lungs",
+      "test": "Surveillance",
+      "who": "People with PAVMs",
+      "start": "After diagnosis or treatment",
+      "repeat": "Long-term"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "If pulmonary arteriovenous malformations are present, tiny bubbles from a saline injection into an arm vein skip the lung filters. These bubbles are then seen in the left side of the heart.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the presence of PAVMs, microbubbles from agitated saline injected into a peripheral intravenous line bypass the pulmonary capillaries and are visualized in the left heart."
+        }
+      ]
+    },
+    {
+      "text": "A scan called multidetector CT is now seen as the best and least invasive way to check for PAVM.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Multidetector CT is currently considered the most diagnostic and least invasive examination method."
+        }
+      ]
+    },
+    {
+      "text": "A test called cardiac catheterization can give a firm diagnosis by taking pictures of the lung blood vessels. It can also treat the problem by blocking it with a device or a coil.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cardiac catheterization allows definitive diagnosis by direct pulmonary angiography and treatment by device and coil occlusion."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Anomalous pulmonary vein",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The anomalous pulmonary vein is most frequently misdiagnosed as pulmonary AVM because the dilated and tortuous anomalous collateral draining channel is similar to the dilated draining vein from pulmonary AVM on CT."
+        }
+      ],
+      "name": "Anomalous pulmonary vein"
+    },
+    {
+      "text": "On a CT scan or a test that uses dye to show blood vessels, a swelling in a lung artery can look like a pulmonary arteriovenous malformation if it is near the edge of the lung and has no known cause.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "On CT or conventional angiography, they can be confused with pulmonary AVM if peripherally located and without any underlying cause."
+        }
+      ],
+      "name": "Pulmonary artery aneurysm"
+    },
+    {
+      "text": "A tangle of blood vessels in the pleura or mediastinum, sitting near the lung lining, can look like a pulmonary AVM on scans.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Pleural or mediastinal AVM, which presents as a peripherally located vascular tangle abutting the pleural surface, may also mimic subpleural pulmonary AVM."
+        }
+      ],
+      "name": "Extrapulmonary AVM"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Blocking the blood vessel with a catheter is the usual treatment. How well it lasts depends on the shape of the vessels, blood flow, the tools used, the method, and how follow-up is defined.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Endovascular embolization is the standard treatment, but long-term durability depends on anatomy, flow characteristics, device selection, embolization strategy, and follow-up definitions."
+        }
+      ],
+      "name": "Transcatheter embolization",
+      "use": "To close the PAVM",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Blocking the feeding artery is the main treatment. A small cut to remove part of the lung, using video-assisted thoracoscopic surgery, can be an option, especially for a single large malformation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although interventional embolism of the feeding artery of a pulmonary arteriovenous malformation is the current therapeutic gold standard, minimally invasive anatomic lung resection by video-assisted thoracoscopic surgery can be considered, especially for the treatment of solitary large arteriovenous malformations."
+        }
+      ],
+      "name": "Surgery (VATS or lobectomy)",
+      "use": "To remove the PAVM",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "People with PAVMs are advised to have genetic tests. This is because HHT is linked to blood vessel problems in the brain and other organs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genetic testing is recommended for patients with PAVM, as HHT is associated with cerebral and visceral vascular lesions."
+        }
+      ],
+      "name": "Genetic testing",
+      "use": "To check for HHT",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Most PAVMs are present from birth and are closely linked to hereditary haemorrhagic telangiectasia (HHT), also called Osler-Weber-Rendu syndrome. It is passed down in an autosomal dominant way.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Most PAVMs are congenital and closely associated with hereditary haemorrhagic telangiectasia (HHT), also known as Osler-Weber-Rendu syndrome. It is an autosomal dominant inherited disease."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    },
+    {
+      "text": "Early checks for PAVMs are advised for children with HHT, or those at risk of it, who have no symptoms.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Early screening for PAVMs is recommended in asymptomatic children with HHT or those at risk for HHT."
+        }
+      ],
+      "q": "Should my family members be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "PAVMs can grow during pregnancy because blood volume, heart output, and vein stretchiness all increase.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Pulmonary arteriovenous malformations (PAVM) expand during pregnancy because of increases in blood volume, cardiac output, and venous distensibility."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "One possible cause of a burst is strong emotion. This may raise blood flow to the lungs and cause sudden pressure changes in the chest. This may push blood harder against the PAVM wall and make a weak spot burst and bleed.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The reason for this rupture may be that the patient’s emotional excitement led to an increase in pulmonary circulation and an abrupt fluctuation in intrathoracic pressure, which increased the force of blood flow on the wall of PAVM and caused the weak part of PAVM to rupture and bleed, as described in the literature."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should PAVMs with a feeding artery less than 3 mm be treated?",
+      "a": {
+        "text": "Most experts treat PAVMs with a feeding artery under 3 mm. More than half treat those under 2 mm.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Eighty percentages of respondents treat PAVMs with feeding artery less than 3 mm, and 52% treat feeders less than 2 mm."
+          }
+        ]
+      },
+      "b": {
+        "text": "Some guidelines say to treat PAVMs with a feeding artery as small as 2 mm. They also say to treat them if they grow or cause symptoms.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "Transcatheter embolization is indicated when any of the following criteria are met: 1) any technically feasible pulmonary AVM with a feeding artery diameter as low as 2 mm, 2) measurable increase in the size of the pulmonary AVM, or 3) paradoxical emboli or symptomatic hypoxemia."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Is my PAVM associated with HHT, and should I have genetic testing?",
+        "What is the size of my PAVM, and does it need treatment now?",
+        "What are the risks of leaving my PAVM untreated?"
+      ]
+    },
+    {
+      "when": "Before treatment",
+      "qs": [
+        "What are the benefits and risks of embolization for my specific PAVM?",
+        "What type of device (coil or plug) will be used, and why?",
+        "What should I expect after the procedure, and how will I know if it was successful?"
+      ]
+    },
+    {
+      "when": "Long-term follow-up",
+      "qs": [
+        "How often will I need follow-up scans, and what are they looking for?",
+        "What symptoms should I watch for that might mean my PAVM has recurred?",
+        "Are there any activities I should avoid to reduce the risk of complications?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The cause of pulmonary AVMs is not clear.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The etiology of pulmonary AVM remains unclear."
+        }
+      ]
+    },
+    {
+      "text": "There is no agreement on how to screen, treat, or follow up PAVMs, so more research and clear guidelines are needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Conclusion There is inconsistency in practice regarding PAVM screening, management, and follow-up, suggesting a need for further research and guideline development."
+        }
+      ]
+    }
+  ]
+}

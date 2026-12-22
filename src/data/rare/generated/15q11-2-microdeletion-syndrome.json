@@ -1,0 +1,749 @@
+{
+  "orpha": "261183",
+  "slug": "15q11-2-microdeletion-syndrome",
+  "name": "15q11.2 microdeletion syndrome",
+  "synonyms": [
+    "15q11.2 BP1-BP2 microdeletion syndrome",
+    "Del(15)(q11.2)",
+    "Monosomy 15q11.2"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:261183",
+      "url": "https://www.orpha.net/en/disease/detail/261183",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Fifirig 2025: Congenital heart disease presentations in the 15q11.2 microdeletion syndrome",
+      "url": "https://doi.org/10.3389/fgene.2025.1535732",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Yu 2026: Prenatal diagnosis and estimated penetrance of 15q11.2 BP1-BP2 microdeletion syndrome in a Chinese cohort: a retrospective study and literature review",
+      "url": "https://doi.org/10.1186/s40246-026-00997-w",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Butler 2017: Clinical and genetic aspects of the 15q11.2 BP1-BP2 microdeletion disorder",
+      "url": "https://doi.org/10.1111/jir.12382",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Butler 2019: Magnesium Supplement and the 15q11.2 BP1-BP2 Microdeletion (Burnside-Butler) Syndrome: A Potential Treatment?",
+      "url": "https://doi.org/10.3390/ijms20122914",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Jiang 2023: Prenatal diagnosis of 15q11.2 microdeletion fetuses in Eastern China: 21 case series and literature review",
+      "url": "https://doi.org/10.1080/14767058.2023.2262700",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Chen 2026: Prenatal diagnosis and pregnancy outcome of fetuses with 15q11.2 BP1-BP2 microdeletion syndrome: a single-center retrospective study of 34 cases",
+      "url": "https://doi.org/10.1186/s12887-026-07073-1",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "15q11.2 microdeletion syndrome is a genetic condition caused by a small missing piece of chromosome 15. It can affect development and the heart, but many people with the deletion have no or only mild signs.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "The 15q11.2 (BP1-BP2) microdeletion, which contains four evolutionarily conserved genes: NIPA1 , NIPA2 , CYFIP1, and TUBGCP5 . The deletion causes a syndrome which includes developmental delays and multiple anatomical malformations including CHD."
+      },
+      {
+        "src": "S2",
+        "quote": "The presentation of the 15q11.2 microdeletion syndrome indicates a low penetrance for abnormal phenotypes caused by the deletion."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The 15q11.2 BP1-BP2 microdeletion removes a region of about 500 kilobases on chromosome 15 that contains four genes: NIPA1, NIPA2, CYFIP1 and TUBGCP5. It is a recurrent copy number variant found in about 0.5% to 1% of the general population, but only a minority of carriers show clinical signs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The BP1-BP2 region spans approximately 500 kb and contains four highly evolutionarily conserved and non-imprinted genes, NIPA1 , NIPA2 , CYFIP1, and TUBGCP5, as shown in ."
+        },
+        {
+          "src": "S2",
+          "quote": "BP1-BP2 CNVs have an overall prevalence of 0.5%–1%."
+        },
+        {
+          "src": "S2",
+          "quote": "The presentation of the 15q11.2 microdeletion syndrome indicates a low penetrance for abnormal phenotypes caused by the deletion."
+        }
+      ]
+    },
+    {
+      "text": "Clinical features are grouped into five areas: growth and development, facial and body features, intelligence and learning, behaviour and mental health, and other medical problems. Developmental delay and speech delay are the most common findings, reported in around 73% and 67% of cases respectively in one review.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical symptoms of the BP1-BP2 microdeletion syndrome have been grouped into five main subcategories: (1) growth and development, (2) dysmorphic features, (3) intelligence and academic achievement, (4) behavioural and psychiatric problems, and (5) other related medical concerns."
+        },
+        {
+          "src": "S4",
+          "quote": "Reported findings in this condition include developmental delays (73% of cases) and language impairment (67%) followed by motor delay (42%), attention deficit disorder/attention deficit hyperactivity disorder (35%) and autism spectrum disorder (27%)."
+        }
+      ]
+    },
+    {
+      "text": "Congenital heart disease occurs in roughly 10% to 30% of people with the deletion, depending on the study. Defects range from small holes between heart chambers to more complex malformations. Heart problems may be missed if cardiac monitoring is not done after diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In most cohorts the prevalence of CHD for individuals with the 15q11.2 microdeletion ranges from 10% to 30%."
+        },
+        {
+          "src": "S2",
+          "quote": "The abnormalities presented ranges from mild, such as ventricular septal defect (VSD) and atrial septal defect (ASD), to severe malformations such as TOF."
+        },
+        {
+          "src": "S2",
+          "quote": "CHD occurrence may be underestimated in patients partly due to the characteristics of the deletion and partly due to the lack of cardiac monitoring following diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "The deletion is inherited with incomplete penetrance. Around 50% to 80% of people inherit it from a parent who appears healthy, while 5% to 20% of deletions arise as a new change. One challenge is the frequent inheritance from an unaffected parent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Where parental data is available, approximately 50%–80% of individuals inherit the BP1-BP2 deletion from an apparently healthy parent, while approximately 15%–30% inherit the deletion from an affected parent."
+        },
+        {
+          "src": "S2",
+          "quote": "The de novo occurrence of the deletion ranges in frequency between 5% and 20%."
+        },
+        {
+          "src": "S2",
+          "quote": "One such challenge is the frequent inheritance from an unaffected parent."
+        }
+      ]
+    },
+    {
+      "text": "In a Chinese cohort of prenatally identified fetuses, none of the children followed after birth showed developmental abnormalities, giving an observed penetrance of 0% in that small group. A broader review of prenatally diagnosed cases found abnormalities in 12 of 77 live-born children, and 5.5% when restricted to studies with standardised paediatric follow-up.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Postnatal follow-up ranging from 3 months to 3 years and 8 months revealed no developmental or growth abnormalities among live-born children (penetrance 0%)."
+        },
+        {
+          "src": "S3",
+          "quote": "postnatal phenotypic abnormalities were reported in 12 of 77 live-born children."
+        },
+        {
+          "src": "S3",
+          "quote": "When the analysis was restricted to cases with standardized pediatric follow-up (n = 55), the penetrance decreased to 5.5%."
+        }
+      ]
+    },
+    {
+      "text": "The deletion is classified as a pathogenic copy number variant by ClinGen, but its estimated penetrance of about 10.4% and wide variation in symptoms make it a variant of uncertain significance in some contexts. A model estimated penetrance at 1.3%. These differences matter for how the result is reported and explained to families.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although the ClinGen database has rated it as a pathogenic copy number variation (CNV) in 2021, its estimated penetrance of approximately 10.4%, together with marked phenotypic heterogeneity, poses substantial challenges for prenatal genetic counseling."
+        },
+        {
+          "src": "S3",
+          "quote": "Under this model, the penetrance of the 15q11.2 BP1-BP2 microdeletion was recalculated as 1.3% (95% confidence interval: 1.0–1.6%), substantially lower than earlier estimates"
+        },
+        {
+          "src": "S2",
+          "quote": "The 15q11.2 deletion remains classified as a VUS and presents unique challenges when counselling, similar to other genetic syndromes with variable expressivity and low penetrance."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common the deletion is in the general population",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "BP1-BP2 CNVs have an overall prevalence of 0.5%–1%."
+        }
+      ],
+      "value": "0.5%, 1%"
+    },
+    {
+      "text": "How often developmental delay is reported in people with the deletion",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Reported findings in this condition include developmental delays (73% of cases) and language impairment (67%)"
+        }
+      ],
+      "value": "73%"
+    },
+    {
+      "text": "How often congenital heart disease is reported in people with the deletion",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In most cohorts the prevalence of CHD for individuals with the 15q11.2 microdeletion ranges from 10% to 30%."
+        }
+      ],
+      "value": "10%, 30%"
+    },
+    {
+      "text": "Estimated chance that the deletion causes clinical signs, using a revised model",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Under this model, the penetrance of the 15q11.2 BP1-BP2 microdeletion was recalculated as 1.3% (95% confidence interval: 1.0–1.6%)"
+        }
+      ],
+      "value": "1.3%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The genes are involved in nerve growth and connections in the central nervous system.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "All these four genes are expressed in the central nervous system, involved in axonal growth and neural connectivity."
+        }
+      ]
+    },
+    {
+      "text": "In some people this leads to delays in speech, movement or learning, and in others to behaviour or attention problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Reported findings in this condition include developmental delays (73% of cases) and language impairment (67%) followed by motor delay (42%), attention deficit disorder/attention deficit hyperactivity disorder (35%) and autism spectrum disorder (27%)."
+        }
+      ]
+    },
+    {
+      "text": "The deletion can also affect heart development, causing holes between heart chambers or other structural problems present at birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The abnormalities presented ranges from mild, such as ventricular septal defect (VSD) and atrial septal defect (ASD), to severe malformations such as TOF."
+        }
+      ]
+    },
+    {
+      "text": "Because not everyone with the deletion shows signs, the same genetic change can look very different from one person to another.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Individuals with the 15q11.2 microdeletion display a high degree of phenotypic heterogeneity and low penetrance."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth, the deletion can be found on chromosomal microarray. Ultrasound may show a heart defect, increased nuchal translucency, or other findings.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The microdeletion is typically identified by CMA, with reported prenatal detection rates ranging from 0.2% to 0.7% of all invasive diagnostic samples."
+        },
+        {
+          "src": "S3",
+          "quote": "Congenital heart defects were the most frequently reported structural anomalies, while increased nuchal translucency represented the most common soft marker."
+        }
+      ],
+      "age": "Prenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "In infancy, some children show delays in development. Speech delay is particularly common.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Speech delay is particularly widespread, as it was observed in almost all individuals old enough to develop speech at the time of the study."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "In childhood, learning difficulties such as dyslexia, memory problems and attention problems may become more apparent at school. Behavioural and psychiatric conditions such as autism spectrum disorder or attention deficit hyperactivity disorder may also be diagnosed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These studies reported lower scores on memory tests, reading and writing difficulties caused by dyslexia and dyspraxia, difficulties in rapid adaptation in various tests, lower higher education attendance and lower IQ with frequencies up to 30%."
+        },
+        {
+          "src": "S2",
+          "quote": "Some of the associated conditions include autism spectrum disorder (Asd), Asperger's, schizophrenia, post-traumatic stress disorder (PTSD), attention deficit disorder (ADD), OCD, self-injurious behaviours, violent tantrums, and paranoid psychosis."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Developmental delay, speech and language delay, intellectual disability, learning difficulties, memory problems, attention problems, autism spectrum disorder, seizures, and abnormal brain imaging such as a thicker cerebral cortex.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Motor delay: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Memory impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thick cerebral cortex: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Attention deficit hyperactivity disorder: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dyslexia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Brain imaging abnormality: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Autism: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Schizophrenia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "Congenital heart disease including ventricular septal defect, atrial septal defect, tetralogy of Fallot, coarctation of the aorta and total anomalous pulmonary venous return.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal heart morphology: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ventricular septal defect: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Atrial septal defect: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tetralogy of Fallot: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Coarctation of aorta: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Total anomalous pulmonary venous return: Very rare (<4-1%)."
+        },
+        {
+          "src": "S2",
+          "quote": "The abnormalities presented ranges from mild, such as ventricular septal defect (VSD) and atrial septal defect (ASD), to severe malformations such as TOF."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Some people have a broad forehead, unusual ear shape, palate differences, or a small head (microcephaly). These features are not present in everyone.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal palate morphology: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal pinna morphology: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal facial shape: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Broad forehead: Occasional (29-5%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Individuals with the 15q11.2 microdeletion do not display a typical craniofacial phenotype–commonly it is described as “dysmorphic features” in the literature – which is present in around 40%–50% of cohorts."
+        }
+      ],
+      "part": "Face and body",
+      "name": "Face and body"
+    },
+    {
+      "text": "Motor delay, poor coordination, unsteady posture and ataxia (difficulty with balance and coordination) can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Motor delay: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ataxia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Postural instability: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Poor coordination: Occasional (29-5%)."
+        }
+      ],
+      "part": "Movement",
+      "name": "Movement"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Routine postnatal developmental monitoring is recommended for children born after a prenatal diagnosis of the deletion.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "careful evaluation of major structural anomalies should be ensured, and routine postnatal developmental monitoring should be maintained."
+        }
+      ],
+      "organ": "Development",
+      "test": "Developmental monitoring",
+      "who": "Children with prenatal diagnosis",
+      "start": "After birth",
+      "repeat": "Routine"
+    },
+    {
+      "text": "Cardiac monitoring after diagnosis is important because heart problems may be missed if not checked.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CHD occurrence may be underestimated in patients partly due to the characteristics of the deletion and partly due to the lack of cardiac monitoring following diagnosis."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Cardiac monitoring",
+      "who": "People with the deletion",
+      "start": "After diagnosis",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The deletion is usually found by chromosomal microarray analysis, which can be done on invasive diagnostic samples during pregnancy or on newborns after birth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The microdeletion is typically identified by CMA, with reported prenatal detection rates ranging from 0.2% to 0.7% of all invasive diagnostic samples."
+        },
+        {
+          "src": "S2",
+          "quote": "Some of the recommended genetic testing for newborns with congenital defects include DNA microarrays and multiplex ligation-dependent probe amplification (MLPA) which can identify chromosomal abnormalities including CNVs."
+        }
+      ]
+    },
+    {
+      "text": "The deletion is not always obvious on ultrasound. In one review, more than half of prenatally diagnosed cases had no ultrasound abnormality, so a normal scan does not rule out the deletion.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "More than half of the 15q11.2 microdeletion cases presented no abnormalities in prenatal ultrasound examination."
+        },
+        {
+          "src": "S3",
+          "quote": "No characteristic or syndrome-specific prenatal phenotype has been identified, underscoring the low predictive value of prenatal ultrasound for the neurodevelopmental risk associated with this microdeletion."
+        }
+      ]
+    },
+    {
+      "text": "The deletion can be inherited from a parent who looks healthy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Where parental data is available, approximately 50%–80% of individuals inherit the BP1-BP2 deletion from an apparently healthy parent"
+        },
+        {
+          "src": "S3",
+          "quote": "Among the 10 parents carrying the microdeletion, one father (case 8) reported delayed speech during early childhood but had no subsequent neurodevelopmental abnormalities in adulthood. The remaining carrier parents did not report any history of neurodevelopmental disorders or related clinical manifestations."
+        }
+      ]
+    },
+    {
+      "text": "The deletion is sometimes classified as a variant of uncertain significance, which means the result needs careful explanation. It is mainly tested for in people with neurodevelopmental disorders or syndromic congenital heart disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The 15q11.2 deletion remains classified as a VUS and presents unique challenges when counselling, similar to other genetic syndromes with variable expressivity and low penetrance."
+        },
+        {
+          "src": "S2",
+          "quote": "The 15q11.2 deletion is mainly tested for in patients with neurodevelopmental disorders or syndromic cases of CHD."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The inheritance pattern for the microdeletion varies between different study cohorts. Penetrance is low, so not everyone who inherits it will show signs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The inheritance pattern for the microdeletion varies between different study cohorts."
+        },
+        {
+          "src": "S2",
+          "quote": "The presentation of the 15q11.2 microdeletion syndrome indicates a low penetrance for abnormal phenotypes caused by the deletion."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Around 50% to 80% of people with the deletion inherit it from a parent who appears healthy. This means a parent can carry the deletion without obvious symptoms and still pass it on.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Where parental data is available, approximately 50%–80% of individuals inherit the BP1-BP2 deletion from an apparently healthy parent, while approximately 15%–30% inherit the deletion from an affected parent."
+        }
+      ],
+      "q": "Can a healthy parent pass it on?"
+    },
+    {
+      "text": "Between 5% and 20% of deletions arise as a new change (de novo), meaning neither parent has the deletion. In one study of 27 follow-up cases, 88.89% were inherited from a parent and 11.11% were de novo.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The de novo occurrence of the deletion ranges in frequency between 5% and 20%."
+        },
+        {
+          "src": "S8",
+          "quote": "Among the 27 follow-up cases, the 88.89% (24/27) were inherited from parents, while de novo cases were relatively few 11.11% (3/27)."
+        }
+      ],
+      "q": "How often is it a new change?"
+    },
+    {
+      "text": "Because penetrance is low, inheriting the deletion does not mean the child will definitely have symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The presentation of the 15q11.2 microdeletion syndrome indicates a low penetrance for abnormal phenotypes caused by the deletion."
+        }
+      ],
+      "q": "What is the chance for a child?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some children need extra support with reading, writing, memory or attention. Learning difficulties such as dyslexia are reported in up to 30% of cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These studies reported lower scores on memory tests, reading and writing difficulties caused by dyslexia and dyspraxia, difficulties in rapid adaptation in various tests, lower higher education attendance and lower IQ with frequencies up to 30%."
+        }
+      ],
+      "title": "School and learning"
+    },
+    {
+      "text": "Behavioural and psychiatric problems are reported in around 70% of people across various cohorts. These can include autism spectrum disorder, attention deficit disorder, obsessive compulsive disorder, self-injurious behaviour and schizophrenia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The microdeletion has also been linked with numerous behavioural and psychiatric problems, with an overall frequency of 70% across various cohorts."
+        },
+        {
+          "src": "S2",
+          "quote": "Some of the associated conditions include autism spectrum disorder (Asd), Asperger's, schizophrenia, post-traumatic stress disorder (PTSD), attention deficit disorder (ADD), OCD, self-injurious behaviours, violent tantrums, and paranoid psychosis."
+        }
+      ],
+      "title": "Behaviour and mental health"
+    },
+    {
+      "text": "In one small cohort, all children in follow-up demonstrated normal early development. Careful counselling and exclusion of other structural problems are important.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In our single-center cohort, all children in follow-up demonstrated normal early development, corresponding to an observed penetrance of 0% during early childhood follow-up."
+        },
+        {
+          "src": "S3",
+          "quote": "we suggest that the clinical implications of routinely reporting isolated 15q11.2 BP1-BP2 microdeletion in the prenatal setting may need to be interpreted with caution, while emphasizing careful exclusion of major structural abnormalities and comprehensive post-test counseling."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Some people have poor coordination, unsteady posture or ataxia. Motor delay is reported in around 42% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ataxia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Postural instability: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Poor coordination: Occasional (29-5%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Reported findings in this condition include developmental delays (73% of cases) and language impairment (67%) followed by motor delay (42%), attention deficit disorder/attention deficit hyperactivity disorder (35%) and autism spectrum disorder (27%)."
+        }
+      ],
+      "title": "Movement"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How likely is the deletion to cause symptoms?",
+      "a": {
+        "text": "One estimate puts penetrance at about 10.4%.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Although the ClinGen database has rated it as a pathogenic copy number variation (CNV) in 2021, its estimated penetrance of approximately 10.4%, together with marked phenotypic heterogeneity, poses substantial challenges for prenatal genetic counseling."
+          }
+        ]
+      },
+      "b": {
+        "text": "A model recalculated penetrance at 1.3%, suggesting earlier estimates may overstate the risk.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Under this model, the penetrance of the 15q11.2 BP1-BP2 microdeletion was recalculated as 1.3% (95% confidence interval: 1.0–1.6%), substantially lower than earlier estimates, suggesting that prior Bayesian-based approaches may overestimate individual-level risk"
+          }
+        ]
+      }
+    },
+    {
+      "q": "How common is congenital heart disease in people with the deletion?",
+      "a": {
+        "text": "In most cohorts, the prevalence of congenital heart disease for individuals with the 15q11.2 microdeletion ranges from 10% to 30%.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "In most cohorts the prevalence of CHD for individuals with the 15q11.2 microdeletion ranges from 10% to 30%."
+          }
+        ]
+      },
+      "b": {
+        "text": "Orphanet lists abnormal heart morphology as occasional (29-5%) and specific defects such as ventricular septal defect as very rare (<4-1%).",
+        "evidence": [
+          {
+            "src": "S1",
+            "quote": "Abnormal heart morphology: Occasional (29-5%)."
+          },
+          {
+            "src": "S1",
+            "quote": "Ventricular septal defect: Very rare (<4-1%)."
+          },
+          {
+            "src": "S1",
+            "quote": "Atrial septal defect: Very rare (<4-1%)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What does the size of the deletion mean for my child's outlook?",
+        "Should we test the parents to see if the deletion was inherited or is new?",
+        "What heart checks should we do, and how often?"
+      ]
+    },
+    {
+      "when": "During follow-up",
+      "qs": [
+        "What developmental milestones should we watch for, and who can help if we miss them?",
+        "What kind of speech, learning or behaviour support is available for my child?",
+        "How will we know if the deletion is affecting my child more than expected?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "If we have another child, what is the chance they will inherit the deletion?",
+        "What should we expect at school, and how can the school be involved?",
+        "Who can we talk to about mental health support as my child gets older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how the missing genes cause congenital heart disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The link between the 15q11.2 (BP1-BP2) microdeletion and CHD has been previously described in the literature but not explored in terms of mechanistic investigations."
+        },
+        {
+          "src": "S2",
+          "quote": "studies investigating approaches to reduction of CHD risk in affected families have not yet been possible due to the lack of a mechanistic understanding of the consequences of BP1-BP2 deletion on heart development."
+        }
+      ]
+    },
+    {
+      "text": "Long-term neurodevelopmental outcomes are not fully clear. Some features such as learning difficulties or subtle behavioural traits may only appear in later childhood or school age, so short follow-up may miss them.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Certain neurodevelopmental or neurobehavioral manifestations associated with the 15q11.2 BP1-BP2 microdeletion, such as learning difficulties or subtle behavioral traits, may become apparent only during later childhood or school age. Therefore, our findings mainly reflect early postnatal outcomes rather than long-term neurodevelopmental trajectories."
+        },
+        {
+          "src": "S3",
+          "quote": "Longer-term follow-up studies remain necessary to further clarify the neurodevelopmental impact of this microdeletion."
+        }
+      ]
+    },
+    {
+      "text": "Whether magnesium supplements can be a treatment option for this microdeletion syndrome is not yet proven. Controlled studies are needed.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "These observations require more attention from the medical community and should include controlled studies to determine if magnesium supplements could be a treatment option for this microdeletion syndrome"
+        }
+      ]
+    }
+  ]
+}

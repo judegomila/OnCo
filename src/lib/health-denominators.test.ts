@@ -35,8 +35,11 @@ const RECORDED: Array<{ id: string; total: number; label: string }> = [
   // products, hereditary syndromes, screening, registries, laws), 900 technologies with drawings and 3,154 organisations. These are
   // the kinds each gauge asks about, so the denominators grow; no target changed.
   { id: "sources", total: 22343, label: "Records with a primary source" },
-  { id: "backlinks", total: 21770, label: "Records with three or more relations" },
-  { id: "orphans", total: 21770, label: "Records something links to" },
+  // 21,770 to 26,310 on 22 December 2026: 664 rare-disease pages written on OnCo's own computer by an open model, with the
+  // label that says so (src/data/rare/generated), and the rounds since the last recording. Each is a record readers reach,
+  // the population these gauges count; they are not counted as reviewed, which takes a named person (data/reviews.ts).
+  { id: "backlinks", total: 26310, label: "Records with three or more relations" },
+  { id: "orphans", total: 26310, label: "Records something links to" },
   { id: "tldr", total: 22343, label: "TL;DRs that are full sentences" },
   { id: "summary", total: 22343, label: "Summaries of 300 characters or more" },
   { id: "cancer-depth", total: 453, label: "Cancers that reach a deep dive, their own or the parent's" },
@@ -93,10 +96,14 @@ const RECORDED: Array<{ id: string; total: number; label: string }> = [
   // 1,685 to 2,101 on 12 December 2026: the rare-disease pages (src/data/rare/generated), each a term record, and the
   // glossary rounds since. A reader of a rare disease wants the long version as much as for any term, so they are the
   // population this gauge asks about; their lookups come with the next scripts/fetch-term-wikipedia.ts run.
-  { id: "term-wikipedia", total: 2101, label: "Terms with a Wikipedia link, or checked and found to have none" },
+  // 2,101 to 2,937 on 22 December 2026: the open-model rare-disease pages, each a term record, the population this gauge
+  // asks about for the same reason as the 12 December pages above.
+  { id: "term-wikipedia", total: 2937, label: "Terms with a Wikipedia link, or checked and found to have none" },
   { id: "stale", total: 22343, label: "Records checked in the last 60 days" },
   { id: "kind-size", total: 18, label: "Open kinds with 25 or more records" },
-  { id: "reviewed", total: 21770, label: "Records a named human reviewer has signed off" },
+  // 21,770 to 26,310 on 22 December 2026: the open-model rare-disease pages, as for backlinks above. The population grows;
+  // none of them is counted as signed off, and the target is unchanged.
+  { id: "reviewed", total: 26310, label: "Records a named human reviewer has signed off" },
   { id: "simple", total: 22343, label: "Records with a simple explanation" },
   { id: "translations", total: 22343, label: "Records with a TL;DR in all eight languages" },
   { id: "provenance", total: 22343, label: "Records with git provenance" },

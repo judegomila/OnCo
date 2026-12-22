@@ -1,0 +1,654 @@
+{
+  "orpha": "829",
+  "slug": "adult-onset-still-disease",
+  "name": "Adult-onset Still disease",
+  "synonyms": [
+    "AOSD",
+    "Wissler-Fanconi syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:829",
+      "url": "https://www.orpha.net/en/disease/detail/829",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Néel 2018: Diagnostic and management of life-threatening Adult-Onset Still Disease: a French nationwide multicenter study and systematic literature review",
+      "url": "https://doi.org/10.1186/s13054-018-2012-2",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Gerfaud-Valentin 2016: Parenchymal lung involvement in adult-onset Still disease: A STROBE-compliant case series and literature review",
+      "url": "https://doi.org/10.1097/md.0000000000004258",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Tsuboi 2022: Activation mechanisms of monocytes/macrophages in adult-onset Still disease",
+      "url": "https://doi.org/10.3389/fimmu.2022.953730",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Ruscitti 2024: Systematic Review and Metaanalysis of Pharmacological Interventions in Adult-Onset Still Disease and the Role of Biologic Disease-Modifying Antirheumatic Drugs",
+      "url": "https://doi.org/10.3899/jrheum.2023-0995",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Masui-Ito 2017: Tocilizumab for uncontrollable systemic inflammatory response syndrome complicating adult-onset Still disease: Case report and review of literature",
+      "url": "https://doi.org/10.1097/md.0000000000007596",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Ikeda 2022: Heliotrope-like manifestation of adult-onset Still disease with macrophage activation syndrome: A case-based review",
+      "url": "https://doi.org/10.1111/1346-8138.16373",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Lequerré 2008: Interleukin-1 receptor antagonist (anakinra) treatment in patients with systemic-onset juvenile idiopathic arthritis or adult onset Still disease: preliminary experience in France",
+      "url": "https://doi.org/10.1136/ard.2007.076034",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "Colina 2011: The evolution of adult-onset Still disease: an observational and comparative study in a cohort of 76 Italian patients",
+      "url": "https://doi.org/10.1016/j.semarthrit.2010.12.006",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Pan 2003: Newly diagnosed adult-onset Still disease in pregnancy",
+      "url": "https://doi.org/10.1016/s0029-7844(03)00065-6",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Ruscitti 2022: Assessment of health-related quality of life in patients with adult onset Still disease: Results from a multicentre cross-sectional study",
+      "url": "https://doi.org/10.1097/md.0000000000029540",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Sumiyoshi 2020: Single-arm, open-label pilot intervention study to investigate an effect of oral 5-aminolevulinic acid plus sodium ferrous citrate on glucocorticoid reduction in patients with adult-onset Still disease: Study protocol for clinical trial (SPIRIT compliant)",
+      "url": "https://doi.org/10.1097/md.0000000000022708",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Adult-onset Still disease is a rare inflammatory condition that causes high fevers, a skin rash, and joint pain. It can affect the liver and spleen, and in some people it becomes life-threatening.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Adult-onset Still disease (AOSD) is a rare systemic inflammatory disorder."
+      },
+      {
+        "src": "S4",
+        "quote": "Adult onset Still disease (AOSD) is a systemic inflammatory disorder characterized by skin rash, spiking fever, arthritis, sore throat, lymphadenopathy, and hepatosplenomegaly."
+      },
+      {
+        "src": "S2",
+        "quote": "A few patients develop organ complications that can be life-threatening."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Adult-onset Still disease is a rare systemic inflammatory disorder of unknown cause. It typically presents with spiking fevers, a skin rash, and arthritis. The exact cause is not fully understood, but it involves an overactive immune response, particularly in macrophages and neutrophils, with low activity in natural killer cells.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Adult-onset Still disease (AOSD) is a rare systemic inflammatory disorder."
+        },
+        {
+          "src": "S4",
+          "quote": "Adult onset Still disease (AOSD) is a systemic inflammatory disorder characterized by skin rash, spiking fever, arthritis, sore throat, lymphadenopathy, and hepatosplenomegaly."
+        },
+        {
+          "src": "S4",
+          "quote": "Although the etiology of this disease has not been fully clarified, both innate and acquired immune responses could contribute to its pathogenesis."
+        },
+        {
+          "src": "S4",
+          "quote": "Hyperactivation of macrophages and neutrophils along with low activation of natural killer (NK) cells in innate immunity, as well as hyperactivation of Th1 and Th17 cells, whereas low activation of regulatory T cells (Tregs) in acquired immunity are involved in the pathogenic process of AOSD."
+        }
+      ]
+    },
+    {
+      "text": "The disease can be self-limited, intermittent, or chronic. A polyarthritis lasting more than six months is associated with a chronic joint course. Ferritin levels and disease activity scores are linked to how quickly the joint damage progresses. Some patients develop a severe complication called macrophage activation syndrome, which can be life-threatening.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Adult-onset Still's disease (AOSD) is a potentially crippling or life-threatening rare disease that may be self-limited, intermittent, and chronic."
+        },
+        {
+          "src": "S14",
+          "quote": "A polyarthritis persisting over 6 months is associated with the development of a chronic articular course, irrespective of the size of the involved joints."
+        },
+        {
+          "src": "S14",
+          "quote": "Ferritin level, as well disease activity score (DAS(28)), is associated with the rate of progression of the articular manifestations of the disease."
+        },
+        {
+          "src": "S4",
+          "quote": "In innate immunity, activation of monocytes/macrophages might play central roles in the development of AOSD and macrophage activation syndrome (MAS), a severe life-threating complication of AOSD."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is challenging because it is a diagnosis of exclusion. The diagnosis relies on clinical clues. In severe cases, the disease can mimic sepsis in the intensive care unit.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Adult-onset Still disease is a rare febrile disorder that can present for the first time during pregnancy. It is a diagnosis of exclusion with nonspecific laboratory results."
+        },
+        {
+          "src": "S2",
+          "quote": "AOSD should be recognized as a rare cause of sepsis mimic in patients with fever of unknown origin admitted to the ICU."
+        },
+        {
+          "src": "S2",
+          "quote": "The diagnosis relies on a few simple clinical clues."
+        }
+      ]
+    },
+    {
+      "text": "The long-term outlook is generally favorable. Quality of life can be affected by pain, fatigue, and physical limitations, even when the disease is not very active.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Long-term prognosis is favorable."
+        },
+        {
+          "src": "S16",
+          "quote": "HRQoL resulted to be altered in 53 AOSD patients compared to 53 age and gender matched HCs."
+        },
+        {
+          "src": "S16",
+          "quote": "AOSD patients showed an impairment of many SF-36 domains, HAQ, FACIT-F, EuroQoL, VAS state of health, VAS pain, and VAS fatigue when compared to matched HCs, despite a low or absent clinical expressiveness"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in France",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, France: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000 per year"
+    },
+    {
+      "text": "Most common signs",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Skin rash: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arthritis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fever: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Fever, rash, and arthritis"
+    },
+    {
+      "text": "Severe complication",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In innate immunity, activation of monocytes/macrophages might play central roles in the development of AOSD and macrophage activation syndrome (MAS), a severe life-threating complication of AOSD."
+        }
+      ],
+      "value": "Macrophage activation syndrome"
+    },
+    {
+      "text": "Treatment response",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Complete remission was 80% (95% CI 59-92%, I 2 36%), 73% (95% CI 58-84%, I 2 66%), and 77% (95% CI 29-97%, I 2 82%) and CS discontinuation was 57% (95% CI 29-81%, I 2 66%), 47% (95% CI 18-78%, I 2 79%), and 34% (95% CI 6-81%, I 2 59%), respectively, for TCZ, ANK, and CNK."
+        }
+      ],
+      "value": "High remission rates with biologics"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The immune system becomes overactive, especially in cells called macrophages and neutrophils.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hyperactivation of macrophages and neutrophils along with low activation of natural killer (NK) cells in innate immunity, as well as hyperactivation of Th1 and Th17 cells, whereas low activation of regulatory T cells (Tregs) in acquired immunity are involved in the pathogenic process of AOSD."
+        }
+      ]
+    },
+    {
+      "text": "This overactivity triggers the release of inflammatory signals, including interleukin-1 and interleukin-18.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Thereafter, IL-1β and IL-18 produced by activated monocytes/macrophages contribute to various clinical features in AOSD."
+        }
+      ]
+    },
+    {
+      "text": "These signals contribute to the body's inflammation, leading to fever, rash, and joint pain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Thereafter, IL-1β and IL-18 produced by activated monocytes/macrophages contribute to various clinical features in AOSD."
+        },
+        {
+          "src": "S4",
+          "quote": "Adult onset Still disease (AOSD) is a systemic inflammatory disorder characterized by skin rash, spiking fever, arthritis, sore throat, lymphadenopathy, and hepatosplenomegaly."
+        }
+      ]
+    },
+    {
+      "text": "In some people, the immune response becomes so strong that it causes a severe complication called macrophage activation syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In innate immunity, activation of monocytes/macrophages might play central roles in the development of AOSD and macrophage activation syndrome (MAS), a severe life-threating complication of AOSD."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The disease starts in adulthood, but it can also begin in older age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult, Elderly."
+        }
+      ],
+      "age": "Adult and elderly",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Swelling is very common. Over time, some people may develop a chronic course of joint problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Arthritis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint swelling: Very frequent (99-80%)."
+        },
+        {
+          "src": "S14",
+          "quote": "A polyarthritis persisting over 6 months is associated with the development of a chronic articular course, irrespective of the size of the involved joints."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "A salmon-pink rash is a hallmark sign. It usually appears during fevers and fades when the fever goes down.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Skin rash: Very frequent (99-80%)."
+        },
+        {
+          "src": "S7",
+          "quote": "Adult-onset Still disease (AOSD) is a rare systemic inflammatory disease of unknown etiology characterized by evanescent salmon-pink rash, fever spikes, arthralgia, and lymphadenopathy."
+        },
+        {
+          "src": "S9",
+          "quote": "Adult-onset Still disease (AOSD) has been typically associated with an evanescent skin rash that appears during febrile episodes."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Inflammation can affect the lungs. In rare cases, it can lead to a severe condition called acute respiratory distress syndrome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "AOSD + PLI was found in 3 out of the 57 patients with AOSD (5.3%) and the literature mentioned 27 patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Among these 30 AOSD + PLI cases, 12 presented an acute respiratory distress syndrome (ARDS) and the remaining 18 another PLI."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "The liver and spleen can become enlarged. Blood tests may show liver enzyme changes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Splenomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated circulating hepatic transaminase concentration: Frequent (79-30%)."
+        }
+      ],
+      "part": "Liver and spleen",
+      "name": "Liver and spleen"
+    },
+    {
+      "text": "The number of white blood cells is often high. Ferritin, a protein that stores iron, is usually very high. Some people may develop a severe blood disorder called macrophage activation syndrome.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Increased total leukocyte count: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Increased circulating ferritin concentration: Very frequent (99-80%)."
+        },
+        {
+          "src": "S4",
+          "quote": "In innate immunity, activation of monocytes/macrophages might play central roles in the development of AOSD and macrophage activation syndrome (MAS), a severe life-threating complication of AOSD."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "There is no single test for this condition. Doctors make the diagnosis by ruling out other causes of fever, rash, and joint pain, such as infections, cancers, and other autoimmune diseases.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "It is a diagnosis of exclusion with nonspecific laboratory results."
+        },
+        {
+          "src": "S7",
+          "quote": "The patient was diagnosed as AOSD after infection, malignancy, hematologic disorders, and other autoimmune diseases were excluded."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests often show high levels of ferritin, white blood cells, and inflammatory markers like C-reactive protein. In severe cases, ferritin levels can be very high.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Increased circulating ferritin concentration: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Increased total leukocyte count: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated circulating C-reactive protein concentration: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Serum ferritin was markedly high (median: 29,110 ng/mL)."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis can be missed if the rash is unusual.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "When a clinician encounters a female patient with heliotrope-like rash resembling those observed in dermatomyositis, the underrecognition of the skin manifestations may result in delayed diagnosis of AOSD."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition can look like a serious infection, such as sepsis. Doctors must rule out infections before making a diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "AOSD should be recognized as a rare cause of sepsis mimic in patients with fever of unknown origin admitted to the ICU."
+        },
+        {
+          "src": "S7",
+          "quote": "The patient was diagnosed as AOSD after infection, malignancy, hematologic disorders, and other autoimmune diseases were excluded."
+        }
+      ],
+      "name": "Infections"
+    },
+    {
+      "text": "Cancers are one of the conditions that must be ruled out when diagnosing this disease.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The patient was diagnosed as AOSD after infection, malignancy, hematologic disorders, and other autoimmune diseases were excluded."
+        }
+      ],
+      "name": "Cancers"
+    },
+    {
+      "text": "A rare type of rash in this condition can look like the rash of dermatomyositis, a muscle disease. This can lead to a delayed diagnosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "We describe the case of a Japanese woman with AOSD characterized by persistent pruritic lesions resembling those observed in heliotrope manifestation of dermatomyositis."
+        },
+        {
+          "src": "S9",
+          "quote": "When a clinician encounters a female patient with heliotrope-like rash resembling those observed in dermatomyositis, the underrecognition of the skin manifestations may result in delayed diagnosis of AOSD."
+        }
+      ],
+      "name": "Dermatomyositis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Corticosteroids are an important class of medication for this condition. They are used in people with life-threatening disease, and in people with lung involvement, where they were fully efficient in all but 3 patients.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Glucocorticoids are an important class of medication for patients with adult-onset Still disease (AOSD), however, relapse following glucocorticoid reduction and adverse events due to long-term effects of glucocorticoid are still problematic."
+        },
+        {
+          "src": "S2",
+          "quote": "All patients received corticosteroids."
+        },
+        {
+          "src": "S3",
+          "quote": "Corticosteroids were fully efficient in all but 3 patients."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Treatment for adult-onset Still disease",
+      "watch": "Relapse can occur when the dose is reduced, and long-term use can cause adverse events.",
+      "standing": "In use"
+    },
+    {
+      "text": "Tocilizumab is a biologic medicine that blocks interleukin-6. It has been shown to help many people achieve remission and reduce their need for steroids.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "For bDMARDs, tocilizumab (TCZ), anakinra (ANK), and canakinumab (CNK) had the most available data."
+        },
+        {
+          "src": "S6",
+          "quote": "Complete remission was 80% (95% CI 59-92%, I 2 36%), 73% (95% CI 58-84%, I 2 66%), and 77% (95% CI 29-97%, I 2 82%) and CS discontinuation was 57% (95% CI 29-81%, I 2 66%), 47% (95% CI 18-78%, I 2 79%), and 34% (95% CI 6-81%, I 2 59%), respectively, for TCZ, ANK, and CNK."
+        },
+        {
+          "src": "S7",
+          "quote": "We administered tocilizumab, an IL-6 receptor inhibitor, intravenously in addition to cyclosporine, prednisolone, plasma exchange, and continuous hemodiafiltration."
+        }
+      ],
+      "name": "Tocilizumab",
+      "use": "Treatment for adult-onset Still disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Anakinra is a biologic medicine. It has been shown to be highly effective.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Anakinra was highly effective."
+        },
+        {
+          "src": "S6",
+          "quote": "For bDMARDs, tocilizumab (TCZ), anakinra (ANK), and canakinumab (CNK) had the most available data."
+        },
+        {
+          "src": "S12",
+          "quote": "A total of 11 of the 15 AoSD patients achieved at least a 50% improvement for all disease markers (mean follow-up: 17.5 (11-27) months)."
+        },
+        {
+          "src": "S12",
+          "quote": "Two patients stopped anakinra due to severe skin reaction, and two patients due to infection: one visceral leishmaniasis and one varicella."
+        }
+      ],
+      "name": "Anakinra",
+      "use": "Treatment for adult-onset Still disease",
+      "watch": "Some people may stop taking it due to skin reactions or infections.",
+      "standing": "In use"
+    },
+    {
+      "text": "Canakinumab is a biologic medicine. It has shown high rates of remission in studies.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "For bDMARDs, tocilizumab (TCZ), anakinra (ANK), and canakinumab (CNK) had the most available data."
+        },
+        {
+          "src": "S6",
+          "quote": "Complete remission was 80% (95% CI 59-92%, I 2 36%), 73% (95% CI 58-84%, I 2 66%), and 77% (95% CI 29-97%, I 2 82%) and CS discontinuation was 57% (95% CI 29-81%, I 2 66%), 47% (95% CI 18-78%, I 2 79%), and 34% (95% CI 6-81%, I 2 59%), respectively, for TCZ, ANK, and CNK."
+        }
+      ],
+      "name": "Canakinumab",
+      "use": "Treatment for adult-onset Still disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravenous immunoglobulins are not effective for this condition and should not be used.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As second-line, intravenous immunoglobulins were ineffective."
+        },
+        {
+          "src": "S2",
+          "quote": "IVIgs should be abandoned."
+        }
+      ],
+      "name": "Intravenous immunoglobulins",
+      "use": "Not recommended",
+      "watch": "It has been shown to be ineffective.",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Methotrexate is sometimes used as an additional treatment to help reduce the need for steroids.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Immunosuppressive therapies such as methotrexate and biologics including tocilizumab are used in glucocorticoid-dependent patients with AOSD"
+        }
+      ],
+      "name": "Methotrexate",
+      "use": "To help reduce the need for steroids",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not inherited. It is not caused by a gene passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "This condition can first appear during pregnancy. With the right treatment, both the mother and the baby can do well.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Adult-onset Still disease is a rare febrile disorder that can present for the first time during pregnancy."
+        },
+        {
+          "src": "S15",
+          "quote": "Good maternal and fetal outcomes can be expected after initial diagnosis and treatment."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Even when the disease is not very active, people may feel tired, have pain, or find it hard to do physical tasks. This can affect work and social activities.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "AOSD patients showed an impairment of many SF-36 domains, HAQ, FACIT-F, EuroQoL, VAS state of health, VAS pain, and VAS fatigue when compared to matched HCs, despite a low or absent clinical expressiveness"
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do I need to rule out other causes of my symptoms?",
+        "How will you monitor my ferritin and inflammatory markers?",
+        "What are the signs that my disease is getting worse?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of my medicine, and how will you monitor them?",
+        "When can I expect to see an improvement?",
+        "What should I do if I have a fever or a new rash?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "How will you check for joint damage over time?",
+        "What are the signs of macrophage activation syndrome?",
+        "How will you help me manage fatigue and pain in daily life?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of this condition is not fully understood. Researchers are still studying how the immune system becomes overactive.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although the etiology of this disease has not been fully clarified, both innate and acquired immune responses could contribute to its pathogenesis."
+        }
+      ]
+    },
+    {
+      "text": "The best way to treat people who depend on steroids is still being studied. New treatments are being tested in clinical trials.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "no second-line treatments for patients with glucocorticoid dependence have been established yet."
+        }
+      ]
+    }
+  ]
+}

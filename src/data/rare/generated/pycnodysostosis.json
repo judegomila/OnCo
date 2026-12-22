@@ -1,0 +1,555 @@
+{
+  "orpha": "763",
+  "slug": "pycnodysostosis",
+  "name": "Pycnodysostosis",
+  "synonyms": [
+    "Pyknodysostosis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:763",
+      "url": "https://www.orpha.net/en/disease/detail/763",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bizaoui 2019: Pycnodysostosis: Natural history and management guidelines from 27 French cases and a literature review",
+      "url": "https://doi.org/10.1111/cge.13591",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Girbal 2013: Pycnodysostosis with novel gene mutation and severe obstructive sleep apnoea: management of a complex case",
+      "url": "https://doi.org/10.1136/bcr-2013-200590",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Bor 2011: Fracture management in pycnodysostosis: 27 years of follow-up",
+      "url": "https://doi.org/10.1097/bpb.0b013e328341bc6a",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "El-Mahallawy 2021: Pycnodysostosis: a case report and literature review concerning oral and maxillofacial complications and their management",
+      "url": "https://doi.org/10.1016/j.oooo.2021.05.001",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Jawa 2020: Pyknodysostosis: Report of a Rare Case and its Dental Management",
+      "url": "https://doi.org/10.5005/jp-journals-10005-1728",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Kamat 2015: Management of chronic suppurative osteomyelitis in a patient with pycnodysostosis by intra-lesional antibiotic therapy",
+      "url": "https://doi.org/10.4103/0976-9668.160043",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Taka 2022: Orthopedic Treatment of Pycnodysostosis: A Systematic Review",
+      "url": "https://doi.org/10.7759/cureus.24275",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "de 2021: Osteomyelitis of the jaws in patients with pycnodysostosis: a systematic review",
+      "url": "https://doi.org/10.1016/j.bjorl.2020.12.009",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Markatos 2018: Pycnodysostosis: the disease of Henri de Toulouse-Lautrec",
+      "url": "https://doi.org/10.1007/s00590-018-2233-8",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Moroni 2024: Pathological mandibular fracture complicated by osteonecrosis in an adult patient with pycnodysostosis: clinical report and review of the literature",
+      "url": "https://doi.org/10.1016/j.ejmg.2023.104904",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Manfredi 2016: Pycnodysostosis presenting as atypical stridor",
+      "url": "https://doi.org/10.1016/j.anorl.2015.06.005",
+      "kind": "review"
+    },
+    "S22": {
+      "label": "Jansen 2021: Increased Bone Resorption during Lactation in Pycnodysostosis",
+      "url": "https://doi.org/10.3390/ijms22041810",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Finnie 2026: Management of pregnancy in a woman with a new diagnosis of pycnodysostosis: A case report",
+      "url": "https://doi.org/10.1016/j.crwh.2026.e00796",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Pycnodysostosis is an inherited bone disorder characterized by osteosclerosis (increased bone density), short stature, acro-osteolysis (bone loss at the fingertips), facial features, and an increased risk of fractures.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Pycnodysostosis is a lysosomal autosomal recessive skeletal dysplasia characterized by osteosclerosis, short stature, acro-osteolysis, facial features and an increased risk of fractures."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The condition is characterized by sclerotic and fragile bone, shortened distal phalanges, and obtuse mandibular angle. Patients are at a significantly increased risk of fractures, often from minor trauma or spontaneously.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Pycnodysostosis (PYCD) is an autosomal recessive lysosomal storage disorder of the bone which leads to stereotypical abnormalities consisting of, but not limited to, sclerotic and fragile bone, shortened distal phalanges, and obtuse mandibular angle."
+        },
+        {
+          "src": "S11",
+          "quote": "A significant manifestation of PYCD is the high propensity for spontaneous or low-trauma fractures and the significant delay in healing which poses a considerable challenge for orthopedic treatment."
+        }
+      ]
+    },
+    {
+      "text": "People with pycnodysostosis may be more likely to get a bone infection in the jaw after surgery, especially after a tooth is removed. Taking antibiotics before and after surgery may help prevent this.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The findings of this review showed that patients with pycnodysostosis are more likely to develop osteomyelitis of the jaws after surgical procedures, especially tooth extraction which remains the main risk factor for its establishment."
+        },
+        {
+          "src": "S12",
+          "quote": "In addition, prophylactic antibiotic-therapy in the pre- and postoperative periods may prevent the development of osteomyelitis in pycnodysostosis."
+        }
+      ]
+    },
+    {
+      "text": "Intramedullary nailing and internal plate fixation are surgical approaches for fractures in pycnodysostosis. Long-term follow-up is essential due to slow bone healing.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Treatments that prioritize long-term fixation, such as intramedullary nailing or internal plate fixation, offer continuous support for the delayed bone healing in PYCD."
+        },
+        {
+          "src": "S11",
+          "quote": "Furthermore, secondary to the slow bone healing, long-term follow-up is crucial to monitor treatment success or if alternative treatment is necessary."
+        }
+      ]
+    },
+    {
+      "text": "Other systemic features can include obstructive sleep apnea, endocrine alterations, and cytopenia (low blood cell counts).",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Other complications are obstructive sleep apnea, endocrine alterations and cytopenia."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per million"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Fracture Risk",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "86.2% reported a history of previous fractures while 47.5% reported a spontaneous or minor trauma fracture"
+        }
+      ],
+      "value": "High"
+    },
+    {
+      "text": "Jaw Infection Risk",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Tooth extraction was the main risk factor for osteomyelitis (61.5%)"
+        }
+      ],
+      "value": "61.5% after extraction"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "In one reported case, a child had life-threatening obstructive sleep apnea, a serious complication that needs urgent evaluation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We describe the case of an 8-year-old boy who presented life-threatening obstructive sleep apnoea successfully managed with non-invasive ventilation."
+        }
+      ],
+      "sign": "Obstructive sleep apnea"
+    }
+  ],
+  "how": [
+    {
+      "text": "A change in the CTSK gene means the body makes less of an enzyme called cathepsin K. This enzyme is found in cells that break down bone. It helps break down type I collagen, the main protein in bone.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "This disorder is caused by mutations in the CTSK gene located on chromosome 1q21, that encodes cathepsin K, a lysosomal cysteine protease present in osteoclasts which participates in the degradation of type I collagen (predominant protein in the bone matrix)."
+        }
+      ]
+    },
+    {
+      "text": "Changes in the CTSK gene can cause bone to break down less than it should.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "This disorder is caused by mutations in the CTSK gene located on chromosome 1q21, that encodes cathepsin K, a lysosomal cysteine protease present in osteoclasts which participates in the degradation of type I collagen (predominant protein in the bone matrix). Mutations in this gene lead to defective bone metabolism, more specifically deficient bone resorption."
+        }
+      ]
+    },
+    {
+      "text": "The resulting bone is abnormally dense but structurally weak and brittle, making it prone to fractures even from minor impacts.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "In pycnodysostosis, this degradation is decreased, leading to increased bone density and bone fragility with pathological fractures and poor healing."
+        }
+      ]
+    },
+    {
+      "text": "The dense bone also has poor blood supply, which increases the risk of infection (osteomyelitis) if the bone is injured or subjected to dental procedures.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Increased susceptibility to osteomyelitis of the mandible is attributed to the increased bone density (osteosclerosis) favors the establishment of osteomyelitis, which has fewer medullary spaces and a single neurovascular bundle."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy and early childhood: Stridor (noisy breathing) and failure to thrive can occur in infants, along with characteristic dysmorphic features.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Three children (aged 2-18 months) were managed for stridor and obstructive sleep apnoea syndrome confirmed by polysomnography. Physical examination of these children revealed stridor with laryngomalacia, characteristic dysmorphic features and failure to thrive."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early signs"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skeleton is diffusely dense (osteosclerosis). Patients have short stature, short hands and feet, and malformed nails.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "It is characterized by diffuse condensation of the skeleton with thickening of the cortex and narrowing of the medullary cavity."
+        },
+        {
+          "src": "S13",
+          "quote": "The patients have a short stature, short hands and feet, and malformed nails."
+        }
+      ],
+      "part": "Bones",
+      "name": "Skeletal system"
+    },
+    {
+      "text": "Teeth may be crowded, delayed in eruption, or have enamel defects. The jaw is highly susceptible to infection after dental work.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Dental abnormalities (delayed eruption of teeth, hypodontia, malocclusion, dental crowding, persistence of deciduous teeth, enamel hypoplasia, and increased caries) are also frequent; due to bone metabolism alteration, the patients have an increased risk for jaw osteomyelitis, especially after tooth extraction or mandible fracture."
+        }
+      ],
+      "part": "Jaws and Teeth",
+      "name": "Oral and maxillofacial"
+    },
+    {
+      "text": "Distinctive features include a prominent forehead (frontal bossing), a beaked or prominent nose, and a small lower jaw (micrognathia).",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Pycnodysostosis is an ultra-rare osteosclerotic skeletal disorder characterized by short stature, susceptibly to fractures, acroosteolysis of the distal phalanges, and craniofacial features (frontal bossing, prominent nose, obtuse mandibular angle, micrognathia)."
+        }
+      ],
+      "part": "Head and Face",
+      "name": "Craniofacial"
+    },
+    {
+      "text": "In one reported case, a child had life-threatening obstructive sleep apnea that was managed with non-invasive ventilation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We describe the case of an 8-year-old boy who presented life-threatening obstructive sleep apnoea successfully managed with non-invasive ventilation."
+        }
+      ],
+      "part": "Respiratory System",
+      "name": "Airway"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Brain MRI is recommended at diagnosis to screen for Chiari malformation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We propose several axis of management, such as systematic cerebral MRI for Chiari malformation screening at diagnosis and regular psychological follow-up."
+        }
+      ],
+      "organ": "Brain",
+      "test": "MRI",
+      "who": "At diagnosis",
+      "start": "At diagnosis",
+      "repeat": "At diagnosis"
+    },
+    {
+      "text": "Regular psychological follow-up is recommended.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We propose several axis of management, such as systematic cerebral MRI for Chiari malformation screening at diagnosis and regular psychological follow-up."
+        }
+      ],
+      "organ": "Mental health",
+      "test": "Psychological follow-up",
+      "who": "",
+      "start": "",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is primarily based on clinical features and radiographs (X-rays).",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Pyknodysostosis is a rare condition that is diagnosed basically on its clinical and radiographic features."
+        }
+      ]
+    },
+    {
+      "text": "Doctors usually diagnose pyknodysostosis from symptoms and X-rays. A test for changes in the CTSK gene is often used to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "However, diagnosis of pyknodysostosis is primarily based on the clinical features and radiographs, a CTSK gene mutation analysis is often confirmatory."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often misdiagnosed as other similar bone disorders.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There is a lack of knowledge regarding pycnodysostosis (PYCD), which is commonly misdiagnosed as other, similar malformations."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition is associated with altered bone remodelling and has a more severe prognosis. In osteopetrosis, the bone marrow may be absent, which can lead to hematopoietic alterations.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The main differential diagnosis is osteopetrosis, also associated with altered bone remodelling, but with a more severe prognosis."
+        },
+        {
+          "src": "S7",
+          "quote": "In osteopetrosis, the bone marrow may be absent; therefore, hematopoietic alterations may appear frequently."
+        }
+      ],
+      "name": "Osteopetrosis"
+    },
+    {
+      "text": "This can look similar due to issues with the collarbones and skull, but bone density is not increased in cleidocranial dysplasia.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Cleidocranial dysplasia may seem like pyknodysostosis in the presentation of clavicular agenesis or aplasia, as well as alterations of the skeletal bone membranes; however, bone density is not increased."
+        }
+      ],
+      "name": "Cleidocranial dysplasia"
+    },
+    {
+      "text": "This condition has different facial features and does not present with increased bone density.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In idiopathic acroosteolysis, the appearance of the patients is typical, with hypotelorism, exophthalmos, and an upturned nose. The angle of the mandible is acute, and increased bone density is not present."
+        }
+      ],
+      "name": "Idiopathic acroosteolysis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Growth hormone therapy has been used to help with linear growth, though its effectiveness varies among patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Growth hormone administration was efficient on linear growth in 40% of cases."
+        }
+      ],
+      "name": "Growth hormone",
+      "use": "Short stature",
+      "watch": "Variable response",
+      "standing": "In use"
+    },
+    {
+      "text": "Intramedullary nailing is a surgical method used to fix fractures. It is recommended as the treatment of choice.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "According to our experience and literature review, we recommend the use of an internal fixation, preferably intramedullary nailing as the treatment of choice for these rare cases."
+        }
+      ],
+      "name": "Intramedullary nailing",
+      "use": "Fractures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Conservative management, such as local antibiotic therapy, was used for jaw infections in one case where surgery was refused.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "We report a rare case of Pycnodysostosis with chronic suppurative osteomyelitis of the left body of mandible which was successfully maintained conservatively only with systemic and local antibiotic therapy for 3 years due to “patient's refusal” to surgical intervention."
+        }
+      ],
+      "name": "Conservative antibiotic therapy",
+      "use": "Jaw osteomyelitis",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Pycnodysostosis is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "Inheritance pattern"
+    },
+    {
+      "text": "Pycnodysostosis is inherited in an autosomal recessive pattern, which means the mutation is passed from parents to children in a specific way.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Autosomal recessive inheritance is the pattern of transmission of mutations in the CTSK gene that encodes cathepsin K. Thus, parental consanguinity is an important etiological factor."
+        }
+      ],
+      "q": "Risk for future children"
+    }
+  ],
+  "living": [
+    {
+      "text": "Women with pycnodysostosis can have pregnancies, but they require careful planning and a multidisciplinary team. There is a recognized risk of long-bone fractures in the postnatal period.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "This case highlights the importance both of a multidisciplinary approach and thorough antenatal care planning for women with rare and complex conditions in pregnancy, and of the risk of long-bone fracture in the postnatal period in women with pycnodysostosis."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Daily life: Care must be taken to prevent injuries, as bone fractures are a primary threat. Patients are advised to be cautious during daily activities.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Since bone fractures are a primary threat to those affected by pyknodysostosis, it is important that care is taken to prevent or minimize tendencies for a fracture to occur. Such precautions include careful handling of an affected child, along with caution to avoid any inadvertent injuries while performing day-to-day activities."
+        }
+      ],
+      "title": "Injury prevention"
+    },
+    {
+      "text": "Dental care: Regular dental check-ups are helpful to manage dental anomalies.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Dental hygiene and regular dental checkups are especially helpful for affected individuals due to various dental anomalies."
+        }
+      ],
+      "title": "Dental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Optimal fracture treatment",
+      "a": {
+        "text": "Intramedullary nailing is recommended as the treatment of choice for fractures in pycnodysostosis.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "According to our experience and literature review, we recommend the use of an internal fixation, preferably intramedullary nailing as the treatment of choice for these rare cases."
+          }
+        ]
+      },
+      "b": {
+        "text": "Internal plate fixation is the most common treatment method used in practice for fractures in pycnodysostosis.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "Internal fixation with plates and screws was the most common treatment method (35%) and was associated with positive results in several published case reports."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic mutation causing pycnodysostosis in our family?",
+        "What are the long-term risks of bone fractures and how can we minimize them?",
+        "What kind of dental care and precautions should we expect?"
+      ]
+    },
+    {
+      "when": "During a fracture",
+      "qs": [
+        "What is the best surgical option for this specific fracture given the bone density?",
+        "How long will the bone take to heal, and what are the signs of poor healing?",
+        "What is the plan for preventing a refracture after the bone has healed?"
+      ]
+    },
+    {
+      "when": "For dental issues",
+      "qs": [
+        "What is the risk of osteomyelitis with this dental procedure?",
+        "What antibiotic prophylaxis is recommended before and after the procedure?",
+        "How should we manage any signs of infection in the jaw after dental work?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not known what happens when cathepsin K is low in women who are breastfeeding.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Nothing is known about the consequences of cathepsin K deficiency in lactating women."
+        }
+      ]
+    },
+    {
+      "text": "The treatment of orthopedic fractures in pycnodysostosis remains a controversial topic.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "the treatment of orthopedic fractures in PYCD patients is seldom described and remains a controversial topic."
+        }
+      ]
+    }
+  ]
+}

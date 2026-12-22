@@ -1,0 +1,402 @@
+{
+  "orpha": "2092",
+  "slug": "focal-dermal-hypoplasia",
+  "name": "Focal dermal hypoplasia",
+  "synonyms": [
+    "Goltz syndrome",
+    "Goltz-Gorlin syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2092",
+      "url": "https://www.orpha.net/en/disease/detail/2092",
+      "kind": "orphanet"
+    },
+    "S9": {
+      "label": "Mary 2017: Prenatal diagnosis of focal dermal hypoplasia: Report of three fetuses and review of the literature",
+      "url": "https://doi.org/10.1002/ajmg.a.37974",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Happle 2016: Goltz syndrome and PORCN: A view from Europe",
+      "url": "https://doi.org/10.1002/ajmg.c.31469",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "DiSalvo 2016: Pharyngeal Presentation of Goltz Syndrome: A Case Report with Review of the Literature",
+      "url": "https://doi.org/10.1007/s12105-015-0667-4",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Rohdenburg 2020: Fragmented Elastic Fibers in Focal Dermal Hypoplasia (Goltz-Gorlin Syndrome) Without Focal Dermal Hypoplasia: Report of a Male Case and Review of the Literature",
+      "url": "https://doi.org/10.1097/dad.0000000000001579",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "NCT00691223: Study of Selected X-linked Disorders: Goltz Syndrome",
+      "url": "https://clinicaltrials.gov/study/NCT00691223",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Focal dermal hypoplasia, also called Goltz syndrome, is a rare condition passed down through the X chromosome. It affects the skin, bones, eyes, teeth and brain. It is caused by changes in the PORCN gene. It is usually fatal in male embryos, so most people affected are female.",
+    "evidence": [
+      {
+        "src": "S11",
+        "quote": "Goltz syndrome (focal dermal hypoplasia) is an X-linked dominant, multisystem birth defect with lethality for male embryos. The hypoplastic skin lesions follow Blaschko's lines and often show herniation of subcutaneous fatty tissue. Extracutaneous defects mainly involve the brain, the bones, the teeth, and the eyes."
+      },
+      {
+        "src": "S17",
+        "quote": "Focal dermal hypoplasia, or Goltz syndrome, results from genetic changes, or mutations in the PORCN gene located on the X chromosome."
+      },
+      {
+        "src": "S15",
+        "quote": "The syndrome is inherited in an X-linked manner, with the majority of affected individuals being female."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Focal dermal hypoplasia is a multisystem developmental disorder caused by mutations in the PORCN gene on the X chromosome. It is inherited in an X-linked dominant pattern, which typically means it is lethal in male embryos, although rare male cases have been reported due to post-zygotic mutation or mosaicism.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Goltz syndrome (focal dermal hypoplasia) is an X-linked dominant, multisystem birth defect with lethality for male embryos."
+        },
+        {
+          "src": "S14",
+          "quote": "Focal dermal hypoplasia (Goltz syndrome; GS) is an X-linked dominant disorder caused by a mutation in the porcupine homolog (PORCN) gene and is typically embryonically lethal for males. The presence of disease in males is usually the result of post-zygotic mutation, but may also be due to mosaicism."
+        }
+      ]
+    },
+    {
+      "text": "Skin lesions often follow the lines of Blaschko and may show herniation of subcutaneous fat. Extracutaneous defects can involve the brain, bones, teeth, and eyes, all of which show a segmental arrangement reflecting functional X-chromosome mosaicism.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The hypoplastic skin lesions follow Blaschko's lines and often show herniation of subcutaneous fatty tissue. Extracutaneous defects mainly involve the brain, the bones, the teeth, and the eyes. All of these anomalies show a segmental arrangement reflecting functional X-chromosome mosaicism."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be challenging, particularly prenatally, because the cardinal signs of the fetal phenotype are not straightforward. Histopathological absence of dermal hypoplasia does not exclude the diagnosis, as other features like fragmented elastic fibers may be present.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Although FDH has been described in children and adults, the cardinal signs of the fetal phenotype are not straightforward impacting the quality of the prenatal diagnosis."
+        },
+        {
+          "src": "S15",
+          "quote": "Therefore, the histopathological absence of dermal hypoplasia does not exclude the diagnosis of the GGS."
+        },
+        {
+          "src": "S15",
+          "quote": "Decrease and fragmentation of elastic fibers may represent new histopathological clues to the diagnosis of this rare syndrome."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked dominant."
+        }
+      ],
+      "value": "X-linked dominant"
+    },
+    {
+      "text": "Gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: PORCN."
+        }
+      ],
+      "value": "PORCN"
+    },
+    {
+      "text": "Fewer than 1 in 1,000,000 cases or families worldwide",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 / 1 000 000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Antenatal, Neonatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the PORCN gene on the X chromosome occurs.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Focal dermal hypoplasia, or Goltz syndrome, results from genetic changes, or mutations in the PORCN gene located on the X chromosome."
+        }
+      ]
+    },
+    {
+      "text": "This affects the development of ectodermal and mesodermal structures.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Goltz-Gorlin syndrome (GGS) (focal dermal hypoplasia) is a very rare developmental disorder affecting ectodermal and mesodermal structures."
+        }
+      ]
+    },
+    {
+      "text": "The result is a range of birth defects, including skin, bone, and eye abnormalities, and in some cases other organs.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "This neurodevelopmental disorder is characterized by birth defects of the skin, skeleton, eyes, and in some cases other organs."
+        }
+      ]
+    },
+    {
+      "text": "Because the condition is X-linked dominant, it is usually lethal in male embryos, so most people affected are female.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Goltz syndrome (focal dermal hypoplasia) is an X-linked dominant, multisystem birth defect with lethality for male embryos."
+        },
+        {
+          "src": "S15",
+          "quote": "The syndrome is inherited in an X-linked manner, with the majority of affected individuals being female."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Antenatal: The condition can be detected before birth, though signs are not always straightforward.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        },
+        {
+          "src": "S9",
+          "quote": "Although FDH has been described in children and adults, the cardinal signs of the fetal phenotype are not straightforward impacting the quality of the prenatal diagnosis."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "The condition can begin before birth or at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "At birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "Patches of thin or missing skin (focal dermal hypoplasia), abnormal pigmentation, and papillomatous growths. Lesions often follow Blaschko's lines and may show herniation of subcutaneous fat.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Cutaneous manifestations include foci of hypoplastic skin, abnormal pigmentation, and papillomatous growths."
+        },
+        {
+          "src": "S11",
+          "quote": "The hypoplastic skin lesions follow Blaschko's lines and often show herniation of subcutaneous fatty tissue."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Defects can include coloboma, microphthalmia, and nystagmus.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Chorioretinal coloboma: Frequent (79-30%). Microphthalmia: Frequent (79-30%). Iris coloboma: Frequent (79-30%). Nystagmus: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Skeletal abnormalities such as syndactyly (joined fingers or toes), short long bones, and limb asymmetry.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Syndactyly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short long bone: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Lower limb asymmetry: Frequent (79-30%)."
+        }
+      ],
+      "part": "Bones and limbs",
+      "name": "Bones and limbs"
+    },
+    {
+      "text": "Dental issues such as missing teeth (hypodontia), enamel defects, and cleft palate.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypodontia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Enamel hypoplasia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cleft palate: Occasional (29-5%)."
+        }
+      ],
+      "part": "Teeth and mouth",
+      "name": "Teeth and mouth"
+    },
+    {
+      "text": "Primary microcephaly and intellectual disability can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Primary microcephaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors diagnose it by doing genetic tests for changes in the PORCN gene.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Molecular genetic analysis confirmed the clinically suspected diagnosis of GGS by detecting a known pathogenic mutation in the PORCN gene, c.502G>A [p.(Gly168Arg)] in the mosaic state."
+        }
+      ]
+    },
+    {
+      "text": "Prenatal diagnosis can be difficult because the cardinal signs of the fetal phenotype are not straightforward.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Although FDH has been described in children and adults, the cardinal signs of the fetal phenotype are not straightforward impacting the quality of the prenatal diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Skin biopsies may not always show the classic dermal hypoplasia, so a negative biopsy does not rule out the condition.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Therefore, the histopathological absence of dermal hypoplasia does not exclude the diagnosis of the GGS."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Goltz syndrome can look like other conditions with similar phenotypes.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "We are also investigating conditions with phenotypes similar to Goltz syndrome to determine if they also have mutations in PORCN."
+        }
+      ],
+      "name": "Similar phenotypes"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is inherited in an X-linked dominant pattern. This means it is usually lethal in male embryos, so most people affected are female.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Goltz syndrome (focal dermal hypoplasia) is an X-linked dominant, multisystem birth defect with lethality for male embryos."
+        },
+        {
+          "src": "S15",
+          "quote": "The syndrome is inherited in an X-linked manner, with the majority of affected individuals being female."
+        }
+      ],
+      "q": "Inheritance"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific tests can confirm the diagnosis?",
+        "Is genetic testing for the PORCN gene available?",
+        "What should we look for in terms of prenatal signs?"
+      ]
+    },
+    {
+      "when": "Management",
+      "qs": [
+        "What kind of specialist care will my child need?",
+        "How often should we have check-ups for the eyes, skin, and bones?",
+        "What can we do to manage the skin lesions at home?"
+      ]
+    },
+    {
+      "when": "Family planning",
+      "qs": [
+        "What are the chances of this happening again in future pregnancies?",
+        "Is prenatal testing possible for this condition?",
+        "What support is available for the family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood how changes in the PORCN gene cause the specific signs of Goltz syndrome.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Our team is working to obtain a better understanding of how mutations in PORCN lead to the clinical features of Goltz syndrome."
+        }
+      ]
+    },
+    {
+      "text": "In some patients, no changes in the PORCN gene have been found, so the genetic cause is unknown.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "We are also trying to identify the genetic change in those patients where no mutations in PORCN have been found."
+        }
+      ]
+    }
+  ]
+}

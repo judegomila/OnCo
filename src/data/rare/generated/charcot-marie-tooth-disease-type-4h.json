@@ -1,0 +1,431 @@
+{
+  "orpha": "99954",
+  "slug": "charcot-marie-tooth-disease-type-4h",
+  "name": "Charcot-Marie-Tooth disease type 4H",
+  "synonyms": [
+    "CMT4H"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:99954",
+      "url": "https://www.orpha.net/en/disease/detail/99954",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Pareyson 2009: Diagnosis, natural history, and management of Charcot-Marie-Tooth disease",
+      "url": "https://doi.org/10.1016/s1474-4422(09)70110-3",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Murphy 2012: Charcot-Marie-Tooth disease: frequency of genetic subtypes and guidelines for genetic testing",
+      "url": "https://doi.org/10.1136/jnnp-2012-302451",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Laurá 2018: Prevalence and orthopedic management of foot and ankle deformities in Charcot-Marie-Tooth disease",
+      "url": "https://doi.org/10.1002/mus.25724",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Hoyle 2015: The genetics of Charcot-Marie-Tooth disease: current trends and future implications for diagnosis and management",
+      "url": "https://doi.org/10.2147/tacg.s69969",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Corrado 2016: Rehabilitation Management of the Charcot-Marie-Tooth Syndrome: A Systematic Review of the Literature",
+      "url": "https://doi.org/10.1097/md.0000000000003278",
+      "kind": "guideline"
+    }
+  },
+  "tldr": {
+    "text": "Charcot-Marie-Tooth disease type 4H is an inherited condition linked to the FGD4 gene. It usually starts in infancy and causes weakness and sensory loss in the arms and legs.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Charcot-Marie-Tooth disease type 4H. ORPHA:99954. Also called: CMT4H.\nGenes: FGD4.\nAge of onset: Infancy.\nInheritance: Autosomal recessive."
+      },
+      {
+        "src": "S4",
+        "quote": "Clinically, it is characterized by slowly progressive distal wasting, weakness, and sensory loss affecting the lower and upper limbs."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Charcot-Marie-Tooth disease type 4H is a rare inherited condition. It is linked to the FGD4 gene and is passed down in an autosomal recessive pattern. It is very rare, with fewer than one case per million people worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Charcot-Marie-Tooth disease type 4H. ORPHA:99954. Also called: CMT4H.\nGenes: FGD4.\nAge of onset: Infancy.\nInheritance: Autosomal recessive.\nHow common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "The condition typically begins in infancy. Like other forms of Charcot-Marie-Tooth disease, it involves the peripheral nerves, which carry messages between the brain and the rest of the body. Over time, this leads to slowly progressive weakness and wasting of the muscles, particularly in the legs and feet, along with a loss of sensation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy."
+        },
+        {
+          "src": "S5",
+          "quote": "Classically, CMT includes hereditary disorders associated with sensory and motor deficits of the peripheral nervous system, sometimes also referred to as hereditary motor and sensory neuropathy."
+        },
+        {
+          "src": "S4",
+          "quote": "Clinically, it is characterized by slowly progressive distal wasting, weakness, and sensory loss affecting the lower and upper limbs."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no medicine that can cure or stop the progression of Charcot-Marie-Tooth disease. Treatment is focused on supportive care to help people manage their symptoms and stay as active as possible. This includes physiotherapy, the use of supports like ankle-foot orthoses to help with walking, and sometimes surgery to correct foot deformities that can develop over time.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there is no drug therapy for Charcot-Marie-Tooth disease, and rehabilitation therapy and surgical procedures for skeletal deformities are the only available treatments, although best practice has not been defined."
+        },
+        {
+          "src": "S5",
+          "quote": "Treatment for patients with CMT is essentially supportive at this point. Ankle foot orthoses can improve walking economy in patients with significant ankle dorsiflexion weakness."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The gene involved in this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: FGD4."
+        }
+      ],
+      "value": "FGD4"
+    },
+    {
+      "text": "How the condition is passed down in families.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When symptoms usually first appear.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy."
+        }
+      ],
+      "value": "Infancy"
+    },
+    {
+      "text": "How many people are affected worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Fewer than 1 in 1,000,000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child is born with two changed copies of the FGD4 gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: FGD4.\nAge of onset: Infancy.\nInheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The condition is associated with sensory and motor deficits of the peripheral nervous system.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Classically, CMT includes hereditary disorders associated with sensory and motor deficits of the peripheral nervous system, sometimes also referred to as hereditary motor and sensory neuropathy."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by slowly progressive wasting, weakness, and sensory loss affecting the lower and upper limbs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinically, it is characterized by slowly progressive distal wasting, weakness, and sensory loss affecting the lower and upper limbs."
+        }
+      ]
+    },
+    {
+      "text": "Foot deformities such as high-arched feet (forefoot cavus), bent toes (clawtoes), and an unstable ankle are frequently observed and are a major source of disability.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Foot deformities, namely forefoot cavus, clawtoes, hindfoot varus, and ankle instability, are frequently observed and are a major source of the disability associated with CMT and commonly result in patients being referred for orthopedic surgery."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by slowly progressive weakness and sensory loss affecting the arms and hands, as well as the legs and feet.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinically, it is characterized by slowly progressive distal wasting, weakness, and sensory loss affecting the lower and upper limbs."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms of Charcot-Marie-Tooth disease type 4H usually begin in infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Foot deformities such as high-arched feet and bent toes are frequently observed and are a major source of disability.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Foot deformities, namely forefoot cavus, clawtoes, hindfoot varus, and ankle instability, are frequently observed and are a major source of the disability associated with CMT and commonly result in patients being referred for orthopedic surgery."
+        }
+      ],
+      "age": "",
+      "title": ""
+    },
+    {
+      "text": "The condition is slowly progressive. People may need supports like ankle-foot orthoses to help them walk, and some may require surgery to correct foot problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinically, it is characterized by slowly progressive distal wasting, weakness, and sensory loss affecting the lower and upper limbs."
+        },
+        {
+          "src": "S5",
+          "quote": "Ankle foot orthoses can improve walking economy in patients with significant ankle dorsiflexion weakness."
+        },
+        {
+          "src": "S4",
+          "quote": "Orthopedic surgery is frequently required for CMT patients to correct severe foot deformities."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition affects the peripheral nerves, which are the nerves that run from the brain and spinal cord to the rest of the body. This leads to weakness and wasting of the muscles, as well as a loss of sensation, particularly in the hands and feet.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Classically, CMT includes hereditary disorders associated with sensory and motor deficits of the peripheral nervous system, sometimes also referred to as hereditary motor and sensory neuropathy."
+        },
+        {
+          "src": "S4",
+          "quote": "Clinically, it is characterized by slowly progressive distal wasting, weakness, and sensory loss affecting the lower and upper limbs."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nervous system"
+    },
+    {
+      "text": "Foot deformities such as high-arched feet (pes cavus), bent toes (hammer toes), and an unstable ankle are frequently observed in the legs and feet.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Foot deformities, namely forefoot cavus, clawtoes, hindfoot varus, and ankle instability, are frequently observed and are a major source of the disability associated with CMT and commonly result in patients being referred for orthopedic surgery."
+        }
+      ],
+      "part": "Feet and legs",
+      "name": "Feet and legs"
+    },
+    {
+      "text": "The muscles in the arms and hands can also be affected by weakness and sensory loss.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinically, it is characterized by slowly progressive distal wasting, weakness, and sensory loss affecting the lower and upper limbs."
+        }
+      ],
+      "part": "Arms and hands",
+      "name": "Arms and hands"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnostic approach requires careful assessment of the clinical presentation and mode of inheritance.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnostic approach requires careful assessment of clinical presentation and mode of inheritance, nerve-conduction studies, and DNA testing, and current research is focused on assessing natural history and finding effective treatments."
+        }
+      ]
+    },
+    {
+      "text": "Nerve conduction studies are part of the diagnostic approach for Charcot-Marie-Tooth disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnostic approach requires careful assessment of clinical presentation and mode of inheritance, nerve-conduction studies, and DNA testing, and current research is focused on assessing natural history and finding effective treatments."
+        }
+      ]
+    },
+    {
+      "text": "If a patient has an unusual form of the disease, they may be referred to an expert to help find a genetic cause.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Any patient with CMT without a mutation in these four genes or with an unusual phenotype should be considered for referral for an expert opinion to maximise the chance of reaching a molecular diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Charcot-Marie-Tooth disease can be mistaken for other conditions that cause nerve damage, such as hereditary motor neuropathy or distal myopathy. Electrodiagnostic studies help to exclude these mimicking conditions.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "EDx can be used to confirm a clinically suspected sensorimotor polyneuropathy and exclude other possible mimicking conditions such as hereditary motor neuropathy or distal myopathy."
+        }
+      ],
+      "name": "Hereditary motor neuropathy"
+    },
+    {
+      "text": "It can also be confused with acquired conditions that cause nerve damage, such as chronic immune demyelinating polyneuropathy. However, the pattern of nerve damage in Charcot-Marie-Tooth disease is usually uniform and symmetric, whereas acquired conditions often show more patchy or uneven damage.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Features of demyelination on nerve conduction study in patients with CMT are usually uniform and symmetric without conduction blocks or temporal dispersion. Asymmetric involvement, temporal dispersion, and conduction block typically imply acquired diseases like chronic immune demyelinating polyneuropathy."
+        }
+      ],
+      "name": "Chronic immune demyelinating polyneuropathy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Strength or endurance training can improve functionality and activities of daily living in affected patients.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "strength or endurance trainings improve functionality and ADLs of affected patients, while orthotic role is, at the moment, not completely clear."
+        }
+      ],
+      "name": "Physiotherapy",
+      "use": "To improve functionality and activities of daily living",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ankle-foot orthoses are supports that can be worn to help with walking, especially if the muscles in the feet and ankles are weak.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ankle foot orthoses can improve walking economy in patients with significant ankle dorsiflexion weakness."
+        }
+      ],
+      "name": "Ankle-foot orthoses",
+      "use": "To help with walking",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery may be needed to correct foot deformities that develop over time, such as high-arched feet or bent toes. This is usually considered if other treatments have not worked.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The indication for surgery is usually determined by failure of conservative measures, such as physical therapy and use of orthoses, which are first‐line treatments for foot deformities in CMT."
+        },
+        {
+          "src": "S4",
+          "quote": "Foot deformities, namely forefoot cavus, clawtoes, hindfoot varus, and ankle instability, are frequently observed and are a major source of the disability associated with CMT and commonly result in patients being referred for orthopedic surgery."
+        }
+      ],
+      "name": "Foot surgery",
+      "use": "To correct foot deformities",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Charcot-Marie-Tooth disease type 4H is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Supports like ankle-foot orthoses can improve walking economy, and strength or endurance training can improve functionality and activities of daily living.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ankle foot orthoses can improve walking economy in patients with significant ankle dorsiflexion weakness."
+        },
+        {
+          "src": "S8",
+          "quote": "strength or endurance trainings improve functionality and ADLs of affected patients, while orthotic role is, at the moment, not completely clear."
+        }
+      ],
+      "title": "School and work"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What are the signs that my child has Charcot-Marie-Tooth disease type 4H?",
+        "What tests do we need to do to confirm the diagnosis?",
+        "Who on the team will be looking after my child?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "What kind of physiotherapy would be best for my child?",
+        "When might my child need an ankle-foot orthosis?",
+        "What are the signs that my child's feet are starting to change shape?"
+      ]
+    },
+    {
+      "when": "When thinking about the future",
+      "qs": [
+        "How will this condition affect my child as they grow up?",
+        "What should we look out for as my child gets older?",
+        "Are there any support groups or resources you can recommend?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is currently no drug treatment for Charcot-Marie-Tooth disease. The only treatments available are rehabilitation and surgery to fix bone problems, though the best way to do this has not been set out.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there is no drug therapy for Charcot-Marie-Tooth disease, and rehabilitation therapy and surgical procedures for skeletal deformities are the only available treatments, although best practice has not been defined."
+        }
+      ]
+    }
+  ]
+}

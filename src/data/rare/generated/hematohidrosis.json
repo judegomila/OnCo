@@ -1,0 +1,393 @@
+{
+  "orpha": "726837",
+  "slug": "hematohidrosis",
+  "name": "Hematohidrosis",
+  "synonyms": [
+    "Hematidrosis",
+    "Haematidrosis",
+    "Hemidrosis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:726837",
+      "url": "https://www.orpha.net/en/disease/detail/726837",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kluger 2018: Hematidrosis (bloody sweat): a review of the recent literature (1996-2016)",
+      "url": "https://doi.org/10.15570/actaapa.2018.19",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Shafique 2021: Pediatric hematidrosis - A case report and review of the literature and pathogenesis",
+      "url": "https://doi.org/10.1111/pde.14792",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Anyfantakis 2024: Diapedesis leading to hematidrosis due to abrupt emotional suffering (Review)",
+      "url": "https://doi.org/10.3892/etm.2024.12743",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Hematohidrosis is a rare skin condition where sweat is mixed with blood from unbroken skin. It is not inherited and usually settles with support and treatment of stress.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Hematidrosis is an eccrine sweat disorder characterized by one or more episodes of spontaneous, bloody sweating from non-traumatized skin."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Not applicable."
+      },
+      {
+        "src": "S2",
+        "quote": "The outcome was favorable in most of the cases with medical treatment (e.g., beta-blocker, anxiolytics) and psychological support."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hematohidrosis is often classified as an eccrine sweat disorder in which blood-tinged fluid appears from intact skin or mucosa. The exact mechanism is not proven, though it is often linked to stress and psychiatric conditions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hematidrosis is a disorder in which blood-tinged fluid exudes from uninjured skin or mucosa. It is often classified as an eccrine sweat disorder, though the precise mechanism-including involvement of sweat glands-has yet to be proven."
+        },
+        {
+          "src": "S6",
+          "quote": "Hematidrosis, is classed as a somatic symptom disorder, almost always related to psychic imbalance, ranging from acute or chronic anxiety to fear (rivalry, scolding, punishment, bullying)."
+        }
+      ]
+    },
+    {
+      "text": "Cases are most often reported in children and young people, with a female predominance in modern literature. The condition is extremely rare, with fewer than one case per million people worldwide.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In contemporary case reports, hematidrosis appears most frequently in the pediatric population, with 83% of cases in the literature since 2008 occurring in individuals 18 years old or younger."
+        },
+        {
+          "src": "S6",
+          "quote": "Female patients presented the majority of the cases, mainly young between the ages of 9 to 15 years."
+        },
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "The face, eyes, and ears are the most common sites of bleeding. Stress, particularly from family or school, is a frequent trigger. Diagnosis is clinical, supported by the absence of trauma or other bleeding causes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hematidrosis was located on the face-including the forehead (40%), eyes (40%), and ears (36%)-in 96% of the cases and on the umbilicus in 24% and the palms in 20%."
+        },
+        {
+          "src": "S2",
+          "quote": "Possible triggering factors were identified in 56% of the cases; most of these (86%) were stress factors within families (conflicts or abuse) or at school."
+        },
+        {
+          "src": "S6",
+          "quote": "As regards diagnosis, the following criteria have been suggested: i) testified bleeding by medical personnel; ii) red blood cell detection in the examination exudates; iii) the absence of trauma, self-injury, telangiectasias, purpura and no evidence of oozing after wiping of the area."
+        }
+      ]
+    },
+    {
+      "text": "Management focuses on reassurance and treating underlying stress or anxiety. The condition is usually temporary and benign. There is no single approved treatment, but beta-blockers and anxiolytics have been used with favorable outcomes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It deserves better recognition because it is usually a temporary condition when managed properly."
+        },
+        {
+          "src": "S6",
+          "quote": "Currently, there is no available treatment of choice. The benign and transient nature of the disease should be explained to the family and caregivers."
+        },
+        {
+          "src": "S2",
+          "quote": "The outcome was favorable in most of the cases with medical treatment (e.g., beta-blocker, anxiolytics) and psychological support."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Most common age group",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In contemporary case reports, hematidrosis appears most frequently in the pediatric population, with 83% of cases in the literature since 2008 occurring in individuals 18 years old or younger."
+        }
+      ],
+      "value": "Children and young people"
+    },
+    {
+      "text": "Most common sites",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hematidrosis was located on the face-including the forehead (40%), eyes (40%), and ears (36%)-in 96% of the cases and on the umbilicus in 24% and the palms in 20%."
+        }
+      ],
+      "value": "Face, eyes, and ears"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Not inherited"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person experiences a strong stressor, such as a conflict at home or school, or a frightening event.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Possible triggering factors were identified in 56% of the cases; most of these (86%) were stress factors within families (conflicts or abuse) or at school."
+        }
+      ]
+    },
+    {
+      "text": "The body's stress response may cause small blood vessels around the sweat glands to narrow, changing the blood supply to the glands.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It has been hypothesized that the hyper-reactivity of the sympathetic nervous system following a major or acute stressful event, may result in vessel vasoconstriction, altering the blood supply to the eccrine glands."
+        }
+      ]
+    },
+    {
+      "text": "Blood mixes with sweat and appears on the surface of the skin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hematidrosis is an eccrine sweat disorder characterized by one or more episodes of spontaneous, bloody sweating from non-traumatized skin."
+        }
+      ]
+    },
+    {
+      "text": "The episodes are usually temporary when the condition is managed properly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It deserves better recognition because it is usually a temporary condition when managed properly."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy and childhood: Cases have been reported from infancy, but most modern cases are in children and young people under 18.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult, Childhood, Infancy."
+        },
+        {
+          "src": "S3",
+          "quote": "In contemporary case reports, hematidrosis appears most frequently in the pediatric population, with 83% of cases in the literature since 2008 occurring in individuals 18 years old or younger."
+        }
+      ],
+      "age": "Infancy to 18 years",
+      "title": "Childhood and adolescence"
+    },
+    {
+      "text": "Cases can occur in adults. The median age in one review was 13 years, with a range up to 72.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A total of 25 cases were reviewed; 21 were women (84%), the median age was 13 years (range 9-72), and the majority (62%) were from Asia, mainly India."
+        }
+      ],
+      "age": "Adults",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Blood-tinged sweat appears from unbroken skin, most often on the face, including the forehead, eyes, and ears.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hematidrosis is an eccrine sweat disorder characterized by one or more episodes of spontaneous, bloody sweating from non-traumatized skin."
+        },
+        {
+          "src": "S2",
+          "quote": "Hematidrosis was located on the face-including the forehead (40%), eyes (40%), and ears (36%)-in 96% of the cases and on the umbilicus in 24% and the palms in 20%."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on seeing the bleeding, finding red blood cells in the fluid, and ruling out trauma, self-injury, or other bleeding causes. Skin biopsies may show normal skin or small blood vessel changes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "As regards diagnosis, the following criteria have been suggested: i) testified bleeding by medical personnel; ii) red blood cell detection in the examination exudates; iii) the absence of trauma, self-injury, telangiectasias, purpura and no evidence of oozing after wiping of the area."
+        },
+        {
+          "src": "S6",
+          "quote": "Histological findings following skin biopsy have ranged from congested blood vessel capillaries, extravasation of erythrocytes within the follicular lumen, leakage of red blood cells in dermis, or even just normal skin layers."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Self-injury or factitious disorder: The condition can be mistaken for deliberate self-harm.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Differential diagnosis included self-injury, vasculitis, connective tissue disorders (increased vascular fragility and secondary bleeding), Munchausen's by proxy syndrome, scurvy, hematomas, petechial, purpuric lesions, pseudochromhidrosis, and chromhidrosis and psychogenic purpura."
+        }
+      ],
+      "name": "Self-injury"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Anxiolytics, such as benzodiazepines (lorazepam, diazepam), have been used to reduce anxiety and have been proven efficacious in some cases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The reduction of anxiety followed by the administration of benzodiazepines, such as lorazepam and diazepam has been proven efficacious."
+        }
+      ],
+      "name": "Anxiolytics",
+      "use": "To reduce anxiety",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Hematohidrosis is not inherited. There is no known genetic pattern, though a genetic predisposition has been proposed in some cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S6",
+          "quote": "A genetic predisposition was proposed to explain this geographic predilection."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Stress from school or family can be a trigger.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Possible triggering factors were identified in 56% of the cases; most of these (86%) were stress factors within families (conflicts or abuse) or at school."
+        }
+      ],
+      "title": "School and work"
+    },
+    {
+      "text": "The condition is often linked to anxiety and stress.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Hematidrosis, is classed as a somatic symptom disorder, almost always related to psychic imbalance, ranging from acute or chronic anxiety to fear (rivalry, scolding, punishment, bullying)."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is hematohidrosis a somatization disorder?",
+      "a": {
+        "text": "One review suggests it is a somatization disorder that mainly affects children from developing countries.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Hematidrosis appears to be a somatization disorder that mainly affects children from developing countries."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another review classifies it as a somatic symptom disorder related to psychic imbalance, without specifying a geographic or developmental link.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Hematidrosis, is classed as a somatic symptom disorder, almost always related to psychic imbalance, ranging from acute or chronic anxiety to fear (rivalry, scolding, punishment, bullying)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests are needed to rule out other causes of bleeding?",
+        "Could stress or anxiety be triggering these episodes?",
+        "How can we tell if this is self-injury or a medical condition?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the benefits and risks of the medicines being suggested?",
+        "How long will treatment be needed?",
+        "What should we do if an episode happens at home or school?"
+      ]
+    },
+    {
+      "when": "For daily life",
+      "qs": [
+        "How can we help reduce stress at home and school?",
+        "Should we tell teachers or caregivers about the condition?",
+        "When should we seek urgent medical help?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanism of how blood mixes with sweat is not yet proven, including the role of sweat glands.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is often classified as an eccrine sweat disorder, though the precise mechanism-including involvement of sweat glands-has yet to be proven."
+        }
+      ]
+    },
+    {
+      "text": "The prevalence and incidence of the condition remain unknown due to the small number of published cases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Although it presents a notoriously rare and fascinating condition, the prevalence and incidence of this condition remain unknown, as illustrated by the small number of cases published and the almost complete absence of case series."
+        }
+      ]
+    }
+  ]
+}

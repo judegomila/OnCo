@@ -1,0 +1,387 @@
+{
+  "orpha": "75376",
+  "slug": "autosomal-dominant-drusen",
+  "name": "Autosomal dominant drusen",
+  "synonyms": [
+    "ADD",
+    "DHRD",
+    "Dominant drusen",
+    "Dominant radial drusen",
+    "Doyne honeycomb retinal dystrophy",
+    "Familial drusen",
+    "Malattia leventinese"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:75376",
+      "url": "https://www.orpha.net/en/disease/detail/75376",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Parameswarappa 2021: Utility of pattern recognition and multimodal imaging in the diagnosis and management of doyne honeycomb retinal dystrophy complicated with type one choroidal neovascular membrane",
+      "url": "https://doi.org/10.1136/bcr-2020-237635",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Hulleman 2016: Malattia Leventinese/Doyne Honeycomb Retinal Dystrophy: Similarities to Age-Related Macular Degeneration and Potential Therapies",
+      "url": "https://doi.org/10.1007/978-3-319-17121-0_21",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Tsang 2018: Doyne Honeycomb Retinal Dystrophy (Malattia Leventinese, Autosomal Dominant Drusen)",
+      "url": "https://doi.org/10.1007/978-3-319-95046-4_18",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "de 2024: A Long-Term Retrospective Natural History Study of EFEMP1-Associated Autosomal Dominant Drusen",
+      "url": "https://doi.org/10.1167/iovs.65.6.31",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Ehrenzeller 2026: Clinical Surrogate Endpoints in Malattia Leventinese/Doyne Honeycomb Retinal Dystrophy: Findings From a Two-Year Natural History Study",
+      "url": "https://doi.org/10.1167/iovs.67.11.24",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Autosomal dominant drusen is a condition that causes yellow or white lesions in the macula. It usually affects vision in adulthood, and some people may develop choroidal neovascularization.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Autosomal dominant drusen. ORPHA:75376. Also called: ADD; DHRD; Dominant drusen; Dominant radial drusen; Doyne honeycomb retinal dystrophy; Familial drusen; Malattia leventinese."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adult."
+      },
+      {
+        "src": "S1",
+        "quote": "Signs and how often they occur: Macular drusen: Obligate (100%). Yellow/white lesions of the macula: Obligate (100%). Visual loss: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Choroidal neovascularization: Occasional (29-5%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Autosomal dominant drusen is linked to genes such as EFEMP1, CFH, or CFI. It is characterised by macular drusen and yellow or white lesions of the macula.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: CFH, CFI, EFEMP1."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Macular drusen: Obligate (100%). Yellow/white lesions of the macula: Obligate (100%)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern. Symptoms typically begin in adulthood, often in the 40s or 50s, although drusen can be present from childhood without causing any problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S4",
+          "quote": "In these conditions, drusen are present in childhood, but patients are asymptomatic, with good vision, until their 40s or 50s."
+        }
+      ]
+    },
+    {
+      "text": "The drusen often appear in a radiating or honeycomb pattern around the macula and near the optic nerve. Over time, these deposits can increase in size and number. Vision loss, when it occurs, is usually due to changes in the retinal pigment, thinning of the retina, or the growth of new, abnormal blood vessels.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Drusen are seen at the macula, around the edge of the optic nerve and/or nasal to the disc, in a radiating pattern (in particular, temporal to macula, as in Figs. 18.1, 18.2, 18.3, 18.4 and 18.5). The periphery is usually spared. Drusen increase in size and number with age."
+        },
+        {
+          "src": "S4",
+          "quote": "Visual loss later in life is due to pigment hyperplasia, geographic atrophy, and choroidal neovascular membrane (Figs. 18.6 and 18.7)."
+        }
+      ]
+    },
+    {
+      "text": "The condition shares many features with age-related macular degeneration (AMD). Because of this, it is being studied as a model to help researchers understand the causes of AMD. Some people with the condition may develop choroidal neovascularization.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "ML/DHRD shares many phenotypic similarities with age-related macular degeneration (AMD)."
+        },
+        {
+          "src": "S3",
+          "quote": "Because of its similarities with AMD, ML/DHRD is receiving increasing interest as a potential surrogate disease to study the underpinnings of AMD."
+        },
+        {
+          "src": "S1",
+          "quote": "Choroidal neovascularization: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "If new blood vessels develop, they can be treated with injections. The course of the condition can vary, even within the same family.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The patient was treated with antivascular endothelial growth factor injections for choroidal neovascular membrane."
+        },
+        {
+          "src": "S4",
+          "quote": "Variability in the clinical picture is common within families."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "value": "Adult"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: CFH, CFI, EFEMP1."
+        }
+      ],
+      "value": "CFH, CFI, EFEMP1"
+    },
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in one of the genes (such as EFEMP1, CFH, or CFI) is passed from a parent to a child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: CFH, CFI, EFEMP1."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "The drusen often form in a radiating or honeycomb pattern and can be present from childhood without causing any symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In these conditions, drusen are present in childhood, but patients are asymptomatic, with good vision, until their 40s or 50s."
+        },
+        {
+          "src": "S4",
+          "quote": "Drusen are seen at the macula, around the edge of the optic nerve and/or nasal to the disc, in a radiating pattern (in particular, temporal to macula, as in Figs. 18.1, 18.2, 18.3, 18.4 and 18.5)."
+        }
+      ]
+    },
+    {
+      "text": "As a person gets older, the drusen can increase in size and number, and the retina may start to thin or change colour.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Drusen increase in size and number with age."
+        },
+        {
+          "src": "S4",
+          "quote": "Visual loss later in life is due to pigment hyperplasia, geographic atrophy, and choroidal neovascular membrane (Figs. 18.6 and 18.7)."
+        }
+      ]
+    },
+    {
+      "text": "In some people, new, abnormal blood vessels may grow under the retina, which can cause a drop in vision.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Choroidal neovascularization: Occasional (29-5%)."
+        },
+        {
+          "src": "S2",
+          "quote": "The reduced vision was due to macular atrophy and an active choroidal neovascular membrane."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Drusen may be present but usually do not cause any symptoms or vision problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In these conditions, drusen are present in childhood, but patients are asymptomatic, with good vision, until their 40s or 50s."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Adulthood (40s-50s): Symptoms may begin to appear.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In these conditions, drusen are present in childhood, but patients are asymptomatic, with good vision, until their 40s or 50s."
+        },
+        {
+          "src": "S5",
+          "quote": "The mean ± SD age of symptom onset was 40.1 ± 6.59 years of age (range, 25-52)."
+        }
+      ],
+      "age": "40s-50s",
+      "title": "Adulthood"
+    },
+    {
+      "text": "The drusen may increase in size and number. Vision loss can occur due to changes in the retina or the growth of new blood vessels.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Drusen increase in size and number with age."
+        },
+        {
+          "src": "S4",
+          "quote": "Visual loss later in life is due to pigment hyperplasia, geographic atrophy, and choroidal neovascular membrane (Figs. 18.6 and 18.7)."
+        }
+      ],
+      "age": "Later life",
+      "title": "Later life"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition affects the macula. This can lead to visual loss and metamorphopsia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Macular drusen: Obligate (100%). Yellow/white lesions of the macula: Obligate (100%). Visual loss: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Metamorphopsia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis can involve a range of tests to look at the back of the eye, including optical coherence tomography and fundus autofluorescence.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fundus autofluorescence showed drusen. Optical coherence tomography showed drusen, subretinal and intraretinal fluid."
+        },
+        {
+          "src": "S6",
+          "quote": "Participants underwent multimodal imaging, including spectral-domain optical coherence tomography (SD-OCT), ultrawide fundus retinography and fundus autofluorescence (FAF), and mesopic and two-color scotopic microperimetry."
+        }
+      ]
+    },
+    {
+      "text": "Genetic tests can check for changes in genes called EFEMP1, CFH, or CFI. The drusen often spread out in a pattern that helps doctors tell this condition from others.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: CFH, CFI, EFEMP1."
+        },
+        {
+          "src": "S2",
+          "quote": "Younger age at presentation, bilateral symmetry, typical distribution of drusen along the arcades in a radiating pattern, peripapillary involvement, scarring and atrophy at macula were suggestive of doyne honeycomb retinal dystrophy."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition looks like age-related macular degeneration (AMD) in many ways. But autosomal dominant drusen often starts earlier, and the drusen have a honeycomb or radiating pattern.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "ML/DHRD shares many phenotypic similarities with age-related macular degeneration (AMD)."
+        },
+        {
+          "src": "S2",
+          "quote": "Younger age at presentation, bilateral symmetry, typical distribution of drusen along the arcades in a radiating pattern, peripapillary involvement, scarring and atrophy at macula were suggestive of doyne honeycomb retinal dystrophy."
+        }
+      ],
+      "name": "Age-related macular degeneration (AMD)"
+    }
+  ],
+  "treatments": [],
+  "family": [],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do I need to confirm the diagnosis?",
+        "How often will I need to have my eyes checked?",
+        "What are the signs I should look out for at home?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "What are the options if new blood vessels develop?",
+        "What are the risks and benefits of the suggested treatment?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "When thinking about the future",
+      "qs": [
+        "How might this condition affect my vision over the next few years?",
+        "What support is available for my family members?",
+        "Are there any clinical trials I could take part in?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how common this condition is worldwide. More research is also needed to understand any differences between men and women.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        },
+        {
+          "src": "S5",
+          "quote": "Further research is necessary to elucidate gender associations."
+        }
+      ]
+    }
+  ]
+}

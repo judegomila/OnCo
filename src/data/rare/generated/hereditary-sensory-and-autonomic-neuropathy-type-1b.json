@@ -1,0 +1,337 @@
+{
+  "orpha": "139564",
+  "slug": "hereditary-sensory-and-autonomic-neuropathy-type-1b",
+  "name": "Hereditary sensory and autonomic neuropathy type 1B",
+  "synonyms": [
+    "HSAN with cough and gastroesophageal reflux",
+    "HSAN1B",
+    "Hereditary sensory and autonomic neuropathy type 1 with cough and gastroesophageal reflux",
+    "Hereditary sensory and autonomic neuropathy type IB"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:139564",
+      "url": "https://www.orpha.net/en/disease/detail/139564",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Elhennawy 2017: Oral manifestations, dental management, and a rare homozygous mutation of the PRDM12 gene in a boy with hereditary sensory and autonomic neuropathy type VIII: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s13256-017-1387-z",
+      "kind": "guideline"
+    },
+    "S15": {
+      "label": "Garofalo 2011: Oral L-serine supplementation reduces production of neurotoxic deoxysphingolipids in mice and humans with hereditary sensory autonomic neuropathy type 1",
+      "url": "https://doi.org/10.1172/jci57549",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Fridman 2019: Randomized trial of l-serine in patients with hereditary sensory and autonomic neuropathy type 1",
+      "url": "https://doi.org/10.1212/wnl.0000000000006811",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Davidson 2012: Frequency of mutations in the genes associated with hereditary sensory and autonomic neuropathy in a UK cohort",
+      "url": "https://doi.org/10.1007/s00415-011-6397-y",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Hereditary sensory and autonomic neuropathy type 1B is a rare inherited nerve disorder that starts in adulthood. It causes a chronic cough, acid reflux from the stomach, and reduced tear production, along with hearing loss and nerve pain.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "HSAN-IB 608088 AD Adulthood Chronic cough, gastropharyngeal reflux, hearing loss, alacrima, impotence Sensory loss, lancinating pain Normal to mild distal hypohidrosis SPTLC1/3p24-p22"
+      },
+      {
+        "src": "S1",
+        "quote": "Hereditary sensory and autonomic neuropathy type 1B. ORPHA:139564. Also called: HSAN with cough and gastroesophageal reflux; HSAN1B; Hereditary sensory and autonomic neuropathy type 1 with cough and gastroesophageal reflux; Hereditary sensory and autonomic neuropathy type IB."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hereditary sensory and autonomic neuropathy type 1B is a rare, autosomal dominant condition caused by changes in the SPTLC1 gene. It is one of several types of hereditary sensory and autonomic neuropathy, a group of disorders affecting the sensory and autonomic nerves. The condition is extremely rare, with fewer than one in a million people affected worldwide.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HSAN-IB 608088 AD Adulthood Chronic cough, gastropharyngeal reflux, hearing loss, alacrima, impotence Sensory loss, lancinating pain Normal to mild distal hypohidrosis SPTLC1/3p24-p22"
+        },
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "The condition is caused by mutations in the SPTLC1 gene. In the UK, the p.Cys133Trp mutation in SPTLC1 is the most common cause of hereditary sensory and autonomic neuropathy. The mutant enzyme shifts its preference from L-serine to L-alanine, leading to the production of neurotoxic deoxysphingolipids.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The p.Cys133Trp mutation in SPTLC1 is the most common cause of HSAN in the UK population and should be screened first in all patients with sporadic or autosomal dominant HSAN."
+        },
+        {
+          "src": "S15",
+          "quote": "The mutant forms of the enzyme show a shift from their canonical substrate L-serine to the alternative substrate L-alanine. This shift leads to increased formation of neurotoxic deoxysphingolipids (dSLs)."
+        }
+      ]
+    },
+    {
+      "text": "Treatment with L-serine has been studied in type 1. A randomized trial showed that high-dose oral L-serine is safe and may slow disease progression. In a pilot study, L-serine reduced levels of deoxysphingolipids in patients.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "High-dose oral l-serine supplementation appears safe in patients with HSAN1 and is potentially effective at slowing disease progression."
+        },
+        {
+          "src": "S15",
+          "quote": "In a pilot study with 14 HSAN1 patients, L-serine supplementation similarly reduced dSL levels."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "value": "Adulthood"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HSAN-IB 608088 AD Adulthood Chronic cough, gastropharyngeal reflux, hearing loss, alacrima, impotence Sensory loss, lancinating pain Normal to mild distal hypohidrosis SPTLC1/3p24-p22"
+        }
+      ],
+      "value": "SPTLC1"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The enzyme uses the wrong building block, L-alanine, instead of L-serine.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The mutant forms of the enzyme show a shift from their canonical substrate L-serine to the alternative substrate L-alanine."
+        }
+      ]
+    },
+    {
+      "text": "This leads to the build-up of harmful substances called deoxysphingolipids.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "This shift leads to increased formation of neurotoxic deoxysphingolipids (dSLs)."
+        }
+      ]
+    },
+    {
+      "text": "This shift leads to the production of neurotoxic deoxysphingolipids, which are harmful substances.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "This shift leads to increased formation of neurotoxic deoxysphingolipids (dSLs)."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms like cough, reflux, and pain appear, usually in adulthood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HSAN-IB 608088 AD Adulthood Chronic cough, gastropharyngeal reflux, hearing loss, alacrima, impotence Sensory loss, lancinating pain Normal to mild distal hypohidrosis SPTLC1/3p24-p22"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms begin in adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The nerves that control sensation and automatic body functions are affected. This can lead to sensory loss and lancinating pain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HSAN-IB 608088 AD Adulthood Chronic cough, gastropharyngeal reflux, hearing loss, alacrima, impotence Sensory loss, lancinating pain Normal to mild distal hypohidrosis SPTLC1/3p24-p22"
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Sensory and autonomic nerves"
+    },
+    {
+      "text": "A chronic cough is a key feature of this type.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HSAN-IB 608088 AD Adulthood Chronic cough, gastropharyngeal reflux, hearing loss, alacrima, impotence Sensory loss, lancinating pain Normal to mild distal hypohidrosis SPTLC1/3p24-p22"
+        }
+      ],
+      "part": "Respiratory system",
+      "name": "Cough"
+    },
+    {
+      "text": "Hearing can be affected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HSAN-IB 608088 AD Adulthood Chronic cough, gastropharyngeal reflux, hearing loss, alacrima, impotence Sensory loss, lancinating pain Normal to mild distal hypohidrosis SPTLC1/3p24-p22"
+        }
+      ],
+      "part": "Ears",
+      "name": "Hearing loss"
+    },
+    {
+      "text": "Tear production is reduced, which can make the eyes dry.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HSAN-IB 608088 AD Adulthood Chronic cough, gastropharyngeal reflux, hearing loss, alacrima, impotence Sensory loss, lancinating pain Normal to mild distal hypohidrosis SPTLC1/3p24-p22"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Reduced tears"
+    },
+    {
+      "text": "Sweating in the hands and feet may be normal or only slightly reduced.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HSAN-IB 608088 AD Adulthood Chronic cough, gastropharyngeal reflux, hearing loss, alacrima, impotence Sensory loss, lancinating pain Normal to mild distal hypohidrosis SPTLC1/3p24-p22"
+        }
+      ],
+      "part": "Skin",
+      "name": "Sweating"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "In the UK, a specific change in the SPTLC1 gene, called the p.Cys133Trp mutation, is the leading cause of hereditary sensory and autonomic neuropathy. Doctors should test for this change first in anyone with this condition, whether it appeared suddenly or was passed down from a parent.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The p.Cys133Trp mutation in SPTLC1 is the most common cause of HSAN in the UK population and should be screened first in all patients with sporadic or autosomal dominant HSAN."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be confused with other types of hereditary sensory and autonomic neuropathy, such as type 1A, which is also caused by the SPTLC1 gene but has different features like hearing loss and loss of reflexes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HSAN-IA 162400 AD Mostly adolescence to adulthood Hearing loss, loss of distal reflexes/distal muscle weakness, (no autonomic dysfunction) Loss of pain and temperature sensation, lancinating pain Normal SPTLC1/9q22.31"
+        }
+      ],
+      "name": "HSAN type 1A"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "L-serine is an amino acid that can be taken as a supplement. In a randomized trial of 18 people with type 1, it was safe and may slow the progression of the disease. In a pilot study of 14 people, it reduced levels of harmful deoxysphingolipids.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "High-dose oral l-serine supplementation appears safe in patients with HSAN1 and is potentially effective at slowing disease progression."
+        },
+        {
+          "src": "S16",
+          "quote": "Between August 2013 and April 2014, we enrolled and randomized 18 participants, 16 of whom completed the study."
+        },
+        {
+          "src": "S15",
+          "quote": "In a pilot study with 14 HSAN1 patients, L-serine supplementation similarly reduced dSL levels."
+        }
+      ],
+      "name": "L-serine",
+      "use": "To slow disease progression",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Reduced tear production is a feature of this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HSAN-IB 608088 AD Adulthood Chronic cough, gastropharyngeal reflux, hearing loss, alacrima, impotence Sensory loss, lancinating pain Normal to mild distal hypohidrosis SPTLC1/3p24-p22"
+        }
+      ],
+      "title": "Eye care"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What specific gene test confirmed the diagnosis?",
+        "Are there any other symptoms I should watch for?",
+        "How often should I have follow-up appointments?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Is L-serine a suitable treatment for my specific type?",
+        "What are the best ways to manage the cough and reflux?",
+        "Are there any new treatments being researched?"
+      ]
+    },
+    {
+      "when": "About family",
+      "qs": [
+        "Should my children be tested for the gene change?",
+        "What support is available for family members?",
+        "Can I speak to a genetic counselor?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

@@ -1,0 +1,623 @@
+{
+  "orpha": "1160",
+  "slug": "chylous-ascites",
+  "name": "Chylous ascites",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1160",
+      "url": "https://www.orpha.net/en/disease/detail/1160",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Press 1982: Evaluation and management of chylous ascites",
+      "url": "https://doi.org/10.7326/0003-4819-96-3-358",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Lizaola 2017: Review article: the diagnostic approach and current management of chylous ascites",
+      "url": "https://doi.org/10.1111/apt.14284",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Al-Busafi 2014: Chylous Ascites: Evaluation and Management",
+      "url": "https://doi.org/10.1155/2014/240473",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Lopez-Gutierrez 2014: Chylothorax and chylous ascites: management and pitfalls",
+      "url": "https://doi.org/10.1053/j.sempedsurg.2014.09.011",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Bhardwaj 2018: Chylous Ascites: A Review of Pathogenesis, Diagnosis and Treatment",
+      "url": "https://doi.org/10.14218/jcth.2017.00035",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Kim 2016: Percutaneous Treatment of Chylous Ascites",
+      "url": "https://doi.org/10.1053/j.tvir.2016.10.006",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Tsauo 2016: Transjugular Intrahepatic Portosystemic Shunt for the Treatment of Chylothorax and Chylous Ascites in Cirrhosis: A Case Report and Systematic Review of the Literature",
+      "url": "https://doi.org/10.1016/j.jvir.2015.09.022",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Santos 2020: Chylous Ascites and Lymphoceles: Evaluation and Interventions",
+      "url": "https://doi.org/10.1055/s-0040-1713445",
+      "kind": "review"
+    },
+    "S27": {
+      "label": "Sakamoto 2017: In vitro fertilization and pregnancy management in a woman with acquired idiopathic chylous ascites",
+      "url": "https://doi.org/10.1111/jog.13434",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Epelde 2024: Acute Abdomen in Pregnancy due to Idiopathic Chylous Ascites",
+      "url": "https://doi.org/10.1155/2024/8898451",
+      "kind": "study"
+    },
+    "S32": {
+      "label": "FDA label: Isosulfan Blue",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0391e544-3633-48df-9f3a-ed16183125b1",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Chylous ascites is a rare condition where milky, fat-rich lymph leaks into the belly. It can happen at any age, often from cancer or liver disease in adults, or from birth defects in children.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Chylous ascites is rare, accounting for less than 1% of cases."
+      },
+      {
+        "src": "S4",
+        "quote": "Chylous ascites is caused by the traumatic or obstructive disruption of the lymphatic system that leads to extravasation of thoracic or intestinal lymph into the abdominal space and the accumulation of a milky fluid rich in triglycerides."
+      },
+      {
+        "src": "S4",
+        "quote": "Chylous ascites is mostly due to malignancy and cirrhosis in adults, and congenital lymphatic disorders in children."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: All ages."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Chylous ascites is a form of ascites where lipid-rich lymph leaks into the peritoneal cavity due to disruption or obstruction of the lymphatic system. In adults, the most common causes are abdominal malignancy, cirrhosis, and tuberculosis, while in children, congenital lymphatic anomalies and trauma are the leading causes. The condition can lead to significant nutritional, immunological, and metabolic deficiencies due to the loss of chyle.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Chylous ascites is caused by the traumatic or obstructive disruption of the lymphatic system that leads to extravasation of thoracic or intestinal lymph into the abdominal space and the accumulation of a milky fluid rich in triglycerides."
+        },
+        {
+          "src": "S5",
+          "quote": "Worldwide, abdominal malignancy, cirrhosis, and tuberculosis are the commonest causes of CA in adults, the latter being most prevalent in developing countries, whereas congenital abnormalities of the lymphatic system and trauma are commonest in children."
+        },
+        {
+          "src": "S4",
+          "quote": "This condition can lead to chyle depletion, which results in nutritional, immunologic and metabolic deficiencies."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is primarily based on paracentesis, where the ascitic fluid typically has a milky, cloudy appearance and a triglyceride level above 200 mg/dL. Further investigations, such as imaging and lymphangiography, may be used to identify the underlying cause and the site of the leak, especially in cases where the cause is not obvious or where surgical intervention is being considered.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The presence of a milky, creamy appearing ascitic fluid with triglyceride content above 200 mg/dL is diagnostic, and, in the majority of cases, unless there is a strong suspicion of malignancy, further investigations are not required in patients with cirrhosis."
+        },
+        {
+          "src": "S5",
+          "quote": "Paracentesis with confirmation of elevated triglyceride is considered to be the gold standard for diagnosis of CA."
+        },
+        {
+          "src": "S5",
+          "quote": "Lymphangiography use has been declining with the availability of noninvasive imaging, but it remains the gold standard in defining cases of lymphatic obstruction."
+        }
+      ]
+    },
+    {
+      "text": "Management is individualized and depends on the underlying cause. Conservative measures, including dietary modification (low-fat diet with medium-chain triglycerides), therapeutic paracentesis, and total parenteral nutrition, are often the first line of treatment. Pharmacological agents such as somatostatin or octreotide may be used to reduce lymph flow. In refractory cases, more invasive procedures like transjugular intrahepatic portosystemic shunt (TIPS), surgical ligation, or embolization may be considered.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "If an underlying cause is identified, targeted therapy is possible, but most cases will be treated conservatively, with dietary support including high-protein and low-fat diets supplemented with medium-chain triglycerides, therapeutic paracentesis, total parenteral nutrition, and somatostatins."
+        },
+        {
+          "src": "S5",
+          "quote": "Rarely, resistant cases have been treated by transjugular intrahepatic portosystemic shunt, surgical exploration, or peritoneovenous shunt."
+        },
+        {
+          "src": "S4",
+          "quote": "Treatment is based on management of the underlying cause and nutritional support."
+        },
+        {
+          "src": "S4",
+          "quote": "When conservative measures fail, other interventions such as octreotide/somatostatin analogues, surgical ligation, embolization and transjugular intrahepatic portosystemic shunt in patients with cirrhosis can be considered."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Chylous ascites is rare, accounting for less than 1% of all cases of ascites.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Chylous ascites is rare, accounting for less than 1% of cases."
+        }
+      ],
+      "value": "Less than 1%"
+    },
+    {
+      "text": "The most common causes in adults are malignancy and cirrhosis, while in children, congenital lymphatic anomalies are the leading cause.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Chylous ascites is mostly due to malignancy and cirrhosis in adults, and congenital lymphatic disorders in children."
+        }
+      ],
+      "value": "Malignancy, cirrhosis, congenital anomalies"
+    },
+    {
+      "text": "Diagnosis is confirmed by finding a milky fluid with a triglyceride level above 200 mg/dL in the ascitic fluid.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The presence of a milky, creamy appearing ascitic fluid with triglyceride content above 200 mg/dL is diagnostic"
+        }
+      ],
+      "value": "Triglyceride > 200 mg/dL"
+    },
+    {
+      "text": "Most cases are managed without surgery. This usually means changing the diet. The diet is high in protein and low in fat. It also includes medium-chain triglycerides. Other treatments may include draining fluid from the belly. This is called therapeutic paracentesis. Some people need all their food and fluids through a drip into a vein. This is called total parenteral nutrition. Some people are given medicines called somatostatins.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "most cases will be treated conservatively, with dietary support including high-protein and low-fat diets supplemented with medium-chain triglycerides, therapeutic paracentesis, total parenteral nutrition, and somatostatins."
+        }
+      ],
+      "value": "Conservative management"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The lymphatic system is damaged or blocked, often by cancer, surgery, or a birth defect.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Chylous ascites is caused by the traumatic or obstructive disruption of the lymphatic system that leads to extravasation of thoracic or intestinal lymph into the abdominal space and the accumulation of a milky fluid rich in triglycerides."
+        },
+        {
+          "src": "S4",
+          "quote": "The most common causes are malignancy, cirrhosis and trauma after abdominal surgery."
+        },
+        {
+          "src": "S4",
+          "quote": "Chylous ascites is mostly due to malignancy and cirrhosis in adults, and congenital lymphatic disorders in children."
+        }
+      ]
+    },
+    {
+      "text": "This damage causes lymph to leak out of the lymph vessels.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Chylous ascites is caused by the traumatic or obstructive disruption of the lymphatic system that leads to extravasation of thoracic or intestinal lymph into the abdominal space and the accumulation of a milky fluid rich in triglycerides."
+        }
+      ]
+    },
+    {
+      "text": "The leaked lymph collects in the belly, causing a milky fluid to build up.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Chylous ascites is caused by the traumatic or obstructive disruption of the lymphatic system that leads to extravasation of thoracic or intestinal lymph into the abdominal space and the accumulation of a milky fluid rich in triglycerides."
+        }
+      ]
+    },
+    {
+      "text": "This buildup can cause a loss of important nutrients and immune cells.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This condition can lead to chyle depletion, which results in nutritional, immunologic and metabolic deficiencies."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In children, chylous ascites is most often caused by congenital lymphatic anomalies or trauma, and many cases resolve with conservative treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Three of the four pediatric cases of chylous ascites resulted from congenital lymphatic anomalies; the fourth case resulted from operative trauma."
+        },
+        {
+          "src": "S2",
+          "quote": "Aggressive diagnostic and therapeutic interventions are not warranted in childhood cases of chylous ascites until conservative management (paracentesis, low-fat diet, medium-chain triglyceride supplementation) has failed; neoplasia is rarely implicated and many cases resolve within a few months."
+        }
+      ],
+      "age": "Children",
+      "title": "Children"
+    },
+    {
+      "text": "In adults, the condition is more commonly linked to malignancy or cirrhosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Chylous ascites is mostly due to malignancy and cirrhosis in adults"
+        },
+        {
+          "src": "S2",
+          "quote": "Malignancies were responsible for 21 of 24 adult cases of chyloperitoneum, with lymphomas predominating (13 cases)."
+        }
+      ],
+      "age": "Adults",
+      "title": "Adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "The abdomen is the primary site affected, with the buildup of milky fluid.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Chylous ascites is caused by the traumatic or obstructive disruption of the lymphatic system that leads to extravasation of thoracic or intestinal lymph into the abdominal space and the accumulation of a milky fluid rich in triglycerides."
+        }
+      ],
+      "part": "Abdomen",
+      "name": "Abdomen"
+    },
+    {
+      "text": "The lymphatic system is the underlying system that is damaged or obstructed, leading to the leak.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Chylous ascites is caused by the traumatic or obstructive disruption of the lymphatic system"
+        }
+      ],
+      "part": "Lymphatic system",
+      "name": "Lymphatic system"
+    },
+    {
+      "text": "Cirrhosis is a common cause of chylous ascites.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most common causes are malignancy, cirrhosis and trauma after abdominal surgery."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is typically made by performing a paracentesis, where the fluid is examined. A milky appearance and a triglyceride level above 200 mg/dL are diagnostic.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The presence of a milky, creamy appearing ascitic fluid with triglyceride content above 200 mg/dL is diagnostic"
+        },
+        {
+          "src": "S5",
+          "quote": "Abdominal paracentesis is the most important diagnostic tool in evaluating and managing patients with ascites."
+        }
+      ]
+    },
+    {
+      "text": "Further tests, such as imaging (CT, lymphangiography) and sometimes laparoscopy, may be used to find the cause and the exact location of the leak, especially if the cause is not clear.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Lymphangiography use has been declining with the availability of noninvasive imaging, but it remains the gold standard in defining cases of lymphatic obstruction."
+        },
+        {
+          "src": "S5",
+          "quote": "Ascites of unknown etiology is a common indication for laparoscopy in patients with ascites especially when tuberculosis or malignancy is suspected."
+        },
+        {
+          "src": "S5",
+          "quote": "CT of the abdomen is useful in identifying pathologic intra-abdominal lymph nodes and masses."
+        }
+      ]
+    },
+    {
+      "text": "In patients with cirrhosis, if there is no strong suspicion of cancer, extensive testing to rule out malignancy is usually not needed.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "in the majority of cases, unless there is a strong suspicion of malignancy, further investigations are not required in patients with cirrhosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Chylous ascites can be mistaken for pseudochylous ascites, which also looks cloudy but is caused by cell breakdown from infection or cancer, not by high fat levels.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This should be distinguished from pseudochylous ascites, in which the turbid appearance is due to cellular degeneration from infection or malignancy without actually containing high levels of triglycerides."
+        }
+      ],
+      "name": "Pseudochylous ascites"
+    },
+    {
+      "text": "It can also be confused with other types of ascites, such as those from liver disease, which are usually clear and yellow, not milky.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In contrast to the yellow and transparent appearance of ascites due to cirrhosis and portal hypertension, chyle typically has a cloudy and turbid appearance."
+        }
+      ],
+      "name": "Ascites from liver disease"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A sensible first step is to suggest a diet that is high in protein and low in fat. It should also include MCT. MCT stands for medium-chain triglycerides. These fats are taken up straight into the cells of the gut. They then travel as free fatty acids and glycerol straight to the liver through the portal vein. This lowers how much chyle is made and how much flows.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A reasonable approach is to recommend a high-protein and low-fat diet with MCT."
+        },
+        {
+          "src": "S5",
+          "quote": "MCT are absorbed directly into intestinal cells and transported as FFA and glycerol directly to the liver via the portal vein. Thus, a low-fat diet with MCT supplementation reduces the production and flow of chyle."
+        },
+        {
+          "src": "S10",
+          "quote": "MCTs are sometimes considered to be unpalatable and may cause abdominal distension, nausea and vomiting due to their high osmolarity, and all these factors together can result in poor dietary compliance."
+        },
+        {
+          "src": "S5",
+          "quote": "Patients with advanced cirrhosis, MCT oil should not be used as narcosis and coma may occur."
+        }
+      ],
+      "name": "Dietary therapy (low-fat diet with MCT)",
+      "use": "Conservative treatment",
+      "watch": "MCT oil can be unpalatable and may cause abdominal distension, nausea and vomiting. It should not be used in people with advanced liver disease as narcosis and coma may occur.",
+      "standing": "In use"
+    },
+    {
+      "text": "Therapeutic paracentesis is the removal of fluid from the belly to relieve pressure and symptoms. It can be repeated as needed but does not stop the leak on its own.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In patients with symptomatic ascites, a therapeutic paracentesis should be performed to relieve symptoms and could be repeated as needed."
+        },
+        {
+          "src": "S10",
+          "quote": "While it does lead to prompt relief of symptoms, it is important to note that paracentesis alone is not effective and should always be combined with other conservative measures."
+        },
+        {
+          "src": "S10",
+          "quote": "Repeated drainage of the ascitic fluid may be associated with complications such as prolonged leak, depressed immunity, increased risk of bacterial peritonitis and increased nutritional requirements."
+        }
+      ],
+      "name": "Therapeutic paracentesis",
+      "use": "Symptom relief",
+      "watch": "Repeated drainage can lead to a longer leak, weaker immunity, and a higher risk of infection.",
+      "standing": "In use"
+    },
+    {
+      "text": "Total parenteral nutrition (TPN) provides all nutrition through a vein, bypassing the gut. This reduces the flow of lymph and is used when dietary changes are not enough.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Patients who do not respond to the above measures should have bowel rest to reduce lymph flow and be started on TPN."
+        },
+        {
+          "src": "S5",
+          "quote": "TPN is theoretically superior to any enteral feedings because the bowel is bypassed."
+        },
+        {
+          "src": "S10",
+          "quote": "TPN bypasses the bowel and hence may reduce lymph flow."
+        }
+      ],
+      "name": "Total parenteral nutrition (TPN)",
+      "use": "When dietary therapy fails",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Somatostatin and octreotide are medicines that can reduce the flow of lymph. They are often used alongside other treatments like TPN.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "TPN along with somatostatin or octreotide can relieve the symptoms and rapidly close the fistula in patients with CA."
+        },
+        {
+          "src": "S8",
+          "quote": "If lymph leakage does not stop, secretion inhibitors like somatostatin or octreotide are prescribed, although there is only weak evidence of their benefits."
+        },
+        {
+          "src": "S10",
+          "quote": "Side effects may include diarrhea, hepatotoxicity, dizziness and thrombocytopenia."
+        }
+      ],
+      "name": "Somatostatin / Octreotide",
+      "use": "To reduce lymph flow",
+      "watch": "Evidence for their benefit is weak. Side effects can include diarrhea and liver problems.",
+      "standing": "In use"
+    },
+    {
+      "text": "TIPS stands for transjugular intrahepatic portosystemic shunt. This is a procedure that makes a link between the portal and systemic blood flows inside the liver. It is used in people with liver disease. It is for those whose chylous ascites does not get better with other treatments.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The use of TIPS to successfully treat CA has been reported in patients with cirrhosis and CA resistant to conservative therapy and who have reasonable liver function."
+        },
+        {
+          "src": "S14",
+          "quote": "TIPS creation may be effective and safe for the treatment of chylous fluid collections in patients with cirrhosis."
+        },
+        {
+          "src": "S10",
+          "quote": "TIPS creates a communication between the portal and systemic circulations within the liver."
+        },
+        {
+          "src": "S10",
+          "quote": "TIPS has a propensity to become occluded with time, with occlusion rates of up to 80% of cases within 1 year of insertion with older stents that often times required interventions such as stent angioplasty or re-stenting to restore stent patency."
+        },
+        {
+          "src": "S10",
+          "quote": "Other complications that may be seen post TIPS are bleeding, liver failure and hepatic encephalopathy."
+        }
+      ],
+      "name": "Transjugular intrahepatic portosystemic shunt (TIPS)",
+      "use": "For chylous ascites caused by liver disease that is resistant to other treatments",
+      "watch": "The shunt can become blocked over time. Other risks include bleeding, liver failure and hepatic encephalopathy.",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery, such as closing the leak or removing the affected tissue, is considered when other treatments have failed. It is more common in cases caused by surgery, cancer, or birth defects.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "If the above conservative management is not successful in treating CA, surgical intervention may be beneficial especially in patients with postoperative, neoplastic, and congenital causes."
+        },
+        {
+          "src": "S5",
+          "quote": "In addition, surgery may occasionally fail to identify the leak."
+        }
+      ],
+      "name": "Surgery",
+      "use": "When conservative and other medical treatments fail",
+      "watch": "Surgery carries its own risks of complications and may not always find the leak.",
+      "standing": "In use"
+    },
+    {
+      "text": "Percutaneous embolization is a minimally invasive procedure where a substance is injected to block the leaking lymph vessel. It is becoming a first-line option for leaks after surgery.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Minimally invasive percutaneous lymphatic embolization is becoming a first-line therapy in patients with postoperative lymphatic leakage."
+        },
+        {
+          "src": "S13",
+          "quote": "As an adjunctive procedure, percutaneous embolization may be performed which involves use of embolic agents such as N-butyl cyanoacrylate and coil to occlude the leak."
+        },
+        {
+          "src": "S10",
+          "quote": "Complications may arise from migration of glue into the systemic venous system."
+        }
+      ],
+      "name": "Percutaneous embolization",
+      "use": "To block the leaking lymph vessel",
+      "watch": "There is a risk that the blocking material could move into the bloodstream.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Most cases of chylous ascites are caused by other conditions like cancer, liver disease, or surgery.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most common causes are malignancy, cirrhosis and trauma after abdominal surgery."
+        }
+      ],
+      "q": "Can my child get this from me?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy can be complicated by chylous ascites, which is very rare. In some cases, the condition improves during pregnancy but can return after birth.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "Chylous ascites results from the leakage of lymph rich in lipids into the peritoneal cavity and represents an exceedingly rare event in the course of pregnancy."
+        },
+        {
+          "src": "S27",
+          "quote": "The patient became pregnant and the ascites spontaneously decreased as the pregnancy progressed, finally disappearing around gestational week 20. A healthy baby was delivered transvaginally. Ascites began to reaccumulate on post-partum day 1 and returned to the pre-pregnancy level within a month."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "People with chylous ascites need careful nutritional support to replace the fluids, vitamins, and electrolytes they are losing. This is a key part of managing the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "it is very important to provide adequate nutritional support replenishing fluid loss, vitamin deficiencies, and electrolyte loss while specific therapeutic measures are planned."
+        }
+      ],
+      "title": "Nutrition"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is somatostatin/octreotide effective?",
+      "a": {
+        "text": "Some sources suggest it is effective in closing the leak.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "TPN along with somatostatin or octreotide can relieve the symptoms and rapidly close the fistula in patients with CA."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources note that the evidence for its benefit is weak.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "If lymph leakage does not stop, secretion inhibitors like somatostatin or octreotide are prescribed, although there is only weak evidence of their benefits."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my chylous ascites?",
+        "What tests do I need to find the cause?",
+        "What are the risks of not treating this?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the goals of my treatment plan?",
+        "What side effects should I watch for with my medicines or diet?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the chances of this coming back?",
+        "What long-term health problems could this cause?",
+        "Who should I contact if my symptoms get worse?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is no clear consensus on the best way to manage the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Few studies have addressed the best treatment regimens for CA. Nutritional regimens and pharmacological and surgical therapies exist but there is still a lack of a clear consensus on the optimal management of CA."
+        }
+      ]
+    }
+  ]
+}

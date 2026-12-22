@@ -1,0 +1,369 @@
+{
+  "orpha": "833",
+  "slug": "encephalopathy-due-to-sulfite-oxidase-deficiency",
+  "name": "Encephalopathy due to sulfite oxidase deficiency",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:833",
+      "url": "https://www.orpha.net/en/disease/detail/833",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Claerhout 2018: Isolated sulfite oxidase deficiency",
+      "url": "https://doi.org/10.1007/s10545-017-0089-4",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Wyse 2019: The Role of Oxidative Stress and Bioenergetic Dysfunction in Sulfite Oxidase Deficiency: Insights from Animal Models",
+      "url": "https://doi.org/10.1007/s12640-018-9986-z",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Sharawat 2020: Metabolic crisis after trivial head trauma in late-onset isolated sulfite oxidase deficiency: Report of two new cases and review of published patients",
+      "url": "https://doi.org/10.1016/j.braindev.2019.11.003",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Li 2022: Mutation analysis of SUOX in isolated sulfite oxidase deficiency with ectopia lentis as the presenting feature: insights into genotype-phenotype correlation",
+      "url": "https://doi.org/10.1186/s13023-022-02544-x",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Tian 2019: Stable clinical course in three siblings with late-onset isolated sulfite oxidase deficiency: a case series and literature review",
+      "url": "https://doi.org/10.1186/s12887-019-1889-5",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Zhang 2026: Clinical, neuroimaging, and genetic analyses of isolated sulfite oxidase deficiency in Chinese neonates: a retrospective case series with a narrative synthesis of previously reported cases",
+      "url": "https://doi.org/10.1186/s13052-026-02317-3",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Encephalopathy due to sulfite oxidase deficiency is an inherited metabolic condition. It causes harmful chemicals to build up and damage the brain, leading to severe neurological problems.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Isolated sulfite oxidase deficiency (ISOD) is a life-threatening, autosomal recessive disease characterized by severe neurological impairment."
+      },
+      {
+        "src": "S9",
+        "quote": "Pathogenic mutations in the SUOX gene result in reduced or absent SO activity, leading to sulfite accumulation and subsequent neurological damage."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "This condition is caused by mutations in the SUOX gene, which leads to a lack of sulfite oxidase activity. Without this enzyme, sulfite builds up in the body, causing damage to the brain.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Pathogenic mutations in the SUOX gene result in reduced or absent SO activity, leading to sulfite accumulation and subsequent neurological damage."
+        },
+        {
+          "src": "S4",
+          "quote": "Sulfite oxidase (SO) deficiency is an autosomal recessive inherited neurometabolic disease caused by deficient activity of SO."
+        }
+      ]
+    },
+    {
+      "text": "A milder, late-onset form exists. These cases are much rarer and may show a more stable clinical course, sometimes with spontaneous recovery.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The late-onset form is extremely rare and only 10 cases have been reported."
+        },
+        {
+          "src": "S7",
+          "quote": "We report three cases of mild ISOD which experienced spontaneous recovery and maintained a stable clinical course even 8.5 years into follow-up."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no cure for this condition. Management focuses on restricting sulfur-containing amino acids in the diet. In milder cases, a diet restricted in sulfur-containing amino acids has been reported to help.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Currently, no curative treatment is available for isolated sulfite oxidase deficiency (ISOD), and disease progression is primarily managed by restricting sulfur-containing amino acids in the diet."
+        },
+        {
+          "src": "S7",
+          "quote": "Restricting dietary intake of methionine, cysteine, and taurine has been reported to be effective in patients with mild ISOD."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern, meaning a child must inherit two copies of the faulty gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Symptoms usually begin very early, with most cases showing signs within the first 72 hours of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Onset occurred mostly during the first 72 h of life (57%)"
+        }
+      ],
+      "value": "First 72 hours"
+    },
+    {
+      "text": "Seizures are a hallmark of the condition, occurring in the vast majority of patients and often proving resistant to standard anti-seizure medications.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "All patients presented with neurological abnormalities, such as neonatal axial hypotonia and/or peripheral hypertonia (100%), (pharmacoresistant) seizures (84%), or developmental delay (97%)."
+        }
+      ],
+      "value": "84%"
+    },
+    {
+      "text": "The condition is extremely rare, with only about 70 cases documented in the medical literature worldwide to date.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "ISOD is an extremely rare condition worldwide, with only approximately 70 cases documented in the literature to date."
+        }
+      ],
+      "value": "Approximately 70 cases"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the SUOX gene prevents the body from making a working copy of the sulfite oxidase enzyme.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Pathogenic mutations in the SUOX gene result in reduced or absent SO activity"
+        }
+      ]
+    },
+    {
+      "text": "Without this enzyme, sulfite begins to accumulate in the body.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "leading to sulfite accumulation and subsequent neurological damage."
+        }
+      ]
+    },
+    {
+      "text": "These toxic chemicals damage the brain's energy systems and cause oxidative stress.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "sulfite induces free radical generation, impairs brain antioxidant defenses, and disturbs mitochondrial energy metabolism and biogenesis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the most common form, symptoms appear in the first few days of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Onset occurred mostly during the first 72 h of life (57%)"
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn period"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain is the primary organ affected, leading to seizures, movement disorders, and severe developmental delay.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "All patients presented with neurological abnormalities, such as neonatal axial hypotonia and/or peripheral hypertonia (100%), (pharmacoresistant) seizures (84%), or developmental delay (97%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The eyes can be affected, with some patients developing a condition where the lens of the eye becomes dislocated (ectopia lentis).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ectopia lentis: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The body's metabolism is directly impacted, leading to abnormal levels of chemicals like sulfite in the urine.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is biochemically characterized by tissue accumulation and high urinary excretion of sulfite, thiosulfate, and S-sulfocysteine."
+        }
+      ],
+      "part": "Metabolism",
+      "name": "Metabolism"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is supported by finding sulfite in a fresh urine sample and low levels of homocysteine in the blood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "measurement of homocysteine in plasma, amino acids in plasma/urine, and sulfite in fresh urine supports the diagnosis of ISOD."
+        },
+        {
+          "src": "S5",
+          "quote": "Low plasma homocysteine and involvement of globus pallidi with diffusion restriction on the MRI are important diagnostic clues."
+        }
+      ]
+    },
+    {
+      "text": "A firm diagnosis is made with genetic testing.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "a definitive diagnosis relies on genetic testing."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed because its symptoms and brain scan results can look like other, more common causes of brain injury in newborns, such as a lack of oxygen at birth.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "these characteristic radiological manifestations are easily misdiagnosed as hypoxic-ischemic encephalopathy."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for hypoxic-ischemic encephalopathy, which is brain damage from a lack of oxygen. ISOD is more likely to show a symmetric pattern of brain involvement without a clear history of a birth complication.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "ISOD more commonly presents with diffuse and symmetric involvement without a typical watershed distribution. Second, hypoxic-ischemic encephalopathy is usually associated with a clear history of perinatal hypoxic events."
+        }
+      ],
+      "name": "Hypoxic-ischemic encephalopathy"
+    },
+    {
+      "text": "The milder, late-onset form can be mistaken for other conditions that cause movement problems and brain changes, such as Leigh syndrome.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Physicians suspected Leigh syndrome for Case 1."
+        }
+      ],
+      "name": "Leigh syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A diet that restricts sulfur-containing amino acids like methionine and cysteine is used as a primary management strategy. It has been reported to be helpful in milder cases.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "disease progression is primarily managed by restricting sulfur-containing amino acids in the diet."
+        },
+        {
+          "src": "S7",
+          "quote": "Restricting dietary intake of methionine, cysteine, and taurine has been reported to be effective in patients with mild ISOD."
+        }
+      ],
+      "name": "Dietary restriction of sulfur-containing amino acids",
+      "use": "To manage disease progression",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Anti-seizure medications are used to try to control the seizures.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "20 pediatric patients received symptomatic nutritional intervention (low-sulfur amino acid formula), anticonvulsant medication to control seizures"
+        }
+      ],
+      "name": "Anticonvulsant medication",
+      "use": "To control seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Supportive care, including tube feeding and management of infections or breathing problems, is a key part of managing the condition.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "supportive care (tube feeding and management of infections or respiratory/circulatory abnormalities)."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To manage symptoms and complications",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific tests confirmed the diagnosis?",
+        "Is the condition the severe early-onset or the milder late-onset form?",
+        "What are the main goals of the treatment plan?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How will we know if the dietary changes are helping?",
+        "What should we do if the seizures are not controlled by medication?",
+        "What kind of support services are available for our family?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What does the long-term outlook look like for our child?",
+        "What are the options for genetic testing for future pregnancies?",
+        "Are there any clinical trials we should be aware of?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact reasons why some people have a much milder form of the condition than others are not fully understood, though the type of gene mutation may play a role.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "the underlying genotype–phenotype correlations remain largely elusive."
+        }
+      ]
+    },
+    {
+      "text": "The precise mechanisms by which the buildup of sulfite causes damage to the brain are still being investigated.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the pathogenesis of the neurologic dysfunction is still poorly understood."
+        }
+      ]
+    }
+  ]
+}

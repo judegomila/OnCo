@@ -1,0 +1,550 @@
+{
+  "orpha": "441",
+  "slug": "pure-autonomic-failure",
+  "name": "Pure autonomic failure",
+  "synonyms": [
+    "Bradbury-Eggleston syndrome",
+    "Idiopathic orthostatic hypotension",
+    "PAF",
+    "Pure dysautonomia",
+    "Pure idiopatic dysautonomia"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:441",
+      "url": "https://www.orpha.net/en/disease/detail/441",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Schirger 1981: Midodrine. A new agent in the management of idiopathic orthostatic hypotension and Shy-Drager syndrome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6166817/",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Coon 2019: Pure Autonomic Failure",
+      "url": "https://doi.org/10.1016/j.mayocp.2019.03.009",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Goldstein 2021: Different phenoconversion pathways in pure autonomic failure with versus without Lewy bodies",
+      "url": "https://doi.org/10.1007/s10286-021-00829-y",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Thaisetthawatkul 2016: Pure Autonomic Failure",
+      "url": "https://doi.org/10.1007/s11910-016-0673-2",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Brown 2017: Pure autonomic failure",
+      "url": "https://doi.org/10.1136/practneurol-2016-001559",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "González-Duarte 2021: Pure autonomic failure and the differential diagnosis of autonomic peripheral neuropathies",
+      "url": "https://doi.org/10.1097/wco.0000000000000985",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Kabir 2019: Pure autonomic failure",
+      "url": "https://doi.org/10.1016/b978-0-444-64142-7.00064-3",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Virameteekul 2026: Phenoconversion in Pure Autonomic Failure: A Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.1001/jamaneurol.2026.0989",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Young 2004: The effects of water ingestion on orthostatic hypotension in two groups of chronic autonomic failure: multiple system atrophy and pure autonomic failure",
+      "url": "https://doi.org/10.1136/jnnp.2004.038471",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Millar 2024: Phenoconversion in pure autonomic failure: a multicentre prospective longitudinal cohort study",
+      "url": "https://doi.org/10.1093/brain/awae033",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Young 2006: Hemodynamic effects of clonidine in two contrasting models of autonomic failure: multiple system atrophy and pure autonomic failure",
+      "url": "https://doi.org/10.1002/mds.20755",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Magnifico 2001: The cardiovascular effects of metoclopramide in multiple system atrophy and pure autonomic failure",
+      "url": "https://doi.org/10.1007/bf02329924",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Cani 2026: Quality of life and disability in pure autonomic failure: More than a prodromal synucleinopathy",
+      "url": "https://doi.org/10.1016/j.parkreldis.2025.108112",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "NCT03042988: Overnight Trials With Heat Stress in Autonomic Failure Patients With Supine Hypertension",
+      "url": "https://clinicaltrials.gov/study/NCT03042988",
+      "kind": "trial"
+    },
+    "S31": {
+      "label": "FDA label: droxidopa",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=049f997b-1649-467e-bbb9-bdb991b0bc6e",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Pure autonomic failure is a slowly progressive nerve disorder that damages the body's automatic control system, causing low blood pressure on standing. It usually begins in midlife or later and can affect sweating, the bladder, and digestion.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Pure autonomic failure (PAF) is a neurodegenerative disorder of the autonomic nervous system clinically characterized by orthostatic hypotension."
+      },
+      {
+        "src": "S6",
+        "quote": "Patients typically present in midlife or later with orthostatic hypotension or syncope."
+      },
+      {
+        "src": "S6",
+        "quote": "Autonomic failure may also manifest as genitourinary, bowel, and thermoregulatory dysfunction."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pure autonomic failure is a rare, sporadic neurodegenerative autonomic disorder. It is characterised by slowly progressive failure of the autonomic nerves, without other neurological dysfunction. The main clinical features result from neurogenic orthostatic hypotension, along with urinary and gastrointestinal autonomic dysfunctions.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Pure autonomic failure (PAF) is a rare sporadic neurodegenerative autonomic disorder characterized by slowly progressive pan autonomic failure without other features of neurologic dysfunctions."
+        },
+        {
+          "src": "S9",
+          "quote": "The main clinical symptoms result from neurogenic orthostatic hypotension and urinary and gastrointestinal autonomic dysfunctions."
+        }
+      ]
+    },
+    {
+      "text": "In PAF, the nerves that control automatic body functions break down. This happens in the chest part of the spinal cord and in the nerve clusters beside it. The nerves affected are the ones that send and receive signals for both the sympathetic and parasympathetic systems. Under the microscope, these areas show build-ups of a protein called alpha-synuclein. This puts PAF in a group of diseases known as Lewy body synucleinopathies. Because of this damage, the body makes and sends out less of a chemical called norepinephrine. This chemical is released from the ends of the sympathetic nerves.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Autonomic failure in PAF is caused by neuronal degeneration of pre- and postganglionic sympathetic and parasympathetic neurons in the thoracic spinal cord and paravertebral autonomic ganglia."
+        },
+        {
+          "src": "S9",
+          "quote": "The presence of Lewy bodies and α-synuclein deposits in these neural structures suggests that PAF is one of Lewy body synucleinopathies, examples of which include multiple system atrophy, Parkinson disease, and Lewy body disease."
+        },
+        {
+          "src": "S10",
+          "quote": "These lesions are responsible for defects in the synthesis and release of norepinephrine from sympathetic nerve terminals, resulting in significant hypotension."
+        }
+      ]
+    },
+    {
+      "text": "A significant proportion of people with pure autonomic failure may eventually develop a central synucleinopathy, such as Parkinson's disease, dementia with Lewy bodies, or multiple system atrophy. This process is known as phenoconversion. Longitudinal studies suggest that specific clinical features, such as rapid eye movement sleep behavior disorder, subtle motor signs, and hyposmia, can predict whether a central disorder will develop, and hyposmia can help distinguish between the types.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Longitudinal studies have reported that PAF can phenoconvert to a central synucleinopathy with motor or cognitive involvement-i.e., to Parkinson disease (PD), dementia with Lewy bodies (DLB), or multiple system atrophy (MSA)."
+        },
+        {
+          "src": "S14",
+          "quote": "Hyposmia was the only predictor with diagnostic value to distinguish between those with phenoconversion to PD and DLB (hyposmia pooled risk ratio, 1.88; 95% CI, 1.26-2.97) and MSA, although rapid eye movement sleep behavior disorder (RBD) and subtle motor signs were consistent predictors of phenoconversion to any central α-synucleinopathy."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no specific treatment to stop the progression of the disease. Management focuses on treating the autonomic symptoms, primarily orthostatic hypotension and supine hypertension. Treatment options range from non-pharmacological measures like increasing fluid and salt intake and using compressive garments, to oral, subcutaneous, or intravenous medications in more severe cases.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "There is currently no specific treatment to stop progression in PAF."
+        },
+        {
+          "src": "S9",
+          "quote": "Management of autonomic symptoms is the mainstay of treatment and includes management of orthostatic hypotension and supine hypertension."
+        },
+        {
+          "src": "S10",
+          "quote": "Treatment options range from simply increasing fluid and salt intake, and using compressive garments, to medications administered orally, subcutaneously or intravenously in more severe cases."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Patients typically present in midlife or later with orthostatic hypotension or syncope."
+        }
+      ],
+      "value": "Midlife or later"
+    },
+    {
+      "text": "Risk of developing a central synucleinopathy",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "During the mean (SD) 6.4 (2.0) years of follow-up, 270 of 900 individuals with PAF (30%) experienced phenoconversion to a central α-synucleinopathy (12% to MSA, 11% to DLB, 7% to PD) with a pooled incidence rate of 5.09 per 100 person-years (95% CI, 3.79-6.85; approximately 5% per year)."
+        }
+      ],
+      "value": "Approximately 5% per year"
+    },
+    {
+      "text": "Frequency of orthostatic hypotension",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Orthostatic hypotension: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Alpha-synuclein protein builds up in the autonomic ganglia.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The pathology underlying this condition is thought to involve the deposition of alpha synuclein in the autonomic ganglia leading to diminished norepinephrine release and progressive autonomic dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "This causes the sympathetic and parasympathetic nerve cells to degenerate.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Autonomic failure in PAF is caused by neuronal degeneration of pre- and postganglionic sympathetic and parasympathetic neurons in the thoracic spinal cord and paravertebral autonomic ganglia."
+        }
+      ]
+    },
+    {
+      "text": "The body can no longer produce or release enough norepinephrine to keep blood vessels tight.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "These lesions are responsible for defects in the synthesis and release of norepinephrine from sympathetic nerve terminals, resulting in significant hypotension."
+        }
+      ]
+    },
+    {
+      "text": "People with the condition experience symptomatic low blood pressure that requires them to sit, squat, or lie down to prevent fainting.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Patients experience symptomatic hypotension that requires them to sit, squat or lie down to prevent syncope."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Midlife or later: The condition typically begins in midlife or later, with symptoms like low blood pressure on standing or fainting.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Patients typically present in midlife or later with orthostatic hypotension or syncope."
+        }
+      ],
+      "age": "Midlife or later",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The autonomic nervous system is damaged, leading to a failure of the body's automatic control of blood pressure.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pure autonomic failure (PAF) is a neurodegenerative disorder of the autonomic nervous system clinically characterized by orthostatic hypotension."
+        }
+      ],
+      "part": "Autonomic nervous system",
+      "name": "Autonomic nervous system"
+    },
+    {
+      "text": "The bladder and bowel are affected, leading to genitourinary and intestinal dysfunctions.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Autonomic failure may also manifest as genitourinary, bowel, and thermoregulatory dysfunction."
+        }
+      ],
+      "part": "Genitourinary and bowel",
+      "name": "Genitourinary and bowel"
+    },
+    {
+      "text": "Sweating is often reduced or absent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Anhidrosis: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often established using tilt table testing, where blood pressure is monitored as the patient moves from a lying to a standing position. Simple office testing is also useful.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Tilt table (head-up) testing is probably the test most commonly used to establish the diagnosis. However, simple office testing is also useful, such as having the patient stand after lying supine with blood pressure monitoring."
+        }
+      ]
+    },
+    {
+      "text": "Neurophysiological tests, such as quantitative sudomotor axon reflex testing and thermoregulatory sweat testing, can help evaluate the function of the peripheral autonomic nervous system.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "We focus on various neurophysiological tests that may be used to evaluate the function of the peripheral autonomic nervous system including quantitative sudomotor axon reflex testing, thermoregulatory sweat testing, and others."
+        }
+      ]
+    },
+    {
+      "text": "New diagnostic tests, such as skin immunohistochemistry to look for alpha-synuclein and protein amplification techniques, are being studied to help diagnose the condition earlier and more specifically.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Novel diagnostic procedures like skin immunohistochemistry for alpha-synuclein, and protein amplification techniques are being investigated to provide an earlier and more specific diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Clonidine infusion tests may help tell multiple system atrophy (MSA) and pure autonomic failure (PAF) apart, as blood pressure and heart rate drop more in people with MSA.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Clonidine infusion reduces BP and HR in both MSA and PAF groups but to a greater extent in MSA patients."
+        },
+        {
+          "src": "S21",
+          "quote": "These BP differences, thus, may reflect the underlying lesion site in MSA and PAF, and the hemodynamic data after clonidine infusion may help differentiate these conditions."
+        }
+      ],
+      "name": "Multiple system atrophy"
+    },
+    {
+      "text": "Other conditions can cause similar peripheral autonomic symptoms to PAF and need to be ruled out. These include diabetic autonomic neuropathy, amyloid polyneuropathy, and autoimmune autonomic neuropathies.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Peripheral autonomic manifestations are similar to those seen in other autonomic neuropathies, particularly, diabetic autonomic neuropathy, amyloid polyneuropathy, and autoimmune autonomic neuropathies."
+        }
+      ],
+      "name": "Other autonomic neuropathies"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Droxidopa is a medication used to treat the symptoms of neurogenic orthostatic hypotension, such as dizziness and lightheadedness, in people with pure autonomic failure.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "Droxidopa capsules indicated for the treatment of orthostatic dizziness, lightheadedness, or the “feeling that you are about to black out” in adult patients with symptomatic neurogenic orthostatic hypotension (nOH) caused by primary autonomic failure (Parkinson's disease [PD], multiple system atrophy, and pure autonomic failure), dopamine beta-hydroxylase deficiency, and non-diabetic autonomic neuropathy."
+        },
+        {
+          "src": "S31",
+          "quote": "Droxidopa therapy may cause or exacerbate supine hypertension in patients with nOH. Patients should be advised to elevate the head of the bed when resting or sleeping. Monitor blood pressure, both in the supine position and in the recommended head-elevated sleeping position. Reduce or discontinue droxidopa if supine hypertension persists. If supine hypertension is not well-managed, droxidopa may increase the risk of cardiovascular events, particularly stroke."
+        },
+        {
+          "src": "S31",
+          "quote": "NMS is an uncommon but life-threatening syndrome characterized by fever or hyperthermia, muscle rigidity, involuntary movements, altered consciousness, and mental status changes."
+        }
+      ],
+      "name": "Droxidopa",
+      "use": "To treat orthostatic dizziness, lightheadedness, or the feeling of blacking out in people with pure autonomic failure.",
+      "watch": "It can cause or worsen high blood pressure when lying down (supine hypertension), which can increase the risk of stroke if not managed. It may also cause a rare but serious reaction involving fever, muscle stiffness, and confusion.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Midodrine is an alpha-adrenergic agonist that has been shown to improve standing blood pressure in people with idiopathic orthostatic hypotension.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Five patients with idiopathic orthostatic hypotension, two of whom had central nervous system manifestations (Shy-Drager syndrome), were treated with midodrine, an investigational alpha-adrenergic agonist, in a dosage of 2.5 to 5 mg three times daily."
+        },
+        {
+          "src": "S3",
+          "quote": "Significant improvement was observed in the standing systolic and diastolic blood pressures at the end of 1 week of therapy in all patients and has been maintained for 10 to 15 months in all patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Supine systolic hypertension occurred in two patients and was treated with small doses of metoprolol."
+        }
+      ],
+      "name": "Midodrine",
+      "use": "To improve standing blood pressure in people with idiopathic orthostatic hypotension.",
+      "watch": "It can cause high blood pressure when lying down (supine hypertension).",
+      "standing": "In use"
+    },
+    {
+      "text": "Increasing fluid and salt intake, and using compressive garments, are non-pharmacological treatments that can help manage orthostatic hypotension.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Treatment options range from simply increasing fluid and salt intake, and using compressive garments, to medications administered orally, subcutaneously or intravenously in more severe cases."
+        }
+      ],
+      "name": "Fluid and salt intake, compressive garments",
+      "use": "To help manage orthostatic hypotension.",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Drinking water can help improve standing blood pressure within 15 minutes in people with pure autonomic failure.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Water is thus beneficial in improving standing BP in AF, acting within 15 minutes in both MSA and PAF."
+        }
+      ],
+      "name": "Water ingestion",
+      "use": "To improve standing blood pressure.",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Metoclopramide has been proposed to treat orthostatic hypotension, but studies show it can cause a progressive fall in blood pressure and worsen orthostatic tolerance, so its use is discouraged.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "The lack of an HR increase and the progressive fall in supine BP in MSA and PAF patients, together with worsening orthostatic tolerance after MCP infusion, are effects that should strongly discourage the use of this drug in the treatment of OH."
+        }
+      ],
+      "name": "Metoclopramide",
+      "use": "It has been proposed to treat orthostatic hypotension, but its use is discouraged.",
+      "watch": "It can cause a progressive fall in blood pressure and worsen orthostatic tolerance.",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "Pure autonomic failure is a sporadic disease.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Pure autonomic failure (PAF) is a rare sporadic neurodegenerative autonomic disorder characterized by slowly progressive pan autonomic failure without other features of neurologic dysfunctions."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can impact quality of life and functional independence, with half of the people in one study showing mild dependence in daily activities, particularly with urinary control.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Half of the participants showed mild dependence in ADL, IADL and mBI, with urinary control being the most affected function."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "People with the condition may need to sit, squat, or lie down to prevent fainting.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Patients experience symptomatic hypotension that requires them to sit, squat or lie down to prevent syncope."
+        }
+      ],
+      "title": "Work and social life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the risk of phenoconversion to a central synucleinopathy?",
+      "a": {
+        "text": "A review of 9 studies looked at 900 people with pure autonomic failure. Over an average follow-up of 6.4 years, 30% developed a central synucleinopathy. This included 12% who developed multiple system atrophy, 11% who developed dementia with Lewy bodies, and 7% who developed Parkinson's disease. The pooled incidence rate was 5.09 per 100 person-years (95% confidence interval, 3.79 to 6.85), which is about 5% per year.",
+        "evidence": [
+          {
+            "src": "S14",
+            "quote": "A total of 9 studies comprising 900 individuals with PAF (mean [SD] age at onset, 63.1 [4.3] years; 63.8% male) were included. During the mean (SD) 6.4 (2.0) years of follow-up, 270 of 900 individuals with PAF (30%) experienced phenoconversion to a central α-synucleinopathy (12% to MSA, 11% to DLB, 7% to PD) with a pooled incidence rate of 5.09 per 100 person-years (95% CI, 3.79-6.85; approximately 5% per year)."
+          }
+        ]
+      },
+      "b": {
+        "text": "A multicentre prospective longitudinal cohort study found that 33% of participants phenoconverted after a mean follow-up duration of 3 years, with an estimated 12% per year annual risk following study entry.",
+        "evidence": [
+          {
+            "src": "S20",
+            "quote": "After a mean follow-up duration of 3 years, 48 (33%) participants phenoconverted (42% to PD, 35% to DLB and 23% to MSA)."
+          },
+          {
+            "src": "S20",
+            "quote": "Patients with PAF have an estimated 12% (95% CI: 9-15%) per year annual risk following study entry of phenoconverting to a manifest CNS synucleinopathy."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm that my symptoms are caused by pure autonomic failure and not another condition?",
+        "How likely is it that my condition will develop into Parkinson's disease, dementia with Lewy bodies, or multiple system atrophy?",
+        "What are the signs I should look for that suggest my condition is changing?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the best non-medication ways to manage my low blood pressure, such as diet or clothing?",
+        "What are the risks and benefits of the medications you are recommending for my symptoms?",
+        "How should I manage my high blood pressure when I am lying down?"
+      ]
+    },
+    {
+      "when": "Living with the condition",
+      "qs": [
+        "How can I stay safe at home and at work to prevent falls or fainting?",
+        "What kind of support or equipment might help me with daily activities, especially with bladder control?",
+        "How can I talk to my family and friends about what this condition means for me?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanisms by which drinking water increases blood pressure in people with autonomic failure are not fully understood.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Oral ingestion of water increases seated blood pressure in patients with chronic autonomic failure by mechanisms that remain unclear."
+        }
+      ]
+    },
+    {
+      "text": "The causes of why exposure to heat worsens orthostatic hypotension in people with autonomic failure are not fully understood.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "Exposure to heat, such as in hot environments, often worsens their orthostatic hypotension. The causes of this are not fully understood."
+        }
+      ]
+    }
+  ]
+}

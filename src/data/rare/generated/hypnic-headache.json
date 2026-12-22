@@ -1,0 +1,499 @@
+{
+  "orpha": "276429",
+  "slug": "hypnic-headache",
+  "name": "Hypnic headache",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:276429",
+      "url": "https://www.orpha.net/en/disease/detail/276429",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Silva-Néto 2019: Hypnic headache: A review of 348 cases published from 1988 to 2018",
+      "url": "https://doi.org/10.1016/j.jns.2019.04.028",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Melchior 2023: Epidemiology and clinical features of hypnic headache: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1177/03331024231218389",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Lindner 2023: Hypnic Headache - What do we know in 2022?",
+      "url": "https://doi.org/10.1177/03331024221148659",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Rammohan 2021: Hypnic Headache: A Rare Primary Headache Syndrome in an Indian Population with a Mini Review of Literature",
+      "url": "https://doi.org/10.4103/0028-3886.329541",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Ferretti 2023: Pediatric hypnic headache: a systematic review",
+      "url": "https://doi.org/10.3389/fneur.2023.1254567",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Baldo 2025: Nighttime Primary Headaches in Children: Beyond Hypnic Headache, a Comprehensive Review",
+      "url": "https://doi.org/10.3390/life15081198",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Hypnic headache is a rare primary headache disorder that causes recurrent pain only during sleep, waking the person. It is most common in older adults but can begin in childhood.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Hypnic Headache, also known as \"alarm clock headache\", is a rare primary headache disorder. It is characterized by frequently recurring headache attacks, which only develop during sleep, especially nighttime sleep."
+      },
+      {
+        "src": "S2",
+        "quote": "Hypnic headache (HH) is a rare benign disorder described initially by Raskin in 1988. It is characterized by recurrent nocturnal episodes of headache that periodically awaken the sleeping patient and usually occur in the elderly. This review aimed to describe the clinical features of the HH cases published in the literature from 1988 to 2018. Based on literature search in the major medical databases (LiLacs, SciELO, Bireme, Medline, Embase, Current Contents, Scopus, EBSCO and PubMed), we have analyzed the case reports on HH that have been published from 1988 to 2018. We described 343 adults (69.0% women and 31.0% men) and 5 children (3 girls and 2 boys) diagnosed with HH."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hypnic headache is a rare primary headache syndrome first described in 1988. It is defined by recurrent headache attacks that occur exclusively during sleep and cause awakening. The condition is more common in older adults, with a slight female predominance, but cases in children have been documented.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hypnic headache (HH) is a rare benign disorder described initially by Raskin in 1988. It is characterized by recurrent nocturnal episodes of headache that periodically awaken the sleeping patient and usually occur in the elderly. This review aimed to describe the clinical features of the HH cases published in the literature from 1988 to 2018. Based on literature search in the major medical databases (LiLacs, SciELO, Bireme, Medline, Embase, Current Contents, Scopus, EBSCO and PubMed), we have analyzed the case reports on HH that have been published from 1988 to 2018. We described 343 adults (69.0% women and 31.0% men) and 5 children (3 girls and 2 boys) diagnosed with HH."
+        },
+        {
+          "src": "S3",
+          "quote": "The pooled mean age of onset was 60.5 years, with a slight female predisposition."
+        }
+      ]
+    },
+    {
+      "text": "The underlying cause of primary hypnic headache is not fully understood. It is thought to involve a dysfunction of the hypothalamus, the part of the brain that controls the body's internal clock. Changes in the hypothalamus and melatonin production with age may explain why it is more common in older people.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The pathophysiology of primary Hypnic Headache remains unclear, but a dysfunction of the hypothalamus seems to play a key role."
+        },
+        {
+          "src": "S6",
+          "quote": "Hypothalamic dysfunction and melatonin dysregulation, which are more prevalent in older individuals, could potentially explain the higher incidence of HH in adults."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on clinical assessment and meeting the criteria in the International Classification of Headache Disorders (ICHD-3). Because other conditions can cause headaches that wake a person from sleep, these must be ruled out first. Brain scans are often normal.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "After that other primary headaches and any secondary or organic causes of pain-induced awakenings are ruled out, the diagnosis of HH is primarily based on clinical assessment and adherence to the ICHD-3 diagnostic criteria."
+        },
+        {
+          "src": "S5",
+          "quote": "Blood examinations and MRI were normal in all patients, except for the findings of a few lacunar infarcts and nonspecific T2 weighted hyperintensities in 3 patients (27.27%)."
+        }
+      ]
+    },
+    {
+      "text": "Treatment options include lithium, caffeine, and indomethacin for prevention, with caffeine showing the best response for acute attacks. In children, melatonin has been used with some success.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Caffeine presented the best therapeutic response in acute treatment. In prophylaxis, lithium, caffeine and indomethacin were effective drugs in 77.8% of the patients."
+        },
+        {
+          "src": "S6",
+          "quote": "Two patients included in this review (patients #D and #E) benefited from melatonin therapy and achieved prompt relief from headaches."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in clinics",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "From 11 clinic-based studies, the pooled relative frequency of hypnic headache was 0.21% (95%CI, 0.13 to 0.35%; I 2 = 87%) in adult patients evaluated for headache."
+        }
+      ],
+      "value": "0.21%"
+    },
+    {
+      "text": "Average age when it starts in adults",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The pooled mean age of onset was 60.5 years, with a slight female predisposition."
+        }
+      ],
+      "value": "60.5 years"
+    },
+    {
+      "text": "How long an attack usually lasts",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hypnic headache was typically bilateral (71%), pressing (73%), of moderate (38%) or severe (44%) pain intensity, and lasted about 115 minutes per attack."
+        }
+      ],
+      "value": "115 minutes"
+    },
+    {
+      "text": "How many people it affects worldwide",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A headache that wakes a child from sleep can be a sign of a serious condition, such as high pressure inside the skull, especially if there are other warning signs like severe vomiting or unusual neurological findings.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "One of the commonly considered red flags in pediatric headaches is a headache that causes nocturnal awakenings, which is frequently regarded as a potential indicator of elevated intracranial pressure, especially when accompanied by additional warning signs such as severe vomiting or neurological abnormalities on neurological examination."
+        }
+      ],
+      "sign": "A child is woken from sleep by a headache, especially with vomiting or unusual neurological signs."
+    }
+  ],
+  "how": [
+    {
+      "text": "A part of the brain called the hypothalamus may not work properly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The pathophysiology of primary Hypnic Headache remains unclear, but a dysfunction of the hypothalamus seems to play a key role."
+        }
+      ]
+    },
+    {
+      "text": "Problems with the hypothalamus and melatonin levels, which are more common in older people, may explain why HH is more frequent in adults.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Hypothalamic dysfunction and melatonin dysregulation, which are more prevalent in older individuals, could potentially explain the higher incidence of HH in adults."
+        }
+      ]
+    },
+    {
+      "text": "During sleep, this leads to a headache that wakes the person.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hypnic headache is a neurological disorder characterized by recurrent headache attacks that occur exclusively during sleep, leading to awakening."
+        }
+      ]
+    },
+    {
+      "text": "The pain is often pressing and can last for up to four hours.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "According to the latest criteria outlined in the ICHD-3, HH is characterized by recurrent headache attacks that occur exclusively during sleep, leading to awakening and lasting up to 4 h."
+        },
+        {
+          "src": "S3",
+          "quote": "Hypnic headache was typically bilateral (71%), pressing (73%), of moderate (38%) or severe (44%) pain intensity, and lasted about 115 minutes per attack."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In children, the average age of onset is around 10 years. The pain is more likely to be throbbing and the attacks are less frequent and shorter than in adults.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The mean age of onset for headache attacks was 10 ± 4.3 years (range 3-15 years)."
+        },
+        {
+          "src": "S6",
+          "quote": "Children experienced throbbing/pulsating pain, while adults reported dull/pressure-like pain. Children also had lower frequency and shorter duration of attacks compared to adults."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main symptom is a headache that occurs only during sleep. It is often on both sides of the head and feels pressing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hypnic headache was typically bilateral (71%), pressing (73%), of moderate (38%) or severe (44%) pain intensity, and lasted about 115 minutes per attack."
+        },
+        {
+          "src": "S4",
+          "quote": "Hypnic Headache, also known as \"alarm clock headache\", is a rare primary headache disorder. It is characterized by frequently recurring headache attacks, which only develop during sleep, especially nighttime sleep."
+        }
+      ],
+      "part": "Head",
+      "name": "Head"
+    },
+    {
+      "text": "The condition is thought to be linked to a part of the brain called the hypothalamus. Brain scans are usually normal, though some studies have found a slight loss of grey matter in the hypothalamus.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The pathophysiology of primary Hypnic Headache remains unclear, but a dysfunction of the hypothalamus seems to play a key role."
+        },
+        {
+          "src": "S6",
+          "quote": "Brain MRI and EEG were performed in 6 out of 7 cases, all of which showed normal results."
+        },
+        {
+          "src": "S6",
+          "quote": "The hypothesis of posterior hypothalamic involvement in the pathophysiology of HH is supported by findings of decreased grey matter volume in this brain region in HH patients compared to age-and gender-matched healthy controls."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A brain scan (MRI) is recommended to rule out other causes of the headache, such as a tumour.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Brain MRI is required to investigate any structural abnormalities, such as tumours and it may also reveal a reduction in grey matter volume in the hypothalamus."
+        }
+      ],
+      "organ": "Brain",
+      "test": "MRI",
+      "who": "Anyone being diagnosed",
+      "start": "At diagnosis",
+      "repeat": "Not specified"
+    },
+    {
+      "text": "A sleep study (polysomnography) may be needed in some cases to check for sleep apnoea.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Overnight polysomnography may be necessary in selected cases to exclude OSAS and other sleep disorders."
+        }
+      ],
+      "organ": "Sleep",
+      "test": "Polysomnography",
+      "who": "Selected cases",
+      "start": "At diagnosis",
+      "repeat": "Not specified"
+    },
+    {
+      "text": "Blood pressure monitoring over 24 hours is recommended for people with heart risk factors to check for high blood pressure at night.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Nocturnal hypertension has also been identified as a potential cause of HH (–), and 24 h blood pressure monitoring is recommended in patients with cardiovascular risk factors to assess nocturnal hypertension."
+        }
+      ],
+      "organ": "Heart",
+      "test": "24 h blood pressure monitoring",
+      "who": "People with cardiovascular risk factors",
+      "start": "At diagnosis",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Other causes of waking with a headache must be ruled out first. These include sleep apnoea, high blood pressure at night, and other types of primary headache.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In the case of secondary headaches, it is crucial to rule out other potential conditions that can occur during sleep and lead to patient awakening, with specific attention to hypoglycemia, medication overuse, and sleep apnoea."
+        },
+        {
+          "src": "S6",
+          "quote": "Nocturnal hypertension has also been identified as a potential cause of HH (–), and 24 h blood pressure monitoring is recommended in patients with cardiovascular risk factors to assess nocturnal hypertension."
+        },
+        {
+          "src": "S6",
+          "quote": "Primary headache disorders that tend to occur during sleep, such as migraine, cluster headaches, paroxysmal hemicrania, cervicogenic headache, and short-lasting, unilateral, neuralgiform headache attacks with conjunctival injection and tearing (SUNCT), should also be investigated before reaching an HH diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "The ICHD-3 rules seem better at finding HH in children than the older ICHD-2 rules.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The use of ICHD-3 criteria appeared to be more sensitive and inclusive for diagnosing HH in children compared to the previous ICHD-2 criteria."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is a severe, one-sided headache that often happens at night and is accompanied by symptoms like a runny nose or a teary eye on the same side.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Cluster headache (CH) is a primary headache disorder defined by recurrent, unilateral attacks of severe pain, generally occurring at night, typically localized in the orbital or temporal regions, often accompanied by prominent cranial autonomic features."
+        }
+      ],
+      "name": "Cluster headache"
+    },
+    {
+      "text": "Sleep apnoea is a condition that can occur during sleep and lead to patient awakening.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In the case of secondary headaches, it is crucial to rule out other potential conditions that can occur during sleep and lead to patient awakening, with specific attention to hypoglycemia, medication overuse, and sleep apnoea."
+        }
+      ],
+      "name": "Sleep apnoea"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Caffeine is used to treat an attack as it happens. It has been found to be the most effective option for this.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Caffeine presented the best therapeutic response in acute treatment."
+        }
+      ],
+      "name": "Caffeine",
+      "use": "Acute treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Lithium is a medicine used to prevent attacks from happening. It was effective in a large review of cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In prophylaxis, lithium, caffeine and indomethacin were effective drugs in 77.8% of the patients."
+        }
+      ],
+      "name": "Lithium",
+      "use": "Prevention",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The way this condition is passed from parent to child is not known. It is not considered to be a genetic condition in the traditional sense.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The main impact is on sleep, as the headaches wake the person up. After the pain goes away, people are usually able to go back to sleep.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "After experiencing relief from pain, the patients were able to go back to sleep."
+        },
+        {
+          "src": "S6",
+          "quote": "All patients experienced awakening due to pain during nocturnal sleep."
+        }
+      ],
+      "title": "Sleep"
+    },
+    {
+      "text": "Some patients had symptoms of excessive daytime sleepiness.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Three (27.27%) patients had symptoms of excessive daytime sleepiness according to the Epworth Sleepiness Scale."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the most common type of pain?",
+      "a": {
+        "text": "A review of 343 adults and 5 children found that the pain was most often dull.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "We described 343 adults (69.0% women and 31.0% men) and 5 children (3 girls and 2 boys) diagnosed with HH. Average age for adults and children was, respectively, 58.0 ± 13.1 years (ranging from 15 to 85 years) and 9 years (ranging from 7 to 11 years). The diagnosis was made 7.6 ± 14.2 years (range 0.1 to 39 years) after onset of headache. Pain occurred during nocturnal sleep (94.8%), with an average duration of 90 min, bilaterally located (55.5%), having a dull character (74.4%), and moderate intensity (61.5%)."
+          }
+        ]
+      },
+      "b": {
+        "text": "A meta-analysis found that the pain was typically described as pressing.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Hypnic headache was typically bilateral (71%), pressing (73%), of moderate (38%) or severe (44%) pain intensity, and lasted about 115 minutes per attack."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What other causes of waking with a headache have been ruled out?",
+        "Do I need a brain scan or a sleep study?",
+        "What are the chances of this getting better on its own?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Which prevention medicine is most likely to work for me?",
+        "What are the side effects of the medicines you are suggesting?",
+        "What should I do if a medicine does not work?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "Are there any lifestyle changes that could help?",
+        "How can I manage the tiredness I feel during the day?",
+        "When should I come back to see you?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of primary hypnic headache is not known.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The pathophysiology of primary Hypnic Headache remains unclear, but a dysfunction of the hypothalamus seems to play a key role."
+        }
+      ]
+    },
+    {
+      "text": "It is not known how common the condition is in the general population.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "It is not known if the changes seen in the hypothalamus cause the headache or are a result of it.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "However, it is still uncertain whether this hypothalamic atrophy precedes HH (as a cause) or results from its occurrence."
+        }
+      ]
+    }
+  ]
+}

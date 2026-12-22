@@ -1,0 +1,616 @@
+{
+  "orpha": "640",
+  "slug": "hereditary-neuropathy-with-liability-to-pressure-palsies",
+  "name": "Hereditary neuropathy with liability to pressure palsies",
+  "synonyms": [
+    "Current pressure-sensitive neuropathy",
+    "HNPP",
+    "Heterozygous microdeletion 17p11.2p12",
+    "Potato-grubbing palsy",
+    "Tomaculous neuropathy",
+    "Tulip-bulb digger's palsy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:640",
+      "url": "https://www.orpha.net/en/disease/detail/640",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Attarian 2020: Hereditary neuropathy with liability to pressure palsies",
+      "url": "https://doi.org/10.1007/s00415-019-09319-8",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Chen 2024: Literature review of clinical analysis of hereditary neuropathy with liability to pressure palsies",
+      "url": "https://doi.org/10.1007/s00415-024-12839-7",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Laudanski 2024: Anesthetic Considerations for Patients with Hereditary Neuropathy with Liability to Pressure Palsies: A Narrative Review",
+      "url": "https://doi.org/10.3390/healthcare12080858",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Raasveld 2026: \"Painless palsy\" revisited: a systematic review of pain in hereditary neuropathy with liability to pressure palsies",
+      "url": "https://doi.org/10.1080/17581869.2026.2676099",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Bjelica 2021: Quality of life in hereditary neuropathy with liability to pressure palsies is as impaired as in Charcot-Marie-Tooth disease type 1A",
+      "url": "https://doi.org/10.1007/s13760-020-01355-w",
+      "kind": "study"
+    },
+    "S10": {
+      "label": "Sudhakar 2024: Pregnancy and Hereditary Neuropathy With Liability to Pressure Palsies: A Case Report and Narrative Review of the Literature",
+      "url": "https://doi.org/10.7759/cureus.61236",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Hereditary neuropathy with liability to pressure palsies is an inherited condition that makes peripheral nerves easily damaged by minor pressure or trauma. It usually causes repeated episodes of weakness or numbness in the arms or legs, which often improve on their own.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Hereditary neuropathy with liability to pressure palsies (HNPP) is characterized by recurrent sensory and motor neuropathy in individual nerves starting in adolescence or young adulthood, focal conduction abnormalities at entrapment sites on nerve conduction studies, and sausage-like swellings (tomacula) of the myelin sheaths by nerve biopsy."
+      },
+      {
+        "src": "S4",
+        "quote": "The most common presentation of this disease process involves focal weakness and/or paresthesia in one or more peripheral nerve distributions. Episodes are often triggered by minor trauma, injury, or compression."
+      },
+      {
+        "src": "S4",
+        "quote": "Most episodes are provoked by compression, traction, or minor trauma and are followed by complete recovery within days to months."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Symptoms typically begin in adolescence or young adulthood, though they can appear at any age. A review of 124 cases found a mean age of onset of 26.5 years. Episodes often involve the peroneal nerve at the knee, the ulnar nerve at the elbow, or the median nerve at the wrist, causing weakness or numbness.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hereditary neuropathy with liability to pressure palsies (HNPP) is characterized by recurrent sensory and motor neuropathy in individual nerves starting in adolescence or young adulthood, focal conduction abnormalities at entrapment sites on nerve conduction studies, and sausage-like swellings (tomacula) of the myelin sheaths by nerve biopsy."
+        },
+        {
+          "src": "S3",
+          "quote": "The mean age of onset and diagnosis for the 124 cases were 26.5 ± 18 years and 32.7 ± 18.9 years, respectively, with a maximum onset-to-diagnosis interval of 40 years."
+        },
+        {
+          "src": "S3",
+          "quote": "It is characterized by episodic mononeuropathies at typical sites of nerve compression or minor trauma, most frequently affecting the peroneal nerve at the fibular head, ulnar nerve at the elbow, brachial plexus, radial nerve at the spiral groove, and median nerve at the wrist."
+        },
+        {
+          "src": "S3",
+          "quote": "However, it is important to note that the disease can occur at any age (Fig. )."
+        }
+      ]
+    },
+    {
+      "text": "Nerve conduction tests often show damage in more nerves than the patient feels. This background of widespread nerve changes can help confirm the diagnosis even when a person has no current symptoms. Genetic testing for the PMP22 deletion or mutation is needed to confirm the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, electromyography (EMG) findings are often more extensive and severe than clinical symptoms and are often underdiagnosed or misdiagnosed owing to heterogeneity in clinical and electrophysiological presentations."
+        },
+        {
+          "src": "S3",
+          "quote": "Abnormal EMG changes may also be found in asymptomatic nerves or their asymptomatic family members."
+        },
+        {
+          "src": "S4",
+          "quote": "The confirmation of HNPP diagnosis occurs in an individual displaying indicative clinical and electrophysiological observations, along with the detection of either the 1.5-Mb recurrent deletion or a new deletion affecting PMP22 (in 80% of cases), or a PMP22 sequence variation (in 20% of cases) identified through molecular genetic analysis."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for HNPP. Management focuses on protecting nerves from pressure, using braces or splints, and physical therapy. Because nerves can be injured during surgery or medical procedures, careful planning is essential before any operation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Currently, no effective treatments exist for HNPP in clinical practice. Early diagnosis, symptomatic supportive treatment such as rehabilitation training, and protective measures to protect vulnerable parts of entrapment and avoid repeated movements are crucial for the prognosis of HNPP."
+        },
+        {
+          "src": "S4",
+          "quote": "Treatment strategies for HNPP primarily involve addressing symptoms through occupational therapy and physical therapy tailored to improve both fine motor and gross motor skills, essential for daily activities."
+        },
+        {
+          "src": "S4",
+          "quote": "Bracing, such as wrist splints or ankle-foot orthoses, might offer temporary or permanent assistance."
+        },
+        {
+          "src": "S4",
+          "quote": "Patients with this condition are unique, necessitating distinct considerations for anesthesia and surgical teams."
+        },
+        {
+          "src": "S4",
+          "quote": "As such, a tailored approach to caring for this unique population, coupled with meticulous preoperative planning, is crucial and requires a multidisciplinary approach."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The mean age of onset and diagnosis for the 124 cases were 26.5 ± 18 years and 32.7 ± 18.9 years, respectively, with a maximum onset-to-diagnosis interval of 40 years."
+        }
+      ],
+      "value": "26.5 years"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Heterozygous PMP22 deletions and other PMP22 gene mutations were found in 77.4% and 22.6% of cases, respectively."
+        }
+      ],
+      "value": "PMP22 gene"
+    },
+    {
+      "text": "Family history",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fifteen patients (12.1%) had pes cavus, and 80 (64.5%) had a family history of HNPP."
+        }
+      ],
+      "value": "64.5%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A missing or changed copy of the PMP22 gene leads to lower levels of a protein that builds the protective coating around nerves.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The underlying etiology for HNPP has been described as caused by abnormalities related to peripheral myelin protein 22 encoded by the namesake PMP22 gene located on chromosome 17p11.2."
+        },
+        {
+          "src": "S4",
+          "quote": "Mechanistically, the pathophysiology of nerve injury in HNPP has been localized to downstream effects of decreased peripheral myelin protein 22 expression or function, quite similarly to the mechanism of CMT1A."
+        }
+      ]
+    },
+    {
+      "text": "Without enough of this protein, the nerve coating develops irregular, sausage-like swellings called tomacula.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Mechanistically, the pathophysiology of nerve injury in HNPP has been localized to downstream effects of decreased peripheral myelin protein 22 expression or function, quite similarly to the mechanism of CMT1A."
+        },
+        {
+          "src": "S4",
+          "quote": "When aberrant, as in HNPP, irregular regions of focal hypermyelination sheets or “tomaculae” (swellings of the myelin sheath) can form."
+        },
+        {
+          "src": "S2",
+          "quote": "Hereditary neuropathy with liability to pressure palsies (HNPP) is characterized by recurrent sensory and motor neuropathy in individual nerves starting in adolescence or young adulthood, focal conduction abnormalities at entrapment sites on nerve conduction studies, and sausage-like swellings (tomacula) of the myelin sheaths by nerve biopsy."
+        }
+      ]
+    },
+    {
+      "text": "When a signal is blocked, the muscles or skin served by that nerve become weak or numb until the nerve repairs itself.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most common presentation of this disease process involves focal weakness and/or paresthesia in one or more peripheral nerve distributions."
+        },
+        {
+          "src": "S4",
+          "quote": "Most episodes are provoked by compression, traction, or minor trauma and are followed by complete recovery within days to months."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy and childhood: Symptoms can start in early childhood, though this is less common. A review found 18 cases under 10 years old.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There were 18 cases under 10 years old (16.1%), 34 cases between 10 and 20 years old (30.4%), 26 cases between 21 and 30 years old (23.2%), 21 cases between 31 and 50 years old (18.8%), and 13 cases (11.6%) aged 51–80 years (Fig. )."
+        }
+      ],
+      "age": "Infancy and childhood",
+      "title": "Early onset"
+    },
+    {
+      "text": "Adolescence and young adulthood: Symptoms often begin in this period. The average age of onset in a large review was 26.5 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The mean age of onset and diagnosis for the 124 cases were 26.5 ± 18 years and 32.7 ± 18.9 years, respectively, with a maximum onset-to-diagnosis interval of 40 years."
+        },
+        {
+          "src": "S3",
+          "quote": "There were 18 cases under 10 years old (16.1%), 34 cases between 10 and 20 years old (30.4%), 26 cases between 21 and 30 years old (23.2%), 21 cases between 31 and 50 years old (18.8%), and 13 cases (11.6%) aged 51–80 years (Fig. )."
+        }
+      ],
+      "age": "Adolescence and young adulthood",
+      "title": "Typical onset"
+    },
+    {
+      "text": "Adulthood: New episodes can still occur in middle age and later. Some people are not diagnosed until decades after their first symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The mean age of onset and diagnosis for the 124 cases were 26.5 ± 18 years and 32.7 ± 18.9 years, respectively, with a maximum onset-to-diagnosis interval of 40 years."
+        },
+        {
+          "src": "S3",
+          "quote": "However, it is important to note that the disease can occur at any age (Fig. )."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Ongoing risk"
+    }
+  ],
+  "body": [
+    {
+      "text": "The ulnar nerve at the elbow and the median nerve at the wrist are commonly affected, leading to hand weakness or numbness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is characterized by episodic mononeuropathies at typical sites of nerve compression or minor trauma, most frequently affecting the peroneal nerve at the fibular head, ulnar nerve at the elbow, brachial plexus, radial nerve at the spiral groove, and median nerve at the wrist."
+        },
+        {
+          "src": "S3",
+          "quote": "For example, median nerve paralysis is caused by carpal tunnel compression, ulnar nerve paralysis is caused by cubital canal compression, and peroneal nerve paralysis is caused by compression of the small head of the fibula."
+        },
+        {
+          "src": "S4",
+          "quote": "The most common presentation involves focal, non-painful, and motor mononeuropathies, resulting in weakness or paresthesia."
+        }
+      ],
+      "part": "Arms and hands",
+      "name": "Upper limbs"
+    },
+    {
+      "text": "The peroneal nerve at the knee is the most frequently affected nerve, which can cause the foot to drop or make it hard to lift the front of the foot.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is characterized by episodic mononeuropathies at typical sites of nerve compression or minor trauma, most frequently affecting the peroneal nerve at the fibular head, ulnar nerve at the elbow, brachial plexus, radial nerve at the spiral groove, and median nerve at the wrist."
+        },
+        {
+          "src": "S4",
+          "quote": "common sites include, in descending order of frequency: peroneal nerve entrapment at the fibular head leading to foot drop, ulnar nerve compression at the elbow with hypothenar and interossei paresis, classical carpal tunnel syndrome, and brachial plexus injuries."
+        }
+      ],
+      "part": "Legs and feet",
+      "name": "Lower limbs"
+    },
+    {
+      "text": "Some people develop high-arched feet, known as pes cavus.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fifteen patients (12.1%) had pes cavus, and 80 (64.5%) had a family history of HNPP."
+        },
+        {
+          "src": "S3",
+          "quote": "Our literature review revealed that 17.7% of patients had signs of muscle atrophy of varying degrees, and 12.1% of patients had characteristics of pes cavus, which must be identified with CMT1A."
+        }
+      ],
+      "part": "Feet",
+      "name": "Pes cavus"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular neurological assessments are recommended to monitor muscle strength, sensation, and pain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Thus, regular neurological assessments, emphasizing muscle condition, strength, sensory perception, and neuropathic discomfort, are crucial."
+        }
+      ],
+      "organ": "Nerves",
+      "test": "Neurological assessment",
+      "who": "People with HNPP",
+      "start": "After diagnosis",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors look for a history of repeated nerve palsies in areas where nerves are easily compressed, such as the wrist or knee. A family history of similar symptoms is a strong clue.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "HNPP should be considered as a potential diagnosis in individuals experiencing recurrent episodes of transient motor or sensory neuropathy, particularly in anatomically vulnerable areas, where common causes seem unlikely."
+        },
+        {
+          "src": "S4",
+          "quote": "A strongly suggestive family history of similar recurrent presentations is also strongly supportive, given the autosomal dominant inheritance."
+        },
+        {
+          "src": "S3",
+          "quote": "It is characterized by episodic mononeuropathies at typical sites of nerve compression or minor trauma, most frequently affecting the peroneal nerve at the fibular head, ulnar nerve at the elbow, brachial plexus, radial nerve at the spiral groove, and median nerve at the wrist."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing is used to confirm the diagnosis by looking for a missing or changed PMP22 gene. This is usually done using methods like chromosomal microarray or polymerase chain reaction.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This is usually accomplished using chromosomal microarray, fluorescent in situ hybridization (FISH), or polymerase chain reaction (PCR) amplification, revealing either a 1.5 Mb deletion or point mutations involving the PMP22 gene."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is caused by an extra copy of the same PMP22 gene. It causes steady, progressive weakness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The main clinical manifestations of CMT1A are progressive muscle weakness and atrophy in the distal extremities, often accompanied by sensory disorders, “crane leg,” foot droop, arcuate foot changes, and weakening or disappearance of tendon reflexes."
+        },
+        {
+          "src": "S3",
+          "quote": "A single genetic mechanism, altered gene dosage due to either deletion or duplication of PMP22 , is the most common cause of HNPP and CMT1, respectively."
+        },
+        {
+          "src": "S4",
+          "quote": "The first form results from a duplication of the PMP22 gene giving rise to Charcot-Marie-Tooth disease type 1A (CMT1A)."
+        }
+      ],
+      "name": "Charcot-Marie-Tooth disease type 1A"
+    },
+    {
+      "text": "HNPP can look like carpal tunnel syndrome. This is because the median nerve at the wrist is a common place for pressure palsies.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For example, median nerve paralysis is caused by carpal tunnel compression, ulnar nerve paralysis is caused by cubital canal compression, and peroneal nerve paralysis is caused by compression of the small head of the fibula."
+        },
+        {
+          "src": "S3",
+          "quote": "It is characterized by episodic mononeuropathies at typical sites of nerve compression or minor trauma, most frequently affecting the peroneal nerve at the fibular head, ulnar nerve at the elbow, brachial plexus, radial nerve at the spiral groove, and median nerve at the wrist."
+        }
+      ],
+      "name": "Carpal tunnel syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Physical and occupational therapy are used to help people maintain strength and learn ways to do daily tasks without straining their nerves.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Treatment strategies for HNPP primarily involve addressing symptoms through occupational therapy and physical therapy tailored to improve both fine motor and gross motor skills, essential for daily activities."
+        }
+      ],
+      "name": "Physical and occupational therapy",
+      "use": "To improve motor skills and daily function",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Supports, like wrist splints or ankle-foot orthoses, may help for a short time or long term.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Bracing, such as wrist splints or ankle-foot orthoses, might offer temporary or permanent assistance."
+        },
+        {
+          "src": "S4",
+          "quote": "Specialized footwear, particularly those providing adequate ankle support, may prove necessary."
+        }
+      ],
+      "name": "Bracing",
+      "use": "To provide assistance",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Protective padding for elbows, knees, and other pressure points can help prevent nerve injuries from everyday activities.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Additionally, protective padding at pressure points like elbows or knees can mitigate nerve damage from pressure or trauma."
+        }
+      ],
+      "name": "Protective padding",
+      "use": "To prevent nerve damage from pressure",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines like gabapentin or painkillers may be used to manage neuropathic pain, which is common in this condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Neuropathic pain management often entails analgesic medications, such as acetaminophen and NSAIDs or gabapentin."
+        },
+        {
+          "src": "S6",
+          "quote": "HNPP is not uniformly painless. Pain is common, clinically relevant, and multifactorial, highlighting the need for standardized pain assessment to guide management."
+        }
+      ],
+      "name": "Pain management",
+      "use": "To treat neuropathic pain",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery, such as carpal tunnel release, is sometimes done. But its usefulness in HNPP is not well proven. It needs careful patient selection.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Specifically, the effectiveness of carpal tunnel release surgery in patients with HNPP and carpal tunnel syndrome remains unclear and necessitates careful patient selection."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To relieve nerve compression",
+      "watch": "Effectiveness is unclear and requires careful patient selection",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "About 20% of cases are caused by a new genetic change that was not present in either parent, known as a de novo mutation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Approximately 20% of cases result from de novo deletions or point mutations."
+        }
+      ],
+      "q": "Can it happen if neither parent has it?"
+    },
+    {
+      "text": "Family members who carry the gene change may have no symptoms at all, but their nerve tests can still show abnormalities.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Immediate relatives who had paralysis or numbness in the past or who had never experienced paralysis also showed obvious EMG abnormalities, providing an important basis for clinical diagnosis."
+        }
+      ],
+      "q": "Can a family member have the gene but no symptoms?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with HNPP should avoid heavy physical work. They should also avoid jobs with repetitive movements that could compress their nerves.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients with HNPP and their family members should limit and avoid heavy physical work and trauma and reduce movements that can cause nerve compression in daily life."
+        }
+      ],
+      "title": "Work"
+    },
+    {
+      "text": "Pregnancy can present challenges due to the potential for symptoms to worsen, so careful management and multidisciplinary input are recommended.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Pregnancy in patients with hereditary neuropathy with liability to pressure palsy (HNPP) can present unique challenges. This is due to the potential exacerbation of neurological symptoms and the need for careful management during the antepartum, intrapartum, and postpartum periods."
+        },
+        {
+          "src": "S10",
+          "quote": "We will also review the existing literature on the management of pregnant patients with HNPP, focusing on the multidisciplinary input and strategies to minimize the risk of complications during labor and delivery."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Quality of life can be as affected in HNPP as in other inherited neuropathies. Pain, depression, and fatigue are associated with worse quality of life and can be treated.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "QoL was similarly impaired in patients with HNPP and patients with CMT1A."
+        },
+        {
+          "src": "S7",
+          "quote": "Worse QoL in HNPP patients was associated with lower education (p < 0.01), physical work (p < 0.05), higher number of clinically affected nerves during the disease course (p < 0.01), worse MRC-SS score (p < 0.01), worse ONLS score (p < 0.01), and with more severe pain (p < 0.01), depression (p < 0.01), and fatigue (p < 0.01)."
+        },
+        {
+          "src": "S7",
+          "quote": "We identified different factors associated with QoL in HNPP, and many of these factors are amenable to treatment which is of special interest in these still incurable disease."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is HNPP a painless condition?",
+      "a": {
+        "text": "HNPP is the short name for Hereditary Neuropathy with Liability to Pressure Palsies. In the past, doctors called it a condition of painless weakness. Early research supported this idea.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Hereditary Neuropathy with Liability to Pressure Palsies (HNPP) has long been described as a disorder of \"painless palsies,\" shaping diagnostic and therapeutic paradigms."
+          },
+          {
+            "src": "S6",
+            "quote": "Reported pain prevalence increased over time, from reinforcing a \"painless\" paradigm in early studies to 34% in modern studies and 56% in recent studies."
+          }
+        ]
+      },
+      "b": {
+        "text": "More recent studies show that pain is common, with a prevalence of 56% in recent studies, and is often complex and multifactorial.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Reported pain prevalence increased over time, from reinforcing a \"painless\" paradigm in early studies to 34% in modern studies and 56% in recent studies."
+          },
+          {
+            "src": "S6",
+            "quote": "HNPP is not uniformly painless. Pain is common, clinically relevant, and multifactorial, highlighting the need for standardized pain assessment to guide management."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific gene change caused this condition?",
+        "How can we protect our child's nerves from everyday pressure?",
+        "Should other family members be tested for the gene change?"
+      ]
+    },
+    {
+      "when": "During a flare-up",
+      "qs": [
+        "What can we do at home to help this episode pass?",
+        "When should we come back if the weakness does not improve?",
+        "Are there any specific positions or movements we should avoid right now?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What kind of physical therapy is best for this condition?",
+        "How should we prepare for surgery or dental work to protect the nerves?",
+        "What are the signs that a nerve injury is not healing properly?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known if mosaicism can occur in HNPP, which might protect some people from developing clinical symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It remains unclear if mosaicism can occur in HNPP, potentially conferring a protective effect from developing clinical symptoms while still posing a risk of clinical manifestations."
+        },
+        {
+          "src": "S4",
+          "quote": "The condition also demonstrates significant variability in its observable characteristics, which makes it challenging to precisely estimate the incidence of the illness."
+        }
+      ]
+    },
+    {
+      "text": "The specific reasons why some nerves take a long time to heal or do not recover fully after an injury are not fully understood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The specific circumstances associated with susceptibility to a prolonged injury or delayed recovery in certain patients with HNPP remain unclear."
+        }
+      ]
+    }
+  ]
+}

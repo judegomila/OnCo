@@ -1,0 +1,417 @@
+{
+  "orpha": "141083",
+  "slug": "nasolacrimal-duct-cyst",
+  "name": "Nasolacrimal duct cyst",
+  "synonyms": [
+    "Dacryocele",
+    "Dacryocystocele",
+    "Nasolacrimal mucocele"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:141083",
+      "url": "https://www.orpha.net/en/disease/detail/141083",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Wong 2008: Presentation and management of congenital dacryocystocele",
+      "url": "https://doi.org/10.1542/peds.2008-0934",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Shashy 2003: Congenital dacryocystocele associated with intranasal cysts: diagnosis and management",
+      "url": "https://doi.org/10.1097/00005537-200301000-00007",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Paysse 2000: Management and complications of congenital dacryocele with concurrent intranasal mucocele",
+      "url": "https://doi.org/10.1016/s1091-8531(00)90011-9",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Dagi 2012: Associated signs, demographic characteristics, and management of dacryocystocele in 64 infants",
+      "url": "https://doi.org/10.1016/j.jaapos.2012.01.004",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Mimura 2014: Process of spontaneous resolution in the conservative management of congenital dacryocystocele",
+      "url": "https://doi.org/10.2147/opth.s58342",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Lee 2019: Conservative management of congenital dacryocystocele: resolution and complications",
+      "url": "https://doi.org/10.1016/j.jcjo.2018.08.006",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Hain 2011: Neonatal dacryocele with endonasal cyst: revisiting the management",
+      "url": "https://doi.org/10.1016/j.amjoto.2009.11.009",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Singh 2019: Congenital Dacryocystocele: A Major Review",
+      "url": "https://doi.org/10.1097/iop.0000000000001297",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Pur 2023: Management of Congenital Dacryocystocele: A Case Series and Literature Review",
+      "url": "https://doi.org/10.3928/01913913-20230320-01",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "A nasolacrimal duct cyst is a congenital condition where a bluish swelling forms at the inner corner of the eye in newborns.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Congenital dacryocystocele presents with a distinct bluish swelling in the medial canthal region in neonates."
+      },
+      {
+        "src": "S1",
+        "quote": "Nasolacrimal duct cyst. ORPHA:141083. Also called: Dacryocele; Dacryocystocele; Nasolacrimal mucocele."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "A nasolacrimal duct cyst, also known as a dacryocystocele, is a rare congenital condition where a fluid-filled sac forms in the nasolacrimal duct. It is a variant of congenital nasolacrimal duct obstruction, accounting for 0.1% to 0.3% of all such cases. The condition typically presents in the first week of life, with a median age of 7 days, and shows a female predilection.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Congenital dacryocystoceles are rare variants of congenital nasolacrimal duct obstructions and comprise of 0.1% to 0.3% of all such cases. There is a female predilection (64.2%, 683/1,063) and the mean age at presentation is at 7 days of birth."
+        },
+        {
+          "src": "S2",
+          "quote": "Forty-two patients (46 eyes) were identified (18 male, 24 female), presenting at a median age of 7 days of life."
+        }
+      ]
+    },
+    {
+      "text": "The primary clinical feature is a bluish swelling in the medial canthal region. Many infants develop complications such as dacryocystitis or cellulitis, which require systemic antibiotics. A significant concern is respiratory distress, particularly in cases associated with intranasal mucoceles.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Congenital dacryocystocele presents with a distinct bluish swelling in the medial canthal region in neonates."
+        },
+        {
+          "src": "S2",
+          "quote": "Twenty-eight (65%) patients presented with cellulitis or dacryocystitis and required systemic antibiotics. Four (9.5%) patients presented with respiratory compromise."
+        },
+        {
+          "src": "S4",
+          "quote": "Respiratory distress arose in 5 (71%) of 7 patients with bilateral intranasal mucoceles and in 2 (22%) of 9 patients with a unilateral intranasal mucocele."
+        }
+      ]
+    },
+    {
+      "text": "Management strategies vary between conservative and surgical approaches. Conservative management can lead to spontaneous resolution in a majority of uninfected cases. However, early surgical intervention is supported by the high failure rate of conservative management. Endoscopic-assisted procedures are associated with better outcomes.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In 27 cases of dacryocystoceles without infection, spontaneous resolution was achieved without any complication in 20 of 27 (74.1%) cases after conservative treatment."
+        },
+        {
+          "src": "S9",
+          "quote": "Endoscopy-assisted probing appears to have better outcomes as compared with the in-office probing."
+        },
+        {
+          "src": "S3",
+          "quote": "The high failure rate with conservative management, reported in the literature, supports early surgical intervention."
+        }
+      ]
+    },
+    {
+      "text": "The condition is not associated with a specific inheritance pattern. The presence of associated intranasal mucoceles is common, occurring in 77% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S4",
+          "quote": "A concurrent intranasal mucocele was diagnosed in 23 (77%) of 30 dacryoceles."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth in the United States is estimated at 1 to 5 per 10,000 live births.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, United States: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 / 10 000"
+    },
+    {
+      "text": "The condition is more common in females, with a female predilection of 64.2%.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "There is a female predilection (64.2%, 683/1,063)"
+        }
+      ],
+      "value": "64.2%"
+    },
+    {
+      "text": "The median age at presentation is 7 days of life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "presenting at a median age of 7 days of life."
+        }
+      ],
+      "value": "7 days"
+    },
+    {
+      "text": "Up to 77% of cases are associated with a concurrent intranasal mucocele.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A concurrent intranasal mucocele was diagnosed in 23 (77%) of 30 dacryoceles."
+        }
+      ],
+      "value": "77%"
+    }
+  ],
+  "urgent": [],
+  "how": [],
+  "ages": [
+    {
+      "text": "The condition presents at a median age of 7 days of life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "presenting at a median age of 7 days of life."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn period"
+    },
+    {
+      "text": "If not resolved spontaneously or with conservative treatment, the condition may persist into infancy and require surgical intervention.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Lacrimal probing was needed in 5 (18.5%) dacryocystoceles that persisted despite lacrimal sac massage for more than 1 month."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "The eye area shows a bluish swelling at the inner corner (medial canthal region). This can be associated with tearing (epiphora).",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Congenital dacryocystocele presents with a distinct bluish swelling in the medial canthal region in neonates."
+        },
+        {
+          "src": "S1",
+          "quote": "Epiphora: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eye",
+      "name": "Eye and lacrimal system"
+    },
+    {
+      "text": "The nasal cavity may be affected by an intranasal mucocele, which can cause nasal congestion.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A concurrent intranasal mucocele was diagnosed in 23 (77%) of 30 dacryoceles."
+        },
+        {
+          "src": "S1",
+          "quote": "Nasal congestion: Frequent (79-30%)."
+        }
+      ],
+      "part": "Nose",
+      "name": "Nasal cavity"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on the presence of a bluish swelling in the medial canthal region. Nasal endoscopy is often used to identify associated intranasal mucoceles.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Congenital dacryocystocele presents with a distinct bluish swelling in the medial canthal region in neonates."
+        },
+        {
+          "src": "S4",
+          "quote": "Nasal endoscopy was performed on 13 (59%) of 22 patients."
+        }
+      ]
+    },
+    {
+      "text": "Imaging, such as computed tomography, may be used in some cases to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "One patient underwent computed tomographic imaging before treatment to confirm the diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Conservative management involves warm compresses and massage of the lacrimal sac. This approach can lead to spontaneous resolution in a significant proportion of uninfected cases, with one study reporting a 74.1% resolution rate.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In 27 cases of dacryocystoceles without infection, spontaneous resolution was achieved without any complication in 20 of 27 (74.1%) cases after conservative treatment."
+        },
+        {
+          "src": "S6",
+          "quote": "The conservative management protocol consisted of the application of warm compresses and massage over the mass"
+        }
+      ],
+      "name": "Conservative management (warm compresses and massage)",
+      "use": "Treatment for uninfected cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Systemic antibiotics are used to treat infections such as dacryocystitis or cellulitis. They are essential in cases where infection is present.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Twenty-eight (65%) patients presented with cellulitis or dacryocystitis and required systemic antibiotics."
+        },
+        {
+          "src": "S7",
+          "quote": "In cases with infection, systemic antibiotics were essential"
+        }
+      ],
+      "name": "Systemic antibiotics",
+      "use": "Treatment of infection",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Nasolacrimal duct probing can be performed in the office or nursery. Endoscopic-assisted probing appears to have better outcomes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Seventeen (37%) eyes received probing in the office or nursery, and 13 (76%) were successful."
+        },
+        {
+          "src": "S9",
+          "quote": "Endoscopy-assisted probing appears to have better outcomes as compared with the in-office probing."
+        }
+      ],
+      "name": "Nasolacrimal duct probing",
+      "use": "To treat the condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Marsupialization is a surgical technique used to treat intranasal cysts.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Marsupialization is the preferred technique in the management of intranasal cysts."
+        },
+        {
+          "src": "S2",
+          "quote": "8 of whom required marsupialization of an intranasal cyst."
+        }
+      ],
+      "name": "Marsupialization",
+      "use": "To treat intranasal cysts",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Nasolacrimal duct cyst is not considered to be an inherited condition, and there is no specific inheritance pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [
+    {
+      "q": "Should conservative or surgical management be the first-line treatment?",
+      "a": {
+        "text": "Some sources suggest that conservative management is a viable first-line option for uninfected cases, with a high rate of spontaneous resolution.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "In this case series, most of the uninfected dacryocystoceles could be successfully managed with conservative treatment alone."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources argue for early surgical intervention due to the high failure rate of conservative management.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "The high failure rate with conservative management, reported in the literature, supports early surgical intervention."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Is the cyst infected or associated with an intranasal mucocele?",
+        "What are the signs of respiratory distress we should watch for?",
+        "What is the plan for monitoring the cyst?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the benefits and risks of conservative versus surgical management?",
+        "How will we know if the treatment is working?",
+        "What should we do if the cyst becomes infected?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "What are the chances of the cyst recurring?",
+        "Are there any long-term effects on the eye or nose?",
+        "When should we follow up with the doctor?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The optimal treatment for congenital dacryocystocele remains a subject of debate due to a variable natural course.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The literature describes a variable natural course of these lesions with resultant controversy in their management."
+        }
+      ]
+    },
+    {
+      "text": "The incidence of occult intranasal cysts among patients treated without endoscopy is not known.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The incidence of occult intranasal cyst among those treated without endoscopy remains unknown."
+        }
+      ]
+    }
+  ]
+}

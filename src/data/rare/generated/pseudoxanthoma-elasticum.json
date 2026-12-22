@@ -1,0 +1,837 @@
+{
+  "orpha": "758",
+  "slug": "pseudoxanthoma-elasticum",
+  "name": "Pseudoxanthoma elasticum",
+  "synonyms": [
+    "Gronblad-Strandberg-Touraine syndrome",
+    "PXE"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:758",
+      "url": "https://www.orpha.net/en/disease/detail/758",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bhatnagar 2007: Intravitreal bevacizumab for the management of choroidal neovascularization in pseudoxanthoma elasticum",
+      "url": "https://doi.org/10.1097/iae.0b013e31809ff5df",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Myung 2010: Long-term outcomes of intravitreal antivascular endothelial growth factor therapy for the management of choroidal neovascularization in pseudoxanthoma elasticum",
+      "url": "https://doi.org/10.1097/iae.0b013e3181c596b1",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "McCreedy 1989: Management of upper gastrointestinal hemorrhage in patients with pseudoxanthoma elasticum",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2783791/",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Savastano 2014: Successful long-term management of choroidal neovascularization secondary to angioid streaks in a patient with pseudoxanthoma elasticum: a case report",
+      "url": "https://doi.org/10.1186/1752-1947-8-458",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Martin 2026: REACT-PXE: a consensus on diagnosis and future research concerning pseudoxanthoma elasticum (PXE)",
+      "url": "https://doi.org/10.1016/j.annder.2025.103440",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Germain 2017: Pseudoxanthoma elasticum",
+      "url": "https://doi.org/10.1186/s13023-017-0639-8",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Li 2019: Pseudoxanthoma Elasticum as a Paradigm of Heritable Ectopic Mineralization Disorders: Pathomechanisms and Treatment Development",
+      "url": "https://doi.org/10.1016/j.ajpath.2018.09.014",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Kauw 2017: Cerebral disease in a nationwide Dutch pseudoxanthoma elasticum cohort with a systematic review of the literature",
+      "url": "https://doi.org/10.1016/j.jns.2016.12.053",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Pfau 2024: Pseudoxanthoma elasticum - Genetics, pathophysiology, and clinical presentation",
+      "url": "https://doi.org/10.1016/j.preteyeres.2024.101274",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Moitra 2017: ABCC6 and Pseudoxanthoma Elasticum: The Face of a Rare Disease from Genetics to Advocacy",
+      "url": "https://doi.org/10.3390/ijms18071488",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Luo 2021: Molecular Genetics and Modifier Genes in Pseudoxanthoma Elasticum, a Heritable Multisystem Ectopic Mineralization Disorder",
+      "url": "https://doi.org/10.1016/j.jid.2020.10.013",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Letavernier 2019: Pseudoxanthoma Elasticum, Kidney Stones and Pyrophosphate: From a Rare Disease to Urolithiasis and Vascular Calcifications",
+      "url": "https://doi.org/10.3390/ijms20246353",
+      "kind": "review"
+    },
+    "S23": {
+      "label": "Kranenburg 2019: The prevalence of pseudoxanthoma elasticum: Revised estimations based on genotyping in a high vascular risk cohort",
+      "url": "https://doi.org/10.1016/j.ejmg.2018.05.020",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Gliem 2020: Aflibercept for choroidal neovascularizations secondary to pseudoxanthoma elasticum: a prospective study",
+      "url": "https://doi.org/10.1007/s00417-019-04551-4",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Bercovitch 2004: Pregnancy and obstetrical outcomes in pseudoxanthoma elasticum",
+      "url": "https://doi.org/10.1111/j.1365-2133.2004.06183.x",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "Berde 1983: Pregnancy in women with pseudoxanthoma elasticum",
+      "url": "https://doi.org/10.1097/00006254-198306000-00004",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Pseudoxanthoma elasticum is an inherited condition in which calcium builds up in elastic tissue, affecting the skin, eyes and blood vessels. It usually starts in childhood or adolescence and slowly progresses, with eye changes that can threaten central vision.",
+    "evidence": [
+      {
+        "src": "S9",
+        "quote": "Pseudoxanthoma elasticum (PXE) is a genetic metabolic disease with autosomal recessive inheritance caused by mutations in the ABCC6 gene. The lack of functional ABCC6 protein leads to ectopic mineralization that is most apparent in the elastic tissues of the skin, eyes and blood vessels."
+      },
+      {
+        "src": "S9",
+        "quote": "The first clinical sign of PXE, with onset typically in childhood or adolescence tends to be the characteristic skin changes (small yellow papules with diameter of up to 10 mm) on the nape and sides of the neck and in flexural areas (such as the axillae, the antecubital fossae, and periumbilical, inguinal and popliteal areas) (Figs. and )."
+      },
+      {
+        "src": "S9",
+        "quote": "Dystrophic calcification of Bruch's membrane, revealed by angioid streaks, may trigger choroidal neovascularization and, ultimately, loss of central vision and blindness in late-stage disease."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pseudoxanthoma elasticum (PXE) is a progressive, autosomal recessive disease caused by pathogenic variants in the ABCC6 gene, with ENPP1 variants producing an allelic disorder. The defective protein leads to low circulating inorganic pyrophosphate, a natural inhibitor of mineralisation, so calcium deposits build up in elastic tissue. The condition is slowly progressive and shows wide variation in severity between people.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Pseudoxanthoma elasticum (PXE) is an autosomal recessive disorder described more than 150 years ago in which calcification and fragmentation of the elastic fibers result in a variety of symptoms which differ greatly in presentation and severity between patients."
+        },
+        {
+          "src": "S8",
+          "quote": "Moreover, it became clear in the last years that PXE has at least one allelic disorder which can also result from (identical) ABCC6 or ENPP1 pathogenic variants, namely generalized arterial calcification of infancy (GACI)."
+        },
+        {
+          "src": "S12",
+          "quote": "Mutations in the ABCC6-gene are causative, coding for a transmembrane transporter mainly expressed in hepatocytes, which promotes the efflux of adenosine triphosphate (ATP). This results in low levels of plasma inorganic pyrophosphate (PPi), a critical anti-mineralization factor."
+        },
+        {
+          "src": "S10",
+          "quote": "The prototype of such disorders is pseudoxanthoma elasticum (PXE), a late-onset, slowly progressing disorder with multisystem clinical manifestations."
+        }
+      ]
+    },
+    {
+      "text": "Skin changes are usually the first sign, appearing in childhood or adolescence as small yellow papules on the neck and in skin folds that merge into loose, wrinkled, cobblestone-like plaques. Eye changes, especially angioid streaks in the retina, can appear years later and can lead to choroidal neovascularisation, bleeding, scarring and loss of central vision. Vascular signs, except for claudication, typically become apparent years after the skin and eye changes.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The first clinical sign of PXE, with onset typically in childhood or adolescence tends to be the characteristic skin changes (small yellow papules with diameter of up to 10 mm) on the nape and sides of the neck and in flexural areas (such as the axillae, the antecubital fossae, and periumbilical, inguinal and popliteal areas) (Figs. and )."
+        },
+        {
+          "src": "S9",
+          "quote": "The papules are initially isolated or found in patches but coalesce into reticulated plaques as the disease progresses, giving a cobblestone aspect to the skin. The skin subsequently becomes loose and wrinkled, albeit not to the extent seen in cutis laxa."
+        },
+        {
+          "src": "S9",
+          "quote": "The characteristic ocular feature of PXE is the presence of angioid streaks in the retina (Fig. ). The streaks are variable in color (red/brown/grey) and reflect lesions in Bruch’s membrane - the innermost, elastic layer of the choroid. They can be observed several years after the onset of skin changes."
+        },
+        {
+          "src": "S9",
+          "quote": "As the disease progresses, the calcification of Bruch’s membrane may trigger choroidal neovascularization. New subretinal vessels grow through the lesions in Bruch’s membrane, coating the posterior pole of the retina and eventually leading to hemorrhage, scarring, loss of central vision and thus blindness (Fig. ) if not treated."
+        },
+        {
+          "src": "S9",
+          "quote": "Vascular signs (with the exception of claudication) usually become apparent years after the onset of skin and ocular changes."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually made from the clinical picture, but genetic testing for ABCC6 variants is increasingly important because milder or atypical cases have been recognised, and because PXE shares features with other conditions such as generalized arterial calcification of infancy. A 2010 classification uses major and minor criteria covering skin, eye and genetic findings; a definitive diagnosis requires two major criteria from different categories. In people under 30, a probable or possible diagnosis should be considered provisional and skin and eye examinations repeated after five years.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The diagnosis of PXE can still be made in many patients based on clinical presentation. However, in the advent of genetic screening that followed upon the identification of the first causal gene, ABCC6, milder cases of PXE or patients with a less typical onset of disease surfaced."
+        },
+        {
+          "src": "S8",
+          "quote": "Moreover, it became clear in the last years that PXE has at least one allelic disorder which can also result from (identical) ABCC6 or ENPP1 pathogenic variants, namely generalized arterial calcification of infancy (GACI)."
+        },
+        {
+          "src": "S9",
+          "quote": "A new classification was proposed in 2010 (Table ). It comprises a semi-standardized work-up: (i) examination of the skin by a dermatologist or specialist physician familiar with PXE, (ii) hematoxylin–eosin, Verhoeff–van Gieson (elastin) and von Kossa (calcium) staining of a skin biopsy from an affected lesion (Fig. ) or, if not applicable, a biopsy from the lateral side of the neck, (iii) fundoscopy of the posterior pole of both eyes by an experienced ophthalmologist (checking for peau d’orange, angioid streaks, macular degeneration, comets, and wing signs), and optional fluorescein or indocyanine green angiography and fundus autofluorescence (for angioid streaks)."
+        },
+        {
+          "src": "S9",
+          "quote": "Requirements for the diagnosis of PXE a. Definitive diagnosis The presence of two (or more) major criteria not belonging to the same (skin, eye, genetic) category b. Probable diagnosis The presence of two major eye or two major skin criteria, or The presence of one major criterion and one or more minor criteria not belonging to the same category as the major criterion c. Possible diagnosis The presence of a single major criterion, or The presence of one or more minor criteria"
+        },
+        {
+          "src": "S9",
+          "quote": "If a patient is <30 years a probable or possible diagnosis of PXE should be considered provisional and dermatologic and ophthalmologic examinations should be repeated after 5 years"
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for PXE. Management is organ-based: intravitreal anti-vascular endothelial growth factor (anti-VEGF) injections are the main treatment for choroidal neovascularisation in the eye; lifestyle measures and lipid-lowering therapy aim to reduce vascular risk; and vascular surgery can be considered for severe arterial disease, with pre-operative assessment of candidate vessels because the vessel walls may be weak. Around 13% of people with PXE have upper gastrointestinal bleeding, which can be difficult to treat, and acetylsalicylic acid is typically contraindicated because of the bleeding risk.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "There is no cure for PXE; the main symptomatic treatments are vascular endothelial growth factor inhibitor therapy (for ophthalmic manifestations), lifestyle, lipid-lowering and dietary measures (for reducing vascular risk factors), and vascular surgery (for severe cardiovascular manifestations)."
+        },
+        {
+          "src": "S9",
+          "quote": "Intravitreal treatment with vascular endothelial growth factor (VEGF) inhibitors (such as bevacizumab) has rapidly become an effective treatment for stopping choroidal neovascularization – often the most critical symptom of PXE."
+        },
+        {
+          "src": "S9",
+          "quote": "The current treatment approach for slowing or limiting the cardiovascular manifestations of PXE is based on the reduction of cardiovascular risk factors through lifestyle changes (smoking cessation, weight loss, daily walking, moderate physical exercise, etc.)."
+        },
+        {
+          "src": "S9",
+          "quote": "In the event of arterial stenosis, standard surgical bypass or percutaneous angioplasty can be performed. Weakness of the vascular wall (particularly in distal vessels) may alter the choice of vessels for surgical grafts and should prompt the pre-operative assessment of all candidate vessels."
+        },
+        {
+          "src": "S5",
+          "quote": "Upper gastrointestinal tract hemorrhage occurs in 13% of patients with pseudoxanthoma elasticum and is often resistant to conventional methods of treatment."
+        },
+        {
+          "src": "S9",
+          "quote": "Acetylsalicylic acid is typically contraindicated in PXE, due to the increased likelihood of bleeding from a diseased retinal neovasculature."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The clinical prevalence of PXE has been estimated at between 1 per 100,000 and 1 per 25,000 of the general population, with slight female predominance."
+        }
+      ],
+      "value": "1 in 25,000 to 100,000"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "PXE-causing mutations in the ABCC6 gene on chromosome 16 were discovered in 2000."
+        }
+      ],
+      "value": "ABCC6"
+    },
+    {
+      "text": "A serious eye complication",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Dystrophic calcification of Bruch's membrane, revealed by angioid streaks, may trigger choroidal neovascularization and, ultimately, loss of central vision and blindness in late-stage disease."
+        }
+      ],
+      "value": "Choroidal neovascularization"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two non-working copies of the ABCC6 gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S9",
+          "quote": "PXE is transmitted according to a Mendelian autosomal recessive inheritance, with a 25% risk of recurrence in siblings."
+        }
+      ]
+    },
+    {
+      "text": "The liver makes less of a protein that helps release a substance called adenosine triphosphate into the blood, which results in low levels of inorganic pyrophosphate.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Mutations in the ABCC6-gene are causative, coding for a transmembrane transporter mainly expressed in hepatocytes, which promotes the efflux of adenosine triphosphate (ATP). This results in low levels of plasma inorganic pyrophosphate (PPi), a critical anti-mineralization factor."
+        }
+      ]
+    },
+    {
+      "text": "With less of this natural anti-calcification factor in the blood, calcium phosphate starts to build up in tissues where it should not be.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Because PPi is a powerful antimineralization factor, it has been postulated that reduced PPi is a major determinant for ectopic mineralization in these conditions."
+        }
+      ]
+    },
+    {
+      "text": "The elastic fibres become fragmented and calcified.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Pseudoxanthoma elasticum (PXE) is an autosomal recessive disorder described more than 150 years ago in which calcification and fragmentation of the elastic fibers result in a variety of symptoms which differ greatly in presentation and severity between patients."
+        }
+      ]
+    },
+    {
+      "text": "Over time this causes the skin to wrinkle, cracks to appear in the retina that can lead to new blood vessels and vision loss, and narrowing of arteries that can cause pain when walking or other circulation problems.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The papules are initially isolated or found in patches but coalesce into reticulated plaques as the disease progresses, giving a cobblestone aspect to the skin. The skin subsequently becomes loose and wrinkled, albeit not to the extent seen in cutis laxa."
+        },
+        {
+          "src": "S9",
+          "quote": "As the disease progresses, the calcification of Bruch’s membrane may trigger choroidal neovascularization. New subretinal vessels grow through the lesions in Bruch’s membrane, coating the posterior pole of the retina and eventually leading to hemorrhage, scarring, loss of central vision and thus blindness (Fig. ) if not treated."
+        },
+        {
+          "src": "S9",
+          "quote": "The primary clinical expression of the arterial wall mineralization is intermittent claudication in both lower and upper limbs and peripheral artery disease."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Childhood or adolescence: small yellow papules usually first appear on the neck and in skin folds such as the armpits, groin and behind the knees.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The first clinical sign of PXE, with onset typically in childhood or adolescence tends to be the characteristic skin changes (small yellow papules with diameter of up to 10 mm) on the nape and sides of the neck and in flexural areas (such as the axillae, the antecubital fossae, and periumbilical, inguinal and popliteal areas) (Figs. and )."
+        }
+      ],
+      "age": "Childhood or adolescence",
+      "title": "Skin changes begin"
+    },
+    {
+      "text": "Young adulthood: eye changes such as angioid streaks can be seen, often several years after the skin changes started. Eye lesions affect most people between the ages of 20 and 40, although early signs are common.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The characteristic ocular feature of PXE is the presence of angioid streaks in the retina (Fig. ). The streaks are variable in color (red/brown/grey) and reflect lesions in Bruch’s membrane - the innermost, elastic layer of the choroid. They can be observed several years after the onset of skin changes."
+        },
+        {
+          "src": "S13",
+          "quote": "The eye lesions affect most patients with PXE between the ages 20 and 40, although early eye signs are very common."
+        }
+      ],
+      "age": "Young adulthood (20s to 40s)",
+      "title": "Eye changes appear"
+    }
+  ],
+  "body": [
+    {
+      "text": "Papules merge into loose, wrinkled, cobblestone-like plaques. Mucous membranes inside the mouth, vagina or rectum may also be affected.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The papules are initially isolated or found in patches but coalesce into reticulated plaques as the disease progresses, giving a cobblestone aspect to the skin. The skin subsequently becomes loose and wrinkled, albeit not to the extent seen in cutis laxa."
+        },
+        {
+          "src": "S9",
+          "quote": "The oral, vaginal and rectal mucosae may also be affected."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Angioid streaks can appear in the retina. A serious complication is choroidal neovascularisation, where new blood vessels grow through cracks in Bruch's membrane, which can bleed, scar and cause loss of central vision.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The characteristic ocular feature of PXE is the presence of angioid streaks in the retina (Fig. ). The streaks are variable in color (red/brown/grey) and reflect lesions in Bruch’s membrane - the innermost, elastic layer of the choroid."
+        },
+        {
+          "src": "S9",
+          "quote": "As the disease progresses, the calcification of Bruch’s membrane may trigger choroidal neovascularization. New subretinal vessels grow through the lesions in Bruch’s membrane, coating the posterior pole of the retina and eventually leading to hemorrhage, scarring, loss of central vision and thus blindness (Fig. ) if not treated."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Blood vessels: small and medium-sized arteries can narrow, causing intermittent claudication (pain in the legs or arms when walking or using them) and peripheral artery disease. Stroke and transient ischaemic attack have been reported and appear more common than in the general population. Cardiac complications such as angina and heart attack are thought to be relatively rare but should be investigated when present.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The primary clinical expression of the arterial wall mineralization is intermittent claudication in both lower and upper limbs and peripheral artery disease."
+        },
+        {
+          "src": "S9",
+          "quote": "The frequency of ischemic stroke (although not clearly established) appears to be higher than in the general population, with a value of 15% in a cohort of 38 PXE patients and 7% in another cohort of 100 patients, giving a relative risk of 3.6 versus the general population."
+        },
+        {
+          "src": "S9",
+          "quote": "In contrast, cardiac complications (myocardial infarction, angina pectoris, etc.) are thought to be relatively rare but, when present, merit thorough investigation."
+        }
+      ],
+      "part": "Blood vessels and heart",
+      "name": "Blood vessels and heart"
+    },
+    {
+      "text": "Gastrointestinal tract: bleeding from the stomach or bowel occurs in around 13% of people with PXE and can be difficult to treat. Kidney calcification and kidney stones have also been reported.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Upper gastrointestinal tract hemorrhage occurs in 13% of patients with pseudoxanthoma elasticum and is often resistant to conventional methods of treatment."
+        },
+        {
+          "src": "S17",
+          "quote": "Patients affected by Pseudoxanthoma Elasticum seem also prone to develop kidney stones originating from papillary calcifications named Randall's plaque, and to a lesser extent may be affected by nephrocalcinosis."
+        }
+      ],
+      "part": "Gastrointestinal tract and kidneys",
+      "name": "Gastrointestinal tract and kidneys"
+    }
+  ],
+  "checks": [
+    {
+      "text": "There is no cure for PXE. Doctors recommend regular checks to monitor the condition. These include physical exams, scans of the blood vessels using MR angiography and ultrasound, and an exam of the back of both eyes.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "There is no cure for PXE and patients should be monitored on a regular basis (clinical examinations, exploration of the vascular tree with MR angiography and ultrasound, fundus examination of the posterior pole of both eyes)."
+        }
+      ],
+      "organ": "Whole body, eyes and blood vessels",
+      "test": "Clinical examination, MR angiography, ultrasound, fundus examination",
+      "who": "People with PXE",
+      "start": "After diagnosis",
+      "repeat": "On a regular basis"
+    },
+    {
+      "text": "In people under 30 with a probable or possible diagnosis, dermatological and ophthalmological examinations should be repeated after five years.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "If a patient is <30 years a probable or possible diagnosis of PXE should be considered provisional and dermatologic and ophthalmologic examinations should be repeated after 5 years"
+        }
+      ],
+      "organ": "Skin and eyes",
+      "test": "Dermatological and ophthalmological examination",
+      "who": "People under 30 with a probable or possible diagnosis",
+      "start": "After diagnosis",
+      "repeat": "After 5 years"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often made from the clinical picture: characteristic yellow cobblestone skin lesions on the neck and in skin folds. A skin biopsy showing fragmented and calcified elastic fibres can support the diagnosis, and genetic testing for ABCC6 variants can confirm it.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The diagnosis of PXE can still be made in many patients based on clinical presentation."
+        },
+        {
+          "src": "S9",
+          "quote": "In practice, the presence of characteristic yellow cobblestone skin lesions alone will usually prompt screening for ABCC6 mutations."
+        },
+        {
+          "src": "S9",
+          "quote": "The mid-dermal elastic fibers are short, fragmented, clumped and calcified."
+        }
+      ]
+    },
+    {
+      "text": "Milder or atypical cases can be missed, especially before genetic testing became available. Around 90% of people with clinical PXE have a mutation in both copies of the ABCC6 gene, but some people with genetically confirmed PXE may have histologically normal skin, and angioid streaks are not specific to PXE because they can also occur in sickle cell disease, thalassemia and, more rarely, Ehlers-Danlos syndrome.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "However, in the advent of genetic screening that followed upon the identification of the first causal gene, ABCC6, milder cases of PXE or patients with a less typical onset of disease surfaced."
+        },
+        {
+          "src": "S9",
+          "quote": "Around 90% of patients with clinical PXE will have a mutation in both alleles."
+        },
+        {
+          "src": "S9",
+          "quote": "In rare cases, patients with genetically confirmed PXE may have histologically normal skin."
+        },
+        {
+          "src": "S9",
+          "quote": "However, angioid streaks are not pathognomic for PXE because they may be present in diseases such as sickle cell disease, thalassemia and, more rarely, Ehlers-Danlos syndrome."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Sickle cell disease and beta-thalassemia can cause skin changes and angioid streaks that resemble PXE, but people with these conditions do not have ABCC6 gene mutations. Genetic testing can distinguish them.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "As mentioned above, skin manifestations resembling those seen in PXE and (in some cases) angioid streaks have been observed in individuals with β-thalassemia and sickle cell disease who clearly lack ABCC6 gene mutations."
+        },
+        {
+          "src": "S9",
+          "quote": "All these differential diagnoses can be ruled out by genetic testing for ABCC6 mutations."
+        }
+      ],
+      "name": "Sickle cell disease and beta-thalassemia"
+    },
+    {
+      "text": "Ehlers-Danlos syndrome can very occasionally show angioid streaks.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "However, angioid streaks are not pathognomic for PXE because they may be present in diseases such as sickle cell disease, thalassemia and, more rarely, Ehlers-Danlos syndrome."
+        }
+      ],
+      "name": "Ehlers-Danlos syndrome"
+    },
+    {
+      "text": "Generalized arterial calcification of infancy is an allelic disorder that can result from the same ABCC6 or ENPP1 pathogenic variants as PXE, but it is much more severe, with early-onset mineralisation of the cardiovascular system and often early death.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Moreover, it became clear in the last years that PXE has at least one allelic disorder which can also result from (identical) ABCC6 or ENPP1 pathogenic variants, namely generalized arterial calcification of infancy (GACI)."
+        },
+        {
+          "src": "S10",
+          "quote": "Other conditions include generalized arterial calcification of infancy (GACI), characterized by severe, early-onset mineralization of the cardiovascular system, often with early postnatal demise."
+        }
+      ],
+      "name": "Generalized arterial calcification of infancy"
+    },
+    {
+      "text": "Intense sun damage to the neck in older people, skin changes after long-term D-penicillamine therapy, and a non-inherited condition called acquired PXE (perforating calcific elastosis) can mimic the skin appearance of PXE. Genetic testing for ABCC6 mutations can rule these out.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Intense solar elastosis of the nape of the neck in elderly people can mimic the macroscopic aspect of PXE skin features. PXE-like macroscopic skin lesions are also observed after chronic D-penicillamine therapy and in “acquired PXE” (perforating calcific elastosis, a non-inherited skin disease mainly affecting the peri-umbilical region in multiparous women)."
+        },
+        {
+          "src": "S9",
+          "quote": "All these differential diagnoses can be ruled out by genetic testing for ABCC6 mutations."
+        }
+      ],
+      "name": "Sun-damaged skin, D-penicillamine skin changes, and acquired PXE"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Bevacizumab is an anti-VEGF medicine injected into the eye to treat choroidal neovascularisation caused by angioid streaks. In a small series of nine eyes, visual acuity improved or stabilised in all eyes and the thickness of the lesion measured by optical coherence tomography decreased. No complications were noted in these short-term and long-term studies, but the studies were small.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nine eyes of nine consecutive patients received intravitreal bevacizumab (1.25 mg/0.05 mL) injections. The mean follow-up time was 6 months, during which eyes received an average of 1.8 injections. The baseline visual acuity was a mean of 20/368 and improved to 20/289 at the last visit (P = 0.056). Visual acuity either improved or stabilized in all 9 eyes (100%). Serial OCT measurements in 8 eyes showed a mean of 353 microm at baseline, which decreased to 201 mum at the last visit (P = 0.012). No complications were noted."
+        },
+        {
+          "src": "S3",
+          "quote": "Nine eyes of nine consecutive patients received intravitreal antivascular endothelial growth factor therapy. During the mean follow-up period of 28.6 months, eyes received an average of 8.4 injections. At baseline, the mean visual acuity was 20/368 (median, 20/60) and improved to 20/281 (median, 20/40) at the last visit (P = 0.14). Visual acuity either improved or stabilized in all 9 eyes (100%). Serial optical coherence tomography measurements showed a mean of 353 mum at baseline and decreased to 146 mum at the last visit (P = 0.005). No complications were noted."
+        }
+      ],
+      "name": "Bevacizumab (intravitreal)",
+      "use": "Choroidal neovascularisation in the eye",
+      "watch": "Studies were small (nine eyes); longer-term efficacy and the need for repeated injections are still being established.",
+      "standing": "In use"
+    },
+    {
+      "text": "Ranibizumab is another anti-VEGF medicine injected into the eye for choroidal neovascularisation. It is approved for other eye conditions such as wet age-related macular degeneration, and evidence suggests it is effective in PXE-related choroidal neovascularisation. In a case report, an as-needed regimen after a loading dose maintained visual function over almost six years and was well tolerated, with no serious thromboembolic or cardiovascular events despite the patient's high cardiovascular risk.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Ranibizumab – a recombinant humanized anti-VEGF-A monoclonal antibody antigen-binding fragment – is approved for intravitreal use for neovascular (wet) age-related macular degeneration and visual impairment due to diabetic macular edema, macular edema secondary to retinal vein occlusion or to CNV secondary to pathologic myopia."
+        },
+        {
+          "src": "S7",
+          "quote": "Evidence suggests that anti-VEGF agents are effective in patients with angioid streak-related CNV associated with PXE."
+        },
+        {
+          "src": "S7",
+          "quote": "In the present case, an as-needed regimen of ranibizumab after an initial loading dose, achieved maintenance of visual function and was well tolerated over a period of almost 6 years in a patient with pseudoxanthoma elasticum and high cardiovascular risk."
+        },
+        {
+          "src": "S7",
+          "quote": "the absence of serious thromboembolic or cardiovascular adverse events throughout the 6-year treatment period is particularly encouraging considering our patient's high cardiovascular risk status."
+        }
+      ],
+      "name": "Ranibizumab (intravitreal)",
+      "use": "Choroidal neovascularisation in the eye",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Aflibercept is a medicine injected into the eye. In a 12-month prospective study of 15 people with PXE-related choroidal neovascularisation, central retinal thickness decreased and visual acuity improved, though the change in visual acuity was not statistically significant. Five participants had persistent or reactivated choroidal neovascularisation activity at the final visit. The study was small and uncontrolled.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "In this 12-month prospective, open-label, uncontrolled, non-randomized interventional clinical trial, 15 PXE patients with CNV (mean age: 53 years, range 22-65) received one initial intravitreal injection of 2 mg aflibercept."
+        },
+        {
+          "src": "S26",
+          "quote": "BCVA improved from 75.0 ± 10.8 (± SD, Snellen equivalent 20/32) to 79.3 ± 7.3 ETDRS letters (20/32) at final visit (p = 0.083). CRT decreased from 317 ± 81 to 279 ± 51 μm (p = 0.004)."
+        },
+        {
+          "src": "S26",
+          "quote": "5 participants had persistent or reactivated CNV activity at final visit."
+        }
+      ],
+      "name": "Aflibercept (intravitreal)",
+      "use": "Choroidal neovascularisation in the eye",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "To lower the risk of heart and blood vessel problems in PXE, doctors recommend lifestyle changes. These include stopping smoking, losing weight, walking every day, and doing moderate exercise. Some people with PXE have used cholesterol-lowering tablets. In a survey of 1,747 people with PXE, about a third were taking or had taken these tablets.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The current treatment approach for slowing or limiting the cardiovascular manifestations of PXE is based on the reduction of cardiovascular risk factors through lifestyle changes (smoking cessation, weight loss, daily walking, moderate physical exercise, etc.)."
+        },
+        {
+          "src": "S9",
+          "quote": "In terms of drug treatment, a survey of 1,747 patients with PXE (reported on in a study of atorvastatin administration in a murine model of PXE) suggested that a third were taking or had taken cholesterol-lowering agents."
+        }
+      ],
+      "name": "Lifestyle changes and lipid-lowering therapy",
+      "use": "To reduce cardiovascular risk in PXE",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If a blood vessel is narrowed in PXE, a surgeon can do a bypass or open the vessel with a balloon (angioplasty). The walls of the blood vessels, especially the smaller ones further from the heart, can be weak. Because of this, all possible blood vessels that could be used for a graft should be checked before surgery. The choice of which vessel to use may need to change.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In the event of arterial stenosis, standard surgical bypass or percutaneous angioplasty can be performed. Weakness of the vascular wall (particularly in distal vessels) may alter the choice of vessels for surgical grafts and should prompt the pre-operative assessment of all candidate vessels."
+        }
+      ],
+      "name": "Vascular surgery (bypass or angioplasty)",
+      "use": "Arterial stenosis in PXE",
+      "watch": "Weakness of the vascular wall, particularly in distal vessels, may lower the success of surgical procedures and should prompt pre-operative assessment of all candidate vessels.",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery for loose or sagging skin can be considered if quality of life is significantly impaired by skin manifestations, but it should be implemented with caution because the symptoms are not life-threatening.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Although aesthetic concerns can prompt some patients to seek treatment for nuchal and axillary symptoms of the disease, surgery for these non-life-threatening symptoms should be implemented with caution."
+        },
+        {
+          "src": "S9",
+          "quote": "If quality of life is significantly impaired by skin manifestations, plastic surgery can be considered."
+        }
+      ],
+      "name": "Plastic surgery for skin",
+      "use": "Loose or sagging skin that significantly impairs quality of life",
+      "watch": "Should be implemented with caution because the symptoms are not life-threatening.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Because PXE is autosomal recessive, a child of a person with PXE and a person without PXE will not have PXE. This is true except in rare cases where families are closely related or isolated, where a pattern called pseudodominance has been seen. In theory, prenatal testing and preimplantation genetic diagnosis are possible because the gene changes that cause PXE are known. But whether prenatal diagnosis is the right choice is debated, because PXE is not life-threatening.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Since inheritance is autosomal recessive, children conceived by a PXE patient and a non-affected individual will not be affected – except in cases of endogamy or genetic isolates in which pseudodominance has been reported."
+        },
+        {
+          "src": "S9",
+          "quote": "In theory, the discovery of causal mutations in ABCC6 has rendered prenatal testing and preimplantation genetic diagnosis possible. However, given that PXE is not life-threatening, the ethical justification for prenatal diagnosis is subject to debate."
+        }
+      ],
+      "q": "What are the chances for future children, and what testing options exist?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A study of 306 women with PXE who had been pregnant found that 83% of pregnancies ended in a live birth and 1% in a stillbirth. High blood pressure happened in 10% of pregnancies. The study said there is no reason to tell women with PXE to avoid pregnancy, and most pregnancies go well. But an earlier review found that some women had serious stomach or bowel bleeding during pregnancy.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "Among the 306 respondents with PXE who had ever been pregnant, there were 795 pregnancies. Of these, 83% ended in live births and 1% in stillbirth."
+        },
+        {
+          "src": "S28",
+          "quote": "Hypertension occurred in 10% of pregnancies, gastric bleeding and retinal complications in"
+        },
+        {
+          "src": "S28",
+          "quote": "There is no basis for advising women with PXE to avoid becoming pregnant, and most pregnancies in PXE are uncomplicated."
+        },
+        {
+          "src": "S30",
+          "quote": "five of the seven women suffered serious gastrointestinal hemorrhage during one or more of their pregnancies."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Contact sports should be avoided because of the risk of retinal haemorrhage. Moderate exercise and avoiding trauma to the eyes are recommended as part of lifestyle management. Intermittent claudication is a primary clinical expression of arterial wall mineralization in PXE.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Contact sports should be avoided, due to the risk of retinal hemorrhage."
+        },
+        {
+          "src": "S9",
+          "quote": "Behavioral and lifestyle factors include moderate exercise and the avoidance of trauma to the eyes."
+        },
+        {
+          "src": "S9",
+          "quote": "The primary clinical expression of the arterial wall mineralization is intermittent claudication in both lower and upper limbs and peripheral artery disease."
+        }
+      ],
+      "title": "Movement and daily life"
+    },
+    {
+      "text": "Bleeding risk: Aspirin (acetylsalicylic acid) is usually not given to people with PXE because it can cause bleeding from new, fragile blood vessels in the retina. People who have had stomach or bowel bleeding should avoid non-steroidal anti-inflammatory drugs and drugs that stop blood clots. But this risk has to be weighed against the possible benefit of preventing blood clots.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Acetylsalicylic acid is typically contraindicated in PXE, due to the increased likelihood of bleeding from a diseased retinal neovasculature."
+        },
+        {
+          "src": "S9",
+          "quote": "In particular, patients with gastrointestinal hemorrhage should avoid nonsteroidal anti-inflammatory drugs and antiplatelet agents. However, this risk must be balanced against the potential benefits in the prevention of thrombophilia."
+        }
+      ],
+      "title": "Bleeding risk and medicines"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How common is PXE?",
+      "a": {
+        "text": "One estimate suggests the number of people with PXE in the general population is between 1 in 100,000 and 1 in 25,000.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "The clinical prevalence of PXE has been estimated at between 1 per 100,000 and 1 per 25,000 of the general population, with slight female predominance."
+          }
+        ]
+      },
+      "b": {
+        "text": "A more recent genotyping study in a high vascular risk cohort estimated the prevalence at 1 per 56,000, based on the allele frequencies of four mutations, and noted that the actual prevalence will probably be higher because these mutations account for only half of all ABCC6 mutations identified in PXE patients.",
+        "evidence": [
+          {
+            "src": "S23",
+            "quote": "The prevalence of PXE based upon the allele frequencies of these four mutations was estimated as 1 per 56,000 (95%CI 1 per 35,000-97,000)."
+          },
+          {
+            "src": "S23",
+            "quote": "Since this estimate is based on mutations together accounting for half of all ABCC6 mutations identified among PXE patients, the actual prevalence will probably be higher."
+          }
+        ]
+      }
+    },
+    {
+      "q": "How often does stroke occur in PXE?",
+      "a": {
+        "text": "One review notes that ischaemic stroke may be more common in PXE patients than in the general population. In a group of 38 PXE patients, 15% had this stroke. In another group of 100 patients, 7% had it. This suggests a relative risk of 3.6 compared to the general population.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "The frequency of ischemic stroke (although not clearly established) appears to be higher than in the general population, with a value of 15% in a cohort of 38 PXE patients and 7% in another cohort of 100 patients, giving a relative risk of 3.6 versus the general population."
+          }
+        ]
+      },
+      "b": {
+        "text": "A systematic review identified one prospective cohort study reporting an incidence rate of ischaemic stroke of 477 per 100,000 per year and two cross-sectional studies with a reported prevalence of ischaemic stroke of 14% and 0%.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "One prospective cohort study reporting an incidence rate of ischemic stroke of 477/100,000/year and two cross-sectional studies with a reported prevalence of ischemic stroke of 14% and 0% were identified."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About diagnosis and monitoring",
+      "qs": [
+        "What is the most likely diagnosis for my child, and what tests are needed to confirm it?",
+        "How often should we have eye, skin and vascular check-ups, and what should we look out for between visits?",
+        "What does the genetic result mean for my child's risk of eye or vascular complications?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the options for treating eye changes, and how soon should treatment start if new blood vessels appear?",
+        "What lifestyle changes can help reduce the risk of vascular problems, and are there any medicines we should avoid?",
+        "What are the risks and benefits of any proposed surgery or procedure, and how will the team prepare for them?"
+      ]
+    },
+    {
+      "when": "About family and daily life",
+      "qs": [
+        "What are the chances of my other children or future children being affected, and what genetic counselling or testing is available?",
+        "What activities should my child avoid, and is there any special advice for school, sport or travel?",
+        "Who can we contact for support, and are there any clinical trials or new treatments we should know about?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not known exactly what the ABCC6 protein carries or controls.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "However, the substrate(s) bound, transported or modulated by the ABCC6 protein remain unknown."
+        }
+      ]
+    },
+    {
+      "text": "The exact way PXE develops is not fully understood.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "While the genetic nature of the disease is well recognized, the pathophysiological mechanism of PXE has yet to be fully understood."
+        }
+      ]
+    },
+    {
+      "text": "Genotype-phenotype correlations are generally weak. Genetic modifiers have been identified that explain the phenotypic heterogeneity of PXE.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Genotype-phenotype correlations are generally weak."
+        },
+        {
+          "src": "S16",
+          "quote": "Although the identification of pathogenic variants in ABCC6 has been critical for understanding the disease process, genetic modifiers have been disclosed that explain the phenotypic heterogeneity of PXE."
+        }
+      ]
+    },
+    {
+      "text": "Finding appropriate outcome measures for clinical trials in this slowly progressive disease remains a significant challenge.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Finding appropriate outcome measures remains a significant challenge for clinical trials in this slowly progressive disease."
+        }
+      ]
+    }
+  ]
+}

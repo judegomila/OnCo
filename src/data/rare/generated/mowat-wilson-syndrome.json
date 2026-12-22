@@ -1,0 +1,394 @@
+{
+  "orpha": "2152",
+  "slug": "mowat-wilson-syndrome",
+  "name": "Mowat-Wilson syndrome",
+  "synonyms": [
+    "Hirschsprung disease-intellectual disability syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2152",
+      "url": "https://www.orpha.net/en/disease/detail/2152",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ivanovski 2018: Phenotype and genotype of 87 patients with Mowat-Wilson syndrome and recommendations for care",
+      "url": "https://doi.org/10.1038/gim.2017.221",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Adam 2006: Clinical features and management issues in Mowat-Wilson syndrome",
+      "url": "https://doi.org/10.1002/ajmg.a.31530",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Cordelli 2021: Neurological Phenotype of Mowat-Wilson Syndrome",
+      "url": "https://doi.org/10.3390/genes12070982",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Wenger 2014: CHARGE-like presentation, craniosynostosis and mild Mowat-Wilson Syndrome diagnosed by recognition of the distinctive facial gestalt in a cohort of 28 new cases",
+      "url": "https://doi.org/10.1002/ajmg.a.36696",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Mowat-Wilson syndrome is a rare genetic condition caused by a change in the ZEB2 gene. It is an intellectual disability and multiple congenital anomalies syndrome, and it can be present before birth or at birth.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Mowat-Wilson syndrome (MWS) is a rare intellectual disability/multiple congenital anomalies syndrome caused by heterozygous mutation of the ZEB2 gene."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Antenatal, Neonatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Mowat-Wilson syndrome is a rare genetic condition caused by a change in one copy of the ZEB2 gene. It is an intellectual disability and multiple congenital anomalies syndrome. It can be present before birth or at birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mowat-Wilson syndrome (MWS) is a rare intellectual disability/multiple congenital anomalies syndrome caused by heterozygous mutation of the ZEB2 gene."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "People with the condition have a distinctive facial appearance, which often helps doctors recognise it. Common features include a pointed chin, wide-set eyes, and uplifted earlobes. Many also have developmental delay, speech difficulties, and seizures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Individuals with this condition have characteristic facial features, including microcephaly, hypertelorism, medially flared and broad eyebrows, prominent columella, pointed chin, and uplifted earlobes, which typically prompt the clinician to consider the diagnosis."
+        },
+        {
+          "src": "S1",
+          "quote": "Pointed chin: Frequent (79-30%). Hypertelorism: Frequent (79-30%). Posteriorly rotated ears: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Neurodevelopmental delay: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Motor aphasia: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "The severity of the condition can vary. Some people have a milder form, while others have more significant health problems. The type of change in the ZEB2 gene can influence how severe the condition is, with deletions often linked to more severe features.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "we observe that its severity correlates with the kind of ZEB2 variation involved, ranging from ZEB2 locus deletions, associated with severe phenotypes, to rare nonmissense intragenic mutations predicted to preserve some ZEB2 protein functionality, accompanying milder clinical presentations."
+        }
+      ]
+    },
+    {
+      "text": "Health problems can affect the heart and gut. Some people have Hirschsprung disease, which affects the bowel, or heart defects.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Medical issues in our cohort of patients included seizures (75%) with no predeliction for any particular seizure type; agenesis of the corpus callosum (60% of our patients studied); congenital heart defects (75%), particularly involving the pulmonary arteries and/or valves; hypospadias (55% of males); severely impaired or absent speech (100% of individuals over 1 year of age) with relatively spared receptive language; and Hirschsprung disease (50%) or chronic constipation (25%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Aganglionic megacolon: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal heart morphology: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often under-recognised because of its rarity and the wide range of features it can cause.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is generally underestimated because its rarity and phenotypic variability sometimes make it difficult to recognize."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mowat-Wilson syndrome (MWS) is a rare intellectual disability/multiple congenital anomalies syndrome caused by heterozygous mutation of the ZEB2 gene."
+        }
+      ],
+      "value": "ZEB2 gene change"
+    },
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000 births in Europe"
+    },
+    {
+      "text": "Speech",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "severely impaired or absent speech (100% of individuals over 1 year of age) with relatively spared receptive language"
+        }
+      ],
+      "value": "Speech is severely impaired or absent in most people over 1 year old"
+    },
+    {
+      "text": "Seizures",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "seizures (75%) with no predeliction for any particular seizure type"
+        }
+      ],
+      "value": "About 75% of people have seizures"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the ZEB2 gene affects how the body develops before birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mowat-Wilson syndrome (MWS) is a rare intellectual disability/multiple congenital anomalies syndrome caused by heterozygous mutation of the ZEB2 gene."
+        }
+      ]
+    },
+    {
+      "text": "This can lead to differences in the face, muscles and bones, heart, gut, and urinary and reproductive systems.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "MWS is characterized by a specific facial gestalt and multiple musculoskeletal, cardiac, gastrointestinal, and urogenital anomalies."
+        }
+      ]
+    },
+    {
+      "text": "Nervous system involvement is extensive and is one of the main features of the condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The nervous system involvement is extensive and constitutes one of the main features in MWS, heavily affecting prognosis and life quality of affected individuals."
+        }
+      ]
+    },
+    {
+      "text": "Other body systems, such as the heart and gut, may also be affected, leading to health problems that need monitoring.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Medical issues in our cohort of patients included seizures (75%) with no predeliction for any particular seizure type; agenesis of the corpus callosum (60% of our patients studied); congenital heart defects (75%), particularly involving the pulmonary arteries and/or valves; hypospadias (55% of males); severely impaired or absent speech (100% of individuals over 1 year of age) with relatively spared receptive language; and Hirschsprung disease (50%) or chronic constipation (25%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present from the start, and some features may be noticed early.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Antenatal, Neonatal",
+      "title": "Before birth or at birth"
+    },
+    {
+      "text": "Speech difficulties become more obvious.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "severely impaired or absent speech (100% of individuals over 1 year of age) with relatively spared receptive language"
+        }
+      ],
+      "age": "Over 1 year",
+      "title": "Over 1 year"
+    }
+  ],
+  "body": [
+    {
+      "text": "Developmental delay, speech difficulties, and seizures are common.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The nervous system involvement is extensive and constitutes one of the main features in MWS, heavily affecting prognosis and life quality of affected individuals."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Neurodevelopmental delay: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Motor aphasia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "A distinctive facial appearance is common, which can help with diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Individuals with this condition have characteristic facial features, including microcephaly, hypertelorism, medially flared and broad eyebrows, prominent columella, pointed chin, and uplifted earlobes, which typically prompt the clinician to consider the diagnosis."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "Heart defects are common, especially those involving the pulmonary arteries or valves.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "congenital heart defects (75%), particularly involving the pulmonary arteries and/or valves"
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Hirschsprung disease or chronic constipation can occur, affecting the bowel.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hirschsprung disease (50%) or chronic constipation (25%)"
+        }
+      ],
+      "part": "Gut",
+      "name": "Gut"
+    },
+    {
+      "text": "Problems with the kidneys or urinary system may occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the kidney: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Vesicoureteral reflux: Occasional (29-5%)."
+        }
+      ],
+      "part": "Kidneys and urinary system",
+      "name": "Kidneys and urinary system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The distinctive facial features can help doctors consider the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Individuals with this condition have characteristic facial features, including microcephaly, hypertelorism, medially flared and broad eyebrows, prominent columella, pointed chin, and uplifted earlobes, which typically prompt the clinician to consider the diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Mowat-Wilson syndrome can be mistaken for CHARGE syndrome, especially when less common features are present. The distinctive facial appearance can help tell them apart.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "two patients had clinical features of charge syndrome including choanal atresia, coloboma, cardiac defects, genitourinary anomaly (1/2), and severe intellectual disability"
+        },
+        {
+          "src": "S10",
+          "quote": "These patients highlight the importance of facial gestalt in the accurate identification of MWS when less common features are present."
+        }
+      ],
+      "name": "CHARGE syndrome"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Mowat-Wilson syndrome is inherited in an autosomal dominant way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Knowledge of the features of the condition and the type of gene change involved can help improve patient care.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Knowledge of the phenotypic spectrum of MWS and its correlation with the genotype will improve its detection rate and the prediction of its features, thus improving patient care."
+        }
+      ],
+      "title": "Support and care"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis?",
+        "How does the type of gene change affect the condition?",
+        "What support is available for our family?"
+      ]
+    },
+    {
+      "when": "About health",
+      "qs": [
+        "What health checks do we need to do regularly?",
+        "How can we manage seizures or other health problems?",
+        "Who should we see if we have concerns?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What can we expect as our child grows?",
+        "What support is available for learning and speech?",
+        "How can we prepare for the future?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact prevalence of Mowat-Wilson syndrome worldwide is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

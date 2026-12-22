@@ -1,0 +1,523 @@
+{
+  "orpha": "2783",
+  "slug": "autosomal-dominant-osteopetrosis-type-1",
+  "name": "Autosomal dominant osteopetrosis type 1",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2783",
+      "url": "https://www.orpha.net/en/disease/detail/2783",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Polgreen 2026: International Consensus on Clinical Trial Endpoints in Autosomal Dominant Osteopetrosis",
+      "url": "https://doi.org/10.1093/jbmr/zjag162",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Almutairi 2024: Management of Osteomyelitis in Autosomal Dominant Osteopetrosis: A Rare Case Report",
+      "url": "https://doi.org/10.7759/cureus.62660",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Polgreen 2023: Autosomal dominant osteopetrosis",
+      "url": "https://doi.org/10.1016/j.bone.2023.116723",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Waguespack 2007: Autosomal dominant osteopetrosis: clinical severity and natural history of 94 subjects with a chloride channel 7 gene mutation",
+      "url": "https://doi.org/10.1210/jc.2006-1986",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "Wang 2022: Natural History of Type II Autosomal Dominant Osteopetrosis: A Single Center Retrospective Study",
+      "url": "https://doi.org/10.3389/fendo.2022.819641",
+      "kind": "study"
+    },
+    "S9": {
+      "label": "Polgreen 2025: Patient-Reported Outcomes in Autosomal Dominant Osteopetrosis: Findings From the Osteopetrosis Registry Study",
+      "url": "https://doi.org/10.1210/clinem/dgae285",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Autosomal dominant osteopetrosis type 1 is an inherited bone disorder. It is linked to the LRP5 gene and is passed from one parent to a child.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Autosomal dominant osteopetrosis type 1. ORPHA:2783."
+      },
+      {
+        "src": "S1",
+        "quote": "Genes: LRP5."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Autosomal dominant osteopetrosis is a bone and mineral disorder. Gene changes stop bone-removing cells from working properly. This causes bones to become widely hardened and denser.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Autosomal Dominant Osteopetrosis (ADO) is a disorder of mineral metabolism caused by gene defects that impair osteoclast-mediated bone resorption and result in diffuse skeletal sclerosis and increased bone mineral density."
+        }
+      ]
+    },
+    {
+      "text": "ADO causes widespread hardening of the bones. X-rays often show a “bone-in-bone” look in long bones and hardening of the top and bottom surfaces of the spine bones.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "ADO is characterized by generalized osteosclerosis along with characteristic radiographic features such as a \"bone-in-bone\" appearance of long bones and sclerosis of the superior and inferior vertebral body endplates."
+        }
+      ]
+    },
+    {
+      "text": "ADO can look very different from person to person, even in the same family. Studies that follow people over time suggest that ADO signs and symptoms can get worse.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There is a wide spectrum of disease phenotype, even within the same family."
+        },
+        {
+          "src": "S6",
+          "quote": "Longitudinal data suggest that the ADO clinical phenotype worsens over time."
+        }
+      ]
+    },
+    {
+      "text": "There is no approved medicine for ADO. Care focuses on watching for complications and treating symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There is no approved medical therapy for ADO; however, therapies are being developed that hasten the need for clinical trial readiness."
+        },
+        {
+          "src": "S5",
+          "quote": "Currently, there is no disease specific treatment for ADO, so clinical care focuses on monitoring for disease complications and symptomatic treatment."
+        }
+      ]
+    },
+    {
+      "text": "A key step in developing treatments is agreeing a core set of outcome measures for ADO studies, including natural history and treatment studies.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A key part of this process is the development of a core set of endpoints for inclusion in both natural history and interventional studies for ADO."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The condition is very rare, with fewer than 1 in 1,000,000 cases or families worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 / 1 000 000"
+    },
+    {
+      "text": "The condition is caused by a change in the LRP5 gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: LRP5."
+        }
+      ],
+      "value": "LRP5"
+    },
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "The condition begins in childhood or adolescence.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Childhood."
+        }
+      ],
+      "value": "Adolescent, Childhood"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The LRP5 gene is involved.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: LRP5."
+        }
+      ]
+    },
+    {
+      "text": "The change impairs osteoclast-mediated bone resorption.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Autosomal Dominant Osteopetrosis (ADO) is a disorder of mineral metabolism caused by gene defects that impair osteoclast-mediated bone resorption and result in diffuse skeletal sclerosis and increased bone mineral density."
+        }
+      ]
+    },
+    {
+      "text": "Because the bone is not broken down properly, it becomes too dense.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Autosomal Dominant Osteopetrosis (ADO) is a disorder of mineral metabolism caused by gene defects that impair osteoclast-mediated bone resorption and result in diffuse skeletal sclerosis and increased bone mineral density."
+        }
+      ]
+    },
+    {
+      "text": "The bone is fragile and can break easily.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "a variety of debilitating complications can occur over time due to bone fragility, impingement of cranial nerves, encroachment of osteopetrotic bone in the marrow space, and poor bone vascularity."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition begins in childhood or adolescence.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Childhood."
+        }
+      ],
+      "age": "Childhood, Adolescent",
+      "title": "Childhood and Adolescence"
+    },
+    {
+      "text": "Visual loss, which typically has its onset in childhood, can occur.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Visual loss, which typically had its onset in childhood, and bone marrow failure occurred in 19 and 3% of ADO subjects, respectively."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Osteomyelitis typically occurred in the maxilla or mandible in older adults.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "osteomyelitis typically occurred in the maxilla or mandible in older adults."
+        }
+      ],
+      "age": "Older adults",
+      "title": "Older Adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "The bones become too dense and hard, but are actually brittle and can break easily.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Autosomal Dominant Osteopetrosis (ADO) is a disorder of mineral metabolism caused by gene defects that impair osteoclast-mediated bone resorption and result in diffuse skeletal sclerosis and increased bone mineral density."
+        },
+        {
+          "src": "S5",
+          "quote": "A variety of debilitating complications can occur over time due to bone fragility, impingement of cranial nerves, encroachment of osteopetrotic bone in the marrow space, and poor bone vascularity."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "The dense bone can encroach on the marrow space.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A variety of debilitating complications can occur over time due to bone fragility, impingement of cranial nerves, encroachment of osteopetrotic bone in the marrow space, and poor bone vascularity."
+        }
+      ],
+      "part": "Bone marrow",
+      "name": "Bone marrow"
+    },
+    {
+      "text": "The bone has poor blood supply.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A variety of debilitating complications can occur over time due to bone fragility, impingement of cranial nerves, encroachment of osteopetrotic bone in the marrow space, and poor bone vascularity."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Blood vessels"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Imaging using dual-energy x-ray absorptiometry and plain radiographs is a prioritized endpoint for evaluation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "complete consensus (100% agreement) was reached for prioritization of 1) imaging using dual-energy x-ray absorptiometry and plain radiographs, 2) patient-reported outcome measures of pain and global impression of change, 3) blood-based biomarkers of bone metabolism, and 4) clinical outcomes such as fracture and osteomyelitis."
+        }
+      ],
+      "organ": "Bones",
+      "test": "Imaging using dual-energy x-ray absorptiometry and plain radiographs",
+      "who": "People with ADO",
+      "start": "Not specified",
+      "repeat": "Not specified"
+    },
+    {
+      "text": "Patient-reported outcome measures of pain and global impression of change are a prioritized endpoint for evaluation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "complete consensus (100% agreement) was reached for prioritization of 1) imaging using dual-energy x-ray absorptiometry and plain radiographs, 2) patient-reported outcome measures of pain and global impression of change, 3) blood-based biomarkers of bone metabolism, and 4) clinical outcomes such as fracture and osteomyelitis."
+        }
+      ],
+      "organ": "General",
+      "test": "Patient-reported outcome measures of pain and global impression of change",
+      "who": "People with ADO",
+      "start": "Not specified",
+      "repeat": "Not specified"
+    },
+    {
+      "text": "Blood-based biomarkers of bone metabolism are a prioritized endpoint for evaluation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "complete consensus (100% agreement) was reached for prioritization of 1) imaging using dual-energy x-ray absorptiometry and plain radiographs, 2) patient-reported outcome measures of pain and global impression of change, 3) blood-based biomarkers of bone metabolism, and 4) clinical outcomes such as fracture and osteomyelitis."
+        }
+      ],
+      "organ": "Blood",
+      "test": "Blood-based biomarkers of bone metabolism",
+      "who": "People with ADO",
+      "start": "Not specified",
+      "repeat": "Not specified"
+    },
+    {
+      "text": "Clinical outcomes such as fracture and osteomyelitis are a prioritized endpoint for evaluation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "complete consensus (100% agreement) was reached for prioritization of 1) imaging using dual-energy x-ray absorptiometry and plain radiographs, 2) patient-reported outcome measures of pain and global impression of change, 3) blood-based biomarkers of bone metabolism, and 4) clinical outcomes such as fracture and osteomyelitis."
+        }
+      ],
+      "organ": "Bones",
+      "test": "Clinical outcomes such as fracture and osteomyelitis",
+      "who": "People with ADO",
+      "start": "Not specified",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is generally through radiographic and clinical examination.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnosis is generally through radiographic and clinical examination, with patients experiencing bone pain, frequent fractures, and infections following dental procedures."
+        }
+      ]
+    },
+    {
+      "text": "The condition typically remains dormant in youth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Conversely, ADO, the more common variant with an incidence of 1 in 20,000, typically remains dormant in youth."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The condition can be mistaken for other forms of osteopetrosis, particularly when identified in early childhood.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Fracture is the most prevalent consequence of ADO, although other more severe manifestations of disease can occur and should not be confused with recessive forms of osteopetrosis, particularly when identified in early childhood."
+        }
+      ],
+      "name": "Recessive forms of osteopetrosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "There is no approved medicine for ADO. New treatments are being developed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There is no approved medical therapy for ADO; however, therapies are being developed that hasten the need for clinical trial readiness."
+        }
+      ],
+      "name": "No approved medical therapy",
+      "use": "For ADO",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Clinical care focuses on monitoring for disease complications and symptomatic treatment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Currently, there is no disease specific treatment for ADO, so clinical care focuses on monitoring for disease complications and symptomatic treatment."
+        }
+      ],
+      "name": "Monitoring and symptomatic treatment",
+      "use": "For ADO",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is the condition inherited?"
+    },
+    {
+      "text": "The LRP5 gene is involved.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: LRP5."
+        }
+      ],
+      "q": "What gene is involved?"
+    },
+    {
+      "text": "ADO can look very different from person to person, even in the same family.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There is a wide spectrum of disease phenotype, even within the same family."
+        }
+      ],
+      "q": "Why do family members have different symptoms?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Compared with the general population, adults with ADO reported lower physical function and less ability to take part in social roles and activities.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Based on the PROMIS 57, relative to the general population, adults with ADO reported low physical function and low ability to participate in social roles and activities, and high levels of anxiety, fatigue, sleep problems, and pain interference."
+        }
+      ],
+      "title": "Physical function and social roles"
+    },
+    {
+      "text": "Compared with the general population, adults with ADO reported higher levels of anxiety, fatigue, sleep problems, and pain interference.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Based on the PROMIS 57, relative to the general population, adults with ADO reported low physical function and low ability to participate in social roles and activities, and high levels of anxiety, fatigue, sleep problems, and pain interference."
+        }
+      ],
+      "title": "Mental health and sleep"
+    },
+    {
+      "text": "Daily pain medications were reported by 24% of the adult population.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Daily pain medications were reported by 24% of the adult population."
+        }
+      ],
+      "title": "Pain management"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the condition stable or does it worsen over time?",
+      "a": {
+        "text": "ADO II usually seems to stay the same in most people.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "The condition of ADO II seems to be stable in most patients."
+          }
+        ]
+      },
+      "b": {
+        "text": "Studies that follow people over time suggest that ADO signs and symptoms can get worse.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Longitudinal data suggest that the ADO clinical phenotype worsens over time."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What are the specific symptoms we should watch for?",
+        "How often should we have check-ups?",
+        "What tests are needed to monitor the condition?"
+      ]
+    },
+    {
+      "when": "When managing symptoms",
+      "qs": [
+        "What are the best ways to manage pain?",
+        "Are there any activities we should avoid?",
+        "How can we prevent fractures?"
+      ]
+    },
+    {
+      "when": "When planning for the future",
+      "qs": [
+        "What are the long-term effects of the condition?",
+        "How can we prepare for potential complications?",
+        "What support services are available for us?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The full range of ADO signs and its effect on daily life has not been measured in a systematic way.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The full phenotype and disease burden on patients' daily lives has not been systematically measured."
+        }
+      ]
+    },
+    {
+      "text": "The natural course of the disease in Chinese patients remains unclear.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "the natural course of the disease in Chinese patients remains unclear."
+        }
+      ]
+    }
+  ]
+}

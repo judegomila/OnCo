@@ -1,0 +1,401 @@
+{
+  "orpha": "280",
+  "slug": "wolf-hirschhorn-syndrome",
+  "name": "Wolf-Hirschhorn syndrome",
+  "synonyms": [
+    "4p- syndrome",
+    "Distal deletion 4p",
+    "Distal monosomy 4p",
+    "Telomeric deletion 4p"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:280",
+      "url": "https://www.orpha.net/en/disease/detail/280",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Battaglia 2008: Update on the clinical features and natural history of Wolf-Hirschhorn (4p-) syndrome: experience with 87 patients and recommendations for routine health supervision",
+      "url": "https://doi.org/10.1002/ajmg.c.30187",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ho 2017: A case for cannabidiol in Wolf-Hirschhorn syndrome seizure management",
+      "url": "https://doi.org/10.1002/ajmg.a.37979",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Gamble 2016: Airway Management in a Patient with Wolf-Hirschhorn Syndrome",
+      "url": "https://doi.org/10.1155/2016/7070125",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Rutherford 2016: Exploring the developmental mechanisms underlying Wolf-Hirschhorn Syndrome: Evidence for defects in neural crest cell migration",
+      "url": "https://doi.org/10.1016/j.ydbio.2016.10.012",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Tang 2023: Prenatal phenotype of Wolf-Hirschhorn syndrome: A case series and literature review",
+      "url": "https://doi.org/10.1002/mgg3.2155",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Blanco-Lago 2017: [Wolf-Hirschhorn syndrome. Description of a Spanish cohort of 51 cases and a literature review]",
+      "url": "https://doi.org/10.33588/rn.6409.2016414",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Paprocka 2024: Clinical and epilepsy characteristics in Wolf-Hirschhorn syndrome (4p-): A review",
+      "url": "https://doi.org/10.1016/j.seizure.2022.12.001",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Friebe-Hoffmann 2016: [The Wolf-Hirschhorn Syndrome]",
+      "url": "https://doi.org/10.1055/s-0042-107084",
+      "kind": "review"
+    },
+    "S21": {
+      "label": "Battaglia 2021: Natural history study of adults with Wolf-Hirschhorn syndrome 1: Case series of personally observed 35 individuals",
+      "url": "https://doi.org/10.1002/ajmg.a.62176",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Blanco-Lago 2025: Epilepsy in Wolf-Hirschhorn Syndrome: Clinical Insights from a Pediatric Cohort and a Review of the Literature",
+      "url": "https://doi.org/10.3390/jcm14228044",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Wolf-Hirschhorn syndrome is a genetic condition caused by a missing piece of chromosome 4. It affects growth, development, and the face, and often causes seizures.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "The disorder is caused by partial loss of material from the distal portion of the short arm of chromosome 4 (4p16.3), and is considered a contiguous gene syndrome."
+      },
+      {
+        "src": "S16",
+        "quote": "WHS is clinically characterized by pre-and postnatal growth restriction, hypotonia, intellectual disability, craniofacial dysmorphismand congenital fusion anomalies."
+      },
+      {
+        "src": "S16",
+        "quote": "Seizures tend to occur in over 90% of patients, with onset within the first 3 years of life, and a peak incidence at around 6-12 months of age."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Wolf-Hirschhorn syndrome (WHS) is a contiguous gene deletion disorder caused by the loss of the distal short arm of chromosome 4 (4p16.3). It is characterized by a distinctive facial appearance, growth restriction, intellectual disability, and seizures. The severity of symptoms varies depending on the size of the deletion.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disorder is caused by partial loss of material from the distal portion of the short arm of chromosome 4 (4p16.3), and is considered a contiguous gene syndrome."
+        },
+        {
+          "src": "S16",
+          "quote": "WHS is clinically characterized by pre-and postnatal growth restriction, hypotonia, intellectual disability, craniofacial dysmorphismand congenital fusion anomalies."
+        },
+        {
+          "src": "S16",
+          "quote": "Seizures tend to occur in over 90% of patients, with onset within the first 3 years of life, and a peak incidence at around 6-12 months of age."
+        },
+        {
+          "src": "S16",
+          "quote": "The clinical aspects are variable due to the deletion size."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often detected prenatally. Postnatally, it is diagnosed through genetic testing such as karyotyping or FISH. Seizures are a major concern, occurring in over 90% of individuals, with onset within the first 3 years of life.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Due to current high quality standards of ultrasonography, WHS can often be diagnosed prenatally."
+        },
+        {
+          "src": "S2",
+          "quote": "Deletion was detected by standard cytogenetics in 44/87 (50.5%) patients, whereas FISH was necessary in the other 43 (49.5%)."
+        },
+        {
+          "src": "S16",
+          "quote": "Seizures tend to occur in over 90% of patients, with onset within the first 3 years of life, and a peak incidence at around 6-12 months of age."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Its frequency is estimated as 1/50,000-1/20,000 births, with a female predilection of 2:1."
+        }
+      ],
+      "value": "1 in 20,000 to 50,000 births"
+    },
+    {
+      "text": "Seizures",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Seizures tend to occur in over 90% of patients, with onset within the first 3 years of life, and a peak incidence at around 6-12 months of age."
+        }
+      ],
+      "value": "Over 90% of individuals"
+    },
+    {
+      "text": "Diagnosis",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Deletion was detected by standard cytogenetics in 44/87 (50.5%) patients, whereas FISH was necessary in the other 43 (49.5%)."
+        }
+      ],
+      "value": "Genetic testing"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the majority of these deletions arise as de novo events (85%), and the remainder as unbalanced translocations within the 4p16 chromosome."
+        }
+      ],
+      "value": "Mostly de novo"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A piece of chromosome 4 is missing before birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disorder is caused by partial loss of material from the distal portion of the short arm of chromosome 4 (4p16.3), and is considered a contiguous gene syndrome."
+        }
+      ]
+    },
+    {
+      "text": "This affects the development of the brain, face, and body.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Wolf-Hirschhorn Syndrome (WHS) is a neurodevelopmental disorder characterized by mental retardation, craniofacial malformation, and defects in skeletal and heart development."
+        }
+      ]
+    },
+    {
+      "text": "Growth is slow before and after birth.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "WHS is clinically characterized by pre-and postnatal growth restriction, hypotonia, intellectual disability, craniofacial dysmorphismand congenital fusion anomalies."
+        }
+      ]
+    },
+    {
+      "text": "Seizures often begin in the first year of life.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Seizures tend to occur in over 90% of patients, with onset within the first 3 years of life, and a peak incidence at around 6-12 months of age."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Growth restriction and facial features may be seen on ultrasound.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The most frequent ultrasound features observed in all 118 cases were FGR (76.3%, 90 of 118), followed by facial anomalies (28.8%, 34 of 118), central nervous system anomalies (27.1%, 32 of 118), and soft ultrasound markers (23.7%, 28 of 118)."
+        }
+      ],
+      "age": "Prenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "In general, how well people live and function as adults seems to be less serious than earlier studies suggested.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Overall, quality of life and level of function into adulthood appear to be less critical than anticipated from previous studies."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Intellectual disability and low muscle tone are common.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "WHS is clinically characterized by pre-and postnatal growth restriction, hypotonia, intellectual disability, craniofacial dysmorphismand congenital fusion anomalies."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "A distinctive appearance with a wide nasal bridge.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The most obvious and common clinical marker of WHS is the “Greek warrior helmet” appearance, caused by an abnormally wide nasal bridge attaching the nose to the forehead."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "Congenital heart defects occur in about half of individuals.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cardiac lesions including septal defects, pulmonary stenosis, and patent ductus arteriosus are estimated to be present in approximately 50% of affected individuals."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Kidney abnormalities are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the kidney: Frequent (79-30%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Prenatal ultrasound may be used to diagnose the condition.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Due to current high quality standards of ultrasonography, WHS can often be diagnosed prenatally."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Anti-seizure medicines are used to control seizures. Valproic acid and levetiracetam are commonly used.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "Valproic acid and levetiracetam were the most commonly used treatments."
+        }
+      ],
+      "name": "Anti-seizure medicines",
+      "use": "To control seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A large, successful Phase III clinical trial of a form of cannabidiol for Dravet syndrome seizures may be directly useful for people with WHS who have difficult-to-control seizures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "we suggest that a highly successful Phase III clinical trial of a formulation of cannabidiol for Dravet syndrome seizures may be directly translatable into possible benefits for WHS individuals with challenging seizure patterns."
+        }
+      ],
+      "name": "Cannabidiol",
+      "use": "For seizures that are hard to control",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Most cases happen by chance (de novo) and are not inherited.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the majority of these deletions arise as de novo events (85%), and the remainder as unbalanced translocations within the 4p16 chromosome."
+        }
+      ],
+      "q": "Will my other children be affected?"
+    }
+  ],
+  "living": [],
+  "differ": [
+    {
+      "q": "How severe is the intellectual disability?",
+      "a": {
+        "text": "Developmental delay of varying degrees is present in all patients.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Global developmental delay of varying degrees was present in all patients."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies suggest the degree of delay may be lower in some groups.",
+        "evidence": [
+          {
+            "src": "S14",
+            "quote": "the degree of psychomotor retardation, which appears to be lower in the sample studied here."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the size of the deletion, and how might that affect my child's development?",
+        "What tests do we need to check the heart, kidneys, and brain?",
+        "Who can help us manage seizures if they start?"
+      ]
+    },
+    {
+      "when": "Managing seizures",
+      "qs": [
+        "Which medicines are best for my child's type of seizure?",
+        "What should we do if a seizure lasts a long time?",
+        "Are there clinical trials we should consider?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What kind of support will my child need at school and as an adult?",
+        "How often should we have check-ups for the heart and other organs?",
+        "Can you refer us to a support group for families?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully known how the missing genes cause the specific features of WHS. There is still a significant gap in knowledge about the cell biological mechanisms behind these features.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "there remains a significant knowledge gap concerning the cell biological mechanisms underlying these phenotypes."
+        }
+      ]
+    },
+    {
+      "text": "We do not fully understand long-term health risks in adulthood. This is because there is very little data tracking adults with Wolf-Hirschhorn syndrome over time. There is little information on how the condition develops or what further health problems may occur in later life.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "there is sparse, if any, long-term follow-up of these individuals and thus little knowledge about course and potential further complications and health risks during adulthood and advanced age."
+        }
+      ]
+    }
+  ]
+}

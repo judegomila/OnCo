@@ -1,0 +1,321 @@
+{
+  "orpha": "1910",
+  "slug": "fetal-iodine-syndrome",
+  "name": "Fetal iodine syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1910",
+      "url": "https://www.orpha.net/en/disease/detail/1910",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Grossklaus 2023: Iodine Deficiency, Maternal Hypothyroxinemia and Endocrine Disrupters Affecting Fetal Brain Development: A Scoping Review",
+      "url": "https://doi.org/10.3390/nu15102249",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Mégier 2023: Iodine and Thyroid Maternal and Fetal Metabolism during Pregnancy",
+      "url": "https://doi.org/10.3390/metabo13050633",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Puig-Domingo 2013: The implications of iodine and its supplementation during pregnancy in fetal brain development",
+      "url": "https://doi.org/10.2174/1574884711308020002",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Fetal iodine syndrome is a condition with intellectual disability, movement problems, and hearing loss in the child.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Fetal iodine syndrome. ORPHA:1910."
+      },
+      {
+        "src": "S1",
+        "quote": "Signs and how often they occur: Sensorineural hearing impairment: Very frequent (99-80%). Strabismus: Occasional (29-5%). Nystagmus: Occasional (29-5%). Hypothyroidism: Frequent (79-30%). Intellectual disability: Very frequent (99-80%). Spastic diplegia: Very frequent (99-80%). Hemiplegia/hemiparesis: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Fetal iodine syndrome results from severe iodine deficiency. The fetal thyroid is not fully active until about 17 to 19 weeks of gestation, so the baby depends on the mother's thyroid hormone for brain development during this time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The fetal thyroid becomes fully functional after 17–19 WG but still requires adequate fetal iodine supply in order to operate."
+        },
+        {
+          "src": "S9",
+          "quote": "Up until week 20, the fetal thyroid is not fully active and therefore is completely dependent on the maternal thyroxine supply."
+        }
+      ]
+    },
+    {
+      "text": "The condition is not inherited. The prevalence worldwide is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "The most frequent signs include intellectual disability, spastic diplegia, sensorineural hearing impairment, and hemiplegia or hemiparesis. These symptoms are present in a very high percentage of affected individuals.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Very frequent (99-80%). Strabismus: Occasional (29-5%). Nystagmus: Occasional (29-5%). Hypothyroidism: Frequent (79-30%). Intellectual disability: Very frequent (99-80%). Spastic diplegia: Very frequent (99-80%). Hemiplegia/hemiparesis: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "There are two main types of the condition. The neurological type is more severe and is characterized by an intellectual quotient around 30, mutism, and spastic diplegia. The myxoedematous type involves less severe intellectual disability and delayed bone age.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The neurological one is characterized by intellectual disability with an intellectual quotient around 30, mutism, and spastic diplegia. The myxoedematous one is characterized by intellectual disability—however less severe than the neurological one—and delayed bone age."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Intellectual disability",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Spastic diplegia",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Spastic diplegia: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Sensorineural hearing impairment",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Hypothyroidism",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypothyroidism: Frequent (79-30%)."
+        }
+      ],
+      "value": "Frequent"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The mother's thyroid cannot make enough thyroid hormone.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "An iodine-deficient woman becoming pregnant can easily experience hypothyroidism as their iodine needs suddenly and rapidly increase."
+        }
+      ]
+    },
+    {
+      "text": "The developing fetus is completely dependent on the mother's thyroxine supply until about 20 weeks of gestation.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Up until week 20, the fetal thyroid is not fully active and therefore is completely dependent on the maternal thyroxine supply."
+        }
+      ]
+    },
+    {
+      "text": "Hypothyroidism affects fetal neurological development.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Both are caused by hypothyroidism, which affects fetal neurological development."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Antenatal: The condition begins in the womb due to the mother's iodine deficiency.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "In the womb"
+    },
+    {
+      "text": "Neonatal: Symptoms are present at or shortly after birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn"
+    }
+  ],
+  "body": [
+    {
+      "text": "Intellectual disability and movement problems like spastic diplegia are very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%). Spastic diplegia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Sensorineural hearing impairment is very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "Thyroid: Hypothyroidism is frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypothyroidism: Frequent (79-30%)."
+        }
+      ],
+      "part": "Thyroid",
+      "name": "Thyroid"
+    },
+    {
+      "text": "Strabismus (crossed eyes) and nystagmus (involuntary eye movements) can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Strabismus: Occasional (29-5%). Nystagmus: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is associated with characteristic signs, such as intellectual disability, movement problems, and hearing loss.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Sensorineural hearing impairment: Very frequent (99-80%). Strabismus: Occasional (29-5%). Nystagmus: Occasional (29-5%). Hypothyroidism: Frequent (79-30%). Intellectual disability: Very frequent (99-80%). Spastic diplegia: Very frequent (99-80%). Hemiplegia/hemiparesis: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Iodine prophylaxis should be carried out before conception to prevent negative effects on the developing brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Effective iodine prophylaxis for negative effects on the cognitive and psychosocial development of children should be carried out preconceptually, as the adverse effects on the developing brain are caused by reduced availability of maternal fT4 in the first weeks of pregnancy."
+        }
+      ],
+      "name": "Iodine supplementation",
+      "use": "Prevention",
+      "watch": "It must be started before conception to be effective.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with the neurological type of the condition have a significant intellectual disability, with an intellectual quotient around 30. They may also be mute and have stiff legs (spastic diplegia), which affects their movement.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The neurological one is characterized by intellectual disability with an intellectual quotient around 30, mutism, and spastic diplegia."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of fetal iodine syndrome does my child have?",
+        "How will this affect my child's development?",
+        "What support services are available for my child?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What is the goal of the thyroxine therapy?",
+        "How often will my child's thyroid levels need to be checked?",
+        "Are there any long-term side effects to the treatment?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What kind of school or therapy will my child need?",
+        "How can I help my child with their hearing and movement?",
+        "What should I expect as my child grows older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact point prevalence of the condition worldwide is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

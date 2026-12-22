@@ -1,0 +1,754 @@
+{
+  "orpha": "415",
+  "slug": "hyperornithinemia-hyperammonemia-homocitrullinuria-syndrome",
+  "name": "Hyperornithinemia-hyperammonemia-homocitrullinuria syndrome",
+  "synonyms": [
+    "HHH syndrome",
+    "ORNT1 deficiency",
+    "Ornithine carrier deficiency",
+    "Ornithine translocase deficiency",
+    "Triple H syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:415",
+      "url": "https://www.orpha.net/en/disease/detail/415",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ho 2019: Hyperornithinemia-hyperammonemia-homocitrullinuria syndrome in pregnancy: Considerations for management and review of the literature",
+      "url": "https://doi.org/10.1002/jmd2.12025",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Panza 2019: Hereditary Spastic Paraplegia Is a Common Phenotypic Finding in ARG1 Deficiency, P5CS Deficiency and HHH Syndrome: Three Inborn Errors of Metabolism Caused by Alteration of an Interconnected Pathway of Glutamate and Urea Cycle Metabolism",
+      "url": "https://doi.org/10.3389/fneur.2019.00131",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "NCT03655223: Early Check: Expanded Screening in Newborns",
+      "url": "https://clinicaltrials.gov/study/NCT03655223",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "HHH syndrome is a rare inherited problem with the urea cycle. It can cause episodes of vomiting, confusion, and hepatitis-like attacks. Over time, it can cause movement problems, such as a stiff walk and cerebellar symptoms.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Hyperornithinemia‐hyperammonemia‐homocitrullinuria (HHH) syndrome (MIM 238970) is a rare autosomal recessive, urea cycle disorder."
+      },
+      {
+        "src": "S2",
+        "quote": "Clinical presentation includes irregular episodes of vomiting, confusion, and hepatitis‐like attacks."
+      },
+      {
+        "src": "S3",
+        "quote": "Most patients develop neurological dysfunction mainly characterized by pyramidal tract signs with spastic gait, associated with cerebellar symptoms."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "HHH syndrome is a rare autosomal recessive urea cycle disorder caused by mutations in the SLC25A15 gene, which encodes the mitochondrial ornithine carrier ORC1. The defect prevents ornithine from entering the mitochondria, impairing the urea cycle and causing ammonia to build up. The biochemical hallmark is the combination of high blood ammonia, high blood ornithine, and homocitrulline in the urine.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SLC25A15."
+        },
+        {
+          "src": "S3",
+          "quote": "This gene maps on 13q14.11, and it encodes for the mitochondrial ornithine/citrulline antiporter ORC1."
+        },
+        {
+          "src": "S3",
+          "quote": "Mutations in this gene result in a defect of ornithine transport through the mitochondrial membrane, causing a functional deficiency of the urea cycle."
+        },
+        {
+          "src": "S2",
+          "quote": "Classical presentation of the condition consists of a combination of clinical and biochemical signs of hyperammonemia, hyperornithinemia, and urine excretion of homocitrulline."
+        }
+      ]
+    },
+    {
+      "text": "The condition can present at any age. Severe forms may begin in the neonatal period with lethargy, hypotonia and seizures that can progress to coma. Slower, chronic forms are characterised by an aversion to protein-rich foods, variable intellectual disability or cognitive regression, and progressive motor signs. Most patients develop pyramidal tract signs with a spastic gait, often with cerebellar symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HHH can occur at any age (–)."
+        },
+        {
+          "src": "S3",
+          "quote": "The most severe forms have been reported with neonatal onset of lethargy, hypotonia, and seizures developing into coma and even death."
+        },
+        {
+          "src": "S3",
+          "quote": "There are also slowly/chronic progressive forms, characterized by the patients aversion to food rich in proteins, variable intellectual disabilities and/or cognitive regression, and signs of motor deficit."
+        },
+        {
+          "src": "S3",
+          "quote": "Most patients develop neurological dysfunction mainly characterized by pyramidal tract signs with spastic gait, associated with cerebellar symptoms."
+        }
+      ]
+    },
+    {
+      "text": "About 100 patients have been reported in the literature. The condition is very rare, with a point prevalence of less than 1 in 1,000,000 in Europe and the United States. Because the population now survives into reproductive years, pregnancy management has become a new challenge, with fewer than three successful pregnancies reported in the literature and no specific consensus on management.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Only about 100 patients have been reported in the literature."
+        },
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: &lt;1 / 1 000 000. Cases/families, United States: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S2",
+          "quote": "As the population survives into reproductive years, pregnancy management becomes a new challenge for this clinicians."
+        },
+        {
+          "src": "S2",
+          "quote": "To our knowledge, there are less than three patients with successful pregnancies and deliveries found in the literature with no specific consensus on management or recommendations for HHH syndrome."
+        }
+      ]
+    },
+    {
+      "text": "A major worry during pregnancy is that the baby may grow too slowly inside the womb. In the studies reviewed, two of seven infants (29%) had this growth restriction. This is much higher than the 3 to 7% seen in the general population. We do not yet know why maternal HHH syndrome causes this fetal growth restriction. Extra ultrasound checks may be needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although five of the seven infants (71%) were of normal weight, the remaining two (29%) had growth restriction (Kim et al., our patient)."
+        },
+        {
+          "src": "S2",
+          "quote": "This proportion is much higher than the general population, which is estimated at 3%‐7%."
+        },
+        {
+          "src": "S2",
+          "quote": "However, given the complex picture of dietary compliance, the underlying mechanism for fetal growth restriction in relation to maternal HHH syndrome is not yet known."
+        },
+        {
+          "src": "S2",
+          "quote": "would suggest that additional ultrasound monitoring is necessary."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: &lt;1 / 1 000 000. Cases/families, United States: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SLC25A15."
+        }
+      ],
+      "value": "SLC25A15"
+    },
+    {
+      "text": "How many people have been reported",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Only about 100 patients have been reported in the literature."
+        }
+      ],
+      "value": "About 100 patients"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A sudden decline in level of consciousness, vomiting, or lethargy can signal a metabolic decompensation with rising ammonia levels. This is a medical emergency that needs immediate hospital treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Page attending physician if any of the following occur: Decline in level of consciousness Vomiting All blood work results"
+        },
+        {
+          "src": "S2",
+          "quote": "The patient was admitted for hyperammonemia, with ammonia levels recorded of 295 μmol/L (9‐45 μmol/L) and was treated as a metabolic emergency having shown physical symptoms of nausea, lethargy, and respiratory alkalosis."
+        }
+      ],
+      "sign": "Sudden lethargy, vomiting, or a drop in alertness"
+    }
+  ],
+  "how": [
+    {
+      "text": "A mutation in the SLC25A15 gene causes a defect in the transport of ornithine through the mitochondrial membrane.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SLC25A15."
+        },
+        {
+          "src": "S3",
+          "quote": "This gene maps on 13q14.11, and it encodes for the mitochondrial ornithine/citrulline antiporter ORC1. Mutations in this gene result in a defect of ornithine transport through the mitochondrial membrane, causing a functional deficiency of the urea cycle."
+        }
+      ]
+    },
+    {
+      "text": "Without a working carrier, ornithine cannot move through the mitochondrial membrane. This causes a functional deficiency of the urea cycle.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mutations in this gene result in a defect of ornithine transport through the mitochondrial membrane, causing a functional deficiency of the urea cycle."
+        }
+      ]
+    },
+    {
+      "text": "The urea cycle is impaired, so ammonia builds up in the blood. At the same time, ornithine levels rise in the blood and cytosol, and a by-product called homocitrulline is formed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This mechanism results in the increase of ornithine levels in cytosol (and in plasma), while causing ornithine deficiency inside mitochondria, affecting the urea cycle."
+        },
+        {
+          "src": "S3",
+          "quote": "The latter situation leads to the accumulation of carbamoylphosphate, which is shifted to the formation of orotic acid by an alternative pathway, and induces the formation of homocitrulline from lysine by ornithine transcarbamylase."
+        },
+        {
+          "src": "S2",
+          "quote": "Classical presentation of the condition consists of a combination of clinical and biochemical signs of hyperammonemia, hyperornithinemia, and urine excretion of homocitrulline."
+        }
+      ]
+    },
+    {
+      "text": "Episodes of vomiting and confusion can occur. Over time, the brain and nerves can be affected, leading to movement problems such as a spastic gait and cerebellar symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinical presentation includes irregular episodes of vomiting, confusion, and hepatitis‐like attacks."
+        },
+        {
+          "src": "S3",
+          "quote": "Most patients develop neurological dysfunction mainly characterized by pyramidal tract signs with spastic gait, associated with cerebellar symptoms."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The most severe forms can begin at birth with lethargy, low muscle tone (hypotonia) and seizures, which can progress to coma.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most severe forms have been reported with neonatal onset of lethargy, hypotonia, and seizures developing into coma and even death."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Neonatal period"
+    },
+    {
+      "text": "Progressive neurological signs become more apparent, including a spastic gait and cerebellar symptoms. People with the condition can survive into reproductive years, and pregnancy becomes a consideration.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most patients develop neurological dysfunction mainly characterized by pyramidal tract signs with spastic gait, associated with cerebellar symptoms."
+        },
+        {
+          "src": "S2",
+          "quote": "As the population survives into reproductive years, pregnancy management becomes a new challenge for this clinicians."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Adolescence and adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Acute encephalopathy is a frequent finding. Over time, people may develop cognitive impairment, progressive cerebellar ataxia, and cerebral cortical atrophy. Brain imaging may show multifocal cerebral white matter abnormalities.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Acute encephalopathy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cognitive impairment: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Progressive cerebellar ataxia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebral cortical atrophy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Multifocal cerebral white matter abnormalities: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "The liver can be affected, with decreased liver function, an enlarged liver (hepatomegaly), and hepatitis. Hepatic failure is very rare.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Decreased liver function: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatitis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatic failure: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "People may have low muscle tone (hypotonia), spastic paraplegia, poor coordination, and impaired vibratory sensation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Generalized hypotonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Spastic paraplegia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Poor coordination: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Impaired vibratory sensation: Frequent (79-30%)."
+        }
+      ],
+      "part": "Muscles and movement",
+      "name": "Muscles and movement"
+    },
+    {
+      "text": "Very rarely, changes in the retina (chorioretinal atrophy or hypopigmentation) have been reported.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Chorioretinal atrophy: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Chorioretinal hypopigmentation: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [
+    {
+      "text": "During pregnancy, frequent blood tests for ammonia and plasma amino acids are recommended. These help adjust the amount of protein to keep amino acids in the normal range.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Frequent laboratory monitoring of ammonia and plasma amino acids is recommended to adjust the amount of protein to maintain amino acids in the normal range."
+        }
+      ],
+      "organ": "Blood (ammonia and amino acids)",
+      "test": "Plasma amino acids and ammonia",
+      "who": "Pregnant people with HHH syndrome",
+      "start": "During pregnancy",
+      "repeat": "Frequent"
+    },
+    {
+      "text": "Doctors recommend fetal ultrasound monitoring during pregnancy. This is because growth restriction might not show up at standard check-ups. In one case, the problem was first found at 30 weeks. This is not a usual time for obstetric ultrasound scans.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At 30 weeks’ gestation, fetal ultrasound was concerning for intrauterine growth restriction, which ultimately led to a repeat Caesarian section at 35 weeks and 1 day gestation."
+        },
+        {
+          "src": "S2",
+          "quote": "the presentation in our patient at 30 weeks, which is not a routine point for obstetrical ultrasound, would suggest that additional ultrasound monitoring is necessary."
+        }
+      ],
+      "organ": "Fetus",
+      "test": "Fetal ultrasound",
+      "who": "Pregnant people with HHH syndrome",
+      "start": "During pregnancy",
+      "repeat": "Additional monitoring beyond routine points"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is based on the combination of high blood ammonia, high blood ornithine, and homocitrulline in the urine. This biochemical pattern is pathognomonic for HHH syndrome. Genetic testing of the SLC25A15 gene can confirm the diagnosis by identifying biallelic mutations.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The association of hyperornithinaemia, hyperammonaemia, and homocitrullinuria is pathognomonic for HHH syndrome (MIM#238970), an autosomal recessive disease caused by biallelic mutations in SLC25A15 gene (alias ORNT1 , MIM#603861)."
+        },
+        {
+          "src": "S2",
+          "quote": "Genetic testing of SLC25A15 revealed two pathogenic mutations, c.562_564del (p.Phe188del) and c.671G > A (p.Trp224*)."
+        }
+      ]
+    },
+    {
+      "text": "Newborn screening programs, such as the Early Check expanded screening in North Carolina, may help identify affected infants earlier. The program tests newborns for a selected panel of conditions, with the aim of earlier identification and potential health and development benefits.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Early Check provides voluntary screening of newborns for a selected panel of conditions."
+        },
+        {
+          "src": "S4",
+          "quote": "The Early Check screening will lead to earlier identification of newborns with rare health conditions in addition to providing important data on the implementation of this model program."
+        },
+        {
+          "src": "S4",
+          "quote": "Early diagnosis may result in health and development benefits for the newborns."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "HHH syndrome can be mistaken for other urea cycle disorders or hereditary spastic paraplegias. It is told apart from argininemia (ARG1 deficiency) by high ornithine and homocitrullinuria, while argininemia shows high arginine.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Interestingly, two urea cycle disorders, Argininemia and Hyperornithinemia-Hyperammonemia-Homocitrullinuria syndrome, are clinically characterized by highly penetrant spastic paraplegia."
+        },
+        {
+          "src": "S3",
+          "quote": "Arginase deficiency results in hyperargininemia, with elevated levels of arginine in plasma and other fluids."
+        },
+        {
+          "src": "S3",
+          "quote": "Plasma ornithine ↓± ↓± ↑+ –"
+        },
+        {
+          "src": "S3",
+          "quote": "Homocitrullinuria – – + –"
+        }
+      ],
+      "name": "Argininemia (ARG1 deficiency)"
+    },
+    {
+      "text": "P5CS deficiency (ALDH18A1-related disease) can also present with spastic paraplegia, hyperammonemia, and developmental delay. It is distinguished from HHH syndrome by low plasma levels of ornithine, citrulline, arginine, and proline, and the absence of homocitrullinuria.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These forms are mainly characterized by spasticity of the lower limbs, and the clinical picture can be complicated by low plasma levels of proline, arginine, citrulline, and ornithine associated with hyperammonemia, developmental delay, persistent vomiting, hypotonia, early cataracts and connective tissues abnormalities."
+        },
+        {
+          "src": "S3",
+          "quote": "Homocitrullinuria – – + –"
+        }
+      ],
+      "name": "P5CS deficiency (ALDH18A1-related disease)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Citrulline or arginine supplements help the body’s urea cycle work. In HHH syndrome, treatment also uses citrulline, arginine, or ornithine supplements.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In HHH syndrome, treatment relies also on the use of citrulline, arginine, or ornithine supplementation."
+        }
+      ],
+      "name": "Citrulline or arginine supplementation",
+      "use": "To support the urea cycle pathway",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Sodium phenylbutyrate is another ammonia-lowering agent. It is converted into sodium phenylacetate in the gut, then conjugated in the liver with glutamine to form phenylacetylglutamine, which is excreted in urine, removing nitrogen that could contribute to HHH. It has been used during pregnancy, with no teratogenic side effects reported in two pregnancies, although further study is needed to prove safety.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Phenylbutyrate is converted into sodium phenylacetate in the gut, and then conjugated in the liver with glutamine to form phenylacetylglutamine."
+        },
+        {
+          "src": "S2",
+          "quote": "The compound is excreted in urine, removing the glycine and glutamine that could contribute to HHH."
+        },
+        {
+          "src": "S2",
+          "quote": "Although it was not the first choice, we report no teratogenic side effects to the use of sodium phenylbutyrate during two pregnancies, although further study is needed to prove safety."
+        }
+      ],
+      "name": "Sodium phenylbutyrate",
+      "use": "Ammonia-lowering agent to remove excess nitrogen",
+      "watch": "Safety in pregnancy has not been fully established; further study is needed.",
+      "standing": "In use"
+    },
+    {
+      "text": "Glycerol triphenylbutyrate is another ammonia scavenger that can be used in the treatment of HHH syndrome, similar to other urea cycle defects.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Similarly to other urea cycle defects, treatment in HHH syndrome and Arginase deficiency is based on a low-protein diet combined with the use of ammonia scavengers sodium benzoate, sodium phenylbutyrate or glycerol triphenylbutyrate."
+        }
+      ],
+      "name": "Glycerol triphenylbutyrate",
+      "use": "Ammonia scavenger",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Additional calories are often required to spare protein.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In addition, additional calories to spare protein are often required."
+        }
+      ],
+      "name": "Additional calories",
+      "use": "To spare protein",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Treatment includes intravenous glucose, intravenous ammonia scavengers (such as AMMONUL plus arginine HCl), and intravenous lipids. The patient is watched closely with frequent blood tests for ammonia and electrolytes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Start 2 IV lines STAT 10% dextrose solution at 100 mL/h to run in each line until medications arrive"
+        },
+        {
+          "src": "S2",
+          "quote": "AMMONUL: 55 mL/m 2 plus arginine HCl: 250 mg/kg in 10% dextrose"
+        },
+        {
+          "src": "S2",
+          "quote": "lipids 20% 500 mL to infuse continuously over 24 h = 21 mL/h"
+        },
+        {
+          "src": "S2",
+          "quote": "Repeat ammonia and electrolytes STAT when priming infusion complete and every 4 h thereafter"
+        }
+      ],
+      "name": "Intravenous treatment",
+      "use": "Treatment for metabolic decompensation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Caesarean section was thought to give the best chance of good metabolic control before, during, and after birth. This matches the advice that the patient should be well and the surgery planned in advance.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Caesarian section was thought to offer the best option for optimal metabolic control before, during, and after delivery."
+        },
+        {
+          "src": "S2",
+          "quote": "This is congruent with the recommendation by Häberle et al., which states the patient should be well and surgery planned."
+        }
+      ],
+      "name": "Planned Caesarian section",
+      "use": "Delivery method to reduce the risk of hyperammonemic crisis",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "HHH syndrome is passed down in an autosomal recessive way. This means a person needs two copies of the changed SLC25A15 gene, one from each parent, to have the condition. Parents who carry one copy of the change do not have the condition themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S3",
+          "quote": "an autosomal recessive disease caused by biallelic mutations in SLC25A15 gene (alias ORNT1 , MIM#603861)."
+        }
+      ],
+      "q": "How is HHH syndrome inherited?"
+    },
+    {
+      "text": "In one reported case, the partner of a woman with HHH syndrome had a genetic test before pregnancy. The test did not show that the partner carried the change for HHH syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prior to pregnancy, the patient's partner underwent genetic testing and was not found to be a carrier for HHH syndrome."
+        }
+      ],
+      "q": "Should my partner be tested for HHH syndrome?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with HHH syndrome can live into their childbearing years, and pregnancy is possible. However, there is no agreed way to manage pregnancy, and fewer than three successful pregnancies have been reported in the literature. A team including a metabolic physician, dietician, nurse, and pharmacist was used to help with compliance.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As the population survives into reproductive years, pregnancy management becomes a new challenge for this clinicians."
+        },
+        {
+          "src": "S2",
+          "quote": "To our knowledge, there are less than three patients with successful pregnancies and deliveries found in the literature with no specific consensus on management or recommendations for HHH syndrome."
+        },
+        {
+          "src": "S2",
+          "quote": "Our multidisciplinary team including a metabolic physician, dietician, nurse, and pharmacist had intensive interventions with monthly visits and daily correspondence to help with compliance to variable effect."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "In slowly or chronically progressive forms, people with HHH syndrome may develop an aversion to protein-rich foods. Sticking to a low-protein diet with added amino acids and medicines can be hard, and gastrointestinal symptoms are well described.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There are also slowly/chronic progressive forms, characterized by the patients aversion to food rich in proteins, variable intellectual disabilities and/or cognitive regression, and signs of motor deficit."
+        },
+        {
+          "src": "S2",
+          "quote": "Gastrointestinal symptoms in patients with urea cycles disorders are well described and represent a significant challenge for adequate protein intake in all stages of pregnancy."
+        },
+        {
+          "src": "S2",
+          "quote": "She struggled with compliance on a low‐protein diet supplemented with amino acids and oral agents to regulate ammonia levels."
+        }
+      ],
+      "title": "Diet and daily life"
+    },
+    {
+      "text": "Most patients develop neurological dysfunction characterised by pyramidal tract signs with a spastic gait, associated with cerebellar symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most patients develop neurological dysfunction mainly characterized by pyramidal tract signs with spastic gait, associated with cerebellar symptoms."
+        }
+      ],
+      "title": "Movement and mobility"
+    },
+    {
+      "text": "People with HHH syndrome may have cognitive impairment, intellectual disability, specific learning difficulties, and psychological disorders. In one reported case, longstanding concerns about memory were noted, presumably from previous episodes of high ammonia in the blood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cognitive impairment: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Patients can also demonstrate chronic clinical signs, including avoidance of protein‐rich foods, psychological disorders, ataxia, seizures, and pyramidal dysfunction."
+        },
+        {
+          "src": "S2",
+          "quote": "She did have longstanding concerns relating to memory, presumably from previous episodes of hyperammonemia."
+        }
+      ],
+      "title": "Mental health and cognition"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic mutation in my child's SLC25A15 gene, and what does that mean for their long-term outlook?",
+        "How often will we need to check ammonia and amino acid levels, and what are the warning signs of a metabolic crisis?",
+        "Who should be in our care team, and how do we get in touch with them in an emergency?"
+      ]
+    },
+    {
+      "when": "About daily management",
+      "qs": [
+        "How do we balance protein intake with the need to prevent ammonia build-up, and who helps us adjust the diet?",
+        "What should we do if my child is unwell or vomiting, and when should we go to hospital?",
+        "Are there any foods or situations we should avoid to reduce the risk of a metabolic crisis?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What can we expect about my child's development, movement, and learning over the coming years?",
+        "Should other family members be offered genetic testing, and what are the chances of a future child being affected?",
+        "What support is available for the family, and how do we connect with other families who have HHH syndrome?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not yet know why maternal HHH syndrome leads to fetal growth restriction. It is also unclear when the growth restriction started in the two affected pregnancies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is not known when the growth restriction presented in two patients."
+        },
+        {
+          "src": "S2",
+          "quote": "the underlying mechanism for fetal growth restriction in relation to maternal HHH syndrome is not yet known."
+        }
+      ]
+    },
+    {
+      "text": "The cause of neurological symptoms in HHH syndrome is not fully understood. It is unlikely that high ammonia in the blood alone is the only cause, because people who are diagnosed early and keep good metabolic control and normal blood ammonia levels still develop progressive neurological problems years after the first diagnosis. Other metabolic factors, including ongoing or sudden build-up of ornithine and high homocitrulline in the blood, may possibly contribute.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The pathogenesis of neurological manifestations in patients with P5CS deficiency, Arginase deficiency and HHH syndrome, is not completely understood and may be related to different mechanisms."
+        },
+        {
+          "src": "S3",
+          "quote": "it is unlikely that hyperammonemia per-se is solely responsible for the pathophysiology of this disorder, since also affected individuals who are diagnosed early and maintain good metabolic control and normal plasma ammonia levels develop progressive neurological dysfunction years after the initial diagnosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Therefore, other metabolic factors including persistent or acute accumulation of ornithine and homocitrullinemia may possibly contribute to the neurological symptoms, typical of patients affected by this disorder."
+        }
+      ]
+    },
+    {
+      "text": "There is no published guidance on the possible harmful effects of either medication on a developing baby during pregnancy, especially in relation to growth restriction.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is no literature to give guidance on the potential teratogenic effects of either medication, particularly in regard to growth restriction."
+        }
+      ]
+    },
+    {
+      "text": "So far, no engineered animal models for HHH syndrome have been reported.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "To this day, engineered animal models for HHH syndrome have not been reported, and models for ALDH18A1 -related disease have not yet been described."
+        }
+      ]
+    }
+  ]
+}

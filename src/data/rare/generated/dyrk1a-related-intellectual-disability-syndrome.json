@@ -1,0 +1,514 @@
+{
+  "orpha": "464306",
+  "slug": "dyrk1a-related-intellectual-disability-syndrome",
+  "name": "DYRK1A-related intellectual disability syndrome",
+  "synonyms": [
+    "DYRK1A syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:464306",
+      "url": "https://www.orpha.net/en/disease/detail/464306",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Otte 2024: Skeletal health in DYRK1A syndrome",
+      "url": "https://doi.org/10.3389/fnins.2024.1462893",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Luco 2016: Case report of novel DYRK1A mutations in 2 individuals with syndromic intellectual disability and a review of the literature",
+      "url": "https://doi.org/10.1186/s12881-016-0276-4",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Meissner 2020: DYRK1A pathogenic variants in two patients with syndromic intellectual disability and a review of the literature",
+      "url": "https://doi.org/10.1002/mgg3.1544",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "DYRK1A-related intellectual disability syndrome is a rare genetic condition that affects brain development, causing learning difficulties, delayed speech, and a small head size. It is usually caused by a new change in one copy of the DYRK1A gene.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "DYRK1A-Related Intellectual Disability Syndrome is a rare autosomal dominant condition characterized by intellectual disability, speech and language delays, microcephaly, facial dysmorphism, and feeding difficulties."
+      },
+      {
+        "src": "S2",
+        "quote": "DYRK1A syndrome, also known as DYRK1A haploinsufficiency syndrome and Intellectual developmental disorder, autosomal dominant 7 (MRD7) (OMIM:614104) is generally caused by the presence of a pathogenic variant of DYRK1A , that reduces the functional copy number of DYRK1A from two to one, and likely decreases DYRK1A protein levels."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The main features are intellectual disability, delayed speech and language, a small head size (microcephaly), and distinctive facial features. Many people also have feeding difficulties and movement problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In aggregate, the most common features were ID and developmental delay seen in 53/53 cases (100 %), dysmorphic facies in 53/54 (98 %), feeding difficulties in 44/46 (96 %), and microcephaly (<-2 SD) seen in 44/51 (86 %)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Very frequent (99-80%). Delayed speech and language development: Very frequent (99-80%). Intellectual disability: Very frequent (99-80%). Global developmental delay: Very frequent (99-80%). Gait disturbance: Very frequent (99-80%). Abnormal facial shape: Very frequent (99-80%). Acromesomelia: Very frequent (99-80%). Feeding difficulties: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Early support with speech, physical, and occupational therapy may help with movement and communication. Regular check-ups are recommended to monitor growth, feeding, and development. A specialist assessment of the heart and eyes is advised after diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We recommend that the workup of future of patients include a comprehensive eye exam. Early establishment of physical, occupational, and speech therapy may help in the management of ataxia, hypertonia, and speech impairments common in these patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Once diagnosed with DYRK1A-related intellectual disability, a cardiac and ophthalmologic assessment would be recommended as would routine surveillance by a pediatrician for psychomotor development, growth, and feeding."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Most people have a small head size, learning difficulties, and delayed speech.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In aggregate, the most common features were ID and developmental delay seen in 53/53 cases (100 %), dysmorphic facies in 53/54 (98 %), feeding difficulties in 44/46 (96 %), and microcephaly (<-2 SD) seen in 44/51 (86 %)."
+        }
+      ],
+      "value": "Core features"
+    },
+    {
+      "text": "Cases are usually new and not passed down from a parent.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Affected individuals represent simplex cases that result from de novo heterozygous pathogenic variants in DYRK1A (OMIM 614104), or chromosomal structural rearrangements involving the DYRK1A locus."
+        }
+      ],
+      "value": "Usually new"
+    },
+    {
+      "text": "About two-thirds of people have febrile seizures, and many go on to have epilepsy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Febrile seizures were reported in 31/46 (67 %) cases and a later diagnosis of epilepsy or non-febrile seizures was observed in 60 %."
+        }
+      ],
+      "value": "Seizures"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the DYRK1A gene is likely to reduce the amount of the protein the body makes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "DYRK1A syndrome, also known as DYRK1A haploinsufficiency syndrome and Intellectual developmental disorder, autosomal dominant 7 (MRD7) (OMIM:614104) is generally caused by the presence of a pathogenic variant of DYRK1A , that reduces the functional copy number of DYRK1A from two to one, and likely decreases DYRK1A protein levels."
+        }
+      ]
+    },
+    {
+      "text": "This affects the development of the brain, leading to changes in brain structure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dual-specificity tyrosine phosphorylation-regulated kinase 1A ( DYRK1A ) is a highly conserved gene located on human chromosome 21 (Hsa21) with known roles in neuronal and skeletal development."
+        },
+        {
+          "src": "S3",
+          "quote": "Results of brain imaging were reported for 42 patients from the literature. Thirty-two had abnormal findings (76 %). Enlarged ventricles were described in 22 patients, general or cortical atrophy in 17 patients, a thin brainstem in 13 patients, and a thin corpus callosum in 9 patients."
+        }
+      ]
+    },
+    {
+      "text": "Learning difficulties and developmental delay are seen in all reported cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In aggregate, the most common features were ID and developmental delay seen in 53/53 cases (100 %), dysmorphic facies in 53/54 (98 %), feeding difficulties in 44/46 (96 %), and microcephaly (<-2 SD) seen in 44/51 (86 %)."
+        }
+      ]
+    },
+    {
+      "text": "The gene also affects bone and facial development, causing distinctive facial features.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dual-specificity tyrosine phosphorylation-regulated kinase 1A ( DYRK1A ) is a highly conserved gene located on human chromosome 21 (Hsa21) with known roles in neuronal and skeletal development."
+        },
+        {
+          "src": "S3",
+          "quote": "Dysmorphic features characteristic of a DYRK1A mutation were near universal in 53/54 patients. This includes deep set eyes with a hooded appearance to the lateral aspect of the palpebral fissures, a prominent nasal root, bitemporal narrowing, prominent and dysplastic ears."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth, some babies grow more slowly than expected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "On history, disease manifestations were early in most patients and prenatal findings were observed in 33/43 (77 %). This included 21 cases of IUGR, 2 cases of oligohydramnios and 1 case of polyhydramnios."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Before birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain is affected, with changes in brain structure and sometimes seizures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Results of brain imaging were reported for 42 patients from the literature. Thirty-two had abnormal findings (76 %). Enlarged ventricles were described in 22 patients, general or cortical atrophy in 17 patients, a thin brainstem in 13 patients, and a thin corpus callosum in 9 patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Febrile seizures were reported in 31/46 (67 %) cases and a later diagnosis of epilepsy or non-febrile seizures was observed in 60 %."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "The face has distinctive features, including deep-set eyes, a prominent nasal bridge, and a narrow forehead. The ears may be large or shaped differently.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dysmorphic features characteristic of a DYRK1A mutation were near universal in 53/54 patients. This includes deep set eyes with a hooded appearance to the lateral aspect of the palpebral fissures, a prominent nasal root, bitemporal narrowing, prominent and dysplastic ears."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "The eyes can be affected, with problems such as poor vision or crossed eyes. A comprehensive eye exam is recommended.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Visual abnormalities were seen in 25 of 32 patients, including hyperopia, myopia, strabismus, astigmatism, exotropia, amblyopia, and corneal clouding."
+        },
+        {
+          "src": "S4",
+          "quote": "We recommend that the workup of future of patients include a comprehensive eye exam."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The bones and joints can be affected, with problems such as a curved spine, a sunken chest, or changes in the hands and feet.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Additionally, approximately 10% of individuals with DYRK1A haploinsufficiency develop musculoskeletal abnormalities, including scoliosis, kyphosis, and pectus excavatum."
+        },
+        {
+          "src": "S3",
+          "quote": "Hand and/or foot abnormalities were also seen in 25 patients that included long tapered fingers, small hands and feet, 5th finger clinodactyly, toe syndactyly, high arched feet, and proximal placement of the first toe."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Bones and joints"
+    },
+    {
+      "text": "The heart and kidneys can sometimes be affected, with problems such as a hole in the heart or swelling of the kidneys.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cardiac anomalies, including ventricular septal defect (VSD), patent ductus arteriosis (PDA), and aortic valve stenosis or insufficiency, were found in 8 cases."
+        },
+        {
+          "src": "S3",
+          "quote": "There were 9 reports of genitourinary findings: cryptorchidism in 3 patients, unilateral renal agenesis, pelvic kidney, renal cyst, hypospadia, micropenis, and our patient 1 with bilateral hydronephrosis."
+        }
+      ],
+      "part": "Heart and kidneys",
+      "name": "Heart and kidneys"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A comprehensive eye exam is recommended to check for vision problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We recommend that the workup of future of patients include a comprehensive eye exam."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Comprehensive eye exam",
+      "who": "All people with the condition",
+      "start": "Not specified",
+      "repeat": "Not specified"
+    },
+    {
+      "text": "A cardiac assessment is recommended to check for heart problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Once diagnosed with DYRK1A-related intellectual disability, a cardiac and ophthalmologic assessment would be recommended as would routine surveillance by a pediatrician for psychomotor development, growth, and feeding."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Cardiac assessment",
+      "who": "All people with the condition",
+      "start": "After diagnosis",
+      "repeat": "Not specified"
+    },
+    {
+      "text": "Routine check-ups with a paediatrician are recommended to monitor growth, feeding, and development.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Once diagnosed with DYRK1A-related intellectual disability, a cardiac and ophthalmologic assessment would be recommended as would routine surveillance by a pediatrician for psychomotor development, growth, and feeding."
+        }
+      ],
+      "organ": "General",
+      "test": "Routine paediatrician check-ups",
+      "who": "All people with the condition",
+      "start": "After diagnosis",
+      "repeat": "Routine"
+    },
+    {
+      "text": "An abdominal ultrasound is recommended to check the kidneys and other organs in the tummy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At the time of diagnosis, abdominal ultrasound, cardiac and ophthalmological assessments would be recommended given the frequency of anomalies."
+        }
+      ],
+      "organ": "Kidneys and abdomen",
+      "test": "Abdominal ultrasound",
+      "who": "All people with the condition",
+      "start": "At diagnosis",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition is diagnosed by genetic testing that looks for changes in the DYRK1A gene. This can be done using a gene panel.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A de novo variant in DYRK1A [c.951 + 4_951 + 7delAGTA; p.Val222Aspfs*22] was identified in patient 1 at 14.5 months of age."
+        },
+        {
+          "src": "S3",
+          "quote": "Patient 2 had clinical testing with a next-generation sequencing panel for epilepsy (Comprehensive Epilepsy Panel; Medical Neurogenetics Lab, Georgia, USA) and this revealed a nonsense mutation [c.787C>T; p.(Arg263*)] in DYRK1A ."
+        }
+      ]
+    },
+    {
+      "text": "Some people take a long time to get a diagnosis. In one case, a child was not diagnosed until age 12, after many other tests had been done.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patient 2 was referred to Genetics given the history of a mild post-natal microcephaly, dysmorphic features and developmental delays. During her childhood she experienced an extensive diagnostic odyssey with many genetic, metabolic, and imaging investigations performed. A molecular diagnosis was also possible with NGS panel testing for epilepsy-related genes at age 12 years."
+        }
+      ]
+    },
+    {
+      "text": "It is important to consider this condition in children with learning difficulties, a small head size, and distinctive facial features.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "DYRK1A testing should be considered in individuals with the facial features, intellectual disability and post-natal microcephaly."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Speech therapy can help with communication and language development.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Early establishment of physical, occupational, and speech therapy may help in the management of ataxia, hypertonia, and speech impairments common in these patients."
+        }
+      ],
+      "name": "Speech therapy",
+      "use": "To help with speech and language delays",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Physical therapy can help with movement problems, such as an unsteady walk or tight muscles.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Early establishment of physical, occupational, and speech therapy may help in the management of ataxia, hypertonia, and speech impairments common in these patients."
+        },
+        {
+          "src": "S2",
+          "quote": "Current early intervention treatments recommended for individuals diagnosed with DYRK1A haploinsufficiency include physical therapy to increase mobility and modulate risk for scoliosis and other musculoskeletal symptoms."
+        }
+      ],
+      "name": "Physical therapy",
+      "use": "To help with movement problems and reduce the risk of bone and joint issues",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Occupational therapy can help with movement and speech problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Early establishment of physical, occupational, and speech therapy may help in the management of ataxia, hypertonia, and speech impairments common in these patients."
+        }
+      ],
+      "name": "Occupational therapy",
+      "use": "To help with movement and speech problems",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Anti-epileptic medication can be used to control seizures if they occur. In one case, a child's seizures were well controlled with levetiracetam.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Her seizures have since been well controlled, with low dose treatment with Levetiracetam."
+        },
+        {
+          "src": "S3",
+          "quote": "Patient 2 and 8 other patients from the literature were reported to have good control of their seizures with anti-epileptic medication."
+        }
+      ],
+      "name": "Anti-epileptic medication",
+      "use": "To control seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery can be used to treat some of the physical features, such as ear problems or stomach problems. In one case, a child had surgery to correct ear shape.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "She underwent bilateral otoplasty at the age of four."
+        },
+        {
+          "src": "S3",
+          "quote": "3 of whom required a Nissen fundoplication"
+        }
+      ],
+      "name": "Surgery",
+      "use": "To treat specific physical features such as ear shape or stomach problems",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is usually caused by a new change in the gene, so it is not usually passed down from a parent. However, in rare cases, a parent may carry a change in their eggs or sperm cells (gonadal mosaicism), which could mean there is a small chance of having another child with the condition. Genetic counselling is recommended.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Affected individuals represent simplex cases that result from de novo heterozygous pathogenic variants in DYRK1A (OMIM 614104), or chromosomal structural rearrangements involving the DYRK1A locus."
+        },
+        {
+          "src": "S3",
+          "quote": "Genetic counselling would also be recommended in view of the potential for a balanced translocation in a parent with a child carrying microdeletions encompassing DYRK1A. A recurrence due to possible gonadal mosaicism has yet to be observed."
+        }
+      ],
+      "q": "Is this inherited?"
+    },
+    {
+      "text": "Genetic counselling is recommended because a parent may have a chromosomal rearrangement that includes the DYRK1A gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Genetic counselling would also be recommended in view of the potential for a balanced translocation in a parent with a child carrying microdeletions encompassing DYRK1A."
+        }
+      ],
+      "q": "What is the chance of having another child with this condition?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with this condition may have behavioural issues, such as anxiety or autistic traits.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Atypical behavior: Frequent (79-30%). Autistic behavior: Frequent (79-30%). Abnormal repetitive mannerisms: Frequent (79-30%). Anxiety: Frequent (79-30%)."
+        }
+      ],
+      "title": "Mental health and behaviour"
+    },
+    {
+      "text": "Physical therapy is recommended to increase mobility and manage the risk of scoliosis and other musculoskeletal symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Current early intervention treatments recommended for individuals diagnosed with DYRK1A haploinsufficiency include physical therapy to increase mobility and modulate risk for scoliosis and other musculoskeletal symptoms."
+        }
+      ],
+      "title": "Movement and physical activity"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific change in the DYRK1A gene has been found?",
+        "What tests do we need to check the heart, eyes, and kidneys?",
+        "What kind of therapy should we start, and how often?"
+      ]
+    },
+    {
+      "when": "Ongoing care",
+      "qs": [
+        "How often should we have check-ups with the paediatrician?",
+        "What signs should we watch for that mean we need to see a doctor sooner?",
+        "How can we support our child's learning and development at school?"
+      ]
+    },
+    {
+      "when": "Family planning",
+      "qs": [
+        "What is the chance of having another child with this condition?",
+        "Do we need to have genetic testing?",
+        "Can we speak to a genetic counsellor?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood how the change in the DYRK1A gene leads to the bone and joint problems of the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, little research has been conducted thus far on the implications of DYRK1A reduction on human skeletal health, specifically in individuals with DYRK1A syndrome."
+        }
+      ]
+    },
+    {
+      "text": "The bone problems seen in mice with a reduced copy of the gene may also happen in people with this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The skeletal abnormalities found in Dyrk1a haploinsufficient mice may portend similar skeletal deficiencies in humans with DYRK1A haploinsufficiency."
+        }
+      ]
+    }
+  ]
+}

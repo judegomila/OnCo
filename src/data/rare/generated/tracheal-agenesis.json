@@ -1,0 +1,421 @@
+{
+  "orpha": "3346",
+  "slug": "tracheal-agenesis",
+  "name": "Tracheal agenesis",
+  "synonyms": [
+    "Tracheal atresia"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3346",
+      "url": "https://www.orpha.net/en/disease/detail/3346",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Hiyama 1994: Surgical management of tracheal agenesis",
+      "url": "https://doi.org/10.1016/s0022-5223(94)70180-6",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Vaikunth 2009: Congenital high airway obstruction syndrome due to complete tracheal agenesis: an accident of nature with clues for tracheal development and lessons in management",
+      "url": "https://doi.org/10.1159/000242454",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Smith 2017: Clinical presentation and airway management of tracheal atresia: A systematic review",
+      "url": "https://doi.org/10.1016/j.ijporl.2017.07.028",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "De 2000: Management of tracheal agenesis",
+      "url": "https://doi.org/10.1046/j.1460-9592.2000.00549.x",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Wu 2024: Rare type of tracheal agenesis: Unexpected presentation and immediate consideration of emergent esophageal intubation in neonatal resuscitation program. Case reports and review of the literature",
+      "url": "https://doi.org/10.1002/ppul.26990",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Georgescu 2021: Prenatal Diagnosis and Outcome of Tracheal Agenesis as Part of Congenital High Airway Obstruction Syndrome. Case Presentation and Literature Review",
+      "url": "https://doi.org/10.3390/medicina57111253",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Cristallo 2018: Tracheal agenesis: optimization of computed tomography diagnosis by airway ventilation",
+      "url": "https://doi.org/10.1007/s00247-017-4024-5",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Tracheal agenesis is a rare birth defect where the windpipe is missing or blocked. It causes breathing problems at birth and is often fatal.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Tracheal agenesis is a rare congenital malformation that usually is fatal."
+      },
+      {
+        "src": "S4",
+        "quote": "Tracheal atresia (TA) is a rare congenital condition that typically requires an unexpected and emergent resuscitation in the delivery room."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Tracheal agenesis is a rare congenital condition where the trachea (windpipe) is absent or blocked. It is usually fatal, with only a few long-term survivors reported in the literature.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Tracheal agenesis is a rare congenital malformation that usually is fatal."
+        },
+        {
+          "src": "S4",
+          "quote": "The mortality rate associated is very high, with only a few long-term survival cases reported."
+        }
+      ]
+    },
+    {
+      "text": "The condition typically presents at birth with respiratory distress, an absent cry, and difficulty with intubation. It is often associated with other congenital malformations.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Tracheal atresia (TA) is a rare congenital condition that typically requires an unexpected and emergent resuscitation in the delivery room."
+        },
+        {
+          "src": "S4",
+          "quote": "associated malformations were described in 94.2% of patients."
+        },
+        {
+          "src": "S11",
+          "quote": "We identified three cases of tracheal agenesis presented with severe cyanosis without spontaneous crying upon birth. Experienced pediatricians attempted to intubate the babies but were unsuccessful."
+        }
+      ]
+    },
+    {
+      "text": "Prenatal diagnosis is possible but not always accurate. Ultrasound may show polyhydramnios or signs of Congenital High Airway Obstruction Syndrome (CHAOS).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Prenatal ultrasound was abnormal in 56.3% of cases, with polyhydramnios being the most common finding."
+        },
+        {
+          "src": "S12",
+          "quote": "Chaos syndrome can be diagnosed on scan as early as 15 weeks as our case report showed."
+        }
+      ]
+    },
+    {
+      "text": "Management is complex and often requires emergency resuscitation. If a tracheoesophageal fistula is present, intubating the esophagus can provide temporary breathing support.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Tracheal atresia (TA) is a rare congenital condition that typically requires an unexpected and emergent resuscitation in the delivery room."
+        },
+        {
+          "src": "S11",
+          "quote": "Esophageal intubation may be a life-sustaining ventilation support for patients with tracheal agenesis and TEF at initial resuscitation."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000 births in Europe"
+    },
+    {
+      "text": "Associated malformations",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "associated malformations were described in 94.2% of patients."
+        }
+      ],
+      "value": "94.2% have other defects"
+    },
+    {
+      "text": "Gender difference",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There was a male preponderance (65%)"
+        }
+      ],
+      "value": "65% are male"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A newborn with severe breathing difficulty, no cry, and who cannot be intubated needs immediate emergency care.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Clinicians should suspect tracheal agenesis when a newborn presents with severe cyanosis and voiceless crying upon birth, and esophageal intubation should be immediately attempted."
+        }
+      ],
+      "sign": "Newborn with severe blue skin, no cry, and failed intubation"
+    }
+  ],
+  "how": [
+    {
+      "text": "During early pregnancy, the tube that becomes the windpipe fails to elongate properly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Complete tracheal agenesis, as seen in this case, is consistent with the failure of normal tracheal elongation as suggested by newer theories of foregut development."
+        }
+      ]
+    },
+    {
+      "text": "Because the airway is blocked, fluid from the lungs is retained, causing the lungs to swell.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "in patients with laryngeal or tracheal atresia, there is persistent retention of the liquid inside the lungs, accounting for the hyperechogenic ultrasound aspect and the gross hypervoluminous aspect of the lungs."
+        }
+      ]
+    },
+    {
+      "text": "The increased pressure in the chest can cause fluid to build up in the baby's body (hydrops).",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "the intrathoracic pressure is increased, leading to cardiac failure, anaemia, ascites and hydrops."
+        }
+      ]
+    },
+    {
+      "text": "At birth, the baby has respiratory distress and is difficult to intubate.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In both cases, the diagnosis was suspected at birth, because the patients had respiratory distress without an audible cry and were difficult to intubate."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The baby has severe breathing problems and is difficult to intubate.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the diagnosis was suspected at birth, because the patients had respiratory distress without an audible cry and were difficult to intubate."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "At birth"
+    },
+    {
+      "text": "If the baby survives, they may require surgeries to maintain the airway.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At 9 months of age, a tracheotomy was performed, a long T tube was inserted to maintain the airway patency beyond the proximal tracheoesophageal fistula, and the patient was discharged."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "The lungs may be underdeveloped.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Aplasia/Hypoplasia of the lungs: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "The heart is often small, compressed, and shifted.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "the heart is usually tiny, compressed and shifted."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The food pipe is sometimes involved with a fistula (abnormal connection) to the airway.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Complete tracheal agenesis is a very rare congenital anomaly that is only compatible with life in some cases with associated tracheo-oesophageal or broncho-oesophageal fistula."
+        }
+      ],
+      "part": "Esophagus",
+      "name": "Esophagus"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A scan during pregnancy may show too much fluid around the baby, or other signs of the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Prenatal ultrasound was abnormal in 56.3% of cases, with polyhydramnios being the most common finding."
+        }
+      ]
+    },
+    {
+      "text": "At birth, doctors may suspect the condition if the baby had too much fluid around it in the womb, did not cry, had trouble breathing, or was hard to put a breathing tube into.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It should be suspected in any neonate with a history of hydramnios, absent crying, respiratory distress and difficulty in intubation."
+        }
+      ]
+    },
+    {
+      "text": "CT scan is the best way to see the anatomy of the airway.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Computed tomography (CT) is the modality of choice to evaluate anomalous tracheal anatomy."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be part of Congenital High Airway Obstruction Syndrome (CHAOS), which has other causes such as laryngeal atresia.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Laryngeal atresia is the most frequent cause but there are other etiologies such as tracheal atresia, laryngeal or tracheal webs, laryngeal cyst, subglottic stenosis or atresia, laryngeal or tracheal agenesis."
+        }
+      ],
+      "name": "Laryngeal atresia"
+    },
+    {
+      "text": "The presence of a tracheoesophageal fistula is a key clue, as intubating the esophagus can improve oxygen levels.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Endotracheal tubes were subsequently either accidentally or purposely placed into the esophagus, and oxygen saturation levels improved. This suggested tracheal agenesis with TEF."
+        }
+      ],
+      "name": "Other neonatal respiratory distress"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Esophageal intubation is used to provide breathing support if a fistula connects the esophagus to the airway.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Esophageal intubation may be a life-sustaining ventilation support for patients with tracheal agenesis and TEF at initial resuscitation."
+        }
+      ],
+      "name": "Esophageal intubation",
+      "use": "Emergency breathing support",
+      "watch": "Only works if a fistula is present",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern is unknown. Most cases are sporadic, but it can be part of genetic syndromes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S12",
+          "quote": "This condition is usually sporadic and in more than 90% of the cases, multiple congenital malformations are present."
+        },
+        {
+          "src": "S12",
+          "quote": "Tracheal agenesis might be isolated or a part of polymalformative syndromes, such as VACTERL (vertebral anomalies, anal atresia, cardiovascular anomalies, tracheoesophageal fistula, renal anomalies, and limb defects), TARCD syndrome (tracheal agenesis, radial and cardiovascular malformations, duodenal atresia), or Fraser syndrome, which is triggered by alterations in FRAS1 and FRAS2 genes."
+        }
+      ],
+      "q": "Is this inherited?"
+    },
+    {
+      "text": "If it is part of a syndrome like Fraser syndrome, it is triggered by alterations in FRAS1 and FRAS2 genes.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Tracheal agenesis might be isolated or a part of polymalformative syndromes, such as VACTERL (vertebral anomalies, anal atresia, cardiovascular anomalies, tracheoesophageal fistula, renal anomalies, and limb defects), TARCD syndrome (tracheal agenesis, radial and cardiovascular malformations, duodenal atresia), or Fraser syndrome, which is triggered by alterations in FRAS1 and FRAS2 genes."
+        }
+      ],
+      "q": "What genetic tests should we do?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Survivors may have long-term issues with feeding and speech, but some develop normally.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Neurological development appears to be normal in fetuses without additional anomalies, but issues such as phonation or feeding can persist for the rest of their life."
+        }
+      ],
+      "title": "Long-term development"
+    },
+    {
+      "text": "Babies who survive require management to improve quality of life and allow swallowing and speech.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Subsequent management focuses on improving the quality of life and allowing swallowing and speech."
+        }
+      ],
+      "title": "Medical care"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of tracheal agenesis does my baby have?",
+        "Are there any other organs affected?",
+        "What are the chances of survival?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What surgeries will be needed?",
+        "What are the risks of the surgery?",
+        "How will my baby breathe after the surgery?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "Will my child be able to eat normally?",
+        "Will my child be able to speak?",
+        "What follow-up care is needed?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The genetic basis of tracheal agenesis is not fully understood, as no causal gene has been found so far.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "despite the progress made in genetic field, no casual gene has been found in tracheal agenesis patients so far."
+        }
+      ]
+    }
+  ]
+}

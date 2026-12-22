@@ -1,0 +1,636 @@
+{
+  "orpha": "79098",
+  "slug": "sympathetic-ophthalmia",
+  "name": "Sympathetic ophthalmia",
+  "synonyms": [
+    "Sympathetic uveitis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:79098",
+      "url": "https://www.orpha.net/en/disease/detail/79098",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Mahajan 2009: Management of sympathetic ophthalmia with the fluocinolone acetonide implant",
+      "url": "https://doi.org/10.1016/j.ophtha.2008.10.024",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Patterson 2024: The Risk of Sympathetic Ophthalmia Associated with Open-Globe Injury Management Strategies: A Meta-analysis",
+      "url": "https://doi.org/10.1016/j.ophtha.2023.12.006",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Fromal 2021: Recent advances in diagnosis and management of sympathetic ophthalmia",
+      "url": "https://doi.org/10.1097/icu.0000000000000803",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Ramamurthi 2011: Management and clinical outcome of penetrating keratoplasty for long-term corneal changes in sympathetic ophthalmia",
+      "url": "https://doi.org/10.1155/2011/439025",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Parchand 2022: Sympathetic ophthalmia: A comprehensive update",
+      "url": "https://doi.org/10.4103/ijo.ijo_2363_21",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "He 2022: The Incidence of Sympathetic Ophthalmia After Trauma: A Meta-analysis",
+      "url": "https://doi.org/10.1016/j.ajo.2021.06.036",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Jordan 2022: The Ruptured Globe, Sympathetic Ophthalmia, and the 14-Day Rule",
+      "url": "https://doi.org/10.1097/iop.0000000000002068",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Paulbuddhe 2021: Sympathetic Ophthalmia: Where Do We Currently Stand on Treatment Strategies?",
+      "url": "https://doi.org/10.2147/opth.s289688",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Patterson 2025: Sympathetic ophthalmia: epidemiology and cohort-based assessment of clinical outcomes",
+      "url": "https://doi.org/10.1136/bjo-2024-325267",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Alshabib 2026: Sympathetic ophthalmia complicating proliferative diabetic retinopathy: diagnostic and therapeutic challenges during pregnancy",
+      "url": "https://doi.org/10.1186/s12886-026-05199-5",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "FDA label: Prednisone",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0016c77a-64fa-45a1-8721-4fd3a826a885",
+      "kind": "label"
+    },
+    "S23": {
+      "label": "FDA label: Medrol",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=001d2245-2076-405b-90ab-780d6d38552f",
+      "kind": "label"
+    },
+    "S24": {
+      "label": "FDA label: Hydrocortisone",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=006f20d3-e724-4c55-be41-a5b23d6b638d",
+      "kind": "label"
+    },
+    "S25": {
+      "label": "FDA label: ZEMA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00f36d47-e971-4f05-be7b-8e354339ca62",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Sympathetic ophthalmia is a rare inflammation of both eyes that can follow a penetrating injury or surgery to one eye. It is not inherited and can affect people of any age.",
+    "evidence": [
+      {
+        "src": "S8",
+        "quote": "Sympathetic ophthalmia is a rare, bilateral, granulomatous, panuveitis following penetrating trauma or surgery to one eye."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: All ages. Inheritance: Not applicable."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Sympathetic ophthalmia is a rare, bilateral, granulomatous inflammation that occurs after a penetrating injury or surgery to one eye. The injured eye is called the inciting eye, and the fellow eye that develops inflammation is the sympathizing eye. The exact cause is unknown.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Sympathetic ophthalmia (SO) is described as a bilateral, diffuse, granulomatous, panuveitis following an accidental or surgical penetrating injury to an eye (inciting eye). Penetrating or surgical injury to the inciting eye can lead to an inflammatory response, not only in the traumatized eye but also in the fellow eye (sympathizing eye)."
+        },
+        {
+          "src": "S12",
+          "quote": "The exact cause of SO is unknown. The predominant predisposing factors such as accidental penetrating trauma and penetrating surgical trauma contribute to 60–70% and 30% of the cases, respectively."
+        }
+      ]
+    },
+    {
+      "text": "The condition is very rare. A meta-analysis of 7,500 patients found an overall rate of 0.12% after open globe injury. Another meta-analysis of 24 studies estimated the incidence proportion at 0.19% and the incidence rate at 33 per 100,000 person-years. A study of 159 patients found the median time from the inciting event to the onset of sympathetic ophthalmia was 151 days, with a range of 6 to 9,100 days.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The included studies contained 7500 patients and 7635 OGIs. In total, 7620 OGIs met the criteria for inclusion in this analysis; SO developed in 21 patients with OGI. When all included studies were pooled, the estimated SO rate was 0.12% (95% confidence interval [CI], 0.00%-0.25%) after OGI."
+        },
+        {
+          "src": "S10",
+          "quote": "A total of 24 studies were utilized in the meta-analyses. After OGI, the estimated overall incidence proportion of SO was 0.19% (95% CI 0.14%-0.24%) and the incidence rate of SO was 33 per 100,000 person-years, (95% CI 19.61-56.64) with I 2 of 13% and 72%, respectively."
+        },
+        {
+          "src": "S17",
+          "quote": "There were 159 patients with SO identified. The length of time from sensitising event to SO occurrence was a median of 151 days (range: 6-9100 days)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is primarily clinical. Multimodal imaging, including optical coherence tomography (OCT), fluorescein angiography, and indocyanine green angiography, is used to support the diagnosis. OCT changes may precede clinical symptoms, allowing for early detection.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The diagnosis is clinical. Ancillary investigations include fundus fluorescein angiography, indocyanine green angiography, optical coherence tomography (OCT), ultrasound B scan, and autofluorescence imaging."
+        },
+        {
+          "src": "S6",
+          "quote": "OCT is a useful tool in early diagnosis and management of sympathetic ophthalmia, as OCT changes may precede clinical symptoms and signs, allowing for early disease detection and better visual outcomes."
+        }
+      ]
+    },
+    {
+      "text": "Treatment involves high-dose systemic corticosteroids to control the initial inflammation, often combined with immunosuppressive agents to reduce the need for long-term steroids. Early treatment is crucial for achieving good visual outcomes.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The initial management of sympathetic ophthalmia involves the administration of high-dose systemic corticosteroid therapy based on the clinical presentation, the severity of the disease, and the presenting visual acuity."
+        },
+        {
+          "src": "S12",
+          "quote": "All the past and recent literature on SO reinforce the importance of prompt diagnosis and treatment in achieving better visual outcomes in these patients. Immunomodulatory therapy has revolutionized the treatment of SO patients by helping them achieve remission without or on low-dose steroids."
+        }
+      ]
+    },
+    {
+      "text": "A meta-analysis found no evidence that removing the eye or its contents reduces the risk of sympathetic ophthalmia. Current practice favours attempting to repair the injured eye whenever possible, because the risk of sympathetic ophthalmia is very low.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Based on the available data, no evidence exists that primary enucleation or primary evisceration reduce the risk of secondary SO."
+        },
+        {
+          "src": "S11",
+          "quote": "Because of the exceedingly low risk of SO, even with the severity of open globe trauma during military conflicts being more devastating as a result of the blast and explosive injuries, today every attempt is made to primarily close the eye rather than primarily enucleate it, providing there is enough viable tissue to repair."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Very rare",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Annual incidence, United Kingdom: &lt;1 / 1 000 000. Point prevalence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Can occur at any age, with peaks in childhood/young adulthood and the sixth decade.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S8",
+          "quote": "Sympathetic ophthalmia has a bimodal peak in age distribution. The first peak occurs in childhood and young adults, a possible reflection of higher incidence of ocular injuries and the second in the sixth decade largely due to a greater number of intraocular surgeries in elderly patients."
+        }
+      ],
+      "value": "All ages"
+    },
+    {
+      "text": "Not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Not inherited"
+    },
+    {
+      "text": "Reduced visual acuity is a very frequent sign, occurring in 80-99% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Reduced visual acuity: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A penetrating injury or surgery breaks the outer layer of one eye, exposing internal proteins (antigens) to the body's immune system.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "It is thought that the penetrating trauma or surgery activates the afferent phase of an autoimmune reaction. This may be due to the exposure of sequestered ocular antigens to the immune system after trauma or an alteration of the immune tolerance to ocular antigens."
+        }
+      ]
+    },
+    {
+      "text": "The immune system becomes sensitised to these eye proteins and mounts an attack against them.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The antigen peptide is recognized by the T cell receptor (TCR) and this leads to the activation of CD4+ cells (mainly Th1 cells). Clonal expansion of Th1 cell happens and these cells migrate."
+        }
+      ]
+    },
+    {
+      "text": "This immune attack causes inflammation in both the injured eye and the fellow, uninjured eye.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Penetrating or surgical injury to the inciting eye can lead to an inflammatory response, not only in the traumatized eye but also in the fellow eye (sympathizing eye)."
+        }
+      ]
+    },
+    {
+      "text": "The inflammation leads to symptoms such as vision loss, pain, redness, and sensitivity to light.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Patients may present with symptoms like diminution of vision, ranging from mild visual disturbance to significant visual loss, pain, redness, photophobia, photopsia, and floaters."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Can occur at any age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    },
+    {
+      "text": "There is a peak in childhood and young adults, possibly due to a higher rate of eye injuries in this group.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The first peak occurs in childhood and young adults, a possible reflection of higher incidence of ocular injuries"
+        }
+      ],
+      "age": "Childhood and young adults",
+      "title": "Childhood and young adults"
+    },
+    {
+      "text": "There is a second peak in the sixth decade of life, largely due to a greater number of intraocular surgeries in older patients.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "the second in the sixth decade largely due to a greater number of intraocular surgeries in elderly patients."
+        }
+      ],
+      "age": "Sixth decade",
+      "title": "Sixth decade"
+    }
+  ],
+  "body": [
+    {
+      "text": "Signs include pain, floaters, reduced vision, cataract, glaucoma, and retinal detachment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Macular edema: Occasional (29-5%). Vitreous floaters: Occasional (29-5%). Ocular pain: Occasional (29-5%). Dalen Fuchs nodules: Occasional (29-5%). Reduced visual acuity: Very frequent (99-80%). Glaucoma: Frequent (79-30%). Cataract: Frequent (79-30%). Retinal detachment: Frequent (79-30%). Vitritis: Frequent (79-30%). Corneal keratic precipitates: Frequent (79-30%). Anterior chamber cells: Frequent (79-30%). Scleral thickening: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Hearing impairment and tinnitus (ringing in the ears) can occur occasionally.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Tinnitus: Occasional (29-5%). Hearing impairment: Occasional (29-5%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "Vitiligo (loss of skin colour), alopecia (hair loss), and poliosis (white patch of hair) can occur occasionally.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Vitiligo: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Alopecia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Poliosis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Skin and hair",
+      "name": "Skin and hair"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on clinical findings and a history of unilateral trauma or surgery. Key criteria are bilateral uveitis with a history of unilateral ocular trauma or surgery, and anterior chamber and vitreous inflammation or panuveitis with choroidal involvement.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Key criteria to consider the diagnosis of SO in the case of bilateral uveitis include Antecedent history of unilateral ocular trauma or surgery, and An intraocular inflammation (anterior chamber and vitreous) or a panuveitis with choroidal involvement."
+        }
+      ]
+    },
+    {
+      "text": "Multimodal imaging is used to support the diagnosis and monitor the disease. This includes optical coherence tomography (OCT), fluorescein angiography, indocyanine green angiography, and ultrasound B-scan.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The ancillary investigations work as an adjunct to support the diagnosis, to determine the severity of the disease, to assess the response to treatment during follow-up, and to detect possible secondary complications like CNV."
+        },
+        {
+          "src": "S12",
+          "quote": "Ancillary investigations include fundus fluorescein angiography, indocyanine green angiography, optical coherence tomography (OCT), ultrasound B scan, and autofluorescence imaging."
+        }
+      ]
+    },
+    {
+      "text": "In the early stages, the disease may only cause inflammation in the back of the eye. Finding it early is important because the outlook for sight is usually better at this stage.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Early stages of SO may present only with posterior segment inflammation. Early detection at this stage is important as it carries a relatively good visual prognosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition looks very much like sympathetic ophthalmia. Skin changes, central nervous system findings, and hearing problems are more common in Vogt-Koyanagi-Harada syndrome.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The presentation of Vogt–Koyanagi–Harada (VKH) syndrome, with granulomatous panuveitis and multiple pockets of subretinal fluid, is strikingly similar to that of SO. It is generally believed that integumentary signs such as poliosis, vitiligo, alopecia, and associated features of hearing disturbances, meningismus, and CSF pleocytosis are more frequently noted in cases of VKH as compared to SO."
+        }
+      ],
+      "name": "Vogt-Koyanagi-Harada (VKH) syndrome"
+    },
+    {
+      "text": "Conditions such as sarcoidosis, tuberculosis, and infectious uveitis need to be ruled out. They are usually differentiated by history and associated clinical findings.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Sympathetic ophthalmia must be differentiated from several infectious and non-infectious uveitides, including syphilis, tuberculosis, sarcoidosis, multifocal choroiditis, and panuveitis. Other bacterial and fungal infections can also produce granulomatous anterior and/or posterior uveitis. They are usually differentiated from each other by history and associated clinical findings."
+        }
+      ],
+      "name": "Other causes of granulomatous uveitis"
+    },
+    {
+      "text": "This is an immune response to lens proteins after a rupture of the lens capsule. It can simulate sympathetic ophthalmia. Evidence of a ruptured lens capsule helps to distinguish it.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Phacoanaphylactic Uveitis It is the immunological response to lens proteins due to a rupture (surgical or traumatic) of the lens capsule as severe granulomatous uveitis. It can simulate the clinical picture of sympathetic ophthalmia, and these two entities may even coexist in the same eye. Although phacoanaphylactic endophthalmitis is mostly unilateral, there have also been rare reports of bilateral cases. In contrast to SO, in bilateral phacoanaphylaxis, the timing of inflammation in each eye is different and choroidal thickening is minimal even in very severe forms of phacoanaphylactic endophthalmitis. Evidence of rupture of lens capsule helps in clinching the diagnosis and should be carefully looked for."
+        }
+      ],
+      "name": "Phacoanaphylactic uveitis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Prednisone is a corticosteroid used to reduce inflammation. It is indicated for sympathetic ophthalmia. It can cause a wide range of side effects, including high blood pressure, high blood sugar, and osteoporosis.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Ophthalmic Diseases Severe acute and chronic allergic and inflammatory processes involving the eye and its adnexa such as: allergic corneal marginal ulcers, herpes zoster ophthalmicus, anterior segment inflammation, diffuse posterior uveitis and choroiditis, sympathetic ophthalmia, allergic conjunctivitis, keratitis, chorioretinitis, optic neuritis, iritis and iridocyclitis."
+        },
+        {
+          "src": "S22",
+          "quote": "The following adverse reactions have been reported with prednisone or other corticosteroids: anaphylactoid or hypersensitivity reactions, anaphylaxis, angioedema. bradycardia, cardiac arrest, cardiac arrhythmias, cardiac enlargement, circulatory collapse, congestive heart failure, ECG changes caused by potassium deficiency, edema, fat embolism, hypertension or aggravation of hypertension, hypertrophic cardiomyopathy in premature infants, myocardial rupture following recent myocardial infarction (See WARNINGS: Cardio-Renal ), necrotizing angiitis, pulmonary edema, syncope, tachycardia, thromboembolism, thrombophlebitis, vasculitis. acne, acneiform eruptions, allergic dermatitis, alopecia, angioedema, angioneurotic edema, atrophy and thinning of skin, dry scaly skin, ecchymoses and petechiae (bruising), erythema, facial edema, hirsutism, impaired wound healing, increased sweating, Karposi’s sarcoma (See PRECAUTIONS: General Precautions ), lupus erythematosus-like lesions, perineal irritation, purpura, rash, striae, subcutaneous fat atrophy, suppression of reactions to skin tests, striae, telangiectasis, thin fragile skin, thinning scalp hair, urticaria. Adrenal insufficiency-greatest potential caused by high potency glucocorticoids with long duration of action (associated symptoms include: arthralgias, buffalo hump, dizziness, life-threatening hypotension, nausea, severe tiredness or weakness), amenorrhea, postmenopausal bleeding or other menstrual irregularities, decreased carbohydrate and glucose tolerance, development of cushingoid state, diabetes mellitus (new onset or manifestations of latent), glycosuria, hyperglycemia, hypertrichosis, hyperthyroidism (See WARNINGS: Endocrine ), hypothyroidism, increased requirements for insulin or oral hypoglycemic agents in diabetics, lipids abnormal, moon face, negative nitrogen balance caused by protein catabolism, secondary adrenocortical and pituitary unresponsiveness (particularly in times of stress, as in trauma, surgery or illness) (See WARNINGS: Endocrine ), suppression of growth in pediatric patients. congestive heart failure in susceptible patients, fluid retention, hypokalemia, hypokalemic alkalosis, metabolic alkalosis, hypotension or shock-like reaction, potassium loss, sodium retention with resulting edema. abdominal distention, abdominal pain, anorexia which may result in weight loss, constipation, diarrhea, elevation in serum liver enzyme levels (usually reversible upon discontinuation), gastric irritation, hepatomegaly, increased appetite and weight gain, nausea, oropharyngeal candidiasis, pancreatitis, peptic ulcer with possible perforation and hemorrhage, perforation of the small and large intestine (particularly in patients with inflammatory bowel disease), ulcerative esophagitis, vomiting. anemia, neutropenia (including febrile neutropenia). negative nitrogen balance due to protein catabolism. arthralgias, aseptic necrosis of femoral and humeral heads, increase risk of fracture, loss of muscle mass, muscle weakness, myalgias, osteopenia, osteoporosis (See PRECAUTIONS: Musculoskeletal ), pathologic fracture of long bones, steroid myopathy, tendon rupture (particularly of the Achilles tendon), vertebral compression fractures. amnesia, anxiety, benign intracranial hypertension, convulsions, delirium, dementia (characterized by deficits in memory retention, attention, concentration, mental speed and efficiency, and o"
+        }
+      ],
+      "name": "Prednisone",
+      "use": "To reduce inflammation in sympathetic ophthalmia.",
+      "watch": "Can cause high blood pressure, high blood sugar, and osteoporosis.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Methylprednisolone (Medrol) is a corticosteroid used to reduce inflammation. It is indicated for sympathetic ophthalmia. Side effects are similar to other corticosteroids.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "Ophthalmic Diseases Severe acute and chronic allergic and inflammatory processes involving the eye and its adnexa such as: Allergic corneal marginal ulcers Herpes zoster ophthalmicus Anterior segment inflammation Diffuse posterior uveitis and choroiditis Sympathetic ophthalmia Keratitis Optic neuritis Allergic conjunctivitis Chorioretinitis Iritis and iridocyclitis"
+        },
+        {
+          "src": "S23",
+          "quote": "ADVERSE REACTIONS Fluid and Electrolyte Disturbances Sodium retention Congestive heart failure in susceptible patients Hypertension Fluid retention Potassium loss Hypokalemic alkalosis Musculoskeletal Muscle weakness Loss of muscle mass Steroid myopathy Osteoporosis Tendon rupture, particularly of the Achilles tendon Vertebral compression fractures Aseptic necrosis of femoral and humeral heads Pathologic fracture of long bones Gastrointestinal Peptic ulcer with possible perforation and hemorrhage Pancreatitis Abdominal distention Ulcerative esophagitis Increases in alanine transaminase (ALT, SGPT), aspartate transaminase (AST, SGOT), and alkaline phosphatase have been observed following corticosteroid treatment. These changes are usually small, not associated with any clinical syndrome and are reversible upon discontinuation. Dermatologic Impaired wound healing Petechiae and ecchymoses May suppress reactions to skin tests Thin fragile skin Facial erythema Increased sweating Neurological Increased intracranial pressure with papilledema (pseudo-tumor cerebri) usually after treatment Convulsions Vertigo Headache Endocrine Development of Cushingoid state Suppression of growth in children Secondary adrenocortical and pituitary unresponsiveness, particularly in times of stress, as in trauma, surgery or illness Menstrual irregularities Decreased carbohydrate tolerance Manifestations of latent diabetes mellitus Increased requirements of insulin or oral hypoglycemic agents in diabetics Ophthalmic Posterior subcapsular cataracts Increased intraocular pressure Glaucoma Exophthalmos Metabolic Negative nitrogen balance due to protein catabolism The following additional reactions have been reported following oral as well as parenteral therapy: Urticaria and other allergic, anaphylactic or hypersensitivity reactions."
+        }
+      ],
+      "name": "Methylprednisolone (Medrol)",
+      "use": "To reduce inflammation in sympathetic ophthalmia.",
+      "watch": "Can cause high blood pressure, high blood sugar, and osteoporosis.",
+      "standing": "Approved"
+    },
+    {
+      "text": "The FDA label for hydrocortisone lists sympathetic ophthalmia under ophthalmic diseases.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Ophthalmic Diseases Severe acute and chronic allergic and inflammatory processes involving the eye and its adnexa, such as: Allergic conjunctivitis Keratitis Allergic corneal marginal ulcers Herpes zoster ophthalmicus Iritis and iridocyclitis Chorioretinitis Anterior segment inflammation Diffuse posterior uveitis and choroiditis Optic neuritis Sympathetic ophthalmia"
+        }
+      ],
+      "name": "Hydrocortisone",
+      "use": "Its FDA label lists sympathetic ophthalmia under ophthalmic diseases.",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Dexamethasone (ZEMA) is a corticosteroid used to reduce inflammation. It is indicated for sympathetic ophthalmia. Side effects are similar to other corticosteroids.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Ophthalmic diseases Sympathetic ophthalmia, temporal arteritis, uveitis, and ocular inflammatory conditions unresponsive to topical corticosteroids."
+        },
+        {
+          "src": "S25",
+          "quote": "The following adverse reactions have been reported with dexamethasone or other corticosteroids: Allergic reactions: Anaphylactoid reaction, anaphylaxis, angioedema. Cardiovascular: Bradycardia, cardiac arrest, cardiac arrhythmias, cardiac enlargement, circulatory collapse, congestive heart failure, fat embolism, hypertension, hypertrophic cardiomyopathy in premature infants, myocardial rupture following recent myocardial infarction (see WARNINGS, Cardio-renal ), edema, pulmonary edema, syncope, tachycardia, thromboembolism, thrombophlebitis, vasculitis. Dermatologic: Acne, allergic dermatitis, dry scaly skin, ecchymoses and petechiae, erythema, impaired wound healing, increased sweating, rash, striae, suppression of reactions to skin tests, thin fragile skin, thinning scalp hair, urticaria. Endocrine: Decreased carbohydrate and glucose tolerance, development of cushingoid state, hyperglycemia, glycosuria, hirsutism, hypertrichosis, increased requirements for insulin or oral hypoglycemic agents in diabetes, manifestations of latent diabetes mellitus, menstrual irregularities, secondary adrenocortical and pituitary unresponsiveness (particularly in times of stress, as in trauma, surgery, or illness), suppression of growth in pediatric patients. Fluid and electrolyte disturbances: Congestive heart failure in susceptible patients, fluid retention, hypokalemic alkalosis, potassium loss, sodium retention. Gastrointestinal: Abdominal distention, elevation in serum liver enzyme levels (usually reversible upon discontinuation), hepatomegaly, increased appetite, nausea, pancreatitis, peptic ulcer with possible perforation and hemorrhage, perforation of the small and large intestine (particularly in patients with inflammatory bowel disease), ulcerative esophagitis. Metabolic: Negative nitrogen balance due to protein catabolism. Musculoskeletal: Aseptic necrosis of femoral and humeral heads, loss of muscle mass, muscle weakness, osteoporosis, pathologic fracture of long bones, steroid myopathy, tendon rupture, vertebral compression fractures. Neurological/Psychiatric: Convulsions, depression, emotional instability, euphoria, headache, increased intracranial pressure with papilledema (pseudotumor cerebri) usually following discontinuation of treatment, insomnia, mood swings, neuritis, neuropathy, paresthesia, personality changes, psychic disorders, vertigo. Ophthalmic: Exophthalmos, glaucoma, increased intraocular pressure, posterior subcapsular cataracts. Other: Abnormal fat deposits, decreased resistance to infection, hiccups, increased or decreased motility and number of spermatozoa, malaise, moon face, weight gain."
+        }
+      ],
+      "name": "Dexamethasone (ZEMA)",
+      "use": "To reduce inflammation in sympathetic ophthalmia.",
+      "watch": "Can cause high blood pressure, high blood sugar, osteoporosis, and increased risk of infection.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Immunosuppressive agents are used to reduce the need for long-term corticosteroids. Commonly used agents include mycophenolate mofetil, azathioprine, cyclosporine, and cyclophosphamide. They require close monitoring due to potential side effects.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Immunosuppressive therapies are usually indicated in patients with sympathetic ophthalmia to decrease the need for prolonged systemic corticosteroid therapy. Typically, the combination of corticosteroid and immunosuppressive therapy is initiated at the onset so that adequate time is given for the action of the immunosuppressive agent to set in. In addition, in situations where there is intolerance to a particular agent, an alternate agent can be initiated. Various agents can be used in the management of sympathetic ophthalmia. Commonly used agents include mycophenolate mofetil, azathioprine, cyclosporine, and cyclophosphamide. The latter is used for refractory cases given its severe systemic toxicity."
+        },
+        {
+          "src": "S12",
+          "quote": "Owing to the significant toxicities of these agents, close monitoring is necessary preferably in consultation with a rheumatologist or internist."
+        }
+      ],
+      "name": "Immunosuppressive agents",
+      "use": "To reduce the need for long-term corticosteroids.",
+      "watch": "Require close monitoring due to potential side effects.",
+      "standing": "In use"
+    },
+    {
+      "text": "Biological agents, such as adalimumab and infliximab, are used for sympathetic ophthalmia. Adalimumab has been approved by the US Food and Drug Administration for non-infectious intermediate, posterior, and pan-uveitis. Infliximab carries a risk of serious infections and other side effects.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Of the available anti-TNF-α agents, the currently recognized ones for the treatment of SO are infliximab and adalimumab. Infliximab is a mouse-human chimeric monoclonal IgG1 antibody against TNF-α, whereas adalimumab is a fully humanized monoclonal IgG1 antibody against TNF-α. Both of them bind efficiently to the soluble and transmembrane forms of TNF-α. The usual administered dose of infliximab is 5–20 mg/kg/day and adalimumab is 40 mg once every 2 weeks. Adalimumab has been approved by the US Food and Drug Administration in 2016 for non-infectious intermediate, posterior, and pan-uveitis."
+        },
+        {
+          "src": "S12",
+          "quote": "However, as for infliximab, a nonsignificant trend towards a higher rate of serious side effects was noted, including infections, hypersensitivity reactions, autoimmune disease, and neoplasia. Also, patients need to be tested for tuberculosis exposure before starting infliximab therapy."
+        }
+      ],
+      "name": "Biological agents (adalimumab, infliximab)",
+      "use": "For sympathetic ophthalmia.",
+      "watch": "Infliximab carries a risk of serious infections and other side effects. Patients need to be tested for tuberculosis before starting infliximab.",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravitreal corticosteroid implants, such as the fluocinolone acetonide implant (Retisert) and dexamethasone implant (Ozurdex), can be used to control inflammation and reduce the need for systemic medications. A small study of 8 patients found that the fluocinolone implant provided inflammatory control and reduced dependence on systemic immunosuppression.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Objective We examined whether implantation of the fluocinolone acetonide (Retisert) implant achieved control of inflammation and a reduced need for oral corticosteroids or immunosuppressives in patients with sympathetic ophthalmia (SO). Design Retrospective, noncomparative case series. Participants Eight patients with active SO. Methods The results of fluocinolone acetonide implantation in 8 patients with active SO were studied with a follow-up period of 6 months to 2 years. Main outcome measures Presence or absence of intraocular inflammation, visual acuity, intraocular pressure, need for further surgery, and the need for additional use of oral or locally injected corticosteroids and/or immunosuppressives. Results All patients demonstrated a significant reduction in the systemic medication required to maintain control of inflammation. Two patients had recurrent inflammatory episodes requiring the resumption of an oral immunosuppressive. Vision improved or was stabilized in all 8 patients. Conclusions The fluocinolone acetonide implant provides inflammatory control and reduces the dependence on systemic immunosuppression in patients with SO."
+        },
+        {
+          "src": "S8",
+          "quote": "Intravitreal corticosteroid implant (Ozurdex ®, Allergan Inc) is a new alternative that provides a lower sustained corticosteroid dose intravitreally resulting in a substantial decrease in the risk of glaucoma and cataract."
+        }
+      ],
+      "name": "Intravitreal corticosteroid implants",
+      "use": "To control inflammation and reduce the need for systemic medications.",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A corneal transplant can be considered to help restore useful sight in a stable eye that has long-term corneal changes. In a small study of 3 patients, the procedure could restore vision. However, the patients needed treatment to suppress their immune system to stop the new cornea from being rejected.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Purpose. To report the visual outcome of penetrating keratoplasty performed on the sympathizing eye in three cases of sympathetic ophthalmitis. Methods. Interventional case series of three patients, diagnosed with sympathetic ophthalmitis, with corneal changes in the form of band keratopathy and decompensation underwent penetrating keratoplasty to the sympathizing eye. They had each sustained penetrating trauma as a child and had undergone previous cataract surgery and superficial keratectomy. Two patients had undergone lamellar keratoplasty prior to this procedure. One patient had undergone trabeculectomy for glaucoma, and she was on antiglaucoma medication. The preoperative visual acuity was 1/60 in the affected eye of each patient. Penetrating keratoplasty was performed in the sympathizing eye and the donor graft size was 7.50 mm, and the host graft size was 7.25 mm. Our patients were immunosuppressed prior to the procedure to help prevent graft rejection. Result. At one year follow-up, a BCVA of 6/36 or better was achieved in all three patients. Postoperative examination of the fundus showed peripheral chorioretinal atrophy with pigmentary changes at the macula, accounting for the limited vision. The grafts remain clear to date, and there has been no recurrence of uveitis or rejection. Conclusion. Penetrating keratoplasty can be considered as a surgical option to restore useful vision in a stable sympathizing eye in sympathetic ophthalmitis, and this depends on the extent of the pathology. However, these cases require treatment with immunosuppressives to prevent graft rejection and to prolong graft survival."
+        }
+      ],
+      "name": "Penetrating keratoplasty",
+      "use": "To restore useful vision in a stable sympathizing eye with long-term corneal changes.",
+      "watch": "Requires immunosuppressive treatment to prevent graft rejection.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Sympathetic ophthalmia is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "One report describes a woman who developed this condition. It was treated with high-dose steroid injections into a vein, followed by a gradual reduction of tablets. A biologic medicine called adalimumab was started early to lower the risk of high blood sugar from the steroids. Her course was complicated by a second pregnancy, which needed surgery after the baby was born.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Case presentation A 27-year-old woman with poorly controlled type 1 diabetes developed sympathetic ophthalmia in the fellow eye ten weeks after repair of a penetrating ocular injury. The sympathizing eye showed keratic precipitates, vitritis, papillitis, and exudative retinal detachment superimposed on proliferative diabetic retinopathy. High-dose intravenous methylprednisolone was initiated, followed by an oral taper and early introduction of adalimumab to reduce the risk of corticosteroid-induced hyperglycemia. After inflammatory control, panretinal photocoagulation was augmented. Visual acuity improved from 20/100 to 20/25 with marked resolution of subretinal fluid and partial regression of neovascularization. The clinical course was further complicated by a second pregnancy. The patient developed recurrent vitreous hemorrhage and progressive tractional changes that required postpartum pars plana vitrectomy; the eye remained quiet with a flat retina and visual acuity of 20/40 at last follow-up."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does removing the injured eye (enucleation or evisceration) prevent sympathetic ophthalmia?",
+      "a": {
+        "text": "Some sources suggest that enucleation of the injured eye can reduce the risk of sympathetic ophthalmia, particularly if done within 2 weeks of the injury.",
+        "evidence": [
+          {
+            "src": "S12",
+            "quote": "The classic dictum regarding the prevention of sympathetic ophthalmia is by enucleation of the injured eye within 2 weeks of its injury. Lubin et al showed that if enucleation took place within 2 weeks of SO onset then 74% of their patients had retained a visual acuity of 20/70 or better."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources found no evidence that these procedures reduce the risk. Current practice favours attempting to repair the injured eye whenever possible.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Based on the available data, no evidence exists that primary enucleation or primary evisceration reduce the risk of secondary SO."
+          },
+          {
+            "src": "S11",
+            "quote": "Because of the exceedingly low risk of SO, even with the severity of open globe trauma during military conflicts being more devastating as a result of the blast and explosive injuries, today every attempt is made to primarily close the eye rather than primarily enucleate it, providing there is enough viable tissue to repair."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my child's eye inflammation?",
+        "What tests are needed to confirm the diagnosis?",
+        "What are the risks of not treating this condition?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of the medications my child is taking?",
+        "How often will we need to have eye checks?",
+        "What should we do if the inflammation comes back?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "Will my child need treatment for the rest of their life?",
+        "How will this condition affect my child's vision in the long term?",
+        "Are there any activities my child should avoid?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of sympathetic ophthalmia is unknown.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The exact cause of SO is unknown."
+        }
+      ]
+    },
+    {
+      "text": "The exact incidence of sympathetic ophthalmia following evisceration cannot be estimated, as the condition is rare and evisceration is not a common procedure.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Moreover, the exact incidence of SO following evisceration cannot be estimated as SO is a rare disease and evisceration is also a procedure that is not performed very commonly."
+        }
+      ]
+    },
+    {
+      "text": "It is not known for certain how long it is safe to wait before removing an eye to prevent the disease.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The 14-day rule for eye removal after severe globe ruptures is not scientifically supported and does not always protect against SO, but the safe time period for prophylactic eye removal is not definitively known."
+        }
+      ]
+    }
+  ]
+}

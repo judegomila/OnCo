@@ -1,0 +1,341 @@
+{
+  "orpha": "401901",
+  "slug": "huntington-disease-like-syndrome-due-to-c9orf72-expansions",
+  "name": "Huntington disease-like syndrome due to C9ORF72 expansions",
+  "synonyms": [
+    "C9ORF72-related Huntington disease phenocopy",
+    "C9ORF72-related Huntington disease-like syndrome",
+    "Huntington disease phenocopy due to C9ORF72 expansions"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:401901",
+      "url": "https://www.orpha.net/en/disease/detail/401901",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Gijselinck 2018: The Genetics of C9orf72 Expansions",
+      "url": "https://doi.org/10.1101/cshperspect.a026757",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Wilke 2016: Atypical parkinsonism in C9orf72 expansions: a case report and systematic review of 45 cases from the literature",
+      "url": "https://doi.org/10.1007/s00415-016-8021-7",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Trageser 2019: Mechanisms of Immune Activation by <i>c9orf72-</i>Expansions in Amyotrophic Lateral Sclerosis and Frontotemporal Dementia",
+      "url": "https://doi.org/10.3389/fnins.2019.01298",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "This is an inherited condition caused by a repeat expansion in the C9ORF72 gene. It can cause movement problems, memory and thinking changes, and behaviour changes, starting in adulthood.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Huntington disease-like syndrome due to C9ORF72 expansions. ORPHA:401901. Also called: C9ORF72-related Huntington disease phenocopy; C9ORF72-related Huntington disease-like syndrome; Huntington disease phenocopy due to C9ORF72 expansions."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adult."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      },
+      {
+        "src": "S1",
+        "quote": "Signs and how often they occur: Inappropriate behavior: Frequent (79-30%). Ataxia: Frequent (79-30%). Rigidity: Frequent (79-30%). Chorea: Frequent (79-30%). Memory impairment: Frequent (79-30%). Cognitive impairment: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "This condition is caused by a repeat expansion in the C9ORF72 gene. It is inherited in an autosomal dominant pattern, meaning one copy of the expanded gene is enough to cause the condition. It is very rare, with fewer than 1 in 1,000,000 cases or families worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Huntington disease-like syndrome due to C9ORF72 expansions. ORPHA:401901. Also called: C9ORF72-related Huntington disease phenocopy; C9ORF72-related Huntington disease-like syndrome; Huntington disease phenocopy due to C9ORF72 expansions."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "The condition can present with a range of symptoms. Movement problems such as ataxia (unsteady movement), rigidity (stiffness), and chorea (involuntary movements) are frequent. Memory and thinking problems, as well as inappropriate behaviour, are also common. Less common features include depression, anxiety, and signs of Parkinson's disease.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Inappropriate behavior: Frequent (79-30%). Ataxia: Frequent (79-30%). Rigidity: Frequent (79-30%). Chorea: Frequent (79-30%). Memory impairment: Frequent (79-30%). Cognitive impairment: Frequent (79-30%). Psychosis: Occasional (29-5%). Depression: Occasional (29-5%). Anxiety: Occasional (29-5%). Parkinsonism: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "A build-up of repeated DNA letters in the C9orf72 gene is the most common inherited cause of motor neurone disease (MND) and related conditions in the MND/frontotemporal dementia (FTD) group. If a family has had MND or FTD, this can be a sign that a C9orf72 test is needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Repeat expansions in the promoter region of C9orf72 are the most common genetic cause of amyotrophic lateral sclerosis (ALS) and related disorders of the ALS/frontotemporal lobar degeneration (FTLD) spectrum."
+        },
+        {
+          "src": "S3",
+          "quote": "C9orf72 genotyping should be considered in those patients with atypical parkinsonism who present with a family history of ALS or FTD, upper or lower motor neuron signs and/or cognitive dysfunction with pronounced frontotemporal impairment."
+        }
+      ]
+    },
+    {
+      "text": "The exact mechanism by which the repeat expansion causes damage is not fully understood. It is thought to involve the production of toxic proteins and a loss of normal gene function. The size of the repeat expansion can vary, and larger expansions are generally associated with more severe disease and faster progression.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Different pathogenic mechanisms have been proposed, including loss of function, RNA toxicity, and dipeptide repeat (DPR) protein toxicity resulting from abnormal translation of the expanded repeat, but the major mechanism is yet unclear."
+        },
+        {
+          "src": "S4",
+          "quote": "Pathogenic effects are clearly evident for larger expansions, however, as a linear relationship has been found between the length of the expansion and the rate of disease progression."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "value": "Adulthood"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: C9ORF72."
+        }
+      ],
+      "value": "C9ORF72"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "Scientists have suggested several ways this gene change can harm the body. These include the gene not working properly, harmful RNA, and harmful proteins made from the repeated letters. The main way it causes harm is still not clear.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Different pathogenic mechanisms have been proposed, including loss of function, RNA toxicity, and dipeptide repeat (DPR) protein toxicity resulting from abnormal translation of the expanded repeat, but the major mechanism is yet unclear."
+        }
+      ]
+    },
+    {
+      "text": "Large repeat expansions can harm specific cells. This can disrupt how cells keep themselves balanced. Problems can include trouble moving materials between the cell nucleus and the rest of the cell, abnormal protein making, build-up of harmful small proteins, and more stress on the cell from chemicals.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Large repeat pathologic expansions lead to cell-specific deleterious effects on the homeostatic function, including impaired nucleocytoplasmic transport, aberrant RAN translation, production of toxic dipeptide aggregates, and increased oxidative stress."
+        }
+      ]
+    },
+    {
+      "text": "Signs and how often they occur: Inappropriate behaviour: frequent (79-30%). Unsteady walking: frequent (79-30%). Stiffness: frequent (79-30%). Involuntary jerky movements: frequent (79-30%). Memory problems: frequent (79-30%). Thinking problems: frequent (79-30%).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Inappropriate behavior: Frequent (79-30%). Ataxia: Frequent (79-30%). Rigidity: Frequent (79-30%). Chorea: Frequent (79-30%). Memory impairment: Frequent (79-30%). Cognitive impairment: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition starts in adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adult",
+      "title": "Adult"
+    },
+    {
+      "text": "The condition starts in adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adult",
+      "title": "Adult"
+    }
+  ],
+  "body": [
+    {
+      "text": "Can cause memory and thinking problems, psychosis, and mood problems like depression or anxiety.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Memory impairment: Frequent (79-30%). Cognitive impairment: Frequent (79-30%). Psychosis: Occasional (29-5%). Depression: Occasional (29-5%). Anxiety: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Can cause unsteady movement (ataxia), stiffness (rigidity), involuntary movements (chorea), and tremors.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ataxia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Rigidity: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Chorea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tremor: Occasional (29-5%)."
+        }
+      ],
+      "part": "Movement",
+      "name": "Movement"
+    },
+    {
+      "text": "Can cause upper motor neuron dysfunction.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Upper motor neuron dysfunction: Occasional (29-5%)."
+        }
+      ],
+      "part": "Nerves and muscles",
+      "name": "Nerves and muscles"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A C9orf72 test should be considered for people with unusual Parkinson’s-like symptoms if they have a family history of MND or FTD, signs of nerve damage in the upper or lower body, and/or thinking problems with clear frontotemporal features.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "C9orf72 genotyping should be considered in those patients with atypical parkinsonism who present with a family history of ALS or FTD, upper or lower motor neuron signs and/or cognitive dysfunction with pronounced frontotemporal impairment."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition may look like Huntington's disease. It may also be confused with Parkinson's disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Atypical parkinsonism is a recurrent phenotypic manifestation of C9orf72 expansions."
+        },
+        {
+          "src": "S1",
+          "quote": "Also called: C9ORF72-related Huntington disease phenocopy; C9ORF72-related Huntington disease-like syndrome; Huntington disease phenocopy due to C9ORF72 expansions."
+        }
+      ],
+      "name": "Huntington's disease and Parkinson's disease"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "What is the chance of passing it on?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests do I need to confirm the diagnosis?",
+        "Could my symptoms be caused by another condition?",
+        "Should my family members be tested?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What can be done to manage my symptoms?",
+        "Are there any clinical trials I could join?",
+        "Who can help with my mood or behaviour changes?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What does autosomal dominant inheritance mean for my children?",
+        "Can genetic counselling help my family?",
+        "What support is available for my family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The main mechanism by which the repeat expansion causes the condition is not yet clear.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Different pathogenic mechanisms have been proposed, including loss of function, RNA toxicity, and dipeptide repeat (DPR) protein toxicity resulting from abnormal translation of the expanded repeat, but the major mechanism is yet unclear."
+        }
+      ]
+    }
+  ]
+}

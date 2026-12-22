@@ -1,0 +1,548 @@
+{
+  "orpha": "976",
+  "slug": "adenine-phosphoribosyltransferase-deficiency",
+  "name": "Adenine phosphoribosyltransferase deficiency",
+  "synonyms": [
+    "2,8-dihydroxyadenine urolithiasis",
+    "APRT deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:976",
+      "url": "https://www.orpha.net/en/disease/detail/976",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Thorsteinsdottir 2016: Quantitative UPLC-MS/MS assay of urinary 2,8-dihydroxyadenine for diagnosis and management of adenine phosphoribosyltransferase deficiency",
+      "url": "https://doi.org/10.1016/j.jchromb.2016.09.018",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Lajmi 2025: Urolithiasis Due to Adenine Phosphoribosyl Transferase (APRT) Deficiency: A Case Report and Practical Recommendations in Children",
+      "url": "https://doi.org/10.56434/j.arch.esp.urol.20257809.171",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Cochran 2018: Chronic tubulointerstitial kidney disease in untreated adenine phosphoribosyl transferase (APRT) deficiency: A case report ",
+      "url": "https://doi.org/10.5414/cn109460",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Edvardsson 2026: Adenine phosphoribosyltransferase deficiency and 2,8-dihydroxyadeninuria",
+      "url": "https://doi.org/10.1007/s00467-026-07187-9",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Leow 2023: Adenine phosphoribosyl transferase (APRT) deficiency and a novel sequence variant in APRT with phenotypic diversity and a literature review",
+      "url": "https://doi.org/10.1111/nep.14232",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Leow 2025: Adenine phosphoribosyltransferase (APRT) deficiency: an increasingly recognized disease",
+      "url": "https://doi.org/10.1007/s11255-025-04420-6",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Edvardsson 2018: Comparison of the effect of allopurinol and febuxostat on urinary 2,8-dihydroxyadenine excretion in patients with Adenine phosphoribosyltransferase deficiency (APRTd): A clinical trial",
+      "url": "https://doi.org/10.1016/j.ejim.2017.10.007",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Adenine phosphoribosyltransferase deficiency is a rare inherited disorder of purine metabolism that causes the body to make too much 2,8-dihydroxyadenine. This chemical can form kidney stones and crystals that damage the kidneys, sometimes leading to kidney failure.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Adenine phosphoribosyltransferase (APRT) deficiency is a rare autosomal recessive disorder of purine metabolism causing 2,8-dihydroxyadenine urinary tract stones and crystal nephropathy."
+      },
+      {
+        "src": "S4",
+        "quote": "Adenine phosphoribosyltransferase (APRT) deficiency (OMIM #614723) is a rare autosomal recessive defect in the purine salvage pathway that causes excessive production of 2,8-dihydroxyadenine, leading to nephrolithiasis and chronic kidney disease (CKD)."
+      },
+      {
+        "src": "S5",
+        "quote": "Disease manifestations include acute kidney injury (AKI), progressive chronic kidney disease (CKD), and not infrequently, kidney failure."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "APRT deficiency is a rare inherited disorder of purine metabolism. It is passed down in an autosomal recessive way. Changes in the APRT gene cause the body to make too much 2,8-dihydroxyadenine (DHA), which is then lost in the urine.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Adenine phosphoribosyltransferase (APRT) deficiency is a rare autosomal recessive disorder of purine metabolism causing 2,8-dihydroxyadenine urinary tract stones and crystal nephropathy."
+        },
+        {
+          "src": "S7",
+          "quote": "Adenine phosphoribosyltransferase (APRT) deficiency is a rare autosomal recessive disorder which causes high urinary 2,8-dihydroxyadenine (2,8-DHA) excretion, resulting in urolithiasis and crystal nephropathy. It is caused by mutations in the APRT gene."
+        }
+      ]
+    },
+    {
+      "text": "The excess DHA can form kidney stones and crystals in the kidney tubules, a condition known as crystal nephropathy. This can cause acute kidney injury, progressive chronic kidney disease, and eventually kidney failure. The clinical presentation is highly variable, and some individuals remain asymptomatic into adulthood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Disease manifestations include acute kidney injury (AKI), progressive chronic kidney disease (CKD), and not infrequently, kidney failure. A significant proportion of affected individuals remain asymptomatic into adulthood."
+        },
+        {
+          "src": "S7",
+          "quote": "Even though it is an inherited kidney stone disease, the varied clinical presentations, even within a family with the same underlying genetic variants, can lead to delayed diagnosis with some only being recognized in adulthood and even, following a kidney transplant."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed by identifying biallelic pathogenic mutations in the APRT gene. Kidney stone analysis can be suggestive but can be false-positive, so confirmatory testing must be carried out. Urine microscopy may show brownish disk or sphere-like crystals.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The presence of biallelic pathogenic APRT mutations identified through targeted multi-gene panels or single-gene testing confirms the diagnosis of APRT deficiency. As kidney stone analysis can be false-positive, this method can only be considered suggestive of APRT deficiency, and confirmatory testing must be carried out in all cases."
+        },
+        {
+          "src": "S6",
+          "quote": "Brownish disk or sphere-like crystals with both concentric and radial markings were reported on urine microscopy in the sister on screening."
+        }
+      ]
+    },
+    {
+      "text": "Treatment involves the use of xanthine oxidoreductase inhibitors, such as allopurinol or febuxostat. These medications have been shown to be highly effective and safe, significantly reducing kidney stone recurrence and slowing the progression of chronic kidney disease. Dietary modifications are also part of the management strategy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Timely diagnosis and treatment with a xanthine oxidoreductase inhibitor, either allopurinol or febuxostat, have in several studies, based on different levels of evidence, been found to be both highly effective and safe in APRT deficiency. Appropriate pharmacotherapy significantly reduces kidney stone recurrence, slows CKD progression and appears to prevent the development of kidney failure."
+        },
+        {
+          "src": "S3",
+          "quote": "The therapeutic strategies available, including dietary modifications and allopurinol therapy, were reviewed."
+        }
+      ]
+    },
+    {
+      "text": "Siblings of an affected individual should be screened for APRT deficiency. Early diagnosis and treatment are crucial for preserving kidney function and preventing long-term complications.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Siblings of index cases should be screened for APRT deficiency. An early diagnosis and treatment with xanthine oxidoreductase inhibitors (XORi) can preserve kidney function and/or prevent progressive kidney injury and kidney failure."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Primary complication",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most frequent complication is 2,8-dihydroxyadenine (2,8-DHA) urolithiasis."
+        }
+      ],
+      "value": "2,8-DHA urolithiasis"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly, Infancy."
+        }
+      ],
+      "value": "Infancy to Elderly"
+    },
+    {
+      "text": "Confirmatory test",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The presence of biallelic pathogenic APRT mutations identified through targeted multi-gene panels or single-gene testing confirms the diagnosis of APRT deficiency."
+        }
+      ],
+      "value": "APRT gene testing"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person gets two copies of the changed APRT gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "When the APRT enzyme does not work, the body’s purine salvage pathway is disrupted.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Adenine phosphoribosyltransferase (APRT) deficiency (OMIM #614723) is a rare autosomal recessive defect in the purine salvage pathway that causes excessive production of 2,8-dihydroxyadenine, leading to nephrolithiasis and chronic kidney disease (CKD)."
+        }
+      ]
+    },
+    {
+      "text": "This leads to the excessive urinary excretion of 2,8-dihydroxyadenine (DHA).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Adenine phosphoribosyltransferase (APRT) deficiency is a hereditary disorder that leads to excessive urinary excretion of 2,8-dihydroxyadenine (DHA), causing nephrolithiasis and chronic kidney disease."
+        }
+      ]
+    },
+    {
+      "text": "The extra DHA leaves the body in the urine, where it can form stones.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "APRT deficiency results in increased urinary excretion of 2,8-dihydroxyadenine (DHA) which can cause urolithiasis and kidney failure."
+        }
+      ]
+    },
+    {
+      "text": "The disease can cause acute kidney injury, progressive chronic kidney disease, and kidney failure.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Disease manifestations include acute kidney injury (AKI), progressive chronic kidney disease (CKD), and not infrequently, kidney failure."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Some infants may present with reddish-brown diaper stains.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diagnosis of APRT deficiency should be considered in all children presenting with renal colic, radiolucent urinary stones and/or AKI, as well as in infants with a history of reddish-brown diaper stain."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Kidney stones appear in childhood in one-third of cases. Acute kidney injury can also occur frequently in this age group.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Stones, which are frequently bilateral and recurrent, appear in childhood in one-third of cases."
+        },
+        {
+          "src": "S4",
+          "quote": "AKI occurred frequently in childhood due to obstructing nephrolithiasis or crystalline nephropathy and was usually reversible."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Chronic kidney disease typically develops after age 20. A significant proportion of individuals remain asymptomatic until they reach adulthood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CKD developed after age 20 in all patients irrespective of nephrolithiasis history, with 36/42 patients > 40 years of age having at least stage 3 CKD, and 24/42 having an eGFR > 10 mL/min/1.73m2 or being on dialysis."
+        },
+        {
+          "src": "S5",
+          "quote": "A significant proportion of affected individuals remain asymptomatic into adulthood."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "It can develop acute kidney injury, progressive chronic kidney disease, and kidney failure.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Disease manifestations include acute kidney injury (AKI), progressive chronic kidney disease (CKD), and not infrequently, kidney failure."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Stones are frequently bilateral and recurrent. Recurrent urinary tract infections and urinary retention are occasional features.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Stones, which are frequently bilateral and recurrent, appear in childhood in one-third of cases."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent urinary tract infections: Occasional (29-5%). Urinary retention: Occasional (29-5%). Urinary hesitancy: Occasional (29-5%)."
+        }
+      ],
+      "part": "Urinary tract",
+      "name": "Urinary tract"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Brothers and sisters of someone with the condition should be tested for APRT deficiency.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Siblings of index cases should be screened for APRT deficiency."
+        }
+      ],
+      "organ": "Family members",
+      "test": "Screening for APRT deficiency",
+      "who": "Siblings of an affected individual",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is confirmed by finding harmful changes in both copies of the APRT gene, using targeted multi-gene panels or single-gene testing.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The presence of biallelic pathogenic APRT mutations identified through targeted multi-gene panels or single-gene testing confirms the diagnosis of APRT deficiency."
+        }
+      ]
+    },
+    {
+      "text": "Kidney stone analysis can be suggestive of the condition but can be false-positive, so it is not considered confirmatory.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "As kidney stone analysis can be false-positive, this method can only be considered suggestive of APRT deficiency, and confirmatory testing must be carried out in all cases."
+        }
+      ]
+    },
+    {
+      "text": "Urine microscopy may show brownish disk or sphere-like crystals with concentric and radial markings.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Brownish disk or sphere-like crystals with both concentric and radial markings were reported on urine microscopy in the sister on screening."
+        }
+      ]
+    },
+    {
+      "text": "Measuring the exact amount of DHA in urine with a UPLC-MS/MS test is a quick and reliable way to diagnose and manage the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A rapid and robust UPLC-MS/MS assay for absolute quantification of DHA in urine was successfully developed. We believe this method will greatly facilitate diagnosis and management of patients with APRT deficiency."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The condition should be considered in all people with chronic tubulointerstitial kidney disease, whether or not they have kidney stones.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnosis should be considered in all individuals with chronic tubulointerstitial kidney disease, with or without the presence of nephrolithiasis."
+        }
+      ],
+      "name": "Chronic tubulointerstitial kidney disease"
+    },
+    {
+      "text": "Doctors should think about APRT deficiency in any child with kidney pain, urine stones that do not show up on X-rays, and/or sudden kidney failure. They should also consider it in babies who have had reddish-brown stains in their nappies.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diagnosis of APRT deficiency should be considered in all children presenting with renal colic, radiolucent urinary stones and/or AKI, as well as in infants with a history of reddish-brown diaper stain."
+        }
+      ],
+      "name": "Other causes of radiolucent urinary stones or AKI"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Allopurinol is a xanthine oxidoreductase inhibitor used to lower DHA production. It has been shown to be very effective and safe, reducing kidney stone recurrence and slowing chronic kidney disease progression. In one case, it improved kidney function.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Timely diagnosis and treatment with a xanthine oxidoreductase inhibitor, either allopurinol or febuxostat, have in several studies, based on different levels of evidence, been found to be both highly effective and safe in APRT deficiency. Appropriate pharmacotherapy significantly reduces kidney stone recurrence, slows CKD progression and appears to prevent the development of kidney failure."
+        },
+        {
+          "src": "S4",
+          "quote": "In our patient, allopurinol 300 mg/day resulted in improvement of kidney function."
+        }
+      ],
+      "name": "Allopurinol",
+      "use": "To reduce DHA production and prevent kidney stones and CKD progression",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Febuxostat is another xanthine oxidoreductase inhibitor used to lower DHA production. A small early study found it worked better than allopurinol at lowering DHA in the urine at the doses used, but this needs to be checked in a larger group.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Timely diagnosis and treatment with a xanthine oxidoreductase inhibitor, either allopurinol or febuxostat, have in several studies, based on different levels of evidence, been found to be both highly effective and safe in APRT deficiency."
+        },
+        {
+          "src": "S8",
+          "quote": "Febuxostat was, however, significantly more efficacious than allopurinol in reducing DHA excretion in the prescribed doses. This finding, which may translate into improved outcomes of patients with APRT deficiency, should be confirmed in a larger sample."
+        }
+      ],
+      "name": "Febuxostat",
+      "use": "To reduce DHA production and prevent kidney stones and CKD progression",
+      "watch": "The finding that it is more efficacious than allopurinol comes from a small pilot study and needs confirmation.",
+      "standing": "In use"
+    },
+    {
+      "text": "Dietary modifications are part of the therapeutic strategies available for managing the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The therapeutic strategies available, including dietary modifications and allopurinol therapy, were reviewed."
+        }
+      ],
+      "name": "Dietary modifications",
+      "use": "To help manage the condition",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern. This means a person must get two copies of the changed APRT gene, one from each parent, to have it. Brothers and sisters of someone with the condition should be tested.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S7",
+          "quote": "Siblings of index cases should be screened for APRT deficiency."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    },
+    {
+      "text": "The clinical presentation can be highly variable, even within a family with the same underlying genetic variants. One sibling may have severe symptoms while another remains asymptomatic.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Even though it is an inherited kidney stone disease, the varied clinical presentations, even within a family with the same underlying genetic variants, can lead to delayed diagnosis with some only being recognized in adulthood and even, following a kidney transplant."
+        },
+        {
+          "src": "S6",
+          "quote": "We report a pair of siblings, an 11-year-old brother and his 14-year-old sister with compound heterozygous variants c.270del (p.Lys91Serfs*46) and c.484_486del (p.Leu162del) in APRT with variable clinical presentation of APRT deficiency. The brother presented at 17 months of age with urolithiasis and severe acute kidney injury. His elder sister remained well and asymptomatic with normal kidney function and did not develop renal calculi."
+        }
+      ],
+      "q": "Why might my child have different symptoms than their sibling?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Early diagnosis and treatment with xanthine oxidoreductase inhibitors can preserve kidney function and prevent progressive kidney injury and kidney failure.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "An early diagnosis and treatment with xanthine oxidoreductase inhibitors (XORi) can preserve kidney function and/or prevent progressive kidney injury and kidney failure."
+        }
+      ],
+      "title": "General"
+    },
+    {
+      "text": "Kidney transplant results are similar for people with APRT deficiency and people with other causes of kidney failure, if allopurinol or febuxostat treatment starts before the transplant.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The outcome of kidney transplantation in individuals with APRT deficiency is comparable to those with other causes of kidney failure when allopurinol or febuxostat therapy is initiated before the transplant procedure."
+        }
+      ],
+      "title": "Kidney failure"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Which medication is more effective, allopurinol or febuxostat?",
+      "a": {
+        "text": "In a clinical trial, febuxostat lowered the amount of DHA in the urine more than allopurinol did, at the doses used.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "Febuxostat was, however, significantly more efficacious than allopurinol in reducing DHA excretion in the prescribed doses."
+          }
+        ]
+      },
+      "b": {
+        "text": "However, this finding comes from a clinical trial and the authors state it should be confirmed in a larger sample. Other sources state that both allopurinol and febuxostat are highly effective and safe.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "This finding, which may translate into improved outcomes of patients with APRT deficiency, should be confirmed in a larger sample."
+          },
+          {
+            "src": "S5",
+            "quote": "Timely diagnosis and treatment with a xanthine oxidoreductase inhibitor, either allopurinol or febuxostat, have in several studies, based on different levels of evidence, been found to be both highly effective and safe in APRT deficiency."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic mutation in my child's APRT gene?",
+        "How will we monitor my child's kidney function and DHA levels?",
+        "What are the signs of a kidney stone or acute kidney injury that we should watch for at home?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Which medication, allopurinol or febuxostat, is best for my child and why?",
+        "What dietary changes should we make and how will they help?",
+        "How often will we need to have blood and urine tests to check the treatment is working?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What are the chances of my child developing kidney stones or kidney disease in the future?",
+        "Should my child's siblings be tested for this condition?",
+        "What will happen if my child's kidneys do start to fail, and what are the options?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The optimal treatment has not been established, and it is not yet known whether the finding that febuxostat is more effective than allopurinol will be confirmed in a larger sample.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The optimal treatment has not been established."
+        },
+        {
+          "src": "S8",
+          "quote": "This finding, which may translate into improved outcomes of patients with APRT deficiency, should be confirmed in a larger sample."
+        }
+      ]
+    },
+    {
+      "text": "This is an inherited condition that causes kidney stones. Symptoms can differ, even among family members with the same gene changes. This can delay diagnosis. Some people are not diagnosed until they are adults. In some cases, diagnosis only happens after a kidney transplant.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Even though it is an inherited kidney stone disease, the varied clinical presentations, even within a family with the same underlying genetic variants, can lead to delayed diagnosis with some only being recognized in adulthood and even, following a kidney transplant."
+        }
+      ]
+    }
+  ]
+}

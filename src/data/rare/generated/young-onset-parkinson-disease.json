@@ -1,0 +1,484 @@
+{
+  "orpha": "2828",
+  "slug": "young-onset-parkinson-disease",
+  "name": "Young-onset Parkinson disease",
+  "synonyms": [
+    "Early-onset Parkinson disease",
+    "YOPD"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2828",
+      "url": "https://www.orpha.net/en/disease/detail/2828",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Mehanna 2025: Diagnostic work up when suspecting early onset Parkinson disease (EOPD). Recommendations from the MDS EOPD study group",
+      "url": "https://doi.org/10.1016/j.parkreldis.2025.107852",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Rajan 2024: Genetic heterogeneity of early onset Parkinson disease: The dilemma of clinico-genetic correlation",
+      "url": "https://doi.org/10.1016/j.parkreldis.2024.107146",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Mai 2024: Epidemiology of early-onset Parkinson disease (EOPD) worldwide: East versus west",
+      "url": "https://doi.org/10.1016/j.parkreldis.2024.107126",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Chung 2006: Clinical features and gene analysis in Korean patients with early-onset Parkinson disease",
+      "url": "https://doi.org/10.1001/archneur.63.8.1170",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Sironi 2013: DJ1 analysis in a large cohort of Italian early onset Parkinson Disease patients",
+      "url": "https://doi.org/10.1016/j.neulet.2013.10.048",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Young-onset Parkinson disease is a movement disorder that starts after age 21 but before age 50. It causes slow movement, stiffness, and tremor, and can affect mood.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Early onset Parkinson's disease (EOPD) has been defined as PD with onset of motor symptoms after age 21 but before age 50."
+      },
+      {
+        "src": "S4",
+        "quote": "Parkinson disease (PD) is characterized by the presence of bradykinesia with either rest tremor, muscle rigidity, or postural instability."
+      },
+      {
+        "src": "S1",
+        "quote": "Depression: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Apathy: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Young-onset Parkinson disease is defined as Parkinson disease with motor symptoms starting after age 21 but before age 50. It is a movement disorder characterised by slow movement, tremor, stiffness, or balance problems. The condition can have a strong effect on a person's social life, work, and mental health.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early onset Parkinson's disease (EOPD) has been defined as PD with onset of motor symptoms after age 21 but before age 50."
+        },
+        {
+          "src": "S4",
+          "quote": "Parkinson disease (PD) is characterized by the presence of bradykinesia with either rest tremor, muscle rigidity, or postural instability."
+        },
+        {
+          "src": "S4",
+          "quote": "regardless of region, EOPD exerts a profound psychosocial impact on patients, such as strained relationships, unemployment, and psychological distress."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often linked to changes in genes. Some genes are linked to an autosomal recessive pattern, meaning a person needs two changed copies to be affected. Other genes can increase the risk of the condition. The exact cause can vary widely between people.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: PINK1, SNCA, UCHL1, HTRA2, LRRK2, PRKN, PARK7, DNAJC6, SYNJ1, VPS13C, PODXL."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S3",
+          "quote": "This is can be in the form of either highly penetrant genes associated with phenotypes with monogenic or mendelian inheritance patterns or those genes known as risk factor genes which confer an increased risk of PD in an individual."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be difficult for clinicians, sometimes leading to delays. A guideline suggests that if the history and examination point to the condition without other worrying signs, tests can be limited to a brain scan and a blood test for Wilson's disease. Genetic testing is not needed for diagnosis but can help identify people for clinical trials.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "While diagnostic criteria are clear, data suggest that clinicians are still uncomfortable making the diagnosis, resulting in multiple investigations and delays in diagnosis and initiation of treatment."
+        },
+        {
+          "src": "S2",
+          "quote": "If EOPD is suspected on history and examination without any additional findings concerning for secondary or genetic parkinsonism, we recommend limiting investigations to brain MRI and laboratory investigation for Wilson's disease."
+        },
+        {
+          "src": "S2",
+          "quote": "Genetic testing is not necessary for diagnosis but can be useful to identify new genetic etiologies which could plausibly be used for trial inclusion."
+        }
+      ]
+    },
+    {
+      "text": "People with the condition often develop movement problems from their medicine, such as dyskinesia (involuntary movements) and dystonia (muscle spasms), earlier than people with later-onset disease. This is especially common in people whose symptoms start before age 30.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Because age at onset was younger, levodopa-induced dyskinesia and off-dystonia were more frequently observed (P=.008)."
+        },
+        {
+          "src": "S6",
+          "quote": "Patients affected before age 30 years showed more frequent levodopa-induced dyskinesia and off-dystonia (P=.002)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is rare. In Europe and worldwide, it affects between 1 and 5 people for every 10,000. The symptoms and how the condition develops can look different in different parts of the world, and the genes involved also vary by region.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-5 / 10 000. Point prevalence, Worldwide: 1-5 / 10 000."
+        },
+        {
+          "src": "S4",
+          "quote": "Symptomatology appears to be similar across Western and Eastern populations, though some Eastern populations may have a higher prevalence of the akinetic-rigid or postural instability/gait difficulty motor phenotypes."
+        },
+        {
+          "src": "S4",
+          "quote": "Genetic epidemiology, conversely, varies significantly between the East and West, though some genes are frequently implicated in both (such as LRRK2, PINK1, PRKN, and GBA)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early onset Parkinson's disease (EOPD) has been defined as PD with onset of motor symptoms after age 21 but before age 50."
+        }
+      ],
+      "value": "Before age 50"
+    },
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-5 / 10 000. Point prevalence, Worldwide: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 in 10,000"
+    },
+    {
+      "text": "Most common movement signs",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Rigidity: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Stiffness"
+    },
+    {
+      "text": "Genetic link",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: PINK1, SNCA, UCHL1, HTRA2, LRRK2, PRKN, PARK7, DNAJC6, SYNJ1, VPS13C, PODXL."
+        }
+      ],
+      "value": "Multiple genes"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition can also affect mood and thinking. Depression is frequent, while anxiety and changes in attention are occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Depression: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anxiety: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short attention span: Occasional (29-5%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is defined by symptoms starting after age 21 but before age 50.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early onset Parkinson's disease (EOPD) has been defined as PD with onset of motor symptoms after age 21 but before age 50."
+        }
+      ],
+      "age": "21 to 50",
+      "title": "Onset"
+    },
+    {
+      "text": "People whose symptoms start before age 30 are more likely to develop movement problems from their medicine, such as dyskinesia and dystonia.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Patients affected before age 30 years showed more frequent levodopa-induced dyskinesia and off-dystonia (P=.002)."
+        }
+      ],
+      "age": "Before 30",
+      "title": "Medicine side effects"
+    }
+  ],
+  "body": [
+    {
+      "text": "Mood and thinking can be affected. Depression is frequent, while anxiety and changes in attention are occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Depression: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anxiety: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short attention span: Occasional (29-5%)."
+        }
+      ],
+      "part": "Mood and thinking",
+      "name": "Mental health"
+    },
+    {
+      "text": "The gut can be affected, leading to constipation, diarrhoea, or a slow emptying stomach.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Diarrhea: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nausea: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Constipation: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gastroparesis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Gut",
+      "name": "Digestion"
+    },
+    {
+      "text": "The sense of smell can be reduced, and there can be changes in how the body controls things like blood pressure and heart rate.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hyposmia: Occasional (29-5%). Abnormal autonomic nervous system physiology: Occasional (29-5%)."
+        }
+      ],
+      "part": "Senses and body control",
+      "name": "Senses"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A brain scan (MRI) is recommended as part of the initial diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If EOPD is suspected on history and examination without any additional findings concerning for secondary or genetic parkinsonism, we recommend limiting investigations to brain MRI and laboratory investigation for Wilson's disease."
+        }
+      ],
+      "organ": "Brain",
+      "test": "MRI",
+      "who": "When first suspected",
+      "start": "At diagnosis",
+      "repeat": "Not specified"
+    },
+    {
+      "text": "A blood test for Wilson's disease is recommended when the condition is first suspected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If EOPD is suspected on history and examination without any additional findings concerning for secondary or genetic parkinsonism, we recommend limiting investigations to brain MRI and laboratory investigation for Wilson's disease."
+        }
+      ],
+      "organ": "Blood",
+      "test": "Wilson's disease test",
+      "who": "When first suspected",
+      "start": "At diagnosis",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A specialist usually suspects the condition from the person's history and a physical examination. If this is suspected, the guideline recommends a brain MRI and a blood test for Wilson's disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If EOPD is suspected on history and examination without any additional findings concerning for secondary or genetic parkinsonism, we recommend limiting investigations to brain MRI and laboratory investigation for Wilson's disease."
+        }
+      ]
+    },
+    {
+      "text": "A brain scan (MRI) and a blood test for Wilson's disease are recommended when the condition is suspected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If EOPD is suspected on history and examination without any additional findings concerning for secondary or genetic parkinsonism, we recommend limiting investigations to brain MRI and laboratory investigation for Wilson's disease."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing is not needed to make the diagnosis, but it can be useful to find out if a specific gene is involved, which might help with joining a clinical trial.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genetic testing is not necessary for diagnosis but can be useful to identify new genetic etiologies which could plausibly be used for trial inclusion."
+        }
+      ]
+    },
+    {
+      "text": "Clinicians can sometimes be unsure about the diagnosis, which can lead to extra tests and delays in starting treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "While diagnostic criteria are clear, data suggest that clinicians are still uncomfortable making the diagnosis, resulting in multiple investigations and delays in diagnosis and initiation of treatment."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Wilson's disease is checked for with a blood test when the condition is suspected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If EOPD is suspected on history and examination without any additional findings concerning for secondary or genetic parkinsonism, we recommend limiting investigations to brain MRI and laboratory investigation for Wilson's disease."
+        }
+      ],
+      "name": "Wilson's disease"
+    },
+    {
+      "text": "Other conditions that cause parkinsonism can be considered, especially if there are other worrying signs on the examination.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If EOPD is suspected on history and examination without any additional findings concerning for secondary or genetic parkinsonism, we recommend limiting investigations to brain MRI and laboratory investigation for Wilson's disease."
+        }
+      ],
+      "name": "Secondary or genetic parkinsonism"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Levodopa can cause involuntary movements (dyskinesia) and muscle spasms (dystonia), especially in people with earlier onset.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Because age at onset was younger, levodopa-induced dyskinesia and off-dystonia were more frequently observed (P=.008)."
+        }
+      ],
+      "name": "Levodopa",
+      "use": "Movement problems",
+      "watch": "Can cause involuntary movements (dyskinesia) and muscle spasms (dystonia), especially in people with earlier onset.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can be inherited in an autosomal recessive pattern. This means a person needs to inherit two changed copies of a gene, one from each parent, to be affected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Some genes linked to the condition act as risk factors rather than direct causes. This means having a change in the gene increases the chance of developing the condition, but does not guarantee it.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This is can be in the form of either highly penetrant genes associated with phenotypes with monogenic or mendelian inheritance patterns or those genes known as risk factor genes which confer an increased risk of PD in an individual."
+        }
+      ],
+      "q": "What do the genes mean?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can have a strong effect on a person's social life, work, and mental health. It can lead to strained relationships, unemployment, and psychological distress.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "regardless of region, EOPD exerts a profound psychosocial impact on patients, such as strained relationships, unemployment, and psychological distress."
+        }
+      ],
+      "title": "Social and work life"
+    },
+    {
+      "text": "Developing healthy habits and building strong social networks is encouraged for people with the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the development of healthy habits and robust social networks should also be actively encouraged in all patients."
+        }
+      ],
+      "title": "Support"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do I need to confirm the diagnosis?",
+        "Could this be another condition, like Wilson's disease?",
+        "Should I have genetic testing?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the side effects of the medicine I am being offered?",
+        "How can I manage movement problems from the medicine?",
+        "Are there any clinical trials I could join?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "How might this affect my work and social life?",
+        "What support is available for my family?",
+        "How often will I need to see a specialist?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Other genes and risk factors for the condition are still being looked for.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Other genes and risk factors for PD are still to be identified."
+        }
+      ]
+    },
+    {
+      "text": "It is not always clear how a specific gene change links to the symptoms a person has, as the same gene can cause different presentations.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Different deleterious alterations in a same gene can result in a spectrum of presentation spanning from juvenile to late onset and typical to atypical parkinsonism manifestation."
+        }
+      ]
+    }
+  ]
+}

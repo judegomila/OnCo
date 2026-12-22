@@ -1,0 +1,594 @@
+{
+  "orpha": "53035",
+  "slug": "caroli-disease",
+  "name": "Caroli disease",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S2": {
+      "label": "Bourabaa 2025: Surgical management of Caroli disease in a low-mid income country: a single-center study and review of literature",
+      "url": "https://doi.org/10.1186/s12893-025-02948-z",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Liang 2025: Recommendations for management of pregnancy complicated by Caroli disease: A case report and literature review",
+      "url": "https://doi.org/10.1016/j.iliver.2025.100199",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Fahrner 2020: Risk of malignancy in Caroli disease and syndrome: A systematic review",
+      "url": "https://doi.org/10.3748/wjg.v26.i31.4718",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Yao 2021: Imaging manifestations of Caroli disease with autosomal recessive polycystic kidney disease: a case report and literature review",
+      "url": "https://doi.org/10.1186/s12884-021-03768-8",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Hao 2014: Whole exome sequencing identifies recessive PKHD1 mutations in a Chinese twin family with Caroli disease",
+      "url": "https://doi.org/10.1371/journal.pone.0092661",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Caroli disease is a rare congenital condition where the bile ducts inside the liver are abnormally widened. This can lead to gallstones, inflammation of the bile ducts, and a higher chance of cholangiocarcinoma.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Caroli disease is an uncommon congenital condition characterized by non-obstructive intrahepatic bile duct dilation."
+      },
+      {
+        "src": "S2",
+        "quote": "This disorder can lead to the development of gallstones, inflammation of the bile ducts, and an elevated susceptibility to cholangiocarcinoma."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Caroli disease is a rare condition present from birth. It causes the bile ducts inside the liver to widen without being blocked. It is known as Todani Type 5. If liver scarring or cirrhosis is also present, it is called Caroli syndrome. The cause is thought to be a fault in the development of the bile ducts in the liver.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Caroli disease is an uncommon congenital condition characterized by non-obstructive intrahepatic bile duct dilation. When coupled with liver fibrosis or cirrhosis, it is termed Caroli syndrome."
+        },
+        {
+          "src": "S2",
+          "quote": "In 1977, Todani et al. integrated CD and its variant, Caroli syndrome (CS), into a comprehensive classification system for bile duct cysts, commonly recognized today as Todani Type 5"
+        },
+        {
+          "src": "S2",
+          "quote": "The proposed etiology for the biliary ductal dilatation posits a malformation of the intrahepatic bile ductal plate, leading to focal inflammation and subsequent destruction."
+        }
+      ]
+    },
+    {
+      "text": "The condition is typically autosomal recessive and is strongly associated with mutations in the PKHD1 gene, which affects the fibrocystin protein. This genetic link means Caroli disease is related to autosomal recessive polycystic kidney disease (ARPKD).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "genetic factors are implicated in CD, particularly involving a mutation of the PKHD1 gene (Polycystic Kidney and Hepatic Disease 1). This gene mutation affects a protein called fibrocystin, expressed in multiple organ systems including renal tubular cells, liver cholangiocytes, and the pancreas."
+        },
+        {
+          "src": "S5",
+          "quote": "Both CD and ARPKD are rare autosomal recessive disorders, and both are claimed to be related to mutations in polycystic kidney and hepatic disease 1 (PKHD1) (i.e., the only pathogenic gene currently known)."
+        }
+      ]
+    },
+    {
+      "text": "Clinical presentation is often atypical. Recurrent acute cholangitis is the most common mode of presentation. The disease can be localized to a single lobe.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinical manifestations of CD are often atypical, characterized by right upper quadrant tenderness, a negative Murphy’s sign, fever due to recurrent cholangitis, and jaundice."
+        },
+        {
+          "src": "S2",
+          "quote": "A literature review revealed that recurrent acute cholangitis is the most common mode of presentation (64% of patients)."
+        },
+        {
+          "src": "S2",
+          "quote": "Typically, Caroli disease presents with involvement in less than 20% of the liver, predominantly affecting a single lobe (either left or right)."
+        }
+      ]
+    },
+    {
+      "text": "MRI is the most precise and noninvasive approach for identifying Caroli disease. On an MRI, a small dot in the middle of a widened duct is a key sign. This dot is a small portal vein and a small artery that stick into the duct.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Among the diagnostic tools, MRI is regarded as the most precise and noninvasive approach for identifying CD."
+        },
+        {
+          "src": "S5",
+          "quote": "Through imaging, CD commonly manifests as cystic dilation of the intrahepatic bile duct, usually containing stones, and exhibiting a central dot sign in MRI. Said sign corresponds to a portal-vein radicle and an accompanying hepatic artery branch protruding into the lumen of the dilated bile duct."
+        }
+      ]
+    },
+    {
+      "text": "Management depends on the extent of the disease. Liver resection is the treatment of choice for localized disease and can be curative. For diffuse disease, liver transplantation is the definitive treatment. Supportive care includes ursodeoxycholic acid and antibiotics for infections.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Liver resection stands out as the treatment of choice for patients with localized Caroli disease."
+        },
+        {
+          "src": "S2",
+          "quote": "Complete resection of localized CD can be curative and therefore has the potential to eliminate the risk of CCA."
+        },
+        {
+          "src": "S2",
+          "quote": "Thus, orthotopic liver transplantation remains the sole definitive treatment of diffuse CD."
+        },
+        {
+          "src": "S4",
+          "quote": "The initial treatment of CS and CD is often nonsurgical and supportive therapy using analgesia, antibiotics in case of biliary infections and ursodeoxycholic acid."
+        }
+      ]
+    },
+    {
+      "text": "There is a significantly elevated risk of developing cholangiocarcinoma, a type of liver cancer, in people with Caroli disease. The risk is reported to be up to 100-fold higher than in the general population, necessitating vigilant long-term monitoring.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Remarkably, the risk of developing intrahepatic CCA is markedly elevated by 100-fold in patients diagnosed with CD, underscoring the importance of vigilant monitoring and early intervention in the management of this rare condition."
+        },
+        {
+          "src": "S4",
+          "quote": "the risk of developing intrahepatic cholangiocellular carcinoma in CD or CS is increased 100-fold compared to healthy individuals."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Caroli disease is a rare congenital condition affecting the bile ducts inside the liver.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Caroli disease is an uncommon congenital condition characterized by non-obstructive intrahepatic bile duct dilation."
+        }
+      ],
+      "value": "Rare congenital condition"
+    },
+    {
+      "text": "Recurrent infections of the bile ducts are the most common way the condition presents.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A literature review revealed that recurrent acute cholangitis is the most common mode of presentation (64% of patients)."
+        }
+      ],
+      "value": "Recurrent cholangitis"
+    },
+    {
+      "text": "People with this condition have a much higher risk of developing a specific type of liver cancer.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Remarkably, the risk of developing intrahepatic CCA is markedly elevated by 100-fold in patients diagnosed with CD"
+        }
+      ],
+      "value": "100-fold increased cancer risk"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A part of the liver called the ductal plate does not form correctly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The proposed etiology for the biliary ductal dilatation posits a malformation of the intrahepatic bile ductal plate, leading to focal inflammation and subsequent destruction."
+        }
+      ]
+    },
+    {
+      "text": "This malformation causes the bile ducts inside the liver to become abnormally widened.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Caroli disease is an uncommon congenital condition characterized by non-obstructive intrahepatic bile duct dilation."
+        }
+      ]
+    },
+    {
+      "text": "This leads to focal inflammation and continuous destruction of the biliary tract over decades.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Due to focal inflammation, likely initiated by an intrauterine malformation of the bile ductal plate, the biliary tract is continuously destroyed over decades."
+        }
+      ]
+    },
+    {
+      "text": "The condition can lead to the development of gallstones and inflammation of the bile ducts.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This disorder can lead to the development of gallstones, inflammation of the bile ducts, and an elevated susceptibility to cholangiocarcinoma."
+        }
+      ]
+    },
+    {
+      "text": "When the condition is coupled with liver fibrosis or cirrhosis, it is termed Caroli syndrome, and it carries an elevated susceptibility to cholangiocarcinoma.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "When coupled with liver fibrosis or cirrhosis, it is termed Caroli syndrome."
+        },
+        {
+          "src": "S2",
+          "quote": "This disorder can lead to the development of gallstones, inflammation of the bile ducts, and an elevated susceptibility to cholangiocarcinoma."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition often remains without symptoms until early adulthood, though occasional reports of neonatal presentation exist.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Despite occasional reports of neonatal presentation, CD usually remains asymptomatic until early adulthood."
+        }
+      ],
+      "age": "Birth to early adulthood",
+      "title": "Asymptomatic period"
+    },
+    {
+      "text": "Most people are first diagnosed in early adulthood. More than 80% of patients are under 30 when they first show symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The peak incidence typically occurs in early adulthood, with more than 80% of patients presenting before the age of 30."
+        }
+      ],
+      "age": "Early adulthood (before 30)",
+      "title": "Typical presentation"
+    },
+    {
+      "text": "In some cases, the condition occurs more commonly in infants and children.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It occurs more commonly in infants and children, for whom survival to adulthood is rare."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early detection"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver is the main organ affected, and the bile ducts inside it widen. If liver scarring or cirrhosis is also present, it is called Caroli syndrome. This condition can lead to gallstones, inflammation of the bile ducts, and a higher risk of cholangiocarcinoma.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Caroli disease is an uncommon congenital condition characterized by non-obstructive intrahepatic bile duct dilation."
+        },
+        {
+          "src": "S2",
+          "quote": "When coupled with liver fibrosis or cirrhosis, it is termed Caroli syndrome."
+        },
+        {
+          "src": "S2",
+          "quote": "This disorder can lead to the development of gallstones, inflammation of the bile ducts, and an elevated susceptibility to cholangiocarcinoma."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Caroli disease is related to autosomal recessive polycystic kidney disease (ARPKD) because both are claimed to be related to mutations in the PKHD1 gene.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Both CD and ARPKD are rare autosomal recessive disorders, and both are claimed to be related to mutations in polycystic kidney and hepatic disease 1 (PKHD1) (i.e., the only pathogenic gene currently known)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "As the disease gets worse, it can cause high blood pressure in the portal vein and the opening of new blood vessels.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Further progress of this disease can cause the patient to have portal hypertension and open collateral circulation, which was represented by the liver cirrhosis and portal hypertension in the image."
+        }
+      ],
+      "part": "Spleen and blood vessels",
+      "name": "Spleen and blood vessels"
+    }
+  ],
+  "checks": [
+    {
+      "text": "It is recommended to recheck liver and kidney scans, a routine full blood count, and liver and kidney function tests.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Therefore, this study recommends rechecking the liver and kidney imaging, routine complete blood count, and liver and kidney function."
+        }
+      ],
+      "organ": "Liver and kidneys",
+      "test": "Imaging and blood tests",
+      "who": "People with Caroli disease",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors usually find the disease with scans, especially MRI. These scans can show the wide bile ducts and a small dot sign.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Among the diagnostic tools, MRI is regarded as the most precise and noninvasive approach for identifying CD."
+        },
+        {
+          "src": "S5",
+          "quote": "Through imaging, CD commonly manifests as cystic dilation of the intrahepatic bile duct, usually containing stones, and exhibiting a central dot sign in MRI."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can confirm the diagnosis by looking for mutations in the PKHD1 gene.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Our findings indicate exome sequencing can be useful in the diagnosis of Caroli disease patients and associate a compound heterozygous genotype in PKHD1 with Caroli disease"
+        }
+      ]
+    },
+    {
+      "text": "Finding the disease can take years. In one study, the time from first symptoms to treatment ranged from 20 days to 24 years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis often faces delays, leading to prolonged intervals from symptom onset to definitive treatment, spanning from 20 days to 24 years in our study."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Primary sclerosing cholangitis can look similar on imaging and symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Differential diagnoses for similar clinical presentations or imaging findings include primary sclerosing cholangitis, recurrent pyogenic cholangitis, polycystic liver disease, multiple intraductal papillomas in the bile duct, and choledochal cysts."
+        }
+      ],
+      "name": "Primary sclerosing cholangitis"
+    },
+    {
+      "text": "Polycystic liver disease can look similar on imaging and symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Differential diagnoses for similar clinical presentations or imaging findings include primary sclerosing cholangitis, recurrent pyogenic cholangitis, polycystic liver disease, multiple intraductal papillomas in the bile duct, and choledochal cysts."
+        }
+      ],
+      "name": "Polycystic liver disease"
+    },
+    {
+      "text": "Choledochal cysts can look similar on imaging and symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Differential diagnoses for similar clinical presentations or imaging findings include primary sclerosing cholangitis, recurrent pyogenic cholangitis, polycystic liver disease, multiple intraductal papillomas in the bile duct, and choledochal cysts."
+        }
+      ],
+      "name": "Choledochal cysts"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Ursodeoxycholic acid (UDCA) is used as a supportive treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The initial treatment of CS and CD is often nonsurgical and supportive therapy using analgesia, antibiotics in case of biliary infections and ursodeoxycholic acid."
+        }
+      ],
+      "name": "Ursodeoxycholic acid (UDCA)",
+      "use": "Supportive treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Antibiotics are used to treat biliary infections.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The initial treatment of CS and CD is often nonsurgical and supportive therapy using analgesia, antibiotics in case of biliary infections and ursodeoxycholic acid."
+        }
+      ],
+      "name": "Antibiotics",
+      "use": "To treat biliary infections",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Liver resection is a surgery to remove the part of the liver that is affected. It is the treatment of choice for localized disease and can be curative.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Liver resection stands out as the treatment of choice for patients with localized Caroli disease."
+        },
+        {
+          "src": "S2",
+          "quote": "Complete resection of localized CD can be curative and therefore has the potential to eliminate the risk of CCA."
+        }
+      ],
+      "name": "Liver resection",
+      "use": "To treat localized Caroli disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Liver transplantation is the definitive treatment for diffuse disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Thus, orthotopic liver transplantation remains the sole definitive treatment of diffuse CD."
+        }
+      ],
+      "name": "Liver transplantation",
+      "use": "To treat diffuse Caroli disease or Caroli syndrome",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Doctors can carry out procedures to drain the bile ducts. These carry risks of illness and death from infections and a high rate of the problem coming back.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Biliary drainage interventions, whether conducted through endoscopy, radiology-guided percutaneous procedures, or surgical biliary drainage operations, entail inherent risks of morbidity and mortality due to infectious complications and elevated recurrence rates."
+        }
+      ],
+      "name": "Biliary drainage (e.g., ERCP)",
+      "use": "Biliary drainage interventions",
+      "watch": "These procedures carry risks of infection and the problem is likely to recur.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Caroli disease is usually inherited in an autosomal recessive pattern. This means a person needs to inherit two copies of the faulty gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CD is characterized as a rare autosomal recessive congenital disorder, marked by an incomplete and faulty remodeling of the embryonic ductal plate."
+        }
+      ],
+      "q": "How is Caroli disease inherited?"
+    },
+    {
+      "text": "Exome sequencing can be useful in diagnosing Caroli disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Our findings indicate exome sequencing can be useful in the diagnosis of Caroli disease patients and associate a compound heterozygous genotype in PKHD1 with Caroli disease"
+        }
+      ],
+      "q": "Can my family members be tested for the gene mutation?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy can be complicated by Caroli disease, with risks including cholestasis, liver and renal insufficiency, portal hypertension, and cirrhosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The main clinical characteristics of pregnancy complicated by CD are cholestasis, liver and renal insufficiency, portal hypertension, and cirrhosis. In severe cases, there may be an increased risk of disease progression during pregnancy."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Pregnant women with Caroli disease should be watched for anxiety about the disease getting worse and fear of having a child with the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These women should also be observed for anxiety about disease progression and fear of giving birth to a child with CD."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Supportive treatment includes dietary and fluid intake restrictions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Supportive and symptomatic treatment is essential, including dietary and fluid intake restrictions, treatment for anemia, and pancytopenia."
+        }
+      ],
+      "title": "Daily living"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is liver resection or liver transplantation the better treatment for Caroli disease?",
+      "a": {
+        "text": "For localized disease, liver resection is the treatment of choice and can be curative.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Liver resection stands out as the treatment of choice for patients with localized Caroli disease."
+          },
+          {
+            "src": "S2",
+            "quote": "Complete resection of localized CD can be curative and therefore has the potential to eliminate the risk of CCA."
+          }
+        ]
+      },
+      "b": {
+        "text": "For diffuse disease, liver transplantation is the definitive treatment.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Thus, orthotopic liver transplantation remains the sole definitive treatment of diffuse CD."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Is my Caroli disease localized to one part of the liver or is it diffuse?",
+        "What is the chance of my children inheriting this condition?",
+        "What are the signs of a serious infection I should watch for at home?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the benefits and risks of the proposed surgery for my specific case?",
+        "How will my liver and kidney function be monitored after treatment?",
+        "What lifestyle changes can I make to support my liver health?"
+      ]
+    },
+    {
+      "when": "Long-term follow-up",
+      "qs": [
+        "How often will I need to have scans to check for liver cancer?",
+        "What should I do if I have a fever or abdominal pain in the future?",
+        "Can I have a baby, and what would the risks be for me and the baby?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly why some people with Caroli disease develop liver cancer while others do not, despite having the same underlying condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Potential risk factors for the malignant transformation were not described."
+        }
+      ]
+    },
+    {
+      "text": "Current methods to screen for liver cancer in people with Caroli disease are not very accurate.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Therefore, the value of screening patients with CS and CD for malignancy is quite inaccurate, and definite treatment should be sought, because delayed diagnosis and widespread tumor are associated with a poor prognosis."
+        }
+      ]
+    },
+    {
+      "text": "The optimal time and method for delivering a baby to a mother with Caroli disease is not clearly established.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The optimal gestational week and mode of delivery for women with CD is unclear."
+        }
+      ]
+    }
+  ]
+}

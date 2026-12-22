@@ -1,0 +1,574 @@
+{
+  "orpha": "818",
+  "slug": "smith-lemli-opitz-syndrome",
+  "name": "Smith-Lemli-Opitz syndrome",
+  "synonyms": [
+    "7-dehydrocholesterol reductase deficiency",
+    "RSH syndrome",
+    "SLOS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:818",
+      "url": "https://www.orpha.net/en/disease/detail/818",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Porter 2008: Smith-Lemli-Opitz syndrome: pathogenesis, diagnosis and management",
+      "url": "https://doi.org/10.1038/ejhg.2008.10",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Kritzer 2025: Smith-Lemli-Opitz syndrome: Clinical, biochemical, and genetic insights with emerging treatment opportunities",
+      "url": "https://doi.org/10.1016/j.gim.2025.101450",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Chattopadhyay 2023: Smith-Lemli-Opitz syndrome: A pathophysiological manifestation of the Bloch hypothesis",
+      "url": "https://doi.org/10.3389/fmolb.2023.1120373",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Schaefer 2021: Cerebrotendinous xanthomatosis, sitosterolemia, Smith-Lemli-Opitz syndrome and the seminal contributions of Gerald Salen, MD (1935-2020)",
+      "url": "https://doi.org/10.1016/j.jacl.2021.05.004",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Żukowska 2025: Exploring Recent Developments in the Manifestation, Diagnosis, and Treatment of Patients with Smith-Lemli-Opitz Syndrome: From Molecular Pathways to Clinical Innovations",
+      "url": "https://doi.org/10.3390/ijms26146672",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Elias 2025: The role of cholesterol biosynthesis and metabolism causing medical complexity in patients with Smith-Lemli-Opitz Syndrome (SLOS)",
+      "url": "https://doi.org/10.1016/j.jsbmb.2025.106822",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Elias 1997: Clinical effects of cholesterol supplementation in six patients with the Smith-Lemli-Opitz syndrome (SLOS)",
+      "url": "https://doi.org/10.1002/(sici)1096-8628(19970131)68:3<305::aid-ajmg11>3.0.co;2-x",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Nowaczyk 2012: Smith-Lemli-Opitz syndrome: phenotype, natural history, and epidemiology",
+      "url": "https://doi.org/10.1002/ajmg.c.31343",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Sikora 2004: Cholesterol supplementation does not improve developmental progress in Smith-Lemli-Opitz syndrome",
+      "url": "https://doi.org/10.1016/j.jpeds.2004.02.036",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Shackleton 2007: Dehydrosteroid measurements in maternal urine or serum for the prenatal diagnosis of Smith-Lemli-Opitz syndrome (SLOS)",
+      "url": "https://doi.org/10.1002/ajmg.a.31901",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Liss 2008: Pregnancy and life after preimplantation genetic diagnosis of Smith-Lemli-Opitz syndrome",
+      "url": "https://doi.org/10.1016/j.fertnstert.2008.03.015",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Smith-Lemli-Opitz syndrome is an inherited condition that affects how the body makes cholesterol. It can cause physical differences, feeding problems, and delays in learning and movement.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Smith-Lemli-Opitz syndrome (SLOS) is a malformation syndrome due to a deficiency of 7-dehydrocholesterol reductase (DHCR7). DHCR7 primarily catalyzes the reduction of 7-dehydrocholesterol (7DHC) to cholesterol."
+      },
+      {
+        "src": "S18",
+        "quote": "SLOS is inherited in an autosomal recessive pattern."
+      },
+      {
+        "src": "S1",
+        "quote": "Feeding difficulties in infancy: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Global developmental delay: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Smith-Lemli-Opitz syndrome is a genetic condition caused by a problem with an enzyme needed to make cholesterol. This leads to low cholesterol and a build-up of a chemical called 7-dehydrocholesterol.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Smith-Lemli-Opitz syndrome (SLOS) is a malformation syndrome due to a deficiency of 7-dehydrocholesterol reductase (DHCR7). DHCR7 primarily catalyzes the reduction of 7-dehydrocholesterol (7DHC) to cholesterol. In SLOS, this results in decreased cholesterol and increased 7DHC levels, both during embryonic development and after birth."
+        },
+        {
+          "src": "S18",
+          "quote": "SLOS is inherited in an autosomal recessive pattern."
+        }
+      ]
+    },
+    {
+      "text": "The condition affects many parts of the body. Common features include differences in the face, small head size, low muscle tone, and delays in development.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Very frequent (99-80%). Micrognathia: Very frequent (99-80%). Wide nasal bridge: Very frequent (99-80%). Anteverted nares: Very frequent (99-80%). Intellectual disability: Very frequent (99-80%). Hypotonia: Very frequent (99-80%). Global developmental delay: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is made by a blood test that shows high levels of 7-dehydrocholesterol or by genetic testing. It can sometimes be found before birth.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The clinical diagnosis of SLOS is confirmed by demonstrating an abnormally elevated concentration of the cholesterol precursor, 7DHC, in serum or other tissues, or by the presence of two DHCR7 mutations."
+        },
+        {
+          "src": "S24",
+          "quote": "All four steroid ratios in urine were diagnostic for SLOS between 14 and 22 weeks' gestation."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on managing symptoms. Giving cholesterol by mouth is a common approach. Other treatments may include giving bile acids.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Treatment consists of dietary cholesterol supplementation and oral bile acid therapy which raises serum cholesterol levels and may improve symptoms."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is at birth in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "A common physical sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "2-3 toe syndactyly: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Joined second and third toes"
+    },
+    {
+      "text": "A key blood test result",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Elevated 7-dehydrocholesterol: Very frequent (99-80%)."
+        }
+      ],
+      "value": "High 7-dehydrocholesterol"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the DHCR7 gene means the body cannot make enough of an enzyme needed to make cholesterol.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Smith-Lemli-Opitz syndrome (SLOS) is a rare, autosomal recessive genetic disorder caused by mutations in the DHCR7 gene, which encodes the enzyme responsible for the final step in cholesterol biosynthesis."
+        },
+        {
+          "src": "S2",
+          "quote": "Smith-Lemli-Opitz syndrome (SLOS) is a malformation syndrome due to a deficiency of 7-dehydrocholesterol reductase (DHCR7). DHCR7 primarily catalyzes the reduction of 7-dehydrocholesterol (7DHC) to cholesterol."
+        }
+      ]
+    },
+    {
+      "text": "Because of this, the body has low levels of cholesterol and high levels of a chemical called 7-dehydrocholesterol.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In SLOS, this results in decreased cholesterol and increased 7DHC levels, both during embryonic development and after birth."
+        }
+      ]
+    },
+    {
+      "text": "Cholesterol is a key fat in the body. It is very important in the brain and nerves. These areas hold almost a quarter of all the cholesterol in the body.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Cholesterol is a crucial lipid in the body, especially in the central nervous system, which accounts for nearly 25% of the body's total cholesterol."
+        }
+      ]
+    },
+    {
+      "text": "The lack of cholesterol can cause physical differences and affect how the brain and body develop.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Cholesterol deficiency in SLOS can lead to congenital malformations and severe neurodevelopmental disabilities."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth, the condition can cause growth to be slower than expected and may be seen on a scan.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intrauterine growth retardation: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Polyhydramnios: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Increased nuchal translucency: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Prenatal"
+    },
+    {
+      "text": "At birth, a baby may have a small head, differences in the face, and feeding difficulties.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Micrognathia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Birth",
+      "title": "Newborn"
+    },
+    {
+      "text": "In infancy, low muscle tone and delays in reaching milestones like sitting or walking may become more obvious.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Very frequent (99-80%). Global developmental delay: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "As a child grows, learning difficulties, autism, and short stature may be present.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Autism: Frequent (79-30%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain and nervous system can be affected, leading to learning difficulties, low muscle tone, and behavioural issues.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Autism: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "The face and head often have a distinctive look, with a small head, small chin, and a wide nasal bridge.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Very frequent (99-80%). Micrognathia: Very frequent (99-80%). Wide nasal bridge: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Head and face",
+      "name": "Head and face"
+    },
+    {
+      "text": "The hands and feet can be affected, most commonly with the second and third toes being joined together.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "2-3 toe syndactyly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Postaxial hand polydactyly: Frequent (79-30%)."
+        }
+      ],
+      "part": "Hands and feet",
+      "name": "Hands and feet"
+    },
+    {
+      "text": "The digestive system can have problems, such as reflux and difficulty feeding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gastroesophageal reflux: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Digestive system",
+      "name": "Digestive system"
+    },
+    {
+      "text": "The heart can have differences, such as holes in the heart.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ventricular septal defect: Frequent (79-30%). Atrial septal defect: Frequent (79-30%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The genitals in boys may be underdeveloped, which can include undescended testicles or a different position of the opening of the urine tube.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cryptorchidism: Frequent (79-30%). Hypospadias: Frequent (79-30%)."
+        }
+      ],
+      "part": "Genitals",
+      "name": "Genitals"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A blood test can show high levels of 7-dehydrocholesterol, which is a key sign of the condition.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The clinical diagnosis of SLOS is confirmed by demonstrating an abnormally elevated concentration of the cholesterol precursor, 7DHC, in serum or other tissues, or by the presence of two DHCR7 mutations."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can look for changes in the DHCR7 gene to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The clinical diagnosis of SLOS is confirmed by demonstrating an abnormally elevated concentration of the cholesterol precursor, 7DHC, in serum or other tissues, or by the presence of two DHCR7 mutations."
+        }
+      ]
+    },
+    {
+      "text": "The condition can sometimes be found before birth using tests on the mother's blood or urine, or by testing fluid around the baby.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "In a large multi-center trial involving prenatal screening for Smith-Lemli-Opitz syndrome (SLOS), we evaluated maternal urine and serum steroid analysis as a non-invasive diagnostic alternative to amniotic fluid sterol analysis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "A blood test for cholesterol levels is a key way to confirm the diagnosis, as high 7-dehydrocholesterol is a specific sign.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The clinical diagnosis of SLOS is confirmed by demonstrating an abnormally elevated concentration of the cholesterol precursor, 7DHC, in serum or other tissues, or by the presence of two DHCR7 mutations."
+        }
+      ],
+      "name": "Other conditions with similar features"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Cholesterol can be given to try to raise the body's cholesterol levels. Some studies have seen improvements in growth and behaviour, but other studies have not found it helps with development.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Clinical benefits of therapy were seen in all patients, irrespective of age at onset of treatment, or severity of cholesterol defect. Effects of treatment included improved growth, more rapid developmental progress, and a lessening of problem behaviors."
+        },
+        {
+          "src": "S21",
+          "quote": "These results suggest that cholesterol supplementation in its current form does not improve the developmental progress of children and adolescents with SLOS."
+        }
+      ],
+      "name": "Cholesterol supplementation",
+      "use": "To raise cholesterol levels",
+      "watch": "Evidence on its effect on development is mixed.",
+      "standing": "In use"
+    },
+    {
+      "text": "Antioxidants, such as vitamin E, are being studied.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Therapeutic options are also reviewed, with particular emphasis on cholesterol supplementation, cholic acid, and experimental treatments such as vitamin E supplementation, statin therapy, gene therapy, and liver transplantation."
+        }
+      ],
+      "name": "Antioxidants (e.g. Vitamin E)",
+      "use": "Experimental treatment",
+      "watch": "This is an experimental treatment.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: DHCR7."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Preimplantation genetic diagnosis has been used to allow transfer of mutation-free embryos and successful pregnancies.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "This is the first report of preimplantation genetic diagnosis for Smith-Lemli-Opitz syndrome, allowing transfer of mutation-free embryos and successful pregnancies."
+        }
+      ],
+      "q": "What testing is available for the family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Behavioural challenges, such as self-injurious behaviour, can be part of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Self-injurious behavior: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Autism: Frequent (79-30%)."
+        }
+      ],
+      "title": "Behaviour"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does cholesterol treatment help with development?",
+      "a": {
+        "text": "Some early studies found that giving cholesterol led to improvements in growth and development.",
+        "evidence": [
+          {
+            "src": "S17",
+            "quote": "Clinical benefits of therapy were seen in all patients, irrespective of age at onset of treatment, or severity of cholesterol defect. Effects of treatment included improved growth, more rapid developmental progress, and a lessening of problem behaviors."
+          }
+        ]
+      },
+      "b": {
+        "text": "A study found that cholesterol treatment did not improve developmental progress over time.",
+        "evidence": [
+          {
+            "src": "S21",
+            "quote": "These results suggest that cholesterol supplementation in its current form does not improve the developmental progress of children and adolescents with SLOS."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What tests were done to confirm the diagnosis?",
+        "What does the level of 7-dehydrocholesterol tell us about the severity?",
+        "Can we have genetic testing for the whole family?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the goals of giving cholesterol and bile acids?",
+        "How will we know if the treatment is working?",
+        "Are there any clinical trials we could join?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "What kind of support can we get for feeding and development?",
+        "Who can help us with behavioural challenges?",
+        "What should we watch for as my child gets older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood whether the main problem is the low cholesterol or the build-up of other chemicals, or a mix of both.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "One of the unresolved questions in SLOS is whether the symptoms observed could arise due to reduction in cholesterol or elevation of 7-DHC (and its derivatives including oxysterols) levels or a combination of both."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for the condition yet.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "There is no cure for this devastating disease, but certain interventions can lead to an improved quality of life, and stabilization of progressive problems for these complex patients."
+        }
+      ]
+    }
+  ]
+}

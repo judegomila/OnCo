@@ -1,0 +1,486 @@
+{
+  "orpha": "799",
+  "slug": "schizencephaly",
+  "name": "Schizencephaly",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:799",
+      "url": "https://www.orpha.net/en/disease/detail/799",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Suwal 2024: Rare encounter: Adult-onset temporal lobe schizencephaly with septo-optic dysplasia - a case report on comprehensive diagnosis and management",
+      "url": "https://doi.org/10.1016/j.radcr.2024.02.094",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Braga 2018: Schizencephaly: A Review of 734 Patients",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2018.08.001",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Tylš 2019: Latent Schizencephaly With Psychotic Phenotype or Schizophrenia With Schizencephaly? A Case Report and Review of the Literature",
+      "url": "https://doi.org/10.1177/1550059418781119",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Zhang 2016: Successful surgery for refractory seizures associated with bilateral schizencephaly: two case reports and literature review",
+      "url": "https://doi.org/10.1007/s10072-016-2543-8",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Patwal 2022: Schizencephaly and the Neurodevelopmental Model of Psychosis",
+      "url": "https://doi.org/10.4103/0028-3886.344662",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Liu 2026: [A case of bilateral open-lip schizencephaly with West syndrome due to variant of PAFAH1B1 gene and literature review]",
+      "url": "https://doi.org/10.3760/cma.j.cn511374-2026-0302-00092",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Mellado 2010: Candidate gene sequencing of LHX2, HESX1, and SOX2 in a large schizencephaly cohort",
+      "url": "https://doi.org/10.1002/ajmg.a.33684",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Schizencephaly is a rare brain condition present from birth. It involves a gap in the brain's outer layer that is lined with brain tissue. This gap can cause movement problems, seizures, and learning difficulties, though some people have few or no symptoms.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Schizencephaly is an uncommon congenital disorder affecting cerebral cortical development, with an estimated incidence of approximately 1.5 per 100,000 live births. It is characterized by a cleft containing displaced gray matter that connects the cerebral hemisphere to the lateral ventricle"
+      },
+      {
+        "src": "S2",
+        "quote": "Clinical presentations vary, ranging from asymptomatic cases to neurocognitive dysfunction, microcephaly, focal seizures, strabismus, spasticity, and seizures."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "There are two main types of schizencephaly: closed-lip and open-lip. The open-lip type is more common, especially when it affects only one side of the brain. The cleft is most often found in the back of the frontal lobe and the parietal lobe, but can rarely occur in the temporal or occipital lobes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It was first described in 1887, and 2 types exist: closed lip (Type I) and open lip (Type II). Type II is more common, especially in unilateral cases. Typically, it affects the posterior frontal and parietal lobes, with isolated occurrences in the temporal or occipital lobe being extremely rare"
+        }
+      ]
+    },
+    {
+      "text": "The symptoms of schizencephaly vary widely. A large review of 734 patients found that around 90% had movement problems, such as weakness or stiffness on one side of the body (hemiparesis) or all four limbs (tetraplegia). About 77.5% had learning or cognitive difficulties, and 67.5% had epilepsy. More severe cases are associated with clefts that affect both sides of the brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most patients had neurological impairments including motor (90.0%) or cognitive (77.5%) dysfunctions. Bilateral clefts, motor impairment, microcephaly, and corpus callosum agenesis were strongly associated with neurocognitive impairment."
+        },
+        {
+          "src": "S2",
+          "quote": "A recent comprehensive review by Braga et al. spanning 40 years and encompassing 734 cases of schizencephaly revealed that the predominant and most debilitating issues are motor impairments, affecting around 90% of patients, ranging from hemiparesis to tetraplegia. Neurocognitive impairment is the second most common disability, affecting 77.5% of patients, with more severe cases associated with bilateral clefts. Epilepsy, the third most frequent manifestation, occurs in 67.5% of cases"
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is made using brain scans, with magnetic resonance imaging (MRI) being the most detailed and preferred method. MRI can clearly show the fluid-filled cleft and the grey matter lining it. In some cases, the condition is found before birth using ultrasound. An electroencephalogram (EEG), which records the brain's electrical activity, is often used to investigate seizures and can help locate the area of the brain causing them.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Schizencephaly is diagnosed using radiological methods like MRI, CT, or 2-dimensional ultrasonography. MRI shows a fluid-filled linear cleft with heterotrophic gray matter, while CT provides less detailed images. Prenatal suspicion may arise when clefts are visualized within the cerebral hemispheres using two- dimensional ultrasonography. EEG imaging demonstrates the epileptogenic zone, which is often the dysplastic cortex but can be situated not only within the cleft but also in its vicinity and the contralateral hemisphere"
+        }
+      ]
+    },
+    {
+      "text": "Management focuses on treating the symptoms. This typically involves anti-seizure medication to control epilepsy and rehabilitation therapies, such as physiotherapy and occupational therapy, to help with movement and development. For some people with severe, hard-to-control seizures, surgery to remove the area of the brain causing the seizures may be an option. If the condition is linked to an underactive pituitary gland, hormone replacement therapy may be needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Management involves conservative measures for seizure control and rehabilitation. Surgical intervention, such as ventricular shunt insertion, is indicated for concurrent hydrocephalus. In cases of intractable epilepsy, surgical resection of the epileptogenic zone can provide effective seizure control."
+        },
+        {
+          "src": "S2",
+          "quote": "Treatment for Schizencephaly with septo-optic dysplasia (SOD) may encompass hormone replacement therapy for an underdeveloped pituitary gland"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Schizencephaly is an uncommon congenital disorder affecting cerebral cortical development, with an estimated incidence of approximately 1.5 per 100,000 live births."
+        }
+      ],
+      "value": "1.5 per 100,000"
+    },
+    {
+      "text": "Movement problems",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A recent comprehensive review by Braga et al. spanning 40 years and encompassing 734 cases of schizencephaly revealed that the predominant and most debilitating issues are motor impairments, affecting around 90% of patients, ranging from hemiparesis to tetraplegia."
+        }
+      ],
+      "value": "90%"
+    },
+    {
+      "text": "Learning difficulties",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Neurocognitive impairment is the second most common disability, affecting 77.5% of patients, with more severe cases associated with bilateral clefts."
+        }
+      ],
+      "value": "77.5%"
+    },
+    {
+      "text": "Epilepsy",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Epilepsy, the third most frequent manifestation, occurs in 67.5% of cases"
+        }
+      ],
+      "value": "67.5%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During the seventh and eighth weeks of pregnancy, disruptions are implicated in the cause of the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This condition, occurring between 2 and 5 months of gestation, is mostly sporadic, with disruptions during the seventh and eighth gestational weeks implicated in its etiology"
+        }
+      ]
+    },
+    {
+      "text": "This disruption leads to the formation of a gap, or cleft, in the brain's outer layer. The edges of this gap are lined with brain tissue that did not move to the correct position.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is characterized by a cleft containing displaced gray matter that connects the cerebral hemisphere to the lateral ventricle"
+        }
+      ]
+    },
+    {
+      "text": "The cleft can affect the brain's ability to send and receive signals, which can lead to problems with movement, thinking, and control of the body.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinical presentations vary, ranging from asymptomatic cases to neurocognitive dysfunction, microcephaly, focal seizures, strabismus, spasticity, and seizures."
+        }
+      ]
+    },
+    {
+      "text": "The abnormal brain tissue can also become a focus for seizures, which are episodes of uncontrolled electrical activity in the brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "EEG imaging demonstrates the epileptogenic zone, which is often the dysplastic cortex but can be situated not only within the cleft but also in its vicinity and the contralateral hemisphere"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: The condition can sometimes be suspected on an ultrasound scan during pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prenatal suspicion may arise when clefts are visualized within the cerebral hemispheres using two- dimensional ultrasonography"
+        }
+      ],
+      "age": "Before birth",
+      "title": "Prenatal"
+    },
+    {
+      "text": "Infancy and early childhood: Symptoms often first appear in the first few years of life. A child may be found to have delays in reaching milestones, such as sitting up or walking, or may have their first seizures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Usually, schizencephaly presents in infancy or early childhood, typically before the age of 10, during investigations into the causes of seizure disorders or unexplained neurodevelopmental delays."
+        }
+      ],
+      "age": "Infancy and early childhood",
+      "title": "Early childhood"
+    },
+    {
+      "text": "In rare cases, especially with a small, 'closed-lip' cleft, a person may have few or no symptoms until adulthood. Seizures or other problems may then appear for the first time.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Closed lip schizencephaly may remain clinically quiescent until adulthood. Patients with small unilateral schizencephalies have a good developmental prognosis, particularly when the motor cortex is not involved"
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main feature is a cleft in the cerebral cortex. This can be associated with other brain differences, such as an underdeveloped or absent corpus callosum (the bridge between the brain's two halves).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is characterized by a cleft containing displaced gray matter that connects the cerebral hemisphere to the lateral ventricle"
+        },
+        {
+          "src": "S1",
+          "quote": "Aplasia/Hypoplasia of the corpus callosum: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Some people may have problems with their eyesight or the way their eyes move. This can include strabismus (where the eyes do not line up) or underdevelopment of the optic nerves, which can lead to reduced vision.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Strabismus: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Septo-optic dysplasia is a neurological condition characterized by the underdevelopment of the optic nerve and chiasma, along with the absence or rudimentary formation of the septum pellucidum"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The most common symptom is a problem with movement. This can range from weakness or stiffness on one side of the body (hemiparesis) to all four limbs (tetraplegia).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hemiparesis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Spastic tetraplegia: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "the predominant and most debilitating issues are motor impairments, affecting around 90% of patients, ranging from hemiparesis to tetraplegia."
+        }
+      ],
+      "part": "Movement",
+      "name": "Movement"
+    },
+    {
+      "text": "Many people have learning difficulties or intellectual disability. The severity can vary, and is often more significant when the cleft affects both sides of the brain.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Neurocognitive impairment is the second most common disability, affecting 77.5% of patients, with more severe cases associated with bilateral clefts."
+        }
+      ],
+      "part": "Thinking and learning",
+      "name": "Thinking and learning"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The main way to diagnose schizencephaly is with a brain scan. Magnetic resonance imaging (MRI) is the best test, as it can clearly show the fluid-filled cleft and the grey matter lining it. A CT scan can also be used but provides less detail.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Schizencephaly is diagnosed using radiological methods like MRI, CT, or 2-dimensional ultrasonography. MRI shows a fluid-filled linear cleft with heterotrophic gray matter, while CT provides less detailed images"
+        }
+      ]
+    },
+    {
+      "text": "The condition can sometimes be found before a baby is born. A routine ultrasound scan may show a cleft in the developing brain, which can lead to a diagnosis after birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prenatal suspicion may arise when clefts are visualized within the cerebral hemispheres using two- dimensional ultrasonography"
+        }
+      ]
+    },
+    {
+      "text": "An electroencephalogram (EEG) can help doctors find the area of the brain that is causing seizures, which is often the abnormal cortex near the cleft.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "EEG imaging demonstrates the epileptogenic zone, which is often the dysplastic cortex but can be situated not only within the cleft but also in its vicinity and the contralateral hemisphere"
+        }
+      ]
+    },
+    {
+      "text": "Closed-lip schizencephaly can stay quiet until a person is an adult. People with small one-sided schizencephalies often do well in their development, especially if the part of the brain that controls movement is not affected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Closed lip schizencephaly may remain clinically quiescent until adulthood. Patients with small unilateral schizencephalies have a good developmental prognosis, particularly when the motor cortex is not involved"
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Conservative measures for seizure control are part of management for people with schizencephaly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Management involves conservative measures for seizure control and rehabilitation."
+        }
+      ],
+      "name": "Anti-seizure medication",
+      "use": "To control seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Rehabilitation is part of management for people with schizencephaly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Management involves conservative measures for seizure control and rehabilitation."
+        }
+      ],
+      "name": "Rehabilitation",
+      "use": "Part of management",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For people with severe, hard-to-control seizures, surgery to remove the area of the brain causing the seizures (the epileptogenic zone) may be considered. This can provide effective seizure control.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In cases of intractable epilepsy, surgical resection of the epileptogenic zone can provide effective seizure control"
+        },
+        {
+          "src": "S5",
+          "quote": "Patients suffering from refractory seizures secondary to schizencephaly should be considered for surgical treatment."
+        }
+      ],
+      "name": "Surgery to remove the seizure-causing area",
+      "use": "For severe, hard-to-control seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If the schizencephaly is associated with an underdeveloped pituitary gland, hormone replacement therapy may be needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment for Schizencephaly with septo-optic dysplasia (SOD) may encompass hormone replacement therapy for an underdeveloped pituitary gland"
+        }
+      ],
+      "name": "Hormone replacement therapy",
+      "use": "For an underdeveloped pituitary gland",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If the condition is linked to a build-up of fluid in the brain (hydrocephalus), a ventricular shunt may be surgically inserted.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surgical intervention, such as ventricular shunt insertion, is indicated for concurrent hydrocephalus"
+        }
+      ],
+      "name": "Ventricular shunt",
+      "use": "For hydrocephalus (build-up of fluid in the brain)",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Schizencephaly is usually a sporadic condition, which means it happens by chance and is not inherited from a parent. It has been linked to changes in certain genes, and some cases have been found to be caused by a new genetic change that was not present in either parent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This condition, occurring between 2 and 5 months of gestation, is mostly sporadic, with disruptions during the seventh and eighth gestational weeks implicated in its etiology"
+        },
+        {
+          "src": "S8",
+          "quote": "Trio whole-exome sequencing identified a de novo heterozygous NM_000430.4: c.703_704delAG (p.Glu235Metfs*20) frameshift variant in the PAFAH1B1 gene. Sanger sequencing confirmed that neither parent carried this variant."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    },
+    {
+      "text": "Because the condition is mostly sporadic, it usually happens by chance and is not inherited from a parent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This condition, occurring between 2 and 5 months of gestation, is mostly sporadic, with disruptions during the seventh and eighth gestational weeks implicated in its etiology"
+        }
+      ],
+      "q": "What are the chances of having another child with this condition?"
+    }
+  ],
+  "living": [
+    {
+      "text": "While not a direct symptom of the brain malformation, some people with schizencephaly have been reported to develop psychiatric conditions, such as schizophrenia-like disorders, later in life. This is rare, but it is important for families and doctors to be aware of the possibility.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We conclude that schizencephaly in our patient was at first asymptomatic and later developed into clinically manifest schizophrenia-like disorder."
+        },
+        {
+          "src": "S7",
+          "quote": "Till now, a handful of case reports associating schizencephaly with psychiatric manifestations have been reported."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What type of schizencephaly does my child have, and where is the clocated?",
+        "Are there any other conditions, like septo-optic dysplasia, that are also present?",
+        "What does the MRI scan show, and what does that mean for my child's development?"
+      ]
+    },
+    {
+      "when": "About treatment and support",
+      "qs": [
+        "What are the goals of the anti-seizure medication, and how will we know if it is working?",
+        "What kind of therapy (physio, speech, etc.) would be most helpful for my child right now?",
+        "Who is the best person to contact if my child's seizures change or get worse?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What are the realistic expectations for my child's development and independence?",
+        "What are the chances of my other children, or future children, being affected?",
+        "What support groups or resources are available for families in our area?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not fully know what causes schizencephaly. In a large group of patients, researchers did not find harmful changes in three genes they had looked at. This suggests that other genes, or factors outside the genes that affect genes important for brain development, may be the cause.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "No pathogenic mutations were observed, suggesting that other genes or non-genetic factors influencing genes critical to brain development must be responsible for schizencephaly."
+        }
+      ]
+    }
+  ]
+}

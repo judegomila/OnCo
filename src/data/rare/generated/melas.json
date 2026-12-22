@@ -1,0 +1,627 @@
+{
+  "orpha": "550",
+  "slug": "melas",
+  "name": "MELAS",
+  "synonyms": [
+    "Mitochondrial encephalomyopathy, lactic acidosis and stroke-like episodes",
+    "Mitochondrial encephalopathy, lactic acidosis, and stroke-like episodes",
+    "Mitochondrial myopathy, encephalopathy, lactic acidosis and stroke-like episodes"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:550",
+      "url": "https://www.orpha.net/en/disease/detail/550",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Na 2024: Diagnosis and Management of Mitochondrial Encephalopathy, Lactic Acidosis, and Stroke-like Episodes Syndrome",
+      "url": "https://doi.org/10.3390/biom14121524",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Al 2022: Reversal of Stroke-Like Episodes With L-Arginine and Meticulous Perioperative Management of Renal Transplantation in a Patient With Mitochondrial Encephalomyopathy, Lactic Acidosis and Stroke-Like Episodes (MELAS) Syndrome. Case Report",
+      "url": "https://doi.org/10.1177/19418744211000512",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Aladashvili 2025: Acute Management of Neurological Events in Mitochondrial Encephalomyopathy, Lactic Acidosis, and Stroke-Like Episodes (MELAS) Syndrome: A Case Report",
+      "url": "https://doi.org/10.7759/cureus.83959",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Stefanetti 2022: l-Arginine in Mitochondrial Encephalopathy, Lactic Acidosis, and Stroke-like Episodes: A Systematic Review",
+      "url": "https://doi.org/10.1212/wnl.0000000000200299",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Argudo 2022: Arginine for the Treatment of Mitochondrial Encephalopathy, Lactic Acidosis, and Stroke-Like Episodes: A Systematic Review",
+      "url": "https://doi.org/10.7759/cureus.32709",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "El-Hattab 2017: Assessment of Nitric Oxide Production in Mitochondrial Encephalomyopathy, Lactic Acidosis, and Stroke-Like Episodes Syndrome with the Use of a Stable Isotope Tracer Infusion Technique",
+      "url": "https://doi.org/10.3945/jn.117.248435",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Murakami 2017: [MELAS: Mitochondrial Encephalomyopathy, Lactic Acidosis and Stroke-Like Episodes]",
+      "url": "https://doi.org/10.11477/mf.1416200650",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Yokoyama 2016: [A case of rhabdomyolysis after status epilepticus without stroke-like episodes in mitochondrial myopathy, encephalopathy, lactic acidosis, and stroke-like episodes]",
+      "url": "https://doi.org/10.5692/clinicalneurol.cn-000834",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Zhang 2026: Late-onset mitochondrial encephalomyopathy lactic acidosis and stroke-like episodes with chronic intestinal pseudo-obstruction: a case-based review",
+      "url": "https://doi.org/10.3389/fmolb.2026.1857438",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Suzuki 1994: Pancreatic beta-cell secretory defect associated with mitochondrial point mutation of the tRNA(LEU(UUR)) gene: a study in seven families with mitochondrial encephalomyopathy, lactic acidosis and stroke-like episodes (MELAS)",
+      "url": "https://doi.org/10.1007/bf00404339",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Abe 1999: Effect of coenzyme Q10 in patients with mitochondrial myopathy, encephalopathy, lactic acidosis, and stroke-like episodes (MELAS): evaluation by noninvasive tissue oximetry",
+      "url": "https://doi.org/10.1016/s0022-510x(98)00296-2",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Yanagawa 1998: Mitochondrial myopathy, encephalopathy, lactic acidosis, and stroke-like episodes with deterioration during pregnancy",
+      "url": "https://doi.org/10.2169/internalmedicine.37.780",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Balachandran 2021: Mitochondrial encephalomyopathy, lactic acidosis and stroke-like episodes (MELAS) syndrome in pregnancy",
+      "url": "https://doi.org/10.1136/bcr-2020-235111",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "MELAS is a mitochondrial disorder. It affects the mitochondria, the tiny parts inside cells that make energy. It can bring stroke-like episodes, seizures, weak muscles, and high lactic acid in the blood.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Mitochondrial encephalopathy, lactic acidosis, and stroke-like episodes (MELAS) syndrome is a complex mitochondrial disorder characterized by a wide range of systemic manifestations. Key clinical features include recurrent stroke-like episodes, seizures, lactic acidosis, muscle weakness, exercise intolerance, sensorineural hearing loss, diabetes, and progressive neurological decline."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "MELAS is a complex mitochondrial disorder most commonly associated with changes in mitochondrial DNA. The m.3243A>G mutation in the MT-TL1 gene is the most common cause. These changes impair mitochondria from making proteins correctly. This leads to faulty oxidative phosphorylation and a lack of energy in cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "MELAS is most commonly associated with mutations in mitochondrial DNA, particularly the m.3243A>G mutation in the MT-TL1 gene, which encodes tRNALeu (CUR). These mutations impair mitochondrial protein synthesis, leading to defective oxidative phosphorylation and energy failure at the cellular level."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms and how serious they are differ greatly between patients. Main signs include repeated stroke-like episodes, seizures, lactic acidosis, weak muscles, low tolerance for exercise, hearing loss, diabetes, and worsening brain function.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The clinical presentation and severity vary widely among patients, but the syndrome often results in significant morbidity and reduced life expectancy because of progressive neurological deterioration."
+        },
+        {
+          "src": "S3",
+          "quote": "Key clinical features include recurrent stroke-like episodes, seizures, lactic acidosis, muscle weakness, exercise intolerance, sensorineural hearing loss, diabetes, and progressive neurological decline."
+        }
+      ]
+    },
+    {
+      "text": "Current care mostly focuses on conservative support. This includes anti-seizure drugs, arginine or citrulline supplements, high-dose taurine, and diet changes. However, these treatments do not fix the underlying genetic mutations. As a result, many patients still face a heavy disease burden.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Current management is largely focused on conservative care, including anti-seizure medications, arginine or citrulline supplementation, high-dose taurine, and dietary therapies. However, these therapies do not address the underlying genetic mutations, leaving many patients with substantial disease burden."
+        }
+      ]
+    },
+    {
+      "text": "New experimental treatments, like gene therapy and mitochondrial replacement, aim to fix the underlying genetic defects. They offer possible cures. More research is vital to understand MELAS pathophysiology, improve current therapies, and create new treatments. These may significantly improve patient outcomes and extend survival.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Emerging experimental treatments, such as gene therapy and mitochondrial replacement techniques, aim to correct the underlying genetic defects and offer potential curative strategies. Further research is essential to understand the pathophysiology of MELAS, optimize current therapies, and develop novel treatments that may significantly improve patient outcomes and extend survival."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common mutation",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "MELAS is most commonly associated with mutations in mitochondrial DNA, particularly the m.3243A>G mutation in the MT-TL1 gene, which encodes tRNALeu (CUR)."
+        }
+      ],
+      "value": "m.3243A>G"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Mitochondrial encephalomyopathy, lactic acidosis and stroke like episodes (MELAS) syndrome is a maternally inherited mitochondrial disorder with recurrent non-arterial distribution stroke-like episodes (SLEs)."
+        }
+      ],
+      "value": "Maternal"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "value": "Childhood to Adult"
+    },
+    {
+      "text": "Prevalence in Japan",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Japan: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in mitochondrial DNA, often the m.3243A>G mutation, is passed from the mother to her children.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "MELAS is most commonly associated with mutations in mitochondrial DNA, particularly the m.3243A>G mutation in the MT-TL1 gene, which encodes tRNALeu (CUR)."
+        },
+        {
+          "src": "S4",
+          "quote": "Mitochondrial encephalomyopathy, lactic acidosis and stroke like episodes (MELAS) syndrome is a maternally inherited mitochondrial disorder with recurrent non-arterial distribution stroke-like episodes (SLEs)."
+        }
+      ]
+    },
+    {
+      "text": "The mutation impairs the mitochondria's ability to make proteins, which leads to defective energy production in cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These mutations impair mitochondrial protein synthesis, leading to defective oxidative phosphorylation and energy failure at the cellular level."
+        }
+      ]
+    },
+    {
+      "text": "The condition can progress, leading to a decline in neurological function.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The clinical presentation and severity vary widely among patients, but the syndrome often results in significant morbidity and reduced life expectancy because of progressive neurological deterioration."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms can begin in childhood, including stroke-like episodes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        },
+        {
+          "src": "S4",
+          "quote": "A 17 yr old boy with MELAS (m.3243A>G tRNA Leu(UUR) ) presented with SLEs at ages 8 and 10 yrs."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "The condition can also present in adolescence.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    },
+    {
+      "text": "MELAS can be found in adults. It may start in childhood or the teenage years. It is rare in people over 40.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        },
+        {
+          "src": "S18",
+          "quote": "Mitochondrial Encephalomyopathy Lactic Acidosis and Stroke-like episodes (MELAS) is rare in people over 40 years of age, and gastrointestinal complications of MELAS are also rare, especially Chronic Intestinal Pseudo-Obstruction (CIPO)."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Stroke-like episodes, seizures, and progressive neurological decline are key features of MELAS. A stroke-like episode can cause weakness on one side of the body and speech difficulties.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Key clinical features include recurrent stroke-like episodes, seizures, lactic acidosis, muscle weakness, exercise intolerance, sensorineural hearing loss, diabetes, and progressive neurological decline."
+        },
+        {
+          "src": "S4",
+          "quote": "At 11 yrs, he suffered a third SLE involving left parietotemporal lobes with dense right hemiplegia and aphasia persistent for 1 week without improvement."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Muscle weakness is very frequent in MELAS.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Muscle weakness: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "Sensorineural hearing loss is a common feature of MELAS.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Key clinical features include recurrent stroke-like episodes, seizures, lactic acidosis, muscle weakness, exercise intolerance, sensorineural hearing loss, diabetes, and progressive neurological decline."
+        },
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "Diabetes mellitus is a frequent feature.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Key clinical features include recurrent stroke-like episodes, seizures, lactic acidosis, muscle weakness, exercise intolerance, sensorineural hearing loss, diabetes, and progressive neurological decline."
+        },
+        {
+          "src": "S1",
+          "quote": "Diabetes mellitus: Frequent (79-30%)."
+        }
+      ],
+      "part": "Pancreas",
+      "name": "Pancreas"
+    },
+    {
+      "text": "Kidney problems, including end-stage renal disease, can occur in some people with MELAS.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At 16 yrs he developed end-stage renal disease, due to MELAS, requiring hemodialysis and at 17 yrs he underwent cadaveric renal transplantation."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "MELAS is most often linked to changes in mitochondrial DNA. In one case, a high lactate/pyruvate ratio in the spinal fluid and A3243G changes in mitochondrial DNA led to the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "MELAS is most commonly associated with mutations in mitochondrial DNA, particularly the m.3243A>G mutation in the MT-TL1 gene, which encodes tRNALeu (CUR)."
+        },
+        {
+          "src": "S16",
+          "quote": "We suspected a mitochondrial disease because of a significant increase in the lactate/pyruvate ratio (24.1) in the spinal fluid, and identified A3243G mutations in mitochondrial DNA (heteroplasmy 20%) in peripheral white blood cells."
+        }
+      ]
+    },
+    {
+      "text": "Neuroimaging can show stroke-like episodes that do not follow the typical pattern of blood vessel distribution in the brain.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Stroke-like episodes in MELAS have the following features: 1) neurological deficits due to localization of lesions in the brain, 2) episodes often accompany epilepsy, 3) lesions do not follow the vascular supply area, 4) lesions are more often seen in the posterior brain than in the anterior brain, 5) lesions spread to an adjacent area in the brain, and 6) neurological symptoms often disappear together with imaging findings, but later relapse."
+        }
+      ]
+    },
+    {
+      "text": "Finding the genetic cause early can help doctors choose the right treatment and predict how the illness will progress.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Early genetic testing has important clinical significance for the treatment and prognosis of patients."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "MELAS can be mistaken for typical strokes. However, the pattern of brain lesions in MELAS does not follow the typical blood vessel distribution.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Stroke-like episodes in MELAS have the following features: 1) neurological deficits due to localization of lesions in the brain, 2) episodes often accompany epilepsy, 3) lesions do not follow the vascular supply area, 4) lesions are more often seen in the posterior brain than in the anterior brain, 5) lesions spread to an adjacent area in the brain, and 6) neurological symptoms often disappear together with imaging findings, but later relapse."
+        }
+      ],
+      "name": "Typical strokes"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "L-arginine is used to treat acute stroke-like episodes and to prevent future episodes. It has been shown to improve symptoms during acute attacks and may help prevent further stroke-like episodes by improving endothelial function.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Overall, IV arginine seems to be effective in improving symptoms during acute attacks of MELAS, while oral arginine supplementation increases endothelial function, preventing further stroke-like episodes."
+        },
+        {
+          "src": "S4",
+          "quote": "On high dose IV L-Arginine (L-Arg) (0.5 g/kg/day divided TID) he had rapid recovery within 48 hours and was rapidly weaned."
+        }
+      ],
+      "name": "L-arginine",
+      "use": "Acute stroke-like episodes and prevention",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Citrulline is used as an alternative to arginine for maintaining higher serum arginine concentrations with better tolerance. It supports nitric oxide synthesis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "He was transitioned to oral L-citrulline maintenance therapy which maintained higher serum arginine concentrations with better tolerance."
+        },
+        {
+          "src": "S14",
+          "quote": "Citrulline can be recycled into arginine, and therefore, both arginine and citrulline support NO synthesis."
+        }
+      ],
+      "name": "Citrulline",
+      "use": "Maintenance therapy to support nitric oxide synthesis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Anti-seizure medications are used as part of the conservative care for MELAS.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Current management is largely focused on conservative care, including anti-seizure medications, arginine or citrulline supplementation, high-dose taurine, and dietary therapies."
+        }
+      ],
+      "name": "Anti-seizure medications",
+      "use": "Management of seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "High-dose taurine is used as part of the conservative care for MELAS. It has been suggested for relief of clinical symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Current management is largely focused on conservative care, including anti-seizure medications, arginine or citrulline supplementation, high-dose taurine, and dietary therapies."
+        },
+        {
+          "src": "S15",
+          "quote": "With regard to treatment, L-arginine and taurine have recently been suggested for relief of clinical symptoms."
+        }
+      ],
+      "name": "High-dose taurine",
+      "use": "Relief of clinical symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Dietary therapies, such as a high-fat, low-carbohydrate diet, are used as part of the management of MELAS.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Current management is largely focused on conservative care, including anti-seizure medications, arginine or citrulline supplementation, high-dose taurine, and dietary therapies."
+        },
+        {
+          "src": "S7",
+          "quote": "Management included arginine supplementation, seizure medication optimization, and a high-fat, low-carbohydrate diet."
+        }
+      ],
+      "name": "Dietary therapies",
+      "use": "Management of MELAS",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In a small study of two people with MELAS, one person with a severe form showed a shift to a milder oxygen consumption pattern and lower lactate and pyruvate levels during exercise after coenzyme Q10 supplementation.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "We evaluated the effect of coenzyme Q10 supplementation to two patients with mitochondrial myopathy, encephalopathy, lactic acidosis, and stroke-like episodes (MELAS) by using noninvasive tissue oximetry with near-infrared spectra of hemoglobin from the quadriceps muscle during bicycle ergometer exercise."
+        },
+        {
+          "src": "S20",
+          "quote": "After coenzyme Q10 supplementation, the oxygen consumption pattern of the patient with the severe form shifted to the mild one, while that of the patient with mild form remained unchanged."
+        },
+        {
+          "src": "S20",
+          "quote": "The shift of the pattern to the mild form correlated well with reduction of the sum of the serum lactate and pyruvate content during exercise."
+        }
+      ],
+      "name": "Coenzyme Q10",
+      "use": "MELAS",
+      "watch": "Only two people were studied, so results are uncertain.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "MELAS is inherited in a mitochondrial pattern, which means it is passed from the mother to all of her children. The clinical presentation and severity vary widely among patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Mitochondrial encephalomyopathy, lactic acidosis and stroke like episodes (MELAS) syndrome is a maternally inherited mitochondrial disorder with recurrent non-arterial distribution stroke-like episodes (SLEs)."
+        },
+        {
+          "src": "S3",
+          "quote": "The clinical presentation and severity vary widely among patients, but the syndrome often results in significant morbidity and reduced life expectancy because of progressive neurological deterioration."
+        }
+      ],
+      "q": "How is MELAS inherited?"
+    },
+    {
+      "text": "Finding the genetic cause early can help doctors choose the right treatment and predict how the illness will progress.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Early genetic testing has important clinical significance for the treatment and prognosis of patients."
+        }
+      ],
+      "q": "What does genetic testing show?"
+    },
+    {
+      "text": "Family members of a person with MELAS may carry the mutation without having the full syndrome.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "We surveyed mitochondrial tRNA(LEU(UUR)) (3243) mutation in 7 mitochondrial encephalomyopathy, lactic acidosis and stroke-like episode (MELAS) families and identified 24 mutated subjects (7 MELAS probands and 17 non-MELAS relatives) as well as 11 non-mutant family members."
+        }
+      ],
+      "q": "What is the risk for family members?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy can be hard for women with MELAS. The body’s changes during pregnancy put more strain on the mitochondria. This can make the disease worse.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "The metabolic changes during pregnancy increase the stress on the mitochondrial function, particularly in patients with impaired mitochondrial function. Therefore pregnancy can aggravate mitochondrial diseases."
+        },
+        {
+          "src": "S25",
+          "quote": "In this case report, we discuss the presentation and management of a 39-year-old grand multiparous lady with MELAS syndrome, which was diagnosed prior to her eighth pregnancy, discuss potential implications of the condition in pregnancy and summarise the current guidelines for the management of this rare condition."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "MELAS can affect mental health. Some people have depression and anxiety.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Depression: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anxiety: Frequent (79-30%)."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "As people with MELAS get older, their nerve system may get worse over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The clinical presentation and severity vary widely among patients, but the syndrome often results in significant morbidity and reduced life expectancy because of progressive neurological deterioration."
+        }
+      ],
+      "title": "Getting older"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is L-arginine effective for treating MELAS?",
+      "a": {
+        "text": "Some studies suggest that L-arginine is effective in improving symptoms during acute attacks of MELAS and may help prevent further stroke-like episodes by improving endothelial function.",
+        "evidence": [
+          {
+            "src": "S13",
+            "quote": "Overall, IV arginine seems to be effective in improving symptoms during acute attacks of MELAS, while oral arginine supplementation increases endothelial function, preventing further stroke-like episodes."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other research, including a systematic review, suggests the current evidence for L-arginine is weak. It shows no clear clinical benefit for treating or preventing MELAS. Stronger controlled trials are needed to check if it works and is safe.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "The available evidence is of poor methodologic quality and classified as Level 5. IV and oral l-arginine confers no demonstrable clinical benefit in either the acute or prophylactic treatment of mitochondrial encephalopathy, lactic acidosis, and stroke-like episodes, with more robust controlled trials required to assess its efficacy and safety profile."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific mutation causes MELAS in my family member?",
+        "What are the expected symptoms and how will they change over time?",
+        "What tests will be needed to monitor the condition?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the benefits and risks of the recommended treatments?",
+        "How will we know if the treatment is working?",
+        "What should we do if a stroke-like episode occurs?"
+      ]
+    },
+    {
+      "when": "For family planning",
+      "qs": [
+        "What is the risk of passing the mutation to future children?",
+        "What genetic counseling options are available for our family?",
+        "How might pregnancy affect the condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The precise pathophysiology of stroke-like episodes in MELAS is still under investigation, with possible hypotheses including mitochondrial angiopathy, mitochondrial cytopathy, and neuron-astrocyte uncoupling.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "However, the precise pathophysiology of stroke-like episodes is under investigation, with possible hypotheses for these episodes including mitochondrial angiopathy, mitochondrial cytopathy, and neuron-astrocyte uncoupling."
+        }
+      ]
+    },
+    {
+      "text": "More research is needed to understand MELAS pathophysiology. It is also needed to improve current therapies and develop new treatments. These may significantly improve patient outcomes and extend survival.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Further research is essential to understand the pathophysiology of MELAS, optimize current therapies, and develop novel treatments that may significantly improve patient outcomes and extend survival."
+        }
+      ]
+    },
+    {
+      "text": "The best treatment options for patients with stroke-like episodes in the context of primary mitochondrial disease remain uncertain.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Stroke management in the context of primary mitochondrial disease is clinically challenging, and the best treatment options for patients with stroke-like episodes remain uncertain."
+        }
+      ]
+    }
+  ]
+}

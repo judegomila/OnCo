@@ -1,0 +1,513 @@
+{
+  "orpha": "3220",
+  "slug": "deafness-enamel-hypoplasia-nail-defects-syndrome",
+  "name": "Deafness-enamel hypoplasia-nail defects syndrome",
+  "synonyms": [
+    "Hearing loss-enamel hypoplasia-nail defects syndrome",
+    "Heimler syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3220",
+      "url": "https://www.orpha.net/en/disease/detail/3220",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Yap 2024: Management of oral manifestations of a child with Heimler Syndrome-2",
+      "url": "https://doi.org/10.1136/bcr-2023-257354",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Mechaussier 2020: Heimler Syndrome",
+      "url": "https://doi.org/10.1007/978-3-030-60204-8_7",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Miranda 2024: Ophthalmic Manifestations of Heimler Syndrome in Two Siblings With PEX1 Variants",
+      "url": "https://doi.org/10.3928/01913913-20230220-01",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Aziz 2026: A novel case of Heimler syndrome in a young child with compound heterozygous PEX26 mutations: clinical and genetic insights with literature review",
+      "url": "https://doi.org/10.1080/13816810.2026.2644211",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Theunis 2026: Late diagnosis of Heimler syndrome and review of the genetic and phenotypic spectrum",
+      "url": "https://doi.org/10.1080/13816810.2025.2568688",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Bilamge 2025: Heimler Syndrome: A Report of 2 Indian Children With Review of Literature",
+      "url": "https://doi.org/10.1177/08830738251335053",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "AlMoallem 2026: Heimler Syndrome Caused by Novel <i>PEX6</i> Variants: Clinical and Genetic Characterization in a Saudi Cohort",
+      "url": "https://doi.org/10.3390/genes17040360",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Heimler syndrome is a rare inherited condition that affects the ears, eyes, and teeth. It is a mild form of a group of disorders where small cell parts called peroxisomes do not form correctly. It is associated with hearing loss, eye problems, and weak tooth enamel.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Heimler syndrome is a rare syndrome associating sensorineural hearing loss with retinal dystrophy and amelogenesis imperfecta due to PEX1 or PEX6 biallelic pathogenic variations. This syndrome is one of the less severe forms of peroxisome biogenesis disorders."
+      },
+      {
+        "src": "S2",
+        "quote": "Heimler Syndrome 2 (HS-2) is a rare, autosomal recessive mild form of a peroxisomal biogenesis disorder."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Heimler syndrome is a very rare inherited condition. It is passed down in a recessive way, meaning a child needs two changed copies of a gene to be affected. It sits at the milder end of a group of disorders that affect peroxisomes, which are small structures inside cells. The condition is caused by changes in genes that help build peroxisomes. These changes are usually in PEX1 or PEX6, but can also be in PEX26 or PEX10. One review found fewer than 30 reported cases. Another review found 46 published cases where the gene changes were confirmed.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Heimler syndrome is an ultra-rare autosomal recessive disorder belonging to the spectrum of peroxisomal disorders. Heimler syndrome is characterized by sensorineural hearing loss, retinal dystrophy and dental anomalies. It is caused by hypomorphic mutations in peroxisomal biogenesis genes, namely PEX1, PEX6, PEX26, and PEX10. Fewer than 30 cases have been reported to date."
+        },
+        {
+          "src": "S6",
+          "quote": "Heimler syndrome is a rare autosomal recessive disorder at the mild end of the peroxisomal biogenesis disorders (PBDs), characterized by sensorineural hearing loss, amelogenesis imperfecta, and retinal dystrophy. Nail abnormalities affect a minority."
+        },
+        {
+          "src": "S6",
+          "quote": "Our literature review includes 46 published Heimler syndrome cases with confirmed molecular diagnoses."
+        }
+      ]
+    },
+    {
+      "text": "The core clinical features are sensorineural hearing loss, retinal dystrophy, and amelogenesis imperfecta (weak or missing tooth enamel). Nail abnormalities are present in a minority of cases. In one review, retinal dystrophy was predominantly of the rod-cone type with pigment clumping, present in 89% of reported cases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Heimler syndrome is a rare autosomal recessive disorder at the mild end of the peroxisomal biogenesis disorders (PBDs), characterized by sensorineural hearing loss, amelogenesis imperfecta, and retinal dystrophy. Nail abnormalities affect a minority."
+        },
+        {
+          "src": "S6",
+          "quote": "Retinal dystrophy, predominantly of the rod-cone type with pigment clumping, was present in 89% of reported cases, with macular edema noted in 40%."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often delayed because Heimler syndrome can look like other inherited conditions that affect the senses, especially Usher syndrome. In one study, two unrelated families from Saudi Arabia were first told their children had Usher syndrome. There are no blood tests that can diagnose Heimler syndrome. The condition also looks very similar to other syndromes.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Due to phenotypic overlap with other inherited sensory disorders, particularly Usher syndrome, diagnosis of this condition is frequently delayed."
+        },
+        {
+          "src": "S8",
+          "quote": "We investigated two unrelated Saudi families presenting with congenital hearing loss and retinal dystrophy who were initially diagnosed with Usher syndrome."
+        },
+        {
+          "src": "S7",
+          "quote": "Children presenting with similar phenotypes should be genetically tested for pathogenic variations of PEX1 and PEX6 genes, as there are currently no biochemical signatures available for diagnosing Heimler syndrome and significant clinical overlap with other syndromes."
+        }
+      ]
+    },
+    {
+      "text": "There is no clear link between the gene changes and the symptoms. The milder symptoms are thought to happen because the peroxisomes still work a little. This can happen if at least one gene change is a missense change, a leaky splice site change, or a stable truncated change. Abnormal levels of certain substances in the blood seem to be linked to worse development of the brain and nervous system.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There are no clear genotype-phenotype correlations, although residual peroxisomal function due to the presence of at least one missense, leaky splice site, or stable truncated allele explains the relatively mild phenotype for PBD."
+        },
+        {
+          "src": "S6",
+          "quote": "Serum peroxisomal metabolite abnormalities seem to correlate with worse neurodevelopmental outcomes."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: PEX1, PEX6."
+        },
+        {
+          "src": "S5",
+          "quote": "It is caused by hypomorphic mutations in peroxisomal biogenesis genes, namely PEX1, PEX6, PEX26, and PEX10."
+        }
+      ],
+      "value": "PEX1, PEX6, PEX26, PEX10"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "value": "Childhood"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Mutations in peroxisomal biogenesis genes (PEX1, PEX6, PEX26, or PEX10) lead to reduced but not absent peroxisomal function.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is caused by hypomorphic mutations in peroxisomal biogenesis genes, namely PEX1, PEX6, PEX26, and PEX10."
+        },
+        {
+          "src": "S6",
+          "quote": "residual peroxisomal function due to the presence of at least one missense, leaky splice site, or stable truncated allele explains the relatively mild phenotype for PBD."
+        }
+      ]
+    },
+    {
+      "text": "The reduced peroxisomal function affects multiple body systems, particularly the ears, eyes, and teeth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Heimler syndrome is a rare syndrome associating sensorineural hearing loss with retinal dystrophy and amelogenesis imperfecta due to PEX1 or PEX6 biallelic pathogenic variations."
+        }
+      ]
+    },
+    {
+      "text": "In the ears, this causes sensorineural hearing loss, often present from birth or before language development.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We report the case of a male infant born at 36 weeks of gestation with congenital bilateral sensorineural hearing loss, confirmed by abnormal auditory brainstem responses"
+        },
+        {
+          "src": "S6",
+          "quote": "Her medical history included prelingual hearing loss"
+        }
+      ]
+    },
+    {
+      "text": "In the eyes, it causes retinal dystrophy, often of the rod-cone type.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Retinal dystrophy, predominantly of the rod-cone type with pigment clumping, was present in 89% of reported cases"
+        },
+        {
+          "src": "S7",
+          "quote": "Ophthalmologic evaluation of both siblings revealed bilateral retinitis pigmentosa."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In one report, a baby born at 36 weeks had hearing loss in both ears from birth and was managed with early cochlear implants.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We report the case of a male infant born at 36 weeks of gestation with congenital bilateral sensorineural hearing loss, confirmed by abnormal auditory brainstem responses and managed with early bilateral cochlear implantation."
+        }
+      ],
+      "age": "Birth/Infancy",
+      "title": "Birth/Infancy"
+    },
+    {
+      "text": "Hearing loss and vision problems may become apparent. A 6-year-old boy presented with global developmental delay, progressive hearing loss, and night blindness. Dental problems such as enamel hypoplasia may be noticed in school-aged children.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "A 6-year-old boy, second born to nonconsanguineous parents, presented with global developmental delay, progressive hearing loss, and night blindness."
+        },
+        {
+          "src": "S2",
+          "quote": "A school-aged male presented to the dental department with a chief complaint of a lack of enamel on multiple teeth."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In adulthood, hearing loss and vision loss may stay fairly stable. A 67-year-old woman was first told she had a form of retinal dystrophy called non-syndromic retinitis pigmentosa in her fifties. Her hearing loss and vision loss stayed fairly stable up to her last check-up.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We present a 67-year-old woman diagnosed with non-syndromic retinitis pigmentosa in her fifties, who was later found to carry compound heterozygous variants in the PEX6 gene."
+        },
+        {
+          "src": "S6",
+          "quote": "Hearing loss and vision loss remained relatively stable up to last consultation."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Sensorineural hearing loss is a core feature. In one report, a baby had hearing loss in both ears from birth. In another, a woman had hearing loss before she could speak.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We report the case of a male infant born at 36 weeks of gestation with congenital bilateral sensorineural hearing loss, confirmed by abnormal auditory brainstem responses and managed with early bilateral cochlear implantation."
+        },
+        {
+          "src": "S6",
+          "quote": "Her medical history included prelingual hearing loss"
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "Retinal dystrophy is present in 89% of reported cases, predominantly of the rod-cone type with pigment clumping. Macular edema was noted in 40%. The ocular phenotype is variable.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Retinal dystrophy, predominantly of the rod-cone type with pigment clumping, was present in 89% of reported cases, with macular edema noted in 40%."
+        },
+        {
+          "src": "S4",
+          "quote": "Review of the literature shows that ocular phenotype is variable in patients with Heimler syndrome."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Nail abnormalities affect a minority of cases. They can include brittle nails and abnormal nail morphology.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Nail abnormalities affect a minority."
+        },
+        {
+          "src": "S6",
+          "quote": "Her medical history included prelingual hearing loss, early tooth decay, and brittle nails that were deemed unrelated for decades."
+        }
+      ],
+      "part": "Nails",
+      "name": "Nails"
+    },
+    {
+      "text": "Some cases have reported problems with brain and nervous system development. Abnormal levels of certain substances in the blood seem to be linked to worse development of the brain and nervous system. In one case, a brain scan (MRI) showed bright areas on certain types of images. These areas were in the back part of the corpus callosum and in the white matter around the side ventricles. There was no sign of restricted water movement in these areas.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Serum peroxisomal metabolite abnormalities seem to correlate with worse neurodevelopmental outcomes."
+        },
+        {
+          "src": "S7",
+          "quote": "Brain magnetic resonance imaging (MRI) of the index child revealed T2-weighted and fluid-attenuated inversion recovery hyperintensity involving the splenium of the corpus callosum, bilateral periatrial white matter without diffusion restriction."
+        }
+      ],
+      "part": "Brain/Nervous system",
+      "name": "Brain/Nervous system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made through genetic testing, such as whole-exome sequencing, identifying biallelic pathogenic variants in PEX1 or PEX6. There are currently no biochemical signatures available for diagnosing Heimler syndrome.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Children presenting with similar phenotypes should be genetically tested for pathogenic variations of PEX1 and PEX6 genes, as there are currently no biochemical signatures available for diagnosing Heimler syndrome and significant clinical overlap with other syndromes."
+        },
+        {
+          "src": "S8",
+          "quote": "Whole-exome sequencing (WES) was conducted to identify the underlying genetic cause, followed by variant filtering and in silico pathogenicity prediction."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is frequently delayed because the condition overlaps with other inherited sensory disorders, particularly Usher syndrome. In one study, two unrelated Saudi families were initially diagnosed with Usher syndrome before genetic testing identified PEX6 variants.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Due to phenotypic overlap with other inherited sensory disorders, particularly Usher syndrome, diagnosis of this condition is frequently delayed."
+        },
+        {
+          "src": "S8",
+          "quote": "We investigated two unrelated Saudi families presenting with congenital hearing loss and retinal dystrophy who were initially diagnosed with Usher syndrome."
+        }
+      ]
+    },
+    {
+      "text": "A 67-year-old woman was first told she had a form of retinal dystrophy called non-syndromic retinitis pigmentosa in her fifties. Later, genetic testing found two different changes in the PEX6 gene. Her hearing loss and brittle nails had been thought to be unrelated for many years. This shows that doctors should consider syndromic disorders when looking at retinal dystrophy in older adults.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We present a 67-year-old woman diagnosed with non-syndromic retinitis pigmentosa in her fifties, who was later found to carry compound heterozygous variants in the PEX6 gene."
+        },
+        {
+          "src": "S6",
+          "quote": "Her medical history included prelingual hearing loss, early tooth decay, and brittle nails that were deemed unrelated for decades."
+        },
+        {
+          "src": "S6",
+          "quote": "We underscore the importance to include syndromic disorders in the differential diagnosis of retinal dystrophy in older adults."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Heimler syndrome can be mistaken for Usher syndrome because both involve hearing loss and retinal dystrophy. In one study, two unrelated Saudi families were initially diagnosed with Usher syndrome before whole-exome sequencing identified PEX6 variants. The key difference is that Heimler syndrome also involves dental enamel problems (amelogenesis imperfecta) and is caused by peroxisomal biogenesis gene mutations.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Due to phenotypic overlap with other inherited sensory disorders, particularly Usher syndrome, diagnosis of this condition is frequently delayed."
+        },
+        {
+          "src": "S8",
+          "quote": "We investigated two unrelated Saudi families presenting with congenital hearing loss and retinal dystrophy who were initially diagnosed with Usher syndrome."
+        },
+        {
+          "src": "S8",
+          "quote": "Clinically, affected individuals presented with congenital sensorineural hearing loss, pigmentary retinal dystrophy with electrophysiological evidence of cone-rod dysfunction, enamel abnormalities consistent with amelogenesis imperfecta, and mild dysmorphic facial features, supporting a diagnosis within the Heimler syndrome spectrum."
+        }
+      ],
+      "name": "Usher syndrome"
+    },
+    {
+      "text": "A 67-year-old woman was first told she had a form of retinal dystrophy called non-syndromic retinitis pigmentosa in her fifties. Later, genetic testing found two different changes in the PEX6 gene. Her hearing loss and brittle nails had been thought to be unrelated for many years.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We present a 67-year-old woman diagnosed with non-syndromic retinitis pigmentosa in her fifties, who was later found to carry compound heterozygous variants in the PEX6 gene."
+        },
+        {
+          "src": "S6",
+          "quote": "Her medical history included prelingual hearing loss, early tooth decay, and brittle nails that were deemed unrelated for decades."
+        }
+      ],
+      "name": "Non-syndromic retinitis pigmentosa"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Heimler syndrome is inherited in an autosomal recessive pattern. This means a person needs two copies of the mutated gene (one from each parent) to have the condition. Parents are typically carriers with one copy of the mutation and do not have the condition themselves. In one case, both siblings were diagnosed, and the parents were heterozygous carriers of the variant.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S4",
+          "quote": "Genetic analysis identified homozygosity for the pathogenic variant c.2528G>A p.(Gly843Asp) in the PEX1 gene in both siblings. The parents were heterozygous carriers of the variant."
+        }
+      ],
+      "q": "Inheritance pattern"
+    }
+  ],
+  "living": [
+    {
+      "text": "A 67-year-old woman was diagnosed in her fifties. This suggests that people with Heimler syndrome can live into adulthood and beyond. Her hearing loss and vision loss stayed fairly stable up to her last check-up.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We present a 67-year-old woman diagnosed with non-syndromic retinitis pigmentosa in her fifties, who was later found to carry compound heterozygous variants in the PEX6 gene."
+        },
+        {
+          "src": "S6",
+          "quote": "Hearing loss and vision loss remained relatively stable up to last consultation."
+        }
+      ],
+      "title": "Work"
+    },
+    {
+      "text": "Some cases have reported global developmental delay. Serum peroxisomal metabolite abnormalities seem to correlate with worse neurodevelopmental outcomes.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "A 6-year-old boy, second born to nonconsanguineous parents, presented with global developmental delay, progressive hearing loss, and night blindness."
+        },
+        {
+          "src": "S6",
+          "quote": "Serum peroxisomal metabolite abnormalities seem to correlate with worse neurodevelopmental outcomes."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "Could my child's hearing loss and eye problems be related to a genetic condition like Heimler syndrome?",
+        "What genetic tests should we do to confirm or rule out Heimler syndrome?",
+        "If the diagnosis is confirmed, what does that mean for my child's long-term health?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What is the best plan for managing my child's hearing loss, and is a cochlear implant an option?",
+        "How often should my child see a dentist, and what kind of dental treatment will they need for enamel problems?",
+        "What kind of eye care and visual rehabilitation should we expect, and how often should eye checks happen?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance that my other children or future children could have Heimler syndrome?",
+        "Should my siblings or other family members be tested for carrier status?",
+        "What support is available for us as a family, and who can we talk to about genetic counseling?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There are no clear genotype-phenotype correlations in Heimler syndrome.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There are no clear genotype-phenotype correlations"
+        }
+      ]
+    },
+    {
+      "text": "There are currently no biochemical signatures available for diagnosing Heimler syndrome.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "there are currently no biochemical signatures available for diagnosing Heimler syndrome"
+        }
+      ]
+    },
+    {
+      "text": "The ocular phenotype is variable in patients with Heimler syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Review of the literature shows that ocular phenotype is variable in patients with Heimler syndrome."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,734 @@
+{
+  "orpha": "43",
+  "slug": "x-linked-adrenoleukodystrophy",
+  "name": "X-linked adrenoleukodystrophy",
+  "synonyms": [
+    "ALD",
+    "X-ALD",
+    "X-linked ALD"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:43",
+      "url": "https://www.orpha.net/en/disease/detail/43",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Engelen 2012: X-linked adrenoleukodystrophy (X-ALD): clinical presentation and guidelines for diagnosis, follow-up and management",
+      "url": "https://doi.org/10.1186/1750-1172-7-51",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Vogel 2015: Newborn screening for X-linked adrenoleukodystrophy in New York State: diagnostic protocol, surveillance protocol and treatment guidelines",
+      "url": "https://doi.org/10.1016/j.ymgme.2015.02.002",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Mallack 2021: MRI surveillance of boys with X-linked adrenoleukodystrophy identified by newborn screening: Meta-analysis and consensus guidelines",
+      "url": "https://doi.org/10.1002/jimd.12356",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Moser 1995: Dietary management of X-linked adrenoleukodystrophy",
+      "url": "https://doi.org/10.1146/annurev.nu.15.070195.002115",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Kloesel 2020: Anesthetic management of pediatric patients diagnosed with X-linked adrenoleukodystrophy: A single-center experience",
+      "url": "https://doi.org/10.1111/pan.13786",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Schönfeld 2016: Brain Lipotoxicity of Phytanic Acid and Very Long-chain Fatty Acids. Harmful Cellular/Mitochondrial Activities in Refsum Disease and X-Linked Adrenoleukodystrophy",
+      "url": "https://doi.org/10.14336/ad.2015.0823",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Burtman 2016: Endocrine Dysfunction in X-Linked Adrenoleukodystrophy",
+      "url": "https://doi.org/10.1016/j.ecl.2016.01.003",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Mallack 2019: The Landscape of Hematopoietic Stem Cell Transplant and Gene Therapy for X-Linked Adrenoleukodystrophy",
+      "url": "https://doi.org/10.1007/s11940-019-0605-y",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Cappa 2023: X-linked adrenoleukodystrophy and primary adrenal insufficiency",
+      "url": "https://doi.org/10.3389/fendo.2023.1309053",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Manor 2021: ABCD1 and X-linked adrenoleukodystrophy: A disease with a markedly variable phenotype showing conserved neurobiology in animal models",
+      "url": "https://doi.org/10.1002/jnr.24953",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Palakuzhiyil 2020: Deciphering the modifiers for phenotypic variability of X-linked adrenoleukodystrophy",
+      "url": "https://doi.org/10.4331/wjbc.v11.i3.99",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Engelen 2014: X-linked adrenoleukodystrophy in women: a cross-sectional cohort study",
+      "url": "https://doi.org/10.1093/brain/awt361",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Mahmood 2007: Survival analysis of haematopoietic cell transplantation for childhood cerebral X-linked adrenoleukodystrophy: a comparison study",
+      "url": "https://doi.org/10.1016/s1474-4422(07)70177-1",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Huffnagel 2019: The Natural History of Adrenal Insufficiency in X-Linked Adrenoleukodystrophy: An International Collaboration",
+      "url": "https://doi.org/10.1210/jc.2018-01307",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Cartier 2012: Lentiviral hematopoietic cell gene therapy for X-linked adrenoleukodystrophy",
+      "url": "https://doi.org/10.1016/b978-0-12-386509-0.00010-7",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "van 1999: Progression of abnormalities in adrenomyeloneuropathy and neurologically asymptomatic X-linked adrenoleukodystrophy despite treatment with \"Lorenzo's oil\"",
+      "url": "https://doi.org/10.1136/jnnp.67.3.290",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Fourcade 2010: Valproic acid induces antioxidant effects in X-linked adrenoleukodystrophy",
+      "url": "https://doi.org/10.1093/hmg/ddq082",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Suzuki 2005: Natural history of X-linked adrenoleukodystrophy in Japan",
+      "url": "https://doi.org/10.1016/j.braindev.2004.09.008",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Tran 2017: Long-term outcome of patients with X-linked adrenoleukodystrophy: A retrospective cohort study",
+      "url": "https://doi.org/10.1016/j.ejpn.2017.02.006",
+      "kind": "study"
+    },
+    "S31": {
+      "label": "NCT05911919: Validation of a Prognostic Biomarker Using Brain Diffusion MRI in X-linked Adrenoleukodystrophy",
+      "url": "https://clinicaltrials.gov/study/NCT05911919",
+      "kind": "trial"
+    },
+    "S34": {
+      "label": "NCT02698579: Long-term Follow-up of Participants With Cerebral Adrenoleukodystrophy Who Were Treated With Lenti-D Drug Product",
+      "url": "https://clinicaltrials.gov/study/NCT02698579",
+      "kind": "trial"
+    },
+    "S35": {
+      "label": "NCT04675749: Quality of Life in Women With X-linked Adrenoleukodystrophy",
+      "url": "https://clinicaltrials.gov/study/NCT04675749",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "X-linked adrenoleukodystrophy is a genetic condition that causes very long-chain fatty acids to build up in the body. This buildup can damage the brain, spinal cord, and adrenal glands.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "The disease is caused by mutations in the ABCD1 gene that encodes the peroxisomal membrane protein ALDP which is involved in the transmembrane transport of very long-chain fatty acids (VLCFA; ≥ C22). A defect in ALDP results in elevated levels of VLCFA in plasma and tissues."
+      },
+      {
+        "src": "S13",
+        "quote": "As a consequence of this metabolic abnormality, VLCFAs accumulate in nervous system (brain white matter and spinal cord), testis and adrenal cortex."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "X-linked adrenoleukodystrophy (X-ALD) is the most common peroxisomal disorder, caused by mutations in the ABCD1 gene. This gene encodes a protein responsible for transporting very long-chain fatty acids (VLCFAs) into peroxisomes for breakdown. When this protein is defective, VLCFAs accumulate in the blood and tissues, leading to damage in the nervous system, adrenal glands, and testes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "X-linked adrenoleukodystrophy (X-ALD) is the most common peroxisomal disorder. The disease is caused by mutations in the ABCD1 gene that encodes the peroxisomal membrane protein ALDP which is involved in the transmembrane transport of very long-chain fatty acids (VLCFA; ≥ C22). A defect in ALDP results in elevated levels of VLCFA in plasma and tissues."
+        },
+        {
+          "src": "S11",
+          "quote": "The accumulation of the VLCFA and the associated oxidative stress can present with a spectrum of significant neurologic disease, adrenal insufficiency, and testicular dysfunction in males with ABCD1 gene mutations."
+        }
+      ]
+    },
+    {
+      "text": "The condition has a highly variable clinical spectrum, particularly in males. It can present as isolated adrenal insufficiency, a slowly progressive spinal cord disease known as adrenomyeloneuropathy (AMN), or a rapidly progressive and severe form of brain inflammation and demyelination called childhood cerebral adrenoleukodystrophy (CCALD). The exact reason for this variability is not fully understood, and there is no clear link between the specific genetic mutation and the type of symptoms a person develops.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical spectrum in males with X-ALD ranges from isolated adrenocortical insufficiency and slowly progressive myelopathy to devastating cerebral demyelination."
+        },
+        {
+          "src": "S16",
+          "quote": "There is no association between the nature of ABCD 1 mutation and the clinical phenotypes, and the molecular basis of phenotypic variability in X-ALD is yet to be resolved."
+        }
+      ]
+    },
+    {
+      "text": "Females who carry one copy of the mutated gene are also affected. The majority will develop symptoms, typically an AMN-like condition, by the age of 60. Symptoms in women often include spinal cord and peripheral nerve problems, and early bowel issues can be a key diagnostic clue.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The majority of heterozygous females will develop symptoms by the age of 60 years."
+        },
+        {
+          "src": "S18",
+          "quote": "We conclude that X-linked adrenoleukodystrophy carriers develop an adrenomyeloneuropathy-like phenotype and there is a strong association between symptomatic status and age. X-linked adrenoleukodystrophy should be considered in the differential diagnosis in women with chronic myelopathy and/or peripheral neuropathy (especially with early faecal incontinence)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is typically confirmed by measuring elevated very long-chain fatty acids (VLCFAs) in the blood. Newborn screening programs are increasingly detecting the condition at birth, which allows for early monitoring. For boys, this involves regular brain MRI scans to watch for the early signs of the cerebral form.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "X-ALD's biochemical signature is marked elevation of VLCFAs in blood, a finding that has been utilized for massive newborn screening for early diagnosis."
+        },
+        {
+          "src": "S4",
+          "quote": "Boys with adrenoleukodystrophy identified early in life should be monitored with serial brain MRIs during the period of highest risk for conversion to CCALD."
+        }
+      ]
+    },
+    {
+      "text": "Treatment options depend on the specific form of the disease. For the early cerebral form in boys, hematopoietic stem cell transplant (HSCT) or gene therapy can halt the progression of brain damage. For adrenal insufficiency, hormone replacement is required. Other treatments, such as Lorenzo's oil, do not stop the progression of neurological or endocrine symptoms.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Gene therapy and optimized hematopoietic stem cell transplant for childhood CALD have changed the natural history of this previously devastating neurological disease."
+        },
+        {
+          "src": "S13",
+          "quote": "Children and adults with PAI require individualized glucocorticoid replacement therapy, while mineralocorticoid therapy is needed only in a few cases after consideration of hormonal and electrolytes status."
+        },
+        {
+          "src": "S23",
+          "quote": "The data suggest that treatment with \"Lorenzo's oil\" neither improved neurological or endocrine function nor arrested progression of the disease."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "It is the most common peroxisomal disorder.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "X-linked adrenoleukodystrophy (X-ALD) is the most common peroxisomal disorder."
+        }
+      ],
+      "value": "Most common peroxisomal disorder"
+    },
+    {
+      "text": "Approximately 80% of male patients will develop adrenal insufficiency at some point in their lives.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Conclusions Lifetime prevalence of adrenal insufficiency in male patients with ALD is ~80%."
+        }
+      ],
+      "value": "~80% of males"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Intellectual or visual problems can be the first sign of the childhood cerebral form of the disease. This form is usually fatal without a stem cell transplant before or soon after symptoms start.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CCALD is typically lethal without hematopoietic stem cell transplant before or soon after symptom onset."
+        },
+        {
+          "src": "S25",
+          "quote": "Initial symptoms of the childhood cerebral form were intellectual (n=16) and visual (n=11) disturbances"
+        }
+      ],
+      "sign": "Intellectual or visual disturbances in a child"
+    }
+  ],
+  "how": [
+    {
+      "text": "A change in the ABCD1 gene can cause the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disease is caused by mutations in the ABCD1 gene that encodes the peroxisomal membrane protein ALDP"
+        }
+      ]
+    },
+    {
+      "text": "If the ALDP protein does not work, very long-chain fatty acids (VLCFAs) build up in the blood and body tissues.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A defect in ALDP results in elevated levels of VLCFA in plasma and tissues."
+        }
+      ]
+    },
+    {
+      "text": "These VLCFAs build up in the brain, spinal cord, adrenal glands, and testes.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "As a consequence of this metabolic abnormality, VLCFAs accumulate in nervous system (brain white matter and spinal cord), testis and adrenal cortex."
+        }
+      ]
+    },
+    {
+      "text": "This build-up harms cells and can kill them.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Micromolar concentrations of phytanic acid or of VLCFAs disturb the integrity of neural cells by impairing Ca(2+) homeostasis, enhancing oxidative stress or de-energizing mitochondria. Finally, these combined harmful activities accelerate cell death."
+        }
+      ]
+    },
+    {
+      "text": "In males, this damage leads to a spectrum of significant neurologic disease, adrenal insufficiency, and testicular dysfunction.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The accumulation of the VLCFA and the associated oxidative stress can present with a spectrum of significant neurologic disease, adrenal insufficiency, and testicular dysfunction in males with ABCD1 gene mutations."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns can be identified through screening programs, but they are typically asymptomatic at birth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Because New York was the first newborn screening laboratory to include X-ALD on its panel, and symptoms may not develop for years, long-term follow-up is needed to evaluate the presented guidelines."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn"
+    },
+    {
+      "text": "Adrenal insufficiency is most likely to develop in early childhood, with a median time of onset around 14 years. It can also appear later in life.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Median time until adrenal insufficiency was 14 years (95% CI, 9.70 to 18.30 years). The cumulative proportion of patients who developed adrenal insufficiency was age-dependent and highest in early childhood"
+        }
+      ],
+      "age": "Childhood to adulthood",
+      "title": "Adrenal insufficiency"
+    },
+    {
+      "text": "Adrenomyeloneuropathy (AMN) is a slowly progressive spinal cord condition. It can also develop in women carriers, with the frequency of symptoms increasing sharply with age.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical spectrum in males with X-ALD ranges from isolated adrenocortical insufficiency and slowly progressive myelopathy to devastating cerebral demyelination."
+        },
+        {
+          "src": "S18",
+          "quote": "The frequency of symptomatic women increased sharply with age (from 18% in women 60 years of age)."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain is affected by inflammation and demyelination (loss of the protective coating on nerves) in the cerebral form. This can lead to problems with thinking, learning, behavior, and vision.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "a subset of patients exhibit a cerebral form with inflammatory invasion of the central nervous system and extensive demyelination"
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of vision: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Atypical behavior: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dementia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The spinal cord is affected in adrenomyeloneuropathy (AMN), causing a slowly progressive weakness and stiffness in the legs, sensory problems, and bladder and sexual dysfunction.",
+      "evidence": [
+        {
+          "src": "S35",
+          "quote": "The most common adult-onset X-ALD phenotype is adrenomyeloneuropathy (AMN), a slowly progressive myelopathic variant with demyelination of the long tracts in the spinal cord, clinically manifested as slowly progressive spastic paraparesis, sensory ataxia, bladder and sexual dysfunction."
+        }
+      ],
+      "part": "Spinal cord",
+      "name": "Spinal cord"
+    },
+    {
+      "text": "The adrenal glands can become insufficient, a condition called primary adrenal insufficiency (PAI). This is one of the main features of X-ALD.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Primary adrenal insufficiency (PAI) is one of the main features of X-ALD, with a prevalence of 70% in ALD/AMN patients and 5% in female carriers."
+        }
+      ],
+      "part": "Adrenal glands",
+      "name": "Adrenal glands"
+    },
+    {
+      "text": "The testes can be affected, leading to testicular dysfunction.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The accumulation of the VLCFA and the associated oxidative stress can present with a spectrum of significant neurologic disease, adrenal insufficiency, and testicular dysfunction in males with ABCD1 gene mutations."
+        }
+      ],
+      "part": "Testes",
+      "name": "Testes"
+    }
+  ],
+  "checks": [
+    {
+      "text": "For boys found to have X-ALD, a brain MRI should be done between 12 and 18 months of age. A second MRI should be done one year later.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The expert panel achieved 95.7% consensus on the following surveillance parameters: (a) Obtain an MRI between 12 and 18 months old. (b) Obtain a second MRI 1 year after baseline."
+        }
+      ],
+      "organ": "Brain",
+      "test": "MRI",
+      "who": "Boys",
+      "start": "12-18 months",
+      "repeat": "1 year after baseline"
+    },
+    {
+      "text": "Between the ages of 3 and 12, boys should have a contrast-enhanced brain MRI every 6 months to monitor for the onset of the cerebral form.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "(c) Between 3 and 12 years old, obtain a contrast-enhanced MRI every 6 months."
+        }
+      ],
+      "organ": "Brain",
+      "test": "MRI",
+      "who": "Boys",
+      "start": "3 years",
+      "repeat": "Every 6 months"
+    },
+    {
+      "text": "After the age of 12, boys should have an annual brain MRI.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "(d) After 12 years, obtain an annual MRI."
+        }
+      ],
+      "organ": "Brain",
+      "test": "MRI",
+      "who": "Boys",
+      "start": "12 years",
+      "repeat": "Annually"
+    },
+    {
+      "text": "For males aged 10 or under, adrenal function should be tested every 4 to 6 months. For those aged 11 to 40, testing should be done annually. For those over 40, testing is only needed if symptoms appear.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "we suggest a minimum of adrenal testing every 4 to 6 months for patients age ≤10 years, annual testing for those age 11 to 40 years, and solely on-demand testing for those age >40 years."
+        }
+      ],
+      "organ": "Adrenal glands",
+      "test": "Adrenal function tests",
+      "who": "Males",
+      "start": "Diagnosis",
+      "repeat": "Every 4-6 months (age ≤10), annually (age 11-40), on-demand (age >40)"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Newborn screening can find the condition. A positive result must be checked with a diagnostic protocol to determine the final diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A diagnostic protocol was developed to determine for each newborn with a positive screen whether the final diagnosis is X-ALD, carrier of X-ALD, Zellweger spectrum disorder, acyl CoA oxidase deficiency or D-bifunctional protein deficiency."
+        }
+      ]
+    },
+    {
+      "text": "The condition is found by measuring high VLCFA levels in the blood. All affected patients carry a mutation on the ABCD1 gene.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "X-ALD's biochemical signature is marked elevation of VLCFAs in blood, a finding that has been utilized for massive newborn screening for early diagnosis."
+        },
+        {
+          "src": "S13",
+          "quote": "All X-ALD affected patients carry a mutation on the ABCD1 gene."
+        }
+      ]
+    },
+    {
+      "text": "The condition should be considered in the diagnosis of women with chronic spinal cord or peripheral nerve problems, particularly if they have early bowel incontinence.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "X-linked adrenoleukodystrophy should be considered in the differential diagnosis in women with chronic myelopathy and/or peripheral neuropathy (especially with early faecal incontinence)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "In newborns, a positive screen for X-ALD must be told apart from other peroxisomal disorders. These include Zellweger spectrum disorder, acyl CoA oxidase deficiency, and D-bifunctional protein deficiency.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A diagnostic protocol was developed to determine for each newborn with a positive screen whether the final diagnosis is X-ALD, carrier of X-ALD, Zellweger spectrum disorder, acyl CoA oxidase deficiency or D-bifunctional protein deficiency."
+        }
+      ],
+      "name": "Other peroxisomal disorders"
+    },
+    {
+      "text": "In women, X-ALD can cause spinal cord and nerve problems. These can be mistaken for other causes of chronic myelopathy or peripheral neuropathy.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "X-linked adrenoleukodystrophy should be considered in the differential diagnosis in women with chronic myelopathy and/or peripheral neuropathy (especially with early faecal incontinence)."
+        }
+      ],
+      "name": "Chronic myelopathy and peripheral neuropathy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Hematopoietic stem cell transplant (HSCT) is used to treat the early cerebral form of the disease in boys. It works by replacing microglia, which are part of the brain's immune system, and can halt the inflammation in the brain. It is most effective when given before or soon after symptoms start.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "HCT done in the early and progressive stages of CCALD is beneficial, and our data support the recommendation that transplantation be offered to patients in the early stages of CCALD."
+        },
+        {
+          "src": "S31",
+          "quote": "Hematopoietic stem cell transplantation (HSCT) can halt neuroinflammation in CALD through the replacement of microglia (i.e., brain immune system) but only if performed during its early phase."
+        }
+      ],
+      "name": "Hematopoietic stem cell transplant (HSCT)",
+      "use": "Early childhood cerebral adrenoleukodystrophy (CCALD)",
+      "watch": "Only effective if performed in the early phase of the disease.",
+      "standing": "In use"
+    },
+    {
+      "text": "Glucocorticoid replacement therapy is used to treat adrenal insufficiency. It requires individualized dosing.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Children and adults with PAI require individualized glucocorticoid replacement therapy"
+        }
+      ],
+      "name": "Glucocorticoid replacement therapy",
+      "use": "Adrenal insufficiency",
+      "watch": "Requires individualized dosing.",
+      "standing": "In use"
+    },
+    {
+      "text": "Lorenzo's oil is a treatment for X-ALD. Studies show it does not improve or stop the worsening of nerve or hormone problems in people who already have them.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "The data suggest that treatment with \"Lorenzo's oil\" neither improved neurological or endocrine function nor arrested progression of the disease."
+        }
+      ],
+      "name": "Lorenzo's oil",
+      "use": "To lower blood VLCFA levels",
+      "watch": "Does not stop disease progression.",
+      "standing": "In use"
+    },
+    {
+      "text": "Valproic acid showed promise in a small pilot trial. It reduced oxidative damage in the blood cells of people with X-ALD. More research is needed.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "A 6-month pilot trial of VPA in X-ALD patients resulted in reversion of the oxidative damage of proteins in peripheral blood mononuclear cells. Thus, we propose VPA as a promising novel therapeutic approach that warrants further clinical investigation in X-ALD."
+        }
+      ],
+      "name": "Valproic acid",
+      "use": "To reduce oxidative damage",
+      "watch": "Based on a small pilot trial; further clinical investigation is needed.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Gene therapy is a treatment for cerebral adrenoleukodystrophy. In a small trial of two people, it stopped the progression of brain damage, and a longer follow-up study is now tracking people who received it.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "These results prompted us to initiate an HSC gene therapy trial in two X-ALD patients who had developed progressive cerebral demyelination, were candidates for allogeneic HCT, but had no HLA-matched donors or cord blood."
+        },
+        {
+          "src": "S22",
+          "quote": "Cerebral demyelination was arrested 14 and 16months, respectively, in the two treated patients, without further progression up to the last follow-up, a clinical outcome that is comparable to that observed after allogeneic HCT."
+        },
+        {
+          "src": "S34",
+          "quote": "This is a multi-center, long-term safety and efficacy follow-up study for participants with cerebral adrenoleukodystrophy (CALD) who have received Lenti-D Drug Product (eli-cel) in a parent clinical study (Study ALD-102 or Study ALD-104)."
+        }
+      ],
+      "name": "Gene therapy",
+      "use": "cerebral adrenoleukodystrophy",
+      "watch": "It has only been tested in a small number of people so far.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Lenti-D Drug Product (eli-cel) is a treatment for cerebral adrenoleukodystrophy. A follow-up study is tracking people who received it for up to 15 years after treatment.",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "This is a multi-center, long-term safety and efficacy follow-up study for participants with cerebral adrenoleukodystrophy (CALD) who have received Lenti-D Drug Product (eli-cel) in a parent clinical study (Study ALD-102 or Study ALD-104)."
+        },
+        {
+          "src": "S34",
+          "quote": "After completing a parent clinical study (approximately 2 years), eligible participants will be followed for an additional 13 years for a total of 15 years post-drug product infusion."
+        }
+      ],
+      "name": "Lenti-D Drug Product (eli-cel)",
+      "use": "cerebral adrenoleukodystrophy",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "X-ALD is an X-linked condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "It is important to note that the severity of the disease is not predictable, even within the same family. Two brothers with the same mutation can have very different symptoms.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Phenotypic variability has been described within the same kindreds and even among monozygotic twins."
+        }
+      ],
+      "q": "Will my child have the same symptoms as their sibling?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Finding people with X-ALD is important to improve the development of boys and men who do not yet have symptoms.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "Identification of patients with X-ALD is important to improve neurodevelopmental outcome of asymptomatic males."
+        }
+      ],
+      "title": "Children and school"
+    },
+    {
+      "text": "People with the condition, particularly those with adrenal insufficiency, may need extra doses of their steroid medication, known as stress-dose steroids, during surgery.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Preoperative adrenal insufficiency was documented in 87.3% of the encounters. Stress-dose steroids were administered in 70.5% of the performed anesthetics."
+        }
+      ],
+      "title": "Illness and surgery"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is Lorenzo's oil useful?",
+      "a": {
+        "text": "Some early studies suggested that starting Lorenzo's oil in asymptomatic patients might reduce the frequency and severity of later neurological disability.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "preliminary data, still in need of confirmation, suggest that dietary therapy begun in asymptomatic patients can reduce the frequency and severity of later neurological disability."
+          }
+        ]
+      },
+      "b": {
+        "text": "A later study of 22 patients found that the oil did not improve or stop the progression of the disease and often caused side effects, leading to the recommendation that it should not be prescribed routinely for people with neurological deficits.",
+        "evidence": [
+          {
+            "src": "S23",
+            "quote": "Twenty two patients who were treated with \"Lorenzo's oil\" for at least 12 months for a median period of 2.5 (range 1.0-6.0) years were studied."
+          },
+          {
+            "src": "S23",
+            "quote": "The data suggest that treatment with \"Lorenzo's oil\" neither improved neurological or endocrine function nor arrested progression of the disease. Furthermore, the oil often induced adverse effects. Therefore, it is advocated that \"Lorenzo's oil\" should not be prescribed routinely to patients with X-ALD who already have neurological deficits."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What form of X-ALD does my child have, and what does that mean for their future?",
+        "What is the plan for monitoring, and how often will we need to come in for tests?",
+        "Who is the specialist team that will be managing my child's care?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Is my child a candidate for a stem cell transplant or gene therapy, and what are the risks and benefits?",
+        "How will we manage my child's adrenal insufficiency, and what are the signs of an adrenal crisis?",
+        "Are there any clinical trials that my child might be eligible for?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "What changes should we make at home or school to support my child?",
+        "How should we manage my child's condition during times of illness or before any surgery?",
+        "What support is available for us as a family, and how can we connect with other families?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact reason why some people develop the severe cerebral form while others have a milder condition is not known. There is no clear link between the specific genetic mutation and the type of symptoms.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "There is no association between the nature of ABCD 1 mutation and the clinical phenotypes, and the molecular basis of phenotypic variability in X-ALD is yet to be resolved."
+        }
+      ]
+    },
+    {
+      "text": "The pathophysiological mechanisms of the disease remain poorly understood.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "However, the pathophysiological mechanisms of the disease remain poorly understood, limiting investigation of targeted therapeutic options."
+        }
+      ]
+    },
+    {
+      "text": "It is not fully understood why only some people with the condition develop adrenal insufficiency.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The reason why PAI develops only in a proportion of ALD/AMN patients remains incompletely understood."
+        }
+      ]
+    }
+  ]
+}

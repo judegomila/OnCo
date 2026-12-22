@@ -1,0 +1,628 @@
+{
+  "orpha": "1517",
+  "slug": "cantu-syndrome",
+  "name": "Cantú syndrome",
+  "synonyms": [
+    "Congenital hypertrichosis-acromegaloid facial features spectrum",
+    "Congenital hypertrichosis-coarse facial features spectrum",
+    "Hypertrichotic osteochondrodysplasia"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1517",
+      "url": "https://www.orpha.net/en/disease/detail/1517",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "McClenaghan 2022: Kir6.1 and SUR2B in Cantú syndrome",
+      "url": "https://doi.org/10.1152/ajpcell.00154.2022",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Apuril 2022: Cantù syndrome: Report of a patient with a novel variant in KCNJ8 and revision of literature",
+      "url": "https://doi.org/10.1002/ajmg.a.62710",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Daas 2023: Multiple vascular anomalies and refractory pericardial effusion in a young patient with Cantu syndrome: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s12887-023-04446-8",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Hiraki 2016: A new type of ATP-sensitive potassium channelopathy : Cantú syndrome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30010274/",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "He 2026: Cantú Syndrome: A Poorly Understood Multi-Organ Disorder",
+      "url": "https://doi.org/10.3390/ijms27146323",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Grange 2019: Cantú syndrome: Findings from 74 patients in the International Cantú Syndrome Registry",
+      "url": "https://doi.org/10.1002/ajmg.c.31753",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "Kleinendorst 2025: Treatment of overactive K<sub>ATP</sub> channels with glibenclamide in a zebrafish model and a clinical trial in humans with Cantú syndrome",
+      "url": "https://doi.org/10.1038/s41598-025-00547-9",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Cantú syndrome is a rare condition that affects many body systems, including the heart, blood vessels, and bones. It causes extra hair growth, a distinctive facial appearance, and an enlarged heart.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Cantù syndrome (CS) is a rare multisystemic disorder, characterized by congenital hypertrichosis, macrocephaly, facial dysmorphisms, cardiomegaly, vascular, and skeletal anomalies."
+      },
+      {
+        "src": "S5",
+        "quote": "CS is a rare multi-organ disease characterized by congenital hypertrichosis, characteristic face, persistent ductus arteriosus, cardiomegaly, intrauterine overgrowth, and skeletal abnormalities."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cantú syndrome is a rare genetic disorder caused by changes in the ABCC9 or KCNJ8 genes. These genes make parts of a channel in cells that controls the flow of potassium. A change that makes this channel too active leads to the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In recent years, it has become clear that gain-of-function (GoF) mutations in both genes result in Cantú syndrome (CS)-a complex, multisystem disorder."
+        },
+        {
+          "src": "S7",
+          "quote": "Cantú syndrome (CS), first described in 1982, is caused by pathogenic variants in ABCC9 and KCNJ8, which encode the regulatory and pore forming subunits of ATP-sensitive potassium (K ATP ) channels, respectively."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern, meaning one changed gene is enough to cause it. Many cases happen for the first time in a family, known as a de novo change. The condition is very rare, with fewer than one in a million people affected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        },
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S4",
+          "quote": "Although initial studies suggested an autosomal recessive pattern, segregation analysis by Robertson et al. revealed autosomal dominant inheritance with many cases occurring due to de novo mutations."
+        }
+      ]
+    },
+    {
+      "text": "People with Cantú syndrome have a wide range of symptoms. Extra hair growth and a distinctive facial appearance are seen in everyone with the condition. Heart and blood vessel problems are frequently reported and can include an enlarged heart, heart defects, and swollen blood vessels.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Congenital hypertrichosis and coarse face have been confirmed in all CS patients."
+        },
+        {
+          "src": "S4",
+          "quote": "Cardiovascular involvement is frequently reported in individuals with Cantu syndrome and can include cardiomegaly, pulmonary hypertension, pericardial effusion, dilated and tortuous blood vessels and congenital heart defects."
+        }
+      ]
+    },
+    {
+      "text": "There is no specific treatment that cures Cantú syndrome. Care focuses on managing the symptoms. A medicine called glibenclamide has been studied to see if it can help with the heart problems, but it has not been proven to work in people yet.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is currently no targeted therapy for CS, but studies of mouse models of the disease reveal that pharmacological reversibility of cardiovascular and gastrointestinal pathologies can be achieved by administration of the K ATP channel inhibitor, glibenclamide."
+        },
+        {
+          "src": "S8",
+          "quote": "However, in the clinical trial, the effects on hypertrichosis were mixed, and there were no significant changes in cardiac phenotype or leg edema."
+        }
+      ]
+    },
+    {
+      "text": "Because the condition affects many parts of the body, a team of different doctors may be needed to care for a person. Regular check-ups of the heart are important to catch any changes early.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Moving forward, our patient will likely need follow up with a multidisciplinary team in order to address her collective symptoms and findings."
+        },
+        {
+          "src": "S4",
+          "quote": "Our case serves as a reminder that regular monitoring for pericardial effusion and cardiomyopathy in Cantu syndrome is essential as cardiovascular involvement can be severe and may not be amenable to medical therapy alone."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "The genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ABCC9, KCNJ8."
+        }
+      ],
+      "value": "ABCC9 and KCNJ8"
+    },
+    {
+      "text": "How it is passed on",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "value": "At birth"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the ABCC9 or KCNJ8 gene makes a channel in the body's cells too active.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In recent years, it has become clear that gain-of-function (GoF) mutations in both genes result in Cantú syndrome (CS)-a complex, multisystem disorder."
+        }
+      ]
+    },
+    {
+      "text": "This overactive channel affects many parts of the body.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Since the GoF mutations of the ABCC9 and KCNJ8 genes lead to CS and are expressed in a wide range of tissues, CS involves multiple systems and organs and produces diverse symptoms."
+        }
+      ]
+    },
+    {
+      "text": "In the heart and blood vessels, this can cause the heart to grow larger and the blood vessels to widen.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "High output, hypertrophic cardiac remodeling thus arises secondary to systemic vasodilation as a compensatory mechanism to normalize tissue perfusion."
+        }
+      ]
+    },
+    {
+      "text": "In the skin, it can cause extra hair to grow all over the body.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Hypertrichosis in patients with CS is considered to be caused by gene mutations that stimulate the opening of K ATP and stimulate dormant hair follicles into the growth phase."
+        }
+      ]
+    },
+    {
+      "text": "In the bones, it can cause them to grow in a different shape, leading to a distinctive facial appearance and other bone changes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "CS is also known as “hairy osteochondroplasia” because it can cause skeletal abnormalities including cranial prolapse, coarse facial features, broad ribs, scoliosis, osteochondrodysplasia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth, a baby with Cantú syndrome may be born early and the mother may have too much amniotic fluid.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The most common prenatal manifestation is prematurity and polyhydramnios."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Before birth"
+    },
+    {
+      "text": "At birth, a baby may be larger than expected, have extra hair, and have heart problems.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Neonates may present with macrosomia, hypertrichosis and congenital heart defects."
+        }
+      ],
+      "age": "At birth",
+      "title": "At birth"
+    },
+    {
+      "text": "Some children may have delays in speech. Swelling in the body that is present at birth typically goes away with age.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "From the cognitive point of view, most of the patients show a mild speech delay and a few of them present intellectual disability and learning difficulties."
+        },
+        {
+          "src": "S6",
+          "quote": "Systemic edema at birth typically resolves spontaneously with age."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Early childhood"
+    },
+    {
+      "text": "In puberty or early adulthood, some people may develop swelling in the legs.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In puberty or early adulthood, local edema often appears in the calf, particularly among females."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "The heart can become enlarged and work harder than usual. There may also be a hole in the heart or a build-up of fluid around it.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cardiovascular involvement is frequently reported in individuals with Cantu syndrome and can include cardiomegaly, pulmonary hypertension, pericardial effusion, dilated and tortuous blood vessels and congenital heart defects."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Blood vessels throughout the body can become swollen and twisted. This can happen in the head, neck, chest, and pelvis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Imaging studies obtained on subsequent visits revealed multiple dilated and tortuous blood vessels in the head, neck, chest, and pelvis."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Blood vessels"
+    },
+    {
+      "text": "The bones can grow in a different shape, which can affect the face, ribs, and spine. This can lead to a distinctive facial appearance and a curved spine.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "CS is also known as “hairy osteochondroplasia” because it can cause skeletal abnormalities including cranial prolapse, coarse facial features, broad ribs, scoliosis, osteochondrodysplasia."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "The skin may have extra hair growth all over the body, including the face, arms, legs, and back.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In partial cases, hypertrichosis is systemic, with thick hair covering the forehead and cheeks, arms, legs, and back."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The lymph system, which helps drain fluid from the body, can be affected, leading to swelling.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Lymphedema is considered to be due to the GoF of K ATP , which leads to a significant decrease in the contractile force of lymphatic smooth muscle and the failure of lymphatic fluid pumping."
+        }
+      ],
+      "part": "Lymph system",
+      "name": "Lymph system"
+    }
+  ],
+  "checks": [
+    {
+      "text": "An ultrasound of the heart, called an echocardiogram, should be done at least once a year to check for any changes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "An echocardiogram should be considered annually or more frequently as dictated by the findings on baseline cardiac evaluation."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Echocardiogram",
+      "who": "Cardiologist",
+      "start": "At diagnosis",
+      "repeat": "Annually"
+    },
+    {
+      "text": "A scan of the whole body, such as an MRI, should be done every 3 to 5 years to check the blood vessels, if the first scan is normal.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Surveillance MRI/MRA every 3–5 years if initial imaging is normal"
+        }
+      ],
+      "organ": "Blood vessels",
+      "test": "MRI/MRA",
+      "who": "Specialist",
+      "start": "At diagnosis",
+      "repeat": "Every 3-5 years"
+    },
+    {
+      "text": "An eye exam should be done once a year to check for any problems with the blood vessels in the eyes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Microvascular abnormalities Evaluation by an ophthalmologist to screen for dilated/tortuous retinal vessels and other abnormalities Annual eye exam Referral to ophthalmologist at the time of diagnosis"
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Eye exam",
+      "who": "Ophthalmologist",
+      "start": "At diagnosis",
+      "repeat": "Annually"
+    },
+    {
+      "text": "A physical exam should be done once a year to check for any swelling in the legs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Lymphatic Physical exam with particular attention to lymphedema Annual physical exam Consider referral to lymphedema clinic"
+        }
+      ],
+      "organ": "Lymph system",
+      "test": "Physical exam",
+      "who": "Doctor",
+      "start": "At diagnosis",
+      "repeat": "Annually"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition is often first suspected because of the extra hair and distinctive facial features.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Facial abnormalities and congenital hypertrichosis often provide important clues in the initial identification of the disease and are present in almost every CS patient."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test can confirm the diagnosis by looking for a change in the KCNJ8 gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis was reached through Trio-Whole Exome analysis that revealed a de novo missense variant in KCNJ8."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be mistaken for other diseases, such as acromegaly or a type of storage disease. This can lead to a delay in the correct diagnosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This has resulted in the misdiagnosis of CS with other diseases, like Zimmermann–Laband syndrome, lysosomal storage diseases, and acromegaly."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Cantú syndrome can be mistaken for acromegaly.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This has resulted in the misdiagnosis of CS with other diseases, like Zimmermann–Laband syndrome, lysosomal storage diseases, and acromegaly."
+        }
+      ],
+      "name": "Acromegaly"
+    },
+    {
+      "text": "It can also be confused with Zimmermann-Laband syndrome.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This has resulted in the misdiagnosis of CS with other diseases, like Zimmermann–Laband syndrome, lysosomal storage diseases, and acromegaly."
+        }
+      ],
+      "name": "Zimmermann-Laband syndrome"
+    },
+    {
+      "text": "Lysosomal storage diseases can also cause a similar appearance.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This has resulted in the misdiagnosis of CS with other diseases, like Zimmermann–Laband syndrome, lysosomal storage diseases, and acromegaly."
+        }
+      ],
+      "name": "Lysosomal storage diseases"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Glibenclamide is a medicine that blocks the overactive channel. It has been studied to see if it can help with the heart problems in Cantú syndrome.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "This study explores the efficacy of glibenclamide, a K ATP channel inhibitor, for treating Cantú syndrome (CS), a genetic disorder characterized by hypertrichosis and cardiovascular abnormalities."
+        }
+      ],
+      "name": "Glibenclamide",
+      "use": "To treat heart problems",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Care for Cantú syndrome focuses on managing the symptoms.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There is currently no specific therapy for CS; symptomatic treatment is still the main option."
+        }
+      ],
+      "name": "Symptomatic treatment",
+      "use": "To manage the symptoms of the condition",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Many cases happen for the first time in a family, which is called a de novo change.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although initial studies suggested an autosomal recessive pattern, segregation analysis by Robertson et al. revealed autosomal dominant inheritance with many cases occurring due to de novo mutations."
+        }
+      ],
+      "q": "Can it happen for the first time in a family?"
+    },
+    {
+      "text": "If a parent has the condition, it is important to have a genetic test to confirm the change. This can help to understand the risk for future children.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Since the inheritance pattern is autosomal dominant, it is recommended that patients with CS undergo molecular genetic testing, confirm their parents’ clinical and genetic status, and undergo reliable counseling for recurrence risk."
+        }
+      ],
+      "q": "What should a family do if one person has the condition?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some people with Cantú syndrome may have delays in speech and learning. They may need support at school, such as speech therapy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "She had mild learning difficulties and was receiving speech therapy in school."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "The condition can affect a person's mental health. Anxiety or depression is more common in men in early adulthood.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The latter, which includes anxiety and depression, is more common in men in early adulthood."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Swelling in the legs can occur in puberty or early adulthood.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In puberty or early adulthood, local edema often appears in the calf, particularly among females."
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "For women who have the condition, it is important to talk to a doctor before becoming pregnant. A genetic test can help to understand the risk to the baby.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The best time to determine genetic risk and discuss risk based on genetic testing is before pregnancy."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is glibenclamide effective in people with Cantú syndrome?",
+      "a": {
+        "text": "In animal models, glibenclamide was able to reverse some of the heart problems.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "studies of mouse models of the disease reveal that pharmacological reversibility of cardiovascular and gastrointestinal pathologies can be achieved by administration of the K ATP channel inhibitor, glibenclamide."
+          }
+        ]
+      },
+      "b": {
+        "text": "In a small trial of four adults, glibenclamide did not significantly improve heart function or swelling. Its effect in people is still unclear.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "In the trial part of the study, four adults with CS used 2.5 mg glibenclamide daily for 8 months."
+          },
+          {
+            "src": "S8",
+            "quote": "However, in the clinical trial, the effects on hypertrichosis were mixed, and there were no significant changes in cardiac phenotype or leg edema."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "Which doctors should we see to manage the different parts of the condition?",
+        "What are the main risks we should watch out for?"
+      ]
+    },
+    {
+      "when": "For the heart",
+      "qs": [
+        "How often do we need to have an ultrasound of the heart?",
+        "What are the signs that the heart is under strain?",
+        "Are there any activities we should avoid?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "What is the chance of passing this on to future children?",
+        "Should other family members have a genetic test?",
+        "What support is available for us as a family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known why some people with the same genetic change have more severe symptoms than others.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At this time, we cannot predict the clinical course or disease severity solely based on knowledge of the genetic mutations present."
+        }
+      ]
+    },
+    {
+      "text": "The long-term effects of the heart changes are not fully understood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, further research is needed to fully understand the long-term consequences of cardiac remodeling in Cantu syndrome patients."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear whether the overactive channel directly causes the emotional and cognitive changes seen in some people.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "At present, it is not clear whether the GoF of the K ATP channel can directly lead to emotional problems such as cognitive impairment and anxiety."
+        }
+      ]
+    }
+  ]
+}

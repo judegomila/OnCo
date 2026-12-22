@@ -1,0 +1,441 @@
+{
+  "orpha": "251515",
+  "slug": "distal-arthrogryposis-type-10",
+  "name": "Distal arthrogryposis type 10",
+  "synonyms": [
+    "Short Achilles tendon",
+    "Short tendo calcaneus",
+    "DA10",
+    "Plantar flexion contracture"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:251515",
+      "url": "https://www.orpha.net/en/disease/detail/251515",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Desai 2020: Distal Arthrogryposis and Lethal Congenital Contracture Syndrome - An Overview",
+      "url": "https://doi.org/10.3389/fphys.2020.00689",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Griffet 2021: Amyoplasia and distal arthrogryposis",
+      "url": "https://doi.org/10.1016/j.otsr.2020.102781",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Distal arthrogryposis type 10 is a rare inherited condition that causes the feet to be fixed pointing downwards, so babies walk on their toes. It is passed from parent to child in an autosomal dominant pattern and is very rare, affecting fewer than 1 in a million people.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Distal arthrogryposis type 10. ORPHA:251515. Also called: Short Achilles tendon; Short tendo calcaneus; DA10; Plantar flexion contracture."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      },
+      {
+        "src": "S1",
+        "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+      },
+      {
+        "src": "S3",
+        "quote": "Distal arthrogryposis type 10 (congenital plantar syndrome, DA10) is a rare genetic disease characterized by plantar flexion contractures, presenting with toe-walking in infancy and variably associated with milder contractures of the hip, elbow, wrist, and finger joints."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Distal arthrogryposis type 10 (DA10), also known as congenital plantar syndrome, is a rare genetic condition. It is characterised by plantar flexion contractures, which means the feet are fixed pointing downwards. This typically presents as toe-walking in infancy. The condition may also be associated with milder contractures in other joints, including the hip, elbow, wrist, and fingers.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Distal arthrogryposis type 10 (congenital plantar syndrome, DA10) is a rare genetic disease characterized by plantar flexion contractures, presenting with toe-walking in infancy and variably associated with milder contractures of the hip, elbow, wrist, and finger joints."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern. It is extremely rare, with fewer than 1 in 1,000,000 cases or families reported worldwide. The age of onset is typically in infancy or the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "DA10 is not associated with ocular or neurological abnormalities, similar to other forms of distal arthrogryposis. In a study of a Utah family spanning five generations, multiple individuals showed plantar flexion contractures. The onset was typically in early childhood, manifesting as toe walking. While contractures often involved the elbows, nerve and bone morphology appeared to be normal.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "No ocular or neurological abnormalities are associated with DA10, similar to other DAs, but this type is still poorly studied."
+        },
+        {
+          "src": "S3",
+          "quote": "However, in a study conducted on a Utah family of five generations, multiple individuals showed plantar flexion contractures in an autosomal dominant, and the author termed it as DA10."
+        },
+        {
+          "src": "S3",
+          "quote": "Onset was typically in early childhood and manifested as toe walking."
+        },
+        {
+          "src": "S3",
+          "quote": "Contractures of joints often involved the elbows, but nerve and bone morphology appeared to be normal."
+        }
+      ]
+    },
+    {
+      "text": "The primary goal of treatment for distal arthrogryposis is to improve quality and quantity of life toward independent living. This involves improving motor function, strengthening functional muscles, and correcting fixed deformities. Treatment tools include rehabilitation, such as physiotherapy and occupational therapy. Surgical correction is often the preferred option for musculoskeletal deformities.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The primary goal for the treatment of the patients with DA is to improve their quality and quantity of life toward independent living."
+        },
+        {
+          "src": "S3",
+          "quote": "This requires help in improving the motor function of any affected joints, strengthening any functional muscles, and correcting any fixed deformities that affect daily activities."
+        },
+        {
+          "src": "S3",
+          "quote": "A variety of treatment tools are used, the first being rehabilitation, which includes physiotherapy, manipulation of contractures, and occupational therapy."
+        },
+        {
+          "src": "S3",
+          "quote": "However, the most preferred option for treatment is surgical correction of musculoskeletal deformities."
+        }
+      ]
+    },
+    {
+      "text": "For the legs, treatment aims to let the child walk with flat feet and straight knees. This is the only steady position when there is little or no muscle. Physiotherapy, leg supports, and operations are chosen to reach this one aim. The aim is useful walking, not the most walking possible. The team must explain this changing treatment to the family so they agree to it.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "for the lower limb, it is to ensure ambulation with plantigrade support, and the knees extended, which is the only stable position possible with little to no muscles."
+        },
+        {
+          "src": "S5",
+          "quote": "The rehabilitation, orthoses and/or surgical techniques are chosen to achieve this singular aim."
+        },
+        {
+          "src": "S5",
+          "quote": "The goal is to achieve useful mobility, not maximum mobility."
+        },
+        {
+          "src": "S5",
+          "quote": "This multidisciplinary treatment, which evolves over time, must be explained to the family to get its adherence."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 / 1 000 000"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy, Neonatal"
+    },
+    {
+      "text": "Main feature",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Distal arthrogryposis type 10 (congenital plantar syndrome, DA10) is a rare genetic disease characterized by plantar flexion contractures, presenting with toe-walking in infancy"
+        }
+      ],
+      "value": "Toe-walking"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "This leads to plantar flexion contractures, where the feet are fixed pointing downwards.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Distal arthrogryposis type 10 (congenital plantar syndrome, DA10) is a rare genetic disease characterized by plantar flexion contractures"
+        }
+      ]
+    },
+    {
+      "text": "The condition typically presents in infancy or early childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S3",
+          "quote": "Onset was typically in early childhood and manifested as toe walking."
+        }
+      ]
+    },
+    {
+      "text": "The condition manifests as toe-walking.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Onset was typically in early childhood and manifested as toe walking."
+        }
+      ]
+    },
+    {
+      "text": "Milder contractures may also affect the hip, elbow, wrist, and finger joints.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "variably associated with milder contractures of the hip, elbow, wrist, and finger joints."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy and neonatal period: The condition is present at birth or starts in early infancy, manifesting as toe-walking.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S3",
+          "quote": "presenting with toe-walking in infancy"
+        }
+      ],
+      "age": "Infancy, Neonatal",
+      "title": "Infancy and Neonatal"
+    },
+    {
+      "text": "Onset is typically in early childhood, manifesting as toe-walking.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Onset was typically in early childhood and manifested as toe walking."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Early childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The feet are fixed pointing downwards (plantar flexion contractures), leading to toe-walking.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "characterized by plantar flexion contractures, presenting with toe-walking in infancy"
+        }
+      ],
+      "part": "Feet",
+      "name": "Feet"
+    },
+    {
+      "text": "Contractures often involve the elbows, though nerve and bone morphology appear normal.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Contractures of joints often involved the elbows, but nerve and bone morphology appeared to be normal."
+        }
+      ],
+      "part": "Elbows",
+      "name": "Elbows"
+    },
+    {
+      "text": "Milder contractures may variably affect these joints.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "variably associated with milder contractures of the hip, elbow, wrist, and finger joints."
+        }
+      ],
+      "part": "Hips, wrists, and fingers",
+      "name": "Hips, wrists, and fingers"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is identified by the presence of plantar flexion contractures and toe-walking. It is a rare genetic disease that is still poorly studied.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Distal arthrogryposis type 10 (congenital plantar syndrome, DA10) is a rare genetic disease characterized by plantar flexion contractures, presenting with toe-walking in infancy"
+        },
+        {
+          "src": "S3",
+          "quote": "No ocular or neurological abnormalities are associated with DA10, similar to other DAs, but this type is still poorly studied."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Rehabilitation, including physiotherapy, manipulation of contractures, and occupational therapy, is used as a treatment tool.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A variety of treatment tools are used, the first being rehabilitation, which includes physiotherapy, manipulation of contractures, and occupational therapy."
+        }
+      ],
+      "name": "Rehabilitation",
+      "use": "Treatment tool",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Orchestrated orthotic management is used to prevent repeated deformities.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "More targeted and individually designed treatments like orchestrated orthotic management is done to prevent any repeated deformities."
+        }
+      ],
+      "name": "Orthotic management",
+      "use": "Prevent repeated deformities",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical correction of musculoskeletal deformities is the most preferred option for treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, the most preferred option for treatment is surgical correction of musculoskeletal deformities."
+        }
+      ],
+      "name": "Surgical correction",
+      "use": "Correct musculoskeletal deformities",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern. This means it can be passed from a parent to a child. In a study of a Utah family of five generations, multiple individuals showed the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S3",
+          "quote": "However, in a study conducted on a Utah family of five generations, multiple individuals showed plantar flexion contractures in an autosomal dominant, and the author termed it as DA10."
+        }
+      ],
+      "q": "Inheritance pattern"
+    }
+  ],
+  "living": [
+    {
+      "text": "The primary goal of treatment is to improve quality and quantity of life toward independent living. This requires help in improving motor function, strengthening functional muscles, and correcting fixed deformities that affect daily activities.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The primary goal for the treatment of the patients with DA is to improve their quality and quantity of life toward independent living."
+        },
+        {
+          "src": "S3",
+          "quote": "This requires help in improving the motor function of any affected joints, strengthening any functional muscles, and correcting any fixed deformities that affect daily activities."
+        }
+      ],
+      "title": "Daily living"
+    },
+    {
+      "text": "For the lower limb, the goal is to ensure ambulation with plantigrade support and extended knees. The goal is to achieve useful mobility, not maximum mobility.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "for the lower limb, it is to ensure ambulation with plantigrade support, and the knees extended, which is the only stable position possible with little to no muscles."
+        },
+        {
+          "src": "S5",
+          "quote": "The goal is to achieve useful mobility, not maximum mobility."
+        }
+      ],
+      "title": "Mobility"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific tests confirm the diagnosis of distal arthrogryposis type 10?",
+        "How will the condition be monitored as my child grows?",
+        "What are the long-term implications of this diagnosis?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What is the best rehabilitation plan for my child?",
+        "When would surgery be considered, and what are the risks?",
+        "How can we manage the contractures at home?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of my other children being affected?",
+        "Should my family members be tested for the genetic change?",
+        "What support is available for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "This type of distal arthrogryposis is still poorly studied.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "No ocular or neurological abnormalities are associated with DA10, similar to other DAs, but this type is still poorly studied."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,707 @@
+{
+  "orpha": "681",
+  "slug": "hypokalemic-periodic-paralysis",
+  "name": "Hypokalemic periodic paralysis",
+  "synonyms": [
+    "Westphall disease"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:681",
+      "url": "https://www.orpha.net/en/disease/detail/681",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Levitt 2008: Practical aspects in the management of hypokalemic periodic paralysis",
+      "url": "https://doi.org/10.1186/1479-5876-6-18",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Schalin-Jantti 2005: Manifestation, management and molecular analysis of candidate genes in two rare cases of thyrotoxic hypokalemic periodic paralysis",
+      "url": "https://doi.org/10.1159/000084689",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Alkaabi 2010: Hypokalemic periodic paralysis: a case series, review of the literature and update of management",
+      "url": "https://doi.org/10.1097/mej.0b013e32832d6436",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Correia 2018: Changing Management Guidelines in Thyrotoxic Hypokalemic Periodic Paralysis",
+      "url": "https://doi.org/10.1016/j.jemermed.2018.04.063",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Tai 2023: Steroid-induced hypokalemic periodic paralysis: a case report and literature review",
+      "url": "https://doi.org/10.1186/s12882-023-03131-3",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Zhou 2023: A novel CACNA1S gene variant in a child with hypokalemic periodic paralysis: a case report and literature review",
+      "url": "https://doi.org/10.1186/s12887-023-04326-1",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Latorre 2020: [Hypokalemic periodic paralysis: a systematic review of published case reports]",
+      "url": "https://doi.org/10.33588/rn.7109.2020377",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Qing 2025: Thyrotoxic Hypokalemic Periodic Paralysis: Pathophysiological Mechanisms",
+      "url": "https://doi.org/10.3803/enm.2025.2554",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Gao 2026: Hypokalemic periodic paralysis: novel perspectives from genetic mutations to clinical management",
+      "url": "https://doi.org/10.1016/j.gene.2026.150172",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Bossola 2026: Permanent weakness and myopathy in hypokalemic periodic paralysis",
+      "url": "https://doi.org/10.36185/2532-1900-1999",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Torres 1981: Hypokalemic periodic paralysis exacerbated by acetazolamide",
+      "url": "https://doi.org/10.1212/wnl.31.11.1423",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Robinson 2000: Familial hypokalemic periodic paralysis and Wolff-Parkinson-White syndrome in pregnancy",
+      "url": "https://doi.org/10.1007/bf03018853",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Holm-Yildiz 2024: Quality of life in hypokalemic periodic paralysis - a survey",
+      "url": "https://doi.org/10.1016/j.nmd.2024.05.012",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Inshasi 1999: Dysfunction of sensory nerves during attacks of hypokalemic periodic paralysis",
+      "url": "https://doi.org/10.1016/s0960-8966(98)00129-1",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Muhammad 2021: Hypokalemic Periodic Paralysis in Pregnancy: A Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38505571/",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "NCT07194174: Effect of Physical Training in Individuals With Hypokalemic and Hyperkalemic Periodic Paralysis",
+      "url": "https://clinicaltrials.gov/study/NCT07194174",
+      "kind": "trial"
+    },
+    "S25": {
+      "label": "FDA label: Keveyis",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2d4d6a8e-3122-4b91-b46a-5708e60ea5c1",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Hypokalemic periodic paralysis is an inherited muscle condition that causes sudden, temporary episodes of weakness or paralysis. These attacks happen when potassium levels in the blood drop, often triggered by rest after exercise or large carbohydrate meals.",
+    "evidence": [
+      {
+        "src": "S12",
+        "quote": "Hypokalemic periodic paralysis (HypoPP) is an autosomal dominant neuromuscular disorder characterized by episodic flaccid weakness with hypokalemia."
+      },
+      {
+        "src": "S8",
+        "quote": "Well-known trigger factors include carbohydrate-rich meals, exercise followed by rest, stress, cold weather, and alcohol consumption."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hypokalemic periodic paralysis is an autosomal dominant neuromuscular disorder. It is primarily caused by mutations in the CACNA1S gene, which encodes the voltage-gated calcium channel Cav1.1, or the SCN4A gene, which encodes the voltage-gated sodium channel Nav1.4. These mutations create \"gating pore currents\" that destabilize the resting membrane potential, leading to a reversible loss of muscle excitability.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Hypokalemic periodic paralysis (HypoPP) is an autosomal dominant neuromuscular disorder characterized by episodic flaccid weakness with hypokalemia. It is primarily caused by mutations in the CACNA1S gene, encoding the voltage-gated calcium channel Cav1.1, and the SCN4A gene, encoding the voltage-gated sodium channel Nav1.4."
+        },
+        {
+          "src": "S12",
+          "quote": "A unified pathophysiological mechanism proposes that these mutations neutralize positively charged residues in the S4 voltage-sensor segments, generating \"gating pore currents\" (ω currents). These currents destabilize the resting membrane potential, trigger paradoxical depolarization, and lead to reversible loss of muscle excitability."
+        }
+      ]
+    },
+    {
+      "text": "The condition presents with recurrent episodes of flaccid paralysis, often occurring at night or early in the morning. Some patients may develop permanent muscle weakness and myopathy over time. Magnetic resonance imaging shows that fat accumulation in the muscle tends to increase with time, alongside a decrease in muscle strength.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Hypokalemic periodic paralysis (HypoPP) is a rare disease that consists of attacks of flaccid paralysis that often occur at night or early in the morning. Some patients with HypoPP may develop permanent muscle weakness and permanent myopathy."
+        },
+        {
+          "src": "S13",
+          "quote": "Magnetic resonance shows that fat accumulation of various extension is present in the muscle of patients with HypoPP. Water accumulation may also be present whereas atrophy is limited. Fat accumulation tends to increase with time together with a decrease of muscle strength."
+        }
+      ]
+    },
+    {
+      "text": "For a clinician, genetic testing is the most reliable way to confirm the diagnosis. A targeted next-generation sequencing (NGS) panel is advised as the first test to try. If a person has the symptoms and the genetic test is positive, that is the most reliable way to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Genetic testing is the gold standard for diagnosis, and a targeted next-generation sequencing (NGS) panel is recommended as the first-tier diagnostic approach."
+        },
+        {
+          "src": "S2",
+          "quote": "A positive genetic test in the context of symptoms is the gold standard for diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Treatment aims to avoid triggers, replace potassium during an attack, and prevent future attacks. Long-term prevention may use carbonic anhydrase inhibitors or potassium-sparing diuretics. However, acetazolamide, a common carbonic anhydrase inhibitor, may make some patients worse.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Management focuses on trigger avoidance, acute potassium replacement, and long-term prophylaxis with carbonic anhydrase inhibitors or potassium-sparing diuretics; pregnant patients require a multidisciplinary care model."
+        },
+        {
+          "src": "S15",
+          "quote": "Although acetazolamide usually prevents paralytic attacks in hypokalemic periodic paralysis, not all patients benefit from this treatment. We studied a father and two sons in whom attack frequency and severity increased on acetazolamide."
+        }
+      ]
+    },
+    {
+      "text": "A multidisciplinary care model is required for pregnant patients. Management during pregnancy involves avoiding known precipitating factors. Early assessment and a tailored plan for labour and delivery are crucial for a successful outcome.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Management focuses on trigger avoidance, acute potassium replacement, and long-term prophylaxis with carbonic anhydrase inhibitors or potassium-sparing diuretics; pregnant patients require a multidisciplinary care model."
+        },
+        {
+          "src": "S17",
+          "quote": "Assessment of the patient at an early stage in her pregnancy allowed for a multidisciplinary approach to this patient and her medical problems. A plan was made to avoid known precipitating factors during labour, delivery and the postnatal period well in advance of her date of confinement, leading to a successful outcome for mother and child."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Most common genes",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The most frequent altered gene was CACNA1S in 20 (60.5%) cases."
+        }
+      ],
+      "value": "CACNA1S"
+    },
+    {
+      "text": "Average age of onset",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The average age of onset of symptoms was 15.3 ± 9.7 years."
+        }
+      ],
+      "value": "15.3 years"
+    },
+    {
+      "text": "Prevalence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Sudden-onset paralysis with severe hypokalemia can be a potentially life-threatening condition, particularly if it is a complication of thyrotoxicosis. It requires immediate medical attention to prevent serious complications such as cardiac arrhythmias and respiratory failure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "THypoKPP is a potentially life-threatening condition which bares many similarities with FHypoKPP."
+        },
+        {
+          "src": "S11",
+          "quote": "Early recognition is essential to prevent serious complications such as cardiac arrhythmias and respiratory failure; however, THPP is frequently misdiagnosed, particularly in Western countries, due to clinical overlap with familial hypokalemic periodic paralysis."
+        }
+      ],
+      "sign": "Sudden paralysis with very low potassium"
+    }
+  ],
+  "how": [
+    {
+      "text": "The condition is primarily caused by mutations in the CACNA1S gene, which encodes the voltage-gated calcium channel Cav1.1, or the SCN4A gene, which encodes the voltage-gated sodium channel Nav1.4.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "It is primarily caused by mutations in the CACNA1S gene, encoding the voltage-gated calcium channel Cav1.1, and the SCN4A gene, encoding the voltage-gated sodium channel Nav1.4."
+        }
+      ]
+    },
+    {
+      "text": "These faulty channels create abnormal electrical currents that destabilize the muscle's resting state.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "A unified pathophysiological mechanism proposes that these mutations neutralize positively charged residues in the S4 voltage-sensor segments, generating \"gating pore currents\" (ω currents). These currents destabilize the resting membrane potential, trigger paradoxical depolarization, and lead to reversible loss of muscle excitability."
+        }
+      ]
+    },
+    {
+      "text": "A trigger is often required to start an attack. The low blood potassium is caused by potassium moving into the cells.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The etiology of hypokalemia is the shift of potassium into the cells, and the clinical symptoms resolve when potassium starts to leak back to the serum. Most of the time, the underlying ion channel defects are well compensated, and an additional trigger is often required to initiate an attack."
+        }
+      ]
+    },
+    {
+      "text": "The low potassium level in the blood makes the muscle cells less able to respond to nerve signals.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The resulting hypokalemia leads to hyperpolarization of muscle membranes, impairing excitability and causing paralysis."
+        }
+      ]
+    },
+    {
+      "text": "The symptoms go away as potassium moves back into the blood.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The etiology of hypokalemia is the shift of potassium into the cells, and the clinical symptoms resolve when potassium starts to leak back to the serum."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The average age of onset of symptoms is 15.3 years, with a wide range. The condition can present in childhood or adolescence.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The average age of onset of symptoms was 15.3 ± 9.7 years."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Childhood."
+        }
+      ],
+      "age": "Childhood to adolescence",
+      "title": "Onset"
+    },
+    {
+      "text": "Some people with HypoPP may have lasting muscle weakness and lasting muscle disease. Over time, fat build-up can get worse and muscle strength can fall.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Some patients with HypoPP may develop permanent muscle weakness and permanent myopathy."
+        },
+        {
+          "src": "S13",
+          "quote": "Fat accumulation tends to increase with time together with a decrease of muscle strength."
+        }
+      ],
+      "age": "",
+      "title": "Progression"
+    }
+  ],
+  "body": [
+    {
+      "text": "In some cases, the condition can affect the respiratory muscles, leading to respiratory insufficiency or, very rarely, respiratory paralysis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Respiratory insufficiency due to muscle weakness: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory paralysis: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Skeletal and respiratory muscles"
+    },
+    {
+      "text": "Arrhythmias can occur occasionally. In patients with thyrotoxic hypokalemic periodic paralysis, administration of more than 50 mEq of exogenous potassium places them at risk of dysrhythmias from rebound hyperkalemia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Arrhythmia: Occasional (29-5%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Administration of > 50 mEq of exogenous potassium places patients at risk of dysrhythmias from rebound hyperkalemia."
+        }
+      ],
+      "part": "Heart",
+      "name": "Cardiac rhythm"
+    },
+    {
+      "text": "During attacks, there can be reversible abnormalities in the function of sensory nerves, although the condition was previously considered to affect the function of muscle membranes only.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Reversible electrophysiologic abnormalities of sensory nerve function were found by chance in three patients with hypokalemic periodic paralysis, a disorder previously considered to affect the function of muscle membranes only."
+        }
+      ],
+      "part": "Nerves",
+      "name": "Sensory nerves"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Baseline and periodic measurements of serum potassium are recommended when using dichlorphenamide (Keveyis).",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Hypokalemia: baseline and periodic measurements of serum potassium are recommended; if hypokalemia develops or persists, consider reducing the dose or discontinuing KEVEYIS and correcting potassium levels ( 5.3 )"
+        }
+      ],
+      "organ": "Blood",
+      "test": "Serum potassium",
+      "who": "Patients on dichlorphenamide",
+      "start": "Baseline",
+      "repeat": "Periodic"
+    },
+    {
+      "text": "Baseline and periodic measurements of serum bicarbonate are recommended when using dichlorphenamide (Keveyis) to monitor for metabolic acidosis.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Metabolic acidosis: baseline and periodic measurements of serum bicarbonate are recommended; if metabolic acidosis develops or persists, consider reducing the dose or discontinuing KEVEYIS ( 5.4 )"
+        }
+      ],
+      "organ": "Blood",
+      "test": "Serum bicarbonate",
+      "who": "Patients on dichlorphenamide",
+      "start": "Baseline",
+      "repeat": "Periodic"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A positive genetic test, when symptoms are present, is the best way to confirm the diagnosis. A targeted next-generation sequencing panel is recommended as the first test.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A positive genetic test in the context of symptoms is the gold standard for diagnosis."
+        },
+        {
+          "src": "S12",
+          "quote": "Genetic testing is the gold standard for diagnosis, and a targeted next-generation sequencing (NGS) panel is recommended as the first-tier diagnostic approach."
+        }
+      ]
+    },
+    {
+      "text": "When a pregnant woman has muscle weakness, measuring the blood potassium level should be part of the first tests.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Measuring the serum level of potassium should be part of the initial workup when evaluating pregnant women presenting with muscle weakness."
+        }
+      ]
+    },
+    {
+      "text": "Thyrotoxic hypokalemic periodic paralysis is often misdiagnosed, especially in Western countries, because it looks like the familial form. In one case, thyroid function testing revealed the diagnosis.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "THPP is frequently misdiagnosed, particularly in Western countries, due to clinical overlap with familial hypokalemic periodic paralysis."
+        },
+        {
+          "src": "S3",
+          "quote": "The case was first regarded as FHypoKPP, but thyroid function testing revealed a suppressed TSH and highly elevated FT4."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Thyrotoxic hypokalemic periodic paralysis",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "THypoKPP is a potentially life-threatening condition which bares many similarities with FHypoKPP."
+        },
+        {
+          "src": "S11",
+          "quote": "THPP is frequently misdiagnosed, particularly in Western countries, due to clinical overlap with familial hypokalemic periodic paralysis."
+        }
+      ],
+      "name": "Thyrotoxic hypokalemic periodic paralysis"
+    },
+    {
+      "text": "Other causes of hypokalemia",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The main steps in the management include exclusion of other causes of hypokalemia, potassium replacement, hydration and close monitoring of the cardiac rhythm and serum potassium levels."
+        }
+      ],
+      "name": "Other causes of hypokalemia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Keveyis is indicated for the treatment of primary hypokalemic periodic paralysis. In a 9-week randomized controlled trial, it was used to treat adults with the condition.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "KEVEYIS is indicated for the treatment of primary hyperkalemic periodic paralysis, primary hypokalemic periodic paralysis, and related variants."
+        },
+        {
+          "src": "S25",
+          "quote": "In a 9-week randomized controlled trial in adults with hyperkalemic or hypokalemic periodic paralysis (Study 1), the most common adverse reactions in patients treated with KEVEYIS, with rates greater than placebo, were paresthesia, cognitive disorder, dysgeusia, and confusional state."
+        }
+      ],
+      "name": "Keveyis",
+      "use": "Treatment",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Potassium chloride is the best salt to use for sudden attacks. Give it by mouth if you can. If that is not possible, you can give it into a vein using a mannitol liquid.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Potassium chloride is the favored potassium salt given at 0.5-1.0 mEq/kg for acute attacks. The oral route is favored, but if necessary, a mannitol solvent can be used for intravenous administration."
+        }
+      ],
+      "name": "Potassium chloride",
+      "use": "Acute attacks",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Acetazolamide is a carbonic anhydrase inhibitor used for long-term prophylaxis to decrease attack frequency and severity. However, not all patients benefit, and some may be worsened by it.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Chronically, acetazolamide, dichlorphenamide, or potassium-sparing diuretics decrease attack frequency and severity but are of little value acutely."
+        },
+        {
+          "src": "S15",
+          "quote": "Although acetazolamide usually prevents paralytic attacks in hypokalemic periodic paralysis, not all patients benefit from this treatment. We studied a father and two sons in whom attack frequency and severity increased on acetazolamide."
+        }
+      ],
+      "name": "Acetazolamide",
+      "use": "Long-term prophylaxis",
+      "watch": "May worsen attacks in some patients",
+      "standing": "In use"
+    },
+    {
+      "text": "Potassium-sparing diuretics, such as triamterene, can be used for long-term prophylaxis. In some patients, triamterene may be effective.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Chronically, acetazolamide, dichlorphenamide, or potassium-sparing diuretics decrease attack frequency and severity but are of little value acutely."
+        },
+        {
+          "src": "S15",
+          "quote": "Administration of triamterene virtually abolished attacks in three separate single-blind trials totaling more than 12 months."
+        }
+      ],
+      "name": "Potassium-sparing diuretics (e.g., triamterene)",
+      "use": "Long-term prophylaxis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "You can stop attacks by avoiding common causes. These include resting after exercise, eating meals high in carbohydrates, and taking in sodium. Taking potassium to prevent these triggers is also an option.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Avoidance of or potassium prophylaxis for common triggers, such as rest after exercise, high carbohydrate meals, and sodium, can prevent attacks."
+        }
+      ],
+      "name": "Trigger avoidance",
+      "use": "Prevention",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Nonselective beta-blockers, like propranolol, should be the first choice for thyrotoxic hypokalemic periodic paralysis. They lower ATPase activity, limit insulin release, and treat the root problem at the same time.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Nonselective β-blockers (such as propranolol) should be considered first line, as they simultaneously decrease ATPase activity, limit insulin secretion, and address the underlying disorder."
+        }
+      ],
+      "name": "Nonselective β-blockers (e.g., propranolol)",
+      "use": "Thyrotoxic hypokalemic periodic paralysis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A 24-week prospective study is investigating the effects of strength exercise in patients with hypokalemic periodic paralysis.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "This study wishes to investigate the effects of strength exercise in patients with either HypoPP or HyperPP. The investigators wishes to include participants already diagnosed with either HypoPP or HyperPP in af 24 week prospective study where the patients will be tested and asked to fill out questionnaires three times."
+        }
+      ],
+      "name": "Strength exercise",
+      "use": "Investigating effects",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "KEVEYIS is a tablet you take by mouth. It stops an enzyme called carbonic anhydrase. Doctors use it for primary hyperkalemic periodic paralysis, primary hypokalemic periodic paralysis, and related forms. In a 9-week trial that compared it with a dummy treatment in adults with hyperkalemic or hypokalemic periodic paralysis, the side effects that happened more often than with the dummy treatment were tingling, cognitive disorder, taste changes, and confusion.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "KEVEYIS is an oral carbonic anhydrase inhibitor indicated for the treatment of primary hyperkalemic periodic paralysis, primary hypokalemic periodic paralysis, and related variants ( 1 )"
+        },
+        {
+          "src": "S25",
+          "quote": "In a 9-week randomized controlled trial in adults with hyperkalemic or hypokalemic periodic paralysis (Study 1), the most common adverse reactions in patients treated with KEVEYIS, with rates greater than placebo, were paresthesia, cognitive disorder, dysgeusia, and confusional state."
+        }
+      ],
+      "name": "Dichlorphenamide",
+      "use": "Treatment of primary hypokalemic periodic paralysis and related variants",
+      "watch": "Paresthesia, cognitive disorder, dysgeusia, and confusional state were the most common adverse reactions with rates greater than placebo in a 9-week randomized controlled trial in adults with hypokalemic or hyperkalemic periodic paralysis.",
+      "standing": "Approved"
+    }
+  ],
+  "family": [
+    {
+      "text": "Finding the genetic cause early helps avoid delays in diagnosis. It also allows for genetic counseling, proper treatment, and lower rates of illness and death.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Early genetic diagnosis can help avoid diagnostic delays, perform genetic counseling, provide proper treatment, and reduce morbidity and mortality."
+        }
+      ],
+      "q": "How can we get a genetic test?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A multidisciplinary care model is required for pregnant patients. Management involves avoiding known triggers and acute potassium replacement. Early assessment and a tailored plan for labour and delivery are crucial.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Management focuses on trigger avoidance, acute potassium replacement, and long-term prophylaxis with carbonic anhydrase inhibitors or potassium-sparing diuretics; pregnant patients require a multidisciplinary care model."
+        },
+        {
+          "src": "S17",
+          "quote": "Assessment of the patient at an early stage in her pregnancy allowed for a multidisciplinary approach to this patient and her medical problems. A plan was made to avoid known precipitating factors during labour, delivery and the postnatal period well in advance of her date of confinement, leading to a successful outcome for mother and child."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Muscle weakness and fatigue are the symptoms with the greatest impact on participants' lives. Low quality of life is primarily driven by progressive permanent muscle weakness rather than attacks of paralysis.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "We showed that muscle weakness and fatigue were the symptoms with the greatest impact on participants' lives and that \"activities\", in the life domain of the INQoL, was most affected by HypoPP."
+        },
+        {
+          "src": "S18",
+          "quote": "Low QoL was primarily driven by progressive permanent muscle weakness and not attacks of paralysis, although half of the participants reported that attacks of paralysis challenged their daily life."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "A 24-week prospective study is investigating the effects of strength exercise in patients with hypokalemic periodic paralysis.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "This study wishes to investigate the effects of strength exercise in patients with either HypoPP or HyperPP. The investigators wishes to include participants already diagnosed with either HypoPP or HyperPP in af 24 week prospective study where the patients will be tested and asked to fill out questionnaires three times."
+        }
+      ],
+      "title": "Exercise"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is acetazolamide effective for all patients?",
+      "a": {
+        "text": "Acetazolamide usually prevents paralytic attacks in hypokalemic periodic paralysis.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "Although acetazolamide usually prevents paralytic attacks in hypokalemic periodic paralysis, not all patients benefit from this treatment."
+          }
+        ]
+      },
+      "b": {
+        "text": "Not all patients benefit from acetazolamide, and some may be worsened by it.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "We studied a father and two sons in whom attack frequency and severity increased on acetazolamide."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific gene mutation causing this condition?",
+        "How can we avoid the known triggers for attacks?",
+        "What is the best long-term treatment plan for us?"
+      ]
+    },
+    {
+      "when": "During an attack",
+      "qs": [
+        "What is the safest way to give potassium during an attack?",
+        "When should we go to the hospital?",
+        "How can we monitor potassium levels at home?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "How can we prepare for pregnancy if we want to have children?",
+        "What are the long-term effects on muscle strength?",
+        "How can we support our mental health and quality of life?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is a lack of firm data on the management of periodic paralysis during pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Firm data on the management of periodic paralysis during pregnancy is lacking."
+        }
+      ]
+    },
+    {
+      "text": "The response to common preventive treatment is suboptimal. Prospective studies are needed to determine the best therapeutic option based on genetic load.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The common preventive treatment response is suboptimal. Prospective studies are needed to discern the best therapeutic option based on genetic load."
+        }
+      ]
+    },
+    {
+      "text": "No treatment is currently available for permanent weakness and myopathy in hypokalemic periodic paralysis.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "No treatment is currently available."
+        }
+      ]
+    }
+  ]
+}

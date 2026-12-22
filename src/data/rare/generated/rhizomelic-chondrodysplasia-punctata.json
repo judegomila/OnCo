@@ -1,0 +1,393 @@
+{
+  "orpha": "177",
+  "slug": "rhizomelic-chondrodysplasia-punctata",
+  "name": "Rhizomelic chondrodysplasia punctata",
+  "synonyms": [
+    "RCDP"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:177",
+      "url": "https://www.orpha.net/en/disease/detail/177",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Qurat 2025: A diagnostic and management odyssey of a rare case of rhizomelic chondrodysplasia punctata",
+      "url": "https://doi.org/10.47391/jpma.21660",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Landino 2017: Neonatal Rhizomelic Chondrodysplasia Punctata Type 1: Weaving Evidence Into Clinical Practice",
+      "url": "https://doi.org/10.1097/jpn.0000000000000282",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "İli 2022: Expanding the genotypic and phenotypic landscapes of rhizomelic chondrodysplasia punctata type 3 (RCDP3) with two novel families, and a review of the literature",
+      "url": "https://doi.org/10.1002/ajmg.a.62959",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "White 2003: Natural history of rhizomelic chondrodysplasia punctata",
+      "url": "https://doi.org/10.1002/ajmg.a.20009",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "NCT01668186: Longitudinal Natural History Study of Patients With Peroxisome Biogenesis Disorders (PBD)",
+      "url": "https://clinicaltrials.gov/study/NCT01668186",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Rhizomelic chondrodysplasia punctata is a rare inherited bone condition that affects how cartilage and bones form. It causes short upper arms and thighs and small white spots in the bones, and it is present from before birth.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Rhizomelic chondrodysplasia punctata (RCDP) is one of the rare inherited peroxisomal disorders that belongs to the heterogeneous group of chondrodysplasias presenting with proximal shortening of the limbs and distinctive punctate calcifications of bones and cartilages."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Antenatal, Neonatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Rhizomelic chondrodysplasia punctata is a group of rare inherited disorders caused by problems with peroxisomes, which are small structures inside cells. The main type, RCDP type 1, makes up more than 90% of cases. It is usually passed down in an autosomal recessive way, meaning a child needs two copies of a changed gene to be affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Rhizomelic chondrodysplasia punctata (RCDP) is a rare genetic peroxisome biogenesis disorder with a reported incidence of 1 in 100 000 live births. The 3 genetic subtypes of RCDP are acquired by an autosomal recessive inheritance pattern. RCDP type 1 accounts for greater than 90% of all aggregate cases."
+        }
+      ]
+    },
+    {
+      "text": "The condition affects the bones, eyes, and brain. Babies are born with stiff joints and clouded eyes. The skin is often dry. Breathing problems are the most common reason for death.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "All infants with RCP have joint contractures, bilateral cataracts, and severe growth and psychomotor delays."
+        },
+        {
+          "src": "S5",
+          "quote": "Cause of death is most often respiratory problem."
+        },
+        {
+          "src": "S1",
+          "quote": "Dry skin: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for this condition. Care focuses on managing the symptoms and complications. This usually involves a team of specialists, including eye doctors, heart doctors, hormone specialists, and therapists who help with movement and daily skills.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "there is no definitive cure for RCDP and the treatment revolves around the management of its manifestations and complications."
+        },
+        {
+          "src": "S3",
+          "quote": "Management strategies are focused toward associated clinical manifestations and require an interdisciplinary approach including ophthalmology, cardiovascular, endocrine, physical and occupational therapy, and neurology."
+        }
+      ]
+    },
+    {
+      "text": "In a study of 35 people, 90% survived to one year of age and 50% survived to six years. This is better than what was reported in earlier, smaller studies. The condition is very rare, with about 1 to 9 babies in a million being born with it in Europe and the United States.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We delineate the natural history of RCP through systematic analysis of 35 previously unreported individuals (as well as review of 62 literature cases with respect to survival and cause of death). Survival, growth, and developmental expectations and medical needs are summarized based upon experience with this population. Survival is greater among this population than previously reported, with 90% surviving up to 1 year and 50% surviving up to 6 years."
+        },
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 1 000 000. Prevalence at birth, United States: 1-9 / 1 000 000."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 1 000 000. Prevalence at birth, United States: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 in 1,000,000"
+    },
+    {
+      "text": "Main type",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "RCDP type 1 accounts for greater than 90% of all aggregate cases."
+        }
+      ],
+      "value": "Over 90%"
+    },
+    {
+      "text": "Survival to one year",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Survival is greater among this population than previously reported, with 90% surviving up to 1 year and 50% surviving up to 6 years."
+        }
+      ],
+      "value": "90%"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in a gene means the body cannot make peroxisomes correctly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Rhizomelic chondrodysplasia punctata (RCDP) is a rare genetic peroxisome biogenesis disorder with a reported incidence of 1 in 100 000 live births."
+        }
+      ]
+    },
+    {
+      "text": "The body cannot make a type of fat called plasmalogens.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Rhizomelic chondrodysplasia punctata (RCDP) are a group of peroxisomal disorders caused by plasmalogen synthesis defects."
+        }
+      ]
+    },
+    {
+      "text": "The bones and cartilage do not form in the right way. This leads to short upper arms and thighs and small white spots in the bones.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Rhizomelic chondrodysplasia punctata (RCDP) is one of the rare inherited peroxisomal disorders that belongs to the heterogeneous group of chondrodysplasias presenting with proximal shortening of the limbs and distinctive punctate calcifications of bones and cartilages."
+        }
+      ]
+    },
+    {
+      "text": "The eyes and brain are also affected. This causes clouded eyes and delays in learning.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients with RCDP present with rhizomelic short stature, characteristic punctate epiphyseal calcifications, congenital cataracts, severe intellectual disability, seizures, and facial dysmorphism."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can sometimes be seen on a pregnancy scan.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "sonography and genetic analysis are crucial for a definitive prenatal diagnosis in cases where RCDP is inherited within a family"
+        }
+      ],
+      "age": "Before birth",
+      "title": "Before birth"
+    },
+    {
+      "text": "Babies are born with stiff joints and clouded eyes. They also have severe delays in growth and movement.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "All infants with RCP have joint contractures, bilateral cataracts, and severe growth and psychomotor delays."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn"
+    },
+    {
+      "text": "Growth is slow, and the child may have seizures and severe learning difficulties.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients with RCDP present with rhizomelic short stature, characteristic punctate epiphyseal calcifications, congenital cataracts, severe intellectual disability, seizures, and facial dysmorphism."
+        }
+      ],
+      "age": "Infancy and childhood",
+      "title": "Infancy and childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The upper arms and thighs are short. The bones have small white spots on X-rays.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Rhizomelia: Very frequent (99-80%). Limb undergrowth: Very frequent (99-80%). Epiphyseal stippling: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Bones and joints"
+    },
+    {
+      "text": "Clouded eyes (cataracts) are very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cataract: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The skin is often dry and scaly, like a condition called ichthyosis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ichthyosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dry skin: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Children with this condition have severe learning difficulties and may have seizures.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "severe intellectual disability, seizures"
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "The face may look flat, and the eyes may have a fold of skin at the inner corner.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Flat face: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Epicanthus: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors can often spot the condition on a pregnancy scan or by looking at the baby after birth. A genetic test is crucial for a definitive prenatal diagnosis in cases where the condition is inherited within a family.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis can be made on clinical findings along with a skeletal survey; however, sonography and genetic analysis are crucial for a definitive prenatal diagnosis in cases where RCDP is inherited within a family"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Other conditions can cause similar small white spots in the bones. It is important to tell them apart, as this helps guide the right care.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Differentiating between the 3 subtypes of RCDP, as well as disorders characterized by similar punctate cartilaginous changes, is essential to guide an appropriate postnatal plan of care."
+        }
+      ],
+      "name": "Other conditions with bone spots"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "There is no medicine that cures this condition. Care is about managing the symptoms and complications.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "there is no definitive cure for RCDP and the treatment revolves around the management of its manifestations and complications."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "Managing symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A team of specialists works together to care for the child. This includes eye doctors, heart doctors, hormone specialists, and therapists who help with movement and daily skills.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Management strategies are focused toward associated clinical manifestations and require an interdisciplinary approach including ophthalmology, cardiovascular, endocrine, physical and occupational therapy, and neurology."
+        }
+      ],
+      "name": "Specialist team care",
+      "use": "Overall management",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Management includes physical and occupational therapy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Management strategies are focused toward associated clinical manifestations and require an interdisciplinary approach including ophthalmology, cardiovascular, endocrine, physical and occupational therapy, and neurology."
+        }
+      ],
+      "title": "Everyday life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of this condition does my child have?",
+        "What tests do we need to confirm the diagnosis?",
+        "Who will be on the team looking after my child?"
+      ]
+    },
+    {
+      "when": "When planning care",
+      "qs": [
+        "What are the main health risks we should watch for?",
+        "How will we manage my child's breathing and eyes?",
+        "What kind of therapy will help with movement?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "What are the chances of this happening in another child?",
+        "Are there support groups for families like ours?",
+        "How can we get more information about this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact way the condition causes the problems in the body is not fully understood. Researchers are still learning more about the different types and how they affect people.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In spite of advancements in peroxisome biology, the pathophysiology remains unknown, the spectrum of phenotypes poorly characterized and the natural history not yet systematically reported."
+        }
+      ]
+    }
+  ]
+}

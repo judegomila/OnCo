@@ -1,0 +1,489 @@
+{
+  "orpha": "727651",
+  "slug": "loin-pain-hematuria-syndrome",
+  "name": "Loin pain-hematuria syndrome",
+  "synonyms": [
+    "LPHS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:727651",
+      "url": "https://www.orpha.net/en/disease/detail/727651",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Urits 2021: Treatment and Management of Loin Pain Hematuria Syndrome",
+      "url": "https://doi.org/10.1007/s11916-020-00925-0",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Meier 2022: A Case Report of the Ongoing Management and Comorbidities of Loin Pain Hematuria Syndrome with an Unusual Presentation",
+      "url": "https://doi.org/10.7759/cureus.21531",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Lugo-Gavidia 2020: Interventional Approaches for Loin Pain Hematuria Syndrome and Kidney-Related Pain Syndromes",
+      "url": "https://doi.org/10.1007/s11906-020-01110-9",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Harney 1994: Loin pain-hematuria syndrome: how effective is renal autotransplantation in its treatment?",
+      "url": "https://doi.org/10.1016/s0090-4295(94)80045-6",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Zubair 2016: Clinical and safety outcomes of laparoscopic nephrectomy with renal autotransplantation for the loin pain-hematuria syndrome: a 14-year longitudinal cohort study",
+      "url": "https://doi.org/10.1111/jebm.12199",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Loin pain-hematuria syndrome is a rare chronic pain disorder causing severe flank pain and blood in the urine. It is typically found in young women, and the underlying mechanism is not well understood. Treatment should be individually tailored and multi-disciplinary.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Loin pain hematuria syndrome (LPHS) is a rare chronic pain disorder that is poorly understood."
+      },
+      {
+        "src": "S2",
+        "quote": "LPHS is typically found in young women with characteristic symptoms, including severe recurrent flank pain and gross or microscopic hematuria."
+      },
+      {
+        "src": "S4",
+        "quote": "The pathophysiology of LPHS is not well understood."
+      },
+      {
+        "src": "S2",
+        "quote": "Treatment should be individually tailored and multi-disciplinary in nature."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Loin pain-hematuria syndrome (LPHS) is a rare chronic pain disorder characterised by severe, recurrent flank pain and blood in the urine. It is typically found in young women. The underlying mechanism is not well understood, which makes diagnosis and treatment challenging.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Loin pain hematuria syndrome (LPHS) is a rare chronic pain disorder that is poorly understood."
+        },
+        {
+          "src": "S2",
+          "quote": "LPHS is typically found in young women with characteristic symptoms, including severe recurrent flank pain and gross or microscopic hematuria."
+        },
+        {
+          "src": "S4",
+          "quote": "The pathophysiology of LPHS is not well understood."
+        },
+        {
+          "src": "S4",
+          "quote": "The unknown mechanism of this disorder makes diagnosis and treatment especially difficult."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is one of exclusion. Doctors must rule out other causes of flank pain and blood in the urine, such as kidney stones, blood clotting problems, and kidney diseases. A kidney biopsy may be done, which may show normal or minor changes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "LPHS remains a diagnosis of exclusion relying on clinical features."
+        },
+        {
+          "src": "S4",
+          "quote": "Other differential diagnoses may include coagulopathies, factitious disorder, nephrolithiasis, renal cysts, tumors, and glomerular disease."
+        },
+        {
+          "src": "S4",
+          "quote": "Kidney biopsy may reveal minor or normal pathology with retained kidney function with or without the presence of recurrent nephrolithiasis or urinary tract infections."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is individualised and often involves a team of specialists. Because there are no randomised controlled trials for most treatments, decisions are often based on case reports and clinical experience.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment should be individually tailored and multi-disciplinary in nature."
+        },
+        {
+          "src": "S4",
+          "quote": "The literature lacks substantial research for these patients, which makes treatment reliant on anecdotal and case reports."
+        },
+        {
+          "src": "S4",
+          "quote": "With the lack of randomized control trials, surgical intervention is generally avoided unless other less invasive strategies have been unsuccessful."
+        }
+      ]
+    },
+    {
+      "text": "Some people experience spontaneous improvement, but for most, the pain can be long-lasting and severe. Many patients have become addicted to narcotics. The condition can also present with a psychiatric component.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Only 30% of LPHS patients will experience spontaneous resolution, whereas the majority will continue to face chronic, crippling pain."
+        },
+        {
+          "src": "S4",
+          "quote": "Many patients suffering from LPHS have become addicted to narcotics."
+        },
+        {
+          "src": "S4",
+          "quote": "Patients can present with a multitude of symptoms including a psychiatric component that may even cause misdiagnosis of somatization disorder in some cases."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 in 10,000"
+    },
+    {
+      "text": "Who it affects",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LPHS is typically found in young women with characteristic symptoms, including severe recurrent flank pain and gross or microscopic hematuria."
+        }
+      ],
+      "value": "Mostly young women"
+    },
+    {
+      "text": "Spontaneous improvement",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Only 30% of LPHS patients will experience spontaneous resolution, whereas the majority will continue to face chronic, crippling pain."
+        }
+      ],
+      "value": "30%"
+    },
+    {
+      "text": "Cause",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The pathophysiology of LPHS is not well understood."
+        }
+      ],
+      "value": "Unknown"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause is not known, but possible triggers include tiny crystals forming in the kidney tubes, blood vessel spasms, or immune reactions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the most likely etiologies of LPHS are immunoglobulin A (IgA) nephritis, thin glomerular basement membrane disease, and intratubular microcrystal formation."
+        },
+        {
+          "src": "S4",
+          "quote": "Other research studies suggest that LPHS may be caused by coagulopathies, hypersensitivity reactions, or renal vasospasm."
+        }
+      ]
+    },
+    {
+      "text": "The pain is severe and can come and go or be constant. It is felt near the back of the ribs and may spread to the abdomen, groin, or thigh.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It typically presents with hematuria and severe intermittent or continuous pain located near the costovertebral angles that may radiate to the abdomen, inguinal, or thigh area."
+        }
+      ]
+    },
+    {
+      "text": "The lack of knowledge surrounding the cause and effective treatment has resulted in missed diagnoses in some patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The lack of knowledge surrounding pathogenesis and effective treatment has resulted in missed diagnoses as well as narcotic addiction in some patients."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms can start in childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Symptoms can appear in adolescence and adulthood, particularly in young women.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        },
+        {
+          "src": "S2",
+          "quote": "LPHS is typically found in young women with characteristic symptoms, including severe recurrent flank pain and gross or microscopic hematuria."
+        }
+      ],
+      "age": "Adolescence and Adulthood",
+      "title": "Adolescence and Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main symptoms are severe pain in the flank (the side of the back) and blood in the urine.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It typically presents with hematuria and severe intermittent or continuous pain located near the costovertebral angles that may radiate to the abdomen, inguinal, or thigh area."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Some people may also have symptoms like urinary frequency or pelvic pain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At this time, the 30-year-old female had gross hematuria, pelvic pain, abdominal swelling, dyspareunia, urinary frequency, depression, and anxiety."
+        }
+      ],
+      "part": "Bladder and Urinary Tract",
+      "name": "Bladder and Urinary Tract"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "LPHS is a diagnosis of exclusion relying on clinical features.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "LPHS remains a diagnosis of exclusion relying on clinical features."
+        }
+      ]
+    },
+    {
+      "text": "Common tests include a 24-hour urine collection to check for crystals, blood tests for clotting problems, and imaging scans like CT to look for kidney stones or other issues.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "If LPHS is suspected, 24-h urine collection for calcium, oxalate, citrate, uric acid, and creatinine should be collected, as roughly half of the patients with LPHS will have microcalcifications."
+        },
+        {
+          "src": "S4",
+          "quote": "CT should be done to assess for kidney stones and ureteroscopy can be done to rule out ureteral pathologies."
+        },
+        {
+          "src": "S4",
+          "quote": "Coagulation studies should be done to rule out possible coagulopathies that may be contributing to the symptoms."
+        }
+      ]
+    },
+    {
+      "text": "A kidney biopsy may be done, but it may show normal or minor changes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Kidney biopsy may reveal minor or normal pathology with retained kidney function with or without the presence of recurrent nephrolithiasis or urinary tract infections."
+        }
+      ]
+    },
+    {
+      "text": "A psychiatric evaluation may be recommended to rule out possible factitious disorder.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "If LPHS is suspected, the clinician should utilize a psychiatric evaluation for the possible factitious disorder."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Kidney stones are a differential diagnosis, and a CT scan should be done to assess for them.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Other differential diagnoses may include coagulopathies, factitious disorder, nephrolithiasis, renal cysts, tumors, and glomerular disease."
+        },
+        {
+          "src": "S4",
+          "quote": "CT should be done to assess for kidney stones and ureteroscopy can be done to rule out ureteral pathologies."
+        }
+      ],
+      "name": "Kidney stones"
+    },
+    {
+      "text": "Blood tests should be done. These check for clotting problems. Such issues might be causing the symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Coagulation studies should be done to rule out possible coagulopathies that may be contributing to the symptoms."
+        }
+      ],
+      "name": "Blood clotting problems"
+    },
+    {
+      "text": "Kidney diseases are a differential diagnosis, and a kidney biopsy may reveal minor or normal pathology in LPHS.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Other differential diagnoses may include coagulopathies, factitious disorder, nephrolithiasis, renal cysts, tumors, and glomerular disease."
+        },
+        {
+          "src": "S4",
+          "quote": "Kidney biopsy may reveal minor or normal pathology with retained kidney function with or without the presence of recurrent nephrolithiasis or urinary tract infections."
+        }
+      ],
+      "name": "Kidney diseases"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "This is a key part of treatment and may include regular painkillers. However, long-term use of strong painkillers like opioids carries a risk of dependence.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Many patients receive daily opioids in between pain exacerbations."
+        },
+        {
+          "src": "S4",
+          "quote": "Many patients suffering from LPHS have become addicted to narcotics."
+        }
+      ],
+      "name": "Pain management",
+      "use": "To manage severe flank pain",
+      "watch": "Risk of dependence with long-term opioid use",
+      "standing": "In use"
+    },
+    {
+      "text": "Some studies suggest these medicines may help reduce the frequency and severity of pain and bleeding episodes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Some medications such as angiotensin-converting enzyme (ACE) inhibitors and phosphodiesterase type 5 (PDE5) inhibitors may show promise in decreasing the frequency and severity of episodes of loin pain and hematuria."
+        }
+      ],
+      "name": "ACE inhibitors and PDE5 inhibitors",
+      "use": "To potentially reduce pain and bleeding episodes",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Moving a kidney to a new spot in the body is one way to treat LPHS if standard medicines do not work. This surgery can ease pain for a short time. However, in one study, the relief did not last for most patients.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Renal autotransplantation is a possible treatment option for LPHS refractory to conservative medical treatment."
+        },
+        {
+          "src": "S6",
+          "quote": "Renal autotransplantation certainly offers temporary relief from LPH syndrome, but in our experience this was not durable in the majority of our patients."
+        }
+      ],
+      "name": "Renal autotransplantation",
+      "use": "For severe cases where other treatments have failed",
+      "watch": "Pain may return",
+      "standing": "In use"
+    },
+    {
+      "text": "Doctors have suggested cutting the nerves inside the kidney to help with pain. This method is called intraluminal renal denervation. We need randomised controlled trials to understand how well it works.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "intraluminal renal denervation (RDN) has been proposed as a valuable treatment option for kidney-related pain syndromes."
+        },
+        {
+          "src": "S5",
+          "quote": "Randomized controlled trials are now required to better define its role in the management of these conditions."
+        }
+      ],
+      "name": "Renal denervation",
+      "use": "To reduce kidney-related pain",
+      "watch": "More research is needed to confirm its effectiveness",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "LPHS is not known to be inherited. It is not considered a genetic condition that is passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some people with LPHS also have mental health symptoms. These can sometimes be mistaken for somatization disorder.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients can present with a multitude of symptoms including a psychiatric component that may even cause misdiagnosis of somatization disorder in some cases."
+        }
+      ],
+      "title": "Mental Health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What other conditions have been ruled out before diagnosing LPHS?",
+        "What tests are still needed to confirm the diagnosis?",
+        "How will we monitor my kidney function over time?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the goals of my pain management plan?",
+        "What are the risks of long-term use of my current painkillers?",
+        "Are there any non-drug treatments that could help, such as physiotherapy or psychological support?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the signs that my condition is getting worse?",
+        "When would you consider a more invasive treatment like surgery?",
+        "How can I best prepare for a flare-up of symptoms?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The pathophysiology of LPHS is not well understood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The pathophysiology of LPHS is not well understood."
+        }
+      ]
+    },
+    {
+      "text": "More research is needed. Scientists must learn more about how this disease works. They also need to find new, specific treatments.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Further research is required to further elucidate the pathophysiology and develop new, specific, treatment options."
+        }
+      ]
+    }
+  ]
+}

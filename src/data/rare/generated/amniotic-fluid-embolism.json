@@ -1,0 +1,698 @@
+{
+  "orpha": "617304",
+  "slug": "amniotic-fluid-embolism",
+  "name": "Amniotic fluid embolism",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:617304",
+      "url": "https://www.orpha.net/en/disease/detail/617304",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Society 2016: Amniotic fluid embolism: diagnosis and management",
+      "url": "https://doi.org/10.1016/j.ajog.2016.03.012",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Knight 2012: Amniotic fluid embolism incidence, risk factors and outcomes: a review and recommendations",
+      "url": "https://doi.org/10.1186/1471-2393-12-7",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Fitzpatrick 2016: Incidence, risk factors, management and outcomes of amniotic-fluid embolism: a population-based cohort and nested case-control study",
+      "url": "https://doi.org/10.1111/1471-0528.13300",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Annecke 2010: Algorithm-based coagulation management of catastrophic amniotic fluid embolism",
+      "url": "https://doi.org/10.1097/mbc.0b013e328332cfe2",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Fitzpatrick 2019: Risk factors, management, and outcomes of amniotic fluid embolism: A multicountry, population-based cohort and nested case-control study",
+      "url": "https://doi.org/10.1371/journal.pmed.1002962",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Kaur 2016: Amniotic fluid embolism",
+      "url": "https://doi.org/10.4103/0970-9185.173356",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Tamura 2017: Amniotic fluid embolism: Pathophysiology from the perspective of pathology",
+      "url": "https://doi.org/10.1111/jog.13284",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Simard 2021: The role of echocardiography in amniotic fluid embolism: a case series and review of the literature",
+      "url": "https://doi.org/10.1007/s12630-021-02065-4",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Andonotopo 2025: Amniotic Fluid Embolism: a comprehensive review of diagnosis and management",
+      "url": "https://doi.org/10.1515/jpm-2025-0161",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Lao 2022: Acute respiratory distress and amniotic fluid embolism in pregnancy",
+      "url": "https://doi.org/10.1016/j.bpobgyn.2022.06.004",
+      "kind": "review"
+    },
+    "S26": {
+      "label": "Clark 1992: Successful pregnancy outcomes after amniotic fluid embolism",
+      "url": "https://doi.org/10.1016/s0002-9378(11)91442-2",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Amniotic fluid embolism is a sudden complication of pregnancy where fluid or fetal material enters the mother's bloodstream. It can cause the heart and lungs to fail and the blood to stop clotting properly. It is not inherited and usually happens during labour or shortly after birth.",
+    "evidence": [
+      {
+        "src": "S12",
+        "quote": "Amniotic fluid embolism (AFE) is recognized as a type of syndrome characterized by the abrupt onset of hypoxia, hypotension, seizures, or disseminated intravascular coagulopathy (DIC), occurring during labor, delivery, or immediately postpartum, caused by the inflow of amniotic components into the maternal circulation."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Not applicable."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Amniotic fluid embolism is a rare but severe complication of pregnancy. It is a diagnosis of exclusion, meaning doctors must rule out other causes of sudden collapse. The exact cause is not fully understood, but it is thought to involve an abnormal immune or inflammatory response when amniotic fluid or fetal material enters the maternal circulation, rather than a simple physical blockage.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The rarity of the condition and the fact that AFE is a diagnosis of exclusion, make it particularly challenging to study and therefore difficult to obtain reliable information about incidence, risk factors, management and outcomes."
+        },
+        {
+          "src": "S10",
+          "quote": "Recent evidence suggests that the occurrence of AFE is not a consequence of the “simple” mechanical respiratory obstruction, but a humoral effect causing anaphylactoid reactions or complement activation."
+        }
+      ]
+    },
+    {
+      "text": "The condition typically presents with sudden cardiovascular collapse, respiratory distress, and problems with blood clotting. In some cases, the first sign is severe bleeding because the blood-clotting system fails. The speed and severity of symptoms vary, and some women have warning signs like breathlessness or feeling unwell before the main event.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The condition is characterised by unexplained sudden cardiovascular collapse, respiratory distress, and disseminated intravascular coagulation (DIC)."
+        },
+        {
+          "src": "S10",
+          "quote": "Atypical: In contrast to typical embolism, cardiopulmonary collapse does not occur in atypical embolism but the first symptom is life threatening hemorrhage due to DIC."
+        },
+        {
+          "src": "S19",
+          "quote": "Prodromal symptoms include breathlessness, chest pain, feeling cold, nausea, vomiting, numbness/tingling, lightheadedness, restlessness, agitation, distress, panic, and change in mental state, which can appear as early as 4 h before frank AFE."
+        }
+      ]
+    },
+    {
+      "text": "Incidence estimates vary widely depending on how cases are identified. Validated case identification suggests a rate of about 1.9 to 2.5 per 100,000 maternities, while hospital database studies without extra checks give higher figures of 5.5 to 6.1 per 100,000. This difference is likely due to differences in methodology rather than a true difference in how common the condition is.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The lowest estimated incidence rates were obtained through validated case identification (range 1.9-2.5 cases per 100 000 maternities); rates obtained from retrospective analysis of population discharge databases were significantly higher (range 5.5-6.1 per 100 000 admissions with delivery diagnosis)."
+        },
+        {
+          "src": "S3",
+          "quote": "This suggests that the noted European-North American differences in incidence are also likely to be explained by the differences in methodology used, and may not represent a true difference in incidence between the countries."
+        }
+      ]
+    },
+    {
+      "text": "Risk factors that appear consistently across studies include older maternal age and induction of labour. Placenta praevia and placental abruption also increase the risk. The condition can happen during labour or after birth. It is unpredictable and cannot currently be prevented.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Older maternal age and induction of labour were consistently associated with AFE."
+        },
+        {
+          "src": "S3",
+          "quote": "The available information on placental abnormalities suggests that placenta praevia and placental abruption substantially increase (3-10 times) the risk of AFE."
+        },
+        {
+          "src": "S10",
+          "quote": "Amniotic fluid embolism is considered an unpredictable and unpreventable event with an unknown cause."
+        },
+        {
+          "src": "S12",
+          "quote": "Amniotic fluid embolism (AFE) is recognized as a type of syndrome characterized by the abrupt onset of hypoxia, hypotension, seizures, or disseminated intravascular coagulopathy (DIC), occurring during labor, delivery, or immediately postpartum, caused by the inflow of amniotic components into the maternal circulation."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on keeping the mother alive while the body recovers. This includes high-quality cardiopulmonary resuscitation if the heart stops, breathing support, and treating the blood-clotting problems. A team of specialists, including anaesthetists and critical care doctors, is needed. There is no specific medicine that cures the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "we recommend the provision of immediate high-quality cardiopulmonary resuscitation with standard basic cardiac life support and advanced cardiac life support protocols in patients who develop cardiac arrest associated with amniotic fluid embolism"
+        },
+        {
+          "src": "S2",
+          "quote": "we recommend that a multidisciplinary team including anesthesia, respiratory therapy, critical care, and maternal-fetal medicine should be involved in the ongoing care of women with AFE"
+        },
+        {
+          "src": "S2",
+          "quote": "because coagulopathy may follow cardiovascular collapse with amniotic fluid embolism, we recommend the early assessment of clotting status and early aggressive management of clinical bleeding with standard massive transfusion protocols"
+        },
+        {
+          "src": "S12",
+          "quote": "A major concern is that there are no effective evidence-based therapies for AFE, because its pathophysiology is still not well understood."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The lowest estimated incidence rates were obtained through validated case identification (range 1.9-2.5 cases per 100 000 maternities)"
+        }
+      ],
+      "value": "1.9 to 2.5 per 100,000 births"
+    },
+    {
+      "text": "How often it is fatal",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Twenty-three women died (case fatality 19%)"
+        }
+      ],
+      "value": "About 19%"
+    },
+    {
+      "text": "Main risk factors",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Older maternal age and induction of labour were consistently associated with AFE."
+        }
+      ],
+      "value": "Older age and labour induction"
+    },
+    {
+      "text": "Long-term brain injury in survivors",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "seven (7%) of the surviving women had permanent neurological injury"
+        }
+      ],
+      "value": "7% of survivors"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Sudden collapse, fainting, or the heart stopping during labour or shortly after birth is a medical emergency. It needs immediate resuscitation by a trained team.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "we recommend consideration of amniotic fluid embolism in the differential diagnosis of sudden cardiorespiratory collapse in the laboring or recently delivered woman"
+        },
+        {
+          "src": "S2",
+          "quote": "we recommend the provision of immediate high-quality cardiopulmonary resuscitation with standard basic cardiac life support and advanced cardiac life support protocols in patients who develop cardiac arrest associated with amniotic fluid embolism"
+        }
+      ],
+      "sign": "Sudden collapse or heart stopping during labour or after birth"
+    },
+    {
+      "text": "Sudden severe bleeding that does not stop, especially if it happens with low blood pressure or breathing problems, is a sign of a serious clotting problem and needs urgent treatment with blood products.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "because coagulopathy may follow cardiovascular collapse with amniotic fluid embolism, we recommend the early assessment of clotting status and early aggressive management of clinical bleeding with standard massive transfusion protocols"
+        }
+      ],
+      "sign": "Sudden severe bleeding that will not stop"
+    }
+  ],
+  "how": [
+    {
+      "text": "Amniotic fluid or small pieces of fetal material enter the mother's bloodstream. This can happen through breaks in the barrier between the mother and baby.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "One or more breaches in the physical barriers between the maternal and foetal compartments at the endocervical veins, uterine trauma sites, and the placental attachment site allow entry of amniotic fluid and its contents into the maternal circulation in the presence of a pressure gradient."
+        }
+      ]
+    },
+    {
+      "text": "The tightening of blood vessels in the lungs causes high pressure there, which can lead to a lack of oxygen in the blood. A separate part of the reaction includes left ventricular failure and a drop in blood pressure.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Vasospasm may be caused by amniotic microemboli that trigger the release of arachidonic acid metabolites and leads to pulmonary hypertension, intrapulmonary shunting, bronchoconstriction, and severe hypoxia."
+        },
+        {
+          "src": "S10",
+          "quote": "The second manifestation includes negative inotropism and left ventricular failure resulting in increasing pulmonary edema and hypotension quickly leading to shock."
+        }
+      ]
+    },
+    {
+      "text": "The chemicals in the amniotic fluid also activate the blood-clotting system in a harmful way. This leads to a condition called disseminated intravascular coagulation, where the blood cannot clot properly and severe bleeding occurs.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The direct procoagulant property of amniotic fluid may explain the prevalence of disseminated intravascular clotting (DIC) in AFE."
+        },
+        {
+          "src": "S10",
+          "quote": "Coagulopathy or severe hemorrhage: Coagulation disorders are a prominent feature of the amniotic fluid syndrome. DIC is present in more than 83% of patients with AFE."
+        }
+      ]
+    },
+    {
+      "text": "This can cause the heart and lungs to suddenly fail. It can also cause blood to clot all over the body, which is called disseminated intravascular coagulation. This can make several organs stop working.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "This triggers acute cardiopulmonary collapse, disseminated intravascular coagulation (DIC), and multi-organ failure."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Amniotic fluid embolism starts in adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adult",
+      "title": "Adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "The blood vessels in the lungs tighten, causing high pressure. This can lead to trouble breathing.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Vasospasm may be caused by amniotic microemboli that trigger the release of arachidonic acid metabolites and leads to pulmonary hypertension, intrapulmonary shunting, bronchoconstriction, and severe hypoxia."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "The right side of the heart may become weak, and this is seen with high pressure in the lungs.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In all patients, point-of-care echocardiography at the time of shock revealed signs of right ventricular failure including a D-shaped septum, acute pulmonary hypertension, and right ventricular systolic dysfunction."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The brain can be damaged if it does not get enough oxygen. This can cause seizures, confusion, or a coma. Some women who survive have long-term brain injury.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The third manifestation is a neurological response to the respiratory and hemodynamic injury, which may include seizures, confusion, or coma."
+        },
+        {
+          "src": "S5",
+          "quote": "seven (7%) of the surviving women had permanent neurological injury"
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Other organs can fail. This is called multiple organ failure and is a serious complication.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "This triggers acute cardiopulmonary collapse, disseminated intravascular coagulation (DIC), and multi-organ failure."
+        }
+      ],
+      "part": "Other organs",
+      "name": "Other organs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "There is no single blood test or scan that can confirm amniotic fluid embolism. Doctors make the diagnosis based on the symptoms and by ruling out other possible causes of sudden collapse. This is called a diagnosis of exclusion.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "we do not recommend the use of any specific diagnostic laboratory test to either confirm or refute the diagnosis of amniotic fluid embolism; at the present time, amniotic fluid embolism remains a clinical diagnosis"
+        },
+        {
+          "src": "S3",
+          "quote": "The rarity of the condition and the fact that AFE is a diagnosis of exclusion, make it particularly challenging to study"
+        }
+      ]
+    },
+    {
+      "text": "Doctors look for a combination of sudden low blood pressure or the heart stopping, trouble breathing, and problems with blood clotting. These must happen during labour or shortly after birth, and there must be no other clear explanation for them.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Four criteria must be present to make the diagnosis of AFE: Acute hypotension or cardiac arrest. Acute hypoxia. Coagulopathy or severe hemorrhage in the absence of other explanations. All of these occurring during labor, cesarean delivery, dilation and evacuation, or within 30 min postpartum with no other explanation of findings."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests can show that the clotting system is failing, and a heart scan can show that the right side of the heart is struggling.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Serial complete blood counts and coagulation studies should be sent to follow trends and detect early coagulopathy."
+        },
+        {
+          "src": "S14",
+          "quote": "In all patients, point-of-care echocardiography at the time of shock revealed signs of right ventricular failure including a D-shaped septum, acute pulmonary hypertension, and right ventricular systolic dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed or mistaken for other problems, such as a blood clot in the lung or a heart attack. In some cases, it is only confirmed after a person dies, when fetal squamous cells are found in the lungs.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The differential diagnosis of AFE includes obstetric, nonobstetric, and anesthetic etiologies. Anaphylaxis. Aortic dissection. Cholesterol embolism. Myocardial infarction. Pulmonary embolism. Septic shock. Air embolism. Eclamptic convulsions and coma."
+        },
+        {
+          "src": "S10",
+          "quote": "The diagnosis of AFE has traditionally been made at autopsy when fetal squamous cells are found in the maternal pulmonary circulation."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "A blood clot in the lung (pulmonary embolism) is a condition that can be mistaken for this one.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The differential diagnosis of AFE includes obstetric, nonobstetric, and anesthetic etiologies. Anaphylaxis. Aortic dissection. Cholesterol embolism. Myocardial infarction. Pulmonary embolism. Septic shock. Air embolism. Eclamptic convulsions and coma."
+        }
+      ],
+      "name": "Pulmonary embolism"
+    },
+    {
+      "text": "A heart attack is a condition that can be mistaken for this one. An electrocardiogram (a tracing of the heart's electrical activity) may show findings consistent with right ventricle strain.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The differential diagnosis of AFE includes obstetric, nonobstetric, and anesthetic etiologies. Anaphylaxis. Aortic dissection. Cholesterol embolism. Myocardial infarction. Pulmonary embolism. Septic shock. Air embolism. Eclamptic convulsions and coma."
+        },
+        {
+          "src": "S10",
+          "quote": "A 12-lead electrocardiogram may show tachycardia, ST-segment and T-wave changes, and findings consistent with right ventricle strain."
+        }
+      ],
+      "name": "Myocardial infarction (heart attack)"
+    },
+    {
+      "text": "Eclampsia is a condition that can be mistaken for this one.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The differential diagnosis of AFE includes obstetric, nonobstetric, and anesthetic etiologies. Anaphylaxis. Aortic dissection. Cholesterol embolism. Myocardial infarction. Pulmonary embolism. Septic shock. Air embolism. Eclamptic convulsions and coma."
+        }
+      ],
+      "name": "Eclampsia"
+    },
+    {
+      "text": "Hemorrhagic shock in an obstetric patient is a condition that can be mistaken for this one.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The differential diagnosis of AFE includes obstetric, nonobstetric, and anesthetic etiologies. Anaphylaxis. Aortic dissection. Cholesterol embolism. Myocardial infarction. Pulmonary embolism. Septic shock. Air embolism. Eclamptic convulsions and coma. Convulsion from the toxic reaction to local anesthetic drugs. Aspiration of gastric contents. Hemorrhagic shock in an obstetric patient."
+        }
+      ],
+      "name": "Hemorrhagic shock"
+    },
+    {
+      "text": "A severe allergic reaction (anaphylaxis) is a condition that can be mistaken for this one. The process is similar to anaphylaxis than to embolism.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The differential diagnosis of AFE includes obstetric, nonobstetric, and anesthetic etiologies. Anaphylaxis. Aortic dissection. Cholesterol embolism. Myocardial infarction. Pulmonary embolism. Septic shock. Air embolism. Eclamptic convulsions and coma."
+        },
+        {
+          "src": "S10",
+          "quote": "The process is similar to anaphylaxis than to embolism, so also termed as anaphylactoid syndrome of pregnancy"
+        }
+      ],
+      "name": "Anaphylaxis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Cardiopulmonary resuscitation (CPR) is the immediate treatment if the heart stops.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "we recommend the provision of immediate high-quality cardiopulmonary resuscitation with standard basic cardiac life support and advanced cardiac life support protocols in patients who develop cardiac arrest associated with amniotic fluid embolism"
+        }
+      ],
+      "name": "Cardiopulmonary resuscitation (CPR)",
+      "use": "To restart the heart and keep blood flowing if it stops",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Breathing support is given to keep the blood oxygen level high.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "we recommend the provision of adequate oxygenation and ventilation and, when indicated by hemodynamic status, the use of vasopressors and inotropic agents in the initial management of amniotic fluid embolism."
+        }
+      ],
+      "name": "Oxygen and ventilation",
+      "use": "To keep the blood oxygen level high",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines called vasopressors and inotropes are used to support blood pressure and heart function.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "we recommend the provision of adequate oxygenation and ventilation and, when indicated by hemodynamic status, the use of vasopressors and inotropic agents in the initial management of amniotic fluid embolism."
+        }
+      ],
+      "name": "Vasopressors and inotropes",
+      "use": "To support blood pressure and heart function",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Blood products are given to manage clinical bleeding. This is done using a standard protocol for massive bleeding.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "we recommend the early assessment of clotting status and early aggressive management of clinical bleeding with standard massive transfusion protocols"
+        }
+      ],
+      "name": "Blood transfusion",
+      "use": "To replace lost blood and help the blood clot",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Tranexamic acid is a medicine that helps the blood clot by stopping the body from breaking down clots too quickly. It is used to treat the severe bleeding that can happen.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Stop of extensive hyperfibrinolysis with tranexamic acid, stabilization of initial clot formation with high-dose fibrinogen and platelet transfusions, and use of prothrombin complex concentrate together with a 1: 1 transfusion regimen of red packed cells and fresh frozen plasma was successful to control diffuse bleeding and restore clot firmness after hysterectomy."
+        }
+      ],
+      "name": "Tranexamic acid",
+      "use": "To help the blood clot and stop severe bleeding",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Fibrinogen is given to help stabilize clot formation.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Stop of extensive hyperfibrinolysis with tranexamic acid, stabilization of initial clot formation with high-dose fibrinogen and platelet transfusions, and use of prothrombin complex concentrate together with a 1: 1 transfusion regimen of red packed cells and fresh frozen plasma was successful to control diffuse bleeding and restore clot firmness after hysterectomy."
+        }
+      ],
+      "name": "Fibrinogen concentrate",
+      "use": "To help stabilize clot formation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Hysterectomy is the removal of the womb. It may be needed if severe bleeding from the womb cannot be stopped by other means.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Hysterectomy may be required in patients with persistent uterine hemorrhage to control blood loss."
+        }
+      ],
+      "name": "Hysterectomy",
+      "use": "To stop severe bleeding from the womb",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The chance of it happening again in a future pregnancy is not known. There are reports of women having a normal pregnancy after surviving the condition.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Risk of recurrence is unknown. Successful subsequent pregnancies have been reported."
+        },
+        {
+          "src": "S26",
+          "quote": "Two patients who survived cardiorespiratory arrest occurring in association with amniotic fluid embolism syndrome were seen during the subsequent pregnancy. Both had uneventful pregnancies and delivered at term without complications."
+        }
+      ],
+      "q": "Could it happen again in a future pregnancy?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some women who survive have long-term brain injury.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "seven (7%) of the surviving women had permanent neurological injury"
+        }
+      ],
+      "title": "Long-term health"
+    },
+    {
+      "text": "The experience of a life-threatening event can be very distressing. Women and their families may need psychological support to cope with the trauma, especially if the baby did not survive or if the mother has a long-term disability.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Psychological support is recommended especially if there is perinatal mortality or poor outcome, or hysterectomy, and/or other end-organ damage requiring treatment (e.g., haemodialysis) to avoid postpartum depression."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "The chance of the condition happening again in a future pregnancy is not known. Successful subsequent pregnancies have been reported.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Risk of recurrence is unknown. Successful subsequent pregnancies have been reported."
+        }
+      ],
+      "title": "Future pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How common is the condition?",
+      "a": {
+        "text": "Some studies using hospital databases suggest the condition is more common, with rates of 5.5 to 6.1 per 100,000 births.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "rates obtained from retrospective analysis of population discharge databases were significantly higher (range 5.5-6.1 per 100 000 admissions with delivery diagnosis)"
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies that carefully check each case suggest it is less common, with rates of 1.9 to 2.5 per 100,000 births. The difference in rates is likely due to differences in how the studies were done.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "The lowest estimated incidence rates were obtained through validated case identification (range 1.9-2.5 cases per 100 000 maternities)"
+          },
+          {
+            "src": "S3",
+            "quote": "This suggests that the noted European-North American differences in incidence are also likely to be explained by the differences in methodology used, and may not represent a true difference in incidence between the countries."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "During the event",
+      "qs": [
+        "What are you doing to support my heart and lungs right now?",
+        "Is the baby still in the womb, and what are you doing to help them?",
+        "Who is in the team looking after me, and what are their roles?"
+      ]
+    },
+    {
+      "when": "After the event",
+      "qs": [
+        "What happened, and why do you think it happened?",
+        "What tests have you done, and what do they show?",
+        "What are the risks to my health in the coming days and weeks?"
+      ]
+    },
+    {
+      "when": "Looking ahead",
+      "qs": [
+        "What support is available for me and my family, including psychological support?",
+        "What should I watch out for at home, and when should I come back to hospital?",
+        "If I want to have another baby, what are the risks, and how should I plan for it?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not fully understood.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The pathophysiology of AFE is not completely understood."
+        },
+        {
+          "src": "S12",
+          "quote": "A major concern is that there are no effective evidence-based therapies for AFE, because its pathophysiology is still not well understood."
+        }
+      ]
+    },
+    {
+      "text": "There is no reliable test to diagnose the condition while a person is alive. Doctors have to rely on the symptoms and rule out other causes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "we do not recommend the use of any specific diagnostic laboratory test to either confirm or refute the diagnosis of amniotic fluid embolism; at the present time, amniotic fluid embolism remains a clinical diagnosis"
+        }
+      ]
+    },
+    {
+      "text": "It is not known whether the condition can happen again in a future pregnancy.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Risk of recurrence is unknown."
+        }
+      ]
+    },
+    {
+      "text": "It is not known which treatments work best. Because the condition is so rare, it is very difficult to do proper research to find out.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "A major concern is that there are no effective evidence-based therapies for AFE, because its pathophysiology is still not well understood."
+        },
+        {
+          "src": "S3",
+          "quote": "The rarity of the condition and the fact that AFE is a diagnosis of exclusion, make it particularly challenging to study and therefore difficult to obtain reliable information about incidence, risk factors, management and outcomes."
+        }
+      ]
+    }
+  ]
+}

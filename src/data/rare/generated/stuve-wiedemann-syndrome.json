@@ -1,0 +1,519 @@
+{
+  "orpha": "3206",
+  "slug": "stuve-wiedemann-syndrome",
+  "name": "Stüve-Wiedemann syndrome",
+  "synonyms": [
+    "Neonatal Schwartz-Jampel syndrome",
+    "SJS2",
+    "STWS",
+    "SWS",
+    "Schwartz-Jampel syndrome type 2",
+    "Stüve-Wiedemann dysplasia",
+    "Stüve-Wiedemann syndrome type 1"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3206",
+      "url": "https://www.orpha.net/en/disease/detail/3206",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Hassan 2010: The orthopaedic manifestations and management of children with Stuve-Wiedemann syndrome",
+      "url": "https://doi.org/10.1302/0301-620x.92b6.23486",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Philippe 1993: [Management of a short femur discovered via ultrasound in utero. Prenatal diagnosis of Stuve-Wiedemann syndrome]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8345151/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Wright 2017: Developments in the Orthopaedic Management of Children With Stüve-Wiedemann Syndrome: Use of the Fassier-Duval Telescopic Rod to Maintain Correction of Deformity",
+      "url": "https://doi.org/10.1097/bpo.0000000000000711",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Cores 2023: Implications of neuropathy and management of the corneal surface in a patient with Stuve-Wiedemann syndrome",
+      "url": "https://doi.org/10.22336/rjo.2023.66",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Romeo 2016: Stüve-Wiedemann Syndrome: Update on Clinical and Genetic Aspects",
+      "url": "https://doi.org/10.1159/000444729",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Warnier 2022: Clinical overview and outcome of the Stuve-Wiedemann syndrome: a systematic review",
+      "url": "https://doi.org/10.1186/s13023-022-02323-8",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Siccha 2021: Delineation of the clinical and radiological features of Stuve-Wiedemann syndrome childhood survivors, four new cases and review of the literature",
+      "url": "https://doi.org/10.1002/ajmg.a.62010",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Stüve-Wiedemann syndrome is a rare inherited bone and nerve condition. It causes bent long bones, trouble with body temperature, and breathing or feeding problems in early life. Some children survive into childhood.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Stüve-Wiedemann syndrome is a rare autosomal recessive disorder characterized by bowed long bones, joint restrictions, dysautonomia, and respiratory and feeding difficulties, leading to death in the neonatal period and infancy in several occasions."
+      },
+      {
+        "src": "S8",
+        "quote": "Despite initially considered as a lethal disorder during the newborn period, in recent years, several SWS childhood survivors have been reported."
+      },
+      {
+        "src": "S5",
+        "quote": "It leads to respiratory and feeding difficulties and hyperthermia episodes, usually causing death in the first two years of life; although a series of long-term survivors have been reported."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Stüve-Wiedemann syndrome is a rare autosomal recessive condition caused by mutations in the LIFR gene. It affects the bones and the autonomic nervous system. The condition can be detected before birth or in the first weeks of life.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Stüve-Wiedemann syndrome is a rare autosomal recessive disorder characterized by bowed long bones, joint restrictions, dysautonomia, and respiratory and feeding difficulties, leading to death in the neonatal period and infancy in several occasions."
+        },
+        {
+          "src": "S5",
+          "quote": "It is characterized by skeletal anomalies such as bowed long bones or joint restrictions; and dysautonomia disturbances with ocular and neuropathic features due to disorders in the ciliary neurotrophic factor (CNTF) receptor pathway."
+        },
+        {
+          "src": "S5",
+          "quote": "the mutation of both copies of the Leukemia Inhibitory Factor Receptor (LIFR) gene, located on chromosome 5p13, has been described as the causal agent."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "In the first two years of life, the main risks are breathing problems, feeding difficulties, and episodes of high body temperature.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The main causes of death at an early age are respiratory failure or difficulties with feeding and swallowing in the neonatal period, and, after this period, episodes of hyperthermia due to failures in the regulation of body temperature as a symptom of dysautonomia."
+        }
+      ]
+    },
+    {
+      "text": "Children who survive past two years often develop progressive bone problems. In the same review, 81% had restricted joint movement, 77% had spinal deformities, and 61% had fractures after age two. Orthopaedic care is needed, including surgery to straighten bent bones.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "After 2 years, orthopaedic symptoms significantly increase including joint mobility restriction (81%), spinal deformations (77%) and fractures (61%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Treatment of the triplanar deformities of the femora involved the use of the Ilizarov technique with the Taylor Spatial Frame. Walking was preserved and improved in three children along with considerable enhancement of the appearance."
+        }
+      ]
+    },
+    {
+      "text": "Eye problems are a significant concern in surviving children. Reduced tear production, lack of corneal sensation, and poor blinking can lead to corneal ulcers and scarring. Because children may not feel pain, close ophthalmological follow-up is essential to prevent vision loss.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In the ophthalmological field, the scarce tear production, corneal anesthesia, and the absence of the blink reflex due to dysautonomia cause various corneal alterations that in the most severe cases can lead to the presence of neurotrophic ulcers or important corneal opacities."
+        },
+        {
+          "src": "S5",
+          "quote": "Close ophthalmological follow-up in patients with SWS is needed, given that most of the time they do not present symptoms due to the characteristic neuropathy of their lesions."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for Stüve-Wiedemann syndrome. Treatment focuses on managing symptoms and preventing complications. This includes orthopaedic surgery for bone deformities and eye care for corneal problems. A multidisciplinary team is recommended to address the changing needs of the child.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "As there is no specific treatment for this disease, medical action aims to mitigate the symptoms of the disease and to avoid complications."
+        },
+        {
+          "src": "S7",
+          "quote": "A specialized multidisciplinary approach is needed to address these early mortality risks and then adapt to the specific, mainly orthopaedic, needs of patients after 2 years of age."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Main cause",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "mutations in the leukemia inhibitory factor receptor gene (LIFR)"
+        }
+      ],
+      "value": "LIFR gene mutation"
+    },
+    {
+      "text": "Early risk",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Mortality rate is higher during the first 2 years (42% 2 years) mainly due to respiratory failure"
+        }
+      ],
+      "value": "42% in first 2 years"
+    },
+    {
+      "text": "Bone problems after age 2",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "After 2 years, orthopaedic symptoms significantly increase including joint mobility restriction (81%), spinal deformations (77%) and fractures (61%)."
+        }
+      ],
+      "value": "81% joint restriction"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the LIFR gene causes the characteristic problems of Stüve-Wiedemann syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "LIFR binds multiple cytokines in the human body, thus its absence causes the characteristic problems of SWS."
+        }
+      ]
+    },
+    {
+      "text": "Bones grow in a bent shape, and joints become stiff.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "characterized by bowed long bones, joint restrictions"
+        }
+      ]
+    },
+    {
+      "text": "The autonomic nervous system does not work properly.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "dysautonomia disturbances with ocular and neuropathic features"
+        }
+      ]
+    },
+    {
+      "text": "Babies may have trouble feeding and breathing.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "respiratory and feeding difficulties, leading to death in the neonatal period and infancy in several occasions"
+        }
+      ]
+    },
+    {
+      "text": "If a child survives early childhood, bone problems often get worse.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "After 2 years, orthopaedic symptoms significantly increase including joint mobility restriction (81%), spinal deformations (77%) and fractures (61%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "A baby showed signs on ultrasound, such as a short thigh bone.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The authors report a case of familial Stuve-Wiedemann syndrome where the diagnosis was made in utero."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Newborn period: Babies may have trouble breathing and feeding.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The main causes of death at an early age are respiratory failure or difficulties with feeding and swallowing in the neonatal period"
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn"
+    },
+    {
+      "text": "First two years: The highest risk of death is in this period, mainly from breathing problems.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Mortality rate is higher during the first 2 years (42% 2 years) mainly due to respiratory failure"
+        }
+      ],
+      "age": "0-2 years",
+      "title": "Infancy"
+    },
+    {
+      "text": "After age two: Bone problems become more prominent, including joint mobility restriction, spinal deformations, and fractures.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "After 2 years, orthopaedic symptoms significantly increase including joint mobility restriction (81%), spinal deformations (77%) and fractures (61%)."
+        }
+      ],
+      "age": "After 2 years",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Long bones are often bent, and joints may be stiff.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "characterized by bowed long bones, joint restrictions"
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Bones"
+    },
+    {
+      "text": "The eyes may not produce enough tears, and the cornea (clear front part of the eye) may not feel pain. This can lead to corneal alterations.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the scarce tear production, corneal anesthesia, and the absence of the blink reflex due to dysautonomia cause various corneal alterations"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The autonomic nervous system does not work properly, which can cause eye and nerve problems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "dysautonomia disturbances with ocular and neuropathic features"
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nerves"
+    },
+    {
+      "text": "Breathing can be difficult.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "respiratory and feeding difficulties"
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Eye checks are needed regularly because children may not feel pain in their eyes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Close ophthalmological follow-up in patients with SWS is needed, given that most of the time they do not present symptoms due to the characteristic neuropathy of their lesions."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmological examination",
+      "who": "Ophthalmologist",
+      "start": "From early childhood",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition can sometimes be found before birth using ultrasound, for example by seeing a short thigh bone.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The analysis of the morphology, the ultrasound appearance and the radiographic appearance (X-ray of the uterine contents) may make it possible sometimes to diagnose the syndrome."
+        }
+      ]
+    },
+    {
+      "text": "Early diagnosis is possible based on typical features and clinical course, which is crucial to plan appropriate management and prevent potential complications.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Based on the typical features and clinical course, early diagnosis is possible and crucial to plan appropriate management and prevent potential complications."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test can confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Genetic confirmation is advisable in order to improve genetic counseling to the patients and their families."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Telescopic rods can be used to keep bones straight as the child grows.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In this series we have seen good correction of deformity and maintenance of alignment, with improvement in the walking ability of children treated with this technique."
+        }
+      ],
+      "name": "Fassier-Duval telescopic rods",
+      "use": "To maintain bone alignment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Growing rods can be used to manage spinal curvature (scoliosis) in children.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early insertion of a growing rod to control the progressive juvenile scoliosis was beneficial."
+        }
+      ],
+      "name": "Growing rods",
+      "use": "To control spinal curvature",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Eye drops and ointments are used to keep the eyes moist and help heal the cornea.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The first therapeutic step should include preservative-free artificial tears and night ointment, and mild corticosteroids may be associated for a short period to break the inflammatory cycle and reduce corneal scarring."
+        }
+      ],
+      "name": "Artificial tears and ointments",
+      "use": "To treat corneal problems",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Corneal transplant is not recommended because the problem is likely to come back and surgery can cause more damage.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In these patients, surgical procedures aimed at restoring corneal transparency like any type of corneal transplant should be avoided given the recurrent nature of the pathology and due to the high risk of epithelial defect, ulcers, corneal melting, and perforation after surgery."
+        }
+      ],
+      "name": "Corneal transplant",
+      "use": "Not recommended",
+      "watch": "High risk of complications",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Genetic counselling is recommended for families.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Genetic confirmation is advisable in order to improve genetic counseling to the patients and their families."
+        }
+      ],
+      "q": "What are the chances for another child?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children who survive into childhood often need help with walking and daily activities because of bent bones.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There was marked functional impairment with dysplasia of the long bones and scoliosis."
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "Eye care is an important part of medical follow-up.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Close ophthalmological follow-up in patients with SWS is needed"
+        }
+      ],
+      "title": "Eyes"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis?",
+        "What does the genetic result mean for our family?",
+        "How often should we have check-ups?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the goals of the surgery?",
+        "What are the risks of the treatment?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "What signs should we watch for at home?",
+        "How can we help with eye care?",
+        "Who can support us with the child's needs at school?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact way the LIFR gene causes autonomic nerve dysfunction is not fully understood, and more research is needed.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "autonomic nerve dysfunction is thought to be caused by non-adherence of LIFR to CNTF, although more studies are necessary."
+        }
+      ]
+    },
+    {
+      "text": "There are no clear clinical guidelines yet, and more research is needed to improve pre-natal counselling.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Further research is required to provide clinical guidelines and improve pre-natal counselling."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "orpha": "101330",
+  "slug": "porphyria-cutanea-tarda",
+  "name": "Porphyria cutanea tarda",
+  "synonyms": [
+    "PCT"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:101330",
+      "url": "https://www.orpha.net/en/disease/detail/101330",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Sarkany 2001: The management of porphyria cutanea tarda",
+      "url": "https://doi.org/10.1046/j.1365-2230.2001.00825.x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Grossman 1986: Porphyria cutanea tarda. Diagnosis, management, and differentiation from other hepatic porphyrias",
+      "url": "https://doi.org/10.1016/s0733-8635(18)30834-9",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Singal 2019: Porphyria cutanea tarda: Recent update",
+      "url": "https://doi.org/10.1016/j.ymgme.2019.01.004",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Handler 2017: Porphyria cutanea tarda: an intriguing genetic disease and marker",
+      "url": "https://doi.org/10.1111/ijd.13580",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "To-Figueras 2019: Association between hepatitis C virus and porphyria cutanea tarda",
+      "url": "https://doi.org/10.1016/j.ymgme.2019.05.003",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Salameh 2018: Relapse of porphyria cutanea tarda after treatment with phlebotomy or 4-aminoquinoline antimalarials: a meta-analysis",
+      "url": "https://doi.org/10.1111/bjd.16741",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Leaf 2024: Porphyria cutanea tarda: a unique iron-related disorder",
+      "url": "https://doi.org/10.1182/hematology.2024000664",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Christiansen 2018: Diagnosing diabetes mellitus in patients with porphyria cutanea tarda",
+      "url": "https://doi.org/10.1111/ijd.13938",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Takata 2022: Multiple focal fatty changes in the liver in patients with porphyria cutanea tarda: A case series and review of the literature",
+      "url": "https://doi.org/10.1002/jcu.23108",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Russo 2017: Radiation and chemotherapy with no excessive toxicity in a patient with human papillomavirus-related tonsillar cancer and porphyria cutanea tarda: Case report and literature review",
+      "url": "https://doi.org/10.1002/hed.24771",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Singal 2012: Low-dose hydroxychloroquine is as effective as phlebotomy in treatment of patients with porphyria cutanea tarda",
+      "url": "https://doi.org/10.1016/j.cgh.2012.08.038",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Valls 1994: Low-dose oral chloroquine in patients with porphyria cutanea tarda and low-moderate iron overload",
+      "url": "https://doi.org/10.1016/0923-1811(94)90092-2",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Baravelli 2019: Porphyria cutanea tarda increases risk of hepatocellular carcinoma and premature death: a nationwide cohort study",
+      "url": "https://doi.org/10.1186/s13023-019-1051-3",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Muñoz-Santos 2011: The association between porphyria cutanea tarda and diabetes mellitus: analysis of a long-term follow-up cohort",
+      "url": "https://doi.org/10.1111/j.1365-2133.2011.10401.x",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Pinelli 2002: High-dose vitamin E lowers urine porphyrin levels in patients affected by porphyria cutanea tarda",
+      "url": "https://doi.org/10.1006/phrs.2002.0956",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Andersen 2020: Health-related quality of life in porphyria cutanea tarda: a cross-sectional registry based study",
+      "url": "https://doi.org/10.1186/s12955-020-01328-w",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Porphyria cutanea tarda is a condition where uroporphyrinogen decarboxylase is inhibited, causing fragile, blistering skin on sun-exposed areas. It is effectively treatable.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Porphyria cutanea tarda (PCT), the commonest of all porphyrias, is usually characterized by blisters and fragility of skin in light-exposed areas."
+      },
+      {
+        "src": "S7",
+        "quote": "PCT clinically manifests with increased skin fragility and blistering skin lesions on sun exposed areas."
+      },
+      {
+        "src": "S11",
+        "quote": "Porphyria cutanea tarda (PCT) arises due to the inhibition of uroporphyrinogen decarboxylase (UROD) in the presence of hepatic iron and oxidative stress."
+      },
+      {
+        "src": "S7",
+        "quote": "PCT is effectively and readily treatable with the use of either repeated phlebotomy or use of 100 mg hydroxychloroquine orally twice a week, and both the treatments are equally effective and safe."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Porphyria cutanea tarda (PCT) is the most common of the porphyrias, a group of disorders affecting heme biosynthesis. It is characterized by a deficiency of the liver enzyme uroporphyrinogen decarboxylase (UROD), which is usually acquired in the presence of iron overload and various susceptibility factors.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Porphyria cutanea tarda (PCT) is the most common human porphyria, due to hepatic deficiency of uroporphyrinogen decarboxylase (UROD), which is acquired in the presence of iron overload and various susceptibility factors"
+        },
+        {
+          "src": "S11",
+          "quote": "The porphyrias are a group of disorders of heme biosynthesis, each characterized by an enzymatic defect in the heme biosynthetic pathway."
+        }
+      ]
+    },
+    {
+      "text": "The condition is strongly linked to several risk factors, including hepatitis C virus (HCV) infection, alcohol use, smoking, estrogen use, and hereditary hemochromatosis. In some regions, HCV is so strongly associated with PCT that it has driven an increase in cases.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "such as alcohol abuse, smoking, hepatitis C virus (HCV) infection, HIV infection, iron overload with HFE gene mutations, use of estrogens, and UROD mutation."
+        },
+        {
+          "src": "S9",
+          "quote": "In Southern Europe, PCT is strongly linked to hepatitis C virus (HCV) infection to the point that a high prevalence of viral infection in some geographic areas generated an increase of PCT cases as a complication."
+        }
+      ]
+    },
+    {
+      "text": "Clinically, PCT presents with skin fragility, blistering, and pigmentary changes on sun-exposed areas. It does not cause acute attacks of porphyria. The diagnosis can be clinically indistinguishable from other disorders like variegate porphyria and requires rigorous biochemical analysis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It can be clinically indistinguishable from other disorders including variegate porphyria and the diagnosis can only be made by rigorous biochemical analysis. PCT does not cause acute attacks of porphyria."
+        },
+        {
+          "src": "S3",
+          "quote": "Porphyria cutanea tarda is a photocutaneous syndrome characterized clinically by cutaneous fragility, bullae, hypertrichosis, pigmentary changes, and sclerodermoid plaques"
+        }
+      ]
+    },
+    {
+      "text": "Liver disease is a significant concern in PCT. There is an increased risk of developing hepatocellular carcinoma (HCC). Long-term monitoring for HCC is recommended, particularly in those with severe hepatic pathology.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Liver disease, including hepatocellular carcinoma, is common in patients with PCT, and should be investigated for at presentation by means of a liver biopsy where possible. Patients with severe hepatic pathology or longstanding untreated PCT need to be monitored for the development of hepatocellular carcinoma in the long term."
+        },
+        {
+          "src": "S19",
+          "quote": "Persons with PCT were more likely to be diagnosed with HCC [adjusted HR (aHR) = 19.7, CI = 8.8-44.0) and gallbladder and biliary tract cancer (aHR = 6.8, CI = 2.2-21.0) than the reference population."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is effective and typically involves either repeated phlebotomy to reduce iron levels or low-dose hydroxychloroquine to reduce hepatic porphyrin content. Both treatments are considered equally effective and safe, though relapse rates may be somewhat higher after antimalarial treatment.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "PCT is effectively and readily treatable with the use of either repeated phlebotomy or use of 100 mg hydroxychloroquine orally twice a week, and both the treatments are equally effective and safe."
+        },
+        {
+          "src": "S10",
+          "quote": "Relapses were somewhat more frequent after remission with 4-aminoquinoline regimens than after remission following phlebotomy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common porphyria",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Porphyria cutanea tarda (PCT), the commonest of all porphyrias"
+        }
+      ],
+      "value": "Most common"
+    },
+    {
+      "text": "Typical age of presentation",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The common age of presentation is 5th to 6th decade"
+        }
+      ],
+      "value": "5th to 6th decade"
+    },
+    {
+      "text": "Clinical features",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "usually characterized by blisters and fragility of skin in light-exposed areas"
+        }
+      ],
+      "value": "Skin blistering and fragility"
+    },
+    {
+      "text": "Risk of liver cancer",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Persons with PCT were more likely to be diagnosed with HCC [adjusted HR (aHR) = 19.7, CI = 8.8-44.0)"
+        }
+      ],
+      "value": "Increased risk"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The liver enzyme uroporphyrinogen decarboxylase (UROD) is inhibited in the presence of hepatic iron and oxidative stress.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Porphyria cutanea tarda (PCT) arises due to the inhibition of uroporphyrinogen decarboxylase (UROD) in the presence of hepatic iron and oxidative stress."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized biochemically by the overproduction and storage of excessive amounts of porphyrins in the liver.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "characterized biochemically by hepatic overproduction and storage of excessive amounts of porphyrins."
+        }
+      ]
+    },
+    {
+      "text": "PCT can cause dark urine and high levels of porphyrins in the blood and urine.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "PCT manifests as skin fragility, blistering cutaneous lesions on sun-exposed areas, dark urine, and elevated plasma and urine porphyrins."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by fragility and blistering of the skin in areas exposed to light.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "usually characterized by blisters and fragility of skin in light-exposed areas."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Adult onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adult",
+      "title": "Typical presentation"
+    },
+    {
+      "text": "Common age of presentation is the 5th to 6th decade of life.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The common age of presentation is 5th to 6th decade"
+        }
+      ],
+      "age": "5th to 6th decade",
+      "title": "Typical presentation"
+    }
+  ],
+  "body": [
+    {
+      "text": "Fragility, blistering, pigmentary changes, and hypertrichosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "characterized clinically by cutaneous fragility, bullae, hypertrichosis, pigmentary changes, and sclerodermoid plaques"
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Advanced fibrosis, cirrhosis, and hepatocellular carcinoma can occasionally develop.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "advanced fibrosis and cirrhosis with hepatocellular carcinoma (HCC) can occasionally develop."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Elevated porphyrin levels in plasma and urine.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "elevated plasma and urine porphyrins."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Screening for hepatocellular carcinoma using ultrasound examination is recommended, especially in patients with cirrhosis and advanced fibrosis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Screening for HCC using ultrasound examination is recommended in PCT patients, especially with cirrhosis and advanced fibrosis."
+        }
+      ],
+      "organ": "Liver",
+      "test": "Ultrasound",
+      "who": "PCT patients, especially with cirrhosis and advanced fibrosis",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis requires rigorous biochemical analysis, as it can be clinically indistinguishable from other disorders like variegate porphyria.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It can be clinically indistinguishable from other disorders including variegate porphyria and the diagnosis can only be made by rigorous biochemical analysis."
+        }
+      ]
+    },
+    {
+      "text": "If a scan shows several bright spots in the liver, a urine test for porphyrins can help rule out PCT.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "clinicians should consider checking urine porphyrin levels to rule out PCT when such nodules are observed on US."
+        },
+        {
+          "src": "S13",
+          "quote": "Porphyria cutanea tarda (PCT) is commonly diagnosed in cases where multiple hyperechoic nodules are observed in the liver."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "PCT can look exactly the same as variegate porphyria.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It can be clinically indistinguishable from other disorders including variegate porphyria"
+        }
+      ],
+      "name": "Variegate porphyria"
+    },
+    {
+      "text": "This condition does not result from enzymatic absence but can present with photosensitivity and cutaneous bullae.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The diagnosis of pseudoporphyria, which does not result from enzymatic absence, must be considered in patients with photosensitivity and cutaneous bullae."
+        }
+      ],
+      "name": "Pseudoporphyria"
+    },
+    {
+      "text": "PCT must be told apart from hereditary coproporphyria.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "must be differentiated from variegate porphyria, hereditary coproporphyria, bullous dermatosis of hemodialysis, and drug-related pseudoporphyria."
+        }
+      ],
+      "name": "Hereditary coproporphyria"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A low dose of hydroxychloroquine is a treatment for PCT. It is as effective and safe as phlebotomy, although noninferiority was not established.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "PCT is effectively and readily treatable with the use of either repeated phlebotomy or use of 100 mg hydroxychloroquine orally twice a week, and both the treatments are equally effective and safe."
+        },
+        {
+          "src": "S16",
+          "quote": "Hydroxychloroquine, 100 mg twice weekly, is as effective and safe as phlebotomy in patients with PCT, although noninferiority was not established."
+        },
+        {
+          "src": "S10",
+          "quote": "Relapses were somewhat more frequent after remission with 4-aminoquinoline regimens than after remission following phlebotomy."
+        }
+      ],
+      "name": "Hydroxychloroquine",
+      "use": "To treat PCT",
+      "watch": "Relapse rates may be somewhat higher than with phlebotomy",
+      "standing": "In use"
+    },
+    {
+      "text": "Blood removal is used to lower the amount of iron in the body. It is an effective treatment for PCT.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Treatment includes therapeutic phlebotomy to decrease total body iron levels"
+        },
+        {
+          "src": "S7",
+          "quote": "PCT is effectively and readily treatable with the use of either repeated phlebotomy or use of 100 mg hydroxychloroquine orally twice a week"
+        }
+      ],
+      "name": "Phlebotomy",
+      "use": "To decrease total body iron levels",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Low-dose oral chloroquine is a safe treatment that leads to remission in many patients with low to moderate iron overload.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "low-dose oral chloroquine is a safe therapy that promotes a high proportion of remission and sustained control of porphyria cutanea tarda associated with low-moderate iron overload."
+        }
+      ],
+      "name": "Chloroquine",
+      "use": "To promote remission in patients with low-moderate iron overload",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Direct-acting antivirals (DAA) for hepatitis C virus (HCV) infection can lead to PCT resolving and urinary porphyrins disappearing quickly.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Administration of direct-acting antivirals (DAA) to HCV-infected patients with active PCT showed that eradication of the virus was followed by resolution of PCT and rapid disappearance of urinary porphyrins."
+        }
+      ],
+      "name": "Direct-acting antivirals (DAA)",
+      "use": "To treat HCV infection, which can lead to resolution of PCT",
+      "watch": "No specific watch mentioned",
+      "standing": "In use"
+    },
+    {
+      "text": "High-dose vitamin E significantly lowered urine porphyrin excretion in a small study of 5 patients.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "this paper shows that vitamin E high doses significantly lowers the urine porphyrin excretion in studied patients affected by PCT."
+        },
+        {
+          "src": "S27",
+          "quote": "it seemed of interest to administer high doses to five patients with PCT in order to evaluate the effects on urine porphyrin excretion."
+        }
+      ],
+      "name": "Vitamin E",
+      "use": "To lower urine porphyrin excretion",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "PCT can be passed down in an autosomal dominant pattern, but it is also multigenic/multifactorial. Patients with familial PCT due to a UROD mutation still need other susceptibility factors for the disease to appear.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Multigenic/multifactorial."
+        },
+        {
+          "src": "S7",
+          "quote": "Patients with familial or type II PCT due to autosomal dominant UROD mutation also require other susceptibility factors, as the disease phenotype requires hepatic UROD deficiency to below 20% of normal."
+        }
+      ],
+      "q": "Is my condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "PCT can significantly affect health-related quality of life. Lower quality of life is linked to more symptoms and not having started treatment.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "Our results show that reduced HRQoL is associated with more symptoms and not having started treatment."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "The HbA1c test may show a falsely low result if the patient has had blood removed (phlebotomy) or has liver cirrhosis.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "HbA1c can be false low if the patient is treated with phlebotomy or has liver cirrhosis or chronic hepatitis."
+        }
+      ],
+      "title": "Diabetes management"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Which treatment is better for preventing relapse?",
+      "a": {
+        "text": "Phlebotomy is associated with lower relapse rates.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "Relapses were somewhat more frequent after remission with 4-aminoquinoline regimens than after remission following phlebotomy."
+          }
+        ]
+      },
+      "b": {
+        "text": "Hydroxychloroquine is as effective and safe as phlebotomy, although noninferiority was not established.",
+        "evidence": [
+          {
+            "src": "S16",
+            "quote": "Hydroxychloroquine, 100 mg twice weekly, is as effective and safe as phlebotomy in patients with PCT, although noninferiority was not established."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What are the specific risk factors that may have contributed to my PCT?",
+        "What tests are needed to check for liver disease or cancer?",
+        "How will my treatment affect my iron levels?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the signs of a relapse I should watch for?",
+        "How often will I need to have my porphyrin levels checked?",
+        "Are there any lifestyle changes I should make to support my treatment?"
+      ]
+    },
+    {
+      "when": "Long-term follow-up",
+      "qs": [
+        "How will my liver health be monitored over time?",
+        "What should I do if I develop new skin symptoms?",
+        "Are there any specific precautions I should take regarding sun exposure?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The pathogenetic link between PCT and diabetes mellitus is still unknown.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "An association between porphyria cutanea tarda (PCT) and diabetes mellitus (DM) is widely reported, but the pathogenetic link remains unknown."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear why only a small number of HCV-infected patients develop PCT.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "However, the enigma is why only a minority of HCV-infected patients develop PCT."
+        }
+      ]
+    },
+    {
+      "text": "It is unclear if radiotherapy is safe in patients with porphyria.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "It is unclear if radiotherapy (RT) is safe in patients with porphyria."
+        }
+      ]
+    }
+  ]
+}

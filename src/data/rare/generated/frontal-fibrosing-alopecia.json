@@ -1,0 +1,851 @@
+{
+  "orpha": "254492",
+  "slug": "frontal-fibrosing-alopecia",
+  "name": "Frontal fibrosing alopecia",
+  "synonyms": [
+    "FFA"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S3": {
+      "label": "Imhof 2020: Optimal Management of Frontal Fibrosing Alopecia: A Practical Guide",
+      "url": "https://doi.org/10.2147/ccid.s235980",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Starace 2024: Enhanced Insights into Frontal Fibrosing Alopecia: Advancements in Pathogenesis Understanding and Management Strategies",
+      "url": "https://doi.org/10.1007/s13555-024-01186-0",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Starace 2025: Delphi Consensus on the Distinct Clinical and Histopathological Features of Lichen Planopilaris and Frontal Fibrosing Alopecia: Insights From the Hair Diseases EADV Task Force",
+      "url": "https://doi.org/10.1111/ijd.17780",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Iorizzo 2019: Frontal Fibrosing Alopecia: An Update on Pathogenesis, Diagnosis, and Treatment",
+      "url": "https://doi.org/10.1007/s40257-019-00424-y",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Fechine 2022: Lichen planopilaris and frontal fibrosing alopecia: review and update of diagnostic and therapeutic features",
+      "url": "https://doi.org/10.1016/j.abd.2021.08.008",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Tavakolpour 2019: Frontal fibrosing alopecia: An update on the hypothesis of pathogenesis and treatment",
+      "url": "https://doi.org/10.1016/j.ijwd.2018.11.003",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Ho 2019: Medical therapy for frontal fibrosing alopecia: A review and clinical approach",
+      "url": "https://doi.org/10.1016/j.jaad.2019.03.079",
+      "kind": "review"
+    },
+    "S27": {
+      "label": "NCT07190534: The Effectiveness of Hydroxychloroquine Versus Methotrexate in the Treatment of Frontal Fibrosing Alopecia in Routine Clinical Care: a Patient Preference Trial (FFA Trial)",
+      "url": "https://clinicaltrials.gov/study/NCT07190534",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Frontal fibrosing alopecia is a type of scarring hair loss caused by the body's own immune cells. It is often seen as a form of lichen planopilaris, another scarring hair loss, because the two look similar under a microscope. The hairline at the front, sides, or front and sides of the scalp moves back. The pattern is clear, and eyebrow hair loss is usually present, along with other symptoms.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Frontal fibrosing alopecia (FFA) is a primary lymphocytic cicatricial alopecia that is often considered a clinical variant of lichen planopilaris (LPP) due to their shared histopathologic features."
+      },
+      {
+        "src": "S3",
+        "quote": "FFA is characterized by the recession of the frontal, temporal, or frontotemporal hairline; the clinical pattern is distinct and usually includes eyebrow hair loss, as well as other associated symptoms."
+      },
+      {
+        "src": "S4",
+        "quote": "While predominantly affecting postmenopausal women, FFA also occurs in women of reproductive age and men, with variations observed across different ethnic groups."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Frontal fibrosing alopecia is a scarring hair loss caused by immune cells. It is often seen as a type of lichen planopilaris because the two look similar under a microscope. The hairline at the front, sides, or front sides of the scalp moves back. Eyebrow hair loss is usually present. Other signs can include itching, small bumps on the face, eyelash loss, body hair loss, and pain in the scalp.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Frontal fibrosing alopecia (FFA) is a primary lymphocytic cicatricial alopecia that is often considered a clinical variant of lichen planopilaris (LPP) due to their shared histopathologic features."
+        },
+        {
+          "src": "S3",
+          "quote": "FFA is characterized by the recession of the frontal, temporal, or frontotemporal hairline; the clinical pattern is distinct and usually includes eyebrow hair loss, as well as other associated symptoms."
+        },
+        {
+          "src": "S3",
+          "quote": "Pruritus, facial papules, eyelash loss, body hair involvement, and trichodynia may also occur in addition to the frontotemporal recession and eyebrow loss classically seen."
+        }
+      ]
+    },
+    {
+      "text": "The cause of frontal fibrosing alopecia is not fully understood. Immune, environmental, hormone, and genetic factors may all play a part. Large genetic studies have found four areas in the genome linked to the condition. Recent studies suggest it may be linked to thyroid disease, lichen planus, and rosacea. Hormone changes and environmental exposures may also be involved.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The etiology and pathogenesis of FFA are not completely understood and remain areas of active investigation."
+        },
+        {
+          "src": "S3",
+          "quote": "Autoimmune, environmental, hormonal, and genetic factors have all been implicated in FFA."
+        },
+        {
+          "src": "S3",
+          "quote": "In genome-wide association studies, Tziotzios et al observed a genome-wide significant association with FFA at four genomic loci."
+        },
+        {
+          "src": "S3",
+          "quote": "Recent studies suggest that FFA appears to be associated with specific comorbidities (thyroid disease, lichen planus, and rosacea), hormone changes (hysterectomy, hormone replacement therapy, pregnancy, and drugs such as raloxifene), and possibly environmental exposures (facial creams, sun exposure or sunscreen ingredients, and dietary factors)."
+        }
+      ]
+    },
+    {
+      "text": "Early diagnosis and quick treatment are important. Frontal fibrosing alopecia can progress and cause permanent hair loss. People may not seek help, or the condition may not be recognised, until it has advanced. There is no agreed standard treatment. Many different treatments have been reported to help.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Early diagnosis and prompt treatment are critical as FFA is a progressive disorder that can result in permanent hair loss."
+        },
+        {
+          "src": "S3",
+          "quote": "FFA is challenging as patients may not present or be recognized until the disease has progressed."
+        },
+        {
+          "src": "S3",
+          "quote": "Additionally, there is currently no consensus or standard treatment regimen for FFA."
+        },
+        {
+          "src": "S3",
+          "quote": "While many different therapies have been reported as beneficial, there are a limited number of published guidelines for the treatment of FFA."
+        }
+      ]
+    },
+    {
+      "text": "Treatments reported in the literature include 5-alpha-reductase inhibitors, steroid creams and injections, immune-modulating creams and tablets, hydroxychloroquine, isotretinoin, antibiotics, and pioglitazone. Results vary, and there is limited evidence on how well treatments work. Combining treatments, especially those taken by mouth or injection, does seem to help slow the condition and keep it stable.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Case reports and cohort studies have reported improvement and remission through the use of various therapies including 5-alpha-reductase inhibitors, , topical and intralesional corticosteroids, , , topical and oral immunomodulators, , hydroxychloroquine, , , isotretinoin, antibiotics, , , and pioglitazone."
+        },
+        {
+          "src": "S3",
+          "quote": "Although treatment outcomes are variable and there remains a lack of data on treatment efficacy, combination therapy, particularly including systemic treatments, does appear helpful in slowing disease progression and maintaining disease stabilization."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis and stabilising the condition usually take months to years. Relapse is quite common. Even with strong treatment, frontal fibrosing alopecia may progress. People may also experience low mood linked to their hair loss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis and disease stabilization generally take months to years, and recurrence is quite common."
+        },
+        {
+          "src": "S3",
+          "quote": "However, even with aggressive therapy, FFA may progress."
+        },
+        {
+          "src": "S3",
+          "quote": "Furthermore, patients may experience depressive symptoms related to their hair loss."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common in postmenopausal women",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "While predominantly affecting postmenopausal women, FFA also occurs in women of reproductive age and men, with variations observed across different ethnic groups."
+        }
+      ],
+      "value": "Postmenopausal women"
+    },
+    {
+      "text": "Usually includes eyebrow hair loss",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FFA is characterized by the recession of the frontal, temporal, or frontotemporal hairline; the clinical pattern is distinct and usually includes eyebrow hair loss, as well as other associated symptoms."
+        }
+      ],
+      "value": "Eyebrow hair loss"
+    },
+    {
+      "text": "Progressive disorder that can result in permanent hair loss",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Early diagnosis and prompt treatment are critical as FFA is a progressive disorder that can result in permanent hair loss."
+        }
+      ],
+      "value": "Permanent hair loss"
+    },
+    {
+      "text": "No consensus or standard treatment regimen",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Additionally, there is currently no consensus or standard treatment regimen for FFA."
+        }
+      ],
+      "value": "No standard treatment"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Immune, environmental, hormone, and genetic factors are thought to be involved in the development of frontal fibrosing alopecia.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Autoimmune, environmental, hormonal, and genetic factors have all been implicated in FFA."
+        }
+      ]
+    },
+    {
+      "text": "One possible way FFA works is that T-cells, a type of immune cell, damage the cells that make hair grow.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "tCI may help treat FFA, as one of the postulated pathophysiologic mechanisms of FFA is T-cell-mediated destruction of follicular stem cells."
+        }
+      ]
+    },
+    {
+      "text": "FFA is marked by the hairline moving back on the forehead, sides, or both. This pattern is clear and usually includes losing eyebrow hair, along with other signs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FFA is characterized by the recession of the frontal, temporal, or frontotemporal hairline; the clinical pattern is distinct and usually includes eyebrow hair loss, as well as other associated symptoms."
+        }
+      ]
+    },
+    {
+      "text": "Itching, small bumps on the face, loss of eyelashes, body hair loss, and painful hair roots may also happen. These can occur alongside the usual hairline recession and eyebrow loss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pruritus, facial papules, eyelash loss, body hair involvement, and trichodynia may also occur in addition to the frontotemporal recession and eyebrow loss classically seen."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Usually seen in postmenopausal women.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "While predominantly affecting postmenopausal women, FFA also occurs in women of reproductive age and men, with variations observed across different ethnic groups."
+        }
+      ],
+      "age": "Postmenopausal",
+      "title": "Postmenopausal women"
+    },
+    {
+      "text": "Also recognized in premenopausal women and men.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "While predominantly affecting postmenopausal women, FFA also occurs in women of reproductive age and men, with variations observed across different ethnic groups."
+        }
+      ],
+      "age": "Premenopausal",
+      "title": "Premenopausal women and men"
+    }
+  ],
+  "body": [
+    {
+      "text": "Recession of the frontal, temporal, or frontotemporal hairline.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FFA is characterized by the recession of the frontal, temporal, or frontotemporal hairline; the clinical pattern is distinct and usually includes eyebrow hair loss, as well as other associated symptoms."
+        }
+      ],
+      "part": "Scalp",
+      "name": "Hairline recession"
+    },
+    {
+      "text": "Usually includes eyebrow hair loss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FFA is characterized by the recession of the frontal, temporal, or frontotemporal hairline; the clinical pattern is distinct and usually includes eyebrow hair loss, as well as other associated symptoms."
+        }
+      ],
+      "part": "Eyebrows",
+      "name": "Eyebrow hair loss"
+    },
+    {
+      "text": "Facial papules may occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pruritus, facial papules, eyelash loss, body hair involvement, and trichodynia may also occur in addition to the frontotemporal recession and eyebrow loss classically seen."
+        }
+      ],
+      "part": "Face",
+      "name": "Facial papules"
+    },
+    {
+      "text": "Eyelash loss may occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pruritus, facial papules, eyelash loss, body hair involvement, and trichodynia may also occur in addition to the frontotemporal recession and eyebrow loss classically seen."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyelash loss"
+    },
+    {
+      "text": "Body hair involvement may occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pruritus, facial papules, eyelash loss, body hair involvement, and trichodynia may also occur in addition to the frontotemporal recession and eyebrow loss classically seen."
+        }
+      ],
+      "part": "Body",
+      "name": "Body hair involvement"
+    }
+  ],
+  "checks": [
+    {
+      "text": "People taking hydroxychloroquine or chloroquine should have an eye examination before starting. They should then have annual eye checks after five years of use. Anyone who notices vision loss should stop the medicine and see an eye specialist.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Based on this, the American Academy of Ophthalmology recommends that all patients on hydroxychloroquine or chloroquine receive a baseline ophthalmologic examination as well as annual screenings after 5 years of use, with any patient who experiences vision loss advised to stop the medication and be evaluated by an ophthalmologist."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmologic examination",
+      "who": "Patients on hydroxychloroquine or chloroquine",
+      "start": "Baseline",
+      "repeat": "Annual after 5 years of use"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis requires two major criteria, or one major and two minor criteria. Major criteria are scarring hair loss on the front, side, or front side of the scalp, without small keratin bumps on the body, and scarring hair loss in both eyebrows. Minor criteria include redness, thickened skin, or single hairs around hair follicles in the affected area. A biopsy may show scarring hair loss matching frontal fibrosing alopecia or lichen planopilaris. Other minor criteria are hair loss, redness, or thickened skin in other typical areas, non-inflammatory facial bumps, and itching or pain in affected areas.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FFA Diagnostic Criteria: Requires 2 Major Criteria, or 1 Major and 2 Minor Criteria Major criteria: 1. Cicatricial alopecia of the frontal, temporal, or frontotemporal scalp on examination, in the absence of follicular keratotic papules on the body 2. Diffuse bilateral eyebrow cicatricial alopecia Minor criteria: 1. Perifollicular erythema, perifollicular hyperkeratosis, or solitary hairs on physical or trichoscopic examination in a field of frontal/frontotemporal cicatricial alopecia 2. Histopathologic features of cicatricial alopecia in the pattern of FFA or LPP on biopsy – Peri-infundibular and peri-isthmal lymphocytic inflammation, interface changes at the infundibular-isthmal epithelium, peri-infundibular and peri-isthmal fibrosis, increased hair in the catagen and telogen phases, and polytrichia. 3. Involvement (hair loss, perifollicular erythema, or perifollicular hyperkeratosis) of additional FFA sites: occipital area, facial hair, sideburns, or body hair 4. Noninflammatory facial papules 5. Preceding or concurrent symptoms, such as pruritus or pain, at areas of involvement"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Frontal fibrosing alopecia is often seen as a type of lichen planopilaris because the two look similar under a microscope. However, they look different in everyday life, which suggests they may have different causes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Frontal fibrosing alopecia (FFA) is a primary lymphocytic cicatricial alopecia that is often considered a clinical variant of lichen planopilaris (LPP) due to their shared histopathologic features."
+        },
+        {
+          "src": "S7",
+          "quote": "Despite histopathological similarities, they differ clinically, suggesting potentially different pathogenetic factors."
+        }
+      ],
+      "name": "Lichen planopilaris"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Steroid creams are often part of first-line treatment for frontal fibrosing alopecia because they have few side effects. Using them alone is generally not recommended, as studies have not found them successful on their own. Combined with other treatments, results have been mixed. Long-term use can cause thinning skin and visible small blood vessels.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Topical corticosteroids (tCS) are often part of first-line therapy for FFA given their minimal adverse side effect (ASE) profile."
+        },
+        {
+          "src": "S3",
+          "quote": "Of note, treatment with tCS as monotherapy is generally not recommended as studies have not found corticosteroids to be successful when used alone."
+        },
+        {
+          "src": "S3",
+          "quote": "tCS when used in combination with other therapies has yielded mixed results."
+        },
+        {
+          "src": "S3",
+          "quote": "However, it is important to consider the long-term ASE of extended tCS use, such as skin atrophy and telangiectasia."
+        }
+      ],
+      "name": "Topical corticosteroids",
+      "use": "First-line therapy",
+      "watch": "Skin atrophy and telangiectasia",
+      "standing": "In use"
+    },
+    {
+      "text": "Topical calcineurin inhibitors include pimecrolimus and tacrolimus. They reduce immune activity and inflammation. They may help treat frontal fibrosing alopecia because one possible cause is immune cells destroying hair follicle stem cells. Reported side effects include redness and flaking.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "tCI include pimecrolimus and tacrolimus, which exert immunomodulatory and anti-inflammatory effects through blockage of calcineurin phosphate and subsequent downstream decreases in cytokine production and T cell activation."
+        },
+        {
+          "src": "S3",
+          "quote": "tCI may help treat FFA, as one of the postulated pathophysiologic mechanisms of FFA is T-cell-mediated destruction of follicular stem cells."
+        },
+        {
+          "src": "S3",
+          "quote": "Reported side effects from tCI use include erythema and scaling."
+        }
+      ],
+      "name": "Topical calcineurin inhibitors",
+      "use": "Immunomodulatory and anti-inflammatory effects",
+      "watch": "Erythema and scaling",
+      "standing": "In use"
+    },
+    {
+      "text": "Topical minoxidil has a long history of working for pattern hair loss. It is thought to increase hair growth and number. Using it alone is not recommended for frontal fibrosing alopecia, as it is unlikely to help. However, it should be considered as an add-on treatment to increase hair volume.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Topical minoxidil has a longstanding history of efficacy for pattern hair loss and is thought to increase hair growth and count by both inhibiting excess fibroblasts and increasing vascular endothelial growth factors."
+        },
+        {
+          "src": "S3",
+          "quote": "Using topical minoxidil as monotherapy is not recommended for patients with FFA, as it is unlikely to be beneficial."
+        },
+        {
+          "src": "S3",
+          "quote": "However, as an adjuvant, topical minoxidil should be considered to increase hair volume."
+        }
+      ],
+      "name": "Topical minoxidil",
+      "use": "Adjuvant to increase hair volume",
+      "watch": "Unlikely to be beneficial as monotherapy",
+      "standing": "In use"
+    },
+    {
+      "text": "Steroid injections are often considered a main part of treatment for frontal fibrosing alopecia. They suppress inflammation, which reduces immune cell damage to hair follicle stem cells. Current evidence supports them as part of first-line treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Intralesional corticosteroids (ILCs) are often considered part of the mainstay of treatment for FFA, as they suppress the inflammatory process, which in turn decreases T-cell-mediated destruction of follicular stem cells."
+        },
+        {
+          "src": "S3",
+          "quote": "Current evidence supports ILCs as part of first-line treatment for FFA."
+        }
+      ],
+      "name": "Intralesional corticosteroids",
+      "use": "First-line treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Hydroxychloroquine is an antimalarial drug. It is thought to help frontal fibrosing alopecia by reducing immune cell activity. It is considered a first-line tablet treatment because it reduces inflammation and has relatively few side effects. It generally takes up to a year for full effect. A rare side effect of long-term use is retinopathy, a condition affecting the retina.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hydroxychloroquine is an antimalarial drug that is thought to benefit patients with FFA through its anti-lymphocytic effect, as it decreases the upregulation of T-cells."
+        },
+        {
+          "src": "S3",
+          "quote": "Hydroxychloroquine is considered a first-line systemic agent due to its anti-inflammatory properties and relatively low ASE profile."
+        },
+        {
+          "src": "S3",
+          "quote": "When treating patients with hydroxychloroquine, note that it generally takes up to a year for peak effectiveness to be achieved."
+        },
+        {
+          "src": "S3",
+          "quote": "Additionally, while it is a rare ASE, retinopathy has been associated with the chronic use of hydroxychloroquine or chloroquine."
+        }
+      ],
+      "name": "Hydroxychloroquine",
+      "use": "First-line systemic agent",
+      "watch": "Retinopathy",
+      "standing": "In use"
+    },
+    {
+      "text": "Tetracycline antibiotics, such as minocycline and doxycycline, have been used to treat FFA because they can reduce inflammation. Current research suggests that how people respond to these tablets is not always predictable. Some patients may get better, but side effects can limit their use.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The tetracycline antibiotics, including minocycline and doxycycline, have been utilized as a treatment option for FFA owing to their known anti-inflammatory properties."
+        },
+        {
+          "src": "S3",
+          "quote": "Overall from the current literature, responses to oral tetracyclines have been somewhat unpredictable."
+        },
+        {
+          "src": "S3",
+          "quote": "While some patients do appear to experience benefit, ASE of tetracycline-class antibiotics may limit their use."
+        }
+      ],
+      "name": "Oral tetracyclines",
+      "use": "Anti-inflammatory properties",
+      "watch": "Unpredictable responses and adverse side effects",
+      "standing": "In use"
+    },
+    {
+      "text": "Finasteride and dutasteride are 5-alpha-reductase inhibitors. They act as antiandrogens by stopping the enzyme 5-alpha-reductase from turning testosterone into dihydrotestosterone. These drugs are often used for androgenetic alopecia, and they have also been shown to work in some patients with FFA. For people who may become pregnant, these drugs are category X in pregnancy and have been linked to feminization of male fetuses. Other possible side effects include psychiatric and sexual problems, and a potential increase in breast cancer risk.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The 5-α-reductase-inhibitors (5α-RI) finasteride and dutasteride act as antiandrogens, preventing the enzyme 5-α-reductase from converting testosterone into dihydrotestosterone."
+        },
+        {
+          "src": "S3",
+          "quote": "While often used to treat androgenetic alopecia, they have also shown to be effective in patients with FFA."
+        },
+        {
+          "src": "S3",
+          "quote": "In patients who may become pregnant, 5α-RI are category X during pregnancy and have been associated with feminization of male fetuses, such that the recommendation was made to initiate birth control prior to starting treatment in order to help mitigate this potential risk."
+        },
+        {
+          "src": "S3",
+          "quote": "Additionally, other reported possible ASE of 5α-RI include psychiatric and sexual ASE, as well as a potential increase in breast cancer risk."
+        }
+      ],
+      "name": "5-alpha-reductase inhibitors",
+      "use": "Antiandrogens",
+      "watch": "Category X during pregnancy, psychiatric and sexual adverse side effects, potential increase in breast cancer risk",
+      "standing": "In use"
+    },
+    {
+      "text": "PPAR-gamma agonists, such as pioglitazone, have been suggested as a possible treatment for scarring hair loss, including FFA. Although these drugs may be effective for FFA, there are few studies that specifically look at this. Most studies have focused on lichen planopilaris rather than FFA. It is important to consider possible side effects, as PPAR-gamma agonists have been linked to heart failure, low blood sugar, swelling, upper respiratory tract infections, decreased bone mineral density, and fractures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "PPAR-γ agonists, such as pioglitazone, have been proposed as a possible treatment for scarring alopecias including FFA."
+        },
+        {
+          "src": "S3",
+          "quote": "Although PPAR-γ agonists such as pioglitazone may potentially be efficacious for treating FFA, there are currently few studies specifically investigating this, as most studies have reported on patients with LPP rather than FFA."
+        },
+        {
+          "src": "S3",
+          "quote": "It is important to consider potential ASE, however, as PPAR-γ agonists have been associated with heart failure, hypoglycemia, edema, upper respiratory tract infection, decreased bone mineral density and fractures."
+        }
+      ],
+      "name": "Peroxisome proliferator-activated receptor gamma agonists",
+      "use": "Possible treatment for scarring alopecias",
+      "watch": "Heart failure, hypoglycemia, edema, upper respiratory tract infection, decreased bone mineral density and fractures",
+      "standing": "In use"
+    },
+    {
+      "text": "Only a few cases have reported on methotrexate use in patients with FFA, and the results have been mixed. It is advised that strong immunosuppressant drugs like methotrexate are reserved for patients with refractory disease. Methotrexate is linked to many side effects, including liver toxicity, kidney toxicity, gastrointestinal disorders, pneumonitis, blood disorders, dermatitis, and infections. It is also category X in pregnancy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There are only a few cases reporting on methotrexate use for patients with FFA and results have been mixed."
+        },
+        {
+          "src": "S3",
+          "quote": "It is advised that potent immunosuppressant agents such as methotrexate are reserved for patients with refractory disease."
+        },
+        {
+          "src": "S3",
+          "quote": "MTX is associated with a variety of ASE including hepatotoxicity, nephrotoxicity, gastrointestinal disorders, pneumonitis, hematologic disorders, dermatitis and infections, as well as being category X during pregnancy."
+        }
+      ],
+      "name": "Methotrexate",
+      "use": "Refractory disease",
+      "watch": "Hepatotoxicity, nephrotoxicity, gastrointestinal disorders, pneumonitis, hematologic disorders, dermatitis and infections, category X during pregnancy",
+      "standing": "In use"
+    },
+    {
+      "text": "There are few studies on the use of mycophenolate mofetil, a systemic immunosuppressive medication, for FFA. More studies with larger groups of people are needed before any conclusions about its effectiveness can be drawn.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There are few studies reporting on the use of MMF, a systemic immunosuppressive medication, for the treatment of FFA."
+        },
+        {
+          "src": "S3",
+          "quote": "Additional studies with larger sample sizes are warranted before any conclusions regarding efficacy can be drawn."
+        }
+      ],
+      "name": "Mycophenolate mofetil",
+      "use": "Systemic immunosuppressive medication",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "There is little research on using oral prednisone for FFA, similar to other drugs that suppress the immune system. Ho and Shapiro suggested a treatment plan for patients with FFA that is getting worse quickly. They proposed giving 40 mg of oral prednisone daily for one week. After that, the dose should be lowered by 5 mg each week for eight weeks. This is followed by ongoing maintenance treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As with the other systemic immunosuppressant agents discussed, there are few studies evaluating treatment with oral prednisone for FFA."
+        },
+        {
+          "src": "S3",
+          "quote": "In their FFA treatment algorithm, Ho and Shapiro suggested that patients with rapidly progressive FFA can be treated with oral prednisone 40 mg per day for 1 week, with a taper by 5 mg per week for 8 weeks, followed by the initiation of maintenance therapy."
+        }
+      ],
+      "name": "Oral prednisone",
+      "use": "Rapidly progressive FFA",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Systemic retinoids, like oral isotretinoin, are forms of vitamin A. Doctors have used them for a long time to treat moderate to severe acne. They have also been used to treat lichen planopilaris. It is believed these drugs may change how hair follicle cells show certain markers. This could reduce inflammatory cells and stop T-cells from destroying tissue. These drugs have side effects that need careful consideration. These include effects on reproduction, the nervous system, and the skin. They are classified as category X in pregnancy because they are known to cause birth defects.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Systemic retinoids such as oral isotretinoin are vitamin A derivatives that have historically been utilized to treat moderate to severe acne."
+        },
+        {
+          "src": "S3",
+          "quote": "Systemic retinoids have also previously been used to treat LPP and it is thought that they may play a role in hair follicular keratinocyte antigen expression, reducing inflammatory infiltrates and suppressing T-cell-mediated destruction."
+        },
+        {
+          "src": "S3",
+          "quote": "Systemic retinoids do have an ASE profile that must be considered, including adverse reproductive, neurological, and cutaneous effects, as well as being category X during pregnancy due to known teratogenicity."
+        }
+      ],
+      "name": "Systemic retinoids",
+      "use": "Anti-inflammatory and suppressing T-cell-mediated destruction",
+      "watch": "Adverse reproductive, neurological, and cutaneous effects, category X during pregnancy",
+      "standing": "In use"
+    },
+    {
+      "text": "Platelet-rich plasma is a blood product made from the patient’s own blood. It has gained more attention in treating hair loss, cosmetic skin issues, and wound healing. One theory is that it may help hair loss because it contains a high concentration of growth factors. Some of these factors may stimulate hair regrowth. Currently, there is not enough evidence to make recommendations on using platelet-rich plasma for FFA treatment. However, we recommend either three treatments, each one month apart, followed by annual or every six-month follow-up treatments. Alternatively, you can start ongoing monthly therapies and reevaluate effectiveness every six months. The cost and the lack of effectiveness data should be discussed with the patient.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Platelet-rich plasma (PRP) is an autologous blood product that has received increased attention in the dermatologic fields of hair loss, cosmetic dermatology, and wound healing."
+        },
+        {
+          "src": "S3",
+          "quote": "One theory behind why PRP may be beneficial in patients with hair loss is due to the concentrated number of growth factors in PRP, some of which may stimulate hair regrowth."
+        },
+        {
+          "src": "S3",
+          "quote": "Currently, there is not enough evidence to make recommendations on utilizing PRP for FFA treatment; however, we recommend using either three treatments, each separated by month duration and then annual or every 6-month follow-up treatment, or starting ongoing monthly therapies and reevaluating efficacy every 6 months."
+        },
+        {
+          "src": "S3",
+          "quote": "Consideration of cost and lack of efficacy data should be discussed with the patient."
+        }
+      ],
+      "name": "Platelet-rich plasma",
+      "use": "Possible treatment for hair loss",
+      "watch": "Cost and lack of efficacy data",
+      "standing": "In use"
+    },
+    {
+      "text": "An excimer laser gives off ultraviolet-B light at a wavelength of 308 nanometres. It has been used to treat several skin conditions, including lichen planopilaris, alopecia areata, psoriasis, and vitiligo. It is thought to help inflammatory skin diseases by changing the activity of T-cells and cytokines. No other studies have reported on excimer therapy in FFA, so more evidence is needed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Excimer laser, via delivery of 308 nm of ultraviolet-B light, has been utilized as a means of treatment for a number of dermatologic disorders including LPP, alopecia areata, psoriasis, and vitiligo."
+        },
+        {
+          "src": "S3",
+          "quote": "Excimer laser is hypothesized to benefit inflammatory skin diseases via modulation of T-cells and cytokines."
+        },
+        {
+          "src": "S3",
+          "quote": "Unfortunately, there are no other studies reporting on excimer therapy use in patients with FFA and additional evidence is needed."
+        }
+      ],
+      "name": "Excimer laser",
+      "use": "Treatment for dermatologic disorders",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Superluminescent diodes are a fast-growing form of photobiomodulation therapy, with many uses in skin conditions. They have recently been suggested as possibly helpful in scarring hair loss. Evidence for FFA is limited, but one pilot study reported fewer symptoms and better outcomes. This suggests the treatment may help as an add-on in FFA, though larger studies with a control group are needed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Superluminescent diodes are a fast-growing form of photobiomodulation therapy, with a wide range of dermatologic indications, that have recently been suggested as potentially beneficial in scarring alopecias."
+        },
+        {
+          "src": "S3",
+          "quote": "Although evidence is currently limited in terms of FFA treatment, one pilot study reported a reduction in symptoms and improved outcomes."
+        },
+        {
+          "src": "S3",
+          "quote": "This study suggests that superluminescent diode treatment may be beneficial as adjuvant therapy in FFA patients, although additional studies with larger sample sizes and a control group are necessary."
+        }
+      ],
+      "name": "Superluminescent diodes",
+      "use": "Adjuvant therapy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In FFA, medicines may be able to stabilise the condition and stop further hair loss. However, existing scar tissue can block hair regrowth, leaving permanent areas of hair loss. For this reason, some people may want to consider hair transplantation as a reconstructive procedure. Unfortunately, in FFA, the trauma from the transplant process may worsen hair loss in some cases. For people with FFA who want to pursue hair transplantation, it has been suggested that disease stabilisation should be a prerequisite. Patients should be counselled about expectations, as the disease may recur and the transplant may fail over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In patients with FFA, medical therapy may be able to stabilize and prevent further hair loss, but prior scar tissue can impede hair regrowth and leave patients with permanent areas of alopecia."
+        },
+        {
+          "src": "S3",
+          "quote": "As such, patients may want to pursue hair transplantation as a reconstructive procedure."
+        },
+        {
+          "src": "S3",
+          "quote": "Unfortunately in patients with FFA, trauma from the transplantation process may aggravate hair loss in some cases."
+        },
+        {
+          "src": "S3",
+          "quote": "In patients with FFA who wish to pursue hair transplantation, it has been suggested that DS be a pre-requisite and that patients be counseled regarding expectations, given that disease may recur and transplantation may fail over time."
+        }
+      ],
+      "name": "Hair transplantation",
+      "use": "Reconstructive procedure",
+      "watch": "Trauma from the transplantation process may aggravate hair loss in some cases",
+      "standing": "In use"
+    },
+    {
+      "text": "Oral steroids are sometimes used for rapidly progressive frontal fibrosing alopecia, where they may slow hair loss for a short time, but they are not a long-term solution.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Kossard and colleagues reported that in patients with rapidly progressive hair loss from FFA, oral prednisone 25 to 50 mg per day slowed rapid hair loss in half (2/4) of cases, however patients with slowly progressive hair loss showed no response."
+        },
+        {
+          "src": "S15",
+          "quote": "Oral prednisone was seldom used and only temporarily delayed rapid hair loss."
+        }
+      ],
+      "name": "Oral corticosteroids",
+      "use": "Rapidly progressive disease",
+      "watch": "Only temporary effect; not for long-term use",
+      "standing": "In use"
+    },
+    {
+      "text": "Tofacitinib is a drug that blocks certain immune signals. In one small study, 10 people with stubborn lichen planopilaris took it. Eight had the classic form and two had frontal fibrosing alopecia. Eight of the ten showed improvement. This may help people with frontal fibrosing alopecia, but more research is needed.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The effect of tofacitinib, a pan-Janus kinase inhibitor (preferentially for JAK1/JAK3), was retrospectively evaluated by Yang et al. in 10 patients with recalcitrant LPP (8 classic LPP and 2 FFA). The dose used was 5 mg orally, two to three times a day for two to nineteen months as monotherapy or adjuvant therapy. Eight of ten patients showed improvement (4 as monotherapy and 4 as adjunctive therapy)."
+        },
+        {
+          "src": "S14",
+          "quote": "JAK inhibitors, such as tofacitinib and ruxolitinib, with noticeable well-known inhibitory effects on CXCL9/10/11-CXCR3 and STAT signaling pathways may be a promising modality."
+        }
+      ],
+      "name": "Tofacitinib",
+      "use": "Refractory lichen planopilaris, including some frontal fibrosing alopecia",
+      "watch": "Limited evidence; mostly studied in lichen planopilaris",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Doctors also think genes may play a part. This is because the condition can appear in brothers, sisters, and other family members. In large studies that look at the whole set of DNA, Tziotzios and their team found a strong link between FFA and four specific spots in the DNA.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "A genetic basis has also been hypothesized as the disease can occur in siblings and members of the same family."
+        },
+        {
+          "src": "S3",
+          "quote": "In genome-wide association studies, Tziotzios et al observed a genome-wide significant association with FFA at four genomic loci."
+        }
+      ],
+      "q": "Is there a genetic component to FFA?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Patients may experience depressive symptoms related to their hair loss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Furthermore, patients may experience depressive symptoms related to their hair loss."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is FFA a variant of LPP?",
+      "a": {
+        "text": "Frontal fibrosing alopecia is often seen as a type of lichen planopilaris. This is because the two conditions look similar under a microscope.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Frontal fibrosing alopecia (FFA) is a primary lymphocytic cicatricial alopecia that is often considered a clinical variant of lichen planopilaris (LPP) due to their shared histopathologic features."
+          }
+        ]
+      },
+      "b": {
+        "text": "Despite histopathological similarities, they differ clinically, suggesting potentially different pathogenetic factors.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "Despite histopathological similarities, they differ clinically, suggesting potentially different pathogenetic factors."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What are the specific diagnostic criteria for FFA?",
+        "How is FFA different from lichen planopilaris?",
+        "What tests are needed to confirm the diagnosis?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the most effective treatments for FFA?",
+        "What are the potential side effects of the recommended treatments?",
+        "How long will it take to see if the treatment is working?"
+      ]
+    },
+    {
+      "when": "Prognosis",
+      "qs": [
+        "What is the long-term outlook for FFA?",
+        "Can FFA be cured?",
+        "What can I do to manage the emotional impact of hair loss?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The causes and development of FFA are not completely understood. They remain areas of active investigation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The etiology and pathogenesis of FFA are not completely understood and remain areas of active investigation."
+        }
+      ]
+    },
+    {
+      "text": "There is no agreed way to treat FFA yet.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Additionally, there is currently no consensus or standard treatment regimen for FFA."
+        }
+      ]
+    },
+    {
+      "text": "Two medicines, hydroxychloroquine and methotrexate, are often used for FFA. It is not yet clear which one works better.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "Two medicines, hydroxychloroquine (HCQ) and methotrexate (MTX), are often used to treat FFA, but it is not yet clear which treatment works better."
+        }
+      ]
+    }
+  ]
+}

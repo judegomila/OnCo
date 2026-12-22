@@ -1,0 +1,528 @@
+{
+  "orpha": "645749",
+  "slug": "congenital-esophageal-stenosis",
+  "name": "Congenital esophageal stenosis",
+  "synonyms": [
+    "CES",
+    "Congenital oesophageal stenosis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:645749",
+      "url": "https://www.orpha.net/en/disease/detail/645749",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Romeo 2011: Endoscopic management of congenital esophageal stenosis",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2011.02.010",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Amae 2003: Clinical characteristics and management of congenital esophageal stenosis: a report on 14 cases",
+      "url": "https://doi.org/10.1053/jpsu.2003.50123",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Michaud 2013: Characteristics and management of congenital esophageal stenosis: findings from a multicenter study",
+      "url": "https://doi.org/10.1186/1750-1172-8-186",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Terui 2015: Endoscopic management for congenital esophageal stenosis: A systematic review",
+      "url": "https://doi.org/10.4253/wjge.v7.i3.183",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Vasudevan 2002: Management of congenital esophageal stenosis",
+      "url": "https://doi.org/10.1053/jpsu.2002.33834",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Suzuhigashi 2017: Current characteristics and management of congenital esophageal stenosis: 40 consecutive cases from a multicenter study in the Kyushu area of Japan",
+      "url": "https://doi.org/10.1007/s00383-017-4133-0",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Jones 2010: Congenital esophageal stenosis: the differential diagnosis and management",
+      "url": "https://doi.org/10.1007/s00383-010-2568-7",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Kurian 2016: Clinical profile and management options of children with congenital esophageal stenosis: A single center experience",
+      "url": "https://doi.org/10.4103/0971-9261.182581",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Brzački 2019: Congenital esophageal stenosis: a rare malformation of the foregut",
+      "url": "https://doi.org/10.18999/nagjms.81.4.535",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Trappey 2017: Esophageal duplication and congenital esophageal stenosis",
+      "url": "https://doi.org/10.1053/j.sempedsurg.2017.02.003",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Deguchi 2024: Balloon dilatation for congenital esophageal stenosis associated with esophageal atresia",
+      "url": "https://doi.org/10.1007/s00383-024-05652-w",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Braungart 2022: Congenital oesophageal stenosis in oesophageal atresia: underrecognised and often missed?",
+      "url": "https://doi.org/10.1007/s00383-021-05036-4",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Koychev 2026: Congenital esophageal stenosis related to tracheobronchial remnant: Balloon dilatation versus resection and anastomosis - A systematic review",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2026.163080",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Congenital esophageal stenosis is a rare birth defect where the food pipe is narrowed. It usually causes trouble swallowing thicker foods, or food getting stuck.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Congenital esophageal stenosis (CES) is a type of esophageal stenosis, and three histological subtypes (tracheobronchial remnants, fibromuscular thickening or fibromuscular stenosis, and membranous webbing or esophageal membrane) are described. Symptoms of CES usually appears with the introduction of the semisolid alimentation. Dysphagia is the most common symptom, but esophageal food impaction, respiratory distress or failure to thrive can be clinical manifestations of CES."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital esophageal stenosis is a rare malformation of the foregut where the food pipe is narrowed from birth. It is often associated with other conditions, most notably esophageal atresia, where the food pipe does not connect properly to the stomach. The narrowing can be caused by leftover tissue from the airway, thickened muscle, or a thin membrane.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Congenital esophageal stenosis (CES) is a type of esophageal stenosis, and three histological subtypes (tracheobronchial remnants, fibromuscular thickening or fibromuscular stenosis, and membranous webbing or esophageal membrane) are described."
+        },
+        {
+          "src": "S4",
+          "quote": "Congenital esophageal stenosis (CES) is a rare condition frequently associated with esophageal atresia (EA)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often delayed because the condition can look like other problems with the food pipe. Symptoms usually appear when a baby starts eating thicker foods. A contrast study, where a special dye is swallowed and X-rays are taken, is a key test for finding the narrowing, especially in babies who have had surgery for esophageal atresia.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Symptoms of CES usually appears with the introduction of the semisolid alimentation. Dysphagia is the most common symptom, but esophageal food impaction, respiratory distress or failure to thrive can be clinical manifestations of CES. Wide spectrum of differential diagnoses leads to delayed definitive diagnosis and appropriate treatment."
+        },
+        {
+          "src": "S13",
+          "quote": "Contrast studies, performed in the neonatal period are effective at detecting a concomitant COS (sensitivity > 87%). This review supports routine early contrast study after OA repair with specific consideration of the presence of COS."
+        }
+      ]
+    },
+    {
+      "text": "Treatment depends on the type of narrowing. For most types, widening the food pipe with a balloon is the main treatment. However, if the narrowing is caused by leftover airway tissue, balloon widening is less likely to work and carries a higher risk of the food pipe tearing. In these cases, or if widening does not work, surgery to remove the narrowed part and reconnect the food pipe is an option.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "An essential point is that dilatation for TBR type of CES has low success rate and high rate of perforation. TBR can be distinguished by using endoscopic ultrasonography (EUS)."
+        },
+        {
+          "src": "S5",
+          "quote": "In conclusion, endoscopic dilatation has been established as a primary therapy for CES except TBR type."
+        },
+        {
+          "src": "S14",
+          "quote": "Both resection and balloon dilatation are viable options to treat CES associated with TBR. While those undergoing upfront dilatation are more likely to require further interventions, some may be spared a more invasive operative procedure."
+        }
+      ]
+    },
+    {
+      "text": "Even after successful treatment, some children may still have trouble swallowing. This means they need to be checked regularly over many years. A main risk of treatment is the food pipe tearing during widening.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our results show clearly that, regardless of the therapeutic option, dysphagia occurs frequently, and patients with CES should be followed over the long term."
+        },
+        {
+          "src": "S12",
+          "quote": "Esophageal perforation occurred in five patients with CES (5/9, 56%) after dilatation, but all perforations were successfully managed conservatively with an uneventful post-dilatation course."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, United States: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "When it is usually found",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The mean age at diagnosis was 24 months (1 day to 14 years)"
+        }
+      ],
+      "value": "24 months"
+    },
+    {
+      "text": "How often it comes with esophageal atresia",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "29 (47%) of these patients also had EA."
+        }
+      ],
+      "value": "47%"
+    },
+    {
+      "text": "Success of balloon widening when the type of narrowing is checked first",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Overall success rate of dilatation for CES with or without case selection by using EUS was 90% and 29%, respectively."
+        }
+      ],
+      "value": "90%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The food pipe and the windpipe start as one tube in the baby before birth. They are supposed to separate into two.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Esophageal duplication and congenital esophageal stenosis (CES) may represent diseases with common embryologic etiologies, namely, faulty tracheoesophageal separation and differentiation."
+        }
+      ]
+    },
+    {
+      "text": "If the separation between the food pipe and windpipe does not happen perfectly, it can cause the narrowing.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Esophageal duplication and congenital esophageal stenosis (CES) may represent diseases with common embryologic etiologies, namely, faulty tracheoesophageal separation and differentiation."
+        }
+      ]
+    },
+    {
+      "text": "This leftover tissue, or a thickening of the muscle, or a thin membrane, makes the food pipe narrower than it should be.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Congenital esophageal stenosis (CES) is a type of esophageal stenosis, and three histological subtypes (tracheobronchial remnants, fibromuscular thickening or fibromuscular stenosis, and membranous webbing or esophageal membrane) are described."
+        }
+      ]
+    },
+    {
+      "text": "When a baby starts eating thicker foods, the food cannot pass through the narrow part easily.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Symptoms of CES usually appears with the introduction of the semisolid alimentation."
+        }
+      ]
+    },
+    {
+      "text": "This causes the baby to bring food back up, vomit, refuse solid food, or have trouble swallowing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Symptoms were solid food refusal, regurgitation, vomiting, and dysphagia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "If the baby has esophageal atresia, the narrowing may be found after surgery if a contrast study is done.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "A routine postoperative contrast study was performed in 39/60 (65%) of these, of which COS was identified immediately in 28/39 (72%)."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Neonatal"
+    },
+    {
+      "text": "In the first year, symptoms often appear when the baby starts eating semi-solid foods. The average age for diagnosis is around 24 months.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Symptoms of CES usually appears with the introduction of the semisolid alimentation."
+        },
+        {
+          "src": "S4",
+          "quote": "The mean age at diagnosis was 24 months (1 day to 14 years)"
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "If the condition is not found early, it can be missed for many years. In one study, the average delay in diagnosis was 37 months.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The time of delay in diagnosis ranged from 8 months to 81 months with a mean period of 37 months."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main part of the body affected is the esophagus, or food pipe. The narrowing is usually in the lower part of the food pipe.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Congenital esophageal stenosis was located in the distal esophagus."
+        },
+        {
+          "src": "S9",
+          "quote": "About 6 patients had a lower esophageal stenosis and 1 patient had a mid-esophageal stenosis."
+        }
+      ],
+      "part": "Esophagus",
+      "name": "Esophagus"
+    },
+    {
+      "text": "Food can get stuck, and problems with breathing can also happen.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Dysphagia is the most common symptom, but esophageal food impaction, respiratory distress or failure to thrive can be clinical manifestations of CES."
+        }
+      ],
+      "part": "Respiratory system",
+      "name": "Respiratory system"
+    }
+  ],
+  "checks": [
+    {
+      "text": "After surgery for esophageal atresia, a contrast study is recommended to check for a hidden narrowing.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "This review supports routine early contrast study after OA repair with specific consideration of the presence of COS."
+        }
+      ],
+      "organ": "Esophagus",
+      "test": "Contrast study",
+      "who": "Babies with esophageal atresia",
+      "start": "After surgery",
+      "repeat": "Early"
+    },
+    {
+      "text": "Children need to be followed over the long term.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "patients with CES should be followed over the long term."
+        }
+      ],
+      "organ": "Esophagus",
+      "test": "Follow-up",
+      "who": "All children with CES",
+      "start": "After treatment",
+      "repeat": "Long term"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A contrast study, where a special dye is swallowed and X-rays are taken, is a key test. It is very good at finding the narrowing, especially in babies who have had surgery for esophageal atresia.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Contrast studies, performed in the neonatal period are effective at detecting a concomitant COS (sensitivity > 87%)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often missed at first because it can look like other problems. It can be confused with achalasia, a condition where the food pipe muscle does not relax properly, or other structural problems with the food pipe.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Congenital esophageal stenosis (CES) is a rare congenital abnormality that is difficult to diagnose and often masquerades as other types of structural esophageal disease."
+        },
+        {
+          "src": "S9",
+          "quote": "with 2 of the above 4 undergoing a myotomy for a wrongly diagnosed achalasia."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for acid reflux, where stomach acid comes back up into the food pipe and causes irritation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "After 24-hour pH monitoring and an endoscopy, we were able to rule out the possibility of gastroesophageal reflux with esophagitis in most of the patients."
+        }
+      ],
+      "name": "Gastroesophageal reflux"
+    },
+    {
+      "text": "It can be mistaken for achalasia, a condition where the muscle at the bottom of the food pipe does not relax to let food into the stomach.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "with 2 of the above 4 undergoing a myotomy for a wrongly diagnosed achalasia."
+        }
+      ],
+      "name": "Achalasia"
+    },
+    {
+      "text": "It can be mistaken for other structural problems with the food pipe.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Congenital esophageal stenosis (CES) is a rare congenital abnormality that is difficult to diagnose and often masquerades as other types of structural esophageal disease."
+        }
+      ],
+      "name": "Other structural esophageal disease"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Balloon dilatation is a procedure where a small balloon is passed down the food pipe and inflated to widen the narrow part. It is the main treatment for most types of narrowing.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In conclusion, endoscopic dilatation has been established as a primary therapy for CES except TBR type."
+        }
+      ],
+      "name": "Balloon dilatation",
+      "use": "To widen the narrow part of the food pipe",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to remove the narrowed part of the food pipe and reconnect the two ends is an option for narrowing caused by leftover airway tissue.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Both resection and balloon dilatation are viable options to treat CES associated with TBR."
+        }
+      ],
+      "name": "Surgical resection and anastomosis",
+      "use": "To remove the narrowed part of the food pipe",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not usually passed down from parents to children.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In one small study, all children were able to eat solid foods after treatment. However, trouble swallowing can still happen, so children need to be followed over the long term.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "At the time of the last follow-up, all 7 patients were able to eat solid food, and none of the children were found to have symptoms suggestive of obstruction or gastroesophageal reflux."
+        },
+        {
+          "src": "S4",
+          "quote": "dysphagia occurs frequently, and patients with CES should be followed over the long term."
+        }
+      ],
+      "title": "Eating"
+    },
+    {
+      "text": "Children who have had this condition need to be followed by their medical team over many years if symptoms persist.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "CES requires long-term follow-up for symptom persistence after adequate and repeated treatment."
+        }
+      ],
+      "title": "Long-term follow-up"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is balloon dilatation or surgery the better first treatment for narrowing caused by leftover airway tissue?",
+      "a": {
+        "text": "Some doctors believe balloon dilatation should be tried first for all types of narrowing, and surgery is only needed if it does not work.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Patients with this lesion should be treated first with dilatation. If ineffective, resection is required."
+          }
+        ]
+      },
+      "b": {
+        "text": "For narrowing caused by leftover airway tissue, balloon widening is less likely to work and has a higher risk of tearing the food pipe.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "An essential point is that dilatation for TBR type of CES has low success rate and high rate of perforation."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of narrowing does my child have?",
+        "How was the diagnosis made?",
+        "What are the next steps?"
+      ]
+    },
+    {
+      "when": "Before treatment",
+      "qs": [
+        "What are the risks of the proposed treatment?",
+        "What are the chances of the narrowing coming back?",
+        "How many treatments will my child need?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "How often will my child need to be checked?",
+        "What signs should we look for at home?",
+        "When can my child start eating solid foods again?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how common this condition is worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "There is no single standard way to treat this condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "standard treatment have not been completely established."
+        }
+      ]
+    }
+  ]
+}

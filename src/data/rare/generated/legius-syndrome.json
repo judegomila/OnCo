@@ -1,0 +1,368 @@
+{
+  "orpha": "137605",
+  "slug": "legius-syndrome",
+  "name": "Legius syndrome",
+  "synonyms": [
+    "NF1-like syndrome",
+    "Neurofibromatosis 1-like syndrome",
+    "Nonmosaic LGSS",
+    "Nonmosaic Legius syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:137605",
+      "url": "https://www.orpha.net/en/disease/detail/137605",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Legius 2021: Revised diagnostic criteria for neurofibromatosis type 1 and Legius syndrome: an international consensus recommendation",
+      "url": "https://doi.org/10.1038/s41436-021-01170-5",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Denayer 2020: Legius Syndrome and its Relationship with Neurofibromatosis Type 1",
+      "url": "https://doi.org/10.2340/00015555-3429",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Legius syndrome is a genetic condition that causes multiple café-au-lait spots and freckling in the skin. It is linked to the SPRED1 gene and is inherited in an autosomal dominant pattern. Unlike neurofibromatosis type 1, it is not described as having a higher risk of tumours.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Legius syndrome is a less frequent autosomal dominant disorder with similar multiple café-au-lait macules and skinfold freckling. Legius syndrome is not characterized by an increased risk of tumours, and a correct diagnosis is important."
+      },
+      {
+        "src": "S1",
+        "quote": "Genes: SPRED1."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Legius syndrome is an autosomal dominant condition linked to the SPRED1 gene. It has similar skin findings to neurofibromatosis type 1, such as café-au-lait spots and freckling in the skinfolds. Unlike neurofibromatosis type 1, it is not described as having a higher risk of tumours, so getting the right diagnosis matters.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Legius syndrome is a less frequent autosomal dominant disorder with similar multiple café-au-lait macules and skinfold freckling. Legius syndrome is not characterized by an increased risk of tumours, and a correct diagnosis is important."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: SPRED1."
+        }
+      ]
+    },
+    {
+      "text": "An international consensus has established revised diagnostic criteria for both neurofibromatosis type 1 and Legius syndrome to help differentiate the two conditions, which have phenotypic overlap in young patients with pigmentary findings. The criteria for Legius syndrome were specifically created to differentiate it from neurofibromatosis type 1.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We reached consensus on the minimal clinical and genetic criteria for diagnosing and differentiating NF1 and LGSS, which have phenotypic overlap in young patients with pigmentary findings. Criteria for the mosaic forms of these conditions are also recommended."
+        },
+        {
+          "src": "S2",
+          "quote": "The revised criteria for NF1 incorporate new clinical features and genetic testing, whereas the criteria for LGSS were created to differentiate the two conditions."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Multiple café-au-lait spots",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Multiple cafe-au-lait spots: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (99-80%)"
+    },
+    {
+      "text": "Axillary freckling",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Axillary freckling: Frequent (79-30%)."
+        }
+      ],
+      "value": "Frequent (79-30%)"
+    },
+    {
+      "text": "Learning difficulties",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Frequent (79-30%)."
+        }
+      ],
+      "value": "Frequent (79-30%)"
+    },
+    {
+      "text": "Nerve tumours",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Neurofibromas: Excluded (0%)."
+        }
+      ],
+      "value": "Excluded (0%)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Multiple café-au-lait spots are very frequent, and freckling in the armpits and groin is frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Multiple cafe-au-lait spots: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Axillary freckling: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Inguinal freckling: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Some people also experience learning difficulties, attention problems, or behavioural differences, but nerve tumours are not a feature of this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Attention deficit hyperactivity disorder: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Atypical behavior: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Legius syndrome is not characterized by an increased risk of tumours, and a correct diagnosis is important."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy and childhood: The condition can be present from birth or early childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy, Childhood",
+      "title": "Early signs"
+    }
+  ],
+  "body": [
+    {
+      "text": "Multiple café-au-lait spots are very frequent, and freckling in the armpits and groin is frequent. Multiple lipomas are occasional, and xanthelasma is very rare.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Multiple cafe-au-lait spots: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Axillary freckling: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Inguinal freckling: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Multiple lipomas: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Xanthelasma: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Learning disabilities and atypical behaviour are frequent. Attention problems and hyperactivity are occasional. Neurofibromas, optic nerve glioma, and Lisch nodules are excluded features of this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Atypical behavior: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short attention span: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hyperactivity: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Neurofibromas: Excluded (0%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Optic nerve glioma: Excluded (0%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Lisch nodules: Excluded (0%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "Abnormal sternum morphology is occasional, while scoliosis is very rare.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal sternum morphology: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "Mitral valve prolapse and pulmonic stenosis are very rare findings.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Mitral valve prolapse: Very rare (<4-1%). Pulmonic stenosis: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "In young children with many café-au-lait spots and freckles but no other NF1 features, a doctor’s exam alone may not tell Legius syndrome from NF1. A blood test that looks at the NF1 and SPRED1 genes is usually needed to make a correct diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In young children with a sporadic form of multiple café-au-lait macules with or without freckling and no other manifestations of NF1 these 2 conditions cannot be differentiated based on clinical examination. Molecular analysis of the NF1 and SPRED1 genes is usually needed to differentiate the 2 conditions."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is a condition it can be mistaken for, especially in young children with pigmentary findings. Legius syndrome is not described as having a higher risk of tumours. Genetic testing is usually required to tell them apart.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In young children with a sporadic form of multiple café-au-lait macules with or without freckling and no other manifestations of NF1 these 2 conditions cannot be differentiated based on clinical examination. Molecular analysis of the NF1 and SPRED1 genes is usually needed to differentiate the 2 conditions."
+        },
+        {
+          "src": "S3",
+          "quote": "Legius syndrome is not characterized by an increased risk of tumours, and a correct diagnosis is important."
+        }
+      ],
+      "name": "Neurofibromatosis type 1 (NF1)"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Legius syndrome is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Specific learning disabilities and atypical behaviour are frequent, while attention problems and hyperactivity are occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Atypical behavior: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short attention span: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hyperactivity: Occasional (29-5%)."
+        }
+      ],
+      "title": "Learning and behaviour"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm Legius syndrome and rule out NF1?",
+        "How often should we have genetic testing or reviews?",
+        "What signs should we watch for that might suggest a different diagnosis?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "What support is available for learning difficulties or attention problems?",
+        "Are there any activities or sports we should avoid?",
+        "How can we help our child cope with the condition at school?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of passing this to our children?",
+        "Should other family members be tested?",
+        "What support is available for us as parents?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The point prevalence in Europe is unknown. It is also likely that continued refinement of the diagnostic criteria will be necessary as researchers study their diagnostic properties, reconsider criteria not included in the current process, and identify new clinical and other features of these conditions.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: Unknown."
+        },
+        {
+          "src": "S2",
+          "quote": "It is likely that continued refinement of these new criteria will be necessary as investigators (1) study the diagnostic properties of the revised criteria, (2) reconsider criteria not included in this process, and (3) identify new clinical and other features of these conditions."
+        }
+      ]
+    }
+  ]
+}

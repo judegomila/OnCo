@@ -1,0 +1,456 @@
+{
+  "orpha": "1055",
+  "slug": "congenital-left-ventricular-aneurysm",
+  "name": "Congenital left ventricular aneurysm",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1055",
+      "url": "https://www.orpha.net/en/disease/detail/1055",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Cavalla 2022: Congenital left ventricular aneurysm of interventricular septum: prenatal diagnosis and long-term management",
+      "url": "https://doi.org/10.1017/s1047951122001032",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Egunov 2021: Surgical management of a giant congenital left ventricular aneurysm in a 2-month-old infant",
+      "url": "https://doi.org/10.1111/jocs.15566",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Ganieva 2025: Prenatal Diagnosis and Management of a Large Congenital Left Ventricular Aneurysm",
+      "url": "https://doi.org/10.1016/j.case.2025.05.004",
+      "kind": "guideline"
+    }
+  },
+  "tldr": {
+    "text": "Congenital left ventricular aneurysm is a rare heart condition where a part of the left ventricle wall bulges out. It can be found before birth or in the first month of life, and most people have no symptoms.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Congenital left ventricular aneurysm is a rare anomaly consisting of an extroflection from left ventricular walls with a wide connection. Most left ventricular aneurysms are asymptomatic and diagnosed as incidental finding, but can be associated with complications during follow-up."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Antenatal, Neonatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital left ventricular aneurysm is a rare heart anomaly where a part of the left ventricle wall bulges out with a wide connection to the chamber. It is distinct from a ventricular diverticulum, which has a narrow connection and contracts with the heart. The condition can be present before birth and is often found by chance.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Congenital left ventricular aneurysm is a rare anomaly consisting of an extroflection from left ventricular walls with a wide connection. Most left ventricular aneurysms are asymptomatic and diagnosed as incidental finding, but can be associated with complications during follow-up."
+        },
+        {
+          "src": "S4",
+          "quote": "A congenital ventricular diverticulum is characterized by a finger- or hooklike appendix emerging from the wall of the ventricle, contracting in synchrony with the corresponding chamber. The communication to the ventricular cavity is usually narrow."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause is not fully understood. It is thought to be caused by problems in the development of the heart muscle, lack of blood flow to part of the heart, or a viral infection. The size of the aneurysm can grow over time, unlike a diverticulum which usually stays the same size.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "They are thought to be caused by intrinsic abnormalities in the embryogenesis of the muscular ventricular wall, ischemia secondary to congenital coronary stenosis or hypoplasia, or viral infection."
+        },
+        {
+          "src": "S4",
+          "quote": "The size of the ventricular aneurysm can progressively enlarge, whereas a diverticulum usually remains stable in size."
+        }
+      ]
+    },
+    {
+      "text": "People with this condition may have no symptoms. However, some may develop complications such as heart failure, irregular heartbeats, or in rare cases, sudden death. The aneurysm can also affect the function of the heart valves and the surrounding lung tissue.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinical presentation varies from absence of symptoms to ventricular arrhythmias, heart failure or even sudden death."
+        },
+        {
+          "src": "S4",
+          "quote": "In fetal life, depending on the location, size and growth rate, aneurysms can affect myocardial contractility and atrioventricular valve function and cause a mass effect on surrounding lung tissue, leading to pulmonary hypoplasia."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is made using ultrasound scans of the heart, either before or after birth. In some cases, other scans like magnetic resonance imaging may be used to look at the heart tissue in more detail. The diagnosis can be confirmed by looking at the heart tissue under a microscope after surgery.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A left ventricular aneurysm was diagnosed on prenatal echocardiography at 33 weeks gestation. After birth, initial transthoracic echocardiography confirmed the diagnosis."
+        },
+        {
+          "src": "S4",
+          "quote": "Cardiovascular magnetic resonance was performed for tissue characterization of the LV aneurysm and revealed abnormal myocardial perfusion (first-pass sequence) and myocardial fibrosis (late gadolinium enhancement sequence)."
+        },
+        {
+          "src": "S4",
+          "quote": "The diagnosis was ultimately confirmed by pathologic analysis of the surgically resected tissue."
+        }
+      ]
+    },
+    {
+      "text": "Surgery to remove the aneurysm may be needed. In one reported case, medicines were started after surgery to help the heart work better and to prevent blood clots.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Two months later, the infant was taken to surgery for aneurysm repair using the Dor procedure with cardiopulmonary bypass."
+        },
+        {
+          "src": "S4",
+          "quote": "Postoperatively, the patient progressed well clinically and was started on enalapril, spironolactone, and aspirin in the setting of ongoing ventricular dysfunction seen on TTE."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Before or at birth"
+    },
+    {
+      "text": "Main sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal left ventricle morphology: Obligate (100%)."
+        }
+      ],
+      "value": "100% of people"
+    },
+    {
+      "text": "Common complication",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Congestive heart failure: Frequent (79-30%)."
+        }
+      ],
+      "value": "30-79% of people"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A part of the heart muscle does not develop correctly, or there is a problem with the blood supply to it.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "They are thought to be caused by intrinsic abnormalities in the embryogenesis of the muscular ventricular wall, ischemia secondary to congenital coronary stenosis or hypoplasia, or viral infection."
+        }
+      ]
+    },
+    {
+      "text": "This causes a part of the left ventricle wall to bulge out, forming an aneurysm with a wide connection to the heart chamber.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Congenital left ventricular aneurysm is a rare anomaly consisting of an extroflection from left ventricular walls with a wide connection."
+        }
+      ]
+    },
+    {
+      "text": "The aneurysm can grow larger over time.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The size of the ventricular aneurysm can progressively enlarge, whereas a diverticulum usually remains stable in size."
+        }
+      ]
+    },
+    {
+      "text": "If the aneurysm is large, it can affect the heart's pumping ability, the heart valves, or the surrounding lungs, leading to symptoms like heart failure or breathing problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In fetal life, depending on the location, size and growth rate, aneurysms can affect myocardial contractility and atrioventricular valve function and cause a mass effect on surrounding lung tissue, leading to pulmonary hypoplasia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The aneurysm can be found on routine ultrasound scans during pregnancy. It may grow larger during pregnancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A 29-year-old G1P0 woman with a dichorionic-diamniotic twin gestation was referred to fetal cardiology clinic after a routine anatomic scan showed concern for a very large LV wall aneurysm in twin A."
+        },
+        {
+          "src": "S4",
+          "quote": "Repeat fetal echocardiography at 26 weeks’ gestation showed that the LV aneurysm was increasing in size, measuring 16 × 26 mm. At 30 weeks’ gestation, we noted further growth of the aneurysm to 19 × 35 mm."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Before birth"
+    },
+    {
+      "text": "After birth, the aneurysm is confirmed with an ultrasound of the heart. Some babies may have breathing problems or signs of heart failure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "After birth, initial transthoracic echocardiography confirmed the diagnosis."
+        },
+        {
+          "src": "S4",
+          "quote": "The infant developed signs of progressive respiratory distress at 6 weeks of life, with chest radiography demonstrating moderate pulmonary edema requiring initiation of diuretics."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn"
+    },
+    {
+      "text": "If the aneurysm is causing problems, surgery may be needed in the first few months of life. After surgery, the heart function may improve over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Two months later, the infant was taken to surgery for aneurysm repair using the Dor procedure with cardiopulmonary bypass."
+        },
+        {
+          "src": "S4",
+          "quote": "In outpatient cardiology follow-up, LV systolic function improved to mild dysfunction with eventual normalization of systolic function by the 2-year mark from the aneurysm resection."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "People who have had surgery are followed up regularly with heart scans. The aneurysm may be stable.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At the most recent follow-up appointment at 4 years of age, the patient was asymptomatic and growing well."
+        },
+        {
+          "src": "S4",
+          "quote": "As the LV aneurysm had been stable in size after the intervention without interfering with surrounding structures, no further surgical intervention was planned, and the patient was scheduled for routine surveillance with echocardiography."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main part of the condition is in the left ventricle, the main pumping chamber of the heart. The aneurysm can affect how well the heart pumps and can cause irregular heartbeats.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Congenital left ventricular aneurysm is a rare anomaly consisting of an extroflection from left ventricular walls with a wide connection."
+        },
+        {
+          "src": "S3",
+          "quote": "Clinical presentation varies from absence of symptoms to ventricular arrhythmias, heart failure or even sudden death."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "A large aneurysm can press on the lungs, which can make them not develop fully before birth. This can cause breathing problems after birth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In fetal life, depending on the location, size and growth rate, aneurysms can affect myocardial contractility and atrioventricular valve function and cause a mass effect on surrounding lung tissue, leading to pulmonary hypoplasia."
+        },
+        {
+          "src": "S4",
+          "quote": "The infant developed signs of progressive respiratory distress at 6 weeks of life, with chest radiography demonstrating moderate pulmonary edema requiring initiation of diuretics."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is usually found by chance on an ultrasound scan of the heart. The scan shows a bulge in the wall of the left ventricle.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most left ventricular aneurysms are asymptomatic and diagnosed as incidental finding, but can be associated with complications during follow-up."
+        },
+        {
+          "src": "S4",
+          "quote": "A 29-year-old G1P0 woman with a dichorionic-diamniotic twin gestation was referred to fetal cardiology clinic after a routine anatomic scan showed concern for a very large LV wall aneurysm in twin A."
+        }
+      ]
+    },
+    {
+      "text": "A ventricular diverticulum is a different type of bulge. It usually has a narrow connection and contracts with the heart, while an aneurysm has a wide connection.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A congenital ventricular diverticulum is characterized by a finger- or hooklike appendix emerging from the wall of the ventricle, contracting in synchrony with the corresponding chamber. The communication to the ventricular cavity is usually narrow."
+        },
+        {
+          "src": "S4",
+          "quote": "On the other hand, congenital ventricular aneurysms look very similar to acquired aneurysms with a wide connection to the ventricle."
+        }
+      ]
+    },
+    {
+      "text": "Other scans, such as magnetic resonance imaging, can be used to look at the heart tissue in more detail. The diagnosis can be confirmed by looking at the heart tissue under a microscope after surgery.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cardiovascular magnetic resonance was performed for tissue characterization of the LV aneurysm and revealed abnormal myocardial perfusion (first-pass sequence) and myocardial fibrosis (late gadolinium enhancement sequence)."
+        },
+        {
+          "src": "S4",
+          "quote": "The diagnosis was ultimately confirmed by pathologic analysis of the surgically resected tissue."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is a bulge in the heart wall that usually has a narrow connection and contracts with the heart. An aneurysm has a wide connection.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A congenital ventricular diverticulum is characterized by a finger- or hooklike appendix emerging from the wall of the ventricle, contracting in synchrony with the corresponding chamber. The communication to the ventricular cavity is usually narrow."
+        },
+        {
+          "src": "S4",
+          "quote": "On the other hand, congenital ventricular aneurysms look very similar to acquired aneurysms with a wide connection to the ventricle."
+        }
+      ],
+      "name": "Ventricular diverticulum"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to remove the aneurysm may be needed. One type of surgery is called the Dor procedure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Two months later, the infant was taken to surgery for aneurysm repair using the Dor procedure with cardiopulmonary bypass."
+        },
+        {
+          "src": "S4",
+          "quote": "The patient underwent surgical resection of the aneurysm at 8 weeks of life."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To remove the aneurysm",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines such as enalapril, spironolactone, and aspirin may be given after surgery to help the heart work better.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Postoperatively, the patient progressed well clinically and was started on enalapril, spironolactone, and aspirin in the setting of ongoing ventricular dysfunction seen on TTE."
+        }
+      ],
+      "name": "Medicines",
+      "use": "To help the heart work better",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Anticoagulation (blood-thinning medicines) may be given to prevent blood clots from forming inside the aneurysm.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The patient remained in the NICU and was started on anticoagulation to prevent thrombus formation inside the LV aneurysm."
+        }
+      ],
+      "name": "Anticoagulation",
+      "use": "To prevent blood clots from forming inside the aneurysm",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "In one reported case, the child was asymptomatic and growing well at 4 years of age, and remained on aspirin and enalapril.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At the most recent follow-up appointment at 4 years of age, the patient was asymptomatic and growing well."
+        },
+        {
+          "src": "S4",
+          "quote": "The patient remained on aspirin and enalapril."
+        }
+      ],
+      "title": "Follow-up and medicines"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "How big is the aneurysm, and is it growing?",
+        "Is it an aneurysm or a diverticulum?",
+        "What are the signs of heart failure or irregular heartbeats that we should watch for?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "Why is surgery needed, and what are the risks?",
+        "What type of surgery will be done?",
+        "What will the recovery be like?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "How often will we need to have heart scans?",
+        "What medicines will my child need, and for how long?",
+        "Are there any activities my child should avoid?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not fully understood. It is thought to be caused by problems in the development of the heart muscle, lack of blood flow to part of the heart, or a viral infection.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "They are thought to be caused by intrinsic abnormalities in the embryogenesis of the muscular ventricular wall, ischemia secondary to congenital coronary stenosis or hypoplasia, or viral infection."
+        }
+      ]
+    },
+    {
+      "text": "The best way to treat the condition is not clear, and the type of surgery to use is not defined.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The optimal management is controversial and the surgical technique is not defined."
+        }
+      ]
+    }
+  ]
+}

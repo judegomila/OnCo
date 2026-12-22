@@ -1,0 +1,672 @@
+{
+  "orpha": "65284",
+  "slug": "biotin-thiamine-responsive-basal-ganglia-disease",
+  "name": "Biotin-thiamine-responsive basal ganglia disease",
+  "synonyms": [
+    "BBGD",
+    "BTBGD",
+    "Biotin-responsive basal ganglia disease"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:65284",
+      "url": "https://www.orpha.net/en/disease/detail/65284",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Saini 2021: Biotin-Thiamine-Responsive Basal Ganglia Disease in Children: A Treatable Neurometabolic Disorder",
+      "url": "https://doi.org/10.4103/aian.aian_952_20",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Maney 2023: Child Neurology: Infantile Biotin Thiamine Responsive Basal Ganglia Disease: Case Report and Brief Review",
+      "url": "https://doi.org/10.1212/wnl.0000000000206832",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Tabarki 2015: Treatment of biotin-responsive basal ganglia disease: Open comparative study between the combination of biotin plus thiamine versus thiamine alone",
+      "url": "https://doi.org/10.1016/j.ejpn.2015.05.008",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Biotin-thiamine-responsive basal ganglia disease is a rare inherited condition that affects the brain's deep control centres. It can cause episodes of brain swelling, seizures and movement problems, often triggered by illness or stress.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Biotin-thiamine-responsive basal ganglia disease (BTBGD) is a rare, autosomal recessive, treatable, neurometabolic disorder associated with biallelic pathogenic variations in the solute carrier family 19 member 3 ( SLC19A3 ) gene."
+      },
+      {
+        "src": "S2",
+        "quote": "The disease typically presents in early or late childhood between 3 and 10 years of age with episodic encephalopathy, neuroregression, recurrent seizures (even status epilepticus), spasticity, severe extrapyramidal involvement (even status dystonicus), gait abnormalities, behavioral problems, and bilateral affection of the corpus striatum and cerebral cortex, with or without brain stem involvement."
+      },
+      {
+        "src": "S2",
+        "quote": "The encephalopathy is often triggered by fever, metabolic stress, trauma, vaccination, or extensive exercise."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Biotin-thiamine-responsive basal ganglia disease (BTBGD) is a rare, inherited, treatable brain and energy disorder. It is caused by harmful changes in both copies of the SLC19A3 gene. This gene makes a protein that carries thiamine, a form of vitamin B1, into cells. When the protein does not work well, cells cannot get enough thiamine. This can stop cells from making energy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Biotin-thiamine-responsive basal ganglia disease (BTBGD) is a rare, autosomal recessive, treatable, neurometabolic disorder associated with biallelic pathogenic variations in the solute carrier family 19 member 3 ( SLC19A3 ) gene."
+        },
+        {
+          "src": "S2",
+          "quote": "It encodes a second human thiamine transporter. In SLC19A3 -associated disorders, the mutated transporter is either incorrectly localized in the cells or has a reduced affinity for thiamine, or fails to up-regulate the gene expression during periods of metabolic stress, thus restricting the transport of thiamine into the cells."
+        }
+      ]
+    },
+    {
+      "text": "The condition presents in three main forms: early childhood encephalopathy (classical form, typically ages 3-10), early infantile lethal encephalopathy (more severe, with lactic acidosis and poor response to treatment), and late-onset Wernicke-like encephalopathy (often in the second decade). The early infantile form carries the poorest prognosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Broadly, these can be divided into three forms based on their age of presentation: Early childhood encephalopathy : This is the classical form originally associated with pathogenic variations in SLC19A3 . The disease typically presents in early or late childhood between 3 and 10 years of age with episodic encephalopathy, neuroregression, recurrent seizures (even status epilepticus), spasticity, severe extrapyramidal involvement (even status dystonicus), gait abnormalities, behavioral problems, and bilateral affection of the corpus striatum and cerebral cortex, with or without brain stem involvement."
+        },
+        {
+          "src": "S2",
+          "quote": "Early infantile form : A more severe presentation has been described in early infancy that presents acutely as a rapidly progressing encephalopathy, seizures, lactic acidosis, neuroregression, poor response to thiamine, and premature death (often described as early-infantile lethal encephalopathy )."
+        },
+        {
+          "src": "S2",
+          "quote": "Late-onset Wernicke-like encephalopathy : often presents in the second decade with acute-onset neurological symptoms such as epilepsy, nystagmus, ophthalmoplegia, and ataxia."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed by genetic testing showing biallelic pathogenic variations in SLC19A3. Key radiological features include bilateral, symmetrical lesions in the caudate nuclei, putamen, and medial thalamus. The condition is probably underdiagnosed and may be mistaken for Leigh syndrome, mitochondrial disease, or infection-associated demyelination syndromes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Demonstration of biallelic pathogenic variations in the SLC19A3 gene confirms the diagnosis and offers the chance for prenatal counseling."
+        },
+        {
+          "src": "S2",
+          "quote": "The key radiological feature is the presence of bilateral, symmetrical lesions in the caudate nuclei, putamen, and medial thalamus, with variable extension into the brain stem, cerebral cortex, and cerebellum [Figure , ]."
+        },
+        {
+          "src": "S2",
+          "quote": "The disorder is probably underdiagnosed and may be missed as Leigh syndrome, mitochondrial disease, or infection-associated demyelination syndromes."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is life-long and involves high-dose biotin and thiamine supplementation. The prognosis depends mainly on the time from diagnosis to the start of vitamin supplementation. The early childhood phenotype often shows clinical improvement or remission with treatment, while the efficacy of vitamins in the early infantile form is not established.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment is life long and includes initiation of high dose biotin and thiamine."
+        },
+        {
+          "src": "S2",
+          "quote": "The prognosis in BTBGD depends mainly on the timely diagnosis and initiation of vitamin supplementation."
+        },
+        {
+          "src": "S2",
+          "quote": "The early childhood phenotype of BTBGD often shows clinical improvement and even remission with biotin and thiamine supplementation. However, the efficacy of these vitamins in early infantile forms is not established."
+        }
+      ]
+    },
+    {
+      "text": "An open-label comparative study of 20 genetically confirmed patients found that over 30 months, the combination of biotin plus thiamine was not superior to thiamine alone in terms of recurrences, neurological sequelae, or MRI findings. The only difference was faster recovery from acute crises in the combination group (2 days versus 3 days).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our study suggests that over 30 months of treatment, the combination of biotin plus thiamine is not superior to thiamine alone in the treatment of biotin-responsive basal ganglia disease."
+        },
+        {
+          "src": "S4",
+          "quote": "The only difference was the duration of the acute crisis: group 1 had faster recovery (2 days), versus 3 days in group 2 (p = 0.005)."
+        },
+        {
+          "src": "S4",
+          "quote": "Methods twenty patients with genetically proven biotin-responsive basal ganglia disease were enrolled, and received for at least 30 months a combination of biotin plus thiamine or thiamine alone."
+        },
+        {
+          "src": "S4",
+          "quote": "Regarding outcome measures, both groups have a similar outcome regarding the number of recurrences, the neurologic sequelae (mean BFMDS score between the groups, p = 0.84), and the brain MRI findings."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SLC19A3."
+        }
+      ],
+      "value": "SLC19A3"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult, Childhood, Infancy."
+        }
+      ],
+      "value": "Infancy, childhood, or adulthood"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Encephalopathy (confusion) is often triggered by these events and can worsen if untreated.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The encephalopathy is often triggered by fever, metabolic stress, trauma, vaccination, or extensive exercise."
+        },
+        {
+          "src": "S2",
+          "quote": "When untreated or inadequately treated, the condition presents with progressive neurodegeneration and death."
+        }
+      ],
+      "sign": "Sudden confusion after a fever"
+    },
+    {
+      "text": "If a child with BTBGD stops taking thiamine and then symptoms return, this is a warning sign. Stopping thiamine suddenly has been linked to a return of metabolic crises within 30 days.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Abrupt withdrawal of thiamine therapy has been associated with the recurrence of metabolic crises within 30 days."
+        }
+      ],
+      "sign": "Return of symptoms after stopping thiamine"
+    }
+  ],
+  "how": [
+    {
+      "text": "A change in the SLC19A3 gene means the body's thiamine transporter does not work properly, so thiamine (vitamin B1) cannot get into cells as it should.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In SLC19A3 -associated disorders, the mutated transporter is either incorrectly localized in the cells or has a reduced affinity for thiamine, or fails to up-regulate the gene expression during periods of metabolic stress, thus restricting the transport of thiamine into the cells."
+        }
+      ]
+    },
+    {
+      "text": "The body's energy-making systems fail, which can lead to high levels of acid in the blood and urine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As the underlying biochemical alteration is the failure of cellular energy mechanisms, it is often reflected as lactic acidosis in the blood and urine."
+        }
+      ]
+    },
+    {
+      "text": "Swelling and damage in the basal ganglia and nearby areas can be seen on a brain scan.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The key radiological feature is the presence of bilateral, symmetrical lesions in the caudate nuclei, putamen, and medial thalamus, with variable extension into the brain stem, cerebral cortex, and cerebellum [Figure , ]. The swelling of the nuclei in the acute stage is due to cytotoxic edema and is reflected as diffusion restriction."
+        }
+      ]
+    },
+    {
+      "text": "The disease presents with symptoms such as confusion, seizures, and movement problems, along with damage in the basal ganglia and nearby areas.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disease typically presents in early or late childhood between 3 and 10 years of age with episodic encephalopathy, neuroregression, recurrent seizures (even status epilepticus), spasticity, severe extrapyramidal involvement (even status dystonicus), gait abnormalities, behavioral problems, and bilateral affection of the corpus striatum and cerebral cortex, with or without brain stem involvement."
+        }
+      ]
+    },
+    {
+      "text": "Illness, fever, or stress can trigger a sudden worsening.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The encephalopathy is often triggered by fever, metabolic stress, trauma, vaccination, or extensive exercise."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Some babies are born with severe neurological symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The common feature in all these presentations is the bilateral basal ganglia lesions and an infantile-onset of severe neurological symptoms (as early as in the newborn period)."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn period"
+    },
+    {
+      "text": "The most severe form can appear as a rapidly worsening brain condition with seizures, high acid levels in the blood, and poor response to treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early infantile form : A more severe presentation has been described in early infancy that presents acutely as a rapidly progressing encephalopathy, seizures, lactic acidosis, neuroregression, poor response to thiamine, and premature death (often described as early-infantile lethal encephalopathy )."
+        }
+      ],
+      "age": "Early infancy",
+      "title": "Early infancy"
+    },
+    {
+      "text": "Early to late childhood (ages 3-10): The classical form usually appears with episodes of confusion, seizures, and movement problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disease typically presents in early or late childhood between 3 and 10 years of age with episodic encephalopathy, neuroregression, recurrent seizures (even status epilepticus), spasticity, severe extrapyramidal involvement (even status dystonicus), gait abnormalities, behavioral problems, and bilateral affection of the corpus striatum and cerebral cortex, with or without brain stem involvement."
+        }
+      ],
+      "age": "3 to 10 years",
+      "title": "Early to late childhood"
+    },
+    {
+      "text": "Second decade of life: A later form can appear with sudden neurological symptoms such as seizures, eye movement problems, and unsteady walking, which may improve with high-dose thiamine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Late-onset Wernicke-like encephalopathy : often presents in the second decade with acute-onset neurological symptoms such as epilepsy, nystagmus, ophthalmoplegia, and ataxia. This presentation has been associated with compound heterozygous variations in the SLC19A3 and shows a reversal of symptoms with high-dose thiamine supplementation."
+        }
+      ],
+      "age": "Second decade",
+      "title": "Second decade"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition mainly affects the basal ganglia (deep control centres for movement), the thalamus, and can spread to the brain stem, cerebral cortex, and cerebellum. This causes confusion, seizures, movement problems, and difficulty with coordination.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The key radiological features are bilateral, symmetrical lesions in the caudate, putamen, and medial thalamus, with variable extension into the brain stem, cerebral cortex, and cerebellum."
+        },
+        {
+          "src": "S2",
+          "quote": "The disease typically presents in early or late childhood between 3 and 10 years of age with episodic encephalopathy, neuroregression, recurrent seizures (even status epilepticus), spasticity, severe extrapyramidal involvement (even status dystonicus), gait abnormalities, behavioral problems, and bilateral affection of the corpus striatum and cerebral cortex, with or without brain stem involvement."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Some people develop eye movement problems, including difficulty moving the eyes (ophthalmoplegia) and rapid, uncontrolled eye movements (nystagmus).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Late-onset Wernicke-like encephalopathy : often presents in the second decade with acute-onset neurological symptoms such as epilepsy, nystagmus, ophthalmoplegia, and ataxia."
+        },
+        {
+          "src": "S3",
+          "quote": "We present a two-month-old who presented with irritability, opisthotonos, and abnormal eye movements who was found to have compound heterozygous variants in the SLC19A3 gene inherited in trans, including one known pathogenic intronic variant and a novel variant presumed to be pathogenic."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "People may develop stiff muscles (spasticity), abnormal postures or movements (dystonia), and difficulty walking (ataxia).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disease typically presents in early or late childhood between 3 and 10 years of age with episodic encephalopathy, neuroregression, recurrent seizures (even status epilepticus), spasticity, severe extrapyramidal involvement (even status dystonicus), gait abnormalities, behavioral problems, and bilateral affection of the corpus striatum and cerebral cortex, with or without brain stem involvement."
+        }
+      ],
+      "part": "Movement and muscles",
+      "name": "Movement and muscles"
+    },
+    {
+      "text": "The condition can cause high levels of acid in the blood (lactic acidosis) and changes in certain chemicals in the urine, reflecting the body's energy failure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As the underlying biochemical alteration is the failure of cellular energy mechanisms, it is often reflected as lactic acidosis in the blood and urine."
+        }
+      ],
+      "part": "Blood and metabolism",
+      "name": "Blood and metabolism"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Genetic testing is the main way to confirm the diagnosis. It looks for two harmful changes (biallelic pathogenic variations) in the SLC19A3 gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Demonstration of biallelic pathogenic variations in the SLC19A3 gene confirms the diagnosis and offers the chance for prenatal counseling."
+        }
+      ]
+    },
+    {
+      "text": "A brain scan (MRI) is very helpful. It typically shows symmetrical damage in the caudate nuclei, putamen, and medial thalamus, which can look similar to other conditions like Leigh syndrome or Wernicke's encephalopathy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The key radiological feature is the presence of bilateral, symmetrical lesions in the caudate nuclei, putamen, and medial thalamus, with variable extension into the brain stem, cerebral cortex, and cerebellum [Figure , ]."
+        },
+        {
+          "src": "S2",
+          "quote": "MRI pattern suggestive of Leigh syndrome or Wernicke's encephalopathy"
+        }
+      ]
+    },
+    {
+      "text": "Blood and urine tests may show high levels of acid (lactic acidosis), but these are not specific to this condition. A normal thiamine level in the blood does not rule it out.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "BTBGD is not associated with a specific biochemical metabolite, which may clinch the diagnosis. As the underlying biochemical alteration is the failure of cellular energy mechanisms, it is often reflected as lactic acidosis in the blood and urine."
+        },
+        {
+          "src": "S2",
+          "quote": "A normal concentration of total thiamine in the blood, and a low level of free thiamine in the cerebrospinal fluid and fibroblasts is seen."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often missed or mistaken for other problems, such as Leigh syndrome, mitochondrial disease, or brain infections. Doctors should consider it in any child with unexplained confusion and symmetrical brain damage on a scan.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disorder is probably underdiagnosed and may be missed as Leigh syndrome, mitochondrial disease, or infection-associated demyelination syndromes."
+        },
+        {
+          "src": "S2",
+          "quote": "It should be suspected in all infants and children with unexplained encephalopathy and bilateral basal ganglia lesions on neuroimaging, with or without lactic acidosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is a condition that BTBGD may be mistaken for.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disorder is probably underdiagnosed and may be missed as Leigh syndrome, mitochondrial disease, or infection-associated demyelination syndromes."
+        }
+      ],
+      "name": "Leigh syndrome"
+    },
+    {
+      "text": "Wernicke's encephalopathy is a brain condition caused by a lack of thiamine. In Wernicke's, the mammillary bodies are usually affected. In BTBGD, they are typically spared.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sparing of mammillary bodies and more extensive cortical involvement is seen in BTBGD compared to Wernicke's encephalopathy (acquired thiamine deficiency)."
+        }
+      ],
+      "name": "Wernicke's encephalopathy"
+    },
+    {
+      "text": "A group of conditions that BTBGD may be mistaken for.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disorder is probably underdiagnosed and may be missed as Leigh syndrome, mitochondrial disease, or infection-associated demyelination syndromes."
+        }
+      ],
+      "name": "Mitochondrial disease"
+    },
+    {
+      "text": "Conditions like encephalitis or autoimmune brain inflammation need to be ruled out when diagnosing BTBGD.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The acute encephalopathy due to thiamine metabolic dysfunction needs to be differentiated from infectious inflammatory central nervous system disorders (including demyelination, autoimmune, and vasculitis), toxic encephalopathies, and Wernicke encephalopathy."
+        }
+      ],
+      "name": "Brain infections or inflammation"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Thiamine (vitamin B1) is the main treatment. It is given in high doses to help thiamine get into the brain cells despite the faulty transporter. It can reduce acid levels in the blood and limit brain swelling and damage.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Administration of high-dose thiamine restores its level in the cells and the cerebrospinal fluid, reduces the lactic acidosis, and limits cerebral edema and necrosis."
+        },
+        {
+          "src": "S2",
+          "quote": "When given in high doses, the increased concentration of thiamine in the blood probably overcomes the receptor block."
+        },
+        {
+          "src": "S2",
+          "quote": "Abrupt withdrawal of thiamine therapy has been associated with the recurrence of metabolic crises within 30 days."
+        },
+        {
+          "src": "S2",
+          "quote": "Intravenous dosing may be associated with transient local irritation or pruritus."
+        }
+      ],
+      "name": "Thiamine (vitamin B1)",
+      "use": "Main treatment to restore thiamine levels in the brain",
+      "watch": "Abrupt withdrawal can cause symptoms to return within 30 days. Some people may get local irritation or itching if given by injection.",
+      "standing": "In use"
+    },
+    {
+      "text": "Biotin is often given alongside thiamine. It may help the body use energy in a different way when thiamine is low. A small study found that adding biotin to thiamine did not improve long-term outcomes compared with thiamine alone, but it did help people recover a little faster from acute crises.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "One hypothesis suggests that the high dose biotin allows the accumulating pyruvate in thiamine deficiency to bypass the Kreb's cycle using the biotin-dependent pyruvate carboxylase enzyme."
+        },
+        {
+          "src": "S4",
+          "quote": "Our study suggests that over 30 months of treatment, the combination of biotin plus thiamine is not superior to thiamine alone in the treatment of biotin-responsive basal ganglia disease."
+        },
+        {
+          "src": "S4",
+          "quote": "The only difference was the duration of the acute crisis: group 1 had faster recovery (2 days), versus 3 days in group 2 (p = 0.005)."
+        }
+      ],
+      "name": "Biotin",
+      "use": "Given with thiamine to support energy production",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "During a severe crisis, the person may need hospital care, including support for breathing, treatment of seizures, and medicines to control abnormal movements. Fever should be treated aggressively because it can make the condition worse.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Supportive care during an acute crisis of BTBGD includes intensive care support, maintenance of ventilation, treatment of seizures, empiric antibiotics until infectious trigger ruled out, and anti-dystonia measures."
+        },
+        {
+          "src": "S2",
+          "quote": "Fever down-regulates SLC19A3 and may worsen the clinical condition; hence, temperature control should be aggressive."
+        }
+      ],
+      "name": "Supportive care during crises",
+      "use": "To manage severe episodes and prevent complications",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Certain medicines can block the thiamine transporter and should be avoided. These include metformin, famotidine, chloroquine, and verapamil.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Certain drugs such as metformin, famotidine, chloroquine, and verapamil inhibit the thiamine transporter and should be avoided in these patients."
+        }
+      ],
+      "name": "Medicines to avoid",
+      "use": "To prevent worsening of the condition",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with the classical childhood form may show improvement or even remission with treatment, but some may have ongoing movement or learning difficulties. A study of nine patients found that about half had average cognitive ability, while the rest had mild to severe delays.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The early childhood phenotype of BTBGD often shows clinical improvement and even remission with biotin and thiamine supplementation."
+        },
+        {
+          "src": "S2",
+          "quote": "In a recent study on nine patients with BTBGD, nearly half of the patients had an average cognition (56%), mild-severe delay (44%) and poor visual-motor integration (55%)."
+        }
+      ],
+      "title": "School and daily life"
+    },
+    {
+      "text": "Genetic counselling is available for families who want to understand their risks. Prenatal testing can be discussed if the specific gene changes are known.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Demonstration of biallelic pathogenic variations in the SLC19A3 gene confirms the diagnosis and offers the chance for prenatal counseling."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Fever, metabolic stress, injury, vaccination, or hard exercise can bring on a crisis. Routine immunisations are recommended.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The encephalopathy is often triggered by fever, metabolic stress, trauma, vaccination, or extensive exercise."
+        },
+        {
+          "src": "S2",
+          "quote": "Routine immunization is recommended."
+        }
+      ],
+      "title": "Managing triggers"
+    },
+    {
+      "text": "The prognosis depends on how early treatment is started. Long-term data on surviving patients is still limited.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The prognosis in BTBGD depends mainly on the timely diagnosis and initiation of vitamin supplementation."
+        },
+        {
+          "src": "S2",
+          "quote": "Long-term data on the surviving patients is limited and shall evolve with more recognition and survival."
+        }
+      ],
+      "title": "Long-term outlook"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is biotin needed alongside thiamine?",
+      "a": {
+        "text": "Some sources recommend both biotin and thiamine as the standard treatment.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Treatment is life long and includes initiation of high dose biotin and thiamine."
+          }
+        ]
+      },
+      "b": {
+        "text": "A study of 20 patients found that over 30 months, adding biotin to thiamine did not improve long-term outcomes compared with thiamine alone.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Our study suggests that over 30 months of treatment, the combination of biotin plus thiamine is not superior to thiamine alone in the treatment of biotin-responsive basal ganglia disease."
+          },
+          {
+            "src": "S4",
+            "quote": "Methods twenty patients with genetically proven biotin-responsive basal ganglia disease were enrolled, and received for at least 30 months a combination of biotin plus thiamine or thiamine alone."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific changes were found in the SLC19A3 gene, and what do they mean for my child's outlook?",
+        "How soon should we start thiamine and biotin, and what dose is right for my child?",
+        "What tests should we do to check for other possible causes before starting treatment?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What signs should we watch for that mean my child is having a crisis?",
+        "Which medicines should we avoid, and how do we tell the pharmacist or other doctors?",
+        "How often should we have follow-up appointments and brain scans?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Can we have genetic counselling to understand the risks for future children?",
+        "Can other family members be tested to see if they are carriers?",
+        "What support is available for my child's learning and development?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet clear how the specific gene changes (genotype) relate to the symptoms and severity (phenotype). Siblings from the same family can have different outcomes even with the same condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The genotype-phenotype and genotype-receptor function correlations are poor. Siblings from the same family may have different outcomes."
+        }
+      ]
+    },
+    {
+      "text": "The exact role of biotin in the treatment is not fully understood. It is not a substrate for the thiamine transporter.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As biotin is not a substrate for the thiamine transporter, the role of biotin supplementation is not clear."
+        }
+      ]
+    },
+    {
+      "text": "Long-term data on people who survive with the condition is limited, and more is needed as more people are diagnosed and live longer with treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Long-term data on the surviving patients is limited and shall evolve with more recognition and survival."
+        }
+      ]
+    }
+  ]
+}

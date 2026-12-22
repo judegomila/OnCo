@@ -1,0 +1,444 @@
+{
+  "orpha": "636950",
+  "slug": "glaucomatocyclitic-crisis-disease",
+  "name": "Glaucomatocyclitic crisis disease",
+  "synonyms": [
+    "Posner-Schlossman syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:636950",
+      "url": "https://www.orpha.net/en/disease/detail/636950",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Dinakaran 2002: Trabeculectomy in the management of Posner-Schlossman syndrome",
+      "url": "https://doi.org/10.3928/1542-8877-20020701-13",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Warjri 2024: Clinical profile, demographic distribution, and management of Posner-Schlossman syndrome: An electronic medical record-driven data analytics from an eye care network in India",
+      "url": "https://doi.org/10.4103/ijo.ijo_657_23",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Warjri 2024: Response comment on \"Clinical profile, demographic distribution, and management of Posner-Schlossman syndrome: An electronic medical record-driven data analytics from an eye care network in India\"",
+      "url": "https://doi.org/10.4103/ijo.ijo_1149_24",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Megaw 2017: Posner-Schlossman syndrome",
+      "url": "https://doi.org/10.1016/j.survophthal.2016.12.005",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Lee 2025: Prevalence and clinical manifestations of cytomegalovirus infection in patients with Posner-Schlossman syndrome: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1016/j.survophthal.2025.04.002",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Sheng 2024: 2% Ganciclovir Controlled Posner-Schlossman Syndrome Relapse and Reduced the Chance of Corticosteroid Dependence: A Large Cohort in East China",
+      "url": "https://doi.org/10.1080/09273948.2023.2228404",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Glaucomatocyclitic crisis, also called Posner-Schlossman syndrome, is an eye condition causing repeated attacks of inflammation and high pressure in one eye. It can lead to chronic secondary glaucoma.",
+    "evidence": [
+      {
+        "src": "S7",
+        "quote": "Posner-Schlossman syndrome, or glaucomatocyclitic crisis, is a unilateral ocular condition characterized by recurrent attacks of nongranulomatous anterior uveitis and raised intraocular pressure that can result in chronic secondary glaucoma."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Glaucomatocyclitic crisis is a rare eye condition that causes repeated attacks of inflammation and high pressure in one eye. It is most common in middle-aged men, though it can affect women and people of other ages. The exact cause is not fully understood, but a virus called cytomegalovirus is a likely trigger.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Posner-Schlossman syndrome, or glaucomatocyclitic crisis, is a unilateral ocular condition characterized by recurrent attacks of nongranulomatous anterior uveitis and raised intraocular pressure that can result in chronic secondary glaucoma. This relatively rare disease is most likely the result of recurrent cytomegalovirus infection and affects predominantly middle-aged males."
+        }
+      ]
+    },
+    {
+      "text": "In one large study, 31.54% of affected eyes had glaucoma. Some patients need long-term pressure-lowering drops, and a small number need surgery to control the pressure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Among the 130 eyes, cataract was seen in 10 (7.69%) eyes and glaucoma in 41 (31.54%) eyes."
+        },
+        {
+          "src": "S3",
+          "quote": "Thirty-five eyes (26.92%) were continued on AGMs till the last visit due to glaucomatous disc damage and target IOP not being achieved."
+        },
+        {
+          "src": "S3",
+          "quote": "Among the 130 eyes, trabeculectomy was performed in nine (6.92%) eyes and cataract surgery in five (3.85%) eyes."
+        }
+      ]
+    },
+    {
+      "text": "A review found that about 44.5% of patients had evidence of cytomegalovirus infection, and those with the virus were more likely to need filtering surgery.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The pooled prevalence of CMV infection in patients with PSS was 44.5 % (95 % CI: 36.2 %-53.1 %; I 2 = 73.9 %)."
+        },
+        {
+          "src": "S8",
+          "quote": "The affected eye in patients with CMV infection had significantly lower endothelial density (mean difference, -389.8 cell/mm 2 ; 95 % CI: -553.8 to -225.9 cell/mm 2 ; p < 0.001; I ² = 53.8 %) and a higher risk of requiring filtration surgery than that in patients without CMV infection (pooled OR: 8.9, 95 % CI: 3.0-26.4; p < 0.001; I ² = 0 %)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Of the 3,082,727 new patients who presented across the eye care network during the study period, 126 patients were diagnosed with PSS in at least one eye, translating into a prevalence rate of 0.004% (95%CI: ±0.0001%) or 40/million population."
+        }
+      ],
+      "value": "0.004% in one large Indian study"
+    },
+    {
+      "text": "Who it affects",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There were 103 (81.75%) male and 23 (18.25%) female patients."
+        }
+      ],
+      "value": "Mostly men, around 81.75%"
+    },
+    {
+      "text": "Eye pressure during an attack",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A significant number of patients (108; 83.08%) had a raised intraocular pressure of >30 mm of Hg."
+        }
+      ],
+      "value": "Above 30 mm Hg in 83.08% of patients"
+    },
+    {
+      "text": "Risk of glaucoma",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Among the 130 eyes, cataract was seen in 10 (7.69%) eyes and glaucoma in 41 (31.54%) eyes."
+        }
+      ],
+      "value": "About 31.54% of affected eyes"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A virus, most often cytomegalovirus, may trigger the condition.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "This relatively rare disease is most likely the result of recurrent cytomegalovirus infection and affects predominantly middle-aged males."
+        }
+      ]
+    },
+    {
+      "text": "The most common mechanism for the rise in eye pressure is a condition called trabeculitis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Many pathomechanisms of the rise in IOP have been put forward, the most common being trabeculitis."
+        }
+      ]
+    },
+    {
+      "text": "The eye pressure is often above 30 mm Hg.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A significant number of patients (108; 83.08%) had a raised intraocular pressure of >30 mm of Hg."
+        }
+      ]
+    },
+    {
+      "text": "The attack usually settles over days to weeks, but it can come back. Repeated attacks can lead to glaucoma.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis was made on the basis of the presence of mainly unilateral recurrent mild non-granulomatous iritis with cells in the anterior chamber, with/without fine KPs, elevated IOP, open angles on gonioscopy, without posterior synechiae or posterior uveitis, with the attack lasting few days to weeks."
+        },
+        {
+          "src": "S7",
+          "quote": "Posner-Schlossman syndrome, or glaucomatocyclitic crisis, is a unilateral ocular condition characterized by recurrent attacks of nongranulomatous anterior uveitis and raised intraocular pressure that can result in chronic secondary glaucoma."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The most common age group at diagnosis is 31 to 40 years. In one large study, 36.51% of patients were in this age group.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most common age group of the patients was 31–40 years (n = 46; 36.51%), followed by 21–30 years (n = 27; 21.43%)."
+        }
+      ],
+      "age": "31 to 40 years",
+      "title": "Most common age at diagnosis"
+    },
+    {
+      "text": "It is rare in children and in people over 60, but it can still happen at any age. In the same study, 1.53% of patients were under 20 and 20.61% were over 50.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The occurrence of PSS in children or those above 60 years of age is rare. The study in China, however, found a significant number of patients (12%) in the age group above 60 years of age. In our dataset, 1.53% of patients were under 20 years of age and 20.61% were above the age of 50 years. Therefore, a diagnosis of PSS cannot be excluded based on age."
+        }
+      ],
+      "age": "Under 20 or over 50",
+      "title": "Less common but possible"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition affects the front of the eye, causing inflammation and high pressure. It can lead to glaucoma, and in some cases cataracts.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Posner-Schlossman syndrome, or glaucomatocyclitic crisis, is a unilateral ocular condition characterized by recurrent attacks of nongranulomatous anterior uveitis and raised intraocular pressure that can result in chronic secondary glaucoma."
+        },
+        {
+          "src": "S3",
+          "quote": "Among the 130 eyes, cataract was seen in 10 (7.69%) eyes and glaucoma in 41 (31.54%) eyes."
+        }
+      ],
+      "part": "Eye",
+      "name": "Eye"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is mainly based on the pattern of symptoms: repeated attacks of inflammation with high pressure, and a normal-looking eye between attacks.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Diagnosis is largely clinical, with aqueous and blood sampling aiding the identification of any underlying infectious cause."
+        },
+        {
+          "src": "S2",
+          "quote": "Patients present with blurred vision, show minimal anterior chamber activity, and raised intraocular pressure (IOP). Corneal edema may cause colored halos. The condition tends to be recurrent, usually responding to a topical steroid and ocular hypotensives. The eyes appear normal between attacks."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests or a sample of fluid from the eye can help check for an underlying infectious cause. Other causes of eye inflammation, such as tuberculosis or syphilis, are ruled out with a skin test, blood tests, and a chest X-ray.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Other causes of uveitis were ruled out by certain investigations: tuberculin skin test, chest X-ray, venereal disease research laboratory test (VDRL), fluorescent treponemal antibody absorption test (FTA-ABS), IgG for toxoplasmosis, and serum angiotensin-converting enzyme (ACE) test."
+        },
+        {
+          "src": "S7",
+          "quote": "Diagnosis is largely clinical, with aqueous and blood sampling aiding the identification of any underlying infectious cause."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Doctors rule out conditions like tuberculosis, syphilis, toxoplasmosis, and sarcoidosis with a skin test, blood tests, and a chest X-ray.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Other causes of uveitis were ruled out by certain investigations: tuberculin skin test, chest X-ray, venereal disease research laboratory test (VDRL), fluorescent treponemal antibody absorption test (FTA-ABS), IgG for toxoplasmosis, and serum angiotensin-converting enzyme (ACE) test."
+        }
+      ],
+      "name": "Other causes of eye inflammation"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Eye drops to lower pressure, such as beta-blockers, carbonic anhydrase inhibitors, or alpha agonists, are used during an attack. Most cases also need a tablet called acetazolamide to bring the pressure down.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Topical beta-blockers, carbonic anhydrase inhibitors (CAIs), and/or alpha agonists, or a combination of these, are used to curb the rise in IOP, with most cases requiring oral CAIs."
+        },
+        {
+          "src": "S3",
+          "quote": "At presentation 108 patients (83.08%) were on oral acetazolamide."
+        }
+      ],
+      "name": "Pressure-lowering eye drops and tablets",
+      "use": "To lower eye pressure during an attack",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Steroid eye drops reduce the inflammation in the front of the eye. They are usually given for one to two months.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Topical steroids cause reduction of the uveitis/trabeculitis, but they are unlikely to reduce the rate of recurrence."
+        },
+        {
+          "src": "S3",
+          "quote": "Steroids were prescribed in the majority of cases for 1 or 2 months, with 51 eyes (39.23%) for a duration of 1 month and 52 eyes (40%) for a duration of 2 months."
+        }
+      ],
+      "name": "Steroid eye drops",
+      "use": "To reduce inflammation",
+      "watch": "They are unlikely to stop the attacks from coming back.",
+      "standing": "In use"
+    },
+    {
+      "text": "Antiviral drops or tablets, such as ganciclovir or acyclovir, may be used if a virus is suspected. A study found that ganciclovir drops helped control relapses and reduced the need for long-term steroid drops.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "2% GCV solutions worked effectively on PSS relapse with corticosteroids and anti-glaucoma agents. In patients suspected of CMV infection, proper GCV could reduce the chance of corticosteroid dependence."
+        },
+        {
+          "src": "S3",
+          "quote": "Oral antivirals prescribed included acyclovir in 16 patients (12.31%), valaciclovir in six patients (4.62%), and ganciclovir in one patient (0.77%)."
+        }
+      ],
+      "name": "Antiviral medicine",
+      "use": "To treat a suspected viral cause and reduce relapses",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Trabeculectomy is a filtering surgery used to control raised intraocular pressure. In one large study, 6.92% of eyes needed this surgery. A small case report of one person found good pressure control for over four years after surgery.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Among the 130 eyes, trabeculectomy was performed in nine (6.92%) eyes and cataract surgery in five (3.85%) eyes."
+        },
+        {
+          "src": "S2",
+          "quote": "We present a patient who had bilateral Posner-Schlossman syndrome and underwent filtering surgery to control raised intraocular pressure in both eyes. During the follow up of more than 4 years, the control of IOP was good and he had no further attacks."
+        }
+      ],
+      "name": "Trabeculectomy",
+      "use": "To control pressure when drops are not enough",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The eye looks normal between attacks, and follow-up is important.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The eyes appear normal between attacks."
+        },
+        {
+          "src": "S3",
+          "quote": "This brings to the fore the importance of following up on these patients."
+        }
+      ],
+      "title": "Regular follow-up"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Do antivirals help?",
+      "a": {
+        "text": "Some studies suggest antivirals help control relapses and reduce steroid use.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "2% GCV solutions worked effectively on PSS relapse with corticosteroids and anti-glaucoma agents. In patients suspected of CMV infection, proper GCV could reduce the chance of corticosteroid dependence."
+          }
+        ]
+      },
+      "b": {
+        "text": "Others say there is still a lack of high-quality evidence, and long-term trials are needed.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "We agree with the authors that there is still a lack of high-quality evidence regarding the role of antiviral treatment in PSS, especially its long-term role and role in reducing recurrences. Long-term trials are still the need of the hour to address all these queries."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the most likely cause of my eye pressure rise?",
+        "Do I need a test to check for a virus in my eye?",
+        "How often will I need to come back for checks?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How long will I need to use each eye drop?",
+        "What are the signs that an attack is coming back?",
+        "Should I be worried if my vision blurs between attacks?"
+      ]
+    },
+    {
+      "when": "Planning ahead",
+      "qs": [
+        "What is my risk of developing glaucoma?",
+        "When would surgery be considered, and what are the options?",
+        "Can I drive or work normally between attacks?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is still debated, varying from infections to autonomic dysregulation and vascular abnormalities.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The etiology of this rare pathology is still debatable, varying from infections (autoimmune or allergy-induced) to autonomic dysregulation and vascular abnormalities."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how antivirals affect the long-term course of the condition, and whether they can prevent attacks from coming back.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We agree with the authors that there is still a lack of high-quality evidence regarding the role of antiviral treatment in PSS, especially its long-term role and role in reducing recurrences. Long-term trials are still the need of the hour to address all these queries."
+        }
+      ]
+    },
+    {
+      "text": "The exact link between cytomegalovirus and the condition is not fully proven. A review found that about 44.5% of patients had evidence of the virus, but the causal relationship needs more exploration.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The pooled prevalence of CMV infection in patients with PSS was 44.5 % (95 % CI: 36.2 %-53.1 %; I 2 = 73.9 %)."
+        },
+        {
+          "src": "S8",
+          "quote": "We highlight the prevalence and clinical outcomes of CMV infection in patients with PSS. The causal relationship between CMV infection and PSS requires exploration to inform effective diagnosis and treatment strategies."
+        }
+      ]
+    }
+  ]
+}

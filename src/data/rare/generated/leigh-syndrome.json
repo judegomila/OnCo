@@ -1,0 +1,578 @@
+{
+  "orpha": "506",
+  "slug": "leigh-syndrome",
+  "name": "Leigh syndrome",
+  "synonyms": [
+    "Infantile subacute necrotizing encephalopathy",
+    "Leigh disease"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:506",
+      "url": "https://www.orpha.net/en/disease/detail/506",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ruhoy 2014: The genetics of Leigh syndrome and its implications for clinical practice and risk management",
+      "url": "https://doi.org/10.2147/tacg.s46176",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Chen 2018: Management of Leigh syndrome: Current status and new insights",
+      "url": "https://doi.org/10.1111/cge.13139",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Serhat 2013: Anesthetic management of a pediatric patient with Leigh syndrome",
+      "url": "https://doi.org/10.1016/s0034-7094(13)70219-8",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Katkevica 2021: Two Cases of Leigh Syndrome in One Family: Diagnostic Challenges and Clinical Management Experience in Latvia",
+      "url": "https://doi.org/10.1155/2021/5266820",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Lake 2016: Leigh syndrome: One disorder, more than 75 monogenic causes",
+      "url": "https://doi.org/10.1002/ana.24551",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Schubert 2020: Molecular basis of Leigh syndrome: a current look",
+      "url": "https://doi.org/10.1186/s13023-020-1297-9",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Gerards 2016: Leigh syndrome: Resolving the clinical and genetic heterogeneity paves the way for treatment options",
+      "url": "https://doi.org/10.1016/j.ymgme.2015.12.004",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "van 2022: Ndufs4 knockout mouse models of Leigh syndrome: pathophysiology and intervention",
+      "url": "https://doi.org/10.1093/brain/awab426",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Ortigoza-Escobar 2016: Ndufs4 related Leigh syndrome: A case report and review of the literature",
+      "url": "https://doi.org/10.1016/j.mito.2016.04.001",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Rahman 2023: Leigh syndrome",
+      "url": "https://doi.org/10.1016/b978-0-12-821751-1.00015-4",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Bonfante 2016: The neuroimaging of Leigh syndrome: case series and review of the literature",
+      "url": "https://doi.org/10.1007/s00247-015-3523-5",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Chang 2020: A meta-analysis and systematic review of Leigh syndrome: clinical manifestations, respiratory chain enzyme complex deficiency, and gene mutations",
+      "url": "https://doi.org/10.1097/md.0000000000018634",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Martinelli 2012: EPI-743 reverses the progression of the pediatric mitochondrial disease--genetically defined Leigh Syndrome",
+      "url": "https://doi.org/10.1016/j.ymgme.2012.09.007",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Ortigoza-Escobar 2016: Free-thiamine is a potential biomarker of thiamine transporter-2 deficiency: a treatable cause of Leigh syndrome",
+      "url": "https://doi.org/10.1093/brain/awv342",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Zilber 2023: Leigh syndrome global patient registry: uniting patients and researchers worldwide",
+      "url": "https://doi.org/10.1186/s13023-023-02886-0",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Hao 2013: Mitochondrial DNA haplogroup Y is associated to Leigh syndrome in Chinese population",
+      "url": "https://doi.org/10.1016/j.gene.2012.10.054",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Ohtake 2026: A phase III double-blind, placebo-controlled, randomized withdrawal trial of 5‑aminolevulinic acid hydrochloride with sodium ferrous citrate for efficacy and safety in patients diagnosed as Leigh syndrome",
+      "url": "https://doi.org/10.1371/journal.pone.0332283",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Leigh syndrome is a rare inherited disorder that damages the brain and nerves by stopping cells from making energy. It usually starts in infancy, causing weakness, loss of skills, and breathing problems, though it can appear at any age.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Leigh syndrome, also referred to as subacute necrotizing encephalomyelopathy, is a severe, early-onset neurodegenerative disorder that is relentlessly progressive and devastating to both the patient and the patient's family."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: All ages."
+      },
+      {
+        "src": "S6",
+        "quote": "Leigh syndrome (LS) is a rare disease caused by abnormalities of mitochondrial energy generation. The central nervous system is most frequently affected, with psychomotor underdevelopment, seizures, nystagmus, ophthalmoparesis, optic atrophy, ataxia, dystonia, or respiratory failure."
+      },
+      {
+        "src": "S17",
+        "quote": "Leigh syndrome (also called Leigh disease or subacute necrotizing encephalomyelopathy) is a rare inherited neurometabolic disorder, which affects the central nervous system."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Leigh syndrome is a neurodegenerative disorder caused by damage in mitochondrial energy production. It is genetically heterogeneous, with more than 75 genes identified that can cause the condition, affecting both nuclear and mitochondrial DNA.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Leigh syndrome is the most common pediatric presentation of mitochondrial disease. This neurodegenerative disorder is genetically heterogeneous, and to date pathogenic mutations in >75 genes have been identified, encoded by 2 genomes (mitochondrial and nuclear)."
+        },
+        {
+          "src": "S10",
+          "quote": "Leigh Syndrome (OMIM 256000) is a heterogeneous neurologic disorder due to damage in mitochondrial energy production that usually starts in early childhood."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by symmetrical lesions in the basal ganglia or brainstem on MRI. Some patients with specific genetic defects may show improvement with targeted treatments like thiamine.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Despite the high genetic heterogeneity of Leigh syndrome, patients present with identical, symmetrical lesions in the basal ganglia or brainstem on MRI, while additional clinical manifestations and age of onset varies from case to case."
+        },
+        {
+          "src": "S20",
+          "quote": "As opposed to other causes of Leigh syndrome, early administration of thiamine and biotin has a dramatic and immediate clinical effect."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be confirmed using combined enzymatic and genetic analyses. Next-generation sequencing has improved the ability to identify the specific genetic cause.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The Next Generation Sequencing (NGS) advance represented a breakthrough in molecular biology allowing simultaneous gene analysis giving short-time results and increasing the variants underlying this syndrome, counting over 75 monogenic causes related so far."
+        },
+        {
+          "src": "S17",
+          "quote": "Diagnosis of Leigh syndrome could be confirmed using combined enzymatic and genetic analyses."
+        }
+      ]
+    },
+    {
+      "text": "Currently, there is no general cure for Leigh syndrome, and it is unresponsive to many treatments. However, research into gene-based personalized treatments is ongoing, with some case reports showing that supplements can improve the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Currently, LS is incurable and unresponsive to many treatments, although some case reports indicate that supplements can improve the condition."
+        },
+        {
+          "src": "S11",
+          "quote": "Timely, gene-based personalized treatment may become an important strategy in rare, genetically heterogeneous disorders like Leigh syndrome, stressing the importance of early genetic diagnosis and identification of new genes/pathways."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genetic causes",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Known genetic causes, including defects of 16 mitochondrial DNA (mtDNA) genes and approaching 100 nuclear genes, are categorized into disorders of subunits and assembly factors of the five oxidative phosphorylation enzymes, disorders of pyruvate metabolism and vitamin and cofactor transport and metabolism, disorders of mtDNA maintenance, and defects of mitochondrial gene expression, protein quality control, lipid remodeling, dynamics, and toxicity."
+        }
+      ],
+      "value": "16 mitochondrial DNA genes and approaching 100 nuclear genes"
+    },
+    {
+      "text": "Typical onset",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Most patients present with symptoms between the ages of three and twelve months, but adult onset Leigh syndrome has also been described."
+        }
+      ],
+      "value": "3 to 12 months"
+    },
+    {
+      "text": "Common brain findings",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "MR findings include lesions in the brainstem in 9 children (53%), basal ganglia in 13 (76%), thalami in 4 (24%) and dentate nuclei in 2 (12%), and global atrophy in 2 (12%)."
+        }
+      ],
+      "value": "Basal ganglia and brainstem"
+    },
+    {
+      "text": "Incidence",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Leigh syndrome is a neurodegenerative disorder with an incidence of 1 : 40,000 live births."
+        }
+      ],
+      "value": "1 in 40,000 live births"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Respiratory failure is a common and serious complication that can lead to death.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The cause of death is most often respiratory failure, but there are a whole host of complications, including refractory seizures, that may further complicate morbidity and mortality."
+        }
+      ],
+      "sign": "Breathing difficulties or failure"
+    }
+  ],
+  "how": [
+    {
+      "text": "A genetic mutation in either the nuclear or mitochondrial DNA affects the mitochondria, the energy-producing parts of the cell.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Mitochondria are small cellular constituents that generate cellular energy (ATP) by oxidative phosphorylation (OXPHOS). Dysfunction of these organelles is linked to a heterogeneous group of multisystemic disorders, including diabetes, cancer, ageing-related pathologies and rare mitochondrial diseases."
+        },
+        {
+          "src": "S9",
+          "quote": "Leigh syndrome is the most common pediatric presentation of mitochondrial disease. This neurodegenerative disorder is genetically heterogeneous, and to date pathogenic mutations in >75 genes have been identified, encoded by 2 genomes (mitochondrial and nuclear)."
+        }
+      ]
+    },
+    {
+      "text": "The disease is attributed to the ultimate failure of the mitochondrial respiratory chain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Attributed to the ultimate failure of the mitochondrial respiratory chain, once it starts, the disease often results in the regression of both mental and motor skills, leading to disability and rapid progression to death."
+        }
+      ]
+    },
+    {
+      "text": "The central nervous system is most frequently affected.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Leigh syndrome (LS) is a rare disease caused by abnormalities of mitochondrial energy generation. The central nervous system is most frequently affected, with psychomotor underdevelopment, seizures, nystagmus, ophthalmoparesis, optic atrophy, ataxia, dystonia, or respiratory failure."
+        }
+      ]
+    },
+    {
+      "text": "Bilateral symmetrical lesions typically extend from the basal ganglia and thalamus through brainstem structures.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Bilateral symmetrical lesions, typically extending from the basal ganglia and thalamus through brainstem structures to the posterior columns of the spinal cord, are characterized microscopically by capillary proliferation, gliosis, severe neuronal loss, and relative preservation of astrocytes."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Most children show symptoms between three and twelve months of age.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Most patients present with symptoms between the ages of three and twelve months, but adult onset Leigh syndrome has also been described."
+        }
+      ],
+      "age": "3-12 months",
+      "title": "Infancy"
+    },
+    {
+      "text": "The disease is usually diagnosed within the first year of life, though some cases have evidence of in utero presentation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although the disease is usually diagnosed within the first year of life, it is important to note that recent studies reveal phenotypic heterogeneity, with some patients having evidence of in utero presentation and others having adult-onset symptoms."
+        }
+      ],
+      "age": "First year of life",
+      "title": "Early childhood"
+    },
+    {
+      "text": "While most cases start in infancy, adult-onset Leigh syndrome has also been described.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Most patients present with symptoms between the ages of three and twelve months, but adult onset Leigh syndrome has also been described."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Late onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain and nerves are the most commonly affected, leading to developmental delay, seizures, and movement problems.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The central nervous system is most frequently affected, with psychomotor underdevelopment, seizures, nystagmus, ophthalmoparesis, optic atrophy, ataxia, dystonia, or respiratory failure."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Central nervous system"
+    },
+    {
+      "text": "The heart can be affected, sometimes causing a thickened heart muscle (hypertrophic cardiomyopathy).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypertrophic cardiomyopathy: Frequent (79-30%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Cardiovascular system"
+    },
+    {
+      "text": "Optic atrophy is a frequent feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Optic atrophy: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The muscles can become weak or show signs of damage (myopathy).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Myopathy: Occasional (29-5%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis can be confirmed using combined enzymatic and genetic analyses.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Diagnosis of Leigh syndrome could be confirmed using combined enzymatic and genetic analyses."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing, particularly next-generation sequencing, is used to identify the specific gene involved.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The Next Generation Sequencing (NGS) advance represented a breakthrough in molecular biology allowing simultaneous gene analysis giving short-time results and increasing the variants underlying this syndrome, counting over 75 monogenic causes related so far."
+        }
+      ]
+    },
+    {
+      "text": "A lack of visible brain lesions on an MRI does not rule out the diagnosis, as lesions can evolve over time.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Lesions in Leigh syndrome evolve over time and a lack of visible lesions does not exclude the diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Leigh syndrome can be mistaken for other neurological diseases.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Following cases brought some hypothesis to explain the cause due to similarity to other neurological diseases and led to further investigation for metabolic diseases."
+        }
+      ],
+      "name": "Other neurological diseases"
+    },
+    {
+      "text": "It can also be confused with other metabolic disorders.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Following cases brought some hypothesis to explain the cause due to similarity to other neurological diseases and led to further investigation for metabolic diseases."
+        }
+      ],
+      "name": "Metabolic diseases"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Thiamine can be used to treat a specific, treatable form of Leigh syndrome called thiamine transporter-2 deficiency.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Thiamine transporter-2 deficiency is caused by mutations in the SLC19A3 gene. As opposed to other causes of Leigh syndrome, early administration of thiamine and biotin has a dramatic and immediate clinical effect."
+        }
+      ],
+      "name": "Thiamine",
+      "use": "For thiamine transporter-2 deficiency, a treatable cause of Leigh syndrome",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "EPI-743 is a medicine that may help children with a confirmed genetic form of Leigh syndrome. In compassionate use cases and an FDA Expanded Access protocol, children showed objective signs of neurologic and neuromuscular improvement.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "In compassionate use cases and in an FDA Expanded Access protocol, children with Leigh syndrome treated with EPI-743 demonstrated objective signs of neurologic and neuromuscular improvement."
+        }
+      ],
+      "name": "EPI-743",
+      "use": "For genetically confirmed Leigh syndrome",
+      "watch": "It is not yet a standard treatment and is being studied in clinical trials.",
+      "standing": "In trials"
+    },
+    {
+      "text": "SPP-004 is a mix of 5-aminolevulinic acid hydrochloride and sodium ferrous citrate. In a trial, it may keep helping patients who first got better.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "A phase III, double-blind, placebo-controlled, randomized withdrawal trial of SPP‑004 (5‑aminolevulinic acid hydrochloride and sodium ferrous citrate) was conducted to confirm the efficacy and safety of SPP-004 for maintenance of clinical response in patients diagnosed with Leigh syndrome (LS) showing central nervous system disorders."
+        },
+        {
+          "src": "S28",
+          "quote": "These findings suggest that SPP-004 is safe and may provide therapeutic effect for LS patients who achieved an initial clinical response."
+        }
+      ],
+      "name": "SPP-004",
+      "use": "For maintenance of clinical response in Leigh syndrome",
+      "watch": "It is only effective for patients who have already shown an initial response to the treatment.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Supportive management options are available.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "An approach to diagnosis is presented, together with known treatable causes and an overview of current supportive management options and emerging therapies on the horizon."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To manage symptoms and complications",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Leigh syndrome can be inherited in several ways, including autosomal recessive, mitochondrial, and X-linked recessive patterns.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive, Mitochondrial inheritance, X-linked recessive."
+        }
+      ],
+      "q": "How is Leigh syndrome inherited?"
+    },
+    {
+      "text": "The condition can be inherited in different ways, including autosomal recessive, mitochondrial, and X-linked recessive inheritance.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive, Mitochondrial inheritance, X-linked recessive."
+        }
+      ],
+      "q": "What is the chance of my child having Leigh syndrome?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Families of children with Leigh syndrome report a high disease burden but also describe having a good quality of life and being resilient, though they experience significant stress.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Results show a high disease burden, but a relatively short time to diagnosis. Despite the challenges faced by families impacted by Leigh syndrome, participants, in general, are described as having a good quality of life and caregivers are overall resilient, while also reporting a significant amount of stress."
+        }
+      ],
+      "title": "Family life"
+    },
+    {
+      "text": "The disease is progressive and can lead to a loss of movement and mental abilities, leading to disability.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "once it starts, the disease often results in the regression of both mental and motor skills, leading to disability and rapid progression to death."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How many genes cause Leigh syndrome?",
+      "a": {
+        "text": "Some sources state that over 75 genes have been identified as causes of Leigh syndrome.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "Leigh syndrome is the most common pediatric presentation of mitochondrial disease. This neurodegenerative disorder is genetically heterogeneous, and to date pathogenic mutations in >75 genes have been identified, encoded by 2 genomes (mitochondrial and nuclear)."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other, more recent sources suggest the number is even higher, with over 100 separate monogenic disorders now recognized.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "Over the last six decades it has emerged that this complex neurodegenerative disorder encompasses more than 100 separate monogenic disorders associated with enormous clinical and biochemical heterogeneity."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific gene is causing my child's Leigh syndrome?",
+        "Is this a treatable form of the disease?",
+        "What kind of genetic testing should we do for other family members?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the goals of the current treatment plan?",
+        "Are there any clinical trials my child might be eligible for?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What should we watch for that would mean we need to go to the hospital?",
+        "How can we support my child's development and quality of life?",
+        "What kind of support is available for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is a poor correlation between the genetic cause and the symptoms or disease course.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The genetic causes of Leigh syndrome are heterogeneous, with a poor correlation between the phenotype and genotype."
+        }
+      ]
+    },
+    {
+      "text": "The exact role of mitochondrial DNA background in the development of the disease is not fully understood.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "Although Leigh syndrome (LS) is a well characterized clinical mitochondrial disorder; the exact mutation is not found in all cases and it is not clear whether matrilineal background has contributed to this disease."
+        }
+      ]
+    }
+  ]
+}

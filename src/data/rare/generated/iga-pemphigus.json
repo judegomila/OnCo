@@ -1,0 +1,361 @@
+{
+  "orpha": "555905",
+  "slug": "iga-pemphigus",
+  "name": "IgA pemphigus",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:555905",
+      "url": "https://www.orpha.net/en/disease/detail/555905",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Cetkovská 2014: Management of a pemphigus with IgA and IgG antibodies and coexistent lung cancer",
+      "url": "https://doi.org/10.1111/dth.12126",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Kridin 2020: IgA pemphigus: A systematic review",
+      "url": "https://doi.org/10.1016/j.jaad.2019.11.059",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Manjaly 2024: Superficial and Bullous Neutrophilic Dermatoses: Sneddon-Wilkinson, IgA Pemphigus, and Bullous Lupus",
+      "url": "https://doi.org/10.1016/j.det.2023.08.010",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Koga 2023: Subcorneal pustular dermatosis-type IgA pemphigus associated with multiple myeloma: A case report and literature review",
+      "url": "https://doi.org/10.1111/1346-8138.16516",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "IgA pemphigus is a rare condition where the body's immune system attacks the skin. This causes blisters and sores filled with pus. It can happen at any age.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Age of onset: All ages."
+      },
+      {
+        "src": "S5",
+        "quote": "Immunoglobulin A (IgA) pemphigus, also known as intercellular IgA dermatosis, is a rare autoimmune bullous disease presenting with IgA anti-keratinocyte cell surface autoantibodies."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "IgA pemphigus is a rare autoimmune blistering disease characterized by the presence of IgA autoantibodies against keratinocytes. It often presents with vesicles, pustules, and circinate plaques.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Immunoglobulin A (IgA) pemphigus, also known as intercellular IgA dermatosis, is a rare autoimmune bullous disease presenting with IgA anti-keratinocyte cell surface autoantibodies."
+        },
+        {
+          "src": "S3",
+          "quote": "Most patients presented with vesicles (80.8%), pustules (75.0%), and circinate plaques (63.6%)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is associated with internal malignancies, including monoclonal IgA gammopathy and lung cancer. A subset of patients with both IgA and IgG antibodies has also been described.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Both IgA and IgA/IgG pemphigus have been associated with internal malignancies. Above all, monoclonal IgA gammopathy in patients with IgA pemphigus has been reported, and lung cancers in association with IgA/IgG pemphigus have been described."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is typically confirmed by direct immunofluorescence showing intercellular IgA deposition. However, some patients may have negative immunofluorescence results for years.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "IgA pemphigus is distinguished from SWD by positive direct immunofluorescence showing intercellular IgA deposition."
+        },
+        {
+          "src": "S5",
+          "quote": "Direct and indirect immunofluorescence were still negative 3 years and 7 months later."
+        }
+      ]
+    },
+    {
+      "text": "Treatment often involves dapsone and corticosteroids. In cases associated with multiple myeloma, treating the underlying blood disorder can also resolve the skin lesions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Oral dapsone and corticosteroids were the mostly commonly used treatments."
+        },
+        {
+          "src": "S5",
+          "quote": "Daratumumab, lenalidomide, and dexamethasone (DLd) therapy was effective for both the MM and the skin lesions, resulting in negative results on Dsg1/3 and Dsc1-3 IgA ELISAs."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "All ages"
+    },
+    {
+      "text": "Most common skin finding",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most patients presented with vesicles (80.8%), pustules (75.0%), and circinate plaques (63.6%)."
+        }
+      ],
+      "value": "Vesicles (80.8%)"
+    },
+    {
+      "text": "Diagnostic marker",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Intercellular deposition of IgA was noted in almost all patients (97.0%), and the remaining 3.0% of patients had IgA positivity on indirect immunofluorescence or enzyme-linked immunosorbent assay confirming the diagnosis."
+        }
+      ],
+      "value": "Intercellular IgA deposition"
+    },
+    {
+      "text": "Associated conditions",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "IgA gammopathy and ulcerative colitis were associated with IgA pemphigus in 9.5% and 6.6% patients, respectively."
+        }
+      ],
+      "value": "IgA gammopathy (9.5%)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The immune system makes IgA antibodies. These target the surface of skin cells, called keratinocytes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Immunoglobulin A (IgA) pemphigus, also known as intercellular IgA dermatosis, is a rare autoimmune bullous disease presenting with IgA anti-keratinocyte cell surface autoantibodies."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, the condition is linked to an underlying blood or immune disorder, such as multiple myeloma.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Concomitant lymphoproliferative disorders have been reported in IgA pemphigus, including IgA monoclonal gammopathy of undetermined significance and IgA type multiple myeloma (MM)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can begin at any age, with a mean age of 51.5 years in a review of 137 patients.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S3",
+          "quote": "A total of 119 eligible studies, comprising 137 patients with IgA pemphigus with a mean age of 51.5 ± 21.0 years, were included."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin is the primary area affected, with blisters, pustules, and plaques appearing on the trunk and extremities.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of IgA pemphigus may be considered in patients presenting with vesiculopustular eruption and circinate plaques with truncal and extremity involvement."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The mouth can also be affected, with blisters forming on the oral mucosa.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Oral mucosal blisters: Frequent (79-30%)."
+        }
+      ],
+      "part": "Mouth",
+      "name": "Mouth"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A special test called direct immunofluorescence is used to diagnose it. This test shows IgA between the skin cells.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "IgA pemphigus is distinguished from SWD by positive direct immunofluorescence showing intercellular IgA deposition."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests can find IgA antibodies, but they are not always there.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "IgA circulating intercellular antibodies were detected in only 66.7% patients."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Sneddon-Wilkinson disease (SWD) can look very similar. It also causes groups of soft, pus-filled sores. Doctors tell it apart from IgA pemphigus by checking for IgA between the skin cells. In SWD, this test is negative.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Both SWD and IgA pemphigus present with grouped flaccid pustules and have epidermal involvement; it is unclear whether they are distinct or exist on a spectrum of the same disease. IgA pemphigus is distinguished from SWD by positive direct immunofluorescence showing intercellular IgA deposition."
+        }
+      ],
+      "name": "Sneddon-Wilkinson disease"
+    },
+    {
+      "text": "Bullous systemic lupus erythematosus (BSLE) is another condition that causes blisters. It is different because a special test shows IgG along the line where the top and middle layers of skin meet.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "BSLE presents with tense bullae, dermal neutrophilic infiltrate, and direct immunofluorescence showing linear IgG deposition along the dermal-epidermal junction."
+        }
+      ],
+      "name": "Bullous systemic lupus erythematosus"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Dapsone is a medicine used to treat IgA pemphigus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "IgA pemphigus can be successfully treated with dapsone, whereas therapeutic management of IgG/IgA pemphigus is not well established yet."
+        }
+      ],
+      "name": "Dapsone",
+      "use": "Treatment of IgA pemphigus",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Corticosteroids are also commonly used to manage the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Oral dapsone and corticosteroids were the mostly commonly used treatments."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Treatment of IgA pemphigus",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If IgA pemphigus is linked to multiple myeloma, treating the myeloma with drugs like daratumumab, lenalidomide, and dexamethasone can also clear the skin sores.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Daratumumab, lenalidomide, and dexamethasone (DLd) therapy was effective for both the MM and the skin lesions, resulting in negative results on Dsg1/3 and Dsc1-3 IgA ELISAs."
+        }
+      ],
+      "name": "Daratumumab, lenalidomide, and dexamethasone",
+      "use": "Treatment of IgA pemphigus associated with multiple myeloma",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "IgA pemphigus is not passed from parents to children in a typical genetic way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can cause significant itching and pain.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pruritus: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pain: Frequent (79-30%)."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm IgA pemphigus?",
+        "Could my symptoms be caused by a similar condition like Sneddon-Wilkinson disease?",
+        "How often should I have skin biopsies or blood tests to monitor the disease?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the side effects of dapsone and corticosteroids?",
+        "How will we know if the treatment is working?",
+        "Are there any new treatments or clinical trials I should know about?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "Do I need to be checked for other conditions like multiple myeloma or lung cancer?",
+        "What should I do if my symptoms get worse or don't go away?",
+        "How can I manage the itching and pain at home?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known if Sneddon-Wilkinson disease and IgA pemphigus are separate conditions or part of the same disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "it is unclear whether they are distinct or exist on a spectrum of the same disease."
+        }
+      ]
+    },
+    {
+      "text": "The exact link between IgA pemphigus and IgA type multiple myeloma is not fully understood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The association between IgA pemphigus and IgA type multiple myeloma remains unclear, and only seven cases including the present case have been reported."
+        }
+      ]
+    }
+  ]
+}

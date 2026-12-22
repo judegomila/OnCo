@@ -1,0 +1,688 @@
+{
+  "hub": "hepatotoxicity",
+  "orpha": "890",
+  "slug": "hepatic-veno-occlusive-disease",
+  "name": "Hepatic veno-occlusive disease",
+  "synonyms": [
+    "Sinusoidal obstruction syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:890",
+      "url": "https://www.orpha.net/en/disease/detail/890",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Dignan 2013: BCSH/BSBMT guideline: diagnosis and management of veno-occlusive disease (sinusoidal obstruction syndrome) following haematopoietic stem cell transplantation",
+      "url": "https://doi.org/10.1111/bjh.12558",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Zhuge 2019: Expert consensus on the clinical management of pyrrolizidine alkaloid-induced hepatic sinusoidal obstruction syndrome",
+      "url": "https://doi.org/10.1111/jgh.14612",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Ruutu 2023: Current incidence, severity, and management of veno-occlusive disease/sinusoidal obstruction syndrome in adult allogeneic HSCT recipients: an EBMT Transplant Complications Working Party study",
+      "url": "https://doi.org/10.1038/s41409-023-02077-2",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Skeens 2016: High Variability in the Reported Management of Hepatic Veno-Occlusive Disease in Children after Hematopoietic Stem Cell Transplantation",
+      "url": "https://doi.org/10.1016/j.bbmt.2016.07.011",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Dalle 2016: Hepatic Veno-Occlusive Disease after Hematopoietic Stem Cell Transplantation: Risk Factors and Stratification, Prophylaxis, and Treatment",
+      "url": "https://doi.org/10.1016/j.bbmt.2015.09.024",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Corbacioglu 2019: Risk Factors for Development of and Progression of Hepatic Veno-Occlusive Disease/Sinusoidal Obstruction Syndrome",
+      "url": "https://doi.org/10.1016/j.bbmt.2019.02.018",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Valla 2016: Sinusoidal obstruction syndrome",
+      "url": "https://doi.org/10.1016/j.clinre.2016.01.006",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Yang 2019: Pyrrolizidine alkaloids-induced hepatic sinusoidal obstruction syndrome: Pathogenesis, clinical manifestations, diagnosis, treatment, and outcomes",
+      "url": "https://doi.org/10.3748/wjg.v25.i28.3753",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Teschke 2021: Metabolic Toxification of 1,2-Unsaturated Pyrrolizidine Alkaloids Causes Human Hepatic Sinusoidal Obstruction Syndrome: The Update",
+      "url": "https://doi.org/10.3390/ijms221910419",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Richardson 2017: Defibrotide for the treatment of hepatic veno-occlusive disease/sinusoidal obstruction syndrome with multiorgan failure",
+      "url": "https://doi.org/10.2217/ijh-2017-0015",
+      "kind": "review"
+    },
+    "S23": {
+      "label": "Ohashi 2000: The Japanese multicenter open randomized trial of ursodeoxycholic acid prophylaxis for hepatic veno-occlusive disease after stem cell transplantation",
+      "url": "https://doi.org/10.1002/(sici)1096-8652(200005)64:1<32::aid-ajh6>3.0.co;2-n",
+      "kind": "study"
+    },
+    "S31": {
+      "label": "Grupp 2023: Defibrotide plus best standard of care compared with best standard of care alone for the prevention of sinusoidal obstruction syndrome (HARMONY): a randomised, multicentre, phase 3 trial",
+      "url": "https://doi.org/10.1016/s2352-3026(23)00011-x",
+      "kind": "study"
+    },
+    "S32": {
+      "label": "Al 2008: Successful treatment of hepatic veno-occlusive disease after myeloablative allogeneic hematopoietic stem cell transplantation by early administration of a short course of methylprednisolone",
+      "url": "https://doi.org/10.1038/sj.bmt.1705896",
+      "kind": "study"
+    },
+    "S35": {
+      "label": "NCT05987124: Defibrotide Dose-escalation for SOS Post-HSCT",
+      "url": "https://clinicaltrials.gov/study/NCT05987124",
+      "kind": "trial"
+    },
+    "S37": {
+      "label": "FDA label: DEFITELIO",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c3db989-d7ad-41ed-9ebf-698dcf6c24ec",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Hepatic veno-occlusive disease, also called sinusoidal obstruction syndrome, is damage to the tiny blood vessels inside the liver. It can happen after stem cell treatment or after eating plants with certain poisons.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Hepatic veno-occlusive disease. ORPHA:890. Also called: Sinusoidal obstruction syndrome."
+      },
+      {
+        "src": "S13",
+        "quote": "Such entities include: (i) liver disease related to pyrrolizidine alcaloids; (ii) liver injury related to conditioning for hematopoietic stem cell transplantation"
+      },
+      {
+        "src": "S13",
+        "quote": "Sinusoidal obstruction syndrome (SOS) is characterized by damage to small hepatic vessels affecting particularly sinusoidal endothelium."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "This condition blocks the small blood vessels in the liver, causing the liver to swell, fluid to build up in the belly, and yellowing of the skin and eyes. It is not passed down through families.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Sinusoidal obstruction syndrome (SOS) is characterized by damage to small hepatic vessels affecting particularly sinusoidal endothelium."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ascites: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Jaundice: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "In the 2018 European study of 2,886 transplants, 93 people developed it, and most cases were severe or very severe.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Seventy-one centers participated with a total of 2886 allogeneic transplantations and 93 cases of VOD/SOS in 2018."
+        },
+        {
+          "src": "S5",
+          "quote": "The severity grades were: mild 0, moderate 3, severe 29, very severe 35."
+        }
+      ]
+    },
+    {
+      "text": "In that same study, 58% recovered, and 57% were alive at day 100.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "VOD/SOS resolved in 58% of the patients"
+        },
+        {
+          "src": "S5",
+          "quote": "By day 100, 57% of the patients were alive"
+        }
+      ]
+    },
+    {
+      "text": "Defibrotide is the main medicine. It is approved in the United States for people with kidney or lung problems and in Europe for severe cases. It works by helping blood flow and protecting the inner lining of the vessels.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "However, defibrotide is now approved in the USA for treatment of hepatic VOD/SOS with renal or pulmonary dysfunction following HSCT and in the European Union for treatment of severe hepatic VOD/SOS post-HSCT."
+        },
+        {
+          "src": "S18",
+          "quote": "In vitro evidence suggests defibrotide may restore thrombotic-fibrinolytic balance at the endothelial level and protect endothelial cells."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "What it is",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Damaged sinusoids can be associated with a partial or complete occlusion of small hepatic veins, hence the previous denomination of hepatic veno-occlusive disease (VOD)."
+        }
+      ],
+      "value": "Blocked liver veins"
+    },
+    {
+      "text": "Who gets it",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Hepatic veno-occlusive disease (VOD), also known as sinusoidal obstruction syndrome (SOS), can develop in a subset of patients, primarily after myeloablative hematopoietic stem cell transplantation, but it also may occur after reduced-intensity conditioning."
+        }
+      ],
+      "value": "After stem cell treatment"
+    },
+    {
+      "text": "Common signs",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "HSOS is typically manifested as a classical triad of weight gain, painful hepatomegaly, and jaundice."
+        }
+      ],
+      "value": "Weight gain, big liver, jaundice"
+    },
+    {
+      "text": "Main medicine",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Defibrotide has demonstrated significant reduction in VOD/SOS-related mortality and resolved VOD/SOS-related symptoms, with a manageable safety profile."
+        }
+      ],
+      "value": "Defibrotide"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Chemistry from poison harms the thin cells lining the liver's smallest blood channels.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Reactive metabolites derived from PAs form pyrrole-protein adducts that result in toxic destruction of hepatic sinusoidal endothelial cells."
+        }
+      ]
+    },
+    {
+      "text": "Dead lining cells plug the channels.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Emboli of dead sinusoidal lining cells obstruct the sinusoidal ﬂow."
+        }
+      ]
+    },
+    {
+      "text": "Blood can no longer drain out of the liver, so pressure builds up.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "With progressively narrowing venous lumen and reduced sinusoidal venous outflow, post-sinusoidal portal hyper-tension occurred."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "It can happen at any age, from babies to older adults.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Any age"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver enlarges and hurts, and the blood does not clot properly.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abdominal pain: Very frequent (99-80%). Hepatomegaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of coagulation: Frequent (79-30%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Fluid collects in the belly and the person gains weight.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ascites: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Increased body weight: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Belly",
+      "name": "Belly"
+    },
+    {
+      "text": "The kidneys may stop filtering well.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal insufficiency: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Breathing can fail.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Respiratory failure: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Confusion or sleepiness from build-up of toxins is uncommon.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatic encephalopathy: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors look for a set of signs appearing within three weeks of treatment. The most used lists are the Seattle and Baltimore criteria.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is recommended that the diagnosis of veno-occlusive disease (sinusoidal obstruction syndrome) [VOD (SOS)] be based primarily on established clinical criteria (modified Seattle or Baltimore criteria) (1A)."
+        },
+        {
+          "src": "S14",
+          "quote": "Established clinical criteria, including modiﬁed Seattle and Baltimore criteria, require that patients must be within 21 d after HSCT to establish the diagnosis (Table )."
+        }
+      ]
+    },
+    {
+      "text": "Ultrasound can help rule out other problems and show whether blood flow has changed direction, but it is not part of the official list of signs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ultrasound imaging may be helpful in the exclusion of other disorders in patients with suspected VOD (SOS) (1C)."
+        },
+        {
+          "src": "S7",
+          "quote": "Even though ultrasound is not part of the diagnostic criteria, providers reported using reversal of portal venous flow seen on abdominal ultrasound in addition to Seattle criteria (70%) or Baltimore criteria to make the diagnosis of VOD."
+        }
+      ]
+    },
+    {
+      "text": "A liver biopsy, done through a vein in the neck to be safer, is kept for when the picture is unclear and other illnesses must be ruled out.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is recommended that liver biopsy be reserved for patients in whom the diagnosis of VOD (SOS) is unclear and there is a need to exclude other diagnoses (1C)."
+        },
+        {
+          "src": "S2",
+          "quote": "It is recommended that liver biopsies are undertaken using the transjugular approach in order to reduce the risks associated with the procedure (1C)."
+        }
+      ]
+    },
+    {
+      "text": "In the European study, 22% of cases appeared late, and some people who died with multi-organ failure had no earlier diagnosis of this condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Of 67 cases with detailed data, 52 were classical and 15 (22%) late onset (>day 21)."
+        },
+        {
+          "src": "S5",
+          "quote": "They found that VOD/SOS-related MOF was widely under-reported, accounding for 27% of deaths attributed to MOF of unknown origin without a previous VOD/SOS diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for other liver troubles. The Chinese criteria for the plant-poison form list the requirement that other known causes of liver injury be ruled out.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "(iv) pathological evidence that rules out other known causes of liver injury."
+        }
+      ],
+      "name": "Other liver injuries"
+    },
+    {
+      "text": "When plants are the cause, doctors must also think about other things that harm the liver, such as alcohol, other poisons, or blocked veins just outside the liver, because the pictures can look alike.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Care should be taken, for differential diagnoses including Budd Chiari syndrome, DILI, alcoholic hepatitis, and decompensated cirrhosis, in rare cases."
+        }
+      ],
+      "name": "Plant-poison liver injury"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Defibrotide is given by drip into a vein. It is the only medicine with an official licence for this condition, in the United States for people with kidney or lung problems and in Europe for severe cases.",
+      "evidence": [
+        {
+          "src": "S37",
+          "quote": "DEFITELIO is indicated for the treatment of adult and pediatric patients with hepatic veno-occlusive disease (VOD), also known as sinusoidal obstruction syndrome (SOS), with renal or pulmonary dysfunction following hematopoietic stem-cell transplantation (HSCT)."
+        },
+        {
+          "src": "S18",
+          "quote": "However, defibrotide is now approved in the USA for treatment of hepatic VOD/SOS with renal or pulmonary dysfunction following HSCT and in the European Union for treatment of severe hepatic VOD/SOS post-HSCT."
+        },
+        {
+          "src": "S2",
+          "quote": "Defibrotide is recommended at a dose of 6.25 mg/kg intravenously four times daily for the prevention of VOD (SOS) in children undergoing allogeneic stem cell transplantation with the following risk factors"
+        },
+        {
+          "src": "S5",
+          "quote": "A large majority received treatment with defibrotide, the only drug approved for the treatment of VOD/SOS."
+        }
+      ],
+      "name": "Defibrotide",
+      "use": "Treatment of the condition with kidney or lung involvement, or severe cases",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Day-to-day care focuses on balancing fluid in and out of the body. Teams talk early with intensive care and liver specialists.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Judicious clinical care, particularly in the management of fluid balance, is recommended in the management of VOD (SOS) (1C)."
+        },
+        {
+          "src": "S2",
+          "quote": "Early discussion with critical care specialists and a specialist hepatology unit is recommended in the management of VOD (SOS)"
+        }
+      ],
+      "name": "Supportive care",
+      "use": "Managing fluid, feeding and comfort",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A small tube can link the portal and hepatic veins to ease the pressure. A liver transplant may also be considered.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "other treatment options including transjugular intrahepatic portosystemic shunt or hepatic transplantation may be considered (1C)."
+        },
+        {
+          "src": "S3",
+          "quote": "placement of a transjugular intrahepatic portosystemic shunt for patients who do not respond to medical treatment are effective for the treatment of PA-HSOS."
+        }
+      ],
+      "name": "Shunt or transplant",
+      "use": "When medicines do not work",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Steroids such as methylprednisolone have helped some people, but they raise the risk of infection, so they are used with caution.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Methylprednisolone may be considered for use in the treatment of veno-occlusive disease with the appropriate caveats of caution regarding infection (2C)."
+        },
+        {
+          "src": "S32",
+          "quote": "Thirty (63%) patients responded with a reduction in total serum bilirubin of 50% or more after 10 days of treatment."
+        }
+      ],
+      "name": "Methylprednisolone",
+      "use": "Reducing liver inflammation",
+      "watch": "Risk of infection.",
+      "standing": "In use"
+    },
+    {
+      "text": "Anticoagulants, which thin the blood, are not suggested for prevention by the British guideline because of the risk of increased toxicity, although the Chinese consensus uses them when plants are the cause.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Heparin (unfractionated and low molecular weight) is not suggested for use in the prophylaxis of VOD (SOS) due to the risk of increased toxicity (2B)."
+        },
+        {
+          "src": "S3",
+          "quote": "Supportive symptomatic treatment, anticoagulant therapy, and placement of a transjugular intrahepatic portosystemic shunt for patients who do not respond to medical treatment are effective for the treatment of PA-HSOS."
+        }
+      ],
+      "name": "Anticoagulants",
+      "use": "Prevention, or treatment when plants are the cause",
+      "watch": "Not recommended for prevention in the British guideline.",
+      "standing": "In use"
+    },
+    {
+      "text": "Ursodeoxycholic acid is offered for prevention by some guidelines, and one randomised trial found it cut the rate from 18.5% to 3%.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ursodeoxycholic acid is suggested for use in the prophylaxis of VOD (SOS) (2C)."
+        },
+        {
+          "src": "S23",
+          "quote": "UDCA was highly effective in preventing VOD, which occurred in only 3.0% in the UDCA-treated group, as opposed to 18.5% in the control group (P = 0.0043)."
+        }
+      ],
+      "name": "Ursodeoxycholic acid",
+      "use": "Prevention",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Prostaglandin E1 is not recommended for prevention because it did not work and caused side-effects.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prostaglandin E1 is not recommended in the prophylaxis of VOD (SOS) due to lack of efficacy and toxicity (1B)."
+        }
+      ],
+      "name": "Prostaglandin E1",
+      "use": "Prevention",
+      "watch": "No benefit and harmful side-effects.",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Pentoxifylline is not recommended for prevention because it did not work.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pentoxifylline is not recommended in the prophylaxis of VOD (SOS) due to lack of efficacy (1A)."
+        }
+      ],
+      "name": "Pentoxifylline",
+      "use": "Prevention",
+      "watch": "No benefit.",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Tissue plasminogen activator, a clot-buster, is not recommended because of the danger of bleeding.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Tissue plasminogen activator is not recommended for use in the treatment of VOD (SOS) due to the associated risk of haemorrhage (1B)."
+        }
+      ],
+      "name": "Tissue plasminogen activator",
+      "use": "Treatment",
+      "watch": "Danger of bleeding.",
+      "standing": "Stopped"
+    },
+    {
+      "text": "N-acetylcysteine is not recommended for treatment because it did not work.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "N-acetylcysteine is not routinely recommended for use in the treatment of veno-occlusive disease due to lack of efficacy (1A)."
+        }
+      ],
+      "name": "N-acetylcysteine",
+      "use": "Treatment",
+      "watch": "No benefit.",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Antithrombin is not recommended for prevention because it did not work.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Antithrombin is not suggested for the prophylaxis of VOD (SOS) due to lack of efficacy (2B)."
+        }
+      ],
+      "name": "Antithrombin",
+      "use": "Prevention",
+      "watch": "No benefit.",
+      "standing": "Stopped"
+    },
+    {
+      "text": "A trial is running to see whether higher doses of defibrotide are safe and tolerable for people with this condition after stem cell treatment, with kidney or lung problems, who have not got better on the usual dose.",
+      "evidence": [
+        {
+          "src": "S35",
+          "quote": "This research study is being done to determine the safety and tolerability of increasing doses of defibrotide within a single patient with sinusoidal obstructive syndrome (SOS)/veno-occlusive disease (VOD) after hematopoietic cell transplantation (HCT) associated with either kidney and/or lung impairment that has not obtained a complete response (CR) or progressed in severity with standard doses of defibrotide."
+        }
+      ],
+      "name": "Higher-dose defibrotide",
+      "use": "When the usual dose has not worked",
+      "watch": "Still being studied.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not inherited, so a child does not get it from a parent's genes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Will my child pass this on?"
+    }
+  ],
+  "living": [],
+  "differ": [
+    {
+      "q": "Does giving defibrotide beforehand prevent the condition?",
+      "a": {
+        "text": "The British guideline recommends it for high-risk children.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Defibrotide is recommended at a dose of 6.25 mg/kg intravenously four times daily for the prevention of VOD (SOS) in children undergoing allogeneic stem cell transplantation with the following risk factors"
+          }
+        ]
+      },
+      "b": {
+        "text": "A large trial found it did not beat standard care alone.",
+        "evidence": [
+          {
+            "src": "S31",
+            "quote": "Defibrotide did not show a benefit in the prophylaxis of sinusoidal obstruction syndrome."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "Which set of criteria are you using to call this?",
+        "Have you looked for other causes of liver trouble?",
+        "Do you think this started early or late?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Why have you chosen this plan?",
+        "What are the main risks we should watch for?",
+        "When would you bring in the intensive care or liver team?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What signs should send us straight back to hospital?",
+        "How will you track the kidneys and lungs?",
+        "What can we do at home to keep them comfortable?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not yet know exactly how common this condition is worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "For the plant-poison form, the natural course and how to grade its severity are still not settled, and the best treatments have not been tested in large trials.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Unfortunately, the natural course and severity of PAs-induced HSOS are still unknown, and relevant data are not available."
+        },
+        {
+          "src": "S14",
+          "quote": "large-scale RCTs should be performed to determine the safety and efficacy of therapeutic strategies for PAs-induced HSOS"
+        }
+      ]
+    },
+    {
+      "text": "Newer markers that might spot risk earlier, such as genetic or blood tests, exist but are not yet used in everyday practice.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "A wide range of biomarkers, including genetic, hematologic, hepatic, and inflammatory factors, as well as novel diagnostic techniques such as thromboelastography and measures of liver stiffness, may further enhance future risk calculation for VOD/SOS, although none has been widely adopted."
+        }
+      ]
+    }
+  ]
+}

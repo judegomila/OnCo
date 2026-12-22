@@ -1,0 +1,485 @@
+{
+  "orpha": "2052",
+  "slug": "fraser-syndrome",
+  "name": "Fraser syndrome",
+  "synonyms": [
+    "Cryptophthalmos-syndactyly syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2052",
+      "url": "https://www.orpha.net/en/disease/detail/2052",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Das 2022: Clinical features and orbital anomalies in Fraser syndrome and a review of management options",
+      "url": "https://doi.org/10.4103/ijo.ijo_2627_21",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Falls 2018: Endoscopic Management of Lacrimal System Dysgenesis and Dacryocystoceles in Fraser Syndrome: A Case Report and Literature Review",
+      "url": "https://doi.org/10.1177/2152656718804905",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Rana 2026: Fraser Syndrome From Prenatal Diagnosis to Multidisciplinary Management and Long-Term Care: A Narrative Review",
+      "url": "https://doi.org/10.7759/cureus.116461",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Tessier 2016: Fraser syndrome: features suggestive of prenatal diagnosis in a review of 38 cases",
+      "url": "https://doi.org/10.1002/pd.4971",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Bouaoud 2020: Fraser syndrome: review of the literature illustrated by a historical adult case",
+      "url": "https://doi.org/10.1016/j.ijom.2020.01.007",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Fraser syndrome is a rare inherited condition present at birth. It can affect the eyes, fingers and toes, kidneys, airway, and genitals, with a wide range of severity.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Fraser syndrome (FS) is a rare autosomal recessive congenital malformation disorder characterised by cryptophthalmos, syndactyly, and variable respiratory, renal, genitourinary, craniofacial, and other systemic abnormalities."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "In a review of 117 published cases, cryptophthalmos (hidden eye) was found in 88% and syndactyly (joined fingers or toes) in 61.5%. Ear abnormalities were found in 59%, renal agenesis in 45.3%, and ambiguous genitalia in 17.1%.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Slavotinek and Tifft reviewed 117 published cases and found cryptophthalmos in 103/117 (88%), syndactyly in 72/117 (61.5%), ear abnormalities in 69/117 (59%), renal agenesis in 53/117 (45.3%), and ambiguous genitalia in 20/117 (17.1%)."
+        }
+      ]
+    },
+    {
+      "text": "Prenatal diagnosis can be difficult because characteristic external abnormalities are not always visible on ultrasound. However, a combination of kidney agenesis and congenital high airway obstruction sequence can provide an important diagnostic clue.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Prenatal diagnosis may be particularly difficult because characteristic external abnormalities are not always detectable on ultrasonography, while oligohydramnios secondary to renal abnormalities may further limit fetal visualisation. The coexistence of renal agenesis and congenital high airway obstruction sequence may provide an important diagnostic clue."
+        }
+      ]
+    },
+    {
+      "text": "Following birth, airway abnormalities represent a major management challenge. Laryngeal and subglottic abnormalities can make tracheal intubation difficult or impossible.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Following birth, airway abnormalities represent a major management challenge because laryngeal and subglottic abnormalities can result in difficult or impossible tracheal intubation."
+        }
+      ]
+    },
+    {
+      "text": "Management requires a multidisciplinary approach. For long-term survivors, care priorities shift towards rehabilitation, function, and quality of life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although severe forms of FS are associated with poor fetal and neonatal outcomes, survival into adolescence and adulthood has been reported, shifting management priorities towards rehabilitation, function, and quality of life."
+        },
+        {
+          "src": "S9",
+          "quote": "A collaborative approach including anaesthetists, ENT specialists, maxillofacial surgeons, and geneticists is necessary for the management of this syndrome."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In a EUROCAT population-based study of 12,886,464 births, Barisic et al. identified 26 cases, corresponding to a minimum estimated prevalence of 0.20 per 100,000 births."
+        }
+      ],
+      "value": "Minimum estimated 0.20 per 100,000 births"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: FRAS1, FREM2, GRIP1."
+        }
+      ],
+      "value": "FRAS1, FREM2, GRIP1"
+    },
+    {
+      "text": "Most common eye finding",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cryptophthalmos: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Cryptophthalmos (80-99%)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This failure of normal development leads to a wide range of physical abnormalities, including hidden eyes, joined fingers, and kidney problems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Fraser syndrome (FS) is a rare autosomal recessive congenital malformation disorder characterised by cryptophthalmos, syndactyly, and variable respiratory, renal, genitourinary, craniofacial, and other systemic abnormalities."
+        }
+      ]
+    },
+    {
+      "text": "Kidney problems can cause low amniotic fluid, which can make it harder to see other features on an ultrasound scan.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Prenatal diagnosis may be particularly difficult because characteristic external abnormalities are not always detectable on ultrasonography, while oligohydramnios secondary to renal abnormalities may further limit fetal visualisation."
+        }
+      ]
+    },
+    {
+      "text": "Airway abnormalities can cause breathing difficulties after birth, which is a major management challenge.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Following birth, airway abnormalities represent a major management challenge because laryngeal and subglottic abnormalities can result in difficult or impossible tracheal intubation."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: Ultrasound can detect low amniotic fluid, kidney problems, and airway obstruction. Eye and finger features are less frequently detected.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Among the 26 cases for which ultrasound data were available, detectable anomalies included oligohydramnios (22), ascites/hydrops (9), renal anomalies (20), evidence for high airways obstruction (11), ophthalmologic anomalies (4), ear dysplasia (2) and syndactyly (2)."
+        }
+      ],
+      "age": "Prenatal",
+      "title": "Prenatal"
+    },
+    {
+      "text": "At birth: Airway abnormalities can make tracheal intubation difficult or impossible.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Following birth, airway abnormalities represent a major management challenge because laryngeal and subglottic abnormalities can result in difficult or impossible tracheal intubation."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Neonatal"
+    },
+    {
+      "text": "Surgical corrections for syndactyly and other abnormalities may be performed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients who survive past infancy should have surgical corrections of abnormalities, such as syndactyly, when possible."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Adolescence and adulthood: For survivors, care focuses on function and quality of life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In surviving children and adults, the focus may increasingly include vision, communication, oral and dental health, reconstructive needs, functional independence, psychosocial wellbeing, and quality of life."
+        }
+      ],
+      "age": "Adolescence/Adulthood",
+      "title": "Adolescence/Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Cryptophthalmos (hidden eye) is very frequent. It can range from a small gap in the eyelid to a complete sheet of skin over the eye.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cryptophthalmos: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "In a complete cryptophthalmos, both upper and lower eyelids are replaced by a sheet of skin that extends from forehead to cheek; eyebrows and eyelashes are poorly developed with grossly malformed ocular structures and associated microphthalmos. Incomplete or atypical cryptophthalmos is characterized by poorly defined palpebral fissure and rudimentary conjunctival sac, poorly developed globe, and microphthalmos. The abortive variant is also known as congenital symblepharon type, where the lower lid is normal and the upper lid covers the upper cornea and adheres to it by a symblepharon."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Syndactyly (joined fingers or toes) is very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Finger syndactyly: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Hands and feet",
+      "name": "Hands and feet"
+    },
+    {
+      "text": "Kidney problems are very frequent and can range from a small kidney to a missing kidney.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal hypoplasia/aplasia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Kidneys and urinary tract",
+      "name": "Kidneys and urinary tract"
+    },
+    {
+      "text": "Laryngeal and subglottic abnormalities can make tracheal intubation difficult or impossible.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Following birth, airway abnormalities represent a major management challenge because laryngeal and subglottic abnormalities can result in difficult or impossible tracheal intubation."
+        }
+      ],
+      "part": "Airway",
+      "name": "Airway"
+    },
+    {
+      "text": "Ambiguous genitalia are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ambiguous genitalia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Genitals",
+      "name": "Genitals"
+    },
+    {
+      "text": "Abnormalities of the nose and ears are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal nasal morphology: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the outer ear: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on clinical features. The 2007 criteria require 3 major criteria, or 2 major and 2 minor, or 1 major and 3 minor.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most recent diagnostic criteria for Fraser syndrome were outlined in 2007 by van Haelst et al., as an update to the original criteria published in 1986. , A diagnosis of Fraser syndrome should fulfill 3 major criteria, 2 major criteria and 2 minor, or 1 major criteria and 3 minor."
+        }
+      ]
+    },
+    {
+      "text": "Prenatal diagnosis can be difficult. Ultrasound may show low amniotic fluid, kidney problems, or airway obstruction, but eye and finger features are often missed.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Among the 26 cases for which ultrasound data were available, detectable anomalies included oligohydramnios (22), ascites/hydrops (9), renal anomalies (20), evidence for high airways obstruction (11), ophthalmologic anomalies (4), ear dysplasia (2) and syndactyly (2)."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can confirm the diagnosis by looking for variants in the FRAS1, FREM2, or GRIP1 genes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Genetic testing can provide confirmation when the phenotype is uncertain and may also be valuable for counselling regarding future pregnancies."
+        },
+        {
+          "src": "S5",
+          "quote": "FS is genetically heterogeneous. Pathogenic variants in FRAS1 , FREM2 , and GRIP1 have been implicated in the disorder."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Careful airway planning and early input from ear, nose and throat specialists are emphasised for these patients.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The authors emphasised careful pre-anaesthetic airway assessment, availability of difficult airway equipment, maintenance of appropriate airway planning, and early involvement of ENT specialists."
+        }
+      ],
+      "name": "Airway management",
+      "use": "To manage difficult intubation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ophthalmological management can be used to reconstruct the eyelids and ocular surface. The type of management depends on the specific anatomy and visual potential.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This demonstrates that ophthalmological management should therefore be guided by the anatomical findings and visual potential."
+        },
+        {
+          "src": "S2",
+          "quote": "In cases of complete cryptophthalmos, an attempt was made for forming the eyelid along with ocular surface reconstruction."
+        }
+      ],
+      "name": "Ophthalmological surgery",
+      "use": "To reconstruct eyelids and ocular surface",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical correction of syndactyly (joined fingers or toes) is recommended for patients who survive past infancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients who survive past infancy should have surgical corrections of abnormalities, such as syndactyly, when possible."
+        }
+      ],
+      "name": "Syndactyly surgery",
+      "use": "To separate joined fingers or toes",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Dental and orthodontic care is important. Dental abnormalities can have a significant impact on oral health.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The authors recommended integrating dentists and orthodontists into the multidisciplinary care of affected patients because these abnormalities can have a significant impact on oral health."
+        }
+      ],
+      "name": "Dental and orthodontic care",
+      "use": "To manage dental abnormalities",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Genetic counselling is important for families, especially regarding the 25% recurrence risk for future pregnancies.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In autosomal recessive disorders, when both parents are carriers, the recurrence risk is 25% for each pregnancy, making genetic counselling particularly important for affected families."
+        }
+      ],
+      "name": "Genetic counselling",
+      "use": "To discuss inheritance and recurrence risk",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Fraser syndrome is inherited in an autosomal recessive pattern. This means a child must inherit two copies of the faulty gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is Fraser syndrome inherited?"
+    },
+    {
+      "text": "If both parents are carriers, there is a 25% chance with each pregnancy that the child will have Fraser syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In autosomal recessive disorders, when both parents are carriers, the recurrence risk is 25% for each pregnancy, making genetic counselling particularly important for affected families."
+        }
+      ],
+      "q": "What is the chance of having another child with Fraser syndrome?"
+    },
+    {
+      "text": "Consanguinity (parents being related) is reported in a significant proportion of cases.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Slavotinek and Tifft reported consanguinity in 29/119 cases (24.8%)."
+        }
+      ],
+      "q": "Does being related to my partner increase the risk?"
+    }
+  ],
+  "living": [
+    {
+      "text": "For long-term survivors, care may increasingly include managing vision, communication, oral health, and reconstructive needs, as well as functional independence and quality of life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In surviving children and adults, the focus may increasingly include vision, communication, oral and dental health, reconstructive needs, functional independence, psychosocial wellbeing, and quality of life."
+        }
+      ],
+      "title": "Long-term care"
+    },
+    {
+      "text": "Transition from paediatric to adult services is likely to be relevant for long-term survivors, although formal pathways have not been studied.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Transition from paediatric to adult services is also likely to be relevant for long-term survivors, although formal transition pathways have not been studied."
+        }
+      ],
+      "title": "Transition to adult care"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific features does my child have, and how do they fit the diagnostic criteria?",
+        "What genetic tests have been done, and what do the results mean?",
+        "What is the plan for managing the airway and kidneys?"
+      ]
+    },
+    {
+      "when": "For daily care",
+      "qs": [
+        "What kind of dental care does my child need, and how often?",
+        "What should we watch for with their eyes and ears?",
+        "How can we support their development and learning?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What is the long-term outlook for my child?",
+        "What surgeries might be needed as they grow?",
+        "How will care change when they become a teenager or adult?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is no single standardised management pathway for Fraser syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The evidence base remains limited by small observational series and case reports, preventing the development of a single standardised management pathway."
+        }
+      ]
+    }
+  ]
+}

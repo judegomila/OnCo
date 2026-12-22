@@ -1,0 +1,750 @@
+{
+  "orpha": "2177",
+  "slug": "hydranencephaly",
+  "name": "Hydranencephaly",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2177",
+      "url": "https://www.orpha.net/en/disease/detail/2177",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Akutsu 2020: Management and problems of prolonged survival with hydranencephaly in the modern treatment era",
+      "url": "https://doi.org/10.1007/s00381-019-04479-4",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Abdullahi 2019: The Benefits of a Guideline on Safe Termination of Pregnancy for Legal Indications: An Illustrative Case Report of a Hydranencephaly",
+      "url": "https://doi.org/10.29063/ajrh2019/v23i2.14",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Omar 2019: Hydranencephaly complicated by central diabetes insipidus: report of two cases and systematic review of literature",
+      "url": "https://doi.org/10.1007/s00381-019-04137-9",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Malheiros 2010: Endoscopic choroid plexus cauterization versus ventriculoperitoneal shunt for hydranencephaly and near hydranencephaly: a prospective study",
+      "url": "https://doi.org/10.1227/01.neu.0000365264.99133.ca",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Fernàndez 1986: Hydranencephaly after maternal butane-gas intoxication during pregnancy",
+      "url": "https://doi.org/10.1111/j.1469-8749.1986.tb03885.x",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "Omar 2020: Hydranencephaly: Clinical Features and Survivorship in a Retrospective Cohort",
+      "url": "https://doi.org/10.1016/j.wneu.2020.09.029",
+      "kind": "study"
+    },
+    "S9": {
+      "label": "Aydın 2024: Hydranencephaly in a newborn due to occupational toluene exposure during pregnancy: a case report",
+      "url": "https://doi.org/10.4266/acc.2021.01081",
+      "kind": "study"
+    },
+    "S11": {
+      "label": "Chaudhary 2026: Hydranencephaly in Neonate With Prenatal Exposure to Alcohol During Pregnancy",
+      "url": "https://doi.org/10.1002/ccr3.72783",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Pati 2026: Hydranencephaly Secondary to Placental Fetal Vascular Malperfusion in a Pregnancy with Extensive Uterine Fibromatosis",
+      "url": "https://doi.org/10.1080/15513815.2026.2710073",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Lazarov 2025: Identification of Fowler syndrome (hydrocephaly-hydranencephaly proliferative vasculopathy) in a pregnancy following single euploid embryo transfer",
+      "url": "https://doi.org/10.1007/s10815-025-03549-8",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "Hager 2023: Hydranencephaly following carbon monoxide poisoning during pregnancy: An uncommon and potentially fatal complication in infant",
+      "url": "https://doi.org/10.1002/bdr2.2208",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Hydranencephaly is a rare brain condition where the cerebral hemispheres are mostly missing. It is often found before birth or in the first month of life. Most children have severe developmental delay and blindness.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Hydranencephaly is a rare condition that occurs during embryogenesis after neurogenesis and is characterized by the near complete absence of the cerebral hemispheres."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Antenatal, Neonatal."
+      },
+      {
+        "src": "S1",
+        "quote": "Blindness: Very frequent (99-80%). Global developmental delay: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hydranencephaly is a congenital condition where the cerebral cortex and basal ganglia are completely or nearly absent, replaced by cerebrospinal fluid. It is a rare disorder with a prevalence at birth of 1-9 per 100,000 worldwide.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hydranencephaly is a congenital condition characterized by the complete or near-complete absence of the cerebral cortex and basal ganglia"
+        },
+        {
+          "src": "S11",
+          "quote": "Hydranencephaly (HE) is a rare congenital condition characterized by near-total absence of the cerebral hemispheres, replaced by cerebrospinal fluid"
+        },
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-9 / 100 000."
+        }
+      ]
+    },
+    {
+      "text": "The condition is most commonly caused by bilateral occlusion of the internal carotid arteries in utero, leading to ischemic destruction of the cerebral hemispheres. Other reported causes include congenital infections, maternal exposure to toxic substances such as carbon monoxide or toluene, and placental vascular malperfusion. The exact cause remains unclear in many cases.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "most commonly resulting from in utero bilateral internal carotid artery occlusion"
+        },
+        {
+          "src": "S14",
+          "quote": "Its principal etiologies are bilateral occlusion of the internal carotid arteries and congenital infections."
+        },
+        {
+          "src": "S9",
+          "quote": "The etiopathogenesis of hydranencephaly remains unclear; however, exposure to toxic substances during pregnancy likely increases hydranencephaly risk."
+        },
+        {
+          "src": "S12",
+          "quote": "This case supports a primary ischemic-vascular mechanism mediated through placental fetal vascular malperfusion rather than malformative or genetic causes"
+        }
+      ]
+    },
+    {
+      "text": "Clinical features include macrocephaly (92% in one cohort), seizures, global developmental delay, blindness, and spastic diplegia. Endocrinopathies occur in about 22% of cases. Infections are present in 36% of cases. A female predilection has been noted in one cohort.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The most common clinical manifestations were macrocephaly (92%) and seizures or myoclonic movements. Infection was present in 36% of cases, endocrinopathies in 22%, dysmorphisms in 20%, and cardiac disease in 8%."
+        },
+        {
+          "src": "S1",
+          "quote": "Blindness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Spastic diplegia: Frequent (79-30%)."
+        },
+        {
+          "src": "S8",
+          "quote": "Fifty patients were included in the cohort, who had a median age at diagnosis of 4 months and a female predilection."
+        }
+      ]
+    },
+    {
+      "text": "Management is largely supportive, with ventriculoperitoneal shunting (VPS) considered in selected cases. Shunt complications, including infection and malfunction, are common. Endoscopic choroid plexus cauterization (ECPC) has been studied as an alternative to VPS, with one prospective study showing it to be an acceptable, safe, and economical option that may avoid shunt-related complications. Prolonged survival beyond 5 years is possible in the modern treatment era.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "management remains largely supportive, with ventriculoperitoneal shunting considered in selected cases."
+        },
+        {
+          "src": "S2",
+          "quote": "CSF shunt problems, such as recurring shunt malfunction and shunt infection, represent one of the major problems, and avoiding CSF shunt with CPC is particularly desirable in patients with hydranencephaly."
+        },
+        {
+          "src": "S6",
+          "quote": "ECPC is an acceptable alternative to VPS for treatment of hydranencephaly and near hydranencephaly. It is a single, definitive, safe, effective, and economical treatment that may avoid the complications of shunting."
+        },
+        {
+          "src": "S2",
+          "quote": "Prolonged survival with hydranencephaly is not unusual in the modern treatment era."
+        },
+        {
+          "src": "S2",
+          "quote": "We present 4 patients with hydranencephaly who have survived for over 5 years."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is made by neuroimaging, including CT, which show the absence of cerebral hemispheres with fluid-filled spaces. Neuroimaging is essential to differentiate hydranencephaly from severe hydrocephalus and porencephaly. Genetic testing, including whole genome sequencing, may identify rare genetic causes such as Fowler syndrome (FLVCR2 variants).",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Neuroimaging is essential for differentiating HE from severe hydrocephalus and porencephaly"
+        },
+        {
+          "src": "S9",
+          "quote": "Head computed tomography (CT) was performed in a neonate 9 hours post-delivery because the anterior fontanelle was large and there were clinical signs of encephalopathy. Head CT revealed a lack of both cerebral hemispheres and significant cystic enlargement"
+        },
+        {
+          "src": "S13",
+          "quote": "Whole genome sequencing (WGS) noted paternal and maternal variants of the fetal leukemia virus subgroup C cellular receptor family, member 2 protein (FLVCR2). The paternal variant was classified as pathogenic, and the maternal variant was classified as a variant of uncertain significance by the lab. The presence of balletic FLVCR2 variants in the setting of neurologic anomalies was consistent with Fowler syndrome, a rare autosomal recessive condition."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Most common clinical feature",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The most common clinical manifestations were macrocephaly (92%) and seizures or myoclonic movements."
+        }
+      ],
+      "value": "Macrocephaly (92%)"
+    },
+    {
+      "text": "Endocrinopathy rate",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Infection was present in 36% of cases, endocrinopathies in 22%, dysmorphisms in 20%, and cardiac disease in 8%."
+        }
+      ],
+      "value": "22%"
+    },
+    {
+      "text": "Shunt complication rate",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Twenty patients underwent shunt insertion, with half developing a postoperative complication at a mean follow-up of 14.9 months."
+        }
+      ],
+      "value": "half of shunt patients"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During fetal development, blood flow to the brain is disrupted, most often by blockage of both internal carotid arteries.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "most commonly resulting from in utero bilateral internal carotid artery occlusion"
+        }
+      ]
+    },
+    {
+      "text": "The cerebral hemispheres are mostly or completely absent, replaced by cerebrospinal fluid.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "near-total absence of the cerebral hemispheres, replaced by cerebrospinal fluid"
+        }
+      ]
+    },
+    {
+      "text": "The thalamus, brainstem, and cerebellum can be preserved, while the cerebral cortex and basal ganglia are missing.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The thalamus, brainstem and cerebellum were preserved."
+        },
+        {
+          "src": "S4",
+          "quote": "complete or near-complete absence of the cerebral cortex and basal ganglia"
+        }
+      ]
+    },
+    {
+      "text": "Macrocephaly, seizures, developmental delay, and blindness are common features of the condition.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The most common clinical manifestations were macrocephaly (92%) and seizures or myoclonic movements."
+        },
+        {
+          "src": "S1",
+          "quote": "Blindness: Very frequent (99-80%). Global developmental delay: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can be detected on prenatal ultrasound in the second or third trimester.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A 43-year old multipara was informed during routine ultrasonography at booking for antenatal care, at 16 weeks of gestation, of a major defect in her baby"
+        },
+        {
+          "src": "S11",
+          "quote": "Third-trimester ultrasonography had suggested hydrocephalus"
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "The condition can be diagnosed in the first days of life, with a large fontanelle or signs of encephalopathy.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Head computed tomography (CT) was performed in a neonate 9 hours post-delivery because the anterior fontanelle was large and there were clinical signs of encephalopathy."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn period"
+    },
+    {
+      "text": "Children may develop seizures and spastic diplegia. Prolonged survival beyond 5 years is possible with modern care.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Spastic diplegia: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "We present 4 patients with hydranencephaly who have survived for over 5 years."
+        }
+      ],
+      "age": "Infancy and childhood",
+      "title": "Infancy and childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The cerebral cortex and basal ganglia are mostly or completely absent. The thalamus, brainstem, and cerebellum can be preserved. Developmental delay and blindness are very common, and seizures are frequent.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "complete or near-complete absence of the cerebral cortex and basal ganglia"
+        },
+        {
+          "src": "S7",
+          "quote": "The thalamus, brainstem and cerebellum were preserved."
+        },
+        {
+          "src": "S1",
+          "quote": "Blindness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Macrocephaly (enlarged head) is the most common feature, occurring in 92% of one cohort. The fontanelle may be large.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The most common clinical manifestations were macrocephaly (92%)"
+        },
+        {
+          "src": "S9",
+          "quote": "the anterior fontanelle was large and there were clinical signs of encephalopathy"
+        }
+      ],
+      "part": "Head",
+      "name": "Head"
+    },
+    {
+      "text": "Blindness is very frequent (80-99%). Chorioretinal atrophy and optic nerve hypoplasia are occasional findings.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Blindness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Chorioretinal atrophy: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Optic nerve hypoplasia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Hypothyroidism, hypocortisolemia, and panhypopituitarism occur in about 22% of cases. Central diabetes insipidus is also associated with the condition. The pituitary gland may be atrophic.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In addition to CDI, other endocrinologic derangements included hypothyroidism (22%), hypocortisolemia (22%), and panhypopituitarism (22%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Atrophic pituitary gland: Frequent (79-30%)."
+        }
+      ],
+      "part": "Endocrine system",
+      "name": "Endocrine system"
+    },
+    {
+      "text": "Spastic diplegia (stiffness in the legs) is frequent. Lethargy and opisthotonus (arching of the back) are also reported.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Spastic diplegia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Lethargy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Opisthotonus: Frequent (79-30%)."
+        }
+      ],
+      "part": "Muscles and movement",
+      "name": "Muscles and movement"
+    },
+    {
+      "text": "Infantile sensorineural hearing impairment is very frequent (80-99%).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Infantile sensorineural hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Ears and hearing",
+      "name": "Ears and hearing"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Prenatal ultrasound can detect the condition, often showing severe ventriculomegaly or absence of cerebral hemispheres.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A 43-year old multipara was informed during routine ultrasonography at booking for antenatal care, at 16 weeks of gestation, of a major defect in her baby"
+        },
+        {
+          "src": "S12",
+          "quote": "fetus showed normal neurosonography at 13 + 1 weeks, rapidly evolving to severe ventriculomegaly and near-complete supratentorial destruction by 18 weeks"
+        }
+      ]
+    },
+    {
+      "text": "Postnatal diagnosis is made by neuroimaging, including CT scan or cranial ultrasound, which show the absence of cerebral hemispheres with fluid-filled spaces.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Head computed tomography (CT) was performed in a neonate 9 hours post-delivery because the anterior fontanelle was large and there were clinical signs of encephalopathy. Head CT revealed a lack of both cerebral hemispheres and significant cystic enlargement"
+        },
+        {
+          "src": "S11",
+          "quote": "postnatal cranial ultrasonography confirmed extensive cerebral destruction with fluid replacing most brain structures"
+        }
+      ]
+    },
+    {
+      "text": "Neuroimaging is essential to differentiate hydranencephaly from severe hydrocephalus and porencephaly.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Neuroimaging is essential for differentiating HE from severe hydrocephalus and porencephaly"
+        }
+      ]
+    },
+    {
+      "text": "Genetic tests, including whole genome sequencing, may find rare genetic causes such as Fowler syndrome, which is linked to changes in the FLVCR2 gene. Standard chromosome tests, array comparative genomic hybridisation, and exome sequencing may show no clear result.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Whole genome sequencing (WGS) noted paternal and maternal variants of the fetal leukemia virus subgroup C cellular receptor family, member 2 protein (FLVCR2). The paternal variant was classified as pathogenic, and the maternal variant was classified as a variant of uncertain significance by the lab. The presence of balletic FLVCR2 variants in the setting of neurologic anomalies was consistent with Fowler syndrome, a rare autosomal recessive condition."
+        },
+        {
+          "src": "S12",
+          "quote": "normal karyotype, array-CGH, and noncontributory exome sequencing"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Can look similar on imaging, but neuroimaging is essential to differentiate hydranencephaly from severe hydrocephalus.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Neuroimaging is essential for differentiating HE from severe hydrocephalus and porencephaly"
+        }
+      ],
+      "name": "Severe hydrocephalus"
+    },
+    {
+      "text": "Can look similar on imaging, but neuroimaging is essential to differentiate hydranencephaly from porencephaly.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Neuroimaging is essential for differentiating HE from severe hydrocephalus and porencephaly"
+        }
+      ],
+      "name": "Porencephaly"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Used in selected cases. Shunt complications, including infection and malfunction, are common, occurring in half of shunt patients in one cohort.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "management remains largely supportive, with ventriculoperitoneal shunting considered in selected cases."
+        },
+        {
+          "src": "S8",
+          "quote": "Twenty patients underwent shunt insertion, with half developing a postoperative complication at a mean follow-up of 14.9 months."
+        },
+        {
+          "src": "S2",
+          "quote": "VPS infection occurred in 3 of 4 cases, and bloody cerebrospinal fluid (CSF) was observed in 2 of 4 cases."
+        }
+      ],
+      "name": "Ventriculoperitoneal shunt (VPS)",
+      "use": "In selected cases",
+      "watch": "Shunt infection and malfunction are common, occurring in half of shunt patients in one cohort.",
+      "standing": "In use"
+    },
+    {
+      "text": "In a planned study of 17 people, the procedure was treated successfully in 80% of patients, with no complications. It is a single, lasting, safe, and low-cost treatment that may avoid problems from a shunt.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Seventeen patients were entered into the study."
+        },
+        {
+          "src": "S6",
+          "quote": "Thus, of the 10 patients randomized to ECPC, 8 were treated successfully by ECPC (80%), and 2 went on to have a VPS."
+        },
+        {
+          "src": "S6",
+          "quote": "ECPC is an acceptable alternative to VPS for treatment of hydranencephaly and near hydranencephaly. It is a single, definitive, safe, effective, and economical treatment that may avoid the complications of shunting."
+        },
+        {
+          "src": "S6",
+          "quote": "There were no complications related to this method of treatment."
+        }
+      ],
+      "name": "Endoscopic choroid plexus cauterization (ECPC)",
+      "use": "To treat hydranencephaly and near hydranencephaly",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Used to treat central diabetes insipidus, which occurs in some children with hydranencephaly. It can be given sublingually or orally.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CDI was treated using sublingual or oral desmopressin"
+        }
+      ],
+      "name": "Desmopressin",
+      "use": "To treat central diabetes insipidus",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Used to treat hypothyroidism, hypocortisolemia, and panhypopituitarism, which occur in about 22% of cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "hypopituitarism was treated with the appropriate hormone replacement therapy"
+        },
+        {
+          "src": "S4",
+          "quote": "In addition to CDI, other endocrinologic derangements included hypothyroidism (22%), hypocortisolemia (22%), and panhypopituitarism (22%)."
+        }
+      ],
+      "name": "Hormone replacement therapy",
+      "use": "To treat hypothyroidism, hypocortisolemia, and panhypopituitarism",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Management is largely supportive, including parental counseling. This is the main approach for children with hydranencephaly.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The infant was managed with supportive care and parental counseling."
+        },
+        {
+          "src": "S11",
+          "quote": "management remains largely supportive"
+        }
+      ],
+      "name": "Supportive care",
+      "use": "General management and support",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Genetic testing: Standard carrier screening may not detect rare genetic causes.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Genetic carrier screening is a useful tool for couples looking to understand the genetic risk profile of their offspring. However, this method is limited in identifying rare genetic variants."
+        },
+        {
+          "src": "S13",
+          "quote": "This case highlights the inherent limitations of carrier screening in detecting rare genetic disease"
+        }
+      ],
+      "q": "What genetic tests are available?"
+    }
+  ],
+  "living": [
+    {
+      "text": "With modern treatment, some children with hydranencephaly have survived beyond 5 years. This is not unusual in the modern treatment era.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prolonged survival with hydranencephaly is not unusual in the modern treatment era."
+        },
+        {
+          "src": "S2",
+          "quote": "We present 4 patients with hydranencephaly who have survived for over 5 years."
+        }
+      ],
+      "title": "Prolonged survival"
+    },
+    {
+      "text": "Parents may need counseling and support to cope with the diagnosis and ongoing care. Multidisciplinary management is important.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The infant was managed with supportive care and parental counseling."
+        },
+        {
+          "src": "S11",
+          "quote": "This case highlights the importance of early prenatal detection, multidisciplinary management, and increased awareness of potential alcohol-related fetal brain abnormalities to guide counseling and optimize outcomes."
+        }
+      ],
+      "title": "Family support"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is ECPC better than VPS?",
+      "a": {
+        "text": "One study that followed patients forward in time found that choroid plexus cauterisation was an acceptable, safe, and low-cost option instead of a ventriculoperitoneal shunt. There were no complications, and it worked in 80% of cases. It may also avoid problems caused by shunts.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "ECPC is an acceptable alternative to VPS for treatment of hydranencephaly and near hydranencephaly. It is a single, definitive, safe, effective, and economical treatment that may avoid the complications of shunting."
+          },
+          {
+            "src": "S6",
+            "quote": "Thus, of the 10 patients randomized to ECPC, 8 were treated successfully by ECPC (80%), and 2 went on to have a VPS."
+          }
+        ]
+      },
+      "b": {
+        "text": "A study found that a ventriculoperitoneal shunt became infected in 3 of 4 cases. Blood was seen in the cerebrospinal fluid in 2 of 4 cases. One patient in this study had successful choroid plexus cauterisation and shunt removal after a shunt infection.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "VPS infection occurred in 3 of 4 cases, and bloody cerebrospinal fluid (CSF) was observed in 2 of 4 cases."
+          },
+          {
+            "src": "S2",
+            "quote": "One patient underwent successful choroid plexus cauterization (CPC) and shunt removal after shunt infection."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the exact cause of my child's hydranencephaly?",
+        "What tests are needed to rule out other conditions like hydrocephalus or porencephaly?",
+        "What genetic tests should we consider, and what do they mean for our family?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the options for managing my child's fluid in the brain, and what are the risks of each?",
+        "How often will we need to check for shunt problems, and what signs should we watch for at home?",
+        "What endocrine tests should we do, and how often?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "What kind of support and therapies are available for my child's development and movement?",
+        "How can we get help with feeding, if needed?",
+        "What resources are available for our family, including counseling and support groups?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of hydranencephaly remains unclear in many cases. Exposure to toxic substances during pregnancy likely increases the risk.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The etiopathogenesis of hydranencephaly remains unclear; however, exposure to toxic substances during pregnancy likely increases hydranencephaly risk."
+        },
+        {
+          "src": "S11",
+          "quote": "although maternal alcohol consumption is associated with fetal neurodevelopmental abnormalities, its direct role in HE remains unclear."
+        }
+      ]
+    },
+    {
+      "text": "The direct role of maternal alcohol consumption in causing hydranencephaly remains unclear, although it is associated with fetal neurodevelopmental abnormalities.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "although maternal alcohol consumption is associated with fetal neurodevelopmental abnormalities, its direct role in HE remains unclear."
+        }
+      ]
+    },
+    {
+      "text": "The association between hydranencephaly and central diabetes insipidus was previously unknown and is less well-established than in other midline congenital malformations.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CDI is known to occur in midline congenital malformations such as holoprosencephaly and septo-optic dysplasia, but its association with hydranencephaly is less well-established."
+        },
+        {
+          "src": "S4",
+          "quote": "The case reports and systematic review suggest a previously unknown association between hydranencephaly and CDI."
+        }
+      ]
+    }
+  ]
+}

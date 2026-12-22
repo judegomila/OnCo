@@ -1,0 +1,337 @@
+{
+  "orpha": "275864",
+  "slug": "behavioral-variant-of-frontotemporal-dementia",
+  "name": "Behavioral variant of frontotemporal dementia",
+  "synonyms": [
+    "bv-FTD"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:275864",
+      "url": "https://www.orpha.net/en/disease/detail/275864",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Castro-Suarez 2021: Knowledge and Attitudes for the Management of Behavioral Variant of Frontotemporal Dementia",
+      "url": "https://doi.org/10.3389/fneur.2021.786448",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Dodich 2021: Evaluation of Discriminative Detection Abilities of Social Cognition Measures for the Diagnosis of the Behavioral Variant of Frontotemporal Dementia: a Systematic Review",
+      "url": "https://doi.org/10.1007/s11065-020-09457-1",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Birkhoff 2016: The behavioral variant of frontotemporal dementia: An analysis of the literature and a case report",
+      "url": "https://doi.org/10.1016/j.ijlp.2016.04.001",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Vernay 2016: Evaluating Behavior in Mouse Models of the Behavioral Variant of Frontotemporal Dementia: Which Test for Which Symptom?",
+      "url": "https://doi.org/10.1159/000439253",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Chatzidimitriou 2023: Correlates of Functional Impairment in Patients with the Behavioral Variant of Frontotemporal Dementia: A PRISMA-Compliant Systematic Review",
+      "url": "https://doi.org/10.3390/ijms241813810",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "van 2026: Exploring neuropsychiatric and behavioral symptoms, and social cognitive deficits in the differential diagnosis of behavioral variant of frontotemporal dementia and primary psychiatric disorders: A systematic literature review",
+      "url": "https://doi.org/10.1002/dad2.70232",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Ghirelli 2024: Clinical and neuroanatomical characterization of the semantic behavioral variant of frontotemporal dementia in a multicenter Italian cohort",
+      "url": "https://doi.org/10.1007/s00415-024-12338-9",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Behavioral variant of frontotemporal dementia (bvFTD) is a neurodegenerative disease that causes dramatic changes in individual and social behavior. It affects people in their early sixties and can be passed down in families.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "The behavioral variant of frontotemporal dementia (bvFTD) is a neurodegenerative disease affecting people in their early sixties, characterized by dramatic changes in individual and social behavior."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "bvFTD is a neurodegenerative disease that causes dramatic changes in individual and social behavior. Its diagnosis can be especially challenging and is relatively underdiagnosed.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The behavioral variant of frontotemporal dementia (bvFTD) is a neurodegenerative disease affecting people in their early sixties, characterized by dramatic changes in individual and social behavior."
+        },
+        {
+          "src": "S2",
+          "quote": "The diagnosis of the behavioral variant of frontotemporal dementia (bvFTD) can be especially challenging and is relatively underdiagnosed."
+        }
+      ]
+    },
+    {
+      "text": "The condition is associated with atrophy of the prefrontal cortex and accumulation of protein aggregates in neurons. Several genes are linked to the disease, including C9ORF72, MAPT, and GRN.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This is accompanied by a characteristic and dramatic atrophy of the prefrontal cortex with the accumulation of protein aggregates in the neurons in this area."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: PSEN1, CHMP2B, TREM2, VCP, MAPT, GRN, SQSTM1, C9ORF72, TMEM106B."
+        }
+      ]
+    },
+    {
+      "text": "People with this condition often act without thinking, eat differently, show less concern for others, and feel less motivated. In behavioural variant frontotemporal dementia, apathy, disinhibition, and compulsions often get worse over time, while in main mental health conditions they often stay the same or get better.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Social disinhibition, changes in food preferences as well as loss of empathy and apathy are commonly described."
+        },
+        {
+          "src": "S7",
+          "quote": "Apathy, disinhibition, and compulsions were more likely to progress in bvFTD, while often remaining stable or improving in PPD."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be challenging due to overlap with primary psychiatric disorders. The use of social tasks in neuropsychological assessment is not currently required by diagnostic guidelines.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The clinical overlap between behavioral variant frontotemporal dementia (bvFTD) and primary psychiatric disorders (PPD) often results in delayed and incorrect diagnoses."
+        },
+        {
+          "src": "S3",
+          "quote": "The use of social tasks in the neuropsychological assessment of the behavioral variant of frontotemporal dementia (bvFTD) is at present not required by diagnostic guidelines, despite extensive literature shows relevant social cognitive dysfunctions in such patients."
+        }
+      ]
+    },
+    {
+      "text": "The pattern of brain shrinkage at the start of the illness seemed to be the best sign of how quickly a person’s daily abilities would fall. The type with more shrinkage in the front of the brain was linked to a faster drop in daily abilities. Problems with planning and a lack of drive also seemed to add to the difficulty with daily tasks.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The anatomical pattern of cerebral atrophy at baseline appeared to be the strongest predictor of the rate of functional decline over time, with the frontal-dominant anatomical subtype being associated with a faster rate of functional impairment."
+        },
+        {
+          "src": "S6",
+          "quote": "Additionally, executive dysfunction as well as apathy appeared to contribute significantly to functional disability in bvFTD patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Point prevalence in the Netherlands is 1-9 per 100,000 people.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Netherlands: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 / 100 000"
+    },
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "In behavioural variant frontotemporal dementia, a lack of drive, acting without thinking, and repeated behaviours were more likely to get worse. In main mental health conditions, these problems often stayed the same or got better.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Apathy, disinhibition, and compulsions were more likely to progress in bvFTD, while often remaining stable or improving in PPD."
+        }
+      ],
+      "value": "Progressive symptoms"
+    },
+    {
+      "text": "Frontal-dominant brain atrophy is associated with faster functional decline.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The anatomical pattern of cerebral atrophy at baseline appeared to be the strongest predictor of the rate of functional decline over time, with the frontal-dominant anatomical subtype being associated with a faster rate of functional impairment."
+        }
+      ],
+      "value": "Faster decline"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "bvFTD has a devastating effect on multiple domains of daily living.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The behavioral variant of frontotemporal dementia (bvFTD) has a devastating effect on multiple domains of daily living."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition typically affects adults, often in their early sixties.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The behavioral variant of frontotemporal dementia (bvFTD) is a neurodegenerative disease affecting people in their early sixties, characterized by dramatic changes in individual and social behavior."
+        }
+      ],
+      "age": "Early sixties",
+      "title": "Typical onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The disease comes with a clear and large shrinkage of the front part of the brain. In this area, clumps of protein build up inside the brain cells.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This is accompanied by a characteristic and dramatic atrophy of the prefrontal cortex with the accumulation of protein aggregates in the neurons in this area."
+        }
+      ],
+      "part": "Prefrontal cortex",
+      "name": "Brain"
+    },
+    {
+      "text": "In some cases, the front part of the temporal lobe may also shrink. This is especially true in a type of frontotemporal dementia called semantic behavioural variant frontotemporal dementia. This condition causes changes in behaviour and word meaning, and it often causes shrinkage in the right front part of the temporal lobe.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Semantic behavioral variant frontotemporal dementia (sbvFTD) is a neurodegenerative condition presenting with specific behavioral and semantic derangements and predominant atrophy of the right anterior temporal lobe (ATL)."
+        }
+      ],
+      "part": "Anterior temporal lobe",
+      "name": "Brain"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis can be challenging and is often delayed due to overlap with psychiatric disorders.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The clinical overlap between behavioral variant frontotemporal dementia (bvFTD) and primary psychiatric disorders (PPD) often results in delayed and incorrect diagnoses."
+        }
+      ]
+    },
+    {
+      "text": "Social cognition measures, such as emotion recognition and theory of mind tasks, may help in diagnosis but are not yet required by guidelines.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although literature seems to suggest that emotion recognition and ToM tasks could be the best choice to ensure a high diagnostic accuracy in clinical settings, further comparative studies are required and no recommendation concerning the use of a specific social task in bvFTD diagnosis can be currently provided."
+        }
+      ]
+    },
+    {
+      "text": "The pattern of brain shrinkage at the start of the illness seemed to be the best sign of how quickly a person’s daily abilities would fall. The type with more shrinkage in the front of the brain was linked to a faster drop in daily abilities.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The anatomical pattern of cerebral atrophy at baseline appeared to be the strongest predictor of the rate of functional decline over time, with the frontal-dominant anatomical subtype being associated with a faster rate of functional impairment."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "bvFTD can be mistaken for primary psychiatric disorders due to overlapping symptoms.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The clinical overlap between behavioral variant frontotemporal dementia (bvFTD) and primary psychiatric disorders (PPD) often results in delayed and incorrect diagnoses."
+        }
+      ],
+      "name": "Primary psychiatric disorders"
+    },
+    {
+      "text": "Semantic behavioural variant frontotemporal dementia showed less trouble with attention and planning, especially compared with behavioural variant frontotemporal dementia. It also had better language skills than the semantic type of primary progressive aphasia.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "sbvFTD showed sparing of attentive/executive functions, especially compared to bvFTD and better language functions compared to svPPA."
+        }
+      ],
+      "name": "Semantic variant primary progressive aphasia"
+    }
+  ],
+  "treatments": [],
+  "family": [],
+  "living": [
+    {
+      "text": "bvFTD has a devastating effect on multiple domains of daily living.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The behavioral variant of frontotemporal dementia (bvFTD) has a devastating effect on multiple domains of daily living."
+        }
+      ],
+      "title": "Daily living"
+    },
+    {
+      "text": "This disease is linked to behaviour that breaks social rules, trouble controlling impulses, and changes in thinking and personality. These are often the first signs of behavioural variant frontotemporal dementia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This disease is associated with antisocial behavior, impulse control disorder and cognitive and personality impairment, which are often the earliest manifestations of the bvFTD."
+        }
+      ],
+      "title": "Legal implications"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can help confirm bvFTD and rule out other conditions?",
+        "How can we distinguish bvFTD from psychiatric disorders?",
+        "What role do social cognition measures play in diagnosis?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What medications are appropriate for managing behavioral symptoms?",
+        "Are there any non-pharmacological therapies that can help?",
+        "How often should we reassess the treatment plan?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of my child inheriting this condition?",
+        "Should family members be tested for genetic mutations?",
+        "What support is available for caregivers?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The optimal use of social cognition tasks in diagnosis is not yet established, and further comparative studies are required.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although literature seems to suggest that emotion recognition and ToM tasks could be the best choice to ensure a high diagnostic accuracy in clinical settings, further comparative studies are required and no recommendation concerning the use of a specific social task in bvFTD diagnosis can be currently provided."
+        }
+      ]
+    }
+  ]
+}

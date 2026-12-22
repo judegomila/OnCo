@@ -1,0 +1,406 @@
+{
+  "orpha": "3307",
+  "slug": "tetrasomy-18p-syndrome",
+  "name": "Tetrasomy 18p syndrome",
+  "synonyms": [
+    "Isochromosome 18p"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3307",
+      "url": "https://www.orpha.net/en/disease/detail/3307",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Swingle 2006: Behavioral management of a long-term survivor with tetrasomy 18p",
+      "url": "https://doi.org/10.1002/ajmg.a.31058",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Saadeh-Jackson 2021: Eye, Ocular Adnexa, and Facial Manifestations of Tetrasomy 18p",
+      "url": "https://doi.org/10.3928/01913913-20210826-01",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Chen 2017: Prenatal diagnosis and molecular cytogenetic characterization of low-level mosaicism for tetrasomy 18p at amniocentesis in a pregnancy with a favorable outcome",
+      "url": "https://doi.org/10.1016/j.tjog.2017.10.024",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Inan 2016: Tetrasomy 18p in a Twin Pregnancy with Diverse Expression in Both Fetuses",
+      "url": "https://doi.org/10.1080/15513815.2016.1188870",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Tetrasomy 18p is a chromosome condition where a person has four copies of the short arm of chromosome 18. It can affect many organ systems.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Tetrasomy 18p, characterized by the presence of four copies of the short arm of chromosome 18, is considered to occur with the nondisjunction in meiosis II after the errors in the meiotic and early postmeiotic mitotic division in the centromere."
+      },
+      {
+        "src": "S3",
+        "quote": "Although many organ systems are affected phenotypically, the ocular manifestations associated with tetrasomy 18p have not been well characterized in the literature."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Tetrasomy 18p is a chromosomal abnormality caused by having four copies of the short arm of chromosome 18, often due to an extra isochromosome. In one case, both parents had normal chromosomes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Tetrasomy 18p, characterized by the presence of four copies of the short arm of chromosome 18, is considered to occur with the nondisjunction in meiosis II after the errors in the meiotic and early postmeiotic mitotic division in the centromere."
+        },
+        {
+          "src": "S4",
+          "quote": "The parental karyotypes were normal."
+        },
+        {
+          "src": "S3",
+          "quote": "Tetrasomy 18p is often the result of an additional isochromosome for the short arm of chromosome 18."
+        }
+      ]
+    },
+    {
+      "text": "A review of 90 patients found that microcephaly, strabismus, low-set ears, and developmental delay were among the most common features. The condition can affect the brain, face, eyes, and muscles.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most common features noted in these 90 patients, with a roughly equal male-to-female ratio of impact (7:8), were as follows: microcephaly (57%), triangular facies (18%), anomalous palpebral fissures (31%), strabismus (48%), low-set ears (52%), hearing loss to some extent (16%), depressed or flat nasal bridge (18%), smooth philtrum (41%), thin upper lip (27%), and highly arched palate (21%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Additionally, many were noted to have feeding difficulties (28%), developmental delay (58%), and abnormal brain findings on imaging (20%). Muscle tone was abnormal in 23% of the patients."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be made prenatally through amniocentesis or postnatally through chromosomal analysis. In some cases, the condition is found in mosaic form, where only some cells carry the extra chromosome material.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Amniocentesis revealed a de novo supernumerary isochromosome 18p in eight of 39 colonies of cultured amniocytes."
+        },
+        {
+          "src": "S2",
+          "quote": "His initial diagnosis, based upon chromosomal analysis at 6 years of age in 1969, was \"trisomy F syndrome.\""
+        }
+      ]
+    },
+    {
+      "text": "One 41-year-old man was reported to have profound mental retardation and aggressive behavior. With improved preventive care and intervention, people with rare chromosomal abnormalities are living longer.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We report on a 41-year-old male with dysmorphic features, marked obesity, profound mental retardation, and aggressive behavior who was recently diagnosed with tetrasomy of the short arm of chromosome 18, [47, XY, i(18)(p10)]."
+        },
+        {
+          "src": "S2",
+          "quote": "With improved preventive care and intervention, patients with rare chromosomal abnormalities are living longer and, therefore, provide insight into the natural history of their disorders."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000 in Europe"
+    },
+    {
+      "text": "One of the most common features",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most common features noted in these 90 patients, with a roughly equal male-to-female ratio of impact (7:8), were as follows: microcephaly (57%), triangular facies (18%), anomalous palpebral fissures (31%), strabismus (48%), low-set ears (52%), hearing loss to some extent (16%), depressed or flat nasal bridge (18%), smooth philtrum (41%), thin upper lip (27%), and highly arched palate (21%)."
+        }
+      ],
+      "value": "Microcephaly (57%)"
+    },
+    {
+      "text": "Developmental delay",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Additionally, many were noted to have feeding difficulties (28%), developmental delay (58%), and abnormal brain findings on imaging (20%)."
+        }
+      ],
+      "value": "58%"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Before birth or in the newborn period"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mistake in cell division during early pregnancy leads to an extra copy of the short arm of chromosome 18.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Tetrasomy 18p, characterized by the presence of four copies of the short arm of chromosome 18, is considered to occur with the nondisjunction in meiosis II after the errors in the meiotic and early postmeiotic mitotic division in the centromere."
+        }
+      ]
+    },
+    {
+      "text": "This extra genetic material can affect how many organ systems develop.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although many organ systems are affected phenotypically, the ocular manifestations associated with tetrasomy 18p have not been well characterized in the literature."
+        }
+      ]
+    },
+    {
+      "text": "This can lead to features like a small head and facial differences.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most common features noted in these 90 patients, with a roughly equal male-to-female ratio of impact (7:8), were as follows: microcephaly (57%), triangular facies (18%), anomalous palpebral fissures (31%), strabismus (48%), low-set ears (52%), hearing loss to some extent (16%), depressed or flat nasal bridge (18%), smooth philtrum (41%), thin upper lip (27%), and highly arched palate (21%)."
+        }
+      ]
+    },
+    {
+      "text": "Some people may also have heart, kidney, or spine problems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is accompanied by various abnormalities including congenital heart defects, lower extremity abnormalities, micrognathia, high arched palate, kyphoscoliosis, microcephaly, myelomeningocele, hernia and renal anomalies."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can be found during amniocentesis, and ultrasound may not show abnormalities.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Prenatal ultrasound was unremarkable."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Features like a small head, facial differences, and feeding difficulties may be noticed.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        },
+        {
+          "src": "S3",
+          "quote": "Additionally, many were noted to have feeding difficulties (28%), developmental delay (58%), and abnormal brain findings on imaging (20%)."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "At birth"
+    },
+    {
+      "text": "One child was diagnosed at 6 years old.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "His initial diagnosis, based upon chromosomal analysis at 6 years of age in 1969, was \"trisomy F syndrome.\""
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "One man lived to 41 years old.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We report on a 41-year-old male with dysmorphic features, marked obesity, profound mental retardation, and aggressive behavior who was recently diagnosed with tetrasomy of the short arm of chromosome 18, [47, XY, i(18)(p10)]."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Developmental delay, abnormal brain findings on scans, and seizures can occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Additionally, many were noted to have feeding difficulties (28%), developmental delay (58%), and abnormal brain findings on imaging (20%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "A small head, triangular face, smooth philtrum, and thin upper lip are common.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most common features noted in these 90 patients, with a roughly equal male-to-female ratio of impact (7:8), were as follows: microcephaly (57%), triangular facies (18%), anomalous palpebral fissures (31%), strabismus (48%), low-set ears (52%), hearing loss to some extent (16%), depressed or flat nasal bridge (18%), smooth philtrum (41%), thin upper lip (27%), and highly arched palate (21%)."
+        }
+      ],
+      "part": "Face and head",
+      "name": "Face and head"
+    },
+    {
+      "text": "Strabismus (crossed eyes), low-set ears, and hearing loss can happen.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most common features noted in these 90 patients, with a roughly equal male-to-female ratio of impact (7:8), were as follows: microcephaly (57%), triangular facies (18%), anomalous palpebral fissures (31%), strabismus (48%), low-set ears (52%), hearing loss to some extent (16%), depressed or flat nasal bridge (18%), smooth philtrum (41%), thin upper lip (27%), and highly arched palate (21%)."
+        }
+      ],
+      "part": "Eyes and ears",
+      "name": "Eyes and ears"
+    },
+    {
+      "text": "Congenital heart defects and kidney problems have been reported.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is accompanied by various abnormalities including congenital heart defects, lower extremity abnormalities, micrognathia, high arched palate, kyphoscoliosis, microcephaly, myelomeningocele, hernia and renal anomalies."
+        }
+      ],
+      "part": "Heart and kidneys",
+      "name": "Heart and kidneys"
+    },
+    {
+      "text": "Abnormal muscle tone, scoliosis (curved spine), and lower limb problems can occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Muscle tone was abnormal in 23% of the patients."
+        },
+        {
+          "src": "S5",
+          "quote": "It is accompanied by various abnormalities including congenital heart defects, lower extremity abnormalities, micrognathia, high arched palate, kyphoscoliosis, microcephaly, myelomeningocele, hernia and renal anomalies."
+        }
+      ],
+      "part": "Muscles and bones",
+      "name": "Muscles and bones"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is found by looking at chromosomes, through amniocentesis during pregnancy or chromosomal analysis after birth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Amniocentesis revealed a de novo supernumerary isochromosome 18p in eight of 39 colonies of cultured amniocytes."
+        },
+        {
+          "src": "S2",
+          "quote": "His initial diagnosis, based upon chromosomal analysis at 6 years of age in 1969, was \"trisomy F syndrome.\""
+        }
+      ]
+    },
+    {
+      "text": "In some cases, the extra chromosome material is only in some cells (mosaicism), which can be associated with a favorable outcome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Low-level mosaic tetrasomy 18p at amniocentesis without ultrasound abnormalities can be associated with a favorable outcome."
+        }
+      ]
+    },
+    {
+      "text": "Ultrasound during pregnancy may not always show problems, so a normal scan does not rule out the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Prenatal ultrasound was unremarkable."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "In one case, both parents had normal chromosomes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The parental karyotypes were normal."
+        }
+      ],
+      "q": "Could this happen again?"
+    }
+  ],
+  "living": [
+    {
+      "text": "One adult was reported to have profound mental retardation and aggressive behavior, but with improved preventive care and intervention, people with rare chromosomal abnormalities are living longer.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We report on a 41-year-old male with dysmorphic features, marked obesity, profound mental retardation, and aggressive behavior who was recently diagnosed with tetrasomy of the short arm of chromosome 18, [47, XY, i(18)(p10)]."
+        },
+        {
+          "src": "S2",
+          "quote": "With improved preventive care and intervention, patients with rare chromosomal abnormalities are living longer and, therefore, provide insight into the natural history of their disorders."
+        }
+      ],
+      "title": "Daily life and support"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What does my child's chromosome result mean?",
+        "Is this a new change or could it be inherited?",
+        "What tests do we need to check for heart, kidney, or brain problems?"
+      ]
+    },
+    {
+      "when": "During care",
+      "qs": [
+        "What kind of support can help with feeding and development?",
+        "How often should we see a specialist for eyes, ears, or behavior?",
+        "What should we watch for that needs urgent attention?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What can we expect as my child grows older?",
+        "How can we support my child's learning and communication?",
+        "What support is available for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The long-term behavioral profiles and outcomes from therapy are not well understood, as there is little information in the literature.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Approximately 60 cases of tetrasomy 18p are reported in the literature, with little information regarding their long-term behavioral profiles or outcomes from therapy."
+        }
+      ]
+    }
+  ]
+}

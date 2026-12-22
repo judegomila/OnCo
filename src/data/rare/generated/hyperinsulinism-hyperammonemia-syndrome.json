@@ -1,0 +1,392 @@
+{
+  "orpha": "35878",
+  "slug": "hyperinsulinism-hyperammonemia-syndrome",
+  "name": "Hyperinsulinism-hyperammonemia syndrome",
+  "synonyms": [
+    "HI/HA syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:35878",
+      "url": "https://www.orpha.net/en/disease/detail/35878",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ninković 2016: Hyperinsulinism-hyperammonemia syndrome: a de novo mutation of the GLUD1 gene in twins and a review of the literature",
+      "url": "https://doi.org/10.1515/jpem-2016-0086",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Benner 2020: Multidisciplinary approach in medicine: successful pregnancy in a patient with hyperinsulinism/hyperammonaemia (HI/HA) syndrome",
+      "url": "https://doi.org/10.1136/bcr-2019-234055",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Rosenfeld 2026: Natural History of the Hyperinsulinism/Hyperammonemia Syndrome: A Retrospective Review Incorporating Patient-Centered Data",
+      "url": "https://doi.org/10.1159/000551535",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Hyperinsulinism-hyperammonemia syndrome is a rare inherited condition that causes low blood sugar and high ammonia levels in the blood. It is caused by a change in the GLUD1 gene and usually starts in early life.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Hyperinsulinism-hyperammonemia (HI/HA) syndrome is a rare autosomal dominant disease characterized by recurrent hypoglycemia and persistent mild elevation of plasma ammonia."
+      },
+      {
+        "src": "S2",
+        "quote": "HI/HA syndrome is one of the more common forms of congenital hyperinsulinism (CHI), caused by activating mutations within the GLUD1 gene that encodes the mitochondrial enzyme glutamate dehydrogenase (GDH)."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy, Neonatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hyperinsulinism-hyperammonemia syndrome is a rare genetic condition that leads to recurrent low blood sugar and persistently high ammonia levels. It is one of the more common forms of congenital hyperinsulinism and is caused by changes in the GLUD1 gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hyperinsulinism-hyperammonemia (HI/HA) syndrome is a rare autosomal dominant disease characterized by recurrent hypoglycemia and persistent mild elevation of plasma ammonia."
+        },
+        {
+          "src": "S2",
+          "quote": "HI/HA syndrome is one of the more common forms of congenital hyperinsulinism (CHI), caused by activating mutations within the GLUD1 gene that encodes the mitochondrial enzyme glutamate dehydrogenase (GDH)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern, meaning one changed gene is enough to cause it. It typically begins in infancy or the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "Common features include asymptomatic high ammonia levels, reactive low blood sugar, and high insulin levels. Many people also experience developmental delays, learning difficulties, and seizures.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Asymptomatic hyperammonemia: Very frequent (99-80%). Reactive hypoglycemia: Very frequent (99-80%). Hyperinsulinemic hypoglycemia: Frequent (79-30%). Global developmental delay: Frequent (79-30%). Specific learning disability: Frequent (79-30%). Generalized non-motor (absence) seizure: Frequent (79-30%). Generalized-onset seizure: Frequent (79-30%). Intellectual disability, moderate: Frequent (79-30%). Attention deficit hyperactivity disorder: Frequent (79-30%). Fasting hyperinsulinemia: Frequent (79-30%). EEG with generalized epileptiform discharges: Frequent (79-30%). Increased urine alpha-ketoglutarate concentration: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "In a review, 66 patients from medical records and 15 from a registry were included. Eighty percent of the medical record group were treated with diazoxide. Epilepsy and neurodevelopmental issues were common, affecting 29% and 64% of the medical record group, respectively. The authors highlight the need for long-term follow-up of both endocrine and neuropsychological health.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A total of 66 patients (36 female) from the medical record review and 15 patients (7 female, 3 sex not reported) from HIGR were included."
+        },
+        {
+          "src": "S4",
+          "quote": "Eighty percent of the medical record cohort and 82% of HIGR participants were treated with diazoxide and most continued treatment over the follow-up period."
+        },
+        {
+          "src": "S4",
+          "quote": "Epilepsy (29% of medical record cohort, 33% HIGR participants) and neurodevelopmental issues (64% medical record cohort, 73% HIGR participants) were common."
+        },
+        {
+          "src": "S4",
+          "quote": "Our findings underscore the importance of longitudinal endocrine and neuropsychological follow-up for patients with HI/HA syndrome and demonstrate the potential value of patient-driven registry data to address persistent knowledge gaps in the natural history of rare diseases."
+        }
+      ]
+    },
+    {
+      "text": "Pregnancy in people with this syndrome requires careful, multidisciplinary management. A case report described a successful pregnancy where extensive care during the preconception, pregnancy, delivery, and postpartum periods led to good outcomes for both the mother and the baby.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This case illustrates the importance of multidisciplinary counselling and management of pregnancies in women with complex medical conditions, especially concerning women with cognitive impairment."
+        },
+        {
+          "src": "S3",
+          "quote": "In our case, the extensive multidisciplinary care during the preconception period, pregnancy, delivery and postpartum period resulted in a good maternal and neonatal outcome."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HI/HA syndrome is one of the more common forms of congenital hyperinsulinism (CHI), caused by activating mutations within the GLUD1 gene that encodes the mitochondrial enzyme glutamate dehydrogenase (GDH)."
+        }
+      ],
+      "value": "GLUD1 gene"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or neonatal period"
+    },
+    {
+      "text": "Common treatment",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Eighty percent of the medical record cohort and 82% of HIGR participants were treated with diazoxide and most continued treatment over the follow-up period."
+        }
+      ],
+      "value": "Diazoxide"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the GLUD1 gene leads to an overactive enzyme called glutamate dehydrogenase.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HI/HA syndrome is one of the more common forms of congenital hyperinsulinism (CHI), caused by activating mutations within the GLUD1 gene that encodes the mitochondrial enzyme glutamate dehydrogenase (GDH)."
+        }
+      ]
+    },
+    {
+      "text": "This condition is characterized by recurrent low blood sugar and a persistent mild rise in blood ammonia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hyperinsulinism-hyperammonemia (HI/HA) syndrome is a rare autosomal dominant disease characterized by recurrent hypoglycemia and persistent mild elevation of plasma ammonia."
+        }
+      ]
+    },
+    {
+      "text": "At the same time, the body builds up ammonia, a waste product, in the blood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hyperinsulinism-hyperammonemia (HI/HA) syndrome is a rare autosomal dominant disease characterized by recurrent hypoglycemia and persistent mild elevation of plasma ammonia."
+        }
+      ]
+    },
+    {
+      "text": "These changes can lead to symptoms like low blood sugar, high ammonia levels, and problems with development and the brain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The hyperinsulinism/hyperammonemia (HI/HA) syndrome manifests with fasting and protein-induced hypoglycemia, hyperammonemia, and neurodevelopmental features including epilepsy."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition starts in infancy or the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy or neonatal period",
+      "title": "Early life"
+    },
+    {
+      "text": "In one case of twins, seizures and cognitive problems developed in early childhood despite early treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Despite early treatment with diazoxide and a low protein diet, they both developed non-hypoglycemic seizures in early childhood followed by cognitive impairment."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Early childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain can be affected, leading to seizures, developmental delays, learning difficulties, and intellectual disability.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Frequent (79-30%). Specific learning disability: Frequent (79-30%). Generalized non-motor (absence) seizure: Frequent (79-30%). Generalized-onset seizure: Frequent (79-30%). Intellectual disability, moderate: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "The body's blood sugar and ammonia levels are affected, with low blood sugar and high ammonia being very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Asymptomatic hyperammonemia: Very frequent (99-80%). Reactive hypoglycemia: Very frequent (99-80%). Hyperinsulinemic hypoglycemia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Blood and metabolism",
+      "name": "Blood and metabolism"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Long-term follow-up of endocrine and neuropsychological health is important.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our findings underscore the importance of longitudinal endocrine and neuropsychological follow-up for patients with HI/HA syndrome and demonstrate the potential value of patient-driven registry data to address persistent knowledge gaps in the natural history of rare diseases."
+        }
+      ],
+      "organ": "Endocrine and neuropsychological health",
+      "test": "Longitudinal follow-up",
+      "who": "People with HI/HA syndrome",
+      "start": "Not specified",
+      "repeat": "Longitudinal"
+    }
+  ],
+  "diagnosis": [],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "In a study, 80% of the medical record cohort were treated with diazoxide, and most continued it over time.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Eighty percent of the medical record cohort and 82% of HIGR participants were treated with diazoxide and most continued treatment over the follow-up period."
+        }
+      ],
+      "name": "Diazoxide",
+      "use": "Treatment for this condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A low protein diet is used to help manage the condition. In one case of twins, it was used alongside diazoxide.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Despite early treatment with diazoxide and a low protein diet, they both developed non-hypoglycemic seizures in early childhood followed by cognitive impairment."
+        }
+      ],
+      "name": "Low protein diet",
+      "use": "To help manage the condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Multidisciplinary care is important for managing pregnancy in people with this condition. A case report showed that careful planning and care during pregnancy led to good outcomes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In our case, the extensive multidisciplinary care during the preconception period, pregnancy, delivery and postpartum period resulted in a good maternal and neonatal outcome."
+        }
+      ],
+      "name": "Multidisciplinary care for pregnancy",
+      "use": "To manage pregnancy safely",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern. This means one changed gene is enough to cause it.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy requires careful, multidisciplinary management. A case report showed that extensive care during the preconception, pregnancy, delivery, and postpartum periods can lead to good outcomes for both the mother and the baby.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In our case, the extensive multidisciplinary care during the preconception period, pregnancy, delivery and postpartum period resulted in a good maternal and neonatal outcome."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "People with this condition may experience developmental delays, learning difficulties, and attention deficit hyperactivity disorder.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Attention deficit hyperactivity disorder: Frequent (79-30%)."
+        }
+      ],
+      "title": "Daily life and school"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "What does the genetic result mean for our family?",
+        "What are the first steps in managing the condition?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How often do we need to check blood sugar and ammonia levels?",
+        "What are the signs that the treatment is not working?",
+        "How can we manage the condition at home and at school?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What kind of long-term follow-up do we need?",
+        "How might this condition affect pregnancy in the future?",
+        "What support is available for learning and development?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is a lack of information describing the natural history of the condition. A study noted that there are persistent knowledge gaps in the natural history of this rare disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There is a paucity of information describing the natural history of the HI/HA syndrome."
+        },
+        {
+          "src": "S4",
+          "quote": "Our findings underscore the importance of longitudinal endocrine and neuropsychological follow-up for patients with HI/HA syndrome and demonstrate the potential value of patient-driven registry data to address persistent knowledge gaps in the natural history of rare diseases."
+        }
+      ]
+    }
+  ]
+}

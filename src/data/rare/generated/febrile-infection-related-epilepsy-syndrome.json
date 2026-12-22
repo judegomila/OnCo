@@ -1,0 +1,645 @@
+{
+  "orpha": "163703",
+  "slug": "febrile-infection-related-epilepsy-syndrome",
+  "name": "Febrile infection-related epilepsy syndrome",
+  "synonyms": [
+    "DESC syndrome",
+    "Devastating epileptic encephalopathy in school-aged children",
+    "FIRES",
+    "Fever-induced refractory epileptic encephalopathy in school-aged children",
+    "AERRPS",
+    "Acute encephalitis with refractory repetitive partial seizures",
+    "Acute non-herpetic encephalitis with severe refractory status epilepticus"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:163703",
+      "url": "https://www.orpha.net/en/disease/detail/163703",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Hirsch 2018: Proposed consensus definitions for new-onset refractory status epilepticus (NORSE), febrile infection-related epilepsy syndrome (FIRES), and related conditions",
+      "url": "https://doi.org/10.1111/epi.14016",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Wickstrom 2022: International consensus recommendations for management of New Onset Refractory Status Epilepticus (NORSE) incl. Febrile Infection-Related Epilepsy Syndrome (FIRES): Statements and Supporting Evidence",
+      "url": "https://doi.org/10.1111/epi.17397",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Sheikh 2023: A practical approach to in-hospital management of new-onset refractory status epilepticus/febrile infection related epilepsy syndrome",
+      "url": "https://doi.org/10.3389/fneur.2023.1150496",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Serino 2019: Febrile infection-related epilepsy syndrome (FIRES): prevalence, impact and management strategies",
+      "url": "https://doi.org/10.2147/ndt.s177803",
+      "kind": "guideline"
+    },
+    "S12": {
+      "label": "Specchio 2020: New-onset refractory status epilepticus and febrile infection-related epilepsy syndrome",
+      "url": "https://doi.org/10.1111/dmcn.14553",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Luo 2022: Vagus nerve stimulation for super-refractory status epilepticus in febrile infection-related epilepsy syndrome: a pediatric case report and literature review",
+      "url": "https://doi.org/10.1007/s00381-021-05410-6",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Febrile infection-related epilepsy syndrome is a rare, severe brain condition where a child or adult develops continuous seizures after a feverish illness. It is a type of new-onset refractory status epilepticus, meaning the seizures do not stop with standard medicines.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "FIRES is a subcategory of NORSE, applicable for all ages, that requires a prior febrile infection starting between 2 weeks and 24 hours prior to onset of refractory status epilepticus, with or without fever at onset of status epilepticus."
+      },
+      {
+        "src": "S6",
+        "quote": "Febrile infection-related epilepsy syndrome (FIRES) is a rare catastrophic epileptic encephalopathy with a yet undefined etiology, affecting healthy children."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The exact cause of FIRES is unknown, but it is believed to be an immune-mediated process triggered by an infection. If no cause is found after extensive testing, the condition is known as cryptogenic NORSE.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Postinfectious immune activation is likely an important cause for NORSE/FIRES (M = 8, MA = 8, MP = 8.5, LA = 91.6%, LD = 2.1%)."
+        },
+        {
+          "src": "S4",
+          "quote": "If no cause is found after an extensive evaluation, the disorder should be considered cryptogenic (i.e., NORSE of unknown etiology)."
+        }
+      ]
+    },
+    {
+      "text": "The clinical course is typically biphasic. The acute phase is characterized by refractory status epilepticus, which often requires intensive care. This is followed by a chronic phase, where patients develop drug-resistant epilepsy and neurological impairment.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Disease course is biphasic: acute phase followed by chronic phase with refractory epilepsy and neurological impairment."
+        },
+        {
+          "src": "S5",
+          "quote": "Seizures are refractory and usually super-refractory (i.e., persist despite 24 h of anesthesia), requiring a prolonged intensive care unit stay, often (but not always) with fair to poor outcomes."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis involves a comprehensive workup to rule out other causes of status epilepticus, such as infections, autoimmune encephalitis, and metabolic disorders. This includes blood and cerebrospinal fluid tests, brain MRI, continuous EEG, and genetic testing. A specific biomarker for FIRES does not currently exist.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "To date, the absence of specific biomarkers poses a significant diagnostic challenge; nonetheless, early diagnosis is very important for optimal management."
+        },
+        {
+          "src": "S5",
+          "quote": "Extensive testing of blood and CSF for infectious, rheumatologic, and metabolic conditions, neuroimaging, EEG, autoimmune/paraneoplastic antibody evaluations, malignancy screen, genetic testing, and CSF metagenomics may reveal the etiology in some patients, while a significant proportion of patients' disease remains unexplained, known as NORSE of unknown etiology or cryptogenic NORSE."
+        }
+      ]
+    },
+    {
+      "text": "Treating this condition is difficult. In the first 24 to 48 hours, doctors manage seizures using standard methods for refractory status epilepticus. This is a severe, ongoing seizure state that does not stop with usual medication. Consensus guidelines suggest starting first-line immunotherapy within 72 hours. This may involve steroids, intravenous immunoglobulins, or plasmapheresis. If the patient does not improve, the ketogenic diet and second-line immunotherapy should begin within seven days. For patients who still do not respond, second-line options like anakinra or tocilizumab may be considered.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Management of seizures in the initial 24-48 h should be like any case of refractory status epilepticus. However, based on the published consensus recommendations, the first-line immunotherapy should begin within 72 h using steroids, intravenous immunoglobulins, or plasmapheresis."
+        },
+        {
+          "src": "S5",
+          "quote": "If there is no improvement, the ketogenic diet and second-line immunotherapy should start within seven days. Rituximab is recommended as the second-line treatment if there is a strong suggestion or proof of an antibody-mediated disease, while anakinra or tocilizumab are recommended for cryptogenic cases."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "FIRES is a rare condition. In Germany, the annual incidence in children and adolescents is estimated to be 1 in 1,000,000.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Based on a prospective hospital-based German-wide surveillance program, van Baalen and colleagues estimated the annual incidence and prevalence of FIRES among children and adolescents in Germany to be, respectively, 1: 1,000,000 and 1: 100,000."
+        }
+      ],
+      "value": "1 in 1,000,000"
+    },
+    {
+      "text": "The condition is most common in children of school age, with a peak between 5 and 13 years, and is more frequent in boys.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Affected patients are mainly children between 5 and 13 years of age, with a peak during school age and a male preponderance."
+        }
+      ],
+      "value": "5-13 years"
+    },
+    {
+      "text": "The outcome is often poor. A significant proportion of survivors develop drug-resistant epilepsy and cognitive disabilities.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The outcome of FIRES is poor, with a death rate of up to 30%, , refractory epilepsy at follow-up often immediately following the acute phase and cognitive delay in 66–100% of the survivors."
+        }
+      ],
+      "value": "66-100% cognitive delay"
+    },
+    {
+      "text": "There is no specific treatment that works for everyone. The ketogenic diet is considered one of the most promising therapies.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The treatment of FIRES represents a significant challenge for clinicians and is associated with low success rates. Early introduction of ketogenic diet seems to represent the most effective and promising treatment."
+        }
+      ],
+      "value": "Ketogenic diet"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "New-onset continuous or repeated seizures that do not stop are a medical emergency.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Status epilepticus (SE) is a neurologic emergency."
+        }
+      ],
+      "sign": "Continuous or repeated seizures that do not stop"
+    }
+  ],
+  "how": [
+    {
+      "text": "A person with an unremarkable neurological history gets a common feverish illness, such as a cold or stomach bug.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Affected patients have an unremarkable neurological history and, in close relation with a febrile illness (mainly upper respiratory tract infection or, less frequently, gastroenteritis), abruptly develop several seizures (even 50–100 per day)."
+        }
+      ]
+    },
+    {
+      "text": "Between 24 hours and two weeks after the fever starts, the person develops frequent seizures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "FIRES is a subcategory of NORSE, applicable for all ages, that requires a prior febrile infection starting between 2 weeks and 24 hours prior to onset of refractory status epilepticus, with or without fever at onset of status epilepticus."
+        }
+      ]
+    },
+    {
+      "text": "The seizures quickly become continuous (status epilepticus) and do not respond to standard anti-seizure medicines.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In less than 24 hours, seizures evolve toward a prolonged, refractory SE."
+        }
+      ]
+    },
+    {
+      "text": "The brain becomes inflamed, which makes the seizures even harder to control, creating a cycle of seizures and inflammation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A vicious cycle where inflammation promotes seizures which in turn upholds an inflammatory state, leading to network reorganization and refractory seizures, has been proposed."
+        }
+      ]
+    },
+    {
+      "text": "After the acute phase, the person enters a chronic phase with ongoing, difficult-to-control epilepsy and neurological impairment.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Disease course is biphasic: acute phase followed by chronic phase with refractory epilepsy and neurological impairment."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "FIRES can occur at any age, but it is most common in children of school age (5-13 years).",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Affected patients are mainly children between 5 and 13 years of age, with a peak during school age and a male preponderance."
+        },
+        {
+          "src": "S2",
+          "quote": "FIRES is a subcategory of NORSE, applicable for all ages, that requires a prior febrile infection starting between 2 weeks and 24 hours prior to onset of refractory status epilepticus, with or without fever at onset of status epilepticus."
+        }
+      ],
+      "age": "5-13 years",
+      "title": "School age"
+    },
+    {
+      "text": "It can also occur in adults. The definition applies to all ages.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "FIRES is a subcategory of NORSE, applicable for all ages, that requires a prior febrile infection starting between 2 weeks and 24 hours prior to onset of refractory status epilepticus, with or without fever at onset of status epilepticus."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain is the main organ affected. The condition causes severe, continuous seizures (status epilepticus).",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Febrile infection-related epilepsy syndrome (FIRES) is a rare catastrophic epileptic encephalopathy with a yet undefined etiology, affecting healthy children."
+        },
+        {
+          "src": "S2",
+          "quote": "FIRES is a subcategory of NORSE, applicable for all ages, that requires a prior febrile infection starting between 2 weeks and 24 hours prior to onset of refractory status epilepticus, with or without fever at onset of status epilepticus."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The initial feverish illness is often a common infection, such as an upper respiratory tract infection or gastroenteritis (stomach bug).",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Affected patients have an unremarkable neurological history and, in close relation with a febrile illness (mainly upper respiratory tract infection or, less frequently, gastroenteritis), abruptly develop several seizures (even 50–100 per day)."
+        }
+      ],
+      "part": "Respiratory and digestive systems",
+      "name": "Respiratory and digestive systems"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A brain MRI should be performed in the first 48 hours of admission. Repeated MRIs are recommended to monitor the disease and check for any new changes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Brain MRI should be performed during the initial 48 h of admission in most or all patients with NORSE/FIRES (M = 9, MA = 9, MP = 9, LA = 97.9%, LD = 0%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Repeated MRI has an important role in monitoring disease progression (M = 9, MA = 9, MP = 8, LA = 87.5%, LD = 0%)."
+        }
+      ],
+      "organ": "Brain",
+      "test": "MRI",
+      "who": "Most or all patients",
+      "start": "Initial 48 hours of admission",
+      "repeat": "Repeated MRI"
+    },
+    {
+      "text": "Continuous EEG monitoring is needed to manage seizures.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Continuous electroencephalographic (EEG) monitoring is needed to manage seizures in NORSE/FIRES (M = 9, MA = 9, MP = 9, LA = 95.8%, LD = 2.1%)."
+        }
+      ],
+      "organ": "Brain",
+      "test": "Continuous EEG",
+      "who": "All patients",
+      "start": "During acute phase",
+      "repeat": "Continuous"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on the clinical presentation. There is no single test to confirm FIRES.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "As no certain cause of FIRES has been identified yet in the majority of patients, diagnosis of FIRES is essentially clinical and no biological markers or genetic testing are available for diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "An extensive workup is needed to rule out other causes of seizures, such as infections, autoimmune conditions, and metabolic disorders. This includes blood and cerebrospinal fluid tests, brain MRI, and continuous EEG.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Extensive testing of blood and CSF for infectious, rheumatologic, and metabolic conditions, neuroimaging, EEG, autoimmune/paraneoplastic antibody evaluations, malignancy screen, genetic testing, and CSF metagenomics may reveal the etiology in some patients, while a significant proportion of patients' disease remains unexplained, known as NORSE of unknown etiology or cryptogenic NORSE."
+        }
+      ]
+    },
+    {
+      "text": "In more than half of patients, no specific cause is found even after this full workup. This is called cryptogenic NORSE.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Published data indicate that more than half of adult and pediatric patients with NORSE/FIRES do not have an established etiology after the comprehensive diagnostic workup, thereby representing cryptogenic NORSE."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "FIRES can be mistaken for other conditions that cause seizures after a fever, such as febrile seizures, or genetic epilepsies like Dravet syndrome. The timing of the fever helps to distinguish FIRES.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is important to consider that during childhood, many peculiar conditions can result in prolonged SE, including febrile seizures and febrile SE. Also, genetic disorders such as Dravet syndrome and Alpers syndrome involve fever-associated SE. Therefore, a differential diagnosis with genetic associated with fever-induced epilepsy (such as in SCN1A, PCDH19 or POLG1 related epilepsies) should be taken into account."
+        },
+        {
+          "src": "S2",
+          "quote": "FIRES is a subcategory of NORSE, applicable for all ages, that requires a prior febrile infection starting between 2 weeks and 24 hours prior to onset of refractory status epilepticus, with or without fever at onset of status epilepticus."
+        }
+      ],
+      "name": "Febrile seizures, genetic epilepsies"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Antiseizure medications are used to try to stop the seizures, but they are often not effective in FIRES.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The efficacy of ASMs in NORSE/FIRES is generally low, and no concrete evidence exists to recommend a preferential use of specific drugs."
+        }
+      ],
+      "name": "Antiseizure medications",
+      "use": "To stop seizures",
+      "watch": "Often ineffective",
+      "standing": "In use"
+    },
+    {
+      "text": "Anesthetic drugs are used to stop the seizures when other medicines fail.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Anesthetic drug use should be similar to treatment of RSE in other conditions during the initial 48 h of NORSE/FIRES management."
+        }
+      ],
+      "name": "Anesthetic drugs",
+      "use": "To stop seizures in refractory status epilepticus",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Steroids are a first-line immunotherapy. They should be started within the first 72 hours.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Steroids are the first‐line immunological treatment in NORSE/FIRES (M = 8, MA = 8, MP = 8, LA = 87.5%, LD = 2.1%)."
+        },
+        {
+          "src": "S4",
+          "quote": "First‐line immunological treatment should be started during the first 72 h (M = 9, MA = 8.5, MP = 9, LA = 95.8%, LD = 4.2%)."
+        }
+      ],
+      "name": "Steroids",
+      "use": "First-line immunotherapy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravenous immunoglobulins (IVIG) are another first-line immunotherapy that can be used alone.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "IVIG can be given as an alternative to steroids as first‐line immunological treatment (M = 7, MA = 7, MP = 7, LA = 65.6%, LD = 4.2%)."
+        }
+      ],
+      "name": "Intravenous immunoglobulins (IVIG)",
+      "use": "First-line immunotherapy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Plasmapheresis (plasma exchange) can be used as an immunotherapy, but there are concerns about it removing antiseizure medications.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We therefore give no recommendation concerning TPE beyond that it should not delay initiation of treatments that are more likely to succeed (i.e., KD and immunotherapy)."
+        },
+        {
+          "src": "S4",
+          "quote": "Some argued that the risks of eliminating the ASMs associated with TPE were not acceptable, considering the lack of evidence for its superior efficacy."
+        }
+      ],
+      "name": "Plasmapheresis (plasma exchange)",
+      "use": "Immunotherapy",
+      "watch": "May remove antiseizure medications; no clear recommendation over other first-line treatments",
+      "standing": "In use"
+    },
+    {
+      "text": "The ketogenic diet is recommended to be started in the first week of hospitalization. It has been shown to be effective in controlling seizures in some patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "KD should be initiated in the first week (M = 8, MA = 6.5, MP = 9, LA = 77.1%, LD"
+        },
+        {
+          "src": "S5",
+          "quote": "The ketogenic diet was shown to effectively control seizures within a few days of ketonuria in a pediatric FIRES series and was the only therapeutic agent that possibly shortened the acute phase in a retrospective study of 77 children with NORSE."
+        }
+      ],
+      "name": "Ketogenic diet",
+      "use": "To control seizures and potentially shorten the acute phase",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Tocilizumab is a medicine that blocks another inflammatory signal (interleukin-6). It is also recommended for cryptogenic cases.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In cryptogenic NORSE, IL-1R antagonists or IL-6 antagonists should be used, at least based on the current (limited) state of knowledge."
+        },
+        {
+          "src": "S5",
+          "quote": "Tocilizumab is a humanized monoclonal antibody against the IL-6 receptor, which has been used in rheumatoid arthritis, giant cell vasculitis, and cytokine release syndrome."
+        }
+      ],
+      "name": "Tocilizumab",
+      "use": "Immunotherapy for cryptogenic cases",
+      "watch": "Evidence is limited",
+      "standing": "In use"
+    },
+    {
+      "text": "Rituximab is a medicine that targets the immune system. It is recommended as a second-line treatment if there is strong evidence that the condition is caused by antibodies (antibody-mediated disease).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Rituximab is recommended as the second-line treatment if there is a strong suggestion or proof of an antibody-mediated disease"
+        }
+      ],
+      "name": "Rituximab",
+      "use": "Second-line immunotherapy for antibody-mediated disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Experts recommend it as the first-line immunological treatment, to be started within the first 72 hours after common infections are ruled out, although it is often ineffective in cryptogenic cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Steroids are the first‐line immunological treatment in NORSE/FIRES (M = 8, MA = 8, MP = 8, LA = 87.5%, LD = 2.1%)."
+        },
+        {
+          "src": "S4",
+          "quote": "If given, steroids should be administered in the form of methylprednisolone in a dose of 20–30 mg/kg per day (maximum = 1 g) for 3–5 days (M = 9, MA = 8, MP = 9, LA = 93.8%, LD = 0%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Steroids are the first-line immunologic agent and should be started within 72 h of admission, preferably earlier if the initial etiologic workup is complete."
+        },
+        {
+          "src": "S4",
+          "quote": "Although often ineffective in cryptogenic NORSE/FIRES,, CS should be initiated pending autoantibody panel report as soon as the most common viral, bacterial, and fungal infections have been ruled out."
+        }
+      ],
+      "name": "Methylprednisolone",
+      "use": "First-line immunological treatment in the acute phase",
+      "watch": "Often ineffective in cryptogenic NORSE/FIRES; should be started after common infections are ruled out.",
+      "standing": "In use"
+    },
+    {
+      "text": "Vagus nerve stimulation is a long-term treatment to help control seizures after a person has recovered from a prolonged seizure. It may help reduce seizures in children whose epilepsy has not responded to medicines after FIRES. It is an approved treatment for hard-to-control epilepsy and has been shown to reduce how often and how severe seizures are.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Vagus nerve stimulation (VNS) is generally introduced as chronic treatment for seizure control after recovery from SE."
+        },
+        {
+          "src": "S6",
+          "quote": "Notwithstanding, VNS appears to have a favorable effect on SE, NORSE and generalized convulsive seizures in children with post-FIRES medically intractable epilepsy."
+        },
+        {
+          "src": "S17",
+          "quote": "Vagus nerve stimulation (VNS) is an FDA-approved therapy for refractory epilepsy that has been shown to decrease the frequency and severity of seizures."
+        }
+      ],
+      "name": "Vagus nerve stimulation",
+      "use": "Chronic treatment for seizure control after recovery from status epilepticus",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "FIRES is not considered an inherited condition. It is sporadic, meaning it happens by chance and is not passed from parent to child. There is no known pattern of inheritance.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S6",
+          "quote": "It is sporadic and extremely rare, which significantly hampers the collection of clinical data necessary to develop effective management strategies."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "After the acute phase, many patients will need long-term management for drug-resistant epilepsy. This may involve ongoing immunotherapy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Many patients will have pharmacoresistant epilepsy at discharge, and some may need continued immunologic treatments and an epilepsy surgery evaluation."
+        }
+      ],
+      "title": "Long-term epilepsy management"
+    },
+    {
+      "text": "Intensive physical and cognitive rehabilitation is usually necessary after a long hospital stay to help the person regain as much function as possible.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Intensive motor and cognitive rehab are usually necessary after a prolonged hospital stay."
+        }
+      ],
+      "title": "Rehabilitation"
+    },
+    {
+      "text": "Many survivors develop cognitive and behavioral problems, such as learning disabilities.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "More than 90% of patients with NORSE/FIRES will develop cognitive disabilities largely characterized by frontal lobe dysfunction with lack of motor and speech initiatives, perseveration, and poor attention."
+        },
+        {
+          "src": "S6",
+          "quote": "The survivors with previous normal cognitive levels usually develop learning disabilities"
+        }
+      ],
+      "title": "Cognitive and behavioral impact"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is FIRES a separate disease or a type of NORSE?",
+      "a": {
+        "text": "Some sources describe FIRES as a distinct syndrome.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "However, FIRES is also recognized as a distinct syndrome as defined by the International League Against Epilepsy (ILAE) nosology task force, and identifying NORSE cases that fulfill FIRES criteria is therefore important."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources, including the main consensus definition, state that FIRES is a subcategory of NORSE, not a separate entity.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "FIRES is a subcategory of NORSE, applicable for all ages, that requires a prior febrile infection starting between 2 weeks and 24 hours prior to onset of refractory status epilepticus, with or without fever at onset of status epilepticus."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests have been done to rule out other causes of the seizures, such as infection or autoimmune conditions?",
+        "Is my child's case considered 'cryptogenic' (no known cause) or has a specific cause been found?",
+        "What is the plan for managing the seizures in the next 24 to 72 hours?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "Which immunotherapy is being recommended and why? What are the main risks?",
+        "When will the ketogenic diet be started, and how will it be managed?",
+        "How are you monitoring the brain's activity with EEG, and what does it show?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What kind of long-term epilepsy treatment will my child need after leaving hospital?",
+        "What rehabilitation services are available to help with physical and cognitive recovery?",
+        "How can we get support for the emotional and psychological impact on our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not know what causes FIRES.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Febrile infection-related epilepsy syndrome (FIRES) is a rare catastrophic epileptic encephalopathy with a yet undefined etiology, affecting healthy children."
+        }
+      ]
+    },
+    {
+      "text": "There is no specific biomarker that can diagnose FIRES.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "To date, the absence of specific biomarkers poses a significant diagnostic challenge; nonetheless, early diagnosis is very important for optimal management."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,603 @@
+{
+  "orpha": "99429",
+  "slug": "complete-androgen-insensitivity-syndrome",
+  "name": "Complete androgen insensitivity syndrome",
+  "synonyms": [
+    "CAIS",
+    "Complete androgen resistance syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:99429",
+      "url": "https://www.orpha.net/en/disease/detail/99429",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Lanciotti 2019: Different Clinical Presentations and Management in Complete Androgen Insensitivity Syndrome (CAIS)",
+      "url": "https://doi.org/10.3390/ijerph16071268",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Bertelloni 2011: Hormonal management of complete androgen insensitivity syndrome from adolescence onward",
+      "url": "https://doi.org/10.1159/000334162",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Fraccascia 2024: Complete Androgen Insensitivity Syndrome in a Young Girl with Primary Amenorrhea and Suspected Delayed Puberty: A Case-Based Review of Clinical Management, Surgical Follow-Up, and Oncological Risk",
+      "url": "https://doi.org/10.3390/diseases12100235",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Nezzo 2013: Role of imaging in the diagnosis and management of complete androgen insensitivity syndrome in adults",
+      "url": "https://doi.org/10.1155/2013/158484",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Cheikhelard 2009: Complete androgen insensitivity syndrome: diagnosis and management",
+      "url": "https://doi.org/10.1586/eem.09.31",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Wang 2025: Molecular pathogenesis, diagnosis, and management challenges in complete androgen insensitivity syndrome",
+      "url": "https://doi.org/10.3389/fendo.2025.1600343",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Barbagallo 2021: Complete Androgen Insensitivity Syndrome: From the Relevance of an Accurate Genetic Diagnosis to the Challenge of Clinical Management. A Case Report",
+      "url": "https://doi.org/10.3390/medicina57111142",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Tyutyusheva 2021: Complete Androgen Insensitivity Syndrome: From Bench to Bed",
+      "url": "https://doi.org/10.3390/ijms22031264",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Cools 2017: Update on the Pathophysiology and Risk Factors for the Development of Malignant Testicular Germ Cell Tumors in Complete Androgen Insensitivity Syndrome",
+      "url": "https://doi.org/10.1159/000477921",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Bertelloni 2017: Bone Mineral Density in Women Living with Complete Androgen Insensitivity Syndrome and Intact Testes or Removed Gonads",
+      "url": "https://doi.org/10.1159/000477599",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Barros 2021: Complete androgen insensitivity syndrome and risk of gonadal malignancy: systematic review",
+      "url": "https://doi.org/10.6065/apem.2040170.085",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Guo 2023: Complete androgen insensitivity syndrome: a case report and literature review",
+      "url": "https://doi.org/10.1177/03000605231154413",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Asanidze 2024: Complexities of complete androgen insensitivity syndrome: insights from a case report and literature review",
+      "url": "https://doi.org/10.1177/03000605241300058",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Birnbaum 2018: Oestrogen versus androgen in hormone-replacement therapy for complete androgen insensitivity syndrome: a multicentre, randomised, double-dummy, double-blind crossover trial",
+      "url": "https://doi.org/10.1016/s2213-8587(18)30197-9",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Learner 2026: Evolution of Gonadal Management in Complete Androgen Insensitivity Syndrome: A 25-Year Retrospective Cohort Study from a Dedicated Differences of Sex Development Service",
+      "url": "https://doi.org/10.1016/j.jpag.2026.02.007",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Complete androgen insensitivity syndrome is a rare genetic condition where a person with a male chromosome pattern develops a female body. The body cannot respond to male hormones, so the person looks and feels female but has no uterus and cannot have children.",
+    "evidence": [
+      {
+        "src": "S8",
+        "quote": "Complete androgen insensitivity syndrome (CAIS) is a rare X-linked recessive disorder of sex development (DSD) caused by androgen receptor (AR) gene mutation and present with female phenotypes with male chromosomal karyotype."
+      },
+      {
+        "src": "S8",
+        "quote": "AMH induces the regression of müllerian ducts with the absence of uterus, fallopian tubes, and upper third of the vagina."
+      },
+      {
+        "src": "S8",
+        "quote": "individuals with CAIS present with a typical female phenotype, primary amenorrhea (PA) and infertility"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Complete androgen insensitivity syndrome is a rare condition where a person with a male chromosome pattern develops a female body. The body cannot respond to male hormones, so the person looks and feels female but has no uterus and cannot have children.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Complete androgen insensitivity syndrome (CAIS) is a rare X-linked recessive disorder of sex development (DSD) caused by androgen receptor (AR) gene mutation and present with female phenotypes with male chromosomal karyotype."
+        },
+        {
+          "src": "S8",
+          "quote": "AMH induces the regression of müllerian ducts with the absence of uterus, fallopian tubes, and upper third of the vagina."
+        },
+        {
+          "src": "S8",
+          "quote": "individuals with CAIS present with a typical female phenotype, primary amenorrhea (PA) and infertility"
+        }
+      ]
+    },
+    {
+      "text": "The condition is caused by a change in the androgen receptor gene, which is on the X chromosome. The change means the body cannot use male hormones, so the person develops a female body.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Complete androgen insensitivity syndrome (CAIS) is an X-linked recessive genetic disorder resulting from maternally inherited or de novo mutations involving the androgen receptor gene, situated in the Xq11-q12 region."
+        },
+        {
+          "src": "S7",
+          "quote": "Complete androgen insensitivity syndrome (CAIS) is an X-linked genetic disorder affecting 46,XY individuals, characterized by the loss of function of the androgen receptor gene resulting in complete peripheral androgen resistance."
+        },
+        {
+          "src": "S8",
+          "quote": "Thus, with male sex chromosome and testes, individuals with CAIS present with a typical female phenotype, primary amenorrhea (PA) and infertility, spontaneous thelarche during puberty, absent or sparse axillary/pubic hair, and increased risk of gonadal tumors in cryptorchidism."
+        }
+      ]
+    },
+    {
+      "text": "People with this condition usually have normal female outside body parts. They do not have a uterus, fallopian tubes, or the top part of the vagina. They have testes that are usually inside the body or in the groin.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Individuals affected by this syndrome have normal female external genitalia but agenesis of the Müllerian duct derivatives, that is, absence of the Fallopian tubes, uterus, cervix, and the proximal part of the vagina, with presence of endoabdominal, labial, or inguinal testes."
+        },
+        {
+          "src": "S7",
+          "quote": "Gonads are undescended testes (either intra-abdominal or inguinal), there is no uterus and the length of the vagina is usually very short."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be found at different times. Some people are found at birth because of swelling in the groin. Others are found in childhood or during teenage years when they do not start their period. Some are found by chance in adulthood.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "CAIS mainly presents as primary amenorrhea in an adolescent female or as a bilateral inguinal/labial hernia containing testes in prepubertal children."
+        },
+        {
+          "src": "S6",
+          "quote": "Complete androgen insensitivity syndrome can be diagnosed as a result of mismatch between the prenatal sex prediction and the phenotype at birth, can be detected by chance, or remain undetected until investigations for primary amenorrhea."
+        }
+      ]
+    },
+    {
+      "text": "Treatment often involves removing the testes and giving hormone therapy. The timing of removing the testes is a personal choice. Some people choose to keep their testes to avoid long-term hormone treatment, while others choose to have them removed to lower the risk of cancer.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CAIS management still represents a unique challenge throughout childhood and adolescence, particularly regarding timing of gonadectomy, type of hormonal therapy, and psychological concerns."
+        },
+        {
+          "src": "S20",
+          "quote": "It is recognized that a proportion of individuals with CAIS choose to live with the risk of malignancy rather than undergo gonadectomy and subsequent long-term hormone treatment."
+        }
+      ]
+    },
+    {
+      "text": "People with this condition need regular check-ups to monitor the cancer risk of the testes. A team of doctors can help with care.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "the maintenance of testes may represent a strategy to improve bone health in women with CAIS, but a strict follow-up to monitor the cancer risk is mandatory mainly from their 20s onwards."
+        },
+        {
+          "src": "S5",
+          "quote": "This review emphasizes the cruciality of a multidisciplinary approach in managing patients with CAIS, needing for an individualized care to optimize the overall outcome."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Europe: 1-9 / 100 000. Point prevalence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 in 1,000,000"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        }
+      ],
+      "value": "X-linked recessive"
+    },
+    {
+      "text": "What it does to the body",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Aplasia of the uterus: Very frequent (99-80%)."
+        }
+      ],
+      "value": "No uterus"
+    },
+    {
+      "text": "What it does to the body",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Primary amenorrhea: Very frequent (99-80%)."
+        }
+      ],
+      "value": "No period"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the androgen receptor gene means the body cannot respond to male hormones.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Complete androgen insensitivity syndrome (CAIS) is an X-linked genetic disorder affecting 46,XY individuals, characterized by the loss of function of the androgen receptor gene resulting in complete peripheral androgen resistance."
+        }
+      ]
+    },
+    {
+      "text": "The body develops a female outside body, but the testes do not move down into the scrotum.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Patients have a nonambiguous female phenotype with normal female external genitalia."
+        },
+        {
+          "src": "S7",
+          "quote": "Gonads are undescended testes (either intra-abdominal or inguinal), there is no uterus and the length of the vagina is usually very short."
+        }
+      ]
+    },
+    {
+      "text": "The person does not have a uterus or fallopian tubes, so they cannot have a period or have children.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "AMH induces the regression of müllerian ducts with the absence of uterus, fallopian tubes, and upper third of the vagina."
+        },
+        {
+          "src": "S8",
+          "quote": "Thus, with male sex chromosome and testes, individuals with CAIS present with a typical female phenotype, primary amenorrhea (PA) and infertility, spontaneous thelarche during puberty, absent or sparse axillary/pubic hair, and increased risk of gonadal tumors in cryptorchidism."
+        }
+      ]
+    },
+    {
+      "text": "During puberty, the person develops breasts and other female features, but does not get a period.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "individuals with CAIS present with a typical female phenotype, primary amenorrhea (PA) and infertility, spontaneous thelarche during puberty, absent or sparse axillary/pubic hair"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In prepubertal children, the condition can present as swelling in the groin, which is a hernia containing testes.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "CAIS mainly presents as primary amenorrhea in an adolescent female or as a bilateral inguinal/labial hernia containing testes in prepubertal children."
+        }
+      ],
+      "age": "Prepubertal",
+      "title": "Swelling in the groin"
+    },
+    {
+      "text": "During teenage years, the person may not start their period, which can lead to a diagnosis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "CAIS mainly presents as primary amenorrhea in an adolescent female or as a bilateral inguinal/labial hernia containing testes in prepubertal children."
+        }
+      ],
+      "age": "Teenage years",
+      "title": "No period"
+    },
+    {
+      "text": "In adulthood, the condition may be found by chance or during a check-up.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Complete androgen insensitivity syndrome can be diagnosed as a result of mismatch between the prenatal sex prediction and the phenotype at birth, can be detected by chance, or remain undetected until investigations for primary amenorrhea."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Found by chance"
+    }
+  ],
+  "body": [
+    {
+      "text": "The person has normal female outside body parts. They do not have a uterus, fallopian tubes, or the top part of the vagina.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Individuals affected by this syndrome have normal female external genitalia but agenesis of the Müllerian duct derivatives, that is, absence of the Fallopian tubes, uterus, cervix, and the proximal part of the vagina, with presence of endoabdominal, labial, or inguinal testes."
+        }
+      ],
+      "part": "Reproductive system",
+      "name": "No uterus or fallopian tubes"
+    },
+    {
+      "text": "The person has testes that are usually inside the body or in the groin. These testes make male hormones, but the body cannot respond to them.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Gonads are undescended testes (either intra-abdominal or inguinal), there is no uterus and the length of the vagina is usually very short."
+        },
+        {
+          "src": "S8",
+          "quote": "Primitive bipotent gonads in CAIS differentiate into testes producing androgens and antimüllerian hormone (AMH)."
+        },
+        {
+          "src": "S8",
+          "quote": "However, androgens cannot stimulate embryonic wolffian ducts into male internal reproductive organs owing to AR defect and hormone resistance"
+        }
+      ],
+      "part": "Reproductive system",
+      "name": "Testes inside the body"
+    },
+    {
+      "text": "The person develops breasts and other female features during puberty, but does not get a period.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "individuals with CAIS present with a typical female phenotype, primary amenorrhea (PA) and infertility, spontaneous thelarche during puberty, absent or sparse axillary/pubic hair"
+        }
+      ],
+      "part": "Reproductive system",
+      "name": "Breast development"
+    },
+    {
+      "text": "The person may have little or no hair in the armpits or pubic area.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "individuals with CAIS present with a typical female phenotype, primary amenorrhea (PA) and infertility, spontaneous thelarche during puberty, absent or sparse axillary/pubic hair"
+        }
+      ],
+      "part": "Skin",
+      "name": "Little or no hair"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular check-ups to monitor the cancer risk of the testes.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "the maintenance of testes may represent a strategy to improve bone health in women with CAIS, but a strict follow-up to monitor the cancer risk is mandatory mainly from their 20s onwards."
+        }
+      ],
+      "organ": "Testes",
+      "test": "Check-ups",
+      "who": "People with this condition",
+      "start": "From their 20s onwards",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition can be found at different times. Some people are found at birth because of swelling in the groin. Others are found in childhood or during teenage years when they do not start their period. Some are found by chance in adulthood.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "CAIS mainly presents as primary amenorrhea in an adolescent female or as a bilateral inguinal/labial hernia containing testes in prepubertal children."
+        },
+        {
+          "src": "S6",
+          "quote": "Complete androgen insensitivity syndrome can be diagnosed as a result of mismatch between the prenatal sex prediction and the phenotype at birth, can be detected by chance, or remain undetected until investigations for primary amenorrhea."
+        }
+      ]
+    },
+    {
+      "text": "Doctors may use blood tests to check hormone levels. They may also use ultrasound or MRI to look at the inside of the body. A genetic test can confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Subsequently, pelvic ultrasound or magnetic resonance imaging (MRI) could be helpful in confirming the absence of Mullerian structures, revealing the presence of a blind-ending vagina and identifying testes."
+        },
+        {
+          "src": "S8",
+          "quote": "Endocrinological hormone assay is helpful for the identification of CAIS which reveals normal or elevated T levels, elevated luteinizing hormone for impairment of negative feedback of T, and normal follicle-stimulating hormone which is regulated by both sex hormones and inhibin."
+        },
+        {
+          "src": "S8",
+          "quote": "AR gene test or binding capacity can be performed for definitive diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be mistaken for other conditions, such as a hernia or Mayer-Rokitansky-Küster-Hauser syndrome.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Before puberty, this condition is easily misdiagnosed as an inguinal hernia."
+        },
+        {
+          "src": "S15",
+          "quote": "This retrospective case report analyzes the clinical data, genetic testing, hormonal profiling, and imaging studies of a patient who was initially misdiagnosed during hernioplasty and later misidentified as having Mayer-Rokitansky-Küster-Hauser syndrome."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The condition can be mistaken for a hernia, especially in young children. It can also be mistaken for other conditions that cause no period, such as Mayer-Rokitansky-Küster-Hauser syndrome.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Before puberty, this condition is easily misdiagnosed as an inguinal hernia."
+        },
+        {
+          "src": "S15",
+          "quote": "This retrospective case report analyzes the clinical data, genetic testing, hormonal profiling, and imaging studies of a patient who was initially misdiagnosed during hernioplasty and later misidentified as having Mayer-Rokitansky-Küster-Hauser syndrome."
+        }
+      ],
+      "name": "Hernia"
+    },
+    {
+      "text": "In one reported case, the condition was mistaken for Mayer-Rokitansky-Küster-Hauser syndrome.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "This retrospective case report analyzes the clinical data, genetic testing, hormonal profiling, and imaging studies of a patient who was initially misdiagnosed during hernioplasty and later misidentified as having Mayer-Rokitansky-Küster-Hauser syndrome."
+        }
+      ],
+      "name": "Mayer-Rokitansky-Küster-Hauser syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Hormone therapy is given after the testes are removed. Estrogen is usually used, but testosterone can also be used.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Women with CAIS may have their gonads removed before, during or after adolescence, thus requiring hormonal replacement therapy to induce puberty and/or maintain secondary sexual characteristics, to optimize bone mass accrual, and to promote physical and social well-being. Usually estrogens are used for this purpose, but formulations and doses should be better defined in multicentric prospective studies."
+        },
+        {
+          "src": "S17",
+          "quote": "Testosterone was well tolerated and as safe as oestrogen for hormone-replacement therapy."
+        }
+      ],
+      "name": "Hormone therapy",
+      "use": "To maintain female features and bone health",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical removal of the gonads is done to lower the risk of testicular germ cell tumour, and after removal, hormone replacement therapy is needed to prevent symptoms of low estrogen and to maintain secondary sexual features.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CAIS management still represents a unique challenge throughout childhood and adolescence, particularly regarding timing of gonadectomy, type of hormonal therapy, and psychological concerns. Indeed this condition is associated with an increased risk of testicular germ cell tumour (TGCT), although TGCT results less frequently than in other disorders of sex development (DSD). Furthermore, the majority of detected tumoral lesions are non-invasive and with a low probability of progression into aggressive forms. Therefore, histological, epidemiological, and prognostic features of testicular cancer in CAIS allow postponing of the gonadectomy until after pubertal age in order to guarantee the initial spontaneous pubertal development and avoid the necessity of hormonal replacement therapy (HRT) induction. However, HRT is necessary after gonadectomy in order to prevent symptoms of hypoestrogenism and to maintain secondary sexual features."
+        },
+        {
+          "src": "S11",
+          "quote": "Prophylactic gonadectomy in young adult women with complete androgen insensitivity syndrome (CAIS) to avoid development of an invasive testicular germ cell tumor (TGCT) is currently advised in most centers."
+        }
+      ],
+      "name": "Gonadectomy",
+      "use": "To reduce the risk of testicular germ cell tumour",
+      "watch": "Hormone replacement therapy is needed after removal to prevent symptoms of low estrogen and to maintain secondary sexual features",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is passed down in a way called X-linked recessive.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        }
+      ],
+      "q": "How is it passed down?"
+    },
+    {
+      "text": "A genetic test can confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "AR gene test or binding capacity can be performed for definitive diagnosis."
+        }
+      ],
+      "q": "Can other family members be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A team of doctors can help with care.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This review emphasizes the cruciality of a multidisciplinary approach in managing patients with CAIS, needing for an individualized care to optimize the overall outcome."
+        }
+      ],
+      "title": "Living with the condition"
+    },
+    {
+      "text": "Among people who chose to keep their testes, psychological reviews explored themes including identity and secrecy about the condition.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Among the 28 individuals who chose to retain their gonads, 24/28 (85%) had a psychological review, with themes explored including identity, secrecy, repression of CAIS, health-related anxiety, and negative health care experiences."
+        }
+      ],
+      "title": "Identity and support"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should the testes be removed?",
+      "a": {
+        "text": "Some doctors recommend removing the testes to lower the risk of cancer.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "Prophylactic gonadectomy in young adult women with complete androgen insensitivity syndrome (CAIS) to avoid development of an invasive testicular germ cell tumor (TGCT) is currently advised in most centers."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other doctors say the risk of cancer is low, so the testes can be kept to go through puberty naturally.",
+        "evidence": [
+          {
+            "src": "S13",
+            "quote": "Because the risk of malignancy is very low in prepubertal patients with CAIS, gonadectomy may be delayed until puberty is complete, allowing it to progress naturally; however, close follow-up of the patient is required."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What does this condition mean for my child's future?",
+        "What tests do we need to confirm the diagnosis?",
+        "Who else on the team can help us?"
+      ]
+    },
+    {
+      "when": "Choosing treatment",
+      "qs": [
+        "What are the options for removing the testes?",
+        "What are the risks and benefits of hormone therapy?",
+        "How will we monitor for any changes?"
+      ]
+    },
+    {
+      "when": "Living with the condition",
+      "qs": [
+        "How often do we need check-ups?",
+        "What can we do to support our child's mental health?",
+        "Who can we talk to for more support?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known what the best way to treat this condition is. More research is needed to answer these questions.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "More studies are needed to answer unresolved questions, and common protocols are required for the clinical follow-up of patients with CAIS."
+        }
+      ]
+    }
+  ]
+}

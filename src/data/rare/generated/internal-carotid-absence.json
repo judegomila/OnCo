@@ -1,0 +1,543 @@
+{
+  "orpha": "981",
+  "slug": "internal-carotid-absence",
+  "name": "Internal carotid absence",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:981",
+      "url": "https://www.orpha.net/en/disease/detail/981",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Piazza 2007: Absence of the contralateral internal carotid artery: a challenge for management of ipsilateral glomus jugulare and glomus vagale tumors",
+      "url": "https://doi.org/10.1097/mlg.0b013e3180645d7d",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Al-Khafaji 2020: Unilateral absence of the internal carotid artery associated with anterior communicating artery aneurysms: Systematic review and a proposed management algorithm",
+      "url": "https://doi.org/10.25259/sni_238_2020",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Zhang 2018: The clinical presentation and collateral pathway development of congenital absence of the internal carotid artery",
+      "url": "https://doi.org/10.1016/j.jvs.2018.01.043",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Oz 2016: Congenital absence of internal carotid artery with intercavernous anastomosis: Case report and systematic review of the literature",
+      "url": "https://doi.org/10.1177/1591019916641317",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Ning 2023: The ambiguous \"internal carotid artery\"-Ultrasound diagnosis of congenital absence of the internal carotid artery: A case report and review of the literature",
+      "url": "https://doi.org/10.1097/md.0000000000035016",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Internal carotid absence is a birth defect where the main arteries feeding the brain are missing or underdeveloped. The brain usually adapts by rerouting blood through other vessels, so many people have no symptoms, but the condition is often linked to brain aneurysms.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Congenital anomalies of the internal carotid artery (ICA) is an umbrella term encompassing three developmentally distinct, although interchangeably termed, conditions affecting the ICA, namely, agenesis, aplasia, and hypoplasia."
+      },
+      {
+        "src": "S3",
+        "quote": "These anomalies rarely cause symptoms when present in isolation. This observation implies the provision of sufficient collateral blood flow, served in most cases by the contralateral ICA and the vertebrobasilar system through the circle of Willis, or less commonly by persistent primitive pathways (i.e., intercavernous anastomosis) or transcranial collaterals from the external carotid artery (ECA)."
+      },
+      {
+        "src": "S3",
+        "quote": "Of those abnormalities, intracranial aneurysms project the heaviest burden, with a much higher reported prevalence averaging at about 27.8% compared to an incidence rate of 2–4% in the general population."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Internal carotid absence is a rare congenital anomaly affecting fewer than 0.01% of the population, with as few as 200 cases reported in the literature. It is an umbrella term covering agenesis, aplasia, and hypoplasia. The condition is mostly unilateral, with a reported ratio of up to 3:1, and bilateral cases account for less than 10% of all cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Congenital anomalies of the internal carotid artery (ICA) is an umbrella term encompassing three developmentally distinct, although interchangeably termed, conditions affecting the ICA, namely, agenesis, aplasia, and hypoplasia."
+        },
+        {
+          "src": "S3",
+          "quote": "These anomalies are extremely rare, affecting <0.01% of the population with as few as 200 reported cases in the literature."
+        },
+        {
+          "src": "S3",
+          "quote": "They occur either unilaterally or much less commonly bilaterally with a reported ratio up to 3:1."
+        },
+        {
+          "src": "S8",
+          "quote": "Bilateral absence accounts for <10% of all cases of congenital absence of the ICA."
+        }
+      ]
+    },
+    {
+      "text": "Blood flow to the affected side of the brain is maintained by collateral pathways. Lie described six patterns of collateral circulation, with Type A being the most common in unilateral absence. In Type A, the affected anterior cerebral artery is supplied by the contralateral side via the anterior communicating artery, while the middle cerebral artery is supplied by the posterior circulation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Blood flow to the circulation of the affected side is maintained by collateral pathways, some of which include the anterior communicating artery (Acom) as part of their anatomy."
+        },
+        {
+          "src": "S8",
+          "quote": "Lie divided congenital absence of the ICA into 6 types according to the compensatory pathways of collateral circulation."
+        },
+        {
+          "src": "S8",
+          "quote": "In Type A (unilateral absence of the ICA), the most common type encountered in clinical practice, the affected anterior cerebral artery (ACA) is supplied by the contralateral ACA via the ACoA, and the affected middle cerebral artery (MCA) is supplied by the ipsilateral posterior cerebral artery."
+        }
+      ]
+    },
+    {
+      "text": "The condition is highly associated with intracranial aneurysms, with a prevalence averaging about 27.8% compared to 2-4% in the general population. The anterior communicating artery is the most common location for these aneurysms. A systematic review found that aneurysmal rupture was the most common presentation at 75%, and most aneurysms were located contralateral to the anomalous side.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Of those abnormalities, intracranial aneurysms project the heaviest burden, with a much higher reported prevalence averaging at about 27.8% compared to an incidence rate of 2–4% in the general population."
+        },
+        {
+          "src": "S3",
+          "quote": "The anterior communicating artery (Acom) is reported to be the most common location for intracranial aneurysms associated with congenital ICA anomalies."
+        },
+        {
+          "src": "S3",
+          "quote": "The aneurysmal rupture was the most common presentation (75%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Most aneurysms were located at the A1-Acom junction contralateral to the anomalous side (Fisher's Exact test; P = 0.03)."
+        }
+      ]
+    },
+    {
+      "text": "Clinical presentation varies by age. Young patients may present with developmental delay, subarachnoid hemorrhage, or other developmental abnormalities, while older patients most commonly present with transient neurologic events. Some patients remain completely asymptomatic.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "From analysis of our 10 cases of ICA agenesis and our review of the relevant literature, we conclude that young patients with ICA agenesis may present with developmental delay, subarachnoid hemorrhage, or other developmental abnormalities, whereas older patients most commonly present with transient neurologic events."
+        },
+        {
+          "src": "S5",
+          "quote": "Patients with an absence of the internal carotid artery can be completely asymptomatic."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is typically made by computed tomography angiography (CTA) or digital subtraction angiography (DSA). CT of the skull base can support the diagnosis if the bony carotid canal is absent or maldeveloped. The condition can be missed on ultrasound if radiologists are not aware of the specific ultrasonic characteristics.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Congenital absence of the ICA is rare and usually diagnosed by CTA or DSA in clinical practice."
+        },
+        {
+          "src": "S8",
+          "quote": "If radiologists do not have adequate knowledge about the associated ultrasonic characteristics, a missed diagnosis may occur."
+        },
+        {
+          "src": "S8",
+          "quote": "In addition, because the ICA forms earlier than the skull base, CT of the skull base can also assist in the diagnosis of congenital absence of the ICA if the bony carotid canal is maldeveloped or not developed."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These anomalies are extremely rare, affecting <0.01% of the population with as few as 200 reported cases in the literature."
+        }
+      ],
+      "value": "<0.01% of the population"
+    },
+    {
+      "text": "Aneurysm risk",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Of those abnormalities, intracranial aneurysms project the heaviest burden, with a much higher reported prevalence averaging at about 27.8% compared to an incidence rate of 2–4% in the general population."
+        }
+      ],
+      "value": "27.8% prevalence"
+    },
+    {
+      "text": "Most common presentation",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The aneurysmal rupture was the most common presentation (75%)."
+        }
+      ],
+      "value": "Aneurysmal rupture (75%)"
+    },
+    {
+      "text": "Side preference",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "They occur either unilaterally or much less commonly bilaterally with a reported ratio up to 3:1."
+        }
+      ],
+      "value": "Unilateral (up to 3:1)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Agenesis means the artery, or the early tissue that becomes it, is missing altogether. Aplasia means the artery did not develop, but some early parts remain, such as small leftover pieces of vessel, or a sign it was there, such as an open carotid canal on the same side.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Agenesis refers to the complete absence of an artery or its primordium, while aplasia is used to describe an undeveloped ICA with the presence of some of its primordia, such as remnant vessel segments, or a sign of its presence such as a patent ipsilateral carotid canal."
+        }
+      ]
+    },
+    {
+      "text": "Blood flow to the affected side is maintained by collateral pathways. Some of these pathways include the anterior communicating artery as part of their anatomy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Blood flow to the circulation of the affected side is maintained by collateral pathways, some of which include the anterior communicating artery (Acom) as part of their anatomy."
+        }
+      ]
+    },
+    {
+      "text": "Altered blood flow through collateral pathways may cause the development of intracranial aneurysms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The acquired theory implicates the changes in blood flow brought about by the abnormal flow vectors within the collateral pathways as a cause for the development of the aneurysms."
+        }
+      ]
+    },
+    {
+      "text": "If an aneurysm ruptures, it can cause subarachnoid hemorrhage, presenting as sudden severe headache with or without nausea and vomiting.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Thirty (75%) of the patients presented with signs of SAH; namely, sudden severe headache with or without nausea and vomiting (three of which were due to ruptured aneurysms other than the Acom aneurysm)"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In young patients, the condition may present with developmental delay, subarachnoid hemorrhage, or other developmental abnormalities.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "From analysis of our 10 cases of ICA agenesis and our review of the relevant literature, we conclude that young patients with ICA agenesis may present with developmental delay, subarachnoid hemorrhage, or other developmental abnormalities"
+        }
+      ],
+      "age": "Young patients",
+      "title": "Childhood"
+    },
+    {
+      "text": "In older patients, the most common presentation is transient neurologic events.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "whereas older patients most commonly present with transient neurologic events."
+        }
+      ],
+      "age": "Older patients",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The absence of the internal carotid artery can lead to reduced blood flow to the affected hemisphere, compensated by collateral pathways. The anterior communicating artery is the most common location for associated aneurysms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Blood flow to the circulation of the affected side is maintained by collateral pathways, some of which include the anterior communicating artery (Acom) as part of their anatomy."
+        },
+        {
+          "src": "S3",
+          "quote": "The anterior communicating artery (Acom) is reported to be the most common location for intracranial aneurysms associated with congenital ICA anomalies."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The skull base may show an absent or maldeveloped bony carotid canal, which can support the diagnosis of congenital absence rather than acquired occlusion.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In addition, because the ICA forms earlier than the skull base, CT of the skull base can also assist in the diagnosis of congenital absence of the ICA if the bony carotid canal is maldeveloped or not developed."
+        }
+      ],
+      "part": "Skull base",
+      "name": "Skull base"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Doctors may advise regular checks for brain aneurysms in people born with internal carotid artery problems. Magnetic resonance angiography is a good choice because it is not invasive.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The above-mentioned points, alongside the proposition of the aneurysms being of an acquired nature within this context, may support periodic screening of such patients to detect the development of new aneurysms."
+        },
+        {
+          "src": "S3",
+          "quote": "Magnetic resonance angiography (MRA) might be preferable in this setting over catheter or CT angiography, given its non-invasive, non-ionizing properties, and good sensitivity profile."
+        }
+      ],
+      "organ": "Brain",
+      "test": "Magnetic resonance angiography (MRA)",
+      "who": "Patients with congenital ICA anomalies",
+      "start": "",
+      "repeat": "Periodic (frequency not specified)"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is typically made by computed tomography angiography (CTA) or digital subtraction angiography (DSA). CT of the skull base can support the diagnosis if the bony carotid canal is absent or maldeveloped.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Congenital absence of the ICA is rare and usually diagnosed by CTA or DSA in clinical practice."
+        },
+        {
+          "src": "S8",
+          "quote": "In addition, because the ICA forms earlier than the skull base, CT of the skull base can also assist in the diagnosis of congenital absence of the ICA if the bony carotid canal is maldeveloped or not developed."
+        }
+      ]
+    },
+    {
+      "text": "Carotid doppler ultrasound can detect the condition. However, the condition can be missed on ultrasound if radiologists are not aware of the specific ultrasonic characteristics, such as a high-resistance Doppler spectrum and a 'saw-tooth' appearance during the temporal tap maneuver.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "If radiologists do not have adequate knowledge about the associated ultrasonic characteristics, a missed diagnosis may occur."
+        },
+        {
+          "src": "S8",
+          "quote": "The right 'ICA' showed a high-resistance Doppler spectrum and a 'saw-tooth' appearance of the spectral waveform during diastole under the temporal tap maneuver"
+        }
+      ]
+    },
+    {
+      "text": "The condition must be differentiated from internal carotid artery occlusion. In congenital absence, the systolic peak velocity of the common carotid artery on the affected side is normal.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "When absence of the ICA is suspected on ultrasound, it should be differentiated from ICA occlusion."
+        },
+        {
+          "src": "S8",
+          "quote": "However, the systolic peak velocity of the CCA in cases of congenital absence of the ICA was normal."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Internal carotid artery occlusion can be mistaken for congenital absence. Ultrasound can differentiate the two: in most patients with occlusion, the common carotid artery on the affected side shows reduced systolic peak velocity and significantly reduced diastolic velocity, whereas in congenital absence, the systolic peak velocity of the common carotid artery is normal.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "When absence of the ICA is suspected on ultrasound, it should be differentiated from ICA occlusion."
+        },
+        {
+          "src": "S8",
+          "quote": "Yilmaz et al found that most patients with ICA occlusion showed a reduced systolic peak velocity of the CCA on the affected side, and the diastolic velocity was significantly reduced, even the Doppler spectrum was reversed. However, the systolic peak velocity of the CCA in cases of congenital absence of the ICA was normal."
+        }
+      ],
+      "name": "Internal carotid artery occlusion"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgical clipping is one way to treat aneurysms in people born without an internal carotid artery. A review found that surgery gave much better results than no surgery. But putting a temporary clip on the artery during surgery can be risky for some blood flow patterns. It may cut off blood flow and damage the brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Surgically treated patients had a significantly better outcome compared to non-operative treated patients (Fisher's Exact test, P = 0.004)."
+        },
+        {
+          "src": "S3",
+          "quote": "Acom aneurysms associated with Lie Types A, B, or D2 collateral patterns might require special considerations during microsurgical clipping, as the application of temporary clips could compromise collateral blood flow and cause ischemic damage."
+        }
+      ],
+      "name": "Surgical clipping",
+      "use": "Treatment of associated intracranial aneurysms",
+      "watch": "Risk of compromising collateral blood flow in certain collateral patterns",
+      "standing": "In use"
+    },
+    {
+      "text": "Endovascular coiling is another treatment for brain aneurysms in people born without an internal carotid artery. It may be a good option for high-risk patients. It has a lower risk of rupture and does not need a temporary clip. But it is often not used if the aneurysm has burst.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For high-risk patients, endovascular coiling might be considered as an alternative to microsurgery as it has an overall lower risk of rupture and does not require temporary clipping."
+        },
+        {
+          "src": "S3",
+          "quote": "This often prohibits its use in ruptured cases."
+        }
+      ],
+      "name": "Endovascular coiling",
+      "use": "Treatment of associated intracranial aneurysms",
+      "watch": "Not suitable for ruptured cases",
+      "standing": "In use"
+    },
+    {
+      "text": "Endovascular stenting of the internal carotid artery has been used when a tumor involves the artery. This helps surgeons remove the tumor. One report described stenting the neck and temple parts of the artery before tumor removal. There were no complications. The artery was still open at 24-month follow-up.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surgical removal of the lesions was performed after stenting of the cervical and intratemporal segment of the ICA."
+        },
+        {
+          "src": "S2",
+          "quote": "No complication occurred during or immediately after surgery; after a follow-up period of 24 months there was no sign of recurrence and imaging studies demonstrated patency of the stented vessel."
+        }
+      ],
+      "name": "Endovascular stenting",
+      "use": "Facilitating surgical resection of tumors involving the ICA",
+      "watch": "Single case report; not a standard treatment for the condition itself",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern of internal carotid absence is not applicable according to Orphanet. The condition is extremely rare, with as few as 200 cases reported in the literature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "These anomalies are extremely rare, affecting <0.01% of the population with as few as 200 reported cases in the literature."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Many people with internal carotid absence have no obvious clinical symptoms. The condition is often discovered by chance during physical examination.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Patients with an absence of the internal carotid artery can be completely asymptomatic."
+        },
+        {
+          "src": "S8",
+          "quote": "Patients with congenital absence of the ICA often have no obvious clinical symptoms; therefore, they are often discovered by chance during physical examination."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Some patients may experience non-specific symptoms such as tinnitus, dizziness, and headache. A few patients may be admitted to hospital due to aneurysm rupture or epilepsy. Regular monitoring of intracranial aneurysms is important for preventing cerebral hemorrhage and subarachnoid hemorrhage.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Some patients may experience non characteristic symptoms such as tinnitus, dizziness and headache, and a few patients may be admitted to the hospital due to aneurysm rupture or epilepsy."
+        },
+        {
+          "src": "S8",
+          "quote": "Therefore, early and accurate diagnosis of congenital absence of the ICA and regular monitoring of the formation and development of intracranial aneurysms are important for preventing cerebral hemorrhage and subarachnoid hemorrhage."
+        }
+      ],
+      "title": "Symptoms and monitoring"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the prevalence of intracranial aneurysms in patients with congenital ICA absence?",
+      "a": {
+        "text": "A systematic review of 40 cases found a prevalence averaging about 27.8%.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "In this paper, we review the literature on cases with a unilaterally absent ICA associated with Acom aneurysms and provide an illustrative case. Methods We combined our experience of one case of a unilaterally absent ICA associated with an Acom aneurysm with the 33 existing publications on the same subject in the literature, for a total of 40 cases."
+          },
+          {
+            "src": "S3",
+            "quote": "Of those abnormalities, intracranial aneurysms project the heaviest burden, with a much higher reported prevalence averaging at about 27.8% compared to an incidence rate of 2–4% in the general population."
+          }
+        ]
+      },
+      "b": {
+        "text": "A review of 64 patients found aneurysms in 16 patients.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Sixty-four patients (10 new patients and 54 patients from the relevant literature) were studied."
+          },
+          {
+            "src": "S4",
+            "quote": "Aneurysms were observed in the angiography results from 16 patients."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of collateral circulation pattern does my child have, and how does this affect their risk?",
+        "What is the plan for screening for intracranial aneurysms, and how often will this be done?",
+        "Are there any symptoms I should watch for that would require immediate medical attention?"
+      ]
+    },
+    {
+      "when": "During follow-up",
+      "qs": [
+        "What are the signs of an aneurysm rupture, and what should I do if I notice them?",
+        "Are there any activities or medications I should avoid to reduce the risk of complications?",
+        "How will the screening results be communicated to me, and what do they mean?"
+      ]
+    },
+    {
+      "when": "For family planning",
+      "qs": [
+        "Is there any chance this condition could be passed on to future children?",
+        "Should other family members be screened for this condition or associated aneurysms?",
+        "What genetic counseling options are available for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact pathogenesis of congenital absence of the internal carotid artery is unclear. It is possibly related to arrested development or secondary degeneration of the artery during embryonic development, but the specific mechanisms are not well understood.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "At present, the pathogenesis of congenital absence of the ICA is unclear. The disease is possibly related to arrested development or secondary degeneration of the ICA during embryonic development."
+        }
+      ]
+    },
+    {
+      "text": "We do not fully understand what causes brain aneurysms in people with internal carotid artery problems. Several articles propose two main possible mechanisms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although the exact etiological factors causing intracranial saccular aneurysms in patients with anomalies of the ICA are not well studied, several articles propose two main possible mechanisms."
+        }
+      ]
+    },
+    {
+      "text": "We do not know if regular magnetic resonance angiography screening is cost-effective for people with internal carotid artery problems. Also, the scans can miss small aneurysms or show aneurysms that are not there.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite that, it is recognized that there is an uncertainty concerning the cost-effectiveness of MRA periodic screening and that there is an occurrence of false-positive and false-negative aneurysm detection on MR angiograms, especially for small aneurysms."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+  "orpha": "90308",
+  "slug": "capillary-lymphatic-venous-malformation-with-segmental-distribution",
+  "name": "Capillary-lymphatic-venous malformation with segmental distribution",
+  "synonyms": [
+    "CLVM with segmental distribution",
+    "KTS",
+    "Klippel-Trénaunay syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:90308",
+      "url": "https://www.orpha.net/en/disease/detail/90308",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Jacob 1998: Klippel-Trénaunay syndrome: spectrum and management",
+      "url": "https://doi.org/10.1016/s0025-6196(11)63615-x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Baskerville 1985: The Klippel-Trenaunay syndrome: clinical, radiological and haemodynamic features and management",
+      "url": "https://doi.org/10.1002/bjs.1800720331",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Lee 2005: Evaluation and management of pain in patients with Klippel-Trenaunay syndrome: a review",
+      "url": "https://doi.org/10.1542/peds.2004-0446",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Gloviczki 2007: Klippel-Trenaunay syndrome: current management",
+      "url": "https://doi.org/10.1177/026835550702200611",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Wang 2017: Diagnosis and management of the venous malformations of Klippel-Trénaunay syndrome",
+      "url": "https://doi.org/10.1016/j.jvsv.2016.10.084",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Asghar 2020: Presentation and Management of Klippel-Trenaunay Syndrome: A Review of Available Data",
+      "url": "https://doi.org/10.7759/cureus.8023",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "John 2019: Klippel-Trenaunay Syndrome",
+      "url": "https://doi.org/10.1016/j.tvir.2019.100634",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Harnarayan 2022: The Klippel-Trénaunay Syndrome in 2022: Unravelling Its Genetic and Molecular Profile and Its Link to the Limb Overgrowth Syndromes",
+      "url": "https://doi.org/10.2147/vhrm.s358849",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Pavone 2023: Klippel-Trenaunay Syndrome, Segmental/Focal Overgrowth Malformations: A Review",
+      "url": "https://doi.org/10.3390/children10081421",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Horbach 2017: Complications of pregnancy and labour in women with Klippel-Trénaunay syndrome: a nationwide cross-sectional study",
+      "url": "https://doi.org/10.1111/1471-0528.14698",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Oduber 2010: Baseline Quality of Life in patients with Klippel-Trenaunay syndrome",
+      "url": "https://doi.org/10.1016/j.bjps.2009.01.055",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Luu 2021: Safety and efficacy of low-dose PI3K inhibitor taselisib in adult patients with CLOVES and Klippel-Trenaunay syndrome (KTS): the TOTEM trial, a phase 1/2 multicenter, open-label, single-arm study",
+      "url": "https://doi.org/10.1038/s41436-021-01290-y",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "This is a rare congenital condition where blood vessels form in the wrong shape, usually on one limb. It causes a birthmark, swollen veins, and extra growth of bone and soft tissue.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Klippel-Trénaunay syndrome (KTS), a rare congenital malformation characterized by the triad of capillary malformations, atypical varicosities or venous malformations, and bony or soft tissue hypertrophy usually affecting one extremity."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The diagnosis is usually made by looking at the child. Two of the three classic features are needed: capillary malformations (port-wine stains), varicosities, and bone or soft tissue hypertrophy. Imaging like MRI and CT can be used to support the diagnosis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The diagnosis is generally dependent on two of the following features of the classical triad of KTS: Cutaneous hemangiomas (port-wine-stains) Varicosities Bone and soft tissue hypertrophy"
+        },
+        {
+          "src": "S7",
+          "quote": "The diagnosis is clinically supplemented with magnetic resonance imaging and computed tomography."
+        }
+      ]
+    },
+    {
+      "text": "Management is mostly conservative. Compression is the main treatment. A leg length difference of more than 2.0 cm is the clearest reason for surgery. A multidisciplinary team is needed for care.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Management is largely conservative and the extent of diagnostic evaluation is determined by the planned treatment. Compression is the hallmark of conservative management; laser can be used to treat port wine stains."
+        },
+        {
+          "src": "S2",
+          "quote": "The clearest indication for operation is a leg length discrepancy projected to exceed 2.0 cm at skeletal maturity, which can be treated with epiphysiodesis in the growing child."
+        },
+        {
+          "src": "S5",
+          "quote": "These patients are best evaluated initially in a center with an experienced multidisciplinary team that includes a primary health care provider, surgeons, and ancillary staff."
+        }
+      ]
+    },
+    {
+      "text": "Complications can be serious. They include deep vein thrombosis, pulmonary embolism, and bleeding. Pain is a common and disabling problem.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The common symptoms are pain and lymphedema. There are other, various symptoms of KTS, including superficial thrombophlebitis, deep vein thrombosis, pulmonary embolism, bleeding, hypospadias, oligodactyly, paresthesia, angiosarcoma, ulceration, thrombosis, stasis dermatitis, decalcification of involved bones, poor wound healing, hyperhidrosis, hypertrichosis, and spina bifida."
+        },
+        {
+          "src": "S5",
+          "quote": "Pain is a real and debilitating problem in these patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, United States: &lt;1 / 1 000 000. Point prevalence, Europe: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "The three main signs",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Capillary malformations (port-wine stains) were found in 246 patients (98%), varicosities or venous malformations in 182 (72%), and limb hypertrophy in 170 (67%)."
+        }
+      ],
+      "value": "Triad"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "At birth or early infancy"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: PIK3CA, AGGF1."
+        }
+      ],
+      "value": "PIK3CA, AGGF1"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in a gene happens in some cells, not all.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "KTS is a sporadic disease almost all of the time with no distinct family history, and it arises from non-inherited gene mutations, which are not germline, but somatic mutations."
+        }
+      ]
+    },
+    {
+      "text": "This change makes the cells grow too much and makes blood vessels form in the wrong shape.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Abnormal stimulation of the signalling pathway results in both tissue overgrowth and vascular abnormalities."
+        }
+      ]
+    },
+    {
+      "text": "The affected limb grows longer and thicker than the other.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The increased length of the limb is associated with bone hypertrophy while the increase in girth is due to soft tissue hypertrophy."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, a red or purple birthmark (port-wine stain) is usually visible.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The port-wine stains/capillary hemangiomas are mostly present at birth, with a patchy distribution appearing first."
+        }
+      ],
+      "age": "Birth",
+      "title": "Birth"
+    },
+    {
+      "text": "The veins may become more noticeable and the limb may start to look bigger later on.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Capillary malformations are usually present at birth, whereas venous varicosities and limb hypertrophy become more evident later."
+        }
+      ],
+      "age": "Later",
+      "title": "Later"
+    },
+    {
+      "text": "In later childhood, the difference in limb size and the varicose veins are usually clear.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The cutaneous vascular malformations are usually present at birth, whereas venous varicosities and limb hypertrophy are seen subsequently with an average age of presentation at 4–6 years."
+        }
+      ],
+      "age": "4-6 years",
+      "title": "4-6 years"
+    }
+  ],
+  "body": [
+    {
+      "text": "A bluish or purplish birthmark (port-wine stain) is present in almost all cases. It can get darker or lighter over time.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The lesion appears flat, being bluish to purplish in color, and it is present in almost all cases. It tends to increase as the child grows, and the color may become lighter or darker."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The limb can be longer and thicker than the other.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The increased length of the limb is associated with bone hypertrophy while the increase in girth is due to soft tissue hypertrophy."
+        },
+        {
+          "src": "S1",
+          "quote": "Lower limb asymmetry: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Limbs",
+      "name": "Limbs"
+    },
+    {
+      "text": "The gut and bladder can be involved, which can cause bleeding.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Visceral organ involvement causes internal hemorrhage and may manifest as hematuria or hematochezia."
+        }
+      ],
+      "part": "Gut and bladder",
+      "name": "Gut and bladder"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is usually made by looking at the child. Imaging like MRI is used to check for problems inside the body.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In most cases, a thorough history and clinical examination is enough for the diagnosis of Klippel Trenaunay Syndrome. However, when certain complications are present, noninvasive imaging techniques are used for the diagnosis and evaluation of the disease in patients."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Parkes Weber syndrome has fast-flowing blood between arteries and veins. These are called arteriovenous fistulas. KTS does not have these.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The Parkes Weber Syndrome (PWS) is characterized by high-flow vascular malformations, including significant arterio-venous shunts, which are absent in KTS, but lymphatic malformations are rare."
+        }
+      ],
+      "name": "Parkes Weber syndrome"
+    },
+    {
+      "text": "CLOVES syndrome is often mistaken for KTS.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "For example, CLOVES is often misdiagnosed as KTS, Proteus and PWS."
+        }
+      ],
+      "name": "CLOVES syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Compression stockings are the main treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We suggest that surgery should be limited to the excision of localized symptomatic abnormalities and that the best form of control is provided by graduated compression stockings."
+        }
+      ],
+      "name": "Compression stockings",
+      "use": "To provide control",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Laser treatment can be used to treat the birthmark (port-wine stain).",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "laser can be used to treat port wine stains."
+        }
+      ],
+      "name": "Laser treatment",
+      "use": "To treat the birthmark",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery is used for specific problems, like a leg length difference of more than 2.0 cm.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clearest indication for operation is a leg length discrepancy projected to exceed 2.0 cm at skeletal maturity, which can be treated with epiphysiodesis in the growing child."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To treat leg length difference",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Sirolimus (rapamycin) is a medicine that has been used in a small number of patients. It improved quality of life and symptoms for most.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Sirolimus has been employed in twenty-nine patients with capillary lymphatic venous malformations including KTS and CLOVES patients. Ninety-three percent of patients reported improved quality of life, and 86% had an improvement in at least one of their symptoms, Side effects included neutropenia, lymphopenia, infections, and aphtous ulcers/stomatitis, but no signs of toxicities."
+        }
+      ],
+      "name": "Sirolimus (rapamycin)",
+      "use": "To improve quality of life and symptoms",
+      "watch": "Side effects include low white blood cell count, low lymphocyte count, infections, and mouth ulcers.",
+      "standing": "In use"
+    },
+    {
+      "text": "Taselisib is a new medicine being tested in a trial. It did not reduce the size of the tissue, but some people felt better.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "No significant reduction in affected tissue volume was observed (mean -4.2%; p = 0.81; SD 14.01). Thirteen (76.4%) participants reported clinical improvement (pain reduction, chronic bleeding resolution, functional improvement)."
+        }
+      ],
+      "name": "Taselisib",
+      "use": "To treat the overgrowth",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is usually not passed from parent to child. It happens by chance in the child's cells before birth.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "KTS is a sporadic disease almost all of the time with no distinct family history, and it arises from non-inherited gene mutations, which are not germline, but somatic mutations."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy can be more complicated. There is a higher risk of blood clots and heavy bleeding after the baby is born. A doctor should be involved before planning a pregnancy.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Our data suggest that women with KTS have a significant risk of venous thromboembolic events, severe postpartum haemorrhage, and aggravation of KTS symptoms during pregnancy, and in early postpartum period. Obstetricians should counsel patients about these risks in the preconception phase."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Physicians should be attentive to the psychological and social aspects of KTS, especially in severe cases.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Especially in cases of severe KTS, physicians should not only be attentive to the physical aspects but also to the psychological and social aspects of KTS."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the cause a single gene or many factors?",
+      "a": {
+        "text": "Some sources say it is caused by changes in specific genes like PIK3CA.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "Klippel-Trenaunay syndrome or KTS is a complex vascular syndrome associated with overgrowth occurring as a result of somatic mutations in the PIK3CA gene."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say the cause is not fully known and could involve many factors.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "The etiology remains indistinct and has been attributed to both genetic and environmental factors."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the plan for managing my child's symptoms?",
+        "Which specialists will be involved in my child's care?",
+        "What are the signs of a serious complication that we should watch for?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "What are the benefits and risks of the proposed treatment?",
+        "Are there any non-surgical options we should try first?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "How often will my child need check-ups?",
+        "What can we do to help my child feel confident about their limb?",
+        "Is there a support group for families with this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not fully understood.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The etiology remains indistinct and has been attributed to both genetic and environmental factors."
+        }
+      ]
+    },
+    {
+      "text": "The use of sirolimus in KTS deserves further control.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "As rapamycin has been shown to have some adverse effects, its use in KTS deserves further control."
+        }
+      ]
+    }
+  ]
+}

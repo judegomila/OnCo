@@ -1,0 +1,776 @@
+{
+  "orpha": "79139",
+  "slug": "japanese-encephalitis",
+  "name": "Japanese encephalitis",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:79139",
+      "url": "https://www.orpha.net/en/disease/detail/79139",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Keiser 2005: Effect of irrigated rice agriculture on Japanese encephalitis, including challenges and opportunities for integrated vector management",
+      "url": "https://doi.org/10.1016/j.actatropica.2005.04.012",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Fischer 2010: Japanese encephalitis vaccines: recommendations of the Advisory Committee on Immunization Practices (ACIP)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20224546/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Hills 2019: Japanese Encephalitis Vaccine: Recommendations of the Advisory Committee on Immunization Practices",
+      "url": "https://doi.org/10.15585/mmwr.rr6802a1",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Vannice 2021: The future of Japanese encephalitis vaccination: expert recommendations for achieving and maintaining optimal JE control",
+      "url": "https://doi.org/10.1038/s41541-021-00338-z",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Connor 2017: The changing epidemiology of Japanese encephalitis and New data: the implications for New recommendations for Japanese encephalitis vaccine",
+      "url": "https://doi.org/10.1186/s40794-017-0057-x",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Turtle 2018: Japanese encephalitis - the prospects for new treatments",
+      "url": "https://doi.org/10.1038/nrneurol.2018.30",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Quan 2020: Estimates of the global burden of Japanese encephalitis and the impact of vaccination from 2000-2015",
+      "url": "https://doi.org/10.7554/elife.51027",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Sharma 2021: Pathobiology of Japanese encephalitis virus infection",
+      "url": "https://doi.org/10.1016/j.mam.2021.100994",
+      "kind": "review"
+    },
+    "S23": {
+      "label": "Solomon 2003: Interferon alfa-2a in Japanese encephalitis: a randomised double-blind placebo-controlled trial",
+      "url": "https://doi.org/10.1016/s0140-6736(03)12709-2",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Hoke 1992: Effect of high-dose dexamethasone on the outcome of acute encephalitis due to Japanese encephalitis virus",
+      "url": "https://doi.org/10.1093/infdis/165.4.631",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Solomon 2008: A cohort study to assess the new WHO Japanese encephalitis surveillance standards",
+      "url": "https://doi.org/10.2471/blt.07.043307",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Japanese encephalitis is a mosquito-borne viral infection that inflames the brain, mainly affecting children in endemic countries. Most infections cause no symptoms, but severe cases can be fatal or leave lasting brain and movement problems.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "JE virus (JEV), a mosquito-borne flavivirus, is the most common vaccine-preventable cause of encephalitis in Asia."
+      },
+      {
+        "src": "S4",
+        "quote": "In countries where the disease is endemic, JE primarily affects children."
+      },
+      {
+        "src": "S4",
+        "quote": "The majority of JE virus infections in humans are asymptomatic, and <1% of persons infected with JE virus develop encephalitis"
+      },
+      {
+        "src": "S4",
+        "quote": "Approximately 20%-30% of patients die, and 30%-50% of survivors have neurologic, cognitive, or behavioral sequelae."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Most people infected with the virus do not feel ill, and fewer than 1% develop encephalitis. When severe disease occurs, it begins with fever, headache, and vomiting, progressing over days to altered mental state, weakness, and movement disorders. A distinctive feature is a Parkinsonian syndrome with mask-like face, tremor, and stiff muscles.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The majority of JE virus infections in humans are asymptomatic, and <1% of persons infected with JE virus develop encephalitis"
+        },
+        {
+          "src": "S4",
+          "quote": "Initial symptoms are usually nonspecific and might include fever, rigors, headache, vomiting, and diarrhea."
+        },
+        {
+          "src": "S4",
+          "quote": "Mental status changes, generalized weakness, focal neurologic deficits (e.g., hemiplegia, tetraplegia, or cranial nerve palsies), and movement disorders might occur over the next few days"
+        },
+        {
+          "src": "S4",
+          "quote": "A distinctive clinical presentation of JE is a parkinsonian syndrome resulting from extrapyramidal involvement, with mask-like facies, tremor, cogwheel rigidity, and choreoathetoid movements."
+        }
+      ]
+    },
+    {
+      "text": "There is no antiviral treatment for Japanese encephalitis. Care is supportive, focusing on managing complications. Trials of corticosteroids, interferon, ribavirin, minocycline, and intravenous immunoglobulin have not improved outcomes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "JE treatment consists of supportive care and management of complications. No antiviral agent or specific medication is available to mitigate the effects of JE virus infection."
+        },
+        {
+          "src": "S4",
+          "quote": "In controlled clinical trials, clinical outcomes were not improved with corticosteroids, interferon alpha-2a, ribavirin, minocycline, or intravenous immunoglobulin"
+        }
+      ]
+    },
+    {
+      "text": "About 20% to 30% of people with severe Japanese encephalitis die, and 30% to 50% of survivors have long-term problems. These can include seizures, weakness, movement disorders, bending of the arms, straightening of the legs, trouble thinking or speaking, and behavioural changes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Approximately 20%-30% of patients die, and 30%-50% of survivors have neurologic, cognitive, or behavioral sequelae."
+        },
+        {
+          "src": "S4",
+          "quote": "These include seizures, upper and lower motor neuron weakness, cerebellar and extrapyramidal signs, flexion deformities of the arms, hyperextension of the legs, cognitive deficits, language impairment, psychiatric issues, learning difficulties, and behavioral problems."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on finding Japanese encephalitis virus IgM antibody in the cerebrospinal fluid or blood, usually by a test called MAC ELISA. Magnetic resonance imaging often shows changes in the thalamus and other deep brain areas.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "JE virus infections are usually confirmed by detection of virus-specific antibody in CSF or serum"
+        },
+        {
+          "src": "S4",
+          "quote": "Acute-phase specimens should be tested for JE virus immunoglobulin M (IgM) antibodies using an IgM antibody-capture enzyme-linked immunosorbent assay (MAC ELISA)"
+        },
+        {
+          "src": "S4",
+          "quote": "Magnetic resonance imaging (MRI) is the best means for detecting JE-associated abnormalities of the brain, including changes in the thalamus, basal ganglia, midbrain, pons, and medulla"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Among people with severe disease, 20% to 30% die.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Approximately 20%-30% of patients die"
+        },
+        {
+          "src": "S5",
+          "quote": "estimated case fatality rate of 20–30%"
+        }
+      ],
+      "value": "20-30%"
+    },
+    {
+      "text": "Between 30% and 50% of survivors have lasting brain or movement problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "30%-50% of survivors have neurologic, cognitive, or behavioral sequelae"
+        },
+        {
+          "src": "S5",
+          "quote": "about 30–50% have long-term neurologic sequelae with intellectual or physical disabilities"
+        }
+      ],
+      "value": "30-50%"
+    },
+    {
+      "text": "In areas where it is common, most cases are in children under 15.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the disease primarily affects children, with the vast majority of cases occurring among children aged <15 years"
+        }
+      ],
+      "value": "Children under 15"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Mosquitoes, mostly Culex tritaeniorhynchus, pick up the virus from pigs or wading birds in rural areas, often near rice fields.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Culex mosquitoes, especially Cx. tritaeniorhynchus, are the principal vector for JE virus transmission in most of Asia"
+        },
+        {
+          "src": "S4",
+          "quote": "JE virus is maintained in an enzootic cycle between mosquitoes and amplifying vertebrate hosts, primarily pigs and wading birds."
+        },
+        {
+          "src": "S4",
+          "quote": "Larvae are found in flooded rice fields, marshes, and other stagnant collections of water."
+        }
+      ]
+    },
+    {
+      "text": "An infected mosquito bites a person and passes the virus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "mainly transmitted by the bite of infected Culex tritaeniorhynchus mosquitoes"
+        }
+      ]
+    },
+    {
+      "text": "After 5 to 15 days, encephalitis can appear in fewer than 1% of infected people.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the incubation period is 5–15 days"
+        },
+        {
+          "src": "S4",
+          "quote": "The majority of JE virus infections in humans are asymptomatic, and <1% of persons infected with JE virus develop encephalitis"
+        }
+      ]
+    },
+    {
+      "text": "The virus causes changes in the thalamus, basal ganglia, and brainstem. Fever, confusion, and movement problems can also occur.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "changes in the thalamus, basal ganglia, midbrain, pons, and medulla"
+        },
+        {
+          "src": "S4",
+          "quote": "Initial symptoms are usually nonspecific and might include fever, rigors, headache, vomiting, and diarrhea."
+        },
+        {
+          "src": "S4",
+          "quote": "Mental status changes, generalized weakness, focal neurologic deficits (e.g., hemiplegia, tetraplegia, or cranial nerve palsies), and movement disorders might occur over the next few days"
+        }
+      ]
+    },
+    {
+      "text": "In severe cases, swelling in the brain can become life-threatening.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "increased intracranial pressure, brainstem herniation"
+        },
+        {
+          "src": "S4",
+          "quote": "Status epilepticus, brain hypoxia, increased intracranial pressure, brainstem herniation, and aspiration pneumonia are the most common complications associated with poor outcome and death."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In countries where Japanese encephalitis is common, most cases are in children under 15, because adults usually have built up immunity from past exposures.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the disease primarily affects children, with the vast majority of cases occurring among children aged <15 years; most adults have protective immunity after natural exposure to the virus"
+        }
+      ],
+      "age": "Under 15 years in endemic areas",
+      "title": "Early childhood"
+    },
+    {
+      "text": "Where childhood vaccination programs are working, the total number of cases falls, and a larger share happens in adults.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "in areas with childhood JE vaccination programs, the overall incidence of JE decreases, with a greater proportion of cases occurring among adults"
+        }
+      ],
+      "age": "Older children and adults in vaccinated areas",
+      "title": "Shift with vaccination"
+    },
+    {
+      "text": "Travel-related cases can happen at any age, from babies to older adults.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "travel-associated JE can occur in persons of any age"
+        }
+      ],
+      "age": "Any age",
+      "title": "Travelers"
+    }
+  ],
+  "body": [
+    {
+      "text": "The virus causes changes in the thalamus, basal ganglia, and brainstem. Reduced consciousness and movement problems can also occur.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "changes in the thalamus, basal ganglia, midbrain, pons, and medulla"
+        },
+        {
+          "src": "S1",
+          "quote": "Reduced consciousness: Frequent (79-30%)"
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of extrapyramidal motor function: Occasional (29-5%)"
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Movement control is often affected, causing stiff muscles, tremors, mask-like faces, and jerky movements. Some children develop a limp, weak arm or leg that looks like polio.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "mask-like facies, tremor, cogwheel rigidity, and choreoathetoid movements"
+        },
+        {
+          "src": "S4",
+          "quote": "Acute flaccid paralysis, with clinical and pathological features similar to poliomyelitis, also has been associated with JE virus infection"
+        }
+      ],
+      "part": "Muscles and nerves",
+      "name": "Muscles and nerves"
+    },
+    {
+      "text": "Some people develop low sodium levels.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinical laboratory findings with JE are nonspecific and might include moderately elevated white blood cell count, mild anemia, and hyponatremia"
+        }
+      ],
+      "part": "Blood chemistry",
+      "name": "Blood chemistry"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The usual way to confirm Japanese encephalitis is to test the fluid around the brain or blood for a type of antibody called IgM. This is done with a test called MAC ELISA. IgM can show up in the fluid around the brain within 4 days of symptoms starting, and in the blood by 7 to 8 days.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Acute-phase specimens should be tested for JE virus immunoglobulin M (IgM) antibodies using an IgM antibody-capture enzyme-linked immunosorbent assay (MAC ELISA)"
+        },
+        {
+          "src": "S4",
+          "quote": "JE virus IgM antibodies can be measured in the CSF of most patients within 4 days of onset of symptoms and in serum by 7–8 days after onset."
+        }
+      ]
+    },
+    {
+      "text": "Testing is tricky in areas where other flaviviruses like dengue or yellow fever are also around, because antibodies can cross-react. A specialist test called a plaque reduction neutralization test can help sort this out by comparing early and late blood samples.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "cross-reaction with other flaviviruses can occur"
+        },
+        {
+          "src": "S4",
+          "quote": "Plaque reduction neutralization tests (PRNTs) can be performed to confirm recent infection on the basis of a fourfold or higher rise in virus-specific neutralizing antibodies between acute- and convalescent-phase serum specimens"
+        }
+      ]
+    },
+    {
+      "text": "Some children are missed if they come in with just a limp limb or a stiff neck, without the typical signs of brain inflammation.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "Children infected with JEV that presented with acute limb paralysis or neck stiffness only were missed by the surveillance standards"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Other mosquito-borne flaviviruses can look very similar and give positive antibody tests. A careful look at travel history, timing, and sometimes a specialised blood test is needed to tell them apart.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "cross-reactive antibodies in both the ELISA and neutralization assays make identifying a specific etiologic agent difficult"
+        },
+        {
+          "src": "S4",
+          "quote": "Vaccination history, date of onset of symptoms, and information regarding other arboviruses known to circulate in the geographic area that might cross-react in serologic assays should be considered when interpreting results."
+        },
+        {
+          "src": "S4",
+          "quote": "Plaque reduction neutralization tests (PRNTs) can be performed to confirm recent infection on the basis of a fourfold or higher rise in virus-specific neutralizing antibodies between acute- and convalescent-phase serum specimens or to discriminate between cross-reacting antibodies attributed to another primary flavivirus infection."
+        }
+      ],
+      "name": "Other flavivirus infections"
+    },
+    {
+      "text": "Enterovirus 71 and other causes of brain and spine infection in children can mimic Japanese encephalitis, and cannot be told apart by symptoms alone.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "JE cannot be clinically differentiated from other viral causes of acute central nervous system infection such as enterovirus 71"
+        }
+      ],
+      "name": "Enterovirus 71 and other viral encephalitides"
+    },
+    {
+      "text": "Polio-like illness can be confused with the acute flaccid paralysis form of Japanese encephalitis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Acute flaccid paralysis, with clinical and pathological features similar to poliomyelitis, also has been associated with JE virus infection"
+        }
+      ],
+      "name": "Polio-like paralysis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Supportive care in hospital, including treating seizures, helping with breathing, and controlling brain swelling, is the mainstay of treatment. No medicine kills the virus.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "JE treatment consists of supportive care and management of complications. No antiviral agent or specific medication is available to mitigate the effects of JE virus infection."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "Management of acute illness",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Interferon alfa-2a, a medicine that boosts the immune system, was tested in a small trial of 112 children and did not reduce deaths or severe long-term problems compared with a dummy treatment.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "We did a randomised double-blind placebo-controlled trial of interferon alfa-2a (10 million units/m2, daily for 7 days) in 112 Vietnamese children with suspected Japanese encephalitis"
+        },
+        {
+          "src": "S23",
+          "quote": "The doses of interferon alfa-2a given in this regimen did not improve the outcome of patients with Japanese encephalitis."
+        }
+      ],
+      "name": "Interferon alfa-2a",
+      "use": "Treatment of acute infection",
+      "watch": "",
+      "standing": "Stopped"
+    },
+    {
+      "text": "High-dose dexamethasone, a steroid, was tested in 65 patients to try to reduce brain swelling. It did not significantly improve survival or recovery.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Sixty-five patients presenting in Thailand to four hospitals with a diagnosis of acute Japanese encephalitis were randomized in a double-masked fashion"
+        },
+        {
+          "src": "S25",
+          "quote": "No statistically significant benefit of high-dose dexamethasone could be detected."
+        }
+      ],
+      "name": "Dexamethasone",
+      "use": "Reduction of brain swelling",
+      "watch": "",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Ixiaro (JE-VC) is a vaccine made from a killed virus grown in Vero cells. The U.S. Food and Drug Administration approved it for people aged 2 months and older. In trials, 95% or more of adults had protective antibody levels after two doses given 28 days apart. A booster may be given if ongoing exposure is expected.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In 2009, the U.S. Food and Drug Administration (FDA) licensed JE-VC for use in persons aged ≥17 years; in 2013, licensure was extended to include children aged ≥2 months."
+        },
+        {
+          "src": "S4",
+          "quote": "In all other prelicensure and postlicensure randomized controlled trials and observational studies, ≥95% of adults were seroprotected after receiving 2 doses of JE-VC administered 28 days apart"
+        },
+        {
+          "src": "S4",
+          "quote": "Booster dose, by age group (if ongoing exposure or reexposure is expected):"
+        },
+        {
+          "src": "S4",
+          "quote": "JE-VC is an inactivated vaccine derived from the attenuated SA14-14-2 JE virus strain propagated in Vero cells."
+        },
+        {
+          "src": "S4",
+          "quote": "No efficacy data exist for JE-VC. The vaccine was licensed on the basis of its ability to induce JE virus neutralizing antibodies as a surrogate for protection."
+        },
+        {
+          "src": "S4",
+          "quote": "One postlicensure phase IV observational study was conducted to investigate immunogenicity of JE-VC in older adults. The median age was 69 years (range: 64–83 years). Forty-two days after the second dose of a 2-dose primary series, 128 (65%) of 197 persons were seroprotected and the GMT was 37. Both the seroprotection rate and GMT were substantially lower compared with results in the pivotal immunogenicity study of JE-VC in which study participants had a median age of 41 years."
+        }
+      ],
+      "name": "Ixiaro (JE-VC)",
+      "use": "Prevention of Japanese encephalitis",
+      "watch": "Lower protection rates in people aged 65 and over; no efficacy trial in humans, licensed on antibody levels",
+      "standing": "Approved"
+    },
+    {
+      "text": "The first vaccine for this disease was made from mouse brain tissue. It was used starting in the 1930s. This type of vaccine was approved in the United States. However, it is no longer made. All the doses left over ran out in 2011. The World Health Organization no longer suggests using it. This is because newer vaccines made in cell cultures are safer and simpler to produce.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "An inactivated mouse brain–derived vaccine (JE-VAX [JE-MB]) has been licensed in the United States since 1992 but is no longer produced, and all remaining doses expired in 2011."
+        },
+        {
+          "src": "S5",
+          "quote": "WHO recommends countries move away from mouse brain vaccines given the favorable profile of second-generation products, and no mouse brain vaccines are WHO prequalified"
+        },
+        {
+          "src": "S5",
+          "quote": "The first inactivated mouse brain-derived vaccines were developed in the 1930s."
+        },
+        {
+          "src": "S5",
+          "quote": "Several Asian and European manufacturers developed inactivated Vero cell culture-based JE vaccines that had a superior safety profile and were easier to manufacture than mouse brain vaccine"
+        }
+      ],
+      "name": "JE-MB (JE-VAX)",
+      "use": "Historical prevention of Japanese encephalitis",
+      "watch": "No longer produced or recommended",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Ribavirin, minocycline, and intravenous immunoglobulin have been tested in controlled trials and did not improve outcomes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In controlled clinical trials, clinical outcomes were not improved with corticosteroids, interferon alpha-2a, ribavirin, minocycline, or intravenous immunoglobulin"
+        }
+      ],
+      "name": "Ribavirin, minocycline, IV immunoglobulin",
+      "use": "Treatment of acute infection",
+      "watch": "No benefit shown in trials",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "Japanese encephalitis is not passed from parent to child. It is caught from an infected mosquito bite, so there is no family inheritance pattern to worry about.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S2",
+          "quote": "mainly transmitted by the bite of infected Culex tritaeniorhynchus mosquitoes"
+        }
+      ],
+      "q": "Can my child catch this from me?"
+    },
+    {
+      "text": "A person who recovers is thought to be protected for life.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Infection with one JE virus genotype is thought to produce lifelong immunity against all genotypes."
+        }
+      ],
+      "q": "If my child gets it, could they get it again?"
+    },
+    {
+      "text": "A small number of mothers who got infected during pregnancy had miscarriages, all in the first or second trimester. The virus has also been found in one aborted fetus.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Four miscarriages were documented among nine infected pregnant women during outbreaks in India. All of the women who miscarried were in the first or second trimester of pregnancy, and JE virus was isolated from one of the four aborted fetuses."
+        }
+      ],
+      "q": "Could this affect a pregnancy?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Survivors may have lasting cognitive deficits, language impairment, psychiatric issues, learning difficulties, and behavioral problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "cognitive deficits, language impairment, psychiatric issues, learning difficulties, and behavioral problems"
+        }
+      ],
+      "title": "School and rehabilitation"
+    },
+    {
+      "text": "People who recover from severe disease may have flexion deformities of the arms or hyperextension of the legs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although some motor deficits and movement disorders improve after the acute illness, 30%–50% of JE survivors have neurologic or other sequelae even years later (,,,,–). These include seizures, upper and lower motor neuron weakness, cerebellar and extrapyramidal signs, flexion deformities of the arms, hyperextension of the legs, cognitive deficits, language impairment, psychiatric issues, learning difficulties, and behavioral problems."
+        }
+      ],
+      "title": "Movement and exercise"
+    },
+    {
+      "text": "Survivors may have psychiatric issues, learning difficulties, and behavioral problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although some motor deficits and movement disorders improve after the acute illness, 30%–50% of JE survivors have neurologic or other sequelae even years later (,,,,–). These include seizures, upper and lower motor neuron weakness, cerebellar and extrapyramidal signs, flexion deformities of the arms, hyperextension of the legs, cognitive deficits, language impairment, psychiatric issues, learning difficulties, and behavioral problems."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "For travelers to an endemic area, taking precautions to avoid mosquito bites is important.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "All travelers to countries where JE is endemic should be advised to take precautions to avoid mosquito bites to reduce the risk for JE and other vectorborne diseases."
+        }
+      ],
+      "title": "Prevention in daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How many people get Japanese encephalitis each year?",
+      "a": {
+        "text": "One estimate puts the number at around 67,900 cases a year, based on a systematic review.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "a systematic review estimated that 67,900 JE cases typically occurred annually"
+          }
+        ]
+      },
+      "b": {
+        "text": "A modelling study estimated about 100,000 cases in 2015, roughly 1.5 times higher than the previous estimate, because it accounted more fully for missed cases.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "We estimate in 2015 JEV infections caused 100,308 JE cases (95% CI: 61,720-157,522)"
+          },
+          {
+            "src": "S11",
+            "quote": "Our global estimate of around 100,000 cases annually is about 1.5 times higher than the previous estimate of around 70,000 cases."
+          },
+          {
+            "src": "S11",
+            "quote": "It is not surprising that our estimates are higher, since our method more robustly takes into account under-reporting and different surveillance quality."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Do older adults need the vaccine?",
+      "a": {
+        "text": "Official guidelines recommend the vaccine for travellers staying a month or more in endemic areas and for residents of endemic countries.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "JE vaccine is recommended for persons moving to a JE-endemic country to take up residence, longer-term (e.g., ≥1 month) travelers to JE-endemic areas, and frequent travelers to JE-endemic areas."
+          }
+        ]
+      },
+      "b": {
+        "text": "Some experts argue that the one-month rule is too narrow because short trips have caused deaths, and that anyone going to rural or peri-urban areas should be offered the vaccine regardless of duration.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "The criterion of one month is arbitrary. There have been deaths with short visits."
+          },
+          {
+            "src": "S6",
+            "quote": "Travelers to rural or peri-urban areas in endemic countries – irrespective of duration or of travel or itinerary."
+          }
+        ]
+      }
+    },
+    {
+      "q": "How long does vaccine protection last?",
+      "a": {
+        "text": "Antibody levels measured in studies drop over a few years after the two-dose course, falling to around 48-69% of people still having protective levels at 12-24 months, depending on the study.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "seroprotection rates were 83% (96 of 116) at 6 months, 58% (67 of 116) at 12 months, and 48% (56 of 116) at 24 months after their first vaccination"
+          },
+          {
+            "src": "S4",
+            "quote": "at 15 months after the first dose of the 2-dose JE-VC vaccination series, 69% (137 of 198) of participants had a protective neutralizing antibody titer"
+          }
+        ]
+      },
+      "b": {
+        "text": "Experts note that falling antibody levels do not necessarily mean losing protection. The World Health Organization does not currently recommend routine boosters for the single-dose live vaccines.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Studies of antibody persistence alone are insufficient as undetectable neutralizing antibody might not indicate the absence of protective immunity."
+          },
+          {
+            "src": "S5",
+            "quote": "With reasonable immunogenicity of CD-JEV over a sustained period of time and an absence of reported vaccine failures with programmatic use, WHO does not recommend JE vaccine booster doses unless future evidence warrants it"
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Before travelling to an endemic area",
+      "qs": [
+        "Given my exact travel dates, places, and activities, do I need the Japanese encephalitis vaccine?",
+        "What are the signs of a serious reaction to the vaccine, and when should I seek help?",
+        "Are there any other vaccines I should have before I go, and can they be given on the same day?"
+      ]
+    },
+    {
+      "when": "When a child is admitted with suspected encephalitis",
+      "qs": [
+        "Has a spinal tap been done to test for Japanese encephalitis antibody, and are other viruses being checked at the same time?",
+        "What are the warning signs that my child's condition is getting worse, and who will be watching for them?",
+        "If my child survives, what kinds of long-term problems should we expect, and what support is available?"
+      ]
+    },
+    {
+      "when": "After recovery from severe disease",
+      "qs": [
+        "Which therapists should my child see, and how often, to work on movement, speech, and learning?",
+        "Does my child need regular scans or blood tests to check for ongoing brain changes?",
+        "Who can help us adjust the home and school environment for any weakness, seizures, or behaviour changes?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "How the disease is likely to go is shaped by a complicated mix of signals. These signals come from both the virus and the person's own body.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Disease prognosis is determined by a series of complex and intertwined signaling events dictated both by the virus and the host."
+        }
+      ]
+    },
+    {
+      "text": "The long-term effects of mild or non-brain forms of Japanese encephalitis are poorly understood, so the full burden of the disease is hard to measure.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the extent of sequelae following mild, non-neurologic JE illness is poorly understood"
+        }
+      ]
+    },
+    {
+      "text": "Whether a new genotype of the virus, called genotype V, is becoming established is not yet clear, and it is unknown if current vaccines would protect against it as well as against the genotypes they were made from.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Additional evidence is required to determine if this genotype is emerging. If so, the question has arisen if currently available vaccines might be less effective"
+        }
+      ]
+    },
+    {
+      "text": "Only four clinical trials of therapies for Japanese encephalitis have been done in the past ten years.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "only four clinical trials of therapies for Japanese encephalitis have taken place in the past 10 years"
+        }
+      ]
+    }
+  ]
+}

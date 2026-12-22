@@ -1,0 +1,377 @@
+{
+  "orpha": "1478",
+  "slug": "interatrial-communication",
+  "name": "Interatrial communication",
+  "synonyms": [
+    "ASD",
+    "Atrial septal defect",
+    "Interauricular communication"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1478",
+      "url": "https://www.orpha.net/en/disease/detail/1478",
+      "kind": "orphanet"
+    },
+    "S4": {
+      "label": "Bonchek 1993: Cox/maze procedure for atrial septal defect with atrial fibrillation: management strategies",
+      "url": "https://doi.org/10.1016/0003-4975(93)90262-g",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Chubb 2014: Pathophysiology and Management of Arrhythmias Associated with Atrial Septal Defect and Patent Foramen Ovale",
+      "url": "https://doi.org/10.15420/aer.2014.3.3.168",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Brida 2022: Atrial septal defect in adulthood: a new paradigm for congenital heart disease",
+      "url": "https://doi.org/10.1093/eurheartj/ehab646",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Ellesøe 2016: Familial Atrial Septal Defect and Sudden Cardiac Death: Identification of a Novel NKX2-5 Mutation and a Review of the Literature",
+      "url": "https://doi.org/10.1111/chd.12317",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Jalal 2016: Long-term Complications After Transcatheter Atrial Septal Defect Closure: A Review of the Medical Literature",
+      "url": "https://doi.org/10.1016/j.cjca.2016.02.068",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Fraisse 2018: Atrial septal defect closure: indications and contra-indications",
+      "url": "https://doi.org/10.21037/jtd.2018.08.111",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Bradley 2020: Atrial Septal Defect",
+      "url": "https://doi.org/10.1016/j.ccl.2020.04.001",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Interatrial communication, also called an atrial septal defect, is a congenital heart defect with insufficient or absent tissue at the interatrial septum.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Interatrial communication. ORPHA:1478. Also called: ASD; Atrial septal defect; Interauricular communication."
+      },
+      {
+        "src": "S13",
+        "quote": "Atrial septal defects are common congenital heart defects, characterized by insufficient/absent tissue at the interatrial septum."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "An atrial septal defect is a congenital heart defect with insufficient or absent tissue at the interatrial septum. It is the most common congenital heart defect diagnosed in adulthood.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Atrial septal defects are common congenital heart defects, characterized by insufficient/absent tissue at the interatrial septum."
+        },
+        {
+          "src": "S8",
+          "quote": "Atrial septal defects (ASDs) represent the most common congenital heart defect diagnosed in adulthood."
+        }
+      ]
+    },
+    {
+      "text": "There are three main types of atrial septal defect: ostium secundum, ostium primum, and sinus venosus. Small defects may close on their own, but larger ones can persist and cause problems.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The 3 major types of atrial septal defect are: ostium secundum defect, ostium primum defect, and sinus venosus."
+        },
+        {
+          "src": "S13",
+          "quote": "Small defects may spontaneously close; larger defects may persist and result in hemodynamic and clinical sequelae requiring percutaneous or surgical intervention."
+        }
+      ]
+    },
+    {
+      "text": "People with a hole in the wall between the heart’s upper chambers may feel breathless when they are active. They may have a whooshing sound heard during the heart’s squeeze, a fluttering feeling, or tiredness. If the hole is not fixed, it may lead to too much blood in the right side of the heart, an irregular heart rhythm in the upper chambers, or high blood pressure in the lungs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Atrial septal defect: Very frequent (99-80%). Secundum atrial septal defect: Very frequent (99-80%). Atrial fibrillation: Frequent (79-30%). Systolic heart murmur: Frequent (79-30%). Congestive heart failure: Occasional (29-5%). Cardiomegaly: Occasional (29-5%). Palpitations: Occasional (29-5%). Pulmonary arterial hypertension: Occasional (29-5%). Recurrent respiratory infections: Occasional (29-5%). Exertional dyspnea: Occasional (29-5%)."
+        },
+        {
+          "src": "S13",
+          "quote": "An unrepaired defect may be associated with right heart volume overload, atrial arrhythmia or pulmonary arterial hypertension."
+        }
+      ]
+    },
+    {
+      "text": "Closing the hole through a small cut in the skin is the main treatment for most cases of the common type of hole in the wall between the heart’s upper chambers, in adults and children. Closing the hole lowers the chance of irregular heart rhythms in the upper chambers, both soon after and over time. But the evidence suggests these people still have a higher long-term risk than people without the condition.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Percutaneous closure has evolved to become the first-line treatment strategy for most cases of secundum atrial septal defect (ASD) in both adults and children."
+        },
+        {
+          "src": "S5",
+          "quote": "Closure of an ASD reduces the immediate and long-term prevalence of atrial arrhythmias, but the evidence suggests that patients remain at an increased long-term risk in comparison with the normal population."
+        }
+      ]
+    },
+    {
+      "text": "In some families, atrial septal defects can run in the family. A gene called NKX2-5 has been linked to some cases, especially when the defect is combined with problems with the heart's electrical system.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Atrial septal defect (ASD) is the second most common congenital heart defect (CHD) and is observed in families as an autosomal dominant trait as well as in nonfamilial CHD."
+        },
+        {
+          "src": "S9",
+          "quote": "Mutations in the NKX2-5 gene, located on chromosome 5, are associated with ASD, often combined with conduction disturbances, cardiomyopathies, complex CHD, and sudden cardiac death as well."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 100 000. Point prevalence, Worldwide: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 in 10,000 worldwide"
+    },
+    {
+      "text": "Secundum atrial septal defect is very frequent, occurring in 99-80% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Secundum atrial septal defect: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (99-80%)"
+    },
+    {
+      "text": "When it can be found",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly."
+        }
+      ],
+      "value": "Any age"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        }
+      ],
+      "value": "Autosomal dominant or not applicable"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A hole forms in the wall between the heart's two upper chambers during development.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Atrial septal defects are common congenital heart defects, characterized by insufficient/absent tissue at the interatrial septum."
+        }
+      ]
+    },
+    {
+      "text": "An unrepaired atrial septal defect may be associated with right heart volume overload.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "An unrepaired defect may be associated with right heart volume overload, atrial arrhythmia or pulmonary arterial hypertension."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the extra strain can lead to irregular heart rhythms, high blood pressure in the lungs, or heart failure.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "challenges in optimal diagnostic and treatment options still exist due to great heterogeneity in terms of anatomy and time-related complications primarily arrhythmias, thromboembolism, right heart failure and, in a subset of patients, pulmonary arterial hypertension (PAH)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In infancy and childhood, small defects may close on their own.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Eighty percent of persistent foramen ovale and small ASDs close spontaneously during infancy or childhood, whereas large ASDs or those remaining open into adulthood may cause congestive heart failure, pneumonia, pulmonary vascular disease, atrial arrhythmias, and paradoxical embolism."
+        }
+      ],
+      "age": "Infancy and childhood",
+      "title": "Early years"
+    },
+    {
+      "text": "The age of onset for interatrial communication can be in childhood, adolescence, adulthood, or in the elderly.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly."
+        }
+      ],
+      "age": "Childhood, adolescence, adulthood, and elderly",
+      "title": "Age of onset"
+    },
+    {
+      "text": "About half of all adults who have had a hole in the wall between the heart’s upper chambers fixed are found to have an irregular heart rhythm called atrial fibrillation at a later check-up. This can happen even if they did not have it before the operation. These people face the risks of a stroke and long-term medicine, even after a successful operation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Atrial fibrillation is found at late follow-up in approximately half of all adults who have had correction of atrial septal defect, even if it was not present preoperatively. These patients are thus exposed to the risks of stroke and chronic drug therapy even after a successful operation."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "After correction"
+    }
+  ],
+  "body": [
+    {
+      "text": "The hole in the heart's wall can cause the right side of the heart to enlarge. It can also lead to irregular heart rhythms, such as atrial fibrillation or atrial flutter.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Atrial fibrillation: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Systolic heart murmur: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Congestive heart failure: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cardiomegaly: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Palpitations: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Atrial flutter: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Right ventricular dilatation: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A doctor may suspect an atrial septal defect when they hear a heart murmur during a check-up. An echocardiogram is one test used to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Characteristic physical findings include a midsystolic pulmonary flow or ejection murmur, accompanied by a fixed split-second heart sound."
+        },
+        {
+          "src": "S9",
+          "quote": "Diagnoses of probands and their affected relatives were verified by a review of the patient file, and a diagnosis was considered confirmed if it was found during echocardiography, heart catheterization, surgery, or autopsy"
+        }
+      ]
+    },
+    {
+      "text": "Small defects may close on their own. In some cases, the defect remains open into adulthood.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Eighty percent of persistent foramen ovale and small ASDs close spontaneously during infancy or childhood, whereas large ASDs or those remaining open into adulthood may cause congestive heart failure, pneumonia, pulmonary vascular disease, atrial arrhythmias, and paradoxical embolism."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Transcatheter closure is a procedure to close the hole in the heart. It is the first-line treatment for most people with the most common type of atrial septal defect.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Percutaneous closure has evolved to become the first-line treatment strategy for most cases of secundum atrial septal defect (ASD) in both adults and children."
+        }
+      ],
+      "name": "Transcatheter closure",
+      "use": "To close the hole in the heart",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical closure is an operation to close the hole in the heart. It is used when transcatheter closure is not possible, such as for large defects or defects with certain features.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "large ASDs (>38 mm) and defects with deficient rims are usually not offered transcatheter closure but are referred for surgical closure."
+        }
+      ],
+      "name": "Surgical closure",
+      "use": "To close the hole in the heart when transcatheter closure is not suitable",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Atrial septal defects can run in families. In some cases, they are inherited in an autosomal dominant pattern, which means one copy of the changed gene is enough to cause the condition. A gene called NKX2-5 has been linked to some familial cases, especially when the defect is combined with problems with the heart's electrical system.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Atrial septal defect (ASD) is the second most common congenital heart defect (CHD) and is observed in families as an autosomal dominant trait as well as in nonfamilial CHD."
+        },
+        {
+          "src": "S9",
+          "quote": "Mutations in the NKX2-5 gene, located on chromosome 5, are associated with ASD, often combined with conduction disturbances, cardiomyopathies, complex CHD, and sudden cardiac death as well."
+        }
+      ],
+      "q": "Can this run in my family?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of atrial septal defect does my child have?",
+        "How big is the hole, and is it likely to close on its own?",
+        "What tests do we need to monitor the heart and lungs?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "Is transcatheter closure or surgery the better option for my child?",
+        "What are the risks and benefits of closing the defect now?",
+        "What will recovery be like after the procedure?"
+      ]
+    },
+    {
+      "when": "For long-term care",
+      "qs": [
+        "How often will my child need check-ups after the defect is closed?",
+        "What signs should we watch for that might mean a problem?",
+        "Are there any activities my child should avoid?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

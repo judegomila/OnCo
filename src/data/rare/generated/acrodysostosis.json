@@ -1,0 +1,633 @@
+{
+  "orpha": "950",
+  "slug": "acrodysostosis",
+  "name": "Acrodysostosis",
+  "synonyms": [
+    "Acrodysostosis with or without multiple hormonal resistance",
+    "Acrodysplasia",
+    "Arkless-Graham syndrome",
+    "Maroteaux-Malamut syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:950",
+      "url": "https://www.orpha.net/en/disease/detail/950",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Elli 2021: Pseudohypoparathyroidism, acrodysostosis, progressive osseous heteroplasia: different names for the same spectrum of diseases?",
+      "url": "https://doi.org/10.1007/s12020-020-02533-9",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Gardner 2024: Phosphodiesterase 4D activity in acrodysostosis-associated neural pathology: too much or too little?",
+      "url": "https://doi.org/10.1093/braincomms/fcae225",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Moxom 2026: Acrodysostosis type 1: mechanisms explaining PRKAR1A mutation mediated dysregulation of cAMP-PKA signalling",
+      "url": "https://doi.org/10.1186/s12964-026-02890-4",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Linglart 2012: PRKAR1A and PDE4D mutations cause acrodysostosis but two distinct syndromes with or without GPCR-signaling hormone resistance",
+      "url": "https://doi.org/10.1210/jc.2012-2326",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Acrodysostosis is a rare inherited condition that affects bone growth and can affect how the body responds to certain hormones. It causes short fingers and toes, a flattened nose, and short stature, and it is passed from parent to child in an autosomal dominant pattern.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      },
+      {
+        "src": "S2",
+        "quote": "iPPSD4 and iPPSD5 are subtypes including acrodysostosis (ACRDYS) caused by PRKAR1A and PDE4D alterations, respectively. They are defined as the association of severe brachydactyly (usually affecting all phalanxes, metacarpals and metatarsals except thumbs and halluces), facial dysostosis (broad face with widely spaced eyes) and nasal hypoplasia (maxillonasal hypoplasia with flattening of the nasal bridge)."
+      },
+      {
+        "src": "S2",
+        "quote": "Additionally, patients present cone-shaped epiphyses, severe short stature, advanced bone age, hypoplasia of the skull and thickened calvaria, mental retardation, being born small for gestational age (SGA), and resistance to PTH (mainly in patients with PRKAR1A mutation) and/or to other hormones signaling through Gsα."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Acrodysostosis is an extremely rare skeletal dysplasia caused by changes in the PRKAR1A or PDE4D genes. These genes are part of the cAMP/PKA signalling pathway. The condition is now grouped under the term 'inactivating PTH/PTHrP signaling disorders' (iPPSD), with PRKAR1A changes called iPPSD4 and PDE4D changes called iPPSD5.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Acrodysostosis is as an extremely rare skeletal dysplasia characterized by facial dysostosis and brachydactyly , that are also associated with learning difficulties and hormone resistance."
+        },
+        {
+          "src": "S3",
+          "quote": "There are two separate forms of the disease, each caused by mutations in either the PRKAR1A (cAMP-dependent protein kinase type I-alpha regulatory subunit) or PDE4D (cAMP-specific 3′,5′-cyclic phosphodiesterase 4D) genes, both of which are components of the cAMP/PKA signalling pathway."
+        },
+        {
+          "src": "S2",
+          "quote": "in 2016, it was proposed that these conditions should be grouped under the novel term “inactivating PTH/PTHrP signaling disorders (iPPSD)” followed by a numbering specific for each underlying molecular alteration (iPPSD1, loss-of-function mutation in PTH1R; iPPSD2, loss-of-function mutation in GNAS ; iPPSD3, methylation defects at one or more GNAS differentially methylated regions (DMR); iPPSD4, PRKAR1A mutation; iPPSD5, PDE4D mutation; iPPSD6, PDE3A mutation; iPPSDx, no molecular defect identified)."
+        }
+      ]
+    },
+    {
+      "text": "The two forms have different features. People with PRKAR1A changes (iPPSD4) usually have resistance to PTH and TSH, short stature, and being born small for gestational age. People with PDE4D changes (iPPSD5) often have intellectual disability, which is rarely seen with PRKAR1A changes. Both forms cause short fingers and toes (brachydactyly) and a flattened nasal bridge.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Both forms of acrodysostosis affect males and females equally and present with brachydactyly and a depressed nasal bridge."
+        },
+        {
+          "src": "S3",
+          "quote": "Most patients with PDE4D mutations also have nasomaxillary hypoplasia and intellectual disability, ,, which is rarely observed when PRKAR1A is mutated."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients with mutations in PRKAR1A usually present with hormone resistance , (although this is not unique to those with PRKAR1A mutations ), short stature and small size for gestational age at birth."
+        },
+        {
+          "src": "S5",
+          "quote": "All PRKAR1A, but none of the PDE4D mutated patients were resistant to PTH and TSH."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern, meaning one copy of the changed gene is enough to cause the condition. Most cases are caused by new (de novo) mutations, but familial cases have been described. The mutations are spread throughout the functional domains of the proteins rather than being found at a specific location.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S3",
+          "quote": "The majority of acrodysostosis patients carry de novo mutations, although familial cases have been described."
+        },
+        {
+          "src": "S3",
+          "quote": "Neither the mutations in PDE4D or PRKAR1A are found at a specific locus within the genes, instead they are spread throughout the functional domains of the proteins, specifically the catalytic domain and UCR1 and UCR2 in PDE4D and the cAMP binding domains in PRKAR1A ."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is primarily clinical, based on the characteristic features such as brachydactyly, facial dysostosis, and nasal hypoplasia. Genetic testing is then used to confirm the diagnosis and identify the specific subtype. The condition can be mistaken for other disorders, including pseudohypoparathyroidism (PHP) and pseudopseudohypoparathyroidism (PPHP), due to clinical overlap.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "According to this Statement, the diagnosis of PHP and related disorders are primarily clinical diagnoses and the identification of the molecular cause should be performed subsequently as a confirmation and to allow the characterization of the subtype of the disease."
+        },
+        {
+          "src": "S2",
+          "quote": "Again, recent evidence described patients who were clinically diagnosed with PHP1A or PPHP and who then turned out to carry PRKAR1A or PDE4D mutations, pointing out the limits of the current, rigid nomenclature."
+        }
+      ]
+    },
+    {
+      "text": "Management is currently supportive and focuses on addressing the downstream effects of the condition, such as hormone replacement for hypothyroidism, management of mineral balance, and orthopaedic or orthodontic interventions. There is no treatment that corrects the underlying signalling defect. Growth hormone therapy has limited efficacy in improving final height.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Management of ACRDYS1 is currently supportive and focuses on mitigating downstream endocrine, skeletal and dental manifestations rather than correcting the underlying signalling defect."
+        },
+        {
+          "src": "S4",
+          "quote": "Hormone replacement for hypothyroidism, management of mineral homeostasis in parathyroid hormone resistance, and orthopaedic or orthodontic interventions provide symptomatic benefit but do not restore normal cAMP–PKA signal decoding at the level of RIα."
+        },
+        {
+          "src": "S4",
+          "quote": "The limited efficacy of growth hormone therapy in improving final height further illustrates this principle."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "it has been estimated to affect fewer than 1/300 000 White French children and the authors are only aware of 150 cases with confirmed genetic diagnoses reported in the literature."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: PRKAR1A, PDE4D."
+        }
+      ],
+      "value": "PRKAR1A and PDE4D"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Antenatal or Neonatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The disease has two distinct types. Each type is caused by a change in a specific gene. One gene is called PRKAR1A. The other is called PDE4D. These genes help control a chemical signal in the body. This signal is known as the cAMP/PKA pathway.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There are two separate forms of the disease, each caused by mutations in either the PRKAR1A (cAMP-dependent protein kinase type I-alpha regulatory subunit) or PDE4D (cAMP-specific 3′,5′-cyclic phosphodiesterase 4D) genes, both of which are components of the cAMP/PKA signalling pathway."
+        }
+      ]
+    },
+    {
+      "text": "In a study of 16 patients, all those with changes in the PRKAR1A gene were resistant to PTH and TSH, while none of those with changes in the PDE4D gene were resistant to these hormones.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Sixteen unrelated patients with acrodysostosis underwent a candidate-gene approach and were investigated for phenotypic features."
+        },
+        {
+          "src": "S5",
+          "quote": "All PRKAR1A, but none of the PDE4D mutated patients were resistant to PTH and TSH."
+        }
+      ]
+    },
+    {
+      "text": "In people with PDE4D changes, intellectual disability is common.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most patients with PDE4D mutations also have nasomaxillary hypoplasia and intellectual disability, ,, which is rarely observed when PRKAR1A is mutated."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth (antenatal): The condition can be present before birth, with being born small for gestational age being a feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        },
+        {
+          "src": "S2",
+          "quote": "Additionally, patients present cone-shaped epiphyses, severe short stature, advanced bone age, hypoplasia of the skull and thickened calvaria, mental retardation, being born small for gestational age (SGA), and resistance to PTH (mainly in patients with PRKAR1A mutation) and/or to other hormones signaling through Gsα."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "At birth (neonatal): The condition can be present at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "At birth"
+    },
+    {
+      "text": "During infancy and childhood: Brachydactyly (short fingers and toes) usually becomes apparent over time during infancy and childhood. The condition can also affect tooth eruption, with delayed eruption being a feature.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is associated with coning of the epiphysis, it is highly variable, often asymmetric, and it usually becomes apparent overtime during infancy/childhood."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed eruption of teeth: Frequent (79-30%)."
+        }
+      ],
+      "age": "Infancy/Childhood",
+      "title": "Infancy and childhood"
+    },
+    {
+      "text": "During childhood or adolescence: Resistance to TSH may become clinically apparent over childhood or adolescence. Early-onset obesity can develop in the first 2 years of life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Resistance to TSH may be detected at neonatal screening, but most patients become clinically resistant to TSH over childhood or adolescence, and, generally, patients display a mild resistance with normal/slightly low thyroid hormone levels in the absence of goiter and antithyroid antibodies."
+        },
+        {
+          "src": "S2",
+          "quote": "Usually, early-onset obesity develops in the first 2 years of life and it is less pronounced in adulthood than in childhood."
+        }
+      ],
+      "age": "Childhood/Adolescence",
+      "title": "Childhood and adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition affects bone growth, causing short fingers and toes (brachydactyly), a flattened nose, short stature, and advanced bone age. The bones of the hand are affected in both forms, while the long bones are more affected in the PRKAR1A form.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "They are defined as the association of severe brachydactyly (usually affecting all phalanxes, metacarpals and metatarsals except thumbs and halluces), facial dysostosis (broad face with widely spaced eyes) and nasal hypoplasia (maxillonasal hypoplasia with flattening of the nasal bridge)."
+        },
+        {
+          "src": "S2",
+          "quote": "Additionally, patients present cone-shaped epiphyses, severe short stature, advanced bone age, hypoplasia of the skull and thickened calvaria, mental retardation, being born small for gestational age (SGA), and resistance to PTH (mainly in patients with PRKAR1A mutation) and/or to other hormones signaling through Gsα."
+        },
+        {
+          "src": "S3",
+          "quote": "the bones of the hand are affected in both iPPSD4 and 5, whilst the long bones are more affected in iPPSD4."
+        },
+        {
+          "src": "S3",
+          "quote": "We will use iPPSD4 to refer to acrodysostosis caused by mutations in PRKAR1A and iPPSD5 for acrodysostosis caused by mutations in PDE4D"
+        }
+      ],
+      "part": "Bones",
+      "name": "Skeletal system"
+    },
+    {
+      "text": "The condition causes facial dysostosis, including a broad face with widely spaced eyes, a flattened nasal bridge, and midface retrusion.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "They are defined as the association of severe brachydactyly (usually affecting all phalanxes, metacarpals and metatarsals except thumbs and halluces), facial dysostosis (broad face with widely spaced eyes) and nasal hypoplasia (maxillonasal hypoplasia with flattening of the nasal bridge)."
+        },
+        {
+          "src": "S1",
+          "quote": "Midface retrusion: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Facial features"
+    },
+    {
+      "text": "Brain and nervous system: In people with PDE4D changes, intellectual disability is seen in about 90% of patients. This is rarely observed in people with PRKAR1A changes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "single point mutations in critical PDE4D regions cause acrodysostosis type 2(ACRDYS2, also referred to as inactivating PTH/PTHrP signalling disorder 5 or iPPSD5), where intellectual disability is seen in ∼90% of patients alongside the skeletal dysmorphologies that are characteristic of acrodysostosis type 1 (ACRDYS1/iPPSD4) and ACRDYS2."
+        },
+        {
+          "src": "S3",
+          "quote": "Most patients with PDE4D mutations also have nasomaxillary hypoplasia and intellectual disability, ,, which is rarely observed when PRKAR1A is mutated."
+        }
+      ],
+      "part": "Brain",
+      "name": "Neurological"
+    },
+    {
+      "text": "We will call the type caused by PRKAR1A changes iPPSD4. We will call the type caused by PDE4D changes iPPSD5. Both types are forms of acrodysostosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "All PRKAR1A, but none of the PDE4D mutated patients were resistant to PTH and TSH."
+        },
+        {
+          "src": "S2",
+          "quote": "A small subset of iPPSD5 patients, up to 20%, have an altered response to follicle-stimulating hormone, and cryptorchidism and/or lack of pubertal spurt, possibly secondary to hormone resistance."
+        },
+        {
+          "src": "S3",
+          "quote": "We will use iPPSD4 to refer to acrodysostosis caused by mutations in PRKAR1A and iPPSD5 for acrodysostosis caused by mutations in PDE4D"
+        }
+      ],
+      "part": "Endocrine system",
+      "name": "Hormones"
+    },
+    {
+      "text": "Delayed eruption of teeth is a frequent feature. Enamel hypoplasia and shortened roots have also been observed.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed eruption of teeth: Frequent (79-30%)."
+        },
+        {
+          "src": "S4",
+          "quote": "This mechanism is consistent with enamel hypoplasia and shortened roots observed clinically in individuals with ACRDYS1 while leaving early developmental patterning largely intact."
+        }
+      ],
+      "part": "Teeth",
+      "name": "Dental"
+    },
+    {
+      "text": "Hearing impairment is a frequent feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Hearing"
+    },
+    {
+      "text": "Pigmented skin lesions have been reported in both PRKAR1A and PDE4D patients.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In addition, we report the presence of pigmented skin lesions in PRKAR1A and PDE4D patients, a feature not yet described in the acrodysostosis entity."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is primarily clinical. Genetic testing is then used to confirm the diagnosis and identify the specific subtype.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "According to this Statement, the diagnosis of PHP and related disorders are primarily clinical diagnoses and the identification of the molecular cause should be performed subsequently as a confirmation and to allow the characterization of the subtype of the disease."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be mistaken for other disorders, including pseudohypoparathyroidism (PHP) and pseudopseudohypoparathyroidism (PPHP), due to clinical overlap. Some patients who were clinically diagnosed with PHP1A or PPHP were later found to carry PRKAR1A or PDE4D mutations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Again, recent evidence described patients who were clinically diagnosed with PHP1A or PPHP and who then turned out to carry PRKAR1A or PDE4D mutations, pointing out the limits of the current, rigid nomenclature."
+        }
+      ]
+    },
+    {
+      "text": "Short fingers or toes can also happen in other health conditions. These include Turner syndrome, tricho-rhino-phalangeal syndrome, and brachydactyly mental retardation syndrome. To make the right diagnosis, doctors need to see other signs as well.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Brachydactyly may be present in diseases different from PHP/iPPSDs, such as Turner syndrome, the tricho–rhino–phalangeal syndrome and the brachydactyly mental retardation syndrome. It should be therefore accompained by additional major or minor supporting criteria to perform a correct clinical diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Recent findings show some patients were first diagnosed with PHP1A or PPHP. Later tests found they had PRKAR1A or PDE4D changes instead. This shows that current naming rules are too strict and do not always fit.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Again, recent evidence described patients who were clinically diagnosed with PHP1A or PPHP and who then turned out to carry PRKAR1A or PDE4D mutations, pointing out the limits of the current, rigid nomenclature."
+        }
+      ],
+      "name": "Pseudohypoparathyroidism (PHP) and pseudopseudohypoparathyroidism (PPHP)"
+    },
+    {
+      "text": "These conditions can also cause brachydactyly, which is a key feature of acrodysostosis. Additional features are needed to distinguish acrodysostosis from these conditions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Brachydactyly may be present in diseases different from PHP/iPPSDs, such as Turner syndrome, the tricho–rhino–phalangeal syndrome and the brachydactyly mental retardation syndrome. It should be therefore accompained by additional major or minor supporting criteria to perform a correct clinical diagnosis."
+        }
+      ],
+      "name": "Turner syndrome, tricho-rhino-phalangeal syndrome, and brachydactyly mental retardation syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "This is used to manage thyroid problems caused by resistance to TSH. It provides symptomatic benefit but does not correct the underlying signalling defect.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hormone replacement for hypothyroidism, management of mineral homeostasis in parathyroid hormone resistance, and orthopaedic or orthodontic interventions provide symptomatic benefit but do not restore normal cAMP–PKA signal decoding at the level of RIα."
+        }
+      ],
+      "name": "Hormone replacement for hypothyroidism",
+      "use": "To manage thyroid problems",
+      "watch": "Does not correct the underlying signalling defect",
+      "standing": "In use"
+    },
+    {
+      "text": "This is used to manage calcium and phosphate levels in people with resistance to PTH. It provides symptomatic benefit but does not correct the underlying signalling defect.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hormone replacement for hypothyroidism, management of mineral homeostasis in parathyroid hormone resistance, and orthopaedic or orthodontic interventions provide symptomatic benefit but do not restore normal cAMP–PKA signal decoding at the level of RIα."
+        }
+      ],
+      "name": "Management of mineral homeostasis",
+      "use": "To manage calcium and phosphate levels",
+      "watch": "Does not correct the underlying signalling defect",
+      "standing": "In use"
+    },
+    {
+      "text": "These are used to address bone and dental problems. They provide symptomatic benefit but do not correct the underlying signalling defect.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hormone replacement for hypothyroidism, management of mineral homeostasis in parathyroid hormone resistance, and orthopaedic or orthodontic interventions provide symptomatic benefit but do not restore normal cAMP–PKA signal decoding at the level of RIα."
+        }
+      ],
+      "name": "Orthopaedic or orthodontic interventions",
+      "use": "To address bone and dental problems",
+      "watch": "Does not correct the underlying signalling defect",
+      "standing": "In use"
+    },
+    {
+      "text": "This has been used to try to improve height, but it has limited efficacy in improving final height. This is because the intracellular signalling machinery required to decode hormonal cues remains impaired.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The limited efficacy of growth hormone therapy in improving final height further illustrates this principle."
+        },
+        {
+          "src": "S4",
+          "quote": "Although endocrine stimulation is increased, the intracellular signalling machinery required to decode hormonal cues remains impaired."
+        }
+      ],
+      "name": "Growth hormone therapy",
+      "use": "To try to improve height",
+      "watch": "Limited efficacy in improving final height",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern, meaning one copy of the changed gene is enough to cause the condition. Most cases are caused by new (de novo) mutations, but familial cases have been described.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S3",
+          "quote": "The majority of acrodysostosis patients carry de novo mutations, although familial cases have been described."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Most cases are caused by new (de novo) mutations, meaning the change was not present in either parent. However, familial cases have been described, so it is possible for the condition to run in families.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The majority of acrodysostosis patients carry de novo mutations, although familial cases have been described."
+        }
+      ],
+      "q": "Can it run in families?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with PDE4D changes often have intellectual disability.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most patients with PDE4D mutations also have nasomaxillary hypoplasia and intellectual disability, ,, which is rarely observed when PRKAR1A is mutated."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "The condition affects bone growth, which can cause short fingers and toes, a flattened nose, and short stature.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "They are defined as the association of severe brachydactyly (usually affecting all phalanxes, metacarpals and metatarsals except thumbs and halluces), facial dysostosis (broad face with widely spaced eyes) and nasal hypoplasia (maxillonasal hypoplasia with flattening of the nasal bridge)."
+        },
+        {
+          "src": "S2",
+          "quote": "Additionally, patients present cone-shaped epiphyses, severe short stature, advanced bone age, hypoplasia of the skull and thickened calvaria, mental retardation, being born small for gestational age (SGA), and resistance to PTH (mainly in patients with PRKAR1A mutation) and/or to other hormones signaling through Gsα."
+        }
+      ],
+      "title": "Bones"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What causes the condition?",
+      "a": {
+        "text": "One view is that the condition is caused by an over-activation of PDE4D, which leads to a reduction in cAMP levels and consequently reduced PKA signalling.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "The first, which we refer to as the ‘over-activation’ hypothesis, is that mutations in PDE4D result in increased enzymatic activity, leading to a reduction in cAMP levels and consequently reduced PKA signalling."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another view is that the condition is caused by a reduction in PDE4D activity, which leads to an increase in cAMP levels. This triggers an over-compensation from other PDE isoforms, which then reduces cAMP levels and PKA signalling.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "The second, the ‘over-compensation’ hypothesis, is that mutations in PDE4D lead to reduced activity and therefore an increase in intracellular cAMP. This cAMP build-up is suggested to induce upregulation of other PDE isoforms to compensate for reduced PDE4D activity. In turn, that upregulation leads to an over reduction of cAMP, and the consequent pathological reduction in PKA signalling that would result in iPPSD5."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis?",
+        "What is the specific subtype of acrodysostosis?",
+        "What are the next steps after diagnosis?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What treatments are available for the hormone resistance?",
+        "How will the bone and dental problems be managed?",
+        "What are the goals of the treatment plan?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of passing the condition to future children?",
+        "What genetic counselling is available for our family?",
+        "Are there support groups for families affected by acrodysostosis?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact way PDE4D changes lower the cAMP/PKA signal is not fully known. Two possible explanations have been suggested. However, neither explains how the enzyme PDE is precisely controlled and placed in the body. This control likely matters for how iPPSD5 develops.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In contrast, despite investigations by several groups, the mechanism by which mutations in PDE4D leads to a reduction in cAMP/PKA signalling, and therefore iPPSD5, is not well understood."
+        },
+        {
+          "src": "S3",
+          "quote": "However, neither of these proposed mechanisms accounts for the fine control of PDE activation and localization, which are likely to play a role in the development of iPPSD5."
+        }
+      ]
+    },
+    {
+      "text": "The cause of intellectual disability in people with PDE4D changes is not well understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As well the questions around mechanisms of disease, there are also enduring questions about the differences in disease presentation between iPPSD4 and iPSSD5, and in particular, the origin of intellectual disability in iPSSD5, about which virtually nothing is known."
+        }
+      ]
+    },
+    {
+      "text": "The risk of developing medullary thyroid carcinoma in people with resistance to calcitonin is not known.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The presence of resistance towards calcitonin was confirmed both in case reports and in a small case series of patients, but nothing is known about the risk of developing medullary thyroid carcinoma."
+        }
+      ]
+    }
+  ]
+}

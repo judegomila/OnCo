@@ -1,0 +1,1323 @@
+{
+  "orpha": "728",
+  "slug": "relapsing-polychondritis",
+  "name": "Relapsing polychondritis",
+  "synonyms": [
+    "Polychondropathia"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:728",
+      "url": "https://www.orpha.net/en/disease/detail/728",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Sarodia 1999: Management of airway manifestations of relapsing polychondritis: case reports and review of literature",
+      "url": "https://doi.org/10.1378/chest.116.6.1669",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Rednic 2018: Relapsing polychondritis: state of the art on clinical practice guidelines",
+      "url": "https://doi.org/10.1136/rmdopen-2018-000788",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Arnaud 2023: French practical guidelines for the diagnosis and management of relapsing polychondritis",
+      "url": "https://doi.org/10.1016/j.revmed.2023.05.005",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Borgia 2018: Relapsing Polychondritis: An Updated Review",
+      "url": "https://doi.org/10.3390/biomedicines6030084",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Mathian 2016: Relapsing polychondritis: A 2016 update on clinical features, diagnostic tools, treatment and biological drug use",
+      "url": "https://doi.org/10.1016/j.berh.2016.08.001",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "de 2019: Tracheobronchial involvement of relapsing polychondritis",
+      "url": "https://doi.org/10.1016/j.autrev.2019.102353",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Petitdemange 2022: Treatment of relapsing polychondritis: a systematic review",
+      "url": "https://doi.org/10.55563/clinexprheumatol/h9gq1o",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Ferrada 2020: Defining Clinical Subgroups in Relapsing Polychondritis: A Prospective Observational Cohort Study",
+      "url": "https://doi.org/10.1002/art.41270",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Papo 1997: Pregnancy in relapsing polychondritis: twenty-five pregnancies in eleven patients",
+      "url": "https://doi.org/10.1002/1529-0131(199707)40:7<1245::aid-art8>3.0.co;2-#",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Zhang 2020: Diagnosing relapsing polychondritis remains a common challenge: experience from a Chinese retrospective cohort",
+      "url": "https://doi.org/10.1007/s10067-019-04852-3",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Jalaber 2022: Differentiating tracheobronchial involvement in granulomatosis with polyangiitis and relapsing polychondritis on chest CT: a cohort study",
+      "url": "https://doi.org/10.1186/s13075-022-02935-2",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Mertz 2026: Identifying quality of life domains and facets affected in relapsing polychondritis: a qualitative analysis for the development of a disease-specific health-related quality of life instrument",
+      "url": "https://doi.org/10.1186/s13023-026-04297-3",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Liao 2026: A single-center retrospective cohort study of depression in relapsing polychondritis with airway involvement: High prevalence, clinical correlates, and a call for holistic care",
+      "url": "https://doi.org/10.1177/20503121261512880",
+      "kind": "study"
+    },
+    "S31": {
+      "label": "NCT06941376: Pragmatic, Open-Label Study to Pilot Evaluation for Clinical Trials in Relapsing Polychondritis",
+      "url": "https://clinicaltrials.gov/study/NCT06941376",
+      "kind": "trial"
+    },
+    "S33": {
+      "label": "NCT06873100: Efficacy, Safety and Immunological Evaluation of Upadacitinib for Relapsing Polychondritis",
+      "url": "https://clinicaltrials.gov/study/NCT06873100",
+      "kind": "trial"
+    },
+    "S34": {
+      "label": "FDA label: Prednisone delayed release",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01bdc479-1f1f-af94-837c-12e7e861321a",
+      "kind": "label"
+    },
+    "S35": {
+      "label": "FDA label: Prednisolone",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06caccd6-07df-4ca5-a5ca-3564bde3192a",
+      "kind": "label"
+    },
+    "S36": {
+      "label": "FDA label: Orapred",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1af1b064-b9e0-4354-8e34-dca85b634bbc",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Relapsing polychondritis is a rare systemic inflammatory disease that causes repeated inflammation of cartilage in the ears, nose, airways and joints. It can also affect the eyes, heart and blood vessels, and the course is unpredictable, with flares and remissions.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Relapsing polychondritis (RP) is a systemic inflammatory disease primarily affecting the cartilaginous structures of the ears, nose and tracheobronchial tree, but also the joints, the inner ear, the eyes and the cardiovascular system."
+      },
+      {
+        "src": "S3",
+        "quote": "RP is a chronic disease with a flaring-remitting course."
+      },
+      {
+        "src": "S3",
+        "quote": "Since RP is a very rare disease, with a prevalence estimated to be as low as a few cases per million, it remains an under-researched area."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Relapsing polychondritis is a rare, immune-mediated systemic disease that causes recurrent inflammation of cartilage and proteoglycan-rich tissues, leading to progressive anatomical deformation and functional impairment. It primarily affects the cartilaginous structures of the ears, nose, and tracheobronchial tree, but can also involve the joints, inner ear, eyes, and cardiovascular system. It is often difficult to diagnose early, with a mean diagnostic delay of 2.9 years.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Relapsing polychondritis is an immune-mediated systemic disease characterized by recurrent episodes of inflammation of cartilaginous and proteoglycan-rich tissues, resulting in progressive anatomical deformation and functional impairment of the involved structures."
+        },
+        {
+          "src": "S3",
+          "quote": "Relapsing polychondritis (RP) is a systemic inflammatory disease primarily affecting the cartilaginous structures of the ears, nose and tracheobronchial tree, but also the joints, the inner ear, the eyes and the cardiovascular system."
+        },
+        {
+          "src": "S9",
+          "quote": "Quite simple when the typical involvement of ear and nose cartilage is present, diagnosis is often missed, especially at early stages, when nonspecific, sporadic, remittent inflammatory episodes happen with no apparent link, justifying the mean diagnostic delay of 2.9 years."
+        },
+        {
+          "src": "S3",
+          "quote": "Since RP is a very rare disease, with a prevalence estimated to be as low as a few cases per million, it remains an under-researched area."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause is unknown. The disease is thought to be immune-mediated. It overlaps with other rheumatic and autoimmune conditions. It is strongly linked to the HLA-DR4 gene marker. Immune responses against cartilage parts have been shown. Other autoimmune disorders are found in 30% of all adult patients. Rheumatoid arthritis is the most common. Malignancies are also linked, especially myelodysplastic syndrome. This has been reported in up to 27% of patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The exact cause of RP is still unknown, but the disease is mostly regarded as an immune-mediated disease, as there is a well-documented overlap of RP with other rheumatic and autoimmune diseases."
+        },
+        {
+          "src": "S3",
+          "quote": "Moreover, RP is strongly associated with the Human Leucocyte Antigen (HLA) allele DR4, and various immune responses directed against cartilage components have been demonstrated in patients with RP."
+        },
+        {
+          "src": "S9",
+          "quote": "Association with other autoimmune disorders is found in 30% of all adult RP patients, rheumatoid arthritis (RA) being the most common."
+        },
+        {
+          "src": "S9",
+          "quote": "The association of RP with MDS has been well reported in literature, with up to 27% of RP patients having concomitant MDS."
+        }
+      ]
+    },
+    {
+      "text": "Clinical manifestations are highly variable. Auricular chondritis is the most common feature, observed in up to 90% of patients, followed by arthropathy in 50-85% and ocular manifestations in 50-60%. Nasal chondritis is present at diagnosis in 24% and develops subsequently in 53%. Laryngotracheobronchial involvement is seen at presentation in only 10% but eventually develops in half of all patients. Cardiovascular complications are diagnosed in about 25% of patients.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Mono- or, more frequently, bilateral auricular chondritis is the most common feature of RP, which is observed in up to 90% of patients during the course of the disease, and is the inaugural symptom in 20% of cases."
+        },
+        {
+          "src": "S9",
+          "quote": "This is the second most frequent symptom in RP and appears in approximately 50–85% of patients during the disease, but in only 33% of these it is an initial feature."
+        },
+        {
+          "src": "S9",
+          "quote": "Ocular manifestations are present in 50–60% of cases of RP but are rarely inaugural."
+        },
+        {
+          "src": "S9",
+          "quote": "Nasal chondritis is present at the time of diagnosis in 24% of patients, and develops subsequently in 53% of cases."
+        },
+        {
+          "src": "S9",
+          "quote": "Laryngotracheobronchial involvement is seen at presentation in only 10% of cases, but it eventually develops in half of all patients, more commonly in females."
+        },
+        {
+          "src": "S9",
+          "quote": "Cardiovascular complications are diagnosed in about 25% of patients with RP, especially in males, and represent the second most frequent cause of mortality."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is mainly clinical. No specific lab tests, tissue patterns, or imaging findings exist. Michet et al criteria require proven inflammation in at least two of three cartilage areas: ear, nose, or laryngotracheal. Or proven inflammation in one cartilage plus two other signs. Diagnosis is often delayed. In a Chinese cohort, 72% of patients were misdiagnosed at first visit by non-rheumatologic specialists. Many patients do not fully meet current criteria.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The diagnosis of RP is still based on clinical grounds, because there are no specific laboratory tests, histological patterns, or imaging."
+        },
+        {
+          "src": "S3",
+          "quote": "The classification criteria for RP by Michet et al require the presence of proven inflammation in at least two of three of the auricular, nasal or laryngotracheal cartilages, or proven inflammation in one cartilage plus two other signs, including ocular inflammation, vestibular dysfunction, seronegative inflammatory arthritis or hearing loss."
+        },
+        {
+          "src": "S22",
+          "quote": "Twenty-eight percent were correctly diagnosed, while 72% were misdiagnosed at the first visits, all by non-rheumatologic specialists."
+        },
+        {
+          "src": "S22",
+          "quote": "Fifty-seven (65.5%) patients did not meet with Michet or Damiani criteria, with 16 (18.4%) patients diagnosed as partial RP and 41( 47.1%) patients diagnosed as limited RP."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is empirical, as no randomised clinical trials have been conducted. Minor forms may be treated with non-steroidal anti-inflammatory drugs (NSAIDs), colchicine, or dapsone. Systemic corticosteroids are the treatment of choice for severe forms. Conventional disease-modifying antirheumatic drugs (cDMARDs) such as methotrexate, azathioprine, and cyclophosphamide are used as steroid-sparing agents or for more severe disease. Biologics have been used in relapsing polychondritis, with a recent French series showing that only two-thirds of patients responded at 6 months. A systematic review found that abatacept, tocilizumab, and TNF inhibitors were associated with the best outcomes, though data are limited.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Due to the rarity of relapsing polychondritis (RP), no randomised clinical trial has been conducted to date and treatment remains empirical."
+        },
+        {
+          "src": "S9",
+          "quote": "Non-steroidal anti-inflammatory drugs (NSAIDs) may be used for pain control and inflammation in non-severe forms of RP, characterized by involvement of nose, external ear, or joints only."
+        },
+        {
+          "src": "S9",
+          "quote": "Mild manifestations can be also managed with dapsone (50–100 mg, once daily; maximum dose of 200 mg, once daily) or colchicine (0.6 mg 2–4 times daily)."
+        },
+        {
+          "src": "S9",
+          "quote": "In the case of NSAIDs resistance or in severe forms including ocular, laryngotracheal, or cardiac involvement, systemic vasculitis and severe polychondritis, systemic corticosteroids are considered the treatment of choice."
+        },
+        {
+          "src": "S3",
+          "quote": "Conventional disease-modifying antirheumatic drugs (cDMARDs) are employed as glucorticoid-sparing agents or in cases of more severe disease: methotrexate, azathioprine, ciclosporin, leflunomide, mycophenolate mofetil, cyclophosphamide and so on, sometimes in a ladder-step increment."
+        },
+        {
+          "src": "S3",
+          "quote": "In a recent French series, the biologic agents used to treat RP included tumour necrosis factor inhibitors (among which adalimumab was shown to have the best remanence), tocilizumab, anakinra, rituximab and abatacept."
+        },
+        {
+          "src": "S3",
+          "quote": "Strikingly, only 2/3 of patients responded to treatment at 6 months, with a complete response observed in 19% of cases."
+        },
+        {
+          "src": "S17",
+          "quote": "In this systematic review of available evidence regarding the treatment of relapsing polychondritis, ABT, TCZ and TNFi were the drugs associated with the best outcomes."
+        }
+      ]
+    },
+    {
+      "text": "There are currently no clinical practice guidelines for relapsing polychondritis. A systematic review identified 11 main areas with unmet needs, including diagnosis strategy, therapeutic management, management of pregnancy, follow-up, and tools for assessing disease activity. A disease activity score, the Relapsing Polychondritis Disease Activity Index (RPDAI), has been developed to standardize evaluation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The systematic literature review identified 20 citations, among which no CPGs could be identified."
+        },
+        {
+          "src": "S3",
+          "quote": "We identified 11 main areas with unmet needs in the field of RP: the diagnosis strategy for RP; the therapeutic management of RP; the management of pregnancy in RP; the management of the disease in specific age groups (for instance in paediatric-onset RP); the evaluation of adherence to treatment; the follow-up of patients with RP, including the frequency of screening for the potential complications and the optimal imaging tools for each involved region; perioperative and anaesthetic management (due to tracheal involvement); risk of neoplasms in RP, including haematological malignancies; the prevention and management of infections; tools for assessment of disease activity and damage; and patient-reported outcomes and quality of life indicators."
+        },
+        {
+          "src": "S3",
+          "quote": "The Relapsing Polychondritis Disease Activity Index (RPDAI) has been designed to assess RP in a standardised manner, taking into account the disease manifestations over a 28-day period."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, United States: 1-9 / 1 000 000. Annual incidence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per million per year"
+    },
+    {
+      "text": "Most common feature",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Mono- or, more frequently, bilateral auricular chondritis is the most common feature of RP, which is observed in up to 90% of patients during the course of the disease, and is the inaugural symptom in 20% of cases."
+        }
+      ],
+      "value": "Auricular chondritis in up to 90%"
+    },
+    {
+      "text": "Typical age at onset",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The median age of onset is between the fourth and the fifth decade of life, with most of the patients aged between 44 and 51 years at the time of diagnosis; however, RP can occur at any age."
+        }
+      ],
+      "value": "44-51 years"
+    },
+    {
+      "text": "Diagnostic delay",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Quite simple when the typical involvement of ear and nose cartilage is present, diagnosis is often missed, especially at early stages, when nonspecific, sporadic, remittent inflammatory episodes happen with no apparent link, justifying the mean diagnostic delay of 2.9 years."
+        }
+      ],
+      "value": "Mean 2.9 years"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Airway involvement can cause collapse. This may need emergency tracheotomy, as a temporary or permanent fix. Tracheobronchial involvement has a poor prognosis. It is the major cause of illness and death.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "When inflammation is limited to the larynx, initial symptoms include pain and tenderness over the thyroid cartilage and trachea, leading to laryngomalacia or permanent stenosis with hoarseness of voice, non-productive cough, dyspnea, stridor, and wheezing, that may require emergency tracheotomy as a temporary or permanent measure."
+        },
+        {
+          "src": "S9",
+          "quote": "Tracheobronchial involvement has a poor prognosis, being the major cause of morbidity and mortality."
+        }
+      ],
+      "sign": "Difficulty breathing, stridor, or wheezing"
+    }
+  ],
+  "how": [
+    {
+      "text": "The exact cause is unknown, but the disease is regarded as immune-mediated. In genetically predisposed subjects, immunization may occur against cartilage autoantigens, perpetuating inflammation via release of pro-inflammatory cytokines and recruitment of infiltrating cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The exact cause of RP is still unknown, but the disease is mostly regarded as an immune-mediated disease, as there is a well-documented overlap of RP with other rheumatic and autoimmune diseases."
+        },
+        {
+          "src": "S9",
+          "quote": "In genetically predisposed subjects, immunization can occur against these autoantigens, in part recognizable in CII, matrilin-1, and COMP. This may perpetuate, via release of pro-inflammatory cytokines and recruitment of infiltrating cells in RP lesions, finally resulting in cartilage destruction mediated by MMP released by chondrocytes undergoing apoptosis."
+        }
+      ]
+    },
+    {
+      "text": "Recurrent inflammatory episodes cause damage to the cartilage matrix, which is replaced by fibrous connective tissue. This leads to progressive anatomical deformation and functional impairment of the involved structures.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "As a long-term consequence of repeated flares, the cartilage matrix is severely damaged and replaced by fibrous connective tissue."
+        },
+        {
+          "src": "S9",
+          "quote": "Relapsing polychondritis is an immune-mediated systemic disease characterized by recurrent episodes of inflammation of cartilaginous and proteoglycan-rich tissues, resulting in progressive anatomical deformation and functional impairment of the involved structures."
+        }
+      ]
+    },
+    {
+      "text": "Inflammation of the ear cartilage causes painful redness and swelling, typically sparing the lobe. Repeated flares can lead to the ear losing its normal morphology, appearing floppy or hardened.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The onset is abrupt, with painful red to violaceous erythema and edema confined to the cartilaginous part of the ear, typically sparing the lobe, which lacks cartilage."
+        },
+        {
+          "src": "S9",
+          "quote": "The ear progressively loses its normal morphology, appearing nodular or verrucous, floppy or hardened for calcification."
+        }
+      ]
+    },
+    {
+      "text": "Inflammation of the nasal cartilage leads to progressive destruction and flattening of the nasal bridge, resulting in the characteristic painless, irreversible 'saddle nose' deformity.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Progressive destruction of nasal cartilage leads to the characteristic flattening of the nasal bridge, finally resulting in the painless, irreversible “saddle nose” deformity, more frequently observed in female patients and those under 50 years."
+        }
+      ]
+    },
+    {
+      "text": "Inflammation of the tracheobronchial cartilage can cause thickening of the tracheal wall, destruction of cartilaginous rings, and airway collapse. This can lead to hoarseness, cough, dyspnea, stridor, and wheezing, and may require airway intervention.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The thickening of the tracheal wall with destruction of the cartilaginous rings is characteristic. Tracheomalacia may be observed, with resultant airway collapse."
+        },
+        {
+          "src": "S9",
+          "quote": "When inflammation is limited to the larynx, initial symptoms include pain and tenderness over the thyroid cartilage and trachea, leading to laryngomalacia or permanent stenosis with hoarseness of voice, non-productive cough, dyspnea, stridor, and wheezing, that may require emergency tracheotomy as a temporary or permanent measure."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Relapsing polychondritis can start at any age. The median age of onset is between the fourth and fifth decade of life. Most patients are aged 44 to 51 at diagnosis. Pediatric cases are under 5% of reported cases. Age at onset ranges from 1.7 months to 17 years.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The median age of onset is between the fourth and the fifth decade of life, with most of the patients aged between 44 and 51 years at the time of diagnosis; however, RP can occur at any age."
+        },
+        {
+          "src": "S9",
+          "quote": "Pediatric RP represents <5% of the reported cases, with age at onset varying from 1.7 months to 17 years; clinical presentation is similar to adult RP."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    },
+    {
+      "text": "In children, the most common first signs are joint pain, eye inflammation, and cartilage inflammation. Children often have a family history of autoimmunity. They usually do not have other autoimmune diseases. The outcome may be fatal, mostly from heart problems. Screening for complications is mandatory. Growth does not seem to be harmed by cartilage involvement. Exceptions exist for growth plate involvement and destructive arthritis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A systematic review of paediatric-onset RP identified the most common presenting features to be joint pain, ocular inflammation and chondritis."
+        },
+        {
+          "src": "S3",
+          "quote": "Paediatric RP shares many features with adult RP; however, children frequently have a familial history of autoimmunity and usually do not have associated autoimmune diseases."
+        },
+        {
+          "src": "S3",
+          "quote": "The outcome may be fatal, mostly due to cardiac complications; hence, the screening for complications is mandatory."
+        },
+        {
+          "src": "S3",
+          "quote": "Growth does not seem to be impaired by cartilage involvement, although there are exceptions with regard to the epiphysia plate involvement and destructive arthritis."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Paediatric onset"
+    },
+    {
+      "text": "In older people, cartilage inflammation may point to vasculitis or myelodysplastic syndrome. These are more common in this age group. Past age-related heart and lung problems may affect the outlook. This is true if silent valve or lung disease from the condition is present.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In the elderly, the presence of chondritis may point to an associated vasculitis or to an MDS, more frequent in this age group."
+        },
+        {
+          "src": "S3",
+          "quote": "Previous age-related cardiac and respiratory involvement may affect the prognosis in the presence of silent valvular or respiratory disease due to RP."
+        }
+      ],
+      "age": "Older age",
+      "title": "Elderly"
+    }
+  ],
+  "body": [
+    {
+      "text": "Ear cartilage inflammation is the most common feature. It is seen in up to 90% of patients. It brings painful redness and swelling of the cartilage part of the ear. The lobe is usually spared. Repeated flares can cause deformity. The ear may look floppy or hardened. Hearing loss, which can be conductive or sensorineural, was shown in as many as 46% of patients.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Mono- or, more frequently, bilateral auricular chondritis is the most common feature of RP, which is observed in up to 90% of patients during the course of the disease, and is the inaugural symptom in 20% of cases."
+        },
+        {
+          "src": "S9",
+          "quote": "The onset is abrupt, with painful red to violaceous erythema and edema confined to the cartilaginous part of the ear, typically sparing the lobe, which lacks cartilage."
+        },
+        {
+          "src": "S9",
+          "quote": "The ear progressively loses its normal morphology, appearing nodular or verrucous, floppy or hardened for calcification."
+        },
+        {
+          "src": "S9",
+          "quote": "Hearing loss, which can be conductive or sensorineural, was demonstrated in as many as 46% of patients with RP, and vestibular dysfunction was documented in 6%."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "Nasal chondritis is present at diagnosis in 24% of patients and develops subsequently in 53%. It involves the nasal bridge with acute redness, tenderness, and pain. Progressive destruction leads to the characteristic 'saddle nose' deformity.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Nasal chondritis is present at the time of diagnosis in 24% of patients, and develops subsequently in 53% of cases."
+        },
+        {
+          "src": "S9",
+          "quote": "The inflammatory process involves the nasal bridge, with acute redness, tenderness, and pain, usually less marked than in the ears."
+        },
+        {
+          "src": "S9",
+          "quote": "Progressive destruction of nasal cartilage leads to the characteristic flattening of the nasal bridge, finally resulting in the painless, irreversible “saddle nose” deformity, more frequently observed in female patients and those under 50 years."
+        }
+      ],
+      "part": "Nose",
+      "name": "Nose"
+    },
+    {
+      "text": "Laryngotracheobronchial involvement is seen at presentation in only 10% of cases. It eventually develops in half of all patients. It can cause hoarseness, cough, breathlessness, stridor, and wheezing. Tracheomalacia and airway collapse may occur. Airway intervention is frequently required. This is the major cause of illness and death.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Laryngotracheobronchial involvement is seen at presentation in only 10% of cases, but it eventually develops in half of all patients, more commonly in females."
+        },
+        {
+          "src": "S9",
+          "quote": "When inflammation is limited to the larynx, initial symptoms include pain and tenderness over the thyroid cartilage and trachea, leading to laryngomalacia or permanent stenosis with hoarseness of voice, non-productive cough, dyspnea, stridor, and wheezing, that may require emergency tracheotomy as a temporary or permanent measure."
+        },
+        {
+          "src": "S9",
+          "quote": "The thickening of the tracheal wall with destruction of the cartilaginous rings is characteristic. Tracheomalacia may be observed, with resultant airway collapse."
+        },
+        {
+          "src": "S9",
+          "quote": "Airway intervention is frequently required, by means of balloon dilatation, stent placement, tracheotomy, or a combination of the above mentioned techniques."
+        },
+        {
+          "src": "S9",
+          "quote": "Tracheobronchial involvement has a poor prognosis, being the major cause of morbidity and mortality."
+        }
+      ],
+      "part": "Airways",
+      "name": "Airways"
+    },
+    {
+      "text": "Joint problems are the second most common symptom. They affect roughly 50 to 85 percent of patients. However, they are the first sign in only 33 percent of those people. The main pattern is sudden, uneven, and coming-and-going inflammation in several or a few joints. This often affects the knuckles, the middle finger joints, and the knees. It less often affects the ankles, wrists, the big toe joints, and the elbows. Usually, the joints do not get damaged or deformed. However, a few cases of joint destruction have been reported.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "This is the second most frequent symptom in RP and appears in approximately 50–85% of patients during the disease, but in only 33% of these it is an initial feature."
+        },
+        {
+          "src": "S9",
+          "quote": "The main pattern of joint involvement is acute asymmetric intermittent polyarthritis or oligoarthritis affecting metacarpophalangeal joints, proximal interphalangeal joints, knees, and, less commonly, ankle, wrists, metatarsophalangeal joints, and elbows."
+        },
+        {
+          "src": "S9",
+          "quote": "Usually, no erosions or deformities are observed, although a few cases with joint destruction have been reported."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "Eye problems are present in 50-60% of cases. They are usually mild. They consist of episcleritis, scleritis, and conjunctivitis. Less often, the condition can cause iritis, retinopathy, optic neuritis, and cataract. Necrotising scleritis is the most feared complication. It may rapidly lead to eye loss.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Ocular manifestations are present in 50–60% of cases of RP but are rarely inaugural."
+        },
+        {
+          "src": "S9",
+          "quote": "They are usually mild and consist, in order of frequency, of episcleritis (unilateral or bilateral), scleritis (often anterior, lingering or relapsing, exceptionally necrotizing), and conjunctivitis."
+        },
+        {
+          "src": "S9",
+          "quote": "Less frequently, RP can cause iritis, retinopathy, muscle paresis, anterior uveitis, optic neuritis, orbital inflammation, keratoconjunctivitis sicca, peripheral keratitis, retinal vasculitis, occlusion of the retinal arteries or veins, ischemic optic neuritis, and cataract related to the disease or steroid-induced."
+        },
+        {
+          "src": "S3",
+          "quote": "Ophthalmoscopic examination may reveal any type of structure involvement (conjunctivitis, episcleritis, keratitis, uveitis, retinopathy, glaucoma, dacryocystitis and so on), the most dreaded being necrotising scleritis or peripheral ulcerative keratitis, which may rapidly lead to eye loss."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Heart and blood vessel problems are found in about 25 percent of patients, especially men. These issues are the second most common cause of death. The range of problems includes heart valve disease, a bulge in the main artery (aortic aneurysm), a tear in the main artery (aortic dissection), inflammation of the heart muscle (myocarditis), inflammation of the heart lining (pericarditis), a heart rhythm problem (atrioventricular block), and inflammation of blood vessels throughout the body (systemic vasculitis). Leaky heart valves occur in about 10 percent of patients. Aortic aneurysms are not rare. They can be multiple and found in any part of the main artery. They can even burst and cause death in patients who have no symptoms.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Cardiovascular complications are diagnosed in about 25% of patients with RP, especially in males, and represent the second most frequent cause of mortality."
+        },
+        {
+          "src": "S9",
+          "quote": "The clinical spectrum includes valvular heart disease, aortic aneurysm, aortic dissection, myocarditis, pericarditis, atrioventricular block, and systemic vasculitis."
+        },
+        {
+          "src": "S9",
+          "quote": "Heart valve incompetence occurs in about 10% of patients."
+        },
+        {
+          "src": "S9",
+          "quote": "Aortic aneurysms are not rare; they may be multiple and located in all parts of the aorta, even resulting in fatal rupture in asymptomatic patients."
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Heart and blood vessels"
+    },
+    {
+      "text": "Skin features have been reported in 17% to 37% of patients. The most frequent skin signs are aphthosis, nodules on limbs, raised purpura and papules, livedo, and distal ulcerations and necrosis linked to vasculitis. Chronic skin lesions are more frequent in late-onset disease. They are associated with myelodysplastic syndrome.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Cutaneous features have been reported in 17% to 37% of patients with RP, usually occurring simultaneously with or after chondritis."
+        },
+        {
+          "src": "S9",
+          "quote": "The most frequent skin manifestations are aphthosis, nodules localized to limbs, raised purpura and papules, livedo, and distal ulcerations and necrosis related to concomitant vasculitis, usually considered as poorly specific."
+        },
+        {
+          "src": "S3",
+          "quote": "Chronic skin lesions are more frequent in patients with late-onset RP and are associated with MDS."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Kidney problems are rare in relapsing polychondritis. About 22% of people with the condition develop some kidney change, such as tiny amounts of blood in the urine or protein in the urine. But a kidney biopsy showing true kidney disease has been reported in fewer than 10% of people. In most cases, the real diagnosis is not relapsing polychondritis but granulomatosis with polyangiitis or microscopic polyangiitis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Renal complications of RP are rare. About 22% of patients with RP develop some type of renal lesion, with microhematuria and/or proteinuria, but biopsy-proven nephropathy has been reported in less than 10% of patients."
+        },
+        {
+          "src": "S3",
+          "quote": "The existence of a renal involvement is a controversial issue in RP, because in most cases the correct diagnosis is not RP but GPA or microscopic polyangiitis."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Nervous system problems affect 3% of people with relapsing polychondritis. The fifth and seventh cranial nerves are most often involved. Symptoms are often linked to inflammation of blood vessels in the central or peripheral nervous system. Signs can include headache, meningitis, limbic encephalitis, stroke, weakness on one side of the body, unsteady movement, seizures, confusion, psychosis, and dementia.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "These affect 3% of patients with RP, most commonly with involvement of the V and VII cranial nerves."
+        },
+        {
+          "src": "S9",
+          "quote": "Symptoms are often related to a concomitant vasculitis of the central or peripheral nervous system."
+        },
+        {
+          "src": "S9",
+          "quote": "Clinical manifestations include headache, meningitis, limbic encephalitis, cerebral infarction, hemiplegia, ataxia, seizures, confusion, psychosis, and dementia."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nervous system"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Follow-up includes checking for possible complications, mainly in the lungs, heart, aorta, eyes, and joints, as well as a proactive assessment of complications. The best frequency for these checks is not known. However, in a recent study, aortic complications were found at about 2 years from diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Follow-up of patients with RP includes screening for potential complications, mainly of respiratory, cardiac, aortic, ocular and joint involvement, as well as a proactive assessment of complications (at least respiratory, cardiac, ocular and otorhinolaryngological)."
+        },
+        {
+          "src": "S3",
+          "quote": "The optimal frequency of the assessment is not known."
+        },
+        {
+          "src": "S3",
+          "quote": "However, in a recent study, aortic complications were detected at ≈2 years from diagnosis."
+        }
+      ],
+      "organ": "General follow-up",
+      "test": "Screening for respiratory, cardiac, aortic, ocular and joint involvement",
+      "who": "Patients with RP",
+      "start": "",
+      "repeat": "Frequency not standardised"
+    },
+    {
+      "text": "For lung involvement, a chest CT scan may show swelling and thickening of the airway wall, changes in the cartilage, and narrowing of the trachea and bronchi. Dynamic scans may show the airways collapsing. These tests should be done, even in people with no symptoms, at the time of diagnosis, and repeated as needed during follow-up.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For respiratory involvement, a thorax CT scan may reveal oedematous tracheobronchial wall thickening with or without mural calcifications, deformity of cartilaginous structures, and narrowing of the trachea and bronchi."
+        },
+        {
+          "src": "S3",
+          "quote": "Dynamic examinations may reveal air structures collapse."
+        },
+        {
+          "src": "S15",
+          "quote": "Respiratory impairment is confirmed by computed tomography (CT) of the chest, including the cervical portion of the trachea, with end-inspiratory and dynamic expiratory scans, and pulmonary function tests."
+        },
+        {
+          "src": "S15",
+          "quote": "These investigations should be performed, even in asymptomatic patients, at the time of diagnosis, and repeated as necessary during follow-up."
+        }
+      ],
+      "organ": "Lungs and airways",
+      "test": "Chest CT with dynamic expiratory scans and pulmonary function tests",
+      "who": "All patients, even asymptomatic",
+      "start": "At diagnosis",
+      "repeat": "As necessary during follow-up"
+    },
+    {
+      "text": "Because valve damage can develop slowly and without symptoms, people with relapsing polychondritis need careful monitoring with regular echocardiograms. Regular echocardiography may show that a valve problem is getting worse even when the condition appears quiet.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Due to the silent, slow development of valvular damage, RP patients need to be strictly monitored with periodic echocardiographic evaluation."
+        },
+        {
+          "src": "S3",
+          "quote": "Periodic echocardiography may detect the progression of a valvulopathy despite the apparent quiescence of RP."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Echocardiography",
+      "who": "RP patients",
+      "start": "",
+      "repeat": "Periodic"
+    },
+    {
+      "text": "An eye examination may show involvement of any part of the eye. The most feared problems are necrotising scleritis or peripheral ulcerative keratitis, which can quickly lead to loss of the eye. All people with eye involvement should be referred to an eye specialist.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ophthalmoscopic examination may reveal any type of structure involvement (conjunctivitis, episcleritis, keratitis, uveitis, retinopathy, glaucoma, dacryocystitis and so on), the most dreaded being necrotising scleritis or peripheral ulcerative keratitis, which may rapidly lead to eye loss."
+        },
+        {
+          "src": "S3",
+          "quote": "All patients with ocular involvement should be referred to an ophthalmologist."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmologic examination",
+      "who": "All patients with ocular involvement",
+      "start": "",
+      "repeat": ""
+    },
+    {
+      "text": "An ear, nose, and throat examination can show conductive and sensorineural hearing loss in about 40% of cases. This can sometimes happen along with nasal ulcers, holes in the nasal septum, saddle nose deformity, swelling of the arytenoid cartilage, and changes in the vocal cords.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Otorhinolaryngoscopic examination reveals conductive and sensorineural hearing loss in about 40% of cases, sometimes along with nasal ulcerations, septal perforations, saddle nose deformity, arytenoid swelling and vocal cords deformities."
+        }
+      ],
+      "organ": "Ears, nose and throat",
+      "test": "Otorhinolaryngologic examination",
+      "who": "",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis of relapsing polychondritis is mainly clinical, based on typical signs and ruling out other conditions. There are no specific blood tests, tissue patterns, or imaging findings. A firm diagnosis cannot be made with certainty before cartilage inflammation starts, which can sometimes happen several years after the first signs.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The diagnosis of RP is still based on clinical grounds, because there are no specific laboratory tests, histological patterns, or imaging."
+        },
+        {
+          "src": "S5",
+          "quote": "The formal diagnosis of relapsing polychondritis cannot be established with certainty before the onset of chondritis, which can sometimes occur several years after the first signs."
+        }
+      ]
+    },
+    {
+      "text": "The classification criteria by Michet and colleagues require proven inflammation in at least two of the ear, nose, or windpipe cartilages. Alternatively, it requires proven inflammation in one cartilage plus two other signs. These other signs include eye inflammation, balance problems, a type of arthritis not linked to specific antibodies (seronegative inflammatory arthritis), or hearing loss. According to McAdam and colleagues, a diagnosis can be made if three or more of six clinical features are present. These features are ear cartilage inflammation, non-erosive inflammatory arthritis, nose cartilage inflammation, eye inflammation, respiratory tract cartilage inflammation, and damage to hearing or balance. No tissue test (histologic confirmation) is needed. These criteria were later changed by Damiani and Levine, and by Michet and colleagues.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The classification criteria for RP by Michet et al require the presence of proven inflammation in at least two of three of the auricular, nasal or laryngotracheal cartilages, or proven inflammation in one cartilage plus two other signs, including ocular inflammation, vestibular dysfunction, seronegative inflammatory arthritis or hearing loss."
+        },
+        {
+          "src": "S9",
+          "quote": "According to McAdam et al., the diagnosis of RP can be made if three or more of the six clinical features (auricular chondritis, nonerosive inflammatory polyarthritis, nasal chondritis, ocular inflammation, respiratory tract chondritis, audiovestibular damage) are present, requiring no histologic confirmation."
+        },
+        {
+          "src": "S9",
+          "quote": "These criteria were later modified by Damiani and Levine and Michet et al.."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis is often delayed, with an average delay of 2.9 years. In children, the average delay is five years. In a Chinese group, 72% of people were misdiagnosed at their first visit by specialists who were not rheumatologists. Many people do not fully meet current criteria. Early signs may be intermittent joint pain or eye involvement, which may point to a search for relapsing polychondritis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Quite simple when the typical involvement of ear and nose cartilage is present, diagnosis is often missed, especially at early stages, when nonspecific, sporadic, remittent inflammatory episodes happen with no apparent link, justifying the mean diagnostic delay of 2.9 years."
+        },
+        {
+          "src": "S9",
+          "quote": "In children, the remitting-relapsing natural history of RP and the poor knowledge of this condition by pediatricians may account for the mean five-year delay."
+        },
+        {
+          "src": "S22",
+          "quote": "Twenty-eight percent were correctly diagnosed, while 72% were misdiagnosed at the first visits, all by non-rheumatologic specialists."
+        },
+        {
+          "src": "S22",
+          "quote": "Fifty-seven (65.5%) patients did not meet with Michet or Damiani criteria, with 16 (18.4%) patients diagnosed as partial RP and 41( 47.1%) patients diagnosed as limited RP."
+        },
+        {
+          "src": "S3",
+          "quote": "Early signs of RP in such cases may be intermittent arthritis or eye involvement such as episcleritis and scleritis, which may point a search for RP."
+        }
+      ]
+    },
+    {
+      "text": "At diagnosis, a baseline assessment is needed to check disease activity, organ involvement, and disease damage, and to identify any related conditions. A typical baseline assessment may include ear, nose, and throat and eye examinations, heart screening for valve problems and aortic involvement, lung assessment, kidney function tests, tests for antineutrophil cytoplasmic autoantibodies, and possibly blood tests to rule out myelodysplastic syndrome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "On diagnosis, a baseline assessment is necessary in order to evaluate disease activity, organ involvement and disease damage, and to identify potentially associated diseases."
+        },
+        {
+          "src": "S3",
+          "quote": "A typical baseline assessment may include otorhinolaryngology and ophthalmology examinations, cardiovascular screening for valvulopathies and aortic involvement, pulmonary assessment, renal function testing, testing for antineutrophil cytoplasmic autoantibodies (ANCAs) and possibly haematological assessment to rule out myelodysplastic syndrome (MDS)."
+        }
+      ]
+    },
+    {
+      "text": "There is no specific blood test for relapsing polychondritis. An inflammatory syndrome is present in more than 60 percent of people, but it is not constant during flares. Antinuclear antibodies and antineutrophil cytoplasmic autoantibodies (ANCA) have been reported. However, they are not specific to this disease. The ANCA is mostly atypical in immunofluorescence tests and does not show specificity for proteinase 3 (PR3) or myeloperoxidase (MPO). A cartilage biopsy is positive in only two-thirds of cases. It does not show any specific change. Therefore, its added value is limited. To date, there is a real need for validated diagnostic biomarkers. There is also a need for markers that predict disease activity, specific organ involvement, or prognosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There is no characteristic laboratory analysis in RP."
+        },
+        {
+          "src": "S3",
+          "quote": "An inflammatory syndrome is present in more than 60% of patients, but is not constant during flares."
+        },
+        {
+          "src": "S3",
+          "quote": "Antinuclear antibodies with no particular specificity and ANCA, mostly atypical in immunofluorescence, with no proteinase 3 (PR3) or myeloperoxidase (MPO) specificity, have been reported in several series."
+        },
+        {
+          "src": "S3",
+          "quote": "Moreover, cartilage biopsy is positive only in two-thirds of cases and does not show any specific change; its added value is therefore limited."
+        },
+        {
+          "src": "S3",
+          "quote": "To date, there is a real need for validated diagnostic biomarkers in RP, as well as markers predictive of disease activity, specific organ involvement or prognosis."
+        }
+      ]
+    },
+    {
+      "text": "Imaging plays a role in diagnosis. CT findings include airway wall thickening, airway narrowing, airway malacia, airway wall calcification, and air trapping. A typical feature is that the back part of the trachea is usually spared in early tracheal involvement, which suggests relapsing polychondritis. MRI plays a major role by showing a unique pattern of inflammation and enhancement. FDG-PET/CT has shown encouraging results for both diagnosis and evaluation of disease activity.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The CT findings in patients with RP consisted mainly of airway wall thickening, airway stenosis, airway malacia, airway wall calcification, and air trapping."
+        },
+        {
+          "src": "S3",
+          "quote": "A typical feature is that the posterior part of the trachea (membranous trachea) is usually spared in case of early tracheal involvement, which is suggestive of RP."
+        },
+        {
+          "src": "S9",
+          "quote": "MRI plays a major role in the diagnosis of RP by demonstrating a unique pattern of inflammation and enhancement, that preferentially involves the perichondrium and chondroepiphysis, even in the early phases of the disease."
+        },
+        {
+          "src": "S9",
+          "quote": "Recently, encouraging results have been reported with fluorodeoxyglucose (FDG)-PET/CT, that promises to be a useful tool for both diagnosis and evaluation of disease activity."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "In people with tracheobronchial involvement, the differential diagnosis between granulomatosis with polyangiitis and relapsing polychondritis can be challenging. On chest CT, involvement of the subglottic trachea and extensive airway involvement are the two independent features that differentiate granulomatosis with polyangiitis from relapsing polychondritis. Tracheal thickening sparing the posterior membrane was significantly associated with relapsing polychondritis, but only in univariate analysis and suffered from only moderate interobserver agreement.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "In patients with tracheobronchial involvement, the differential diagnosis between granulomatosis with polyangiitis (GPA) and relapsing polychondritis (RP) can be challenging."
+        },
+        {
+          "src": "S23",
+          "quote": "Involvement of the subglottic trachea (odds ratio for GPA=28.56 [95% CI: 3.17; 847.63]; P=0.001) and extensive airway involvement (odds ratio for GPA=0.02 [95% CI: 0.00; 0.43]; P=0.008) were the two independent CT features that differentiated GPA from RP in multivariate analysis."
+        },
+        {
+          "src": "S23",
+          "quote": "Tracheal thickening sparing the posterior membrane was significantly associated to RP (odds ratio for GPA=0.09 [95% CI: 0.02; 0.39]; P=0.003) but only in the univariate analysis and suffered from only moderate interobserver agreement (kappa=0.55)."
+        }
+      ],
+      "name": "Granulomatosis with polyangiitis"
+    },
+    {
+      "text": "Doctors must rule out conditions that look like relapsing polychondritis, such as granulomatosis with polyangiitis, T-cell lymphoma, and sarcoidosis. Up to 30 percent of people with the condition also have another immune-mediated disease, such as systemic lupus erythematosus, Sjogren's syndrome, rheumatoid arthritis, or inflammatory bowel disease, so these should be looked for systematically. Even when the ear is inflamed, an infection, local trauma, insect bite, or chondrodermatitis nodularis helicis (Winkler's disease) are often suspected first.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "RP mimickers such as granulomatosis with polyangiitis (GPA), T-cell lymphoma, sarcoidosis and so on have to be differentiated from RP."
+        },
+        {
+          "src": "S3",
+          "quote": "Moreover, another immune-mediated disease, such as systemic lupus erythematosus, Sjogren’s syndrome, vasculitis, antiphospholipid syndrome, rheumatoid arthritis, spondyloarthritis, inflammatory bowel disease, thyroiditis and others, is associated with RP in up to 30% of cases and should be searched for systematically."
+        },
+        {
+          "src": "S3",
+          "quote": "However, even in the presence of external ear inflammation, an infection, local trauma, insect bite and chondrodermatitis nodularis helicis (Winkler’s disease) are often suspected first."
+        }
+      ],
+      "name": "Other immune-mediated diseases and ear conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Prednisone is a steroid medicine. It calms inflammation and lowers the immune system. Doctors may use it for rheumatologic conditions, including relapsing polychondritis. It can be added to other treatment for a short time to get through a sudden flare-up. In some cases, it is used as ongoing treatment. Common side effects include fluid retention, changes in blood sugar, higher blood pressure, mood or behaviour changes, more hunger, and weight gain. Warnings include suppression of the body's natural steroid system, a higher risk of infection, high blood pressure, a hole in the gut, mood or behaviour problems, thinner bones, and eye problems.",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "1.12 Rheumatologic Conditions As adjunctive therapy for short-term administration (to tide the patient over an acute episode or exacerbation) in: Acute gouty arthritis During an exacerbation or as maintenance therapy in selected cases of: Ankylosing spondylitis Dermatomyositis/polymyositis Polymyalgia rheumatica Psoriatic arthritis Relapsing polychondritis Rheumatoid arthritis, including juvenile rheumatoid arthritis (selected cases may require low dose maintenance therapy) Sjogren's syndrome Systemic lupus erythematosus Vasculitis"
+        },
+        {
+          "src": "S34",
+          "quote": "Common adverse reactions for corticosteroids include fluid retention, alteration in glucose tolerance, elevation in blood pressure, behavioral and mood changes, increased appetite and weight gain."
+        },
+        {
+          "src": "S34",
+          "quote": "Hypothalamic-pituitary-adrenal (HPA) axis suppression, Cushing's syndrome, and hyperglycemia: Monitor patients for these conditions with chronic use. Taper doses gradually for withdrawal after chronic use. ( 5.1 ) Immunosuppression and Increased Risk of Infection: Increased susceptibility to new infection and increased risk of exacerbation, dissemination, or reactivation of latent infection. Signs and symptoms of infection may be masked. ( 5.2 ) Elevated blood pressure, salt and water retention, and hypokalemia: Monitor blood pressure and sodium, potassium serum levels ( 5.3 ) GI perforation: increased risk in patients with certain GI disorders. Signs and symptoms may be masked. ( 5.4 ) Behavioral and mood disturbances: May include euphoria, insomnia, mood swings, personality changes, severe depression, and psychosis. Existing conditions may be aggravated. ( 5.5 ) Decreases in bone density: Monitor bone density in patients receiving long term corticosteroid therapy. ( 5.6 ) Ophthalmic effects: May include cataracts, infections, and glaucoma. Monitor intraocular pressure if corticosteroid therapy is continued for more than 6 weeks ( 5.7 )"
+        }
+      ],
+      "name": "Prednisone",
+      "use": "Acute flares and maintenance in selected cases",
+      "watch": "Infection, high blood pressure, mood changes, bone loss, eye problems",
+      "standing": "Approved"
+    },
+    {
+      "text": "Prednisolone is a corticosteroid indicated for the treatment of relapsing polychondritis, among other rheumatic disorders. It is used for the treatment of systemic lupus erythematosus, dermatomyositis, polymyalgia rheumatica, Sjogren's syndrome, relapsing polychondritis, and certain cases of vasculitis. Adverse reactions include fluid retention, hypertension, osteoporosis, muscle weakness, and ophthalmic effects such as glaucoma and cataracts.",
+      "evidence": [
+        {
+          "src": "S35",
+          "quote": "For the treatment of systemic lupus erythematosus, dermatomyositis (polymyositis), polymyalgia rheumatica, Sjogren's syndrome, relapsing polychondritis, and certain cases of vasculitis."
+        },
+        {
+          "src": "S35",
+          "quote": "Fluid and Electrolyte Disturbances: Congestive heart failure in susceptible patients; fluid retention; hypertension; hypokalemic alkalosis; potassium loss; sodium retention."
+        },
+        {
+          "src": "S35",
+          "quote": "Musculoskeletal: Aseptic necrosis of femoral and humeral heads; loss of muscle mass; muscle weakness; osteoporosis; pathologic fracture of long bones; steroid myopathy; tendon rupture; vertebral compression fractures."
+        },
+        {
+          "src": "S35",
+          "quote": "Ophthalmic: Exophthalmos; glaucoma; increased intraocular pressure; posterior subcapsular cataracts."
+        }
+      ],
+      "name": "Prednisolone",
+      "use": "Treatment of relapsing polychondritis",
+      "watch": "Fluid retention, high blood pressure, bone loss, eye problems",
+      "standing": "Approved"
+    },
+    {
+      "text": "Orapred is a steroid medicine. It calms inflammation and lowers the immune system. Doctors may use it for rheumatologic conditions, including relapsing polychondritis. It can be used for a short time or as ongoing treatment in some cases. Warnings include suppression of the body's natural steroid system, a higher risk of infection, high blood pressure, a hole in the gut, mood or behaviour problems, thinner bones, and eye problems.",
+      "evidence": [
+        {
+          "src": "S36",
+          "quote": "1.12 Rheumatologic Conditions As adjunctive therapy for short term administration (to tide the patient over an acute episode or exacerbation) in: Acute gouty arthritis During an exacerbation or as maintenance therapy in selected cases of: Ankylosing spondylitis Dermatomyositis /polymyositis Polymyalgia rheumatica/temporal arteritis Psoriatic arthritis Relapsing polychondritis Rheumatoid arthritis, including juvenile rheumatoid arthritis (selected cases may require low dose maintenance therapy) Sjogren's syndrome Systemic lupus erythematosus Vasculitis"
+        },
+        {
+          "src": "S36",
+          "quote": "Hypothalamic-pituitary-adrenal (HPA) axis suppression, Cushing’s syndrome and hyperglycemia: Monitor patients for these conditions with chronic use Taper doses gradually for withdrawal after chronic use. ( 5.1 ) Infections: Increased susceptibility to new infection and increased risk of exacerbation, dissemination, or reactivation of latent infection. Signs and symptoms of infection may be masked. ( 5.2 ) Elevated blood pressure, salt and water retention and hypokalemia: Monitor blood pressure and sodium, potassium serum levels. ( 5.3 ) GI perforation: increased risk of patients with certain GI disorders. Signs and symptoms may be masked. ( 5.4 ) Behavior and mood disturbances: May include euphoria, insomnia, mood swings, personality changes, severe depression, and psychosis. Existing conditions may be aggravated. ( 5 ) Decreased in bone density: Monitor bone density in patients receiving long term corticosteroid therapy. ( 5.6 ) Ophthalmic effects: May include cataracts, infections and glaucoma. Monitor intraocular pressure if corticosteroid therapy is continued for more than 6 weeks. ( 5.7 )"
+        }
+      ],
+      "name": "Orapred",
+      "use": "Acute flares and maintenance in selected cases",
+      "watch": "Infection, high blood pressure, mood changes, bone loss, eye problems",
+      "standing": "Approved"
+    },
+    {
+      "text": "Non-steroidal anti-inflammatory drugs, or NSAIDs, may be used for pain and inflammation in mild forms of relapsing polychondritis. This is when only the nose, outer ear, or joints are affected. Mild inflammation of the nose or outer ear cartilage may respond to NSAIDs, steroids, colchicine, or dapsone.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Non-steroidal anti-inflammatory drugs (NSAIDs) may be used for pain control and inflammation in non-severe forms of RP, characterized by involvement of nose, external ear, or joints only."
+        },
+        {
+          "src": "S3",
+          "quote": "Minor nasal or auricular chondritis may respond to non-steroidal anti-inflammatory drugs, glucocorticoids, colchicine or dapsone."
+        }
+      ],
+      "name": "Non-steroidal anti-inflammatory drugs (NSAIDs)",
+      "use": "Pain and inflammation in mild forms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Colchicine and dapsone are used for mild forms of the disease. Mild symptoms can also be managed with dapsone or colchicine. If the disease comes back, colchicine, dapsone, methotrexate, other conventional immunosuppressants, or biologics may be used.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Mild manifestations can be also managed with dapsone (50–100 mg, once daily; maximum dose of 200 mg, once daily) or colchicine (0.6 mg 2–4 times daily)."
+        },
+        {
+          "src": "S3",
+          "quote": "In case of relapsing disease colchicine, dapsone, methotrexate or other conventional immunosuppressive agents or biologics."
+        }
+      ],
+      "name": "Colchicine and dapsone",
+      "use": "Mild manifestations and relapsing disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Steroid medicines taken by mouth or injection are considered the main treatment for severe forms. This includes eye, windpipe, or heart involvement, blood vessel inflammation, and severe polychondritis. This is also used if non-steroidal anti-inflammatory drugs (NSAIDs) do not work. Oral prednisone usually starts at 0.25 to 1 mg per kg of body weight each day. The dose is reduced if possible as the disease course continues. If a quick effect is needed, intravenous pulse methylprednisolone (500 to 1000 mg per day) can help. Ongoing steroid treatment is often recommended in long-term follow-up to prevent relapses. However, it does not change how the disease progresses.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In the case of NSAIDs resistance or in severe forms including ocular, laryngotracheal, or cardiac involvement, systemic vasculitis and severe polychondritis, systemic corticosteroids are considered the treatment of choice."
+        },
+        {
+          "src": "S9",
+          "quote": "Oral prednisone is usually started with a dose ranging from 0.25 to 1 mg/kg daily, reducing the dose, if possible, during the course of the disease."
+        },
+        {
+          "src": "S9",
+          "quote": "If a rapid effect is necessary, intravenous pulse methylprednisolone (500–1000 mg/day) can be helpful."
+        },
+        {
+          "src": "S9",
+          "quote": "Continued steroid therapy is often recommended in long-term follow-up to prevent relapses, but it does not modify the progression of the disease."
+        }
+      ],
+      "name": "Systemic corticosteroids",
+      "use": "Severe forms and organ-threatening disease",
+      "watch": "Does not modify disease progression; long-term use has side effects",
+      "standing": "In use"
+    },
+    {
+      "text": "Conventional disease-modifying antirheumatic drugs, or cDMARDs, are used to reduce steroid needs or for more severe disease. These include methotrexate, azathioprine, ciclosporin, leflunomide, mycophenolate mofetil, and cyclophosphamide. They are sometimes added one after another. Life-threatening disease, and disease that depends on steroids or does not respond to them, is a reason to use immunosuppressant therapy such as methotrexate, azathioprine, mycophenolate mofetil, and cyclophosphamide.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Conventional disease-modifying antirheumatic drugs (cDMARDs) are employed as glucorticoid-sparing agents or in cases of more severe disease: methotrexate, azathioprine, ciclosporin, leflunomide, mycophenolate mofetil, cyclophosphamide and so on, sometimes in a ladder-step increment."
+        },
+        {
+          "src": "S11",
+          "quote": "Life-threatening diseases and corticosteroid-dependent or resistant diseases are an indication for immunosuppressant therapy such as methotrexate, azathioprine, mycophenolate mofetil and cyclophosphamide."
+        }
+      ],
+      "name": "Conventional immunosuppressants (methotrexate, azathioprine, ciclosporin, leflunomide, mycophenolate mofetil, cyclophosphamide)",
+      "use": "Steroid-sparing and severe or life-threatening disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "The results for abatacept (ABT) need careful reading because only a small number of patients were treated.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In a recent French series, the biologic agents used to treat RP included tumour necrosis factor inhibitors (among which adalimumab was shown to have the best remanence), tocilizumab, anakinra, rituximab and abatacept."
+        },
+        {
+          "src": "S3",
+          "quote": "Strikingly, only 2/3 of patients responded to treatment at 6 months, with a complete response observed in 19% of cases."
+        },
+        {
+          "src": "S17",
+          "quote": "In this systematic review of available evidence regarding the treatment of relapsing polychondritis, ABT, TCZ and TNFi were the drugs associated with the best outcomes."
+        },
+        {
+          "src": "S17",
+          "quote": "ABT efficacy must be interpreted in light of the small number of patients treated."
+        }
+      ],
+      "name": "Biologics (TNF inhibitors, tocilizumab, anakinra, rituximab, abatacept)",
+      "use": "Treatment of relapsing polychondritis",
+      "watch": "Limited data; only two-thirds responded at 6 months in one series",
+      "standing": "In use"
+    },
+    {
+      "text": "Airway procedures are often needed for tracheobronchial involvement. These include balloon dilatation, stent placement, tracheotomy, or a combination of these. Self-expandable metallic tracheobronchial stents should be considered for airway problems of relapsing polychondritis, especially in patients who need mechanical ventilation. However, it is not clear whether these procedures do not make relapsing polychondritis worse, as they may cause inflammation in the lower airways. Because of the risk of a hole in the windpipe, pulmonary fibroscopy should generally be strongly discouraged in relapsing polychondritis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Airway intervention is frequently required, by means of balloon dilatation, stent placement, tracheotomy, or a combination of the above mentioned techniques."
+        },
+        {
+          "src": "S2",
+          "quote": "Conclusion Self-expandable metallic tracheobronchial stents should be considered in the management of airway manifestations of RP, especially in patients who require mechanical ventilation."
+        },
+        {
+          "src": "S3",
+          "quote": "However, it is not clear whether these procedures do not aggravate RP, as they may result in distal airway inflammation."
+        },
+        {
+          "src": "S3",
+          "quote": "Due to the risk of tracheal perforation, pulmonary fibroscopy should generally be strongly discouraged in RP."
+        }
+      ],
+      "name": "Airway interventions (balloon dilatation, stenting, tracheotomy)",
+      "use": "Tracheobronchial involvement and airway compromise",
+      "watch": "Risk of tracheal perforation; may aggravate RP",
+      "standing": "In use"
+    },
+    {
+      "text": "Nasal reconstructive surgery has mixed results. Bone grafts are mostly preferred, using skull or iliac bone, because common cartilage may become inflamed after injury. However, L-shaped rib cartilage has been used successfully when the disease is in remission and the patient is on immunosuppressants.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Nasal reconstructive surgery has controversial results; bone grafts are mostly preferred (skull or iliac bone) since common cartilage may become inflamed after trauma; however L-shaped costal cartilage has been employed successfully in disease remission under immunosuppressants."
+        }
+      ],
+      "name": "Nasal reconstructive surgery",
+      "use": "Nasal deformity",
+      "watch": "Controversial results; cartilage grafts may become inflamed",
+      "standing": "In use"
+    },
+    {
+      "text": "Upadacitinib is being tested in a clinical trial to learn if it works to treat relapsing polychondritis in adults. The trial will compare upadacitinib to conventional therapies, which are treatment with corticosteroids combined with immunosuppressants, to see if upadacitinib works to treat relapsing polychondritis.",
+      "evidence": [
+        {
+          "src": "S33",
+          "quote": "The goal of this clinical trial is to learn if drug Upadacitinib works to treat relapsing polychondritis in adults."
+        },
+        {
+          "src": "S33",
+          "quote": "Researchers will compare drug Upadacitinib to conventional therapies (treatment with corticosteroids combined with immunosuppressants) to see if drug Upadacitinib works to treat relapsing polychondritis."
+        }
+      ],
+      "name": "Upadacitinib",
+      "use": "Under investigation",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "A pragmatic, open-label study is recruiting for a pilot evaluation for clinical trials in relapsing polychondritis. It is a two-stage non-randomized trial. It compares the effectiveness of five different standard of care treatment options. These options are methotrexate (MTX), azathioprine (AZA), adalimumab, infliximab, and tocilizumab.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "Open label pragmatic two-stage non-randomized trial comparing the effectiveness of five different standard of care treatment options for patients with relapsing polychondritis (RP)."
+        },
+        {
+          "src": "S31",
+          "quote": "Tests: Methotrexate (MTX), Azathioprine (AZA), Adalimumab, Infliximab, Tocilizumab."
+        }
+      ],
+      "name": "Clinical trial comparing standard treatments",
+      "use": "Pilot evaluation for future trials",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "We do not know how relapsing polychondritis is passed down in families. There is no proof that it runs in families. Gene tests show that a specific gene marker, called HLA-DR4, is the main risk factor for this condition. Another marker, HLA-DR6, is linked to less severe organ damage. Children with this condition often have relatives with other immune system problems. However, these children usually do not have other autoimmune diseases themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S9",
+          "quote": "Genetic studies have identified HLA-DR4 as the major risk allele for RP, while a negative association exists between severity of organ involvement and HLA-DR6; there is no evidence of familial transmission."
+        },
+        {
+          "src": "S3",
+          "quote": "Paediatric RP shares many features with adult RP; however, children frequently have a familial history of autoimmunity and usually do not have associated autoimmune diseases."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The areas of life most affected were personal relationships (58.8 percent), work ability (51.8 percent), and daily activities (47.8 percent). Type 2 relapsing polychondritis was marked by softening of the windpipe (100 percent) and softening of the airways (52 percent). It did not cause a collapsed nose or narrowing below the voice box. These patients waited the longest for a diagnosis, with a median of 10 years. They also had the highest rate of work disability. We need better ways to diagnose the condition. We also need a team to support patients after diagnosis, giving them sensible advice about work and disability.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "The most affected QoL facets were ‘personal relationships’ (58.8%), ‘work capacity’ (51.8%), and ‘daily activities’ (47.8%)."
+        },
+        {
+          "src": "S19",
+          "quote": "Type 2 RP was characterized by tracheomalacia (100%) and bronchomalacia (52%), but no saddle-nose deformity or subglottic stenosis. These patients had the longest median time to diagnosis (10 years) and highest percentage of work disability."
+        },
+        {
+          "src": "S3",
+          "quote": "There is also a need for a better diagnostic approach, as well as a team that helps patients after the diagnosis with reasonable adjusted advice about employment and disability."
+        }
+      ],
+      "title": "Work"
+    },
+    {
+      "text": "In a single-centre study of 40 people with relapsing polychondritis and airway involvement, 82.5% had signs of depression, and 25.0% had mild anxiety. Loss of the cartilage rings in the windpipe and a late diagnosis were each linked to a higher chance of depression. This group urgently needs regular mental health checks, early sorting by risk, and care that treats the airway and mental health together.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "A total of 40 consecutive patients with RP and airway involvement (Jan 2023-Nov 2025) were enrolled."
+        },
+        {
+          "src": "S29",
+          "quote": "Depression symptom prevalence reached 82.5% (n=33), with 25.0% (n=10) experiencing mild anxiety."
+        },
+        {
+          "src": "S29",
+          "quote": "Disappearance of tracheal cartilage rings (OR=87.413, 95%CI:2.093-3650.366, P=0.019) and diagnostic delay (OR=1.690, 95%CI:1.043-2.737, P=0.033) were independent depression risk factors."
+        },
+        {
+          "src": "S29",
+          "quote": "Routine psychological screening, early risk stratification, and integrated airway-psychological holistic care are urgently needed for this vulnerable population."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Other main worries were tiredness, pain, thinking problems, mental health, and social life. 67 people (24.5 percent) listed 20 specific problems that standard quality-of-life surveys did not fully cover. These included trouble with planning, speaking, poor vision, and feeling that others did not take them seriously. The burden of the disease is high. It includes disability (25 percent), hearing loss (34 percent) which is more common in patients with joint problems, and softening of the windpipe (16 percent) in patients with breathing problems.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "Additional concerns included mainly fatigue, pain, cognition, mental health and social life."
+        },
+        {
+          "src": "S28",
+          "quote": "A total of 67 patients (24.5%) identified 20 specific issues not fully captured by generic QoL instruments, such as difficulties for planning, verbal communication, vision impairment, as well as not being considered seriously by those around them."
+        },
+        {
+          "src": "S3",
+          "quote": "Disease burden is high and includes disability (25%), hearing loss (34%) more prevalent in patients with joint involvement, and tracheomalacia (16%) in patients with respiratory involvement."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Pregnancy does not appear to change the course of relapsing polychondritis. Women with the condition may have successful pregnancies. No babies were born with relapsing polychondritis. However, the risk of losing a pregnancy was higher. There is little information to guide how to manage pregnancy in this condition.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Pregnancy does not seem to modify the course of RP. Successful pregnancies may be achieved in women with RP. No RP was observed in the neonates."
+        },
+        {
+          "src": "S3",
+          "quote": "No evidence of neonatal RP was observed in neonates, but the risk of fetal loss was increased."
+        },
+        {
+          "src": "S3",
+          "quote": "The management of pregnancy in RP relies on scarce data."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is posterior tracheal membrane sparing a reliable sign of RP?",
+      "a": {
+        "text": "In early airway disease, the back wall of the windpipe is often left alone. This pattern may point to relapsing polychondritis.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "A typical feature is that the posterior part of the trachea (membranous trachea) is usually spared in case of early tracheal involvement, which is suggestive of RP."
+          }
+        ]
+      },
+      "b": {
+        "text": "Doctors often see this as a strong sign of relapsing polychondritis. Yet it is not specific and can be hard to judge. In one analysis, thickening of the windpipe that spares the back wall was linked to relapsing polychondritis. This link held only in a single-variable test. Different readers agreed only moderately.",
+        "evidence": [
+          {
+            "src": "S23",
+            "quote": "Although generally considered to be a highly suggestive sign of RP, posterior tracheal membrane sparing is a nonspecific and an overly subjective sign."
+          },
+          {
+            "src": "S23",
+            "quote": "Tracheal thickening sparing the posterior membrane was significantly associated to RP (odds ratio for GPA=0.09 [95% CI: 0.02; 0.39]; P=0.003) but only in the univariate analysis and suffered from only moderate interobserver agreement (kappa=0.55)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my symptoms, and how do you know it is relapsing polychondritis?",
+        "What tests do I need to check for involvement of my airways, heart, eyes, and kidneys?",
+        "Are there any associated conditions, such as autoimmune diseases or blood disorders, that I should be screened for?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the goals of my treatment, and how will we know if it is working?",
+        "What side effects should I watch for with my medications, and when should I contact the team?",
+        "How often will I need follow-up appointments and imaging scans, and what are they looking for?"
+      ]
+    },
+    {
+      "when": "For daily life and planning",
+      "qs": [
+        "What warning signs should I look for that mean I need to seek urgent help?",
+        "How might this condition affect my work, daily activities, or plans for pregnancy?",
+        "What support services or resources are available for me and my family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of relapsing polychondritis is still unknown. The exact way the disease develops is not yet clearly defined. There is no single blood test or lab result that is typical of the condition. There is a real need for proven markers that can diagnose it, predict how active the disease is, show which organs are involved, or predict the outlook. The best frequency for follow-up checks is not known. There are no guidelines on the type or frequency of screening for hidden cancers in this condition. There are no guidelines on preventing or treating infections in people with the condition, though it is reasonable to think that general advice for people with weakened immune systems should apply to those on immune-suppressing treatment. No self-report questionnaires for people with the condition are available, and there are no data on quality-of-life measures. The reasons for the link between the condition and cancers are still unknown.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The exact cause of RP is still unknown, but the disease is mostly regarded as an immune-mediated disease, as there is a well-documented overlap of RP with other rheumatic and autoimmune diseases."
+        },
+        {
+          "src": "S9",
+          "quote": "The exact pathogenesis of RP is not yet clearly defined."
+        },
+        {
+          "src": "S3",
+          "quote": "There is no characteristic laboratory analysis in RP."
+        },
+        {
+          "src": "S3",
+          "quote": "To date, there is a real need for validated diagnostic biomarkers in RP, as well as markers predictive of disease activity, specific organ involvement or prognosis."
+        },
+        {
+          "src": "S3",
+          "quote": "The optimal frequency of the assessment is not known."
+        },
+        {
+          "src": "S3",
+          "quote": "There are no guidelines regarding the type and frequency of screening for occult neoplasia in RP."
+        },
+        {
+          "src": "S3",
+          "quote": "There are no guidelines regarding infection prophylaxis and therapy in patients with RP, but it is reasonable to believe that the general recommendations used in immunocompromised patients should apply in patients with RP with immunosuppressive treatments."
+        },
+        {
+          "src": "S3",
+          "quote": "No self-reporting instruments for patients with RP are available; there are no data regarding the quality of life indicators in patients with RP."
+        },
+        {
+          "src": "S3",
+          "quote": "The reasons for this association are still occult."
+        }
+      ]
+    }
+  ]
+}

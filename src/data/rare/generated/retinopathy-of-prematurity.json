@@ -1,0 +1,836 @@
+{
+  "orpha": "90050",
+  "slug": "retinopathy-of-prematurity",
+  "name": "Retinopathy of prematurity",
+  "synonyms": [
+    "ROP",
+    "Retrolental fibroplasia"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:90050",
+      "url": "https://www.orpha.net/en/disease/detail/90050",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Mintz-Hittner 2016: Clinical Management of Recurrent Retinopathy of Prematurity after Intravitreal Bevacizumab Monotherapy",
+      "url": "https://doi.org/10.1016/j.ophtha.2016.04.028",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Hartnett 2017: Advances in understanding and management of retinopathy of prematurity",
+      "url": "https://doi.org/10.1016/j.survophthal.2016.12.004",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Schwartz 2000: Telemedical evaluation and management of retinopathy of prematurity using a fiberoptic digital fundus camera",
+      "url": "https://doi.org/10.1016/s0161-6420(99)00003-2",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Tsai 2022: Assessment and management of retinopathy of prematurity in the era of anti-vascular endothelial growth factor (VEGF)",
+      "url": "https://doi.org/10.1016/j.preteyeres.2021.101018",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Chiang 2021: International Classification of Retinopathy of Prematurity, Third Edition",
+      "url": "https://doi.org/10.1016/j.ophtha.2021.05.031",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Fierson 2018: Screening Examination of Premature Infants for Retinopathy of Prematurity",
+      "url": "https://doi.org/10.1542/peds.2018-3061",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Kim 2018: Retinopathy of prematurity: a review of risk factors and their clinical significance",
+      "url": "https://doi.org/10.1016/j.survophthal.2018.04.002",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Sabri 2022: Retinopathy of Prematurity: A Global Perspective and Recent Developments",
+      "url": "https://doi.org/10.1542/peds.2021-053924",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Rivera 2017: Retinopathy of prematurity: inflammation, choroidal degeneration, and novel promising therapeutic strategies",
+      "url": "https://doi.org/10.1186/s12974-017-0943-1",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Shah 2016: Retinopathy of prematurity: Past, present and future",
+      "url": "https://doi.org/10.5409/wjcp.v5.i1.35",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "VanderVeen 2017: Anti-Vascular Endothelial Growth Factor Therapy for Primary Treatment of Type 1 Retinopathy of Prematurity: A Report by the American Academy of Ophthalmology",
+      "url": "https://doi.org/10.1016/j.ophtha.2016.12.025",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Hong 2022: Retinopathy of prematurity: a review of epidemiology and current treatment strategies",
+      "url": "https://doi.org/10.3345/cep.2021.00773",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Sankar 2018: Anti-vascular endothelial growth factor (VEGF) drugs for treatment of retinopathy of prematurity",
+      "url": "https://doi.org/10.1002/14651858.cd009734.pub3",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Early 2003: Revised indications for the treatment of retinopathy of prematurity: results of the early treatment for retinopathy of prematurity randomized trial",
+      "url": "https://doi.org/10.1001/archopht.121.12.1684",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Mintz-Hittner 2011: Efficacy of intravitreal bevacizumab for stage 3+ retinopathy of prematurity",
+      "url": "https://doi.org/10.1056/nejmoa1007374",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Authors 1988: Multicenter trial of cryotherapy for retinopathy of prematurity. Preliminary results. Cryotherapy for Retinopathy of Prematurity Cooperative Group",
+      "url": "https://doi.org/10.1001/archopht.1988.01060130517027",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Palmer 1991: Incidence and early course of retinopathy of prematurity. The Cryotherapy for Retinopathy of Prematurity Cooperative Group",
+      "url": "https://doi.org/10.1016/s0161-6420(91)32074-8",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Stahl 2019: Ranibizumab versus laser therapy for the treatment of very low birthweight infants with retinopathy of prematurity (RAINBOW): an open-label randomised controlled trial",
+      "url": "https://doi.org/10.1016/s0140-6736(19)31344-3",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Schaffer 1993: Prognostic factors in the natural course of retinopathy of prematurity. The Cryotherapy for Retinopathy of Prematurity Cooperative Group",
+      "url": "https://doi.org/10.1016/s0161-6420(93)31665-9",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Reynolds 2002: Evidence-based screening criteria for retinopathy of prematurity: natural history data from the CRYO-ROP and LIGHT-ROP studies",
+      "url": "https://doi.org/10.1001/archopht.120.11.1470",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "Palmer 2005: 15-year outcomes following threshold retinopathy of prematurity: final results from the multicenter trial of cryotherapy for retinopathy of prematurity",
+      "url": "https://doi.org/10.1001/archopht.123.3.311",
+      "kind": "study"
+    },
+    "S46": {
+      "label": "NCT03083431: Oral Propranolol for Prevention of Threshold Retinopathy of Prematurity",
+      "url": "https://clinicaltrials.gov/study/NCT03083431",
+      "kind": "trial"
+    },
+    "S51": {
+      "label": "NCT06717412: Efficacy and Safety of Low-dose Conbercept for Retinopathy of Prematurity Therapy",
+      "url": "https://clinicaltrials.gov/study/NCT06717412",
+      "kind": "trial"
+    },
+    "S55": {
+      "label": "FDA label: EYLEA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f96cfd69-da34-41ee-90a9-610a4655cd1c",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Retinopathy of prematurity is a disease of the blood vessels in the back of the eye that affects some babies born very early. It can lead to the retina pulling away, and vision loss or blindness if it is not found and treated in time.",
+    "evidence": [
+      {
+        "src": "S9",
+        "quote": "ROP is a pathologic process that occurs in immature retinal tissue and can progress to a tractional retinal detachment, which may then result in visual loss or blindness."
+      },
+      {
+        "src": "S11",
+        "quote": "It is a disease caused by abnormal retinal vascularization that, if not detected and treated in a timely manner, can lead to retinal detachment and severe long term vision impairment."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Retinopathy of prematurity (ROP) is a disease of the blood vessels in the retina, the light-sensing layer at the back of the eye, that occurs in premature infants. In the first phase, normal growth of the retinal blood vessels stops, often linked to higher-than-normal oxygen levels after birth. In the second phase, the under-supplied retina releases growth signals that cause abnormal new blood vessels to grow into the eye. These vessels can form scar tissue that pulls the retina away from the back of the eye.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "In the first phase, immediately after birth up to 32 weeks’ postmenstrual age, normal vascular growth in the retina stops due to hyperoxia, which is referred to as “oxygen toxicity.”"
+        },
+        {
+          "src": "S16",
+          "quote": "The second phase follows with hypoxia-induced pathological vasoproliferation. Incomplete vascularization causes the retina to become hypoxic, leading to the release of various angiogenic factors including VEGF and erythropoietin and subsequently to neovascularization, leading to intraocular fibrosis and retinal detachment."
+        },
+        {
+          "src": "S10",
+          "quote": "Retinopathy of prematurity (ROP) is a retinal vasoproliferative disease that affects premature infants."
+        }
+      ]
+    },
+    {
+      "text": "The disease is graded by where it is in the eye (zone 1, 2, or 3) and how far it has progressed (stages 1 to 5). Stage 1 is a line between the normal and abnormal retina; stage 2 is a raised ridge; stage 3 has new blood vessels growing out of the retina; stage 4 is a partial retinal detachment; and stage 5 is a total retinal detachment. A sign called plus disease, where the blood vessels in the back of the eye become swollen and twisted, marks a more severe and rapidly progressing form. A particularly aggressive form, now called aggressive ROP, can appear in larger preterm infants and beyond the posterior retina.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "In stage 1, there is a demarcation line between the normally vascularized retina and the peripheral avascular retina. In stage 2, the demarcation line becomes an elevated ridge."
+        },
+        {
+          "src": "S16",
+          "quote": "In stage 3, extraretinal neovascularization has the potential to cause traction on the retina, which can progress to partial or total retinal detachment (stages 4 and 5, respectively)."
+        },
+        {
+          "src": "S16",
+          "quote": "In addition to zone and stage categorization, the presence of increased venous dilation and arteriolar tortuosity of posterior pole vessels (so-called “plus disease”) is an ominous sign of progressive disease that indicates vascular shunting and severe ROP."
+        },
+        {
+          "src": "S8",
+          "quote": "Updates also include the definition of aggressive ROP to replace aggressive-posterior ROP because of increasing recognition that aggressive disease may occur in larger preterm infants and beyond the posterior retina, particularly in regions of the world with limited resources."
+        }
+      ]
+    },
+    {
+      "text": "The main risk factors are being born very early and weighing very little at birth. Other factors that may increase the risk include being small for gestational age. The timing of the eye changes follows the baby's overall maturity more than the number of days after birth. In one large study of babies weighing less than 1251 grams, about two-thirds developed some degree of ROP, and the risk was higher in babies born at lower weights and earlier gestational ages.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Current screening guidelines are primarily based on two risk factors: birth weight and gestational age; however, many investigators have suggested other risk factors, including maternal factors, prenatal and perinatal factors, demographics, medical interventions, comorbidities of prematurity, nutrition, and genetic factors."
+        },
+        {
+          "src": "S23",
+          "quote": "In the Multicenter Trial of Cryotherapy for Retinopathy of Prematurity (ROP), 4099 infants weighing less than 1251 g at birth underwent sequential ophthalmic examinations, beginning at age 4 to 6 weeks, to monitor the incidence and course of ROP. Overall, 65.8% of the infants developed ROP to some degree; 81.6% for infants of less than 1000 g birth weight. As expected, ROP incidence and severity were higher in lower birth weight and gestational age categories."
+        },
+        {
+          "src": "S23",
+          "quote": "The timing of retinal vascular events correlated more closely with postconceptional age than with postnatal age, implicating the level of maturity more than postnatal environmental influences in governing the timing of these vascular events."
+        },
+        {
+          "src": "S1",
+          "quote": "Small for gestational age: Very frequent (99-80%). Premature birth: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is needed for the most severe forms, called type 1 ROP, which includes any stage with plus disease in zone 1, stage 3 in zone 1, or stage 2 or 3 with plus disease in zone 2. Treatment should begin within 72 hours of detection. The standard option is laser treatment to the outer retina. If the retina has already detached, surgery is needed, but vision is usually poor at that stage.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Current indications for treatment are based on the ETROP study of type 1 ROP, which is characterized as zone 1, any stage ROP with plus disease; zone 1, stage 3 ROP without plus disease; zone 2, stage 2 or 3 ROP with plus disease."
+        },
+        {
+          "src": "S16",
+          "quote": "Treatment should be initiated for type 1 ROP within 72 hours of its detection, ideally to minimize the risk of retinal detachment."
+        },
+        {
+          "src": "S16",
+          "quote": "The current standard treatment option for severe ROP is laser ablation of the peripheral avascular retina."
+        },
+        {
+          "src": "S16",
+          "quote": "Once retinal detachment occurs, surgical treatment is needed; regardless, the visual outcomes are generally poor."
+        }
+      ]
+    },
+    {
+      "text": "Even after the disease settles or is treated, the eyes need long-term follow-up. People who had ROP can develop problems later in life, including refractive problems, squint, cataract, glaucoma, and retinal detachment. The retina can also show changes in the central area that affect sharp vision. Because of this, regular eye checks are recommended.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "ROP can lead to various short- and long-term ophthalmic complications, even after spontaneous regression or treatment. Such complications include early or late retinal detachment, cataracts, glaucoma, strabismus, refractive problems, amblyopia, and nystagmus."
+        },
+        {
+          "src": "S12",
+          "quote": "A large proportion of preterm infants with ROP will have residual visual loss linked to loss of photoreceptor (PR) and the integrity of the retinal pigment epithelium (RPE) in the macular region."
+        },
+        {
+          "src": "S30",
+          "quote": "New retinal detachments, even in eyes with relatively good structural findings at age 10 years, suggest value in long-term, regular follow-up of eyes that experience threshold ROP."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "A leading cause of preventable childhood blindness worldwide",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "With the increase in the survival of preterm babies, ROP has become the leading cause of preventable childhood blindness throughout the world."
+        }
+      ],
+      "value": "Leading cause"
+    },
+    {
+      "text": "About two-thirds of babies weighing under 1251 grams developed some degree of ROP in one large US study.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "In the Multicenter Trial of Cryotherapy for Retinopathy of Prematurity (ROP), 4099 infants weighing less than 1251 g at birth underwent sequential ophthalmic examinations, beginning at age 4 to 6 weeks, to monitor the incidence and course of ROP. Overall, 65.8% of the infants developed ROP to some degree; 81.6% for infants of less than 1000 g birth weight."
+        }
+      ],
+      "value": "65.8%"
+    },
+    {
+      "text": "Treatment for the most severe form should start within 72 hours of detection",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Treatment should be initiated for type 1 ROP within 72 hours of its detection, ideally to minimize the risk of retinal detachment."
+        }
+      ],
+      "value": "72 hours"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A baby is born very early, before the blood vessels in the retina have finished growing.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Retinopathy of prematurity (ROP) is a retinal vasoproliferative disease that affects premature infants."
+        },
+        {
+          "src": "S9",
+          "quote": "ROP is a pathologic process that occurs in immature retinal tissue and can progress to a tractional retinal detachment, which may then result in visual loss or blindness."
+        }
+      ]
+    },
+    {
+      "text": "After birth, the baby's oxygen levels are higher than in the womb, which can cause the growth of the retinal blood vessels to stop and some existing vessels to disappear.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "In the first phase, immediately after birth up to 32 weeks’ postmenstrual age, normal vascular growth in the retina stops due to hyperoxia, which is referred to as “oxygen toxicity.”"
+        },
+        {
+          "src": "S16",
+          "quote": "Hyperoxia causes both cessation of retinal vessel growth and partial regression of existing vessels in this phase."
+        }
+      ]
+    },
+    {
+      "text": "The part of the retina without blood vessels becomes starved of oxygen and releases growth signals, especially vascular endothelial growth factor.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Incomplete vascularization causes the retina to become hypoxic, leading to the release of various angiogenic factors including VEGF and erythropoietin and subsequently to neovascularization, leading to intraocular fibrosis and retinal detachment."
+        }
+      ]
+    },
+    {
+      "text": "Abnormal new blood vessels grow out of the retina into the clear jelly inside the eye.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The disease is characterized by initial arrested retinal vascularization followed by neovascularization and ensuing retinal detachment causing permanent visual loss."
+        },
+        {
+          "src": "S16",
+          "quote": "In stage 3, extraretinal neovascularization has the potential to cause traction on the retina, which can progress to partial or total retinal detachment (stages 4 and 5, respectively)."
+        }
+      ]
+    },
+    {
+      "text": "Scar tissue forms around the abnormal vessels and can pull the retina away from the back of the eye, causing a retinal detachment and vision loss.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "ROP is a pathologic process that occurs in immature retinal tissue and can progress to a tractional retinal detachment, which may then result in visual loss or blindness."
+        },
+        {
+          "src": "S16",
+          "quote": "The second phase follows with hypoxia-induced pathological vasoproliferation. Incomplete vascularization causes the retina to become hypoxic, leading to the release of various angiogenic factors including VEGF and erythropoietin and subsequently to neovascularization, leading to intraocular fibrosis and retinal detachment."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In infancy, the disease develops in the first few months of life. Eye examinations begin by 31 weeks of overall maturity or 4 weeks after birth, whichever is later.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "The initial eye examination should be conducted by 31 weeks' postmenstrual age or 4 weeks' chronologic age, whichever is later."
+        }
+      ],
+      "age": "Infancy (first few months)",
+      "title": "Development and treatment"
+    },
+    {
+      "text": "If treated with an eye injection of bevacizumab, the highest risk of the disease coming back is between 45 and 55 weeks of overall maturity. Follow-up is recommended until at least 65 weeks of overall maturity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recurrence risk period was between approximately 45 and 55 weeks AA (90.0% [18/20] for infants and 94.1% [32/34] for eyes)"
+        },
+        {
+          "src": "S16",
+          "quote": "It recommends that ROP eyes treated with anti-VEGF therapy should be monitored until the postmenstrual age of at least 65 weeks"
+        }
+      ],
+      "age": "Infancy (45-65 weeks of overall maturity)",
+      "title": "Risk of recurrence after injection"
+    },
+    {
+      "text": "In childhood, people who had ROP can develop nearsightedness, astigmatism, and other eye problems. The eyes may also show changes in the central retina that affect sharp vision.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Varying degrees of refractive errors including moderate to high myopia, astigmatism, or hypermetropia after ROP have been reported at the age of 3.5–12 years."
+        },
+        {
+          "src": "S12",
+          "quote": "A large proportion of preterm infants with ROP will have residual visual loss linked to loss of photoreceptor (PR) and the integrity of the retinal pigment epithelium (RPE) in the macular region."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Vision and eye shape changes"
+    },
+    {
+      "text": "In later life, people who had ROP can develop retinal detachment. Regular eye checks are recommended.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Late retinal abnormalities, including peripheral lattice degeneration, retinal tears, atrophic holes, or retinal detachment, have also been reported even later in life, which can affect visual prognosis if not treated in a timely manner."
+        },
+        {
+          "src": "S30",
+          "quote": "New retinal detachments, even in eyes with relatively good structural findings at age 10 years, suggest value in long-term, regular follow-up of eyes that experience threshold ROP."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Long-term eye problems"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main part of the body affected is the retina, the light-sensing layer at the back of the eye. The disease affects the blood vessels in the retina and can lead to the retina pulling away. It can also affect the central part of the retina (the macula), which can reduce sharp vision. Other eye problems that can develop later include refractive problems, squint, cataract, glaucoma, and retinal detachment.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Retinopathy of prematurity (ROP) is a retinal vasoproliferative disease that affects premature infants."
+        },
+        {
+          "src": "S12",
+          "quote": "A large proportion of preterm infants with ROP will have residual visual loss linked to loss of photoreceptor (PR) and the integrity of the retinal pigment epithelium (RPE) in the macular region."
+        },
+        {
+          "src": "S16",
+          "quote": "ROP can lead to various short- and long-term ophthalmic complications, even after spontaneous regression or treatment. Such complications include early or late retinal detachment, cataracts, glaucoma, strabismus, refractive problems, amblyopia, and nystagmus."
+        }
+      ],
+      "part": "Eye",
+      "name": "Retina and surrounding eye structures"
+    },
+    {
+      "text": "Babies who have ROP are also at increased risk of problems with brain development, including physical and cognitive impairment. About 55% of children with ROP have long-term neurodevelopmental disabilities.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "infants with ROP are at increased risk of dysfunctions associated with non-visual disabilities such as brain damage, physical and cognitive impairment at 5 years, below-grade-level academic performance at 8 years, and lower health-related quality of life at 10 years of age."
+        },
+        {
+          "src": "S12",
+          "quote": "In fact, approximately 55% of children with ROP sustain long-term neurodevelopmental disabilities."
+        }
+      ],
+      "part": "Brain and development",
+      "name": "Neurodevelopment"
+    }
+  ],
+  "checks": [
+    {
+      "text": "The first eye examination should be done by 31 weeks of overall maturity or 4 weeks after birth, whichever is later.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "The initial eye examination should be conducted by 31 weeks' postmenstrual age or 4 weeks' chronologic age, whichever is later."
+        }
+      ],
+      "organ": "Eye",
+      "test": "Eye examination",
+      "who": "Premature infants",
+      "start": "By 31 weeks of overall maturity or 4 weeks after birth, whichever is later",
+      "repeat": ""
+    },
+    {
+      "text": "Screening can be stopped when the baby reaches 45 weeks of overall maturity without severe disease, when the blood vessels have grown into the outer part of the retina without previous severe disease in the middle part, or when the retina is fully vascularized.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "Signs indicating that the risk of visual loss from ROP was minimal or had passed were the infant's attainment of 45 weeks' postmenstrual age without the development of prethreshold ROP or worse, progression of retinal vascularization into zone III without previous zone II ROP, and full vascularization."
+        }
+      ],
+      "organ": "Eye",
+      "test": "Eye examination",
+      "who": "Premature infants",
+      "start": "During the acute phase",
+      "repeat": "Until 45 weeks of overall maturity without severe disease, or until the retina is fully vascularized"
+    },
+    {
+      "text": "After treatment with an eye injection of an anti-VEGF drug, the eyes should be monitored until at least 65 weeks of overall maturity, with particularly close follow-up between 45 and 55 weeks when the risk of the disease coming back is highest.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "It recommends that ROP eyes treated with anti-VEGF therapy should be monitored until the postmenstrual age of at least 65 weeks and that caution and clinical judgment are required to determine when surveillance can be safely terminated in individual cases."
+        },
+        {
+          "src": "S16",
+          "quote": "Infants treated with anti-VEGF medications require particularly close follow-up during the time of highest risk for disease reactivation (postmenstrual age 45–55 weeks)."
+        }
+      ],
+      "organ": "Eye",
+      "test": "Eye examination",
+      "who": "Infants treated with anti-VEGF injection",
+      "start": "After treatment",
+      "repeat": "Until at least 65 weeks of overall maturity, with close follow-up between 45 and 55 weeks"
+    },
+    {
+      "text": "People who had ROP need regular eye checks because they can develop retinal detachment later on.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "New retinal detachments, even in eyes with relatively good structural findings at age 10 years, suggest value in long-term, regular follow-up of eyes that experience threshold ROP."
+        }
+      ],
+      "organ": "Eye",
+      "test": "Eye examination",
+      "who": "People who had ROP",
+      "start": "After the acute phase",
+      "repeat": "Long-term, regular"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "ROP is diagnosed by an ophthalmologist. The examination is repeated at regular intervals.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "A simple screening test done within a few weeks after birth by an ophthalmologist can avoid this preventable blindness."
+        },
+        {
+          "src": "S23",
+          "quote": "4099 infants weighing less than 1251 g at birth underwent sequential ophthalmic examinations, beginning at age 4 to 6 weeks, to monitor the incidence and course of ROP."
+        }
+      ]
+    },
+    {
+      "text": "Digital cameras can be used to take pictures of the retina, and these pictures can be sent to a specialist at a remote site for review. This is called telemedicine. In one small study, a remote specialist correctly identified prethreshold, threshold, and stage 4 or 5 ROP in 89% of eyes. Telemedicine can help in areas where there are not enough eye specialists.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Prethreshold, threshold, and stage 4 or 5 ROP were correctly detected in 17 of 19 (89%) eyes."
+        },
+        {
+          "src": "S6",
+          "quote": "Advancements in imaging techniques, expansion of telemedicine services, and the potential for artificial intelligence-assisted ROP screening programs have created opportunities to improve ROP care in areas with a shortage of ophthalmologists trained in ROP."
+        }
+      ]
+    },
+    {
+      "text": "In some regions, there is a lack of awareness of ROP and of screening services. The appearance of ROP also varies from one part of the world to another.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This epidemic is also fueled by increased survival of preterm babies with variable use of oxygen and a lack of ROP awareness and screening services in resource-limited regions."
+        },
+        {
+          "src": "S3",
+          "quote": "It is now recognized that retinopathy of prematurity differs in appearance worldwide and as ever smaller and younger premature infants survive."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Laser treatment (laser photocoagulation) is the standard treatment for severe ROP. It works by applying small burns to the outer part of the retina that is not getting enough blood supply. In the ETROP study, treating the most severe form early with laser reduced the chance of a poor eye structure from 15.6% to 9.1%. The main limitation is that it destroys part of the outer retina, which can narrow the side vision.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The current standard treatment option for severe ROP is laser ablation of the peripheral avascular retina."
+        },
+        {
+          "src": "S18",
+          "quote": "Unfavorable structural outcomes were reduced from 15.6% to 9.1% (P"
+        },
+        {
+          "src": "S12",
+          "quote": "Laser ablation may itself induce visual field deficits, and there is therefore a need to identify targets for novel and less destructive treatments of ROP."
+        },
+        {
+          "src": "S16",
+          "quote": "Laser-induced visual field constriction, which is less than that predicted on a fundus examination from laser treatment in zone 2, exists in zone 1 ROP, although this is difficult to assess due to the frequent poor visual outcomes of such children."
+        }
+      ],
+      "name": "Laser photocoagulation",
+      "use": "Treatment of severe (type 1) ROP",
+      "watch": "Can narrow the side vision",
+      "standing": "In use"
+    },
+    {
+      "text": "Freezing the eye, called cryotherapy, is a way to treat ROP. In the CRYO-ROP study, freezing cut the chance of a bad eye result from 43% to 21.8%. The benefit was still there at 15 years. It is now used less than laser. This is because freezing causes more swelling and showed poorer outcomes than laser.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "An unfavorable outcome was significantly less frequent in the eyes undergoing cryotherapy (21.8%) compared with the untreated eyes (43%)."
+        },
+        {
+          "src": "S30",
+          "quote": "The benefit of cryotherapy for treatment of threshold ROP, for both structure and visual function, was maintained across 15 years of follow-up."
+        },
+        {
+          "src": "S16",
+          "quote": "cryotherapy reportedly causes more inflammation, which is involved in the pathogenesis of ROP, and showed poorer outcomes than laser treatment."
+        },
+        {
+          "src": "S16",
+          "quote": "As a result, cryotherapy has been used less commonly for severe ROP since the advent of indirect laser delivery systems in the late 1980s, and the American Academy of Ophthalmology recommends that laser photocoagulation be performed whenever possible for infants with ROP who meet the treatment criteria."
+        }
+      ],
+      "name": "Cryotherapy",
+      "use": "Treatment of severe (threshold) ROP",
+      "watch": "Causes more inflammation than laser",
+      "standing": "In use"
+    },
+    {
+      "text": "Aflibercept, sold as Eylea, is a drug that blocks a growth signal called VEGF. It is put into the eye by injection. The US FDA label says it can be used for ROP. The label warns that ROP can come back after treatment. It says babies need close checks for a long time. The label also lists infection inside the eye, retinal detachment, and retinal vasculitis as possible problems from the injection. It says eye pressure can rise within 60 minutes of the injection.",
+      "evidence": [
+        {
+          "src": "S55",
+          "quote": "EYLEA is a vascular endothelial growth factor (VEGF) inhibitor indicated for the treatment of patients with: Neovascular (Wet) Age-Related Macular Degeneration (AMD) ( 1.1 ) Macular Edema Following Retinal Vein Occlusion (RVO) ( 1.2 ) Diabetic Macular Edema (DME) ( 1.3 ) Diabetic Retinopathy (DR) ( 1.4 ) Retinopathy of Prematurity (ROP) ( 1.5 )"
+        },
+        {
+          "src": "S55",
+          "quote": "Reactivation of abnormal angiogenesis and tortuosity may occur following treatment with EYLEA. Infants should be monitored closely after injection with EYLEA until retinal vascularization has completed or until the examiner is assured that reactivation of ROP will not occur."
+        },
+        {
+          "src": "S55",
+          "quote": "Endophthalmitis, retinal detachments, and retinal vasculitis with or without occlusion may occur following intravitreal injections."
+        },
+        {
+          "src": "S55",
+          "quote": "Increases in intraocular pressure have been seen within 60 minutes of an intravitreal injection."
+        }
+      ],
+      "name": "Aflibercept (Eylea, anti-VEGF injection)",
+      "use": "Treatment of ROP",
+      "watch": "The disease can come back; possible complications include infection inside the eye, retinal detachment, and a rise in eye pressure",
+      "standing": "Approved"
+    },
+    {
+      "text": "Propranolol is a drug usually taken by mouth for high blood pressure. A trial is looking at whether it can stop ROP from reaching the severe stage. It is not yet known if it works or is safe for this use.",
+      "evidence": [
+        {
+          "src": "S46",
+          "quote": "An orally administered drug commonly used to treat hypertension, propranolol, may be effective in halting progression of ROP to severe stages, as suggested by preliminary data from small studies."
+        },
+        {
+          "src": "S46",
+          "quote": "the effectiveness of propranolol in combating ROP can only be assessed in a large, multicenter randomized controlled trial involving hospitals caring for extremely preterm infants of diverse origin."
+        }
+      ],
+      "name": "Propranolol (oral)",
+      "use": "Being studied to prevent ROP from becoming severe",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Conbercept is a drug being studied for treating ROP. A trial is studying the best dose and its safety.",
+      "evidence": [
+        {
+          "src": "S51",
+          "quote": "Evaluating the Optimal Effective Dose and Safety of Conbercept in Treating Retinopathy of Prematurity (ROP)"
+        }
+      ],
+      "name": "Conbercept",
+      "use": "Being studied for the treatment of ROP",
+      "watch": "The best dose and safety are not yet established",
+      "standing": "In trials"
+    },
+    {
+      "text": "Bevacizumab is a medicine injected into the eye for stage 3+ retinopathy of prematurity. In a randomized trial of 150 infants, it reduced the need for retreatment compared with laser in zone I disease, but the trial was too small to assess safety.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "We enrolled 150 infants (total sample of 300 eyes); 143 infants survived to 54 weeks' postmenstrual age, and the 7 infants who died were not included in the primary-outcome analyses. Retinopathy of prematurity recurred in 4 infants in the bevacizumab group (6 of 140 eyes [4%]) and 19 infants in the laser-therapy group (32 of 146 eyes [22%], P=0.002). A significant treatment effect was found for zone I retinopathy of prematurity (P=0.003) but not for zone II disease (P=0.27)."
+        },
+        {
+          "src": "S19",
+          "quote": "Intravitreal bevacizumab monotherapy, as compared with conventional laser therapy, in infants with stage 3+ retinopathy of prematurity showed a significant benefit for zone I but not zone II disease. Development of peripheral retinal vessels continued after treatment with intravitreal bevacizumab, but conventional laser therapy led to permanent destruction of the peripheral retina. This trial was too small to assess safety."
+        }
+      ],
+      "name": "Bevacizumab",
+      "use": "Stage 3+ retinopathy of prematurity in zone I",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ranibizumab was approved in the European Union in 2019 for the treatment of retinopathy of prematurity in preterm infants. In a randomized trial, the 0.2 mg dose had a higher rate of treatment success than laser, though the difference did not reach statistical significance.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Based on the RAINBOW results, ranibizumab was approved in the European Union in September 2019 for the treatment of ROP in preterm infants with zone 1 (stage 1+, 2+, 3, or 3+), zone 2 (stage 3+), or AP-ROP disease."
+        },
+        {
+          "src": "S24",
+          "quote": "Treatment success occurred in 56 (80%) of 70 infants receiving ranibizumab 0·2 mg compared with 57 (75%) of 76 infants receiving ranibizumab 0·1 mg and 45 (66%) of 68 infants after laser therapy. Using a hierarchical testing strategy, compared with laser therapy the odds ratio (OR) of treatment success following ranibizumab 0·2 mg was 2·19 (95% Cl 0·99-4·82, p=0·051)"
+        }
+      ],
+      "name": "Ranibizumab",
+      "use": "Retinopathy of prematurity in preterm infants",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Scleral buckling is a surgery used when the retina has detached in advanced retinopathy of prematurity. It is considered for peripheral detachments, but the infant's thin eye wall raises a risk of perforation, and a second operation may be needed later to divide the buckle as the eye grows.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Scleral buckling has been proposed for stage 4 ROP to reduce traction and stabilize vascular activity. In eyes with peripheral detachments, in which it is difficult to handle tractional forces without removing the lens, scleral buckling is still advocated."
+        },
+        {
+          "src": "S16",
+          "quote": "However, there are risks of concern, such as a risk of perforation during the procedure as the infant sclera is thinner than the adult sclera, and an increased risk of anisometropic amblyopia by inducing myopic change. After scleral buckling is performed, a second surgery may be required to divide the buckle as the eye grows, often at 3–6 months of age."
+        }
+      ],
+      "name": "Scleral buckling",
+      "use": "Retinal detachment in advanced retinopathy of prematurity",
+      "watch": "Risk of perforation and need for a second surgery as the eye grows",
+      "standing": "In use"
+    },
+    {
+      "text": "Vitrectomy is a surgery used when the retina has detached in advanced retinopathy of prematurity. It is ideally performed for stage 4 disease in the central retina or for stage 5 disease, and studies have shown better outcomes with it than with scleral buckling for some cases. Even after successful reattachment, complications related to earlier retinopathy of prematurity can occur throughout life.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Lens-sparing vitrectomy has been ideally performed for stage 4 ROP in posterior zone 2 or zone 1, or stage 5 ROP. Several studies have shown that for zone 2, stage 4 ROP following laser treatment, outcomes are better with lens-sparing vitrectomy than primary scleral buckling."
+        },
+        {
+          "src": "S16",
+          "quote": "In stage 5 ROP, retinal reattachment is performed in infants through 2 years of age. Even after successful reattachment, complications related to earlier ROP, including rhegmatogenous retinal detachment and cataracts requiring surgery to restore or preserve vision, can occur throughout life."
+        }
+      ],
+      "name": "Pars plana vitrectomy",
+      "use": "Retinal detachment in advanced retinopathy of prematurity",
+      "watch": "Complications related to earlier retinopathy of prematurity can occur throughout life",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Children who had ROP are at higher risk of doing below grade level in school at age 8. They are also at higher risk of having a lower quality of life at age 10.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "infants with ROP are at increased risk of dysfunctions associated with non-visual disabilities such as brain damage, physical and cognitive impairment at 5 years, below-grade-level academic performance at 8 years, and lower health-related quality of life at 10 years of age."
+        }
+      ],
+      "title": "School and learning"
+    },
+    {
+      "text": "People who had ROP can have nearsightedness, astigmatism, or farsightedness. Some may have a squint or a lazy eye. Sharp vision in the centre may be reduced.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Varying degrees of refractive errors including moderate to high myopia, astigmatism, or hypermetropia after ROP have been reported at the age of 3.5–12 years."
+        },
+        {
+          "src": "S12",
+          "quote": "A large proportion of preterm infants with ROP will have residual visual loss linked to loss of photoreceptor (PR) and the integrity of the retinal pigment epithelium (RPE) in the macular region."
+        },
+        {
+          "src": "S1",
+          "quote": "Strabismus: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Amblyopia: Occasional (29-5%)."
+        }
+      ],
+      "title": "Vision and daily life"
+    },
+    {
+      "text": "People who had ROP need regular eye checks. This is because they can develop a retinal detachment later. A retinal detachment can happen even in eyes that looked good at age 10.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "New retinal detachments, even in eyes with relatively good structural findings at age 10 years, suggest value in long-term, regular follow-up of eyes that experience threshold ROP."
+        },
+        {
+          "src": "S16",
+          "quote": "Late retinal abnormalities, including peripheral lattice degeneration, retinal tears, atrophic holes, or retinal detachment, have also been reported even later in life, which can affect visual prognosis if not treated in a timely manner."
+        }
+      ],
+      "title": "Getting older"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first eye examination",
+      "qs": [
+        "What stage and zone is my baby's ROP, and does it need treatment now?",
+        "How often will my baby need eye checks, and who will do them?",
+        "What are the signs that the disease is getting worse, and how quickly would we need to act?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "What are the options for treating my baby's ROP, and what are the pros and cons of each?",
+        "If we choose an injection, how long will my baby need to be monitored, and what are the risks of the disease coming back?",
+        "If we choose laser, how much of the side vision might be affected, and will my baby need glasses later?"
+      ]
+    },
+    {
+      "when": "Planning for the long term",
+      "qs": [
+        "How often will my child need eye checks after the acute phase, and what problems should we watch for?",
+        "What support is available for my child's vision, learning, and development?",
+        "Who should we contact if my child notices a sudden change in their vision in the future?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not known which babies are at risk of the disease getting to the stage where it threatens vision. Doctors cannot predict with certainty whether a particular baby will need treatment based on the eye findings alone.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Although neovascularization can be effectively treated via retinal laser ablation, it is unknown which children are at risk of entering this vision-threatening phase of the disease."
+        },
+        {
+          "src": "S25",
+          "quote": "There exists no reliable information that allows the ophthalmologist to predict with any degree of certainty a particular infant's chances of requiring surgical treatment for retinopathy of prematurity (ROP) or of reaching an unfavorable outcome on the basis of the retinal findings at the time of the nursery examination."
+        }
+      ]
+    },
+    {
+      "text": "The long-term effects of anti-VEGF injections on the developing body of a premature baby are not known. The drug lowers the level of VEGF in the blood for at least 8 to 12 weeks. More research is needed to understand the safety of these drugs over time.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The effects of lowering systemic VEGF levels on the developing organ systems of premature infants are unknown, and there are limited long-term data on potential systemic and neurodevelopmental effects after anti-VEGF use for ROP treatment."
+        },
+        {
+          "src": "S6",
+          "quote": "given that intravitreal anti-VEGF treatment can result in systemic VEGF suppression over a period of at least 1-12 weeks, there are concerns regarding adverse effects and long-term ocular and systemic developmental consequences of anti-VEGF therapy."
+        },
+        {
+          "src": "S14",
+          "quote": "After intravitreal injection, bevacizumab can be detected in serum within 1 day, and serum VEGF levels are suppressed for at least 8 to 12 weeks."
+        }
+      ]
+    },
+    {
+      "text": "It is not fully understood how the disease progresses from the first phase (where vessel growth stops) to the second phase (where abnormal vessels grow). A clearer understanding of this transition is needed to develop new treatments.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "still a clear understanding of the mechanisms implicated in the progression of ROP from phase 1 to phase 2 is needed to develop new therapeutic alternatives."
+        }
+      ]
+    }
+  ]
+}

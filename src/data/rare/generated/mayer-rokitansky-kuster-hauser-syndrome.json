@@ -1,0 +1,691 @@
+{
+  "orpha": "3109",
+  "slug": "mayer-rokitansky-kuster-hauser-syndrome",
+  "name": "Mayer-Rokitansky-Küster-Hauser syndrome",
+  "synonyms": [
+    "MRKH syndrome",
+    "Rokitansky syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S2": {
+      "label": "Cheikhelard 2018: Surgery is not superior to dilation for the management of vaginal agenesis in Mayer-Rokitansky-Küster-Hauser syndrome: a multicenter comparative observational study in 131 patients",
+      "url": "https://doi.org/10.1016/j.ajog.2018.07.015",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Wagner 2016: Treatment management during the adolescent transition period of girls and young women with Mayer-Rokitansky-Küster-Hauser syndrome (MRKHS): a systematic literature review",
+      "url": "https://doi.org/10.1186/s13023-016-0536-6",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Herlin 2020: Mayer-Rokitansky-Küster-Hauser (MRKH) syndrome: a comprehensive update",
+      "url": "https://doi.org/10.1186/s13023-020-01491-9",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Triantafyllidi 2022: Identification of Genetic Causes in Mayer-Rokitansky-Küster-Hauser (MRKH) Syndrome: A Systematic Review of the Literature",
+      "url": "https://doi.org/10.3390/children9070961",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Tsarna 2022: The impact of Mayer-Rokitansky-Küster-Hauser Syndrome on Psychology, Quality of Life, and Sexual Life of Patients: A Systematic Review",
+      "url": "https://doi.org/10.3390/children9040484",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Martens 2024: Laparoscopic Davydov vs. laparoscopic Vecchietti neovaginoplasty in women with Mayer-Rokitansky-Küster-Hauser syndrome; a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1016/j.fertnstert.2023.12.015",
+      "kind": "review"
+    },
+    "S26": {
+      "label": "Heller-Boersma 2007: A randomized controlled trial of a cognitive-behavioural group intervention versus waiting-list control for women with uterovaginal agenesis (Mayer-Rokitansky-Küster-Hauser syndrome: MRKH)",
+      "url": "https://doi.org/10.1093/humrep/dem167",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Kang 2020: Sexual function and quality of life after the creation of a neovagina in women with Mayer-Rokitansky-Küster-Hauser syndrome: comparison of vaginal dilation and surgical procedures",
+      "url": "https://doi.org/10.1016/j.fertnstert.2020.01.017",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Mayer-Rokitansky-Küster-Hauser syndrome is a rare condition present from birth where the womb and upper vagina do not develop. People with it have normal ovaries and hormones, so they look and develop like other girls at puberty but do not get periods.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Mayer-Rokitansky-Küster-Hauser (MRKH) syndrome, also referred to as Müllerian aplasia, is a congenital disorder characterized by aplasia of the uterus and upper part of the vagina in females with normal secondary sex characteristics and a normal female karyotype (46,XX)."
+      },
+      {
+        "src": "S7",
+        "quote": "This is characterized by the congenital absence of the uterus and the upper 2/3 the vagina with a normal 46,XX karyotype and a normal, age-appropriate hormone profile, since functional ovaries are present. Therefore, the development of secondary sexual characteristics occurs normally and thus the diagnosis MRKHS is generally made late, at the beginning of puberty due to the lack of onset of menstruation (primary amenorhhea) or, seldom, due to the impossibility of sexual intercourse."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Mayer-Rokitansky-Küster-Hauser (MRKH) syndrome is a congenital condition in which the uterus and upper vagina are absent or underdeveloped in people with a normal female chromosome pattern (46,XX). The external body and breasts develop normally, and puberty and secondary sexual characteristics develop as expected. The condition is divided into two types: type I, which involves only the reproductive tract, and type II, which includes other abnormalities such as kidney, bone, ear, or heart problems.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Mayer-Rokitansky-Küster-Hauser (MRKH) syndrome [ICD-10 Q51.0/Q52.0; OMIM %277000/%601076; ORPHA 3109], also referred to as Müllerian aplasia or congenital absence of the uterus and vagina, is a congenital disorder characterized by agenesis or aplasia of the uterus and upper part of the vagina in females with a normal female karyotype (46,XX) (Fig. )."
+        },
+        {
+          "src": "S10",
+          "quote": "The external genitalia appear normal and the patients typically have a normal reproductive endocrine function and reach puberty showing normal signs of thelarche and pubarche."
+        },
+        {
+          "src": "S10",
+          "quote": "MRKH syndrome is classified as type I (isolated uterovaginal aplasia) or type II (associated with extragenital manifestations). Extragenital anomalies typically include renal, skeletal, ear, or cardiac malformations."
+        }
+      ]
+    },
+    {
+      "text": "The condition is usually discovered during adolescence when a girl does not start menstruating, a situation called primary amenorrhea. The estimated frequency is about 1 in 5,000 female births.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Patients typically present with primary amenorrhea during adolescence and MRKH syndrome has been reported in ~ 16% of patients with primary amenorrhea, thus considered the second most common cause hereof after ovarian failure."
+        },
+        {
+          "src": "S10",
+          "quote": "The prevalence of MRKH syndrome is generally considered to be in 1 in 5000 live female births but it remains poorly investigated."
+        }
+      ]
+    },
+    {
+      "text": "Kidney problems are the most common associated feature, occurring in about 30 to 40 percent of people with the syndrome. These can include a missing kidney, a kidney in the pelvis, or a horseshoe kidney. Bone problems are the second most common, affecting around 10 to 40 percent. Heart and ear problems are less frequent, each reported in fewer than 5 percent of cases.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Renal malformations are the most frequent extragenital abnormalities in MRKH syndrome occurring in ~ 30–40% in European cohorts."
+        },
+        {
+          "src": "S10",
+          "quote": "Unilateral renal agenesis (URA) is the most frequent anomaly accounting for around half of all renal malformations associated with MRKH syndrome (Fig. b)."
+        },
+        {
+          "src": "S10",
+          "quote": "Other renal malformations include pelvic kidney, duplex kidney, and horseshoe kidney (Table )."
+        },
+        {
+          "src": "S10",
+          "quote": "Anomalies of the skeleton are the second most frequent extragenital manifestations in MRKH syndrome affecting around ~ 10–40% depending on the extent of examinations performed and anomalies included (Table )."
+        },
+        {
+          "src": "S10",
+          "quote": "Cardiac abnormalities are reported in < 5% of patients (e.g. pulmonary valve stenosis, atrial septal defect). Hearing impairment including both sensorineural and conductive hearing loss (e.g. external meatus atresia, stapedial ankylosis) are generally reported in < 5%, but is not routinely examined."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause is not fully known. Some families show a pattern suggesting a genetic link, often described as autosomal dominant with incomplete penetrance. The condition causes an inability to carry a pregnancy.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The etiology of MRKH syndrome still remains unclear. Tissue patterning and organ morphogenesis in the human embryo is a complex process and result from a combination of timely cues from genetic factors, soluble morphogens, chemical factors and mechanical forces and several possible etiologies should therefore be considered at this current state of knowledge including monogenic, oligogenic, polygenic, multifactorial, and environmental factors."
+        },
+        {
+          "src": "S10",
+          "quote": "Most pedigrees suggest autosomal dominant inheritance with incomplete penetrance and this especially seems to include families with aggregation of both MRKH syndrome and renal abnormalities which in previous literature has been referred to as hereditary urogenital adysplasia."
+        },
+        {
+          "src": "S10",
+          "quote": "MRKH syndrome involves absolute uterine factor infertility and until recently, the only option for the patients to achieve biological motherhood was through gestational surrogacy, which is prohibited in most countries."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on creating a functional vagina. Dilation is generally recommended as the first step because it is less invasive and has a high success rate. For people who wish to have a biological child, options include gestational surrogacy or uterus transplantation, the latter of which is still at an experimental phase but has resulted in live births.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Since 2002, The American College of Obstetricians and Gynecologists (ACOG) has recommended dilation therapy as first line treatment based on the high overall success rate (90–96%), being non-invasive with a low complication rate, and low costs."
+        },
+        {
+          "src": "S10",
+          "quote": "MRKH syndrome involves absolute uterine factor infertility and until recently, the only option for the patients to achieve biological motherhood was through gestational surrogacy, which is prohibited in most countries."
+        },
+        {
+          "src": "S10",
+          "quote": "It is important to point out that already at this early stage of human UTx, which is still at an experimental phase, the procedure has proved to be an effective fertility treatment with a take-home-baby rate above 80%, in patients with graft survival of more than six months after UTx (our unpublished observations)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The prevalence of MRKH syndrome is generally considered to be in 1 in 5000 live female births but it remains poorly investigated."
+        }
+      ],
+      "value": "1 in 5,000"
+    },
+    {
+      "text": "Most common associated problem",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Renal malformations are the most frequent extragenital abnormalities in MRKH syndrome occurring in ~ 30–40% in European cohorts."
+        }
+      ],
+      "value": "Kidney problems in 30-40%"
+    },
+    {
+      "text": "Typical age of referral",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Median age at referral has been reported to be 17.5 years (interquartile range: 16–19)."
+        }
+      ],
+      "value": "17.5 years"
+    },
+    {
+      "text": "First-line treatment for the vagina",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Since 2002, The American College of Obstetricians and Gynecologists (ACOG) has recommended dilation therapy as first line treatment based on the high overall success rate (90–96%), being non-invasive with a low complication rate, and low costs."
+        }
+      ],
+      "value": "Dilation"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The tubes that form the uterus and upper vagina do not develop correctly.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "MRKH syndrome is caused by either complete agenesis or aplasia of the PMDs to form the uterus and upper vagina."
+        }
+      ]
+    },
+    {
+      "text": "The ovaries form and work normally.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In MRKH syndrome, both ovaries are typically present and well-functioning."
+        }
+      ]
+    },
+    {
+      "text": "At puberty, normal hormones cause the breasts to develop and body hair to grow, but there is no uterus to shed, so no periods start.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "This is characterized by the congenital absence of the uterus and the upper 2/3 the vagina with a normal 46,XX karyotype and a normal, age-appropriate hormone profile, since functional ovaries are present. Therefore, the development of secondary sexual characteristics occurs normally and thus the diagnosis MRKHS is generally made late, at the beginning of puberty due to the lack of onset of menstruation (primary amenorhhea) or, seldom, due to the impossibility of sexual intercourse."
+        }
+      ]
+    },
+    {
+      "text": "The lack of periods, or sometimes pain or difficulty with intercourse, leads to a medical visit and diagnosis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Patients with MRKH syndrome typically present during adolescence with primary amenorrhea defined as absent menstrual periods at the age of 16 following normal puberty and development of secondary sex characteristics."
+        },
+        {
+          "src": "S10",
+          "quote": "Other complaints at referral include dyspareunia/apareunia and (cyclic) abdominal pain."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present from development in the womb.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Mayer-Rokitansky-Küster-Hauser (MRKH) syndrome [ICD-10 Q51.0/Q52.0; OMIM %277000/%601076; ORPHA 3109], also referred to as Müllerian aplasia or congenital absence of the uterus and vagina, is a congenital disorder characterized by agenesis or aplasia of the uterus and upper part of the vagina in females with a normal female karyotype (46,XX) (Fig. )."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "The condition is usually found when a girl does not get her first period by age 16.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Patients with MRKH syndrome typically present during adolescence with primary amenorrhea defined as absent menstrual periods at the age of 16 following normal puberty and development of secondary sex characteristics."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    },
+    {
+      "text": "Questions about having a biological child often arise in the mid-to-late twenties.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "After the diagnosis, the patient should be offered counseling to a specialiced center, which offers also psychological counseling to emphasize that a normal sex life will be possible after a neovagina has been created, especially as long-term results are very good but also to tell them how to deal with the problem of infertility, wich comes up normally later, at the age of mid to late twenties."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The uterus and upper vagina are missing or underdeveloped. The ovaries are usually present and work normally. Small uterine remnants may be present and can cause pain if they contain tissue that responds to hormones.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Mayer-Rokitansky-Küster-Hauser (MRKH) syndrome [ICD-10 Q51.0/Q52.0; OMIM %277000/%601076; ORPHA 3109], also referred to as Müllerian aplasia or congenital absence of the uterus and vagina, is a congenital disorder characterized by agenesis or aplasia of the uterus and upper part of the vagina in females with a normal female karyotype (46,XX) (Fig. )."
+        },
+        {
+          "src": "S10",
+          "quote": "In MRKH syndrome, both ovaries are typically present and well-functioning."
+        },
+        {
+          "src": "S10",
+          "quote": "Presence of uterine remnants have been reported in 48–95% of the patients and is associated with a risk of cyclic (catamenial) abdominal pain due to the presence of active endometrium."
+        }
+      ],
+      "part": "Reproductive system",
+      "name": "Reproductive system"
+    },
+    {
+      "text": "About 30 to 40 percent of people have kidney problems. These can include a missing kidney, a kidney in the pelvis, or a horseshoe kidney.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Renal malformations are the most frequent extragenital abnormalities in MRKH syndrome occurring in ~ 30–40% in European cohorts."
+        },
+        {
+          "src": "S10",
+          "quote": "Unilateral renal agenesis (URA) is the most frequent anomaly accounting for around half of all renal malformations associated with MRKH syndrome (Fig. b)."
+        },
+        {
+          "src": "S10",
+          "quote": "Other renal malformations include pelvic kidney, duplex kidney, and horseshoe kidney (Table )."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Bone problems, especially of the spine such as scoliosis or fused vertebrae, occur in about 10 to 40 percent of people.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Anomalies of the skeleton are the second most frequent extragenital manifestations in MRKH syndrome affecting around ~ 10–40% depending on the extent of examinations performed and anomalies included (Table )."
+        },
+        {
+          "src": "S10",
+          "quote": "Skeletal anomalies typically involve the axial skeleton (e.g. scoliosis, Klippel-Feil anomaly, hemivertebrae, rib aplasia etc.) and more rarely the extremities."
+        }
+      ],
+      "part": "Skeleton",
+      "name": "Skeleton"
+    },
+    {
+      "text": "Heart defects and hearing problems are less common, each reported in fewer than 5 percent of cases.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Cardiac abnormalities are reported in < 5% of patients (e.g. pulmonary valve stenosis, atrial septal defect). Hearing impairment including both sensorineural and conductive hearing loss (e.g. external meatus atresia, stapedial ankylosis) are generally reported in < 5%, but is not routinely examined."
+        }
+      ],
+      "part": "Heart and ears",
+      "name": "Heart and ears"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is usually found when a girl does not get her first period. A doctor will examine the person and use an ultrasound to look at the pelvis. An MRI is the best test to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Patients with MRKH syndrome typically present during adolescence with primary amenorrhea defined as absent menstrual periods at the age of 16 following normal puberty and development of secondary sex characteristics."
+        },
+        {
+          "src": "S10",
+          "quote": "Physical examination is carried out which may include examination of external genitalia and examination of the introitus/vagina with respect to the patient’s age and motivation (should be avoided in prepubertal adolescents)."
+        },
+        {
+          "src": "S10",
+          "quote": "Transperineal or transabdominal ultrasonography (US) is performed revealing the absence of the uterus and presence of ovaries."
+        },
+        {
+          "src": "S10",
+          "quote": "Magnetic resonance imaging (MRI) of the internal genitalia is considered the golden standard method for the diagnosis of uterovaginal agenesis in MRKH syndrome and should always be performed when available."
+        }
+      ]
+    },
+    {
+      "text": "A chromosome test is done to confirm the person has a typical female pattern (46,XX). This is important to rule out other conditions that can look similar, such as complete androgen insensitivity syndrome.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Chromosomal analysis by G/Q-banding is often performed to confirm normal female karyotype (46,XX)."
+        },
+        {
+          "src": "S10",
+          "quote": "In doubt of these differential diagnoses, chromosomal analysis is useful and should be considered in order to differentiate MRKH syndrome from 46,XY DSDs."
+        }
+      ]
+    },
+    {
+      "text": "Because the body looks normal on the outside, the condition can be mistaken for other problems. In some studies, up to 40 percent of people were given the wrong diagnosis at first.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "On physical examination, patients have normal breast development, normal secondary sexual body proportions, body hair, and hymenal tissue, which is one of the reasons for misdiagnosis up to 40 % at the first contact to a physician."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition also causes a missing uterus and a short vagina, but the person has male chromosomes (46,XY). A chromosome test tells them apart.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Complete androgen insensitivity syndrome (CAIS, also referred to as Morris syndrome) which is an X-linked disorder affecting genetically males (46,XY) caused by hemizygous mutations in the androgen receptor gene, AR (OMIM #300068). These patients have normal female appearance, blind-ending vagina and absent uterus and have breast development but sparse pubic hair at puberty."
+        }
+      ],
+      "name": "Complete androgen insensitivity syndrome"
+    },
+    {
+      "text": "These can look like a missing vagina but an ultrasound will show a canal and possibly a collection of blood behind the blockage.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Vaginal agenesis is occasionally misinterpreted as imperforate hymen or transverse vaginal septum in which US exam will reveal a proximal vaginal canal and possibly hematocolpos."
+        }
+      ],
+      "name": "Imperforate hymen or vaginal septum"
+    },
+    {
+      "text": "In some people with underdeveloped ovaries, the uterus may not have grown during puberty, which can be mistaken for a missing uterus. Giving estrogen can sometimes make the uterus appear.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Müllerian agenesis is sometimes falsely reported in 46,XX and 45,X females with ovarian insufficiency (gonadal dysgenesis) and estrogen deficiency. However, in these patients exogenous exposure to estrogen have been reported to induce uterus development suggesting absent pubertal uterine development and not agenesis."
+        }
+      ],
+      "name": "Ovarian insufficiency"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "This is a non-surgical method where a person uses gradually larger tubes to stretch and open the vaginal space. It is recommended as the first treatment because it is not invasive and has a high success rate.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Since 2002, The American College of Obstetricians and Gynecologists (ACOG) has recommended dilation therapy as first line treatment based on the high overall success rate (90–96%), being non-invasive with a low complication rate, and low costs."
+        },
+        {
+          "src": "S10",
+          "quote": "In this method, progressive dilators are manually placed on the vaginal apex for 10–30 min one to three times a day."
+        }
+      ],
+      "name": "Vaginal dilation",
+      "use": "To create a functional vagina",
+      "watch": "It takes time and commitment.",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to create a vagina (vaginoplasty): If dilation does not work, surgery can be used. Different techniques exist, including the Davydov and Vecchietti methods. Surgery is considered a second-line option.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "ACOG recommends that surgery should be reserved for patients experiencing failure with dilation therapy and emphasizes that surgery still requires post-surgical dilation to avoid strictures."
+        },
+        {
+          "src": "S18",
+          "quote": "The operations yield comparable neovaginal length, sexual function, and complication rates. The mean FSFI scores indicate no sexual dysfunction in either group. The operative time of the Davydov method is significantly longer. There is no superiority shown for one of the surgical techniques in functional terms."
+        }
+      ],
+      "name": "Vaginoplasty",
+      "use": "To create a functional vagina if dilation fails",
+      "watch": "The new vagina still needs to be kept open with dilation.",
+      "standing": "In use"
+    },
+    {
+      "text": "This is an experimental procedure where a uterus is transplanted from a donor. It has allowed some people with the condition to carry a pregnancy and have a biological child. It requires taking medicines to stop the body rejecting the new organ.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Uterus transplantation (UTx) has now emerged as the first true infertility treatment for women with MRKH syndrome and giving them full (gestational, genetic, legal) motherhood from start."
+        },
+        {
+          "src": "S10",
+          "quote": "It is important to point out that already at this early stage of human UTx, which is still at an experimental phase, the procedure has proved to be an effective fertility treatment with a take-home-baby rate above 80%, in patients with graft survival of more than six months after UTx (our unpublished observations)."
+        },
+        {
+          "src": "S10",
+          "quote": "The immunosuppression used for the transplanted patients is standard induction therapy, similar to what is used for kidney transplantation."
+        }
+      ],
+      "name": "Uterus transplantation",
+      "use": "To allow a person to carry a pregnancy",
+      "watch": "It is an experimental procedure.",
+      "standing": "In trials"
+    },
+    {
+      "text": "This is an option for people with the condition to have a biological child. It is not legal in all countries.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Since the mid-1990s gestational surrogacy (GS), has been an alternative to gain genetic motherhood, and after adoption from the birth-giving mother, also legal motherhood."
+        },
+        {
+          "src": "S10",
+          "quote": "Gestational surrogacy is not allowed in the Nordic countries and in most other parts of the world, the reasons being ethical, religious or legal or a combination of these."
+        }
+      ],
+      "name": "Gestational surrogacy",
+      "use": "To have a biological child",
+      "watch": "It is not legal in many countries.",
+      "standing": "In use"
+    },
+    {
+      "text": "Psychological support and counseling: The diagnosis can be emotionally difficult. Talking to a psychologist or joining a support group with other people who have the condition can help with the emotional impact.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The diagnosis of MRKH syndrome may have profound psychological and/or psychosexual impact and it is a hallmark in the management to counsel the patient and support mental health upon the diagnosis and onwards in life."
+        },
+        {
+          "src": "S26",
+          "quote": "Participants allocated to group CBT showed significantly reduced psychological symptoms on the SCL-90-R and non-significant improvements on all secondary outcomes at the end of treatment and follow-up, whereas those on the waiting list remained unchanged."
+        }
+      ],
+      "name": "Psychological support",
+      "use": "To help with the emotional impact of the diagnosis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to remove uterine remnants: If small pieces of uterine tissue are present and cause pain, they can be removed by keyhole surgery (laparoscopy).",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In case of cyclic abdominal pain and endometrial activity on MRI, laparoscopy and surgical removal of the uterine remnants containing endometrium should be considered."
+        }
+      ],
+      "name": "Removal of uterine remnants",
+      "use": "To treat pain caused by uterine tissue",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Some families have more than one person affected, which suggests a genetic link. The pattern is often described as autosomal dominant with incomplete penetrance, meaning a person can inherit the change but not show any signs. The chance for a child is not a simple number because the genetics are not fully understood.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Most pedigrees suggest autosomal dominant inheritance with incomplete penetrance and this especially seems to include families with aggregation of both MRKH syndrome and renal abnormalities which in previous literature has been referred to as hereditary urogenital adysplasia."
+        },
+        {
+          "src": "S15",
+          "quote": "First-degree relatives of MRKH patients seem to have a 1–5% risk of congenital uterine anomalies as in most multifactorial disorders."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    },
+    {
+      "text": "Because the condition can be linked to kidney problems, it is a good idea to check the family history for any relatives who have had kidney issues or other birth differences.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "It is essential to obtain a detailed family history and consider radiological examinations for subtle genitourinary anomalies in relatives of the patients."
+        }
+      ],
+      "q": "Should other family members be checked?"
+    }
+  ],
+  "living": [
+    {
+      "text": "With treatment, a normal sexual life is possible. Creating a functional vagina, either by dilation or surgery, allows for intercourse. Some people may still experience pain or discomfort, and emotional factors can play a role.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "After the diagnosis, the patient should be offered counseling to a specialiced center, which offers also psychological counseling to emphasize that a normal sex life will be possible after a neovagina has been created, especially as long-term results are very good but also to tell them how to deal with the problem of infertility, wich comes up normally later, at the age of mid to late twenties."
+        },
+        {
+          "src": "S16",
+          "quote": "MRKH could also be associated with greater pain and discomfort during sexual intercourse and limitations in arousal, lubrication, and orgasm."
+        }
+      ],
+      "title": "Sexual life"
+    },
+    {
+      "text": "People with this condition cannot carry a pregnancy themselves. However, they can have a biological child through gestational surrogacy or, in some cases, uterus transplantation.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "MRKH syndrome involves absolute uterine factor infertility and until recently, the only option for the patients to achieve biological motherhood was through gestational surrogacy, which is prohibited in most countries."
+        },
+        {
+          "src": "S10",
+          "quote": "Uterus transplantation (UTx) has now emerged as the first true infertility treatment for women with MRKH syndrome and giving them full (gestational, genetic, legal) motherhood from start."
+        }
+      ],
+      "title": "Having a child"
+    },
+    {
+      "text": "The diagnosis can be a shock, especially during the sensitive time of puberty. Feelings of sadness, anxiety, or feeling different are common. Talking to a professional and connecting with others who have the condition can be very helpful.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Receiving the diagnosis, many patients experience facing overwhelming issues regarding identity, sexuality and infertility, and the importance of good caring and counselling should not be underestimated."
+        },
+        {
+          "src": "S16",
+          "quote": "MRKH could be associated with a higher prevalence of anxiety and depression symptoms and social insecurity compared with women of a similar age without the condition."
+        },
+        {
+          "src": "S10",
+          "quote": "Sharing thoughts and emotions with other patients can be valuable and group programs for women with MRKH syndrome have been reported to decrease psychological distress."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "One review says that women with MRKH syndrome make the same career choices as healthy women.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "However, one review reports that career choices do not vary between women with MRKHS and healthy women."
+        }
+      ],
+      "title": "School and work"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is dilation or surgery better for creating a vagina?",
+      "a": {
+        "text": "Some studies suggest dilation is just as good as surgery and should be tried first because it is less invasive.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Conclusion Surgery is not superior to therapeutic or intercourse dilation, bears complications, and should therefore be only a second-line treatment."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies note that surgery can create a longer vagina, though both methods lead to similar sexual function and quality of life.",
+        "evidence": [
+          {
+            "src": "S28",
+            "quote": "However, the vaginal length was significantly shorter in the dilation group (6.5 ± 2.04 cm) than in the surgery group (8.1 ± 1.59 cm)."
+          },
+          {
+            "src": "S28",
+            "quote": "Although the vaginal length was shorter in the dilation therapy group than in the surgical therapy group, sexual function and quality of life were similar between these two groups."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of MRKH syndrome does my daughter have, and what does that mean for her?",
+        "What tests do we need to check her kidneys and other parts of her body?",
+        "Who can we talk to for emotional support, and are there support groups for teenagers?"
+      ]
+    },
+    {
+      "when": "Discussing treatment",
+      "qs": [
+        "What are the pros and cons of dilation versus surgery for creating a vagina?",
+        "How long does dilation usually take, and what should we expect during the process?",
+        "If surgery is needed, which type is best for her, and what are the risks?"
+      ]
+    },
+    {
+      "when": "Thinking about the future",
+      "qs": [
+        "What are our options for having a biological child in the future?",
+        "Is uterus transplantation something we should consider, and what is involved?",
+        "How can we support her emotionally as she grows up and deals with this diagnosis?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not known.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The etiology of MRKH syndrome still remains unclear. Tissue patterning and organ morphogenesis in the human embryo is a complex process and result from a combination of timely cues from genetic factors, soluble morphogens, chemical factors and mechanical forces and several possible etiologies should therefore be considered at this current state of knowledge including monogenic, oligogenic, polygenic, multifactorial, and environmental factors."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear whether the condition affects people of different ethnic backgrounds in the same way. The two population-based studies were based on European populations.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The two studies were based on European populations and thus, it remains unknown whether the prevalence in other populations differs."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether people with the condition are more likely to have clinical depression or anxiety disorders, or just more symptoms of these conditions.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Therefore, MRKH syndrome could be associated with anxiety and depression symptoms, but it remains unknown whether clinical depression and anxiety disorders are more frequent among MRKH patients in comparison with the general population."
+        }
+      ]
+    }
+  ]
+}

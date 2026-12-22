@@ -1,0 +1,618 @@
+{
+  "orpha": "782",
+  "slug": "axenfeld-rieger-syndrome",
+  "name": "Axenfeld-Rieger syndrome",
+  "synonyms": [
+    "Axenfeld syndrome",
+    "Rieger syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:782",
+      "url": "https://www.orpha.net/en/disease/detail/782",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Radhakrishnan 2014: OLOGEN(®) implant in the management of glaucoma in an unusual case of Axenfeld-Rieger syndrome",
+      "url": "https://doi.org/10.4103/0974-620x.137170",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Cazzolla 2022: Axenfeld-Rieger syndrome: orthopedic and orthodontic management in a pediatric patient: a case report",
+      "url": "https://doi.org/10.1186/s13005-022-00329-y",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Bremond-Gignac 2026: [National protocol for the diagnosis and management of Axenfeld-Rieger syndrome: Summary for the primary care physician]",
+      "url": "https://doi.org/10.1016/j.jfo.2025.104736",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Seifi 2018: Axenfeld-Rieger syndrome",
+      "url": "https://doi.org/10.1111/cge.13148",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Michels 2023: Ophthalmological Manifestations of Axenfeld-Rieger Syndrome: Current Perspectives",
+      "url": "https://doi.org/10.2147/opth.s379853",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "French 2021: Mechanistic Insights into Axenfeld-Rieger Syndrome from Zebrafish foxc1 and pitx2 Mutants",
+      "url": "https://doi.org/10.3390/ijms221810001",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Muzyka 2023: Axenfeld-Rieger syndrome: A systematic review examining genetic, neurological, and neurovascular associations to inform screening",
+      "url": "https://doi.org/10.1016/j.heliyon.2023.e18225",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "NCT01793168: Rare Disease Patient Registry & Natural History Study - Coordination of Rare Diseases at Sanford",
+      "url": "https://clinicaltrials.gov/study/NCT01793168",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Axenfeld-Rieger syndrome is a rare inherited condition that affects the front part of the eye and can also involve the face, teeth, heart and hearing. It is passed from parent to child in an autosomal dominant pattern, and more than half of people with it develop glaucoma, which is raised pressure inside the eye.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Axenfeld-Rieger syndrome (ARS) is a clinically and genetically heterogeneous group of developmental disorders affecting primarily the anterior segment of the eye, often leading to secondary glaucoma. Patients with ARS may also present with systemic changes, including dental defects, mild craniofacial dysmorphism, and umbilical anomalies. ARS is inherited in an autosomal-dominant fashion; the underlying defect in 40% of patients is mutations in PITX2 or FOXC1."
+      },
+      {
+        "src": "S6",
+        "quote": "Vision loss is most commonly due to glaucoma, which affects more than 50% of individuals with ARS."
+      },
+      {
+        "src": "S6",
+        "quote": "Additional systemic findings, including redundant periumbilical skin, hypospadias, anal stenosis, hearing loss, skeletal anomalies, and growth retardation have all been reported with ARS."
+      },
+      {
+        "src": "S6",
+        "quote": "Although less common than the craniofacial and dental abnormalities, congenital heart defects such as aortic and mitral valve stenosis and hypoplasia of the cardiovascular outflow tracts have been found in almost one-quarter of ARS patients."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Genetic testing finds a cause in about 40 to 60 percent of cases. The two main genes are PITX2 and FOXC1. Changes in PITX2 are more often linked with face and dental problems, while changes in FOXC1 are more often linked with heart defects and hearing loss. A third type, type II, has been mapped to chromosome 13q14 but the gene has not been found. Because the same mutation can look different in different family members, a parent may have only very subtle eye changes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Mutations in the PITX2 and FOXC1 genes, which are crucial for normal embryologic development of the anterior segment and other organs affected in ARS, account for 40–60% of cases."
+        },
+        {
+          "src": "S7",
+          "quote": "DNA lesions involving PITX2 result in ARS type I, in which patients have fully penetrant ocular phenotypes often observed with craniofacial and dental anomalies. Mutations in FOXC1 result in ARS type III, defined by fully penetrant ocular phenotypes often observed with cardiovascular defects and sensorineural hearing loss. While linkage analysis supports an additional gene causing ARS type II on chromosome 13q14, no causative gene has yet been identified."
+        },
+        {
+          "src": "S6",
+          "quote": "Since ARS is inherited in an autosomal dominant pattern, biological parents of affected children should be examined as there can be phenotypic variation and eye findings may be subtle."
+        }
+      ]
+    },
+    {
+      "text": "Glaucoma is the main cause of harm. It affects more than half of people with the syndrome and is usually diagnosed in childhood, though it can appear at birth or not until adulthood. The angle of the eye is malformed, so the fluid inside the eye cannot drain properly. In young children this can make the cornea swell and enlarge, a condition called buphthalmos, and cause tears, light sensitivity and squinting. Because the angle is abnormal, the angle-opening surgeries used for ordinary childhood glaucoma, goniotomy and trabeculotomy, do not usually give long-term control. Most people will need a surgery that bypasses the angle, such as a trabeculectomy or a glaucoma drainage device, and many will need more than one operation over a lifetime.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Glaucoma secondary to the anterior segment dysgenesis is the main source of morbidity in ARS and affects more than 50% of patients."
+        },
+        {
+          "src": "S6",
+          "quote": "Elevated IOP may be present at birth or not manifest until adulthood; however, most individuals with glaucoma secondary to ARS will be diagnosed during childhood."
+        },
+        {
+          "src": "S6",
+          "quote": "children under 5–7 years of age may also show the classic signs and symptoms usually associated with primary congenital glaucoma (PCG). These include buphthalmos with increased corneal diameter and axial length, Haab's striae (breaks in Descemet’s membrane), and corneal edema, which results in photophobia, blepharospasm, and epiphora."
+        },
+        {
+          "src": "S6",
+          "quote": "This is relevant as unlike PCG, angle surgery (goniotomy and trabeculotomy) does not usually yield long-term IOP control in iridogoniodysgenesis or ARS."
+        },
+        {
+          "src": "S6",
+          "quote": "Glaucoma in ARS is often refractory to medications such that two-thirds of affected patients require at least one IOP-lowering surgery."
+        },
+        {
+          "src": "S6",
+          "quote": "As a result, the majority of patients with glaucoma secondary to ARS require angle-bypass surgery, typically trabeculectomy with anti-fibrotics or placement of a glaucoma drainage device (GDD) to achieve long-term IOP control."
+        },
+        {
+          "src": "S6",
+          "quote": "When managing glaucoma secondary to ARS, it is important to develop a well thought out strategy since most eyes will require more than one IOP-lowering surgery."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually made in infancy by an eye specialist, based on the iris and angle findings seen on a slit-lamp examination. A full paediatric assessment is needed to look for the systemic features and to separate the syndrome from the milder, eye-only Axenfeld anomaly. Genetic testing can confirm the diagnosis, but a negative result does not rule it out, because the cause is not found in many people. Care is best coordinated between a glaucoma specialist and a paediatric ophthalmologist, with referral to dentistry, cardiology and neurology as needed. Correcting glasses, treating lazy eye and squint, and controlling the eye pressure all matter for the final vision.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnosis is typically made in infancy, based on iris anomalies such as corectopia (displacement of the pupil), polycoria (multiple pupils), and iris hypoplasia. Posterior embryotoxon is frequently observed upon slit-lamp examination. Given the clinical variability, a comprehensive pediatric assessment is essential to identify systemic anomalies and distinguish Axenfeld-Rieger syndrome from the isolated Axenfeld anomaly."
+        },
+        {
+          "src": "S6",
+          "quote": "Genetic testing can help confirm the diagnosis, but lack of identification of a gene mutation does not rule out this clinical diagnosis."
+        },
+        {
+          "src": "S6",
+          "quote": "A multi-disciplinary approach including glaucoma specialists and pediatric ophthalmologists produces optimal outcomes as vision is dependent on many factors including glaucoma, refractive error, amblyopia and strabismus. Further, since ophthalmologists often make the diagnosis, it is important to refer patients with ARS to other specialists including dentistry, cardiology, and neurology."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "ARS occurs in 1 of 100,000–200,000 live births."
+        }
+      ],
+      "value": "1 in 100,000 to 200,000 live births"
+    },
+    {
+      "text": "How many people develop glaucoma",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Glaucoma secondary to the anterior segment dysgenesis is the main source of morbidity in ARS and affects more than 50% of patients."
+        }
+      ],
+      "value": "More than 50%"
+    },
+    {
+      "text": "How many people need eye surgery for the pressure",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Glaucoma in ARS is often refractory to medications such that two-thirds of affected patients require at least one IOP-lowering surgery."
+        }
+      ],
+      "value": "Two-thirds"
+    },
+    {
+      "text": "How often a gene change is found",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Mutations in the PITX2 and FOXC1 genes, which are crucial for normal embryologic development of the anterior segment and other organs affected in ARS, account for 40–60% of cases."
+        }
+      ],
+      "value": "40 to 60 percent"
+    }
+  ],
+  "urgent": [],
+  "how": [],
+  "ages": [
+    {
+      "text": "At birth or in the neonatal period, the eye findings are present, and in some babies the pressure is already high, causing a swollen, cloudy cornea.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S6",
+          "quote": "Elevated IOP may be present at birth or not manifest until adulthood; however, most individuals with glaucoma secondary to ARS will be diagnosed during childhood."
+        },
+        {
+          "src": "S6",
+          "quote": "The exception can be neonates presenting at birth with buphthalmos and corneal edema who, unless there is a known family history of ARS, are often initially misdiagnosed with PCG."
+        }
+      ],
+      "age": "Birth to infancy",
+      "title": "Birth to infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "Defects of the valves or the outflow tract are found in almost a quarter of people with the syndrome, and these need checking by a cardiologist.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Although less common than the craniofacial and dental abnormalities, congenital heart defects such as aortic and mitral valve stenosis and hypoplasia of the cardiovascular outflow tracts have been found in almost one-quarter of ARS patients."
+        },
+        {
+          "src": "S6",
+          "quote": "Further, since ophthalmologists often make the diagnosis, it is important to refer patients with ARS to other specialists including dentistry, cardiology, and neurology."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Hearing loss, usually a sensorineural type, is reported in a significant minority, and some people need a hearing aid.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "He also gave history of deafness since 10 years of age for which he has been wearing a hearing aid for the past 6 years."
+        },
+        {
+          "src": "S4",
+          "quote": "hearing impairment (partial or complete sensorineural hearing loss)"
+        }
+      ],
+      "part": "Ears and hearing",
+      "name": "Ears and hearing"
+    },
+    {
+      "text": "White matter changes, Dandy-Walker malformation and other structural findings are described, and small blood vessel problems can raise the risk of stroke, which is why brain imaging is recommended.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The most commonly described structural neurological findings were white matter abnormalities in 26 (41.3%) of studies, followed by Dandy-Walker Complex 12 (19%), and agenesis of the corpus callosum 11 (17%)."
+        },
+        {
+          "src": "S6",
+          "quote": "More recently, FOXC1 and PITX2 mutations have been associated with small cerebral vessel abnormalities that increase stroke risk such that all individuals diagnosed with ARS should undergo brain imaging."
+        }
+      ],
+      "part": "Brain and blood vessels",
+      "name": "Brain and blood vessels"
+    },
+    {
+      "text": "Extra skin around the belly button, and in boys, a low opening of the urine stream (hypospadias), are occasional features.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Redundant skin: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypospadias: Occasional (29-5%)."
+        },
+        {
+          "src": "S6",
+          "quote": "Additional systemic findings, including redundant periumbilical skin, hypospadias, anal stenosis, hearing loss, skeletal anomalies, and growth retardation have all been reported with ARS."
+        }
+      ],
+      "part": "Belly button and other",
+      "name": "Belly button and other"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A full paediatric assessment is then needed to look for the face, teeth, heart and hearing features. This is important because the syndrome can be missed if only the eyes are examined, and because the eye-only Axenfeld anomaly looks similar but has no other features.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Given the clinical variability, a comprehensive pediatric assessment is essential to identify systemic anomalies and distinguish Axenfeld-Rieger syndrome from the isolated Axenfeld anomaly."
+        },
+        {
+          "src": "S6",
+          "quote": "With the rarity of ARS, there is often under-recognition of the constellation of systemic and ocular manifestations."
+        },
+        {
+          "src": "S4",
+          "quote": "The most commonly observed systemic anomalies include: umbilical defects; craniofacial dysmorphism; dentofacial abnormalities, such as Class III malocclusion due to maxillary hypoplasia, oligodontia, dental malformations (taurodontism, root dysplasia), microdontia, hypodontia, and anodontia; hearing impairment (partial or complete sensorineural hearing loss); and cardiac anomalies, including non-congenital heart disease and mitral valve insufficiency."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can look for changes in PITX2 and FOXC1 and confirm the diagnosis, but it is not always positive. A negative result does not rule the syndrome out, because the cause is not found in many people. Parents of an affected child should also have their eyes examined, because their own changes may be very subtle.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Genetic testing can help confirm the diagnosis, but lack of identification of a gene mutation does not rule out this clinical diagnosis."
+        },
+        {
+          "src": "S6",
+          "quote": "Since ARS is inherited in an autosomal dominant pattern, biological parents of affected children should be examined as there can be phenotypic variation and eye findings may be subtle."
+        },
+        {
+          "src": "S6",
+          "quote": "Mutations in the PITX2 and FOXC1 genes, which are crucial for normal embryologic development of the anterior segment and other organs affected in ARS, account for 40–60% of cases."
+        }
+      ]
+    },
+    {
+      "text": "Babies with a swollen, cloudy cornea are often first thought to have ordinary childhood glaucoma. A careful slit-lamp and angle examination, plus a look at the face and a family history, help tell the two apart, which matters because the surgery that works for ordinary childhood glaucoma does not usually work for this one.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The exception can be neonates presenting at birth with buphthalmos and corneal edema who, unless there is a known family history of ARS, are often initially misdiagnosed with PCG. Careful slit-lamp examination and gonioscopy, if not obscured by corneal edema, can help distinguish between classic ARS and PCG."
+        },
+        {
+          "src": "S6",
+          "quote": "Examination for craniofacial abnormalities (discussed below) as well as careful assessment of past medical history, review of systems, and family history often helps to differentiate between these two entities."
+        },
+        {
+          "src": "S6",
+          "quote": "This is relevant as unlike PCG, angle surgery (goniotomy and trabeculotomy) does not usually yield long-term IOP control in iridogoniodysgenesis or ARS."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Eye drops that lower the pressure, such as aqueous suppressants, are usually tried first. They are the starting point for medical management, but the glaucoma in this syndrome is often hard to control with drops alone.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Glaucoma management typically starts with standard topical ocular anti-hypertensive medications."
+        },
+        {
+          "src": "S6",
+          "quote": "Glaucoma in ARS is often refractory to medications such that two-thirds of affected patients require at least one IOP-lowering surgery."
+        },
+        {
+          "src": "S2",
+          "quote": "Medical management is instituted for developmental glaucoma with an onset in late childhood or early adulthood, aqueous suppressants being more effective than miotics."
+        }
+      ],
+      "name": "Topical anti-glaucoma eye drops",
+      "use": "To lower the pressure inside the eye",
+      "watch": "Often not enough on their own; two-thirds of people need surgery",
+      "standing": "In use"
+    },
+    {
+      "text": "Goniotomy and trabeculotomy are angle-opening surgeries used for ordinary childhood glaucoma. In Axenfeld-Rieger syndrome they do not usually give long-term pressure control, because the problem is not only in the meshwork but also in the drainage pathways beyond it.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This is relevant as unlike PCG, angle surgery (goniotomy and trabeculotomy) does not usually yield long-term IOP control in iridogoniodysgenesis or ARS."
+        },
+        {
+          "src": "S6",
+          "quote": "This suggests that the restriction of aqueous humor outflow does not solely reside within the trabecular meshwork, but also involves downstream and alternative tracts."
+        }
+      ],
+      "name": "Goniotomy and trabeculotomy",
+      "use": "Angle-opening surgery to lower the pressure",
+      "watch": "Do not usually give long-term control in this syndrome",
+      "standing": "In use"
+    },
+    {
+      "text": "Trabeculectomy is a filtering surgery that makes a new way for the fluid to drain. It is highly effective and is typically reserved for adolescents and adults. It can be done with an anti-scarring agent such as mitomycin C, or with a collagen implant called Ologen to reduce scarring. The main risks are over- or under-drainage, bleb leaks, and a life-long risk of bleb infection, which can cause vision loss if it is not treated.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "As a result, the majority of patients with glaucoma secondary to ARS require angle-bypass surgery, typically trabeculectomy with anti-fibrotics or placement of a glaucoma drainage device (GDD) to achieve long-term IOP control."
+        },
+        {
+          "src": "S6",
+          "quote": "Trabeculectomy surgery in children and young adults requires adjunctive anti-fibrotics, usually mitomycin C, to prevent bleb scarring. While trabeculectomies avoid the use of hardware, this surgery presents post-operative challenges such as over- or under-filtration and bleb leaks that can be difficult to manage in infants and children."
+        },
+        {
+          "src": "S6",
+          "quote": "In addition, trabeculectomies carry a life-long risk of bleb-related infections that if not diagnosed and managed appropriately can result in vision loss due to endophthalmitis."
+        },
+        {
+          "src": "S6",
+          "quote": "Trabeculectomy with anti-fibrotics is also highly effective but is typically reserved for adolescents and adults."
+        },
+        {
+          "src": "S2",
+          "quote": "Ologen ® Collagen matrix (Aeon Astron Europe B.V., Leiden, The Netherlands) is a biodegradable, porcine, porous collagen implant developed to improve long-term results of trabeculectomy by reducing subconjunctival fibrosis but with reduced bleb-related complications."
+        }
+      ],
+      "name": "Trabeculectomy, with or without mitomycin C or an Ologen implant",
+      "use": "Filtering surgery to lower the pressure, typically in adolescents and adults",
+      "watch": "Over- or under-drainage, bleb leaks, and a life-long risk of bleb infection that can cause vision loss",
+      "standing": "In use"
+    },
+    {
+      "text": "A glaucoma drainage device, such as an Ahmed or Baerveldt implant, is a small tube and plate that gives the fluid a new route out. These have become the mainstay of surgery in children. The tube can be hard to place because of the iris strands, and the device can cause low pressure, a high-pressure phase, or the tube can be blocked by the floppy iris.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Thus, despite the fact that trabeculectomies are generally able to achieve lower eye pressures, GDDs have become the mainstay of angle-bypass surgery in children."
+        },
+        {
+          "src": "S6",
+          "quote": "Implantation of GDDs in ARS presents unique challenges. The iris bridging strands, especially when thick, can bleed and prevent ideal placement of the tube. In addition, the intraocular portion of the tube should be placed as far from the cornea as possible to decrease the risk of exacerbating the endothelial layer. However, this needs to be balanced with iris floppiness that can lead to tube obstruction."
+        },
+        {
+          "src": "S6",
+          "quote": "Valved GDDs, such as the Ahmed FP7 and FP8, afford immediate IOP lowering effect and less risk of hypotony. While the post-operative management is more straightforward, early outflow of aqueous humor, which is hypothesized to carry pro-inflammatory cytokines, can lead to bleb encapsulation and the hypertensive phase by 4 to 8 weeks after surgery."
+        },
+        {
+          "src": "S6",
+          "quote": "Non-valved GDDs, such as Baerveldt and Molteno implants, require either a dissolvable ligature suture or implantation in two steps as the resistance to aqueous outflow is dependent on the formation of a capsule around the GDD plate. The pressure lowering effect should be delayed for at least 3 weeks, but hypotony can still be a challenge."
+        }
+      ],
+      "name": "Glaucoma drainage device (Ahmed, Baerveldt or Molteno implant)",
+      "use": "To lower the pressure, the mainstay of surgery in children",
+      "watch": "Tube placement is hard because of iris strands; risks include low pressure, a high-pressure phase, and tube blockage",
+      "standing": "In use"
+    },
+    {
+      "text": "Ciliary body ablation, done through the wall of the eye or with an endoscope, reduces the amount of fluid the eye makes. It can help control the pressure, but it works best after a drainage device has already been put in, and if there is no good outflow the pressure can swing too low.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Ciliary body ablation, either transscleral or endoscopic, can help control IOP, but is most effective after aqueous outflow has been established with a GDD."
+        },
+        {
+          "src": "S6",
+          "quote": "However, the window between glaucoma and hypotony is slim if there is no adequate outflow. Multiple sessions of ciliary body ablation often yield minimal effect on IOP, and ultimately angle-bypass surgery may be required."
+        }
+      ],
+      "name": "Ciliary body ablation",
+      "use": "To reduce fluid production and help control the pressure",
+      "watch": "Works best after a drainage device is in place; risk of the pressure going too low",
+      "standing": "In use"
+    },
+    {
+      "text": "Glasses or contact lenses to correct the sight, patching for a lazy eye, and surgery for a squint are all part of the care. These do not treat the pressure, but they are essential for the best possible final vision, because the high short-sight and astigmatism that come with the condition can cause a lazy eye if they are not corrected.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "As a result, correction of refractive error with glasses or contact lenses, part-time occlusion and strabismus surgery may be needed to optimize visual outcomes."
+        },
+        {
+          "src": "S6",
+          "quote": "Both high myopia and astigmatism can cause bilateral amblyopia if the refractive error is left uncorrected."
+        }
+      ],
+      "name": "Glasses, contact lenses, patching and squint surgery",
+      "use": "To correct the sight and treat a lazy eye or squint",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Dental and orthodontic care, including expanding the upper jaw and straightening the teeth, is used to manage the missing and small teeth and the jaw relationship. The main difficulty is that the roots are often short and the bone is thin, which can make tooth movement risky and can lead to early tooth loss if the gums are not kept healthy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The therapy for malocclusion involved the use of the Rapid Palatal Expander (RPE) and a fixed orthodontic treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "However, the fundamental orthodontic treatment to partially respond to aesthetic needs can be problematic due to the presence of dental anomalies (short and curved roots, ankylosis and poor vertical dimension of the bone alveolar ridge)."
+        },
+        {
+          "src": "S3",
+          "quote": "These factors can determine the premature loss of tooth following periodontal disease, furthermore the maintenance of periodontal health is fundamental for implant rehabilitation in sectors with agenesis or where there has been the loss of dental elements, not easy to plan as described by Pirih et al. for the reduction of bone thickness."
+        }
+      ],
+      "name": "Dental and orthodontic treatment",
+      "use": "To manage the missing and small teeth and the jaw relationship",
+      "watch": "Short roots and thin bone make tooth movement risky and can lead to early tooth loss",
+      "standing": "In use"
+    },
+    {
+      "text": "A natural history study and patient registry, the Coordination of Rare Diseases at Sanford, is recruiting people with rare diseases to contribute health information. This is research to build up knowledge of the condition, not a treatment.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The Coordination of Rare Diseases at Sanford (CoRDS) is an international patient registry that serves as a centralized resource for rare disease research. Individuals affected by rare diseases, undiagnosed conditions, and disorders of unknown prevalence may voluntarily contribute health information to support natural history studies, participant recruitment, and other research efforts."
+        }
+      ],
+      "name": "Natural history study and patient registry (CoRDS)",
+      "use": "Research to build up knowledge of the condition",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [],
+  "living": [],
+  "differ": [
+    {
+      "q": "How common is the syndrome?",
+      "a": {
+        "text": "One source gives a point prevalence in Europe of 1 to 9 per million people.",
+        "evidence": [
+          {
+            "src": "S1",
+            "quote": "How common: Point prevalence, Europe: 1-9 / 1 000 000."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources give a prevalence of 1 in 100,000 to 200,000 live births, and one gives 1 in 50,000 to 100,000, which is a much higher rate.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "ARS occurs in 1 of 100,000–200,000 live births."
+          },
+          {
+            "src": "S7",
+            "quote": "This relatively rare disorder, with a prevalence of 1 in 50,000–100,000 live births, presents with structural defects in the ocular anterior segment leading to an early onset glaucoma in about 50% of patients."
+          }
+        ]
+      }
+    },
+    {
+      "q": "How often is a gene change found?",
+      "a": {
+        "text": "One source says the underlying defect in 40 percent of patients is a mutation in PITX2 or FOXC1.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "ARS is inherited in an autosomal-dominant fashion; the underlying defect in 40% of patients is mutations in PITX2 or FOXC1."
+          }
+        ]
+      },
+      "b": {
+        "text": "One source says these two genes account for 40 to 60 percent of cases, and another says over half of cases are linked with them.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Mutations in the PITX2 and FOXC1 genes, which are crucial for normal embryologic development of the anterior segment and other organs affected in ARS, account for 40–60% of cases."
+          },
+          {
+            "src": "S6",
+            "quote": "Over half of cases are linked with autosomal dominant mutations in either FOXC1 or PITX2 , which reflects the molecular role of these genes in regulating neural crest cell contributions to the eye, face, and heart."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About the eyes and the pressure",
+      "qs": [
+        "What is the current pressure in each eye, and how is it being controlled?",
+        "Which surgery is being considered, and what are the specific risks for my child's eyes?",
+        "How often will we need to come in for checks, and what changes should make us call you sooner?"
+      ]
+    },
+    {
+      "when": "About the rest of the body",
+      "qs": [
+        "Which other specialists does my child need to see, and how often?",
+        "What should we watch for with the heart, hearing, teeth and brain?",
+        "What does the brain imaging show, and what does it mean for the future?"
+      ]
+    },
+    {
+      "when": "About the family and the future",
+      "qs": [
+        "What are the chances of my other children, or my child's children, being affected?",
+        "Should I and my partner have our eyes examined, and what would that involve?",
+        "What genetic testing is available, and what would a result change for us?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The cause is not known in many people. Even when targeted gene panels are used, a mutation is not found in a large number of patients, so much is still to be learned about the genetics of the syndrome.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In addition, genetic testing utilizing targeted gene panels for anterior segment dysgenesis fails to identify gene mutations in many ARS patients indicating that much knowledge is still to be gained regarding the genetics of this disease."
+        }
+      ]
+    },
+    {
+      "text": "The gene for type II, which has been mapped to chromosome 13q14, has not yet been identified.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Type II ARS has been localized to 13q14, and a separate isolated case was associated with 16q24 deletion; however, the specific genes involved have yet to be identified."
+        }
+      ]
+    },
+    {
+      "text": "The exact way the fluid drainage is blocked is not fully proven. It is thought to involve pathways beyond the meshwork, but this has not been confirmed by looking at the tissue or by imaging the fluid flow.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This suggests that the restriction of aqueous humor outflow does not solely reside within the trabecular meshwork, but also involves downstream and alternative tracts. However, this has not been confirmed histologically or via aqueous humor outflow imaging."
+        }
+      ]
+    },
+    {
+      "text": "The risks of orthodontic treatment in this syndrome are not clear, because so few cases of such treatment have been reported.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In patients with ARS, the risks of orthodontic treatment have not been clear in part because few cases of orthodontic treatment have been reported."
+        }
+      ]
+    }
+  ]
+}

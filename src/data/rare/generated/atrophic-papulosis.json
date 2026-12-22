@@ -1,0 +1,489 @@
+{
+  "orpha": "656071",
+  "slug": "atrophic-papulosis",
+  "name": "Atrophic papulosis",
+  "synonyms": [
+    "Degos disease",
+    "Köhlmeier-Degos disease"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:656071",
+      "url": "https://www.orpha.net/en/disease/detail/656071",
+      "kind": "orphanet"
+    },
+    "S4": {
+      "label": "Day 2020: Juvenile dermatomyositis resembling late-stage Degos disease with gastrointestinal perforations successfully treated with combination of cyclophosphamide and rituximab: case-based review",
+      "url": "https://doi.org/10.1007/s00296-019-04495-2",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Lu 2021: Clinical and laboratory prognosticators of atrophic papulosis (Degos disease): a systematic review",
+      "url": "https://doi.org/10.1186/s13023-021-01819-z",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Hu 2018: Malignant atrophic papulosis with motor aphasia and intestinal perforation: A case report and review of published works",
+      "url": "https://doi.org/10.1111/1346-8138.14280",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Tummidi 2020: Degos disease: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s13256-020-02514-6",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Sattler 2022: Gastrointestinal Kohlmeier-Degos disease: a narrative review",
+      "url": "https://doi.org/10.1186/s13023-022-02322-9",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Robert 2023: Atrophic Papulosis",
+      "url": "https://doi.org/10.1159/000526789",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Calderón-Castrat 2017: Congenital Degos Disease: Case Report and Dermoscopic Findings",
+      "url": "https://doi.org/10.1111/pde.13096",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "NCT06923072: Baricitinib in the Treatment of Kohlmeier-Degos Disease in Patients With Neurological Involvement",
+      "url": "https://clinicaltrials.gov/study/NCT06923072",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Atrophic papulosis is a rare blood vessel disease that causes small skin bumps with a white, sunken centre and a red rim. It can stay on the skin or spread to organs, which is the dangerous form.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Degos disease is a rare vascular disorder with a cutaneous-limited form, benign atrophic papulosis (BAP), and a systemic variant, malignant atrophic papulosis (MAP)."
+      },
+      {
+        "src": "S5",
+        "quote": "Degos disease initially appears as small erythematous papules, approximately 0.5–1 cm in diameter (Fig. a, b). Subsequently, the centre depresses to form a pathognomonic, porcelain-white atrophic papule with an erythematous, telangiectatic rim."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Atrophic papulosis, also called Degos disease, is a rare condition affecting small blood vessels. It has two main forms: a benign type that stays on the skin, and a malignant type that can spread to internal organs. The cause is not fully understood, but it involves blood vessel disease, blood clotting problems, and problems with the cells lining blood vessels.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Degos disease is a rare vascular disorder with a cutaneous-limited form, benign atrophic papulosis (BAP), and a systemic variant, malignant atrophic papulosis (MAP)."
+        },
+        {
+          "src": "S9",
+          "quote": "The underlying pathogenesis of AP includes three mechanisms with vasculopathy, coagulopathy, and endothelial dysfunction."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Age it usually starts",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The first cutaneous lesions can appear at any age; however, most commonly occur between ages 20 and 50."
+        }
+      ],
+      "value": "20 to 50 years"
+    },
+    {
+      "text": "Main organs affected",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "systemic involvement predominately affected the GI tract (75%, 48/64, 3 NR) and central nervous system (CNS) (68.5%, 37/54, 13 NR)"
+        }
+      ],
+      "value": "Gut and brain"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Small blood vessels in the skin get blocked by clots.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The histologic findings classically involve wedge-shaped tissue necrosis due to thrombotic occlusion of small arteries deep in the corium"
+        }
+      ]
+    },
+    {
+      "text": "The centre of the bump sinks in and turns into a white, sunken area with a red rim.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Subsequently, the centre depresses to form a pathognomonic, porcelain-white atrophic papule with an erythematous, telangiectatic rim."
+        }
+      ]
+    },
+    {
+      "text": "In the serious form, the same blockages happen in the gut, brain, and other organs.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "MAP has been shown in the literature to primarily cause infarcts of the gastrointestinal (GI) system and central nervous system, as well as other organs such as the ocular, pulmonary, cardiovascular and renal systems."
+        }
+      ]
+    },
+    {
+      "text": "Blockages in the gut can cause a hole in the bowel, and blockages in the brain can cause a stroke.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Perforation most commonly occurs in the small intestine and often results in sepsis and death."
+        },
+        {
+          "src": "S6",
+          "quote": "The most frequent causes of death are cerebral infarction, intestinal perforation and secondary peritonitis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "It can start at any age, but most often between 20 and 50.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The first cutaneous lesions can appear at any age; however, most commonly occur between ages 20 and 50."
+        }
+      ],
+      "age": "20-50",
+      "title": "Most common start"
+    },
+    {
+      "text": "It is very rare in children, but a few cases have been reported, including one present at birth.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Pediatric Degos disease is rare, with only 36 cases reported in the medical literature."
+        },
+        {
+          "src": "S11",
+          "quote": "We report the second congenital case of Degos disease"
+        }
+      ],
+      "age": "Childhood",
+      "title": "Rare in children"
+    }
+  ],
+  "body": [
+    {
+      "text": "Small red bumps that turn into white, sunken scars with a red rim. Usually on the trunk and arms.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Degos disease initially appears as small erythematous papules, approximately 0.5–1 cm in diameter (Fig. a, b). Subsequently, the centre depresses to form a pathognomonic, porcelain-white atrophic papule with an erythematous, telangiectatic rim."
+        },
+        {
+          "src": "S5",
+          "quote": "These lesions are usually found on the trunk and upper extremities, but other locations such as palms, soles, scalp, and face are infrequently involved."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Lungs, heart, eyes, kidneys: These can also be affected, but less often.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "these were followed by lung (34.8%, 16/46, 21 NR), eye (31.1%, 14/45, 22 NR), heart (28.3%, 13/46, 21 NR), and kidney (21.1%, 8/38, 29 NR)"
+        }
+      ],
+      "part": "Other organs",
+      "name": "Other organs"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular check-ups to watch for new symptoms.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Systemic manifestations might develop suddenly or even years after the occurrence of skin lesions, indicating the need for annual follow-up."
+        }
+      ],
+      "organ": "Whole body",
+      "test": "Clinical check-up",
+      "who": "People with atrophic papulosis",
+      "start": "After diagnosis",
+      "repeat": "Annually"
+    },
+    {
+      "text": "Blood tests can show if the body is inflamed. These tests are called ESR and CRP. High levels may be linked to a condition called MAP. They may also suggest that Degos disease is affecting the whole body.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Elevated ESR or CRP is associated with MAP and may be a predictor of systemic involvement for patients with Degos disease."
+        }
+      ],
+      "organ": "Blood",
+      "test": "ESR and CRP",
+      "who": "People with atrophic papulosis",
+      "start": "After diagnosis",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The main way to find it is by looking at the skin and taking a small skin sample (biopsy).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diagnosis of atrophic papulosis is, therefore, made clinically and supported by histologic findings."
+        }
+      ]
+    },
+    {
+      "text": "The biopsy shows a wedge-shaped area of dead tissue caused by a blocked small artery.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The histologic findings classically involve wedge-shaped tissue necrosis due to thrombotic occlusion of small arteries deep in the corium"
+        }
+      ]
+    },
+    {
+      "text": "Sometimes the biopsy does not show the classic sign.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "however these are not always present, as a review of 9 cases by Su et al. demonstrated infarct and wedge-shaped necrosis only in one biopsy."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests for ESR and CRP can help check if the disease is spreading to organs. In one review, high levels were linked to the disease affecting the whole body. The chance was 2.27 times higher, and the result was statistically significant.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We found that elevations in either of erythrocyte sedimentation rate (ESR) or C-reactive protein (CRP) were associated with systemic involvement (OR 2.27, p = 0.023)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for other skin conditions that cause white scars, but the specific look of the bump is very unusual.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Although white atrophic papules characterized in MAP can present in many other diseases, systemic MAP is pathognomonic and was associated with poor outcomes."
+        }
+      ],
+      "name": "Other skin conditions"
+    },
+    {
+      "text": "It can be confused with blood clotting disorders or autoimmune diseases like lupus.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The differential diagnosis includes primary antiphospholipid syndrome or the antiphospholipid syndrome caused by systemic lupus erythematous or other connective tissue diseases."
+        }
+      ],
+      "name": "Blood clotting or autoimmune diseases"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Eculizumab is a drug that blocks part of the immune system. It is used for the serious form with gut problems. It has been shown to be the most effective therapy for this form.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The combination of eculizumab and treprostinil is presently the most effective treatment option for gastrointestinal K-D."
+        },
+        {
+          "src": "S9",
+          "quote": "Recent evidence shows that eculizumab, a complement inhibitor, is the most effective therapy in malignant AP with gastrointestinal involvement of the disease and should be combined with treprostinil to prevent relapse."
+        }
+      ],
+      "name": "Eculizumab",
+      "use": "Serious form with gut problems",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Treprostinil is used with eculizumab to help prevent the disease from coming back.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "should be combined with treprostinil to prevent relapse."
+        }
+      ],
+      "name": "Treprostinil",
+      "use": "With eculizumab to prevent relapse",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Blood thinners like aspirin or heparin are often used.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The main treatments used were single or dual antiplatelet agents (51.6%, 48/93), followed by topical or oral corticosteroids (41.9%, 39/93,), anticoagulants (21.5%, 20/93)"
+        },
+        {
+          "src": "S7",
+          "quote": "Antiplatelet agents such as aspirin, dipyridamole, and clopidogrel have been found to be effective. Acutely ill patients have been treated with heparin with success."
+        }
+      ],
+      "name": "Blood thinners",
+      "use": "To stop clots",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery is needed if the bowel has a hole. It is the only way to fix a perforation.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "For gastrointestinal tract perforation, surgical intervention is the only choice however recurrent perforations may still develop."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To fix a hole in the bowel",
+      "watch": "The hole can come back.",
+      "standing": "In use"
+    },
+    {
+      "text": "Baricitinib is a drug being tested in a trial for people with brain and spine problems from this disease.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Objective: To test a study drug (baricitinib) in people with brain and spine lesions caused by KD disease."
+        }
+      ],
+      "name": "Baricitinib",
+      "use": "Brain and spine problems",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Rituximab has been given to two of 93 patients in a systematic review of case studies, and in one case report it was combined with cyclophosphamide to treat juvenile dermatomyositis with Degos-like gastrointestinal perforations.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Rituximab 2/93 (2.2) 2/63 (3.17) 0/30 (0)"
+        },
+        {
+          "src": "S4",
+          "quote": "We report a case of juvenile dermatomyositis (JDM) resembling late-stage Degos disease with gastrointestinal perforations successfully treated with combination rituximab and cyclophosphamide therapy."
+        }
+      ],
+      "name": "Rituximab",
+      "use": "systemic disease",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance is not applicable.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "A few families have had more than one person with it, which suggests a possible genetic link.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Reports of familial clusters of the disease exist, with increased incidence in first-degree relatives, suggests a possible genetic contribution."
+        }
+      ],
+      "q": "Can it run in families?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The mild type only affects the skin. It usually has a good outlook. However, it can last for many years and may never go away.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The benign form is exclusively cutaneous and has a favorable outcome, although it may persist over years and can be lifelong."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Is my case the skin-only form or the form that can spread to organs?",
+        "What signs should I watch for that might mean the disease is spreading?",
+        "How often will I need blood tests and check-ups?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the benefits and risks of the treatment I am being offered?",
+        "What should I do if I have sudden tummy pain or weakness?",
+        "Can I have a second opinion from a specialist in rare diseases?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "Is there a clinical trial I could join?",
+        "What should I tell my family about this condition?",
+        "Who should I contact if I have new symptoms between check-ups?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the disease is not known.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the etiology of the disease remains unknown."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear why some people get the skin-only form and others get the organ form.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A critical first step is establishing how BAP differs from MAP, both from an epidemiological and biological perspective."
+        }
+      ]
+    },
+    {
+      "text": "Pregnancy might be a risk factor that speeds up the development of this disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Thus, pregnancy is possibly a risk factor to accelerate the development of this disease."
+        }
+      ]
+    }
+  ]
+}

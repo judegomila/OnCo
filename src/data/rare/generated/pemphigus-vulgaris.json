@@ -1,0 +1,666 @@
+{
+  "orpha": "704",
+  "slug": "pemphigus-vulgaris",
+  "name": "Pemphigus vulgaris",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:704",
+      "url": "https://www.orpha.net/en/disease/detail/704",
+      "kind": "orphanet"
+    },
+    "S4": {
+      "label": "Scully 1999: Pemphigus vulgaris: the manifestations and long-term management of 55 patients with oral lesions",
+      "url": "https://doi.org/10.1046/j.1365-2133.1999.02612.x",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Scully 2002: Pemphigus vulgaris: update on etiopathogenesis, oral manifestations, and management",
+      "url": "https://doi.org/10.1177/154411130201300504",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Di 2020: Pemphigus Vulgaris and Bullous Pemphigoid: Update on Diagnosis and Treatment",
+      "url": "https://doi.org/10.5826/dpc.1003a50",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Vodo 2018: The Genetics of Pemphigus Vulgaris",
+      "url": "https://doi.org/10.3389/fmed.2018.00226",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Tavakolpour 2018: Pemphigus trigger factors: special focus on pemphigus vulgaris and pemphigus foliaceus",
+      "url": "https://doi.org/10.1007/s00403-017-1790-8",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Cholera 2016: Management of Pemphigus Vulgaris",
+      "url": "https://doi.org/10.1007/s12325-016-0343-4",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Kridin 2018: Emerging treatment options for the management of pemphigus vulgaris",
+      "url": "https://doi.org/10.2147/tcrm.s142471",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Beissert 2010: Treating pemphigus vulgaris with prednisone and mycophenolate mofetil: a multicenter, randomized, placebo-controlled trial",
+      "url": "https://doi.org/10.1038/jid.2010.91",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Goebeler 2022: Treatment of pemphigus vulgaris and foliaceus with efgartigimod, a neonatal Fc receptor inhibitor: a phase II multicentre, open-label feasibility trial",
+      "url": "https://doi.org/10.1111/bjd.20782",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Chen 2020: Rituximab is an effective treatment in patients with pemphigus vulgaris and demonstrates a steroid-sparing effect",
+      "url": "https://doi.org/10.1111/bjd.18482",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Ghodsi 2012: Quality of life and psychological status of patients with pemphigus vulgaris using Dermatology Life Quality Index and General Health Questionnaires",
+      "url": "https://doi.org/10.1111/j.1346-8138.2011.01382.x",
+      "kind": "study"
+    },
+    "S43": {
+      "label": "FDA label: Truxima",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9af3ddc7-4217-417a-ac89-8704edc5bc44",
+      "kind": "label"
+    },
+    "S44": {
+      "label": "FDA label: Rituxan",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b172773b-3905-4a1c-ad95-bab4b6126563",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Pemphigus vulgaris is an autoimmune blistering disease in which the body's own antibodies attack proteins that hold skin and mouth cells together. This causes painful, slow-healing blisters and sores, most often starting in the mouth and sometimes spreading to the skin.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "PV, the most frequent and severe form of pemphigus, affects both skin and mucosal surfaces. The disease often begins in the oral mucosa with superficial, flaccid blisters that rapidly rupture, leaving slow-healing, painful, moist erosions that may make oral intake difficult and cause pain and fetor as well."
+      },
+      {
+        "src": "S11",
+        "quote": "PV, the most common subtype of the disease, is characterized by ulcerations or flaccid blisters on mucous membranes and on the skin that easily rupture to cause painful, large erosions, which do not easily heal and which, if not properly treated, can lead to serious life-threatening infections and metabolic disturbances."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pemphigus vulgaris is a chronic autoimmune blistering disease caused by pathogenic IgG autoantibodies, mainly against desmoglein 3 and sometimes desmoglein 1, which disrupt cell-to-cell adhesion in the skin and mucous membranes. This leads to acantholysis, where skin cells separate. The disease is potentially life-threatening, particularly due to complications from secondary infections.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In PDs, the production of pathogenic immunoglobulin G (IgG) autoantibodies, mainly IgG4, against the desmosomal cadherins Dsg1 and Dsg3, causes loss of epidermal keratinocyte adhesion."
+        },
+        {
+          "src": "S11",
+          "quote": "PV is traditionally considered to result from the deleterious action of circulating auto-Abs, which are directed against desmosomal components, primarily desmoglein (Dsg) 3 and Dsg1, and lead to loss of keratinocytes cell-cell adhesion within the epidermis, a phenomenon known as acantholysis."
+        },
+        {
+          "src": "S15",
+          "quote": "The severity of PV refers to its progressive course, which is often accompanied by a high catabolic state with loss of body fluids and proteins as well as by secondary bacterial and viral infections that may lead to septicemia."
+        }
+      ]
+    },
+    {
+      "text": "Doctors usually make the diagnosis by looking at three things together. First, the overall clinical picture, which includes the patient’s history and a physical examination. Second, a tissue sample examined under a microscope, called histopathology. Third, a test called direct immunofluorescence, usually done on skin near a sore, or a blood test that finds antibodies against the affected skin proteins. A biopsy of skin just next to a blister is essential. It shows a blister inside the top skin layer, caused by acantholysis. This is when skin cells separate from each other just above the bottom layer of the skin. Direct immunofluorescence of skin or mouth tissue near a sore shows IgG, a type of antibody, stuck to the edges of skin cells. A blood test called ELISA can find antibodies against two proteins, desmoglein 1 and desmoglein 3. This test is positive in over 90% of cases. It can also help track how active the disease is.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "ABDs are usually diagnosed using 3 criteria: (1) the overall clinical picture, including patient history and physical examination; (2) histopathology; and (3) a positive direct immunofluorescence (DIF) microscopy, usually performed on perilesional skin, or serological detection of autoantibodies against the involved epithelial antigens."
+        },
+        {
+          "src": "S10",
+          "quote": "The characteristic histological finding is an intraepidermal blister caused by acantholysis, which consists of the separation of keratinocytes just above the basal cell layer due to a loss of the normal cell attachment."
+        },
+        {
+          "src": "S10",
+          "quote": "Biopsy of perilesional skin or mucosa shows deposits of IgG at the keratinocyte cell membrane. IgG deposition is seen in up to 100% of patients with active disease."
+        },
+        {
+          "src": "S10",
+          "quote": "The detection of IgG autoantibodies by ELISA is positive in more than 90% of cases. The titers of serum IgG autoantibodies against Dsg1 and Dsg3 generally correlate with the extent and clinical activity of disease, and high levels of anti-Dsg1 by ELISA has a positive predictive value for skin relapses."
+        }
+      ]
+    },
+    {
+      "text": "Treatment aims to induce and maintain remission, prevent relapse, and minimize the side effects of long-term therapy. The traditional cornerstone of treatment is systemic corticosteroids, often combined with immunosuppressive adjuvants like azathioprine or mycophenolate mofetil to spare corticosteroids. More recently, rituximab, a monoclonal antibody that depletes B cells, has emerged as a highly promising therapeutic option, with trials showing it is more effective than corticosteroids alone and leads to fewer severe corticosteroid-related adverse events.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The aim of treatment in PV is to induce and maintain remission, which clinically corresponds to the cessation of new vesicle formation, healing of old erosions, and the completion of treatment tapering to maintenance doses. Subsequently, the real challenge is to prevent relapse in the long term and to avoid adverse events associated with the prolonged use of corticosteroids and immunosuppressive agents."
+        },
+        {
+          "src": "S15",
+          "quote": "For decades, systemic corticosteroids have been used as the cornerstone of management for PV."
+        },
+        {
+          "src": "S10",
+          "quote": "Rituximab, a chimeric monoclonal antibody targeting the CD20 antigen of B lymphocytes, has recently emerged as a highly promising therapeutic option for PV. Rituximab causes B-cell depletion and a subsequent reduction in pathogenic autoantibodies."
+        },
+        {
+          "src": "S24",
+          "quote": "In patients with moderate-to-severe PV, rituximab plus short-term prednisone was more effective than prednisone alone. Patients treated with rituximab had less CS exposure and were less likely to experience severe or life-threatening CS-related AEs."
+        }
+      ]
+    },
+    {
+      "text": "This disease has a strong genetic link. It is connected to certain genes in the HLA system, a group of genes that help the immune system. Two specific HLA types, HLA-DRB1*0402 and HLA-DQB1*0503, are especially common in people with the disease. These were found in studies from Spain, France, Italy, Slovakia, North America, and Brazil. The disease is more common in some ethnic groups, such as Ashkenazi Jews and people of Mediterranean origin. It is not usually passed from parent to child in a simple way. However, cases within families have been recorded, often involving a close relative. Close relatives of people with the disease are also more likely to have antibodies against it, even if they do not have the disease themselves.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The two most common PV-associated alleles are DQB1 * 0503 and DRB1 * 0402, both of which were found to associated with the disease in the Spanish, French, Italian, Slovak, North American and Brazilian populations"
+        },
+        {
+          "src": "S5",
+          "quote": "There is a fairly strong genetic background to pemphigus with linkage to HLA class II alleles. Certain ethnic groups, such as Ashkenazi Jews and those of Mediterranean origin, are especially liable to pemphigus."
+        },
+        {
+          "src": "S11",
+          "quote": "Though not common, familial cases of PV have been documented, usually involving a first-degree relative (-). Moreover, circulating PV-IgG Abs have been found more frequently in first-degree unaffected relatives of PV patients as compared with healthy controls."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "It is a rare disease, with an estimated annual incidence of 0.75 to 5 new cases per million people worldwide.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "the wide range of the worldwide annual incidence of the disease, estimated to be between 0.75 and 5 new cases per million."
+        }
+      ],
+      "value": "0.75-5 per million"
+    },
+    {
+      "text": "The disease is most frequently diagnosed between the ages of 50 and 60 in European countries, although it can be seen earlier outside of Europe.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Pemphigus is most frequently diagnosed between ages 50 and 60 in European countries, but it can be seen earlier outside of Europe."
+        }
+      ],
+      "value": "50-60 years"
+    },
+    {
+      "text": "Oral lesions are the first sign in the majority of cases.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In the majority of cases, PV initially presents with lesions on the oral mucosa."
+        }
+      ],
+      "value": "Oral mucosa"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "In pemphigus vulgaris, the immune system makes antibodies by mistake. These are mainly a type called IgG, especially a subtype called IgG4. They attack two proteins, desmoglein 1 and desmoglein 3. These proteins act like glue, holding the cells of the skin and mouth together.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In PDs, the production of pathogenic immunoglobulin G (IgG) autoantibodies, mainly IgG4, against the desmosomal cadherins Dsg1 and Dsg3, causes loss of epidermal keratinocyte adhesion."
+        }
+      ]
+    },
+    {
+      "text": "These antibodies cause the skin cells to separate from each other, a process called acantholysis. This weakens the skin and mucous membranes from within.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "PV is traditionally considered to result from the deleterious action of circulating auto-Abs, which are directed against desmosomal components, primarily desmoglein (Dsg) 3 and Dsg1, and lead to loss of keratinocytes cell-cell adhesion within the epidermis, a phenomenon known as acantholysis."
+        }
+      ]
+    },
+    {
+      "text": "The weakened layers of skin and mucous membranes form flaccid blisters that rupture easily.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "PV, the most common subtype of the disease, is characterized by ulcerations or flaccid blisters on mucous membranes and on the skin that easily rupture to cause painful, large erosions, which do not easily heal"
+        }
+      ]
+    },
+    {
+      "text": "Once the blisters break, they leave behind raw, painful, and moist erosions or ulcers that are slow to heal.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The disease often begins in the oral mucosa with superficial, flaccid blisters that rapidly rupture, leaving slow-healing, painful, moist erosions that may make oral intake difficult and cause pain and fetor as well."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Pemphigus vulgaris can begin in childhood, adulthood, or in the elderly. The age of onset can vary widely.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult, Childhood, Elderly."
+        }
+      ],
+      "age": "Childhood to Elderly",
+      "title": "Onset"
+    },
+    {
+      "text": "The disease is most frequently diagnosed in people between the ages of 50 and 60 in European countries, but it can be seen at earlier ages in other parts of the world.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Pemphigus is most frequently diagnosed between ages 50 and 60 in European countries, but it can be seen earlier outside of Europe."
+        }
+      ],
+      "age": "50-60 years",
+      "title": "Typical diagnosis age"
+    }
+  ],
+  "body": [
+    {
+      "text": "Patients typically have multiple lesions affecting mainly the buccal (cheek) and/or palatal (roof of the mouth) mucosae.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients typically had multiple lesions affecting mainly the buccal and/or palatal mucosae, and over half the patients had lesions affecting non-oral mucosal sites."
+        }
+      ],
+      "part": "Mouth",
+      "name": "Mouth"
+    },
+    {
+      "text": "Other skin areas may be affected from weeks to months later. The scalp is a common site, affected in up to 60% of patients.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Involvement of other skin areas may occur from weeks to months later. In addition to the cutaneous and mucosal surfaces of the mouth, the pharynx, vocal folds, and anogenital mucosa may also be affected. Scalp involvement is observed in up to 60% of patients."
+        }
+      ],
+      "part": "Skin and scalp",
+      "name": "Skin and scalp"
+    },
+    {
+      "text": "Other mucous membranes can also be affected, including the throat (pharynx), vocal cords, and the genital and anal areas (anogenital mucosa).",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In addition to the cutaneous and mucosal surfaces of the mouth, the pharynx, vocal folds, and anogenital mucosa may also be affected."
+        }
+      ],
+      "part": "Throat and genitals",
+      "name": "Throat and genitals"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Serum autoantibody levels are recommended to be checked at the start of treatment, after 3 months, and then every 3 to 6 months, or if there is a relapse. A decrease in these levels may help guide decisions about tapering medications.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Recommendations by an international expert panel are to check serum autoantibodies at the initiation of treatment, after 3 months and every 3–6 months, or in case of relapse."
+        },
+        {
+          "src": "S10",
+          "quote": "A decrease in the titers of circulating autoantibodies may drive tapering decisions."
+        }
+      ],
+      "organ": "Blood (autoantibodies)",
+      "test": "Serum autoantibody check",
+      "who": "All patients",
+      "start": "At initiation of treatment",
+      "repeat": "After 3 months and every 3-6 months, or in case of relapse"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is typically made by combining the clinical picture with laboratory tests. A skin or mucosal biopsy is used. The biopsy is taken from perilesional skin and examined under a microscope (histopathology) and for antibody deposits (direct immunofluorescence).",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "ABDs are usually diagnosed using 3 criteria: (1) the overall clinical picture, including patient history and physical examination; (2) histopathology; and (3) a positive direct immunofluorescence (DIF) microscopy, usually performed on perilesional skin, or serological detection of autoantibodies against the involved epithelial antigens."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests are also used to detect specific autoantibodies. The antibody profile can help predict the type of disease (e.g., mouth-only vs. skin and mouth).",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The Dsg3/Dsg1 autoantibody profile defines the clinical outcome, since PV with exclusive involvement of the mucous membranes is associated with IgG against Dsg3, while the mucocutaneous variant of PV is associated with both anti-Dsg1 and anti-Dsg3 IgG."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be delayed, particularly when the disease starts in the mouth. In one study of 55 patients with oral lesions, there was an average delay of about 6 months from the start of symptoms to a correct diagnosis, with men presenting later than women.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The present study has examined the clinical features, diagnosis and management of a cohort of 55 patients, including three adolescents, with pemphigus vulgaris predominantly affecting the oral mucosa."
+        },
+        {
+          "src": "S4",
+          "quote": "There was about a 6-month delay from the onset of symptoms until presentation for diagnosis, longer in men than in women."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "In pemphigus, the blister is within the skin layer (intraepidermal), while in bullous pemphigoid, it forms underneath the skin layer (subepidermal).",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The characteristic histological finding is an intraepidermal blister caused by acantholysis, which consists of the separation of keratinocytes just above the basal cell layer due to a loss of the normal cell attachment."
+        },
+        {
+          "src": "S10",
+          "quote": "The histopathological assessment of an early bulla shows a subepidermal blister containing a net of fibrin with a variable number of eosinophils and/or neutrophils accompanied by a dermal inflammatory infiltrate mainly consisting of eosinophils and neutrophils."
+        }
+      ],
+      "name": "Bullous pemphigoid"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Rituximab is a monoclonal antibody that targets and depletes B cells, the cells that produce the harmful autoantibodies. It is now recommended as a first-line treatment for moderate to severe pemphigus vulgaris. In a major randomized trial, rituximab plus short-term prednisone was more effective than prednisone alone, with 89% of patients achieving complete remission off therapy at 24 months compared to 34% on prednisone alone. It also reduced the total amount of steroids needed and the number of severe steroid-related side effects.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Rituximab, a chimeric monoclonal antibody targeting the CD20 antigen of B lymphocytes, has recently emerged as a highly promising therapeutic option for PV. Rituximab causes B-cell depletion and a subsequent reduction in pathogenic autoantibodies."
+        },
+        {
+          "src": "S10",
+          "quote": "Ritux 3, a prospective, open-label, randomized clinical trial investigated rituximab as first-line treatment in combination with short-term prednisone vs prednisone alone for the treatment of pemphigus. Results showed that first-line use of rituximab plus short-term prednisone for patients with pemphigus is more effective than using prednisone alone, with fewer adverse events. At month 24, 89% of 46 patients assigned to rituximab plus short-term prednisone were in complete remission off therapy vs 34% of 44 assigned to prednisone alone."
+        },
+        {
+          "src": "S10",
+          "quote": "A post hoc analysis of the enrolled patients in the Ritux 3 study showed a steroid-sparing effect of rituximab, with rituximab-treated patients having lower cumulative doses of corticosteroids and experiencing less severe or life-threatening corticosteroid-related adverse events."
+        },
+        {
+          "src": "S44",
+          "quote": "Moderate to severe Pemphigus Vulgaris (PV) in adult patients ( 1.5 )."
+        }
+      ],
+      "name": "Rituximab",
+      "use": "First-line treatment for moderate to severe pemphigus vulgaris",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Systemic corticosteroids, such as prednisone, are the traditional cornerstone of treatment. However, long-term use at high doses is associated with significant side effects.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "For decades, systemic corticosteroids have been used as the cornerstone of management for PV."
+        },
+        {
+          "src": "S15",
+          "quote": "The main drawback of this treatment remains its substantial adverse effects due to the prolonged course and the high dosages required to induce remission (discussed in greater detail further). These multiple adverse effects may even contribute to poor prognostic outcomes and death."
+        }
+      ],
+      "name": "Systemic corticosteroids (e.g., prednisone)",
+      "use": "First-line treatment to control disease activity",
+      "watch": "Long-term side effects.",
+      "standing": "In use"
+    },
+    {
+      "text": "Azathioprine is a medicine that calms the immune system. It is often used with corticosteroids. It can cause side effects in 15% to 30% of patients. It can also lower the number of blood cells made in the bone marrow. Measuring an enzyme called TPMT before starting is a promising approach to help predict the risk of side effects.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Azathioprine is one of the main adjuvants used in the treatment of PV and is recommended as a first-line adjuvant immunosuppressant, according to both the EDF and BAD guidelines."
+        },
+        {
+          "src": "S15",
+          "quote": "The safety profile of azathioprine is unfavorable, causing adverse reactions in 15%–30% of patients. Severe side effects include hematologic disturbances and myelosuppression (leukopenia, thrombocytopenia, anemia, and pancytopenia)."
+        },
+        {
+          "src": "S15",
+          "quote": "The measurement of TPMT activity before the initiation of azathioprine therapy is a promising approach for predicting both, possible toxicity and suboptimal doses of the drug."
+        }
+      ],
+      "name": "Azathioprine",
+      "use": "Adjuvant therapy to spare corticosteroids",
+      "watch": "Adverse reactions, and bone marrow suppression (low blood cell count).",
+      "standing": "In use"
+    },
+    {
+      "text": "Mycophenolate mofetil (MMF) is another immunosuppressant used as a steroid-sparing agent. It is safe, with side effects mostly affecting the stomach and intestines, such as diarrhea and nausea. In a randomized trial, it did not show a clear advantage over placebo on the primary end point, but patients on MMF responded faster and had longer-lasting responses.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "MMF is a safe steroid-sparing agent that is recommended as a first-line adjuvant immunosuppressant, based on both the EDF and BAD guidelines."
+        },
+        {
+          "src": "S15",
+          "quote": "The adverse events are predominantly gastrointestinal and include diarrhea, nausea, vomiting, and abdominal discomfort."
+        },
+        {
+          "src": "S20",
+          "quote": "Although MMF did not show an advantage on the primary end point, there seemed to be a beneficial treatment effect on several secondary end points, including time to response and duration of response."
+        }
+      ],
+      "name": "Mycophenolate mofetil (MMF)",
+      "use": "Adjuvant therapy to spare corticosteroids",
+      "watch": "Gastrointestinal side effects like diarrhea and nausea.",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravenous immunoglobulin (IVIg) is a treatment that can help control the disease, especially in people who do not respond to other treatments or cannot take immunosuppressants. It is generally considered safe, with mild side effects. It is often used as a second- or third-line option.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "IVIg is usually administered in recalcitrant disease or in case of contraindications to immunosuppressive adjuvants, and is recommended as a second-line adjuvant by the EDF guidelines and as a third-line therapy by the BAD guidelines."
+        },
+        {
+          "src": "S15",
+          "quote": "Usually, IVIg-associated adverse reactions are mild and self-limiting. The incidence of adverse effects in patients treated for autoimmune diseases is usually <1%."
+        }
+      ],
+      "name": "Intravenous immunoglobulin (IVIg)",
+      "use": "For severe or treatment-resistant disease, or when other immunosuppressants are not suitable",
+      "watch": "Side effects are usually mild.",
+      "standing": "In use"
+    },
+    {
+      "text": "Cyclophosphamide is a powerful immunosuppressant that is used only in severe, treatment-resistant cases because of its significant side effects. It can cause infertility and increase the risk of certain cancers. Its use is limited and it is not recommended as a first-line treatment.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Due to its unfavorable safety profile and associated serious adverse events, use of this agent is limited and is not recommended when patients respond to alternate adjuvants. Cyclophosphamide is rarely employed in most centers and is restricted to unresponsive or recalcitrant cases."
+        },
+        {
+          "src": "S15",
+          "quote": "Cyclophosphamide may be carcinogenic, potentially leading to transitional cell carcinoma of the bladder as a long-term and dose-dependent complication. Moreover, it was causatively implicated in temporary or, rarely, permanent gonadal disturbances, including amenorrhea, azoospermia, and infertility."
+        }
+      ],
+      "name": "Cyclophosphamide",
+      "use": "For severe, treatment-resistant disease",
+      "watch": "Serious side effects include infertility and increased risk of cancer (especially bladder cancer).",
+      "standing": "In use"
+    },
+    {
+      "text": "Topical treatments, such as corticosteroid creams or mouthwashes, are used to soothe inflammation and prevent secondary infections in the blisters and sores. They are a supportive part of care and do not treat the underlying autoimmune process.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Topical therapy of PV is essentially symptomatic and is practiced to alleviate inflammation and prevent secondary infections. Usually corticosteroids, calcineurin inhibitors or corticosteroids and antibiotics in combination are administered on the cutaneous and mucous lesions."
+        }
+      ],
+      "name": "Topical therapies (e.g., corticosteroid creams/mouthwashes)",
+      "use": "Symptomatic relief and prevention of secondary infection",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Efgartigimod is a newer drug that works by reducing the levels of harmful antibodies in the blood. In a small phase II trial, it showed early control of the disease in 90% of patients and led to complete remission in 64% of those who received prolonged treatment. It is still being studied.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "To investigate efgartigimod, an engineered Fc fragment that inhibits the activity of the neonatal Fc receptor, thereby reducing serum IgG levels, for treating pemphigus."
+        },
+        {
+          "src": "S21",
+          "quote": "Efgartigimod, as monotherapy or combined with prednisone, demonstrated early disease control in 28 of 31 (90%) patients after a median of 17 days. Optimized, prolonged treatment with efgartigimod in combination with a median dose of prednisone 0·26 mg kg -1 per day (range 0·06-0·48) led to complete clinical remission in 14 of 22 (64%) patients within 2-41 weeks."
+        }
+      ],
+      "name": "Efgartigimod",
+      "use": "For pemphigus vulgaris and foliaceus",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Pemphigus vulgaris is not usually passed from parent to child in a simple way, like some other genetic conditions. However, genes do play a strong part in who gets it. Certain genes, especially those in the HLA region, are linked to a higher chance of developing the disease. The risk depends on a mix of genetic and environmental factors.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "PV is a multifactorial disease, in which the risk of an individual to be affected with the disease is dependent on a combination of multiple genetic as well as environmental factors."
+        },
+        {
+          "src": "S11",
+          "quote": "The majority of studies regarding genetic predisposition to PV have been focused on the association between the disease and genes in the major histocompatibility complex, which is termed HLA in humans."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "Familial cases, where more than one family member is affected, are uncommon but have been documented. First-degree relatives (parents, siblings, children) of a person with pemphigus vulgaris are more likely to have other autoimmune conditions, such as type 1 diabetes or autoimmune thyroid disease, suggesting a shared genetic susceptibility to autoimmunity.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Though not common, familial cases of PV have been documented, usually involving a first-degree relative (-)."
+        },
+        {
+          "src": "S11",
+          "quote": "Compared to controls, family members of PV patients, most commonly first-degree relatives, exhibited a higher prevalence of type 1 diabetes mellitus (T1DM), autoimmune thyroid disease (AITD), and juvenile rheumatoid arthritis."
+        }
+      ],
+      "q": "What are the risks for my children or siblings?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The disease and its treatment can significantly impact quality of life. More than 77% of patients experienced anxiety and depression.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Pemphigus vulgaris with painful chronic blisters and/or erosions on skin and mucosa can impair quality of life (QOL). Therapeutic modalities in the long run can have additional negative impact."
+        },
+        {
+          "src": "S25",
+          "quote": "More than 77% of patients experienced anxiety and depression with more impaired QOL."
+        }
+      ],
+      "title": "Quality of life and mental health"
+    },
+    {
+      "text": "Pregnancy can be complicated by pemphigus vulgaris and its treatments. Some medications, such as azathioprine and cyclophosphamide, are not recommended during pregnancy due to the risk of harm to the fetus. Rituximab can also cause problems for a developing baby. Intravenous immunoglobulin (IVIg) is often considered the safest immunosuppressive option during pregnancy.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Due to evidence of teratogenic risk, azathioprine use in pregnancy is not recommended; the same recommendation applies for breastfeeding because minimal concentrations of azathioprine and its metabolites have been found in breast milk."
+        },
+        {
+          "src": "S15",
+          "quote": "Cyclophosphamide is a Pregnancy Category D drug that can lead to agenesis of the fingers and toes and an underdeveloped heart; thus, it must be avoided during pregnancy."
+        },
+        {
+          "src": "S15",
+          "quote": "Moreover, IVIg was recommended as the safest adjuvant treatment for pemphigus in pregnant women."
+        },
+        {
+          "src": "S43",
+          "quote": "Embryo-Fetal toxicity: Can cause fetal harm. Advise females of reproductive potential of the potential risk to a fetus and use of effective contraception ( 5.11 )."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Family members of people with pemphigus vulgaris are at a higher risk of developing other autoimmune conditions.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The prevalence of autoimmune conditions in family members of PV patients was also shown to be significantly increased, supporting an inherited susceptibility for autoimmunity, influenced by genetic factors."
+        }
+      ],
+      "title": "Other health conditions"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the best first-line adjuvant therapy to combine with corticosteroids?",
+      "a": {
+        "text": "The European Dermatology Forum (EDF) guidelines consider the combination of prednisolone with azathioprine or mycophenolate mofetil as second-line treatment, while rituximab is considered a third-line option.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "According to the EDF guidelines, the combination of predniso(lo)ne with azathioprine or mycophenolate mofetil (MMF) is considered as second-line treatment, whereas the combination of predniso(lo)ne with rituximab, intravenous immunoglobulin (IVIg), immunoadsorption, cyclophosphamide, dapsone, or methotrexate is considered as third-line treatment in PV."
+          }
+        ]
+      },
+      "b": {
+        "text": "The British Association of Dermatologists (BAD) guidelines advocate for the use of rituximab as a first-line adjuvant therapy. This represents a newer approach to achieving remission.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "The BAD guidelines advocate the use of azathioprine, MMF, and rituximab as first-line adjuvant therapies."
+          },
+          {
+            "src": "S10",
+            "quote": "Therefore, intravenous rituximab is now recommended as first-line option for new-onset moderate to severe pemphigus, but also for previously treated patients who do not achieve clinical remission with systemic corticosteroids and/or immunosuppressive adjuvants."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific type of pemphigus I have, and what does my antibody profile mean for my disease course?",
+        "What are the goals of treatment, and how will we measure success?",
+        "What are the potential side effects of the proposed treatment plan, and how will they be monitored?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How often will my antibody levels be checked, and how do these results guide changes to my medication?",
+        "What are the signs of a relapse, and what should I do if I notice them?",
+        "How can I manage the side effects of my medication, such as mouth sores or skin fragility, at home?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What is the long-term outlook for my condition, and is a complete remission off all medication a realistic goal?",
+        "How will this condition or its treatment affect my ability to have children in the future?",
+        "What lifestyle changes or precautions should I take to reduce my risk of infections or other complications?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact reasons why the immune system starts attacking the body's own proteins in the first place are not fully understood. While genetic and environmental factors are known to play a role, the specific triggers that initiate the disease in susceptible individuals remain a subject of ongoing research.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The exact mechanisms underlying the disease pathogenesis remain unknown and treatment is still based on immunosuppressive drugs, such as corticosteroids, which are associated with potentially significant side effects."
+        },
+        {
+          "src": "S12",
+          "quote": "Although there is no way to prevent autoimmune diseases, some factors may trigger pemphigus initiation in susceptible individuals or be exacerbated in affected patients."
+        }
+      ]
+    }
+  ]
+}

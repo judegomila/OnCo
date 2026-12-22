@@ -1,0 +1,573 @@
+{
+  "orpha": "581",
+  "slug": "mucopolysaccharidosis-type-3",
+  "name": "Mucopolysaccharidosis type 3",
+  "synonyms": [
+    "MPS3",
+    "MPSIII",
+    "Mucopolysaccharidosis type III",
+    "Sanfilippo disease",
+    "Sanfilippo syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:581",
+      "url": "https://www.orpha.net/en/disease/detail/581",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Muschol 2022: Sanfilippo syndrome: consensus guidelines for clinical care",
+      "url": "https://doi.org/10.1186/s13023-022-02484-6",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Shapiro 2019: Analysis of the caregiver burden associated with Sanfilippo syndrome type B: panel recommendations based on qualitative and quantitative data",
+      "url": "https://doi.org/10.1186/s13023-019-1150-1",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Alyazidi 2024: Current Concepts in the Management of Sanfilippo Syndrome (MPS III): A Narrative Review",
+      "url": "https://doi.org/10.7759/cureus.58023",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Heon-Roberts 2020: Molecular Bases of Neurodegeneration and Cognitive Decline, the Major Burden of Sanfilippo Disease",
+      "url": "https://doi.org/10.3390/jcm9020344",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Seker 2021: Novel therapies for mucopolysaccharidosis type III",
+      "url": "https://doi.org/10.1002/jimd.12316",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Gaffke 2018: How close are we to therapies for Sanfilippo disease?",
+      "url": "https://doi.org/10.1007/s11011-017-0111-4",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Benetó 2020: Sanfilippo Syndrome: Molecular Basis, Disease Models and Therapeutic Approaches",
+      "url": "https://doi.org/10.3390/ijms21217819",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Jakobkiewicz-Banecka 2016: Glycosaminoglycans and mucopolysaccharidosis type III",
+      "url": "https://doi.org/10.2741/4463",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Wolfenden 2017: Symptoms of Autism Spectrum Disorder (ASD) in Individuals with Mucopolysaccharide Disease Type III (Sanfilippo Syndrome): A Systematic Review",
+      "url": "https://doi.org/10.1007/s10803-017-3262-6",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Kong 2021: Global epidemiology of mucopolysaccharidosis type III (Sanfilippo syndrome): an updated systematic review and meta-analysis",
+      "url": "https://doi.org/10.1515/jpem-2020-0742",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Buhrman 2014: Natural history of Sanfilippo syndrome type A",
+      "url": "https://doi.org/10.1007/s10545-013-9661-8",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Delgadillo 2013: Natural history of Sanfilippo syndrome in Spain",
+      "url": "https://doi.org/10.1186/1750-1172-8-189",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Ghosh 2021: High dose genistein in Sanfilippo syndrome: A randomised controlled trial",
+      "url": "https://doi.org/10.1002/jimd.12407",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Piotrowska 2011: Two-year follow-up of Sanfilippo Disease patients treated with a genistein-rich isoflavone extract: assessment of effects on cognitive functions and general status of patients",
+      "url": "https://doi.org/10.12659/msm.881715",
+      "kind": "study"
+    },
+    "S40": {
+      "label": "FDA label: FAYUVI",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=996fc33a-26d3-4fae-bd0c-a2edd7764539",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Mucopolysaccharidosis type III (Sanfilippo syndrome) is a rare, inherited metabolic condition that mainly damages the brain and spinal cord, leading to a gradual loss of skills in early childhood. There is currently no cure, but one gene therapy is approved for a specific type.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Sanfilippo syndrome is a childhood-onset (1-4 years) autosomal recessive lysosomal storage disease that presents as a neurodegenerative disease by targeting the brain and spinal cord."
+      },
+      {
+        "src": "S8",
+        "quote": "MPS III or Sanfilippo disease, in particular, is characterized by early-onset severe, progressive neurodegeneration but mild somatic involvement, with patients losing milestones and previously acquired skills as the disease progresses."
+      },
+      {
+        "src": "S6",
+        "quote": "However, there is currently no approved curative medication for Sanfilippo syndrome that can effectively halt or reverse the disorder."
+      },
+      {
+        "src": "S40",
+        "quote": "FAYUVI is an adeno-associated virus (AAV) vector-based gene therapy indicated for the treatment of neurologic manifestations of mucopolysaccharidosis type IIIA (MPS IIIA, Sanfilippo syndrome type A) in pediatric patients with preserved neurodevelopmental function."
+      },
+      {
+        "src": "S2",
+        "quote": "Sanfilippo syndrome is a group of rare, complex, and progressive neurodegenerative lysosomal storage disorders that is characterized by childhood dementia."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Mucopolysaccharidosis type III (MPS III), also known as Sanfilippo syndrome, is a group of rare, progressive neurodegenerative lysosomal storage disorders. It is caused by four different genetic defects, which determine the subtypes A, B, C, and D. This leads to the accumulation of heparan sulfate in cells, which is associated with severe damage to the central nervous system.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sanfilippo syndrome is a group of rare, complex, and progressive neurodegenerative lysosomal storage disorders that is characterized by childhood dementia."
+        },
+        {
+          "src": "S10",
+          "quote": "It is classified as MPS type III, though it is caused by four different genetic defects, determining subtypes A, B, C and D."
+        },
+        {
+          "src": "S11",
+          "quote": "Sanfilippo syndrome or mucopolysaccharidosis III is a lysosomal storage disorder caused by mutations in genes responsible for the degradation of heparan sulfate, a glycosaminoglycan located in the extracellular membrane."
+        },
+        {
+          "src": "S12",
+          "quote": "Mucopolysaccharidosis type III (MPS III), or Sanfilippo syndrome, is a lysosomal storage disease in which heparan sulfate is accumulated in lysosomes, as well as outside of cells, as the primary storage material."
+        },
+        {
+          "src": "S11",
+          "quote": "Undegraded heparan sulfate molecules accumulate within lysosomes leading to cellular dysfunction and pathology in several organs, with severe central nervous system degeneration as the main phenotypical feature."
+        }
+      ]
+    },
+    {
+      "text": "The clinical course is characterised by a rapid decline in cognitive and behavioural skills, typically starting between the ages of 2 and 4 years. Children lose previously acquired skills. Somatic (body) features are generally mild, but can include coarse facial features.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Sanfilippo type A is characterized by severe hearing loss and speech delay, followed by a rapid decline in cognitive skills by 3 years of age."
+        },
+        {
+          "src": "S18",
+          "quote": "Behavioral difficulties presented between 2 and 4 years of age during a rapid period of cognitive decline."
+        },
+        {
+          "src": "S8",
+          "quote": "MPS III or Sanfilippo disease, in particular, is characterized by early-onset severe, progressive neurodegeneration but mild somatic involvement, with patients losing milestones and previously acquired skills as the disease progresses."
+        },
+        {
+          "src": "S1",
+          "quote": "Coarse facial features: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often delayed, with a median delay of 24 months from the first symptoms to a confirmed diagnosis. This is partly because early symptoms can be mistaken for autism spectrum disorder. Early diagnosis is critical, as emerging treatments are most likely to be effective before significant brain damage has occurred.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Median age at diagnosis was 35 months, with a median delay between initial symptoms to diagnosis of 24 months."
+        },
+        {
+          "src": "S14",
+          "quote": "The presence of ASD-like symptoms can result in late diagnosis or misdiagnosis of MPS III and prevent opportunities for genetic counselling and the provision of treatments."
+        },
+        {
+          "src": "S9",
+          "quote": "Lessons from animal studies and clinical trials have highlighted the importance of an early therapy before extensive neuronal loss."
+        }
+      ]
+    },
+    {
+      "text": "Management requires a multidisciplinary team to address the complex needs of the child and family. The psychological burden on caregivers is significant. Several disease-modifying therapies, including gene therapies and enzyme replacement, are in clinical trials.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical management of patients with progressive neurological decline and multisystem involvement requires a multidisciplinary team with experience in the management of neurodegenerative disorders."
+        },
+        {
+          "src": "S3",
+          "quote": "Caregiver burden remained high throughout the life of the patient and, coupled with the physical burden of daily care, had a cumulative impact that generated significant psychological stress."
+        },
+        {
+          "src": "S10",
+          "quote": "clinical trials are being conducted with enzyme replacement therapy, gene therapy, and substrate reduction therapy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The pooled global mucopolysaccharidosis III birth prevalence was 0.76 cases (95% CI: 0.57-0.96) per 100,000 live births."
+        }
+      ],
+      "value": "0.76 per 100,000 live births"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "If both parents have a nonfunctional copy of a gene linked to this condition, their children will have a 25% (1 in 4) chance of developing the disease."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Sanfilippo syndrome is a childhood-onset (1-4 years) autosomal recessive lysosomal storage disease"
+        }
+      ],
+      "value": "1 to 4 years"
+    },
+    {
+      "text": "Approved treatments",
+      "evidence": [
+        {
+          "src": "S40",
+          "quote": "FAYUVI is an adeno-associated virus (AAV) vector-based gene therapy indicated for the treatment of neurologic manifestations of mucopolysaccharidosis type IIIA (MPS IIIA, Sanfilippo syndrome type A) in pediatric patients with preserved neurodevelopmental function."
+        }
+      ],
+      "value": "One gene therapy (FAYUVI) for type A"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child inherits two faulty copies of a gene, one from each parent. This means the body cannot break down a substance called heparan sulfate.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "If both parents have a nonfunctional copy of a gene linked to this condition, their children will have a 25% (1 in 4) chance of developing the disease."
+        },
+        {
+          "src": "S11",
+          "quote": "Sanfilippo syndrome or mucopolysaccharidosis III is a lysosomal storage disorder caused by mutations in genes responsible for the degradation of heparan sulfate, a glycosaminoglycan located in the extracellular membrane."
+        }
+      ]
+    },
+    {
+      "text": "Heparan sulfate builds up inside the cells of the body, particularly in the brain and spinal cord.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Undegraded heparan sulfate molecules accumulate within lysosomes leading to cellular dysfunction and pathology in several organs, with severe central nervous system degeneration as the main phenotypical feature."
+        }
+      ]
+    },
+    {
+      "text": "This build-up causes the cells to become damaged and dysfunctional, leading to inflammation and stress within the brain.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "It emerges that this deterioration results from the dysregulation of multiple cellular pathways, leading to neuroinflammation, oxidative stress, impaired autophagy and defects in cellular signaling."
+        }
+      ]
+    },
+    {
+      "text": "As the brain cells are damaged, the child begins to lose the skills they have already learned.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "MPS III or Sanfilippo disease, in particular, is characterized by early-onset severe, progressive neurodegeneration but mild somatic involvement, with patients losing milestones and previously acquired skills as the disease progresses."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "2 to 4 years: This is when the condition usually becomes obvious. Children experience a rapid decline in thinking skills and develop behavioural difficulties.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Behavioral difficulties presented between 2 and 4 years of age during a rapid period of cognitive decline."
+        }
+      ],
+      "age": "2 to 4 years",
+      "title": "Preschool years"
+    }
+  ],
+  "body": [
+    {
+      "text": "This is the main area affected. Children experience progressive neurologic deterioration.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Central nervous system is predominantly affected in all subtypes of MPS III."
+        },
+        {
+          "src": "S1",
+          "quote": "Progressive neurologic deterioration: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "Children often develop coarse facial features and thick hair.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Coarse facial features: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Coarse hair: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face and hair",
+      "name": "Face and hair"
+    },
+    {
+      "text": "Children are prone to frequent ear infections and problems with their sinuses and lungs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Chronic otitis media: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent sinopulmonary infections: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears, nose, and throat",
+      "name": "Ears, nose, and throat"
+    },
+    {
+      "text": "Some children develop stiff joints and a curved spine.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Joint stiffness: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Bones and joints"
+    },
+    {
+      "text": "The liver and spleen can become enlarged.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Splenomegaly: Frequent (79-30%)."
+        }
+      ],
+      "part": "Liver and spleen",
+      "name": "Liver and spleen"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often delayed because early symptoms can be mistaken for other conditions, such as autism. A median delay of 24 months from the first symptoms to diagnosis has been reported.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Median age at diagnosis was 35 months, with a median delay between initial symptoms to diagnosis of 24 months."
+        },
+        {
+          "src": "S14",
+          "quote": "The presence of ASD-like symptoms can result in late diagnosis or misdiagnosis of MPS III and prevent opportunities for genetic counselling and the provision of treatments."
+        }
+      ]
+    },
+    {
+      "text": "A doctor may think the child has the condition from their symptoms and how they look. Heparan sulfate and its related substances are the most often used markers to help find the condition.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Diagnosing physicians should consider Sanfilippo syndrome in children with non-specific speech delay, behavioural abnormalities, and/or mild dysmorphic features."
+        },
+        {
+          "src": "S12",
+          "quote": "Heparan sulfate and its derivatives are the most commonly used biomarkers for diagnosis and prediction procedures."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Children with Sanfilippo syndrome can show symptoms that look like autism, such as difficulties with speech and communication. This can lead to a late diagnosis or misdiagnosis of Sanfilippo syndrome.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Results indicated that difficulties within speech, language and communication consistent with ASD were present in MPS III, whilst repetitive and restricted behaviours and interests were less widely reported."
+        },
+        {
+          "src": "S14",
+          "quote": "The presence of ASD-like symptoms can result in late diagnosis or misdiagnosis of MPS III and prevent opportunities for genetic counselling and the provision of treatments."
+        }
+      ],
+      "name": "Autism spectrum disorder"
+    },
+    {
+      "text": "Sanfilippo syndrome is characterised by severe brain involvement and milder physical features.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "MPS III or Sanfilippo disease, in particular, is characterized by early-onset severe, progressive neurodegeneration but mild somatic involvement, with patients losing milestones and previously acquired skills as the disease progresses."
+        }
+      ],
+      "name": "Other mucopolysaccharidoses"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "FAYUVI is a gene therapy. It is approved to treat the brain and nerve symptoms of Sanfilippo syndrome type A in children. The child must still have some of their normal development.",
+      "evidence": [
+        {
+          "src": "S40",
+          "quote": "FAYUVI is an adeno-associated virus (AAV) vector-based gene therapy indicated for the treatment of neurologic manifestations of mucopolysaccharidosis type IIIA (MPS IIIA, Sanfilippo syndrome type A) in pediatric patients with preserved neurodevelopmental function."
+        },
+        {
+          "src": "S40",
+          "quote": "Hepatotoxicity: Monitor liver enzymes and total bilirubin levels until 2 weeks after the corticosteroid taper is complete and as clinically indicated."
+        },
+        {
+          "src": "S40",
+          "quote": "Thrombocytopenia: Monitor platelet counts weekly for the first 4 weeks, then monthly for 6 months following infusion"
+        },
+        {
+          "src": "S40",
+          "quote": "Hypersensitivity and Infusion Reactions: Monitor during and after infusion."
+        }
+      ],
+      "name": "FAYUVI (rebisufligene etisparvovec)",
+      "use": "Neurological symptoms of Sanfilippo syndrome type A",
+      "watch": "Liver damage, low platelet counts, and infusion reactions. Liver enzymes and platelet counts must be monitored closely after treatment.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Genistein has been studied as a way to reduce the build-up of heparan sulfate. However, a randomised controlled trial has shown that it does not improve clinical outcomes in children with Sanfilippo syndrome.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "High dose genistein aglycone (160 mg/kg/day) was not associated with clinically meaningful reductions in CSF heparan sulfate and no evidence of clinical efficacy was detected."
+        },
+        {
+          "src": "S22",
+          "quote": "These data do not support the use of genistein aglycone therapy in mucopolysaccharidosis type III."
+        }
+      ],
+      "name": "Genistein",
+      "use": "To reduce the build-up of heparan sulfate",
+      "watch": "A randomised controlled trial has shown it does not improve clinical outcomes.",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "Sanfilippo syndrome is inherited in an autosomal recessive way. This means a child must inherit two faulty copies of the gene, one from each parent, to develop the condition. If both parents are carriers (have one faulty copy), there is a 1 in 4 (25%) chance with each pregnancy that their child will have the condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "If both parents have a nonfunctional copy of a gene linked to this condition, their children will have a 25% (1 in 4) chance of developing the disease."
+        }
+      ],
+      "q": "What is the chance of my other children having this condition?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition has a profound impact on family life. Caregivers face significant challenges related to the child's sleep disturbances, difficult behaviour, and communication problems. This burden can lead to significant psychological stress for parents and other family members.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Important factors contributing toward caregiver burden include sleep disturbances, impulsive and hyperactive behavior, and communication difficulties."
+        },
+        {
+          "src": "S3",
+          "quote": "Caregiver burden remained high throughout the life of the patient and, coupled with the physical burden of daily care, had a cumulative impact that generated significant psychological stress."
+        }
+      ],
+      "title": "Family life and caregiver support"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does genistein help?",
+      "a": {
+        "text": "One study suggested that a genistein-rich extract might help to slow down or improve behavioural and cognitive problems in some patients over a longer period.",
+        "evidence": [
+          {
+            "src": "S23",
+            "quote": "We conclude that the treatment of Sanfilippo patients with a genistein-rich soy isoflavone extract (called gene expression-targeted isoflavone therapy [GET IT]) may be effective in either inhibition (in some patients) or slowing down (in other patients) of behavioral and cognitive problems over a longer period."
+          }
+        ]
+      },
+      "b": {
+        "text": "However, randomised controlled trials have found that genistein, even at high doses, does not lead to any meaningful improvement in thinking or behaviour, and do not support its use.",
+        "evidence": [
+          {
+            "src": "S22",
+            "quote": "High dose genistein aglycone (160 mg/kg/day) was not associated with clinically meaningful reductions in CSF heparan sulfate and no evidence of clinical efficacy was detected."
+          },
+          {
+            "src": "S22",
+            "quote": "These data do not support the use of genistein aglycone therapy in mucopolysaccharidosis type III."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment with a specialist",
+      "qs": [
+        "What specific subtype of Sanfilippo syndrome does my child have, and how does this affect their outlook?",
+        "What are the most important things we should watch for in the next few months?",
+        "Can we be referred to a genetic counsellor to discuss testing for other family members?"
+      ]
+    },
+    {
+      "when": "When managing day-to-day care",
+      "qs": [
+        "What are the best strategies for helping my child with their sleep and behaviour problems?",
+        "How can we keep my child's ears and sinuses healthy to prevent infections?",
+        "Who can we contact for support when we are feeling overwhelmed or stressed?"
+      ]
+    },
+    {
+      "when": "When discussing treatment options",
+      "qs": [
+        "Is my child eligible for any of the new treatments currently in clinical trials?",
+        "What are the potential benefits and risks of the treatments being offered to us?",
+        "How will we know if a treatment is working, and how often will we need to be assessed?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact way in which the build-up of heparan sulfate leads to the damage seen in the brain is not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Despite being the focus of extensive research over the past years, the links between accumulation of the primary molecule, the glycosaminoglycan heparan sulfate, and the neurodegeneration seen in patients have yet to be fully elucidated."
+        },
+        {
+          "src": "S11",
+          "quote": "The exact molecular and cellular mechanisms by which impaired degradation and storage lead to cellular dysfunction and neuronal degeneration are still not fully understood."
+        }
+      ]
+    }
+  ]
+}

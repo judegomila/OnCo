@@ -1,0 +1,386 @@
+{
+  "orpha": "578",
+  "slug": "mucolipidosis-type-iv",
+  "name": "Mucolipidosis type IV",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:578",
+      "url": "https://www.orpha.net/en/disease/detail/578",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Grimm 2017: From mucolipidosis type IV to Ebola: TRPML and two-pore channels at the crossroads of endo-lysosomal trafficking and disease",
+      "url": "https://doi.org/10.1016/j.ceca.2017.04.003",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Boudewyn 2019: Current concepts in the neuropathogenesis of mucolipidosis type IV",
+      "url": "https://doi.org/10.1111/jnc.14462",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Gibson 2022: The High Association of Ophthalmic Manifestations in Individuals With Mucolipidosis Type IV",
+      "url": "https://doi.org/10.3928/01913913-20211206-03",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Amir 1987: Mucolipidosis type IV: clinical spectrum and natural history",
+      "url": "https://doi.org/10.1542/peds.79.6.953",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Schiffmann 2014: Quantitative neuroimaging in mucolipidosis type IV",
+      "url": "https://doi.org/10.1016/j.ymgme.2013.11.007",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "Misko 2022: Cross-sectional Observations on the Natural History of Mucolipidosis Type IV",
+      "url": "https://doi.org/10.1212/nxg.0000000000000662",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Mucolipidosis type IV is a rare inherited condition that affects the brain, eyes, and body. It causes severe learning difficulties, movement problems, and vision loss that usually begin in early childhood.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Mucolipidosis type IV (MLIV) is an autosomal recessive, lysosomal storage disorder causing progressively severe intellectual disability, motor and speech deficits, retinal degeneration often culminating in blindness, and systemic disease causing a shortened lifespan."
+      },
+      {
+        "src": "S5",
+        "quote": "The clinical manifestations of the disease, profound psychomotor retardation and visual impairment, appear during the first year of life."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Mucolipidosis type IV is an ultra-rare, autosomal recessive lysosomal storage disorder caused by mutations in the MCOLN1 gene. This gene encodes the protein mucolipin-1, which is essential for the proper function of the endosomal and lysosomal systems within cells. When this protein is missing or not working correctly, it leads to damage in the brain, eyes, and other organs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mucolipidosis type IV (MLIV) is an autosomal recessive, lysosomal storage disorder causing progressively severe intellectual disability, motor and speech deficits, retinal degeneration often culminating in blindness, and systemic disease causing a shortened lifespan."
+        },
+        {
+          "src": "S3",
+          "quote": "MLIV results from mutations in the gene MCOLN1 encoding the transient receptor potential channel mucolipin-1. It is an ultra-rare disease and is currently known to affect just over 100 diagnosed individuals."
+        },
+        {
+          "src": "S2",
+          "quote": "Endolysosomal ion channels such as mucolipins (TRPMLs) and two-pore channels (TPCs) play an important role in intracellular cation/calcium signaling and homeostasis and appear to critically contribute to the proper function of the endolysosomal trafficking network."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by severe intellectual disability, movement problems, and speech difficulties, as well as progressive retinal degeneration that often leads to blindness. More recent studies suggest a neurodegenerative component where motor function worsens with age, particularly during the second decade of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mucolipidosis type IV (MLIV) is an autosomal recessive, lysosomal storage disorder causing progressively severe intellectual disability, motor and speech deficits, retinal degeneration often culminating in blindness, and systemic disease causing a shortened lifespan."
+        },
+        {
+          "src": "S8",
+          "quote": "These data support a neurodegenerative component of MLIV that manifests as developmental regression in the second decade of life."
+        },
+        {
+          "src": "S8",
+          "quote": "In parallel, gross and fine motor function assessed with the BAMF and Gross Motor Function Classification System scales declined across age."
+        }
+      ]
+    },
+    {
+      "text": "Ophthalmic findings are highly characteristic and serve as important clinical indicators. In a review of 93 patients, corneal clouding was the most common finding, followed by strabismus, optic nerve pallor, and retinal dystrophy. Early diagnosis is vital for establishing a multidisciplinary management plan and providing genetic counseling.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most common ophthalmic findings reported among the 93 patients included corneal clouding (90.3%), strabismus (58.1%), optic nerve pallor (52.2%), retinal dystrophy/pigmentary changes (50.5%), and retinal vascular attenuation (38.9%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Early diagnosis of ML4 is important in forming a multidisciplinary management plan, genetic counseling strategy, and maximizing the visual development of affected individuals."
+        }
+      ]
+    },
+    {
+      "text": "Neuroimaging studies using MRI have shown that mucolipin-1 deficiency affects the entire brain. There are trends toward increased ventricular size and decreased white matter volumes. Diffusion-weighted imaging may serve as a useful biomarker for monitoring the disease.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "We conclude from these initial findings that deficiency in mucolipin-1 affects the entire brain but that there might be a selective regional cerebral neurodegenerative process in MLIV."
+        },
+        {
+          "src": "S7",
+          "quote": "There was a trend for increased cortical and subcortical gray matter volumes and increased ventricular size, while white matter and cerebellar volumes decreased."
+        },
+        {
+          "src": "S7",
+          "quote": "In addition, these data suggest that diffusion-weighted imaging might be a good biomarker for following patients with MLIV."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Specific population: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000 in specific populations"
+    },
+    {
+      "text": "Diagnosed cases",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is an ultra-rare disease and is currently known to affect just over 100 diagnosed individuals."
+        }
+      ],
+      "value": "Just over 100"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy."
+        }
+      ],
+      "value": "Infancy"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two copies of a faulty MCOLN1 gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The condition is caused by mutations in the MCOLN1 gene, which encodes the mucolipin-1 protein.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "MLIV results from mutations in the gene MCOLN1 encoding the transient receptor potential channel mucolipin-1."
+        }
+      ]
+    },
+    {
+      "text": "Without this protein, the cell's waste disposal system (the lysosome) does not work properly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Endolysosomal ion channels such as mucolipins (TRPMLs) and two-pore channels (TPCs) play an important role in intracellular cation/calcium signaling and homeostasis and appear to critically contribute to the proper function of the endolysosomal trafficking network."
+        }
+      ]
+    },
+    {
+      "text": "Cells show storage organelles, which can be seen with electron microscopy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Definitive diagnosis is made by electron microscopy which reveals storage organelles typical of the mucolipidoses."
+        }
+      ]
+    },
+    {
+      "text": "This damage leads to severe learning difficulties, movement problems, and vision loss that become apparent in early life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The clinical manifestations of the disease, profound psychomotor retardation and visual impairment, appear during the first year of life."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy: Symptoms such as developmental delay and eye problems usually appear in the first year of life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The clinical manifestations of the disease, profound psychomotor retardation and visual impairment, appear during the first year of life."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early signs"
+    },
+    {
+      "text": "Childhood: Developmental progress is very limited, with most children not reaching a developmental level beyond 12 to 15 months.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although the top developmental level was found to be 12 to 15 months in language and motor function, the course of the disease is protracted for some children, who show only a slight improvement, and others, little if any deterioration despite the early infantile onset of the disease."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Developmental plateau"
+    },
+    {
+      "text": "Adolescence: Some people may experience a loss of previously learned skills.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Finally, loss of developmental skills frequently occurred in early adolescence."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Potential regression"
+    }
+  ],
+  "body": [
+    {
+      "text": "Causes severe intellectual disability, movement problems, and speech difficulties.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mucolipidosis type IV (MLIV) is an autosomal recessive, lysosomal storage disorder causing progressively severe intellectual disability, motor and speech deficits, retinal degeneration often culminating in blindness, and systemic disease causing a shortened lifespan."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Neurological"
+    },
+    {
+      "text": "Very common problems include corneal clouding, crossed eyes (strabismus), and retinal degeneration.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most common ophthalmic findings reported among the 93 patients included corneal clouding (90.3%), strabismus (58.1%), optic nerve pallor (52.2%), retinal dystrophy/pigmentary changes (50.5%), and retinal vascular attenuation (38.9%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "People often have muscle stiffness (spasticity) that worsens with age.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Across typical patients, modified Ashworth scores demonstrated a positive age dependence illustrating worsening spasticity across the lifespan."
+        }
+      ],
+      "part": "Muscles and bones",
+      "name": "Muscles and bones"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A definitive diagnosis is made using electron microscopy, which shows specific storage materials inside cells.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Definitive diagnosis is made by electron microscopy which reveals storage organelles typical of the mucolipidoses."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with this condition require a multidisciplinary management plan, which includes a genetic counseling strategy and maximizing visual development.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Early diagnosis of ML4 is important in forming a multidisciplinary management plan, genetic counseling strategy, and maximizing the visual development of affected individuals."
+        }
+      ],
+      "title": "Daily support"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the condition static or progressive?",
+      "a": {
+        "text": "Some children show little if any deterioration despite the early onset of the disease.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Although the top developmental level was found to be 12 to 15 months in language and motor function, the course of the disease is protracted for some children, who show only a slight improvement, and others, little if any deterioration despite the early infantile onset of the disease."
+          }
+        ]
+      },
+      "b": {
+        "text": "More recent studies suggest a neurodegenerative component, with motor function worsening with age.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "These data support a neurodegenerative component of MLIV that manifests as developmental regression in the second decade of life."
+          },
+          {
+            "src": "S8",
+            "quote": "In parallel, gross and fine motor function assessed with the BAMF and Gross Motor Function Classification System scales declined across age."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific tests confirmed the diagnosis?",
+        "What are the expected changes in my child's development over the next few years?",
+        "Who should be part of our care team?"
+      ]
+    },
+    {
+      "when": "Managing symptoms",
+      "qs": [
+        "How can we best support my child's vision and learning?",
+        "What can we do to manage muscle stiffness or movement difficulties?",
+        "Are there any therapies that can help with daily activities?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What are the options for genetic testing for other family members?",
+        "What support services are available for our family?",
+        "How can we prepare for changes in my child's needs as they grow older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known whether the functional decline seen in older patients is due to a steady, progressive process or a sudden change from developmental issues to degeneration.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Whether the emergence of functional decline results from the cumulative, nonlinear interactions of steadily progressive neurodegenerative processes or reflects an inflection from impaired CNS development to degeneration is uncertain."
+        }
+      ]
+    }
+  ]
+}

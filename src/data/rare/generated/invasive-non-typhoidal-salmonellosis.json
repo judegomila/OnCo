@@ -1,0 +1,301 @@
+{
+  "orpha": "324648",
+  "slug": "invasive-non-typhoidal-salmonellosis",
+  "name": "Invasive non-typhoidal salmonellosis",
+  "synonyms": [
+    "Invasive non-typhoidal salmonella disease",
+    "iNTS disease"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:324648",
+      "url": "https://www.orpha.net/en/disease/detail/324648",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Uche 2017: A Systematic Review of the Incidence, Risk Factors and Case Fatality Rates of Invasive Nontyphoidal Salmonella (iNTS) Disease in Africa (1966 to 2014)",
+      "url": "https://doi.org/10.1371/journal.pntd.0005118",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Kim 2024: Examining geospatial and temporal distribution of invasive non-typhoidal Salmonella disease occurrence in sub-Saharan Africa: a systematic review and modelling study",
+      "url": "https://doi.org/10.1136/bmjopen-2023-080501",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Mastroeni 2016: Immunology, epidemiology and mathematical modelling towards a better understanding of invasive non-typhoidal Salmonella disease and rational vaccination approaches",
+      "url": "https://doi.org/10.1080/14760584.2016.1189330",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Invasive non-typhoidal salmonellosis is a serious infection caused by non-typhoidal Salmonella bacteria. In sub-Saharan Africa, it is a major cause of invasive bacterial infections in babies and young children. It is also a major cause in people with HIV, at any age.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Although infection most often results in self-limited acute gastroenteritis, NTS have been identified as a major cause of invasive bacterial infections in infants and young children in sub-Saharan Africa and HIV-infected individuals of all ages."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Invasive non-typhoidal salmonellosis (iNTS) is a severe bacterial infection where Salmonella bacteria enter the bloodstream. Unlike common food poisoning, which usually stays in the gut, iNTS can cause sepsis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although infection most often results in self-limited acute gastroenteritis, NTS have been identified as a major cause of invasive bacterial infections in infants and young children in sub-Saharan Africa and HIV-infected individuals of all ages."
+        },
+        {
+          "src": "S4",
+          "quote": "Invasive non-typhoidal Salmonella (iNTS) infections cause a high burden of lethal sepsis in young children and HIV patients, often associated with malaria, anaemia, malnutrition and sickle-cell disease."
+        }
+      ]
+    },
+    {
+      "text": "The disease is primarily a problem in sub-Saharan Africa, where specific strains of Salmonella have adapted to cause invasive disease. It is a leading cause of community-acquired bloodstream infections in the region.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Our review indicates that NTS have been responsible for up to 39% of community acquired blood stream infections in sub-Saharan Africa with an average CFR of 19%."
+        },
+        {
+          "src": "S3",
+          "quote": "While NTS strains circulating in other settings typically cause self-limiting foodborne diarrhoeal disease, genetic adaptations observed in the African strains resulted in increased invasive disease and possibly the establishment of a human reservoir."
+        }
+      ]
+    },
+    {
+      "text": "Risk is significantly higher in people with weakened immune systems. Key risk factors include HIV infection, malaria, anaemia, malnutrition, and being a young child.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The risk factors known to be associated with iNTS disease in Africa include HIV infection, malnutrition, malaria, young age, anaemia and rural setting."
+        },
+        {
+          "src": "S3",
+          "quote": "Impaired immunity due to young age, recent or current Plasmodium falciparum malaria infection, anaemia, malnutrition and HIV infection renders the sSA population susceptible to iNTS disease, in particular among infants and children under the age of 5 years."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is difficult because there are no specific symptoms that only point to this disease. A definitive diagnosis requires a blood or bone marrow culture. There is currently no rapid diagnostic test.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "iNTS disease is diagnosed definitively by blood or bone marrow culture, usually with low sensitivity. It is also impossible to diagnose using clinical symptoms alone due to the lack of pathognomonic features. There is currently no commercially-available rapid diagnostic test for iNTS disease."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Global burden",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Invasive NTS (iNTS) disease was estimated to have caused 535 000 cases and 77 500 deaths in 2017."
+        }
+      ],
+      "value": "535,000 cases in 2017"
+    },
+    {
+      "text": "Main cause",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Salmonella Typhimurium and Enteritidis are the major serovars implicated and together have been responsible for 91%% of the cases of iNTS disease, (where serotype was determined), reported in Africa."
+        }
+      ],
+      "value": "Typhimurium and Enteritidis"
+    },
+    {
+      "text": "Geographic focus",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "More than three-quarters of these cases and deaths occurred in sSA, where the incidence rates were estimated at 44.8 per 100 000 person-years and case fatality was estimated at 17.1%."
+        }
+      ],
+      "value": "Sub-Saharan Africa"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Salmonella bacteria that cause gastroenteritis can be caught from food or water.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Transmission of gastroenteritis-causing NTS to humans can occur by many routes, including consumption of animal food products, especially eggs, poultry, undercooked meat, produce contaminated with animal waste, contact with animals or their environment, and contaminated water."
+        }
+      ]
+    },
+    {
+      "text": "In people with weakened immunity, the risk of iNTS disease is higher.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Impaired immunity due to young age, recent or current Plasmodium falciparum malaria infection, anaemia, malnutrition and HIV infection renders the sSA population susceptible to iNTS disease, in particular among infants and children under the age of 5 years."
+        }
+      ]
+    },
+    {
+      "text": "Once in the blood, the infection can cause sepsis, which is a life-threatening reaction.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Invasive non-typhoidal Salmonella (iNTS) infections cause a high burden of lethal sepsis in young children and HIV patients, often associated with malaria, anaemia, malnutrition and sickle-cell disease."
+        }
+      ]
+    },
+    {
+      "text": "The infection can lead to death.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bacteraemia is an important cause of severe and often fatal disease globally, especially in developing countries (where it substantially contributes to childhood deaths)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infants and young children are at the highest risk, particularly those under 5 years old.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Impaired immunity due to young age, recent or current Plasmodium falciparum malaria infection, anaemia, malnutrition and HIV infection renders the sSA population susceptible to iNTS disease, in particular among infants and children under the age of 5 years."
+        }
+      ],
+      "age": "Under 5 years",
+      "title": "Young children"
+    },
+    {
+      "text": "Adults with HIV are also at high risk.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "NTS have been identified as a major cause of invasive bacterial infections in infants and young children in sub-Saharan Africa and HIV-infected individuals of all ages."
+        }
+      ],
+      "age": "All ages (with risk factors)",
+      "title": "Adults with risk factors"
+    }
+  ],
+  "body": [],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is confirmed by growing the bacteria from a blood or bone marrow sample.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "iNTS disease is diagnosed definitively by blood or bone marrow culture, usually with low sensitivity."
+        }
+      ]
+    },
+    {
+      "text": "It cannot be diagnosed by symptoms alone, as they are not unique to this disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is also impossible to diagnose using clinical symptoms alone due to the lack of pathognomonic features."
+        }
+      ]
+    },
+    {
+      "text": "There is no commercially available rapid test.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is currently no commercially-available rapid diagnostic test for iNTS disease."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "This is not a genetic disease.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this genetic?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Poor quality water supplies are an environmental risk factor. They help explain why invasive non-typhoidal salmonellosis is so common in sub-Saharan Africa.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In addition to these host risk factors, environmental risk factors for iNTS disease such as unimproved water sources contribute to the high incidence of iNTS disease in sSA."
+        }
+      ],
+      "title": "Prevention"
+    },
+    {
+      "text": "People with HIV or other immune conditions are at higher risk of iNTS disease in sub-Saharan Africa.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Impaired immunity due to young age, recent or current Plasmodium falciparum malaria infection, anaemia, malnutrition and HIV infection renders the sSA population susceptible to iNTS disease, in particular among infants and children under the age of 5 years."
+        }
+      ],
+      "title": "Risk management"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm if my child has invasive salmonella?",
+        "How long does it take to get blood culture results?",
+        "What are the signs that the infection is getting worse?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Which antibiotics are best for this type of infection?",
+        "How long will my child need to be in hospital?",
+        "What should we watch for after treatment starts?"
+      ]
+    },
+    {
+      "when": "Prevention",
+      "qs": [
+        "How can we prevent this infection at home?",
+        "Is there a vaccine available or in trials?",
+        "What should we do if another family member gets a fever?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact way the bacteria are transmitted in the community is not fully understood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The exact mechanisms of transmission of iNTS disease are currently unclear and there are no rapid diagnostic tests available for its detection."
+        }
+      ]
+    },
+    {
+      "text": "The true number of cases is unknown because there is a lack of population-based surveillance reports.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A major knowledge gap exists in the incidence of iNTS disease in Africa owing to the paucity of reports from population-based surveillance of Salmonella in Africa."
+        }
+      ]
+    }
+  ]
+}

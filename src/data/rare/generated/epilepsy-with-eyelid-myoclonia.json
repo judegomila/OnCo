@@ -1,0 +1,682 @@
+{
+  "orpha": "139431",
+  "slug": "epilepsy-with-eyelid-myoclonia",
+  "name": "Epilepsy with eyelid myoclonia",
+  "synonyms": [
+    "EMA",
+    "EMEA",
+    "Eyelid myoclonia with and without absences",
+    "Jeavons syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:139431",
+      "url": "https://www.orpha.net/en/disease/detail/139431",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Smith 2023: Management of epilepsy with eyelid myoclonia: Results of an international expert consensus panel",
+      "url": "https://doi.org/10.1111/epi.17682",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Smith 2023: Clinical presentation and evaluation of epilepsy with eyelid myoclonia: Results of an international expert consensus panel",
+      "url": "https://doi.org/10.1111/epi.17683",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Zawar 2021: Epilepsy With Eyelid Myoclonia (Jeavons Syndrome)",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2020.11.018",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Reyhani 2020: Pitfalls in the diagnosis of Jeavons syndrome: a study of 32 cases and review of the literature",
+      "url": "https://doi.org/10.1684/epd.2020.1162",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Smith 2023: A comprehensive narrative review of epilepsy with eyelid myoclonia",
+      "url": "https://doi.org/10.1016/j.eplepsyres.2023.107147",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Zawar 2020: An Overview of the Electroencephalographic (EEG) Features of Epilepsy with Eyelid Myoclonia (Jeavons Syndrome)",
+      "url": "https://doi.org/10.1080/21646821.2020.1750879",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Zawar 2020: Response to lacosamide monotherapy in a patient with medically refractory Jeavons syndrome: a case report and review of the literature",
+      "url": "https://doi.org/10.1684/epd.2020.1198",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Spurgeon 2023: Refractory Jeavons Syndrome from Birth Symptomatic to PLCB1 Mutation",
+      "url": "https://doi.org/10.1177/2329048x231183524",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Sulaiman 2024: Exploring the Genetic Landscape of Epilepsy With Eyelid Myoclonia: A Comprehensive Review on Clinical Features and Diagnostic Challenges",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2024.09.018",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Paibool 2023: Modified Atkins diet in children with epilepsy with eyelid myoclonia (Jeavons syndrome)",
+      "url": "https://doi.org/10.1016/j.yebeh.2023.109347",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Ahmed 2025: Epilepsy with eyelid myoclonia: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1016/j.jocn.2025.111535",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Striano 2008: A pilot trial of levetiracetam in eyelid myoclonia with absences (Jeavons syndrome)",
+      "url": "https://doi.org/10.1111/j.1528-1167.2007.01524.x",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Aygün 2026: Epilepsy with eyelid myoclonia beyond the classical phenotype: Longitudinal electroclinical observations in a pediatric cohort",
+      "url": "https://doi.org/10.1002/epd2.70385",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Epilepsy with eyelid myoclonia is a childhood-onset generalized epilepsy syndrome. It causes brief eyelid jerks, often with absence seizures, and is more common in girls.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "There was a strong consensus that EEM is a female predominant generalized epilepsy syndrome with onset between 3 and 12 years of age and that eyelid myoclonia must be present to make the diagnosis."
+      },
+      {
+        "src": "S4",
+        "quote": "Epilepsy with eyelid myoclonias, or Jeavons syndrome, is an idiopathic generalized epilepsy characterized by the triad of eyelid myoclonia with or without absence seizures, eyelid closure-elicited electroencephalographic (EEG) paroxysms (epileptiform discharges and/or seizures), and photosensitivity."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Epilepsy with eyelid myoclonia (EEM) is a generalized epilepsy syndrome that typically begins in childhood. It is characterized by eyelid myoclonia, which may occur with or without absence seizures, along with eye closure-induced EEG paroxysms and photosensitivity.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Epilepsy with eyelid myoclonia (EEM) is a generalized epilepsy syndrome with childhood-onset and 2:1 female predominance that consists of: 1. eyelid myoclonia with or without absence seizures, 2. eye closure induced seizures or EEG paroxysms, 3. clinical or EEG photosensitivity."
+        }
+      ]
+    },
+    {
+      "text": "The condition is frequently under-recognized and misdiagnosed. Eyelid myoclonia may go unrecognized for years before an epilepsy diagnosis is made, and the syndrome can be mistaken for other generalized epilepsies or facial tic disorders.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There was a strong consensus that eyelid myoclonia may go unrecognized for years prior to an epilepsy diagnosis."
+        },
+        {
+          "src": "S7",
+          "quote": "It is frequently underrecognized and misdiagnosed because it may be mistaken for some other type of generalized epilepsy or facial tic disorder."
+        }
+      ]
+    },
+    {
+      "text": "Fits often continue into adult life. In more than half of cases, the epilepsy does not respond to medication. No randomised controlled trials have been done in this condition. Most of the published information on treatment comes from small studies looking back at past records.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Seizures typically persist into adulthood, and drug-resistant epilepsy is reported in over 50%."
+        },
+        {
+          "src": "S6",
+          "quote": "There are no randomized controlled trials in EEM, and the management literature is largely restricted to small retrospective studies."
+        }
+      ]
+    },
+    {
+      "text": "A group of international experts agreed that valproic acid is the first treatment to try. For women who could become pregnant, levetiracetam or lamotrigine are the preferred choices. The group strongly agreed to avoid sodium channel-blocking drugs, except lamotrigine, because they may make seizure control worse.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There was a strong consensus for valproic acid as the first-line treatment, with levetiracetam or lamotrigine as preferable alternatives for women of childbearing age."
+        },
+        {
+          "src": "S2",
+          "quote": "There was a strong consensus to avoid sodium channel-blocking medications, except for lamotrigine, as they may worsen seizure control."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing is recommended when there is a family history of epilepsy, intellectual disability, or drug-resistant epilepsy. Specific genetic mutations have been recognized in a minority of patients, including in SYNGAP1, NEXMIF, RORB, and CHD2 genes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There was a strong consensus to perform genetic testing (either epilepsy gene panel or whole exome sequencing) when one or a combination of factors was present: family history of epilepsy, intellectual disability, or drug-resistant epilepsy."
+        },
+        {
+          "src": "S6",
+          "quote": "Recently, specific genetic mutations have been recognized in a minority patients, including in SYNGAP1, NEXMIF, RORB, and CHD2 genes."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Female predominance",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "EEM predominantly affected females (69.35 %, 95 % CI: 65.53 %-72.93 %)."
+        }
+      ],
+      "value": "69.35%"
+    },
+    {
+      "text": "Mean age at onset",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The mean age at onset was 9.09 years (95 % CI: 8.02-10.16)."
+        }
+      ],
+      "value": "9.09 years"
+    },
+    {
+      "text": "Photosensitivity as a trigger",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Photosensitivity was the most frequent trigger (75.91 %, 95 % CI: 60.11 %-86.82 %)."
+        }
+      ],
+      "value": "75.91%"
+    },
+    {
+      "text": "Drug resistance",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Drug resistance was reported in 31.73 % (95 % CI: 17.36 %-50.67 %), with patients trialing a mean of 3.28 (95 % CI: 2.14-4.42) anti-epileptic drugs."
+        }
+      ],
+      "value": "31.73%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Genetic factors contribute to the development of the syndrome, though no single causative gene has been definitively identified.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Although previous studies indicate that some genes have demonstrated an association with the syndrome, no definitive causative gene has yet been identified."
+        }
+      ]
+    },
+    {
+      "text": "The occipital cortex may play a role in the pathophysiology, with the epileptic cortex potentially extending to involve the posterior temporal cortex.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It has been postulated that the occipital cortex may play a role in the pathophysiology."
+        },
+        {
+          "src": "S4",
+          "quote": "The frontal cortex has additionally been implicated, and it has been suggested that the epileptic cortex may extend beyond the occipital cortex to involve the posterior temporal cortex."
+        }
+      ]
+    },
+    {
+      "text": "Eyelid closure or exposure to light can lead to absence seizures with photoparoxysmal responses.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "JS is often triggered by factors such as eyelid closure and exposure to light, leading to absence seizures with photoparoxysmal responses."
+        }
+      ]
+    },
+    {
+      "text": "Without proper treatment, seizures can persist and eyelid myoclonia status epilepticus has been reported.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Seizures should therefore be properly treated as eyelid myoclonia status epilepticus has been reported without proper treatment."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Childhood (3-12 years): Typical age of onset for the syndrome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There was a strong consensus that EEM is a female predominant generalized epilepsy syndrome with onset between 3 and 12 years of age and that eyelid myoclonia must be present to make the diagnosis."
+        }
+      ],
+      "age": "3-12 years",
+      "title": "Childhood"
+    },
+    {
+      "text": "Seizures typically persist into adulthood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There was consensus that seizures typically persist into adulthood, with remission occurring in"
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Eyelid myoclonia is the key feature. It is often described as eyelid flickering, fluttering, or trembling. It is usually seen right after a slow closing of the eyelids. The eyes can stay open or pulled back, or even twitch with the gaze turning upward.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The myoclonia is often described as eyelid flickering, fluttering, or trembling and is typically noticeable immediately following a slow eyelid closure. Eyes can remain open or retracted or even twitch along with upward gaze deviation."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The occipital cortex may play a role in the pathophysiology, with the epileptic cortex potentially extending to involve the posterior temporal cortex.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It has been postulated that the occipital cortex may play a role in the pathophysiology."
+        },
+        {
+          "src": "S4",
+          "quote": "The frontal cortex has additionally been implicated, and it has been suggested that the epileptic cortex may extend beyond the occipital cortex to involve the posterior temporal cortex."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Head retropulsion may be experienced by some patients.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Head retropulsion may be experienced by some patients."
+        }
+      ],
+      "part": "Head",
+      "name": "Head"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Electroencephalography (EEG) is required for diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There was a strong consensus that electroencephalography is required, whereas magnetic resonance imaging is not required for diagnosis."
+        }
+      ],
+      "organ": "Brain",
+      "test": "Electroencephalography (EEG)",
+      "who": "",
+      "start": "",
+      "repeat": ""
+    },
+    {
+      "text": "Genetic testing (either epilepsy gene panel or whole exome sequencing) is recommended when there is a family history of epilepsy, intellectual disability, or drug-resistant epilepsy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There was a strong consensus to perform genetic testing (either epilepsy gene panel or whole exome sequencing) when one or a combination of factors was present: family history of epilepsy, intellectual disability, or drug-resistant epilepsy."
+        }
+      ],
+      "organ": "Genetic",
+      "test": "Genetic testing",
+      "who": "Patients with family history of epilepsy, intellectual disability, or drug-resistant epilepsy",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Eyelid myoclonia must be present to make the diagnosis. It may go unrecognized for years prior to an epilepsy diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There was a strong consensus that EEM is a female predominant generalized epilepsy syndrome with onset between 3 and 12 years of age and that eyelid myoclonia must be present to make the diagnosis."
+        },
+        {
+          "src": "S3",
+          "quote": "There was a strong consensus that eyelid myoclonia may go unrecognized for years prior to an epilepsy diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Electroencephalography (EEG) is required for diagnosis, whereas magnetic resonance imaging (MRI) is not required.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There was a strong consensus that electroencephalography is required, whereas magnetic resonance imaging is not required for diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "If atonic or focal seizures occur, the diagnosis should be reconsidered or other conditions should be considered.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There was a consensus that atonic or focal seizures should lead to the consideration of reclassification or alternate diagnoses."
+        }
+      ]
+    },
+    {
+      "text": "The syndrome can be mistaken for other generalized epilepsies or facial tic disorders.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It is frequently underrecognized and misdiagnosed because it may be mistaken for some other type of generalized epilepsy or facial tic disorder."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Other generalised epilepsies: This condition may be mistaken for some other type of generalised epilepsy.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It is frequently underrecognized and misdiagnosed because it may be mistaken for some other type of generalized epilepsy or facial tic disorder."
+        }
+      ],
+      "name": "Other generalized epilepsies"
+    },
+    {
+      "text": "This condition may be mistaken for a facial tic disorder.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It is frequently underrecognized and misdiagnosed because it may be mistaken for some other type of generalized epilepsy or facial tic disorder."
+        }
+      ],
+      "name": "Facial tic disorder"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Valproic acid is the first-line treatment according to international expert consensus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There was a strong consensus for valproic acid as the first-line treatment, with levetiracetam or lamotrigine as preferable alternatives for women of childbearing age."
+        }
+      ],
+      "name": "Valproic acid",
+      "use": "First-line treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Levetiracetam is a preferable alternative for women of childbearing age. A trial showed it was effective and well tolerated.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There was a strong consensus for valproic acid as the first-line treatment, with levetiracetam or lamotrigine as preferable alternatives for women of childbearing age."
+        },
+        {
+          "src": "S14",
+          "quote": "Levetiracetam is effective and well tolerated in EMA."
+        },
+        {
+          "src": "S14",
+          "quote": "Placebo-controlled studies should confirm these findings."
+        }
+      ],
+      "name": "Levetiracetam",
+      "use": "Alternative for women of childbearing age",
+      "watch": "Placebo-controlled studies should confirm these findings",
+      "standing": "In use"
+    },
+    {
+      "text": "Lamotrigine is a preferable alternative for women of childbearing age. Favorable seizure outcomes were observed in many lamotrigine-treated patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There was a strong consensus for valproic acid as the first-line treatment, with levetiracetam or lamotrigine as preferable alternatives for women of childbearing age."
+        },
+        {
+          "src": "S16",
+          "quote": "Favorable seizure outcomes were observed in many lamotrigine-treated patients."
+        }
+      ],
+      "name": "Lamotrigine",
+      "use": "Alternative for women of childbearing age",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ethosuximide is considered effective according to expert consensus. It has been shown to work better in patients whose main seizure type is absence seizures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There was a moderate consensus that ethosuximide and clobazam are also efficacious."
+        },
+        {
+          "src": "S9",
+          "quote": "Ethosuximide has shown to be more effective in patients with absence seizures as a predominant manifestation."
+        }
+      ],
+      "name": "Ethosuximide",
+      "use": "For absence seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Clobazam is considered efficacious according to expert consensus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There was a moderate consensus that ethosuximide and clobazam are also efficacious."
+        }
+      ],
+      "name": "Clobazam",
+      "use": "Seizure control",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "The Modified Atkins Diet has been shown to be effective and well tolerated in children with this condition in a small study of 6 patients. All patients had a seizure reduction of more than 50%.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The Modified Atkins Diet has shown to be effective and welltolerated for children with EEM in our study."
+        },
+        {
+          "src": "S11",
+          "quote": "At the 6-month follow-up visit, all patients (100%) experienced a greater than 50% seizure reduction, 3/6 patients (50%) had more than 90% seizure reduction, 1/6 patients (17%) became seizure-free."
+        },
+        {
+          "src": "S11",
+          "quote": "Initial weight loss and mild gastrointestinal disturbances were reported in 2/6 patients (33%) and corrected with dietary adjustment."
+        }
+      ],
+      "name": "Modified Atkins Diet (MAD)",
+      "use": "Dietary therapy for seizures",
+      "watch": "Initial weight loss and mild gastrointestinal disturbances were reported in 2/6 patients and corrected with dietary adjustment",
+      "standing": "In use"
+    },
+    {
+      "text": "Lacosamide has been reported as an option in this syndrome if other drugs do not work or are not tolerated.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "This highlights the potential role of lacosamide as an option in this syndrome if other drugs are ineffective or not tolerated."
+        }
+      ],
+      "name": "Lacosamide",
+      "use": "If other drugs are ineffective or not tolerated",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Vagus nerve stimulator was implanted into three patients in one study, one of whom reported seizure reduction.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A vagus nerve stimulator was implanted into three patients, one of whom reported seizure reduction."
+        }
+      ],
+      "name": "Vagus nerve stimulator",
+      "use": "Seizure reduction",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ketogenic diet therapy was effective in two of three patients in one study.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Three patients underwent ketogenic diet therapy, which was effective in two patients."
+        }
+      ],
+      "name": "Ketogenic diet",
+      "use": "Seizure control",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern is multigenic/multifactorial and unknown. Around one-third of patients may have a family history of epilepsy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial, Unknown."
+        },
+        {
+          "src": "S6",
+          "quote": "It is thought to have a genetic etiology, and around one-third of patients may have a positive family history of epilepsy."
+        }
+      ],
+      "q": "What is the chance my child will develop this condition?"
+    },
+    {
+      "text": "Genetic testing is recommended when there is a family history of epilepsy, intellectual disability, or drug-resistant epilepsy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There was a strong consensus to perform genetic testing (either epilepsy gene panel or whole exome sequencing) when one or a combination of factors was present: family history of epilepsy, intellectual disability, or drug-resistant epilepsy."
+        }
+      ],
+      "q": "Should I have genetic testing?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In one case, the patient's episodes did not interfere with her school performance, although many teachers had been mistaking these episodes for the patient rolling her eyes at them.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "This phenomenon has not interfered with her performance in school thus far although many teachers had been mistaking these episodes as the patient rolling her eyes at them."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "Anxiety is an occasional feature of the syndrome.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Anxiety: Occasional (29-5%)."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Insomnia is a frequent feature of the syndrome.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Insomnia: Frequent (79-30%)."
+        }
+      ],
+      "title": "Sleep"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the prevalence of drug-resistant epilepsy in EEM?",
+      "a": {
+        "text": "Drug-resistant epilepsy is reported in over 50% of cases.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Seizures typically persist into adulthood, and drug-resistant epilepsy is reported in over 50%."
+          }
+        ]
+      },
+      "b": {
+        "text": "Drug resistance was reported in 31.73% of cases in a systematic review and meta-analysis.",
+        "evidence": [
+          {
+            "src": "S12",
+            "quote": "Drug resistance was reported in 31.73 % (95 % CI: 17.36 %-50.67 %), with patients trialing a mean of 3.28 (95 % CI: 2.14-4.42) anti-epileptic drugs."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the chance my child will develop this condition?",
+        "Should I have genetic testing?",
+        "What are the typical triggers for my child's seizures?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of the medication my child is taking?",
+        "How often should we have EEG monitoring?",
+        "What should we do if my child has a seizure at school?"
+      ]
+    },
+    {
+      "when": "Long-term management",
+      "qs": [
+        "What are the long-term outcomes for my child?",
+        "Are there any dietary therapies that might help?",
+        "How can we support my child's mental health and well-being?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "No definitive causative gene has yet been identified for the syndrome.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Although previous studies indicate that some genes have demonstrated an association with the syndrome, no definitive causative gene has yet been identified."
+        }
+      ]
+    },
+    {
+      "text": "The usefulness of lacosamide in genetic generalised epilepsy and Jeavons syndrome is unclear.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The utility of lacosamide in genetic generalized epilepsy and Jeavons syndrome is unclear."
+        }
+      ]
+    },
+    {
+      "text": "More research is needed to find out how the exact gene changes in this patient helped cause her illness.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Further studies would need to be conducted to understand how the patient presented in this case's specific gene mutations play a role in her clinical syndrome."
+        }
+      ]
+    }
+  ]
+}

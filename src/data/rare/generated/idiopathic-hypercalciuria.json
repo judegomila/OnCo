@@ -1,0 +1,560 @@
+{
+  "orpha": "2197",
+  "slug": "idiopathic-hypercalciuria",
+  "name": "Idiopathic hypercalciuria",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2197",
+      "url": "https://www.orpha.net/en/disease/detail/2197",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Meher 2025: Idiopathic Hypercalciuria: A Comprehensive Review of Clinical Insights and Management Strategies",
+      "url": "https://doi.org/10.7759/cureus.81778",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Naafs 1990: The usefulness of an oral calcium tolerance test in the choice of management of patients with idiopathic hypercalciuria",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2168524/",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "García 2019: The idiopathic hypercalciuria reviewed. Metabolic abnormality or disease?",
+      "url": "https://doi.org/10.1016/j.nefro.2019.02.011",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Pavlou 2025: Bone Metabolism Defects in Children With Idiopathic Hypercalciuria: An Update",
+      "url": "https://doi.org/10.7759/cureus.82931",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Borghi 2002: Comparison of two diets for the prevention of recurrent stones in idiopathic hypercalciuria",
+      "url": "https://doi.org/10.1056/nejmoa010369",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Idiopathic hypercalciuria is a metabolic condition where the kidneys lose too much calcium into the urine, with no other cause found. It can lead to kidney stones and thinning bones.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Idiopathic hypercalciuria (IH) is a metabolic condition characterized by excessive calcium excretion in urine without identifiable secondary causes, such as hyperparathyroidism or malignancy. It is a significant clinical entity due to its association with kidney stones, nephrocalcinosis, and osteoporosis, leading to reduced quality of life and long-term complications."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Idiopathic hypercalciuria is a metabolic condition where the kidneys excrete too much calcium into the urine without a known cause. It is a significant clinical challenge because it is linked to kidney stones, calcium deposits in the kidneys, and thinning bones.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Idiopathic hypercalciuria (IH) is a metabolic condition characterized by excessive calcium excretion in urine without identifiable secondary causes, such as hyperparathyroidism or malignancy. It is a significant clinical entity due to its association with kidney stones, nephrocalcinosis, and osteoporosis, leading to reduced quality of life and long-term complications."
+        }
+      ]
+    },
+    {
+      "text": "The condition arises from a complex mix of factors in the kidneys, gut, and bones. The kidneys may not reabsorb calcium well, the gut may absorb too much calcium from food, and the bones may release too much calcium into the blood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disorder arises from a multifaceted interplay of renal, intestinal, and skeletal factors. Impaired renal tubular calcium reabsorption, heightened intestinal calcium absorption, and increased bone resorption are key contributors to its pathogenesis."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis requires a 24-hour urine test to measure calcium levels and blood tests to rule out other causes like overactive parathyroid glands or vitamin D excess. In children, a spot urine test can also be used.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The first step in the diagnostic workup typically includes a 24-hour urine collection to measure 24-hour urinary calcium excretion. A calcium excretion of more than 4 mg/kg body weight per day in adults or more than 4.5 mg/kg in children suggests hypercalciuria. The next step includes the exclusion of secondary causes of hypercalciuria, such as primary hyperparathyroidism, vitamin D excess, and malignancy must be excluded through laboratory testing (serum calcium, parathyroid hormone (PTH), and vitamin D levels) and imaging studies."
+        },
+        {
+          "src": "S11",
+          "quote": "Hypercalciuria in children is defined as the 24-hour urinary excretion of calcium over 4 mg (0.1 mmol)/kg of body weight or an increased random or spot urine calcium/creatinine (UCa/UCr) ratio, with abnormal values varying with age."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on preventing complications. This includes drinking plenty of water, eating a diet with normal calcium but low salt and low animal protein, and taking medicines like thiazide diuretics or citrate supplements to lower calcium in the urine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Management focuses on mitigating complications and improving quality of life through hydration, dietary modifications, and pharmacological therapy. Thiazide diuretics are the cornerstone of treatment, effectively reducing urinary calcium levels and preventing stone formation. Adjunctive measures include citrate supplementation and lifestyle interventions such as weight management and adequate physical activity."
+        },
+        {
+          "src": "S14",
+          "quote": "In men with recurrent calcium oxalate stones and hypercalciuria, restricted intake of animal protein and salt, combined with a normal calcium intake, provides greater protection than the traditional low-calcium diet."
+        }
+      ]
+    },
+    {
+      "text": "The condition can run in families, with first-degree relatives having a significantly higher risk. Long-term monitoring is needed to protect the kidneys and bones.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Family studies suggest a strong hereditary component, with first-degree relatives of affected individuals having a significantly higher risk of developing hypercalciuria than the general population."
+        },
+        {
+          "src": "S2",
+          "quote": "The prognosis for people with IH is generally good, but in order to avoid consequences such as nephrolithiasis, osteoporosis, and nephrocalcinosis, careful long-term surveillance is necessary."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in people with calcium-based kidney stones",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Approximately 10% of the general population and 40-50% of patients with calcium-based kidney stones have IH."
+        }
+      ],
+      "value": "40-50%"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "A common complication",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Calcium oxalate nephrolithiasis: Frequent (79-30%)."
+        }
+      ],
+      "value": "30-79%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The body has a problem with how it handles calcium. This can be because the gut absorbs too much calcium from food, the kidneys do not reabsorb enough calcium, or the bones release too much calcium into the blood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Impaired renal tubular calcium reabsorption, heightened intestinal calcium absorption, and increased bone resorption are key contributors to its pathogenesis."
+        }
+      ]
+    },
+    {
+      "text": "Because of this, too much calcium ends up in the urine. This is called hypercalciuria.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Excessive excretion of calcium in the urine results from a disruption in calcium homeostasis, which leads to IH."
+        }
+      ]
+    },
+    {
+      "text": "The high level of calcium in the urine can cause crystals to form.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In IH, elevated urinary calcium levels increase the likelihood of calcium oxalate (CaOx) and calcium phosphate (CaP) precipitation."
+        }
+      ]
+    },
+    {
+      "text": "The constant loss of calcium from the body is associated with increased bone turnover and osteoporosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Chronic hypercalciuria has been associated with increased bone turnover and osteoporosis, particularly in postmenopausal women and aging populations."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In childhood, the condition can be found when a child has blood in their urine, kidney pain, or abdominal pain.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The clinical manifestations of pediatric IH include hematuria, renal colic, abdominal pain, UTI, and voiding dysfunction symptoms."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In adolescence and adulthood, people may present with kidney stones, bone pain, or fractures. The condition can affect people of all ages.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "IH is a condition that affects individuals across all age groups, from children to older adults. While some individuals remain asymptomatic, others experience recurrent kidney stones, nephrocalcinosis, bone pain, or fractures."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Adolescence and adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition is associated with kidney stones and calcium deposits in the kidney tissue, known as nephrocalcinosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is a significant clinical entity due to its association with kidney stones, nephrocalcinosis, and osteoporosis, leading to reduced quality of life and long-term complications."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "The bones can be affected by chronic hypercalciuria, which is associated with increased bone turnover and osteoporosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Chronic hypercalciuria has been associated with increased bone turnover and osteoporosis, particularly in postmenopausal women and aging populations."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "People with idiopathic hypercalciuria absorb about 30% of the calcium they eat, compared with about 20% in people with normal urine calcium.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In individuals with normal urine calcium excretion, intestinal calcium absorption increases as food intake increases; on average, both men and women absorb 20% of their dietary calcium. In contrast, individuals with IH absorb about 30% of their dietary calcium."
+        }
+      ],
+      "part": "Gut",
+      "name": "Gut"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Take urine samples over 24 hours, regularly. These check the levels of calcium, phosphate, citrate, oxalate, potassium, and sodium.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Regular 24-hour urine collections to measure calcium, phosphate, citrate, oxalate, potassium, and sodium."
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "24-hour urine collection",
+      "who": "People with idiopathic hypercalciuria",
+      "start": "",
+      "repeat": "Regular"
+    },
+    {
+      "text": "Have regular blood tests. These check calcium, phosphate, urea, creatinine, other electrolytes, vitamin D, and parathyroid hormone.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Periodic tests to check serum calcium, phosphate, urea, creatinine, other electrolytes, vitamin D, and iPTH."
+        }
+      ],
+      "organ": "Blood",
+      "test": "Blood tests",
+      "who": "People with idiopathic hypercalciuria",
+      "start": "",
+      "repeat": "Periodic"
+    },
+    {
+      "text": "Periodic ultrasound imaging to monitor for kidney stones.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Periodic ultrasound imaging to monitor for nephrolithiasis."
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Ultrasound",
+      "who": "People with idiopathic hypercalciuria",
+      "start": "",
+      "repeat": "Periodic"
+    },
+    {
+      "text": "A bone density test, such as a DXA scan, can check how much mineral is in the bones. These tests are rarely done in children unless a clinician says they are needed.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "DXA scans to monitor BMD, though these are rarely performed in children unless clinically indicated."
+        }
+      ],
+      "organ": "Bones",
+      "test": "DXA scan",
+      "who": "People with idiopathic hypercalciuria",
+      "start": "",
+      "repeat": "As clinically indicated"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The first step in the diagnostic workup is measuring calcium in a 24-hour urine sample. In adults, a level above 4 mg per kg of body weight per day suggests hypercalciuria. In children, a level above 4.5 mg per kg per day suggests hypercalciuria.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The first step in the diagnostic workup typically includes a 24-hour urine collection to measure 24-hour urinary calcium excretion. A calcium excretion of more than 4 mg/kg body weight per day in adults or more than 4.5 mg/kg in children suggests hypercalciuria."
+        }
+      ]
+    },
+    {
+      "text": "It is important to rule out other causes of high calcium in the urine, such as overactive parathyroid glands, vitamin D excess, or cancer. This is done with blood tests and sometimes imaging.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The next step includes the exclusion of secondary causes of hypercalciuria, such as primary hyperparathyroidism, vitamin D excess, and malignancy must be excluded through laboratory testing (serum calcium, parathyroid hormone (PTH), and vitamin D levels) and imaging studies."
+        }
+      ]
+    },
+    {
+      "text": "In children, a spot urine test can be used to check the ratio of calcium to creatinine.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Hypercalciuria in children is defined as the 24-hour urinary excretion of calcium over 4 mg (0.1 mmol)/kg of body weight or an increased random or spot urine calcium/creatinine (UCa/UCr) ratio, with abnormal values varying with age."
+        }
+      ]
+    },
+    {
+      "text": "An oral calcium tolerance test is not helpful in choosing a treatment for idiopathic hypercalciuria.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is concluded that an oral calcium tolerance test is not helpful in the choice of management of patients with idiopathic hypercalciuria."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Idiopathic hypercalciuria must be distinguished from other conditions that cause high calcium in the urine. These include paraneoplastic syndromes, sarcoidosis, and primary hyperparathyroidism.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This entity needs to be differentiated from systemic causes of hypercalciuria (secondary) caused by several diseases, including paraneoplastic syndromes, sarcoidosis, and primary hyperparathyroidism."
+        }
+      ],
+      "name": "Secondary hypercalciuria"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Thiazide diuretics are a type of medicine that helps the kidneys keep more calcium, so less is lost in the urine. They are a main treatment for preventing kidney stones.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Thiazide diuretics are the cornerstone of treatment in IH. These medications reduce urinary calcium excretion by increasing calcium reabsorption in the distal convoluted tubule of the kidney. Thiazides are effective in preventing kidney stones and reducing urinary calcium levels."
+        }
+      ],
+      "name": "Thiazide diuretics",
+      "use": "To reduce calcium in the urine and prevent kidney stones",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Citrate supplements, such as potassium citrate, can be given to increase the amount of citrate in the urine. Citrate helps to stop calcium from forming stones.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Potassium or sodium citrate can help increase urinary citrate levels. Citrate binds to calcium in the urine, reducing the formation of calcium-based stones."
+        }
+      ],
+      "name": "Citrate supplements",
+      "use": "To increase citrate in the urine and prevent stones",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In men with recurrent calcium oxalate stones and hypercalciuria, a diet with normal calcium but low salt and low animal protein provides greater protection against stone recurrence than a low-calcium diet.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In men with recurrent calcium oxalate stones and hypercalciuria, restricted intake of animal protein and salt, combined with a normal calcium intake, provides greater protection than the traditional low-calcium diet."
+        }
+      ],
+      "name": "Dietary changes",
+      "use": "To prevent kidney stones",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Drinking plenty of water is a key part of treatment. It helps to dilute the urine and stop calcium from forming crystals.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Increasing fluid intake is one of the most important aspects of managing IH. Adequate hydration helps dilute the urine, reducing calcium supersaturation and the risk of stone formation."
+        }
+      ],
+      "name": "Increased fluid intake",
+      "use": "To dilute the urine and prevent stones",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If kidney stones cause symptoms, or if calcium builds up in the kidneys, surgery might be needed. Doctors can use procedures like lithotripsy, ureteroscopy, or percutaneous nephrolithotomy to take out large stones.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In patients with symptomatic kidney stones or nephrocalcinosis, surgical intervention may be required. Procedures such as lithotripsy, ureteroscopy, or percutaneous nephrolithotomy can be used to remove large stones."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To remove large or painful kidney stones",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "First-degree relatives of people with the condition have a higher risk of developing it than the general population.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Family studies suggest a strong hereditary component, with first-degree relatives of affected individuals having a significantly higher risk of developing hypercalciuria than the general population."
+        }
+      ],
+      "q": "What is the risk for my children?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with the condition need to make changes to their diet and lifestyle. This includes hydration, dietary modifications, and lifestyle interventions such as weight management and adequate physical activity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Management focuses on mitigating complications and improving quality of life through hydration, dietary modifications, and pharmacological therapy. Thiazide diuretics are the cornerstone of treatment, effectively reducing urinary calcium levels and preventing stone formation. Adjunctive measures include citrate supplementation and lifestyle interventions such as weight management and adequate physical activity."
+        }
+      ],
+      "title": "Diet and lifestyle"
+    },
+    {
+      "text": "The condition can cause pain and anxiety, especially if a person has had kidney stones. It can affect their quality of life and mental well-being.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The recurring nature of kidney stones can lead to a decreased quality of life and significant psychological distress. Pain, anxiety about stone recurrence, and frequent hospital visits may adversely affect mental well-being."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Regular check-ups are needed to monitor the kidneys and bones. This helps to avoid consequences such as kidney stones, osteoporosis, and nephrocalcinosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The prognosis for people with IH is generally good, but in order to avoid consequences such as nephrolithiasis, osteoporosis, and nephrocalcinosis, careful long-term surveillance is necessary."
+        }
+      ],
+      "title": "Monitoring"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should a low-calcium diet be recommended?",
+      "a": {
+        "text": "A low-calcium diet has been recommended to prevent recurrent stones in people with idiopathic hypercalciuria, but long-term data on its effectiveness are lacking.",
+        "evidence": [
+          {
+            "src": "S14",
+            "quote": "A low-calcium diet is recommended to prevent recurrent stones in patients with idiopathic hypercalciuria, yet long-term data on the efficacy of a low-calcium diet are lacking."
+          }
+        ]
+      },
+      "b": {
+        "text": "In a five-year trial of men with recurrent calcium oxalate stones and hypercalciuria, a diet with normal calcium but low salt and low animal protein provided greater protection against stone recurrence than a low-calcium diet.",
+        "evidence": [
+          {
+            "src": "S14",
+            "quote": "We conducted a five-year randomized trial comparing the effect of two diets in 120 men with recurrent calcium oxalate stones and hypercalciuria."
+          },
+          {
+            "src": "S14",
+            "quote": "In men with recurrent calcium oxalate stones and hypercalciuria, restricted intake of animal protein and salt, combined with a normal calcium intake, provides greater protection than the traditional low-calcium diet."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Is idiopathic hypercalciuria a disease or a metabolic abnormality?",
+      "a": {
+        "text": "Some sources describe it as a metabolic condition and a clinical challenge.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Idiopathic hypercalciuria (IH) is a metabolic condition characterized by excessive calcium excretion in urine without identifiable secondary causes, such as hyperparathyroidism or malignancy. It is a significant clinical entity due to its association with kidney stones, nephrocalcinosis, and osteoporosis, leading to reduced quality of life and long-term complications."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources argue that it is a 'metabolic anomaly' or an inheritable characteristic, and not a disease in the strict sense.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "In our opinion, IH is a 'metabolic anomaly' or, better, an inheritable constitutive metabolic characteristic. In this sense, what patients with IH would inherit is the availability of having a greater number of VDRs in their cells than those with normal urinary calcium excretion. IH cannot be considered a sensu stricto disease, so pharmacological treatment must be individualized."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of idiopathic hypercalciuria do I have?",
+        "What are the main risks for my kidneys and bones?",
+        "What tests will I need to have, and how often?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of the medicines I am taking?",
+        "How much water should I drink each day?",
+        "What changes should I make to my diet?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "How will this condition affect my children?",
+        "What are the signs of a kidney stone that I should watch for?",
+        "How can I protect my bones as I get older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not fully understood. It is thought to be a combination of genetic, dietary, and environmental factors.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The exact cause of IH remains elusive, but it is widely accepted that a combination of genetic, dietary, and environmental factors contributes to its development."
+        }
+      ]
+    },
+    {
+      "text": "There is a lack of long-term studies on how the condition progresses over time and its broader health effects, such as on the heart and blood vessels.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Another key limitation is the shortage of long-term studies assessing how IH progresses over time. While we recognize its association with kidney stones and bone loss, there is limited data on the broader health implications, including its potential impact on cardiovascular health."
+        }
+      ]
+    },
+    {
+      "text": "The long-term safety and effectiveness of treatments like thiazide diuretics and citrate are not fully known, as most studies are small and short-term.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment options, such as thiazide diuretics and citrate therapy, have shown promise, but most studies on these interventions are small-scale and short-term, leaving questions about their long-term safety and effectiveness."
+        }
+      ]
+    }
+  ]
+}

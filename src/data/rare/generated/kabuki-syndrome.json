@@ -1,0 +1,768 @@
+{
+  "orpha": "2322",
+  "slug": "kabuki-syndrome",
+  "name": "Kabuki syndrome",
+  "synonyms": [
+    "Kabuki make-up syndrome",
+    "Niikawa-Kuroki syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2322",
+      "url": "https://www.orpha.net/en/disease/detail/2322",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Adam 2019: Kabuki syndrome: international consensus diagnostic criteria",
+      "url": "https://doi.org/10.1136/jmedgenet-2018-105625",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Kawame 1999: Phenotypic spectrum and management issues in Kabuki syndrome",
+      "url": "https://doi.org/10.1016/s0022-3476(99)70207-6",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Schrander-Stumpel 2005: Kabuki syndrome: Clinical data in 20 patients, literature review, and further guidelines for preventive management",
+      "url": "https://doi.org/10.1002/ajmg.a.30331",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Wilson 1998: Thirteen cases of Niikawa-Kuroki syndrome: report and review with emphasis on medical complications and preventive management",
+      "url": "https://doi.org/10.1002/(sici)1096-8628(19980901)79:2<112::aid-ajmg7>3.0.co;2-s",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Teranishi 2018: Cancer Management in Kabuki Syndrome: The First Case of Wilms Tumor and a Literature Review",
+      "url": "https://doi.org/10.1097/mph.0000000000001111",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Lim 2019: Diagnosis and Management of Hip Dislocation in Patients with Kabuki Syndrome",
+      "url": "https://doi.org/10.4055/cios.2019.11.4.474",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Boniel 2021: Kabuki Syndrome-Clinical Review with Molecular Aspects",
+      "url": "https://doi.org/10.3390/genes12040468",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Barry 2022: From Genotype to Phenotype-A Review of Kabuki Syndrome",
+      "url": "https://doi.org/10.3390/genes13101761",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Stagi 2016: Epigenetic control of the immune system: a lesson from Kabuki syndrome",
+      "url": "https://doi.org/10.1007/s12026-015-8707-4",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Di 2022: Clinical heterogeneity of Kabuki syndrome in a cohort of Italian patients and review of the literature",
+      "url": "https://doi.org/10.1007/s00431-021-04108-w",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Xin 2018: Identification of novel KMT2D mutations in two Chinese children with Kabuki syndrome: a case report and systematic literature review",
+      "url": "https://doi.org/10.1186/s12881-018-0545-5",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "So 2021: Prenatal phenotype of Kabuki syndrome: A case series and literature review",
+      "url": "https://doi.org/10.1002/pd.5998",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Cheon 2021: Ocular manifestations in kabuki syndrome: A report of 10 cases and literature review",
+      "url": "https://doi.org/10.1080/13816810.2020.1861308",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Micale 2014: Molecular analysis, pathogenic mechanisms, and readthrough therapy on a large cohort of Kabuki syndrome patients",
+      "url": "https://doi.org/10.1002/humu.22547",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Margot 2020: Immunopathological manifestations in Kabuki syndrome: a registry study of 177 individuals",
+      "url": "https://doi.org/10.1038/s41436-019-0623-x",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Morgan 2015: Speech and language in a genotyped cohort of individuals with Kabuki syndrome",
+      "url": "https://doi.org/10.1002/ajmg.a.37026",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Schott 2016: Growth Hormone Stimulation Tests in Children with Kabuki Syndrome",
+      "url": "https://doi.org/10.1159/000449221",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Merdler-Rabinowicz 2021: Ophthalmic manifestations in Kabuki (make-up) syndrome: A single-center pediatric cohort and systematic review of the literature",
+      "url": "https://doi.org/10.1016/j.ejmg.2021.104210",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Kabuki syndrome is a rare genetic condition that affects development and many body systems. It causes learning difficulties, low muscle tone, and a distinctive facial appearance, along with possible heart, stomach, and kidney problems.",
+    "evidence": [
+      {
+        "src": "S9",
+        "quote": "Kabuki syndrome (KS) is a rare developmental disorder principally comprised of developmental delay, hypotonia and a clearly defined dysmorphism: elongation of the structures surrounding the eyes, a shortened and depressed nose, thinning of the upper lip and thickening of the lower lip, large and prominent ears, hypertrichosis and scoliosis. Other characteristics include poor physical growth, cardiac, gastrointestinal and renal anomalies as well as variable behavioral issues, including autistic features."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Kabuki syndrome is a rare, multi-system developmental disorder. Changes in the KMT2D gene are the most common cause, accounting for up to 75% of patients, while changes in the KDM6A gene cause up to 5% of cases. The cause of about 20% of cases remains unknown. These genes help control how other genes are switched on and off during development. Cases can be new (de novo) or inherited.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "De novo or inherited pathogenic/likely pathogenic variants in the KMT2D gene are the most common cause of KS and account for up to 75% of patients. Variants in KDM6A cause up to 5% of cases (X-linked dominant inheritance), while the etiology of about 20% of cases remains unknown."
+        },
+        {
+          "src": "S12",
+          "quote": "Its cause is related to mutations of two genes: KMT2D (histone-lysine N-methyltransferase 2D) and KDM6A (lysine-specific demethylase 6A), both functioning as epigenetic modulators through histone modifications in the course of embryogenesis and in several biological processes."
+        }
+      ]
+    },
+    {
+      "text": "The condition is clinically recognizable by a specific set of facial features, including long eye openings with the outer lower eyelid turned out, arched eyebrows, a short nose with a depressed tip, large ears, and persistent fingertip pads. A diagnosis can be made based on these features plus infantile low muscle tone and developmental delay, even if genetic testing is unclear.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The authors propose that a definitive diagnosis can be made in an individual of any age with a history of infantile hypotonia, developmental delay and/or intellectual disability, and one or both of the following major criteria: (1) a pathogenic or likely pathogenic variant in KMT2D or KDM6A ; and (2) typical dysmorphic features (defined below) at some point of life. Typical dysmorphic features include long palpebral fissures with eversion of the lateral third of the lower eyelid and two or more of the following: (1) arched and broad eyebrows with the lateral third displaying notching or sparseness; (2) short columella with depressed nasal tip; (3) large, prominent or cupped ears; and (4) persistent fingertip pads."
+        }
+      ]
+    },
+    {
+      "text": "Medical care is focused on managing symptoms and preventing complications. This includes regular checks of the heart, kidneys, hearing, vision, immune system, and bones. Because people with Kabuki syndrome can have immune problems and a higher risk of certain cancers, ongoing monitoring is important.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Complications affecting cognitive, visual, hearing, cardiac, renal, skeletal, immune, and endocrinologic functions are translated into a program for preventive management."
+        },
+        {
+          "src": "S6",
+          "quote": "Cancer predisposition has been suggested for KS due to oncogenic mutations in KMT2D or KDM6A. The first case of nephroblastoma exemplified the treatability of malignancies in KS patients, as shown in the 9 cases reviewed. Active screening and intervention are recommended for the cure of malignancy in KS children."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing looks for changes in the KMT2D gene (which accounts for up to 75% of cases) and the KDM6A gene (up to 5% of cases). In about 20% of people, the cause remains unknown.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "De novo or inherited pathogenic/likely pathogenic variants in the KMT2D gene are the most common cause of KS and account for up to 75% of patients. Variants in KDM6A cause up to 5% of cases (X-linked dominant inheritance), while the etiology of about 20% of cases remains unknown."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: KMT2D, KDM6A."
+        }
+      ],
+      "value": "KMT2D and KDM6A"
+    },
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, New Zealand: 1-9 / 100 000. Prevalence at birth, Australia: 1-9 / 100 000. Point prevalence, Europe: 1-9 / 100 000. Prevalence at birth, Japan: 1-9 / 100 000."
+        }
+      ],
+      "value": "1 to 9 in 100,000"
+    },
+    {
+      "text": "Most common cause",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "De novo or inherited pathogenic/likely pathogenic variants in the KMT2D gene are the most common cause of KS and account for up to 75% of patients."
+        }
+      ],
+      "value": "KMT2D gene changes"
+    },
+    {
+      "text": "In a registry of 177 people, 44.1% had susceptibility to infections.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Overall, 44.1% (78/177) and 58.2% (46/79) of KS individuals exhibited infection susceptibility and hypogammaglobulinemia, respectively; 13.6% (24/177) had autoimmune disease (AID; 25.6% [11/43] in adults), 5.6% (10/177) with ≥2 AID manifestations."
+        }
+      ],
+      "value": "44.1% have infection susceptibility"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the KMT2D or KDM6A gene affects how other genes are controlled during early development.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Its cause is related to mutations of two genes: KMT2D (histone-lysine N-methyltransferase 2D) and KDM6A (lysine-specific demethylase 6A), both functioning as epigenetic modulators through histone modifications in the course of embryogenesis and in several biological processes."
+        }
+      ]
+    },
+    {
+      "text": "This leads to differences in how the face forms, as well as developmental delay and low muscle tone.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Kabuki syndrome (KS) is a rare developmental disorder principally comprised of developmental delay, hypotonia and a clearly defined dysmorphism: elongation of the structures surrounding the eyes, a shortened and depressed nose, thinning of the upper lip and thickening of the lower lip, large and prominent ears, hypertrichosis and scoliosis."
+        }
+      ]
+    },
+    {
+      "text": "The child is born with low muscle tone and may have feeding difficulties.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most patients had postnatal growth retardation, and all had developmental delay and hypotonia. Feeding difficulties, with or without cleft palate, were common; 5 patients required gastrostomy tube placement."
+        }
+      ]
+    },
+    {
+      "text": "As a child gets older, problems may show up. These can affect thinking, sight, hearing, the heart, kidneys, bones, the immune system, and hormones.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Complications affecting cognitive, visual, hearing, cardiac, renal, skeletal, immune, and endocrinologic functions are translated into a program for preventive management."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: Ultrasound may show non-specific findings like extra fluid around the heart or lungs, heart problems, or kidney changes, but these are not specific to Kabuki syndrome.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "We identified 11 cases with KS with detectable fetal ultrasound findings ranging from no detectable abnormalities to a variety of non-specific findings including increased nuchal translucency, pleural effusion, cardiac anomalies, renal anomalies, intrauterine growth restriction, polyhydramnios, oligohydramnios and single umbilical artery."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Prenatal"
+    },
+    {
+      "text": "Hip dislocation can be diagnosed in the first year of life, often before the syndrome itself is recognized.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The average age of patients at the time of diagnosis of hip dislocation was 7.7 months (range, 1 week to 22 months). None of the patients were diagnosed as having Kabuki syndrome at that time."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Speech and language problems are common in Kabuki syndrome. We do not know much about the exact signs, so there is no targeted treatment. Our results suggest that everyone with Kabuki syndrome has some communication difficulty. This means a speech therapist should be involved in every case.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Speech and language deficits are commonly associated with Kabuki syndrome. Yet little is known regarding the specific symptomatology of these disorders, preventing use of targeted treatment programs."
+        },
+        {
+          "src": "S22",
+          "quote": "Our results suggest that all individuals with Kabuki syndrome have some level of communication deficit, warranting speech pathology involvement in all cases."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Some people may experience weight gain around puberty. Autoimmune conditions are more common in adults, with 25.6% of adults affected compared to 13.6% overall.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Towards early puberty acute and serious weight excess has been experienced."
+        },
+        {
+          "src": "S21",
+          "quote": "13.6% (24/177) had autoimmune disease (AID; 25.6% [11/43] in adults), 5.6% (10/177) with ≥2 AID manifestations."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Adolescence and adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Long eye openings with the outer lower eyelid turned out, arched eyebrows, a short nose with a depressed tip, large ears, and a full lower lip with small bumps.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Typical dysmorphic features include long palpebral fissures with eversion of the lateral third of the lower eyelid and two or more of the following: (1) arched and broad eyebrows with the lateral third displaying notching or sparseness; (2) short columella with depressed nasal tip; (3) large, prominent or cupped ears; and (4) persistent fingertip pads."
+        },
+        {
+          "src": "S4",
+          "quote": "Frequent findings in the oral region are under-reported in the literature: apart from the cleft palate (in about 50%), hypodontia with predominantly absence of the upper lateral incisors, and a full lower lip with symmetrical nodules, or (in a minority) lip-pits are frequent findings."
+        }
+      ],
+      "part": "Face",
+      "name": "Facial features"
+    },
+    {
+      "text": "Developmental delay and intellectual disability are very common. Some people have brain structure changes or abnormal brain wave patterns.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Neurodevelopmental delay: Very frequent (99-80%)."
+        },
+        {
+          "src": "S14",
+          "quote": "We found high prevalence of EEG's abnormalities (43%) and MRI brain abnormalities (60%)."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Neurological"
+    },
+    {
+      "text": "Congenital heart defects are common, including problems with the heart's walls (septum) and narrowing of the aorta (coarctation).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal heart morphology: Frequent (79-30%). Abnormal cardiac septum morphology: Frequent (79-30%). Coarctation of aorta: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Congenital heart defects were present in 7 (39%); 3 patients underwent repair of coarctation of the aorta."
+        }
+      ],
+      "part": "Heart",
+      "name": "Cardiac"
+    },
+    {
+      "text": "Kidney problems can include blockages or duplicated systems. Kidney tumors (like Wilms tumor) have been reported.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the urinary system: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ureteropelvic junction obstruction: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Duplicated collecting system: Occasional (29-5%)."
+        },
+        {
+          "src": "S6",
+          "quote": "Concurrently, macrohematuria portended the diagnosis of Wilms tumor."
+        }
+      ],
+      "part": "Kidneys and urinary system",
+      "name": "Renal"
+    },
+    {
+      "text": "Joint looseness, dislocations (especially of the hip), scoliosis (curved spine), and a short 5th finger are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Joint dislocation: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint hypermobility: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short 5th finger: Very frequent (99-80%)."
+        },
+        {
+          "src": "S8",
+          "quote": "The incidence of hip dislocation in Kabuki syndrome ranges from 18% to 62%."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Skeletal"
+    },
+    {
+      "text": "Many people have low antibody levels and are more likely to get infections. Some develop autoimmune conditions, where the body attacks its own tissues.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Overall, 44.1% (78/177) and 58.2% (46/79) of KS individuals exhibited infection susceptibility and hypogammaglobulinemia, respectively; 13.6% (24/177) had autoimmune disease (AID; 25.6% [11/43] in adults), 5.6% (10/177) with ≥2 AID manifestations."
+        }
+      ],
+      "part": "Immune system",
+      "name": "Immune"
+    },
+    {
+      "text": "Problems like droopy eyelids (ptosis), crossed eyes (strabismus), and changes in the eyelids are common. Less commonly, cataracts can occur.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "In our patients, 20% had ptosis, 60% had strabismus, 90% had lid changes and 10% had amblyopia."
+        },
+        {
+          "src": "S26",
+          "quote": "Of these, three (23%) showed significant ophthalmological abnormalities, beyond the characteristic structural findings of long palpebral fissures and lower eyelid eversion. These included bilateral posterior colobomata in the first patient; bilateral ptosis, hypermetropia, esotropia, blue sclera and anisocoria in the second; and bilateral congenital cataracts in the third."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Ocular"
+    },
+    {
+      "text": "Frequent ear infections and hearing loss (both conductive and sensorineural) are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Chronic otitis media: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Conductive hearing impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears and hearing",
+      "name": "Auditory"
+    },
+    {
+      "text": "Missing teeth (especially upper front teeth) and a cleft palate can occur.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Frequent findings in the oral region are under-reported in the literature: apart from the cleft palate (in about 50%), hypodontia with predominantly absence of the upper lateral incisors, and a full lower lip with symmetrical nodules, or (in a minority) lip-pits are frequent findings."
+        }
+      ],
+      "part": "Mouth and teeth",
+      "name": "Oral"
+    },
+    {
+      "text": "Slow growth after birth is very common, and short stature is frequent. In one study of 18 children, 5 (27.8%) had low growth hormone levels.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Postnatal growth retardation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short stature: Frequent (79-30%)."
+        },
+        {
+          "src": "S25",
+          "quote": "Five of the 18 children (27.8%) were biochemically GH deficient. This was not correlated with BMI SDS."
+        }
+      ],
+      "part": "Growth",
+      "name": "Growth"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A firm diagnosis can be made at any age. The person must have had floppy muscles in infancy, and delayed development and/or learning difficulties. They must also have one or both of these: a harmful or probably harmful change in the KMT2D or KDM6A gene, and typical facial or body features at some point in life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The authors propose that a definitive diagnosis can be made in an individual of any age with a history of infantile hypotonia, developmental delay and/or intellectual disability, and one or both of the following major criteria: (1) a pathogenic or likely pathogenic variant in KMT2D or KDM6A ; and (2) typical dysmorphic features (defined below) at some point of life."
+        }
+      ]
+    },
+    {
+      "text": "In about 20% of people, the cause remains unknown. Clinical recognition in the newborn period is difficult.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "while the etiology of about 20% of cases remains unknown."
+        },
+        {
+          "src": "S4",
+          "quote": "Clinical recognition in the neonate is difficult."
+        }
+      ]
+    },
+    {
+      "text": "Hip dislocation can be the first sign that leads to a diagnosis, sometimes years before the syndrome itself is recognized.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The clinical diagnosis of Kabuki syndrome was made during follow-up after hip dislocation treatment and confirmed by mutational analysis at a mean age of 4.7 years. The mean interval between the diagnosis of hip dislocation and Kabuki syndrome was 4.0 years."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Kabuki syndrome can be confused with other conditions. In nine suspected cases, follow-up ruled it out. This shows the value of signs like arched eyebrows, long eye openings, a flat nose tip, and large finger pads.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "NKS was eliminated by follow-up in nine suspect cases, highlighting the diagnostic value of findings such as arched eyebrows, long palpebral fissures, flat nasal tip, and prominent finger pads."
+        }
+      ],
+      "name": "Other developmental syndromes"
+    },
+    {
+      "text": "Knowing about Kabuki syndrome may help doctors diagnose it early in people with hip dislocation. This can also help find other health problems early and bring in a team of specialists.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Awareness of Kabuki syndrome could lead to an early diagnosis of this rare disease in patients with hip dislocation and allow for early detection of other underlying conditions and multidisciplinary management."
+        }
+      ],
+      "name": "Conditions with hip dislocation or heart problems"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Care for people with Kabuki syndrome includes watching physical and movement development in childhood, rehabilitation, and care from many specialists.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Care for KS patients includes the control of physical and psychomotor development during childhood, rehabilitation and multi-specialist care."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "Managing symptoms and preventing complications",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Speech and language therapy is recommended for all people with Kabuki syndrome because communication difficulties are common.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Our results suggest that all individuals with Kabuki syndrome have some level of communication deficit, warranting speech pathology involvement in all cases."
+        }
+      ],
+      "name": "Speech and language therapy",
+      "use": "Improving communication",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery may be needed to repair heart defects, such as coarctation of the aorta (narrowing of the main artery).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Congenital heart defects were present in 7 (39%); 3 patients underwent repair of coarctation of the aorta."
+        }
+      ],
+      "name": "Heart surgery",
+      "use": "Repairing heart defects",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Hip dislocation can be treated with a Pavlik harness, closed reduction, open reduction, or pelvic and/or femoral osteotomies.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Two patients were treated with a Pavlik harness; one, with closed reduction; two, with open reduction and later pelvic and/or femoral osteotomies; and one, with open reduction combined with pelvic osteotomy."
+        }
+      ],
+      "name": "Hip treatment",
+      "use": "Treating hip dislocation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If a kidney tumor (like Wilms tumor) is found, it can be treated with surgery and chemotherapy. One case report showed complete remission was possible.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Postoperative chemotherapy has achieved complete remission despite a prolonged and reduced regimen due to liver dysfunction and convulsions."
+        }
+      ],
+      "name": "Cancer treatment",
+      "use": "Treating kidney tumors",
+      "watch": "Chemotherapy can have side effects, and the regimen may need to be adjusted.",
+      "standing": "In use"
+    },
+    {
+      "text": "Readthrough therapy (using a medicine to help the body make a full-length protein) is being studied as a possible future treatment. Early lab tests showed promise, but it is not yet available as a standard treatment.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Our experimental data showed that both KMT2D and KDM6A nonsense mutations displayed high levels of readthrough in response to gentamicin treatment, paving the way to further studies aimed at eventually treating some Kabuki patients with readthrough inducers."
+        }
+      ],
+      "name": "Readthrough therapy",
+      "use": "Restoring protein levels",
+      "watch": "Still in early research stages.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Kabuki syndrome can be inherited in an autosomal dominant manner, meaning one copy of a changed gene is enough to cause the condition. Some cases are new (de novo) and not inherited from a parent.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Kabuki syndrome (KS) is a rare pediatric congenital disorder with multiple congenital anomalies and intellectual disabilities, which is inherited in an autosomal dominant manner."
+        },
+        {
+          "src": "S15",
+          "quote": "In both, two novel de novo mutations in KMT2D gene (c.5235delA, p.(A1746Lfs*39) and c.7048G > A, p.(Q2350*)) were detected, both of which were subsequently confirmed by the two-generation pedigree analysis based on Sanger sequencing."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "Kabuki syndrome is inherited in an autosomal dominant manner. For KDM6A changes, it is X-linked dominant, which affects males and females differently.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Kabuki syndrome (KS) is a rare pediatric congenital disorder with multiple congenital anomalies and intellectual disabilities, which is inherited in an autosomal dominant manner."
+        },
+        {
+          "src": "S9",
+          "quote": "Variants in KDM6A cause up to 5% of cases (X-linked dominant inheritance)"
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Speech and language therapy can help with communication, as all individuals with Kabuki syndrome have some level of communication deficit.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Our results suggest that all individuals with Kabuki syndrome have some level of communication deficit, warranting speech pathology involvement in all cases."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "Behavioral issues, including features of autism, can occur.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Other characteristics include poor physical growth, cardiac, gastrointestinal and renal anomalies as well as variable behavioral issues, including autistic features."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Care includes watching physical and movement development in childhood, rehabilitation, and care from many specialists.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Care for KS patients includes the control of physical and psychomotor development during childhood, rehabilitation and multi-specialist care."
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "Autoimmune conditions are more common in adults, with 25.6% of adults affected compared to 13.6% overall.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "13.6% (24/177) had autoimmune disease (AID; 25.6% [11/43] in adults), 5.6% (10/177) with ≥2 AID manifestations."
+        }
+      ],
+      "title": "Getting older"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is growth hormone deficiency a common cause of short stature in Kabuki syndrome?",
+      "a": {
+        "text": "One study of 18 children found that 5 (27.8%) had low growth hormone levels.",
+        "evidence": [
+          {
+            "src": "S25",
+            "quote": "Five of the 18 children (27.8%) were biochemically GH deficient. This was not correlated with BMI SDS."
+          }
+        ]
+      },
+      "b": {
+        "text": "Short stature is frequent in Kabuki syndrome. The cause of this postnatal short stature remains unknown, and the utility of performing growth hormone stimulation tests as an indication of growth hormone status is questionable.",
+        "evidence": [
+          {
+            "src": "S1",
+            "quote": "Short stature: Frequent (79-30%)."
+          },
+          {
+            "src": "S25",
+            "quote": "The cause of this postnatal short stature remains unknown."
+          },
+          {
+            "src": "S25",
+            "quote": "The utility of performing GH stimulation tests on Kabuki syndrome children as an indication of GH status in short stature is questionable."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific gene change that caused my child's Kabuki syndrome?",
+        "What are the chances of having another child with this condition?",
+        "What regular checks will my child need, and how often?"
+      ]
+    },
+    {
+      "when": "During childhood",
+      "qs": [
+        "What kind of therapy (speech, physical, occupational) will my child benefit from?",
+        "How can we manage my child's feeding difficulties?",
+        "What signs should we watch for that might mean a heart, kidney, or immune problem?"
+      ]
+    },
+    {
+      "when": "In adolescence and adulthood",
+      "qs": [
+        "How can we support my child's independence and education?",
+        "What are the long-term health risks, and how can we reduce them?",
+        "What support is available for mental health and behavioral issues?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "In about 20% of people with Kabuki syndrome, the cause remains unknown.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "while the etiology of about 20% of cases remains unknown."
+        }
+      ]
+    },
+    {
+      "text": "The long-term outcomes and quality of life for adults with Kabuki syndrome are not well understood. More research is needed to develop standard care guidelines for adults.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Additional research should focus on enhancing understanding of the burden of illness, the impact on quality of life, the adult phenotype, life expectancy and development of standard-of-care guidelines."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause of short stature in Kabuki syndrome is not fully understood.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "The cause of this postnatal short stature remains unknown."
+        }
+      ]
+    }
+  ]
+}

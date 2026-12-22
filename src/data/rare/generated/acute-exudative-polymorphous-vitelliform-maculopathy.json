@@ -1,0 +1,357 @@
+{
+  "orpha": "715855",
+  "slug": "acute-exudative-polymorphous-vitelliform-maculopathy",
+  "name": "Acute exudative polymorphous vitelliform maculopathy",
+  "synonyms": [
+    "AEPVM"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:715855",
+      "url": "https://www.orpha.net/en/disease/detail/715855",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Niegowski 2024: ACUTE EXUDATIVE POLYMORPHOUS VITELLIFORM MACULOPATHY AS THE INITIAL PRESENTATION OF HUMAN IMMUNODEFICIENCY VIRUS INFECTION",
+      "url": "https://doi.org/10.1097/icb.0000000000001375",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Smith 2026: Epidemiology, Associations, and Treatment of Acute Exudative Polymorphous Vitelliform Maculopathy (AEPVM)",
+      "url": "https://doi.org/10.1080/08820538.2025.2583074",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Murtagh 2018: Acute Exudative Polymorphous Vitelliform Maculopathy Syndrome; natural history and evolution of fundal and OCT images over time",
+      "url": "https://doi.org/10.1136/bcr-2018-224241",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Acute exudative polymorphous vitelliform maculopathy is a rare eye condition that causes fluid to build up under the retina. It can be linked to infections, cancer, or medicines.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Acute Exudative Polymorphous Vitelliform Maculopathy (AEPVM) is a rare retinal disorder characterized by serous subretinal detachments that progress to vitelliform lesions."
+      },
+      {
+        "src": "S3",
+        "quote": "we identified 81 cases (mean age 46 ± 16.9 years, 43.2% female) with etiologies including idiopathic (43), infectious (10), paraneoplastic (19), and medication-induced (9)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Acute exudative polymorphous vitelliform maculopathy is a rare retinal disorder where fluid collects under the retina, forming vitelliform lesions. A review of 81 cases found the average age was 46, with 43.2% of patients being female. The causes are varied, including idiopathic, infectious, paraneoplastic, and medication-induced factors.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Acute Exudative Polymorphous Vitelliform Maculopathy (AEPVM) is a rare retinal disorder characterized by serous subretinal detachments that progress to vitelliform lesions."
+        },
+        {
+          "src": "S3",
+          "quote": "We identified 81 cases (mean age 46 ± 16.9 years, 43.2% female) with etiologies including idiopathic (43), infectious (10), paraneoplastic (19), and medication-induced (9)."
+        }
+      ]
+    },
+    {
+      "text": "For idiopathic cases, local or systemic corticosteroids improved subretinal fluid and vision in 100% of cases. For paraneoplastic cases, treatments like immunotherapy, chemotherapy, and intravitreal methotrexate have been used to improve fluid.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Local or systemic corticosteroids in 17 eyes improved subretinal fluid and vision in 100% of idiopathic, 50% of infectious, and 40% of medication-induced cases."
+        },
+        {
+          "src": "S3",
+          "quote": "In paraneoplastic AEPVM, fluid improved with immunotherapy (2 eyes), chemotherapy (2 eyes), intravitreal methotrexate (1 eye), and aflibercept (2 eyes)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is made through a combination of clinical examination and multimodal imaging. Optical coherence tomography (OCT) is key for seeing the subretinal fluid and structural changes. Fundus autofluorescence and swept-source OCT angiography can also provide important details about the lesions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fundus examination revealed numerous, polymorphous, bleb-like lesions at the posterior pole, corresponding, on structural imaging (optical coherence tomography) to subretinal detachments."
+        },
+        {
+          "src": "S2",
+          "quote": "The bleb-like lesions on infrared imaging were slightly autofluorescent on fundus autofluorescence. Swept-source optical coherence tomography angiography showed signal attenuation because of the presence of subretinal fluid in the choriocapillaris segmentation."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "It is a very rare condition, with fewer than 1 in 1,000,000 cases worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 / 1 000 000"
+    },
+    {
+      "text": "The average age was 46 years, and 43.2% of patients were female.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We identified 81 cases (mean age 46 ± 16.9 years, 43.2% female)"
+        }
+      ],
+      "value": "46 years"
+    },
+    {
+      "text": "It can be the first sign of a serious condition like HIV or cancer.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The fortuitous diagnosis of HIV having as the initial presentation acute exudative polymorphous vitelliform maculopathy in an asymptomatic patient"
+        },
+        {
+          "src": "S3",
+          "quote": "AEPVM was the initial symptom of primary or metastatic melanoma in 5 cases."
+        }
+      ],
+      "value": "HIV or cancer"
+    },
+    {
+      "text": "Corticosteroids improved fluid and vision in all idiopathic cases studied.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Local or systemic corticosteroids in 17 eyes improved subretinal fluid and vision in 100% of idiopathic"
+        }
+      ],
+      "value": "100% of idiopathic cases"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "In one case, a 33-year-old man had blurred vision in both eyes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A 33-year-old man presented with a 10-day history of bilateral blurred vision"
+        }
+      ]
+    },
+    {
+      "text": "Over time, the fluid can progress to vitelliform lesions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "serous subretinal detachments that progress to vitelliform lesions"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can occur in young adults, as seen in a 21-year-old woman with HIV.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "An active 21-year-old white woman presented to the emergency department"
+        }
+      ],
+      "age": "21 years",
+      "title": "Young adult"
+    },
+    {
+      "text": "In one case, a 33-year-old man presented with the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A 33-year-old man presented with a 10-day history of bilateral blurred vision"
+        }
+      ],
+      "age": "33 years",
+      "title": "Middle-aged adult"
+    },
+    {
+      "text": "The average age was 46 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We identified 81 cases (mean age 46 ± 16.9 years"
+        }
+      ],
+      "age": "46 years",
+      "title": "Average age"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition affects the macula.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Acute Exudative Polymorphous Vitelliform Maculopathy (AEPVM) is a rare retinal disorder"
+        }
+      ],
+      "part": "Macula",
+      "name": "Macula"
+    },
+    {
+      "text": "It can cause fluid to build up under the retina, leading to subretinal detachments.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "characterized by serous subretinal detachments"
+        }
+      ],
+      "part": "Retina",
+      "name": "Retina"
+    },
+    {
+      "text": "The fluid can progress to form vitelliform lesions in the macula.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "serous subretinal detachments that progress to vitelliform lesions"
+        }
+      ],
+      "part": "Macula",
+      "name": "Macula"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made through a combination of clinical examination and multimodal imaging. Optical coherence tomography (OCT) is key for seeing the subretinal fluid and structural changes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fundus examination revealed numerous, polymorphous, bleb-like lesions at the posterior pole, corresponding, on structural imaging (optical coherence tomography) to subretinal detachments."
+        }
+      ]
+    },
+    {
+      "text": "Fundus autofluorescence and swept-source OCT angiography can also provide important details about the lesions and blood flow.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The bleb-like lesions on infrared imaging were slightly autofluorescent on fundus autofluorescence. Swept-source optical coherence tomography angiography showed signal attenuation because of the presence of subretinal fluid in the choriocapillaris segmentation."
+        }
+      ]
+    },
+    {
+      "text": "A full body check was performed to find the underlying cause in cases linked to an infection or cancer.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hence, a systemic blood workup was performed."
+        },
+        {
+          "src": "S4",
+          "quote": "He was subsequently admitted to hospital for a full paraneoplastic workup."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for atypical central serous retinopathy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Ocular Coherence Tomography (OCT) and fundal examination coincided with a diagnosis of atypical central serous retinopathy."
+        }
+      ],
+      "name": "Atypical central serous retinopathy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Local or systemic corticosteroids are used to treat the idiopathic form of the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Local or systemic corticosteroids in 17 eyes improved subretinal fluid and vision in 100% of idiopathic"
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Idiopathic AEPVM",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Immunotherapy, chemotherapy, intravitreal methotrexate, and aflibercept have been used to treat the paraneoplastic form of the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In paraneoplastic AEPVM, fluid improved with immunotherapy (2 eyes), chemotherapy (2 eyes), intravitreal methotrexate (1 eye), and aflibercept (2 eyes)."
+        }
+      ],
+      "name": "Immunotherapy, chemotherapy, intravitreal methotrexate, aflibercept",
+      "use": "Paraneoplastic AEPVM",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the most likely cause of my condition?",
+        "What tests do I need to find the underlying cause?",
+        "What are the possible treatments for my specific type of AEPVM?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How will we know if the treatment is working?",
+        "What are the side effects of the treatment I am receiving?",
+        "How often will I need to have my eyes checked?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "What are the chances of the condition coming back?",
+        "What should I do if my vision changes again?",
+        "Are there any long-term effects of the treatment on my eyes?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the idiopathic form of the condition is not yet known.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "with etiologies including idiopathic (43)"
+        }
+      ]
+    },
+    {
+      "text": "The long-term outcomes and the best treatment for all types of the condition are not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The variable response to treatment and the potential link between AEPVM and primary and recurrent melanoma highlights the need for further research."
+        }
+      ]
+    }
+  ]
+}

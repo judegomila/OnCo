@@ -1,0 +1,712 @@
+{
+  "orpha": "268882",
+  "slug": "arnold-chiari-malformation-type-i",
+  "name": "Arnold-Chiari malformation type I",
+  "synonyms": [
+    "Chiari malformation type 1",
+    "Chiari malformation type I",
+    "Arnold-Chiari malformation type 1"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:268882",
+      "url": "https://www.orpha.net/en/disease/detail/268882",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Langridge 2017: Chiari Malformation Type 1: A Systematic Review of Natural History and Conservative Management",
+      "url": "https://doi.org/10.1016/j.wneu.2017.04.082",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Hayhurst 2008: Initial management of hydrocephalus associated with Chiari malformation Type I-syringomyelia complex via endoscopic third ventriculostomy: an outcome analysis",
+      "url": "https://doi.org/10.3171/jns/2008/108/6/1211",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Massimi 2022: Diagnosis and treatment of Chiari malformation type 1 in children: the International Consensus Document",
+      "url": "https://doi.org/10.1007/s10072-021-05317-9",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Ghaly 2012: Anesthetic management during Cesarean section in a woman with residual Arnold-Chiari malformation Type I, cervical kyphosis, and syringomyelia",
+      "url": "https://doi.org/10.4103/2152-7806.92940",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Lin 2018: Comparison of Results Between Posterior Fossa Decompression with and without Duraplasty for the Surgical Treatment of Chiari Malformation Type I: A Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.1016/j.wneu.2017.10.161",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Lu 2017: The addition of duraplasty to posterior fossa decompression in the surgical treatment of pediatric Chiari malformation Type I: a systematic review and meta-analysis of surgical and performance outcomes",
+      "url": "https://doi.org/10.3171/2017.6.peds16367",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Xu 2017: Posterior fossa decompression with and without duraplasty for the treatment of Chiari malformation type I-a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1007/s10143-016-0731-x",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Wagner 2020: Chiari malformation type I and basilar invagination originating from atlantoaxial instability: a literature review and critical analysis",
+      "url": "https://doi.org/10.1007/s00701-020-04429-z",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Noureldine 2019: Scoliosis in patients with Chiari malformation type I",
+      "url": "https://doi.org/10.1007/s00381-019-04309-7",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Fischbein 2015: Patient-reported Chiari malformation type I symptoms and diagnostic experiences: a report from the national Conquer Chiari Patient Registry database",
+      "url": "https://doi.org/10.1007/s10072-015-2219-9",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Hekman 2012: Positive and negative predictors for good outcome after decompressive surgery for Chiari malformation type 1 as scored on the Chicago Chiari Outcome Scale",
+      "url": "https://doi.org/10.1179/1743132812y.0000000066",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Seaman 2021: Cognitive and Psychological Functioning in Chiari Malformation Type I Before and After Surgical Decompression - A Prospective Cohort Study",
+      "url": "https://doi.org/10.1093/neuros/nyab353",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Koueik 2020: Outcomes in children undergoing posterior fossa decompression and duraplasty with and without tonsillar reduction for Chiari malformation type I and syringomyelia: a pilot prospective multicenter cohort study",
+      "url": "https://doi.org/10.3171/2019.8.peds19154",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Bakim 2013: The quality of life and psychiatric morbidity in patients operated for Arnold-Chiari malformation type I",
+      "url": "https://doi.org/10.3109/13651501.2013.778295",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Türkmen 2023: Effects of Two Exercise Regimes on Patients with Chiari Malformation Type 1: a Randomized Controlled Trial",
+      "url": "https://doi.org/10.1007/s12311-022-01397-1",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Arnold-Chiari malformation type I is a condition where the lower part of the brain sits lower than usual, crowding the opening at the base of the skull. It can cause headaches, neck pain, and mild coordination problems, though many people have no symptoms.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Type I Arnold-Chiari malformation (ACM) has an adult onset and consists of a downward displacement of the cerebellar tonsils and the medulla through the foramen magnum."
+      },
+      {
+        "src": "S6",
+        "quote": "Type I ACM may manifest with headaches, neck pain, and mild coordination problems, but most often it is asymptomatic and discovered incidentally on brain or cervical spine MRI scans."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Arnold-Chiari malformation type I is a rare condition where the cerebellar tonsils and medulla are displaced downward through the foramen magnum. It is a variation of hindbrain development that can occur in asymptomatic individuals, with a point prevalence that is unknown worldwide. The condition is associated with the DKK1 gene, though inheritance is unknown.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Type I Arnold-Chiari malformation (ACM) has an adult onset and consists of a downward displacement of the cerebellar tonsils and the medulla through the foramen magnum."
+        },
+        {
+          "src": "S2",
+          "quote": "Chiari malformation type 1 (CM-1) is a variation of hindbrain development that can sometimes occur in asymptomatic individuals."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: DKK1. Age of onset: Infancy, Neonatal. Inheritance: Unknown. How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms vary widely. Headache and neck pain are very frequent, occurring in 99-80% of cases. Other frequent symptoms include tinnitus, nystagmus, cranial nerve compression, vocal cord paralysis, dysphagia, gait ataxia, progressive cerebellar ataxia, myelopathy, vertigo, lower limb hyperreflexia, increased intracranial pressure, scoliosis, and syringomyelia. Some symptoms, such as urinary incontinence, photophobia, diplopia, and muscle weakness, are occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Headache: Very frequent (99-80%). Recurrent paroxysmal headache: Very frequent (99-80%). Neck pain: Very frequent (99-80%). Small posterior fossa: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tinnitus: Frequent (79-30%). Nystagmus: Frequent (79-30%). Cranial nerve compression: Frequent (79-30%). Vocal cord paralysis: Frequent (79-30%). Dysphagia: Frequent (79-30%). Gait ataxia: Frequent (79-30%). Progressive cerebellar ataxia: Frequent (79-30%). Myelopathy: Frequent (79-30%). Vertigo: Frequent (79-30%). Lower limb hyperreflexia: Frequent (79-30%). Increased intracranial pressure: Frequent (79-30%). Scoliosis: Frequent (79-30%). Fused cervical vertebrae: Frequent (79-30%). Syringomyelia: Frequent (79-30%). Somatic sensory dysfunction: Frequent (79-30%). Cervical C2/C3 vertebral fusion: Frequent (79-30%). Anteriorly placed odontoid process: Frequent (79-30%). Cranial nerve paralysis: Frequent (79-30%). Distal peripheral sensory neuropathy: Frequent (79-30%). Abnormality of the vestibulocochlear nerve: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Urinary incontinence: Occasional (29-5%). Photophobia: Occasional (29-5%). Diplopia: Occasional (29-5%). Muscle weakness: Occasional (29-5%). Abnormality of the musculature of the lower limbs: Occasional (29-5%). Brain stem compression: Occasional (29-5%). Babinski sign: Occasional (29-5%). Basilar impression: Occasional (29-5%). Adult onset sensorineural hearing impairment: Occasional (29-5%). Central sleep apnea: Occasional (29-5%). Basilar invagination: Occasional (29-5%). Fatigable weakness of swallowing muscles: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "The natural history of mild symptomatic and asymptomatic cases in adults is relatively benign and nonprogressive. In symptomatic patients who do not undergo surgery, headaches and nausea often improve, whereas ataxia and sensory disturbance tend not to improve spontaneously. Most asymptomatic individuals remain asymptomatic, even in the presence of syringomyelia. The decision to perform surgical decompression should be based on the severity and duration of symptoms at presentation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In symptomatic patients who did not undergo surgery, headaches and nausea often improved, whereas ataxia and sensory disturbance tended not to improve spontaneously."
+        },
+        {
+          "src": "S2",
+          "quote": "Most asymptomatic individuals with CM-1 remained asymptomatic (93.3%) even in the presence of syringomyelia."
+        },
+        {
+          "src": "S2",
+          "quote": "The natural history of mild symptomatic and asymptomatic CM-1 in adults is relatively benign and nonprogressive; the decision to perform surgical decompression should be based on severity and duration of a patient's symptoms at presentation."
+        }
+      ]
+    },
+    {
+      "text": "For children, an international consensus document recommends conservative management for asymptomatic children without syringomyelia, even with significant tonsillar descent. Surgery is indicated for the appearance of symptoms, or for a syrinx larger than 5-8 mm or progressively enlarging. In children with CM1 and hydrocephalus, hydrocephalus should be treated first to relieve raised intracranial pressure. For symptomatic children without syringomyelia, bony decompression of the posterior fossa alone could be performed. In children with syringomyelia, bony decompression plus duraplasty is preferable.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In asymptomatic children with incidentally discovered, isolated CM1 and no syringomyelia , surgery is not indicated Agreement: 94.1%"
+        },
+        {
+          "src": "S4",
+          "quote": "In asymptomatic children with incidentally discovered CM1 and syringomyelia, surgery is indicated in cases of syrinx larger than 5–8 mm , and smaller syrinx increasing in size Agreement: 82.4%"
+        },
+        {
+          "src": "S4",
+          "quote": "In symptomatic children with CM1 and hydrocephalus, it is recommended to treat hydrocephalus first to relieve raised intracranial pressure and to avoid post-operatory complications. CM1 can be treated afterwards if symptoms do not disappear Agreement: 90.9%"
+        },
+        {
+          "src": "S4",
+          "quote": "In symptomatic CM1 children without syringomyelia , the bony decompression of the posterior fossa alone could be performed for the low complication rate, if the family accepts the perspective of possible second surgery Agreement: 80.9%"
+        },
+        {
+          "src": "S4",
+          "quote": "In CM1 children with syringomyelia, bony decompression + duraplasty is preferable Agreement: 81.8%"
+        }
+      ]
+    },
+    {
+      "text": "Surgical treatment for symptomatic cases typically involves foramen magnum decompression. Meta-analyses show that posterior fossa decompression with duraplasty leads to a higher likelihood of clinical improvement in patients with syringomyelia and a decreased likelihood of recurrence, but with an increased risk of cerebrospinal fluid-related complications such as cerebrospinal fluid leak and aseptic meningitis. In patients without syringomyelia, posterior fossa decompression alone can be a preferred choice due to similar clinical improvement and lower costs.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Compared with PFD, PFDD led to a mean greater increase in operative time than did PFD [standardized mean difference, -2.35; 95% confidence interval [CI], (-2.70 to -1.99)], a higher likelihood of clinical improvement in patients with syringomyelia (relative risk [RR], 0.70; 95% CI, 0.49-0.98), no increased RR of clinical improvement in patients without syringomyelia, no increased RR of imaging improvement, but an increased RR of cerebrospinal fluid-related complications (RR, 0.29; 95% CI, 0.15-0.58), cerebrospinal fluid leak, aseptic meningitis, pseudomeningocele, and a decreased likelihood of recurrence rate."
+        },
+        {
+          "src": "S10",
+          "quote": "PFDD can be an optimal surgical strategy because of its higher clinical improvement and lower recurrence rate in the patients with syringomyelia. In patients without syringomyelia, PFD can be a preferred choice because of its similar clinical improvement and lower costs."
+        }
+      ]
+    },
+    {
+      "text": "There is a real disagreement between sources about the role of atlantoaxial instability. One idea suggests that atlantoaxial instability is the shared cause of Chiari malformation type I and basilar invagination, and that C1-2 fusion should be the single solution. However, a careful review finds that there is not enough proof yet to support this idea. So, it would not be right to stop using surgical methods that have worked well and replace them with one single method for everyone.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Commonly found in patients with these entities, atlantoaxial instability has been suspected to cause both Chiari malformation type I and basilar invagination, which renders the tried and tested surgical decompression strategy ineffective. In turn, C1-2 fusion is proposed as a single solution for all CVJ abnormalities"
+        },
+        {
+          "src": "S15",
+          "quote": "At present, there is insufficient evidence supporting the hypothesis of atlantoaxial instability being the common progenitor for CVJ abnormalities. Abolishing tried and tested surgical procedures in favor of a single universal approach would thus be unwarranted."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Headache and neck pain are the most common symptoms, reported in 99-80% of people with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Headache: Very frequent (99-80%). Recurrent paroxysmal headache: Very frequent (99-80%). Neck pain: Very frequent (99-80%)."
+        }
+      ],
+      "value": "99-80%"
+    },
+    {
+      "text": "Syringomyelia, a fluid-filled cavity in the spinal cord, is a frequent associated finding, occurring in 79-30% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Syringomyelia: Frequent (79-30%)."
+        }
+      ],
+      "value": "79-30%"
+    },
+    {
+      "text": "Most people with an asymptomatic diagnosis remain asymptomatic, even if they have syringomyelia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most asymptomatic individuals with CM-1 remained asymptomatic (93.3%) even in the presence of syringomyelia."
+        }
+      ],
+      "value": "93.3%"
+    },
+    {
+      "text": "The actual incidence of the malformation is higher than initially thought, at approximately 0.6-0.7%.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Advances in neuroimaging and more frequent use of MRI showed that the actual incidence of the malformation is much higher than initially thought (approximately 0.6–0.7%)."
+        }
+      ],
+      "value": "0.6-0.7%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is a variation of hindbrain development where the cerebellar tonsils and medulla are displaced downward through the foramen magnum.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Type I Arnold-Chiari malformation (ACM) has an adult onset and consists of a downward displacement of the cerebellar tonsils and the medulla through the foramen magnum."
+        },
+        {
+          "src": "S2",
+          "quote": "Chiari malformation type 1 (CM-1) is a variation of hindbrain development that can sometimes occur in asymptomatic individuals."
+        }
+      ]
+    },
+    {
+      "text": "This downward displacement can alter cerebrospinal fluid flow at the cervicomedullary junction and compress the brainstem.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Chiari Malformation Type I (CM-I) is defined as cerebellar tonsil displacement more than 5 mm below the foramen magnum. This displacement can alter cerebrospinal fluid flow at the cervicomedullary junction resulting in Valsalva-induced headaches and syringomyelia and compress the brainstem resulting in bulbar symptoms."
+        }
+      ]
+    },
+    {
+      "text": "The altered flow and compression can lead to the formation of a fluid-filled cavity in the spinal cord, known as syringomyelia.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "This displacement can alter cerebrospinal fluid flow at the cervicomedullary junction resulting in Valsalva-induced headaches and syringomyelia and compress the brainstem resulting in bulbar symptoms."
+        }
+      ]
+    },
+    {
+      "text": "The displacement can alter cerebrospinal fluid flow, leading to headaches and a fluid-filled cavity in the spinal cord, and can compress the brainstem, leading to bulbar symptoms.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "This displacement can alter cerebrospinal fluid flow at the cervicomedullary junction resulting in Valsalva-induced headaches and syringomyelia and compress the brainstem resulting in bulbar symptoms."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can have an onset in infancy or the neonatal period, though it is also known to have an adult onset.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S6",
+          "quote": "Type I Arnold-Chiari malformation (ACM) has an adult onset and consists of a downward displacement of the cerebellar tonsils and the medulla through the foramen magnum."
+        }
+      ],
+      "age": "Infancy, Neonatal, Adult",
+      "title": "Onset"
+    },
+    {
+      "text": "In children, the condition is often discovered incidentally. Asymptomatic children should be followed up until the end of their growth, with a schedule based on their clinical picture and degree of tonsils herniation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In asymptomatic children with incidentally discovered CM1 and no syringomyelia , neurological follow-up and whole neuraxis MRI should be performed until the end of growth, with a schedule based on clinical picture and degree of tonsils herniation. Agreement: 91.2%"
+        }
+      ],
+      "age": "Childhood",
+      "title": "Follow-up"
+    },
+    {
+      "text": "In adults, mild cases that cause symptoms or no symptoms tend to be mild and not get worse. The choice to do surgery to relieve pressure should be based on how severe the symptoms are and how long they have lasted.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The natural history of mild symptomatic and asymptomatic CM-1 in adults is relatively benign and nonprogressive; the decision to perform surgical decompression should be based on severity and duration of a patient's symptoms at presentation."
+        }
+      ],
+      "age": "Adult",
+      "title": "Natural history"
+    }
+  ],
+  "body": [
+    {
+      "text": "The spinal cord can be affected by the development of syringomyelia, a fluid-filled cavity. This can cause dysesthesia, sensory disturbances, or pain, and motor deficits tend to be a late symptom.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Syringomyelia and syringobulbia refer to longitudinally oriented fluid-filled cavities of any size respectively in the spinal cord and brain stem, expanding from the region of its largest diameter in the upper and/or lower direction."
+        },
+        {
+          "src": "S4",
+          "quote": "The typical clinical symptoms of syringomyelia consist of dysesthesia, sensory disturbances, or pain caused by maneuvers, such as Valsalva, cough, laughter, or sneezing in the corresponding dermatomes, while motor deficits tend to be a late symptom."
+        }
+      ],
+      "part": "Spinal cord",
+      "name": "Spinal cord"
+    },
+    {
+      "text": "The skull and spine can show abnormalities such as a small posterior fossa, scoliosis, fused cervical vertebrae, and an anteriorly placed odontoid process.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Small posterior fossa: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fused cervical vertebrae: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cervical C2/C3 vertebral fusion: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anteriorly placed odontoid process: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skull and spine",
+      "name": "Skull and spine"
+    },
+    {
+      "text": "Cranial nerve compression is a frequent finding, along with symptoms such as tinnitus, nystagmus, vocal cord paralysis, and difficulty swallowing.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Tinnitus: Frequent (79-30%). Nystagmus: Frequent (79-30%). Cranial nerve compression: Frequent (79-30%). Vocal cord paralysis: Frequent (79-30%). Dysphagia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Cranial nerves",
+      "name": "Cranial nerves"
+    }
+  ],
+  "checks": [
+    {
+      "text": "For children who have no symptoms, where the condition was found by chance, and who do not have a fluid-filled cavity in the spinal cord, they should have neurological checks and MRI scans of the whole brain and spinal cord until they stop growing. The schedule should be based on their clinical picture and how far the tonsils have moved down.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In asymptomatic children with incidentally discovered CM1 and no syringomyelia , neurological follow-up and whole neuraxis MRI should be performed until the end of growth, with a schedule based on clinical picture and degree of tonsils herniation. Agreement: 91.2%"
+        }
+      ],
+      "organ": "Neurological and MRI",
+      "test": "Neurological follow-up and whole neuraxis MRI",
+      "who": "Asymptomatic children with incidentally discovered diagnosis and no syringomyelia",
+      "start": "Until the end of growth",
+      "repeat": "Schedule based on clinical picture and degree of tonsils herniation"
+    },
+    {
+      "text": "For children who have had a successful surgery, long-term follow-up after surgery is done by a clinical examination and MRI scans of the whole brain and spinal cord for at least 10 years, or until they stop growing. The timetable depends on the clinical and MRI findings.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In case of success of surgery , the long-term postoperative follow-up is performed by a clinical examination and whole neuraxis MRI for at least 10 years, or until the end of growth, with a timetable depending on clinical and MRI patterns. Agreement: 88.2%"
+        }
+      ],
+      "organ": "Neurological and MRI",
+      "test": "Clinical examination and whole neuraxis MRI",
+      "who": "Children who have had a successful surgery",
+      "start": "Postoperative",
+      "repeat": "For at least 10 years, or until the end of growth"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition is often discovered incidentally on brain or cervical spine MRI scans. Advances in neuroimaging and more frequent use of MRI have shown that the actual incidence is much higher than initially thought.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Type I ACM may manifest with headaches, neck pain, and mild coordination problems, but most often it is asymptomatic and discovered incidentally on brain or cervical spine MRI scans."
+        },
+        {
+          "src": "S6",
+          "quote": "Advances in neuroimaging and more frequent use of MRI showed that the actual incidence of the malformation is much higher than initially thought (approximately 0.6–0.7%)."
+        }
+      ]
+    },
+    {
+      "text": "The average time to diagnosis from the first physician visit to diagnosis is 3.43 years. Common misdiagnoses are classified as psychological and neurological. Only 8.46% of patients had previous awareness of the condition.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Average time to diagnosis from first physician visit to diagnosis was 3.43 years, and only 8.46 % of patients had previous awareness of CM."
+        },
+        {
+          "src": "S19",
+          "quote": "Common misdiagnoses were classified as psychological (19.26 %) and neurological (19.26 %)."
+        }
+      ]
+    },
+    {
+      "text": "For children with Chiari malformation type 1 and cognitive or behavioral issues, like autism, who cannot describe their symptoms due to communication problems, doctors must use careful clinical and instrumental tests. This is necessary to find signs of cerebellar tonsils ectopia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In children with CM1 and cognitive and/or behavioral disorders (such as autism) not able to correctly report their symptoms because of communication impairment, careful clinical and instrumental assessments are mandatory to detect symptoms and signs of cerebellar tonsils ectopia Agreement: 97.1%"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition can look like migraine or other types of headache. A thorough check by a brain and nerve specialist is needed. This helps rule out other health problems. It also helps doctors understand children with complex needs, such as behavior disorders.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In symptomatic children, the role of the pediatric neurologist seems to be crucial in achieving a correct indication to surgery. Firstly, it is important for the differential diagnosis between CM1 headache and migraine or headaches resulting from other conditions."
+        },
+        {
+          "src": "S4",
+          "quote": "Moreover, a careful neurological evaluation is mandatory to rule out comorbidities and to correctly understand complex children (such as those with behavior disorders)."
+        }
+      ],
+      "name": "Migraine"
+    },
+    {
+      "text": "The condition can be mistaken for psychological or neurological disorders. Common misdiagnoses are classified as psychological and neurological.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Common misdiagnoses were classified as psychological (19.26 %) and neurological (19.26 %)."
+        }
+      ],
+      "name": "Psychological and neurological disorders"
+    },
+    {
+      "text": "In people with this condition, a curved spine often has unusual features. These include starting at a young age, curving to the left, or curving backward. Nerve problems may also be present. A magnetic resonance imaging scan is advised for patients with a curved spine of unknown cause who show these unusual signs.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "In CM patients, scoliosis presents with atypical features such as early onset, left apical or kyphotic curvature, and neurological deficits."
+        },
+        {
+          "src": "S17",
+          "quote": "While spinal X-rays are essential to confirm the diagnosis of scoliosis among CM patients, a magnetic resonance imaging (MRI) is also recommended in IS patients with atypical presentations."
+        }
+      ],
+      "name": "Idiopathic scoliosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Foramen magnum decompression is the mainstay of treatment. It involves removing the suboccipital bone and doing a laminectomy of C1 and C2, followed by duraplasty. The purpose is to provide wide decompression, which expands the posterior fossa volume and allows the cerebellar tonsils to ascend.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The purpose of surgical treatment is to provide wide decompression and is accomplished by removing the suboccipital bone and doing laminectomy of C1 and C2 followed by duraplasty."
+        },
+        {
+          "src": "S6",
+          "quote": "Once the surgery is completed, the posterior fossa volume expands and the cerebellar tonsils ascend."
+        },
+        {
+          "src": "S4",
+          "quote": "Once predisposing factors such as hydrocephalus have been dealt with, foramen magnum decompression remains the mainstay of treatment."
+        }
+      ],
+      "name": "Foramen magnum decompression",
+      "use": "Treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Posterior fossa decompression with duraplasty is associated with greater overall clinical improvement, along with longer length of stay and more postoperative complications compared with posterior fossa decompression only. It is preferable in children with syringomyelia.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "PFDD was associated with greater overall clinical improvement (p = 0.009), along with longer length of stay (p < 0.0001) and more postoperative complications (p = 0.0001) compared with PFDO."
+        },
+        {
+          "src": "S4",
+          "quote": "In CM1 children with syringomyelia, bony decompression + duraplasty is preferable Agreement: 81.8%"
+        }
+      ],
+      "name": "Posterior fossa decompression with duraplasty",
+      "use": "Symptomatic cases, particularly with syringomyelia",
+      "watch": "Longer length of stay and more postoperative complications.",
+      "standing": "In use"
+    },
+    {
+      "text": "A procedure called endoscopic third ventriculostomy is a lasting way to treat fluid buildup in the brain linked to this condition. It works well as a first treatment. Doctors suggest using it instead of the standard tube placed in the belly. Treating the fluid buildup alone is often enough. This may mean the patient does not need surgery to relieve pressure on the brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Endoscopic third ventriculostomy provides a durable method of treatment for hydrocephalus associated with CM-I."
+        },
+        {
+          "src": "S3",
+          "quote": "It is effective as a primary treatment, and the authors advocate its use as a replacement for routine ventriculoperitoneal shunt insertion in these patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Management of the hydrocephalus alone is often sufficient and may obviate decompression, although a significant proportion of patients will still need both procedures."
+        }
+      ],
+      "name": "Endoscopic third ventriculostomy",
+      "use": "Hydrocephalus associated with the condition",
+      "watch": "A significant proportion of patients will still need both procedures (endoscopic third ventriculostomy and foramen magnum decompression).",
+      "standing": "In use"
+    },
+    {
+      "text": "Exercise programs can help with pain, balance, body position sense, posture, coordination, and quality of life. This applies to people with the condition who do not need surgery. This finding comes from a small study where 16 patients were randomly assigned to two different exercise plans.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "Our preliminary findings indicate that exercise programs can improve pain, balance, proprioception, posture, coordination, and quality of life in CM type 1."
+        },
+        {
+          "src": "S26",
+          "quote": "Therefore, exercise should be considered safe, beneficial, and low-cost treatment option for CM type 1 patients without surgical indications."
+        },
+        {
+          "src": "S26",
+          "quote": "Sixteen patients were randomized to two different exercise programs: a tailored exercise protocol for CM (TEP-CM) and cervical spinal stabilization exercises (CSSE)."
+        }
+      ],
+      "name": "Exercise programs",
+      "use": "People without surgical indications",
+      "watch": "Based on a small randomized controlled trial of 16 patients.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "It is not known how this condition is passed from parents to children. Some studies looked at gene changes in individual cases. They found that the link between this condition and autism and/or epilepsy is not common. This is true except for very rare and specific groups of symptoms.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S4",
+          "quote": "Some reports investigating the role of genetic mutations in isolated cases showed that the association between CM1 and autism and/or epilepsy is occasional, except for very rare and specific syndromes."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with this condition may have brain-related health issues. These include memory problems and difficulty with speech. They may also have mental health issues like depression and anxiety. Having a mental health condition affects the body. It also worsens mental well-being, social relationships, and the person's environment.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Neurocognitive comorbidities included memory difficulties (43.88 %) and aphasia (43.75 %) and psychological disorders such as depression (31.77 %) and anxiety disorders (19.92 %) were reported."
+        },
+        {
+          "src": "S25",
+          "quote": "The presence of a psychiatric condition influences not only the physical aspect but also deteriorates the psychological and social relations and environmental aspect."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "A curved spine can be found in people with this condition. Checking the spine regularly is a key first step. Doctors must watch closely to see if the curve stays stable or gets worse.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Early detection of scoliosis on routine spinal examination and close follow-up on curve stability and progression are essential initial steps in the management of scoliosis, especially in patients with CM, who may require full spine MRI to screen for associated neuro-axial anomalies; bracing and spinal fusion may be subsequently pursued in high-risk patients."
+        }
+      ],
+      "title": "Movement"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is atlantoaxial instability the common cause of the condition and basilar invagination?",
+      "a": {
+        "text": "One hypothesis suggests that atlantoaxial instability is the common progenitor for Chiari malformation type I and basilar invagination, and that C1-2 fusion should be the single solution for all craniovertebral junction abnormalities.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "Commonly found in patients with these entities, atlantoaxial instability has been suspected to cause both Chiari malformation type I and basilar invagination, which renders the tried and tested surgical decompression strategy ineffective. In turn, C1-2 fusion is proposed as a single solution for all CVJ abnormalities"
+          }
+        ]
+      },
+      "b": {
+        "text": "A careful review finds that there is not enough proof yet to say that atlantoaxial instability is the shared cause of problems at the top of the spine. So, it would not be right to stop using surgical methods that have worked well and replace them with one single method for everyone.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "At present, there is insufficient evidence supporting the hypothesis of atlantoaxial instability being the common progenitor for CVJ abnormalities. Abolishing tried and tested surgical procedures in favor of a single universal approach would thus be unwarranted."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What are the chances that my child's symptoms are caused by the condition rather than another problem like migraine?",
+        "How often will we need to have MRI scans, and what are we looking for?",
+        "What are the signs that the condition is getting worse and we should consider surgery?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the benefits and risks of the different types of surgery, such as with and without duraplasty?",
+        "What are the chances of the syrinx shrinking or going away after surgery?",
+        "What should we do if the symptoms do not improve after the surgery?"
+      ]
+    },
+    {
+      "when": "Living with the condition",
+      "qs": [
+        "How will the condition affect my child's ability to do physical education and sports at school?",
+        "What can we do to help manage the headaches and neck pain at home?",
+        "How will the condition affect my child's mental health, and what support is available?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The inheritance of the condition is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "The point prevalence of the condition worldwide is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "There is little data correlating specific symptoms to surgical outcome. More evidence from advanced multi-center studies is needed to provide illumination for the surgical decision making.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Posterior fossa decompression (PFD) is commonly applied as treatment for Chiari malformation type 1 (CM1), an entity which is associated with a variety of presenting symptoms but little data correlating symptoms to surgical outcome."
+        },
+        {
+          "src": "S13",
+          "quote": "More evidence from advanced multi-center studies are needed to provide illumination for the surgical decision making of CM-I."
+        }
+      ]
+    },
+    {
+      "text": "The long-term effects of reducing the size of the brain tissue at the base of the skull have not been studied. This is an important area for future research.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "The long-term sequelae of tonsillar reduction have not been addressed and would be an important consideration in future investigations."
+        }
+      ]
+    }
+  ]
+}

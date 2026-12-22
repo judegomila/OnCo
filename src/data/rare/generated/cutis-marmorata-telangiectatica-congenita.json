@@ -1,0 +1,553 @@
+{
+  "orpha": "1556",
+  "slug": "cutis-marmorata-telangiectatica-congenita",
+  "name": "Cutis marmorata telangiectatica congenita",
+  "synonyms": [
+    "CMTC"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1556",
+      "url": "https://www.orpha.net/en/disease/detail/1556",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Memarzadeh 2014: Limb length discrepancy in cutis marmorata telangiectatica congenita: an audit of assessment and management in a multidisciplinary setting",
+      "url": "https://doi.org/10.1111/bjd.12700",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Bui 2019: Cutis marmorata telangiectatica congenita: a literature review",
+      "url": "https://doi.org/10.1186/s13023-019-1229-8",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Elitt 2020: Cutis marmorata telangiectatica congenita: a focus on its diagnosis, ophthalmic anomalies, and possible etiologic factors",
+      "url": "https://doi.org/10.1080/13816810.2020.1744018",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Downey 2023: Cutis marmorata telangiectatica congenita: Incidence of extracutaneous manifestations and a proposed clinical definition",
+      "url": "https://doi.org/10.1111/pde.15377",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Kamholtz 2026: Clinical presentation, risk factors, and comorbidities of cutis marmorata telangiectatica congenita: a systematic review",
+      "url": "https://doi.org/10.1038/s41390-025-04588-8",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Canham 2008: Macrocephaly-cutis marmorata telangiectatica congenita: a report on the natural history of a mild case",
+      "url": "https://doi.org/10.1097/mcd.0b013e3283136948",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Cutis marmorata telangiectatica congenita is a rare congenital vascular condition that causes a persistent, marbled pattern on the skin. It is usually benign on its own, but can be associated with other problems, such as body asymmetry and neurological defects.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Cutis marmorata telangiectatica congenita (CMTC) is a rare capillary malformation characterised by persistent reticulated marbled erythema."
+      },
+      {
+        "src": "S4",
+        "quote": "CMTC is usually reported to be a benign condition; however, associated anomalies are not rare."
+      },
+      {
+        "src": "S4",
+        "quote": "The most frequent anomaly was body asymmetry, seen in 37.7%."
+      },
+      {
+        "src": "S4",
+        "quote": "In addition, 10.1% had neurological defects, where the most frequent symptoms were seizures and developmental delay."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cutis marmorata telangiectatica congenita (CMTC) is a rare birth defect of the blood vessels. It is a type of capillary malformation. It causes a lasting, net-like, marbled pattern on the skin. This pattern does not fade when the area is warmed. It is often in one area, such as a limb, but can also be spread across the body.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cutis marmorata telangiectatica congenita (CMTC) is a rare congenital vascular anomaly, classified as a simple vascular malformation and subclassified as a capillary malformation (CM) by the International Society for the Study of Vascular Anomalies (ISSVA)."
+        },
+        {
+          "src": "S4",
+          "quote": "CMTC is described as a persistent reticulated marbled erythema, which blanches with pressure and does not resolve with heating."
+        },
+        {
+          "src": "S6",
+          "quote": "CMTC is usually localized but may rarely be generalized."
+        }
+      ]
+    },
+    {
+      "text": "The skin affected by CMTC may develop thinning (atrophy) and sores (ulcerations). A common associated feature is body asymmetry, where one limb or part of the body is larger or smaller than the other. This can lead to a difference in leg length, which is below the significant threshold in most cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The affected cutaneous areas may develop cutaneous atrophy and ulcerations, and may also be associated with body asymmetry."
+        },
+        {
+          "src": "S3",
+          "quote": "Limb length discrepancy and asymmetry are common in CMTC; however, this is below the significant threshold in most cases."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "The main skin feature is a marbled pattern that does not fade with warmth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CMTC is described as a persistent reticulated marbled erythema, which blanches with pressure and does not resolve with heating."
+        }
+      ],
+      "value": "Persistent marbled skin"
+    },
+    {
+      "text": "In a large review, 42.5% of the patients studied had other health problems alongside the skin condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A total of 206 patients (42.5%) had associated anomalies"
+        }
+      ],
+      "value": "42.5% have other problems"
+    },
+    {
+      "text": "Eye problems, such as glaucoma, are a key concern that requires regular specialist monitoring.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We suggest that children with CMTC should be referred to an ophthalmologist for regular follow-up"
+        }
+      ],
+      "value": "Eye checks needed"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A genetic change may occur after the egg is fertilised, affecting a patch of skin.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The recent genetic finding of GNA11 mutation in affected skin confirms that CMTC is possibly a postzygotic mosaic condition."
+        }
+      ]
+    },
+    {
+      "text": "The skin shows a persistent, marbled pattern that does not fade when the area is warmed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CMTC is described as a persistent reticulated marbled erythema, which blanches with pressure and does not resolve with heating."
+        }
+      ]
+    },
+    {
+      "text": "The affected skin may also develop thinning (atrophy) or sores (ulcerations), and may be associated with body asymmetry.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The affected cutaneous areas may develop cutaneous atrophy and ulcerations, and may also be associated with body asymmetry."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, the condition is linked to abnormalities in other parts of the body, such as the eyes or brain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "associated anomalies such as congenital glaucoma, limb asymmetry and central nervous system involvement are frequently observed"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, the marbled skin pattern is present and does not fade when the baby is warmed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CMTC is described as a persistent reticulated marbled erythema, which blanches with pressure and does not resolve with heating."
+        }
+      ],
+      "age": "Birth",
+      "title": "Newborn"
+    },
+    {
+      "text": "The skin pattern may start to fade over time.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Improvement in the marbled skin appearance over time was described in 143 (29.5%) patients"
+        }
+      ],
+      "age": "Over time",
+      "title": "Childhood"
+    },
+    {
+      "text": "During the growth period, any difference in leg length can become more apparent and may need to be measured and monitored.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This should be followed by standing leg-length radiographs at the age of 10 years (girls) or 12 years (boys), or if the LLD is ≥ 2 cm."
+        }
+      ],
+      "age": "10-12 years",
+      "title": "Pre-teen"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin shows a persistent, marbled pattern that may be accompanied by thinning or sores.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CMTC is described as a persistent reticulated marbled erythema, which blanches with pressure and does not resolve with heating."
+        },
+        {
+          "src": "S4",
+          "quote": "The affected cutaneous areas may develop cutaneous atrophy and ulcerations"
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "One limb or part of the body may be larger or smaller than the other.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most frequent anomaly was body asymmetry, seen in 37.7%."
+        }
+      ],
+      "part": "Limbs",
+      "name": "Limbs"
+    },
+    {
+      "text": "The eyes can be affected by conditions like glaucoma (high pressure in the eye).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The third most frequent anomaly was ophthalmological complications, seen in 9.9% of patients, half of which were congenital glaucoma."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "In some cases, the brain can be affected, leading to problems such as seizures or delays in development.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In addition, 10.1% had neurological defects, where the most frequent symptoms were seizures and developmental delay."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular check-ups by an eye specialist are recommended.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We suggest that children with CMTC should be referred to an ophthalmologist for regular follow-up"
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmology review",
+      "who": "Children with CMTC",
+      "start": "",
+      "repeat": "Regularly"
+    },
+    {
+      "text": "Children with CMTC on their legs should be watched for any difference in leg length as they grow.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "children with CMTC affecting the legs should be monitored for leg length discrepancy throughout the growth period"
+        }
+      ],
+      "organ": "Legs",
+      "test": "Leg length monitoring",
+      "who": "Children with CMTC on the legs",
+      "start": "Childhood",
+      "repeat": "Throughout the growth period"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made by a doctor looking at the skin. The key features are a persistent marbled pattern that does not fade when the area is warmed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CMTC is, however, still a clinical diagnosis."
+        },
+        {
+          "src": "S4",
+          "quote": "CMTC is described as a persistent reticulated marbled erythema, which blanches with pressure and does not resolve with heating."
+        }
+      ]
+    },
+    {
+      "text": "There are suggested sets of criteria to help with diagnosis, but these have not been fully proven to work in all cases. A skin biopsy is not useful because the results are not specific to CMTC.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, these diagnostic criteria have not been validated."
+        },
+        {
+          "src": "S4",
+          "quote": "Histopathology does not play a role in the diagnosis of CMTC due to unspecific and inconsistent findings in skin biopsies."
+        }
+      ]
+    },
+    {
+      "text": "It can be mistaken for other conditions that cause a similar marbled pattern on the skin.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The characteristic marbled erythema of CMTC can also be seen in other conditions such as those listed in Table ."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Physiological cutis marmorata is a temporary marbled pattern. It can be told apart from CMTC because it fades when the area is warmed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Physiological cutis marmorata Symmetric blanchable and reticulate pattern on the trunk and extremities which disappear with local warming."
+        }
+      ],
+      "name": "Physiological cutis marmorata"
+    },
+    {
+      "text": "Klippel-Trenaunay syndrome is a vascular condition that can cause a similar skin pattern, but it is also associated with a port-wine stain and swelling of the soft tissues and bones in one limb.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Klippel-Trenaunay syndrome Soft tissue and bone hypertrophy with port-wine stain, lymphangioma, and/or varicosities typically involving one extremity."
+        }
+      ],
+      "name": "Klippel-Trenaunay syndrome"
+    },
+    {
+      "text": "Macrocephaly-capillary malformation (formerly called macrocephaly-CMTC) is a different condition, but the skin findings are not true CMTC.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "the term Macrocephaly-CMTC Syndrome is now considered a misnomer, as the vascular findings in these patients often do not represent true CMTC but rather features of capillary malformations"
+        }
+      ],
+      "name": "Macrocephaly-capillary malformation"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "For mild or stable cases, the main approach is to monitor the condition and provide regular check-ups.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Conservative monitoring Mild cases, stable lesions Regular follow-ups"
+        }
+      ],
+      "name": "Conservative monitoring",
+      "use": "Mild or stable cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Laser therapy, such as pulsed dye laser, has been used to improve the appearance of the skin and may help prevent sores. However, results are mixed, and it is not effective for everyone.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Two reports described effective laser therapy for erythema and ulceration, while other reports stated no effect of laser treatment."
+        }
+      ],
+      "name": "Laser therapy",
+      "use": "To improve skin appearance and prevent sores",
+      "watch": "Results are mixed; not effective for everyone.",
+      "standing": "In use"
+    },
+    {
+      "text": "If a child has a significant difference in leg length, a procedure called epiphysiodesis can be used.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "If this is confirmed radiologically, orthopaedic referral is advised to consider surgical intervention such as epiphysiodesis."
+        }
+      ],
+      "name": "Epiphysiodesis",
+      "use": "To correct a significant difference in leg length",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Eye problems are treated with standard medical or surgical eye treatments.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Typical ophthalmic medical and surgical interventions appear to be effective for management of these CMTC-related pathology."
+        }
+      ],
+      "name": "Ophthalmic treatment",
+      "use": "To treat eye problems",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "CMTC is usually not passed down from parents. It is possibly caused by a genetic change that happens after fertilisation, which may explain why it is rarely seen in more than one family member.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The recent genetic finding of GNA11 mutation in affected skin confirms that CMTC is possibly a postzygotic mosaic condition. This explains the low incidence of familial cases."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "Two studies have reported autosomal recessive inherited mutations in a gene called ARL6IP6 in patients with CMTC and stroke.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Two other studies have reported autosomal recessive inherited homozygous mutations in the ARL6IP6 gene in patients with CMTC and stroke."
+        }
+      ],
+      "q": "Can it run in families?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The visible skin pattern can cause distress or self-consciousness, especially in generalised cases.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The presence of visible skin lesions, particularly in generalized cases, can lead to distress, self-consciousness, and social stigma, impacting emotional development and quality of life."
+        }
+      ],
+      "title": "Emotional well-being"
+    },
+    {
+      "text": "In some cases, shoe lifts or other supports may be used to help with balance and walking.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Mild leg length discrepancies can often be managed with nonsurgical treatments, such as shoe lifts or orthotics, to improve alignment and function."
+        }
+      ],
+      "title": "Movement and function"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How common are other health problems in CMTC?",
+      "a": {
+        "text": "A large review found that 42.5% of the patients it studied had associated anomalies. Body asymmetry was the most frequent anomaly, seen in 37.7% of patients, and neurological defects were seen in 10.1%.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "A total of 206 patients (42.5%) had associated anomalies"
+          },
+          {
+            "src": "S4",
+            "quote": "The most frequent anomaly was body asymmetry, seen in 37.7%."
+          },
+          {
+            "src": "S4",
+            "quote": "In addition, 10.1% had neurological defects, where the most frequent symptoms were seizures and developmental delay."
+          }
+        ]
+      },
+      "b": {
+        "text": "A newer study of 78 patients with CMTC did not find a strong association with other body systems that would justify routine evaluation in patients with localised CMTC.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "We included 78 patients determined to have a diagnosis of CMTC based on consensus."
+          },
+          {
+            "src": "S6",
+            "quote": "We did not find a strong association with any other visceral anomalies that would justify routine evaluation in patients with localized CMTC."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the most likely cause of my child's skin pattern?",
+        "What other health problems should we be looking for?",
+        "Who should we see for regular check-ups?"
+      ]
+    },
+    {
+      "when": "For the eyes",
+      "qs": [
+        "How often should my child have an eye check?",
+        "What are the signs of glaucoma that we should look for at home?",
+        "What happens if an eye problem is found?"
+      ]
+    },
+    {
+      "when": "For the limbs",
+      "qs": [
+        "How will we know if my child's legs are growing at different rates?",
+        "When would surgery be considered for a leg length difference?",
+        "Can physical therapy help with any limb differences?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of CMTC is not yet known.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Unfortunately, the etiology and pathophysiology of CMTC remains unknown"
+        }
+      ]
+    },
+    {
+      "text": "There is very little information about how the condition changes in teenagers and adults, as most reported cases are of young children.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Virtually all reported patients, however, are young children, and there is very little information about the natural evolution of the condition in adolescence and later life."
+        }
+      ]
+    },
+    {
+      "text": "The best way to treat the skin lesions is not clear, as there are no large studies to show which treatments work best.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Due to the limited number of studies, we cannot recommend a treatment strategy for skin lesions in CMTC."
+        }
+      ]
+    }
+  ]
+}

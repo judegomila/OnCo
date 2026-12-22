@@ -1,0 +1,464 @@
+{
+  "orpha": "884",
+  "slug": "pallister-killian-syndrome",
+  "name": "Pallister-Killian syndrome",
+  "synonyms": [
+    "Isochromosome 12p mosaicism",
+    "Isochromosome 12p syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:884",
+      "url": "https://www.orpha.net/en/disease/detail/884",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Salzano 2018: Prenatal profile of Pallister-Killian syndrome: Retrospective analysis of 114 pregnancies, literature review and approach to prenatal diagnosis",
+      "url": "https://doi.org/10.1002/ajmg.a.40499",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Poulton 2018: A review of structural brain abnormalities in Pallister-Killian syndrome",
+      "url": "https://doi.org/10.1002/mgg3.351",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Barkovich 2018: Neuroimaging findings in Pallister-Killian syndrome",
+      "url": "https://doi.org/10.1177/1971400917744798",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Arghir 2021: Pallister-Killian Syndrome versus Trisomy 12p-A Clinical Study of 5 New Cases and a Literature Review",
+      "url": "https://doi.org/10.3390/genes12060811",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "De 2024: Pineocytoma in a child with Pallister-Killian syndrome: a case report and review of the literature",
+      "url": "https://doi.org/10.1007/s00381-024-06426-4",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Fetta 2024: Structural brain abnormalities in Pallister-Killian syndrome: a neuroimaging study of 31 children",
+      "url": "https://doi.org/10.1186/s13023-024-03065-5",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Paladini 2000: Prospective ultrasound diagnosis of Pallister-Killian syndrome in the second trimester of pregnancy: the importance of the fetal facial profile",
+      "url": "https://doi.org/10.1002/1097-0223(200012)20:12<996::aid-pd951>3.0.co;2-0",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Frisova 2018: Prenatal diagnosis of Pallister-Killian syndrome in pregnancy with normal CVS result and abnormal ultrasound findings in the second trimester",
+      "url": "https://doi.org/10.1016/j.tjog.2018.08.021",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "Chen 2017: Fetoplacental cytogenetic discrepancy in a pregnancy with fetal mosaic tetrasomy 12p and Pallister-Killian syndrome detected by amniocentesis",
+      "url": "https://doi.org/10.1016/j.tjog.2017.10.034",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Pallister-Killian syndrome is a rare genetic condition caused by extra copies of part of chromosome 12. It affects many body parts, causing learning difficulties, and distinctive facial features.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Pallister-Killian syndrome (PKS) is a tissue limited mosaic disorder, characterized by variable degrees of neurodevelopmental delay and intellectual disability, typical craniofacial findings, skin pigmentation anomalies and multiple congenital malformations."
+      },
+      {
+        "src": "S6",
+        "quote": "Pallister-Killian syndrome (PKS) is a rare chromosomal duplication disorder caused by additional copies of the short arm of chromosome 12 (12p)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pallister-Killian syndrome is a rare, sporadic disorder caused by mosaic tetrasomy of the short arm of chromosome 12. It is a tissue-limited mosaic condition, meaning the extra chromosome material is present in some cells but not others. This leads to a wide range of symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pallister-Killian syndrome (PKS) is a tissue limited mosaic disorder, characterized by variable degrees of neurodevelopmental delay and intellectual disability, typical craniofacial findings, skin pigmentation anomalies and multiple congenital malformations."
+        },
+        {
+          "src": "S7",
+          "quote": "Pallister-Killian syndrome (PKS) is a rare, sporadic disorder defined by a characteristic dysmorphic face, pigmentary skin anomalies, intellectual disability, hypotonia, and seizures caused by 12p tetrasomy due to an extra isochromosome 12p."
+        }
+      ]
+    },
+    {
+      "text": "A review of 93 cases found brain abnormalities in 77.41%, with ventricular issues, corpus callosum problems, and cerebral atrophy being the most common. A study of 31 children found brain abnormalities in all but one, with corpus callosum abnormalities in 67% and cerebral hypoplasia or atrophy in 74%.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We reviewed available cases with intracranial scans (n = 93) and found a strong association between PKS and structural brain abnormalities (77.41%; 72/93). Notably, ventricular abnormalities (45.83%; 33/72), abnormalities of the corpus callosum (25.00%; 18/72) and cerebral atrophy (29.17%; 21/72) were the most frequently reported"
+        },
+        {
+          "src": "S10",
+          "quote": "Brain abnormalities were observed in all but one individual (compared to the 34% frequency found in the literature review). Corpus callosum abnormalities were found in 20/30 (67%) patients: 6 had callosal hypoplasia; 8 had global hypoplasia with hypoplastic splenium; 4 had only hypoplastic splenium; and 2 had a thin corpus callosum. Cerebral hypoplasia/atrophy was found in 23/31 (74%) and ventriculomegaly in 20/31 (65%)."
+        }
+      ]
+    },
+    {
+      "text": "Prenatal diagnosis is possible but challenging. Ultrasound findings such as congenital diaphragmatic hernia, heart defects, and limb shortening are associated with the syndrome but are not specific. A normal result from chorionic villus sampling does not rule out the condition, as the mosaicism may not be present in the placenta. Amniocentesis and testing of fetal cells are more reliable.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ultrasound anomalies, especially congenital diaphragmatic hernia, congenital heart defects, and rhizomelic limb shortening, have been related to PKS, but they are singularly not specific and are not present in all affected fetuses."
+        },
+        {
+          "src": "S12",
+          "quote": "Objective To highlight importance of detailed ultrasound examination in fetuses with known normal karyotype (and micro-array result) from CVS. In case of markedly abnormal ultrasound result repeated karyotyping by amniocentesis should be considered."
+        },
+        {
+          "src": "S14",
+          "quote": "Conclusion Pregnancy with fetal PKS and mosaic tetrasomy 12p may present fetoplacental cytogenetic discrepancy. Therefore, genetic analysis on placenta alone may fail to detect fetal mosaic tetrasomy 12p associated with PKS."
+        }
+      ]
+    },
+    {
+      "text": "Testing a buccal swab (cells from the inside of the cheek) using methods like MLPA or array CGH is recommended as a first-line diagnostic test.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "After performing different combinations of tests, we conclude that MLPA (follow-up kit P230-B1) or array CGH using DNA extracted from a buccal swab is a reliable method of diagnosis in PKS and we recommend either one as a first intention diagnostic test."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Prevalence at birth, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "Brain abnormalities",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Brain abnormalities were observed in all but one individual (compared to the 34% frequency found in the literature review)."
+        }
+      ],
+      "value": "Almost all"
+    },
+    {
+      "text": "Main cause",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pallister-Killian syndrome (PKS) is a rare chromosomal duplication disorder caused by additional copies of the short arm of chromosome 12 (12p)."
+        }
+      ],
+      "value": "Extra 12p"
+    },
+    {
+      "text": "Diagnosis challenge",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The wide phenotypic spectrum of PKS in conjunction with the mosaic distribution of the i(12p) makes PKS an underdiagnosed disorder."
+        }
+      ],
+      "value": "Often missed"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is caused by additional copies of the short arm of chromosome 12.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pallister-Killian syndrome (PKS) is a rare chromosomal duplication disorder caused by additional copies of the short arm of chromosome 12 (12p)."
+        }
+      ]
+    },
+    {
+      "text": "This extra material is present in some cells but not others, a pattern called mosaicism.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pallister-Killian syndrome (PKS) is a tissue limited mosaic disorder"
+        }
+      ]
+    },
+    {
+      "text": "The extra genetic material is associated with brain abnormalities and impaired function.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our study reinforces the association between brain abnormalities and PKS, and documents a diverse neurogenetic basis for structural brain abnormalities and impaired function in children diagnosed with this rare disorder."
+        }
+      ]
+    },
+    {
+      "text": "This leads to the characteristic features, such as learning difficulties, weak muscles, and facial differences.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Pallister-Killian syndrome (PKS) is a rare, sporadic disorder defined by a characteristic dysmorphic face, pigmentary skin anomalies, intellectual disability, hypotonia, and seizures caused by 12p tetrasomy due to an extra isochromosome 12p."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Ultrasound may show a hole in the diaphragm, heart defects, or short limbs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ultrasound anomalies, especially congenital diaphragmatic hernia, congenital heart defects, and rhizomelic limb shortening, have been related to PKS"
+        }
+      ],
+      "age": "Prenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Babies often have a distinctive face, may have little hair on the sides of the head, and abnormal muscle tone.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Clinically PKS is characterized by craniofacial dysmorphism with neonatal frontotemporal alopecia, hypertelorism, and low-set ears as well as kyphoscoliosis, severe intellectual disability, epilepsy, and abnormal muscle tone."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn"
+    },
+    {
+      "text": "Learning difficulties, seizures, and brain abnormalities are common. A brain tumour has been reported in a child.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Here, we report a 27-month-old girl with a prenatal diagnosis of PKS and a histopathological diagnosis of pineocytoma."
+        },
+        {
+          "src": "S6",
+          "quote": "Micrencephaly and cortical dysplasia provide a likely explanation for severe intellectual disability and epilepsy in this patient population."
+        },
+        {
+          "src": "S10",
+          "quote": "Intellectual disability, developmental delay, behavioral problems, epilepsy, sleep disturbances, and brain malformations have been described in most individuals, with a broad phenotypic spectrum."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Structural problems are very common, including a thin or underdeveloped corpus callosum (the bridge between the brain's halves), enlarged fluid spaces, and loss of brain tissue. This can cause learning difficulties and seizures.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Corpus callosum abnormalities were found in 20/30 (67%) patients: 6 had callosal hypoplasia; 8 had global hypoplasia with hypoplastic splenium; 4 had only hypoplastic splenium; and 2 had a thin corpus callosum. Cerebral hypoplasia/atrophy was found in 23/31 (74%) and ventriculomegaly in 20/31 (65%)."
+        },
+        {
+          "src": "S6",
+          "quote": "Micrencephaly and cortical dysplasia provide a likely explanation for severe intellectual disability and epilepsy in this patient population."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Distinctive features include widely spaced eyes, a long area between the nose and upper lip, and a thin upper lip.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Thick upper lip vermilion: Very frequent (99-80%). Thin upper lip vermilion: Very frequent (99-80%). Everted lower lip vermilion: Very frequent (99-80%). Long philtrum: Very frequent (99-80%)."
+        },
+        {
+          "src": "S6",
+          "quote": "Clinically PKS is characterized by craniofacial dysmorphism with neonatal frontotemporal alopecia, hypertelorism, and low-set ears"
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "Babies are often very floppy (hypotonia) and have weak reflexes. They may also have loose joints.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Reduced tendon reflexes: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint hypermobility: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Muscles and movement",
+      "name": "Muscles and movement"
+    },
+    {
+      "text": "People with the condition often have patchy skin colour and sparse hair, especially on the sides of the head in early life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pallister-Killian syndrome (PKS) is a tissue limited mosaic disorder, characterized by variable degrees of neurodevelopmental delay and intellectual disability, typical craniofacial findings, skin pigmentation anomalies and multiple congenital malformations."
+        },
+        {
+          "src": "S6",
+          "quote": "Clinically PKS is characterized by craniofacial dysmorphism with neonatal frontotemporal alopecia"
+        }
+      ],
+      "part": "Skin and hair",
+      "name": "Skin and hair"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is often missed because the extra chromosome is not in every cell.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The wide phenotypic spectrum of PKS in conjunction with the mosaic distribution of the i(12p) makes PKS an underdiagnosed disorder."
+        }
+      ]
+    },
+    {
+      "text": "A reliable way to diagnose it after birth is to test cells from the inside of the cheek (a buccal swab) using specific genetic tests.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "After performing different combinations of tests, we conclude that MLPA (follow-up kit P230-B1) or array CGH using DNA extracted from a buccal swab is a reliable method of diagnosis in PKS and we recommend either one as a first intention diagnostic test."
+        }
+      ]
+    },
+    {
+      "text": "During pregnancy, a normal result from a placenta test (CVS) does not mean the baby is unaffected. If the ultrasound is markedly abnormal, a test of the amniotic fluid (amniocentesis) should be considered.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Objective To highlight importance of detailed ultrasound examination in fetuses with known normal karyotype (and micro-array result) from CVS. In case of markedly abnormal ultrasound result repeated karyotyping by amniocentesis should be considered."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition can look very similar, with a hole in the diaphragm and underdeveloped hands or feet. Telling them apart depends on finding the extra chromosome 12 material.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Since diaphragmatic hernia and acral hypoplasia can be also found in Fryns syndrome, the differential diagnosis between the two conditions depends on the demonstration of the 12p isochromosome by FISH."
+        }
+      ],
+      "name": "Fryns syndrome"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is usually sporadic, meaning it happens by chance. Inheritance is listed as not applicable or unknown.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Pallister-Killian syndrome (PKS) is a rare, sporadic disorder"
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable, Unknown."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with the condition often have learning difficulties, developmental delay, and seizures.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Intellectual disability, developmental delay, behavioral problems, epilepsy, sleep disturbances, and brain malformations have been described in most individuals, with a broad phenotypic spectrum."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How common are brain abnormalities?",
+      "a": {
+        "text": "A review of 93 cases found brain abnormalities in 77.41%.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "We reviewed available cases with intracranial scans (n = 93) and found a strong association between PKS and structural brain abnormalities (77.41%; 72/93)."
+          }
+        ]
+      },
+      "b": {
+        "text": "A study of 31 children found brain abnormalities in all but one.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "Thirty-one individuals were enrolled (17 females/14 males; age range 0.1-17.5 years old at first MRI)."
+          },
+          {
+            "src": "S10",
+            "quote": "Brain abnormalities were observed in all but one individual (compared to the 34% frequency found in the literature review)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Which cells were tested to find the extra chromosome?",
+        "What is the chance of this happening again in another pregnancy?",
+        "What kind of support services are available for my child's learning?"
+      ]
+    },
+    {
+      "when": "Managing symptoms",
+      "qs": [
+        "How can we best manage my child's seizures?",
+        "What should we do if my child has a new or different type of seizure?",
+        "Who can help us with my child's physical development?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What regular health checks does my child need?",
+        "How can we prepare for the challenges of adulthood?",
+        "Is there a support group for families with this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood why the extra chromosome material causes the neurologic features of the condition.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Further studies to investigate the possible correlations with both genotype and phenotype may help to define the etiopathogenesis of the neurologic phenotype of this syndrome."
+        }
+      ]
+    },
+    {
+      "text": "The exact role of the genes on the extra chromosome in brain development is still being studied.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "To further understand how 12p genes might be relevant to brain development, we identified 63 genes which are enriched in the nervous system."
+        }
+      ]
+    }
+  ]
+}

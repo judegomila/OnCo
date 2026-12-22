@@ -1,0 +1,602 @@
+{
+  "orpha": "411703",
+  "slug": "pulmonary-non-tuberculous-mycobacterial-infection",
+  "name": "Pulmonary non-tuberculous mycobacterial infection",
+  "synonyms": [
+    "Non-tuberculous mycobacterial lung disease"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:411703",
+      "url": "https://www.orpha.net/en/disease/detail/411703",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Wagner 2020: Non-tuberculous mycobacterial lung disease in patients with bronchiectasis: perceived risk, severity and guideline adherence in a European physician survey",
+      "url": "https://doi.org/10.1136/bmjresp-2019-000498",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Jain 2017: Pathology of pulmonary tuberculosis and non-tuberculous mycobacterial lung disease: Facts, misconceptions, and practical tips for pathologists",
+      "url": "https://doi.org/10.1053/j.semdp.2017.06.003",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Anjos 2020: Non-tuberculous mycobacterial lung disease: a brief review focusing on radiological findings",
+      "url": "https://doi.org/10.1590/0037-8682-0241-2020",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Pulmonary non-tuberculous mycobacterial infection is a lung infection caused by non-tuberculous mycobacteria. It can cause a cough and mucus.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Pulmonary non-tuberculous mycobacterial infection. ORPHA:411703. Also called: Non-tuberculous mycobacterial lung disease."
+      },
+      {
+        "src": "S1",
+        "quote": "Cough: Very frequent (99-80%). Productive cough: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "This condition is an infection of the lungs by mycobacteria that are not the tuberculosis germ. It is not inherited and can start at any age. In Europe, about 1 to 9 people in every 100,000 have it at any one time.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ]
+    },
+    {
+      "text": "The most common symptoms are a cough that brings up mucus, tiredness, and a feeling of tightness in the chest. Some people also lose weight, have a fever, or cough up blood. A scan may show swollen airways, small lumps, or hollow spaces in the lung.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cough: Very frequent (99-80%). Productive cough: Very frequent (99-80%). Nontuberculous mycobacterial pulmonary infection: Very frequent (99-80%). Hemoptysis: Frequent (79-30%). Bronchiectasis: Frequent (79-30%). Immunodeficiency: Frequent (79-30%). Fatigue: Frequent (79-30%). Asthenia: Frequent (79-30%). Chest tightness: Frequent (79-30%). Pulmonary opacity: Frequent (79-30%). Pulmonary nodule: Frequent (79-30%). Pulmonary cavity: Frequent (79-30%). Increased sputum production: Frequent (79-30%). Chronic cough: Frequent (79-30%). Positive Mycobacterium avium sputum culture: Frequent (79-30%). Weight loss: Occasional (29-5%). Fever: Occasional (29-5%). Dyspnea: Occasional (29-5%). Pleural effusion: Occasional (29-5%). Chronic pulmonary obstruction: Occasional (29-5%). Night sweats: Occasional (29-5%). Mediastinal lymphadenopathy: Occasional (29-5%). Chest pain: Occasional (29-5%). Pneumothorax: Very rare (<4-1%)."
+        }
+      ]
+    },
+    {
+      "text": "There are two main forms. The nodular-bronchiectatic form grows slowly and is often seen in postmenopausal women. The fibrocavitary form grows faster and is linked to middle-aged former smokers who already have lung damage. People with bronchiectasis or chronic obstructive pulmonary disease, especially those taking corticosteroids, have a much higher risk.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Two forms of the disease are generally recognised: the slowly progressing nodular-bronchiectatic form, most commonly associated with postmenopausal women and the fibrocavitary form, which has a much more rapid progression and is associated with middle-aged (former) smokers with a history of underlying lung disease."
+        },
+        {
+          "src": "S2",
+          "quote": "In particular, patients with bronchiectasis and chronic obstructive pulmonary disease (COPD), especially those treated with corticosteroids, have been found to have a substantially increased risk of NTM-LD."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis needs a combination of symptoms, a scan, and laboratory proof. The bacteria must be grown from at least two sputum samples, or from one bronchial wash, or shown in a lung biopsy with at least one positive culture. A scan showing changes mainly in the middle lobe or the tongue-shaped part of the left lung should make doctors think of this infection.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Additionally, the diagnosis of NTM-LD requires compatible clinical and radiological findings, along with two or more positive sputum samples for the same NTM species or one positive bronchial wash/lavage or compatible histopathological findings with at least one positive culture."
+        },
+        {
+          "src": "S5",
+          "quote": "Despite the overlaps in imaging-related analysis of myocobacterioses with other pulmonary infections, such as tuberculosis, the predominant involvement of the middle lobe and lingula should raise suspicion for NTM-LD."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is long, usually 18 to 24 months, and uses several antibiotics together. For the most common type, the Mycobacterium avium complex, doctors usually combine a macrolide such as clarithromycin or azithromycin with rifampicin and ethambutol. A person is considered cured when their sputum culture is negative for 12 months in a row. Treatment often starts in hospital.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Treatment against NTM infection is long and lasts for 18 to 24 months. The patient is considered cured when he/she is negative for sputum culture for 12 consecutive months."
+        },
+        {
+          "src": "S5",
+          "quote": "Traditionally, treatment of NTM-LD by MAC consists of the combined use of macrolides (claritormycin or azithromycin), rifampicin and ethambutol."
+        },
+        {
+          "src": "S5",
+          "quote": "In general, it is suggested that treatment should begin within hospital units."
+        }
+      ]
+    },
+    {
+      "text": "Doctors who treat people with bronchiectasis should test for this infection before starting long-term macrolide treatment on its own. If the infection is present, a single macrolide can make the bacteria resistant and harder to cure. Surveys show that many doctors do not test before starting this treatment, even though guidelines say they should.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Testing should be carried out prior to initiation of long-term macrolide monotherapy to prevent exacerbations, in order to avoid development of macrolide-resistant NTM."
+        },
+        {
+          "src": "S2",
+          "quote": "68% of all respondents did not test for NTM prior to initiating macrolide monotherapy, despite guidelines recommending testing."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "The most common symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cough: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Cough in 80-99%"
+    },
+    {
+      "text": "How long treatment usually lasts",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Treatment against NTM infection is long and lasts for 18 to 24 months."
+        }
+      ],
+      "value": "18 to 24 months"
+    },
+    {
+      "text": "What a cure looks like",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The patient is considered cured when he/she is negative for sputum culture for 12 consecutive months."
+        }
+      ],
+      "value": "12 consecutive months of negative sputum"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Mycobacteria that live in soil and water can get into the lungs, especially when the airways are already damaged.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "NTMs are geographically distributed heterogeneously and can be found in animal species, vegetation, biofilms and especially in water and soil"
+        },
+        {
+          "src": "S2",
+          "quote": "In particular, patients with bronchiectasis and chronic obstructive pulmonary disease (COPD), especially those treated with corticosteroids, have been found to have a substantially increased risk of NTM-LD."
+        }
+      ]
+    },
+    {
+      "text": "The bacteria can settle in the body and cause disease. In the lung, this can lead to a cough and mucus.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Once transmitted, NTMs can settle in any organ and can develop an asymptomatic infection or can lead to a disseminated disease that can be fatal to humans"
+        },
+        {
+          "src": "S1",
+          "quote": "Cough: Very frequent (99-80%). Productive cough: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Over time the infection can widen the airways and form small lumps or hollow spaces in the lung.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Bronchiectasis is characterized by permanent and abnormal dilation of the bronchi triggered after persistent bacterial airway infection."
+        },
+        {
+          "src": "S1",
+          "quote": "Bronchiectasis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pulmonary nodule: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pulmonary cavity: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "In advanced cases, the infection can make breathing harder.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Advanced cases might result in respiratory failure within 1 to 2 years after the onset of the disease."
+        },
+        {
+          "src": "S1",
+          "quote": "Dyspnea: Occasional (29-5%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "It can start at any age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Any age"
+    },
+    {
+      "text": "The slow nodular-bronchiectatic form is most often seen in postmenopausal women.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the slowly progressing nodular-bronchiectatic form, most commonly associated with postmenopausal women"
+        }
+      ],
+      "age": "Postmenopausal women",
+      "title": "Postmenopausal women"
+    },
+    {
+      "text": "The faster fibrocavitary form is linked to middle-aged former smokers with existing lung disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the fibrocavitary form, which has a much more rapid progression and is associated with middle-aged (former) smokers with a history of underlying lung disease."
+        }
+      ],
+      "age": "Middle-aged former smokers",
+      "title": "Middle-aged former smokers"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main place affected. It can cause a cough, mucus, widened airways, lumps, hollow spaces, and breathlessness.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The lung is the target organ of NTM-LD and its involvement implies different clinical manifestations that negatively impact patients' quality of life."
+        },
+        {
+          "src": "S1",
+          "quote": "Cough: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Productive cough: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Bronchiectasis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pulmonary nodule: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pulmonary cavity: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dyspnea: Occasional (29-5%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Some people feel tightness or pain in the chest, and a scan may show fluid around the lung or swollen glands in the middle of the chest.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Chest tightness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pleural effusion: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Mediastinal lymphadenopathy: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Chest pain: Occasional (29-5%)."
+        }
+      ],
+      "part": "Chest",
+      "name": "Chest"
+    },
+    {
+      "text": "Tiredness, weight loss, fever and night sweats can happen.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fatigue: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Asthenia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Weight loss: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fever: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Night sweats: Occasional (29-5%)."
+        }
+      ],
+      "part": "Whole body",
+      "name": "Whole body"
+    }
+  ],
+  "checks": [
+    {
+      "text": "People with bronchiectasis should be tested regularly for this infection, especially if it is suspected as the cause of their bronchiectasis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "European guidelines for the management of bronchiectasis recommend regular testing for NTM isolation, particularly where NTM are suspected as a cause of bronchiectasis."
+        }
+      ],
+      "organ": "Lungs",
+      "test": "Testing for NTM isolation",
+      "who": "People with bronchiectasis",
+      "start": "",
+      "repeat": "Regularly"
+    },
+    {
+      "text": "Testing should be done before starting long-term macrolide treatment on its own, to avoid making the bacteria resistant.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Testing should be carried out prior to initiation of long-term macrolide monotherapy to prevent exacerbations, in order to avoid development of macrolide-resistant NTM."
+        }
+      ],
+      "organ": "Lungs",
+      "test": "Testing for NTM isolation",
+      "who": "People with bronchiectasis about to start long-term macrolide monotherapy",
+      "start": "Before starting macrolide monotherapy",
+      "repeat": "Before starting macrolide monotherapy"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis needs symptoms, a scan, and laboratory proof. The bacteria must be grown from two sputum samples, or one bronchial wash, or shown in a biopsy with at least one positive culture.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Additionally, the diagnosis of NTM-LD requires compatible clinical and radiological findings, along with two or more positive sputum samples for the same NTM species or one positive bronchial wash/lavage or compatible histopathological findings with at least one positive culture."
+        }
+      ]
+    },
+    {
+      "text": "A scan showing changes mainly in the middle lobe or the lingula should make doctors think of this infection, even though it overlaps with tuberculosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Despite the overlaps in imaging-related analysis of myocobacterioses with other pulmonary infections, such as tuberculosis, the predominant involvement of the middle lobe and lingula should raise suspicion for NTM-LD."
+        }
+      ]
+    },
+    {
+      "text": "Under the microscope, the bacteria that cause tuberculosis and the ones that cause this infection look the same, so cultures or molecular tests are needed to tell them apart.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "M. tuberculosis and non-tuberculous mycobacteria cannot be reliably differentiated either on the basis of the tissue reaction or by bacterial morphology on acid-fast stains."
+        },
+        {
+          "src": "S4",
+          "quote": "the only definitive means to determine the true identity of AFB is by cultures or molecular methods."
+        }
+      ]
+    },
+    {
+      "text": "In places where tuberculosis is rare, acid-fast bacteria found in a lung nodule are more likely to be this infection than tuberculosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Making this distinction is most critical when AFB are found in incidentally detected lung nodules in geographic locations where the incidence of tuberculosis is low, because in such settings AFB in necrotizing granulomas of the lung are more likely to be non-tuberculous mycobacteria than M. tuberculosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This infection tends to form hollow spaces less often and involves the middle and lower parts of the lungs more, and both sides more often.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Compared with pulmonary TB, NTM-LD tends to form cavities less frequently and involves more of the middle and/or lower lung regions and bilateral lungs more frequently."
+        }
+      ],
+      "name": "Tuberculosis"
+    },
+    {
+      "text": "They can cause similar symptoms and scan findings, which makes it harder to identify the right germ.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Fungal infections or other mycobacterial infections might present similar clinical manifestations and radiological findings and so they pose an additional challenge for the correct microbiological identification and diagnosis"
+        }
+      ],
+      "name": "Fungal infections"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A macrolide such as clarithromycin or azithromycin, used together with rifampicin and ethambutol, is the traditional treatment for the Mycobacterium avium complex type.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Traditionally, treatment of NTM-LD by MAC consists of the combined use of macrolides (claritormycin or azithromycin), rifampicin and ethambutol."
+        }
+      ],
+      "name": "Macrolides (clarithromycin or azithromycin) plus rifampicin and ethambutol",
+      "use": "Treatment of Mycobacterium avium complex lung disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Rifampicin is used for M. kansasii, together with isoniazid, rifabutin, ethambutol, fluoroquinolones, and amikacin.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "M. kansassi is sensitive to anti-TB drugs and is treated with rifampicin, isoniazid, rifabutin, ethambutol, fluoroquinolones, and amikacin."
+        }
+      ],
+      "name": "Rifampicin, isoniazid, rifabutin, ethambutol, fluoroquinolones, and amikacin",
+      "use": "Treatment of M. kansasii lung disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For the Mycobacterium abscessus complex, treatment is based on intravenous amikacin with cefoxitin or imipenem, plus an oral macrolide. Information on how well this works is limited, and the bacteria are resistant to various antibiotics.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The pulmonary infection caused by MABSC is progressively slow and its treatment is based on the combined use of intravenous amikacin with cefoxitin or imipenem and an oral macrolide"
+        },
+        {
+          "src": "S5",
+          "quote": "Information on the effectiveness of this treatment is limited and there is evidence that MABSC is resistant to various antibiotics"
+        }
+      ],
+      "name": "Intravenous amikacin with cefoxitin or imipenem, plus an oral macrolide",
+      "use": "Treatment of Mycobacterium abscessus complex lung disease",
+      "watch": "Information on effectiveness is limited and the bacteria are resistant to various antibiotics.",
+      "standing": "In use"
+    },
+    {
+      "text": "If the drugs do not work well, removing part of the lung by surgery can be considered. This must be done by a team with different kinds of expertise.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In cases where response to chemotherapy is not efficient, surgical resection should be considered and must be conducted by a multidisciplinary technical team"
+        }
+      ],
+      "name": "Surgical resection",
+      "use": "When treatment with drugs is not effective",
+      "watch": "Must be done by a multidisciplinary team.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The infection can affect quality of life. It is suggested that treatment should begin in hospital.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The lung is the target organ of NTM-LD and its involvement implies different clinical manifestations that negatively impact patients' quality of life."
+        },
+        {
+          "src": "S5",
+          "quote": "In general, it is suggested that treatment should begin within hospital units."
+        }
+      ],
+      "title": "Daily life and treatment"
+    },
+    {
+      "text": "Rifampicin can change how other medicines are broken down, including contraceptives.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "rifampicin might alter the metabolism of other medicines such as contraceptives."
+        }
+      ],
+      "title": "Medicine interactions"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Which type of mycobacteria has been found, and how do we know it is not tuberculosis?",
+        "What does the scan show, and does it fit with this infection?",
+        "How many sputum samples are needed to confirm the diagnosis?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Which drugs will be used, and why this combination?",
+        "How long will treatment last, and how will we know it is working?",
+        "What side effects should we watch for, and when should we call the team?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "Do we need to change how we clean or heat the home to reduce exposure?",
+        "Can we still go to work or school, and are there any precautions?",
+        "Who should we contact if symptoms get worse during treatment?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood whether damaged airways make it easier for the bacteria to settle, or whether the infection causes the damage.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Hence, it is not possible to state whether the onset of bronchiectasis favors lung colonization by NTMs or vice versa"
+        }
+      ]
+    },
+    {
+      "text": "It is not yet clear whether long-term macrolide treatment increases the risk of resistant infection.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "While studies still have to show whether the risk of macrolide-resistant NTM disease is increased in patients receiving macrolide maintenance treatment, case reports have recorded this phenomenon."
+        }
+      ]
+    },
+    {
+      "text": "The relationship between the amount of lung tissue lost and lung function is not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "De Marca et al. (2019) suggested that there is a relationship between mass and lung functions, however, this relationship is not yet fully elucidated."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,528 @@
+{
+  "orpha": "178382",
+  "slug": "congenital-vertical-talus",
+  "name": "Congenital vertical talus",
+  "synonyms": [
+    "Congenital convex foot",
+    "Congenital convex pes valgus",
+    "Congenital rocker-bottom foot"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:178382",
+      "url": "https://www.orpha.net/en/disease/detail/178382",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Miller 2015: Congenital Vertical Talus: Etiology and Management",
+      "url": "https://doi.org/10.5435/jaaos-d-14-00034",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Cummings 2023: Comparison of Different Surgical Techniques in Correction of Congenital Vertical Talus Deformity: A Systematic Review and Meta-Analysis of the Literature",
+      "url": "https://doi.org/10.1097/bpo.0000000000002369",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Williams 2027: Congenital Vertical Talus",
+      "url": "https://doi.org/10.1016/j.cpm.2026.08.007",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Day 2023: Congenital Vertical Talus: An Updated Review",
+      "url": "https://doi.org/10.7759/cureus.45867",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Congenital vertical talus is a rare, rigid foot deformity. The ankle bone sits vertically, creating a rocker-bottom foot that can cause pain and functional limitations if untreated.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Congenital vertical talus is a rare, rigid foot deformity characterized by hindfoot equinus and valgus, forefoot abduction and dorsiflexion, and fixed dorsal dislocation of the navicular on the talus, producing the classic rocker-bottom appearance."
+      },
+      {
+        "src": "S2",
+        "quote": "If left untreated, it causes significant disability, including pain and functional limitations."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital vertical talus is a rare foot deformity present at birth. The talus bone points upward. The navicular bone sits on top of it. The foot is stiff and curved like a rocker. The back of the foot points down and out. The middle of the foot bends up. The front of the foot turns out. Doctors often mistake it for clubfoot or a temporary flatfoot at birth. About half of cases are linked to a nerve or genetic problem.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Congenital vertical talus is a rare, rigid foot deformity characterized by hindfoot equinus and valgus, forefoot abduction and dorsiflexion, and fixed dorsal dislocation of the navicular on the talus, producing the classic rocker-bottom appearance."
+        },
+        {
+          "src": "S5",
+          "quote": "It is frequently misdiagnosed at birth as clubfoot or as a positional calcaneovalgus foot, and roughly half of cases are associated with an underlying neurologic disorder or genetic defect."
+        }
+      ]
+    },
+    {
+      "text": "About 1 in 10,000 babies is born with this condition. It affects boys and girls equally. The cause is often unclear. Roughly half of cases happen alongside nerve or muscle disorders or syndromes. The most common are arthrogryposis, myelomeningocele, and Marfan’s syndrome. Less common links include cerebral palsy, spinal muscular atrophy, and polio. The condition is also linked to extra or missing copies of chromosomes 13, 15, and 18.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The estimated prevalence of this disorder is 1 in 10,000 live births. This condition exhibits no discernible gender preference and has unknown incidence, likely due to frequent missed diagnoses in neonates."
+        },
+        {
+          "src": "S6",
+          "quote": "In most cases, the etiology of CVT remains elusive, although roughly half of all cases occur concurrently with neuromuscular disorders or syndromes. Among these, the most prevalent are arthrogryposis, myelomeningocele, and Marfan’s Syndrome. Additionally, less common neuromuscular associations include cerebral palsy, spinal muscular atrophy, and polio. CVT also has notable associations with aneuploidy of chromosomes 13, 15, and 18."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on a meticulous physical examination to differentiate the condition from other foot deformities, particularly positional calcaneovalgus deformity and oblique talus. The rigidity of the rocker-bottom foot and the presence of hindfoot equinus are key distinguishing features. Radiographic evaluation involves plain foot films in anteroposterior and three lateral views, with the lateral view in maximal plantarflexion being most informative for determining the rigidity of the talonavicular dislocation.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Newborns presenting with a flatfoot deformity require meticulous examination to differentiate CVT from other differential diagnoses, including positional calcaneovalgus deformity, posteromedial bowing of the tibia, congenital absence of the fibula, oblique talus, and idiopathic flatfoot deformity."
+        },
+        {
+          "src": "S6",
+          "quote": "The rigidity of this rocker-bottom foot deformity is key to distinguishing vertical talus from the aforementioned conditions. The presence of hindfoot equinus is perhaps the most sensitive finding, as the absence of this deformity more likely points to a positional deformity."
+        },
+        {
+          "src": "S6",
+          "quote": "Standard radiographic evaluation of CVT begins with plain foot films in anteroposterior and three lateral views with the foot in maximal dorsiflexion, maximal plantarflexion, and neutral. The lateral view obtained during maximal plantarflexion is most informative in determining the rigidity of the talonavicular dislocation."
+        }
+      ]
+    },
+    {
+      "text": "A systematic review and meta-analysis of 31 studies involving 580 feet found that the Single-Stage Dorsal Approach had the lowest radiographic recurrence and reoperation rates, while the Direct Medial Approach had the highest recurrence rate. The Dobbs Method resulted in higher clinical scores and ankle arc of motion.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Thirty-one studies (580 feet) met the inclusion criteria. The reported incidence of radiographic recurrence of talonavicular subluxation was 19.3%, with 7.8% requiring reoperation."
+        },
+        {
+          "src": "S4",
+          "quote": "We found the lowest radiographic recurrence and reoperation rates in the Single-Stage Dorsal Approach cohort, while the highest rate of radiographic recurrence was seen in those treated with the Direct Medial Approach. The Dobbs Method results in higher clinical scores and ankle arc of motion."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The estimated prevalence of this disorder is 1 in 10,000 live births."
+        }
+      ],
+      "value": "1 in 10,000 live births"
+    },
+    {
+      "text": "Associated conditions",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "roughly half of cases are associated with an underlying neurologic disorder or genetic defect."
+        }
+      ],
+      "value": "Roughly half of cases"
+    },
+    {
+      "text": "Radiographic recurrence",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The reported incidence of radiographic recurrence of talonavicular subluxation was 19.3%, with 7.8% requiring reoperation."
+        }
+      ],
+      "value": "19.3%"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "In people with neuromuscular disorders, muscle imbalances promote abnormal forces on the foot, leading to deformity.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The association between CVT and other neuromuscular disorders can be explained by muscle imbalances that promote abnormal forces on the foot, leading to deformity."
+        }
+      ]
+    },
+    {
+      "text": "The talus bone becomes vertically oriented with a prominent talar head oriented inferiorly.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In addition, the talus becomes vertically oriented with a prominent talar head oriented inferiorly."
+        }
+      ]
+    },
+    {
+      "text": "The prominent talar head stretches and weakens the ligaments on the sole of the foot.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This prominence leads to impingement and attenuation of the ligaments situated on the plantar surface of the talocalcaneonavicular joint. This process causes stretching and weakening of the calcaneonavicular (spring) ligament and anterior fibers of the deltoid ligament, giving rise to the distinctive rocker-bottom appearance."
+        }
+      ]
+    },
+    {
+      "text": "The foot takes on a rigid, rocker-bottom shape with a convex sole and a deep crease on the top of the midfoot.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The plantar aspect of the foot appears convex, while the dorsal aspect of the midfoot develops a profound crease."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The foot has a convex sole and a deep crease on the top of the midfoot.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The plantar aspect of the foot appears convex, while the dorsal aspect of the midfoot develops a profound crease."
+        }
+      ],
+      "age": "Birth",
+      "title": "Birth"
+    },
+    {
+      "text": "The deformity can cause pain, disability, and a nonbraceable foot if left untreated.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Untreated, the deformity progresses to pain, disability, ulceration risk, and a nonbraceable foot."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Putting weight on the foot can make the deformity worse. The bones in the midfoot can change shape. Painful calluses can form on the inner bottom edge of the foot.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Weightbearing can exacerbate a rigid vertical talus deformity by creating adaptive changes in the tarsal bones if left untreated."
+        },
+        {
+          "src": "S6",
+          "quote": "In addition, painful calluses can develop along the plantar medial edge of the foot adjacent to the dislocated talar head."
+        }
+      ],
+      "age": "Older children",
+      "title": "Older children"
+    }
+  ],
+  "body": [
+    {
+      "text": "The foot has a rigid, rocker-bottom shape with a convex sole, a deep crease on the top of the midfoot, and a palpable talus just medial to the sole.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The plantar aspect of the foot appears convex, while the dorsal aspect of the midfoot develops a profound crease."
+        },
+        {
+          "src": "S6",
+          "quote": "The examination also discloses a palpable talus just medial to the sole of the foot."
+        }
+      ],
+      "part": "Foot",
+      "name": "Foot"
+    },
+    {
+      "text": "The ankle has hindfoot equinus and valgus, with contractures of the Achilles tendon and the posterolateral ankle and subtalar joint capsules.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A hallmark characteristic of CVT is its hindfoot equinovalgus, stemming from a combination of Achilles tendon contracture and constriction of the posterolateral ankle and subtalar joint capsules."
+        }
+      ],
+      "part": "Ankle",
+      "name": "Ankle"
+    },
+    {
+      "text": "The peroneal tendons can sublux anteriorly over the distal fibula, and the posterior tibial tendon can sublux anteriorly in proximity to the medial malleolus.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Furthermore, the superior peroneal retinaculum becomes attenuated, resulting in anterior subluxation of the peroneal tendons over the distal fibula. Medially, the posterior tibial tendon also experiences anterior subluxation in proximity to the medial malleolus, becoming attenuated as it traverses onto the plantar surface of the midfoot."
+        }
+      ],
+      "part": "Tendons",
+      "name": "Tendons"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A careful physical exam is needed to tell this condition apart from other foot problems. These include a temporary flatfoot, a bowed shin bone, a missing lower leg bone, a slanted talus bone, and a flatfoot with no known cause.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Newborns presenting with a flatfoot deformity require meticulous examination to differentiate CVT from other differential diagnoses, including positional calcaneovalgus deformity, posteromedial bowing of the tibia, congenital absence of the fibula, oblique talus, and idiopathic flatfoot deformity."
+        }
+      ]
+    },
+    {
+      "text": "The rigidity of the rocker-bottom foot deformity and the presence of hindfoot equinus are key to distinguishing vertical talus from other conditions. The absence of hindfoot equinus more likely points to a positional deformity.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The rigidity of this rocker-bottom foot deformity is key to distinguishing vertical talus from the aforementioned conditions. The presence of hindfoot equinus is perhaps the most sensitive finding, as the absence of this deformity more likely points to a positional deformity."
+        }
+      ]
+    },
+    {
+      "text": "X-rays are taken from the front and from three side angles. The foot is bent up, bent down, and held straight. The side view with the foot bent down is most useful. It shows how stiff the joint between the talus and navicular bones is.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Standard radiographic evaluation of CVT begins with plain foot films in anteroposterior and three lateral views with the foot in maximal dorsiflexion, maximal plantarflexion, and neutral. The lateral view obtained during maximal plantarflexion is most informative in determining the rigidity of the talonavicular dislocation."
+        }
+      ]
+    },
+    {
+      "text": "A full head-to-toe exam is essential because of the many linked conditions. Unusual facial features may lead to a referral to a geneticist. A small dimple on the lower back may lead to an MRI scan and a referral to a child nerve and muscle specialist.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Because of the diverse associations tied to CVT, a comprehensive, head-to-toe physical exam is imperative. The identification of dysmorphic facial features may warrant referral to a geneticist, while observations such as a sacral dimple might prompt MRI evaluation and referral to a pediatric neuromuscular specialist for comprehensive assessment of potential central nervous system anomalies."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The condition is frequently misdiagnosed at birth as clubfoot.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is frequently misdiagnosed at birth as clubfoot or as a positional calcaneovalgus foot"
+        }
+      ],
+      "name": "Clubfoot"
+    },
+    {
+      "text": "This condition is often mistaken for a temporary flatfoot at birth. The back of the foot pointing down is perhaps the most telling sign. If this sign is absent, a temporary flatfoot is more likely.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is frequently misdiagnosed at birth as clubfoot or as a positional calcaneovalgus foot"
+        },
+        {
+          "src": "S6",
+          "quote": "The presence of hindfoot equinus is perhaps the most sensitive finding, as the absence of this deformity more likely points to a positional deformity."
+        }
+      ],
+      "name": "Positional calcaneovalgus foot"
+    },
+    {
+      "text": "A side X-ray with the foot bent down shows the talus bone still pointing up in vertical talus. In oblique talus, the joint between the talus and navicular bones straightens out when the foot is bent down.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In particular, the lateral view of the foot in maximal plantarflexion demonstrates persistent vertical orientation of the talus, while in oblique talus, the dorsally subluxated talonavicular joint reduces in plantarflexion."
+        }
+      ],
+      "name": "Oblique talus"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "This gentle method involves moving the foot by hand and applying a series of casts. It has been shown to give excellent short-term results in both isolated and nonisolated cases of vertical talus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A minimally invasive approach that relies on serial manipulation and casting to achieve most of the correction has been shown to produce excellent short-term results with regard to clinical and radiographic correction in both isolated and nonisolated cases of vertical talus."
+        },
+        {
+          "src": "S6",
+          "quote": "The current standard of practice involves a minimally invasive approach comprising of manual manipulation of the deformed foot, followed by serial casting in a progressive clubfoot position (also referred to as the reverse Ponseti method)."
+        }
+      ],
+      "name": "Serial manipulation and casting (reverse Ponseti method)",
+      "use": "To achieve most of the correction of the deformity",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "This procedure involves reducing the talonavicular joint and stabilizing it with Kirschner wires.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Closed or minimally open reduction with Kirschner wire fixation of the talonavicular joint and percutaneous tendon Achilles lengthening is then performed."
+        }
+      ],
+      "name": "Closed or minimally open reduction with Kirschner wire fixation",
+      "use": "To stabilize the talonavicular joint after reduction",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "This procedure is performed to address any lingering hindfoot equinus.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Finally, an Achilles tenotomy is performed to address any lingering hindfoot equinus."
+        }
+      ],
+      "name": "Achilles tenotomy",
+      "use": "To address lingering hindfoot equinus",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A systematic review found the lowest rates of the deformity returning and the need for further surgery in the Single-Stage Dorsal Approach group.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We found the lowest radiographic recurrence and reoperation rates in the Single-Stage Dorsal Approach cohort"
+        }
+      ],
+      "name": "Single-Stage Dorsal Approach",
+      "use": "To correct the deformity",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A systematic review found the highest rate of radiographic recurrence in those treated with the Direct Medial Approach.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the highest rate of radiographic recurrence was seen in those treated with the Direct Medial Approach."
+        }
+      ],
+      "name": "Direct Medial Approach",
+      "use": "To correct the deformity",
+      "watch": "Highest rate of radiographic recurrence",
+      "standing": "In use"
+    },
+    {
+      "text": "A systematic review found that the Dobbs Method leads to higher clinical scores and more ankle movement.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The Dobbs Method results in higher clinical scores and ankle arc of motion."
+        }
+      ],
+      "name": "Dobbs Method",
+      "use": "To correct the deformity",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Approximately 20% of idiopathic cases have a positive family history, which may be attributed to autosomal dominant inheritance with incomplete penetrance.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Despite nearly 50% of all CVT cases being classified as idiopathic, approximately 20% of these cases have a positive family history, which may be attributed to their autosomal dominant inheritance with incomplete penetrance."
+        }
+      ],
+      "q": "What is the chance of a child inheriting the condition?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The stiff flatfoot does not delay walking. But children may develop a leg-leg gait. There is no heel strike and limited push-off power from the front of the foot. The part of the foot touching the ground is reduced to the size of a half-dollar.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "While the rigid flatfoot deformity of CVT does not delay walking, patients may develop a leg-leg gait in which there is absence of heel strike and limited forefoot push-off power. In fact, the surface area of the foot that is in contact with the ground during weight-bearing is reduced to the size of a half-dollar."
+        }
+      ],
+      "title": "Walking"
+    },
+    {
+      "text": "After the operation, the child uses a shoe and bar brace system. Most advice is to wear this brace all the time for three to four months. After that, wear it only at night for the next few years to stop the problem coming back.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "the patient transitions to a shoe and bar brace system. General recommendations are to wear the brace full-time for three to four months, then transition to wearing it only at night for the next few years to prevent relapse."
+        }
+      ],
+      "title": "Bracing"
+    },
+    {
+      "text": "Teaching parents how to do foot-stretching exercises several times a day is crucial. The exercises focus on bending the ankle down and turning the foot in. This helps keep the foot flexible.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Educating parents on how to perform foot-stretching exercises several times a day that emphasizes ankle plantarflexion and foot adduction is crucial to maintaining foot flexibility."
+        }
+      ],
+      "title": "Exercises"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the chance of a child inheriting the condition?",
+        "Are there any associated neurologic or genetic conditions that need to be checked?",
+        "What is the best treatment approach for my child's specific case?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How many casting sessions will be needed?",
+        "What are the risks of the surgical procedure?",
+        "How long will my child need to wear the brace?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "What are the signs of relapse?",
+        "How often will my child need follow-up appointments?",
+        "Are there any long-term effects on my child's foot or ankle?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The etiology of the condition remains elusive in most cases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In most cases, the etiology of CVT remains elusive"
+        }
+      ]
+    },
+    {
+      "text": "The incidence of the condition is unknown, likely due to frequent missed diagnoses in neonates.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This condition exhibits no discernible gender preference and has unknown incidence, likely due to frequent missed diagnoses in neonates."
+        }
+      ]
+    },
+    {
+      "text": "Long-term studies focusing on patient-reported outcomes are needed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Future long-term studies focusing on patient-reported outcomes are needed."
+        }
+      ]
+    }
+  ]
+}

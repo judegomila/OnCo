@@ -1,0 +1,402 @@
+{
+  "orpha": "692271",
+  "slug": "cerebral-proliferative-angiopathy",
+  "name": "Cerebral proliferative angiopathy",
+  "synonyms": [
+    "CPA",
+    "Diffuse nidus arteriovenous malformation",
+    "Holohemispheric giant cerebral arteriovenous malformation",
+    "Proliferative angiopathy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:692271",
+      "url": "https://www.orpha.net/en/disease/detail/692271",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Palavani 2024: Presentation and management of cerebral proliferative angiopathy: a systematic review and meta-analysis on treatment outcomes",
+      "url": "https://doi.org/10.1007/s10143-024-02878-z",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Meka 2025: Rare vascular brain lesions: a case report of cerebral proliferative angiopathy management",
+      "url": "https://doi.org/10.1097/ms9.0000000000004058",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Somji 2019: Cerebral revascularization in cerebral proliferative angiopathy: a systematic review",
+      "url": "https://doi.org/10.3171/2018.11.focus18529",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Bilaj 2016: Cerebral proliferative angiopathy with tumor-like hemorrhage: A case report and literature review",
+      "url": "https://doi.org/10.1177/1971400916656486",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Yamaki 2020: The current clinical picture of cerebral proliferative angiopathy: systematic review",
+      "url": "https://doi.org/10.1007/s00701-020-04289-7",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Chen 2022: A Proposed Algorithm for Managing Cerebral Proliferative Angiopathy",
+      "url": "https://doi.org/10.1016/j.wneu.2022.08.009",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Rai 2026: Cerebral Proliferative Angiopathy: Imaging Spectrum and Diagnostic Insights",
+      "url": "https://doi.org/10.3174/ajnr.a9122",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Yamaki 2026: Systematic review of pediatric cerebral proliferative angiopathy",
+      "url": "https://doi.org/10.3171/2026.4.peds25435",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Cerebral proliferative angiopathy is a rare, progressive brain vascular condition where abnormal blood vessels grow within the brain. It is similar to arteriovenous malformations but lacks early venous drainage.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Cerebral Proliferative Angiopathy (CPA) is a rare brain vascular malformation, similar to Arteriovenous Malformations (AVM) but lacking of early venous drainage."
+      },
+      {
+        "src": "S3",
+        "quote": "Cerebral proliferative angiopathy (CPA) is a rare, progressive neurological condition characterized by the abnormal growth of blood vessels within the brain."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cerebral proliferative angiopathy is a rare, low-flow, diffuse vascular malformation. It is different from a classic cerebral nidal arteriovenous malformation. Unlike arteriovenous malformations, CPA features a widespread vascular network mixed with normal brain tissue. It lacks a compact core or main feeding vessels. Blood supply comes from outside the brain. It has unique imaging signs. It may result from long-term low blood flow to the brain surface and reduced flow around the lesion.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Cerebral proliferative angiopathy (CPA) is a rare, low-flow, diffuse vascular malformation distinct from a classic cerebral nidal arteriovenous malformation."
+        },
+        {
+          "src": "S11",
+          "quote": "Unlike AVMs, CPA is characterized by a diffuse vascular network intermingled with normal brain parenchyma, absence of a compact nidus or dominant feeders, and transdural supply."
+        },
+        {
+          "src": "S5",
+          "quote": "It has unique angiographic characteristics and has been hypothesized to result from chronic cortical ischemia and perinidal oligemia."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is challenging because CPA is frequently misidentified as a standard AVM, which can lead to inappropriate and potentially harmful interventions. Accurate identification requires multimodal imaging, including magnetic resonance imaging (MRI) of the brain and angiographic imaging, to reveal the diffuse vascular proliferation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CPA is often confused with a cerebral arteriovenous malformation (AVM). This misidentification can lead to inappropriate treatment, such as non-targeted embolization, which can result in severe and irreversible neurological damage to the brain parenchyma."
+        },
+        {
+          "src": "S11",
+          "quote": "Multimodal imaging is essential for distinguishing this under-recognized yet clinically important entity from AVMs and other mimics, because management differs substantially."
+        },
+        {
+          "src": "S3",
+          "quote": "The diagnosis of CPA can be confirmed through the use of magnetic resonance imaging (MRI) of the brain and angiographic imaging."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Most common presenting symptoms",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Headache (46%) and seizures (34%) were the most common presenting symptoms."
+        }
+      ],
+      "value": "Headache and seizures"
+    },
+    {
+      "text": "Typical age of presentation",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "CPA most commonly presents in adolescence or young adulthood, with a slight female predominance, and generally involves the supratentorial brain, spanning multiple lobes."
+        }
+      ],
+      "value": "Adolescence or young adulthood"
+    },
+    {
+      "text": "Risk of re-bleeding",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Hemorrhage was present in 18.0%, but rebleeding rates were as high as 67%."
+        }
+      ],
+      "value": "Up to 67%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Abnormal blood vessels grow diffusely through the brain tissue, lacking a central core or dominant feeding artery.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Unlike AVMs, CPA is characterized by a diffuse vascular network intermingled with normal brain parenchyma, absence of a compact nidus or dominant feeders, and transdural supply."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In children and teenagers, CPA often starts with headaches and new nerve problems. In one report, headaches were present in 59% of cases, including stroke and transient ischaemic attacks. New nerve problems were present in 55%, bleeding in 38%, and seizures in 28%.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Presentations included headaches in 59% of cases (including stroke and transient ischemic attacks), followed by new neurological deficits (55%), hemorrhage (38%), and seizures (28%)."
+        }
+      ],
+      "age": "Childhood and adolescence",
+      "title": "Childhood and adolescence"
+    },
+    {
+      "text": "This is the most common age for presentation, with a slight predominance in females.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "CPA most commonly presents in adolescence or young adulthood, with a slight female predominance, and generally involves the supratentorial brain, spanning multiple lobes."
+        }
+      ],
+      "age": "Adolescence or young adulthood",
+      "title": "Adolescence or young adulthood"
+    },
+    {
+      "text": "CPA is less common in older adults. In one report of an elderly patient, conservative care was possible when surgery was not suitable.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This case is unique as it involves an elderly patient with CPA, a population rarely reported for CPA and highlights the feasibility of conservative management when surgical interventions are not suitable."
+        }
+      ],
+      "age": "Older age",
+      "title": "Older age"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition generally involves the supratentorial brain, spanning multiple lobes, and can occupy a significant portion of a cerebral hemisphere.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "CPA most commonly presents in adolescence or young adulthood, with a slight female predominance, and generally involves the supratentorial brain, spanning multiple lobes."
+        },
+        {
+          "src": "S3",
+          "quote": "These large, abnormal vascular lesions can occupy a significant portion of a cerebral hemisphere, leading to neurological symptoms."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors can confirm a diagnosis of CPA using brain magnetic resonance imaging (MRI) and angiographic imaging.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of CPA can be confirmed through the use of magnetic resonance imaging (MRI) of the brain and angiographic imaging."
+        }
+      ]
+    },
+    {
+      "text": "Digital subtraction angiography (DSA) is considered the gold standard for direct visualization of blood vessels and estimating shunts.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "digital subtraction angiography (DSA) remains the gold standard as it provides direct visualization of blood vessels, allows for the estimation of shunts, and offers the potential for interventional procedures if necessary"
+        }
+      ]
+    },
+    {
+      "text": "Perfusion and metabolic imaging reveal widespread hypoperfusion and impaired cerebrovascular reserve, supporting the ischemia-driven nature of the condition.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Perfusion and metabolic imaging consistently reveal widespread hypoperfusion and impaired cerebrovascular reserve, supporting its ischemia-driven pathogenesis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "CPA differs from arteriovenous malformations in several ways. It involves many brain blood vessels. It lacks a main vein for draining blood. Normal brain tissue sits between the abnormal vessels.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The distinguishing features of CPA from AVMs include the widespread involvement of cerebral vessels, the absence of a dominant venous drainage pattern, and the presence of normal brain tissue interspersed among the abnormal vessels."
+        }
+      ],
+      "name": "Arteriovenous malformation (AVM)"
+    },
+    {
+      "text": "CPA can sometimes look like a brain tumour on scans, especially when there is bleeding. One report described a patient with CPA who had bleeding and re-bleeding, and scans that mimicked a brain tumour. This had not been reported before.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Here we report a case of a patient with CPA complicated with bleeding and re-bleeding, and imaging findings mimicking a brain tumor, which has not been reported in the literature so far."
+        }
+      ],
+      "name": "Brain tumor"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Researchers found 23 articles describing 74 cases of CPA. Thirty-three patients received one type of treatment. Of these 33, 24 had endovascular intervention. Seven had indirect revascularization. Two had radiotherapy.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "A total of 23 articles with 74 cases of CPA were found. Thirty-three patients received single-modal management. These 33 cases include 24 receiving endovascular intervention, 7 receiving indirect revascularization, and 2 receiving radiotherapy."
+        }
+      ],
+      "name": "Radiotherapy",
+      "use": "Treating CPA",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery and embolization had the highest rates of major complications. Surgery had a 66% rate (95% confidence interval: 33% to 99%). Embolization had a 73% rate (95% confidence interval: 42% to 100%).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surgical and embolization interventions presented the highest proportion of major complications, 66% (95% CI: 33%, 99%) and 73% (95% CI: 42%, 100%), respectively."
+        }
+      ],
+      "name": "Endovascular intervention",
+      "use": "Treating CPA",
+      "watch": "High proportion of major complications (73%).",
+      "standing": "In use"
+    },
+    {
+      "text": "Traditional operations, such as removing the tumour or blocking its blood supply, are hard to do safely in the cerebellopontine angle. This is because the area is very complex. These operations can cause nerve damage.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This anatomical complexity significantly limits the feasibility of traditional surgical approaches, such as resection or embolization, which carry a heightened risk of neurological deficits when applied to CPA."
+        }
+      ],
+      "name": "Surgical resection",
+      "use": "To remove the abnormal blood vessels",
+      "watch": "Heightened risk of neurological deficits due to the anatomical complexity of the condition.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance: Unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S3",
+          "quote": "While the exact cause of CPA remains unclear, it is believed to be associated with hormonal factors, as evidenced by its higher prevalence in females during reproductive years."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A physiotherapist gave the patient a full rehabilitation program. This included passive exercises. It also included training for movement and transfers. It included task-focused training and education for caregivers.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The patient was given a complete rehabilitation program from a physiotherapist, including the passive exercise program, mobility and transfer training, task-oriented training and caregiver education."
+        }
+      ],
+      "title": "Rehabilitation and daily living"
+    },
+    {
+      "text": "The abnormal blood vessel networks in CPA often make low brain blood flow worse. This may potentially worsen neurodegenerative processes. These include motor problems and seizures seen in Alzheimer’s disease and Parkinson’s disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The abnormal vascular networks in CPA often worsen the cerebral hypoperfusion, which may potentially aggravate neurodegenerative processes such as motor deficits and seizures involved in Alzheimer’s disease and Parkinson’s disease."
+        }
+      ],
+      "title": "Long-term monitoring"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific imaging features confirm CPA over an AVM?",
+        "How will we monitor for progression of the condition?",
+        "What are the risks of misdiagnosis in our case?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Why is conservative management being recommended over surgery?",
+        "What are the potential benefits and risks of revascularization?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "What symptoms should we watch for that might indicate a change in the condition?",
+        "How often will we need follow-up imaging or clinical reviews?",
+        "What support services are available for rehabilitation and daily living?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of CPA is unclear. It is believed to be linked to hormonal factors, as it is more common in women during their reproductive years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "While the exact cause of CPA remains unclear, it is believed to be associated with hormonal factors, as evidenced by its higher prevalence in females during reproductive years."
+        }
+      ]
+    },
+    {
+      "text": "The long-term clinical efficacy of revascularization remains unclear.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "While the long-term clinical efficacy of revascularization remains unclear, early results suggest that this may be a novel treatment paradigm for patients with CPA."
+        }
+      ]
+    },
+    {
+      "text": "More studies are needed to create guidelines for managing this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There is a requirement for further studies to establish the guidelines for the management of this disorder."
+        }
+      ]
+    }
+  ]
+}

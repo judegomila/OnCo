@@ -1,0 +1,543 @@
+{
+  "orpha": "204",
+  "slug": "sporadic-creutzfeldt-jakob-disease",
+  "name": "Sporadic Creutzfeldt-Jakob disease",
+  "synonyms": [
+    "Sporadic CJD"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:204",
+      "url": "https://www.orpha.net/en/disease/detail/204",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Hermann 2021: Biomarkers and diagnostic guidelines for sporadic Creutzfeldt-Jakob disease",
+      "url": "https://doi.org/10.1016/s1474-4422(20)30477-4",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Jurcau 2024: A Systematic Review of Sporadic Creutzfeldt-Jakob Disease: Pathogenesis, Diagnosis, and Therapeutic Attempts",
+      "url": "https://doi.org/10.3390/neurolint16050079",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Ritchie 2025: Pathological spectrum of sporadic Creutzfeldt-Jakob disease",
+      "url": "https://doi.org/10.1016/j.pathol.2024.09.005",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Cazzaniga 2021: Sporadic Creutzfeldt-Jakob disease: Real-Time Quaking Induced Conversion (RT-QuIC) assay represents a major diagnostic advance",
+      "url": "https://doi.org/10.4081/ejh.2021.3298",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "López 2017: Risk of transmission of sporadic Creutzfeldt-Jakob disease by surgical procedures: systematic reviews and quality of evidence",
+      "url": "https://doi.org/10.2807/1560-7917.es.2017.22.43.16-00806",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Mahillo-Fernandez 2008: Surgery and risk of sporadic Creutzfeldt-Jakob disease in Denmark and Sweden: registry-based case-control studies",
+      "url": "https://doi.org/10.1159/000163097",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Sporadic Creutzfeldt-Jakob disease is a fatal brain disorder in which a misfolded protein builds up. It starts in adults and elderly people with rapidly worsening memory, thinking, and movement.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Sporadic Creutzfeldt-Jakob disease is a fatal neurodegenerative disease caused by misfolded prion proteins (PrP Sc )."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adult, Elderly."
+      },
+      {
+        "src": "S4",
+        "quote": "the disease is known as rapidly progressing dementia-associating visual and cerebellar signs, myoclonus"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Sporadic Creutzfeldt-Jakob disease (sCJD) is a fatal neurodegenerative disease caused by misfolded prion proteins. It is the most common form of human prion disease, accounting for about 85% of all reported cases. The disease has a fulminant course once symptoms emerge, with a mean survival of about 6 months.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sporadic Creutzfeldt-Jakob disease is a fatal neurodegenerative disease caused by misfolded prion proteins (PrP Sc )."
+        },
+        {
+          "src": "S7",
+          "quote": "Creutzfeldt-Jakob disease (CJD) is the most common form of human prion disease, with the sporadic form accounting for ∼85% of all reported cases."
+        },
+        {
+          "src": "S4",
+          "quote": "Creutzfeldt-Jakob disease is a rare neurodegenerative and invariably fatal disease with a fulminant course once the first clinical symptoms emerge."
+        },
+        {
+          "src": "S4",
+          "quote": "the patients develop rapidly akinetic mutism, and the mean survival is about 6 months."
+        }
+      ]
+    },
+    {
+      "text": "The disease is caused by the conversion of the normal cellular prion protein (PrPC) into an abnormally folded form (PrPSc). This misfolded protein spreads in the central nervous system, leading to spongiform changes, neuronal loss, and gliosis. The exact trigger for this conversion in sporadic cases is unknown, but it is thought to be due to unknown cellular events.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The common mechanism underlying these pathologies is the spontaneous conformational conversion of the cellular prion protein (PrP C ) into an abnormally folded conformer named prion or PrP Sc ."
+        },
+        {
+          "src": "S4",
+          "quote": "sporadic CJD, accounting for more than 80% of cases, thought to be due to unknown cellular events that lead to the conversion of PrP C to PrP Sc"
+        },
+        {
+          "src": "S4",
+          "quote": "The microscopic changes described in CJD consist of depositions of PrP Sc aggregates, microglial activation, spongiform degeneration affecting various areas of the brain, neuronal loss, and astrocytic gliosis."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is challenging and often delayed by several months. It relies on a combination of clinical features, cerebrospinal fluid (CSF) biomarkers, magnetic resonance imaging (MRI), and electroencephalography (EEG). The real-time quaking-induced conversion (RT-QuIC) assay is a major breakthrough for confident pre-mortem diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the diagnosis is often delayed by several months from the onset of the first symptoms"
+        },
+        {
+          "src": "S2",
+          "quote": "Clinical diagnostic criteria use a combination of characteristic neuropsychiatric symptoms, CSF proteins 14-3-3, MRI, and EEG."
+        },
+        {
+          "src": "S2",
+          "quote": "Development and clinical application of disease-specific protein aggregation and amplification assays, such as real-time quaking induced conversion (RT-QuIC), have constituted major breakthroughs for the confident pre-mortem diagnosis of sporadic Creutzfeldt-Jakob disease."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Annual incidence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per million"
+    },
+    {
+      "text": "Proportion of prion disease cases",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Creutzfeldt-Jakob disease (CJD) is the most common form of human prion disease, with the sporadic form accounting for ∼85% of all reported cases."
+        }
+      ],
+      "value": "~85%"
+    },
+    {
+      "text": "Mean survival after symptom onset",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the patients develop rapidly akinetic mutism, and the mean survival is about 6 months."
+        }
+      ],
+      "value": "About 6 months"
+    },
+    {
+      "text": "Most common age of onset",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The age at onset is most frequently between 55 and 75 years."
+        }
+      ],
+      "value": "55 to 75 years"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A normal protein in the brain, called cellular prion protein, changes its shape into an abnormal form.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The common mechanism underlying these pathologies is the spontaneous conformational conversion of the cellular prion protein (PrP C ) into an abnormally folded conformer named prion or PrP Sc ."
+        }
+      ]
+    },
+    {
+      "text": "This abnormal protein spreads through the brain, causing the normal protein to also change shape.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "This latter propagates in an autocatalytic manner in the brain by converting the PrP C into the pathological isoform."
+        }
+      ]
+    },
+    {
+      "text": "The build-up of the abnormal protein leads to holes in the brain tissue, a loss of nerve cells, and inflammation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The microscopic changes described in CJD consist of depositions of PrP Sc aggregates, microglial activation, spongiform degeneration affecting various areas of the brain, neuronal loss, and astrocytic gliosis."
+        }
+      ]
+    },
+    {
+      "text": "The brain shrinks and the person develops rapidly worsening memory and thinking problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cerebral atrophy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dementia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S4",
+          "quote": "the disease is known as rapidly progressing dementia-associating visual and cerebellar signs, myoclonus"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The disease most often starts in people between 55 and 75 years old.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The age at onset is most frequently between 55 and 75 years."
+        }
+      ],
+      "age": "55-75 years",
+      "title": "Typical onset"
+    },
+    {
+      "text": "Early symptoms can include changes in behaviour, sleep problems, or unexplained fears, which are often overlooked.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The prodromal phase is usually overlooked, because patients exhibit behavioral changes, unspecified fear, eating abnormalities and weight loss, depressive mood changes, or may complain of sleeping disturbances."
+        }
+      ],
+      "age": "Early stage",
+      "title": "Prodromal phase"
+    },
+    {
+      "text": "As the disease progresses, people develop rapidly worsening memory and thinking (dementia), problems with movement and balance, and jerking movements (myoclonus).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the disease is known as rapidly progressing dementia-associating visual and cerebellar signs, myoclonus"
+        }
+      ],
+      "age": "Progressive stage",
+      "title": "Progressive stage"
+    },
+    {
+      "text": "Most people become unable to move or speak (akinetic mutism).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Akinetic mutism: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Late stage",
+      "title": "Late stage"
+    }
+  ],
+  "body": [
+    {
+      "text": "The disease causes holes in the brain tissue (spongiform changes), a loss of nerve cells, and swelling of the support cells (gliosis). The brain also shrinks (cerebral atrophy).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The microscopic changes described in CJD consist of depositions of PrP Sc aggregates, microglial activation, spongiform degeneration affecting various areas of the brain, neuronal loss, and astrocytic gliosis."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebral atrophy: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The eyes can be affected, with symptoms ranging from blurred vision and double vision to complex visual hallucinations and, in some cases, cortical blindness.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "visual symptoms are the presenting symptoms and consist of the blurring of vision and diplopia, later associated with complex visual hallucinations and progressing to cortical blindness."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The nervous system is affected, leading to problems with movement and coordination (ataxia), jerking movements (myoclonus), and stiffness (spasticity).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ataxia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myoclonus: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Spasticity: Occasional (29-5%)."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nervous system"
+    },
+    {
+      "text": "The lungs can be affected, with recurrent infections and pneumonia, and some people may need help with breathing.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Recurrent aspiration pneumonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory failure requiring assisted ventilation: Frequent (79-30%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on a combination of the person's symptoms, brain scans (MRI), a test of the electrical activity of the brain (EEG), and tests of the fluid around the brain and spinal cord (CSF).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinical diagnostic criteria use a combination of characteristic neuropsychiatric symptoms, CSF proteins 14-3-3, MRI, and EEG."
+        }
+      ]
+    },
+    {
+      "text": "A test called RT-QuIC can find the abnormal prion protein in the fluid around the brain and spinal cord, or from a nasal swab. It is very accurate and is now part of the rules doctors use to diagnose the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Development and clinical application of disease-specific protein aggregation and amplification assays, such as real-time quaking induced conversion (RT-QuIC), have constituted major breakthroughs for the confident pre-mortem diagnosis of sporadic Creutzfeldt-Jakob disease."
+        },
+        {
+          "src": "S4",
+          "quote": "The method has been integrated since 2017 into the International CJD Surveillance Network diagnostic criteria for CJD."
+        },
+        {
+          "src": "S8",
+          "quote": "RT-QuIC enabled PrP Sc detection in CSF, olfactory mucosa (OM), skin, eye, peripheral nerve, and digestive system of patients with different forms of prion diseases."
+        }
+      ]
+    },
+    {
+      "text": "Other tests on the fluid around the brain and spinal cord, such as for the 14-3-3 protein and total tau, can help support the diagnosis. But they are not specific to this disease, as they can also be raised in other conditions that cause brain damage.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "14-3-3 protein is a biomarker of neuronal cell death and therefore it is not specific for prion diseases."
+        },
+        {
+          "src": "S4",
+          "quote": "The microtubule-associated protein tau (total tau—t-tau) as a marker of neuroaxonal degeneration is also largely used as a surrogate marker for the pre-mortem diagnosis of CJD, although it also increases in Alzheimer’s disease (AD)."
+        }
+      ]
+    },
+    {
+      "text": "A definitive diagnosis can only be made by examining the brain after death.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "definitive diagnosis requires neuropathological examination of the brain at postmortem."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Other neurodegenerative diseases, such as Alzheimer's disease or dementia with Lewy bodies, can look similar but usually progress more slowly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Other neurodegenerative diseases, such as Alzheimer’s disease, frontotemporal dementia, dementia with Lewy bodies, corticobasal degeneration, and multiple system atrophy, usually do not evolve as rapidly as CJD"
+        }
+      ],
+      "name": "Other neurodegenerative diseases"
+    },
+    {
+      "text": "Infections of the brain, such as herpes simplex encephalitis, can cause a rapid decline but are usually associated with fever and a stiff neck.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Infections of the central nervous system (herpes simplex encephalitis or Japanese encephalitis) usually occur in younger patients and are associated with fever and nuchal stiffness, as well as acute onset."
+        }
+      ],
+      "name": "Brain infections"
+    },
+    {
+      "text": "Autoimmune encephalitis, where the body's immune system attacks the brain, can closely mimic the disease but may respond to immune therapies.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A series of antibody-mediated inflammatory disorders of the CNS, occurring either as paraneoplastic syndromes or as idiopathic conditions, may closely mimic CJD but respond very well to immune therapies."
+        }
+      ],
+      "name": "Autoimmune encephalitis"
+    },
+    {
+      "text": "Metabolic problems, such as a severe vitamin B1 (thiamine) deficiency, can cause a rapid decline and some of the same brain scan findings, but can be reversed with treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Thiamine deficiency (Wernicke-Korsakoff) syndrome should always be considered, not only in alcoholic patients but in every condition with the potential of causing malnutrition, such as gastric bypass surgery or repeated vomiting. Some of the characteristic MRI findings may overlap those seen in CJD (detailed below), but urgent thiamine treatment can reverse the symptoms."
+        }
+      ],
+      "name": "Metabolic problems"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "There are no medicines approved to treat or cure this disease. Care focuses on managing symptoms and keeping the person comfortable.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Currently, there are no treatments approved for prion disease. Therapeutic strategies focus on maintaining quality of life and on symptomatic treatment."
+        }
+      ],
+      "name": "Symptomatic care",
+      "use": "To manage symptoms and maintain quality of life",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Sporadic Creutzfeldt-Jakob disease is not inherited. It is not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    },
+    {
+      "text": "There is a separate, inherited form of Creutzfeldt-Jakob disease, but it is a different condition. The sporadic form is not caused by a gene mutation passed down in families.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "genetic CJD, about 10–15% of cases, linked to a series of mutations in the PRNP gene transmitted in an autosomal-dominant pattern with variable penetrance"
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "What is the difference between sporadic and genetic CJD?"
+    }
+  ],
+  "living": [
+    {
+      "text": "We must not ignore the strain on carers. They are often anxious about the genetic cause of the illness. They may not know how the condition is passed on. They may also be unsure about how the disease develops over time.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The caregiver burden should not be overlooked, as they are often worried by the genetic etiology, lack of education regarding transmissibility, and are unfamiliar with the disease progression."
+        }
+      ],
+      "title": "Caregiver support"
+    },
+    {
+      "text": "Sensory stimuli like bright lights, noise, or touch can cause distress or trigger jerking movements. A quiet environment with soft lighting can help.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Because sensory stimuli (light, noise, touch, or movement) may cause distress to patients with visual hallucinations or precipitate myoclonus, the patient may benefit from being placed in a quiet environment, with soft lighting, and the number of visitors should be limited."
+        }
+      ],
+      "title": "Managing the environment"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is surgery a risk factor for developing sporadic CJD?",
+      "a": {
+        "text": "One study found that having major surgery more than 20 years before the disease started was associated with a higher risk of sCJD.",
+        "evidence": [
+          {
+            "src": "S17",
+            "quote": "A history of any major surgery, conducted >/=20 years before sCJD onset, was more common in cases than both matched (OR = 2.44, 95% CI = 1.46-4.07) and unmatched controls (OR = 2.25, 95% CI = 1.48-3.44)."
+          }
+        ]
+      },
+      "b": {
+        "text": "A larger review of the evidence concluded that the association between surgery and sCJD remains uncertain.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "The association between surgery and sCJD remains uncertain."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests were done to rule out other conditions that can look like this?",
+        "What does the RT-QuIC result mean for our case?",
+        "Who can we contact for support and advice?"
+      ]
+    },
+    {
+      "when": "During care",
+      "qs": [
+        "How can we manage the symptoms that are causing the most distress?",
+        "What changes in the environment might help with sleep or agitation?",
+        "How can we keep them comfortable and safe at home?"
+      ]
+    },
+    {
+      "when": "Looking ahead",
+      "qs": [
+        "What are the likely next steps in the disease?",
+        "How can we prepare for the changes that are coming?",
+        "What support is available for us as a family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not know the exact cause of the sporadic form of the disease. It may be caused by unknown changes inside cells. These changes can make the prion protein fold in the wrong shape.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "sporadic CJD, accounting for more than 80% of cases, thought to be due to unknown cellular events that lead to the conversion of PrP C to PrP Sc"
+        }
+      ]
+    },
+    {
+      "text": "It is not clear whether the rising number of cases is a true increase in the disease or due to better diagnostic tools and greater awareness among doctors.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is not clear whether this reflects an actual increase in the incidence of the diseases or increased awareness of physicians and improved availability of diagnostic tools."
+        }
+      ]
+    }
+  ]
+}

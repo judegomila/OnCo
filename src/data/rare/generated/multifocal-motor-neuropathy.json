@@ -1,0 +1,622 @@
+{
+  "orpha": "641",
+  "slug": "multifocal-motor-neuropathy",
+  "name": "Multifocal motor neuropathy",
+  "synonyms": [
+    "MMN",
+    "MMNCB",
+    "Multifocal motor neuropathy with conduction block"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:641",
+      "url": "https://www.orpha.net/en/disease/detail/641",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Olney 2003: Consensus criteria for the diagnosis of multifocal motor neuropathy",
+      "url": "https://doi.org/10.1002/mus.10317",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Joint 2006: European Federation of Neurological Societies/Peripheral Nerve Society Guideline on management of multifocal motor neuropathy. Report of a joint task force of the European Federation of Neurological Societies and the Peripheral Nerve Society",
+      "url": "https://doi.org/10.1111/j.1085-9489.2006.00058.x",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Léger 2015: The pathogenesis of multifocal motor neuropathy and an update on current management options",
+      "url": "https://doi.org/10.1177/1756285615575269",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Jovanovich 2016: Human immune globulin infusion in the management of multifocal motor neuropathy",
+      "url": "https://doi.org/10.2147/dnnd.s96258",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Yeh 2020: Multifocal motor neuropathy: controversies and priorities",
+      "url": "https://doi.org/10.1136/jnnp-2019-321532",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Beadon 2018: Multifocal motor neuropathy",
+      "url": "https://doi.org/10.1097/wco.0000000000000605",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Keddie 2022: Immunoglobulin for multifocal motor neuropathy",
+      "url": "https://doi.org/10.1002/14651858.cd004429.pub3",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Kumar 2017: Immunoglobulin therapy in the treatment of multifocal motor neuropathy",
+      "url": "https://doi.org/10.1016/j.jns.2017.01.061",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Allen 2024: A Practical Guide to Identify Patients With Multifocal Motor Neuropathy, a Treatable Immune-Mediated Neuropathy",
+      "url": "https://doi.org/10.1016/j.mayocpiqo.2023.12.002",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Claytor 2025: Multifocal Motor Neuropathy: A Narrative Review",
+      "url": "https://doi.org/10.1002/mus.28349",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Ishigaki 2016: Childhood-Onset Multifocal Motor Neuropathy With Immunoglobulin M Antibodies to Gangliosides GM1 and GM2: A Case Report and Review of the Literature",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2016.03.017",
+      "kind": "review"
+    },
+    "S22": {
+      "label": "Taylor 2000: Natural history of 46 patients with multifocal motor neuropathy with conduction block",
+      "url": "https://doi.org/10.1002/(sici)1097-4598(200006)23:6<900::aid-mus9>3.0.co;2-y",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Harbo 2009: Subcutaneous versus intravenous immunoglobulin in multifocal motor neuropathy: a randomized, single-blinded cross-over trial",
+      "url": "https://doi.org/10.1111/j.1468-1331.2009.02568.x",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Grimm 2015: Nerve ultrasound for differentiation between amyotrophic lateral sclerosis and multifocal motor neuropathy",
+      "url": "https://doi.org/10.1007/s00415-015-7648-0",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Fitzpatrick 2011: An open label clinical trial of complement inhibition in multifocal motor neuropathy",
+      "url": "https://doi.org/10.1111/j.1529-8027.2011.00328.x",
+      "kind": "study"
+    },
+    "S39": {
+      "label": "FDA label: GAMMAGARD Liquid",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d42adca-0dd7-4df7-864d-5a7feee52130",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Multifocal motor neuropathy is a rare immune-mediated condition that causes progressive, uneven weakness in the arms and hands. It affects the motor nerves that carry signals from the brain to the muscles, usually without causing sensory loss.",
+    "evidence": [
+      {
+        "src": "S16",
+        "quote": "Multifocal motor neuropathy (MMN) is an acquired autoimmune polyneuropathy that affects almost exclusively the motor nerve fibers. Typically seen in middle-aged adults, its predominant clinical feature is a chronically progressive asymmetric weakness that affects the distal upper extremities most significantly."
+      },
+      {
+        "src": "S12",
+        "quote": "Multifocal motor neuropathy (MMN) is a rare, probably immune-mediated disorder characterised by slowly progressive, asymmetric, distal weakness of one or more limbs with no objective loss of sensation."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Multifocal motor neuropathy is a rare, chronic, immune-mediated motor neuropathy. It is characterised by slowly progressive, asymmetric weakness that typically affects the distal upper limbs. Sensory loss is absent or minimal.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Multifocal motor neuropathy (MMN) is a rare, probably immune-mediated disorder characterised by slowly progressive, asymmetric, distal weakness of one or more limbs with no objective loss of sensation."
+        },
+        {
+          "src": "S16",
+          "quote": "Multifocal motor neuropathy (MMN) is an acquired autoimmune polyneuropathy that affects almost exclusively the motor nerve fibers. Typically seen in middle-aged adults, its predominant clinical feature is a chronically progressive asymmetric weakness that affects the distal upper extremities most significantly."
+        }
+      ]
+    },
+    {
+      "text": "The underlying mechanism is thought to involve an immune attack on the nodes of Ranvier, the junctions along nerve fibres where electrical signals are relayed. This leads to conduction block, where the signal fails to pass through, causing muscle weakness. Antibodies against the ganglioside GM1 are found in a significant proportion of patients.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The pathology of MMN likely depends on immune-mediated attack of the nodes of Ranvier and paranodal regions leading to conduction block. Antiganglioside antibodies are present in over 50% of patients."
+        },
+        {
+          "src": "S10",
+          "quote": "It is generally accepted that MMN represents a chronic progressive immune-mediated motor neuropathy clinically characterised by progressive asymmetric weakness and electrophysiologically by partial motor conduction block. Anti-GM1 IgM antibodies are identified in at least 40% of patients."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on a combination of clinical features and nerve conduction studies. A key finding is motor conduction block at sites that are not typically affected by compression. The condition can be difficult to distinguish from motor neuron disease.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "A key distinguishing electrophysiologic feature of MMN is the motor nerve conduction block located at noncompressible sites."
+        },
+        {
+          "src": "S14",
+          "quote": "The clinical features of MMN may be difficult to differentiate from motor neuron disease."
+        }
+      ]
+    },
+    {
+      "text": "Intravenous immunoglobulin (IVIg) is the first-line treatment and the only approved therapy for MMN. Subcutaneous immunoglobulin (SCIg) is an alternative for maintenance therapy. Corticosteroids are not recommended.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "IVIg (2 g/kg given over 2-5 days) should be considered as the first line of treatment (level A recommendation) when disability is sufficiently severe to warrant treatment; (2) corticosteroids are not recommended (good practice point);"
+        },
+        {
+          "src": "S13",
+          "quote": "Intravenous immunoglobulin (IVIg) is widely used in the treatment of immune-mediated disorders and is the only treatment approved for MMN."
+        },
+        {
+          "src": "S11",
+          "quote": "Subcutaneous immunoglobulins are an efficacious alternative to IVIg for maintenance therapy in MMN."
+        }
+      ]
+    },
+    {
+      "text": "While IVIg can be effective, many patients experience a slow decline in strength over the long term, even with ongoing treatment. Some patients may also become less responsive to the medication over time, requiring higher and more frequent dosing.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "While patients do remain stable with maintenance IVIg treatment, most patients will slowly deteriorate over many years."
+        },
+        {
+          "src": "S9",
+          "quote": "Unfortunately, many patients experience decreased responsiveness to immunoglobulins over time, requiring higher and more frequent dosing."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "value": "Adult"
+    },
+    {
+      "text": "A very frequent symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Progressive distal muscle weakness: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Progressive distal muscle weakness"
+    },
+    {
+      "text": "A frequent finding",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Motor conduction block: Frequent (79-30%)."
+        }
+      ],
+      "value": "Motor conduction block"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The immune system is likely involved in causing the condition, and antibodies against a substance called GM1 are present.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Several experimental studies and clinical data are strongly suggestive of an immune-mediated pathogenesis, although underlying mechanisms in MMN seem to be very specific, mainly because of the presence of IgM anti-GM1 serum antibodies and the dramatic response to intravenous immunoglobulins (IVIg)."
+        }
+      ]
+    },
+    {
+      "text": "A part of the immune response called the membrane attack complex may disrupt the nodes of Ranvier, the points along the nerve where signals are passed along.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Deposition of the membrane attack complex may disrupt the architecture of the nodes of Ranvier and paranodal areas, causing local disruption of nodal sodium-channel clusters."
+        }
+      ]
+    },
+    {
+      "text": "Conduction blocks lead to muscle weakness.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In patients with MMN, muscle weakness is the consequence of conduction blocks (CB), which leads to secondary axonal degeneration, consequently the aim of the treatment is to reverse CB at early stages of the disease."
+        }
+      ]
+    },
+    {
+      "text": "The condition leads to slowly progressive muscle weakness and wasting over time.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Multifocal motor neuropathy (MMN) is a chronic immune-mediated disorder leading to slowly progressive muscle weakness and wasting."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition usually begins in adulthood, often in middle age.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Typically seen in middle-aged adults, its predominant clinical feature is a chronically progressive asymmetric weakness that affects the distal upper extremities most significantly."
+        }
+      ],
+      "age": "Middle age",
+      "title": "Onset"
+    },
+    {
+      "text": "A small number of cases have been reported in children, although the condition usually starts in adulthood.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Although disease onset is usually in adulthood, a few childhood-onset cases have been reported."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The arms and hands are most commonly affected, with weakness in the distal upper extremities.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "its predominant clinical feature is a chronically progressive asymmetric weakness that affects the distal upper extremities most significantly."
+        }
+      ],
+      "part": "Arms and hands",
+      "name": "Upper limbs"
+    },
+    {
+      "text": "The legs can also be affected, as the condition causes weakness in one or more limbs.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Multifocal motor neuropathy (MMN) is a rare, probably immune-mediated disorder characterised by slowly progressive, asymmetric, distal weakness of one or more limbs with no objective loss of sensation."
+        }
+      ],
+      "part": "Legs",
+      "name": "Lower limbs"
+    },
+    {
+      "text": "The condition causes muscle wasting (atrophy) over time.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Typically, asymmetric weakness and atrophy of the hands or arms developed insidiously, but spontaneous improvement (without treatment) or death from this disease did not occur and 94% remained employed."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle wasting"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Tracking the illness and how it reacts to care might get better. This could happen by using scales made just for this condition. One example is the MMN-Rasch-built overall disability scale.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Monitoring of disease and response to treatment may improve using disease-specific evaluation scales such as MMN-Rasch-built overall disability scale."
+        }
+      ],
+      "organ": "Muscle strength and disability",
+      "test": "Clinical assessment",
+      "who": "",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A doctor will look for signs of weakness in the distribution of two or more named nerves, without any loss of sensation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In brief, the diagnosis requires clinical weakness without objective sensory loss or upper motor neuron signs in the distribution of two or more named nerves that is due to conduction block in two or more motor nerves outside of common entrapment sites."
+        }
+      ]
+    },
+    {
+      "text": "A key finding on nerve conduction studies is a 'conduction block' at a site that is not usually affected by pressure or compression.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "A key distinguishing electrophysiologic feature of MMN is the motor nerve conduction block located at noncompressible sites."
+        }
+      ]
+    },
+    {
+      "text": "Antibodies, such as anti-GM1 antibodies, are found in at least 40% of people with the condition.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Anti-GM1 IgM antibodies are identified in at least 40% of patients."
+        }
+      ]
+    },
+    {
+      "text": "Imaging tests like nerve ultrasound or MRI can be helpful in assisting diagnosis. They may show non-uniform enlargement of the nerves.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Peripheral nerve magnetic resonance imaging and neuromuscular ultrasound often reveal non-uniform enlargement of the nerve roots, plexuses, or peripheral nerve segments, thus being useful in assisting diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Motor neuron disease, such as ALS, can look very similar. It also causes progressive weakness.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The clinical features of MMN may be difficult to differentiate from motor neuron disease."
+        },
+        {
+          "src": "S25",
+          "quote": "In patients with progressive muscle weakness, differentiation between multifocal motor neuropathy (MMN) and amyotrophic lateral sclerosis (ALS) is essential regarding therapy and prognosis."
+        }
+      ],
+      "name": "Motor neuron disease"
+    },
+    {
+      "text": "Chronic inflammatory demyelinating polyneuropathy, or CIDP, is another condition that can be mistaken for MMN.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Other conditions that may be mistaken for MMN include inclusion body myositis, chronic inflammatory demyelinating polyradiculoneuropathy, hereditary neuropathy with liability to pressure palsy, focal neuropathies, and radiculopathies."
+        }
+      ],
+      "name": "CIDP"
+    },
+    {
+      "text": "Inclusion body myositis is a condition that can be mistaken for MMN.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Other conditions that may be mistaken for MMN include inclusion body myositis, chronic inflammatory demyelinating polyradiculoneuropathy, hereditary neuropathy with liability to pressure palsy, focal neuropathies, and radiculopathies."
+        }
+      ],
+      "name": "Inclusion body myositis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Intravenous immunoglobulin, often called IVIg, is a long-term treatment. It aims to boost muscle strength and reduce disability. This applies to adults with Multifocal Motor Neuropathy, or MMN.",
+      "evidence": [
+        {
+          "src": "S39",
+          "quote": "GAMMAGARD LIQUID is indicated as a maintenance therapy to improve muscle strength and disability in adult patients with Multifocal Motor Neuropathy (MMN)."
+        }
+      ],
+      "name": "Intravenous immunoglobulin (IVIg)",
+      "use": "Maintenance therapy to improve muscle strength and disability in adult patients with MMN",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Subcutaneous immunoglobulin, or SCIg, is an alternative to IVIg. It is given as an infusion under the skin. It can be used for maintenance treatment.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "In MMN, short-term subcutaneous infusion of immunoglobulin is feasible, safe and as effective as intravenous infusion."
+        },
+        {
+          "src": "S11",
+          "quote": "Subcutaneous immunoglobulins are an efficacious alternative to IVIg for maintenance therapy in MMN."
+        }
+      ],
+      "name": "Subcutaneous immunoglobulin (SCIg)",
+      "use": "As an alternative maintenance treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Other immunosuppressive drugs, such as cyclophosphamide, azathioprine, or rituximab, may be considered if IVIg is not effective. However, they are not first-line treatments.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "if IVIg is not (or not sufficiently) effective, then immunosuppressive treatment may be considered. Cyclophosphamide, cyclosporine, azathioprine, interferon-beta1a, or rituximab are possible agents (good practice point);"
+        },
+        {
+          "src": "S4",
+          "quote": "toxicity makes cyclophosphamide a less desirable option (good practice point)."
+        }
+      ],
+      "name": "Immunosuppressive drugs",
+      "use": "If IVIg is not effective",
+      "watch": "Toxicity makes cyclophosphamide a less desirable option.",
+      "standing": "In use"
+    },
+    {
+      "text": "Eculizumab is a drug that blocks part of the immune system's complement pathway. It is being studied as a potential future treatment for MMN.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Complement inhibitor eculizumab may be a potential future treatment, but further studies are necessary."
+        },
+        {
+          "src": "S27",
+          "quote": "Overall, a small treatment effect occurred in some patients that appeared supplementary to and independent of the IVIg treatment effect, and occurred more frequently in patients with higher baseline motor function."
+        }
+      ],
+      "name": "Eculizumab",
+      "use": "Being studied as a potential treatment",
+      "watch": "Further studies are necessary.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Plasma exchange is not usually effective for people with multifocal motor neuropathy.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "People with MMN do not usually respond to steroids or plasma exchange."
+        }
+      ],
+      "name": "Plasma exchange",
+      "use": "Treatment for multifocal motor neuropathy",
+      "watch": "It is not usually effective",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Corticosteroids are not recommended for multifocal motor neuropathy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "corticosteroids are not recommended (good practice point)"
+        },
+        {
+          "src": "S12",
+          "quote": "People with MMN do not usually respond to steroids or plasma exchange."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Treatment for multifocal motor neuropathy",
+      "watch": "It is not recommended and not usually effective",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "The way this condition is passed down in families is not known.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Many people with MMN are able to continue working. In one study, 94% of patients remained employed.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Typically, asymmetric weakness and atrophy of the hands or arms developed insidiously, but spontaneous improvement (without treatment) or death from this disease did not occur and 94% remained employed."
+        }
+      ],
+      "title": "Work"
+    },
+    {
+      "text": "Weakness in the hands, such as limited wrist extension and weakness of the long finger extensor muscles, is a frequent symptom.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Limited wrist extension: Frequent (79-30%). Weakness of long finger extensor muscles: Frequent (79-30%)."
+        }
+      ],
+      "title": "Daily activities"
+    },
+    {
+      "text": "The condition may cause prolonged periods of disability.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "It may cause prolonged periods of disability."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the condition primarily a problem with the nerve's insulation (demyelination) or the nerve's core (axonal)?",
+      "a": {
+        "text": "Experts are still debating whether the condition is primarily a problem with the nerve's inner core (axonal) or its protective coating (demyelinating).",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "Foremost relates to the underlying pathophysiology, specifically whether MMN represents an axonal or demyelinating neuropathy and whether the underlying pathophysiology is focused at the node of Ranvier."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other evidence suggests that the damage leads to secondary degeneration of the nerve's core (axonal degeneration), which may explain why the response to treatment is sometimes limited.",
+        "evidence": [
+          {
+            "src": "S22",
+            "quote": "Axonal degeneration and faulty regeneration may in part explain this muted response."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the chance that this is a different condition, like motor neuron disease?",
+        "What tests are needed to confirm the diagnosis?",
+        "How often will I need to have my strength checked?"
+      ]
+    },
+    {
+      "when": "Starting treatment",
+      "qs": [
+        "What are the benefits and risks of IVIg for me?",
+        "How will we know if the treatment is working?",
+        "What should I do if I have side effects from the infusion?"
+      ]
+    },
+    {
+      "when": "Living with the condition",
+      "qs": [
+        "Can I continue to work, and what adjustments might help?",
+        "Who can help me with tasks that are becoming difficult, like writing?",
+        "Is there a support group for people with MMN?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not fully understood. It is not clear why the immune system starts to attack the nerves in the first place.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The origin of antiganglioside antibodies and the way in which they act at the molecular level remain unclear."
+        }
+      ]
+    },
+    {
+      "text": "We need more studies. These should find out who can stop IVIg. We also need to prove that subcutaneous immunoglobulin works as a different way to keep treating the disease.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "More research is needed to identify people in whom IVIg withdrawal is possible and to confirm efficacy of SCIg as an alternative maintenance treatment."
+        }
+      ]
+    }
+  ]
+}

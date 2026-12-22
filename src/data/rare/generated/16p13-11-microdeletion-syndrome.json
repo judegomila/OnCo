@@ -1,0 +1,476 @@
+{
+  "orpha": "261236",
+  "slug": "16p13-11-microdeletion-syndrome",
+  "name": "16p13.11 microdeletion syndrome",
+  "synonyms": [
+    "Del(16)(p13.11)",
+    "Monosomy 16p13.11"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:261236",
+      "url": "https://www.orpha.net/en/disease/detail/261236",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Tan 2017: Severe congenital microcephaly with 16p13.11 microdeletion combined with NDE1 mutation, a case report and literature review",
+      "url": "https://doi.org/10.1186/s12881-017-0501-9",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Cai 2022: 16p13.11 microdeletion/microduplication in fetuses: investigation of associated ultrasound phenotypes, genetic anomalies, and pregnancy outcome follow-up",
+      "url": "https://doi.org/10.1186/s12884-022-05267-w",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "NCT01238250: Online Study of People Who Have Genetic Changes and Features of Autism: Simons Searchlight",
+      "url": "https://clinicaltrials.gov/study/NCT01238250",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "16p13.11 microdeletion syndrome is a genetic condition where a small piece of chromosome 16 is missing. It can affect brain development, causing learning difficulties, speech delays, and sometimes seizures or physical features.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "16p13.11 microdeletion syndrome. ORPHA:261236. Also called: Del(16)(p13.11); Monosomy 16p13.11."
+      },
+      {
+        "src": "S1",
+        "quote": "Delayed speech and language development: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Global developmental delay: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Specific learning disability: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Intellectual disability, severe: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Generalized-onset seizure: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The clinical presentation is highly variable. Neurodevelopmental issues are very frequent, including global developmental delay, speech and language delays, specific learning disabilities, and severe intellectual disability. Seizures are frequent, while EEG abnormalities are occasional. Physical features may include microcephaly, short stature, and facial differences such as a wide mouth, thin upper lip, and downslanted eyes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, severe: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Generalized-onset seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "EEG abnormality: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short stature: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Wide mouth: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thin upper lip vermilion: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Downslanted palpebral fissures: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "Prenatal diagnosis is possible through invasive testing followed by SNP-array. Ultrasound findings in fetuses with this deletion are closely related to thickened nuchal translucency. Follow-up of children born with this deletion shows that many are healthy, though some may have short stature or other minor issues.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A total of 9000 pregnant women who underwent invasive prenatal diagnosis for karyotyping and SNP-array were retrospectively analyzed in tertiary referral institutions from October 2016 to January 2022."
+        },
+        {
+          "src": "S3",
+          "quote": "Taken together, 16p13.1 microdeletion was closely related to thickened nuchal translucency, while 16p13.11 microduplication was more closely associated with echogenic bowel."
+        },
+        {
+          "src": "S3",
+          "quote": "Except for one case with short stature and another one who underwent lung cystadenoma surgery, no abnormalities were reported in the other cases during follow-up."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Prevalence at birth, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Very frequent symptoms",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, severe: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Global developmental delay, speech and language delays, learning disabilities, and severe intellectual disability"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Prenatal ultrasound finding",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Taken together, 16p13.1 microdeletion was closely related to thickened nuchal translucency"
+        }
+      ],
+      "value": "Thickened nuchal translucency"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A small piece of chromosome 16 is missing. In one small study, a verified case of this deletion was new (de novo), while verified cases of the related microduplication were inherited from a parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "16p13.11 microdeletion syndrome. ORPHA:261236. Also called: Del(16)(p13.11); Monosomy 16p13.11."
+        },
+        {
+          "src": "S3",
+          "quote": "Only 5/15 fetuses were verified by pedigree, with one case of 16p13.11 microdeletion being de novo, and the other cases of 16p13.11 microduplication were inherited from one parent."
+        }
+      ]
+    },
+    {
+      "text": "The NDE1 gene, which is located in the deleted region, is a critical pathogenetic gene in severe congenital microcephaly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "NDE1 is a critical pathogenetic gene in severe congenital microcephaly."
+        },
+        {
+          "src": "S2",
+          "quote": "Genetic studies found a 16p13.11 deletion containing NDE1 gene"
+        }
+      ]
+    },
+    {
+      "text": "This leads to a range of possible effects, including delays in learning and speech, and sometimes seizures.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, severe: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Generalized-onset seizure: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In infancy, babies may show feeding difficulties or early signs of developmental delay.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early signs"
+    },
+    {
+      "text": "Children may have speech and language delays, learning difficulties, and behavioral issues like compulsive behaviors.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Compulsive behaviors: Occasional (29-5%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Developmental delays"
+    }
+  ],
+  "body": [
+    {
+      "text": "Small head, seizures, abnormal brain wave tests, and missing or underdeveloped brain tissue.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Generalized-onset seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "EEG abnormality: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Agenesis of corpus callosum: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain"
+    },
+    {
+      "text": "Wide mouth, thin upper lip, smooth philtrum, low-set ears, and short nose.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Wide mouth: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thin upper lip vermilion: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Smooth philtrum: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Low-set ears: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short nose: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face and head",
+      "name": "Face"
+    },
+    {
+      "text": "Sensorineural hearing impairment and atresia of the external auditory canal.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Occasional (29-5%). Atresia of the external auditory canal: Occasional (29-5%)."
+        }
+      ],
+      "part": "Ears and hearing",
+      "name": "Ears"
+    },
+    {
+      "text": "Ventricular septal defect and atrial septal defect.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ventricular septal defect: Occasional (29-5%). Atrial septal defect: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Short stature, pectus excavatum, talipes equinovarus, and metatarsus valgus.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pectus excavatum: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Talipes equinovarus: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Metatarsus valgus: Occasional (29-5%)."
+        }
+      ],
+      "part": "Musculoskeletal",
+      "name": "Bones and muscles"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors use genetic tests, such as a chromosome microarray or a single nucleotide polymorphism array, to find the missing part of chromosome 16.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Single nucleotide polymorphism (SNP) chromosomal microarray analysis (CMA) and muation screening of NDE1 gene were performed in an 8-month patient with severe congenital microcephaly, and/or his parents."
+        },
+        {
+          "src": "S3",
+          "quote": "SNP-array revealed that 20 fetuses had copy number variation (CNV) in the 16p13.11 region"
+        }
+      ]
+    },
+    {
+      "text": "Before birth, doctors can use tests that go into the womb, then check the baby’s genes with a test called SNP-array. In one study, 9,000 pregnant women had these tests at specialist centres between October 2016 and January 2022. Babies with this condition did not show any clear signs on scans while in the womb, and were healthy after birth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A total of 9000 pregnant women who underwent invasive prenatal diagnosis for karyotyping and SNP-array were retrospectively analyzed in tertiary referral institutions from October 2016 to January 2022."
+        },
+        {
+          "src": "S3",
+          "quote": "Fetuses with 16p13.11 microdeletion/microduplication had no characteristic phenotype of intrauterine ultrasound and was in good health after birth"
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern. This means a child can inherit it from one parent, or it can happen by chance (de novo).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "Only 5/15 fetuses were verified by pedigree, with one case of 16p13.11 microdeletion being de novo, and the other cases of 16p13.11 microduplication were inherited from one parent."
+        }
+      ],
+      "q": "Inheritance"
+    }
+  ],
+  "living": [
+    {
+      "text": "Families can join research programs like Simons Searchlight, which collects medical, behavioral, learning, and developmental information from people with rare genetic changes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Simons Searchlight is an observational, online, international research program for families with rare genetic variants that cause neurodevelopmental disorders and may be associated with autism."
+        },
+        {
+          "src": "S4",
+          "quote": "Simons Searchlight collects medical, behavioral, learning, and developmental information from people who have these rare genetic changes."
+        }
+      ],
+      "title": "Support and research"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What genetic test confirmed the 16p13.11 microdeletion?",
+        "Was the deletion found in my child only, or could it have come from a parent?",
+        "What does the size of the deletion mean for my child's development?"
+      ]
+    },
+    {
+      "when": "Development",
+      "qs": [
+        "What kind of therapy (speech, occupational, physical) is best for my child right now?",
+        "How often should we check for seizures or changes in behavior?",
+        "What should we watch for as my child gets older?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "Should my partner or other family members have genetic testing?",
+        "What are the chances of this happening again in another pregnancy?",
+        "Are there support groups or research studies we can join?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The condition has incomplete penetrance, meaning not everyone with the genetic change shows symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "16p13.11 microdeletion/microduplication are rare genetic diseases with incomplete penetrance, most of which have been reported in adults and children, with ultrasound phenotyping in fetuses rarely described."
+        }
+      ]
+    }
+  ]
+}

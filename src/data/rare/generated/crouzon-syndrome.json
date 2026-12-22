@@ -1,0 +1,645 @@
+{
+  "orpha": "207",
+  "slug": "crouzon-syndrome",
+  "name": "Crouzon syndrome",
+  "synonyms": [
+    "Crouzon craniofacial dysostosis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:207",
+      "url": "https://www.orpha.net/en/disease/detail/207",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Abu-Sittah 2016: Raised intracranial pressure in Crouzon syndrome: incidence, causes, and management",
+      "url": "https://doi.org/10.3171/2015.6.peds15177",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Helman 2014: Revisiting Crouzon syndrome: reviewing the background and management of a multifaceted disease",
+      "url": "https://doi.org/10.1007/s10006-014-0467-0",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Hlongwa 2009: Early orthodontic management of Crouzon Syndrome: a case report",
+      "url": "https://doi.org/10.1007/s12663-009-0018-7",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Tripathi 2022: Comprehensive management of Crouzon syndrome: A case report with three-year follow-up",
+      "url": "https://doi.org/10.1177/14653125211019412",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Lloyd 2017: Identical Twins with Crouzon Syndrome: Eight-Year Follow-up, Genetic Considerations, and Operative Management",
+      "url": "https://doi.org/10.1055/s-0036-1592091",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Al-Namnam 2019: Crouzon syndrome: Genetic and intervention review",
+      "url": "https://doi.org/10.1016/j.jobcr.2018.08.007",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Simonin 2019: Correlation between Papilledema and Intracranial Hypertension in Crouzon Syndrome: A Case Report and Review of the Literature",
+      "url": "https://doi.org/10.1159/000500767",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Tiberio 2025: Current Understanding of Crouzon Syndrome Pathophysiology and New Therapeutic Approaches",
+      "url": "https://doi.org/10.1097/scs.0000000000011376",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Liampou 2026: Crouzon Syndrome and Craniosynostosis - A Review for the Twenty-First Century",
+      "url": "https://doi.org/10.1177/10556656261475439",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Bolotnikova 2024: [Optic canal stenosis in Crouzon syndrome: a case report and literature review]",
+      "url": "https://doi.org/10.17116/neiro202488041100",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Yu 2024: Adenoidectomy in a child with Crouzon syndrome complicated with severe obstructive sleep apnea: Case report and review of literature",
+      "url": "https://doi.org/10.1097/md.0000000000038534",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Chen 2019: [Crouzon syndrome with secretory otitis media: a case report and literature review]",
+      "url": "https://doi.org/10.13201/j.issn.1001-1781.2019.09.011",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Abou-Sleiman 2002: Pregnancy following preimplantation genetic diagnosis for Crouzon syndrome",
+      "url": "https://doi.org/10.1093/molehr/8.3.304",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Wheeler 2018: Using Photovoice to Explore Quality of Life Factors of Adults With Crouzon Syndrome",
+      "url": "https://doi.org/10.1177/1049732317742624",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "NCT07535372: ASO Treatment for Syndromic Craniosynostoses",
+      "url": "https://clinicaltrials.gov/study/NCT07535372",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Crouzon syndrome is a rare genetic condition where the bones of the skull fuse too early, changing the shape of the head and face. It is inherited in an autosomal dominant pattern.",
+    "evidence": [
+      {
+        "src": "S13",
+        "quote": "Crouzon syndrome (CS) is a rare genetic disorder characterized by the premature fusion of cranial sutures, leading to craniofacial abnormalities and potential neurological complications."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Crouzon syndrome is a complex craniosynostosis with a highly variable appearance. Some people have a mild form and live a fully functional lifestyle, while others have a severe form that significantly impacts their quality of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Crouzon syndrome is a complex craniosynostosis of autosomal dominant transfer, with a highly variable phenotypic appearance. Some patients are afflicted with a mild form of the disease and able to live a fully functional lifestyle, whereas many patients suffer from a severe form of the disease causing a significant impact on their quality of life."
+        }
+      ]
+    },
+    {
+      "text": "The condition involves the premature fusion of the sutures of the cranial vault, base, orbital, and maxillary regions. This can lead to midface hypoplasia, shallow orbits, and occasional upper airway obstruction.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It involves the premature fusion of sutures of the cranial vault, base, orbital and maxillary region."
+        },
+        {
+          "src": "S4",
+          "quote": "However, multiple sutural synostoses frequently extend to premature fusion of skull base causing midfacial hypoplasia, shallow orbit, maxillary hypoplasia and occasional upper airway obstruction."
+        }
+      ]
+    },
+    {
+      "text": "Management includes cranial suture release, midface advancement, evaluation for hearing deficits, and addressing obstructive sleep apnea.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In particular, management should address cranial suture release, midfacial advancement, evaluation for hearing deficits, and obstructive sleep apnea, with expedient intervention for airway compromise and increased intracranial pressure."
+        }
+      ]
+    },
+    {
+      "text": "Eye problems are common. These include swelling of the optic nerve and damage to the optic nerve, often caused by high pressure inside the skull. Even when the pressure returns to normal, the swelling of the optic nerve may not go away.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Ocular complications are frequent, including papilledema and optic atrophy, often related to increased intracranial pressure (ICP). However, there is a poor correlation between ICP normalization and resolution of papilledema."
+        }
+      ]
+    },
+    {
+      "text": "A rarer variant, Crouzon syndrome with acanthosis nigricans, results from pathogenic variants in the fibroblast growth factor receptor 3 (FGFR3) gene. This variant is characterized by distinctive skin findings and a higher risk of choanal anomalies.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "A rarer variant, CS with acanthosis nigricans, results from pathogenic variants in fibroblast growth factor receptor 3 and is characterised by distinctive skin findings and a higher risk of choanal anomalies."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Main gene involved",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "CS is caused primarily by gain-of-function mutations in the FGFR2 gene"
+        }
+      ],
+      "value": "FGFR2"
+    },
+    {
+      "text": "Incidence of raised intracranial pressure in a study of 49 patients",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There were 49 patients in the study, of whom 30 (61.2%) developed at least 1 episode of raised ICP."
+        }
+      ],
+      "value": "61.2%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the FGFR2 gene causes the condition.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "CS is caused primarily by gain-of-function mutations in the FGFR2 gene"
+        }
+      ]
+    },
+    {
+      "text": "Crouzon syndrome is characterized by the premature fusion of cranial sutures.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "characterized by the premature fusion of cranial sutures"
+        }
+      ]
+    },
+    {
+      "text": "The premature fusion changes the shape of the skull and face.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "leading to craniofacial abnormalities"
+        }
+      ]
+    },
+    {
+      "text": "These changes can cause complications like raised intracranial pressure, eye problems, and breathing difficulties.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Premature suture fusion alters cranial growth patterns and modifies cranial base anatomy, increasing the risk of raised intracranial pressure, ventriculomegaly or hydrocephalus, and hindbrain crowding; shallow orbits cause ocular proptosis with exposure keratopathy, strabismus and amblyopia; midface (maxillary) hypoplasia results in class III malocclusion and nasopharyngeal narrowing, contributing to sleep-disordered breathing; and middle ear disease and external canal stenosis contribute to conductive or mixed hearing loss."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can be present before birth, in infancy, or in the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ],
+      "age": "Antenatal, Infancy, Neonatal",
+      "title": "Onset"
+    },
+    {
+      "text": "Surgery to widen the skull is usually done in late infancy. This is to protect the brain and vision.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "cranial vault expansion - posterior and/or fronto-orbital - is usually performed in late infancy to protect the brain and vision"
+        }
+      ],
+      "age": "Late infancy",
+      "title": "Cranial vault expansion"
+    },
+    {
+      "text": "Moving the middle part of the face forward in later childhood or teenage years can help with eyes that are too exposed, blocked breathing, and teeth that do not fit together.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "midface advancement during later childhood or adolescence addresses ocular exposure, airway obstruction and malocclusion"
+        }
+      ],
+      "age": "Later childhood or adolescence",
+      "title": "Midface advancement"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skull can have a high forehead, abnormal shape, and multiple fused sutures.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "High forehead: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal skull morphology: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Multiple suture craniosynostosis: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skull",
+      "name": "Skull"
+    },
+    {
+      "text": "The face can have a narrow palate, midface retrusion, and a convex nasal ridge.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Narrow palate: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Midface retrusion: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Convex nasal ridge: Occasional (29-5%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "The eyes can have proptosis, strabismus, ptosis, and conjunctivitis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Strabismus: Frequent (79-30%). Ptosis: Frequent (79-30%). Conjunctivitis: Frequent (79-30%). Proptosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The ears can have conductive hearing impairment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Conductive hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "The brain can have hydrocephalus, cerebellar hypoplasia, and increased intracranial pressure.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hydrocephalus: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebellar hypoplasia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Increased intracranial pressure: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Careful clinical, ophthalmological, respiratory, and radiological monitoring for raised intracranial pressure is recommended.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The authors recommend an expectant policy toward these children with careful clinical, ophthalmological, respiratory, and radiological monitoring for raised ICP"
+        }
+      ],
+      "organ": "Brain, eyes, airway",
+      "test": "Clinical, ophthalmological, respiratory, and radiological monitoring",
+      "who": "Children with Crouzon syndrome",
+      "start": "",
+      "repeat": ""
+    },
+    {
+      "text": "Ongoing care from eye, hearing, dental, and sleep specialists aims to reduce the impact on daily function.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "ongoing ophthalmological, audiological, orthodontic and sleep-medicine management aims to reduce functional impairment."
+        }
+      ],
+      "organ": "Eyes, ears, teeth, sleep",
+      "test": "Ophthalmological, audiological, orthodontic and sleep-medicine management",
+      "who": "People with Crouzon syndrome",
+      "start": "",
+      "repeat": "Ongoing"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors diagnose the condition by looking at symptoms and scans. They then confirm the result with a DNA test.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Diagnosis is based on clinical and radiological assessment, confirmed by molecular testing."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Crouzon syndrome is one of the most common craniosynostosis facial syndromes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Crouzon syndrome is one of the most common craniosynostosis facial syndromes"
+        }
+      ],
+      "name": "Other craniosynostosis syndromes"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Cranial vault expansion is performed to protect the brain and vision.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "cranial vault expansion - posterior and/or fronto-orbital - is usually performed in late infancy to protect the brain and vision"
+        }
+      ],
+      "name": "Cranial vault expansion",
+      "use": "To protect the brain and vision",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Midface advancement addresses ocular exposure, airway obstruction, and malocclusion.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "midface advancement during later childhood or adolescence addresses ocular exposure, airway obstruction and malocclusion"
+        }
+      ],
+      "name": "Midface advancement",
+      "use": "To address ocular exposure, airway obstruction, and malocclusion",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ventriculoperitoneal shunt insertion is used to manage raised intracranial pressure caused by hydrocephalus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "First episodes occurred at an average age of 1.42 years and were attributable to craniocerebral disproportion/venous hypertension (19 patients), hydrocephalus (8 patients), and airway obstruction (3 patients). They were managed, respectively, by vault expansion, ventriculoperitoneal shunt insertion, and airway improvement."
+        }
+      ],
+      "name": "Ventriculoperitoneal shunt insertion",
+      "use": "To manage raised intracranial pressure",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Airway improvement is used to manage raised intracranial pressure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "They were managed, respectively, by vault expansion, ventriculoperitoneal shunt insertion, and airway improvement."
+        }
+      ],
+      "name": "Airway improvement",
+      "use": "To manage raised intracranial pressure",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Adenoidectomy was used to treat obstructive sleep apnea in a child with Crouzon syndrome.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "This case was diagnosed with Crouzon syndrome complicated with severe obstructive sleep apnea and severe hypoxemia. Interventions After adenoidectomy, he was admitted to the pediatric intensive care unit with ventilator-assisted respiration."
+        }
+      ],
+      "name": "Adenoidectomy",
+      "use": "To treat obstructive sleep apnea",
+      "watch": "Postoperative complications can occur, requiring ventilator-assisted breathing.",
+      "standing": "In use"
+    },
+    {
+      "text": "Myringotomy can be used to treat secretory otitis media.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Myringotomy and adenoidectomy were done under general anesthesia."
+        }
+      ],
+      "name": "Myringotomy",
+      "use": "To treat secretory otitis media",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Decompression of the optic canals can improve visual functions.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The patient underwent decompression of both optic canals with subsequent improvement of visual functions."
+        }
+      ],
+      "name": "Decompression of the optic canals",
+      "use": "To improve visual functions",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Antisense oligonucleotide (ASO) treatment is being tested for syndromic craniosynostoses.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "ASO Treatment for Syndromic Craniosynostoses. Status: RECRUITING. Phase: not a drug trial. Tests: Design of patient specific ASO."
+        }
+      ],
+      "name": "Antisense oligonucleotide (ASO) treatment",
+      "use": "To treat syndromic craniosynostoses",
+      "watch": "Clinical translation remains in progress.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Crouzon syndrome is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "A specific point mutation in the FGFR3 gene can result in Crouzon syndrome associated with acanthosis nigricans.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "However, a specific point mutation in the FGFR3 gene has also been shown to result in Crouzon syndrome associated with acanthosis nigricans."
+        }
+      ],
+      "q": "What genes are involved?"
+    },
+    {
+      "text": "Preimplantation genetic diagnosis (PGD) can be used for Crouzon syndrome.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "We report here the first method for preimplantation genetic diagnosis (PGD) of Crouzon syndrome"
+        }
+      ],
+      "q": "Can it be detected before birth?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some people with a mild form of the disease are able to live a fully functional lifestyle.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Some patients are afflicted with a mild form of the disease and able to live a fully functional lifestyle"
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "Many people with a severe form of the disease experience a significant impact on their quality of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "whereas many patients suffer from a severe form of the disease causing a significant impact on their quality of life."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "In the United States, one in 60,000 adults has Crouzon syndrome and facial malformations.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "In the United States, one in 60,000 adults live with Crouzon Syndrome (CS) and facial malformations."
+        }
+      ],
+      "title": "Prevalence in adults"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should cranial vault expansion be done early to prevent raised intracranial pressure?",
+      "a": {
+        "text": "Some experts suggest doing early surgery to widen the skull. They think this is needed because pressure inside the skull may rise later, even if it is normal now.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "For this reason, some experts recommend early prophylactic cranial vault expansion on the basis that if ICP is not currently raised, it is likely to become so."
+          }
+        ]
+      },
+      "b": {
+        "text": "The authors of a study recommend an expectant policy with careful monitoring, reserving intervention for when raised intracranial pressure has been detected.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "The authors recommend an expectant policy toward these children with careful clinical, ophthalmological, respiratory, and radiological monitoring for raised ICP, reserving intervention for when it has been detected and the appropriate treatment can be initiated."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic mutation causing my child's Crouzon syndrome?",
+        "What are the expected symptoms and how will they change over time?",
+        "What is the plan for monitoring and managing raised intracranial pressure?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What are the risks and benefits of the proposed surgery?",
+        "How will the surgery affect my child's breathing and hearing?",
+        "What is the recovery process like, and what should we expect?"
+      ]
+    },
+    {
+      "when": "During follow-up",
+      "qs": [
+        "How often will my child need to see an eye specialist?",
+        "What are the signs of a breathing problem that we should watch for at home?",
+        "How can we support my child's emotional and social well-being?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We know very little about the cell and DNA factors that make this condition more severe.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "However, very little is known about the cellular and molecular factors leading to severity of this phenotype."
+        }
+      ]
+    },
+    {
+      "text": "The postnatal and epigenetic causes for variation in clinical presentation are not well understood.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The postnatal and epigenetic causes for this variation are not well understood."
+        }
+      ]
+    }
+  ]
+}

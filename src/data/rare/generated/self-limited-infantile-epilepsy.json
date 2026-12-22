@@ -1,0 +1,245 @@
+{
+  "orpha": "306",
+  "slug": "self-limited-infantile-epilepsy",
+  "name": "Self-limited infantile epilepsy",
+  "synonyms": [
+    "BFIE",
+    "BFIS",
+    "Benign familial infantile convulsions",
+    "Benign familial infantile epilepsy",
+    "Benign familial infantile seizures",
+    "SeLIE"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:306",
+      "url": "https://www.orpha.net/en/disease/detail/306",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bozaykut 2015: Evaluation of clinical course and neurocognition in children with self-limited infantile epilepsy in a Turkish cohort study",
+      "url": "https://doi.org/10.1177/0883073814538502",
+      "kind": "study"
+    },
+    "S3": {
+      "label": "Innes 2024: Neurodevelopmental outcomes in a cohort of Australian families with self-limited familial epilepsy of neonatal/infantile onset",
+      "url": "https://doi.org/10.1016/j.seizure.2023.12.013",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Sun 2025: Oxcarbazepine may be an effective option for Chinese pediatric patients with self-limited focal epilepsy of neonatal/infantile onset: a retrospective cohort study",
+      "url": "https://doi.org/10.3389/fped.2025.1509660",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Self-limited infantile epilepsy is a genetic condition causing seizures in babies and young children. Seizures usually stop on their own, and most children develop normally, though some may have speech or movement differences.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Self-limited infantile epilepsy. ORPHA:306. Also called: BFIE; BFIS; Benign familial infantile convulsions; Benign familial infantile epilepsy; Benign familial infantile seizures; SeLIE."
+      },
+      {
+        "src": "S1",
+        "quote": "Genes: SCN2A, KCNQ2, KCNQ3, PRRT2, SCN8A."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy."
+      },
+      {
+        "src": "S2",
+        "quote": "The outcome of children with self-limited infantile epilepsy was reported to be normal psychosocial and cognitive development as a characteristic criterion."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Self-limited infantile epilepsy is a group of genetic epilepsy syndromes that begin in infancy. It is often inherited in an autosomal dominant pattern, meaning one copy of a changed gene is enough to cause the condition. The genes most often involved include SCN2A, KCNQ2, KCNQ3, PRRT2, and SCN8A.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SCN2A, KCNQ2, KCNQ3, PRRT2, SCN8A."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "Most children with this condition develop normally. In a Turkish cohort, fine motor, gross motor, language, and social skills were near-normal in all those with the familial form. However, some children may have speech delays or global developmental delay, particularly if their seizures lasted longer or required more medication.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fine motor and gross motor skills, language, adaptive personal/social skills were near-normal in all patients with self-limited familial infantile epilepsy."
+        },
+        {
+          "src": "S3",
+          "quote": "Seven children had global developmental delay (GDD): mild (n=4), moderate (n=1) and severe (n=2)."
+        },
+        {
+          "src": "S3",
+          "quote": "GDD was associated with older age at last seizure (p=0.03), longer epilepsy duration (p=0.02), and higher number of anti-seizure medications (p=0.05)."
+        }
+      ]
+    },
+    {
+      "text": "Treatment usually involves anti-seizure medications. In a Chinese cohort, half achieved complete seizure control with their first medication. For those who did not, oxcarbazepine was effective as a second-line or add-on treatment. One child recovered without any treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Thirteen children (50.0%) achieved complete seizure control after first-line monotherapy."
+        },
+        {
+          "src": "S4",
+          "quote": "Among the 12 patients who failed to respond to the first monotherapy, 9 patients achieved a seizure free status with oxcarbazepine, which was used as the second-line monotherapy or as add-on therapy."
+        },
+        {
+          "src": "S4",
+          "quote": "One patient recovered spontaneously without treatment."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy."
+        }
+      ],
+      "value": "Infancy"
+    },
+    {
+      "text": "Chance of seizures returning",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ten of 50 individuals (20%) had seizure recurrence, aged 8-65 years."
+        }
+      ],
+      "value": "20%"
+    },
+    {
+      "text": "Normal development",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The outcome of children with self-limited infantile epilepsy was reported to be normal psychosocial and cognitive development as a characteristic criterion."
+        }
+      ],
+      "value": "Typical"
+    }
+  ],
+  "urgent": [],
+  "how": [],
+  "ages": [
+    {
+      "text": "Newborns and infants may have their first seizures, sometimes within the first few days of life.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Neonatal seizure: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Newborn/Infancy",
+      "title": "Seizures begin"
+    },
+    {
+      "text": "A small number of people may have seizures return later in childhood or adulthood, often many years after the last infantile seizure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ten of 50 individuals (20%) had seizure recurrence, aged 8-65 years. Median time from last neonatal/infantile seizure was 11.8/12.8 years."
+        }
+      ],
+      "age": "Later childhood/Adulthood",
+      "title": "Possible seizure return"
+    }
+  ],
+  "body": [
+    {
+      "text": "Some children may have movement differences, such as involuntary movements or dyskinesia, which can affect the limbs or trunk.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Choreoathetosis: Frequent (79-30%). Dystonia: Frequent (79-30%). Chorea: Frequent (79-30%)."
+        }
+      ],
+      "part": "Movement",
+      "name": "Movement differences"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Levetiracetam and phenobarbital are anti-seizure medications that may be used as first-line treatment. In a study, half achieved complete seizure control with their first medication.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "initial medications including levetiracetam, phenobarbital and oxcarbazepine."
+        },
+        {
+          "src": "S4",
+          "quote": "Thirteen children (50.0%) achieved complete seizure control after first-line monotherapy."
+        }
+      ],
+      "name": "Levetiracetam / Phenobarbital",
+      "use": "First-line treatment to control seizures",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Some families have more than one person with seizures. In one study, 15 families were included, and seizures affected 73 individuals across multiple generations.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fifteen families participated. Fourteen had a genetic diagnosis (93%): 11 pathogenic; PRRT2 (n=4), KCNQ2 (n=3), SCN2A (n=4), 3 likely pathogenic; KCNQ2 (n=1), SCN8A (n=2)."
+        },
+        {
+          "src": "S3",
+          "quote": "Seizures affected 73 individuals (ages 1-76 years); 30 children and 20 adults had in-depth phenotyping."
+        }
+      ],
+      "q": "Can other family members be affected?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What gene change caused this, and what does that mean for my child's future?",
+        "How likely is it that my child's seizures will stop on their own?",
+        "What kind of developmental check-ups should we expect?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "Which medication is best for my child, and what side effects should we watch for?",
+        "How will we know if the medication is working?",
+        "When can we think about reducing or stopping the medication?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What are the chances of seizures coming back later in life?",
+        "Should other family members have genetic testing?",
+        "What signs should make us contact the team urgently?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

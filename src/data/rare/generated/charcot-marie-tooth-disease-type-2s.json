@@ -1,0 +1,382 @@
+{
+  "orpha": "443073",
+  "slug": "charcot-marie-tooth-disease-type-2s",
+  "name": "Charcot-Marie-Tooth disease type 2S",
+  "synonyms": [
+    "CMT2S"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:443073",
+      "url": "https://www.orpha.net/en/disease/detail/443073",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Pareyson 2009: Diagnosis, natural history, and management of Charcot-Marie-Tooth disease",
+      "url": "https://doi.org/10.1016/s1474-4422(09)70110-3",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Laurá 2018: Prevalence and orthopedic management of foot and ankle deformities in Charcot-Marie-Tooth disease",
+      "url": "https://doi.org/10.1002/mus.25724",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Hoyle 2015: The genetics of Charcot-Marie-Tooth disease: current trends and future implications for diagnosis and management",
+      "url": "https://doi.org/10.2147/tacg.s69969",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Jani-Acsadi 2008: Charcot-Marie-Tooth neuropathies: diagnosis and management",
+      "url": "https://doi.org/10.1055/s-2008-1062264",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Corrado 2016: Rehabilitation Management of the Charcot-Marie-Tooth Syndrome: A Systematic Review of the Literature",
+      "url": "https://doi.org/10.1097/md.0000000000003278",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Tian 2023: Exploring the relationship between IGHMBP2 gene mutations and spinal muscular atrophy with respiratory distress type 1 and Charcot-Marie-Tooth disease type 2S: a systematic review",
+      "url": "https://doi.org/10.3389/fnins.2023.1252075",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Charcot-Marie-Tooth disease type 2S is a hereditary nerve condition. It is linked to changes in the IGHMBP2 gene. It affects the peripheral nervous system. People with it may have muscle weakness and wasting in the hands and feet. They may also have reduced feeling and reduced or absent tendon reflexes.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "CMT2S is a subtype of Charcot-Marie-Tooth disease (CMT) which is a hereditary neuropathy that affects the peripheral nervous system. It is characterized by muscle weakness and wasting in the distal limbs, sensory loss, and reduced or absent tendon reflexes."
+      },
+      {
+        "src": "S1",
+        "quote": "Genes: IGHMBP2."
+      },
+      {
+        "src": "S10",
+        "quote": "Mutations in this gene have been associated with spinal muscular atrophy with respiratory distress type 1 (SMARD1) and Charcot-Marie-Tooth disease type 2S (CMT2S)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "CMT2S is an autosomal recessive hereditary neuropathy associated with mutations in IGHMBP2. It is distinguished from the more severe SMARD1, which is also associated with IGHMBP2 mutations, by a milder phenotype without respiratory distress or spinal motor neuron loss.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S10",
+          "quote": "Compared to SMARD1, CMT2S has a milder phenotype and does not typically present with respiratory distress or spinal motor neuron loss."
+        },
+        {
+          "src": "S10",
+          "quote": "Mutations in this gene have been associated with spinal muscular atrophy with respiratory distress type 1 (SMARD1) and Charcot-Marie-Tooth disease type 2S (CMT2S)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is extremely rare, with fewer than one case per million people worldwide. Age of onset is variable, ranging from infancy to adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no specific disease-modifying treatment for Charcot-Marie-Tooth disease. Management focuses on rehabilitation therapy and surgical procedures for skeletal deformities.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there is no drug therapy for Charcot-Marie-Tooth disease, and rehabilitation therapy and surgical procedures for skeletal deformities are the only available treatments, although best practice has not been defined."
+        },
+        {
+          "src": "S7",
+          "quote": "These advances at the same time also represent a challenge for the diagnosis and management of these patients, with no presently available specific curative or disease modifying treatments."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Global prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 / 1,000,000"
+    },
+    {
+      "text": "Causative gene",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: IGHMBP2."
+        }
+      ],
+      "value": "IGHMBP2"
+    },
+    {
+      "text": "Typical clinical features",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "It is characterized by muscle weakness and wasting in the distal limbs, sensory loss, and reduced or absent tendon reflexes."
+        }
+      ],
+      "value": "Distal weakness and sensory loss"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two copies of a change in the IGHMBP2 gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "These changes affect the IGHMBP2 gene, which is important for the survival of motor neurons and the maintenance of the nervous system.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "IGHMBP2 is a crucial gene for the development and maintenance of the nervous system, especially in the survival of motor neurons."
+        }
+      ]
+    },
+    {
+      "text": "This condition causes weak and thinning muscles in the hands and feet. It also leads to a loss of feeling and weak or missing reflexes when a doctor taps your tendons.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "It is characterized by muscle weakness and wasting in the distal limbs, sensory loss, and reduced or absent tendon reflexes."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset can occur in infancy, childhood, adolescence, or adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        }
+      ],
+      "age": "Infancy to adulthood",
+      "title": "Variable onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition primarily affects the peripheral nervous system, leading to weakness and wasting in the distal limbs (hands and feet).",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "CMT2S is a subtype of Charcot-Marie-Tooth disease (CMT) which is a hereditary neuropathy that affects the peripheral nervous system. It is characterized by muscle weakness and wasting in the distal limbs, sensory loss, and reduced or absent tendon reflexes."
+        }
+      ],
+      "part": "Peripheral nerves and limbs",
+      "name": "Nerves and limbs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors look at the signs and symptoms, how the condition runs in the family, nerve tests, and DNA tests. For CMT2S, identifying the specific mutations in the IGHMBP2 gene is important for clinical diagnosis, treatment, and genetic counseling. Research is now looking at how the condition develops and searching for treatments that work.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnostic approach requires careful assessment of clinical presentation and mode of inheritance, nerve-conduction studies, and DNA testing, and current research is focused on assessing natural history and finding effective treatments."
+        },
+        {
+          "src": "S10",
+          "quote": "Due to that different mutations in the IGHMBP2 gene can lead to either SMARD1 or CMT2S, the identification of the specific mutations in IGHMBP2 that lead to SMARD1 or CMT2S is important for clinical diagnosis, treatment, and genetic counseling."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "CMT2S is related to SMARD1, as both are caused by IGHMBP2 mutations. However, CMT2S is milder and does not typically present with the respiratory distress or spinal motor neuron loss seen in SMARD1.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Compared to SMARD1, CMT2S has a milder phenotype and does not typically present with respiratory distress or spinal motor neuron loss."
+        },
+        {
+          "src": "S10",
+          "quote": "Mutations in this gene have been associated with spinal muscular atrophy with respiratory distress type 1 (SMARD1) and Charcot-Marie-Tooth disease type 2S (CMT2S)."
+        }
+      ],
+      "name": "SMARD1"
+    },
+    {
+      "text": "CMT2S can also be mistaken for other forms of Charcot-Marie-Tooth disease, as the clinical presentations are remarkably similar. Genetic testing is needed to identify the specific subtype.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Generally speaking, however, CMT clinical presentations are remarkably similar, and there is not enough phenotypic discriminatory value to rely on clinical clues alone for diagnosis of genetic type."
+        }
+      ],
+      "name": "Other CMT subtypes"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Rehabilitation therapy is used as a treatment for CMT. Studies show that strength and endurance training can improve functionality and activities of daily living.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there is no drug therapy for Charcot-Marie-Tooth disease, and rehabilitation therapy and surgical procedures for skeletal deformities are the only available treatments, although best practice has not been defined."
+        },
+        {
+          "src": "S8",
+          "quote": "strength or endurance trainings improve functionality and ADLs of affected patients, while orthotic role is, at the moment, not completely clear."
+        }
+      ],
+      "name": "Rehabilitation therapy",
+      "use": "To improve functionality and activities of daily living",
+      "watch": "Best practice has not been defined.",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery may be needed to fix foot problems, such as high-arched feet and claw toes, which are common in CMT. Doctors usually consider surgery only after first-line treatments, like physical therapy and foot supports, have not worked.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The indication for surgery is usually determined by failure of conservative measures, such as physical therapy and use of orthoses, which are first‐line treatments for foot deformities in CMT."
+        },
+        {
+          "src": "S4",
+          "quote": "Foot deformities, namely forefoot cavus, clawtoes, hindfoot varus, and ankle instability, are frequently observed and are a major source of the disability associated with CMT and commonly result in patients being referred for orthopedic surgery."
+        },
+        {
+          "src": "S4",
+          "quote": "Our findings confirm that the approaches to orthopedic management of CMT are varied."
+        },
+        {
+          "src": "S4",
+          "quote": "evidence regarding optimal surgical management for these patients is lacking"
+        }
+      ],
+      "name": "Orthopedic surgery",
+      "use": "To correct foot deformities",
+      "watch": "There is variation in surgical approaches and a lack of evidence for optimal management.",
+      "standing": "In use"
+    },
+    {
+      "text": "Orthoses are used as first-line treatments for foot deformities. Ankle-foot orthoses (AFOs) are used to improve walking balance and performance.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The indication for surgery is usually determined by failure of conservative measures, such as physical therapy and use of orthoses, which are first‐line treatments for foot deformities in CMT."
+        },
+        {
+          "src": "S8",
+          "quote": "The results showed that AFO prescription is relevant for improving walking balance and performance."
+        },
+        {
+          "src": "S8",
+          "quote": "Orthosis role in CMT management has to be further studied"
+        }
+      ],
+      "name": "Orthoses",
+      "use": "To support the foot and improve walking",
+      "watch": "The role of orthoses is not completely clear and requires further study.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "CMT2S is inherited in an autosomal recessive pattern. This means a person must inherit two copies of the changed gene, one from each parent, to have the condition. Parents are typically carriers and do not have the condition themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S5",
+          "quote": "Autosomal recessive inheritance is less common, but should be considered in consanguineous families or those with multiple affected siblings and asymptomatic parents, or in simplex cases."
+        }
+      ],
+      "q": "How is this condition passed down in the family?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis and genetics",
+      "qs": [
+        "What specific changes in the IGHMBP2 gene were found, and what do they mean for the condition's progression?",
+        "How does the genetic result help distinguish this from SMARD1 or other forms of CMT?",
+        "What are the chances of my other children or siblings being affected or being carriers?"
+      ]
+    },
+    {
+      "when": "Management and support",
+      "qs": [
+        "What type of physiotherapy or exercise program is best for maintaining strength and preventing falls?",
+        "When should we consider an ankle-foot orthosis or other support for the feet?",
+        "What signs should we look for that suggest a foot deformity is becoming rigid and might need surgery?"
+      ]
+    },
+    {
+      "when": "Long-term outlook",
+      "qs": [
+        "How can we monitor the condition over time to see if it is progressing?",
+        "Are there any clinical trials for CMT2S that my family member might be eligible for?",
+        "What kind of support is available for the emotional and social impact of living with a rare condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The specific pathogenic mechanisms underlying the findings of this study need to be investigated further in future studies.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "However, the specific pathogenic mechanisms underlying these findings need to be investigated further in future studies."
+        }
+      ]
+    },
+    {
+      "text": "So far, there is no scientific evidence about the best rehabilitation treatment for CMT. Because of limited data and few comparisons between studies, an evidence-based protocol cannot be set up yet.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Although the conservative intervention is the only treatment for the disease, there is no scientific evidence so far on rehabilitation treatment."
+        },
+        {
+          "src": "S8",
+          "quote": "due to the lack of data and to the limited comparison between trials, an evidence-based protocol cannot be, to date, established."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "orpha": "178464",
+  "slug": "hereditary-myopathy-with-early-respiratory-failure",
+  "name": "Hereditary myopathy with early respiratory failure",
+  "synonyms": [
+    "Edström Myopathy",
+    "HIBM-ERF",
+    "HMERF",
+    "Hereditary inclusion body myopathy with early respiratory failure",
+    "MFM-titinopathy",
+    "Myofibrillar myopathy with early respiratory failure",
+    "Myofibrillar myopathy-titinopathy"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:178464",
+      "url": "https://www.orpha.net/en/disease/detail/178464",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Tasca 2018: Hereditary myopathy with early respiratory failure (HMERF): Still rare, but common enough",
+      "url": "https://doi.org/10.1016/j.nmd.2017.12.002",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Acurio 2026: Hereditary Myopathy With Early Respiratory Failure: A Case Report and Review of the Literature",
+      "url": "https://doi.org/10.1097/cnd.0000000000000549",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Steele 2016: Cardiac involvement in hereditary myopathy with early respiratory failure: A cohort study",
+      "url": "https://doi.org/10.1212/wnl.0000000000003064",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Hereditary myopathy with early respiratory failure is a rare, inherited muscle disease. It is caused by changes in the TTN gene. It causes weakness in the limbs and neck, and breathing problems.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Hereditary myopathy with early respiratory failure. ORPHA:178464. Also called: Edström Myopathy; HIBM-ERF; HMERF; Hereditary inclusion body myopathy with early respiratory failure; MFM-titinopathy; Myofibrillar myopathy with early respiratory failure; Myofibrillar myopathy-titinopathy."
+      },
+      {
+        "src": "S1",
+        "quote": "Genes: TTN."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      },
+      {
+        "src": "S1",
+        "quote": "Signs and how often they occur: Reduced vital capacity: Frequent (79-30%). Skeletal muscle atrophy: Frequent (79-30%). Elevated circulating creatine kinase concentration: Frequent (79-30%). EMG: myopathic abnormalities: Frequent (79-30%). Muscle fiber splitting: Frequent (79-30%). Increased variability in muscle fiber diameter: Frequent (79-30%). Neck flexor weakness: Frequent (79-30%). Type 1 muscle fiber predominance: Frequent (79-30%). Rimmed vacuoles: Frequent (79-30%). Limited hip movement: Frequent (79-30%). Necrotizing myopathy: Frequent (79-30%). Foot dorsiflexor weakness: Frequent (79-30%). Orthopnea: Frequent (79-30%). Internally nucleated skeletal muscle fibers: Frequent (79-30%). Distal muscle weakness: Occasional (29-5%). Proximal muscle weakness: Occasional (29-5%). Tibialis muscle weakness: Occasional (29-5%). Calf muscle hypertrophy: Occasional (29-5%). Muscle fiber hypertrophy: Occasional (29-5%). Falls: Very rare (<4-1%). Gait disturbance: Frequent (79-30%). Restrictive ventilatory defect: Frequent (79-30%). Dyspnea: Frequent (79-30%). Respiratory insufficiency due to muscle weakness: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hereditary myopathy with early respiratory failure (HMERF) is a rare, inherited muscle disease caused by changes in the TTN gene. It is inherited in an autosomal dominant pattern. It was once thought to be extremely rare, but new testing has shown it is more common and found in many places.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: TTN."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S2",
+          "quote": "HMERF is more common and geographically widespread than previously expected, and the knowledge of the whole phenotypic and molecular spectrum of HMERF can increase the number of diagnosed patients considerably."
+        }
+      ]
+    },
+    {
+      "text": "The main signs are weakness in the limbs and neck, and breathing problems. Many people have reduced lung capacity, muscle wasting, and a breathing pattern where the lungs cannot expand fully. Some people also have trouble lifting their feet. Breathing problems often need support, such as non-invasive ventilation, a few years after symptoms start.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Reduced vital capacity: Frequent (79-30%). Skeletal muscle atrophy: Frequent (79-30%). Elevated circulating creatine kinase concentration: Frequent (79-30%). EMG: myopathic abnormalities: Frequent (79-30%). Muscle fiber splitting: Frequent (79-30%). Increased variability in muscle fiber diameter: Frequent (79-30%). Neck flexor weakness: Frequent (79-30%). Type 1 muscle fiber predominance: Frequent (79-30%). Rimmed vacuoles: Frequent (79-30%). Limited hip movement: Frequent (79-30%). Necrotizing myopathy: Frequent (79-30%). Foot dorsiflexor weakness: Frequent (79-30%). Orthopnea: Frequent (79-30%). Internally nucleated skeletal muscle fibers: Frequent (79-30%). Distal muscle weakness: Occasional (29-5%). Proximal muscle weakness: Occasional (29-5%). Tibialis muscle weakness: Occasional (29-5%). Calf muscle hypertrophy: Occasional (29-5%). Muscle fiber hypertrophy: Occasional (29-5%). Falls: Very rare (<4-1%). Gait disturbance: Frequent (79-30%). Restrictive ventilatory defect: Frequent (79-30%). Dyspnea: Frequent (79-30%). Respiratory insufficiency due to muscle weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "On average, patients required noninvasive ventilation 5.5 years postsymptom onset."
+        }
+      ]
+    },
+    {
+      "text": "The heart can also be affected. In a study of 22 people with one specific TTN change, about a third had heart rhythm problems and about one in five had signs of heart muscle disease. Because of this, regular heart checks are recommended for people with TTN changes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We studied 22 participants with the c.951434T>C; (p.Cys31712Arg) TTN missense mutation. Three were deceased. Cardiac conduction abnormalities were identified in 7/22 (32%): sustained atrioventricular tachycardia (n = 2), atrial fibrillation (n = 2), nonsustained atrial tachycardia (n = 1), premature supraventricular complexes (n = 1), and unexplained sinus bradycardia (n = 1). In addition, 4/22 (18%) had imaging evidence of otherwise unexplained cardiomyopathy. These findings are supported by histopathologic correlation suggestive of myocardial cytoskeletal remodeling. Conclusions Coexisting cardiac and skeletal muscle involvement is not uncommon in patients with HMERF arising due to the c.951434T>C; (p.Cys31712Arg) TTN mutation. All patients with pathogenic or putative pathogenic TTN mutations should be offered periodic cardiac surveillance."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is made by looking at the signs, doing tests like an EMG (a test of muscle nerve signals) and a muscle MRI (a scan that shows muscle health), and then confirming with a genetic test.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Electromyography showed myopathic findings in iliopsoas and gastrocnemius muscles. A lumbar magnetic resonance imaging demonstrated patchy fatty atrophy of iliopsoas and lumbar paraspinals muscles. Next-generation sequencing revealed a heterozygous titin gene (TTN) mutation c.95187 G > C (p.Trp31729Cys) consistent with the diagnosis of HMERF."
+        },
+        {
+          "src": "S2",
+          "quote": "We reviewed the clinical, pathological and muscle imaging findings that are still cornerstones for the diagnosis of this disease, as well as the most recent molecular genetic findings."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        },
+        {
+          "src": "S3",
+          "quote": "Fifty-eight patients of HMERF (14-78 years old) were identified. The earlier age of onset was 14 years."
+        }
+      ],
+      "value": "Usually in adults, but can start as early as 14"
+    },
+    {
+      "text": "How it is passed on",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Breathing support",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "On average, patients required noninvasive ventilation 5.5 years postsymptom onset."
+        }
+      ],
+      "value": "Often needed about 5.5 years after symptoms start"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the TTN gene affects the titin protein in muscles.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: TTN."
+        },
+        {
+          "src": "S3",
+          "quote": "Hereditary myopathy with early respiratory failure (HMERF) is a rare myopathy resulting from a mutation on the TTN region of the titin gene."
+        }
+      ]
+    },
+    {
+      "text": "This causes muscles to waste away and become weak, especially in the limbs and neck.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Skeletal muscle atrophy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Neck flexor weakness: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "The breathing muscles also weaken, which makes it hard to take a full breath.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Reduced vital capacity: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory insufficiency due to muscle weakness: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the breathing problems often get serious enough to need support, like a breathing machine.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "On average, patients required noninvasive ventilation 5.5 years postsymptom onset."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "People start to notice symptoms in adulthood, but it can begin as early as 14 years old.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        },
+        {
+          "src": "S3",
+          "quote": "Fifty-eight patients of HMERF (14-78 years old) were identified. The earlier age of onset was 14 years."
+        }
+      ],
+      "age": "14 to 78 years",
+      "title": "Onset"
+    },
+    {
+      "text": "About 5.5 years after symptoms start, many people need breathing support.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "On average, patients required noninvasive ventilation 5.5 years postsymptom onset."
+        }
+      ],
+      "age": "About 5.5 years after symptoms start",
+      "title": "Breathing support"
+    }
+  ],
+  "body": [
+    {
+      "text": "Weakness and wasting in the limbs and neck. Some people have trouble lifting their feet.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Skeletal muscle atrophy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Neck flexor weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Foot dorsiflexor weakness: Frequent (79-30%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "The breathing muscles weaken, which can make it hard to take a full breath and can lead to breathing problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Reduced vital capacity: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory insufficiency due to muscle weakness: Frequent (79-30%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Some people have heart rhythm problems or signs of heart muscle disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cardiac conduction abnormalities were identified in 7/22 (32%): sustained atrioventricular tachycardia (n = 2), atrial fibrillation (n = 2), nonsustained atrial tachycardia (n = 1), premature supraventricular complexes (n = 1), and unexplained sinus bradycardia (n = 1). In addition, 4/22 (18%) had imaging evidence of otherwise unexplained cardiomyopathy."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular heart checks are recommended for people with TTN changes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "All patients with pathogenic or putative pathogenic TTN mutations should be offered periodic cardiac surveillance."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Cardiac surveillance",
+      "who": "People with TTN changes",
+      "start": "Not specified",
+      "repeat": "Periodic"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made by looking at the signs, doing tests like an EMG and a muscle MRI, and then confirming with a genetic test.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Electromyography showed myopathic findings in iliopsoas and gastrocnemius muscles. A lumbar magnetic resonance imaging demonstrated patchy fatty atrophy of iliopsoas and lumbar paraspinals muscles. Next-generation sequencing revealed a heterozygous titin gene (TTN) mutation c.95187 G > C (p.Trp31729Cys) consistent with the diagnosis of HMERF."
+        },
+        {
+          "src": "S2",
+          "quote": "We reviewed the clinical, pathological and muscle imaging findings that are still cornerstones for the diagnosis of this disease, as well as the most recent molecular genetic findings."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for other muscle diseases, so a full check is important.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HMERF should be considered in the differential diagnosis of an adult with concomitant respiratory and limb muscle weakness."
+        }
+      ],
+      "name": "Other muscle diseases"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Breathing support, such as non-invasive ventilation, is needed on average 5.5 years after symptoms start.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "On average, patients required noninvasive ventilation 5.5 years postsymptom onset."
+        }
+      ],
+      "name": "Non-invasive ventilation",
+      "use": "Breathing support",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "It is passed on in an autosomal dominant pattern, meaning one copy of the changed gene is enough to cause the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is it passed on?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with this condition may need breathing support.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "On average, patients required noninvasive ventilation 5.5 years postsymptom onset."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests do I need to confirm the diagnosis?",
+        "Could this be mistaken for another condition?",
+        "What does the genetic test show?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "When will I need breathing support?",
+        "What are the signs that my breathing is getting worse?",
+        "How often should I have heart checks?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "Can my children inherit this?",
+        "What tests can they have?",
+        "What should I watch for in them?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

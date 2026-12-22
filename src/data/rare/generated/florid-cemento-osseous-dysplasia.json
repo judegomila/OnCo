@@ -1,0 +1,462 @@
+{
+  "orpha": "83451",
+  "slug": "florid-cemento-osseous-dysplasia",
+  "name": "Florid cemento-osseous dysplasia",
+  "synonyms": [
+    "Florid osseous dysplasia",
+    "Focal cemento-osseous dysplasia"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S2": {
+      "label": "Aiuto 2018: Management of symptomatic florid cemento-osseous dysplasia: Literature review and a case report",
+      "url": "https://doi.org/10.4317/jced.54577",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Maccotta 2016: [Florid osseous dysplasia: Management of a symptomatic case]",
+      "url": "https://doi.org/10.1016/j.revsto.2016.10.004",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Martini 2006: Surgical management of an infected aggressive florid cemento-osseous dysplasia. Report of a case",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17146430/",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Li 2024: Dental implants versus removable prostheses for the management of edentulous sites in patients with florid cemento-osseous dysplasia: A systematic review of literature with a follow-up period of at least 3 years",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39559937/",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Fenerty 2017: Florid cemento-osseous dysplasia: review of an uncommon fibro-osseous lesion of the jaw with important clinical implications",
+      "url": "https://doi.org/10.1007/s00256-017-2590-0",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Nel 2021: Familial florid cemento-osseous dysplasia: a report of three cases and review of the literature",
+      "url": "https://doi.org/10.1259/dmfr.20190486",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Hosseinpour 2024: Are implant-based treatments considered viable for patients with focal or florid cemento-osseous dysplasia? A systematic review",
+      "url": "https://doi.org/10.1186/s40902-024-00432-x",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Jagtap 2024: Dilemma with implant placement in patients with florid cemento-osseous dysplasia: A literature review",
+      "url": "https://doi.org/10.1177/00368504241244657",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Florid cemento-osseous dysplasia is a rare, benign jaw condition where normal bone is replaced by osseous tissue and dense cementum in a fibrous stroma. It usually causes no symptoms and is found on routine dental X-rays, but can become symptomatic if it gets infected.",
+    "evidence": [
+      {
+        "src": "S7",
+        "quote": "Florid cemento-osseous dysplasia (FCOD) is a rare, benign, multifocal fibro-osseous dysplastic process affecting tooth-bearing areas of the jaw, characterized by replacement of normal trabecular bone with osseous tissue and dense acellular cementum in a fibrous stroma."
+      },
+      {
+        "src": "S7",
+        "quote": "Lesions are usually asymptomatic in the absence of infection, typically discovered on routine dental radiographs or imaging performed for unrelated indications."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Florid cemento-osseous dysplasia is a rare, harmless condition. It causes multiple spots in the jaw bones. These spots are fibro-osseous lesions. Normal bone is replaced by osseous tissue. Dense, acellular cementum is also present. This sits in a fibrous stroma. The condition likely starts from parts of the periodontal ligament. It is one of several related, non-cancerous fibro-osseous lesions. These are called cemento-osseous dysplasias.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Florid cemento-osseous dysplasia (FCOD) is a rare, benign, multifocal fibro-osseous dysplastic process affecting tooth-bearing areas of the jaw, characterized by replacement of normal trabecular bone with osseous tissue and dense acellular cementum in a fibrous stroma. It is one clinicopathologic variant in a spectrum of related non-neoplastic fibro-osseous lesions known as cemento-osseous dysplasias (CODs), thought to arise from elements of the periodontal ligament."
+        }
+      ]
+    },
+    {
+      "text": "The condition is most commonly seen in middle-aged Black women, typically from the fourth decade of life onwards. It is usually asymptomatic and is often discovered incidentally on routine dental radiographs. When symptoms do occur, they are generally related to secondary infection, which can cause pain, drainage, and focal expansion.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Florid cemento-osseous dysplasia (FCOD) is a quite rare condition presenting in the jaws and is most seen in middle-aged black women, from the 4th decade of life on."
+        },
+        {
+          "src": "S2",
+          "quote": "FCOD is usually asymptomatic and diagnosed accidentally at routine dental radiographic examination. Dull pain, drainage, exposure of the lesion in the oral cavity, focal expansion and facial deformities are present when infection occurs."
+        }
+      ]
+    },
+    {
+      "text": "On X-rays, this condition usually shows up as large areas of bone that do not expand outward. These areas have a mix of lighter and darker spots. They are found around the roots of healthy teeth or in empty spaces in the back of the jaw. The changes often appear on both sides of the jaw in a matching way. This affects two or more sections of the upper and lower jaws. The X-rays may show a pattern that looks like cotton wool.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Radiographically, the condition typically manifests as widespread non-expansile intraosseous masses of varying internal lucency and sclerosis that surround the root apices of vital teeth or edentulous areas in the posterior jaw. While all CODs share similar microscopic features, FCOD is distinguished by its multifocal distribution, involving two or more quadrants of the maxilla and mandible, often in a bilateral symmetric fashion."
+        },
+        {
+          "src": "S2",
+          "quote": "Radiographic image of FCOD shows lobular radiopacities that grow with the maturation of the lesion surrounded with radiolucent area and located mostly in mandibular premolar-molar region. This image is named “cotton wool” appearance and it is also seen in Paget’s disease."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is primarily based on clinical and radiographic findings. Unnecessary biopsy should be avoided, as it can introduce oral pathogens and precipitate chronic infection in these hypovascular lesions. In asymptomatic cases, no treatment is required, and regular follow-up with radiographs is recommended. Surgical intervention is reserved for symptomatic cases with complications that do not respond to medical treatment.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Diagnosis primarily relies upon radiographic and clinical findings; unnecessary biopsy should be avoided, as inoculation with oral pathogens may precipitate chronic infection in these hypovascular lesions. Appropriate management of uncomplicated FCOD consists of periodic radiographic follow-up."
+        },
+        {
+          "src": "S4",
+          "quote": "Surgical management of osseous bone dysplasia is legitimate only in the presence of complications not responding to medical treatment. In all other cases, therapeutic abstention and long term supervision are essential."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be mistaken for other jaw lesions, including odontoma, cementoblastoma, osteoblastoma, and ameloblastoma. Misdiagnosis can lead to unnecessary endodontic treatment, incisional biopsy, or surgical removal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The differential diagnosis is important because misdiagnosis may lead to unnecessary endodontic treatment, incisional biopsy or surgical removal."
+        },
+        {
+          "src": "S2",
+          "quote": "In the radiolucent-radiopaque mixed stage and the radiopaque stage, the differential diagnosis might include odontoma, cementoblastoma, osteoblastoma and ameloblastoma."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Who is most affected",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Florid cemento-osseous dysplasia (FCOD) is a quite rare condition presenting in the jaws and is most seen in middle-aged black women, from the 4th decade of life on."
+        }
+      ],
+      "value": "Middle-aged Black women"
+    },
+    {
+      "text": "How it is usually found",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Lesions are usually asymptomatic in the absence of infection, typically discovered on routine dental radiographs or imaging performed for unrelated indications."
+        }
+      ],
+      "value": "Incidental finding on X-ray"
+    },
+    {
+      "text": "What it looks like on X-ray",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Radiographic image of FCOD shows lobular radiopacities that grow with the maturation of the lesion surrounded with radiolucent area and located mostly in mandibular premolar-molar region. This image is named “cotton wool” appearance and it is also seen in Paget’s disease."
+        }
+      ],
+      "value": "Cotton wool appearance"
+    },
+    {
+      "text": "What it is made of",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Florid cemento-osseous dysplasia (FCOD) is a rare, benign, multifocal fibro-osseous dysplastic process affecting tooth-bearing areas of the jaw, characterized by replacement of normal trabecular bone with osseous tissue and dense acellular cementum in a fibrous stroma."
+        }
+      ],
+      "value": "Fibrous tissue and cementum"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is thought to start in the periodontal ligament, the tissue that holds the tooth in the bone.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It is one clinicopathologic variant in a spectrum of related non-neoplastic fibro-osseous lesions known as cemento-osseous dysplasias (CODs), thought to arise from elements of the periodontal ligament."
+        }
+      ]
+    },
+    {
+      "text": "Normal bone in the jaw is gradually replaced by fibrous tissue and dense, cementum-like material.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Florid cemento-osseous dysplasia (FCOD) is a rare, benign, multifocal fibro-osseous dysplastic process affecting tooth-bearing areas of the jaw, characterized by replacement of normal trabecular bone with osseous tissue and dense acellular cementum in a fibrous stroma."
+        }
+      ]
+    },
+    {
+      "text": "The new tissue is poorly supplied with blood, which makes it vulnerable to infection.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In COD lesions, the normal bone structure is replaced by fibroblasts and collagen fibers that include varying amounts of mineralized substances, resulting in a weakened bone matrix with underdeveloped stromal vasculature, which places the afflicted bone at risk for subsequent infections."
+        }
+      ]
+    },
+    {
+      "text": "Most people have no symptoms, but if the area becomes infected, it can cause pain, drainage, and focal expansion.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "FCOD is usually asymptomatic and diagnosed accidentally at routine dental radiographic examination. Dull pain, drainage, exposure of the lesion in the oral cavity, focal expansion and facial deformities are present when infection occurs."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition usually appears in middle age, from the fourth decade of life onwards.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Florid cemento-osseous dysplasia (FCOD) is a quite rare condition presenting in the jaws and is most seen in middle-aged black women, from the 4th decade of life on."
+        }
+      ],
+      "age": "Middle age (from the 4th decade of life)",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition affects the tooth-bearing areas of the jaw, most commonly the posterior jaw.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Radiographically, the condition typically manifests as widespread non-expansile intraosseous masses of varying internal lucency and sclerosis that surround the root apices of vital teeth or edentulous areas in the posterior jaw."
+        }
+      ],
+      "part": "Jaw",
+      "name": "Jaw"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular follow-up with panoramic radiographs is recommended for asymptomatic cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the absence of clinical signs, it would be recommended a revaluation with panoramic radiograph every 2 or 3 years."
+        }
+      ],
+      "organ": "Jaw",
+      "test": "Panoramic radiograph",
+      "who": "Asymptomatic patients",
+      "start": "After diagnosis",
+      "repeat": "Every 2 or 3 years"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is primarily based on clinical and radiographic findings.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Diagnosis primarily relies upon radiographic and clinical findings; unnecessary biopsy should be avoided, as inoculation with oral pathogens may precipitate chronic infection in these hypovascular lesions."
+        }
+      ]
+    },
+    {
+      "text": "Unnecessary biopsy should be avoided, as it can introduce oral pathogens and precipitate chronic infection in these hypovascular lesions.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Diagnosis primarily relies upon radiographic and clinical findings; unnecessary biopsy should be avoided, as inoculation with oral pathogens may precipitate chronic infection in these hypovascular lesions."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be mistaken for other jaw lesions, including odontoma, cementoblastoma, osteoblastoma, and ameloblastoma. Misdiagnosis can lead to unnecessary endodontic treatment, incisional biopsy, or surgical removal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The differential diagnosis is important because misdiagnosis may lead to unnecessary endodontic treatment, incisional biopsy or surgical removal."
+        },
+        {
+          "src": "S2",
+          "quote": "In the radiolucent-radiopaque mixed stage and the radiopaque stage, the differential diagnosis might include odontoma, cementoblastoma, osteoblastoma and ameloblastoma."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Paget's disease can look similar on X-rays, but it usually affects the entire mandible and causes a loss of the lamina dura, whereas FCOD lesions are well localized apically to teeth and the lamina dura is not involved. Paget's disease often involves other bones and causes biochemical serum changes, which are not seen in FCOD.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the presented case radiological lesions show a “cotton wool” aspect which is also typical of Paget’s disease, but the latter usually affects the entire mandible in addition with a loss of the lamina dura (whereas here lesions are well localized apically to teeth and lamina dura is not involved). Paget’s disease often involves other bones such as the spine or femur and causes biochemical serum changes as elevated alkaline phosphatase levels, which on the other hand is within normal limits in patients with FOCD."
+        }
+      ],
+      "name": "Paget's disease"
+    },
+    {
+      "text": "Idiopathic osteosclerosis can look similar, but it has no radiolucent periphery and causes no expansion. It also lacks the typical symmetry that is present in FCOD.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A further radiopaque lesion that appears with even greater frequency is idiopathic osteosclerosis (IOS) but it has no radiolucent periphery, that otherwise is present in COFs, FD, odontomas and in our case and even it causes no expansion. Moreover IOS lacks the typical symmetry that is present generally in Florid COD."
+        }
+      ],
+      "name": "Idiopathic osteosclerosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Regular follow-up with panoramic radiographs is recommended for asymptomatic cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the absence of clinical signs, it would be recommended a revaluation with panoramic radiograph every 2 or 3 years."
+        }
+      ],
+      "name": "Observation and follow-up",
+      "use": "Asymptomatic cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical intervention is reserved for symptomatic cases with complications such as infection or necrotic bone that do not respond to medical treatment. The surgery may involve extraction of affected teeth, removal of the lesion, and remodelling of the alveolar ridges.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Surgical management of osseous bone dysplasia is legitimate only in the presence of complications not responding to medical treatment. In all other cases, therapeutic abstention and long term supervision are essential."
+        },
+        {
+          "src": "S5",
+          "quote": "The surgical procedure was accomplished with the patient under general anesthesia. It was opted for the excision of the lesion in all quadrants, with sequestrectomy and total dental extraction and remodelling of the alveolar ridges."
+        }
+      ],
+      "name": "Surgery",
+      "use": "Symptomatic cases with complications",
+      "watch": "Risk of infection",
+      "standing": "In use"
+    },
+    {
+      "text": "Dental implants can be placed in patients with FCOD, but the outcome is unpredictable. Implants placed within the lesion can result in radiolucency and implant loss, while implants placed outside the lesion have shown favourable medium-term results. More studies are needed to confirm the long-term efficacy of implants.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Implant placement within the florid cemento-osseous dysplasia lesion is unpredictable and can result in radiolucency and implant loss; meanwhile, implant placement outside of the lesion has shown favourable medium-term results. Data are limited on the long-term efficacy of implants and removable prostheses in managing edentulous sites in patients with florid cemento-osseous dysplasia."
+        }
+      ],
+      "name": "Dental implants",
+      "use": "To manage edentulous sites",
+      "watch": "Unpredictable outcome; risk of implant loss",
+      "standing": "In use"
+    },
+    {
+      "text": "Removable prostheses can be used to manage edentulous sites in patients with FCOD, but they can present complications.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Removable prostheses in patients with florid cemento-osseous dysplasia can present complications. Implant placement within the florid cemento-osseous dysplasia lesion is unpredictable and can result in radiolucency and implant loss; meanwhile, implant placement outside of the lesion has shown favourable medium-term results."
+        }
+      ],
+      "name": "Removable prostheses",
+      "use": "To manage edentulous sites",
+      "watch": "Can present complications",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Most cases happen by chance and are not passed down in families. However, a small number of cases are inherited in a specific way from parents. These family cases are very rare. Doctors have used many different names for them, including familial gigantiform cementoma and familial florid cemento-osseous dysplasia.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The vast majority of cases are sporadic, though few exhibit an autosomal dominant familial inheritance pattern."
+        },
+        {
+          "src": "S8",
+          "quote": "Familial cases of benign fibro-osseous lesions of the jaws are rare and have been described under numerous terms including familial gigantiform cementoma, multiple cemento-ossifying fibromas, sclerotic cemental masses and familial florid cemento-osseous dysplasia."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with FCOD should maintain good oral hygiene and attend regular follow-up appointments.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Therefore, routine clinical and radiological follow-ups are necessary, and patients must maintain good oral hygiene and routinely attend follow-up appointments."
+        }
+      ],
+      "title": "Oral hygiene and follow-up"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should dental implants be placed in patients with FCOD?",
+      "a": {
+        "text": "Some studies suggest that dental implants can be placed in patients with FCOD, especially if they are placed outside the lesion. A systematic review found that implants placed outside the lesion have shown favourable medium-term results.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Implant placement within the florid cemento-osseous dysplasia lesion is unpredictable and can result in radiolucency and implant loss; meanwhile, implant placement outside of the lesion has shown favourable medium-term results."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other research suggests that dental implants should not be put in the area affected by florid cemento-osseous dysplasia (FCOD). A review of the medical literature found that implants might be an option in nearby areas or on the other side of the same jaw. However, any surgery should be avoided directly on the affected bone.",
+        "evidence": [
+          {
+            "src": "S13",
+            "quote": "Within the limitations of the present review, it can be determined that though patients with FCOD are not ideal patients for receiving implants, it cannot be concluded that implants are an absolute contraindication. Implants can be considered at adjacent sites or the opposite regions of the same jaw, but any surgical procedure at sites of the lesion should be avoided."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of the changes seen on my X-rays?",
+        "Do I need a biopsy to confirm the diagnosis?",
+        "What are the risks of a biopsy in my case?"
+      ]
+    },
+    {
+      "when": "During follow-up",
+      "qs": [
+        "How often should I have follow-up X-rays?",
+        "What signs or symptoms should I watch for that might indicate a problem?",
+        "What should I do if I develop pain or swelling in my jaw?"
+      ]
+    },
+    {
+      "when": "Considering treatment",
+      "qs": [
+        "What are the options for managing my condition?",
+        "What are the risks and benefits of surgery in my case?",
+        "Are dental implants a suitable option for me?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not yet clearly understood. It is thought to originate from the same tissue as cemento-ossifying fibroma due to its close proximity to the periodontal ligament.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Etiology of cemento-osseus dysplasia and cemento-ossifying fibroma is not yet clearly understood, but the close proximity to the periodontal ligament may lead to the hypothesis that both cemento-osseus dysplasia and cemento ossifying fibroma originate from the same tissue."
+        }
+      ]
+    },
+    {
+      "text": "The long-term efficacy of dental implants and removable prostheses in managing edentulous sites in patients with FCOD is not well-established.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Data are limited on the long-term efficacy of implants and removable prostheses in managing edentulous sites in patients with florid cemento-osseous dysplasia."
+        }
+      ]
+    }
+  ]
+}

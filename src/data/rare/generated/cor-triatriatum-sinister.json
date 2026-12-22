@@ -1,0 +1,531 @@
+{
+  "orpha": "99099",
+  "slug": "cor-triatriatum-sinister",
+  "name": "Cor triatriatum sinister",
+  "synonyms": [
+    "Cor triatriatum sinistrum",
+    "Divided left atrium"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:99099",
+      "url": "https://www.orpha.net/en/disease/detail/99099",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Al 2020: Cor Triatriatum Sinister (Divided Left Atrium): Histopathologic Features and Clinical Management",
+      "url": "https://doi.org/10.1016/j.athoracsur.2020.01.025",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Sivakumar 2008: Transcatheter management of subtotal cor triatriatum sinister: a rare anomaly",
+      "url": "https://doi.org/10.1007/s00246-008-9205-4",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Lee 2011: Anesthetic management of non-cardiac surgery with adult onset type of cor triatriatum sinister -A case report-",
+      "url": "https://doi.org/10.4097/kjae.2011.60.6.444",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Mercer-Rosa 2006: Cor triatriatum sinister with and without left ventricular inflow obstruction: visualization of the entire supravalvular membrane by real-time three-dimensional echocardiography. Impact on clinical management of individual patient",
+      "url": "https://doi.org/10.1111/j.1747-0803.2006.00059.x",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Zaharia 2026: [Rare case of renal infarction in a patient with cor triatriatum sinistrum: clinical implications and management]",
+      "url": "https://doi.org/10.1007/s00108-025-01987-1",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Karimianpour 2021: Catheter ablation of atrial fibrillation in patients with cor triatriatum sinister; case series and review of literature",
+      "url": "https://doi.org/10.1111/pace.14371",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Işık 2016: Cor triatriatum sinister: a case series",
+      "url": "https://doi.org/10.5543/tkda.2015.04780",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "de 2020: A Rare Case of Cor Triatriatum Sinister in Adulthood with Atypical Manifestation",
+      "url": "https://doi.org/10.17925/hi.2020.14.1.53",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Bojanić 2013: Isolated cor triatriatum sinistrum and pregnancy: case report and review of the literature",
+      "url": "https://doi.org/10.1007/s12630-013-9922-x",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Cor triatriatum sinister is a rare birth defect where a membrane divides the left atrium, the heart's upper left chamber. This can block blood flow, though some people have no symptoms until adulthood.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Cor triatriatum sinister (CTS), or divided left atrium, is a rare congenital cardiac disease in which the left atrium is divided into 2 chambers by a fibromuscular diaphragm that will cause blood flow obstruction to the left ventricle."
+      },
+      {
+        "src": "S5",
+        "quote": "Although symptoms usually present in infancy, cor triatriatum sinister can first occur in adulthood when the membrane contains large fenestration or other escape drainage exists."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cor triatriatum sinister is a rare heart defect present from birth. A fibromuscular membrane splits the left atrium into two chambers. How serious it is depends on the size of the opening in the membrane, which can range from no blockage to a severe blockage that looks like mitral stenosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cor triatriatum sinister, first described by Church in 1868, is a rare congenital cardiac malformation in which a fibromuscular membrane divides the left atrium into two chambers."
+        },
+        {
+          "src": "S5",
+          "quote": "Most of these chambers are in communication with one or more openings in the membrane and depend upon the size and number of openings; the hemodynamics vary from normal to mimicking MS."
+        }
+      ]
+    },
+    {
+      "text": "The condition is frequently associated with other cardiac anomalies, including atrial septal defects, patent ductus arteriosus, and anomalous pulmonary venous drainage. Approximately 30% of cases occur as an isolated anomaly.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cor triatriatum sinister can occur as an isolated anomaly in approximately 30% of cases; however, cor triatriatum sinister is frequently associated with other cardiac anomalies, such as patent ductus arteriosus, atrial septal defects, anomalous pulmonary venous drainage, and left superior vena cava."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms typically present in infancy with respiratory distress, cyanosis, and feeding difficulties, but can be delayed until adulthood if the membrane has a large opening or an escape route exists. In adults, symptoms may include syncope, dyspnea, and hemoptysis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The most frequent initial symptoms in infants are respiratory distress, cyanosis, recurrent respiratory tract infections, and feeding difficulties, while older patients present with syncope, dyspnea, and hemoptysis."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is primarily made using echocardiography, with transesophageal echocardiography providing better visualization of the left atrium and membrane. Cardiac CT and MRI offer superior spatial resolution and tissue contrast compared to echocardiography.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although TTE alone can diagnose most cases of cor triatriatum, TEE has the advantage of better visualizing the LA, the LA appendage, the membrane, and the pulmonary veins, hence providing higher sensitivity."
+        },
+        {
+          "src": "S5",
+          "quote": "Cardiac CT and MRI provide better spatial resolution and superior tissue contrast compared with echocardiography."
+        }
+      ]
+    },
+    {
+      "text": "Treatment options include surgical removal of the membrane, which gives good results with a low risk of death, or percutaneous balloon dilatation. If a person has symptoms of a blockage, they should have surgery or a balloon procedure to open the small gaps in the membrane, whatever their age.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surgical repair of CTS provides satisfactory results with low risk of death."
+        },
+        {
+          "src": "S5",
+          "quote": "Patients with obstructive symptoms at any age should undergo surgical correction or percutaneous balloon dilatation of the fenestrations."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Incidence",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cor triatriatum, also known as triatrial heart, is a rare congenital cardiac malformation, the incidence of which has been reported from 0.1-0.4% of all congenital heart diseases."
+        }
+      ],
+      "value": "0.1-0.4% of congenital heart diseases"
+    },
+    {
+      "text": "Associated defects",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Associated cardiac defects are common, with the most frequent being atrial septal defects (estimated incidence of 53%) and partial or total anomalous pulmonary venous drainage (estimated incidence of 27%) [2]."
+        }
+      ],
+      "value": "53% have atrial septal defects"
+    },
+    {
+      "text": "Age of presentation",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "CTS usually presents around 31 ± 23 years and is associated with higher rates of cardioembolic events, usually stroke due to mechanisms such as blood flow stagnation within the atrium, its association with atrial fibrillation (AF), and/or the coexistence of an atrial septal defect (ASD) or a patent foramen ovale."
+        }
+      ],
+      "value": "Usually around 31 years"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During fetal development, the common pulmonary vein fails to incorporate into the left atrium.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the most widely accepted theory is that it results from a failure of incorporation of the common pulmonary vein into the left atrium during fetal life."
+        }
+      ]
+    },
+    {
+      "text": "The membrane creates a proximal chamber that receives blood from the pulmonary veins and a distal chamber containing the left atrial appendage and mitral valve.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This abnormality involves subdivision of the LA by an oblique fibromuscular membrane that creates a proximal chamber receiving the pulmonary veins (accessory LA) and a distal chamber that includes the left atrial appendage and mitral valve (true LA)."
+        }
+      ]
+    },
+    {
+      "text": "Blood must pass through one or more openings in the membrane to reach the mitral valve, and the size of these openings determines the degree of obstruction.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Most of these chambers are in communication with one or more openings in the membrane and depend upon the size and number of openings; the hemodynamics vary from normal to mimicking MS."
+        }
+      ]
+    },
+    {
+      "text": "Blood flow obstruction can cause pressure overloading on the right side of the heart.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cor triatriatum produces symptoms by causing pulmonary venous obstruction and pressure overloading on the right side of the heart."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the left atrium may dilate due to pressure and volume overload, potentially leading to mitral regurgitation, atrial fibrillation, and right heart failure.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The LA progressively dilates due to pressure and volume overload, resulting in mitral regurgitation (MR), atrial fibrillation (AF), and right heart failure (RHF)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms typically present with respiratory distress, cyanosis, recurrent respiratory tract infections, and feeding difficulties.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The most frequent initial symptoms in infants are respiratory distress, cyanosis, recurrent respiratory tract infections, and feeding difficulties"
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "The condition may be diagnosed during childhood, with symptoms varying based on the degree of obstruction.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult, Childhood, Infancy."
+        },
+        {
+          "src": "S5",
+          "quote": "Most of these chambers are in communication with one or more openings in the membrane and depend upon the size and number of openings; the hemodynamics vary from normal to mimicking MS."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Some people have no symptoms until adulthood, presenting with syncope, dyspnea, or hemoptysis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although symptoms usually present in infancy, cor triatriatum sinister can first occur in adulthood when the membrane contains large fenestration or other escape drainage exists."
+        },
+        {
+          "src": "S5",
+          "quote": "older patients present with syncope, dyspnea, and hemoptysis"
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The left atrium is divided into two chambers by a fibromuscular membrane, which can obstruct blood flow to the left ventricle.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cor triatriatum sinister (CTS), or divided left atrium, is a rare congenital cardiac disease in which the left atrium is divided into 2 chambers by a fibromuscular diaphragm that will cause blood flow obstruction to the left ventricle."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Pulmonary venous obstruction can cause pressure overloading on the right side of the heart.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cor triatriatum produces symptoms by causing pulmonary venous obstruction and pressure overloading on the right side of the heart."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "This condition is linked to a higher chance of blood clots travelling to the brain, usually causing a stroke. This can happen because blood can pool in the atrium, or because of atrial fibrillation.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "CTS usually presents around 31 ± 23 years and is associated with higher rates of cardioembolic events, usually stroke due to mechanisms such as blood flow stagnation within the atrium, its association with atrial fibrillation (AF), and/or the coexistence of an atrial septal defect (ASD) or a patent foramen ovale."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "There is a rare case report of renal infarction in a patient with cor triatriatum sinister, highlighting the potential for cardioembolic events affecting the kidneys.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "We describe a case highlighting the role that CTS may play in cardioembolic kidney infarction"
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Transthoracic echocardiography can diagnose most cases. Transesophageal echocardiography provides better visualization of the left atrium, membrane, and pulmonary veins.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although TTE alone can diagnose most cases of cor triatriatum, TEE has the advantage of better visualizing the LA, the LA appendage, the membrane, and the pulmonary veins, hence providing higher sensitivity."
+        }
+      ]
+    },
+    {
+      "text": "Cardiac CT and MRI offer superior spatial resolution and tissue contrast compared to echocardiography, and can be performed easily in multiple planes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cardiac CT and MRI provide better spatial resolution and superior tissue contrast compared with echocardiography. Moreover, cardiac CT and MRI can be performed easily in multiple planes."
+        }
+      ]
+    },
+    {
+      "text": "Real-time three-dimensional echocardiography can show the exact morphology of the membrane, which may lead to cancellation of planned surgical intervention if the membrane is not obstructive.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This showed the exact morphology of the membrane and led to cancellation of planed surgical intervention in 1 case in which the membrane was only a broad band crossing the left atrial cavity."
+        }
+      ]
+    },
+    {
+      "text": "Some patients have no symptoms until adulthood.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The disease is especially evident during childhood; however, some cases show no signs until adulthood, which makes the presentation even more unique."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Cor triatriatum sinister can mimic the physiology of mitral stenosis, with symptoms and hemodynamic findings similar to this condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "As cor triatriatum shows a clinical picture of mitral stenosis (MS), careful anesthetic management is required."
+        }
+      ],
+      "name": "Mitral stenosis"
+    },
+    {
+      "text": "The condition is frequently associated with other cardiac anomalies, including atrial septal defects, patent ductus arteriosus, and anomalous pulmonary venous drainage.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cor triatriatum sinister can occur as an isolated anomaly in approximately 30% of cases; however, cor triatriatum sinister is frequently associated with other cardiac anomalies, such as patent ductus arteriosus, atrial septal defects, anomalous pulmonary venous drainage, and left superior vena cava."
+        }
+      ],
+      "name": "Other congenital heart defects"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgical removal of the membrane gives good results with a low risk of death. The operation involves opening the left or right atrium, removing the blocking membrane, and fixing any other heart defects found.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surgical repair of CTS provides satisfactory results with low risk of death."
+        },
+        {
+          "src": "S11",
+          "quote": "The surgical approach consists of left or right atriotomy, excision of the obstructing membrane, and repair of the associated intracardiac anomalies."
+        }
+      ],
+      "name": "Surgical excision",
+      "use": "To remove the obstructing membrane and restore normal blood flow",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Percutaneous balloon dilatation is a less invasive alternative to surgery, but requires subtle techniques and experience, and long-term outcomes remain to be determined.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Percutaneous balloon dilatation is less invasive than surgery; however, subtle techniques and experience are required and long-term outcomes remain to be determined."
+        }
+      ],
+      "name": "Percutaneous balloon dilatation",
+      "use": "To widen the opening in the membrane without surgery",
+      "watch": "Long-term outcomes remain to be determined",
+      "standing": "In use"
+    },
+    {
+      "text": "Transcatheter management has been reported as a successful approach for subtotal cor triatriatum sinister, though this is rarely reported in the literature.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This first report of successful transcatheter management of a subdivided left atrium obstructing right pulmonary venous drainage discusses the anatomic, morphologic, and procedural details."
+        }
+      ],
+      "name": "Transcatheter management",
+      "use": "To manage subtotal cor triatriatum sinister without open surgery",
+      "watch": "Very rarely reported in the literature",
+      "standing": "In use"
+    },
+    {
+      "text": "Conservative treatment may be sufficient for adult-onset cor triatriatum with minimal symptoms.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, adult onset cor triatriatum with minimal symptoms may not require surgical intervention, with conservative treatment sufficing."
+        }
+      ],
+      "name": "Conservative treatment",
+      "use": "For adult-onset cases with minimal symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Catheter ablation of atrial fibrillation has been performed in patients with cor triatriatum sinister, with successful acute ablation in all patients in one study.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Ablation was successful acutely in all patients. One patient had recurrent AF and required repeat ablation for a single procedure success rate of 75% and multi-procedure success rate of 100%."
+        }
+      ],
+      "name": "Catheter ablation",
+      "use": "To treat atrial fibrillation in patients with cor triatriatum sinister",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "In late pregnancy, the body’s blood volume and heart rate rise. This can cause the heart to fail, even in people with no symptoms of cor triatriatum sinister. One case report describes a woman with no symptoms of the condition who had a normal pregnancy and birth.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "the literature review suggests that the increase in intravascular volume and heart rate that occurs during late pregnancy and after delivery may result in cardiac decompensation, even in patients with asymptomatic CTS."
+        },
+        {
+          "src": "S15",
+          "quote": "While our patient with isolated CTS and an unrestrictive intra-atrial membrane had an asymptomatic pregnancy and an uneventful labour"
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is surgical intervention always necessary?",
+      "a": {
+        "text": "Some sources say that if a person has symptoms of a blockage, they should have surgery or a balloon procedure to open the small gaps in the membrane, whatever their age.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Patients with obstructive symptoms at any age should undergo surgical correction or percutaneous balloon dilatation of the fenestrations."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say that if an adult has this condition and only mild symptoms, they may not need surgery, and watchful care may be enough.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "However, adult onset cor triatriatum with minimal symptoms may not require surgical intervention, with conservative treatment sufficing."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "How large is the opening in the membrane, and what does this mean for my child's symptoms?",
+        "Are there any other heart defects present that need to be addressed?",
+        "What tests will be needed to monitor the condition over time?"
+      ]
+    },
+    {
+      "when": "Before treatment",
+      "qs": [
+        "What are the risks and benefits of surgery versus balloon dilatation for my child?",
+        "What is the expected recovery time after surgery?",
+        "Will my child need any follow-up procedures or medications after treatment?"
+      ]
+    },
+    {
+      "when": "During follow-up",
+      "qs": [
+        "What symptoms should we watch for that might indicate the condition is worsening?",
+        "How often will we need to have echocardiograms or other tests?",
+        "Are there any activities or lifestyle changes we should consider?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanisms involved in the development of cor triatriatum sinister are not fully understood, and further studies are needed to evaluate the complex mechanisms involved.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HYAL-2 deficiency may not explain the pathogenesis of CTS, and further studies are needed to evaluate the complex mechanisms involved in the development of this disease."
+        }
+      ]
+    },
+    {
+      "text": "The long-term outcomes of percutaneous balloon dilatation remain to be determined.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Percutaneous balloon dilatation is less invasive than surgery; however, subtle techniques and experience are required and long-term outcomes remain to be determined."
+        }
+      ]
+    },
+    {
+      "text": "The incidence of hemodynamically insignificant cor triatriatum sinister in the atrial fibrillation ablation population and its effect on ablation success are not known.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The incidence of hemodynamically insignificant CTS in the AF ablation population and effect on ablation success are not known."
+        }
+      ]
+    }
+  ]
+}

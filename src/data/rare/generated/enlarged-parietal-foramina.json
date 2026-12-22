@@ -1,0 +1,433 @@
+{
+  "orpha": "60015",
+  "slug": "enlarged-parietal-foramina",
+  "name": "Enlarged parietal foramina",
+  "synonyms": [
+    "Catlin marks",
+    "Fenestrae parietales symmetricae",
+    "Foramina parietalia permagna",
+    "Hereditary cranium bifidum",
+    "Symmetric parietal foramina"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:60015",
+      "url": "https://www.orpha.net/en/disease/detail/60015",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kortesis 2003: Surgical management of foramina parietalia permagna",
+      "url": "https://doi.org/10.1097/00001665-200307000-00028",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Baugher 2021: Multiple Osteochondromas Comorbid With Enlarged Parietal Foramina, Elongated Styloid Processes, and Tibiofibular Synostosis",
+      "url": "https://doi.org/10.1093/ajcp/aqaa282",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Gabor 2017: Foramina parietalia permagna: familial and radiological evaluation of two cases and review of literature",
+      "url": "https://doi.org/10.1007/s00381-016-3315-8",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Kahl 2024: Bilateral Foramina Parietalia Permagna - A Calvarial Defect Caused by Haploinsufficiency of the Msh Homeobox 2 Gene: A Case Report and Current Literature Review",
+      "url": "https://doi.org/10.1055/s-0044-1781465",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Enlarged parietal foramina is a condition where the parietal bones do not fully close, leaving large openings. It is usually asymptomatic, but the openings can sometimes cause headaches.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "FPP is characterized by symmetric perforations on either side of the skull, which are caused by insufficient ossification during embryogenesis."
+      },
+      {
+        "src": "S5",
+        "quote": "They are usually asymptomatic, but occasional headache, vomiting, pain over unprotected cerebral cortex, and seizures may be experienced by the patients."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The condition is usually asymptomatic and often discovered incidentally during radiological or anatomical examinations. However, some individuals may experience headaches, vomiting, scalp tenderness, or seizures due to the unprotected cerebral cortex. Associated anomalies, such as venous malformations or posterior cranial fossa abnormalities, can occur but are less frequent.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Enlarged foramina are often discovered incidentally during anatomical or radiological examinations and in most cases left untreated unless symptoms develop."
+        },
+        {
+          "src": "S5",
+          "quote": "They are usually asymptomatic, but occasional headache, vomiting, pain over unprotected cerebral cortex, and seizures may be experienced by the patients."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the posterior cranial fossa: Occasional (29-5%). Vomiting: Occasional (29-5%). Headache: Occasional (29-5%). Venous malformation: Occasional (29-5%). Scalp tenderness: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is typically made through physical examination and confirmed with radiological imaging. Small parietal foramina are common variants found in up to 70% of normal skulls.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Enlarged parietal foramina are rare congenital skull defects identified on physical examination and confirmed radiographically."
+        },
+        {
+          "src": "S2",
+          "quote": "Although small parietal foramina are common variants in up to 60% to 70% of normal skulls, large parietal foramina ranging from 5 mm to multiple centimeters are less common, with a prevalence of 1:15,000 to 1:25,000."
+        }
+      ]
+    },
+    {
+      "text": "Surgery is considered for active young children or those at high risk of injury, such as those with seizure disorders. Spontaneous closure of the defects with growth has been reported but is usually incomplete. The primary goal of surgery is to protect the underlying brain from potential injury.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A spontaneous decrease in the size of these defects with growth of the infant has been reported, but this closure is usually incomplete."
+        },
+        {
+          "src": "S2",
+          "quote": "Surgical intervention of persistent large foramina protects the child against potential injury to the underlying brain."
+        },
+        {
+          "src": "S2",
+          "quote": "We advocate cranioplasty for active young children and those at risk for injury (i.e., seizure disorder) to decrease the risk for potential intracranial injury."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "large parietal foramina ranging from 5 mm to multiple centimeters are less common, with a prevalence of 1:15,000 to 1:25,000."
+        }
+      ],
+      "value": "1:15,000 to 1:25,000"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "FPP is an inherited disorder and arises due to mutations in either Msh homeobox 2 ( MSX2 ) or aristaless-like homeobox 4 ( ALX4 ) genes."
+        }
+      ],
+      "value": "ALX4 and MSX2"
+    },
+    {
+      "text": "Symptom frequency",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "They are usually asymptomatic, but occasional headache, vomiting, pain over unprotected cerebral cortex, and seizures may be experienced by the patients."
+        }
+      ],
+      "value": "Usually asymptomatic"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During embryonic development, the parietal bones of the skull do not ossify (harden into bone) completely.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "FPP is characterized by symmetric perforations on either side of the skull, which are caused by insufficient ossification during embryogenesis."
+        }
+      ]
+    },
+    {
+      "text": "This results in round or oval openings on the top of the skull, typically located near the midline.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "They are round or oval defects situated on each parietal bone approximately 1 cm from the midline and 2 to 3 cm superior to the lambdoid suture."
+        }
+      ]
+    },
+    {
+      "text": "In most people, these openings cause no symptoms.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Enlarged foramina are often discovered incidentally during anatomical or radiological examinations and in most cases left untreated unless symptoms develop."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, the lack of bone protection can lead to headaches, pain over the unprotected cerebral cortex, vomiting, or seizures.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "They are usually asymptomatic, but occasional headache, vomiting, pain over unprotected cerebral cortex, and seizures may be experienced by the patients."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Antenatal/Neonatal: The condition is present from birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Antenatal/Neonatal",
+      "title": "Present at birth"
+    },
+    {
+      "text": "Infancy: Spontaneous decrease in the size of the defects with growth has been reported, but closure is usually incomplete.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A spontaneous decrease in the size of these defects with growth of the infant has been reported, but this closure is usually incomplete."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Possible partial closure"
+    },
+    {
+      "text": "Childhood/Adulthood: The condition is often discovered incidentally during imaging or physical examination.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Enlarged foramina are often discovered incidentally during anatomical or radiological examinations and in most cases left untreated unless symptoms develop."
+        }
+      ],
+      "age": "Childhood/Adulthood",
+      "title": "Incidental discovery"
+    }
+  ],
+  "body": [
+    {
+      "text": "Symmetric openings on either side of the skull.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "FPP is characterized by symmetric perforations on either side of the skull, which are caused by insufficient ossification during embryogenesis."
+        }
+      ],
+      "part": "Skull",
+      "name": "Parietal foramina"
+    },
+    {
+      "text": "Patients with enlarged parietal foramina may experience headaches, pain over the unprotected cerebral cortex, vomiting, or seizures.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "They are usually asymptomatic, but occasional headache, vomiting, pain over unprotected cerebral cortex, and seizures may be experienced by the patients."
+        }
+      ],
+      "part": "Brain",
+      "name": "Unprotected cerebral cortex"
+    },
+    {
+      "text": "Venous malformations or abnormalities of the cerebral veins can occasionally occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Venous malformation: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of cerebral veins: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Vascular system",
+      "name": "Venous malformations"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Physical examination: The condition can be identified on physical examination.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Enlarged parietal foramina are rare congenital skull defects identified on physical examination and confirmed radiographically."
+        }
+      ]
+    },
+    {
+      "text": "Radiological imaging: The condition can be confirmed with radiological imaging.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Enlarged parietal foramina are rare congenital skull defects identified on physical examination and confirmed radiographically."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing: Mutations in the ALX4 or MSX2 genes cause the condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "FPP is an inherited disorder and arises due to mutations in either Msh homeobox 2 ( MSX2 ) or aristaless-like homeobox 4 ( ALX4 ) genes."
+        }
+      ]
+    },
+    {
+      "text": "It is important to tell EPF apart from normal small holes in the parietal bone. These small holes are a normal variation. They are seen in up to 70% of normal skulls.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although small parietal foramina are common variants in up to 60% to 70% of normal skulls, large parietal foramina ranging from 5 mm to multiple centimeters are less common, with a prevalence of 1:15,000 to 1:25,000."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Normal small holes in the parietal bone are a common variation. They are found in up to 70% of normal skulls. They are much smaller than the enlarged holes seen in EPF.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although small parietal foramina are common variants in up to 60% to 70% of normal skulls, large parietal foramina ranging from 5 mm to multiple centimeters are less common, with a prevalence of 1:15,000 to 1:25,000."
+        }
+      ],
+      "name": "Normal small parietal foramina"
+    },
+    {
+      "text": "This study looks at one unusual case where a person had both multiple bone growths and enlarged openings in the skull. It compares the findings with what is already known.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This study investigates a unique case of multiple osteochondromas (MO) comorbid with enlarged parietal foramina and correlates the findings with the existing literature."
+        }
+      ],
+      "name": "Multiple osteochondromas"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Observation is the standard approach for asymptomatic individuals. No treatment is required unless symptoms develop.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Enlarged foramina are often discovered incidentally during anatomical or radiological examinations and in most cases left untreated unless symptoms develop."
+        }
+      ],
+      "name": "Conservative management",
+      "use": "Asymptomatic individuals",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery is considered for active young children or those at high risk of injury, such as those with seizure disorders. Procedures include autologous bone grafts or mesh plating systems to protect the brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We advocate cranioplasty for active young children and those at risk for injury (i.e., seizure disorder) to decrease the risk for potential intracranial injury."
+        },
+        {
+          "src": "S2",
+          "quote": "Two infants were treated with autologous calvarial bone grafts, and two were treated with a mesh plating system and hydroxyapatite."
+        }
+      ],
+      "name": "Surgical cranioplasty",
+      "use": "Active young children or those at risk of injury",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "EPF is passed down in families. It is caused by changes in either the MSX2 or ALX4 gene. In nearly every case, one parent also has the condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "FPP is an inherited disorder and arises due to mutations in either Msh homeobox 2 ( MSX2 ) or aristaless-like homeobox 4 ( ALX4 ) genes. In almost all cases, one parent is affected."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Genetic testing: Mutations in the ALX4 or MSX2 genes cause the condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "FPP is an inherited disorder and arises due to mutations in either Msh homeobox 2 ( MSX2 ) or aristaless-like homeobox 4 ( ALX4 ) genes."
+        }
+      ],
+      "q": "Can we have genetic testing?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Most people with EPF live normal lives. The condition usually causes no symptoms. It does not usually need treatment.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Enlarged foramina are often discovered incidentally during anatomical or radiological examinations and in most cases left untreated unless symptoms develop."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Active children or those with seizure disorders may be advised to consider surgery to protect the head from injury.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We advocate cranioplasty for active young children and those at risk for injury (i.e., seizure disorder) to decrease the risk for potential intracranial injury."
+        }
+      ],
+      "title": "Physical activity"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis of enlarged parietal foramina?",
+        "How do we know if the openings are large enough to be a concern?",
+        "Can genetic testing identify the specific gene mutation?"
+      ]
+    },
+    {
+      "when": "Management",
+      "qs": [
+        "Does my child need surgery, or can we just monitor the condition?",
+        "What are the risks and benefits of surgical cranioplasty?",
+        "Are there any activities my child should avoid to protect their head?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of passing this condition to future children?",
+        "Should other family members be tested for the gene mutation?",
+        "What support is available for families dealing with this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact pathogenesis of multiple osteochondromas and its relationship to Potocki-Shaffer syndrome is not fully understood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This report also emphasizes the necessity of further investigation of the pathogenesis of MO and Potocki-Shaffer syndrome."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "orpha": "98969",
+  "slug": "macular-corneal-dystrophy",
+  "name": "Macular corneal dystrophy",
+  "synonyms": [
+    "Corneal dystrophy Groenouw type II",
+    "Fehr corneal dystrophy",
+    "MCD"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:98969",
+      "url": "https://www.orpha.net/en/disease/detail/98969",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Aggarwal 2018: Macular corneal dystrophy: A review",
+      "url": "https://doi.org/10.1016/j.survophthal.2018.03.004",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Singh 2021: Macular Corneal Dystrophy: An Updated Review",
+      "url": "https://doi.org/10.1080/02713683.2020.1849727",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Le 2025: Penetrating keratoplasty versus deep anteriror lamellar keratoplasty for macular corneal dystrophy: A meta-analysis",
+      "url": "https://doi.org/10.1016/j.survophthal.2024.12.005",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Shields 2020: Bilateral phototherapeutic keratectomy for corneal macular dystrophy in an adolescent: case report and review of the literature",
+      "url": "https://doi.org/10.1080/13816810.2020.1776335",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Awad 2025: Efficacy and Safety of Penetrating Keratoplasty and Deep Anterior Lamellar Keratoplasty in Corneal Macular Dystrophy: A Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.1155/joph/8867750",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Sogutlu 2013: Deep anterior lamellar keratoplasty versus penetrating keratoplasty for macular corneal dystrophy: a randomized trial",
+      "url": "https://doi.org/10.1016/j.ajo.2013.03.007",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Macular corneal dystrophy is an inherited eye condition that causes a corneal stromal dystrophy, leading to gradual vision loss. It is caused by a change in the CHST6 gene.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Macular corneal dystrophy. ORPHA:98969. Also called: Corneal dystrophy Groenouw type II; Fehr corneal dystrophy; MCD.\nGenes: CHST6.\nAge of onset: All ages.\nInheritance: Autosomal recessive."
+      },
+      {
+        "src": "S2",
+        "quote": "Macular corneal dystrophy is a corneal stromal dystrophy which leads to progressive vision loss. Macular corneal dystrophy is an autosomal recessive condition in which there is abnormality of proteoglycan synthesis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Macular corneal dystrophy is an autosomal recessive condition caused by mutations in the CHST6 gene. This gene is responsible for the normal sulfation of corneal keratan. When this process is disrupted, abnormal glycosaminoglycans accumulate in the corneal stroma and endothelium, leading to a progressive loss of corneal transparency and a decline in visual acuity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Macular corneal dystrophy is an autosomal recessive condition in which there is abnormality of proteoglycan synthesis. Mutations in the carbohydrate sulfotransferase gene prevent normal sulfation of corneal keratan."
+        },
+        {
+          "src": "S3",
+          "quote": "Macular Corneal Dystrophy is an autosomal recessive form of corneal dystrophy due to a mutation in CHST6 gene, which results in abnormal proteoglycan synthesis. There is accumulation of abnormal glycosaminoglycans in the corneal stroma and endothelium. The deposition results in progressive loss of corneal transparency and visual acuity."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by alcian blue positive deposits on histopathology. Different immunophenotypes have been described based on the presence of keratan sulfate in the cornea and/or serum. The disease typically presents with corneal crystals, stromal opacification, and punctate opacification, which are very frequent findings.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The histopathology shows characteristic alcian blue positive deposits."
+        },
+        {
+          "src": "S2",
+          "quote": "Different immunophenotypes have been described depending on the presence of keratan sulfate in cornea and/or serum."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Corneal crystals: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of metabolism/homeostasis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Opacification of the corneal stroma: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "punctate opacification of the cornea: very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Management of the condition, particularly when visual loss is significant, typically involves keratoplasty. This can be performed as a full-thickness penetrating keratoplasty (PK) or a deep anterior lamellar keratoplasty (DALK). The choice of procedure often depends on the patient's age and pre-operative clinical features.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Management in the cases with visual loss requires keratoplasty either full thickness or lamellar. The decision about the ideal type of keratoplasty depends on age and pre-operative clinical features."
+        },
+        {
+          "src": "S8",
+          "quote": "Eighty-two eyes of 54 patients requiring keratoplasty for the treatment of macular corneal dystrophy without endothelial involvement were included."
+        }
+      ]
+    },
+    {
+      "text": "Recent meta-analyses comparing PK and DALK show that both procedures offer comparable postoperative visual acuity and graft survival. However, there are trade-offs: PK is associated with a higher risk of graft rejection, while DALK is associated with a higher risk of disease recurrence. Phototherapeutic keratectomy (PTK) has also been used to restore vision and potentially delay the need for a full keratoplasty, though it carries a high risk of recurrence.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our results showed that both PK and DALK have comparable outcomes of postoperative visual acuity, spherical equivalent, graft survival, and complication rate when treating MCD. Although the PK group had a higher rate of graft rejection, the DALK group had a higher recurrence rate."
+        },
+        {
+          "src": "S6",
+          "quote": "Phototherapeutic keratectomy is an effective means of visual restoration in patients with macular corneal dystrophy and may delay penetrating keratoplasty. Patients should be counselled regarding the high risk of recurrence."
+        }
+      ]
+    },
+    {
+      "text": "Future research is focused on developing more permanent solutions, such as gene-targeting therapies and enzyme replacement therapies. These approaches aim to address the underlying pathophysiology by blocking mutant genes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Newer techniques such as gene-targeting therapies and enzyme replacement therapies are being studied for a potential permanent solution in macular corneal dystrophy. Recent research is directed toward development of genetically modified products to integrate into host corneal DNA and block the mutant genes and hence overcome the underlying pathophysiology."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, United States: 1-9 / 100 000. Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Common Signs",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Corneal crystals: Very frequent (99-80%). Abnormality of metabolism/homeostasis: Very frequent (99-80%). Opacification of the corneal stroma: Very frequent (99-80%). Punctate opacification of the cornea: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Corneal crystals and opacification"
+    },
+    {
+      "text": "Standard Treatment",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Traditionally, full-thickness penetrating keratoplasty to replace the opacified cornea has remained the standard of treatment to improve vision."
+        }
+      ],
+      "value": "Keratoplasty"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the carbohydrate sulfotransferase gene prevents the normal sulfation of corneal keratan.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mutations in the carbohydrate sulfotransferase gene prevent normal sulfation of corneal keratan."
+        }
+      ]
+    },
+    {
+      "text": "This leads to the accumulation of abnormal glycosaminoglycans in the corneal stroma and endothelium.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There is accumulation of abnormal glycosaminoglycans in the corneal stroma and endothelium."
+        }
+      ]
+    },
+    {
+      "text": "The build-up of these deposits causes the cornea to lose its transparency, leading to progressive vision loss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The deposition results in progressive loss of corneal transparency and visual acuity."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can present at all ages.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Special eye scans, like in vivo confocal microscopy and anterior segment ocular coherence tomography, can reveal changes in the cornea without the need for a biopsy, which is a small piece of tissue taken for testing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Imaging techniques such as in vivo confocal microscopy and anterior segment ocular coherence tomography have helped enhance our understanding of the corneal ultrastructural changes in this condition. These imaging modalities provide additional information without the need for a tissue biopsy or excision."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Penetrating keratoplasty (PK) is a full-thickness corneal transplant that has traditionally been the standard treatment to improve vision. It involves replacing the entire opacified cornea with a donor cornea.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Traditionally, full-thickness penetrating keratoplasty to replace the opacified cornea has remained the standard of treatment to improve vision."
+        }
+      ],
+      "name": "Penetrating keratoplasty (PK)",
+      "use": "To improve vision by replacing the opacified cornea",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Deep anterior lamellar keratoplasty (DALK) is a partial-thickness corneal transplant that replaces the diseased layers of the cornea while leaving the patient's own innermost layer (the endothelium) intact. It is a viable option for people with the condition who do not have endothelial involvement.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Deep anterior lamellar keratoplasty with the big-bubble technique provided comparable visual and optical results as PK and resulted in less endothelial damage, as well as eliminating endothelial rejection in macular corneal dystrophy. Deep anterior lamellar keratoplasty surgery is a viable option for macular corneal dystrophy without endothelial involvement."
+        }
+      ],
+      "name": "Deep anterior lamellar keratoplasty (DALK)",
+      "use": "To improve vision by replacing the diseased corneal layers",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Phototherapeutic keratectomy (PTK) is a procedure that can be used to restore vision and may delay the need for a full keratoplasty, but it carries a high risk of the disease recurring.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Phototherapeutic keratectomy is an effective means of visual restoration in patients with macular corneal dystrophy and may delay penetrating keratoplasty. Patients should be counselled regarding the high risk of recurrence."
+        }
+      ],
+      "name": "Phototherapeutic keratectomy (PTK)",
+      "use": "To restore vision and potentially delay the need for a full keratoplasty",
+      "watch": "High risk of recurrence",
+      "standing": "In use"
+    },
+    {
+      "text": "Gene-targeting therapies and enzyme replacement therapies are being studied as potential permanent solutions. These approaches aim to address the underlying genetic cause of the condition by blocking mutant genes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Newer techniques such as gene-targeting therapies and enzyme replacement therapies are being studied for a potential permanent solution in macular corneal dystrophy. Recent research is directed toward development of genetically modified products to integrate into host corneal DNA and block the mutant genes and hence overcome the underlying pathophysiology."
+        }
+      ],
+      "name": "Gene-targeting and enzyme replacement therapies",
+      "use": "To provide a potential permanent solution by addressing the underlying genetic cause",
+      "watch": "Currently being studied; not yet available as a standard treatment",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Macular corneal dystrophy is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In one reported case, a 16-year-old boy with macular corneal dystrophy had reduced vision, glare, and sensitivity to light in his left eye.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A 16-year-old boy presented to an ophthalmologist with a 4-year history of reduced vision, glare and photophobia in his left eye."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Which surgery is better for vision?",
+      "a": {
+        "text": "A meta-analysis found that both PK and DALK have comparable outcomes for postoperative visual acuity.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Our results showed that both PK and DALK have comparable outcomes of postoperative visual acuity, spherical equivalent, graft survival, and complication rate when treating MCD."
+          }
+        ]
+      },
+      "b": {
+        "text": "A systematic review suggested that PK is associated with worse visual outcomes compared to DALK.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "This study suggests that PK, compared to DALK, is associated with worse visual outcomes, with a lower risk of recurrence and a higher risk of graft rejection in macular corneal dystrophy patients."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific CHST6 gene change in my child's case?",
+        "How will this condition affect my child's vision over time?",
+        "What are the signs that the condition is progressing?"
+      ]
+    },
+    {
+      "when": "Discussing treatment",
+      "qs": [
+        "Which type of keratoplasty is best suited for my child's specific case?",
+        "What are the risks and benefits of DALK versus PK for us?",
+        "Could phototherapeutic keratectomy be an option to delay a full transplant?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What are the chances of the disease recurring after surgery?",
+        "Are there any clinical trials for gene therapy that we could consider?",
+        "How often will we need to have eye check-ups after treatment?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Gene-targeting and enzyme replacement therapies for macular corneal dystrophy are still being studied.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Newer techniques such as gene-targeting therapies and enzyme replacement therapies are being studied for a potential permanent solution in macular corneal dystrophy."
+        }
+      ]
+    }
+  ]
+}

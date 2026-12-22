@@ -1,0 +1,496 @@
+{
+  "orpha": "199282",
+  "slug": "harlequin-syndrome",
+  "name": "Harlequin syndrome",
+  "synonyms": [
+    "Progressive isolated segmental anhidrosis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:199282",
+      "url": "https://www.orpha.net/en/disease/detail/199282",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Willaert 2009: Harlequin syndrome: two new cases and a management proposal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19902816/",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Mavroudis 2022: Mini-Review on the Harlequin Syndrome-A Rare Dysautonomic Manifestation Requiring Attention",
+      "url": "https://doi.org/10.3390/medicina58070938",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Vidal 2016: Congenital Harlequin syndrome as an isolated phenomenon: A case report and review of the literature",
+      "url": "https://doi.org/10.1016/j.ejpn.2016.02.004",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Kang 2018: Child Neurology: An infant with episodic facial flushing: A rare case and review of congenital harlequin syndrome",
+      "url": "https://doi.org/10.1212/wnl.0000000000005949",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Beullens 2021: Harlequin syndrome in a pediatric population: a case series",
+      "url": "https://doi.org/10.1007/s13760-021-01593-6",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Elboukhari 2019: Idiopathic harlequin syndrome: a case report and literature review",
+      "url": "https://doi.org/10.11604/pamj.2019.33.141.18102",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Harlequin syndrome is a rare autonomic condition in which one side of the face has less sweating and flushing than the other. It usually does not require medical treatment.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "The Harlequin syndrome is a rare autonomic disorder, characterized by unilateral diminished sweating and flushing of the face in response to heat or exercise."
+      },
+      {
+        "src": "S6",
+        "quote": "HS usually does not require any medical treatment."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Harlequin syndrome is a rare autonomic disorder of the face. It is caused by disruption of the sympathetic pathways. When a person gets warm or exercises, one side of the face has less sweating and flushing, while the other side appears red and moist.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The Harlequin syndrome is a rare autonomic disorder, characterized by unilateral diminished sweating and flushing of the face in response to heat or exercise."
+        },
+        {
+          "src": "S6",
+          "quote": "The main cause of HS is disruption of the sympathetic pathways, which could be exacerbated by stress, heat, and exercise."
+        },
+        {
+          "src": "S7",
+          "quote": "It is clinically characterized by a dramatic alteration in facial appearance: ipsilateral denervated pale and dry half from the other intact red and moist half."
+        }
+      ]
+    },
+    {
+      "text": "The condition is very rare, with fewer than one case per million people worldwide. It can appear at any age, from newborns to adults. Most cases are idiopathic, meaning no specific cause is found. About half of cases are linked to other conditions or events.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S6",
+          "quote": "approximately 54.6% of reported cases have idiopathic etiology, while in 45.4% of cases, the HS-associated symptomatology occurred secondarily"
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on the history and clinical examination. A stress test where the person exercises or gets warm can be used to bring out the flushing. Imaging is used to exclude secondary causes. The condition is a diagnosis of exclusion, meaning other problems must be ruled out first.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Detailed history and clinical examination, autonomic testing, and imaging could exclude HS secondary causes."
+        },
+        {
+          "src": "S9",
+          "quote": "It is a diagnosis of exclusion and a seemingly benign condition."
+        },
+        {
+          "src": "S11",
+          "quote": "In order to objectivate the disorder communicated by the patient, a stress test was carried out: after 20-minute race, an erythema appears of the right side of his face, neck and limb was demonstrated"
+        }
+      ]
+    },
+    {
+      "text": "Treatment is usually not needed because the condition is benign and often self-limiting. For people who find the symptoms very bothersome, options include botulinum toxin injections to reduce sweating. The goal of treatment is mainly cosmetic and functional rather than medical.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Considering its predominantly self-limiting nature, treatment is usually unnecessary and should be restricted to incapacitating cases."
+        },
+        {
+          "src": "S11",
+          "quote": "the purpose of the treatment is mainly aesthetic and functional."
+        },
+        {
+          "src": "S6",
+          "quote": "HS-related excessive sweating could also be alleviated by botulinum toxin treatment, which safely blocks acetylcholinergic signaling to sweat glands."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "Any age"
+    },
+    {
+      "text": "Main symptom",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The Harlequin syndrome is a rare autonomic disorder, characterized by unilateral diminished sweating and flushing of the face in response to heat or exercise."
+        }
+      ],
+      "value": "One-sided facial flushing"
+    },
+    {
+      "text": "Typical course",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Considering its predominantly self-limiting nature, treatment is usually unnecessary and should be restricted to incapacitating cases."
+        }
+      ],
+      "value": "Often self-limiting"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The sympathetic pathways are disrupted or not working properly.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The main cause of HS is disruption of the sympathetic pathways, which could be exacerbated by stress, heat, and exercise."
+        }
+      ]
+    },
+    {
+      "text": "When the body gets warm from exercise, heat, or stress, the affected side of the face cannot dilate blood vessels or sweat normally.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "It is a unilateral blocking of sympathetic innervation with absence of cutaneous vasodilatation and sweat secretion in response to a thermal, emotional or other stimulus."
+        },
+        {
+          "src": "S11",
+          "quote": "The key symptom for consultation is the localized and often idiopathic anidrosis of the hemiface."
+        }
+      ]
+    },
+    {
+      "text": "The other, unaffected side of the face overcompensates by flushing red and sweating more than usual.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "This causes compensatory contralateral sympathetic hyperstimulation, explaining hypersudation with a flush."
+        }
+      ]
+    },
+    {
+      "text": "The result is a visible two-toned face: one side red and sweaty, the other pale and dry.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It is clinically characterized by a dramatic alteration in facial appearance: ipsilateral denervated pale and dry half from the other intact red and moist half."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns and infants: Congenital cases are very rare, making up about 6% of all cases. They often occur alongside Horner syndrome.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Congenital cases only represent a 6% of all individuals with HS. All congenital HS cases reported so far showed a concomitant Horner syndrome, probably due to a stellate ganglion involvement."
+        }
+      ],
+      "age": "Newborns and infants",
+      "title": "Congenital onset"
+    },
+    {
+      "text": "Children: The condition can appear in childhood. It may be noticed during physical activity or in hot weather.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Harlequin syndrome is a rare condition, presenting with unilateral facial flushing and hyperhidrosis in response to physical exercise, heat or emotional stressors and has scarcely been reported in pediatric patients."
+        }
+      ],
+      "age": "Children",
+      "title": "Childhood onset"
+    },
+    {
+      "text": "The symptoms are often noticed during exercise or in hot weather and can be triggered by stress or emotional reactions.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The occurrence of HS symptoms is age-independent, but usually reported as exacerbated by stress, emotional reactions, exercise, heat, and spicy foods."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main feature is one-sided flushing. The flushing side becomes red, while the other side stays pale and dry. This can extend to the neck and chest.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The main symptoms of HS that are correlated with autonomic nervous system impairments include sudden unilateral flushing of the face, neck, chest, and rarely arm, with concurrent contralateral anhidrosis."
+        },
+        {
+          "src": "S7",
+          "quote": "It is clinically characterized by a dramatic alteration in facial appearance: ipsilateral denervated pale and dry half from the other intact red and moist half."
+        }
+      ],
+      "part": "Face",
+      "name": "Facial flushing"
+    },
+    {
+      "text": "Some people may have a smaller pupil (miosis) or a droopy eyelid (ptosis).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Miosis: Occasional (29-5%). Unilateral ptosis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eye changes"
+    },
+    {
+      "text": "Some people may experience cluster headaches, a type of severe one-sided headache, or a runny nose.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cluster headache: Occasional (29-5%). Rhinorrhea: Occasional (29-5%)."
+        }
+      ],
+      "part": "Head",
+      "name": "Headaches and nasal symptoms"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made by taking a detailed history and clinical examination. A stress test, where the person exercises or gets warm, can bring out the flushing and confirm the pattern.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Detailed history and clinical examination, autonomic testing, and imaging could exclude HS secondary causes."
+        },
+        {
+          "src": "S11",
+          "quote": "In order to objectivate the disorder communicated by the patient, a stress test was carried out: after 20-minute race, an erythema appears of the right side of his face, neck and limb was demonstrated"
+        }
+      ]
+    },
+    {
+      "text": "Imaging such as MRI of the brain and neck is used to rule out other causes like tumors, stroke, or nerve damage. The condition is a diagnosis of exclusion, meaning other problems must be ruled out first.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Work-up of HS should include a CT or MRI of the brain and cervicothalamic spine including the area of the thoracic sympathetic chain to exclude space-occupying lesions, infarction, or other etiologies."
+        },
+        {
+          "src": "S9",
+          "quote": "It is a diagnosis of exclusion and a seemingly benign condition."
+        }
+      ]
+    },
+    {
+      "text": "Other tests that may be used include sweating tests, cardiovascular reflex tests, and microneurography to check for autonomic nerve problems. A skin biopsy may help detect small fiber neuropathy.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Sweating tests, cardiovascular reflex tests to recognize autonomic failure, microneurography from the peroneal nerve to record muscle sympathetic nerve activity and skin sympathetic nerve activity are also valuable. A skin biopsy may also be helpful to detect small fiber neuropathy."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Harlequin syndrome can occur alongside Horner syndrome, and the two can look similar.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "several studies showed that HS symptoms could frequently overlap with other syndromes disruptive to the idiopathic nerve pathways (Horner syndrome, Ross syndrome, and/or Adie syndrome)."
+        }
+      ],
+      "name": "Horner syndrome"
+    },
+    {
+      "text": "These are other conditions that can overlap with Harlequin syndrome.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "several studies showed that HS symptoms could frequently overlap with other syndromes disruptive to the idiopathic nerve pathways (Horner syndrome, Ross syndrome, and/or Adie syndrome)."
+        }
+      ],
+      "name": "Ross syndrome and Adie syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Botulinum toxin injections can be used to reduce excessive sweating. This is a less invasive option.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "HS-related excessive sweating could also be alleviated by botulinum toxin treatment, which safely blocks acetylcholinergic signaling to sweat glands."
+        },
+        {
+          "src": "S11",
+          "quote": "periodic injections of botulinum toxin on the healthy side can be proposed, this treatment which remains the least invasive compared to the ipsilateral sympathectomy or the repetitive blocking of the stellate ganglion"
+        }
+      ],
+      "name": "Botulinum toxin",
+      "use": "To reduce excessive sweating",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Stellate ganglion block can be repeatedly administered in Harlequin syndrome patients.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Due to its sympathetic nervous relief and vasodilatory effect, stellate ganglion blocking could also be repeatedly administered in HS patients."
+        }
+      ],
+      "name": "Stellate ganglion block",
+      "use": "For sympathetic nervous relief and vasodilation",
+      "watch": "It may need to be repeated.",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical sympathectomy is considered for severe cases. It can prevent the compensatory flushing and sweating.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In severe cases, ipsilateral surgical sympathectomy could prevent compensatory flushing and sweating."
+        }
+      ],
+      "name": "Surgical sympathectomy",
+      "use": "For severe cases to prevent flushing and sweating",
+      "watch": "It is reserved for severe cases.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Harlequin syndrome is not typically inherited. It is usually caused by a problem with the sympathetic nerves, which can be due to various factors or may have no clear cause.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Whilst it can be diagnosed in newborns, HS does not typically exhibit genetic causes and many cases occur as a result of neurological impairment."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S6",
+          "quote": "The main cause of HS is disruption of the sympathetic pathways, which could be exacerbated by stress, heat, and exercise."
+        },
+        {
+          "src": "S6",
+          "quote": "approximately 54.6% of reported cases have idiopathic etiology"
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Daily life: The condition is usually benign. The visible flushing can be a cosmetic concern.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "It is a diagnosis of exclusion and a seemingly benign condition."
+        },
+        {
+          "src": "S11",
+          "quote": "the purpose of the treatment is mainly aesthetic and functional."
+        }
+      ],
+      "title": "Daily life and social impact"
+    },
+    {
+      "text": "Exercise and heat: Symptoms are often triggered by exercise, hot weather, or stress.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The occurrence of HS symptoms is age-independent, but usually reported as exacerbated by stress, emotional reactions, exercise, heat, and spicy foods."
+        }
+      ],
+      "title": "Managing triggers"
+    },
+    {
+      "text": "Mental health: Reassurance can be helpful.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "A knowledge of this syndrome by the dermatologist allows a precise diagnosis and to reassure the patient."
+        }
+      ],
+      "title": "Mental health and reassurance"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is causing the nerve problem in my case?",
+        "Are there any tests that can confirm the diagnosis and rule out other conditions?",
+        "How likely is it that the symptoms will go away on their own?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the options for reducing the flushing and sweating?",
+        "What are the risks and benefits of botulinum toxin injections?",
+        "When would surgical sympathectomy be considered?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "Are there any activities or environments I should avoid?",
+        "How can I manage the symptoms during exercise or in hot weather?",
+        "What should I do if the symptoms change or get worse?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of Harlequin syndrome is not fully understood in many cases. About half of cases are idiopathic, meaning no specific cause is found.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The causes and risk factors of the disease are not fully understood."
+        },
+        {
+          "src": "S6",
+          "quote": "approximately 54.6% of reported cases have idiopathic etiology"
+        }
+      ]
+    }
+  ]
+}

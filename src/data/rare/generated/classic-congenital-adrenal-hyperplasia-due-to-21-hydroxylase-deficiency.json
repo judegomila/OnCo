@@ -1,0 +1,523 @@
+{
+  "orpha": "90794",
+  "slug": "classic-congenital-adrenal-hyperplasia-due-to-21-hydroxylase-deficiency",
+  "name": "Classic congenital adrenal hyperplasia due to 21-hydroxylase deficiency",
+  "synonyms": [
+    "Classic 21-OHD CAH"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:90794",
+      "url": "https://www.orpha.net/en/disease/detail/90794",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Speiser 2010: Congenital adrenal hyperplasia due to steroid 21-hydroxylase deficiency: an Endocrine Society clinical practice guideline",
+      "url": "https://doi.org/10.1210/jc.2009-2631",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Nordenström 2019: MANAGEMENT OF ENDOCRINE DISEASE: Diagnosis and management of the patient with non-classic CAH due to 21-hydroxylase deficiency",
+      "url": "https://doi.org/10.1530/eje-18-0712",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Forest 2004: Recent advances in the diagnosis and management of congenital adrenal hyperplasia due to 21-hydroxylase deficiency",
+      "url": "https://doi.org/10.1093/humupd/dmh047",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Concolino 2018: Congenital Adrenal Hyperplasia (CAH) due to 21-Hydroxylase Deficiency: A Comprehensive Focus on 233 Pathogenic Variants of CYP21A2 Gene",
+      "url": "https://doi.org/10.1007/s40291-018-0319-y",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Parsa 2017: Steroid 21-hydroxylase deficiency in congenital adrenal hyperplasia",
+      "url": "https://doi.org/10.1016/j.jsbmb.2016.06.015",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Bachelot 2017: MANAGEMENT OF ENDOCRINE DISEASE: Congenital adrenal hyperplasia due to 21-hydroxylase deficiency: update on the management of adult patients and prenatal treatment",
+      "url": "https://doi.org/10.1530/eje-16-0888",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Sarafoglou 2023: Interpretation of Steroid Biomarkers in 21-Hydroxylase Deficiency and Their Use in Disease Management",
+      "url": "https://doi.org/10.1210/clinem/dgad134",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Reisch 2019: Review of Health Problems in Adult Patients with Classic Congenital Adrenal Hyperplasia due to 21-Hydroxylase Deficiency",
+      "url": "https://doi.org/10.1055/a-0820-2085",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Krone 2000: Predicting phenotype in steroid 21-hydroxylase deficiency? Comprehensive genotyping in 155 unrelated, well defined patients from southern Germany",
+      "url": "https://doi.org/10.1210/jcem.85.3.6441",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Forest 1989: Prenatal treatment in congenital adrenal hyperplasia due to 21-hydroxylase deficiency: up-date 88 of the French multicentric study",
+      "url": "https://doi.org/10.1080/07435808909039101",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Reisch 2011: Quality of life is less impaired in adults with congenital adrenal hyperplasia because of 21-hydroxylase deficiency than in patients with primary adrenal insufficiency",
+      "url": "https://doi.org/10.1111/j.1365-2265.2010.03920.x",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Classic congenital adrenal hyperplasia is an inherited condition where the adrenal glands cannot make enough cortisol. This leads to a build-up of other hormones, which can cause changes to the genitals in girls.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Congenital adrenal hyperplasia (CAH) refers to a group of inherited genetic disorders involving deficiencies in enzymes that convert cholesterol to cortisol within the adrenal cortex."
+      },
+      {
+        "src": "S5",
+        "quote": "Females with 'classical' 21-OHD, being exposed to excess androgens prenatally, are born with virilized external genitalia."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Classic congenital adrenal hyperplasia (CAH) due to 21-hydroxylase deficiency is an autosomal recessive disorder. It is the most common form of CAH, accounting for over 90% of cases. The condition is caused by mutations in the CYP21A2 gene, which encodes the enzyme 21-hydroxylase.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S10",
+          "quote": "Of these key enzymes, deficiency of 21-hydroxylase is the most commonly defective enzyme leading to CAH representing more than 90% of cases."
+        },
+        {
+          "src": "S9",
+          "quote": "More than 95-99% of all cases of CAH are caused by deficiency of steroid 21-hydroxylase, an enzyme encoded by the CYP21A2 gene."
+        }
+      ]
+    },
+    {
+      "text": "The lack of cortisol leads to increased production of adrenocorticotropic hormone (ACTH), which overstimulates the adrenal glands. In the salt-wasting form, potentially lethal adrenal insufficiency is characteristic.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The low adrenal cortisol levels associated with CAH affects the hypothalamic-pituitary-adrenal negative feedback system leading to increased pituitary adrenocorticotropic hormone (ACTH) production, which overstimulates the adrenal cortex in an attempt to increase cortisol production resulting in a hyperplastic adrenal cortex."
+        },
+        {
+          "src": "S5",
+          "quote": "Potentially lethal adrenal insufficiency is characteristic of two-thirds to three-quarters of patients with the classical salt wasting (SW) form of 21-OHD."
+        }
+      ]
+    },
+    {
+      "text": "Newborn screening can identify affected children before a salt-wasting crisis develops. The diagnosis rests on clinical and hormonal data, and genotyping is reserved for equivocal cases and genetic counseling.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Neonatal screening by hormonal methods identifies affected children before SW crises develop, reducing mortality in this disorder."
+        },
+        {
+          "src": "S3",
+          "quote": "The diagnosis rests on clinical and hormonal data; genotyping is reserved for equivocal cases and genetic counseling."
+        }
+      ]
+    },
+    {
+      "text": "The aim of treatment is to replace the missing hormones and keep androgen levels down, without giving too much glucocorticoid. Over time, problems can include heart and metabolic issues, fertility problems, and thinning bones.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Goals of treatment are to replace deficient hormones and control androgen excess, while avoiding the adverse effects of exogenous glucocorticoid."
+        },
+        {
+          "src": "S13",
+          "quote": "Cohort studies in adults, however, provided evidence for significant health problems and co-morbidities of adult patients such as life-threatening adrenal crises, cardiovascular and metabolic health problems, fertility problems, benign endocrine tumours, and osteopenia and osteoporosis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in the classic (severe) form",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The most common form of congenital adrenal hyperplasia is 21-hydroxylase deficiency (21OHD), which in the classic (severe) form occurs in roughly 1:16 000 newborns worldwide."
+        }
+      ],
+      "value": "1 in 16,000"
+    },
+    {
+      "text": "What it is caused by",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "A key hormone that is low",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Decreased circulating cortisol level: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Cortisol"
+    },
+    {
+      "text": "A key hormone that is high",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Increased circulating androgen concentration: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Androgens"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The faulty gene means the adrenal glands cannot make enough of the hormone cortisol.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Congenital adrenal hyperplasia (CAH) refers to a group of inherited genetic disorders involving deficiencies in enzymes that convert cholesterol to cortisol within the adrenal cortex."
+        }
+      ]
+    },
+    {
+      "text": "The brain senses the low cortisol and sends a signal (ACTH) to the adrenal glands to make more.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The low adrenal cortisol levels associated with CAH affects the hypothalamic-pituitary-adrenal negative feedback system leading to increased pituitary adrenocorticotropic hormone (ACTH) production, which overstimulates the adrenal cortex in an attempt to increase cortisol production resulting in a hyperplastic adrenal cortex."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In girls, the condition can be seen at birth as changes to the external genitals.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Females with 'classical' 21-OHD, being exposed to excess androgens prenatally, are born with virilized external genitalia."
+        }
+      ],
+      "age": "Birth",
+      "title": "At birth"
+    },
+    {
+      "text": "In the salt-wasting form, potentially lethal adrenal insufficiency is characteristic.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Potentially lethal adrenal insufficiency is characteristic of two-thirds to three-quarters of patients with the classical salt wasting (SW) form of 21-OHD."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "In adulthood, people with the condition may face long-term health problems such as cardiovascular and metabolic issues, fertility problems, and bone density loss.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Cohort studies in adults, however, provided evidence for significant health problems and co-morbidities of adult patients such as life-threatening adrenal crises, cardiovascular and metabolic health problems, fertility problems, benign endocrine tumours, and osteopenia and osteoporosis."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The adrenal glands are overstimulated and become enlarged (hyperplastic).",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The low adrenal cortisol levels associated with CAH affects the hypothalamic-pituitary-adrenal negative feedback system leading to increased pituitary adrenocorticotropic hormone (ACTH) production, which overstimulates the adrenal cortex in an attempt to increase cortisol production resulting in a hyperplastic adrenal cortex."
+        }
+      ],
+      "part": "Adrenal glands",
+      "name": "Adrenal glands"
+    },
+    {
+      "text": "In girls, the external genitals may be ambiguous at birth due to prenatal exposure to high levels of androgens.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Females with 'classical' 21-OHD, being exposed to excess androgens prenatally, are born with virilized external genitalia."
+        }
+      ],
+      "part": "Genitals",
+      "name": "Genitals"
+    },
+    {
+      "text": "Renal salt wasting is a frequent finding in people with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal salt wasting: Frequent (79-30%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Newborn screening is recommended to identify the condition early.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We recommend universal newborn screening for severe steroid 21-hydroxylase deficiency followed by confirmatory tests."
+        }
+      ],
+      "organ": "Newborn",
+      "test": "Newborn screening",
+      "who": "All newborns",
+      "start": "At birth",
+      "repeat": "Once"
+    },
+    {
+      "text": "Regular monitoring is recommended in adulthood to check for potential complications of the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At the transition to adulthood, we recommend monitoring for potential complications of CAH."
+        }
+      ],
+      "organ": "General",
+      "test": "Monitoring for complications",
+      "who": "Adults",
+      "start": "Adulthood",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Newborn screening can identify affected children before a salt-wasting crisis develops.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Neonatal screening by hormonal methods identifies affected children before SW crises develop, reducing mortality in this disorder."
+        }
+      ]
+    },
+    {
+      "text": "Elevated circulating 17-hydroxyprogesterone is a very frequent finding in people with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Elevated circulating 17-hydroxyprogesterone: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing (genotyping) is reserved for equivocal cases and genetic counseling.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis rests on clinical and hormonal data; genotyping is reserved for equivocal cases and genetic counseling."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "In older children and adults, the symptoms of androgen excess can be mistaken for polycystic ovary syndrome (PCOS).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Non-classical 21-OHD, detected in > or =1:100 of certain populations, may present as precocious pubarche in children or polycystic ovarian syndrome in young women."
+        }
+      ],
+      "name": "Polycystic ovary syndrome (PCOS)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Glucocorticoids are used to replace the missing cortisol and to reduce the overproduction of androgens.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Goals of treatment are to replace deficient hormones and control androgen excess, while avoiding the adverse effects of exogenous glucocorticoid."
+        }
+      ],
+      "name": "Glucocorticoids",
+      "use": "To replace cortisol and control androgen excess",
+      "watch": "The dose must be carefully managed to avoid the adverse effects of too much glucocorticoid.",
+      "standing": "In use"
+    },
+    {
+      "text": "Mineralocorticoids are recommended in classic CAH patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mineralocorticoids and, in infants, supplemental sodium are recommended in classic CAH patients."
+        }
+      ],
+      "name": "Mineralocorticoids",
+      "use": "Recommended in classic CAH patients",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Guidance for surgery suggests fixing the genitals in one operation. This should happen early. It is for girls with high levels of male hormones. The operation should be done by a skilled surgeon.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Surgical guidelines emphasize early single-stage genital repair for severely virilized girls, performed by experienced surgeons."
+        }
+      ],
+      "name": "Genital surgery",
+      "use": "Early single-stage genital repair for severely virilized girls",
+      "watch": "It should be performed by experienced surgeons.",
+      "standing": "In use"
+    },
+    {
+      "text": "Prenatal treatment of CAH is recommended to continue to be regarded as experimental.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We recommend that prenatal treatment of CAH continue to be regarded as experimental."
+        }
+      ],
+      "name": "Prenatal treatment",
+      "use": "Prenatal treatment of CAH",
+      "watch": "It is considered experimental.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Decreased fertility is a frequent finding in people with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Decreased fertility: Frequent (79-30%)."
+        }
+      ],
+      "title": "Fertility"
+    },
+    {
+      "text": "Long-term treatment with glucocorticoids can have side effects, including weight gain and bone density loss.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Long-term treatment with glucocorticoids will improve the androgen symptoms but may result in long-term complications, such as obesity, insulin resistance, hypertension, osteoporosis and fractures."
+        }
+      ],
+      "title": "Treatment side effects"
+    },
+    {
+      "text": "The condition can affect a person's quality of life, but a study found it is generally less impaired than in people with primary adrenal insufficiency.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "HRQoL in CAH is only mildly impaired and significantly less than in PAI patients."
+        }
+      ],
+      "title": "Quality of life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is prenatal treatment effective?",
+      "a": {
+        "text": "Some studies suggest that starting treatment early in pregnancy can prevent changes to the genitals in girls.",
+        "evidence": [
+          {
+            "src": "S19",
+            "quote": "From the analysis of the results obtained in the present study and review of the literature, it would appear that the first condition for successful prevention of female virilization in utero (a total of 6 cases) is to start treatment as early as possible, no later than the 7th week."
+          }
+        ]
+      },
+      "b": {
+        "text": "However, the Endocrine Society recommends that prenatal treatment continue to be regarded as experimental.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "We recommend that prenatal treatment of CAH continue to be regarded as experimental."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of CAH does my child have (salt-wasting or simple virilizing)?",
+        "What are the signs of a salt-wasting crisis, and what should we do if we see them?",
+        "How will my child's treatment change as they grow?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How do we know if the dose of medication is right?",
+        "What are the long-term side effects of the treatment, and how can we reduce them?",
+        "How often will we need to see a specialist?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "How might this condition affect fertility in the future?",
+        "What should we know about passing the condition to future children?",
+        "What support is available for my child's emotional well-being?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known why some people with the same genetic mutations have different symptoms.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "As yet undefined factors modifying 21-hydroxylase gene expression and steroid hormone action are likely to account for these differences in phenotypic expression."
+        }
+      ]
+    },
+    {
+      "text": "Prenatal treatment of CAH is recommended to continue to be regarded as experimental.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We recommend that prenatal treatment of CAH continue to be regarded as experimental."
+        }
+      ]
+    }
+  ]
+}

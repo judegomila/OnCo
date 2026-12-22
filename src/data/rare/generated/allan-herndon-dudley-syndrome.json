@@ -1,0 +1,440 @@
+{
+  "orpha": "59",
+  "slug": "allan-herndon-dudley-syndrome",
+  "name": "Allan-Herndon-Dudley syndrome",
+  "synonyms": [
+    "AHDS",
+    "MCT8 deficiency",
+    "Monocarboxylate transporter 8 deficiency",
+    "X-linked intellectual disability-hypotonia syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:59",
+      "url": "https://www.orpha.net/en/disease/detail/59",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Karlsson 2025: Rationale behind the European Thyroid Association 2024 Guideline to treat the Allan-Herndon-Dudley syndrome with tiratricol?",
+      "url": "https://doi.org/10.1530/etj-25-0153",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Persani 2025: Reply to the letter by Dr Karlsson 'Rationale behind the European Thyroid Association 2024 Guideline to treat the Allan-Herndon-Dudley syndrome with tiratricol?'",
+      "url": "https://doi.org/10.1530/etj-25-0256",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Grijota-Martínez 2020: MCT8 Deficiency: The Road to Therapies for a Rare Disease",
+      "url": "https://doi.org/10.3389/fnins.2020.00380",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Vancamp 2020: Monocarboxylate Transporter 8 Deficiency: Delayed or Permanent Hypomyelination?",
+      "url": "https://doi.org/10.3389/fendo.2020.00283",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Bauer 2024: Unmet patient needs in monocarboxylate transporter 8 (MCT8) deficiency: a review",
+      "url": "https://doi.org/10.3389/fped.2024.1444919",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Doeoes 2026: Peripheral manifestations of monocarboxylate transporter 8 deficiency: hepatic and skeletal muscle involvement",
+      "url": "https://doi.org/10.3389/fped.2026.1978653",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Groeneweg 2020: Disease characteristics of MCT8 deficiency: an international, retrospective, multicentre cohort study",
+      "url": "https://doi.org/10.1016/s2213-8587(20)30153-4",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "van 2023: Parent Perspectives on Complex Needs in Patients With MCT8 Deficiency: An International, Prospective, Registry Study",
+      "url": "https://doi.org/10.1210/clinem/dgad412",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "FDA label: EMCITATE",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=48d9faab-9c60-4abd-b4b9-97ffa778c944",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Allan-Herndon-Dudley syndrome is a rare X-linked genetic condition that affects how the body moves thyroid hormones. It causes low thyroid hormone in the brain, leading to severe movement and learning difficulties, while high levels in the rest of the body cause a chronic overactive state.",
+    "evidence": [
+      {
+        "src": "S12",
+        "quote": "Monocarboxylate transporter 8 (MCT8) deficiency, also known as Allan-Herndon-Dudley syndrome, is a rare X-linked disorder caused by pathogenic variants in the SLC16A2 gene. It leads to impaired transport of thyroid hormones, particularly triiodothyronine (T3) and thyroxine (T4), across the blood-brain barrier and into neural cells. Consequently, the brain experiences reduced thyroid hormone availability, resulting in central hypothyroidism and severe neurodevelopmental impairment. In contrast, peripheral tissues remain exposed to elevated circulating T3, leading to chronic peripheral thyrotoxicosis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Allan-Herndon-Dudley syndrome (AHDS) is a rare condition. It follows an X-linked recessive pattern of inheritance. The cause is inactivating mutations in the SLC16A2 gene. This gene makes a protein called monocarboxylate transporter 8 (MCT8). MCT8 is a transmembrane protein. It moves thyroid hormones, T3 and T4, across cell membranes. This happens especially at the blood-brain barrier. The condition has two main features. First, severe cerebral hypothyroidism. This means low thyroid hormone levels in the brain. It leads to neurodevelopmental delay. Second, chronic peripheral thyrotoxicosis. This is high thyroid hormone activity in the body. It is caused by elevated serum T3 levels.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Allan-Herndon-Dudley syndrome is a rare disease caused by inactivating mutations in the SLC16A2 gene, which encodes the monocarboxylate transporter 8 (MCT8), a transmembrane transporter specific for thyroid hormones (T3 and T4). Lack of MCT8 function produces serious neurological disturbances, most likely due to impaired transport of thyroid hormones across brain barriers during development resulting in severe brain hypothyroidism. Patients also suffer from thyrotoxicity in other organs due to the presence of a high concentration of T3 in the serum."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on alleviating the peripheral thyrotoxicosis, as no therapy has yet been shown to reverse the established neurological deficits. Tiratricol (Emcitate) is a thyroid hormone receptor agonist approved for this purpose, which normalizes serum T3 levels.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Tiratricol has demonstrated clinical efficacy on the thyrotoxicosis part of the syndrome, by normalizing serum triiodothyronine levels. Importantly though, no treatment, including tiratricol, has been shown to improve neuromotor and neurocognitive development in children with MCT8 deficiency."
+        },
+        {
+          "src": "S22",
+          "quote": "EMCITATE is a thyroid hormone receptor agonist indicated for the treatment of peripheral thyrotoxicosis in adults and pediatric patients with monocarboxylate transporter 8 (MCT8) deficiency (Allan-Herndon-Dudley syndrome)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "AHDS (ORPHA:59) is an ultra-rare disorder with an estimated prevalence lower than 1 case per million."
+        }
+      ],
+      "value": "<1 per million"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        }
+      ],
+      "value": "X-linked recessive"
+    },
+    {
+      "text": "Thyroid Profile",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "AHDS patients have a characteristic thyroid profile with elevated plasma T3 levels (peripheral hyperthyroidism), low T4 and normal or slightly elevated TSH with a free T3/T4 ratio greater than 0.75."
+        }
+      ],
+      "value": "High T3, low T4"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the SLC16A2 gene leads to a non-functional MCT8 protein, which is responsible for moving thyroid hormones into cells.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Allan-Herndon-Dudley syndrome is a rare disease caused by inactivating mutations in the SLC16A2 gene, which encodes the monocarboxylate transporter 8 (MCT8), a transmembrane transporter specific for thyroid hormones (T3 and T4)."
+        }
+      ]
+    },
+    {
+      "text": "Without MCT8, thyroid hormones cannot enter the developing brain, leading to a state of cerebral hypothyroidism that disrupts normal neural development.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Lack of MCT8 function produces serious neurological disturbances, most likely due to impaired transport of thyroid hormones across brain barriers during development resulting in severe brain hypothyroidism."
+        }
+      ]
+    },
+    {
+      "text": "Meanwhile, high levels of T3 build up in the blood and affect other organs, causing a chronic state of peripheral thyrotoxicosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients also suffer from thyrotoxicity in other organs due to the presence of a high concentration of T3 in the serum."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth, some babies may have decreased fetal movement.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Decreased fetal movement: Occasional (29-5%)."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Antenatal"
+    },
+    {
+      "text": "In later childhood and adolescence, neurological functions generally do not improve with age.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The few motor and cognitive abilities of patients did not improve with age, as evidenced by the absence of significant correlations between biological age and scores on the Gross Motor Function Measure-88 and Bayley Scales of Infant Development III."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "Skeletal muscle atrophy and low body mass are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Skeletal muscle atrophy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Decreased body mass index: Frequent (79-30%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "Recurrent respiratory infections are a frequent feature of this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Recurrent respiratory infections: Frequent (79-30%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often delayed because the symptoms are not unique to this condition and the specific blood test for T3 is not always performed.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Diagnostic delay may also be attributed to other factors, including the complex symptomology of MCT8 deficiency only becoming apparent several months after birth and pathognomonic serum triiodothyronine (T3) testing not being routinely performed."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be mistaken for other white matter disorders. A high free T3 to T4 ratio in the blood is a key biochemical clue.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "AHDS is occasionally misdiagnosed as another WM disorder."
+        },
+        {
+          "src": "S4",
+          "quote": "AHDS patients have a characteristic thyroid profile with elevated plasma T3 levels (peripheral hyperthyroidism), low T4 and normal or slightly elevated TSH with a free T3/T4 ratio greater than 0.75."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Allan-Herndon-Dudley syndrome can be mistaken for Pelizaeus-Merzbacher Disease (PMD), another condition that affects the myelin in the brain. However, PMD is caused by mutations in the PLP1 gene, and genetic testing can distinguish between the two.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "An example is Pelizaeus-Merzbacher Disease (PMD) most often caused by duplications in the PLP1 gene that encodes two primary components of myelin. In PMD, brain regions are permanently hypomyelinated and patients suffer from muscle hypotonia, ataxia, and speech problems. However, 11% of patients originally diagnosed with PMD had mutations in the SLC16A2 gene, indicating WM status itself is insufficient as a diagnostic marker."
+        }
+      ],
+      "name": "Pelizaeus-Merzbacher Disease"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Tiratricol (Emcitate) is a thyroid hormone receptor agonist used to treat the peripheral thyrotoxicosis associated with MCT8 deficiency.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "EMCITATE is a thyroid hormone receptor agonist indicated for the treatment of peripheral thyrotoxicosis in adults and pediatric patients with monocarboxylate transporter 8 (MCT8) deficiency (Allan-Herndon-Dudley syndrome)."
+        },
+        {
+          "src": "S2",
+          "quote": "Tiratricol has demonstrated clinical efficacy on the thyrotoxicosis part of the syndrome, by normalizing serum triiodothyronine levels."
+        }
+      ],
+      "name": "Tiratricol (Emcitate)",
+      "use": "Peripheral thyrotoxicosis",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Block-replacement therapy using propylthiouracil (PTU) and levothyroxine has been used to manage the thyroid profile. While it can normalize TSH and reduce T3, it has not been shown to improve neurological outcomes and PTU carries a risk of serious liver damage.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "a block-replacement therapy consisting of the administration of propylthiouracil (PTU; an antithyroid drug that also inhibits type 1 deiodinase (DIO1), which transforms T4 into T3) together with LT4, decreased endogenous production of THs and prevented the conversion of LT4 into T3. This therapy normalized TSH levels and significantly decreased serum T3, which was reflected in an improvement in body mass index and a reduction in heart rate. However, none of the patients experienced any improvement at the psychomotor level."
+        },
+        {
+          "src": "S3",
+          "quote": "As it can cause unpredictable hepatotoxicity, which can be fatal, the 2022 European Thyroid Association Guideline for the management of paediatric Graves' disease recommends against the use of PTU in this context."
+        }
+      ],
+      "name": "Propylthiouracil (PTU) and Levothyroxine",
+      "use": "Thyroid profile management",
+      "watch": "PTU can cause unpredictable and potentially fatal liver damage (hepatotoxicity). It does not improve neurological symptoms.",
+      "standing": "In use"
+    },
+    {
+      "text": "DITPA has been tried in small groups of patients. It can bring T3 and TSH levels back to normal, but it has not yet been shown to clearly improve how the nervous system works. In four patients, DITPA brought T3 and TSH back to normal. Unlike in mice, it also raised T4 levels to the lower end of the normal range in the blood and reduced the heart rate. However, these patients showed no improvement, or only a very small one, in their neurological performance when tested with the Bayley-III scale.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The administration of DITPA in four patients normalized T3 and TSH and, unlike in mice, increased the levels of T4 to the lower normal range in serum, decreasing also the cardiac rhythm. However, no improvement, or very small, was found in the neurological performance of these patients when they were assessed with the Bayley-III scale."
+        }
+      ],
+      "name": "DITPA",
+      "use": "Thyroid profile",
+      "watch": "No significant improvement in neurological performance has been observed in the small number of patients studied.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Levothyroxine, also called T4, has been given to people with this condition, sometimes together with another medicine called propylthiouracil. In one person who had their thyroid gland removed and then took levothyroxine, the blood thyroid hormone pattern stayed the same as in people who were not treated, and this pattern is linked to problems from the overactive thyroid state in the body's tissues. A combination of propylthiouracil and levothyroxine improved blood thyroid tests, but it did not bring any statistically significant change in metabolic or body measurements, and propylthiouracil can cause unpredictable liver damage that can be fatal, so the guideline says it should be used with great caution.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The authors showed that, following thyroidectomy, replacement with levothyroxine in a dosage sufficient to normalize TSH concentrations was associated with persistently low (F)T4 together with raised serum T3 concentrations. This thyroid hormone profile is not different from untreated patients and is known to be associated with adverse sequelae due to the thyrotoxic status of peripheral tissues."
+        },
+        {
+          "src": "S3",
+          "quote": "Furthermore, although treating patients with MCT8 deficiency with a combination of propylthiouracil (PTU) to inhibit DIO1 activity and levothyroxine improves their thyroid function tests, no statistically significant changes in metabolic and anthropometric outcomes were seen. As it can cause unpredictable hepatotoxicity, which can be fatal, the 2022 European Thyroid Association Guideline for the management of paediatric Graves’ disease recommends against the use of PTU in this context. For this reason, in the current guideline, we have suggested that PTU and thyroxine can be used in MCT8 deficiency, but with great caution."
+        },
+        {
+          "src": "S4",
+          "quote": "This treatment suppressed TSH and restored T4; however, it further increased T3 serum levels, worsening the hyperthyroidism in extracerebral tissues, and did not improve the patient’s neurological impairments."
+        }
+      ],
+      "name": "Levothyroxine",
+      "use": "given to people with this condition, sometimes together with propylthiouracil",
+      "watch": "in one person it worsened the overactive thyroid state in the body's tissues and did not improve neurological problems; the combination with propylthiouracil can cause unpredictable liver damage that can be fatal",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an X-linked recessive pattern. This means it is caused by a mutation on the X chromosome and almost exclusively affects boys.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        },
+        {
+          "src": "S5",
+          "quote": "The Allan-Herndon-Dudley Syndrome (AHDS, OMIM #300523) is a very rare, X-linked psychomotor disability syndrome first described in 1944, almost exclusively affecting boys."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    },
+    {
+      "text": "This condition is inherited in an X-linked recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        }
+      ],
+      "q": "What are the chances of having another child with this condition?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Daily care challenges include feeding difficulties, limited motor skills, and sleeping problems.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Difficulties in daily life care were mostly related to feeding and nutritional status (17/33 patients), limited motor skills (12/33 patients), and sleeping (11/33 patients)."
+        }
+      ],
+      "title": "Daily care and nutrition"
+    },
+    {
+      "text": "A team of different specialists is essential to give the best support to patients and their caregivers.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "For patients with MCT8 deficiency, multidisciplinary team care is vital to optimize the support provided to patients and their caregivers."
+        }
+      ],
+      "title": "Medical management"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is myelination in the brain delayed or permanent?",
+      "a": {
+        "text": "Some studies suggest that myelination is delayed and can improve slowly over time.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "The majority of individual case studies reported delayed myelination, that was restored later in life."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies, including post-mortem exams and high-resolution MRIs, suggest that the myelin deficiency is permanent, with subtle abnormalities remaining even in adolescence.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "In contrast, post-mortem studies and high-resolution MRIs detected WM (micro-) abnormalities throughout adolescence, suggesting permanent hypomyelination."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific blood tests can help confirm the thyroid profile associated with this condition?",
+        "How can we ensure that genetic testing is done to look for mutations in the SLC16A2 gene?",
+        "What are the signs that we should look for that might indicate this condition in a young child?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the benefits and risks of using tiratricol to manage the peripheral thyrotoxicosis?",
+        "How will we monitor for side effects like changes in heart rate or blood pressure during treatment?",
+        "Are there any clinical trials for new treatments that we could consider for our child?"
+      ]
+    },
+    {
+      "when": "Daily Life",
+      "qs": [
+        "What kind of dietary support can help manage the underweight status and feeding difficulties?",
+        "How can we best support our child's development and learning at home and at school?",
+        "What kind of regular check-ups are needed to monitor for respiratory and cardiovascular issues?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known whether the specific type of mutation in the MCT8 gene is linked to the severity of the myelin deficiency.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is unknown whether the mutation within the MCT8 is linked to the severity of the myelin deficiency."
+        }
+      ]
+    },
+    {
+      "text": "So far, in animal studies, no one has checked the long-term effects of giving a thyroid hormone copy. It is also unknown if fixing problems at the cell level leads to better function and behaviour, especially better myelination.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Currently, in animal models there are no evaluations of long-term effects following administration of a TH analogue, nor whether rescuing effects at the cellular level translate into improved functional and behavioral outcomes directly related to improved myelination."
+        }
+      ]
+    }
+  ]
+}

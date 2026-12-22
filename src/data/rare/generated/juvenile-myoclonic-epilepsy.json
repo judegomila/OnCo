@@ -1,0 +1,740 @@
+{
+  "orpha": "307",
+  "slug": "juvenile-myoclonic-epilepsy",
+  "name": "Juvenile myoclonic epilepsy",
+  "synonyms": [
+    "JME",
+    "Juvenile myoclonus epilepsy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:307",
+      "url": "https://www.orpha.net/en/disease/detail/307",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Crespel 2013: Management of juvenile myoclonic epilepsy",
+      "url": "https://doi.org/10.1016/j.yebeh.2013.01.001",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Brodie 2016: Modern management of juvenile myoclonic epilepsy",
+      "url": "https://doi.org/10.1080/14737175.2016.1179113",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Sharpe 1995: Juvenile myoclonic epilepsy: diagnosis, management and outcome",
+      "url": "https://doi.org/10.5694/j.1326-5377.1995.tb138476.x",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Welty 2006: Juvenile myoclonic epilepsy: epidemiology, pathophysiology, and management",
+      "url": "https://doi.org/10.2165/00148581-200608050-00003",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Liu 2026: Juvenile myoclonic epilepsy as a spectrum disorder: mechanisms of drug resistance and precision management",
+      "url": "https://doi.org/10.3389/fneur.2026.1802052",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Baykan 2017: Juvenile myoclonic epilepsy as a spectrum disorder: A focused review",
+      "url": "https://doi.org/10.1016/j.seizure.2017.05.011",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Santos 2017: Genetic susceptibility in Juvenile Myoclonic Epilepsy: Systematic review of genetic association studies",
+      "url": "https://doi.org/10.1371/journal.pone.0179629",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Xu 2018: Juvenile myoclonic epilepsy and sleep",
+      "url": "https://doi.org/10.1016/j.yebeh.2017.11.008",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Gilsoul 2019: Subtle Brain Developmental Abnormalities in the Pathogenesis of Juvenile Myoclonic Epilepsy",
+      "url": "https://doi.org/10.3389/fncel.2019.00433",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Yacubian 2017: Juvenile myoclonic epilepsy: Challenges on its 60th anniversary",
+      "url": "https://doi.org/10.1016/j.seizure.2016.09.005",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Pietrafusa 2021: Juvenile myoclonic epilepsy: Long-term prognosis and risk factors",
+      "url": "https://doi.org/10.1016/j.braindev.2021.02.005",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Smith 2020: Meta-analysis of response inhibition in juvenile myoclonic epilepsy",
+      "url": "https://doi.org/10.1016/j.yebeh.2020.107038",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Kim 2017: Grey and White Matter Alterations in Juvenile Myoclonic Epilepsy: A Comprehensive Review",
+      "url": "https://doi.org/10.14581/jer.17013",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Serafini 2019: Treatment of Juvenile Myoclonic Epilepsy in Patients of Child-Bearing Potential",
+      "url": "https://doi.org/10.1007/s40263-018-00602-2",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Wandschneider 2014: Motor co-activation in siblings of patients with juvenile myoclonic epilepsy: an imaging endophenotype?",
+      "url": "https://doi.org/10.1093/brain/awu175",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Specchio 2006: Open label, long-term, pragmatic study on levetiracetam in the treatment of juvenile myoclonic epilepsy",
+      "url": "https://doi.org/10.1016/j.eplepsyres.2006.05.013",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Bartolini 2014: Abnormal response to photic stimulation in juvenile myoclonic epilepsy: an EEG-fMRI study",
+      "url": "https://doi.org/10.1111/epi.12634",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Specchio 2008: Effects of levetiracetam on EEG abnormalities in juvenile myoclonic epilepsy",
+      "url": "https://doi.org/10.1111/j.1528-1167.2007.01523.x",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Ertem 2017: Exploring psychiatric comorbidities and their effects on quality of life in patients with temporal lobe epilepsy and juvenile myoclonic epilepsy",
+      "url": "https://doi.org/10.1111/pcn.12499",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Biton 2005: Topiramate in patients with juvenile myoclonic epilepsy",
+      "url": "https://doi.org/10.1001/archneur.62.11.1705",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Schneider-von 2014: Clinical predictors of the long-term social outcome and quality of life in juvenile myoclonic epilepsy: 20-65 years of follow-up",
+      "url": "https://doi.org/10.1111/epi.12491",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Vijai 2003: Clinical characteristics of a South Indian cohort of juvenile myoclonic epilepsy probands",
+      "url": "https://doi.org/10.1016/s1059-1311(03)00049-9",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Levisohn 2007: Topiramate or valproate in patients with juvenile myoclonic epilepsy: a randomized open-label comparison",
+      "url": "https://doi.org/10.1016/j.yebeh.2007.03.003",
+      "kind": "study"
+    },
+    "S33": {
+      "label": "NCT07945652: Portable Absence Seizure Detection Using Smart Earbuds",
+      "url": "https://clinicaltrials.gov/study/NCT07945652",
+      "kind": "trial"
+    },
+    "S35": {
+      "label": "FDA label: Levetiracetam",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0081f751-e2e5-4d28-9053-306accab3561",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Juvenile myoclonic epilepsy is a genetic epilepsy that usually starts in the teenage years. It causes brief muscle jerks, often in the arms, and can lead to full-body convulsions. It is a lifelong condition that is usually well controlled with medication.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Juvenile myoclonic epilepsy (JME) is a common genetic epilepsy syndrome usually presenting in adolescence and characterized by myoclonic jerks, predominately in the arms, associated with tonic-clonic seizures and less often generalized absences."
+      },
+      {
+        "src": "S2",
+        "quote": "Juvenile myoclonic epilepsy (JME) is a common form of epilepsy and a fairly lifelong disorder that may significantly lower a patient's expectations and potential for a full life. Luckily, it is also a highly treatable disorder, and up to 85% of patients with JME will enjoy satisfactory seizure control."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Juvenile myoclonic epilepsy is a common genetic epilepsy syndrome that typically begins in adolescence. It is characterized by myoclonic jerks, primarily in the arms, and is often associated with generalized tonic-clonic seizures and, less frequently, generalized absences. The condition is considered a lifelong disorder, though it is highly treatable.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Juvenile myoclonic epilepsy (JME) is a common genetic epilepsy syndrome usually presenting in adolescence and characterized by myoclonic jerks, predominately in the arms, associated with tonic-clonic seizures and less often generalized absences."
+        },
+        {
+          "src": "S2",
+          "quote": "Juvenile myoclonic epilepsy (JME) is a common form of epilepsy and a fairly lifelong disorder that may significantly lower a patient's expectations and potential for a full life. Luckily, it is also a highly treatable disorder, and up to 85% of patients with JME will enjoy satisfactory seizure control."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis of JME relies on clinical history and electroencephalogram (EEG) findings. A hallmark of the condition is the presence of early-morning myoclonic jerks, which are frequently missed if not specifically asked about, leading to substantial delays in diagnosis. EEG often shows polyspike wave complexes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A diagnosis of JME is made using the clinical history and EEG findings."
+        },
+        {
+          "src": "S5",
+          "quote": "There was a substantial delay in the diagnosis of juvenile myoclonic epilepsy because the symptom of early-morning myoclonus was not specifically sought."
+        },
+        {
+          "src": "S1",
+          "quote": "EEG with polyspike wave complexes: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Sodium valproate is widely regarded as the most efficacious drug for juvenile myoclonic epilepsy. Its use is now severely restricted in women of childbearing potential because it is considered unsafe for the fetus. Alternatives include levetiracetam, topiramate, zonisamide, and lamotrigine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Among anticonvulsants, valproate still stands out as the most efficacious drug, but may be poorly tolerated by some, and is considered unsafe for the fetuses of pregnant women. Alternatives have emerged in recent years, especially levetiracetam, but also topiramate, zonisamide or lamotrigine."
+        },
+        {
+          "src": "S16",
+          "quote": "The prescription of valproate is now severely restricted in women of childbearing potential but may still be considered, at the lowest possible dose and when pregnancies can be reliably planned, with temporary alternatives to valproate prescribed before fertilization."
+        }
+      ]
+    },
+    {
+      "text": "Juvenile myoclonic epilepsy is increasingly viewed as a spectrum disorder with clinical, electrophysiological, and neurobiological heterogeneity. A quarter of individuals have refractory epilepsy. Management should include intervention in lifestyle, with strict avoidance of sleep deprivation.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Increasing evidence suggests that JME represents a spectrum disorder characterized by clinical, electrophysiological, and neurobiological heterogeneity."
+        },
+        {
+          "src": "S13",
+          "quote": "JME is often regarded as a benign epileptic syndrome, although a quarter of the individuals have refractory epilepsy."
+        },
+        {
+          "src": "S2",
+          "quote": "the management of JME should also include intervention in lifestyle, with strict avoidance of sleep deprivation and the management of copathologies, including the cognitive and psychiatric problems that are often encountered."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Typical JME characteristics include: 1) the age at seizure onset between 10 and 25 years;"
+        }
+      ],
+      "value": "10 to 25 years"
+    },
+    {
+      "text": "Seizure control",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "up to 85% of patients with JME will enjoy satisfactory seizure control."
+        }
+      ],
+      "value": "Up to 85%"
+    },
+    {
+      "text": "A common brain wave test finding is polyspike wave complexes. This is seen in 99% to 80% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "EEG with polyspike wave complexes: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Polyspike-wave complexes"
+    },
+    {
+      "text": "Diagnosis delay",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "During the mean delay of 8.6 +/- 7.0 years in diagnosing JME, seizure control in the majority was poor due to inappropriate antiepileptic drug (AED) therapy."
+        }
+      ],
+      "value": "Mean 8.6 years"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Genes can make a person more likely to get this condition. So far, six genes with harmful changes are seen as major risk factors. These are GABRA1, GABRD, EFHC1, BRD2, CASR, and ICK. They cover only a small part of the world’s population.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "To date, only six genes harboring pathogenic variants (GABRA1, GABRD, EFHC1, BRD2, CASR, and ICK) with Mendelian and complex inheritance and covering a limited proportion of the world population, are considered as major susceptibility alleles for JME."
+        }
+      ]
+    },
+    {
+      "text": "Neuroimaging studies suggest that juvenile myoclonic epilepsy is a predominantly thalamofrontal network epilepsy, challenging the traditional concept of it as a generalized epilepsy.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Converging evidence from neuroimaging studies strongly suggests that JME is a predominantly thalamofrontal network epilepsy, challenging the traditional concept of JME as a generalized epilepsy."
+        }
+      ]
+    },
+    {
+      "text": "Juvenile myoclonic epilepsy is a type of epilepsy that runs in families. It is a generalised epilepsy, meaning it affects both sides of the brain. It is not caused by a known brain injury or disease. People with it often have sudden muscle jerks. These jerks often happen when the brain is working hard, such as when concentrating.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Juvenile myoclonic epilepsy is a heritable idiopathic generalized epilepsy syndrome, characterized by myoclonic jerks and frequently triggered by cognitive effort."
+        }
+      ]
+    },
+    {
+      "text": "The abnormal electrical activity can also lead to generalized tonic-clonic seizures and, in some cases, absence seizures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Juvenile myoclonic epilepsy (JME) is a common genetic epilepsy syndrome usually presenting in adolescence and characterized by myoclonic jerks, predominately in the arms, associated with tonic-clonic seizures and less often generalized absences."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Febrile seizures may occur occasionally in childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Febrile seizure (within the age range of 3 months to 6 years): Occasional (29-5%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "This is the most common age for the onset of myoclonic jerks and tonic-clonic seizures, typically between 10 and 25 years.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Typical JME characteristics include: 1) the age at seizure onset between 10 and 25 years;"
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    },
+    {
+      "text": "After decades from the clinical onset, a third of patients may be able to stop medication.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "6) after decades from the clinical onset, a possibility to be off medications for a third of the patients, and 7) several prognostic factors."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition is associated with subtle abnormalities in the thalamus and frontal cortex, as well as disrupted white matter tracts. These changes are present at the time of seizure onset.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Quantitative voxel-based morphometry (VBM) revealed abnormalities of gray matter (GM) volumes in cortical (frontal and parietal) and subcortical structures (thalamus, putamen, and hippocampus)."
+        },
+        {
+          "src": "S11",
+          "quote": "Magnetic resonance imaging (MRI) further unveiled anomalies in both GM and WM structures that were already present at the time of seizure onset."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Myoclonic jerks most commonly affect the arms and often occur in the morning.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Juvenile myoclonic epilepsy (JME) is a common genetic epilepsy syndrome usually presenting in adolescence and characterized by myoclonic jerks, predominately in the arms, associated with tonic-clonic seizures and less often generalized absences."
+        },
+        {
+          "src": "S1",
+          "quote": "Morning myoclonic jerks: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "Abnormalities in eye movement are frequent, and photosensitivity (seizures triggered by flashing lights) is an occasional feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of eye movement: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Photosensitive tonic-clonic seizures: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors diagnose juvenile myoclonic epilepsy using the patient's history and brain wave test results. It is very important to ask specifically about jerks in the early morning. If this symptom is not specifically sought, the diagnosis can be substantially delayed.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A diagnosis of JME is made using the clinical history and EEG findings."
+        },
+        {
+          "src": "S5",
+          "quote": "There was a substantial delay in the diagnosis of juvenile myoclonic epilepsy because the symptom of early-morning myoclonus was not specifically sought."
+        }
+      ]
+    },
+    {
+      "text": "The brain wave test usually shows generalized spike-wave discharges. Polyspike-wave complexes are a very frequent finding, seen in 99% to 80% of cases. Photosensitivity is also common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "EEG with polyspike wave complexes: Very frequent (99-80%)."
+        },
+        {
+          "src": "S20",
+          "quote": "Interictal electroencephalography (EEG) displays 3-6 Hz spike/polyspike and wave pattern. Photosensitivity is common."
+        }
+      ]
+    },
+    {
+      "text": "The condition is frequently under-recognized or misdiagnosed. In one study, only 3.3% of patients carried the correct diagnostic label at referral, with the main reason being the failure to elicit a history of myoclonic jerks.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is officially classified as a type of idiopathic generalized epilepsy and is often under-recognized or misdiagnosed."
+        },
+        {
+          "src": "S28",
+          "quote": "At referral, only six (3.3%) patients carried the diagnostic label of JME, default in diagnosis resulted from failure to elicit the history of myoclonic jerks by the referring physicians."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "A key feature of juvenile myoclonic epilepsy is myoclonic jerks. In the triad of myoclonia, generalized tonic-clonic seizures, and absences, only myoclonia is a mandatory criterion for the diagnosis.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "2) the triad of myoclonia, generalized tonic-clonic seizures, and absences, of which only myoclonia is a mandatory criterion;"
+        }
+      ],
+      "name": "Juvenile myoclonic epilepsy"
+    },
+    {
+      "text": "Absence seizures can happen in juvenile myoclonic epilepsy. They are also a main feature of childhood absence epilepsy, as typical absence seizures are the hallmark of idiopathic generalized epilepsy syndromes including childhood absence epilepsy, juvenile absence epilepsy, and juvenile myoclonic epilepsy.",
+      "evidence": [
+        {
+          "src": "S33",
+          "quote": "Typical absence seizures are the hallmark of idiopathic generalized epilepsy syndromes (CAE, JAE, JME) but are frequently underreported in patient diaries."
+        }
+      ],
+      "name": "Childhood absence epilepsy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Sodium valproate is seen as the first choice for juvenile myoclonic epilepsy. It can give complete seizure control in a majority of cases, 63% in one group of 30 people. But it is considered unsafe for the fetuses of pregnant women. Its use is now severely restricted in women of childbearing potential.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "most experts regard sodium valproate as drug of first choice."
+        },
+        {
+          "src": "S5",
+          "quote": "Sodium valproate is the drug of choice, producing absolute seizure control in 63% of cases (19/30)."
+        },
+        {
+          "src": "S2",
+          "quote": "is considered unsafe for the fetuses of pregnant women."
+        },
+        {
+          "src": "S16",
+          "quote": "The prescription of valproate is now severely restricted in women of childbearing potential but may still be considered, at the lowest possible dose and when pregnancies can be reliably planned, with temporary alternatives to valproate prescribed before fertilization."
+        }
+      ],
+      "name": "Sodium valproate",
+      "use": "First-line treatment for JME",
+      "watch": "Unsafe for the fetuses of pregnant women; use is restricted in women of childbearing potential.",
+      "standing": "In use"
+    },
+    {
+      "text": "Levetiracetam is an antiepileptic medicine used alongside other treatments for myoclonic seizures in juvenile myoclonic epilepsy. One open-label study suggests it may be effective and well tolerated in resistant cases, or may be a reasonable alternative to valproate in newly diagnosed patients. It appeared to reduce epileptiform brain wave abnormalities and suppress the photosensitive response in patients with juvenile myoclonic epilepsy.",
+      "evidence": [
+        {
+          "src": "S35",
+          "quote": "1.2 Myoclonic Seizures in Patients with Juvenile Myoclonic Epilepsy Levetiracetam tablets USP are indicated as adjunctive therapy in the treatment of myoclonic seizures in adults and adolescents 12 years of age and older with juvenile myoclonic epilepsy."
+        },
+        {
+          "src": "S19",
+          "quote": "This open-label study suggests levetiracetam may be effective and well tolerated in resistant cases of JME or may become a reasonable alternative to valproate in newly diagnosed patients."
+        },
+        {
+          "src": "S22",
+          "quote": "Levetiracetam appeared to be effective in decreasing epileptiform EEG abnormalities, and suppressing the PPR in JME patients."
+        },
+        {
+          "src": "S35",
+          "quote": "Psychiatric Symptoms: Behavioral abnormalities including psychotic symptoms, suicidal ideation, irritability, and aggressive behavior have been observed."
+        },
+        {
+          "src": "S35",
+          "quote": "Pregnancy: Plasma levels of levetiracetam may be decreased and therefore need to be monitored closely during pregnancy."
+        }
+      ],
+      "name": "Levetiracetam",
+      "use": "Adjunctive therapy for myoclonic seizures in people with juvenile myoclonic epilepsy aged 12 and over",
+      "watch": "May cause behavioral abnormalities, including aggression and irritability. Plasma levels may decrease during pregnancy.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Lamotrigine is a suitable alternative, especially if side effects happen with valproate. But it may make juvenile myoclonic epilepsy worse, with pro-myoclonic effects. Also, the estrogen in oral contraceptives can lower lamotrigine levels by over 50%. This puts patients at risk of more seizures.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Lamotrigine is the most suitable alternative."
+        },
+        {
+          "src": "S16",
+          "quote": "However, lamotrigine may have the potential to aggravate JME, with promyoclonic effects."
+        },
+        {
+          "src": "S16",
+          "quote": "Patients with JME taking oral contraceptive should be counselled on the fact that the estrogenic component can reduce concentrations of lamotrigine by over 50%, putting patients at risk of increased seizures."
+        }
+      ],
+      "name": "Lamotrigine",
+      "use": "Alternative treatment for JME",
+      "watch": "May aggravate JME with pro-myoclonic effects. Concentration can be reduced by oral contraceptives.",
+      "standing": "In use"
+    },
+    {
+      "text": "Topiramate is a broad-spectrum drug. It has been shown to be an effective option for juvenile myoclonic epilepsy. Preliminary findings suggest it may be an effective, well-tolerated alternative to valproate. But this needs to be checked in a double-blind trial.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "As a broad-spectrum agent, topiramate is an effective option for patients with juvenile myoclonic epilepsy."
+        },
+        {
+          "src": "S29",
+          "quote": "Our preliminary findings that topiramate may be an effective, well-tolerated alternative to valproate warrant validation in a double-blind trial."
+        }
+      ],
+      "name": "Topiramate",
+      "use": "Alternative therapy for JME",
+      "watch": "The evidence is from small or pilot studies.",
+      "standing": "In use"
+    },
+    {
+      "text": "Carbamazepine, oxcarbazepine, and phenytoin must be avoided in juvenile myoclonic epilepsy. Some commonly used seizure medicines, especially carbamazepine and oxcarbazepine, can make seizures worse. In some patients, lamotrigine can also do this.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Carbamazepine, oxcarbazepine and phenytoin must be avoided."
+        },
+        {
+          "src": "S2",
+          "quote": "One should not forget the potential aggravation induced not only by some commonly used anticonvulsants, especially carbamazepine and oxcarbazepine, but also, in some patients, by lamotrigine."
+        }
+      ],
+      "name": "Carbamazepine, oxcarbazepine, phenytoin",
+      "use": "Contraindicated in JME",
+      "watch": "Can exacerbate seizures.",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Lifestyle interventions, particularly the strict avoidance of sleep deprivation, are an essential component of management. This is important because most patients with poor seizure control had provoked seizures only.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the management of JME should also include intervention in lifestyle, with strict avoidance of sleep deprivation and the management of copathologies, including the cognitive and psychiatric problems that are often encountered."
+        },
+        {
+          "src": "S5",
+          "quote": "Most patients with poor seizure control had provoked seizures only, emphasising the importance of lifestyle in management."
+        }
+      ],
+      "name": "Lifestyle management",
+      "use": "To prevent seizure provocation",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Juvenile myoclonic epilepsy has a strong genetic part. It is seen as a multigenic or multifactorial condition. Several genes, including EFHC1, GABRA1, and GABRD, have been found as major risk factors. But the exact gene changes that raise the risk are still unclear. In most cases, it does not follow a simple single-gene inheritance pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial."
+        },
+        {
+          "src": "S11",
+          "quote": "To date, only six genes harboring pathogenic variants (GABRA1, GABRD, EFHC1, BRD2, CASR, and ICK) with Mendelian and complex inheritance and covering a limited proportion of the world population, are considered as major susceptibility alleles for JME."
+        },
+        {
+          "src": "S9",
+          "quote": "Thus, despite intense research evidence established, specific genetic variants in JME susceptibility remain inconclusive."
+        }
+      ],
+      "q": "What is the chance of my child developing JME?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Managing juvenile myoclonic epilepsy in women who could become pregnant is a treatment challenge. The risk and benefit for the mother and baby must be weighed when choosing a drug. Alternatives like lamotrigine and levetiracetam are comparatively safer. But their blood levels can fall a lot during pregnancy, so dose changes may be needed. Planned pregnancy is recommended.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Pregnancy is a therapeutic challenge, and the risk/benefit ratio for the mother and fetus must be considered when choosing the appropriate drug."
+        },
+        {
+          "src": "S16",
+          "quote": "Lamotrigine (< 325 mg daily in the European Registry of Antiepileptic Drugs in Pregnancy) and levetiracetam seem to be comparatively safer in pregnancy than other AEDs, especially topiramate and valproate."
+        },
+        {
+          "src": "S16",
+          "quote": "Plasma concentration of lamotrigine and levetiracetam decreases significantly during pregnancy, and dosage adjustments may be necessary."
+        },
+        {
+          "src": "S16",
+          "quote": "The management of JME in WWE should include lifestyle interventions, with avoidance of sleep deprivation, and planned pregnancy."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Thinking problems are common in JME. These can include acting without thinking. This can affect relationships and how people get on in life. Other mental health problems are also common. These can make quality of life worse.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "3) cognitive dysfunction that may have impact on interpersonal relationships and social outcome;"
+        },
+        {
+          "src": "S14",
+          "quote": "We confirm that reduced response inhibition is a consistently observed homogeneous trait in patients with JME."
+        },
+        {
+          "src": "S23",
+          "quote": "Our study suggests that comorbid psychiatric disorders negatively affect patients' QOL regardless of seizure syndrome."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Seizure freedom is associated with better social adjustment, occupational integration, and quality of life. Conversely, a high seizure burden, particularly from frequent or late-onset tonic-clonic seizures, can decrease employability and increase the risk of employment disability.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "Early and long-term seizure freedom improves both social adjustment (p = 0.02) and occupational integration (p = 0.02) and associates with a better QoL (odds ratio [OR] 2.25)."
+        },
+        {
+          "src": "S26",
+          "quote": "the occurrence of frequent and/or late onset generalized tonic-clonic seizures increases the risk of concomitant diseases (p = 0.05) and lifelong AED treatment (p = 0.03), decreases the patient's employability (p = 0.02), increases the rate of employment disability pension (p = 0.05), and considerably increases public/social spending."
+        }
+      ],
+      "title": "Work and social life"
+    },
+    {
+      "text": "Juvenile myoclonic epilepsy is a sleep-related epilepsy syndrome. The management of juvenile myoclonic epilepsy should include intervention in lifestyle, with strict avoidance of sleep deprivation.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Juvenile myoclonic epilepsy (JME) is a sleep-related epilepsy syndrome, and only a few studies have addressed the relationship between JME and sleep disorders."
+        },
+        {
+          "src": "S2",
+          "quote": "the management of JME should also include intervention in lifestyle, with strict avoidance of sleep deprivation"
+        }
+      ],
+      "title": "Sleep"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is JME a homogeneous or a spectrum disorder?",
+      "a": {
+        "text": "Some sources say juvenile myoclonic epilepsy is a common type of epilepsy. They say it is very treatable. But it can be a lifelong condition that may lower a person’s hopes and life chances. Still, up to 85% of people with it can get good control of their seizures.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Juvenile myoclonic epilepsy (JME) is a common form of epilepsy and a fairly lifelong disorder that may significantly lower a patient's expectations and potential for a full life. Luckily, it is also a highly treatable disorder, and up to 85% of patients with JME will enjoy satisfactory seizure control."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say juvenile myoclonic epilepsy is a range of conditions. They say it varies a lot in symptoms, brain wave test results, and biology. They also say a large number of people do not stay free of seizures over time. This challenges the idea that it is always mild.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "Increasing evidence suggests that JME represents a spectrum disorder characterized by clinical, electrophysiological, and neurobiological heterogeneity."
+          },
+          {
+            "src": "S7",
+            "quote": "However, a substantial proportion of patients do not achieve sustained seizure freedom, challenging this concept of benignity."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "Could my child's morning jerks be a sign of juvenile myoclonic epilepsy?",
+        "What specific tests, like an EEG, are needed to confirm the diagnosis?",
+        "How can we make sure the diagnosis is not missed or delayed?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the benefits and risks of the recommended medication for my child?",
+        "Are there any lifestyle changes, like sleep habits, that are especially important?",
+        "What should we do if the medication causes side effects?"
+      ]
+    },
+    {
+      "when": "Long-term outlook",
+      "qs": [
+        "Is it possible for my child to stop medication in the future?",
+        "How might this condition affect my child's education, work, or driving?",
+        "What support is available for the emotional or social challenges that might come up?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact way JME works in the body has not been clearly defined. The reasons for the differences within the condition are only partly known.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Based upon genetic associations, there may be multiple pathophysiologic mechanisms for the disorder; the pathophysiology has not been clearly defined."
+        },
+        {
+          "src": "S8",
+          "quote": "The causes of the existing variance are only partially known yet."
+        }
+      ]
+    },
+    {
+      "text": "Despite a lot of research, the specific genetic changes that make someone more likely to get JME are still not clear.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Thus, despite intense research evidence established, specific genetic variants in JME susceptibility remain inconclusive."
+        }
+      ]
+    }
+  ]
+}

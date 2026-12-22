@@ -1,0 +1,718 @@
+{
+  "orpha": "661",
+  "slug": "congenital-central-hypoventilation-syndrome",
+  "name": "Congenital central hypoventilation syndrome",
+  "synonyms": [
+    "Ondine curse",
+    "Ondine syndrome",
+    "CCHS",
+    "Congenital central alveolar hypoventilation syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:661",
+      "url": "https://www.orpha.net/en/disease/detail/661",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Weese-Mayer 2010: An official ATS clinical policy statement: Congenital central hypoventilation syndrome: genetic basis, diagnosis, and management",
+      "url": "https://doi.org/10.1164/rccm.200807-1069st",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Trang 2020: Guidelines for diagnosis and management of congenital central hypoventilation syndrome",
+      "url": "https://doi.org/10.1186/s13023-020-01460-2",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Kasi 2016: Congenital central hypoventilation syndrome: diagnostic and management challenges",
+      "url": "https://doi.org/10.2147/phmt.s95054",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Bishara 2018: The genetics of congenital central hypoventilation syndrome: clinical implications",
+      "url": "https://doi.org/10.2147/tacg.s140629",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Khayat 2017: Intelligent volume-assured pressured support (iVAPS) for the treatment of congenital central hypoventilation syndrome",
+      "url": "https://doi.org/10.1007/s11325-017-1478-5",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Maloney 2020: Pregnancy in congenital central hypoventilation syndrome",
+      "url": "https://doi.org/10.1016/j.ajogmf.2020.100237",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Congenital central hypoventilation syndrome is a rare condition in which the brain's automatic control of breathing fails. It also affects the autonomic nervous system. Most people need lifelong breathing support.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Congenital Central Hypoventilation Syndrome (CCHS) is a rare condition characterized by an alveolar hypoventilation due to a deficient autonomic central control of ventilation and a global autonomic dysfunction."
+      },
+      {
+        "src": "S4",
+        "quote": "At present, management relies on lifelong ventilatory support and close follow up of dysautonomic progression."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "CCHS is a rare condition caused by mutations in the PHOX2B gene in most cases, leading to a failure of the brain's automatic control of breathing. The hallmark is alveolar hypoventilation, which is typically more severe during sleep than wakefulness, and a lack of ventilatory response to high carbon dioxide or low oxygen levels.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CCHS is defined as an alveolar hypoventilation due to due to a deficient autonomic central control of breathing and a global autonomic dysfunction."
+        },
+        {
+          "src": "S4",
+          "quote": "In CCHS, polysomnography shows hypoventilation (hypercapnia and hypoxemia) which is typically more severe during sleep than during wakefulness, and most severe during Quiet Sleep (or Non Rapid Eye Movement sleep, NREM) than during Active Sleep (or Rapid Eye Movement sleep, REM)."
+        },
+        {
+          "src": "S4",
+          "quote": "Abnormally low or absent ventilatory responses to hypercapnia and to hypoxia are present at both sleep and wake states."
+        },
+        {
+          "src": "S4",
+          "quote": "Paired-like homeobox 2B (PHOX2B) mutations are found in most of the patients with CCHS."
+        }
+      ]
+    },
+    {
+      "text": "The condition is part of a spectrum of autonomic nervous system dysfunction. Associated features can include Hirschsprung disease (a bowel condition) and neural crest tumors. An association between the length of the polyalanine expansion and the severity of autonomic dysfunction has been proposed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinical hallmarks of CCHS are well-described: central hypoventilation due to abnormally reduced or absent ventilatory responses to hypercapnia and hypoxia and associated manifestations of autonomic dysfunction such as Hirschsprung disease (HD) and neural crest tumours."
+        },
+        {
+          "src": "S4",
+          "quote": "An association between polyalanine expansion length and severity of autonomic dysfunction has been proposed."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis requires a PHOX2B mutation to be confirmed. While most cases are identified in the neonatal period, milder forms can present later in childhood or adulthood. A high index of suspicion is needed for unexplained hypoventilation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A PHOX2B mutation is required to confirm the diagnosis of CCHS."
+        },
+        {
+          "src": "S4",
+          "quote": "Most cases manifest in the neonatal period, but increased later-onset presentations are recognized during childhood and adulthood."
+        },
+        {
+          "src": "S2",
+          "quote": "Maintaining a high index of suspicion in cases of unexplained alveolar hypoventilation will likely identify a higher incidence of milder cases of CCHS."
+        }
+      ]
+    },
+    {
+      "text": "Management is lifelong and focuses on assisted ventilation to prevent the consequences of poor gas exchange. There is currently no medication that can replace the need for ventilation. Care is multidisciplinary.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At present, no medications have been shown to increase ventilation sufficiently and with sustained action to prevent patients with CCHS from assisted ventilation."
+        },
+        {
+          "src": "S4",
+          "quote": "Ventilatory support is for lifetime, with no attempt to wean from ventilation."
+        },
+        {
+          "src": "S4",
+          "quote": "This paper provides a state-of-the-art comprehensive description of CCHS and of the components of diagnostic evaluation and multi-disciplinary management, as well as considerations for future research."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, France: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000 (France)"
+    },
+    {
+      "text": "Respiratory insufficiency frequency",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Respiratory insufficiency: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    },
+    {
+      "text": "Autonomic nervous system abnormality frequency",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the autonomic nervous system: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    },
+    {
+      "text": "Hirschsprung disease frequency",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hirschsprung disease (HD) occurs in about 13–20% of patients with CCHS."
+        }
+      ],
+      "value": "13-20%"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Oxygen therapy alone can worsen the underlying breathing failure and lead to acidosis or coma.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Of importance, oxygen therapy alone improves oxygenation but may further aggravate hypoventilation, produce acidosis and result in coma."
+        }
+      ],
+      "sign": "Deterioration while receiving oxygen alone"
+    }
+  ],
+  "how": [
+    {
+      "text": "The brain's automatic response to high carbon dioxide or low oxygen is reduced or absent.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Abnormally low or absent ventilatory responses to hypercapnia and to hypoxia are present at both sleep and wake states."
+        }
+      ]
+    },
+    {
+      "text": "During sleep, breathing is typically worse, with lower oxygen and higher carbon dioxide levels.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In CCHS, polysomnography shows hypoventilation (hypercapnia and hypoxemia) which is typically more severe during sleep than during wakefulness"
+        }
+      ]
+    },
+    {
+      "text": "Because the person does not feel the lack of air, they do not increase their breathing effort.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients with CCHS typically have no overt clinical signs of hypoventilation, do not perceive sensations of dyspnoea, hypoxia and/or hypercapnia, and do not increase respiratory rate or effort in response to hypoxia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Neonatal period: Most cases present at birth or in the first month of life.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most cases manifest in the neonatal period, but increased later-onset presentations are recognized during childhood and adulthood."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn"
+    },
+    {
+      "text": "Infancy: Breath-holding spells may become apparent.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "breath-holding spells in infants and toddlers, often triggered by anger, fear or pain."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infant"
+    },
+    {
+      "text": "Childhood: Later-onset presentations are recognized.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "increased later-onset presentations are recognized during childhood and adulthood."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Child"
+    },
+    {
+      "text": "Adulthood: Later-onset presentations are recognized.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "increased later-onset presentations are recognized during childhood and adulthood."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adult"
+    }
+  ],
+  "body": [
+    {
+      "text": "The primary issue is the failure of the brain to drive breathing, leading to hypoventilation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CCHS is defined as an alveolar hypoventilation due to due to a deficient autonomic central control of breathing"
+        }
+      ],
+      "part": "Respiratory",
+      "name": "Lungs and Breathing"
+    },
+    {
+      "text": "The heart may experience rhythm disturbances, such as bradycardia (slow heart rate) or long pauses.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The cardiovascular problems include: i) cardiac arrhythmias due to autonomic dysfunction, including sinus node dysfunction, sinus pauses and sinus bradycardia"
+        }
+      ],
+      "part": "Cardiovascular",
+      "name": "Heart and Blood Vessels"
+    },
+    {
+      "text": "Hirschsprung disease happens in about 13 to 20% of people with CCHS.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hirschsprung disease (HD) occurs in about 13–20% of patients with CCHS."
+        }
+      ],
+      "part": "Digestive",
+      "name": "Gut and Bowel"
+    },
+    {
+      "text": "Pupillary abnormalities and eye movement issues like strabismus are frequent.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Ocular disorders are found in 46–92% of patients with CCHS. The commonest are pupillary abnormalities, convergence insufficiency, strabismus or ptosis."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "There is a risk of neural crest tumors.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Neural crest-derived tumours These tumours may occur in 3–5% of patients with CCHS."
+        }
+      ],
+      "part": "Neurological",
+      "name": "Brain and Nerves"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Comprehensive in-hospital evaluation including sleep studies, heart monitoring, and neurocognitive assessment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "biannual then annual in-hospital comprehensive evaluation with (i) physiologic studies during awake and asleep states to assess ventilatory needs during varying levels of activity and concentration, in all stages of sleep, with spontaneous breathing, and with artificial ventilation, and to assess ventilatory responsiveness to physiologic challenges while awake and asleep, (ii) 72-hour Holter monitoring, (iii) echocardiogram, (iv) evaluation of ANS dysregulation across all organ systems affected by the ANS, and (v) formal neurocognitive assessment"
+        }
+      ],
+      "organ": "Whole body",
+      "test": "Comprehensive evaluation",
+      "who": "All patients",
+      "start": "At diagnosis",
+      "repeat": "Biannual then annual"
+    },
+    {
+      "text": "Monitoring of the heart's electrical activity.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In all patients with CCHS, an annual routine ECG Holter of 48–72 h is advisable."
+        }
+      ],
+      "organ": "Heart",
+      "test": "ECG Holter",
+      "who": "All patients",
+      "start": "",
+      "repeat": "Annually"
+    },
+    {
+      "text": "Imaging to look for neural crest tumors in those at highest risk based on their genetic mutation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "imaging for neural crest tumors in individuals at greatest risk based on PHOX2B mutation"
+        }
+      ],
+      "organ": "Neural crest",
+      "test": "Imaging",
+      "who": "High-risk genotypes",
+      "start": "",
+      "repeat": ""
+    },
+    {
+      "text": "Ophthalmology review.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A complete ocular examination should be performed at diagnosis of CCHS, then a review scheduled annually or more frequently if ocular disorders are recognised."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ocular examination",
+      "who": "All patients",
+      "start": "At diagnosis",
+      "repeat": "Annually"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is confirmed by finding a mutation in the PHOX2B gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A PHOX2B mutation is required to confirm the diagnosis of CCHS."
+        }
+      ]
+    },
+    {
+      "text": "Sleep studies (polysomnography) are used to show that breathing is worse during sleep.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In CCHS, polysomnography shows hypoventilation (hypercapnia and hypoxemia) which is typically more severe during sleep than during wakefulness"
+        }
+      ]
+    },
+    {
+      "text": "The condition can present later in life, including after a reaction to anesthesia or a respiratory infection.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most cases manifest in the neonatal period, but increased later-onset presentations are recognized during childhood and adulthood."
+        },
+        {
+          "src": "S4",
+          "quote": "Less common are presentations including brief resolved unexplained events (BRUE), repeated oxygen desaturation, severe central sleep apnoeas, failure to wean from a ventilator after pneumonia, sleep hypoventilation more severe than expected for obstructive sleep apnoeas, acquired pulmonary hypertension, delayed recovery from anaesthesia or opioids, coma after sedatives, or near drowning."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "ROHHAD is a very rare condition. It stands for Rapid Onset Obesity, Hypoventilation, Hypothalamic and Autonomic Disorder. It involves rapid weight gain in early childhood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "ROHHAD, a very rare condition, stands for Rapid Onset Obesity, Hypoventilation, Hypothalamic and Autonomic Disorder. Affected subjects typically present with rapid onset of obesity during early childhood"
+        }
+      ],
+      "name": "ROHHAD"
+    },
+    {
+      "text": "Other central nervous system diseases like Chiari malformation or tumors can cause central hypoventilation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Central hypoventilation may be secondary to use of drugs or to central nervous system diseases such as cerebrovascular accidents, trauma, tumours, bone compression (e.g. Chiari malformation)."
+        }
+      ],
+      "name": "Other CNS diseases"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Positive pressure ventilation via tracheostomy is the most common method for long-term breathing support.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Positive pressure ventilation (PPV) via tracheostomy may be used in CCHS at all ages. This is the most commonly used type when considering all patients with CCHS."
+        }
+      ],
+      "name": "Tracheostomy ventilation",
+      "use": "Long-term breathing support",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Phrenic nerve pacing is a mode of daytime ventilatory support.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Phrenic nerve pacing is considered as a mode of daytime ventilatory support in patients with CCHS needing > 16 h/day ventilation and at least older than 1 year of age."
+        }
+      ],
+      "name": "Phrenic nerve pacing",
+      "use": "Daytime breathing support",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Negative pressure ventilation uses a rigid shell, but it is rarely used now due to portability issues and lack of effectiveness.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Use of NPV is now limited because of its lack of effectiveness due to air leaks around the cuirass and to upper airway obstruction, its reduced portability"
+        }
+      ],
+      "name": "Negative pressure ventilation",
+      "use": "Alternative breathing support",
+      "watch": "Lack of portability and potential for air leaks.",
+      "standing": "In use"
+    },
+    {
+      "text": "Cardiac pacemakers may be needed for those with severe heart rhythm disturbances or long pauses in heart rate.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "These advise that symptomatic patients with recurrent syncopes and R-R intervals ≥3 s should undergo implantation of a cardiac pacemaker."
+        }
+      ],
+      "name": "Cardiac pacemaker",
+      "use": "Heart rhythm management",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For Hirschsprung disease linked to CCHS, the main treatment is surgery. The surgeon removes the affected part of the bowel. Diet changes are also needed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Definitive treatment for HD is surgical removal of the affected gut and dietary adjustments."
+        }
+      ],
+      "name": "Hirschsprung surgery",
+      "use": "Bowel management",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Mask ventilation gives breaths through a mask, often used for people who only need support during sleep. It can cause the face to change shape if used for a long time, especially in young children.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Mask ventilation requires that the patient is cooperative, has a normal airway and needs ventilator support during sleep only (or has phrenic nerve pacing during the daytime). This is the first option in children and adults presenting with late-onset CCHS and requiring night time ventilation only."
+        },
+        {
+          "src": "S4",
+          "quote": "Mask ventilation has been related to mid-face deformation, especially when introduced in the first years of life or with prolonged or tight application of the mask."
+        }
+      ],
+      "name": "Mask ventilation",
+      "use": "Ventilatory support during sleep",
+      "watch": "Facial deformation with prolonged use, especially in young children",
+      "standing": "In use"
+    },
+    {
+      "text": "iVAPS is a setting on a Bi-level positive airway pressure (BPAP) machine. In a study of eight children, iVAPS kept the highest carbon dioxide levels lower during non-rapid eye movement sleep than a standard setting. More research is needed.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Intelligent volume-assured pressure support (iVAPS) is a mode of Bi-level positive airway pressure (BPAP) ventilation in which the pressure support is modulated to ensure a constant alveolar ventilation."
+        },
+        {
+          "src": "S17",
+          "quote": "Eight (four males) children with CCHS were included."
+        },
+        {
+          "src": "S17",
+          "quote": "iVAPS was associated with a reduction in the maximum tcCO2 during NREM sleep as compared to traditional S/T mode."
+        },
+        {
+          "src": "S17",
+          "quote": "Prospective, longitudinal studies are needed to evaluate the benefits of BPAP therapy iVAPS mode for the treatment of pediatric CCHS."
+        }
+      ],
+      "name": "iVAPS",
+      "use": "Ventilatory support to control carbon dioxide levels",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "CPAP does not help with the actual act of breathing. People with this condition cannot speed up their breathing on their own, so CPAP is not recommended for them.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Continuous positive airway pressure therapy should not be used in CCHS patients because it does not support ventilation."
+        },
+        {
+          "src": "S10",
+          "quote": "Continuous positive airway pressure (CPAP) should not be used in CCHS patients as they do not spontaneously increase their breathing frequency in response to hypercapnia or hypoxemia."
+        }
+      ],
+      "name": "CPAP",
+      "use": "Not recommended for this condition",
+      "watch": "Does not support ventilation",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "CCHS is passed down in an autosomal dominant way. If a parent has a non-mosaic mutation, there is a 50% chance of passing it to a child. The effect can vary.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Transmission is autosomal dominant with a variable penetrance."
+        },
+        {
+          "src": "S4",
+          "quote": "non-mosaic (constitutive) carrying parents have a 50% risk of transmitting the mutation to their children"
+        }
+      ],
+      "q": "Inheritance pattern"
+    },
+    {
+      "text": "Most cases are 'de novo', meaning the mutation happens for the first time in the child.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A large proportion of asymptomatic parents of patients with CCHS do not carry any mutation of the PHOX2B gene, suggesting that most of the affected patients present a de novo mutation"
+        }
+      ],
+      "q": "Parental testing"
+    },
+    {
+      "text": "Mothers with CCHS are advised to have prenatal testing.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Prenatal testing is recommended in all mothers with CCHS."
+        }
+      ],
+      "q": "Prenatal testing"
+    }
+  ],
+  "living": [
+    {
+      "text": "School: Intensive educational intervention is important to maximize the child's full neurocognitive potential.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Intensive educational intervention allied to careful respiratory management is very important in order to maximize the child’s full neurocognitive potential."
+        }
+      ],
+      "title": "School and Learning"
+    },
+    {
+      "text": "Women with CCHS need close monitoring during pregnancy, birth, and after. They may develop respiratory insufficiency.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "During pregnancy, delivery, and the postpartum period, women with congenital central hypoventilation syndrome are vulnerable to developing respiratory insufficiency."
+        },
+        {
+          "src": "S21",
+          "quote": "Objective assessment of nocturnal ventilation by means of polysomnography is an important part of congenital central hypoventilation syndrome pregnancy care to optimize maintenance of adequate gas exchange."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "The condition can affect social interactions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Individuals with CCHS may have reduced anxiety, and 54% of the patients with CCHS showed difficulties in social interactions."
+        }
+      ],
+      "title": "Mental Health"
+    },
+    {
+      "text": "Movement: Phrenic nerve pacing can allow patients to be free from a ventilator during the day.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The benefit of phrenic nerve pacing is greatest in patients, who need ventilator support 12–24 h/day. In these patients, the pacemaker offers freedom from the ventilator during the day."
+        }
+      ],
+      "title": "Movement and Mobility"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Ventilation mode preference",
+      "a": {
+        "text": "Some experts believe tracheostomy ventilation in early life leads to better neurocognitive outcomes.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "the authors of the ATS statement believe that PPV via tracheostomy in the first 6–8 years of life is associated with better oxygenation, and thus better neurologic development and function, than the use of NIPPV early in life."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other centers prefer to use non-invasive ventilation (mask) in the first few years.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "Several CCHS centers prefer institution of NIPPV in the first few years of life."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What does my child's specific PHOX2B mutation mean for their long-term health?",
+        "How will we monitor for heart rhythm issues or other autonomic symptoms?",
+        "What are the signs that the current breathing support is not enough?"
+      ]
+    },
+    {
+      "when": "During daily care",
+      "qs": [
+        "How should we adjust the ventilator if my child is unwell or has a fever?",
+        "What should we do if the ventilator alarm goes off at night?",
+        "Are there any activities or foods we should avoid?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "How will this condition affect my child's education and social life?",
+        "What are the options for transitioning to adult care?",
+        "Should we consider genetic testing for other family members?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact pathogenic pathways of how PHOX2B mutations lead to the condition are not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the meantime, PHOX2B -mediated mechanisms have been extensively investigated and better understood in vitro, in vivo, and in CCHS patients. However, most pathogenic pathways are yet to be disclosed."
+        }
+      ]
+    },
+    {
+      "text": "There are still unknown genes that may cause CCHS.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "there are as yet other unknown genes that may account for the disease."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known what the best way to monitor heart status is. It is also not known when to implant cardiac pacemakers for all patients.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Currently, we do not know the best way to monitor cardiac status or when to implant cardiac pacemakers."
+        }
+      ]
+    }
+  ]
+}

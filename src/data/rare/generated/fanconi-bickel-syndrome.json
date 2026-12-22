@@ -1,0 +1,584 @@
+{
+  "orpha": "2088",
+  "slug": "fanconi-bickel-syndrome",
+  "name": "Fanconi-Bickel syndrome",
+  "synonyms": [
+    "GSD due to GLUT2 deficiency",
+    "Glycogen storage disease due to GLUT2 deficiency",
+    "Glycogenosis due to GLUT2 deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2088",
+      "url": "https://www.orpha.net/en/disease/detail/2088",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Szmuilowicz 2024: Management of Dysglycemia in a Pregnancy Complicated by Fanconi-Bickel Syndrome",
+      "url": "https://doi.org/10.1016/j.aace.2024.07.008",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "DeLeon 2022: The Successful Anesthetic Management of a Cesarean Delivery in a Patient with Fanconi-Bickel Syndrome",
+      "url": "https://doi.org/10.1155/2022/3220486",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Chen 2024: Presentation and Management of Acute Mania in Fanconi-Bickel Syndrome, A Metabolic Genetic Disorder",
+      "url": "https://doi.org/10.1155/2024/5593846",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Abu 2025: Multidisciplinary Management and Individualized Care in Pregnancy with Fanconi-Bickel Syndrome: A Case Report and Review of the Literature",
+      "url": "https://doi.org/10.2147/imcrj.s531843",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Sharari 2020: Fanconi-Bickel Syndrome: A Review of the Mechanisms That Lead to Dysglycaemia",
+      "url": "https://doi.org/10.3390/ijms21176286",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Santer 1998: Fanconi-Bickel syndrome--the original patient and his natural history, historical steps leading to the primary defect, and a review of the literature",
+      "url": "https://doi.org/10.1007/s004310050937",
+      "kind": "study"
+    },
+    "S9": {
+      "label": "Musa 2020: Fanconi Bickel syndrome: clinical phenotypes and genetics in a cohort of Sudanese children",
+      "url": "https://doi.org/10.1186/s13633-020-00091-5",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Fanconi-Bickel syndrome is a rare inherited disorder of glucose transport that causes low blood sugar between meals, high blood sugar after meals, and a build-up of glycogen in the liver and kidneys. It usually starts in infancy and can lead to poor growth, kidney problems, and weak bones.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Fanconi–Bickel Syndrome (FBS) is an inherited disorder of glucose metabolism resulting from functional loss of glucose transporter 2 characterized by fasting hypoglycemia oscillating with postprandial hyperglycemia."
+      },
+      {
+        "src": "S6",
+        "quote": "Accumulation of glycogen in the kidney and liver is the main feature of Fanconi-Bickel Syndrome (FBS), a rare disorder of carbohydrate metabolism inherited in an autosomal recessive manner due to SLC2A2 gene mutations."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy, Neonatal."
+      },
+      {
+        "src": "S1",
+        "quote": "Failure to thrive: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Renal tubular acidosis: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Rickets: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Fanconi-Bickel syndrome (FBS) is a rare autosomal recessive disorder caused by mutations in the SLC2A2 gene, which encodes the glucose transporter 2 (GLUT2) protein. GLUT2 is a low-affinity, high-capacity transporter found in the liver, pancreas, intestine, and kidneys. Its dysfunction disrupts glucose and galactose handling, leading to a characteristic pattern of fasting hypoglycemia and postprandial hyperglycemia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fanconi–Bickel Syndrome (FBS) is an inherited disorder with autosomal recessive inheritance characterized by functional loss of glucose transporter 2 (GLUT2), a facilitative glucose transporter found in multiple tissues including hepatocytes, pancreatic beta cells, renal tubular cells, and intestinal epithelial cells."
+        },
+        {
+          "src": "S5",
+          "quote": "It is caused by many different mutations in the gene SLC2A2 , which encodes glucose transporter membrane protein-2 (GLUT2) and is predominantly expressed in different tissues such as hepatocytes, pancreatic beta cells, intestinal epithelial cells and renal proximal tubular cells."
+        },
+        {
+          "src": "S5",
+          "quote": "It is characterized by its low-affinity but high-capacity glucose transport properties, which enable rapid bidirectional movement of glucose and galactose across cell membranes in response to concentration gradients."
+        },
+        {
+          "src": "S2",
+          "quote": "Functional loss of GLUT2 leads to a distinctive pattern of dysglycemia characterized by (1) postprandial hyperglycemia due to decreased utilization of glucose in the postprandial state resulting from impaired monosaccharide uptake by the liver, possibly enhanced by impaired pancreatic insulin secretion; and (2) fasting hypoglycemia due to impaired glucose mobilization from the liver that is augmented by renal glucose loss."
+        }
+      ]
+    },
+    {
+      "text": "The loss of GLUT2 function has distinct effects in different organs. In the liver, it causes glycogen to build up, which can enlarge the liver and make blood sugar unstable. In the pancreas, it disrupts insulin secretion. In the kidneys, it causes a proximal tubular defect (Fanconi syndrome) with loss of glucose and other substances in the urine. In the intestine, it impairs absorption of dietary glucose and galactose.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In the liver, it enables bidirectional glucose flux, supporting glycogen storage postprandially and glucose release during fasting. Loss of this function leads to hepatic glycogen accumulation, hepatomegaly, and dysregulated blood glucose levels."
+        },
+        {
+          "src": "S5",
+          "quote": "In pancreatic β-cells, GLUT2 acts as a key glucose sensor for insulin secretion, and its dysfunction impairs normal insulin regulation."
+        },
+        {
+          "src": "S5",
+          "quote": "In the renal proximal tubules, GLUT2 mediates glucose reabsorption. Defective transport results in glucosuria and generalized proximal tubular dysfunction consistent with FBS."
+        },
+        {
+          "src": "S5",
+          "quote": "In the intestine, GLUT2 facilitates dietary glucose and galactose absorption into the portal circulation. Impaired function may contribute to carbohydrate malabsorption and metabolic dysregulations."
+        }
+      ]
+    },
+    {
+      "text": "The clinical presentation is broad and can be nonspecific, often leading to delayed diagnosis. Common features include failure to thrive, hepatomegaly, significant glycosuria, and proximal tubular nephropathy. Later in life, patients may develop osteoporosis and nutritional rickets. The condition is extremely rare, with fewer than 200 cases identified worldwide, though it may be more common in populations with high rates of consanguinity.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "FBS is a rare metabolic condition characterized by a broad phenotypic spectrum with significant variability in presentation, development of symptoms and severity, and overlaps with more common conditions, making the clinical diagnosis challenging."
+        },
+        {
+          "src": "S5",
+          "quote": "The main common clinical features at presentation include general failure to thrive, hepatomegaly secondary to hepatorenal glycogen accumulation and impairment of glucose and galactose tolerance, fasting hypoglycemia and postprandial hyperglycemia, significant glycosuria, proximal tubular nephropathy and later life findings such as osteoporosis and nutritional rickets."
+        },
+        {
+          "src": "S4",
+          "quote": "FBS is rare, having been identified in less than 200 patients worldwide."
+        },
+        {
+          "src": "S9",
+          "quote": "FBS is not uncommon in Sudan where there is a high rate of consanguinity."
+        }
+      ]
+    },
+    {
+      "text": "Management is supportive and focuses on stabilizing blood glucose and correcting electrolyte imbalances. This typically involves frequent small meals, overnight uncooked cornstarch to prevent fasting hypoglycemia, and water and electrolyte replacement based on urinary losses. In pregnancy, insulin is generally avoided due to the high risk of hypoglycemia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "General clinical management strategies for FBS include “frequent small meals” , and overnight uncooked cornstarch, a glucose polymer that is broken down slowly, to ameliorate fasting hypoglycemia."
+        },
+        {
+          "src": "S2",
+          "quote": "due to the elevated fasting hypoglycemia risk, avoidance of insulin therapy (the standard medical therapy for hyperglycemia during pregnancy) is recommended in FBS."
+        },
+        {
+          "src": "S5",
+          "quote": "Water and electrolytes replacement on the basis of urinary losses, vitamin D and multivitamin supplementation and nutritional management with slowly absorbed carbohydrates contributed to a fairly good prognosis of the disease."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SLC2A2."
+        }
+      ],
+      "value": "SLC2A2"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or Neonatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the SLC2A2 gene means the body cannot make a working version of the GLUT2 protein.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Accumulation of glycogen in the kidney and liver is the main feature of Fanconi-Bickel Syndrome (FBS), a rare disorder of carbohydrate metabolism inherited in an autosomal recessive manner due to SLC2A2 gene mutations."
+        },
+        {
+          "src": "S2",
+          "quote": "Fanconi–Bickel Syndrome (FBS) is an inherited disorder with autosomal recessive inheritance characterized by functional loss of glucose transporter 2 (GLUT2), a facilitative glucose transporter found in multiple tissues including hepatocytes, pancreatic beta cells, renal tubular cells, and intestinal epithelial cells."
+        }
+      ]
+    },
+    {
+      "text": "Without working GLUT2, the liver, pancreas, kidneys, and gut cannot move glucose and galactose across cell membranes as they should.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "GLUT2 plays a central role in glucose and galactose homeostasis across multiple organs."
+        },
+        {
+          "src": "S5",
+          "quote": "It is characterized by its low-affinity but high-capacity glucose transport properties, which enable rapid bidirectional movement of glucose and galactose across cell membranes in response to concentration gradients."
+        },
+        {
+          "src": "S5",
+          "quote": "It is caused by many different mutations in the gene SLC2A2 , which encodes glucose transporter membrane protein-2 (GLUT2) and is predominantly expressed in different tissues such as hepatocytes, pancreatic beta cells, intestinal epithelial cells and renal proximal tubular cells."
+        }
+      ]
+    },
+    {
+      "text": "The liver stores too much glycogen and cannot release it properly, while the kidneys leak glucose and other nutrients into the urine.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Loss of this function leads to hepatic glycogen accumulation, hepatomegaly, and dysregulated blood glucose levels."
+        },
+        {
+          "src": "S5",
+          "quote": "In the liver, it enables bidirectional glucose flux, supporting glycogen storage postprandially and glucose release during fasting."
+        },
+        {
+          "src": "S5",
+          "quote": "Defective transport results in glucosuria and generalized proximal tubular dysfunction consistent with FBS."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a pattern of low blood sugar when fasting and high blood sugar after eating, along with poor growth and bone problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Functional loss of GLUT2 leads to a distinctive pattern of dysglycemia characterized by (1) postprandial hyperglycemia due to decreased utilization of glucose in the postprandial state resulting from impaired monosaccharide uptake by the liver, possibly enhanced by impaired pancreatic insulin secretion; and (2) fasting hypoglycemia due to impaired glucose mobilization from the liver that is augmented by renal glucose loss."
+        },
+        {
+          "src": "S6",
+          "quote": "Dysfunctional mutations and decreased GLUT2 expression leads to dysglycaemia (fasting hypoglycemia, postprandial hyperglycemia, glucose intolerance, and rarely diabetes mellitus), hepatomegaly, galactose intolerance, rickets, and poor growth."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy and childhood: Symptoms often begin in infancy or the neonatal period. Babies may fail to thrive, have an enlarged liver, and show signs of kidney problems like sugar in the urine. Growth delay and rickets are common in childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Failure to thrive: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Glycosuria: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Rickets: Frequent (79-30%)."
+        }
+      ],
+      "age": "Infancy and childhood",
+      "title": "Early signs and growth issues"
+    },
+    {
+      "text": "The condition continues into adult life. People with FBS may develop thinning bones and problems from lasting bone and metabolic issues. There is one reported case of mental health symptoms (acute mania) in a person with FBS.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "the typical clinical and laboratory findings of FBS (hepatomegaly secondary to glycogen accumulation, glucose and galactose intolerance, fasting hypoglycaemia, a characteristic proximal tubular nephropathy and severe short stature) persist into adulthood."
+        },
+        {
+          "src": "S5",
+          "quote": "later life findings such as osteoporosis and nutritional rickets."
+        },
+        {
+          "src": "S4",
+          "quote": "This case report is to our knowledge the first in this regard, describing a patient with FBS who was admitted to our psychiatric inpatient unit while experiencing acute mania."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Long-term complications"
+    }
+  ],
+  "body": [
+    {
+      "text": "Glycogen builds up in the liver, which can cause it to enlarge (hepatomegaly). This can lead to elevated liver enzymes and, in rare cases, liver failure or liver cancer.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Increased hepatic glycogen content: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated circulating aspartate aminotransferase concentration: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatic failure: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatocellular carcinoma: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver enlargement and glycogen storage"
+    },
+    {
+      "text": "The kidneys have a proximal tubular defect, causing them to leak glucose, phosphate, and other substances into the urine. This can lead to kidney stones, calcium deposits in the kidney (nephrocalcinosis), and eventually chronic kidney disease.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal tubular acidosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hyperphosphaturia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Glycosuria: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nephrocalcinosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Most patients with FBS suffer from polydipsia and polyuria and develop chronic kidney disease later in life, nephrocalcinosis or bilateral nephrolithiasis, resulting mainly from hypercalciuria, which is the leading cause."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney tubule problems and stones"
+    },
+    {
+      "text": "The condition causes a specific pattern of blood sugar swings: low blood sugar when fasting and high blood sugar after meals. It can also cause high levels of fats in the blood (hypertriglyceridemia) and, occasionally, diabetes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fasting hypoglycemia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Postprandial hyperglycemia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertriglyceridemia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Diabetes mellitus: Occasional (29-5%)."
+        }
+      ],
+      "part": "Blood and Metabolism",
+      "name": "Blood sugar and fat levels"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often delayed because the early symptoms are nonspecific and can overlap with other conditions. It is confirmed by genetic testing that identifies mutations in the SLC2A2 gene. Liver biopsy can also be used to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It presents a broad phenotypic spectrum with initial nonspecific symptoms, often leading to missing or delayed diagnosis."
+        },
+        {
+          "src": "S5",
+          "quote": "The diagnosis was achieved through whole exome genetic sequencing, identifying a mutation in the SLC2A2 gene encoding GLUT2 (homozygous mutation c.372A>C), which is consistent with FBS."
+        },
+        {
+          "src": "S9",
+          "quote": "Liver biopsy was done to confirm the pathological diagnosis in 45% of cases and molecular genetics was performed through contribution with the Exeter genomics laboratory for ten patients."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Cornstarch therapy is used to prevent low blood sugar during fasting periods, such as overnight. It is a slow-release source of glucose that helps keep blood sugar stable.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "overnight uncooked cornstarch, a glucose polymer that is broken down slowly, to ameliorate fasting hypoglycemia."
+        }
+      ],
+      "name": "Cornstarch therapy",
+      "use": "To prevent fasting hypoglycemia",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Nutritional therapy, including frequent small meals and carefully chosen carbohydrates, is used to manage high blood sugar after meals and prevent low blood sugar between meals.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "General clinical management strategies for FBS include “frequent small meals” , and overnight uncooked cornstarch, a glucose polymer that is broken down slowly, to ameliorate fasting hypoglycemia."
+        },
+        {
+          "src": "S5",
+          "quote": "nutritional management with slowly absorbed carbohydrates contributed to a fairly good prognosis of the disease."
+        },
+        {
+          "src": "S2",
+          "quote": "Cornstarch therapy for fasting hypoglycemia and nutritional therapy for postprandial hyperglycemia were iteratively adjusted across gestation based on CGM-derived glycemic patterns."
+        }
+      ],
+      "name": "Nutritional therapy",
+      "use": "To manage postprandial hyperglycemia and fasting hypoglycemia",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Electrolyte and vitamin supplements, such as vitamin D, are given to replace what is lost in the urine and as part of nutritional management.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Water and electrolytes replacement on the basis of urinary losses, vitamin D and multivitamin supplementation and nutritional management with slowly absorbed carbohydrates contributed to a fairly good prognosis of the disease."
+        }
+      ],
+      "name": "Electrolyte and vitamin supplements",
+      "use": "To correct electrolyte imbalances and provide nutritional support",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Insulin is avoided in FBS because it can cause drops in blood sugar. It may be used carefully in specific situations, such as pregnancy, but with close monitoring.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "due to the elevated fasting hypoglycemia risk, avoidance of insulin therapy (the standard medical therapy for hyperglycemia during pregnancy) is recommended in FBS."
+        },
+        {
+          "src": "S5",
+          "quote": "we advocate managing this phenomenon through dietary interventions emphasizing the consumption of slowly absorbed carbohydrates. Additionally, the judicious use of insulin therapy, mainly short-acting types (postprandial effects), is recommended, particularly in cases where glycemic control is challenging, to mitigate the risk of induced hypoglycemia."
+        }
+      ],
+      "name": "Insulin",
+      "use": "To treat high blood sugar, used with caution",
+      "watch": "Risk of hypoglycemia",
+      "standing": "In use"
+    },
+    {
+      "text": "Ursodeoxycholic acid is used to treat a pregnancy complication where bile flow is blocked, which can occur in women with FBS.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Consequently, therapeutic intervention involving ursodeoxycholic acid was initiated, yielding symptomatic relief and subsequently, the concentration of bile salts decreased to 23,7 mol/L."
+        },
+        {
+          "src": "S5",
+          "quote": "At 34 weeks, she developed intrahepatic cholestasis of pregnancy (ICP), with elevated bile salts (>50 mol/L) and triglycerides (>700 mg/DL)."
+        }
+      ],
+      "name": "Ursodeoxycholic acid",
+      "use": "To treat intrahepatic cholestasis of pregnancy",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Women with FBS can have successful pregnancies, but they are considered high-risk and require a team of specialists for care. Complications can include postprandial hyperglycemia and blocked bile flow. Delivery is often by cesarean section, especially if there is rickets, to prevent pelvic fractures.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This study presents a rare case of pregnancy with FBS complicated with intrahepatic cholestasis and postprandial hyperglycemia, highlighting the challenges and complexities involved in managing such a high-risk pregnancy."
+        },
+        {
+          "src": "S3",
+          "quote": "Cesarean delivery is indicated due to the risk of pelvic fracture from vaginal delivery in a patient with FBS and rickets, yet no case describing the anesthetic has been reported."
+        },
+        {
+          "src": "S5",
+          "quote": "A multidisciplinary team, including specialists in hepatology, nephrology, endocrinology, maternal-fetal medicine, and neonatology, collaborated to ensure optimal maternal and fetal outcomes."
+        }
+      ],
+      "title": "Pregnancy and delivery"
+    },
+    {
+      "text": "There is one reported case of a person with FBS experiencing acute mania, suggesting a possible link between the condition and mood disorders. However, this is extremely rare and not well understood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This case report is to our knowledge the first in this regard, describing a patient with FBS who was admitted to our psychiatric inpatient unit while experiencing acute mania."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "People with FBS need to manage their diet carefully to avoid low blood sugar. This often means eating frequent small meals and taking cornstarch before bed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "General clinical management strategies for FBS include “frequent small meals” , and overnight uncooked cornstarch, a glucose polymer that is broken down slowly, to ameliorate fasting hypoglycemia."
+        }
+      ],
+      "title": "Daily management"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific mutation do I have, and how might it affect my symptoms?",
+        "What tests will you do to check my liver, kidneys, and bones?",
+        "How often will I need to see a specialist?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "How should I adjust my diet to manage my blood sugar?",
+        "What are the signs of low or high blood sugar that I should watch for?",
+        "Do I need any supplements, and how much?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What are the long-term risks for my kidneys and bones?",
+        "If I plan to have children, what should I know about passing this on?",
+        "Who should I contact if I have a sudden change in my symptoms?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact molecular mechanisms that cause the blood sugar problems in FBS are not fully understood.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The molecular mechanisms of dysglycaemia in FBS are still not clearly understood."
+        },
+        {
+          "src": "S7",
+          "quote": "Although with the first description of a congenital defect of facilitative glucose transport the main steps in the pathophysiology of Fanconi-Bickel syndrome have been elucidated, numerous pathophysiological mechanisms are far from clear and thus encourage the ongoing study of patients with this disorder."
+        }
+      ]
+    }
+  ]
+}

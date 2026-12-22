@@ -1,0 +1,572 @@
+{
+  "orpha": "468641",
+  "slug": "chronic-enteropathy-associated-with-slco2a1-gene",
+  "name": "Chronic enteropathy associated with SLCO2A1 gene",
+  "synonyms": [
+    "CEAS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:468641",
+      "url": "https://www.orpha.net/en/disease/detail/468641",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Umeno 2025: Chronic Enteropathy Associated with <i>SLCO2A1</i> Gene",
+      "url": "https://doi.org/10.1159/000546888",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Xie 2024: Pathogenesis of chronic enteropathy associated with the SLCO2A1 gene: Hypotheses and conundrums",
+      "url": "https://doi.org/10.3748/wjg.v30.i19.2505",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Chronic enteropathy associated with the SLCO2A1 gene is a rare inherited condition that causes multiple ulcers in the small intestine, leading to chronic anaemia and low blood protein. It is more common in women and can also affect the bones and skin.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Chronic enteropathy associated with SLCO2A1 gene (CEAS) is a rare hereditary disorder characterized by multiple small intestinal ulcers, chronic anemia, and hypoproteinemia."
+      },
+      {
+        "src": "S3",
+        "quote": "Unlike typical autosomal recessive disorders, CEAS predominantly affects females and is frequently present with extraintestinal manifestations such as digital clubbing, pachydermia, and periostosis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Chronic enteropathy associated with the SLCO2A1 gene is a rare inherited condition. It is caused by changes in the SLCO2A1 gene. This gene makes a protein that moves prostaglandins. Prostaglandins are chemicals in the body. The condition causes many shallow sores in the small intestine. It also causes long-term anaemia and low protein in the blood. It is passed down in an autosomal recessive way. This means a child needs two changed copies of the gene, one from each parent. However, it mostly affects girls and women. It can also cause signs outside the gut, such as thickened fingers, thickened skin, and changes to the bone lining.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Chronic enteropathy associated with SLCO2A1 gene (CEAS) is a rare hereditary disorder characterized by multiple small intestinal ulcers, chronic anemia, and hypoproteinemia."
+        },
+        {
+          "src": "S3",
+          "quote": "Unlike typical autosomal recessive disorders, CEAS predominantly affects females and is frequently present with extraintestinal manifestations such as digital clubbing, pachydermia, and periostosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Initially reported by Okabe et al. [J Jpn Soc Gastroenterol. 1968;65:1114-7] in 1968 as chronic nonspecific multiple ulcers of the small intestine, the condition was later identified as a genetic disorder caused by mutations in the SLCO2A1 gene, which encodes a prostaglandin (PG) transporter."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The condition was first described in 1968 as chronic nonspecific multiple ulcers of the small intestine. It was later identified as a genetic disorder. The ulcers are typically shallow and arranged circumferentially or obliquely, resembling nonsteroidal anti-inflammatory drug-induced enteropathy. Persistent bleeding from these ulcers leads to anaemia and hypoproteinemia.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Initially reported by Okabe et al. [J Jpn Soc Gastroenterol. 1968;65:1114-7] in 1968 as chronic nonspecific multiple ulcers of the small intestine, the condition was later identified as a genetic disorder caused by mutations in the SLCO2A1 gene, which encodes a prostaglandin (PG) transporter."
+        },
+        {
+          "src": "S3",
+          "quote": "The gastrointestinal lesions are characterized by multiple shallow ulcers arranged circumferentially or obliquely in the small intestine, resembling NSAID-induced enteropathy."
+        },
+        {
+          "src": "S3",
+          "quote": "Persistent bleeding from ulcerative lesions leads to anemia and hypoproteinemia, which are hallmark features of CEAS."
+        }
+      ]
+    },
+    {
+      "text": "Signs outside the gut can include swollen fingertips, thickened skin, and extra bone growth. A recent nationwide survey found that 14% of patients had all three signs of hypertrophic osteoarthropathy, and every one of them was male. Some cases have also shown scarring in the bone marrow.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Extraintestinal features such as digital clubbing, pachydermia, and periostosis are observed in approximately 20% of patients and should prompt consideration of CEAS."
+        },
+        {
+          "src": "S3",
+          "quote": "A recent nationwide survey revealed that 10 patients (14%) exhibited the full triad of hypertrophic osteoarthropathy, all of whom were male."
+        },
+        {
+          "src": "S3",
+          "quote": "Bone marrow fibrosis has also been reported in some cases."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis requires the presence of at least two of three key criteria: clinical features (long-standing iron deficiency anaemia and hypoproteinemia), gastrointestinal lesions (multiple asymmetric deformities and strictures, or sharply demarcated shallow ulcers, with no specific inflammatory findings on histopathology), and genetic testing for SLCO2A1 mutations. Other diseases must be excluded. Urinary prostaglandin metabolite levels are significantly elevated and can be a useful screening test.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnostic criteria currently used in Japan include three major categories: clinical features, gastrointestinal lesions, and genetic testing for SLCO2A1."
+        },
+        {
+          "src": "S3",
+          "quote": "A definitive diagnosis requires the presence of at least two of these three criteria and the exclusion of other diseases."
+        },
+        {
+          "src": "S3",
+          "quote": "Urinary levels of the primary PGE2 metabolite (PGE-MUM) are significantly higher in CEAS patients than in healthy controls or Crohn’s disease patients, making this a useful screening test (positive if >30 μg/g.Cr)."
+        },
+        {
+          "src": "S3",
+          "quote": "A. Clinical findings Long-standing iron deficiency anemia and hypoproteinemia B. Gastrointestinal lesions (duodenum to ileum, predominantly ileum) Findings include either (1) and (3), or (2) and (3) (1) Multiple asymmetric deformities and strictures, including annular (ring-like) strictures (2) Sharply demarcated, oblique, or transverse shallow ulcers, with map-like or band-like (tape-like) appearances (3) No specific inflammatory findings such as granulomas observed in histopathological examination of biopsy tissue or resected specimens C. SLCO2A1 genetic testing Presence of pathogenic variants"
+        }
+      ]
+    },
+    {
+      "text": "There is currently no definitive treatment for this condition. Management focuses on symptomatic relief with enteral nutrition, iron supplementation, albumin infusion, and blood transfusions. Drugs commonly used for Crohn's disease, such as corticosteroids and anti-TNF agents, are ineffective. Surgical intervention is often required due to intestinal strictures, but postoperative recurrence is almost inevitable. Endoscopic balloon dilation may be useful in selected cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At present, there is no definitive treatment for CEAS, and the management primarily focuses on symptomatic relief."
+        },
+        {
+          "src": "S3",
+          "quote": "Medical management includes enteral nutrition, iron supplementation, albumin infusion, and blood transfusions."
+        },
+        {
+          "src": "S3",
+          "quote": "Oral PG analogs have not proven effective, and drugs commonly used for Crohn’s disease (e.g., corticosteroids, 5-ASA, anti-TNF agents) are ineffective."
+        },
+        {
+          "src": "S3",
+          "quote": "Due to frequent progression to intestinal strictures, surgical intervention is often required. However, postoperative recurrence is almost inevitable."
+        },
+        {
+          "src": "S3",
+          "quote": "Endoscopic balloon dilation may be effective in selected cases with accessible strictures."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A nationwide mail-based survey of hospitals in Japan conducted in 2017 estimated the number of patients with CEAS to be 388 (95% confidence interval: 289–486), with a prevalence rate of 3.1 per 1,000,000 population."
+        }
+      ],
+      "value": "3.1 per 1,000,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although hereditary, the age of onset varies widely from 1 to 69 years (median: 19 years)."
+        }
+      ],
+      "value": "1 to 69 years"
+    },
+    {
+      "text": "Sex distribution",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The latest nationwide survey in Japan shows a male-to-female ratio of approximately 1:2, indicating a female predominance."
+        }
+      ],
+      "value": "1:2 male-to-female"
+    },
+    {
+      "text": "Time to diagnosis",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The median duration from symptom onset to diagnosis is 12 years, likely reflecting difficulty in diagnosis."
+        }
+      ],
+      "value": "12 years"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Mutations in the SLCO2A1 gene cause a defect in OATP2A1, which leads to elevated levels of prostaglandin E2.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Defects in OATP2A1 caused by SLCO2A1 loss-of-function mutations lead to elevated serum levels of prostaglandin E2 (PGE2)."
+        }
+      ]
+    },
+    {
+      "text": "This leads to elevated levels of prostaglandin E2 in the blood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Defects in OATP2A1 caused by SLCO2A1 loss-of-function mutations lead to elevated serum levels of prostaglandin E2 (PGE2)."
+        }
+      ]
+    },
+    {
+      "text": "High levels of prostaglandin E2 cause inflammation and damage to the intestinal lining.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The accumulation of PGE2 causes neutrophil infiltration, mast cell activation, high vascular permeability, and epithelial barrier disruption."
+        }
+      ]
+    },
+    {
+      "text": "The gut problems are many shallow sores in the small intestine. They are arranged in a circle or at an angle. They look like sores caused by certain painkillers.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The gastrointestinal lesions are characterized by multiple shallow ulcers arranged circumferentially or obliquely in the small intestine, resembling NSAID-induced enteropathy."
+        }
+      ]
+    },
+    {
+      "text": "Persistent bleeding from the ulcers leads to anaemia and low blood protein.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Persistent bleeding from ulcerative lesions leads to anemia and hypoproteinemia, which are hallmark features of CEAS."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The age of onset varies widely, from 1 to 69 years, with a median of 19 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although hereditary, the age of onset varies widely from 1 to 69 years (median: 19 years)."
+        }
+      ],
+      "age": "1 to 69 years",
+      "title": "Age of onset"
+    },
+    {
+      "text": "If the disease starts in childhood, growth can be slow, puberty may be late, and some girls may stop having periods.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "When the disease occurs in childhood, growth retardation, including delayed puberty, is observed, and amenorrhea may occur in females."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Multiple shallow ulcers arranged circumferentially or obliquely, often in the ileum.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The gastrointestinal lesions are characterized by multiple shallow ulcers arranged circumferentially or obliquely in the small intestine, resembling NSAID-induced enteropathy."
+        },
+        {
+          "src": "S3",
+          "quote": "CEAS lesions are most frequently observed in the ileum, excluding the terminal ileum (94%, ), although the terminal ileum and colon may also be involved."
+        }
+      ],
+      "part": "Small intestine",
+      "name": "Small intestine"
+    },
+    {
+      "text": "The latest data show that upper gut problems occur in 23% of cases in the stomach and 43% in the duodenum, the first part of the small intestine. These can look like peptic ulcers. Stomach problems are more common in girls and women.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most recent data indicate that upper gastrointestinal lesions occur in 23% (stomach) and 43% (duodenum) of cases, sometimes mimicking peptic ulcers (e)."
+        },
+        {
+          "src": "S3",
+          "quote": "Gastric lesions are more common in females."
+        }
+      ],
+      "part": "Stomach and duodenum",
+      "name": "Stomach and duodenum"
+    },
+    {
+      "text": "Digital clubbing, thickening of the skin (pachydermia), and abnormal bone growth (periostosis) are observed in approximately 20% of patients. These features are more common in males.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Extraintestinal features such as digital clubbing, pachydermia, and periostosis are observed in approximately 20% of patients and should prompt consideration of CEAS."
+        },
+        {
+          "src": "S3",
+          "quote": "A comparison by sex revealed that digital clubbing, pachydermia, and periostosis were significantly more frequent in male patients."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "Anaemia and hypoproteinemia are hallmark features. Bone marrow fibrosis has also been reported in some cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Persistent bleeding from ulcerative lesions leads to anemia and hypoproteinemia, which are hallmark features of CEAS."
+        },
+        {
+          "src": "S3",
+          "quote": "Bone marrow fibrosis has also been reported in some cases."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis uses clinical features, gastrointestinal lesions, and genetic testing for SLCO2A1. A firm diagnosis needs at least two of these three and the ruling out of other diseases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnostic criteria currently used in Japan include three major categories: clinical features, gastrointestinal lesions, and genetic testing for SLCO2A1."
+        },
+        {
+          "src": "S3",
+          "quote": "A definitive diagnosis requires the presence of at least two of these three criteria and the exclusion of other diseases."
+        }
+      ]
+    },
+    {
+      "text": "In cases where chronic anaemia and low blood protein are present without identifiable causes on upper or lower gastrointestinal endoscopy, this condition should be suspected, and small bowel lesions should be actively investigated.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In cases where chronic anemia and hypoproteinemia are present without identifiable causes on upper or lower gastrointestinal endoscopy, CEAS should be suspected, and small bowel lesions should be actively investigated."
+        }
+      ]
+    },
+    {
+      "text": "Urinary prostaglandin metabolite levels are significantly elevated and can be a useful screening test. Immunohistochemical staining for the SLCO2A1 protein is negative in most patients, making it a useful screening tool.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Urinary levels of the primary PGE2 metabolite (PGE-MUM) are significantly higher in CEAS patients than in healthy controls or Crohn’s disease patients, making this a useful screening test (positive if >30 μg/g.Cr)."
+        },
+        {
+          "src": "S3",
+          "quote": "Immunohistochemical staining for SLCO2A1 protein is negative in most CEAS patients, making it a useful screening tool."
+        }
+      ]
+    },
+    {
+      "text": "The condition is frequently misdiagnosed, particularly in women and children, where it may be mistaken for iron deficiency anaemia without sufficient gastrointestinal evaluation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In women and children, CEAS is often misdiagnosed as iron deficiency anemia without sufficient gastrointestinal evaluation."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition can be mistaken for Crohn's disease, but the ulcers in this condition are typically shallow and arranged circumferentially or obliquely, whereas Crohn's disease often features longitudinal ulcers located on the mesenteric side. Granulomas are absent in this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In contrast to Crohn’s disease, which often features longitudinal ulcers located on the mesenteric side, CEAS lesions do not exhibit a consistent spatial relationship with the mesentery."
+        },
+        {
+          "src": "S3",
+          "quote": "Unlike Crohn’s disease, findings such as cobblestone appearance, inflammatory polyps, transmural thickening, adhesions, or fistula formation are absent."
+        },
+        {
+          "src": "S3",
+          "quote": "The gastrointestinal lesions are characterized by multiple shallow ulcers arranged circumferentially or obliquely in the small intestine, resembling NSAID-induced enteropathy."
+        },
+        {
+          "src": "S3",
+          "quote": "Granulomas are absent, and inflammatory changes are considered nonspecific."
+        }
+      ],
+      "name": "Crohn's disease"
+    },
+    {
+      "text": "In this condition, the ulcers are typically more active, whereas in nonsteroidal anti-inflammatory drug-induced enteropathy, they are typically in the healing phase.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In our comparative analysis of CEAS and NSAID-induced enteropathy, CEAS was characterized by more active ulcerative lesions, whereas NSAID-induced enteropathy was typically presented with ulcers in the healing phase."
+        }
+      ],
+      "name": "Nonsteroidal anti-inflammatory drug-induced enteropathy"
+    },
+    {
+      "text": "In women and children, this condition is often misdiagnosed as iron deficiency anaemia without sufficient gastrointestinal evaluation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In women and children, CEAS is often misdiagnosed as iron deficiency anemia without sufficient gastrointestinal evaluation."
+        }
+      ],
+      "name": "Iron deficiency anaemia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Iron supplementation, albumin infusion, blood transfusion, or total parenteral nutrition can provide temporary symptomatic relief. These treatments are not curative, and symptoms often recur after discontinuation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "While temporary symptomatic relief can be achieved through iron supplementation, albumin infusion, blood transfusion, or total parenteral nutrition, these treatments are not curative, and symptoms often recur after discontinuation."
+        }
+      ],
+      "name": "Symptomatic management",
+      "use": "Symptomatic relief",
+      "watch": "Not curative; symptoms often recur after discontinuation",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical intervention is often required due to frequent progression to intestinal strictures. However, postoperative recurrence is almost inevitable.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Due to frequent progression to intestinal strictures, surgical intervention is often required. However, postoperative recurrence is almost inevitable."
+        }
+      ],
+      "name": "Surgical intervention",
+      "use": "Intestinal strictures",
+      "watch": "Postoperative recurrence is almost inevitable",
+      "standing": "In use"
+    },
+    {
+      "text": "A balloon stretched inside the gut during endoscopy may help in some cases where the narrowed area can be reached.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Endoscopic balloon dilation may be effective in selected cases with accessible strictures."
+        }
+      ],
+      "name": "Endoscopic balloon dilation",
+      "use": "Intestinal strictures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Drugs often used for Crohn's disease, such as corticosteroids, 5-ASA, and anti-TNF agents, do not work for this condition. Oral prostaglandin copies have also not been shown to work.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Oral PG analogs have not proven effective, and drugs commonly used for Crohn’s disease (e.g., corticosteroids, 5-ASA, anti-TNF agents) are ineffective."
+        }
+      ],
+      "name": "Crohn's disease drugs",
+      "use": "Not effective for this condition",
+      "watch": "Ineffective",
+      "standing": "Stopped"
+    },
+    {
+      "text": "A small number of case reports say that thiopurines or ruxolitinib worked well. Ruxolitinib is a drug that blocks JAK1. These patients also had bone marrow fibrosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Some case reports describe successful treatment with thiopurines or the JAK1 inhibitor ruxolitinib in patients with concurrent bone marrow fibrosis."
+        }
+      ],
+      "name": "Thiopurines or ruxolitinib",
+      "use": "Patients with concurrent bone marrow fibrosis",
+      "watch": "Based on case reports",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is passed down in an autosomal recessive way. This means a child needs two copies of the faulty gene. Parents who are related to each other were seen in 27% of cases. Families with several affected members were seen in 26% of cases. However, most cases happen by chance.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S3",
+          "quote": "Parental consanguinity and familial clustering were observed in 27% and 26% of cases, respectively, though most cases are sporadic."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Unlike typical autosomal recessive disorders, this condition predominantly affects females.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Unlike typical autosomal recessive disorders, CEAS predominantly affects females and is frequently present with extraintestinal manifestations such as digital clubbing, pachydermia, and periostosis."
+        }
+      ],
+      "q": "Why does it affect more women?"
+    }
+  ],
+  "living": [
+    {
+      "text": "If the disease starts in childhood, growth can be slow, puberty may be late, and some girls may stop having periods.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "When the disease occurs in childhood, growth retardation, including delayed puberty, is observed, and amenorrhea may occur in females."
+        }
+      ],
+      "title": "Growth and development"
+    },
+    {
+      "text": "Persistent abdominal pain, anaemia, and malnutrition significantly compromise the quality of life of patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Persistent abdominal pain, anemia, and malnutrition significantly compromise the quality of life of patients, amplifying the global disease burden of CEAS."
+        }
+      ],
+      "title": "Quality of life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis?",
+        "Could this be mistaken for another condition?",
+        "How long does it usually take to get a diagnosis?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the main goals of treatment?",
+        "What are the risks and benefits of surgery?",
+        "Are there any new treatments being developed?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "How is this condition inherited?",
+        "What are the chances of my other children being affected?",
+        "Should my family members be tested?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact way the disease starts is still not clear and needs more study.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The detailed mechanism of disease onset remains unclear and requires further investigation."
+        }
+      ]
+    },
+    {
+      "text": "Factors associated with the age of onset remain unknown.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Factors associated with the age of onset remain unknown."
+        }
+      ]
+    }
+  ]
+}

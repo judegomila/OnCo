@@ -1,0 +1,448 @@
+{
+  "orpha": "1896",
+  "slug": "eec-syndrome",
+  "name": "EEC syndrome",
+  "synonyms": [
+    "Ectrodactyly-ectodermal dysplasia-cleft lip/palate syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1896",
+      "url": "https://www.orpha.net/en/disease/detail/1896",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Buss 1995: Twenty-four cases of the EEC syndrome: clinical presentation and management",
+      "url": "https://doi.org/10.1136/jmg.32.9.716",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Tanboğa 1992: Dental management of a child with EEC syndrome",
+      "url": "https://doi.org/10.1111/j.1365-263x.1992.tb00017.x",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Augello 2015: Two case reports with literature review of the EEC syndrome: Clinical presentation and management",
+      "url": "https://doi.org/10.3109/23320885.2015.1086273",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Elhamouly 2019: Dental management of a child with ectrodactyly ectodermal dysplasia cleft lip/palate syndrome: A case report",
+      "url": "https://doi.org/10.1111/scd.12364",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Garrocho-Rangel 2023: Oral management of children/adolescents with ectrodactyly-ectodermal dysplasia-clefting (EEC) syndrome: A scoping review",
+      "url": "https://doi.org/10.1111/scd.12752",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Barbaro 2023: Innovative Therapeutic Approaches for the Treatment of the Ocular Morbidities in Patients with EEC Syndrome",
+      "url": "https://doi.org/10.3390/cells12030495",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "EEC syndrome is a rare condition. It affects the hands and feet, skin, hair, and teeth. It can also cause a cleft lip or cleft palate. It is caused by changes in the TP63 gene.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "EEC syndrome. ORPHA:1896. Also called: Ectrodactyly-ectodermal dysplasia-cleft lip/palate syndrome.\nGenes: TP63."
+      },
+      {
+        "src": "S5",
+        "quote": "Ectrodactyly ectodermal dysplasia with clefting is a rare syndrome resulting from TP63 gene mutations."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "EEC syndrome is a genetic condition caused by changes in the TP63 gene. It is inherited in an autosomal dominant pattern. Many cases are new (de novo) and not seen in the family before.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ectrodactyly ectodermal dysplasia with clefting is a rare syndrome resulting from TP63 gene mutations. It is inherited in autosomal dominant manner or as a de novo transfiguration."
+        },
+        {
+          "src": "S7",
+          "quote": "Most of the cases are sporadic, related to de novo mutations arising during early-stage development. Familial cases show an autosomic dominant inheritance."
+        }
+      ]
+    },
+    {
+      "text": "The main features are ectrodactyly (split hands or feet), ectodermal dysplasia (problems with skin, hair, nails, and teeth), and cleft lip or palate. Other features can include eye problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The EEC syndrome is a condition characterized by ectrodactyly, ectodermal dysplasia and clefting of the lip and/or palate."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Corneal erosion: Frequent (79-30%). Cleft lip: Frequent (79-30%). Hypospadias: Occasional (29-5%). Vesicoureteral reflux: Occasional (29-5%). Cleft palate: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "Eye problems are a major concern. Limbal stem cell failure, which causes the cornea to become cloudy and can lead to vision loss, often develops in the second or third decade of life. There is no cure for the eye problems, but treatments can help manage symptoms.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The major cause of visual morbidity is limbal stem cell failure, which develops in the second to third decade of life. Patients often show ocular surface alterations, such as recurrent blepharitis and conjunctivitis, superficial microlesions of the cornea, and spontaneous corneal perforation and ulceration, leading to progressive corneal clouding and eventually visual loss. No definitive cures are currently available, and treatments to alleviate symptoms are only palliative."
+        }
+      ]
+    },
+    {
+      "text": "Management requires a team of specialists, including geneticists and dentists. Early involvement of a clinical geneticist is important.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Multidisciplinary management is necessary with the early involvement of the clinical geneticist."
+        },
+        {
+          "src": "S6",
+          "quote": "A medical/dental multidisciplinary approach is needed for the management of EEC syndrome."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "EEC syndrome is caused by changes in the TP63 gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: TP63."
+        }
+      ],
+      "value": "TP63 gene"
+    },
+    {
+      "text": "It is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "The main features are split hands or feet, problems with skin, hair, and teeth, and cleft lip or palate.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The EEC syndrome is a condition characterized by ectrodactyly, ectodermal dysplasia and clefting of the lip and/or palate."
+        }
+      ],
+      "value": "Triad of features"
+    },
+    {
+      "text": "Eye problems, especially limbal stem cell failure, are a major cause of vision loss.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The major cause of visual morbidity is limbal stem cell failure, which develops in the second to third decade of life."
+        }
+      ],
+      "value": "Limbal stem cell failure"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the TP63 gene affects how the body develops.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Ectrodactyly-Ectodermal dysplasia-Clefting (EEC) syndrome is caused by heterozygous missense point mutations in the p63 gene, an important transcription factor during embryogenesis and for stem cell differentiation in stratified epithelia."
+        }
+      ]
+    },
+    {
+      "text": "This leads to split hands or feet, problems with skin, hair, and teeth, and cleft lip or palate.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The EEC syndrome is a condition characterized by ectrodactyly, ectodermal dysplasia and clefting of the lip and/or palate."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the eyes can be affected by limbal stem cell failure, which causes the cornea to become cloudy and can lead to vision loss.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The major cause of visual morbidity is limbal stem cell failure, which develops in the second to third decade of life. Patients often show ocular surface alterations, such as recurrent blepharitis and conjunctivitis, superficial microlesions of the cornea, and spontaneous corneal perforation and ulceration, leading to progressive corneal clouding and eventually visual loss."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "EEC syndrome is present from before birth or at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Antenatal, Neonatal",
+      "title": "Before birth and at birth"
+    },
+    {
+      "text": "Cleft lip or palate can be repaired in early infancy, around 3-4 months of age.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We report on siblings who suffer from EEC syndrome and show our experiences of the \"Basel concept\" of cleft lip/palate repair based on the early, one-stage closure of all components. It is performed in the age of 3-4 months to provide early normal conditions for anatomy and muscle function."
+        }
+      ],
+      "age": "3-4 months",
+      "title": "Early infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "Split hands or feet (ectrodactyly).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Split hand: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Split foot: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ectrodactyly: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Hands and feet",
+      "name": "Ectrodactyly"
+    },
+    {
+      "text": "Dry skin, sparse or coarse hair, and problems with nails.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dry skin: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Sparse hair: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Coarse hair: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nail dystrophy: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin, hair, and nails",
+      "name": "Ectodermal dysplasia"
+    },
+    {
+      "text": "Missing teeth, small teeth, and problems with tooth enamel.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Tooth agenesis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microdontia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of dental enamel: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Teeth",
+      "name": "Dental problems"
+    },
+    {
+      "text": "Problems with the cornea and light sensitivity.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Corneal erosion: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Keratitis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Photophobia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eye problems"
+    },
+    {
+      "text": "Cleft lip or palate.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cleft lip: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cleft palate: Occasional (29-5%)."
+        }
+      ],
+      "part": "Mouth",
+      "name": "Cleft lip or palate"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular dental checks are important to manage teeth and prevent oral diseases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pediatric dentists must play a principal role in the prevention and treatment of oral diseases; particularly the preservation of the primary and mixed dentitions, trying to achieve normal orofacial growth."
+        }
+      ],
+      "organ": "Teeth and mouth",
+      "test": "Dental checks",
+      "who": "Pediatric dentist",
+      "start": "Childhood",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "EEC syndrome is diagnosed based on the main features: split hands or feet, problems with skin, hair, and teeth, and cleft lip or palate.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The EEC syndrome is a condition characterized by ectrodactyly, ectodermal dysplasia and clefting of the lip and/or palate."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Surgery to repair cleft lip or palate is often done in early infancy, around 3-4 months of age.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is performed in the age of 3-4 months to provide early normal conditions for anatomy and muscle function."
+        }
+      ],
+      "name": "Cleft lip/palate repair",
+      "use": "To repair cleft lip or palate",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Dental treatment is needed to manage teeth and prevent oral diseases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pediatric dentists must play a principal role in the prevention and treatment of oral diseases; particularly the preservation of the primary and mixed dentitions, trying to achieve normal orofacial growth."
+        }
+      ],
+      "name": "Dental treatment",
+      "use": "To manage teeth and prevent oral diseases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Eye treatments are available to manage symptoms, but there is no cure for the eye problems.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "No definitive cures are currently available, and treatments to alleviate symptoms are only palliative."
+        }
+      ],
+      "name": "Eye treatments",
+      "use": "To manage eye symptoms",
+      "watch": "No cure available",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "EEC syndrome is passed down in a family in a way called autosomal dominant. This means one changed copy of the gene is enough to cause the condition. Many cases are new, meaning the change happens for the first time in the child and was not seen in the family before.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S7",
+          "quote": "Most of the cases are sporadic, related to de novo mutations arising during early-stage development. Familial cases show an autosomic dominant inheritance."
+        }
+      ],
+      "q": "How is EEC syndrome inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with EEC syndrome may have problems with how they see themselves.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Altered self-image was also noted in some cases."
+        }
+      ],
+      "title": "Self-image"
+    },
+    {
+      "text": "In one case report, dental treatment improved the child's quality of life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The child's quality of life was consequently improved. This was evidenced by the reduced response scores of the child perception questionnaire (CPQ 11-14 ) after treatment."
+        }
+      ],
+      "title": "Quality of life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What are the main features of EEC syndrome in my child?",
+        "What genetic testing is available to confirm the diagnosis?",
+        "What specialists should we see for management?"
+      ]
+    },
+    {
+      "when": "For eye care",
+      "qs": [
+        "How often should my child have eye checks?",
+        "What are the signs of limbal stem cell failure?",
+        "What treatments are available for eye problems?"
+      ]
+    },
+    {
+      "when": "For dental care",
+      "qs": [
+        "How often should my child have dental checks?",
+        "What dental treatments are needed for my child?",
+        "How can we prevent oral diseases?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The effectiveness and safety of new treatments for eye problems, such as gene therapy and cell therapy, are not yet proven.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "However, as the number of patients with EEC syndrome is too limited, further studies are still necessary to prove the effectiveness (and safety) of these innovative therapeutic approaches to counteract the premature differentiation of limbal stem cells."
+        }
+      ]
+    }
+  ]
+}

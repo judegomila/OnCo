@@ -1,0 +1,528 @@
+{
+  "orpha": "2398",
+  "slug": "multiple-symmetric-lipomatosis",
+  "name": "Multiple symmetric lipomatosis",
+  "synonyms": [
+    "Cephalothoracic lipodystrophy",
+    "Familial benign cervical lipomatosis",
+    "Launois-Bensaude lipomatosis",
+    "Madelung disease"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2398",
+      "url": "https://www.orpha.net/en/disease/detail/2398",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Conroy 2006: Airway management: a patient with Madelung disease",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16918119/",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Liu 2021: Madelung Disease Epidemiology and Clinical Characteristics: a Systemic Review",
+      "url": "https://doi.org/10.1007/s00266-020-02083-5",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "da 2017: Madelung Disease Affecting Scrotal Region",
+      "url": "https://doi.org/10.1097/sap.0000000000000714",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Ma 2023: Analysis of Madelung disease based on sc-RNA sequencing: A case report and literature review",
+      "url": "https://doi.org/10.1016/j.molimm.2023.04.005",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Schiltz 2018: Multiple Symmetric Lipomatosis: New Classification System Based on the Largest German Patient Cohort",
+      "url": "https://doi.org/10.1097/gox.0000000000001722",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Multiple symmetric lipomatosis is a condition where non-encapsulated fat grows in symmetrical patterns, primarily around the neck and shoulders. It is associated with joint stiffness, nerve symptoms, and insulin resistance.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Multiple symmetric lipomatosis (MSL) is defined as a disorder of nonencapsulated adipose tissue growth."
+      },
+      {
+        "src": "S2",
+        "quote": "This disease is characterized by abnormal adipose tissue growth primarily in the neck and shoulder regions."
+      },
+      {
+        "src": "S1",
+        "quote": "Insulin resistance: Frequent (79-30%). Multiple lipomas: Very frequent (99-80%). Gait disturbance: Frequent (79-30%). Reduced tendon reflexes: Frequent (79-30%). Joint stiffness: Very frequent (99-80%). Hepatomegaly: Frequent (79-30%). Arthralgia: Very frequent (99-80%). Paresthesia: Frequent (79-30%). Abnormal adipose tissue morphology: Very frequent (99-80%). Peripheral neuropathy: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Multiple symmetric lipomatosis (MSL), also known as Madelung disease, is a lipid metabolic disorder characterized by the growth of non-encapsulated adipose tissue. It typically presents in adults, with an average age of onset between 45 and 65 years, and is most commonly found in Europe and Mediterranean regions.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Multiple symmetric lipomatosis. ORPHA:2398. Also called: Cephalothoracic lipodystrophy; Familial benign cervical lipomatosis; Launois-Bensaude lipomatosis; Madelung disease."
+        },
+        {
+          "src": "S3",
+          "quote": "Madelung disease is a rare lipid metabolic disorder, and most cases are sporadically reported."
+        },
+        {
+          "src": "S6",
+          "quote": "Multiple symmetric lipomatosis (MSL) is defined as a disorder of nonencapsulated adipose tissue growth."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients exhibiting Madelung disease were mostly located in Europe, although some records existed in Asia as well. Average patient age was between 45 and 65 years old."
+        },
+        {
+          "src": "S4",
+          "quote": "Mediterranean countries show higher disease incidence."
+        }
+      ]
+    },
+    {
+      "text": "The condition is marked by symmetrical, diffuse fat deposits, most frequently affecting the neck and shoulder regions. It is associated with various metabolic disorders, including hypercholesterinemia and hypothyroidism.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is a benign tumor characterized by symmetrical diffuse adipose tissue deposition in the proximal extremities and neck."
+        },
+        {
+          "src": "S2",
+          "quote": "This disease is characterized by abnormal adipose tissue growth primarily in the neck and shoulder regions."
+        },
+        {
+          "src": "S3",
+          "quote": "Madelung disease is associated with various metabolic disorders, and hematoma and seroma were the most common complications."
+        },
+        {
+          "src": "S6",
+          "quote": "Hypercholesterinemia and hypothyroidism were frequent comorbidities, and blood analyses were normal besides a hypercholesterinemia."
+        }
+      ]
+    },
+    {
+      "text": "A new classification system based on a German patient cohort identified five subtypes (Ia, Ib, Ic, II, and III) that successfully categorized all patients, whereas the older Donhauser classification was insufficient for more than half of them.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "According to the established Donhauser classification, less than 50% of the patients could be classified. Therefore, based on the constellations of MSL-affected body areas, a new classification that divides phenotypes of MSL into 5 types (Ia, Ib, Ic, II, and III) was set up and was able to cover 100% of our patients."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is primarily palliative, focusing on surgical resection or liposuction to remove excess fat. While these procedures are considered the most effective methods, they are limited by a recurrence rate of 18.3%. Liposuction is associated with fewer complications but a higher risk of relapse compared to lipectomy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "palliative treatment, such as surgical resection of adipose tissue or liposuction, is still the mainstream treatment for MD. However, the effectiveness of palliative surgery is limited, and most patients still relapse or metastasize after treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "Overall recurrence rate was 18.3%, with similar recurrence rates after lipectomy and liposuction. Fewer complications occurred after liposuction compared with lipectomy, but relapse was more common after liposuction."
+        },
+        {
+          "src": "S3",
+          "quote": "Lipectomy and liposuction are considered to be the most effective treatment methods for Madelung disease; however, choice of surgery should be based on comprehensive consideration of the disease, such as severity, mass location, and patient expectations."
+        }
+      ]
+    },
+    {
+      "text": "In a patient with Madelung disease, a complete airway assessment was challenging due to the extreme circumferential girth of the adipose tissue in the neck, and awake fiberoptic intubation was planned and used successfully.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As a result of this pathology, a complete airway assessment was challenging. The patient's Mallampati classification was class III with visualization of the soft palate only. Other elements of a full assessment such as thyromental distance, sternomental distance, and tracheal orientation were impossible to evaluate because of the extreme circumferential girth of the adipose tissue in the neck."
+        },
+        {
+          "src": "S2",
+          "quote": "The patient was deemed as having a difficult airway, and an awake fiberoptic intubation was planned and used successfully."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence in the catchment area of a German study was 1:25,000, while point prevalence in Italy is 1-9 per 100,000.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Prevalence of MSL in the catchment area was found to be 1:25,000."
+        },
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Italy: 1-9 / 100 000."
+        }
+      ],
+      "value": "1:25,000 (German catchment area); 1-9/100,000 (Italy)"
+    },
+    {
+      "text": "Recurrence Rate",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Overall recurrence rate was 18.3%, with similar recurrence rates after lipectomy and liposuction."
+        }
+      ],
+      "value": "18.3%"
+    },
+    {
+      "text": "Most Common Location",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Type I was the most common form of the disease, and the neck was the most common location for tumors."
+        }
+      ],
+      "value": "Neck"
+    },
+    {
+      "text": "Gender Ratio",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The male to female ratio was found to be 1:2.5 (male:female)."
+        }
+      ],
+      "value": "1:2.5 (male:female)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause of multiple symmetric lipomatosis is not fully explained, though it is linked to a lipid metabolic disorder.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Until now, the etiology and pathogenesis of the disease have not been fully explained, resulting in difficulties in diagnosis and treatment"
+        },
+        {
+          "src": "S3",
+          "quote": "Madelung disease is a rare lipid metabolic disorder"
+        }
+      ]
+    },
+    {
+      "text": "This leads to the growth of non-encapsulated adipose tissue, which is not contained within a membrane.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Multiple symmetric lipomatosis (MSL) is defined as a disorder of nonencapsulated adipose tissue growth."
+        }
+      ]
+    },
+    {
+      "text": "The fat deposits typically appear in symmetrical patterns, most often around the neck, shoulders, and proximal extremities.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is a benign tumor characterized by symmetrical diffuse adipose tissue deposition in the proximal extremities and neck."
+        },
+        {
+          "src": "S2",
+          "quote": "This disease is characterized by abnormal adipose tissue growth primarily in the neck and shoulder regions."
+        }
+      ]
+    },
+    {
+      "text": "As the tissue grows, it can cause physical symptoms such as joint stiffness, gait disturbance, and nerve-related issues like paresthesia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gait disturbance: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Reduced tendon reflexes: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint stiffness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arthralgia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Paresthesia: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is also associated with metabolic changes, including insulin resistance and high cholesterol.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Insulin resistance: Frequent (79-30%)."
+        },
+        {
+          "src": "S6",
+          "quote": "Hypercholesterinemia and hypothyroidism were frequent comorbidities"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can begin in childhood, adolescence, adulthood, or in the elderly, though the average age of patients is between 45 and 65 years.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly."
+        },
+        {
+          "src": "S3",
+          "quote": "Average patient age was between 45 and 65 years old."
+        }
+      ],
+      "age": "Childhood to Elderly",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Abnormal fat growth in these areas is a common presentation, with the neck being the most common location for tumors.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This disease is characterized by abnormal adipose tissue growth primarily in the neck and shoulder regions."
+        },
+        {
+          "src": "S3",
+          "quote": "the neck was the most common location for tumors."
+        }
+      ],
+      "part": "Neck and Shoulders",
+      "name": "Neck and Shoulders"
+    },
+    {
+      "text": "Joint stiffness and arthralgia (joint pain) are very frequent symptoms.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Joint stiffness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arthralgia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "Peripheral neuropathy, reduced tendon reflexes, and paresthesia (tingling or numbness) are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Reduced tendon reflexes: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Paresthesia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Peripheral neuropathy: Frequent (79-30%)."
+        }
+      ],
+      "part": "Nervous System",
+      "name": "Nervous System"
+    },
+    {
+      "text": "Hepatomegaly (enlarged liver) is a frequent finding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Frequent (79-30%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "The condition is associated with insulin resistance, hypercholesterinemia, and hypothyroidism.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Insulin resistance: Frequent (79-30%)."
+        },
+        {
+          "src": "S6",
+          "quote": "Hypercholesterinemia and hypothyroidism were frequent comorbidities"
+        }
+      ],
+      "part": "Metabolic System",
+      "name": "Metabolic System"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A new classification system using five subtypes (Ia, Ib, Ic, II, and III) was developed to better categorize patients, as the older Donhauser system was not sufficient for all cases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "According to the established Donhauser classification, less than 50% of the patients could be classified. Therefore, based on the constellations of MSL-affected body areas, a new classification that divides phenotypes of MSL into 5 types (Ia, Ib, Ic, II, and III) was set up and was able to cover 100% of our patients."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Liposuction is a palliative surgical option used to remove excess fat. It is associated with fewer complications than lipectomy but has a higher rate of relapse.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "palliative treatment, such as surgical resection of adipose tissue or liposuction, is still the mainstream treatment for MD."
+        },
+        {
+          "src": "S3",
+          "quote": "Fewer complications occurred after liposuction compared with lipectomy, but relapse was more common after liposuction."
+        }
+      ],
+      "name": "Liposuction",
+      "use": "Palliative removal of excess fat",
+      "watch": "Higher rate of relapse compared to lipectomy",
+      "standing": "In use"
+    },
+    {
+      "text": "Lipectomy (surgical resection of adipose tissue) is another palliative treatment. It has a lower rate of relapse than liposuction but is associated with more complications.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "palliative treatment, such as surgical resection of adipose tissue or liposuction, is still the mainstream treatment for MD."
+        },
+        {
+          "src": "S3",
+          "quote": "Fewer complications occurred after liposuction compared with lipectomy, but relapse was more common after liposuction."
+        }
+      ],
+      "name": "Lipectomy",
+      "use": "Palliative removal of excess fat",
+      "watch": "More complications compared to liposuction",
+      "standing": "In use"
+    },
+    {
+      "text": "Awake fiberoptic intubation was planned and used successfully for airway management in a patient with Madelung disease who was deemed to have a difficult airway.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The patient was deemed as having a difficult airway, and an awake fiberoptic intubation was planned and used successfully."
+        }
+      ],
+      "name": "Awake fiberoptic intubation",
+      "use": "Airway management during surgery",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern of multiple symmetric lipomatosis is not fully clear, with sources listing autosomal dominant, autosomal recessive, and mitochondrial inheritance, as well as 'not applicable'. Most cases are reported as sporadic.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Mitochondrial inheritance, Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "most cases are sporadically reported."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In a patient with Madelung disease, the growth of fat around the neck and shoulders limited neck movement and made a complete airway assessment challenging.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In addition, flexion and extension of the neck was limited by a minimum of 20 degrees because of the pathology."
+        },
+        {
+          "src": "S2",
+          "quote": "As a result of this pathology, a complete airway assessment was challenging."
+        }
+      ],
+      "title": "Medical Procedures"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the gender ratio for this condition?",
+      "a": {
+        "text": "One study of a German cohort found a male to female ratio of 1:2.5, meaning more women than men were affected.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "The male to female ratio was found to be 1:2.5 (male:female)."
+          }
+        ]
+      },
+      "b": {
+        "text": "Previous literature states that the condition mainly affects Mediterranean males, with a male to female ratio of 15:1.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "affects, as stated in the literature, mainly Mediterranean males (male:female ratio of 15:1)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Which subtype of multiple symmetric lipomatosis do I have?",
+        "What are the specific risks associated with my type of fat deposits?",
+        "How will this condition affect my metabolic health, such as my cholesterol or blood sugar?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What are the chances of the fat growing back after liposuction or lipectomy?",
+        "How will my airway be managed during the procedure?",
+        "What are the most common complications for my specific type of surgery?"
+      ]
+    },
+    {
+      "when": "For long-term care",
+      "qs": [
+        "How often should I be monitored for metabolic issues like insulin resistance?",
+        "Are there any new treatments or clinical trials I should be aware of?",
+        "What can I do to manage the joint stiffness and nerve symptoms I am experiencing?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause and pathogenesis of the disease have not been fully explained.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Until now, the etiology and pathogenesis of the disease have not been fully explained"
+        }
+      ]
+    },
+    {
+      "text": "The worldwide point prevalence of the condition is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

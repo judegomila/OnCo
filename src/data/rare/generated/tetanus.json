@@ -1,0 +1,706 @@
+{
+  "orpha": "3299",
+  "slug": "tetanus",
+  "name": "Tetanus",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3299",
+      "url": "https://www.orpha.net/en/disease/detail/3299",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Centers 2013: Updated recommendations for use of tetanus toxoid, reduced diphtheria toxoid, and acellular pertussis vaccine (Tdap) in pregnant women--Advisory Committee on Immunization Practices (ACIP), 2012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23425962/",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Liang 2018: Prevention of Pertussis, Tetanus, and Diphtheria with Vaccines in the United States: Recommendations of the Advisory Committee on Immunization Practices (ACIP)",
+      "url": "https://doi.org/10.15585/mmwr.rr6702a1",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Rodrigo 2014: Pharmacological management of tetanus: an evidence-based review",
+      "url": "https://doi.org/10.1186/cc13797",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Yen 2019: Tetanus",
+      "url": "https://doi.org/10.1016/s0140-6736(18)33131-3",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Surana 2018: The travel diaries of tetanus and botulinum neurotoxins",
+      "url": "https://doi.org/10.1016/j.toxicon.2017.10.008",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Megighian 2021: Tetanus and tetanus neurotoxin: From peripheral uptake to central nervous tissue targets",
+      "url": "https://doi.org/10.1111/jnc.15330",
+      "kind": "review"
+    },
+    "S40": {
+      "label": "NCT07347938: A Phase 4 Study to Evaluate the Effectiveness and Safety of Siltartoxatug Injection for Tetanus Prophylaxis Following Injury",
+      "url": "https://clinicaltrials.gov/study/NCT07347938",
+      "kind": "trial"
+    },
+    "S53": {
+      "label": "NCT07633119: A Phase Ⅲ Clinical Study of SNA02-48 Injection",
+      "url": "https://clinicaltrials.gov/study/NCT07633119",
+      "kind": "trial"
+    },
+    "S54": {
+      "label": "FDA label: Chlorpromazine",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=023e19a1-0d2d-49e6-a9af-fbbeb7a33c5f",
+      "kind": "label"
+    },
+    "S55": {
+      "label": "FDA label: Diazepam",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09c6e0a1-85ad-4450-cb99-7a6b7b0d3aff",
+      "kind": "label"
+    },
+    "S56": {
+      "label": "FDA label: Pentobarbital",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a202fdc-0dc0-4b1a-b858-886914d27c85",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Tetanus is a life-threatening infection caused by a toxin from the bacterium Clostridium tetani. The toxin blocks the nerves that normally stop muscles from contracting, causing painful spasms and stiffness, often starting in the jaw.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Tetanus is a life-threatening but vaccine-preventable disease caused by a potent neurotoxin produced by Clostridium tetani ."
+      },
+      {
+        "src": "S17",
+        "quote": "It then enters inhibitory interneurons and blocks the release of glycine or GABA causing a spastic paralysis."
+      },
+      {
+        "src": "S9",
+        "quote": "The classical presentation of tetanus seen in patients begins with trismus or ‘locked jaw’ due to spasms of the masseter."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Tetanus is caused by tetanospasmin, a toxin produced by Clostridium tetani spores that enter the body through a break in the skin. The toxin travels to the spinal cord and blocks the release of inhibitory chemicals, leading to uncontrolled muscle spasms and stiffness. It is not spread from person to person.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "C. tetani spores enter the body through breaches in the skin or mucous membranes. Germination of C. tetani spores occurs under anaerobic conditions, such as in necrotic tissue that can result from deep puncture wounds or blunt trauma. C. tetani bacilli vegetate and produce tetanospasmin, a powerful exotoxin that binds irreversibly with neural tissue and causes spasms and rigidity of skeletal muscles. Direct person-to-person transmission of C. tetani does not occur."
+        },
+        {
+          "src": "S17",
+          "quote": "It then enters inhibitory interneurons and blocks the release of glycine or GABA causing a spastic paralysis."
+        }
+      ]
+    },
+    {
+      "text": "The incubation period is typically 3 to 21 days, with a median of 7 days. A shorter incubation period is associated with more severe disease and a poorer prognosis. The illness is usually intense for at least four weeks before subsiding, and the convalescent period is protracted.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The incubation period from injury to symptom onset varies from 3 to 21 days (median: 7 days), with extremes of 1 day to several months. The incubation period depends on the severity and site of the wound. Shorter incubation periods are associated with more severe disease and a poorer prognosis; longer incubation periods are associated with injuries furthest from the central nervous system. The course of disease is variable but is usually intense for ≥4 weeks before subsiding. The convalescent period is usually protracted and long-term neurologic sequelae and intellectual and behavioral abnormalities might follow recovery."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on controlling spasms and autonomic instability, neutralizing circulating toxin with immunoglobulin, cleaning the wound, and giving antibiotics. Because the toxin that has already entered the nervous system cannot be reversed, early treatment is critical. Without high-quality medical care, the condition can be fatal.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The principles of treating tetanus are: reducing muscle spasms, rigidity and autonomic instability (with ventilatory support when necessary); neutralization of tetanus toxin with human antitetanus immunoglobulin or equine antitetanus sera; wound debridement; and administration of antibiotics to eradicate locally proliferating bacteria at the wound site."
+        },
+        {
+          "src": "S9",
+          "quote": "Since the damage caused by tetanospasmin that has entered the nervous system is irreversible, much emphasis is placed on neutralizing the circulating toxin before it enters the nervous system."
+        },
+        {
+          "src": "S3",
+          "quote": "The case-fatality ratio for tetanus is highest in infants and the elderly, and can be as high as 100% without high-quality medical care, but is approximately 10%–20% even in modern health care facilities."
+        }
+      ]
+    },
+    {
+      "text": "In the United States, the incidence of tetanus fell by more than 98% after universal vaccination began in the 1940s. Cases now occur almost exclusively in people who are unvaccinated, inadequately vaccinated, or whose vaccination history is unknown.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "After the introduction of universal vaccination with tetanus toxoid–containing (TT) vaccines in the mid-1940s, the incidence of reported tetanus in the United States declined by >98%, from 0.39 per 100,000 population in 1947, when national reporting began, to 0.01 per 100,000 population by 2016 (CDC, unpublished data, 2016)."
+        },
+        {
+          "src": "S3",
+          "quote": "Tetanus occurs almost exclusively among persons who are unvaccinated or inadequately vaccinated or in those whose vaccination histories are unknown or uncertain."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Europe: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 per 1,000,000 per year"
+    },
+    {
+      "text": "Typical time from injury to symptoms",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The incubation period from injury to symptom onset varies from 3 to 21 days (median: 7 days), with extremes of 1 day to several months."
+        }
+      ],
+      "value": "3 to 21 days (median 7)"
+    },
+    {
+      "text": "Most common early sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Trismus: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Trismus (locked jaw) in 80 to 99% of cases"
+    },
+    {
+      "text": "Case-fatality ratio in modern US healthcare",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The case-fatality ratio for reported tetanus in the United States declined from 18% (1998–2000) to 8.0% (2001–2016) (CDC, unpublished data, 2016)."
+        }
+      ],
+      "value": "8.0% (2001 to 2016, US)"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Autonomic disturbances such as swings in blood pressure, arrhythmias, and hyperpyrexia can contribute to high fatality rates. Complications from muscle spasms, including asphyxiation and pneumonia, are also serious.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The generalized spasms are also accompanied by autonomic disturbances, such as swings in blood pressure, arrhythmias, hyperpyrexia and sweating. Exhaustion, autonomic disturbances, and complications from muscle spasms (for example, asphyxiation, pneumonia, rhabdomyolysis, pulmonary emboli) can contribute to the high fatality rates observed in severe tetanus."
+        }
+      ],
+      "sign": "Sudden changes in blood pressure, heart rate, or temperature during an episode of muscle spasms"
+    }
+  ],
+  "how": [
+    {
+      "text": "Spores of Clostridium tetani, found in soil and animal excrement, enter the body through a break in the skin, such as a deep puncture wound or blunt trauma.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The organism is a ubiquitous, spore-forming, motile Gram-positive bacillus found in high concentrations in soil and animal excrement. C. tetani spores enter the body through breaches in the skin or mucous membranes. Germination of C. tetani spores occurs under anaerobic conditions, such as in necrotic tissue that can result from deep puncture wounds or blunt trauma."
+        }
+      ]
+    },
+    {
+      "text": "In the low-oxygen environment of the wound, the spores germinate into bacteria that produce tetanospasmin, a powerful toxin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Germination of C. tetani spores occurs under anaerobic conditions, such as in necrotic tissue that can result from deep puncture wounds or blunt trauma. C. tetani bacilli vegetate and produce tetanospasmin, a powerful exotoxin that binds irreversibly with neural tissue and causes spasms and rigidity of skeletal muscles."
+        }
+      ]
+    },
+    {
+      "text": "The toxin gets into the blood and travels to the spinal cord. There it stops certain nerve cells from releasing calming chemicals called glycine and GABA.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "TeNT enters the general circulation, binds to peripheral motor neurons and sensory neurons, and is transported retroaxonally to the spinal cord. It then enters inhibitory interneurons and blocks the release of glycine or GABA causing a spastic paralysis."
+        }
+      ]
+    },
+    {
+      "text": "Without these inhibitory signals, motor neurons become overactive, causing the characteristic muscle spasms and rigidity of tetanus.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "TeNT-induced impairment of inhibitory input leads to hyperactivity of motor neurons, causing spastic paralysis, which is the hallmark of tetanus."
+        },
+        {
+          "src": "S3",
+          "quote": "C. tetani bacilli vegetate and produce tetanospasmin, a powerful exotoxin that binds irreversibly with neural tissue and causes spasms and rigidity of skeletal muscles."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Tetanus can occur at any age. In the United States, the median age for non-neonatal cases is 44 years, and the risk of both disease and death is higher in people aged 65 and older.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S3",
+          "quote": "The median age for non-neonatal cases was 44.0 years (range: 2–95 years); 60% of cases occurred in males (CDC, unpublished data, 2016). The risk for both tetanus disease and mortality was higher among persons aged ≥65 years than among persons aged <65 years."
+        }
+      ],
+      "age": "All ages; median 44 in US non-neonatal cases",
+      "title": "Age at onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The toxin causes spasms and rigidity of skeletal muscles. This often begins with trismus (locked jaw), then spreads to cause generalized stiffness, opisthotonus (arching of the back), and reflex spasms, with difficulty swallowing also occurring.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "C. tetani bacilli vegetate and produce tetanospasmin, a powerful exotoxin that binds irreversibly with neural tissue and causes spasms and rigidity of skeletal muscles."
+        },
+        {
+          "src": "S9",
+          "quote": "The classical presentation of tetanus seen in patients begins with trismus or ‘locked jaw’ due to spasms of the masseter. Rigidity then spreads down the arms and trunks over the next 1 to 2 days, progressing to generalized muscle rigidity, stiffness, reflex spasms, opisthotonus and dysphagia."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle spasms and rigidity"
+    },
+    {
+      "text": "The autonomic nervous system can become unstable, causing swings in blood pressure, changes in heart rate (tachycardia or bradycardia), fever, sweating, and elevated levels of stress hormones in the urine.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The generalized spasms are also accompanied by autonomic disturbances, such as swings in blood pressure, arrhythmias, hyperpyrexia and sweating."
+        },
+        {
+          "src": "S1",
+          "quote": "Tachycardia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fever: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertension: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Bradycardia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated urinary norepinephrine: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated urinary epinephrine: Occasional (29-5%)."
+        }
+      ],
+      "part": "Autonomic nervous system",
+      "name": "Autonomic instability"
+    },
+    {
+      "text": "Complications from muscle spasms can include asphyxiation and pneumonia. Respiratory distress and laryngospasm (spasm of the voice box) can also occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Respiratory distress: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Laryngospasm: Occasional (29-5%)."
+        },
+        {
+          "src": "S9",
+          "quote": "Exhaustion, autonomic disturbances, and complications from muscle spasms (for example, asphyxiation, pneumonia, rhabdomyolysis, pulmonary emboli) can contribute to the high fatality rates observed in severe tetanus."
+        }
+      ],
+      "part": "Respiratory system",
+      "name": "Breathing problems"
+    }
+  ],
+  "checks": [
+    {
+      "text": "After a Tdap booster, a booster dose of tetanus and diphtheria toxoids (Td) vaccine is recommended every 10 years to maintain ongoing protection against tetanus and diphtheria.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "After receipt of Tdap, adolescents and adults are recommended to receive a booster tetanus and diphtheria toxoids (Td) vaccine every 10 years to assure ongoing protection against tetanus and diphtheria."
+        }
+      ],
+      "organ": "General",
+      "test": "Tetanus and diphtheria booster vaccination",
+      "who": "Adolescents and adults",
+      "start": "After Tdap",
+      "repeat": "Every 10 years"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Because tetanus is rare, doctors may not think of it until the symptoms are clear, which can delay diagnosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Due to its rarity, many diagnostic delays occur as physicians may not consider the diagnosis until the manifestations become overt."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Because tetanus is rare, doctors may not consider the diagnosis until the symptoms are clear, which can delay treatment.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Due to its rarity, many diagnostic delays occur as physicians may not consider the diagnosis until the manifestations become overt."
+        }
+      ],
+      "name": "Diagnostic delay"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Diazepam is a benzodiazepine used as standard therapy to control muscle spasms in tetanus. It has sedative, anticonvulsant, and muscle relaxant effects. In a Cochrane review, it was associated with better survival in children compared to a combination of phenobarbitone and chlorpromazine, though the evidence base is small.",
+      "evidence": [
+        {
+          "src": "S55",
+          "quote": "Diazepam is a useful adjunct for the relief of skeletal muscle spasm due to reflex spasm to local pathology (such as inflammation of the muscles or joints, or secondary to trauma); spasticity caused by upper motor neuron disorders (such as cerebral palsy and paraplegia); athetosis; stiff-man syndrome; and tetanus."
+        },
+        {
+          "src": "S9",
+          "quote": "Benzodiazepines are the standard therapy for controlling muscle spasms in tetanus and have gained popularity over other agents due to their combined muscle relaxant, anticonvulsant, sedative and anxiolytic effects, which can be quite useful in managing a patient with tetanus."
+        },
+        {
+          "src": "S9",
+          "quote": "In a Cochrane review to assess the relative efficacy of diazepam in the treatment of tetanus in adults and children, Okoromah and Lesi concluded that using diazepam was associated with better survival rate in children when compared to a combination of phenobarbitone and chlorpromazine (relative risk for death 0.36, 95% confidence interval 0.15 to 0.86; risk difference −0.22, 95% confidence interval −0.38 to −0.06). However, despite searching for all randomized and quasi randomized trials in many databases, they only managed to find two trials matching the inclusion criteria (n = 134) demonstrating the paucity of evidence for pharmacological therapy in tetanus."
+        }
+      ],
+      "name": "Diazepam",
+      "use": "To control muscle spasms in tetanus",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Chlorpromazine is a phenothiazine used as an adjunct in the treatment of tetanus, particularly for sedation in resource-limited settings.",
+      "evidence": [
+        {
+          "src": "S54",
+          "quote": "As an adjunct in the treatment of tetanus."
+        },
+        {
+          "src": "S9",
+          "quote": "Phenothiazines such as chlorpromazine are also used for sedation in resource-limited settings."
+        }
+      ],
+      "name": "Chlorpromazine",
+      "use": "As an adjunct for sedation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Pentobarbital is used as an anticonvulsant in anesthetic doses for the emergency control of acute convulsive episodes associated with tetanus.",
+      "evidence": [
+        {
+          "src": "S56",
+          "quote": "Anticonvulsant, in anesthetic doses, in the emergency control of certain acute convulsive episodes, e.g., those associated with status epilepticus, cholera, eclampsia, meningitis, tetanus, and toxic reactions to strychnine or local anesthetics."
+        }
+      ],
+      "name": "Pentobarbital",
+      "use": "For emergency control of convulsive episodes",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Human antitetanus immunoglobulin (HTIg) or equine antitetanus serum is given to neutralize circulating toxin before it enters the nervous system. The damage caused by toxin that has already entered the nerves is irreversible, so early administration is critical.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Administration of human antitetanus immunoglobulin (HTIg) or equine antitetanus serum is an established practice in the treatment of tetanus. Since the damage caused by tetanospasmin that has entered the nervous system is irreversible, much emphasis is placed on neutralizing the circulating toxin before it enters the nervous system."
+        }
+      ],
+      "name": "Human antitetanus immunoglobulin (HTIg) or equine antitetanus serum",
+      "use": "To neutralize circulating toxin",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Antibiotics such as penicillin G, metronidazole, and doxycycline are given to eradicate the bacteria at the wound site. Some argue that metronidazole may be a better option because penicillin may theoretically potentiate the action of the toxin, though a randomized trial found no significant difference in outcome between the two.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The antibiotics that can be used include penicillin G, metronidazole and doxycycline."
+        },
+        {
+          "src": "S9",
+          "quote": "While penicillin and metronidazole are both recommended in treating tetanus, some argue that metronidazole may be a better option. This is based on the fact that penicillin produces a non-competitive voltage-dependent inhibition of GABA-A receptors obtunding post-synaptic inhibitory potentials. In this regard, penicillin in large doses is known to cause seizures and many have proposed a theoretical possibility of potentiating the action of tetanospasmin."
+        },
+        {
+          "src": "S9",
+          "quote": "Later, in a randomized controlled trial in India, Ganesh Kumar and colleagues assessed outcome after three different antibiotic preparations were given to 161 patients with tetanus. These were benzathine penicillin (1.2 million units as a single dose intramuscularly; n = 56), intravenous benzyl penicillin (2 million units every 4 hours for 10 days; n = 50) and oral metronidazole (600 mg every 6 hours for 10 days; n = 55). While the three arms were similar in age distribution, sex and severity of tetanus score according to Ablett criteria, no significant difference in outcome was observed in relation to the duration of hospital stay, need for mechanical ventilation, need for neuromuscular blockade and concurrent respiratory tract infections."
+        },
+        {
+          "src": "S9",
+          "quote": "The principles of treating tetanus are: reducing muscle spasms, rigidity and autonomic instability (with ventilatory support when necessary); neutralization of tetanus toxin with human antitetanus immunoglobulin or equine antitetanus sera; wound debridement; and administration of antibiotics to eradicate locally proliferating bacteria at the wound site."
+        }
+      ],
+      "name": "Antibiotics (penicillin G, metronidazole, doxycycline)",
+      "use": "To eradicate bacteria at the wound site",
+      "watch": "Penicillin may theoretically potentiate the toxin's action.",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravenous magnesium sulfate is used to control muscle spasms and autonomic dysfunction. It is a relatively inexpensive option. A meta-analysis showed it does not reduce mortality, and it may not be sufficient as sole therapy in severe disease. It requires close monitoring to avoid toxicity.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Magnesium sulfate is a widely accepted therapy for controlling eclampsia in obstetric practice. It functions as a physiological antagonist of calcium at the cellular level causing vasodilatation, presynaptic neuromuscular blockade and prevention of catecholamine release. It also has anticonvulsant properties."
+        },
+        {
+          "src": "S9",
+          "quote": "A meta-analysis of all three trials showed that magnesium did not reduce mortality in tetanus. Overall, from the available evidence it can be assumed that magnesium does have a therapeutic benefit in controlling muscle spasms and reducing autonomic instability."
+        },
+        {
+          "src": "S9",
+          "quote": "Magnesium sulfate remains a relatively inexpensive treatment option to control muscle spasms and autonomic dysfunction in tetanus. However, it alone may not be sufficient to control spasms in severe disease. It also needs frequent clinical and laboratory monitoring to avoid toxicity and has no effect on mortality."
+        }
+      ],
+      "name": "Intravenous magnesium sulfate",
+      "use": "To control muscle spasms and autonomic dysfunction",
+      "watch": "Needs frequent monitoring to avoid toxicity. No proven mortality benefit.",
+      "standing": "In use"
+    },
+    {
+      "text": "Baclofen given into the spinal fluid can stop spasms quickly. It works by acting on a type of nerve receptor called GABA-B. We only have evidence from small groups of patients. It is costly and can cause infection in the brain or spinal cord, so it is not suitable as routine care where resources are limited.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Baclofen is a GABA-B receptor agonist. Oral baclofen is thought to have poor penetration across the blood–brain barrier and hence is ineffective in tetanus. However, intrathecal administration is shown to abolish spasms promptly."
+        },
+        {
+          "src": "S9",
+          "quote": "The evidence base for baclofen is far smaller than that for magnesium sulfate. It is noted that the daily baclofen dose infused ranged from 500 to 2,000 μg in many of these case reports. At these doses, respiratory depression as well as cardiovascular instability were observed. Therefore, intrathecal administration of baclofen cannot be recommended without ICU and ventilatory facilities."
+        },
+        {
+          "src": "S9",
+          "quote": "Intrathecal baclofen is an effective option to relieve spasms till recovery but its use is limited due to costs and the risks of introducing concurrent central nervous system infection."
+        }
+      ],
+      "name": "Intrathecal baclofen",
+      "use": "To relieve spasms",
+      "watch": "Risk of central nervous system infection, respiratory depression, and cardiovascular instability. High cost.",
+      "standing": "In use"
+    },
+    {
+      "text": "Active immunization with tetanus toxoid is recommended as part of treatment because tetanus infection does not induce immunity. It should be given at a separate site from the immunoglobulin. Unvaccinated patients will need two more booster doses within a year.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Tetanus infection does not induce immunity; therefore, active immunization is also recommended for a patient as part of treatment. The tetanus toxoid should be given at a separate site from immunoglobulin administration. Those who have not had active immunization before will need another two booster doses within 1 year of the first dose."
+        }
+      ],
+      "name": "Tetanus toxoid vaccine",
+      "use": "To provide active immunity after infection",
+      "watch": "Must be given at a separate site from immunoglobulin.",
+      "standing": "In use"
+    },
+    {
+      "text": "Siltartoxatug is being studied in a Phase 4 trial for tetanus prophylaxis following injury. It is being compared with human tetanus immunoglobulin (HTIG), tetanus antitoxin (TAT), and F(ab')2 fragments.",
+      "evidence": [
+        {
+          "src": "S40",
+          "quote": "A Phase 4 Study to Evaluate the Effectiveness and Safety of Siltartoxatug Injection for Tetanus Prophylaxis Following Injury. Status: RECRUITING. Phase: not a drug trial. Tests: Siltartoxatug Injection, HTIG/TAT/F(ab')₂. Ages: 18 Years to any. Study sites were selected from hospitals across diverse regions of China. Approximately 6,000 participants who require passive immunization against tetanus due to various injuries (including those with severe wounds or heavily contaminated injuries) will be enrolled per clinical practice: Participants receiving siltartoxatug for tetanus prophylaxis and meeting eligibility criteria will be assigned to the siltartoxatug group (n=4,000); Participants receiving other passive immunizing agents (HTIG, TAT, or F(ab')₂) for tetanus prophylaxis and meeting eligibility criteria will be assigned to the control group (n=2,000), comprising approximately 1,000 HTIG recipients and 1,000 TAT/F(ab')₂ recipients."
+        }
+      ],
+      "name": "Siltartoxatug",
+      "use": "For tetanus prophylaxis following injury",
+      "watch": "Results are not yet available.",
+      "standing": "In trials"
+    },
+    {
+      "text": "SNA02-48 is an injection being studied in a Phase 3 trial to compare its efficacy and safety with human tetanus immunoglobulin (HTIG) for tetanus prophylaxis.",
+      "evidence": [
+        {
+          "src": "S53",
+          "quote": "A Phase Ⅲ Clinical Study of SNA02-48 Injection. Status: NOT_YET_RECRUITING. Phase: PHASE3. Tests: SNA02-48, Human tetanus immunoglobulin (HTIG). Ages: 18 Years to any. The primary objective of this clinical trial is to compare the efficacy and safety of SNA02-48 injection with Human Tetanus Immunoglobulin (HTIG) for tetanus prophylaxis."
+        }
+      ],
+      "name": "SNA02-48",
+      "use": "For tetanus prophylaxis",
+      "watch": "Results are not yet available.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Cleaning and removing dead tissue from the wound is part of the standard care for tetanus, alongside controlling spasms and neutralising the toxin.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The principles of treating tetanus are: reducing muscle spasms, rigidity and autonomic instability (with ventilatory support when necessary); neutralization of tetanus toxin with human antitetanus immunoglobulin or equine antitetanus sera; wound debridement; and administration of antibiotics to eradicate locally proliferating bacteria at the wound site."
+        },
+        {
+          "src": "S11",
+          "quote": "Treatment for tetanus aims to control spasms and reduce cardiovascular instability, and consists of wound debridement, antitoxin, antibiotics, and supportive care."
+        }
+      ],
+      "name": "Wound debridement",
+      "use": "Part of standard treatment for tetanus",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Breathing support with a machine is used when needed, and without access to it, deaths from tetanus remain high.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The principles of treating tetanus are: reducing muscle spasms, rigidity and autonomic instability (with ventilatory support when necessary); neutralization of tetanus toxin with human antitetanus immunoglobulin or equine antitetanus sera; wound debridement; and administration of antibiotics to eradicate locally proliferating bacteria at the wound site."
+        },
+        {
+          "src": "S11",
+          "quote": "Nevertheless, without access to mechanical ventilation, mortality from tetanus remains high."
+        }
+      ],
+      "name": "Mechanical ventilation",
+      "use": "Breathing support when necessary",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Tetanus is an infection caused by bacteria found in the environment. It is not spread from person to person.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Direct person-to-person transmission of C. tetani does not occur."
+        },
+        {
+          "src": "S3",
+          "quote": "The organism is a ubiquitous, spore-forming, motile Gram-positive bacillus found in high concentrations in soil and animal excrement."
+        }
+      ],
+      "q": "Is tetanus genetic or contagious?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnant women should have a Tdap vaccine during every pregnancy, ideally between 27 and 36 weeks. This helps protect the baby from whooping cough and keeps the mother's tetanus protection up to date. If a woman has never had a tetanus vaccine, she should have three doses to protect both her and the baby from tetanus.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Women are recommended to receive a dose of Tdap during each pregnancy, which should be administered from 27 through 36 weeks' gestation, regardless of previous receipt of Tdap."
+        },
+        {
+          "src": "S2",
+          "quote": "Pregnant women with unknown or incomplete tetanus vaccination To ensure protection against maternal and neonatal tetanus, pregnant women who never have been vaccinated against tetanus should receive three vaccinations containing tetanus and reduced diphtheria toxoids. The recommended schedule is 0, 4 weeks, and 6 through 12 months. Tdap should replace 1 dose of Td, preferably between 27 and 36 weeks gestation to maximize the maternal antibody response and passive antibody transfer to the infant."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Recovery from tetanus usually takes a long time. Some people may have lasting nerve problems, or changes in thinking and behaviour, after they recover.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The convalescent period is usually protracted and long-term neurologic sequelae and intellectual and behavioral abnormalities might follow recovery."
+        }
+      ],
+      "title": "Recovery and long-term effects"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is intrathecal administration of immunoglobulin beneficial?",
+      "a": {
+        "text": "One study that combined results from other studies found that giving immunoglobulin or antitetanus serum into the spinal fluid is better than giving it into a muscle.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "A later metanalysis by Kabura and colleagues, however, concluded that intrathecal immunoglobulin or antitetanus serum administration is preferable to standard intramuscular administration."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another study does not advise giving human immunoglobulin or horse antitetanus serum into the spinal fluid, except as part of a randomised clinical trial.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "The analysis by Abrutyn and Berlin does not recommend the intrathecal use of either human immunoglobulin or equine antitetanus serum unless in the context of a randomized clinical trial."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "After a wound",
+      "qs": [
+        "Is my tetanus vaccination up to date for this type of wound?",
+        "Do I need a tetanus booster or immunoglobulin right now?",
+        "What signs of tetanus should I watch for in the next few weeks?"
+      ]
+    },
+    {
+      "when": "If symptoms appear",
+      "qs": [
+        "Could my muscle stiffness or spasms be tetanus?",
+        "How quickly do I need to be seen if I have a wound and new symptoms?",
+        "What tests can confirm or rule out tetanus?"
+      ]
+    },
+    {
+      "when": "For prevention",
+      "qs": [
+        "When is my next tetanus booster due?",
+        "Should I get Tdap during pregnancy, and when is the best time?",
+        "What should I do if my vaccination history is unknown or incomplete?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not yet know how well or how much of the mother's whooping cough antibodies protect the newborn. In healthy, nonpregnant adults, antibody levels fall a lot in the first year after vaccination.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The effectiveness and optimal concentration of maternal antipertussis antibodies in newborns are not yet known, but high levels of antibodies in the first weeks after birth likely confer protection and might prevent pertussis or modify disease severity (–)."
+        },
+        {
+          "src": "S2",
+          "quote": "Studies on the persistence of antipertussis antibodies following a dose of Tdap show antibody levels in healthy, nonpregnant adults peak during the first month after vaccination, with substantial antibody decay after 1 year (–)."
+        }
+      ]
+    },
+    {
+      "text": "There is no strong evidence that antibiotics themselves help in tetanus. It is also not clear whether giving penicillin might do more harm than good, because it could possibly make the tetanus toxin work more strongly.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "If such an effect exists, it becomes a serious issue as there is no solid evidence for a benefit of antibiotic therapy itself in tetanus. The question remains whether, in that case, penicillin administration may do more harm than good."
+        },
+        {
+          "src": "S9",
+          "quote": "While penicillin and metronidazole are both recommended in treating tetanus, some argue that metronidazole may be a better option. This is based on the fact that penicillin produces a non-competitive voltage-dependent inhibition of GABA-A receptors obtunding post-synaptic inhibitory potentials. In this regard, penicillin in large doses is known to cause seizures and many have proposed a theoretical possibility of potentiating the action of tetanospasmin."
+        }
+      ]
+    },
+    {
+      "text": "The effect of longer duration magnesium sulfate therapy is as yet unexplored in a randomized trial. The best route of administration for immunoglobulin (intramuscular alone versus intrathecal plus intramuscular) is also debated.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The effect of longer duration magnesium sulfate is therefore as yet unexplored in a randomized trial."
+        },
+        {
+          "src": "S9",
+          "quote": "The best route of administration (intramuscular alone versus intrathecal plus intramuscular) is debated"
+        },
+        {
+          "src": "S9",
+          "quote": "Administration of human antitetanus immunoglobulin (HTIg) or equine antitetanus serum is an established practice in the treatment of tetanus. Since the damage caused by tetanospasmin that has entered the nervous system is irreversible, much emphasis is placed on neutralizing the circulating toxin before it enters the nervous system."
+        }
+      ]
+    }
+  ]
+}

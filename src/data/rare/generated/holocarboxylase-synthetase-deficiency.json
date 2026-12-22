@@ -1,0 +1,533 @@
+{
+  "orpha": "79242",
+  "slug": "holocarboxylase-synthetase-deficiency",
+  "name": "Holocarboxylase synthetase deficiency",
+  "synonyms": [
+    "Early-onset multiple carboxylase deficiency",
+    "Neonatal multiple carboxylase deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:79242",
+      "url": "https://www.orpha.net/en/disease/detail/79242",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Fuchshuber 1993: Holocarboxylase synthetase deficiency: early diagnosis and management of a new case",
+      "url": "https://doi.org/10.1007/bf01955908",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Bandaralage 2016: Antenatal and postnatal radiologic diagnosis of holocarboxylase synthetase deficiency: a systematic review",
+      "url": "https://doi.org/10.1007/s00247-015-3492-8",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Wu 2020: Impaired glucose homeostasis and a novel HLCS pathogenic variant in holocarboxylase synthetase deficiency: a report of two cases and brief review",
+      "url": "https://doi.org/10.1515/jpem-2020-0106",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Liu 2023: Successful treatment with secukinumab of psoriasis-like dermatitis in a patient with holocarboxylase synthetase deficiency",
+      "url": "https://doi.org/10.1111/1346-8138.16625",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "ZeZhao 2026: Holocarboxylase synthetase deficiency: pathogenesis, clinical features, diagnosis, treatment, and research prospects",
+      "url": "https://doi.org/10.1007/s00431-026-07038-7",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Meguro 2022: Successful pregnancy and childbirth without metabolic abnormality in a patient with holocarboxylase synthetase deficiency",
+      "url": "https://doi.org/10.1016/j.ymgmr.2022.100923",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Holocarboxylase synthetase deficiency is a rare inherited metabolic condition. It can cause severe illness, including skin problems and dangerous changes in the blood.",
+    "evidence": [
+      {
+        "src": "S7",
+        "quote": "Holocarboxylase Synthetase Deficiency (HLCSD) is a rare autosomal recessive inborn error of metabolism caused by biallelic mutations in the HLCS gene."
+      },
+      {
+        "src": "S5",
+        "quote": "Typical manifestations of HCSD include eczema, alopecia, lactic acidosis and hyperammonemia."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Holocarboxylase synthetase deficiency is a rare autosomal recessive disorder caused by mutations in the HLCS gene. The enzyme holocarboxylase synthetase activates five essential carboxylases, including pyruvate carboxylase and propionyl-CoA carboxylase. When this enzyme does not work, toxic substances build up, causing metabolic acidosis and high ammonia levels in the blood.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Holocarboxylase Synthetase Deficiency (HLCSD) is a rare autosomal recessive inborn error of metabolism caused by biallelic mutations in the HLCS gene."
+        },
+        {
+          "src": "S7",
+          "quote": "The encoded enzyme, holocarboxylase synthetase (HLCS), plays a critical role in biotin metabolism by activating five essential carboxylases, including pyruvate carboxylase (PC) and propionyl-CoA carboxylase (PCC), thereby regulating key processes such as gluconeogenesis, fatty acid synthesis, and branched-chain amino acid catabolism"
+        },
+        {
+          "src": "S7",
+          "quote": "HLCS dysfunction leads to the accumulation of toxic metabolites (e.g., 3-hydroxyisovaleric acid, methylcitric acid), resulting in severe manifestations like metabolic acidosis and hyperammonemia"
+        }
+      ]
+    },
+    {
+      "text": "The condition is very rare, with an estimated annual incidence of 1 in 200,000 people. It is inherited in an autosomal recessive pattern. The condition can present in the neonatal period, infancy, or childhood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Holocarboxylase synthetase deficiency (HCSD) (OMIM #253270) is a rare inborn error of metabolism with an estimated annual incidence of 1 in 200,000 people."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy, Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "Untreated, the condition is fatal. However, with early diagnosis and treatment with high doses of biotin, most patients achieve biochemical normalisation and clinical recovery. Studies show that early diagnosis via newborn screening, combined with standardised biotin supplementation, leads to good outcomes in over 85% of patients. The required dose of biotin varies between individuals and must be carefully evaluated biochemically for each patient.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Untreated holocarboxylase synthetase deficiency is fatal, while antenatal and postnatal biotin supplementation is associated with good clinical outcomes."
+        },
+        {
+          "src": "S7",
+          "quote": "Studies confirm that early diagnosis via newborn screening, coupled with standardized biotin supplementation, achieves biochemical normalization and clinical symptom resolution in over 85% of patients and reduces the risk of neurological sequelae"
+        },
+        {
+          "src": "S3",
+          "quote": "Furthermore, the required individual dose of biotin has to be carefully evaluated biochemically for the individual patient."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is made through genetic analysis. Biochemical markers include metabolic acidosis, lactic acidosis, hyperammonaemia, and the presence of specific organic acids in the urine. Prenatal and postnatal imaging can show features such as subependymal cysts, ventriculomegaly, and intraventricular haemorrhage.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Diagnosis is made through genetic analysis."
+        },
+        {
+          "src": "S3",
+          "quote": "Laboratory studies showed metabolic acidosis, marked lactic acidaemia, hyperammonaemia and increased urinary excretion of 3-hydroxyisovaleric acid, 3-methylcrotonylglycine, 3-hydroxpropionic acid and methylcitric acid."
+        },
+        {
+          "src": "S4",
+          "quote": "Most patients with imaging (19/22, 86%) had abnormal findings, the most common being subependymal cysts, ventriculomegaly and intraventricular hemorrhage."
+        }
+      ]
+    },
+    {
+      "text": "While most patients respond well to biotin, some cases are biotin-unresponsive or present with rare phenotypes, such as psoriasis-like dermatitis. In one reported case, a child with psoriasis-like skin lesions that did not respond to high-dose biotin was successfully treated with secukinumab, an anti-IL-17A monoclonal antibody. This highlights the need for individualised treatment approaches and ongoing research into novel interventions.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "However, biotin-unresponsive cases and rare phenotypes present ongoing diagnostic and therapeutic challenges, necessitating further exploration of novel interventions to advance the precision medicine approach for HLCSD."
+        },
+        {
+          "src": "S6",
+          "quote": "We reported a rare case of recurrent psoriasis-like skin lesions in a 6-year-old child with HSD. The patient did not respond to initial therapy with high-dose oral biotin."
+        },
+        {
+          "src": "S6",
+          "quote": "Based on this finding, the patient was successfully treated with human anti-IL-17A monoclonal antibody (secukinumab)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Holocarboxylase synthetase deficiency (HCSD) (OMIM #253270) is a rare inborn error of metabolism with an estimated annual incidence of 1 in 200,000 people."
+        }
+      ],
+      "value": "1 in 200,000"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Outcome without treatment",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Untreated holocarboxylase synthetase deficiency is fatal"
+        }
+      ],
+      "value": "Fatal"
+    },
+    {
+      "text": "Outcome with early treatment",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Studies confirm that early diagnosis via newborn screening, coupled with standardized biotin supplementation, achieves biochemical normalization and clinical symptom resolution in over 85% of patients"
+        }
+      ],
+      "value": "Over 85% recover"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Severe metabolic acidosis can be life-threatening if not managed promptly.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "HCSD is a rare disease, and it can be fatal if severe metabolic acidosis occurs without timely management."
+        }
+      ],
+      "sign": "Severe metabolic acidosis"
+    },
+    {
+      "text": "Newborns with lactic acidosis and organic aciduria should be considered for early biotin supplementation until a final diagnosis is established, as this can be a sign of the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Early biotin supplementation should be considered in newborns with lactic acidosis and organoaciduria until a final diagnosis has been established."
+        }
+      ],
+      "sign": "Lactic acidosis and organic aciduria in a newborn"
+    }
+  ],
+  "how": [
+    {
+      "text": "A child gets two faulty copies of the HLCS gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The body cannot make enough working holocarboxylase synthetase enzyme.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Holocarboxylase Synthetase Deficiency (HLCSD) is a rare autosomal recessive inborn error of metabolism caused by biallelic mutations in the HLCS gene."
+        }
+      ]
+    },
+    {
+      "text": "Without this enzyme, the body cannot activate the carboxylases it needs to break down food and make energy.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The encoded enzyme, holocarboxylase synthetase (HLCS), plays a critical role in biotin metabolism by activating five essential carboxylases, including pyruvate carboxylase (PC) and propionyl-CoA carboxylase (PCC), thereby regulating key processes such as gluconeogenesis, fatty acid synthesis, and branched-chain amino acid catabolism"
+        }
+      ]
+    },
+    {
+      "text": "Toxic waste products build up, causing dangerous changes in the body's chemistry such as metabolic acidosis and high ammonia levels.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "HLCS dysfunction leads to the accumulation of toxic metabolites (e.g., 3-hydroxyisovaleric acid, methylcitric acid), resulting in severe manifestations like metabolic acidosis and hyperammonemia"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Neonatal period: Symptoms can appear in the first days of life, including refusing to feed, breathing difficulties, and rapid weight loss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "On the 2nd day of life she refused oral feeding, became tachydyspnoeic and showed excessive weight loss."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn"
+    },
+    {
+      "text": "In one report, a 6-month-old infant first developed eczema and metabolic acidosis, and a 7-year-old girl had severe low blood sugar and metabolic acidosis. These are single case reports, so they do not show what is typical for all children.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Patient 2 was a 6-month-old female infant with normal growth and development, presenting with progressive generalized eczema and metabolic acidosis for the first time."
+        },
+        {
+          "src": "S5",
+          "quote": "Patient 1 was a 7-year-old girl with normal growth and development, presenting with severe hypoglycemia and metabolic acidosis."
+        }
+      ],
+      "age": "Infancy and childhood",
+      "title": "Infant and child"
+    }
+  ],
+  "body": [
+    {
+      "text": "Eczema around the mouth is very common. Eczematoid dermatitis is occasional. Some people develop a psoriasis-like rash.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Perioral eczema: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Eczematoid dermatitis: Occasional (29-5%)."
+        },
+        {
+          "src": "S6",
+          "quote": "Psoriasis-like phenotype associated with this disease has been rarely reported in the literature"
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Seizures and low muscle tone can occur. Brain scans may show cysts, enlarged fluid spaces, or bleeding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S4",
+          "quote": "the most common being subependymal cysts, ventriculomegaly and intraventricular hemorrhage."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "The blood can become too acidic (metabolic acidosis), and levels of ammonia and lactate can rise to dangerous levels. Certain waste products appear in the urine.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Laboratory studies showed metabolic acidosis, marked lactic acidaemia, hyperammonaemia and increased urinary excretion of 3-hydroxyisovaleric acid, 3-methylcrotonylglycine, 3-hydroxpropionic acid and methylcitric acid."
+        }
+      ],
+      "part": "Blood and metabolism",
+      "name": "Blood and metabolism"
+    },
+    {
+      "text": "Inflammation of the eyes (keratoconjunctivitis) is very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Keratoconjunctivitis: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Hair loss (alopecia) can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Alopecia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Hair",
+      "name": "Hair"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors confirm the diagnosis with a genetic test. Blood and urine tests can show the body's chemical changes from the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Diagnosis is made through genetic analysis."
+        },
+        {
+          "src": "S3",
+          "quote": "Laboratory studies showed metabolic acidosis, marked lactic acidaemia, hyperammonaemia and increased urinary excretion of 3-hydroxyisovaleric acid, 3-methylcrotonylglycine, 3-hydroxpropionic acid and methylcitric acid."
+        }
+      ]
+    },
+    {
+      "text": "Newborn screening can help identify the condition early. In one case, a child was initially misdiagnosed with ketotic hypoglycaemia before the correct diagnosis was made.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Studies confirm that early diagnosis via newborn screening, coupled with standardized biotin supplementation, achieves biochemical normalization and clinical symptom resolution in over 85% of patients"
+        },
+        {
+          "src": "S5",
+          "quote": "Her family reported that she was diagnosed as having ketotic hypoglycemia; she had five episodes of hypoglycemia and metabolic acidosis in past 4 years when her oral intake decreased during acute illness."
+        }
+      ]
+    },
+    {
+      "text": "Brain scans (imaging) can show features like subependymal cysts, ventriculomegaly, and intraventricular haemorrhage. These findings can help prompt a diagnosis in at-risk children.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most patients with imaging (19/22, 86%) had abnormal findings, the most common being subependymal cysts, ventriculomegaly and intraventricular hemorrhage."
+        },
+        {
+          "src": "S4",
+          "quote": "these findings should prompt consideration of holocarboxylase synthetase deficiency in at-risk children."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The condition can be mistaken for ketotic hypoglycaemia, as one patient was initially diagnosed with this before the correct diagnosis was made.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Her family reported that she was diagnosed as having ketotic hypoglycemia; she had five episodes of hypoglycemia and metabolic acidosis in past 4 years when her oral intake decreased during acute illness."
+        }
+      ],
+      "name": "Ketotic hypoglycaemia"
+    },
+    {
+      "text": "The skin rashes can be mistaken for psoriasis, as some people develop a psoriasis-like rash.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Psoriasis-like phenotype associated with this disease has been rarely reported in the literature"
+        }
+      ],
+      "name": "Psoriasis"
+    },
+    {
+      "text": "Brain scan findings like subependymal cysts, ventriculomegaly, and intraventricular haemorrhage can be found in other conditions, so they are not specific to this disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although the radiologic features of subependymal cysts, ventriculomegaly, intraventricular hemorrhage and intrauterine growth restriction may be found in the setting of other pathologies"
+        }
+      ],
+      "name": "Other conditions with similar brain scan findings"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Biotin is the main treatment for this condition. The dose varies from person to person and must be carefully adjusted based on biochemical tests.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "biotin supplementation is the mainstream treatment for most patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Furthermore, the required individual dose of biotin has to be carefully evaluated biochemically for the individual patient."
+        }
+      ],
+      "name": "Biotin",
+      "use": "Main treatment to correct the metabolic problem",
+      "watch": "The dose must be carefully adjusted for each person based on biochemical tests.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "With regular biotin treatment, most people with this condition have a good prognosis. One woman with the condition had an uncomplicated pregnancy and childbirth while taking biotin.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Once the diagnosis is made, most of the patients with HCSD have good prognosis and normal life expectancy with biotin treatment."
+        },
+        {
+          "src": "S8",
+          "quote": "This report suggests that a woman with HSD who regularly takes biotin can conceive and give birth safely"
+        }
+      ],
+      "title": "Pregnancy and daily life"
+    },
+    {
+      "text": "People with this condition may need to be careful during times of stress, such as illness, as this can trigger metabolic problems.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Catabolic stress can induce metabolic crises in patients with HSD."
+        },
+        {
+          "src": "S5",
+          "quote": "she had five episodes of hypoglycemia and metabolic acidosis in past 4 years when her oral intake decreased during acute illness."
+        }
+      ],
+      "title": "Managing illness and stress"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis and testing",
+      "qs": [
+        "What tests are needed to confirm the diagnosis?",
+        "Should my child have genetic testing for the HLCS gene?",
+        "How often will my child need blood and urine tests to monitor their condition?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What dose of biotin is right for my child, and how will you know if it is working?",
+        "What should I do if my child is ill or not eating well?",
+        "Are there any other treatments if the skin rash does not improve with biotin?"
+      ]
+    },
+    {
+      "when": "About family and the future",
+      "qs": [
+        "What are the chances of my other children or future children having this condition?",
+        "Can I have a healthy pregnancy if I have this condition?",
+        "What kind of long-term follow-up will my child need?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known what the safe maximum dose of biotin is for a developing baby in the womb. More research is needed on pregnant women with this condition.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Further research and case studies on pregnant women with HSD are required to determine an acceptable maximum dosage of biotin for human fetuses."
+        }
+      ]
+    },
+    {
+      "text": "Some people do not respond well to biotin treatment, which presents ongoing challenges. More research is needed to find new treatments for these cases.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "However, biotin-unresponsive cases and rare phenotypes present ongoing diagnostic and therapeutic challenges, necessitating further exploration of novel interventions to advance the precision medicine approach for HLCSD."
+        }
+      ]
+    }
+  ]
+}

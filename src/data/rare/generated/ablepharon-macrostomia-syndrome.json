@@ -1,0 +1,819 @@
+{
+  "orpha": "920",
+  "slug": "ablepharon-macrostomia-syndrome",
+  "name": "Ablepharon macrostomia syndrome",
+  "synonyms": [
+    "AMS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:920",
+      "url": "https://www.orpha.net/en/disease/detail/920",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Cruz 2020: Long-Term Results of the Surgical Management of the Upper Eyelids in \"Ablepharon\"-Macrostomia Syndrome",
+      "url": "https://doi.org/10.1097/iop.0000000000001442",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "De 2016: Barber-Say syndrome and Ablepharon-Macrostomia syndrome: An overview",
+      "url": "https://doi.org/10.1002/ajmg.a.37757",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Hollanders 2018: Use of the Masquerade Flap in Ablepharon-Macrostomia Syndrome: A Case Report",
+      "url": "https://doi.org/10.1097/ico.0000000000001563",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Ablepharon macrostomia syndrome is present at birth. It affects the eyelids, mouth, ears, and hair, and can also involve development.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Age of onset: Antenatal, Neonatal."
+      },
+      {
+        "src": "S1",
+        "quote": "Ablepharon: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Wide mouth: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Microtia: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Fine hair: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Sparse hair: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Delayed speech and language development: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Ablepharon macrostomia syndrome (AMS) is a congenital malformation syndrome caused by heterozygous mutations in the TWIST2 gene. It is inherited in an autosomal dominant pattern. The condition is present from before birth or at birth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Barber-Say syndrome (BSS) and Ablepharon-Macrostomia syndrome (AMS) are congenital malformation syndromes caused by heterozygous mutations in TWIST2."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "The syndrome is extremely rare, with fewer than 1 in 1,000,000 cases reported worldwide. Only 15 patients with AMS have been described in 12 articles, and 16 reliably diagnosed individuals with AMS remain in the literature after excluding misdiagnoses.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S2",
+          "quote": "Only 15 patients with AMS have been described in 12 articles."
+        },
+        {
+          "src": "S3",
+          "quote": "There remain 16 reliably diagnosed individuals with BSS and 16 with AMS."
+        }
+      ]
+    },
+    {
+      "text": "AMS is part of a spectrum of TWIST2-related conditions that includes Barber-Say syndrome and Setleis syndrome. The resemblance between these three syndromes is considerable, and it is likely they form a continuum. Differences may appear larger than they actually are due to incomplete evaluations in the past.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We compare these characteristics with those in Setleis syndrome which can also be caused by TWIST2 mutations."
+        },
+        {
+          "src": "S3",
+          "quote": "The resemblance between the three syndromes is considerable, and likely differences seem larger than they actually are due to insufficiently complete evaluation for all characteristics of the three entities in the past."
+        },
+        {
+          "src": "S3",
+          "quote": "It is likely that with time it can be concluded that BSS. AMS and Setleis syndrome form a continuum."
+        }
+      ]
+    },
+    {
+      "text": "In six out of ten cases, the eyelids were reported as missing. However, in AMS, the lids are not actually absent, so complex rebuilding surgeries are not needed. Placing full-thickness skin grafts over the inner lining of the eyelid (the palpebral conjunctiva) has shown long-term success in protecting the cornea and providing permanent eye protection.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In 60% of the cases, the lids were described as absent."
+        },
+        {
+          "src": "S2",
+          "quote": "The lids in AMS are not absent and should not be managed with complex reconstructive techniques."
+        },
+        {
+          "src": "S2",
+          "quote": "Full thickness skin grafts placed over the inner aspect of the palpebral conjunctiva allow permanent eye protection."
+        }
+      ]
+    },
+    {
+      "text": "Surgical management of the upper eyelids in AMS has been variable, including local flaps, lid sharing procedures, and masquerade flaps. In one case, masquerade flaps were used for 6 weeks to preserve corneal health and allow bilateral visual input, followed by a secondary procedure to partially divide the flaps.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The surgical modalities employed to reconstruct the upper eyelids were quite variable, including local flaps, lid sharing procedures, and even a masquerade flap."
+        },
+        {
+          "src": "S4",
+          "quote": "The eyes were closed using masquerade flaps for 6 weeks."
+        },
+        {
+          "src": "S4",
+          "quote": "In a secondary procedure at the adjusted age of 3 weeks, the flaps were partially divided, and visual input and development were successfully achieved, while maintaining corneal protection."
+        }
+      ]
+    },
+    {
+      "text": "Common features of AMS include redundant skin, fine and sparse hair, absent eyebrows, microtia, wide mouth, underdeveloped nasal alae, and delayed speech and language development. Other features can include corneal opacity, hearing impairment, visual impairment, and global developmental delay.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Redundant skin: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fine hair: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Absent eyebrow: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microtia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Wide mouth: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Underdeveloped nasal alae: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Corneal opacity: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: TWIST2."
+        }
+      ],
+      "value": "TWIST2"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Before birth or at birth"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change (mutation) in the TWIST2 gene is present in one copy of the gene in the person's cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Barber-Say syndrome (BSS) and Ablepharon-Macrostomia syndrome (AMS) are congenital malformation syndromes caused by heterozygous mutations in TWIST2."
+        }
+      ]
+    },
+    {
+      "text": "This affects how the face, eyelids, and ears develop before birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Ablepharon: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Wide mouth: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microtia: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The eyelids may be very short or appear absent, the mouth may be wide, and the ears may be small.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ablepharon: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Wide mouth: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microtia: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The skin may be loose and wrinkled, and hair may be fine and sparse.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Redundant skin: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fine hair: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Sparse hair: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "These features can affect the eyes, hearing, speech, and development.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Corneal opacity: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present from the antenatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Before birth"
+    },
+    {
+      "text": "Severe eye problems can develop within the first days after birth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Despite intensive ocular lubrication, severe exposure keratopathy developed within the first days after birth."
+        }
+      ],
+      "age": "At birth",
+      "title": "At birth"
+    },
+    {
+      "text": "Surgical procedures may be needed to protect the eyes and support development. In one case, masquerade flaps were used for 6 weeks, followed by a secondary procedure at 3 weeks adjusted age.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The eyes were closed using masquerade flaps for 6 weeks."
+        },
+        {
+          "src": "S4",
+          "quote": "In a secondary procedure at the adjusted age of 3 weeks, the flaps were partially divided, and visual input and development were successfully achieved, while maintaining corneal protection."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Long-term follow-up shows that eyelid surgery with skin grafts can provide long-term eye protection. Delayed speech and language development and global developmental delay may be present.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At long-term follow-up, all 3 cases who underwent upper eyelid lengthening with full thickness skin grafts placed over Müller muscle had clear corneas with a small amount of lagophthalmos."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Frequent (79-30%)."
+        }
+      ],
+      "age": "Childhood and beyond",
+      "title": "Childhood and beyond"
+    }
+  ],
+  "body": [
+    {
+      "text": "The eyelids may be very short or appear absent (ablepharon). Corneal opacity, corneal erosion, and visual impairment can occur. Severe exposure keratopathy can develop in the first days after birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ablepharon: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Corneal opacity: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Corneal erosion: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Despite intensive ocular lubrication, severe exposure keratopathy developed within the first days after birth."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The mouth may be wide (macrostomia), the nasal bridge may be depressed, the nasal alae may be underdeveloped, and the zygomatic bone may be underdeveloped. The maxilla may be underdeveloped.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Wide mouth: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Depressed nasal bridge: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Underdeveloped nasal alae: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoplasia of the zygomatic bone: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoplasia of the maxilla: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "Small ears (microtia) are very frequent. Atresia of the external auditory canal and hearing impairment can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microtia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Atresia of the external auditory canal: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "Redundant (loose) skin, excessive wrinkled skin, thin skin, and dry skin are common. Fine hair, sparse hair, absent eyebrows, and absent eyelashes are very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Redundant skin: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Excessive wrinkled skin: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thin skin: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dry skin: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fine hair: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Sparse hair: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Absent eyebrow: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Absent eyelashes: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin and hair",
+      "name": "Skin and hair"
+    },
+    {
+      "text": "Toe syndactyly (joined toes) and camptodactyly of the finger (bent fingers) can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Toe syndactyly: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Camptodactyly of finger: Frequent (79-30%)."
+        }
+      ],
+      "part": "Hands and feet",
+      "name": "Hands and feet"
+    },
+    {
+      "text": "Hypoplasia of the penis, abnormality of female external genitalia, and ambiguous genitalia can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypoplasia of penis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of female external genitalia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ambiguous genitalia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Genitals",
+      "name": "Genitals"
+    },
+    {
+      "text": "Breast hypoplasia and aplasia/hypoplasia of the nipples can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Breast hypoplasia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Aplasia/Hypoplasia of the nipples: Frequent (79-30%)."
+        }
+      ],
+      "part": "Breasts",
+      "name": "Breasts"
+    },
+    {
+      "text": "Umbilical hernia and omphalocele can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Umbilical hernia: Frequent (79-30%). Omphalocele: Occasional (29-5%)."
+        }
+      ],
+      "part": "Abdomen",
+      "name": "Abdomen"
+    },
+    {
+      "text": "Delayed speech and language development is very frequent. Global developmental delay and growth delay can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Growth delay: Occasional (29-5%)."
+        }
+      ],
+      "part": "Development",
+      "name": "Development"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Ablepharon-Macrostomia syndrome (AMS) is a condition present from birth. It is caused by a change in one copy of the TWIST2 gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Barber-Say syndrome (BSS) and Ablepharon-Macrostomia syndrome (AMS) are congenital malformation syndromes caused by heterozygous mutations in TWIST2."
+        }
+      ]
+    },
+    {
+      "text": "Some earlier reports were left out because the diagnosis was wrong or there was not enough information to be sure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We excluded several earlier reports due to misdiagnosis or insufficient data for reliable confirmation of the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "AMS can be confused with Barber-Say syndrome or Setleis syndrome. All three can be caused by changes in the TWIST2 gene and look quite similar. Past checks were not always complete, so the differences may seem bigger than they really are.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We compare these characteristics with those in Setleis syndrome which can also be caused by TWIST2 mutations."
+        },
+        {
+          "src": "S3",
+          "quote": "The resemblance between the three syndromes is considerable, and likely differences seem larger than they actually are due to insufficiently complete evaluation for all characteristics of the three entities in the past."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Both conditions often have extra facial folds, wide-set eyes, underdeveloped front parts of the eyelids, outward turning of the lower eyelid, a broad nose bridge and tip, thick and flared nostrils, a protruding upper jaw, a wide mouth, a thin upper lip, and attached ear lobes. In BSS, the strip of skin between the nose and upper lip can extend unusually far. Extra body hair happens in BSS. Only AMS has thin scalp hair.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Major facial characteristics present in both entities, albeit often in differing frequencies, are excessive facial creases, hypertelorism, underdevelopment of the anterior part of the eyelids (anterior lamella), ectropion, broad nasal ridge and tip, thick and flaring alae nasi, protruding maxilla, wide mouth, thin upper vermillion, and attached ear lobes."
+        },
+        {
+          "src": "S3",
+          "quote": "In BSS a remarkable extension of the columella on the philtrum can be seen, and in both the medial parts of the cheeks bulge towards the corners of the mouth (cheek pads)."
+        },
+        {
+          "src": "S3",
+          "quote": "Scalp hair is sparse in AMS only, but sparse eyebrows and eyelashes occur in both entities, and general hypertrichosis occurs in BSS."
+        }
+      ],
+      "name": "Barber-Say syndrome"
+    },
+    {
+      "text": "Setleis syndrome can also be caused by changes in the TWIST2 gene. AMS, BSS, and Setleis syndrome look very similar, and they may form a range of the same condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We compare these characteristics with those in Setleis syndrome which can also be caused by TWIST2 mutations."
+        },
+        {
+          "src": "S3",
+          "quote": "It is likely that with time it can be concluded that BSS. AMS and Setleis syndrome form a continuum."
+        }
+      ],
+      "name": "Setleis syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Full thickness skin grafts placed over Müller muscle for upper eyelid lengthening. This has been shown to result in clear corneas with a small amount of lagophthalmos (incomplete eye closure) at long-term follow-up.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At long-term follow-up, all 3 cases who underwent upper eyelid lengthening with full thickness skin grafts placed over Müller muscle had clear corneas with a small amount of lagophthalmos."
+        }
+      ],
+      "name": "Full thickness skin grafts over Müller muscle",
+      "use": "Upper eyelid lengthening",
+      "watch": "A small amount of lagophthalmos (incomplete eye closure) may remain.",
+      "standing": "In use"
+    },
+    {
+      "text": "Used to close the eyes and preserve corneal health. In one case, masquerade flaps were used for 6 weeks, followed by a secondary procedure to partially divide the flaps, allowing visual input and development while maintaining corneal protection.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The eyes were closed using masquerade flaps for 6 weeks."
+        },
+        {
+          "src": "S4",
+          "quote": "In a secondary procedure at the adjusted age of 3 weeks, the flaps were partially divided, and visual input and development were successfully achieved, while maintaining corneal protection."
+        }
+      ],
+      "name": "Masquerade flaps",
+      "use": "Temporary eye closure to preserve corneal health and allow visual input",
+      "watch": "A secondary procedure is needed to partially divide the flaps.",
+      "standing": "In use"
+    },
+    {
+      "text": "Local skin flaps and procedures that share tissue from the eyelid have been used to rebuild the upper eyelids in AMS. The surgical methods used varied a lot.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The surgical modalities employed to reconstruct the upper eyelids were quite variable, including local flaps, lid sharing procedures, and even a masquerade flap."
+        }
+      ],
+      "name": "Local flaps and lid sharing procedures",
+      "use": "Upper eyelid reconstruction",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Used to protect the eyes, though in one case severe exposure keratopathy developed within the first days after birth despite intensive ocular lubrication.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Despite intensive ocular lubrication, severe exposure keratopathy developed within the first days after birth."
+        }
+      ],
+      "name": "Intensive ocular lubrication",
+      "use": "Eye protection",
+      "watch": "May not be sufficient to prevent severe exposure keratopathy in severe cases.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "AMS is passed down in an autosomal dominant way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "AMS is caused by a change in one of the two copies of the TWIST2 gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Barber-Say syndrome (BSS) and Ablepharon-Macrostomia syndrome (AMS) are congenital malformation syndromes caused by heterozygous mutations in TWIST2."
+        }
+      ],
+      "q": "What gene is involved?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Delayed speech and language development is very common in AMS, seen in 99 to 80 percent of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Speech and language"
+    },
+    {
+      "text": "Global developmental delay is common in AMS, seen in 79 to 30 percent of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Frequent (79-30%)."
+        }
+      ],
+      "title": "Development"
+    },
+    {
+      "text": "Hearing impairment is common in AMS, seen in 79 to 30 percent of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "title": "Hearing"
+    },
+    {
+      "text": "Visual impairment is common in AMS, seen in 79 to 30 percent of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Frequent (79-30%)."
+        }
+      ],
+      "title": "Vision"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What specific TWIST2 mutation was found, and what does it mean for my child's condition?",
+        "How was the diagnosis confirmed, and were any other conditions ruled out?",
+        "What are the main features we should expect, and how might they change over time?"
+      ]
+    },
+    {
+      "when": "About eye care",
+      "qs": [
+        "What is the best plan to protect my child's eyes, and how often will we need to check them?",
+        "What surgery options are available, and what are the benefits and risks of each?",
+        "What signs should we watch for that mean we need to seek urgent help for the eyes?"
+      ]
+    },
+    {
+      "when": "About development and support",
+      "qs": [
+        "What support is available for speech, language, and development, and when should we start?",
+        "How will hearing and vision be monitored, and what help is available if there are problems?",
+        "What can we expect for my child's future, and what services can help the family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is likely that, over time, it can be concluded that Barber-Say syndrome, AMS, and Setleis syndrome form a range of the same condition, but this is not yet confirmed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is likely that with time it can be concluded that BSS. AMS and Setleis syndrome form a continuum."
+        }
+      ]
+    },
+    {
+      "text": "The differences between AMS, Barber-Say syndrome, and Setleis syndrome may seem bigger than they really are because past checks did not always cover all features.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The resemblance between the three syndromes is considerable, and likely differences seem larger than they actually are due to insufficiently complete evaluation for all characteristics of the three entities in the past."
+        }
+      ]
+    }
+  ]
+}

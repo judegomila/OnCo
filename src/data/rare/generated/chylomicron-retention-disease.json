@@ -1,0 +1,520 @@
+{
+  "orpha": "71",
+  "slug": "chylomicron-retention-disease",
+  "name": "Chylomicron retention disease",
+  "synonyms": [
+    "Anderson disease",
+    "CMRD",
+    "CRD"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:71",
+      "url": "https://www.orpha.net/en/disease/detail/71",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Peretti 2010: Guidelines for the diagnosis and management of chylomicron retention disease based on a review of the literature and the experience of two centers",
+      "url": "https://doi.org/10.1186/1750-1172-5-24",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Liu 2026: Case Report: Neonatal-onset chylomicron retention disease presenting as isolated failure to thrive with compound heterozygous <i>SAR1B</i> variants: the value of early genetic testing and challenges of long-term management",
+      "url": "https://doi.org/10.3389/fped.2026.1684900",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Levy 2019: Chylomicron retention disease: genetics, biochemistry, and clinical spectrum",
+      "url": "https://doi.org/10.1097/mol.0000000000000578",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Chylomicron retention disease is a rare inherited condition in which the gut cannot release fat-carrying particles called chylomicrons into the blood. This causes fat malabsorption, low cholesterol, and poor growth in early childhood.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Chylomicron retention disease (CMRD) is a rare autosomal recessive disorder caused by pathogenic variants of SAR1B , in which defective intestinal chylomicron secretion leads to fat malabsorption, hypocholesterolemia, and failure to thrive in infancy."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The condition is very rare, with fewer than 100 cases reported in the literature. It usually starts in infancy with symptoms like chronic diarrhea, vomiting, and failure to gain weight. Because these symptoms are common in many other conditions, the diagnosis is often delayed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The global prevalence of CMRD is estimated to be exceedingly low, with fewer than 100 cases documented in the literature to date, with most cases occurring in populations with a high degree of consanguinity."
+        },
+        {
+          "src": "S4",
+          "quote": "The disease typically presents in early infancy with failure to thrive, chronic diarrhea, steatorrhea, vomiting, and abdominal distension, often accompanied by severe malnutrition."
+        },
+        {
+          "src": "S2",
+          "quote": "The diagnosis is often delayed because symptoms are nonspecific."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests typically show low total cholesterol, low LDL, and low HDL, but normal triglycerides. Vitamin E deficiency is a constant and severe feature that can lead to neurological problems if not treated. Liver enzymes are often elevated, and the liver may show fat accumulation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "First, the more than 50% decrease in total cholesterol (1.49 ± 0.56 in CRD vs 3.73 ± 0.80 mmol/L in control patients), LDL-C (0.69 ± 0.38 in CRD vs 2.33 ± 0.64 mmol/L in control patients) and HDL-C (0.46 ± 0.08 in CRD vs 1.07 ± 0.22 mmol/L in control patients) in the presence of normal triglycerides (TG) (0.73 mmol/L) is almost pathognomonic."
+        },
+        {
+          "src": "S2",
+          "quote": "Vitamin E deficiency is constant at diagnosis in young children. In CRD, the decrease is drastic and most of the time permanent, even with vitamin E supplementation."
+        },
+        {
+          "src": "S2",
+          "quote": "However, the vitamin E deficiency status plays a pivotal role in preventing neurological complications."
+        },
+        {
+          "src": "S2",
+          "quote": "Creatine kinase (CK) is usually elevated and hepatic steatosis is common."
+        },
+        {
+          "src": "S2",
+          "quote": "Hepatic cytolysis (ALT < 40 mmol/L) Infancy to late childhood - (60 ± 20) transient or permanent 95% +"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Main gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SAR1B."
+        }
+      ],
+      "value": "SAR1B"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy."
+        }
+      ],
+      "value": "Infancy"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the SAR1B gene means the gut cells cannot build the 'coat' needed to move fat particles.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "CRD patients present with SAR1B mutations, which disable the formation of coat protein complex II and thus blocks the transport of chylomicron cargo from the endoplasmic reticulum to the Golgi."
+        }
+      ]
+    },
+    {
+      "text": "Fat particles called chylomicrons get stuck inside the gut cells instead of being released into the blood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "When Sar1b is muted, the pre-chylomicron transport vesicle delivered by the ER cannot fuse with the Golgi apparatus, which then induces an accumulation of pre-chylomicron transport vesicles in the cytoplasm of the enterocytes."
+        }
+      ]
+    },
+    {
+      "text": "Because the fat is not released, the body cannot absorb it or the vitamins that travel with it.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "defective intestinal chylomicron secretion leads to fat malabsorption, hypocholesterolemia, and failure to thrive in infancy."
+        },
+        {
+          "src": "S2",
+          "quote": "Malabsorption of fat leads to deficiency of fat soluble vitamins and essential fatty acid (EFA)."
+        }
+      ]
+    },
+    {
+      "text": "This leads to low cholesterol in the blood, poor growth, and a lack of essential vitamins like vitamin E.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Malabsorption of fat leads to deficiency of fat soluble vitamins and essential fatty acid (EFA)."
+        },
+        {
+          "src": "S4",
+          "quote": "defective intestinal chylomicron secretion leads to fat malabsorption, hypocholesterolemia, and failure to thrive in infancy."
+        },
+        {
+          "src": "S2",
+          "quote": "Vitamin E deficiency is constant at diagnosis in young children."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the first few months of life, babies often have loose stools, vomiting, and do not gain weight as expected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nonspecific malabsorptive diarrhea is constant and begins in infants shortly after birth. Other digestive symptoms, such as vomiting or abdominal swelling, are often present."
+        },
+        {
+          "src": "S2",
+          "quote": "Failure to thrive is one of the most common initial clinical findings."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early signs"
+    },
+    {
+      "text": "In adulthood, some people may develop heart muscle problems or more noticeable nerve issues.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recently, cardiomyopathy with a decrease in ejection fraction to 40% (normal > 60%) has been described in adults with CRD, but its prevalence is unknown."
+        },
+        {
+          "src": "S2",
+          "quote": "Furthermore, more severe neurological degeneration, such as ataxia, myopathy and sensory neuropathy, has been reported in CRD adults 21 and 55 years old."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adult complications"
+    }
+  ],
+  "body": [
+    {
+      "text": "The gut is the main part affected. Fat stays in the gut cells, causing diarrhea and a lack of nutrients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Upper endoscopy and histology reveal fat-laden enterocytes whereas vitamin E deficiency is invariably present."
+        },
+        {
+          "src": "S2",
+          "quote": "Nonspecific malabsorptive diarrhea is constant and begins in infants shortly after birth."
+        }
+      ],
+      "part": "Gut",
+      "name": "Digestive system"
+    },
+    {
+      "text": "The liver often shows fat build-up and high enzymes in the blood, though it rarely becomes scarred.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A moderate degree of macrovesicular steatosis is common, but no cases of steatohepatitis cirrhosis."
+        },
+        {
+          "src": "S2",
+          "quote": "Creatine kinase (CK) is usually elevated and hepatic steatosis is common."
+        },
+        {
+          "src": "S2",
+          "quote": "Hepatic cytolysis (ALT < 40 mmol/L) Infancy to late childhood - (60 ± 20) transient or permanent 95% +"
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Muscles may show high levels of a protein called creatine kinase, and some people have muscle pain or cramps.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recently, increased CK levels and cardiomyopathy have been described in addition to muscular manifestations."
+        },
+        {
+          "src": "S2",
+          "quote": "Muscular pain and cramps are rare, but classical complaints have been reported by patients."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Weight, height, and general health should be checked every year to track growth and nutrition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Tracking the growth curve is essential in the follow-up of CRD children. Annual evaluation is appropriate."
+        },
+        {
+          "src": "S2",
+          "quote": "During childhood, standard clinical examination and biological evaluations should be performed annually, focusing on nutrition growth, gastrointestinal, liver and neurological manifestations and complications."
+        }
+      ],
+      "organ": "Growth",
+      "test": "Growth curve",
+      "who": "Children",
+      "start": "Infancy",
+      "repeat": "Annually"
+    },
+    {
+      "text": "Blood tests for cholesterol, liver enzymes, and vitamins should be done every year.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "During childhood, standard clinical examination and biological evaluations should be performed annually, focusing on nutrition growth, gastrointestinal, liver and neurological manifestations and complications."
+        },
+        {
+          "src": "S2",
+          "quote": "Biological Lipids Total and LDL cholesterol, HDL-C, TG Hepatic AST, ALT, GGT, total bilirubin, alkaline phosphatase? Vitamins Plasma levels of vitamins A, D, E and K or INR (vit K deficiency)"
+        }
+      ],
+      "organ": "Blood",
+      "test": "Lipids, liver enzymes, vitamins",
+      "who": "Children",
+      "start": "Childhood",
+      "repeat": "Annually"
+    },
+    {
+      "text": "Nerve and eye exams, including electrical tests, should be done every three years after age 10.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In children over the age of ten, neurology and ophthalmology consultations bone densitometry should be obtained every three years."
+        },
+        {
+          "src": "S2",
+          "quote": "Furthermore, it seems reasonable to schedule a specialized neurology and ophthalmology consultation every three years to conduct electromyography, measure visual evoked potentials, and perform electroretinography, because electrical abnormalities occur before clinical symptoms."
+        }
+      ],
+      "organ": "Nerves and eyes",
+      "test": "Neurology and ophthalmology exams",
+      "who": "Children over 10",
+      "start": "Age 10",
+      "repeat": "Every 3 years"
+    },
+    {
+      "text": "A heart scan should be done every three years once a person reaches adulthood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "An echocardiogram can be added to those when adulthood is reached."
+        },
+        {
+          "src": "S2",
+          "quote": "A frequency of every three years seems reasonable for this noninvasive exam."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Echocardiogram",
+      "who": "Adults",
+      "start": "Adulthood",
+      "repeat": "Every 3 years"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors look for a history of diarrhea and low cholesterol. A special test where the patient eats fat shows that the blood does not pick up the fat as it should.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis is based on a history of chronic diarrhea with fat malabsorption and abnormal lipid profile."
+        },
+        {
+          "src": "S2",
+          "quote": "All patients with CRD do not respond to an oral fat loading test: TGs are normal or slightly decreased at baseline and do not increase at 3 and 5 h while low HDL-C stays low and no chylomicrons are identified."
+        },
+        {
+          "src": "S2",
+          "quote": "First, the more than 50% decrease in total cholesterol (1.49 ± 0.56 in CRD vs 3.73 ± 0.80 mmol/L in control patients), LDL-C (0.69 ± 0.38 in CRD vs 2.33 ± 0.64 mmol/L in control patients) and HDL-C (0.46 ± 0.08 in CRD vs 1.07 ± 0.22 mmol/L in control patients) in the presence of normal triglycerides (TG) (0.73 mmol/L) is almost pathognomonic."
+        }
+      ]
+    },
+    {
+      "text": "A camera test of the gut (endoscopy) may show a white lining in the duodenum, and a tiny tissue sample shows gut cells full of fat.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Upper endoscopy reveals a white duodenal mucosa with normal esophageal and normal gastric mucosa (Figure )."
+        },
+        {
+          "src": "S2",
+          "quote": "Histology shows multi-vacuolated enterocytes in intestinal villi of normal architecture (Figure )."
+        }
+      ]
+    },
+    {
+      "text": "The final diagnosis is made by a genetic test that finds changes in the SAR1B gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Finally, identification of the SAR1B gene mutation confirms the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "It can be missed because the symptoms are common in other conditions, and low cholesterol might be blamed on general poor health.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "First, the diagnosis is often delayed because symptoms are nonspecific (diarrhea, abdominal distension, vomiting, and failure to thrive) and hypocholesterolemia may be attributed to malnutrition secondary to chronic diarrhea."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Abetalipoproteinemia",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CRD diagnosis can be confused with other genetic hypocholesterolemias characterized by decreased LDL-cholesterol (LDL-C), such as ABL or homozygous HBL, or with acquired disorders associated with low high-density lipoprotein-cholesterol (HDL)-C."
+        }
+      ],
+      "name": "Abetalipoproteinemia"
+    },
+    {
+      "text": "Hypobetalipoproteinemia",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CRD diagnosis can be confused with other genetic hypocholesterolemias characterized by decreased LDL-cholesterol (LDL-C), such as ABL or homozygous HBL, or with acquired disorders associated with low high-density lipoprotein-cholesterol (HDL)-C."
+        }
+      ],
+      "name": "Hypobetalipoproteinemia"
+    },
+    {
+      "text": "Celiac disease",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, some patients demonstrate mild atrophic villi, which may be confused with celiac disease if lipid vacuoles are not identified."
+        }
+      ],
+      "name": "Celiac disease"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A diet low in long-chain fats but high in medium-chain triglycerides (MCT) helps reduce diarrhea and allows the body to get energy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In very young children, milk preparations with medium-chain TG may improve diarrhea and correct malnutrition within a few days but tolerance can be a problem."
+        },
+        {
+          "src": "S2",
+          "quote": "Vomiting, diarrhea and abdominal distension improve on a low-long chain fat diet."
+        }
+      ],
+      "name": "Low-fat, MCT-enriched diet",
+      "use": "To improve digestive symptoms and nutrition",
+      "watch": "Tolerance can be a problem in very young children.",
+      "standing": "In use"
+    },
+    {
+      "text": "Other fat-soluble vitamins (A, D, and K) are given to correct deficiencies caused by poor fat absorption.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Vitamin A is often decreased, but easily corrected with oral supplementation. Finally, vitamin D or K insufficiency detected in half the patients can also be corrected with supplements."
+        }
+      ],
+      "name": "Fat-soluble vitamins (A, D, K)",
+      "use": "To correct vitamin deficiencies",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Essential fatty acids are added to the diet to prevent a specific type of deficiency.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dietary counseling is needed not only to monitor fat intake and improve symptoms, but also to maintain sufficient caloric and EFA intake."
+        },
+        {
+          "src": "S2",
+          "quote": "Intravenous and oral supplementations were unable to normalize the EFA plasma levels."
+        }
+      ],
+      "name": "Essential fatty acid (EFA) supplementation",
+      "use": "To prevent EFA deficiency",
+      "watch": "Plasma levels may not normalize with oral or intravenous supplements.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is passed down in an autosomal recessive way. This means a child must inherit two changed copies of the gene, one from each parent, to have the disease.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Mental health",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This experience brings to the forefront the often-overlooked socioeconomic challenges in managing rare diseases. It argues compellingly for healthcare systems and clinicians to develop sustainable, affordable nutritional strategies and provide robust psychosocial and economic support to ensure treatment adherence, without which the benefits of early genetic diagnosis are negated."
+        }
+      ],
+      "title": "Support"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific changes were found in the SAR1B gene?",
+        "How will we know if the diet is working well enough?",
+        "What should we do if my child is not gaining weight?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How often do we need to check vitamin E levels?",
+        "Are there any signs of nerve damage we should look for at home?",
+        "How can we make the special diet easier to follow at school?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the chances of my other children being affected?",
+        "Will my child need heart checks as they get older?",
+        "Who can help us with the cost of the special formula?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

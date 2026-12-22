@@ -1,0 +1,1903 @@
+{
+  "orpha": "337",
+  "slug": "fibrodysplasia-ossificans-progressiva",
+  "name": "Fibrodysplasia ossificans progressiva",
+  "synonyms": [
+    "FOP",
+    "Myositis ossificans progressiva",
+    "Stone man syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:337",
+      "url": "https://www.orpha.net/en/disease/detail/337",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Pignolo 2013: Fibrodysplasia ossificans progressiva: diagnosis, management, and therapeutic horizons",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23858627/",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Smilde 2022: Monitoring and Management of Fibrodysplasia Ossificans Progressiva: Current Perspectives",
+      "url": "https://doi.org/10.2147/orr.s337491",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Nussbaum 1996: Fibrodysplasia ossificans progressiva: report of a case with guidelines for pediatric dental and anesthetic management",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9017181/",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Young 2007: Oral management in a patient with fibrodysplasia ossificans progressiva",
+      "url": "https://doi.org/10.1111/j.1754-4505.2007.tb01748.x",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Singh 2020: Surgical management of bilateral hip fractures in a patient with fibrodysplasia ossificans progressiva treated with the RAR-γ agonist palovarotene: a case report",
+      "url": "https://doi.org/10.1186/s12891-020-03240-2",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Alessi 2018: The obligatory role of Activin A in the formation of heterotopic bone in Fibrodysplasia Ossificans Progressiva",
+      "url": "https://doi.org/10.1016/j.bone.2017.06.011",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Matsuo 2019: Inflammation in Fibrodysplasia Ossificans Progressiva and Other Forms of Heterotopic Ossification",
+      "url": "https://doi.org/10.1007/s11914-019-00541-x",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Wentworth 2019: Therapeutic advances for blocking heterotopic ossification in fibrodysplasia ossificans progressiva",
+      "url": "https://doi.org/10.1111/bcp.13823",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Pignolo 2019: Fibrodysplasia Ossificans Progressiva (FOP): A Segmental Progeroid Syndrome",
+      "url": "https://doi.org/10.3389/fendo.2019.00908",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Hsiao 2019: Special considerations for clinical trials in fibrodysplasia ossificans progressiva (FOP)",
+      "url": "https://doi.org/10.1111/bcp.13777",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Connor 1982: Fibrodysplasia ossificans progressiva. The clinical features and natural history of 34 patients",
+      "url": "https://doi.org/10.1302/0301-620x.64b1.7068725",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Cohen 1993: The natural history of heterotopic ossification in patients who have fibrodysplasia ossificans progressiva. A study of forty-four patients",
+      "url": "https://doi.org/10.2106/00004623-199302000-00008",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Pignolo 2016: The Natural History of Flare-Ups in Fibrodysplasia Ossificans Progressiva (FOP): A Comprehensive Global Assessment",
+      "url": "https://doi.org/10.1002/jbmr.2728",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Smith 1996: Fibrodysplasia (myositis) ossificans progressiva: clinicopathological features and natural history",
+      "url": "https://doi.org/10.1093/qjmed/89.6.445",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Pignolo 2020: Self-reported baseline phenotypes from the International Fibrodysplasia Ossificans Progressiva (FOP) Association Global Registry",
+      "url": "https://doi.org/10.1016/j.bone.2020.115274",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Mantick 2018: The FOP Connection Registry: Design of an international patient-sponsored registry for Fibrodysplasia Ossificans Progressiva",
+      "url": "https://doi.org/10.1016/j.bone.2017.08.032",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Brantus 1998: Effects of intravenous etidronate and oral corticosteroids in fibrodysplasia ossificans progressiva",
+      "url": "https://doi.org/10.1097/00003086-199801000-00017",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "Peng 2019: Longitudinal Evaluation of Pain, Flare-Up, and Emotional Health in Fibrodysplasia Ossificans Progressiva: Analyses of the International FOP Registry",
+      "url": "https://doi.org/10.1002/jbm4.10181",
+      "kind": "study"
+    },
+    "S31": {
+      "label": "Ortiz-Agapito 2015: Quality of life of patients with fibrodysplasia ossificans progressiva",
+      "url": "https://doi.org/10.1007/s11832-015-0704-6",
+      "kind": "study"
+    },
+    "S32": {
+      "label": "Zasloff 1998: Treatment of patients who have fibrodysplasia ossificans progressiva with isotretinoin",
+      "url": "https://doi.org/10.1097/00003086-199801000-00018",
+      "kind": "study"
+    },
+    "S33": {
+      "label": "NCT05090891: To Assess the Efficacy, Safety, and Tolerability of INCB000928 in Participants With Fibrodysplasia Ossificans Progressiva",
+      "url": "https://clinicaltrials.gov/study/NCT05090891",
+      "kind": "trial"
+    },
+    "S34": {
+      "label": "NCT05394116: A Study to Assess Safety, Tolerability and Efficacy of Garetosmab Versus Placebo Administered Intravenously (IV) in Adult Participants With Fibrodysplasia Ossificans Progressiva (FOP)",
+      "url": "https://clinicaltrials.gov/study/NCT05394116",
+      "kind": "trial"
+    },
+    "S35": {
+      "label": "NCT06089616: A Study to Document and to Further Describe Long-term Safety and Effectiveness of Palovarotene in Participants With Fibrodysplasia Ossificans Progressiva (FOP)",
+      "url": "https://clinicaltrials.gov/study/NCT06089616",
+      "kind": "trial"
+    },
+    "S37": {
+      "label": "NCT06724562: IL1 Inhibition in FOP",
+      "url": "https://clinicaltrials.gov/study/NCT06724562",
+      "kind": "trial"
+    },
+    "S41": {
+      "label": "FDA label: Pasatru",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0d5cec96-b02b-4f1d-bc66-51e62ce04e3c",
+      "kind": "label"
+    },
+    "S42": {
+      "label": "FDA label: SOHONOS",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=67dce406-7cc4-4d66-92de-ad18b6df0625",
+      "kind": "label"
+    },
+    "S43": {
+      "label": "FDA label: ATEBRIOZ",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f542e4b0-072a-42c6-80c9-5977054971e0",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Fibrodysplasia ossificans progressiva (FOP) is an ultra-rare genetic condition in which bone forms in muscles, tendons and ligaments. It is caused by a mutation in the ACVR1 gene.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Fibrodysplasia ossificans progressiva (FOP), sometimes known as myositis ossificans progressiva, is an ultra-rare disease in which bone is formed in muscular tissue, tendons and ligaments."
+      },
+      {
+        "src": "S3",
+        "quote": "FOP is caused by a heterozygous mutation in the highly conserved ACVR1/ALK2 gene which affects about 1 in 1.5-2 million individuals."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The clinical course of FOP is cumulative and progressive. Flare-ups, which are episodes of painful soft tissue swelling, can occur spontaneously or be triggered by trauma, intramuscular injections, or surgery. These flare-ups can lead to the formation of heterotopic bone, which progressively restricts joint movement. The pattern of HO typically follows an axial-to-appendicular, cranial-to-caudal, and proximal-to-distal direction, with the neck and upper back often affected first. Over time, most patients become wheelchair-dependent, usually before the age of 30.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HO is often preceded by local inflammatory symptoms (swelling, pain, loss of function, warmth, redness) at the site where heterotopic bone will develop, the so-called flare-up."
+        },
+        {
+          "src": "S3",
+          "quote": "Flare-ups and subsequent HO formation can be triggered by muscular trauma (falls, intramuscular injections, surgical interventions) but can also occur spontaneously."
+        },
+        {
+          "src": "S20",
+          "quote": "In these patients, heterotopic ossification proceeded in a direction that was axial to appendicular, cranial to caudad, and proximal to distal; this pattern appeared typical for fibrodysplasia ossificans progressiva."
+        },
+        {
+          "src": "S3",
+          "quote": "Eventually, almost all joints of the body are functionally ankylosed making patients wheel chair dependent, usually before the age of 30."
+        }
+      ]
+    },
+    {
+      "text": "Cardiopulmonary complications are a major concern in FOP. Heterotopic bone formation around the thoracic cage and ribs can lead to pulmonary restriction and thoracic insufficiency syndrome (TIS). Patients with TIS are particularly susceptible to viral and bacterial pneumonia. Regular monitoring of pulmonary and cardiac function is recommended, including pulmonary function tests, ECG, and echocardiography.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HO around the thoracic cage and ribs becoming ankylosed causes pulmonary restriction and eventually thoracic insufficiency syndrome (TIS)."
+        },
+        {
+          "src": "S3",
+          "quote": "This makes patients particularly susceptible to viral and bacterial pneumonia."
+        },
+        {
+          "src": "S3",
+          "quote": "It is therefore recommended to perform a pulmonary function test, ECG and echocardiography regularly to follow up on pulmonary and cardiac function and yearly in more severely affected patients."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis of FOP is often delayed, sometimes by 5-6 years, due to the rarity of the condition. The hallmark features are congenital malformations of the great toes and progressive HO. Genetic testing for the ACVR1 mutation can confirm the diagnosis. It is crucial to avoid surgery, as this can worsen the condition by triggering more HO.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Due to its rarity the diagnosis is often delayed by 5–6 years."
+        },
+        {
+          "src": "S3",
+          "quote": "If FOP is suspected, based on the abnormal short toe or signs of a flare-up or heterotopic ossification, mutation analysis is recommended to confirm the diagnosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Devastating stories are known of patients with undiagnosed FOP undergoing surgical procedures to remove the ectopic bone, resulting in even worse heterotopic bone formation at the surgical site."
+        }
+      ]
+    },
+    {
+      "text": "FOP affects about 1 in 1.5 to 2 million people. It is not more common in any ethnic group, race, sex, or place. Most cases are new changes that are not inherited, but a few are passed down in a family in an autosomal dominant way.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FOP is caused by a heterozygous mutation in the highly conserved ACVR1/ALK2 gene which affects about 1 in 1.5-2 million individuals."
+        },
+        {
+          "src": "S15",
+          "quote": "There is no ethnic, racial, gender, or geographic predilection to FOP."
+        },
+        {
+          "src": "S15",
+          "quote": "The majority of FOP cases are sporadic (i.e., non-inherited mutations), but a small number of cases demonstrate germline transmission with inheritance in an autosomal dominant fashion."
+        }
+      ]
+    },
+    {
+      "text": "Monitoring FOP activity is challenging, as no blood tests exist to evaluate disease activity. Imaging techniques, such as low-dose CT scans and sodium fluoride PET/CT, are used to measure HO volumes and monitor disease progression. Functional assessments, like the cumulative analogue joint involvement scale (CAJIS), are used to evaluate the decrease in a patient's functional mobility. Regular evaluation for complications, such as restrictive lung disease, is also important.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "No blood tests exist to evaluate disease activity."
+        },
+        {
+          "src": "S3",
+          "quote": "Head-to-toe low dose CT-scan can accurately measure heterotopic bone volume in FOP."
+        },
+        {
+          "src": "S3",
+          "quote": "An alternative imaging modality that could be used in the setting of a flare-up is the 18F-NaF PET-scan."
+        },
+        {
+          "src": "S3",
+          "quote": "Kaplan et al developed a scoring system – the cumulative analogue joint involvement scale (CAJIS) – to evaluate and monitor the decrease of a patients’ functional mobility."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients are regularly evaluated for frequently occurring complications such as restrictive lung disease."
+        }
+      ]
+    },
+    {
+      "text": "FOP is a type of condition that makes the body age faster than usual. Signs of this early ageing in FOP include joint wear and tear, hearing loss, hair loss, thinning of the fat under the skin, problems with the covering of nerves, more inflammation than normal, irregular periods, and kidney stones. Some of these signs are linked to a faulty signal in the body. Others may happen because the person cannot move as well as the extra bone grows.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Fibrodysplasia ossificans progressiva (FOP) is a rare genetic disease caused by mutations in the gene for ACVR1/ALK2 encoding Activin A receptor type I/Activin-like kinase 2, a bone morphogenetic protein (BMP) type I receptor, and results in the formation of extra-skeletal ossification and a constellation of others features, many of which resemble accelerated aging."
+        },
+        {
+          "src": "S15",
+          "quote": "Progeroid features that may primarily be associated with mutations in ACVR1 include osteoarthritis, hearing loss, alopecia, subcutaneous lipodystrophy, myelination defects, heightened inflammation, menstrual abnormalities, and perhaps nephrolithiasis."
+        },
+        {
+          "src": "S15",
+          "quote": "Progeroid features that may secondarily be related to immobilization from progressive heterotopic ossification include decreased vital capacity, osteoporosis, fractures, sarcopenia, and predisposition to respiratory infections."
+        }
+      ]
+    },
+    {
+      "text": "Inflammation plays a big part in FOP. The types of immune cells and signals involved are similar in both inherited and acquired forms of extra bone growth. These include macrophages, mast cells, and other immune cells. Signals related to low oxygen, stem cell changes, blood vessels, and inflammatory chemicals are also involved. Because these inflammatory signals are shared, they may be useful targets for stopping extra bone growth.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Both genetic and acquired forms of HO show similarities in their inflammatory cell types and signaling pathways."
+        },
+        {
+          "src": "S11",
+          "quote": "These include macrophages, mast cells, and adaptive immune cells, along with hypoxia signaling pathways, mesenchymal stem cell differentiation signaling pathways, vascular signaling pathways, and inflammatory cytokines."
+        },
+        {
+          "src": "S11",
+          "quote": "Because there are common inflammatory mediators across various types of HO, these mediators may serve as common targets for blocking HO."
+        }
+      ]
+    },
+    {
+      "text": "Activin A is essential for extra bone to form in FOP. It sends the wrong signal through a faulty ACVR1 protein, which starts the process of bone formation. Cells in muscles and tendons that can become bone cells recognise Activin A as a signal to make bone. These cells then form the early cartilage that becomes extra bone. The faulty ACVR1 protein alone does not explain why flare-ups are triggered or why inflammation is involved. This suggests that other factors, brought in by inflammation, are important.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Recently, we and others demonstrated that Activin A is an obligate factor for the initiation of HO in FOP, signaling aberrantly via mutant ACVR1 to transduce osteogenic signals and trigger heterotopic bone formation (Hatsell et al., 2015; Hino et al., 2015)."
+        },
+        {
+          "src": "S10",
+          "quote": "Subsequently, we identified distinct tissue-resident mesenchymal progenitor cells residing in muscles and tendons that recognize Activin A as a pro-osteogenic signal (solely in the context of FOP-causing mutant ACVR1), and give rise to the cartilaginous anlagen that form heterotopic bone (Dey et al., 2016)."
+        },
+        {
+          "src": "S10",
+          "quote": "During the course of these studies, we also found that the activity of FOP-causing ACVR1 mutations does not by itself explain the triggered or inflammatory nature of HO in FOP, suggesting the importance of other, inflammation-introduced, factors or processes."
+        }
+      ]
+    },
+    {
+      "text": "A worldwide study looked at the natural course of FOP flare-ups. The most common symptoms at the start of a flare-up were swelling (93%), pain (86%), or less movement (79%). 71% of patients had a flare-up in the 12 months before the study. 52% of these started on their own, and 48% were caused by an injury. 25% of people who had a muscle injection had a flare-up straight away at the injection site. 84% of these people then developed extra bone. Flare-ups in the spine most often affected the back (41.6%), neck (26.4%), or jaw (19.4%).",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "The most common presenting symptoms of flare-ups were swelling (93%), pain (86%), or decreased mobility (79%)."
+        },
+        {
+          "src": "S21",
+          "quote": "Seventy-one percent experienced a flare-up within the preceding 12 months (52% spontaneous; 48% trauma-related)."
+        },
+        {
+          "src": "S21",
+          "quote": "Twenty-five percent of those who had received an intramuscular injection reported an immediate flare-up at the injection site, 84% of whom developed HO."
+        },
+        {
+          "src": "S21",
+          "quote": "Axial flare-ups most frequently involved the back (41.6%), neck (26.4%), or jaw (19.4%)."
+        }
+      ]
+    },
+    {
+      "text": "A worldwide registry where patients report their own information has been set up to track the course of FOP and clinical results. Starting information was given for 299 patients from 54 countries. The average current age of the patients was 23.7 years (range, 0.1 to 78 years). The registry is a useful tool for learning more about FOP, planning clinical trials, and helping with decisions about the best monitoring and care for people with FOP.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "A global, patient-reported registry has been established to characterize the course of disease and track clinical outcomes in patients with fibrodysplasia ossificans progressiva (FOP), an ultra-rare genetic condition of progressive heterotopic ossification (HO) that results in ankylosis of joints and renders most affected individuals immobile by the second decade of life."
+        },
+        {
+          "src": "S27",
+          "quote": "Here, we present baseline phenotypes on 299 patients (median age 21 years; range 0.1 to 78 years) from 54 countries based on aggregate data from the International FOP Association (IFOPA) Global Registry (the \"FOP Registry\")"
+        },
+        {
+          "src": "S27",
+          "quote": "The mean current age of the patients is 23.7 years (range, 0.1 to 78 years)."
+        },
+        {
+          "src": "S27",
+          "quote": "Overall, the FOP Registry database contains a broad sample of the global FOP patient population, providing a useful tool for expanding knowledge of FOP, designing clinical trials and facilitating evidence-based decisions about the optimal monitoring and management of affected individuals."
+        }
+      ]
+    },
+    {
+      "text": "The FOP Connection Registry is an international, voluntary, observational study that collects information about people and their disease from patients with FOP. It was started by the International FOP Association (IFOPA) to create and run one global, coordinated registry. Information reported by patients was summarised for the first 196 people enrolled. These people came from 42 countries and made up about 25% of the known FOP population in the world. 57% of the current registry participants are female, with an average age of 23.8 years (median 21 years, range 1 to 76 years).",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "The Fibrodysplasia Ossificans Progressiva (FOP) Connection Registry is an international, voluntary, observational study that directly captures demographic and disease information initially from patients with FOP (the patient portal) and in the near future from treating physicians (the physician portal) via a secure web-based tool."
+        },
+        {
+          "src": "S28",
+          "quote": "It was launched by the International FOP Association (IFOPA) with a guiding vision to develop and manage one unified, global, and coordinated Registry allowing the assembly of the most comprehensive data on FOP."
+        },
+        {
+          "src": "S28",
+          "quote": "Patient-reported, aggregate data are summarized for the first 196 enrolled patients, representing participation from 42 countries and approximately 25% of the world's known FOP population."
+        },
+        {
+          "src": "S28",
+          "quote": "Fifty-seven percent of the current Registry participants are female with a mean age of 23.8years (median=21years, range=1, 76years)."
+        }
+      ]
+    },
+    {
+      "text": "In a study of 31 FOP attacks in 7 patients, a drug called etidronate given into a vein and steroid tablets were tested. In 29 attacks, the local inflammation, swelling, and pain got better quickly in the first 7 days of treatment. However, despite the etidronate, 10 new areas of bone were seen. This caused a serious loss of joint movement in all the patients affected. In 21 attacks, no new bone appeared. The results suggest that etidronate into a vein and steroid tablets may be helpful, but more data from control groups are needed.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "In an open study, the effects of intravenously administered ethane-1-hydroxy-1-diphosphonate and oral corticosteroids in the treatment of fibrodysplasia ossificans progressiva was evaluated."
+        },
+        {
+          "src": "S29",
+          "quote": "Thirty-one fibrodysplasia ossificans progressiva attacks were observed in seven patients during the mean followup of 6 years."
+        },
+        {
+          "src": "S29",
+          "quote": "In 29 attacks, the authors observed a rapid diminution of local inflammation, swelling, and pain during the first 7 days of treatment."
+        },
+        {
+          "src": "S29",
+          "quote": "However, despite the ethane-1-hydroxy-1-diphosphonate treatment, 10 new ossifications were observed, causing severe deterioration of joint mobility in all affected patients."
+        },
+        {
+          "src": "S29",
+          "quote": "In 21 attacks, no new ectopic ossification appeared."
+        },
+        {
+          "src": "S29",
+          "quote": "The results suggest the possibility that intravenous administration of ethane-1-hydroxy-1-diphosphonate and oral steroids may be helpful for the treatment of fibrodysplasia ossificans progressiva, but more control data on the spontaneous resolution of early flareups are needed."
+        }
+      ]
+    },
+    {
+      "text": "A study following pain, flare-ups, and emotional health in FOP found that moderate to severe pain was often linked to flare-ups (56% to 67%). However, 30% to 55% of patients had similar pain levels when they were not in a flare-up. In patients who reported pain levels of 4 or more, 45% to 74% also reported anxiety, depression, or irritability. The level of pain in FOP patients was significantly linked to worse emotional health, physical health, and overall quality of life, regardless of whether they were in a flare-up.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "We observed that although moderate to severe pain (≥4, 0 to 10 pain scale) was commonly associated with flare-ups (56% to 67%), surprisingly, 30% to 55% of patients experienced similar pain levels during non-flare-up states."
+        },
+        {
+          "src": "S30",
+          "quote": "In those patients reporting pain levels of ≥4, 45% to 74% of patients report experiencing anxiety, depression, or irritability, with 36% to 48% reporting emotional problems during no to mild pain states."
+        },
+        {
+          "src": "S30",
+          "quote": "Furthermore, independent of the flare-up status, the severity of pain in FOP patients was found to be significantly anti-correlated with emotional health, physical health, and overall quality-of-life."
+        }
+      ]
+    },
+    {
+      "text": "A study of 8 patients with FOP found that the physical side of life was the most affected, with an average score of 25.5 points. The main problems were reduced function and physical role. Physical pain had an average score of 44.5 points. The best scores were in emotional role and mental health, with averages of 79 and 76 points respectively. FOP is a very disabling disease, causing a big drop in quality of life because of the gradual loss of physical ability.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "Eight patients, mean age 30.2 years, were included."
+        },
+        {
+          "src": "S31",
+          "quote": "The physical dimension was the most affected, with an average of 25.5 points."
+        },
+        {
+          "src": "S31",
+          "quote": "The most representative items were impaired function and physical role."
+        },
+        {
+          "src": "S31",
+          "quote": "Physical pain was found with an average of 44.5 points."
+        },
+        {
+          "src": "S31",
+          "quote": "The best scores were reported in the areas of emotional role and mental health, with an average of 79 and 76 respectively."
+        },
+        {
+          "src": "S31",
+          "quote": "FOP is a severely disabling disease, generating a significant deterioration in quality of life secondary to progressive deterioration in physical abilities."
+        }
+      ]
+    },
+    {
+      "text": "A planned study looked at whether isotretinoin could prevent extra bone growth in FOP. Eleven body areas were checked in each of 21 patients. Only one of the 88 body areas that had no extra bone at the start of the study became affected during isotretinoin treatment. However, 16 of the 21 patients (76%) had major flare-ups in 38 of 143 (27%) body areas that already had extra bone while on isotretinoin. Isotretinoin reduced the chance of extra bone in body areas that were not affected, compared with a control group, as long as the drug was started before any bone had formed in that area.",
+      "evidence": [
+        {
+          "src": "S32",
+          "quote": "A prospective study was conducted to assess the efficacy of isotretinoin (13-cis-retinoic acid) in the prevention of heterotopic ossification in patients who had fibrodysplasia ossificans progressiva."
+        },
+        {
+          "src": "S32",
+          "quote": "Eleven anatomic regions were assessed in each of 21 patients by clinical examination, radiographs, and bone scans."
+        },
+        {
+          "src": "S32",
+          "quote": "There were 143 involved anatomic regions and 88 uninvolved anatomic regions at the beginning of the study."
+        },
+        {
+          "src": "S32",
+          "quote": "Only one of the 88 anatomic regions that was completely uninvolved at the beginning of the study became involved during isotretinoin therapy."
+        },
+        {
+          "src": "S32",
+          "quote": "However, 16 of the 21 patients (76%) had major flare ups develop in 38 of 143 (27%) previously involved anatomic regions while administered isotretinoin therapy."
+        },
+        {
+          "src": "S32",
+          "quote": "Isotretinoin at steady state doses of 1 to 2 mg/kg per day decreased the incidence of heterotopic ossification at uninvolved anatomic regions compared with an external control group, as long as the medication was started before the appearance of any orthotopic or heterotopic ossification in that anatomic region."
+        }
+      ]
+    },
+    {
+      "text": "A phase 2, randomized, double-blind, placebo-controlled study evaluated the efficacy, safety, and tolerability of INCB000928 in participants with FOP. The study is intended to evaluate the efficacy, safety, tolerability, and pharmacokinetics of INCB000928 administered to participants with a clinical diagnosis of FOP. The study is in phase 2.",
+      "evidence": [
+        {
+          "src": "S33",
+          "quote": "To Assess the Efficacy, Safety, and Tolerability of INCB000928 in Participants With Fibrodysplasia Ossificans Progressiva."
+        },
+        {
+          "src": "S33",
+          "quote": "This Phase 2, Randomized, Double-Blind, Placebo-Controlled Study is intended to evaluate the Efficacy, Safety, and Tolerability and PK of INCB000928 administered to participants with a clinical diagnosis of fibrodysplasia ossificans progressiva (FOP)."
+        }
+      ]
+    },
+    {
+      "text": "A study is assessing the safety, tolerability, and efficacy of garetosmab versus placebo administered intravenously in adult participants with FOP. The study is focused on adult patients with FOP and aims to see how safe and effective the study drug is. It is also looking at side effects, how much study drug is in the blood at different times, and whether the body makes antibodies against the study drug.",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "A Study to Assess Safety, Tolerability and Efficacy of Garetosmab Versus Placebo Administered Intravenously (IV) in Adult Participants With Fibrodysplasia Ossificans Progressiva (FOP)."
+        },
+        {
+          "src": "S34",
+          "quote": "This study is researching an experimental drug called garetosmab."
+        },
+        {
+          "src": "S34",
+          "quote": "The study is focused on adult patients with fibrodysplasia ossificans progressiva (FOP)."
+        },
+        {
+          "src": "S34",
+          "quote": "The aim of the study is to see how safe and effective the study drug is in patients with FOP."
+        },
+        {
+          "src": "S34",
+          "quote": "The study is looking at several other research questions, including: * What side effects may happen from receiving the study drug * How much study drug is in the blood at different times * Whether the body makes antibodies against the study drug (which could make the drug less effective or could lead to side effects)"
+        }
+      ]
+    },
+    {
+      "text": "A study is recording and describing the long-term safety and effectiveness of palovarotene in people with FOP. It is a registry study that will take place in countries where palovarotene is approved for use. Participants will either be taking palovarotene or not taking it. The main aim is to collect and assess real-world safety data on children and adults with FOP who are treated with palovarotene. The study is not a drug trial.",
+      "evidence": [
+        {
+          "src": "S35",
+          "quote": "A Study to Document and to Further Describe Long-term Safety and Effectiveness of Palovarotene in Participants With Fibrodysplasia Ossificans Progressiva (FOP)."
+        },
+        {
+          "src": "S35",
+          "quote": "Phase: not a drug trial."
+        },
+        {
+          "src": "S35",
+          "quote": "This registry study will take place in countries where the treatment, known as palovarotene, has been approved for use."
+        },
+        {
+          "src": "S35",
+          "quote": "Participants will either be treated with palovarotene (i.e already be receiving palovarotene as prescribed by their treating physician according to locally approved product information) or untreated with palovarotene."
+        },
+        {
+          "src": "S35",
+          "quote": "The main aim of this registry study will be to collect and assess real-world safety data on children and adult participants with FOP treated with palovarotene."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "FOP is an ultra-rare genetic disorder caused by a mutation in the ACVR1 gene, which leads to progressive heterotopic ossification in muscles, tendons, and ligaments.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fibrodysplasia ossificans progressiva (FOP), sometimes known as myositis ossificans progressiva, is an ultra-rare disease in which bone is formed in muscular tissue, tendons and ligaments."
+        },
+        {
+          "src": "S3",
+          "quote": "FOP is caused by a heterozygous mutation in the highly conserved ACVR1/ALK2 gene which affects about 1 in 1.5-2 million individuals."
+        }
+      ],
+      "value": "Ultra-rare genetic disorder"
+    },
+    {
+      "text": "FOP is characterized by congenital malformations of the great toes and episodic flare-ups of soft tissue swelling that can transform into bone, progressively restricting movement. Most patients become wheelchair-dependent before the age of 30.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fibrodysplasia ossificans progressiva (FOP), a rare and disabling genetic condition characterized by congenital malformations of the great toes and progressive heterotopic endochondral ossification (HEO) which is the most catastrophic of HEO disorders in humans."
+        },
+        {
+          "src": "S3",
+          "quote": "Eventually, almost all joints of the body are functionally ankylosed making patients wheel chair dependent, usually before the age of 30."
+        }
+      ],
+      "value": "Wheelchair-dependent before age 30"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Trouble breathing, especially if it is sudden or getting worse, may mean the chest is not expanding well or there is pneumonia. These are serious complications of FOP and need immediate medical attention.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HO around the thoracic cage and ribs becoming ankylosed causes pulmonary restriction and eventually thoracic insufficiency syndrome (TIS)."
+        },
+        {
+          "src": "S3",
+          "quote": "This makes patients particularly susceptible to viral and bacterial pneumonia."
+        },
+        {
+          "src": "S3",
+          "quote": "TIS, pneumonia and trauma are the main causes of mortality in these patients at a median age of 56 years."
+        }
+      ],
+      "sign": "Respiratory distress or difficulty breathing"
+    }
+  ],
+  "how": [
+    {
+      "text": "Extra bone growth gradually limits joint movement, leading to joint fusion. The pattern of extra bone growth typically goes from the centre of the body to the limbs, from head to tail, and from near the body to the fingers and toes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Eventually, almost all joints of the body are functionally ankylosed making patients wheel chair dependent, usually before the age of 30."
+        },
+        {
+          "src": "S20",
+          "quote": "In these patients, heterotopic ossification proceeded in a direction that was axial to appendicular, cranial to caudad, and proximal to distal; this pattern appeared typical for fibrodysplasia ossificans progressiva."
+        }
+      ]
+    },
+    {
+      "text": "As the heterotopic bone formation progresses, it can affect the thoracic cage and ribs, leading to pulmonary restriction and thoracic insufficiency syndrome (TIS). This makes patients particularly susceptible to viral and bacterial pneumonia.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HO around the thoracic cage and ribs becoming ankylosed causes pulmonary restriction and eventually thoracic insufficiency syndrome (TIS)."
+        },
+        {
+          "src": "S3",
+          "quote": "This makes patients particularly susceptible to viral and bacterial pneumonia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, people with FOP often have a short, angled big toe. This is called hallux valgus.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At birth, patients with the predominant R206H mutation only exhibit a bilateral hallux valgus."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients with FOP are often born with a monophalangeal great toe with hallux valgus deformity."
+        }
+      ],
+      "age": "Birth",
+      "title": "Congenital toe malformations"
+    },
+    {
+      "text": "In childhood, extra bone can start to form. This often begins around age 5, but the age can vary a lot. They can be set off by injury, a needle into a muscle, or surgery. They can also happen on their own. A flare-up is a period of swelling, pain, warmth, redness, and loss of function where the new bone will grow.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The first episodes of HO and flare-ups often start around the age of 5, though there is great variation in the age of onset between patients."
+        },
+        {
+          "src": "S3",
+          "quote": "HO is often preceded by local inflammatory symptoms (swelling, pain, loss of function, warmth, redness) at the site where heterotopic bone will develop, the so-called flare-up."
+        },
+        {
+          "src": "S3",
+          "quote": "Flare-ups and subsequent HO formation can be triggered by muscular trauma (falls, intramuscular injections, surgical interventions) but can also occur spontaneously."
+        }
+      ],
+      "age": "Childhood (around age 5)",
+      "title": "Onset of heterotopic bone formation"
+    },
+    {
+      "text": "As the condition progresses, heterotopic bone formation spreads to other parts of the body, following an axial-to-appendicular, cranial-to-caudal, and proximal-to-distal pattern. By the age of 15, more than 95% of patients have severely restricted mobility of the upper limbs.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "In these patients, heterotopic ossification proceeded in a direction that was axial to appendicular, cranial to caudad, and proximal to distal; this pattern appeared typical for fibrodysplasia ossificans progressiva."
+        },
+        {
+          "src": "S20",
+          "quote": "By the age of fifteen years, forty-two (more than 95 per cent) of the patients had severely restricted mobility of the upper limbs."
+        }
+      ],
+      "age": "Adolescence (by age 15)",
+      "title": "Progressive restriction of movement"
+    },
+    {
+      "text": "By the age of 20, the hips are usually involved, and by the age of 30, most patients are confined to a wheelchair. The condition continues to progress, with heterotopic bone formation affecting more joints and tissues.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "the hips were usually involved by the age of 20 years; and most patients were confined to a chair by the age of 30 years."
+        },
+        {
+          "src": "S3",
+          "quote": "Eventually, almost all joints of the body are functionally ankylosed making patients wheel chair dependent, usually before the age of 30."
+        }
+      ],
+      "age": "Adulthood (by age 30)",
+      "title": "Wheelchair dependence"
+    }
+  ],
+  "body": [
+    {
+      "text": "Many children with FOP are born with a short, angled big toe. This is called hallux valgus. It is seen in every patient with the classic R206H change in the gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At birth, patients with the predominant R206H mutation only exhibit a bilateral hallux valgus."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients with FOP are often born with a monophalangeal great toe with hallux valgus deformity."
+        }
+      ],
+      "part": "Great toes",
+      "name": "Congenital toe malformations"
+    },
+    {
+      "text": "Heterotopic bone formation often starts in the neck and upper back, leading to spinal rigidity and limited movement.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the first HO typically occurs in the neck and upper back, with aging, distal body parts are also progressively affected."
+        },
+        {
+          "src": "S1",
+          "quote": "Fused cervical vertebrae: Very frequent (99-80%). Spinal rigidity: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Neck and upper back",
+      "name": "Spinal rigidity"
+    },
+    {
+      "text": "As the condition progresses, heterotopic bone formation affects the shoulders, hips, and other major joints, leading to ankylosis (fusion) and significant restriction of movement. By the age of 30, most patients are wheelchair-dependent.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Eventually, almost all joints of the body are functionally ankylosed making patients wheel chair dependent, usually before the age of 30."
+        },
+        {
+          "src": "S19",
+          "quote": "the hips were usually involved by the age of 20 years; and most patients were confined to a chair by the age of 30 years."
+        }
+      ],
+      "part": "Shoulders, hips, and major joints",
+      "name": "Joint ankylosis"
+    },
+    {
+      "text": "Extra bone around the chest and ribs can stiffen the chest. This can make it hard to breathe deeply and can lead to a condition called thoracic insufficiency syndrome (TIS). This makes patients more likely to get viral and bacterial pneumonia. TIS, pneumonia, and injury are the main causes of death in FOP, with a median age of 56 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HO around the thoracic cage and ribs becoming ankylosed causes pulmonary restriction and eventually thoracic insufficiency syndrome (TIS)."
+        },
+        {
+          "src": "S3",
+          "quote": "This makes patients particularly susceptible to viral and bacterial pneumonia."
+        },
+        {
+          "src": "S3",
+          "quote": "TIS, pneumonia and trauma are the main causes of mortality in these patients at a median age of 56 years."
+        }
+      ],
+      "part": "Thoracic cage and ribs",
+      "name": "Thoracic insufficiency syndrome"
+    },
+    {
+      "text": "The jaw can be affected by heterotopic bone formation, leading to ankylosis of the temporomandibular joint (TMJ). This can cause malnutrition and aspiration of food. Dental care requires extreme care to prevent soft tissue trauma.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Permanent ankylosis of the temporomandibular joint (TMJ) is a common late finding, but is usually preceded by specific inciting trauma."
+        },
+        {
+          "src": "S6",
+          "quote": "Permanent fusion of the TMJ leads to malnutrition, inanition, and aspiration of food."
+        },
+        {
+          "src": "S5",
+          "quote": "Permanent ankylosis of the jaw may be precipitated by minimal soft tissue trauma, a potentially devastating complication following routine dental care during childhood."
+        }
+      ],
+      "part": "Jaw",
+      "name": "TMJ ankylosis"
+    },
+    {
+      "text": "Hearing problems are common in FOP. They can be conductive or sensorineural. Conductive hearing loss happens when sound does not travel well to the inner ear. Sensorineural hearing loss is related to a problem with the cochlea or damage to the nerve that carries sound to the brain.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S15",
+          "quote": "Conductive and sensorineural hearing loss are common in FOP and with prebycusis."
+        },
+        {
+          "src": "S15",
+          "quote": "Conductive hearing loss occurs when sound waves are not relayed efficiently to the inner ear, while sensorineural hearing loss is related to sensory organ (cochlea and associated structures) dysfunction or damage to the vestibulocochlear nerve (cranial nerve VIII)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Hearing impairment"
+    },
+    {
+      "text": "Hair loss is common in FOP and can happen in both boys and girls. It is caused by changes in a group of signals called BMP. This can happen through more BMP4 or less of a blocking signal called Noggin. The hair loss gets worse over time.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Alopecia: Frequent (79-30%)."
+        },
+        {
+          "src": "S15",
+          "quote": "Alopecia is frequently observed in individuals with FOP and clinically is seen in both males and females."
+        },
+        {
+          "src": "S15",
+          "quote": "Increased BMP signaling through expression of BMP4, or its inhibition by the antagonist Noggin, causes progressive alopecia."
+        }
+      ],
+      "part": "Scalp",
+      "name": "Alopecia"
+    },
+    {
+      "text": "Breathing problems are common in FOP. This is often because extra bone around the chest and ribs stiffens the chest. This can lead to thoracic insufficiency syndrome (TIS). It makes patients more likely to get viral and bacterial pneumonia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Respiratory insufficiency: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "HO around the thoracic cage and ribs becoming ankylosed causes pulmonary restriction and eventually thoracic insufficiency syndrome (TIS)."
+        },
+        {
+          "src": "S3",
+          "quote": "This makes patients particularly susceptible to viral and bacterial pneumonia."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Respiratory insufficiency"
+    },
+    {
+      "text": "Broken bones are common in FOP. This is often because of thinning bones, which can happen when a person is less mobile because of the extra bone.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Increased susceptibility to fractures: Frequent (79-30%)."
+        },
+        {
+          "src": "S15",
+          "quote": "Progeroid features that may secondarily be related to immobilization from progressive heterotopic ossification include decreased vital capacity, osteoporosis, fractures, sarcopenia, and predisposition to respiratory infections."
+        }
+      ],
+      "part": "Bones",
+      "name": "Increased susceptibility to fractures"
+    },
+    {
+      "text": "Kidney stones are not common in FOP. They may be linked to not drinking enough fluid because of trouble passing urine, being less mobile, or the effects of a signal called activin A on the kidneys.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Nephrolithiasis: Occasional (29-5%)."
+        },
+        {
+          "src": "S15",
+          "quote": "Nephrolithiasis in FOP could be related to inadequate fluid intake due to functional difficulties in voiding, immobilization itself, and the effects of activin A on kidney function."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Nephrolithiasis"
+    },
+    {
+      "text": "Swelling from a build-up of lymph fluid is not common in FOP.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Lymphedema: Occasional (29-5%)."
+        }
+      ],
+      "part": "Lymphatic system",
+      "name": "Lymphedema"
+    },
+    {
+      "text": "Poor growth or weight gain is not common in FOP. This can happen because of not getting enough food when the jaw fuses shut. If the jaw fuses, patients should see a dietitian to keep their nutrition good.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Failure to thrive: Occasional (29-5%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Malnutrition can develop in FOP patients as a result of jaw ankylosis."
+        },
+        {
+          "src": "S3",
+          "quote": "If jaw ankylosis occurs, patients should be referred to a dietician in order to maintain an adequate nutritional status."
+        }
+      ],
+      "part": "General",
+      "name": "Failure to thrive"
+    },
+    {
+      "text": "Blood clots in the deep veins are not common in FOP.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Deep venous thrombosis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Deep venous thrombosis"
+    },
+    {
+      "text": "Glaucoma, which is high pressure in the eye, is very rare in FOP.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Glaucoma: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Glaucoma"
+    },
+    {
+      "text": "Intellectual disability is very rare in FOP.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Intellectual disability"
+    },
+    {
+      "text": "Seizures are very rare in FOP.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Seizures"
+    },
+    {
+      "text": "Anemia, which is a low red blood cell count, is very rare in FOP.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Anemia: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Blood",
+      "name": "Anemia"
+    },
+    {
+      "text": "Delayed skeletal maturation, which means the bones grow and develop slowly, is very rare in FOP.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed skeletal maturation: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Delayed skeletal maturation"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Doctors recommend regular pulmonary function tests, ECGs, and echocardiography to check lung and heart health. For patients with more severe symptoms, these tests should be done yearly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is therefore recommended to perform a pulmonary function test, ECG and echocardiography regularly to follow up on pulmonary and cardiac function and yearly in more severely affected patients."
+        }
+      ],
+      "organ": "Lungs and heart",
+      "test": "Pulmonary function tests, ECG, and echocardiography",
+      "who": "All patients, yearly in more severely affected patients",
+      "start": "Regularly",
+      "repeat": "Yearly in more severely affected patients"
+    },
+    {
+      "text": "Low-dose CT scans are used to measure the amount of extra bone in FOP. Taking CT scans over time can show if this extra bone is increasing. This gives an objective way to measure how well treatments work.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Head-to-toe low dose CT-scan can accurately measure heterotopic bone volume in FOP."
+        },
+        {
+          "src": "S3",
+          "quote": "Sequential CT-scan can be used to evaluate heterotopic bone volume increase, providing an objective outcome measure for therapeutic interventions."
+        }
+      ],
+      "organ": "Whole body",
+      "test": "Low-dose CT scans",
+      "who": "All patients",
+      "start": "As needed",
+      "repeat": "Sequentially"
+    },
+    {
+      "text": "18F-NaF PET/CT scans can be used to identify the fate of a flare-up (ossifying or non-ossifying) and to detect chronic activity of FOP disease. This imaging modality is recommended to be performed in collaboration with an FOP expert centre.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "An alternative imaging modality that could be used in the setting of a flare-up is the 18F-NaF PET-scan."
+        },
+        {
+          "src": "S3",
+          "quote": "The 18F-NaF that is administered prior to the PET-scan, incorporates into newly formed bone. Therefore, the fate of a flare-up – ossifying or non-ossifying – can be identified using this modality."
+        },
+        {
+          "src": "S3",
+          "quote": "Furthermore, chronic activity of FOP disease has been described in which existing heterotopic bone has the tendency to slowly expand without inflammatory symptoms."
+        },
+        {
+          "src": "S3",
+          "quote": "Labelled sodium fluoride will also incorporate in chronically active HO, and will thus be visible on the 18F-NaF PET/CT."
+        },
+        {
+          "src": "S3",
+          "quote": "Therefore, we recommend that this is performed in collaboration with an FOP expert centre."
+        }
+      ],
+      "organ": "Whole body",
+      "test": "18F-NaF PET/CT scans",
+      "who": "All patients",
+      "start": "As needed",
+      "repeat": "As needed"
+    },
+    {
+      "text": "Patients are regularly checked for common complications, such as restrictive lung disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients are regularly evaluated for frequently occurring complications such as restrictive lung disease."
+        }
+      ],
+      "organ": "Lungs",
+      "test": "Evaluation for restrictive lung disease",
+      "who": "All patients",
+      "start": "Regularly",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors often diagnose FOP based on physical signs, and confirm it with genetic testing if possible. Because the condition is rare, diagnosis is often delayed by 5-6 years.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "FOP is diagnosed clinically, with confirmation by genetic testing if available."
+        },
+        {
+          "src": "S3",
+          "quote": "Due to its rarity the diagnosis is often delayed by 5–6 years."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The key to distinguishing FOP from other conditions is recognizing the significance of the abnormal toes. The hallmark features of FOP are congenital malformations of the great toes and progressive heterotopic ossification. Genetic testing can confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Except where presentation was unusual, such as progressive stiffness, this delay was mainly due to failure to recognize the significance of the abnormal toes."
+        },
+        {
+          "src": "S2",
+          "quote": "Fibrodysplasia ossificans progressiva (FOP), a rare and disabling genetic condition characterized by congenital malformations of the great toes and progressive heterotopic endochondral ossification (HEO) which is the most catastrophic of HEO disorders in humans."
+        },
+        {
+          "src": "S3",
+          "quote": "If FOP is suspected, based on the abnormal short toe or signs of a flare-up or heterotopic ossification, mutation analysis is recommended to confirm the diagnosis."
+        }
+      ],
+      "name": "FOP"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "PASATRU (garetosmab) is a drug that blocks activin signaling. It is used to reduce the formation of new extra bone (heterotopic ossification) and flare-ups in adults with FOP. Warnings include harm to a developing baby, skin and soft tissue infections, and nosebleeds. The most common side effects (seen in 10% or more of people) are abscesses, acne, increased hair growth, loss of eyelashes or eyebrows (madarosis), mouth ulcers, and nosebleeds. You must not take PASATRU if you are pregnant. Breastfeeding is not recommended.",
+      "evidence": [
+        {
+          "src": "S41",
+          "quote": "PASATRU is indicated to reduce formation of new heterotopic ossification (HO) lesions and clinician-assessed flare-ups in adults with fibrodysplasia ossificans progressiva (FOP)."
+        },
+        {
+          "src": "S41",
+          "quote": "PASATRU is an activin signaling inhibitor indicated to reduce formation of new heterotopic ossification (HO) lesions and clinician-assessed flare-ups in adults with fibrodysplasia ossificans progressiva (FOP)."
+        },
+        {
+          "src": "S41",
+          "quote": "Embryo-Fetal Toxicity: PASATRU can cause fetal harm."
+        },
+        {
+          "src": "S41",
+          "quote": "Skin and Soft Tissue Infections: Have occurred in patients treated with PASATRU."
+        },
+        {
+          "src": "S41",
+          "quote": "Epistaxis: Spontaneous epistaxis, including serious cases requiring medical intervention, has been reported in patients receiving PASATRU."
+        },
+        {
+          "src": "S41",
+          "quote": "The most common adverse reactions (incidence ≥10%) are abscess, acne, increased hair growth, madarosis, oral ulcers, and epistaxis."
+        },
+        {
+          "src": "S41",
+          "quote": "PASATRU is contraindicated during pregnancy."
+        },
+        {
+          "src": "S41",
+          "quote": "Lactation: Breastfeeding is not recommended."
+        }
+      ],
+      "name": "PASATRU (garetosmab)",
+      "use": "Reduce formation of new heterotopic ossification (HO) lesions and clinician-assessed flare-ups in adults with FOP",
+      "watch": "Embryo-fetal toxicity, skin and soft tissue infections, epistaxis",
+      "standing": "Approved"
+    },
+    {
+      "text": "SOHONOS (palovarotene) is a retinoid. It is used to shrink new bone that forms in the wrong place in people with fibrodysplasia ossificans progressiva (FOP). It is for adults and girls aged 8 and over, and boys aged 10 and over. It can cause the growth plates in bones to close too early. It can also cause skin and mouth problems, bone problems, mood problems, and trouble seeing in the dark. Common side effects (in 10% or more of people) include dry skin, dry lips, joint pain, itching, pain in a limb, rash, hair loss, red skin, headache, back pain, peeling skin, sickness, muscle and bone pain, muscle pain, dry eyes, an allergic reaction, swelling in the arms or legs, and tiredness. Do not take it in pregnancy. It is not recommended while breastfeeding.",
+      "evidence": [
+        {
+          "src": "S42",
+          "quote": "SOHONOS is indicated for the reduction in volume of new heterotopic ossification in adults and pediatric patients aged 8 years and older for females and 10 years and older for males with fibrodysplasia ossificans progressiva (FOP)."
+        },
+        {
+          "src": "S42",
+          "quote": "SOHONOS is a retinoid indicated for reduction in the volume of new heterotopic ossification in adults and children aged 8 years and older for females and 10 years and older for males with fibrodysplasia ossificans progressiva (FOP) ( 1 )."
+        },
+        {
+          "src": "S42",
+          "quote": "Premature Epiphyseal Closure: Premature epiphyseal closure occurred with SOHONOS."
+        },
+        {
+          "src": "S42",
+          "quote": "Mucocutaneous Adverse Reactions: Dry skin, lip dry, pruritus, rash, alopecia, erythema, skin exfoliation, and dry eye occurred with SOHONOS."
+        },
+        {
+          "src": "S42",
+          "quote": "Metabolic Bone Disorders: Decreased vertebral bone mineral content and bone density may occur."
+        },
+        {
+          "src": "S42",
+          "quote": "Psychiatric Disorders: Depression, anxiety, mood alterations and suicidal thoughts and behaviors occurred with SOHONOS."
+        },
+        {
+          "src": "S42",
+          "quote": "Night Blindness: May occur and make driving at night hazardous"
+        },
+        {
+          "src": "S42",
+          "quote": "Most common adverse reactions (incidence ≥10%) are dry skin, lip dry, arthralgia, pruritus, pain in extremity, rash, alopecia, erythema, headache, back pain, skin exfoliation, nausea, musculoskeletal pain, myalgia, dry eye, hypersensitivity, peripheral edema, and fatigue ( 6.1 )"
+        },
+        {
+          "src": "S42",
+          "quote": "SOHONOS is contraindicated during pregnancy."
+        },
+        {
+          "src": "S42",
+          "quote": "Lactation Risk Summary There are no data available on the presence of palovarotene or its main metabolites in either animal or human milk, the effects on the breastfed infant, or on milk production. Because of the potential for serious adverse reactions in breastfed infants exposed to palovarotene through breastmilk, advise females that breastfeeding is not recommended during treatment with SOHONOS, and for at least 1 month after the final dose of SOHONOS."
+        }
+      ],
+      "name": "SOHONOS (palovarotene)",
+      "use": "Reduction in volume of new heterotopic ossification in adults and pediatric patients aged 8 years and older for females and 10 years and older for males with FOP",
+      "watch": "Premature epiphyseal closure, mucocutaneous adverse reactions, metabolic bone disorders, psychiatric disorders, night blindness",
+      "standing": "Approved"
+    },
+    {
+      "text": "ATEBRIOZ (zilurgisertib) stops a protein called ALK2. It is used to shrink new bone that forms in the wrong place in people with FOP. It is for adults and children aged 12 and over. It can harm an unborn baby. Common side effects (in 10% or more of people) include headache, joint pain, a cold, a nosebleed, and sickness. Do not take it in pregnancy. It is not recommended while breastfeeding.",
+      "evidence": [
+        {
+          "src": "S43",
+          "quote": "ATEBRIOZ is indicated to reduce the volume of total new heterotopic ossification (HO) in adults and pediatric patients aged 12 years and older with fibrodysplasia ossificans progressiva (FOP)."
+        },
+        {
+          "src": "S43",
+          "quote": "ATEBRIOZ is an activin receptor-like kinase-2 (ALK2) inhibitor indicated to reduce the volume of total new heterotopic ossification (HO) in adults and pediatric patients aged 12 years and older with fibrodysplasia ossificans progressiva (FOP)."
+        },
+        {
+          "src": "S43",
+          "quote": "Embryo-Fetal Toxicity : Can cause fetal harm."
+        },
+        {
+          "src": "S43",
+          "quote": "Most common adverse reactions (≥ 10%): headache, arthralgia, upper respiratory tract infection, epistaxis, and nausea."
+        },
+        {
+          "src": "S43",
+          "quote": "ATEBRIOZ is contraindicated during pregnancy."
+        },
+        {
+          "src": "S43",
+          "quote": "Lactation : Breastfeeding is not recommended."
+        }
+      ],
+      "name": "ATEBRIOZ (zilurgisertib)",
+      "use": "Reduce the volume of total new heterotopic ossification (HO) in adults and pediatric patients aged 12 years and older with FOP",
+      "watch": "Embryo-fetal toxicity",
+      "standing": "Approved"
+    },
+    {
+      "text": "Corticosteroids are a key part of the current expert advice for treating flare-ups. A high dose should start as soon as possible, within 24 hours, after a flare-up first appears in a big joint. It should continue for at least 4 days. It can also be used to prevent a flare-up after an injury or before surgery that cannot be avoided. Flare-ups in the neck and back are less likely to respond, so corticosteroids are not recommended there. The course can be made longer if it is working, but a short course of under 4 days is preferred because long use can cause side effects. The evidence for using corticosteroids is based on personal experience, not on trials.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The cornerstone of current expert-based treatment of flare-ups are anti-inflammatory drugs."
+        },
+        {
+          "src": "S3",
+          "quote": "A high-dose course of corticosteroids (1–2 mg/kg, max 100 mg) should be started as soon as possible (within 24 hours) after the first appearance of a flare-up in a major joint and should be continued for at least 4 days."
+        },
+        {
+          "src": "S3",
+          "quote": "This treatment can also be considered as a preventative measure after traumatic injury or before non-avoidable surgery."
+        },
+        {
+          "src": "S3",
+          "quote": "Flare-ups in the neck and back are less susceptible to corticosteroid therapy and in these cases, corticosteroids are not recommended ."
+        },
+        {
+          "src": "S3",
+          "quote": "The duration of corticosteroid treatment can be extended based on the response to therapy, but a short duration (under four days) is preferred due to risks of side-effects of long-term corticosteroid use."
+        },
+        {
+          "src": "S3",
+          "quote": "It should be noted that evidence for treatment with corticosteroids is anecdotal."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Treatment of flare-ups",
+      "watch": "Evidence is anecdotal; risks of side-effects of long-term use",
+      "standing": "In use"
+    },
+    {
+      "text": "NSAIDs are often used to reduce inflammation and pain in people with FOP. A chemical called prostaglandin is higher in people with FOP during a flare-up, which may be how NSAIDs help. They can be taken by mouth or put on the skin. No trials have looked at whether they can stop new bone from forming in FOP.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "NSAIDs are frequently used as both anti-inflammatory and analgesic drugs in FOP patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Prostaglandins have been found to be elevated in FOP patients experiencing a flare-up, marking a potential mode of actions for NSAIDs."
+        },
+        {
+          "src": "S3",
+          "quote": "They can be applied both systemically and topically."
+        },
+        {
+          "src": "S3",
+          "quote": "There have been no clinical trials that investigate their potential to prevent heterotopic bone formation in FOP."
+        }
+      ],
+      "name": "NSAIDs",
+      "use": "Anti-inflammatory and analgesic treatment",
+      "watch": "No clinical trials to prevent heterotopic bone formation",
+      "standing": "In use"
+    },
+    {
+      "text": "Bisphosphonates have a strong effect on bone and may affect FOP in several ways. They have been used for FOP even though they are not licensed for it. The evidence is based on personal experience, not on trials. They are usually only used as a last resort because many of these drugs have serious side effects.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Bisphosphonates have a prominent effect on bone metabolism and might influence FOP through several pathways ."
+        },
+        {
+          "src": "S3",
+          "quote": "Several other classes of medication have been prescribed off-label as treatment of FOP."
+        },
+        {
+          "src": "S3",
+          "quote": "However, evidence for these medications is anecdotal and usage is usually restricted to last-resort situations, as many of these drugs have severe side-effects."
+        }
+      ],
+      "name": "Bisphosphonates",
+      "use": "Off-label treatment of FOP",
+      "watch": "Evidence is anecdotal; severe side-effects",
+      "standing": "In use"
+    },
+    {
+      "text": "Mast cell inhibitors are thought to work because mast cells are present in early FOP lesions. They have been used for FOP even though they are not licensed for it. The evidence is based on personal experience, not on trials. They are usually only used as a last resort because many of these drugs have serious side effects.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mast cell inhibitors are thought to be effective due to the presence of mast-cells in early FOP lesions."
+        },
+        {
+          "src": "S3",
+          "quote": "Several other classes of medication have been prescribed off-label as treatment of FOP."
+        },
+        {
+          "src": "S3",
+          "quote": "However, evidence for these medications is anecdotal and usage is usually restricted to last-resort situations, as many of these drugs have severe side-effects."
+        }
+      ],
+      "name": "Mast cell inhibitors",
+      "use": "Off-label treatment of FOP",
+      "watch": "Evidence is anecdotal; severe side-effects",
+      "standing": "In use"
+    },
+    {
+      "text": "Imatinib affects several pathways involved in FOP. It has been shown to reduce how severe flare-ups feel, but it has not been tested in people to see if it stops new bone from forming. It has been used for FOP even though it is not licensed for it. The evidence is based on personal experience, not on trials. It is usually only used as a last resort because many of these drugs have serious side effects.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment with imatinib, which affect multiple pathways implicated in FOP, has been shown to reduce subjective intensity of flare-ups, but inhibition of HO was not investigated in patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Several other classes of medication have been prescribed off-label as treatment of FOP."
+        },
+        {
+          "src": "S3",
+          "quote": "However, evidence for these medications is anecdotal and usage is usually restricted to last-resort situations, as many of these drugs have severe side-effects."
+        }
+      ],
+      "name": "Imatinib",
+      "use": "Off-label treatment of FOP",
+      "watch": "Evidence is anecdotal; severe side-effects",
+      "standing": "In use"
+    },
+    {
+      "text": "Drugs that stop new blood vessels from forming, chemotherapy, and other anti-inflammatory medicines have been suggested for FOP. The evidence is based on personal experience, not on trials. They are usually only used as a last resort because many of these drugs have serious side effects.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Furthermore, antiangiogenic drugs, chemotherapeutic therapy and other anti-inflammatory medications have been suggested for treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "However, evidence for these medications is anecdotal and usage is usually restricted to last-resort situations, as many of these drugs have severe side-effects."
+        }
+      ],
+      "name": "Anti-angiogenic drugs, chemotherapeutic therapy, and other anti-inflammatory medications",
+      "use": "Off-label treatment of FOP",
+      "watch": "Evidence is anecdotal; severe side-effects",
+      "standing": "In use"
+    },
+    {
+      "text": "Saracatinib stops a protein called ALK2. It has worked in lab models. It is being tested in a phase 2 trial (NCT04307953). A big advantage is that there is already a lot of safety data.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Finally, direct inhibition of the ALK2. Both existing and newly developed kinase inhibitors have been identified as potent inhibitors of ALK2 and these have shown efficacy in preclinical models ."
+        },
+        {
+          "src": "S3",
+          "quote": "Of these, Saracatinib is currently being tested in a phase 2 clinical trial ( NCT04307953 ), with the significant benefit of an existing body of safety data."
+        }
+      ],
+      "name": "Saracatinib",
+      "use": "Prevention of heterotopic ossification in FOP",
+      "watch": "Phase 2 trial ongoing",
+      "standing": "In trials"
+    },
+    {
+      "text": "INCB000928 is being tested in a phase 2 trial. The trial is randomised, double-blind, and placebo-controlled. It is looking at how well it works, how safe it is, and how well people tolerate it in people with FOP.",
+      "evidence": [
+        {
+          "src": "S33",
+          "quote": "To Assess the Efficacy, Safety, and Tolerability of INCB000928 in Participants With Fibrodysplasia Ossificans Progressiva."
+        },
+        {
+          "src": "S33",
+          "quote": "This Phase 2, Randomized, Double-Blind, Placebo-Controlled Study is intended to evaluate the Efficacy, Safety, and Tolerability and PK of INCB000928 administered to participants with a clinical diagnosis of fibrodysplasia ossificans progressiva (FOP)."
+        }
+      ],
+      "name": "INCB000928",
+      "use": "Treatment of FOP",
+      "watch": "Phase 2 trial ongoing",
+      "standing": "In trials"
+    },
+    {
+      "text": "Anti-IL1 therapies, such as anakinra or canakinumab, are being looked at in an observational pre-post study. The study is checking if they can stop flare-ups and new bone formation in FOP. It focuses on people with severe FOP whose medical team is considering them for rescue therapy with anti-IL1 therapy. Early data suggests people have fewer flare-ups when taking anti-IL1 therapy, but other measures of how well it works have not been assessed. The study is not a drug trial.",
+      "evidence": [
+        {
+          "src": "S37",
+          "quote": "IL1 Inhibition in FOP."
+        },
+        {
+          "src": "S37",
+          "quote": "Phase: not a drug trial."
+        },
+        {
+          "src": "S37",
+          "quote": "This is an observational pre-post study to observe if the off label use of anti-IL1 therapies, such as anakinra or canakinumab, can block ACVR1-induced flare activity and heterotopic ossification in FOP."
+        },
+        {
+          "src": "S37",
+          "quote": "This study specifically focuses on patients with severe FOP who are being considered by their medical team for rescue therapy with anti-IL1 therapy."
+        },
+        {
+          "src": "S37",
+          "quote": "Preliminary data suggests patients experience significant decreases in flare frequency when taking anti-IL1 therapy, but other measures of efficacy remain unassessed, such as changes in heterotopic ossification formation, changes in pain medication use, and changes in functionality."
+        }
+      ],
+      "name": "Anti-IL1 therapies (anakinra, canakinumab)",
+      "use": "Rescue therapy for severe FOP",
+      "watch": "Observational study ongoing",
+      "standing": "In trials"
+    },
+    {
+      "text": "Surgery is usually not recommended in people with FOP because it almost always causes more bone to form in the wrong place. There are some exceptions. Surgery that could save a life should not be avoided and has been done with good results. Minor surgery, such as removing molars to help with eating solid food or to treat an abscess, can be considered but only with precautions. If surgery is done in a person with FOP, it should always be done in a specialist FOP centre.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although surgery is relatively contraindicated in FOP patients, as it almost always results in development of additional heterotopic bone, there are some exceptions."
+        },
+        {
+          "src": "S3",
+          "quote": "Potentially life-saving surgery should not be avoided and has been done with positive outcomes"
+        },
+        {
+          "src": "S3",
+          "quote": "Minor surgery, such as removal of molars to increase the possibility of solid food intake or relief of an abscess, can be considered but only with precautions mentioned below."
+        },
+        {
+          "src": "S3",
+          "quote": "If surgery is performed in an FOP patient, it should always occur in specialised FOP centres."
+        }
+      ],
+      "name": "Surgery",
+      "use": "Life-saving or minor procedures",
+      "watch": "Almost always results in additional heterotopic bone",
+      "standing": "In use"
+    },
+    {
+      "text": "Keeping soft tissue safe is a key part of caring for someone with FOP. Patients with FOP should avoid contact sports and other physical activities that could injure soft tissue. As movement becomes harder, falls can happen more often, so steps must be taken to prevent them. Skilled occupational therapists can provide these steps, such as handrails or adapted toilets. They can also make custom changes to wheelchairs to lower the risk of sores caused by bony bumps.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Measures to prevent soft-tissue injuries are crucial in the guidance of FOP patients."
+        },
+        {
+          "src": "S3",
+          "quote": "It is recommended that FOP patients avoid contact sports and other physical activities that might cause soft-tissue injury."
+        },
+        {
+          "src": "S3",
+          "quote": "Likewise, precautions must be taken to prevent falls that can occur more frequently as mobility declines."
+        },
+        {
+          "src": "S3",
+          "quote": "These precautions, such as handrails or adapted toilets, can be supplied by experienced occupational therapists."
+        },
+        {
+          "src": "S3",
+          "quote": "They can also provide custom made adaptations to (wheel) chairs to reduce the chance of ulcers by bony protrusions."
+        }
+      ],
+      "name": "Prevention of soft-tissue injuries",
+      "use": "Prevention of flare-ups",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "To slow the loss of lung function, patients with FOP are encouraged to exercise as much as their movement allows. Specific advice for improving or keeping lung health includes singing and using a spirometer regularly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "To delay loss of pulmonary function, FOP patients are encouraged to exercise as much as their mobility allows."
+        },
+        {
+          "src": "S3",
+          "quote": "Specific recommendations for improving/maintaining pulmonary health include singing and the regular use of a spirometer."
+        }
+      ],
+      "name": "Exercise and pulmonary health maintenance",
+      "use": "Delay loss of pulmonary function",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Malnutrition can develop in patients with FOP because of jaw ankylosis. If jaw ankylosis occurs, patients should be referred to a dietitian to help keep their nutrition adequate.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Malnutrition can develop in FOP patients as a result of jaw ankylosis."
+        },
+        {
+          "src": "S3",
+          "quote": "If jaw ankylosis occurs, patients should be referred to a dietician in order to maintain an adequate nutritional status."
+        }
+      ],
+      "name": "Dietician referral",
+      "use": "Maintain nutritional status in jaw ankylosis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Pain management for people with FOP follows standard guidelines. If a patient has long-term pain problems, they can be referred to a chronic pain specialist. This is because pain can significantly affect their quality of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pain management in patients with FOP aligns with standard pain management guidelines."
+        },
+        {
+          "src": "S3",
+          "quote": "Referral to a chronic pain management specialist can be considered in patients who suffer from more long term pain problems, since this can substantially affect Quality of Life in these patients ."
+        }
+      ],
+      "name": "Pain management",
+      "use": "Manage pain",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "They can also provide custom-made changes to wheelchairs to lower the risk of sores caused by bony bumps.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "They can also provide custom made adaptations to (wheel) chairs to reduce the chance of ulcers by bony protrusions."
+        }
+      ],
+      "title": "Work"
+    },
+    {
+      "text": "They can also provide custom-made changes to wheelchairs to lower the risk of sores caused by bony bumps.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "They can also provide custom made adaptations to (wheel) chairs to reduce the chance of ulcers by bony protrusions."
+        }
+      ],
+      "title": "Work"
+    },
+    {
+      "text": "PASATRU must not be used during pregnancy. Women who can become pregnant should use effective contraception during treatment and for 6 months after the last dose. SOHONOS must not be used during pregnancy. Women who can become pregnant should use effective contraception at least one month before treatment, during treatment, and for 1 month after the last dose. ATEBRIOZ must not be used during pregnancy. Women who can become pregnant should use effective contraception during treatment and for one week after the final dose.",
+      "evidence": [
+        {
+          "src": "S41",
+          "quote": "PASATRU is contraindicated during pregnancy."
+        },
+        {
+          "src": "S41",
+          "quote": "Advise females of reproductive potential to use effective contraception during treatment with PASATRU and for 6 months after the last dose."
+        },
+        {
+          "src": "S42",
+          "quote": "SOHONOS is contraindicated during pregnancy."
+        },
+        {
+          "src": "S42",
+          "quote": "Advise females of reproductive potential to use an effective method of contraception at least one month prior to treatment, during treatment with SOHONOS and for 1 month after the last dose"
+        },
+        {
+          "src": "S43",
+          "quote": "ATEBRIOZ is contraindicated during pregnancy."
+        },
+        {
+          "src": "S43",
+          "quote": "Advise females of reproductive potential to use effective contraception during treatment with ATEBRIOZ and for one week after the final dose."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "In patients with pain levels of 4 or more, 45% to 74% report anxiety, depression, or irritability. 36% to 48% report emotional problems when pain is none to mild. Whether or not they are having a flare-up, more severe pain was found to be linked to lower emotional health, physical health, and overall quality of life.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "In those patients reporting pain levels of ≥4, 45% to 74% of patients report experiencing anxiety, depression, or irritability, with 36% to 48% reporting emotional problems during no to mild pain states."
+        },
+        {
+          "src": "S30",
+          "quote": "Furthermore, independent of the flare-up status, the severity of pain in FOP patients was found to be significantly anti-correlated with emotional health, physical health, and overall quality-of-life."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "To slow the loss of lung function, patients with FOP are encouraged to exercise as much as their movement allows. Specific advice for improving or keeping lung health includes singing and using a spirometer regularly. As movement becomes harder, falls can happen more often, so steps must be taken to prevent them.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "To delay loss of pulmonary function, FOP patients are encouraged to exercise as much as their mobility allows."
+        },
+        {
+          "src": "S3",
+          "quote": "Specific recommendations for improving/maintaining pulmonary health include singing and the regular use of a spirometer."
+        },
+        {
+          "src": "S3",
+          "quote": "Likewise, precautions must be taken to prevent falls that can occur more frequently as mobility declines."
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "Fibrodysplasia ossificans progressiva (FOP) is a rare genetic disease. It is caused by changes in the gene for ACVR1/ALK2. This gene makes a protein called Activin A receptor type I/Activin-like kinase 2. This protein is a bone morphogenetic protein (BMP) type I receptor. The disease results in extra bone forming outside the skeleton. It also causes other features, many of which look like accelerated aging. Features that may be directly linked to changes in ACVR1 include osteoarthritis, hearing loss, hair loss, loss of fat under the skin, nerve coating defects, increased inflammation, menstrual problems, and perhaps kidney stones. Features that may be indirectly linked to being unable to move due to extra bone growth include reduced lung capacity, thinning bones, fractures, muscle loss, and a higher risk of chest infections.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Fibrodysplasia ossificans progressiva (FOP) is a rare genetic disease caused by mutations in the gene for ACVR1/ALK2 encoding Activin A receptor type I/Activin-like kinase 2, a bone morphogenetic protein (BMP) type I receptor, and results in the formation of extra-skeletal ossification and a constellation of others features, many of which resemble accelerated aging."
+        },
+        {
+          "src": "S15",
+          "quote": "Progeroid features that may primarily be associated with mutations in ACVR1 include osteoarthritis, hearing loss, alopecia, subcutaneous lipodystrophy, myelination defects, heightened inflammation, menstrual abnormalities, and perhaps nephrolithiasis."
+        },
+        {
+          "src": "S15",
+          "quote": "Progeroid features that may secondarily be related to immobilization from progressive heterotopic ossification include decreased vital capacity, osteoporosis, fractures, sarcopenia, and predisposition to respiratory infections."
+        }
+      ],
+      "title": "Getting older"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is there a curative treatment for FOP?",
+      "a": {
+        "text": "There is no cure for FOP. But new treatments are being developed.",
+        "evidence": [
+          {
+            "src": "S12",
+            "quote": "There is no curative therapy for FOP; however, exciting advances in novel therapies have developed recently."
+          }
+        ]
+      },
+      "b": {
+        "text": "There are no treatments that work well for FOP. This includes people with FOP who need surgery.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "There are currently no effective treatments for FOP, or for patients with FOP who must undergo surgery."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the role of corticosteroids in treating FOP flare-ups?",
+      "a": {
+        "text": "Experts mainly use anti-inflammatory drugs to treat flare-ups. A high dose of corticosteroids should start as soon as possible, within 24 hours, after a flare-up first appears in a major joint. It should continue for at least 4 days.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "The cornerstone of current expert-based treatment of flare-ups are anti-inflammatory drugs."
+          },
+          {
+            "src": "S3",
+            "quote": "A high-dose course of corticosteroids (1–2 mg/kg, max 100 mg) should be started as soon as possible (within 24 hours) after the first appearance of a flare-up in a major joint and should be continued for at least 4 days."
+          }
+        ]
+      },
+      "b": {
+        "text": "The evidence for using corticosteroids is only from personal accounts. In a global study on the natural course of FOP flare-ups, 31% of patients said their symptoms improved with corticosteroids. Only 12% said corticosteroid treatment made their symptoms go away completely.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "It should be noted that evidence for treatment with corticosteroids is anecdotal."
+          },
+          {
+            "src": "S3",
+            "quote": "In a global study on the natural history of FOP flare-ups, 31% of patients reported improvement of symptoms with corticosteroids and only 12% reported that corticoid therapy resulted in a complete resolution of symptoms."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the role of NSAIDs in treating FOP?",
+      "a": {
+        "text": "NSAIDs are often used by people with FOP to reduce inflammation and pain. Prostaglandins have been found to be higher in people with FOP during a flare-up. This may explain how NSAIDs could help.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "NSAIDs are frequently used as both anti-inflammatory and analgesic drugs in FOP patients."
+          },
+          {
+            "src": "S3",
+            "quote": "Prostaglandins have been found to be elevated in FOP patients experiencing a flare-up, marking a potential mode of actions for NSAIDs."
+          }
+        ]
+      },
+      "b": {
+        "text": "No clinical trials have looked at whether they can prevent new bone from forming in the wrong places in FOP.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "There have been no clinical trials that investigate their potential to prevent heterotopic bone formation in FOP."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the role of bisphosphonates in treating FOP?",
+      "a": {
+        "text": "Bisphosphonates have a strong effect on how bone works. They might affect FOP in several ways.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Bisphosphonates have a prominent effect on bone metabolism and might influence FOP through several pathways ."
+          }
+        ]
+      },
+      "b": {
+        "text": "But the evidence for these medicines is only from personal accounts. They are usually only used as a last resort, because many of them have serious side effects.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "However, evidence for these medications is anecdotal and usage is usually restricted to last-resort situations, as many of these drugs have severe side-effects."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the role of mast cell inhibitors in treating FOP?",
+      "a": {
+        "text": "Mast cell inhibitors are thought to work because mast cells are found in early FOP lesions.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Mast cell inhibitors are thought to be effective due to the presence of mast-cells in early FOP lesions."
+          }
+        ]
+      },
+      "b": {
+        "text": "But the evidence for these medicines is only from personal accounts. They are usually only used as a last resort, because many of them have serious side effects.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "However, evidence for these medications is anecdotal and usage is usually restricted to last-resort situations, as many of these drugs have severe side-effects."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the role of imatinib in treating FOP?",
+      "a": {
+        "text": "Treatment with imatinib, which affects several pathways involved in FOP, has been shown to reduce the felt severity of flare-ups. But whether it stops new bone from forming was not studied in patients.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Treatment with imatinib, which affect multiple pathways implicated in FOP, has been shown to reduce subjective intensity of flare-ups, but inhibition of HO was not investigated in patients."
+          }
+        ]
+      },
+      "b": {
+        "text": "But the evidence for these medicines is only from personal accounts. They are usually only used as a last resort, because many of them have serious side effects.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "However, evidence for these medications is anecdotal and usage is usually restricted to last-resort situations, as many of these drugs have severe side-effects."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the role of anti-angiogenic drugs, chemotherapeutic therapy, and other anti-inflammatory medications in treating FOP?",
+      "a": {
+        "text": "Also, drugs that reduce new blood vessel growth, chemotherapy, and other anti-inflammatory medicines have been suggested for treatment.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Furthermore, antiangiogenic drugs, chemotherapeutic therapy and other anti-inflammatory medications have been suggested for treatment."
+          }
+        ]
+      },
+      "b": {
+        "text": "But the evidence for these medicines is only from personal accounts. They are usually only used as a last resort, because many of them have serious side effects.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "However, evidence for these medications is anecdotal and usage is usually restricted to last-resort situations, as many of these drugs have severe side-effects."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific mutation in my child's ACVR1 gene, and what does it mean for their prognosis?",
+        "What are the signs of a flare-up, and how should we respond if one occurs?",
+        "What precautions should we take to prevent injuries that could trigger a flare-up?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the potential side effects of the medications we are using, and how can we manage them?",
+        "How often should we have follow-up appointments and imaging tests to monitor the progression of the disease?",
+        "What are the signs of a serious complication, such as thoracic insufficiency syndrome, and when should we seek emergency care?"
+      ]
+    },
+    {
+      "when": "For family planning",
+      "qs": [
+        "What is the chance of my child inheriting FOP, and how can we reduce this risk?",
+        "What genetic testing options are available for family members, and what do the results mean?",
+        "What support services are available for families affected by FOP?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Interestingly, the diaphragm, tongue, eye, and heart muscle are unaffected by heterotopic ossification in patients with FOP, though it is unclear why.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Interestingly, the diaphragm, tongue, eye and heart muscle are unaffected by HO in patients with FOP, though it is unclear why."
+        }
+      ]
+    },
+    {
+      "text": "Even though patients have the same genetic change, the age when symptoms start and how fast the disease progresses vary greatly between people. The reasons for this are unknown.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite having the same mutation, there is a great variation in age of onset and speed of progression of disease between patients, for unknown reasons."
+        }
+      ]
+    },
+    {
+      "text": "It is not known if corticosteroids change objective measures, such as the amount of bone that forms in the wrong place.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Whether or not corticosteroids have an effect on objective measurements, such as heterotopic bone volume, has not been established."
+        }
+      ]
+    },
+    {
+      "text": "It is not known if palovarotene helped stop bone from forming in the face and airway in a person with FOP who had hip fracture surgery.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Whether administration of palovarotene played a role in avoidance of facial and airway HO formation is unknown."
+        }
+      ]
+    },
+    {
+      "text": "It is not known if treatments that target the faulty ACVR1/ALK2 signal will also slow, stop, or improve the ageing-like features of FOP.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Endpoints of current clinical trials focus on reducing heterotopic bone formation, but it is unclear if those therapies targeting mutant ACVR1/ALK2 signaling will also delay, prevent, or ameliorate the progeroid features of FOP."
+        }
+      ]
+    },
+    {
+      "text": "It is not known if targeting the activin-A protein, rather than the receptor or the pathways after it, will be enough to reduce all parts of the condition.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Furthermore, it is unclear if targeting the activin-A ligand, vs. the receptor or post-receptor pathways, will be sufficient to mitigate all aspects of the condition."
+        }
+      ]
+    },
+    {
+      "text": "It is not known if or how targeting activin-A and its signalling networks will affect its role in the hypothalamic-pituitary-gonadal feedback loop.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Also, it is unknown if or how targeting activin-A and its signaling networks will impact its role in hypothalamic-pituitary-gonadal feedback."
+        }
+      ]
+    },
+    {
+      "text": "Some people with FOP have brain and spinal cord changes seen on MRI, such as loss of the protective coating on nerves. It is not known what these changes mean.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "In addition, some patients with FOP have neurological changes, as seen on magnetic resonance imaging (MRI), such as central nervous system demyelination ; however, the significance of these changes is unclear."
+        }
+      ]
+    },
+    {
+      "text": "It is not known if blood pressure readings are linked to FOP flares, as a clear link has not been studied in a systematic way.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Blood pressure measurements have been anecdotally reported to be associated with the triggering of FOP flares but clear correlation with flares has not been studied systematically."
+        }
+      ]
+    },
+    {
+      "text": "It is not known if isotretinoin helped or harmed in preventing flare-ups in areas that had even a small amount of bone in the right or wrong place when treatment started.",
+      "evidence": [
+        {
+          "src": "S32",
+          "quote": "The data did not allow the determination of whether isotretinoin was effective or detrimental in preventing disease flareups in regions that had even minimal orthotopic or heterotopic ossification at the time the therapy began."
+        }
+      ]
+    },
+    {
+      "text": "It is not known if the second intubation was difficult because of skull fractures, remaining facial swelling, bone from the first intubation, or a mix of these.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "It is unclear whether this was due to the presence of skull fractures, residual facial soft tissue swelling, HO from the prior intubation, or some combination thereof."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known if palovarotene or other blockers of bone formation from cartilage may be useful for non-genetic bone in the wrong place in more common conditions, such as hip replacement.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Finally, it remains to be seen if palovarotene or other blockers of chondrogenic ossification may be useful for the treatment of non-genetic HO in more common conditions such as hip arthroplasty."
+        }
+      ]
+    }
+  ]
+}

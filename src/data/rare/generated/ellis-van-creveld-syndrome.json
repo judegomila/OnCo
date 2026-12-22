@@ -1,0 +1,576 @@
+{
+  "orpha": "289",
+  "slug": "ellis-van-creveld-syndrome",
+  "name": "Ellis-Van Creveld syndrome",
+  "synonyms": [
+    "Chondroectodermal dysplasia",
+    "Mesodermic dysplasia"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:289",
+      "url": "https://www.orpha.net/en/disease/detail/289",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "O'Connor 2011: Contemporary management of congenital malformations of the heart in infants with Ellis - van Creveld syndrome: a report of nine cases",
+      "url": "https://doi.org/10.1017/s1047951110001587",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Hassona 2015: Ellis-Van Creveld syndrome: dental management considerations and description of a new oral finding",
+      "url": "https://doi.org/10.1111/scd.12116",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Shariati 2025: Case Report of a Novel EVC Gene Mutation in Ellis-van Creveld Syndrome: Implications for Pediatric Dental Management",
+      "url": "https://doi.org/10.1155/crid/6628305",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Maddali 2025: Anesthetic management challenges in a pediatric patient with Ellis Van Creveld syndrome and complex cardiac anomalies: A case report",
+      "url": "https://doi.org/10.4103/sja.sja_485_24",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Kalvapudi 2026: Anesthetic Management of Cesarean Delivery in a Patient With Ellis-van Creveld Syndrome",
+      "url": "https://doi.org/10.14740/jmc5288",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Louie 2020: Molecular and Cellular Pathogenesis of Ellis-van Creveld Syndrome: Lessons from Targeted and Natural Mutations in Animal Models",
+      "url": "https://doi.org/10.3390/jdb8040025",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Thomas 2022: Role of primary cilia and Hedgehog signaling in craniofacial features of Ellis-van Creveld syndrome",
+      "url": "https://doi.org/10.1002/ajmg.c.31969",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Lauritano 2019: Oral and craniofacial manifestations of Ellis-Van Creveld syndrome: a systematic review",
+      "url": "https://doi.org/10.23804/ejpd.2019.20.04.09",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Da 2023: Establishing an objective clinical spectrum, genotype-phenotype correlations, and CRMP1 as a modifier in the Ellis-van Creveld syndrome: The first systematic review of EVC- and EVC2 -associated conditions",
+      "url": "https://doi.org/10.1016/j.gimo.2023.100781",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Ghassemi 2021: Rare clinical features of the Ellis van Creveld syndrome: A case report and literature review",
+      "url": "https://doi.org/10.1111/dth.14664",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Altunoglu 2024: Variant characterisation and clinical profile in a large cohort of patients with Ellis-van Creveld syndrome and a family with Weyers acrofacial dysostosis",
+      "url": "https://doi.org/10.1136/jmg-2023-109546",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Ellis-Van Creveld syndrome is an inherited condition that affects the bones, teeth, nails, and heart. It causes short limbs, extra fingers or toes, and heart defects.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Ellis - van Creveld syndrome is an autosomal recessive disorder manifest by short-limb dwarfism, thoracic dystrophy, postaxial polydactyly, dysplastic nails and teeth, and an approximately 60% incidence of congenital malformations of the heart."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Ellis-Van Creveld syndrome is an autosomal recessive genetic disorder caused by changes in the EVC or EVC2 genes. It is classified as a ciliopathy. The condition is characterised by short limbs, extra fingers or toes, and abnormalities of the teeth, nails, and heart.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Ellis-van Creveld syndrome (EvC) is an autosomal recessive genetic disorder involving pathogenic variants of EVC and EVC2 genes and classified as a ciliopathy."
+        },
+        {
+          "src": "S14",
+          "quote": "Ellis-van Creveld syndrome (EvC) is a recessive disorder characterised by acromesomelic limb shortening, postaxial polydactyly, nail-teeth dysplasia and congenital cardiac defects, primarily caused by pathogenic variants in EVC or EVC2 ."
+        }
+      ]
+    },
+    {
+      "text": "The heart is affected in about 60% of people with the syndrome. In a small study of nine infants who had heart surgery, the most common heart problem was an atrioventricular septal defect. Four died after the operation, mostly from breathing problems. All the children who survived had breathing difficulties, and three needed a tracheostomy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "an approximately 60% incidence of congenital malformations of the heart"
+        },
+        {
+          "src": "S2",
+          "quote": "eight (89%) had various forms of an atrioventricular septal defect and one patient (11%) had hypoplastic left heart syndrome (mitral and aortic atresia)"
+        },
+        {
+          "src": "S2",
+          "quote": "four (44%) died at a median of 102 days with a range of 25-149 days post-operatively, mostly from respiratory failure. Respiratory morbidity was seen in all surviving patients, of whom three underwent tracheostomy."
+        }
+      ]
+    },
+    {
+      "text": "The teeth and mouth are affected. People with the syndrome may have missing teeth, extra gum tissue called frenula, and teeth that are cone-shaped. Dental care can be complicated by the heart and bone problems that come with the syndrome. A multidisciplinary team, including dentists, is important for early diagnosis and treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dental management of patients with Ellis-Van Creveld syndrome can be complicated by the associated skeletal and cardiac abnormalities."
+        },
+        {
+          "src": "S10",
+          "quote": "Management of Ellis-Van Creveld syndrome requires a multidisciplinary approach involving different clinicians; dentists play an important role in early diagnosis and treatment of the patients."
+        },
+        {
+          "src": "S12",
+          "quote": "conical anterior teeth, dental agenesis and permanent teeth at birth, several small extralabial, nonmidline frenula with a high-arched palate, and a large maxillary labial frenulum"
+        }
+      ]
+    },
+    {
+      "text": "The chest can be narrow and short. In one case, a child had breathing problems after surgery that needed a pacemaker and long-term breathing support.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Narrow chest: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short thorax: Very frequent (99-80%)."
+        },
+        {
+          "src": "S5",
+          "quote": "The patient experienced complications such as complete heart block and persistent hypercapnia after the surgery, which required a permanent pacemaker and prolonged noninvasive ventilation, leading to an extended hospital stay."
+        }
+      ]
+    },
+    {
+      "text": "In a large study of 43 families, pathogenic variants were found in the EVC or EVC2 genes in 41 families. Two families had mutations in other genes, WDR35 and GLI3, that caused a similar condition.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "We identified pathogenic variants in EVC/EVC2 in affected individuals from 41 of the 43 families with EvC."
+        },
+        {
+          "src": "S14",
+          "quote": "Patients from each of the two remaining families were found with a homozygous splicing variant in WDR35 and a de novo heterozygous frameshift variant in GLI3 , respectively. The phenotype of these patients showed a remarkable overlap with EvC."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Ellis-van Creveld syndrome (EVC; MIM ID #225500) is a rare congenital disease with an occurrence of 1 in 60,000."
+        }
+      ],
+      "value": "1 in 60,000"
+    },
+    {
+      "text": "Heart problems",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "an approximately 60% incidence of congenital malformations of the heart"
+        }
+      ],
+      "value": "60%"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: EVC, EVC2, PRKACA, DYNC2LI1, GLI1, PRKACB."
+        }
+      ],
+      "value": "EVC, EVC2, PRKACA, DYNC2LI1, GLI1, PRKACB"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Changes in the EVC or EVC2 genes can affect cilia. These are tiny hair-like parts on cells. They help with how the body develops.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Biallelic mutations of EVC and EVC2 affect Hedgehog signaling and thereby ciliary function, crucial factors in vertebrate development, culminating in the phenotypical features characteristic of EvC."
+        }
+      ]
+    },
+    {
+      "text": "This disrupts the normal development of the affected tissues.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The clinical features of Ellis-van Creveld syndrome are consistent with significant abnormalities in morphogenesis and differentiation of the affected tissues."
+        }
+      ]
+    },
+    {
+      "text": "Short limbs and a narrow chest are very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Micromelia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Narrow chest: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Extra fingers or toes may form, and the teeth may be small or abnormal.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hand polydactyly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the dentition: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The heart may not form correctly, leading to holes between the chambers or other defects.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "eight (89%) had various forms of an atrioventricular septal defect and one patient (11%) had hypoplastic left heart syndrome (mitral and aortic atresia)"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "The condition can start before birth"
+    },
+    {
+      "text": "At birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Neonatal short-limb short stature: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Short limbs are usually obvious"
+    },
+    {
+      "text": "Infancy",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In this retrospective report, we summarise the clinical observations and outcomes of nine infants with Ellis - van Creveld syndrome who underwent surgery for congenital malformations of the heart between 2004 and 2009."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Heart surgery may be needed in infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "Bones and joints",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Micromelia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Genu valgum: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Short limbs and knock-knees"
+    },
+    {
+      "text": "Chest and breathing",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Narrow chest: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short thorax: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Chest and breathing",
+      "name": "Narrow chest"
+    },
+    {
+      "text": "Heart",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "an approximately 60% incidence of congenital malformations of the heart"
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart malformations"
+    },
+    {
+      "text": "Teeth and mouth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the dentition: Very frequent (99-80%)."
+        },
+        {
+          "src": "S12",
+          "quote": "conical anterior teeth, dental agenesis and permanent teeth at birth, several small extralabial, nonmidline frenula with a high-arched palate, and a large maxillary labial frenulum"
+        }
+      ],
+      "part": "Teeth and mouth",
+      "name": "Small or missing teeth and extra gum tissue"
+    },
+    {
+      "text": "Nails",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypoplastic toenails: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nail dysplasia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Nails",
+      "name": "Small or abnormal nails"
+    },
+    {
+      "text": "Hands and feet",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hand polydactyly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Foot polydactyly: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Hands and feet",
+      "name": "Extra fingers or toes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Genetic tests can confirm the diagnosis by looking for changes in the EVC or EVC2 genes. In one study, researchers found such changes in 41 of 43 families.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "We identified pathogenic variants in EVC/EVC2 in affected individuals from 41 of the 43 families with EvC."
+        },
+        {
+          "src": "S4",
+          "quote": "The identification of this specific EVC mutation informed anticipatory dental planning, leading to individualized management strategies for optimal dental care."
+        }
+      ]
+    },
+    {
+      "text": "In a large study, two families who were thought to have Ellis-Van Creveld syndrome were found to have mutations in other genes, WDR35 and GLI3, that cause a similar condition.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Patients from each of the two remaining families were found with a homozygous splicing variant in WDR35 and a de novo heterozygous frameshift variant in GLI3 , respectively. The phenotype of these patients showed a remarkable overlap with EvC."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Weyers acrofacial dysostosis",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Weyers acrofacial dysostosis (WAD) is an ultra-rare dominant condition allelic to EvC."
+        }
+      ],
+      "name": "Weyers acrofacial dysostosis"
+    },
+    {
+      "text": "Conditions caused by mutations in WDR35 or GLI3",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Patients from each of the two remaining families were found with a homozygous splicing variant in WDR35 and a de novo heterozygous frameshift variant in GLI3 , respectively. The phenotype of these patients showed a remarkable overlap with EvC."
+        }
+      ],
+      "name": "WDR35 or GLI3-related conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "In a small study of nine infants, heart surgery could be successful, but four died after the operation and all survivors had breathing problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surgery for congenital malformations of the heart can be successful in infants with Ellis - van Creveld syndrome, but mortality is high and post-operative respiratory morbidity should be expected."
+        },
+        {
+          "src": "S2",
+          "quote": "four (44%) died at a median of 102 days with a range of 25-149 days post-operatively, mostly from respiratory failure. Respiratory morbidity was seen in all surviving patients, of whom three underwent tracheostomy."
+        }
+      ],
+      "name": "Heart surgery",
+      "use": "To fix heart defects",
+      "watch": "High risk of death and breathing problems after surgery",
+      "standing": "In use"
+    },
+    {
+      "text": "In one case, a pacemaker was needed after heart surgery caused complete heart block.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The patient experienced complications such as complete heart block and persistent hypercapnia after the surgery, which required a permanent pacemaker and prolonged noninvasive ventilation, leading to an extended hospital stay."
+        }
+      ],
+      "name": "Pacemaker",
+      "use": "To treat heart block",
+      "watch": "May be needed after heart surgery",
+      "standing": "In use"
+    },
+    {
+      "text": "In a small study of nine infants who had heart surgery, three survivors needed a tracheostomy to help them breathe.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Respiratory morbidity was seen in all surviving patients, of whom three underwent tracheostomy."
+        }
+      ],
+      "name": "Tracheostomy",
+      "use": "To help with breathing",
+      "watch": "May be needed after heart surgery",
+      "standing": "In use"
+    },
+    {
+      "text": "In one case, individualized anesthetic planning allowed a safe cesarean section in a woman with the syndrome.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This case highlights the importance of individualized anesthetic planning in patients with rare skeletal dysplasia undergoing cesarean section."
+        },
+        {
+          "src": "S6",
+          "quote": "Pregnancy in patients with EVC syndrome presents unique anesthetic challenges due to altered airway anatomy, abnormal spinal anatomy affecting neuraxial techniques, restrictive pulmonary physiology, potential cardiac dysfunction, and resultant hemodynamic complications."
+        }
+      ],
+      "name": "Anesthetic planning",
+      "use": "To manage anesthesia safely",
+      "watch": "Airway, spine, and heart problems can make anesthesia difficult",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The syndrome is inherited in an autosomal recessive way. This means a child needs to inherit two copies of the faulty gene, one from each parent, to have the condition. Parents who carry one copy of the faulty gene do not have the condition themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pregnancy in patients with EVC syndrome presents unique anesthetic challenges due to altered airway anatomy, abnormal spinal anatomy affecting neuraxial techniques, restrictive pulmonary physiology, potential cardiac dysfunction, and resultant hemodynamic complications."
+        }
+      ],
+      "title": "Pregnancy can be complicated by heart and breathing problems"
+    },
+    {
+      "text": "Dental care",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Management of Ellis-Van Creveld syndrome requires a multidisciplinary approach involving different clinicians; dentists play an important role in early diagnosis and treatment of the patients."
+        }
+      ],
+      "title": "Dentists play an important role in early diagnosis and treatment"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis?",
+        "Can we have genetic counseling?",
+        "What does the genetic result mean for our family?"
+      ]
+    },
+    {
+      "when": "About heart care",
+      "qs": [
+        "What heart problems does my child have?",
+        "What are the risks of heart surgery?",
+        "How will we know if the heart is working well after surgery?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "What dental care does my child need?",
+        "How can we help with breathing problems?",
+        "What should we watch for at home?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact role of the CRMP1 gene in modifying the severity of the syndrome is not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Finally, we identified CRMP1 , a gene whose coding region partially overlaps with EVC , as a potential genetic modifier of the severity of the EVC syndrome."
+        }
+      ]
+    },
+    {
+      "text": "A systematic review found new symptoms not usually linked to the syndrome, and others that are very rare.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Our analysis revealed new phenotypes that have not been classically linked to the syndrome and others that have been linked but are very rare."
+        }
+      ]
+    }
+  ]
+}

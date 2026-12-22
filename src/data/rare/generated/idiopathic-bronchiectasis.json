@@ -1,0 +1,306 @@
+{
+  "orpha": "60033",
+  "slug": "idiopathic-bronchiectasis",
+  "name": "Idiopathic bronchiectasis",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:60033",
+      "url": "https://www.orpha.net/en/disease/detail/60033",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Luo 2022: Efficacy of N -acetylcysteine on idiopathic or postinfective non-cystic fibrosis bronchiectasis: a systematic review and meta-analysis protocol",
+      "url": "https://doi.org/10.1136/bmjopen-2021-053625",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "O'Donnell 1998: Treatment of idiopathic bronchiectasis with aerosolized recombinant human DNase I. rhDNase Study Group",
+      "url": "https://doi.org/10.1378/chest.113.5.1329",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Wang 2023: Pseudomonas aeruginosa isolation is an important predictor for recurrent hemoptysis after bronchial artery embolization in patients with idiopathic bronchiectasis: a multicenter cohort study",
+      "url": "https://doi.org/10.1186/s12931-023-02391-9",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Sun 2024: Multi-drug resistant Pseudomonas aeruginosa isolation is an independent risk factor for recurrent hemoptysis after bronchial artery embolization in patients with idiopathic bronchiectasis: a retrospective cohort study",
+      "url": "https://doi.org/10.1186/s12931-024-03019-2",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "NCT07566611: Primary Ciliary Dyskinesia in Adult Bronchiectasis",
+      "url": "https://clinicaltrials.gov/study/NCT07566611",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Idiopathic bronchiectasis is a chronic lung condition where the airways are permanently widened and damaged. It causes excessive sputum production and repeated infection. It can start at any age.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Non-cystic fibrosis (non-CF) bronchiectasis is a chronic pulmonary disorder that causes destruction and permanent dilatation of the airways, resulting in excessive sputum production, repeated infection and inflammation."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: All ages."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Idiopathic bronchiectasis is a chronic lung disease characterised by permanent widening and damage to the airways. Genes such as CFTR and SCNN1A have been associated with the condition. The main features are a chronic productive cough, repeated lower respiratory tract infections, and shortness of breath.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Non-cystic fibrosis (non-CF) bronchiectasis is a chronic pulmonary disorder that causes destruction and permanent dilatation of the airways, resulting in excessive sputum production, repeated infection and inflammation."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: SCNN1A, SCNN1B, SCNN1G, CFTR."
+        },
+        {
+          "src": "S1",
+          "quote": "Productive cough: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory tract infection: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dyspnea: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is rare. In Finland, the annual incidence is estimated at 1 to 9 per 100,000 people, and the point prevalence in Europe is 1 to 5 per 10,000. It can affect people of all ages. Common symptoms include wheezing, crackles heard on chest examination, chest pain, and a reduced lung function ratio (FEV1/FVC).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Annual incidence, Finland: 1-9 / 100 000. Prevalence at birth, Finland: 1-5 / 10 000. Point prevalence, Europe: 1-5 / 10 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S1",
+          "quote": "Wheezing: Frequent (79-30%). Crackles: Frequent (79-30%). Reduced FEV1/FVC ratio: Frequent (79-30%). Chest pain: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "A major complication is haemoptysis, which is coughing up blood. This occurs in a frequent proportion of people with the condition. In people who have had bronchial artery embolisation (a procedure to block blood vessels to stop bleeding), the presence of Pseudomonas aeruginosa bacteria in the sputum is an important predictor of the bleeding returning. Multi-drug resistant Pseudomonas aeruginosa is also an independent risk factor for recurrent bleeding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hemoptysis: Frequent (79-30%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Isolation of Pseudomonas aeruginosa is an important independent predictor of recurrent hemoptysis."
+        },
+        {
+          "src": "S5",
+          "quote": "MDR-PA isolation was an independent risk factor of recurrent hemoptysis post-BAE."
+        }
+      ]
+    },
+    {
+      "text": "A study showed that recombinant human DNase I was ineffective and potentially harmful in adult outpatients in stable condition with idiopathic bronchiectasis. N-acetylcysteine is a mucolytic agent being studied for its potential to help clear secretions and reduce inflammation, but its efficacy is not yet well described. Bronchial artery embolisation is a procedure for coughing up blood, but recurrence is common.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "rhDNase was ineffective and potentially harmful in this group of adult outpatients in stable condition with idiopathic bronchiectasis."
+        },
+        {
+          "src": "S2",
+          "quote": "N -acetylcysteine (NAC) is a widely used mucolytic agent in respiratory diseases that not only possesses a property to enhance secretion clearance, but also exhibits antioxidant and anti-inflammatory effects. However, the efficacy and safety of NAC are not well described in idiopathic or postinfective non-CF bronchiectasis."
+        },
+        {
+          "src": "S4",
+          "quote": "Nearly half of bronchiectasis patients receiving bronchial artery embolization (BAE) still have recurrent hemoptysis, which may be life-threatening."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 per 10,000"
+    },
+    {
+      "text": "The main symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Productive cough: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Productive cough"
+    },
+    {
+      "text": "A frequent complication",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hemoptysis: Frequent (79-30%)."
+        }
+      ],
+      "value": "Coughing up blood"
+    },
+    {
+      "text": "A key risk factor for bleeding returning after a procedure",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "isolation of Pseudomonas aeruginosa (HR = 1.50 [95% CI: 1.13-2.00, p = 0.003])"
+        }
+      ],
+      "value": "Pseudomonas aeruginosa"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The airways in the lungs become permanently widened and damaged.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Non-cystic fibrosis (non-CF) bronchiectasis is a chronic pulmonary disorder that causes destruction and permanent dilatation of the airways"
+        }
+      ]
+    },
+    {
+      "text": "This damage leads to a build-up of mucus and phlegm in the airways.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "resulting in excessive sputum production, repeated infection and inflammation."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start at any age, from childhood to old age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The airways are permanently widened and damaged. This causes a chronic cough with phlegm, wheezing, crackles, and shortness of breath. Repeated infections and coughing up blood are common.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Non-cystic fibrosis (non-CF) bronchiectasis is a chronic pulmonary disorder that causes destruction and permanent dilatation of the airways, resulting in excessive sputum production, repeated infection and inflammation."
+        },
+        {
+          "src": "S1",
+          "quote": "Productive cough: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dyspnea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hemoptysis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Wheezing: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Crackles: Frequent (79-30%)."
+        }
+      ],
+      "part": "Lungs and airways",
+      "name": "Lungs and airways"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [
+    {
+      "text": "A trial is checking how often primary ciliary dyskinesia is present but undiagnosed in adults with bronchiectasis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The purpose of this study is to help determine how often primary ciliary dyskinesia (PCD) is present but undiagnosed in adults with bronchiectasis."
+        }
+      ],
+      "name": "Primary ciliary dyskinesia"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Some genes connected with the condition include CFTR and SCNN1A.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SCNN1A, SCNN1B, SCNN1G, CFTR."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the most likely cause of my child's bronchiectasis?",
+        "What tests do we need to rule out other conditions like cystic fibrosis?",
+        "How often should we have a chest scan?"
+      ]
+    },
+    {
+      "when": "When managing day-to-day symptoms",
+      "qs": [
+        "What is the best way to help my child clear their phlegm?",
+        "When should we start antibiotics for a chest infection?",
+        "Are there any exercises that can help with breathing?"
+      ]
+    },
+    {
+      "when": "If coughing up blood happens",
+      "qs": [
+        "What should we do if my child coughs up blood?",
+        "What is bronchial artery embolisation and when is it used?",
+        "How can we reduce the risk of the bleeding coming back?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet clear how often primary ciliary dyskinesia is present but undiagnosed in adults with bronchiectasis, which is the aim of a current trial.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The purpose of this study is to help determine how often primary ciliary dyskinesia (PCD) is present but undiagnosed in adults with bronchiectasis."
+        }
+      ]
+    }
+  ]
+}

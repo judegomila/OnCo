@@ -1,0 +1,426 @@
+{
+  "hub": "polygenic-risk-score",
+  "orpha": "718",
+  "slug": "isolated-pierre-robin-sequence",
+  "name": "Isolated Pierre Robin sequence",
+  "synonyms": [
+    "PRS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:718",
+      "url": "https://www.orpha.net/en/disease/detail/718",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Schaefer 2004: To distract or not to distract: an algorithm for airway management in isolated Pierre Robin sequence",
+      "url": "https://doi.org/10.1097/01.prs.0000110323.50084.21",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Schaefer 2003: Airway management in patients with isolated Pierre Robin sequence during the first year of life",
+      "url": "https://doi.org/10.1097/00001665-200307000-00011",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Meshram 2020: Pierre Robin Sequence: Diagnostic Difficulties Faced while Differentiating Isolated and Syndromic Forms",
+      "url": "https://doi.org/10.14712/18059694.2020.23",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Isolated Pierre Robin sequence is a condition where a small lower jaw causes the tongue to fall back, blocking the airway. It is not part of a wider syndrome.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Isolated Pierre Robin sequence. ORPHA:718. Also called: PRS."
+      },
+      {
+        "src": "S4",
+        "quote": "Pierre Robin sequence (PRS) is characterized by the triad of retrognathia, glossoptosis, and airway obstruction. PRS may occur in isolation or in conjunction with other syndromes."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Airway obstruction is a frequent medical challenge, and low oxygen levels (hypoxemia) and breathing distress are also frequent. Feeding difficulties are also common in infancy. A multidisciplinary team is essential to assess the airway, check for feeding problems, and monitor for episodes where oxygen levels drop during sleep or feeding.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A multidisciplinary team should evaluate all patients with isolated Pierre Robin sequence, to fully assess the maxillary-mandibular relationship, anatomically define the site of airway obstruction, and identify feeding difficulties. Patients should be evaluated for episodes of desaturation occurring spontaneously, during feeding, or during sleeping."
+        },
+        {
+          "src": "S1",
+          "quote": "Neonatal respiratory distress: Frequent (79-30%). Upper airway obstruction: Frequent (79-30%). Feeding difficulties in infancy: Frequent (79-30%). Hypoxemia: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Treatment usually starts with the least invasive options. Positioning the baby and tongue-lip adhesion are effective for the majority of patients. Mandibular distraction is reserved for cases where tongue-lip adhesion does not work.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Using this protocol, more than 80% of patients with isolated Pierre Robin sequence who the authors have examined for airway obstruction in the neonatal period have been effectively treated with positioning or tongue-lip adhesion."
+        },
+        {
+          "src": "S2",
+          "quote": "If the airway obstruction is localized to the tongue base alone and cannot be controlled with positioning, then tongue-lip adhesion is the initial treatment of choice, because such patients demonstrate significant mandibular growth during the first 1 year of life."
+        },
+        {
+          "src": "S2",
+          "quote": "Mandibular distraction among neonates is reserved for failures of tongue-lip adhesion in which isolated tongue-base airway obstruction is documented."
+        }
+      ]
+    },
+    {
+      "text": "Natural growth of the lower jaw is a key factor in recovery. Significant jaw growth occurs during the first year of life. However, if breathing difficulties persist beyond 9 months of age, doctors must re-evaluate the child to check for other causes of obstruction.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Changes in the maxillary-mandibular discrepancy were significant with natural mandibular growth during the first 1 year of life (p < 0.0001)."
+        },
+        {
+          "src": "S2",
+          "quote": "Patients with persistent respiratory difficulties beyond age 9 months require reevaluation for multiple sites of airway obstruction."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in the United Kingdom at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, United Kingdom: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Main physical features",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Glossoptosis: Very frequent (99-80%). Cleft palate: Very frequent (99-80%). Micrognathia: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Small jaw, tongue back, cleft palate"
+    },
+    {
+      "text": "Success of simple treatments",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "more than 80% of patients with isolated Pierre Robin sequence who the authors have examined for airway obstruction in the neonatal period have been effectively treated with positioning or tongue-lip adhesion."
+        }
+      ],
+      "value": "Over 80%"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Antenatal, Neonatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The lower jaw is smaller than usual.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Micrognathia: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The tongue falls back and sits at the back of the throat.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Glossoptosis: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by a small lower jaw, the tongue falling back, and airway obstruction.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pierre Robin sequence (PRS) is characterized by the triad of retrognathia, glossoptosis, and airway obstruction."
+        }
+      ]
+    },
+    {
+      "text": "A gap in the roof of the mouth (cleft palate) is very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cleft palate: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth (antenatal): high levels of fluid around the baby (polyhydramnios) may occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Polyhydramnios: Frequent (79-30%)."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Antenatal"
+    },
+    {
+      "text": "Newborn period: Most babies present in the first week.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Eighteen patients presented during the first 1 week of life and three patients presented late, between 12 and 33 months of age."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Neonatal"
+    },
+    {
+      "text": "First year of life: The lower jaw grows significantly, which often improves the airway. If problems persist beyond 9 months, doctors look for other causes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Changes in the maxillary-mandibular discrepancy were significant with natural mandibular growth during the first 1 year of life (p < 0.0001)."
+        },
+        {
+          "src": "S2",
+          "quote": "Patients with persistent respiratory difficulties beyond age 9 months require reevaluation for multiple sites of airway obstruction."
+        }
+      ],
+      "age": "First year",
+      "title": "Infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "The lower jaw is small (micrognathia), the tongue sits at the back (glossoptosis), and there is often a cleft palate.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Glossoptosis: Very frequent (99-80%). Cleft palate: Very frequent (99-80%). Micrognathia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Jaw and mouth",
+      "name": "Jaw and mouth"
+    },
+    {
+      "text": "The back of the throat can be blocked, leading to breathing distress, noisy breathing (stridor), or low oxygen levels.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Upper airway obstruction: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Stridor: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoxemia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Airway",
+      "name": "Airway"
+    },
+    {
+      "text": "In some cases, long-term breathing issues can affect the heart and lungs, though this is less common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cor pulmonale: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated pulmonary artery pressure: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart and lungs",
+      "name": "Heart and lungs"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A multidisciplinary team should evaluate the child to check the jaw, define the airway blockage, and identify feeding issues.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A multidisciplinary team should evaluate all patients with isolated Pierre Robin sequence, to fully assess the maxillary-mandibular relationship, anatomically define the site of airway obstruction, and identify feeding difficulties."
+        }
+      ],
+      "organ": "Multidisciplinary team",
+      "test": "Multidisciplinary evaluation",
+      "who": "All patients",
+      "start": "At diagnosis",
+      "repeat": "As needed"
+    },
+    {
+      "text": "Doctors should check for drops in oxygen levels (desaturation) that happen on their own, during feeding, or during sleep.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients should be evaluated for episodes of desaturation occurring spontaneously, during feeding, or during sleeping."
+        }
+      ],
+      "organ": "Airway",
+      "test": "Desaturation monitoring",
+      "who": "Patients with airway obstruction",
+      "start": "At diagnosis",
+      "repeat": "During feeding and sleep"
+    },
+    {
+      "text": "If oxygen levels drop, a double endoscopy (looking at the nose and windpipe) is used.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with desaturation should be further evaluated with double endoscopy (nasoendoscopy and bronchoscopy)."
+        }
+      ],
+      "organ": "Airway",
+      "test": "Double endoscopy",
+      "who": "Patients with desaturation",
+      "start": "After desaturation is found",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "It can be difficult to tell if the condition is 'isolated' or part of a syndrome, especially if other features are minor or not obvious at birth. Long-term follow-up and genetic tests (like chromosomal analysis) may be needed to be sure.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "When the associated anomalies are few, minor or concealed at birth, longitudinal follow-up of all PRS cases combined with thorough diagnostics including chromosomal analysis could help differentiate syndromic PRS from isolated PRS."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Positioning the baby to help open the airway.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Successful airway management was achieved with positioning alone for 10 patients, with tongue-lip adhesion for seven of nine patients, with tracheostomy for two patients, and with mandibular distraction for three patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Using this protocol, more than 80% of patients with isolated Pierre Robin sequence who the authors have examined for airway obstruction in the neonatal period have been effectively treated with positioning or tongue-lip adhesion."
+        }
+      ],
+      "name": "Positioning",
+      "use": "Airway obstruction",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A surgical procedure to lengthen the lower jaw. This is only used if tongue-lip adhesion fails and the blockage is only at the tongue base.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mandibular distraction among neonates is reserved for failures of tongue-lip adhesion in which isolated tongue-base airway obstruction is documented."
+        },
+        {
+          "src": "S2",
+          "quote": "Avoiding routine neonatal distraction serves to avoid facial scarring, nerve and tooth bud injury, and potential disturbances of intrinsic mandibular growth."
+        }
+      ],
+      "name": "Mandibular distraction",
+      "use": "Airway obstruction",
+      "watch": "Facial scarring, nerve and tooth bud injury, and potential disturbances of intrinsic mandibular growth.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern can be autosomal dominant, multigenic/multifactorial, or unknown. This means it can be passed from a parent or result from a combination of genes and environmental factors.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Multigenic/multifactorial, Not applicable, Unknown."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Babies may have trouble feeding in infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Frequent (79-30%)."
+        }
+      ],
+      "title": "Feeding"
+    },
+    {
+      "text": "Speech and tongue function: After tongue-lip adhesion is reversed, studies have shown that tongue function is not affected compared to other children with clefts.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Oromotor studies performed 3 months or more after tongue-lip adhesion reversal (n = 9) demonstrated no appreciable deficits in tongue function, relative to other children with cleft lips/palates."
+        }
+      ],
+      "title": "Speech and tongue"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Is my child's Pierre Robin sequence isolated, or could it be part of a syndrome?",
+        "What are the signs of a blocked airway that I should watch for at home?",
+        "How will we monitor my baby's oxygen levels during sleep and feeding?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What is the plan if positioning does not improve my baby's breathing?",
+        "What are the risks of tongue-lip adhesion, and when would it be reversed?",
+        "How will you check if my baby is getting enough to eat?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What should we expect as my child's jaw grows over the first year?",
+        "Will my child need speech therapy later on?",
+        "What follow-up appointments are needed to check the airway and feeding?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The inheritance pattern can be unclear in some families.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Multigenic/multifactorial, Not applicable, Unknown."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,639 @@
+{
+  "orpha": "284",
+  "slug": "alveolar-echinococcosis",
+  "name": "Alveolar echinococcosis",
+  "synonyms": [
+    "Echinococcus multilocularis infection"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:284",
+      "url": "https://www.orpha.net/en/disease/detail/284",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Brunetti 2010: Expert consensus for the diagnosis and treatment of cystic and alveolar echinococcosis in humans",
+      "url": "https://doi.org/10.1016/j.actatropica.2009.11.001",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Authors 1996: Guidelines for treatment of cystic and alveolar echinococcosis in humans. WHO Informal Working Group on Echinococcosis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8789923/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Bulakçı 2016: Multimodality imaging in diagnosis and management of alveolar echinococcosis: an update",
+      "url": "https://doi.org/10.5152/dir.2015.15456",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Moray 2009: Liver transplantation in management of alveolar echinococcosis: two case reports",
+      "url": "https://doi.org/10.1016/j.transproceed.2009.07.022",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Sezgin 2005: Hepatic alveolar echinococcosis: clinical and radiologic features and endoscopic management",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15681914/",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Conraths 2017: Potential risk factors associated with human alveolar echinococcosis: Systematic review and meta-analysis",
+      "url": "https://doi.org/10.1371/journal.pntd.0005801",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Lundström-Stadelmann 2025: Human alveolar echinococcosis-global, regional, and national annual incidence and prevalence rates",
+      "url": "https://doi.org/10.1016/j.cmi.2025.01.034",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Wang 2016: Immunoregulation in larval Echinococcus multilocularis infection",
+      "url": "https://doi.org/10.1111/pim.12292",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Vuitton 2016: Current interventional strategy for the treatment of hepatic alveolar echinococcosis",
+      "url": "https://doi.org/10.1080/14787210.2016.1240030",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Bakhtiar 2020: Recent advances on innate immune pathways related to host-parasite cross-talk in cystic and alveolar echinococcosis",
+      "url": "https://doi.org/10.1186/s13071-020-04103-4",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Meinel 2018: Vertebral alveolar echinococcosis-a case report, systematic analysis, and review of the literature",
+      "url": "https://doi.org/10.1016/s1473-3099(17)30335-3",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Kamiyama 2020: Recent advances in surgical strategies for alveolar echinococcosis of the liver",
+      "url": "https://doi.org/10.1007/s00595-019-01922-6",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Kern 2003: European echinococcosis registry: human alveolar echinococcosis, Europe, 1982-2000",
+      "url": "https://doi.org/10.3201/eid0903.020341",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Reuter 2004: Structured treatment interruption in patients with alveolar echinococcosis",
+      "url": "https://doi.org/10.1002/hep.20078",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Reuter 2000: Benzimidazoles in the treatment of alveolar echinococcosis: a comparative study and review of the literature",
+      "url": "https://doi.org/10.1093/jac/46.3.451",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Ammann 2004: Immunosurveillance of alveolar echinococcosis by specific humoral and cellular immune tests: long-term analysis of the Swiss chemotherapy trial (1976-2001)",
+      "url": "https://doi.org/10.1016/j.jhep.2004.06.015",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Ammann 1999: [Swiss study of chemotherapy of alveolar echinococcosis--review of a 20-year clinical research project]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10189670/",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Deibel 2022: Evaluation of a structured treatment discontinuation in patients with inoperable alveolar echinococcosis on long-term benzimidazole therapy: A retrospective cohort study",
+      "url": "https://doi.org/10.1371/journal.pntd.0010146",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Schmidberger 2019: Surgery versus conservative drug therapy in alveolar echinococcosis patients in Germany - A health-related quality of life comparison",
+      "url": "https://doi.org/10.1016/j.fawpar.2019.e00057",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "Engler 2019: Simple liver cysts and cystoid lesions in hepatic alveolar echinococcosis: a retrospective cohort study with Hounsfield analysis",
+      "url": "https://doi.org/10.1051/parasite/2019057",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Alveolar echinococcosis is a parasitic infection that grows slowly in the liver, often spreading to nearby or distant organs. It is caused by the larval stage of the fox tapeworm and can be fatal if not treated.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Alveolar echinococcosis is a parasitic disease limited to the northern hemisphere. The disease occurs primarily in the liver and shows a profile mimicking slow-growing malignant tumors."
+      },
+      {
+        "src": "S11",
+        "quote": "Alveolar echinococcosis (AE) of humans is a disease caused by the larval (metacestode) stage of the 'fox tapeworm' Echinococcus multilocularis. AE primarily affects the liver and, like cancer, can spread to surrounding or distant organs."
+      },
+      {
+        "src": "S4",
+        "quote": "Echinococcus multilocularis infection is fatal if left untreated."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Alveolar echinococcosis (AE) is a severe zoonotic disease caused by the larval stage of Echinococcus multilocularis. It primarily affects the liver, where the parasite grows as a tumor-like lesion that can infiltrate blood vessels, bile ducts, and nearby organs. Because of its slow growth and resemblance to cancer, it is often diagnosed at a late stage.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Human alveolar echinococcosis (AE) is a severe zoonotic disease caused by the metacestode stage of Echinococcus multilocularis."
+        },
+        {
+          "src": "S6",
+          "quote": "Hepatic alveolar echinococcosis is an infectious disease caused by the larval stage of Echinococcus multilocularis, which grows primarily in the liver of an infected person and develops as a tumorlike lesion."
+        },
+        {
+          "src": "S4",
+          "quote": "It can cause several complications by infiltrating the vascular structures, biliary tracts, and the hilum of the liver. As it can invade the adjacent organs or can spread to distant organs, alveolar echinococcosis can easily be confused with malignancies."
+        },
+        {
+          "src": "S11",
+          "quote": "Its slow progression and resemblance to malignant tumours emphasise the critical importance of early detection and intervention, as there is no highly effective vaccine against AE."
+        },
+        {
+          "src": "S2",
+          "quote": "However, most patients with AE are diagnosed at a later stage, when radical surgery (distance of larval to liver tissue of >2cm) cannot be achieved."
+        }
+      ]
+    },
+    {
+      "text": "Treatment depends on the stage of the disease. For early, operable cases, radical surgery is the first choice, followed by long-term anti-parasitic medication. For advanced or inoperable cases, continuous medical treatment with benzimidazoles (such as albendazole) is the mainstay of care, sometimes combined with other procedures to manage complications.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For AE, early diagnosis and radical (tumour-like) surgery followed by anti-infective prophylaxis with albendazole remains one of the key elements. However, most patients with AE are diagnosed at a later stage, when radical surgery (distance of larval to liver tissue of >2cm) cannot be achieved. The backbone of AE treatment remains the continuous medical treatment with albendazole, and if necessary, individualized interventional measures."
+        },
+        {
+          "src": "S13",
+          "quote": "Hepatic resection is indicated whenever it is feasible and curative; palliative surgery should be avoided; percutaneous procedures are best adapted to the drainage of the necrotic cavity present in advanced cases; perendoscopic procedures with stenting are best adapted to alleviating the biliary complications that are common and life-threatening in AE patients."
+        }
+      ]
+    },
+    {
+      "text": "Without treatment, AE is generally fatal. Long-term chemotherapy can significantly prolong survival and stabilize the disease in many patients, even those who cannot have surgery. However, the drugs are mostly parasitostatic (they stop growth) rather than parasitocidal (they kill the parasite), so treatment is usually lifelong.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "AE is generally a severe disease, with over 90% mortality in untreated patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Long-term chemotherapy may significantly prolong survival, even for inoperable patients with severe AE."
+        },
+        {
+          "src": "S19",
+          "quote": "In human alveolar echinococcosis (AE), benzimidazoles are given throughout life because they are only parasitostatic."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Liver involvement",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatic cysts: Very frequent (99-80%)."
+        }
+      ],
+      "value": "99-80%"
+    },
+    {
+      "text": "Incubation period",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "AE is commonly associated with a long incubation period that may last for more than ten years."
+        }
+      ],
+      "value": ">10 years"
+    },
+    {
+      "text": "Mean age at diagnosis",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Patients were diagnosed at a mean age of 52.5 years; 78% had symptoms."
+        }
+      ],
+      "value": "52.5 years"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person is infected by swallowing the eggs of the Echinococcus multilocularis tapeworm. The chance of transmission through contaminated food and water exists, but these factors do not significantly increase the risk of infection.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Our meta-analysis confirmed that the chance of AE transmission through ingestion of food and water contaminated with E. multilocularis eggs exists, but showed also that food- and water-borne PRFs do not significantly increase the risk of infection."
+        }
+      ]
+    },
+    {
+      "text": "The parasite grows very slowly over many years, forming a mass that looks like a tumor and can invade nearby blood vessels and bile ducts.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The disease occurs primarily in the liver and shows a profile mimicking slow-growing malignant tumors. Echinococcus multilocularis infection is fatal if left untreated. It can cause several complications by infiltrating the vascular structures, biliary tracts, and the hilum of the liver."
+        }
+      ]
+    },
+    {
+      "text": "As the mass grows, it can cause liver damage, blockage of bile ducts, and eventually spread to other organs such as the lungs or brain.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In advanced cases, the organisms infiltrate every organ neighboring the liver and spread hematogenously to distant organs such as lungs and brain."
+        },
+        {
+          "src": "S12",
+          "quote": "Alveolar echinococcosis (AE) is a clinically very severe zoonotic helminthic disease, characterized by a chronic progressive hepatic damage caused by the continuous proliferation of the larval stage (metacestode) of Echinococcus multilocularis."
+        },
+        {
+          "src": "S7",
+          "quote": "It may present as an invasive mass causing biliary obstruction or portal hypertension due to invasion of the biliary and vascular structure of the liver."
+        }
+      ]
+    }
+  ],
+  "ages": [],
+  "body": [
+    {
+      "text": "The liver is the main organ affected, with cysts or masses present in 80-99% of cases. This can lead to decreased liver function, jaundice, and abdominal pain.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatic cysts: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Jaundice: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Decreased liver function: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abdominal pain: Frequent (79-30%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "The disease can spread to the lungs, causing cough, chest pain, or coughing up blood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pulmonary cyst: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cough: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Chest pain: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hemoptysis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "In rare cases, the parasite can spread to the brain, causing seizures, weakness, or difficulty speaking.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Very rare (<4-1%). Ataxia: Very rare (<4-1%). Dysarthria: Very rare (<4-1%). Hemiparesis: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The bones, including the spine, can be affected in a small number of cases, leading to structural changes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal sternum morphology: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal vertebral morphology: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Bone cyst: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Long-term follow-up is essential, using imaging and blood tests to monitor the disease and check for any signs of progression.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Long-term follow-up is essential."
+        },
+        {
+          "src": "S19",
+          "quote": "Disease progression was further assessed by ultrasound, computerized tomography, laboratory parameters, and clinical examination."
+        }
+      ],
+      "organ": "Liver",
+      "test": "Imaging (ultrasound, CT) and blood tests",
+      "who": "Patients",
+      "start": "",
+      "repeat": "Long-term"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often complicated by the long incubation period and the fact that the disease can look like a cancer on scans. A high level of suspicion is needed.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The diagnosis is complicated by extended incubation time, diverse clinical manifestations, and mimicking of differential diagnoses."
+        },
+        {
+          "src": "S7",
+          "quote": "A high index of suspicion and specific radiologic findings are very helpful in the diagnosis of the disease."
+        },
+        {
+          "src": "S4",
+          "quote": "As it can invade the adjacent organs or can spread to distant organs, alveolar echinococcosis can easily be confused with malignancies."
+        }
+      ]
+    },
+    {
+      "text": "Imaging tests such as ultrasound, CT, and MRI are used to look at the liver and other organs. Blood tests can check for serology.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This article focuses primarily on the imaging features of alveolar echinococcosis on ultrasonogra-phy, computed tomography, magnetic resonance imaging, diffusion-weighted imaging and positron emission tomography-computed tomography."
+        },
+        {
+          "src": "S15",
+          "quote": "The diagnosis of hepatic alveolar echinococcosis with metastasis to the lumbar spine and paravertebral region as well as the brain was confirmed by biopsy, PCR, and serology."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Alveolar echinococcosis can be mistaken for a liver cancer because it grows slowly and looks like a tumor on scans.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The disease occurs primarily in the liver and shows a profile mimicking slow-growing malignant tumors. Echinococcus multilocularis infection is fatal if left untreated. It can cause several complications by infiltrating the vascular structures, biliary tracts, and the hilum of the liver. As it can invade the adjacent organs or can spread to distant organs, alveolar echinococcosis can easily be confused with malignancies."
+        }
+      ],
+      "name": "Liver cancer"
+    },
+    {
+      "text": "It can also be confused with simple liver cysts, but the density of the cystic parts of AE lesions is different, which can help tell them apart on a CT scan.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "The significantly higher density measured in the cystoid portions of hepatic AE lesions offers a good means of differentiation from simple hepatic cysts."
+        }
+      ],
+      "name": "Simple liver cysts"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Mebendazole is a medicine in the same family as albendazole. In a study of 35 patients, it was effective in long-term treatment, with an overall success rate of 97% for both drugs combined.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Mebendazole and albendazole are the drugs of choice for the treatment of alveolar echinococcosis. In this open-labelled observational study we present and evaluate the outcome of long-term treatment with these drugs and present results of different treatment regimens. Thirty-five patients were started on either mebendazole or albendazole at the beginning of 1992 and followed for an average of 39 months (range 12-79 months). Treatment was classed as successful if the disease had not progressed for >1 year and if there were no side-effects necessitating a change of treatment. Lack of progression was evaluated mainly using ultrasound and computed tomography and was further substantiated by laboratory tests and clinical findings. The overall success rate was 97%. An initial regimen for cases of alveolar echinococcosis was recurrence-free in 71% of those treated with mebendazole and in 78% of those treated with albendazole. Four out of five cases with progressive disease stabilized after the therapeutic regimen was changed. Seven patients received a continuous regimen with albendazole. These patients were observed over an average of 28 months (range 13-50 months) without signs of progression or significant side-effects. This open-labelled prospective study demonstrates the high therapeutic efficacy of both mebendazole and albendazole with similar response rates in the treatment of alveolar echinococcosis. Albendazole reduced costs by >40% and is easier for patients to take, further arguing in favour of its preferred use. Albendazole in alveolar echinococcosis is only licensed for intermittent application. None the less, continuous treatment is safe and well tolerated and showed promising results when applied to patients in whom other treatment regimens had failed. It should thus be strongly considered in inoperable cases or progressive disease."
+        },
+        {
+          "src": "S19",
+          "quote": "In human alveolar echinococcosis (AE), benzimidazoles are given throughout life because they are only parasitostatic."
+        }
+      ],
+      "name": "Mebendazole",
+      "use": "To treat the disease, as an alternative to albendazole",
+      "watch": "It is usually given for life. It can have side effects.",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to remove the liver mass is the only potentially curative treatment. It is recommended in all operable cases, but can only be performed in about 20-30% of cases. After surgery, medicine is still needed for at least two years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Radical surgery is recommended in all operable cases but has to be followed by chemotherapy for at least 2 years."
+        },
+        {
+          "src": "S17",
+          "quote": "Liver resection is the safest intervention for alveolar echinococcosis (AE), because the only potentially curative treatment is complete removal of the lesion."
+        },
+        {
+          "src": "S24",
+          "quote": "However, radical surgery can be performed only in about 20-30% of A. E. cases."
+        }
+      ],
+      "name": "Radical surgery (liver resection)",
+      "use": "To remove the parasite and cure the disease in operable cases",
+      "watch": "It is only possible in about 20-30% of cases. It must be followed by long-term medicine.",
+      "standing": "In use"
+    },
+    {
+      "text": "For people with very advanced disease where the liver is badly damaged, a liver transplant can be a life-saving option. It is done along with albendazole and anti-rejection medicine.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Liver transplantation should be accepted as a life-saving treatment of choice in patients with alveolar echinococcosis for whom there is no other medical or surgical treatment options."
+        },
+        {
+          "src": "S17",
+          "quote": "Liver transplantation, with adjuvant ABZ and the administration of appropriate immunosuppressive agents such as cyclosporin A, is indicated for patients with end-stage AE."
+        }
+      ],
+      "name": "Liver transplantation",
+      "use": "A life-saving option for people with end-stage liver disease from the parasite",
+      "watch": "It requires anti-rejection medicine.",
+      "standing": "In use"
+    },
+    {
+      "text": "For people who have blockages in their bile ducts, a procedure called endoscopic retrograde cholangiopancreatography (ERCP) can be used to place a stent (a small tube) to alleviate the complications.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "endoscopic retrograde cholangiopancreatography is particularly effective in the biliary involvement, even in the late stage of disease."
+        },
+        {
+          "src": "S13",
+          "quote": "perendoscopic procedures with stenting are best adapted to alleviating the biliary complications that are common and life-threatening in AE patients."
+        }
+      ],
+      "name": "Endoscopic stenting (ERCP)",
+      "use": "To relieve blockages in the bile ducts caused by the parasite",
+      "watch": "It is a procedure to manage a complication, not a cure for the disease itself.",
+      "standing": "In use"
+    },
+    {
+      "text": "Percutaneous procedures can be used to drain fluid or dead tissue from the liver mass in advanced cases.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "percutaneous procedures are best adapted to the drainage of the necrotic cavity present in advanced cases"
+        }
+      ],
+      "name": "Percutaneous drainage",
+      "use": "To drain fluid or dead tissue from the liver in advanced cases",
+      "watch": "It is a supportive procedure to manage complications, not a cure.",
+      "standing": "In use"
+    },
+    {
+      "text": "Albendazole is the main medicine for alveolar echinococcosis, used continuously for many years, or for at least two years after a full surgical removal. It has been shown to slow or stop the disease in most people, and long-term use can greatly extend survival even when surgery is not possible.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The backbone of AE treatment remains the continuous medical treatment with albendazole, and if necessary, individualized interventional measures. With this approach, the prognosis can be improved for the majority of patients with AE."
+        },
+        {
+          "src": "S3",
+          "quote": "Radical surgery is recommended in all operable cases but has to be followed by chemotherapy for at least 2 years. Inoperable cases and patients who have undergone nonradical resection or liver transplantation require continuous chemotherapy for many years. Long-term chemotherapy may significantly prolong survival, even for inoperable patients with severe AE."
+        },
+        {
+          "src": "S20",
+          "quote": "Mebendazole and albendazole are the drugs of choice for the treatment of alveolar echinococcosis."
+        },
+        {
+          "src": "S24",
+          "quote": "The efficacy of long-term chemotherapy was documented by increase of 10-year survival compared to historical (untreated) A. E. cases (80 vs 6%) and by reduction or stabilisation of the liver lesions in 83% of cases during long-term chemotherapy."
+        }
+      ],
+      "name": "Albendazole",
+      "use": "Main treatment for alveolar echinococcosis, used alone or after surgery",
+      "watch": "It usually slows the disease rather than killing the parasite, so treatment often needs to continue for many years or for life.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Alveolar echinococcosis is an infection, not a genetic condition. It is not passed from parent to child through genes. A person gets it by being exposed to the parasite's eggs in the environment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S9",
+          "quote": "Our meta-analysis confirmed that the chance of AE transmission through ingestion of food and water contaminated with E. multilocularis eggs exists"
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The type of treatment (surgery or medicine) does not seem to make a big difference to a person's quality of life. On average, the scores are similar.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "The evaluation showed no statistically significant differences in HRQoL in patients with AE dependent on the applied treatment strategy (conservative drug versus curative surgical therapy)."
+        }
+      ],
+      "title": "Impact of treatment"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Can the medicine be stopped after a long time?",
+      "a": {
+        "text": "Some studies suggest that in a small number of people, the medicine might actually kill the parasite, and stopping it could be safe if tests show the disease is inactive.",
+        "evidence": [
+          {
+            "src": "S27",
+            "quote": "Treatment cessation is feasible in inoperable AE patients, who demonstrate negative anti-Em18 antibody ELISA and PET on follow-up. Close monitoring including sectional imaging is strongly advised."
+          },
+          {
+            "src": "S22",
+            "quote": "Following abrogation of longterm chemotherapy in group B, no AE-recurrence occurred in 9/18 patients, suggestive of parasitocidal efficacy and documented by a normal EmII/3-10 profile."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other experts advise against stopping the medicine, because in most cases it only stops the parasite from growing and does not kill it. Stopping it can lead to the disease coming back.",
+        "evidence": [
+          {
+            "src": "S19",
+            "quote": "We discourage the discontinuation of benzimidazoles in inoperable AE even after many years of treatment."
+          },
+          {
+            "src": "S19",
+            "quote": "In human alveolar echinococcosis (AE), benzimidazoles are given throughout life because they are only parasitostatic."
+          },
+          {
+            "src": "S19",
+            "quote": "After 18 months, patients were reevaluated, and, of the 15 initially PET-negative patients, 8 showed either new activity on PET (n = 6) or signs of clinical progression (n = 2)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What stage is the disease, and is it possible to have surgery to remove it?",
+        "What are the main goals of the treatment plan for my specific case?",
+        "How often will I need to have scans and blood tests to check on the disease?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What side effects should I watch for with the medicine, and what should I do if I get them?",
+        "Are there any foods or activities I should avoid while I am being treated?",
+        "How will you know if the treatment is working, and when will we first check?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "Is there a chance the disease could come back, and how would you find out?",
+        "What are the signs that the disease might be getting worse?",
+        "Who should I contact if I have new symptoms or questions between my appointments?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood why some people get the disease and others do not, even if they are exposed to the same environment. More research is needed to understand the role of the immune system.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Furthermore, additional studies are necessary in collaboration with basic science, for example on the impact of the increasing fox population, with invasion of large agglomerations, on infection risk in the Swiss population, and the importance of individual immune competence for susceptibility or resistance to A. E."
+        },
+        {
+          "src": "S14",
+          "quote": "Very little is known about the factors affecting innate susceptibility and resistance to infection with Echinococcus spp."
+        }
+      ]
+    },
+    {
+      "text": "It is still debated whether the long-term medicine actually kills the parasite or just stops it from growing.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Several relevant problems remain to be clarified, e.g. optimal duration of chemotherapy, the controversy as to whether chemotherapy is parasitostatic or parasitocidal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,901 @@
+{
+  "orpha": "747",
+  "slug": "autoimmune-pulmonary-alveolar-proteinosis",
+  "name": "Autoimmune pulmonary alveolar proteinosis",
+  "synonyms": [
+    "Autoimmune PAP",
+    "aPAP"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:747",
+      "url": "https://www.orpha.net/en/disease/detail/747",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Expert 2022: [Consensus statement on inhaled recombinant human granulocyte-macrophage colony-stimulating factor for autoimmune pulmonary alveolar proteinosis (2022)]",
+      "url": "https://doi.org/10.3760/cma.j.cn112147-20220406-00286",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ataya 2021: The Role of GM-CSF Autoantibodies in Infection and Autoimmune Pulmonary Alveolar Proteinosis: A Concise Review",
+      "url": "https://doi.org/10.3389/fimmu.2021.752856",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Munsif 2023: Nebulised granulocyte-macrophage colony-stimulating factor (GM-CSF) in autoimmune pulmonary alveolar proteinosis: a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1183/16000617.0080-2023",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Chen 2025: Exogenous GM-CSF therapy for autoimmune pulmonary alveolar proteinosis: a systematic literature review",
+      "url": "https://doi.org/10.3389/fmed.2025.1552566",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Jouneau 2025: Pharmacotherapy for Autoimmune Pulmonary Alveolar Proteinosis",
+      "url": "https://doi.org/10.1007/s40265-025-02228-3",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "McCarthy 2026: The burden of autoimmune pulmonary alveolar proteinosis: a systematic review",
+      "url": "https://doi.org/10.1183/16000617.0237-2025",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Jouneau 2026: The changing landscape of autoimmune pulmonary alveolar proteinosis",
+      "url": "https://doi.org/10.1016/j.resmer.2026.101335",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Tazawa 2026: Inhaled granulocyte-macrophage colony-stimulating factor for autoimmune pulmonary alveolar proteinosis: From pathogenesis to clinical practice",
+      "url": "https://doi.org/10.1016/j.resinv.2026.101486",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Inoue 2008: Characteristics of a large cohort of patients with autoimmune pulmonary alveolar proteinosis in Japan",
+      "url": "https://doi.org/10.1164/rccm.200708-1271oc",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Campo 2024: Inhaled recombinant GM-CSF reduces the need for whole lung lavage and improves gas exchange in autoimmune pulmonary alveolar proteinosis patients",
+      "url": "https://doi.org/10.1183/13993003.01233-2023",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Mabo 2023: Infections in autoimmune pulmonary alveolar proteinosis: a large retrospective cohort",
+      "url": "https://doi.org/10.1136/thorax-2023-220040",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Guirriec 2024: Pulmonary fibrosis in patients with autoimmune pulmonary alveolar proteinosis: a retrospective nationwide cohort study",
+      "url": "https://doi.org/10.1183/23120541.00314-2024",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "NCT06111846: Study of Human Bone Marrow Mesenchymal Stem Cells in APAP",
+      "url": "https://clinicaltrials.gov/study/NCT06111846",
+      "kind": "trial"
+    },
+    "S24": {
+      "label": "NCT07890649: A Study of hBMMSC Injection in Patients With aPAP",
+      "url": "https://clinicaltrials.gov/study/NCT07890649",
+      "kind": "trial"
+    },
+    "S25": {
+      "label": "NCT06431776: Inhaled Molgramostim in Pediatric Participants With Autoimmune Pulmonary Alveolar Proteinosis (aPAP).",
+      "url": "https://clinicaltrials.gov/study/NCT06431776",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Autoimmune pulmonary alveolar proteinosis is a rare lung disease in which the body makes antibodies that block a growth signal, so the lungs cannot clear their own protective fluid. This fluid builds up in the tiny air sacs, making breathing harder over time.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "High levels of GM-CSF autoantibodies that neutralize signaling cause autoimmune pulmonary alveolar proteinosis (aPAP), an ultrarare autoimmune disease characterized by accumulation of excess surfactant in the alveoli, leading to pulmonary insufficiency."
+      },
+      {
+        "src": "S10",
+        "quote": "Autoimmune pulmonary alveolar proteinosis (aPAP) is a rare, diffuse lung disease characterized by surfactant accumulation in the alveoli, leading to impaired gas exchange and progressive respiratory insufficiency."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Autoimmune pulmonary alveolar proteinosis (aPAP) is the most common form of pulmonary alveolar proteinosis, accounting for around 90% of cases. It is an autoimmune condition in which the immune system produces antibodies against granulocyte-macrophage colony-stimulating factor (GM-CSF). These antibodies block the signal that lung cleaning cells, called alveolar macrophages, need to work properly. As a result, the lungs cannot clear surfactant, a fatty substance that normally keeps the air sacs open. Surfactant builds up in the air sacs, which impairs the movement of oxygen into the blood and causes breathlessness.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Autoimmune pulmonary alveolar proteinosis (aPAP) is the most common(around 90%) type of pulmonary alveolar proteinosis, characterized by the presence of granulocyte-macrophage colony-stimulating factor (GM-CSF) autoantibody."
+        },
+        {
+          "src": "S3",
+          "quote": "High levels of GM-CSF autoantibodies that neutralize signaling cause autoimmune pulmonary alveolar proteinosis (aPAP), an ultrarare autoimmune disease characterized by accumulation of excess surfactant in the alveoli, leading to pulmonary insufficiency."
+        },
+        {
+          "src": "S6",
+          "quote": "Autoimmune pulmonary alveolar proteinosis is induced by disruption of GM-CSF signaling, for example, when anti-GM-CSF autoantibodies are produced."
+        },
+        {
+          "src": "S6",
+          "quote": "As a result, these macrophages lose their ability to recycle surfactant leading to its accumulation in the pulmonary alveoli, and ultimately causing PAP."
+        },
+        {
+          "src": "S6",
+          "quote": "Surfactant is a mixture of proteins and lipids, primarily composed of diphosphatidylcholine, which is synthesized and secreted by type II pneumocytes."
+        },
+        {
+          "src": "S6",
+          "quote": "These surfactant lipids and proteins play a crucial role in reducing alveolar surface tension, thereby preventing collapse during expiration."
+        }
+      ]
+    },
+    {
+      "text": "The disease is rare, with a prevalence of about 1 to 9 per million people. It can start in childhood, adolescence or adulthood, though the median age at diagnosis in a large Japanese study was 51 years. Men are affected more often than women in some studies, with a male-to-female ratio of 2.1:1 in the Japanese registry. About one third of patients have no symptoms when first diagnosed and are found through routine health checks. The main symptom is breathlessness on exertion, which is present in most people, along with a cough. Some people also have low oxygen levels in the blood and a pattern on chest scans called 'crazy paving'.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: 1-9 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        },
+        {
+          "src": "S13",
+          "quote": "The male to female ratio was 2.1:1, and the median age at diagnosis was 51 years."
+        },
+        {
+          "src": "S13",
+          "quote": "Dyspnea was the most common presenting symptom, occurring in 54.3%."
+        },
+        {
+          "src": "S13",
+          "quote": "Importantly, 31.8% of patients were asymptomatic and were identified by health screening."
+        },
+        {
+          "src": "S1",
+          "quote": "Cough: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoxemia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Crazy paving pattern on pulmonary HRCT: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on a combination of chest imaging, a test of the fluid washed from the lungs, and a blood test for the antibodies. A chest CT scan often shows a 'crazy paving' pattern, but this is not specific to aPAP and can be seen in other conditions. Bronchoalveolar lavage, in which a small amount of fluid is washed from the airways and examined, typically shows a milky fluid with a characteristic staining pattern. The blood test for anti-GM-CSF antibodies is highly accurate for confirming the autoimmune form. Lung biopsy is rarely needed and is generally discouraged because it is invasive. Diagnosis can be delayed, sometimes by 18 months or more after symptoms begin, partly because the symptoms are non-specific and the disease is rare.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A chest CT scan is the primary tool for suspecting PAP, showing a characteristic ‘crazy paving’ pattern (Fig. ) characterized by focal areas of ground-glass opacities with superimposed interlobular and intralobular reticular lines according to the Fleischner Society."
+        },
+        {
+          "src": "S6",
+          "quote": "However, crazy paving is a non-specific finding that can be seen in a number of conditions (Table )."
+        },
+        {
+          "src": "S6",
+          "quote": "The macroscopic appearance of the BAL fluid is typically described as milky or cloudy."
+        },
+        {
+          "src": "S6",
+          "quote": "Cytological analysis of the BAL fluid can confirm the diagnosis of PAP if it shows an accumulation of eosinophilic extracellular material, which will exhibit positive staining with Periodic Acid Schiff."
+        },
+        {
+          "src": "S3",
+          "quote": "Clinical lab evaluation of serum GM-CSF AAbs is routinely performed using a standardized ELISA, with a reported sensitivity and specificity of 100% for the diagnosis of aPAP."
+        },
+        {
+          "src": "S6",
+          "quote": "Lung histology, obtained through a surgical lung biopsy or cryobiopsy, is now rarely performed and even not recommended."
+        },
+        {
+          "src": "S3",
+          "quote": "Histopathology of lung biopsies as a last resort may confirm PAP by demonstrating the presence of granular periodic acid-Schiff–positive material and foamy alveolar macrophages, although this does not specify the etiology of the PAP and is discouraged as a routine diagnostic aid given the invasive nature of the procedure."
+        },
+        {
+          "src": "S3",
+          "quote": "It should be noted that diagnosis of aPAP takes several months, often 18 months or longer after initiation of symptoms."
+        },
+        {
+          "src": "S7",
+          "quote": "Low prevalence and nonspecific signs and symptoms contributed to delayed diagnosis of aPAP, frequent misdiagnoses, use of multiple tests with nondiagnostic results, and therapies that were inappropriate or exacerbated the disease."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per million"
+    },
+    {
+      "text": "Share of all pulmonary alveolar proteinosis cases that are the autoimmune type",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Autoimmune pulmonary alveolar proteinosis (aPAP) is the most common(around 90%) type of pulmonary alveolar proteinosis, characterized by the presence of granulocyte-macrophage colony-stimulating factor (GM-CSF) autoantibody."
+        }
+      ],
+      "value": "Around 90%"
+    },
+    {
+      "text": "Proportion of patients who have no symptoms when first diagnosed",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Importantly, 31.8% of patients were asymptomatic and were identified by health screening."
+        }
+      ],
+      "value": "About one third"
+    },
+    {
+      "text": "Proportion of patients in a French and Belgian cohort who developed at least one infection during follow-up",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "We conducted a retrospective cohort including all patients diagnosed with aPAP between 2008 and 2018 in France and Belgium."
+        },
+        {
+          "src": "S20",
+          "quote": "With a median follow-up of 3.4 years (IQR 1.7-6.6 years), 60 patients (58%), developed at least one infection, including 23 (22%) with opportunistic infections."
+        }
+      ],
+      "value": "58%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The immune system makes antibodies that block a growth signal called GM-CSF.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "High levels of GM-CSF autoantibodies that neutralize signaling cause autoimmune pulmonary alveolar proteinosis (aPAP), an ultrarare autoimmune disease characterized by accumulation of excess surfactant in the alveoli, leading to pulmonary insufficiency."
+        }
+      ]
+    },
+    {
+      "text": "Without this signal, the lung's cleaning cells (alveolar macrophages) cannot work properly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Defective GM-CSF signaling leads to functional deficits in multiple cell types, including macrophages and neutrophils, with impaired phagocytosis and host immune responses against pulmonary and systemic infections."
+        }
+      ]
+    },
+    {
+      "text": "The cleaning cells can no longer clear surfactant, a fatty substance that lines the air sacs.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "As a result, these macrophages lose their ability to recycle surfactant leading to its accumulation in the pulmonary alveoli, and ultimately causing PAP."
+        }
+      ]
+    },
+    {
+      "text": "Surfactant builds up in the air sacs, blocking the transfer of oxygen into the blood.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Autoimmune pulmonary alveolar proteinosis (aPAP) is a rare, diffuse lung disease characterized by surfactant accumulation in the alveoli, leading to impaired gas exchange and progressive respiratory insufficiency."
+        }
+      ]
+    },
+    {
+      "text": "Over time, this causes low oxygen levels, a reduced ability to exercise, and a reduced quality of life.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Clinical manifestations included progressive hypoxaemia, reduced exercise capacity, reduced quality of life, and an increased rate of serious infections."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start in childhood, adolescence, or adulthood. In a large Japanese study, the median age at diagnosis was 51 years.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        },
+        {
+          "src": "S13",
+          "quote": "The male to female ratio was 2.1:1, and the median age at diagnosis was 51 years."
+        }
+      ],
+      "age": "Childhood to adulthood",
+      "title": "Onset"
+    },
+    {
+      "text": "A phase 3 trial of inhaled molgramostim is currently recruiting children aged 6 to 18, suggesting that treatment options for younger people are being studied.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Status: RECRUITING. Phase: PHASE3. Tests: Molgramostim. Ages: 6 Years to 18 Years."
+        },
+        {
+          "src": "S25",
+          "quote": "The goal of this open-label study is to study molgramostim as a treatment for autoimmune pulmonary alveolar proteinosis (aPAP) in pediatric patients between age 6 and 18."
+        }
+      ],
+      "age": "6 to 18 years",
+      "title": "Children and young people"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main effect is on the lungs. Surfactant builds up in the tiny air sacs (alveoli), which impairs the movement of oxygen into the blood. This leads to a reduced ability to walk or exercise, and low oxygen levels. Chest scans sometimes show a pattern called 'crazy paving'. In some people, the disease can progress to scarring of the lung tissue (pulmonary fibrosis), which was found in about a quarter of patients in a cohort after a median of 3.6 years.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Autoimmune pulmonary alveolar proteinosis (aPAP) is a rare, diffuse lung disease characterized by surfactant accumulation in the alveoli, leading to impaired gas exchange and progressive respiratory insufficiency."
+        },
+        {
+          "src": "S1",
+          "quote": "Crazy paving pattern on pulmonary HRCT: Occasional (29-5%)."
+        },
+        {
+          "src": "S21",
+          "quote": "We identified 5 patients (8%) with fibrosis on initial computed tomography (CT) and 16 patients (26%) with fibrosis on final CT after a median time of 3.6 years."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "The immune system is affected because the antibodies that block the growth signal also weaken the cells that fight infection. This raises the risk of infections, particularly from opportunistic organisms such as Nocardia. Infections can occur in the lungs or spread to other parts of the body, including the brain in some cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Defective GM-CSF signaling leads to functional deficits in multiple cell types, including macrophages and neutrophils, with impaired phagocytosis and host immune responses against pulmonary and systemic infections."
+        },
+        {
+          "src": "S3",
+          "quote": "The occurrence of both localized and disseminated infections indicates that the immune dysfunction and predisposition to infection observed in aPAP occur at the systemic level and are not limited to only the respiratory system."
+        },
+        {
+          "src": "S6",
+          "quote": "In the French series of patients with aPAP diagnosed between 2008 and 2018, Nocardia spp. was the main micro-organism found, in 10 out of 104 patients, half of them at the diagnosis of aPAP, and half of them with cerebral abscesses."
+        }
+      ],
+      "part": "Immune system",
+      "name": "Immune system"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Vaccinations against influenza, pneumococcus, and coronavirus are recommended.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Vaccinations against influenza, pneumococcus, and severe acute respiratory syndrome coronavirus 2 are recommended."
+        }
+      ],
+      "organ": "General",
+      "test": "Vaccinations",
+      "who": "All people with aPAP",
+      "start": "",
+      "repeat": ""
+    },
+    {
+      "text": "Infections should be looked for at diagnosis and during follow-up if there is fever or an unexplained worsening of breathing or chest scans.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Infectious complications should be investigated at PAP diagnosis, and during follow-up in the case of fever and an unexplained clinical or radiological deterioration such as the occurrence of pulmonary consolidation or nodules."
+        }
+      ],
+      "organ": "Lungs",
+      "test": "Infection screening",
+      "who": "All people with aPAP",
+      "start": "At diagnosis and during follow-up",
+      "repeat": "When fever or unexplained deterioration occurs"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A chest CT scan is the main tool for suspecting the condition. It often shows a 'crazy paving' pattern, which looks like ground-glass areas with a network of lines. However, this pattern is not specific to aPAP and can be seen in a number of other conditions.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A chest CT scan is the primary tool for suspecting PAP, showing a characteristic ‘crazy paving’ pattern (Fig. ) characterized by focal areas of ground-glass opacities with superimposed interlobular and intralobular reticular lines according to the Fleischner Society."
+        },
+        {
+          "src": "S6",
+          "quote": "However, crazy paving is a non-specific finding that can be seen in a number of conditions (Table )."
+        }
+      ]
+    },
+    {
+      "text": "Bronchoalveolar lavage (BAL) is usually done to confirm the diagnosis. The fluid is typically milky or cloudy, and under the microscope it shows a characteristic staining pattern (Periodic Acid-Schiff positive material).",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "To confirm the diagnosis of PAP, a BAL should generally be conducted."
+        },
+        {
+          "src": "S6",
+          "quote": "The macroscopic appearance of the BAL fluid is typically described as milky or cloudy."
+        },
+        {
+          "src": "S6",
+          "quote": "Cytological analysis of the BAL fluid can confirm the diagnosis of PAP if it shows an accumulation of eosinophilic extracellular material, which will exhibit positive staining with Periodic Acid Schiff."
+        }
+      ]
+    },
+    {
+      "text": "A blood test for anti-GM-CSF antibodies confirms the autoimmune form. This test is highly accurate, with a reported sensitivity and specificity of 100% for aPAP. However, the level of the antibody does not reliably reflect how severe the disease is.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Finally, the autoimmune nature of PAP is confirmed by the presence of anti-GM-CSF antibodies in the serum of patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Clinical lab evaluation of serum GM-CSF AAbs is routinely performed using a standardized ELISA, with a reported sensitivity and specificity of 100% for the diagnosis of aPAP."
+        },
+        {
+          "src": "S3",
+          "quote": "It should be emphasized that although diagnostic for aPAP, GM-CSF AAb levels do not reliably correlate with disease severity."
+        }
+      ]
+    },
+    {
+      "text": "Lung biopsy is rarely needed and is generally discouraged. Diagnosis can be delayed, sometimes by 18 months or more after symptoms begin, because the symptoms are non-specific and the disease is rare. Up to one third of patients may have no symptoms when first diagnosed.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Lung histology, obtained through a surgical lung biopsy or cryobiopsy, is now rarely performed and even not recommended."
+        },
+        {
+          "src": "S3",
+          "quote": "It should be noted that diagnosis of aPAP takes several months, often 18 months or longer after initiation of symptoms."
+        },
+        {
+          "src": "S7",
+          "quote": "Low prevalence and nonspecific signs and symptoms contributed to delayed diagnosis of aPAP, frequent misdiagnoses, use of multiple tests with nondiagnostic results, and therapies that were inappropriate or exacerbated the disease."
+        },
+        {
+          "src": "S3",
+          "quote": "Such screening is particularly important since up to one third of patients with aPAP may be asymptomatic at diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The 'crazy paving' pattern on a chest CT scan can be seen in several other conditions, including Pneumocystis pneumonia, coronavirus infection, certain lung cancers, and other interstitial lung diseases. This means the scan alone cannot confirm aPAP.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "However, crazy paving is a non-specific finding that can be seen in a number of conditions (Table )."
+        },
+        {
+          "src": "S6",
+          "quote": "Infections Pneumocystosis pneumonia SARS-CoV2 infection (COVID) Cancers Invasive mucinous lung adenocarcinoma MALT lymphoma Other ILDs Alveolar hemorrhage a Exogenous lipid pneumonia"
+        }
+      ],
+      "name": "Other lung conditions with crazy paving pattern"
+    },
+    {
+      "text": "Secondary pulmonary alveolar proteinosis can look similar but is caused by another condition, such as a blood disorder, chronic inhalation of dusts or toxic substances, or an immune deficiency.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "secondary PAP, associated with hematological disorders, malignant and non-malignant (mainly myelodysplastic syndromes), with chronic inhalation of toxic substances including indium, aluminum, titanium, silica, or cellulose fibers, and with chronic infections or immune deficiencies"
+        },
+        {
+          "src": "S3",
+          "quote": "The remainder consist of secondary PAP, which is associated with various disorders (e.g., chronic inflammatory syndromes, immunodeficiencies, certain hematological diseases and solid tumors, immunoglobulin A deficiency)"
+        }
+      ],
+      "name": "Secondary pulmonary alveolar proteinosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Whole lung lavage is a procedure in which the lungs are washed out under general anaesthesia. It is now considered a first-line treatment, especially for people with respiratory failure. It improves symptoms in 68-90% of patients, but it is invasive and may need to be repeated. It does not address the underlying cause of the disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Whole lung lavage and inhaled granulocyte-macrophage colony-stimulating factor supplementation are now positioned both as first-line treatment, possibly one after the other, especially in patients with respiratory failure."
+        },
+        {
+          "src": "S6",
+          "quote": "Following WLL, there is an improvement in symptoms, in 68–90% of patients, and in exercise tolerance, imaging, partial pressure of oxygen, and pulmonary function tests"
+        },
+        {
+          "src": "S5",
+          "quote": "It offers durable symptom relief as a form of palliative care, but its invasive nature, requiring general anesthesia and mechanical ventilation, poses risks such as infection and pneumothorax."
+        },
+        {
+          "src": "S5",
+          "quote": "Additionally, WLL is only available in specialized centers and may need to be repeated over time, as it does not address the underlying cause of PAP."
+        }
+      ],
+      "name": "Whole lung lavage",
+      "use": "To clear surfactant from the lungs, especially in severe disease",
+      "watch": "Invasive procedure requiring general anaesthesia; may need to be repeated; does not address the underlying cause",
+      "standing": "In use"
+    },
+    {
+      "text": "Rituximab is considered a third-line treatment for people who still have symptoms despite whole lung lavage and inhaled GM-CSF. The evidence has very low certainty, so it should be interpreted with caution. Side effects include an increased risk of infections.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Rituximab and plasmapheresis can be prescribed as third- and fourth-line treatments, respectively."
+        },
+        {
+          "src": "S6",
+          "quote": "The ERS guidelines “suggest the use of rituximab for patients with confirmed autoimmune PAP who remain symptomatic, requiring supplemental oxygen, despite whole lung lavage therapy or exogenous GM-CSF treatment (conditional recommendation, very low certainty of evidence)”."
+        },
+        {
+          "src": "S6",
+          "quote": "The most significant side effects reported include immunosuppression due to B-lymphocyte depletion and an increased risk of infections."
+        }
+      ],
+      "name": "Rituximab",
+      "use": "To reduce the harmful antibodies in people who do not respond to first-line treatments",
+      "watch": "Very low certainty of evidence; increased risk of infections; immunosuppression",
+      "standing": "In use"
+    },
+    {
+      "text": "Plasmapheresis is a procedure that removes antibodies from the blood. It is considered a fourth-line treatment for people who remain symptomatic despite other treatments. The evidence is limited to case reports. Side effects are common but rarely severe, including low blood pressure and low calcium levels.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Rituximab and plasmapheresis can be prescribed as third- and fourth-line treatments, respectively."
+        },
+        {
+          "src": "S6",
+          "quote": "The data are based only on nine case reports."
+        },
+        {
+          "src": "S6",
+          "quote": "Episodes of low blood pressure occur in 20% of patients, although 95% of these cases are asymptomatic. Hypocalcemia is observed in 12% of patients, with 75% of these cases being asymptomatic."
+        }
+      ],
+      "name": "Plasmapheresis",
+      "use": "To remove harmful antibodies from the blood in people who do not respond to other treatments",
+      "watch": "Limited evidence; low blood pressure; low calcium levels",
+      "standing": "In use"
+    },
+    {
+      "text": "Lung transplantation may be considered for eligible people with end-stage, irreversible lung damage and terminal breathlessness despite other treatments. It is extremely rare in this condition, and there is very little data available.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Lung transplantation may be considered for eligible patients experiencing terminal respiratory failure."
+        },
+        {
+          "src": "S6",
+          "quote": "However, it remains extremely rare in the context of aPAP. Very few data are available concerning patients transplanted specifically for PAP, with only clinical cases."
+        }
+      ],
+      "name": "Lung transplantation",
+      "use": "For end-stage, irreversible lung damage despite other treatments",
+      "watch": "Extremely rare; very limited data",
+      "standing": "In use"
+    },
+    {
+      "text": "PPAR-gamma agonists, such as pioglitazone, are being studied. There is evidence from laboratory studies and one case report, and a prospective study is ongoing.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In vitro/in vivo studies and one case report have reported improvements with pioglitazone. The value of pioglitazone in the treatment of aPAP is currently the subject of a ongoing prospective study ( NCT03231033 )."
+        }
+      ],
+      "name": "PPAR-gamma agonists (e.g. pioglitazone)",
+      "use": "To activate a pathway involved in surfactant clearance",
+      "watch": "Very limited evidence; ongoing study",
+      "standing": "In trials"
+    },
+    {
+      "text": "Human bone marrow mesenchymal stem cells are being studied in clinical trials as a possible treatment. One phase 2 trial is active but not recruiting, and another phase 2 trial has not yet started recruiting.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "Status: ACTIVE_NOT_RECRUITING. Phase: PHASE2. Tests: human Bone Marrow Mesenchymal Stem Cell (hBMMSC)."
+        },
+        {
+          "src": "S23",
+          "quote": "The purpose of this open-label phase IIa clinical trial study is to evaluate the safety and preliminary efficacy of hBMMSC intravenous treatment in patients with aPAP."
+        },
+        {
+          "src": "S24",
+          "quote": "Status: NOT_YET_RECRUITING. Phase: PHASE2. Tests: The human Bone Marrow Mesenchymal Stem Cell (hBMMSC) injection, Lactated Ringer's Injection (crystalloid)."
+        },
+        {
+          "src": "S24",
+          "quote": "The purpose of this multicenter, randomized, double-blind, placebo-controlled phase IIb clinical trial is to evaluate the efficacy and safety of intravenous hBMMSC injection in patients with autoimmune pulmonary alveolar proteinosis (aPAP)."
+        }
+      ],
+      "name": "Human bone marrow mesenchymal stem cells",
+      "use": "Being studied as a possible treatment",
+      "watch": "Early-stage trials; safety and efficacy not yet established",
+      "standing": "In trials"
+    },
+    {
+      "text": "Inhaled granulocyte-macrophage colony-stimulating factor (GM-CSF) is a first-line treatment for autoimmune pulmonary alveolar proteinosis (aPAP). It has been shown to improve symptoms, lung function, and gas exchange, with a favorable safety profile.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Inhaled granulocyte-macrophage colony-stimulating factor supplementation with molgramostim or sargramostim is now considered a first-line treatment in the international guidelines for autoimmune pulmonary alveolar proteinosis, following the positive results of recent randomized placebo-controlled studies."
+        },
+        {
+          "src": "S4",
+          "quote": "Patients with aPAP treated with inhaled GM-CSF demonstrated significant improvements in symptoms, dyspnoea scores, lung function, gas exchange and radiology indices after treatment with nebulised GM-CSF of varying duration."
+        },
+        {
+          "src": "S6",
+          "quote": "Regarding side effects, the overall incidence of adverse events and serious adverse events in these trials did not differ significantly between inhaled GM-CSF and placebo. However, certain adverse events were reported more frequently in the molgramostim group compared with the placebo group. For instance, in the IMPALA trial, chest pain occurred in 21.7% of patients receiving molgramostim versus 2.2% in the placebo group, although this was not observed in the IMPALA-2 trial. In the IMPALA-2 trial, diarrhea was reported in 11% of the molgramostim group compared with 2% in the placebo group, and coronavirus disease 2019 infections occurred in 22% of the molgramostim group versus 10% in the placebo group."
+        }
+      ],
+      "name": "Inhaled granulocyte-macrophage colony-stimulating factor",
+      "use": "First-line treatment for autoimmune pulmonary alveolar proteinosis (aPAP)",
+      "watch": "Chest pain and diarrhea have been reported more frequently in some trials, though overall adverse event rates were similar to placebo.",
+      "standing": "In use"
+    },
+    {
+      "text": "Sargramostim is a form of inhaled GM-CSF used for aPAP. It has been shown to reduce the need for whole lung lavage and improve gas exchange when given after lavage.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "This long-term, prospective, randomised trial demonstrated inhaled sargramostim following WLL reduced the requirement for WLL, improved lung function and was safe in aPAP patients."
+        },
+        {
+          "src": "S6",
+          "quote": "Two molecules exist: sargramostim, developed for the injectable route (but also used by the nebulized route), and molgramostim, developed specifically for inhalation."
+        }
+      ],
+      "name": "Sargramostim",
+      "use": "Treatment for aPAP, often following whole lung lavage",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not usually inherited in a simple pattern. It is described as multigenic or multifactorial, meaning that multiple genes and environmental factors may play a role. In a large Japanese study of 223 patients, no cases of familial onset were reported. There is no clear chance for a child to inherit the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial, Not applicable."
+        },
+        {
+          "src": "S13",
+          "quote": "Over 6 years, 248 patients with PAP were enrolled in a Japanese national registry, including 223 with autoimmune PAP."
+        },
+        {
+          "src": "S13",
+          "quote": "instances of familial onset did not occur."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    },
+    {
+      "text": "There is a gene called HLA-DRB1 that is associated with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: HLA-DRB1."
+        }
+      ],
+      "q": "What genes are involved?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Stopping smoking is vital. Cigarette smoke can cause the illness to return after a procedure called whole lung lavage. People who still smoke often need more of these washes to get better than those who do not smoke. In one report, active smokers needed an average of five washes to reach remission. Non-smokers needed an average of 2.4. You should also avoid dust and other air pollutants.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "smoking cessation is essential; tobacco smoking is a risk factor for the recurrence of disease after whole lung lavage (WLL)."
+        },
+        {
+          "src": "S6",
+          "quote": "It is recommended that patients with aPAP limit their exposure to airborne pollution, especially dusts."
+        },
+        {
+          "src": "S6",
+          "quote": "Indeed, it has been reported the need for an average of five WLLs in active smokers to achieve remission, compared with 2.4 in non-smokers."
+        }
+      ],
+      "title": "Smoking and dust"
+    },
+    {
+      "text": "Vaccinations against influenza, pneumococcus, and coronavirus are recommended. Respiratory rehabilitation, oxygen supplementation, and palliative care are also part of general management.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Vaccinations against influenza, pneumococcus, and severe acute respiratory syndrome coronavirus 2 are recommended."
+        },
+        {
+          "src": "S6",
+          "quote": "Symptomatic treatments are those common to all chronic respiratory diseases: respiratory rehabilitation, oxygen supplementation, and palliative care."
+        }
+      ],
+      "title": "Prevention and support"
+    },
+    {
+      "text": "The disease course is variable. Some people improve on their own (spontaneous improvement occurs in 8-25% of cases), some stay stable, and some get worse over time. Among people recently diagnosed, two thirds reported that their symptoms remained unchanged. Among those with the disease for 1-10 years, 42.5% improved, 29.8% worsened, and 27.7% stayed stable. Among those with the disease for more than 10 years, nearly two thirds experienced a decline.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Spontaneous improvement may occur in 8–25% of cases."
+        },
+        {
+          "src": "S6",
+          "quote": "Among individuals recently diagnosed with aPAP (less than 1 year since onset), two thirds reported that their symptoms remained unchanged from the time of diagnosis to the time of registration."
+        },
+        {
+          "src": "S6",
+          "quote": "For patients with an intermediate duration of aPAP (1–10 years), 42.5% experienced an improvement, 29.8% reported worsening symptoms, and 27.7% remained stable."
+        },
+        {
+          "src": "S6",
+          "quote": "In patients with a prolonged duration of aPAP (more than 10 years), nearly two thirds experienced a decline in their condition."
+        }
+      ],
+      "title": "Disease course"
+    },
+    {
+      "text": "Occupational medicine can help adapt the work environment or reclassify the job. Respiratory rehabilitation, oxygen supplementation, and palliative care are also part of general management.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This has to be done in collaboration with occupational medicine, and the adaptation of the work station or even professional reclassification."
+        },
+        {
+          "src": "S6",
+          "quote": "Symptomatic treatments are those common to all chronic respiratory diseases: respiratory rehabilitation, oxygen supplementation, and palliative care."
+        }
+      ],
+      "title": "Work and daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is inhaled GM-CSF as effective as whole lung lavage?",
+      "a": {
+        "text": "Some sources say inhaled GM-CSF is now a first-line treatment, used alongside whole lung lavage. This is based on positive randomised controlled trials.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Inhaled granulocyte-macrophage colony-stimulating factor supplementation with molgramostim or sargramostim is now considered a first-line treatment in the international guidelines for autoimmune pulmonary alveolar proteinosis, following the positive results of recent randomized placebo-controlled studies."
+          },
+          {
+            "src": "S6",
+            "quote": "Whole lung lavage and inhaled granulocyte-macrophage colony-stimulating factor supplementation are now positioned both as first-line treatment, possibly one after the other, especially in patients with respiratory failure."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say there is no direct evidence comparing inhaled GM-CSF with whole lung lavage. They say whole lung lavage remains the standard treatment, especially for severe disease.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "WLL has been suggested to be the treatment of choice in aPAP and yet no head-to-head evidence of comparative effectiveness is available to confirm this recommendation."
+          },
+          {
+            "src": "S8",
+            "quote": "WLL remaining the preferred option for patients with respiratory failure, particularly at the time of diagnosis."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the best dose and duration of inhaled GM-CSF?",
+      "a": {
+        "text": "One review suggests that a dose of 300-400 micrograms per day and a treatment duration of more than 24 weeks may be optimal, based on a systematic literature review of 304 patients.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "A total of 304 aPAP patients were treated with GM-CSF, including 66 (21.7%) in the SIG and 238 (78.3%) in the NIG."
+          },
+          {
+            "src": "S5",
+            "quote": "Nebulized inhalation is a more effective and safer route of GM-CSF administration than subcutaneous injection is, with a potential optimal dosage of 300-400 μg/day, and the duration of GM-CSF treatment via nebulized inhalation with the greatest efficacy is >24 weeks."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources note that there is no consensus on the optimal dose, duration, or method of treatment, and that further research is needed to establish evidence-based guidelines.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "There is currently no consensus on the optimal dosage, duration, or method of treatment for aPAP, largely due to the absence of standardized protocols and large-scale controlled trials."
+          },
+          {
+            "src": "S10",
+            "quote": "Despite these advances, important questions remain unresolved because aPAP is rare and clinical studies have been limited, including the optimal dose, treatment duration, maintenance strategy, and the role of device-dependent drug delivery to the distal lung."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the likely cause of my symptoms, and how certain are you of the diagnosis?",
+        "What tests do I still need, and what will they show?",
+        "How will my condition be monitored over time?"
+      ]
+    },
+    {
+      "when": "Discussing treatment",
+      "qs": [
+        "What are the options for treatment, and what are the benefits and risks of each?",
+        "Is inhaled GM-CSF or whole lung lavage more suitable for me, and why?",
+        "What should I expect in terms of side effects, and how will they be managed?"
+      ]
+    },
+    {
+      "when": "Living with the condition",
+      "qs": [
+        "What changes should I make to my daily life, work, or environment?",
+        "What signs should I watch for that would mean I need to seek urgent help?",
+        "How can I reduce my risk of infections, and which vaccinations do I need?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact role and interactions between infections and the disease are not fully understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, the precise role and interactions between infections and aPAP are not yet fully understood."
+        }
+      ]
+    },
+    {
+      "text": "The optimal dose, treatment duration, and maintenance strategy for inhaled GM-CSF are not yet established. It is also unclear how the device used to deliver the drug affects its effectiveness.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Despite these advances, important questions remain unresolved because aPAP is rare and clinical studies have been limited, including the optimal dose, treatment duration, maintenance strategy, and the role of device-dependent drug delivery to the distal lung."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known what the best long-term treatment strategy is, and there are no clear, evidence-based criteria for when treatment should be started.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "however, future research must define the optimal long-term treatment strategy and, crucially, establish clear evidence-based criteria for when therapy should be commenced."
+        }
+      ]
+    },
+    {
+      "text": "The role of GM-CSF antibody levels in predicting disease severity is not fully understood. Levels do not reliably correlate with how severe the disease is.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It should be emphasized that although diagnostic for aPAP, GM-CSF AAb levels do not reliably correlate with disease severity."
+        },
+        {
+          "src": "S3",
+          "quote": "Further research is needed to better understand the role of GM-CSF AAb levels in the aPAP patient population."
+        }
+      ]
+    }
+  ]
+}

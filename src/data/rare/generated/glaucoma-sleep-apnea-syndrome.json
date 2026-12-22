@@ -1,0 +1,393 @@
+{
+  "orpha": "2085",
+  "slug": "glaucoma-sleep-apnea-syndrome",
+  "name": "Glaucoma-sleep apnea syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2085",
+      "url": "https://www.orpha.net/en/disease/detail/2085",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Lee 2023: The Need for Glaucoma Management in Glaucoma Patients with Concurrent Obstructive Sleep Apnea: A Population-Based Cohort Study",
+      "url": "https://doi.org/10.3390/biomedicines11010187",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Chaitanya 2016: Glaucoma and its association with obstructive sleep apnea: A narrative review",
+      "url": "https://doi.org/10.4103/0974-620x.192261",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Ingold 2022: Is Genetic Risk for Sleep Apnea Causally Linked With Glaucoma Susceptibility?",
+      "url": "https://doi.org/10.1167/iovs.63.1.25",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Meurisse 2024: [Primary open angle glaucoma and sleep apnea syndrome: A review of the literature]",
+      "url": "https://doi.org/10.1016/j.jfo.2023.104042",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Mazurek 2026: The Pathophysiological Association Between Obstructive Sleep Apnea and Glaucoma: A Current Update",
+      "url": "https://doi.org/10.3390/jcm15135215",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Lin 2013: Obstructive sleep apnea and increased risk of glaucoma: a population-based matched-cohort study",
+      "url": "https://doi.org/10.1016/j.ophtha.2013.01.006",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Glaucoma-sleep apnea syndrome is a very rare condition, with fewer than one case per million people worldwide.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Glaucoma-sleep apnea syndrome. ORPHA:2085."
+      },
+      {
+        "src": "S1",
+        "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Glaucoma-sleep apnea syndrome is a very rare condition, with fewer than one case per million people worldwide. Glaucoma is a chronic, progressive optic neuropathy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Glaucoma-sleep apnea syndrome. ORPHA:2085."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S7",
+          "quote": "Glaucoma is a chronic, progressive optic neuropathy and the second leading cause of irreversible blindness worldwide."
+        }
+      ]
+    },
+    {
+      "text": "The inheritance pattern of the syndrome is unknown. Research suggests that sleep apnea may contribute to glaucoma through mechanisms such as low oxygen levels during sleep, which can stress the optic nerve. Some studies indicate that sleep apnea may be an aggravating factor rather than an independent cause of glaucoma.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S6",
+          "quote": "OSAS appears in the most recent studies to be more of an aggravating factor than an independent risk factor for glaucoma."
+        },
+        {
+          "src": "S7",
+          "quote": "The principal connecting mechanism appears to be chronic intermittent hypoxia and reduced ocular perfusion pressure, which trigger optic nerve head hypoxia, oxidative stress, and biomechanical remodeling of the lamina cribrosa."
+        }
+      ]
+    },
+    {
+      "text": "The main signs of the syndrome are glaucoma, respiratory insufficiency, and sleep apnea, all of which are very frequent, occurring in 80-99% of cases. The age of onset is not well documented.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "signs and how often they occur: glaucoma: very frequent (99-80%). respiratory insufficiency: very frequent (99-80%). sleep apnea: very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: No data available."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis involves identifying both glaucoma and sleep apnea. Glaucoma is typically diagnosed through eye pressure measurements, visual field tests, and optic nerve examination, while sleep apnea is confirmed by sleep studies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We defined individuals as having glaucoma if their medical documents revealed (1) the presence of a glaucoma diagnosis; (2) the arrangement of intraocular pressure (IOP) measurement before glaucoma diagnosis; (3) the arrangement of visual field test, optical coherence tomography or fundoscopy before or on the same day of glaucoma diagnosis; and (4) the receipt of glaucoma diagnosis in ophthalmic outpatient department (OPD) and received treatment by an ophthalmologist."
+        },
+        {
+          "src": "S3",
+          "quote": "OSA diagnosis is done by overnight polysomnography evaluation."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Fewer than 1 in 1,000,000"
+    },
+    {
+      "text": "Main eye condition",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Glaucoma: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Glaucoma"
+    },
+    {
+      "text": "Main sleep condition",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "signs and how often they occur: glaucoma: very frequent (99-80%). respiratory insufficiency: very frequent (99-80%). sleep apnea: very frequent (99-80%)."
+        }
+      ],
+      "value": "Sleep apnea"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During sleep, the airway repeatedly narrows or closes, causing breathing to pause. This leads to low oxygen levels in the blood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Obstructive sleep apnea (OSA) is characterized by recurrent complete or partial interruption of normal breathing due to functional occlusion or collapse of upper airway during sleep that leads to apnea or hypopnea and hypoxia."
+        }
+      ]
+    },
+    {
+      "text": "Low oxygen and changes in blood flow can stress the optic nerve.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The principal connecting mechanism appears to be chronic intermittent hypoxia and reduced ocular perfusion pressure, which trigger optic nerve head hypoxia, oxidative stress, and biomechanical remodeling of the lamina cribrosa."
+        }
+      ]
+    }
+  ],
+  "ages": [],
+  "body": [
+    {
+      "text": "Glaucoma is a chronic, progressive optic neuropathy that can lead to irreversible blindness.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Glaucoma is a chronic, progressive optic neuropathy and the second leading cause of irreversible blindness worldwide."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Glaucoma"
+    },
+    {
+      "text": "Sleep apnea causes repeated pauses in breathing during sleep, leading to low oxygen levels.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Obstructive sleep apnea (OSA) is characterized by recurrent complete or partial interruption of normal breathing due to functional occlusion or collapse of upper airway during sleep that leads to apnea or hypopnea and hypoxia."
+        }
+      ],
+      "part": "Breathing",
+      "name": "Sleep apnea"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular eye exams to monitor glaucoma, including eye pressure measurements.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In conclusion, comprehensive glaucoma evaluation should be recommended in patients with OSA and should also periodically monitor IOP during CPAP treatment which may trigger the progression of glaucomatous damage."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Glaucoma evaluation and IOP monitoring",
+      "who": "People with sleep apnea",
+      "start": "",
+      "repeat": "Periodically"
+    },
+    {
+      "text": "Sleep studies to diagnose sleep apnea.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "OSA diagnosis is done by overnight polysomnography evaluation."
+        }
+      ],
+      "organ": "Sleep",
+      "test": "Polysomnography",
+      "who": "",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Glaucoma is diagnosed through eye pressure measurements, visual field tests, and optic nerve examination. Sleep apnea is confirmed by sleep studies, typically overnight polysomnography.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We defined individuals as having glaucoma if their medical documents revealed (1) the presence of a glaucoma diagnosis; (2) the arrangement of intraocular pressure (IOP) measurement before glaucoma diagnosis; (3) the arrangement of visual field test, optical coherence tomography or fundoscopy before or on the same day of glaucoma diagnosis; and (4) the receipt of glaucoma diagnosis in ophthalmic outpatient department (OPD) and received treatment by an ophthalmologist."
+        },
+        {
+          "src": "S3",
+          "quote": "OSA diagnosis is done by overnight polysomnography evaluation."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Eye drops to lower eye pressure in glaucoma.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The anti-glaucomatous medications, laser therapy and surgery have been used to manage glaucoma, while the retinal nerve fiber layer (RNFL) damage in glaucoma cannot be recovered despite proper treatment."
+        }
+      ],
+      "name": "Anti-glaucoma medications",
+      "use": "To lower eye pressure in glaucoma",
+      "watch": "Damage to the optic nerve cannot be reversed once it occurs.",
+      "standing": "In use"
+    },
+    {
+      "text": "Continuous positive airway pressure (CPAP) is a technique for treating sleep apnea, administered through a nasal or face mask.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The gold standard technique for treating OSA is CPAP which administered through a nasal or face mask."
+        }
+      ],
+      "name": "Continuous positive airway pressure (CPAP)",
+      "use": "To treat sleep apnea",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern of glaucoma-sleep apnea syndrome is unknown, so it is not clear how it might be passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with sleep apnea may experience daytime sleepiness or fatigue.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It shows specific symptoms and signs such as excessive daytime sleepiness or fatigue and obesity."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Glaucoma is a chronic, progressive optic neuropathy that can lead to irreversible blindness.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Glaucoma is a chronic, progressive optic neuropathy and the second leading cause of irreversible blindness worldwide."
+        }
+      ],
+      "title": "Vision"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does sleep apnea cause glaucoma?",
+      "a": {
+        "text": "Some studies suggest that sleep apnea increases the risk of developing glaucoma, with one large study finding a 1.67 times higher risk.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "After adjusting for monthly income, geographic region, diabetes, hypertension, coronary heart disease, obesity, hyperlipidemia, renal disease, hypothyroidism, and the number of outpatient visits for ophthalmologic care during the follow-up period, stratified Cox proportional hazards regression revealed that the hazard ratio for OAG within the 5-year period for subjects with OSA was 1.67 (95% CI, 1.30-2.17; P"
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies, including a genetic analysis, found little evidence that sleep apnea directly causes glaucoma, suggesting the link may be weaker than previously thought.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "We found little genetic evidence supporting a causal association between SA and glaucoma."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of glaucoma do I have, and how advanced is it?",
+        "How severe is my sleep apnea, and what is my apnea-hypopnea index?",
+        "Could my sleep apnea be affecting my eye health?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How often should I have my eye pressure checked?",
+        "What are the signs that my glaucoma is getting worse?",
+        "How can I make sure I am using my CPAP machine correctly?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Could my children inherit this condition?",
+        "Should my family members be screened for glaucoma or sleep apnea?",
+        "What lifestyle changes can help manage both conditions?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of glaucoma-sleep apnea syndrome is not fully understood, and it is unclear whether sleep apnea directly causes glaucoma or if they are linked through other factors.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We found little genetic evidence supporting a causal association between SA and glaucoma."
+        },
+        {
+          "src": "S6",
+          "quote": "OSAS appears in the most recent studies to be more of an aggravating factor than an independent risk factor for glaucoma."
+        }
+      ]
+    },
+    {
+      "text": "It is not known how the syndrome is inherited, and the age of onset is not well documented.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: No data available."
+        }
+      ]
+    }
+  ]
+}

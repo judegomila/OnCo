@@ -1,0 +1,315 @@
+{
+  "orpha": "69076",
+  "slug": "familial-renal-glucosuria",
+  "name": "Familial renal glucosuria",
+  "synonyms": [
+    "Familial renal glycosuria",
+    "SGLT2 deficiency"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S2": {
+      "label": "Li 2019: A novel compound heterozygous mutation in SLC5A2 contributes to familial renal glucosuria in a Chinese family, and a review of the relevant literature",
+      "url": "https://doi.org/10.3892/mmr.2019.10110",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Toka 2013: Pregnancy-associated polyuria in familial renal glycosuria",
+      "url": "https://doi.org/10.1053/j.ajkd.2013.05.018",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Familial renal glucosuria is a rare inherited kidney condition where the kidneys waste sugar into the urine while blood sugar stays normal. It is usually mild and does not need specific treatment.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Familial renal glucosuria (FRG) is a rare condition that involves isolated glucosuria despite normal blood glucose levels."
+      },
+      {
+        "src": "S2",
+        "quote": "In general, FRG is a benign condition that does not require any specific therapy."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Familial renal glucosuria is a hereditary kidney disease caused by changes in the SLC5A2 gene. This gene makes a protein called SGLT2, which helps the kidney reabsorb sugar. When this protein does not work well, sugar leaks into the urine even though blood sugar levels are normal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Familial renal glucosuria [FRG; Online Mendelian Inheritance in Man ( https://www.omim.org ) no. 233100] is a hereditary kidney disease characterized by persistent glucosuria due to a reduction in the renal tubular reuptake of glucose, along with normal blood glucose levels and no other impaired tubular functions."
+        },
+        {
+          "src": "S2",
+          "quote": "SGLT2 is encoded by the solute carrier family 5 member 2 ( SLC5A2 ) gene and has 672 amino acids."
+        },
+        {
+          "src": "S2",
+          "quote": "Mutations in the solute carrier family 5 member 2 (SLC5A2) gene, which encodes sodium‑glucose cotransporter 2 (SGLT2), have been reported to be responsible for the disease."
+        }
+      ]
+    },
+    {
+      "text": "The condition is usually benign and does not require specific therapy. Most people have no serious symptoms, though some may experience increased urination, dehydration, or urinary tract infections, especially in severe cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In general, FRG is a benign condition that does not require any specific therapy."
+        },
+        {
+          "src": "S2",
+          "quote": "In the majority of affected individuals, the condition causes no apparent symptoms or serious effects associated with the excessive urinary excretion of glucose, such as polyuria or enuresis."
+        },
+        {
+          "src": "S2",
+          "quote": "Various other manifestations, such as episodic dehydration and starvation ketosis, and an increased incidence of urinary tract or genital infection, have also been observed in cases of severe FRG."
+        }
+      ]
+    },
+    {
+      "text": "A review of the literature found 86 different mutations associated with the condition. The inheritance pattern is complex, and may be best described as co-dominant with incomplete penetrance, meaning not everyone with a mutation shows symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In total, 86 mutations of the SLC5A2 gene have been reported to be associated with FRG."
+        },
+        {
+          "src": "S2",
+          "quote": "However, studies have demonstrated that the inheritance of FRG may best be described as co-dominant with incomplete penetrance."
+        },
+        {
+          "src": "S2",
+          "quote": "Not all individuals with heterozygous SLC5A2 variants exhibit glucosuria; this highlights the issue of penetrance."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Blood sugar levels remain normal in people with this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Familial renal glucosuria (FRG) is a rare condition that involves isolated glucosuria despite normal blood glucose levels."
+        }
+      ],
+      "value": "Normal"
+    },
+    {
+      "text": "The condition is caused by changes in the SLC5A2 gene, which makes the SGLT2 protein.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mutations in the solute carrier family 5 member 2 (SLC5A2) gene, which encodes sodium‑glucose cotransporter 2 (SGLT2), have been reported to be responsible for the disease."
+        }
+      ],
+      "value": "SLC5A2 gene"
+    },
+    {
+      "text": "Most people with this condition do not need specific medical treatment because it is usually mild.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In general, FRG is a benign condition that does not require any specific therapy."
+        }
+      ],
+      "value": "No specific therapy"
+    },
+    {
+      "text": "Severe cases can lead to dehydration and urinary tract infections.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Various other manifestations, such as episodic dehydration and starvation ketosis, and an increased incidence of urinary tract or genital infection, have also been observed in cases of severe FRG."
+        }
+      ],
+      "value": "Dehydration and infections"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the SLC5A2 gene can affect the SGLT2 protein, which is responsible for reabsorbing sugar in the kidney.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mutations in the solute carrier family 5 member 2 (SLC5A2) gene, which encodes sodium‑glucose cotransporter 2 (SGLT2), have been reported to be responsible for the disease."
+        },
+        {
+          "src": "S2",
+          "quote": "The ability of the kidney to reabsorb glucose principally involves the lower-affinity high-capacity sodium-glucose cotransporter 2 (SGLT2), which is located in the proximal convoluted tubule segment S1 and has a Na + -glucose coupling ratio of 1:1."
+        }
+      ]
+    },
+    {
+      "text": "The SGLT2 protein does not work properly, so the kidney cannot reabsorb sugar as well.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Familial renal glucosuria [FRG; Online Mendelian Inheritance in Man ( https://www.omim.org ) no. 233100] is a hereditary kidney disease characterized by persistent glucosuria due to a reduction in the renal tubular reuptake of glucose, along with normal blood glucose levels and no other impaired tubular functions."
+        },
+        {
+          "src": "S2",
+          "quote": "SGLT2 is encoded by the solute carrier family 5 member 2 ( SLC5A2 ) gene and has 672 amino acids."
+        },
+        {
+          "src": "S2",
+          "quote": "Mutations in the solute carrier family 5 member 2 (SLC5A2) gene, which encodes sodium‑glucose cotransporter 2 (SGLT2), have been reported to be responsible for the disease."
+        }
+      ]
+    },
+    {
+      "text": "Sugar builds up in the urine, which can pull water with it and cause more frequent urination.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Further characterization revealed osmotic diuresis due to massive glycosuria without hyperglycemia."
+        }
+      ]
+    },
+    {
+      "text": "In severe cases, this can lead to dehydration or infections, but blood sugar levels stay normal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Various other manifestations, such as episodic dehydration and starvation ketosis, and an increased incidence of urinary tract or genital infection, have also been observed in cases of severe FRG."
+        }
+      ]
+    }
+  ],
+  "ages": [],
+  "body": [
+    {
+      "text": "The kidneys are the main part of the body affected. They lose the ability to reabsorb sugar, leading to sugar in the urine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Familial renal glucosuria [FRG; Online Mendelian Inheritance in Man ( https://www.omim.org ) no. 233100] is a hereditary kidney disease characterized by persistent glucosuria due to a reduction in the renal tubular reuptake of glucose, along with normal blood glucose levels and no other impaired tubular functions."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney"
+    },
+    {
+      "text": "The large amount of sugar in the urine can pull water with it, which may lead to dehydration.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Various other manifestations, such as episodic dehydration and starvation ketosis, and an increased incidence of urinary tract or genital infection, have also been observed in cases of severe FRG."
+        },
+        {
+          "src": "S3",
+          "quote": "Further characterization revealed osmotic diuresis due to massive glycosuria without hyperglycemia."
+        }
+      ],
+      "part": "Fluid balance",
+      "name": "Fluid balance"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made by finding sugar in the urine while blood sugar levels are normal. Genetic testing of the SLC5A2 gene can be used to identify the cause.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The patient was observed to exhibit glucosuria in the absence of hyperglycemia at the age of 1 year and 9 months, following an initial urine test."
+        },
+        {
+          "src": "S2",
+          "quote": "Genetic testing of the SLC5A2 gene was conducted in a Chinese family with FRG."
+        },
+        {
+          "src": "S2",
+          "quote": "A novel compound heterozygous mutation (c.514T>C, p.W172R; c.1540C>T, p.P514S) of the SLC5A2 gene in a Chinese child with FRG was identified."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed if urine sugar levels change. Not everyone with a gene change shows sugar in their urine, which can make diagnosis tricky.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Specifically, a diagnosis of FRG depends on the detection of urine glucose levels, thus it may be missed due to alterations in the urine glucose level."
+        },
+        {
+          "src": "S2",
+          "quote": "Not all individuals with heterozygous SLC5A2 variants exhibit glucosuria; this highlights the issue of penetrance."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Most people with this condition do not need specific medical treatment. The condition is usually mild and does not cause serious problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In general, FRG is a benign condition that does not require any specific therapy."
+        }
+      ],
+      "name": "No specific therapy",
+      "use": "General management",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in a complex way, often described as co-dominant with incomplete penetrance. This means that not everyone who inherits a gene change will show symptoms. Parents may carry a change without having sugar in their urine themselves.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, studies have demonstrated that the inheritance of FRG may best be described as co-dominant with incomplete penetrance."
+        },
+        {
+          "src": "S2",
+          "quote": "The parents of the proband in the present study carried missense mutations at different locations in terms of SLC5A2 cDNA position, but neither of them had history of glucosuria."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm this diagnosis?",
+        "Could this be mistaken for another condition?",
+        "How often should urine sugar be checked?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "Should other family members be tested?",
+        "What are the chances of passing this to my children?",
+        "Can a carrier have no symptoms?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "Do I need to change my diet or fluid intake?",
+        "What should I do if I feel very thirsty or dehydrated?",
+        "Is it safe to exercise normally?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how some of the gene changes affect the SGLT2 protein.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The mechanism whereby the p.W172R and p.P514S mutations impair SGLT2 function, in addition to the exact mechanism of abnormal glucose transport in FRG, requires further investigation."
+        }
+      ]
+    }
+  ]
+}

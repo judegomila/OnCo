@@ -1,0 +1,339 @@
+{
+  "orpha": "3463",
+  "slug": "wolfram-syndrome",
+  "name": "Wolfram syndrome",
+  "synonyms": [
+    "Arginine vasopressin deficiency- diabetes mellitus-optic atrophy-deafness syndrome",
+    "Arginine vasopressin deficiency- diabetes mellitus-optic atrophy-hearing loss syndrome",
+    "DIDMOAD syndrome",
+    "Diabetes insipidus-diabetes mellitus-optic atrophy-deafness syndrome",
+    "Diabetes insipidus-diabetes mellitus-optic atrophy-hearing loss syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3463",
+      "url": "https://www.orpha.net/en/disease/detail/3463",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Urano 2016: Wolfram Syndrome: Diagnosis, Management, and Treatment",
+      "url": "https://doi.org/10.1007/s11892-015-0702-6",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Frontino 2025: SID/SIEDP expert consensus on optimizing clinical strategies for early detection and management of wolfram syndrome",
+      "url": "https://doi.org/10.1007/s40618-024-02495-z",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Zhang 2023: Clinical management and obstetric outcome in WFS1 Wolfram syndrome spectrum disorder: A case report and literature review",
+      "url": "https://doi.org/10.1016/j.tjog.2022.12.011",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Esteban-Bueno 2026: Pregnancy and Peripartum Multidisciplinary Management in Wolfram Syndrome Type 1: A Case Report",
+      "url": "https://doi.org/10.3390/diagnostics16081117",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Pallotta 2019: Wolfram syndrome, a rare neurodegenerative disease: from pathogenesis to future treatment perspectives",
+      "url": "https://doi.org/10.1186/s12967-019-1993-1",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Wolfram syndrome is a rare genetic condition that can cause diabetes, a problem where the body makes too much urine, damage to the nerves that carry sight, hearing loss, and nerve damage in the brain. It is passed down in families in an autosomal recessive way.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Wolfram syndrome is a rare genetic disorder characterized by juvenile-onset diabetes mellitus, diabetes insipidus, optic nerve atrophy, hearing loss, and neurodegeneration."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The outlook for this condition is generally poor. Most patients die young because of severe neurological problems, such as difficulty swallowing and speaking (bulbar dysfunction) and brain damage (organic brain syndrome). The median age at death is about 30 years (ranging from 25 to 49). The severity of the condition can be linked to the type of genetic changes present. Changes that stop the gene from making a protein (nonsense and frameshift variants) are often linked to more severe symptoms and an earlier start of diabetes and optic nerve damage than other types of changes (missense variants).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The prognosis of the WFS is primarily related to the severity of the neurological symptoms. Unfortunately, it is generally poor, with most patients experiencing premature death due to severe neurological disabilities such as bulbar dysfunction and organic brain syndrome."
+        },
+        {
+          "src": "S3",
+          "quote": "The median age at death is approximately 30 years (25–49 years)."
+        },
+        {
+          "src": "S3",
+          "quote": "The presence of nonsense and frameshift variants correlates with more severe phenotypic presentations than the presence of missense variants and is correlated with an earlier onset of DM and OA in patients carrying two nonsense/frameshift variants than in those carrying none or 1 nonsense/frameshift variant."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Wolfram syndrome is a rare genetic condition that affects multiple body systems, including the pancreas, eyes, ears, and brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Wolfram syndrome is a rare genetic disorder characterized by juvenile-onset diabetes mellitus, diabetes insipidus, optic nerve atrophy, hearing loss, and neurodegeneration."
+        }
+      ],
+      "value": "Rare multisystem disorder"
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern, meaning a child must inherit two copies of the mutated gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Diabetes mellitus is usually the first sign, typically appearing in childhood, followed by optic nerve atrophy and other features.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diabetes mellitus is typically the first manifestation, usually diagnosed around age 6."
+        }
+      ],
+      "value": "Juvenile-onset diabetes"
+    },
+    {
+      "text": "There is currently no cure or treatment that can stop the progression of the disease, so care focuses on managing the individual symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although there are currently no effective treatments that can delay, halt, or reverse the progression of Wolfram syndrome, the use of careful clinical monitoring and supportive care can relieve the debilitating symptoms."
+        }
+      ],
+      "value": "No specific cure"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Brain stem atrophy can lead to central apnea, a condition where breathing stops, which is a serious and potentially life-threatening complication.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Brain stem atrophy is a prominent feature that often results in death secondary to central apnea."
+        }
+      ],
+      "sign": "Breathing pauses or difficulty breathing"
+    },
+    {
+      "text": "If problems with the urinary tract are not found and treated early, the risk of serious infections and kidney failure (either sudden or long-term) can increase.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Delayed diagnosis and treatment of urinary tract issues can increase the risk of severe infections and acute and chronic renal failure."
+        }
+      ],
+      "sign": "Fever, pain, or changes in urine output"
+    }
+  ],
+  "how": [],
+  "ages": [
+    {
+      "text": "Damage to the optic nerve, which causes a loss of color vision and side vision, usually follows around age 11.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Optic nerve atrophy, marked by loss of color vision and peripheral vision, follows around age 11."
+        }
+      ],
+      "age": "Childhood (around age 11)",
+      "title": "Vision loss"
+    },
+    {
+      "text": "More than 60% of patients develop neurological problems. The most common of these are issues with balance and coordination (ataxia), which usually start in early adulthood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "More than 60 % of patients with Wolfram syndrome develop neurological manifestations, most commonly presenting as problems with balance and coordination (ataxia) beginning in early adulthood."
+        }
+      ],
+      "age": "Early adulthood",
+      "title": "Neurological symptoms"
+    }
+  ],
+  "body": [],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [
+    {
+      "text": "Wolfram syndrome type 2 (WFS2) can be distinguished from type 1 (WFS1) by the absence of diabetes insipidus and the presence of upper intestinal ulcers and defective platelet aggregation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Their clinical phenotype differs from patients carrying WFS1 mutations for the absence of diabetes insipidus and for the presence of upper intestinal ulcers and defective platelet aggregation, suggesting that there are different and overlapping functions of WFS1 and WFS 2."
+        }
+      ],
+      "name": "Wolfram syndrome type 2"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Insulin is used to manage the insulin-dependent diabetes mellitus that is a hallmark of the condition. Management follows standard clinical practices for insulin-dependent diabetes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Insulin-dependent Diabetes Mellitus (DM) Follow standard clinical practices for managing insulin-dependent DM"
+        }
+      ],
+      "name": "Insulin",
+      "use": "Diabetes mellitus",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Desmopressin is used to treat central diabetes insipidus. Dose escalation should be done carefully because it may cause hyponatremia (low sodium levels in the blood).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The dose escalation of desmopressin for the treatment of diabetes insipidus should be carefully done because demopressin may cause hyponatremia."
+        }
+      ],
+      "name": "Desmopressin",
+      "use": "Diabetes insipidus",
+      "watch": "Hyponatremia",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Pregnancy in Wolfram syndrome is considered high-risk due to the combination of endocrine, urologic, and neurologic comorbidities. However, successful pregnancies have been reported with careful multidisciplinary management.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Pregnancy in WS1 represents a high-risk clinical scenario because of the coexistence of endocrine, urologic, and neurologic comorbidities, while published evidence on peripartum management remains limited."
+        },
+        {
+          "src": "S6",
+          "quote": "This rare case had a good maternal and infant outcome under multidisciplinary management."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Anxiety and depression are commonly seen in people with Wolfram syndrome. A consultation with a psychiatrist is recommended, and these conditions are treatable in the standard way.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Anxiety and depression are commonly seen. Psychosis is seen in some patients but not very common. A consultation with a psychiatrist is recommended. Anxiety and depression are treatable in standard way."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Physical therapy can help maintain strength, balance, and coordination, which are essential for daily activities. Occupational therapy can assist in adapting daily tasks.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Physical therapy can help maintain strength, balance, and coordination, essential for daily activities"
+        },
+        {
+          "src": "S3",
+          "quote": "Occupational therapy assists patients in adapting daily tasks, making activities like dressing, eating, and writing easier and more manageable"
+        }
+      ],
+      "title": "Movement and daily living"
+    },
+    {
+      "text": "A plan made for each child’s own needs may help. It can include extra teaching support, changed learning materials, and more time in exams.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "An individualized education plan tailored to specific needs can benefit children. This may include special education services, modified materials, and extended exam time"
+        }
+      ],
+      "title": "School"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the median age at death?",
+      "a": {
+        "text": "The median age at death is approximately 30 years.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "The median age at death is approximately 30 years (25–49 years)."
+          }
+        ]
+      },
+      "b": {
+        "text": "Death occurs at the median age of 39 years.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "Prognosis is poor, death occurs at the median age of 39 years with a major cause represented by respiratory failure as a consequence of brain stem atrophy and neurodegeneration."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic mutation, and what does it mean for the likely progression of the disease?",
+        "Which specialists should be involved in the care team, and how often should we see them?",
+        "What are the most important early signs of complications we should watch for at home?"
+      ]
+    },
+    {
+      "when": "During ongoing care",
+      "qs": [
+        "How are we managing the risk of kidney damage from bladder dysfunction?",
+        "What are the best ways to support my child's education and social development given their vision and hearing changes?",
+        "How can we best support my child's mental health and emotional well-being?"
+      ]
+    },
+    {
+      "when": "For family planning",
+      "qs": [
+        "What are the risks of pregnancy for someone with Wolfram syndrome, and how would they be managed?",
+        "What are the options for genetic testing for my siblings or future children?",
+        "What support is available for the family, both emotionally and practically?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet clear how much brain and nerve damage happens in Wolfram syndrome. Doctors find out by examining patients and by looking at the body after death.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite the potentially life-threatening neurological complications associated with WFS, the complete extent of neurological damage remains unclear and is determined through clinical assessments and post-mortem analyses."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet clear if Wolfram syndrome and Wolfram-like syndrome are two separate diseases with different ways of passing from parent to child, or if they are the same condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It remains unclear whether they represent distinct disease entities with different inheritance patterns or if they fall within the same condition, which may segregate in a recessive manner but exhibit reduced penetrance in heterozygous carriers."
+        }
+      ]
+    },
+    {
+      "text": "The underlying causes of hypogonadism in Wolfram syndrome, whether hypogonadotropic or hypergonadotropic, remain unclear.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The underlying causes of hypogonadism in WFS, whether hypogonadotropic or hypergonadotropic, remain unclear"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "orpha": "98759",
+  "slug": "spinocerebellar-ataxia-type-17",
+  "name": "Spinocerebellar ataxia type 17",
+  "synonyms": [
+    "HDL4",
+    "Huntington disease-like 4",
+    "SCA17"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:98759",
+      "url": "https://www.orpha.net/en/disease/detail/98759",
+      "kind": "orphanet"
+    },
+    "S9": {
+      "label": "Adhikari 2024: Clinical diagnosis and management of spinocerebellar ataxia in a resource-constrained setting: a case report from Eastern Nepal",
+      "url": "https://doi.org/10.1097/ms9.0000000000002654",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Toyoshima 2018: Spinocerebellar Ataxia Type 17 (SCA17)",
+      "url": "https://doi.org/10.1007/978-3-319-71779-1_10",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Cui 2017: Genetically modified rodent models of SCA17",
+      "url": "https://doi.org/10.1002/jnr.23984",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Davidenko 2025: Molecular Mechanisms of Spinocerebellar Ataxia Type 17",
+      "url": "https://doi.org/10.1007/s12035-024-04645-z",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Klockgether 2019: Spinocerebellar ataxia",
+      "url": "https://doi.org/10.1038/s41572-019-0074-3",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Sullivan 2019: Spinocerebellar ataxia: an update",
+      "url": "https://doi.org/10.1007/s00415-018-9076-4",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Spinocerebellar ataxia type 17 is an inherited condition that damages the nervous system. It causes a gradual loss of balance and coordination, along with changes in thinking. It is caused by a repeat expansion in the TBP gene.",
+    "evidence": [
+      {
+        "src": "S12",
+        "quote": "Spinocerebellar ataxia type 17 (SCA17) is a hereditary neurodegenerative disorder characterized by progressive motor and cognitive decline, leading to severe disability and death. SCA17 is caused by a CAG repeat expansion mutation in the TBP gene, resulting in the production of an abnormally long polyglutamine tract, which classifies it as a polyglutamine disorder."
+      },
+      {
+        "src": "S1",
+        "quote": "Spinocerebellar ataxia type 17. ORPHA:98759. Also called: HDL4; Huntington disease-like 4; SCA17. Genes: TBP. Age of onset: All ages. Inheritance: Autosomal dominant."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Spinocerebellar ataxia type 17 (SCA17) is a hereditary neurodegenerative disorder caused by a CAG repeat expansion in the TBP gene. It is classified as a polyglutamine disorder. The condition is characterized by a complex and variable clinical phenotype that can overlap with Huntington's disease.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Spinocerebellar ataxia type 17 (SCA17) is a hereditary neurodegenerative disorder characterized by progressive motor and cognitive decline, leading to severe disability and death. SCA17 is caused by a CAG repeat expansion mutation in the TBP gene, resulting in the production of an abnormally long polyglutamine tract, which classifies it as a polyglutamine disorder."
+        },
+        {
+          "src": "S10",
+          "quote": "In 1999, a polyglutamine expansion was identified in the transcription factor TATA-binding protein (TBP) in a patient with ataxia with negative family history. Subsequently, CAG/CAA repeat expansions in the TBP gene were identified in families with spinocerebellar ataxia (SCA), establishing this repeat expansion as the underlying mutation in SCA type 17 (SCA17). There are several characteristic differences between SCA17 and other polyglutamine diseases. First, SCA17 shows a complex and variable clinical phenotype, in some cases overlapping that of Huntington's disease."
+        }
+      ]
+    },
+    {
+      "text": "The clinical presentation of SCA17 is highly variable. Common features include cerebellar ataxia, gait disturbance, and cognitive decline. However, patients may also present with psychiatric symptoms, parkinsonism, dystonia, chorea, and spasticity.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Ataxia: Very frequent (99-80%). Gait disturbance: Very frequent (99-80%). Torticollis: Frequent (79-30%). Blepharospasm: Frequent (79-30%). Atypical behavior: Frequent (79-30%). Spasticity: Frequent (79-30%). Mental deterioration: Frequent (79-30%). Cerebellar atrophy: Frequent (79-30%). Parkinsonism: Frequent (79-30%). Dystonia: Frequent (79-30%). Rigidity: Frequent (79-30%). Chorea: Frequent (79-30%)."
+        },
+        {
+          "src": "S11",
+          "quote": "Spinocerebellar ataxia type 17 (SCA17) is a type of autosomal dominant cerebellar ataxia (ADCA) characterized by variable manifestations, including cerebellar ataxia, dementia, and psychiatric symptoms."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis of SCA17 can be particularly challenging due to the narrow gap between normal and abnormal repeat numbers in the TBP gene. This makes it difficult to determine a clear cutoff value for pathologic CAG repeat numbers. Additionally, non-penetrance can occur, further complicating diagnosis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "And thirdly, SCA17 patients often have diagnostic problems that may arise from non-penetrance. Because the gap between normal and abnormal repeat numbers is very narrow, it is difficult to determine a cutoff value for pathologic CAG repeat number in SCA17."
+        }
+      ]
+    },
+    {
+      "text": "Currently, there is no effective treatment for SCA17. Management is focused on symptomatic relief and supportive care, including physiotherapy, occupational therapy, and speech therapy. Research into the molecular mechanisms of SCA17 is ongoing, with the TBP mutation providing a valuable model for studying polyglutamine-related neurodegeneration.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "At present, there is no effective treatment for SCA17, and existing therapies provide only symptomatic relief. While the exact pathogenic mechanisms of SCA17 remain unclear, the TBP mutation affects a well-characterized transcription factor, making it an ideal model for studying polyglutamine-related neurodegeneration."
+        },
+        {
+          "src": "S13",
+          "quote": "As there is currently no treatment to slow or halt SCAs (many SCAs lead to premature death), the clinical care of patients with SCA focuses on managing the symptoms through physiotherapy, occupational therapy and speech therapy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: TBP."
+        }
+      ],
+      "value": "TBP"
+    },
+    {
+      "text": "Most common symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ataxia: Very frequent (99-80%). Gait disturbance: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Ataxia and gait disturbance"
+    },
+    {
+      "text": "Prevalence in the UK",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, United Kingdom: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A CAG repeat expansion occurs in the TBP gene. This leads to the production of an abnormally long polyglutamine tract.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "SCA17 is caused by a CAG repeat expansion mutation in the TBP gene, resulting in the production of an abnormally long polyglutamine tract, which classifies it as a polyglutamine disorder."
+        }
+      ]
+    },
+    {
+      "text": "The abnormal protein causes progressive motor and cognitive decline.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Spinocerebellar ataxia type 17 (SCA17) is a hereditary neurodegenerative disorder characterized by progressive motor and cognitive decline, leading to severe disability and death. SCA17 is caused by a CAG repeat expansion mutation in the TBP gene, resulting in the production of an abnormally long polyglutamine tract, which classifies it as a polyglutamine disorder."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms such as ataxia, gait disturbance, and cognitive changes are common in SCA17.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ataxia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gait disturbance: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Mental deterioration: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "SCA17 can onset at all ages, though the specific age of onset can vary between individuals.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Ataxia and gait disturbance are very frequent features of SCA17. Cerebellar atrophy is a frequent finding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ataxia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gait disturbance: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebellar atrophy: Frequent (79-30%)."
+        }
+      ],
+      "part": "Cerebellum",
+      "name": "Cerebellar involvement"
+    },
+    {
+      "text": "Cognitive decline, psychiatric symptoms, and other neurological signs such as spasticity and dystonia are frequent features of SCA17.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Mental deterioration: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Atypical behavior: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Spasticity: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dystonia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Cognitive and psychiatric involvement"
+    },
+    {
+      "text": "Movement disorders such as parkinsonism, rigidity, and chorea are frequent features of SCA17.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Parkinsonism: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Rigidity: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Chorea: Frequent (79-30%)."
+        }
+      ],
+      "part": "Basal ganglia",
+      "name": "Movement disorders"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis of SCA17 involves genetic testing for the CAG repeat expansion in the TBP gene. The small gap between normal and abnormal repeat numbers can make interpretation difficult.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Subsequently, CAG/CAA repeat expansions in the TBP gene were identified in families with spinocerebellar ataxia (SCA), establishing this repeat expansion as the underlying mutation in SCA type 17 (SCA17)."
+        },
+        {
+          "src": "S10",
+          "quote": "Because the gap between normal and abnormal repeat numbers is very narrow, it is difficult to determine a cutoff value for pathologic CAG repeat number in SCA17."
+        }
+      ]
+    },
+    {
+      "text": "The variable phenotype of SCA17 can overlap with Huntington's disease.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "SCA17 shows a complex and variable clinical phenotype, in some cases overlapping that of Huntington's disease."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "SCA17 can be mistaken for Huntington's disease due to overlapping clinical features.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "SCA17 shows a complex and variable clinical phenotype, in some cases overlapping that of Huntington's disease."
+        }
+      ],
+      "name": "Huntington's disease"
+    },
+    {
+      "text": "Other spinocerebellar ataxias may also be considered in the differential diagnosis, as they share features such as ataxia. Genetic testing is needed to distinguish between subtypes.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The spinocerebellar ataxias (SCAs) are a genetically heterogeneous group of autosomal dominantly inherited progressive disorders, the clinical hallmark of which is loss of balance and coordination accompanied by slurred speech; onset is most often in adult life. Genetically, SCAs are grouped as repeat expansion SCAs, such as SCA3/Machado-Joseph disease (MJD), and rare SCAs that are caused by non-repeat mutations, such as SCA5."
+        },
+        {
+          "src": "S14",
+          "quote": "The Spinocerebellar ataxias (SCA) are a subset of hereditary cerebellar ataxias that are autosomal dominantly transmitted. They are progressive neurodegenerative diseases that share the clinical features of ataxia, which arise from the progressive degeneration of the cerebellum but can also affect other connected regions, including the brain stem. They are a highly heterogenous group of disorders with a complex genotype–phenotype spectrum; many SCAs are caused by CAG nucleotide repeat expansions that encode polyglutamine, and therefore, involve the toxic polyglutamine protein (polyQ) (Fig. )."
+        },
+        {
+          "src": "S9",
+          "quote": "Conclusive diagnosis can be made only with genetic testing, however neuroimaging, using computed tomography (CT) and the types of symptoms seen in affected family members, the age(s) of disease onset, progression and severity of symptoms can be used to assess SCA ."
+        }
+      ],
+      "name": "Other spinocerebellar ataxias"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "There is no disease-modifying treatment for SCA17. Management is focused on symptomatic relief.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "At present, there is no effective treatment for SCA17, and existing therapies provide only symptomatic relief."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "Symptomatic relief",
+      "watch": "No disease modification",
+      "standing": "In use"
+    },
+    {
+      "text": "Physiotherapy, occupational therapy, and speech therapy are used to manage symptoms.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "the clinical care of patients with SCA focuses on managing the symptoms through physiotherapy, occupational therapy and speech therapy."
+        }
+      ],
+      "name": "Rehabilitation therapies",
+      "use": "Symptom management",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "SCA17 is inherited in an autosomal dominant pattern, meaning that one copy of the mutated gene is sufficient to cause the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "People with spinocerebellar ataxia type 17 often have trouble getting a diagnosis. This can happen because the gene change does not always cause the disease.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "SCA17 patients often have diagnostic problems that may arise from non-penetrance."
+        }
+      ],
+      "q": "What are the implications for family members?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with SCA17 may experience difficulties with daily activities due to progressive ataxia and cognitive changes.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Spinocerebellar ataxia type 17 (SCA17) is a hereditary neurodegenerative disorder characterized by progressive motor and cognitive decline, leading to severe disability and death."
+        }
+      ],
+      "title": "Daily living"
+    },
+    {
+      "text": "Psychiatric symptoms such as atypical behavior and mental deterioration are frequent features of SCA17.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Atypical behavior: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Mental deterioration: Frequent (79-30%)."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific genetic tests are available to confirm SCA17?",
+        "How reliable is the genetic testing for SCA17, given the narrow repeat range?",
+        "What are the signs that might suggest SCA17 in a family member?"
+      ]
+    },
+    {
+      "when": "Management",
+      "qs": [
+        "What supportive therapies are recommended for managing ataxia and cognitive symptoms?",
+        "Are there any clinical trials for SCA17 that my family member could join?",
+        "How can we best support mental health and emotional well-being?"
+      ]
+    },
+    {
+      "when": "Family planning",
+      "qs": [
+        "What are the chances of passing the condition to future children?",
+        "Is genetic counseling available for our family?",
+        "What are the options for prenatal or preimplantation genetic testing?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact pathogenic mechanisms of SCA17 remain unclear. However, the TBP mutation provides a model for studying polyglutamine-related neurodegeneration.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "While the exact pathogenic mechanisms of SCA17 remain unclear, the TBP mutation affects a well-characterized transcription factor, making it an ideal model for studying polyglutamine-related neurodegeneration."
+        }
+      ]
+    },
+    {
+      "text": "A clear cutoff value for pathologic CAG repeat numbers in SCA17 has not been established. This is because the gap between normal and abnormal repeats is very narrow.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Because the gap between normal and abnormal repeat numbers is very narrow, it is difficult to determine a cutoff value for pathologic CAG repeat number in SCA17."
+        }
+      ]
+    }
+  ]
+}

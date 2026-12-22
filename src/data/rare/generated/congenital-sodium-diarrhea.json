@@ -1,0 +1,345 @@
+{
+  "orpha": "103908",
+  "slug": "congenital-sodium-diarrhea",
+  "name": "Congenital sodium diarrhea",
+  "synonyms": [
+    "CSD",
+    "NHE3 deficiency",
+    "Na-H exchanger 3 deficiency",
+    "Non-syndromic congenital sodium diarrhea",
+    "Sodium/proton exchanger-3 deficiency"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:103908",
+      "url": "https://www.orpha.net/en/disease/detail/103908",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Thorvilson 2023: Successful therapy for congenital sodium diarrhea by enteral management: A case report",
+      "url": "https://doi.org/10.1016/j.nut.2023.112096",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Janecke 2016: Congenital Sodium Diarrhea: A Form of Intractable Diarrhea, With a Link to Inflammatory Bowel Disease",
+      "url": "https://doi.org/10.1097/mpg.0000000000001139",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Xiang 2026: Prenatal Diagnosis of Non-Syndromic Congenital Sodium Diarrhea by Serial Ultrasonography and Whole-Exome Sequencing: A Case Report and Brief Review",
+      "url": "https://doi.org/10.1111/jog.70306",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Congenital sodium diarrhea is a rare bowel condition that causes diarrhea from before birth. The gut loses too much sodium.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "CSD refers to an intractable diarrhea of intrauterine onset with high fecal sodium loss."
+      },
+      {
+        "src": "S1",
+        "quote": "Congenital sodium diarrhea. ORPHA:103908. Also called: CSD; NHE3 deficiency; Na-H exchanger 3 deficiency; Non-syndromic congenital sodium diarrhea; Sodium/proton exchanger-3 deficiency."
+      },
+      {
+        "src": "S4",
+        "quote": "Congenital sodium diarrhea (CSD) is a rare inherited enteropathy."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "There are two main forms of the condition. The non-syndromic form is caused by changes in the GUCY2C or SLC9A3 genes. The syndromic form is linked to the SPINT2 gene and can include blockages in the nose and bowel, as well as problems with the eyes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A syndromic form of CSD features choanal and intestinal atresias as well as recurrent corneal erosions. Small bowel histology frequently detects an epithelial \"tufting\" dysplasia. It is autosomal recessively inherited, and caused by SPINT2 mutations."
+        },
+        {
+          "src": "S3",
+          "quote": "The nonsyndromic form of CSD can be caused by dominant activating mutations in GUCY2C, encoding intestinal receptor guanylate cyclase C (GC-C), and by autosomal recessive SLC9A3 loss-of-function mutations."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can sometimes be made before birth using ultrasound scans and genetic testing of the amniotic fluid. Some children may also develop inflammatory bowel disease later on.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Whole-exome sequencing (WES) on amniotic fluid identified compound heterozygous pathogenic variants in the SLC9A3 gene, confirming the diagnosis."
+        },
+        {
+          "src": "S3",
+          "quote": "A number of patients with GUCY2C and SLC9A3 mutations developed inflammatory bowel disease."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on replacing the fluids and salts the body loses. In one case, a baby was first treated with intravenous fluids, then moved to feeds through the mouth, which helped avoid long-term use of a drip.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The infant was initially treated with PN to maintain fluid, nutrient, and electrolyte status, but was subsequently transitioned to full enteral feeds, showing improvement in symptoms."
+        },
+        {
+          "src": "S2",
+          "quote": "This case demonstrated the ability to maintain electrolyte levels in a patient through enteral means while avoiding long-term use of intravenous access."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Before birth or in the newborn period"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: GUCY2C, SLC9A3."
+        }
+      ],
+      "value": "GUCY2C and SLC9A3"
+    },
+    {
+      "text": "Main symptom",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CSD refers to an intractable diarrhea of intrauterine onset with high fecal sodium loss."
+        }
+      ],
+      "value": "Intractable diarrhea"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in a gene means the bowel does not work as it should.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CDDs arise from alterations in the transport of nutrients and electrolytes across the intestinal mucosa, from enterocyte and enteroendocrine cell differentiation and/or polarization defects, and from the modulation of the intestinal immune response."
+        },
+        {
+          "src": "S3",
+          "quote": "The nonsyndromic form of CSD can be caused by dominant activating mutations in GUCY2C, encoding intestinal receptor guanylate cyclase C (GC-C), and by autosomal recessive SLC9A3 loss-of-function mutations."
+        }
+      ]
+    },
+    {
+      "text": "The gut loses too much sodium and water into the bowel.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CSD refers to an intractable diarrhea of intrauterine onset with high fecal sodium loss."
+        }
+      ]
+    },
+    {
+      "text": "This causes diarrhea, which can start while the baby is still in the womb.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Projectile meconium expulsion at 28 weeks and 6 days confirmed intrauterine diarrhea."
+        }
+      ]
+    },
+    {
+      "text": "The diarrhea can lead to imbalances in the body's salts.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Congenital sodium diarrhea (CSD) is a rare disorder causing electrolyte imbalances due to excessive diarrhea."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: The condition can start in the womb, sometimes causing too much fluid around the baby.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Serial ultrasounds from 22 weeks and 5 days to 28 weeks and 6 days revealed progressive rectal dilation (0.80-1.86 cm), rectal hyperperistalsis, evolving small bowel dilation with a \"honeycomb\" pattern and polyhydramnios."
+        }
+      ],
+      "age": "Before birth",
+      "title": "In the womb"
+    },
+    {
+      "text": "At birth: Babies are born with severe diarrhea, a swollen tummy, and signs of dehydration.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The aim of this study was to report a neonate who showed common symptoms of CSD, including a distended abdomen, large amounts of clear, yellow fluid draining from the rectum, dehydration, and electrolyte abnormalities."
+        }
+      ],
+      "age": "At birth",
+      "title": "Newborn"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main problem is in the bowel, which loses too much sodium and water, leading to severe diarrhea.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CSD refers to an intractable diarrhea of intrauterine onset with high fecal sodium loss."
+        }
+      ],
+      "part": "Bowel",
+      "name": "Gut"
+    },
+    {
+      "text": "The loss of fluid and salt can affect the whole body, causing changes in the levels of salts in the blood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Congenital sodium diarrhea (CSD) is a rare disorder causing electrolyte imbalances due to excessive diarrhea."
+        }
+      ],
+      "part": "Whole body",
+      "name": "Fluids and salts"
+    },
+    {
+      "text": "In the syndromic form, there can be blockages in the nose and problems with the surface of the eyes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A syndromic form of CSD features choanal and intestinal atresias as well as recurrent corneal erosions."
+        }
+      ],
+      "part": "Eyes and nose",
+      "name": "Syndromic features"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition can be found before birth using ultrasound scans that look for changes in the bowel and too much fluid around the baby.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Serial ultrasounds from 22 weeks and 5 days to 28 weeks and 6 days revealed progressive rectal dilation (0.80-1.86 cm), rectal hyperperistalsis, evolving small bowel dilation with a \"honeycomb\" pattern and polyhydramnios."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test on the amniotic fluid can confirm the diagnosis by looking for changes in the SLC9A3 gene. After birth, a diagnostic gene panel can confirm a change in the GUCY2C gene.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Whole-exome sequencing (WES) on amniotic fluid identified compound heterozygous pathogenic variants in the SLC9A3 gene, confirming the diagnosis."
+        },
+        {
+          "src": "S2",
+          "quote": "A diagnostic gene panel was completed and confirmed heterozygous variant GUCY2C gene associated with autosomal dominant CSD."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for other rare bowel conditions that cause severe diarrhea in babies, known as congenital diarrheal disorders.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Congenital diarrheal disorders (CDDs) represent a group of challenging clinical conditions for pediatricians because of the severity of the presentation and the broad range of possible differential diagnoses."
+        }
+      ],
+      "name": "Other congenital diarrheal disorders"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Intravenous fluids (parenteral nutrition) are used to replace the fluids and salts the body loses, especially in the first year of life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In pediatric literature, common practice for treating CSD includes parenteral nutrition (PN) for fluid, nutrient, and electrolyte support through the first year of the patient's life."
+        }
+      ],
+      "name": "Intravenous fluids",
+      "use": "To replace fluids and salts",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited. The non-syndromic form can be passed down in an autosomal dominant or autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        },
+        {
+          "src": "S3",
+          "quote": "The nonsyndromic form of CSD can be caused by dominant activating mutations in GUCY2C, encoding intestinal receptor guanylate cyclase C (GC-C), and by autosomal recessive SLC9A3 loss-of-function mutations."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Which gene is causing the condition in my child?",
+        "What are the chances of my other children being affected?",
+        "What kind of specialist team should we see?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Can we try to manage the condition with feeds through the mouth?",
+        "How often will we need to check my child's salt levels?",
+        "What are the signs of dehydration we should look for at home?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "Does my child need to be watched for inflammatory bowel disease?",
+        "What can we expect as my child grows up?",
+        "Is there any support for families with this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "A problem with the Na/H antiporter 3 or GC-C proteins may be why some people with this condition also get inflammatory bowel disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Primary Na/H antiporter 3 and GC-C malfunction is implicated as a predisposition for inflammatory bowel disease in subset of patients."
+        }
+      ]
+    }
+  ]
+}

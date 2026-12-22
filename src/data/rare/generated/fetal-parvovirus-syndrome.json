@@ -1,0 +1,615 @@
+{
+  "orpha": "295",
+  "slug": "fetal-parvovirus-syndrome",
+  "name": "Fetal parvovirus syndrome",
+  "synonyms": [
+    "Mother-to-child transmission of parvovirus syndrome",
+    "Parvovirus antenatal infection"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:295",
+      "url": "https://www.orpha.net/en/disease/detail/295",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Simms 2009: Management and outcome of pregnancies with parvovirus B19 infection over seven years in a tertiary fetal medicine unit",
+      "url": "https://doi.org/10.1159/000236149",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Dijkmans 2012: Parvovirus B19 in pregnancy: prenatal diagnosis and management of fetal complications",
+      "url": "https://doi.org/10.1097/gco.0b013e3283505a9d",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Hsu 2007: Prenatal diagnosis and perinatal management of maternal-fetal congenital parvovirus B19 infection",
+      "url": "https://doi.org/10.1016/s1028-4559(08)60014-5",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Creswell 2025: Parvovirus: Conservative management of fetal anemia and hydrops",
+      "url": "https://doi.org/10.1111/aogs.70055",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Olejniczak 2024: Parvovirus B19 Infection in Pregnancy-Course of the Disease, Fetal Complications and Management Tools: A Case Series and Literature Review",
+      "url": "https://doi.org/10.3390/children11091037",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Kielaite 2022: Parvovirus (B19) Infection during Pregnancy: Possible Effect on the Course of Pregnancy and Rare Fetal Outcomes. A Case Report and Literature Review",
+      "url": "https://doi.org/10.3390/medicina58050664",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Enders 2004: Fetal morbidity and mortality after acute human parvovirus B19 infection in pregnancy: prospective evaluation of 1018 cases",
+      "url": "https://doi.org/10.1002/pd.940",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Dickinson 2006: Discordant fetal infection for parvovirus B19 in a dichorionic twin pregnancy",
+      "url": "https://doi.org/10.1375/183242706777591353",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Fetal parvovirus syndrome is a condition where a mother's parvovirus B19 infection passes to her unborn baby. It can cause anaemia. It is not inherited.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Fetal parvovirus syndrome. ORPHA:295. Also called: Mother-to-child transmission of parvovirus syndrome; Parvovirus antenatal infection."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Not applicable."
+      },
+      {
+        "src": "S7",
+        "quote": "Fetal parvovirus infection may result in fetal anemia as the virus via the P blood antigen receptor (globoside) targets red cell precursors that are abundant in the second trimester."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Parvovirus B19 is a common virus that usually causes a mild illness. When a pregnant person is infected, the virus can cross the placenta and infect the fetus. The virus destroys the cells that make red blood cells, which can lead to a severe drop in the baby's blood count.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Parvovirus B19 is a single‐stranded, non‐enveloped DNA virus responsible for erythema infectiosum, a common and usually self‐limiting infection characterized by a facial rash, fever, and arthralgia."
+        },
+        {
+          "src": "S7",
+          "quote": "The virus is typically spread by respiratory droplets but may also be transmitted trans‐placentally following a primary maternal infection during pregnancy."
+        },
+        {
+          "src": "S8",
+          "quote": "Parvovirus B19 infection induces apoptosis in these infected cells. Combined with the short half-life of fetal erythrocytes, this leads to reticulocytopenic fetal anemia."
+        }
+      ]
+    },
+    {
+      "text": "The risk to the baby is highest if the mother is infected before 20 weeks of pregnancy. Most babies who are infected do not develop serious problems and recover on their own.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The risk of hydrops and intrauterine fetal death is significantly higher when maternal seroconversion occurs before 20 weeks of gestation, during the hepatic stage of hematopoiesis as there is significant demand for an increased red cell volume, and erythrocytes are more vulnerable to infection due to their short half‐lives."
+        },
+        {
+          "src": "S8",
+          "quote": "In most cases, fetuses affected by parvovirus B19 are asymptomatic and recover spontaneously."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis involves using ultrasound to monitor the baby. A specific ultrasound measurement called the middle cerebral artery peak systolic velocity (MCA PSV) is used to check for anaemia without needing to take a blood sample from the baby.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Accurate diagnosis using PCR and weekly ultrasound checks ups with Doppler measurement of middle cerebral artery flow velocity up to 20 weeks postexposure may improve detection of fetal disease."
+        },
+        {
+          "src": "S8",
+          "quote": "Measuring the peak systolic velocity (PSV) in the fetal middle cerebral artery (MCA) is a non-invasive diagnostic tool for detecting fetal anemia."
+        }
+      ]
+    },
+    {
+      "text": "If the baby is severely anaemic, the main treatment is an intrauterine transfusion. It carries its own risks. Some centres are now using a conservative approach of close monitoring for selected babies.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Intrauterine transfusion remains the only established therapeutic option for cases of suspected fetal anemia or hydrops but carries risks of fetal loss and procedural-related complications including fetal hemorrhage and exsanguination."
+        },
+        {
+          "src": "S7",
+          "quote": "Our experience emphasizes the potential for a carefully monitored conservative management approach in selected cases of congenital parvovirus infection."
+        }
+      ]
+    },
+    {
+      "text": "There is growing concern that babies who survive severe parvovirus infection and hydrops may have long-term problems with their brain development. Studies have found that some of these children have abnormalities in the cerebellum.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "There is increasing concern that fetuses who recover from severe hydrops and parvovirus infection are at greater risk of long‐term neurodevelopmental disability."
+        },
+        {
+          "src": "S7",
+          "quote": "Small retrospective case series of fetuses with congenital parvovirus requiring at least one IUT have reported cerebral anomalies in up to 26% of cases, predominately affecting the cerebellum including hemorrhage and vermian atrophy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How often the virus passes to the baby",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Transplacental transmission of parvovirus B19 occurs in approximately 17–33% of cases, regardless of whether the maternal infection is symptomatic."
+        }
+      ],
+      "value": "17-33%"
+    },
+    {
+      "text": "How often hydrops develops in infected pregnancies",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The overall risk of hydrops fetalis was 3.9% (40/1018) (95% CI: 2.8, 5.3)."
+        }
+      ],
+      "value": "3.9%"
+    },
+    {
+      "text": "The risk of fetal death if the mother is infected before 20 weeks",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The fetal death rate for those infected within the first 20 weeks of gestation (WG) was 64/579 (11.0%)."
+        }
+      ],
+      "value": "11.0%"
+    },
+    {
+      "text": "The chance of a baby with severe hydrops surviving after a transfusion",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The proportion of fetuses with severe hydrops that survived following fetal transfusions was 11/13 (84.6%)."
+        }
+      ],
+      "value": "84.6%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A pregnant person catches the parvovirus B19 virus, which is typically spread by respiratory droplets.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The virus is typically spread by respiratory droplets but may also be transmitted trans‐placentally following a primary maternal infection during pregnancy."
+        }
+      ]
+    },
+    {
+      "text": "The virus attacks the baby's red blood cell precursors, stopping them from making new blood cells. This causes a severe drop in the baby's haemoglobin, known as anaemia.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Parvovirus B19 infection induces apoptosis in these infected cells. Combined with the short half-life of fetal erythrocytes, this leads to reticulocytopenic fetal anemia."
+        }
+      ]
+    },
+    {
+      "text": "The severe anaemia makes the baby's heart work much harder to pump the thin blood. This can lead to heart failure and fluid leaking into the body's cavities, called hydrops fetalis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Anemia, although transient, can be significant at this fragile stage of hematopoiesis, leading to high‐output cardiac failure and fetal hydrops."
+        }
+      ]
+    },
+    {
+      "text": "The virus usually stops on its own, and the baby's blood count can recover.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In most cases, fetuses affected by parvovirus B19 are asymptomatic and recover spontaneously."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before 20 weeks: This is the highest risk period. The baby's liver is making most of its blood cells, and these cells are very vulnerable to the virus. The risk of hydrops and stillbirth is highest in this time.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The risk of hydrops and intrauterine fetal death is significantly higher when maternal seroconversion occurs before 20 weeks of gestation, during the hepatic stage of hematopoiesis as there is significant demand for an increased red cell volume, and erythrocytes are more vulnerable to infection due to their short half‐lives."
+        }
+      ],
+      "age": "Before 20 weeks",
+      "title": "First and second trimester (before 20 weeks)"
+    },
+    {
+      "text": "After 21 weeks: The risk drops significantly. Infections after this point did not cause severe anaemia in the study.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Seroconversion after 21 weeks did not result in severe fetal anaemia."
+        }
+      ],
+      "age": "After 21 weeks",
+      "title": "Second and third trimester (after 21 weeks)"
+    },
+    {
+      "text": "After birth: Babies who had severe hydrops in the womb may be found to have long-term problems with their brain development as they grow up.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "There is increasing concern that fetuses who recover from severe hydrops and parvovirus infection are at greater risk of long‐term neurodevelopmental disability."
+        }
+      ],
+      "age": "After birth",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The virus causes a severe anaemia by destroying the cells that make red blood cells. It can also be associated with a low platelet count.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Parvovirus B19 infection induces apoptosis in these infected cells. Combined with the short half-life of fetal erythrocytes, this leads to reticulocytopenic fetal anemia."
+        },
+        {
+          "src": "S7",
+          "quote": "There appears to be a significant correlation between the fetal platelet count and hemoglobin concentration, as severely anemic fetuses are more likely to have concomitant thrombocytopenia ( r = 0.67, p < 0.001)."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    },
+    {
+      "text": "The severe anaemia can cause the heart to fail. The virus can also directly infect the heart muscle, causing inflammation (myocarditis) and making the heart weaker.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Anemia, although transient, can be significant at this fragile stage of hematopoiesis, leading to high‐output cardiac failure and fetal hydrops."
+        },
+        {
+          "src": "S7",
+          "quote": "Furthermore, direct myocardial cell infection by parvovirus B19 can elicit viral myocarditis, exacerbating fetal cardiac dysfunction."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Fluid can build up in the abdomen (ascites), around the lungs (hydrothorax), and under the skin (subcutaneous tissue edema). This is part of the condition known as hydrops fetalis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "A common ultrasound finding in fetuses affected by parvovirus B19 is fetal edema, which is associated with a poor prognosis."
+        },
+        {
+          "src": "S8",
+          "quote": "ultrasound assessment identified a singleton gestation with the fetus showing characteristic signs of hydrops, such as ascites, hydrothorax, and subcutaneous tissue edema."
+        }
+      ],
+      "part": "Body cavities",
+      "name": "Body cavities"
+    },
+    {
+      "text": "In severe cases, the virus can cause damage to the brain. This can lead to problems with the cerebellum.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Small retrospective case series of fetuses with congenital parvovirus requiring at least one IUT have reported cerebral anomalies in up to 26% of cases, predominately affecting the cerebellum including hemorrhage and vermian atrophy."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [
+    {
+      "text": "If a new infection is confirmed, scans should be done every 1 to 2 weeks for up to 12 weeks after the mother may have caught the virus. The scans measure the middle cerebral artery peak systolic velocity (MCA PSV).",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "If an acute infection is confirmed, ultrasound examinations with measurements of the middle cerebral artery peak systolic velocity (MCA PSV) should be performed every 1 to 2 weeks for up to 12 weeks after possible exposure to the virus."
+        }
+      ],
+      "organ": "Fetus",
+      "test": "Ultrasound (MCA PSV)",
+      "who": "Pregnant person with confirmed parvovirus infection",
+      "start": "After possible exposure",
+      "repeat": "Every 1 to 2 weeks for up to 12 weeks"
+    },
+    {
+      "text": "For babies who have had hydrops, scans should be done every two weeks until the fluid has completely gone away.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Fortnightly ultrasound surveillance should be performed until resolution of hydrops."
+        }
+      ],
+      "organ": "Fetus",
+      "test": "Ultrasound",
+      "who": "Fetus with hydrops",
+      "start": "After treatment or diagnosis of hydrops",
+      "repeat": "Fortnightly (every two weeks) until resolution of hydrops"
+    },
+    {
+      "text": "For babies who have had severe hydrops, a detailed ultrasound of the brain is recommended in the third trimester, and a magnetic resonance imaging (MRI) scan may be considered to check for any damage.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "For cases of fetal hydrops, we recommend performing third trimester neurosonography and considering a fetal brain MRI to identify any structural abnormality which may be a sequela of severe parvovirus infection."
+        }
+      ],
+      "organ": "Fetal brain",
+      "test": "Neurosonography and fetal brain MRI",
+      "who": "Fetus with a history of hydrops",
+      "start": "Third trimester",
+      "repeat": "Once in the third trimester"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A blood test on the mother checks for parvovirus antibodies. A positive IgM result suggests the infection happened in the last 3 to 4 months.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The presence of parvovirus IgM antibodies suggests a recent infection occurring over the preceding 3–4months."
+        }
+      ]
+    },
+    {
+      "text": "If the mother has the infection, the baby is watched with regular scans. A measurement called MCA PSV is used to check for anaemia. A value over 1.5 times the median supports the diagnosis of severe fetal anaemia.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "If an acute infection is confirmed, ultrasound examinations with measurements of the middle cerebral artery peak systolic velocity (MCA PSV) should be performed every 1 to 2 weeks for up to 12 weeks after possible exposure to the virus."
+        },
+        {
+          "src": "S8",
+          "quote": "A value over 1.5 multiples of the median (MoM) supports the diagnosis of severe fetal anemia."
+        }
+      ]
+    },
+    {
+      "text": "To be sure the baby has the infection, a sample of amniotic fluid or fetal blood can be tested. This looks for the virus's genetic material (B19 DNA).",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In such cases, amniocentesis to detect B19 DNA in amniotic fluid or fetal blood sampling during cordocentesis may be necessary for diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis can be missed if the mother has no symptoms. In some cases, the first sign is an ultrasound finding of hydrops, which then leads to a test for parvovirus.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "As parvovirus infection in pregnant adults is often asymptomatic, or presents as a nonspecific febrile illness, maternal testing may only be prompted following an incidental finding of hydrops fetalis at a routine ultrasound scan."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Parvovirus is one of the most common causes of non-immune hydrops. Other things can cause severe fetal anaemia, such as blood group incompatibility or fetomaternal hemorrhage.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Parvovirus B19 is one of the most common causes of non-immune hydrops fetalis."
+        },
+        {
+          "src": "S8",
+          "quote": "The differential diagnosis for severe fetal anemia included hemolytic anemia due to alloimmunization, fetomaternal hemorrhage, and parvovirus infection."
+        }
+      ],
+      "name": "Other causes of hydrops"
+    },
+    {
+      "text": "In a twin pregnancy, it is possible for only one baby to be infected. Fetal MCA flow studies can help guide therapy in a multiple pregnancy at risk of parvovirus infection.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "This case demonstrates the ability for differential transplacental infection of this virus and the assistance of fetal MCA flow studies to guide therapy in a multiple pregnancy at risk of parvovirus infection."
+        }
+      ],
+      "name": "Twin pregnancy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Intrauterine transfusion (IUT) is the main treatment for severe fetal anaemia. It has been shown to significantly improve survival, especially in babies with severe hydrops.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Intrauterine transfusion remains the only established therapeutic option for cases of suspected fetal anemia or hydrops but carries risks of fetal loss and procedural-related complications including fetal hemorrhage and exsanguination."
+        },
+        {
+          "src": "S11",
+          "quote": "Timely intrauterine transfusion of fetuses with severe hydrops fetalis reduces the risk of fetal death."
+        }
+      ],
+      "name": "Intrauterine transfusion (IUT)",
+      "use": "Severe fetal anaemia and hydrops",
+      "watch": "Risk of fetal loss, bleeding, and other complications.",
+      "standing": "In use"
+    },
+    {
+      "text": "Conservative management is an approach where the baby is not given a transfusion but is watched very closely with frequent ultrasounds. This is only for babies who are showing signs of getting better on their own.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Our experience emphasizes the potential for a carefully monitored conservative management approach in selected cases of congenital parvovirus infection."
+        },
+        {
+          "src": "S7",
+          "quote": "fetuses with evidence of spontaneous improvement in MCA PSV and resolution of hydrops are able to achieve favorable perinatal outcomes without IUT."
+        }
+      ],
+      "name": "Conservative management",
+      "use": "Fetal anaemia and hydrops that are improving on their own",
+      "watch": "Requires very close monitoring.",
+      "standing": "In use"
+    },
+    {
+      "text": "Intraperitoneal transfusion (IPT) is a way of giving blood to the baby. It is used when it is not possible to access the fetal circulation.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Although intravascular transfusion offers obvious theoretical advantages, in some cases in which access to the fetal circulation is difficult or impossible, IPT should be performed combined with appropriate medical treatment."
+        }
+      ],
+      "name": "Intraperitoneal transfusion (IPT)",
+      "use": "Severe fetal anaemia when the fetal circulation cannot be accessed",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Corticosteroids are given to the mother to help the baby's lungs mature if there is a chance the baby will be born early.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "As the time of childbirth or the premature termination of the pregnancy approaches, corticosteroids are recommended for the maturation of the fetal lungs."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "To help the baby's lungs mature if early birth is likely",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not inherited. It is caused by a virus that the mother catches during pregnancy and passes to the baby.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S7",
+          "quote": "The virus is typically spread by respiratory droplets but may also be transmitted trans‐placentally following a primary maternal infection during pregnancy."
+        }
+      ],
+      "q": "Is this a genetic condition?"
+    },
+    {
+      "text": "If a woman has had parvovirus before, she is immune and cannot pass it to her baby. Only a first-time infection during pregnancy is a risk.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Unlike infections such as cytomegalovirus, parvovirus is not strongly associated with a risk of reactivation and women with protective serology can therefore be reassured about congenital infection."
+        }
+      ],
+      "q": "What if I have had the virus before?"
+    }
+  ],
+  "living": [
+    {
+      "text": "For most babies, the infection goes away and they grow up normally. However, if the baby had severe hydrops, they are at greater risk of long-term neurodevelopmental disability.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In most cases, fetuses affected by parvovirus B19 are asymptomatic and recover spontaneously."
+        },
+        {
+          "src": "S7",
+          "quote": "There is increasing concern that fetuses who recover from severe hydrops and parvovirus infection are at greater risk of long‐term neurodevelopmental disability."
+        }
+      ],
+      "title": "Development"
+    },
+    {
+      "text": "Pregnant women with a high chance of catching parvovirus B19 should have a blood test. This includes nursery school teachers and mothers of several children who are of preschool age.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Pregnant women who are at high risk of exposure to parvovirus B19, such as nursery school teachers or multiparous women with preschool-age children, should have their serological status evaluated."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is a transfusion always necessary?",
+      "a": {
+        "text": "In one study, all babies with hydrops who did not get a transfusion died.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "In our study, no cases of spontaneous resolution of fetal hydrops were observed, and all fetuses with hydrops that did not receive intrauterine transfusion resulted in fetal demise."
+          }
+        ]
+      },
+      "b": {
+        "text": "Some experts have found that babies with hydrops who show signs of getting better on their own can have good outcomes without a transfusion.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "fetuses with evidence of spontaneous improvement in MCA PSV and resolution of hydrops are able to achieve favorable perinatal outcomes without IUT."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the chance my baby will be affected by the virus?",
+        "How often will I need to come in for scans?",
+        "What are the signs that my baby is getting worse?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the risks of a transfusion for my baby?",
+        "Is my baby a candidate for conservative management instead of a transfusion?",
+        "What will happen if the baby's condition does not improve?"
+      ]
+    },
+    {
+      "when": "After birth",
+      "qs": [
+        "What long-term problems should we watch for in our child?",
+        "How often will my child need to see a specialist?",
+        "What support is available for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "This suggests the cerebellum may be especially vulnerable to injury during acute severe parvovirus infection. However, we know less about the long-term health effects and brain development impact of these structural changes in survivors. This is because there has been limited long-term follow-up of these cases.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "While this suggests that the cerebellum may be particularly vulnerable to injury in acute severe parvovirus infection, the clinical sequelae and neurodevelopmental impact of these structural abnormalities in survivors is less understood due to limited long‐term follow‐up of these cases."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known exactly which babies are most likely to get better on their own without a transfusion.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Future prospective studies are needed to better delineate which fetuses are most likely to benefit from conservative management and to rigorously assess long‐term neurodevelopmental outcomes across both intervention and nonintervention cohorts."
+        }
+      ]
+    }
+  ]
+}

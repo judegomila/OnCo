@@ -1,0 +1,502 @@
+{
+  "orpha": "3156",
+  "slug": "senior-loken-syndrome",
+  "name": "Senior-Loken syndrome",
+  "synonyms": [
+    "Nephronophthisis with retinal dystrophy",
+    "Renal dysplasia-retinal aplasia syndrome",
+    "SLSN"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3156",
+      "url": "https://www.orpha.net/en/disease/detail/3156",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Zhou 2025: Senior-Loken Syndrome: Ocular Perspectives on Genetics, Pathogenesis, and Management",
+      "url": "https://doi.org/10.3390/biom15050667",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Tsang 2018: Ciliopathy: Senior-Løken Syndrome",
+      "url": "https://doi.org/10.1007/978-3-319-95046-4_34",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Hirai 2020: Senior-Løken syndrome misdiagnosed as nephrosclerosis related to hypertensive disorders of pregnancy",
+      "url": "https://doi.org/10.1136/bcr-2020-236137",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Senior-Loken syndrome is a rare inherited condition that affects the kidneys and eyes. It causes kidney disease called nephronophthisis and eye disease called retinal degeneration.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Senior-Loken syndrome (SLSN) is a group of rare autosomal recessive disorders caused by dysfunction of the primary cilium, primarily affecting the kidneys (typically leading to nephronophthisis) and eyes (typically leading to retinal degeneration)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Senior-Loken syndrome is a rare inherited condition caused by problems with the primary cilium. It primarily affects the kidneys and eyes, but can also cause developmental delay, intellectual disability, ataxia, and nystagmus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Senior-Loken syndrome (SLSN) is a group of rare autosomal recessive disorders caused by dysfunction of the primary cilium, primarily affecting the kidneys (typically leading to nephronophthisis) and eyes (typically leading to retinal degeneration)."
+        },
+        {
+          "src": "S2",
+          "quote": "Moreover, patients with SLSN may experience additional multisystemic symptoms, such as developmental delay, intellectual disability, ataxia, and nystagmus."
+        }
+      ]
+    },
+    {
+      "text": "The kidney disease is called nephronophthisis, a chronic condition that causes progressive renal failure. The eye disease involves progressive retinal degeneration that can lead to complete vision loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "NPHP is a chronic tubulointerstitial nephropathy with progressive renal failure, which is a leading cause of end-stage renal disease (ESRD) in children and adolescents."
+        },
+        {
+          "src": "S2",
+          "quote": "The most common ocular manifestations of SLSN are Leber’s congenital amaurosis (LCA) and retinitis pigmentosa, both of which are characterized by progressive retinal degeneration that can ultimately result in complete vision loss."
+        }
+      ]
+    },
+    {
+      "text": "There are two main patterns of eye disease. Early-onset disease, often called Leber's congenital amaurosis, causes severe vision problems in the first two years of life. Later-onset disease, similar to retinitis pigmentosa, starts with night blindness and slowly progresses to more severe vision loss. The specific pattern and severity depend on which gene is affected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early-onset SLSN typically manifests as LCA, exhibiting nystagmus, amaurotic pupils, and/or blindness in children before 2 years of age."
+        },
+        {
+          "src": "S2",
+          "quote": "In contrast, delayed-onset SLSN typically presents initially with night blindness and progressively advances to complete vision loss, similar to the clinical progression seen in retinitis pigmentosa."
+        },
+        {
+          "src": "S2",
+          "quote": "It is essential to note that the ocular phenotypes associated with SLSN exhibit considerable heterogeneity. While certain hallmark features mentioned above are commonly observed, the individual clinical presentations and examination findings largely depend on the underlying gene mutation and its specific location."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be challenging because the symptoms overlap with other ciliopathies. The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Due to the genetic heterogeneity and significant phenotypic overlap with other ciliopathies, establishing a definitive diagnosis during the initial consultation remains a challenge for clinicians."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no cure for Senior-Loken syndrome. Treatment focuses on managing the symptoms and complications, such as retinal degeneration and renal dysfunction, to improve quality of life. Dialysis and transplantation are the main treatments for the kidneys.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Currently, there is no cure for SLSN, but the presence of characteristic clinical complications, such as retinal degeneration and renal dysfunction, still enables clinicians to provide timely symptomatic and supportive interventions to improve patients’ quality of life."
+        },
+        {
+          "src": "S2",
+          "quote": "For SLSN, the current treatment still focuses on the treatment of the eyes, with dialysis transplantation being the main treatment for the kidneys."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 in 1,000,000"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Main features",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Senior-Loken syndrome (SLSN) is a group of rare autosomal recessive disorders caused by dysfunction of the primary cilium, primarily affecting the kidneys (typically leading to nephronophthisis) and eyes (typically leading to retinal degeneration)."
+        }
+      ],
+      "value": "Kidney and eye disease"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "To date, eight genes have been demonstrated to cause SLSN, all encoding for proteins involved in the structure and functions of the primary cilium."
+        }
+      ],
+      "value": "8 genes"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two copies of a mutated gene, one from each parent. These genes are responsible for making proteins that are part of the primary cilium, a tiny structure on cells.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "To date, eight genes have been demonstrated to cause SLSN, all encoding for proteins involved in the structure and functions of the primary cilium."
+        }
+      ]
+    },
+    {
+      "text": "The pathogenetic basis of Senior-Loken syndrome involves the primary cilium, a highly conserved structure in cellular development.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The pathogenetic basis of SLSN involves the primary cilium, a highly conserved structure in cellular development."
+        }
+      ]
+    },
+    {
+      "text": "In the eyes, the most common signs are Leber’s congenital amaurosis and retinitis pigmentosa. Both cause the light-sensing layer of the eye to slowly break down. This can lead to total blindness.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common ocular manifestations of SLSN are Leber’s congenital amaurosis (LCA) and retinitis pigmentosa, both of which are characterized by progressive retinal degeneration that can ultimately result in complete vision loss."
+        }
+      ]
+    },
+    {
+      "text": "In the kidneys, patients experience nephronophthisis, which is characterized by cystic kidney disease, reduced concentrating ability, and chronic tubulointerstitial nephritis, and it progresses to end-stage renal disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "NPHP is a chronic tubulointerstitial nephropathy with progressive renal failure, which is a leading cause of end-stage renal disease (ESRD) in children and adolescents."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients experience nephronophthisis, characterized by cystic kidney disease (medullary cystic kidney disease), reduced concentrating ability, and chronic tubulointerstitial nephritis, which progresses to end-stage renal disease."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In infancy and early childhood, some children may show signs of severe vision problems, such as nystagmus (involuntary eye movements) or poor vision, which can be a sign of early-onset retinal disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early-onset SLSN typically manifests as LCA, exhibiting nystagmus, amaurotic pupils, and/or blindness in children before 2 years of age."
+        }
+      ],
+      "age": "Infancy and early childhood",
+      "title": "Early signs"
+    },
+    {
+      "text": "In adulthood, the kidney disease typically progresses to end-stage renal failure. Some people may not be diagnosed until adulthood, as shown by a case of a 31-year-old woman.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "NPHP can be classified into three clinical subgroups: infantile, juvenile, and adult forms, with a median age of ESRD at 1, 13, and >15 years, respectively."
+        },
+        {
+          "src": "S4",
+          "quote": "A 31-year-old woman with retinitis pigmentosa who had been diagnosed with renal failure due to nephrosclerosis related to hypertensive disorders of pregnancy was referred to our hospital to prepare for renal replacement therapy."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Kidney failure and diagnosis"
+    }
+  ],
+  "body": [
+    {
+      "text": "Eyes",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common ocular manifestations of SLSN are Leber’s congenital amaurosis (LCA) and retinitis pigmentosa, both of which are characterized by progressive retinal degeneration that can ultimately result in complete vision loss."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Retinal degeneration"
+    },
+    {
+      "text": "Kidneys",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "NPHP is a chronic tubulointerstitial nephropathy with progressive renal failure, which is a leading cause of end-stage renal disease (ESRD) in children and adolescents."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Nephronophthisis"
+    },
+    {
+      "text": "Brain and nervous system",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Moreover, patients with SLSN may experience additional multisystemic symptoms, such as developmental delay, intellectual disability, ataxia, and nystagmus."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Developmental delay and ataxia"
+    },
+    {
+      "text": "Liver",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Congenital hepatic fibrosis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Congenital hepatic fibrosis"
+    },
+    {
+      "text": "Bones",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of bone mineral density: Occasional (29-5%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Abnormal bone density"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Because the symptoms can be similar to other conditions, a definitive diagnosis can be difficult at first.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Due to the genetic heterogeneity and significant phenotypic overlap with other ciliopathies, establishing a definitive diagnosis during the initial consultation remains a challenge for clinicians."
+        }
+      ]
+    },
+    {
+      "text": "An eye test called a full-field electroretinogram often shows very weak or no response. A kidney ultrasound may show normal or small kidneys, a blurred line between the outer and inner kidney parts, and small fluid-filled sacs in the kidney.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A full-field electroretinogram often reveals markedly reduced or absent responses."
+        },
+        {
+          "src": "S2",
+          "quote": "Classic ultrasound findings include normal or reduced renal size, loss of corticomedullary differentiation, and corticomedullary cysts."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can confirm the diagnosis by identifying the specific mutation in one of the known genes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A molecular genetic analysis was performed, and homozygous deletion of the gene encoding nephronophthisis-1 was found. Thus, the clinical diagnosis of Senior-Løken syndrome was genetically confirmed."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed or misdiagnosed. For example, one case was initially misdiagnosed as kidney damage from high blood pressure during pregnancy, and the correct diagnosis was made later when a kidney biopsy was performed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A 31-year-old woman with retinitis pigmentosa who had been diagnosed with renal failure due to nephrosclerosis related to hypertensive disorders of pregnancy was referred to our hospital to prepare for renal replacement therapy."
+        },
+        {
+          "src": "S4",
+          "quote": "A renal biopsy showed that the tubules were tortuous and atrophic with segmented tubular basement membrane thickening. These findings indicated that she had Senior-Løken syndrome."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Joubert syndrome",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "it is clinically heterogeneous with variable multiorgan involvement, which shares extensive overlap with other ciliopathies, such as Joubert syndrome, Meckel syndrome, Bardet–Biedl syndrome, oral–facial–digital syndrome, Alström Syndrome, and Usher syndrome."
+        }
+      ],
+      "name": "Joubert syndrome"
+    },
+    {
+      "text": "Bardet-Biedl syndrome",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "it is clinically heterogeneous with variable multiorgan involvement, which shares extensive overlap with other ciliopathies, such as Joubert syndrome, Meckel syndrome, Bardet–Biedl syndrome, oral–facial–digital syndrome, Alström Syndrome, and Usher syndrome."
+        }
+      ],
+      "name": "Bardet-Biedl syndrome"
+    },
+    {
+      "text": "Usher syndrome",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "it is clinically heterogeneous with variable multiorgan involvement, which shares extensive overlap with other ciliopathies, such as Joubert syndrome, Meckel syndrome, Bardet–Biedl syndrome, oral–facial–digital syndrome, Alström Syndrome, and Usher syndrome."
+        }
+      ],
+      "name": "Usher syndrome"
+    },
+    {
+      "text": "In one case, a 31-year-old woman was first told her kidney failure was due to nephrosclerosis from high blood pressure during pregnancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A 31-year-old woman with retinitis pigmentosa who had been diagnosed with renal failure due to nephrosclerosis related to hypertensive disorders of pregnancy was referred to our hospital to prepare for renal replacement therapy."
+        }
+      ],
+      "name": "Nephrosclerosis from high blood pressure"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "EDIT-101 is a gene-editing treatment that uses a tool called CRISPR/Cas9. A Phase 1 to 2 clinical trial tested EDIT-101 in 14 people with these conditions, revealing favorable safety profiles and meaningful improvements in visual function.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "EDIT-101 is a CRISPR/Cas9-based gene-editing therapy designed for CEP290 -associated inherited retinal diseases."
+        },
+        {
+          "src": "S2",
+          "quote": "a Phase 1–2 clinical trial subsequently evaluated EDIT-101 in 14 patients with CEP290 -related IRDs, revealing favorable safety profiles and meaningful improvements in visual function."
+        }
+      ],
+      "name": "Gene editing (EDIT-101)",
+      "use": "To treat eye disease caused by mutations in the CEP290 gene.",
+      "watch": "It is only for people with CEP290 mutations. The trial was small, with 14 patients.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Dialysis is the main treatment for the kidneys in Senior-Loken syndrome, alongside transplantation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For SLSN, the current treatment still focuses on the treatment of the eyes, with dialysis transplantation being the main treatment for the kidneys."
+        }
+      ],
+      "name": "Dialysis",
+      "use": "Kidney failure in Senior-Loken syndrome",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A person with Senior-Loken syndrome whose renal function was gradually worsening was scheduled to undergo living donor kidney transplantation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Because her renal function was gradually worsening, she was scheduled to undergo living donor kidney transplantation."
+        }
+      ],
+      "name": "Kidney transplant",
+      "use": "Kidney failure",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Senior-Loken syndrome is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Living with Senior-Loken syndrome involves managing the eye and kidney disease. Clinicians can provide timely symptomatic and supportive interventions to improve quality of life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Currently, there is no cure for SLSN, but the presence of characteristic clinical complications, such as retinal degeneration and renal dysfunction, still enables clinicians to provide timely symptomatic and supportive interventions to improve patients’ quality of life."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis and genes",
+      "qs": [
+        "Which gene or genes are causing the condition in my child?",
+        "What does this specific mutation mean for the likely course of the disease?",
+        "Can we have genetic counselling to understand the risks for future children?"
+      ]
+    },
+    {
+      "when": "About eye care",
+      "qs": [
+        "How often should we have eye tests, and what are they looking for?",
+        "Are there any treatments or therapies that could help slow the vision loss?",
+        "What kind of support is available for low vision or blindness?"
+      ]
+    },
+    {
+      "when": "About kidney care",
+      "qs": [
+        "How is my child's kidney function being monitored?",
+        "What are the signs that the kidney disease is getting worse?",
+        "When would we start to talk about dialysis or a kidney transplant?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact reasons why some genes cause more severe eye problems than others are not fully understood. For example, it is not clear why mutations in the NPHP5 gene always lead to retinal degeneration, while mutations in other genes do not.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For example, why does the degeneration of NPHP5-6, unlike the NPHP1-4-8 complex, cause a 100% incidence of retinal degeneration?"
+        }
+      ]
+    },
+    {
+      "text": "The role of the primary cilia in the retinal pigment epithelium (the support cells for the light-sensing cells) is not well understood. It is possible that damage to these cilia happens before the light-sensing cells are affected, but this needs more research.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the impact of RPE primary cilia degeneration may occur before retinal photoreceptor defects. The role of this degeneration in SLSN may be one of the directions for future research."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how well the results from animal models can be applied to people. The proteins in these animals may work differently from human proteins, which makes it hard to predict how treatments will work in humans.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A critical limitation is the uncertainty regarding functional differences in orthologous proteins between humans and model organisms, casting doubt on the relevance of animal studies for understanding human SLSN pathogenesis and guiding therapeutic development."
+        }
+      ]
+    }
+  ]
+}

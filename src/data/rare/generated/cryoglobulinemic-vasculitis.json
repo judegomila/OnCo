@@ -1,0 +1,664 @@
+{
+  "orpha": "91138",
+  "slug": "cryoglobulinemic-vasculitis",
+  "name": "Cryoglobulinemic vasculitis",
+  "synonyms": [
+    "Essential cryoglobulinemia",
+    "Essential mixed cryoglobulinemia",
+    "Mixed cryoglobulinemia",
+    "Primary cryoglobulinemia"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:91138",
+      "url": "https://www.orpha.net/en/disease/detail/91138",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Terrier 2012: Management of noninfectious mixed cryoglobulinemia vasculitis: data from 242 cases included in the CryoVas survey",
+      "url": "https://doi.org/10.1182/blood-2011-12-396028",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Pietrogrande 2011: Recommendations for the management of mixed cryoglobulinemia syndrome in hepatitis C virus-infected patients",
+      "url": "https://doi.org/10.1016/j.autrev.2011.01.008",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Quartuccio 2023: Management of mixed cryoglobulinemia with rituximab: evidence and consensus-based recommendations from the Italian Study Group of Cryoglobulinemia (GISC)",
+      "url": "https://doi.org/10.1007/s10067-022-06391-w",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Galli 2019: Recommendations for managing the manifestations of severe and life-threatening mixed cryoglobulinemia syndrome",
+      "url": "https://doi.org/10.1016/j.autrev.2019.06.008",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Iannuzzella 2010: Management of hepatitis C virus-related mixed cryoglobulinemia",
+      "url": "https://doi.org/10.1016/j.amjmed.2009.09.038",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Pouchelon 2022: Management of nonviral mixed cryoglobulinemia vasculitis refractory to rituximab: Data from a European collaborative study and review of the literature",
+      "url": "https://doi.org/10.1016/j.autrev.2022.103034",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Tavoni 1995: Guidelines for the management of essential mixed cryoglobulinemia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8730505/",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Bazerbachi 2017: Systematic review of mixed cryoglobulinemia associated with hepatitis E virus infection: association or causation?",
+      "url": "https://doi.org/10.1093/gastro/gox021",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Silva 2019: New insights in cryoglobulinemic vasculitis",
+      "url": "https://doi.org/10.1016/j.jaut.2019.102313",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Dammacco 2019: Clinical practice: hepatitis C virus infection, cryoglobulinemia and cryoglobulinemic vasculitis",
+      "url": "https://doi.org/10.1007/s10238-018-0536-z",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Kolopp-Sarda 2021: Cryoglobulinemic vasculitis: pathophysiological mechanisms and diagnosis",
+      "url": "https://doi.org/10.1097/bor.0000000000000757",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Dammacco 2023: The wide spectrum of cryoglobulinemic vasculitis and an overview of therapeutic advancements",
+      "url": "https://doi.org/10.1007/s10238-022-00808-1",
+      "kind": "review"
+    },
+    "S32": {
+      "label": "NCT02593565: Vasculitis Pregnancy Registry",
+      "url": "https://clinicaltrials.gov/study/NCT02593565",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Cryoglobulinemic vasculitis is a condition where abnormal proteins in the blood cause inflammation and damage to small blood vessels. It often causes skin rashes, joint pain, and weakness, and is frequently linked to hepatitis C virus infection.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Cryoglobulinemic vasculitis (CV) or mixed cryoglobulinemic syndrome (MCS) is a systemic small-vessel vasculitis characterized by the proliferation of B-cell clones producing pathogenic immune complexes, called cryoglobulins."
+      },
+      {
+        "src": "S11",
+        "quote": "Cryoglobulinemia refers to the presence of circulating cryoglobulins and generally leads to a systemic inflammatory syndrome characterized by fatigue, arthralgia, purpura, ulcers, neuropathy and/or glomerulonephritis."
+      },
+      {
+        "src": "S12",
+        "quote": "It is now established that > 90% of MCs are associated with HCV infection."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cryoglobulinemic vasculitis is a disease that affects small blood vessels all over the body. It happens when a type of white blood cell, called a B-cell, grows in large numbers and makes harmful proteins. These proteins are called cryoglobulins. More than 90% of cases are linked to hepatitis C virus (HCV) infection. It can also happen with other viruses, such as hepatitis E.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cryoglobulinemic vasculitis (CV) or mixed cryoglobulinemic syndrome (MCS) is a systemic small-vessel vasculitis characterized by the proliferation of B-cell clones producing pathogenic immune complexes, called cryoglobulins."
+        },
+        {
+          "src": "S12",
+          "quote": "It is now established that > 90% of MCs are associated with HCV infection."
+        },
+        {
+          "src": "S10",
+          "quote": "MC has been described with HEV infection. A causal relationship between HEV infection and cryoglobulinemia is highly probable."
+        }
+      ]
+    },
+    {
+      "text": "The clinical spectrum ranges from occasional purpuric eruptions to life-threatening features. In HCV-positive patients, there is an increased risk of progression to B-cell non-Hodgkin lymphoma, though this risk can be reduced by achieving a sustained virologic response.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Clinically, the spectrum of symptoms may range in severity from occasional purpuric eruptions to life-threatening features."
+        },
+        {
+          "src": "S12",
+          "quote": "In addition to the development of liver cirrhosis and hepatocellular carcinoma, the possible progression of HCV-positive CV patients to B-cell non-Hodgkin lymphoma (B-NHL) has been reported."
+        },
+        {
+          "src": "S16",
+          "quote": "HCV-positive CV patients are at an increased risk of developing NHL, but the achievement of SVR can effectively prevent HCV-related NHL or induce the remission of an already established lymphoma, even without chemotherapy."
+        }
+      ]
+    },
+    {
+      "text": "Treatment strategy depends on the underlying cause. For HCV-associated cases, direct-acting antivirals (DAAs) are the standard of care, achieving sustained virologic response in approximately 95% of patients. For non-infectious cases or those refractory to antivirals, rituximab combined with glucocorticoids is a first-line option, though it carries a risk of severe infections.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "All HCV-positive CV patients should be given direct-acting antiviral agents (DAAs) that are consistently able to induce a sustained virologic response (SVR)."
+        },
+        {
+          "src": "S12",
+          "quote": "With the advent of direct-acting antiviral agents, SVR has been achieved in ~ 95% of CV patients."
+        },
+        {
+          "src": "S8",
+          "quote": "Glucocorticoids (GCs) plus rituximab (RTX) represent the first-line treatment of nonviral mixed cryoglobulinemia vasculitis (CryoVas)."
+        },
+        {
+          "src": "S3",
+          "quote": "However, this regimen was also associated with severe infections, particularly when high doses of corticosteroids were used, whereas death rates did not differ between the therapeutic regimens."
+        }
+      ]
+    },
+    {
+      "text": "Severe or life-threatening manifestations may require therapeutic plasma exchange (TPE) as a first-line treatment. High-dose pulsed glucocorticoids are also used for severe conditions, often in combination with other therapies. The choice of treatment is strictly related to the assessment of disease activity and the extent of organ involvement.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Therapeutic plasma exchange (TPE) was considered the elective first-line treatment in the case of life-threatening manifestations of MCS (LT-MCS) and patients with severe clinical symptoms (S-MCS) who fail to respond to (or who are ineligible for) other treatments."
+        },
+        {
+          "src": "S6",
+          "quote": "High-dose pulsed glucocorticoid (GCS) therapy can be considered the first-line treatment of severe MCS, generally in association with TPE."
+        },
+        {
+          "src": "S7",
+          "quote": "The choice of the most appropriate treatment is strictly related to the assessment of disease activity, and to the extent and severity of organ involvement."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Hepatitis C virus association",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "It is now established that > 90% of MCs are associated with HCV infection."
+        }
+      ],
+      "value": ">90%"
+    },
+    {
+      "text": "Prevalence in the United States",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, United States: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "A very frequent skin finding",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cutis marmorata: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    },
+    {
+      "text": "Sustained virologic response with DAAs",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "With the advent of direct-acting antiviral agents, SVR has been achieved in ~ 95% of CV patients."
+        }
+      ],
+      "value": "~95%"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Life-threatening manifestations of mixed cryoglobulinemia syndrome require rapid containment.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Some of the manifestations of mixed cryoglobulinemia syndrome (MCS) can be severe or life-threatening, and should be rapidly contained"
+        }
+      ],
+      "sign": "Severe or life-threatening symptoms"
+    },
+    {
+      "text": "Hyperviscosity syndrome is an emergency condition that requires immediate treatment with therapeutic plasma exchange.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Therapeutic apheresis is an emergency treatment for CV patients with hyperviscosity syndrome."
+        }
+      ],
+      "sign": "Hyperviscosity syndrome"
+    }
+  ],
+  "how": [
+    {
+      "text": "B-cells multiply and produce abnormal proteins called cryoglobulins.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cryoglobulinemic vasculitis (CV) or mixed cryoglobulinemic syndrome (MCS) is a systemic small-vessel vasculitis characterized by the proliferation of B-cell clones producing pathogenic immune complexes, called cryoglobulins."
+        }
+      ]
+    },
+    {
+      "text": "These cryoglobulins circulate in the blood.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Cryoglobulinemia refers to the presence of circulating cryoglobulins and generally leads to a systemic inflammatory syndrome"
+        }
+      ]
+    },
+    {
+      "text": "The immune complexes deposit in the walls of small and medium-sized blood vessels.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Mixed cryoglobulinemia is a vasculitis of small and medium-sized arteries and veins, due to the deposition of complexes of antigen, cryoglobulin and complement in the vessel walls."
+        }
+      ]
+    },
+    {
+      "text": "This causes inflammation and damage to the blood vessels, leading to vasculitis.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The disease mainly involves small to medium-sized blood vessels and causes vasculitis due to cryoglobulin-containing immune complexes."
+        }
+      ]
+    },
+    {
+      "text": "This leads to symptoms like fatigue, joint pain, purpura, ulcers, neuropathy, and glomerulonephritis.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Cryoglobulinemia refers to the presence of circulating cryoglobulins and generally leads to a systemic inflammatory syndrome characterized by fatigue, arthralgia, purpura, ulcers, neuropathy and/or glomerulonephritis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Cryoglobulinemic vasculitis can occur at all ages.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Purpura, cutis marmorata, petechiae, and skin ulcers are very frequent findings.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cutis marmorata: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Petechiae: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Purpura: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Skin ulcer: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Arthralgia, arthritis, myalgia, and muscle weakness are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Arthralgia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myalgia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Muscle weakness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arthritis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Joints and muscles",
+      "name": "Joints and muscles"
+    },
+    {
+      "text": "Sensorimotor neuropathy, peripheral neuropathy, and mononeuropathy are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorimotor neuropathy: Frequent (79-30%). Peripheral neuropathy: Frequent (79-30%). Mononeuropathy: Frequent (79-30%)."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nervous system"
+    },
+    {
+      "text": "Glomerulopathy, renal insufficiency, proteinuria, and hematuria are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Glomerulopathy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Renal insufficiency: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Proteinuria: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hematuria: Frequent (79-30%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Hepatomegaly and liver abnormalities are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the liver: Frequent (79-30%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Gastrointestinal infarctions and hemorrhage can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gastrointestinal infarctions: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gastrointestinal hemorrhage: Occasional (29-5%)."
+        }
+      ],
+      "part": "Gastrointestinal tract",
+      "name": "Gastrointestinal tract"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is predominantly based on clinical features and laboratory demonstration of serum cryoglobulins.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The diagnosis of cryoglobulinemic syndrome is predominantly based on the presence of clinical features and laboratorial demonstration of serum cryoglobulins."
+        }
+      ]
+    },
+    {
+      "text": "It is important to look for underlying diseases, especially hepatitis C virus status in mixed cryoglobulinemia.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The importance of looking for underlying diseases, especially hepatitis C virus status in mixed CG, is reminded."
+        }
+      ]
+    },
+    {
+      "text": "Optimal conditions for cryoglobulin detection are critical.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Optimal conditions for CG detection are critical."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "A connective tissue disease was diagnosed in 30% of noninfectious cases in one study.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A connective tissue disease was diagnosed in 30% and B-cell non-Hodgkin lymphoma in 22%, whereas the CryoVas was considered to be essential in 48%."
+        }
+      ],
+      "name": "Connective tissue diseases"
+    },
+    {
+      "text": "B-cell non-Hodgkin lymphoma was diagnosed in 22% of noninfectious cases in one study.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A connective tissue disease was diagnosed in 30% and B-cell non-Hodgkin lymphoma in 22%, whereas the CryoVas was considered to be essential in 48%."
+        }
+      ],
+      "name": "B-cell non-Hodgkin lymphoma"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Direct-acting antivirals (DAAs) are used to treat the underlying hepatitis C virus infection in HCV-associated cases.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "All HCV-positive CV patients should be given direct-acting antiviral agents (DAAs) that are consistently able to induce a sustained virologic response (SVR)."
+        },
+        {
+          "src": "S12",
+          "quote": "However, in a minority of patients, despite SVR, CV may persist or reappear over variable lengths of time from the completion of therapy."
+        }
+      ],
+      "name": "Direct-acting antivirals (DAAs)",
+      "use": "HCV-associated cryoglobulinemic vasculitis",
+      "watch": "In a minority of patients, despite SVR, CV may persist or reappear over variable lengths of time from the completion of therapy.",
+      "standing": "In use"
+    },
+    {
+      "text": "Rituximab is used for severe vasculitis, skin ulcers, peripheral neuropathy, or glomerulonephritis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Rituximab (RTX) should be considered in patients with severe vasculitis and/or skin ulcers, peripheral neuropathy or glomerulonephritis."
+        }
+      ],
+      "name": "Rituximab",
+      "use": "Severe vasculitis, skin ulcers, peripheral neuropathy, or glomerulonephritis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Glucocorticoids are used to mitigate vasculitis.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Glucocorticoids (GCs) can mitigate CV-associated vasculitis, but they have no role as maintenance therapy."
+        },
+        {
+          "src": "S3",
+          "quote": "However, this regimen was also associated with severe infections, particularly when high doses of corticosteroids were used, whereas death rates did not differ between the therapeutic regimens."
+        }
+      ],
+      "name": "Glucocorticoids",
+      "use": "Mitigating vasculitis",
+      "watch": "No role as maintenance therapy; associated with severe infections when used in high doses.",
+      "standing": "In use"
+    },
+    {
+      "text": "Cyclophosphamide can be considered in combination with apheresis, but data supporting its use are scarce.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cyclophosphamide can be considered in combination with apheresis, but the data supporting its use are scarce."
+        }
+      ],
+      "name": "Cyclophosphamide",
+      "use": "Combination with apheresis",
+      "watch": "Data supporting its use are scarce.",
+      "standing": "In use"
+    },
+    {
+      "text": "Non-steroidal anti-inflammatory drugs (NSAIDs) can be used for the management of arthralgias and/or arthritis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Non-steroidal antiinflammatory drugs can be used for the management of arthralgias and/ or arthritis."
+        }
+      ],
+      "name": "Non-steroidal anti-inflammatory drugs (NSAIDs)",
+      "use": "Management of arthralgias and/or arthritis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A diet low in antigen content can be considered as supportive treatment for all symptomatic patients with mixed cryoglobulinemia syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A low-antigen-content diet can be considered as supportive treatment in all symptomatic MCS patients."
+        }
+      ],
+      "name": "Low-antigen-content diet",
+      "use": "Supportive treatment",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance is not applicable for cryoglobulinemic vasculitis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "It is generally agreed that patients with purpura, the main symptom of essential mixed cryoglobulinemia, should avoid sitting or standing in the same position for long periods.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "It is generally agreed that patients with purpura, the primary symptom of EMC, should avoid long periods of sitting or standing in the same position."
+        }
+      ],
+      "title": "Daily activities"
+    },
+    {
+      "text": "This study aims to understand what happens when women with vasculitis get pregnant.",
+      "evidence": [
+        {
+          "src": "S32",
+          "quote": "The purpose of this study is to learn about the experience of women with vasculitis who become pregnant."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is rituximab plus corticosteroids superior to other regimens?",
+      "a": {
+        "text": "Using a specific statistical method, the study found that adding rituximab to corticosteroids worked better than corticosteroids alone or alkylating agents with corticosteroids. This combination helped patients reach full recovery in symptoms, kidney function, and immune markers. It also allowed them to take less than 10 mg of prednisone daily after six months.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "With the use of Cox-marginal structural models, rituximab plus corticosteroids showed the greater therapeutic efficacy compared with corticosteroids alone and alkylating agents plus corticosteroids to achieve complete clinical, renal, and immunologic responses and a prednisone dosage < 10 mg/d at 6 months."
+          }
+        ]
+      },
+      "b": {
+        "text": "However, this treatment plan was linked to serious infections, especially when high doses of corticosteroids were given. We still need well-planned randomised controlled trials to clearly define the role of each strategy.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "However, this regimen was also associated with severe infections, particularly when high doses of corticosteroids were used, whereas death rates did not differ between the therapeutic regimens. The role of each of these strategies remains to be defined in well-designed randomized controlled trials."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What is the cause of my cryoglobulinemic vasculitis?",
+        "Do I need to be tested for hepatitis C virus?",
+        "What other tests are needed to check for organ involvement?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What is the goal of my treatment plan?",
+        "What are the potential side effects of the medications I am prescribed?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "What symptoms should I watch for that might indicate a flare-up?",
+        "How often will I need to have follow-up appointments?",
+        "Are there any lifestyle changes I should make to manage my condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The role of each therapeutic strategy for noninfectious mixed cryoglobulinemia vasculitis remains to be defined in well-designed randomized controlled trials.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The role of each of these strategies remains to be defined in well-designed randomized controlled trials."
+        }
+      ]
+    },
+    {
+      "text": "Universally accepted recommendations that can help physicians in mixed cryoglobulinemia treatment are lacking.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "universally accepted recommendations that can help physicians in MCS treatment are lacking."
+        }
+      ]
+    },
+    {
+      "text": "Data on therapeutic management and outcome of patients with nonviral mixed cryoglobulinemia vasculitis refractory to rituximab are lacking.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "However, data on therapeutic management and outcome of patients refractory to RTX are lacking."
+        }
+      ]
+    }
+  ]
+}

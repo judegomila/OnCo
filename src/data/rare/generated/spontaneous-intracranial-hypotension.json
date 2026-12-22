@@ -1,0 +1,833 @@
+{
+  "orpha": "443180",
+  "slug": "spontaneous-intracranial-hypotension",
+  "name": "Spontaneous intracranial hypotension",
+  "synonyms": [
+    "Spontaneous cerebrospinal fluid leak"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:443180",
+      "url": "https://www.orpha.net/en/disease/detail/443180",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Cheema 2023: Multidisciplinary consensus guideline for the diagnosis and management of spontaneous intracranial hypotension",
+      "url": "https://doi.org/10.1136/jnnp-2023-331166",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Davidson 2017: Spontaneous Intracranial Hypotension: A Review and Introduction of an Algorithm For Management",
+      "url": "https://doi.org/10.1016/j.wneu.2017.01.123",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Fichtner 2016: Management of spontaneous intracranial hypotension - Transorbital ultrasound as discriminator",
+      "url": "https://doi.org/10.1136/jnnp-2015-310853",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Cheema 2022: Patient experience of diagnosis and management of spontaneous intracranial hypotension: a cross-sectional online survey",
+      "url": "https://doi.org/10.1136/bmjopen-2021-057438",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Hyun 2008: Potential value of radionuclide cisternography in diagnosis and management planning of spontaneous intracranial hypotension",
+      "url": "https://doi.org/10.1016/j.clineuro.2008.03.014",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "D'Antona 2021: Clinical Presentation, Investigation Findings, and Treatment Outcomes of Spontaneous Intracranial Hypotension Syndrome: A Systematic Review and Meta-analysis",
+      "url": "https://doi.org/10.1001/jamaneurol.2020.4799",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Dobrocky 2022: Spontaneous intracranial hypotension: searching for the CSF leak",
+      "url": "https://doi.org/10.1016/s1474-4422(21)00423-3",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Jesse 2022: The impact of spontaneous intracranial hypotension on social life and health-related quality of life",
+      "url": "https://doi.org/10.1007/s00415-022-11207-7",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Chen 2003: Collapsed superior ophthalmic veins in patients with spontaneous intracranial hypotension",
+      "url": "https://doi.org/10.1212/01.wnl.0000092022.95447.93",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Asakura 2001: Spontaneous intracranial hypotension during pregnancy",
+      "url": "https://doi.org/10.1016/s0029-7844(00)01211-4",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Ferrante 2020: Management of Spontaneous Intracranial Hypotension During Pregnancy: A Case Series",
+      "url": "https://doi.org/10.1111/head.13942",
+      "kind": "study"
+    },
+    "S33": {
+      "label": "NCT07582744: CVFs in SIH: EID vs. PCD CTM",
+      "url": "https://clinicaltrials.gov/study/NCT07582744",
+      "kind": "trial"
+    },
+    "S34": {
+      "label": "NCT06374524: Greater Occipital Nerve Block for Spontaneous Intracranial Hypotension",
+      "url": "https://clinicaltrials.gov/study/NCT06374524",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Spontaneous intracranial hypotension is a condition where fluid leaks from the spine, causing low pressure around the brain. It typically causes a headache that is worse when upright and better when lying down.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Spontaneous intracranial hypotension (SIH) is a highly disabling syndrome secondary to spinal cerebrospinal fluid (CSF) leak caused by a dural tear, leaking meningeal diverticulum, or CSF-venous fistula (CVF)."
+      },
+      {
+        "src": "S11",
+        "quote": "The most frequent symptom of this disorder is orthostatic headache, with the headache worsening in the upright position and subsiding after lying down."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Spontaneous intracranial hypotension (SIH) is a highly disabling syndrome caused by a spontaneous leak of cerebrospinal fluid (CSF) from the spine. The leak can be due to a dural tear, a leaking meningeal diverticulum, or a CSF-venous fistula. The estimated annual incidence is 3.7 per 100,000 people.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Spontaneous intracranial hypotension (SIH) is a highly disabling syndrome secondary to spinal cerebrospinal fluid (CSF) leak caused by a dural tear, leaking meningeal diverticulum, or CSF-venous fistula (CVF). The estimated annual incidence of SIH is 3.7 per 100 000."
+        }
+      ]
+    },
+    {
+      "text": "The hallmark symptom is an orthostatic headache, which is absent or mild when lying flat but develops within two hours of becoming upright. Other common symptoms include dizziness, nausea, muffled hearing, and neck pain. In about 80% of cases, brain magnetic resonance imaging (MRI) shows features of intracranial hypotension.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "SIH is typically characterised by orthostatic headache and a variety of other neurological symptoms, and in approximately 80% of cases there are MRI features of intracranial hypotension."
+        },
+        {
+          "src": "S3",
+          "quote": "We recommend a working definition of orthostatic headache as headache which meets the following criteria: Absent or only mild (1–3/10 on verbal rating scale (VRS)) on waking or after prolonged lying flat. The onset of the headache occurs within 2 hours of becoming upright."
+        },
+        {
+          "src": "S3",
+          "quote": "Dizziness or vertigo (50.5%) Nausea and vomiting (49.0%) Disequilibrium (42.6%) Muffled hearing or aural fullness (37.1%) Posterior neck pain (34.2%)"
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is primarily clinical and supported by imaging. First-line imaging should be an MRI of the brain with contrast and an MRI of the whole spine. A normal MRI does not rule out the condition, but it is a rare finding. Lumbar puncture is not routinely recommended solely to confirm the diagnosis, as opening pressures can be normal in a third of patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "First-line imaging should be MRI of the brain with contrast and the whole spine."
+        },
+        {
+          "src": "S3",
+          "quote": "The presence of normal brain and spine MRI does not rule out SIH but is a recognised rare finding in patients with subsequently confirmed SIH."
+        },
+        {
+          "src": "S3",
+          "quote": "Lumbar puncture should not routinely be performed for the sole purpose of confirming the diagnosis of SIH."
+        },
+        {
+          "src": "S10",
+          "quote": "Lumbar puncture opening pressures were low, normal (60-200 mm H2O), and high in 67% (95% CI, 54%-80%), 32% (95% CI, 20%-44%), and 3% (95% CI, 1%-6%), respectively."
+        }
+      ]
+    },
+    {
+      "text": "Management typically begins with conservative measures for up to two weeks. If symptoms persist, a non-targeted epidural blood patch is the first-line treatment. If this fails, myelography is used to locate the exact site of the leak to plan targeted treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Conservative management should be discussed with all patients with suspected SIH and implemented for up to 2 weeks from symptom onset, while offering non-targeted EBP as soon as possible, if symptoms do not resolve with conservative management alone."
+        },
+        {
+          "src": "S3",
+          "quote": "First-line treatment is non-targeted epidural blood patch (EBP), which should be performed as early as possible."
+        },
+        {
+          "src": "S3",
+          "quote": "The purpose of myelography in SIH is to locate the site of a spinal CSF leak in order to plan the targeted treatment."
+        }
+      ]
+    },
+    {
+      "text": "Complications can include subdural haematomas, cerebral venous thrombosis, and superficial siderosis. Persistent leaks carry a risk of long-term neurological damage.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Subdural haematoma MRI of the brain with contrast and whole spine should be performed to investigate the possibility of spinal CSF leak in patients with subdural haematoma/hygromas where there is a high index of suspicion"
+        },
+        {
+          "src": "S3",
+          "quote": "Cerebral venous thrombosis CT or MR venography should be considered in any sudden change in headache pattern or neurological examination in the context of SIH."
+        },
+        {
+          "src": "S3",
+          "quote": "There is emerging evidence of potential significant long-term sequelae (particularly superficial siderosis) from persistent ventral spinal CSF leaks."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Annual incidence",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The estimated annual incidence of SIH is 3.7 per 100 000."
+        }
+      ],
+      "value": "3.7 per 100,000"
+    },
+    {
+      "text": "Most common symptom",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The most common symptoms were orthostatic headache (92% [95% CI, 87%-96%]), nausea (54% [95% CI, 46%-62%]), and neck pain/stiffness (43% [95% CI, 32%-53%])."
+        }
+      ],
+      "value": "Orthostatic headache"
+    },
+    {
+      "text": "Success rate of first epidural blood patch",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "a single epidural blood patch was successful in 64% (95% CI, 56%-72%)."
+        }
+      ],
+      "value": "64%"
+    },
+    {
+      "text": "Proportion of patients with normal brain MRI",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Brain magnetic resonance imaging findings were normal in 19% (95% CI, 13%-24%) of patients."
+        }
+      ],
+      "value": "19%"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "New-onset severe back or leg pain, lower limb weakness, or loss of bladder control",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients should be advised to seek urgent medical attention should they develop any of the following: new-onset severe back or leg pain, lower limb motor weakness or sensory disturbance, urinary or faecal incontinence, urinary retention, perineal sensory disturbance, nausea and vomiting or fever."
+        }
+      ],
+      "sign": "Severe back pain, leg weakness, or bladder problems"
+    }
+  ],
+  "how": [
+    {
+      "text": "The leak is caused by a tear in the dura, a leaking meningeal diverticulum, or a cerebrospinal fluid-venous fistula.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Spontaneous intracranial hypotension (SIH) is a highly disabling syndrome secondary to spinal cerebrospinal fluid (CSF) leak caused by a dural tear, leaking meningeal diverticulum, or CSF-venous fistula (CVF)."
+        }
+      ]
+    },
+    {
+      "text": "Cerebrospinal fluid leaks from the spine.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Spontaneous intracranial hypotension is caused by loss of CSF at the level of the spine."
+        }
+      ]
+    },
+    {
+      "text": "The loss of fluid leads to low pressure and volume around the brain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Spontaneous intracranial hypotension (SIH) is a condition of low cerebrospinal fluid volume and pressure caused by a leak of cerebrospinal fluid through a dural defect."
+        }
+      ]
+    },
+    {
+      "text": "The brain sags, putting tension on pain-sensitive structures like veins and the dura.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The CSF leakage causes sagging of the brain and consequent tension to pain-sensitive structures like veins and the dura mater."
+        }
+      ]
+    },
+    {
+      "text": "The most frequent symptom is an orthostatic headache that is worse when upright and better when lying down.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The most frequent symptom of this disorder is orthostatic headache, with the headache worsening in the upright position and subsiding after lying down."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can begin in childhood, adolescence, adulthood, and old age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly."
+        }
+      ],
+      "age": "Childhood to Elderly",
+      "title": "Onset"
+    },
+    {
+      "text": "The mean age of patients in a large review was 42.5 years, with a range from 2 to 88 years.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The mean age of patients was 42.5 years (95% CI, 41.1-43.9; I 2 = 79.3%) with a range of 2 to 88 years."
+        }
+      ],
+      "age": "Mean 42.5 years",
+      "title": "Typical age"
+    }
+  ],
+  "body": [
+    {
+      "text": "Causes orthostatic headache, muffled hearing, tinnitus, and visual blurring. Brain MRI may show sagging of the brain, enlarged pituitary gland, and thickening of the dura.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Muffled hearing or aural fullness (37.1%) Posterior neck pain (34.2%) Cognitive impairment† (31.7%) Tinnitus (27.7%) Hypoacusis (26.2%) Fatigue (24.3%) Photophobia or phonophobia (20.3%) Visual blurring (17.8%)"
+        },
+        {
+          "src": "S3",
+          "quote": "Sagittal T1 image showing enlargement of the pituitary, decreased mamillopontine distance, sagging of the brainstem and cerebellar tonsillar descent."
+        },
+        {
+          "src": "S3",
+          "quote": "SIH should be considered in any patient presenting with orthostatic headache"
+        },
+        {
+          "src": "S3",
+          "quote": "Axial T1 postcontrast image showing diffuse smooth dural thickening and pachymeningeal contrast enhancement."
+        }
+      ],
+      "part": "Head and brain",
+      "name": "Neurological and sensory symptoms"
+    },
+    {
+      "text": "The leak occurs in the spinal dura, often in the thoracic or cervicothoracic region. Spinal MRI may show a fluid collection outside the dural sac.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The most common leak location was the thoracic spine (41%; 95% CI, 29%-52%; I 2 = 97.3%) followed by the cervicothoracic junction (25%; 95% CI, 17%-32%; I 2 = 88.0%), the cervical spine (14%; 95% CI, 10%-17%; I 2 = 70.7%), and the lumbar spine (12%; 95% CI, 8%-16%; I 2 = 82.5%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Sagittal T2 image showing extensive ventral spinal longitudinal epidural collection (SLEC) extending from the upper cervical to thoracic regions."
+        },
+        {
+          "src": "S3",
+          "quote": "Spontaneous intracranial hypotension (SIH) is a highly disabling syndrome secondary to spinal cerebrospinal fluid (CSF) leak caused by a dural tear, leaking meningeal diverticulum, or CSF-venous fistula (CVF)."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spinal fluid leak"
+    },
+    {
+      "text": "The optic nerve sheath diameter may decrease when standing up, and the superior ophthalmic veins may appear collapsed on MRI.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Symptomatic patients with SIH showed a significant decrease of ONSD, as assessed by ultrasound, when changing from the supine to the upright position."
+        },
+        {
+          "src": "S23",
+          "quote": "Compared with sex- and age-matched neurology inpatients with normal CSF pressure, the SIH group had a smaller SOV diameter (0.90 vs 1.85 mm, p < 0.001), which partly reversed after treatment (1.09 vs 0.90 mm, p = 0.045, n = 7)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Optic nerve and vein changes"
+    }
+  ],
+  "checks": [
+    {
+      "text": "For patients who choose a conservative approach, a clinical review and repeat MRI scans of the brain and spine are recommended every 1 to 2 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients who opt for a conservative approach should be offered a clinical review and repeat neuroimaging (MRI of the brain including SWI or GRE sequence and spine MRI) every 1–2 years."
+        }
+      ],
+      "organ": "Brain and spine",
+      "test": "MRI",
+      "who": "Patients who opt for a conservative approach",
+      "start": "After diagnosis",
+      "repeat": "Every 1-2 years"
+    },
+    {
+      "text": "Early review for complications is recommended 24 to 48 hours after any intervention. Intermediate follow-up is 10 to 14 days after an epidural blood patch and 3 to 6 weeks after surgery. Late follow-up is 3 to 6 months after any intervention.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We recommend follow-up at the following intervals: Early review for complications (following any intervention): 24–48 hours. Intermediate follow-up after EBP: 10–14 days. Intermediate follow-up after surgery: 3–6 weeks. Late follow-up (after any intervention): 3–6 months."
+        }
+      ],
+      "organ": "General",
+      "test": "Clinical review",
+      "who": "All patients after treatment",
+      "start": "After intervention",
+      "repeat": "24-48 hours, 10-14 days, 3-6 weeks, 3-6 months"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is based on a clinical history of orthostatic headache and supported by brain MRI findings. A working definition of orthostatic headache includes a headache that is absent or mild when lying flat and develops within two hours of becoming upright.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "SIH should be considered in any patient presenting with orthostatic headache (other than following iatrogenic dural puncture or major trauma); ‘end of the day’ or ‘second half of the day’ headache with improvement of the headache on lying flat (as defined below); thunderclap headache which is followed by orthostatic headache; and new daily persistent headache with an initial orthostatic quality."
+        },
+        {
+          "src": "S3",
+          "quote": "We recommend a working definition of orthostatic headache as headache which meets the following criteria: Absent or only mild (1–3/10 on verbal rating scale (VRS)) on waking or after prolonged lying flat. The onset of the headache occurs within 2 hours of becoming upright."
+        },
+        {
+          "src": "S3",
+          "quote": "MRI of the brain with contrast is essential to look for imaging signs that confirm the diagnosis of SIH"
+        }
+      ]
+    },
+    {
+      "text": "First-line imaging is an MRI of the brain with contrast and an MRI of the whole spine. Brain MRI is essential to look for signs that confirm the diagnosis, such as diffuse dural thickening and brain sagging.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ideally, MRI of the brain with intravenous contrast and MRI whole spine should be performed as first-line investigations."
+        },
+        {
+          "src": "S3",
+          "quote": "MRI of the brain with contrast is essential to look for imaging signs that confirm the diagnosis of SIH"
+        },
+        {
+          "src": "S3",
+          "quote": "Axial T1 postcontrast image showing diffuse smooth dural thickening and pachymeningeal contrast enhancement."
+        },
+        {
+          "src": "S3",
+          "quote": "Sagittal T1 image showing enlargement of the pituitary, decreased mamillopontine distance, sagging of the brainstem and cerebellar tonsillar descent."
+        }
+      ]
+    },
+    {
+      "text": "A normal brain and spine MRI does not rule out the condition. In such cases, up to two non-targeted epidural blood patches may be considered.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The presence of normal brain and spine MRI does not rule out SIH but is a recognised rare finding in patients with subsequently confirmed SIH."
+        },
+        {
+          "src": "S3",
+          "quote": "Although there is limited evidence regarding the efficacy of performing empirical EBP in this context, up to two high-volume non-targeted lumbar EBPs could be considered."
+        }
+      ]
+    },
+    {
+      "text": "Myelography is used to locate the exact site of the leak. The choice of technique depends on whether a spinal fluid collection is present on MRI.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The purpose of myelography in SIH is to locate the site of a spinal CSF leak in order to plan the targeted treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "The choice of myelographic technique (see ) depends on a number of factors, including whether a spinal longitudinal epidural collection (SLEC) is present or not, and the suspected underlying cause of the leak."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Postural tachycardia syndrome (PoTS) and orthostatic hypotension can be mistaken for SIH. They are diagnosed using formal standing tests to measure heart rate and blood pressure changes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Differential diagnoses of SIH include postural tachycardia syndrome (PoTS), orthostatic hypotension, cervicogenic headache and migraine."
+        },
+        {
+          "src": "S3",
+          "quote": "PoTS and orthostatic hypotension are diagnosed from a detailed autonomic history and haemodynamic autonomic responses to formal standing tests to document objective evidence of postural tachycardia (increase in heart rate by >30 beats per minute) or orthostatic hypotension (fall of >20 mm Hg in systolic blood pressure and/or >10 mm Hg in diastolic blood pressure)."
+        }
+      ],
+      "name": "Postural tachycardia syndrome and orthostatic hypotension"
+    },
+    {
+      "text": "Cervicogenic headache and migraine are also in the differential. Cervicogenic headache is provoked by neck movement, while migraine is provoked by general movement and has a different episode history.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cervicogenic headache (in the presence of cervical pathology) can be diagnosed with a history confirming that the headache is provoked by cervical movement rather than posture, reduced cervical range of motion and associated myofascial tenderness."
+        },
+        {
+          "src": "S3",
+          "quote": "Migraine can be diagnosed with a history confirming that the headache is provoked by movement rather than posture, establishing migrainous biology, including history and trajectory of episodes, presence of aura and vertigo (rather than hearing impairment and tinnitus)."
+        }
+      ],
+      "name": "Cervicogenic headache and migraine"
+    },
+    {
+      "text": "Thunderclap headache presentations are most likely related to acute subarachnoid haemorrhage. SIH should also be considered in this wider differential.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Thunderclap headache presentations are most likely to be related to acute subarachnoid haemorrhage and its wider differential, of which SIH should be considered."
+        }
+      ],
+      "name": "Acute subarachnoid haemorrhage"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Conservative management for up to two weeks is effective in about 28% of patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Conservative management should be discussed with all patients with suspected SIH and implemented for up to 2 weeks from symptom onset, while offering non-targeted EBP as soon as possible, if symptoms do not resolve with conservative management alone."
+        },
+        {
+          "src": "S10",
+          "quote": "Conservative treatment was effective in 28% (95% CI, 18%-37%) of patients"
+        }
+      ],
+      "name": "Conservative management",
+      "use": "Initial management",
+      "watch": "May not be effective for all patients",
+      "standing": "In use"
+    },
+    {
+      "text": "A non-targeted epidural blood patch is the first-line treatment. A single patch is successful in about 64% of patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "First-line treatment is non-targeted epidural blood patch (EBP), which should be performed as early as possible."
+        },
+        {
+          "src": "S10",
+          "quote": "a single epidural blood patch was successful in 64% (95% CI, 56%-72%)."
+        }
+      ],
+      "name": "Non-targeted epidural blood patch",
+      "use": "First-line treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Myelography is used to locate the exact site of the leak.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The purpose of myelography in SIH is to locate the site of a spinal CSF leak in order to plan the targeted treatment."
+        }
+      ],
+      "name": "Myelography",
+      "use": "To locate the leak site",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Targeted patches are performed when a leak site has been identified and is accessible.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Targeted patches should be performed in patients who remain symptomatic following appropriate conservative management and/or non-targeted EBPs, in whom a causative lesion has been identified on DSM or CTM which is safely accessible via an image-guided transcutaneous approach."
+        }
+      ],
+      "name": "Targeted patch",
+      "use": "When leak site is known",
+      "watch": "Requires image guidance",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical repair is considered for patients who remain symptomatic after other treatments and have an identified leak. It is performed by a neurosurgeon with expertise in spinal CSF leaks.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Surgical management of SIH should be considered in patients who remain symptomatic following appropriate conservative management and/or non-targeted EBPs in whom a causative lesion has been identified on DSM or CTM."
+        },
+        {
+          "src": "S3",
+          "quote": "Surgery should be performed by a neurosurgeon with expertise in managing spinal CSF leaks."
+        }
+      ],
+      "name": "Surgical repair",
+      "use": "For persistent symptoms with a known leak",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Endovascular treatment may be considered for CSF-venous fistulas.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "If a CVF is shown on myelography, then endovascular treatment may also be considered as a first-line treatment (along with targeted patching and surgery)."
+        }
+      ],
+      "name": "Endovascular treatment",
+      "use": "For CSF-venous fistulas",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Oral or intravenous caffeine can be considered for symptom management, but it should not delay definitive treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Though evidence for use of medication is sparse, oral caffeine or intravenous caffeine could be considered but this should not delay investigations or definitive treatment."
+        }
+      ],
+      "name": "Caffeine",
+      "use": "Symptom management",
+      "watch": "Sparse evidence",
+      "standing": "In use"
+    },
+    {
+      "text": "Paracetamol and non-steroidal anti-inflammatory drugs can be used for pain relief. Opioids may be required but should be avoided for long-term routine use.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Paracetamol and/or non-steroidal anti-inflammatory drugs can be considered. Opioid medication may be required to provide adequate pain relief, but should be avoided in the routine long-term management of headache in SIH."
+        }
+      ],
+      "name": "Analgesics",
+      "use": "Pain relief",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Deferiprone may be considered for symptomatic patients where the underlying leak cannot be found or treated.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Deferiprone may be considered in symptomatic patients where the underlying CSF leak is unable to be found or treated."
+        }
+      ],
+      "name": "Deferiprone",
+      "use": "For symptomatic patients",
+      "watch": "Only if leak cannot be treated",
+      "standing": "In use"
+    },
+    {
+      "text": "A trial is recruiting to compare two types of CT myelography scans for finding CSF-venous fistulas.",
+      "evidence": [
+        {
+          "src": "S33",
+          "quote": "The purpose of this research study is to compare two types of Computed Tomography Myelography (CTM) scans, one on the photon counting detector scanner (called PCD-CTM) and the other on the energy integrating detector scanner (called EID-CTM); both of which doctors usually use to diagnose abnormal connections between the cerebrospinal fluid and the venous system, or CSF-venous fistulas."
+        }
+      ],
+      "name": "Photon counting detector CT myelography",
+      "use": "To find CSF-venous fistulas",
+      "watch": "Currently in trials",
+      "standing": "In trials"
+    },
+    {
+      "text": "A trial is recruiting to test the use of greater occipital nerve blocks for spontaneous intracranial hypotension.",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "Status: RECRUITING. Phase: not a drug trial. Tests: greater occipital nerve block. Ages: 18 Years to any. Spontaneous Intracranial Hypotension (SIH) is a debilitating neurological disorder caused by a cerebrospinal fluid leak (CSF), with an estimated incidence of 5 per 100,000 persons per year, of which mostly women between the ages of 35 years and 55 years. The typical presentation is moderate-to-severe orthostatic headache and several other possible neurological symptoms, that significantly impact patients' quality of life. Treatment of SIH usually starts with conservative measures, consisting of strict supine bed rest, hydration, caffeine, and simple analgesics. The vast majority of patients will require invasive treatments for their CSF leak, such as epidural blood patches, fibrin glue patches, endovascular coiling, and/or surgical repair. These specialized treatments are only offered in tertiary care centers and require specialized personnel and resources, which implicates a certain wai"
+        }
+      ],
+      "name": "Greater occipital nerve block",
+      "use": "For SIH symptoms",
+      "watch": "Currently in trials",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern is not applicable, as the condition is not typically inherited. However, connective tissue disorders and joint hypermobility may be predisposing factors.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "The evidence identifying possible predisposing conditions is limited but enquiry may be made about connective tissue disorders and joint hypermobility disorders; and spinal pathology including osteophytes, disc herniation and discogenic microspurs in direct relation to the site of the spinal leak."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Work: More than half of patients in a survey had to change their work duties, and more than a quarter lost their job. Two-thirds reported that their condition had affected their financial health.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "More than half of the respondents reported that they had to amend work duties due to SIH, more than a quarter reported that they had lost their job and two-thirds reported that their condition had affected their financial health."
+        }
+      ],
+      "title": "Work and finances"
+    },
+    {
+      "text": "Social life: A study found that 41.5% of patients reported a moderate or severe impact on their social life, and 31.6% reported a severe impact on their partnership. 54.8% reported sick leave for more than 3 months.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Twenty-five (31.6%) patients reported a severe impact on their partnership, 32 (41.5%) reported a moderate or severe impact on their social life. Forty (54.8%) patients reported sick leave for more than 3 months."
+        }
+      ],
+      "title": "Social life and relationships"
+    },
+    {
+      "text": "SIH can occur during pregnancy. Case reports suggest that conservative treatment may be tried first, but epidural blood patches can be used if symptoms do not resolve.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Obstetricians should be aware that spontaneous intracranial hypotension can occur in pregnancy."
+        },
+        {
+          "src": "S26",
+          "quote": "EBP might be proposed to SIH patients also during pregnancy and after a brief period (~10 days) of ineffective conservative treatment, because it could allow faster symptoms improvement and complete recovery."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "The condition is highly disabling. A survey found a median Headache Impact Test-6 score of 68/78, indicating a very severe impact. Health-related quality of life can remain impaired even after treatment.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The mean EuroQol (EQ-5D-5L) Visual Analogue Scale score was 36.4/100 and median Headache Impact Test-6 score was 68/78 (very severe impact)."
+        },
+        {
+          "src": "S20",
+          "quote": "Although all patients were appropriately treated, reduced HRQoL persisted after treatment, underlining the chronic character of this disease."
+        }
+      ],
+      "title": "Mental health and quality of life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is radionuclide cisternography useful for localizing leaks?",
+      "a": {
+        "text": "One study suggests it is useful for diagnosis and management planning, as it revealed direct signs of leaks in 80% of patients.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "RNC revealed direct signs of spinal CSF leaks in 80% of patients."
+          },
+          {
+            "src": "S9",
+            "quote": "RNC is useful for diagnosis and better management planning of SIH."
+          }
+        ]
+      },
+      "b": {
+        "text": "A guideline says this scan has poor spatial and temporal resolutions. It is not recommended for finding where a leak is.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Radionuclide cisternography has poor spatial and temporal resolutions and is not recommended as a tool for localising leaks."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the best first-line spinal imaging?",
+      "a": {
+        "text": "A review suggests spinal MRI with contrast should probably be preferred as the first step over more invasive techniques.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "In view of the availability, safety, and the sensitivity (comparable with other spinal investigations), spinal MRI with contrast should probably be preferred as first step spinal imaging to other more invasive spinal investigations involving the need for spinal punctures and/or the exposure to high doses of radiation."
+          }
+        ]
+      },
+      "b": {
+        "text": "A guideline says a full-spine MRI scan is unlikely to find where a CSF leak is. It can help guide a later invasive myelography scan.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "MRI of the whole spine is not always necessary for the diagnosis and is unlikely to locate the site of the CSF leak, but it can be helpful to identify the presence of findings that may direct subsequent invasive myelography."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my leak?",
+        "What are the next steps if my MRI is normal?",
+        "How long should I try conservative treatment before a blood patch?"
+      ]
+    },
+    {
+      "when": "Before a procedure",
+      "qs": [
+        "What are the risks and benefits of an epidural blood patch for me?",
+        "What should I do if I have a rebound headache after the patch?",
+        "How will you monitor me for complications after the procedure?"
+      ]
+    },
+    {
+      "when": "Long-term management",
+      "qs": [
+        "What are the signs of a complication I should watch for at home?",
+        "How often will I need follow-up appointments or scans?",
+        "What can I do to manage my symptoms on days when the headache is severe?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact pathogenetic mechanism of SIH is unknown.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The exact pathogenetic mechanism of SIH is unknown, and this lack of knowledge has led to a series of misconceptions."
+        }
+      ]
+    },
+    {
+      "text": "We do not know if measuring pressure inside the brain tissue helps with spontaneous intracranial hypotension. Doctors do not suggest this test as part of the usual care.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is unclear whether intraparenchymal intracranial pressure monitoring has a role in SIH and it is not recommended as part of the standard clinical pathway."
+        }
+      ]
+    },
+    {
+      "text": "The best type and duration of conservative treatment needs further studies to clarify.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Based on this finding, it would be beneficial to attempt conservative treatment before EBP in every patient with SIH, but further studies will need to clarify the best type and duration of conservative treatment."
+        }
+      ]
+    },
+    {
+      "text": "Randomized clinical trials are required to confirm the superiority of large epidural blood patches and to investigate the difference between targeted and non-targeted patches.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Randomized clinical trials will be required to confirm the superiority of large EBPs and investigate the potential difference between targeted and nontargeted EBPs."
+        }
+      ]
+    }
+  ]
+}

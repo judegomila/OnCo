@@ -1,0 +1,558 @@
+{
+  "orpha": "64686",
+  "slug": "tolosa-hunt-syndrome",
+  "name": "Tolosa-Hunt syndrome",
+  "synonyms": [
+    "Painful ophthalmoplegia"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:64686",
+      "url": "https://www.orpha.net/en/disease/detail/64686",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Pérez 2016: Evaluation and Management of Tolosa-Hunt Syndrome in Children: A Clinical Update",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2016.06.017",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Kwon 2020: Use of methotrexate in the management of recurrent Tolosa-Hunt syndrome: Two case reports",
+      "url": "https://doi.org/10.1097/md.0000000000019882",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Henriques 2026: Tolosa-Hunt Syndrome: A Diagnostic Challenge and the Complexities of Long-Term Corticosteroid Management",
+      "url": "https://doi.org/10.7759/cureus.116651",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Dutta 2021: Tolosa-Hunt Syndrome: A Review of Diagnostic Criteria and Unresolved Issues",
+      "url": "https://doi.org/10.4103/joco.joco_134_20",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "da 2026: Relapse in Tolosa-Hunt syndrome: pooled recurrence rates and associated factors from a meta-analysis of 456 cases",
+      "url": "https://doi.org/10.1007/s10072-026-08985-7",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Ahmed 2025: Tolosa-Hunt syndrome in children and adolescents: A systematic review",
+      "url": "https://doi.org/10.1111/head.14890",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Piamonte 2021: Tolosa-Hunt syndrome relapse during pregnancy following chronic intake of combined oral contraceptives",
+      "url": "https://doi.org/10.1136/bcr-2020-238944",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Tolosa-Hunt syndrome is a rare inflammatory condition that causes severe pain around one eye and weakness of the eye muscles. It is caused by swelling in the area behind the eye where several nerves pass.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Tolosa-Hunt syndrome is a painful ophthalmoplegia caused by an inflammatory process of unknown etiology in the region of the cavernous sinus, orbital apex, or superior orbital fissure."
+      },
+      {
+        "src": "S1",
+        "quote": "How common: Annual incidence, Worldwide: 1-9 / 1 000 000."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Tolosa-Hunt syndrome is a rare disorder characterized by painful ophthalmoplegia, which means pain around the eye combined with weakness of the eye muscles. The condition is caused by an inflammatory process of unknown cause in the cavernous sinus, orbital apex, or superior orbital fissure. It is considered a diagnosis of exclusion, meaning other causes of painful eye movement problems must be ruled out first.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Tolosa-Hunt syndrome is a painful ophthalmoplegia caused by an inflammatory process of unknown etiology in the region of the cavernous sinus, orbital apex, or superior orbital fissure."
+        },
+        {
+          "src": "S6",
+          "quote": "THS remains fundamentally a diagnosis of exclusion."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Annual incidence, Worldwide: 1-9 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "It is hard to diagnose because early signs can be vague and the condition can look like blood vessel, infection, inflammation, or cancer problems. The International Classification of Headache Disorders, Third Edition (ICHD-3) says a diagnosis needs a one-sided pain around the eye, together with weakness of one or more of the matching third, fourth, and/or sixth eye nerves. A scan or tissue sample must show granulomatous inflammation. The pain must start before the eye muscle weakness by two weeks or less, or at the same time.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Its diagnosis remains challenging because early manifestations may be nonspecific and its clinical and radiological features overlap with several vascular, infectious, inflammatory, and neoplastic conditions."
+        },
+        {
+          "src": "S6",
+          "quote": "According to the International Classification of Headache Disorders, Third Edition (ICHD-3), diagnosis requires unilateral orbital or periorbital headache associated with paresis of one or more of the ipsilateral third, fourth, and/or sixth cranial nerves and demonstration of granulomatous inflammation by MRI or biopsy."
+        },
+        {
+          "src": "S6",
+          "quote": "The headache must precede the ocular motor paresis by ≤2 weeks or develop concurrently with it."
+        }
+      ]
+    },
+    {
+      "text": "Corticosteroids are the main treatment and usually bring quick relief from the eye pain, though the eye muscle weakness may take longer to recover. A good response to steroids supports the diagnosis but does not prove it, because other inflammatory or cancer conditions can also improve with steroids. Recurrence is an important issue, and a meta-analysis of 17 studies reported a pooled recurrence rate of 23%.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Corticosteroids remain the mainstay of treatment and typically result in rapid improvement of orbital pain, although recovery of cranial nerve dysfunction may occur more gradually."
+        },
+        {
+          "src": "S6",
+          "quote": "Nevertheless, corticosteroid responsiveness is supportive rather than specific for THS, and recurrence remains an important consideration during long-term follow-up."
+        },
+        {
+          "src": "S14",
+          "quote": "Seventeen studies encompassing 456 patients met the inclusion criteria."
+        },
+        {
+          "src": "S14",
+          "quote": "The pooled recurrence rate was 23% (95% CI, 17–32%), with substantial heterogeneity (I2 = 59.9%)."
+        }
+      ]
+    },
+    {
+      "text": "For patients with recurrent or steroid-dependent disease, steroid-sparing immunosuppressive therapies may be considered, although evidence is limited. Prolonged corticosteroid exposure can lead to significant adverse effects, particularly in patients with preexisting metabolic or cardiovascular conditions.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "For patients with recurrent, steroid-dependent, or refractory THS, steroid-sparing immunosuppressive therapy may be considered, although the available evidence is limited and is derived largely from retrospective studies and case reports."
+        },
+        {
+          "src": "S6",
+          "quote": "Prolonged corticosteroid exposure may also result in clinically significant adverse effects, particularly in patients with preexisting metabolic or cardiovascular comorbidities."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Annual incidence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000 per year"
+    },
+    {
+      "text": "Chance of recurrence",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The pooled recurrence rate was 23% (95% CI, 17–32%), with substantial heterogeneity (I2 = 59.9%)."
+        }
+      ],
+      "value": "23%"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "All ages"
+    },
+    {
+      "text": "Main treatment",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Corticosteroids remain the mainstay of treatment and typically result in rapid improvement of orbital pain, although recovery of cranial nerve dysfunction may occur more gradually."
+        }
+      ],
+      "value": "Corticosteroids"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "An inflammatory process of unknown cause develops in the cavernous sinus, orbital apex, or superior orbital fissure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Tolosa-Hunt syndrome is a painful ophthalmoplegia caused by an inflammatory process of unknown etiology in the region of the cavernous sinus, orbital apex, or superior orbital fissure."
+        }
+      ]
+    },
+    {
+      "text": "This inflammation affects the cranial nerves that control eye movement, particularly the third, fourth, and sixth nerves.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Clinical manifestations commonly include retro-orbital or periorbital headache, diplopia, ptosis, and restricted ocular movements, with involvement of the oculomotor, trochlear, and abducens nerves."
+        }
+      ]
+    },
+    {
+      "text": "The patient experiences severe pain around one eye, which may be followed by or occur at the same time as weakness of the eye muscles.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The headache must precede the ocular motor paresis by ≤2 weeks or develop concurrently with it."
+        }
+      ]
+    },
+    {
+      "text": "The eye muscle weakness leads to double vision and drooping of the eyelid.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Clinical manifestations commonly include retro-orbital or periorbital headache, diplopia, ptosis, and restricted ocular movements, with involvement of the oculomotor, trochlear, and abducens nerves."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can occur at all ages, including in children.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    },
+    {
+      "text": "In children, the median age at diagnosis was 11 years, with a female predominance.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The median (interquartile range [IQR]) age was 11 (8-15) years, with a female predominance (70% [43/61])."
+        }
+      ],
+      "age": "Children",
+      "title": "Pediatric cases"
+    }
+  ],
+  "body": [
+    {
+      "text": "Pain around the eye, double vision, drooping eyelid, and restricted eye movements.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Clinical manifestations commonly include retro-orbital or periorbital headache, diplopia, ptosis, and restricted ocular movements, with involvement of the oculomotor, trochlear, and abducens nerves."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The first and second divisions of the trigeminal nerve may also be affected.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The ophthalmic and maxillary divisions of the trigeminal nerve may also be affected because of their anatomical relationship with the cavernous sinus."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis follows the International Classification of Headache Disorders, Third Edition (ICHD-3) criteria. These need a one-sided pain around the eye, weakness of one or more of the matching third, fourth, and/or sixth eye nerves, and a scan or tissue sample showing granulomatous inflammation.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "According to the International Classification of Headache Disorders, Third Edition (ICHD-3), diagnosis requires unilateral orbital or periorbital headache associated with paresis of one or more of the ipsilateral third, fourth, and/or sixth cranial nerves and demonstration of granulomatous inflammation by MRI or biopsy."
+        }
+      ]
+    },
+    {
+      "text": "Contrast-enhanced MRI is the principal imaging modality. It can show enlargement and enhancement of the cavernous sinus. However, MRI findings are not specific and can be seen in other conditions.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Contrast-enhanced MRI is the principal imaging modality for evaluating the cavernous sinus and adjacent structures, while laboratory investigations and additional imaging are directed toward excluding alternative causes."
+        },
+        {
+          "src": "S6",
+          "quote": "MRI abnormalities in THS are not pathognomonic."
+        },
+        {
+          "src": "S8",
+          "quote": "MRI features suggestive of CS involvement in THS include enlargement and dural margin convexity, with or without abnormal tissue, which is isointense with gray matter on T1-weighted images and isointense to slightly hypointense on T2-weighted sequences. The abnormal tissue enhances markedly with contrast."
+        }
+      ]
+    },
+    {
+      "text": "The condition is a diagnosis of exclusion, requiring investigation to rule out vascular disorders, infections, neoplasms, and systemic inflammatory diseases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "THS remains fundamentally a diagnosis of exclusion."
+        },
+        {
+          "src": "S6",
+          "quote": "The differential diagnosis of painful ophthalmoplegia is broad and includes vascular disorders such as intracranial aneurysm and cavernous sinus thrombosis; infectious processes involving the orbit or cavernous sinus; neoplastic lesions; systemic inflammatory and granulomatous diseases, including sarcoidosis, granulomatosis with polyangiitis, systemic lupus erythematosus, and IgG4-related disease; and other neurological conditions such as diabetic cranial neuropathy."
+        }
+      ]
+    },
+    {
+      "text": "Some patients may have normal MRI findings, which can make diagnosis difficult. A normal MRI should not preclude the diagnosis, and repeat imaging may be needed.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In a retrospective review of published THS cases between 1998 and 2002, they found that 48% of cases meeting the ICHD-2 diagnostic criteria for THS had normal neuroimaging."
+        },
+        {
+          "src": "S8",
+          "quote": "Radiologically, visible lesions may take some time to develop, and therefore, a normal MRI should not preclude a diagnosis of THS."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Vascular disorders such as intracranial aneurysm and cavernous sinus thrombosis can mimic the condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The differential diagnosis of painful ophthalmoplegia is broad and includes vascular disorders such as intracranial aneurysm and cavernous sinus thrombosis; infectious processes involving the orbit or cavernous sinus; neoplastic lesions; systemic inflammatory and granulomatous diseases, including sarcoidosis, granulomatosis with polyangiitis, systemic lupus erythematosus, and IgG4-related disease; and other neurological conditions such as diabetic cranial neuropathy."
+        }
+      ],
+      "name": "Vascular disorders"
+    },
+    {
+      "text": "Infections of the orbit or cavernous sinus can look similar.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The differential diagnosis of painful ophthalmoplegia is broad and includes vascular disorders such as intracranial aneurysm and cavernous sinus thrombosis; infectious processes involving the orbit or cavernous sinus; neoplastic lesions; systemic inflammatory and granulomatous diseases, including sarcoidosis, granulomatosis with polyangiitis, systemic lupus erythematosus, and IgG4-related disease; and other neurological conditions such as diabetic cranial neuropathy."
+        }
+      ],
+      "name": "Infections"
+    },
+    {
+      "text": "Neoplastic lesions such as meningioma and lymphoma can be mistaken for the condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The differential diagnosis of painful ophthalmoplegia is broad and includes vascular disorders such as intracranial aneurysm and cavernous sinus thrombosis; infectious processes involving the orbit or cavernous sinus; neoplastic lesions; systemic inflammatory and granulomatous diseases, including sarcoidosis, granulomatosis with polyangiitis, systemic lupus erythematosus, and IgG4-related disease; and other neurological conditions such as diabetic cranial neuropathy."
+        },
+        {
+          "src": "S8",
+          "quote": "Thus, FP may be seen in neoplasms (meningioma, lymphoma), inflammatory lesions (sarcoidosis), and infections."
+        }
+      ],
+      "name": "Neoplasms"
+    },
+    {
+      "text": "Several whole-body conditions that cause inflammation and lumps of immune cells can look alike. These include sarcoidosis, granulomatosis with polyangiitis, systemic lupus erythematosus, and IgG4-related disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The differential diagnosis of painful ophthalmoplegia is broad and includes vascular disorders such as intracranial aneurysm and cavernous sinus thrombosis; infectious processes involving the orbit or cavernous sinus; neoplastic lesions; systemic inflammatory and granulomatous diseases, including sarcoidosis, granulomatosis with polyangiitis, systemic lupus erythematosus, and IgG4-related disease; and other neurological conditions such as diabetic cranial neuropathy."
+        }
+      ],
+      "name": "Systemic inflammatory diseases"
+    },
+    {
+      "text": "Diabetic cranial neuropathy is another condition that can cause painful eye movement problems.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The differential diagnosis of painful ophthalmoplegia is broad and includes vascular disorders such as intracranial aneurysm and cavernous sinus thrombosis; infectious processes involving the orbit or cavernous sinus; neoplastic lesions; systemic inflammatory and granulomatous diseases, including sarcoidosis, granulomatosis with polyangiitis, systemic lupus erythematosus, and IgG4-related disease; and other neurological conditions such as diabetic cranial neuropathy."
+        }
+      ],
+      "name": "Diabetic cranial neuropathy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Corticosteroids are the main treatment and usually bring quick relief from the eye pain, though the eye muscle weakness may take longer to recover.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Corticosteroids remain the mainstay of treatment and typically result in rapid improvement of orbital pain, although recovery of cranial nerve dysfunction may occur more gradually."
+        },
+        {
+          "src": "S6",
+          "quote": "Prolonged corticosteroid exposure may also result in clinically significant adverse effects, particularly in patients with preexisting metabolic or cardiovascular comorbidities."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "First-line treatment for pain and inflammation",
+      "watch": "Prolonged use can cause significant adverse effects, particularly in patients with preexisting metabolic or cardiovascular conditions.",
+      "standing": "In use"
+    },
+    {
+      "text": "Methotrexate has been used as a second-line treatment for recurrent disease, with case reports showing successful clinical remission.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "These cases add to the evidence for the use of methotrexate as a second-line therapeutic agent for those patients with recurrent THS attacks."
+        },
+        {
+          "src": "S4",
+          "quote": "We report 2 cases with successful clinical remission of recurrent THS after treatment with steroids followed by methotrexate."
+        }
+      ],
+      "name": "Methotrexate",
+      "use": "Second-line treatment for recurrent disease",
+      "watch": "Evidence is limited to case reports.",
+      "standing": "In use"
+    },
+    {
+      "text": "Other steroid-sparing agents such as azathioprine, mycophenolate mofetil, and infliximab have been used in some cases, but evidence is limited.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Agents including azathioprine, methotrexate, and mycophenolate mofetil have been used as steroid-sparing or second-line therapies."
+        },
+        {
+          "src": "S4",
+          "quote": "Cyclosporine, azathioprine, methotrexate, mycophenolate mofetil, infliximab, and radiotherapy can be considered as second-line treatment."
+        },
+        {
+          "src": "S4",
+          "quote": "However, there is insufficient evidence for treatments preventing recurrence of THS."
+        }
+      ],
+      "name": "Other immunosuppressants",
+      "use": "Second-line treatment for recurrent or steroid-dependent disease",
+      "watch": "There is insufficient evidence for the efficacy of these second-line treatments.",
+      "standing": "In use"
+    },
+    {
+      "text": "Radiotherapy has been used as a second-line therapy in some cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Radiotherapy has also been used as a second-line therapy."
+        },
+        {
+          "src": "S4",
+          "quote": "However, there is insufficient evidence for the efficacy of these second-line treatments."
+        }
+      ],
+      "name": "Radiotherapy",
+      "use": "Second-line treatment",
+      "watch": "There is insufficient evidence for the efficacy of this treatment.",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Pregnancy and pregnancy-related hormones have been identified as potential triggers for the condition.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Pregnancy and pregnancy-related hormones have been identified as potential triggers."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Long-term follow-up is important because the condition may relapse, and management of corticosteroid-related complications requires coordination between primary and secondary care.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Long-term follow-up is additionally important because THS may relapse."
+        },
+        {
+          "src": "S6",
+          "quote": "close collaboration between primary and secondary care is therefore important, with the family physician playing a central role in longitudinal monitoring, management of treatment-related complications, optimization of chronic comorbidities, and coordination of multidisciplinary care."
+        }
+      ],
+      "title": "Long-term follow-up"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should a response to steroids be used as a diagnostic criterion?",
+      "a": {
+        "text": "Some sources note that response to steroids is a characteristic feature of the condition and was previously used as a diagnostic criterion.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "Zhang et al. questioned the logic behind complete removal of steroid response as a criterion, since treatment response to corticosteroids is still a very characteristic feature of THS, and resolution after steroid treatment is required to confirm a diagnosis of THS."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources emphasize that steroid responsiveness is not specific and should not be the basis of diagnosis, as other conditions may also respond to steroids.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Nevertheless, corticosteroid responsiveness is supportive rather than specific for THS, and recurrence remains an important consideration during long-term follow-up."
+          },
+          {
+            "src": "S8",
+            "quote": "In ICHD-3, response to steroids was removed altogether, as response to treatment should not be the basis of diagnosis."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests are needed to rule out other causes of my symptoms?",
+        "How certain is the diagnosis, and what would make you reconsider it?",
+        "What are the risks of the treatment you are recommending?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How will you monitor for side effects from the steroids?",
+        "What should I do if my symptoms come back?",
+        "How long will I need to take this medication?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What is the chance of my symptoms returning?",
+        "What regular check-ups will I need?",
+        "Who should I contact if I have new symptoms?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the inflammatory process is unknown.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Tolosa-Hunt syndrome is a painful ophthalmoplegia caused by an inflammatory process of unknown etiology in the region of the cavernous sinus, orbital apex, or superior orbital fissure."
+        }
+      ]
+    },
+    {
+      "text": "There is insufficient evidence for treatments that prevent recurrences.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, there is insufficient evidence for treatments preventing recurrence of THS."
+        }
+      ]
+    },
+    {
+      "text": "The optimal dose or duration of treatment has not been defined.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Moreover, the optimal dose or duration of treatment has not been defined."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "orpha": "448270",
+  "slug": "ectopia-cordis",
+  "name": "Ectopia cordis",
+  "synonyms": [
+    "Extrathoracic heart"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:448270",
+      "url": "https://www.orpha.net/en/disease/detail/448270",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Achiron 1991: Prenatal sonographic diagnosis and perinatal management of ectopia cordis",
+      "url": "https://doi.org/10.1046/j.1469-0705.1991.01060431.x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Türkyilmaz 2019: Prenatal Diagnosis and Management of Ectopia Cordis: Varied Presentation Spectrum",
+      "url": "https://doi.org/10.1080/15513815.2018.1556367",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Gbenou 2021: [Subtotal sternal agenesis with ectopia cordis: surgical management and long-term outcome (a case in Benin)]",
+      "url": "https://doi.org/10.11604/pamj.2021.39.233.25646",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Harring 2015: Management of Pentalogy of Cantrell with complete ectopia cordis and Double Outlet Right Ventricle",
+      "url": "https://doi.org/10.1111/cga.12096",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Araujo 2023: Ectopia cordis: prenatal diagnosis, perinatal outcomes, and postnatal follow-up of an international multicenter cohort case series",
+      "url": "https://doi.org/10.1080/14767058.2023.2203791",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Ectopia cordis is a rare birth defect where the heart sits partly or fully outside the chest. It can occur on its own or as part of a group of defects known as Pentalogy of Cantrell.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Ectopia cordis is a rare malformation presenting as an isolated lesion or as part of the Cantrell's pentology syndrome."
+      },
+      {
+        "src": "S4",
+        "quote": "L´ectopia cordis ou exocardie est une hernie congénitale du cœur se situant partiellement ou complètement en dehors de la paroi thoracique à travers une fente sternale ou une agénésie sternale."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Ectopia cordis is a rare congenital anomaly where the heart is located outside the chest wall. It can occur on its own or as part of a group of defects known as Pentalogy of Cantrell.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ectopia cordis is a rare malformation presenting as an isolated lesion or as part of the Cantrell's pentology syndrome."
+        },
+        {
+          "src": "S3",
+          "quote": "Ectopia cordis (EC) is a congenital anomaly associated with heart defects and extracardiac malformations."
+        },
+        {
+          "src": "S4",
+          "quote": "L´ectopia cordis ou exocardie est une hernie congénitale du cœur se situant partiellement ou complètement en dehors de la paroi thoracique à travers une fente sternale ou une agénésie sternale."
+        }
+      ]
+    },
+    {
+      "text": "The condition is usually found during pregnancy using ultrasound. Doctors must look carefully for other problems, as the outlook depends on what else is present.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prenatal ultrasonographic diagnosis of ectopia cordis must be followed by a careful search for associated anomalies, since the prognosis may vary accordingly."
+        },
+        {
+          "src": "S6",
+          "quote": "EC was diagnosed by fetal echocardiography at a mean gestational age of 20.3 ± 8.6 weeks (range, 8-35 weeks)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal."
+        }
+      ],
+      "value": "Before birth"
+    },
+    {
+      "text": "What it is linked to",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ectopia cordis (EC) is a congenital anomaly associated with heart defects and extracardiac malformations."
+        }
+      ],
+      "value": "Heart and body defects"
+    },
+    {
+      "text": "How it is found",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "EC was diagnosed by fetal echocardiography at a mean gestational age of 20.3 ± 8.6 weeks (range, 8-35 weeks)."
+        }
+      ],
+      "value": "Ultrasound"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The chest wall does not form correctly before birth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "L´absence de formation des barres sternales appariées, de leur migration et de leur fusion sur la ligne médiane, est à l´origine d´une série de défauts allant de l´agénésie sternale à des degrés variables de fentes sternales."
+        }
+      ]
+    },
+    {
+      "text": "This leaves a gap in the front of the chest.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "L´ectopia cordis ou exocardie est une hernie congénitale du cœur se situant partiellement ou complètement en dehors de la paroi thoracique à travers une fente sternale ou une agénésie sternale."
+        }
+      ]
+    },
+    {
+      "text": "The heart moves partly or fully into this gap.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "L´ectopia cordis ou exocardie est une hernie congénitale du cœur se situant partiellement ou complètement en dehors de la paroi thoracique à travers une fente sternale ou une agénésie sternale."
+        }
+      ]
+    },
+    {
+      "text": "The heart can be seen beating outside the body.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Le cœur fonctionnel, est recouvert ou non par le péricarde, les muscles et la peau."
+        },
+        {
+          "src": "S4",
+          "quote": "un défect pré sternal avec une absence du sternum et le cœur faisant protrusion en dehors de la cage thoracique."
+        },
+        {
+          "src": "S4",
+          "quote": "une zone cicatricielle dans la région pré sternale avec des mouvements paradoxaux et des battements extra-thoraciques du cœur"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: The condition is present from the start of development and can be seen on ultrasound.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal."
+        },
+        {
+          "src": "S6",
+          "quote": "EC was diagnosed by fetal echocardiography at a mean gestational age of 20.3 ± 8.6 weeks (range, 8-35 weeks)."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Prenatal"
+    },
+    {
+      "text": "At birth: Some babies need surgery soon after birth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "En fonction de la forme anatomique, il est recommandé une prise en charge dans la période néonatale."
+        },
+        {
+          "src": "S6",
+          "quote": "Of the seven fetuses that were born alive, four of them died, and three infants underwent surgery."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn"
+    },
+    {
+      "text": "Childhood and beyond: Children who survive can grow and attend school. Some may need long-term care or wear a protective device.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Now, she is 13 years old, is attending school and has a satisfactory clinical condition."
+        },
+        {
+          "src": "S5",
+          "quote": "After 11 years of follow up our patient now is without relevant limitations solely wearing a thoracic shelter."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The heart sits outside the chest wall, which can be seen and felt beating.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "un défect pré sternal avec une absence du sternum et le cœur faisant protrusion en dehors de la cage thoracique."
+        },
+        {
+          "src": "S4",
+          "quote": "une zone cicatricielle dans la région pré sternale avec des mouvements paradoxaux et des battements extra-thoraciques du cœur"
+        }
+      ],
+      "part": "Chest",
+      "name": "Chest"
+    },
+    {
+      "text": "It can have holes or other defects in the heart.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Five patients showed conotruncal abnormalities and six ventricular septal defects."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Problems with the belly wall, such as an omphalocele, can occur.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Routine sonographic examination at 18 weeks of gestation revealed protrusion of the heart into the amniotic fluid, ventricular septal defect and omphalocele."
+        },
+        {
+          "src": "S3",
+          "quote": "Abdominal wall defects were detected in six fetuses."
+        }
+      ],
+      "part": "Abdomen",
+      "name": "Abdomen"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "It can be found with an ultrasound during pregnancy.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "EC was diagnosed by fetal echocardiography at a mean gestational age of 20.3 ± 8.6 weeks (range, 8-35 weeks)."
+        }
+      ]
+    },
+    {
+      "text": "Doctors must look for other problems, as these affect the outlook.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prenatal ultrasonographic diagnosis of ectopia cordis must be followed by a careful search for associated anomalies, since the prognosis may vary accordingly."
+        }
+      ]
+    },
+    {
+      "text": "Some problems, like cleft lips or certain heart defects, may only be found after birth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Postnatal evaluation performed in all cases additionally detected cleft lips/palates in two fetuses and tetralogy of Fallot in one."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be part of Pentalogy of Cantrell.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ectopia cordis is a rare malformation presenting as an isolated lesion or as part of the Cantrell's pentology syndrome."
+        }
+      ],
+      "name": "Pentalogy of Cantrell"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to fix the chest wall, such as using plates or mesh.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "une ostéosynthèse en forme de pont sur le défect sternal, à l ́aide de 2 plaques d ́acier fixées de part et d ́autre par des fils d ́acier aux arcs costaux antérieurs 3, 4 et 5."
+        },
+        {
+          "src": "S4",
+          "quote": "Les suites opératoires ont été marquées par une infection de la plaie opératoire, suivie d´un lâchage des berges mettant à nu la prothèse de Dura Mater dont on avait procédé à l´ablation suivie d´une plastie cutanée en “Z” (3 e mois)."
+        },
+        {
+          "src": "S4",
+          "quote": "La survenue d´un rejet tardif de la plaque de silicone au 12 e mois avait entraîné son ablation."
+        }
+      ],
+      "name": "Chest wall repair",
+      "use": "To close the gap in the chest",
+      "watch": "Risk of infection or the material being rejected",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not passed from parents to children in a known pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A child who survived was attending school and had a good health condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Now, she is 13 years old, is attending school and has a satisfactory clinical condition."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "Some people may need to wear a protective device over their chest.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "After 11 years of follow up our patient now is without relevant limitations solely wearing a thoracic shelter."
+        }
+      ],
+      "title": "Protection"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What other problems does my baby have?",
+        "How will these affect the outlook?",
+        "What tests do we need to do?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What surgery is needed?",
+        "What are the risks of the surgery?",
+        "Will the heart be moved back into the chest?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What will daily life be like?",
+        "Does my child need a protective device?",
+        "What check-ups will we need?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Theories suggest the chest wall may fail to form correctly because of metabolic or genetic causes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Selon les théories actuelles l'agénésie sternale pourrait être due à des déficiences métaboliques ou à des anomalies génétiques: un déficit en riboflavine, un héritage génétique de transmission autosomique récessive avec une pénétrance variable."
+        }
+      ]
+    }
+  ]
+}

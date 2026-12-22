@@ -1,0 +1,530 @@
+{
+  "orpha": "2744",
+  "slug": "horizontal-gaze-palsy-with-progressive-scoliosis",
+  "name": "Horizontal gaze palsy with progressive scoliosis",
+  "synonyms": [
+    "HGPPS",
+    "Progressive external ophthalmoplegia and scoliosis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2744",
+      "url": "https://www.orpha.net/en/disease/detail/2744",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Pinero-Pinto 2020: Mutation in ROBO 3 Gene in Patients with Horizontal Gaze Palsy with Progressive Scoliosis Syndrome: A Systematic Review",
+      "url": "https://doi.org/10.3390/ijerph17124467",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Xiu 2021: Introducing and Reviewing a Novel Mutation of ROBO3 in Horizontal Gaze Palsy with Progressive Scoliosis from a Chinese Family",
+      "url": "https://doi.org/10.1007/s12031-020-01650-4",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Harahsheh 2025: 20 years of ROBO3-related horizontal gaze palsy with progressive scoliosis: a mini-review",
+      "url": "https://doi.org/10.1007/s10048-025-00811-0",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Horizontal gaze palsy with progressive scoliosis is a rare inherited condition that stops the eyes from moving side to side and causes the spine to curve as a child grows. It is caused by changes in the ROBO3 gene.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Horizontal gaze palsy with progressive scoliosis (HGPPS) is a rare, inherited disorder characterized by a congenital absence of conjugate horizontal eye movements with progressive scoliosis developing in childhood and adolescence."
+      },
+      {
+        "src": "S2",
+        "quote": "Mutations in the Roundabout ( ROBO 3) gene located on chromosome 11q23-25 are responsible for the development of horizontal gaze palsy and progressive scoliosis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "This condition is a rare, inherited disorder. It is passed down in an autosomal recessive way and is caused by changes in the ROBO3 gene. In this condition, the corticospinal and somatosensory axon tracts fail to cross the midline in the medulla.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Horizontal gaze palsy with progressive scoliosis (HGPPS) is a rare, inherited disorder characterized by a congenital absence of conjugate horizontal eye movements with progressive scoliosis developing in childhood and adolescence."
+        },
+        {
+          "src": "S2",
+          "quote": "Mutations in the Roundabout ( ROBO 3) gene located on chromosome 11q23-25 are responsible for the development of horizontal gaze palsy and progressive scoliosis."
+        },
+        {
+          "src": "S5",
+          "quote": "an autosomal recessive disorder that is characterized by failure of the corticospinal and somatosensory axon tracts to decussate in the medulla."
+        }
+      ]
+    },
+    {
+      "text": "The main features are an inability to move the eyes horizontally from birth and a spinal curve that gets worse in childhood. Vertical eye movements usually stay normal. The spine curve can become severe and may need surgery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HGPPS is characterized by the congenital absence or severe restriction of horizontal gaze and progressive scoliosis that begins in early childhood."
+        },
+        {
+          "src": "S2",
+          "quote": "All the selected studies found two common characteristics in the ophthalmic and optometric examinations: the restriction or absence of the horizontal gaze and the preserved vertical gaze."
+        },
+        {
+          "src": "S2",
+          "quote": "Most studies report that it should be treated surgically, and that begins in early childhood. Mild or moderate scoliosis has also been described in some cases, but in many other cases, corrective surgery has been necessary due to the large angulation of the scoliotic curve."
+        }
+      ]
+    },
+    {
+      "text": "Brain scans show a specific pattern of underdevelopment in the brainstem, including a flattened base of the pons and a butterfly-shaped medulla.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The study conducted by Jen et al. carried out high-resolution magnetic resonance imaging (MRI) in eight patients from four families and described that an abnormal flattening of the base of the pons and hypoplasia in the pontine tegmentum were evident in sagittal sections."
+        },
+        {
+          "src": "S2",
+          "quote": "The medulla frequently appeared butterfly-shaped, with anterior flattening and an unusual indentation in the midline."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis needs a team approach. A brain scan can suggest the condition, but a genetic test for the ROBO3 gene is needed to confirm it. This helps guide eye care, spine treatment, and advice for the family.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HGPPS requires a multidisciplinary diagnostic approach, in which magnetic resonance imaging might be the first technique to suggest the diagnosis, which should be verified by an analysis of the ROBO 3 gene."
+        },
+        {
+          "src": "S2",
+          "quote": "This is important to allow for adequate ocular follow up, apply supportive therapies to prevent the rapid progression of scoliosis, and lead to appropriate genetic counseling."
+        }
+      ]
+    },
+    {
+      "text": "Most reported cases come from small studies or single families. Early diagnosis helps prevent problems with the eyes and spine. The exact number of people affected is unknown.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Since all the studies were case reports or case series, the number of subjects was small."
+        },
+        {
+          "src": "S2",
+          "quote": "The early clinical and neuroimaging diagnosis of HGPPS is fundamental for the prevention of the ocular and orthopedic problems that are associated with this pathology."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The eyes cannot move side to side",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HGPPS is characterized by the congenital absence or severe restriction of horizontal gaze and progressive scoliosis that begins in early childhood."
+        }
+      ],
+      "value": "Horizontal gaze palsy"
+    },
+    {
+      "text": "The spine curves and gets worse as the child grows",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HGPPS is characterized by the congenital absence or severe restriction of horizontal gaze and progressive scoliosis that begins in early childhood."
+        }
+      ],
+      "value": "Progressive scoliosis"
+    },
+    {
+      "text": "It is passed down from both parents",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Changes in the ROBO3 gene cause the condition",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mutations in the Roundabout ( ROBO 3) gene located on chromosome 11q23-25 are responsible for the development of horizontal gaze palsy and progressive scoliosis."
+        }
+      ],
+      "value": "ROBO3 gene"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Changes in the ROBO3 gene are responsible for the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mutations in the Roundabout ( ROBO 3) gene located on chromosome 11q23-25 are responsible for the development of horizontal gaze palsy and progressive scoliosis."
+        }
+      ]
+    },
+    {
+      "text": "This protein is needed for nerve fibres to cross the midline of the brain and spinal cord during development.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "ROBO3 is a member of the Roundabout (ROBO) gene family of evolutionarily conserved guidance receptors, which plays crucial roles in axon crossing of the CNS midline."
+        }
+      ]
+    },
+    {
+      "text": "Brain scans show a divided pons, a butterfly-shaped medulla, and the absence of the facial colliculus, which is a result of uncrossed corticospinal tracts.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These images show the characteristic congenital anatomical abnormalities of the brainstem that explain the clinical manifestations in these patients: signs of a divided protuberance, due to an abnormally developed medial longitudinal fascicle and abducens nuclei, a butterfly-shaped medulla, and the absence of the facial colliculus as a result of uncrossed corticospinal tracts."
+        }
+      ]
+    },
+    {
+      "text": "The eyes cannot move sideways, and the muscles that hold the spine straight do not work in balance, so the spine curves.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, the severe scoliosis that develops during childhood is less well understood and is thought to involve asynchronous muscle contractions, which underlie the breathing deficits in ROBO 3 mutant mice as well as defects in axial motor control."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Eye movement problems are usually noticed before the spine curve.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Eye movement symptoms are noticed earlier than scoliosis."
+        },
+        {
+          "src": "S3",
+          "quote": "He developed horizontal eye movement disorder at the age of 1 year and scoliosis at the age of 11 years."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Eye movement problems"
+    },
+    {
+      "text": "In early childhood, the spine starts to curve. The curve gets worse as the child grows.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HGPPS is characterized by the congenital absence or severe restriction of horizontal gaze and progressive scoliosis that begins in early childhood."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Spine curve begins"
+    },
+    {
+      "text": "In early childhood, the spine curve can become severe and may need surgery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most studies report that it should be treated surgically, and that begins in early childhood. Mild or moderate scoliosis has also been described in some cases, but in many other cases, corrective surgery has been necessary due to the large angulation of the scoliotic curve."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Spine curve worsens"
+    }
+  ],
+  "body": [
+    {
+      "text": "The eyes cannot move side to side. Vertical eye movements usually stay normal. Some people also have crossed eyes or a shaking of the eyes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All the selected studies found two common characteristics in the ophthalmic and optometric examinations: the restriction or absence of the horizontal gaze and the preserved vertical gaze."
+        },
+        {
+          "src": "S1",
+          "quote": "Strabismus: Frequent (79-30%). Visual impairment: Frequent (79-30%). Nystagmus: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eye movement"
+    },
+    {
+      "text": "The spine curves sideways and gets worse. This can cause pain and affect the lungs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Progressive scoliosis is also considered a pathognomonic characteristic of this disorder. It is the most frequent reason for medical consultation in these patients because it produces an important functional limitation, lung involvement and pain, and it often requires surgery."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spine"
+    },
+    {
+      "text": "The brainstem has a different shape, with a divided pons and a butterfly-shaped lower part. This is seen on brain scans.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These images show the characteristic congenital anatomical abnormalities of the brainstem that explain the clinical manifestations in these patients: signs of a divided protuberance, due to an abnormally developed medial longitudinal fascicle and abducens nuclei, a butterfly-shaped medulla, and the absence of the facial colliculus as a result of uncrossed corticospinal tracts."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brainstem"
+    },
+    {
+      "text": "Some people have a small head, a short neck, low muscle tone, or a delay in bone growth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short neck: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed skeletal maturation: Frequent (79-30%)."
+        }
+      ],
+      "part": "Body",
+      "name": "Other body parts"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Eye follow-up is needed after diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This is important to allow for adequate ocular follow up, apply supportive therapies to prevent the rapid progression of scoliosis, and lead to appropriate genetic counseling."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ocular follow up",
+      "who": "People with the condition",
+      "start": "From diagnosis",
+      "repeat": "Not specified"
+    },
+    {
+      "text": "Supportive therapies are used to prevent the spine curve from getting worse.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This is important to allow for adequate ocular follow up, apply supportive therapies to prevent the rapid progression of scoliosis, and lead to appropriate genetic counseling."
+        }
+      ],
+      "organ": "Spine",
+      "test": "Supportive therapies",
+      "who": "People with the condition",
+      "start": "From diagnosis",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A brain scan might be the first test to suggest the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HGPPS requires a multidisciplinary diagnostic approach, in which magnetic resonance imaging might be the first technique to suggest the diagnosis, which should be verified by an analysis of the ROBO 3 gene."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test for the ROBO3 gene is needed to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HGPPS requires a multidisciplinary diagnostic approach, in which magnetic resonance imaging might be the first technique to suggest the diagnosis, which should be verified by an analysis of the ROBO 3 gene."
+        }
+      ]
+    },
+    {
+      "text": "Some people have the condition but no ROBO3 change is found, so a negative genetic test does not rule it out.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "whereas HGPPS with scoliosis has been described without detectable mutations in ROBO3 gene, it is not possible to state that scoliosis is linked to ROBO3 mutations."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Surgery to straighten the spine is used when the curve is severe.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most studies report that it should be treated surgically, and that begins in early childhood. Mild or moderate scoliosis has also been described in some cases, but in many other cases, corrective surgery has been necessary due to the large angulation of the scoliotic curve."
+        }
+      ],
+      "name": "Spinal surgery",
+      "use": "To correct a severe spine curve",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Supportive care is used to slow the worsening of the spine curve.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This is important to allow for adequate ocular follow up, apply supportive therapies to prevent the rapid progression of scoliosis, and lead to appropriate genetic counseling."
+        }
+      ],
+      "name": "Supportive therapies",
+      "use": "To prevent the spine curve from getting worse quickly",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Eye follow-up is part of the care for this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This is important to allow for adequate ocular follow up, apply supportive therapies to prevent the rapid progression of scoliosis, and lead to appropriate genetic counseling."
+        }
+      ],
+      "name": "Ocular follow up",
+      "use": "Part of the care",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is passed down in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S3",
+          "quote": "Horizontal gaze palsy with progressive scoliosis (HGPPS) is an autosomal recessive disorder caused by ROBO3 gene mutations."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Parents who carry a change in the ROBO3 gene usually do not have the condition themselves.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In 2004, this pathogenesis was linked to mutations on ROBO3 genes in consanguineous families with autosomal recessive inheritance pattern of the disease."
+        },
+        {
+          "src": "S3",
+          "quote": "Horizontal gaze palsy with progressive scoliosis (HGPPS) is an autosomal recessive disorder caused by ROBO3 gene mutations."
+        }
+      ],
+      "q": "Can parents have it?"
+    },
+    {
+      "text": "Genetic counselling is part of the care for this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This is important to allow for adequate ocular follow up, apply supportive therapies to prevent the rapid progression of scoliosis, and lead to appropriate genetic counseling."
+        }
+      ],
+      "q": "What advice is available for families?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with the condition can have few day-to-day problems, but the spine curve can limit movement and cause pain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These patients appear to have few functional consequences, but results from standardized neuropsychological tests are currently unknown."
+        },
+        {
+          "src": "S2",
+          "quote": "Progressive scoliosis is also considered a pathognomonic characteristic of this disorder. It is the most frequent reason for medical consultation in these patients because it produces an important functional limitation, lung involvement and pain, and it often requires surgery."
+        }
+      ],
+      "title": "Day to day life"
+    },
+    {
+      "text": "The spine curve can cause lung involvement.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Progressive scoliosis is also considered a pathognomonic characteristic of this disorder. It is the most frequent reason for medical consultation in these patients because it produces an important functional limitation, lung involvement and pain, and it often requires surgery."
+        }
+      ],
+      "title": "Lungs"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What does the brain scan show, and how does it fit with the genetic test?",
+        "What eye checks will my child need, and how often?",
+        "How will we watch the spine, and what signs mean it is getting worse?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What supportive care can help the spine before surgery is needed?",
+        "When would surgery be considered, and what would it involve?",
+        "What can we do to help my child's eyes and vision?"
+      ]
+    },
+    {
+      "when": "About the family",
+      "qs": [
+        "What are the chances of another child having this condition?",
+        "Can my child's siblings be tested?",
+        "What genetic counselling is available for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not known exactly why the spine curves in this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, the severe scoliosis that develops during childhood is less well understood and is thought to involve asynchronous muscle contractions, which underlie the breathing deficits in ROBO 3 mutant mice as well as defects in axial motor control."
+        }
+      ]
+    },
+    {
+      "text": "It is not known how the condition affects thinking and learning, as standard tests have not been done.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These patients appear to have few functional consequences, but results from standardized neuropsychological tests are currently unknown."
+        }
+      ]
+    },
+    {
+      "text": "It is not known whether different changes in the ROBO3 gene cause different symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "it is unclear if ROBO3 mutations alter ligand recognition, protein folding, or targeting and whether resultant changes in protein function might have a differential effect on developing nerve fiber tract decussating and/or on clinical expression such as scoliosis."
+        }
+      ]
+    }
+  ]
+}

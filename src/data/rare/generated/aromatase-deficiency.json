@@ -1,0 +1,404 @@
+{
+  "orpha": "91",
+  "slug": "aromatase-deficiency",
+  "name": "Aromatase deficiency",
+  "synonyms": [
+    "Congenital estrogen deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:91",
+      "url": "https://www.orpha.net/en/disease/detail/91",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Miedlich 2016: Aromatase deficiency in a male patient - Case report and review of the literature",
+      "url": "https://doi.org/10.1016/j.bone.2016.09.024",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Fan 2020: Aromatase deficiency: A case series of 46, XX Chinese children and a systematic review of the literature",
+      "url": "https://doi.org/10.1111/cen.14277",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Yami 2024: 46,XX aromatase deficiency: A single-center experience with the varied spectrum and recurrent variants, and a systematic review of hormonal parameters",
+      "url": "https://doi.org/10.1016/j.ando.2023.05.010",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Ren 2026: [A novel CYP19A1 variant causing aromatase deficiency in a family: case report and literature review]",
+      "url": "https://doi.org/10.3760/cma.j.cn112138-20260210-00086",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Aromatase deficiency is a rare inherited condition where the body cannot make enough estrogen. This affects bone growth, puberty, and fertility in people with the condition.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Aromatase deficiency is a rare autosomal recessive disorder of estrogen biosynthesis caused by pathogenic variants in the CYP19A1 gene, located on chromosome 15q21.2."
+      },
+      {
+        "src": "S1",
+        "quote": "Signs and how often they occur: Osteopenia: Very frequent (99-80%). Osteoporosis: Very frequent (99-80%). Growth delay: Very frequent (99-80%). Obesity: Very frequent (99-80%). Bone pain: Very frequent (99-80%). Delayed epiphyseal ossification: Very frequent (99-80%). Delayed skeletal maturation: Very frequent (99-80%). Genu valgum: Very frequent (99-80%). Hyperlipidemia: Very frequent (99-80%). Male infertility: Very frequent (99-80%). Eunuchoid habitus: Very frequent (99-80%). Maternal virilization in pregnancy: Very frequent (99-80%). Female infertility: Very frequent (99-80%). Enlarged polycystic ovaries: Very frequent (99-80%). Female pseudohermaphroditism: Very frequent (99-80%). Insulin resistance: Frequent (79-30%). Acanthosis nigricans: Frequent (79-30%). Hepatic steatosis: Frequent (79-30%). Macroorchidism, postpubertal: Frequent (79-30%). Generalized hirsutism: Frequent (79-30%). Type II diabetes mellitus: Frequent (79-30%). Cryptorchidism: Very frequent (99-80%). Ambiguous genitalia, female: Very frequent (99-80%). Tall stature: Very frequent (99-80%). Primary amenorrhea: Very frequent (99-80%). Hypergonadotropic hypogonadism: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "In individuals with a 46,XX karyotype, the condition often presents with ambiguous genitalia, maternal virilization during pregnancy, and delayed bone age. Some of these patients are not diagnosed until puberty or adulthood, and some are initially misdiagnosed with other conditions such as congenital adrenocortical hyperplasia.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Two girls and one boy (3.4-9.2 years) with the 46, XX karyotype presented ambiguous genitalia and maternal antenatal virilization, normal-low height, delayed bone age, normal glucose and lipid profiles, markedly elevated follicle-stimulating hormone (FSH) levels and poor oestradiol responses to human menopausal gonadotropin stimulation."
+        },
+        {
+          "src": "S3",
+          "quote": "Some patients were not diagnosed until puberty/adulthood; three were initially misdiagnosed with congenital adrenocortical hyperplasia."
+        }
+      ]
+    },
+    {
+      "text": "In boys and men, this condition is hard to spot. They often go through puberty as expected. Many are only found as adults. At that point, they may have high testosterone. They may also have bone problems, such as bones that look younger than they should and low bone strength. They may have metabolic syndrome. One report describes a man. He broke a finger at age 25. He had low bone strength and bones that looked younger than they should. His estradiol and estrone levels were absent or almost undetectable.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Its diagnosis is particularly difficult in males, who go through puberty normally and therefore usually present as adults with elevated testosterone, bone abnormalities (e.g., delayed bone age and low bone mass), and metabolic syndrome."
+        },
+        {
+          "src": "S2",
+          "quote": "The patient presented with low bone mass and delayed bone age after a finger fracture at age 25years. FSH, LH and testosterone levels were normal, but estradiol and estrone levels were absent or barely detectable, raising suspicion for aromatase deficiency."
+        }
+      ]
+    },
+    {
+      "text": "Giving estrogen has been shown to help. In one man, estradiol treatment caused his growth plates to close. His bone mass rose sharply. In one woman, estrogen replacement brought back regular periods. Her excess hair and acne also improved.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Therapy with estradiol led to the closure of growth plates and a dramatic increase in bone mass."
+        },
+        {
+          "src": "S5",
+          "quote": "After estrogen replacement therapy, the patient achieved regular menstrual cycles, with improvements in hirsutism and acne."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Extremely rare",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Extremely rare"
+    },
+    {
+      "text": "Inherited in an autosomal recessive pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Caused by variants in the CYP19A1 gene",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Aromatase deficiency is a rare autosomal recessive disorder of estrogen biosynthesis caused by pathogenic variants in the CYP19A1 gene, located on chromosome 15q21.2."
+        }
+      ],
+      "value": "CYP19A1 gene"
+    },
+    {
+      "text": "Maternal virilization during pregnancy is a key diagnostic clue",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Maternal virilization during pregnancy serves as an important diagnostic clue."
+        }
+      ],
+      "value": "Maternal virilization"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Pathogenic variants in the CYP19A1 gene cause a disorder of estrogen biosynthesis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Aromatase deficiency is a rare autosomal recessive disorder of estrogen biosynthesis caused by pathogenic variants in the CYP19A1 gene, located on chromosome 15q21.2."
+        }
+      ]
+    },
+    {
+      "text": "Without enough aromatase, the body cannot convert androgens into estrogens.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Aromatase, or CYP19A1, is a type II cytochrome CYP450 enzyme that catalyzes the conversion of C19 androgens to C18 estrogens."
+        }
+      ]
+    },
+    {
+      "text": "This leads to low estrogen levels and high androgen levels in the body.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Laboratory findings revealed low estrogen levels, hyperandrogenemia, and elevated follicle-stimulating hormone and luteinizing hormone levels."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by a deficiency in androgen-to-oestrogen conversion, which is associated with signs such as osteopenia, growth delay, infertility, and maternal virilization.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Aromatase deficiency (AD) caused by cytochrome P450 family 19 subfamily A polypeptide 1 (CYP19A1) variants is characterized by a deficiency in androgen-to-oestrogen conversion."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Osteopenia: Very frequent (99-80%). Osteoporosis: Very frequent (99-80%). Growth delay: Very frequent (99-80%). Obesity: Very frequent (99-80%). Bone pain: Very frequent (99-80%). Delayed epiphyseal ossification: Very frequent (99-80%). Delayed skeletal maturation: Very frequent (99-80%). Genu valgum: Very frequent (99-80%). Hyperlipidemia: Very frequent (99-80%). Male infertility: Very frequent (99-80%). Eunuchoid habitus: Very frequent (99-80%). Maternal virilization in pregnancy: Very frequent (99-80%). Female infertility: Very frequent (99-80%). Enlarged polycystic ovaries: Very frequent (99-80%). Female pseudohermaphroditism: Very frequent (99-80%). Insulin resistance: Frequent (79-30%). Acanthosis nigricans: Frequent (79-30%). Hepatic steatosis: Frequent (79-30%). Macroorchidism, postpubertal: Frequent (79-30%). Generalized hirsutism: Frequent (79-30%). Type II diabetes mellitus: Frequent (79-30%). Cryptorchidism: Very frequent (99-80%). Ambiguous genitalia, female: Very frequent (99-80%). Tall stature: Very frequent (99-80%). Primary amenorrhea: Very frequent (99-80%). Hypergonadotropic hypogonadism: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In pregnancy, the mother may experience virilization, which is a key diagnostic clue.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Maternal virilization during pregnancy serves as an important diagnostic clue."
+        }
+      ],
+      "age": "Pregnancy",
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Individuals with a 46,XX karyotype may present with ambiguous genitalia in childhood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Two girls and one boy (3.4-9.2 years) with the 46, XX karyotype presented ambiguous genitalia and maternal antenatal virilization, normal-low height, delayed bone age, normal glucose and lipid profiles, markedly elevated follicle-stimulating hormone (FSH) levels and poor oestradiol responses to human menopausal gonadotropin stimulation."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In childhood, patients may show delayed bone age and normal-low height.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Two girls and one boy (3.4-9.2 years) with the 46, XX karyotype presented ambiguous genitalia and maternal antenatal virilization, normal-low height, delayed bone age, normal glucose and lipid profiles, markedly elevated follicle-stimulating hormone (FSH) levels and poor oestradiol responses to human menopausal gonadotropin stimulation."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In puberty or adulthood, patients may present with delayed puberty, hyperandrogenism, or primary amenorrhea.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the seven patients from our center, presentation was frequent in childhood or adolescence (4/7: delayed puberty or hyperandrogenism), with maternal virilization (4/7), predominance of Prader III/IV (5/7), and initial rearing as females (6/7)."
+        },
+        {
+          "src": "S5",
+          "quote": "Affected females may present with virilized external genitalia at birth, and later in life may develop primary amenorrhea, ovarian cysts or ovarian dysplasia, delayed epiphyseal closure, and reduced bone mineral density."
+        }
+      ],
+      "age": "Puberty/Adulthood",
+      "title": "Puberty/Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Osteopenia, osteoporosis, delayed epiphyseal ossification, and delayed skeletal maturation are very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Osteopenia: Very frequent (99-80%). Osteoporosis: Very frequent (99-80%). Growth delay: Very frequent (99-80%). Obesity: Very frequent (99-80%). Bone pain: Very frequent (99-80%). Delayed epiphyseal ossification: Very frequent (99-80%). Delayed skeletal maturation: Very frequent (99-80%). Genu valgum: Very frequent (99-80%). Hyperlipidemia: Very frequent (99-80%). Male infertility: Very frequent (99-80%). Eunuchoid habitus: Very frequent (99-80%). Maternal virilization in pregnancy: Very frequent (99-80%). Female infertility: Very frequent (99-80%). Enlarged polycystic ovaries: Very frequent (99-80%). Female pseudohermaphroditism: Very frequent (99-80%). Insulin resistance: Frequent (79-30%). Acanthosis nigricans: Frequent (79-30%). Hepatic steatosis: Frequent (79-30%). Macroorchidism, postpubertal: Frequent (79-30%). Generalized hirsutism: Frequent (79-30%). Type II diabetes mellitus: Frequent (79-30%). Cryptorchidism: Very frequent (99-80%). Ambiguous genitalia, female: Very frequent (99-80%). Tall stature: Very frequent (99-80%). Primary amenorrhea: Very frequent (99-80%). Hypergonadotropic hypogonadism: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "Female infertility, enlarged polycystic ovaries, female pseudohermaphroditism, and primary amenorrhea are very frequent. Male infertility and cryptorchidism are also very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Osteopenia: Very frequent (99-80%). Osteoporosis: Very frequent (99-80%). Growth delay: Very frequent (99-80%). Obesity: Very frequent (99-80%). Bone pain: Very frequent (99-80%). Delayed epiphyseal ossification: Very frequent (99-80%). Delayed skeletal maturation: Very frequent (99-80%). Genu valgum: Very frequent (99-80%). Hyperlipidemia: Very frequent (99-80%). Male infertility: Very frequent (99-80%). Eunuchoid habitus: Very frequent (99-80%). Maternal virilization in pregnancy: Very frequent (99-80%). Female infertility: Very frequent (99-80%). Enlarged polycystic ovaries: Very frequent (99-80%). Female pseudohermaphroditism: Very frequent (99-80%). Insulin resistance: Frequent (79-30%). Acanthosis nigricans: Frequent (79-30%). Hepatic steatosis: Frequent (79-30%). Macroorchidism, postpubertal: Frequent (79-30%). Generalized hirsutism: Frequent (79-30%). Type II diabetes mellitus: Frequent (79-30%). Cryptorchidism: Very frequent (99-80%). Ambiguous genitalia, female: Very frequent (99-80%). Tall stature: Very frequent (99-80%). Primary amenorrhea: Very frequent (99-80%). Hypergonadotropic hypogonadism: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Reproductive system",
+      "name": "Reproductive system"
+    },
+    {
+      "text": "Hyperlipidemia is very frequent, while insulin resistance, acanthosis nigricans, hepatic steatosis, and type II diabetes mellitus are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Osteopenia: Very frequent (99-80%). Osteoporosis: Very frequent (99-80%). Growth delay: Very frequent (99-80%). Obesity: Very frequent (99-80%). Bone pain: Very frequent (99-80%). Delayed epiphyseal ossification: Very frequent (99-80%). Delayed skeletal maturation: Very frequent (99-80%). Genu valgum: Very frequent (99-80%). Hyperlipidemia: Very frequent (99-80%). Male infertility: Very frequent (99-80%). Eunuchoid habitus: Very frequent (99-80%). Maternal virilization in pregnancy: Very frequent (99-80%). Female infertility: Very frequent (99-80%). Enlarged polycystic ovaries: Very frequent (99-80%). Female pseudohermaphroditism: Very frequent (99-80%). Insulin resistance: Frequent (79-30%). Acanthosis nigricans: Frequent (79-30%). Hepatic steatosis: Frequent (79-30%). Macroorchidism, postpubertal: Frequent (79-30%). Generalized hirsutism: Frequent (79-30%). Type II diabetes mellitus: Frequent (79-30%). Cryptorchidism: Very frequent (99-80%). Ambiguous genitalia, female: Very frequent (99-80%). Tall stature: Very frequent (99-80%). Primary amenorrhea: Very frequent (99-80%). Hypergonadotropic hypogonadism: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Metabolic system",
+      "name": "Metabolic system"
+    },
+    {
+      "text": "Generalized hirsutism is frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Osteopenia: Very frequent (99-80%). Osteoporosis: Very frequent (99-80%). Growth delay: Very frequent (99-80%). Obesity: Very frequent (99-80%). Bone pain: Very frequent (99-80%). Delayed epiphyseal ossification: Very frequent (99-80%). Delayed skeletal maturation: Very frequent (99-80%). Genu valgum: Very frequent (99-80%). Hyperlipidemia: Very frequent (99-80%). Male infertility: Very frequent (99-80%). Eunuchoid habitus: Very frequent (99-80%). Maternal virilization in pregnancy: Very frequent (99-80%). Female infertility: Very frequent (99-80%). Enlarged polycystic ovaries: Very frequent (99-80%). Female pseudohermaphroditism: Very frequent (99-80%). Insulin resistance: Frequent (79-30%). Acanthosis nigricans: Frequent (79-30%). Hepatic steatosis: Frequent (79-30%). Macroorchidism, postpubertal: Frequent (79-30%). Generalized hirsutism: Frequent (79-30%). Type II diabetes mellitus: Frequent (79-30%). Cryptorchidism: Very frequent (99-80%). Ambiguous genitalia, female: Very frequent (99-80%). Tall stature: Very frequent (99-80%). Primary amenorrhea: Very frequent (99-80%). Hypergonadotropic hypogonadism: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin and hair",
+      "name": "Skin and hair"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Genetic testing for CYP19A1 variants is essential for a definitive diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Genetic testing plays a pivotal role in establishing a definitive diagnosis and guiding personalized management."
+        }
+      ]
+    },
+    {
+      "text": "Blood hormone tests can help with diagnosis. In particular, high levels of follicle-stimulating hormone (FSH) can be a sign.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Serum FSH levels were elevated except in preterms, and can be used as a diagnostic marker."
+        }
+      ]
+    },
+    {
+      "text": "Maternal virilization during pregnancy and ambiguous genitalia at birth are important diagnostic indicators.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ambiguous genitalia, maternal antenatal virilization and markedly elevated FSH levels are important diagnostic indicators."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed or misdiagnosed, with some patients not diagnosed until puberty or adulthood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Some patients were not diagnosed until puberty/adulthood; three were initially misdiagnosed with congenital adrenocortical hyperplasia."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Some patients with aromatase deficiency were initially misdiagnosed with this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Some patients were not diagnosed until puberty/adulthood; three were initially misdiagnosed with congenital adrenocortical hyperplasia."
+        }
+      ],
+      "name": "Congenital adrenocortical hyperplasia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Giving estradiol, a form of estrogen, has been shown to close the growth plates and greatly increase bone mass. It can also bring on regular periods, and may improve hirsutism (extra hair growth) and acne.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Therapy with estradiol led to the closure of growth plates and a dramatic increase in bone mass."
+        },
+        {
+          "src": "S5",
+          "quote": "After estrogen replacement therapy, the patient achieved regular menstrual cycles, with improvements in hirsutism and acne."
+        }
+      ],
+      "name": "Estrogen replacement therapy",
+      "use": "To replace missing estrogen and manage symptoms such as bone loss, delayed puberty, and hirsutism.",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Aromatase deficiency is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with aromatase deficiency may experience challenges related to bone health, fertility, and metabolic issues.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Osteopenia: Very frequent (99-80%). Osteoporosis: Very frequent (99-80%). Growth delay: Very frequent (99-80%). Obesity: Very frequent (99-80%). Bone pain: Very frequent (99-80%). Delayed epiphyseal ossification: Very frequent (99-80%). Delayed skeletal maturation: Very frequent (99-80%). Genu valgum: Very frequent (99-80%). Hyperlipidemia: Very frequent (99-80%). Male infertility: Very frequent (99-80%). Eunuchoid habitus: Very frequent (99-80%). Maternal virilization in pregnancy: Very frequent (99-80%). Female infertility: Very frequent (99-80%). Enlarged polycystic ovaries: Very frequent (99-80%). Female pseudohermaphroditism: Very frequent (99-80%). Insulin resistance: Frequent (79-30%). Acanthosis nigricans: Frequent (79-30%). Hepatic steatosis: Frequent (79-30%). Macroorchidism, postpubertal: Frequent (79-30%). Generalized hirsutism: Frequent (79-30%). Type II diabetes mellitus: Frequent (79-30%). Cryptorchidism: Very frequent (99-80%). Ambiguous genitalia, female: Very frequent (99-80%). Tall stature: Very frequent (99-80%). Primary amenorrhea: Very frequent (99-80%). Hypergonadotropic hypogonadism: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis of aromatase deficiency?",
+        "How can we distinguish this condition from other similar disorders?",
+        "What role does genetic testing play in confirming the diagnosis?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the goals of estrogen replacement therapy for our child?",
+        "How will we monitor the effectiveness of the treatment?",
+        "Are there any long-term effects of estrogen therapy we should be aware of?"
+      ]
+    },
+    {
+      "when": "Family Planning",
+      "qs": [
+        "What is the chance of having another child with this condition?",
+        "What genetic counseling options are available for our family?",
+        "How can we prepare for potential challenges related to fertility?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The specific nature of certain mutations, such as c.628G>A, may explain the variable phenotypes associated with this genotype.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We conclude that the specific nature of mutation c.628G>A, which can potentially result in several different forms of the aromatase enzyme, may lend an explanation to the variable phenotypes associated with this particular genotype."
+        }
+      ]
+    }
+  ]
+}

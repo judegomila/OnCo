@@ -1,0 +1,632 @@
+{
+  "orpha": "3283",
+  "slug": "his-bundle-tachycardia",
+  "name": "His bundle tachycardia",
+  "synonyms": [
+    "JET",
+    "Junctional ectopic tachycardia"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3283",
+      "url": "https://www.orpha.net/en/disease/detail/3283",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Villain 1990: Evolving concepts in the management of congenital junctional ectopic tachycardia. A multicenter study",
+      "url": "https://doi.org/10.1161/01.cir.81.5.1544",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Entenmann 2017: Management of postoperative junctional ectopic tachycardia in pediatric patients: a survey of 30 centers in Germany, Austria, and Switzerland",
+      "url": "https://doi.org/10.1007/s00431-017-2969-x",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Abdelaziz 2014: Anticipation and management of junctional ectopic tachycardia in postoperative cardiac surgery: Single center experience with high incidence",
+      "url": "https://doi.org/10.4103/0974-2069.126543",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Kylat 2020: Junctional ectopic tachycardia in infants and children",
+      "url": "https://doi.org/10.1002/joa3.12282",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Alasti 2020: Junctional ectopic tachycardia (JET)",
+      "url": "https://doi.org/10.1002/joa3.12410",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Ghimire 2018: Efficacy of prophylactic dexmedetomidine in preventing postoperative junctional ectopic tachycardia in pediatric cardiac surgery patients: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1111/pan.13405",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Li 2018: Efficacy of dexmedetomidine in prevention of junctional ectopic tachycardia and acute kidney injury after pediatric cardiac surgery: A meta-analysis",
+      "url": "https://doi.org/10.1111/chd.12674",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Sasikumar 2021: Diagnosis and management of junctional ectopic tachycardia in children",
+      "url": "https://doi.org/10.4103/apc.apc_35_21",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Katsura 2022: Atypical fetal junctional ectopic tachycardia: a case report and literature review",
+      "url": "https://doi.org/10.1186/s12884-022-04655-6",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Balweel 2026: Potential use of ivabradine in postoperative junctional ectopic tachycardia: a systematic review and single-arm meta-analysis",
+      "url": "https://doi.org/10.1186/s12872-026-05741-9",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "His bundle tachycardia, also called junctional ectopic tachycardia, is a fast heart rhythm that starts in the heart's electrical junction. It can be present from birth or appear after heart surgery, and the constant fast rate can weaken the heart muscle.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "His bundle tachycardia. ORPHA:3283. Also called: JET; Junctional ectopic tachycardia."
+      },
+      {
+        "src": "S9",
+        "quote": "Tachyarrhythmias originating in the atrioventricular (AV) node and AV junction including the bundle of His complex (BH) are called junctional tachycardia (JT) or junctional ectopic tachycardia (JET)."
+      },
+      {
+        "src": "S9",
+        "quote": "CJET is a rare arrhythmia that occurs in patients without previous cardiac surgery."
+      },
+      {
+        "src": "S9",
+        "quote": "JET occurring within 72 hours after cardiac surgery is referred to as postoperative JET (POJET) and caused by direct trauma, ischemic, or stretch injury to the AV conduction tissues during surgical repair of congenital heart defects."
+      },
+      {
+        "src": "S9",
+        "quote": "The incessant nature of the tachycardia may lead to secondary tachycardia‐induced cardiomyopathy (TIC) and CHF."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "His bundle tachycardia is a fast heart rhythm that starts in the atrioventricular junction. It is not caused by a re-entry circuit, which means it does not respond to the usual methods used to stop other fast rhythms, such as electrical cardioversion or certain timing of extra beats.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "His bundle tachycardia. ORPHA:3283. Also called: JET; Junctional ectopic tachycardia."
+        },
+        {
+          "src": "S9",
+          "quote": "Tachyarrhythmias originating in the atrioventricular (AV) node and AV junction including the bundle of His complex (BH) are called junctional tachycardia (JT) or junctional ectopic tachycardia (JET)."
+        },
+        {
+          "src": "S9",
+          "quote": "JET does not involve a reentry circuit."
+        },
+        {
+          "src": "S13",
+          "quote": "As an automatic focus tachycardia, JET cannot be terminated by direct current cardioversion, by critically timed premature beats, or by overdrive pacing."
+        }
+      ]
+    },
+    {
+      "text": "There are two main forms. The congenital form appears in infancy without any prior surgery and is rare, with fewer than 100 patients identified over four decades. The postoperative form occurs within 72 hours after heart surgery, seen in 1% to 15% of children after surgery for congenital heart defects.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "CJET is a rare arrhythmia that occurs in patients without previous cardiac surgery."
+        },
+        {
+          "src": "S9",
+          "quote": "It occurs in the first 6 months of life and is usually incessant."
+        },
+        {
+          "src": "S9",
+          "quote": "Data from major electrophysiology (EP) centers over four decades identified only less than 100 patients."
+        },
+        {
+          "src": "S9",
+          "quote": "JET occurring within 72 hours after cardiac surgery is referred to as postoperative JET (POJET) and caused by direct trauma, ischemic, or stretch injury to the AV conduction tissues during surgical repair of congenital heart defects."
+        },
+        {
+          "src": "S9",
+          "quote": "After the correction of congenital cardiac defects, POJET is seen in 1%‐15% of children."
+        }
+      ]
+    },
+    {
+      "text": "The congenital form is often incessant, meaning it runs continuously, and can lead to a weakened heart muscle known as tachycardia-induced cardiomyopathy. The postoperative form is usually self-limiting and resolves within 72 hours, though it can cause significant blood pressure problems while it is active.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "It occurs in the first 6 months of life and is usually incessant."
+        },
+        {
+          "src": "S9",
+          "quote": "The incessant nature of the tachycardia may lead to secondary tachycardia‐induced cardiomyopathy (TIC) and CHF."
+        },
+        {
+          "src": "S9",
+          "quote": "The vast majority of POJET is self‐limited and resolves by 72 hours."
+        },
+        {
+          "src": "S8",
+          "quote": "Although a self-limiting tachycardia, JET can cause serious hemodynamic instability in the immediate postoperative period due to loss of AV synchrony and consequent loss of atrial contributions to cardiac output in the heart already compromised following surgery and CPB."
+        }
+      ]
+    },
+    {
+      "text": "Treatment of the postoperative form uses a staged approach. General measures include reducing adrenaline-like drugs. Amiodarone is a widely used antiarrhythmic drug. Cooling the body to 32-34 degrees Celsius and temporary atrial pacing to restore the heart's coordinated beating are also key tools. The congenital form is harder to treat and may require multiple drugs or catheter ablation.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The most important steps in the management are to attempt to reduce the catecholaminergic stimuli along with hypothermia, if needed."
+        },
+        {
+          "src": "S9",
+          "quote": "Amiodarone is an effective and widely used antiarrhythmic for the treatment of POJET."
+        },
+        {
+          "src": "S9",
+          "quote": "Hypothermia to 32‐34°C either using extracorporeal cooling or intravenous cooling is effective in many cases."
+        },
+        {
+          "src": "S9",
+          "quote": "Atrial pacing at 10‐20 bpm above the JET rate can improve AV synchrony and cardiac output, but the JET rate needs to be below 180 bpm."
+        },
+        {
+          "src": "S9",
+          "quote": "Medical management is the mainstay of initial treatment for most patients but adequate control of the tachycardia is often elusive, with patients typically requiring two or more antiarrhythmics."
+        },
+        {
+          "src": "S9",
+          "quote": "In CJET, medical management is carried out first followed by cryothermal ablation if the patient is critically ill, unstable, or has an undue amount of tachycardia burden."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is after surgery",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "After the correction of congenital cardiac defects, POJET is seen in 1%‐15% of children."
+        }
+      ],
+      "value": "1% to 15%"
+    },
+    {
+      "text": "Typical heart rate in the congenital form",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "During the tachycardia, heart rate typically ranges from 200 to 250 per minute."
+        }
+      ],
+      "value": "200 to 250 beats per minute"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "In the postoperative form, surgery near the heart's electrical junction can cause direct injury, stretch, or reduced blood flow to the atrioventricular node and His bundle.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "POJET is caused by direct trauma, ischemic, or stretch injury to the AV conduction tissues during surgical repair of congenital heart defects."
+        }
+      ]
+    },
+    {
+      "text": "This injury, combined with factors like longer surgery time, low magnesium levels, or adrenaline-like drugs, can make the cells in the junction fire too fast on their own.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Its exact etiology is unknown, however, longer cardiopulmonary bypass (CPB) time, aortic cross clamp (ACC) time, catecholamines, and hypomagnesemia are known risk factors."
+        },
+        {
+          "src": "S9",
+          "quote": "Several mechanism have been postulated for POJET, including fluid and electrolyte shifts, trauma, stretch, local edema, or ischemia in the region of the AV node or BH."
+        }
+      ]
+    },
+    {
+      "text": "The junction starts firing at a rapid rate, often 170 to 260 beats per minute, independent of the heart's normal pacemaker.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The diagnosis of JET usually is based on electrocardiographic evidence of a narrow complex tachycardia, heart rate ranging from 170 to 260 beats/min and regular with AV dissociation."
+        }
+      ]
+    },
+    {
+      "text": "If the fast rate continues for a long time, the heart muscle can become stretched and weak, leading to heart failure.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The incessant nature of the tachycardia may lead to secondary tachycardia‐induced cardiomyopathy (TIC) and CHF."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy (under 6 months): This is the typical age for the congenital form to appear. The rhythm is often constant and fast, which can quickly lead to a weakened heart and heart failure.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "It occurs in the first 6 months of life and is usually incessant."
+        },
+        {
+          "src": "S9",
+          "quote": "Infants with CJET have incessant tachycardia and faster rates resulting in poor systolic function and ventricular dilatation leading to a higher likelihood of CHF."
+        }
+      ],
+      "age": "Infancy (under 6 months)",
+      "title": "Infancy"
+    },
+    {
+      "text": "After heart surgery (any age): The postoperative form typically starts within the first 24 hours after surgery. It is usually self-limiting and resolves within 72 hours.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The onset of POJET is typically during first 24 hours after cardiac surgery and it is seen more often during the rewarming phase."
+        },
+        {
+          "src": "S9",
+          "quote": "The vast majority of POJET is self‐limited and resolves by 72 hours."
+        }
+      ],
+      "age": "Post-surgery (any age)",
+      "title": "After heart surgery"
+    },
+    {
+      "text": "A focal form of the rhythm can occur. It may be noticed as palpitations, especially with physical activity or stress.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "When it occurs after the age of 6 months, the clinical course is not malignant. Indeed, a similar clinical course to other supraventricular tachycardias has been reported in adults and the main symptom in these patients is palpitations with exacerbation during physical activity or stress."
+        }
+      ],
+      "age": "Older children and adults",
+      "title": "Older children and adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "The heart's electrical system: The rhythm originates in the atrioventricular node and His bundle, the junction between the upper and lower chambers. This causes the chambers to beat out of sync.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Junctional Ectopic Tachycardia (JET) is a tachyarrhythmia arising from the atrioventricular node and His bundle area."
+        },
+        {
+          "src": "S9",
+          "quote": "As a result of simultaneous activation of the atria and the ventricles from impulses originating in the BH, the atria contracts against closed AV valves."
+        }
+      ],
+      "part": "Heart's electrical system",
+      "name": "Electrical system"
+    },
+    {
+      "text": "The loss of coordinated beating reduces the amount of blood the heart pumps, which can lead to low blood pressure and, in severe cases, not enough blood flow to the body's organs.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Thereby decreased ventricular filling results in reduced cardiac output and hypotension."
+        },
+        {
+          "src": "S13",
+          "quote": "The rapid heart rate and loss of AV synchrony lead to decreased cardiac output and increased central venous pressure, which result in multiorgan dysfunction."
+        }
+      ],
+      "part": "Blood pressure and circulation",
+      "name": "Circulation"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is usually made by looking at an electrocardiogram (ECG), which shows a fast, narrow-complex rhythm where the upper and lower chambers are beating independently (atrioventricular dissociation).",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The diagnosis of JET usually is based on electrocardiographic evidence of a narrow complex tachycardia, heart rate ranging from 170 to 260 beats/min and regular with AV dissociation."
+        },
+        {
+          "src": "S13",
+          "quote": "JET is recognized on the surface electrocardiogram (ECG) by a narrow QRS tachycardia, with AV dissociation (although AV association may be rarely present) and a faster ventricular rate."
+        }
+      ]
+    },
+    {
+      "text": "P waves, which show the upper chambers beating, can be hidden, dissociated, or retrograde, making the diagnosis tricky. In difficult cases, an atrial ECG or a special Lewis lead arrangement can help visualize the P waves.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "P waves may be hidden, dissociated, or retrograde."
+        },
+        {
+          "src": "S8",
+          "quote": "Atrial ECG is usually confirmatory in difficult cases."
+        },
+        {
+          "src": "S8",
+          "quote": "The Lewis lead configuration can help to detect atrial activity and its relationship to ventricular activity"
+        }
+      ]
+    },
+    {
+      "text": "Giving a drug called adenosine can help confirm the diagnosis. It will not stop the rhythm, but it will block the signal going back to the upper chambers, making the dissociation clear on the ECG.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Adenosine will not terminate the arrhythmia but block conduction to the atria, resulting in VA dissociation."
+        },
+        {
+          "src": "S9",
+          "quote": "If the diagnosis is obscured by passive retrograde conduction, administration of adenosine will result in complete VA dissociation without altering the rapid junctional rate."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "AVNRT is a fast rhythm in children. It can look very similar on an ECG, especially if the upper and lower chambers beat in a 1:1 pattern. The key difference is that AVNRT is a re-entry rhythm, while JET is not.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The incessant form of JET with 1:1 VA conduction, is a regular, short RP, narrow complex tachycardia and similar to typical AVNRT"
+        },
+        {
+          "src": "S9",
+          "quote": "Thus, reentrant tachycardias, which require part of the AV node as part of their circuit, such as AV reentrant tachycardia (AVRT) and AV nodal reentrant tachycardia (AVNRT), are not classified as JT."
+        },
+        {
+          "src": "S13",
+          "quote": "As an automatic focus tachycardia, JET cannot be terminated by direct current cardioversion, by critically timed premature beats, or by overdrive pacing."
+        }
+      ],
+      "name": "Atrioventricular nodal reentrant tachycardia (AVNRT)"
+    },
+    {
+      "text": "If the child already has a wide QRS complex from a previous heart condition, JET can look like ventricular tachycardia.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The QRS complex is similar in morphology to baseline sinus beats and can be wide when there is underlying bundle branch block on baseline ECG. If so, it may be difficult to distinguish JET from ventricular tachycardia."
+        },
+        {
+          "src": "S10",
+          "quote": "JET with bundle branch block can mimic ventricular tachycardia arising from the conduction system, particularly if VA conduction is absent."
+        }
+      ],
+      "name": "Ventricular tachycardia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Procainamide is another antiarrhythmic drug that has been used successfully. It requires monitoring of blood levels.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Procainamide, a class IA anti-arrhythmic, has also been used successfully."
+        },
+        {
+          "src": "S13",
+          "quote": "Procainamide requires blood level monitoring."
+        }
+      ],
+      "name": "Procainamide",
+      "use": "To treat JET",
+      "watch": "Requires blood level monitoring",
+      "standing": "In use"
+    },
+    {
+      "text": "Sotalol is an antiarrhythmic drug that has been reported to be useful in the postoperative form. It does not require monitoring of plasma levels.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Sotalol has class III anti-arrhythmic properties similar to amiodarone and N-acatyl procainamide. It has been reported to be useful in intravenous form in a dose of 1 mg per kg over 1 h for postoperative JET."
+        },
+        {
+          "src": "S13",
+          "quote": "Sotalol does not require monitoring of plasma levels."
+        }
+      ],
+      "name": "Sotalol",
+      "use": "To treat postoperative JET",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Nifekalant is a pure class III antiarrhythmic drug that has been reported to be useful in cases of the congenital form that do not respond to other drugs. It is approved in Japan.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "It has been shown that selective blockade of the rapidly activating delayed rectifier K+channel (I(Kr)) by pure class III antiarrhythmic drugs like nifekalant has been useful in CJET refractory to amiodarone and other drugs."
+        },
+        {
+          "src": "S13",
+          "quote": "Nifekalant hydrochloride, a class III anti-arrhythmic approved in Japan, has been reported to be useful in case reports."
+        }
+      ],
+      "name": "Nifekalant",
+      "use": "To treat congenital JET that is resistant to other drugs",
+      "watch": "Only reported in case reports",
+      "standing": "In use"
+    },
+    {
+      "text": "Catheter ablation is a procedure where a thin wire is used to stop the fast rhythm. It is used for the congenital form when drugs do not work. It carries a high risk of causing complete heart block, which would require a permanent pacemaker. Cryoablation, which uses cold instead of heat, has a lower risk of heart block.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Early on, ablation carried a significant risk for a permanent third‐degree AV block and the need for permanent pacing."
+        },
+        {
+          "src": "S9",
+          "quote": "Cryoablation has a much lower risk for inadvertent permanent AV block at close to 0%."
+        },
+        {
+          "src": "S10",
+          "quote": "Catheter ablation remains the mainstay of treatment in refractory JET unresponsive to medical therapy and it can be aided by using an electroanatomic mapping system. However, it is associated with a high risk of atrioventricular nodal block."
+        }
+      ],
+      "name": "Catheter ablation",
+      "use": "To stop the fast rhythm in congenital JET when drugs do not work",
+      "watch": "High risk of complete heart block, which may require a permanent pacemaker",
+      "standing": "In use"
+    },
+    {
+      "text": "Digoxin is a heart medication that is not effective for JET. In fact, it can make the rhythm worse or cause other dangerous rhythms. It is best avoided.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Digoxin is not effective and there are reports of it precipitating heart failure, worsening tachycardia, or causing ventricular fibrillation."
+        },
+        {
+          "src": "S9",
+          "quote": "Digoxin, beta‐blockers, and calcium channel blockers are best avoided."
+        }
+      ],
+      "name": "Digoxin",
+      "use": "Not recommended for JET",
+      "watch": "Can worsen the tachycardia or cause ventricular fibrillation",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Beta-blockers (like propranolol) and calcium channel blockers are classically considered ineffective for JET on their own. However, a beta-blocker like propranolol is used in combination with flecainide.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Digoxin,beta-blockers, and calcium channel blockers are classically considered ineffective for JET."
+        },
+        {
+          "src": "S9",
+          "quote": "Successful use of regimens of flecainide with propranolol has also been reported."
+        }
+      ],
+      "name": "Beta-blockers and calcium channel blockers",
+      "use": "Not effective alone, but propranolol is used with flecainide",
+      "watch": "Not effective as monotherapy",
+      "standing": "In use"
+    },
+    {
+      "text": "Flecainide has been reported to work when given with propranolol, and in one baby it slowed the junctional rate after amiodarone had not helped.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Successful use of regimens of flecainide with propranolol has also been reported."
+        },
+        {
+          "src": "S15",
+          "quote": "After failure to respond to amiodarone therapy, she was treated with flecainide, which controlled the JET rate from 120 to 150 bpm."
+        }
+      ],
+      "name": "Flecainide",
+      "use": "Congenital junctional ectopic tachycardia",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [],
+  "differ": [
+    {
+      "q": "Is amiodarone the best first-line drug for the congenital form?",
+      "a": {
+        "text": "It looks like amiodarone on its own is the best drug for treating congenital JET.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "It seems that amiodarone alone is the best drug for treatment of congenital JET"
+          }
+        ]
+      },
+      "b": {
+        "text": "Medicine is the first treatment for most people. But it is hard to control the fast heart rhythm. Patients often need two or more drugs to stop the rhythm. If treatment starts early, it partly works in 70% of cases. Only 10% of patients have the rhythm fully stopped.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "Medical management is the mainstay of initial treatment for most patients but adequate control of the tachycardia is often elusive, with patients typically requiring two or more antiarrhythmics."
+          },
+          {
+            "src": "S9",
+            "quote": "With early pharmacologic management, partial efficacy is seen in 70% of cases, while only 10% of patients have complete suppression."
+          }
+        ]
+      }
+    },
+    {
+      "q": "How effective is dexmedetomidine in preventing postoperative JET?",
+      "a": {
+        "text": "Giving dexmedetomidine before surgery works to lower the chance of JET after surgery. It does not cause many extra bad effects in children having surgery for a heart present at birth.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "Prophylactic dexmedetomidine is effective in reducing the incidence of postoperative junctional ectopic tachycardia without significant increases in adverse events in pediatric patients undergoing surgery for congenital heart diseases."
+          }
+        ]
+      },
+      "b": {
+        "text": "The evidence for these results is weak. So, bigger studies with random groups are needed to check the real effects of giving dexmedetomidine before surgery in children.",
+        "evidence": [
+          {
+            "src": "S12",
+            "quote": "However, the quality of evidence for these findings is low; thus, future larger scale randomized studies are needed to verify the real clinical effects of dexmedetomidine prophylaxis in pediatric patients."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Is this the congenital or postoperative form of the rhythm?",
+        "What is the likely cause in my child's case?",
+        "How will we monitor the rhythm and the heart's function?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the goals of treatment for my child?",
+        "What are the main side effects of the medications we are using?",
+        "When would you consider a procedure like catheter ablation?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the chances of the rhythm coming back?",
+        "Does my child need a permanent pacemaker?",
+        "What should we watch for at home?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The long-term safety and optimal dosing of newer drugs like ivabradine for this condition are not yet known. More large, randomized studies are needed to confirm their benefits.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Interpretation is limited by nonrandomized designs, frequent cotreatment with other AADs, short follow‑up, and regional concentration of data; the pooled proportions should be viewed as exploratory summaries rather than estimates of ivabradine’s independent effect. Multicentre randomized trials are needed to define causal efficacy, optimal dosing, and longer‑term safety."
+        }
+      ]
+    },
+    {
+      "text": "The best sequence and timing of treatments for the postoperative form is not consistent from center to center. There is significant disagreement about when to use pacing, and about the dosing of amiodarone.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Significant disagreement was found concerning the timing and sequential order of additional therapeutic measures and particularly about the dosing of amiodarone and the role of R-wave synchronized atrial pacing."
+        }
+      ]
+    }
+  ]
+}

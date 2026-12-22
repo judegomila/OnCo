@@ -1,0 +1,594 @@
+{
+  "orpha": "702",
+  "slug": "pelizaeus-merzbacher-disease",
+  "name": "Pelizaeus-Merzbacher disease",
+  "synonyms": [
+    "Diffuse familial brain sclerosis",
+    "PMD",
+    "Pelizaeus-Merzbacher brain sclerosis",
+    "Sudanophilic leukodystrophy, Paelizeus-Merzbacher type"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:702",
+      "url": "https://www.orpha.net/en/disease/detail/702",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Jang 2020: Rehabilitative management of an infant with Pelizaeus-Merzbacher disease: A case report",
+      "url": "https://doi.org/10.1097/md.0000000000020110",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Kapoor 2018: Anesthetic challenges and successful management of a child with Pelizaeus-Merzbacher disease using general and caudal anesthesia",
+      "url": "https://doi.org/10.4103/joacp.joacp_329_17",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Osório 2018: Neurogenetics of Pelizaeus-Merzbacher disease",
+      "url": "https://doi.org/10.1016/b978-0-444-64076-5.00045-4",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Inoue 2019: Pelizaeus-Merzbacher Disease: Molecular and Cellular Pathologies and Associated Phenotypes",
+      "url": "https://doi.org/10.1007/978-981-32-9636-7_13",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Inoue 2017: Cellular Pathology of Pelizaeus-Merzbacher Disease Involving Chaperones Associated with Endoplasmic Reticulum Stress",
+      "url": "https://doi.org/10.3389/fmolb.2017.00007",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Elitt 2024: Pelizaeus-Merzbacher disease: on the cusp of myelin medicine",
+      "url": "https://doi.org/10.1016/j.molmed.2024.03.005",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Inoue 2025: Molecular pathologies and therapies for Pelizaeus-Merzbacher disease",
+      "url": "https://doi.org/10.1016/j.braindev.2025.104383",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Li 2026: From PLP1 Misfolding to Oligodendrocyte Degeneration: A Proteostasis-Centered Framework for Pelizaeus-Merzbacher Disease",
+      "url": "https://doi.org/10.3390/cells15151318",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Duan 2022: Genotype-phenotype correlation and natural history analyses in a Chinese cohort with pelizaeus-merzbacher disease",
+      "url": "https://doi.org/10.1186/s13023-022-02267-z",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "Trepanier 2023: The natural history of Pelizaeus-Merzbacher disease caused by PLP1 duplication: A multiyear case series",
+      "url": "https://doi.org/10.1002/ccr3.7814",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "NCT06150716: Orbit Study: A Study to Evaluate the Safety, Pharmacokinetics, and Pharmacodynamics of Intrathecally Administered ION356 in Participants With Pelizaeus Merzbacher Disease (PMD)",
+      "url": "https://clinicaltrials.gov/study/NCT06150716",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Pelizaeus-Merzbacher disease is a rare, inherited condition that prevents the brain and spinal cord from forming enough myelin, the protective coating around nerve fibres. It causes problems with movement, balance, vision and learning.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Pelizaeus–Merzbacher disease (PMD) is a rare disease characterized by abnormal myelin formation in the central nervous system."
+      },
+      {
+        "src": "S11",
+        "quote": "Pelizaeus-Merzbacher disease (PMD) is a rare X-linked leukodystrophy caused by PLP1 mutations and characterized by defective myelination."
+      },
+      {
+        "src": "S1",
+        "quote": "Nystagmus: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Ataxia: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Hypotonia: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Spasticity: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Visual impairment: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Intellectual disability: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pelizaeus-Merzbacher disease is an X-linked recessive disorder caused by mutations in the PLP1 gene, which encodes a protein in the myelin sheath of the central nervous system. The condition is characterised by hypomyelination, meaning the brain and spinal cord do not develop enough myelin, leading to progressive neurological dysfunction.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "PMD is an X-linked recessive trait. Proteolipid protein (PLP1) contributes to myelination in the central nervous system (CNS). PMD is caused by a mutation in the PLP1 gene that causes delayed CNS myelination."
+        },
+        {
+          "src": "S4",
+          "quote": "Pelizaeus-Merzbacher disease (PMD) is an X-linked disorder caused by mutations in the PLP1 gene, which encodes the proteolipid protein of myelinating oligodendroglia."
+        },
+        {
+          "src": "S4",
+          "quote": "all forms of the disease result in central hypomyelination associated with early neurologic dysfunction, progressive deterioration, and ultimately death."
+        }
+      ]
+    },
+    {
+      "text": "The disease presents on a spectrum of severity, classified into connatal (most severe), classic, and transitional forms, as well as milder phenotypes like spastic paraplegia syndrome. The most common genetic cause is a duplication of the PLP1 gene, found in 60 to 70% of cases, while point mutations account for 25 to 30%.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "PMD has been classified into three major subtypes, according to the age of presentation: connatal PMD, classic PMD, and transitional PMD, combining features of both connatal and classic forms. Two other less severe phenotypes were subsequently described, including the spastic paraplegia syndrome and PLP1-null disease."
+        },
+        {
+          "src": "S2",
+          "quote": "The most common mutation is duplication of the PLP1 gene (60–70%). Point and null mutations can also occur."
+        },
+        {
+          "src": "S11",
+          "quote": "Epidemiological studies indicate that gene duplications are the most common mutation type, accounting for approximately 60–70% of cases."
+        },
+        {
+          "src": "S11",
+          "quote": "Point mutations are the second most common mutation type, accounting for 25–30% of cases."
+        }
+      ]
+    },
+    {
+      "text": "Clinically, the hallmark early sign is nystagmus (involuntary eye movements), often appearing in the first year of life. This is followed by hypotonia (low muscle tone) that typically progresses to spasticity (stiffness) and ataxia (poor coordination). Cognitive impairment is also common, though motor disability is generally more severe than intellectual disability.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Most patients present with nystagmus, motor dysfunction (typically progressing from hypotonia to spastic paraplegia), ataxia, dystonia, and cognitive impairment."
+        },
+        {
+          "src": "S7",
+          "quote": "In general, motor disability is more severe than cognitive dysfunction."
+        },
+        {
+          "src": "S13",
+          "quote": "Among PMD patients, developmental delay was the most common sign, and nystagmus and hypotonia were the most common initial symptoms observed."
+        },
+        {
+          "src": "S11",
+          "quote": "nystagmus commonly develops within the first year of life"
+        }
+      ]
+    },
+    {
+      "text": "At the cellular level, mutant PLP1 proteins often misfold and accumulate in the endoplasmic reticulum of oligodendrocytes (the cells that make myelin). This triggers a stress response called the unfolded protein response (UPR), which can lead to the death of these cells. The severity of the disease often correlates with how much the mutant protein accumulates and how strongly it forms clumps.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Many PLP1 point mutations cause amino acid substitutions, leading to the production of misfolded PLP1 that accumulates in the endoplasmic reticulum (ER) (Gow and Lazzarini, ; Swanton et al., )."
+        },
+        {
+          "src": "S11",
+          "quote": "Increasing evidence indicates that PMD is fundamentally a proteostasis disorder, in which misfolded PLP accumulates within the endoplasmic reticulum (ER), overwhelms ER quality control mechanisms, and triggers chronic unfolded protein response (UPR) activation."
+        },
+        {
+          "src": "S11",
+          "quote": "Persistent ER stress and maladaptive UPR signaling ultimately promote oligodendrocyte dysfunction and degeneration."
+        },
+        {
+          "src": "S11",
+          "quote": "The severity of PLP1 mutations positively correlates with the degree of PLP retention within the ER, as well as with the rate and extent of PLP oligomerization."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no cure for PMD, and medical care is limited to managing symptoms. However, the disease is a target for several emerging therapies, including antisense oligonucleotides, cell transplantation, and iron chelation, which are currently in preclinical or early clinical trial stages.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "No effective therapy for PMD exists. Yet, as a relatively pure central nervous system hypomyelinating disorder, with limited involvement of the peripheral nervous system and little attendant neuronal pathology, PMD is an attractive therapeutic target for neural stem cell and glial progenitor cell transplantation, efforts at which are now underway in a number of centers internationally."
+        },
+        {
+          "src": "S10",
+          "quote": "Therapeutic approaches under investigation include antisense oligonucleotides and artificial miRNA gene therapy. On the other hand, point mutations in mutant PLP1 proteins often confer cytotoxicity, which has been linked to endoplasmic reticulum stress responses, ferroptosis, and intracellular transport dysfunction within the secretory pathway. As a result, therapies targeting these molecular mechanisms are being explored, including antisense oligonucleotides and iron chelators."
+        },
+        {
+          "src": "S8",
+          "quote": "Medical care has long been limited to symptomatic treatments, but first-in-class PMD therapies with novel mechanisms now stand poised to enter clinical trials."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-9 / 1 000 000. Point prevalence, United States: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Most common genetic cause",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common mutation is duplication of the PLP1 gene (60–70%)."
+        }
+      ],
+      "value": "PLP1 gene duplication"
+    },
+    {
+      "text": "First sign noticed",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "All patients exhibited onset within the first year of life, with nystagmus predominating as the first symptom noticed."
+        }
+      ],
+      "value": "Nystagmus"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "PMD is an X-linked recessive trait."
+        }
+      ],
+      "value": "X-linked recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the PLP1 gene leads to an abnormal quality or quantity of the proteolipid protein (PLP).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "PMD is caused by a mutation in the PLP1 gene that causes delayed CNS myelination."
+        },
+        {
+          "src": "S7",
+          "quote": "The underlying cause of PMD is either an abnormal quality or quantity of the proteolipid protein 1 (PLP1), which is the most abundant myelin membrane lipid protein in the CNS (Inoue, )."
+        }
+      ]
+    },
+    {
+      "text": "As a result, the myelin sheath around nerve fibres is not formed correctly or is lost, a condition known as hypomyelination.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "all forms of the disease result in central hypomyelination associated with early neurologic dysfunction, progressive deterioration, and ultimately death."
+        },
+        {
+          "src": "S5",
+          "quote": "Pelizaeus-Merzbacher disease (PMD) represents a group of disorders known as hypomyelinating leukodystrophies, which are characterized by abnormal development and maintenance of myelin in the central nervous system."
+        }
+      ]
+    },
+    {
+      "text": "Without healthy myelin, nerve signals do not travel as quickly, leading to the characteristic symptoms of movement, balance, and vision problems.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Myelin is a membranous structure that wraps around the neuronal axons, enhancing the electronic conduction of neuronal circuits in the brain. Myelin also enables rapid and efficient movement of the body and cognitive function of the brain."
+        },
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Very frequent (99-80%). Nystagmus: Very frequent (99-80%). Optic atrophy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ataxia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Spasticity: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Between 6 months and 2 years, children may develop dystonia (involuntary muscle contractions) and ataxia (poor coordination).",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Dystonia and ataxia gradually emerge between 6 months and 2 years of age"
+        }
+      ],
+      "age": "6 months - 2 years",
+      "title": "Early childhood"
+    },
+    {
+      "text": "After 1 year, hyperreflexia (overactive reflexes) usually develops, and between 2 and 4 years, the spastic phase (stiff muscles) typically occurs.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "hyperreflexia usually develops after 1 year, and the spastic phase typically occurs between 2 and 4 years of age"
+        }
+      ],
+      "age": "1-4 years",
+      "title": "Toddler years"
+    },
+    {
+      "text": "Ataxic symptoms may persist until around 8 years of age, and optic atrophy (damage to the optic nerve) is often diagnosed around 6 years.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "ataxic symptoms may persist until approximately 8 years of age. Notably, recent studies have demonstrated that PMD may also involve the peripheral nervous system, characterized by reduced or absent tendon reflexes, abnormal nerve conduction velocities, marked muscle atrophy, and cold extremities, thereby challenging the traditional view that PMD is restricted to the central nervous system. Together, optic atrophy is a common but heterogeneous complication that is typically diagnosed around 6 years of age."
+        }
+      ],
+      "age": "6-8 years",
+      "title": "Later childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main feature is hypomyelination, where the white matter (myelin) is underdeveloped. This leads to a range of neurological symptoms including spasticity, ataxia, and cognitive impairment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "all forms of the disease result in central hypomyelination associated with early neurologic dysfunction, progressive deterioration, and ultimately death."
+        },
+        {
+          "src": "S11",
+          "quote": "Most patients present with nystagmus, motor dysfunction (typically progressing from hypotonia to spastic paraplegia), ataxia, dystonia, and cognitive impairment."
+        }
+      ],
+      "part": "Brain and spinal cord",
+      "name": "Central nervous system"
+    },
+    {
+      "text": "Nystagmus (involuntary eye movements) is a very frequent early sign. Optic atrophy (damage to the optic nerve) and visual impairment are also common, often diagnosed around age 6.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Very frequent (99-80%). Nystagmus: Very frequent (99-80%). Optic atrophy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S11",
+          "quote": "optic atrophy is a common but heterogeneous complication that is typically diagnosed around 6 years of age."
+        },
+        {
+          "src": "S11",
+          "quote": "nystagmus commonly develops within the first year of life"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Vision"
+    },
+    {
+      "text": "Children typically start with hypotonia (low muscle tone) which often progresses to spasticity (stiffness) and ataxia (poor coordination). This can lead to difficulties with walking, sitting, and fine motor skills.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Most patients present with nystagmus, motor dysfunction (typically progressing from hypotonia to spastic paraplegia), ataxia, dystonia, and cognitive impairment."
+        },
+        {
+          "src": "S2",
+          "quote": "Before training, the patient was unable to maintain a sitting position. After the first and second training sessions, his gross motor ability had improved, and he could sit with a mild assist. Fine motor function also improved."
+        }
+      ],
+      "part": "Muscles and movement",
+      "name": "Motor function"
+    },
+    {
+      "text": "Dysarthria (slurred speech) and swallowing difficulties are common, which can affect feeding and communication.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nystagmus, spasticity, ataxia, involuntary jerking movement, hypotonia, dysarthria, swallowing difficulty, breathing problems, and seizures are common."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of speech or vocalization: Frequent (79-30%)."
+        }
+      ],
+      "part": "Speech and swallowing",
+      "name": "Communication and feeding"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Brain MRI typically shows diffuse bright areas in the white matter on T2-weighted images, reflecting the lack of myelin. Genetic testing can identify the specific type of PLP1 mutation, which can help predict the severity of the disease.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "As a representative hereditary leukodystrophy (HLD), PMD is characterized radiologically by diffuse hyperintensity of the cerebral white matter on T2-weighted magnetic resonance imaging (MRI-T2WI), with minimal involvement of gray matter, reflecting impaired myelination."
+        },
+        {
+          "src": "S13",
+          "quote": "Genomic analysis was conducted by multiplex ligation probe amplification (MLPA) and Sanger or whole-exome sequencing (WES)."
+        },
+        {
+          "src": "S13",
+          "quote": "More PLP1 point mutations patients were categorized into severe group, while more patients with PLP1 duplications were categorized into mild group"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "PMD can look like other rare brain myelin disorders. One of these is Pelizaeus-Merzbacher-like disease 1, or PMLD-1. This condition is caused by a change in a different gene, called GJC2.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A number of clinically similar Pelizaeus-Merzbacher-like disorders (PMLD) are considered in the differential diagnosis of PMD, the most prominent of which is PMLD-1, caused by misexpression of the GJC2 gene encoding connexin-47."
+        }
+      ],
+      "name": "Pelizaeus-Merzbacher-like disease 1"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Rehabilitation therapy, such as physiotherapy and occupational therapy, can help children reach their best possible function. One report of a single child with PMD showed improvement in sitting and fine motor skills after intensive rehabilitation. However, this was based on one patient, and there was no long-term follow-up.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Rehabilitation training can help PMD patients achieve maximal function and catch-up in their growth."
+        },
+        {
+          "src": "S2",
+          "quote": "However, this study examined a single patient and the results cannot be generalized; there has also been no long-term follow-up."
+        },
+        {
+          "src": "S2",
+          "quote": "Before training, the patient was unable to maintain a sitting position. After the first and second training sessions, his gross motor ability had improved, and he could sit with a mild assist. Fine motor function also improved."
+        }
+      ],
+      "name": "Rehabilitation therapy",
+      "use": "To improve functional abilities",
+      "watch": "Evidence is limited to a single case report",
+      "standing": "In use"
+    },
+    {
+      "text": "There is no approved medicine to treat the underlying cause of PMD. Current medical care is limited to managing symptoms, such as using anticonvulsants for seizures or medications to help with spasticity. New PMD therapies with novel mechanisms are now ready to enter clinical trials.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "No effective therapy for PMD exists."
+        },
+        {
+          "src": "S8",
+          "quote": "Medical care has long been limited to symptomatic treatments, but first-in-class PMD therapies with novel mechanisms now stand poised to enter clinical trials."
+        },
+        {
+          "src": "S3",
+          "quote": "A history of seizures treated with anticonvulsants could lead to altered hepatic drug metabolism, hematologic dysfunction, and hepatotoxicity. However, anticonvulsants should be continued on the day of surgery."
+        }
+      ],
+      "name": "Symptomatic treatment",
+      "use": "To manage symptoms like seizures and spasticity",
+      "watch": "Does not treat the underlying cause of the disease",
+      "standing": "In use"
+    },
+    {
+      "text": "ION356 is a medicine being tested in a Phase 1 clinical trial for children with Pelizaeus Merzbacher Disease (PMD). The trial is checking its safety and how the body handles the medicine.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Orbit Study: A Study to Evaluate the Safety, Pharmacokinetics, and Pharmacodynamics of Intrathecally Administered ION356 in Participants With Pelizaeus Merzbacher Disease (PMD). Status: RECRUITING. Phase: PHASE1. Tests: ION356. Ages: 2 Years to 17 Years. The primary purpose of this study is to evaluate the safety and tolerability of ION356."
+        }
+      ],
+      "name": "ION356",
+      "use": "Investigational treatment for PMD",
+      "watch": "Safety and tolerability are being evaluated in a Phase 1 trial",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "PMD is an X-linked recessive condition. This means the gene is on the X chromosome. Mothers can be carriers of the gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "PMD is an X-linked recessive trait."
+        },
+        {
+          "src": "S11",
+          "quote": "These findings may explain why female heterozygous carriers often display mild or even asymptomatic phenotypes."
+        }
+      ],
+      "q": "Inheritance"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with PMD often need support with learning and communication. Some may use communication devices to help them express themselves.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "All patients were able to complete at least some of the cognition achievements and although not all were verbal, a number were able to use communication devices to complete these tasks."
+        }
+      ],
+      "title": "Learning and communication"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Severity of PLP1 duplication",
+      "a": {
+        "text": "Some studies suggest that the size of the PLP1 duplication is closely associated with disease severity, with larger duplications causing more severe symptoms.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "The size of the PLP1 duplication fragment is closely associated with disease severity in PMD patients, as dose-dependent PLP overexpression disrupts intracellular trafficking and lipid raft assembly, ultimately leading to OL dysfunction."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other research suggests that five copies of the gene do not cause a more severe form of the disease than three copies. This points to a limit on how much the extra copies can make the disease worse.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "However, fivefold duplications do not produce more severe phenotypes than threefold duplications, suggesting the existence of an upper dosage threshold."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific type of PLP1 mutation does my child have, and what does this mean for their long-term outlook?",
+        "What are the early signs we should watch for, and when should we seek urgent medical help?",
+        "What kind of specialist team will be involved in our child's care, and how often should we have reviews?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the goals of the rehabilitation programme, and how will we know if it is working?",
+        "Are there any clinical trials for new treatments that my child might be eligible for?",
+        "How do we manage symptoms like spasticity or seizures, and what are the side effects of the medications?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What kind of support is available for my child's education and communication?",
+        "How can we prepare for changes in my child's mobility and independence as they grow older?",
+        "What genetic counselling is available for our family, and what are the risks for future children?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact reason why different PLP1 mutations lead to different levels of disease severity is not fully understood.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The exact reason as to why different point mutations located in various positions of PLP1 result in different clinical severity remains unknown."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how an extra copy of the normal PLP1 gene (a duplication) leads to the severe symptoms seen in many patients.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "However, the exact cellular mechanism as to how an extra copy of the wild-type PLP1 gene leads to a severe hypomyelinating phenotype, remains unknown."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,491 @@
+{
+  "orpha": "449285",
+  "slug": "snakebite-envenomation",
+  "name": "Snakebite envenomation",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:449285",
+      "url": "https://www.orpha.net/en/disease/detail/449285",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Rocha 2022: Validation of a Culturally Relevant Snakebite Envenomation Clinical Practice Guideline in Brazil",
+      "url": "https://doi.org/10.3390/toxins14060376",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Munshi 2024: Prevention & management of snakebite envenomation: A qualitative study on perspectives & practices in Maharashtra & Odisha",
+      "url": "https://doi.org/10.25259/ijmr_1566_23",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Resiere 2022: Inflammation and Oxidative Stress in Snakebite Envenomation: A Brief Descriptive Review and Clinical Implications",
+      "url": "https://doi.org/10.3390/toxins14110802",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Udayabhaskaran 2017: Capillary Leak Syndrome Following Snakebite Envenomation",
+      "url": "https://doi.org/10.4103/ijccm.ijccm_41_17",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Vanuopadath 2023: The Need for Next-Generation Antivenom for Snakebite Envenomation in India",
+      "url": "https://doi.org/10.3390/toxins15080510",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Liblik 2022: Snakebite Envenomation and Heart: Systematic Review",
+      "url": "https://doi.org/10.1016/j.cpcardiol.2021.100861",
+      "kind": "review"
+    },
+    "S21": {
+      "label": "Gautam 2025: Clinically directed initiation versus routine use of amoxicillin-clavulanate and the risk of local complications among patients with haemotoxic snakebite envenomation treated at a teaching hospital in southern India: a randomised, non-inferiority trial",
+      "url": "https://doi.org/10.1136/bmjopen-2024-094409",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "de 2025: Limited efficacy of cold and heat therapy as adjunctive treatments for local and functional outcomes of Bothrops atrox snakebite envenomation: A randomized clinical trial",
+      "url": "https://doi.org/10.1371/journal.pntd.0013423",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Snakebite envenomation is a condition caused by venom. It can damage local tissue, cause bleeding problems, and affect the heart, kidneys, and nerves. Antivenom is the only treatment with proven benefit.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "For the management of SBEs, antivenom is the only treatment with proven efficacy."
+      },
+      {
+        "src": "S10",
+        "quote": "Snake venom administration commonly provokes local tissue injury often associated with systemic effects, including neurotoxic and cardiotoxic manifestations, bleeding, acute kidney injury, and rhabdomyolysis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Snakebite envenomation is a serious global health issue. It happens more often in poorer, tropical countries. Each year, about 2.5 million envenomings occur. At least 100,000 of them die. Of those who survive, around 400,000 suffer long-term physical and mental problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Snakebite envenoming (SBE) is considered a neglected tropical disease and public health problem that is more prevalent in underdeveloped, tropical countries, and about 2.5 million envenomings and at least 100,000 deaths occur each year. Of the victims that survive, around 400,000 suffer from long-term physical and psychological sequelae, which impact their emotional, social and financial well-being."
+        }
+      ]
+    },
+    {
+      "text": "Elapids usually cause nerve problems. This includes muscle weakness without much local damage. Viperids are the most common snakes responsible for human envenomation. They cause extensive local damage. They also cause systemic issues like bleeding, clotting problems, and low blood volume shock.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Elapids typically elicit neurological manifestations, such as neuromuscular blockade without major local damage."
+        },
+        {
+          "src": "S10",
+          "quote": "Viperids are the most common snakes responsible for human envenomation, causing extensive local damage and systemic manifestations, such as bleeding or thrombosis, coagulopathies, and hypovolemic shock."
+        }
+      ]
+    },
+    {
+      "text": "In the Brazilian Amazon, each municipality has only one hospital that treats snakebites with antivenom. Rural health units near where most bites happen do not have antivenom. This means hundreds of thousands of people in rural, river, and indigenous areas cannot get timely and proper treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the Brazilian Amazon region, each municipality has only one hospital that provides SBE antivenom treatment. As there is no antivenom available in the rural health units near where most SBEs occur, hundreds of thousands of people living in rural areas, riverine communities and indigenous areas are denied the possibility of timely and adequate treatment."
+        }
+      ]
+    },
+    {
+      "text": "If a validated protocol exists, health professionals who are not doctors can prescribe life-saving medicines. This already happens for malaria, leishmaniasis, and tuberculosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the presence of a validated protocol, health professionals other than physicians are able to prescribe timely life-saving medications/immunobiologicals, which already happens in cases of malaria, leishmaniasis, tuberculosis, etc.."
+        }
+      ]
+    },
+    {
+      "text": "In 2018, the World Health Organization launched a strategy. It aims to cut snakebite deaths and disability by half by 2030. The plan includes ensuring safe, accessible, and effective treatment. It also involves empowering communities to prevent bites, improving access to care, and strengthening local health systems for better patient outcomes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In 2018, the World Health Organization (WHO) launched a strategy to reduce mortality and disability caused by SBE by half by 2030. This strategy will include ensuring safe, accessible and effective treatment; empowering communities to be proactive in preventing bites; improving access to treatment; and strengthening local health systems to achieve better outcomes for patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Global burden",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "about 2.5 million envenomings and at least 100,000 deaths occur each year"
+        }
+      ],
+      "value": "About 2.5 million envenomings and at least 100,000 deaths per year"
+    },
+    {
+      "text": "Long-term impact",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "around 400,000 suffer from long-term physical and psychological sequelae"
+        }
+      ],
+      "value": "Around 400,000 survivors with long-term sequelae"
+    },
+    {
+      "text": "Treatment",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "antivenom is the only treatment with proven efficacy"
+        }
+      ],
+      "value": "Antivenom is the only proven treatment"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A venomous snake bites a person and injects venom into the body.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Snakebite envenoming is the result of the injection in the body of venom, a mixture of different toxins."
+        }
+      ]
+    },
+    {
+      "text": "The venom contains a complex mixture of biologically active molecules that can cause local tissue injury.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Snake venoms contain a complex mixture of biologically active molecules which are responsible for a broad spectrum of clinical manifestations, ranging from local tissue injuries to fatal complications."
+        }
+      ]
+    },
+    {
+      "text": "Snake venom often causes local tissue injury. It is frequently associated with systemic effects. These include nerve and heart problems, bleeding, acute kidney injury, and muscle breakdown.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Snake venom administration commonly provokes local tissue injury often associated with systemic effects, including neurotoxic and cardiotoxic manifestations, bleeding, acute kidney injury, and rhabdomyolysis."
+        }
+      ]
+    },
+    {
+      "text": "Snake bites can cause the body to make reactive oxygen species. These chemicals can directly damage tissue. They can also make the harmful effects of inflammation at the bite site worse.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "An important spectrum of pathogenesis of snake envenomation is the generation of reactive oxygen species (ROS), which can directly provoke tissue damage and also potentiate the deleterious consequences of inflammation at the bite site."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Snakebite envenomation can occur at all ages.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Age of onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Local tissue injury is common, including pain, swelling, redness, and bruising.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Edema: Very frequent (99-80%). Erythema: Frequent (79-30%). Localized skin lesion: Frequent (79-30%). Pain: Frequent (79-30%). Ecchymosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Local tissue",
+      "name": "Local tissue injury"
+    },
+    {
+      "text": "The nervous system can be affected, leading to symptoms such as paralysis, speech difficulties, and stroke.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Paralysis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pseudobulbar paralysis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Speech articulation difficulties: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the nervous system: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Stroke: Occasional (29-5%)."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Neurological effects"
+    },
+    {
+      "text": "The heart and blood vessels can be affected, leading to symptoms such as tachycardia, hypotension, and myocardial infarction.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Tachycardia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypotension: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myocardial infarction: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Cardiovascular effects"
+    },
+    {
+      "text": "The kidneys can be affected, leading to acute kidney injury.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Acute kidney injury: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney injury"
+    },
+    {
+      "text": "The blood can be affected, leading to bleeding problems and clotting disorders.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypofibrinogenemia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thrombocytopenia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal bleeding: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of coagulation: Occasional (29-5%)."
+        }
+      ],
+      "part": "Blood",
+      "name": "Bleeding and clotting disorders"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Knowing the epidemiology is important for diagnosing the type of envenomation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the importance of knowing the epidemiology for diagnosing the type of envenomation"
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Antivenom is the only treatment with proven efficacy for snakebite envenomation. It is produced from the hyperimmunization of animals with snake toxins.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For the management of SBEs, antivenom is the only treatment with proven efficacy."
+        },
+        {
+          "src": "S10",
+          "quote": "The standard treatment for snake envenomation is antivenom, which is produced from the hyperimmunization of animals with snake toxins."
+        }
+      ],
+      "name": "Antivenom",
+      "use": "To treat snakebite envenomation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "We have gathered practical support treatments. These include first aid, wound care, and pain management. If a validated protocol is in place, health professionals who are not doctors can prescribe timely life-saving medicines.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In addition to current antivenom care guidelines, we assembled practical ancillary treatment solutions including first aid, wound care and pain management."
+        },
+        {
+          "src": "S2",
+          "quote": "In the presence of a validated protocol, health professionals other than physicians are able to prescribe timely life-saving medications/immunobiologicals, which already happens in cases of malaria, leishmaniasis, tuberculosis, etc.."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To manage symptoms and complications of snakebite envenomation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Antibiotics are commonly used to prevent infections following snakebites, but there is a lack of clinical evidence to support their routine use. A randomized trial found that clinically directed initiation of amoxicillin-clavulanate was not non-inferior to routine use, but antibiotic consumption was substantially lower with the clinically directed strategy.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Amoxicillin-clavulanate is commonly used to prevent infections following snakebites despite the lack of clinical evidence."
+        },
+        {
+          "src": "S21",
+          "quote": "We could not demonstrate the non-inferiority of clinically directed initiation compared with routine use of amoxicillin-clavulanate among patients with local swelling caused by haemotoxic snakebites. However, the frequency of clinical failures was similar, and antibiotic consumption was substantially lower with the clinically directed initiation strategy."
+        }
+      ],
+      "name": "Amoxicillin-clavulanate",
+      "use": "To prevent infections following snakebites",
+      "watch": "There is a lack of clinical evidence to support routine use. A randomized trial found that clinically directed initiation was not non-inferior to routine use, but antibiotic consumption was substantially lower with the clinically directed strategy.",
+      "standing": "In use"
+    },
+    {
+      "text": "Cold and heat therapy have been proposed as adjunctive treatments to enhance antivenom efficacy, but their clinical value remains unclear. A randomized clinical trial found that adjunctive heat therapy had no efficacy in treating local effects of Bothrops atrox envenomation, while adjunctive cold therapy demonstrated benefits in pain reduction.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Adjunctive therapies, such as cold and heat applications, are proposed to enhance antivenom efficacy, but their clinical value remains unclear."
+        },
+        {
+          "src": "S22",
+          "quote": "Adjunctive HTG had no efficacy in treating local effects of B. atrox envenomation. Adjunctive CTG demonstrated benefits observed in pain reduction."
+        }
+      ],
+      "name": "Cold and heat therapy",
+      "use": "To enhance antivenom efficacy",
+      "watch": "A randomized clinical trial found that adjunctive heat therapy had no efficacy in treating local effects of Bothrops atrox envenomation, while adjunctive cold therapy demonstrated benefits in pain reduction.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Snakebite envenomation is not a genetic condition and is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is snakebite envenomation inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People who survive snakebite envenomation may suffer from long-term physical and psychological sequelae, which can impact their emotional, social, and financial well-being.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Of the victims that survive, around 400,000 suffer from long-term physical and psychological sequelae, which impact their emotional, social and financial well-being."
+        }
+      ],
+      "title": "Long-term impact"
+    },
+    {
+      "text": "Snakebite envenomation is concentrated in rural and tribal regions of India. In low- and low-to-middle-income countries, farmers, migrants, and their families are mainly affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "SBE is concentrated in rural and tribal regions of India, where the knowledge, attitude and behaviour of the dwelling communities largely influence mortality and morbidity."
+        },
+        {
+          "src": "S3",
+          "quote": "low- and low-to-middle-income countries (LICs and LMICs) experience the greatest impact , where farmers, migrants, and their families are mainly affected"
+        }
+      ],
+      "title": "Who is affected"
+    },
+    {
+      "text": "People in both states know the usual ways to avoid snake bites. These include wearing gum boots in rice fields, using a torch at night, and carrying a wooden stick in tall grass. But money problems and work make it hard to use these methods.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Respondents in both States demonstrated awareness of standard preventive measures, such as wearing gum boots in paddy fields, using a torch at night, and carrying a wooden stick while walking through tall grass. However, these methods were severely limited due to financial constraints and difficulties while working."
+        }
+      ],
+      "title": "Prevention"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of snakebite envenomation do I have?",
+        "What are the signs and symptoms I should watch for?",
+        "How will my condition be monitored?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What is the role of antivenom in my treatment?",
+        "What are the potential side effects of antivenom?",
+        "How will my pain be managed?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "What are the long-term effects of snakebite envenomation?",
+        "How can I prevent future snakebites?",
+        "When should I seek medical attention if I have another snakebite?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact epidemiological data for snakebite envenomation are lacking, and the true impact of the condition is likely underestimated due to underreporting in underdeveloped countries.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Due to underreporting in underdeveloped countries, these figures underestimate the true impact of SBEs."
+        },
+        {
+          "src": "S12",
+          "quote": "Even though exact epidemiological data are lacking, reports have indicated that most global snakebite deaths are reported in India."
+        }
+      ]
+    },
+    {
+      "text": "The pathogenesis of capillary leak syndrome is not fully elucidated. There are no definite diagnostic criteria or accepted management protocols for this syndrome.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The pathogenesis of CLS is not fully elucidated."
+        },
+        {
+          "src": "S11",
+          "quote": "Till now, there are no definite diagnostic criteria or accepted management protocols."
+        }
+      ]
+    },
+    {
+      "text": "The heart effects of snakebites are poorly understood. Cardiotoxicity is rare, and there is a lack of robust information. This is because snakebites commonly occur in remote and rural areas.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Cardiac implications are poorly understood due to the low frequency of cardiotoxicity combined with a lack of robust information, as snakebites commonly occur in remote and rural areas."
+        }
+      ]
+    }
+  ]
+}

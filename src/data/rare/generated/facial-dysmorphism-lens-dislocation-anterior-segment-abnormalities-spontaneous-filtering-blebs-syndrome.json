@@ -1,0 +1,507 @@
+{
+  "orpha": "412022",
+  "slug": "facial-dysmorphism-lens-dislocation-anterior-segment-abnormalities-spontaneous-filtering-blebs-syndrome",
+  "name": "Facial dysmorphism-lens dislocation-anterior segment abnormalities-spontaneous filtering blebs syndrome",
+  "synonyms": [
+    "FDLAB syndrome",
+    "Facial dysmorphism-lens dislocation-anterior segment abnormalities-nontraumatic conjunctive cysts syndrome",
+    "Traboulsi syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:412022",
+      "url": "https://www.orpha.net/en/disease/detail/412022",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Van 2021: Expanding the clinical spectrum and management of Traboulsi syndrome: report on two siblings homozygous for a novel pathogenic variant in ASPH ",
+      "url": "https://doi.org/10.1080/13816810.2021.1923039",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Alhemidan 2026: Ophthalmic manifestations and management of Traboulsi syndrome in three children of a Saudi family",
+      "url": "https://doi.org/10.4103/sjopt.sjopt_219_24",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Ibarra-Ramírez 2024: A New Case Report of Traboulsi Syndrome: A Literature Review and Insights Into Genotype-Phenotype Correlations",
+      "url": "https://doi.org/10.3390/genes15091120",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Traboulsi syndrome is a very rare inherited condition that affects the eyes and face. It can cause the lens of the eye to move out of place, which may threaten sight, along with distinctive facial features.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Traboulsi syndrome is a very rare, syndromic form of ectopia lentis that is potentially sight-threatening at a young age. It is characterized by typical facial, skeletal and ocular signs."
+      },
+      {
+        "src": "S3",
+        "quote": "Traboulsi syndrome is a rare genetic disorder characterized by dysmorphic facial features and ectopia lentis with high myopia."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Traboulsi syndrome is an autosomal recessive condition caused by changes in the ASPH gene. It is very rare, with fewer than one in a million people affected worldwide. The condition typically presents in childhood or adolescence.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Childhood."
+        },
+        {
+          "src": "S4",
+          "quote": "The ASPH gene was identified as the cause of Traboulsi syndrome in 2014; it encodes aspartyl/asparaginyl β-hydroxylase, junctin, and junctate."
+        }
+      ]
+    },
+    {
+      "text": "The main eye problem is ectopia lentis, where the lens moves out of its normal position. This can lead to high myopia (short-sightedness). The condition can be sight-threatening if not managed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Traboulsi syndrome is a rare genetic disorder characterized by dysmorphic facial features and ectopia lentis with high myopia."
+        },
+        {
+          "src": "S2",
+          "quote": "Traboulsi syndrome is a very rare, syndromic form of ectopia lentis that is potentially sight-threatening at a young age."
+        }
+      ]
+    },
+    {
+      "text": "Facial features can include downward-slanting eyes, a prominent beaked nose, and a small, triangular chin. Some people also have skeletal signs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "his facial appearance was consistent with downward-slanting palpebral fissures, a prominent beaked nose, and a triangular retracted chin"
+        },
+        {
+          "src": "S2",
+          "quote": "It is characterized by typical facial, skeletal and ocular signs."
+        }
+      ]
+    },
+    {
+      "text": "A common feature in some people is the spontaneous formation of filtering blebs. However, not everyone with the condition develops these, and their presence can vary.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This condition is often associated with anterior segment abnormalities and spontaneous filtering blebs."
+        },
+        {
+          "src": "S4",
+          "quote": "The absence of spontaneous filtering blebs in this patient supports previous reports of the wide phenotypic variability that could be related to the type of mutation."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed by genetic testing, which looks for changes in the ASPH gene. Because the features can overlap with other conditions like Marfan syndrome, a thorough clinical and genetic assessment is important.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The ectopia lentis in Traboulsi syndrome should be differentiated from other multiorgan disorders such as Marfan syndrome, homocystinuria, Weill–Marchesani syndrome, and sulfocystinuria."
+        },
+        {
+          "src": "S4",
+          "quote": "Genetic evaluation played a pivotal role in confirming the diagnosis of Traboulsi syndrome in this patient."
+        },
+        {
+          "src": "S4",
+          "quote": "The ASPH gene was identified as the cause of Traboulsi syndrome in 2014; it encodes aspartyl/asparaginyl β-hydroxylase, junctin, and junctate."
+        }
+      ]
+    },
+    {
+      "text": "Management often involves eye surgery to remove the displaced lens. Lifelong follow-up is crucial to monitor for complications.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We showed that lensectomy followed by gas-permeable contact lenses is an efficient therapeutic approach to treat lens subluxation in Traboulsi syndrome. However, lifelong follow-up is crucial to avoid (late) postoperative complications."
+        },
+        {
+          "src": "S3",
+          "quote": "Early intervention for lensectomy with a scleral-fixated intraocular lens implant provides excellent visual rehabilitation, as was performed in the present study."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ASPH."
+        }
+      ],
+      "value": "ASPH"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Main eye problem",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Traboulsi syndrome is a rare genetic disorder characterized by dysmorphic facial features and ectopia lentis with high myopia."
+        }
+      ],
+      "value": "Lens dislocation"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This affects the proteins that hold the lens in place, causing the lens to become loose and move out of its normal position (ectopia lentis).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It has been previously proposed that mutations in genes affecting the interaction with the EGF domain (which are highly expressed during lens development) are the mechanism behind lenticular abnormalities in Traboulsi syndrome"
+        },
+        {
+          "src": "S4",
+          "quote": "Mutations in these genes disrupt the extracellular matrix’s normal structure, resulting in lens subluxation."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by a loose lens and very short-sightedness (high myopia).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Traboulsi syndrome is a rare genetic disorder characterized by dysmorphic facial features and ectopia lentis with high myopia."
+        }
+      ]
+    },
+    {
+      "text": "The same genetic change also affects the development of the face, leading to distinctive facial features.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Traboulsi syndrome is a rare genetic disorder characterized by dysmorphic facial features and ectopia lentis with high myopia."
+        }
+      ]
+    },
+    {
+      "text": "In some people, the thinness of the sclera (the white part of the eye) can lead to the spontaneous formation of small cysts or blebs under the conjunctiva.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As the sclera is thin in TS cases, spontaneous filtering bleb and development of bleb at the surgical incision site are reported complications."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms often become noticeable in childhood or adolescence when vision problems or facial features are first noticed.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Childhood."
+        }
+      ],
+      "age": "Childhood/Adolescence",
+      "title": "Childhood and Adolescence"
+    },
+    {
+      "text": "In children, the main concern is the effect on vision and development. Early detection and management are important to support learning and daily life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Such proactive management could improve the development of children in critical school years as their visual and mental health could improve their overall development."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main problems are with the lens (which can move out of place) and the thinning of the sclera (which can lead to blebs).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Traboulsi syndrome is a rare genetic disorder characterized by dysmorphic facial features and ectopia lentis with high myopia."
+        },
+        {
+          "src": "S3",
+          "quote": "As the sclera is thin in TS cases, spontaneous filtering bleb and development of bleb at the surgical incision site are reported complications."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The face can have distinctive features, such as downward-slanting eyes, a prominent nose, and a small chin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "his facial appearance was consistent with downward-slanting palpebral fissures, a prominent beaked nose, and a triangular retracted chin"
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "Some people may also have skeletal signs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is characterized by typical facial, skeletal and ocular signs."
+        }
+      ],
+      "part": "Skeleton",
+      "name": "Skeleton"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A clear diagnosis comes from a genetic test. This test looks for changes in the ASPH gene. It can confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genetic evaluation played a pivotal role in confirming the diagnosis of Traboulsi syndrome in this patient."
+        },
+        {
+          "src": "S4",
+          "quote": "The ASPH gene was identified as the cause of Traboulsi syndrome in 2014; it encodes aspartyl/asparaginyl β-hydroxylase, junctin, and junctate."
+        }
+      ]
+    },
+    {
+      "text": "Because the features can be similar to other conditions, such as Marfan syndrome, it is important to rule these out before making a final diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The ectopia lentis in Traboulsi syndrome should be differentiated from other multiorgan disorders such as Marfan syndrome, homocystinuria, Weill–Marchesani syndrome, and sulfocystinuria."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Marfan syndrome",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The ectopia lentis in Traboulsi syndrome should be differentiated from other multiorgan disorders such as Marfan syndrome, homocystinuria, Weill–Marchesani syndrome, and sulfocystinuria."
+        }
+      ],
+      "name": "Marfan syndrome"
+    },
+    {
+      "text": "Homocystinuria",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The ectopia lentis in Traboulsi syndrome should be differentiated from other multiorgan disorders such as Marfan syndrome, homocystinuria, Weill–Marchesani syndrome, and sulfocystinuria."
+        }
+      ],
+      "name": "Homocystinuria"
+    },
+    {
+      "text": "Weill-Marchesani syndrome",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The ectopia lentis in Traboulsi syndrome should be differentiated from other multiorgan disorders such as Marfan syndrome, homocystinuria, Weill–Marchesani syndrome, and sulfocystinuria."
+        }
+      ],
+      "name": "Weill-Marchesani syndrome"
+    },
+    {
+      "text": "Sulfocystinuria",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The ectopia lentis in Traboulsi syndrome should be differentiated from other multiorgan disorders such as Marfan syndrome, homocystinuria, Weill–Marchesani syndrome, and sulfocystinuria."
+        }
+      ],
+      "name": "Sulfocystinuria"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to remove the displaced lens (lensectomy) and replace it with an artificial lens (intraocular lens) is a treatment. This can help improve vision. Lifelong follow-up is needed to monitor for complications.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We showed that lensectomy followed by gas-permeable contact lenses is an efficient therapeutic approach to treat lens subluxation in Traboulsi syndrome."
+        },
+        {
+          "src": "S3",
+          "quote": "Early intervention for lensectomy with a scleral-fixated intraocular lens implant provides excellent visual rehabilitation, as was performed in the present study."
+        },
+        {
+          "src": "S2",
+          "quote": "However, lifelong follow-up is crucial to avoid (late) postoperative complications."
+        }
+      ],
+      "name": "Lensectomy and intraocular lens implantation",
+      "use": "To treat lens dislocation and improve vision",
+      "watch": "Lifelong follow-up is needed to monitor for complications.",
+      "standing": "In use"
+    },
+    {
+      "text": "After surgery, people may need to wear special contact lenses to help them see clearly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Excellent visual outcomes following clear lens extraction and postoperative rigid gas-permeable contact lens fitting were obtained."
+        }
+      ],
+      "name": "Contact lenses",
+      "use": "To correct vision after surgery",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Genetic counseling is an important part of management. It helps families understand the implications of the identified genetic variant.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Genetic counseling was provided to elucidate the implications of the identified genetic variant."
+        }
+      ],
+      "name": "Genetic counseling",
+      "use": "To understand inheritance and family risk",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Traboulsi syndrome is inherited in an autosomal recessive way. This means a person needs to inherit two copies of the changed gene, one from each parent, to have the condition. Parents who carry one copy are usually healthy but can pass it on.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A child with the condition was advised to continue in regular school. Support may be needed for vision, such as low vision rehabilitation services, to help them learn.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "She was advised to continue in regular schools and if needed, provide low vision rehabilitation services within the class and at home."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "Regular eye check-ups are important to avoid late postoperative complications.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, lifelong follow-up is crucial to avoid (late) postoperative complications."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Genetic counseling can help families understand the implications of the identified genetic variant.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Genetic counseling was provided to elucidate the implications of the identified genetic variant."
+        }
+      ],
+      "title": "Family planning"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Do all people with Traboulsi syndrome develop filtering blebs?",
+      "a": {
+        "text": "Some sources describe spontaneous filtering blebs as a common feature of the syndrome.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "This condition is often associated with anterior segment abnormalities and spontaneous filtering blebs."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources note that not everyone develops blebs, and their absence does not rule out the diagnosis.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "The absence of spontaneous filtering blebs in this patient supports previous reports of the wide phenotypic variability that could be related to the type of mutation."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What does the genetic test result mean for our family?",
+        "How will this condition affect my child's vision in the long term?",
+        "What are the signs of a serious eye problem that we should watch for?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What are the benefits and risks of the proposed surgery?",
+        "What will my child need to wear after the surgery to see clearly?",
+        "How often will we need to come back for check-ups after the surgery?"
+      ]
+    },
+    {
+      "when": "For family planning",
+      "qs": [
+        "What are the chances of having another child with this condition?",
+        "Can other family members be tested to see if they are carriers?",
+        "What support is available for us as a family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood why some people with the condition develop filtering blebs and others do not. More research is needed to understand the link between the specific genetic change and the features a person develops.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This correlation between the variant type and the risk of bleb formation warrants a further detailed investigation of the genotype–phenotype relationship, which has not been well-characterized due to the limited number of reported cases."
+        }
+      ]
+    }
+  ]
+}

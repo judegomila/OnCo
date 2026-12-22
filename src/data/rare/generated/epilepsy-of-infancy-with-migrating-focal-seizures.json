@@ -1,0 +1,400 @@
+{
+  "orpha": "293181",
+  "slug": "epilepsy-of-infancy-with-migrating-focal-seizures",
+  "name": "Epilepsy of infancy with migrating focal seizures",
+  "synonyms": [
+    "EIMFS",
+    "Epilepsy with migrating focal seizure in infancy",
+    "MMPEI",
+    "MMPSI",
+    "MPEI",
+    "MPSI",
+    "Malignant migrating partial epilepsy of infancy",
+    "Malignant migrating partial seizures of infancy",
+    "Migrating partial epilepsy of infancy",
+    "Migrating partial seizures of infancy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:293181",
+      "url": "https://www.orpha.net/en/disease/detail/293181",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Zhang 2020: Developmental Regression and Epilepsy of Infancy with Migrating Focal Seizures Caused by TBCD Mutation: A Case Report and Review of the Literature",
+      "url": "https://doi.org/10.1055/s-0039-1698423",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Samanta 2026: Epilepsy of infancy with migrating focal seizures: A scoping review of clinical features, diagnostic testing including genetics, long-term outcomes, mortality, and current and emerging therapeutic strategies",
+      "url": "https://doi.org/10.1016/j.yebeh.2026.111218",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Poisson 2020: Response to cannabidiol in epilepsy of infancy with migrating focal seizures associated with KCNT1 mutations: An open-label, prospective, interventional study",
+      "url": "https://doi.org/10.1016/j.ejpn.2019.12.024",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Epilepsy of infancy with migrating focal seizures is a severe brain disorder that starts in early infancy. It causes seizures that move from one part of the brain to another and can lead to serious delays in development and movement.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Epilepsy of infancy with migrating focal seizures (EIMFS) is among the most severe developmental and epileptic encephalopathies (DEEs), marked by intractable multifocal seizures migrating across both hemispheres, profound developmental arrest, and high early mortality."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy, Neonatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Epilepsy of infancy with migrating focal seizures is a rare and severe condition that affects the brain. It is classified as a developmental and epileptic encephalopathy, meaning it causes both seizures and significant problems with brain development. The condition is very rare, with fewer than 1 in 1,000,000 people affected worldwide.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Epilepsy of infancy with migrating focal seizures (EIMFS) is among the most severe developmental and epileptic encephalopathies (DEEs), marked by intractable multifocal seizures migrating across both hemispheres, profound developmental arrest, and high early mortality."
+        },
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "The hallmark of this condition is seizures that start in one area of the brain and then move to another area. These seizures are often difficult to control with standard medicines. The condition usually begins in the first few months of life, often within the first 6 months.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "marked by intractable multifocal seizures migrating across both hemispheres"
+        },
+        {
+          "src": "S4",
+          "quote": "Polymorphous migrating focal seizures begin within 6 months of life and are pharmacoresistant to standard anticonvulsants."
+        }
+      ]
+    },
+    {
+      "text": "The condition is caused by changes in genes. Many different genes can be involved, but changes in the KCNT1 gene are the most common cause, found in 30 to 50% of cases where a genetic cause is identified. Other genes that can be involved include SCN1A, SCN2A, and TBC1D24.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Genetic diagnostic yield was 70-80%, with KCNT1 accounting for 30-50% of solved cases"
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: SCN1A, SCN2A, SLC25A22, KCNQ2, PIGA, TBC1D24, PLCB1, KCNT1, SLC12A5."
+        }
+      ]
+    },
+    {
+      "text": "Most children with this condition experience significant delays in their development. This can include problems with movement, such as not being able to walk, and difficulties with thinking and learning. Many children also have low muscle tone and may develop a smaller head size than expected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Developmental regression: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Inability to walk: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Functional motor deficit: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Neurodevelopmental delay: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cognitive impairment: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is challenging because the seizures are often resistant to standard anti-seizure medicines. Some treatments that have shown partial benefit include potassium bromide, a special diet called the ketogenic diet, cannabidiol, and a medicine called quinidine for children with a specific KCNT1 gene change.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Seizures were broadly refractory; potassium bromide, ketogenic diet, cannabidiol, and quinidine (in KCNT1-confirmed cases) showed partial efficacy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Polymorphous migrating focal seizures begin within 6 months of life"
+        }
+      ],
+      "value": "Within 6 months of life"
+    },
+    {
+      "text": "A common genetic cause",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "KCNT1 accounting for 30-50% of solved cases"
+        }
+      ],
+      "value": "KCNT1 gene changes"
+    },
+    {
+      "text": "Main feature",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "marked by intractable multifocal seizures migrating across both hemispheres"
+        }
+      ],
+      "value": "Seizures that move around the brain"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This leads to seizures that start in one area and move to another.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "marked by intractable multifocal seizures migrating across both hemispheres"
+        }
+      ]
+    },
+    {
+      "text": "Over time, the brain may show signs of shrinkage on scans.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Neuroimaging literature documents progressive cerebral atrophy and myelination abnormalities"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the first few months of life, seizures usually begin. These seizures often move from one part of the brain to another.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Polymorphous migrating focal seizures begin within 6 months of life"
+        }
+      ],
+      "age": "First 6 months",
+      "title": "Seizures begin"
+    },
+    {
+      "text": "As the child grows, they may show delays in reaching milestones like sitting, crawling, or walking. Some children may lose skills they had already learned.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Developmental regression: Very frequent (99-80%). Inability to walk: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Infancy and early childhood",
+      "title": "Developmental delays"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain is the main part of the body affected. Seizures start in one area and move to another, and the brain may show signs of shrinkage on scans.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "marked by intractable multifocal seizures migrating across both hemispheres"
+        },
+        {
+          "src": "S3",
+          "quote": "Neuroimaging literature documents progressive cerebral atrophy and myelination abnormalities"
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The heart and lungs can sometimes be affected. Some children develop extra blood vessels between the heart and lungs, which can cause serious problems with breathing and the heart.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Systemic-to-pulmonary collateral circulation causing severe cardiopulmonary complications was reported across multiple cases"
+        }
+      ],
+      "part": "Heart and lungs",
+      "name": "Heart and lungs"
+    },
+    {
+      "text": "The muscles may be weak, making it hard for the child to move or hold their head up. Some children may have tight muscles instead.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertonia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Genetic testing is very important. It can find a change in a gene that causes the condition. This testing found a cause in 70 to 80% of cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Genetic diagnostic yield was 70-80%, with KCNT1 accounting for 30-50% of solved cases"
+        }
+      ]
+    },
+    {
+      "text": "Scans of the brain, such as an MRI, can show changes in the brain, like shrinkage or problems with the white matter. These scans help doctors understand what is happening in the brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Neuroimaging literature documents progressive cerebral atrophy and myelination abnormalities"
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Potassium bromide is a medicine that has shown some benefit in reducing seizures in children with this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "potassium bromide, ketogenic diet, cannabidiol, and quinidine (in KCNT1-confirmed cases) showed partial efficacy"
+        }
+      ],
+      "name": "Potassium bromide",
+      "use": "For seizures",
+      "watch": "It has only shown partial benefit, meaning it may not stop all seizures.",
+      "standing": "In use"
+    },
+    {
+      "text": "The ketogenic diet is a special high-fat, low-carbohydrate diet that has been used to help reduce seizures in children with this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "potassium bromide, ketogenic diet, cannabidiol, and quinidine (in KCNT1-confirmed cases) showed partial efficacy"
+        }
+      ],
+      "name": "Ketogenic diet",
+      "use": "For seizures",
+      "watch": "It has only shown partial benefit, meaning it may not stop all seizures.",
+      "standing": "In use"
+    },
+    {
+      "text": "Cannabidiol is a medicine that has been studied in people with this condition caused by a KCNT1 change. In a small study of three people, two saw no benefit and one had less intense seizures but no fewer seizures.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Here we evaluate the response of three patients, all diagnosed with EIMFS secondary to KCNT1 mutations, to pharmaceutical grade CBD. Two patients showed no benefit and have since voluntarily stopped CBD. One patient showed no overall reduction in seizure frequency, however showed a notable reduction in seizure intensity with possible developmental progression."
+        }
+      ],
+      "name": "Cannabidiol",
+      "use": "Seizures in this condition caused by a KCNT1 change",
+      "watch": "It may not reduce how often seizures happen.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition can be passed from parents to children in different ways. It can be autosomal dominant, autosomal recessive, or X-linked recessive. This means the chance of a child being affected depends on which type of inheritance is involved.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, X-linked recessive."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    },
+    {
+      "text": "In some cases, both parents carry a change in a gene, and their child inherits one change from each parent. This is called autosomal recessive inheritance. In this case, the parents are carriers but do not have the condition themselves.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genetic analyses of the family members revealed a compound heterozygous variant of c.230A > G (p.H77R) in the proband and deletion of exons 28 to 39 of TBCD , which has not been previously reported and was inherited from his carrier parents."
+        }
+      ],
+      "q": "Can my child's siblings be affected?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of seizures is my child having, and how do we know they are migrating?",
+        "What tests do we need to do to find out if there is a genetic cause?",
+        "What are the first steps in treating my child's seizures?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "Which medicines are most likely to help my child, based on their genetic test results?",
+        "What are the side effects of the medicines we are considering?",
+        "Should we consider a special diet like the ketogenic diet, and how would that work?"
+      ]
+    },
+    {
+      "when": "When planning for the future",
+      "qs": [
+        "What kind of support and therapies will my child need as they grow?",
+        "How often will we need to see a specialist, and what will those visits involve?",
+        "What should we watch for that would mean we need to seek help urgently?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet clear how the type of gene change affects the course of the condition. Doctors do not yet know which children will have a milder or more severe form.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "genotype-outcome stratification is limited"
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known what some of the unusual patterns seen on EEG tests mean. Doctors are still trying to understand what these patterns tell us about the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the clinical significance of atypical EEG features-including burst suppression and hypsarrhythmia-is undefined"
+        }
+      ]
+    }
+  ]
+}

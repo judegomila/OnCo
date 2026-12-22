@@ -1,0 +1,819 @@
+{
+  "orpha": "186",
+  "slug": "primary-biliary-cholangitis",
+  "name": "Primary biliary cholangitis",
+  "synonyms": [
+    "Hanot syndrome",
+    "PBC",
+    "Primary biliary cirrhosis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:186",
+      "url": "https://www.orpha.net/en/disease/detail/186",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "European 2017: EASL Clinical Practice Guidelines: The diagnosis and management of patients with primary biliary cholangitis",
+      "url": "https://doi.org/10.1016/j.jhep.2017.03.022",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Heathcote 2000: Management of primary biliary cirrhosis. The American Association for the Study of Liver Diseases practice guidelines",
+      "url": "https://doi.org/10.1053/he.2000.5984",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Hirschfield 2018: The British Society of Gastroenterology/UK-PBC primary biliary cholangitis treatment and management guidelines",
+      "url": "https://doi.org/10.1136/gutjnl-2017-315259",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "You 2022: APASL clinical practice guidance: the diagnosis and management of patients with primary biliary cholangitis",
+      "url": "https://doi.org/10.1007/s12072-021-10276-6",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Jopson 2015: Fatigue in Primary Biliary Cirrhosis: Prevalence, Pathogenesis and Management",
+      "url": "https://doi.org/10.1159/000440757",
+      "kind": "guideline"
+    },
+    "S19": {
+      "label": "Poupon 1991: A multicenter, controlled trial of ursodiol for the treatment of primary biliary cirrhosis. UDCA-PBC Study Group",
+      "url": "https://doi.org/10.1056/nejm199105303242204",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Poupon 1994: Ursodiol for the long-term treatment of primary biliary cirrhosis. The UDCA-PBC Study Group",
+      "url": "https://doi.org/10.1056/nejm199405123301903",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "Hirschfield 2024: A Phase 3 Trial of Seladelpar in Primary Biliary Cholangitis",
+      "url": "https://doi.org/10.1056/nejmoa2312100",
+      "kind": "study"
+    },
+    "S54": {
+      "label": "FDA label: Ursodiol",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a3a8942-94d4-4292-bf74-0a67d92acb90",
+      "kind": "label"
+    },
+    "S55": {
+      "label": "FDA label: Livdelzi",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89f79d98-135c-40b2-a585-6996c04e599c",
+      "kind": "label"
+    },
+    "S56": {
+      "label": "FDA label: Lynavoy",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c00317c8-709c-4707-a6d1-632bff123026",
+      "kind": "label"
+    },
+    "S57": {
+      "label": "FDA label: CHOLESTYRAMINE LIGHT",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00990dec-7618-4cc8-9387-48c2cea8df1c",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Primary biliary cholangitis is a chronic autoimmune condition that slowly damages the bile ducts in the liver. It most often affects women and can lead to scarring of the liver if it is not treated.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Primary biliary cholangitis (PBC) is a chronic inflammatory autoimmune cholestatic liver disease, which when untreated will culminate in end-stage biliary cirrhosis."
+      },
+      {
+        "src": "S4",
+        "quote": "PBC is most prevalent in women and those over the age of 50, but a spectrum of disease is recognised in adult patients globally"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Primary biliary cholangitis is a chronic autoimmune liver disease in which the immune system attacks the bile ducts inside the liver. This causes bile to build up, leading to inflammation, scarring, and eventually cirrhosis if left untreated. It is most common in middle-aged and older women.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Primary biliary cholangitis (formerly known as primary biliary cirrhosis, PBC) is an autoimmune liver disease in which a cycle of immune mediated biliary epithelial cell injury, cholestasis and progressive fibrosis can culminate over time in an end-stage biliary cirrhosis."
+        },
+        {
+          "src": "S4",
+          "quote": "PBC is most prevalent in women and those over the age of 50, but a spectrum of disease is recognised in adult patients globally"
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually made with blood tests. Doctors look for raised liver enzymes that show bile is not draining properly, along with specific antibodies called antimitochondrial antibodies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis is usually based on the presence of serum liver tests indicative of a cholestatic hepatitis in association with circulating antimitochondrial antibodies."
+        },
+        {
+          "src": "S4",
+          "quote": "The presence of antimitochondrial antibodies (>1 in 40) or highly PBC-specific antinuclear antibodies, in the appropriate context of cholestatic liver biochemistry, without alternative explanation, is usually sufficient for confidently reaching the diagnosis of PBC (Strong; High)."
+        }
+      ]
+    },
+    {
+      "text": "The first-line treatment is a medicine called ursodeoxycholic acid. Some people do not respond fully to this medicine. For these patients, doctors may add a second medicine called obeticholic acid.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We recommend oral UDCA at 13–15 mg/kg/day is used as the first-line pharmacotherapy in all patients with PBC."
+        },
+        {
+          "src": "S4",
+          "quote": "In patients with inadequate response to UDCA (or UDCA intolerance) as defined by ALP >1.67 x ULN and/or elevated bilirubin <2 x ULN, the addition of OCA has been associated with improvements in biochemical surrogates of disease activity reasonably likely to predict improved outcomes."
+        }
+      ]
+    },
+    {
+      "text": "People with this condition often have other symptoms, such as itching and tiredness. These symptoms can be difficult to manage. Doctors also check for other autoimmune conditions, such as dry eyes and mouth, thyroid problems, and celiac disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cholestatic pruritus affects about a third of patients and effective first-line (bile acid sequestrants) and second-line (rifampicin) therapies exist, although with tolerability and side effect concerns."
+        },
+        {
+          "src": "S4",
+          "quote": "Fatigue is a significant problem in up to half of patients and is complex in nature."
+        },
+        {
+          "src": "S4",
+          "quote": "We suggest that at baseline it is reasonable to screen all patients with PBC for celiac, thyroid disease and Sjögren’s syndrome."
+        }
+      ]
+    },
+    {
+      "text": "Regular follow-up is important for life. Doctors monitor the disease to check for complications of liver scarring.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "All patients with PBC should be offered structured life-long follow-up, recognising that different patients have different disease courses and may require different intensity of follow-up (Strong; Moderate)."
+        },
+        {
+          "src": "S4",
+          "quote": "Those classified by their clinicians as having an inadequate response to UDCA have a clear enhanced risk of liver disease progression, and in particular such patients should be subject to long-term monitoring for the complications of cirrhosis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Who it affects",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "PBC is most prevalent in women and those over the age of 50, but a spectrum of disease is recognised in adult patients globally"
+        }
+      ],
+      "value": "Mostly women over 50"
+    },
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: 1-5 / 10 000."
+        }
+      ],
+      "value": "1 to 5 in 10,000 people"
+    },
+    {
+      "text": "Main blood test marker",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The presence of antimitochondrial antibodies (>1 in 40) or highly PBC-specific antinuclear antibodies, in the appropriate context of cholestatic liver biochemistry, without alternative explanation, is usually sufficient for confidently reaching the diagnosis of PBC (Strong; High)."
+        }
+      ],
+      "value": "Antimitochondrial antibodies"
+    },
+    {
+      "text": "First-line medicine",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We recommend oral UDCA at 13–15 mg/kg/day is used as the first-line pharmacotherapy in all patients with PBC."
+        }
+      ],
+      "value": "Ursodeoxycholic acid"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The immune system mistakenly attacks the small bile ducts in the liver.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Primary biliary cholangitis (formerly known as primary biliary cirrhosis, PBC) is an autoimmune liver disease in which a cycle of immune mediated biliary epithelial cell injury, cholestasis and progressive fibrosis can culminate over time in an end-stage biliary cirrhosis."
+        }
+      ]
+    },
+    {
+      "text": "This damage stops bile from draining properly, so it builds up in the liver.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Primary biliary cholangitis (formerly known as primary biliary cirrhosis, PBC) is an autoimmune liver disease in which a cycle of immune mediated biliary epithelial cell injury, cholestasis and progressive fibrosis can culminate over time in an end-stage biliary cirrhosis."
+        }
+      ]
+    },
+    {
+      "text": "The condition involves a cycle of immune damage to the bile ducts, build-up of bile, and scarring in the liver.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Primary biliary cholangitis (formerly known as primary biliary cirrhosis, PBC) is an autoimmune liver disease in which a cycle of immune mediated biliary epithelial cell injury, cholestasis and progressive fibrosis can culminate over time in an end-stage biliary cirrhosis."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the scarring can lead to cirrhosis, where the liver is permanently damaged and cannot work well.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Primary biliary cholangitis (PBC) is a chronic inflammatory autoimmune cholestatic liver disease, which when untreated will culminate in end-stage biliary cirrhosis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is most often diagnosed in middle-aged and older adults, with the median age at diagnosis being 65 years.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "PBC is also typically a disease of older patients with the median age at diagnosis being 65 years."
+        }
+      ],
+      "age": "Middle age and older",
+      "title": "Typical age of diagnosis"
+    },
+    {
+      "text": "It is very rare in children. The youngest reported case was a girl aged 15.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "PBC is yet to be reliably diagnosed pre-menarche (youngest report is of a girl aged 15 years)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Rare in children"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main organ affected. It can become scarred. Complications include high pressure in the liver's blood vessels and a higher risk of liver cancer.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cirrhosis: Very frequent (99-80%). Biliary cirrhosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Portal hypertension: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatocellular carcinoma: Frequent (79-30%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Itching is a common and often troublesome symptom. Some people also develop yellowish deposits of fat under the skin around the eyes or on the body, and the skin may become darker.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pruritus: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Xanthelasma: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hyperpigmentation of the skin: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The condition can lead to thinning and weakening of the bones, a condition called osteoporosis, which increases the risk of fractures.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Osteoporosis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "Many people also develop dry eyes and a dry mouth, which is linked to another autoimmune condition called Sjögren's syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The strongest association is with Sjögren’s syndrome (most frequently secondary ‘sicca complex’ although primary Sjögren’s syndrome is associated) and the management of the symptoms of sicca complex can be an important part of controlling the overall symptom burden in PBC."
+        }
+      ],
+      "part": "Eyes and mouth",
+      "name": "Eyes and mouth"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular follow-up should be offered for life. The exact frequency depends on how the disease is progressing.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "All patients with PBC should be offered structured life-long follow-up, recognising that different patients have different disease courses and may require different intensity of follow-up (Strong; Moderate)."
+        }
+      ],
+      "organ": "Liver",
+      "test": "Follow-up",
+      "who": "All patients",
+      "start": "At diagnosis",
+      "repeat": "Life-long, frequency individualised"
+    },
+    {
+      "text": "An ultrasound of the abdomen is recommended when the condition is first diagnosed as part of the assessment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We recommend all patients with suspected PBC should have a baseline abdominal ultrasound as part of their assessment. (Strong; High)"
+        }
+      ],
+      "organ": "Liver",
+      "test": "Abdominal ultrasound",
+      "who": "All patients",
+      "start": "At diagnosis",
+      "repeat": "Baseline"
+    },
+    {
+      "text": "Bone density scans are recommended, especially for women who have gone through menopause, to check for thinning bones.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is recommended that all PBC patients should be evaluated for osteoporosis, especially in postmenopausal women. (III, 2)"
+        }
+      ],
+      "organ": "Bones",
+      "test": "Bone density scan",
+      "who": "All patients, especially postmenopausal women",
+      "start": "At diagnosis",
+      "repeat": "As recommended by the specialist"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is usually made with blood tests. Doctors look for raised liver enzymes that show bile is not draining well, and for antimitochondrial antibodies.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The presence of antimitochondrial antibodies (>1 in 40) or highly PBC-specific antinuclear antibodies, in the appropriate context of cholestatic liver biochemistry, without alternative explanation, is usually sufficient for confidently reaching the diagnosis of PBC (Strong; High)."
+        }
+      ]
+    },
+    {
+      "text": "A liver biopsy, where a small sample of liver tissue is taken, is not usually needed for diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We recommend liver biopsy is not usually required in the diagnosis of PBC or for monitoring of disease progression unless its use is within the context of clinical trials. (Strong; High)"
+        }
+      ]
+    },
+    {
+      "text": "An ultrasound scan of the abdomen is done as part of the assessment when the condition is suspected.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We recommend all patients with suspected PBC should have a baseline abdominal ultrasound as part of their assessment. (Strong; High)"
+        }
+      ]
+    },
+    {
+      "text": "It is important to check for the specific antibodies if liver enzymes are repeatedly high without another clear cause.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We recommend that any patient with persistently elevated cholestatic liver biochemistry (raised ALP or GGT) without an alternative cause should have autoantibodies checked for anti-mitochondrial (AMA) and anti-nuclear (ANA) reactivity. (Strong; High)"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is another condition that affects the bile ducts. It can be mistaken for primary biliary cholangitis, especially if the antimitochondrial antibody test is negative. A special type of MRI scan called MRCP can help tell them apart.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Care must be taken in autoantibody-negative disease, with the chief differential being small duct PSC."
+        },
+        {
+          "src": "S4",
+          "quote": "Particular attention to exclusion of primary sclerosing cholangitis (PSC) and its mimics by magnetic resonance cholangiopancreatography (MRCP) is warranted for seronegative patients."
+        }
+      ],
+      "name": "Primary sclerosing cholangitis"
+    },
+    {
+      "text": "This is another autoimmune liver disease. It can sometimes occur at the same time as primary biliary cholangitis. A liver biopsy is needed to tell them apart and to guide treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "True overlap with autoimmune hepatitis is probably rare and we suggest that, when suspected, liver biopsy with expert clinicopathological review is needed to make the diagnosis and guide treatment (Strong; Moderate)."
+        }
+      ],
+      "name": "Autoimmune hepatitis"
+    },
+    {
+      "text": "Other causes of liver enzyme changes: Conditions like sarcoidosis, graft-versus-host disease, idiopathic ductopenia, drug reactions, and genetic cholestatic syndromes can also cause the same blood test changes. These need to be ruled out.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Other differential diagnoses which should be considered include sarcoid, graft-versus-host disease (in appropriately at-risk individuals), idiopathic ductopenia, drug-induced liver injury and variants of genetic cholestatic syndromes."
+        }
+      ],
+      "name": "Other liver conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Seladelpar (Livdelzi) is a medicine that can be used if the first medicine does not work well. In a trial, it reduced itching in some people.",
+      "evidence": [
+        {
+          "src": "S55",
+          "quote": "LIVDELZI is indicated for the treatment of primary biliary cholangitis (PBC) in combination with ursodeoxycholic acid (UDCA) in adults who have had an inadequate response to UDCA, or as monotherapy in patients unable to tolerate UDCA."
+        },
+        {
+          "src": "S30",
+          "quote": "Seladelpar also significantly reduced pruritus among patients who had moderate-to-severe pruritus at baseline."
+        },
+        {
+          "src": "S55",
+          "quote": "Fractures occurred in 4% of LIVDELZI-treated patients compared to no placebo-treated patients [see Adverse Reactions (6.1) ] ."
+        },
+        {
+          "src": "S55",
+          "quote": "Use of LIVDELZI is not recommended in patients who have or develop decompensated cirrhosis (e.g., ascites, variceal bleeding, hepatic encephalopathy)."
+        }
+      ],
+      "name": "Seladelpar (Livdelzi)",
+      "use": "Second-line treatment if the first medicine does not work well",
+      "watch": "It can increase the risk of bone fractures. It should not be used if the liver has already failed.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Linerixibat (Lynavoy) is a medicine that is specifically for the itching that comes with this condition.",
+      "evidence": [
+        {
+          "src": "S56",
+          "quote": "LYNAVOY is indicated for the treatment of cholestatic pruritus associated with primary biliary cholangitis (PBC) in adult patients."
+        },
+        {
+          "src": "S56",
+          "quote": "Diarrhea was reported as the most common adverse reaction in patients treated with LYNAVOY [see Adverse Reactions (6.1) ] ."
+        },
+        {
+          "src": "S56",
+          "quote": "LYNAVOY may adversely affect absorption of fat-soluble vitamins (FSV)."
+        },
+        {
+          "src": "S56",
+          "quote": "Avoid use of LYNAVOY in patients with decompensated cirrhosis or those with prior or active hepatic decompensation events (e.g. variceal hemorrhage, ascites, hepatic encephalopathy)"
+        }
+      ],
+      "name": "Linerixibat (Lynavoy)",
+      "use": "Treatment for itching",
+      "watch": "It can cause diarrhoea and can affect the absorption of vitamins. It should not be used if the liver has already failed.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Cholestyramine is a medicine that can be used to help with itching. It can also be used to lower cholesterol.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "To date, cholestyramine is the first-line therapy for pruritus caused by cholestasis."
+        },
+        {
+          "src": "S57",
+          "quote": "Cholestyramine for Oral Suspension, USP Light powder is indicated as adjunctive therapy to diet for the reduction of elevated serum cholesterol in patients with primary hypercholesterolemia (elevated low density lipoprotein [LDL] cholesterol) who do not respond adequately to diet."
+        },
+        {
+          "src": "S57",
+          "quote": "The most common adverse reaction is constipation."
+        },
+        {
+          "src": "S6",
+          "quote": "The major side effects include abdominal bloating, constipation, and interference with the absorption of other drugs such as UDCA."
+        }
+      ],
+      "name": "Cholestyramine",
+      "use": "Treatment for itching and high cholesterol",
+      "watch": "It can cause constipation and can stop other medicines from being absorbed if taken at the same time.",
+      "standing": "In use"
+    },
+    {
+      "text": "Rifampicin can be used to help with itching if the first medicine does not work. It needs to be used carefully because it can affect the liver.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "If the patients are intolerant to cholestyramine, rifampicin could be the second choice."
+        },
+        {
+          "src": "S6",
+          "quote": "However, rifampicin could cause severe liver injury, hemolytic anemia, and renal damage and affect the metabolism and activity of other drugs."
+        }
+      ],
+      "name": "Rifampicin",
+      "use": "Second-line treatment for itching",
+      "watch": "It can cause serious liver damage and affects how other medicines work.",
+      "standing": "In use"
+    },
+    {
+      "text": "Bezafibrate can be added to the first-line medicine if it does not work well enough. In a trial, it helped improve liver blood tests.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In 2018, a randomized, placebo-controlled phase III trial in PBC patients showed that bezafibrate combined with UDCA for 24 months achieved a higher rate of complete biochemical response than placebo plus UDCA in patients with incomplete response to UDCA monotherapy."
+        },
+        {
+          "src": "S6",
+          "quote": "However, it has been reported that the bezafibrate-UDCA combination therapy was associated with more frequent adverse events than the UDCA monotherapy, including elevation of the serum creatinine levels and myalgia, polydipsia, aggravated pruritus, arthritis, leg edema, and gastrointestinal discomfort."
+        }
+      ],
+      "name": "Bezafibrate",
+      "use": "Second-line treatment if the first medicine does not work well",
+      "watch": "It can cause muscle pain and affect kidney function.",
+      "standing": "In use"
+    },
+    {
+      "text": "Liver transplantation is an option for people whose liver has failed or who have itching that cannot be controlled by any other means. It can be effective.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "timely referral for consideration of transplantation, which is an effective treatment for end-stage disease, is essential."
+        },
+        {
+          "src": "S6",
+          "quote": "Severe intractable pruritus that heavily compromises the HRQoL is an exceptional indication for transplantation."
+        },
+        {
+          "src": "S4",
+          "quote": "Recurrence of disease post-transplant is reported, but only rarely clinically relevant."
+        }
+      ],
+      "name": "Liver transplantation",
+      "use": "For end-stage liver disease or severe, uncontrolled itching",
+      "watch": "The condition can sometimes come back in the new liver.",
+      "standing": "In use"
+    },
+    {
+      "text": "Ursodiol (ursodeoxycholic acid) is the first-line treatment for primary biliary cholangitis. It is a bile acid taken by mouth that has been shown to improve blood test markers of cholestasis, slow the progression of the disease, and reduce the need for liver transplantation. It is usually taken for life. It does not improve symptoms such as fatigue or itching. The most common side effects are abdominal discomfort, abdominal pain, hair loss, diarrhoea, nausea, itching, and rash. Liver function tests should be monitored monthly for the first three months and then every six months. In rare cases, it can cause intestinal blockages in people with conditions that slow the gut, such as Crohn's disease or previous bowel surgery. It is considered safe in pregnancy, with no identified risk of birth defects or miscarriage in published data. It is not established as safe or effective in children.",
+      "evidence": [
+        {
+          "src": "S54",
+          "quote": "Ursodiol tablets are indicated for the treatment of patients with primary biliary cholangitis (PBC). Ursodiol tablets are bile acids indicated for the treatment of patients with primary biliary cholangitis."
+        },
+        {
+          "src": "S54",
+          "quote": "Liver function tests ( γ-GT , alkaline phosphatase, AST, ALT) and bilirubin levels should be monitored every month for three months after start of therapy, and every six months thereafter. This monitoring will allow the early detection of a possible deterioration of the hepatic function."
+        },
+        {
+          "src": "S54",
+          "quote": "Most common adverse reactions reported with the use of ursodiol during worldwide postmarketing and clinical experience (≥1%) are, in alphabetical order: abdominal discomfort, abdominal pain, alopecia, diarrhea, nausea, pruritus, and rash."
+        },
+        {
+          "src": "S54",
+          "quote": "There have been rare postmarketing reports of Ursodiol tablets-treated patients who developed enteroliths (bezoars) resulting in obstructive symptoms that required surgical intervention. These patients had medical conditions that predisposed them to intestinal stenosis or stasis (e.g., surgical enteroanastomoses, Crohn's disease)."
+        },
+        {
+          "src": "S54",
+          "quote": "Available published data on the use of ursodiol in pregnant women derived from randomized controlled trials, observational studies, and case series collected over several decades have not identified a drug-associated risk of major birth defects, miscarriage, or other adverse maternal or fetal outcomes."
+        },
+        {
+          "src": "S54",
+          "quote": "The safety and effectiveness of ursodiol in pediatric patients have not been established."
+        },
+        {
+          "src": "S3",
+          "quote": "The hydrophilic bile acid, ursodeoxycholic acid (UDCA), has been shown when given in a dose of 13 to 15 mg/kg daily for up to 4 years to delay the time to liver transplantation or death. This therapy also causes a significant improvement of all the biochemical markers of cholestasis but has no beneficial effects on any of the symptoms or associated disorders."
+        },
+        {
+          "src": "S4",
+          "quote": "We recommend oral UDCA at 13–15 mg/kg/day is used as the first-line pharmacotherapy in all patients with PBC. If tolerated, treatment should usually be life-long (Strong; High)."
+        },
+        {
+          "src": "S19",
+          "quote": "Ursodiol is a safe and effective treatment for primary biliary cirrhosis."
+        },
+        {
+          "src": "S22",
+          "quote": "Long-term ursodiol therapy slows the progression of primary biliary cirrhosis and reduces the need for liver transplantation."
+        }
+      ],
+      "name": "Ursodiol (ursodeoxycholic acid)",
+      "use": "First-line treatment for primary biliary cholangitis",
+      "watch": "Monitor liver function tests monthly for 3 months then every 6 months; rare intestinal blockages in people with gut stasis or Crohn's disease; does not improve symptoms",
+      "standing": "Approved"
+    },
+    {
+      "text": "Calcium and vitamin D are recommended for perimenopausal and postmenopausal women with primary biliary cholangitis if they have no history of renal stones. A trial found that either weekly alendronate or monthly ibandronate could improve bone mass, though a review of six trials found insufficient evidence to claim a benefit for bisphosphonates.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "For perimenopausal and postmenopausal women, sufficient calcium (1000–1500 mg/day) and vitamin D (1000 IU/day) in the diet or as supplements are recommended if they have no history of renal stones."
+        },
+        {
+          "src": "S6",
+          "quote": "However, a recent randomized clinical trial showed that either weekly alendronate or monthly ibandronate treatment could improve bone mass in patients with PBC."
+        },
+        {
+          "src": "S6",
+          "quote": "A meta-analysis of six randomized clinical trials provided insufficient evidence to claim or refute a benefit for bisphosphonates (alendronate, etidronate, ibandronate) in treating PBC-related osteoporosis."
+        }
+      ],
+      "name": "Vitamin D and Calcium supplementation",
+      "use": "To protect bones in perimenopausal and postmenopausal women with primary biliary cholangitis",
+      "watch": "A review of six trials found insufficient evidence to claim a benefit for bisphosphonates",
+      "standing": "In use"
+    },
+    {
+      "text": "High cholesterol is common in primary biliary cholangitis (PBC). However, strong evidence does not show that people with PBC get ischaemic heart disease or other hardening of the arteries more often.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There is no evidence that statin therapy is associated with increased risk of liver injury and these drugs can be used as would be indicated in patients without PBC."
+        },
+        {
+          "src": "S4",
+          "quote": "Despite elevation of cholesterol being a frequent feature in PBC, there is no robust evidence to suggest that ischaemic heart disease or other forms of atherosclerotic disease are seen at increased frequency in the condition."
+        }
+      ],
+      "name": "Statins",
+      "use": "As would be indicated in people without primary biliary cholangitis",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition can run in families. If one parent has it, their children have a higher chance of developing it than the general population. The exact chance is not a simple number, but the risk is known to be increased.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Familial PBC is clearly recognised, with familial rates similar to those seen in other autoimmune conditions."
+        },
+        {
+          "src": "S4",
+          "quote": "The reported sibling relative risk for PBC is 10."
+        }
+      ],
+      "q": "What is the chance of my child developing this?"
+    },
+    {
+      "text": "The condition is not caused by a single gene. It is thought to be a mix of genetic and environmental factors. This means it is not inherited in a simple way, like some other conditions.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial, Unknown."
+        },
+        {
+          "src": "S4",
+          "quote": "Both genetic and environmental influences are presumed relevant to disease initiation."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Tiredness is a very common symptom and can make it hard to keep up with work and daily activities. It is important to talk to your doctor about ways to manage this, such as pacing yourself.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Fatigue is a significant problem in approximately 50% of primary biliary cirrhosis (PBC) patients, with 20% of all patients experiencing significant or life-altering fatigue."
+        },
+        {
+          "src": "S8",
+          "quote": "In managing patients with fatigue, understanding their situation is crucial and advice regarding pacing and maintaining social interactions is critical."
+        }
+      ],
+      "title": "Work and daily life"
+    },
+    {
+      "text": "Most studies show that pregnancy outcomes are good for women with this condition. However, if the liver is already badly damaged, there is a higher risk of complications. Doctors can give specific advice.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Most studies reported that maternal and fetal outcomes were good for pregnant women with PBC. However, cirrhotic PBC patients have a higher risk of maternal and fetal complications, therefore, they may need special counseling."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "The condition can weaken the bones. Getting enough vitamin D and calcium can help protect them.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The risk of fracture in PBC patients is two times higher than that in the healthy population."
+        },
+        {
+          "src": "S6",
+          "quote": "Supplements of calcium and vitamin D are recommended, with particular care in patients with a femur T score lower than − 1.5."
+        }
+      ],
+      "title": "Movement and bones"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does the condition run in families?",
+      "a": {
+        "text": "Yes, it can run in families, and the risk for siblings is about 10 times higher than the general population.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "The reported sibling relative risk for PBC is 10."
+          }
+        ]
+      },
+      "b": {
+        "text": "The exact way it is inherited is not fully understood. It is thought to be a mix of many genes and environmental factors, not a single gene.",
+        "evidence": [
+          {
+            "src": "S1",
+            "quote": "Inheritance: Multigenic/multifactorial, Unknown."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the stage of my liver disease?",
+        "What are the chances of it getting worse?",
+        "What symptoms should I watch out for?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "How will we know if the medicine is working?",
+        "What are the side effects I should look out for?",
+        "What can I do to help with the itching or tiredness?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "How often will I need to come in for check-ups?",
+        "What tests will I need, and how often?",
+        "When would I need to be referred for a liver transplant?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood why the immune system attacks the bile ducts in the first place. Researchers are still looking into the role of genes and environmental triggers.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Both genetic and environmental influences are presumed relevant to disease initiation."
+        },
+        {
+          "src": "S4",
+          "quote": "At present there is no consensus as to causality of any environmental association, and the science relating to disease triggering is again a research tool with no immediate clinical relevance in terms of disease prevention in at-risk individuals."
+        }
+      ]
+    },
+    {
+      "text": "There is no single effective therapy for fatigue.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There is no single effective therapy for fatigue and a structured approach, including effective treatment of comorbid conditions such as pruritus (nocturnal itch can be a significant factor in sleep disturbance contributing to fatigue) and depression, is needed."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear what happens to people who have the antibody but normal liver blood tests.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical significance of AMA detected in the presence of normal liver biochemistry is currently unclear."
+        }
+      ]
+    }
+  ]
+}

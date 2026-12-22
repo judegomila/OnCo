@@ -1,0 +1,526 @@
+{
+  "orpha": "423717",
+  "slug": "cutaneous-larva-migrans",
+  "name": "Cutaneous larva migrans",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:423717",
+      "url": "https://www.orpha.net/en/disease/detail/423717",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Blackwell 2001: Cutaneous larva migrans: clinical features and management of 44 cases presenting in the returning traveller",
+      "url": "https://doi.org/10.1046/j.1365-2133.2001.04406.x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Kincaid 2015: Management of imported cutaneous larva migrans: A case series and mini-review",
+      "url": "https://doi.org/10.1016/j.tmaid.2015.07.007",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Ayeh 2026: Neonatal Cutaneous Larva Migrans: A Report of an Unusual Presentation, Posing Management Challenges",
+      "url": "https://doi.org/10.1002/ccr3.73999",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Del 2019: Autochthonous Cutaneous Larva Migrans in France and Europe",
+      "url": "https://doi.org/10.2340/00015555-3217",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Leung 2017: Cutaneous Larva Migrans",
+      "url": "https://doi.org/10.2174/1872213x11666170110162344",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Stufano 2022: Occupational risk of cutaneous larva migrans: A case report and a systematic literature review",
+      "url": "https://doi.org/10.1371/journal.pntd.0010330",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Sil 2023: Loeffler's Syndrome and Multifocal Cutaneous Larva Migrans: Case report of an uncommon occurrence and review of the literature",
+      "url": "https://doi.org/10.18295/squmj.5.2022.036",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Palaniappan 2026: Cutaneous larva migrans",
+      "url": "https://doi.org/10.1093/ced/llaf375",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Looareesuwan 2026: Bullous cutaneous larva migrans: An atypical presentation and review of literature",
+      "url": "https://doi.org/10.1007/s00436-026-08734-x",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Caumes 1993: A randomized trial of ivermectin versus albendazole for the treatment of cutaneous larva migrans",
+      "url": "https://doi.org/10.4269/ajtmh.1993.49.641",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Rizzitelli 1997: Albendazole: a new therapeutic regimen in cutaneous larva migrans",
+      "url": "https://doi.org/10.1046/j.1365-4362.1997.00263.x",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Reichert 2018: Epidemiology and morbidity of hookworm-related cutaneous larva migrans (HrCLM): Results of a cohort study over a period of six months in a resource-poor community in Manaus, Brazil",
+      "url": "https://doi.org/10.1371/journal.pntd.0006662",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Gotor-Rivera 2026: Albendazole ointment: a potentially safe, painless, and effective therapy for cutaneous larva migrans during pregnancy",
+      "url": "https://doi.org/10.1093/trstmh/trag117",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Cutaneous larva migrans is a skin condition caused by animal hookworm larvae that burrow under the skin. It causes intensely itchy, winding red tracks, usually after contact with contaminated soil or sand. It is not passed from person to person and often clears on its own, but treatment is available to speed recovery.",
+    "evidence": [
+      {
+        "src": "S8",
+        "quote": "Cutaneous larva migrans is a dermatitis, typically acquired in warm tropical or sub-tropical countries, caused by migration of the larvae of nematodes (hookworm; mainly Ancylostoma braziliense and, occasionally, Ancylostoma caninum or Uncinaria stenocephala), which are parasitic on animals such as cats and dogs, into the patient's skin."
+      },
+      {
+        "src": "S9",
+        "quote": "Clinically, cutaneous larva migrans is characterized by an intensely pruritic erythematous migrating tortuous or serpiginous, slightly raised track."
+      },
+      {
+        "src": "S9",
+        "quote": "The diagnosis is mainly clinical, based on the history of travel to an endemic area and exposure to contaminated soil/sand and the characteristic serpiginous track."
+      },
+      {
+        "src": "S3",
+        "quote": "Although CLM is non-communicable and of little public health relevance in Canada, it causes significant morbidity."
+      },
+      {
+        "src": "S11",
+        "quote": "Humans act as an accidental dead-end host as the travelling parasite perishes and the cutaneous manifestations usually resolve uneventfully within months."
+      },
+      {
+        "src": "S11",
+        "quote": "The condition is primarily self-limiting but appropriate pharmacological intervention leads to faster resolution."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cutaneous larva migrans is a zoonotic skin condition caused by the larvae of animal hookworms, mainly Ancylostoma braziliense and occasionally Ancylostoma caninum or Uncinaria stenocephala. Humans are accidental dead-end hosts, so the larvae cannot complete their life cycle and usually die within the skin.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Cutaneous larva migrans is a dermatitis, typically acquired in warm tropical or sub-tropical countries, caused by migration of the larvae of nematodes (hookworm; mainly Ancylostoma braziliense and, occasionally, Ancylostoma caninum or Uncinaria stenocephala), which are parasitic on animals such as cats and dogs, into the patient's skin."
+        },
+        {
+          "src": "S11",
+          "quote": "Humans act as an accidental dead-end host as the travelling parasite perishes and the cutaneous manifestations usually resolve uneventfully within months."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is mainly clinical, based on the characteristic itchy, winding track and a history of exposure to contaminated soil or sand. Atypical forms, such as bullous lesions, can be mistaken for other skin conditions, leading to delayed diagnosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The diagnosis is mainly clinical, based on the history of travel to an endemic area and exposure to contaminated soil/sand and the characteristic serpiginous track."
+        },
+        {
+          "src": "S15",
+          "quote": "Atypical manifestations, including bullous lesions, may lead to diagnostic confusion and delayed treatment."
+        }
+      ]
+    },
+    {
+      "text": "Complications can include secondary bacterial infection, allergic reactions, and, very rarely, Loeffler's syndrome, which involves lung inflammation and high eosinophil counts.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "secondary complications may occur (e.g., local or general allergic reactions, secondary bacterial infections by Staphylococcus aureus and Streptococcus species, Lӧffler syndrome, and eosinophilic enteritis)"
+        },
+        {
+          "src": "S11",
+          "quote": "On rare occasions, CLM can culminate in Loeffler’s syndrome (LS), which is characterised by migratory pulmonary infiltrates and peripheral eosinophilia."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "What it is",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Cutaneous larva migrans is a dermatitis, typically acquired in warm tropical or sub-tropical countries, caused by migration of the larvae of nematodes (hookworm; mainly Ancylostoma braziliense and, occasionally, Ancylostoma caninum or Uncinaria stenocephala), which are parasitic on animals such as cats and dogs, into the patient's skin."
+        }
+      ],
+      "value": "Skin infection from animal hookworm larvae"
+    },
+    {
+      "text": "How it looks",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Clinically, cutaneous larva migrans is characterized by an intensely pruritic erythematous migrating tortuous or serpiginous, slightly raised track."
+        }
+      ],
+      "value": "Itchy, winding red tracks"
+    },
+    {
+      "text": "How it spreads",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although CLM is non-communicable and of little public health relevance in Canada, it causes significant morbidity."
+        }
+      ],
+      "value": "Not passed from person to person"
+    },
+    {
+      "text": "Natural course",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Humans act as an accidental dead-end host as the travelling parasite perishes and the cutaneous manifestations usually resolve uneventfully within months."
+        }
+      ],
+      "value": "Often clears on its own within months"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Animal hookworm eggs are passed in the faeces of dogs, cats, or other animals.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The adult Ancylostomatidae parasites reside in the small intestine of the definitive hosts (i.e., cattle, dogs, and cats) with eggs shed through the feces into the environment."
+        }
+      ]
+    },
+    {
+      "text": "The eggs hatch into larvae under favourable conditions, and these larvae can penetrate human skin following exposure with soil contaminated with faeces.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Adult hookworms infest the intestines of cats and dogs and their ova in excreta hatch under favourable conditions. These larvae then penetrate intact or abraded skin following exposure with soil contaminated with faeces."
+        }
+      ]
+    },
+    {
+      "text": "The larvae burrow into the top layer of the skin and move slowly, leaving a winding track.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Following human infection by accidental larval penetration in the skin, small pruritic erythematous papules or vesicles occur with the formation of creeping paths through the corneal layers of epidermis."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by an intensely itchy, red, winding track.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Clinically, cutaneous larva migrans is characterized by an intensely pruritic erythematous migrating tortuous or serpiginous, slightly raised track."
+        }
+      ]
+    },
+    {
+      "text": "Because humans are not the natural host, the larvae cannot complete their life cycle and eventually die, so the rash usually fades on its own.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Humans act as an accidental dead-end host as the travelling parasite perishes and the cutaneous manifestations usually resolve uneventfully within months."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns: Rarely reported, but a 7-day-old baby with characteristic migrating skin lesions was treated with topical albendazole.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "We report a 7-day-old female neonate who presented with a four-day history of progressive serpiginous skin lesions involving the feet, lower limbs, abdomen, and upper limb following home delivery."
+        },
+        {
+          "src": "S7",
+          "quote": "She was treated with an off-label suspension albendazole applied topically twice daily for seven days, with significant improvement within three days and complete resolution by day seven."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn"
+    },
+    {
+      "text": "Children: In a cohort study in Brazil, boys aged 10 to 14 from poorer households were at highest risk of infection.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Boys, 10 to 14 years old, belonging to the poorest households of the community, are the most vulnerable population group."
+        }
+      ],
+      "age": "10 to 14 years",
+      "title": "10 to 14 years"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main feature is an itchy, red, winding track. It most often affects the feet, buttocks, and abdomen, but can appear in other areas, including the lower leg, arm, face, genitalia, and scalp.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Clinically, cutaneous larva migrans is characterized by an intensely pruritic erythematous migrating tortuous or serpiginous, slightly raised track."
+        },
+        {
+          "src": "S2",
+          "quote": "Lesions mainly affected the feet (39%), buttocks (18%) and abdomen (16%), but the lower leg, arm and face were also affected."
+        },
+        {
+          "src": "S11",
+          "quote": "However, involvement of atypical locations such as the buttocks, genitalia, scalp and multifocal or disseminated lesions have been rarely reported in the literature."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Very rarely, the condition can trigger Loeffler's syndrome, which is characterised by migratory pulmonary infiltrates and peripheral eosinophilia.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "On rare occasions, CLM can culminate in Loeffler’s syndrome (LS), which is characterised by migratory pulmonary infiltrates and peripheral eosinophilia."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is usually made by looking at the skin and asking about recent travel or exposure to soil or sand. The characteristic winding track is often enough for a doctor to make the diagnosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The diagnosis is mainly clinical, based on the history of travel to an endemic area and exposure to contaminated soil/sand and the characteristic serpiginous track."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests and other laboratory findings are often normal or not specific, so they may not help confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The diagnosis is usually based only on the clinical examination, since laboratory findings may be unremarkable and/or not specific."
+        }
+      ]
+    },
+    {
+      "text": "Atypical forms, such as bullous lesions, can be mistaken for other skin conditions. Taking photos of the rash early on can help a doctor establish the diagnosis.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "In such cases, early lesion documentation, including patient-provided photographs or documented dermoscopic findings, may be critical for establishing diagnosis."
+        },
+        {
+          "src": "S15",
+          "quote": "Atypical manifestations, including bullous lesions, may lead to diagnostic confusion and delayed treatment."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Topical thiabendazole is a cream applied to the skin. In one study, 4 of 5 patients were cured after 10 days. It may be hard to find in some countries.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Five patients received 10% thiabendazole cream topically for 10 days and four were cured (80%)."
+        },
+        {
+          "src": "S17",
+          "quote": "Topical tiabendazole is difficult to find in many countries; it is effective orally but frequently causes side-effects."
+        }
+      ],
+      "name": "Topical thiabendazole",
+      "use": "To kill the larvae in the skin where applied",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Topical albendazole is a cream or ointment applied to the skin. It has been used in a neonate and in pregnant women, with good results. Larger studies are needed to confirm its safety and effectiveness.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "She was treated with an off-label suspension albendazole applied topically twice daily for seven days, with significant improvement within three days and complete resolution by day seven."
+        },
+        {
+          "src": "S20",
+          "quote": "Application of this compound thrice daily under occlusion for 10 days led to complete resolution without recurrence."
+        },
+        {
+          "src": "S20",
+          "quote": "Larger studies are needed to confirm its efficacy and safety, though previous experience supports its use."
+        }
+      ],
+      "name": "Topical albendazole",
+      "use": "To treat the infection in the skin, especially when oral treatment is not suitable",
+      "watch": "Only studied in a few cases; larger studies are needed.",
+      "standing": "In use"
+    },
+    {
+      "text": "Ivermectin is an oral medicine. In one small trial of 10 people, all were cured and none relapsed. Some guidelines list it as a first-line option.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Twenty-one patients were randomly assigned to receive ivermectin (n = 10) or albendazole (n = 11)."
+        },
+        {
+          "src": "S16",
+          "quote": "All patients who received ivermectin responded and none relapsed (cure rate = 100%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Oral albendazole or ivermectin, or topical thiabendazole, are the drugs of choice for CLM, and should be prescribed as first-line therapy."
+        }
+      ],
+      "name": "Ivermectin",
+      "use": "Treatment of cutaneous larva migrans",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Cutaneous larva migrans is not inherited and is not passed from person to person.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although CLM is non-communicable and of little public health relevance in Canada, it causes significant morbidity."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited or passed from person to person?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The intense itching can make it hard to sleep and concentrate, which may affect school or work. In one study, 12% of patients reported losing sleep because of the itching.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Reported symptoms included intense, function-limiting pruritus (N = 25, 100%) and loss of sleep (N = 3, 12%)."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Systemic therapy was not considered in a case of cutaneous larva migrans during pregnancy. Topical albendazole was used, leading to complete resolution without recurrence.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Due to pregnancy, systemic therapy was not considered. Limited efficacy of cryotherapy and unavailability of topical thiabendazole led to the in-office preparation of 10% albendazole ointment."
+        },
+        {
+          "src": "S20",
+          "quote": "Application of this compound thrice daily under occlusion for 10 days led to complete resolution without recurrence."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Wearing shoes, keeping pets free of worms, and good sanitation can reduce the risk in endemic areas.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Preventive measures, including good sanitation, pet deworming and the use of footwear, are crucial in endemic areas."
+        }
+      ],
+      "title": "Prevention"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Which oral treatment is best as first-line?",
+      "a": {
+        "text": "One review says oral ivermectin is the treatment of choice.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "Oral ivermectin is the treatment of choice."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another guideline says oral albendazole or ivermectin, or topical thiabendazole, are all first-line options.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Oral albendazole or ivermectin, or topical thiabendazole, are the drugs of choice for CLM, and should be prescribed as first-line therapy."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first visit",
+      "qs": [
+        "Could this rash be cutaneous larva migrans, and what else could it be?",
+        "Do I need any blood tests or other tests to confirm the diagnosis?",
+        "What should I do if the rash does not improve after treatment?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "Which treatment do you recommend for my case, and why?",
+        "How long will the treatment take, and when should I expect the itching to stop?",
+        "Are there any side effects I should watch for?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "How can I tell if the treatment has worked?",
+        "What should I do to prevent getting it again?",
+        "When should I come back for a follow-up check?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the lung inflammation in Loeffler's syndrome is not fully understood.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The exact pathogenesis of pulmonary infiltrates in CLM remains poorly understood."
+        }
+      ]
+    },
+    {
+      "text": "The worldwide prevalence of cutaneous larva migrans is unknown, according to Orphanet.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "More studies are needed to confirm the safety and effectiveness of topical albendazole.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Larger studies are needed to confirm its efficacy and safety, though previous experience supports its use."
+        }
+      ]
+    }
+  ]
+}

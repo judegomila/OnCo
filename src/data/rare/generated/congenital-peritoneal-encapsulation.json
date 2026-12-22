@@ -1,0 +1,516 @@
+{
+  "orpha": "697986",
+  "slug": "congenital-peritoneal-encapsulation",
+  "name": "Congenital peritoneal encapsulation",
+  "synonyms": [
+    "CPE",
+    "Peritoneal encapsulation syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:697986",
+      "url": "https://www.orpha.net/en/disease/detail/697986",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Dey 2024: Case report on laparoscopic management of congenital peritoneal encapsulation: A rare cause of small bowel obstruction",
+      "url": "https://doi.org/10.4103/jmas.jmas_55_23",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Dave 2019: Congenital peritoneal encapsulation: A review and novel classification system",
+      "url": "https://doi.org/10.3748/wjg.v25.i19.2294",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Aleman 2026: Congenital Peritoneal Encapsulation: A Systematic Review of 67 Published Patients and an Illustrative Case",
+      "url": "https://doi.org/10.1177/00031348261510097",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Congenital peritoneal encapsulation is a rare birth defect in which a thin, extra layer of peritoneum wraps around part or all of the small bowel. The condition is often asymptomatic, but some people develop repeated or sub-acute bowel obstruction.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Congenital peritoneal encapsulation (CPE) is a very rare, congenital condition characterised by the presence of an accessory peritoneal membrane which encases a variable extent of the small bowel."
+      },
+      {
+        "src": "S3",
+        "quote": "The condition is often asymptomatic, detected incidentally during routine imaging or surgery and even in posthumous dissection. However, CPE also remains a rare but important cause of recurrent, undifferentiated abdominal pain and sub-acute small bowel obstruction."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "CPE is a congenital malformation of the gastrointestinal tract in which an accessory peritoneal membrane, histologically identical to normal peritoneum, encases a variable length of the small bowel, creating an extra-peritoneal sac. It is distinct from acquired fibrotic encapsulating conditions such as abdominal cocoon and encapsulating peritoneal sclerosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Congenital peritoneal encapsulation (CPE) is a very rare, congenital malformation of the gastro-intestinal tract. It is characterised by the presence of an accessory peritoneal membrane which covers a variable extent of the small bowel. This in turn creates an accessory extra-peritoneal sac in which the bowel is contained. The membrane is morphologically and histologically identical to peritoneum."
+        },
+        {
+          "src": "S3",
+          "quote": "Abdominal cocoon and EPS were first described over 100 years ago by Owtschinnikow and have been aptly reviewed by Danford et al. These are acquired conditions which are characterised by a thick fibro-collagenous encasing of the small and large bowel. As such, they have a different aetiology, pathogenesis, and management to CPE."
+        }
+      ]
+    },
+    {
+      "text": "The condition is very rare, with 67 confirmed cases reported in the literature. It does not appear to favour any particular ethnicity, and there is a male predominance. The median age at diagnosis is 41 years, though it can present at any age from childhood to old age.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Sixty-four publications described 67 patients with confirmed CPE; 50 were symptomatic and 47 had CPE-associated small-bowel obstruction (SBO). Median age was 41 years (n = 61), and 45/63 (71.4%) were male."
+        },
+        {
+          "src": "S3",
+          "quote": "Given the rarity of the condition, the incidence and prevalence of CPE is difficult to quantify. However, CPE does not appear to have any predilection toward particular ethnicities."
+        },
+        {
+          "src": "S3",
+          "quote": "The mean age of patients at the time of diagnosis was 40.8 (range 11-85 years)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often asymptomatic, and is sometimes found incidentally during routine imaging, surgery for another reason, or at autopsy. When symptoms do occur, they are usually due to recurrent abdominal pain or sub-acute small bowel obstruction. A fixed, asymmetrical abdominal distension and a difference in abdominal wall consistency on palpation are uncommon signs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The condition is often asymptomatic, detected incidentally during routine imaging or surgery and even in posthumous dissection. However, CPE also remains a rare but important cause of recurrent, undifferentiated abdominal pain and sub-acute small bowel obstruction."
+        },
+        {
+          "src": "S3",
+          "quote": "A fixed, asymmetrical distension of the abdomen was reported in 16% ( n = 7) of cases. The distension was considered fixed if it was noted not to vary with peristaltic activity, and likely represents the fixed position of the bowel which is trapped within the accessory membrane. Secondly, a differential consistency of the abdominal wall to palpation has been described in several cases of CPE."
+        }
+      ]
+    },
+    {
+      "text": "There is no gold-standard diagnostic test. Plain X-rays are often non-specific or normal. Computed tomography (CT) can show the sac or a characteristic helical or concertina pattern of bowel loops, but it is not always diagnostic. The diagnosis is usually confirmed visually during laparotomy or laparoscopy. In the few cases where histopathology was reported, some showed tissue consistent with normal peritoneum.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of CPE remains clinical, though confirmation may be obtained through diagnostic imaging and laparotomy. There is no defining gold-standard for diagnosis of CPE and this means the condition may be underdiagnosed."
+        },
+        {
+          "src": "S3",
+          "quote": "The use of plain X-ray has been reported in 30 cases. The majority of films showed signs of small bowel obstruction, with 56% ( n = 17) reporting central, dilated loops of small bowel and 33% ( n = 7) reporting air fluid levels. Two cases reported the presence of hydronephrosis. It should be noted that 23% ( n = 7) of cases reported no abnormality on plain films, and hence this modality alone cannot be reliably used to diagnose CPE."
+        },
+        {
+          "src": "S3",
+          "quote": "Fifteen reports documented the use of computed tomography (CT). Only 40% ( n = 6) of these cases reported radiological evidence of a membranous capsule surrounding the bowel, as seen in Figure . Hence, CT scanning may not have the resolution to visualise the accessory sac in all cases, and should remain only an adjunct to a clinical diagnosis."
+        },
+        {
+          "src": "S2",
+          "quote": "Features of concertina effect and serpentine or helical arrangement of small bowel loops in an abdominal segment have been shown to be a specific feature."
+        },
+        {
+          "src": "S3",
+          "quote": "A majority of CPE cases are diagnosed at the time of direct visual inspection during diagnostic laparotomy or laparoscopy, as seen in Figure . 69% ( n = 31) of cases described the accessory sac in CPE as morphologically similar to that of peritoneum."
+        },
+        {
+          "src": "S3",
+          "quote": "Histopathology was reported in only 14 of the 42 cases. Four of these cases reported histopathological findings consistent with normal peritoneal tissue."
+        }
+      ]
+    },
+    {
+      "text": "Surgical removal of the membrane (peritonectomy) and release of any adhesions is the standard treatment for symptomatic patients. The procedure is generally straightforward, and the prognosis after prompt surgery is excellent, with 14 cases reporting excellent post-operative recovery with no complications. No recurrence was reported among 26 patients with ascertainable follow-up.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Surgical management consists of exploratory laparotomy, peritonectomy, adhesiolysis and enterolysis. Excision of the sac is usually performed from along its attachments proximally and distally. This has generally been described as a straightforward procedure, devoid of major intra-operative hazards, likely because the accessory sac is extra-peritoneal."
+        },
+        {
+          "src": "S3",
+          "quote": "Prognosis following prompt surgical management of CPE is excellent. 14 cases reported excellent post-operative recovery with no complications."
+        },
+        {
+          "src": "S5",
+          "quote": "No recurrence was reported among 26 patients with ascertainable follow-up (95% CI, 0%-12.9%)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "Most common symptom",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Abdominal pain is the most common cause for presentation in CPE, with 66% ( n = 30) of patients reporting sudden or chronic."
+        }
+      ],
+      "value": "Abdominal pain"
+    },
+    {
+      "text": "Typical age at diagnosis",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Median age was 41 years (n = 61), and 45/63 (71.4%) were male."
+        }
+      ],
+      "value": "41 years"
+    },
+    {
+      "text": "Outcome after surgery",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Prognosis following prompt surgical management of CPE is excellent. 14 cases reported excellent post-operative recovery with no complications."
+        }
+      ],
+      "value": "Excellent"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During early pregnancy (around 8-10 weeks), the baby's midgut herniates into the umbilical cord.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The cause of CPE remains poorly understood, however it likely develops at the time the foetal mid-gut herniates into the umbilical cord at 8-10 wk gestation."
+        }
+      ]
+    },
+    {
+      "text": "An abnormal adhesion may form between the peritoneal lining of this hernia and the lower part of the duodenum.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most widely accepted aetiology is attributed to Papez, who postulates that it is caused by an aberrant peritoneal adhesion between the linings of the physiological umbilical hernia and the caudal duodenum."
+        }
+      ]
+    },
+    {
+      "text": "When the gut returns to the abdomen, this adhesion can cause the peritoneal lining to peel off and wrap around the small bowel as an extra sac.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "If an adhesion forms between these peritoneal layers, significant traction forces are placed on the peritoneum which lines the mid-gut at the time the hernia is reduced. This may cause it to peel off and surround the small bowel as an extra-peritoneal accessory sac."
+        }
+      ]
+    },
+    {
+      "text": "The trapped bowel can lead to sub-acute small bowel obstruction.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CPE also remains a rare but important cause of recurrent, undifferentiated abdominal pain and sub-acute small bowel obstruction."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present from birth, but it is usually not noticed until later in life. It has been diagnosed in children as young as 11 and in adults up to 85 years old.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The mean age of patients at the time of diagnosis was 40.8 (range 11-85 years)."
+        },
+        {
+          "src": "S3",
+          "quote": "Congenital peritoneal encapsulation (CPE) is a very rare, congenital condition characterised by the presence of an accessory peritoneal membrane which encases a variable extent of the small bowel."
+        }
+      ],
+      "age": "Any age (11-85 years reported)",
+      "title": "Age at diagnosis"
+    },
+    {
+      "text": "Females tend to be diagnosed earlier, with most presenting before age 30. Males show a two-peak pattern, with presentations in their 20s-30s and again in their 60s-70s.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Females are diagnosed earlier, with a majority presenting prior to 30 years. In contrast, males display a bi-modal age distribution, with peak presentations occurring in the 20-30 years and 60-70 year period."
+        }
+      ],
+      "age": "Females: mostly before 30; Males: peaks in 20s-30s and 60s-70s",
+      "title": "Age pattern by sex"
+    }
+  ],
+  "body": [
+    {
+      "text": "The small bowel is the main part affected. The accessory sac can enclose the entire small bowel or just a part of it, typically starting near the duodeno-jejunal junction and extending towards the ileo-caecal junction.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "25 cases reported the sac encasing the entirety of the small bowel. The sac typically starts at the duodeno-jujenal junction, to a point within approximately 10-40 cm of the ileo-caecal junction."
+        },
+        {
+          "src": "S3",
+          "quote": "Four cases described the accessory sac as covering only a small part of the ileum."
+        }
+      ],
+      "part": "Small bowel",
+      "name": "Small bowel"
+    },
+    {
+      "text": "The abdomen may show a fixed, asymmetrical swelling and a difference in feel between the area over the sac (firm and flat) and the area outside it (soft and distended).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A fixed, asymmetrical distension of the abdomen was reported in 16% ( n = 7) of cases. The distension was considered fixed if it was noted not to vary with peristaltic activity, and likely represents the fixed position of the bowel which is trapped within the accessory membrane. Secondly, a differential consistency of the abdominal wall to palpation has been described in several cases of CPE. It is thought that areas of the bowel which are covered by the membrane tend to be fixed, flat and firm, whilst areas which are outside of the membrane are distended and soft (as in small bowel obstruction)."
+        }
+      ],
+      "part": "Abdomen",
+      "name": "Abdomen"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "There is no single test that can confirm CPE. The diagnosis is made by combining clinical features, imaging, and direct visual inspection during surgery. The condition may be underdiagnosed because of this.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of CPE remains clinical, though confirmation may be obtained through diagnostic imaging and laparotomy. There is no defining gold-standard for diagnosis of CPE and this means the condition may be underdiagnosed."
+        }
+      ]
+    },
+    {
+      "text": "Plain X-rays may show dilated bowel loops or air-fluid levels, but these are non-specific and can be normal. They cannot reliably diagnose CPE.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The use of plain X-ray has been reported in 30 cases. The majority of films showed signs of small bowel obstruction, with 56% ( n = 17) reporting central, dilated loops of small bowel and 33% ( n = 7) reporting air fluid levels. Two cases reported the presence of hydronephrosis. It should be noted that 23% ( n = 7) of cases reported no abnormality on plain films, and hence this modality alone cannot be reliably used to diagnose CPE."
+        }
+      ]
+    },
+    {
+      "text": "CT scan may show the membrane or a sac. However, it is not always diagnostic, and the condition was only prospectively recognised on CT in a small minority of cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fifteen reports documented the use of computed tomography (CT). Only 40% ( n = 6) of these cases reported radiological evidence of a membranous capsule surrounding the bowel, as seen in Figure . Hence, CT scanning may not have the resolution to visualise the accessory sac in all cases, and should remain only an adjunct to a clinical diagnosis."
+        },
+        {
+          "src": "S5",
+          "quote": "Among 35 patients with documented CT, a membrane or sac was identifiable in 17 (48.6%; 95% CI, 33.0%-64.4%), but CPE was prospectively recognized in only 5 (14.3%; 95% CI, 6.3%-29.4%)."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis is usually confirmed when the surgeon sees the accessory sac during laparotomy or laparoscopy. In the few cases where histopathology was reported, some showed tissue consistent with normal peritoneum.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A majority of CPE cases are diagnosed at the time of direct visual inspection during diagnostic laparotomy or laparoscopy, as seen in Figure . 69% ( n = 31) of cases described the accessory sac in CPE as morphologically similar to that of peritoneum."
+        },
+        {
+          "src": "S3",
+          "quote": "Histopathology was reported in only 14 of the 42 cases. Four of these cases reported histopathological findings consistent with normal peritoneal tissue."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "CPE is more likely to be considered in patients with no previous abdominal surgery (a 'virgin abdomen') and unexplained or recurrent obstruction.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "CPE merits consideration in unexplained or recurrent SBO, particularly in a virgin abdomen."
+        }
+      ],
+      "name": "Other causes of small bowel obstruction"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgical removal of the accessory membrane (peritonectomy) and release of any adhesions (adhesiolysis) is the standard treatment for symptomatic CPE. It can be done via open laparotomy or, in selected cases, laparoscopy. The procedure is generally straightforward, and the prognosis after prompt surgery is excellent, with 14 cases reporting excellent post-operative recovery with no complications. No recurrence was reported among 26 patients with ascertainable follow-up.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Surgical management consists of exploratory laparotomy, peritonectomy, adhesiolysis and enterolysis. Excision of the sac is usually performed from along its attachments proximally and distally. This has generally been described as a straightforward procedure, devoid of major intra-operative hazards, likely because the accessory sac is extra-peritoneal."
+        },
+        {
+          "src": "S3",
+          "quote": "Prognosis following prompt surgical management of CPE is excellent. 14 cases reported excellent post-operative recovery with no complications."
+        },
+        {
+          "src": "S2",
+          "quote": "Laparoscopic surgery in expert hands in selected cases of PE can give excellent post-operative outcomes."
+        },
+        {
+          "src": "S5",
+          "quote": "No recurrence was reported among 26 patients with ascertainable follow-up (95% CI, 0%-12.9%)."
+        }
+      ],
+      "name": "Surgical peritonectomy and adhesiolysis",
+      "use": "To relieve bowel obstruction and remove the accessory sac",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For patients who are unwell or unstable, medical management involves resuscitation, intravenous fluids, nasogastric tube decompression, and antibiotics to stabilise them. This is supportive care, not a cure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Medical management generally involves the resuscitation, stabilisation and treatment of the unstable patient with CPE. This is likely due to acute small bowel obstruction and the potential complications associated with this, including perforation, ischaemia, necrosis and haemorrhage."
+        },
+        {
+          "src": "S3",
+          "quote": "A majority of patients that were hospitalised with CPE were fasted and received nasogastric decompression, intravenous fluid therapy, intravenous anti-biotics and intravenous proton pump inhibitors."
+        }
+      ],
+      "name": "Medical stabilisation (IV fluids, nasogastric decompression, antibiotics)",
+      "use": "To stabilise unwell patients",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In one reported case of an asymptomatic, incidentally found CPE, no treatment was needed and the patient remained well.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Conservative management has only been described in a single case of CPE, which was asymptomatic and diagnosed incidentally on routine imaging. The patient remained well and required no further medical management."
+        }
+      ],
+      "name": "Conservative management (observation)",
+      "use": "For asymptomatic, incidentally found CPE",
+      "watch": "Only described in a single case.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Orphanet lists the inheritance of CPE as 'not applicable'.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this inherited?"
+    },
+    {
+      "text": "The exact cause of CPE is not fully understood, and further work is required to elucidate this.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is yet unclear what causes CPE, and further work is required to elucidate this as it may provide insights in better identifying patients at risk, and treating them accordingly."
+        }
+      ],
+      "q": "What is the risk for my other children?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition is often asymptomatic, and is sometimes found by chance during routine imaging, surgery for another reason, or at autopsy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The condition is often asymptomatic, detected incidentally during routine imaging or surgery and even in posthumous dissection."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "After successful surgery, 14 cases reported excellent post-operative recovery with no complications. Long-term follow-up data is limited, but the longest reported follow-up is 7 years of symptom-free survival.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Prognosis following prompt surgical management of CPE is excellent. 14 cases reported excellent post-operative recovery with no complications."
+        },
+        {
+          "src": "S3",
+          "quote": "Very few papers have reported on long term follow up of patients, with the longest being 7 years of symptom free survival."
+        }
+      ],
+      "title": "After treatment"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the exact cause of CPE?",
+      "a": {
+        "text": "The most widely accepted theory is that it is caused by an abnormal adhesion between the peritoneal lining of the physiological umbilical hernia and the caudal duodenum during foetal development.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "The most widely accepted aetiology is attributed to Papez, who postulates that it is caused by an aberrant peritoneal adhesion between the linings of the physiological umbilical hernia and the caudal duodenum."
+          }
+        ]
+      },
+      "b": {
+        "text": "A competing theory suggests it develops due to an abnormality in the reduction (return) of the physiological hernia, where the distal limb of the gut reduces first and inappropriately, causing the mesentery to cover the proximal limb and form the sac.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "A competing theory by Thorlakson et al suggests that CPE may develop due to an abnormality in the reduction of the physiological hernia. The proximal limb of the hernia (which forms jejunum and ileum) is usually reduced first, naturally occupying the lower left of the abdomen. This causes the dorsal mesentery to be pushed to the left. Following this, the distal limb reduces and passes cranially to lie just caudal the liver. Instead, if the distal limb were to reduce first and inappropriately occupy the lower left quadrant, the proximal limb would be forced more caudally and toward the right. The distal limb would then attempt a migration toward the right iliac fossa, and in doing so its dorsal mesentery would cover the entirety of the proximal limb, thereby forming the peritoneal sac over the mid-gut."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the chance that this is CPE and not another cause of bowel obstruction?",
+        "What tests are needed to confirm the diagnosis, and what will they show?",
+        "Is there any risk that the bowel could become completely blocked or damaged before surgery?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What are the risks and benefits of surgery compared to waiting?",
+        "Will the surgery be done open or keyhole (laparoscopic), and why?",
+        "What are the chances of the problem coming back after surgery?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "What symptoms should I watch for that might mean the obstruction has returned?",
+        "Are there any long-term effects of the surgery I should be aware of?",
+        "Do I need any follow-up appointments or tests after I go home?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of CPE is not fully understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is yet unclear what causes CPE, and further work is required to elucidate this as it may provide insights in better identifying patients at risk, and treating them accordingly."
+        }
+      ]
+    },
+    {
+      "text": "There is no gold-standard diagnostic test, and the condition may be underdiagnosed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There is no defining gold-standard for diagnosis of CPE and this means the condition may be underdiagnosed."
+        }
+      ]
+    },
+    {
+      "text": "Long-term outcomes after surgery are not well documented, as very few patients have been followed for many years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Very few papers have reported on long term follow up of patients, with the longest being 7 years of symptom free survival."
+        }
+      ]
+    }
+  ]
+}

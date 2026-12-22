@@ -1,0 +1,439 @@
+{
+  "orpha": "2573",
+  "slug": "moyamoya-disease",
+  "name": "Moyamoya disease",
+  "synonyms": [
+    "Idiopathic Moyamoya disease"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2573",
+      "url": "https://www.orpha.net/en/disease/detail/2573",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Guey 2015: Moyamoya disease and syndromes: from genetics to clinical management",
+      "url": "https://doi.org/10.2147/tacg.s42772",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Baaj 2009: Surgical management of moyamoya disease: a review",
+      "url": "https://doi.org/10.3171/2009.01.focus08293",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Parray 2011: Moyamoya disease: a review of the disease and anesthetic management",
+      "url": "https://doi.org/10.1097/ana.0b013e3181f84fac",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Kim 2016: Moyamoya Disease: Epidemiology, Clinical Features, and Diagnosis",
+      "url": "https://doi.org/10.5853/jos.2015.01627",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Ihara 2022: Moyamoya disease: diagnosis and interventions",
+      "url": "https://doi.org/10.1016/s1474-4422(22)00165-x",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Kim 2016: Moyamoya Disease: Treatment and Outcomes",
+      "url": "https://doi.org/10.5853/jos.2015.01739",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Bang 2016: The Pathophysiology of Moyamoya Disease: An Update",
+      "url": "https://doi.org/10.5853/jos.2015.01760",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Gonzalez 2023: Adult Moyamoya Disease and Syndrome: Current Perspectives and Future Directions: A Scientific Statement From the American Heart Association/American Stroke Association",
+      "url": "https://doi.org/10.1161/str.0000000000000443",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Mertens 2022: The Genetic Basis of Moyamoya Disease",
+      "url": "https://doi.org/10.1007/s12975-021-00940-2",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Miyamoto 2014: Effects of extracranial-intracranial bypass for patients with hemorrhagic moyamoya disease: results of the Japan Adult Moyamoya Trial",
+      "url": "https://doi.org/10.1161/strokeaha.113.004386",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Choi 1997: Natural history of moyamoya disease: comparison of activity of daily living in surgery and non surgery groups",
+      "url": "https://doi.org/10.1016/s0303-8467(97)00033-4",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Sato 2019: Characteristics of Moyamoya Disease Based on National Registry Data in Japan",
+      "url": "https://doi.org/10.1161/strokeaha.119.024689",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Yamada 2016: Effects of Surgery and Antiplatelet Therapy in Ten-Year Follow-Up from the Registry Study of Research Committee on Moyamoya Disease in Japan",
+      "url": "https://doi.org/10.1016/j.jstrokecerebrovasdis.2015.10.003",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Moyamoya disease is a progressive condition where the main arteries at the base of the brain narrow and close, forcing the brain to build abnormal backup vessels. This can lead to strokes or bleeding, with symptoms often appearing in childhood or adulthood.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Moyamoya angiopathy is characterized by a progressive stenosis of the terminal portion of the internal carotid arteries and the development of a network of abnormal collateral vessels. This chronic cerebral angiopathy is observed in children and adults. It mainly leads to brain ischemic events in children, and to ischemic and hemorrhagic events in adults."
+      },
+      {
+        "src": "S6",
+        "quote": "Moyamoya disease (MMD) is a chronic, occlusive cerebrovascular disease characterized by progressive stenosis at the terminal portion of the internal carotid artery and an abnormal vascular network at the base of the brain."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Moyamoya disease is a rare, chronic cerebrovascular condition defined by the progressive narrowing and occlusion of the terminal internal carotid arteries and the proximal branches of the circle of Willis. To compensate for the reduced blood flow, the brain develops a fragile network of abnormal collateral vessels at the base of the brain, which appear like a \"puff of smoke\" on angiography. The condition is distinct from moyamoya syndrome, which involves the same vascular changes but is associated with an underlying condition such as a genetic disorder or other systemic disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Moyamoya angiopathy is characterized by a progressive stenosis of the terminal portion of the internal carotid arteries and the development of a network of abnormal collateral vessels. This chronic cerebral angiopathy is observed in children and adults. It mainly leads to brain ischemic events in children, and to ischemic and hemorrhagic events in adults. This is a rare condition, with a marked prevalence gradient between Asian countries and Western countries. Two main nosological entities are identified. On the one hand, moyamoya disease corresponds to isolated moyamoya angiopathy, defined as being \"idiopathic\" according to the Guidelines of the Research Committee on the Pathology and Treatment of Spontaneous Occlusion of the Circle of Willis. This entity is probably multifactorial and polygenic in most patients. On the other hand, moyamoya syndrome is a moyamoya angiopathy associated with an underlying condition and forms a very heterogeneous group with various clinical presentations, various modes of inheritance, and a variable penetrance of the cerebrovascular phenotype."
+        },
+        {
+          "src": "S11",
+          "quote": "Moyamoya disease (MMD) is a rare cerebrovascular disease characterized by progressive spontaneous bilateral occlusion of the intracranial internal cerebral arteries (ICA) and their major branches with compensatory capillary collaterals resembling a \"puff of smoke\" (Japanese: Moyamoya) on cerebral angiography."
+        }
+      ]
+    },
+    {
+      "text": "The disease has a bimodal age of onset, with peaks around 10 years of age and between 30 and 40 years. Children predominantly present with ischemic symptoms, such as transient ischemic attacks, intellectual decline, seizures, and involuntary movements. In contrast, adults are more likely to present with intracranial hemorrhage, which is often accompanied by intraventricular hemorrhage. The condition is more common in East Asian populations, with a lower prevalence in Western countries, partly due to differences in the frequency of the RNF213 susceptibility gene variant.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There are two peaks of incidence with different clinical presentations, at around 10 years and 30-40 years. The peak appears to occur later in women than men. In children, ischemic symptoms, especially transient ischemic attacks, are predominant. Intellectual decline, seizures, and involuntary movements are also more common in this age group. In contrast, adult patients present with intracranial hemorrhage more often than pediatric patients. In patients with MMD, intracerebral hemorrhage is more often accompanied by intraventricular hemorrhage than in patients with hypertensive intracerebral hemorrhage."
+        },
+        {
+          "src": "S7",
+          "quote": "The discovery that RNF213, which encodes an unconventional E3 ubiquitin ligase, is the major susceptibility gene for moyamoya disease in people from east Asia has opened new avenues for investigation into the mechanisms of disease and potential treatment targets. The Arg4810Lys variant of the gene is most strongly associated with moyamoya disease, but the penetrance is lower than 1%, suggesting a synergistic relationship with additional environmental and genetic risk factors. White people carry less common non-Arg4810Lys variants of RNF213, which partly explains the lower prevalence of moyamoya disease in European countries and in the USA than in east Asian countries."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on imaging to identify the characteristic vascular changes. Catheter angiography is considered the diagnostic method of choice and is mandatory for confirmation, while non-invasive techniques like magnetic resonance angiography (MRA) and computed tomographic angiography (CTA) are increasingly used for initial suspicion and staging. High-resolution vessel wall MRI can also help by revealing concentric vessel wall narrowing with basal collaterals.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Catheter angiography is the diagnostic method of choice. Magnetic resonance (MR) angiography and computed tomographic angiography are noninvasive diagnostic methods. High-resolution vessel wall MR imaging also helps diagnose MMD by revealing concentric vessel wall narrowing with basal collaterals."
+        },
+        {
+          "src": "S11",
+          "quote": "Although the diagnostic suspicion can be posed by MRA or CTA, cerebral angiography is mandatory for diagnostic confirmation."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no specific medical treatment to stop the progression of the arterial narrowing or the development of the collateral network. The primary established treatment is surgical revascularization, which aims to augment intracranial blood flow using the external carotid system. This can be achieved through direct bypass, such as connecting the superficial temporal artery to the middle cerebral artery, or indirect techniques that use different kinds of connective tissues.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Re-vascularization techniques (e.g., bypass surgery) are used to restore perfusion, and are the primary treatment for MMD. There is no specific treatment to prevent MMD progression."
+        },
+        {
+          "src": "S8",
+          "quote": "The main mechanism of surgical revascularization is augmenting the intracranial blood flow using an external carotid system by either direct bypass or pial synangiosis. This can improve resting cerebral blood flow as well as vascular reserve capacity. For direct revascularization, the superficial temporal artery is used as the donor artery in most cases, although the occipital artery may be used in limited cases. Usually, the cortical branch of the middle cerebral artery is selected as the recipient of direct anastomosis. As for indirect revascularization, various techniques using different kinds of connective tissues have been introduced."
+        }
+      ]
+    },
+    {
+      "text": "Surgical revascularization has been shown to be effective in preventing recurrent ischemic strokes. For adults with hemorrhagic moyamoya disease, a randomized controlled trial suggested that direct bypass surgery may reduce the risk of rebleeding compared to conservative care, although the results were statistically marginal. Perioperative complications, such as stroke and hyperperfusion syndrome, are a significant concern and require careful management.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The effectiveness of surgical revascularization for preventing ischemic stroke had been generally accepted by many studies. However, for preventing hemorrhagic stroke, new evidence has been added by a recent randomized controlled trial. The incidence of peri-operative complications such as stroke and hyperperfusion syndrome seems to be high due to the nature of the disease and technical demands for treatment. Preventing and adequately managing these complications are essential for ensuring the benefits of surgery."
+        },
+        {
+          "src": "S15",
+          "quote": "Although statistically marginal, Kaplan-Meier analysis revealed the significant difference between surgical and nonsurgical group, suggesting the preventive effect of direct bypass against rebleeding."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Moyamoya disease is rare, with an annual incidence of less than 1 in 1,000,000 in the United States and Europe, but higher rates in Japan and China.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, United States: &lt;1 / 1 000 000. Point prevalence, France: 1-9 / 1 000 000. Annual incidence, Europe: &lt;1 / 1 000 000. Point prevalence, Europe: 1-9 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Japan: 1-9 / 1 000 000. Point prevalence, Japan: 1-9 / 100 000. Annual incidence, China: 1-9 / 1 000 000. Point prevalence, China: 1-9 / 100 000."
+        }
+      ],
+      "value": "Rare"
+    },
+    {
+      "text": "The disease has two peaks of onset: one in childhood around age 10, and another in adulthood between ages 30 and 40.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There are two peaks of incidence with different clinical presentations, at around 10 years and 30-40 years."
+        }
+      ],
+      "value": "Bimodal"
+    },
+    {
+      "text": "Children are more likely to have ischemic symptoms like transient ischemic attacks, while adults are more likely to have intracranial hemorrhage.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In children, ischemic symptoms, especially transient ischemic attacks, are predominant. Intellectual decline, seizures, and involuntary movements are also more common in this age group. In contrast, adult patients present with intracranial hemorrhage more often than pediatric patients."
+        }
+      ],
+      "value": "Age-dependent"
+    },
+    {
+      "text": "Surgical revascularization is the primary established treatment to restore blood flow.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Re-vascularization techniques (e.g., bypass surgery) are used to restore perfusion, and are the primary treatment for MMD."
+        }
+      ],
+      "value": "Surgery"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The main arteries at the base of the brain, specifically the terminal internal carotid arteries, progressively narrow and close.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Moyamoya angiopathy is characterized by a progressive stenosis of the terminal portion of the internal carotid arteries and the development of a network of abnormal collateral vessels."
+        }
+      ]
+    },
+    {
+      "text": "The brain develops a network of abnormal collateral vessels.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Moyamoya angiopathy is characterized by a progressive stenosis of the terminal portion of the internal carotid arteries and the development of a network of abnormal collateral vessels."
+        }
+      ]
+    },
+    {
+      "text": "This disease can cause a stroke from a blocked blood vessel, bleeding inside the skull, headaches, seizures, and a short spell of reduced blood flow to the brain in children and adults.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disease causes ischemic stroke, intracranial hemorrhage, headache, seizures, and transient ischemia attack in children and in adults."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In children, the disease often presents with ischemic symptoms, such as transient ischemic attacks, intellectual decline, seizures, and involuntary movements.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In children, ischemic symptoms, especially transient ischemic attacks, are predominant. Intellectual decline, seizures, and involuntary movements are also more common in this age group."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Ischemic symptoms"
+    },
+    {
+      "text": "In adults, bleeding inside the skull is more common than in children. In this disease, bleeding inside the brain is more often followed by bleeding into the brain's fluid-filled spaces than in people whose brain bleed is caused by high blood pressure.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In contrast, adult patients present with intracranial hemorrhage more often than pediatric patients. In patients with MMD, intracerebral hemorrhage is more often accompanied by intraventricular hemorrhage than in patients with hypertensive intracerebral hemorrhage."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Hemorrhagic symptoms"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain is the primary organ affected, with progressive narrowing of the internal carotid arteries and the development of abnormal collateral vessels at the base of the brain. This can lead to ischemic or hemorrhagic strokes, seizures, and headaches.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Moyamoya disease (MMD) is a chronic, occlusive cerebrovascular disease characterized by progressive stenosis at the terminal portion of the internal carotid artery and an abnormal vascular network at the base of the brain."
+        },
+        {
+          "src": "S5",
+          "quote": "The disease causes ischemic stroke, intracranial hemorrhage, headache, seizures, and transient ischemia attack in children and in adults."
+        }
+      ],
+      "part": "Brain",
+      "name": "Cerebrovascular disease"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Catheter angiography is the diagnostic method of choice and is mandatory for confirming the diagnosis. Non-invasive techniques like magnetic resonance angiography (MRA) and computed tomographic angiography (CTA) are used to raise diagnostic suspicion.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Catheter angiography is the diagnostic method of choice. Magnetic resonance (MR) angiography and computed tomographic angiography are noninvasive diagnostic methods."
+        },
+        {
+          "src": "S11",
+          "quote": "Although the diagnostic suspicion can be posed by MRA or CTA, cerebral angiography is mandatory for diagnostic confirmation."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Moyamoya syndrome involves the same vascular changes as moyamoya disease but is associated with an underlying condition. It is a heterogeneous group with various clinical presentations and modes of inheritance.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "On the other hand, moyamoya syndrome is a moyamoya angiopathy associated with an underlying condition and forms a very heterogeneous group with various clinical presentations, various modes of inheritance, and a variable penetrance of the cerebrovascular phenotype."
+        }
+      ],
+      "name": "Moyamoya syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Direct bypass surgery, such as connecting the superficial temporal artery to the middle cerebral artery, is used to restore blood flow to the brain. It may reduce the risk of rebleeding in adults with hemorrhagic moyamoya disease.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "For direct revascularization, the superficial temporal artery is used as the donor artery in most cases, although the occipital artery may be used in limited cases. Usually, the cortical branch of the middle cerebral artery is selected as the recipient of direct anastomosis."
+        },
+        {
+          "src": "S15",
+          "quote": "Although statistically marginal, Kaplan-Meier analysis revealed the significant difference between surgical and nonsurgical group, suggesting the preventive effect of direct bypass against rebleeding."
+        }
+      ],
+      "name": "Direct bypass surgery",
+      "use": "To restore blood flow",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Indirect revascularization techniques involve placing vascularized tissue, such as muscle or pericranium, on the brain surface to encourage the growth of new blood vessels. These procedures are effective for preventing recurrent ischemic attacks, particularly in pediatric patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Indirect techniques rely on the approximation of vascularized tissue to the cerebral cortex to promote neoangiogenesis. This tissue may be in the form of muscle, pericranium, dura, or even omentum."
+        },
+        {
+          "src": "S19",
+          "quote": "Our result suggest that indirect revascularization procedures are effective for prevention of recurrent ischemic attacks which is common in pediatric patients."
+        }
+      ],
+      "name": "Indirect revascularization",
+      "use": "To encourage new blood vessel growth and prevent ischemic attacks",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Doctors may give tablets that stop blood cells called platelets from sticking together, to try to prevent another stroke. In one study using records, the rate of stroke from a blocked blood vessel was not clearly different between people taking these tablets and those not taking them. However, the rate of bleeding in the brain was higher in people not taking the tablets than in people taking them.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "In the ischemic group, the rate of cerebral infarction was not significantly different between the antiplatelet subgroup and the non-antiplatelet subgroup, whereas the rate of cerebral hemorrhage was higher in the non-antiplatelet subgroup than in the antiplatelet subgroup."
+        }
+      ],
+      "name": "Antiplatelet therapy",
+      "use": "To prevent recurrent stroke",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Moyamoya disease has a genetic component, with the RNF213 gene identified as a major susceptibility gene in East Asian populations. The condition can be inherited in various ways, including autosomal dominant, autosomal recessive, multigenic/multifactorial, and X-linked recessive patterns.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The discovery that RNF213, which encodes an unconventional E3 ubiquitin ligase, is the major susceptibility gene for moyamoya disease in people from east Asia has opened new avenues for investigation into the mechanisms of disease and potential treatment targets."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Multigenic/multifactorial, X-linked recessive."
+        }
+      ],
+      "q": "What is the chance my child will develop moyamoya disease?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with moyamoya disease may experience intellectual decline, seizures, and involuntary movements. In one study, 23% of patients required assistance with activities of daily living.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Intellectual decline, seizures, and involuntary movements are also more common in this age group."
+        },
+        {
+          "src": "S24",
+          "quote": "Our findings also indicated that 23% of patients required assistance with ADL."
+        }
+      ],
+      "title": "Daily activities"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What imaging tests are needed to confirm the diagnosis?",
+        "Is catheter angiography necessary, or can non-invasive tests be used?",
+        "What is the stage of the disease, and what does that mean for my child?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the benefits and risks of surgical revascularization for my child?",
+        "Is direct or indirect bypass more suitable for my child's condition?",
+        "What are the signs of perioperative complications, and how are they managed?"
+      ]
+    },
+    {
+      "when": "Family and Future",
+      "qs": [
+        "What is the chance that other family members could develop moyamoya disease?",
+        "Are there genetic tests that can help assess risk for family members?",
+        "What long-term follow-up is recommended after treatment?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause and pathogenesis of moyamoya disease remain unknown. It is not yet fully understood how genetic mutations, such as those in the RNF213 gene, lead to the clinical features of the disease.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Because the etiology of MMD is unknown, its diagnosis is based on characteristic angiographic findings."
+        },
+        {
+          "src": "S11",
+          "quote": "Although it is unknown how mutations in the RNF213 gene, encoding for a ubiquitously expressed 591 kDa cytosolic protein, lead to clinical features of MMD, RNF213 has been confirmed as a susceptibility gene in several studies with a gene dosage-dependent clinical phenotype, allowing preventive screening and possibly the development of new therapeutic approaches."
+        }
+      ]
+    },
+    {
+      "text": "There is a lack of unified diagnostic criteria, reliable biomarkers, and a better understanding of the underlying pathophysiology. Stronger evidence for treatment guidelines is also needed.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Despite recent advancements, there are still many unresolved questions about moyamoya disease and syndrome, including lack of unified diagnostic criteria, reliable biomarkers, better understanding of the underlying pathophysiology, and stronger evidence for treatment guidelines."
+        }
+      ]
+    }
+  ]
+}

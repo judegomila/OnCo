@@ -1,0 +1,390 @@
+{
+  "orpha": "98758",
+  "slug": "spinocerebellar-ataxia-type-6",
+  "name": "Spinocerebellar ataxia type 6",
+  "synonyms": [
+    "SCA6"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:98758",
+      "url": "https://www.orpha.net/en/disease/detail/98758",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Rentiya 2020: The Pathophysiology and Clinical Manifestations of Spinocerebellar Ataxia Type 6",
+      "url": "https://doi.org/10.1007/s12311-020-01120-y",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Tarnutzer 2024: Quantitative Oculomotor and Vestibular Profile in Spinocerebellar Ataxia Type 6 - Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.1007/s12311-024-01774-y",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Takahashi 2004: A clinical and genetic study in a large cohort of patients with spinocerebellar ataxia type 6",
+      "url": "https://doi.org/10.1007/s10038-004-0142-7",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Yasui 2014: A 3-year cohort study of the natural history of spinocerebellar ataxia type 6 in Japan",
+      "url": "https://doi.org/10.1186/s13023-014-0118-4",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Soong 2001: Metabolic characterization of spinocerebellar ataxia type 6",
+      "url": "https://doi.org/10.1001/archneur.58.2.300",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Nakamura 2009: Spinocerebellar ataxia type 6 (SCA6): clinical pilot trial with gabapentin",
+      "url": "https://doi.org/10.1016/j.jns.2008.12.017",
+      "kind": "study"
+    },
+    "S9": {
+      "label": "NCT07325487: Interposed Nucleus aDBS for Ataxia",
+      "url": "https://clinicaltrials.gov/study/NCT07325487",
+      "kind": "trial"
+    },
+    "S10": {
+      "label": "NCT01060371: Natural History Study of and Genetic Modifiers in Spinocerebellar Ataxias",
+      "url": "https://clinicaltrials.gov/study/NCT01060371",
+      "kind": "trial"
+    },
+    "S15": {
+      "label": "NCT03408080: Open Pilot Trial of BHV-4157",
+      "url": "https://clinicaltrials.gov/study/NCT03408080",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Spinocerebellar ataxia type 6 is a slowly progressive, inherited movement disorder that mainly affects the cerebellum, the part of the brain that controls balance and coordination. It causes unsteady walking, slurred speech, and eye movement problems, usually starting in middle age.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Spinocerebellar ataxias (SCA) constitute of a group of degenerative and progressive disorders that can be identified on a molecular and cellular basis."
+      },
+      {
+        "src": "S3",
+        "quote": "Oculomotor abnormalities are frequently observed in spinocerebellar ataxia type 6 (SCA6), which is an adult-onset, autosomal dominant hereditary cerebellar ataxia (CA)."
+      },
+      {
+        "src": "S3",
+        "quote": "The primary clinical features include gradually worsening cerebellar ataxia, dysarthria, and oculomotor impairments."
+      },
+      {
+        "src": "S3",
+        "quote": "The average age of symptom onset for SCA6 typically ranges from 42 to 53 years, with an overall range of 19 to 73 years."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Spinocerebellar ataxia type 6 (SCA6) is a hereditary cerebellar ataxia that usually starts in adulthood. It is passed down in an autosomal dominant pattern. The cause is an expanded CAG trinucleotide repeat in the CACNA1A gene. This gene makes the alpha-1A subunit of the P/Q type voltage-gated calcium channel. Symptoms usually begin between 42 and 53 years of age. The reported range is 19 to 73 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Oculomotor abnormalities are frequently observed in spinocerebellar ataxia type 6 (SCA6), which is an adult-onset, autosomal dominant hereditary cerebellar ataxia (CA). It is caused by pathologically expanded CAG trinucleotide repeats (range = 20–33 repeats) in the CACNA1A gene, which encodes for the α−1A subunit of the P/Q type voltage-gated calcium channel. The average age of symptom onset for SCA6 typically ranges from 42 to 53 years, with an overall range of 19 to 73 years."
+        }
+      ]
+    },
+    {
+      "text": "The main clinical features are gradually worsening cerebellar ataxia, dysarthria, and oculomotor impairments. Unsteadiness of gait is usually the first symptom. This is followed by vertigo and oscillopsia. Cerebellar signs are found in nearly 100% of patients. Extracerebellar signs are usually mild and uncommon.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The primary clinical features include gradually worsening cerebellar ataxia, dysarthria, and oculomotor impairments."
+        },
+        {
+          "src": "S4",
+          "quote": "Clinically, unsteadiness of gait was the main initial symptom, followed by vertigo and oscillopsia, and cerebellar signs were detected in nearly 100% of the patients. In contrast, extracerebellar signs were relatively mild and infrequent."
+        }
+      ]
+    },
+    {
+      "text": "Eye movement abnormalities are a sensitive and early marker of the disease. These include impaired eccentric gaze holding resulting in gaze-evoked nystagmus and downbeat nystagmus. In some early or pre-manifest stages, eye movement abnormalities may be the only motor symptom present.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Eye movement abnormalities observed at the bedside have proven to be a sensitive and early marker of disease in CA. Oculomotor abnormalities identified in SCA6 include impaired eccentric gaze holding resulting in gaze-evoked nystagmus (GEN) and downbeat nystagmus (DBN) and are a critical factor in defining the clinical presentation of hereditary ataxias."
+        },
+        {
+          "src": "S3",
+          "quote": "Eye movement abnormalities may be the only motor symptom in early or pre-manifest stages of the disease, making their evaluation essential for accurate diagnosis and importantly for differential diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Neuroimaging and neuropathology show that SCA6 mainly causes midline, paramedian vermian cerebellar atrophy from loss of Purkinje cells. Other structures, such as the brainstem, are rarely affected. Metabolic studies using positron emission tomography have found significant hypometabolism in widespread areas, including cortical regions and basal ganglia. This suggests brain dysfunction may not be limited to the cerebellum.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Predominantly midline, paramedian vermian cerebellar atrophy due to loss of Purkinje cells may be seen on sagittal MR-imaging, being in line with neuropathological studies indicating pure cerebellar atrophy in SCA6, with other structures such as the brainstem being rarely affected."
+        },
+        {
+          "src": "S6",
+          "quote": "Cerebral glucose utilization in the 7 patients with SCA6 was characterized by significant hypometabolism in widespread structures, including cortical regions and basal ganglia, as well as the cerebellar hemispheres and brainstem."
+        }
+      ]
+    },
+    {
+      "text": "In a 3-year cohort study in Japan, the decline of the Scale for the Assessment and Rating of Ataxia (SARA) score was 1.33 ± 1.40 points per year. There is currently no cure for SCA6, and research goals are directed towards finding one.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The SARA scores worsened significantly each year. Over 3 years, the decline of the SARA scores was 1.33 ± 1.40 points/year."
+        },
+        {
+          "src": "S2",
+          "quote": "Further goals of research in this field should be directed towards a cure for SCA, which currently does not exist."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The average age of symptom onset for SCA6 typically ranges from 42 to 53 years, with an overall range of 19 to 73 years."
+        }
+      ],
+      "value": "42 to 53 years"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Primary symptom",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinically, unsteadiness of gait was the main initial symptom"
+        }
+      ],
+      "value": "Unsteady gait"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The loss of these cells causes the cerebellum to shrink.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Predominantly midline, paramedian vermian cerebellar atrophy due to loss of Purkinje cells may be seen on sagittal MR-imaging"
+        }
+      ]
+    },
+    {
+      "text": "This results in symptoms like unsteady walking, slurred speech, and eye movement problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The primary clinical features include gradually worsening cerebellar ataxia, dysarthria, and oculomotor impairments."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms usually begin in middle age, with an average onset between 42 and 53 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The average age of symptom onset for SCA6 typically ranges from 42 to 53 years, with an overall range of 19 to 73 years."
+        }
+      ],
+      "age": "42-53 years",
+      "title": "Middle age"
+    },
+    {
+      "text": "The condition can also start in adolescence or in older age, with a reported range of 19 to 73 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The average age of symptom onset for SCA6 typically ranges from 42 to 53 years, with an overall range of 19 to 73 years."
+        }
+      ],
+      "age": "19-73 years",
+      "title": "Adolescence to elderly"
+    }
+  ],
+  "body": [
+    {
+      "text": "Eye movements become unsteady, causing nystagmus and problems with tracking objects.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Oculomotor abnormalities identified in SCA6 include impaired eccentric gaze holding resulting in gaze-evoked nystagmus (GEN) and downbeat nystagmus (DBN)"
+        },
+        {
+          "src": "S3",
+          "quote": "PEM gain was reduced in almost all patients across the eight studies that reported on this parameter (84%, 58/69)"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Oculomotor impairments"
+    },
+    {
+      "text": "Speech becomes slurred or difficult to understand.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The primary clinical features include gradually worsening cerebellar ataxia, dysarthria, and oculomotor impairments."
+        }
+      ],
+      "part": "Speech",
+      "name": "Dysarthria"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Eye movement tests can help find the condition early, as eye problems may be the only sign before other symptoms appear.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Eye movement abnormalities may be the only motor symptom in early or pre-manifest stages of the disease, making their evaluation essential for accurate diagnosis and importantly for differential diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Gabapentin is a medicine that has been tested in a small pilot study for SCA6. It did not show a clear benefit for everyone, but some patients may find it helpful.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "As a whole, the efficacy of gabapentin was not statistically confirmed in the 4-week trial because of the variation in efficacy in each patient, but the data are indicative that some SCA6 patients could benefit from gabapentin treatment."
+        }
+      ],
+      "name": "Gabapentin",
+      "use": "To reduce ataxia symptoms",
+      "watch": "Results were not statistically confirmed in the small trial.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Deep brain stimulation is being tested in clinical trials to see if it can help with the symptoms of SCA6. These trials are looking at the safety and possible benefits of the procedure.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "This is a single-center, open-label study designed to evaluate the feasibility, safety, and preliminary efficacy of cerebellar adaptive deep brain stimulation (aDBS) in adults with spinocerebellar ataxia type 6 (SCA6)."
+        }
+      ],
+      "name": "Deep brain stimulation",
+      "use": "To treat ataxia symptoms",
+      "watch": "Currently only being tested in small clinical trials.",
+      "standing": "In trials"
+    },
+    {
+      "text": "BHV-4157 is a form of riluzole that the body changes into the active drug. It is being tested in a small early trial for people with cerebellar ataxia. Riluzole is already approved for a different condition, ALS.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "BHV-4157 is a pro-drug of riluzole (which is currently FDA-approved for ALS, Lou Gehrig's disease). There will be 5 visits to UCLA required--Screening when general and neurological examination, blood and urine testing, ECG, and questionnaires will be administered; Baseline when general and neurological examination and questionnaires will be administered and study drug dispensed; Week 4 and Week 12 when general and neurological examination, blood and urine testing, ECG, and questionnaires will be administered; 2 weeks after finishing study drug when general examination and blood testing will be completed."
+        },
+        {
+          "src": "S15",
+          "quote": "24 adults, between the ages of 18 and 75 years, with cerebellar ataxia will be enrolled in a 12 week trial of BHV-4157 for treatment of ataxia."
+        }
+      ],
+      "name": "BHV-4157",
+      "use": "To treat cerebellar ataxia",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [],
+  "living": [],
+  "differ": [
+    {
+      "q": "Does the disease only affect the cerebellum?",
+      "a": {
+        "text": "Some studies suggest the disease is limited to the cerebellum, with the brainstem rarely affected.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Predominantly midline, paramedian vermian cerebellar atrophy due to loss of Purkinje cells may be seen on sagittal MR-imaging, being in line with neuropathological studies indicating pure cerebellar atrophy in SCA6, with other structures such as the brainstem being rarely affected."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies using metabolic imaging show that brain dysfunction may not be limited to the cerebellum, with hypometabolism seen in the cortex and basal ganglia.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Cerebral glucose utilization in the 7 patients with SCA6 was characterized by significant hypometabolism in widespread structures, including cortical regions and basal ganglia, as well as the cerebellar hemispheres and brainstem."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do I need to confirm the diagnosis?",
+        "How often should I have my eye movements checked?",
+        "What can I expect the disease to do over the next few years?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "Are there any clinical trials I could join?",
+        "What are the side effects of the medicines you are suggesting?",
+        "How will we know if a treatment is working?"
+      ]
+    },
+    {
+      "when": "For family planning",
+      "qs": [
+        "What are the chances of my children inheriting this?",
+        "Can my partner be tested for the gene change?",
+        "What support is available for my family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known what the best ways to measure the progression of the disease are.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The research questions are: 1. How do these diseases progress over time? 2. What are the best ways to measure the progression? 3. Do some genes, other than the gene that is abnormal in these diseases, have any effect on the way the"
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known if other genes have any effect on the way the disease progresses.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The research questions are: 1. How do these diseases progress over time? 2. What are the best ways to measure the progression? 3. Do some genes, other than the gene that is abnormal in these diseases, have any effect on the way the"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,677 @@
+{
+  "orpha": "714164",
+  "slug": "acute-posterior-multifocal-placoid-pigment-epitheliopathy",
+  "name": "Acute posterior multifocal placoid pigment epitheliopathy",
+  "synonyms": [
+    "APMPPE"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S2": {
+      "label": "Carreño 2025: Evidence and Consensus-Based Imaging Guidelines in Acute Posterior Multifocal Placoid Pigment Epitheliopathy (APMPPE) - Multimodal imaging in Uveitis (MUV) Taskforce Report 7",
+      "url": "https://doi.org/10.1016/j.ajo.2025.06.007",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Oliveira 2020: Management of Acute Posterior Multifocal Placoid Pigment Epitheliopathy (APMPPE): Insights from Multimodal Imaging with OCTA",
+      "url": "https://doi.org/10.1155/2020/7049168",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Testi 2021: Acute posterior multifocal placoid pigment epitheliopathy (APMPPE)",
+      "url": "https://doi.org/10.1186/s12348-021-00263-1",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "APMPPE is a rare inflammatory eye disease that causes sudden, painless vision loss. It usually occurs in young, healthy adults and is often preceded by a viral illness.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Acute posterior multifocal placoid pigment epitheliopathy (APMPPE) is a rare inflammatory disease, classified as part of the spectrum of the white dot syndromes, a terminology presently revised. Today it is classified within the group of choriocapillaritis diseases."
+      },
+      {
+        "src": "S5",
+        "quote": "APMPPE is a rare disease, occurring predominantly in young healthy adults."
+      },
+      {
+        "src": "S5",
+        "quote": "APMPPE clinically manifests with multifocal, yellowish creamy, subretinal, placoid lesions, located posteriorly to the equator, generally within the posterior pole (Fig. A ). Patients complain of bilateral sudden and painless visual loss, photopsias and paracentral scotomas."
+      },
+      {
+        "src": "S5",
+        "quote": "The disease is often preceded by a viral prodrome, therefore the hypothesis of its association with a presumed infective illness is suggestive."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The exact cause is unknown, but an immune-driven mechanism is suspected. The disease is often preceded by a viral prodrome, and cases have been reported in patients with positive tuberculosis tests, pre-existing autoimmune conditions, and after vaccination. Imaging shows that the primary inflammation affects the choriocapillaris, with secondary photoreceptor disruption.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, the exact underlying etiologic mechanism is unknown, although an immune driven nature has been hypothesized based on the following associations."
+        },
+        {
+          "src": "S5",
+          "quote": "The disease is often preceded by a viral prodrome, therefore the hypothesis of its association with a presumed infective illness is suggestive."
+        },
+        {
+          "src": "S5",
+          "quote": "In addition, numerous cases of APMPPE have been reported in patients with a positive tuberculosis immunological test, suggesting an indirect mechanism eliciting an intraocular immune response."
+        },
+        {
+          "src": "S5",
+          "quote": "The disease has also been linked with pre-existing autoimmune and autoinflammatory diseases, including psoriasis, sarcoidosis, erythema nodosum, eczema, and diabetes mellitus, and cases of patients developing such conditions after being diagnosed with APMPPE have also been described."
+        },
+        {
+          "src": "S5",
+          "quote": "The immune driven nature is also supported by the development of the disease after immunization with vaccines, including hepatitis B, varicella, polio, and tetanus, suggesting a possible interplay between vaccines and specific T-cell receptors of the host immune system."
+        },
+        {
+          "src": "S5",
+          "quote": "Multimodal imaging features in APMPPE support the most likely primary inflammatory involvement of the choriocapillaris with secondary photoreceptor disruption, resulting in the characteristic distinctive clinical phenotype of the disease."
+        }
+      ]
+    },
+    {
+      "text": "Clinically, APMPPE presents with multifocal, yellowish-creamy, subretinal placoid lesions in the posterior pole. Patients typically report sudden, painless bilateral visual loss, photopsias (flashes of light), and paracentral scotomas (blind spots). The second eye is usually affected within days or weeks. Lesions tend to fade over a few weeks, leaving hyperpigmentation and chorioretinal atrophy. New lesions may appear up to three weeks after onset.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "APMPPE clinically manifests with multifocal, yellowish creamy, subretinal, placoid lesions, located posteriorly to the equator, generally within the posterior pole (Fig. A ). Patients complain of bilateral sudden and painless visual loss, photopsias and paracentral scotomas."
+        },
+        {
+          "src": "S5",
+          "quote": "In most cases patients have bilateral disease with the second eye affected within a few days or weeks following the fellow eye."
+        },
+        {
+          "src": "S5",
+          "quote": "The lesions tend to gradually fade over few weeks, resulting in hyperpigmentation and chorioretinal atrophy (Fig. B )."
+        },
+        {
+          "src": "S5",
+          "quote": "New lesions may appear up to three weeks following the onset, coexisting with older lesions."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on clinical features and multimodal imaging, including fundus photography, optical coherence tomography (OCT), fundus fluorescein angiography (FFA), indocyanine green angiography (ICGA), and OCT angiography (OCTA). An extensive work-up is required to rule out infectious causes, including syphilis, tuberculosis, and other infections, as well as systemic conditions like sarcoidosis. Neurological investigations, such as brain MRI and cerebrospinal fluid examination, are needed if neurological symptoms are present.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although the diagnosis of APMPPE is based on clinical features and multimodal imaging findings, an infectious aetiology and associated systemic causes need to be ruled out."
+        },
+        {
+          "src": "S5",
+          "quote": "Laboratory investigations must include angiotensin converting enzyme (ACE) level and tuberculin intradermal reaction/Quantiferon test, considering the potential association of the disease with sarcoid or tuberculosis."
+        },
+        {
+          "src": "S5",
+          "quote": "Considering the wide range of manifestations of ocular syphilis, exclusion of this condition should be part of the investigations."
+        },
+        {
+          "src": "S5",
+          "quote": "In case of significant headaches and on suspicion of neurologic involvement, patients must be investigated with brain magnetic resonance imaging (MRI) and cerebrospinal fluid (CSF) examination."
+        },
+        {
+          "src": "S2",
+          "quote": "Diagnosis of active APMPPE is characterized by distinctive imaging findings on CFP, and hyper-reflectivity of the ellipsoid zone (EZ), external limiting membrane (ELM), and outer nuclear layer (ONL) on OCT."
+        },
+        {
+          "src": "S2",
+          "quote": "Choriocapillaris non-perfusion, detectable via early-phase FFA, ICGA or OCTA, is crucial."
+        }
+      ]
+    },
+    {
+      "text": "Treatment in the acute stage typically involves systemic steroids, such as oral prednisolone, to reduce retinal damage. In recurrent disease, a steroid-sparing agent like mycophenolate mofetil may be necessary. If an infectious cause is identified, specific antimicrobial therapy is required. Patients with focal neurological symptoms require intravenous methylprednisolone followed by oral steroids for at least three months. The prognosis is generally good, with most cases resolving spontaneously, but some patients experience incomplete visual recovery or recurrence.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In the acute stage of the disease, the use of anti-inflammatory medications, including systemic steroids, is recommended to reduce the retinal damage."
+        },
+        {
+          "src": "S5",
+          "quote": "Generally, patients are started on a dose of 1 mg/kg/day of oral Prednisolone, which is gradually tapered over several weeks, pending on clinical response supported by imaging findings."
+        },
+        {
+          "src": "S5",
+          "quote": "In recurrent disease, the introduction of a second-line steroid-sparing agent, such as antimetabolite, usually mycophenolate mofetil, may be necessary."
+        },
+        {
+          "src": "S5",
+          "quote": "If an underlying infectious aetiology is identified, specific antimicrobic therapy is required, usually alongside anti-inflammatory therapy."
+        },
+        {
+          "src": "S5",
+          "quote": "Patients with focal neurological symptoms require intravenous methylprednisolone, followed by a tapering course of oral steroids for at least 3 months."
+        },
+        {
+          "src": "S3",
+          "quote": "The placoid lesions in APMPPE spontaneously resolve in most cases, and VA usually recovers within a few months."
+        },
+        {
+          "src": "S5",
+          "quote": "Although the original description categorized APMPPE as a self-limited condition with a good prognosis, the reality is that the disease can be recurrent and result in significant visual loss, which can be the result of both direct central macular damage and the presence of large scotomas in a paracentral location."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Data combined from published case reports identified 27 years as the mean age of onset of the disorder, with a range between the first and seventh decade, and over three quarters of cases occurring between 16 and 40 years of age."
+        }
+      ],
+      "value": "27 years"
+    },
+    {
+      "text": "Sex ratio",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disorder is found equally between men and women, with a male to female ratio of 1.2:1."
+        }
+      ],
+      "value": "1.2:1"
+    },
+    {
+      "text": "Cerebral vasculitis is the most common neurological complication, affecting 50% of patients in a retrospective review of 56 cases. Isolated headaches were reported in 26.8% of patients.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In a retrospective review of 56 cases diagnosed with APMPPE, Algahtani et al. reported cerebral vasculitis as the most common neurological complication, affecting 50% of the patients, following by isolate headaches in 26.8%."
+        }
+      ],
+      "value": "50%"
+    },
+    {
+      "text": "In a retrospective analysis, 42.3% of eyes had visual acuity of 20/25 or worse at the last follow-up visit, and 23.7% had 20/40 or worse.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In a retrospective analysis and review of literature conducted by Fiore et al. in patients with APMPPE, at last follow-up visit visual acuity was 20/25 or less in 42.3% eyes and 20/40 or less in 23.7% eyes."
+        }
+      ],
+      "value": "42.3%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause is unknown, but an immune-driven mechanism is hypothesized. The disease is often preceded by a viral prodrome, suggesting a possible association with an infective illness.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, the exact underlying etiologic mechanism is unknown, although an immune driven nature has been hypothesized based on the following associations."
+        },
+        {
+          "src": "S5",
+          "quote": "The disease is often preceded by a viral prodrome, therefore the hypothesis of its association with a presumed infective illness is suggestive."
+        }
+      ]
+    },
+    {
+      "text": "Imaging shows primary inflammatory involvement of the choriocapillaris, with reversible inner choroidal hypoperfusion that normalizes during follow-up.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Multimodal imaging features in APMPPE support the most likely primary inflammatory involvement of the choriocapillaris with secondary photoreceptor disruption, resulting in the characteristic distinctive clinical phenotype of the disease."
+        },
+        {
+          "src": "S5",
+          "quote": "OCT-A demonstrates a reversible inner choroidal hypoperfusion, showing normalisation of choroidal vasculature during follow-up."
+        }
+      ]
+    },
+    {
+      "text": "Eye scans show that the main problem is inflammation in the choriocapillaris. The damage to the light-sensing cells happens second. This pattern creates the specific signs of the disease.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Multimodal imaging features in APMPPE support the most likely primary inflammatory involvement of the choriocapillaris with secondary photoreceptor disruption, resulting in the characteristic distinctive clinical phenotype of the disease."
+        }
+      ]
+    },
+    {
+      "text": "These changes result in the characteristic yellowish-creamy placoid lesions in the posterior pole, causing sudden, painless vision loss, flashes of light, and blind spots.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "APMPPE clinically manifests with multifocal, yellowish creamy, subretinal, placoid lesions, located posteriorly to the equator, generally within the posterior pole (Fig. A ). Patients complain of bilateral sudden and painless visual loss, photopsias and paracentral scotomas."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "APMPPE mainly affects young, healthy adults. More than three-quarters of cases occur between ages 16 and 40. The average age at onset is 27 years. Cases have been reported from the first to the seventh decade of life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "APMPPE is a rare disease, occurring predominantly in young healthy adults."
+        },
+        {
+          "src": "S5",
+          "quote": "Data combined from published case reports identified 27 years as the mean age of onset of the disorder, with a range between the first and seventh decade, and over three quarters of cases occurring between 16 and 40 years of age."
+        }
+      ],
+      "age": "16-40 years",
+      "title": "Young adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "APMPPE causes multifocal, yellowish-creamy placoid lesions in the posterior pole, leading to sudden, painless vision loss, photopsias, and paracentral scotomas. Lesions may fade over weeks, leaving hyperpigmentation and atrophy. Complications can include choroidal neovascularization and exudative retinal detachment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "APMPPE clinically manifests with multifocal, yellowish creamy, subretinal, placoid lesions, located posteriorly to the equator, generally within the posterior pole (Fig. A ). Patients complain of bilateral sudden and painless visual loss, photopsias and paracentral scotomas."
+        },
+        {
+          "src": "S5",
+          "quote": "The lesions tend to gradually fade over few weeks, resulting in hyperpigmentation and chorioretinal atrophy (Fig. B )."
+        },
+        {
+          "src": "S5",
+          "quote": "Thus, serial fundus photography from acute onset to the stage of healing is a useful tool that allows an objective assessment of disease activity, and can also help in detecting potential complications, including development of choroidal neovascularization clinically manifesting as haemorrhage contiguous to the scar."
+        },
+        {
+          "src": "S5",
+          "quote": "Accumulation of associated subretinal fluid might occur in APMPPE, and the presence of exudative retinal detachment mimicking acute Vogt-Koyanagi-Harada has been reported."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "APMPPE can be associated with neurological complications, including cerebral vasculitis, cavernous sinus thrombosis, meningoencephalitis, aseptic meningitis, stroke, transient ischaemic attack, seizures, sixth-cranial-nerve palsy, transient hearing loss, headaches, and peripheral neuropathy. Cerebral vasculitis is the most common neurological complication, affecting 50% of patients in one review.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Central nervous system complications include cerebral vasculitis, cavernous sinus thrombosis, meningoencephalitis, aseptic meningitis, stroke or transient ischaemic attack, seizures, sixth-cranial-nerve palsy, transient hearing loss and headaches."
+        },
+        {
+          "src": "S5",
+          "quote": "In addition, peripheral neuropathy has recently been described."
+        },
+        {
+          "src": "S5",
+          "quote": "In a retrospective review of 56 cases diagnosed with APMPPE, Algahtani et al. reported cerebral vasculitis as the most common neurological complication, affecting 50% of the patients, following by isolate headaches in 26.8%."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    }
+  ],
+  "checks": [
+    {
+      "text": "After diagnosis, doctors can use various imaging tests to track the activity of the lesions. These tests include optical coherence tomography (OCT) and optical coherence tomography angiography (OCTA). They help identify any potential complications.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Following diagnosis, OCT and OCTA can be used to monitor lesion activity and identify potential complications."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "OCT and OCTA",
+      "who": "Patients with APMPPE",
+      "start": "After diagnosis",
+      "repeat": "As needed to monitor lesion activity"
+    },
+    {
+      "text": "Taking photos of the back of the eye (fundus photography) from the start of the illness until it heals is a useful tool. It allows for an objective assessment of disease activity. It can also help detect potential complications.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Thus, serial fundus photography from acute onset to the stage of healing is a useful tool that allows an objective assessment of disease activity, and can also help in detecting potential complications, including development of choroidal neovascularization clinically manifesting as haemorrhage contiguous to the scar."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Fundus photography",
+      "who": "Patients with APMPPE",
+      "start": "From acute onset",
+      "repeat": "Serially from acute onset to healing"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis relies on clinical features and imaging results. Active APMPPE shows specific signs on color fundus photography. On OCT, there is hyper-reflectivity of the ellipsoid zone, external limiting membrane, and outer nuclear layer. Choriocapillaris non-perfusion can be detected using early-phase fluorescein angiography (FFA), indocyanine green angiography (ICGA), or OCTA. In early stages, OCT findings may look normal. This makes FFA, ICGA, and/or OCTA important for diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although the diagnosis of APMPPE is based on clinical features and multimodal imaging findings, an infectious aetiology and associated systemic causes need to be ruled out."
+        },
+        {
+          "src": "S2",
+          "quote": "Diagnosis of active APMPPE is characterized by distinctive imaging findings on CFP, and hyper-reflectivity of the ellipsoid zone (EZ), external limiting membrane (ELM), and outer nuclear layer (ONL) on OCT."
+        },
+        {
+          "src": "S2",
+          "quote": "Choriocapillaris non-perfusion, detectable via early-phase FFA, ICGA or OCTA, is crucial."
+        },
+        {
+          "src": "S2",
+          "quote": "In the early stages of APMPPE, OCT findings may be unremarkable, making FFA, ICGA, and/or OCTA relevant for the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "A thorough work-up is needed to rule out infectious causes. These include syphilis, tuberculosis, and other infections. Systemic conditions like sarcoidosis must also be considered. Laboratory tests must include angiotensin converting enzyme (ACE) level and tuberculin intradermal reaction or Quantiferon test. If neurological symptoms are present, brain magnetic resonance imaging (MRI) and cerebrospinal fluid (CSF) examination are required.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although the diagnosis of APMPPE is based on clinical features and multimodal imaging findings, an infectious aetiology and associated systemic causes need to be ruled out."
+        },
+        {
+          "src": "S5",
+          "quote": "Laboratory investigations must include angiotensin converting enzyme (ACE) level and tuberculin intradermal reaction/Quantiferon test, considering the potential association of the disease with sarcoid or tuberculosis."
+        },
+        {
+          "src": "S5",
+          "quote": "Considering the wide range of manifestations of ocular syphilis, exclusion of this condition should be part of the investigations."
+        },
+        {
+          "src": "S5",
+          "quote": "In case of significant headaches and on suspicion of neurologic involvement, patients must be investigated with brain magnetic resonance imaging (MRI) and cerebrospinal fluid (CSF) examination."
+        }
+      ]
+    },
+    {
+      "text": "APMPPE can be mistaken for other conditions, including serpiginous choroiditis, Vogt-Koyanagi-Harada disease, and sarcoidosis. The morphology of the lesions helps in discrimination, with placoid conformation and low degree of inflammation favoring APMPPE or serpiginous choroiditis. The geographical pattern with centrifugal extension from the peripapillary region is typical of serpiginous choroiditis, not APMPPE.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The morphology of the lesions helped in the discrimination of the white dot syndrome, as the placoid conformation with lesions bigger than 125 μ m with a low degree of inflammation was in favor of APMPPE or serpiginous choroiditis."
+        },
+        {
+          "src": "S3",
+          "quote": "However, the choroiditis' geographical pattern with centrifugal extension from the peripapillary region typical of serpiginous choroiditis was not observed."
+        },
+        {
+          "src": "S3",
+          "quote": "Regarding the differential diagnosis, we excluded syphilis, tuberculosis, other infectious causes, Vogt–Koyanagi–Harada disease, and sarcoidosis, based on the history, the results of laboratory tests, and the lack of systemic findings."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "APMPPE can be mistaken for serpiginous choroiditis. The morphology of the lesions helps in discrimination, with placoid conformation and low degree of inflammation favoring APMPPE or serpiginous choroiditis. The geographical pattern with centrifugal extension from the peripapillary region is typical of serpiginous choroiditis, not APMPPE. There are relentless serpiginous and ampiginous forms that can mimic APMPPE.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The morphology of the lesions helped in the discrimination of the white dot syndrome, as the placoid conformation with lesions bigger than 125 μ m with a low degree of inflammation was in favor of APMPPE or serpiginous choroiditis."
+        },
+        {
+          "src": "S3",
+          "quote": "However, the choroiditis' geographical pattern with centrifugal extension from the peripapillary region typical of serpiginous choroiditis was not observed."
+        },
+        {
+          "src": "S3",
+          "quote": "There are relentless serpiginous and ampiginous forms that can mimic APMPPE."
+        }
+      ],
+      "name": "Serpiginous choroiditis"
+    },
+    {
+      "text": "APMPPE can be mistaken for Vogt-Koyanagi-Harada disease, especially when there is exudative retinal detachment. The presence of a previous viral prodrome, young age, and multiple yellowish-white placoid lesions in the posterior pole point to APMPPE.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Regarding the differential diagnosis, we excluded syphilis, tuberculosis, other infectious causes, Vogt–Koyanagi–Harada disease, and sarcoidosis, based on the history, the results of laboratory tests, and the lack of systemic findings."
+        },
+        {
+          "src": "S3",
+          "quote": "The presence of a previous viral prodrome, the young age, and the multiple yellowish-white placoid lesions in the posterior pole pointed to an inflammatory choriocapillaropathy."
+        },
+        {
+          "src": "S5",
+          "quote": "Accumulation of associated subretinal fluid might occur in APMPPE, and the presence of exudative retinal detachment mimicking acute Vogt-Koyanagi-Harada has been reported."
+        }
+      ],
+      "name": "Vogt-Koyanagi-Harada disease"
+    },
+    {
+      "text": "APMPPE can be mistaken for sarcoidosis. The disease has been linked with pre-existing autoimmune and autoinflammatory diseases, including sarcoidosis. Laboratory investigations must include angiotensin converting enzyme (ACE) level to consider the potential association.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disease has also been linked with pre-existing autoimmune and autoinflammatory diseases, including psoriasis, sarcoidosis, erythema nodosum, eczema, and diabetes mellitus, and cases of patients developing such conditions after being diagnosed with APMPPE have also been described."
+        },
+        {
+          "src": "S5",
+          "quote": "Laboratory investigations must include angiotensin converting enzyme (ACE) level and tuberculin intradermal reaction/Quantiferon test, considering the potential association of the disease with sarcoid or tuberculosis."
+        }
+      ],
+      "name": "Sarcoidosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "In the acute stage, doctors recommend anti-inflammatory medicines, including systemic steroids, to reduce retinal damage. Patients are usually started on oral prednisolone at a dose of 1 mg/kg/day. This dose is gradually reduced over several weeks, depending on how the patient responds clinically and on imaging findings.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In the acute stage of the disease, the use of anti-inflammatory medications, including systemic steroids, is recommended to reduce the retinal damage."
+        },
+        {
+          "src": "S5",
+          "quote": "Generally, patients are started on a dose of 1 mg/kg/day of oral Prednisolone, which is gradually tapered over several weeks, pending on clinical response supported by imaging findings."
+        }
+      ],
+      "name": "Oral prednisolone",
+      "use": "Acute stage",
+      "watch": "Gradual tapering required",
+      "standing": "In use"
+    },
+    {
+      "text": "In recurrent disease, a second-line steroid-sparing agent, such as an antimetabolite (usually mycophenolate mofetil), may be necessary.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In recurrent disease, the introduction of a second-line steroid-sparing agent, such as antimetabolite, usually mycophenolate mofetil, may be necessary."
+        }
+      ],
+      "name": "Mycophenolate mofetil",
+      "use": "Recurrent disease",
+      "watch": "Second-line agent",
+      "standing": "In use"
+    },
+    {
+      "text": "If an underlying infectious cause is identified, specific antimicrobial therapy is required, usually alongside anti-inflammatory therapy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "If an underlying infectious aetiology is identified, specific antimicrobic therapy is required, usually alongside anti-inflammatory therapy."
+        }
+      ],
+      "name": "Antimicrobic therapy",
+      "use": "Infectious aetiology",
+      "watch": "Alongside anti-inflammatory therapy",
+      "standing": "In use"
+    },
+    {
+      "text": "For focal neurological symptoms, the recommended treatment is an initial course of intravenous methylprednisolone, followed by a slow reduction of oral steroids over a period of at least three months.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Patients with focal neurological symptoms require intravenous methylprednisolone, followed by a tapering course of oral steroids for at least 3 months."
+        }
+      ],
+      "name": "Intravenous methylprednisolone",
+      "use": "Focal neurological symptoms",
+      "watch": "Followed by oral steroids for at least 3 months",
+      "standing": "In use"
+    },
+    {
+      "text": "Patients with APMPPE who have only headaches and a CSF pleocytosis should be treated with oral steroids.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Patients with APMPPE and isolated headaches with a CSF pleocytosis should be treated with oral steroids."
+        }
+      ],
+      "name": "Oral steroids",
+      "use": "Isolated headaches with CSF pleocytosis",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The exact cause of APMPPE is unknown, but an immune-driven mechanism is suspected. The disease is often preceded by a viral prodrome. Cases have been reported in patients with positive tuberculosis tests, pre-existing autoimmune conditions, and after vaccination.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, the exact underlying etiologic mechanism is unknown, although an immune driven nature has been hypothesized based on the following associations."
+        },
+        {
+          "src": "S5",
+          "quote": "The disease is often preceded by a viral prodrome, therefore the hypothesis of its association with a presumed infective illness is suggestive."
+        },
+        {
+          "src": "S5",
+          "quote": "In addition, numerous cases of APMPPE have been reported in patients with a positive tuberculosis immunological test, suggesting an indirect mechanism eliciting an intraocular immune response."
+        },
+        {
+          "src": "S5",
+          "quote": "The disease has also been linked with pre-existing autoimmune and autoinflammatory diseases, including psoriasis, sarcoidosis, erythema nodosum, eczema, and diabetes mellitus, and cases of patients developing such conditions after being diagnosed with APMPPE have also been described."
+        },
+        {
+          "src": "S5",
+          "quote": "The immune driven nature is also supported by the development of the disease after immunization with vaccines, including hepatitis B, varicella, polio, and tetanus, suggesting a possible interplay between vaccines and specific T-cell receptors of the host immune system."
+        }
+      ],
+      "q": "Is APMPPE inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "APMPPE can lead to significant vision loss, which may be due to direct damage to the central macula or large scotomas in a paracentral location. In a retrospective analysis, 42.3% of eyes had visual acuity of 20/25 or worse at the last follow-up visit, and 23.7% had 20/40 or worse. However, 71.9% of eyes were symptomatic at the last follow-up visit, indicating that patients with APMPPE might experience incomplete visual recovery.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although the original description categorized APMPPE as a self-limited condition with a good prognosis, the reality is that the disease can be recurrent and result in significant visual loss, which can be the result of both direct central macular damage and the presence of large scotomas in a paracentral location."
+        },
+        {
+          "src": "S5",
+          "quote": "In a retrospective analysis and review of literature conducted by Fiore et al. in patients with APMPPE, at last follow-up visit visual acuity was 20/25 or less in 42.3% eyes and 20/40 or less in 23.7% eyes."
+        },
+        {
+          "src": "S5",
+          "quote": "However, 71.9% eyes were symptomatic at last follow-up visit, underlining that patients with APMPPE might experience incomplete visual recovery."
+        }
+      ],
+      "title": "Vision"
+    },
+    {
+      "text": "APMPPE can be associated with neurological complications, including cerebral vasculitis, cavernous sinus thrombosis, meningoencephalitis, aseptic meningitis, stroke, transient ischaemic attack, seizures, sixth-cranial-nerve palsy, transient hearing loss, headaches, and peripheral neuropathy. Patients with significant headaches or neurological symptoms require investigation with brain MRI and cerebrospinal fluid examination.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Central nervous system complications include cerebral vasculitis, cavernous sinus thrombosis, meningoencephalitis, aseptic meningitis, stroke or transient ischaemic attack, seizures, sixth-cranial-nerve palsy, transient hearing loss and headaches."
+        },
+        {
+          "src": "S5",
+          "quote": "In addition, peripheral neuropathy has recently been described."
+        },
+        {
+          "src": "S5",
+          "quote": "In case of significant headaches and on suspicion of neurologic involvement, patients must be investigated with brain magnetic resonance imaging (MRI) and cerebrospinal fluid (CSF) examination."
+        }
+      ],
+      "title": "Neurological health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is APMPPE a self-limited condition with a good prognosis?",
+      "a": {
+        "text": "Early reports described APMPPE as a short-term illness with a good outlook. In most cases, the flat spots in the eye heal on their own. Vision usually returns to normal within a few months.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Although the original description categorized APMPPE as a self-limited condition with a good prognosis, the reality is that the disease can be recurrent and result in significant visual loss, which can be the result of both direct central macular damage and the presence of large scotomas in a paracentral location."
+          },
+          {
+            "src": "S3",
+            "quote": "The placoid lesions in APMPPE spontaneously resolve in most cases, and VA usually recovers within a few months."
+          }
+        ]
+      },
+      "b": {
+        "text": "However, the disease can come back and cause serious vision loss. In a review of past records, 42.3% of eyes had vision of 20/25 or worse at the final check-up. In 23.7% of eyes, vision was 20/40 or worse. Yet, 71.9% of eyes still had symptoms at that time. This suggests that some patients may not fully recover their vision.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Although the original description categorized APMPPE as a self-limited condition with a good prognosis, the reality is that the disease can be recurrent and result in significant visual loss, which can be the result of both direct central macular damage and the presence of large scotomas in a paracentral location."
+          },
+          {
+            "src": "S5",
+            "quote": "In a retrospective analysis and review of literature conducted by Fiore et al. in patients with APMPPE, at last follow-up visit visual acuity was 20/25 or less in 42.3% eyes and 20/40 or less in 23.7% eyes."
+          },
+          {
+            "src": "S5",
+            "quote": "However, 71.9% eyes were symptomatic at last follow-up visit, underlining that patients with APMPPE might experience incomplete visual recovery."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests are needed to rule out infectious causes?",
+        "How will my vision be monitored during treatment?",
+        "What are the signs of neurological involvement that I should watch for?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How long will I need to take steroids?",
+        "What are the side effects of the treatment?",
+        "When can I expect my vision to improve?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "What are the chances of the disease coming back?",
+        "How often will I need follow-up appointments?",
+        "What should I do if I notice any changes in my vision?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact underlying cause of APMPPE is unknown, although an immune-driven nature has been hypothesized.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, the exact underlying etiologic mechanism is unknown, although an immune driven nature has been hypothesized based on the following associations."
+        }
+      ]
+    },
+    {
+      "text": "We do not know if steroids help the condition get better. The blood flow in the back of the eye may return on its own, even without steroid treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Data from literature does not provide clear information regarding the use of oral corticosteroids."
+        },
+        {
+          "src": "S3",
+          "quote": "Cases describing the use of steroids advocate it is possible that it modifies the natural course of lesions, although the role of this treatment in the eventual resolution of this clinical condition remains speculative, that is, the choroidal reperfusion may also occur spontaneously in the course of the disease, without steroids."
+        }
+      ]
+    }
+  ]
+}

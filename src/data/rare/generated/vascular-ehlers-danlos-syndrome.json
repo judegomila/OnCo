@@ -1,0 +1,586 @@
+{
+  "orpha": "286",
+  "slug": "vascular-ehlers-danlos-syndrome",
+  "name": "Vascular Ehlers-Danlos syndrome",
+  "synonyms": [
+    "Arterial-ecchymotic EDS",
+    "EDS IV",
+    "Ehlers-Danlos syndrome type 4",
+    "Sack-Barabas syndrome",
+    "Vascular EDS",
+    "vEDS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:286",
+      "url": "https://www.orpha.net/en/disease/detail/286",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Byers 2017: Diagnosis, natural history, and management in vascular Ehlers-Danlos syndrome",
+      "url": "https://doi.org/10.1002/ajmg.c.31553",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Bowen 2023: Diagnosis and management of vascular Ehlers-Danlos syndrome: Experience of the UK national diagnostic service, Sheffield",
+      "url": "https://doi.org/10.1038/s41431-023-01343-7",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Adham 2019: Natural History and Surgical Management of Colonic Perforations in Vascular Ehlers-Danlos Syndrome: A Retrospective Review",
+      "url": "https://doi.org/10.1097/dcr.0000000000001383",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Buso 2024: Current Evidence and Future Perspectives in the Medical Management of Vascular Ehlers-Danlos Syndrome: Focus on Vascular Prevention",
+      "url": "https://doi.org/10.3390/jcm13144255",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Omar 2021: Four decades in the making: Collagen III and mechanisms of vascular Ehlers Danlos Syndrome",
+      "url": "https://doi.org/10.1016/j.mbplus.2021.100090",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Haem 2024: Vascular Ehlers-Danlos syndrome and pregnancy: A systematic review",
+      "url": "https://doi.org/10.1111/1471-0528.17893",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Murray 2014: Pregnancy-related deaths and complications in women with vascular Ehlers-Danlos syndrome",
+      "url": "https://doi.org/10.1038/gim.2014.53",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Vascular Ehlers-Danlos syndrome is a rare inherited condition that weakens the walls of blood vessels, the bowel, and the uterus. It is caused by a change in the COL3A1 gene, which makes a protein needed to keep these tissues strong.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Vascular Ehlers Danlos syndrome (vEDS) is an uncommon genetic disorders characterized by arterial aneurysm, dissection and rupture, bowel rupture, and rupture of the gravid uterus."
+      },
+      {
+        "src": "S2",
+        "quote": "results from pathogenic variants in COL3A1, which encodes the chains of type III procollagen, a major protein in vessel walls and hollow organs."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Vascular Ehlers-Danlos syndrome (vEDS) is a rare connective tissue disorder caused by changes in the COL3A1 gene. This gene makes type III collagen, a protein that gives strength to blood vessels and hollow organs like the bowel. When this protein is faulty, tissues become fragile and can tear without much injury.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Vascular EDS (vEDS) is an inherited connective tissue disorder caused by pathogenic variants in the COL3A1 gene. Associated tissue fragility affects multiple organ systems, increasing the risk of blood vessel dissection and rupture, with potentially fatal consequences."
+        },
+        {
+          "src": "S2",
+          "quote": "results from pathogenic variants in COL3A1, which encodes the chains of type III procollagen, a major protein in vessel walls and hollow organs."
+        }
+      ]
+    },
+    {
+      "text": "Management includes keeping blood pressure in a normal range and regular scans of the blood vessels. Because the tissues are fragile, invasive procedures are potentially dangerous.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "maintain blood pressure in the normal range and treat hypertension aggressively, surveillance of vascular tree by doppler ultrasound, CTA (low radiation alternatives) or MRA if feasible on an annual basis."
+        },
+        {
+          "src": "S3",
+          "quote": "Fragile connective tissues make invasive procedures potentially dangerous, particularly in an emergency setting."
+        }
+      ]
+    },
+    {
+      "text": "Medicines such as beta-blockers and angiotensin II receptor blockers are often used to help protect the blood vessels. While some studies suggest these may reduce the risk of events, more research is needed to confirm which treatments are most effective for this specific condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Our retrospective data showed that those patients on a long-term angiotensin II receptor blocker and/or beta-blocker had fewer vascular events than those not on cardiac medication who received the same lifestyle and emergency care advice."
+        },
+        {
+          "src": "S3",
+          "quote": "There is currently limited evidence for the use of drug therapy to reduce vascular events."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is thought to affect approximately 2 in 100,000 individuals and this accounts for less than 5% of EDS diagnoses."
+        }
+      ],
+      "value": "2 in 100,000"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: COL3A1."
+        }
+      ],
+      "value": "COL3A1"
+    },
+    {
+      "text": "A key risk",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Vascular Ehlers Danlos syndrome (vEDS) is an uncommon genetic disorders characterized by arterial aneurysm, dissection and rupture, bowel rupture, and rupture of the gravid uterus."
+        }
+      ],
+      "value": "Tissue rupture"
+    },
+    {
+      "text": "How it is passed on",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is an autosomal dominant condition for which genetic testing is required for a definitive diagnosis."
+        }
+      ],
+      "value": "Autosomal dominant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the COL3A1 gene leads to a problem with the type III collagen protein.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "results from pathogenic variants in COL3A1, which encodes the chains of type III procollagen, a major protein in vessel walls and hollow organs."
+        }
+      ]
+    },
+    {
+      "text": "Because the tissues are fragile, they can tear or rupture.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Associated tissue fragility affects multiple organ systems, increasing the risk of blood vessel dissection and rupture, with potentially fatal consequences."
+        }
+      ]
+    },
+    {
+      "text": "People with this condition can experience serious complications like internal bleeding, a collapsed lung, or a bowel perforation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Internal hemorrhage: Frequent (79-30%). Colon perforation: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pneumothorax: Occasional (29-5%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Some signs can be present from birth or early infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early signs"
+    }
+  ],
+  "body": [
+    {
+      "text": "Blood vessels can develop aneurysms (weak spots), dissections (tears in the wall), or ruptures. This can affect the aorta, the main artery in the body, as well as smaller arteries in the legs and neck.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Vascular Ehlers Danlos syndrome (vEDS) is an uncommon genetic disorders characterized by arterial aneurysm, dissection and rupture, bowel rupture, and rupture of the gravid uterus."
+        },
+        {
+          "src": "S3",
+          "quote": "A baseline magnetic resonance angiogram (MRA) is offered. This assesses the whole of the thoracic and abdominal aorta, cervical vessels to include the circle of Willis and extends to the femoral arteries."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Arterial fragility"
+    },
+    {
+      "text": "The bowel, particularly the large intestine, can rupture. This is a serious complication that often requires surgery.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "25 patients (13.88%) had bowel perforation. The majority of these were under the age of 30 years, age range 9–54 years."
+        },
+        {
+          "src": "S6",
+          "quote": "Colonic ruptures are a common feature of the disease, but clear recommendations on their management are lacking."
+        },
+        {
+          "src": "S6",
+          "quote": "Surgical management consisted of Hartmann procedures or subtotal abdominal colectomies, with a nonnegligible rate of reperforation following partial colonic resection (11 patients, 41%)."
+        }
+      ],
+      "part": "Bowel",
+      "name": "Bowel perforation"
+    },
+    {
+      "text": "The skin is often thin and translucent, with visible veins. It bruises easily and may heal with thin, 'cigarette-paper' scars.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Thin skin: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Bruising susceptibility: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cigarette-paper scars: Occasional (29-5%)."
+        },
+        {
+          "src": "S7",
+          "quote": "Patients may also display typical physical features such as thin nose and lips, hollow cheeks, prominent eyes, lobeless ears, translucent skin with prominent vascular pattern, acrogeria, easy bruising, atrophic scars, as well as small joint hypermobility."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin fragility"
+    },
+    {
+      "text": "The face may have a distinctive look, including prominent or deep-set eyes, a thin nose and lips, and attached earlobes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Facial features characteristic of vEDS include: prominent eyes - appearing large or deep-set, a delicate midface with a thin nose and lips in comparison to other family members, and attached/lobeless ears."
+        }
+      ],
+      "part": "Face",
+      "name": "Facial features"
+    },
+    {
+      "text": "The lungs can be affected by a pneumothorax, which is a collapsed lung.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pneumothorax: Occasional (29-5%)."
+        },
+        {
+          "src": "S3",
+          "quote": "10 patients (5.55%) had pneumothorax, the youngest just one day old."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Pneumothorax"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Doctors advise yearly scans of the blood vessels. These can be a Doppler ultrasound, a CTA (a low-radiation CT scan), or an MRA (magnetic resonance angiogram) if possible.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "surveillance of vascular tree by doppler ultrasound, CTA (low radiation alternatives) or MRA if feasible on an annual basis."
+        }
+      ],
+      "organ": "Blood vessels",
+      "test": "MRA or CTA",
+      "who": "People with vEDS",
+      "start": "After diagnosis",
+      "repeat": "Annually"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A definitive diagnosis is made through genetic testing that looks for a pathogenic change in the COL3A1 gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A vEDS diagnosis is confirmed once a pathogenic variant is found on one allele of COL3A1 ."
+        }
+      ]
+    },
+    {
+      "text": "Doctors often suspect the condition after a serious event.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of vEDS has improved with advances in genetic testing, however this is most often suspected following an acute event."
+        }
+      ]
+    },
+    {
+      "text": "Some features, like keratoconus (a change in the shape of the eye) or congenital hip dysplasia, are very rare in this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Keratoconus previously reported in association with vEDS only occurred in 2 people in our cohort (1.11%). One person in our cohort had congenital hip dysplasia (0.55%)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Vascular Ehlers-Danlos syndrome can be mistaken for other connective tissue disorders or conditions that cause blood vessel problems. Genetic testing is needed to tell them apart.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is accepted that even for experienced clinicians the diagnosis of vEDS requires molecular confirmation to differentiate from conditions with a similar presentation."
+        }
+      ],
+      "name": "Other connective tissue disorders"
+    },
+    {
+      "text": "Some signs, such as easy bruising and loose joints, are also seen in other Ehlers-Danlos syndromes.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The Ehlers-Danlos syndromes comprise a genetically heterogeneous group of heritable connective tissue disorders that share several characteristics such as soft and hyperextensible skin, abnormal wound healing, easy bruising and joint hypermobility ."
+        }
+      ],
+      "name": "Other Ehlers-Danlos syndromes"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Angiotensin II receptor blockers (ARBs), such as losartan, are one of the medication options discussed for this condition. Some studies suggest they may help reduce the risk of vascular events.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We discuss the options of medications including beta blockers (BB) and angiotensin II receptor blockers (ARB), explaining the limitations of current evidence for this rare condition."
+        },
+        {
+          "src": "S3",
+          "quote": "Our retrospective data showed that those patients on a long-term angiotensin II receptor blocker and/or beta-blocker had fewer vascular events than those not on cardiac medication who received the same lifestyle and emergency care advice."
+        }
+      ],
+      "name": "Angiotensin II receptor blockers (ARBs)",
+      "use": "To reduce the risk of vascular events",
+      "watch": "More research is needed to confirm their effectiveness in this specific condition.",
+      "standing": "In use"
+    },
+    {
+      "text": "Celiprolol is a specific type of beta-blocker that has been studied in a clinical trial for this condition. It is not currently approved by the US Food and Drug Administration (FDA) for this use.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Celiprolol is a third-generation β-blocker with β1-adrenoceptor antagonism and partial β2-agonism."
+        },
+        {
+          "src": "S7",
+          "quote": "In 2010, the Beta Blocker in Ehlers–Danlos Syndrome Trial (BBEST) demonstrated a 64% reduction in the risk of arterial rupture or dissection in patients treated with celiprolol compared with controls."
+        },
+        {
+          "src": "S7",
+          "quote": "celiprolol is still not approved by the Food and Drug Administration (FDA) and is therefore not available for the treatment of vEDS in the US."
+        }
+      ],
+      "name": "Celiprolol",
+      "use": "To prevent arterial ruptures or dissections",
+      "watch": "It is not available in the US.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Lifestyle changes are a key part of management. This includes minimizing the risk of injury and rupture.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "modulate life style to minimize injury, risk of vessel/organ rupture"
+        }
+      ],
+      "name": "Lifestyle advice",
+      "use": "To minimize the risk of injury and rupture",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery is used to manage complications. However, surgery carries a higher risk of complications and conservative management options should be considered before surgery.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Surgical risks are higher for those with vEDS and conservative management options should be considered before surgery."
+        },
+        {
+          "src": "S6",
+          "quote": "Surgical management consisted of Hartmann procedures or subtotal abdominal colectomies, with a nonnegligible rate of reperforation following partial colonic resection (11 patients, 41%)."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To manage complications",
+      "watch": "Higher risk of complications.",
+      "standing": "In use"
+    },
+    {
+      "text": "High-risk obstetric care is used to manage pregnancy in women with vascular Ehlers-Danlos syndrome. It involves careful coordination with specialist obstetric teams in tertiary care, and a caesarean section is scheduled at 37 weeks of gestation to avoid expulsive efforts.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We have been involved in managing pregnancies in women diagnosed with vEDS and these have all been carefully coordinated with specialist obstetric teams in tertiary care."
+        },
+        {
+          "src": "S14",
+          "quote": "Women appear to be most at risk during the peripartum period; to avoid expulsive efforts, a caesarean section should be scheduled at 37 weeks of gestation."
+        }
+      ],
+      "name": "High-risk obstetric care",
+      "use": "Pregnancy management",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Pregnancy management includes a shared decision-making process when contemplating pregnancy. It is recommended to engage women with vascular Ehlers-Danlos syndrome in this process to discuss the risks and options.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Women with vascular Ehlers-Danlos syndrome should be engaged in a shared decision-making process when contemplating pregnancy and pregnancy management."
+        }
+      ],
+      "name": "Pregnancy management",
+      "use": "Shared decision-making",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Pregnancies in women with vascular Ehlers-Danlos syndrome have been carefully coordinated with specialist obstetric teams in tertiary care.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We have been involved in managing pregnancies in women diagnosed with vEDS and these have all been carefully coordinated with specialist obstetric teams in tertiary care."
+        }
+      ],
+      "name": "Pregnancy care coordinated with specialist obstetric teams",
+      "use": "Managing pregnancy in women with vascular Ehlers-Danlos syndrome",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Genetic testing can be offered to other family members, especially if someone in the family has been diagnosed. This is known as cascade testing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Genetic counselling following diagnosis can help patients and families to understand and adapt to the diagnosis as well as enabling cascade testing for other family members."
+        }
+      ],
+      "q": "Should my siblings or children be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Doctors often tell people with this condition to avoid activities that could cause blood vessels or hollow organs to burst. They usually suggest regular, light exercise to support overall health.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Lifestyle advice is important in vEDS, including discussion about activities that may increase the risks of vascular or hollow organ rupture. Regular, low-intensity exercise should be maintained for health and psychological wellbeing."
+        }
+      ],
+      "title": "Exercise and activity"
+    },
+    {
+      "text": "Pregnancy carries significant risks for women with this condition, including the risk of vascular events or uterine rupture.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pregnancy is known to carry significant risks for women with vEDS with vascular events, uterine rupture, 4th-degree tears, hemorrhage and death reported."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Getting lifestyle advice early in life can help people accept and understand their diagnosis. It also helps them make informed choices.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Lifestyle advice from a young age can help acceptance and understanding of the diagnosis and inform choices."
+        }
+      ],
+      "title": "Emotional well-being"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is celiprolol the best medicine to prevent events?",
+      "a": {
+        "text": "Some studies suggest celiprolol reduces the risk of arterial ruptures, but it is not approved in the US and the evidence on its true benefits remains limited.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "In 2010, the Beta Blocker in Ehlers–Danlos Syndrome Trial (BBEST) demonstrated a 64% reduction in the risk of arterial rupture or dissection in patients treated with celiprolol compared with controls."
+          },
+          {
+            "src": "S7",
+            "quote": "celiprolol is still not approved by the Food and Drug Administration (FDA) and is therefore not available for the treatment of vEDS in the US."
+          },
+          {
+            "src": "S7",
+            "quote": "However, the evidence on the true benefits and possible mechanisms responsible for the protective effect of celiprolol in this specific setting remains limited."
+          }
+        ]
+      },
+      "b": {
+        "text": "One specialist centre uses a mix of beta-blockers and ARBs (angiotensin receptor blockers). They do this because there is no large trial data for this condition.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "In the absence of large trial data and extrapolating from data in other genetic diseases affecting the vasculature, we offer combined therapy with an ARB and BB."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the diagnosis appointment",
+      "qs": [
+        "What specific change was found in the COL3A1 gene?",
+        "What are the main risks I should be aware of in my day-to-day life?",
+        "Who should I contact if I have a sudden, severe pain?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "Which medicines are you recommending and why?",
+        "What are the potential side effects of these medicines?",
+        "How often will I need to have scans of my blood vessels?"
+      ]
+    },
+    {
+      "when": "When planning for the future",
+      "qs": [
+        "What are the risks of pregnancy for me?",
+        "Should my family members be offered genetic testing?",
+        "What lifestyle changes are most important for me to make?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known which specific medicines are most effective for preventing events in this condition, as more research is needed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There is currently limited evidence for the use of drug therapy to reduce vascular events."
+        }
+      ]
+    },
+    {
+      "text": "The exact reasons why some people have more severe symptoms than others are not fully understood, although the type of gene change can play a role.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "It should however be noted that the molecular basis for these genotype-phenotype correlations remains poorly defined."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "orpha": "98934",
+  "slug": "huntington-disease-like-2",
+  "name": "Huntington disease-like 2",
+  "synonyms": [
+    "HDL2"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:98934",
+      "url": "https://www.orpha.net/en/disease/detail/98934",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Anderson 2017: A Systematic Review of the Huntington Disease-Like 2 Phenotype",
+      "url": "https://doi.org/10.3233/jhd-160232",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Krause 2024: Huntington disease-like 2: insight into neurodegeneration from an African disease",
+      "url": "https://doi.org/10.1038/s41582-023-00906-y",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Alva-Diaz 2020: <i>C9orf72</i> Hexanucleotide Repeat in Huntington-Like Patients: Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.3389/fgene.2020.551780",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Huntington disease-like 2 (HDL2) is a rare genetic disease that shows remarkable clinical similarity to Huntington disease. It is caused by a change in the JPH3 gene and has only been reported in people with African ancestry.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Huntington disease (HD)-like 2 (HDL2) is a rare genetic disease caused by an expanded trinucleotide repeat in the JPH3 gene (encoding junctophilin 3) that shows remarkable clinical similarity to HD. To date, HDL2 has been reported only in patients with definite or probable African ancestry."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "HDL2 is a rare genetic disease that shows remarkable clinical similarity to Huntington disease. It is caused by an expanded trinucleotide repeat in the JPH3 gene, which encodes the protein junctophilin 3. The condition has been reported only in people with definite or probable African ancestry, with most cases found in South Africa and the United States.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Huntington disease (HD)-like 2 (HDL2) is a rare genetic disease caused by an expanded trinucleotide repeat in the JPH3 gene (encoding junctophilin 3) that shows remarkable clinical similarity to HD. To date, HDL2 has been reported only in patients with definite or probable African ancestry."
+        },
+        {
+          "src": "S2",
+          "quote": "All cases had likely African ancestry, and most were found in South Africa and the USA."
+        }
+      ]
+    },
+    {
+      "text": "A review looked at 69 cases reported between 2001 and 2016. Many signs were like those in Huntington disease. This included a strong link where a longer repeat meant an earlier start. In 48 of 57 cases (84%), people had chorea. Dementia was reported in 74% of patients. Psychiatric features were reported in 44 of 47 cases. Parkinsonism was present in 37% of patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sixty-nine new cases were described between 2001 and 2016. All cases had likely African ancestry, and most were found in South Africa and the USA. Many features were found to be similar to HD, including a strong negative correlation between repeat length and age of onset. Chorea was noted in 48/57 cases (84%). Dementia was reported in 74% patients, and Parkinsonism in 37%. Psychiatric features were reported in 44 out of 47 cases."
+        }
+      ]
+    },
+    {
+      "text": "Some features proposed as specific to HDL2, such as the lack of eye movement abnormalities, increased parkinsonism, and acanthocytes (abnormal red blood cells), have been documented in only a minority of subjects and require prospective validation. Eye movements were described in 19 cases, with 8 being abnormal, and acanthocytes were detected in 4 of the 13 patients tested.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Proposed specific differences include an exclusive African ancestry, lack of eye movement abnormalities, increased Parkinsonism, and acanthocytes in HDL2."
+        },
+        {
+          "src": "S2",
+          "quote": "Eye movements were described in 19 cases, 8 were abnormal. Acanthocytes were detected in 4 of the 13 patients tested."
+        },
+        {
+          "src": "S2",
+          "quote": "Features that are unique to HDL2 have been documented in a minority of subjects and require prospective validation."
+        }
+      ]
+    },
+    {
+      "text": "Brain scans in Huntington disease-like 2 show shrinkage in the brain and striatum, similar to Huntington disease. In one review, 19 out of 20 MRIs were abnormal, with findings like Huntington disease. The cause is not clear. It may happen through several ways, including loss of protein function and RNA and/or protein toxicity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nineteen out of 20 MRIs were reported as abnormal with findings similar to HD."
+        },
+        {
+          "src": "S3",
+          "quote": "Systematic comparisons of HDL2 and HD have revealed closely overlapping motor, cognitive and psychiatric features and similar patterns of cerebral and striatal atrophy. The pathogenesis of HDL2 remains unclear but it is proposed to occur through several mechanisms, including loss of protein function and RNA and/or protein toxicity."
+        }
+      ]
+    },
+    {
+      "text": "Patients with Huntington disease-like 2 from different groups share one genetic background. This supports a common African origin for the mutation. Outside South Africa, reports of the condition in Africa are rare, probably because of limited clinical services across the continent.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A single haplotype background is shared by patients with HDL2 from different populations, supporting a common African origin for the expansion mutation. Nevertheless, outside South Africa, reports of patients with HDL2 in Africa are scarce, probably owing to limited clinical services across the continent."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "Gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: JPH3."
+        }
+      ],
+      "value": "JPH3"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "value": "Adult"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A trinucleotide repeat expands in the JPH3 gene, which encodes the protein junctophilin 3.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Huntington disease (HD)-like 2 (HDL2) is a rare genetic disease caused by an expanded trinucleotide repeat in the JPH3 gene (encoding junctophilin 3) that shows remarkable clinical similarity to HD."
+        }
+      ]
+    },
+    {
+      "text": "The expanded repeat is thought to cause harm through loss of protein function and RNA and/or protein toxicity, though the exact pathogenesis remains unclear.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The pathogenesis of HDL2 remains unclear but it is proposed to occur through several mechanisms, including loss of protein function and RNA and/or protein toxicity."
+        }
+      ]
+    },
+    {
+      "text": "This leads to neurodegeneration with patterns of cerebral and striatal atrophy similar to Huntington disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Systematic comparisons of HDL2 and HD have revealed closely overlapping motor, cognitive and psychiatric features and similar patterns of cerebral and striatal atrophy."
+        }
+      ]
+    },
+    {
+      "text": "People with HDL2 develop movement problems such as chorea and parkinsonism, along with cognitive decline and psychiatric features.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Chorea was noted in 48/57 cases (84%). Dementia was reported in 74% patients, and Parkinsonism in 37%. Psychiatric features were reported in 44 out of 47 cases."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset is in adulthood, with a strong negative correlation between repeat length and age of onset, meaning longer repeats tend to cause earlier onset.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        },
+        {
+          "src": "S2",
+          "quote": "Many features were found to be similar to HD, including a strong negative correlation between repeat length and age of onset."
+        }
+      ],
+      "age": "Adult",
+      "title": "Adult onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Cerebral and striatal atrophy, including caudate atrophy and cerebral cortical atrophy, are seen on MRI, with findings similar to Huntington disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Systematic comparisons of HDL2 and HD have revealed closely overlapping motor, cognitive and psychiatric features and similar patterns of cerebral and striatal atrophy."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal cerebral morphology: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebral cortical atrophy: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Caudate atrophy: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Chorea (involuntary movements) is frequent, and parkinsonism (slowness and stiffness) is reported in 37% of patients. Dystonia (sustained muscle contractions) and gait disturbance can occur.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Chorea was noted in 48/57 cases (84%). Dementia was reported in 74% patients, and Parkinsonism in 37%."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of movement: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gait disturbance: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Parkinsonism: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dystonia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Movement",
+      "name": "Movement"
+    },
+    {
+      "text": "Dementia, memory impairment, personality changes, and atypical behavior are reported. Psychiatric features were reported in 44 of 47 cases in one review.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dementia was reported in 74% patients, and Parkinsonism in 37%. Psychiatric features were reported in 44 out of 47 cases."
+        },
+        {
+          "src": "S1",
+          "quote": "Personality changes: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Atypical behavior: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dementia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Memory impairment: Occasional (29-5%)."
+        }
+      ],
+      "part": "Thinking and mood",
+      "name": "Thinking and mood"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Huntington disease-like 2 is diagnosed by genetic testing for an expanded trinucleotide repeat in the JPH3 gene. It is important to consider this condition in people with a Huntington disease-like presentation and African ancestry who test negative for the HTT gene mutation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Huntington disease (HD)-like 2 (HDL2) is a rare genetic disease caused by an expanded trinucleotide repeat in the JPH3 gene (encoding junctophilin 3) that shows remarkable clinical similarity to HD."
+        },
+        {
+          "src": "S4",
+          "quote": "In five studies, including the two previously mentioned articles, the diagnostic criteria for HLD were: (a) A clinical presentation consistent with Huntington disease when assessed by an experienced neurologist, neurogeneticist, or movement disorder specialist, and (b) A negative test for the expanded (CAG)n- HTT variant (<36 CAG repeats) or expanded (CTG)n- JPH3 variants"
+        }
+      ]
+    },
+    {
+      "text": "A brain scan called an MRI can show changes that look like those seen in Huntington disease. In one review, 19 out of 20 brain scans were reported as abnormal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nineteen out of 20 MRIs were reported as abnormal with findings similar to HD."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Huntington disease-like 2 is very similar to Huntington disease in its clinical phenotype, genetic characteristics, neuropathology, and longitudinal progression. The key difference is that Huntington disease-like 2 is caused by a JPH3 repeat expansion rather than an HTT CAG repeat expansion, and has been reported only in people with African ancestry.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Huntington Disease-like 2 (HDL2) is a neurodegenerative disorder similar to Huntington Disease (HD) in its clinical phenotype, genetic characteristics, neuropathology and longitudinal progression."
+        },
+        {
+          "src": "S3",
+          "quote": "Huntington disease (HD)-like 2 (HDL2) is a rare genetic disease caused by an expanded trinucleotide repeat in the JPH3 gene (encoding junctophilin 3) that shows remarkable clinical similarity to HD. To date, HDL2 has been reported only in patients with definite or probable African ancestry."
+        }
+      ],
+      "name": "Huntington disease"
+    },
+    {
+      "text": "Other Huntington-like disorders include conditions such as C9orf72 repeat expansion, spinocerebellar ataxia type 17, familial prion disease, and others. A negative test for the HTT CAG repeat expansion should prompt consideration of these other causes, including JPH3 testing for Huntington disease-like 2.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The genetic causes of the HLD phenotype include the genes involved in spinocerebellar ataxia (SCA) type 17, familial prion disease, Friedreich ataxia, dentatorubral-pallidoluysian atrophy, and C9orf72 related disorders"
+        },
+        {
+          "src": "S4",
+          "quote": "In five studies, including the two previously mentioned articles, the diagnostic criteria for HLD were: (a) A clinical presentation consistent with Huntington disease when assessed by an experienced neurologist, neurogeneticist, or movement disorder specialist, and (b) A negative test for the expanded (CAG)n- HTT variant (<36 CAG repeats) or expanded (CTG)n- JPH3 variants"
+        }
+      ],
+      "name": "Other Huntington-like disorders"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Huntington disease-like 2 is inherited in an autosomal dominant pattern, meaning one copy of the changed gene is enough to cause the condition. Patients with the condition from different populations share one genetic background, supporting a common African origin for the mutation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S3",
+          "quote": "A single haplotype background is shared by patients with HDL2 from different populations, supporting a common African origin for the expansion mutation."
+        }
+      ],
+      "q": "Inheritance"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm HDL2 and rule out other Huntington-like conditions?",
+        "How does the repeat length in the JPH3 gene relate to the expected age of onset and progression?",
+        "What brain scan findings would support the diagnosis of HDL2?"
+      ]
+    },
+    {
+      "when": "Management",
+      "qs": [
+        "What symptoms should we watch for that might indicate the condition is progressing?",
+        "What support services are available for movement, thinking, and mood changes?",
+        "How often should we have follow-up appointments and what will they involve?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance that other family members might have or pass on the JPH3 gene change?",
+        "What genetic counselling options are available for our family?",
+        "How can we prepare for the future needs of the person with HDL2?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not know what causes Huntington disease-like 2. Doctors think it may happen in a few ways. These include the body losing the normal job of a protein. It may also be caused by harmful RNA or proteins.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The pathogenesis of HDL2 remains unclear but it is proposed to occur through several mechanisms, including loss of protein function and RNA and/or protein toxicity."
+        }
+      ]
+    },
+    {
+      "text": "Some signs are only seen in Huntington disease-like 2. These signs have been seen in a small number of people. We need to check them in future studies to be sure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Features that are unique to HDL2 have been documented in a minority of subjects and require prospective validation."
+        }
+      ]
+    }
+  ]
+}

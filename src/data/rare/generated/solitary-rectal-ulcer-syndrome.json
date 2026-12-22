@@ -1,0 +1,561 @@
+{
+  "orpha": "209964",
+  "slug": "solitary-rectal-ulcer-syndrome",
+  "name": "Solitary rectal ulcer syndrome",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:209964",
+      "url": "https://www.orpha.net/en/disease/detail/209964",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Gouriou 2018: A systematic literature review on solitary rectal ulcer syndrome: is there a therapeutic consensus in 2018?",
+      "url": "https://doi.org/10.1007/s00384-018-3162-z",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Bulut 2011: Solitary rectal ulcer syndrome: exploring possible management options",
+      "url": "https://doi.org/10.9738/1376.1",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Qari 2020: A systematic review and meta-analysis of the efficacy of medical treatments for the management of solitary rectal ulcer syndrome",
+      "url": "https://doi.org/10.4103/sjg.sjg_213_19",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Ihnat 2015: Novel combined approach in the management of non-healing solitary rectal ulcer syndrome - laparoscopic resection rectopexy and transanal endoscopic microsurgery",
+      "url": "https://doi.org/10.5114/wiitm.2015.52060",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Gaj 2024: Efficacy of surgical treatments for the management of solitary rectal ulcer syndrome: a network meta-analysis",
+      "url": "https://doi.org/10.1111/codi.17080",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Forootan 2018: Solitary rectal ulcer syndrome: A systematic review",
+      "url": "https://doi.org/10.1097/md.0000000000010565",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Sadeghi 2019: Solitary Rectal Ulcer Syndrome: A Narrative Review",
+      "url": "https://doi.org/10.15171/mejdd.2019.138",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Felt-Bersma 2021: Solitary rectal ulcer syndrome",
+      "url": "https://doi.org/10.1097/mog.0000000000000689",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Maluenda 2024: [What we know today about solitary rectal ulcer syndrome]",
+      "url": "https://doi.org/10.4067/s0034-98872024000200225",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Prabagar 2026: Solitary Rectal Ulcer Syndrome Revisited: A Comprehensive Narrative Review",
+      "url": "https://doi.org/10.1007/s11894-026-01045-2",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Malouf 2001: Results of behavioral treatment (biofeedback) for solitary rectal ulcer syndrome",
+      "url": "https://doi.org/10.1007/bf02234824",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Sood 2008: Spontaneous resolution of solitary rectal ulcer syndrome during pregnancy: report of a case",
+      "url": "https://doi.org/10.1007/s10350-008-9268-6",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Meurette 2008: Poor symptomatic relief and quality of life in patients treated for \"solitary rectal ulcer syndrome without external rectal prolapse\"",
+      "url": "https://doi.org/10.1007/s00384-008-0445-9",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Solitary rectal ulcer syndrome is a rare, benign bowel condition in which the lining of the rectum is damaged. It can cause rectal bleeding, pain, mucus, and a sense of incomplete evacuation, and it is not cancer.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Solitary rectal ulcer syndrome (SRUS) is a benign, poorly understood disorder that is difficult to manage."
+      },
+      {
+        "src": "S5",
+        "quote": "Characteristic symptoms include straining during defecation, rectal bleeding, tenesmus, mucoid secretion, anal pain, and a sense of incomplete evacuation."
+      },
+      {
+        "src": "S10",
+        "quote": "The vague definition of SRUS, its wide range of endoscopic findings and overlapping symptoms, make it hard to distinguish this somehow rare condition from more serious diseases such as inflammatory bowel disease."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Diagnosis is challenging because symptoms and endoscopic appearances overlap with inflammatory bowel disease and colon cancer. The delay between symptom onset and diagnosis can range from 6.4 months to 4.7 years in adults. Diagnosis is based on clinical symptoms, endoscopy, and histological examination of biopsies, which is essential to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "As a result, the delay between symptom onset and diagnosis ranges between 6.4 months and 4.7 years in adults, and up to 3.2 years (range: 1.2-5.5 years) in paediatric patients."
+        },
+        {
+          "src": "S10",
+          "quote": "Since the two former categories are not so specific, the diagnosis should be confirmed by histologic findings to prevent misdiagnoses."
+        },
+        {
+          "src": "S5",
+          "quote": "SRUS shares a range of clinical symptoms and endoscopic signs with other gastrointestinal disorders, such as inflammatory bowel disease (IBD) and colon cancer, causing the diagnosis to be challenging."
+        }
+      ]
+    },
+    {
+      "text": "There are no established treatment guidelines for SRUS, and management is highly individualized. A multimodal approach is recommended, starting with conservative measures, followed by biofeedback therapy. Surgery is generally reserved for patients who do not respond to conservative and biofeedback treatments, or those with full-thickness rectal prolapse.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, there are no treatment guidelines for SRUS and, as such, management is highly dependent on the experience of individual physicians, who typically base treatment decisions on symptom severity and associated signs, such as the presence or absence of rectal prolapse."
+        },
+        {
+          "src": "S12",
+          "quote": "However, there is consensus that treatment should be individualized, multimodal, and focused on addressing potential causes of the disease."
+        },
+        {
+          "src": "S9",
+          "quote": "Surgical treatment is recommended for patients who suffer from full-thickness or rectal mucosal prolapse or for those who are resistant to conservative management and biofeedback treatment."
+        }
+      ]
+    },
+    {
+      "text": "Medical treatments have shown variable success, with a pooled estimate suggesting about 57% of patients achieve ulcer resolution. Biofeedback therapy can improve symptoms in the short term, but its long-term durability is uncertain, with some patients experiencing a return of symptoms. Surgical options have higher healing rates but are typically considered after other treatments fail.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The pooled effect estimate of treatment efficacy revealed that, of the patients receiving medical treatment, 57% had resolution of their ulcers (PP 0.57; 95% CI; 0.41 to 0.73)."
+        },
+        {
+          "src": "S14",
+          "quote": "Conclusion Improvement in symptoms of solitary rectal ulcer syndrome after biofeedback retraining deteriorates in some patients with time."
+        },
+        {
+          "src": "S8",
+          "quote": "The pooled effect estimates of treatment efficacy revealed that surgery showed the highest ulcer healing rate (70.5%; 95% CI 0.57-0.83)."
+        },
+        {
+          "src": "S9",
+          "quote": "Surgical treatment is recommended for patients who suffer from full-thickness or rectal mucosal prolapse or for those who are resistant to conservative management and biofeedback treatment."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000 per year"
+    },
+    {
+      "text": "Most common symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hematochezia: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Rectal bleeding"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "value": "Adult"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Not applicable"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Severe rectal bleeding that requires emergency medical attention is a rare but serious complication.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Severe rectal hemorrhage, which requires emergency endoscopy to diagnose the underlying cause, is rarely reported."
+        }
+      ],
+      "sign": "Heavy rectal bleeding"
+    }
+  ],
+  "how": [
+    {
+      "text": "Chronic constipation and straining during bowel movements can cause direct trauma to the rectal lining.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Straining: Lengthened straining during bowel movements in the patient who suffers from constipation may result in a direct trauma to the mucosa."
+        }
+      ]
+    },
+    {
+      "text": "The pelvic floor muscles may contract in the wrong way (paradoxically) when a person tries to pass a stool, increasing pressure inside the rectum.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Paradoxical contraction of puborectalis muscle : Uncoordinated muscle contraction in the puborectalis muscle has been indicated to be associated with increased intrarectum pressure and anal canal, resulting in ischemic production and ulceration."
+        }
+      ]
+    },
+    {
+      "text": "This increased pressure can cause the rectal wall to fold in on itself (intussusception) or prolapse.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The excessive pressure generated as the aggregate result of constipation, straining and puborectalis aberrant contraction may end in rectal prolapse and intussusception in the long run."
+        }
+      ]
+    },
+    {
+      "text": "The lack of blood flow (ischemia) leads to swelling, ulceration, and the characteristic changes in the rectal tissue.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Local ischemia leads to mucosal edema with consequent ulceration."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Cases have been reported in children, and the condition can also affect older adults.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Affected individuals are usually young adults, although there are a few case series of children and elderly adults with SRUS."
+        }
+      ],
+      "age": "Children and elderly",
+      "title": "Other ages"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main part of the body affected is the rectum, the final section of the large intestine. The condition can cause ulcers, polyps, or patches of red, inflamed tissue in the rectal lining.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The SRUS is associated with a wide range of endoscopic findings such as erythematous patches, solitary or multiple ulcers, or polypoid growths."
+        }
+      ],
+      "part": "Rectum",
+      "name": "Rectum"
+    },
+    {
+      "text": "The pelvic floor muscles, particularly the puborectalis muscle, are involved. They may contract in a paradoxical or uncoordinated way, which is a key part of the condition's development.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Paradoxical contraction of puborectalis muscle : Uncoordinated muscle contraction in the puborectalis muscle has been indicated to be associated with increased intrarectum pressure and anal canal, resulting in ischemic production and ulceration."
+        }
+      ],
+      "part": "Pelvic floor",
+      "name": "Pelvic floor"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on a combination of clinical symptoms, endoscopy, and histological examination. The histology is crucial for confirming the diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Diagnosis is based on characteristic clinical symptoms, and endoscopic findings."
+        },
+        {
+          "src": "S10",
+          "quote": "Since the two former categories are not so specific, the diagnosis should be confirmed by histologic findings to prevent misdiagnoses."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be mistaken for inflammatory bowel disease or colon cancer because of similar symptoms and appearances. This can lead to a delay in getting the correct diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "SRUS shares a range of clinical symptoms and endoscopic signs with other gastrointestinal disorders, such as inflammatory bowel disease (IBD) and colon cancer, causing the diagnosis to be challenging."
+        },
+        {
+          "src": "S5",
+          "quote": "As a result, the delay between symptom onset and diagnosis ranges between 6.4 months and 4.7 years in adults, and up to 3.2 years (range: 1.2-5.5 years) in paediatric patients."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Inflammatory bowel disease (IBD)",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "SRUS shares a range of clinical symptoms and endoscopic signs with other gastrointestinal disorders, such as inflammatory bowel disease (IBD) and colon cancer, causing the diagnosis to be challenging."
+        }
+      ],
+      "name": "Inflammatory bowel disease (IBD)"
+    },
+    {
+      "text": "Colon cancer",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "SRUS shares a range of clinical symptoms and endoscopic signs with other gastrointestinal disorders, such as inflammatory bowel disease (IBD) and colon cancer, causing the diagnosis to be challenging."
+        }
+      ],
+      "name": "Colon cancer"
+    },
+    {
+      "text": "Rectal polyps",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Solitary rectal ulcer (SRUS) may mislead the inflammatory bowel disease (IBD) or rectal polyps, which may reduce the actual prevalence of it."
+        }
+      ],
+      "name": "Rectal polyps"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A high-fibre diet and bulk-forming laxatives are the first step in treatment.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "At the time of diagnosis, patients should be advised to use a high-fiber diet and bulk laxatives."
+        }
+      ],
+      "name": "High-fibre diet and laxatives",
+      "use": "First-line conservative treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Biofeedback therapy is a behavioral treatment that teaches patients how to relax their pelvic floor muscles during bowel movements. It can improve symptoms in the short term, but its long-term effectiveness is uncertain and symptoms may return.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Behavior therapy such us biofeedback therapy (BFT) teach how you can relax your pelvic floor muscles and external anal sphincter (EAS) during bowel movement."
+        },
+        {
+          "src": "S14",
+          "quote": "Conclusion Improvement in symptoms of solitary rectal ulcer syndrome after biofeedback retraining deteriorates in some patients with time."
+        }
+      ],
+      "name": "Biofeedback therapy",
+      "use": "To correct abnormal pelvic floor muscle function",
+      "watch": "Long-term durability is uncertain; symptoms may return.",
+      "standing": "In use"
+    },
+    {
+      "text": "Sucralfate is a medicine that coats the ulcer to protect it from irritants and allow it to heal. It has been reported to be effective in some studies.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The aluminium complex salts of sucralfate act to coat the rectal ulcer, which forms a barrier against irritants and allows the ulcer to resolve."
+        }
+      ],
+      "name": "Sucralfate",
+      "use": "Topical therapy to promote ulcer healing",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Sulfasalazine is a medicine that has been used to treat the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Sulfasalazine, sucralfate, and mesalamine are the most commonly prescribed medical therapies for SRUS."
+        }
+      ],
+      "name": "Sulfasalazine",
+      "use": "Medical therapy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery is generally considered for patients who do not respond to conservative treatments and biofeedback, or for those with full-thickness rectal prolapse. Procedures include rectopexy (to fix the rectum in place), stapled transanal rectal resection (STARR), and excision of the ulcer.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Surgical treatment is recommended for patients who suffer from full-thickness or rectal mucosal prolapse or for those who are resistant to conservative management and biofeedback treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "Most of the studies focused on surgery, including rectopexy, stapled transanal rectal resection, excision of the ulcer, the Delorme procedure, proctectomy, low anterior resection, and ostomy."
+        }
+      ],
+      "name": "Surgery (e.g., rectopexy, STARR)",
+      "use": "For cases refractory to medical treatment or with full-thickness prolapse",
+      "watch": "Surgery is a major intervention and is not suitable for everyone.",
+      "standing": "In use"
+    },
+    {
+      "text": "Botulinum toxin (Botox) injections have been tried in some patients with paradoxical rectal spasm, with some reports of improvement.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Among patients with paradoxic rectal spasm (PRS), lesions disappeared in 1 of 3 given applied biofeedback treatment, and in 2 of 4 injected with Botulinum toxin (Botox)."
+        }
+      ],
+      "name": "Botulinum toxin (Botox)",
+      "use": "For paradoxical rectal spasm",
+      "watch": "Evidence is limited to small studies.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Solitary rectal ulcer syndrome is not considered to be an inherited condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can significantly affect quality of life, with many patients reporting ongoing anorectal complaints even after treatment.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Despite several therapeutic options including surgery, patients with SRUS still frequently complain of disturbed anorectal function and significant alteration of their QoL."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "Psychological problems, such as obsessive-compulsive disorder, can be present in some patients. Management should be individualized and may involve a multidisciplinary team.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Psychologic problems, especially obsessive-compulsive disorder, may be present in some SRUS patients."
+        },
+        {
+          "src": "S13",
+          "quote": "Management of SRUS should be individualised and multidisciplinary, particularly in patients with psychiatric comorbidities or during pregnancy, where invasive interventions are minimised."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "For women, the condition can be managed during pregnancy, with a focus on minimizing invasive interventions. One case report suggests that symptoms may resolve during pregnancy and recur afterwards, possibly due to hormonal changes.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Management of SRUS should be individualised and multidisciplinary, particularly in patients with psychiatric comorbidities or during pregnancy, where invasive interventions are minimised."
+        },
+        {
+          "src": "S15",
+          "quote": "We report an interesting case of solitary rectal ulcer syndrome in a young woman, which was resistant to standard nonoperative management but completely resolved during two pregnancies only to recur when she was not pregnant, and we suggest a possible hormonal explanation for this unique occurrence."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is surgery more effective than medical treatment?",
+      "a": {
+        "text": "A network meta-analysis found that surgery showed the highest ulcer healing rate (70.5%) and was superior to medical therapies and biofeedback.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "The pooled effect estimates of treatment efficacy revealed that surgery showed the highest ulcer healing rate (70.5%; 95% CI 0.57-0.83). Surgery was superior in the cure of ulcers with respect to medical therapies and biofeedback (OR 0.09 and OR 0.14)."
+          }
+        ]
+      },
+      "b": {
+        "text": "A review suggests that a reluctance to proceed to surgery is warranted, emphasizing the role of biofeedback and lifestyle therapy.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "A reluctance to proceed to surgery seems warranted."
+          },
+          {
+            "src": "S11",
+            "quote": "Its association with dyssynergia in general supports an important role for pelvic floor biofeedback, which can be successful in patients with SRUS."
+          },
+          {
+            "src": "S11",
+            "quote": "endoscopic diagnosis and histological confirmation opens the way to a guided lifestyle therapy with regulation of defecation and pelvic floor biofeedback"
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the exact cause of my symptoms, and how is it different from other bowel conditions?",
+        "What tests do I need to confirm the diagnosis and rule out other problems?",
+        "What is the most likely course of this condition for me?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the goals of this treatment, and how will we know if it is working?",
+        "What are the potential side effects or risks of this treatment?",
+        "How long should I continue this treatment, and what happens if it doesn't work?"
+      ]
+    },
+    {
+      "when": "For long-term management",
+      "qs": [
+        "What lifestyle changes can I make to help manage my symptoms?",
+        "How often should I have follow-up appointments or tests?",
+        "What are the signs that my condition is getting worse and I need to contact you?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause and pathophysiology of solitary rectal ulcer syndrome are not fully understood. While several factors are known to be involved, the precise mechanisms that lead to the condition in each individual are unclear.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The aetiology and pathophysiology of SRUS are not fully understood."
+        }
+      ]
+    },
+    {
+      "text": "There is no agreed set of rules for treating solitary rectal ulcer syndrome. How to care for someone with this condition over time is not certain. Doctors usually make choices based on how bad the symptoms are and what they see, such as whether the bowel drops out.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, there are no treatment guidelines for SRUS and, as such, management is highly dependent on the experience of individual physicians, who typically base treatment decisions on symptom severity and associated signs, such as the presence or absence of rectal prolapse."
+        }
+      ]
+    }
+  ]
+}

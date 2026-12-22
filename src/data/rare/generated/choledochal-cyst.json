@@ -1,0 +1,617 @@
+{
+  "orpha": "480501",
+  "slug": "choledochal-cyst",
+  "name": "Choledochal cyst",
+  "synonyms": [
+    "Congenital cystic dilatation of the biliary tract"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:480501",
+      "url": "https://www.orpha.net/en/disease/detail/480501",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "She 2009: Management of choledochal cyst: 30 years of experience and results in a single center",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2009.07.071",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Lopez 1991: Variation in management based on type of choledochal cyst",
+      "url": "https://doi.org/10.1016/0002-9610(91)90911-v",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Senthilnathan 2015: Laparoscopic Management of Choledochal Cyst-Technical Modifications and Outcome Analysis",
+      "url": "https://doi.org/10.1007/s00268-015-3111-8",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Schroeder 1989: Antenatal diagnosis of choledochal cyst at 15 weeks' gestation: etiologic implications and management",
+      "url": "https://doi.org/10.1016/s0022-3468(89)80600-1",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Kimura 1978: Choledochal cyst. Etiological considerations and surgical management in 22 cases",
+      "url": "https://doi.org/10.1001/archsurg.1978.01370140049010",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Madadi-Sanjani 2019: Choledochal Cyst and Malignancy: A Plea for Lifelong Follow-Up",
+      "url": "https://doi.org/10.1055/s-0037-1615275",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Cazares 2023: Choledochal cyst",
+      "url": "https://doi.org/10.1007/s00383-023-05483-1",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Tanaka 2022: Postoperative anastomotic stricture following excision of choledochal cyst: a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1007/s00383-022-05293-x",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Zhang 2023: Comparison of efficacy and safety of robotic surgery and laparoscopic surgery for choledochal cyst in children: a systematic review and proportional meta-analysis",
+      "url": "https://doi.org/10.1007/s00464-022-09442-0",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Zhang 2022: Laparoscopic surgery versus robot-assisted surgery for choledochal cyst excision: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.3389/fped.2022.987789",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Ye 2022: Pathogenesis of Choledochal Cyst: Insights from Genomics and Transcriptomics",
+      "url": "https://doi.org/10.3390/genes13061030",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Koea 2022: Defining an optimal surveillance strategy for patients following choledochal cyst resection: results of a systematic review",
+      "url": "https://doi.org/10.1111/ans.17775",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Lobeck 2017: The presentation and management of choledochocele (type III choledochal cyst): A 40-year systematic review of the literature",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2016.10.008",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Hewitt 1995: Choledochal cyst in pregnancy: a therapeutic dilemma",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7670683/",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Baba 2019: The long-term health-related quality of life in patients operated for choledochal cyst",
+      "url": "https://doi.org/10.1007/s00383-019-04456-7",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Nasu 2004: Choledochal cyst diagnosed and conservatively treated during pregnancy",
+      "url": "https://doi.org/10.1055/s-2004-835963",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Shanley 1994: Choledochal cyst complicating pregnancy: antepartum diagnosis with MRI",
+      "url": "https://doi.org/10.1007/bf02165865",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Singh 2014: Spontaneous choledochal cyst perforation in pregnancy with co-existent chronic pancreatitis",
+      "url": "https://doi.org/10.1136/bcr-2014-207183",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Furuhashi 2013: Choledochal cyst during pregnancy: case report and literature review of treatment",
+      "url": "https://doi.org/10.1007/s12328-013-0389-7",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Choledochal cyst is a congenital condition where the bile ducts are abnormally widened. It can cause pain and jaundice, and carries a risk of cancer.",
+    "evidence": [
+      {
+        "src": "S11",
+        "quote": "Choledochal cyst (CC) or congenital biliary dilatation, has a skewed distribution with hereditary features that is far more common in East Asian females."
+      },
+      {
+        "src": "S3",
+        "quote": "The most common symptoms were abdominal pain (n = 39) and jaundice (n = 35)."
+      },
+      {
+        "src": "S10",
+        "quote": "Current data suggest a risk of malignancy of 6 to 30% in adults with choledochal cyst."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Choledochal cyst is a congenital anomaly of the biliary tract. It is more common in East Asian females and can present at any age, though often diagnosed in childhood.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Choledochal cyst (CC) or congenital biliary dilatation, has a skewed distribution with hereditary features that is far more common in East Asian females."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S3",
+          "quote": "Choledochal cyst is usually diagnosed in childhood."
+        }
+      ]
+    },
+    {
+      "text": "The mainstay of treatment is complete surgical excision of the cyst with Roux-en-Y hepaticojejunostomy. This can be performed via open or minimally invasive surgery. Early treatment is recommended to prevent complications.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Complete CC excision and Roux-en-Y hepaticoenterostomy is required and can be performed by open or minimally invasive surgery with hepatojejunostomy the recommended procedure of choice."
+        },
+        {
+          "src": "S3",
+          "quote": "Complete excision of cyst with Roux-en-Y hepaticojejunostomy is the treatment of choice, and the late result is good."
+        },
+        {
+          "src": "S3",
+          "quote": "Early treatment can prevent further complication."
+        }
+      ]
+    },
+    {
+      "text": "Patients remain at risk for metachronous cholangiocarcinoma even after successful resection. Long-term follow-up is indicated, with some reviews suggesting annual or biannual monitoring for up to 20 years or lifelong.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Treated patients can remain at risk of developing metachronous cholangiocarcinomas and lifelong follow up is indicated."
+        },
+        {
+          "src": "S10",
+          "quote": "A postoperative follow-up concept that consists of annual controls of CA19-9 and abdominal ultrasound is introduced."
+        },
+        {
+          "src": "S17",
+          "quote": "A surveillance strategy is proposed for patients treated primarily for cyst types I and IV and unresected type V using annual liver function tests, Ca 19-9 measurement and biannual ultrasound assessment for 20 years post cyst resection, with biannual liver function testing, Ca 19-9 measurement and three yearly ultrasound assessment thereafter."
+        }
+      ]
+    },
+    {
+      "text": "Complications of the disease itself include cholangitis, pancreatitis, and cyst rupture. Post-surgical complications can include anastomotic stricture, bile leak, and cholangitis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Three patients presented with cholangitis, two with cyst rupture, and one with recurrent pancreatitis."
+        },
+        {
+          "src": "S11",
+          "quote": "Current surgical management is associated with fewer early and late complications, such as hepaticoenterostomy anastomotic leakage, cholangitis, anastomosis stricture, and cholangiocarcinoma."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 / 100 000"
+    },
+    {
+      "text": "Risk of malignancy in adults",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Current data suggest a risk of malignancy of 6 to 30% in adults with choledochal cyst."
+        }
+      ],
+      "value": "6 to 30%"
+    },
+    {
+      "text": "Incidence of postoperative anastomotic stricture",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The incidence of PAS was 2.1%."
+        }
+      ],
+      "value": "2.1%"
+    },
+    {
+      "text": "Overall incidence of metachronous cholangiocarcinoma after resection",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Twenty-five publications described 74 metachronous cholangiocarcinomas occurring in 3911 patients (overall incidence 2%)."
+        }
+      ],
+      "value": "2%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Choledochal cyst is usually associated with pancreaticobiliary malunion, which forms a common channel.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "CC is usually associated with pancreaticobiliary malunion (PBMU) forming a common channel."
+        }
+      ]
+    },
+    {
+      "text": "The widened ducts can become obstructed or infected, which can predispose to spontaneous perforation.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "As they cause weakening of the wall of the bile duct, any distal obstruction, infection or reflux of amylase-rich fluid in the biliary tract can predispose to spontaneous perforation."
+        }
+      ]
+    },
+    {
+      "text": "The most common symptoms are abdominal pain and jaundice.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most common symptoms were abdominal pain (n = 39) and jaundice (n = 35)."
+        }
+      ]
+    },
+    {
+      "text": "People with a choledochal cyst have a higher chance of developing cholangiocarcinoma and gallbladder cancer.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Previous research has confirmed that patients with choledochal cyst have an elevated risk of cholangiocarcinoma and gallbladder carcinoma."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Can be detected before birth.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "We present the fourth case of antenatally diagnosed choledochal cyst--which was found at 15 weeks' gestation--and its subsequent treatment."
+        }
+      ],
+      "age": "Prenatal",
+      "title": "Prenatal"
+    },
+    {
+      "text": "Often diagnosed in childhood, with a mean age of 45 months in one study.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Choledochal cyst is usually diagnosed in childhood."
+        },
+        {
+          "src": "S3",
+          "quote": "Eighty-three patients presented to us during the caption period with a mean age at diagnosis of 45 months (0 month to 16 years)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Can present in adulthood, sometimes incidentally.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Surprisingly, 32.73 % of adults presented with incidentally detected cyst."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The primary site is the biliary tract, specifically the extrahepatic and/or intrahepatic bile ducts.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Choledochal cysts (CC) is characterized by extra- and/or intra-hepatic b\\ile duct dilations."
+        }
+      ],
+      "part": "Biliary tract",
+      "name": "Biliary tract"
+    },
+    {
+      "text": "In cases of Caroli disease, some patients undergo liver transplantation or hepatectomy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For those 4 who had Caroli disease, 2 underwent liver transplantation and 2 had hepatectomy."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Can present with recurrent pancreatitis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "one with recurrent pancreatitis."
+        }
+      ],
+      "part": "Pancreas",
+      "name": "Pancreas"
+    }
+  ],
+  "checks": [
+    {
+      "text": "For 20 years after the cyst is removed, have liver blood tests and a CA 19-9 blood test once a year, and an ultrasound twice a year. After that, have liver blood tests and a CA 19-9 blood test twice a year, and an ultrasound every three years.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "A surveillance strategy is proposed for patients treated primarily for cyst types I and IV and unresected type V using annual liver function tests, Ca 19-9 measurement and biannual ultrasound assessment for 20 years post cyst resection, with biannual liver function testing, Ca 19-9 measurement and three yearly ultrasound assessment thereafter."
+        }
+      ],
+      "organ": "Liver and bile ducts",
+      "test": "Liver function tests, CA 19-9, ultrasound",
+      "who": "Patients after cyst resection",
+      "start": "After surgery",
+      "repeat": "Annual for 20 years, then biannual"
+    },
+    {
+      "text": "Annual controls of CA19-9 and abdominal ultrasound.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "A postoperative follow-up concept that consists of annual controls of CA19-9 and abdominal ultrasound is introduced."
+        }
+      ],
+      "organ": "Liver and bile ducts",
+      "test": "CA19-9, abdominal ultrasound",
+      "who": "Patients after cyst excision",
+      "start": "After surgery",
+      "repeat": "Annual"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is typically made using ultrasound and/or cholangiography. It can be detected antenatally.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The diagnosis was made in all patients with ultrasound and/or cholangiography."
+        },
+        {
+          "src": "S3",
+          "quote": "Diagnoses were made antenatally in 15 patients."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be delayed, especially in pregnancy, where symptoms are nonspecific.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "As a result, diagnosis is often delayed until patients present with life-threatening complications."
+        },
+        {
+          "src": "S26",
+          "quote": "Clinical symptoms are nonspecific, and radiographic evaluation is complicated by the presence of the gravid uterus."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Complete excision of the cyst with Roux-en-Y hepaticojejunostomy is the standard treatment to prevent complications and cancer.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Complete CC excision and Roux-en-Y hepaticoenterostomy is required and can be performed by open or minimally invasive surgery with hepatojejunostomy the recommended procedure of choice."
+        },
+        {
+          "src": "S8",
+          "quote": "Excision of the cyst with hepaticojejunostomy in a Roux-en-Y operation seems to be the treatment of choice from the aspects of cholangitis, malignant change, and termination of the pancreatic reflux to the biliary system."
+        }
+      ],
+      "name": "Cyst excision with Roux-en-Y hepaticojejunostomy",
+      "use": "Definitive treatment for choledochal cyst",
+      "watch": "Risk of anastomotic stricture, bile leak, and cholangitis.",
+      "standing": "In use"
+    },
+    {
+      "text": "Laparoscopic surgery is a safe and feasible minimally invasive option.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Conclusion Laparoscopic excision of CDC is safe and feasible."
+        }
+      ],
+      "name": "Laparoscopic surgery",
+      "use": "Minimally invasive approach for cyst excision",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Robotic-assisted surgery is a safe and feasible option, associated with shorter hospital stay but longer operative time compared to laparoscopy.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Compared to laparoscopic surgery, robot-assisted surgery is associated with a shorter hospital stay, scores highly in terms of both safety and feasibility, however it also results in a longer operative time."
+        }
+      ],
+      "name": "Robotic-assisted surgery",
+      "use": "Minimally invasive approach for cyst excision",
+      "watch": "Longer operative time.",
+      "standing": "In use"
+    },
+    {
+      "text": "For some people with type III cysts, a procedure using a scope to cut and drain the cyst is suitable.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Endoscopic incision and drainage is appropriate for selected patients with type III cysts."
+        },
+        {
+          "src": "S19",
+          "quote": "Of those for whom treatment was reported, 69% underwent endoscopic sphincterotomy."
+        }
+      ],
+      "name": "Endoscopic incision and drainage",
+      "use": "Treatment for type III choledochal cysts (choledochocele)",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Liver transplantation is an option for some cases of Caroli disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For those 4 who had Caroli disease, 2 underwent liver transplantation and 2 had hepatectomy."
+        }
+      ],
+      "name": "Liver transplantation",
+      "use": "For cases of Caroli disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Percutaneous transhepatic drainage can be used during pregnancy.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Percutaneous transhepatic drainage was performed immediately."
+        }
+      ],
+      "name": "Percutaneous transhepatic drainage",
+      "use": "Drainage during pregnancy",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition has hereditary features, but the molecular pathogenesis is still poorly understood. Family cases have been reported.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Choledochal cyst (CC) or congenital biliary dilatation, has a skewed distribution with hereditary features that is far more common in East Asian females."
+        },
+        {
+          "src": "S16",
+          "quote": "Although family cases or CC associated with other anomalies have been reported, the molecular pathogenesis of CC is still poorly understood."
+        }
+      ],
+      "q": "Is there a genetic link?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Management during pregnancy may involve conservative measures until the second trimester or after delivery, with monitoring.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "In pregnancy, however, a more conservative approach may have to be adopted until the second trimester or after delivery, when the surgical risk is lowest."
+        },
+        {
+          "src": "S29",
+          "quote": "Surgery may be performed after delivery for choledochal cysts first presenting during pregnancy, and monitoring with magnetic resonance imaging, blood tests, and ultrasonography is necessary during observation."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Postoperative complications can affect quality of life, particularly mental health and general well-being.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "However, postoperative complications can impair the sense of well-being and affect the mental health."
+        }
+      ],
+      "title": "Quality of life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the best long-term follow-up strategy?",
+      "a": {
+        "text": "Annual controls of CA19-9 and abdominal ultrasound.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "A postoperative follow-up concept that consists of annual controls of CA19-9 and abdominal ultrasound is introduced."
+          }
+        ]
+      },
+      "b": {
+        "text": "For 20 years after the cyst is removed, have liver blood tests and a CA 19-9 blood test once a year, and an ultrasound twice a year. After that, have liver blood tests and a CA 19-9 blood test twice a year, and an ultrasound every three years.",
+        "evidence": [
+          {
+            "src": "S17",
+            "quote": "A surveillance strategy is proposed for patients treated primarily for cyst types I and IV and unresected type V using annual liver function tests, Ca 19-9 measurement and biannual ultrasound assessment for 20 years post cyst resection, with biannual liver function testing, Ca 19-9 measurement and three yearly ultrasound assessment thereafter."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of choledochal cyst does my child have?",
+        "What are the risks of not treating it now?",
+        "What imaging tests are needed to confirm the diagnosis?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What is the best surgical approach for our case (open, laparoscopic, or robotic)?",
+        "What are the main risks and complications of the surgery?",
+        "How will the surgery be performed to prevent future problems?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "What follow-up tests are needed and how often?",
+        "What symptoms should we watch for that might indicate a complication?",
+        "How can we support our child's long-term health and well-being?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact molecular pathogenesis of choledochal cyst is still poorly understood.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Although family cases or CC associated with other anomalies have been reported, the molecular pathogenesis of CC is still poorly understood."
+        }
+      ]
+    },
+    {
+      "text": "Doctors do not agree on a good way to check on people after the cyst is removed.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "However, there is no agreement on what constitutes an acceptable follow up strategy."
+        }
+      ]
+    },
+    {
+      "text": "It is unclear whether robotic surgery is more advantageous than laparoscopic surgery in the long term.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "It is unclear whether RS can overcome the limitations of laparoscopic surgery (LS) and improve the prognosis of patients."
+        }
+      ]
+    }
+  ]
+}

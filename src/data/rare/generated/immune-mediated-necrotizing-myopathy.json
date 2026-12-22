@@ -1,0 +1,644 @@
+{
+  "orpha": "206569",
+  "slug": "immune-mediated-necrotizing-myopathy",
+  "name": "Immune-mediated necrotizing myopathy",
+  "synonyms": [
+    "AINM",
+    "Autoimmune necrotizing myositis",
+    "IMNM",
+    "NAM",
+    "Necrotizing autoimmune myositis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:206569",
+      "url": "https://www.orpha.net/en/disease/detail/206569",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Basharat 2015: Immune-Mediated Necrotizing Myopathy: Update on Diagnosis and Management",
+      "url": "https://doi.org/10.1007/s11926-015-0548-6",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Suh 2024: Management of immune-mediated necrotizing myopathy",
+      "url": "https://doi.org/10.1002/mus.28114",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Fionda 2023: Muscle MRI in immune-mediated necrotizing myopathy (IMNM): implications for clinical management and treatment strategies",
+      "url": "https://doi.org/10.1007/s00415-022-11447-7",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Cha 2021: Statin-Induced Necrotizing Autoimmune Myositis: Diagnosis and Management",
+      "url": "https://doi.org/10.7759/cureus.13787",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Kounatidis 2026: Seronegative Immune-Mediated Necrotizing Myopathy: An Overview for Optimal Clinical Management",
+      "url": "https://doi.org/10.1007/s11926-026-01238-8",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Allenbach 2020: Immune-mediated necrotizing myopathy: clinical features and pathogenesis",
+      "url": "https://doi.org/10.1038/s41584-020-00515-9",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Pinal-Fernandez 2018: Immune-Mediated Necrotizing Myopathy",
+      "url": "https://doi.org/10.1007/s11926-018-0732-6",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Anquetil 2019: Myositis-specific autoantibodies, a cornerstone in immune-mediated necrotizing myopathy",
+      "url": "https://doi.org/10.1016/j.autrev.2018.09.008",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Merlonghi 2022: Immune-mediated necrotizing myopathy (IMNM): A myopathological challenge",
+      "url": "https://doi.org/10.1016/j.autrev.2021.102993",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Bergua 2016: Immune-mediated necrotizing myopathy",
+      "url": "https://doi.org/10.1007/s00393-015-0029-3",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Wang 2023: Pediatric immune-mediated necrotizing myopathy",
+      "url": "https://doi.org/10.3389/fneur.2023.1123380",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Khoo 2025: The incidence of anti-HMGCR immune-mediated necrotizing myopathy: an Australian and UK retrospective multi-site cohort study",
+      "url": "https://doi.org/10.1093/rheumatology/keaf238",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Xiang 2025: A pilot study of telitacicept in predominantly immune-mediated necrotizing myopathy, retrospective analysis of a monocentric Chinese cohort",
+      "url": "https://doi.org/10.1007/s00415-025-13563-6",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Wang 2025: Pediatric Immune-Mediated Necrotizing Myopathy: A Single-Center Retrospective Cohort Study",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2025.03.002",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Immune-mediated necrotizing myopathy is an autoimmune condition where the body's immune system attacks muscle tissue, causing severe weakness. It often starts in the muscles closest to the body's center and can be triggered by statin medication or linked to specific antibodies.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "The immune-mediated necrotizing myopathies (IMNM) are autoimmune myositides clinically characterized by proximal predominant weakness and elevated creatine kinase (CK)."
+      },
+      {
+        "src": "S3",
+        "quote": "They may be associated with autoantibodies (anti-HMGCR, anti-SRP), triggered by statin use (e.g., anti-HMGCR myopathy), associated with cancer, or may be idiopathic."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Immune-mediated necrotizing myopathy (IMNM) is a severe subgroup of idiopathic inflammatory myopathies characterized by rapidly progressive proximal muscle weakness and very high levels of creatine kinase (CK). Unlike other myositis types, muscle biopsies typically show muscle fiber death (necrosis) with very little inflammation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "IMNM is distinguished by the absence of primary inflammation on muscle biopsy."
+        },
+        {
+          "src": "S10",
+          "quote": "IMNMs are frequently rapidly progressive and severe, displaying high serum creatine kinase levels, and failure to treat IMNMs effectively may lead to severe muscle impairment."
+        },
+        {
+          "src": "S3",
+          "quote": "The immune-mediated necrotizing myopathies (IMNM) are autoimmune myositides clinically characterized by proximal predominant weakness and elevated creatine kinase (CK)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is divided into three main subtypes based on the presence of specific antibodies: anti-signal recognition particle (anti-SRP), anti-3-hydroxy-3-methylglutaryl-coenzyme A reductase (anti-HMGCR), and seronegative IMNM. Anti-HMGCR myopathy is frequently linked to previous use of statin drugs, while anti-SRP myopathy often presents with more severe weakness and extra-muscular features.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "These associations have led to three subclasses of IMNM: anti-SRP-positive IMNM, anti-HMGCR-positive IMNM and seronegative IMNM."
+        },
+        {
+          "src": "S11",
+          "quote": "Anti-SRP myopathy patients have more severe muscle involvement, have more common extra-muscular features, and may respond best to immunosuppressive regimens that include rituximab."
+        },
+        {
+          "src": "S11",
+          "quote": "In contrast, anti-HMGCR myopathy is often associated with statin exposure and intravenous immunoglobulin treatment may be an effective treatment, even as monotherapy."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis often involves a combination of blood tests for specific antibodies, electromyography (EMG), and muscle biopsy. In children, the condition can be difficult to distinguish from inherited muscle disorders, which can lead to delays in diagnosis.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "delayed diagnosis is common because of the clinicopathological similarity between IMNM and inherited myopathy."
+        },
+        {
+          "src": "S12",
+          "quote": "Anti-SRP and anti-HMGCR antibodies are robust diagnostic tools in case of both the classical subacute form and the slowly progressive form of IMNM that may mimic muscular dystrophy."
+        },
+        {
+          "src": "S1",
+          "quote": "EMG: myopathic abnormalities: Very frequent (99-80%)."
+        },
+        {
+          "src": "S8",
+          "quote": "Muscle biopsy remains central to diagnosis, demonstrating prominent myofiber necrosis and regeneration with minimal inflammatory infiltrates"
+        }
+      ]
+    },
+    {
+      "text": "No treatment is currently approved by the U.S. Food and Drug Administration for immune-mediated necrotizing myopathy. Intravenous immunoglobulin often works well for anti-HMGCR cases, sometimes as the only treatment. Combination therapies are typically needed for anti-SRP and seronegative forms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "no therapies are currently approved by the U.S. Food and Drug Administration for the treatment of IMNM."
+        },
+        {
+          "src": "S3",
+          "quote": "HMGCR IMNM often responds favorably to intravenous immunoglobulin (IVIG) even as monotherapy."
+        },
+        {
+          "src": "S3",
+          "quote": "Signal recognition peptide and seronegative IMNM typically require combination immunotherapy, most often consisting of an oral immunosuppressant, corticosteroids, and IVIG or rituximab."
+        }
+      ]
+    },
+    {
+      "text": "Relapse is common, particularly when treatment is reduced. Early and intensive treatment is associated with better long-term outcomes, as muscle tissue can be replaced by fat (fatty replacement) soon after the disease begins, which can lead to lasting disability.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients often remain on immunotherapy for years and relapse is common during tapering of immunotherapy."
+        },
+        {
+          "src": "S11",
+          "quote": "IMNM patients with either autoantibody may experience fatty replacement of muscle soon after disease onset, suggesting that intense and early immunosuppressant therapy may provide the best chance to avoid long-term disability."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Muscle Enzyme Levels",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Elevated circulating creatine kinase concentration: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Antibody Association",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Autoimmune antibody positivity: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Muscle Biopsy Finding",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Muscle fiber necrosis: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Research shows that the immune system can make antibodies that attack muscle proteins, such as signal recognition particle or HMGCR. In mice, these antibodies cause weakness and muscle fibre damage. This suggests they may help cause the disease, not just mark it.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Research into IMNM pathogenesis has shown that anti-SRP and anti-HMGCR autoantibodies cause weakness and myofibre necrosis in mice, suggesting that, as well as being diagnostic biomarkers of IMNM, they may play a key role in disease pathogenesis."
+        }
+      ]
+    },
+    {
+      "text": "A muscle biopsy typically reveals significant damage and repair of muscle fibres. There is usually little or no sign of inflammation.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Muscle biopsy usually shows unspecific features consisting in prominent necrosis and regeneration of muscle fibres with mild or absent inflammatory infiltrates"
+        }
+      ]
+    },
+    {
+      "text": "High levels of creatine kinase in the blood are very frequent in this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Elevated circulating creatine kinase concentration: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The body attempts to repair the damage through regeneration, but if the immune attack continues, muscle tissue can be replaced by fat, leading to permanent weakness.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "IMNM patients with either autoantibody may experience fatty replacement of muscle soon after disease onset, suggesting that intense and early immunosuppressant therapy may provide the best chance to avoid long-term disability."
+        },
+        {
+          "src": "S13",
+          "quote": "Muscle biopsy usually shows unspecific features consisting in prominent necrosis and regeneration of muscle fibres with mild or absent inflammatory infiltrates"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In children, IMNM can look like a muscular dystrophy. This can make diagnosis hard.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "children with these forms of IMNM may present with dystrophy-like features which are potentially reversible with immunosuppressant treatment."
+        },
+        {
+          "src": "S17",
+          "quote": "delayed diagnosis is common because of the clinicopathological similarity between IMNM and inherited myopathy."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Dystrophy-like features"
+    },
+    {
+      "text": "In younger patients, the condition tends to be more severe, with more significant muscle weakness and damage.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Both anti-SRP and anti-HMGCR myopathy tend to be most severe in younger patients."
+        }
+      ],
+      "age": "Younger patients",
+      "title": "Increased severity"
+    },
+    {
+      "text": "In adults, the condition often develops after years of statin use, though it can also occur in people who have never taken statins.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Median statin duration before diagnosis was 3 years (range: 1 month-23 years)."
+        },
+        {
+          "src": "S19",
+          "quote": "Eight (7.5%) were statin-naïve and, compared with statin-exposed patients, younger (median 46.1 vs 67 years, P = 0.02), frequently of non-white ethnicity (5/8 vs 20/77, P = 0.04) and more commonly had dysphagia (4/8 vs 14/94, P = 0.03)."
+        }
+      ],
+      "age": "Adults",
+      "title": "Statin association"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition primarily causes weakness in the muscles closest to the body's center (proximal muscles), such as the hips, shoulders, and thighs. It can also affect neck muscles and muscles used for swallowing.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fatiguable weakness of proximal limb muscles: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysphagia: Frequent (79-30%)."
+        },
+        {
+          "src": "S24",
+          "quote": "Proximal and neck weakness were common symptoms."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Proximal weakness"
+    },
+    {
+      "text": "In some cases, the condition can affect the heart, leading to inflammation (myocarditis) or heart failure, though this is less common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Myocarditis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Congestive heart failure: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Cardiac involvement"
+    },
+    {
+      "text": "About 10 to 20% of people with anti-SRP antibodies develop symptoms outside the muscles, especially interstitial lung disease.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Approximately 10-20% of anti-SRP patients develop extramuscular symptoms, especially lung interstitial disease."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Interstitial lung disease"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Muscle MRI can be used to monitor disease activity and the response to treatment, especially when performed early in the disease course.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Muscle MRI is a sensitive biomarker for monitoring disease activity and therapy response, especially when performed early in disease course and before treatment start"
+        }
+      ],
+      "organ": "Muscles",
+      "test": "Muscle MRI",
+      "who": "All patients",
+      "start": "Early in disease course",
+      "repeat": "As needed for monitoring"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis relies on blood tests for specific antibodies, such as anti-SRP and anti-HMGCR, and muscle biopsy.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "They became the critical immunological marker for immune-mediated necrotizing myopathy diagnosis (IMNM) since the paradigm switch from histological to serological criteria."
+        },
+        {
+          "src": "S8",
+          "quote": "Muscle biopsy remains central to diagnosis, demonstrating prominent myofiber necrosis and regeneration with minimal inflammatory infiltrates"
+        }
+      ]
+    },
+    {
+      "text": "Muscle biopsy is central to the diagnosis, showing muscle fiber necrosis and regeneration with minimal inflammation.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Muscle biopsy remains central to diagnosis, demonstrating prominent myofiber necrosis and regeneration with minimal inflammatory infiltrates"
+        }
+      ]
+    },
+    {
+      "text": "In children, the condition can be mistaken for inherited muscle disorders, which can lead to delays in diagnosis.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "delayed diagnosis is common because of the clinicopathological similarity between IMNM and inherited myopathy."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "In children, IMNM can look like a muscular dystrophy. But unlike dystrophy, IMNM may improve with immunosuppressant treatment.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "children with these forms of IMNM may present with dystrophy-like features which are potentially reversible with immunosuppressant treatment."
+        }
+      ],
+      "name": "Muscular dystrophy"
+    },
+    {
+      "text": "This condition can be told apart from immune-mediated necrotizing myopathy by different patterns of inflammation on muscle biopsy.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Milder necrosis and regeneration, detection of perifascicular pathology, presence of lymphocytic inflammatory infiltrates and myofibre expression of MxA help to distinguish DM or ASS from IMNM."
+        }
+      ],
+      "name": "Dermatomyositis"
+    },
+    {
+      "text": "While statins can cause muscle aches, true autoimmune myositis is uncommon. Antibody testing is a robust diagnostic tool for immune-mediated necrotizing myopathy.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Patients placed on these drugs frequently report muscle aches, but true myositis that would call for discontinuance of the drug is actually uncommon."
+        },
+        {
+          "src": "S12",
+          "quote": "Anti-SRP and anti-HMGCR antibodies are robust diagnostic tools in case of both the classical subacute form and the slowly progressive form of IMNM that may mimic muscular dystrophy."
+        }
+      ],
+      "name": "Statin-induced myopathy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Intravenous immunoglobulin is a treatment that often works well for anti-HMGCR immune-mediated necrotizing myopathy, sometimes as the only treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HMGCR IMNM often responds favorably to intravenous immunoglobulin (IVIG) even as monotherapy."
+        },
+        {
+          "src": "S3",
+          "quote": "Immunotherapy is required to improve strength and decrease the CK level, but no therapies are currently approved by the U.S. Food and Drug Administration for the treatment of IMNM."
+        }
+      ],
+      "name": "Intravenous immunoglobulin (IVIG)",
+      "use": "To improve strength and decrease CK levels, particularly in anti-HMGCR IMNM",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Corticosteroids are a first-line treatment for this condition.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "immunosuppressive therapy constitutes the cornerstone of treatment, with glucocorticoids as first-line therapy"
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "First-line therapy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Rituximab is often used with other treatments for anti-SRP and seronegative immune-mediated necrotizing myopathy, especially if the condition is hard to control.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Signal recognition peptide and seronegative IMNM typically require combination immunotherapy, most often consisting of an oral immunosuppressant, corticosteroids, and IVIG or rituximab."
+        },
+        {
+          "src": "S8",
+          "quote": "Rituximab may be considered in refractory or relapsing disease."
+        }
+      ],
+      "name": "Rituximab",
+      "use": "For refractory or relapsing disease, particularly in anti-SRP and seronegative IMNM",
+      "watch": "Used in combination with other immunosuppressants.",
+      "standing": "In use"
+    },
+    {
+      "text": "Methotrexate is commonly used as a steroid-sparing agent.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "methotrexate commonly employed as the preferred steroid-sparing agent."
+        }
+      ],
+      "name": "Methotrexate",
+      "use": "Steroid-sparing agent",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A pilot study suggests telitacicept may be effective for immune-mediated necrotizing myopathy, but more research is needed.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Telitacicept may be an effective and safety-promising therapeutic option for IIM, especially IMNM patients."
+        },
+        {
+          "src": "S21",
+          "quote": "Larger randomized controlled trials are required to confirm these findings."
+        }
+      ],
+      "name": "Telitacicept",
+      "use": "For IMNM",
+      "watch": "Based on a small pilot study; larger trials are required.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "IMNM is generally not considered a hereditary condition. It is an autoimmune disease where the immune system attacks the body's own tissues, rather than a condition passed down through genes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "The immune-mediated necrotizing myopathies (IMNM) are autoimmune myositides clinically characterized by proximal predominant weakness and elevated creatine kinase (CK)."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Relapse is common, especially when treatment is reduced. People with immune-mediated necrotizing myopathy often need to stay on immunotherapy for years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients often remain on immunotherapy for years and relapse is common during tapering of immunotherapy."
+        }
+      ],
+      "title": "Long-term management"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is seronegative IMNM the same as seropositive IMNM?",
+      "a": {
+        "text": "For a long time, doctors thought seronegative IMNM was much like the forms where antibodies are found in the blood.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "although seronegative imnm has traditionally been considered largely analogous to seropositive disease"
+          }
+        ]
+      },
+      "b": {
+        "text": "However, emerging evidence suggests it may be a distinct clinical entity with different features, such as more frequent myalgia and potential cardiac involvement.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "emerging evidence suggests that it may represent, at least in part, a distinct clinical entity"
+          },
+          {
+            "src": "S8",
+            "quote": "Recent data suggest that myalgia at disease onset may occur more frequently in seronegative patients, while evidence also indicates potential associations with prior statin exposure, malignancy, and connective tissue diseases; however, these relationships remain incompletely defined."
+          },
+          {
+            "src": "S8",
+            "quote": "Furthermore, extramuscular manifestations, particularly cardiac involvement, may be more clinically relevant than traditionally recognized."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Which subtype of IMNM do I have, and how does that affect my treatment plan?",
+        "What are the specific risks of the medicines you are recommending?",
+        "How will we monitor for relapse or side effects?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the signs that my condition is improving or getting worse?",
+        "How long will I need to stay on this treatment?",
+        "What should I do if I experience a relapse?"
+      ]
+    },
+    {
+      "when": "For long-term care",
+      "qs": [
+        "What kind of physical therapy or support can help with my weakness?",
+        "Are there any lifestyle changes I should make to protect my muscles?",
+        "How often should I have follow-up appointments and tests?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not fully understand what causes IMNM. No treatment has been proven to work for every person.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The pathophysiological mechanisms of this disease are still poorly understood, and as a result, no therapeutic strategy has been validated to date."
+        }
+      ]
+    },
+    {
+      "text": "We do not know the best treatment for IMNM. Doctors treat it in very different ways.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The optimal treatment strategy for IMNM is currently unknown and wide practice variation exists in the management of this condition."
+        }
+      ]
+    },
+    {
+      "text": "For IMNM without detectable antibodies, we still do not know much about what causes it, other health problems it may bring, or what happens over the long term.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Significant gaps persist regarding its pathogenesis, associated comorbidities, and long-term outcomes."
+        }
+      ]
+    }
+  ]
+}

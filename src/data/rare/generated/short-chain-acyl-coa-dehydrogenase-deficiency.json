@@ -1,0 +1,402 @@
+{
+  "orpha": "26792",
+  "slug": "short-chain-acyl-coa-dehydrogenase-deficiency",
+  "name": "Short chain acyl-CoA dehydrogenase deficiency",
+  "synonyms": [
+    "ACADS deficiency",
+    "SCAD deficiency",
+    "SCADD"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:26792",
+      "url": "https://www.orpha.net/en/disease/detail/26792",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Turpin 2005: Perioperative management of a child with short-chain acyl-CoA dehydrogenase deficiency",
+      "url": "https://doi.org/10.1111/j.1460-9592.2005.01507.x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Nochi 2017: Short-chain acyl-CoA dehydrogenase deficiency: from gene to cell pathology and possible disease mechanisms",
+      "url": "https://doi.org/10.1007/s10545-017-0047-1",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Porta 2019: Clinical, biochemical, and molecular spectrum of short/branched-chain acyl-CoA dehydrogenase deficiency: two new cases and review of literature",
+      "url": "https://doi.org/10.1515/jpem-2018-0311",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Short chain acyl-CoA dehydrogenase deficiency is an inherited condition that affects how the body breaks down certain fats for energy. It can cause a wide range of symptoms, from no signs at all to developmental delays and metabolic problems, depending on the person.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Short-chain acyl-CoA dehydrogenase deficiency (SCADD) is an inherited disorder of mitochondrial fatty acid oxidation that is characterized by the presence of increased butyrylcarnitine and ethylmalonic acid (EMA) concentrations in plasma and urine."
+      },
+      {
+        "src": "S3",
+        "quote": "As such, the associated clinical symptoms are very diverse, ranging from severe metabolic or neuromuscular disabilities to asymptomatic."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Short chain acyl-CoA dehydrogenase deficiency (SCADD) is a genetic condition affecting how mitochondria break down fats. It is marked by high levels of butyrylcarnitine and ethylmalonic acid in blood and urine. The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Short-chain acyl-CoA dehydrogenase deficiency (SCADD) is an inherited disorder of mitochondrial fatty acid oxidation that is characterized by the presence of increased butyrylcarnitine and ethylmalonic acid (EMA) concentrations in plasma and urine."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The clinical presentation of SCADD is highly variable. While some individuals may be asymptomatic, particularly those diagnosed through newborn screening, others can present with severe metabolic or neuromuscular disabilities. Common signs include failure to thrive, metabolic acidosis, and neurodevelopmental delay. The exact relationship between the genetic variants and the clinical outcome is still a subject of worldwide discussion, and it is not yet fully understood which factors trigger disease development in some individuals but not others.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Individuals with symptomatic SCADD may show relatively severe phenotype, while the majority of those who are diagnosed through newborn screening by tandem mass spectrometry may remain asymptomatic."
+        },
+        {
+          "src": "S1",
+          "quote": "Failure to thrive: Frequent (79-30%). Metabolic acidosis: Frequent (79-30%). Ethylmalonic aciduria: Frequent (79-30%). Floppy infant: Frequent (79-30%). Feeding difficulties: Frequent (79-30%). Neurodevelopmental delay: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "It has been suggested that this cell toxicity in combination with yet unknown factors can trigger disease development. This association and the full implications of SCADD are not commonly appreciated. Accordingly, there is a worldwide discussion of the relationship of clinical manifestation to SCADD, and whether SCAD gene variants are disease associated at all."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "A common sign is failure to thrive, which means a child does not grow as expected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Failure to thrive: Frequent (79-30%)."
+        }
+      ],
+      "value": "Frequent"
+    },
+    {
+      "text": "The condition is often found through newborn screening, but many people with the gene variants may never show symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Individuals with symptomatic SCADD may show relatively severe phenotype, while the majority of those who are diagnosed through newborn screening by tandem mass spectrometry may remain asymptomatic."
+        }
+      ],
+      "value": "Variable"
+    },
+    {
+      "text": "The exact cause of why some people develop symptoms and others do not is not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It has been suggested that this cell toxicity in combination with yet unknown factors can trigger disease development."
+        }
+      ],
+      "value": "Unknown"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "SCADD is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a shortage of the short-chain acyl-CoA dehydrogenase enzyme, which is needed to break down certain fats for energy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Short-chain acyl-CoA dehydrogenase (SCAD) is a mitochondrial enzyme that catalyzes the dehydrogenation of short chain fatty acids (4 to 6 carbons in length) thereby initiating the cycle of beta-oxidation."
+        }
+      ]
+    },
+    {
+      "text": "Without enough of this enzyme, certain fatty acids and their by-products build up in the body.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A deficiency of SCAD results in the build-up of potentially cytotoxic metabolites including ethylmalonic acid, methylsuccinyl CoA and butyryl-carnitine."
+        }
+      ]
+    },
+    {
+      "text": "This build-up can affect different parts of the body, leading to a wide range of possible symptoms, from none at all to developmental delays and metabolic problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As such, the associated clinical symptoms are very diverse, ranging from severe metabolic or neuromuscular disabilities to asymptomatic."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns and infants may show signs such as being floppy, having feeding difficulties, or not gaining weight as expected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Floppy infant: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Failure to thrive: Frequent (79-30%)."
+        }
+      ],
+      "age": "Neonatal and Infancy",
+      "title": "Early signs"
+    },
+    {
+      "text": "In childhood, some people may develop delayed speech and language, seizures, or other neurological signs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Occasional (29-5%). Seizure: Occasional (29-5%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Later signs"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain and nervous system can be affected, leading to developmental delay, seizures, or changes in muscle tone.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Neurodevelopmental delay: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertonia: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Neurological effects"
+    },
+    {
+      "text": "The muscles can be affected, causing weakness or a floppy appearance in infants.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Floppy infant: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myopathy: Occasional (29-5%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle effects"
+    },
+    {
+      "text": "The liver can be affected, sometimes leading to a build-up of fat in the liver.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatic steatosis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver effects"
+    },
+    {
+      "text": "The heart can be affected in some cases, which may lead to a condition where the heart muscle is weakened.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cardiomyopathy: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart effects"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The majority of people diagnosed through newborn screening by tandem mass spectrometry may remain asymptomatic.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Individuals with symptomatic SCADD may show relatively severe phenotype, while the majority of those who are diagnosed through newborn screening by tandem mass spectrometry may remain asymptomatic."
+        }
+      ]
+    },
+    {
+      "text": "Tests on the DNA of people with the condition found rare changes in their genes. These were found alongside two common changes, named c.511C > T and c.625G > A.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Molecular analysis of affected individuals has identified rare gene variants along with two common gene variants, c.511C > T and c.625G > A."
+        }
+      ]
+    },
+    {
+      "text": "Many people with SCAD gene variants do not get a diagnosis because the condition is not part of newborn screening programs in most countries.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Therefore, SCADD is not part of the newborn screening programs in most countries, and consequently many patients with SCAD gene variants do not get a diagnosis and the possibilities to be followed up during development."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "SCADD can be mistaken for short/branched-chain acyl-CoA dehydrogenase (SBCAD) deficiency, another rare condition. They are told apart by different blood and urine tests; SBCAD shows high levels of C5-carnitine and a specific urine marker, while SCADD shows high butyrylcarnitine and ethy",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Short/branched-chain acyl-CoA dehydrogenase (SBCAD) deficiency is a rare inborn error of metabolism with uncertain clinical significance. As it leads to C5-carnitine (i.e. isovalerylcarnitine, 2methylbutyrilcarnitine, or pivaloylcarnitine) elevation, SBCAD deficiency is detectable at newborn screening, requiring differential diagnosis from isovaleric acidemia and pivalic acid administration."
+        },
+        {
+          "src": "S3",
+          "quote": "Short-chain acyl-CoA dehydrogenase deficiency (SCADD) is an inherited disorder of mitochondrial fatty acid oxidation that is characterized by the presence of increased butyrylcarnitine and ethylmalonic acid (EMA) concentrations in plasma and urine."
+        }
+      ],
+      "name": "SBCAD deficiency"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "SCADD is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Because the symptoms can be so varied, from none at all to developmental delays, the impact on daily life, school, and work will depend on the individual. Some people may need support with learning or physical development, while others may live a normal life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As such, the associated clinical symptoms are very diverse, ranging from severe metabolic or neuromuscular disabilities to asymptomatic."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is SCADD a real disease?",
+      "a": {
+        "text": "Some sources suggest that the relationship between the gene variants and the clinical symptoms is not clear, and there is a worldwide discussion about whether the variants are truly disease-associated.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Accordingly, there is a worldwide discussion of the relationship of clinical manifestation to SCADD, and whether SCAD gene variants are disease associated at all."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources describe it as a real inherited disorder with a range of possible symptoms, from severe to none, and note that it can be detected by newborn screening.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Short-chain acyl-CoA dehydrogenase deficiency (SCADD) is an inherited disorder of mitochondrial fatty acid oxidation that is characterized by the presence of increased butyrylcarnitine and ethylmalonic acid (EMA) concentrations in plasma and urine."
+          },
+          {
+            "src": "S3",
+            "quote": "Individuals with symptomatic SCADD may show relatively severe phenotype, while the majority of those who are diagnosed through newborn screening by tandem mass spectrometry may remain asymptomatic."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What does my child's specific genetic result mean for their health?",
+        "How often will we need to have blood or urine tests?",
+        "What signs should we watch for at home that mean we should call you?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Is there any treatment that is right for my child, or is it just monitoring?",
+        "Are there any foods or medicines we should avoid?",
+        "What should we do if my child gets a fever or is very unwell?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "Will my child's symptoms get better, worse, or stay the same?",
+        "What kind of support might my child need at school or as they grow up?",
+        "Can we have genetic counselling for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly why some people with the gene variants develop symptoms while others do not.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It has been suggested that this cell toxicity in combination with yet unknown factors can trigger disease development."
+        }
+      ]
+    },
+    {
+      "text": "The full implications of the condition and whether the gene variants are truly disease-associated are still being discussed worldwide.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This association and the full implications of SCADD are not commonly appreciated. Accordingly, there is a worldwide discussion of the relationship of clinical manifestation to SCADD, and whether SCAD gene variants are disease associated at all."
+        }
+      ]
+    }
+  ]
+}

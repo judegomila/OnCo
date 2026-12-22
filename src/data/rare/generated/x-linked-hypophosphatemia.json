@@ -1,0 +1,1140 @@
+{
+  "orpha": "89936",
+  "slug": "x-linked-hypophosphatemia",
+  "name": "X-linked hypophosphatemia",
+  "synonyms": [
+    "X-linked hypophosphatemic rickets",
+    "XLH"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:89936",
+      "url": "https://www.orpha.net/en/disease/detail/89936",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Baroncelli 2021: X-Linked Hypophosphatemic Rickets: Multisystemic Disorder in Children Requiring Multidisciplinary Management",
+      "url": "https://doi.org/10.3389/fendo.2021.688309",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Dahir 2020: X-Linked Hypophosphatemia: A New Era in Management",
+      "url": "https://doi.org/10.1210/jendso/bvaa151",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Lambert 2019: X-linked hypophosphatemia: Management and treatment prospects",
+      "url": "https://doi.org/10.1016/j.jbspin.2019.01.012",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Lecoq 2020: Management of X-linked hypophosphatemia in adults",
+      "url": "https://doi.org/10.1016/j.metabol.2019.154049",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Laurent 2021: Consensus Recommendations for the Diagnosis and Management of X-Linked Hypophosphatemia in Belgium",
+      "url": "https://doi.org/10.3389/fendo.2021.641543",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Dahir 2022: Health Care Transition From Pediatric- to Adult-Focused Care in X-linked Hypophosphatemia: Expert Consensus",
+      "url": "https://doi.org/10.1210/clinem/dgab796",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Beck-Nielsen 2019: FGF23 and its role in X-linked hypophosphatemia-related morbidity",
+      "url": "https://doi.org/10.1186/s13023-019-1014-8",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Kinoshita 2018: X-Linked Hypophosphatemia and FGF23-Related Hypophosphatemic Diseases: Prospect for New Treatment",
+      "url": "https://doi.org/10.1210/er.2017-00220",
+      "kind": "review"
+    },
+    "S22": {
+      "label": "Imel 2010: Treatment of X-linked hypophosphatemia with calcitriol and phosphate increases circulating fibroblast growth factor 23 concentrations",
+      "url": "https://doi.org/10.1210/jc.2009-1671",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Zhang 2019: Clinical and genetic analysis in a large Chinese cohort of patients with X-linked hypophosphatemia",
+      "url": "https://doi.org/10.1016/j.bone.2019.01.021",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "NCT06525636: A First-in-human Study of KK8123 in Adults With X-linked Hypophosphatemia",
+      "url": "https://clinicaltrials.gov/study/NCT06525636",
+      "kind": "trial"
+    },
+    "S32": {
+      "label": "NCT07183579: Effective Dosing of Burosumab in XLH",
+      "url": "https://clinicaltrials.gov/study/NCT07183579",
+      "kind": "trial"
+    },
+    "S35": {
+      "label": "FDA label: CRYSVITA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=102f96a0-6e3a-4fc1-b204-34d604683af6",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "X-linked hypophosphatemia is a rare inherited bone disease in which the kidneys waste phosphate, so bones and teeth do not harden properly. It usually shows up in early childhood with bowed legs, short stature, bone pain and dental problems, and it continues into adult life.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "X-linked hypophosphatemic rickets (XLH) is the commonest inherited form of rickets. It is caused by an impaired regulation of fibroblast growth factor 23 (FGF23) due to a PHEX gene mutation, which leads to reduced tubular reabsorption of phosphate and renal 1α-hydroxylase activity and increased renal 24-hydroxylase activity."
+      },
+      {
+        "src": "S3",
+        "quote": "Children with XLH usually present with lower-extremity bowing, impaired growth, and gait abnormalities during the first 2 years of life; however, as the spectrum of symptoms can vary, the diagnosis may be made after age 2 years and even during adulthood, especially for de novo cases."
+      },
+      {
+        "src": "S3",
+        "quote": "XLH is a lifelong progressive disease, and adults suffer from both the consequences of childhood disease (lower-limb deformities and short stature) as well as ongoing disease manifestations."
+      },
+      {
+        "src": "S3",
+        "quote": "X-linked hypophosphatemia (XLH) is a rare, hereditary, progressive musculoskeletal disease that often causes pain and short stature, as well as decreased physical function, mobility, and quality of life."
+      },
+      {
+        "src": "S3",
+        "quote": "Dental abscesses and caries, which may result from defects in enamel, dentin, and cementum, are also common in children with XLH ( and )."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "X-linked hypophosphatemia (XLH) is the most common inherited type of rickets and soft bones. A faulty PHEX gene on the X chromosome causes too much of a hormone called fibroblast growth factor 23 (FGF23). This hormone makes the kidneys lose phosphate in urine and blocks the active form of vitamin D. As a result, blood phosphate levels stay low, which harms bone and tooth hardening. The condition is passed down in an X-linked dominant way. It is believed to affect everyone who inherits the gene, but how bad the symptoms are varies from person to person, even within the same family. Some studies suggest boys may have more severe symptoms, possibly because of how the X chromosome is switched off.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "X-linked hypophosphatemic rickets (XLH) is the commonest inherited form of rickets. It is caused by an impaired regulation of fibroblast growth factor 23 (FGF23) due to a PHEX gene mutation, which leads to reduced tubular reabsorption of phosphate and renal 1α-hydroxylase activity and increased renal 24-hydroxylase activity."
+        },
+        {
+          "src": "S3",
+          "quote": "XLH is inherited in an X-linked dominant pattern and is thought to be 100% penetrant; however, the intensity of clinical manifestations varies. Some studies have found a nonsignificant trend toward more serious manifestations in males compared with females, potentially due to X-inactivation."
+        },
+        {
+          "src": "S3",
+          "quote": "Elevated FGF23 causes renal phosphate wasting, decreased production of serum 1,25-dihydroxyvitamin D, and increased metabolism of 1,25-dihydroxyvitamin D, leading to hypophosphatemia."
+        }
+      ]
+    },
+    {
+      "text": "The biochemical signature is low fasting serum phosphate with renal phosphate wasting, normal calcium, normal parathyroid hormone and normal 25-hydroxyvitamin D, with an inappropriately low or normal level of 1,25-dihydroxyvitamin D and an elevated or inappropriately normal FGF23. Alkaline phosphatase is often raised in children. Serum phosphate is age-dependent and fluctuates with meals, so a single normal result does not exclude the diagnosis; fasting samples and age-specific reference ranges are needed. Between 20% and 30% of cases are spontaneous, so there may be no family history.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hypophosphatemia associated with renal phosphate wasting, normal serum levels of calcium, parathyroid hormone, and 25-hydroxyvitamin D represents the main biochemical sign in affected patients."
+        },
+        {
+          "src": "S3",
+          "quote": "The main biochemical features of XLH are low fasting serum phosphorus levels, inappropriately low or normal 1,25-dihydroxyvitamin D levels, reduced ratio of tubular maximum reabsorption of phosphate to glomerular filtration rate, and elevated or inappropriately normal serum FGF23 levels."
+        },
+        {
+          "src": "S3",
+          "quote": "Between 20% and 30% of cases are considered spontaneous and therefore have no family history."
+        },
+        {
+          "src": "S3",
+          "quote": "Fasting serum phosphorus levels should be monitored, given that normal ranges of postprandial phosphorus levels will sometimes be exhibited."
+        },
+        {
+          "src": "S3",
+          "quote": "Importantly, normal serum phosphorus range varies with age, as children have higher serum phosphorus levels than adults."
+        },
+        {
+          "src": "S3",
+          "quote": "Clinical laboratories do not always report age-specific phosphorus ranges, which can contribute to delayed or incorrect diagnoses."
+        },
+        {
+          "src": "S3",
+          "quote": "ALP is elevated in pediatric patients but may be elevated or normal in adult patients."
+        }
+      ]
+    },
+    {
+      "text": "In children the principal problems are rickets and osteomalacia, lower-limb bowing, disproportionate short stature, bone and joint pain, a waddling gait, dental abscesses and caries, and occasionally craniosynostosis with raised intracranial pressure, Chiari malformation and hearing loss. In a survey of 90 paediatric patients, 72% had tibial and/or fibular bowing, 63% femoral bowing, 32% knock-knees and 80% short stature. In adults the disease persists: osteomalacia causes bone pain and pseudofractures (between 45% and 60% of adults have fractures or pseudofractures), enthesopathy (mineralisation where tendons attach to bone) affects 30-45% of those under 30 and 100% of those over 30, early osteoarthritis occurs in 55% of those under 30, and spinal stenosis develops in 2-5% of patients. Recurrent dental abscesses are reported in 40-55% of adults.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In a survey including 90 pediatric patients, bowing was reported in the tibia and/or fibula in 65 (72%), femur in 57 (63%), and genu valgum in 29 (32%), and short stature was reported in 72 (80%) children."
+        },
+        {
+          "src": "S3",
+          "quote": "Between 45% and 60% of adult XLH patients have fractures or pseudofractures."
+        },
+        {
+          "src": "S3",
+          "quote": "Enthesopathy occurs in 30% to 45% of patients younger than 30 years and 100% of patients older than 30 years; it commonly occurs at the spine, hips, or ankles and contributes to progressive joint pain and stiffness ( and)."
+        },
+        {
+          "src": "S3",
+          "quote": "Degenerative arthropathy or osteoarthritis occurs in 55% of patients younger than 30 years, likely as a consequence of ongoing weight-bearing on misaligned joints, and likely contributes to stiffness and joint pain."
+        },
+        {
+          "src": "S3",
+          "quote": "Between 2% and 5% of patients with XLH develop spinal stenosis, which can result in spinal cord compression, and consequently, muscle weakness and pain."
+        },
+        {
+          "src": "S3",
+          "quote": "As in children, adults with XLH often have recurrent dental abscesses, reported in 40% to 55% of patients."
+        },
+        {
+          "src": "S3",
+          "quote": "The principal manifestations of XLH in children are rickets and osteomalacia, which lead to lower-extremity deformity and diminished height ( and )."
+        },
+        {
+          "src": "S3",
+          "quote": "Children with XLH often have a defective gait and/or leg-length abnormalities and an unusual gait or way of walking/running, and approximately 40% of children with XLH eventually require surgery to correct bone deformities."
+        },
+        {
+          "src": "S3",
+          "quote": "Dental abscesses and caries, which may result from defects in enamel, dentin, and cementum, are also common in children with XLH ( and )."
+        },
+        {
+          "src": "S3",
+          "quote": "Children with XLH may also exhibit cranial abnormalities, such as craniosynostosis, Chiari malformations, and syringomyelia, which may lead to headache, vertigo, and intracranial hypertension."
+        },
+        {
+          "src": "S3",
+          "quote": "Hearing loss is typically sensorineural or conductive but may occur because of osteosclerosis and thickening of the petrous bone."
+        },
+        {
+          "src": "S3",
+          "quote": "Notably, osteomalacia, which persists into adolescence and adulthood as a result of chronic hypophosphatemia, has been associated with bone pain (reported in 45% of patients) and an increased risk of pseudofractures."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common inherited rickets",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "X-linked hypophosphatemic rickets (XLH) is the commonest inherited form of rickets."
+        },
+        {
+          "src": "S3",
+          "quote": "XLH is the most common form of heritable hypophosphatemic rickets, with an estimated incidence of 1 per 20 000 to 25 000 live births and a reported prevalence ranging from 1 in 20 000 to 1 in 60 000 individuals."
+        }
+      ],
+      "value": "1 in 20,000 to 25,000 live births"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: PHEX."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked dominant."
+        }
+      ],
+      "value": "PHEX gene, X-linked dominant"
+    },
+    {
+      "text": "Kidney phosphate wasting",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal phosphate wasting: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80 to 99% of people"
+    },
+    {
+      "text": "Dental abscesses",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As in children, adults with XLH often have recurrent dental abscesses, reported in 40% to 55% of patients."
+        }
+      ],
+      "value": "40 to 55% of adults"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the PHEX gene on the X chromosome means the body cannot control the hormone FGF23, so too much is made.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "X-linked hypophosphatemia (XLH) is a rare genetic musculoskeletal disease caused by loss of function mutations in the phosphate-regulating endopeptidase homolog X-linked ( PHEX ) gene that leads to excess serum levels of the phosphate-regulating hormone fibroblast growth factor 23 (FGF23)."
+        }
+      ]
+    },
+    {
+      "text": "High FGF23 tells the kidney to dump phosphate into the urine and stops the kidney making the active form of vitamin D that helps the gut absorb phosphate.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Elevated FGF23 causes renal phosphate wasting, decreased production of serum 1,25-dihydroxyvitamin D, and increased metabolism of 1,25-dihydroxyvitamin D, leading to hypophosphatemia."
+        }
+      ]
+    },
+    {
+      "text": "Blood phosphate stays low, so the soft, newly formed part of bone (osteoid) does not harden properly.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Chronic hypophosphatemia causes impaired mineralization of the bone matrix and results in rickets and osteomalacia."
+        }
+      ]
+    },
+    {
+      "text": "After the growth plates close, the same problem in adult bone is called osteomalacia: bones stay soft, pain develops, and small cracks (pseudofractures) can appear.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Rickets occurs only with open metaphyses, but osteomalacia typically persists throughout life."
+        },
+        {
+          "src": "S3",
+          "quote": "Pseudofractures (also called Looser zones) are focal regions of lucency extending through the cortices."
+        },
+        {
+          "src": "S3",
+          "quote": "osteomalacia, which persists into adolescence and adulthood as a result of chronic hypophosphatemia, has been associated with bone pain (reported in 45% of patients) and an increased risk of pseudofractures."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth the baby is usually normal, because phosphate levels in the womb are not affected. Signs typically appear after about 6 months of age, when phosphate excretion rises and the baby starts to bear weight.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Animal models indicate normophosphatemia in utero, and manifestations of XLH are not typically evident at birth. Studies demonstrate that phosphate excretion is significantly lower in neonates than in 3- and 6-month-old infants, possibly explaining the typical presentation of XLH after age 6 months."
+        },
+        {
+          "src": "S9",
+          "quote": "Rickets, lower limb bowing, and slow growth rate typically appear in the first 2 years of life, especially after weight bearing begins, whereas other manifestations may become apparent later."
+        }
+      ],
+      "age": "Infancy (around 6 months)",
+      "title": "First signs"
+    },
+    {
+      "text": "In the first two years, rickets, lower-limb bowing and slow growth typically appear, especially once the child starts walking. Delayed standing and walking are common.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Rickets, lower limb bowing, and slow growth rate typically appear in the first 2 years of life, especially after weight bearing begins, whereas other manifestations may become apparent later."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed ability to stand: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed ability to walk: Frequent (79-30%)."
+        }
+      ],
+      "age": "First 2 years",
+      "title": "Bowing and slow growth"
+    },
+    {
+      "text": "During childhood, short stature, bone and joint pain, dental abscesses and caries, and occasionally craniosynostosis, hearing loss and muscle weakness become apparent. Hearing loss has been reported as early as age 11.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dental abscesses and caries, which may result from defects in enamel, dentin, and cementum, are also common in children with XLH ( and )."
+        },
+        {
+          "src": "S3",
+          "quote": "The prevalence of hearing loss varies—16% to 76% depending on age and cohort selection criteria—and it has been reported as early as age 11 years."
+        },
+        {
+          "src": "S1",
+          "quote": "Craniosynostosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S3",
+          "quote": "In a survey including 90 pediatric patients, bowing was reported in the tibia and/or fibula in 65 (72%), femur in 57 (63%), and genu valgum in 29 (32%), and short stature was reported in 72 (80%) children."
+        },
+        {
+          "src": "S3",
+          "quote": "a recent survey including 90 pediatric patients found that nearly all the children (80%) reported having experienced bone or joint pain, 38% reported restricted range of motion, and 30% reported muscle weakness."
+        },
+        {
+          "src": "S3",
+          "quote": "Hearing loss is typically sensorineural or conductive but may occur because of osteosclerosis and thickening of the petrous bone."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Pain, teeth and hearing"
+    },
+    {
+      "text": "In adolescence, the psychological burden increases and adherence to treatment can fall. Some young people experience a 'honeymoon' phase with fewer musculoskeletal problems, during which treatment is sometimes stopped.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "During adolescence, the psychological burden increases, which may contribute to poor adherence and lack of follow-up."
+        },
+        {
+          "src": "S7",
+          "quote": "Following growth plate closure, a part of adolescent and young adult patients continue to experience debilitating symptoms while others may experience a “honeymoon” phase (similar to other metabolic bone diseases) with fewer musculoskeletal problems (except dental manifestations)."
+        },
+        {
+          "src": "S7",
+          "quote": "During this phase, conventional therapy with phosphate supplements and active vitamin D analogues is often stopped, because subjective and skeletal benefits are thought to be lacking."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    },
+    {
+      "text": "In adulthood, bone and joint pain, osteomalacia-related fractures and pseudofractures, early osteoarthritis, enthesopathy, muscle weakness, hearing loss and dental problems are common and tend to progress with age. Even milder forms usually bring symptoms in the third or fourth decade.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In adulthood, patients may still be symptomatic with bone and joint pain, osteomalacia-related fractures or pseudofractures, precocious osteoarthrosis, enthesopathy, muscle weakness and severe dental anomalies."
+        },
+        {
+          "src": "S7",
+          "quote": "Nevertheless, even adults with milder forms usually develop symptoms in their third or fourth decade, which may include bone and joint pain, fatigue, enthesopathy (commonly involving the hips and anterior spinal ligament), pseudofractures, dental complications and early osteoarthritis."
+        },
+        {
+          "src": "S9",
+          "quote": "During adulthood, bone and joint pain, osteomalacia-related fractures or pseudofractures, early osteoarthrosis, enthesopathy, muscle weakness, hearing loss, and/or severe dental anomalies are common."
+        },
+        {
+          "src": "S3",
+          "quote": "XLH is a lifelong progressive disease, and adults suffer from both the consequences of childhood disease (lower-limb deformities and short stature) as well as ongoing disease manifestations."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adult symptoms"
+    }
+  ],
+  "body": [
+    {
+      "text": "Where tendons and ligaments attach to bone, abnormal mineralisation (enthesopathy) can form spurs, causing stiffness and pain, especially at the spine, hips and ankles. It is very common in adults over 30.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Enthesopathy, or mineralization of tendon or ligament insertion sites, often begins to manifest in the second and third decade."
+        },
+        {
+          "src": "S3",
+          "quote": "Enthesopathy occurs in 30% to 45% of patients younger than 30 years and 100% of patients older than 30 years; it commonly occurs at the spine, hips, or ankles and contributes to progressive joint pain and stiffness ( and)."
+        },
+        {
+          "src": "S10",
+          "quote": "The developing spurs (enthesophytes) can then cause joint stiffness and pain (enthesopathy), which often affects patients with XLH."
+        }
+      ],
+      "part": "Tendon and ligament attachments",
+      "name": "Enthesopathy"
+    },
+    {
+      "text": "Teeth have defects in the enamel, dentin and cementum, making them porous and prone to bacterial invasion. Dental abscesses can appear spontaneously, without obvious decay, and caries are common. In adults, recurrent abscesses are reported in 40-55% of patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dental abscesses and caries, which may result from defects in enamel, dentin, and cementum, are also common in children with XLH ( and )."
+        },
+        {
+          "src": "S10",
+          "quote": "The porous nature of dentin in children with XLH makes their teeth prone to bacterial invasion, abscesses, and necrosis, which often occur “spontaneously” in the absence of previous damage."
+        },
+        {
+          "src": "S3",
+          "quote": "As in children, adults with XLH often have recurrent dental abscesses, reported in 40% to 55% of patients."
+        }
+      ],
+      "part": "Teeth and mouth",
+      "name": "Dental abscesses and caries"
+    },
+    {
+      "text": "The skull can be affected: craniosynostosis (early fusion of the skull bones) occurs in some children and can be associated with raised intracranial pressure, Chiari malformation and syringomyelia. Hearing loss, usually sensorineural or conductive, is reported in 16-76% of people depending on the study, and can be present from around age 11.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Children with XLH may also exhibit cranial abnormalities, such as craniosynostosis, Chiari malformations, and syringomyelia, which may lead to headache, vertigo, and intracranial hypertension."
+        },
+        {
+          "src": "S3",
+          "quote": "Hearing loss is typically sensorineural or conductive but may occur because of osteosclerosis and thickening of the petrous bone. The prevalence of hearing loss varies—16% to 76% depending on age and cohort selection criteria—and it has been reported as early as age 11 years."
+        }
+      ],
+      "part": "Skull and ears",
+      "name": "Skull and hearing"
+    },
+    {
+      "text": "Muscle weakness and pain are common. This is likely due to low phosphate levels in the muscles and less movement caused by leg shape changes. In a group of patients aged 6 to 60, 22 of the 34 who had confirmed PHEX gene changes had lower muscle density and function in their lower legs compared to healthy people.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In a mixed pediatric and adult group (age 6-60 years) of patients with hypophosphatemic rickets, 22 of 34 with confirmed PHEX mutations, lower-leg muscle density and function were lower than in healthy controls."
+        },
+        {
+          "src": "S1",
+          "quote": "Muscle weakness: Occasional (29-5%)."
+        },
+        {
+          "src": "S3",
+          "quote": "In addition, patients with XLH experience decreased range of motion and muscle weakness likely due to muscle phosphate depletion and/or decreased physical activity associated with lower-limb deformity."
+        },
+        {
+          "src": "S3",
+          "quote": "In a survey including 232 adults with XLH, 80% reported bone or joint pain and 63% reported muscle pain, with 67% using pain medication at least once per week. Joint stiffness and muscle weakness were reported in 91% and 60% of patients, respectively."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle weakness"
+    },
+    {
+      "text": "The kidneys can be affected, mainly as a result of long-term conventional therapy: calcium can build up in the kidney (nephrocalcinosis) or form stones (nephrolithiasis). Nephrocalcinosis has not been reported in untreated patients and is widely considered a consequence of conventional therapy.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Nephrocalcinosis has not been reported in untreated XLH patients and is widely considered to be a result of conventional therapy associated with active vitamin D dosage."
+        },
+        {
+          "src": "S1",
+          "quote": "Nephrocalcinosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "long-term conventional treatment with active vitamin D metabolites and oral inorganic phosphate salts may cause endocrinological complications such as secondary or tertiary hyperparathyroidism, and adverse events in kidney as hypercalciuria, nephrocalcinosis, and nephrolithiasis."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney calcification (mainly from treatment)"
+    }
+  ],
+  "checks": [
+    {
+      "text": "25-hydroxyvitamin D level: at least once a year for all patients, because vitamin D deficiency is common.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "25 OH vitamin D Annually (all patients)"
+        },
+        {
+          "src": "S7",
+          "quote": "we recommend monitoring of 25(OH)D at least every twelve months, especially during the winter time, regardless of whether the patient receives medical treatment or not."
+        },
+        {
+          "src": "S7",
+          "quote": "because vitamin D deficiency is common in Belgium and even more common in XLH patients"
+        }
+      ],
+      "organ": "Blood",
+      "test": "25-hydroxyvitamin D",
+      "who": "All ages",
+      "start": "From diagnosis",
+      "repeat": "Annually"
+    },
+    {
+      "text": "Dental examination: at least twice a year for all patients after teeth have erupted.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Patients should have at least twice-yearly dental examinations after tooth eruption, orthodontic evaluation around age 12 years, and an extended dental evaluation with transition to adult-centered care"
+        },
+        {
+          "src": "S3",
+          "quote": "Dental Every 6 mo (all patients)"
+        }
+      ],
+      "organ": "Mouth",
+      "test": "Dental examination",
+      "who": "All ages after tooth eruption",
+      "start": "After tooth eruption",
+      "repeat": "Every 6 months"
+    },
+    {
+      "text": "Renal ultrasound: at baseline and then every 1-2 years in treated patients, to look for nephrocalcinosis or stones.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Renal ultrasonography Every 1-2 y (treated patients)"
+        },
+        {
+          "src": "S7",
+          "quote": "Renal ultrasound (baseline + repeat every 1-2 years during follow-up)"
+        },
+        {
+          "src": "S7",
+          "quote": "Renal ultrasound can be used without radiation harm, to investigate the presence and/or severity of nephrocalcinosis and nephrolithiasis, although this requires an experienced operator."
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Renal ultrasound",
+      "who": "Treated patients",
+      "start": "At diagnosis",
+      "repeat": "Every 1-2 years"
+    },
+    {
+      "text": "X-rays of the legs and wrists: at diagnosis and about 6 months after starting treatment, then every 1-2 years during growth in children; in adults, hip and femur films at baseline and as needed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Evaluations should include repeat knee and/or wrist radiographs at diagnosis and approximately 6 months after therapy initiation and every 1 to 2 years throughout growth."
+        },
+        {
+          "src": "S3",
+          "quote": "In adults, we recommend hip and femur films at baseline to evaluate for subtrochanteric or femur fractures and to monitor fracture healing; these should be repeated as clinically indicated every 1 to 2 years after therapy commences or with increased pain (see )."
+        }
+      ],
+      "organ": "Bones",
+      "test": "X-rays of legs and wrists",
+      "who": "Children and adults",
+      "start": "At diagnosis",
+      "repeat": "Every 1-2 years (children); as clinically indicated (adults)"
+    },
+    {
+      "text": "Blood pressure should be checked every 6 months for all patients, because high blood pressure is more common in XLH and can be worsened by phosphate supplements.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Blood pressure Every 6 mo (all patients)"
+        },
+        {
+          "src": "S7",
+          "quote": "Extraskeletal complications include hearing loss, symptomatic Chiari malformations, arterial hypertension [(possibly induced by oral phosphate supplements]."
+        },
+        {
+          "src": "S7",
+          "quote": "Given the increased prevalence of arterial hypertension, overweight, obesity and metabolic syndrome in XLH, weight management and cardiovascular prevention should be an integral part of care."
+        }
+      ],
+      "organ": "Heart and blood vessels",
+      "test": "Blood pressure",
+      "who": "All ages",
+      "start": "From diagnosis",
+      "repeat": "Every 6 months"
+    },
+    {
+      "text": "Hearing test: as needed from age 8, or when symptoms appear.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hearing As needed (age > 8 y)"
+        }
+      ],
+      "organ": "Ears",
+      "test": "Hearing assessment",
+      "who": "From age 8",
+      "start": "Age 8 or when symptoms",
+      "repeat": "As needed"
+    },
+    {
+      "text": "Craniofacial examination for signs of craniosynostosis: annually in children under 5.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Craniofacial examination for signs of craniosynostosis Annually (age < 5 y)"
+        }
+      ],
+      "organ": "Skull",
+      "test": "Craniofacial examination",
+      "who": "Children under 5",
+      "start": "From diagnosis",
+      "repeat": "Annually (under 5)"
+    },
+    {
+      "text": "Genetic counselling: at diagnosis, during transition to adult care, and during family planning.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinical genetics and/or genetics counseling At diagnosis, during transition to adult care, and during family planning"
+        }
+      ],
+      "organ": "Family",
+      "test": "Genetic counselling",
+      "who": "All ages",
+      "start": "At diagnosis",
+      "repeat": "At diagnosis, transition, and family planning"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "In the first months of life, phosphate and alkaline phosphatase may be normal, so very young babies can be missed. FGF23 levels can be measured but the tests are not standardised and results should be interpreted cautiously; FGF23 measurement is not recommended for routine follow-up.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "During the first months of life, plasma phosphate and ALP may be normal in XLH."
+        },
+        {
+          "src": "S7",
+          "quote": "standardization and harmonization of FGF23 assays remain lacking, and results should always be interpreted cautiously."
+        },
+        {
+          "src": "S7",
+          "quote": "Burosumab therapy (see Burosumab below) may cause analytical interference with certain FGF23 assays, but FGF23 measurements are not recommended during the follow-up of XLH patients (see Burosumab below)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Autosomal dominant hypophosphatemic rickets (ADHR) is caused by a change in the FGF23 gene, so FGF23 is high. It can be milder, it may start in adulthood, and symptoms can come and go with iron levels, for example during menstruation or pregnancy. In some families it can be hard to tell ADHR apart from XLH.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Notably, it may be difficult to distinguish autosomal- and X-linked dominant inheritance in certain families."
+        },
+        {
+          "src": "S7",
+          "quote": "Since iron deficiency increases FGF23 expression, this gene-environment interaction explains why adult-onset ADHR may be unmasked by iron deficiency and may be cured with (oral) iron supplements alone (–)."
+        },
+        {
+          "src": "S7",
+          "quote": "Symptoms may wax and wane in parallel with iron loss during e.g. menstruation or pregnancy."
+        },
+        {
+          "src": "S7",
+          "quote": "ADHR is caused by specific mutations in the FGF23 gene (mostly involving amino acid residues R176 and R179), making the intact (biologically active) hormone resistant to cleavage."
+        },
+        {
+          "src": "S7",
+          "quote": "ADHR ( FGF23 ) Variably FGF23↑ associated with iron deficiency May be milder, no rickets in adult-onset forms"
+        }
+      ],
+      "name": "Autosomal dominant hypophosphatemic rickets"
+    },
+    {
+      "text": "Hereditary hypophosphatemic rickets with hypercalciuria (HHRH) and related conditions also cause phosphate wasting but with high calcium in the urine, high-normal or high 1,25-dihydroxyvitamin D, and low parathyroid hormone, which points away from XLH. Kidney stones are prominent.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "However, osteopenia/low bone mineral density, hypercalciuria, high-normal to elevated 1,25(OH) 2 D and low PTH point to the diagnosis of HHRH/NPHLOP."
+        },
+        {
+          "src": "S7",
+          "quote": "HHRH, NPHLOP1/2 ( SLC34A3, SLC34A1, SLC9A3R1 ) FGF23↑, 1,25(OH) 2 D↑, (Ca=↑), PTH↓, calciuria↑ Osteopenia, fractures Rickets and/or osteoporosis, prominent nephrocalcinosis/nephrolithiasis"
+        }
+      ],
+      "name": "HHRH and related phosphate-wasting conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Oral phosphate salts, given several times a day, replace the phosphate the kidney wastes. They can improve rickets and growth, especially when started before the first birthday, but they do not fix the underlying problem and phosphate levels fall between doses. Side effects include diarrhoea, tummy pain, a bitter taste, and the sodium or potassium in the solution can raise blood pressure or potassium levels. Phosphate should not be taken with milk because it binds calcium.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Early management (ie, beginning when patients are age < 1 year) with conventional therapy can improve rickets and osteomalacia, decrease lower leg deformity, and improve growth."
+        },
+        {
+          "src": "S3",
+          "quote": "After oral administration of phosphate, serum levels increase rapidly but return to baseline within 1.5 hours; therefore, phosphate should be administered frequently—potentially as often as 4 to 6 times per day."
+        },
+        {
+          "src": "S7",
+          "quote": "Side effects of oral phosphate include diarrhea, abdominal pain, bloating and secondary hyperparathyroidism."
+        },
+        {
+          "src": "S7",
+          "quote": "the high sodium and/or potassium load of phosphate supplements may predispose to arterial hypertension and/or hyperkaliemia, respectively. Phosphate complexes with calcium, therefore intake with milk should be avoided."
+        },
+        {
+          "src": "S3",
+          "quote": "Although this management approach aims to counteract the downstream effects of excess FGF23, it may not correct the underlying pathogenesis or normalize fasting serum phosphorus."
+        },
+        {
+          "src": "S3",
+          "quote": "tolerability issues (which, in our experience, include diarrhea, abdominal pain, and bitter taste)"
+        }
+      ],
+      "name": "Oral phosphate salts",
+      "use": "Part of conventional therapy to replace wasted phosphate",
+      "watch": "Diarrhoea, abdominal pain, bitter taste, high blood pressure, high potassium, and it must not be taken with milk.",
+      "standing": "In use"
+    },
+    {
+      "text": "Active vitamin D analogues (such as calcitriol or alfacalcidol) help the gut absorb phosphate and are given with phosphate. They are titrated to keep parathyroid hormone in the normal range. Too much can cause high calcium in the blood and urine, kidney stones, and rarely high blood calcium. Conventional therapy as a whole is associated with secondary hyperparathyroidism and nephrocalcinosis, and it can actually raise FGF23 levels further.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Conventional therapy in XLH consists of combination therapy with phosphate and active vitamin D analogs (preferably alfacalcidol, which has a wider therapeutic range and longer half-life than calcitriol and is available in liquid form for children)."
+        },
+        {
+          "src": "S7",
+          "quote": "excessive vitamin D doses should be avoided due to risks of hypercalciuria, kidney stone formation and (rarely) hypercalcemia."
+        },
+        {
+          "src": "S2",
+          "quote": "long-term conventional treatment with active vitamin D metabolites and oral inorganic phosphate salts may cause endocrinological complications such as secondary or tertiary hyperparathyroidism, and adverse events in kidney as hypercalciuria, nephrocalcinosis, and nephrolithiasis."
+        },
+        {
+          "src": "S22",
+          "quote": "Treating XLH with phosphate and calcitriol was associated with concurrent increases in circulating FGF23 concentrations, which may diminish therapeutic effect or contribute to complications of therapy."
+        },
+        {
+          "src": "S7",
+          "quote": "Active vitamin D analogs should be titrated to maintain PTH within the normal range but also to avoid hypercalcemia, hypercalciuria and kidney stone formation."
+        },
+        {
+          "src": "S7",
+          "quote": "Conventional treatment regimens with phosphate and vitamin D analogs improve intestinal phosphate absorption and paradoxically stimulate further FGF23 increases."
+        }
+      ],
+      "name": "Active vitamin D analogues (calcitriol, alfacalcidol)",
+      "use": "Part of conventional therapy to improve phosphate absorption and control parathyroid hormone",
+      "watch": "High calcium in blood or urine, kidney stones, secondary hyperparathyroidism, and it can raise FGF23.",
+      "standing": "In use"
+    },
+    {
+      "text": "KK8123 is a new drug being tested in a first-in-human phase 1/2 study in adults with X-linked hypophosphatemia. It is not yet approved.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "A First-in-human Study of KK8123 in Adults With X-linked Hypophosphatemia. Status: RECRUITING. Phase: PHASE1/PHASE2. Tests: KK8123. Ages: 18 Years to 65 Years. A first-in-human study of KK8123 in adults with X-linked hypophosphatemia."
+        }
+      ],
+      "name": "KK8123",
+      "use": "Being studied as a new treatment for XLH in adults",
+      "watch": "Early-stage trial; safety and effectiveness not yet established.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Burosumab (Crysvita) is a medicine that blocks a hormone called FGF23. It is approved to treat X-linked hypophosphatemia in adults and children from 6 months of age.",
+      "evidence": [
+        {
+          "src": "S35",
+          "quote": "CRYSVITA is a fibroblast growth factor 23 (FGF23) blocking antibody indicated for: The treatment of X-linked hypophosphatemia (XLH) in adult and pediatric patients 6 months of age and older."
+        },
+        {
+          "src": "S35",
+          "quote": "Hypersensitivity : Discontinue CRYSVITA if serious hypersensitivity reactions occur and initiate appropriate medical treatment. ( 5.1 ) Hyperphosphatemia and Risk of Nephrocalcinosis : For patients already taking CRYSVITA, dose interruption and/or dose reduction may be required based on a patient's serum phosphorus levels. ( 5.2 , 6.1 ) Hypercalcemia : Increases in serum calcium have been reported. Monitor serum calcium and parathyroid hormone levels in patients at high risk for hypercalcemia before and during treatment. ( 5.3 ) Injection Site Reactions : Administration of CRYSVITA may result in local injection site reactions. Discontinue CRYSVITA if severe injection site reactions occur and administer appropriate medical treatment. ( 5.4 , 6.1 )"
+        }
+      ],
+      "name": "Burosumab",
+      "use": "Treatment of X-linked hypophosphatemia",
+      "watch": "Serious hypersensitivity reactions, high blood phosphate, high blood calcium, and injection site reactions.",
+      "standing": "Approved"
+    }
+  ],
+  "family": [
+    {
+      "text": "There is no convincing evidence that boys are more severely affected than girls, although some studies suggest a trend toward more growth delay and more noticeable physical features in males, possibly because of how the X chromosome is switched off in females. Family members can be screened with a fasting blood phosphate and alkaline phosphatase test to find people who have not been diagnosed.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "There is no convincing evidence that males (who are X-chromosome hemizygous) are more severely affected clinically or biochemically (, , –),. However, there may be a tendency that, compared to girls and women, affected boys and men may display more growth delay as well as greater dysmorphic features such as larger head circumference, greater cranial height, shorter limbs and greater trunk length (–)."
+        },
+        {
+          "src": "S3",
+          "quote": "Family members of affected patients can be screened for XLH by testing fasting serum phosphorus and ALP levels (ALP is elevated in pediatric patients, but may be elevated or normal in adult patients)."
+        },
+        {
+          "src": "S3",
+          "quote": "Some studies have found a nonsignificant trend toward more serious manifestations in males compared with females, potentially due to X-inactivation."
+        }
+      ],
+      "q": "Are boys more affected?"
+    }
+  ],
+  "living": [
+    {
+      "text": "School: Children may need liaison with school doctors about growth and hearing, and medication or physiotherapy may need to be given during school hours. The condition can affect sports participation, play and sleep. Encouraging participation in lower-impact sports is recommended.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In children, it might be necessary to liaise with school physicians to exchange information about e.g. growth and hearing problems, to ensure psychosocial wellbeing, and to ensure that medication or therapist care can be provided during school hours when necessary."
+        },
+        {
+          "src": "S9",
+          "quote": "The effect of XLH disease or management may influence a young person’s HRQoL related to sports participation and activity, as well as sleep, play, and school."
+        },
+        {
+          "src": "S7",
+          "quote": "Participation in leisure or professional sport activities is encouraged, with an emphasis on sports with lower risk of trauma."
+        }
+      ],
+      "title": "School and daily life"
+    },
+    {
+      "text": "In adulthood, pain, stiffness and reduced mobility can affect the ability to work and lead to social isolation. A survey of 232 adults found 80% reported bone or joint pain, 91% joint stiffness and 60% muscle weakness. Physical function scores were notably worse than the general population. Transition to adult care is important to avoid gaps in treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In our experience, these symptoms can result in functional disability that affects the ability to work and contributes to diminished quality of life (QoL), including social isolation."
+        },
+        {
+          "src": "S3",
+          "quote": "In a survey including 232 adults with XLH, 80% reported bone or joint pain and 63% reported muscle pain, with 67% using pain medication at least once per week. Joint stiffness and muscle weakness were reported in 91% and 60% of patients, respectively."
+        },
+        {
+          "src": "S9",
+          "quote": "HCT programs aim to reduce patient loss to follow-up and improve the quality of care through structured guidance provided to AYAs and their caregivers."
+        },
+        {
+          "src": "S3",
+          "quote": "The Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) physical function domain score was notably worse compared with the population normative score of (40.8 vs 15.4), and the SF-10v2 physical component summary score was reduced to 37.0, at greater than 1 SD below the normal of 50."
+        }
+      ],
+      "title": "Work and mobility"
+    },
+    {
+      "text": "Depression and anxiety are not uncommon in adults, and the psychological burden increases in adolescence. Screening for depression is recommended as part of regular follow-up. Caregivers, especially parents of affected children, can also feel a significant burden.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite low levels of depression reported for adults with XLH in existing studies, in our experience, depression and anxiety are not uncommon."
+        },
+        {
+          "src": "S7",
+          "quote": "During adolescence, the psychological burden increases, which may contribute to poor adherence and lack of follow-up."
+        },
+        {
+          "src": "S3",
+          "quote": "Because patients may have functional deficiencies and chronic pain that can be a burden on caregivers and other family members, caregiver burden should also be assessed through careful questioning, particularly for affected parents caring for affected children."
+        },
+        {
+          "src": "S3",
+          "quote": "Every 1 to 2 years, we recommend annual, age-appropriate QoL measures, pain measures, and depression screening and prefer the SF-10, PROMIS Pediatric Self- and Proxy-Reported Health Measures, and Patient Health Questionnaire–9 depression module in pediatric patients and the PROMIS and WOMAC in adults."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Pregnancy: Hypophosphatemia may worsen during pregnancy, but most women give birth without problems. There is no clear evidence that treatment is needed solely for the mother's or baby's bone health, and there is no international consensus. Low phosphate in breast milk has been reported but no adverse effects on the baby have been seen. There may be overuse of caesarean sections for no good reason. Burosumab crosses the placenta in animal studies, and there are no data on its use in pregnant women; serum phosphate should be monitored throughout pregnancy if it is used.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Although hypophosphatemia may exacerbate during pregnancy, the available evidence doesn’t clearly support a need for medical treatment in pregnant XLH mothers, since most will give birth uneventfully."
+        },
+        {
+          "src": "S7",
+          "quote": "Low phosphate levels in breast milk of XLH mothers has been reported in case reports, but adverse clinical outcomes have not been reported."
+        },
+        {
+          "src": "S7",
+          "quote": "There is probably overuse of caesarean sections in this population, for no good reason."
+        },
+        {
+          "src": "S35",
+          "quote": "Serum phosphorus levels should be monitored throughout pregnancy [see Dosage and Administration (2.2) ]."
+        },
+        {
+          "src": "S7",
+          "quote": "Still, there is no international consensus on this topic."
+        },
+        {
+          "src": "S35",
+          "quote": "There are no available data on CRYSVITA use in pregnant women to inform a drug-associated risk of adverse developmental outcomes."
+        },
+        {
+          "src": "S35",
+          "quote": "Burosumab-twza was detected in serum from fetuses indicating transport across the placenta."
+        }
+      ],
+      "title": "Pregnancy and breastfeeding"
+    },
+    {
+      "text": "The disease is lifelong and progressive. Adults accumulate the consequences of childhood disease (short stature, leg deformity) and ongoing problems (osteomalacia, enthesopathy, osteoarthritis). Even milder forms usually bring symptoms in the third or fourth decade. Regular follow-up in adulthood is important to prevent loss to care.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "XLH is a lifelong progressive disease, and adults suffer from both the consequences of childhood disease (lower-limb deformities and short stature) as well as ongoing disease manifestations."
+        },
+        {
+          "src": "S7",
+          "quote": "Nevertheless, even adults with milder forms usually develop symptoms in their third or fourth decade, which may include bone and joint pain, fatigue, enthesopathy (commonly involving the hips and anterior spinal ligament), pseudofractures, dental complications and early osteoarthritis."
+        },
+        {
+          "src": "S9",
+          "quote": "HCT programs aim to reduce patient loss to follow-up and improve the quality of care through structured guidance provided to AYAs and their caregivers."
+        },
+        {
+          "src": "S5",
+          "quote": "In adulthood, patients may still be symptomatic with bone and joint pain, osteomalacia-related fractures or pseudofractures, precocious osteoarthrosis, enthesopathy, muscle weakness and severe dental anomalies."
+        }
+      ],
+      "title": "Getting older"
+    },
+    {
+      "text": "A healthy diet with sufficient calcium from dairy products is recommended, but calcium supplements are relatively contraindicated because of the risk of kidney stones. Smoking should be discouraged. Weight management and cardiovascular prevention are part of care because overweight, obesity and high blood pressure are more common in X-linked hypophosphatemia.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "A healthy diet with sufficient nutritional calcium intake from dairy products is recommended in XLH, in contrast to calcium supplements, which are relatively contraindicated due to increased risk of kidney stone formation."
+        },
+        {
+          "src": "S7",
+          "quote": "Smoking should strongly be discouraged. Given the increased prevalence of arterial hypertension, overweight, obesity and metabolic syndrome in XLH, weight management and cardiovascular prevention should be an integral part of care."
+        }
+      ],
+      "title": "Diet and lifestyle"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is burosumab first-line or second-line treatment?",
+      "a": {
+        "text": "In Europe, burosumab is licensed for children over 1 with radiographic evidence of bone disease, and the Belgian consensus suggests it may provide superior outcomes in children with severe or refractory symptoms compared to conventional therapy, implying it is used when conventional therapy is not enough.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "In children with severe or refractory symptoms, FGF23 inhibition using burosumab may provide superior outcomes compared to conventional medical therapy with phosphate supplements and active vitamin D analogues."
+          },
+          {
+            "src": "S4",
+            "quote": "In Europe, burosumab is licensed for use in pediatric patients older than 1 year who have XLH."
+          },
+          {
+            "src": "S3",
+            "quote": "in Europe for the management of XLH with radiographic evidence of bone disease in children age 1 year or older and in adolescents with growing skeletons."
+          }
+        ]
+      },
+      "b": {
+        "text": "In the United States, burosumab is approved for XLH from 6 months of age, and a trial registry describes it as now the standard paediatric treatment, suggesting it is used as first-line.",
+        "evidence": [
+          {
+            "src": "S35",
+            "quote": "CRYSVITA is a fibroblast growth factor 23 (FGF23) blocking antibody indicated for: The treatment of X-linked hypophosphatemia (XLH) in adult and pediatric patients 6 months of age and older."
+          },
+          {
+            "src": "S32",
+            "quote": "Burosumab (Crysvita, Kyowa Kirin) is now the standard paediatric treatment for XLH."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Should adults be treated?",
+      "a": {
+        "text": "Some guidelines say treatment should be considered in symptomatic adults, those undergoing surgery, and women during pregnancy and lactation, and that conventional therapy has incomplete efficacy and potential risks.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Treatment should be considered in symptomatic patients, patients undergoing orthopedic or dental surgery and women during pregnancy and lactation. Treatment with oral phosphate salts and active vitamin D analogs has incomplete efficacy and potential risks."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources note that in many adults, symptoms such as fatigue, low back pain, osteoarthritis, enthesopathy and spinal ligament calcifications do not respond to conventional therapy, and that there is a historic perception of therapeutic futility in adults, which has contributed to gaps in care.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "in many cases, symptoms of fatigue, low back pain, osteoarthritis, enthesopathy and spinal ligament calcifications may dominate, which generally do not respond to conventional therapy, nor does hearing loss."
+          },
+          {
+            "src": "S7",
+            "quote": "The historic perception of therapeutic futility in adults has probably contributed to the dearth of transitional care programs between pediatric and adult specialty care for XLH patients."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Are boys more severely affected than girls?",
+      "a": {
+        "text": "A few studies show a hint that boys may have more severe symptoms than girls. This difference is not statistically significant. It may be linked to how the X chromosome is switched off in cells.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Some studies have found a nonsignificant trend toward more serious manifestations in males compared with females, potentially due to X-inactivation."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources state there is no convincing evidence that males are more severely affected clinically or biochemically, and a large Chinese cohort found no significant sex differences.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "There is no convincing evidence that males (who are X-chromosome hemizygous) are more severely affected clinically or biochemically (, , –),. However, there may be a tendency that, compared to girls and women, affected boys and men may display more growth delay as well as greater dysmorphic features such as larger head circumference, greater cranial height, shorter limbs and greater trunk length (–)."
+          },
+          {
+            "src": "S25",
+            "quote": "No significant sex differences, as well as no phenotypic differences were identified between patients with putative truncating and non-truncating PHEX mutations."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the chance my other children or relatives are affected, and should they be tested?",
+        "Which blood tests and scans do we need, and how often?",
+        "Who will be on our care team, and how do we get a referral to a metabolic bone specialist?"
+      ]
+    },
+    {
+      "when": "Choosing treatment",
+      "qs": [
+        "What are the pros and cons of burosumab versus phosphate and vitamin D for my child?",
+        "What side effects should we watch for, and what blood tests will monitor them?",
+        "If we choose conventional therapy, how many times a day will the medicine need to be given, and what can we do to make it easier?"
+      ]
+    },
+    {
+      "when": "Planning ahead",
+      "qs": [
+        "What should we do if my child needs leg-straightening surgery, and how does the medicine affect healing?",
+        "How often should we see the dentist, and what should we do if a tooth abscess appears?",
+        "When should we start thinking about moving to an adult doctor, and what should we make sure is passed on?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The longer-term effects of burosumab on final height, lower-limb deformities and the need for surgery, fracture prevention, craniosynostosis, dental abnormalities, pain, mobility, quality of life and disability are not yet known. Long-term safety data on kidney health, including the risk of nephrocalcinosis and spinal stenosis, are still being collected in ongoing follow-up studies.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The longer-term effects of burosumab treatment on final height, lower-limb deformities (and effect on need for surgical intervention), fracture prevention, craniosynostosis, dental abnormalities, pain, mobility, QoL, and disability are not yet known."
+        },
+        {
+          "src": "S3",
+          "quote": "Long-term safety evaluations in adults and children with XLH will include overall renal health, the presence and/or progression of nephrocalcinosis and spinal stenosis, and pregnancy outcomes."
+        }
+      ]
+    },
+    {
+      "text": "The effects of blocking FGF23 on the skull (craniosynostosis) and on dental development are unknown. No data are available on whether burosumab prevents or reverses these problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "it has been proposed that cross-binding FGF23 with FGFR2 and FGFR3 at the cranial sutures contributes to craniosynostosis; however, the effect of blocking FGF23 on the skull is unknown."
+        },
+        {
+          "src": "S10",
+          "quote": "the effects of blocking FGF23 on dental development – of particular interest for treatment of patients with XLH – have not been reported at this stage."
+        }
+      ]
+    },
+    {
+      "text": "There are no published data comparing mobility, pain, fracture rate or quality of life in children with X-linked hypophosphatemia to age-matched healthy controls. The natural history of the disease and the long-term effectiveness of interventions are still being characterised in ongoing longitudinal studies.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There are unfortunately no published data for mobility, pain, fracture rate, or QoL measures in pediatric patients with XLH compared with age-matched healthy controls."
+        },
+        {
+          "src": "S9",
+          "quote": "Longitudinal studies are currently ongoing to characterize the natural history of XLH and long-term effectiveness of interventions both in pediatric and adult settings."
+        }
+      ]
+    },
+    {
+      "text": "It is not known whether the degree of FGF23 elevation correlates with disease severity in X-linked hypophosphatemia, and whether adjusting therapy to minimise FGF23 is warranted. The mechanisms by which PHEX mutations lead to elevated FGF23 remain poorly understood.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Because it is unknown whether the degree of FGF23 elevation correlates with disease severity in XLH, further study is needed to determine whether adjusting therapy to minimize effects on FGF23 concentration is warranted."
+        },
+        {
+          "src": "S10",
+          "quote": "The mechanisms by which PHEX mutations lead to elevated FGF23 levels remain poorly understood and have been attributed to increased expression and reduced degradation of FGF23."
+        }
+      ]
+    }
+  ]
+}

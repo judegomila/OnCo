@@ -1,0 +1,356 @@
+{
+  "orpha": "356",
+  "slug": "gerstmann-straussler-scheinker-syndrome",
+  "name": "Gerstmann-Straussler-Scheinker syndrome",
+  "synonyms": [
+    "Subacute spongiform encephalopathy, Gerstmann-Straussler type"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:356",
+      "url": "https://www.orpha.net/en/disease/detail/356",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Nonno 2016: Transmissibility of Gerstmann-Sträussler-Scheinker syndrome in rodent models: New insights into the molecular underpinnings of prion infectivity",
+      "url": "https://doi.org/10.1080/19336896.2016.1239686",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Ando 2016: [A case of Gerstmann-Sträussler-Scheinker disease presented with numbness in the lower extremities]",
+      "url": "https://doi.org/10.5692/clinicalneurol.cn-000747",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Arata 2006: Early clinical signs and imaging findings in Gerstmann-Sträussler-Scheinker syndrome (Pro102Leu)",
+      "url": "https://doi.org/10.1212/01.wnl.0000218211.85675.18",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Gerstmann-Straussler-Scheinker syndrome is an inherited prion disease. It starts in adulthood and can cause abnormal sensations and changes in speech.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Gerstmann-Sträussler-Scheinker disease (GSS) is an inherited prion disease associated with mutations in the prion protein gene."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adult."
+      },
+      {
+        "src": "S1",
+        "quote": "Dysesthesia: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Dysarthria: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The disease is characterised by a wide spectrum of clinical presentations. The most frequent signs are gait ataxia (unsteady walking), lower limb muscle weakness, and dysesthesia (abnormal sensations). Cognitive impairment is also very frequent, while dementia and dysarthria (slurred speech) are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gait ataxia: Very frequent (99-80%). Lower limb muscle weakness: Very frequent (99-80%). Dysesthesia: Very frequent (99-80%). Cognitive impairment: Very frequent (99-80%). Dementia: Frequent (79-30%). Dysarthria: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "In GSS, specific mutations in the PRNP gene are associated with the disease. The P102L mutation was first linked to the typical ataxic presentation, but rarer mutations at other codons and insertional mutations in the octapeptide repeat can also cause the disease. This genetic variation may contribute to the wide diversity in how the disease looks and progresses in different people.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A single mutation at codon 102 of the PRNP gene, resulting in an amino acid change from proline to leucine (P102L), was first linked to the typical ataxic presentation of GSS. GSS has later been associated with several rarer PrP mutations at codons 84, 105, 117, 131, 132, 133, 176, 187, 198, 202, 211, 212, 217, 218 and 226, and with insertional mutations in the octapeptide repeat."
+        },
+        {
+          "src": "S3",
+          "quote": "The variety of PrP mutations conceivably contributes to the widely recognized clinical and pathological diversity in GSS."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be challenging because the early symptoms are often subtle. In the P102L form, early signs include mild gait disturbance, abnormal sensations in the lower legs, and reduced reflexes. Brain scans (MRI) and EEG are often not prominent in the early stages, which can lead to a delay in diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "All patients showed mild gait disturbance, dysesthesia and hyporeflexia of the lower legs, and truncal ataxia, and 9 of 11 patients showed proximal leg muscle weakness during the early stage of the disease. Dementia was not a main symptom during the early stage. Brain MRI and EEG abnormalities were not prominent initially."
+        },
+        {
+          "src": "S4",
+          "quote": "Consequently, it led to diagnostic delay in GSS disease."
+        }
+      ]
+    },
+    {
+      "text": "GSS is a genuine prion disease, meaning it is transmissible. Recent studies using bank voles have shown that GSS cases with different mutations can be transmitted to these animals, producing distinct pathological phenotypes. This confirms that GSS is not just a non-transmissible proteinopathy, but a true prion disease with strain variation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In a recent study we inoculated bank voles with GSS cases associated with P102L, A117V and F198S mutations and found that they transmitted efficiently and produced distinct pathological phenotypes, irrespective of the presence of 21 kDa PrP res in the inoculum. This study demonstrates that GSS is a genuine prion disease characterized by both transmissibility and strain variation."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: PRNP."
+        }
+      ],
+      "value": "PRNP"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Most common early sign",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cerebellar symptom such as ataxic gait occurs as the initial manifestation in 90% of patients with GSS disease."
+        }
+      ],
+      "value": "Ataxic gait (90%)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Gerstmann-Straussler-Scheinker syndrome is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "GSS is an autosomal dominant disorder with a wide spectrum of clinical presentations including ataxia, spastic paraparesis, extrapyramidal signs, and dementia."
+        }
+      ]
+    },
+    {
+      "text": "This group of neurodegenerative diseases is caused by the misfolding of the prion protein.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This group of neurodegenerative diseases is caused by spontaneous or induced misfolding of cellular prion protein monomers (PrP C ) into insoluble and autocatalytically self-replicating prion protein aggregates (PrP Sc )."
+        }
+      ]
+    },
+    {
+      "text": "The misfolded protein builds up in the brain, forming plaques.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Common pathological denominators in GSS are cerebral PrP amyloid plaques and accumulation of misfolded PrP Sc conformers characterized by an atypical protease-resistant core of ∼8 kDa."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Adults: The disease usually starts in adulthood. Early signs are often mild, such as a slightly unsteady walk or tingling in the legs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        },
+        {
+          "src": "S5",
+          "quote": "All patients showed mild gait disturbance, dysesthesia and hyporeflexia of the lower legs, and truncal ataxia, and 9 of 11 patients showed proximal leg muscle weakness during the early stage of the disease."
+        }
+      ],
+      "age": "Adult",
+      "title": "Early stage"
+    },
+    {
+      "text": "As the disease progresses, walking becomes more difficult, and symptoms like slurred speech, muscle weakness, and changes in thinking or memory may appear.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gait ataxia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Lower limb muscle weakness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cognitive impairment: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dementia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysarthria: Frequent (79-30%)."
+        }
+      ],
+      "age": "Progression",
+      "title": "Later stage"
+    }
+  ],
+  "body": [
+    {
+      "text": "The disease causes plaques of misfolded protein to build up in the brain. This can lead to changes in thinking, memory, and personality (dementia).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Common pathological denominators in GSS are cerebral PrP amyloid plaques and accumulation of misfolded PrP Sc conformers characterized by an atypical protease-resistant core of ∼8 kDa."
+        },
+        {
+          "src": "S1",
+          "quote": "Cognitive impairment: Very frequent (99-80%). Dementia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "In GSS caused by the P102L change, the main damage is probably in the brain and spinal cord, not the cerebellum. People often have abnormal sensations and a loss of reflexes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "These studies suggested sites of pathology in GSS102, with the main lesions probably located in the cerebrum and the spinal cord (posterior horn and spinocerebellar tract) instead of the cerebellum."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysesthesia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Areflexia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Spinal cord",
+      "name": "Spinal cord"
+    },
+    {
+      "text": "GSS is linked to an unsteady walk, weak legs, and slurred speech.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gait ataxia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Lower limb muscle weakness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysarthria: Frequent (79-30%)."
+        }
+      ],
+      "part": "Muscles and movement",
+      "name": "Muscles and movement"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A change in the prion protein gene was found. The person was diagnosed with Gerstmann-Straussler-Scheinker disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "variation p102l prion protein gene mutation was detected. we diagnosed her with gerstmann-sträussler-scheinker (gss) disease."
+        }
+      ]
+    },
+    {
+      "text": "Brain scans and EEG tests were not clearly abnormal at first. A specialised scan called SPECT found problems in five patients early in the illness.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Brain MRI and EEG abnormalities were not prominent initially. SPECT (N-isopropyl-p-[(123)I]iodoamphetamine) analyzed by the three-dimensional stereotactic surface projection (SSP) method detected abnormalities in five patients early during the course of the illness."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be delayed when the clinical course is atypical. For example, one patient had numbness in her feet for six years before her thinking started to decline and she was diagnosed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Her initial symptom was numbness of lower limbs and cerebellar symptom gradually appeared during the course of disease. In addition, her cognitive function declined six years after the onset. This case presented atypical clinical course as described above. Consequently, it led to diagnostic delay in GSS disease."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern. This is not applicable.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        }
+      ],
+      "q": "Inheritance"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What are the most likely causes of my symptoms?",
+        "What tests do I need to confirm or rule out GSS?",
+        "How will the diagnosis affect my family?"
+      ]
+    },
+    {
+      "when": "After a diagnosis",
+      "qs": [
+        "What can I expect as the disease progresses?",
+        "Are there any treatments or therapies that can help with my symptoms?",
+        "Who can help me with planning for the future?"
+      ]
+    },
+    {
+      "when": "For family members",
+      "qs": [
+        "Should my children or siblings have genetic testing?",
+        "What are the chances of my children inheriting the gene change?",
+        "Is there a support group for families affected by GSS?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood why some people with the same gene change have different symptoms or how quickly the disease progresses. Other genetic or epigenetic factors may play a role.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Still, GSS is characterized by considerable heterogeneity in age at onset, disease duration, clinical manifestations and neuropathological phenotypes both between and within families, pointing to other genetic or epigenetic factors as additional drivers of phenotypic heterogeneity."
+        }
+      ]
+    },
+    {
+      "text": "The 3D shape of the infectious prion protein is not yet known. This is a major unmet need in the prion field.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The identification of the 3-dimensional structure of infectious PrP Sc conformers is one of the major unmet needs in the prion field."
+        }
+      ]
+    }
+  ]
+}

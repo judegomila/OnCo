@@ -1,0 +1,424 @@
+{
+  "orpha": "643",
+  "slug": "giant-axonal-neuropathy",
+  "name": "Giant axonal neuropathy",
+  "synonyms": [
+    "GAN"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:643",
+      "url": "https://www.orpha.net/en/disease/detail/643",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Sames 2014: Recommendations to enable drug development for inherited neuropathies: Charcot-Marie-Tooth and Giant Axonal Neuropathy",
+      "url": "https://doi.org/10.12688/f1000research.3751.2",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Kang 2016: A review of gigaxonin mutations in giant axonal neuropathy (GAN) and cancer",
+      "url": "https://doi.org/10.1007/s00439-016-1659-5",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Normendez-Martínez 2018: Two novel mutations in the GAN gene causing giant axonal neuropathy",
+      "url": "https://doi.org/10.1007/s12519-018-0140-z",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Ashrafi 2023: Expanding the genetic spectrum of giant axonal neuropathy: Two novel variants in Iranian families",
+      "url": "https://doi.org/10.1002/mgg3.2159",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Shirakaki 2022: Genetic Approaches for the Treatment of Giant Axonal Neuropathy",
+      "url": "https://doi.org/10.3390/jpm13010091",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Banik 2026: Identifying GAN mutations in three families with giant axonal neuropathy: a clinical study and literature review",
+      "url": "https://doi.org/10.1007/s10048-026-00961-9",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Bharucha-Goebel 2021: Giant axonal neuropathy: cross-sectional analysis of a large natural history cohort",
+      "url": "https://doi.org/10.1093/brain/awab179",
+      "kind": "study"
+    },
+    "S10": {
+      "label": "Tazir 2002: Genetic heterogeneity in giant axonal neuropathy: an Algerian family not linked to chromosome 16q24.1",
+      "url": "https://doi.org/10.1016/s0960-8966(02)00029-9",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Giant axonal neuropathy is a rare inherited condition that damages the nerves in the body and brain. It usually starts in early childhood and slowly gets worse, often affecting walking, muscles, and thinking.",
+    "evidence": [
+      {
+        "src": "S9",
+        "quote": "Giant axonal neuropathy (GAN) is an ultra-rare autosomal recessive, progressive neurodegenerative disease with early childhood onset that presents as a prominent sensorimotor neuropathy and commonly progresses to affect both the PNS and CNS."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Giant axonal neuropathy is an inherited condition that damages the peripheral and central nervous systems. It is caused by changes in the GAN gene, which means the body cannot make a working form of a protein called gigaxonin. This protein helps break down and recycle parts of nerve cells. Without it, these parts build up and form large swellings inside the nerves, which slowly damages them.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Giant axonal neuropathy (GAN) is an ultra-rare autosomal recessive, progressive neurodegenerative disease with early childhood onset that presents as a prominent sensorimotor neuropathy and commonly progresses to affect both the PNS and CNS."
+        },
+        {
+          "src": "S9",
+          "quote": "The disease is caused by biallelic mutations in the GAN gene located on 16q23.2, leading to loss of functional gigaxonin, a substrate specific ubiquitin ligase adapter protein necessary for the regulation of intermediate filament turnover."
+        },
+        {
+          "src": "S4",
+          "quote": "Mutations of the gene cause pre-neural filaments to accumulate and form giant axons resulting in the inhibition of neural cell signaling."
+        }
+      ]
+    },
+    {
+      "text": "The condition is passed down in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S5",
+          "quote": "Giant axonal neuropathy (GAN) is a rare neurodegenerative disease transmitted in an autosomal recessive mode."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms usually begin in infancy or early childhood. As the condition progresses, it can affect the brain and spinal cord. Many people with the condition need a wheelchair by their teenage years.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy."
+        },
+        {
+          "src": "S9",
+          "quote": "Giant axonal neuropathy (GAN) is an ultra-rare autosomal recessive, progressive neurodegenerative disease with early childhood onset that presents as a prominent sensorimotor neuropathy and commonly progresses to affect both the PNS and CNS."
+        },
+        {
+          "src": "S7",
+          "quote": "Most children become wheelchair-dependent in the second decade of life and typically die in the third decade from respiratory failure."
+        }
+      ]
+    },
+    {
+      "text": "A distinctive feature often seen in people with this condition is very curly or 'kinky' hair. However, not everyone with the condition has this feature. Diagnosis is usually confirmed with genetic testing.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Review of 63 previously reported cases of GAN indicated unique kinky hair, gait problem, hyporeflexia/areflexia, and sensory impairment were the most commonly reported clinical features."
+        },
+        {
+          "src": "S8",
+          "quote": "Kinky hair, which is a characteristic finding was absent in all of our patients."
+        },
+        {
+          "src": "S6",
+          "quote": "The molecular test confirms the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no cure for giant axonal neuropathy. Treatment focuses on managing symptoms and supporting the person's quality of life. This can include physical therapy, speech therapy, and occupational therapy. A gene therapy trial is currently underway to see if it can help treat the condition.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "GAN has no cure at this time."
+        },
+        {
+          "src": "S7",
+          "quote": "A combination of speech, occupation, and physical therapy is used by physicians to enhance physical and cognitive development."
+        },
+        {
+          "src": "S7",
+          "quote": "Currently, an adeno-associated virus (AAV) 9-mediated gene replacement therapy is being tested in a phase I clinical trial for the treatment of GAN."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "GAN is an “ultra-rare” disease with tens of patients globally (with many likely to be undiagnosed )"
+        }
+      ],
+      "value": "Ultra-rare"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy."
+        }
+      ],
+      "value": "Infancy or early childhood"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "A common physical sign",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Review of 63 previously reported cases of GAN indicated unique kinky hair, gait problem, hyporeflexia/areflexia, and sensory impairment were the most commonly reported clinical features."
+        }
+      ],
+      "value": "Kinky hair"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child inherits two changed copies of the GAN gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "Because of these changes, the body cannot make a working form of the gigaxonin protein.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "leading to loss of functional gigaxonin, a substrate specific ubiquitin ligase adapter protein necessary for the regulation of intermediate filament turnover."
+        }
+      ]
+    },
+    {
+      "text": "Without gigaxonin, parts of the nerve cells that should be broken down instead build up.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Mutations of the gene cause pre-neural filaments to accumulate and form giant axons resulting in the inhibition of neural cell signaling."
+        }
+      ]
+    },
+    {
+      "text": "These build-ups form large swellings inside the nerves.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Peripheral nerves characteristically show giant axonal swellings filled with neurofilaments."
+        }
+      ]
+    },
+    {
+      "text": "As the nerves are damaged, the person develops symptoms like weak muscles, problems with balance, and difficulty walking.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "These cases had an average age of onset of 5.17 years with symptoms such as progressive gait disturbance, distal muscle weakness, and recurrent falls."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Childhood and teens: The condition gets worse. Many people need a wheelchair by their teenage years.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Most children become wheelchair-dependent in the second decade of life and typically die in the third decade from respiratory failure."
+        }
+      ],
+      "age": "Childhood and teens",
+      "title": "Progression"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition damages the nerves in the arms, legs, and body, leading to weak muscles and a loss of feeling.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "presents as a prominent sensorimotor neuropathy and commonly progresses to affect both the PNS and CNS."
+        }
+      ],
+      "part": "Nerves",
+      "name": "Nerve damage"
+    },
+    {
+      "text": "The condition can also affect the brain and spinal cord.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "presents as a prominent sensorimotor neuropathy and commonly progresses to affect both the PNS and CNS."
+        }
+      ],
+      "part": "Brain and spinal cord",
+      "name": "Brain and spinal cord involvement"
+    },
+    {
+      "text": "Many people with the condition have very curly or 'kinky' hair.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Review of 63 previously reported cases of GAN indicated unique kinky hair, gait problem, hyporeflexia/areflexia, and sensory impairment were the most commonly reported clinical features."
+        }
+      ],
+      "part": "Hair",
+      "name": "Kinky hair"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A doctor may suspect the condition based on symptoms and history. Nerve tests can also help reach the diagnosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Imaging findings are nonspecific, but the electrophysiological study in addition to history is helpful to achieve the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis is confirmed with a molecular test.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The molecular test confirms the diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition can look very similar to giant axonal neuropathy.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Owing to similarities in clinical presentation between patients with GAN and CMT or Friedreich ataxia, CTM Disease Pediatric Scale and Friedreich Ataxia Rating Scale and Gross Motor Function measure may be implemented for physical examination."
+        }
+      ],
+      "name": "Charcot-Marie-Tooth disease"
+    },
+    {
+      "text": "This condition can look very similar to giant axonal neuropathy.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Owing to similarities in clinical presentation between patients with GAN and CMT or Friedreich ataxia, CTM Disease Pediatric Scale and Friedreich Ataxia Rating Scale and Gross Motor Function measure may be implemented for physical examination."
+        }
+      ],
+      "name": "Friedreich ataxia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Physical, speech, and occupational therapy are used to enhance physical and cognitive development.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "A combination of speech, occupation, and physical therapy is used by physicians to enhance physical and cognitive development."
+        }
+      ],
+      "name": "Therapies",
+      "use": "To enhance physical and cognitive development",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A gene therapy using an adeno-associated virus (AAV) 9 is being tested in a clinical trial to see if it can help treat the condition.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Currently, an adeno-associated virus (AAV) 9-mediated gene replacement therapy is being tested in a phase I clinical trial for the treatment of GAN."
+        }
+      ],
+      "name": "Gene therapy (AAV 9)",
+      "use": "To treat the condition",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S5",
+          "quote": "Giant axonal neuropathy (GAN) is a rare neurodegenerative disease transmitted in an autosomal recessive mode."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Many people with the condition need a wheelchair by their teenage years.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Most children become wheelchair-dependent in the second decade of life and typically die in the third decade from respiratory failure."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "What does the genetic test look for?",
+        "Who can we speak to about genetic counseling for our family?"
+      ]
+    },
+    {
+      "when": "When planning care",
+      "qs": [
+        "What therapies would be most helpful for our child?",
+        "How often should we have check-ups?",
+        "What signs should we watch for that mean we need to see you sooner?"
+      ]
+    },
+    {
+      "when": "Thinking about the future",
+      "qs": [
+        "Are there any clinical trials our child could be part of?",
+        "How can we support our child's learning and social life at school?",
+        "What kind of support is available for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known why some people with the condition have a milder form than others.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Despite heterogenicity in phenotype within GAN, the relationship between phenotypic differences and the rate of disease progression is yet to be known."
+        }
+      ]
+    }
+  ]
+}

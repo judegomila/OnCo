@@ -1,0 +1,560 @@
+{
+  "orpha": "101",
+  "slug": "dentatorubral-pallidoluysian-atrophy",
+  "name": "Dentatorubral pallidoluysian atrophy",
+  "synonyms": [
+    "DRPLA",
+    "Dentatorubropallidoluysian atrophy",
+    "Naito-Oyanagi disease"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:101",
+      "url": "https://www.orpha.net/en/disease/detail/101",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Carroll 2018: Dentatorubral-pallidoluysian Atrophy: An Update",
+      "url": "https://doi.org/10.7916/d81n9hst",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Horinouchi 2026: Epilepsy in dentatorubral-pallidoluysian atrophy: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1111/epi.18700",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Prades 2024: Establishing resources and increasing awareness to advance research on Dentatorubral-pallidoluysian atrophy toward a treatment: a patient organization perspective",
+      "url": "https://doi.org/10.1177/26330040241249189",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Chen 2024: Dentatorubral-pallidoluysian atrophy: a case report and review of literature",
+      "url": "https://doi.org/10.1186/s13256-024-04745-3",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Dentatorubral-pallidoluysian atrophy (DRPLA) is a rare, inherited, progressive condition that damages the brain and causes unsteady movement, seizures, and memory problems. It is caused by a change in the ATN1 gene and is passed from parent to child.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Dentatorubral-pallidoluysian atrophy (DRPLA) is a rare, autosomal dominantly inherited disorder characterized by myoclonus, epilepsy, ataxia, and dementia."
+      },
+      {
+        "src": "S2",
+        "quote": "DRPLA is one of a group of autosomal dominant, hereditary ataxias, and is caused by a CAG trinucleotide repeat expansion (≥48 tandem copies) in the Atrophin-1 ( ATN1 ) gene."
+      },
+      {
+        "src": "S2",
+        "quote": "DRPLA remains an intractable, progressive, neurodegenerative disorder without effective treatment."
+      },
+      {
+        "src": "S2",
+        "quote": "A CAG repeat expansion in the ATN1 gene results in neuronal intranuclear inclusions, variable neuronal loss, and astrocytosis in the globus pallidus, dentate and red nuclei."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The clinical presentation varies significantly by age of onset. Juvenile-onset cases (under 20 years) typically present with seizures, myoclonus, and intellectual disability, often with longer CAG repeats. Adult-onset cases (over 20 years) more commonly present with ataxia, cognitive impairment, and involuntary movements, with shorter repeats.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinical presentation is frequently heterogeneous and typically varies dependent on age at onset: younger onset individuals often present with seizures, and older individuals more commonly present with ataxia and cognitive impairment."
+        },
+        {
+          "src": "S2",
+          "quote": "Longer CAG repeat lengths of ≥65 are often found in patients with a progressive myoclonus epilepsy (PME) phenotype of DRPLA consisting of generalized seizures, myoclonus, and progressive intellectual disability, and these individuals typically present before the age of 20 (juvenile-onset DRPLA)."
+        },
+        {
+          "src": "S2",
+          "quote": "Patients with the adult-onset (age ≥ 20) or non-PME phenotype invariably harbor shorter repeat lengths of <65 repeats and present with ataxia, choreoathetosis, dementia, and psychiatric features, with seizures being a rare presenting complaint as shown in reviews of DRPLA cases of non-Asian and supported by significant differences between the above clinical features between <65 and ≥65 repeat allele carriers of Asian ancestry."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed by genetic testing for the CAG repeat expansion in the ATN1 gene. Clinical diagnosis can be challenging due to overlap with other conditions like Huntington's disease and spinocerebellar ataxias. MRI may show atrophy of the cerebellum and brainstem, as well as white matter changes, but these findings are not always specific.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genetic testing is typically via polymerase chain reaction amplification across the ATN1 CAG repeat region followed by gel or capillary electrophoresis, which identifies 100% of pathogenic expansions of ≥48 CAG repeats."
+        },
+        {
+          "src": "S2",
+          "quote": "Differential diagnosis is therefore broad, making diagnosis of DRPLA difficult in the absence of a known family history of the disease. In addition, neuroimaging findings can be non-specific, with clinical mimics including HD and the genetically determined SCAs (e.g., SCA1, 2, 3, and 7)."
+        },
+        {
+          "src": "S2",
+          "quote": "Brain MRI findings are variable and many case reports report only mild or non-specific changes in the early-stage of disease."
+        },
+        {
+          "src": "S2",
+          "quote": "There are only two small studies of DRPLA cohorts (n = 10, >60 years of age; n = 3, aged 39–46 years) and these have identified characteristic findings in later disease, including brainstem and cerebellar atrophy and high-intensity T2/fluid-attenuated inversion recovery weighted signal in the cerebral white matter, thalamus, and brainstem."
+        }
+      ]
+    },
+    {
+      "text": "There are currently no disease-modifying or curative treatments. Management is supportive and involves a multidisciplinary team to address symptoms such as seizures, movement disorders, and cognitive decline. Genetic counseling is recommended for families due to the autosomal dominant inheritance pattern and the phenomenon of anticipation, where symptoms may appear earlier in subsequent generations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "No disease-modifying or curative treatments are currently available."
+        },
+        {
+          "src": "S2",
+          "quote": "The clinical management of those diagnosed with DRPLA is predominantly supportive within the context of a multidisciplinary team."
+        },
+        {
+          "src": "S2",
+          "quote": "Genetic counseling is ideally undertaken early to ensure families are aware of the autosomal dominant nature of the disease, to discuss predictive testing and potential means of family planning."
+        },
+        {
+          "src": "S2",
+          "quote": "DRPLA, in common with other microsatellite repeat disorders, shows genetic anticipation whereby disease symptoms occur earlier and more severely generation on generation."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Mean age at onset",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Symptoms vary according to age of onset, with a mean age at onset of 31 years."
+        }
+      ],
+      "value": "31 years"
+    },
+    {
+      "text": "Incidence in populations of Japanese ancestry",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "DRPLA is most commonly recognized in populations of Japanese ancestry, with an incidence of 2–7 per million."
+        }
+      ],
+      "value": "2 to 7 per million"
+    },
+    {
+      "text": "A CAG repeat length of 48 or more is linked to the full set of symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Repeat lengths ≥48 demonstrate a fully penetrant clinical phenotype"
+        }
+      ],
+      "value": "≥48 repeats"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "DRPLA is an inherited movement disorder. It is passed from a parent in a dominant way. A change in the ATN1 gene makes a CAG repeat in the DNA too long. This repeat is 48 copies or more.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "DRPLA is one of a group of autosomal dominant, hereditary ataxias, and is caused by a CAG trinucleotide repeat expansion (≥48 tandem copies) in the Atrophin-1 ( ATN1 ) gene."
+        }
+      ]
+    },
+    {
+      "text": "This long repeat leads to the production of an abnormal protein called atrophin-1.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "DRPLA is caused by a CAG repeat expansion of more than ⩾48 tandem copies in exon 5 of ATN1 , resulting in an expanded polyglutamine (polyQ) tract in the atrophin-1 protein."
+        }
+      ]
+    },
+    {
+      "text": "The abnormal protein builds up in certain parts of the brain, such as the dentate nucleus and red nucleus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A CAG repeat expansion in the ATN1 gene results in neuronal intranuclear inclusions, variable neuronal loss, and astrocytosis in the globus pallidus, dentate and red nuclei."
+        }
+      ]
+    },
+    {
+      "text": "This buildup damages brain cells, leading to symptoms like unsteady movement, seizures, and memory problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dentatorubral-pallidoluysian atrophy (DRPLA) is a rare, autosomal dominantly inherited disorder characterized by myoclonus, epilepsy, ataxia, and dementia."
+        },
+        {
+          "src": "S5",
+          "quote": "This altered protein accumulates in neurons, ultimately interfering with normal cell functions."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In people under 20, the disease often starts with seizures, jerking movements, and learning difficulties. These cases usually have a CAG repeat of 65 or more.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Longer CAG repeat lengths of ≥65 are often found in patients with a progressive myoclonus epilepsy (PME) phenotype of DRPLA consisting of generalized seizures, myoclonus, and progressive intellectual disability, and these individuals typically present before the age of 20 (juvenile-onset DRPLA)."
+        }
+      ],
+      "age": "Under 20 years",
+      "title": "Juvenile onset"
+    },
+    {
+      "text": "In people aged 20 or over, the disease more often starts with unsteady walking, memory problems, and involuntary movements. These cases usually have a CAG repeat of fewer than 65. Seizures are a rare first symptom.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with the adult-onset (age ≥ 20) or non-PME phenotype invariably harbor shorter repeat lengths of <65 repeats and present with ataxia, choreoathetosis, dementia, and psychiatric features, with seizures being a rare presenting complaint"
+        }
+      ],
+      "age": "Over 20 years",
+      "title": "Adult onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Damage to the dentate nucleus, red nucleus, and globus pallidus leads to movement and cognitive problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A CAG repeat expansion in the ATN1 gene results in neuronal intranuclear inclusions, variable neuronal loss, and astrocytosis in the globus pallidus, dentate and red nuclei."
+        },
+        {
+          "src": "S2",
+          "quote": "Dentatorubral-pallidoluysian atrophy (DRPLA) is a rare, autosomal dominantly inherited disorder characterized by myoclonus, epilepsy, ataxia, and dementia."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Nystagmus (involuntary eye movements) and ophthalmoparesis (weakness of eye muscles) are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ophthalmoparesis: Frequent (79-30%). Nystagmus: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Ataxia (unsteady movement), choreoathetosis (involuntary movements), and myoclonus (muscle jerks) are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Progressive cerebellar ataxia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Choreoathetosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myoclonus: Frequent (79-30%)."
+        }
+      ],
+      "part": "Movement",
+      "name": "Movement"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A genetic test for the CAG repeat in the ATN1 gene is the surest way to diagnose DRPLA. This test can find all harmful expansions of 48 repeats or more.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genetic testing is typically via polymerase chain reaction amplification across the ATN1 CAG repeat region followed by gel or capillary electrophoresis, which identifies 100% of pathogenic expansions of ≥48 CAG repeats."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be hard because the symptoms overlap with other conditions. A brain scan may show shrinkage of the cerebellum or brainstem, but these changes are not always specific to DRPLA.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Differential diagnosis is therefore broad, making diagnosis of DRPLA difficult in the absence of a known family history of the disease."
+        },
+        {
+          "src": "S2",
+          "quote": "Brain MRI findings are variable and many case reports report only mild or non-specific changes in the early-stage of disease."
+        },
+        {
+          "src": "S2",
+          "quote": "There are only two small studies of DRPLA cohorts (n = 10, >60 years of age; n = 3, aged 39–46 years) and these have identified characteristic findings in later disease, including brainstem and cerebellar atrophy and high-intensity T2/fluid-attenuated inversion recovery weighted signal in the cerebral white matter, thalamus, and brainstem."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "DRPLA can be mistaken for Huntington's disease. Both are caused by CAG repeat expansions and have similar symptoms. Genetic testing can tell them apart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Differential diagnosis is therefore broad, making diagnosis of DRPLA difficult in the absence of a known family history of the disease. In addition, neuroimaging findings can be non-specific, with clinical mimics including HD and the genetically determined SCAs (e.g., SCA1, 2, 3, and 7)."
+        },
+        {
+          "src": "S2",
+          "quote": "DRPLA is one of a group of autosomal dominant, hereditary ataxias, and is caused by a CAG trinucleotide repeat expansion (≥48 tandem copies) in the Atrophin-1 ( ATN1 ) gene."
+        },
+        {
+          "src": "S2",
+          "quote": "Expanded polyglutamine (poly-Q) repeats are characteristic of other autosomal-dominant neurodegenerative disorders such as HD and six of the SCA disorders, which also demonstrate features of de novo expansion and genetic anticipation."
+        },
+        {
+          "src": "S2",
+          "quote": "Genetic testing is typically via polymerase chain reaction amplification across the ATN1 CAG repeat region followed by gel or capillary electrophoresis, which identifies 100% of pathogenic expansions of ≥48 CAG repeats."
+        }
+      ],
+      "name": "Huntington's disease"
+    },
+    {
+      "text": "DRPLA is a type of spinocerebellar ataxia (SCA). It can be confused with other SCAs, such as SCA1, 2, 3, and 7. Genetic testing is needed to tell them apart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Differential diagnosis is therefore broad, making diagnosis of DRPLA difficult in the absence of a known family history of the disease. In addition, neuroimaging findings can be non-specific, with clinical mimics including HD and the genetically determined SCAs (e.g., SCA1, 2, 3, and 7)."
+        },
+        {
+          "src": "S6",
+          "quote": "Spinocerebellar ataxia (SCA) is a group of inherited neurodegenerative disorders that are highly heterogeneous clinically and genetically; DRPLA is a type of SCA, and DRPLA is a type of polyglutamine-polyQ disorder."
+        },
+        {
+          "src": "S2",
+          "quote": "Genetic testing is typically via polymerase chain reaction amplification across the ATN1 CAG repeat region followed by gel or capillary electrophoresis, which identifies 100% of pathogenic expansions of ≥48 CAG repeats."
+        }
+      ],
+      "name": "Spinocerebellar ataxias"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Carbamazepine is used to manage myoclonic seizures in DRPLA. This is unlike other forms of myoclonic epilepsy, where it may worsen symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Myoclonic seizures can be managed with carbamazepine or phenytoin, unlike with other forms of myoclonic epilepsy, while sodium valproate, perampanel, and zonisamide have been used in the treatment of generalized seizures."
+        },
+        {
+          "src": "S4",
+          "quote": "Although the precise mechanisms remain unclear, it has been empirically recognized that sodium channel blockers, such as carbamazepine or oxcarbazepine, can exacerbate myoclonus in other types of PME."
+        }
+      ],
+      "name": "Carbamazepine",
+      "use": "Myoclonic seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Sodium valproate is used to treat generalized seizures in DRPLA.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Myoclonic seizures can be managed with carbamazepine or phenytoin, unlike with other forms of myoclonic epilepsy, while sodium valproate, perampanel, and zonisamide have been used in the treatment of generalized seizures."
+        }
+      ],
+      "name": "Sodium valproate",
+      "use": "Generalized seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Perampanel is used to treat generalized seizures in DRPLA.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Myoclonic seizures can be managed with carbamazepine or phenytoin, unlike with other forms of myoclonic epilepsy, while sodium valproate, perampanel, and zonisamide have been used in the treatment of generalized seizures."
+        }
+      ],
+      "name": "Perampanel",
+      "use": "Generalized seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Zonisamide is used to treat generalized seizures in DRPLA.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Myoclonic seizures can be managed with carbamazepine or phenytoin, unlike with other forms of myoclonic epilepsy, while sodium valproate, perampanel, and zonisamide have been used in the treatment of generalized seizures."
+        }
+      ],
+      "name": "Zonisamide",
+      "use": "Generalized seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "European guidelines advise that riluzole (100 mg a day) is likely effective in reducing ataxia symptoms for adult ataxias, including DRPLA. In one study, symptoms improved by a mean of 7 points on a rating scale after 8 weeks. An improvement of more than 5 points was considered clinically relevant.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Consensus European guidelines advise that riluzole (100 mg/day) is likely effective in reducing ataxia symptoms for adult ataxias regardless of etiology, with a mean decrease of 7 points (>5 points was deemed clinically relevant) on the International Cooperative Ataxia Rating Scale after 8 weeks (Class II evidence)."
+        }
+      ],
+      "name": "Riluzole",
+      "use": "Ataxia symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Tetrabenazine is used to manage choreoathetoid and dystonic movements in DRPLA.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Choreoathetoid and dystonic movements have been managed with tetrabenazine, risperidone, bromazepam, and gabapentin (no doses given)."
+        }
+      ],
+      "name": "Tetrabenazine",
+      "use": "Choreoathetoid and dystonic movements",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Risperidone is a medicine. It has been used to help control jerky, writhing and stiff, twisting movements in DRPLA. No doses are given.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Choreoathetoid and dystonic movements have been managed with tetrabenazine, risperidone, bromazepam, and gabapentin (no doses given)."
+        }
+      ],
+      "name": "Risperidone",
+      "use": "Choreoathetoid and dystonic movements",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Bromazepam is a medicine. It has been used to help control jerky, writhing and stiff, twisting movements in DRPLA. No doses are given.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Choreoathetoid and dystonic movements have been managed with tetrabenazine, risperidone, bromazepam, and gabapentin (no doses given)."
+        }
+      ],
+      "name": "Bromazepam",
+      "use": "Choreoathetoid and dystonic movements",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Gabapentin is a medicine. It has been used to help control jerky, writhing and stiff, twisting movements in DRPLA. No doses are given.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Choreoathetoid and dystonic movements have been managed with tetrabenazine, risperidone, bromazepam, and gabapentin (no doses given)."
+        }
+      ],
+      "name": "Gabapentin",
+      "use": "Choreoathetoid and dystonic movements",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "There are no treatments that change or cure DRPLA. The main approach is supportive care from a team of different health professionals.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, no disease-modifying or curative therapies exist, with current treatment paradigms involving supportive care provided by multidisciplinary teams."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "Overall management",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition shows genetic anticipation, where symptoms may appear earlier and be more severe in each subsequent generation. This is more pronounced when the gene is passed from the father.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "DRPLA, in common with other microsatellite repeat disorders, shows genetic anticipation whereby disease symptoms occur earlier and more severely generation on generation."
+        },
+        {
+          "src": "S2",
+          "quote": "This phenomenon is thought to be driven by CAG repeat expansion in the gametes, particularly in spermatogenesis, as anticipation is more pronounced on paternal inheritance."
+        }
+      ],
+      "q": "Why might my child's symptoms be different from mine?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with DRPLA may need support with daily activities as the condition progresses. A team of different health professionals can help with physical therapy, occupational therapy, and changes to the home or environment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Education, physiotherapy, occupational therapy, and environmental adaptation may also be needed at different disease stages."
+        }
+      ],
+      "title": "Daily living"
+    },
+    {
+      "text": "Specialist palliative care is recommended throughout the disease course, particularly in later stages, to help manage symptoms and support quality of life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Specialist palliative care input is recommended throughout the disease course, with evidence suggesting particular importance later in disease course."
+        }
+      ],
+      "title": "Palliative care"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis of DRPLA?",
+        "How likely is it that other family members have the gene change?",
+        "What does the CAG repeat length mean for the course of the condition?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the options for managing seizures and movement problems?",
+        "How can we support cognitive and memory changes?",
+        "What kind of support can a multidisciplinary team provide?"
+      ]
+    },
+    {
+      "when": "Family planning",
+      "qs": [
+        "What are the options for genetic counseling and testing for family members?",
+        "How does anticipation affect the condition in future generations?",
+        "What support is available for caregivers and family members?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of DRPLA is not fully understood. It is thought to involve a harmful effect of the changed protein. Nerve cells are especially vulnerable to this effect.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Whilst the exact pathophysiology of DRPLA is not fully understood, the literature points toward a toxic gain-of-function of the mutant protein and neuronal cells are particularly susceptible to polyQ-mediated toxicity compared to other cell types."
+        }
+      ]
+    }
+  ]
+}

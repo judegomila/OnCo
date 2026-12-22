@@ -1,0 +1,992 @@
+{
+  "orpha": "420789",
+  "slug": "autoimmune-encephalopathy-with-parasomnia-and-obstructive-sleep-apnea",
+  "name": "Autoimmune encephalopathy with parasomnia and obstructive sleep apnea",
+  "synonyms": [
+    "Anti-IgLON5 disease",
+    "Anti-IgLON5 syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:420789",
+      "url": "https://www.orpha.net/en/disease/detail/420789",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Alayadhi 2025: Laryngeal Symptoms in Anti-IgLON5 Disease: Case Reports and a Systematic Review of Airway Management and Recommendations",
+      "url": "https://doi.org/10.1016/j.jvoice.2025.03.023",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Cabezudo-García 2020: Response to immunotherapy in anti-IgLON5 disease: A systematic review",
+      "url": "https://doi.org/10.1111/ane.13207",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Madetko 2022: Anti-IgLON5 Disease - The Current State of Knowledge and Further Perspectives",
+      "url": "https://doi.org/10.3389/fimmu.2022.852215",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Graus 2025: Anti-IgLON5 Disease 10 Years Later: What We Know and What We Do Not Know",
+      "url": "https://doi.org/10.1212/nxi.0000000000200353",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Zhang 2023: Anti-IgLON5 disease: a novel topic beyond neuroimmunology",
+      "url": "https://doi.org/10.4103/1673-5374.355742",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Gaig 2024: New knowledge on anti-IgLON5 disease",
+      "url": "https://doi.org/10.1097/wco.0000000000001271",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Anti-IgLON5 disease is a rare autoimmune condition of the nervous system that causes a distinctive sleep disorder, swallowing and speech problems, unsteady walking, and movement issues. It usually affects older adults and is confirmed by finding IgLON5 antibodies in blood or spinal fluid.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Anti-IgLON5 disease was identified 10 years ago, thanks to the discovery of IgLON5 antibodies and the joint effort of specialists in sleep medicine, neuroimmunology, and neuropathology."
+      },
+      {
+        "src": "S6",
+        "quote": "Anti-IgLON5 disease usually affects older people, and the onset in individuals younger than 50 years is unusual."
+      },
+      {
+        "src": "S6",
+        "quote": "most patients present a chronic progressive course with gait instability, abnormal movements, bulbar dysfunction, and a sleep disorder characterized by nonrapid eye movement and REM parasomnias, and obstructive sleep apnea with stridor"
+      },
+      {
+        "src": "S6",
+        "quote": "IgLON5 antibodies are usually detected in serum and CSF, except for 10% of patients who show antibodies only in serum."
+      },
+      {
+        "src": "S6",
+        "quote": "Despite this potential caveat, detection of IgLON5 antibodies almost always confirms the diagnosis of anti-IgLON5 disease."
+      },
+      {
+        "src": "S7",
+        "quote": "Anti-IgLON5 disease is a rare autoimmune neurological disorder associated with autoantibodies against the IgLON5 protein."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Anti-IgLON5 disease is a rare neuroimmunological disorder first described in 2014, characterized by a distinctive sleep disorder combined with bulbar symptoms, gait instability, and movement disorders. It is defined by the presence of antibodies against the IgLON5 protein, a cell adhesion molecule, in serum or cerebrospinal fluid. The disease has features of both autoimmunity and neurodegeneration, with autopsy studies showing a novel tauopathy in the brainstem and hypothalamus in patients with longer disease duration.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Anti-IgLON5 disease was identified 10 years ago, thanks to the discovery of IgLON5 antibodies and the joint effort of specialists in sleep medicine, neuroimmunology, and neuropathology."
+        },
+        {
+          "src": "S6",
+          "quote": "Neuropathologic studies in patients with a prolonged clinical course showed a novel 3-repeat and 4-repeat neuronal tauopathy mainly involving the hypothalamus and tegmentum of the brainstem."
+        },
+        {
+          "src": "S6",
+          "quote": "The absence of tau deposits in the brain of patients who died early, the demonstration that IgLON5 antibodies cause an irreversible decrease in cell-surface levels of IgLON5, and a disorganization of the neuronal cytoskeleton suggest that the disease is primarily autoimmune and the tauopathy a secondary event."
+        },
+        {
+          "src": "S4",
+          "quote": "The first cases of patients presenting i.a. severe air-flow disturbance in the respiratory tract and sleep apnea concurrently with the presence of anti-IgLON5 in cerebrospinal fluid (CSF) or serum were described in 2014."
+        },
+        {
+          "src": "S6",
+          "quote": "most patients present a chronic progressive course with gait instability, abnormal movements, bulbar dysfunction, and a sleep disorder characterized by nonrapid eye movement and REM parasomnias, and obstructive sleep apnea with stridor"
+        },
+        {
+          "src": "S6",
+          "quote": "IgLON5 is the most recently identified member of the IgLON family of neuronal cell adhesion molecules, which form part of the immunoglobulin superfamily"
+        }
+      ]
+    },
+    {
+      "text": "The clinical course is chronic and progressive in more than 70% of patients, with exacerbations in 20% to 50%. A smaller group, 25% to 30%, has a rapid course leading to substantial neurologic dysfunction within three months. In one cohort, 40% of those with adequate follow-up developed severe disability. The condition is underdiagnosed, and there are no population-based studies on incidence or prevalence.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Presently, we know that the clinical course is slowly progressive in 70%–75% of the patients with exacerbations in 20%–50% of them."
+        },
+        {
+          "src": "S6",
+          "quote": "The remaining patients (25%–30%) present with a rapid clinical course resulting in substantial neurologic dysfunction in ≤3 months."
+        },
+        {
+          "src": "S6",
+          "quote": "In our cohort, 29 (40%) of 73 patients with adequate follow-up developed severe disability"
+        },
+        {
+          "src": "S6",
+          "quote": "There are no population-based studies on the incidence and prevalence of anti-IgLON5 disease, which probably remains underdiagnosed."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on detecting IgLON5 antibodies in serum and/or cerebrospinal fluid, usually by cell-based assay, with confirmation by immunohistochemistry on rat brain to avoid false positives. The HLA-DRB1*10:01-DQB1*05:01 haplotype, present in fewer than 3% of the general population, is found in about 59% of patients and supports the diagnosis. Video-polysomnography is important to identify the characteristic sleep pattern, which includes abnormal non-REM sleep initiation, REM sleep behavior disorder, and breathing problems such as stridor and apnea.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Antibodies are tested with indirect immunofluorescence of HEK293 cells expressing IgLON5 (i.e., cell-based assay [CBA]). This test may show false-positive results particularly when low dilutions (1:10) of serum are used. To prevent this error, we recommend confirmation of results with rat brain immunohistochemistry."
+        },
+        {
+          "src": "S6",
+          "quote": "Detection of the HLA-DRB1*10:01- DQB1*05:01 haplotype, which occurs in <3% of the normal population, supports the diagnosis of anti-IgLON5 disease. However, only 59% of patients have this haplotype"
+        },
+        {
+          "src": "S6",
+          "quote": "v-PSG studies are important to identify the characteristic sleep disorder of anti-IgLON5 disease. It should be performed even if patients do not refer sleep problems."
+        },
+        {
+          "src": "S6",
+          "quote": "The most common features include the following: (1) abnormal initiation of sleep with undifferentiated NREM sleep stages associated with stereotyped and finalistic behaviors and progressive normalization of sleep architecture by the end of the night, when sleep stages can be readily identified; (2) presence of REM sleep behavior disorder; and (3) detection of episodes of stridor and obstructive sleep apnea."
+        }
+      ]
+    },
+    {
+      "text": "In a systematic review, 43.4% responded to immunotherapy. Response rates were higher with combination therapy (66.6%) than with monotherapy (31.8%). In one group, 54% had a positive response, but this was only partial in 95% of them. 57% had a relapse. Factors linked to a better response include cognitive impairment, non-classical phenotypes, and inflammation in the cerebrospinal fluid. Starting treatment early, especially within the first year of symptoms, and low levels of neurofilament light chain before treatment are predictors of response.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A response to IT was observed in 20 (43.4%) and the presence of response to last follow-up in 15 (32.6%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Response was achieved more frequently with combination therapy vs monotherapy (14/21 [66.6%] vs 7/22 [31.8%])"
+        },
+        {
+          "src": "S6",
+          "quote": "A positive response to immunotherapy was observed in 37 (54%) of the patients. However, the clinical response was only partial in 35 (95%) of them, and 21 (57%) had a relapse in the ensuing months."
+        },
+        {
+          "src": "S6",
+          "quote": "Multivariate analysis showed that onset of treatment during the first year of symptoms and low pretreatment neurofilament light chain levels were independent predictors of treatment response."
+        },
+        {
+          "src": "S3",
+          "quote": "Factors associated with a response to IT included the cognitive impairment and non-classical phenotypes, presence of HLA-DQB1*05:01 without HLA-DRB1*10:01 and cerebral spinal fluid inflammation."
+        }
+      ]
+    },
+    {
+      "text": "Managing the airway is a critical part of care. In a systematic review of 28 patients, 78.5% needed a tracheotomy because of respiratory failure or laryngeal symptoms. Bilateral vocal cord paralysis was seen in 67% of cases. Regular ear, nose and throat checks and sleep studies are critical. A tracheotomy should be considered a key preventive measure against respiratory failure. Positive airway pressure treatments, such as CPAP, can improve breathing symptoms but do not affect abnormal sleep behaviour.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The literature review included 16 articles yielded 28 patients, revealing that 78.5% required tracheotomy due to respiratory failure or laryngeal symptoms."
+        },
+        {
+          "src": "S2",
+          "quote": "Bilateral vocal cord (VC) paralysis was observed in 67% of cases, though it often developed later in the disease course."
+        },
+        {
+          "src": "S2",
+          "quote": "Regular otolaryngological evaluation and polysomnography are critical in managing these patients, and tracheotomy should be considered a key preventive measure against respiratory failure."
+        },
+        {
+          "src": "S4",
+          "quote": "Positive airway pressure treatments (CPAP, BiLevel therapy) can be used in patients with obstructive sleep apnea. They improve respiratory symptoms, but have no influence on abnormal sleep behavior and movements."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult, Elderly."
+        },
+        {
+          "src": "S6",
+          "quote": "In our cohort of 98 patients identified until now, the median age at diagnosis is 69 years (range: 46–91 years) with no gender predominance (54% male)."
+        }
+      ],
+      "value": "Median 69 years"
+    },
+    {
+      "text": "Response to immunotherapy",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A response to IT was observed in 20 (43.4%) and the presence of response to last follow-up in 15 (32.6%)."
+        }
+      ],
+      "value": "43.4% responded"
+    },
+    {
+      "text": "Need for tracheotomy",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The literature review included 16 articles yielded 28 patients, revealing that 78.5% required tracheotomy due to respiratory failure or laryngeal symptoms."
+        }
+      ],
+      "value": "78.5% required tracheotomy"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Worsening of swallowing difficulties, shortness of breath, or a noisy breathing sound may be life-threatening. They may require immediate interventions, such as CPAP therapy or a tracheostomy, rather than immunotherapy.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Worsening of dysphagia, dyspnea, or stridor may be life-threatening and require immediate interventions, such as CPAP therapy or tracheostomy, rather than immunotherapy."
+        }
+      ],
+      "sign": "Worsening swallowing, breathing, or noisy breathing (stridor)"
+    },
+    {
+      "text": "Anti-IgLON5 disease can cause serious breathing problems. These need quick action. An early tracheotomy (a surgical opening in the windpipe) may be needed. This is to stop sudden death. This applies even if the vocal cords moved normally at first.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Anti-IgLON5 disease can lead to severe airway compromise, necessitating early intervention."
+        },
+        {
+          "src": "S2",
+          "quote": "The two case reports align with these findings, illustrating that early tracheotomy may be necessary to prevent sudden death, even in patients with initial VC mobility."
+        }
+      ],
+      "sign": "Severe airway compromise or sudden breathing difficulty"
+    }
+  ],
+  "how": [
+    {
+      "text": "The exact cause is unknown, but the disease is believed to be primarily autoimmune, with antibodies against the IgLON5 protein causing an irreversible decrease in cell-surface levels of IgLON5 and disorganization of the neuronal cytoskeleton.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "the demonstration that IgLON5 antibodies cause an irreversible decrease in cell-surface levels of IgLON5, and a disorganization of the neuronal cytoskeleton suggest that the disease is primarily autoimmune and the tauopathy a secondary event."
+        }
+      ]
+    },
+    {
+      "text": "The antibodies interfere with IgLON5, a cell adhesion molecule. In patients with a prolonged clinical course, a novel tauopathy is found mainly in the brainstem and hypothalamus.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Neuropathologic studies in patients with a prolonged clinical course showed a novel 3-repeat and 4-repeat neuronal tauopathy mainly involving the hypothalamus and tegmentum of the brainstem."
+        },
+        {
+          "src": "S10",
+          "quote": "IgLON5 belongs to the IgLON family of cell adhesion molecules and like other members of the family is spontaneously shed from the cell surface of neurons, interacting with other members of the IgLON family in cis (in the same cell) and in trans (between cells). Patient's antibodies interfere with this binding"
+        }
+      ]
+    },
+    {
+      "text": "This neuronal damage affects multiple areas of the central nervous system, leading to a distinctive sleep disorder with parasomnias and breathing problems, bulbar dysfunction (swallowing and speech difficulties), gait instability, and movement disorders.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "most patients present a chronic progressive course with gait instability, abnormal movements, bulbar dysfunction, and a sleep disorder characterized by nonrapid eye movement and REM parasomnias, and obstructive sleep apnea with stridor"
+        }
+      ]
+    },
+    {
+      "text": "The disease course is usually chronic and progressive, with exacerbations in 20% to 50% of patients. These exacerbations can include worsening of pre-existing symptoms or onset of new manifestations.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Presently, we know that the clinical course is slowly progressive in 70%–75% of the patients with exacerbations in 20%–50% of them. These exacerbations can include worsening of pre-existing symptoms or, less frequently, onset of new clinical manifestations."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The disease usually affects older people, with onset in individuals younger than 50 years being unusual. The median age at diagnosis in a cohort of 98 patients was 69 years, with a range of 46 to 91 years.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Anti-IgLON5 disease usually affects older people, and the onset in individuals younger than 50 years is unusual."
+        },
+        {
+          "src": "S6",
+          "quote": "In our cohort of 98 patients identified until now, the median age at diagnosis is 69 years (range: 46–91 years) with no gender predominance (54% male)."
+        }
+      ],
+      "age": "Adult, Elderly",
+      "title": "Onset in older adults"
+    },
+    {
+      "text": "A unique case of a pediatric patient with Langerhans cell histiocytosis and co-existing IgLON5 disease has been described, in which the child rapidly developed increased muscle tone during chemotherapy. This is an exceptional presentation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A unique case of a pediatric patient with Langerhans cell histiocytosis (LCH) and co-existing IgLON5 disease has also been described. A child had rapidly developed increased muscle tone during chemotherapy"
+        }
+      ],
+      "age": "Pediatric (rare)",
+      "title": "Rare pediatric case"
+    }
+  ],
+  "body": [
+    {
+      "text": "A distinctive sleep disorder is present in most patients. It is characterised by non-REM and REM parasomnias, obstructive sleep apnea with noisy breathing, and abnormal non-REM sleep initiation.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "most patients present a chronic progressive course with gait instability, abnormal movements, bulbar dysfunction, and a sleep disorder characterized by nonrapid eye movement and REM parasomnias, and obstructive sleep apnea with stridor"
+        },
+        {
+          "src": "S4",
+          "quote": "Anti-IgLON5 sleep disorder can be characterized by abnormal NREM sleep initiation, rapid eye movement sleep behavior disorder (RBD), motor activation and breathing problems such as stridor and apnea."
+        }
+      ],
+      "part": "Sleep",
+      "name": "Sleep disorder"
+    },
+    {
+      "text": "Bulbar: Swallowing difficulties and speech problems are very common. Swallowing difficulties are the most frequent bulbar symptom. Noisy breathing during sleep due to weak vocal cords and central hypoventilation are also reported. Swallowing difficulties can lead to substantial weight loss.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Bulbar symptoms were present at diagnosis in 72 (73%) of 98 patients including dysphagia, dysarthria (which is usually mild), laryngeal stridor during sleep due to vocal cord paresis, and central hypoventilation."
+        },
+        {
+          "src": "S4",
+          "quote": "The most frequently reported one is dysphagia, which very often leads to substantial weight loss."
+        }
+      ],
+      "part": "Bulbar (swallowing and speech)",
+      "name": "Bulbar dysfunction"
+    },
+    {
+      "text": "Gait instability is the most common movement disorder, often due to postural instability with frequent falls. Other movement problems include generalized chorea and craniofacial dyskinesias.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Gait impairment is the most common movement disorder. It was observed in 72 (73%) of 98 patients of our cohort. The most common cause of gait impairment is postural instability accompanied by altered postural reflexes, resulting in frequent falls."
+        },
+        {
+          "src": "S6",
+          "quote": "Generalized chorea and craniofacial dyskinesias, sometimes with criteria of myorhythmia, occurred in 30% of patients."
+        }
+      ],
+      "part": "Movement",
+      "name": "Gait and movement disorders"
+    },
+    {
+      "text": "Cognitive impairment is found in about half of patients and can lead to dementia in severe cases. Some patients also have neuropsychiatric symptoms such as hallucinations, anxiety, or depression.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Cognitive impairment was found in 49 (50%) of 98 patients. Of these, 18% fulfilled the criteria of dementia, and some of them also had confusional episodes, anxiety, depression, apathy, delusions, or hallucinations."
+        }
+      ],
+      "part": "Cognition",
+      "name": "Cognitive impairment"
+    },
+    {
+      "text": "Oculomotor abnormalities such as vertical or horizontal gaze palsy, nystagmus, or ptosis are common. Supranuclear gaze palsy is less characteristic than in progressive supranuclear palsy, with predominant downgaze involvement being rare.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Other common symptoms include oculomotor abnormalities such as vertical/horizontal gaze palsy, nystagmus or ptosis."
+        },
+        {
+          "src": "S6",
+          "quote": "An important diagnostic tip is that the predominant downgaze involvement, typical of PSP, is rare in anti-IgLON5 disease."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Oculomotor abnormalities"
+    },
+    {
+      "text": "Dysautonomia can present with urinary urgency, anhidrosis, or constipation, though severe orthostatic hypotension is not characteristic.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Dysautonomia presenting with nycturia, urinary urgency, anhidrosis or constipation was also reported in these patients."
+        },
+        {
+          "src": "S6",
+          "quote": "However, severe orthostatic hypotension, which is common in MSA, is not characteristic of anti-IgLON5 disease."
+        }
+      ],
+      "part": "Autonomic nervous system",
+      "name": "Dysautonomia"
+    },
+    {
+      "text": "Fasciculations, muscle weakness, or stiffness are found in about 22% of patients and can be the predominant manifestation in a small group.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Neuromuscular alterations, mainly fasciculations, muscle weakness, or stiffness, were found in 22 (22%) of 98 patients and in 8 (8%) were the predominant manifestation."
+        }
+      ],
+      "part": "Neuromuscular",
+      "name": "Neuromuscular symptoms"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular otolaryngological evaluation and polysomnography are critical in managing patients with anti-IgLON5 disease to monitor airway and sleep problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Regular otolaryngological evaluation and polysomnography are critical in managing these patients, and tracheotomy should be considered a key preventive measure against respiratory failure."
+        }
+      ],
+      "organ": "Airway and sleep",
+      "test": "Otolaryngological evaluation and polysomnography",
+      "who": "Patients with anti-IgLON5 disease",
+      "start": "",
+      "repeat": "Regularly"
+    },
+    {
+      "text": "Video-polysomnography should be performed in any suspected case of anti-IgLON5 disease, not only on patients who complain of sleep problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "video polysomnography (VPSG) should be performed in any suspected case of this condition, not only on patients who complain of sleep problems."
+        }
+      ],
+      "organ": "Sleep",
+      "test": "Video-polysomnography",
+      "who": "Suspected cases",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is confirmed by detecting IgLON5 antibodies in serum, usually by cell-based assay, with confirmation by immunohistochemistry on rat brain to avoid false-positive results. A positive IgLON5 antibody test almost always confirms the diagnosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Antibodies are tested with indirect immunofluorescence of HEK293 cells expressing IgLON5 (i.e., cell-based assay [CBA]). This test may show false-positive results particularly when low dilutions (1:10) of serum are used. To prevent this error, we recommend confirmation of results with rat brain immunohistochemistry."
+        },
+        {
+          "src": "S6",
+          "quote": "Despite this potential caveat, detection of IgLON5 antibodies almost always confirms the diagnosis of anti-IgLON5 disease."
+        }
+      ]
+    },
+    {
+      "text": "The HLA-DRB1*10:01-DQB1*05:01 haplotype is found in fewer than 3% of the normal population. It is found in about 59% of patients and supports the diagnosis. HLA genotyping can be a helpful tool in making the correct diagnosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Detection of the HLA-DRB1*10:01- DQB1*05:01 haplotype, which occurs in <3% of the normal population, supports the diagnosis of anti-IgLON5 disease. However, only 59% of patients have this haplotype"
+        },
+        {
+          "src": "S4",
+          "quote": "Therefore, HLA genotyping of a patient suspected of suffering from this condition can be a helpful tool in making the correct, definite diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Video-polysomnography is important to identify the characteristic sleep disorder. This includes abnormal non-REM sleep initiation, REM sleep behavior disorder, and breathing problems such as noisy breathing and apnea. It should be performed even if patients do not report sleep problems.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "v-PSG studies are important to identify the characteristic sleep disorder of anti-IgLON5 disease. It should be performed even if patients do not refer sleep problems."
+        },
+        {
+          "src": "S4",
+          "quote": "Characteristic findings for anti-IgLON5 disease in VPSG examination are abnormal NREM sleep initiation, rapid eye movement sleep behavior disorder (RBD), motor activation and breathing problems such as stridor and apnea."
+        }
+      ]
+    },
+    {
+      "text": "Standard tests of the fluid around the brain and spine, along with brain scans, often look normal or show unclear results. If the illness develops over weeks to a few months, signs of inflammation are more likely to be seen.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Routine CSF examination and brain MRI studies are usually normal or show nonspecific findings."
+        },
+        {
+          "src": "S6",
+          "quote": "These observations suggest that inflammatory changes are more commonly detected when the disease runs a subacute course."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis can be difficult because the symptoms are heterogeneous and can mimic other conditions. Anti-IgLON5 disease should be suspected when patients do not fulfill established clinical criteria for other neurodegenerative diseases or present symptoms that are common in anti-IgLON5 disease, particularly significant sleep disturbance.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Anti-IgLON5 disease can mimic several neurodegenerative diseases (mentioned further); thus, it has to be suspected when patients do not fulfil established clinical criteria for those diseases or present symptoms that are common in anti-IgLON5 disease."
+        },
+        {
+          "src": "S4",
+          "quote": "in conclusion, anti-IgLON5 disease can mimic many different conditions, so whenever a patient does not fulfill the diagnostic criteria for the above-mentioned disorders or has significant sleep disturbance, IgLON5 antibodies should be tested."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Progressive supranuclear palsy: Patients with anti-IgLON5 disease can present with gait impairment and supranuclear gaze palsy, resembling progressive supranuclear palsy. However, the predominant downgaze involvement typical of progressive supranuclear palsy is rare in anti-IgLON5 disease. The presence of typical sleep abnormalities alongside progressive supranuclear palsy-like symptoms can help in differential diagnosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The combination of gait impairment and supranuclear gaze palsy that occur in some patients with anti-IgLON5 disease may be reminiscent of PSP. An important diagnostic tip is that the predominant downgaze involvement, typical of PSP, is rare in anti-IgLON5 disease."
+        },
+        {
+          "src": "S4",
+          "quote": "The fact that typical sleep abnormalities occur among patients with anti-IgLON5 disease alongside PSP-like symptoms might be helpful during the process of differential diagnosis."
+        }
+      ],
+      "name": "Progressive supranuclear palsy (PSP)"
+    },
+    {
+      "text": "Multiple system atrophy: Anti-IgLON5 disease can mimic multiple system atrophy. This is particularly true in patients with gait impairment suggesting cerebellar ataxia along with sleep parasomnias, noisy breathing, or dysautonomia. However, severe orthostatic hypotension, which is common in multiple system atrophy, is not characteristic of anti-IgLON5 disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "MSA is another potential mimic, particularly in patients with anti-IgLON5 disease with gait impairment suggesting cerebellar ataxia along with sleep parasomnias, stridor, or dysautonomia (e.g., 26% of patients with anti-IgLON5 had urinary incontinence and 6% orthostatic hypotension). However, severe orthostatic hypotension, which is common in MSA, is not characteristic of anti-IgLON5 disease."
+        }
+      ],
+      "name": "Multiple system atrophy (MSA)"
+    },
+    {
+      "text": "Patients with a bulbar phenotype, mainly swallowing difficulties, are frequently considered to have myasthenia gravis. This is especially true when there is palpebral ptosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Patients with a bulbar phenotype, mainly dysphagia, are frequently considered to have motor neuron disease or myasthenia gravis. The latter is further suspected when there is palpebral ptosis, a symptom recorded in 23% of our patients with anti-IgLON5 disease."
+        }
+      ],
+      "name": "Myasthenia gravis"
+    },
+    {
+      "text": "If memory or thinking problems come with widespread jerky movements, Huntington disease is often considered.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "If cognitive deficits are associated with generalized chorea, Huntington disease is frequently considered."
+        }
+      ],
+      "name": "Huntington disease"
+    },
+    {
+      "text": "Patients with strong sleep disturbances may be wrongly diagnosed with Morvan syndrome at first. Both conditions involve sleep disturbances. But sleep test results for anti-IgLON5 disease are very different from those for Morvan syndrome.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Patients with anti-IgLON5 disease with prominent parasomnias may be initially misdiagnosed with Morvan syndrome. Although both disorders associate with parasomnias, the v-PSG findings of patients with anti-IgLON5 disease are substantially different from those of Morvan syndrome."
+        }
+      ],
+      "name": "Morvan syndrome"
+    },
+    {
+      "text": "Patients with main or only memory and thinking changes are usually checked for neurodegenerative dementia. A small number of these patients have antibodies that point to autoimmune encephalitis. This includes anti-IgLON5 disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Patients who present with predominant or isolated cognitive alterations are usually investigated for a neurodegenerative dementia or Creutzfeldt-Jakob disease depending on the clinical course."
+        },
+        {
+          "src": "S10",
+          "quote": "This study indicates that a small proportion of patients suspected to have neurodegenerative dementias have neuronal antibodies indicative of autoimmune encephalitis, including anti-IgLON5 disease"
+        }
+      ],
+      "name": "Neurodegenerative dementias"
+    },
+    {
+      "text": "If patients show signs of an overactive nervous system, stiff-person-like syndrome is often considered. Anti-IgLON5 disease can look like stiff-person syndrome. Muscle stiffness and exaggerated startle responses are key features.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "If patients present symptoms of nervous system hyperexcitability, stiff-person-like syndrome is often considered."
+        },
+        {
+          "src": "S4",
+          "quote": "Stiff-person-like syndrome has also been identified among patients with anti-IgLON5 disease in recently published studies. Muscle rigidity and hyperekplexia are the most characteristic features of this phenotype."
+        }
+      ],
+      "name": "Stiff-person syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Corticosteroids (e.g., intravenous methylprednisolone) are used as first-line immunotherapy. In a systematic review, the response rate for steroids was 34.2% (12/35). They are often used in combination with other immunotherapies.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The response rate by drug was 34.2% (12/35) for steroids"
+        },
+        {
+          "src": "S7",
+          "quote": "First-line therapy is the treatment of choice and comprises steroids, intravenous immunoglobulin, and plasmapheresis"
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "First-line immunotherapy",
+      "watch": "Response rate is modest; often used in combination",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravenous immunoglobulin (IVIg) is used as first-line immunotherapy. In a systematic review, the response rate for IVIg was 42.8% (9/21). Due to the IgG4 subclass predominance, which is unable to activate complement, rather poor improvement after IVIg monotherapy can be expected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The response rate by drug was 34.2% (12/35) for steroids, 42.8% (9/21) for IVIg, 46% (7/15) for PLEX, 100% (5/5) for AZA and 75% (3/4) for MMF."
+        },
+        {
+          "src": "S4",
+          "quote": "As the disease is caused by the presence of immunoglobulins G4 (IgG4) subclass, which is unable to activate complement and complement-mediated immune response, rather poor improvement after IVIG monotherapy can be expected."
+        }
+      ],
+      "name": "Intravenous immunoglobulin (IVIg)",
+      "use": "First-line immunotherapy",
+      "watch": "Poor improvement expected with monotherapy due to IgG4 subclass",
+      "standing": "In use"
+    },
+    {
+      "text": "Plasma exchange (plasmapheresis) is used as first-line immunotherapy. In a systematic review, the response rate for plasma exchange was 46% (7/15).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The response rate by drug was 34.2% (12/35) for steroids, 42.8% (9/21) for IVIg, 46% (7/15) for PLEX, 100% (5/5) for AZA and 75% (3/4) for MMF."
+        },
+        {
+          "src": "S7",
+          "quote": "First-line therapy is the treatment of choice and comprises steroids, intravenous immunoglobulin, and plasmapheresis"
+        }
+      ],
+      "name": "Plasma exchange (plasmapheresis)",
+      "use": "First-line immunotherapy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Rituximab is used as second-line immunotherapy. In a study, patients with plasma cells in the cerebrospinal fluid responded well to rituximab.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Instead, rituximab or novel anti-CD19/20 monoclonals like inebilizumab or obexelimab (currently in phase-3 clinical tirals) should be taken into consideration."
+        },
+        {
+          "src": "S7",
+          "quote": "Patients with plasma cells in the CSF responded well to rituximab (Strippel et al., 2022)."
+        },
+        {
+          "src": "S7",
+          "quote": "The response rate to first-line therapy was reported to be 55.8% (39/70), while that to second-line therapy, such as rituximab, cyclophosphamide, azathioprine, and mycophenolate mofetil, was 63% (17/27) (Fu et al., 2022)."
+        }
+      ],
+      "name": "Rituximab",
+      "use": "Second-line immunotherapy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cyclophosphamide is used as second-line immunotherapy.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The response rate to first-line therapy was reported to be 55.8% (39/70), while that to second-line therapy, such as rituximab, cyclophosphamide, azathioprine, and mycophenolate mofetil, was 63% (17/27) (Fu et al., 2022)."
+        }
+      ],
+      "name": "Cyclophosphamide",
+      "use": "Second-line immunotherapy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In a systematic review, the response rate for azathioprine was 100% (5/5), though this is based on a very small number of patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The response rate by drug was 34.2% (12/35) for steroids, 42.8% (9/21) for IVIg, 46% (7/15) for PLEX, 100% (5/5) for AZA and 75% (3/4) for MMF."
+        }
+      ],
+      "name": "Azathioprine",
+      "use": "Immunotherapy",
+      "watch": "Based on a very small number of patients (5)",
+      "standing": "In use"
+    },
+    {
+      "text": "In a systematic review, the response rate for mycophenolate mofetil was 75% (3/4), though this is based on a very small number of patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The response rate by drug was 34.2% (12/35) for steroids, 42.8% (9/21) for IVIg, 46% (7/15) for PLEX, 100% (5/5) for AZA and 75% (3/4) for MMF."
+        }
+      ],
+      "name": "Mycophenolate mofetil",
+      "use": "Immunotherapy",
+      "watch": "Based on a very small number of patients (4)",
+      "standing": "In use"
+    },
+    {
+      "text": "Combination therapy is more effective than monotherapy. In a systematic review, response was achieved more frequently with combination therapy (66.6%) than monotherapy (31.8%). Combination therapy with rituximab is suggested as a comprehensive approach.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Response was achieved more frequently with combination therapy vs monotherapy (14/21 [66.6%] vs 7/22 [31.8%])"
+        },
+        {
+          "src": "S4",
+          "quote": "Therefore, based on the immunological characteristics of the disease, the Authors suggest to use combination therapy with rituximab as a comprehensive approach ensuring the best possible results."
+        }
+      ],
+      "name": "Combination immunotherapy",
+      "use": "To improve response rates",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Positive airway pressure treatments (CPAP, BiLevel therapy) can be used for obstructive sleep apnea. They help breathing symptoms. But they do not affect abnormal sleep behavior or movements.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Positive airway pressure treatments (CPAP, BiLevel therapy) can be used in patients with obstructive sleep apnea. They improve respiratory symptoms, but have no influence on abnormal sleep behavior and movements."
+        }
+      ],
+      "name": "Positive airway pressure (CPAP, BiLevel)",
+      "use": "To improve respiratory symptoms in obstructive sleep apnea",
+      "watch": "No influence on abnormal sleep behavior and movements",
+      "standing": "In use"
+    },
+    {
+      "text": "Tracheotomy may be necessary to prevent sudden death from respiratory failure or laryngeal symptoms. In a systematic review of 28 patients, 78.5% required tracheotomy. Early tracheotomy may be necessary even in patients with initial vocal cord mobility.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The literature review included 16 articles yielded 28 patients, revealing that 78.5% required tracheotomy due to respiratory failure or laryngeal symptoms."
+        },
+        {
+          "src": "S2",
+          "quote": "The two case reports align with these findings, illustrating that early tracheotomy may be necessary to prevent sudden death, even in patients with initial VC mobility."
+        }
+      ],
+      "name": "Tracheotomy",
+      "use": "To prevent sudden death from respiratory failure",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern is not applicable, meaning it is not considered a hereditary condition in the traditional sense. However, there is a strong association with the HLA-DRB1*10:01-DQB1*05:01 haplotype, which suggests a genetic predisposition to autoimmune disease development. This haplotype occurs in fewer than 3% of the normal population but is found in about 59% of patients.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S4",
+          "quote": "A strong association between this disease and the presence of HLA-DRB1*10:01 and HLA-DQB1*05:01 alleles (Human Leukocyte Antigens) may be evidence for the theory of genetic predisposition to autoimmune disease development"
+        },
+        {
+          "src": "S6",
+          "quote": "Detection of the HLA-DRB1*10:01- DQB1*05:01 haplotype, which occurs in <3% of the normal population, supports the diagnosis of anti-IgLON5 disease. However, only 59% of patients have this haplotype"
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The disease can significantly impact daily life due to symptoms such as gait instability with frequent falls, and swallowing difficulties. Some patients require dietary modifications or a feeding tube.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Moderate/severe dysphagia was the most frequent symptom (58% of patients), with up to a third of these patients requiring dietary modifications and less frequently a feeding tube or percutaneous endoscopic gastrostomy."
+        },
+        {
+          "src": "S6",
+          "quote": "The most common cause of gait impairment is postural instability accompanied by altered postural reflexes, resulting in frequent falls."
+        }
+      ],
+      "title": "Daily living and support"
+    },
+    {
+      "text": "Asking both the patient and their bed partner directly about sleep problems is key to finding the specific sleep disorder.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "careful inquiry of sleep problems by direct questioning of the patient and bed partner is crucial to identify the sleep disorder that is characteristic of the disease."
+        }
+      ],
+      "title": "Sleep and bed partner"
+    },
+    {
+      "text": "Cognitive impairment can lead to dementia in severe cases. Some patients also have neuropsychiatric symptoms such as anxiety, depression, or hallucinations.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cognitive decline is a common clinical manifestation of anti-IgLON5 disease and can even lead to dementia in severe cases."
+        },
+        {
+          "src": "S6",
+          "quote": "Of these, 18% fulfilled the criteria of dementia, and some of them also had confusional episodes, anxiety, depression, apathy, delusions, or hallucinations."
+        }
+      ],
+      "title": "Cognition and mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the disease primarily autoimmune or neurodegenerative?",
+      "a": {
+        "text": "The disease is mainly an immune attack on the body. The tau protein build-up is likely a later effect. This is suggested by the fact that tau deposits were not found in the brains of patients who died early. It is also suggested by the fact that IgLON5 antibodies cause a permanent drop in the amount of IgLON5 on the cell surface, and by the fact that the internal structure of nerve cells becomes disorganised.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "The absence of tau deposits in the brain of patients who died early, the demonstration that IgLON5 antibodies cause an irreversible decrease in cell-surface levels of IgLON5, and a disorganization of the neuronal cytoskeleton suggest that the disease is primarily autoimmune and the tauopathy a secondary event."
+          }
+        ]
+      },
+      "b": {
+        "text": "The exact nature of the disease is not fully understood. It is not clear whether a strong immune response, driven by antibodies, causes the nerve damage. Or, it is not clear whether the ongoing build-up of tau protein makes the immune response worse.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "It has not been fully established whether intense inflammatory response mediated by antibody activity leads to neurodegeneration or if the ongoing tau pathological accumulation exacerbates the immunological response. Therefore, the exact nature of the disease remains unclear."
+          }
+        ]
+      }
+    },
+    {
+      "q": "How effective is immunotherapy?",
+      "a": {
+        "text": "Immunotherapy is suboptimal, with less than 40% of patients having a meaningful response. In a systematic review, 43.4% responded to immunotherapy.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Unlike other autoimmune encephalitides associated with antibodies against neuronal surface antigens, anti-IgLON5 disease runs a chronic progressive course in more than 70% of patients while less than 40% have a meaningful response to immunotherapy."
+          },
+          {
+            "src": "S3",
+            "quote": "A response to IT was observed in 20 (43.4%)"
+          }
+        ]
+      },
+      "b": {
+        "text": "Immunotherapy seems to work better than was previously thought. It can be effective in about half of patients. In one group, 54% had a positive response to immunotherapy. In one study, long-term immunotherapy was effective in 75% of patients.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "A positive response to immunotherapy was observed in 37 (54%) of the patients."
+          },
+          {
+            "src": "S7",
+            "quote": "In general, immunotherapy seems to be more effective than was previously thought and can be effective in half of the patients. Long-term use may benefit an even greater number of patients."
+          },
+          {
+            "src": "S7",
+            "quote": "In the same study, long-term immunotherapy, including first- and second-line therapy, was found to be effective in 75% (27/36) patients."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis, and how reliable are they?",
+        "Should we have a video-polysomnography even if sleep problems are not the main concern?",
+        "What is the role of HLA genotyping in our case?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What is the expected benefit of immunotherapy for our specific symptoms?",
+        "Are there any signs that would suggest we need airway management, such as CPAP or tracheotomy?",
+        "How will we know if the treatment is working, and what should we watch for?"
+      ]
+    },
+    {
+      "when": "About daily life and monitoring",
+      "qs": [
+        "What changes should we make at home to reduce the risk of falls or choking?",
+        "How often should we have follow-up appointments, and what tests will be repeated?",
+        "Who should we contact if symptoms worsen suddenly, especially breathing or swallowing?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause and triggers of the disease are not known. The trigger of IgLON5 autoimmunity remains unknown.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The trigger of IgLON5 autoimmunity remains unknown."
+        },
+        {
+          "src": "S6",
+          "quote": "as in many autoimmune diseases, we do not know the cause and triggers of the disease."
+        }
+      ]
+    },
+    {
+      "text": "The function of the IgLON5 protein is largely unknown. Although it is a cell adhesion molecule, its specific role in the nervous system and other tissues is not fully understood.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "the function of IgLON5 is largely unknown."
+        },
+        {
+          "src": "S10",
+          "quote": "IgLON5 is a cell adhesion molecule, but the function is unclear."
+        }
+      ]
+    },
+    {
+      "text": "We do not know the best treatment. We also do not know how different symptoms respond to treatment. The best immunotherapy or mix of treatments to stop the disease or slow its progress is currently unclear.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is presently unclear which is the best immunotherapy or combination of treatments to induce remissions or modify the progressive course of the disease."
+        },
+        {
+          "src": "S6",
+          "quote": "We do not know whether all symptoms have the same probability to improve with immunotherapy."
+        }
+      ]
+    },
+    {
+      "text": "The natural course and cause of death in anti-IgLON5 disease are not fully understood. Finding the cause of death is a key task for future research. For example, it is not confirmed if upper airway blockage from vocal cord paralysis is a main cause of death.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Determining the cause of death is an important task for future investigations; for example, if upper airway obstruction due to vocal cord palsy, which is frequent in patients with anti-IgLON5 disease, is confirmed to be a main cause of death, early continuous positive airway pressure (CPAP) therapy and tracheostomy should be considered."
+        }
+      ]
+    },
+    {
+      "text": "The harmful role of IgLON5 antibodies must be proven using strong living models. The reported models where patient antibodies were given to animals did not meet all the criteria for antibody pathogenicity.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The reported models of passive transfer of patients' antibodies to animals did not fulfil all the criteria of antibody pathogenicity"
+        },
+        {
+          "src": "S6",
+          "quote": "The pathogenic role of IgLON5 antibodies has to be demonstrated using robust in vivo models."
+        }
+      ]
+    },
+    {
+      "text": "The prevalence and incidence of the disease are not known, as there are no population-based studies. The disease probably remains underdiagnosed.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There are no population-based studies on the incidence and prevalence of anti-IgLON5 disease, which probably remains underdiagnosed."
+        }
+      ]
+    }
+  ]
+}

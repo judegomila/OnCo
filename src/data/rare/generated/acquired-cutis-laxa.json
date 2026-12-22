@@ -1,0 +1,356 @@
+{
+  "orpha": "228285",
+  "slug": "acquired-cutis-laxa",
+  "name": "Acquired cutis laxa",
+  "synonyms": [
+    "Cutis laxa acquisita"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:228285",
+      "url": "https://www.orpha.net/en/disease/detail/228285",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kumar 2016: Generalized acquired cutis laxa type 1: a case report and brief review of literature",
+      "url": "https://doi.org/10.5070/d3223030369",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Khodeir 2024: Acquired cutis laxa: a clinical review",
+      "url": "https://doi.org/10.1111/ijd.17338",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Peralta-Amaro 2024: Type I acquired cutis laxa: Report of a unique progressive case and short review",
+      "url": "https://doi.org/10.1016/j.amjms.2024.01.015",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Yamashita 2024: Acquired cutis laxa secondary to acute generalized exanthematous pustulosis: A case report and mini-review of literature",
+      "url": "https://doi.org/10.1111/1346-8138.16860",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Acquired cutis laxa is a rare, non-inherited skin condition where the skin becomes loose and saggy. It can appear at any age and is often linked to other health problems, such as inflammatory or autoimmune diseases.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Acquired cutis laxa (ACL) is a rare, nonhereditary cutaneous disorder characterized by saggy inelastic skin."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly, Infancy."
+      },
+      {
+        "src": "S3",
+        "quote": "It has been associated with various inflammatory, autoimmune, and neoplastic diseases, in addition to certain infections and medication."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Acquired cutis laxa (ACL) is a rare connective tissue disorder that is not inherited. It is characterized by the loss of elastic tissue in the skin, leading to loose, pendulous, and saggy skin that can look like premature aging. It can affect either a localized area or the entire body.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Acquired cutis laxa (ACL) is a rare, nonhereditary cutaneous disorder characterized by saggy inelastic skin."
+        },
+        {
+          "src": "S4",
+          "quote": "Cutis laxa is a rare connective tissue disorder, characterized by a reduced number and abnormal properties of elastic fibers throughout the dermis, creating a clinical appearance of premature aging."
+        },
+        {
+          "src": "S4",
+          "quote": "It can be subdivided into inherited and acquired, the latter rarer than the former, and skin involvement may be localized or generalized."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause of ACL is unknown, but it is frequently associated with other medical conditions. In a review of 110 patients, inflammatory disorders were the most common association, followed by neoplastic (cancer) disorders. In cases linked to cancer, the skin changes often appeared years before the cancer was diagnosed. ACL can also be associated with specific medications or infections.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The etiology of acquired cutis laxa (ACL) remains unknown and there is no definitive treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "ACL was most commonly associated with inflammatory disorders (43%) followed by neoplastic disorders (27%)."
+        },
+        {
+          "src": "S3",
+          "quote": "In 73% of the neoplastic-associated cases, ACL occurred on average 2.4 years before malignancy onset."
+        },
+        {
+          "src": "S3",
+          "quote": "In 10% of the cases, ACL was associated with a particular drug, and in 2%, it was associated with specific infections."
+        },
+        {
+          "src": "S3",
+          "quote": "The total number of included patients was 110, with a mean age of 36.4 years at presentation (range 0.25-78) and a M:F sex ratio of 1.24."
+        }
+      ]
+    },
+    {
+      "text": "A skin biopsy can show a reduction and fragmentation of elastic fibers. In one reported case, autoimmune, infectious, and neoplastic conditions were ruled out. Treatment is challenging, and the condition is generally difficult to treat and irreversible.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Histological analysis of the skin revealed reduction and fragmentation of elastic fibers."
+        },
+        {
+          "src": "S4",
+          "quote": "Autoimmune, infectious, and neoplastic diseases were ruled out."
+        },
+        {
+          "src": "S5",
+          "quote": "Although treatment for ACL secondary to neutrophilic dermatosis, such as dapsone, oral prednisolone, adalimumab, and plastic surgery were reported, ACL is generally refractory and irreversible."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "It is not inherited",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Acquired cutis laxa (ACL) is a rare, nonhereditary cutaneous disorder characterized by saggy inelastic skin."
+        }
+      ],
+      "value": "Nonhereditary"
+    },
+    {
+      "text": "In a review of 110 patients, inflammatory disorders were the most common associated condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The total number of included patients was 110, with a mean age of 36.4 years at presentation (range 0.25-78) and a M:F sex ratio of 1.24."
+        },
+        {
+          "src": "S3",
+          "quote": "ACL was most commonly associated with inflammatory disorders (43%) followed by neoplastic disorders (27%)."
+        }
+      ],
+      "value": "43%"
+    },
+    {
+      "text": "In cases linked to cancer, the skin changes often appeared before the cancer was diagnosed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In 73% of the neoplastic-associated cases, ACL occurred on average 2.4 years before malignancy onset."
+        }
+      ],
+      "value": "2.4 years"
+    },
+    {
+      "text": "The condition can appear at any age, from infancy to old age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly, Infancy."
+        }
+      ],
+      "value": "Any age"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is associated with underlying factors such as inflammatory diseases, infections, or medications.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It has been associated with various inflammatory, autoimmune, and neoplastic diseases, in addition to certain infections and medication."
+        }
+      ]
+    },
+    {
+      "text": "The loss of elastic tissue in the dermis leads to skin that is loose, saggy, and inelastic.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cutis laxa, clinically characterized by loose and pendulous skin related to loss of elastic tissue, is a rare heterogeneous condition."
+        }
+      ]
+    },
+    {
+      "text": "The skin may take on a wrinkled or prematurely aged appearance, and in some cases, internal organs may also be affected.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cutis laxa is a rare connective tissue disorder, characterized by a reduced number and abnormal properties of elastic fibers throughout the dermis, creating a clinical appearance of premature aging."
+        },
+        {
+          "src": "S4",
+          "quote": "We present the case of a 30-year-old man diagnosed with type I ACL with progressive systemic involvement at the renal, pulmonary, and digestive levels."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can begin in infancy, childhood, adolescence, adulthood, or old age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly, Infancy."
+        }
+      ],
+      "age": "Any age",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin becomes saggy and inelastic, and can appear prematurely aged.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Acquired cutis laxa (ACL) is a rare, nonhereditary cutaneous disorder characterized by saggy inelastic skin."
+        },
+        {
+          "src": "S4",
+          "quote": "creating a clinical appearance of premature aging."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "In one reported case, the condition affected internal organs, including the kidneys, lungs, and digestive system.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We present the case of a 30-year-old man diagnosed with type I ACL with progressive systemic involvement at the renal, pulmonary, and digestive levels."
+        }
+      ],
+      "part": "Internal organs",
+      "name": "Internal organs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A skin biopsy can show a reduction and fragmentation of elastic fibers.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Histological analysis of the skin revealed reduction and fragmentation of elastic fibers."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Acquired cutis laxa (ACL) is a rare, nonhereditary skin condition that causes saggy, inelastic skin. It is distinct from the inherited (congenital) forms of the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Acquired cutis laxa (ACL) is a rare, nonhereditary cutaneous disorder characterized by saggy inelastic skin."
+        },
+        {
+          "src": "S2",
+          "quote": "It is classified into congenital and acquired types."
+        }
+      ],
+      "name": "Inherited cutis laxa"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Immunosuppressive treatments, such as prednisone, cyclophosphamide, and rituximab, have been used to manage systemic involvement and limit progression.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Immunosuppressive treatment was started with prednisone, cyclophosphamide, and rituximab, with which a complete response to proteinuria was achieved and the progression of lung damage was limited."
+        }
+      ],
+      "name": "Immunosuppressive treatment",
+      "use": "Systemic involvement",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Topical corticosteroids and oral antihistamines have been used in some cases.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "He was treated with topical corticosteroids and oral antihistamines."
+        }
+      ],
+      "name": "Topical corticosteroids and oral antihistamines",
+      "use": "Treatment",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Acquired cutis laxa is not inherited, so it is not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Acquired cutis laxa (ACL) is a rare, nonhereditary cutaneous disorder characterized by saggy inelastic skin."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to find the cause of the skin changes?",
+        "Could this be related to an underlying health condition?",
+        "How often should we check for changes in the skin or other organs?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the goals of the treatment plan?",
+        "Are there any treatments that can help with the loose skin?",
+        "What side effects should we watch for with the prescribed medicines?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "How will this condition affect my child's daily life?",
+        "What kind of specialist care will we need over time?",
+        "Are there any support groups or resources for families dealing with this?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of acquired cutis laxa is not yet known.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The etiology of acquired cutis laxa (ACL) remains unknown and there is no definitive treatment."
+        }
+      ]
+    },
+    {
+      "text": "There is no definitive treatment that works for everyone.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The etiology of acquired cutis laxa (ACL) remains unknown and there is no definitive treatment."
+        }
+      ]
+    }
+  ]
+}

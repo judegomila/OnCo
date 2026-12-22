@@ -1,0 +1,573 @@
+{
+  "orpha": "349",
+  "slug": "fucosidosis",
+  "name": "Fucosidosis",
+  "synonyms": [
+    "Alpha-L-fucosidase deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:349",
+      "url": "https://www.orpha.net/en/disease/detail/349",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kaur 2019: Diagnosis and Supportive Management of Fucosidosis: A Case Report",
+      "url": "https://doi.org/10.7759/cureus.6139",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Stepien 2020: Fucosidosis-Clinical Manifestation, Long-Term Outcomes, and Genetic Profile-Review and Case Series",
+      "url": "https://doi.org/10.3390/genes11111383",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Wang 2020: Fucosidosis in a Chinese boy: a case report and literature review",
+      "url": "https://doi.org/10.1177/0300060520911269",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Pekdemir 2025: Fucosidosis: A Review of a Rare Disease",
+      "url": "https://doi.org/10.3390/ijms26010353",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "NCT07615400: A Long-Term Observational Study of Patients With Fucosidosis",
+      "url": "https://clinicaltrials.gov/study/NCT07615400",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Fucosidosis is a rare inherited disorder in which a missing enzyme causes waste to build up in cells, especially in the brain. It leads to loss of movement and speech, coarse facial features, and repeated chest infections.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Fucosidosis is a neurodegenerative disorder which progresses inexorably. Clinical features include coarse facial features, growth retardation, recurrent upper respiratory infections, dysostosis multiplex, and angiokeratoma corporis diffusum."
+      },
+      {
+        "src": "S3",
+        "quote": "Fucosidosis (OMIM# 230000) is a lysosomal storage disease (LSD) caused by biallelic pathogenic variants in FUCA1 gene localized on chromosome 1p36.11."
+      },
+      {
+        "src": "S3",
+        "quote": "As a result of the hydrolytic enzyme deficiency, incomplete catabolism of N- and O-glycosylproteins results in the accumulation of fucose-containing glycolipids and glycoproteins in various tissues and urine."
+      },
+      {
+        "src": "S3",
+        "quote": "The impaired hydrolysis of terminal α-L-fucoside linkages in glycosphingolipids and glycoproteins leads to accretion of fucose-containing oligosaccharides, glycoproteins, and glycolipids in the brain, liver and skin."
+      },
+      {
+        "src": "S3",
+        "quote": "Forty-one percent of the patients lost the ability to sit, 38% lost the ability to stand, 50% became unable to walk alone, and 67% lost the ability to speak."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Fucosidosis is a rare autosomal recessive lysosomal storage disease caused by mutations in the FUCA1 gene, leading to a deficiency of the enzyme alpha-L-fucosidase. This deficiency causes fucose-containing glycolipids and glycoproteins to accumulate in various tissues, including the brain, liver, and skin, resulting in progressive neurological deterioration and multi-organ involvement.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fucosidosis (OMIM# 230000) is a lysosomal storage disease (LSD) caused by biallelic pathogenic variants in FUCA1 gene localized on chromosome 1p36.11. Mutations result in α-L-fucosidase (EC 3.2.1.51) deficiency in almost all patients."
+        },
+        {
+          "src": "S3",
+          "quote": "As a result of the hydrolytic enzyme deficiency, incomplete catabolism of N- and O-glycosylproteins results in the accumulation of fucose-containing glycolipids and glycoproteins in various tissues and urine."
+        },
+        {
+          "src": "S3",
+          "quote": "The impaired hydrolysis of terminal α-L-fucoside linkages in glycosphingolipids and glycoproteins leads to accretion of fucose-containing oligosaccharides, glycoproteins, and glycolipids in the brain, liver and skin."
+        },
+        {
+          "src": "S3",
+          "quote": "Fucosidosis is a neurodegenerative disorder which progresses inexorably."
+        },
+        {
+          "src": "S3",
+          "quote": "Fucosidosis is an autosomal recessive disorder induced by biallelic mutations in the structural gene of α-L-fucosidosis ( FUCA1 )."
+        }
+      ]
+    },
+    {
+      "text": "The condition is clinically variable and has traditionally been divided into two types: Type I, which is severe with rapid neurological decline and death typically before age 10, and Type II, which has a slower progression and may allow survival into adulthood. However, current opinion suggests these may represent a single disorder with a spectrum of severity rather than two distinct types.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Type I: a rapidly-progressing neurodegenerative course, leading to decerebration and death typically before the age of 10 years; Type II: a milder course, with slower neurological symptoms progression, possible survival into adulthood, and most patients develop angiokeratoma corporis diffusum."
+        },
+        {
+          "src": "S5",
+          "quote": "However, current opinion is that severity of the clinical disorder might exist on a continuum rather than two clear-cut distinct types as considered previously."
+        }
+      ]
+    },
+    {
+      "text": "The disease is very rare, with approximately 120 cases reported worldwide. It is inherited in an autosomal recessive pattern, meaning each sibling of an affected child has a 25% chance of being affected. The highest incidence has been described in Italy, the Hispanic-American population of New Mexico and Colorado, and Cuba.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "So far approximately 120 cases have been described."
+        },
+        {
+          "src": "S3",
+          "quote": "Fucosidosis is inherited in an autosomal recessive manner, which means that each sibling of the patient from the same biological parents has a 25% risk of being affected, a 50% chance of being an heterozygous healthy carrier, and a 25% chance of being healthy and not a carrier."
+        },
+        {
+          "src": "S3",
+          "quote": "The highest incidence has been described in Italy, in the Hispanic-American population of New Mexico and Colorado, and in Cuba."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fucosidosis is an orphan disease with a very low incidence of <1/200,000."
+        }
+      ],
+      "value": "<1 in 200,000"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Number of reported cases",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "So far approximately 120 cases have been described."
+        }
+      ],
+      "value": "Approximately 120"
+    },
+    {
+      "text": "Approved treatments",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "There is currently no approved treatment for patients with fucosidosis."
+        }
+      ],
+      "value": "None"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the FUCA1 gene leads to a shortage or absence of the enzyme alpha-L-fucosidase.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fucosidosis (OMIM# 230000) is a lysosomal storage disease (LSD) caused by biallelic pathogenic variants in FUCA1 gene localized on chromosome 1p36.11. Mutations result in α-L-fucosidase (EC 3.2.1.51) deficiency in almost all patients."
+        }
+      ]
+    },
+    {
+      "text": "Without this enzyme, fucose-containing substances cannot be broken down and build up inside cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As a result of the hydrolytic enzyme deficiency, incomplete catabolism of N- and O-glycosylproteins results in the accumulation of fucose-containing glycolipids and glycoproteins in various tissues and urine."
+        }
+      ]
+    },
+    {
+      "text": "The build-up of these substances damages cells, particularly in the brain, leading to progressive loss of movement and speech.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The central nervous system is particularly vulnerable, with lysosomal dysfunction causing microglial activation, inflammation, and neuronal loss, leading to the neurodegenerative symptoms of fucosidosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Forty-one percent of the patients lost the ability to sit, 38% lost the ability to stand, 50% became unable to walk alone, and 67% lost the ability to speak."
+        }
+      ]
+    },
+    {
+      "text": "The storage also affects other organs, causing coarse facial features, bone changes, skin lesions, and repeated respiratory infections.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinical features include coarse facial features, growth retardation, recurrent upper respiratory infections, dysostosis multiplex, and angiokeratoma corporis diffusum."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the severe form (Type I), symptoms begin by about 6 months of age, with rapid loss of skills and death typically before age 10.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Type I: a rapidly-progressing neurodegenerative course, leading to decerebration and death typically before the age of 10 years"
+        },
+        {
+          "src": "S2",
+          "quote": "Type one is the more severe form, beginning by six months and leading to rapid neurologic deterioration and demise by the first decade of life."
+        }
+      ],
+      "age": "Infancy (by 6 months)",
+      "title": "Early onset"
+    },
+    {
+      "text": "In the milder form (Type II), symptoms appear around 18 months to two years of age, with slower progression and possible survival into adulthood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Type II: a milder course, with slower neurological symptoms progression, possible survival into adulthood"
+        },
+        {
+          "src": "S2",
+          "quote": "Type two has a relatively moderate course compared to type one with a slower neurologic deterioration that begins at around 18 months to two years of age."
+        }
+      ],
+      "age": "Around 18 months to two years",
+      "title": "Later onset"
+    },
+    {
+      "text": "In 60 patients, the average age when the first symptom appeared was 1.2 years. The youngest was 0.0 years old, and the oldest was 5.5 years old.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The mean age at presentation of the first symptom in 60 patients was 1.2 +/− 0.8 years (range: 0.0–5.5 years)."
+        }
+      ],
+      "age": "Average 1.2 years",
+      "title": "Typical presentation"
+    },
+    {
+      "text": "Angiokeratomas (small red or purple skin spots) are more likely to be found in older patients, with about 34% of patients under 10 having them, compared to 88% of those over 20.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Only about 34% of patients below 10 years of age have angiokeratoma, whereas 88% of patients older than 20 years show the skin change."
+        }
+      ],
+      "age": "More common with age",
+      "title": "Skin changes"
+    }
+  ],
+  "body": [
+    {
+      "text": "Red or purple pinhead-sized spots (angiokeratomas) are common, especially in older patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Angiokeratoma corporis diffusum was present in most (51%) patients, particularly in those living ten years and longer"
+        },
+        {
+          "src": "S3",
+          "quote": "Red, purple pinhead-sized raised skin lesions usually develop on the lower abdomen and genitalia, while tiny scattered angiomas cover most of the body."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Repeated respiratory infections are very common and are a major cause of death.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Up to 78% of patients experience respiratory tract infections."
+        },
+        {
+          "src": "S3",
+          "quote": "It was documented that around 60% of patients die secondary to respiratory infections and neurological deteriorations."
+        }
+      ],
+      "part": "Lungs and airways",
+      "name": "Respiratory"
+    },
+    {
+      "text": "Bone changes (dysostosis multiplex) can affect up to 58% of patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Some patients also have non-specific features of dysostosis multiplex, which may affect up to 58% of patients."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Skeletal"
+    },
+    {
+      "text": "Enlargement of the liver can occur, but this is not usually progressive. Enlargement of the spleen can also occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hepatomegaly was documented in 20% to 40% of patients and was not progressive. Splenomegaly was documented in 25% of patients."
+        }
+      ],
+      "part": "Liver and spleen",
+      "name": "Abdominal organs"
+    },
+    {
+      "text": "Dilated and twisted blood vessels in the eyes are common, but severe vision loss is uncommon.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dilated and tortuous retinal veins were observed in 54%, dilated and tortuous conjunctival vessels in 53%, microaneurysms of conjunctival vessels in 41%, corneal opacities in 11%, and pigmentary retinopathy in 7% of patients and vision loss in 6% of patients. Severe visual impairment is uncommon."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Mild heart valve problems can occur, but serious heart disease is not common.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cardiomyopathy is not a common feature but mild mitral regurgitation was found in 50% of patients investigated."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Brain MRI can show characteristic findings, including low signal in the globus pallidus on T2-weighted images and high signal on T1-weighted images, along with white matter changes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Apart from the white matter changes, the grey matter changes were described in fucosidosis and are characterized by signal changes in the globi pallidi. This unique-for-fucosidosis feature manifests as marked hypointensity on T2/FLAIR sequences, and hyperintensity on T1 sequences."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be delayed, especially if the child does not have obvious coarse facial features, enlarged organs, or joint contractures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Atypical presentation of fucosidosis may lead to delay in diagnosis, in particular in absence of coarse features or hepatosplenomegaly or joint contractures."
+        }
+      ]
+    },
+    {
+      "text": "Urinary screening for glycosaminoglycans does not detect fucosidosis, so specific enzyme analysis is required. A negative urine test does not rule out the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is worth emphasizing that urinary screening of glycosaminoglycans (GAGs) does not detect this rare LSD, which requires specific enzyme analysis of plasma and leucocytes samples, followed by genetic analysis of FUCA1 mutations."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Fucosidosis can be mistaken for other lysosomal storage diseases, such as aspartylglucosaminuria, galactosialidosis, mannosidosis, mucolipidosis type two, Schindler disease, and sialidosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The work-up was initiated by her neurologist and geneticist at the time with a high possibility of glycoprotein storage disorders like aspartylglucosaminuria, fucosidosis, galactosialidosis, alpha-mannosidosis, beta-mannosidosis, mucolipidosis type two, Schindler disease, and sialidosis."
+        }
+      ],
+      "name": "Other lysosomal storage diseases"
+    },
+    {
+      "text": "Repeated chest infections and high sweat electrolytes can resemble cystic fibrosis, but the immune system in fucosidosis is usually normal, and the problem is with mucus clearance rather than an immune defect.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "High sweat electrolytes and recurrent infections of the respiratory tract are features of both disorders. Fucosidosis patients often have recurrent infections confined to areas of mucus-secreting ciliated epithelia but their immune system was shown to be intact"
+        }
+      ],
+      "name": "Cystic fibrosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Supportive care is the mainstay of treatment, involving a multidisciplinary team to manage symptoms. This can improve quality of life and may prolong survival.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The cornerstone of management is generally supportive with physiotherapy and other allied health input."
+        },
+        {
+          "src": "S2",
+          "quote": "early diagnosis and management of the symptoms with a multi-systemic supportive care approach can improve the quality of life and may also prolong the life of those patients diagnosed with fucosidosis."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To manage symptoms and improve quality of life",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines such as anti-epileptic drugs (e.g., levetiracetam) are used to control seizures, and baclofen or botulinum toxin injections may be used to manage dystonia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "seizures were controlled with anti-epileptic therapy (levetiracetam) and dystonia was treated with baclofen, botulinum toxin injections, and physical, occupational, and massage therapy."
+        }
+      ],
+      "name": "Anti-epileptic drugs and muscle relaxants",
+      "use": "To control seizures and manage dystonia",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Airway clearance techniques, along with inhalers and antibiotics, are used to manage respiratory symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The lower respiratory tract symptoms were managed with oxygen, albuterol, and fluticasone inhalers, nebulized beclomethasone, oral clindamycin, and an airway clearance system."
+        }
+      ],
+      "name": "Respiratory management",
+      "use": "To manage breathing difficulties",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Enzyme replacement therapy is being tested in preclinical studies, including in dogs, where it was shown to be safe and to partially improve brain damage. It has not been used in people yet.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Enzyme replacement therapy (ERT) for fucosidosis is currently being tested in preclinical studies. It is the first glycoprotein disorder to use intracisternal ERT to deliver a recombinant enzyme directly to the central nervous system (CNS) in a canine. It was confirmed that the enzyme was higher near the injection site (39–73% of normal) and lower in deep brain structures (2.6–5.5% of normal), but it reached all areas of the CNS. The direct CNS delivery of the enzyme was shown to be safe and in a follow-up study (in the same experiment) partial improvement in neuropathology following intracisternal ERT has been shown, implying that perhaps a more intensive ERT protocol is required to improve outcomes."
+        }
+      ],
+      "name": "Enzyme replacement therapy",
+      "use": "To treat fucosidosis",
+      "watch": "It is only being tested in animals so far.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Hematopoietic stem cell transplantation has been used in a small number of people with fucosidosis, with some showing stable symptoms and improvements in brain scans and development. It is not effective when the disease is already advanced, and the treatment carries a high risk of death.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Haematopoietic-stem-cell transplantation (HSCT) showed promising results in canines with fucosidase deficiency; α-L-fucosidase enzyme activity normalized in leucocytes, plasma, and neural and visceral tissues. HSCT was applied in a small number of patients with fucosidosis with symptoms stabilization in some cases. It was first attempted in an asymptomatic 7-month-old child who was diagnosed with fucosidosis after the diagnosis of the symptomatic older brother. After it was reported as an effective treatment, it was performed very uncommonly, and only after careful patient selection. Earlier transplant appeared to be more effective in fucosidosis than transplant after symptoms fully manifest. After successful transplantation, a gradual increase in α–L fucosidase levels was observed in plasma, white blood cells, and cerebrospinal fluid, as well as an improvement in myelination on MRI scan for up to 4 years after transplantation. In a case described by Milano et al. at four years post-HSCT, there were major improvements in MRI findings, psychomotor development, swallowing, and number of respiratory tract infections. In a case of a symptomatic 3-year-old girl who underwent an umbilical cord blood (UCB) HSCT, a remarkable regression of neurological symptoms after HSCT was detected, cranial MRI results at two years post-HCT improved, a prior lactic acid peak disappeared on MRS, but no impact on dysostosis multiplex was observed. Two out of three other patients showed decelerating of neurologic progress and a dramatic reduction in respiratory infections after HSCT. Other HSCT-related trials were completed in 2008."
+        },
+        {
+          "src": "S6",
+          "quote": "However, this treatment method is not effective when individuals are diagnosed with advanced disease. In addition, finding a suitable donor for bone marrow transplantation is difficult due to the presence of more than one child affected by fucosidosis in the family. The body’s immune system is weakened due to chemotherapy applied after transplantation, leaving the body vulnerable to microbes and infections. For this reason, the risk of death is seen as high with this treatment method."
+        }
+      ],
+      "name": "Hematopoietic stem cell transplantation",
+      "use": "To treat fucosidosis",
+      "watch": "It is not effective when the disease is advanced, and the risk of death is high.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Fucosidosis is inherited in an autosomal recessive pattern. This means both parents must carry a copy of the faulty gene. Each child of two carrier parents has a 25% chance of being affected, a 50% chance of being a healthy carrier, and a 25% chance of being neither affected nor a carrier.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fucosidosis is inherited in an autosomal recessive manner, which means that each sibling of the patient from the same biological parents has a 25% risk of being affected, a 50% chance of being an heterozygous healthy carrier, and a 25% chance of being healthy and not a carrier."
+        }
+      ],
+      "q": "What are the chances for future children?"
+    },
+    {
+      "text": "Once the specific gene changes are found in an affected family member, parents can choose to have prenatal testing or preimplantation genetic testing in future pregnancies. Only molecular genetic testing is useful for this.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Once the FUCA1 pathogenic variants have been identified in an affected family member, parents may decide on prenatal testing in the subsequent pregnancy or preimplantation genetic testing (PGT-M). Only molecular genetic testing can be used."
+        }
+      ],
+      "q": "What options are there for future pregnancies?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Daily life requires support with movement and feeding. Physiotherapy, occupational therapy, and massage therapy can help maintain skills and comfort. A gastrostomy tube may be needed for feeding.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "dystonia was treated with baclofen, botulinum toxin injections, and physical, occupational, and massage therapy."
+        },
+        {
+          "src": "S2",
+          "quote": "Gastrointestinal Gastrostomy tube, feeding therapy, famotidine (GERD)"
+        }
+      ],
+      "title": "Daily care"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Are there two distinct types of fucosidosis?",
+      "a": {
+        "text": "Some sources describe two clear types: Type I (severe, early onset) and Type II (milder, later onset).",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Type I: a rapidly-progressing neurodegenerative course, leading to decerebration and death typically before the age of 10 years; Type II: a milder course, with slower neurological symptoms progression, possible survival into adulthood"
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources suggest these are not two separate conditions but a single disorder with a range of severity.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "However, current opinion is that severity of the clinical disorder might exist on a continuum rather than two clear-cut distinct types as considered previously."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type or severity of fucosidosis does my child have?",
+        "What tests are needed to confirm the diagnosis and find the specific gene changes?",
+        "Who should be on our care team, and how often should we see them?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Is my child a candidate for stem cell transplantation, and what are the risks and benefits?",
+        "What can we do at home to help with breathing, feeding, and movement?",
+        "Are there any clinical trials we should consider?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What are the chances for my other children or future pregnancies?",
+        "What signs should we watch for that mean we need to seek urgent help?",
+        "How can we support my child's learning and development?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood why some people with fucosidosis have a more severe course than others, even with similar gene changes. The link between specific mutations and disease severity is not well defined.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The disease has a significant clinical variability, the cause of which is not well understood. The genotype-phenotype correlation has not been well defined."
+        }
+      ]
+    },
+    {
+      "text": "Stem cell transplantation has been tried in a small number of people, with symptoms stabilising in some cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HSCT was applied in a small number of patients with fucosidosis with symptoms stabilization in some cases."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,738 @@
+{
+  "hub": "metastasis-free-survival",
+  "orpha": "558",
+  "slug": "marfan-syndrome",
+  "name": "Marfan syndrome",
+  "synonyms": [
+    "MFS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:558",
+      "url": "https://www.orpha.net/en/disease/detail/558",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Dean 2007: Marfan syndrome: clinical diagnosis and management",
+      "url": "https://doi.org/10.1038/sj.ejhg.5201851",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ammash 2008: Marfan syndrome-diagnosis and management",
+      "url": "https://doi.org/10.1016/j.cpcardiol.2007.10.001",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Benedetto 2011: Surgical management of aortic root disease in Marfan syndrome: a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1136/hrt.2010.210286",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Morse 1990: Diagnosis and management of infantile marfan syndrome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2251026/",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Nordon 2009: Endovascular management of chronic aortic dissection in patients with Marfan syndrome",
+      "url": "https://doi.org/10.1016/j.jvs.2009.05.056",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Sakai 2016: FBN1: The disease-causing gene for Marfan syndrome and other genetic disorders",
+      "url": "https://doi.org/10.1016/j.gene.2016.07.033",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Milewicz 2021: Marfan syndrome",
+      "url": "https://doi.org/10.1038/s41572-021-00298-7",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Meester 2017: Differences in manifestations of Marfan syndrome, Ehlers-Danlos syndrome, and Loeys-Dietz syndrome",
+      "url": "https://doi.org/10.21037/acs.2017.11.03",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Verstraeten 2016: Marfan Syndrome and Related Disorders: 25 Years of Gene Discovery",
+      "url": "https://doi.org/10.1002/humu.22977",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Ramirez 2018: Marfan syndrome; A connective tissue disease at the crossroads of mechanotransduction, TGFβ signaling and cell stemness",
+      "url": "https://doi.org/10.1016/j.matbio.2017.07.004",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Zeigler 2021: Pathophysiology and Pathogenesis of Marfan Syndrome",
+      "url": "https://doi.org/10.1007/978-3-030-80614-9_8",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Coelho 2020: Marfan syndrome revisited: From genetics to the clinic",
+      "url": "https://doi.org/10.1016/j.repc.2019.09.008",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Pyeritz 2019: Marfan syndrome: improved clinical history results in expanded natural history",
+      "url": "https://doi.org/10.1038/s41436-018-0399-4",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Hofmann 2019: Update on Clinical Trials of Losartan With and Without β-Blockers to Block Aneurysm Growth in Patients With Marfan Syndrome: A Review",
+      "url": "https://doi.org/10.1001/jamacardio.2019.1176",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Pepe 2016: Marfan syndrome: current perspectives",
+      "url": "https://doi.org/10.2147/tacg.s96233",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Groenink 2013: Losartan reduces aortic dilatation rate in adults with Marfan syndrome: a randomized controlled trial",
+      "url": "https://doi.org/10.1093/eurheartj/eht334",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Rossiter 1995: A prospective longitudinal evaluation of pregnancy in the Marfan syndrome",
+      "url": "https://doi.org/10.1016/0002-9378(95)90655-x",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Franken 2015: Beneficial Outcome of Losartan Therapy Depends on Type of FBN1 Mutation in Marfan Syndrome",
+      "url": "https://doi.org/10.1161/circgenetics.114.000950",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "van 2001: Natural history of cardiovascular manifestations in Marfan syndrome",
+      "url": "https://doi.org/10.1136/adc.84.2.129",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Mullen 2019: Irbesartan in Marfan syndrome (AIMS): a double-blind, placebo-controlled randomised trial",
+      "url": "https://doi.org/10.1016/s0140-6736(19)32518-8",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Marfan syndrome is an inherited connective tissue condition that affects multiple body systems. It is passed from parent to child and can affect people of any age.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Marfan syndrome is a multisystem connective tissue disorder usually associated with mutation in fibrillin, and occasionally with mutation in TGFBR1 or 2."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: All ages."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Marfan syndrome is the most common inherited disorder of connective tissue, affecting multiple organ systems. It is caused by changes in the FBN1 gene, which is the causative gene for the condition. The condition is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Marfan syndrome (MFS) is the most common inherited disorder of connective tissue that affects multiple organ systems. This autosomal-dominant condition has an incidence of 2-3 per 10,000 individuals."
+        },
+        {
+          "src": "S7",
+          "quote": "FBN1 is the causative gene for Marfan syndrome, an inherited disorder of connective tissue whose major features include tall stature and arachnodactyly, ectopia lentis, and thoracic aortic aneurysm and dissection."
+        }
+      ]
+    },
+    {
+      "text": "The most prominent features involve the aorta, the eyes, and the skeleton. The aortic root can develop aneurysms and dissections. The eyes can have the lens move out of place (ectopia lentis). The skeleton shows overgrowth of the long bones. The degree of these features varies widely, even within the same family.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The most prominent manifestations of MFS are asymptomatic aortic root aneurysms, aortic dissections, dislocation of the ocular lens (ectopia lentis) and skeletal abnormalities that are characterized by overgrowth of the long bones."
+        },
+        {
+          "src": "S8",
+          "quote": "Marfan syndrome (MFS) is an autosomal dominant, age-related but highly penetrant condition with substantial intrafamilial and interfamilial variability."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is made using the Ghent nosology. Genetic testing for FBN1 changes is not always required but can help distinguish Marfan syndrome from other heritable thoracic aortic disease syndromes that have similar skeletal features. In children, some features may not be fully present, so the nosology must be used with caution and molecular testing may be helpful.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical diagnosis is made using the Ghent nosology, which will unequivocally diagnose or exclude Marfan syndrome in 86% of cases."
+        },
+        {
+          "src": "S8",
+          "quote": "MFS is diagnosed based on the Ghent II nosology; genetic testing confirming the presence of a FBN1 pathogenetic variant is not always required for diagnosis but can help distinguish MFS from other heritable thoracic aortic disease syndromes that can present with skeletal features similar to those in MFS."
+        },
+        {
+          "src": "S2",
+          "quote": "The penetrance of some features is age dependent, so the nosology must be used with caution in children. Molecular testing may be helpful in this context."
+        }
+      ]
+    },
+    {
+      "text": "Care needs a team of specialists because many body systems are affected. Regular scans of the aorta are needed to watch for aneurysm growth and to decide when to do preventive repair surgery to stop an acute aortic dissection. Beta-blockers are the usual treatment to slow widening of the ascending aorta. Women with Marfan syndrome have a higher heart and blood vessel risk in pregnancy, especially if the aortic root is more than 4 cm at the start of pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis and management of Marfan syndrome requires a multidisciplinary team approach, in view of its multisystem effects and phenotypic variability."
+        },
+        {
+          "src": "S8",
+          "quote": "Routine surveillance with imaging techniques such as transthoracic echocardiography, CT or MRI is necessary to monitor aneurysm growth and determine when to perform prophylactic repair surgery to prevent an acute aortic dissection."
+        },
+        {
+          "src": "S13",
+          "quote": "The standard treatment includes prophylactic beta-blockers in order to slow down dilation of the ascending aorta, and prophylactic aortic surgery."
+        },
+        {
+          "src": "S2",
+          "quote": "Pregnancy is a time of increased cardiovascular risk for women with Marfan syndrome, particularly if the aortic root exceeds 4 cm at the start of pregnancy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 in 10,000"
+    },
+    {
+      "text": "How it is passed on",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "The gene most often involved",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "In 90% of cases it is caused by mutations in the gene for fibrillin-1, the main constituent of extracellular microfibrils."
+        }
+      ],
+      "value": "FBN1 (fibrillin-1)"
+    },
+    {
+      "text": "The main life-threatening risk",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Early identification and appropriate management is critical for patients with MFS who are prone to the life-threatening cardiovascular complications of aortic dissection and rupture."
+        }
+      ],
+      "value": "Aortic dissection and rupture"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Fibrillin-1 is a key building block of microfibrils, which give strength and support to connective tissues throughout the body, especially in arteries, the eye, and the skeleton.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "MFS is caused by pathogenetic variants in FBN1, which encodes fibrillin-1, a major structural component of the extracellular matrix that provides support to connective tissues, particularly in arteries, the pericondrium and structures in the eye."
+        }
+      ]
+    },
+    {
+      "text": "Fibrillin-1 assemblies are a structural part of the body’s supporting matrix. They give tissues tensile strength and elasticity, pass forces through them, and mark out separate functional areas within them.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Fibrillin-1 assemblies (microfibrils and elastic fibers) represent a unique dual-function component of the architectural matrix."
+        },
+        {
+          "src": "S11",
+          "quote": "The first role is structural for they endow tissues with tensile strength and elasticity, transmit forces across them and demarcate functionally discrete areas within them."
+        }
+      ]
+    },
+    {
+      "text": "Untreated aortic root aneurysms can develop into life-threatening acute aortic dissections. Treatment needs medical therapy to slow aneurysm growth and lower the risk of dissection.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Untreated aortic root aneurysms can progress to life-threatening acute aortic dissections."
+        },
+        {
+          "src": "S8",
+          "quote": "Management of MFS requires medical therapy to slow the rate of growth of aneurysms and decrease the risk of dissection."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In infancy, serious heart problems may be present at birth. Congenital contractures are often an associated finding. Most such severe cases appear to be due to a new mutation in a single germ cell of one parent.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It was found that serious cardiac pathology (82% of the patients described in the article, 94% of those described in the literature) may be present at birth, and that congenital contractures (64% of our cases, 47% of literature cases) are often an associated finding."
+        },
+        {
+          "src": "S5",
+          "quote": "Most such severe cases appear to be due to a sporadic mutation in a single germ cell of one parent."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "In childhood and adolescence, mitral valve prolapse and aortic dilatation develop at a constant rate during the age period 5-20 years.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "Both MVP and aortic dilatation developed at a constant rate during the age period 5-20 years."
+        }
+      ],
+      "age": "Childhood and adolescence",
+      "title": "Childhood and adolescence"
+    },
+    {
+      "text": "In adults, people live longer now. This means we are only just starting to see which symptoms and body systems are part of Marfan syndrome. Examples include the far end of the aorta and the arteries in the limbs. It also includes how the heart muscle works, the central nervous system, sleep apnoea, and excess body fat.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Meanwhile, the natural histories of organ systems that have not been subjected to treatment need to be described. This is particularly important as due to the improved life span many symptoms and organ systems are only recently being recognized as being intrinsic to Marfan syndrome. Examples are the distal aorta and peripheral arteries, ventricular function, the central nervous system, sleep apnea, and adiposity."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The most life-threatening features are related to heart and blood vessel complications, including mitral valve prolapse, aortic insufficiency, widening of the aortic root, and aortic dissection.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "While clinically this disease manifests in many different ways, the most life-threatening manifestations are related to cardiovascular complications including mitral valve prolapse, aortic insufficiency, dilatation of the aortic root, and aortic dissection."
+        }
+      ],
+      "part": "Heart and aorta",
+      "name": "Heart and aorta"
+    },
+    {
+      "text": "The lens of the eye can move out of its normal position (ectopia lentis or lens subluxation). Near-sightedness (myopia) is a frequent feature. Retinal detachment can occur as an occasional complication.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ectopia lentis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myopia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Retinal detachment: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "People often have a tall, slender build with long fingers (arachnodactyly), a curved spine (scoliosis), and loose joints (joint hypermobility).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Disproportionate tall stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arachnodactyly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint hypermobility: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skeleton and joints",
+      "name": "Skeleton and joints"
+    },
+    {
+      "text": "The lining of the spine (dura) can widen (dural ectasia). The lungs can have a collapsed lung (spontaneous pneumothorax), which is a very frequent feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dural ectasia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Spontaneous pneumothorax: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Spine and lungs",
+      "name": "Spine and lungs"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular imaging of the aorta (echocardiography, CT, or MRI) is needed to monitor the size of the aorta and decide when surgery is needed.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Routine surveillance with imaging techniques such as transthoracic echocardiography, CT or MRI is necessary to monitor aneurysm growth and determine when to perform prophylactic repair surgery to prevent an acute aortic dissection."
+        }
+      ],
+      "organ": "Aorta",
+      "test": "Aortic imaging (echocardiography, CT, or MRI)",
+      "who": "All people with Marfan syndrome",
+      "start": "From diagnosis",
+      "repeat": "As recommended by the care team"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made using the Ghent nosology. In about 86% of cases, the criteria can clearly diagnose or rule out Marfan syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical diagnosis is made using the Ghent nosology, which will unequivocally diagnose or exclude Marfan syndrome in 86% of cases."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing for changes in the FBN1 gene is not always needed for diagnosis, but it can help tell Marfan syndrome apart from other heritable thoracic aortic disease syndromes that can show skeletal features similar to those in Marfan syndrome.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "genetic testing confirming the presence of a FBN1 pathogenetic variant is not always required for diagnosis but can help distinguish MFS from other heritable thoracic aortic disease syndromes that can present with skeletal features similar to those in MFS."
+        }
+      ]
+    },
+    {
+      "text": "In children, some features of Marfan syndrome may not be fully present yet, so the diagnosis can be difficult. Molecular (genetic) testing may be particularly helpful in this age group.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The penetrance of some features is age dependent, so the nosology must be used with caution in children. Molecular testing may be helpful in this context."
+        }
+      ]
+    },
+    {
+      "text": "Many family cases of Marfan syndrome may have milder features, be harder to detect in infancy, and have a better outlook.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Many familial cases may have milder manifestations, be more difficult to detect during infancy, and have a better prognosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Doctors can tell Loeys-Dietz syndrome apart from Marfan syndrome. Loeys-Dietz syndrome has specific signs. These include eyes that are set far apart. It may also have a split soft palate or a cleft palate. It causes widespread weak spots and twisting in the aorta and other arteries. There is no reported link between Loeys-Dietz syndrome and a dislocated eye lens. A dislocated eye lens is a key sign of Marfan syndrome.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "LDS can be distinguished from MFS by the unique presence of hypertelorism, bifid uvula or cleft palate, and widespread aortic and arterial aneurysm and tortuosity."
+        },
+        {
+          "src": "S9",
+          "quote": "In contrast, no association is reported between LDS and the presence of ectopia lentis, a key distinguishing feature of MFS."
+        }
+      ],
+      "name": "Loeys-Dietz syndrome"
+    },
+    {
+      "text": "Ehlers-Danlos syndrome is a group of connective tissue disorders. These disorders vary in their clinical signs and genetic causes. All types show different problems with the skin, ligaments, joints, blood vessels, and internal organs. Many features are shared between the different types. This makes it hard to diagnose the condition based on symptoms alone. It shows why genetic testing is important to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "EDS refers to a group of clinically and genetically heterogeneous connective tissue disorders and all subtypes are characterized by variable abnormalities of skin, ligaments and joints, blood vessels, and internal organs."
+        },
+        {
+          "src": "S9",
+          "quote": "Many phenotypic features show overlap between the different subtypes, which makes the clinical diagnosis rather difficult and highlights the importance of molecular diagnostic confirmation."
+        }
+      ],
+      "name": "Ehlers-Danlos syndrome"
+    },
+    {
+      "text": "Doctors have recorded significant overlap in symptoms with other connective tissue diseases. These include Loeys-Dietz syndrome, Shprintzen-Goldberg syndrome, and the MASS phenotype.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Significant clinical overlap with other systemic connective tissue diseases, including Loeys-Dietz syndrome (LDS), Shprintzen-Goldberg syndrome (SGS), and the MASS phenotype, has been documented."
+        }
+      ],
+      "name": "MASS phenotype"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Beta-blockers have been shown to slow aortic growth and so delay the time to aortic surgery. The usual treatment includes preventive beta-blockers to slow widening of the ascending aorta.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Beta-blockers have been demonstrated to slow aortic growth and thus delay the time to aortic surgery."
+        },
+        {
+          "src": "S13",
+          "quote": "The standard treatment includes prophylactic beta-blockers in order to slow down dilation of the ascending aorta, and prophylactic aortic surgery."
+        }
+      ],
+      "name": "Beta-blockers",
+      "use": "To slow aortic growth and delay the time to aortic surgery",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Several clinical trials did not clearly show that losartan slowed the growth of aortic aneurysms better than beta-blockers. No clinical trials have yet tested whether losartan improves serious aortic outcomes. These outcomes include aortic dissection, the need for surgery, and death.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "However, several clinical trials did not conclusively confirm that losartan attenuated aortic aneurysm expansion better than β-blockers."
+        },
+        {
+          "src": "S15",
+          "quote": "Most importantly, clinical trials assessing whether losartan therapy not only reduces aortic growth but also improves adverse aortic outcomes, including dissection, need for surgery, and death, have not been conducted."
+        }
+      ],
+      "name": "Losartan",
+      "use": "To slow aortic growth",
+      "watch": "Trials have not shown it reduces the risk of aortic dissection, surgery, or death.",
+      "standing": "In trials"
+    },
+    {
+      "text": "A study in children and young adults with Marfan syndrome found that irbesartan is linked to a slower rate of aortic widening. It may also lower the chance of aortic complications.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "Irbesartan is associated with a reduction in the rate of aortic dilatation in children and young adults with Marfan syndrome and could reduce the incidence of aortic complications."
+        }
+      ],
+      "name": "Irbesartan",
+      "use": "To slow aortic growth",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Regular scans, such as an echocardiogram, CT, or MRI, are needed to track aneurysm growth and decide when to do preventive repair surgery to stop an acute aortic dissection. A valve-sparing root replacement may be a useful option for people with Marfan syndrome and an aortic aneurysm. However, this technique should be used carefully in people whose valve features put them at risk of reduced durability.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Routine surveillance with imaging techniques such as transthoracic echocardiography, CT or MRI is necessary to monitor aneurysm growth and determine when to perform prophylactic repair surgery to prevent an acute aortic dissection."
+        },
+        {
+          "src": "S4",
+          "quote": "VSRR may represent a valuable option for patients with MFS with aortic aneurysm. However, this technique should be used with caution in patients with valve characteristics at risk for decreased durability."
+        }
+      ],
+      "name": "Aortic root surgery",
+      "use": "To prevent aortic dissection by performing prophylactic repair surgery",
+      "watch": "Valve-sparing surgery should be used with caution in patients with valve characteristics at risk for decreased durability.",
+      "standing": "In use"
+    },
+    {
+      "text": "Thoracic endovascular stent-graft repair in people with Marfan syndrome and chronic aortic dissection is technically possible. However, follow-up scans show that the aorta keeps to widen even after the graft is placed and the false lumen has clotted.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "TEVR in Marfan syndrome patients with chronic aortic dissection is technically feasible. However, post intervention surveillance confirms that the aorta continues to dilate despite graft deployment and false lumen thrombosis."
+        }
+      ],
+      "name": "Endovascular stent-graft repair",
+      "use": "To treat aneurysms from chronic aortic dissection",
+      "watch": "The aorta can continue to widen after the procedure.",
+      "standing": "In use"
+    },
+    {
+      "text": "Genetic testing can help distinguish Marfan syndrome from other heritable thoracic aortic disease syndromes that can present with similar skeletal features. It may also be helpful in children, where the diagnosis is more difficult.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "genetic testing confirming the presence of a FBN1 pathogenetic variant is not always required for diagnosis but can help distinguish MFS from other heritable thoracic aortic disease syndromes that can present with skeletal features similar to those in MFS"
+        },
+        {
+          "src": "S2",
+          "quote": "The penetrance of some features is age dependent, so the nosology must be used with caution in children. Molecular testing may be helpful in this context."
+        }
+      ],
+      "name": "Genetic testing",
+      "use": "To help distinguish Marfan syndrome from other heritable thoracic aortic disease syndromes and to aid diagnosis in children.",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Up to 25% of individuals with Marfan syndrome have de novo variants.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Up to 25% of individuals with MFS have de novo variants."
+        }
+      ],
+      "q": "Can it appear without a family history?"
+    },
+    {
+      "text": "Marfan syndrome is an autosomal dominant condition. It is age-related but highly penetrant, with significant variation within and between families.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Marfan syndrome (MFS) is an autosomal dominant, age-related but highly penetrant condition with substantial intrafamilial and interfamilial variability."
+        }
+      ],
+      "q": "Why do family members have different symptoms?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy is a time of higher cardiovascular risk for women with Marfan syndrome, especially if the aortic root is over 4 cm at the start of pregnancy. Women with Marfan syndrome who have minor heart involvement and an aortic root under 40 mm usually tolerate pregnancy well. They tend to have good outcomes for both mother and baby, with no later sign of worsening aortic root widening over time.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pregnancy is a time of increased cardiovascular risk for women with Marfan syndrome, particularly if the aortic root exceeds 4 cm at the start of pregnancy."
+        },
+        {
+          "src": "S18",
+          "quote": "Patients with Marfan syndrome in whom cardiovascular involvement is minor and aortic root diameter is < 40 mm usually tolerate pregnancy well, with favorable maternal and fetal outcomes, and without subsequent evidence of aggravated aortic root dilatation over time."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "High-intensity static exercise should be avoided. Low to moderate intensity dynamic exercise may be helpful.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "High-intensity static exercise should be discouraged although low-moderate intensity dynamic exercise may be beneficial."
+        }
+      ],
+      "title": "Exercise"
+    },
+    {
+      "text": "Diagnosing and managing Marfan syndrome needs a team of different specialists. This is because the condition affects multiple systems and can look very different from person to person.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis and management of Marfan syndrome requires a multidisciplinary team approach, in view of its multisystem effects and phenotypic variability."
+        }
+      ],
+      "title": "Daily life and follow-up"
+    },
+    {
+      "text": "Some people with Marfan syndrome feel anxious about reaching a final diagnosis. Finding a change in the FBN1 gene, or ruling one out, may help reduce that anxiety. Sleep apnoea is a frequent feature of the condition.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "many patients are anxious to reach a final diagnosis; therefore, the detection of a pathogenic fbn1 mutation or the exclusion of an fbn1 mutation may help in reducing anxiety."
+        },
+        {
+          "src": "S1",
+          "quote": "Sleep apnea: Frequent (79-30%)."
+        }
+      ],
+      "title": "Mental health and sleep"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does losartan work better than beta-blockers to slow aortic growth?",
+      "a": {
+        "text": "Some studies found that losartan reduced the rate of aortic widening compared with no additional treatment, and that it worked best in people with a specific type of FBN1 mutation (haploinsufficiency).",
+        "evidence": [
+          {
+            "src": "S17",
+            "quote": "Aortic root dilatation rate after 3.1 ± 0.4 years of follow-up was significantly lower in the losartan group than in controls (0.77 ± 1.36 vs. 1.35 ± 1.55 mm, P = 0.014)."
+          },
+          {
+            "src": "S21",
+            "quote": "losartan reduced only aortic root dilatation rate in haploinsufficient patients (no losartan, 1.8±1.5 mm/3 years, n=21 versus losartan 0.5±0.8 mm/3 years, n=17; P=0.001) and not in dominant negative patients"
+          }
+        ]
+      },
+      "b": {
+        "text": "Several clinical trials did not conclusively confirm that losartan slowed aortic aneurysm growth better than beta-blockers. One trial found that losartan had no effect on aortic diameter progression, so beta-receptor blockers remain the standard therapy.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "However, several clinical trials did not conclusively confirm that losartan attenuated aortic aneurysm expansion better than β-blockers."
+          },
+          {
+            "src": "S16",
+            "quote": "They observed that losartan decreases blood pressure but has no effect on aortic diameter progression. Thus, beta-receptor blockers remain the gold standard therapy in patients with Marfan syndrome."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the size of my aorta, and how often will I need scans to check it?",
+        "Which medicines are right for me, and what should I watch out for?",
+        "What type of exercise is safe for me, and what should I avoid?"
+      ]
+    },
+    {
+      "when": "When planning a pregnancy",
+      "qs": [
+        "What is my individual risk during pregnancy, based on my aorta size?",
+        "How often will I need heart scans during and after pregnancy?",
+        "What signs should make me seek urgent help during pregnancy?"
+      ]
+    },
+    {
+      "when": "For family planning",
+      "qs": [
+        "What is the chance my children will inherit this condition?",
+        "Can my children be tested, and at what age would that be helpful?",
+        "What should I tell my family members who may be at risk?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Aortic diameter is not a reliable predictor of aortic aneurysm rupture or dissection. A significant proportion of aortic dissections happen at diameters well below the suggested threshold for preventive aortic surgery.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "aortic diameter is an unreliable predictor of TAA rupture or dissection because a significant proportion of TAD happens at diameters well below the suggested threshold for prophylactic aortic surgery."
+        }
+      ]
+    },
+    {
+      "text": "Clinical trials to see if losartan therapy not only slows aortic growth but also improves bad aortic outcomes, such as dissection, need for surgery, and death, have not been done.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "clinical trials assessing whether losartan therapy not only reduces aortic growth but also improves adverse aortic outcomes, including dissection, need for surgery, and death, have not been conducted."
+        }
+      ]
+    },
+    {
+      "text": "The exact reasons why some people with Marfan syndrome have much more severe symptoms than others, even with the same genetic change, are not fully understood. There may be other genes or factors that modify how the condition appears.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "MFS displays a high interfamilial and intrafamilial phenotype variability that suggests the presence of important modifying genes."
+        }
+      ]
+    }
+  ]
+}

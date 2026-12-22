@@ -36,4 +36,25 @@ describe("rare page tidy-up", () => {
     tidy(p);
     expect(p.treatments.map((t) => t.name)).toEqual(["Tolvaptan"]);
   });
+  it("drops a test whose only use is diagnosis, and keeps treatments for newly diagnosed disease", () => {
+    const p = { urgent: [], treatments: [
+      { name: "Isosulfan blue", use: "Diagnostic aid", watch: "" },
+      { name: "Rapid antigen test", use: "Diagnosis of plague", watch: "" },
+      { name: "Lung biopsy", use: "To confirm the diagnosis when other tests are unclear", watch: "" },
+      { name: "Temozolomide", use: "Chemotherapy after surgery for newly diagnosed tumours", watch: "" },
+      { name: "Surgical removal", use: "To remove the lump and confirm the diagnosis", watch: "" },
+      { name: "Excisional lymph node biopsy", use: "Diagnosis and symptom relief", watch: "" },
+    ] };
+    tidy(p);
+    expect(p.treatments.map((t) => t.name)).toEqual(["Temozolomide", "Surgical removal", "Excisional lymph node biopsy"]);
+  });
+  it("takes dashes out of source titles and cuts a long short summary at a sentence", () => {
+    const long = "One sentence that is fairly long and says what it is. ".repeat(8).trim();
+    const p = { urgent: [], treatments: [], tldr: { text: long }, sources: { S1: { label: "Smith 2015: Chronic Q fever diagnosis— consensus guideline", kind: "review" }, S2: { label: "Cohort 2010–2020", kind: "review" } } };
+    tidy(p);
+    expect(p.sources.S1.label).toBe("Smith 2015: Chronic Q fever diagnosis: consensus guideline");
+    expect(p.sources.S2.label).toBe("Cohort 2010 to 2020");
+    expect(p.tldr.text.length).toBeLessThanOrEqual(400);
+    expect(p.tldr.text.endsWith(".")).toBe(true);
+  });
 });

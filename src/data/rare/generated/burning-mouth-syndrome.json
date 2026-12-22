@@ -1,0 +1,1056 @@
+{
+  "orpha": "353253",
+  "slug": "burning-mouth-syndrome",
+  "name": "Burning mouth syndrome",
+  "synonyms": [
+    "BMS",
+    "Oral dysesthesia",
+    "Orodynia",
+    "Stomatodynia",
+    "Stomatopyrosis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:353253",
+      "url": "https://www.orpha.net/en/disease/detail/353253",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Scala 2003: Update on burning mouth syndrome: overview and patient management",
+      "url": "https://doi.org/10.1177/154411130301400405",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Patton 2007: Management of burning mouth syndrome: systematic review and management recommendations",
+      "url": "https://doi.org/10.1016/j.tripleo.2006.11.009",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Klasser 2008: Burning mouth syndrome: recognition, understanding, and management",
+      "url": "https://doi.org/10.1016/j.coms.2007.12.012",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Imamura 2019: An updated review on pathophysiology and management of burning mouth syndrome with endocrinological, psychological and neuropathic perspectives",
+      "url": "https://doi.org/10.1111/joor.12795",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Feller 2017: Burning Mouth Syndrome: Aetiopathogenesis and Principles of Management",
+      "url": "https://doi.org/10.1155/2017/1926269",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Jääskeläinen 2017: Burning mouth syndrome",
+      "url": "https://doi.org/10.1177/0333102417694883",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Galli 2017: Role of psychological factors in burning mouth syndrome: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1177/0333102416646769",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Wu 2022: Worldwide prevalence estimates of burning mouth syndrome: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1111/odi.13868",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Tan 2022: A systematic review of treatment for patients with burning mouth syndrome",
+      "url": "https://doi.org/10.1177/03331024211036152",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Jääskeläinen 2018: Is burning mouth syndrome a neuropathic pain condition?",
+      "url": "https://doi.org/10.1097/j.pain.0000000000001090",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "McMillan 2016: Interventions for treating burning mouth syndrome",
+      "url": "https://doi.org/10.1002/14651858.cd002779.pub3",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Seol 2022: Estrogen-dependent regulation of transient receptor potential vanilloid 1 (TRPV1) and P2X purinoceptor 3 (P2X3): Implication in burning mouth syndrome",
+      "url": "https://doi.org/10.1016/j.jds.2021.06.007",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Bergdahl 1995: Cognitive therapy in the treatment of patients with resistant burning mouth syndrome: a controlled study",
+      "url": "https://doi.org/10.1111/j.1600-0714.1995.tb01169.x",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Femiano 2002: Burning mouth syndrome (BMS): double blind controlled study of alpha-lipoic acid (thioctic acid) therapy",
+      "url": "https://doi.org/10.1034/j.1600-0714.2002.310503.x",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "López-D'alessandro 2011: Combination of alpha lipoic acid and gabapentin, its efficacy in the treatment of Burning Mouth Syndrome: a randomized, double-blind, placebo controlled trial",
+      "url": "https://doi.org/10.4317/medoral.16942",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "López-Jornet 2008: Quality of life in patients with burning mouth syndrome",
+      "url": "https://doi.org/10.1111/j.1600-0714.2008.00672.x",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Carbone 2009: Lack of efficacy of alpha-lipoic acid in burning mouth syndrome: a double-blind, randomized, placebo-controlled study",
+      "url": "https://doi.org/10.1016/j.ejpain.2008.06.004",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Souza 2011: The impact of burning mouth syndrome on health-related quality of life",
+      "url": "https://doi.org/10.1186/1477-7525-9-57",
+      "kind": "study"
+    },
+    "S31": {
+      "label": "Umezaki 2016: The Efficacy of Daily Prefrontal Repetitive Transcranial Magnetic Stimulation (rTMS) for Burning Mouth Syndrome (BMS): A Randomized Controlled Single-blind Study",
+      "url": "https://doi.org/10.1016/j.brs.2015.10.005",
+      "kind": "study"
+    },
+    "S32": {
+      "label": "NCT07721090: Improving Prescribing Quality for Oral Mucosal Disorders Using a Pharmacist-Led Model",
+      "url": "https://clinicaltrials.gov/study/NCT07721090",
+      "kind": "trial"
+    },
+    "S33": {
+      "label": "NCT07016555: Burning Mouth Syndrome: Symptoms and Management",
+      "url": "https://clinicaltrials.gov/study/NCT07016555",
+      "kind": "trial"
+    },
+    "S34": {
+      "label": "NCT07381361: Photobiomodulation Therapy vs. Alpha-Lipoic Acid in Burning Mouth Syndrome Treatment",
+      "url": "https://clinicaltrials.gov/study/NCT07381361",
+      "kind": "trial"
+    },
+    "S35": {
+      "label": "NCT07344909: Burning Mouth Syndrome: Effects of Occlusal Splint Therapy",
+      "url": "https://clinicaltrials.gov/study/NCT07344909",
+      "kind": "trial"
+    },
+    "S36": {
+      "label": "NCT07506018: MucoLock™ for Treatment of Stomatitis",
+      "url": "https://clinicaltrials.gov/study/NCT07506018",
+      "kind": "trial"
+    },
+    "S37": {
+      "label": "NCT05819697: Reducing Patient Memory Recall in the Burning Mouth Patient Population",
+      "url": "https://clinicaltrials.gov/study/NCT05819697",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Burning mouth syndrome is a chronic pain condition of the mouth, most often in postmenopausal women, where the tongue or other oral tissues burn but look normal. It can last for years and affect mood and daily life.",
+    "evidence": [
+      {
+        "src": "S9",
+        "quote": "Burning mouth syndrome (BMS) is a chronic debilitating oral condition characterised by a burning sensation of the oral mucosa in an otherwise apparently normal person."
+      },
+      {
+        "src": "S10",
+        "quote": "BMS is most frequent in postmenopausal women, with general population prevalence of around 1%."
+      },
+      {
+        "src": "S9",
+        "quote": "In most cases, BMS starts spontaneously and continues for several years."
+      },
+      {
+        "src": "S9",
+        "quote": "BMS pain is associated with irritability, fatigue, anorexia, diminished social activity, and depression."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Burning mouth syndrome (BMS) is a chronic orofacial pain condition characterised by a burning sensation of the oral mucosa, most commonly the anterior tongue, in the absence of visible clinical signs or identifiable systemic or local causes. It is a diagnosis of exclusion; treatable secondary causes such as candidiasis, lichen planus, nutritional deficiencies, and Sjögren's syndrome must be ruled out first. The condition is classified as primary (idiopathic) or secondary (resulting from an identified precipitating factor).",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "A diagnosis of BMS can be made only if the oral mucosa is clinically normal and all systemic and local causes for a burning sensation have been excluded, bearing in mind that BMS may be superimposed upon a burning sensation of known systemic or local origin."
+        },
+        {
+          "src": "S2",
+          "quote": "Based on these recent data, we have introduced the concepts of \"primary\" (idiopathic) and \"secondary\" (resulting from identified precipitating factors) BMS, since this allows for a more systematic approach to patient management."
+        },
+        {
+          "src": "S9",
+          "quote": "The anterior part of the tongue is most commonly affected, followed by the labial mucosa and occasionally the palate."
+        },
+        {
+          "src": "S9",
+          "quote": "Table 1 Some systemic and local causes of a burning sensation in the mouth, which, therefore, by definition is not BMS. (1) Oral mucosal conditions (i) Erythema/erosion of whatever cause (ii) Atrophic tongue (iii) Candidosis (iv) Geographic tongue (v) Lichen planus (vi) Pemphigoid, pemphigus"
+        },
+        {
+          "src": "S9",
+          "quote": "(4) Xerostomia and altered salivary quality (i) Radiotherapy (ii) Chemotherapy (iii) Other drugs (iv) Sjögren's syndrome (5) Systemic factors (i) Diabetes (ii) Decreased levels of vitamins B1, B2, B12, folate, iron, zinc"
+        }
+      ]
+    },
+    {
+      "text": "The pathophysiology is complex and likely multifactorial, involving peripheral and central neuropathic mechanisms, hormonal changes (particularly oestrogen decline at menopause), and psychosocial factors. Small-fibre neuropathy of the trigeminal system, with upregulation of TRPV1 and P2X3 receptors, has been documented. The condition can be divided into peripheral and central subtypes, which differ in their response to treatment and psychiatric comorbidity.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "According to these findings, the clinical entity of BMS can be divided into 2 main subtypes compatible with either peripheral or central neuropathic pain, which may overlap in individual patients."
+        },
+        {
+          "src": "S14",
+          "quote": "The central type does not respond to local treatments and associates often with psychiatric comorbidity (depression or anxiety), whereas the peripheral type responds to peripheral lidocaine blocks and topical clonazepam."
+        },
+        {
+          "src": "S7",
+          "quote": "Atrophy of small nerve fibres in the tongue epithelium has been reported, and potential neuropathic mechanisms for BMS are now widely investigated."
+        },
+        {
+          "src": "S17",
+          "quote": "The expression of TRPV1 and its regulator NGF was significantly increased in the epithelial fibers of BMS patients, and this expression correlated with their capsaicin pain score."
+        },
+        {
+          "src": "S17",
+          "quote": "It found an increased P2X3 immunoreactivity in the trigeminal sensory system in the lingual mucosa of patients with BMS."
+        },
+        {
+          "src": "S14",
+          "quote": "Burning mouth syndrome is most prevalent in postmenopausal women, having led to a hypothesis that BMS is triggered as a consequence of nervous system damage caused by neurotoxic factors affecting especially vulnerable small fibers and basal ganglia in a setting of decrease in neuroprotective gonadal hormones and increase in stress hormone levels, typical for menopause."
+        },
+        {
+          "src": "S7",
+          "quote": "Psychosocial events often trigger or exacerbate symptoms, and persons with BMS appear to be predisposed towards anxiety and depression."
+        }
+      ]
+    },
+    {
+      "text": "Burning mouth syndrome is more common in women, with a female-to-male ratio of approximately 5:1, and its frequency increases with age, peaking in women aged 60 to 69 years. A meta-analysis estimated the overall pooled prevalence at 1.73% in the general population and 7.72% in clinical patients. Anxiety and depression are frequent comorbidities, and the condition significantly impairs quality of life.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The overall pooled prevalence of burning mouth syndrome was 1.73% (95% CI = 0.176-0.351, n = 26,632) in general population, and 7.72% (95% CI = 0.434-0.691, n = 86,591) in clinical patients."
+        },
+        {
+          "src": "S9",
+          "quote": "The frequency of BMS increases with age in both women and men and is highest in women aged 60–69 years."
+        },
+        {
+          "src": "S9",
+          "quote": "The higher frequency of BMS in women (F : M = 5 : 1) may very well be owing to biological, sociocultural, and psychological factors."
+        },
+        {
+          "src": "S11",
+          "quote": "Anxiety and depression were the most common and the most frequently studied psychopathological disorders among BMS patients."
+        },
+        {
+          "src": "S25",
+          "quote": "Patients with BMS yield poorer scores on all scales vs. the healthy controls when applying the SF-36 and OHIP-49."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for BMS, and treatment is symptomatic. The best evidence supports topical and systemic clonazepam, cognitive-behavioural therapy, and topical capsaicin. A multidisciplinary approach combining medical and psychological interventions is recommended. Spontaneous remission is rare, occurring in only about 3% of cases over five years.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Treatment of BMS is difficult; best evidence exists for efficacy of topical and systemic clonazepam."
+        },
+        {
+          "src": "S9",
+          "quote": "Only about 3% of cases resolve over a 5-year observation period and even with treatment only about 30% of affected persons report any improvement."
+        },
+        {
+          "src": "S11",
+          "quote": "the importance of a multidisciplinary approach (medical and psychological) to BMS is no matter of discussion."
+        },
+        {
+          "src": "S9",
+          "quote": "There is no cure for BMS, and treatment with either local or systemic medications focuses on the relief of symptoms and on improving quality of life."
+        },
+        {
+          "src": "S13",
+          "quote": "Cognitive behaviour therapy, topical capsaicin and clonazepam, and laser therapy demonstrated favourable outcome in both short- and long-term assessment."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common in postmenopausal women",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "BMS is most frequent in postmenopausal women, with general population prevalence of around 1%."
+        }
+      ],
+      "value": "Postmenopausal women"
+    },
+    {
+      "text": "General population prevalence",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The overall pooled prevalence of burning mouth syndrome was 1.73% (95% CI = 0.176-0.351, n = 26,632) in general population"
+        }
+      ],
+      "value": "1.73%"
+    },
+    {
+      "text": "Spontaneous remission over 5 years",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Only about 3% of cases resolve over a 5-year observation period"
+        }
+      ],
+      "value": "About 3%"
+    },
+    {
+      "text": "Female to male ratio",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The higher frequency of BMS in women (F : M = 5 : 1) may very well be owing to biological, sociocultural, and psychological factors."
+        }
+      ],
+      "value": "5:1"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Hormonal changes, particularly the decline in oestrogen at menopause, may reduce neuroprotective effects on small sensory nerve fibres in the tongue.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Burning mouth syndrome is most prevalent in postmenopausal women, having led to a hypothesis that BMS is triggered as a consequence of nervous system damage caused by neurotoxic factors affecting especially vulnerable small fibers and basal ganglia in a setting of decrease in neuroprotective gonadal hormones and increase in stress hormone levels, typical for menopause."
+        }
+      ]
+    },
+    {
+      "text": "Small nerve fibres in the tongue epithelium become damaged or atrophied, and pain receptors (TRPV1 and P2X3) are found in higher amounts, which may make the nerves more sensitive to stimuli.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Atrophy of small nerve fibres in the tongue epithelium has been reported, and potential neuropathic mechanisms for BMS are now widely investigated."
+        },
+        {
+          "src": "S17",
+          "quote": "The expression of TRPV1 and its regulator NGF was significantly increased in the epithelial fibers of BMS patients, and this expression correlated with their capsaicin pain score."
+        },
+        {
+          "src": "S17",
+          "quote": "It found an increased P2X3 immunoreactivity in the trigeminal sensory system in the lingual mucosa of patients with BMS."
+        }
+      ]
+    },
+    {
+      "text": "Some pain modulating neural pathways may have the capacity to spontaneously induce pain signals without a clear trigger. The burning sensation in burning mouth syndrome is usually in the front of the tongue, and can also affect the lips or palate.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The burning sensation of BMS is moderate to severe in intensity, is usually bilaterally symmetrical, and is present every day for most of the day."
+        },
+        {
+          "src": "S9",
+          "quote": "The anterior part of the tongue is most commonly affected, followed by the labial mucosa and occasionally the palate."
+        },
+        {
+          "src": "S9",
+          "quote": "Some pain modulating neural pathways descending from the cortex, hypothalamus, midbrain, and medulla to the spinal cord, influenced by emotional states such as excitement, stress, anxiety, or depression, can either potentiate or suppress spinal nociceptive pathways and may also have the capacity to spontaneously induce nociceptive signals without peripheral input."
+        }
+      ]
+    },
+    {
+      "text": "Chronic pain can lead to central sensitisation, where the brain's pain pathways become more reactive, and may be worsened by anxiety, depression, and stressful life events.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Thus, central sensitization characterised by structural and functional neural plasticity results in increased excitability and increased tonic activity of central nociceptive neurons, playing an important role in the pathogenesis of BMS."
+        },
+        {
+          "src": "S7",
+          "quote": "Psychosocial events often trigger or exacerbate symptoms, and persons with BMS appear to be predisposed towards anxiety and depression."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Burning mouth syndrome is an adult condition. It most often starts in middle age or later, especially around the time of the menopause in women.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        },
+        {
+          "src": "S9",
+          "quote": "The frequency of BMS increases with age in both women and men and is highest in women aged 60–69 years."
+        },
+        {
+          "src": "S10",
+          "quote": "BMS is most frequent in postmenopausal women, with general population prevalence of around 1%."
+        }
+      ],
+      "age": "Adult",
+      "title": "Onset in middle to older age"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main symptom is a burning sensation of the oral mucosa, most often the front of the tongue, but also the lips, and palate. The mouth looks normal on examination. People may also feel tingling, numbness, or a dry mouth sensation even when saliva production is normal. Taste may be reduced or altered, with a bitter or metallic taste.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The anterior part of the tongue is most commonly affected, followed by the labial mucosa and occasionally the palate."
+        },
+        {
+          "src": "S9",
+          "quote": "The burning pain is often accompanied by tingling or numbness and the sensation of dryness of the mouth. Reduced taste intensity and a bitter or a metallic taste are experienced by about two-thirds of those with BMS."
+        },
+        {
+          "src": "S9",
+          "quote": "Despite all these symptoms, the oral mucosa and the salivary flow rate are normal."
+        }
+      ],
+      "part": "Mouth",
+      "name": "Oral burning and taste changes"
+    },
+    {
+      "text": "BMS is thought to involve damage or dysfunction of small sensory nerve fibres in the tongue and possibly the trigeminal nerve pathway. Brain imaging studies show different patterns of brain activation in response to painful stimuli compared with healthy people.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "peripheral small fiber damage (thermal quantitative sensory testing, electrogustatometry, epithelial nerve fiber density), trigeminal system lesions in the periphery or the brainstem (brainstem reflex recordings, trigeminal neurography, evoked potentials), or signs of decreased inhibition within the central nervous system"
+        },
+        {
+          "src": "S9",
+          "quote": "One functional magnetic resonance imaging (fMRI) study suggests that in subjects with BMS painful thermal trigeminal stimuli generate different patterns of brain activation in terms of their location and amplitude when compared to healthy control subjects without BMS."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nerve and brain changes"
+    },
+    {
+      "text": "Anxiety and depression are common in people with burning mouth syndrome. Low mood and stressful emotions can make the pain feel worse. Stressful life events may trigger or make symptoms worse.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Anxiety and depression were the most common and the most frequently studied psychopathological disorders among BMS patients."
+        },
+        {
+          "src": "S9",
+          "quote": "BMS is frequently associated with stressful life events, anxiety, and depressive disorders, and as these psychogenic factors can either enhance or reduce perception of pain"
+        },
+        {
+          "src": "S9",
+          "quote": "The greater the intensity of the pain the greater the suffering, and anxiety, depression, and the stressful emotions may aggravate the experience of pain."
+        },
+        {
+          "src": "S7",
+          "quote": "Psychosocial events often trigger or exacerbate symptoms, and persons with BMS appear to be predisposed towards anxiety and depression."
+        }
+      ],
+      "part": "Mental health",
+      "name": "Anxiety and depression"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Burning mouth syndrome is a diagnosis of exclusion. A doctor or dentist must first rule out other causes of mouth burning, such as oral thrush, lichen planus, geographic tongue, low levels of iron, B vitamins, or zinc, diabetes, Sjögren's syndrome, and reactions to medicines or dental materials. The mouth must look normal on examination.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "A diagnosis of BMS can be made only if the oral mucosa is clinically normal and all systemic and local causes for a burning sensation have been excluded"
+        },
+        {
+          "src": "S9",
+          "quote": "Table 1 Some systemic and local causes of a burning sensation in the mouth, which, therefore, by definition is not BMS. (1) Oral mucosal conditions (i) Erythema/erosion of whatever cause (ii) Atrophic tongue (iii) Candidosis (iv) Geographic tongue (v) Lichen planus (vi) Pemphigoid, pemphigus"
+        },
+        {
+          "src": "S9",
+          "quote": "(4) Xerostomia and altered salivary quality (i) Radiotherapy (ii) Chemotherapy (iii) Other drugs (iv) Sjögren's syndrome (5) Systemic factors (i) Diabetes (ii) Decreased levels of vitamins B1, B2, B12, folate, iron, zinc"
+        },
+        {
+          "src": "S9",
+          "quote": "(iv) Allergic reaction to food or dental materials"
+        }
+      ]
+    },
+    {
+      "text": "There is no single blood test or scan that confirms BMS. Advanced diagnostic methods such as quantitative sensory testing, electrogustatometry (taste nerve testing), and nerve blocks can help classify the condition as peripheral or central type, which may guide treatment.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "With advanced diagnostic methods, such as quantitative sensory testing of small somatosensory and taste afferents, neurophysiological recordings of the trigeminal system, and peripheral nerve blocks, most BMS patients can be classified into the peripheral or central type of neuropathic pain."
+        },
+        {
+          "src": "S5",
+          "quote": "the practitioner is unable to definitively diagnose symptoms even with the use of diagnostic testing or imaging"
+        }
+      ]
+    },
+    {
+      "text": "Burning mouth syndrome can be missed or misdiagnosed because the mouth looks normal and standard tests are usually unremarkable. Clinicians unfamiliar with the condition may dismiss the complaint as psychological. Overlapping oral problems, such as a fungal infection, can make the diagnosis more difficult.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "clinicians who are not familiar with BMS often regard the patient as merely emotionally unstable and the complaint is often not taken seriously"
+        },
+        {
+          "src": "S2",
+          "quote": "the occurrence of overlapping/overwhelming oral mucosal pathologies, such as infections, may cause difficulties in the diagnosis (\"complicated BMS\")"
+        },
+        {
+          "src": "S9",
+          "quote": "With BMS, there are no clinical signs, and as results of laboratory investigations are usually unremarkable"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "A fungal infection can cause mouth burning. In burning mouth syndrome, the mouth looks normal.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Table 1 Some systemic and local causes of a burning sensation in the mouth, which, therefore, by definition is not BMS. (1) Oral mucosal conditions (i) Erythema/erosion of whatever cause (ii) Atrophic tongue (iii) Candidosis (iv) Geographic tongue (v) Lichen planus (vi) Pemphigoid, pemphigus"
+        },
+        {
+          "src": "S9",
+          "quote": "A diagnosis of BMS can be made only if the oral mucosa is clinically normal and all systemic and local causes for a burning sensation have been excluded, bearing in mind that BMS may be superimposed upon a burning sensation of known systemic or local origin."
+        }
+      ],
+      "name": "Oral thrush (candidiasis)"
+    },
+    {
+      "text": "An inflammatory condition can cause mouth burning. In burning mouth syndrome, the mouth looks normal.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Table 1 Some systemic and local causes of a burning sensation in the mouth, which, therefore, by definition is not BMS. (1) Oral mucosal conditions (i) Erythema/erosion of whatever cause (ii) Atrophic tongue (iii) Candidosis (iv) Geographic tongue (v) Lichen planus (vi) Pemphigoid, pemphigus"
+        },
+        {
+          "src": "S9",
+          "quote": "A diagnosis of BMS can be made only if the oral mucosa is clinically normal and all systemic and local causes for a burning sensation have been excluded, bearing in mind that BMS may be superimposed upon a burning sensation of known systemic or local origin."
+        }
+      ],
+      "name": "Lichen planus"
+    },
+    {
+      "text": "A tongue condition called geographic tongue can cause a burning sensation in the mouth. In burning mouth syndrome, there are no visible changes to the mouth lining.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Table 1 Some systemic and local causes of a burning sensation in the mouth, which, therefore, by definition is not BMS. (1) Oral mucosal conditions (i) Erythema/erosion of whatever cause (ii) Atrophic tongue (iii) Candidosis (iv) Geographic tongue (v) Lichen planus (vi) Pemphigoid, pemphigus"
+        },
+        {
+          "src": "S9",
+          "quote": "A diagnosis of BMS can be made only if the oral mucosa is clinically normal and all systemic and local causes for a burning sensation have been excluded, bearing in mind that BMS may be superimposed upon a burning sensation of known systemic or local origin."
+        }
+      ],
+      "name": "Geographic tongue"
+    },
+    {
+      "text": "Low levels of iron, B vitamins, zinc, or folate can cause a burning tongue. Burning mouth syndrome is diagnosed only when no deficiency is found.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "(ii) Decreased levels of vitamins B1, B2, B12, folate, iron, zinc"
+        },
+        {
+          "src": "S9",
+          "quote": "A diagnosis of BMS can be made only if the oral mucosa is clinically normal and all systemic and local causes for a burning sensation have been excluded"
+        }
+      ],
+      "name": "Nutritional deficiencies"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Clonazepam is a benzodiazepine that can be used topically or systemically. It works by activating pain-inhibitory pathways. It is one of the treatments with the strongest evidence for reducing burning mouth syndrome pain.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Treatment of BMS is difficult; best evidence exists for efficacy of topical and systemic clonazepam."
+        },
+        {
+          "src": "S9",
+          "quote": "Clonazepam, a benzodiazepine, is a GABAnergic agonist, which activates pain-inhibitory pathways in the spinal cord and in peripheral nociceptors."
+        },
+        {
+          "src": "S13",
+          "quote": "Five clonazepam participants reported sleepiness as adverse effect, but they were not suspended from the trial."
+        },
+        {
+          "src": "S13",
+          "quote": "Eight of the 25 participants developed side-effects such as dizziness (n = 4), transient diarrhoea (n = 2) and myalgia (n = 2) with the use of clonazepam."
+        }
+      ],
+      "name": "Clonazepam",
+      "use": "To reduce burning pain in BMS",
+      "watch": "Sleepiness and dizziness have been reported.",
+      "standing": "In use"
+    },
+    {
+      "text": "Cognitive-behavioural therapy (CBT) is a structured form of talking therapy. It helps people build ways to manage long-term pain. It has been shown to lower the pain and upset caused by burning mouth syndrome (BMS). The benefits have lasted at least six months.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Cognitive behaviour therapy, topical capsaicin and clonazepam, and laser therapy demonstrated favourable outcome in both short- and long-term assessment."
+        },
+        {
+          "src": "S19",
+          "quote": "The intensity of BMS, which was estimated by the use of a visual analogue scale, was significantly reduced in the TG directly after CT was completed and was further reduced in a 6-month follow-up."
+        },
+        {
+          "src": "S9",
+          "quote": "Cognitive-behavioural therapy is a directed, structured, short-term psychological treatment aimed at correcting dysfunctional emotional responses such as pain, fear, helplessness, vulnerability, or exhaustion, by changing thoughts and behaviours."
+        },
+        {
+          "src": "S9",
+          "quote": "persons with BMS are unwilling to seek psychological treatment because they are convinced that the cause of the burning sensation is in the mouth and is not psychogenic."
+        }
+      ],
+      "name": "Cognitive-behavioural therapy",
+      "use": "To help manage pain and improve coping in BMS",
+      "watch": "Some people are reluctant to accept psychological treatment because they believe the cause is in the mouth.",
+      "standing": "In use"
+    },
+    {
+      "text": "Alpha-lipoic acid is a potent antioxidant. Some studies show it can ease burning mouth syndrome symptoms, but results are mixed. One double-blind study found no benefit over a dummy treatment. It may work better when taken with gabapentin.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The pooled effect of alpha lipoic acid (ALA) pain score improvement was low, but its positive effects increased in long term assessment."
+        },
+        {
+          "src": "S28",
+          "quote": "This study failed to support a role for ALA in the treatment of BMS, and further investigations are needed to identify the cause of BMS in order to develop efficacious therapies."
+        },
+        {
+          "src": "S24",
+          "quote": "The best response was obtained with the combination of ALA + GABA, with a 70% of the cases with reduced burning in this group"
+        },
+        {
+          "src": "S9",
+          "quote": "Alpha lipoic acid, a potent antioxidant, has been shown to be beneficial in the treatment of BMS, either alone or particularly in combination with anticonvulsants or with psychotherapy (cognitive behaviour therapy)."
+        },
+        {
+          "src": "S16",
+          "quote": "We found insufficient/contradictory evidence regarding the effectiveness of antidepressants, cholinergics, systemic benzodiazepines, dietary supplements or topical treatments."
+        },
+        {
+          "src": "S16",
+          "quote": "With regard to adverse effects, there is very low-quality evidence that antidepressants increase dizziness and drowsiness (one RCT, 37 participants), and that alpha lipoic acid increased headache (two RCTs, 118 participants) and gastrointestinal complaints (3 RCTs, 138 participants)."
+        }
+      ],
+      "name": "Alpha-lipoic acid",
+      "use": "To reduce burning pain in BMS",
+      "watch": "Gastrointestinal complaints and headache have been reported. Evidence is inconsistent.",
+      "standing": "In use"
+    },
+    {
+      "text": "Gabapentin is a medicine often used for the treatment of neuropathic pain disorders. It has been shown to reduce burning mouth syndrome pain. It may work better when combined with alpha-lipoic acid.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "A more than three-fold likelihood of positive change relative to placebo were reported with the use of gabapentin in the short-term assessment of 20 BMS patients"
+        },
+        {
+          "src": "S24",
+          "quote": "The combined use of drugs that act at different levels of the nociceptive system can be useful for the treatment of this syndrome."
+        },
+        {
+          "src": "S9",
+          "quote": "The anticonvulsant gabapentin which is often used for the treatment of neuropathic pain disorders has been shown also to reduce BMS pain."
+        },
+        {
+          "src": "S13",
+          "quote": "Four dizziness, two transient diarrhoea, two myalgia"
+        }
+      ],
+      "name": "Gabapentin",
+      "use": "To reduce burning pain in BMS",
+      "watch": "Side effects may include dizziness, diarrhoea, and muscle pain.",
+      "standing": "In use"
+    },
+    {
+      "text": "Antidepressants have been used for BMS. These include tricyclic antidepressants, such as amitriptyline, and selective serotonin reuptake inhibitors. They may help because they can reduce nerve pain, and because BMS is often linked to anxiety or depression. The evidence is limited and mixed. One study found that tricyclic antidepressants helped a significant number of people. Other antidepressants may also have benefits, but well-designed studies are still needed. There is very low-quality evidence that antidepressants can increase dizziness and drowsiness.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Studies have shown that tricyclic antidepressants (e.g., amitriptyline) bring relief to a significant number of sufferers of BMS."
+        },
+        {
+          "src": "S7",
+          "quote": "Selective serotonin reuptake inhibitors (SSRIs) and serotonin and noradrenaline reuptake inhibitors (SNRIs) may have important benefits, and well-designed controlled studies are expected."
+        },
+        {
+          "src": "S9",
+          "quote": "Antidepressants are often used to treat BMS most probably because of their documented effects in reducing the intensity of neuropathic pain and because of the close association between BMS and generalized anxiety and depressive disorders."
+        },
+        {
+          "src": "S16",
+          "quote": "We found insufficient/contradictory evidence regarding the effectiveness of antidepressants, cholinergics, systemic benzodiazepines, dietary supplements or topical treatments."
+        },
+        {
+          "src": "S16",
+          "quote": "With regard to adverse effects, there is very low-quality evidence that antidepressants increase dizziness and drowsiness (one RCT, 37 participants)"
+        }
+      ],
+      "name": "Antidepressants (tricyclics, SSRIs, SNRIs)",
+      "use": "To reduce burning pain and manage associated anxiety or depression in BMS",
+      "watch": "Dizziness and drowsiness are common side effects. Evidence for benefit in BMS specifically is limited.",
+      "standing": "In use"
+    },
+    {
+      "text": "Repetitive transcranial magnetic stimulation was tested for burning mouth syndrome. In one small study of 20 people, a two-week course of high-frequency stimulation over the left prefrontal cortex significantly reduced BMS pain compared with a fake treatment.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "BMS pain was significantly improved with 2 weeks of treatment of high frequency rTMS over left DLPFC compared to sham stimulation."
+        },
+        {
+          "src": "S31",
+          "quote": "Twenty patients with BMS were recruited and randomized to receive 30,000 pulses in total at 10 Hz TMS (n = 12) or sham TMS (n = 8)."
+        }
+      ],
+      "name": "Repetitive transcranial magnetic stimulation (rTMS)",
+      "use": "To reduce burning pain in BMS",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Hormone replacement therapy may help some people with BMS, as hormonal changes are thought to play a role. However, side effects prevent it from being a first-line treatment.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Hormone replacement therapy may address the causes of BMS, although adverse effects prevent its use as a first-line treatment."
+        },
+        {
+          "src": "S7",
+          "quote": "It is more common in peri- and post-menopausal women, and sex hormone dysregulation is believed to be an important causative factor."
+        }
+      ],
+      "name": "Hormone replacement therapy",
+      "use": "To address hormonal causes of BMS",
+      "watch": "Adverse effects of HRT prevent its use as a first-line treatment.",
+      "standing": "In use"
+    },
+    {
+      "text": "An oral cooling spray, which is a commercial dietary supplement, is being tested in a clinical trial to see if it can reduce BMS symptoms.",
+      "evidence": [
+        {
+          "src": "S33",
+          "quote": "This research study aims to evaluate how an oral cooling spray, currently a commercial dietary supplement, impacts symptoms associated with burning mouth syndrome (BMS)."
+        },
+        {
+          "src": "S33",
+          "quote": "This study will examine symptoms, frequency, and severity, along with other related side effects of BMS on food intake, enjoyment, and quality of life."
+        }
+      ],
+      "name": "Oral cooling spray",
+      "use": "To reduce burning pain and other BMS symptoms",
+      "watch": "Currently in a clinical trial; effectiveness not yet established.",
+      "standing": "In trials"
+    },
+    {
+      "text": "An intraoral Essix splint is being studied to see if it can reduce BMS pain and affect salivary secretion.",
+      "evidence": [
+        {
+          "src": "S35",
+          "quote": "This prospective N-of-1 study evaluates the effect of an intraoral Essix appliance on pain intensity and salivary secretion in patients with BMS."
+        }
+      ],
+      "name": "Essix splint (intraoral appliance)",
+      "use": "To reduce BMS pain intensity",
+      "watch": "Currently in a clinical trial; effectiveness not yet established.",
+      "standing": "In trials"
+    },
+    {
+      "text": "MucoLock oral gel is being tested in a clinical trial to see if it can reduce mouth pain or burning sensation in people with stomatitis (mouth inflammation).",
+      "evidence": [
+        {
+          "src": "S36",
+          "quote": "The purpose of this research is to test how well people can tolerate MucoLock™ as a treatment for mouth pain or burning sensation and how well it works to reduce mouth pain or burning sensation."
+        }
+      ],
+      "name": "MucoLock oral gel",
+      "use": "To reduce mouth pain or burning sensation",
+      "watch": "Currently in a clinical trial; effectiveness not yet established.",
+      "standing": "In trials"
+    },
+    {
+      "text": "A pharmacist-led model is being studied to see if it can improve the quality of treatment for oral mucosal disorders, including BMS.",
+      "evidence": [
+        {
+          "src": "S32",
+          "quote": "This study aims to improve how oral mucosal disorders-such as oral lichen planus, recurrent aphthous stomatitis, burning mouth syndrome, herpes viral infection and oral candidiasis-are treated in dental settings."
+        },
+        {
+          "src": "S32",
+          "quote": "A pharmacist will work with dentists to review prescriptions, provide feedback, counsel patients, and monitor medication safety."
+        }
+      ],
+      "name": "Pharmacist-led prescribing model",
+      "use": "To improve prescribing quality and patient safety for BMS and other oral conditions",
+      "watch": "Currently in a clinical trial; effectiveness not yet established.",
+      "standing": "In trials"
+    },
+    {
+      "text": "A smartphone app and a panel of salivary biomarkers are being studied to better understand BMS symptoms in real time.",
+      "evidence": [
+        {
+          "src": "S37",
+          "quote": "The goal of this study is to learn about burning mouth syndrome symptoms in real time in patients with burning mouth syndrome."
+        },
+        {
+          "src": "S37",
+          "quote": "To test the ability of a smartphone app to collect repeated observations of individual data to assess fluctuations in BMS symptoms (pain) at multiple points in the day as they happen"
+        },
+        {
+          "src": "S37",
+          "quote": "To evaluate a panel of salivary biomarkers in patients with burning mouth syndrome (BMS) and to study their relationship with clinical variables."
+        }
+      ],
+      "name": "Smartphone app and salivary biomarker panel",
+      "use": "To monitor BMS symptoms and study salivary biomarkers",
+      "watch": "Currently in a clinical trial; effectiveness not yet established.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Photobiomodulation therapy (low-level laser therapy) is being compared with alpha-lipoic acid in a clinical trial to evaluate their effectiveness in treating BMS.",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "The aim of this study was to evaluate the efficacy of photobiomodulation therapy and alpha-lipoic acid in the treatment of burning mouth syndrome by symptom assessment with visual analogue scale."
+        }
+      ],
+      "name": "Photobiomodulation therapy vs. alpha-lipoic acid (trial)",
+      "use": "To compare effectiveness of two BMS treatments",
+      "watch": "Currently in a clinical trial; results pending.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Topical clonazepam is a mouth rinse that has been shown to reduce burning pain. It is one of the treatments with the best evidence for this condition.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The application of topical clonazepam significantly decreased patients’ VAS score (MD −4.7) (SMD −1.06, 95% CI −1.58 to −0.54) in comparison to placebo than oral ingestion clonazepam (MD −3.2) (SMD −0.63, 95% CI −1.56 to 0.29) and no significant difference in the total number of tablets dissolved in the mouth as a topical application between both clonazepam and placebo groups."
+        },
+        {
+          "src": "S13",
+          "quote": "Six months of clonazepam rinse statistically significantly reduced pain scores by 13-fold (RR 13.0, 95% CI 3.35–50.39)."
+        },
+        {
+          "src": "S10",
+          "quote": "Treatment of BMS is difficult; best evidence exists for efficacy of topical and systemic clonazepam."
+        }
+      ],
+      "name": "Topical clonazepam",
+      "use": "For burning mouth pain",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "We do not know how BMS is passed from parent to child. More research is needed into the roles of genetic factors and family patterns.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S9",
+          "quote": "Additional research is necessary into the roles of genetic factors, familial patterns, and the nature of the complex interactions between stressful life events, personality, comorbid psychic factors, and the lack of social support in the pathogenesis of BMS"
+        }
+      ],
+      "q": "Is BMS inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Daily life: The burning sensation is usually present every day for most of the day. It is often minimal or absent early in the morning and during meals, and it seldom interferes with sleep. However, the chronic pain can affect eating and social activities.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The burning sensation of BMS is moderate to severe in intensity, is usually bilaterally symmetrical, and is present every day for most of the day. It is minimal or even absent early in the morning and during mealtimes and it seldom interferes with sleep."
+        },
+        {
+          "src": "S9",
+          "quote": "BMS pain is associated with irritability, fatigue, anorexia, diminished social activity, and depression."
+        }
+      ],
+      "title": "Daily life and eating"
+    },
+    {
+      "text": "Anxiety and depression are common in people with BMS. Long-lasting pain that does not respond well to treatment can be very disabling. It can cause feelings of vulnerability, helplessness, and desperation. Some people become afraid they have or are developing cancer. This fear can make their anxiety worse.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Consequently some become cancerophobic, believing that either they have or are developing cancer, and this exaggerates their anxiety."
+        },
+        {
+          "src": "S9",
+          "quote": "Persistent pain which does not significantly respond to treatment, such as in the case of BMS, is debilitating in that it negatively affects the psyche, evoking feelings of vulnerability, helplessness, and desperation"
+        },
+        {
+          "src": "S11",
+          "quote": "Anxiety and depression were the most common and the most frequently studied psychopathological disorders among BMS patients."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Studies using standard questionnaires show that people with BMS have lower quality of life scores than healthy people. This is true across all areas measured.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Patients with BMS yield poorer scores on all scales vs. the healthy controls when applying the SF-36 and OHIP-49."
+        },
+        {
+          "src": "S29",
+          "quote": "BMS has a negative impact on the health-related quality of life of individuals, as can be shown by instruments such as the SF-36 and OHIP-49."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "Work and social activities: The chronic pain and associated fatigue, irritability, and reduced social activity can interfere with everyday activities. The condition is not life-threatening, but it can be very distressing.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "BMS pain is associated with irritability, fatigue, anorexia, diminished social activity, and depression."
+        },
+        {
+          "src": "S9",
+          "quote": "Management of BMS should therefore always be empathic and sympathetic with assurance that the condition is not uncommon and is certainly not sinister or life-threatening."
+        },
+        {
+          "src": "S9",
+          "quote": "Such negative emotions can overwhelm the BMS sufferer causing anxiety and depression, interfering with everyday activities, and significantly reducing the quality of life."
+        }
+      ],
+      "title": "Work and social life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does alpha-lipoic acid help BMS?",
+      "a": {
+        "text": "Some studies show benefit: A double-blind controlled study found significant symptomatic improvement with alpha-lipoic acid compared with placebo, with improvement maintained in over 70% of patients at one-year follow-up. A combination of ALA and gabapentin showed a 70% response rate.",
+        "evidence": [
+          {
+            "src": "S21",
+            "quote": "Following treatment with alpha-lipoic acid, there was a significant symptomatic improvement, compared with placebo, with the majority showing at least some improvement after 2 months, thus supporting the hypothesis that burning mouth syndrome is a neuropathy. This improvement was maintained in over 70% of patients at the 1 year follow-up."
+          },
+          {
+            "src": "S24",
+            "quote": "The best response was obtained with the combination of ALA + GABA, with a 70% of the cases with reduced burning in this group"
+          }
+        ]
+      },
+      "b": {
+        "text": "A study where people did not know if they were getting the real treatment or a dummy one found no clear benefit from alpha-lipoic acid, with or without vitamins, compared with the dummy. The researchers said the study did not support using alpha-lipoic acid to treat burning mouth syndrome.",
+        "evidence": [
+          {
+            "src": "S28",
+            "quote": "a double-blind, randomized, placebo-controlled study, including two test groups (group a and group b) and one control group (group c), was carried out to evaluate the efficacy of systemic ala (400 mg) and ala (400 mg) plus vitamins in the treatment of bms."
+          },
+          {
+            "src": "S28",
+            "quote": "No significant differences were observed among the groups either in the response rate or in the mean latency of the therapeutic effect."
+          },
+          {
+            "src": "S28",
+            "quote": "This study failed to support a role for ALA in the treatment of BMS, and further investigations are needed to identify the cause of BMS in order to develop efficacious therapies."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What other conditions have been ruled out before diagnosing BMS?",
+        "Are there any blood tests or scans that can help confirm the diagnosis?",
+        "What is the likely cause of my burning mouth, and is it primary or secondary BMS?"
+      ]
+    },
+    {
+      "when": "Discussing treatment",
+      "qs": [
+        "What treatments are available, and what are the expected benefits and side effects of each?",
+        "How long should I try a treatment before deciding it is not working?",
+        "Should I also see a psychologist or psychiatrist as part of my treatment?"
+      ]
+    },
+    {
+      "when": "Living with BMS",
+      "qs": [
+        "What can I do at home to help manage the burning sensation?",
+        "Are there any foods, drinks, or mouthwashes I should avoid?",
+        "How often should I have follow-up appointments, and what should I watch for?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of BMS is not known. It is probably caused by several factors. In many cases, no cause is found. The exact way it develops is still not well understood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This condition is probably of multifactorial origin, often idiopathic, and its etiopathogenesis remains largely enigmatic."
+        },
+        {
+          "src": "S3",
+          "quote": "our incomplete understanding of the epidemiology, etiology, pathophysiology, and lack of diagnostic criteria are barriers to critical investigation and selection of effective treatments."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether psychological factors, such as anxiety or depression, cause BMS or are a result of living with chronic pain. In any individual case, the relationship between the two is unclear.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "it is unclear, however, whether psychogenic factors are primary or secondary in any particular case of BMS"
+        }
+      ]
+    },
+    {
+      "text": "There are no agreed diagnostic criteria for BMS, and there is no agreement on how to classify it. This makes research and choosing effective treatments difficult.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is no consensus on the diagnosis and classification of BMS."
+        },
+        {
+          "src": "S3",
+          "quote": "lack of diagnostic criteria are barriers to critical investigation and selection of effective treatments"
+        }
+      ]
+    },
+    {
+      "text": "The role of genetic factors and family patterns in BMS is not yet understood. More research is needed into these factors, as well as stressful life events, personality, other mental health problems, and lack of social support. This research may help identify predictors of successful treatment.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Additional research is necessary into the roles of genetic factors, familial patterns, and the nature of the complex interactions between stressful life events, personality, comorbid psychic factors, and the lack of social support in the pathogenesis of BMS as it may allow for the identification of predictors of successful treatment."
+        }
+      ]
+    },
+    {
+      "text": "There is no standard treatment for BMS. Because the cause and development of the condition are poorly understood, treatment is based on trial and error and largely on personal and expert opinion.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "As the aetiopathogenesis of BMS is poorly understood, there is no standard treatment, and treatment is empirical and largely based on personal and expert opinion."
+        }
+      ]
+    }
+  ]
+}

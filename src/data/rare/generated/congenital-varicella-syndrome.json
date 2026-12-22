@@ -1,0 +1,524 @@
+{
+  "orpha": "291",
+  "slug": "congenital-varicella-syndrome",
+  "name": "Congenital varicella syndrome",
+  "synonyms": [
+    "Antenatal varicella virus infection",
+    "Mother-to-child transmission of varicella syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:291",
+      "url": "https://www.orpha.net/en/disease/detail/291",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Mehta 2017: Isolated lower limb hypoplasia secondary to congenital varicella syndrome: a rare occurrence and management of its complications",
+      "url": "https://doi.org/10.1136/bcr-2016-218521",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Gangakhedkar 2020: Perioperative management of adult patient with congenital varicella syndrome for oncologic surgery",
+      "url": "https://doi.org/10.4103/ija.ija_962_19",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Ahn 2016: Congenital varicella syndrome: A systematic review",
+      "url": "https://doi.org/10.3109/01443615.2015.1127905",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Harger 2002: Frequency of congenital varicella syndrome in a prospective cohort of 347 pregnant women",
+      "url": "https://doi.org/10.1016/s0029-7844(02)02059-8",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Sanchez 2011: The prevalence of congenital varicella syndrome after a maternal infection, but before 20 weeks of pregnancy: a prospective cohort study",
+      "url": "https://doi.org/10.3109/14767058.2010.497567",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Villota 2014: Congenital varicella syndrome in a monochorionic diamniotic twin pregnancy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25097633/",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Congenital varicella syndrome is caused by a mother catching chickenpox during pregnancy. It can affect the baby's skin, eyes, brain, and limbs, causing scars and other lasting changes.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Varicella-zoster virus (VZV) is a teratogen that can cross the placenta and cause the congenital varicella syndrome (CVS), which is characterised by multi-system anomalies."
+      },
+      {
+        "src": "S3",
+        "quote": "CVS is usually characterised by low birth weight, cutaneous scars in dermatomal outline (70%), papular lesions, ocular abnormalities (66%), CNS abnormalities (46%) and poor sphincter control (32%)."
+      },
+      {
+        "src": "S3",
+        "quote": "Tissues in a rapid developmental stage, e.g., limb-buds, are affected, resulting in shortened and/or malformed extremities."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital varicella syndrome (CVS) occurs when the varicella-zoster virus (VZV) crosses the placenta. This is seen in children whose mothers had chickenpox in the first 20 weeks of pregnancy. The virus can disrupt normal development of multiple body systems, causing various physical and neurological abnormalities.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Varicella-zoster virus (VZV) is a teratogen that can cross the placenta and cause the congenital varicella syndrome (CVS), which is characterised by multi-system anomalies."
+        },
+        {
+          "src": "S7",
+          "quote": "Congenital varicella syndrome encompasses a broad spectrum of malformations present in children of mothers who developed chickenpox during the first 20 weeks of gestation."
+        }
+      ]
+    },
+    {
+      "text": "The condition is very rare. In a large prospective study of 347 pregnant women who caught chickenpox, only one baby (0.4%) was found to have definite CVS. Other studies suggest the risk is between 0.4% and 2.2%, depending on when the mother is infected. Most babies born to mothers who had chickenpox in pregnancy are healthy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In 362 women enrolled from 1993 to 1996, 15 had herpes zoster, and 347 had primary varicella zoster virus infection."
+        },
+        {
+          "src": "S5",
+          "quote": "Only one case (0.4%) of definite congenital varicella syndrome was found, a 3360-g female infant having a left retinal macular lesion with typical skin scars after maternal varicella at 24 weeks."
+        },
+        {
+          "src": "S3",
+          "quote": "Pregnant women contracting Varicella between 7 and 28 weeks of pregnancy may infect the foetus and lead to Congenital Varicella Syndrome (CVS)(0.4%–2.2%)."
+        }
+      ]
+    },
+    {
+      "text": "The physical signs of CVS can be widespread. Very common features include unusual skin scarring and being smaller than expected at birth. Other frequent signs include a smaller head (microcephaly), eye problems like cataracts, and delays in learning and development. Limb problems, such as shortened or malformed arms and legs, can also occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Atypical scarring of skin: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intrauterine growth retardation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cataract: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Tissues in a rapid developmental stage, e.g., limb-buds, are affected, resulting in shortened and/or malformed extremities."
+        }
+      ]
+    },
+    {
+      "text": "The scarring is thought to happen because the virus infects the sensory nerves in the skin. Limb problems occur because the virus affects the limb buds while they are still growing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The characteristic scarring that is seen represents cutaneous residua of the VZV infection of the sensory nerves."
+        },
+        {
+          "src": "S3",
+          "quote": "Tissues in a rapid developmental stage, e.g., limb-buds, are affected, resulting in shortened and/or malformed extremities."
+        }
+      ]
+    },
+    {
+      "text": "For mothers who are exposed to chickenpox during pregnancy, doctors may recommend zoster immunoglobulin (ZIG) and antiviral drugs. ZIG can prevent or reduce the severity of varicella.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Regarding treatment, varicella zoster immunoglobulin treatment, irrespective of gestational age, should be considered in addition to antiviral drugs for women who have been exposed to or infected with virus."
+        },
+        {
+          "src": "S3",
+          "quote": "Prophylactic administration of zoster immunoglobulin (ZIG), within 96 hours of exposure can prevent or reduce the severity of varicella."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Only one case (0.4%) of definite congenital varicella syndrome was found, a 3360-g female infant having a left retinal macular lesion with typical skin scars after maternal varicella at 24 weeks."
+        }
+      ],
+      "value": "0.4% in one study"
+    },
+    {
+      "text": "When it happens",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Congenital varicella syndrome encompasses a broad spectrum of malformations present in children of mothers who developed chickenpox during the first 20 weeks of gestation."
+        }
+      ],
+      "value": "First 20 weeks"
+    },
+    {
+      "text": "Skin scarring is a very common sign of CVS.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Atypical scarring of skin: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Skin scarring"
+    },
+    {
+      "text": "How it is caught",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Varicella-zoster virus (VZV) is a teratogen that can cross the placenta and cause the congenital varicella syndrome (CVS), which is characterised by multi-system anomalies."
+        }
+      ],
+      "value": "Mother-to-child"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mother catches the varicella-zoster virus (VZV) during pregnancy, in the first 20 weeks.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Congenital varicella syndrome encompasses a broad spectrum of malformations present in children of mothers who developed chickenpox during the first 20 weeks of gestation."
+        }
+      ]
+    },
+    {
+      "text": "The virus crosses the placenta.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Varicella-zoster virus (VZV) is a teratogen that can cross the placenta and cause the congenital varicella syndrome (CVS), which is characterised by multi-system anomalies."
+        }
+      ]
+    },
+    {
+      "text": "The virus infects the baby's developing tissues, including the limb buds.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Tissues in a rapid developmental stage, e.g., limb-buds, are affected, resulting in shortened and/or malformed extremities."
+        }
+      ]
+    },
+    {
+      "text": "CVS is usually characterised by skin scars and eye problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CVS is usually characterised by low birth weight, cutaneous scars in dermatomal outline (70%), papular lesions, ocular abnormalities (66%), CNS abnormalities (46%) and poor sphincter control (32%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The virus infects the baby while they are still in the womb, causing the physical changes that will be seen at birth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Varicella-zoster virus (VZV) is a teratogen that can cross the placenta and cause the congenital varicella syndrome (CVS), which is characterised by multi-system anomalies."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "The baby is born with the signs of CVS. They may also be smaller than expected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intrauterine growth retardation: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "At birth"
+    },
+    {
+      "text": "Problems with learning and development are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%). Global developmental delay: Frequent (79-30%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Unusual scarring is a very common sign. The scars are a leftover from the virus infecting the skin's sensory nerves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Atypical scarring of skin: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "The characteristic scarring that is seen represents cutaneous residua of the VZV infection of the sensory nerves."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Problems can include cataracts (clouding of the lens) or a smaller eye. Some people may have trouble seeing or closing their eye.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cataract: Frequent (79-30%). Microphthalmia: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Her right eye was affected. It was smaller, with a cloudy cornea, only perception of light and inability to close that eye completely."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The virus can affect the brain, leading to a smaller head size, learning difficulties, and delays in reaching developmental milestones.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "Arms and legs can be shortened or malformed. This happens because the virus affects the limb buds while they are still growing. Some people may have extra fingers or toes, or fingers and toes that are joined together.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Tissues in a rapid developmental stage, e.g., limb-buds, are affected, resulting in shortened and/or malformed extremities."
+        },
+        {
+          "src": "S3",
+          "quote": "Her left hand showed polydactyly and both lower limbs had syndactyly."
+        }
+      ],
+      "part": "Limbs",
+      "name": "Limbs"
+    },
+    {
+      "text": "Babies with CVS are often smaller than expected at birth. They may also have problems with controlling their bladder or bowels.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intrauterine growth retardation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "CVS is usually characterised by low birth weight, cutaneous scars in dermatomal outline (70%), papular lesions, ocular abnormalities (66%), CNS abnormalities (46%) and poor sphincter control (32%)."
+        }
+      ],
+      "part": "Whole body",
+      "name": "Whole body"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "After birth, experts check babies at 0-6 months, 7-18 months, and 19-30 months. They look for problems with eyes, hearing, body shape, and how the child grows.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Specialists examined neonates at 0-6 months, 7-18 months, and 19-30 months after delivery to detect abnormalities of their eyes, hearing, and physical and developmental features."
+        }
+      ]
+    },
+    {
+      "text": "During pregnancy, doctors can use ultrasound scans and blood tests to look for signs of the virus in the baby.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Positive IgM cases underwent monthly ultrasound scans (US), fetal blood (FB) sampling (including IgM anti VZV and virus culture). Amniotic fluid sample for PCR was added to the diagnosis of positive IgM cases after 1997."
+        }
+      ]
+    },
+    {
+      "text": "Regular check-ups in the first few years of life can help catch any problems with the eyes, hearing, or development.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Specialists examined neonates at 0-6 months, 7-18 months, and 19-30 months after delivery to detect abnormalities of their eyes, hearing, and physical and developmental features."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Zoster immunoglobulin (ZIG) is a treatment that can be given to a mother who has been exposed to chickenpox during pregnancy. It is given within 96 hours of exposure and may help prevent or reduce the severity of the infection in the mother.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Prophylactic administration of zoster immunoglobulin (ZIG), within 96 hours of exposure can prevent or reduce the severity of varicella."
+        },
+        {
+          "src": "S4",
+          "quote": "Regarding treatment, varicella zoster immunoglobulin treatment, irrespective of gestational age, should be considered in addition to antiviral drugs for women who have been exposed to or infected with virus."
+        }
+      ],
+      "name": "Zoster immunoglobulin (ZIG)",
+      "use": "To prevent or reduce chickenpox in a mother exposed during pregnancy",
+      "watch": "Must be given within 96 hours of exposure",
+      "standing": "In use"
+    },
+    {
+      "text": "Antiviral drugs can be given to a mother who has caught chickenpox during pregnancy. They are used alongside zoster immunoglobulin to help fight the virus.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Regarding treatment, varicella zoster immunoglobulin treatment, irrespective of gestational age, should be considered in addition to antiviral drugs for women who have been exposed to or infected with virus."
+        }
+      ],
+      "name": "Antiviral drugs",
+      "use": "To treat chickenpox in a mother during pregnancy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In one case, a person with CVS had a fracture in a limb that lacked sensation. Limb amputation was a successful treatment for this fracture.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This report highlights the complexities involved in the diagnosis and management of fractures in patients with an anaesthetic limb, and in particular describes limb amputation as a successful treatment modality for distal femur fractures."
+        }
+      ],
+      "name": "Management of specific problems",
+      "use": "To treat the individual signs and symptoms of CVS",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "CVS is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Intellectual disability and global developmental delay are frequent in CVS.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%). Global developmental delay: Frequent (79-30%)."
+        }
+      ],
+      "title": "Learning and development"
+    },
+    {
+      "text": "Eye problems are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cataract: Frequent (79-30%). Microphthalmia: Frequent (79-30%)."
+        }
+      ],
+      "title": "Eye care"
+    },
+    {
+      "text": "Limb differences can make the limb susceptible to injuries, including fractures. In some cases, surgery may be needed, such as amputation for a fracture.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The hypoplastic limb is susceptible to multiple injuries, including fractures, especially if there is associated muscle weakness and lack of sensation."
+        },
+        {
+          "src": "S2",
+          "quote": "This report highlights the complexities involved in the diagnosis and management of fractures in patients with an anaesthetic limb, and in particular describes limb amputation as a successful treatment modality for distal femur fractures."
+        }
+      ],
+      "title": "Movement and daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What are the specific signs of CVS that my child has?",
+        "How will these signs affect my child's development in the coming years?",
+        "What kind of support and therapy will my child need?"
+      ]
+    },
+    {
+      "when": "For ongoing care",
+      "qs": [
+        "How often will my child need to see an eye specialist?",
+        "What should we do if my child's limb gets injured?",
+        "How can we help my child with learning and development at home?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "Will my child need any more surgery in the future?",
+        "What kind of school or work support will my child need when they are older?",
+        "How can we protect my child from getting hurt because of their limb differences?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "In one reported case of twins, the mother had chickenpox during pregnancy and one child was affected while the other was healthy.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "We report a case of a monochorionic diamniotic twin pregnancy, with maternal exposure to chickenpox during the thirteenth week of gestation, which produced one symptomatic and one healthy child."
+        }
+      ]
+    },
+    {
+      "text": "There is very little information about how to care for adults with CVS, especially when they need surgery or other medical procedures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There is a paucity of CVS literature, with only about 130 cases reported, most from paediatric population. Hence, the challenges faced, either in administering anaesthetics or peri-operative behaviour of adult patients undergoing surgery remain undocumented."
+        }
+      ]
+    }
+  ]
+}

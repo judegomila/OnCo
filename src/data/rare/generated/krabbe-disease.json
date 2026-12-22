@@ -1,0 +1,481 @@
+{
+  "orpha": "487",
+  "slug": "krabbe-disease",
+  "name": "Krabbe disease",
+  "synonyms": [
+    "GALC deficiency",
+    "Galactocerebrosidase deficiency",
+    "Galactosylceramidase deficiency",
+    "Globoid cell leukodystrophy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:487",
+      "url": "https://www.orpha.net/en/disease/detail/487",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kwon 2018: Consensus guidelines for newborn screening, diagnosis and treatment of infantile Krabbe disease",
+      "url": "https://doi.org/10.1186/s13023-018-0766-x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Escolar 2016: Clinical management of Krabbe disease",
+      "url": "https://doi.org/10.1002/jnr.23891",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Thompson-Stone 2021: Consensus recommendations for the classification and long-term follow up of infants who screen positive for Krabbe Disease",
+      "url": "https://doi.org/10.1016/j.ymgme.2021.03.016",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Matern 2024: Newborn Screening for Krabbe Disease: Status Quo and Recommendations for Improvements",
+      "url": "https://doi.org/10.3390/ijns10010010",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Schecter 2026: Homozygosity for a Clinically Significant <i>GALC</i> Haplotype Associated with Late-Infantile Krabbe Disease Detected on Newborn Screening: Implications for Clinical Management and Genetic Counseling",
+      "url": "https://doi.org/10.3390/ijns12030059",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Thompson 2026: Expert Recommendations for Rapid Response to Positive Newborn Screen for Infantile Krabbe Disease",
+      "url": "https://doi.org/10.1212/nxg.0000000000200383",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Bradbury 2021: Krabbe disease: New hope for an old disease",
+      "url": "https://doi.org/10.1016/j.neulet.2021.135841",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Won 2016: Biochemical, cell biological, pathological, and therapeutic aspects of Krabbe's disease",
+      "url": "https://doi.org/10.1002/jnr.23873",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Wenger 2016: Krabbe disease: One Hundred years from the bedside to the bench to the bedside",
+      "url": "https://doi.org/10.1002/jnr.23743",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Duffner 2012: Later onset phenotypes of Krabbe disease: results of the world-wide registry",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2012.02.023",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Duffner 2011: Early infantile Krabbe disease: results of the World-Wide Krabbe Registry",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2011.05.007",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Siddiqi 2006: Peripheral neuropathy in Krabbe disease: electrodiagnostic findings",
+      "url": "https://doi.org/10.1212/01.wnl.0000230153.34613.84",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "McCarron 2025: Natural History and Diagnostic Findings in an Adult Man Diagnosed With Attenuated Krabbe Disease",
+      "url": "https://doi.org/10.1002/ajmg.a.64031",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "NCT05739643: Gene Transfer Clinical Trial for Infantile and Late Infantile Krabbe Disease Treated Previously With HSCT",
+      "url": "https://clinicaltrials.gov/study/NCT05739643",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Krabbe disease is an inherited condition that damages the protective coating of nerves in the brain and body. It usually starts in infancy, though later forms exist.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S10",
+        "quote": "Krabbe's disease (KD; also called globoid cell leukodystrophy) is a genetic disorder involving demyelination of the central (CNS) and peripheral (PNS) nervous systems."
+      },
+      {
+        "src": "S8",
+        "quote": "Infantile, juvenile and adult-onset forms of Krabbe disease have been described, with infantile being the most common."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Krabbe disease is an inherited condition caused by a lack of the enzyme galactocerebrosidase (GALC). This enzyme is needed to break down fatty substances in the body. Without it, a toxic by-product called psychosine builds up in the cells that make and protect nerve coverings, causing the protective coating (myelin) to break down in both the brain and the body's nerves.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Krabbe disease is an autosomal recessive leukodystrophy caused by a deficiency of the lysosomal enzyme galactosylceramidase (GALC), responsible for the degradation of galactolipids, resulting in toxic psychosine accumulation and progressive demyelination of the central and peripheral nervous systems."
+        },
+        {
+          "src": "S8",
+          "quote": "The absence of GALC leads to the toxic accumulation of galactosylsphingosine (psychosine), a lysoderivative of galactosylceramides, in oligodendrocytes and Schwann cells resulting in demyelination of the central and peripheral nervous systems, respectively."
+        }
+      ]
+    },
+    {
+      "text": "The disease is inherited in an autosomal recessive pattern. The most common form is the infantile type. Later-onset forms can appear in childhood, adolescence, or adulthood and tend to progress more slowly.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S8",
+          "quote": "Infantile, juvenile and adult-onset forms of Krabbe disease have been described, with infantile being the most common."
+        },
+        {
+          "src": "S24",
+          "quote": "The natural history of the attenuated form is poorly understood, but it typically presents with spastic paraparesis, progressing more slowly than the early-onset or infantile variant."
+        }
+      ]
+    },
+    {
+      "text": "Newborn screening can identify babies with the disease before symptoms appear. This is important because the only treatment that can change the course of the disease is a stem cell transplant, which works best when done very early, ideally within the first month of life. Without early treatment, the infantile form is rapidly progressive.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with the infantile form of Krabbe disease can be treated at a presymptomatic stage with human stem cell transplantation which improves survival and clinical outcomes."
+        },
+        {
+          "src": "S7",
+          "quote": "Infantile Krabbe disease (IKD) is a rapidly progressive leukodystrophy for which hematopoietic stem cell transplantation (HCT) offers the only disease-modifying treatment."
+        },
+        {
+          "src": "S7",
+          "quote": "HCT must occur presymptomatically, ideally by 30 days of life, to optimize survival and neurodevelopmental outcomes."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis involves measuring enzyme activity, checking levels of psychosine, and looking for changes in the GALC gene. Brain scans and nerve tests can also show damage, but these can sometimes be normal.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Infants identified by newborn screening with possible KD should enter one of three clinical follow-up pathways (Early infantile KD, at-risk for LOKD, or unaffected), based on galactocerebrosidase (GALC) activity, psychosine concentration, and GALC genotype."
+        },
+        {
+          "src": "S18",
+          "quote": "Although most symptomatic patients with the early infantile phenotype manifested abnormal cerebrospinal fluid protein, magnetic resonance imaging, brainstem evoked responses, and nerve conduction velocities, studies of affected children may be normal."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Most common form",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Infantile, juvenile and adult-onset forms of Krabbe disease have been described, with infantile being the most common."
+        }
+      ],
+      "value": "Infantile"
+    },
+    {
+      "text": "Only disease-modifying treatment",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The only disease-modifying treatment currently available is hematopoietic stem cell transplantation, which is effective only when performed early in the course of the disease."
+        }
+      ],
+      "value": "Stem cell transplant"
+    },
+    {
+      "text": "Ideal treatment window",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "HCT must occur presymptomatically, ideally by 30 days of life, to optimize survival and neurodevelopmental outcomes."
+        }
+      ],
+      "value": "By 30 days of life"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child gets two faulty copies of the GALC gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The body cannot make enough of the enzyme galactocerebrosidase (GALC).",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Krabbe disease is an autosomal recessive leukodystrophy caused by a deficiency of the lysosomal enzyme galactosylceramidase (GALC), responsible for the degradation of galactolipids, resulting in toxic psychosine accumulation and progressive demyelination of the central and peripheral nervous systems."
+        }
+      ]
+    },
+    {
+      "text": "A toxic by-product called psychosine forms.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Krabbe disease is an autosomal recessive leukodystrophy caused by a deficiency of the lysosomal enzyme galactosylceramidase (GALC), responsible for the degradation of galactolipids, resulting in toxic psychosine accumulation and progressive demyelination of the central and peripheral nervous systems."
+        }
+      ]
+    },
+    {
+      "text": "The toxic substance damages the cells that make and protect nerve coverings (myelin) in the brain and body.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The absence of GALC leads to the toxic accumulation of galactosylsphingosine (psychosine), a lysoderivative of galactosylceramides, in oligodendrocytes and Schwann cells resulting in demyelination of the central and peripheral nervous systems, respectively."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy (0-6 months): The most common form starts here. Babies may seem normal at birth but begin to miss milestones, become irritable, and show poor head control.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Infantile, juvenile and adult-onset forms of Krabbe disease have been described, with infantile being the most common."
+        },
+        {
+          "src": "S8",
+          "quote": "Children with an infantile-onset generally appear normal at birth but begin to miss developmental milestones by six months of age"
+        },
+        {
+          "src": "S18",
+          "quote": "Initial signs included crying/irritability, cortical fisting, and poor head control."
+        }
+      ],
+      "age": "Infancy (0-6 months)",
+      "title": "Early infantile"
+    },
+    {
+      "text": "Childhood and beyond: Later-onset forms can appear in childhood, adolescence, or adulthood. These usually start with walking problems and progress more slowly.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "later onset and adolescent/adult phenotypes presented with changes in gait."
+        },
+        {
+          "src": "S24",
+          "quote": "The natural history of the attenuated form is poorly understood, but it typically presents with spastic paraparesis, progressing more slowly than the early-onset or infantile variant."
+        }
+      ],
+      "age": "Childhood and beyond",
+      "title": "Later-onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Nerves outside the brain and spinal cord are also damaged.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Peripheral neuropathy occurs very early in Krabbe disease and affects the nerves uniformly."
+        }
+      ],
+      "part": "Nerves in the arms and legs",
+      "name": "Peripheral nervous system"
+    },
+    {
+      "text": "Problems with sight and hearing are very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Very frequent (99-80%). Sensorineural hearing impairment: Very frequent (99-80%). Visual impairment: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Eyes and ears",
+      "name": "Senses"
+    }
+  ],
+  "checks": [
+    {
+      "text": "For babies who screen positive on newborn screening, follow-up is based on enzyme activity, psychosine levels, and genetic testing to decide if they are at risk for later-onset disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Infants identified by newborn screening with possible KD should enter one of three clinical follow-up pathways (Early infantile KD, at-risk for LOKD, or unaffected), based on galactocerebrosidase (GALC) activity, psychosine concentration, and GALC genotype."
+        }
+      ],
+      "organ": "General",
+      "test": "Newborn screening follow-up",
+      "who": "Babies who screen positive",
+      "start": "At birth",
+      "repeat": "Based on risk pathway"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Newborn screening: A blood test can check for low enzyme activity. If this is low, a second test checks for a substance called psychosine.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In July 2021, KD was re-nominated for addition to the federal Recommended Uniform Screening Panel (RUSP) in the USA with a two-tiered strategy based on psychosine (PSY) as the determinant if an NBS result is positive or negative after a first-tier test revealed decreased galactocerebrosidase activity."
+        }
+      ]
+    },
+    {
+      "text": "Enzyme test: A test checks how well the GALC enzyme works. Low levels suggest the disease.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The finding that these patients had a deficiency of galactocerebrosidase (GALC) activity opened the way to relatively simple diagnostic testing with easily obtainable tissue samples"
+        }
+      ]
+    },
+    {
+      "text": "Genetic test: A DNA test can look for changes in the GALC gene.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The availability of the gene sequence led to the identification of mutations in patients"
+        }
+      ]
+    },
+    {
+      "text": "Brain scans and nerve tests: These can show damage to the nerves, but they can sometimes be normal.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Although most symptomatic patients with the early infantile phenotype manifested abnormal cerebrospinal fluid protein, magnetic resonance imaging, brainstem evoked responses, and nerve conduction velocities, studies of affected children may be normal."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "A transplant of healthy stem cells from a donor. This is the only treatment that can change the course of the disease, but it only works well if done before symptoms start, ideally within the first month of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The only disease-modifying treatment currently available is hematopoietic stem cell transplantation, which is effective only when performed early in the course of the disease."
+        },
+        {
+          "src": "S7",
+          "quote": "HCT must occur presymptomatically, ideally by 30 days of life, to optimize survival and neurodevelopmental outcomes."
+        }
+      ],
+      "name": "Hematopoietic stem cell transplantation (HCT)",
+      "use": "To treat infantile Krabbe disease before symptoms start",
+      "watch": "It must be done very early to be effective.",
+      "standing": "In use"
+    },
+    {
+      "text": "Care to manage symptoms and keep the person comfortable.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Symptomatic treatment and supportive care that address the unique requirements of these patients can greatly improve the quality of life of patients and their families."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To manage symptoms and improve quality of life",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A type of gene therapy being tested in a small study for people who have already had a stem cell transplant.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "This is a non-blinded, non-randomized dose escalation study of intravenous FBX-101 in which subjects will receive a single infusion of an adeno-associated virus gene therapy product, after more than 21 days of the HSCT (UCBT preferred HSCT source)."
+        }
+      ],
+      "name": "FBX-101 (gene therapy)",
+      "use": "To be tested in people with infantile or late infantile Krabbe disease who have had a stem cell transplant",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "The disease is inherited in an autosomal recessive way. This means both parents must carry one faulty copy of the gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Supportive care can help improve the quality of life for people with Krabbe disease and their families.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Symptomatic treatment and supportive care that address the unique requirements of these patients can greatly improve the quality of life of patients and their families."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of Krabbe disease does my child have?",
+        "What are the next steps for testing?",
+        "Who can we talk to for support?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Is my child a candidate for a stem cell transplant?",
+        "What are the risks and benefits of the treatment?",
+        "What kind of support will we need at home?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "How will this affect my child's development?",
+        "What should we watch for as they grow?",
+        "How can we plan for the future?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It can be difficult to interpret complex GALC gene results, especially when certain other gene changes are present.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "interpretation of complex GALC genotypes remains challenging, particularly in the presence of \"pseudodeficiency\" and modifier alleles."
+        }
+      ]
+    },
+    {
+      "text": "No specific predictor of the disease's form has been identified.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The later onset Krabbe phenotypes differ from those with early infantile disease, but no specific predictor of phenotype was identified."
+        }
+      ]
+    }
+  ]
+}

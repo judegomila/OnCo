@@ -1,0 +1,571 @@
+{
+  "orpha": "683",
+  "slug": "progressive-supranuclear-palsy",
+  "name": "Progressive supranuclear palsy",
+  "synonyms": [
+    "PSP syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:683",
+      "url": "https://www.orpha.net/en/disease/detail/683",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Coughlin 2020: Progressive supranuclear palsy: Advances in diagnosis and management",
+      "url": "https://doi.org/10.1016/j.parkreldis.2020.04.014",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Bluett 2021: Best Practices in the Clinical Management of Progressive Supranuclear Palsy and Corticobasal Syndrome: A Consensus Statement of the CurePSP Centers of Care",
+      "url": "https://doi.org/10.3389/fneur.2021.694872",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Rajput 2001: Progressive supranuclear palsy: clinical features, pathophysiology and management",
+      "url": "https://doi.org/10.2165/00002512-200118120-00003",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "DeRosier 2024: Progressive supranuclear palsy: Neuropathology, clinical presentation, diagnostic challenges, management, and emerging therapies",
+      "url": "https://doi.org/10.1016/j.disamonth.2024.101753",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Tilley 2016: Effectiveness of allied health therapy in the symptomatic management of progressive supranuclear palsy: a systematic review",
+      "url": "https://doi.org/10.11124/jbisrir-2016-2002352",
+      "kind": "guideline"
+    },
+    "S17": {
+      "label": "Litvan 1996: Natural history of progressive supranuclear palsy (Steele-Richardson-Olszewski syndrome) and clinical predictors of survival: a clinicopathological study",
+      "url": "https://doi.org/10.1136/jnnp.60.6.615",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Tolosa 2014: A phase 2 trial of the GSK-3 inhibitor tideglusib in progressive supranuclear palsy",
+      "url": "https://doi.org/10.1002/mds.25824",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Oba 2005: New and reliable MRI diagnosis for progressive supranuclear palsy",
+      "url": "https://doi.org/10.1212/01.wnl.0000165960.04422.d0",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Boxer 2014: Davunetide in patients with progressive supranuclear palsy: a randomised, double-blind, placebo-controlled phase 2/3 trial",
+      "url": "https://doi.org/10.1016/s1474-4422(14)70088-2",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Höglinger 2021: Safety and efficacy of tilavonemab in progressive supranuclear palsy: a phase 2, randomised, placebo-controlled trial",
+      "url": "https://doi.org/10.1016/s1474-4422(20)30489-0",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Dam 2021: Safety and efficacy of anti-tau monoclonal antibody gosuranemab in progressive supranuclear palsy: a phase 2, randomized, placebo-controlled trial",
+      "url": "https://doi.org/10.1038/s41591-021-01455-x",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Höglinger 2014: Tideglusib reduces progression of brain atrophy in progressive supranuclear palsy in a randomized trial",
+      "url": "https://doi.org/10.1002/mds.25815",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Progressive supranuclear palsy is a rare, progressive brain condition that causes problems with balance, eye movements, and thinking. It usually starts in people in their 60s and there is no cure.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Progressive supranuclear palsy (PSP) and corticobasal syndrome (CBS; the most common phenotype of corticobasal degeneration) are tauopathies with a relentless course, usually starting in the mid-60s and leading to death after an average of 7 years. There is as yet no specific or disease-modifying treatment."
+      },
+      {
+        "src": "S1",
+        "quote": "Point prevalence, United Kingdom: 1-9 / 100 000."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Progressive supranuclear palsy is a neurodegenerative disease caused by the build-up of a protein called tau in the brain. It is one of a group of conditions known as tauopathies. The condition is progressive, meaning it gets worse over time, and there is currently no cure or treatment that can slow it down.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Progressive supranuclear palsy (PSP) is a neurodegenerative disease characterized by the accumulation of 4R-tau protein aggregates in various brain regions."
+        },
+        {
+          "src": "S2",
+          "quote": "Progressive supranuclear palsy (PSP) is a complex clinicopathologic disease with no current cure or disease modulating therapies that can only be definitively confirmed at autopsy."
+        }
+      ]
+    },
+    {
+      "text": "The condition usually starts in people in their mid-60s. The most common symptoms are problems with balance and falling, difficulty moving the eyes up and down, slowness of movement, and problems with thinking.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Progressive supranuclear palsy (PSP) and corticobasal syndrome (CBS; the most common phenotype of corticobasal degeneration) are tauopathies with a relentless course, usually starting in the mid-60s and leading to death after an average of 7 years."
+        },
+        {
+          "src": "S7",
+          "quote": "The most common symptoms of PSP are postural instability, falls, vertical gaze palsy, bradykinesia, and cognitive impairment."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is difficult because the symptoms can look like other conditions, such as Parkinson's disease. A definitive diagnosis can only be made after death by examining the brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Progressive supranuclear palsy (PSP) is a complex clinicopathologic disease with no current cure or disease modulating therapies that can only be definitively confirmed at autopsy."
+        },
+        {
+          "src": "S7",
+          "quote": "These features often overlap with those of Parkinson's disease (PD) and other Parkinsonian syndromes, making the diagnosis challenging."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is focused on managing symptoms and supporting the person. This is done by a team of different health professionals, including doctors, physiotherapists, occupational therapists, and speech therapists. Several drugs that were hoped to slow the disease have been tested in clinical trials but have not been shown to work.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Current standard-of-care treatment of PSP is multidisciplinary, supportive and symptomatic, and several trials of potentially disease modulating agents have already been completed with disappointing results."
+        },
+        {
+          "src": "S8",
+          "quote": "Therapeutic interventions for PSP are important, and a healthcare team should include a physiotherapist, occupational therapist and speech therapist."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, United Kingdom: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Progressive supranuclear palsy (PSP) and corticobasal syndrome (CBS; the most common phenotype of corticobasal degeneration) are tauopathies with a relentless course, usually starting in the mid-60s and leading to death after an average of 7 years."
+        }
+      ],
+      "value": "Mid-60s"
+    },
+    {
+      "text": "What it is caused by",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Progressive supranuclear palsy (PSP) is a neurodegenerative disease characterized by the accumulation of 4R-tau protein aggregates in various brain regions."
+        }
+      ],
+      "value": "Build-up of tau protein"
+    },
+    {
+      "text": "Is there a cure?",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Progressive supranuclear palsy (PSP) is a complex clinicopathologic disease with no current cure or disease modulating therapies that can only be definitively confirmed at autopsy."
+        }
+      ],
+      "value": "No"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A protein called tau builds up in the brain, forming clumps.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Progressive supranuclear palsy (PSP) is a neurodegenerative disease characterized by the accumulation of 4R-tau protein aggregates in various brain regions."
+        }
+      ]
+    },
+    {
+      "text": "These changes mainly affect the brainstem and basal ganglia.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "These pathological changes mainly affect the brainstem and the basal ganglia, resulting in distinctive MRI features, such as the hummingbird and morning glory signs."
+        }
+      ]
+    },
+    {
+      "text": "The most common symptoms include problems with balance, falls, eye movements, slow movement, and cognitive impairment.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The most common symptoms of PSP are postural instability, falls, vertical gaze palsy, bradykinesia, and cognitive impairment."
+        }
+      ]
+    },
+    {
+      "text": "The condition can cause problems with swallowing, speaking, and thinking.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinical deficits in PSP are numerous, involve the entire neuraxis, and present as several discrete phenotypes. They center on rigidity, bradykinesia, postural instability, gait freezing, supranuclear ocular motor impairment, dysarthria, dysphagia, incontinence, sleep disorders, frontal cognitive dysfunction, and a variety of behavioral changes."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition usually starts in people in their mid-60s.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Progressive supranuclear palsy (PSP) and corticobasal syndrome (CBS; the most common phenotype of corticobasal degeneration) are tauopathies with a relentless course, usually starting in the mid-60s and leading to death after an average of 7 years."
+        }
+      ],
+      "age": "Mid-60s",
+      "title": "Typical age of onset"
+    },
+    {
+      "text": "Falls can happen within the first year of the condition.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Onset of falls during the first year, early dysphagia, and incontinence predicted a shorter survival time."
+        }
+      ],
+      "age": "First year",
+      "title": "Early symptoms"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brainstem and basal ganglia are the main parts of the brain affected.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "These pathological changes mainly affect the brainstem and the basal ganglia, resulting in distinctive MRI features, such as the hummingbird and morning glory signs."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "People often have difficulty moving their eyes up and down.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Supranuclear gaze palsy: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Problems with balance are very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Postural instability: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Body",
+      "name": "Balance and walking"
+    },
+    {
+      "text": "Swallowing can become difficult.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dysphagia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Mouth and throat",
+      "name": "Swallowing"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A medical team should include a physiotherapist, an occupational therapist, and a speech therapist to help manage symptoms.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Therapeutic interventions for PSP are important, and a healthcare team should include a physiotherapist, occupational therapist and speech therapist."
+        }
+      ],
+      "organ": "General",
+      "test": "Multidisciplinary team review",
+      "who": "Physiotherapist, occupational therapist, speech therapist",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A definitive diagnosis can only be made after death by examining the brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Progressive supranuclear palsy (PSP) is a complex clinicopathologic disease with no current cure or disease modulating therapies that can only be definitively confirmed at autopsy."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis can be difficult because the symptoms can look like other conditions, such as Parkinson's disease. This means the condition is often underdiagnosed.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "These features often overlap with those of Parkinson's disease (PD) and other Parkinsonian syndromes, making the diagnosis challenging."
+        },
+        {
+          "src": "S17",
+          "quote": "Errors in diagnosis suggest that PSP is underdiagnosed."
+        }
+      ]
+    },
+    {
+      "text": "Brain scans, such as MRI, can show changes in the brain that are typical of the condition, but they are not specific enough to make a diagnosis on their own.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Structural and functional neuroimaging studies, although not specific for PSP, may be of some assistance in making the diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The symptoms can be very similar. This condition was most often misdiagnosed as Parkinson's disease.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "These features often overlap with those of Parkinson's disease (PD) and other Parkinsonian syndromes, making the diagnosis challenging."
+        },
+        {
+          "src": "S17",
+          "quote": "PSP was most often clinically misdiagnosed as Parkinson's disease."
+        }
+      ],
+      "name": "Parkinson's disease"
+    },
+    {
+      "text": "Brain scans can sometimes help to tell the two apart.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "The ratio of the area of the midbrain to the area of pons in the patients with PSP (0.124) was significantly smaller than that in those with PD (0.208) and MSA-P (0.266) and in normal control subjects (0.237). Use of the ratio allowed differentiation between the PSP group and the MSA-P group."
+        }
+      ],
+      "name": "Multiple system atrophy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "There is no cure or treatment that can slow down the disease. Treatment is focused on managing symptoms and supporting the person.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Current standard-of-care treatment of PSP is multidisciplinary, supportive and symptomatic, and several trials of potentially disease modulating agents have already been completed with disappointing results."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To manage symptoms and support the person",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A team of different health professionals, including physiotherapists, occupational therapists, and speech therapists, can help to manage the different symptoms.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Therapeutic interventions for PSP are important, and a healthcare team should include a physiotherapist, occupational therapist and speech therapist."
+        }
+      ],
+      "name": "Multidisciplinary team",
+      "use": "To manage symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Tideglusib is a drug that was tested in a clinical trial to see if it could slow the disease. It did not show any benefit in the main measures of the trial, although it did reduce the rate of brain shrinkage on scans.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "No significant differences were detected in the primary or secondary endpoints at week 52 between placebo and either dose of tideglusib."
+        },
+        {
+          "src": "S27",
+          "quote": "In patients with PSP, tideglusib reduced the progression of atrophy in the whole brain, particularly in the parietal and occipital lobes."
+        }
+      ],
+      "name": "Tideglusib",
+      "use": "To see if it could slow the disease",
+      "watch": "It did not show clinical benefit in the main trial.",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Davunetide is a drug that was tested in a clinical trial. It was not found to be an effective treatment for the condition.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Davunetide is not an effective treatment for PSP."
+        }
+      ],
+      "name": "Davunetide",
+      "use": "To see if it could slow the disease",
+      "watch": "It was not found to be effective.",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Tilavonemab is a drug that was tested in a clinical trial. The trial was stopped early because it was clear the drug was not working.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "The study was terminated on July 3, 2019, after prespecified futility criteria were met at the second interim analysis."
+        }
+      ],
+      "name": "Tilavonemab",
+      "use": "To see if it could slow the disease",
+      "watch": "The trial was stopped early because the drug was not working.",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Gosuranemab is a drug that was tested in a clinical trial. It was not found to be effective, and the long-term extension of the study was stopped.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "Efficacy was not demonstrated on adjusted mean change of PSP Rating Scale score at week 52 between gosuranemab and placebo (10.4 versus 10.6, P = 0.85, primary endpoint), or at secondary endpoints, resulting in discontinuation of the open-label, long-term extension."
+        }
+      ],
+      "name": "Gosuranemab",
+      "use": "To see if it could slow the disease",
+      "watch": "It was not found to be effective.",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not usually passed down from parent to child. The exact cause is not known.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S6",
+          "quote": "Progressive supranuclear palsy (PSP) is a degenerative condition of unknown aetiology that produces an akinetic-rigid form of parkinsonism characterised by early falls and abnormalities of extraocular movements."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A team of health professionals can help to manage symptoms.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Therapeutic interventions for PSP are important, and a healthcare team should include a physiotherapist, occupational therapist and speech therapist."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Problems with swallowing are very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dysphagia: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Eating and drinking"
+    },
+    {
+      "text": "The condition can affect a person's mood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Depression: Frequent (79-30%)."
+        }
+      ],
+      "title": "Mood and thinking"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How long does the condition last?",
+      "a": {
+        "text": "One study found the average time from the start of symptoms to death was 7 years.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Progressive supranuclear palsy (PSP) and corticobasal syndrome (CBS; the most common phenotype of corticobasal degeneration) are tauopathies with a relentless course, usually starting in the mid-60s and leading to death after an average of 7 years."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another study found the average time from the start of symptoms to death was 9 years.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Mean age of onset is approximately 63 years, and mean survival from symptom onset is 9 years."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely diagnosis, and how sure are you?",
+        "What tests do I need to rule out other conditions?",
+        "Who should be part of my care team?"
+      ]
+    },
+    {
+      "when": "Managing symptoms",
+      "qs": [
+        "What can be done to help with my balance and falls?",
+        "How can we make eating and drinking safer?",
+        "What can be done to help with my eye movements?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What are the likely next steps in my condition?",
+        "What support is available for me and my family?",
+        "Are there any clinical trials I could take part in?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not known.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Progressive supranuclear palsy (PSP) is a degenerative condition of unknown aetiology that produces an akinetic-rigid form of parkinsonism characterised by early falls and abnormalities of extraocular movements."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how to treat the condition to slow it down.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Current standard-of-care treatment of PSP is multidisciplinary, supportive and symptomatic, and several trials of potentially disease modulating agents have already been completed with disappointing results."
+        }
+      ]
+    }
+  ]
+}

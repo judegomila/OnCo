@@ -1,0 +1,613 @@
+{
+  "orpha": "401948",
+  "slug": "hyperammonemic-encephalopathy-due-to-carbonic-anhydrase-va-deficiency",
+  "name": "Hyperammonemic encephalopathy due to carbonic anhydrase VA deficiency",
+  "synonyms": [
+    "CA-VA deficiency"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:401948",
+      "url": "https://www.orpha.net/en/disease/detail/401948",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Manoy 2026: Antenatal and Neonatal Management of Siblings With Carbonic Anhydrase VA Deficiency",
+      "url": "https://doi.org/10.1002/jmd2.70076",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Al-Thihli 2024: A founder mutation in <i>CA5A</i> causing intrafamilial and interfamilial phenotypic variability in a cohort of 18 patients with carbonic anhydrase VA deficiency",
+      "url": "https://doi.org/10.1002/jmd2.12426",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Carbonic anhydrase VA deficiency is a rare inherited condition. It can cause high ammonia levels and brain swelling in early life. It is caused by changes in the CA5A gene. A child gets one changed copy from each parent.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Hyperammonemic encephalopathy due to carbonic anhydrase VA deficiency. ORPHA:401948. Also called: CA-VA deficiency.\nGenes: CA5A.\nAge of onset: Childhood, Infancy, Neonatal.\nInheritance: Autosomal recessive."
+      },
+      {
+        "src": "S2",
+        "quote": "Carbonic anhydrase VA (CAVA) deficiency (OMIM 114761) is an ultra-rare inborn error of metabolism with fewer than 20 cases described. Affected infants present in the first days of life with hyperammonaemia, lactic acidosis, ketonaemia and encephalopathy."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Carbonic anhydrase VA (CAVA) deficiency is an ultra-rare autosomal recessive inborn error of metabolism. It is caused by biallelic pathogenic variants in the CA5A gene. The CA5A gene encodes the liver mitochondrial carbonic anhydrase Va enzyme. This enzyme catalyses the reversible conversion of carbon dioxide to bicarbonate. Deficiency impairs mitochondrial enzymes that use bicarbonate as a substrate. The most significant are carbamoylphosphate synthetase 1 (CPSI) and pyruvate carboxylase (PC). This results in hyperammonaemia, lactic acidosis, and ketonaemia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Carbonic anhydrase VA (CAVA) deficiency (OMIM 114761) is an ultra-rare inborn error of metabolism with fewer than 20 cases described. Affected infants present in the first days of life with hyperammonaemia, lactic acidosis, ketonaemia and encephalopathy."
+        },
+        {
+          "src": "S2",
+          "quote": "Carbonic anhydrase VA (CAVA) deficiency (OMIM 615751) is an autosomal recessive disease first described in 2014 by van Karnebeek et al., who reported four patients with biallelic pathogenic variants in the CA5A gene (OMIM 114761). CA5A encodes for the liver mitochondrial carbonic anhydrase Va enzyme that catalyses the reversible conversion of carbon dioxide to bicarbonate (CO 2 + H 2 0 ⇌ HCO 3 − + H + )."
+        },
+        {
+          "src": "S2",
+          "quote": "The biochemistry observed reflects deficiency of the mitochondrial enzymes that use bicarbonate as a substrate, most significantly carbamoylphosphate synthetase 1 (CPSI) and pyruvate carboxylase (PC) in addition to propionyl CoA carboxylase (PCC) and 3‐methylcrotonyl carboxylase (3‐MCC). CPSI catalyses the rate‐limiting step in the conversion of waste nitrogen to urea where deficiency in the synthesis of carbamoyl phosphate from ammonium and bicarbonate results in hyperammonaemia. PC catalyses the conversion of pyruvate to oxaloacetate, which is an essential anaplerotic substrate for the tricarboxylic acid cycle."
+        }
+      ]
+    },
+    {
+      "text": "Symptomatic patients present with poor feeding, encephalopathy, and a mixed acid-base status characterised by hyperammonaemia, hyperlactaemia, and ketonaemia/ketonuria. Plasma amino acid profiles often show elevated glutamine and alanine with low-to-normal citrulline, suggestive of a proximal urea cycle disorder. Urine organic acid profiles reveal elevations in 3-hydroxypropionate, propionylglycine, methylcitrate, lactate, beta-hydroxybutyrate, and acetoacetate, which can mimic multiple carboxylase deficiency. Diagnosis is confirmed by identifying biallelic pathogenic variants in the CA5A gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All symptomatic patients to date have presented with poor feeding, encephalopathy and a mixed acid–base status with hyperammonaemia, hyperlactaemia and ketonaemia/ketonuria."
+        },
+        {
+          "src": "S2",
+          "quote": "Cases have also demonstrated elevated glutamine and alanine and low‐to‐normal citrulline in plasma, suggestive of a proximal urea cycle disorder. Urine organic acid profiles have revealed elevations in 3‐hydroxypropionate, propionylglycine, methylcitrate, lactate, beta‐hydroxybutyrate and acetoacetate, mimicking multiple carboxylase deficiency."
+        },
+        {
+          "src": "S2",
+          "quote": "Diagnosis is confirmed with establishment of biallelic pathogenic variants in CA5A."
+        }
+      ]
+    },
+    {
+      "text": "Treatment of an acute episode targets the clinical and biochemical features. This includes protein restriction, glucose-containing intravenous fluids and lipids for calories, nitrogen scavengers, and in some cases haemofiltration and/or carglumic acid. Longer-term management varies. Some patients stay on protein-restricted diets, nitrogen scavengers, and/or carglumic acid. Others are only treated during catabolic episodes with 'sick day' plans. These plans provide extra protein-free calories and manage hyperammonaemia. The outlook is largely reassuring. About two-thirds of patients have only one episode. Most have normal development. However, repeated high ammonia levels and deaths have been reported.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Management of acute decompensation has been targeted to the presenting clinical and biochemical features. Protein restriction, provision of caloric support in the form of glucose‐containing intravenous fluids and lipids, nitrogen scavengers, and in some cases haemofiltration and/or carglumic acid have been the mainstay of treatment."
+        },
+        {
+          "src": "S2",
+          "quote": "Longer‐term management varies, with some patients maintained on protein‐restricted diets, nitrogen scavengers and/or carglumic acid and others only treated during episodes of catabolism with ‘sick day’ plans that provide additional protein‐free calories, and targeted management of hyperammonaemia."
+        },
+        {
+          "src": "S2",
+          "quote": "Prognosis appears to be largely reassuring, with approximately 2/3 of patients only experiencing a single episode of decompensation, and most having unremarkable neurodevelopmental outcomes, although recurrent hyperammonaemia and fatalities have been reported."
+        }
+      ]
+    },
+    {
+      "text": "Prenatal genetic testing can help diagnose later affected pregnancies. It allows proactive management to prevent metabolic decompensation. In a case series of two sibling infants diagnosed before birth, early intervention was used. They had unremarkable neonatal periods without significant clinical or biochemical concerns. This shows that early intervention can minimise the risk of metabolic decompensation in a known affected neonate.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prenatal genetic testing can facilitate the diagnosis of subsequent affected pregnancies and permit proactive clinical management to prevent metabolic decompensation. Here we describe the clinical course of two sibling infants antenatally diagnosed with CAVA deficiency who were monitored and managed in the newborn period without decompensation."
+        },
+        {
+          "src": "S2",
+          "quote": "In contrast to their older brother, these male siblings had unremarkable neonatal periods with no significant clinical or biochemical concerns, demonstrating that in a neonate known to be affected with CAVA deficiency, early intervention can be instituted to minimise the risk of metabolic decompensation in the neonatal period."
+        }
+      ]
+    },
+    {
+      "text": "A study looked back at 18 people with a rare condition called CA-VA deficiency. All 18 had two copies of a specific gene change, known as a founder mutation, in the CA5A gene. This change is written as c.59G>A p.(Trp20*). The researchers found that symptoms varied a lot, even within the same family and between different families. Some features were not typical for this condition. Two adults in the group had no symptoms. Seven out of 18 people had repeated episodes of high ammonia levels in their blood. Seven out of 18 people had some level of developmental delay. Nine out of 11 people had high levels of a muscle enzyme called creatine kinase. Seven out of 18 people did not grow well. Three people had smaller than average head size. One person had a stroke caused by a metabolic problem. This report shows that we do not fully understand how this disease works. It suggests we need to look more closely at how other genes might change the severity of the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This retrospective cohort study reports 18 patients with CA-VA deficiency caused by homozygosity for a founder mutation, c.59G>A p.(Trp20*) in CA5A . The reported patients show significant intrafamilial and interfamilial variability, and display atypical clinical features. Two adult patients were asymptomatic, 7/18 patients had recurrent hyperammonemia, 7/18 patients developed variable degree of developmental delay, 9/11 patients had hyperCKemia, and 7/18 patients had failure to thrive. Microcephaly was seen in three patients and one patient developed a metabolic stroke."
+        },
+        {
+          "src": "S3",
+          "quote": "This report highlights the limitations of current understanding of the pathomechanisms involved in this disorder, and calls for further evaluation of the possible role of genetic modifiers in this condition."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy, Neonatal."
+        }
+      ],
+      "value": "Neonatal to childhood"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Number of reported cases",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Carbonic anhydrase VA (CAVA) deficiency (OMIM 114761) is an ultra-rare inborn error of metabolism with fewer than 20 cases described."
+        }
+      ],
+      "value": "Fewer than 20"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The CA5A gene provides instructions for making the liver mitochondrial carbonic anhydrase Va enzyme, which converts carbon dioxide to bicarbonate.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CA5A encodes for the liver mitochondrial carbonic anhydrase Va enzyme that catalyses the reversible conversion of carbon dioxide to bicarbonate (CO 2 + H 2 0 ⇌ HCO 3 − + H + )."
+        }
+      ]
+    },
+    {
+      "text": "Carbonic anhydrase VA (CAVA) deficiency is an autosomal recessive disease. It is caused by harmful changes in both copies of the CA5A gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Carbonic anhydrase VA (CAVA) deficiency (OMIM 615751) is an autosomal recessive disease first described in 2014 by van Karnebeek et al., who reported four patients with biallelic pathogenic variants in the CA5A gene (OMIM 114761)."
+        }
+      ]
+    },
+    {
+      "text": "Without enough bicarbonate, key liver enzymes such as carbamoylphosphate synthetase 1 (CPSI) and pyruvate carboxylase (PC) cannot work properly. CPSI is needed to turn waste nitrogen into urea, and PC is needed to make an essential fuel for the body's energy cycle.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The biochemistry observed reflects deficiency of the mitochondrial enzymes that use bicarbonate as a substrate, most significantly carbamoylphosphate synthetase 1 (CPSI) and pyruvate carboxylase (PC) in addition to propionyl CoA carboxylase (PCC) and 3‐methylcrotonyl carboxylase (3‐MCC). CPSI catalyses the rate‐limiting step in the conversion of waste nitrogen to urea where deficiency in the synthesis of carbamoyl phosphate from ammonium and bicarbonate results in hyperammonaemia. PC catalyses the conversion of pyruvate to oxaloacetate, which is an essential anaplerotic substrate for the tricarboxylic acid cycle."
+        }
+      ]
+    },
+    {
+      "text": "People with this condition have high ammonia levels, high lactic acid, and high ketones in the blood. These are seen alongside encephalopathy and a mixed acid-base imbalance.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All symptomatic patients to date have presented with poor feeding, encephalopathy and a mixed acid–base status with hyperammonaemia, hyperlactaemia and ketonaemia/ketonuria."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Neonatal period (first days of life): Symptomatic patients present with poor feeding, encephalopathy, hyperammonaemia, lactic acidosis, and ketonaemia. One infant was well at birth and then developed symptoms around day four.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All symptomatic patients to date have presented with poor feeding, encephalopathy and a mixed acid–base status with hyperammonaemia, hyperlactaemia and ketonaemia/ketonuria."
+        },
+        {
+          "src": "S2",
+          "quote": "He appeared well with reportedly normal breastfeeding until day four of life when he presented with lethargy, feeding difficulties and irritability."
+        }
+      ],
+      "age": "Neonatal (first days of life)",
+      "title": "Neonatal period"
+    },
+    {
+      "text": "Infancy and early childhood: Some patients may have recurrent episodes of hyperammonaemia into middle childhood, despite optimal medical management. A cohort study found that 7 out of 18 patients had recurrent hyperammonaemia, and 7 out of 18 developed variable degrees of developmental delay.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "more recent reports have demonstrated recurrent episodes of hyperammonaemia into middle childhood, despite optimal medical management."
+        },
+        {
+          "src": "S3",
+          "quote": "7/18 patients had recurrent hyperammonemia, 7/18 patients developed variable degree of developmental delay"
+        }
+      ],
+      "age": "Infancy to middle childhood",
+      "title": "Infancy and childhood"
+    },
+    {
+      "text": "In a cohort of 18 patients, two adult patients were asymptomatic, showing that some people with the condition may not have symptoms in adulthood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This retrospective cohort study reports 18 patients with CA-VA deficiency caused by homozygosity for a founder mutation, c.59G>A p.(Trp20*) in CA5A . The reported patients show significant intrafamilial and interfamilial variability, and display atypical clinical features. Two adult patients were asymptomatic"
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "High ammonia levels are seen with encephalopathy. In a study of 18 patients, 7 developed a variable degree of developmental delay. One patient in the same study developed a metabolic stroke.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All symptomatic patients to date have presented with poor feeding, encephalopathy and a mixed acid–base status with hyperammonaemia, hyperlactaemia and ketonaemia/ketonuria."
+        },
+        {
+          "src": "S3",
+          "quote": "7/18 patients developed variable degree of developmental delay"
+        },
+        {
+          "src": "S3",
+          "quote": "one patient developed a metabolic stroke"
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The liver is where the carbonic anhydrase Va enzyme is normally found. Deficiency of this enzyme impairs the liver's ability to convert waste nitrogen into urea, leading to high ammonia levels in the blood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CA5A encodes for the liver mitochondrial carbonic anhydrase Va enzyme that catalyses the reversible conversion of carbon dioxide to bicarbonate (CO 2 + H 2 0 ⇌ HCO 3 − + H + )."
+        },
+        {
+          "src": "S2",
+          "quote": "CPSI catalyses the rate‐limiting step in the conversion of waste nitrogen to urea where deficiency in the synthesis of carbamoyl phosphate from ammonium and bicarbonate results in hyperammonaemia."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "The condition causes a mixed acid-base status with high levels of ammonia, lactic acid, and ketones in the blood. Plasma amino acid profiles show elevated glutamine and alanine with low-to-normal citrulline.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All symptomatic patients to date have presented with poor feeding, encephalopathy and a mixed acid–base status with hyperammonaemia, hyperlactaemia and ketonaemia/ketonuria."
+        },
+        {
+          "src": "S2",
+          "quote": "Cases have also demonstrated elevated glutamine and alanine and low‐to‐normal citrulline in plasma, suggestive of a proximal urea cycle disorder."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    },
+    {
+      "text": "In a cohort study, 9 out of 11 patients had hyperCKemia (high levels of creatine kinase in the blood).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "9/11 patients had hyperCKemia"
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "In a cohort study, 7 out of 18 patients had failure to thrive, meaning they did not grow as expected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "7/18 patients had failure to thrive"
+        }
+      ],
+      "part": "Growth",
+      "name": "Growth"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is confirmed by identifying biallelic pathogenic variants (changes in both copies) of the CA5A gene through molecular genetic testing. Biochemical tests such as plasma amino acids, and urine organic acids can suggest the condition but are not definitive.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis is confirmed with establishment of biallelic pathogenic variants in CA5A."
+        },
+        {
+          "src": "S2",
+          "quote": "Cases have also demonstrated elevated glutamine and alanine and low‐to‐normal citrulline in plasma, suggestive of a proximal urea cycle disorder. Urine organic acid profiles have revealed elevations in 3‐hydroxypropionate, propionylglycine, methylcitrate, lactate, beta‐hydroxybutyrate and acetoacetate, mimicking multiple carboxylase deficiency."
+        }
+      ]
+    },
+    {
+      "text": "Prenatal genetic testing via amniocentesis can be used to diagnose the condition in future pregnancies if the family's specific genetic variants are known. This allows for proactive clinical management to prevent metabolic decompensation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prenatal genetic testing can facilitate the diagnosis of subsequent affected pregnancies and permit proactive clinical management to prevent metabolic decompensation."
+        },
+        {
+          "src": "S2",
+          "quote": "they elected to undergo prenatal targeted genetic testing via amniocentesis at 16 weeks' gestation through an accredited laboratory for prenatal diagnosis. Both pregnancies confirmed an affected fetus."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be mistaken for other metabolic disorders. These include organic acidemias. A normal lysine level, elevated glutamine, and decreased or normal citrulline suggest that the secondary impairment of CPSI is the main driver of the biochemical profile.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hyperammonaemia with lactic and ketoacidosis suggested a possible organic aciduria or CAVA deficiency."
+        },
+        {
+          "src": "S2",
+          "quote": "A normal lysine level, elevated glutamine and decreased/normal levels of citrulline suggest the secondary impairment of CPSI is the predominant driver of the biochemical profile."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "CAVA deficiency can be mistaken for a urea cycle disorder. This is because it causes low-to-normal citrulline levels in the blood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cases have also demonstrated elevated glutamine and alanine and low‐to‐normal citrulline in plasma, suggestive of a proximal urea cycle disorder."
+        }
+      ],
+      "name": "Urea cycle disorders"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Protein restriction is a dietary approach used to manage the condition. It is part of the main treatment for acute decompensation and is used in the longer-term management of some patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Management of acute decompensation has been targeted to the presenting clinical and biochemical features. Protein restriction, provision of caloric support in the form of glucose‐containing intravenous fluids and lipids, nitrogen scavengers, and in some cases haemofiltration and/or carglumic acid have been the mainstay of treatment."
+        },
+        {
+          "src": "S2",
+          "quote": "Longer‐term management varies, with some patients maintained on protein‐restricted diets, nitrogen scavengers and/or carglumic acid and others only treated during episodes of catabolism with ‘sick day’ plans that provide additional protein‐free calories, and targeted management of hyperammonaemia."
+        }
+      ],
+      "name": "Protein restriction",
+      "use": "To manage the condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Nitrogen scavengers are used as part of the main treatment for acute decompensation. They are also used in the longer-term management of some patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Management of acute decompensation has been targeted to the presenting clinical and biochemical features. Protein restriction, provision of caloric support in the form of glucose‐containing intravenous fluids and lipids, nitrogen scavengers, and in some cases haemofiltration and/or carglumic acid have been the mainstay of treatment."
+        },
+        {
+          "src": "S2",
+          "quote": "Longer‐term management varies, with some patients maintained on protein‐restricted diets, nitrogen scavengers and/or carglumic acid and others only treated during episodes of catabolism with ‘sick day’ plans that provide additional protein‐free calories, and targeted management of hyperammonaemia."
+        }
+      ],
+      "name": "Nitrogen scavengers",
+      "use": "To manage the condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Haemofiltration may be needed in some cases of acute decompensation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Management of acute decompensation has been targeted to the presenting clinical and biochemical features. Protein restriction, provision of caloric support in the form of glucose‐containing intravenous fluids and lipids, nitrogen scavengers, and in some cases haemofiltration and/or carglumic acid have been the mainstay of treatment."
+        }
+      ],
+      "name": "Haemofiltration",
+      "use": "To manage the condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Sick day plans are protocols that provide additional protein-free calories and targeted management of hyperammonaemia during episodes of illness or catabolism. They are used by some patients as part of their longer-term management.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Longer‐term management varies, with some patients maintained on protein‐restricted diets, nitrogen scavengers and/or carglumic acid and others only treated during episodes of catabolism with ‘sick day’ plans that provide additional protein‐free calories, and targeted management of hyperammonaemia."
+        },
+        {
+          "src": "S2",
+          "quote": "Sick day protocols have been provided for use during illness."
+        }
+      ],
+      "name": "Sick day plans",
+      "use": "To manage the condition during illness or catabolism",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Carnitine supplementation was used in the initial management of one patient before the diagnosis was confirmed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the sibling's older brother, the initial presentation was managed as an undiagnosed urea cycle disorder or organic acidaemia with dietary protein restriction and carnitine supplementation until these were excluded."
+        }
+      ],
+      "name": "Carnitine",
+      "use": "To manage the condition",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "CAVA deficiency is inherited in an autosomal recessive pattern. A child must inherit two copies of the changed CA5A gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "Carbonic anhydrase VA (CAVA) deficiency (OMIM 615751) is an autosomal recessive disease first described in 2014 by van Karnebeek et al., who reported four patients with biallelic pathogenic variants in the CA5A gene (OMIM 114761)."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    },
+    {
+      "text": "Prenatal genetic testing can be offered to families who have had a child with CAVA deficiency. This involves testing the baby's DNA during pregnancy. It can be done through amniocentesis. The test checks if the baby has inherited the same genetic changes. This allows for proactive planning and management if the baby is affected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prenatal genetic testing can facilitate the diagnosis of subsequent affected pregnancies and permit proactive clinical management to prevent metabolic decompensation."
+        },
+        {
+          "src": "S2",
+          "quote": "they elected to undergo prenatal targeted genetic testing via amniocentesis at 16 weeks' gestation through an accredited laboratory for prenatal diagnosis. Both pregnancies confirmed an affected fetus."
+        }
+      ],
+      "q": "Can we test during pregnancy if we have another baby?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with CAVA deficiency may need to follow a protein-restricted diet. They may take medicines such as nitrogen scavengers or carglumic acid. They may also need to follow sick day plans during illness. This helps prevent metabolic decompensation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Longer‐term management varies, with some patients maintained on protein‐restricted diets, nitrogen scavengers and/or carglumic acid and others only treated during episodes of catabolism with ‘sick day’ plans that provide additional protein‐free calories, and targeted management of hyperammonaemia."
+        },
+        {
+          "src": "S2",
+          "quote": "Sick day protocols have been provided for use during illness."
+        }
+      ],
+      "title": "Daily management"
+    },
+    {
+      "text": "Most children with CAVA deficiency have normal development. About two-thirds experience only one episode of decompensation. However, some children may have repeated high ammonia levels. They may develop developmental delay. A cohort study found that 7 out of 18 patients developed variable degrees of developmental delay.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prognosis appears to be largely reassuring, with approximately 2/3 of patients only experiencing a single episode of decompensation, and most having unremarkable neurodevelopmental outcomes, although recurrent hyperammonaemia and fatalities have been reported."
+        },
+        {
+          "src": "S3",
+          "quote": "7/18 patients developed variable degree of developmental delay"
+        }
+      ],
+      "title": "Development and learning"
+    },
+    {
+      "text": "If a family has had a baby with CAVA deficiency, they may need to plan for medical care during a later pregnancy. A test before birth can check the baby's genes. If the baby is affected, a plan can be made for after birth. This plan helps with careful watching and treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prenatal genetic testing can facilitate the diagnosis of subsequent affected pregnancies and permit proactive clinical management to prevent metabolic decompensation."
+        },
+        {
+          "src": "S2",
+          "quote": "A postnatal management plan for each infant was compiled."
+        }
+      ],
+      "title": "Pregnancy and future children"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Do most people with CAVA deficiency have only one episode of decompensation, or can they have recurrent episodes?",
+      "a": {
+        "text": "Early reports suggested that most children have one serious episode. This often happens in the first days or months of life. After that, their development may follow a normal path. The outlook seems largely reassuring. About two-thirds of patients have only one episode. Most have normal development.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "While early reports suggested that most children have only one significant decompensation, commonly within the first few days or months of life (presumably reflecting a period of metabolic vulnerability) and then follow an uncomplicated neurodevelopmental trajectory"
+          },
+          {
+            "src": "S2",
+            "quote": "Prognosis appears to be largely reassuring, with approximately 2/3 of patients only experiencing a single episode of decompensation, and most having unremarkable neurodevelopmental outcomes"
+          }
+        ]
+      },
+      "b": {
+        "text": "More recent reports show repeated high ammonia levels into middle childhood. This can happen even with the best medical care. A study of 18 patients found that 7 had repeated high ammonia levels. 7 also developed some degree of developmental delay.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "more recent reports have demonstrated recurrent episodes of hyperammonaemia into middle childhood, despite optimal medical management."
+          },
+          {
+            "src": "S3",
+            "quote": "7/18 patients had recurrent hyperammonemia, 7/18 patients developed variable degree of developmental delay"
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific genetic changes does my child have, and what do they mean for their health?",
+        "What are the signs of metabolic decompensation that we should watch for at home?",
+        "What is the plan for managing an acute episode if it happens?"
+      ]
+    },
+    {
+      "when": "About daily care",
+      "qs": [
+        "What foods should we avoid or limit, and how do we make sure my child gets enough nutrition?",
+        "What medicines does my child need, and what are the side effects we should watch for?",
+        "What should we do if my child gets sick, and when should we seek medical help?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What is the long-term outlook for my child's development and health?",
+        "What tests and check-ups will my child need, and how often?",
+        "What are the options for testing future pregnancies, and what would that involve?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not fully understand why symptoms and outcomes differ between people with CAVA deficiency. A study of a group of patients pointed out that our current understanding of how this disorder works is limited. It asked for more work to look at whether other genes may play a part.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This report highlights the limitations of current understanding of the pathomechanisms involved in this disorder, and calls for further evaluation of the possible role of genetic modifiers in this condition."
+        }
+      ]
+    },
+    {
+      "text": "The best long-term medical care for CAVA deficiency is not yet known. Early reports suggested a mild course. More recent reports have shown repeated episodes of high ammonia in the blood. The best way to prevent these episodes is not clear.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prognostication and optimal long‐term medical management remain uncertain in CAVA deficiency."
+        },
+        {
+          "src": "S2",
+          "quote": "While early reports suggested that most children have only one significant decompensation, commonly within the first few days or months of life (presumably reflecting a period of metabolic vulnerability) and then follow an uncomplicated neurodevelopmental trajectory, more recent reports have demonstrated recurrent episodes of hyperammonaemia into middle childhood, despite optimal medical management."
+        }
+      ]
+    },
+    {
+      "text": "It is not known why some people with CAVA deficiency have a fast, fatal course even with the best care. One possible explanation is a lack of carbonic anhydrase Vb (CAVB), another enzyme in the mitochondria. This has not been confirmed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Of note, CAVB deficiency has not been reported to result in human disease and so is not included on most gene panels, but concomitant deficiency could conceivably explain the rapidly progressive fatal course seen in two previously reported individuals despite optimal management."
+        }
+      ]
+    }
+  ]
+}

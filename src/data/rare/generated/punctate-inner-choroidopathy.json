@@ -1,0 +1,456 @@
+{
+  "orpha": "580951",
+  "slug": "punctate-inner-choroidopathy",
+  "name": "Punctate inner choroidopathy",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:580951",
+      "url": "https://www.orpha.net/en/disease/detail/580951",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Olsen 1996: Subfoveal choroidal neovascularization in punctate inner choroidopathy. Surgical management and pathologic findings",
+      "url": "https://doi.org/10.1016/s0161-6420(96)30387-4",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Turkcuoglu 2011: Mycophenolate mofetil and fundus autofluorescence in the management of recurrent punctate inner choroidopathy",
+      "url": "https://doi.org/10.3109/09273948.2011.580072",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Pachydaki 2012: Surgical management and ultrastructural study of choroidal neovascularization in punctate inner choroidopathy after bevacizumab",
+      "url": "https://doi.org/10.1007/s12348-011-0050-x",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Cornish 2012: Management of inflammatory choroidal neovascularization (CNV) secondary to punctate inner choroidopathy in a young female of childbearing age with intra-vitreal ranibizumab and half-fluence photodynamic therapy (PDT) - a holistic approach",
+      "url": "https://doi.org/10.3109/08820538.2011.622334",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Stattin 2021: Swept Source-Optical Coherence Tomography Angiography for Management of Secondary Choroidal Neovascularization in Punctate Inner Choroidopathy",
+      "url": "https://doi.org/10.1159/000511669",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Ahnood 2017: Punctate inner choroidopathy: A review",
+      "url": "https://doi.org/10.1016/j.survophthal.2016.10.003",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Kalogeropoulos 2024: Punctate inner choroidopathy: A review of the current diagnostic and therapeutic approaches",
+      "url": "https://doi.org/10.1016/j.preteyeres.2023.101235",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Sim 2008: Punctate inner choroidopathy-associated choroidal neovascular membranes during pregnancy",
+      "url": "https://doi.org/10.1038/eye.2008.93",
+      "kind": "study"
+    },
+    "S11": {
+      "label": "Fong 2008: Photodynamic therapy combined with systemic corticosteroids for choroidal neovascularisation secondary to punctate inner choroidopathy",
+      "url": "https://doi.org/10.1038/sj.eye.6702688",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "de 2022: Idiopathic Multifocal Choroiditis and Punctate Inner Choroidopathy - Evaluation of Risk Factors for Increased Relapse Rate: A 2-Year Prospective Observational Cohort Study",
+      "url": "https://doi.org/10.1159/000526663",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "de 2022: Idiopathic multifocal choroiditis and punctate inner choroidopathy: an evaluation in pregnancy",
+      "url": "https://doi.org/10.1111/aos.14898",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Punctate inner choroidopathy is an inflammatory eye condition that causes small spots in the back of the eye. It mainly affects young women with short-sightedness.",
+    "evidence": [
+      {
+        "src": "S7",
+        "quote": "Punctate inner choroidopathy (PIC), an idiopathic inflammatory multifocal chorioretinopathy that predominantly affects young myopic women"
+      },
+      {
+        "src": "S8",
+        "quote": "Clinically, it manifests as small, yellowish-white lesions in the inner choroid and outer retina, often associated with inflammatory changes."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Punctate inner choroidopathy is a rare inflammatory disease of the choroid and retina. It mainly affects young women with short-sightedness. The condition causes small, yellowish-white spots in the inner choroid and outer retina.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Punctate inner choroidopathy (PIC) is an uncommon idiopathic inflammatory condition characterized by multifocal chorioretinopathy that primarily affects young adults, with a predilection for myopic females."
+        },
+        {
+          "src": "S8",
+          "quote": "Clinically, it manifests as small, yellowish-white lesions in the inner choroid and outer retina, often associated with inflammatory changes."
+        }
+      ]
+    },
+    {
+      "text": "The condition is related to a group of inflammatory eye diseases known as white dot syndromes, though the exact relationship is uncertain. It can range from mild cases that resolve on their own to severe cases that cause significant vision loss. The exact cause is unknown, but it is thought to involve a combination of genetic, immune, and environmental factors.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The etiological relationship between PIC and other conditions within the \"white dot syndromes\" group remains uncertain."
+        },
+        {
+          "src": "S7",
+          "quote": "The impact of PIC on the patient is highly variable, with outcome ranging from complete spontaneous recovery to bilateral severe sight loss."
+        },
+        {
+          "src": "S8",
+          "quote": "The pathogenesis of PIC is still a subject of debate, with a complex interplay of genetic, immunological, and environmental factors proposed."
+        }
+      ]
+    },
+    {
+      "text": "A major complication is the growth of new, abnormal blood vessels in the back of the eye, called choroidal neovascularization. This can occur in up to 40% of people with the condition. The risk of disease activity returning is higher in people with high myopia and a history of previous new blood vessel growth.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Choroidal neovascularization (CNV) may occur in up to 40% of patients with punctate inner choroidopathy (PIC)."
+        },
+        {
+          "src": "S12",
+          "quote": "Both a history of secondary CNV (B = 1.2, 95% CI: 0.7-1.7, p = 3.6 × 10-5) and high myopia"
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be difficult because the condition looks similar to other inflammatory eye diseases. Doctors use a combination of eye exams and advanced imaging tests, such as optical coherence tomography and autofluorescence imaging, to make a correct diagnosis and monitor the disease.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Accurate diagnosis remains a challenge due to its resemblance to other posterior uveitic entities, necessitating an astute clinical eye and advanced imaging techniques for differentiation."
+        },
+        {
+          "src": "S7",
+          "quote": "Detection and monitoring have been greatly facilitated by modern scanning techniques, especially optical coherence tomography and autofluorescence imaging"
+        }
+      ]
+    },
+    {
+      "text": "Treatment depends on the individual's situation and may range from simply watching the condition to using anti-inflammatory medicines or injections to stop new blood vessels from growing. There is no single standard treatment, and doctors must balance the benefits of treatment against the risks of side effects.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Depending on the course of disease and nature of complications, appropriate treatment may range from observation to systemic immunosuppression and antiangiogenic therapies."
+        },
+        {
+          "src": "S8",
+          "quote": "Thirdly, deciding on maintenance therapy is complex, balancing PIC prognosis variability against immunosuppression risks."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Who it affects",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Punctate inner choroidopathy (PIC), an idiopathic inflammatory multifocal chorioretinopathy that predominantly affects young myopic women"
+        }
+      ],
+      "value": "Young myopic women"
+    },
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000 per year"
+    },
+    {
+      "text": "Main complication",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Choroidal neovascularization (CNV) may occur in up to 40% of patients with punctate inner choroidopathy (PIC)."
+        }
+      ],
+      "value": "Up to 40% get new blood vessels"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "value": "Adult"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause is unknown, but it is thought to involve a complex interplay of genetic, immune, and environmental factors.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The pathogenesis of PIC is still a subject of debate, with a complex interplay of genetic, immunological, and environmental factors proposed."
+        }
+      ]
+    },
+    {
+      "text": "The condition is associated with small, yellowish-white spots in the inner choroid and outer retina.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Clinically, it manifests as small, yellowish-white lesions in the inner choroid and outer retina, often associated with inflammatory changes."
+        }
+      ]
+    },
+    {
+      "text": "New, abnormal blood vessels in the back of the eye (choroidal neovascularization) may occur in up to 40% of people with this condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Choroidal neovascularization (CNV) may occur in up to 40% of patients with punctate inner choroidopathy (PIC)."
+        }
+      ]
+    },
+    {
+      "text": "Vision is usually good unless new blood vessels grow under the macula (submacular choroidal neovascularization), which can occur in both eyes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The visual outcome is good unless complicated by submacular choroidal neovascularization (CNV), which may occur bilaterally."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition typically starts in adulthood, most often in young women.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        },
+        {
+          "src": "S7",
+          "quote": "Punctate inner choroidopathy (PIC), an idiopathic inflammatory multifocal chorioretinopathy that predominantly affects young myopic women"
+        }
+      ],
+      "age": "Adult",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition causes small, yellowish-white spots in the inner choroid and outer retina, often linked to inflammatory changes.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Clinically, it manifests as small, yellowish-white lesions in the inner choroid and outer retina, often associated with inflammatory changes."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is challenging because the condition resembles other eye conditions. It requires careful clinical assessment and advanced imaging tests, which can include optical coherence tomography and autofluorescence imaging.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Accurate diagnosis remains a challenge due to its resemblance to other posterior uveitic entities, necessitating an astute clinical eye and advanced imaging techniques for differentiation."
+        },
+        {
+          "src": "S7",
+          "quote": "Detection and monitoring have been greatly facilitated by modern scanning techniques, especially optical coherence tomography and autofluorescence imaging"
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis can be difficult and is sometimes delayed, especially if the first sign is a complication like new blood vessel growth rather than the small spots themselves.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The diagnosis of PIC is sometimes challenging and often delayed if secondary complications like CNV occurred."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Punctate inner choroidopathy can be mistaken for other inflammatory eye conditions. The relationship between this condition and other diseases in the white dot syndromes group is uncertain.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Accurate diagnosis remains a challenge due to its resemblance to other posterior uveitic entities"
+        },
+        {
+          "src": "S7",
+          "quote": "The etiological relationship between PIC and other conditions within the \"white dot syndromes\" group remains uncertain."
+        }
+      ],
+      "name": "Other posterior uveitic entities"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A medicine called an anti-VEGF agent (such as bevacizumab or ranibizumab) can be injected into the eye to treat new blood vessels.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Treatment options of CNV in PIC include argon laser photocoagulation, local or systemic corticosteroids or other immunosuppressant agents, intravitreal anti-VEGF agents,photodynamic therapy (PDT), and submacular surgery."
+        },
+        {
+          "src": "S6",
+          "quote": "Treatment with intravitreal ranibizumab (IVR; 0.5 mg in 0.05 mL) in addition to oral corticosteroids (1 mg/kg/days) was initiated."
+        }
+      ],
+      "name": "Anti-VEGF injections",
+      "use": "To treat new blood vessels (choroidal neovascularization)",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Photodynamic therapy (PDT) combined with oral steroids appears to be a safe and effective option for treating new blood vessels in people with this condition.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The vaso-occlusive effect of PDT combined with the vasostatic and anti-inflammatory effect of systemic oral prednisolone appears to be a safe and effective option in the primary treatment of subfoveal CNV in patients with PIC."
+        }
+      ],
+      "name": "Photodynamic therapy (PDT)",
+      "use": "To treat new blood vessels (choroidal neovascularization)",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In one study, oral prednisolone was given together with photodynamic therapy to treat new blood vessels in the eye.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "All patients were treated with PDT combined with oral prednisolone (1 mg/kg body weight/day) which was started 5 days before PDT."
+        }
+      ],
+      "name": "Oral steroids",
+      "use": "To treat new blood vessels in the eye, in combination with photodynamic therapy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In one study, mycophenolate mofetil reduced the frequency of disease attacks in people with recurrent punctate inner choroidopathy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In the index study, the employment of MMF has decreased frequency of attacks in recurrent PIC."
+        }
+      ],
+      "name": "Mycophenolate mofetil",
+      "use": "To reduce the frequency of disease attacks",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Submacular surgery is an operation to remove the abnormal blood vessels from under the retina. It is generally considered a last resort for cases that do not respond to other treatments, as it carries significant risks and the new blood vessels often come back.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Still, submacular surgery carries significant risks and should be considered only in selected cases nonresponsive or nontolerant to other treatment modalities."
+        },
+        {
+          "src": "S2",
+          "quote": "Recurrences (6 in 4 eyes) were common."
+        }
+      ],
+      "name": "Submacular surgery",
+      "use": "To remove new blood vessels that have not responded to other treatments",
+      "watch": "This is a major operation with significant risks. The new blood vessels often come back after surgery.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Punctate inner choroidopathy is not thought to be inherited. There is no known pattern of it being passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can become more active during pregnancy. In one study, vision remained stable during pregnancy, though some women had a relapse of the disease.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "women warned of the potential for disease exacerbation with limited therapeutic options during pregnancy."
+        },
+        {
+          "src": "S13",
+          "quote": "Among women with MFC and PIC BCVA remained stable during pregnancy despite a relapse rate of 44% in pregnancy."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What tests do I need to confirm the diagnosis?",
+        "How will you monitor my condition over time?",
+        "What are the signs that my condition is becoming more active?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the different treatment options available to me?",
+        "What are the benefits and risks of each treatment?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "Are there any activities I should avoid?",
+        "How might this condition affect my vision in the long term?",
+        "Who should I contact if I notice any changes in my vision?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of punctate inner choroidopathy is not known. It is an idiopathic condition, meaning the reason it happens is unclear.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The pathogenesis of PIC is still a subject of debate, with a complex interplay of genetic, immunological, and environmental factors proposed."
+        }
+      ]
+    },
+    {
+      "text": "It is not fully understood why some people's new blood vessels respond well to anti-VEGF injections while others do not.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It remains unclear why CNV responds in different ways to anti-VEGF treatment."
+        }
+      ]
+    }
+  ]
+}

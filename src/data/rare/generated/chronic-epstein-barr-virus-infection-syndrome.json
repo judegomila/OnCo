@@ -1,0 +1,486 @@
+{
+  "orpha": "2566",
+  "slug": "chronic-epstein-barr-virus-infection-syndrome",
+  "name": "Chronic Epstein-Barr virus infection syndrome",
+  "synonyms": [
+    "CAEBV syndrome",
+    "Chronic EBV infection syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2566",
+      "url": "https://www.orpha.net/en/disease/detail/2566",
+      "kind": "orphanet"
+    },
+    "S4": {
+      "label": "Sawada 2017: How we treat chronic active Epstein-Barr virus infection",
+      "url": "https://doi.org/10.1007/s12185-017-2192-6",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Arai 2019: Advances in the Study of Chronic Active Epstein-Barr Virus Infection: Clinical Features Under the 2016 WHO Classification and Mechanisms of Development",
+      "url": "https://doi.org/10.3389/fped.2019.00014",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Fujiwara 2020: Chronic Active Epstein-Barr Virus Infection: Is It Immunodeficiency, Malignancy, or Both?",
+      "url": "https://doi.org/10.3390/cancers12113202",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Arai 2021: Chronic Active Epstein-Barr Virus Infection: The Elucidation of the Pathophysiology and the Development of Therapeutic Methods",
+      "url": "https://doi.org/10.3390/microorganisms9010180",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Wass 2018: Chronic active Epstein-Barr virus infection of T-cell type, systemic form in an African migrant: case report and review of the literature on diagnostics standards and therapeutic options",
+      "url": "https://doi.org/10.1186/s12885-018-4861-0",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Yamamoto 2022: Registry data analysis of hematopoietic stem cell transplantation on systemic chronic active Epstein-Barr virus infection patients in Japan",
+      "url": "https://doi.org/10.1002/ajh.26544",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Sasagasako 2021: Two cases of pregnancy after achieving complete remission of chronic active Epstein-Barr virus infection",
+      "url": "https://doi.org/10.1111/jog.14961",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Chronic active Epstein-Barr virus infection (CAEBV) is a condition where the virus drives abnormal growth of T or natural killer cells, causing organ damage. It is a lymphoid neoplasm that can progress to life-threatening complications.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "In CAEBV, EBV-infected T or NK cells clonally proliferate and infiltrate multiple organs, leading to their failure. These characteristics define CAEBV as a lymphoid neoplasm."
+      },
+      {
+        "src": "S5",
+        "quote": "During the disease course, CAEBV can lead to two lethal conditions: hemophagocytic lymphohistiocytosis and chemotherapy-resistant lymphoma."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The disease is geographically concentrated in East Asia and Latin America, suggesting a genetic predisposition. The pathogenesis is unclear but has aspects of both malignant neoplasm and immunodeficiency.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "CAEBV has been primarily reported in East Asia and Latin America, suggesting a genetic predisposition in its pathogenesis."
+        },
+        {
+          "src": "S6",
+          "quote": "The pathogenesis of CAEBV is unclear and clinicopathological investigations suggest that it has aspects of both malignant neoplasm and immunodeficiency."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis requires the exclusion of primary immunodeficiencies, autoimmune diseases, and other specific conditions. Key criteria include infectious mononucleosis-like symptoms lasting over three months, elevated EBV DNA in peripheral blood or tissue, and proof of EBV infection in T or NK cells. Because biopsy is often difficult due to the lack of solid tumors, blood-based detection methods are used.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Table 1 Diagnostic criteria of Chronic active Epstein-Barr virus infection. (1) Sustained or recurrent IM-like symptoms persist for more than 3 months (2) Elevated EBV genome load in the peripheral blood (PB) or the tissue lesion (3) EBV infection of T or NK cells in the affected tissues or the PB (4) Exclusion of other possible diagnoses: primary infection of EBV (infectious mononucleosis), autoimmune diseases, congenital immunodeficiencies, HIV, and other immunodeficiencies requiring immunosuppressive therapies or underlying diseases with potential immunosuppression"
+        },
+        {
+          "src": "S7",
+          "quote": "sCAEBV does not manifest solid tumors. Additionally, many patients indicate thrombocytopenia and vascular lesions. Therefore, biopsy is usually challenging."
+        },
+        {
+          "src": "S7",
+          "quote": "All other cases diagnosed CAEBV by detecting EBV-DNA or EBNA in separated T- or NK-cells from PB."
+        }
+      ]
+    },
+    {
+      "text": "Allogeneic hematopoietic stem cell transplantation (allo-HSCT) is currently the only curative treatment. Outcomes are significantly better when the disease is inactive at the time of transplant, whereas active disease is associated with worse outcomes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, allogeneic hematopoietic stem cell transplantation (HSCT) is the only cure, without which patients with CAEBV die within several years."
+        },
+        {
+          "src": "S5",
+          "quote": "At present, the only effective treatment strategy for eradicating EBV-infected T or NK cells is allogeneic stem cell transplantation (allo-HSCT)."
+        },
+        {
+          "src": "S5",
+          "quote": "However, patients with an active disease, in which the condition is accompanied by fever, liver dysfunction, progressive skin lesions, vasculitis, or uveitis, had worse outcomes after allo-HSCT, than patients with an inactive disease had."
+        }
+      ]
+    },
+    {
+      "text": "The disease can worsen into two life-threatening problems: hemophagocytic lymphohistiocytosis (HLH) and lymphoma that does not respond to chemotherapy. We need better treatment plans for patients at high risk. This is especially true for those with high levels of soluble interleukin-2 receptor (sIL-2R).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "During the disease course, CAEBV can lead to two lethal conditions: hemophagocytic lymphohistiocytosis and chemotherapy-resistant lymphoma."
+        },
+        {
+          "src": "S15",
+          "quote": "Although allo-HSCT is the only curative therapy for sCAEBV, treatment strategies need to be improved for high-risk patients, especially those with high levels of sIL-2R."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "CAEBV is a growth of abnormal T or NK cells. In this disease, Epstein-Barr virus (EBV) infects these cells. They multiply and spread into many organs. This can make the organs stop working. This is why CAEBV is called a lymphoid neoplasm.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In CAEBV, EBV-infected T or NK cells clonally proliferate and infiltrate multiple organs, leading to their failure. These characteristics define CAEBV as a lymphoid neoplasm."
+        }
+      ],
+      "value": "Lymphoid neoplasm"
+    },
+    {
+      "text": "It is most common in East Asia and Latin America.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "CAEBV has been primarily reported in East Asia and Latin America, suggesting a genetic predisposition in its pathogenesis."
+        }
+      ],
+      "value": "East Asia and Latin America"
+    },
+    {
+      "text": "Allogeneic stem cell transplant is the only known cure.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, allogeneic hematopoietic stem cell transplantation (HSCT) is the only cure, without which patients with CAEBV die within several years."
+        }
+      ],
+      "value": "Allogeneic HSCT"
+    },
+    {
+      "text": "CAEBV can lead to two serious conditions. One is haemophagocytic lymphohistiocytosis (HLH). The other is a lymphoma that does not respond to chemotherapy. Both can be life-threatening.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "During the disease course, CAEBV can lead to two lethal conditions: hemophagocytic lymphohistiocytosis and chemotherapy-resistant lymphoma."
+        }
+      ],
+      "value": "HLH and lymphoma"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Signs of organ failure or severe bleeding require immediate medical attention as they may indicate fatal complications such as hemophagocytic syndrome.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Due to fatal complications including hemophagocytic syndrome, coagulopathy, multiple organ failure and development of EBV-positive lymphoproliferative disease (LPD) or lymphoma early diagnosis is critical for successful treatment."
+        }
+      ],
+      "sign": "Signs of organ failure or severe bleeding"
+    }
+  ],
+  "how": [
+    {
+      "text": "EBV can infect T or NK cells. This can happen during the first, acute stage of infection. At this time, there is a high level of EBV in the blood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "EBV infection of T or NK cells can occur during the acute phase of primary infection with a high EBV load in the peripheral blood."
+        }
+      ]
+    },
+    {
+      "text": "The virus activates survival pathways in these cells, contributing to their survival.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "EBV itself contributes to the survival of host cells. In vitro EBV infection of T cells induced intercellular survival-promoting pathways."
+        }
+      ]
+    },
+    {
+      "text": "The infected cells multiply and spread to various organs, leading to their failure.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In CAEBV, EBV-infected T or NK cells clonally proliferate and infiltrate multiple organs, leading to their failure."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the disease may progress to severe complications like hemophagocytic lymphohistiocytosis or lymphoma.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "During the disease course, CAEBV can lead to two lethal conditions: hemophagocytic lymphohistiocytosis and chemotherapy-resistant lymphoma."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "It can begin in childhood, adolescence, or adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "age": "Childhood, Adolescent, Adult",
+      "title": "Onset"
+    },
+    {
+      "text": "Some reports suggest that adults who get the disease later in life have a worse outlook than children who get it young. This may mean that the condition in adults and children is different.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Several reports indicated that the prognosis of adult-onset patients was poorer than that of childhood-onset patients, suggesting that adults and children might have different disorders."
+        }
+      ],
+      "age": "Adult",
+      "title": "Prognosis"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver is frequently affected, leading to dysfunction.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "According to Kimura's report, major clinical findings of CAEBV were fever, liver dysfunction, thrombocytopenia, anemia, and their incidences were 91, 77, 59, 44, and 43%, respectively."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver dysfunction"
+    },
+    {
+      "text": "The blood system is often involved, causing low platelet and red blood cell counts.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "According to Kimura's report, major clinical findings of CAEBV were fever, liver dysfunction, thrombocytopenia, anemia, and their incidences were 91, 77, 59, 44, and 43%, respectively."
+        }
+      ],
+      "part": "Blood",
+      "name": "Thrombocytopenia and anemia"
+    },
+    {
+      "text": "Blood vessels can be damaged by the infected cells, leading to inflammation.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Furthermore, CAEBV causes vasculitis due to the direct invasion of the infected cells, as well as an immune reaction caused by activation of the cells."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Vasculitis"
+    },
+    {
+      "text": "The eyes may be affected, potentially causing uveitis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Vasculitis can lead to the development of vascular aneurysms, ischemic organ damage and uveitis."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Uveitis"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "To diagnose CAEBV, doctors look for several things. Symptoms like infectious mononucleosis must last for more than 3 months. There must be a high level of EBV DNA in the blood or tissue. Doctors must also find EBV infection in T or NK cells. The person must not have a known immune disorder or autoimmune disease.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Table 1 Diagnostic criteria of Chronic active Epstein-Barr virus infection. (1) Sustained or recurrent IM-like symptoms persist for more than 3 months (2) Elevated EBV genome load in the peripheral blood (PB) or the tissue lesion (3) EBV infection of T or NK cells in the affected tissues or the PB (4) Exclusion of other possible diagnoses: primary infection of EBV (infectious mononucleosis), autoimmune diseases, congenital immunodeficiencies, HIV, and other immunodeficiencies requiring immunosuppressive therapies or underlying diseases with potential immunosuppression"
+        }
+      ]
+    },
+    {
+      "text": "It is often missed because it is rare in many parts of the world and doctors may be unaware of it.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "When clinical doctors see patients suffering from sustained inflammation, CAEBV as a differential diagnosis is rarely considered, because they are either unaware of the disease or because of the rarity of the disease."
+        }
+      ]
+    },
+    {
+      "text": "Biopsies can be difficult to perform in these patients because they do not form solid tumors and often have low platelet counts or vascular lesions.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "sCAEBV does not manifest solid tumors. Additionally, many patients indicate thrombocytopenia and vascular lesions. Therefore, biopsy is usually challenging."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Most cases of infectious mononucleosis get better on their own. CAEBV does not. It needs strong treatment, such as an allogeneic haematopoietic stem cell transplant, to be cured.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Importantly, most IM cases resolve spontaneously, whereas CAEBV needs intensive treatment, including allo-HSCT, to be cured."
+        }
+      ],
+      "name": "Infectious mononucleosis"
+    },
+    {
+      "text": "In extranodal NK/T-cell lymphoma, EBV DNA is mostly found in the plasma. In CAEBV, it is mostly found in the white blood cells in the blood.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In ENKL, EBV-DNA is mainly detected in plasma. On the other hand, it is detected dominantly in mononuclear cells in PB in the case of CAEBV."
+        }
+      ],
+      "name": "Extranodal NK/T-cell lymphoma"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Allogeneic hematopoietic stem cell transplantation is the only treatment that can cure the disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, allogeneic hematopoietic stem cell transplantation (HSCT) is the only cure, without which patients with CAEBV die within several years."
+        }
+      ],
+      "name": "Allogeneic hematopoietic stem cell transplantation",
+      "use": "Curative treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Chemotherapy is used to control disease activity before transplantation to improve the outcome of the transplant.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Therefore, today's role of chemotherapy is to improve the outcome of HSCT by controlling disease activities at the time of HSCT."
+        }
+      ],
+      "name": "Chemotherapy",
+      "use": "Controlling disease activity",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ruxolitinib is being studied in clinical trials to verify its efficacy against CAEBV.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In January 2019, a group led by the author started an investigator-initiated clinical trial to verify the efficacy of ruxolitinib against CAEBV, aiming to expand the indications of this drug."
+        }
+      ],
+      "name": "Ruxolitinib",
+      "use": "Verifying efficacy",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "The exact inheritance pattern is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "One study found that EBV-specific cytotoxic T lymphocytes (CTLs) did not work properly. This was seen in patients with chronic active Epstein-Barr virus (CAEBV) and in their parents. This suggests the problem may be inherited.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "One study revealed defective activity in EBV-specific CTLs not only in patients with CAEBV but also in their parents, suggesting a hereditary nature of the defect."
+        }
+      ],
+      "q": "Can family members be affected?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Women who have been treated for chronic active Epstein-Barr virus infection need a check-up before they try to have a baby. This check-up should focus on the heart and blood vessels. Even if the virus is no longer active, they need careful care during pregnancy.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Women treated for CAEBV, even with complete remission, require a preconception evaluation focused on the cardiovascular system and careful management of their pregnancy."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the disease more common in children or adults?",
+      "a": {
+        "text": "It was historically considered a childhood disease.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "CAEBV had been considered a childhood disease, as mentioned previously."
+          }
+        ]
+      },
+      "b": {
+        "text": "A Japanese nationwide survey showed that more than half of patients are adults.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "However, as shown in , the Japanese nationwide CAEBV survey showed that more than half of the patients were adults."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm that the EBV is in T or NK cells?",
+        "How do we know this is not just a long-lasting case of infectious mononucleosis?",
+        "What other conditions have been ruled out?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Is my child's disease currently active or inactive?",
+        "What are the risks of stem cell transplantation in our specific case?",
+        "Are there any clinical trials that might be suitable for us?"
+      ]
+    },
+    {
+      "when": "Monitoring",
+      "qs": [
+        "What signs should we watch for that suggest the disease is worsening?",
+        "How often will we need to check the EBV DNA levels in the blood?",
+        "What should we do if a fever or other symptom returns?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Doctors do not yet know exactly why EBV infects T or NK cells in some people. They understand how EBV enters B cells and skin cells. But they do not understand how it enters T or NK cells.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Although the mechanisms of EBV entry into B cells and epithelial cells are well understood, those of EBV entry into T/NK cells are unclear."
+        }
+      ]
+    },
+    {
+      "text": "The specific genetic factors that make some people more likely to develop the condition are still being investigated.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A substantial number of patients have been examined by whole exome or genome analysis to find a genetic hallmark of CAEBV, but so far, no genetic mutation or variation common to the majority of patients has been identified."
+        }
+      ]
+    }
+  ]
+}

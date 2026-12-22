@@ -1,0 +1,443 @@
+{
+  "orpha": "1302",
+  "slug": "cryptogenic-organizing-pneumonia",
+  "name": "Cryptogenic organizing pneumonia",
+  "synonyms": [
+    "BOOP",
+    "Bronchiolitis obliterans organizing pneumonia",
+    "COP"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1302",
+      "url": "https://www.orpha.net/en/disease/detail/1302",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Choi 2021: Korean Guidelines for Diagnosis and Management of Interstitial Lung Diseases: Part 4. Cryptogenic Organizing Pneumonia",
+      "url": "https://doi.org/10.4046/trd.2021.0025",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Holder 2011: Elective preterm delivery as a management option in cryptogenic organizing pneumonia",
+      "url": "https://doi.org/10.1258/om.2010.110004",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Jo 2025: Korean Guidelines for Diagnosis and Management of Interstitial Lung Disease: Cryptogenic Organizing Pneumonia",
+      "url": "https://doi.org/10.4046/trd.2024.0167",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Radzikowska 2023: Update on cryptogenic organizing pneumonia",
+      "url": "https://doi.org/10.3389/fmed.2023.1146782",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Krupar 2021: [Cryptogenic organizing pneumonia versus secondary organizing pneumonia]",
+      "url": "https://doi.org/10.1007/s00292-020-00903-8",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Petitpierre 2016: [Cryptogenic organizing pneumonia]",
+      "url": "https://doi.org/10.1016/j.rmr.2015.08.004",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Lee 2022: Cryptogenic organizing pneumonia associated with pregnancy: A case report",
+      "url": "https://doi.org/10.12998/wjcc.v10.i6.1946",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Meng 2026: Characteristics, prognosis, and risk factors for relapse in patients with cryptogenic organizing pneumonia: A prospective cohort study in China",
+      "url": "https://doi.org/10.1097/cm9.0000000000004247",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Paknejad 2024: Disease Course, Treatment Response and Relapse in a Group of Patients with a Primary Diagnosis of Cryptogenic Organizing Pneumonia: A Cohort Study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39703446/",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Cryptogenic organizing pneumonia is a lung disease in a group called idiopathic interstitial pneumonias. It causes cough, breathlessness and fever, and usually improves quickly with steroid treatment, though it can come back.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Cryptogenic organizing pneumonia (COP) is a type of idiopathic interstitial pneumonia with an acute or subacute clinical course."
+      },
+      {
+        "src": "S5",
+        "quote": "Patients primarily present with dry cough and dyspnea. They often experience fever, fatigue, and weight loss."
+      },
+      {
+        "src": "S2",
+        "quote": "COP responds fairly well to glucocorticoid monotherapy with rapid clinical improvement, but recurrence is common."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cryptogenic organizing pneumonia is one of the idiopathic interstitial pneumonias, a group of lung diseases where the cause is unknown. The name 'cryptogenic' means the cause cannot be found.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cryptogenic organizing pneumonia (COP), one of the idiopathic interstitial pneumonias (IIP), exhibits an acute or subacute course."
+        },
+        {
+          "src": "S9",
+          "quote": "In COP, neither clinical/radiological nor histological causes can be determined."
+        }
+      ]
+    },
+    {
+      "text": "The disease usually starts suddenly or over a few weeks. People often have a dry cough, shortness of breath, fever and tiredness. On a chest scan, it typically shows areas of consolidation, which are patches where the lung is filled with fluid or cells, often near the outer edge of the lung or in the lower parts.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Patients primarily present with dry cough and dyspnea. They often experience fever, fatigue, and weight loss."
+        },
+        {
+          "src": "S5",
+          "quote": "Common radiologic findings on high-resolution computed tomography include localized consolidations, which are typically subpleural or located in the lower zones, though they can occur in all regions of the lungs."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is made by ruling out other causes or diseases. A lung biopsy may be needed if the diagnosis is unclear. It is important to distinguish it from other lung diseases because it responds very well to treatment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It can be diagnosed after excluding secondary causes or diseases."
+        },
+        {
+          "src": "S5",
+          "quote": "While treatment can be initiated without histopathological diagnosis, tissue biopsy may be necessary when the diagnosis is unclear."
+        },
+        {
+          "src": "S9",
+          "quote": "The correct classification of an IIP as a COP by means of clinical, radiological, and histological findings is essential, since the COP, in contrast to the UIP, responds very well to corticosteroids and therefore has an excellent prognosis compared to the UIP."
+        }
+      ]
+    },
+    {
+      "text": "The main treatment is a steroid medicine. Most people improve quickly. However, the disease can come back, especially when the steroid dose is lowered or stopped. Because of this, doctors need to monitor people closely for a long time after treatment ends.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "COP responds fairly well to glucocorticoid monotherapy with rapid clinical improvement, but recurrence is common."
+        },
+        {
+          "src": "S16",
+          "quote": "Relapses occurred in 20.9% (56/268) of patients, with a median time to relapse of 12 months."
+        },
+        {
+          "src": "S16",
+          "quote": "Therefore, close follow-up is essential for early detection of relapses, particularly during corticosteroid tapering or after treatment discontinuation."
+        }
+      ]
+    },
+    {
+      "text": "The outlook for people with this condition is generally good. The disease itself rarely causes permanent scarring in the lungs. It is a rare condition, making up about 5 to 10 percent of all idiopathic interstitial pneumonias.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "This study indicated that patients with COP had a good prognosis with favorable survival outcomes."
+        },
+        {
+          "src": "S16",
+          "quote": "No patient developed residual lung fibrosis on high-resolution CT, regardless of relapse status."
+        },
+        {
+          "src": "S5",
+          "quote": "COP accounts for approximately 5% to 10% of IIPs, with the average age of diagnosis ranging from 50 to 60 years."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "COP accounts for approximately 5% to 10% of IIPs, with the average age of diagnosis ranging from 50 to 60 years."
+        }
+      ],
+      "value": "5-10% of IIPs"
+    },
+    {
+      "text": "Typical age at diagnosis",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "COP accounts for approximately 5% to 10% of IIPs, with the average age of diagnosis ranging from 50 to 60 years."
+        }
+      ],
+      "value": "50-60 years"
+    },
+    {
+      "text": "Chance of it coming back",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Relapses occurred in 20.9% (56/268) of patients, with a median time to relapse of 12 months."
+        }
+      ],
+      "value": "20.9%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "An unknown injury or trigger causes a reaction in the lung.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Cryptogenic organizing pneumonia (COP) is a form of idiopathic interstitial pneumonia that results from the pulmonary reaction to various unidentified injuries."
+        }
+      ]
+    },
+    {
+      "text": "The lung shows granulation tissue in the air sacs and small airways.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The pathologic manifestations include granulation tissue in the alveoli, alveolar ducts, and bronchioles."
+        }
+      ]
+    },
+    {
+      "text": "The condition affects the small airways and can progress to end-stage lung disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Bronchiolitis obliterans organizing pneumonia, now termed as cryptogenic organizing pneumonia (COP), is a fibrotic lung disease of the small airways with the potential to progress to end-stage lung disease."
+        }
+      ]
+    },
+    {
+      "text": "People primarily present with a dry cough and shortness of breath, and often experience fever, fatigue, and weight loss.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Patients primarily present with dry cough and dyspnea. They often experience fever, fatigue, and weight loss."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "It can start in childhood, adolescence, adulthood, and old age, but the average age for diagnosis is between 50 and 60 years.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly."
+        },
+        {
+          "src": "S5",
+          "quote": "COP accounts for approximately 5% to 10% of IIPs, with the average age of diagnosis ranging from 50 to 60 years."
+        }
+      ],
+      "age": "All ages",
+      "title": "Age of onset"
+    },
+    {
+      "text": "In pregnancy, the condition is extremely rare and carries a high risk of complications for both the mother and the baby.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "COP in pregnancy carries a high risk of maternal and neonatal complications and only two prior cases have been reported."
+        }
+      ],
+      "age": "Pregnancy",
+      "title": "Pregnancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main part of the body affected is the lungs, specifically the small airways (bronchioles) and the tiny air sacs (alveoli).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The pathologic manifestations include granulation tissue in the alveoli, alveolar ducts, and bronchioles."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "People often experience fever, fatigue, and weight loss.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "They often experience fever, fatigue, and weight loss."
+        }
+      ],
+      "part": "Whole body",
+      "name": "Whole body"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular check-ups are needed to watch for the disease coming back, especially when the steroid dose is being lowered or after it has stopped.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Patients were followed up through regular clinical visits every 3-6 months until October 30, 2023."
+        },
+        {
+          "src": "S16",
+          "quote": "Therefore, close follow-up is essential for early detection of relapses, particularly during corticosteroid tapering or after treatment discontinuation."
+        }
+      ],
+      "organ": "Lungs",
+      "test": "Clinical review",
+      "who": "People with COP",
+      "start": "During and after treatment",
+      "repeat": "Every 3-6 months"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made by ruling out other causes or diseases.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It can be diagnosed after excluding secondary causes or diseases."
+        }
+      ]
+    },
+    {
+      "text": "A lung biopsy, where a small piece of lung tissue is taken for testing, may be needed if the diagnosis is not clear from the scan and other tests. Treatment can sometimes be started without a biopsy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "While treatment can be initiated without histopathological diagnosis, tissue biopsy may be necessary when the diagnosis is unclear."
+        }
+      ]
+    },
+    {
+      "text": "It can be mistaken for pneumonia that does not get better with antibiotics, or for other types of lung scarring. Getting the right diagnosis is important because this condition responds well to steroids, unlike some other lung diseases.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "This case suggests that it is important to differentiate COP from atypical pneumonia in the deteriorated condition despite antibiotic treatment."
+        },
+        {
+          "src": "S9",
+          "quote": "The correct classification of an IIP as a COP by means of clinical, radiological, and histological findings is essential, since the COP, in contrast to the UIP, responds very well to corticosteroids and therefore has an excellent prognosis compared to the UIP."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can look like a chest infection that does not respond to antibiotics, so it is important to tell the two apart.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "This case suggests that it is important to differentiate COP from atypical pneumonia in the deteriorated condition despite antibiotic treatment."
+        }
+      ],
+      "name": "Pneumonia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Steroid medicines are the main treatment. Most people get better quickly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "COP responds fairly well to glucocorticoid monotherapy with rapid clinical improvement, but recurrence is common."
+        },
+        {
+          "src": "S10",
+          "quote": "The clinical response to corticosteroids is usually prompt and excellent."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "To treat the condition",
+      "watch": "The disease can come back.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not inherited. It is not caused by a gene passed from parent to child, so there is no increased risk for other family members.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "This condition is extremely rare in pregnancy. It can be a serious problem for both the mother and the baby, but it can be managed with careful medical care, which may include having the baby early.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "COP in pregnancy carries a high risk of maternal and neonatal complications and only two prior cases have been reported."
+        },
+        {
+          "src": "S3",
+          "quote": "We report a 16-year-old primigravid with COP who elected inpatient management and preterm delivery as a successful management option."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Daily life: Because the disease can come back, people need to keep regular appointments with their doctor, especially when their medicine is being reduced. This helps to catch any signs of a relapse early.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Therefore, close follow-up is essential for early detection of relapses, particularly during corticosteroid tapering or after treatment discontinuation."
+        }
+      ],
+      "title": "Follow-up"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What other causes of lung inflammation have been ruled out?",
+        "Do I need a lung biopsy to confirm the diagnosis?",
+        "What are the signs that the disease might be coming back?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How quickly should I start to feel better?",
+        "What are the side effects of the steroid tablets I am taking?",
+        "How will you monitor my lung function while I am on treatment?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "How often will I need to come back for check-ups?",
+        "What should I do if my cough or breathlessness comes back?",
+        "Is there anything I should avoid to lower my risk of a relapse?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Doctors do not fully understand the process that makes the lung lesions go away completely with treatment.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "many questions remain unanswered, such as the mechanisms involved in the complete reversibility of the pulmonary lesions, and the role of steroid-sparing treatments such as immunomodulatory macrolides."
+        }
+      ]
+    }
+  ]
+}

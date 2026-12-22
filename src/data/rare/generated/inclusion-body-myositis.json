@@ -1,0 +1,646 @@
+{
+  "orpha": "611",
+  "slug": "inclusion-body-myositis",
+  "name": "Inclusion body myositis",
+  "synonyms": [
+    "IBM",
+    "Sporadic inclusion body myositis",
+    "sIBM"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:611",
+      "url": "https://www.orpha.net/en/disease/detail/611",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Oh 2008: Dysphagia in inclusion body myositis: clinical features, management, and clinical outcome",
+      "url": "https://doi.org/10.1097/phm.0b013e31818a50e2",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Mohannak 2019: Dysphagia in Patients with Sporadic Inclusion Body Myositis: Management Challenges",
+      "url": "https://doi.org/10.2147/ijgm.s198031",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Hiscock 2014: Frequency and circumstances of falls in people with inclusion body myositis: a questionnaire survey to explore falls management and physiotherapy provision",
+      "url": "https://doi.org/10.1016/j.physio.2013.06.002",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Skolka 2023: Exploring challenges in the management and treatment of inclusion body myositis",
+      "url": "https://doi.org/10.1097/bor.0000000000000958",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Quartuccio 2007: Treatment of inclusion body myositis with cyclosporin-A or tacrolimus: successful long-term management in patients with earlier active disease and concomitant autoimmune features",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17543149/",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Callan 2017: A Systematic Review and Meta-Analysis of Prevalence Studies of Sporadic Inclusion Body Myositis",
+      "url": "https://doi.org/10.3233/jnd-160198",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Naddaf 2018: Inclusion Body Myositis: Update on Pathogenesis and Treatment",
+      "url": "https://doi.org/10.1007/s13311-018-0658-8",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Needham 2016: Sporadic inclusion body myositis: A review of recent clinical advances and current approaches to diagnosis and treatment",
+      "url": "https://doi.org/10.1016/j.clinph.2015.12.011",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Naddaf 2022: Inclusion body myositis: Update on the diagnostic and therapeutic landscape",
+      "url": "https://doi.org/10.3389/fneur.2022.1020113",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Hilton-Jones 2016: Diagnostic criteria for inclusion body myositis",
+      "url": "https://doi.org/10.1111/joim.12480",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Dzangué-Tchoupou 2019: CD8+ T-bet+ cells as a predominant biomarker for inclusion body myositis",
+      "url": "https://doi.org/10.1016/j.autrev.2019.02.003",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Dalakas 1997: Treatment of inclusion-body myositis with IVIg: a double-blind, placebo-controlled study",
+      "url": "https://doi.org/10.1212/wnl.48.3.712",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Walter 2000: High-dose immunoglobulin therapy in sporadic inclusion body myositis: a double-blind, placebo-controlled study",
+      "url": "https://doi.org/10.1007/s004150050005",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Dalakas 2009: Effect of Alemtuzumab (CAMPATH 1-H) in patients with inclusion-body myositis",
+      "url": "https://doi.org/10.1093/brain/awp104",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Brady 2014: A retrospective cohort study identifying the principal pathological features useful in the diagnosis of inclusion body myositis",
+      "url": "https://doi.org/10.1136/bmjopen-2013-004552",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Rutkove 2002: A pilot randomized trial of oxandrolone in inclusion body myositis",
+      "url": "https://doi.org/10.1212/wnl.58.7.1081",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "Johnson 2009: Improvement in aerobic capacity after an exercise program in sporadic inclusion body myositis",
+      "url": "https://doi.org/10.1097/cnd.0b013e3181a23c86",
+      "kind": "study"
+    },
+    "S31": {
+      "label": "Needham 2008: Sporadic inclusion body myositis: phenotypic variability and influence of HLA-DR3 in a cohort of 57 Australian cases",
+      "url": "https://doi.org/10.1136/jnnp.2007.138891",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Inclusion body myositis is a progressive muscle disease that usually starts in middle age or later. It causes weakness of specific muscles, especially the finger flexors and quadriceps, and can lead to swallowing problems and falls.",
+    "evidence": [
+      {
+        "src": "S12",
+        "quote": "Inclusion body myositis is the most common acquired myopathy after the age of 50. It is characterized by progressive asymmetric weakness predominantly affecting the quadriceps and/or finger flexors. Loss of ambulation and dysphagia are major complications of the disease."
+      },
+      {
+        "src": "S14",
+        "quote": "Inclusion body myositis (IBM) is a progressive muscle disease affecting patients over the age of 40, with distinctive clinical and histopathological features. The typical clinical phenotype is characterized by prominent involvement of deep finger flexors and quadriceps muscles."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Inclusion body myositis is an acquired muscle disease. It is the most common acquired myopathy after the age of 50. It is different from other inflammatory muscle diseases because it affects certain muscles, gets worse slowly, and shows both inflammatory and degenerative changes in the muscle.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Sporadic inclusion body myositis is the most frequent acquired myopathy of middle and later life and is distinguished from other inflammatory myopathies by its selective pattern of muscle involvement and slowly progressive course, and by the combination of inflammatory and degenerative muscle pathology and multi-protein deposits in muscle tissue."
+        },
+        {
+          "src": "S12",
+          "quote": "Inclusion body myositis is the most common acquired myopathy after the age of 50."
+        }
+      ]
+    },
+    {
+      "text": "The disease causes weakness that gets worse over time and is often uneven. The quadriceps and the deep finger flexors are most often affected. Less common signs include swallowing problems on their own, high CK levels with no symptoms, and weakness in the trunk or limbs outside the usual pattern.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The typical clinical phenotype is characterized by prominent involvement of deep finger flexors and quadriceps muscles. Less common presentations include isolated dysphagia, asymptomatic hyper-CKemia, and axial or limb weakness beyond the typical pattern."
+        },
+        {
+          "src": "S12",
+          "quote": "It is characterized by progressive asymmetric weakness predominantly affecting the quadriceps and/or finger flexors."
+        }
+      ]
+    },
+    {
+      "text": "Muscle biopsy typically shows a combination of endomysial inflammation, rimmed vacuoles, and protein aggregation. The pathogenesis involves an interplay between inflammatory and degenerative pathways, with antigen-driven, clonally restricted, cytotoxic T cells representing a main feature of the inflammatory component.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Muscle biopsy usually shows inflammatory cells surrounding and invading non-necrotic muscle fibers, rimmed vacuoles, congophilic inclusions, and protein aggregates. Disease pathogenesis remains poorly understood and consists of an interplay between inflammatory and degenerative pathways. Antigen-driven, clonally restricted, cytotoxic T cells represent a main feature of the inflammatory component, whereas abnormal protein homeostasis with protein misfolding, aggregation, and dysfunctional protein disposal is the hallmark of the degenerative component."
+        }
+      ]
+    },
+    {
+      "text": "Inclusion body myositis is generally resistant to standard immunosuppressive treatments. Various clinical trials targeting inflammatory and noninflammatory pathways have failed, and no definitive cure is currently available. Management is largely supportive, focusing on monitoring swallowing and respiratory function, adapting exercise routines, and addressing mobility issues.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Unfortunately, a definitive cure for IBM remains elusive. Various clinical trials targeting inflammatory and some of the noninflammatory pathways have failed. The search for effective disease-modifying treatments faces numerous hurdles including variability in presentation, diagnostic challenges, poor understanding of pathogenesis, scarcity of disease models, a lack of validated outcome measures, and challenges related to clinical trial design. Close monitoring of swallowing and respiratory function, adapting an exercise routine, and addressing mobility issues are the mainstay of management at this time."
+        }
+      ]
+    },
+    {
+      "text": "Swallowing problems are common and serious. They can lead to more illness and death from aspiration pneumonia, poor nutrition, and dehydration. There is no agreed treatment for swallowing problems in inclusion body myositis. Outcomes vary depending on when treatment starts, what the patient wants, and what expertise is available.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Dysphagia in inclusion body myositis (IBM) is common and associated with increased mortality and morbidity due to aspiration pneumonia, malnutrition and dehydration. There is currently no consensus on treatment of dysphagia in IBM and outcomes are variable depending on timing of intervention, patient preference and available expertise."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common acquired myopathy in people over 50",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Inclusion body myositis is the most common acquired myopathy after the age of 50."
+        }
+      ],
+      "value": "Most common acquired myopathy >50"
+    },
+    {
+      "text": "Typical muscle involvement",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "It is characterized by progressive asymmetric weakness predominantly affecting the quadriceps and/or finger flexors."
+        }
+      ],
+      "value": "Quadriceps and finger flexors"
+    },
+    {
+      "text": "Resistance to standard treatment",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Inclusion body myositis remains refractory to treatment."
+        }
+      ],
+      "value": "Refractory to treatment"
+    },
+    {
+      "text": "Major complications",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Loss of ambulation and dysphagia are major complications of the disease."
+        }
+      ],
+      "value": "Loss of ambulation and dysphagia"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause is not fully understood, but it involves an interplay between inflammatory and degenerative pathways.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Disease pathogenesis remains poorly understood and consists of an interplay between inflammatory and degenerative pathways."
+        }
+      ]
+    },
+    {
+      "text": "Antigen-driven, clonally restricted, cytotoxic T cells are a main feature of the inflammatory component of the disease.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Antigen-driven, clonally restricted, cytotoxic T cells represent a main feature of the inflammatory component"
+        }
+      ]
+    },
+    {
+      "text": "Abnormal protein homeostasis leads to protein misfolding, aggregation, and dysfunctional protein disposal, contributing to muscle degeneration.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "abnormal protein homeostasis with protein misfolding, aggregation, and dysfunctional protein disposal is the hallmark of the degenerative component"
+        }
+      ]
+    },
+    {
+      "text": "The disease is characterized by progressive, asymmetric weakness, predominantly affecting the quadriceps and finger flexors.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "It is characterized by progressive asymmetric weakness predominantly affecting the quadriceps and/or finger flexors."
+        }
+      ]
+    },
+    {
+      "text": "Loss of ambulation and dysphagia are major complications of the disease.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Loss of ambulation and dysphagia are major complications of the disease."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms generally develop at age 50 or older.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Sporadic Inclusion Body Myositis (sIBM) is a rare and slowly progressive debilitating muscle disease with symptoms generally developing≥50 years of age."
+        }
+      ],
+      "age": "50+",
+      "title": "Typical onset"
+    },
+    {
+      "text": "This is a slowly progressive muscle disease. It mostly affects people over 40.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "IBM is a slowly progressive myopathy that predominantly affects patients over the age of 40, leading to increased morbidity and mortality."
+        }
+      ],
+      "age": "40+",
+      "title": "Can affect"
+    }
+  ],
+  "body": [
+    {
+      "text": "Progressive, asymmetric weakness, predominantly affecting the quadriceps and finger flexors.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "It is characterized by progressive asymmetric weakness predominantly affecting the quadriceps and/or finger flexors."
+        }
+      ],
+      "part": "Muscle",
+      "name": "Muscle weakness"
+    },
+    {
+      "text": "Dysphagia is common and can lead to aspiration pneumonia, malnutrition, and dehydration.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Dysphagia in inclusion body myositis (IBM) is common and associated with increased mortality and morbidity due to aspiration pneumonia, malnutrition and dehydration."
+        }
+      ],
+      "part": "Swallowing",
+      "name": "Dysphagia"
+    },
+    {
+      "text": "Loss of ambulation is a major complication.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Loss of ambulation and dysphagia are major complications of the disease."
+        }
+      ],
+      "part": "Mobility",
+      "name": "Loss of ambulation"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Close monitoring of swallowing and respiratory function is part of the mainstay of management.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Close monitoring of swallowing and respiratory function, adapting an exercise routine, and addressing mobility issues are the mainstay of management at this time."
+        }
+      ],
+      "organ": "Swallowing and respiratory function",
+      "test": "Monitoring",
+      "who": "",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis requires expertise and is challenging.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Diagnosing inclusion body myositis requires expertise and is challenging."
+        }
+      ]
+    },
+    {
+      "text": "A muscle biopsy usually shows inflammatory cells around and inside muscle fibres that are not dying. It also shows rimmed vacuoles, congophilic inclusions, and protein clumps.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Muscle biopsy usually shows inflammatory cells surrounding and invading non-necrotic muscle fibers, rimmed vacuoles, congophilic inclusions, and protein aggregates."
+        }
+      ]
+    },
+    {
+      "text": "The anti-cytosolic-5-nucleotidase-1A (anti-cN1A) antibody has been identified and can be used in diagnosis.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Current diagnostic criteria, including the role of electrophysiological and muscle imaging studies and the recently identified anti-5'-nucleotidase (anti-cN1A) antibody in diagnosis are also discussed as well as current trends in the treatment of the disease."
+        }
+      ]
+    },
+    {
+      "text": "Current diagnostic criteria have high specificity but variable sensitivity.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The sensitivity and specificity of existing criteria have been reviewed recently, in so far as it is possible to do so, and found to have high specificity but variable sensitivity."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Inclusion body myositis can be mistaken for other inflammatory myopathies, but it is distinguished by its selective pattern of muscle involvement and slowly progressive course.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Sporadic inclusion body myositis is the most frequent acquired myopathy of middle and later life and is distinguished from other inflammatory myopathies by its selective pattern of muscle involvement and slowly progressive course"
+        }
+      ],
+      "name": "Other inflammatory myopathies"
+    },
+    {
+      "text": "It can also be confused with protein accumulation myopathies containing rimmed vacuoles and steroid-responsive inflammatory myopathies.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "The diagnostic potential of the most reliable features was then assessed in clinically typical IBM with rimmed vacuoles (n=15), clinically typical IBM without rimmed vacuoles (n=9) and IBM mimics-protein accumulation myopathies containing rimmed vacuoles (n=7) and steroid-responsive inflammatory myopathies (n=11)."
+        }
+      ],
+      "name": "Protein accumulation myopathies and steroid-responsive inflammatory myopathies"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Alemtuzumab was tested in a proof-of-principle study. One course of infusions could slow disease progression for up to 6 months. It improved the strength of some patients and reduced inflammation and stressor molecules in the muscle.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "This proof-of-principle study provides insights into the pathogenesis of inclusion-body myositis and concludes that in sIBM one series of Alemtuzumab infusions can slow down disease progression up to 6 months, improve the strength of some patients, and reduce endomysial inflammation and stressor molecules."
+        }
+      ],
+      "name": "Alemtuzumab",
+      "use": "To slow disease progression",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "A small early trial tested oxandrolone. It used a random method to assign people to groups. The drug had a borderline significant effect on whole-body strength. It had a significant effect on upper-arm strength. This was measured by the maximum voluntary isometric contraction test (MVICT).",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "Oxandrolone had a borderline significant effect in improving whole-body strength and a significant effect in improving upper-extremity strength as measured by MVICT."
+        }
+      ],
+      "name": "Oxandrolone",
+      "use": "To improve muscle strength",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Cyclosporin-A or tacrolimus were used in a small study of three patients. A major clinical response was observed in two out of the three patients, and normalization of serum muscle enzymes was observed in all.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Based on muscle strength assessment and muscle enzyme serum levels, a major clinical response was observed at month +3 in two out of the three patients. A complete clinical response and major clinical response were obtained at month +6, in two and one patient, respectively. Normalization of serum muscle enzymes was observed in all."
+        }
+      ],
+      "name": "Cyclosporin-A or tacrolimus",
+      "use": "For long-term management in patients with earlier active disease and concomitant autoimmune features",
+      "watch": "Only studied in a very small number of patients",
+      "standing": "In trials"
+    },
+    {
+      "text": "Cricopharyngeal myotomy is a procedure that has been used to treat dysphagia. In one study, symptomatic improvement was noted in 63% of patients who underwent the procedure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Symptomatic improvement was noted with cricopharyngeal myotomy (63%) and pharyngoesophageal dilation (33%)."
+        }
+      ],
+      "name": "Cricopharyngeal myotomy",
+      "use": "To treat dysphagia",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Pharyngoesophageal dilation is a procedure used to treat dysphagia. In one study, symptomatic improvement was noted in 33% of patients who underwent the procedure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Symptomatic improvement was noted with cricopharyngeal myotomy (63%) and pharyngoesophageal dilation (33%)."
+        }
+      ],
+      "name": "Pharyngoesophageal dilation",
+      "use": "To treat dysphagia",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "The Mendelsohn maneuver is a method. In one study, it seemed helpful in keeping up oral intake in the three patients who were advised to use it.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The Mendelsohn maneuver seemed helpful in maintaining oral intake in the three patients in whom it was recommended."
+        }
+      ],
+      "name": "Mendelsohn maneuver",
+      "use": "To maintain oral intake",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "A combined program of resistance exercises and aerobic stationary cycling, done three times a week on alternative days for 12 weeks, was safely tolerated by seven people with sporadic inclusion body myositis. It increased the group's aerobic capacity by 38% and improved strength in four of the muscle groups tested.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "Aerobic capacity, muscle strength, and functional capacity assessments were conducted on 7 participants with sporadic IBM before and after a 12-week exercise program, which included resistance exercises and aerobic stationary cycling 3 times per week on alternative days."
+        },
+        {
+          "src": "S30",
+          "quote": "Aerobic capacity of the group increased significantly by 38%, and significant strength improvements were observed in 4 of the muscle groups tested (P"
+        },
+        {
+          "src": "S30",
+          "quote": "An aerobic exercise program can be safely tolerated by patients with sporadic IBM and can improve aerobic capacity and muscle strength when combined with resistance training."
+        }
+      ],
+      "name": "Exercise therapy",
+      "use": "To improve aerobic capacity and muscle strength",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Falls are common in people with inclusion body myositis, whatever their age and whatever time has passed since their symptoms began. In a survey of 62 people, 98% (61 out of 62) said they had fallen, and 60% (37 out of 62) said they fell often. Only 18% (11 out of 61) of those who had fallen said they had received any help to manage their falls.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Falls were reported by 98% (61/62) of respondents, with 60% (37/62) falling frequently."
+        },
+        {
+          "src": "S5",
+          "quote": "Falls are a common occurrence for people with IBM, independent of age and years since symptoms first presented, and are poorly addressed by appropriate physiotherapy management."
+        },
+        {
+          "src": "S5",
+          "quote": "Only 18% (11/61) of fallers reported that they had received falls management input."
+        }
+      ],
+      "name": "Physiotherapy",
+      "use": "To manage falls and address mobility issues",
+      "watch": "Falls are poorly addressed by appropriate physiotherapy management.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance is not applicable.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Falls are common in people with inclusion body myositis. This is true regardless of age or how long they have had symptoms. Falls are not well managed with appropriate physiotherapy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Falls are a common occurrence for people with IBM, independent of age and years since symptoms first presented, and are poorly addressed by appropriate physiotherapy management."
+        }
+      ],
+      "title": "Falls and physiotherapy"
+    },
+    {
+      "text": "Swallowing problems get worse over time in inclusion body myositis. They often lead to death from aspiration pneumonia. Treatments that target cricopharyngeal muscle dysfunction, like the Mendelsohn maneuver, need more research.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dysphagia is a progressive condition in patients with inclusion body myositis and often leads to death from aspiration pneumonia. Treatment targeting cricopharyngeal muscle dysfunction, such as the Mendelsohn maneuver, will benefit from further investigation."
+        }
+      ],
+      "title": "Swallowing and nutrition"
+    },
+    {
+      "text": "Right now, the main management is close monitoring of swallowing and breathing. It also includes adapting an exercise routine and dealing with mobility problems.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Close monitoring of swallowing and respiratory function, adapting an exercise routine, and addressing mobility issues are the mainstay of management at this time."
+        }
+      ],
+      "title": "Daily management"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is IVIg effective for inclusion body myositis?",
+      "a": {
+        "text": "In one study, IVIg did not prove to work. This may have been because only 19 people took part. Still, 6 of those 19 patients (28%) had a useful improvement.",
+        "evidence": [
+          {
+            "src": "S20",
+            "quote": "Although the study did not establish efficacy of IVIg, possibly because of the small sample size, the drug induced functionally important improvement in 6 (28%) of the 19 patients."
+          }
+        ]
+      },
+      "b": {
+        "text": "In another study, IVIG may have a small benefit in s-IBM. It might stop the disease getting worse or bring a mild improvement.",
+        "evidence": [
+          {
+            "src": "S22",
+            "quote": "Treatment with IVIG may be mildly effective in s-IBM by preventing disease progression or inducing mild improvement."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the likelihood that my symptoms are due to inclusion body myositis?",
+        "What tests are needed to confirm the diagnosis?",
+        "How will the diagnosis affect my daily life and work?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the goals of the current treatment plan?",
+        "What side effects should I watch for?",
+        "How often will I need to be monitored for swallowing and respiratory function?"
+      ]
+    },
+    {
+      "when": "For long-term care",
+      "qs": [
+        "What are the signs that my condition is worsening?",
+        "How can I manage falls and maintain mobility?",
+        "What support services are available for me and my family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The specific cause of inclusion body myositis is not yet determined, and the basic pathogenetic mechanisms are not fully understood.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Until the specific cause of IBM is determined, and the basic pathogenetic mechanisms are better understood, there can be no diagnostic gold-standard against which to compare the sensitivity and specificity of any proposed diagnostic criteria"
+        }
+      ]
+    },
+    {
+      "text": "There is little research on the pathophysiology of swallowing problems in inclusion body myositis and on the right tests to use.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There is a paucity of research exploring the pathophysiology of dysphagia in IBM and appropriate investigations."
+        }
+      ]
+    },
+    {
+      "text": "We do not know if certain genes called human leucocyte antigens change how the illness looks or develops.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "There have been few studies of the variability in the clinical phenotype in sporadic inclusion body myositis (sIBM) and it is not known whether the human leucocyte antigen (HLA) haplotype influences the phenotype and course of the disease."
+        }
+      ]
+    }
+  ]
+}

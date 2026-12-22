@@ -1,0 +1,441 @@
+{
+  "orpha": "2770",
+  "slug": "nasu-hakola-disease",
+  "name": "Nasu-Hakola disease",
+  "synonyms": [
+    "NHD",
+    "PLO-SL",
+    "PLOSL",
+    "Polycystic lipomembranous osteodysplasia with sclerosing leukoencephalopathy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2770",
+      "url": "https://www.orpha.net/en/disease/detail/2770",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Gilani 2024: Homozygous TREM2 c.549del; p.(Leu184Serfs*5) variant causing Nasu-Hakola disease in three siblings in a consanguineous Iraqi family: Case report and review of literature",
+      "url": "https://doi.org/10.1002/mgg3.2476",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Liu 2026: A novel homozygous <i>TREM2</i> c.257del variant in a Chinese family with Nasu-Hakola disease: A case study and literature review",
+      "url": "https://doi.org/10.1177/03000605261456056",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Nasu-Hakola disease is a rare autosomal recessive condition that affects the brain and bones. It causes early-onset dementia and bone cysts that can lead to fractures. The bone disorder typically manifests in the third decade of life.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "NHD is a rare autosomal recessive disorder characterized by early‐onset progressive dementia and bone abnormalities, including bone cysts with fractures (Paloneva et al., ; Xing et al., )."
+      },
+      {
+        "src": "S3",
+        "quote": "The bone disorder typically manifests in the third decade of life and is characterized by pain, swelling in the ankles and feet, and frequent bone fractures."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Nasu-Hakola disease is a rare condition passed down from both parents. It causes early-onset progressive dementia and bone problems, including bone cysts that can lead to fractures. Bone problems usually start in a person's twenties. Mental and mood symptoms often follow in their thirties. Severe dementia usually appears in their forties.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "NHD is a rare autosomal recessive disorder characterized by early‐onset progressive dementia and bone abnormalities, including bone cysts with fractures (Paloneva et al., ; Xing et al., )."
+        },
+        {
+          "src": "S3",
+          "quote": "The bone disorder typically manifests in the third decade of life and is characterized by pain, swelling in the ankles and feet, and frequent bone fractures. In the fourth decade, neuropsychiatric symptoms, such as frontal lobe syndrome, emerge. These symptoms are followed by profound dementia, mobility loss, and premature death in the fifth decade (Guerreiro, Bilgic, et al., ; Paloneva et al., ; Xing et al., )."
+        }
+      ]
+    },
+    {
+      "text": "The TREM2 gene encodes a protein that plays a crucial role in microglial activation, phagocytosis, and inflammatory responses in the brain, as well as osteoclast differentiation. Mutations in TREM2 disrupt these functions, leading to the combined neuro-skeletal phenotype seen in Nasu-Hakola disease. Biallelic loss-of-function mutations cause NHD, whereas heterozygous risk variants are associated with an increased risk of other neurodegenerative diseases like Alzheimer's disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The Triggering Receptor Expressed on Myeloid Cells 2 protein (TREM2) plays a crucial role in various biological processes, including osteoclast differentiation, and disease-associated microglia (DAM) activation to regulate neuroinflammation, and phagocytosis in the brain."
+        },
+        {
+          "src": "S4",
+          "quote": "Biallelic mutations in DAP12 cause a phenotype indistinguishable from that of TREM2 -related NHD."
+        },
+        {
+          "src": "S4",
+          "quote": "Notably, biallelic loss-of-function mutations cause NHD, whereas heterozygous risk variants (e.g. R47H) are associated with an approximately threefold increased risk of AD."
+        }
+      ]
+    },
+    {
+      "text": "Clinical features include frontal lobe syndrome with personality changes and behavioral disturbances. Brain imaging often shows cortical atrophy, white matter hyperintensities, and basal ganglia calcifications. Bone involvement includes pain, swelling, and fractures, commonly affecting the ankles and feet. Some patients may present with dementia without obvious bone lesions, which can complicate diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most patients showed frontal and temporal lobe atrophy with frontal-lobe syndrome characterized by personality changes and behavioral disturbances, consistent with the behavioral variant of FTD (bvFTD)."
+        },
+        {
+          "src": "S4",
+          "quote": "Approximately half of the patients exhibited white matter hyperintensities and basal ganglia calcifications, although the latter were less common in patients with FTD."
+        },
+        {
+          "src": "S3",
+          "quote": "The bone disorder typically manifests in the third decade of life and is characterized by pain, swelling in the ankles and feet, and frequent bone fractures."
+        },
+        {
+          "src": "S4",
+          "quote": "Given that patients without bone-related symptoms may be diagnosed with FTD, TREM2 testing and skeletal survey are warranted in patients with early-onset dementia and supportive features such as white matter changes, seizures, or basal ganglia calcifications."
+        }
+      ]
+    },
+    {
+      "text": "In one case, the patient received long-term oral donepezil and memantine, but no meaningful clinical improvement was observed despite treatment. In his early 40s, cognitive function had severely deteriorated, consistent with severe dementia, and resulted in complete functional dependency.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The patient received long-term oral donepezil (5 mg daily) and memantine (5 mg daily), with dose adjustments over time; however no meaningful clinical improvement was observed despite treatment."
+        },
+        {
+          "src": "S4",
+          "quote": "In his early 40s, cognitive function had severely deteriorated (MMSE, 7/30; normal ≥27 for individuals with university-level education), consistent with severe dementia, and resulted in complete functional dependency."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: TREM2, TYROBP."
+        }
+      ],
+      "value": "TREM2, TYROBP"
+    },
+    {
+      "text": "Typical age of onset for bone symptoms",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The bone disorder typically manifests in the third decade of life and is characterized by pain, swelling in the ankles and feet, and frequent bone fractures."
+        }
+      ],
+      "value": "Third decade of life"
+    },
+    {
+      "text": "Prevalence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 / 1 000 000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Faulty copies of the TREM2 gene stop the TREM2 protein from working properly. This protein is important for brain cells that clean up waste. It is also important for bone remodeling.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This loss-of-function impairs debris clearance in the brain and bone remodeling, thereby explaining the combined neuro-skeletal phenotype."
+        }
+      ]
+    },
+    {
+      "text": "Long-lasting inflammation in the brain can damage the connections between nerve cells. It can also cause nerve cells to die. This can make the disease get worse over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Consequently, chronic neuroinflammation leads to synaptic and neuronal loss, aggravating the progression of the disease (Xu et al., )."
+        }
+      ]
+    },
+    {
+      "text": "The bone disorder is characterized by pain, swelling, and fractures, particularly in the ankles and feet.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The bone disorder typically manifests in the third decade of life and is characterized by pain, swelling in the ankles and feet, and frequent bone fractures."
+        }
+      ]
+    },
+    {
+      "text": "Profound dementia, mobility loss, and premature death occur in the fifth decade of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These symptoms are followed by profound dementia, mobility loss, and premature death in the fifth decade (Guerreiro, Bilgic, et al., ; Paloneva et al., ; Xing et al., )."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Bone symptoms such as pain, swelling, and fractures typically begin in the third decade of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The bone disorder typically manifests in the third decade of life and is characterized by pain, swelling in the ankles and feet, and frequent bone fractures."
+        }
+      ],
+      "age": "Third decade",
+      "title": "Bone symptoms onset"
+    },
+    {
+      "text": "Neuropsychiatric symptoms, such as frontal lobe syndrome, emerge in the fourth decade of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In the fourth decade, neuropsychiatric symptoms, such as frontal lobe syndrome, emerge."
+        }
+      ],
+      "age": "Fourth decade",
+      "title": "Neuropsychiatric symptoms onset"
+    },
+    {
+      "text": "Profound dementia, mobility loss, and premature death occur in the fifth decade of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These symptoms are followed by profound dementia, mobility loss, and premature death in the fifth decade (Guerreiro, Bilgic, et al., ; Paloneva et al., ; Xing et al., )."
+        }
+      ],
+      "age": "Fifth decade",
+      "title": "Severe dementia and mobility loss"
+    }
+  ],
+  "body": [
+    {
+      "text": "Frontal lobe syndrome, personality changes, behavioral disturbances, and brain atrophy. Imaging shows white matter hyperintensities and basal ganglia calcifications.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most patients showed frontal and temporal lobe atrophy with frontal-lobe syndrome characterized by personality changes and behavioral disturbances, consistent with the behavioral variant of FTD (bvFTD)."
+        },
+        {
+          "src": "S4",
+          "quote": "Approximately half of the patients exhibited white matter hyperintensities and basal ganglia calcifications, although the latter were less common in patients with FTD."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Pain, swelling, and fractures, commonly affecting the ankles and feet. Reduced bone mineral density is also observed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The bone disorder typically manifests in the third decade of life and is characterized by pain, swelling in the ankles and feet, and frequent bone fractures."
+        },
+        {
+          "src": "S1",
+          "quote": "Reduced bone mineral density: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "Spasticity and limitation of joint mobility are frequent findings.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Spasticity: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Limitation of joint mobility: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nervous system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Whole-exome sequencing can be used to identify the possible genetic cause, followed by Sanger sequencing to validate the identified variants in family members.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Whole-exome sequencing was conducted on the proband to identify the possible genetic cause(s) and by Sanger sequencing to validate the identified variants in the two other affected siblings, a healthy sister, and the parents."
+        }
+      ]
+    },
+    {
+      "text": "Brain scans may show shrinking of the brain's outer layer, enlarged fluid spaces in the brain, a thinner corpus callosum, and calcium deposits in the basal ganglia. Computed tomography (CT) can reveal cystic bone lesions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The combination of atrophy in the basal ganglia and deep white matter, cortical atrophy, ventriculomegaly, thinning of the corpus callosum, and basal ganglia calcifications raises concerns about an underlying neurodegenerative disorder."
+        },
+        {
+          "src": "S4",
+          "quote": "Computed tomography (CT) revealed multiple cystic lesions in the tibia, fibula, and foot bones, with similar asymptomatic findings on the left."
+        }
+      ]
+    },
+    {
+      "text": "People without bone symptoms may be told they have frontotemporal dementia. Doctors should test for TREM2 changes and check the bones. This is important for people with early-onset dementia and other signs. These signs include white matter changes, seizures, or calcium build-up in the basal ganglia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Given that patients without bone-related symptoms may be diagnosed with FTD, TREM2 testing and skeletal survey are warranted in patients with early-onset dementia and supportive features such as white matter changes, seizures, or basal ganglia calcifications."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Frontotemporal dementia: People with Nasu-Hakola disease may have frontal lobe syndrome and personality changes. These can look like frontotemporal dementia. Some people with Nasu-Hakola disease may not have clear bone problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most patients showed frontal and temporal lobe atrophy with frontal-lobe syndrome characterized by personality changes and behavioral disturbances, consistent with the behavioral variant of FTD (bvFTD)."
+        },
+        {
+          "src": "S4",
+          "quote": "Given that patients without bone-related symptoms may be diagnosed with FTD, TREM2 testing and skeletal survey are warranted in patients with early-onset dementia and supportive features such as white matter changes, seizures, or basal ganglia calcifications."
+        }
+      ],
+      "name": "Frontotemporal dementia (FTD)"
+    },
+    {
+      "text": "One faulty copy of the TREM2 gene is linked to a higher risk of Alzheimer's disease. Two faulty copies cause Nasu-Hakola disease, which is characterized by progressive cognitive decline and cystic bone lesions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Notably, biallelic loss-of-function mutations cause NHD, whereas heterozygous risk variants (e.g. R47H) are associated with an approximately threefold increased risk of AD."
+        },
+        {
+          "src": "S4",
+          "quote": "NHD, also known as polycystic lipomembranous osteodysplasia with sclerosing leukoencephalopathy (PLOSL), is a rare autosomal recessive disorder characterized by progressive cognitive decline and cystic bone lesions."
+        }
+      ],
+      "name": "Alzheimer's disease (AD)"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Nasu-Hakola disease is inherited in an autosomal recessive pattern. In one family, the affected siblings were homozygous for the mutant allele, while the parents and a healthy sister were heterozygous.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S3",
+          "quote": "The affected siblings were found to be homozygous for the mutant allele, whereas the parents and healthy sister were heterozygous (Figure )."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The disease is progressive and leads to severe dementia and functional dependency. In one case, the patient's cognitive function severely deteriorated in his early 40s, resulting in complete functional dependency.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In his early 40s, cognitive function had severely deteriorated (MMSE, 7/30; normal ≥27 for individuals with university-level education), consistent with severe dementia, and resulted in complete functional dependency."
+        }
+      ],
+      "title": "Functional dependency"
+    },
+    {
+      "text": "In one case, a patient passed away at the age of 41 after mobility loss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Sadly, she passed away at the age of 41 after mobility loss, highlighting the severity and profound impact of her condition."
+        }
+      ],
+      "title": "Mobility loss"
+    },
+    {
+      "text": "In one case, the mother exhibited personality changes, inappropriate behavior, aggressiveness, depression, and tremors.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Their 62‐year‐old mother (I‐2) exhibits personality changes, inappropriate behavior, aggressiveness, depression, and tremors."
+        }
+      ],
+      "title": "Neuropsychiatric symptoms"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What genetic tests are needed to confirm Nasu-Hakola disease?",
+        "How can we test other family members to see if they are carriers?",
+        "What imaging scans are recommended to monitor brain and bone changes?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What medications are available to manage seizures and cognitive decline?",
+        "How can we manage bone pain and prevent fractures?",
+        "Are there any clinical trials or new treatments we should consider?"
+      ]
+    },
+    {
+      "when": "Support",
+      "qs": [
+        "What support services are available for cognitive decline and behavioral changes?",
+        "How can we prepare for the progressive nature of the disease?",
+        "Where can we find a support group for families affected by Nasu-Hakola disease?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not yet know exactly how normal microglia change into disease-associated microglia. More research is needed to find out.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, the precise molecular mechanisms involved in the transition from normal microglia to DAMs remain unclear and require further investigation (Deczkowska et al., )."
+        }
+      ]
+    },
+    {
+      "text": "The biological effect of some TREM2 mutations, such as c.401A>G; p.(D134G), remains unknown.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The biological effect of the c.401A>G; p.(D134G) missense mutation remains unknown."
+        }
+      ]
+    },
+    {
+      "text": "More research is needed. We need to understand what the found change does to the making and working of the faulty TREM2 protein.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Further studies are needed to understand the implications and consequences of the identified variant on the translation and functions of the mutated TREM2 protein."
+        }
+      ]
+    }
+  ]
+}

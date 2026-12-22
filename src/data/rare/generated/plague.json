@@ -1,0 +1,468 @@
+{
+  "orpha": "707",
+  "slug": "plague",
+  "name": "Plague",
+  "synonyms": [
+    "Y. pestis infection",
+    "Yersinia pestis infection"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:707",
+      "url": "https://www.orpha.net/en/disease/detail/707",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Pennisi 2013: Yersinia pestis infection in cats: ABCD guidelines on prevention and management",
+      "url": "https://doi.org/10.1177/1098612x13489218",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Bi 2016: Immunology of Yersinia pestis Infection",
+      "url": "https://doi.org/10.1007/978-94-024-0890-4_10",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Mohamed 2026: Laboratory-Acquired <i>Yersinia pestis</i> Infection: Occupational Exposure, Clinical Presentation and Microbiological Identification",
+      "url": "https://doi.org/10.3390/pathogens15111209",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Butler 1976: Yersinia pestis infection in Vietnam. II. Quantiative blood cultures and detection of endotoxin in the cerebrospinal fluid of patients with meningitis",
+      "url": "https://doi.org/10.1093/infdis/133.5.493",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "NCT07174648: Testing of a New Rapid Antigen Test for Plague in Ituri, Democratic Republic of the Congo.",
+      "url": "https://clinicaltrials.gov/study/NCT07174648",
+      "kind": "trial"
+    },
+    "S9": {
+      "label": "FDA label: DOXYCYCLINE",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=003dd45b-1e86-4261-8bf8-f572414b59a6",
+      "kind": "label"
+    },
+    "S10": {
+      "label": "FDA label: Minocycline",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00bf1ab3-dd22-439d-85fb-966dbb76c900",
+      "kind": "label"
+    },
+    "S11": {
+      "label": "FDA label: Ciprofloxacin",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=024e474f-63bd-4f1b-9a26-cbbcfb1f72ae",
+      "kind": "label"
+    },
+    "S12": {
+      "label": "FDA label: MOXIFLOXACIN HYDROCHLORIDE",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02c29e8e-8346-4e28-b7fc-2f4cb61ad37d",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Plague is a serious bacterial infection caused by Yersinia pestis, spread by flea bites from rodents. It can affect the bloodstream and needs urgent medical care.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Plague, the medieval 'Black Death', is caused by a Gram-negative coccobacillus, Yersinia pestis, which also infects cats. As in people, it is transmitted from rodents through flea bites; it occurs in Asia, Africa and the Americas in flea-infested regions, all year round, and where rodent reservoirs are abundant."
+      },
+      {
+        "src": "S3",
+        "quote": "Yersinia pestis is highly invasive, causing severe septicemia which, if untreated, is usually fatal to its host."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Plague is caused by Yersinia pestis, a Gram-negative coccobacillus. It is transmitted from rodents through flea bites and occurs in Asia, Africa, and the Americas in flea-infested regions where rodent reservoirs are abundant.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Plague, the medieval 'Black Death', is caused by a Gram-negative coccobacillus, Yersinia pestis, which also infects cats. As in people, it is transmitted from rodents through flea bites; it occurs in Asia, Africa and the Americas in flea-infested regions, all year round, and where rodent reservoirs are abundant."
+        }
+      ]
+    },
+    {
+      "text": "The infection is highly invasive and can cause severe septicemia, which is usually fatal if untreated. The disease course is often biphasic, starting with a noninflammatory phase of bacterial replication followed by a proinflammatory phase with extensive tissue destruction.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Yersinia pestis is highly invasive, causing severe septicemia which, if untreated, is usually fatal to its host."
+        },
+        {
+          "src": "S3",
+          "quote": "For example, infections with this organism are biphasic, involving an initial \"noninflammatory\" phase where bacterial replication occurs initially with little inflammation and following by extensive phagocyte influx, inflammatory cytokine production, and considerable tissue destruction, which is called \"proinflammatory\" phase."
+        }
+      ]
+    },
+    {
+      "text": "Common signs include fever, swollen lymph nodes, and tiredness, which occur in 80% to 99% of cases. Less frequent signs include bacteria in the blood, chest pain, and skin ulcers. A poor prognosis is associated with high fever and the lung and blood infection forms.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fever: Very frequent (99-80%). Lymphadenitis: Very frequent (99-80%). Fatigue: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Bacteremia: Frequent (79-30%). Chest pain: Frequent (79-30%). Skin ulcer: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "A poor prognosis is associated with high fever, and the pulmonary and septicaemic forms."
+        }
+      ]
+    },
+    {
+      "text": "Antibiotic treatment, flea control, and avoiding contact with rodents have made this infection manageable. Laboratory-acquired infection is rare, but recognition after an unidentified exposure remains a challenge, often depending on information held by the worker, institution, clinician, and laboratory.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Antibiotic therapy, flea control and avoidance of rodent contacts have made this infection manageable."
+        },
+        {
+          "src": "S4",
+          "quote": "Laboratory work with Yersinia pestis is governed by detailed containment provisions, and laboratory-acquired infection is rare: a scoping review covering 2000 to 2021 attributed two of 309 cases to Y. pestis ."
+        },
+        {
+          "src": "S4",
+          "quote": "Recognition therefore appears to depend on information held separately by the worker, the employing institution, the treating clinician and the clinical microbiology laboratory, while many containment and response measures become operative only once exposure or plague is suspected."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Cause",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Plague, the medieval 'Black Death', is caused by a Gram-negative coccobacillus, Yersinia pestis, which also infects cats."
+        }
+      ],
+      "value": "Yersinia pestis"
+    },
+    {
+      "text": "Transmission",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As in people, it is transmitted from rodents through flea bites; it occurs in Asia, Africa and the Americas in flea-infested regions, all year round, and where rodent reservoirs are abundant."
+        }
+      ],
+      "value": "Flea bites from rodents"
+    },
+    {
+      "text": "Most common signs",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fever: Very frequent (99-80%). Lymphadenitis: Very frequent (99-80%). Fatigue: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Fever, swollen lymph nodes, fatigue"
+    },
+    {
+      "text": "Untreated outcome",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Yersinia pestis is highly invasive, causing severe septicemia which, if untreated, is usually fatal to its host."
+        }
+      ],
+      "value": "Usually fatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Plague is transmitted from rodents through flea bites.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As in people, it is transmitted from rodents through flea bites; it occurs in Asia, Africa and the Americas in flea-infested regions, all year round, and where rodent reservoirs are abundant."
+        }
+      ]
+    },
+    {
+      "text": "The bacterium Yersinia pestis enters the body and begins to multiply with little initial inflammation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For example, infections with this organism are biphasic, involving an initial \"noninflammatory\" phase where bacterial replication occurs initially with little inflammation and following by extensive phagocyte influx, inflammatory cytokine production, and considerable tissue destruction, which is called \"proinflammatory\" phase."
+        }
+      ]
+    },
+    {
+      "text": "The immune system responds with a strong inflammatory reaction, causing tissue destruction.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For example, infections with this organism are biphasic, involving an initial \"noninflammatory\" phase where bacterial replication occurs initially with little inflammation and following by extensive phagocyte influx, inflammatory cytokine production, and considerable tissue destruction, which is called \"proinflammatory\" phase."
+        }
+      ]
+    },
+    {
+      "text": "If the bacteria spread to the bloodstream, the infection can become severe and life-threatening.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Yersinia pestis is highly invasive, causing severe septicemia which, if untreated, is usually fatal to its host."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Plague can affect people of all ages.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Swollen lymph nodes (lymphadenitis) are a very frequent sign, occurring in 80% to 99% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Lymphadenitis: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Lymph nodes",
+      "name": "Swollen lymph nodes"
+    },
+    {
+      "text": "Acute infectious pneumonia and chest pain can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Acute infectious pneumonia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Chest pain: Frequent (79-30%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Pneumonia and chest pain"
+    },
+    {
+      "text": "Bacteremia (bacteria in the blood) is a frequent sign, and severe septicemia can be fatal if untreated.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Bacteremia: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Yersinia pestis is highly invasive, causing severe septicemia which, if untreated, is usually fatal to its host."
+        }
+      ],
+      "part": "Bloodstream",
+      "name": "Bacteremia and septicemia"
+    },
+    {
+      "text": "Localized skin lesions, skin ulcers, and abnormal blistering are frequent signs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Localized skin lesion: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Skin ulcer: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal blistering of the skin: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin lesions and ulcers"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Recognition of plague depends on information from the worker, institution, clinician, and laboratory. Commercial automated and mass-spectrometry systems can misidentify Y. pestis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Recognition therefore appears to depend on information held separately by the worker, the employing institution, the treating clinician and the clinical microbiology laboratory, while many containment and response measures become operative only once exposure or plague is suspected."
+        },
+        {
+          "src": "S4",
+          "quote": "Evidence from naturally acquired plague documents bidirectional misidentification of Y. pestis by commercial automated and mass-spectrometry systems, attributable to reference-library composition rather than instrument performance."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Plague can be mistaken for other conditions because commercial automated and mass-spectrometry systems can misidentify Y. pestis in both directions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Evidence from naturally acquired plague documents bidirectional misidentification of Y. pestis by commercial automated and mass-spectrometry systems, attributable to reference-library composition rather than instrument performance."
+        }
+      ],
+      "name": "Other conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Doxycycline is an antibiotic indicated for the treatment of plague due to Yersinia pestis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Plague due to Yersinia pestis ."
+        },
+        {
+          "src": "S9",
+          "quote": "Gastrointestinal: anorexia, nausea, vomiting, diarrhea, glossitis, dysphagia, enterocolitis, inflammatory lesions (with monilial overgrowth) in the anogenital region, and pancreatitis."
+        },
+        {
+          "src": "S9",
+          "quote": "Photosensitivity is discussed above."
+        },
+        {
+          "src": "S9",
+          "quote": "Permanent tooth discoloration and enamel hypoplasia may occur with drugs of the tetracycline class when used during tooth development."
+        }
+      ],
+      "name": "Doxycycline",
+      "use": "Treatment of plague",
+      "watch": "Side effects include gastrointestinal issues, photosensitivity, and potential tooth discoloration in children.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Minocycline is an antibiotic indicated for the treatment of plague due to Yersinia pestis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Plague due to Yersinia pestis."
+        },
+        {
+          "src": "S10",
+          "quote": "Body as a whole: Anorexia, nausea, vomiting, diarrhea, dyspepsia, stomatitis, glossitis, dysphagia, enamel hypoplasia, enterocolitis, pseudomembranous colitis, pancreatitis, inflammatory lesions (with monilial overgrowth) in the oral and anogenital regions."
+        },
+        {
+          "src": "S10",
+          "quote": "Hyperbilirubinemia, hepatic cholestasis, increases in liver enzymes, fatal hepatic failure, and jaundice."
+        },
+        {
+          "src": "S10",
+          "quote": "Tooth discoloration in children less than 8 years of age (see ) and also, in adults has been reported."
+        }
+      ],
+      "name": "Minocycline",
+      "use": "Treatment of plague",
+      "watch": "Side effects include gastrointestinal issues, liver toxicity, and potential tooth discoloration in children.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Ciprofloxacin is an antibiotic indicated for plague in adult and pediatric patients.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Plague in adult and pediatric patients ( 1.8 )"
+        },
+        {
+          "src": "S11",
+          "quote": "Fluoroquinolones, including ciprofloxacin, have been associated with disabling and potentially irreversible serious adverse reactions from different body systems that can occur together in the same patient. Commonly seen adverse reactions include tendinitis, tendon rupture, arthralgia, myalgia, peripheral neuropathy, and central nervous system effects (hallucinations, anxiety, depression, insomnia, severe headaches, and confusion)."
+        }
+      ],
+      "name": "Ciprofloxacin",
+      "use": "Treatment of plague in adults and children",
+      "watch": "Serious adverse reactions include tendinitis, tendon rupture, peripheral neuropathy, and central nervous system effects.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Moxifloxacin is an antibiotic indicated for the treatment of plague, including pneumonic and septicemic plague, and for prophylaxis in adult patients. Efficacy is based on animal studies only.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Moxifloxacin tablets are indicated in adult patients for the treatment of plague, including pneumonic and septicemic plague, due to susceptible isolates of Yersinia pestis and prophylaxis of plague in adult patients. Efficacy studies of moxifloxacin could not be conducted in humans with plague for feasibility reasons. Therefore, this indication is based on an efficacy study conducted in animals only [see Clinical Studies (14.7) ] ."
+        },
+        {
+          "src": "S12",
+          "quote": "Fluoroquinolones, including moxifloxacin hydrochloride, have been associated with disabling and potentially irreversible serious adverse reactions from different body systems that can occur together in the same patient. Commonly seen adverse reactions include tendinitis, tendon rupture, arthralgia, myalgia, peripheral neuropathy, and central nervous system effects (hallucinations, anxiety, depression, insomnia, severe headaches, and confusion)."
+        }
+      ],
+      "name": "Moxifloxacin",
+      "use": "Treatment and prophylaxis of plague in adults",
+      "watch": "Serious adverse reactions include tendinitis, tendon rupture, peripheral neuropathy, and central nervous system effects. Efficacy is based on animal studies only.",
+      "standing": "Approved"
+    },
+    {
+      "text": "In a small study in Vietnam, ten patients were randomly given either streptomycin or trimethoprim-sulfamethoxazole. All ten survived. The group treated with streptomycin had a shorter median time with fever and fewer complications than the group treated with trimethoprim-sulfamethoxazole.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ten patients randomly assigned to receive streptomycin or trimethoprim-sulfamethoxazole survived. Those treated with streptomycin had a shorter median duration of fever and a lower incidence of complications than did the patients treated with trimethoprim-sulfamethoxazole."
+        }
+      ],
+      "name": "Streptomycin",
+      "use": "Treatment of plague",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Plague is transmitted from rodents through flea bites.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As in people, it is transmitted from rodents through flea bites; it occurs in Asia, Africa and the Americas in flea-infested regions, all year round, and where rodent reservoirs are abundant."
+        }
+      ],
+      "q": "Is plague inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm or rule out plague?",
+        "How quickly can we get results from blood or tissue samples?",
+        "What should we do if the first tests are negative but symptoms continue?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Which antibiotic is best for my case, and why?",
+        "How long will I need to take the medication?",
+        "What side effects should I watch for, and when should I call you?"
+      ]
+    },
+    {
+      "when": "Prevention",
+      "qs": [
+        "How can we protect other family members from infection?",
+        "What steps can we take to prevent flea and rodent exposure at home?",
+        "Do I need to report this infection to public health authorities?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The worldwide point prevalence of plague is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

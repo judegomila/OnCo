@@ -1,0 +1,604 @@
+{
+  "orpha": "404454",
+  "slug": "alacrimia-choreoathetosis-liver-dysfunction-syndrome",
+  "name": "Alacrimia-choreoathetosis-liver dysfunction syndrome",
+  "synonyms": [
+    "NGLY1 deficiency",
+    "NGLY1-CDDG"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:404454",
+      "url": "https://www.orpha.net/en/disease/detail/404454",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Pandey 2022: NGLY1 Deficiency, a Congenital Disorder of Deglycosylation: From Disease Gene Function to Pathophysiology",
+      "url": "https://doi.org/10.3390/cells11071155",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Kariminejad 2021: NGLY1 deficiency: Novel variants and literature review",
+      "url": "https://doi.org/10.1016/j.ejmg.2021.104146",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Hirayama 2024: Development of new NGLY1 assay systems - toward developing an early screening method for NGLY1 deficiency",
+      "url": "https://doi.org/10.1093/glycob/cwae067",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Fujihira 2025: NGLY1 deficiency - clinical features and therapeutic strategy",
+      "url": "https://doi.org/10.1038/s10038-025-01376-4",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Fujihira 2026: Cytosolic Peptide: N-Glycanase (NGLY1)-from Basic Biology to Genetic Disorder, NGLY1 Deficiency",
+      "url": "https://doi.org/10.1007/978-3-032-04153-1_16",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Dave 2025: NGLY1-CDDG: report of two cases from India and brief review of literature",
+      "url": "https://doi.org/10.1007/s12041-025-01506-z",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Cahan 2019: Orthopaedic phenotyping of NGLY1 deficiency using an international, family-led disease registry",
+      "url": "https://doi.org/10.1186/s13023-019-1131-4",
+      "kind": "study"
+    },
+    "S11": {
+      "label": "Tong 2023: NGLY1 deficiency: a prospective natural history study",
+      "url": "https://doi.org/10.1093/hmg/ddad106",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Frater 2024: Ocular features of NGLY1 deficiency from a prospective longitudinal cohort",
+      "url": "https://doi.org/10.1016/j.jaapos.2024.103925",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Morrison 2026: Natural history of NGLY1 deficiency: motor function & clinical features",
+      "url": "https://doi.org/10.1093/hmg/ddag013",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "Yılmaz-Gümüş 2026: Expanding the clinical and molecular spectrum of NGLY1 deficiency: A multicenter cohort",
+      "url": "https://doi.org/10.1016/j.ymgme.2026.110195",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "NCT06199531: Safety and Efficacy of GS-100 Gene Therapy in Patients With NGLY1 Deficiency",
+      "url": "https://clinicaltrials.gov/study/NCT06199531",
+      "kind": "trial"
+    },
+    "S16": {
+      "label": "NCT05402345: A Study of GlcNAc on Tear Production in NGLY1-CDDG",
+      "url": "https://clinicaltrials.gov/study/NCT05402345",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "NGLY1 deficiency is a rare inherited disorder that affects the brain, liver, and nerves. It causes developmental delay, movement problems, and very low or absent tears.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "NGLY1 deficiency is a rare autosomal recessive genetic disorder caused by biallelic mutations of the human NGLY1 gene."
+      },
+      {
+        "src": "S6",
+        "quote": "Patients with NGLY1 deficiency exhibit multisystemic clinical features, including global developmental delay, peripheral neuropathy, hypolacrima or alacrima, and the transient elevation of liver transaminases."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The core features are global developmental delay, intellectual disability, hyperkinetic movement disorders, low or absent tears, and transiently raised liver enzymes. Peripheral neuropathy is also a major feature. More than 100 patients have been identified worldwide.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "It is characterized by severe global developmental delay and/or intellectual disability, hyperkinetic movement disorder, transient elevation of transaminases, (hypo)alacrima and progressive, diffuse, length-dependent sensorimotor polyneuropathy."
+        },
+        {
+          "src": "S5",
+          "quote": "Since the identification of a patient with an autosomal recessive genetic disorder caused by NGLY1 gene dysfunction, known as NGLY1 deficiency or NGLY1 congenital disorder of deglycosylation (NGLY1-CDDG) [OMIM: 615273], in the US in 2012, more than 100 cases have been reported worldwide"
+        }
+      ]
+    },
+    {
+      "text": "The condition can get worse over time. A study of how the disease naturally progresses found that the difference in development between affected children and their peers grows larger as they age. Some participants had high levels of liver enzymes, but these levels improved, especially in younger patients. The marker GlcNAc-Asn was always high in all participants.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Age-equivalent scores identified a widening developmental gap between participants and neurotypical peers over time, indicating delayed milestone achievement and/or regression."
+        },
+        {
+          "src": "S11",
+          "quote": "Liver enzymes were elevated for some participants but improved especially in younger patients and did not reach levels indicating severe liver disease."
+        },
+        {
+          "src": "S11",
+          "quote": "Levels of the substrate biomarker, GlcNAc-Asn (aspartylglucosamine; GNA), were consistently elevated in all participants over time, independent of age."
+        }
+      ]
+    },
+    {
+      "text": "Eye problems are very common. Caregivers reported at least one eye sign or symptom in 90% of participants in a natural history study. Refractive errors and corneal abnormalities were confirmed in most who had an eye examination. Daily eye medication, including artificial tears, is used by many families.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Caregivers reported at least one ocular sign or symptom in 90% of participants (26/29), most commonly decreased tears, refractive error, and chronic infection."
+        },
+        {
+          "src": "S12",
+          "quote": "Ophthalmological examination confirmed refractive errors in 93% (14/15) and corneal abnormalities in 73% (11/15)."
+        },
+        {
+          "src": "S12",
+          "quote": "Daily eye medication, including artificial tears, ophthalmic ointment, and topical antibiotics were used by 62%."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no approved treatment for NGLY1 deficiency. A gene therapy called GS-100 is in a phase 1/2/3 trial for children and young people aged 2 to 18. A separate trial is testing whether the dietary supplement GlcNAc can improve tear production.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There is currently no approved therapy for this disorder."
+        },
+        {
+          "src": "S15",
+          "quote": "A non-randomized, open-label, Phase 1/2/3 study of a single intracerebroventricular (ICV) administration of a gene replacement therapy (GS-100) in participants who are 2 to 18 years old with NGLY1 Deficiency."
+        },
+        {
+          "src": "S16",
+          "quote": "This study is being done to see if the dietary supplement, GlcNAc, improves tear production in patients with NGLY1-CDDG."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or neonatal period"
+    },
+    {
+      "text": "How many people have been identified",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "more than 100 cases have been reported worldwide"
+        }
+      ],
+      "value": "More than 100"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Adrenal insufficiency can occur in NGLY1 deficiency. It is treatable and may be a preventable cause of serious harm, so it needs prompt medical attention.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The patient had low cortisol with high adrenocorticotropic hormone levels, and no adrenal glands were found on ultrasound. These observations, together with additional laboratory exams, confirmed a diagnosis of adrenal insufficiency."
+        },
+        {
+          "src": "S2",
+          "quote": "Therefore, it stands to reason to evaluate adrenal function in patients with NGLY1 deficiency as van Keulen et al. recommend, especially given that adrenal insufficiency is treatable and therefore a potentially preventable cause of demise in these patients."
+        }
+      ],
+      "sign": "Low cortisol"
+    }
+  ],
+  "how": [
+    {
+      "text": "Variants in both copies of the NGLY1 gene lead to impaired protein deglycosylation.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "This disorder arises from bi-allelic variants in the NGLY1 gene, leading to impaired protein deglycosylation."
+        }
+      ]
+    },
+    {
+      "text": "The enzyme removes sugar chains from misfolded proteins.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The cytosolic peptide:N-glycanase (PNGase, NGLY1 in mammals) is an enzyme that removes N-glycans from misfolded glycoproteins."
+        }
+      ]
+    },
+    {
+      "text": "The condition affects the brain, nerves, liver, and eyes, causing developmental delay, movement problems, and low tears.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Patients with NGLY1 deficiency exhibit multisystemic clinical features, including global developmental delay, peripheral neuropathy, hypolacrima or alacrima, and the transient elevation of liver transaminases."
+        }
+      ]
+    },
+    {
+      "text": "Over time, some features can progress, with the gap to peers widening.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Age-equivalent scores identified a widening developmental gap between participants and neurotypical peers over time, indicating delayed milestone achievement and/or regression."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset is in infancy or the neonatal period. Features include developmental delay, movement problems, and low tears.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S11",
+          "quote": "It is characterized by severe global developmental delay and/or intellectual disability, hyperkinetic movement disorder, transient elevation of transaminases, (hypo)alacrima and progressive, diffuse, length-dependent sensorimotor polyneuropathy."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "In later childhood and beyond, movement skills can get worse. In one group of patients, over 40% saw their movement skills drop from their best level. More than half of patients older than 6 years had broken a bone.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "we found that over 40% of patients experienced motor skill regression from their peak."
+        },
+        {
+          "src": "S10",
+          "quote": "More than half of patients older than 6 years had sustained a fracture."
+        }
+      ],
+      "age": "Later childhood and beyond",
+      "title": "Later childhood and beyond"
+    }
+  ],
+  "body": [
+    {
+      "text": "Global developmental delay, intellectual disability, hyperkinetic movement disorders, and progressive sensorimotor neuropathy are core features. Cerebral atrophy is very frequent.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "It is characterized by severe global developmental delay and/or intellectual disability, hyperkinetic movement disorder, transient elevation of transaminases, (hypo)alacrima and progressive, diffuse, length-dependent sensorimotor polyneuropathy."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebral atrophy: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "Refractive errors and corneal abnormalities are common. Corneal neovascularization is very rare.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Ophthalmological examination confirmed refractive errors in 93% (14/15) and corneal abnormalities in 73% (11/15)."
+        },
+        {
+          "src": "S1",
+          "quote": "Corneal neovascularization: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Liver enzymes can be elevated but may improve. Liver biopsy can show vacuolar amorphous cytoplasmic storage material.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Liver enzymes were elevated for some participants but improved especially in younger patients and did not reach levels indicating severe liver disease."
+        },
+        {
+          "src": "S3",
+          "quote": "Liver biopsy demonstrates vacuolar amorphous cytoplasmic storage material."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "In one group of patients, over 80% had at least one bone or joint problem. More than half of patients older than 6 years had broken a bone.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Over 80% of patients had at least one orthopaedic diagnosis, and nearly two-thirds of the total had two or more."
+        },
+        {
+          "src": "S10",
+          "quote": "More than half of patients older than 6 years had sustained a fracture."
+        }
+      ],
+      "part": "Muscles and bones",
+      "name": "Muscles and bones"
+    },
+    {
+      "text": "Chronic constipation is frequent. Feeding difficulties are also common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Chronic constipation: Frequent (79-30%)."
+        },
+        {
+          "src": "S14",
+          "quote": "Frequent non-neurological features included feeding difficulties (9/15), scoliosis (7/13), hypo-/alacrimia (6/15), constipation (6/15)"
+        }
+      ],
+      "part": "Gut",
+      "name": "Gut"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis relies primarily on next-generation sequencing. Both patients in one study exhibited a normal transferrin isoform pattern and harboured variants in the NGLY1 gene.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "its diagnosis relies primarily on next generation sequencing (NGS) and till date, it has been diagnosed in over 100 patients."
+        },
+        {
+          "src": "S8",
+          "quote": "Both patients exhibited a normal transferrin isoform pattern and harboured variants in NGLY1 gene."
+        }
+      ]
+    },
+    {
+      "text": "A blood or urine test can measure a substance called aspartylglucosamine (GNA). In every person studied, GNA levels stayed high over time, whatever their age. This makes GNA a dependable sign that the NGLY1 gene is not working.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Levels of the substrate biomarker, GlcNAc-Asn (aspartylglucosamine; GNA), were consistently elevated in all participants over time, independent of age."
+        },
+        {
+          "src": "S2",
+          "quote": "Mueller and colleagues have recently established a quantitative assay for measuring GlcNAc-Asn levels in biological samples and have shown that GlcNAc-Asn is a reliable marker for loss of NGLY1 in cell lines, rat tissues, and urine and plasma from both Ngly1 −/− rats and NGY1-deficient patients."
+        }
+      ]
+    },
+    {
+      "text": "NGLY1 deficiency can look like other inherited sugar-processing disorders, called congenital disorders of glycosylation (CDGs), because some features overlap. But this group of patients showed that NGLY1 deficiency is different. It does not appear to cause shrinking of the cerebellum, loss of body fat, or major heart problems, all of which are common in many CDGs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Despite phenotypic similarities between NGLY1 deficiency and CDGs, analysis of this cohort clarified that the overall phenotypic presentation of NGLY1 deficiency is distinct from that of CDGs; for example, NGLY1 deficiency does not seem to cause cerebellar atrophy, lipodystrophy, or significant cardiac phenotypes, all of which are present in many CDGs."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "NGLY1 deficiency can look like other conditions called congenital disorders of glycosylation. NGLY1 deficiency does not appear to cause shrinking of the cerebellum, loss of body fat, or major heart problems. These issues are common in many of those other conditions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Despite phenotypic similarities between NGLY1 deficiency and CDGs, analysis of this cohort clarified that the overall phenotypic presentation of NGLY1 deficiency is distinct from that of CDGs; for example, NGLY1 deficiency does not seem to cause cerebellar atrophy, lipodystrophy, or significant cardiac phenotypes, all of which are present in many CDGs."
+        }
+      ],
+      "name": "Congenital disorders of glycosylation"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "GS-100 is a gene replacement treatment. It is given as one injection into the fluid spaces of the brain. A study is testing it in children and young people aged 2 to 18 with NGLY1 deficiency. In rats with a similar gene problem, a related gene treatment improved movement and reduced inflammation in the nervous system.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "A non-randomized, open-label, Phase 1/2/3 study of a single intracerebroventricular (ICV) administration of a gene replacement therapy (GS-100) in participants who are 2 to 18 years old with NGLY1 Deficiency."
+        },
+        {
+          "src": "S2",
+          "quote": "CNS-restricted delivery of AAV9-hNGLY1 in Ngly1 −/− rats improved the motor function and reduced neuroinflammation in these animals."
+        }
+      ],
+      "name": "GS-100 gene therapy",
+      "use": "NGLY1 deficiency",
+      "watch": "In trials; no approved treatment yet",
+      "standing": "In trials"
+    },
+    {
+      "text": "A study is testing whether a food supplement called GlcNAc can help people with NGLY1-CDDG produce more tears.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "This study is being done to see if the dietary supplement, GlcNAc, improves tear production in patients with NGLY1-CDDG."
+        }
+      ],
+      "name": "GlcNAc supplement",
+      "use": "Tear production",
+      "watch": "In trials; no approved treatment yet",
+      "standing": "In trials"
+    },
+    {
+      "text": "Daily eye medication, including artificial tears, ophthalmic ointment, and topical antibiotics, is used by many families to manage eye problems.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Daily eye medication, including artificial tears, ophthalmic ointment, and topical antibiotics were used by 62%."
+        }
+      ],
+      "name": "Eye medication",
+      "use": "Eye care",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Most patients used physical therapy, and most used non-surgical supports for bones and joints. Almost all patients took at least one medicine, including some for bone health and some to ease muscle spasms.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "we found that 93 and 79% of patients had utilized physical therapy and non-operative orthoses, respectively."
+        },
+        {
+          "src": "S10",
+          "quote": "the vast majority took at least one medication (including for bone health and antispasmodic therapy)."
+        }
+      ],
+      "name": "Physical therapy and orthoses",
+      "use": "Musculoskeletal support",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Hormone replacement therapy can be used to treat adrenal insufficiency, which has been identified in some patients with NGLY1 deficiency.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These observations, together with additional laboratory exams, confirmed a diagnosis of adrenal insufficiency. Indeed, her symptoms were improved upon hormone replacement therapy."
+        }
+      ],
+      "name": "Hormone replacement therapy",
+      "use": "Adrenal insufficiency",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "NGLY1 deficiency is inherited in an autosomal recessive pattern. This means a child needs to inherit a variant in both copies of the NGLY1 gene to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S6",
+          "quote": "NGLY1 deficiency is a rare autosomal recessive genetic disorder caused by biallelic mutations of the human NGLY1 gene."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In a study following people over time, quality of life in childhood was low, except for emotional well-being. Caregivers said the most troublesome problems were with speech and communication, and with movement skills, including using the hands.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Pediatric quality of life was poor except for emotional function."
+        },
+        {
+          "src": "S11",
+          "quote": "Language/communication and motor skill problems including hand use were reported by caregivers as the most bothersome symptoms."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "Regular eye care is important. A focused eye history and a full eye test can help doctors spot the condition early and start preventive eye care sooner, which may protect sight and overall eye health.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "a targeted ocular history and ophthalmologic examination may facilitate prompt diagnosis and early initiation of preventive eye care, preserving vision and overall ocular health."
+        }
+      ],
+      "title": "Eye care"
+    },
+    {
+      "text": "Physical therapy and orthoses are commonly used to support movement and prevent musculoskeletal problems. Nearly half of patients in one registry had undergone an invasive procedure.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "we found that 93 and 79% of patients had utilized physical therapy and non-operative orthoses, respectively."
+        },
+        {
+          "src": "S10",
+          "quote": "nearly half of patients had undergone an invasive procedure."
+        }
+      ],
+      "title": "Movement and musculoskeletal care"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis and monitoring",
+      "qs": [
+        "What tests can confirm the diagnosis and how often should the biomarker GlcNAc-Asn be checked?",
+        "How often should liver enzymes be monitored, and what would a change mean?",
+        "Should we check adrenal function, and how often?"
+      ]
+    },
+    {
+      "when": "About eye care",
+      "qs": [
+        "How often should my child have an eye examination?",
+        "What eye medications are appropriate, and how should they be used?",
+        "What signs of eye problems should we watch for at home?"
+      ]
+    },
+    {
+      "when": "About daily living and support",
+      "qs": [
+        "What physical therapy and orthoses are recommended for my child?",
+        "How can we support communication and language development?",
+        "What should we expect in terms of motor skill changes over time?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The basic disease process is still not well understood. This includes how the specific gene changes in each patient link to their symptoms.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Moreover, the underlying pathogenic mechanism, including the correlation between patients' symptoms and mutant alleles, remains poorly understood."
+        }
+      ]
+    },
+    {
+      "text": "It is not known how the loss of NGLY1 causes the nerve and brain problems seen in this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The molecular basis for the neurological phenotypes observed upon loss of NGLY1 is not known."
+        }
+      ]
+    },
+    {
+      "text": "Further work is necessary to better understand the prevalence of cerebral visual impairment in patients with NGLY1 deficiency and its pathophysiological mechanisms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Further work is necessary to better understand the prevalence of CVI in patients with NGLY1 deficiency and its pathophysiological mechanisms."
+        }
+      ]
+    }
+  ]
+}

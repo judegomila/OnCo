@@ -1,0 +1,802 @@
+{
+  "orpha": "606",
+  "slug": "proximal-myotonic-myopathy",
+  "name": "Proximal myotonic myopathy",
+  "synonyms": [
+    "Myotonic dystrophy type 2",
+    "Proximal myotonic dystrophy",
+    "Ricker disease",
+    "Ricker syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:606",
+      "url": "https://www.orpha.net/en/disease/detail/606",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Schoser 2019: Consensus-based care recommendations for adults with myotonic dystrophy type 2",
+      "url": "https://doi.org/10.1212/cpj.0000000000000645",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Meola 2020: Myotonic dystrophy type 2: the 2020 update",
+      "url": "https://doi.org/10.36185/2532-1900-026",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Romigi 2019: Sleep Complaints, Sleep and Breathing Disorders in Myotonic Dystrophy Type 2",
+      "url": "https://doi.org/10.1007/s11910-019-0924-0",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Peric 2021: Cerebral involvement and related aspects in myotonic dystrophy type 2",
+      "url": "https://doi.org/10.1016/j.nmd.2021.06.002",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Marzullo 2023: Modeling Myotonic Dystrophy Type 2 Using Drosophila melanogaster ",
+      "url": "https://doi.org/10.3390/ijms241814182",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Meola 2017: Biomolecular diagnosis of myotonic dystrophy type 2: a challenging approach",
+      "url": "https://doi.org/10.1007/s00415-017-8504-1",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Auvinen 2008: Myotonic dystrophy type 2 found in two of sixty-three persons diagnosed as having fibromyalgia",
+      "url": "https://doi.org/10.1002/art.24037",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Rudnik-Schöneborn 2006: Outcome and effect of pregnancy in myotonic dystrophy type 2",
+      "url": "https://doi.org/10.1212/01.wnl.0000198227.91131.1e",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Schneider-Gold 2003: Creatine monohydrate in DM2/PROMM: a double-blind placebo-controlled clinical study. Proximal myotonic myopathy",
+      "url": "https://doi.org/10.1212/01.wnl.0000044405.29988.e1",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Bozovic 2018: Myotonic Dystrophy Type 2 - Data from the Serbian Registry",
+      "url": "https://doi.org/10.3233/jnd-180328",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "NCT02398786: Myotonic Dystrophy Family Registry",
+      "url": "https://clinicaltrials.gov/study/NCT02398786",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Proximal myotonic myopathy is a rare condition that affects multiple body systems. It causes weakness, stiffness, and pain, mainly in the muscles closest to the body, and can also affect the eyes. Symptoms usually begin in adulthood.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Myotonic dystrophy type 2 (DM2), also known as proximal myotonic myopathy, is a rare, multi-systemic disease similar to but distinct from myotonic dystrophy type-1 (DM1)."
+      },
+      {
+        "src": "S2",
+        "quote": "Symptoms in DM2 patients usually begin in the third to fifth decades of life."
+      },
+      {
+        "src": "S3",
+        "quote": "Myotonic dystrophy type 2 typically presents in adulthood and has variable manifestations such as early onset cataracts (less than 50 years of age), various grip myotonias, thigh muscle stiffness, muscle pain, and weakness (in hip flexors, hip extensors, or long flexors of the fingers) ,, ."
+      },
+      {
+        "src": "S7",
+        "quote": "The muscles primarily affected by the condition tend to be those closer to the body (proximal muscles)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Proximal myotonic myopathy, also called myotonic dystrophy type 2, is a rare condition that affects multiple body systems. It is caused by a change in the cellular nucleic acid-binding protein gene and is passed from parent to child in an autosomal dominant pattern. This form usually starts later in life and does not have a severe form present at birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Myotonic dystrophy type 2 (DM2), also known as proximal myotonic myopathy, is a rare, multi-systemic disease similar to but distinct from myotonic dystrophy type-1 (DM1)."
+        },
+        {
+          "src": "S2",
+          "quote": "The gene defect in DM2 is an unstable CCTG repeat expansion in the cellular nucleic acid-binding protein gene (cellular nucleic acid-binding protein—formerly known as ZNF9 gene)."
+        },
+        {
+          "src": "S2",
+          "quote": "Like DM1, DM2 has an autosomal dominant inheritance pattern and expansion lengths of 75 repeats or longer are considered pathogenic."
+        },
+        {
+          "src": "S2",
+          "quote": "DM2 has a later onset, usually milder phenotype, and lacks the severe congenital form seen in DM1."
+        }
+      ]
+    },
+    {
+      "text": "The condition is thought to be caused by a toxic effect of abnormal RNA that builds up in muscle cells. The exact cause of the genetic change is not yet known.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The molecular pathomechanism leading to the manifestations of myotonic dystrophy type 2 is felt to be similar to that in myotonic dystrophy type 1 and relates to a toxic effect of the abnormally expanded RNA that accumulates in the muscle nuclei ."
+        },
+        {
+          "src": "S3",
+          "quote": "The cause for the unstable expansion is unknown."
+        }
+      ]
+    },
+    {
+      "text": "Research is ongoing to develop new treatments. Some studies are looking at how the condition affects different people, as symptoms can vary widely even within the same family. Registries are being used to collect information from people with the condition to help researchers learn more.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Symptom severity widely varies among patients, even within members of the same family."
+        },
+        {
+          "src": "S21",
+          "quote": "The Myotonic Dystrophy Family Registry (MDFR) is an online, patient-entered database that collects information on myotonic dystrophy (DM) to aid researchers in developing new, effective treatments and help identify participants for research studies and clinical trials."
+        },
+        {
+          "src": "S3",
+          "quote": "The natural history of myotonic dystrophy type 2 remains to be fully defined, but present information indicates that most patients have a normal lifespan."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Symptoms in DM2 patients usually begin in the third to fifth decades of life."
+        }
+      ],
+      "value": "third to fifth decades of life"
+    },
+    {
+      "text": "How it is passed on",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "A common early sign",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Posterior subscapular cataract before 50 years of age is a characteristic feature of myotonic dystrophy type 2, and early onset cataract can be a presenting feature of the disease, preceding all other symptoms ."
+        }
+      ],
+      "value": "Cataracts"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Breathing problems can become serious, especially if the muscles used for breathing become weak. A person should seek help if they have trouble breathing, a weak cough, or frequent chest infections.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Some DM2 patients have significant breathing problems that can result from muscle weakness of the diaphragm, abdominal and intercostal muscles, and myotonia of these muscles, leading to poor ventilatory force and resulting in low blood oxygen and elevated blood carbon dioxide levels."
+        },
+        {
+          "src": "S2",
+          "quote": "Refer DM2 patients with respiratory symptoms including ineffective cough (normal peak expiratory cough flow rate is >270 L/min), respiratory insufficiency, recurrent pulmonary infections, prominent snoring, and maximal inspiratory pressure <60 cmH 2 O or forced vital capacity values of 50% less than predicted normal values to a pulmonologist knowledgeable in neuromuscular disorders."
+        }
+      ],
+      "sign": "Trouble breathing, a weak cough, or frequent chest infections"
+    }
+  ],
+  "how": [
+    {
+      "text": "In DM2, a part of the CNBP gene repeats more often than normal. This gene was once called ZNF9.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The gene defect in DM2 is an unstable CCTG repeat expansion in the cellular nucleic acid-binding protein gene (cellular nucleic acid-binding protein—formerly known as ZNF9 gene)."
+        }
+      ]
+    },
+    {
+      "text": "This change leads to the build-up of abnormal RNA in the nuclei of muscle cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The molecular pathomechanism leading to the manifestations of myotonic dystrophy type 2 is felt to be similar to that in myotonic dystrophy type 1 and relates to a toxic effect of the abnormally expanded RNA that accumulates in the muscle nuclei ."
+        }
+      ]
+    },
+    {
+      "text": "The abnormal RNA interferes with how cells work.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is now clear that the gain-of-function RNA mechanism is the predominant cause of myotonic dystrophy pathogenesis in which the CUG and CCUG repeats alter cellular function of several RNA-binding proteins."
+        }
+      ]
+    },
+    {
+      "text": "The condition can cause muscle weakness, stiffness, and pain, as well as problems in the eyes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Myotonic dystrophy type 2 typically presents in adulthood and has variable manifestations such as early onset cataracts (less than 50 years of age), various grip myotonias, thigh muscle stiffness, muscle pain, and weakness (in hip flexors, hip extensors, or long flexors of the fingers) ,, ."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In childhood, the condition is very rare. There is no evidence of a form that is present at birth or in childhood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "No congenital or infantile cases have been reported."
+        },
+        {
+          "src": "S3",
+          "quote": "At present, there is no evidence of a congenital or childhood form of myotonic dystrophy type 2 ."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Symptoms usually begin in early to middle adulthood, often between the ages of 20 and 50. The first signs are often muscle pain, weakness, or stiffness, but cataracts can sometimes appear first.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Symptoms in DM2 patients usually begin in the third to fifth decades of life."
+        },
+        {
+          "src": "S3",
+          "quote": "These complaints often appear between 20 and 50 years of age."
+        },
+        {
+          "src": "S3",
+          "quote": "Myotonic dystrophy type 2 typically presents in adulthood and has variable manifestations such as early onset cataracts (less than 50 years of age), various grip myotonias, thigh muscle stiffness, muscle pain, and weakness (in hip flexors, hip extensors, or long flexors of the fingers) ,, ."
+        },
+        {
+          "src": "S3",
+          "quote": "Posterior subscapular cataract before 50 years of age is a characteristic feature of myotonic dystrophy type 2, and early onset cataract can be a presenting feature of the disease, preceding all other symptoms ."
+        }
+      ],
+      "age": "Adulthood (20s-50s)",
+      "title": "Adulthood (20s-50s)"
+    },
+    {
+      "text": "As a person gets older, the muscle symptoms can slowly get worse, and more problems in other parts of the body may develop.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Age-dependent worsening of muscular symptoms and an increase of the multi-systemic complications has been observed."
+        }
+      ],
+      "age": "Later adulthood",
+      "title": "Later adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main features are weakness of the muscles, especially those in the hips and neck. Muscles can also be stiff and slow to relax after a movement, a problem called myotonia. Muscle pain is also very common.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Initial weakness is in proximal hip girdle and neck (flexors > extensors) muscles."
+        },
+        {
+          "src": "S2",
+          "quote": "Myotonia—a sustained muscle contraction and difficulty in relaxing muscles—may occur and be symptomatic in DM2 patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Pain is a common as well as a highly relevant problem for many patients with myotonic dystrophy type 2, with an estimated lifetime prevalence of 76% and a negative effect on quality of life ."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "Clouding of the lens of the eye, called a cataract, is very common and can happen at a young age. Some people may also have drooping of the eyelids.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Posterior subscapular cataract before 50 years of age is a characteristic feature of myotonic dystrophy type 2, and early onset cataract can be a presenting feature of the disease, preceding all other symptoms ."
+        },
+        {
+          "src": "S2",
+          "quote": "Major and clinically relevant eye manifestations in DM2 can include the following: cataracts, eyelid ptosis and incomplete eyelid closure, retinal changes and changes in intraocular pressure."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The heart's electrical system can be affected. This can happen without any symptoms. The heart muscle itself can also be affected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "DM2-related cardiac pathophysiology, although affecting all myocardial tissues, preferentially targets the cardiac conduction system."
+        },
+        {
+          "src": "S2",
+          "quote": "Significant cardiac involvement that subsequently leads to adverse cardiac events is often asymptomatic."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Some people may have problems with thinking, memory, or attention. Sleep problems, including trouble breathing during sleep, are also common.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The most commonly reported specific cognitive symptoms in DM2 are dysexecutive syndrome, visuospatial and memory impairments."
+        },
+        {
+          "src": "S5",
+          "quote": "Although DM2 has been poorly evaluated, the most relevant sleep disorders are sleep-disordered breathing (SDB) (37.5-66.7%) and restless legs syndrome (RLS) (50-60%)."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "Problems with swallowing, constipation, and pain in the abdomen can occur. The muscles of the gut may not work properly, which can lead to a build-up of food in the intestines.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ask about problems with chewing, swallowing, drooling, reflux, bloating, abdominal pain, bowel movement frequency and characteristics, diarrhea, and incontinence."
+        },
+        {
+          "src": "S2",
+          "quote": "DM2 patients are at risk for pseudo-obstruction and experience other problems that may cause actual obstruction of small or large intestine, including endometriosis, acute gallbladder inflammation, ruptured ovarian cysts, and sigmoid volvulus."
+        }
+      ],
+      "part": "Digestive system",
+      "name": "Digestive system"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A test of the heart's electrical activity, called an ECG, should be done at diagnosis and then every year. If there are any problems, a person should be seen by a heart specialist.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At diagnosis, check for cardiac symptoms, perform a 12-lead ECG, and consider a 24-hour Holter ECG."
+        },
+        {
+          "src": "S2",
+          "quote": "Refer patients with cardiac symptoms, abnormal annual 12-lead ECG indicative of cardiac involvement, and patients older than 40 years without previous cardiac evaluation to a cardiologist for further evaluation."
+        }
+      ],
+      "organ": "Heart",
+      "test": "ECG",
+      "who": "All people with the condition",
+      "start": "At diagnosis",
+      "repeat": "Annually"
+    },
+    {
+      "text": "Tests to check how well the lungs are working should be done every two years for people who have no symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In asymptomatic patients, a pulmonary function assessment every 2 years is recommended."
+        }
+      ],
+      "organ": "Lungs",
+      "test": "Pulmonary function assessment",
+      "who": "People with no symptoms",
+      "start": "",
+      "repeat": "Every 2 years"
+    },
+    {
+      "text": "Blood tests to check for diabetes should be done every year. This includes checking the level of sugar in the blood and a test called HbA1c.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "request serial measurement of HbA1c and fasting plasma glucose annually and coordinate care with diabetes specialist as necessary."
+        }
+      ],
+      "organ": "Metabolism",
+      "test": "Blood glucose and HbA1c",
+      "who": "All people with the condition",
+      "start": "",
+      "repeat": "Annually"
+    },
+    {
+      "text": "Blood tests to check the thyroid gland should be done at diagnosis and then at least every three years. More frequent tests may be needed if there are symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Request thyroid-stimulating hormone (TSH) and circulating thyroid hormone (TSH and Free T4) level tests at baseline and at least every 3 years; more frequently if indicated."
+        }
+      ],
+      "organ": "Thyroid",
+      "test": "Thyroid blood tests",
+      "who": "All people with the condition",
+      "start": "At diagnosis",
+      "repeat": "At least every 3 years"
+    },
+    {
+      "text": "Blood tests to check cholesterol levels should be done at diagnosis and then every three years. More frequent tests may be needed if the levels are high.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Test for hyperlipidemia using serum blood lipid levels at baseline and every 3 years; more frequently if indicated."
+        }
+      ],
+      "organ": "Metabolism",
+      "test": "Blood lipid levels",
+      "who": "All people with the condition",
+      "start": "At diagnosis",
+      "repeat": "Every 3 years"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A blood test can confirm the diagnosis by looking for the extra repeats in the CNBP gene. Older tests may have missed the change in up to 20% of people with the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The gold standard for establishing the diagnosis of myotonic dystrophy type 2/proximal myotonic myopathy is to demonstrate the presence of abnormal CCTG repeats in the 3q21 zinc finger protein 9 (ZNF9/CNBP) gene involved with myotonic dystrophy type 2."
+        },
+        {
+          "src": "S3",
+          "quote": "Leucocyte DNA testing is also available for myotonic dystrophy type 2, but previous DNA analysis for diagnosing myotonic dystrophy type 2 and proximal myotonic myopathy may have missed as many as 20% of affected individuals ."
+        }
+      ]
+    },
+    {
+      "text": "A test of the electrical activity of the muscles, called an electromyogram, can show the muscle stiffness (myotonia) that is a feature of the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Myotonia may appear only on electromyographic testing after examination of several muscles , ."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be hard to diagnose because the symptoms can be non-specific and can be mistaken for other, more common conditions like fibromyalgia. This can lead to a long delay before the correct diagnosis is made.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Diagnostic delay in DM2 is due not only to the heterogeneous phenotype and the aspecific onset but also to the unfamiliarity with the disorder by most clinicians."
+        },
+        {
+          "src": "S12",
+          "quote": "After noting that several of our mutation-positive DM2 patients had a previous diagnosis of FM, suggesting that DM2 may be misdiagnosed as FM, we invited 90 randomly selected patients diagnosed as having FM to undergo genetic testing for DM2."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is a similar condition, but it affects the muscles at the ends of the arms and legs more than the muscles near the body, and can have a severe form present at birth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Phenotypes of DM1 and DM2 are similar, but there are some important differences, including the presence or absence of congenital form, muscles primarily affected (distal vs proximal), involved muscle fiber types (type 1 vs type 2 fibers), and some associated multisystemic phenotypes."
+        },
+        {
+          "src": "S2",
+          "quote": "Myotonic dystrophy type 2 (DM2), also known as proximal myotonic myopathy, is a rare, multi-systemic disease similar to but distinct from myotonic dystrophy type-1 (DM1)."
+        },
+        {
+          "src": "S2",
+          "quote": "DM2 has a later onset, usually milder phenotype, and lacks the severe congenital form seen in DM1."
+        }
+      ],
+      "name": "Myotonic dystrophy type 1"
+    },
+    {
+      "text": "Because the symptoms are similar, some people with proximal myotonic myopathy have been given a diagnosis of fibromyalgia first. A genetic test can confirm the diagnosis of proximal myotonic myopathy.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "After noting that several of our mutation-positive DM2 patients had a previous diagnosis of FM, suggesting that DM2 may be misdiagnosed as FM, we invited 90 randomly selected patients diagnosed as having FM to undergo genetic testing for DM2."
+        },
+        {
+          "src": "S12",
+          "quote": "Of the 63 patients who agreed to participate, 2 (3.2%) tested positive for the DM2 mutation."
+        }
+      ],
+      "name": "Fibromyalgia"
+    },
+    {
+      "text": "In some people, the symptoms of this condition can be very mild and may be mistaken for the normal changes that happen to muscles as a person gets older.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "clinical presentation comprises a continuum ranging from early adult-onset severe forms to very late-onset mild forms that are difficult to differentiate from normal aging."
+        }
+      ],
+      "name": "Normal aging"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Mexiletine is a medicine that can be used to treat the muscle stiffness (myotonia) in the hands. It needs to be used with careful checks of the heart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mexiletine may be considered in select patients for myotonia treatment of the hands with appropriate cardiac monitoring."
+        }
+      ],
+      "name": "Mexiletine",
+      "use": "To treat muscle stiffness (myotonia)",
+      "watch": "Needs cardiac monitoring",
+      "standing": "In use"
+    },
+    {
+      "text": "Painkillers, such as ibuprofen, can be used to help with muscle pain. Other treatments like massage, heat, or ice can also be tried. For some people, stronger painkillers may be needed if the pain is severe.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treat with conventional pain medications, which may be useful in treating the painful aspects of myotonic dystrophy (e.g., Ibuprofen)."
+        },
+        {
+          "src": "S2",
+          "quote": "Other remedies, such as massage, nerve blocks, heat/ice, or chiropractic can be used."
+        },
+        {
+          "src": "S3",
+          "quote": "However, others with severe pain may require opiates on a regular basis to obtain relief."
+        }
+      ],
+      "name": "Painkillers",
+      "use": "To treat muscle pain",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Exercise can help with muscle weakness. It is important to get a check of the heart before starting a new exercise routine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treat with moderate- or low-intensity aerobic and resistance exercise, orthoses, or braces."
+        },
+        {
+          "src": "S2",
+          "quote": "It is advised to obtain a cardiac evaluation before starting a new exercise routine."
+        }
+      ],
+      "name": "Exercise",
+      "use": "To help with muscle weakness",
+      "watch": "Get a heart check before starting a new routine",
+      "standing": "In use"
+    },
+    {
+      "text": "Creatine is a supplement that has been studied for this condition. In a small study, it did not show a clear benefit in improving muscle strength.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The efficacy and safety of creatine monohydrate (Cr) in patients with myotonic dystrophy type 2/proximal myotonic myopathy were studied in a small placebo-controlled double-blind trial."
+        },
+        {
+          "src": "S15",
+          "quote": "After 3 months, there were no significant differences of muscle strength as assessed by hand-held dynamometry, testing of maximum grip strength, Medical Research Council scoring, and the Neuromuscular Symptom Score between the two groups."
+        }
+      ],
+      "name": "Creatine",
+      "use": "To improve muscle strength",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "There is no medicine that can cure this condition. Treatment focuses on managing the different symptoms and preventing complications. New treatments are being researched.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A causal therapy is not yet available; however, prompt, appropriate symptomatic treatments are essential to limit disease-related complications."
+        },
+        {
+          "src": "S3",
+          "quote": "Gene therapy for myotonic dystrophy type 1 and myotonic dystrophy type 2 appears to be very close and the near future is an exciting time for clinicians and patients."
+        }
+      ],
+      "name": "No cure available",
+      "use": "N/A",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Scooters and wheelchairs are supportive aids that may be needed, though the need for them is less than in myotonic dystrophy type 1.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In general, the management of myotonic dystrophy type 2 is similar to myotonic dystrophy type 1, but there is less need for supportive care like bracing, scooters, or wheelchairs."
+        }
+      ],
+      "name": "Mobility aids",
+      "use": "Supportive care for muscle weakness",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is passed on in an autosomal dominant way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S2",
+          "quote": "Like DM1, DM2 has an autosomal dominant inheritance pattern and expansion lengths of 75 repeats or longer are considered pathogenic."
+        }
+      ],
+      "q": "How is it passed on in the family?"
+    },
+    {
+      "text": "The severity of the condition can vary a lot, even between people in the same family. One person may have very mild symptoms, while another may have more significant problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Symptom severity widely varies among patients, even within members of the same family."
+        }
+      ],
+      "q": "Will my child be as affected as me?"
+    },
+    {
+      "text": "Genetic testing can be done during pregnancy or before a pregnancy starts, using IVF, to see if a baby has inherited the changed gene. This can help families make informed choices.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prenatal and preimplantation genetic diagnosis can allow for termination of the pregnancy or selective implantation of unaffected embryos if desired."
+        }
+      ],
+      "q": "What are our options if we want to have a baby?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Muscle weakness can make it hard to do some jobs or everyday tasks, like climbing stairs or standing up from a chair.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Impacts to employment and activities of daily living occur because of the proximal and axial muscle weakness (e.g., climbing stairs and standing up from the floor) "
+        }
+      ],
+      "title": "Work and daily life"
+    },
+    {
+      "text": "For women with this condition, pregnancy can sometimes make muscle stiffness and weakness worse. In some cases, symptoms may first appear during pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The effects of DM2 on both smooth and striated muscle can complicate pregnancy, labor and delivery, and increase myotonia."
+        },
+        {
+          "src": "S13",
+          "quote": "Nine women (21%) had the first symptoms during pregnancy and worsening in subsequent pregnancies."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Some people with this condition may have problems with their mood, such as feeling anxious. They may also have trouble with thinking or memory.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Advise patients that DM2 is also a “brain disorder” that can involve cognitive deficits and changes in cognition over time."
+        },
+        {
+          "src": "S3",
+          "quote": "In a study aimed to analyze personality patterns in a cohort of myotonic dystrophy type 1 and type 2 patients, no significant personality impairments have been observed in patients with myotonic dystrophy type 2, and the most common clinical symptoms observed in these patients were anxiety and somatization ."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Trouble sleeping is common. This can be due to restless legs or problems with breathing during sleep. A doctor can check for these problems and suggest treatments, such as a machine that helps with breathing at night.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although DM2 has been poorly evaluated, the most relevant sleep disorders are sleep-disordered breathing (SDB) (37.5-66.7%) and restless legs syndrome (RLS) (50-60%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Some patients will eventually require nighttime ventilator support."
+        }
+      ],
+      "title": "Sleep"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the condition more common in women?",
+      "a": {
+        "text": "One study found that women had more severe symptoms than men, including more frequent muscle weakness and a greater need for walking aids.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Females seem to be more severely affected than men as they show more frequently muscle weakness, multisystem involvement, and need of using walking aids."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another study found that men were more likely to have certain symptoms, such as snoring and higher blood sugar.",
+        "evidence": [
+          {
+            "src": "S18",
+            "quote": "Male subjects more frequently had snoring, baldness, sterility, polyneuropathy, lower HDL and higher glycaemia, while waddling gait and increased muscle reflexes were more common in females."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What are the main symptoms I should watch for in the early stages?",
+        "What tests do I need to have to check my heart and lungs?",
+        "Who else should be involved in my care team?"
+      ]
+    },
+    {
+      "when": "For day-to-day living",
+      "qs": [
+        "What kind of exercise is safe for me to do?",
+        "How can I manage my muscle pain and stiffness?",
+        "What changes might I need to make at work or at home?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the chances of my children inheriting this condition?",
+        "What are the options for genetic testing for my partner and me?",
+        "How will this condition affect me as I get older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the genetic change that leads to this condition is not known.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The cause for the unstable expansion is unknown."
+        }
+      ]
+    },
+    {
+      "text": "The long-term course of the condition is not fully understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The natural history of myotonic dystrophy type 2 remains to be fully defined, but present information indicates that most patients have a normal lifespan."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how the nervous system is affected by the condition, and how it interacts with the muscle problems.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "While most of these insights have originated from clinical observations, comprehensive studies to examine the nervous system’s contribution to pathology and the interplay between neuronal and muscular degeneration have not been elucidated yet."
+        }
+      ]
+    }
+  ]
+}

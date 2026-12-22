@@ -1,0 +1,475 @@
+{
+  "orpha": "623789",
+  "slug": "body-integrity-dysphoria",
+  "name": "Body integrity dysphoria",
+  "synonyms": [
+    "BID",
+    "BIID",
+    "Body integrity identity disorder"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:623789",
+      "url": "https://www.orpha.net/en/disease/detail/623789",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kasten 2025: Body Integrity Dysphoria (BID): Survey of Experts and Development of a Diagnostic Guideline",
+      "url": "https://doi.org/10.3390/medsci13010026",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Chakraborty 2021: Could Brain-Computer Interface Be a New Therapeutic Approach for Body Integrity Dysphoria?",
+      "url": "https://doi.org/10.3389/fnhum.2021.699830",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Ho 2022: Not my body, not my pain? Pain perception and placebo analgesia in individuals with body integrity dysphoria",
+      "url": "https://doi.org/10.1016/j.cortex.2022.03.023",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Ho 2026: Behavioral and neural effects of virtual embodiment in individuals with Body Integrity Dysphoria",
+      "url": "https://doi.org/10.1016/j.jpsychires.2025.11.024",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Body integrity dysphoria is a rare condition where a person feels a strong, persistent need to be physically disabled. It has an onset by early adolescence and can cause persistent discomfort or intense feelings of inappropriateness.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "ICD-11 6C21: Body integrity dysphoria is characterized by an intense and persistent desire to become physically disabled in a significant way (e.g., major limb amputee, paraplegic, blind), with onset by early adolescence accompanied by persistent discomfort, or intense feelings of inappropriateness concerning current non-disabled body configuration."
+      },
+      {
+        "src": "S1",
+        "quote": "How common: Point prevalence, Worldwide: 1-9 / 1 000 000."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Body integrity dysphoria (BID) is included in the ICD-11. It is defined by an intense and persistent desire to become physically disabled, such as becoming a major limb amputee or paraplegic. The condition typically has an onset by early adolescence and is accompanied by persistent discomfort or intense feelings of inappropriateness concerning the current non-disabled body configuration.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Despite many unanswered questions, this condition is included in the International Classification of Diseases ICD-11, as follows: ICD-11 6C21: Body integrity dysphoria is characterized by an intense and persistent desire to become physically disabled in a significant way (e.g., major limb amputee, paraplegic, blind), with onset by early adolescence accompanied by persistent discomfort, or intense feelings of inappropriateness concerning current non-disabled body configuration."
+        }
+      ]
+    },
+    {
+      "text": "The wish to have a limb removed is most often about the left leg. However, other body parts can also be involved. People with BID have times when a body part does not feel like it belongs to them. To make their sense of body identity more real, many affected people act out their wish. They use aids such as crutches or a wheelchair to create a feeling of impairment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The desire for amputation is mostly focused on the left leg, but in principle many other parts of the body can be affected."
+        },
+        {
+          "src": "S2",
+          "quote": "Patients with BID have phases where they feel that a part of their body is not really their own."
+        },
+        {
+          "src": "S2",
+          "quote": "In order to make the feeling of identity with one’s own body tangible, many affected people simulate their wish. They try to create the feeling of impairment by resorting to aids such as crutches or a wheelchair."
+        }
+      ]
+    },
+    {
+      "text": "Neuroimaging studies suggest that BID is associated with reduced functional connectivity in areas such as the right superior parietal lobule and the primary sensorimotor area of the unwanted limb.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The primary sensorimotor area of the to-be-removed leg and the right superior parietal lobule were less functionally connected to the other brain structures."
+        },
+        {
+          "src": "S3",
+          "quote": "found reduced functional connectivity between the primary sensorimotor area (S1) of the disowned leg and the rest of the brain, and the rSPL with the rest of the brain."
+        }
+      ]
+    },
+    {
+      "text": "Treatment options for BID are limited. Medications and psychotherapy have been shown to be largely ineffective. Amputation of the rejected limb seems to be the only truly satisfying solution, but it is generally not performed by physicians. Newer approaches, such as virtual reality, are being explored as non-invasive alternatives.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment methods involving medications, psychotherapy, and vestibular stimulation have proven largely ineffective."
+        },
+        {
+          "src": "S3",
+          "quote": "The only truly satisfying solution for BID sufferers seems to be the amputation of the rejected limb."
+        },
+        {
+          "src": "S3",
+          "quote": "In most countries, this course of action will not be considered by physicians and is strictly illegal, knowing that it renders the individual with a new and unnecessary lifelong physical disability."
+        },
+        {
+          "src": "S5",
+          "quote": "VR holds potential as a non-invasive tool for exploring body representation and could further provide therapeutic benefits for individuals with BID."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "BID is typically manifested early. In almost all affected individuals, it occurs between the ages of four and twelve, becomes more severe during puberty and becomes more permanent with age."
+        }
+      ],
+      "value": "4 to 12 years"
+    },
+    {
+      "text": "Most common desire",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The desire for amputation is mostly focused on the left leg, but in principle many other parts of the body can be affected."
+        }
+      ],
+      "value": "Left leg amputation"
+    },
+    {
+      "text": "Gender difference",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is striking that men are affected significantly more often than women; something which is also the case with gender dysphoria."
+        }
+      ],
+      "value": "More common in men"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The cause is probably a malfunction of the somatosensory system in the brain. This is presumably present from birth. It causes a fundamental mismatch between the mental body and the real body.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The cause is probably a (presumably congenital) malfunction of the somatosensory system in the brain, which—similar to gender dysphoria—causes a fundamental discrepancy between the mental and real body."
+        }
+      ]
+    },
+    {
+      "text": "People with BID have times when a body part does not feel like it belongs to them. This is usually a leg or an arm.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with BID have phases where they feel that a part of their body is not really their own. Usually, this is a leg or an arm."
+        }
+      ]
+    },
+    {
+      "text": "The wish for a disability is felt as an unwanted thought. It is present in most everyday situations. The question always stays in the background of their thoughts: How would I do that now if I were disabled?",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The desire for a disability is experienced as an intrusive thought that is present in most everyday situations, and the question always hovers in the background of thoughts: How would I do that now if I were disabled?"
+        }
+      ]
+    },
+    {
+      "text": "Many affected people simulate their wish to make the feeling of identity with their own body tangible, using aids such as crutches or a wheelchair.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In order to make the feeling of identity with one’s own body tangible, many affected people simulate their wish. They try to create the feeling of impairment by resorting to aids such as crutches or a wheelchair."
+        }
+      ]
+    },
+    {
+      "text": "The condition can lead to significant suffering and interference with daily life, work, and social functioning.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The desire to become physically disabled results in harmful consequences, as manifested by either the preoccupation with the desire (including time spent pretending to be disabled) significantly interfering with productivity, with leisure activities, or with social functioning"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Early childhood (4-12 years): The condition typically begins.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "BID is typically manifested early. In almost all affected individuals, it occurs between the ages of four and twelve, becomes more severe during puberty and becomes more permanent with age."
+        }
+      ],
+      "age": "4-12 years",
+      "title": "Early childhood"
+    },
+    {
+      "text": "The condition often becomes more severe during this period.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "BID is typically manifested early. In almost all affected individuals, it occurs between the ages of four and twelve, becomes more severe during puberty and becomes more permanent with age."
+        }
+      ],
+      "age": "Puberty",
+      "title": "Puberty"
+    },
+    {
+      "text": "In adults, the condition tends to become more fixed as people get older. Many people with body integrity dysphoria have a higher level of education than average and work in management roles.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "BID is typically manifested early. In almost all affected individuals, it occurs between the ages of four and twelve, becomes more severe during puberty and becomes more permanent with age."
+        },
+        {
+          "src": "S2",
+          "quote": "People with BID often have an above-average level of education, they mostly work in management positions and are very successful and busy in everyday life."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Neuroimaging studies show reduced connectivity in areas like the right superior parietal lobule and primary sensorimotor cortex.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The primary sensorimotor area of the to-be-removed leg and the right superior parietal lobule were less functionally connected to the other brain structures."
+        },
+        {
+          "src": "S3",
+          "quote": "found reduced functional connectivity between the primary sensorimotor area (S1) of the disowned leg and the rest of the brain, and the rSPL with the rest of the brain."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The condition most often affects the perception of a limb, usually the left leg, which the person feels is not their own or wants amputated.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The desire for amputation is mostly focused on the left leg, but in principle many other parts of the body can be affected."
+        }
+      ],
+      "part": "Limbs",
+      "name": "Limbs"
+    },
+    {
+      "text": "Studies show that pain perception and placebo analgesia are lower for the unwanted limb than for the desired limb.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Results show that pain perception and placebo efficacy were lower for the undesired than for the desired leg, demonstrating a potential link between a clinical disorder of body ownership, pain perception, and placebo analgesia."
+        }
+      ],
+      "part": "Pain perception",
+      "name": "Pain perception"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [
+    {
+      "text": "In this condition, the distress comes from believing a part of the body looks flawed to others, which causes shame.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The dysphoria experienced by individuals with BDD is derived from their concerns over how a part of their body physically appears to others. Specifically, individuals with BDD believe that some aspect of their physical appearance is defective and as such is a source of intense embarrassment, shame, and low self-esteem."
+        }
+      ],
+      "name": "Body dysmorphic disorder"
+    },
+    {
+      "text": "Both conditions involve a mismatch between the physical body and the body a person wants, with onset in early childhood or adolescence. However, body integrity dysphoria focuses on a limb or physical disability, while gender dysphoria focuses on gender identity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Both groups, i.e., those with gender dysphoria and body integrity dysphoria, begin to notice in early childhood that “something is wrong” with their bodies."
+        },
+        {
+          "src": "S3",
+          "quote": "Conducting a direct comparison between attitudes of those with BID and GD revealed that both share similar onset (early childhood or adolescence), discontent in the individual with their identity, perceived reduction of desire post-surgical intervention, or through mimicking of desired identity such as cross-dressing in Gender Dysphoria and pretending of disability by using wheelchairs or crutches in BID."
+        }
+      ],
+      "name": "Gender dysphoria"
+    },
+    {
+      "text": "This is a condition that develops after brain damage, where a person denies ownership of a limb, often the left one. In body integrity dysphoria, the person recognises the limb as part of their body, just not as they would like.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "SPP is an acquired condition in response to brain damage, typically of the right hemisphere, that typically also causes contralateral left limb paralysis."
+        },
+        {
+          "src": "S3",
+          "quote": "while BID individuals recognize the unwanted limb as part of their current but undesired body, SPP is a disownership disorder, primarily characterized by a positive component, reflecting a “distorted mental representation of reality” (, p. 589), that is the delusional misattribution of the paralyzed limb to someone else."
+        }
+      ],
+      "name": "Somatoparaphrenia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Psychotherapy has been shown to reduce psychological distress but can concurrently increase the individual's desire for amputation, likely due to intense focus on the topic with the therapist.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Psychotherapy has been shown to reduce psychological distress, but concurrently increase the individual’s desire for amputation, most likely as a result of intense focus and discussion on the topic of their BID with the therapist."
+        }
+      ],
+      "name": "Psychotherapy",
+      "use": "To reduce psychological distress",
+      "watch": "Can increase the desire for amputation.",
+      "standing": "In use"
+    },
+    {
+      "text": "Cognitive behavioral therapy has been rated negatively by experts on average, and one report found it reduced psychological distress but increased the desire for amputation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Do you think cognitive behavioral therapy could help those affected?"
+        },
+        {
+          "src": "S2",
+          "quote": "All psychotherapeutic methods were also rated negatively by the experts."
+        },
+        {
+          "src": "S3",
+          "quote": "Psychotherapy has been shown to reduce psychological distress, but concurrently increase the individual’s desire for amputation, most likely as a result of intense focus and discussion on the topic of their BID with the therapist."
+        }
+      ],
+      "name": "Cognitive Behavioral Therapy",
+      "use": "To reduce distress",
+      "watch": "Experts rated it negatively on average; one report found it reduced distress but increased the desire for amputation.",
+      "standing": "In use"
+    },
+    {
+      "text": "Experts did not think antidepressants would help on average. One report of 25 people with BID found that 12 had been given medicines, including antidepressants, neuroleptic drugs, and tranquilizers, but these did not improve their symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Do you think antidepressants could help those affected?"
+        },
+        {
+          "src": "S2",
+          "quote": "Medicinal treatment was rated rather negatively by the experts overall. Even the panacea of antidepressants received a mean value in the negative range."
+        },
+        {
+          "src": "S3",
+          "quote": "Another report with 25 BID patients found that 12 had been prescribed medications including antidepressants, neuroleptic drugs, and tranquilizers but with no positive effects on symptoms."
+        }
+      ],
+      "name": "Pharmacotherapy",
+      "use": "To treat BID symptoms",
+      "watch": "Experts rated it negatively on average; one report of 25 patients found no positive effects on symptoms.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "It is unknown how body integrity dysphoria is passed down in families. There seems to be a common basis for this identity disorder. It is probably largely present from birth and has physical and psychological causes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S2",
+          "quote": "There seems to be a common basis for this identity disorder, which is probably largely congenital and has organic and psychological causes."
+        }
+      ],
+      "q": "Is there a genetic component?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with body integrity dysphoria often have a higher level of education than average and work in management roles. They are described as very successful and busy in everyday life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "People with BID often have an above-average level of education, they mostly work in management positions and are very successful and busy in everyday life."
+        }
+      ],
+      "title": "Work and education"
+    },
+    {
+      "text": "The condition can interfere with social functioning, as the preoccupation with the desire to be disabled can make it difficult to form close relationships or engage in leisure activities.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The desire to become physically disabled results in harmful consequences, as manifested by either the preoccupation with the desire (including time spent pretending to be disabled) significantly interfering with productivity, with leisure activities, or with social functioning (e.g., person is unwilling to have a close relationships because it would make it difficult to pretend)"
+        }
+      ],
+      "title": "Social life"
+    },
+    {
+      "text": "People with body integrity dysphoria may engage in pretending behaviours, such as using crutches or a wheelchair, to simulate the desired disability. This can also lead to injury over time.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In order to make the feeling of identity with one’s own body tangible, many affected people simulate their wish. They try to create the feeling of impairment by resorting to aids such as crutches or a wheelchair."
+        },
+        {
+          "src": "S3",
+          "quote": "In the case of desired amputation, pretending behaviors such as daily binding up of the leg can also cause injury over extended periods of time."
+        }
+      ],
+      "title": "Coping behaviours"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "How can we be sure this is BID and not another condition like body dysmorphic disorder?",
+        "What tests or assessments are needed to rule out other mental or neurological disorders?",
+        "What is the typical course of BID, and how might it change over time?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the most effective ways to manage the distress caused by BID?",
+        "Are there any new treatments or therapies being researched that we could consider?",
+        "How can we support the person in their daily life while they are dealing with this condition?"
+      ]
+    },
+    {
+      "when": "Family and future",
+      "qs": [
+        "Is there a genetic component to BID, and could it affect other family members?",
+        "How can we talk to the person about their condition in a supportive way?",
+        "What resources or support groups are available for families dealing with BID?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of body integrity dysphoria is not fully understood, though it is thought to involve a malfunction of the somatosensory system in the brain. It is also unclear whether the brain changes seen in body integrity dysphoria are a cause or a consequence of the condition and the coping behaviours.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The cause is probably a (presumably congenital) malfunction of the somatosensory system in the brain, which—similar to gender dysphoria—causes a fundamental discrepancy between the mental and real body."
+        },
+        {
+          "src": "S3",
+          "quote": "it is also necessary to consider whether brain-related changes are a root cause of the disorder or an effect of the resultant coping behaviors."
+        }
+      ]
+    }
+  ]
+}

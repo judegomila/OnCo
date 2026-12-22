@@ -1,0 +1,550 @@
+{
+  "orpha": "200",
+  "slug": "isolated-corpus-callosum-agenesis",
+  "name": "Isolated corpus callosum agenesis",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:200",
+      "url": "https://www.orpha.net/en/disease/detail/200",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bernardes 2021: Neurodevelopmental Outcomes following Prenatal Diagnosis of Isolated Corpus Callosum Agenesis: A Systematic Review",
+      "url": "https://doi.org/10.1159/000512534",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "D'Antonio 2016: Outcomes Associated With Isolated Agenesis of the Corpus Callosum: A Meta-analysis",
+      "url": "https://doi.org/10.1542/peds.2016-0445",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Marsh 2018: DCC mutation update: Congenital mirror movements, isolated agenesis of the corpus callosum, and developmental split brain syndrome",
+      "url": "https://doi.org/10.1002/humu.23361",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Sileo 2021: Role of prenatal magnetic resonance imaging in fetuses with isolated agenesis of corpus callosum in the era of fetal neurosonography: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1111/aogs.13958",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Lanna 2022: Long-term outcome of consecutive case series of congenital isolated agenesis of corpus callosum",
+      "url": "https://doi.org/10.1002/uog.24898",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Guadarrama-Ortiz 2020: Isolated agenesis of the corpus callosum and normal general intelligence development during postnatal life: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s13256-020-2359-2",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Romaniello 2021: Long-term follow-up in a cohort of children with isolated corpus callosum agenesis at fetal MRI",
+      "url": "https://doi.org/10.1002/acn3.51484",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Isolated corpus callosum agenesis is a brain difference where the bridge connecting the two halves is missing, found before birth. Most children do well, but some develop mild disabilities later in childhood.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Fetuses with isolated corpus callosum agenesis (CCA) have a better prognosis than those with additional anomalies. However, unpredictable neurodevelopmental outcomes of truly isolated CCA make prenatal counseling a challenge."
+      },
+      {
+        "src": "S2",
+        "quote": "In this review, neurodevelopment was favorable in two-thirds of the cases, but mild disabilities emerged in older children."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The main challenge in prenatal counseling is that some children who appear to have 'isolated' agenesis of the corpus callosum on ultrasound may have additional brain anomalies found only on fetal MRI or after birth. A meta-analysis of 14 studies found that 10.9% of fetuses with isolated complete agenesis of the corpus callosum had additional anomalies detected by fetal MRI, and 4.3% had anomalies found postnatally. Cortical and posterior fossa anomalies were the most commonly missed on ultrasound.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Fourteen studies (798 fetuses) were included."
+        },
+        {
+          "src": "S5",
+          "quote": "In cases with isolated cACC, 10.9% (95% CI 4.1-20.6) and 4.3% (95% CI 1.4-8.8) additional anomalies were detected by fetal MRI and postnatally, respectively."
+        },
+        {
+          "src": "S5",
+          "quote": "Cortical and posterior fossa anomalies represented the most common anomalies missed at ultrasound with both cACC and pACC."
+        }
+      ]
+    },
+    {
+      "text": "A meta-analysis found that 4.81% of cases with complete agenesis of the corpus callosum had chromosomal anomalies. Some genetic syndromes, such as Mowat-Wilson and Vici syndrome, may only be diagnosed after birth. Additionally, mutations in the DCC gene can cause isolated agenesis of the corpus callosum, congenital mirror movements, or developmental split brain syndrome, though the exact mechanisms are not fully understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In cACC, chromosomal anomalies occurred in 4.81% (95% confidence interval [CI], 2.2-8.4) of the cases."
+        },
+        {
+          "src": "S6",
+          "quote": "two of which were diagnosed postnatally with a genetic syndrome (Mowat-Wilson syndrome and Vici syndrome) that would not have been diagnosed prenatally."
+        },
+        {
+          "src": "S4",
+          "quote": "Monoallelic, missense, and predicted loss-of-function DCC mutations cause congenital mirror movements, isolated agenesis of the corpus callosum (ACC), or both."
+        },
+        {
+          "src": "S4",
+          "quote": "Although the underlying molecular mechanisms leading to disease remain poorly understood, they are thought to stem from reduced or perturbed NTN1 signaling."
+        }
+      ]
+    },
+    {
+      "text": "Long-term follow-up is essential because subtle neurodevelopmental difficulties can emerge later, often in school age or adolescence. A case report highlighted that even children with normal intelligence in early childhood may develop neuropsychological deficits as cognitive demands increase. A study found that neurologic and neuropsychological impairment may become more evident only in the second decade of life. Early diagnosis and proper supportive therapy are essential.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "even in patients with no apparent deficits, subtle neuropsychological alterations may occur as the cognitive demand increases with age."
+        },
+        {
+          "src": "S8",
+          "quote": "children with prenatal diagnosis of isolated cACC may present with several degrees of neurologic and neuropsychological impairment which become more evident only in their second decade of life."
+        },
+        {
+          "src": "S2",
+          "quote": "Our study highlights the essential early diagnosis and proper supportive therapy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, United States: 1-9 / 100 000. Prevalence at birth, Hungary: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "How many children have normal development",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Neurodevelopmental outcome was reported to be normal in 83 children with a prenatal diagnosis of isolated CCA confirmed at birth within 128 completed assessments."
+        }
+      ],
+      "value": "83 of 128"
+    },
+    {
+      "text": "How many have additional brain anomalies found on MRI",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In cases with isolated cACC, 10.9% (95% CI 4.1-20.6) and 4.3% (95% CI 1.4-8.8) additional anomalies were detected by fetal MRI and postnatally, respectively."
+        }
+      ],
+      "value": "10.9%"
+    },
+    {
+      "text": "How many have chromosomal abnormalities",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In cACC, chromosomal anomalies occurred in 4.81% (95% confidence interval [CI], 2.2-8.4) of the cases."
+        }
+      ],
+      "value": "4.81%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Cortical and posterior fossa anomalies are the most common anomalies missed at ultrasound in fetuses with isolated agenesis of the corpus callosum. Some anomalies still go undetected prenatally, which should be stressed during parental counseling.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cortical and posterior fossa anomalies represented the most common anomalies missed at ultrasound with both cACC and pACC."
+        },
+        {
+          "src": "S5",
+          "quote": "However, some anomalies still go undetected prenatally and this should be stressed during parental counseling."
+        }
+      ]
+    },
+    {
+      "text": "Difficulties can become more apparent in school age or adolescence as cognitive demands increase.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "even in patients with no apparent deficits, subtle neuropsychological alterations may occur as the cognitive demand increases with age."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is detected on a pregnancy ultrasound or fetal MRI, usually between 21 and 34 weeks of gestation. Fetal MRI and genetic testing are offered to look for additional anomalies or chromosomal problems.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A total of 128 pregnancies with fetal CC malformation were identified (mean gestational age at diagnosis, 24.5 (range, 21-34) weeks), of which 53 cases were diagnosed prenatally with apparently isolated cACC."
+        },
+        {
+          "src": "S6",
+          "quote": "Fetal karyotype and comparative genomic hybridization microarray of amniotic fluid, in addition to fetal magnetic resonance imaging, were offered to all pregnant women with a diagnosis of fetal CC malformation."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Subtle neuropsychological difficulties may emerge as cognitive demands increase. Long-term follow-up is recommended to identify and support any emerging needs.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "children with prenatal diagnosis of isolated cACC may present with several degrees of neurologic and neuropsychological impairment which become more evident only in their second decade of life."
+        },
+        {
+          "src": "S6",
+          "quote": "long-term follow-up is recommended in all cases of congenital isolated cACC to recognize subtle neurodevelopmental disorders as early as possible."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence and beyond"
+    }
+  ],
+  "body": [
+    {
+      "text": "The corpus callosum, the main bridge between the brain's two halves, is missing. Some children may have subtle brain differences, such as colpocephaly (enlarged ventricles), found on brain MRI.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "At the age of 4, he was subjected to a control brain magnetic resonance imaging that showed total agenesis of the corpus callosum and colpocephaly."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Some children may have poor coordination, difficulty with fine motor skills (like writing or buttoning), or gross motor control (like running or jumping). A meta-analysis found that 4.40% had abnormal gross motor control and 10.98% had abnormal fine motor control.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "gross and fine motor control were abnormal in 4.40% (95% ci, 0.6-11.3) and 10.98% (95% ci, 4.1-20.6) of the cases, respectively"
+        }
+      ],
+      "part": "Movement",
+      "name": "Movement and coordination"
+    },
+    {
+      "text": "Some children may have delayed speech and language development or language impairment. A study found that 61% of children had deficits in language.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Language impairment: Occasional (29-5%)."
+        },
+        {
+          "src": "S8",
+          "quote": "Deficits in motor functions (58%), executive functions (37%), language (61%), memory abilities (58%), and academic performances (53%) were found."
+        }
+      ],
+      "part": "Speech",
+      "name": "Speech and language"
+    },
+    {
+      "text": "Some children may have specific learning disabilities, such as dyslexia or dysorthography, or short attention span. A meta-analysis found that 15.16% had abnormal cognitive status.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dyslexia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysorthography: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short attention span: Occasional (29-5%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Abnormal cognitive status occurred in 15.16% (95% CI, 6.9-25.9) of cases."
+        }
+      ],
+      "part": "Learning",
+      "name": "Learning and cognition"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Fetal MRI can find other brain problems that ultrasound might miss, such as differences in the brain surface and the back part of the brain. This supports the important role of fetal MRI in judging the outlook for these fetuses.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cortical and posterior fossa anomalies are among the most common anomalies detected exclusively at MRI, thus confirming the crucial role of fetal MRI in determining the prognosis of these fetuses."
+        }
+      ],
+      "organ": "Brain",
+      "test": "Fetal MRI",
+      "who": "Pregnant person",
+      "start": "During pregnancy",
+      "repeat": ""
+    },
+    {
+      "text": "Genetic testing, including karyotype and chromosomal microarray, is offered to look for chromosomal abnormalities.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Fetal karyotype and comparative genomic hybridization microarray of amniotic fluid, in addition to fetal magnetic resonance imaging, were offered to all pregnant women with a diagnosis of fetal CC malformation."
+        }
+      ],
+      "organ": "Genes",
+      "test": "Genetic testing",
+      "who": "Pregnant person",
+      "start": "During pregnancy",
+      "repeat": ""
+    },
+    {
+      "text": "After birth, children should have regular neurodevelopmental follow-up. This is important because subtle difficulties can emerge later in childhood or adolescence.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "long-term follow-up is recommended in all cases of congenital isolated cACC to recognize subtle neurodevelopmental disorders as early as possible."
+        }
+      ],
+      "organ": "Development",
+      "test": "Neurodevelopmental follow-up",
+      "who": "Child",
+      "start": "After birth",
+      "repeat": "Long-term, as recommended by the care team"
+    },
+    {
+      "text": "Brain MRI after birth may add important information to what was found before birth. This can greatly affect the final view of the outcome and guide clinical care and advice.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Postnatal MRI and detailed genetic analysis may add crucial information to prenatal data and substantially influence final judgment on the outcome and orient clinical management and counseling."
+        }
+      ],
+      "organ": "Brain",
+      "test": "Postnatal brain MRI",
+      "who": "Child",
+      "start": "After birth",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Cortical and posterior fossa anomalies are the most common anomalies missed on ultrasound in fetuses with isolated agenesis of the corpus callosum.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cortical and posterior fossa anomalies represented the most common anomalies missed at ultrasound with both cACC and pACC."
+        }
+      ]
+    },
+    {
+      "text": "A small number of children with isolated agenesis of the corpus callosum have chromosome problems. Changes in the DCC gene can also cause isolated agenesis of the corpus callosum.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In cACC, chromosomal anomalies occurred in 4.81% (95% confidence interval [CI], 2.2-8.4) of the cases."
+        },
+        {
+          "src": "S4",
+          "quote": "Monoallelic, missense, and predicted loss-of-function DCC mutations cause congenital mirror movements, isolated agenesis of the corpus callosum (ACC), or both."
+        }
+      ]
+    },
+    {
+      "text": "After birth, the diagnosis can be confirmed with brain imaging. Some children may have additional brain differences, such as colpocephaly (enlarged ventricles), found on postnatal MRI. A study found that 21% of children had additional findings on postnatal brain MRI, and these were associated with abnormal neurodevelopmental outcomes.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "At the age of 4, he was subjected to a control brain magnetic resonance imaging that showed total agenesis of the corpus callosum and colpocephaly."
+        },
+        {
+          "src": "S8",
+          "quote": "Additional findings (21%) were detected at postnatal brain MRI, and a significant association between additional findings at postnatal imaging and abnormal neurodevelopmental outcome was observed."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Isolated agenesis of the corpus callosum can be mistaken for other brain differences or genetic syndromes. For example, some children may have a genetic syndrome, such as Mowat-Wilson or Vici syndrome, that was not detected prenatally.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "two of which were diagnosed postnatally with a genetic syndrome (Mowat-Wilson syndrome and Vici syndrome) that would not have been diagnosed prenatally."
+        }
+      ],
+      "name": "Genetic syndromes"
+    },
+    {
+      "text": "Isolated agenesis of the corpus callosum can also be part of a group of conditions caused by DCC gene changes. These changes can cause congenital mirror movements, isolated agenesis of the corpus callosum, or developmental split brain syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Monoallelic, missense, and predicted loss-of-function DCC mutations cause congenital mirror movements, isolated agenesis of the corpus callosum (ACC), or both. Biallelic, predicted loss-of-function DCC mutations cause developmental split brain syndrome (DSBS)."
+        }
+      ],
+      "name": "DCC-related conditions"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Inheritance does not apply to isolated agenesis of the corpus callosum. Changes in the DCC gene can cause isolated agenesis of the corpus callosum, congenital mirror movements, or both.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S4",
+          "quote": "Monoallelic, missense, and predicted loss-of-function DCC mutations cause congenital mirror movements, isolated agenesis of the corpus callosum (ACC), or both."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some children may have specific learning disabilities, such as dyslexia, or short attention span.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dyslexia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short attention span: Occasional (29-5%)."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "Some children may have poor coordination.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Poor coordination: Occasional (29-5%)."
+        }
+      ],
+      "title": "Movement and play"
+    },
+    {
+      "text": "Some children may have behavioral difficulties.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Twenty-one percent of participants showed behavioral difficulties."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Subtle neuropsychological difficulties may emerge in adolescence as cognitive demands increase. Long-term follow-up is recommended to identify and support any emerging needs.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "children with prenatal diagnosis of isolated cACC may present with several degrees of neurologic and neuropsychological impairment which become more evident only in their second decade of life."
+        },
+        {
+          "src": "S6",
+          "quote": "long-term follow-up is recommended in all cases of congenital isolated cACC to recognize subtle neurodevelopmental disorders as early as possible."
+        }
+      ],
+      "title": "Getting older"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How common are additional brain anomalies found on fetal MRI?",
+      "a": {
+        "text": "A study that combined results from several studies found that, in fetuses with only complete agenesis of the corpus callosum, 10.9% had other problems found on fetal MRI, and 4.3% had other problems found after birth. Problems in the brain surface and the back part of the brain were the most common problems missed by ultrasound. This supports the important role of fetal MRI in judging the outlook for these fetuses.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "In cases with isolated cACC, 10.9% (95% CI 4.1-20.6) and 4.3% (95% CI 1.4-8.8) additional anomalies were detected by fetal MRI and postnatally, respectively."
+          },
+          {
+            "src": "S5",
+            "quote": "Cortical and posterior fossa anomalies are among the most common anomalies detected exclusively at MRI, thus confirming the crucial role of fetal MRI in determining the prognosis of these fetuses."
+          }
+        ]
+      },
+      "b": {
+        "text": "A study found that 21% of children had additional findings on postnatal brain MRI. This suggests that some anomalies may only be found after birth, even with fetal MRI.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "Additional findings (21%) were detected at postnatal brain MRI, and a significant association between additional findings at postnatal imaging and abnormal neurodevelopmental outcome was observed."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "During pregnancy",
+      "qs": [
+        "What does 'isolated' mean in my baby's case, and how sure are we that there are no other problems?",
+        "Should we have a fetal MRI to look for subtle brain differences that ultrasound might miss?",
+        "What genetic tests are recommended, and what would they tell us?"
+      ]
+    },
+    {
+      "when": "After birth",
+      "qs": [
+        "What should we watch for in the first few months, and when should we be concerned?",
+        "What kind of developmental follow-up is recommended, and how often should we have check-ups?",
+        "Should we have a postnatal brain MRI, and what would it show?"
+      ]
+    },
+    {
+      "when": "In school age",
+      "qs": [
+        "What kind of educational support might my child need, and how do we get it?",
+        "Should we have speech or occupational therapy, and how do we know if it's helping?",
+        "How often should we have neurodevelopmental assessments, and what do they look for?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "More research is needed to understand the long-term outcomes of children with isolated agenesis of the corpus callosum.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "large prospective studies are needed to ascertain the actual occurrence of neuropsychological morbidity of children with isolated ACC."
+        }
+      ]
+    },
+    {
+      "text": "The underlying molecular mechanisms that lead to isolated agenesis of the corpus callosum are poorly understood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although the underlying molecular mechanisms leading to disease remain poorly understood, they are thought to stem from reduced or perturbed NTN1 signaling."
+        }
+      ]
+    }
+  ]
+}

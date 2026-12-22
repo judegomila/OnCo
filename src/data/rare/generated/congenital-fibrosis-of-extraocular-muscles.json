@@ -1,0 +1,522 @@
+{
+  "orpha": "45358",
+  "slug": "congenital-fibrosis-of-extraocular-muscles",
+  "name": "Congenital fibrosis of extraocular muscles",
+  "synonyms": [
+    "FEOM"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:45358",
+      "url": "https://www.orpha.net/en/disease/detail/45358",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Tawfik 2013: Surgical management of hypotropia in congenital fibrosis of extraocular muscles (CFEOM) presented by pseudoptosis",
+      "url": "https://doi.org/10.2147/opth.s35557",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Chen 2023: Phenotype, genotype, and management of congenital fibrosis of extraocular muscles type 1 in 16 Chinese families",
+      "url": "https://doi.org/10.1007/s00417-022-05830-3",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Matalia 2017: Management of a case of divergent strabismus fixus secondary to a congenital fibrosis of extraocular muscles type 2",
+      "url": "https://doi.org/10.4103/ijo.ijo_377_17",
+      "kind": "guideline"
+    }
+  },
+  "tldr": {
+    "text": "Congenital fibrosis of extraocular muscles is a rare condition present from birth. It causes the muscles that move the eyes to become restricted, leading to limited eye movements and drooping eyelids.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Congenital fibrosis of the extraocular muscles (CFEOM) is a rare, congenital, and nonprogressive disorder with multiple extraocular muscle restrictions."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Neonatal."
+      },
+      {
+        "src": "S1",
+        "quote": "Ptosis: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital fibrosis of extraocular muscles (CFEOM) is a rare, nonprogressive condition where the muscles that move the eyes become tight and fibrous. It is classified into several types based on inheritance and clinical features, with types 1 and 3 typically inherited in an autosomal dominant pattern and type 2 in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CFEOM types 1 and 3 are AD with full penetrance and variable expressivity; CFEOM type 2 is autosomal recessive (AR)."
+        },
+        {
+          "src": "S2",
+          "quote": "Congenital fibrosis of the extraocular muscles (CFEOM) is a rare, congenital, and nonprogressive disorder with multiple extraocular muscle restrictions."
+        }
+      ]
+    },
+    {
+      "text": "The condition is caused by abnormal development of the nerves that supply the eye muscles, leading to secondary fibrosis of the muscles. It is part of a group of conditions known as congenital cranial dysinnervation disorders. Several genes are involved, including KIF21A, PHOX2A, and tubulin genes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This evidence suggests that the fibrotic changes in muscles are secondary to defective innervation of the muscles during development."
+        },
+        {
+          "src": "S2",
+          "quote": "The term “congenital cranial dysinnervation disorders” (CCDDs) was coined to refer to the innervation disorders of the extraocular muscles."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: PHOX2A, KIF21A, TUBA1A, TUBB2B, TUBB3, COL25A1."
+        }
+      ]
+    },
+    {
+      "text": "People with CFEOM types 1 and 2 have drooping eyelids on both sides. Their eye movements may be limited in different ways, both side to side and up and down. Type 2 can be worse. A test called a forced duction test can show the main sign of the disease: the eye cannot move away from the direction the affected muscle is meant to pull. Some people hold their chin up to see better. This happens in 79 to 30% of cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CFEOM types 1 and 2 have bilateral ptosis and variable degrees of restriction of horizontal and vertical eye movements, which may be more severe in type 2."
+        },
+        {
+          "src": "S2",
+          "quote": "The hallmark of CFEOM is reduced , movement of the eye away from the direction of action of the affected muscle, confirmed by FDT."
+        },
+        {
+          "src": "S1",
+          "quote": "Compensatory chin elevation: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Surgical management is challenging due to the restrictive nature of the condition. A stepwise approach is recommended, correcting strabismus before addressing ptosis. Surgery can properly manage the condition with the correct sequence of steps, but outcomes can be unpredictable.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CFEOM is challenging to treat for a number of reasons. First, because stepwise correction of strabismus should be performed before ptosis; second, surgery in CFEOM has unpredictable outcomes because of restrictive nature of the condition; third, the absence of Bell’s phenomenon in CFEOM increases risk of exposure keratopathy."
+        },
+        {
+          "src": "S2",
+          "quote": "CFEOM involving both ptosis and hypotropia could be properly managed with the correct sequence of surgical steps."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can help identify the specific type of CFEOM, which is important for family planning and understanding inheritance patterns. Germline mosaicism, where a parent carries the mutation in some but not all cells, can occur and may mimic recessive inheritance.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Germline Mosaicism was likely to be the cause of affected individuals with asymptomatic parents without KIF21A mutations presented in the eight families."
+        },
+        {
+          "src": "S3",
+          "quote": "As CFEOM1 and CFEOM3 were inherited in autosomal dominant patterns, whereas CFEOM2 was an autosomal recessive pattern, germline mosaicism of CFEOM1 could mimic the recessive inheritance of CFEOM2, which needs to be carefully investigated in genetic counseling and clinical diagnosis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe and the United Kingdom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 1 000 000. Point prevalence, United Kingdom: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "value": "Neonatal"
+    },
+    {
+      "text": "Main eye movement problem",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Strabismus: Very frequent (99-80%). Ptosis: Very frequent (99-80%). Impaired ocular adduction: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Restricted eye movements and drooping eyelids"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Not applicable."
+        }
+      ],
+      "value": "Autosomal dominant or recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Evidence suggests that the fibrotic changes in the muscles are secondary to defective innervation of the muscles during development.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This evidence suggests that the fibrotic changes in muscles are secondary to defective innervation of the muscles during development."
+        }
+      ]
+    },
+    {
+      "text": "The condition results in an absence of the superior division of the oculomotor nerve.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CFEOM results in an absence of superior division of the oculomotor nerve."
+        }
+      ]
+    },
+    {
+      "text": "In the affected eye, the main muscle that is damaged acts like a stiff, fibrous band. This makes the straight eye muscle lose its stretch.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the involved eye, the predominantly affected muscle behaves like a fibrous band causing a loss of elasticity for the rectus muscle."
+        }
+      ]
+    },
+    {
+      "text": "People with CFEOM types 1 and 2 have drooping eyelids on both sides. Their eye movements may be limited in different ways, both side to side and up and down.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CFEOM types 1 and 2 have bilateral ptosis and variable degrees of restriction of horizontal and vertical eye movements, which may be more severe in type 2."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition has a neonatal age of onset.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn"
+    },
+    {
+      "text": "Drooping eyelids are common in CFEOM type 1. Because of this, people may hold their chin up to see. They are also more likely to develop a lazy eye.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ptosis is a common symptom in CFEOM1 individuals; thus, the patients may have a compensatory chin up head positions and are more likely to develop amblyopia."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "The condition is nonprogressive, meaning the eye movements do not get worse over time.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Congenital fibrosis of the extraocular muscles (CFEOM) is a rare, congenital, and nonprogressive disorder with multiple extraocular muscle restrictions."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main features are restricted eye movements, drooping eyelids (ptosis), and eye misalignment (strabismus). The pupils may be slow to react to light.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Strabismus: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ptosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Impaired ocular adduction: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Slow pupillary light response: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Many people develop a compensatory head posture, such as holding the chin up. Torticollis (neck stiffness) is also an occasional feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Compensatory chin elevation: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Torticollis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Head and neck",
+      "name": "Head and neck"
+    },
+    {
+      "text": "Missing fingers (finger aplasia) may occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Finger aplasia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Hands",
+      "name": "Hands"
+    },
+    {
+      "text": "Some people may have underdeveloped parts of the brain or optic nerve, though this is not common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Optic nerve hypoplasia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Polymicrogyria: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on the clinical appearance of the eyes, including reduced movement of the eye away from the direction of the affected muscle. A forced duction test (FDT) confirms this restriction.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The hallmark of CFEOM is reduced , movement of the eye away from the direction of action of the affected muscle, confirmed by FDT."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing may help tell the different types of CFEOM apart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genetic evaluation of CFEOM may help to differentiate between types."
+        }
+      ]
+    },
+    {
+      "text": "In one study, all patients underwent magnetic resonance imaging (MRI) of the brain and orbits.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All patients underwent magnetic resonance imaging (MRI) of brain and orbits."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Myasthenia gravis is a condition that can look like CFEOM. A negative forced duction test can rule it out.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The excluded cases of negative FDT helped to discount eyes with similar conditions like myasthenia gravis, congenital third nerve palsy, double elevator palsy, and chronic progressive external ophthalmoplegia."
+        }
+      ],
+      "name": "Myasthenia gravis"
+    },
+    {
+      "text": "Congenital third nerve palsy is a condition that can look like CFEOM. A negative forced duction test can rule it out.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The excluded cases of negative FDT helped to discount eyes with similar conditions like myasthenia gravis, congenital third nerve palsy, double elevator palsy, and chronic progressive external ophthalmoplegia."
+        }
+      ],
+      "name": "Congenital third nerve palsy"
+    },
+    {
+      "text": "Duane syndrome can be confused with CFEOM. It is excluded if ptosis is present.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We included only eyes with ptosis to exclude differential diagnosis list cases like Brown, Mobius, and Duane syndromes."
+        }
+      ],
+      "name": "Duane syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to correct the position of the eyes (strabismus surgery) is used to manage the condition. A stepwise approach is recommended, correcting strabismus before ptosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CFEOM involving both ptosis and hypotropia could be properly managed with the correct sequence of surgical steps."
+        },
+        {
+          "src": "S2",
+          "quote": "CFEOM is challenging to treat for a number of reasons. First, because stepwise correction of strabismus should be performed before ptosis; second, surgery in CFEOM has unpredictable outcomes because of restrictive nature of the condition; third, the absence of Bell’s phenomenon in CFEOM increases risk of exposure keratopathy."
+        }
+      ],
+      "name": "Strabismus surgery",
+      "use": "To correct eye misalignment",
+      "watch": "Outcomes can be unpredictable due to the restrictive nature of the condition.",
+      "standing": "In use"
+    },
+    {
+      "text": "Genetic testing may help identify the specific type of CFEOM.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genetic evaluation of CFEOM may help to differentiate between types."
+        }
+      ],
+      "name": "Genetic testing",
+      "use": "To identify the type of CFEOM",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Eyelid surgery to lift the upper lid is not routine because it can raise the risk of the cornea drying out, especially when the eye does not roll up under the lid. In one small report of two people, a modified levator muscle complex suspension gave a good result without keratitis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ptosis surgery is not considered as a routine way for it may increase the risk of exposed keratitis in CFEOM1 patients, especially in those who without Bell’s phenomenon."
+        },
+        {
+          "src": "S3",
+          "quote": "Two girls received the modified levator muscle complex suspension, a novel surgical technique. Through the anterior approach, Müller's muscle was preserved, meanwhile, the upper tarsus was suspended to combined fascia sheath and levator muscle complex. After surgery, the two girls got an excellent prognosis without keratitis, and their chin-up symptoms improved as well, suggesting this novel approach might avoid keratitis and have high effectiveness in correcting eyelid abnormality."
+        }
+      ],
+      "name": "Ptosis surgery",
+      "use": "To lift a low upper eyelid",
+      "watch": "It is not routine because it can increase the risk of the cornea drying out, especially when the eye does not roll up under the lid",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "CFEOM can be inherited in an autosomal dominant or autosomal recessive pattern, depending on the type.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Not applicable."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Germline mosaicism can occur, where a parent does not have the condition but can pass it on to their child.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Germline Mosaicism was likely to be the cause of affected individuals with asymptomatic parents without KIF21A mutations presented in the eight families."
+        }
+      ],
+      "q": "Can a parent pass it on if they don't have it?"
+    },
+    {
+      "text": "Germline mosaicism has to be considered in genetic counseling.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The occurrence of germline mosaicism has to be taken into account in genetic counseling."
+        }
+      ],
+      "q": "What are the chances for future children?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with CFEOM type 1 are more likely to develop lazy eye.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ptosis is a common symptom in CFEOM1 individuals; thus, the patients may have a compensatory chin up head positions and are more likely to develop amblyopia."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "The compensatory head posture, such as holding the chin up, is a frequent feature. Torticollis (neck stiffness) is also an occasional feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Compensatory chin elevation: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Torticollis: Occasional (29-5%)."
+        }
+      ],
+      "title": "Movement"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of CFEOM does my child have?",
+        "What are the chances of this being passed on to other children?",
+        "What are the goals of treatment for my child?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What are the risks and benefits of the surgery?",
+        "How many surgeries might be needed?",
+        "What should we expect after the surgery?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "How often will my child need eye checks?",
+        "What can we do to help with the head posture?",
+        "Is there any support available for my child's emotional well-being?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanism by which the genetic changes lead to the condition is not fully understood. More research is needed to understand how the genes affect the development of the eye muscles and their nerves.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These studies provided some evidence of the role of KIF21A in autoinhibitory, but the detailed mechanisms still need further research."
+        }
+      ]
+    },
+    {
+      "text": "The long-term outcomes of the new surgical techniques, such as the modified levator muscle complex suspension, are not yet known. More clinical practice is needed to gather more evidence for its effectiveness and safety.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the number of CFEOM1 patients eligible for modified levator muscle complex suspension was small, and more clinical practice is required to gather more evidence for its effectiveness and safety."
+        }
+      ]
+    }
+  ]
+}

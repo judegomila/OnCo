@@ -1,0 +1,419 @@
+{
+  "orpha": "391376",
+  "slug": "congenital-microcephaly-severe-encephalopathy-progressive-cerebral-atrophy-syndrome",
+  "name": "Congenital microcephaly-severe encephalopathy-progressive cerebral atrophy syndrome",
+  "synonyms": [
+    "Asparagine synthetase deficiency"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:391376",
+      "url": "https://www.orpha.net/en/disease/detail/391376",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Wang 2020: A novel compound heterozygous missense mutation in ASNS broadens the spectrum of asparagine synthetase deficiency",
+      "url": "https://doi.org/10.1002/mgg3.1235",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Lipiński 2026: Asparagine Synthetase Deficiency: A Novel <i>ASNS</i> Variant and a Systematic Review of Clinical Phenotypes and Cerebrospinal Fluid Asparagine Levels",
+      "url": "https://doi.org/10.3390/biom16101377",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Asparagine synthetase deficiency is a rare inherited condition that stops the body making enough asparagine. It causes a small head, severe developmental delay, and seizures.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Asparagine synthetase deficiency (ASNSD; OMIM #615574) is a rare autosomal recessive neurometabolic disorder caused by biallelic pathogenic variants in ASNS . This gene encodes asparagine synthetase (EC 6.3.5.4), which catalyses the ATP-dependent synthesis of asparagine from aspartate and glutamine."
+      },
+      {
+        "src": "S4",
+        "quote": "The most frequently reported manifestations include congenital or early postnatal microcephaly, profound developmental impairment, early-onset epileptic encephalopathy, progressive spasticity, and neuroimaging abnormalities, particularly cerebral atrophy."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Asparagine synthetase deficiency is a rare autosomal recessive neurometabolic disorder caused by changes in both copies of the ASNS gene. The gene makes an enzyme that builds asparagine, an amino acid the brain needs to grow. Because the brain cannot easily get asparagine from the blood, it depends on making its own, so a lack of the enzyme mainly affects brain development.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Asparagine synthetase deficiency (ASNSD; OMIM #615574) is a rare autosomal recessive neurometabolic disorder caused by biallelic pathogenic variants in ASNS . This gene encodes asparagine synthetase (EC 6.3.5.4), which catalyses the ATP-dependent synthesis of asparagine from aspartate and glutamine."
+        },
+        {
+          "src": "S4",
+          "quote": "The central nervous system appears particularly vulnerable to impaired asparagine biosynthesis because transport of asparagine across the blood–brain barrier is limited, increasing neuronal dependence on local de novo synthesis."
+        }
+      ]
+    },
+    {
+      "text": "A systematic review found 106 people with a confirmed genetic diagnosis. Most had severe developmental delay and a small head, and many had seizures. The condition can range from a severe form that is life-threatening in early infancy to a milder form where children live into childhood with slower progression.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The updated review included 106 molecularly confirmed individuals."
+        },
+        {
+          "src": "S4",
+          "quote": "Developmental impairment was reported in 101/101 assessable patients, microcephaly in 99/106, epilepsy in 72/86, and at least 48 deaths were documented."
+        },
+        {
+          "src": "S4",
+          "quote": "The published spectrum can be described pragmatically as: (i) prenatal/neonatal lethal or rapidly progressive disease; (ii) severe infantile developmental and epileptic encephalopathy with congenital or progressive microcephaly; and (iii) a less severe childhood-surviving phenotype with later seizure onset, slower progression, or partial developmental acquisition."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually made with genetic testing. Blood tests for amino acids are often normal, and a normal brain scan early on does not rule out the condition. A low level of asparagine in the fluid around the brain can support the diagnosis, but a normal level does not exclude it, so genetic testing remains the standard.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Molecular testing remains the diagnostic standard and should be considered early in patients with developmental and epileptic encephalopathy, progressive microcephaly, and cerebral atrophy, even when early MRI or routine metabolic investigations are unrevealing."
+        },
+        {
+          "src": "S4",
+          "quote": "A reduced concentration may support the diagnosis, whereas a normal concentration does not exclude ASNSD."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure. Giving asparagine has been tried in a few children, but the results are mixed and it is not yet a standard treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There is currently no established disease-modifying treatment for ASNSD."
+        },
+        {
+          "src": "S4",
+          "quote": "Clinical evidence regarding L-asparagine supplementation remains limited, uncontrolled, and conflicting."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or at birth"
+    },
+    {
+      "text": "How many people have a confirmed diagnosis",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The updated review included 106 molecularly confirmed individuals."
+        }
+      ],
+      "value": "106 people"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child inherits two changed copies of the ASNS gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Asparagine synthetase deficiency (ASNSD; OMIM #615574) is a rare autosomal recessive neurometabolic disorder caused by biallelic pathogenic variants in ASNS ."
+        }
+      ]
+    },
+    {
+      "text": "The body cannot make enough asparagine.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This gene encodes asparagine synthetase (EC 6.3.5.4), which catalyses the ATP-dependent synthesis of asparagine from aspartate and glutamine."
+        }
+      ]
+    },
+    {
+      "text": "The brain cannot get enough asparagine from the blood, so it depends on making its own.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The central nervous system appears particularly vulnerable to impaired asparagine biosynthesis because transport of asparagine across the blood–brain barrier is limited, increasing neuronal dependence on local de novo synthesis."
+        }
+      ]
+    },
+    {
+      "text": "Without enough asparagine, the brain does not grow or develop normally.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Consequently, ASNS dysfunction predominantly affects brain development and function, resulting in severe neurological manifestations that may begin prenatally and continue to progress throughout infancy and childhood."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The brain may already be affected.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Consequently, ASNS dysfunction predominantly affects brain development and function, resulting in severe neurological manifestations that may begin prenatally and continue to progress throughout infancy and childhood."
+        }
+      ],
+      "age": "Before birth or at birth",
+      "title": "Before birth or at birth"
+    },
+    {
+      "text": "In early infancy: Seizures may start, and the head may be small.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most frequently reported manifestations include congenital or early postnatal microcephaly, profound developmental impairment, early-onset epileptic encephalopathy, progressive spasticity, and neuroimaging abnormalities, particularly cerebral atrophy."
+        }
+      ],
+      "age": "Early infancy",
+      "title": "Early infancy"
+    },
+    {
+      "text": "In childhood: The condition can continue to progress, with worsening brain shrinkage and ongoing seizures. Some children live into childhood with a slower progression.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The published spectrum can be described pragmatically as: (i) prenatal/neonatal lethal or rapidly progressive disease; (ii) severe infantile developmental and epileptic encephalopathy with congenital or progressive microcephaly; and (iii) a less severe childhood-surviving phenotype with later seizure onset, slower progression, or partial developmental acquisition."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain may be small and shrink over time. Severe developmental delay, seizures, and problems with movement are also common.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most frequently reported manifestations include congenital or early postnatal microcephaly, profound developmental impairment, early-onset epileptic encephalopathy, progressive spasticity, and neuroimaging abnormalities, particularly cerebral atrophy."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Children may have low muscle tone, or stiff, tight muscles (spasticity).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hypotonia was reported in 32/80 assessable individuals, hypertonia or progressive spasticity in 23/73, and feeding difficulties in 31/57."
+        }
+      ],
+      "part": "Muscles and movement",
+      "name": "Muscles and movement"
+    },
+    {
+      "text": "Many children have trouble feeding, which can lead to poor weight gain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Significant feeding difficulties and oral aversion were present from infancy and ultimately resulted in chronic malnutrition."
+        }
+      ],
+      "part": "Feeding",
+      "name": "Feeding"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Genetic testing is the standard way to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Molecular testing remains the diagnostic standard and should be considered early in patients with developmental and epileptic encephalopathy, progressive microcephaly, and cerebral atrophy, even when early MRI or routine metabolic investigations are unrevealing."
+        }
+      ]
+    },
+    {
+      "text": "A normal result for asparagine in the blood does not rule out the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A normal plasma asparagine concentration therefore does not exclude ASNSD."
+        }
+      ]
+    },
+    {
+      "text": "A low level of asparagine in the fluid around the brain can support the diagnosis, but a normal level does not exclude it.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A reduced concentration may support the diagnosis, whereas a normal concentration does not exclude ASNSD."
+        }
+      ]
+    },
+    {
+      "text": "A brain scan may look normal at first, so it can be missed early on. Follow-up scans may be useful when a child is getting worse.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "An initially normal MRI therefore does not exclude ASNSD; follow-up imaging may be clinically informative when neurological deterioration, deceleration of head growth, or evolving epilepsy provides an independent indication."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition can be mistaken for other causes of developmental delay and seizures. Genetic testing is needed to tell them apart.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Molecular testing remains the diagnostic standard and should be considered early in patients with developmental and epileptic encephalopathy, progressive microcephaly, and cerebral atrophy, even when early MRI or routine metabolic investigations are unrevealing."
+        }
+      ],
+      "name": "Other causes of developmental delay and seizures"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "L-asparagine has been given in a few children, but the results are mixed. One child had more seizures and was stopped after 27 days. In two siblings, it was tolerated but it is not clear if it helped. In another child, seizures decreased for a short time. It is not yet a standard treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinical evidence regarding L-asparagine supplementation remains limited, uncontrolled, and conflicting."
+        },
+        {
+          "src": "S4",
+          "quote": "An initial single-patient trial was discontinued after 27 days because of irritability, sleep disturbance, and worsening seizure frequency and severity."
+        },
+        {
+          "src": "S4",
+          "quote": "Sprute et al. subsequently treated two siblings with 50–100 mg/kg/day for 24 months; treatment was tolerated, but the reported stabilization and mild improvement in one sibling cannot establish efficacy."
+        },
+        {
+          "src": "S4",
+          "quote": "In a 2026 case, supplementation was started at 5 months of age at 50 mg/kg/day and increased to 100 mg/kg/day. Seizure frequency decreased transiently, but the uncontrolled observation does not establish treatment efficacy."
+        }
+      ],
+      "name": "L-asparagine",
+      "use": "To replace the amino acid the body cannot make",
+      "watch": "It may not work, and in one child it made seizures worse.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Medicines to control seizures are used, but seizures are often hard to control. Many different medicines may be tried.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Epilepsy remained drug-resistant, with absent or only transient responses to multiple antiseizure medications, including carbamazepine, lamotrigine, topiramate, lacosamide, and clobazam."
+        },
+        {
+          "src": "S4",
+          "quote": "Antiseizure treatment was initiated with vigabatrin, followed by valproic acid."
+        },
+        {
+          "src": "S4",
+          "quote": "At that time, she was receiving levetiracetam and oxcarbazepine."
+        }
+      ],
+      "name": "Antiseizure medicines",
+      "use": "To control seizures",
+      "watch": "Seizures are often hard to control, and many medicines may not work.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is passed down in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is this condition passed down in the family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Families may want to talk about planning for future pregnancies.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Risk disclosure of ASNSD, however, is applicable by applying prenatal genetic tests on the fetus and prepregnancy genetic tests of the parents."
+        }
+      ],
+      "title": "Family planning"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What tests can confirm or rule out this condition?",
+        "Could a normal blood test or brain scan mean the condition is still possible?",
+        "Should we test other family members?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the options for managing seizures, and how will we know if they are working?",
+        "Is asparagine treatment right for our child, and what would we watch for?",
+        "What support is available for feeding and movement?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What can we expect as our child grows?",
+        "What should we watch for that needs urgent help?",
+        "How can we get support for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known if giving asparagine can help the brain, because the evidence is limited and mixed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinical evidence regarding L-asparagine supplementation remains limited, uncontrolled, and conflicting."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known what a normal level of asparagine in the fluid around the brain means for diagnosis, because the data are limited.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The available evidence does not permit calculation of a validated diagnostic threshold, sensitivity, specificity, or predictive values for CSF asparagine."
+        }
+      ]
+    }
+  ]
+}

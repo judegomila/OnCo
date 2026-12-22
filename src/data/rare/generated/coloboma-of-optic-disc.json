@@ -1,0 +1,266 @@
+{
+  "orpha": "98947",
+  "slug": "coloboma-of-optic-disc",
+  "name": "Coloboma of optic disc",
+  "synonyms": [
+    "Coloboma of optic papilla"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:98947",
+      "url": "https://www.orpha.net/en/disease/detail/98947",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Schimansky 2021: Intravitreal ranibizumab for the management of serous maculopathy secondary to optic disc coloboma-associated choroidal neovascularisation",
+      "url": "https://doi.org/10.1136/bcr-2020-235452",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Babalola 2017: Optic disc coloboma in two nigerian siblings: Case report and review of literature",
+      "url": "https://doi.org/10.4103/njcp.njcp_412_16",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Jamil 2023: Optic Disc Pit Associated With Choroidal Coloboma: Case Report And Short Review",
+      "url": "https://doi.org/10.55519/jamc-03-11574",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "In two reported siblings, the gap in the optic disc was present in both eyes.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "We report two cases of bilateral asymmetric optic disc coloboma (ODC) in siblings."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "In two reported siblings, the gap in the optic disc was present in both eyes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We report two cases of bilateral asymmetric optic disc coloboma (ODC) in siblings."
+        }
+      ]
+    },
+    {
+      "text": "In one reported child, poor vision was present alongside a severe cognitive deficit.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The index patient is a 9-year-old Nigerian girl with severe cognitive deficit who presented with a poor vision of 3 years' duration."
+        }
+      ]
+    },
+    {
+      "text": "In one reported young adult, choroidal neovascularisation led to serous maculopathy, which was treated with intravitreal ranibizumab.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We report the case of a 19-year-old patient with symptomatic unilateral serous maculopathy associated with an optic nerve coloboma."
+        },
+        {
+          "src": "S2",
+          "quote": "A course of intravitreal ranibizumab achieved good clinical and structural response."
+        }
+      ]
+    },
+    {
+      "text": "In one reported case, a special dye test and a detailed scan found a leak at the edge of the gap that matched an area of new blood vessel growth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fluorescein angiography detected a focal late leak at the temporal edge of the coloboma which was later found to correspond with an area of choroidal neovascularisation on optical coherence tomography angiography."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "It is a rare condition, affecting 1 to 9 people per 100,000 worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 / 100 000"
+    },
+    {
+      "text": "It is present from before birth, as it is a congenital defect.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal."
+        }
+      ],
+      "value": "Antenatal"
+    },
+    {
+      "text": "It can be inherited, with genes such as PAX6, ABCB6, SALL2, and FZD5 involved.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: PAX6, ABCB6, SALL2, FZD5."
+        }
+      ],
+      "value": "PAX6, ABCB6, SALL2, FZD5"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "One theory is that during early development, the embryonic fissure does not close properly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Optic disc pits are hypothesized to form because of failure of embryonic fissure closure, which can also present with congenital defects in the choroid, RPE, and neurosensory retina."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a gap or excavation in the optic disc.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ocular examination revealed a very large excavated right optic disc with only a strip of remnant neuro-retinal rim superiorly, and a smaller left optic disc with inferior disc excavation, superior wedge of the pink neuro-retinal rim as well as a temporal optic disc pit."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present from before birth, but symptoms may not be noticed until later in childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal."
+        },
+        {
+          "src": "S3",
+          "quote": "The index patient is a 9-year-old Nigerian girl with severe cognitive deficit who presented with a poor vision of 3 years' duration."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "In one reported child, poor vision was noticed in childhood alongside cognitive issues.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The index patient is a 9-year-old Nigerian girl with severe cognitive deficit who presented with a poor vision of 3 years' duration."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In one reported young adult, a complication called choroidal neovascularisation was found and treated with an injection into the eye.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We report the case of a 19-year-old patient with symptomatic unilateral serous maculopathy associated with an optic nerve coloboma. Fluorescein angiography detected a focal late leak at the temporal edge of the coloboma which was later found to correspond with an area of choroidal neovascularisation on optical coherence tomography angiography. A course of intravitreal ranibizumab achieved good clinical and structural response."
+        }
+      ],
+      "age": "Young adulthood",
+      "title": "Young adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The optic disc may have a gap or excavation, which can affect the structure of the eye.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ocular examination revealed a very large excavated right optic disc with only a strip of remnant neuro-retinal rim superiorly, and a smaller left optic disc with inferior disc excavation, superior wedge of the pink neuro-retinal rim as well as a temporal optic disc pit."
+        }
+      ],
+      "part": "Eye",
+      "name": "Optic disc"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis involves detailed eye examinations, including dilated binocular indirect ophthalmoscopy, to look for gaps or excavations in the optic disc.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dilated binocular indirect ophthalmoscopy revealed a right large excavated colobomatous disc and a left small disc with infero-temporal disc coloboma."
+        }
+      ]
+    },
+    {
+      "text": "Advanced imaging like fluorescein angiography and optical coherence tomography may be needed to detect subtle changes or complications.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fluorescein angiography detected a focal late leak at the temporal edge of the coloboma which was later found to correspond with an area of choroidal neovascularisation on optical coherence tomography angiography."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Intravitreal ranibizumab is used to treat choroidal neovascularisation associated with optic disc coloboma.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A course of intravitreal ranibizumab achieved good clinical and structural response."
+        }
+      ],
+      "name": "Intravitreal ranibizumab",
+      "use": "Choroidal neovascularisation",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can run in families, as seen in the case of two siblings with optic disc coloboma.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We report two cases of bilateral asymmetric optic disc coloboma (ODC) in siblings."
+        }
+      ],
+      "q": "Can it run in families?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis?",
+        "Are there any genetic tests that can help?",
+        "What other eye conditions could this be mistaken for?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the options for treating complications like neovascularisation?",
+        "How often will my child need eye checks?",
+        "Are there any risks with the treatments?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "Can this condition run in families?",
+        "Should other family members be tested?",
+        "What support is available for my child's vision?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

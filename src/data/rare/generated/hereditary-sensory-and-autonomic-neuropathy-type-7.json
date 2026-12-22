@@ -1,0 +1,271 @@
+{
+  "orpha": "391397",
+  "slug": "hereditary-sensory-and-autonomic-neuropathy-type-7",
+  "name": "Hereditary sensory and autonomic neuropathy type 7",
+  "synonyms": [
+    "CIP with hyperhidrosis and gastrointestinal dysfunction",
+    "Congenital insensitivity to pain with hyperhidrosis and gastrointestinal dysfunction",
+    "HSAN with hyperhidrosis and gastrointestinal dysfunction",
+    "HSAN7",
+    "Hereditary sensory and autonomic neuropathy type VII",
+    "Hereditary sensory and autonomic neuropathy with hyperhidrosis and gastrointestinal dysfunction"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:391397",
+      "url": "https://www.orpha.net/en/disease/detail/391397",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Rafer 2018: Anesthetic Management of a Patient With De Novo Hereditary Sensory and Autonomic Neuropathy, Type VII: A Case Report",
+      "url": "https://doi.org/10.1213/xaa.0000000000000652",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Elhennawy 2017: Oral manifestations, dental management, and a rare homozygous mutation of the PRDM12 gene in a boy with hereditary sensory and autonomic neuropathy type VIII: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s13256-017-1387-z",
+      "kind": "guideline"
+    }
+  },
+  "tldr": {
+    "text": "Hereditary sensory and autonomic neuropathy type 7 is a rare inherited nerve condition that starts in infancy or at birth. It causes a lack of pain sensation, excessive sweating, and problems with the gut.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Hereditary sensory and autonomic neuropathy type 7. ORPHA:391397. Also called: CIP with hyperhidrosis and gastrointestinal dysfunction; Congenital insensitivity to pain with hyperhidrosis and gastrointestinal dysfunction; HSAN with hyperhidrosis and gastrointestinal dysfunction; HSAN7; Hereditary sensory and autonomic neuropathy type VII; Hereditary sensory and autonomic neuropathy with hyperhidrosis and gastrointestinal dysfunction."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy, Neonatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hereditary sensory and autonomic neuropathy type 7 is an extremely rare condition linked to the SCN11A gene. It is inherited in an autosomal dominant pattern, meaning one copy of the changed gene is enough to cause the condition. The condition is so rare that fewer than one in a million people worldwide are affected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SCN11A."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterised by a loss of pain sensation, excessive sweating, and gastrointestinal dysfunction. It is also known as congenital insensitivity to pain with hyperhidrosis and gastrointestinal dysfunction. Symptoms begin in infancy or at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hereditary sensory and autonomic neuropathy type 7. ORPHA:391397. Also called: CIP with hyperhidrosis and gastrointestinal dysfunction; Congenital insensitivity to pain with hyperhidrosis and gastrointestinal dysfunction; HSAN with hyperhidrosis and gastrointestinal dysfunction; HSAN7; Hereditary sensory and autonomic neuropathy type VII; Hereditary sensory and autonomic neuropathy with hyperhidrosis and gastrointestinal dysfunction."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "In a classification table, the condition is listed with congenital onset, self-mutilation, painless fractures, delayed motor development, and gastrointestinal dysfunction. It is associated with a loss of pain sensation and hyperhidrosis, and is linked to the SCN11A gene on chromosome 3p22.2.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HSAN-VII 615548 AD Congenital Self-mutilation, painless fractures, delayed motor development, gastrointestinal dysfunction Loss of pain sensation Hyperhidrosis SCN11A/3p22.2"
+        }
+      ]
+    },
+    {
+      "text": "Anesthetic management of a patient with this condition has been reported. An 18-month-old patient with a new genetic mutation received general anesthesia for a Nissen fundoplication and gastrostomy tube. The patient did not require intraoperative painkillers and did not experience slow heart rate, heart stoppage, or blood pressure problems during the operation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "An 18-month-old patient with hereditary sensory and autonomic neuropathy, type VII undergoing general anesthesia for Nissen fundoplication and gastrostomy tube is presented. This is the first reported case of a patient with this particular genetic mutation receiving general anesthesia. We presented the major intraoperative events during the procedure. The anesthetic considerations and implications of caring for a patient with this particular mutation and patients with other variations of hereditary sensory and autonomic neuropathy are also discussed. We show that a patient with de novo hereditary sensory and autonomic neuropathy, type VII without anhidrosis did not require intraoperative narcotics and did not experience bradycardia, asystole, or hemodynamic compromise."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The condition is linked to the SCN11A gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SCN11A."
+        }
+      ],
+      "value": "SCN11A gene"
+    },
+    {
+      "text": "It is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "It is extremely rare, affecting fewer than one in a million people worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "Symptoms start in infancy or at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or neonatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This leads to a loss of pain sensation, meaning the person cannot feel pain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HSAN-VII 615548 AD Congenital Self-mutilation, painless fractures, delayed motor development, gastrointestinal dysfunction Loss of pain sensation Hyperhidrosis SCN11A/3p22.2"
+        }
+      ]
+    },
+    {
+      "text": "Self-mutilation and painless fractures are listed as features of the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HSAN-VII 615548 AD Congenital Self-mutilation, painless fractures, delayed motor development, gastrointestinal dysfunction Loss of pain sensation Hyperhidrosis SCN11A/3p22.2"
+        }
+      ]
+    },
+    {
+      "text": "The condition also causes excessive sweating and problems with the gut.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hereditary sensory and autonomic neuropathy type 7. ORPHA:391397. Also called: CIP with hyperhidrosis and gastrointestinal dysfunction; Congenital insensitivity to pain with hyperhidrosis and gastrointestinal dysfunction; HSAN with hyperhidrosis and gastrointestinal dysfunction; HSAN7; Hereditary sensory and autonomic neuropathy type VII; Hereditary sensory and autonomic neuropathy with hyperhidrosis and gastrointestinal dysfunction."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms begin at birth or in infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy or neonatal",
+      "title": "Birth to infancy"
+    },
+    {
+      "text": "Delayed motor development may be seen.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HSAN-VII 615548 AD Congenital Self-mutilation, painless fractures, delayed motor development, gastrointestinal dysfunction Loss of pain sensation Hyperhidrosis SCN11A/3p22.2"
+        }
+      ],
+      "age": "Congenital",
+      "title": "Congenital"
+    }
+  ],
+  "body": [
+    {
+      "text": "The nerves that carry pain signals are affected, leading to a loss of pain sensation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HSAN-VII 615548 AD Congenital Self-mutilation, painless fractures, delayed motor development, gastrointestinal dysfunction Loss of pain sensation Hyperhidrosis SCN11A/3p22.2"
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nerves"
+    },
+    {
+      "text": "The gut is affected, causing gastrointestinal dysfunction.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hereditary sensory and autonomic neuropathy type 7. ORPHA:391397. Also called: CIP with hyperhidrosis and gastrointestinal dysfunction; Congenital insensitivity to pain with hyperhidrosis and gastrointestinal dysfunction; HSAN with hyperhidrosis and gastrointestinal dysfunction; HSAN7; Hereditary sensory and autonomic neuropathy type VII; Hereditary sensory and autonomic neuropathy with hyperhidrosis and gastrointestinal dysfunction."
+        }
+      ],
+      "part": "Digestive system",
+      "name": "Gut"
+    },
+    {
+      "text": "Sweating is increased, a condition known as hyperhidrosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HSAN-VII 615548 AD Congenital Self-mutilation, painless fractures, delayed motor development, gastrointestinal dysfunction Loss of pain sensation Hyperhidrosis SCN11A/3p22.2"
+        }
+      ],
+      "part": "",
+      "name": ""
+    },
+    {
+      "text": "Painless fractures are listed as a feature of the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HSAN-VII 615548 AD Congenital Self-mutilation, painless fractures, delayed motor development, gastrointestinal dysfunction Loss of pain sensation Hyperhidrosis SCN11A/3p22.2"
+        }
+      ],
+      "part": "",
+      "name": ""
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [],
+  "treatments": [],
+  "family": [],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis?",
+        "What does the SCN11A gene change mean for my child's future?",
+        "Who should we see for ongoing care?"
+      ]
+    },
+    {
+      "when": "Daily care",
+      "qs": [
+        "How can we protect my child from injuries they cannot feel?",
+        "What should we do if my child has a fever or seems unwell?",
+        "How can we manage the excessive sweating?"
+      ]
+    },
+    {
+      "when": "Family planning",
+      "qs": [
+        "What is the chance of my other children having the condition?",
+        "Can we have genetic testing for the condition?",
+        "What support is available for our family?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

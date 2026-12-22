@@ -1,0 +1,566 @@
+{
+  "orpha": "324636",
+  "slug": "autoerythrocyte-sensitization-syndrome",
+  "name": "Autoerythrocyte sensitization syndrome",
+  "synonyms": [
+    "GDS",
+    "Gardner-Diamond syndrome",
+    "Painful bruising syndrome",
+    "Psychogenic purpura"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:324636",
+      "url": "https://www.orpha.net/en/disease/detail/324636",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Bellot 2020: Oral management in a patient with Gardner-Diamond Syndrome: A case report",
+      "url": "https://doi.org/10.1016/j.ijscr.2020.09.098",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Block 2019: Gardner-Diamond syndrome: a systematic review of treatment options for a rare psychodermatological disorder",
+      "url": "https://doi.org/10.1111/ijd.14235",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Sridharan 2019: The Mayo Clinic Experience With Psychogenic Purpura (Gardner-Diamond Syndrome)",
+      "url": "https://doi.org/10.1016/j.amjms.2019.02.002",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Gill 2023: Diagnosing the Dermatologic Blues: Systematic Review of the Rare Conundrum, Psychogenic Purpura",
+      "url": "https://doi.org/10.2196/48153",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Autoerythrocyte sensitization syndrome, also called Gardner-Diamond syndrome, is a rare condition in which painful, spontaneous bruises appear, often after stress. It mainly affects young women and is diagnosed after other causes of bruising are ruled out.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Gardner-Diamond Syndrome (GDS) (also known as autoerythrocyte-sensitization syndrome, psychogenic purpura, or painful-bruise syndrome) is a rare condition that mainly occurs in young adolescents and females."
+      },
+      {
+        "src": "S4",
+        "quote": "Gardner-Diamond syndrome (GDS) is a rare psychodermatological condition characterized by the formation of spontaneous, painful skin lesions that develop into ecchymosis following episodes of severe physiological or psychological stress. The majority of GDS cases occur in young adult females"
+      },
+      {
+        "src": "S4",
+        "quote": "Ultimately, GDS is a diagnosis of exclusion after other coagulopathies and causes of purpura are ruled out."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Autoerythrocyte sensitization syndrome, also known as Gardner-Diamond syndrome or psychogenic purpura, is a rare condition where people develop painful, spontaneous bruises. The bruises usually start as a red, painful patch that turns into a bruise within 24 hours and fades over days to weeks. It is most common in young women, though men and children can also be affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Gardner-Diamond Syndrome (GDS) (also known as autoerythrocyte-sensitization syndrome, psychogenic purpura, or painful-bruise syndrome) is a rare condition that mainly occurs in young adolescents and females."
+        },
+        {
+          "src": "S3",
+          "quote": "It is characterized by the spontaneous formation of painful erythematous skin lesions that develop into ecchymoses within 24 h and then disappear progressively over days to weeks."
+        },
+        {
+          "src": "S7",
+          "quote": "A total of 134 cases were described in the case reports and retrospective study, of which 125 (95.4%) patients were female. The ages of the patients ranged from 8 years to 70 years."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause is unknown. The condition is strongly linked to psychological or physical stress, and many people have a psychiatric condition. Some research suggests an immune reaction to the person's own red blood cells, or problems with the small blood vessels or platelets, but no single cause has been proven.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Although the exact pathophysiology is unknown, it is hypothesized to be caused by psychological stress, estrogen, autoimmunity, low serotonin, and even religious “Holy Stigmata”."
+        },
+        {
+          "src": "S7",
+          "quote": "Approximately 70% (95/134) of patients reported a physiological or psychological stressor or psychiatric diagnosis before the development of the purpura."
+        },
+        {
+          "src": "S3",
+          "quote": "GDS may be underpinned by immunological mechanisms, specifically immune autosensitization to the phosphoglyceride on red-blood cell membranes and the development of antiphosphatidylserine and anticardiolipin plasma IgEs. Alternative hypotheses suggest that it is caused by capillary dysfunction and platelet disorders."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is difficult because blood tests are usually normal. Doctors must rule out other causes of bruising, such as blood clotting disorders, autoimmune diseases, and skin conditions. A skin biopsy may be needed to exclude other diseases. A test where the person's own washed red blood cells are injected under the skin can support the diagnosis, but it is not perfect and a negative result does not rule it out.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Laboratory testing almost always revealed unremarkable results."
+        },
+        {
+          "src": "S3",
+          "quote": "Laboratory analyses and sometimes skin biopsies are needed to confirm the diagnosis and exclude other diseases, including disseminated intravascular coagulation, idiopathic thrombocytopenic purpura, von Willebrand disease, Henoch-Schönlein purpura, dermal angiitis, Pfeifer-Weber-Christian disease, systemic lupus erythematosus, and Ehlers-Danlos syndrome."
+        },
+        {
+          "src": "S7",
+          "quote": "The autoerythrocyte sensitization test involves intradermally injecting autologous washed erythrocytes into the patient."
+        },
+        {
+          "src": "S7",
+          "quote": "The autoerythrocyte sensitization test is controversial due to its suspected low sensitivity and unknown specificity; nonetheless, it remains a popular diagnostic tool in the literature."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be distressing and may lead to long periods of investigation and hospital stays before a diagnosis is made. People with the condition may find that stress or trauma triggers new bruises. The long-term outlook is variable; some people have lasting remission, while others have relapses, particularly after stressful events.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Little consensus exists on the diagnostic guidelines for this rare condition, often resulting in costly, unnecessary, and stressful investigations as well as prolonged hospital admissions."
+        },
+        {
+          "src": "S7",
+          "quote": "Although PP follows a chronic disease course with relapses after trauma or stress, many patients achieve remission with favorable prognosis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Who it usually affects",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "A total of 134 cases were described in the case reports and retrospective study, of which 125 (95.4%) patients were female."
+        },
+        {
+          "src": "S4",
+          "quote": "The majority of GDS cases occur in young adult females"
+        }
+      ],
+      "value": "Mostly young women"
+    },
+    {
+      "text": "Main symptom",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Gardner-Diamond syndrome (GDS) is a rare psychodermatological condition characterized by the formation of spontaneous, painful skin lesions that develop into ecchymosis following episodes of severe physiological or psychological stress."
+        }
+      ],
+      "value": "Painful spontaneous bruises"
+    },
+    {
+      "text": "Diagnosis",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Ultimately, GDS is a diagnosis of exclusion after other coagulopathies and causes of purpura are ruled out."
+        }
+      ],
+      "value": "Diagnosis of exclusion"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "About 70% of people have a physical or psychological stressor, or an underlying psychiatric condition, before the bruises start.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Approximately 70% (95/134) of patients reported a physiological or psychological stressor or psychiatric diagnosis before the development of the purpura."
+        }
+      ]
+    },
+    {
+      "text": "A warning sensation such as tingling or numbness appears in the skin before the bruise.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Apart from a paresthesia prodrome, which was reported in 61% (70/114) of cases where symptoms were described, the symptoms accompanying the purpura were largely heterogeneous."
+        }
+      ]
+    },
+    {
+      "text": "A red, painful patch forms on the skin, often on the arms, legs, or trunk.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It typically starts with cutaneous pruritus that associates with fever, asthenia, myalgia, arthralgia, severe headache, abdominal pain, and dizziness. The pruritis precedes by a few hours the spontaneous formation of painful erythematous skin lesions."
+        },
+        {
+          "src": "S3",
+          "quote": "While the lesions occur most commonly on the upper and lower extremities, face, and trunk, mucocutaneous lesions, particularly intra-oral haemorrhages, are also common."
+        }
+      ]
+    },
+    {
+      "text": "Within about 24 hours, the red patch turns into a bruise.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Over the next 24 h, these lesions turn into ecchymotic patches, which then disappear progressively over days to 2 weeks."
+        }
+      ]
+    },
+    {
+      "text": "The bruise fades over days to weeks, but new ones can appear, especially with further stress.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is characterized by the spontaneous formation of painful erythematous skin lesions that develop into ecchymoses within 24 h and then disappear progressively over days to weeks."
+        },
+        {
+          "src": "S7",
+          "quote": "Although PP follows a chronic disease course with relapses after trauma or stress, many patients achieve remission with favorable prognosis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "It can start in childhood, with cases reported from age 8, but it is most common in young adults.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The ages of the patients ranged from 8 years to 70 years."
+        },
+        {
+          "src": "S4",
+          "quote": "The majority of GDS cases occur in young adult females"
+        }
+      ],
+      "age": "Childhood to young adulthood",
+      "title": "Onset"
+    },
+    {
+      "text": "Most cases in women are diagnosed before age 50.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Among female cases where age was reported, 96% (49/51) of them were younger than 50 years."
+        }
+      ],
+      "age": "Under 50",
+      "title": "Typical age range"
+    }
+  ],
+  "body": [
+    {
+      "text": "Bleeding or bruising inside the mouth can occur, and in rare cases the throat can be affected, causing difficulty swallowing or breathing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "mucocutaneous lesions, particularly intra-oral haemorrhages, are also common."
+        },
+        {
+          "src": "S7",
+          "quote": "Some patients had rarer prodromes, such as rapid progression of purpura on the anterior neck and oropharynx accompanied by dysphagia, odynophagia, and dyspnea"
+        }
+      ],
+      "part": "Mouth and throat",
+      "name": "Mouth and throat"
+    },
+    {
+      "text": "People may feel tired, have headaches, fever, aches in the muscles or joints, and stomach pain.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Other common symptoms included headache (31/114, 27%), malaise (30/114, 26%), arthralgia or myalgia (30/114, 26%), fever (17/114, 15%), and abdominal pain (15/114, 13%)."
+        }
+      ],
+      "part": "General",
+      "name": "General"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made by ruling out other causes of bruising. Blood tests are usually normal. A skin biopsy may show bleeding in the skin.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Ultimately, GDS is a diagnosis of exclusion after other coagulopathies and causes of purpura are ruled out."
+        },
+        {
+          "src": "S7",
+          "quote": "Laboratory testing almost always revealed unremarkable results."
+        },
+        {
+          "src": "S7",
+          "quote": "Histological findings from a biopsy of lesions demonstrated extravasation of erythrocytes in the dermis or dermal and subcutaneous hemorrhage (n=34). Next, perivascular infiltration of inflammatory cells was a frequent finding (n=17)."
+        }
+      ]
+    },
+    {
+      "text": "A test called the autoerythrocyte sensitization test, where the person's own washed red blood cells are injected under the skin, can support the diagnosis. In one review, 42 out of 43 people who had the test had a positive result. However, the test is not perfect, and a negative result does not rule out the condition.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The autoerythrocyte sensitization test involves intradermally injecting autologous washed erythrocytes into the patient. A positive result is marked by the development of lesions after 24 hours alongside an absence of lesions in a negative control."
+        },
+        {
+          "src": "S7",
+          "quote": "In our cohort, 43 cases reported the use of the autoerythrocyte sensitization test to corroborate the diagnosis of PP, of which 42 had a positive result."
+        },
+        {
+          "src": "S7",
+          "quote": "The autoerythrocyte sensitization test is controversial due to its suspected low sensitivity and unknown specificity; nonetheless, it remains a popular diagnostic tool in the literature."
+        }
+      ]
+    },
+    {
+      "text": "Doctors also look for a history of stress or a psychiatric condition, and the diagnosis is supported if the bruises improve after treatment for the psychiatric condition.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Diagnostic certainty is aided by the resolution or regression of purpura following the commencement of psychiatric therapy."
+        },
+        {
+          "src": "S7",
+          "quote": "A large proportion of patients have a psychological stressor before the onset of the purpura, and many have a concomitant psychiatric disorder, most commonly depression, necessitating psychiatric assessment."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for blood clotting disorders such as von Willebrand disease or immune thrombocytopenia, autoimmune diseases like lupus, skin conditions like vasculitis, and connective tissue disorders like Ehlers-Danlos syndrome. It must also be distinguished from self-inflicted bruising or factitious disorder.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Laboratory analyses and sometimes skin biopsies are needed to confirm the diagnosis and exclude other diseases, including disseminated intravascular coagulation, idiopathic thrombocytopenic purpura, von Willebrand disease, Henoch-Schönlein purpura, dermal angiitis, Pfeifer-Weber-Christian disease, systemic lupus erythematosus, and Ehlers-Danlos syndrome. Munchausen Syndrome, domestic violence, child abuse, and dermatitis artefacta should also be excluded."
+        }
+      ],
+      "name": "Other causes of bruising"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Counselling, reassurance, and psychotherapy are common first steps. They address the stress and any psychiatric condition that may be driving the bruises.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In our cohort, addressing psychological stressors was the most effective treatment; however pharmacologic therapy can be used for refractory disease."
+        },
+        {
+          "src": "S7",
+          "quote": "The most common treatment administered to patients was observation, counseling, and support (50/127, 39%), followed by the commencement of antidepressant therapy (35/127, 27%), most commonly selective serotonin reuptake inhibitors (SSRIs; 23/127, 18%). Psychotherapy was frequently prescribed (25/127, 20%)"
+        }
+      ],
+      "name": "Counselling and psychotherapy",
+      "use": "To manage stress and psychiatric conditions",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Antidepressants, especially selective serotonin reuptake inhibitors, are often used. They have been reported to help the bruises settle. In one review, 92% of people who received at least one form of psychiatric treatment had remission.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Selective serotonin reuptake inhibitors (SSRIs) and corticosteroids are cost effective first line treatments for GDS with proven efficacy in symptomatic relief."
+        },
+        {
+          "src": "S7",
+          "quote": "only 8% of patients (n=3) who received ≥1 form of psychiatric treatment (medication or therapy) had a relapse; in other words, 92% of patients (n=34) who received ≥1 form of psychiatric treatment (medication or therapy) had PP remission."
+        }
+      ],
+      "name": "Antidepressants (SSRIs)",
+      "use": "To treat the psychiatric condition and help the bruises settle",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Corticosteroids have been used and are described as a first-line treatment with proven efficacy in one review. However, other sources say their benefit is less certain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Selective serotonin reuptake inhibitors (SSRIs) and corticosteroids are cost effective first line treatments for GDS with proven efficacy in symptomatic relief."
+        },
+        {
+          "src": "S3",
+          "quote": "Adjunct treatments with corticosteroids, antihistamines, hormonal contraceptives, and immunosuppressive drugs have also been described, although their efficacy is more uncertain."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "To reduce symptoms",
+      "watch": "Evidence for benefit is uncertain",
+      "standing": "In use"
+    },
+    {
+      "text": "Antihistamines have been tried, but the evidence for their benefit is limited.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Adjunct treatments with corticosteroids, antihistamines, hormonal contraceptives, and immunosuppressive drugs have also been described, although their efficacy is more uncertain."
+        }
+      ],
+      "name": "Antihistamines",
+      "use": "To reduce symptoms",
+      "watch": "Evidence for benefit is limited",
+      "standing": "In use"
+    },
+    {
+      "text": "Plasmapheresis, a procedure that filters the blood, has been used in a small number of cases. It stopped new attacks for several weeks in one person, but did not help in another.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "plasmapheresis has deterred new attacks for several weeks in GDS."
+        },
+        {
+          "src": "S7",
+          "quote": "Female predominance of PP suggests involvement of estrogen and an autoimmune component, which is supported by the successful treatment of 1 case with plasmapheresis; however, a case in our study treated by plasmapheresis did not have remission of purpura."
+        }
+      ],
+      "name": "Plasmapheresis",
+      "use": "To stop new attacks",
+      "watch": "Only a very small number of cases; results are mixed",
+      "standing": "In use"
+    },
+    {
+      "text": "For dental surgery, precautions such as gentle techniques, local blood-clotting measures, and checking blood counts before and after are recommended because of the risk of bleeding.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We propose to apply: verbal reassurance therapy during surgery; presurgical haematological evaluation and postsurgical daily haematological follow-up; and atraumatic surgery with intra- and post-surgical haemostatic precautions."
+        }
+      ],
+      "name": "Dental surgery precautions",
+      "use": "To manage bleeding risk during dental procedures",
+      "watch": "Based on a single case report",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The way this condition is passed in families is not known. In one review of 134 cases, only one person had a family history of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S7",
+          "quote": "Of 134 cases, just 1 case reported a family history of PP"
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can affect school and work because of the time taken away and the distress of the bruises. The appearance of the bruises can also lead to social stigma.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The distress can become economically taxing, with time taken away from school or work and frequent health care–seeking behaviors."
+        },
+        {
+          "src": "S7",
+          "quote": "The appearance of purpura and subsequent social stigma can trigger psychological distress, worsening physical symptoms."
+        }
+      ],
+      "title": "School and work"
+    },
+    {
+      "text": "Mental health is closely linked to the condition. Depression is common, and care providers should collaborate with mental health professionals.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Depressive disorder was the most typical novel codiagnosis (40/72, 56%), followed by personality disorder (18/72, 25%), and anxiety disorder (9/72, 14%)."
+        },
+        {
+          "src": "S7",
+          "quote": "Care providers should recognize the dynamic relationship between mental health and dermatology and collaborate with mental health professionals."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Are corticosteroids a proven first-line treatment?",
+      "a": {
+        "text": "One review says selective serotonin reuptake inhibitors and corticosteroids are cost-effective first-line treatments with proven efficacy.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Selective serotonin reuptake inhibitors (SSRIs) and corticosteroids are cost effective first line treatments for GDS with proven efficacy in symptomatic relief."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another source says adjunct treatments including corticosteroids have been described, but their efficacy is more uncertain.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Adjunct treatments with corticosteroids, antihistamines, hormonal contraceptives, and immunosuppressive drugs have also been described, although their efficacy is more uncertain."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What other causes of bruising have been ruled out, and how confident are you in the diagnosis?",
+        "Do I need a skin biopsy or the autoerythrocyte sensitization test, and what would a result mean for me?",
+        "What is the plan for monitoring my blood counts and overall health?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What is the role of psychotherapy and antidepressants in my care, and how long might it take to see a difference?",
+        "Are there any medicines I should avoid because of the bleeding risk?",
+        "What should I do if I have a new bruise or a stressful event?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "How can I manage stress to reduce the chance of new bruises?",
+        "What precautions should I take before dental or other procedures?",
+        "Who can I contact if I have questions or a new symptom between appointments?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not known. Theories include immune processes, problems with the kallikrein-kinin system, and vascular properties, but none has been proven.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The pathophysiology of PP remains to be fully established; however, there are numerous theories implicating immune processes, the kallikrein-kinin system, and vascular properties."
+        },
+        {
+          "src": "S7",
+          "quote": "Many hypotheses exist on the pathophysiology of PP, but the evidence is lacking."
+        }
+      ]
+    },
+    {
+      "text": "There are no firm guidelines for diagnosis or treatment because the condition is so rare.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Due to the rare nature of this disorder, there exist few guidelines for prompt clinical diagnosis and optimal treatment."
+        },
+        {
+          "src": "S7",
+          "quote": "Little consensus exists on the diagnostic guidelines for this rare condition"
+        }
+      ]
+    }
+  ]
+}

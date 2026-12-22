@@ -1,0 +1,974 @@
+{
+  "orpha": "33069",
+  "slug": "dravet-syndrome",
+  "name": "Dravet syndrome",
+  "synonyms": [
+    "SMEI",
+    "Severe myoclonic epilepsy of infancy",
+    "Severe myoclonus epilepsy of infancy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:33069",
+      "url": "https://www.orpha.net/en/disease/detail/33069",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Wirrell 2022: International consensus on diagnosis and management of Dravet syndrome",
+      "url": "https://doi.org/10.1111/epi.17274",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Wirrell 2017: Optimizing the Diagnosis and Management of Dravet Syndrome: Recommendations From a North American Consensus Panel",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2017.01.025",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Wheless 2020: Dravet Syndrome: A Review of Current Management",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2020.01.005",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Cross 2019: Dravet syndrome: Treatment options and management of prolonged seizures",
+      "url": "https://doi.org/10.1111/epi.16334",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Tanabe 2008: Management of and prophylaxis against status epilepticus in children with severe myoclonic epilepsy in infancy (SMEI; Dravet syndrome)--a nationwide questionnaire survey in Japan",
+      "url": "https://doi.org/10.1016/j.braindev.2008.03.002",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Ceulemans 2011: Overall management of patients with Dravet syndrome",
+      "url": "https://doi.org/10.1111/j.1469-8749.2011.03968.x",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Veggiotti 2011: The ketogenic diet for Dravet syndrome and other epileptic encephalopathies: an Italian consensus",
+      "url": "https://doi.org/10.1111/j.1528-1167.2011.03010.x",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Shmuely 2016: Mortality in Dravet syndrome: A review",
+      "url": "https://doi.org/10.1016/j.yebeh.2016.09.007",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Steel 2017: Dravet syndrome and its mimics: Beyond SCN1A",
+      "url": "https://doi.org/10.1111/epi.13889",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Griffin 2018: Preclinical Animal Models for Dravet Syndrome: Seizure Phenotypes, Comorbidities and Drug Screening",
+      "url": "https://doi.org/10.3389/fphar.2018.00573",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Ding 2021: SCN1A Mutation-Beyond Dravet Syndrome: A Systematic Review and Narrative Synthesis",
+      "url": "https://doi.org/10.3389/fneur.2021.743726",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Cardenal-Muñoz 2022: Guidance on Dravet syndrome from infant to adult care: Road map for treatment planning in Europe",
+      "url": "https://doi.org/10.1002/epi4.12569",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Wirrell 2016: Treatment of Dravet Syndrome",
+      "url": "https://doi.org/10.1017/cjn.2016.249",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Connolly 2016: Dravet Syndrome: Diagnosis and Long-Term Course",
+      "url": "https://doi.org/10.1017/cjn.2016.243",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Devinsky 2017: Trial of Cannabidiol for Drug-Resistant Seizures in the Dravet Syndrome",
+      "url": "https://doi.org/10.1056/nejmoa1611618",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Chiron 2000: Stiripentol in severe myoclonic epilepsy in infancy: a randomised placebo-controlled syndrome-dedicated trial. STICLO study group",
+      "url": "https://doi.org/10.1016/s0140-6736(00)03157-3",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Lagae 2019: Fenfluramine hydrochloride for the treatment of seizures in Dravet syndrome: a randomised, double-blind, placebo-controlled trial",
+      "url": "https://doi.org/10.1016/s0140-6736(19)32500-0",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Wolff 2006: Severe myoclonic epilepsy of infants (Dravet syndrome): natural history and neuropsychological findings",
+      "url": "https://doi.org/10.1111/j.1528-1167.2006.00688.x",
+      "kind": "study"
+    },
+    "S32": {
+      "label": "Coppola 2002: Topiramate as add-on drug in severe myoclonic epilepsy in infancy: an Italian multicenter open trial",
+      "url": "https://doi.org/10.1016/s0920-1211(02)00010-4",
+      "kind": "study"
+    },
+    "S33": {
+      "label": "Striano 2007: An open-label trial of levetiracetam in severe myoclonic epilepsy of infancy",
+      "url": "https://doi.org/10.1212/01.wnl.0000265222.24102.db",
+      "kind": "study"
+    },
+    "S34": {
+      "label": "NCT07989137: An Open-Label Study Evaluating the Safety, Pharmacokinetics, and Efficacy of Zorevunersen in Toddlers and Infants With Dravet Syndrome",
+      "url": "https://clinicaltrials.gov/study/NCT07989137",
+      "kind": "trial"
+    },
+    "S40": {
+      "label": "NCT06283212: A Clinical Study to Evaluate the Safety and Efficacy of ETX101, an AAV9-Delivered Gene Therapy in Children With SCN1A-positive Dravet Syndrome",
+      "url": "https://clinicaltrials.gov/study/NCT06283212",
+      "kind": "trial"
+    },
+    "S42": {
+      "label": "NCT06401538: BMB-101 in Absence Epilepsy and DEE",
+      "url": "https://clinicaltrials.gov/study/NCT06401538",
+      "kind": "trial"
+    },
+    "S43": {
+      "label": "NCT07675746: A Study to Evaluate the Safety and Pharmacokinetics of RC001 in Children With Dravet Syndrome",
+      "url": "https://clinicaltrials.gov/study/NCT07675746",
+      "kind": "trial"
+    },
+    "S46": {
+      "label": "NCT04462770: A Study of EPX-100 (Clemizole Hydrochloride) in Participants With Dravet Syndrome",
+      "url": "https://clinicaltrials.gov/study/NCT04462770",
+      "kind": "trial"
+    },
+    "S47": {
+      "label": "NCT07531745: ASCEND: Safety and Tolerability of ION337 for the Treatment of Dravet Syndrome",
+      "url": "https://clinicaltrials.gov/study/NCT07531745",
+      "kind": "trial"
+    },
+    "S51": {
+      "label": "NCT06660394: A Phase 3, Placebo-Controlled Study to Investigate LP352 in Children and Adults With Dravet Syndrome (DS)",
+      "url": "https://clinicaltrials.gov/study/NCT06660394",
+      "kind": "trial"
+    },
+    "S52": {
+      "label": "NCT06872125: A Double-blind Study Evaluating the Efficacy, Safety, and Tolerability of Zorevunersen in Patients With Dravet Syndrome",
+      "url": "https://clinicaltrials.gov/study/NCT06872125",
+      "kind": "trial"
+    },
+    "S54": {
+      "label": "FDA label: Diacomit",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=58304ba8-9779-4658-811e-94ffe08c3f16",
+      "kind": "label"
+    },
+    "S55": {
+      "label": "FDA label: Epidiolex",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bf27097-4870-43fb-94f0-f3d0871d1eec",
+      "kind": "label"
+    },
+    "S56": {
+      "label": "FDA label: Fintepla",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e88f360e-33ad-4cd6-b2de-5ef885857c5d",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Dravet syndrome is a rare condition that causes severe, hard-to-control seizures starting in infancy. It also affects thinking, movement, and behaviour over time.",
+    "evidence": [
+      {
+        "src": "S16",
+        "quote": "Dravet syndrome (DS) is a severe, rare, and complex developmental and epileptic encephalopathy affecting 1 in 16 000 live births and characterized by a drug-resistant epilepsy, cognitive, psychomotor, and language impairment, and behavioral disorders."
+      },
+      {
+        "src": "S11",
+        "quote": "Dravet syndrome (DS) is a severe developmental and epileptic encephalopathy characterized by the onset of prolonged febrile and afebrile seizures in infancy, and evolving to drug-resistant epilepsy with accompanying cognitive, behavioral, and motor impairment."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Dravet syndrome is a severe developmental and epileptic encephalopathy. It usually begins in the first year of life with prolonged febrile or afebrile seizures, often hemiclonic. Over time, seizures become drug-resistant and multiple types appear, including myoclonic, absence, focal, and generalized tonic-clonic seizures.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Dravet syndrome (DS) is a severe developmental and epileptic encephalopathy characterized by the onset of prolonged febrile and afebrile seizures in infancy, and evolving to drug-resistant epilepsy with accompanying cognitive, behavioral, and motor impairment."
+        },
+        {
+          "src": "S18",
+          "quote": "The typical presentation is characterized by hemiclonic or generalized clonic seizures triggered by fever during the first year of life, followed by myoclonic, absence, focal and generalized tonic-clonic seizures."
+        }
+      ]
+    },
+    {
+      "text": "Development is typically normal in the first year. After seizure onset, cognitive, motor, and behavioural problems often develop. Some people with Dravet syndrome have intellectual impairment, ataxia, a crouched gait, and behavioural difficulties such as autistic traits or hyperactivity.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Development is normal in the first year of life, but most individuals eventually suffer from intellectual impairment."
+        },
+        {
+          "src": "S18",
+          "quote": "Ataxia, a characteristic crouched gait and Parkinson's symptoms may develop in some individuals."
+        },
+        {
+          "src": "S25",
+          "quote": "Marked slowing or stagnation of psychomotor development, accompanied by psychotic or autistic traits and hyperactivity, was observed between the ages of one and four years."
+        }
+      ]
+    },
+    {
+      "text": "Most cases are caused by pathogenic variants in the SCN1A gene, which affects sodium channels in the brain. This leads to reduced activity of inhibitory interneurons and excessive neuronal excitation. Other genes, such as SCN2A, SCN1B, SCN9A, GABRA1, GABRG2, and PCDH19, have also been reported to cause Dravet syndrome or similar conditions.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Dravet syndrome is associated with mutations in the sodium channel alpha1 subunit gene (SCN1A) in 70-80% of individuals. SCN1A mutation results in inhibition of the GABAergic inhibitory interneurons, leading to excessive neuronal excitation."
+        },
+        {
+          "src": "S11",
+          "quote": "Most cases are now known to be caused by pathogenic variants in the sodium channel gene SCN1A, but several other genes have also been implicated."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: SCN1A, SCN1B, SCN2A, SCN9A, GABRA1, GABRG2, PCDH19."
+        }
+      ]
+    },
+    {
+      "text": "Doctors diagnose the condition using symptoms and genetic tests. International experts agree that babies aged 2 to 15 months should have genetic tests if they have a first long seizure on one side of the body, or a first seizure that does not stop, with fever or after a vaccine, and no other cause is found. Brain wave tests and brain scans can help confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There was strong consensus that infants 2-15 months old, presenting with either a first prolonged hemiclonic seizure or first convulsive status epilepticus with fever or following vaccination, in the absence of another cause, should undergo genetic testing for DS."
+        },
+        {
+          "src": "S3",
+          "quote": "Strong consensus was reached regarding typical clinical presentation of Dravet syndrome, range of electroencephalography and magnetic resonance imaging findings, need for genetic testing, critical information that should be conveyed to families at diagnosis, priorities for seizure control and typical degree of control, seizure triggers and recommendations for avoidance, first- and second-line therapies for seizures, requirement and indications for rescue therapy, specific recommendations for comorbidity screening, and need for family support."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on controlling seizures and managing comorbidities. Several medicines have been approved for Dravet syndrome, including stiripentol, cannabidiol, and fenfluramine. Sodium channel blockers such as carbamazepine, oxcarbazepine, phenytoin, and lamotrigine should be avoided as they can worsen seizures. Families should be counselled on avoiding triggers like fever and flashing lights.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Three new medicines-stiripentol, cannabidiol, and fenfluramine-have documented efficacy and safety as adjunctive therapies for treating pharmacoresistant Dravet syndrome."
+        },
+        {
+          "src": "S17",
+          "quote": "Sodium channel agents-including carbamazepine, oxcarbazepine, phenytoin and lamotrigine-should be avoided, as they typically exacerbate seizures."
+        },
+        {
+          "src": "S17",
+          "quote": "Families must be counselled on non-pharmacologic strategies to reduce seizure risk, including avoidance of triggers that commonly induce seizures (including hyperthermia, flashing lights and patterns)."
+        }
+      ]
+    },
+    {
+      "text": "People with Dravet syndrome are at risk of sudden unexpected death in epilepsy (SUDEP). Preventing status epilepticus and generalized tonic-clonic seizures may help lower this risk. Care requires a multidisciplinary team including specialists in physical, occupational, and speech therapy, neuropsychology, and social work.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Preventing status epilepticus and generalized tonic-clonic seizures could potentially lower the risk of sudden unexpected death in epilepsy."
+        },
+        {
+          "src": "S17",
+          "quote": "In addition to addressing seizures, holistic care for a patient with Dravet syndrome must involve a multidisciplinary team that includes specialists in physical, occupational and speech therapy, neuropsychology, social work and physical medicine."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy"
+    },
+    {
+      "text": "SCN1A mutations in 70-80%",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Dravet syndrome is associated with mutations in the sodium channel alpha1 subunit gene (SCN1A) in 70-80% of individuals."
+        }
+      ],
+      "value": "SCN1A mutations in 70-80%"
+    },
+    {
+      "text": "Prevalence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000 births"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A genetic change, most often in the SCN1A gene, affects sodium channels.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Dravet syndrome is associated with mutations in the sodium channel alpha1 subunit gene (SCN1A) in 70-80% of individuals."
+        }
+      ]
+    },
+    {
+      "text": "This reduces the activity of inhibitory interneurons, leading to excessive neuronal excitation.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "SCN1A mutation results in inhibition of the GABAergic inhibitory interneurons, leading to excessive neuronal excitation."
+        }
+      ]
+    },
+    {
+      "text": "Seizures are often triggered by fever in the first year of life.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The typical presentation is characterized by hemiclonic or generalized clonic seizures triggered by fever during the first year of life, followed by myoclonic, absence, focal and generalized tonic-clonic seizures."
+        }
+      ]
+    },
+    {
+      "text": "Over time, seizures become drug-resistant, and cognitive, motor, and behavioural problems develop.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Dravet syndrome (DS) is a severe developmental and epileptic encephalopathy characterized by the onset of prolonged febrile and afebrile seizures in infancy, and evolving to drug-resistant epilepsy with accompanying cognitive, behavioral, and motor impairment."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the first year of life, development is usually normal. Seizures typically begin with febrile hemiclonic or generalized clonic seizures.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Development is normal in the first year of life, but most individuals eventually suffer from intellectual impairment."
+        },
+        {
+          "src": "S18",
+          "quote": "The typical presentation is characterized by hemiclonic or generalized clonic seizures triggered by fever during the first year of life, followed by myoclonic, absence, focal and generalized tonic-clonic seizures."
+        }
+      ],
+      "age": "First year of life",
+      "title": "Seizure onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Seizures, cognitive impairment, behavioural problems, and epileptic encephalopathy. EEG may show multifocal epileptiform discharges.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Dravet syndrome (DS) is a severe developmental and epileptic encephalopathy characterized by the onset of prolonged febrile and afebrile seizures in infancy, and evolving to drug-resistant epilepsy with accompanying cognitive, behavioral, and motor impairment."
+        },
+        {
+          "src": "S1",
+          "quote": "Multifocal epileptiform discharges: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Progressive gait ataxia, a characteristic crouched gait, and Parkinson's symptoms may develop.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Progressive gait ataxia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S18",
+          "quote": "Ataxia, a characteristic crouched gait and Parkinson's symptoms may develop in some individuals."
+        },
+        {
+          "src": "S1",
+          "quote": "Parkinsonism: Frequent (79-30%)."
+        }
+      ],
+      "part": "Movement",
+      "name": "Movement"
+    },
+    {
+      "text": "Autistic behaviour, anxiety, and obsessive-compulsive traits are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Autistic behavior: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anxiety: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Obsessive-compulsive trait: Frequent (79-30%)."
+        }
+      ],
+      "part": "Behaviour",
+      "name": "Behaviour"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Blood counts should be obtained before starting stiripentol and then every 6 months to monitor for neutropenia and thrombocytopenia.",
+      "evidence": [
+        {
+          "src": "S54",
+          "quote": "Neutropenia and Thrombocytopenia: Blood counts should be obtained prior to starting treatment with DIACOMIT and then every 6 months."
+        }
+      ],
+      "organ": "Blood",
+      "test": "Blood counts",
+      "who": "People taking stiripentol",
+      "start": "Before starting stiripentol",
+      "repeat": "Every 6 months"
+    },
+    {
+      "text": "Echocardiograms are required before starting fenfluramine, every 6 months during treatment, and once 3-6 months after treatment ends, to monitor for valvular heart disease and pulmonary arterial hypertension.",
+      "evidence": [
+        {
+          "src": "S56",
+          "quote": "Monitoring Prior to starting treatment, patients must undergo an echocardiogram to evaluate for valvular heart disease and pulmonary arterial hypertension. Echocardiograms should be repeated every 6 months, and once 3-6 months post-treatment with FINTEPLA."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Echocardiogram",
+      "who": "People taking fenfluramine",
+      "start": "Before starting fenfluramine",
+      "repeat": "Every 6 months during treatment, and once 3-6 months after treatment ends"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on the clinical presentation: prolonged febrile seizures in infancy, often hemiclonic. Genetic testing for SCN1A and other genes is recommended. EEG and MRI can support the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There was strong consensus that infants 2-15 months old, presenting with either a first prolonged hemiclonic seizure or first convulsive status epilepticus with fever or following vaccination, in the absence of another cause, should undergo genetic testing for DS."
+        },
+        {
+          "src": "S3",
+          "quote": "Strong consensus was reached regarding typical clinical presentation of Dravet syndrome, range of electroencephalography and magnetic resonance imaging findings, need for genetic testing, critical information that should be conveyed to families at diagnosis, priorities for seizure control and typical degree of control, seizure triggers and recommendations for avoidance, first- and second-line therapies for seizures, requirement and indications for rescue therapy, specific recommendations for comorbidity screening, and need for family support."
+        }
+      ]
+    },
+    {
+      "text": "Dravet syndrome can be underdiagnosed in adults with treatment-resistant epilepsy. Other genes besides SCN1A can cause similar conditions.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "It is likely that Dravet syndrome is underdiagnosed in adults with treatment-resistant epilepsy."
+        },
+        {
+          "src": "S11",
+          "quote": "Although most cases of DS arise from SCN1A variants, numerous other genes cause encephalopathies that are clinically similar."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "SCN1A mutations can also cause other conditions, including genetic epilepsy with febrile seizures plus (GEFS+), Doose syndrome, epilepsy of infancy with migrating focal seizures, West syndrome, Lennox-Gastaut syndrome, Rett syndrome, and nonsyndromic epileptic encephalopathy.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Aside from DS, SCN1A also causes other epileptic encephalopathies, such as GEFS+, Doose syndrome, EIMFS, West syndrome, LGS, Rett syndrome, and NEE."
+        }
+      ],
+      "name": "Other SCN1A-related conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Stiripentol (brand name Diacomit) is an approved medicine for seizures in Dravet syndrome. It is for patients taking clobazam who are at least 6 months old and weigh 7 kg or more. It is used with other medicines, not alone. In a trial comparing it to a dummy pill, 71% of children on stiripentol had more than half their clonic or tonic-clonic seizures reduced. Only 5% of those on the dummy pill saw this improvement. Common side effects include sleepiness, less appetite, and weight loss.",
+      "evidence": [
+        {
+          "src": "S54",
+          "quote": "DIACOMIT is indicated for the treatment of seizures associated with Dravet syndrome (DS) in patients taking clobazam who are 6 months of age and older and weighing 7 kg or more."
+        },
+        {
+          "src": "S21",
+          "quote": "15 (71%) patients were responders on stiripentol (including nine free of clonic or tonic-clonic seizures), whereas there was only one (5%) on placebo (none were seizure free; stiripentol 95% CI 52.1-90.7 vs placebo 0-14.6)."
+        },
+        {
+          "src": "S54",
+          "quote": "The most common adverse reactions, occurring in at least 10% of DIACOMIT-treated patients and more frequently than on placebo, included somnolence (67%), decreased appetite (45%), agitation (27%), ataxia (27%), weight decreased (27%), hypotonia (24%), nausea (15%), tremor (15%), dysarthria (12%), and insomnia (12%)."
+        }
+      ],
+      "name": "Stiripentol (Diacomit)",
+      "use": "Add-on treatment for seizures in Dravet syndrome, in patients taking clobazam, aged 6 months and older, weighing 7 kg or more",
+      "watch": "Somnolence, decreased appetite, weight loss, neutropenia, thrombocytopenia. Blood counts should be monitored every 6 months.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Cannabidiol (Epidiolex) is an approved medicine for seizures associated with Dravet syndrome in patients 1 year of age and older. In a randomised placebo-controlled trial, cannabidiol reduced the median frequency of convulsive seizures from 12.4 to 5.9 per month, compared with a decrease from 14.9 to 14.1 with placebo. Common side effects include somnolence, decreased appetite, diarrhea, and liver enzyme elevations.",
+      "evidence": [
+        {
+          "src": "S55",
+          "quote": "EPIDIOLEX is indicated for the treatment of seizures associated with Lennox-Gastaut syndrome (LGS), Dravet syndrome (DS), or tuberous sclerosis complex (TSC) in patients 1 year of age and older."
+        },
+        {
+          "src": "S20",
+          "quote": "The median frequency of convulsive seizures per month decreased from 12.4 to 5.9 with cannabidiol, as compared with a decrease from 14.9 to 14.1 with placebo (adjusted median difference between the cannabidiol group and the placebo group in change in seizure frequency, -22.8 percentage points; 95% confidence interval [CI], -41.1 to -5.4; P=0.01)."
+        },
+        {
+          "src": "S55",
+          "quote": "The most common adverse reactions (10% or more for EPIDIOLEX and greater than placebo) in patients with Lennox-Gastaut syndrome or Dravet syndrome are: somnolence; decreased appetite; diarrhea; transaminase elevations; fatigue, malaise, and asthenia; rash; insomnia, sleep disorder, and poor quality sleep; and infections."
+        }
+      ],
+      "name": "Cannabidiol (Epidiolex)",
+      "use": "Add-on treatment for seizures in Dravet syndrome, in patients 1 year of age and older",
+      "watch": "Somnolence, decreased appetite, diarrhea, liver enzyme elevations, fatigue, rash, insomnia.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Fenfluramine (Fintepla) is an approved medicine for seizures associated with Dravet syndrome in patients 2 years of age and older. In a randomised placebo-controlled trial, fenfluramine 0.7 mg/kg/day showed a 62.3% greater reduction in mean monthly convulsive seizure frequency compared with placebo. Common side effects include decreased appetite, somnolence, diarrhea, and constipation. Cardiac monitoring with echocardiograms is required before starting, every 6 months during treatment, and after treatment ends, due to the risk of valvular heart disease and pulmonary arterial hypertension.",
+      "evidence": [
+        {
+          "src": "S56",
+          "quote": "FINTEPLA is indicated for the treatment of seizures associated with Dravet syndrome (DS) and Lennox-Gastaut syndrome (LGS) in patients 2 years of age and older."
+        },
+        {
+          "src": "S23",
+          "quote": "The study met its primary efficacy endpoint, with fenfluramine 0·7 mg/kg per day showing a 62·3% greater reduction in mean MCSF compared with placebo (95% CI 47·7-72·8, p"
+        },
+        {
+          "src": "S56",
+          "quote": "The most common adverse reactions (incidence at least 10% and greater than placebo) in patients with Dravet syndrome were decreased appetite; somnolence, sedation, lethargy; diarrhea; constipation; abnormal echocardiogram; fatigue, malaise, asthenia; ataxia, balance disorder, gait disturbance; blood pressure increased; drooling, salivary hypersecretion; pyrexia; upper respiratory tract infection; vomiting; decreased weight; fall; status epilepticus."
+        },
+        {
+          "src": "S56",
+          "quote": "Monitoring Prior to starting treatment, patients must undergo an echocardiogram to evaluate for valvular heart disease and pulmonary arterial hypertension. Echocardiograms should be repeated every 6 months, and once 3-6 months post-treatment with FINTEPLA."
+        }
+      ],
+      "name": "Fenfluramine (Fintepla)",
+      "use": "Add-on treatment for seizures in Dravet syndrome, in patients 2 years of age and older",
+      "watch": "Decreased appetite, somnolence, diarrhea, constipation, valvular heart disease, pulmonary arterial hypertension. Cardiac monitoring with echocardiograms is required.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Valproate and clobazam are commonly used as first-line therapies for seizures in Dravet syndrome. Benzodiazepines are used for rescue treatment of prolonged seizures.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "This review will focus predominantly on the prophylactic medical management of seizures, addressing both first-line therapies (valproate and clobazam) as well as second-line (stiripentol, topiramate, ketogenic diet) or later options (levetiracetam, bromides, vagus nerve stimulation)."
+        },
+        {
+          "src": "S3",
+          "quote": "Beyond the initial treatment with benzodiazepines and use of valproate, there was no consensus on the optimal in-hospital management of convulsive status epilepticus."
+        }
+      ],
+      "name": "Valproate and clobazam",
+      "use": "First-line treatment for seizures in Dravet syndrome",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Topiramate is a second-line option for seizures in Dravet syndrome. In an open-label trial, 16.7% of patients had 100% fewer seizures and 55.5% had more than a 50% seizure decrease.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "This review will focus predominantly on the prophylactic medical management of seizures, addressing both first-line therapies (valproate and clobazam) as well as second-line (stiripentol, topiramate, ketogenic diet) or later options (levetiracetam, bromides, vagus nerve stimulation)."
+        },
+        {
+          "src": "S32",
+          "quote": "After a mean period of 11.9 months (range 2-24 months), three patients (16.7%) had 100% fewer seizures and ten patients (55.5%) had a more than 50% seizure decrease."
+        }
+      ],
+      "name": "Topiramate",
+      "use": "Second-line add-on treatment for seizures in Dravet syndrome",
+      "watch": "Weight loss, hypermenorrhoea, renal microlithiasis, nervousness, dysarthric speech",
+      "standing": "In use"
+    },
+    {
+      "text": "The ketogenic diet is a non-pharmacologic treatment option for Dravet syndrome when seizures are not controlled by medicines. An Italian consensus statement provides guidance on its clinical management.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Ketogenic diet is a nonpharmacologic treatment for childhood epilepsy not amenable to drugs."
+        },
+        {
+          "src": "S6",
+          "quote": "Sodium valproate, clobazam, stiripentol, and topiramate are all medications that may lead to benefit, as well as the ketogenic diet."
+        }
+      ],
+      "name": "Ketogenic diet",
+      "use": "Non-pharmacologic treatment for seizures in Dravet syndrome when medicines are not effective",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Levetiracetam is a later option for seizures in Dravet syndrome. In an open-label trial, 64.2% of patients responded for tonic-clonic seizures, 60% for myoclonic seizures, and 60% for focal seizures.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "This review will focus predominantly on the prophylactic medical management of seizures, addressing both first-line therapies (valproate and clobazam) as well as second-line (stiripentol, topiramate, ketogenic diet) or later options (levetiracetam, bromides, vagus nerve stimulation)."
+        },
+        {
+          "src": "S33",
+          "quote": "Responders were 64.2% for tonic-clonic, 60% for myoclonic, 60% for focal, and 44.4% for absence seizures."
+        }
+      ],
+      "name": "Levetiracetam",
+      "use": "Later add-on treatment for seizures in Dravet syndrome",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Bromides, such as potassium bromide, may be used in resistant cases. In a Japanese survey, potassium bromide showed excellent efficacy against status epilepticus in 41.7% of patients. It is considered a later option.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Bromides may be utilized in resistant cases."
+        },
+        {
+          "src": "S7",
+          "quote": "Among the anti-epileptic drugs (AEDs) used daily, excellent efficacy against SE evolution was obtained with the following: potassium bromide (KBr) (41.7%), zonisamide (ZNS) (13.5%), clobazam (CLB) (10.0%), valproate (VPA) (8.0%), phenobarbital (PB) (6.7%), and phenytoin (PHT) (2.6%)."
+        }
+      ],
+      "name": "Bromides (potassium bromide)",
+      "use": "Later add-on treatment for resistant seizures in Dravet syndrome",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Vagus nerve stimulation is a later option for seizures in Dravet syndrome. Consensus was not as strong regarding its use compared with first- and second-line therapies.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "This review will focus predominantly on the prophylactic medical management of seizures, addressing both first-line therapies (valproate and clobazam) as well as second-line (stiripentol, topiramate, ketogenic diet) or later options (levetiracetam, bromides, vagus nerve stimulation)."
+        },
+        {
+          "src": "S3",
+          "quote": "Consensus was not as strong regarding later therapies, including vagus nerve stimulation and callosotomy, and for specific therapies of associated comorbidities."
+        }
+      ],
+      "name": "Vagus nerve stimulation",
+      "use": "Later option for seizures in Dravet syndrome",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Zorevunersen (STK-001) is an investigational medicine being studied in clinical trials for Dravet syndrome. A Phase 2 study is recruiting toddlers and infants, and a Phase 3 study is evaluating its efficacy, safety, and tolerability in patients aged 2 to 17 years.",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "An Open-Label Study Evaluating the Safety, Pharmacokinetics, and Efficacy of Zorevunersen in Toddlers and Infants With Dravet Syndrome. Status: RECRUITING. Phase: PHASE2."
+        },
+        {
+          "src": "S52",
+          "quote": "A Double-blind Study Evaluating the Efficacy, Safety, and Tolerability of Zorevunersen in Patients With Dravet Syndrome. Status: ACTIVE_NOT_RECRUITING. Phase: PHASE3."
+        },
+        {
+          "src": "S52",
+          "quote": "Ages: 2 Years to 17 Years."
+        }
+      ],
+      "name": "Zorevunersen (STK-001)",
+      "use": "Investigational treatment for Dravet syndrome",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "ETX101 is an investigational gene therapy being studied in a Phase 1/2 study for children with SCN1A-positive Dravet syndrome aged 6 to 47 months.",
+      "evidence": [
+        {
+          "src": "S40",
+          "quote": "A Clinical Study to Evaluate the Safety and Efficacy of ETX101, an AAV9-Delivered Gene Therapy in Children With SCN1A-positive Dravet Syndrome. Status: ACTIVE_NOT_RECRUITING. Phase: PHASE1/PHASE2."
+        },
+        {
+          "src": "S40",
+          "quote": "Ages: 6 Months to 47 Months."
+        }
+      ],
+      "name": "ETX101 (gene therapy)",
+      "use": "Investigational gene therapy for SCN1A-positive Dravet syndrome",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Clemizole hydrochloride (EPX-100) is an investigational medicine being studied in a Phase 3 trial for Dravet syndrome.",
+      "evidence": [
+        {
+          "src": "S46",
+          "quote": "A Study of EPX-100 (Clemizole Hydrochloride) in Participants With Dravet Syndrome. Status: RECRUITING. Phase: PHASE3."
+        }
+      ],
+      "name": "Clemizole hydrochloride (EPX-100)",
+      "use": "Investigational therapy for Dravet syndrome",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "LP352 is an investigational medicine being studied in a Phase 3 trial for the treatment of seizures in children and adults with Dravet syndrome.",
+      "evidence": [
+        {
+          "src": "S51",
+          "quote": "A Phase 3, Placebo-Controlled Study to Investigate LP352 in Children and Adults With Dravet Syndrome (DS). Status: ACTIVE_NOT_RECRUITING. Phase: PHASE3."
+        }
+      ],
+      "name": "LP352",
+      "use": "Investigational treatment for seizures in Dravet syndrome",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "ION337 is an investigational medicine being studied in a Phase 1/2 trial for the treatment of Dravet syndrome in children aged 2 to 12 years.",
+      "evidence": [
+        {
+          "src": "S47",
+          "quote": "ASCEND: Safety and Tolerability of ION337 for the Treatment of Dravet Syndrome. Status: RECRUITING. Phase: PHASE1/PHASE2."
+        },
+        {
+          "src": "S47",
+          "quote": "Ages: 2 Years to 12 Years."
+        }
+      ],
+      "name": "ION337",
+      "use": "Investigational treatment for Dravet syndrome",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "RC001 is an investigational medicine being studied in an early Phase 1 trial for Dravet syndrome in children aged 2 to 18 years. It is given intrathecally.",
+      "evidence": [
+        {
+          "src": "S43",
+          "quote": "A Study to Evaluate the Safety and Pharmacokinetics of RC001 in Children With Dravet Syndrome. Status: RECRUITING. Phase: EARLY_PHASE1."
+        },
+        {
+          "src": "S43",
+          "quote": "Ages: 2 Years to 18 Years."
+        },
+        {
+          "src": "S43",
+          "quote": "This is an open-label, single-center study to evaluate the safety, tolerability, pharmacokinetics, and preliminary efficacy of intrathecal RC001 in patients with Dravet syndrome aged 2 to 18 years."
+        }
+      ],
+      "name": "RC001",
+      "use": "Investigational intrathecal treatment for Dravet syndrome",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "BMB-101 is an investigational medicine being studied in a Phase 2 pilot trial for developmental epileptic encephalopathies including Dravet syndrome in adults aged 18 to 65 years.",
+      "evidence": [
+        {
+          "src": "S42",
+          "quote": "BMB-101 in Absence Epilepsy and DEE. Status: RECRUITING. Phase: PHASE2."
+        },
+        {
+          "src": "S42",
+          "quote": "Ages: 18 Years to 65 Years."
+        },
+        {
+          "src": "S42",
+          "quote": "The study is a pilot, open-label, study to test whether BMB-101 is safe and effective in reducing the frequency of seizures in subjects with Absence Epilepsy including Epilepsy with Eyelid Myoclonia (also called Jeavons Syndrome) as well as Developmental Epileptic Encephalopathies such as Dravet and Lennox Gastaut."
+        }
+      ],
+      "name": "BMB-101",
+      "use": "Investigational treatment for developmental epileptic encephalopathies including Dravet syndrome",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Clobazam is a medicine that was part of the background treatment in a controlled trial for severe myoclonic epilepsy in infancy. In that trial, children were given stiripentol or placebo on top of valproate and clobazam.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Stiripentol is an inhibitor of cytochrome P450 that showed antiepileptic efficacy in severe myoclonic epilepsy in infancy (SMEI) in association with clobazam and valproate in an open study."
+        },
+        {
+          "src": "S21",
+          "quote": "To confirm these results, 41 children with SMEI were included in a randomised, placebo-controlled, add-on trial."
+        },
+        {
+          "src": "S21",
+          "quote": "After a baseline period of 1 month, placebo (n=20) or stiripentol (n=21) was added to valproate and clobazam during a double-blind period of 2 months."
+        }
+      ],
+      "name": "Clobazam",
+      "use": "Seizures in severe myoclonic epilepsy in infancy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Valproate is a medicine that can be used to treat seizures in severe myoclonic epilepsy in infancy (SMEI). In a controlled trial for SMEI, it was part of the background treatment for children who were given stiripentol or placebo.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Stiripentol is an inhibitor of cytochrome P450 that showed antiepileptic efficacy in severe myoclonic epilepsy in infancy (SMEI) in association with clobazam and valproate in an open study."
+        },
+        {
+          "src": "S21",
+          "quote": "To confirm these results, 41 children with SMEI were included in a randomised, placebo-controlled, add-on trial."
+        },
+        {
+          "src": "S21",
+          "quote": "After a baseline period of 1 month, placebo (n=20) or stiripentol (n=21) was added to valproate and clobazam during a double-blind period of 2 months."
+        }
+      ],
+      "name": "Valproate",
+      "use": "Seizures in severe myoclonic epilepsy in infancy (SMEI)",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Dravet syndrome is inherited in an autosomal dominant pattern. However, most cases are caused by new (de novo) mutations that occur in the child and were not present in the parents. Over 80% of patients carry a de novo mutation in the SCN1A gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S13",
+          "quote": "Over 80% of patients diagnosed with DS carry a de novo mutation within the voltage-gated sodium channel gene SCN1A and these patients suffer with drug resistant and life-threatening seizures."
+        }
+      ],
+      "q": "Inheritance and recurrence risk"
+    }
+  ],
+  "living": [
+    {
+      "text": "A multidisciplinary team including specialists in physical, occupational, and speech therapy, neuropsychology, and social work can help. Families may need assistance from both clinical and non-clinical structures to cope with the condition.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "In addition to addressing seizures, holistic care for a patient with Dravet syndrome must involve a multidisciplinary team that includes specialists in physical, occupational and speech therapy, neuropsychology, social work and physical medicine."
+        },
+        {
+          "src": "S8",
+          "quote": "As it is still not a curable disease, families need to be taught how to cope with the disorder and will require assistance from both clinical and non-clinical structures."
+        }
+      ],
+      "title": "Daily life and support"
+    },
+    {
+      "text": "Families should be counselled on avoiding triggers that commonly induce seizures, including fever, flashing lights, and patterns. Preventing status epilepticus and generalized tonic-clonic seizures may help lower the risk of sudden unexpected death in epilepsy. All patients need home-rescue medication and a status epilepticus protocol.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Families must be counselled on non-pharmacologic strategies to reduce seizure risk, including avoidance of triggers that commonly induce seizures (including hyperthermia, flashing lights and patterns)."
+        },
+        {
+          "src": "S5",
+          "quote": "Preventing status epilepticus and generalized tonic-clonic seizures could potentially lower the risk of sudden unexpected death in epilepsy."
+        },
+        {
+          "src": "S17",
+          "quote": "In addition to prophylactic treatment, all patients need home-rescue medication and a status epilepticus protocol that can be carried out in their local hospital."
+        }
+      ],
+      "title": "Seizure triggers and safety"
+    }
+  ],
+  "differ": [
+    {
+      "q": "When to start disease-modifying therapies",
+      "a": {
+        "text": "Doctors and caregivers agreed that medicines which change the course of the disease should be used if they are shown to be safe and effective for seizures and/or for reducing other health problems. They were less sure about when to start them. Caregivers tended to be more cautious than doctors.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Whereas there was agreement for recommendation of disease-modifying therapies, if they are proven safe and efficacious for seizures and/or reduction of comorbidities, there was less consensus for when these should be started, with caregivers being more conservative than physicians."
+          }
+        ]
+      },
+      "b": {
+        "text": "Finding the condition early and starting these and other medicines sooner may lead to better long-term results. This could include less severe problems with thinking, movement, and behaviour.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Early diagnosis resulting in earlier treatment with these and other medications may improve prognosis of long-term outcomes, including less severity of cognitive, motor, and behavioral impairments."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the likely cause of my child's seizures, and has genetic testing been done or is it recommended?",
+        "What are the main seizure triggers we should avoid at home and at school?",
+        "What rescue medication should we have at home, and when should we use it?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "Which medicines are safe to use, and which should we avoid in Dravet syndrome?",
+        "What side effects should we watch for, and how often do we need blood tests or heart checks?",
+        "How should we manage fever to reduce the risk of prolonged seizures?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "What support is available for my child's learning, behaviour, and movement?",
+        "How can we reduce the risk of sudden unexpected death in epilepsy?",
+        "What should we expect as my child grows older, and how can we prepare for adult care?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The reason for the higher risk of death in Dravet syndrome is not fully known. It may be due to the severity of the epilepsy, or a genetic tendency towards sudden unexpected death in epilepsy.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The cause of this excess mortality remains elusive but may be explained by epilepsy severity, as well as genetic susceptibility to SUDEP."
+        }
+      ]
+    },
+    {
+      "text": "The long-term outcome of cognitive and behavioural impairment in Dravet syndrome has not been fully evaluated.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Global mental retardation, attention deficit and psychotic behavior have been reported but the long-term outcome has not been evaluated."
+        }
+      ]
+    },
+    {
+      "text": "The usual risk of major birth defects and miscarriage in Dravet syndrome is not known. There is not enough information about the developmental risks of using cannabidiol or fenfluramine in pregnant women.",
+      "evidence": [
+        {
+          "src": "S54",
+          "quote": "The background risk of major birth defects and miscarriage in Dravet syndrome is unknown."
+        },
+        {
+          "src": "S55",
+          "quote": "There are no adequate data on the developmental risks associated with the use of EPIDIOLEX in pregnant women."
+        },
+        {
+          "src": "S56",
+          "quote": "There are no data on FINTEPLA use in pregnant women."
+        }
+      ]
+    }
+  ]
+}

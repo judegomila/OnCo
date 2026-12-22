@@ -1,0 +1,385 @@
+{
+  "orpha": "1425",
+  "slug": "desbuquois-syndrome",
+  "name": "Desbuquois syndrome",
+  "synonyms": [
+    "DBQD",
+    "Desbuquois dysplasia"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1425",
+      "url": "https://www.orpha.net/en/disease/detail/1425",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Szmuk 2005: Use of CobraPLA for airway management in a neonate with Desbuquois syndrome. Case report and anesthetic implications",
+      "url": "https://doi.org/10.1111/j.1460-9592.2005.01489.x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Özalp 2025: Prenatal diagnosis and management of desbuquois dysplasia type 1 due to CANT1 mutation: A case report",
+      "url": "https://doi.org/10.1016/j.tjog.2024.11.010",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Piwar 2024: Clinical and Genetic Insights into Desbuquois Dysplasia: Review of 111 Case Reports",
+      "url": "https://doi.org/10.3390/ijms25179700",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Öztürk 2025: Desbuquois dysplasia and cardiovascular complications: a retrospective cohort study",
+      "url": "https://doi.org/10.1007/s00431-025-06231-4",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Desbuquois syndrome is a rare inherited bone disorder that causes profound dwarfism, joint hypermobility, and unique vertebral and metaphyseal anomalies. It is passed from both parents and is found in fewer than 1 in 1,000,000 people worldwide.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S4",
+        "quote": "Desbuquois dysplasia is a rare but severe condition characterized by profound dwarfism, distinct facial features, joint hypermobility with multiple dislocations, and unique vertebral and metaphyseal anomalies."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "In a study of nine patients, 77% had mitral valve prolapse and 77% had widening of the aorta. The study notes that this heart condition can start early and get worse over time, so early detection is important.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The most common cardiac findings included mitral valve prolapse (seven patients, 77%), ascending aortic dilatation (seven patients, 77%), aortic root enlargement (six patients, 66%), small atrial septal defect (ASD) (five patients, 55%), bicuspid aortic valve (two patients, 22%), and ventricular septal defect (VSD) (one patient, 11%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Aortopathy develops early and can progress to a severe stage. Early detection of cardiac abnormalities and timely initiation of medical treatment may significantly improve the long-term prognosis of the disease."
+        }
+      ]
+    },
+    {
+      "text": "Care focuses on managing symptoms, such as using physical therapy to help with loose joints. Because the face and neck can make breathing tubes difficult, doctors need to plan carefully for any operations.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The management of patients with Desbuquois dysplasia requires a multidisciplinary approach tailored to the specific clinical manifestations and the severity of the condition."
+        },
+        {
+          "src": "S4",
+          "quote": "A regular physical therapy program is recommended to address joint laxity and to prevent or delay the onset of early-onset osteoarthritis, which is a common complication."
+        },
+        {
+          "src": "S4",
+          "quote": "careful airway management is crucial, particularly in cases where craniofacial abnormalities complicate tracheal intubation."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Fewer than 1 in 1,000,000"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Main genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: CANT1, XYLT1, CSGALNACT1."
+        }
+      ],
+      "value": "CANT1, XYLT1, CSGALNACT1"
+    },
+    {
+      "text": "Typical size at birth",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients in this cohort had a median birth weight of 2505 g, a median length of 40 cm, and a median occipitofrontal circumference of 33 cm."
+        }
+      ],
+      "value": "40 cm length"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This leads to very short limbs and joints that are too loose and can slip out of place.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This condition belongs to the group of osteochondrodysplasias and is characterized by severe dwarfism with micromelia, facial dysmorphism, joint hypermobility with multiple dislocations, vertebral and metaphyseal anomalies, and accelerated ossification of the carpal and tarsal bones."
+        }
+      ]
+    },
+    {
+      "text": "The same changes can also affect the heart valves and the large blood vessel that carries blood from the heart.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cardiac manifestations, such as aortic root dilatation and mitral valve prolapse, have also been reported, likely due to impaired proteoglycan production."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can be seen on a pregnancy scan, showing a small chest and severe limb anomalies.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ultrasound at our clinic revealed a hypoplastic thorax, severe limb anomalies, brachydactyly, overlapping fingers, clubfoot, and rocker-bottom feet, along with ventricular septal defects (VSDs)."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Babies are born with a median length of 40 cm and a median birth weight of 2,505 g.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients in this cohort had a median birth weight of 2505 g, a median length of 40 cm, and a median occipitofrontal circumference of 33 cm."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "At birth"
+    },
+    {
+      "text": "Bones grow faster than usual in some areas, and heart problems like a widening of the aorta can start early and get worse.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Accelerated skeletal maturation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Aortopathy develops early and can progress to a severe stage."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Joints are loose and can dislocate, and the spine can develop deformities.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Joint hypermobility: Very frequent (99-80%). Short neck: Very frequent (99-80%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Surgical interventions may be necessary for severe joint dislocations, spinal deformities, or other significant skeletal abnormalities."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Bones and joints"
+    },
+    {
+      "text": "The valves can be loose, and the main artery can widen. Holes in the heart wall are also possible.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The most common cardiac findings included mitral valve prolapse (seven patients, 77%), ascending aortic dilatation (seven patients, 77%), aortic root enlargement (six patients, 66%), small atrial septal defect (ASD) (five patients, 55%), bicuspid aortic valve (two patients, 22%), and ventricular septal defect (VSD) (one patient, 11%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The nose bridge is often low, the eyes may stick out, and the neck is short. Glaucoma (high pressure in the eye) is very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Glaucoma: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Proptosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Depressed nasal bridge: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face and eyes",
+      "name": "Face and eyes"
+    },
+    {
+      "text": "Some people have learning difficulties or delays in reaching milestones like walking.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Developmental delay or intellectual disability were reported in 20 patients, while motor delay was noted in 15 patients."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "It can be found before birth on an ultrasound scan that shows short bones and a small chest.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ultrasound at our clinic revealed a hypoplastic thorax, severe limb anomalies, brachydactyly, overlapping fingers, clubfoot, and rocker-bottom feet, along with ventricular septal defects (VSDs)."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can look for changes in the CANT1 gene to confirm the type.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Genetic testing identified a homozygous pathogenic variant in the CANT1 gene (c.902_906dup, p.Ser303AlafsTer21)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Desbuquois syndrome has very loose joints and specific bone shapes on X-rays.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This condition belongs to the group of osteochondrodysplasias and is characterized by severe dwarfism with micromelia, facial dysmorphism, joint hypermobility with multiple dislocations, vertebral and metaphyseal anomalies, and accelerated ossification of the carpal and tarsal bones."
+        }
+      ],
+      "name": "Other skeletal dysplasias"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Physical therapy is used to help with loose joints and to try to prevent early wear and tear on the joints.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A regular physical therapy program is recommended to address joint laxity and to prevent or delay the onset of early-onset osteoarthritis, which is a common complication."
+        }
+      ],
+      "name": "Physical therapy",
+      "use": "Joint laxity and osteoarthritis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery may be needed to fix joints that have slipped out of place or to straighten the spine.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Surgical interventions may be necessary for severe joint dislocations, spinal deformities, or other significant skeletal abnormalities."
+        }
+      ],
+      "name": "Surgery",
+      "use": "Joint dislocations and spinal deformities",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Special breathing tubes may be needed for operations because the face and neck can make it hard to put a tube down the windpipe.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The airway was managed with a new supraglottic device - the CobraPLA. Although intubation through this device was not possible in this instance, CobraPLA provided a satisfactory supraglottic airway."
+        },
+        {
+          "src": "S4",
+          "quote": "careful airway management is crucial, particularly in cases where craniofacial abnormalities complicate tracheal intubation."
+        }
+      ],
+      "name": "Airway management",
+      "use": "Difficult breathing during operations",
+      "watch": "Intubation may not be possible",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is passed down in an autosomal recessive way, which means a child needs to inherit two copies of the changed gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of Desbuquois syndrome does my child have?",
+        "Which genes were tested, and what did the results show?",
+        "What kind of heart checks will we need, and how often?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What can we expect for my child's growth and development?",
+        "Will my child need surgery for their joints or spine?",
+        "How can we help with learning and daily activities at home?"
+      ]
+    },
+    {
+      "when": "For the whole family",
+      "qs": [
+        "Can our other children be tested for the gene change?",
+        "What support is available for us as parents?",
+        "Who should we contact if we notice new symptoms?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how the gene changes lead to the bone problems seen in this condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Further research is needed to more precisely determine how mutations in CANT1 affect bone tissue development and function in Desbuquois dysplasia."
+        }
+      ]
+    },
+    {
+      "text": "There are no specific medicines or cures yet, and doctors are still looking for ways to treat the root cause.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although targeted therapies for Desbuquois dysplasia are currently lacking, future research should focus on identifying specific biomarkers and understanding the pathogenic pathways involved."
+        }
+      ]
+    }
+  ]
+}

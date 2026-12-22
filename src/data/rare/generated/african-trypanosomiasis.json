@@ -1,0 +1,624 @@
+{
+  "orpha": "3385",
+  "slug": "african-trypanosomiasis",
+  "name": "African trypanosomiasis",
+  "synonyms": [
+    "Sleeping sickness"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3385",
+      "url": "https://www.orpha.net/en/disease/detail/3385",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Lindner 2020: New WHO guidelines for treatment of gambiense human African trypanosomiasis including fexinidazole: substantial changes for clinical practice",
+      "url": "https://doi.org/10.1016/s1473-3099(19)30612-7",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Lindner 2025: New WHO guidelines for treating rhodesiense human African trypanosomiasis: expanded indications for fexinidazole and pentamidine",
+      "url": "https://doi.org/10.1016/s1473-3099(24)00581-4",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Mulenga 2020: Insights into the Control and Management of Human and Bovine African Trypanosomiasis in Zambia between 2009 and 2019-A Review",
+      "url": "https://doi.org/10.3390/tropicalmed5030115",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Büscher 2017: Human African trypanosomiasis",
+      "url": "https://doi.org/10.1016/s0140-6736(17)31510-6",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Informal 2018: Do Cryptic Reservoirs Threaten Gambiense-Sleeping Sickness Elimination?",
+      "url": "https://doi.org/10.1016/j.pt.2017.11.008",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Dickie 2020: New Drugs for Human African Trypanosomiasis: A Twenty First Century Success Story",
+      "url": "https://doi.org/10.3390/tropicalmed5010029",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Kennedy 2019: Clinical and Neuropathogenetic Aspects of Human African Trypanosomiasis",
+      "url": "https://doi.org/10.3389/fimmu.2019.00039",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Kennedy 2019: Update on human African trypanosomiasis (sleeping sickness)",
+      "url": "https://doi.org/10.1007/s00415-019-09425-7",
+      "kind": "review"
+    },
+    "S21": {
+      "label": "Blum 2006: Clinical aspects of 2541 patients with second stage human African trypanosomiasis",
+      "url": "https://doi.org/10.1016/j.actatropica.2005.08.001",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Priotto 2007: Nifurtimox-eflornithine combination therapy for second-stage Trypanosoma brucei gambiense sleeping sickness: a randomized clinical trial in Congo",
+      "url": "https://doi.org/10.1086/522982",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Blum 2001: Clinical description of encephalopathic syndromes and risk factors for their occurrence and outcome during melarsoprol treatment of human African trypanosomiasis",
+      "url": "https://doi.org/10.1046/j.1365-3156.2001.00710.x",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "Priotto 2008: Safety and effectiveness of first line eflornithine for Trypanosoma brucei gambiense sleeping sickness in Sudan: cohort study",
+      "url": "https://doi.org/10.1136/bmj.39485.592674.be",
+      "kind": "study"
+    },
+    "S35": {
+      "label": "FDA label: Fexinidazole",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=74a611bc-9977-46bb-b626-0370b3031628",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "African trypanosomiasis is a parasitic infection spread by tsetse flies in sub-Saharan Africa. It causes fever, sleep problems, and can progress to coma if untreated.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Human African trypanosomiasis (sleeping sickness) is a parasitic infection that almost invariably progresses to death unless treated."
+      },
+      {
+        "src": "S19",
+        "quote": "Transmitted by the bite of the tsetse fly, it puts 70 million people at risk throughout sub-Saharan Africa and is usually fatal if untreated or inadequately treated."
+      },
+      {
+        "src": "S1",
+        "quote": "Periodic fever: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Sleep abnormality: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Coma: Very rare (<4-1%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "African trypanosomiasis is caused by two subspecies of Trypanosoma brucei: T. b. gambiense (West and Central Africa) and T. b. rhodesiense (East and Southern Africa). The disease has two stages: an early haemolymphatic stage and a late meningoencephalitic stage when parasites cross into the central nervous system.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The one found in West and Central Africa is caused by Trypanosoma brucei gambiense, and the other, found in East and Southern Africa, is caused by Trypanosoma brucei rhodesiense."
+        },
+        {
+          "src": "S15",
+          "quote": "Infection with either disease variant results in an early haemolymphatic-stage followed by a late encephalitic-stage when the parasites migrate into the CNS."
+        }
+      ]
+    },
+    {
+      "text": "The number of reported cases has fallen dramatically. Fewer than 3000 cases were reported in 2015, and fewer than 1000 in 2018. The disease is targeted for elimination by the World Health Organization.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Fewer than 3000 cases were reported in 2015, and the disease is targeted for elimination by WHO."
+        },
+        {
+          "src": "S13",
+          "quote": "The incidence of HAT is now at a historic low (fewer than 1000 cases reported in 2018)."
+        }
+      ]
+    },
+    {
+      "text": "Treatment depends on the subspecies and disease stage. For gambiense HAT, fexinidazole is now first-line for both stages in patients aged 6 and older weighing at least 20 kg, provided cerebrospinal fluid white cell count is below 100 per microlitre. Nifurtimox-eflornithine combination therapy remains recommended for higher white cell counts. For rhodesiense HAT, fexinidazole replaces suramin and melarsoprol as first-line therapy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fexinidazole is recommended for individuals who are aged 6 years and older with a bodyweight of 20 kg or more, who have first-stage or second-stage gambiense human African trypanosomiasis and a cerebrospinal fluid leucocyte count less than 100 per μL."
+        },
+        {
+          "src": "S2",
+          "quote": "Nifurtimox-eflornithine combination therapy remains recommended for patients with 100 leucocytes per μL or more."
+        },
+        {
+          "src": "S3",
+          "quote": "Fexinidazole replaces suramin and melarsoprol as the first-line therapy in individuals aged 6 years and older with a bodyweight of 20 kg or more."
+        }
+      ]
+    },
+    {
+      "text": "The disease is not inherited. It is acquired through the bite of an infected tsetse fly. There is no vaccine, so control relies on case detection, treatment, and vector control.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S19",
+          "quote": "Transmitted by the bite of the tsetse fly"
+        },
+        {
+          "src": "S10",
+          "quote": "In the absence of a vaccine, disease control relies on case detection and treatment, and vector control."
+        }
+      ]
+    },
+    {
+      "text": "Latent infections in humans and possible animal reservoirs may challenge elimination goals. Some infected people remain asymptomatic for years or even decades, and the parasite has been found in various domestic and wild animals.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "These latently infected people may carry trypanosomes for years or even decades, as was first described half a century ago in West Africa"
+        },
+        {
+          "src": "S11",
+          "quote": "T. b. gambiense can infect a variety of domestic animals and wildlife"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "African trypanosomiasis is a parasitic infection spread by tsetse flies in sub-Saharan Africa.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Human African trypanosomiasis (sleeping sickness) is a parasitic infection that almost invariably progresses to death unless treated."
+        },
+        {
+          "src": "S19",
+          "quote": "Transmitted by the bite of the tsetse fly, it puts 70 million people at risk throughout sub-Saharan Africa"
+        }
+      ],
+      "value": "Parasitic infection"
+    },
+    {
+      "text": "The disease has two stages: early haemolymphatic and late meningoencephalitic.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Infection with either disease variant results in an early haemolymphatic-stage followed by a late encephalitic-stage when the parasites migrate into the CNS."
+        }
+      ],
+      "value": "Two stages"
+    },
+    {
+      "text": "Fewer than 1000 cases were reported in 2018.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The incidence of HAT is now at a historic low (fewer than 1000 cases reported in 2018)."
+        }
+      ],
+      "value": "Fewer than 1000 cases in 2018"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A tsetse fly carrying the parasite bites a person and injects the trypanosomes into the bloodstream.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Transmitted by the bite of the tsetse fly"
+        },
+        {
+          "src": "S13",
+          "quote": "Parasites injected into the bloodstream cause a stage 1 infection"
+        }
+      ]
+    },
+    {
+      "text": "The parasites multiply in the blood and lymph, causing the early haemolymphatic stage with fever, headache, and lymph node swelling.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Parasites injected into the bloodstream cause a stage 1 infection, where replication is primarily associated with blood and lymph."
+        },
+        {
+          "src": "S1",
+          "quote": "Periodic fever: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Headache: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Lymphadenopathy: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the parasites enter the central nervous system, causing the late meningoencephalitic stage.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "However, the parasites then invade other organs, including the central nervous system (CNS). Once replicating in the CNS, the disease progresses to stage 2"
+        },
+        {
+          "src": "S35",
+          "quote": "Fexinidazole Tablets are indicated for the treatment of both the first-stage (hemolymphatic) and second-stage (meningoencephalitic) human African trypanosomiasis (HAT)"
+        }
+      ]
+    },
+    {
+      "text": "Without treatment, the disease almost invariably progresses to death.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Human African trypanosomiasis (sleeping sickness) is a parasitic infection that almost invariably progresses to death unless treated."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The disease can affect people of all ages.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    },
+    {
+      "text": "Under 7, swollen glands are less often seen (11.8 to 37.3%) than in older children or adults (56.4 to 61.2%). Fever peaks at ages 2 to 14 (26.1 to 28.7%). Underweight is far more common in children (43 to 56%) than adults (23.5%).",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "In children younger than 7 years, lymphadenopathy is less frequently reported (11.8-37.3%) than in older children or adults (56.4-61.2%). Fever is most frequently reported in children between 2 and 14 years of age (26.1-28.7%) and malnutrition is significantly more frequently observed in children of all ages (43-56%) than in adults (23.5%)."
+        }
+      ],
+      "age": "Children",
+      "title": "Children"
+    },
+    {
+      "text": "Fexinidazole is recommended for people aged 6 or older who weigh at least 20 kg. Children who are younger than 6 or weigh less than 20 kg cannot be treated with fexinidazole.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fexinidazole is recommended for individuals who are aged 6 years and older with a bodyweight of 20 kg or more"
+        },
+        {
+          "src": "S3",
+          "quote": "children below the age or weight limits remain ineligible for treatment with fexinidazole"
+        }
+      ],
+      "age": "6 years and older",
+      "title": "6 years and older"
+    }
+  ],
+  "body": [
+    {
+      "text": "The blood and lymph system are affected in the early stage, with fever, weight loss, and lymph node swelling.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Parasites injected into the bloodstream cause a stage 1 infection, where replication is primarily associated with blood and lymph."
+        },
+        {
+          "src": "S1",
+          "quote": "Periodic fever: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Weight loss: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Lymphadenopathy: Frequent (79-30%)."
+        }
+      ],
+      "part": "Blood and lymph system",
+      "name": "Blood and lymph system"
+    },
+    {
+      "text": "The liver and spleen can become enlarged (hepatosplenomegaly), which is a frequent finding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatosplenomegaly: Frequent (79-30%)."
+        }
+      ],
+      "part": "Liver and spleen",
+      "name": "Liver and spleen"
+    },
+    {
+      "text": "The heart can be affected, with abnormal EKG, arrhythmia, and rarely congestive heart failure or myocarditis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal EKG: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arrhythmia: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Congestive heart failure: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myocarditis: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The eyes can be affected, with optic neuritis, papilledema, and keratitis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Optic neuritis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Papilledema: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Keratitis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made by detecting the parasite in blood or lymph node fluid using microscopy. This is the gold standard but has low sensitivity, especially when parasite levels are low.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Despite the low sensitivity associated with microscopy, the test remains the gold standard for both HAT and AAT diagnosis because it is affordable."
+        },
+        {
+          "src": "S11",
+          "quote": "individuals who test positive in an RDT or in CATT must undergo microscopic examination of blood or lymph node fluid to confirm the presence of the parasite"
+        }
+      ]
+    },
+    {
+      "text": "Blood tests such as CATT and rapid diagnostic tests (RDTs) detect antibodies but cannot confirm an active infection. A positive result must be followed by a microscopic examination.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "individuals who test positive in an RDT or in CATT must undergo microscopic examination of blood or lymph node fluid to confirm the presence of the parasite"
+        },
+        {
+          "src": "S11",
+          "quote": "RDTs also have limitations – like CATT/ T. b. gambiense , they only detect antibodies, and their specificity is not 100%"
+        }
+      ]
+    },
+    {
+      "text": "A lumbar puncture is needed to determine the disease stage by examining cerebrospinal fluid for parasites and white cell count. This is crucial for choosing the right treatment.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "followed by a lumbar puncture for stage determination, as different drugs are required to treat early- and late-stage disease"
+        },
+        {
+          "src": "S11",
+          "quote": "Determination of the stage is achieved by examination of the cerebrospinal fluid for the presence of trypanosomes and the number of white blood cells."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The signs of HAT vary and are not specific to one disease. Early symptoms often match those of other infections common in sub-Saharan Africa. This can lead to a late or wrong diagnosis.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The clinical features of HAT are diverse and non-specific with early-stage symptoms common to several infections endemic within sub-Saharan Africa which may result in a delayed or mistaken diagnosis."
+        }
+      ],
+      "name": "Other endemic infections"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Fexinidazole is a tablet. It treats first-stage and second-stage gambiense sleeping sickness in people aged 6 or older who weigh at least 20 kg.",
+      "evidence": [
+        {
+          "src": "S35",
+          "quote": "Fexinidazole Tablets are indicated for the treatment of both the first-stage (hemolymphatic) and second-stage (meningoencephalitic) human African trypanosomiasis (HAT) due to Trypanosoma brucei gambiense in patients 6 years of age and older and weighing at least 20 kg."
+        }
+      ],
+      "name": "Fexinidazole",
+      "use": "First-stage and second-stage gambiense HAT",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Nifurtimox-eflornithine combination therapy (NECT) is recommended for second-stage gambiense HAT when cerebrospinal fluid white cell count is 100 or more. It involves intravenous eflornithine for 10 days alongside oral nifurtimox for 14 days. It has been shown to be safe and effective, with cure rates of 96.2% in a randomized trial. Watch for drug reactions, which were frequent in both arms of the trial.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nifurtimox-eflornithine combination therapy remains recommended for patients with 100 leucocytes per μL or more."
+        },
+        {
+          "src": "S13",
+          "quote": "Intravenous eflornithine is given for 10 days alongside oral nifurtimox for 14 days."
+        },
+        {
+          "src": "S22",
+          "quote": "Cure rates were 94.1% for the eflornithine group and 96.2% for the nifurtimox-eflornithine group."
+        },
+        {
+          "src": "S22",
+          "quote": "Drug reactions were frequent in both arms, and severe reactions affected 25.5% of patients in the eflornithine group and 9.6% of those in the nifurtimox-eflornithine group"
+        }
+      ],
+      "name": "Nifurtimox-eflornithine combination therapy",
+      "use": "Second-stage gambiense HAT with CSF white cell count 100 or more",
+      "watch": "Drug reactions",
+      "standing": "In use"
+    },
+    {
+      "text": "Pentamidine is an injectable medicine for first-stage gambiense HAT. It is given by intramuscular injection for seven days. It carries a risk of adverse events. For rhodesiense HAT, it is suggested as immediate interim treatment when first-choice drugs are not readily available.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "For stage 1 disease, either suramin or pentamidine is used for HAT caused by T. b. rhodesiense and T. b. gambiense, respectively."
+        },
+        {
+          "src": "S13",
+          "quote": "Pentamidine is typically given by intramuscular injection for seven days."
+        },
+        {
+          "src": "S13",
+          "quote": "Both drugs must be given by injection for a prolonged period, and both carry a risk of adverse events."
+        },
+        {
+          "src": "S3",
+          "quote": "In settings in which first-choice drugs are not readily available, immediate interim treatment with pentamidine is suggested."
+        }
+      ],
+      "name": "Pentamidine",
+      "use": "First-stage gambiense HAT; interim treatment for rhodesiense HAT",
+      "watch": "Risk of adverse events",
+      "standing": "In use"
+    },
+    {
+      "text": "Eflornithine is a medicine for second-stage gambiense sleeping sickness. In a cohort study of 1055 patients it showed acceptable safety and effectiveness as first-line treatment, with relapses occurring more than 12 months after treatment.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "Participants 1055 adults and children newly diagnosed with second stage disease in a 16 month period."
+        },
+        {
+          "src": "S30",
+          "quote": "Conclusions Eflornithine shows acceptable safety and effectiveness as first line treatment for human African trypanosomiasis. Relapses did occur more than 12 months after treatment."
+        }
+      ],
+      "name": "Eflornithine",
+      "use": "Second-stage gambiense human African trypanosomiasis",
+      "watch": "Relapses occurred more than 12 months after treatment",
+      "standing": "In use"
+    },
+    {
+      "text": "Melarsoprol is a medicine for human African trypanosomiasis. In a trial of 588 patients, encephalopathies were the most feared complication.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "To investigate the existence of risk factors, the incidence of encephalopathic syndromes and the relationship between the development of different types of encephalopathies and the clinical outcome was studied in a clinical trial with 588 patients under treatment with melarsoprol."
+        },
+        {
+          "src": "S26",
+          "quote": "Encephalopathies are the most feared complications of sleeping sickness treatment with melarsoprol."
+        }
+      ],
+      "name": "Melarsoprol",
+      "use": "Human African trypanosomiasis",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Pregnant women should be treated for HAT to prevent passing it to the baby. There are risks to the mother and baby if HAT is not treated during pregnancy.",
+      "evidence": [
+        {
+          "src": "S35",
+          "quote": "Pregnant women should be treated for HAT due to T. brucei gambiense during pregnancy to prevent vertical transmission."
+        },
+        {
+          "src": "S35",
+          "quote": "There are risks to the mother and fetus associated with untreated HAT due to T. brucei gambiense during pregnancy"
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis?",
+        "How is the disease stage determined?",
+        "What are the limitations of the available diagnostic tests?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What treatment options are available for my specific stage and subspecies?",
+        "What are the side effects of the recommended treatment?",
+        "How long will the treatment take?"
+      ]
+    },
+    {
+      "when": "Follow-up",
+      "qs": [
+        "How often will I need follow-up appointments?",
+        "What signs should I watch for after treatment?",
+        "What is the risk of relapse?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It remains largely unknown whether latent human infections and possible animal reservoirs have an impact on gambiense HAT transmission.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "It remains largely unknown whether, and to what extend, they have an impact on gambiense-HAT transmission."
+        }
+      ]
+    },
+    {
+      "text": "The frequency and duration of latent human infections and infections in animals are not well understood.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "How frequent are latent infections with T. b. gambiense in humans and in animals?"
+        },
+        {
+          "src": "S11",
+          "quote": "What is the duration of latent infection in humans and in animals?"
+        }
+      ]
+    },
+    {
+      "text": "It is not known whether latent human infections or animal reservoirs are capable of sustaining transmission in interepidemic periods.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Are latent human infections or animal reservoirs capable of sustaining transmission in interepidemic periods?"
+        }
+      ]
+    }
+  ]
+}

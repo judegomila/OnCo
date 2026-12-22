@@ -1,0 +1,638 @@
+{
+  "orpha": "549",
+  "slug": "legionnaires-disease",
+  "name": "Legionnaires disease",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:549",
+      "url": "https://www.orpha.net/en/disease/detail/549",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Phin 2014: Epidemiology and clinical management of Legionnaires' disease",
+      "url": "https://doi.org/10.1016/s1473-3099(14)70713-3",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Sabrià 2003: Legionnaires' disease: update on epidemiology and management options",
+      "url": "https://doi.org/10.1007/bf03256652",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Gleason 2022: A review of legionnaires' disease and public water systems - Scientific considerations, uncertainties and recommendations",
+      "url": "https://doi.org/10.1016/j.ijheh.2021.113906",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Garcia-Vidal 2006: Current clinical management of Legionnaires' disease",
+      "url": "https://doi.org/10.1586/14787210.4.6.995",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Cunha 2016: Legionnaires' disease",
+      "url": "https://doi.org/10.1016/s0140-6736(15)60078-2",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Viasus 2022: Legionnaires' Disease: Update on Diagnosis and Treatment",
+      "url": "https://doi.org/10.1007/s40121-022-00635-7",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Pierre 2017: Diagnostic testing for Legionnaires' disease",
+      "url": "https://doi.org/10.1186/s12941-017-0229-6",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Barskey 2022: Rising Incidence of Legionnaires' Disease and Associated Epidemiologic Patterns, United States, 1992-2018",
+      "url": "https://doi.org/10.3201/eid2803.211435",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Rello 2024: Severe Legionnaires' disease",
+      "url": "https://doi.org/10.1186/s13613-024-01252-y",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Blázquez 2005: Antimicrobial chemotherapy for Legionnaires disease: levofloxacin versus macrolides",
+      "url": "https://doi.org/10.1086/428049",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Lettinga 2002: Health-related quality of life and posttraumatic stress disorder among survivors of an outbreak of Legionnaires disease",
+      "url": "https://doi.org/10.1086/340738",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Levcovich 2016: Complex clinical and microbiological effects on Legionnaires' disease outcone; A retrospective cohort study",
+      "url": "https://doi.org/10.1186/s12879-016-1374-9",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Van 2015: Work participation in Q-fever patients and patients with Legionnaires' disease: a 12-month cohort study",
+      "url": "https://doi.org/10.1177/1403494815571030",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "FDA label: ERY-TAB",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01687c45-e4cd-a3e9-e063-6294a90a1e64",
+      "kind": "label"
+    },
+    "S30": {
+      "label": "FDA label: Ery-Ped",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04775721-ab87-4b66-808c-d67a21032385",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Legionnaires' disease is a serious lung infection caused by Legionella bacteria found in water. It causes pneumonia and can affect other organs.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "The disease is caused by any species of the Gram-negative aerobic bacteria belonging to the genus Legionella; Legionella pneumophila serogroup 1 is the causative agent of most cases in Europe."
+      },
+      {
+        "src": "S8",
+        "quote": "Water is the major natural reservoir for Legionella, and the pathogen is found in many different natural and artificial aquatic environments such as cooling towers or water systems in buildings, including hospitals."
+      },
+      {
+        "src": "S10",
+        "quote": "Legionnaires' disease is a more serious illness characterized by pneumonia."
+      },
+      {
+        "src": "S1",
+        "quote": "Signs and how often they occur: Renal insufficiency: Occasional (29-5%). Proteinuria: Occasional (29-5%). Hallucinations: Occasional (29-5%). Hematuria: Occasional (29-5%). Jaundice: Occasional (29-5%). Ataxia: Occasional (29-5%). Muscle weakness: Occasional (29-5%). Pericarditis: Occasional (29-5%). Pancreatitis: Occasional (29-5%). Splenomegaly: Occasional (29-5%). Lymphopenia: Occasional (29-5%). Fever: Very frequent (99-80%). Diarrhea: Occasional (29-5%). Nausea and vomiting: Occasional (29-5%). Abdominal pain: Occasional (29-5%). Anorexia: Occasional (29-5%). Migraine: Occasional (29-5%). Abnormal lung morphology: Very frequent (99-80%). Restrictive ventilatory defect: Occasional (29-5%). Respiratory insufficiency: Frequent (79-30%). Abnormality of the pleura: Occasional (29-5%). Hemoptysis: Occasional (29-5%). Pulmonary infiltrates: Very frequent (99-80%). Infectious encephalitis: Occasional (29-5%). Hypotension: Occasional (29-5%). Lymphadenopathy: Occasional (29-5%). Arthralgia: Occasional (29-5%). Hyponatremia: Occasional (29-5%). Myalgia: Very frequent (99-80%). Reduced consciousness: Occasional (29-5%). Bone marrow hypocellularity: Occasional (29-5%). Peripheral neuropathy: Occasional (29-5%). Arrhythmia: Frequent (79-30%). Hepatitis: Occasional (29-5%). Fatigue: Very frequent (99-80%). Cough: Very frequent (99-80%). Myocarditis: Occasional (29-5%). Endocarditis: Occasional (29-5%). Cellulitis: Occasional (29-5%). Chest pain: Frequent (79-30%). Recurrent pharyngitis: Occasional (29-5%). Sepsis: Occasional (29-5%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Legionnaires' disease is a form of pneumonia caused by Legionella bacteria, which are found in water systems. It is an important cause of both community-acquired and hospital-acquired pneumonia, with Legionella pneumophila serogroup 1 responsible for most cases in Europe.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Legionnaires' disease is an important cause of community-acquired and hospital-acquired pneumonia. Although uncommon, Legionnaires' disease continues to cause disease outbreaks of public health significance. The disease is caused by any species of the Gram-negative aerobic bacteria belonging to the genus Legionella; Legionella pneumophila serogroup 1 is the causative agent of most cases in Europe."
+        },
+        {
+          "src": "S8",
+          "quote": "Water is the major natural reservoir for Legionella, and the pathogen is found in many different natural and artificial aquatic environments such as cooling towers or water systems in buildings, including hospitals."
+        }
+      ]
+    },
+    {
+      "text": "Clinicians should suspect Legionnaires' disease in patients with severe pneumonia, especially if they have headache, confusion, low sodium levels, or if lung infiltrates worsen despite standard antibiotic treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There are no clinical features unique to Legionnaires' disease; however, suspicion should be raised by epidemiologic information commensurate with the diagnosis and the presence of headache, confusion, hyponatremia, elevated creatine kinase and/or severe pneumonia. An arterial oxygen partial pressure <60mm Hg on presentation and progression of pulmonary infiltrates despite appropriate antibacterial therapy should always alert clinicians to this cause."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on detecting Legionella pneumophila serogroup 1 antigen in urine, which is a rapid and effective test. However, culture remains the gold standard as it can identify all species and serogroups.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Urinary antigen detection is an effective test for rapid diagnosis of infection caused by L. pneumophila serogroup 1."
+        },
+        {
+          "src": "S11",
+          "quote": "Culturing of patient specimens remains the gold standard for diagnosis of Legionnaires' disease. Selective media, BYCE with the addition of antibiotics, allows for a high sensitivity and specificity. Culturing can identify all species and serogroups of Legionella."
+        }
+      ]
+    },
+    {
+      "text": "Treatment involves antibiotics that target Legionella, such as fluoroquinolones or macrolides. Early initiation of appropriate antibiotics is associated with a better prognosis, as delayed treatment is associated with worse outcomes.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Either a fluoroquinolone (levofloxacin or moxifloxacin) or a macrolide (azithromycin preferred) is the recommended first-line therapy for Legionnaires' disease; however, little information is available regarding adverse events or complications, or about the duration of antibiotic therapy and its association with clinical outcomes."
+        },
+        {
+          "src": "S22",
+          "quote": "Diagnosis based on positive L. pneumophila UAT as compared to positive culture (OR = 0.18, 95 % CI 0.03-0.98, p = 0.05) and administration of appropriate antibiotic therapy within 2 hospitalization days as compared to delayed therapy (OR = 0.16, 95 % CI 0.03-0.90, p = 0.04) were independently associated with reduced mortality."
+        }
+      ]
+    },
+    {
+      "text": "Prevention focuses on controlling Legionella growth in water systems. This includes proper maintenance and ensuring sustained disinfectant residuals in public water utilities to create a less conducive environment for bacterial growth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although the current literature is inconclusive in identifying a public water utility as a sole source of an LD outbreak, the evidence is clear that minimizing growth of Legionella in public water utilities through proper maintenance and sustained disinfectant residuals, throughout all sections of the water utility, will lead to a less conducive environment for growth of the bacteria in the system and the buildings they serve."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Legionnaires' disease is a serious pneumonia caused by Legionella bacteria.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Legionnaires' disease is a more serious illness characterized by pneumonia."
+        }
+      ],
+      "value": "Serious pneumonia"
+    },
+    {
+      "text": "It is caused by bacteria found in water systems.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Water is the major natural reservoir for Legionella, and the pathogen is found in many different natural and artificial aquatic environments such as cooling towers or water systems in buildings, including hospitals."
+        }
+      ],
+      "value": "Water-borne"
+    },
+    {
+      "text": "The disease is underdiagnosed because its symptoms are not unique.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There are no clinical features unique to Legionnaires' disease; however, suspicion should be raised by epidemiologic information commensurate with the diagnosis and the presence of headache, confusion, hyponatremia, elevated creatine kinase and/or severe pneumonia."
+        },
+        {
+          "src": "S14",
+          "quote": "Background Legionnaires' disease (LD) is a common but under-diagnosed cause of community-acquired pneumonia (CAP), although rapid detection of urine antigen testing (UAT) and advances in molecular testing have improved the diagnosis."
+        }
+      ],
+      "value": "Underdiagnosed"
+    },
+    {
+      "text": "Early treatment with the right antibiotics is key to a good outcome.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Diagnosis based on positive L. pneumophila UAT as compared to positive culture (OR = 0.18, 95 % CI 0.03-0.98, p = 0.05) and administration of appropriate antibiotic therapy within 2 hospitalization days as compared to delayed therapy (OR = 0.16, 95 % CI 0.03-0.90, p = 0.04) were independently associated with reduced mortality."
+        }
+      ],
+      "value": "Early treatment"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Severe pneumonia that gets worse despite standard antibiotic treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "An arterial oxygen partial pressure <60mm Hg on presentation and progression of pulmonary infiltrates despite appropriate antibacterial therapy should always alert clinicians to this cause."
+        }
+      ],
+      "sign": "Worsening lung infection despite antibiotics"
+    }
+  ],
+  "how": [
+    {
+      "text": "Legionella bacteria live in water systems, such as cooling towers or building plumbing.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Water is the major natural reservoir for Legionella, and the pathogen is found in many different natural and artificial aquatic environments such as cooling towers or water systems in buildings, including hospitals."
+        }
+      ]
+    },
+    {
+      "text": "Legionnaires' disease is a serious illness characterized by pneumonia.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Legionnaires' disease is a more serious illness characterized by pneumonia."
+        }
+      ]
+    },
+    {
+      "text": "The infection can cause symptoms in other parts of the body, such as confusion, low sodium, and organ problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Renal insufficiency: Occasional (29-5%). Proteinuria: Occasional (29-5%). Hallucinations: Occasional (29-5%). Hematuria: Occasional (29-5%). Jaundice: Occasional (29-5%). Ataxia: Occasional (29-5%). Muscle weakness: Occasional (29-5%). Pericarditis: Occasional (29-5%). Pancreatitis: Occasional (29-5%). Splenomegaly: Occasional (29-5%). Lymphopenia: Occasional (29-5%). Fever: Very frequent (99-80%). Diarrhea: Occasional (29-5%). Nausea and vomiting: Occasional (29-5%). Abdominal pain: Occasional (29-5%). Anorexia: Occasional (29-5%). Migraine: Occasional (29-5%). Abnormal lung morphology: Very frequent (99-80%). Restrictive ventilatory defect: Occasional (29-5%). Respiratory insufficiency: Frequent (79-30%). Abnormality of the pleura: Occasional (29-5%). Hemoptysis: Occasional (29-5%). Pulmonary infiltrates: Very frequent (99-80%). Infectious encephalitis: Occasional (29-5%). Hypotension: Occasional (29-5%). Lymphadenopathy: Occasional (29-5%). Arthralgia: Occasional (29-5%). Hyponatremia: Occasional (29-5%). Myalgia: Very frequent (99-80%). Reduced consciousness: Occasional (29-5%). Bone marrow hypocellularity: Occasional (29-5%). Peripheral neuropathy: Occasional (29-5%). Arrhythmia: Frequent (79-30%). Hepatitis: Occasional (29-5%). Fatigue: Very frequent (99-80%). Cough: Very frequent (99-80%). Myocarditis: Occasional (29-5%). Endocarditis: Occasional (29-5%). Cellulitis: Occasional (29-5%). Chest pain: Frequent (79-30%). Recurrent pharyngitis: Occasional (29-5%). Sepsis: Occasional (29-5%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Legionnaires' disease can affect people of all ages, but older adults and those with weakened immune systems are at higher risk.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S8",
+          "quote": "Legionella bacteria multisystem manifestations mainly affect susceptible patients as a result of age, underlying debilitating conditions, or immunosuppression."
+        }
+      ],
+      "age": "All ages",
+      "title": "Risk factors"
+    }
+  ],
+  "body": [
+    {
+      "text": "The lungs are affected, causing pneumonia and lung damage.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal lung morphology: Very frequent (99-80%). Restrictive ventilatory defect: Occasional (29-5%). Respiratory insufficiency: Frequent (79-30%). Abnormality of the pleura: Occasional (29-5%). Hemoptysis: Occasional (29-5%). Pulmonary infiltrates: Very frequent (99-80%)."
+        },
+        {
+          "src": "S10",
+          "quote": "Legionnaires' disease is a more serious illness characterized by pneumonia."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "The brain can be affected, leading to hallucinations, ataxia, or reduced consciousness.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hallucinations: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ataxia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Infectious encephalitis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Reduced consciousness: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The kidneys can be affected, causing problems with urine and kidney function.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal insufficiency: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Proteinuria: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hematuria: Occasional (29-5%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "The heart can be affected, causing irregular heartbeats or inflammation of the heart muscle.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pericarditis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arrhythmia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myocarditis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Endocarditis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The liver can be affected, causing jaundice or inflammation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Jaundice: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatitis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Testing for Legionella is recommended at hospital admission for severe community-acquired pneumonia.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Testing for Legionella spp. is recommended at hospital admission for severe community-acquired pneumonia, and antibiotics directed against Legionella spp. should be included early as empirical therapy."
+        }
+      ],
+      "organ": "Lungs",
+      "test": "Legionella testing",
+      "who": "Patients with severe community-acquired pneumonia",
+      "start": "At hospital admission",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The urinary antigen test is a rapid and effective way to diagnose Legionella pneumophila serogroup 1 infection.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Urinary antigen detection is an effective test for rapid diagnosis of infection caused by L. pneumophila serogroup 1."
+        }
+      ]
+    },
+    {
+      "text": "Culture is the gold standard for diagnosis as it can identify all species and serogroups of Legionella.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Culturing of patient specimens remains the gold standard for diagnosis of Legionnaires' disease. Selective media, BYCE with the addition of antibiotics, allows for a high sensitivity and specificity. Culturing can identify all species and serogroups of Legionella."
+        }
+      ]
+    },
+    {
+      "text": "Molecular tests, such as PCR, can give results faster than culture. However, they should not be the main test used to diagnose the disease. This is because they are less accurate than culture at both detecting the infection and ruling it out.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Molecular tests provide much more rapid results in comparison to culture, however these tests should not be a primary diagnostic tool given their lower sensitivity and specificity in comparison to culturing."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Legionnaires' disease can be mistaken for other types of pneumonia because its symptoms are not unique.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There are no clinical features unique to Legionnaires' disease; however, suspicion should be raised by epidemiologic information commensurate with the diagnosis and the presence of headache, confusion, hyponatremia, elevated creatine kinase and/or severe pneumonia."
+        }
+      ],
+      "name": "Other pneumonias"
+    },
+    {
+      "text": "It can be confused with other infections that cause severe pneumonia, but suspicion for Legionnaires' disease should be raised if the patient has low sodium levels or confusion.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There are no clinical features unique to Legionnaires' disease; however, suspicion should be raised by epidemiologic information commensurate with the diagnosis and the presence of headache, confusion, hyponatremia, elevated creatine kinase and/or severe pneumonia."
+        }
+      ],
+      "name": "Other severe infections"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Fluoroquinolones, such as levofloxacin or moxifloxacin, are recommended as first-line therapy for Legionnaires' disease.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Either a fluoroquinolone (levofloxacin or moxifloxacin) or a macrolide (azithromycin preferred) is the recommended first-line therapy for Legionnaires' disease; however, little information is available regarding adverse events or complications, or about the duration of antibiotic therapy and its association with clinical outcomes."
+        }
+      ],
+      "name": "Fluoroquinolones",
+      "use": "First-line therapy",
+      "watch": "Little information on adverse events or duration of therapy",
+      "standing": "In use"
+    },
+    {
+      "text": "Macrolides, such as azithromycin, are also recommended as first-line therapy for Legionnaires' disease.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Either a fluoroquinolone (levofloxacin or moxifloxacin) or a macrolide (azithromycin preferred) is the recommended first-line therapy for Legionnaires' disease; however, little information is available regarding adverse events or complications, or about the duration of antibiotic therapy and its association with clinical outcomes."
+        }
+      ],
+      "name": "Macrolides",
+      "use": "First-line therapy",
+      "watch": "Little information on adverse events or duration of therapy",
+      "standing": "In use"
+    },
+    {
+      "text": "Rifampin (rifampicin) is sometimes used in combination with other antibiotics, but adding it to levofloxacin does not provide additional benefit for severe pneumonia.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Addition of rifampicin to the treatment regimen for patients receiveing levofloxacin for severe pneumonia provides no additional benefit."
+        }
+      ],
+      "name": "Rifampin",
+      "use": "Combination therapy",
+      "watch": "No additional benefit when added to levofloxacin",
+      "standing": "In use"
+    },
+    {
+      "text": "Erythromycin is an antibiotic. It is available as tablets (ERY-TAB) and as a liquid for children (Ery-Ped). The US Food and Drug Administration (FDA) has approved it for Legionnaires' disease caused by Legionella pneumophila. The most common side effects are stomach and bowel problems, such as nausea, vomiting, stomach pain, diarrhoea and loss of appetite. It can also affect the heart's electrical rhythm, which can lead to dangerous heartbeats, and it can rarely cause serious skin reactions or liver problems.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "ERY-TAB ® tablets are indicated in the treatment of infections caused by susceptible strains of the designated microorganisms in the diseases listed below:"
+        },
+        {
+          "src": "S30",
+          "quote": "Legionnaires' Disease caused by Legionella pneumophila . Although no controlled"
+        },
+        {
+          "src": "S30",
+          "quote": "The most frequent side effects of oral erythromycin preparations are gastrointestinal and are dose-related. They include nausea, vomiting, abdominal pain, diarrhea and anorexia."
+        },
+        {
+          "src": "S30",
+          "quote": "Erythromycin has been associated with QT prolongation and ventricular arrhythmias, including ventricular tachycardia and torsades de pointes."
+        },
+        {
+          "src": "S30",
+          "quote": "Skin reactions ranging from mild eruptions to erythema multiforme, Stevens-Johnson syndrome, and toxic epidermal necrolysis have been reported rarely."
+        },
+        {
+          "src": "S30",
+          "quote": "Symptoms of hepatitis, hepatic dysfunction and/or abnormal liver function test results may occur."
+        }
+      ],
+      "name": "Erythromycin",
+      "use": "Legionnaires' disease caused by Legionella pneumophila",
+      "watch": "Stomach and bowel problems, heart rhythm problems, and rare serious skin or liver reactions",
+      "standing": "Approved"
+    }
+  ],
+  "family": [
+    {
+      "text": "Legionnaires' disease is not inherited. It is caused by exposure to Legionella bacteria in water systems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S8",
+          "quote": "Water is the major natural reservoir for Legionella, and the pathogen is found in many different natural and artificial aquatic environments such as cooling towers or water systems in buildings, including hospitals."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Survivors of Legionnaires' disease may experience long-term symptoms such as fatigue, neurologic symptoms, and neuromuscular symptoms, which can affect their quality of life.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "The most prevalent new symptoms were fatigue (in 75% of patients), neurologic symptoms (in 66%), and neuromuscular symptoms (in 63%). HRQL was impaired in 7 of the 8 dimensions assessed by the HRQL questionnaire, and 15% of patients experienced PTSD. Symptoms and impaired HRQL persisted for >1.5 years."
+        }
+      ],
+      "title": "Long-term symptoms"
+    },
+    {
+      "text": "Some survivors may experience post-traumatic stress disorder (PTSD) as a result of the severe illness and hospitalization.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "The most prevalent new symptoms were fatigue (in 75% of patients), neurologic symptoms (in 66%), and neuromuscular symptoms (in 63%). HRQL was impaired in 7 of the 8 dimensions assessed by the HRQL questionnaire, and 15% of patients experienced PTSD. Symptoms and impaired HRQL persisted for >1.5 years."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Work participation may be reduced for some patients even a year after the illness, which can impact their daily life and employment.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Despite an increase in work participation of Q-fever patients over time, almost one in five Q-fever patients and one in six patients with Legionnaires' disease still suffer from reduced work participation at 12 months."
+        }
+      ],
+      "title": "Work"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is levofloxacin better than macrolides for severe Legionnaires' disease?",
+      "a": {
+        "text": "One study found that levofloxacin was associated with fewer complications and shorter hospital stays compared to macrolides in patients with severe pneumonia.",
+        "evidence": [
+          {
+            "src": "S18",
+            "quote": "Nevertheless, in patients with severe pneumonia, levofloxacin exerted superior activity; it was associated with fewer complications (3.4% of patients receiving levofloxacin experienced complications, compared with 27.2% of patients receiving macrolides; P=.02) and shorter mean hospital stays (5.5 vs. 11.3 days; P=.04)."
+          }
+        ]
+      },
+      "b": {
+        "text": "However, other studies suggest that both fluoroquinolones and macrolides are effective first-line therapies, and there is little information on adverse events or the optimal duration of treatment.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "Either a fluoroquinolone (levofloxacin or moxifloxacin) or a macrolide (azithromycin preferred) is the recommended first-line therapy for Legionnaires' disease; however, little information is available regarding adverse events or complications, or about the duration of antibiotic therapy and its association with clinical outcomes."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests were done to confirm Legionnaires' disease?",
+        "How severe is the pneumonia, and what is the plan for treatment?",
+        "What are the signs of complications I should watch for at home?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How long will the antibiotic treatment last?",
+        "What side effects should I watch for with the medication?",
+        "When can I expect to feel better, and when should I follow up?"
+      ]
+    },
+    {
+      "when": "After recovery",
+      "qs": [
+        "What long-term symptoms might I experience, and how can I manage them?",
+        "When can I return to work or normal activities?",
+        "What steps can I take to prevent getting Legionnaires' disease again?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The reasons for the rise in Legionnaires' disease cases in the United States since 2003 are unclear.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Reported Legionnaires' disease (LD) cases began increasing in the United States in 2003 after relatively stable numbers for >10 years; reasons for the rise are unclear."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known which specific factors influence susceptibility to Legionella infection.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Further research is required to define the actual burden of disease, factors that influence susceptibility, key sources of infection, and differences in virulence between strains of Legionella species."
+        }
+      ]
+    },
+    {
+      "text": "The optimal antibiotics for treating Legionnaires' disease are not yet fully determined, and more research is needed to compare different treatment regimens.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Further research is required to define the actual burden of disease, factors that influence susceptibility, key sources of infection, and differences in virulence between strains of Legionella species. Other requirements are improved, specific, sensitive, and rapid diagnostic tests to accurately inform management of Legionnaires' disease, and controlled clinical trials to ascertain the optimum antibiotics for treatment."
+        }
+      ]
+    }
+  ]
+}

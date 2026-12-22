@@ -1,0 +1,752 @@
+{
+  "orpha": "457095",
+  "slug": "actinomycosis",
+  "name": "Actinomycosis",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:457095",
+      "url": "https://www.orpha.net/en/disease/detail/457095",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Valour 2014: Actinomycosis: etiology, clinical features, diagnosis, treatment, and management",
+      "url": "https://doi.org/10.2147/idr.s39601",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Brook 2008: Actinomycosis: diagnosis and management",
+      "url": "https://doi.org/10.1097/smj.0b013e3181864c1f",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Oostman 2005: Cervicofacial Actinomycosis: Diagnosis and Management",
+      "url": "https://doi.org/10.1007/s11908-005-0030-0",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Boot 2023: The diagnosis and management of pulmonary actinomycosis",
+      "url": "https://doi.org/10.1016/j.jiph.2023.02.004",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Stájer 2020: Diagnosis and Management of Cervicofacial Actinomycosis: Lessons from Two Distinct Clinical Cases",
+      "url": "https://doi.org/10.3390/antibiotics9040139",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Moturi 2018: Cervicofacial Actinomycosis and its Management",
+      "url": "https://doi.org/10.4103/ams.ams_176_18",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "García-García 2017: Pelvic Actinomycosis",
+      "url": "https://doi.org/10.1155/2017/9428650",
+      "kind": "review"
+    },
+    "S23": {
+      "label": "Severin 2026: Cervicofacial Actinomycosis Presenting as a Fistulized Neck Mass During Pregnancy: A Case Report",
+      "url": "https://doi.org/10.3390/diagnostics16081140",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "FDA label: DOXYCYCLINE",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=003dd45b-1e86-4261-8bf8-f572414b59a6",
+      "kind": "label"
+    },
+    "S25": {
+      "label": "FDA label: Tetracycline Hydrochloride",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00acf413-c5d2-4a54-9d0d-56266cbc9edc",
+      "kind": "label"
+    },
+    "S26": {
+      "label": "FDA label: Minocycline",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00bf1ab3-dd22-439d-85fb-966dbb76c900",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Actinomycosis is a rare, chronic bacterial infection that can form lumps, abscesses and draining sinuses. It is caused by Actinomyces bacteria, which normally live harmlessly in the mouth, gut and genital tract, and it may look like cancer.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Actinomycosis is a rare chronic disease caused by Actinomyces spp., anaerobic Gram-positive bacteria that normally colonize the human mouth and digestive and genital tracts."
+      },
+      {
+        "src": "S2",
+        "quote": "but also that actinomycosis may mimic the malignancy process in various anatomical sites."
+      },
+      {
+        "src": "S3",
+        "quote": "Localized swelling with suppuration, abscess formation, tissue fibrosis, and sinus drainage characterizes this disease."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Actinomycosis is a rare, chronic bacterial infection caused by Actinomyces species, which are anaerobic, Gram-positive, filamentous bacteria that normally colonize the human mouth, gut and genital tract. The infection is typically endogenous, meaning it arises from the patient's own flora, and requires a breach in the mucosal barrier to become invasive. It is characterized by abscesses, fibrosis, and draining sinus tracts that may discharge characteristic yellowish 'sulfur granules'.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Actinomycosis is a rare chronic disease caused by Actinomyces spp., anaerobic Gram-positive bacteria that normally colonize the human mouth and digestive and genital tracts."
+        },
+        {
+          "src": "S2",
+          "quote": "actinomycosis is mainly considered an endogenous infection that is triggered by a mucosal lesion."
+        },
+        {
+          "src": "S3",
+          "quote": "Localized swelling with suppuration, abscess formation, tissue fibrosis, and sinus drainage characterizes this disease."
+        },
+        {
+          "src": "S2",
+          "quote": "typical microscopic findings include necrosis with yellowish sulfur granules and filamentous Gram-positive fungal-like pathogens."
+        }
+      ]
+    },
+    {
+      "text": "This disease is called “the great masquerade” because it can look like cancer, tuberculosis, or nocardiosis on examination and scans. It often follows a dental infection in the neck and face. In women, it can occur in the pelvis if they have an intrauterine device. In smokers with poor dental hygiene, it can occur in the lungs.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Actinomycosis is known as \"the great masquerade\"; however, it can be differentiated from other diseases with acid-fast negative ray-like bacilli and sulphur granules being pathognomonic."
+        },
+        {
+          "src": "S2",
+          "quote": "in any site, actinomycosis frequently mimics malignancy, tuberculosis, or nocardiosis, as it spreads continuously and progressively, and often forms a cold abscess."
+        },
+        {
+          "src": "S2",
+          "quote": "cervicofacial actinomycosis following dental focus of infection, pelvic actinomycosis in women with an intrauterine device, and pulmonary actinomycosis in smokers with poor dental hygiene"
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is challenging because Actinomyces are slow-growing organisms that require prolonged culture in an anaerobic atmosphere. Culture is frequently negative, especially if the patient has received prior antibiotics. Clinicians must inform the microbiology laboratory to ensure appropriate media and extended incubation times.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Growth of Actinomyces is slow; it appears within at least 5 days and may take up to 15–20 days. Thus, incubation of at least 10 days is required before conclusion of a negative culture."
+        },
+        {
+          "src": "S2",
+          "quote": "isolation and identification of these causative bacteria occur in only a minority of cases; the failure rate of culture is high because of previous antibiotic therapy, inhibition of Actinomyces growth by concomitant and/or contaminant microorganisms, inadequate culture conditions, or inadequate short-term incubation."
+        },
+        {
+          "src": "S2",
+          "quote": "clinicians should indicate suspicion for actinomycosis to the microbiologist to ensure that prolonged culture on appropriate media and in an appropriate atmosphere is performed."
+        },
+        {
+          "src": "S2",
+          "quote": "Because of the microaerophilic or strict anaerobic character of Actinomyces , strict anaerobic processing (rapid transport to the laboratory and/or transport in an anaerobic transport medium) and anaerobic growth conditions should be used for primary isolation."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is primarily medical, involving prolonged high-dose antibiotic therapy with a beta-lactam, such as penicillin G or amoxicillin, typically for 6 to 12 months. The duration may be shortened to 3 months if optimal surgical resection of infected tissue has been performed. Surgery is indicated for drainage of large abscesses, debridement of necrotic bone, or excision of fibrotic lesions. In cases of pelvic actinomycosis associated with an intrauterine device, removal of the device is crucial.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with actinomycosis require prolonged (6- to 12-month) high doses (to facilitate the drug penetration in abscess and in infected tissues) of penicillin G or amoxicillin, but the duration of antimicrobial therapy could probably be shortened to 3 months in patients in whom optimal surgical resection of infected tissues has been performed."
+        },
+        {
+          "src": "S2",
+          "quote": "Surgical management can be required for drainage of voluminous abscesses, marsupialization of chronic sinus tracts, excision of recalcitrant fibrotic lesion, and/or debridement of necrotic bone tissue in case of osteomyelitis."
+        },
+        {
+          "src": "S2",
+          "quote": "Removal of the IUD is crucial in patients with IUD-associated actinomycosis."
+        }
+      ]
+    },
+    {
+      "text": "Preventive measures focus on reducing risk factors for mucosal breach and bacterial invasion. These include maintaining good dental hygiene, reducing alcohol abuse, and ensuring that intrauterine devices are changed every 5 years to limit the risk of pelvic actinomycosis. The prognosis for treated infection is generally excellent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Preventive measures, such as reduction of alcohol abuse and improvement of dental hygiene, may limit occurrence of pulmonary, cervicofacial, and central nervous system actinomycosis."
+        },
+        {
+          "src": "S2",
+          "quote": "In women, intrauterine devices must be changed every 5 years in order to limit the occurrence of pelvic actinomycosis."
+        },
+        {
+          "src": "S4",
+          "quote": "The prognosis for treated infection is excellent."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common site",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cervicofacial actinomycosis is the most frequent clinical form of actinomycosis"
+        }
+      ],
+      "value": "Cervicofacial"
+    },
+    {
+      "text": "Typical duration of antibiotic therapy",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with actinomycosis require prolonged (6- to 12-month) high doses (to facilitate the drug penetration in abscess and in infected tissues) of penicillin G or amoxicillin"
+        }
+      ],
+      "value": "6-12 months"
+    },
+    {
+      "text": "Key diagnostic feature",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "typical microscopic findings include necrosis with yellowish sulfur granules and filamentous Gram-positive fungal-like pathogens."
+        }
+      ],
+      "value": "Sulfur granules"
+    },
+    {
+      "text": "First-line antibiotic",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "penicillin G or amoxicillin are considered drugs of choice for the treatment of actinomycosis."
+        }
+      ],
+      "value": "Penicillin G or amoxicillin"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Coughing up blood (hemoptysis) in a patient with a lung mass or pneumonia that is not responding to standard treatment. This can indicate a serious complication of pulmonary actinomycosis and may require urgent surgical intervention.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surgery could be required in patients with pulmonary actinomycosis, especially if the patient experienced hemoptysis."
+        }
+      ],
+      "sign": "Coughing up blood"
+    }
+  ],
+  "how": [
+    {
+      "text": "Actinomyces bacteria, which normally live harmlessly in the mouth, gut, or genital tract, are present on the mucosal surfaces.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Actinomyces spp. are filamentous Gram-positive bacilli, mainly belonging to the human commensal flora of the oropharynx, gastrointestinal tract, and urogenital tract."
+        }
+      ]
+    },
+    {
+      "text": "The infection spreads continuously and progressively through the tissues.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "actinomycosis frequently mimics malignancy, tuberculosis, or nocardiosis, as it spreads continuously and progressively, and often forms a cold abscess."
+        }
+      ]
+    },
+    {
+      "text": "The bacteria develop a long-term infection in the tissues. This infection forms tiny yellow clumps called sulfur granules.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Once Actinomyces spp. have invaded tissues, they develop a chronic granulomatous infection characterized by the formation of tiny clumps, called sulfur granules because of their yellow color."
+        }
+      ]
+    },
+    {
+      "text": "The infection can form a mass, and the sinus tracts may discharge pus containing characteristic yellowish sulfur granules.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "typically, the disease presents as a slowly progressive painless indurated mass, evolving into multiple abscesses with draining sinus tracts on the skin surface or oral mucosa, sometimes expressing a typical thick yellow exudate with characteristic sulfur granules."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Actinomycosis can occur at any age, from childhood to old age. In children, pulmonary involvement is uncommon, and the most common presentation is a chest wall mass.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S2",
+          "quote": "In children, pulmonary involvement is uncommon."
+        },
+        {
+          "src": "S2",
+          "quote": "Pulmonary actinomycosis can also be detected in children without any risk factor for the disease, and the most common presentation is a chest wall mass."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    },
+    {
+      "text": "Cervicofacial actinomycosis is reported more often in people aged 20 to 60. The peak is around 40 to 50 years.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "These infections mainly affect patients between 20 to 60 years of age, with a peak in incidence around 40 to 50 years"
+        }
+      ],
+      "age": "20-60 years",
+      "title": "20-60 years"
+    }
+  ],
+  "body": [
+    {
+      "text": "This is the most common site, often presenting as a hard, painless lump in the jaw, cheek, or chin that can develop into abscesses and draining sinuses. It is frequently associated with dental problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cervicofacial actinomycosis is the most frequent clinical form of actinomycosis, and \"lumpy jaw syndrome\", which is associated with odontogenic infection, is the most common clinical manifestation"
+        },
+        {
+          "src": "S2",
+          "quote": "Typically, the disease presents as a slowly progressive painless indurated mass, evolving into multiple abscesses with draining sinus tracts on the skin surface or oral mucosa"
+        }
+      ],
+      "part": "Face and neck",
+      "name": "Face and neck"
+    },
+    {
+      "text": "Genitourinary tract actinomycosis is the second most common site. In women, it is associated with the use of an intrauterine device (IUD). In the abdomen, it can affect the appendix, cecum, or colon.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genitourinary tract actinomycosis is the second most frequent clinical form of actinomycosis. The main clinical feature of genitourinary tract actinomycosis is pelvic actinomycosis in women using an intrauterine device (IUD)."
+        },
+        {
+          "src": "S2",
+          "quote": "Appendix, cecum, and colon are the most common abdominal sites of actinomycosis"
+        }
+      ],
+      "part": "Abdomen and pelvis",
+      "name": "Abdomen and pelvis"
+    },
+    {
+      "text": "This form can occur from spread from a lung or facial infection. It can present as a brain abscess, meningitis, or spinal infection.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Actinomyces spp. are mainly involved in brain abscess, but meningitis, meningoencephalitis, epidural abscess, and subdural empyema have also been described."
+        },
+        {
+          "src": "S2",
+          "quote": "The central nervous system involvement occurs hematogenously from the lung or contiguously from a cervicofacial actinomycosis or following a penetrating head injury."
+        }
+      ],
+      "part": "Brain and spine",
+      "name": "Brain and spine"
+    }
+  ],
+  "checks": [
+    {
+      "text": "For women using an intrauterine device (IUD), the device should be changed every 5 years to limit the risk of pelvic actinomycosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In women, intrauterine devices must be changed every 5 years in order to limit the occurrence of pelvic actinomycosis."
+        }
+      ],
+      "organ": "Pelvis",
+      "test": "IUD change",
+      "who": "Women with an IUD",
+      "start": "At IUD insertion",
+      "repeat": "Every 5 years"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often difficult because the infection can mimic cancer or other diseases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis can be difficult, and especially making a distinction between neoplastic conditions, malignant hemopathy, and other cervicofacial infections such as nocardiosis or mycobacterial infections."
+        }
+      ]
+    },
+    {
+      "text": "The isolation of Actinomyces bacteria from a sterile site (like tissue or pus) by culture confirms the diagnosis. However, culture is often negative, especially if the patient has taken antibiotics.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The bacteriological identification of Actinomyces from a sterile site confirms the diagnosis of actinomycosis."
+        },
+        {
+          "src": "S2",
+          "quote": "isolation and identification of these causative bacteria occur in only a minority of cases; the failure rate of culture is high because of previous antibiotic therapy"
+        }
+      ]
+    },
+    {
+      "text": "To get a correct culture, the sample should be sent to the lab quickly or in an anaerobic transport medium, and the lab must be told to suspect actinomycosis so they can use the right media and incubate the sample for at least 10 days.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "strict anaerobic processing (rapid transport to the laboratory and/or transport in an anaerobic transport medium) and anaerobic growth conditions should be used for primary isolation."
+        },
+        {
+          "src": "S2",
+          "quote": "clinicians should indicate suspicion for actinomycosis to the microbiologist to ensure that prolonged culture on appropriate media and in an appropriate atmosphere is performed."
+        },
+        {
+          "src": "S2",
+          "quote": "incubation of at least 10 days is required before conclusion of a negative culture."
+        }
+      ]
+    },
+    {
+      "text": "Imaging (like CT or MRI) is not specific for actinomycosis but is used to help guide a biopsy. A biopsy is often needed to get a tissue sample for culture and pathology.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Imaging of pulmonary actinomycosis is not specific, and pulmonary actinomycosis is frequently confused with malignancy (mass) or tuberculosis (cavitation)."
+        },
+        {
+          "src": "S2",
+          "quote": "The gold standard for diagnosing pulmonary actinomycosis is histological examination and bacterial culture of a lung biopsy, obtained by percutaneous biopsy guided by CT scan or by open surgical resection."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Cancer (malignancy): Actinomycosis can look very much like a tumor on scans and can even be mistaken for cancer in the lung, pelvis, or face. A key clue is that a large, aggressive-looking mass from actinomycosis often has little or no swelling of the nearby lymph nodes, which is common in cancer.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "in any site, actinomycosis frequently mimics malignancy, tuberculosis, or nocardiosis"
+        },
+        {
+          "src": "S7",
+          "quote": "The lack of lymphadenopathy despite a large, aggressive-appearing mass with an inflammatory change may be a helpful clue in differentiating cervicofacial actinomycosis from a malignancy."
+        }
+      ],
+      "name": "Cancer"
+    },
+    {
+      "text": "Pulmonary actinomycosis can look like tuberculosis on a chest X-ray, especially if it causes cavities in the lung. However, the bacteria in actinomycosis are not acid-fast, which is a key difference from the bacteria that cause tuberculosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "pulmonary actinomycosis is frequently confused with malignancy (mass) or tuberculosis (cavitation)."
+        },
+        {
+          "src": "S5",
+          "quote": "it can be differentiated from other diseases with acid-fast negative ray-like bacilli and sulphur granules being pathognomonic."
+        }
+      ],
+      "name": "Tuberculosis"
+    },
+    {
+      "text": "This is a condition that can look very similar to actinomycosis, and the sulfur granules seen under the microscope are not specific to actinomycosis but can also be encountered in nocardiosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "actinomycosis frequently mimics malignancy, tuberculosis, or nocardiosis"
+        },
+        {
+          "src": "S2",
+          "quote": "Yellowish sulfur granules are constituted by conglomeration of bacteria trapped in biofilm. These findings are highly suggestive of the diagnosis but are not specific, as they can be encountered in other pathogenic conditions such as nocardiosis or chronic cervicofacial fungal infections."
+        }
+      ],
+      "name": "Nocardiosis"
+    },
+    {
+      "text": "In the pelvis, it can be confused with a tubo-ovarian abscess, a uterine fibroid, or a gynecological malignant tumor. It can also be mistaken for Crohn's disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Symptoms of patients with pelvic IUD-associated actinomycosis may mimic symptoms of gynecological malignant tumors, or uterine myoma or adenomyosis, by presenting as a genital mass without fever."
+        },
+        {
+          "src": "S9",
+          "quote": "Other common suspects were tubo-ovarian and pelvic abscesses and Crohn's disease."
+        }
+      ],
+      "name": "Other abscesses and inflammatory conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Penicillin G is the first-line antibiotic for actinomycosis. It is usually given as a high dose intravenously for 2-6 weeks, followed by oral penicillin V or amoxicillin for 6-12 months. It is highly effective against Actinomyces bacteria.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "penicillin G or amoxicillin are considered drugs of choice for the treatment of actinomycosis."
+        },
+        {
+          "src": "S2",
+          "quote": "it is recommended to intravenously administer a dose of 18–24 million units per day of penicillin G over 2–6 weeks, followed by oral therapy with penicillin V or amoxicillin for 6–12 months."
+        }
+      ],
+      "name": "Penicillin G",
+      "use": "First-line treatment for all forms of actinomycosis",
+      "watch": "Requires prolonged course (6-12 months).",
+      "standing": "In use"
+    },
+    {
+      "text": "Doxycycline is an alternative antibiotic that can be used for actinomycosis. It has a better penetration into bone tissue. Clinical successes have been reported, but it is considered to have poor activity against Actinomyces.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Actinomycosis caused by Actinomyces israelii."
+        },
+        {
+          "src": "S2",
+          "quote": "Doxycycline is considered to have a poor activity on Actinomyces spp., but clinical successes have been reported with this drug."
+        },
+        {
+          "src": "S2",
+          "quote": "Acceptable alternatives include clindamycin, macrolides (erythromycin, clarithromycin, or azithromycin), and doxycycline, which has a better bone penetration."
+        }
+      ],
+      "name": "Doxycycline",
+      "use": "Alternative treatment",
+      "watch": "Considered to have poor activity against Actinomyces.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Tetracycline is an antibiotic indicated for actinomycosis.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Actinomycosis caused by Actinomyces species"
+        }
+      ],
+      "name": "Tetracycline",
+      "use": "Treatment",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Minocycline is an antibiotic indicated for actinomycosis.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "Actinomycosis caused by Actinomyces israelii."
+        }
+      ],
+      "name": "Minocycline",
+      "use": "Treatment",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Clindamycin is an alternative antibiotic that can be used for actinomycosis and has been used successfully.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Macrolides and clindamycin have been used successfully as alternatives."
+        },
+        {
+          "src": "S2",
+          "quote": "Acceptable alternatives include clindamycin, macrolides (erythromycin, clarithromycin, or azithromycin), and doxycycline, which has a better bone penetration."
+        }
+      ],
+      "name": "Clindamycin",
+      "use": "Alternative treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery can be required alongside antibiotics. It is used to drain large abscesses, remove dead bone (debridement), or cut out chronic sinus tracts. In some cases, surgery can shorten the course of antibiotics.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surgical management can be required for drainage of voluminous abscesses, marsupialization of chronic sinus tracts, excision of recalcitrant fibrotic lesion, and/or debridement of necrotic bone tissue in case of osteomyelitis."
+        },
+        {
+          "src": "S2",
+          "quote": "the duration of antimicrobial therapy could probably be shortened to 3 months in patients in whom optimal surgical resection of infected tissues has been performed."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To drain abscesses, remove dead tissue, or cut out sinus tracts",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For pelvic actinomycosis associated with an intrauterine device (IUD), removing the IUD is a crucial part of the treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Removal of the IUD is crucial in patients with IUD-associated actinomycosis."
+        }
+      ],
+      "name": "IUD removal",
+      "use": "For pelvic actinomycosis associated with an IUD",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Actinomycosis is an infection, not a genetic condition. It is not inherited and is not passed from parent to child. It is caused by bacteria that are already present in the body and become invasive under certain conditions.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S2",
+          "quote": "actinomycosis is mainly considered an endogenous infection that is triggered by a mucosal lesion."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Actinomycosis can occur during pregnancy. Treatment with antibiotics like amoxicillin-clavulanic acid has been used. In one case, the pregnancy progressed without complications and fetal morphology remained normal.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "Considering the pregnancy, drainage of the collection was performed under local anesthesia and empiric antibiotic therapy with amoxicilin-clavulanic acid was started."
+        },
+        {
+          "src": "S23",
+          "quote": "The pregnancy progressed without complications and fetal morphology remained normal under therapy."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "The infection can cause pain and difficulty opening the mouth. However, with appropriate treatment, the prognosis is excellent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At advanced stages, pain and trismus can occur, linked with mastication muscles infiltration."
+        },
+        {
+          "src": "S4",
+          "quote": "The prognosis for treated infection is excellent."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How long should antibiotic treatment last?",
+      "a": {
+        "text": "The traditional recommendation is a prolonged course of 6 to 12 months of antibiotics.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Patients with actinomycosis require prolonged (6- to 12-month) high doses (to facilitate the drug penetration in abscess and in infected tissues) of penicillin G or amoxicillin"
+          }
+        ]
+      },
+      "b": {
+        "text": "Some sources suggest that the duration can be shortened to 3 months if optimal surgical resection of the infected tissue has been performed, and other reports indicate that long-term therapy may not be necessary in mild cases.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "the duration of antimicrobial therapy could probably be shortened to 3 months in patients in whom optimal surgical resection of infected tissues has been performed."
+          },
+          {
+            "src": "S6",
+            "quote": "more recent reports indicate that long-term antibiotic-therapy (especially in mild cases) may not even be necessary, as there was no significant difference observed in the clinical outcomes associated with the therapies of different duration."
+          }
+        ]
+      }
+    },
+    {
+      "q": "How often should an intrauterine device (IUD) be changed to prevent pelvic actinomycosis?",
+      "a": {
+        "text": "One guide says that in women, a coil must be changed every 5 years. This is to lower the chance of a pelvic infection called actinomycosis.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "In women, intrauterine devices must be changed every 5 years in order to limit the occurrence of pelvic actinomycosis."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another source says some doctors advise changing the coil at least every 5 years. Others advise changing it every 3 years.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "Some authors, such as Valour et al., recommend changing the IUD every 5 years at a minimum, and others, such as Hernández et al., recommend changes every 3 years."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of the infection in my case (e.g., dental, IUD, trauma)?",
+        "What tests are needed to confirm the diagnosis, and how long will they take?",
+        "Could this be something else, like cancer or tuberculosis?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What is the plan for antibiotics, and how long will I need to take them?",
+        "Do I need surgery, and if so, what will it involve?",
+        "What are the side effects of the antibiotics, and what should I watch for?"
+      ]
+    },
+    {
+      "when": "About follow-up",
+      "qs": [
+        "How will we know if the treatment is working?",
+        "What tests will I need during and after treatment?",
+        "What are the signs of a relapse, and what should I do if I see them?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanism of the immune response in actinomycosis remains unclear, and it is not fully understood how certain factors promote the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The mechanism of immune response in actinomycosis remains unclear, but some factors, by altering this response, probably promote the disease."
+        }
+      ]
+    },
+    {
+      "text": "The pathophysiology of invasive disease following a breach of the oral mucosa is unknown, although it is thought that other bacteria may play a role by inhibiting host defenses.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The pathophysiology of invasive disease following oral mucosal breach is unknown, but the invariably co-isolated commensals, such as E. corrodens , A. actinomycetemcomitans , or Haemophilus aphrophilus , may inhibit local host defenses, although their exact role is unclear."
+        }
+      ]
+    },
+    {
+      "text": "There are no data comparing the risk of actinomycosis between different types of intrauterine devices (copper, hormonal, or inert).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There are no data comparing copper, hormonal, or inert IUDs in terms of the risk of actinomycosis."
+        }
+      ]
+    },
+    {
+      "text": "The pathogenesis of primary bladder actinomycosis is unclear.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The pathogenesis of primary bladder actinomycosis is unclear, but could be due to cryptic locations, and usually mimics bladder carcinoma."
+        }
+      ]
+    }
+  ]
+}

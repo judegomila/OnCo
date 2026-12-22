@@ -1,0 +1,378 @@
+{
+  "orpha": "1171",
+  "slug": "cerebellar-ataxia-areflexia-pes-cavus-optic-atrophy-sensorineural-hearing-loss-syndrome",
+  "name": "Cerebellar ataxia-areflexia-pes cavus-optic atrophy-sensorineural hearing loss syndrome",
+  "synonyms": [
+    "CAPOS syndrome",
+    "Cerebellar ataxia-areflexia-pes cavus-optic atrophy-sensorineural deafness syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1171",
+      "url": "https://www.orpha.net/en/disease/detail/1171",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Maas 2016: The Genetic Homogeneity of CAPOS Syndrome: Four New Patients With the c.2452G>A (p.Glu818Lys) Mutation in the ATP1A3 Gene",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2016.02.010",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Duat 2017: Early Diagnosis of CAPOS Syndrome Before Acute-Onset Ataxia-Review of the Literature and a New Family",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2017.01.009",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Chang 2018: Novel pregnancy-triggered episodes of CAPOS syndrome",
+      "url": "https://doi.org/10.1002/ajmg.a.38502",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "CAPOS syndrome is a rare condition passed down in families. It affects the brain and nerves. It can cause times when a child walks unsteadily and the brain swells. These times often start with a fever. They can leave lasting problems with hearing, sight, and muscle strength.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Cerebellar ataxia, areflexia, pes cavus, optic atrophy, and sensorineural hearing loss (CAPOS) syndrome (OMIM# 601338) is a rare autosomal dominant disorder characterized by episodic, fever-induced ataxic encephalopathy in childhood with residual symptoms."
+      },
+      {
+        "src": "S1",
+        "quote": "Sensorineural hearing impairment: Very frequent (99-80%). Optic atrophy: Very frequent (99-80%). Ataxia: Very frequent (99-80%). Areflexia: Very frequent (99-80%). Encephalopathy: Very frequent (99-80%). Muscle weakness: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "CAPOS syndrome is a rare genetic disorder caused by a specific change in the ATP1A3 gene. It is inherited in an autosomal dominant pattern, meaning one copy of the changed gene is enough to cause the condition. The condition is extremely rare, with fewer than one in a million people affected worldwide.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "All identified patients have the same heterozygous missense variant c.2452G>A (p.Glu818Lys) in the ATP1A3 gene, encoding Na + /K + ATPase α3."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Mitochondrial inheritance."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "The condition typically begins in infancy or neonatal period. Patients often experience one to three sudden episodes of unsteady walking, weakness, and brain swelling, usually triggered by a fever. These acute episodes improve within days, but most people develop slowly worsening symptoms over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients typically present at an early age with an acute-onset fever-induced episode of ataxia frequently associated with encephalopathy and weakness. They usually present one to three episodes. The acute symptoms improve within days, but most patients show slow progression afterward."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "Long-term features include hearing loss, optic nerve damage, unsteady walking, and absent reflexes. Some patients also develop muscle stiffness, jerking movements, and changes in mood or behavior. The condition can also be triggered by pregnancy and delivery, which may cause a worsening of symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Besides the persisting CAPOS features, other possibly related sequelae included dystonia, myoclonus, and emotional and behavioral changes."
+        },
+        {
+          "src": "S4",
+          "quote": "one of the affected individuals experienced markedly worsening features during her three pregnancies and in the immediate postpartum period, a potential element of the natural history of CAPOS previously unreported."
+        },
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Very frequent (99-80%). Optic atrophy: Very frequent (99-80%). Ataxia: Very frequent (99-80%). Areflexia: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is made through genetic testing for the ATP1A3 gene. Doctors recommend testing children who have sudden unsteady walking triggered by fever, and adults who have had a slowly worsening balance problem since childhood along with hearing loss or vision problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Targeted sequencing of the ATP1A3 gene is recommended in children exhibiting paroxysmal, fever-induced ataxia and in adults with a more or less stationary or slowly progressive cerebellar syndrome since childhood accompanied by mixed combinations of areflexia, pes cavus, profound visual impairment, and/or sensorineural hearing loss."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "All identified patients have the same heterozygous missense variant c.2452G>A (p.Glu818Lys) in the ATP1A3 gene, encoding Na + /K + ATPase α3."
+        }
+      ],
+      "value": "ATP1A3"
+    },
+    {
+      "text": "Typical number of acute episodes",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "They usually present one to three episodes."
+        }
+      ],
+      "value": "1 to 3"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cerebellar ataxia, areflexia, pes cavus, optic atrophy, and sensorineural hearing loss (CAPOS) syndrome (OMIM# 601338) is a rare autosomal dominant disorder"
+        }
+      ],
+      "value": "Autosomal dominant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This can cause sudden episodes of brain dysfunction and unsteady walking, often triggered by fever.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients typically present at an early age with an acute-onset fever-induced episode of ataxia frequently associated with encephalopathy and weakness."
+        }
+      ]
+    },
+    {
+      "text": "After the acute episodes, symptoms may slowly worsen over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The acute symptoms improve within days, but most patients show slow progression afterward."
+        }
+      ]
+    },
+    {
+      "text": "This leads to lasting problems with hearing, vision, balance, and reflexes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Very frequent (99-80%). Optic atrophy: Very frequent (99-80%). Ataxia: Very frequent (99-80%). Areflexia: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy and neonatal period: The condition usually starts with sudden episodes of unsteady walking and brain dysfunction, often triggered by a fever.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients typically present at an early age with an acute-onset fever-induced episode of ataxia frequently associated with encephalopathy and weakness."
+        }
+      ],
+      "age": "Infancy and neonatal period",
+      "title": "Early episodes"
+    },
+    {
+      "text": "Most people have one to three acute episodes. After these, symptoms may slowly get worse over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "They usually present one to three episodes. The acute symptoms improve within days, but most patients show slow progression afterward."
+        }
+      ],
+      "age": "Early age",
+      "title": "Slow progression"
+    },
+    {
+      "text": "Adulthood: Long-term features include hearing loss, vision problems, and balance issues. Pregnancy can also trigger a worsening of symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "one of the affected individuals experienced markedly worsening features during her three pregnancies and in the immediate postpartum period, a potential element of the natural history of CAPOS previously unreported."
+        },
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Very frequent (99-80%). Optic atrophy: Very frequent (99-80%). Ataxia: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Long-term features and pregnancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "Sudden episodes of brain dysfunction and unsteady walking.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients typically present at an early age with an acute-onset fever-induced episode of ataxia frequently associated with encephalopathy and weakness."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Hearing loss is very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "Damage to the optic nerve can cause vision problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Optic atrophy: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made by genetic testing for the ATP1A3 gene. Doctors look for a specific change called c.2452G>A (p.Glu818Lys).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Targeted sequencing of the ATP1A3 gene is recommended in children exhibiting paroxysmal, fever-induced ataxia and in adults with a more or less stationary or slowly progressive cerebellar syndrome since childhood accompanied by mixed combinations of areflexia, pes cavus, profound visual impairment, and/or sensorineural hearing loss."
+        },
+        {
+          "src": "S2",
+          "quote": "An underlying c.2452G>A mutation in the ATP1A3 gene was found in all four individuals."
+        }
+      ]
+    },
+    {
+      "text": "Some people may be assessed before their first acute episode, which can help with early diagnosis and management.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The fact that both siblings were assessed before the first acute-onset episode contributes to the description of early symptoms and signs of the disease, which could aid early diagnosis and management before the onset of acute episodes."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Acetazolamide is a medicine that may help stop or lessen attacks of unsteady balance in CAPOS syndrome. It has been tried in two people, and no more attacks happened after they started it. But we do not yet know if it works well, so more research is needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "After initiation of acetazolamide in two patients, no further episodes occurred."
+        },
+        {
+          "src": "S2",
+          "quote": "Similar to some other types of episodic ataxia, acetazolamide may be considered in patients with CAPOS syndrome to prevent or attenuate bouts of ataxia, but this requires further study."
+        },
+        {
+          "src": "S4",
+          "quote": "Prophylactic administration of acetazolamide or flunarizine may prevent acute episodes of ataxia or mitigate neurologic symptoms, although their efficacies have not been well studied."
+        }
+      ],
+      "name": "Acetazolamide",
+      "use": "To prevent or reduce bouts of ataxia",
+      "watch": "Its effectiveness has not been well studied",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition has been found in families with multiple generations affected, showing it can be passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We describe a large CAPOS pedigree with three generations of affected members, the first ascertained in the United States."
+        }
+      ],
+      "q": "Can it be passed from parent to child?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy may make symptoms worse in some people with CAPOS syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "one of the affected individuals experienced markedly worsening features during her three pregnancies and in the immediate postpartum period, a potential element of the natural history of CAPOS previously unreported."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific gene change does my child have?",
+        "How many acute episodes can we expect?",
+        "What should we do if a fever triggers an episode?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Is acetazolamide or flunarizine right for my child?",
+        "What side effects should we watch for?",
+        "How will we know if the medicine is working?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "How might this affect my child's hearing and vision over time?",
+        "What support services are available for balance and coordination?",
+        "Should other family members be tested?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how the gene change causes the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "speculate about the pathophysiologic processes underlying the acute neurological manifestations."
+        }
+      ]
+    },
+    {
+      "text": "The best way to prevent episodes is not fully understood, and more research is needed on the effectiveness of medicines like acetazolamide and flunarizine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "acetazolamide may be considered in patients with CAPOS syndrome to prevent or attenuate bouts of ataxia, but this requires further study."
+        },
+        {
+          "src": "S4",
+          "quote": "Prophylactic administration of acetazolamide or flunarizine may prevent acute episodes of ataxia or mitigate neurologic symptoms, although their efficacies have not been well studied."
+        }
+      ]
+    }
+  ]
+}

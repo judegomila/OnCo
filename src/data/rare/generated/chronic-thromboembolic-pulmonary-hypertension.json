@@ -1,0 +1,636 @@
+{
+  "orpha": "70591",
+  "slug": "chronic-thromboembolic-pulmonary-hypertension",
+  "name": "Chronic thromboembolic pulmonary hypertension",
+  "synonyms": [
+    "CTEPH"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:70591",
+      "url": "https://www.orpha.net/en/disease/detail/70591",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Mayer 2011: Surgical management and outcome of patients with chronic thromboembolic pulmonary hypertension: results from an international prospective registry",
+      "url": "https://doi.org/10.1016/j.jtcvs.2010.11.024",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Wilkens 2018: Chronic thromboembolic pulmonary hypertension (CTEPH): Updated Recommendations from the Cologne Consensus Conference 2018",
+      "url": "https://doi.org/10.1016/j.ijcard.2018.08.079",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Lang 2023: Balloon pulmonary angioplasty for chronic thromboembolic pulmonary hypertension: a clinical consensus statement of the ESC working group on pulmonary circulation and right ventricular function",
+      "url": "https://doi.org/10.1093/eurheartj/ehad413",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Jenkins 2012: State-of-the-art chronic thromboembolic pulmonary hypertension diagnosis and management",
+      "url": "https://doi.org/10.1183/09059180.00009211",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Yang 2023: Evaluation and Management of Chronic Thromboembolic Pulmonary Hypertension",
+      "url": "https://doi.org/10.1016/j.chest.2023.03.029",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Wilkens 2011: Chronic thromboembolic pulmonary hypertension (CTEPH): updated Recommendations of the Cologne Consensus Conference 2011",
+      "url": "https://doi.org/10.1016/s0167-5273(11)70493-4",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Kim 2019: Chronic thromboembolic pulmonary hypertension",
+      "url": "https://doi.org/10.1183/13993003.01915-2018",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Delcroix 2021: ERS statement on chronic thromboembolic pulmonary hypertension",
+      "url": "https://doi.org/10.1183/13993003.02828-2020",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Simonneau 2017: The pathophysiology of chronic thromboembolic pulmonary hypertension",
+      "url": "https://doi.org/10.1183/16000617.0112-2016",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Lang 2017: Balloon pulmonary angioplasty in chronic thromboembolic pulmonary hypertension",
+      "url": "https://doi.org/10.1183/16000617.0119-2016",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Gall 2017: An epidemiological analysis of the burden of chronic thromboembolic pulmonary hypertension in the USA, Europe and Japan",
+      "url": "https://doi.org/10.1183/16000617.0121-2016",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Lang 2016: The Pathobiology of Chronic Thromboembolic Pulmonary Hypertension",
+      "url": "https://doi.org/10.1513/annalsats.201509-620as",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Mahmud 2018: Chronic Thromboembolic Pulmonary Hypertension: Evolving Therapeutic Approaches for Operable and Inoperable Disease",
+      "url": "https://doi.org/10.1016/j.jacc.2018.04.009",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Gopalan 2017: Diagnosis of chronic thromboembolic pulmonary hypertension",
+      "url": "https://doi.org/10.1183/16000617.0108-2016",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Delcroix 2016: Chronic Thromboembolic Pulmonary Hypertension. Epidemiology and Risk Factors",
+      "url": "https://doi.org/10.1513/annalsats.201509-621as",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Ghofrani 2013: Riociguat for the treatment of chronic thromboembolic pulmonary hypertension",
+      "url": "https://doi.org/10.1056/nejmoa1209657",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Jaïs 2008: Bosentan for treatment of inoperable chronic thromboembolic pulmonary hypertension: BENEFiT (Bosentan Effects in iNopErable Forms of chronIc Thromboembolic pulmonary hypertension), a randomized, placebo-controlled trial",
+      "url": "https://doi.org/10.1016/j.jacc.2008.08.059",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Ghofrani 2017: Macitentan for the treatment of inoperable chronic thromboembolic pulmonary hypertension (MERIT-1): results from the multicentre, phase 2, randomised, double-blind, placebo-controlled study",
+      "url": "https://doi.org/10.1016/s2213-2600(17)30305-3",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Jaïs 2022: Balloon pulmonary angioplasty versus riociguat for the treatment of inoperable chronic thromboembolic pulmonary hypertension (RACE): a multicentre, phase 3, open-label, randomised controlled trial and ancillary follow-up study",
+      "url": "https://doi.org/10.1016/s2213-2600(22)00214-4",
+      "kind": "study"
+    },
+    "S31": {
+      "label": "Suntharalingam 2008: Long-term use of sildenafil in inoperable chronic thromboembolic pulmonary hypertension",
+      "url": "https://doi.org/10.1378/chest.07-2681",
+      "kind": "study"
+    },
+    "S53": {
+      "label": "FDA label: Adempas",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7b57509a-3d5d-41d4-8fed-1471e26372a3",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Chronic thromboembolic pulmonary hypertension (CTEPH) is a rare, progressive condition where blood clots in the lungs do not fully dissolve, leading to high blood pressure in the lung arteries and strain on the right side of the heart. It is a treatable form of pulmonary hypertension.",
+    "evidence": [
+      {
+        "src": "S8",
+        "quote": "Chronic thromboembolic pulmonary hypertension (CTEPH) is a treatable form of pulmonary hypertension and right heart failure. CTEPH (group 4 pulmonary hypertension) is caused by persistent organized thromboembolic obstruction of the pulmonary arteries from incompletely resolved acute pulmonary embolism."
+      },
+      {
+        "src": "S12",
+        "quote": "Chronic thromboembolic pulmonary hypertension (CTEPH) is a rare, progressive pulmonary vascular disease that is usually a consequence of prior acute pulmonary embolism."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "CTEPH is a rare complication of pulmonary embolism where clots in the pulmonary arteries fail to resolve and instead become fibrotic, causing chronic obstruction. This leads to increased pulmonary vascular resistance and progressive right heart failure. It is classified as group 4 pulmonary hypertension.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Chronic thromboembolic pulmonary hypertension (CTEPH) is a rare complication of acute pulmonary embolism, either symptomatic or not. The occlusion of proximal pulmonary arteries by fibrotic intravascular material, in combination with a secondary microvasculopathy of vessels <500 µm, leads to increased pulmonary vascular resistance and progressive right heart failure."
+        },
+        {
+          "src": "S8",
+          "quote": "CTEPH (group 4 pulmonary hypertension) is caused by persistent organized thromboembolic obstruction of the pulmonary arteries from incompletely resolved acute pulmonary embolism."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often underdiagnosed. Some people may present without a known history of venous thromboembolism. The true incidence is estimated to be approximately 3% after acute pulmonary embolism, though precise numbers are unknown.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "CTEPH also may present without prior VTE history, which can contribute to its underrecognition. The true incidence of CTEPH is unclear, but is estimated to be approximately 3% after acute pulmonary embolism."
+        },
+        {
+          "src": "S14",
+          "quote": "These data suggest that CTEPH is underdiagnosed and undertreated, and there is an urgent need to increase awareness of CTEPH."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis requires a combination of imaging and hemodynamic assessment. Ventilation/perfusion (V/Q) scintigraphy is the recommended screening test, while right heart catheterization is mandatory to confirm pulmonary hypertension and assess pulmonary vascular resistance. Pulmonary angiography is the definitive diagnostic technique for surgical planning.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "A diagnosis of CTEPH may be confirmed by the presence of a mismatched wedge-shaped perfusion deficit during ventilation/perfusion scintigraphy or characteristic findings during multi-slice computed tomography (CT) angiography, including a mosaic perfusion pattern, dilatation of proximal pulmonary arteries and right heart chambers, and the presence of vascular stenosis or obstruction. Prior to possible surgery, pulmonary angiography remains the definitive diagnostic technique, indicating the site and accessibility of the obstruction. However, many centres utilise CT and magnetic resonance imaging following recent advances in these noninvasive techniques. Haemodynamic evaluation via right heart catheterisation is also mandatory, as pulmonary vascular resistance is the most important determinant of both prognosis and the risk associated with pulmonary endarterectomy surgery."
+        },
+        {
+          "src": "S17",
+          "quote": "Ventilation/perfusion ( V '/ Q ') scintigraphy is the imaging methodology of choice to exclude CTEPH. Single photon emission computed tomography V '/ Q ' is gaining popularity over planar imaging. Assessment of pulmonary haemodynamics by right heart catheterisation is mandatory, although there is increasing interest in noninvasive haemodynamic evaluation."
+        }
+      ]
+    },
+    {
+      "text": "Lifelong anticoagulation is a standard part of management for people with CTEPH.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Today, in addition to lifelong anticoagulation, treatment modalities include surgery, angioplasty and medical treatment according to the localisation and characteristics of the lesions."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Incidence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Europe: 1-9 / 100 000. Annual incidence, United States: 1-9 / 100 000. Annual incidence, Japan: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000 per year"
+    },
+    {
+      "text": "Curability",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Chronic thromboembolic pulmonary hypertension (CTEPH) is the only potentially curable form of pulmonary hypertension."
+        }
+      ],
+      "value": "Only potentially curable form of PH"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "In some people, the clot does not fully dissolve and instead becomes fibrotic (scar-like) tissue.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Chronic thromboembolic pulmonary hypertension (CTEPH) is thought to result from incomplete resolution of pulmonary thromboemboli that undergo organisation into fibrous tissue within pulmonary arterial branches, filling pulmonary arterial lumina with collagenous obstructions."
+        }
+      ]
+    },
+    {
+      "text": "Narrowing, webs, and blockages are most common in the large and medium-sized arteries that carry blood from the heart to the lungs. These problems tend to happen where a previous blood clot was.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Stenoses, webs, and occlusions predominate in large and medium-sized pulmonary arteries at the sites of previous pulmonary emboli."
+        }
+      ]
+    },
+    {
+      "text": "The blockage causes high blood pressure in the lung arteries and strains the right side of the heart.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The occlusion of proximal pulmonary arteries by fibrotic intravascular material, in combination with a secondary microvasculopathy of vessels <500 µm, leads to increased pulmonary vascular resistance and progressive right heart failure."
+        }
+      ]
+    },
+    {
+      "text": "Common signs of the condition include breathlessness on exertion, fatigue, and congestive heart failure.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Congestive heart failure: Very frequent (99-80%). Pulmonary arterial hypertension: Very frequent (99-80%). Increased pulmonary vascular resistance: Very frequent (99-80%). Palpitations: Frequent (79-30%). Pulmonary embolism: Frequent (79-30%). Deep venous thrombosis: Frequent (79-30%). Reduced vital capacity: Frequent (79-30%). Exertional dyspnea: Frequent (79-30%). Fatigue: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "CTEPH can start in the teenage years, in adulthood, or in older age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Elderly."
+        }
+      ],
+      "age": "Adolescent, Adult, Elderly",
+      "title": "Age of Onset"
+    },
+    {
+      "text": "The median age at diagnosis is 63 years.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Because CTEPH is diagnosed at a median age of 63 years in patients who often have other concomitant cardiovascular disease or lung disease, assessment of pathophysiology in patients can be challenging,"
+        }
+      ],
+      "age": "Median 63 years",
+      "title": "Typical Diagnosis Age"
+    }
+  ],
+  "body": [
+    {
+      "text": "High blood pressure in the pulmonary arteries and increased resistance to blood flow.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pulmonary arterial hypertension: Very frequent (99-80%). Increased pulmonary vascular resistance: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Pulmonary Arteries"
+    },
+    {
+      "text": "Strain and failure of the right side of the heart.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Congestive heart failure: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Right ventricular failure: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Right ventricular dilatation: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Right Ventricle"
+    },
+    {
+      "text": "Symptoms like breathlessness, fatigue, and swelling.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Exertional dyspnea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fatigue: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Edema: Occasional (29-5%)."
+        }
+      ],
+      "part": "General",
+      "name": "Whole body"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Right heart catheterization is mandatory to assess pulmonary vascular resistance, which determines prognosis and surgical risk.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Haemodynamic evaluation via right heart catheterisation is also mandatory, as pulmonary vascular resistance is the most important determinant of both prognosis and the risk associated with pulmonary endarterectomy surgery."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Right heart catheterization",
+      "who": "Patients with CTEPH",
+      "start": "",
+      "repeat": ""
+    },
+    {
+      "text": "Ventilation/perfusion (V/Q) scintigraphy is the recommended screening test for patients with unexplained pulmonary hypertension.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Any patient with unexplained PH should be evaluated for the presence of CTEPH, and a ventilation/perfusion (V/Q) lung scan is recommended as screening method of choice."
+        }
+      ],
+      "organ": "Lungs",
+      "test": "V/Q lung scan",
+      "who": "Patients with unexplained pulmonary hypertension",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A ventilation/perfusion (V/Q) scan is the first test used to screen for CTEPH. A normal scan rules out CTEPH.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Lung ventilation/perfusion scintigraphy is the screening test of choice; a normal scan rules out CTEPH."
+        }
+      ]
+    },
+    {
+      "text": "Right heart catheterization is required to confirm pulmonary hypertension and is necessary for treatment determination.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "PH is confirmed with right heart catheterisation, which is also necessary for treatment determination."
+        }
+      ]
+    },
+    {
+      "text": "If a scan that checks blood flow to the lungs is not normal, a detailed X-ray of the lung blood vessels is needed. This is to confirm and describe the problems in the blood vessels before a treatment plan is made.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In the case of an abnormal perfusion scan, a high-quality pulmonary angiogram is necessary to confirm and define the pulmonary vascular involvement and prior to making a treatment decision."
+        }
+      ]
+    },
+    {
+      "text": "CT angiography and MRI are increasingly used to characterize the pulmonary vasculature.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Despite the status of digital subtraction angiography as the gold standard, techniques such as computed tomography (CT) and magnetic resonance imaging are increasingly used for characterising the pulmonary vasculature and assessment of operability."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "CTEPH is the only potentially curable form of pulmonary hypertension.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Chronic thromboembolic pulmonary hypertension (CTEPH) is the only potentially curable form of pulmonary hypertension."
+        }
+      ],
+      "name": "Pulmonary arterial hypertension (PAH)"
+    },
+    {
+      "text": "CTEPH can be misdiagnosed as an acute pulmonary embolism.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "A history of massive or recurrent acute pulmonary embolism is observed in most patients with CTEPH, but the proportion of patients who develop CTEPH after acute pulmonary embolism is a matter of debate, further complicated by the possible misdiagnosis of CTEPH as acute pulmonary embolism."
+        }
+      ],
+      "name": "Acute pulmonary embolism"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Riociguat is a soluble guanylate cyclase stimulator approved for CTEPH that cannot be treated with surgery, or for CTEPH that persists or returns after surgery. It improves exercise capacity and WHO functional class.",
+      "evidence": [
+        {
+          "src": "S53",
+          "quote": "Adempas is a soluble guanylate cyclase (sGC) stimulator indicated for the treatment of adults with: • Persistent/recurrent Chronic Thromboembolic Pulmonary Hypertension (CTEPH) (WHO Group 4) after surgical treatment or inoperable CTEPH to improve exercise capacity and WHO functional class."
+        },
+        {
+          "src": "S19",
+          "quote": "Riociguat significantly improved exercise capacity and pulmonary vascular resistance in patients with chronic thromboembolic pulmonary hypertension."
+        }
+      ],
+      "name": "Riociguat (Adempas)",
+      "use": "Inoperable CTEPH or persistent/recurrent CTEPH after surgery",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Pulmonary endarterectomy is a type of surgery that can cure chronic thromboembolic pulmonary hypertension for most patients. It is the main treatment for those who are suitable for it.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pulmonary endarterectomy is a curative surgical treatment option for the majority of patients with chronic thromboembolic pulmonary hypertension."
+        },
+        {
+          "src": "S5",
+          "quote": "Primary treatment is surgical pulmonary endarterectomy (PEA) in a multidisciplinary CTEPH centre."
+        }
+      ],
+      "name": "Pulmonary endarterectomy (PEA)",
+      "use": "Curative treatment for eligible patients",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Balloon pulmonary angioplasty (BPA) is an emerging option for inoperable patients with CTEPH.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Today, BPA of >1700 patients has been reported in the literature from centers in Asia, the US, and also Europe; many more patients have been treated outside literature reports. As BPA becomes part of routine care of patients with CTEPH, benchmarks for safe and effective care delivery become increasingly important."
+        },
+        {
+          "src": "S13",
+          "quote": "In addition, percutaneous balloon pulmonary angioplasty (BPA) is an emerging option, and promises haemodynamic and functional benefits for inoperable patients."
+        }
+      ],
+      "name": "Balloon pulmonary angioplasty (BPA)",
+      "use": "Inoperable CTEPH",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Anticoagulation therapy is a standard part of treatment for people with CTEPH.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Today, in addition to lifelong anticoagulation, treatment modalities include surgery, angioplasty and medical treatment according to the localisation and characteristics of the lesions."
+        }
+      ],
+      "name": "Anticoagulation therapy",
+      "use": "Standard part of treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Macitentan was studied in CTEPH that cannot be treated with surgery. It improved pulmonary vascular resistance.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "In MERIT-1, macitentan significantly improved PVR in patients with inoperable CTEPH and was well tolerated."
+        }
+      ],
+      "name": "Macitentan",
+      "use": "Inoperable CTEPH",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Sildenafil was studied in CTEPH that cannot be treated with surgery. A pilot study suggested beneficial effects on secondary endpoints.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "Although this pilot study was insufficiently powered to test the primary end point, it did suggest beneficial effects in favor of sildenafil in several secondary end points at both 3 months and 12 months."
+        }
+      ],
+      "name": "Sildenafil",
+      "use": "Inoperable CTEPH",
+      "watch": "Insufficiently powered to test primary endpoint.",
+      "standing": "In use"
+    },
+    {
+      "text": "Bosentan was tested in a randomized, placebo-controlled trial in people with inoperable chronic thromboembolic pulmonary hypertension. It lowered pulmonary vascular resistance, but it did not improve exercise capacity.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Our goal was to investigate the effect of treatment with the oral dual endothelin receptor antagonist bosentan on the hemodynamics and exercise capacity of patients with chronic thromboembolic pulmonary hypertension (CTEPH)."
+        },
+        {
+          "src": "S22",
+          "quote": "A statistically significant treatment effect (TE) of bosentan over placebo on PVR was demonstrated: -24.1% of baseline (95% confidence interval [CI]: -31.5% to -16.0%; p"
+        },
+        {
+          "src": "S22",
+          "quote": "No improvement was observed in exercise capacity."
+        }
+      ],
+      "name": "Bosentan",
+      "use": "inoperable chronic thromboembolic pulmonary hypertension",
+      "watch": "No improvement in exercise capacity was observed in the trial",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "CTEPH is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is CTEPH inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with CTEPH may experience symptoms like breathlessness and fatigue.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Exertional dyspnea: Frequent (79-30%). Fatigue: Frequent (79-30%)."
+        }
+      ],
+      "title": "Daily Activities"
+    },
+    {
+      "text": "Depression is an occasional finding in people with CTEPH.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Depression: Occasional (29-5%)."
+        }
+      ],
+      "title": "Mental Health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the best treatment for inoperable CTEPH?",
+      "a": {
+        "text": "Riociguat is the only approved medical treatment for CTEPH that cannot be treated with surgery.",
+        "evidence": [
+          {
+            "src": "S16",
+            "quote": "Riociguat remains the only approved medical therapy for CTEPH patients deemed inoperable or with persistent pulmonary hypertension after PTE."
+          }
+        ]
+      },
+      "b": {
+        "text": "In a study of patients with chronic thromboembolic pulmonary hypertension who could not have surgery, balloon pulmonary angioplasty lowered blood vessel resistance in the lungs more than the drug riociguat. However, serious side effects linked to the treatment were more frequent with balloon pulmonary angioplasty.",
+        "evidence": [
+          {
+            "src": "S29",
+            "quote": "At week 26, pulmonary vascular resistance reduction was more pronounced with BPA than with riociguat, but treatment-related serious adverse events were more common with BPA."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the cause of my CTEPH?",
+        "What tests do I need to confirm the diagnosis?",
+        "What are my treatment options?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "Am I a good candidate for pulmonary endarterectomy?",
+        "What are the risks of surgery?",
+        "What is the expected outcome of surgery?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of my medication?",
+        "How often do I need to have follow-up tests?",
+        "What should I do if I have a bad reaction to my medication?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not yet know how red blood clots turn into scar tissue.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The mechanism responsible for the transformation of red clots into fibrotic material remnants has not yet been elucidated."
+        }
+      ]
+    },
+    {
+      "text": "We do not fully understand the tiny changes in the body that cause small-vessel disease. More research is needed.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The molecular processes underlying small-vessel disease are not completely understood and further research is needed in this area."
+        }
+      ]
+    },
+    {
+      "text": "Current research looks at whether some people’s genes make their blood vessels heal wrongly after a blood clot in the lung.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Current research focuses on the question as to whether a genetic predisposition leads to misguided vascular healing after pulmonary thromboembolism in susceptible individuals."
+        }
+      ]
+    }
+  ]
+}

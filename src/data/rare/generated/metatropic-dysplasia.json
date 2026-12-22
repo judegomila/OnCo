@@ -1,0 +1,435 @@
+{
+  "orpha": "2635",
+  "slug": "metatropic-dysplasia",
+  "name": "Metatropic dysplasia",
+  "synonyms": [
+    "Metatropic dwarfism"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2635",
+      "url": "https://www.orpha.net/en/disease/detail/2635",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bauer 2019: The Management of Kyphosis in Metatropic Dysplasia",
+      "url": "https://doi.org/10.1016/j.jspd.2018.09.007",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Robles-Espinoza 2025: The Broad Clinical Spectrum of Metatropic Dysplasia: A Case Series and Literature Review",
+      "url": "https://doi.org/10.3390/ijms26199783",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Liu 2025: Long-term follow-up of metatropic dysplasia caused by novel mutations in the TRPV4 gene: Case report and literature review",
+      "url": "https://doi.org/10.1097/md.0000000000042034",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Kannu 2007: Metatropic dysplasia: clinical and radiographic findings in 11 patients demonstrating long-term natural history",
+      "url": "https://doi.org/10.1002/ajmg.a.31941",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Metatropic dysplasia is an inherited bone disorder that causes a curved spine, flattened spine bones, and short limbs. It is caused by a change in the TRPV4 gene.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Metatropic dysplasia is an autosomal dominant skeletal disorder characterized by progressive kyphoscoliosis, severe platyspondyly, pronounced metaphyseal enlargement, and shortening of the long bones."
+      },
+      {
+        "src": "S4",
+        "quote": "This condition is caused by pathogenic variants in the TRPV4 (Transient Receptor Potential Vanilloid 4) gene, which encodes a non-selective calcium channel involved in bone homeostasis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The condition is very rare, with fewer than 100 cases reported in medical records. It is inherited in an autosomal dominant pattern, meaning one copy of the changed gene is enough to cause the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Globally, MD is extremely rare; to date, fewer than 100 cases have been reported in the literature, and its prevalence is estimated to be under 1 per 1,000,000."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms can vary widely from person to person, including differences in features outside the bones, complications, and outlook.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "These cases illustrate variability in extra-skeletal manifestations, complications, and prognosis."
+        }
+      ]
+    },
+    {
+      "text": "Treatment may include surgery to correct the curve of the spine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In those who progress, several surgical options exist including growth-friendly constructs that have demonstrated success without a higher rate of complications."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Globally, MD is extremely rare; to date, fewer than 100 cases have been reported in the literature, and its prevalence is estimated to be under 1 per 1,000,000."
+        }
+      ],
+      "value": "Under 1 in 1,000,000"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: TRPV4."
+        }
+      ],
+      "value": "TRPV4"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Before or at birth"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the TRPV4 gene affects how bones grow.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This condition is caused by pathogenic variants in the TRPV4 (Transient Receptor Potential Vanilloid 4) gene, which encodes a non-selective calcium channel involved in bone homeostasis."
+        }
+      ]
+    },
+    {
+      "text": "The bones in the spine and limbs do not form in the usual way.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Metatropic dysplasia is an autosomal dominant skeletal disorder characterized by progressive kyphoscoliosis, severe platyspondyly, pronounced metaphyseal enlargement, and shortening of the long bones."
+        }
+      ]
+    },
+    {
+      "text": "The chest becomes narrow and the spine curves.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Metatropic dysplasia is a rare skeletal dysplasia characterized by several abnormalities, including severe platyspondyly and vertebral wedging. These lead to marked kyphoscoliosis that begins in the first year of life and progresses to a stiff, short thorax and restrictive lung disease."
+        }
+      ]
+    },
+    {
+      "text": "As the child grows, the curve of the spine can get worse.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These lead to marked kyphoscoliosis that begins in the first year of life and progresses to a stiff, short thorax and restrictive lung disease."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth, a scan may show a narrow chest.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A prenatal ultrasound at 37 weeks of gestation had revealed a cloverleaf skull, narrow thorax, and intrauterine growth restriction."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Before birth"
+    },
+    {
+      "text": "At birth, a baby may have short limbs and a narrow chest.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At birth, both weight (2800 g) and length (47 cm) were within normal ranges. Physical examination revealed dolichocephaly, a large anterior fontanelle, ptosis, muscular neck contracture, a bell-shaped thorax, bilateral camptodactyly in the hands, and mesomelia in the lower limbs."
+        }
+      ],
+      "age": "At birth",
+      "title": "At birth"
+    },
+    {
+      "text": "In the first year, the spine may start to curve.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These lead to marked kyphoscoliosis that begins in the first year of life and progresses to a stiff, short thorax and restrictive lung disease."
+        }
+      ],
+      "age": "First year",
+      "title": "First year"
+    },
+    {
+      "text": "In childhood, the curve of the spine can get worse.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These lead to marked kyphoscoliosis that begins in the first year of life and progresses to a stiff, short thorax and restrictive lung disease."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The spine can curve sideways or forward, which can make the chest smaller.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These lead to marked kyphoscoliosis that begins in the first year of life and progresses to a stiff, short thorax and restrictive lung disease."
+        }
+      ],
+      "part": "Spine and chest",
+      "name": "Spine and chest"
+    },
+    {
+      "text": "The limbs are shorter than usual.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Micromelia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Limbs",
+      "name": "Limbs"
+    },
+    {
+      "text": "The bones in the hands may have an unusual shape.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Orthostatic position of both hands: short and thick metacarpals with expanded articular ends. The multiple small, irregular carpal bones are due to the delayed carpal ossification."
+        }
+      ],
+      "part": "Hands",
+      "name": "Hands"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors use scans and a physical exam to look for signs of the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Accurate diagnosis, therefore, requires integration of detailed clinical and radiologic assessment with molecular testing."
+        }
+      ]
+    },
+    {
+      "text": "A test of a blood sample can check for a change in the TRPV4 gene.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genetic analysis revealed two different TRPV4 variants: p.Asn796del (patient 1) and p.Pro799Leu (patients 2 and 3)."
+        },
+        {
+          "src": "S4",
+          "quote": "After obtaining informed consent, 2–4 mL of peripheral blood was collected from each participant."
+        }
+      ]
+    },
+    {
+      "text": "It can be mistaken for other bone conditions, so a genetic test helps confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "TRPV4-related skeletal dysplasias frequently manifest prenatally or at birth and may be mistaken for other lethal or severe skeletal disorders, such as thanatophoric dysplasia, as occurred initially with patient 1."
+        },
+        {
+          "src": "S4",
+          "quote": "Accurate diagnosis, therefore, requires integration of detailed clinical and radiologic assessment with molecular testing."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Thanatophoric dysplasia",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "TRPV4-related skeletal dysplasias frequently manifest prenatally or at birth and may be mistaken for other lethal or severe skeletal disorders, such as thanatophoric dysplasia, as occurred initially with patient 1."
+        }
+      ],
+      "name": "Thanatophoric dysplasia"
+    },
+    {
+      "text": "Spondylometaphyseal dysplasia Kozlowski type",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Of all the skeletal dysplasias associated with mutations in the TRPV4 gene, SMDK has the most similar features to MD."
+        }
+      ],
+      "name": "Spondylometaphyseal dysplasia Kozlowski type"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery can be used to correct the curve of the spine if it gets worse.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In those who progress, several surgical options exist including growth-friendly constructs that have demonstrated success without a higher rate of complications."
+        }
+      ],
+      "name": "Spine surgery",
+      "use": "To correct the curve of the spine",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Bracing may be used as a treatment for the curve of the spine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Comparison between four main treatment groups-observation, bracing, anterior release and growing construct, and anterior release and final fusion-were made radiographically with regard to thoracolumbar, T2-T12, and major Cobb kyphosis; sagittal vertical alignment; and C7-kyphosis apex distance, taken at presentation, pre- and posttreatment, and final follow-up."
+        }
+      ],
+      "name": "Bracing",
+      "use": "To treat the curve of the spine",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Physical therapy can help improve neck movement.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Based on these findings, a diagnosis of MD was suggested, and physiotherapy was initiated to improve neck mobility."
+        }
+      ],
+      "name": "Physical therapy",
+      "use": "To improve neck movement",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Zoledronic acid can be used if a person has low bone density.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Bone densitometry at that time revealed a bone mineral density of −3.6 SD, prompting initiation of zoledronic acid therapy."
+        }
+      ],
+      "name": "Zoledronic acid",
+      "use": "To treat low bone density",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "In the people in this study, the gene change was new and not passed down from a parent.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Parental testing was negative, indicating a de novo variant."
+        }
+      ],
+      "q": "Is it passed down in families?"
+    }
+  ],
+  "living": [
+    {
+      "text": "One person in a study was able to walk with the use of braces.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "She was able to walk with the use of braces at the age of 6 years, and the progression of lateral kyphosis was halted."
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "In a long-term study, intelligence was normal in all people who survived.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We report on the largest long-term follow-up study in metatropic dysplasia incorporating data collected over a 37-year period. Case summaries from 11 patients are presented, ranging from 20 weeks of gestation to age 70 years, characterizing the natural history."
+        },
+        {
+          "src": "S6",
+          "quote": "Intellectual outcome in all surviving cases has been normal."
+        }
+      ],
+      "title": "Development"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of scans do we need to check the spine and chest?",
+        "How often will we need to see a specialist?",
+        "What should we watch for at home?"
+      ]
+    },
+    {
+      "when": "When talking about treatment",
+      "qs": [
+        "What are the options for treating the curve in the spine?",
+        "What are the risks and benefits of surgery?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "When thinking about the future",
+      "qs": [
+        "How might this condition change as my child grows?",
+        "What kind of support can we get for school and daily life?",
+        "Who can help us with questions about the family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully known why some people have more severe symptoms than others.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although phenotype-modifying factors (epigenetic mechanisms, environmental exposures, and additional genetic variants) are frequently proposed to shape the clinical spectrum of TRPV4-associated disorders, empirical support remains limited."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,503 @@
+{
+  "orpha": "2554",
+  "slug": "ear-patella-short-stature-syndrome",
+  "name": "Ear-patella-short stature syndrome",
+  "synonyms": [
+    "Meier-Gorlin syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2554",
+      "url": "https://www.orpha.net/en/disease/detail/2554",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Gaik 2025: Anesthetic management in a child with Meier-Gorlin syndrome: a case report",
+      "url": "https://doi.org/10.1186/s12871-025-03449-5",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Nielsen-Dandoroff 2023: The expanding genetic and clinical landscape associated with Meier-Gorlin syndrome",
+      "url": "https://doi.org/10.1038/s41431-023-01359-z",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Ting 2020: Further delineation of CDC45-related Meier-Gorlin syndrome with craniosynostosis and review of literature",
+      "url": "https://doi.org/10.1016/j.ejmg.2019.04.009",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Li 2024: A novel homozygous intronic variant in CDT1 that alters splicing causes Meier-Gorlin syndrome, and a review of published mutations and growth hormone treatments",
+      "url": "https://doi.org/10.1186/s13023-024-03430-4",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Swapnil 2026: Endocrine Phenotypes and Hormonal Treatment in Meier-Gorlin Syndrome: Report of Two Cases and a Systematic Review of Literature",
+      "url": "https://doi.org/10.1111/cen.70183",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Shalev 2003: Another adult with Meier-Gorlin syndrome--insights into the natural history",
+      "url": "https://doi.org/10.1097/01.mcd.0000065052.36236.32",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Meier-Gorlin syndrome is a rare genetic condition that affects growth and development. It is caused by disruption to DNA replication, leading to short stature, small ears, and often small or missing kneecaps.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Meier-Gorlin syndrome (MGS) is a rare autosomal recessive disorder characterized by the clinical triad of microtia, patellar hypo- or aplasia, and proportionate short stature."
+      },
+      {
+        "src": "S3",
+        "quote": "MGORS is caused by disruption to DNA replication and is typically associated with early DNA replication processes."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Meier-Gorlin syndrome is a rare form of primordial dwarfism. It is defined by a clinical triad of short stature, small ears (microtia), and small or absent kneecaps (patellar hypo- or aplasia), although not every person has all three features. The condition is caused by changes in 13 genes involved in DNA replication, which slows down cell growth during development.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Meier-Gorlin syndrome (MGS) is a rare autosomal recessive disorder classified as a form of primordial dwarfism. It is clinically defined by the triad of microtia, patellar hypo- or aplasia, and proportionate short stature – although not all patients exhibit all three core features."
+        },
+        {
+          "src": "S3",
+          "quote": "Variants in 13 DNA replication genes have been associated with MGORS, these are ORC1 , ORC4 , ORC6 , CDT1, CDC6, GMNN, MCM3 , MCM5 , MCM7, CDC45, GINS2 , GINS3 , and DONSON (Fig. )."
+        },
+        {
+          "src": "S3",
+          "quote": "The molecular pathophysiology suggests reduced cellular proliferation (or increased apoptosis) during development ultimately underlies the restricted growth."
+        }
+      ]
+    },
+    {
+      "text": "Beyond the main features, people with this syndrome may have a small head (microcephaly), a small jaw, and a small mouth. Some have breathing problems, such as soft airways or lung issues, and feeding difficulties in early life. In females, underdeveloped breasts are a very consistent feature after puberty. In males, undescended testicles and a small penis are common. Some people also have heart defects or problems with the intestines.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Micrognathia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Narrow mouth: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Additional manifestations may include feeding and respiratory difficulties, mammary hypoplasia, and urogenital anomalies."
+        },
+        {
+          "src": "S3",
+          "quote": "Additional features are variably present between individuals (Table ), with the exception of mammary hypoplasia which is completely penetrant in post-pubescent females."
+        },
+        {
+          "src": "S6",
+          "quote": "Among females, all post-pubertal cases had mammary hypoplasia, while 23.5% had clitoromegaly with hypoplastic labia. Among males, cryptorchidism, hypoplastic scrotum and micropenis were common."
+        },
+        {
+          "src": "S2",
+          "quote": "Congenital heart defects (ASD, VSD, PDA); heart block Risk of hemodynamic instability or arrhythmias; adapted anesthetic management and monitoring required"
+        },
+        {
+          "src": "S2",
+          "quote": "Feeding problems/failure to thrive Risk of aspiration; possible metabolic or electrolyte disturbances"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The exact incidence of MGORS has not been determined, and fewer than 150 cases have been reported worldwide."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "The three main features doctors look for",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is clinically defined by the triad of microtia, patellar hypo- or aplasia, and proportionate short stature – although not all patients exhibit all three core features."
+        }
+      ],
+      "value": "Short stature, small ears, small kneecaps"
+    },
+    {
+      "text": "What causes it",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "MGORS is caused by disruption to DNA replication and is typically associated with early DNA replication processes."
+        }
+      ],
+      "value": "Disruption to DNA replication"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal dominant or autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in one of 13 genes affects how cells copy their DNA.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Variants in 13 DNA replication genes have been associated with MGORS, these are ORC1 , ORC4 , ORC6 , CDT1, CDC6, GMNN, MCM3 , MCM5 , MCM7, CDC45, GINS2 , GINS3 , and DONSON (Fig. )."
+        }
+      ]
+    },
+    {
+      "text": "This slows down cell growth and division during pregnancy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The molecular pathophysiology suggests reduced cellular proliferation (or increased apoptosis) during development ultimately underlies the restricted growth."
+        }
+      ]
+    },
+    {
+      "text": "The baby grows more slowly than usual before birth, often being born small.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The growth retardation of MGORS patients beginning in utero and continuing through adolescence is well known."
+        }
+      ]
+    },
+    {
+      "text": "After birth, growth stays slow, and the head may become relatively small.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Her phenotypic evolution was characterized by severe growth retardation with decelerated growth of the head and subsequently a relatively small head, normal intelligence, alteration of the facial features to a more proportionate appearance, improvement of joint function and incomplete breast development."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth, the baby may grow slowly and be born small for their age.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The growth retardation of MGORS patients beginning in utero and continuing through adolescence is well known."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "In adulthood, women may have underdeveloped breasts and normal menstruation.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Other characteristics of her phenotype in adulthood include a cheerful personality, a high forehead and accentuated naso-labial folds, relatively very small ears, hypoplastic breasts, and normal menstruation."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The body is short, with slender bones.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Severe short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Slender long bone: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Growth and bones",
+      "name": "Growth and bones"
+    },
+    {
+      "text": "The ears are often small or underdeveloped, which can lead to hearing problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microtia, third degree: Very frequent (99-80%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Microtia may lead to hearing loss, and ear–nose–throat specialist assistance is required."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "The kneecaps (patellae) may be small or missing, which can affect walking in severe cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Patellar aplasia: Frequent (79-30%)."
+        },
+        {
+          "src": "S5",
+          "quote": "In very few severe cases, patellar hypoplasia may lead to mobility difficulties, and knee surgeries are needed."
+        }
+      ],
+      "part": "Knees",
+      "name": "Knees"
+    },
+    {
+      "text": "The head may be small (microcephaly), and the mouth can be narrow.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Narrow mouth: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Head and face",
+      "name": "Head and face"
+    },
+    {
+      "text": "In females, the breasts may not develop fully after puberty. In males, the testicles may not drop into the scrotum, and the penis may be small.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Among females, all post-pubertal cases had mammary hypoplasia, while 23.5% had clitoromegaly with hypoplastic labia. Among males, cryptorchidism, hypoplastic scrotum and micropenis were common."
+        }
+      ],
+      "part": "Reproductive system",
+      "name": "Reproductive system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors often suspect the condition based on the main features: short stature, small ears, and small or missing kneecaps. However, not everyone has all three.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is clinically defined by the triad of microtia, patellar hypo- or aplasia, and proportionate short stature – although not all patients exhibit all three core features."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing, such as whole-exome sequencing, can help find the cause of this condition. This can help end a long search for an answer.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our report also highlights the value of WES in aiding diagnosis of patients with rare genetic diseases."
+        },
+        {
+          "src": "S3",
+          "quote": "High-throughput sequencing has become a standard first-tier approach for both diagnostics and research-based genetic testing."
+        }
+      ]
+    },
+    {
+      "text": "Because the features can vary so much, some people are not diagnosed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, underdiagnosis is likely due to the wide phenotypic variability and lack of clinical awareness."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition can be mistaken for other causes of short stature or delayed growth, including endocrine (hormone) problems.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "MGORS can mimic endocrine causes of short stature or delayed/atypical pubertal development."
+        }
+      ],
+      "name": "Endocrine disorders"
+    },
+    {
+      "text": "Changes in the CDC45 gene can cause a form of this syndrome that includes early fusion of the skull bones (craniosynostosis), which is a key clue to tell it apart from other forms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The strong association of craniosynostosis with CDC45 variants supports the use of this feature as a differential diagnosis in genetic testing."
+        }
+      ],
+      "name": "CDC45-related syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery may be needed for the knees if the missing kneecaps cause mobility problems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In very few severe cases, patellar hypoplasia may lead to mobility difficulties, and knee surgeries are needed."
+        }
+      ],
+      "name": "Surgery",
+      "use": "For knee mobility problems",
+      "watch": "Only needed in severe cases.",
+      "standing": "In use"
+    },
+    {
+      "text": "Care is usually provided by a team of specialists who manage symptoms. This is supportive care rather than a treatment for the cause.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Management is symptomatic and requires a multidisciplinary approach tailored to the individual’s clinical presentation, with particular emphasis on early detection and prevention of complications."
+        }
+      ],
+      "name": "Multidisciplinary care",
+      "use": "To manage symptoms and prevent complications",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is generally inherited in an autosomal recessive way. This means a person needs to inherit two changed copies of a gene, one from each parent. Parents are usually healthy carriers.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        },
+        {
+          "src": "S3",
+          "quote": "Generally, these disorders are inherited in an autosomal recessive manner."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "In rare cases, a change in the GMNN gene causes an autosomal dominant form. This means only one changed copy is needed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pathogenic de novo variants in three individuals have been identified in GMNN, which encodes the negative regulator of DNA replication, GEMININ."
+        },
+        {
+          "src": "S3",
+          "quote": "This is the only described example of an autosomal dominant inheritance pattern of MGORS, and the variants act through a specific mechanism to reduce DNA replication initiation."
+        }
+      ],
+      "q": "Can it be dominant?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some people with this condition have normal intelligence and can attend regular kindergarten. Some may need speech therapy.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Her phenotypic evolution was characterized by severe growth retardation with decelerated growth of the head and subsequently a relatively small head, normal intelligence, alteration of the facial features to a more proportionate appearance, improvement of joint function and incomplete breast development."
+        },
+        {
+          "src": "S2",
+          "quote": "He attends a regular kindergarten and receives ongoing speech therapy."
+        }
+      ],
+      "title": "School and learning"
+    },
+    {
+      "text": "Pregnancy is possible, but some women have had complications. One woman had issues with her reproductive tract that required medical attention.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Successful pregnancies have been noted in an adult case with MGORS but the female patient did experience complications requiring a hysterectomy."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does growth hormone help children with normal IGF-1 levels?",
+      "a": {
+        "text": "Some studies suggest that children with normal levels of a growth-related hormone (IGF-1) are unlikely to benefit from growth hormone treatment.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Our results are inconsistent with those of previous studies suggesting that children with MGORS with normal IGF-1 levels are unlikely to benefit from GH therapy [1; 3]."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other recent reports show that children with normal IGF-1 levels did see an increase in height with growth hormone treatment, suggesting it may be helpful for more children than previously thought.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "However, the two recently reported patients [4; 7] and the patient in our study had normal IGF-1 levels, and all showed an increase in height with GH treatment."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "Does my child have all three main features, or just some of them?",
+        "What genetic tests can confirm the diagnosis?",
+        "Could this be mistaken for another condition?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Is growth hormone a good option for my child?",
+        "What are the signs that growth hormone is working?",
+        "What other specialists should we see?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "What kind of support does my child need at school?",
+        "Are there any activities my child should avoid?",
+        "What should we watch for as they get older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly why changes in DNA replication genes lead to the specific features of this syndrome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It will be fascinating to learn how tissue-specific development and the ubiquitous requirement of DNA replication initiation are so intimately linked."
+        }
+      ]
+    },
+    {
+      "text": "The best way to use growth hormone is still unclear, especially for children who have normal levels of other growth hormones.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Therefore, more patients need to be diagnosed and started on GH therapy as early as possible to determine its efficacy and molecular mechanism in children with MGORS with normal IGF-1 levels."
+        }
+      ]
+    }
+  ]
+}

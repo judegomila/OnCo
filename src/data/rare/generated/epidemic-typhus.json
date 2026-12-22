@@ -1,0 +1,369 @@
+{
+  "orpha": "83314",
+  "slug": "epidemic-typhus",
+  "name": "Epidemic typhus",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:83314",
+      "url": "https://www.orpha.net/en/disease/detail/83314",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Vázquez-Espinosa 2020: John Donne, Spanish Doctors and the epidemic typhus: fleas or lice?",
+      "url": "https://doi.org/10.37201/req/107.2019",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Nunes-Biesiadecka 2026: Resistance by applied immunology: fabricated typhus epidemic as civil protection in occupied Poland during World War II",
+      "url": "https://doi.org/10.1007/s15010-025-02706-6",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Anstead 2024: The Maturation of the International Health Crisis Response: The Polish Typhus Epidemic of 1916-1923 Compared to the African Ebola Virus Disease Epidemic of 2013-2016: Part I, the Polish Epidemic",
+      "url": "https://doi.org/10.3390/epidemiologia5040051",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Epidemic typhus is a serious bacterial infection spread by body lice. It causes high fever, headache, and a rash.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Epidemic typhus is a severe illness with a mortality rate of about 4% when treated with antibiotics such as tetracycline or chloramphenicol, but reaching 10–60% without therapy in the pre-antibiotic era. It is caused by Rickettsia prowazekii , an obligate intracellular bacterium transmitted by the body louse Pediculus humanus corporis"
+      },
+      {
+        "src": "S4",
+        "quote": "Symptoms include high fever, headache, severe myalgia, rash, and neurological manifestations such as delirium, seizures, or coma."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Epidemic typhus is caused by the bacterium Rickettsia prowazekii, which is transmitted to humans by the body louse (Pediculus humanus corporis). The bacteria target the endothelial cells of small capillaries, leading to inflammation of the blood vessels (vasculitis) and dysfunction of multiple organs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is caused by Rickettsia prowazekii , an obligate intracellular bacterium transmitted by the body louse Pediculus humanus corporis"
+        },
+        {
+          "src": "S4",
+          "quote": "Endothelial cells of small capillaries are the main target of rickettsiae leading to vasculitis and multiorgan dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "The incubation period is 10 to 14 days. A rash appears from the third to the sixth day and can cover the whole body except the face, palms, and soles.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The incubation period of the disease is 10 to 14 days."
+        },
+        {
+          "src": "S3",
+          "quote": "The rash appears from the third to the sixth day with a rash (skin rash), first congestive and then petechial (live red spot, similar to the flea bite, which does not disappear at the pressure of the finger), and even hemorrhagic."
+        },
+        {
+          "src": "S3",
+          "quote": "In days: maculopapular, dark, petechiae and confluent and invades the whole body except face, palms, and soles"
+        }
+      ]
+    },
+    {
+      "text": "As the disease progresses, patients may experience neurological symptoms such as delirium, seizures, or coma. Other complications can include inflammation of the heart muscle (myocarditis) and involvement of the parotid glands. Without treatment, the disease can last about two weeks, with recovery taking several months.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Symptoms include high fever, headache, severe myalgia, rash, and neurological manifestations such as delirium, seizures, or coma."
+        },
+        {
+          "src": "S3",
+          "quote": "Complications include myocarditis, neurological manifestations, and involvement of the parotid glands."
+        },
+        {
+          "src": "S4",
+          "quote": "Untreated disease lasts about two weeks, with recovery often taking months."
+        }
+      ]
+    },
+    {
+      "text": "Antibiotics such as tetracycline or chloramphenicol are used to treat the infection. People who survive the infection are immune to reinfection, but the bacteria can remain dormant in the body for years and later reactivate as Brill-Zinsser disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Epidemic typhus is a severe illness with a mortality rate of about 4% when treated with antibiotics such as tetracycline or chloramphenicol, but reaching 10–60% without therapy in the pre-antibiotic era."
+        },
+        {
+          "src": "S5",
+          "quote": "Persons who survive infection with R. prowazekii are immune to re-infection. However, R. prowasekii can lay dormant for years in the adipose tissue of recovered patients. Physiologic stress, such as malnutrition, may cause this latent infection to reactivate, a condition known as Brill–Zinsser disease"
+        }
+      ]
+    },
+    {
+      "text": "Epidemics of typhus are strongly associated with overcrowded and unhygienic conditions. Prevention relies on controlling the body louse population through delousing and disinfection of clothing. A vaccine developed by Rudolf Weigl in the 1930s had an efficacy of about 80% and was used for prevention.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Epidemics occurred most often in overcrowded, unhygienic conditions."
+        },
+        {
+          "src": "S4",
+          "quote": "The discovery of louse transmission and identification of R. prowazekii as the causative agent enabled preventive measures, such as disinfection of clothing and lice eradication campaigns, first effectively applied during World War I."
+        },
+        {
+          "src": "S4",
+          "quote": "In the 1930s, the Polish scientist Rudolf Weigl developed the most effective vaccine, using rickettsial cells harvested from the gastrointestinal tract of infected lice and inactivated with phenol. With an efficacy of about 80%, it became the cornerstone of typhus prevention."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Incubation period",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The incubation period of the disease is 10 to 14 days."
+        }
+      ],
+      "value": "10-14 days"
+    },
+    {
+      "text": "Vector of transmission",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is caused by Rickettsia prowazekii , an obligate intracellular bacterium transmitted by the body louse Pediculus humanus corporis"
+        }
+      ],
+      "value": "Body louse"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A body louse feeds on the blood of an infected person.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Lice feeding on the blood of an infected host excrete rickettsiae in their faeces within three days"
+        }
+      ]
+    },
+    {
+      "text": "The louse excretes the bacteria in its faeces.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Lice feeding on the blood of an infected host excrete rickettsiae in their faeces within three days"
+        }
+      ]
+    },
+    {
+      "text": "The bacteria enter a new person through breaks in the skin or mucous membranes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the bacteria can remain viable for up to 100 days and enter the human body through breaks in the skin or mucous membranes."
+        }
+      ]
+    },
+    {
+      "text": "The bacteria travel to the lining of small blood vessels, causing inflammation and damage.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Endothelial cells of small capillaries are the main target of rickettsiae leading to vasculitis and multiorgan dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "The symptoms of typhus include high fever, headache, severe muscle aches, a rash, and neurological manifestations such as delirium, seizures, or coma.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Symptoms include high fever, headache, severe myalgia, rash, and neurological manifestations such as delirium, seizures, or coma."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Epidemic typhus can affect people of all ages.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin develops a rash that can cover the whole body, but spares the face, palms, and soles.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In days: maculopapular, dark, petechiae and confluent and invades the whole body except face, palms, and soles"
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The brain and nervous system can be affected, leading to delirium, seizures, or coma.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Symptoms include high fever, headache, severe myalgia, rash, and neurological manifestations such as delirium, seizures, or coma."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "The heart muscle can become inflamed (myocarditis), which can be a serious complication.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Complications include myocarditis, neurological manifestations, and involvement of the parotid glands."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The lungs can be involved, with cough and pulmonary infiltrates.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Nonproductive cough Radiology pulmonary inflitrates"
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The Weil-Felix test is now known to have low sensitivity and specificity. It may be negative in the first week of illness.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Currently, the Weil–Felix test is recognised as having low specificity and sensitivity."
+        },
+        {
+          "src": "S4",
+          "quote": "In the first week, agglutinin levels may be too low for detection, leading to false-negative results, whereas by the second week titres are more reliably detected."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "When epidemic typhus breaks out, people often also get relapsing fever. This is another infection spread by lice. It is caused by a germ called Borrelia recurrentis. Relapsing fever brings fever, headache, body aches, and tiredness.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Outbreaks of epidemic typhus are often accompanied by another louse-borne infection, relapsing fever, due to the bacterium Borrelia recurrentis . Relapsing fever presents with fever, headache, body aches, and fatigue"
+        }
+      ],
+      "name": "Relapsing fever"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Tetracycline is an antibiotic used to treat epidemic typhus.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Epidemic typhus is a severe illness with a mortality rate of about 4% when treated with antibiotics such as tetracycline or chloramphenicol"
+        }
+      ],
+      "name": "Tetracycline",
+      "use": "Treatment of epidemic typhus",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Chloramphenicol is another antibiotic used to treat epidemic typhus.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Epidemic typhus is a severe illness with a mortality rate of about 4% when treated with antibiotics such as tetracycline or chloramphenicol"
+        }
+      ],
+      "name": "Chloramphenicol",
+      "use": "Treatment of epidemic typhus",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Epidemic typhus is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is epidemic typhus inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People who survive epidemic typhus are immune to reinfection. However, the bacteria can remain dormant in the body for years and may reactivate later as Brill-Zinsser disease.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Persons who survive infection with R. prowazekii are immune to re-infection. However, R. prowasekii can lay dormant for years in the adipose tissue of recovered patients. Physiologic stress, such as malnutrition, may cause this latent infection to reactivate, a condition known as Brill–Zinsser disease"
+        }
+      ],
+      "title": "Long-term health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm that my child has epidemic typhus?",
+        "How long does it take for the Weil-Felix test to become positive?",
+        "Are there other conditions that can cause these symptoms?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Which antibiotic is best for treating epidemic typhus?",
+        "How long will the treatment last?",
+        "What side effects should I watch for with the medication?"
+      ]
+    },
+    {
+      "when": "Prevention",
+      "qs": [
+        "How can we prevent the spread of typhus to other family members?",
+        "Is there a vaccine available for epidemic typhus?",
+        "What should we do to get rid of lice in our home?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact number of people affected by epidemic typhus worldwide is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

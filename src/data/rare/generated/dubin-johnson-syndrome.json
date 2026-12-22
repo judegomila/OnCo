@@ -1,0 +1,477 @@
+{
+  "orpha": "234",
+  "slug": "dubin-johnson-syndrome",
+  "name": "Dubin-Johnson syndrome",
+  "synonyms": [
+    "Dubin-Sprinz disease",
+    "Hyperbilirubinemia type 2",
+    "Sprinz-Nelson syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:234",
+      "url": "https://www.orpha.net/en/disease/detail/234",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ueno 1998: Postoperative management following massive hepatectomy in a patient with Dubin-Johnson syndrome: report of a case",
+      "url": "https://doi.org/10.1007/bf02482814",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Miyakawa 1991: [Anesthetic and postoperative management of a patient with Gilbert's syndrome and another with Dubin-Johnson syndrome]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2051565/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Al-Hussaini 2023: Urinary coproporphyrins as a diagnostic biomarker of Dubin-Johnson syndrome in neonates: A diagnostic pathway is proposed",
+      "url": "https://doi.org/10.4103/sjg.sjg_480_22",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Kularatnam 2017: Dubin-Johnson syndrome and intrahepatic cholestasis of pregnancy in a Sri Lankan family: a case report",
+      "url": "https://doi.org/10.1186/s13104-017-2811-6",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Gupta 2019: A Case of Dubin-Johnson Syndrome in Pregnancy",
+      "url": "https://doi.org/10.7759/cureus.4048",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Seligsohn 1977: The Dubin Johnson syndrome and pregnancy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/883465/",
+      "kind": "study"
+    },
+    "S9": {
+      "label": "Mousavi 2026: A Rare Diagnosis of Dubin-Johnson Syndrome During Pregnancy: A Case Report",
+      "url": "https://doi.org/10.1002/ccr3.73267",
+      "kind": "study"
+    },
+    "S10": {
+      "label": "Wang 2026: ABCC2 mutation spectrum and phenotypic diversity in pediatric Dubin-Johnson syndrome: a chinese cohort analysis",
+      "url": "https://doi.org/10.1016/j.clinre.2026.102845",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Dubin-Johnson syndrome is a rare inherited condition that causes the body to build up a type of bilirubin. This leads to recurring yellowing of the skin and eyes, but it does not damage the liver.",
+    "evidence": [
+      {
+        "src": "S9",
+        "quote": "Dubin-Johnson Syndrome (DJS) is a rare inherited disorder characterized by isolated conjugated hyperbilirubinemia without significant liver damage."
+      },
+      {
+        "src": "S6",
+        "quote": "Dubin-Johnson syndrome is an autosomal recessive condition characterized by recurrent episodes of jaundice and conjugated hyperbilirubinemia."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Dubin-Johnson syndrome is a rare, inherited condition caused by changes in the ABCC2 gene. This gene makes a protein called MRP2, which helps the liver move a substance called conjugated bilirubin out of liver cells. When this protein does not work well, conjugated bilirubin builds up in the liver and bloodstream.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The disease results from a genetic defect in the ABCC2 gene, which encodes the MRP2 protein responsible for transporting conjugated bilirubin out of hepatocytes."
+        },
+        {
+          "src": "S9",
+          "quote": "In individuals with DJS, the impaired function of MRP2 leads to the accumulation of conjugated bilirubin in the liver and bloodstream."
+        }
+      ]
+    },
+    {
+      "text": "The condition is passed down in an autosomal recessive pattern. It can be diagnosed in newborns. In babies, it can look like other causes of jaundice, but the liver enzymes are usually normal, which is a helpful clue.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S4",
+          "quote": "Dubin-Johnson syndrome (DJS) presents during the neonatal period with a phenotype that overlaps with a broad list of causes of neonatal cholestasis (NC), which makes the identification of DJS challenging for clinicians."
+        },
+        {
+          "src": "S4",
+          "quote": "Serum alanine aminotransferase (ALT) levels were within the normal range in 26 patients (92%) and mildly elevated in 2 patients."
+        }
+      ]
+    },
+    {
+      "text": "A key test for the condition is checking the urine for a substance called coproporphyrin I. In people with this syndrome, the level of this substance in the urine is very high. A level above 80% is a strong sign of the condition and can help doctors avoid unnecessary tests in babies.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the use of UCPI% >80% to predict DJS among neonates with cholestasis had a sensitivity, specificity, PPV, and NPV of 100%."
+        },
+        {
+          "src": "S4",
+          "quote": "UCP1% >80 is consistent with DJS and should lead to direct sequencing of the ABCC2 gene and further diagnostic procedures in neonates with cholestasis could be skipped."
+        }
+      ]
+    },
+    {
+      "text": "The syndrome does not typically require treatment. However, the yellowing of the skin can get worse during pregnancy or after surgery. People with this condition may be provided with genetic counseling to understand how it is passed to children.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Although DJS does not typically require treatment, the patient was provided with genetic counseling to inform her and her family about the condition and potential inheritance patterns."
+        },
+        {
+          "src": "S6",
+          "quote": "It exacerbates during pregnancy and needs to be differentiated from other causes of jaundice."
+        },
+        {
+          "src": "S2",
+          "quote": "His complicated postoperative conjugated hyperbilirubinemia was successfully treated by hemopurification based on the increased level of serum hepatocyte growth factor (HGF)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inherited pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Main symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Jaundice: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Jaundice"
+    },
+    {
+      "text": "Key gene",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ABCC2."
+        }
+      ],
+      "value": "ABCC2"
+    },
+    {
+      "text": "Liver damage",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Dubin-Johnson Syndrome (DJS) is a rare inherited disorder characterized by isolated conjugated hyperbilirubinemia without significant liver damage."
+        }
+      ],
+      "value": "None"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "A protein called MRP2 may be missing, made in smaller amounts, or not work properly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Dubin-Johnson syndrome (DJS) results from pathologic mutations in the ATP-binding cassette-subfamily C member 2 ( ABCC2) gene that leads to absent, reduced expression or impaired function of a transporter protein known as multidrug resistance-associated protein 2 (MRP2)."
+        }
+      ]
+    },
+    {
+      "text": "When the MRP2 protein does not work properly, conjugated bilirubin builds up in the liver and bloodstream.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In individuals with DJS, the impaired function of MRP2 leads to the accumulation of conjugated bilirubin in the liver and bloodstream."
+        }
+      ]
+    },
+    {
+      "text": "Bilirubin builds up in the blood, causing jaundice.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Dubin-Johnson syndrome is an autosomal recessive condition characterized by recurrent episodes of jaundice and conjugated hyperbilirubinemia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns may have jaundice that usually goes away within 3 to 6 months.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "They presented to our center at a median age of 5 weeks (range, 2–18 weeks). All of the 28 neonates were well-looking at presentation, without hepatosplenomegaly, and had a biochemical profile characterized by normal liver synthetic function."
+        },
+        {
+          "src": "S4",
+          "quote": "Jaundice resolved in all patients within the first 3–6 months of life."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Neonatal period"
+    },
+    {
+      "text": "People with this condition may have recurring episodes of jaundice. In one case, the jaundice got worse during pregnancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult."
+        },
+        {
+          "src": "S6",
+          "quote": "She had intermittent episodes of jaundice earlier, with exacerbation in each pregnancy during the second trimester."
+        }
+      ],
+      "age": "Adolescent/Adult",
+      "title": "Adolescence and Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver can look darkly pigmented.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Dubin-Johnson syndrome may manifest as conjugated hyperbilirubinemia, darkly pigmented liver, presence of abnormal pigment in the parenchyma of hepatocytes and abnormal distribution of the coproporphyrin isomers I and III in the urine."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Jaundice is very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Jaundice: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin and eyes",
+      "name": "Skin and eyes"
+    },
+    {
+      "text": "The urine may look abnormal.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal urinary color: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Urinary system",
+      "name": "Urinary system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors look for high levels of a specific type of bilirubin in the blood, while other liver enzymes are usually normal.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Laboratory tests showed elevated total and direct bilirubin levels, with normal liver enzymes, thus prompting further evaluation."
+        }
+      ]
+    },
+    {
+      "text": "In babies with cholestasis, a urine test for coproporphyrin I is very helpful. A level above 80% strongly points to this syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the use of UCPI% >80% to predict DJS among neonates with cholestasis had a sensitivity, specificity, PPV, and NPV of 100%."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing for changes in the ABCC2 gene is the next step after a positive urine test.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "UCP1% >80 is consistent with DJS and should lead to direct sequencing of the ABCC2 gene and further diagnostic procedures in neonates with cholestasis could be skipped."
+        }
+      ]
+    },
+    {
+      "text": "In babies, it can be mistaken for other causes of jaundice, sometimes leading to unnecessary liver biopsies.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Some neonates with DJS underwent invasive procedures (liver biopsy and intraoperative cholangiography) to exclude biliary atresia (BA), a scenario that happened frequently in some reported case series."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for other causes of jaundice in newborns, such as biliary atresia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Dubin-Johnson syndrome (DJS) presents during the neonatal period with a phenotype that overlaps with a broad list of causes of neonatal cholestasis (NC), which makes the identification of DJS challenging for clinicians."
+        },
+        {
+          "src": "S4",
+          "quote": "Some neonates with DJS underwent invasive procedures (liver biopsy and intraoperative cholangiography) to exclude biliary atresia (BA), a scenario that happened frequently in some reported case series."
+        }
+      ],
+      "name": "Neonatal cholestasis"
+    },
+    {
+      "text": "Intrahepatic cholestasis of pregnancy causes itching and liver changes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Intrahepatic cholestatic jaundice of pregnancy presents as pruritus, abnormal liver biochemistry and increased serum bile acids."
+        }
+      ],
+      "name": "Intrahepatic cholestasis of pregnancy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "This condition usually does not need specific treatment. Doctors may provide genetic counseling.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Although DJS does not typically require treatment, the patient was provided with genetic counseling to inform her and her family about the condition and potential inheritance patterns."
+        }
+      ],
+      "name": "Genetic counseling",
+      "use": "Supportive care",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In rare cases where bilirubin levels get very high after surgery, a blood-cleaning treatment called hemopurification or plasmapheresis has been used.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "His complicated postoperative conjugated hyperbilirubinemia was successfully treated by hemopurification based on the increased level of serum hepatocyte growth factor (HGF)."
+        },
+        {
+          "src": "S3",
+          "quote": "Therefore, we had to perform daily plasmapheresis on this patient for four days."
+        }
+      ],
+      "name": "Hemopurification/Plasmapheresis",
+      "use": "Post-surgical jaundice",
+      "watch": "Only used in specific post-surgical cases",
+      "standing": "In use"
+    },
+    {
+      "text": "A medicine called ursodeoxycholic acid was given to babies in one study for a few months.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Ursodeoxycholic acid was prescribed in all patients for 3 to 4 months."
+        }
+      ],
+      "name": "Ursodeoxycholic acid",
+      "use": "Neonatal jaundice",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way. This means both parents must carry a copy of the changed gene for a child to have the syndrome.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy can make the yellowing of the skin worse, but it does not usually cause serious problems for the baby.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It exacerbates during pregnancy and needs to be differentiated from other causes of jaundice."
+        },
+        {
+          "src": "S7",
+          "quote": "A fetal mortality of 16% was observed in 75 pregnancies in 18 DJS patients. This value was not significantly different from the 10% mortality observed in 81 pregnancies in 15 matched control subjects."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "With early recognition and management, people with this condition can live normal lives without major complications.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Early recognition of DJS allows for appropriate management and genetic counseling, ensuring that affected individuals can lead a normal life without major complications."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "Could my child's jaundice be Dubin-Johnson syndrome?",
+        "What tests can confirm this diagnosis?",
+        "Do we need a liver biopsy?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "Should my partner be tested for the gene?",
+        "What are the chances of my future children having this?",
+        "Can we see a genetic counselor?"
+      ]
+    },
+    {
+      "when": "Pregnancy",
+      "qs": [
+        "How will this affect my pregnancy?",
+        "Do I need extra monitoring during pregnancy?",
+        "Is it safe for my baby?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The relationship between gene changes and symptom severity is complex and not always consistent.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Genotype-phenotype relationships were complex: carriers of in-frame deletions exhibited milder manifestations, while truncating mutations did not consistently lead to the most severe phenotypes."
+        }
+      ]
+    },
+    {
+      "text": "The exact role of blood-cleaning treatments after surgery is not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the specific role of hemopurification in the conjugated hyperbilirubinemia that develops postoperatively in these patients has not been determined."
+        }
+      ]
+    }
+  ]
+}

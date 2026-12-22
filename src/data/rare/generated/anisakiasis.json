@@ -1,0 +1,442 @@
+{
+  "orpha": "1070",
+  "slug": "anisakiasis",
+  "name": "Anisakiasis",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1070",
+      "url": "https://www.orpha.net/en/disease/detail/1070",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Akasaka 1979: Endoscopic management of acute gastric anisakiasis",
+      "url": "https://doi.org/10.1055/s-0028-1098343",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Guardone 2018: Human anisakiasis in Italy: a retrospective epidemiological study over two decades",
+      "url": "https://doi.org/10.1051/parasite/2018034",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Shimamura 2016: Common Symptoms from an Uncommon Infection: Gastrointestinal Anisakiasis",
+      "url": "https://doi.org/10.1155/2016/5176502",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Adroher-Auroux 2020: Anisakiasis and Anisakis: An underdiagnosed emerging disease and its main etiological agents",
+      "url": "https://doi.org/10.1016/j.rvsc.2020.08.003",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Cavallero 2022: What Do In Vitro and In Vivo Models Tell Us about Anisakiasis? New Tools Still to Be Explored",
+      "url": "https://doi.org/10.3390/pathogens11030285",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Patiño 2019: Gastro-allergic anisakiasis: The first case reported in Colombia and a literature review",
+      "url": "https://doi.org/10.7705/biomedica.v39i2.3936",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "González-Fernández 2026: Anisakiasis: A Decade of Molecular and Diagnostic Advancements (2015-2026)",
+      "url": "https://doi.org/10.3390/ijms27146456",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Alonso 1999: Dietary assessment in five cases of allergic reactions due to gastroallergic anisakiasis",
+      "url": "https://doi.org/10.1034/j.1398-9995.1999.00046.x",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "Polimeno 2010: Anisakiasis, an underestimated infection: effect on intestinal permeability of Anisakis simplex-sensitized patients",
+      "url": "https://doi.org/10.1089/fpd.2009.0484",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Okagawa 2023: Clinical factors associated with acute abdominal symptoms induced by gastric anisakiasis: a multicenter retrospective cohort study",
+      "url": "https://doi.org/10.1186/s12876-023-02880-7",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Anisakiasis is a parasitic infection caused by eating raw or undercooked fish or seafood containing Anisakis larvae. The larvae can attach to the stomach or intestine, causing sudden stomach pain, nausea, and vomiting, and in some people allergic reactions such as hives.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Gastrointestinal anisakiasis is a zoonotic parasitic disease caused by consumption of raw or undercooked seafood infected with nematodes of the genus Anisakis ."
+      },
+      {
+        "src": "S8",
+        "quote": "Based on L3 localization in human accidental hosts, gastric, intestinal or ectopic (extra-gastrointestinal) anisakiasis can occur, in association with mild to severe symptoms of an allergic nature."
+      },
+      {
+        "src": "S10",
+        "quote": "A 52-year-old female with a history of abrupt-onset sharp epigastric pain, nausea, vomit, diarrhea, and urticaria following fish consumption consulted the health service."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Anisakiasis is a zoonotic infection caused by ingesting third-stage larvae of the marine nematode Anisakis from raw or undercooked seafood. The parasite can invade the human gut. Clinical presentation ranges from asymptomatic episodes to vomiting and diarrhea, or allergic reactions including anaphylaxis causing hypotension and shock.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Anisakiasis is a zoonosis caused by the ingestion of raw or undercooked seafood infected with third-stage larvae (L3) of the marine nematode Anisakis ."
+        },
+        {
+          "src": "S14",
+          "quote": "Anisakis simplex is a parasite that, if present in uncooked and contaminated saltwater fish, can invade the human gut. Two different clinical situations are recognized: the first, known as a gastrointestinal disease, varying from an asymptomatic episode to vomiting and diarrhea, and the second, classified as an adverse reaction to food, characterized by a wide spectrum of allergic reactions like rhinitis, conjunctivitis, or even anaphylaxis causing hypotension and/or shock."
+        }
+      ]
+    },
+    {
+      "text": "The disease is classified by the site of larval localization: gastric, intestinal, or ectopic (extra-gastrointestinal). It can cause mild to severe symptoms of an allergic nature. The disease may mimic other diseases and lead to unnecessary surgery.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Based on L3 localization in human accidental hosts, gastric, intestinal or ectopic (extra-gastrointestinal) anisakiasis can occur, in association with mild to severe symptoms of an allergic nature."
+        },
+        {
+          "src": "S6",
+          "quote": "This disease may mimic other diseases and lead to unnecessary surgery."
+        }
+      ]
+    },
+    {
+      "text": "For stomach anisakiasis, doctors look at what the person has eaten, see the worm directly, and take it out using a thin tube with a camera. Blood tests and scans help find the worm in the gut. Lab tests can name the worm type.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Diagnosis and treatment of gastric anisakiasis are made by a compatible dietary history, direct visualization, and removal of the larvae via gastroscopy. Serologic testing and imaging studies are useful in the diagnosis of intestinal anisakiasis and conservative management should be considered."
+        },
+        {
+          "src": "S5",
+          "quote": "However, when molecular methods were used (21 cases), A. pegreffii was always identified."
+        }
+      ]
+    },
+    {
+      "text": "Treatment for gastric anisakiasis is endoscopic removal of the larva, which is the most effective procedure. With the removal of the larva, severe colic pain subsided rapidly. Endoscopic extraction of possible larvae is described as the only effective therapy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "With the removal of the larva, severe colic pain subsided rapidly. Two cases in our series were identified as the stage IV larvae of the anisakis, type I. It was presumed that the stage III larva had exuviated in the human stomach. It is emphasized that endoscopic extraction of larva is the most effective procedure in dealing with acute gastric anisakiasis."
+        },
+        {
+          "src": "S10",
+          "quote": "Diagnosis and treatment of anisakiasis are made by a dietary history, direct visualization and endoscopic extraction of possible larvae, which is the only effective therapy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Japan",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Japan: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000 people per year"
+    },
+    {
+      "text": "How common it is worldwide",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000 people per year"
+    },
+    {
+      "text": "Most common source of infection in Italy",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In most of the patients (65.7%), the source of infection was raw or undercooked anchovies"
+        }
+      ],
+      "value": "Raw or undercooked anchovies"
+    },
+    {
+      "text": "Most common site of infection in a study of 73 Italian cases",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In total, 73 cases were included in the analysis, while 34 were excluded. Cases were reported from eight Italian regions, most frequently Abruzzo, Apulia and Latium. The parasite was detected by endoscopy (51.4%) or laparotomy (48.6%). The site of infection was intestinal (42.5%), gastric (43.8%), oesophageal (1.4%) or ectopic (12.3%)."
+        }
+      ],
+      "value": "Gastric (43.8%)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person eats raw or undercooked fish or seafood that contains live Anisakis larvae.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Gastrointestinal anisakiasis is a zoonotic parasitic disease caused by consumption of raw or undercooked seafood infected with nematodes of the genus Anisakis ."
+        }
+      ]
+    },
+    {
+      "text": "In one reported case, a person had sudden stomach pain, nausea, vomiting, diarrhea, and hives after eating fish.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "A 52-year-old female with a history of abrupt-onset sharp epigastric pain, nausea, vomit, diarrhea, and urticaria following fish consumption consulted the health service."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Anisakiasis can occur at any age, from childhood to old age, depending on when a person eats infected raw seafood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly."
+        }
+      ],
+      "age": "Any age",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The worm can land in places outside the gut. This may cause mild to severe allergy-like symptoms.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Based on L3 localization in human accidental hosts, gastric, intestinal or ectopic (extra-gastrointestinal) anisakiasis can occur, in association with mild to severe symptoms of an allergic nature."
+        }
+      ],
+      "part": "Other organs",
+      "name": "Ectopic anisakiasis"
+    },
+    {
+      "text": "Some people develop allergic reactions, characterized by a wide spectrum of symptoms like rhinitis, conjunctivitis, or even anaphylaxis causing hypotension and/or shock.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "the second, classified as an adverse reaction to food, characterized by a wide spectrum of allergic reactions like rhinitis, conjunctivitis, or even anaphylaxis causing hypotension and/or shock."
+        }
+      ],
+      "part": "Skin and immune system",
+      "name": "Allergic anisakiasis"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "For stomach anisakiasis, doctors look at what the person has eaten, see the worm directly, and take it out using a thin tube with a camera.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Diagnosis and treatment of gastric anisakiasis are made by a compatible dietary history, direct visualization, and removal of the larvae via gastroscopy."
+        }
+      ]
+    },
+    {
+      "text": "For stomach anisakiasis, an endoscopic examination can reveal a thickened gastric wall and a moving larval worm.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The diagnosis was made by endoscopic examination, which revealed a thickened gastric wall and a moving larval worm."
+        }
+      ]
+    },
+    {
+      "text": "For intestinal anisakiasis, serologic testing and imaging studies are useful in the diagnosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Serologic testing and imaging studies are useful in the diagnosis of intestinal anisakiasis and conservative management should be considered."
+        }
+      ]
+    },
+    {
+      "text": "Molecular methods can identify the species of Anisakis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, when molecular methods were used (21 cases), A. pegreffii was always identified."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Anisakiasis is a rare condition low in the differential diagnosis of abdominal pain.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Clinicians can be forgiven for thinking of anisakiasis as a rare condition low in the differential diagnosis of abdominal pain."
+        }
+      ],
+      "name": "Stomach conditions"
+    },
+    {
+      "text": "The disease may mimic other diseases and lead to unnecessary surgery.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This disease may mimic other diseases and lead to unnecessary surgery."
+        }
+      ],
+      "name": "Intestinal emergencies"
+    },
+    {
+      "text": "A blood test that compares two antibody types, and a test that checks how strongly the antibodies bind, can tell stomach allergy anisakiasis apart from chronic hives.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Significant diagnostic breakthroughs include the use of the IgA/IgG4 ratio and antibody avidity profiling to differentiate gastroallergic anisakiasis from chronic urticaria."
+        }
+      ],
+      "name": "Food allergies"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Conservative management should be considered for intestinal anisakiasis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Serologic testing and imaging studies are useful in the diagnosis of intestinal anisakiasis and conservative management should be considered."
+        }
+      ],
+      "name": "Conservative management",
+      "use": "Intestinal anisakiasis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Right now, people with any Anisakis simplex allergy are advised to avoid seafood.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "At present, a nonseafood diet is recommended for all patients with any kind of A. simplex allergy."
+        }
+      ],
+      "name": "Dietary avoidance",
+      "use": "Prevention in allergic patients",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In six cases, removing the larva with a biopsy forceps made severe colic pain go away quickly, and one review calls it the only effective therapy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early endoscopy was performed in six cases of acute gastric anisakiasis. Immediately after detecting the larva of anisakis, the larval body was extracted together with its surrounding mucosa by a biopsy forceps. With the removal of the larva, severe colic pain subsided rapidly. Two cases in our series were identified as the stage IV larvae of the anisakis, type I. It was presumed that the stage III larva had exuviated in the human stomach. It is emphasized that endoscopic extraction of larva is the most effective procedure in dealing with acute gastric anisakiasis."
+        },
+        {
+          "src": "S10",
+          "quote": "Diagnosis and treatment of anisakiasis are made by a dietary history, direct visualization and endoscopic extraction of possible larvae, which is the only effective therapy."
+        }
+      ],
+      "name": "Endoscopic removal",
+      "use": "Acute gastric anisakiasis",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Gut anisakiasis is a worm disease passed from animals to people. It comes from eating raw or undercooked seafood that has Anisakis worms.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Gastrointestinal anisakiasis is a zoonotic parasitic disease caused by consumption of raw or undercooked seafood infected with nematodes of the genus Anisakis ."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "A possible genetic predisposition for allergy to Anisakis would require further investigation.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Possible genetic predisposition for allergy to Anisakis and the possible relationship between anisakiasis and cancer would also require further investigation."
+        }
+      ],
+      "q": "Is there a family risk?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Right now, people with any Anisakis simplex allergy are advised to avoid seafood.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "At present, a nonseafood diet is recommended for all patients with any kind of A. simplex allergy."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of anisakiasis do I have (gastric, intestinal, or ectopic)?",
+        "How was the diagnosis confirmed (endoscopy, blood test, or imaging)?",
+        "What species of Anisakis was found, if known?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Do I need endoscopic removal of the larva, or can it be managed conservatively?",
+        "What symptoms should I watch for that would mean I need to go back to hospital?",
+        "Do I need any allergy tests or an adrenaline injector?"
+      ]
+    },
+    {
+      "when": "About prevention",
+      "qs": [
+        "What foods should I avoid to prevent another infection or allergic reaction?",
+        "Is it safe for me to eat frozen seafood, and how should it be frozen?",
+        "Should my family members be tested for Anisakis allergy?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanisms by which Anisakis larvae cause symptoms in some people but not others are not fully understood.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The mechanisms of the occurrence of symptoms induced by gastric anisakiasis remain unclear; however, our results will help clarify this issue in the future."
+        }
+      ]
+    },
+    {
+      "text": "Whether there is a genetic predisposition to allergy to Anisakis is not yet known and requires further investigation.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Possible genetic predisposition for allergy to Anisakis and the possible relationship between anisakiasis and cancer would also require further investigation."
+        }
+      ]
+    },
+    {
+      "text": "The possible relationship between anisakiasis and cancer is not yet established and requires further investigation.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Possible genetic predisposition for allergy to Anisakis and the possible relationship between anisakiasis and cancer would also require further investigation."
+        }
+      ]
+    }
+  ]
+}

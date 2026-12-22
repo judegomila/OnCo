@@ -1,0 +1,370 @@
+{
+  "orpha": "254424",
+  "slug": "annular-lichen-planus",
+  "name": "Annular lichen planus",
+  "synonyms": [
+    "Annular LP"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:254424",
+      "url": "https://www.orpha.net/en/disease/detail/254424",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "D'Arino 2026: Annular Lichen Planus of the Penis Successfully Treated with Topical Tacrolimus 0.1% Ointment: A Case Report and Systematic Review of the Literature",
+      "url": "https://doi.org/10.3390/life16030482",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Santhosh 2022: Annular atrophic lichen planus: a review of the literature",
+      "url": "https://doi.org/10.1111/ijd.16038",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Annular lichen planus is a rare skin condition where ring-shaped, purple patches appear. It is an uncommon form of lichen planus that can be hard to diagnose and may need a skin biopsy for confirmation.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Annular Lichen Planus (ALP) of the penis is a rare variant of genital lichen planus. Clinically, it is characterized by violaceous plaques with an annular configuration and central clearing."
+      },
+      {
+        "src": "S2",
+        "quote": "The diagnosis can be challenging, especially considering its rarity, and histopathological confirmation is often necessary to differentiate it from other annular dermatoses."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Annular lichen planus is a rare morphological subtype of lichen planus, an immune-mediated condition. It is characterized by ring-shaped lesions with a raised, well-demarcated border and central clearing. It has been reported to present on the penis, and it can occur at all ages.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LP is an immune-mediated disorder with a still unknown etiology."
+        },
+        {
+          "src": "S2",
+          "quote": "Among the numerous variants reported, ALP is a rare morphological subtype that has been reported to present on the penis."
+        },
+        {
+          "src": "S2",
+          "quote": "The lesions appear as violaceous or brownish rings with a slightly raised, well-demarcated border and central clearing."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often challenging due to the rarity of the condition and its overlap with other annular skin diseases. A skin biopsy is frequently required to confirm the diagnosis, showing typical lichen planus features such as a band-like lymphocytic infiltrate and basal vacuolar degeneration. This helps distinguish it from mimickers like tinea corporis or secondary syphilis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis can be challenging, especially considering its rarity, and histopathological confirmation is often necessary to differentiate it from other annular dermatoses."
+        },
+        {
+          "src": "S2",
+          "quote": "Typical changes are a lichenoid interface dermatitis with basal vacuolar degeneration, a band-like lymphocytic infiltrate obscuring the dermoepidermal junction, hypergranulosis, and Civatte bodies, helping differentiate it from mimickers."
+        },
+        {
+          "src": "S2",
+          "quote": "Psoriasis, tinea corporis, granuloma annulare, and secondary syphilis might all present with similar annular lesions, underscoring the importance of skin biopsy and appropriate laboratory testing for a correct diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is generally tailored to the severity and extent of the lesions, with topical therapies being the mainstay. Mid- or high-potency topical steroids are often used as first-line therapy, though steroid-sparing options like topical calcineurin inhibitors (e.g., tacrolimus) are considered for genital skin to avoid long-term side effects like skin atrophy. No randomized clinical trials exist specifically for this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Based on available literature, management of ALP of the penis should be tailored to the severity and extent of lesions and, as such, is generally carried out with topicals."
+        },
+        {
+          "src": "S2",
+          "quote": "Most of the papers report mid- or high-potency topical steroids as first-line therapy, which generally induce lesion regression."
+        },
+        {
+          "src": "S2",
+          "quote": "Thus, topical calcineurin inhibitors are considered valid alternatives as they offer the advantage of long-term use with no risk for skin atrophy."
+        },
+        {
+          "src": "S2",
+          "quote": "No randomized clinical trials exist for this specific entity, and treatment is generally similar to broader LP management."
+        }
+      ]
+    },
+    {
+      "text": "A related but distinct variant, annular atrophic lichen planus (AALP), is characterized by a reduction of elastin fibers in the superficial dermis. It has a chronic course and does not usually respond to topical or systemic steroids. There is currently no consensus on a treatment ladder for AALP, though topical tacrolimus may be considered.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Annular atrophic lichen planus (AALP) is a rare variant of lichen planus. It is differentiated from other variants of lichen planus by a reduction of elastin fibers in the superficial dermis, which is a feature specific to this subtype."
+        },
+        {
+          "src": "S3",
+          "quote": "It has clinical features of both annular and atrophic lichen planus and has a chronic course."
+        },
+        {
+          "src": "S3",
+          "quote": "AALP does not usually respond to topical or systemic steroids, and a consensus regarding a treatment ladder is yet to be reached."
+        },
+        {
+          "src": "S3",
+          "quote": "Topical tacrolimus may be considered as a treatment option."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "It is a rare variant of lichen planus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Annular Lichen Planus (ALP) of the penis is a rare variant of genital lichen planus."
+        }
+      ],
+      "value": "Rare"
+    },
+    {
+      "text": "It can occur at any age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "All ages"
+    },
+    {
+      "text": "The exact number of people affected worldwide is not known.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "A skin biopsy is often needed to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis can be challenging, especially considering its rarity, and histopathological confirmation is often necessary to differentiate it from other annular dermatoses."
+        }
+      ],
+      "value": "Biopsy"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The immune system, specifically T cells, becomes activated and targets the skin cells in the lower layer of the skin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Several pathogenetic mechanisms have been proposed, involving activated T cells, particularly CD8+ T cells, directed against basal keratinocytes."
+        }
+      ]
+    },
+    {
+      "text": "Lichen planus is an immune-mediated disorder, but its exact cause is still unknown.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LP is an immune-mediated disorder with a still unknown etiology."
+        }
+      ]
+    },
+    {
+      "text": "The lesions typically have a raised, purple or brown border with a clear center, which is the hallmark of the annular form.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The lesions appear as violaceous or brownish rings with a slightly raised, well-demarcated border and central clearing."
+        }
+      ]
+    },
+    {
+      "text": "The condition can cause itching, though some people have no symptoms at all.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients typically present with asymptomatic or mildly pruritic annular plaques."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can begin at any age, from childhood to older adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin can develop ring-shaped, purple or brown patches with a clear center. These have been reported on the penis in men.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The lesions appear as violaceous or brownish rings with a slightly raised, well-demarcated border and central clearing."
+        },
+        {
+          "src": "S2",
+          "quote": "ALP is a rare morphological subtype that has been reported to present on the penis."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A doctor may suspect the condition based on the appearance of the lesions, but a skin biopsy is often needed to confirm it. The biopsy shows specific patterns of inflammation that help rule out other ring-shaped skin conditions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis can be challenging, especially considering its rarity, and histopathological confirmation is often necessary to differentiate it from other annular dermatoses."
+        },
+        {
+          "src": "S2",
+          "quote": "Typical changes are a lichenoid interface dermatitis with basal vacuolar degeneration, a band-like lymphocytic infiltrate obscuring the dermoepidermal junction, hypergranulosis, and Civatte bodies, helping differentiate it from mimickers."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for several other conditions that cause ring-shaped skin lesions, including ringworm (tinea corporis), annular psoriasis, granuloma annulare, and secondary syphilis. A biopsy and sometimes blood tests are needed to tell them apart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Psoriasis, tinea corporis, granuloma annulare, and secondary syphilis might all present with similar annular lesions, underscoring the importance of skin biopsy and appropriate laboratory testing for a correct diagnosis."
+        }
+      ],
+      "name": "Other annular dermatoses"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Topical steroids are often used as the first treatment to help the lesions go away.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most of the papers report mid- or high-potency topical steroids as first-line therapy, which generally induce lesion regression."
+        },
+        {
+          "src": "S2",
+          "quote": "Of course, this comes with some limitations as the genital area differs in anatomy, tolerability, and risk profile of topical agents when compared to other body areas and steroid-sparing options can be clinically relevant on genital skin where long-term steroid adverse effects are of concern."
+        }
+      ],
+      "name": "Topical steroids",
+      "use": "First-line therapy for lesion regression",
+      "watch": "Long-term use on genital skin can cause adverse effects.",
+      "standing": "In use"
+    },
+    {
+      "text": "Topical tacrolimus is a steroid-sparing option that can be used, especially for long-term treatment on the genitals to avoid skin thinning.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Topical tacrolimus 0.1% ointment is a safe and effective treatment for penile ALP and can be used as an alternative of corticosteroids."
+        },
+        {
+          "src": "S2",
+          "quote": "Thus, topical calcineurin inhibitors are considered valid alternatives as they offer the advantage of long-term use with no risk for skin atrophy."
+        },
+        {
+          "src": "S2",
+          "quote": "Local burning, prickling, itching and redness can be encountered with topical tacrolimus 0.1% ointment, but these adverse effects are usually transient and resolve after the first few days of treatment."
+        }
+      ],
+      "name": "Topical tacrolimus",
+      "use": "Steroid-sparing alternative for long-term treatment",
+      "watch": "Local burning, itching, or redness may occur but usually goes away after a few days.",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "The condition can cause itching or burning, which may affect quality of life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In addition to typical cutaneous lesions of LP, it may present with pruritus, burning, dyspareunia, and significant quality-of-life impairment."
+        }
+      ],
+      "title": "Quality of life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "Do I need a skin biopsy to confirm this is annular lichen planus?",
+        "Could this be another condition like ringworm or syphilis?",
+        "What tests are needed to rule out other causes?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What is the best first-line treatment for my specific case?",
+        "Are there steroid-sparing options to avoid skin thinning?",
+        "How long will the treatment take to work?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "Is there a risk of the condition coming back after treatment?",
+        "What should I do if the treatment does not work?",
+        "Are there any long-term effects of the treatment on my skin?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of lichen planus is still unknown.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LP is an immune-mediated disorder with a still unknown etiology."
+        }
+      ]
+    },
+    {
+      "text": "It is not known if annular lichen planus is a distinct subtype with different immune mechanisms, or just a pattern of how the lesions change over time.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "While current evidence is insufficient to confirm ALP as a true distinct subtype with different pathogenetic mechanisms, its recurrent localization to genital skin and its characteristic annular morphology reported across cases could be cautiously interpreted as a recognizable pattern within the broader LP spectrum."
+        }
+      ]
+    },
+    {
+      "text": "There is no consensus on the best treatment steps for the related variant, annular atrophic lichen planus.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "AALP does not usually respond to topical or systemic steroids, and a consensus regarding a treatment ladder is yet to be reached."
+        }
+      ]
+    }
+  ]
+}

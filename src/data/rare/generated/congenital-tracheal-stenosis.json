@@ -1,0 +1,411 @@
+{
+  "orpha": "141127",
+  "slug": "congenital-tracheal-stenosis",
+  "name": "Congenital tracheal stenosis",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:141127",
+      "url": "https://www.orpha.net/en/disease/detail/141127",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Grillo 2002: Management of congenital tracheal stenosis by means of slide tracheoplasty or resection and reconstruction, with long-term follow-up of growth after slide tracheoplasty",
+      "url": "https://doi.org/10.1067/mtc.2002.119068",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Antón-Pacheco 2006: Management of congenital tracheal stenosis in infancy",
+      "url": "https://doi.org/10.1016/j.ejcts.2005.12.061",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Elliott 2003: The management of congenital tracheal stenosis",
+      "url": "https://doi.org/10.1016/j.ijporl.2003.08.023",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Hofferberth 2015: Management of Congenital Tracheal Stenosis",
+      "url": "https://doi.org/10.1542/peds.2014-3931",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Cheng 2006: The role of conservative management in congenital tracheal stenosis: an evidence-based long-term follow-up study",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2006.03.046",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Antón-Pacheco 2003: Patterns of management of congenital tracheal stenosis",
+      "url": "https://doi.org/10.1016/s0022-3468(03)00495-0",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Dunham 1994: Management of severe congenital tracheal stenosis",
+      "url": "https://doi.org/10.1177/000348949410300503",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Sengupta 2020: Congenital tracheal stenosis & associated cardiac anomalies: operative management & techniques",
+      "url": "https://doi.org/10.21037/jtd.2019.10.42",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Wu 2022: Slide Tracheoplasty for Congenital Tracheal Stenosis Repair: A Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.1002/lary.29771",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Nimeri 2020: Lethal severe congenital tracheal stenosis with tracheal ring complicating respiratory distress syndrome in an extremely premature infant: first reported case in Qatar with a literature review",
+      "url": "https://doi.org/10.1136/bcr-2020-236107",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Duchoud 2019: [Congenital tracheal stenosis: from clinic to treatment.]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31580021/",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Grillo 1994: Slide tracheoplasty for long-segment congenital tracheal stenosis",
+      "url": "https://doi.org/10.1016/0003-4975(94)90714-5",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Nakatani 2025: Quality of Life and its Clinical Determinants After Slide Tracheoplasty for Congenital Tracheal Stenosis",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2025.162477",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Congenital tracheal stenosis is a rare birth defect where the windpipe is narrowed, often by complete rings of cartilage. It can cause breathing trouble from birth or early infancy, and the severity depends on how much of the windpipe is affected.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Congenital tracheal stenosis (CTS) is a serious and rare condition. In most cases, stenotic lesions are composed of complete tracheal rings of cartilage."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy, Neonatal."
+      },
+      {
+        "src": "S5",
+        "quote": "The severity of symptoms correlates with the length of affected trachea, the presence of concomitant respiratory conditions, degree of luminal narrowing,and any bronchial involvement."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital tracheal stenosis is a rare malformation of the windpipe, frequently associated with heart defects. The most common associated heart problem is a pulmonary artery sling. Because of these links, a multi-disciplinary approach is needed for care.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Congenital tracheal stenosis is a rare malformation of the fibrino-cartilaginous tracheal skeleton, frequently associated with cardiac malformations."
+        },
+        {
+          "src": "S10",
+          "quote": "operative management of congenital tracheal stenosis is often complicated by the presence of congenital heart disease, the most common of which is pulmonary artery sling."
+        },
+        {
+          "src": "S4",
+          "quote": "Chief amongst these is a multi-disciplinary approach with individualised patient management."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms range from a weak cry to severe breathing distress. In the most serious cases, babies may have near-death episodes and some cannot be ventilated normally, needing a machine called ECMO to keep them alive while they wait for surgery. The condition is life-threatening and needs prompt diagnosis and treatment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Weak cry: Very frequent (99-80%). Polyhydramnios: Frequent (79-30%). Respiratory distress: Frequent (79-30%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Near-death episodes are frequent in affected infants and some cannot be ventilated and require ECMO."
+        },
+        {
+          "src": "S5",
+          "quote": "Critically, CTS is a disorder that can lead to life-threatening respiratory insufficiency in children. Thus, it is a clinical entity that demands timely diagnosis and treatment."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually made with a bronchoscopy, a thin camera passed down the windpipe to see the narrowing. Other scans like CT or MRI may be used. In premature babies, the symptoms can be hidden by other breathing problems, so doctors need to be alert to the possibility of a blocked airway.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Bronchoscopy was performed for diagnostic purposes in all cases; other imaging techniques (computed tomography (CT), magnetic resonance imaging (MRI), bronchography, angiography, doppler-ultrasound) were performed on an individual basis."
+        },
+        {
+          "src": "S15",
+          "quote": "In the context of prematurity, lethal congenital airways malforamtion can be masked by the symptoms of respiratory distress syndrome. A high index of suspicion is required."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is at birth in Canada",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Canada: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "The most common heart problem found with it",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "operative management of congenital tracheal stenosis is often complicated by the presence of congenital heart disease, the most common of which is pulmonary artery sling."
+        }
+      ],
+      "value": "Pulmonary artery sling"
+    },
+    {
+      "text": "The standard operation for long narrow sections",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In symptomatic cases of short-segment stenoses the authors prefer tracheal resection with end-to-end anastomosis; for long-segment stenoses, slide tracheoplasty is the procedure of choice."
+        }
+      ],
+      "value": "Slide tracheoplasty"
+    },
+    {
+      "text": "Chance of dying in hospital after the standard operation, from a large review of 577 children",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "A total of 25 studies involving 577 patients were included. For children with CTS, in-hospital and overall mortality after slide tracheoplasty was 6.1% (95% CI = 4.2%-8.0%) and 9.7% (95% CI = 7.3%-12.1%), respectively."
+        }
+      ],
+      "value": "6.1%"
+    }
+  ],
+  "urgent": [],
+  "how": [],
+  "ages": [],
+  "body": [
+    {
+      "text": "The main problem is a narrow windpipe, often caused by complete rings of cartilage.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In most cases, stenotic lesions are composed of complete tracheal rings of cartilage."
+        }
+      ],
+      "part": "Windpipe (trachea)",
+      "name": "Windpipe (trachea)"
+    },
+    {
+      "text": "Less commonly, problems can be found in the kidneys or gut, such as a blockage in the gut or a missing opening at the bottom.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the kidney: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Duodenal atresia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anal atresia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Other parts",
+      "name": "Other parts"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The main way to find this condition is with a bronchoscopy, where a thin camera is passed down the windpipe to see the narrowing directly. This is essential for planning surgery.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Bronchoscopy was performed for diagnostic purposes in all cases"
+        },
+        {
+          "src": "S8",
+          "quote": "Bronchoscopy is essential for preoperative diagnosis and accurate intraoperative incision of the trachea"
+        }
+      ]
+    },
+    {
+      "text": "Other scans like CT, MRI, or ultrasound may be used.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "other imaging techniques (computed tomography (CT), magnetic resonance imaging (MRI), bronchography, angiography, doppler-ultrasound) were performed on an individual basis."
+        }
+      ]
+    },
+    {
+      "text": "In premature babies, the condition can be missed because their breathing problems look like other common newborn issues. Doctors need to be suspicious.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "In the context of prematurity, lethal congenital airways malforamtion can be masked by the symptoms of respiratory distress syndrome. A high index of suspicion is required."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for other breathing problems in newborns, especially in premature babies.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "In the context of prematurity, lethal congenital airways malforamtion can be masked by the symptoms of respiratory distress syndrome."
+        }
+      ],
+      "name": "Respiratory distress syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "For short narrow sections, the surgeon can cut out the bad part and join the two healthy ends together.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In symptomatic cases of short-segment stenoses the authors prefer tracheal resection with end-to-end anastomosis"
+        }
+      ],
+      "name": "Tracheal resection and end-to-end anastomosis",
+      "use": "Short-segment congenital tracheal stenosis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For mild cases, doctors may choose to watch and wait without surgery. The windpipe may grow and get wider on its own.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A selected group of patients with CTS can be safely managed nonoperatively."
+        },
+        {
+          "src": "S6",
+          "quote": "Serial computed tomography scans of 6 conservatively managed patients revealed that all stenotic tracheas continued to grow"
+        }
+      ],
+      "name": "Conservative management (watch and wait)",
+      "use": "Mild cases of congenital tracheal stenosis",
+      "watch": "This is only for a selected group of children with mild symptoms. The windpipe must be checked regularly to make sure it is growing.",
+      "standing": "In use"
+    },
+    {
+      "text": "If the windpipe narrows again after surgery, a small tube (stent) can be placed inside to keep it open.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Recurrence is common and can be managed by stenting and tracheal homograft implantation."
+        }
+      ],
+      "name": "Stent placement",
+      "use": "Recurrent narrowing after surgery",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In the most severe cases, a baby may not be able to breathe with normal support and may require ECMO.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "some cannot be ventilated and require ECMO."
+        }
+      ],
+      "name": "ECMO (Extracorporeal Membrane Oxygenation)",
+      "use": "Severe breathing failure when normal ventilation is not possible",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not usually passed down from parents in a simple way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this passed down in the family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Most children who have the surgery do well.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "QOL in patients with CTS following slide tracheoplasty was generally favorable across all age groups."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Which operation is best for long narrow sections?",
+      "a": {
+        "text": "Slide tracheoplasty gives excellent short- and long-term results because it uses the child's own tissue.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Slide tracheoplasty gives excellent short- and long-term results because long congenital stenosis is reconstructed with native tracheal tissue and is therefore immediately stable and lined with normal epithelium"
+          }
+        ]
+      },
+      "b": {
+        "text": "Patch tracheoplasty can cause problems like granulation tissue and recurrent narrowing.",
+        "evidence": [
+          {
+            "src": "S20",
+            "quote": "Anterior tracheoplasty using a patch of pericardium or cartilage may result in granulation tissue needing repeated bronchoscopies, tracheostomy, and stents and may produce recurrent stenosis."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Before surgery",
+      "qs": [
+        "How long is the narrow part of my child's windpipe, and which operation do you think is best?",
+        "Will my child's heart problem be fixed at the same time as the windpipe?",
+        "What are the main risks of the operation, and what would you do if something goes wrong?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "How often will my child need to have their windpipe checked with a camera?",
+        "What signs should we look for that might mean the windpipe is narrowing again?",
+        "When can my child go back to normal activities like playing and school?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "Will my child's windpipe keep growing as they get older?",
+        "Are there any long-term effects on their voice or breathing that we should watch for?",
+        "What should we tell the school or other doctors about my child's condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Long-term quality of life data is limited. More research is needed to understand how children do many years after surgery, especially with their voice and breathing.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Long-term quality of life of survivors is little reported but seems good. Physiological data are lacking."
+        }
+      ]
+    }
+  ]
+}

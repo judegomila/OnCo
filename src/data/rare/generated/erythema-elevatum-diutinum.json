@@ -1,0 +1,428 @@
+{
+  "orpha": "90000",
+  "slug": "erythema-elevatum-diutinum",
+  "name": "Erythema elevatum diutinum",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:90000",
+      "url": "https://www.orpha.net/en/disease/detail/90000",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Doktor 2019: Erythema elevatum diutinum: a case report and review of literature",
+      "url": "https://doi.org/10.1111/ijd.14169",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Cardis 2018: HIV-associated erythema elevatum diutinum: a case report and review of a clinically distinct variant",
+      "url": "https://doi.org/10.5070/d3245040039",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Grabauskas 2026: Erythema elevatum diutinum",
+      "url": "https://doi.org/10.1016/j.clindermatol.2026.07.019",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Han 2025: Cutaneous light chain amyloidosis and erythema elevatum diutinum as the presenting features of IgA monoclonal gammopathy: a rare case report and comprehensive literature review",
+      "url": "https://doi.org/10.1007/s00277-025-06621-6",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Sandhu 2019: Erythema elevatum et diutinum as a systemic disease",
+      "url": "https://doi.org/10.1016/j.clindermatol.2019.07.028",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Erythema elevatum diutinum is a rare, chronic skin condition that causes raised red or brown lumps, usually on the elbows, knees, and hands. It is a type of inflammation of small blood vessels in the skin and is often linked to other health problems, such as infections or blood disorders.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Erythema elevatum diutinum (EED) is a rare and chronic form of cutaneous vasculitis often associated with systemic diseases including such hematologic malignancies as immunoglobulin A monoclonal gammopathy, multiple myeloma, and non-Hodgkin lymphoma, as well as such autoimmune disorders and infections HIV and streptococcus. Clinically, EED presents as symmetrical red-to-brown papules, plaques, or nodules, primarily on extensor surfaces including the elbows, knees, and hands."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Erythema elevatum diutinum (EED) is a rare, chronic form of cutaneous vasculitis, which is inflammation of the small blood vessels in the skin. It is thought to be related to increased levels of circulating antibodies. The condition is often associated with a range of systemic diseases, including infections like HIV and streptococcus, autoimmune disorders, and blood conditions such as IgA monoclonal gammopathy, multiple myeloma, and non-Hodgkin lymphoma.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Erythema elevatum diutinum (EED) is a rare and chronic form of cutaneous vasculitis often associated with systemic diseases including such hematologic malignancies as immunoglobulin A monoclonal gammopathy, multiple myeloma, and non-Hodgkin lymphoma, as well as such autoimmune disorders and infections HIV and streptococcus."
+        },
+        {
+          "src": "S2",
+          "quote": "Erythema elevatum diutinum (EED) is a rare cutaneous leukocytoclastic vasculitis thought to be related to increased levels of circulating antibodies. It has been shown to be associated with HIV infection, tuberculosis, as well as various autoimmune diseases."
+        }
+      ]
+    },
+    {
+      "text": "In the clinic, EED shows up as matching red-to-brown bumps, patches, or lumps. These are mostly on the outer parts of the body, such as the elbows, knees, and hands. The spots may cause no symptoms, or they may burn, feel tender, or itch. Because they last a long time, they can become thickened and change colour over time.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinically, EED presents as symmetrical red-to-brown papules, plaques, or nodules, primarily on extensor surfaces including the elbows, knees, and hands. These lesions may be asymptomatic or associated with burning, tenderness, or pruritus, and their chronic nature often leads to fibrosis and discoloration over time."
+        }
+      ]
+    },
+    {
+      "text": "Under a microscope, EED shows a type of blood vessel inflammation called leukocytoclastic vasculitis. White blood cells called neutrophils gather in the upper and middle layers of the skin. The very top layer and the skin around hair follicles and sweat glands are usually left alone. Fibrin, a protein involved in clotting, is also present. As the disease goes on, the skin changes. In later stages, new tissue forms and the skin becomes fibrous.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Histologically, EED exhibits leukocytoclastic vasculitis associated with neutrophilic infiltration in the upper and mid-dermis with sparing of the papillary and periadnexal dermis, fibrin deposition, and progressive dermal changes, including granulation tissue and fibrosis in late-stage lesions."
+        },
+        {
+          "src": "S5",
+          "quote": "Histopathologically, early lesions exhibit characteristic leukocytoclastic vasculitis with neutrophilic infiltrates surrounding blood vessels from the upper to mid-dermis, accompanied by eosinophils, lymphocytes, plasma cells, and nuclear debris. With disease progression, late-stage lesions demonstrate granulation tissue formation and storiform fibrosis."
+        }
+      ]
+    },
+    {
+      "text": "EED is often seen with a condition where the body makes one type of antibody in excess, called monoclonal gammopathy. This is especially IgA monoclonal gammopathy or multiple myeloma. In a review, 47 patients had a reported excess of one antibody type. In 57.45% of those, it was the IgA type. Cancer was linked to 9.77% of cases. Twenty-one cases were linked to HIV.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "EED is frequently observed in association with monoclonal gammopathy, particularly IgA monoclonal gammopathy or multiple myeloma."
+        },
+        {
+          "src": "S2",
+          "quote": "Of 47 patients with reported paraproteinemias, IgA paraproteinemia was found in 57.45%, IgG paraproteinemia in 29.8%, IgM paraproteinemia in 10.6%, and IgD paraproteinemia in 2.1% of cases."
+        },
+        {
+          "src": "S2",
+          "quote": "Cancer was found to be associated with 9.77% of cases."
+        },
+        {
+          "src": "S2",
+          "quote": "Twenty-one cases were associated with HIV."
+        }
+      ]
+    },
+    {
+      "text": "When EED patients have signs outside the skin, it suggests EED may affect more than one organ. These signs may involve deposits of circulating immune complexes. Patients should be checked for signs in other parts of the body so care can be aimed at the right problems. Early diagnosis and treatment are important, especially because EED can point to serious underlying diseases in the body.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The presence of such extracutaneous manifestations in EED patients suggests that EED may be a multiorgan entity. Extracutaneous manifestations in EED may involve deposition of circulating immune complexes; thus, patients with EED should be evaluated for systemic manifestations to ensure targeted management."
+        },
+        {
+          "src": "S4",
+          "quote": "Early diagnosis and management are essential, particularly given the condition's potential to signal serious underlying systemic diseases."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Skin rash",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Skin rash: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (99-80%)"
+    },
+    {
+      "text": "Joint pain",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Arthralgia: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (99-80%)"
+    },
+    {
+      "text": "Inflammation of small blood vessels in the skin",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Vasculitis in the skin: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (99-80%)"
+    },
+    {
+      "text": "Abnormal blistering of the skin",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal blistering of the skin: Frequent (79-30%)."
+        }
+      ],
+      "value": "Frequent (79-30%)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause of EED is not fully known. It is thought to be linked to higher levels of antibodies moving around in the blood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Erythema elevatum diutinum (EED) is a rare cutaneous leukocytoclastic vasculitis thought to be related to increased levels of circulating antibodies."
+        }
+      ]
+    },
+    {
+      "text": "A skin biopsy shows a type of blood vessel inflammation called leukocytoclastic vasculitis, where white blood cells called neutrophils gather in the upper and middle layers of the skin.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Histologically, EED exhibits leukocytoclastic vasculitis associated with neutrophilic infiltration in the upper and mid-dermis with sparing of the papillary and periadnexal dermis, fibrin deposition, and progressive dermal changes, including granulation tissue and fibrosis in late-stage lesions."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the chronic nature of the lesions often leads to fibrosis (scarring) and discoloration.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "These lesions may be asymptomatic or associated with burning, tenderness, or pruritus, and their chronic nature often leads to fibrosis and discoloration over time."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "EED can start at any age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin is the main part affected. It shows matching red-to-brown bumps, patches, or lumps. These are mostly on the outer parts of the body, such as the elbows, knees, and hands. The spots may cause no symptoms, or they may burn, feel tender, or itch. Over time, they can become thickened and change colour.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinically, EED presents as symmetrical red-to-brown papules, plaques, or nodules, primarily on extensor surfaces including the elbows, knees, and hands. These lesions may be asymptomatic or associated with burning, tenderness, or pruritus, and their chronic nature often leads to fibrosis and discoloration over time."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Joint pain is a very common sign outside the skin in EED.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Arthralgia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "EED has been linked to signs outside the skin. These include inflammation of the white of the eye, inflammation of the uveal tract, a condition where the edge of the clear front of the eye breaks down, sores in the mouth and on the penis, and nerve damage.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It has been associated with extracutaneous findings, including arthralgias, scleritis, panuveitis, peripheral ulcerative keratitis, oral and penile ulcers, and neuropathy."
+        }
+      ],
+      "part": "Eyes, mouth, genitals, nerves",
+      "name": "Eyes, mouth, genitals, nerves"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A skin biopsy can confirm the diagnosis of EED. The biopsy shows a type of blood vessel inflammation called leukocytoclastic vasculitis. White blood cells called neutrophils gather in the upper and middle layers of the skin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Inclusion criteria for articles was availability of full text in English and a biopsy-confirmed diagnosis of EED."
+        },
+        {
+          "src": "S4",
+          "quote": "Histologically, EED exhibits leukocytoclastic vasculitis associated with neutrophilic infiltration in the upper and mid-dermis with sparing of the papillary and periadnexal dermis, fibrin deposition, and progressive dermal changes, including granulation tissue and fibrosis in late-stage lesions."
+        }
+      ]
+    },
+    {
+      "text": "People with EED should be checked for signs in other parts of the body. This helps make sure treatment is aimed at the right problems.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "patients with EED should be evaluated for systemic manifestations to ensure targeted management."
+        }
+      ]
+    },
+    {
+      "text": "EED can be mistaken for other conditions. For example, in one case report, a patient was wrongly told they had erythema multiforme for a long time. They were given treatment for symptoms, but it did not help.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "He was misdiagnosed as erythema multiforme for a long time and received symptomatic treatment without improving."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "EED can be mistaken for this condition. In one case report, a patient was wrongly told they had erythema multiforme for a long time.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "He was misdiagnosed as erythema multiforme for a long time and received symptomatic treatment without improving."
+        }
+      ],
+      "name": "Erythema multiforme"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Dapsone is the first treatment used for EED. It has antimicrobial properties that stop white blood cells called neutrophils from moving to and working at the site. In a review, 75 patients were treated with dapsone. 36 (48%) had a full response to treatment. 24 (32%) had a partial response. Seven (9.3%) had no response.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although no cure exists, the first-line treatment is dapsone."
+        },
+        {
+          "src": "S5",
+          "quote": "Dapsone serves as the first-line treatment for EED due to its antimicrobial properties that impair neutrophil chemotaxis and function."
+        },
+        {
+          "src": "S2",
+          "quote": "Seventy-five patients were treated with dapsone, with 36 (48%) achieving complete treatment response, 24 (32%) achieving partial response, and seven (9.3%) achieving no response."
+        }
+      ],
+      "name": "Dapsone",
+      "use": "First-line treatment for EED",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Other treatments can include non-steroidal anti-inflammatory drugs (NSAIDs), a vitamin B3 medicine called niacinamide, a type of antibiotic called tetracyclines, a medicine called chloroquine, a medicine called colchicine, and a blood-filtering treatment called plasmapheresis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Other therapeutic options include NSAIDs, niacinamide, tetracyclines, chloroquine, colchicine, and plasmapheresis."
+        }
+      ],
+      "name": "NSAIDs, niacinamide, tetracyclines, chloroquine, colchicine, and plasmapheresis",
+      "use": "Other therapeutic options for EED",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If the hard lumps do not improve with dapsone and are small in number, surgery to remove them may be an option.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Additionally, surgical excision may be considered if fibrotic nodules exhibit a poor response to dapsone and are limited in extent."
+        }
+      ],
+      "name": "Surgical excision",
+      "use": "For fibrotic nodules that do not respond to dapsone and are limited in extent",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Treating the main health problems behind the disease can change how it develops and may lead to better results.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "treating the underlying conditions can influence the disease course, offering a pathway to improved outcomes."
+        }
+      ],
+      "name": "Treatment of underlying conditions",
+      "use": "To influence the disease course and improve outcomes",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "It is not known how EED is passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        }
+      ],
+      "q": "Is EED inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "EED is a long-term condition. The skin spots can last for many years. However, treating the main health problems behind the disease can change how it develops and may lead to better results.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although EED lesions may persist for decades, treating the underlying conditions can influence the disease course, offering a pathway to improved outcomes."
+        }
+      ],
+      "title": "Living with EED"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis of EED?",
+        "What underlying conditions should be checked for in someone with EED?",
+        "How often should I be monitored for changes in my condition?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the expected benefits and side effects of dapsone?",
+        "What are the options if dapsone does not work for me?",
+        "How will treating my underlying condition affect my EED?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "Are there any lifestyle changes I should make to manage my EED?",
+        "What should I do if my symptoms worsen or new symptoms appear?",
+        "How can I protect my skin from further damage?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of EED is not fully understood, but it has been linked to many whole-body conditions that may be infections, inflammation, or cancer.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The pathogenesis of EED is not completely understood, but it has been associated with numerous systemic conditions that may be infectious, inflammatory, or neoplastic."
+        }
+      ]
+    },
+    {
+      "text": "EED is clearly linked to a blood condition called monoclonal gammopathy, especially the IgA type, but the exact way this link works is not yet clear.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Erythema elevatum diutinum (EED) is clearly associated with monoclonal gammopathy, particularly IgA monoclonal gammopathy, although the pathomechanism has not been clearly established."
+        }
+      ]
+    },
+    {
+      "text": "More organised studies are needed to fully understand how and how strongly EED is linked to whole-body diseases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "More structured studies need to take place in order to fully define the mechanisms and strength of these associations."
+        }
+      ]
+    }
+  ]
+}

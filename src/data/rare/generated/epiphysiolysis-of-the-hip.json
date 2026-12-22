@@ -1,0 +1,504 @@
+{
+  "orpha": "399329",
+  "slug": "epiphysiolysis-of-the-hip",
+  "name": "Epiphysiolysis of the hip",
+  "synonyms": [
+    "Slipped upper femoral epiphysis",
+    "Epiphysiolysis of the upper femur",
+    "Femoral head epiphysiolysis",
+    "SCFE",
+    "SUFE",
+    "Slipped capital femoral epiphysis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:399329",
+      "url": "https://www.orpha.net/en/disease/detail/399329",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Peck 2017: Slipped Capital Femoral Epiphysis: Diagnosis and Management",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28671425/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Aprato 2019: Slipped capital femoral epiphysis: current management strategies",
+      "url": "https://doi.org/10.2147/orr.s166735",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Sonnega 2011: Management of slipped capital femoral epiphysis: results of a survey of the members of the European Paediatric Orthopaedic Society",
+      "url": "https://doi.org/10.1007/s11832-011-0375-x",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Mathew 2019: Natural History of Slipped Capital Femoral Epiphysis",
+      "url": "https://doi.org/10.1097/bpo.0000000000001369",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Naseem 2017: Treatment of stable slipped capital femoral epiphysis: systematic review and exploratory patient level analysis",
+      "url": "https://doi.org/10.1007/s10195-017-0469-4",
+      "kind": "review"
+    },
+    "S21": {
+      "label": "Perry 2017: A nationwide cohort study of slipped capital femoral epiphysis",
+      "url": "https://doi.org/10.1136/archdischild-2016-312328",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Slipped upper femoral epiphysis is a hip condition in which the top of the thigh bone slips off its growth plate, usually in children aged eight to fifteen. It often causes a limp and pain in the hip, groin, thigh, or knee, and it is one of the most commonly missed diagnoses in children.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Slipped capital femoral epiphysis (SCFE) is a common hip disorder in children and adolescents, and it consists in posteroinferior migration of the epiphysis in metaphysis through the physis in proximal femur."
+      },
+      {
+        "src": "S3",
+        "quote": "SCFE usually occurs in those eight to 15 years of age and is one of the most commonly missed diagnoses in children."
+      },
+      {
+        "src": "S3",
+        "quote": "Patients with SCFE usually present with limping and poorly localized pain in the hip, groin, thigh, or knee."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Slipped upper femoral epiphysis is the most common hip problem in teenagers. It happens in 10.8 out of 100,000 children. It usually starts between ages eight and fifteen. It is often missed at first. It is linked to being overweight, growth spurts, and sometimes hormone problems such as low thyroid, growth hormone treatment, low sex hormones, and low pituitary hormones.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Slipped capital femoral epiphysis (SCFE) is the most common hip disorder in adolescents, occurring in 10.8 per 100,000 children. SCFE usually occurs in those eight to 15 years of age and is one of the most commonly missed diagnoses in children."
+        },
+        {
+          "src": "S3",
+          "quote": "It is associated with obesity, growth spurts, and (occasionally) endocrine abnormalities such as hypothyroidism, growth hormone supplementation, hypogonadism, and panhypopituitarism."
+        }
+      ]
+    },
+    {
+      "text": "Doctors call the slip stable or unstable based on how steady the growth plate is. In stable cases, the child has pain that is hard to pin down. In unstable cases, the hip pain is often so bad that the child cannot walk. Treatment aims to stop the slip getting worse and to avoid problems such as bone death, cartilage breakdown, and the hip bone rubbing against the socket.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "SCFE is classified as stable or unstable based on the stability of the physis."
+        },
+        {
+          "src": "S4",
+          "quote": "A patient with stable SCFE is usually an obese teen with a brief history of pain that is poorly localized, and it can affect the hip, groin, thigh, and knee."
+        },
+        {
+          "src": "S4",
+          "quote": "A patient with unstable SCFE, however, often has severe hip pain that does not allow gait."
+        },
+        {
+          "src": "S3",
+          "quote": "The goals of treatment are to prevent slip progression and avoid complications such as avascular necrosis, chondrolysis, and femoroacetabular impingement."
+        }
+      ]
+    },
+    {
+      "text": "X-rays of both hips confirm the diagnosis. For stable slips, the X-rays should show front and frog-leg views. For unstable slips, they should show front and cross-table lateral views. Stable slips are usually treated by fixing the bone in place with a screw. Unstable slips are also usually fixed in place, but doctors disagree about when to operate and whether moving the bone back helps.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis is confirmed by bilateral hip radiography, which should include anteroposterior and frog-leg views in patients with stable SCFE, and anteroposterior and cross-table lateral views in unstable SCFE."
+        },
+        {
+          "src": "S3",
+          "quote": "Stable SCFE is usually treated using in situ screw fixation."
+        },
+        {
+          "src": "S3",
+          "quote": "Treatment of unstable SCFE also usually involves in situ fixation, but there is controversy about timing of surgery and the value of reduction."
+        }
+      ]
+    },
+    {
+      "text": "Bone death is a known risk. It happens in 15% to 50% of people after a sudden, unstable slip. This is the most common reason for a total hip replacement in people with this condition. Although operations to correct the bone shape are becoming more popular, it is not clear if they stop arthritis and reduce the need for hip replacement.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Unfortunately, avascular necrosis remains a known risk in patients, occurring in 15% to 50% of patients following acute, unstable slips."
+        },
+        {
+          "src": "S9",
+          "quote": "This is the most common cause of THA in patients with SCFE."
+        },
+        {
+          "src": "S9",
+          "quote": "Although realignment procedures to address anatomic abnormalities from SCFE have increased in popularity, it is unclear if this prevents degenerative arthritis and subsequently reduces the rate of THA."
+        }
+      ]
+    },
+    {
+      "text": "People with this condition have a higher risk of disability and death because of other health problems. Weight loss, blood pressure control, and lifestyle changes should be considered when the condition is diagnosed. Long-term data still supports fixing the bone in place for stable slips, and fixing it in place with a release of the joint capsule for unstable slips, to lower the risk of bone death.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "SCFE patients face an increased risk of disability and death due to their underlying medical comorbidities."
+        },
+        {
+          "src": "S9",
+          "quote": "Interventions for weight loss, blood pressure management, and lifestyle adjustments should be considered at the time of SCFE diagnosis."
+        },
+        {
+          "src": "S9",
+          "quote": "Although innovative techniques have been proposed, long-term outcome data still supports in situ pinning for stable slips, and in situ pinning with capsular decompression for unstable slips to minimize the risk of avascular necrosis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common hip disorder in adolescents",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Slipped capital femoral epiphysis (SCFE) is the most common hip disorder in adolescents, occurring in 10.8 per 100,000 children."
+        }
+      ],
+      "value": "10.8 per 100,000"
+    },
+    {
+      "text": "One of the most commonly missed diagnoses in children",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "SCFE usually occurs in those eight to 15 years of age and is one of the most commonly missed diagnoses in children."
+        }
+      ],
+      "value": "Missed diagnosis"
+    },
+    {
+      "text": "Avascular necrosis risk in unstable slips",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Unfortunately, avascular necrosis remains a known risk in patients, occurring in 15% to 50% of patients following acute, unstable slips."
+        }
+      ],
+      "value": "15% to 50%"
+    },
+    {
+      "text": "Bilateral involvement in up to 63% of patients",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most case series have reported bilateral involvement in as many as 63% of patients, underlining the importance of metabolic factors."
+        }
+      ],
+      "value": "Up to 63%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The growth plate in the upper thigh bone weakens during rapid growth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Antecedents include greater retroversion of the femoral neck or a coxa profunda related to major weakness of the growth plate during the period of rapid growth."
+        }
+      ]
+    },
+    {
+      "text": "Mechanical factors, such as obesity, can increase stress on the growth plate and lead to the slip.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This increased stress, along with other mechanical insults, such as obesity, physeal sloping angle, femoral retroversion, and size of the epiphyseal tubercle, could potentially result in the development of an SCFE."
+        }
+      ]
+    },
+    {
+      "text": "The top of the thigh bone slips off the growth plate, causing a slip.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Slipped capital femoral epiphysis (SCFE) is a common hip disorder in children and adolescents, and it consists in posteroinferior migration of the epiphysis in metaphysis through the physis in proximal femur."
+        }
+      ]
+    },
+    {
+      "text": "The slip causes pain and limping in the hip, groin, thigh, or knee.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients with SCFE usually present with limping and poorly localized pain in the hip, groin, thigh, or knee."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Usually occurs in children aged eight to fifteen years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "SCFE usually occurs in those eight to 15 years of age and is one of the most commonly missed diagnoses in children."
+        }
+      ],
+      "age": "8-15 years",
+      "title": "Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "The top of the thigh bone slips off the growth plate.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Slipped capital femoral epiphysis (SCFE) is a common hip disorder in children and adolescents, and it consists in posteroinferior migration of the epiphysis in metaphysis through the physis in proximal femur."
+        }
+      ],
+      "part": "Hip",
+      "name": "Hip"
+    },
+    {
+      "text": "Pain may be felt in the knee.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients with SCFE usually present with limping and poorly localized pain in the hip, groin, thigh, or knee."
+        }
+      ],
+      "part": "Knee",
+      "name": "Knee"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "X-rays of both hips confirm the diagnosis. For stable slips, the X-rays should show front and frog-leg views. For unstable slips, they should show front and cross-table lateral views.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis is confirmed by bilateral hip radiography, which should include anteroposterior and frog-leg views in patients with stable SCFE, and anteroposterior and cross-table lateral views in unstable SCFE."
+        }
+      ]
+    },
+    {
+      "text": "It is one of the most commonly missed diagnoses in children, especially when pain is felt in the knee rather than the hip.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "SCFE usually occurs in those eight to 15 years of age and is one of the most commonly missed diagnoses in children."
+        },
+        {
+          "src": "S21",
+          "quote": "The majority of patients with SCFE are initially misdiagnosed and those presenting with knee pain are particularly at risk."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition can cause pain in the knee, which may be mistaken for a knee problem.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients with SCFE usually present with limping and poorly localized pain in the hip, groin, thigh, or knee."
+        }
+      ],
+      "name": "Knee pain"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Fixing the bone in place with a screw is the usual treatment for stable slips.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Stable SCFE is usually treated using in situ screw fixation."
+        },
+        {
+          "src": "S3",
+          "quote": "The goals of treatment are to prevent slip progression and avoid complications such as avascular necrosis, chondrolysis, and femoroacetabular impingement."
+        }
+      ],
+      "name": "In situ screw fixation",
+      "use": "Stable SCFE",
+      "watch": "Avascular necrosis, chondrolysis, and femoroacetabular impingement",
+      "standing": "In use"
+    },
+    {
+      "text": "Unstable slips are usually fixed in place, but doctors disagree about when to operate and whether moving the bone back helps.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment of unstable SCFE also usually involves in situ fixation, but there is controversy about timing of surgery and the value of reduction."
+        },
+        {
+          "src": "S11",
+          "quote": "Loder's work has been instrumental in changing our understanding and approach to the management of the condition when he introduced the concept of \"slip instability\" and showed that avascular necrosis (AVN) developed in 47% of unstable slips but none of the stable slips."
+        }
+      ],
+      "name": "In situ fixation",
+      "use": "Unstable SCFE",
+      "watch": "Avascular necrosis risk is higher in unstable slips",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical hip dislocation is a technique that allows anatomic reorientation of the epiphysis, protecting retinacular vessels and epiphyseal vascularization.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This technique allows an anatomic reorientation of the epiphysis protecting retinacular vessels and epiphyseal vascularization."
+        },
+        {
+          "src": "S11",
+          "quote": "Ganz surgical dislocation is recommended for severe slips provided patients and parents agree to take the higher AVN risk for better satisfaction and the surgical expertise is available."
+        },
+        {
+          "src": "S11",
+          "quote": "The Ganz surgical dislocation was associated with an AVN rate of 3.3%; double that observed in pinning in situ."
+        }
+      ],
+      "name": "Surgical hip dislocation",
+      "use": "Severe stable SCFE",
+      "watch": "Higher risk of avascular necrosis compared to pinning in situ",
+      "standing": "In use"
+    },
+    {
+      "text": "Pinning the other hip to prevent a slip is considered for some patients, such as very young children, those with hormone problems, overweight patients, and those who may be hard to follow up.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hence, prophylactic pinning of a radiographically and clinically normal hip should be reserved to a selected cohort of patients, such as very young children, presence of endocrinopathy, obese patients, and those whose follow-up is thought to be difficult."
+        },
+        {
+          "src": "S4",
+          "quote": "Such surgical treatment remains controversial."
+        }
+      ],
+      "name": "Prophylactic pinning",
+      "use": "Contralateral hip",
+      "watch": "Controversial",
+      "standing": "In use"
+    },
+    {
+      "text": "When a child is first told they have slipped upper leg bone, doctors should think about ways to help them lose weight, control their blood pressure, and change their daily habits.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Interventions for weight loss, blood pressure management, and lifestyle adjustments should be considered at the time of SCFE diagnosis."
+        }
+      ],
+      "name": "Weight loss",
+      "use": "To address underlying medical comorbidities",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Postoperative rehabilitation of patients with slipped capital femoral epiphysis may follow a five-phase protocol.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Postoperative rehabilitation of patients with SCFE may follow a five-phase protocol."
+        }
+      ],
+      "name": "Physical therapy",
+      "use": "Postoperative rehabilitation",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance is not applicable.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Weight loss, blood pressure control, and lifestyle changes should be considered when the condition is diagnosed.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Interventions for weight loss, blood pressure management, and lifestyle adjustments should be considered at the time of SCFE diagnosis."
+        }
+      ],
+      "title": "Lifestyle adjustments"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should unstable SCFE be treated with reduction?",
+      "a": {
+        "text": "Doctors are not sure if moving the bone back into place helps when the slip is unstable.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Treatment of unstable SCFE also usually involves in situ fixation, but there is controversy about timing of surgery and the value of reduction."
+          }
+        ]
+      },
+      "b": {
+        "text": "Some surgeons recommend reduction by positioning of the hip on the fracture table, manipulation, or open reduction.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "For severe unstable slips, 46% of surgeons recommended reduction only by positioning of the hip on the fracture table, 35% by manipulation and 11% advised open reduction."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Is my child's slip stable or unstable?",
+        "What are the risks of avascular necrosis in my child's case?",
+        "What type of surgery is recommended and why?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "How long will my child need to avoid weight-bearing?",
+        "What are the signs of complications I should watch for?",
+        "When will the screws need to be removed?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What are the long-term risks of hip problems?",
+        "Should the other hip be pinned as a precaution?",
+        "What lifestyle changes can help prevent further problems?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The cause of this condition is not fully understood, but it seems to involve both mechanical and metabolic factors.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Despite the volume of research on SCFE, its etiology remains unclear, but it seems to involve both mechanical and metabolic factors."
+        }
+      ]
+    },
+    {
+      "text": "It is unclear if realignment procedures prevent degenerative arthritis and reduce the rate of total hip arthroplasty.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Although realignment procedures to address anatomic abnormalities from SCFE have increased in popularity, it is unclear if this prevents degenerative arthritis and subsequently reduces the rate of THA."
+        }
+      ]
+    }
+  ]
+}

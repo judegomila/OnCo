@@ -1,0 +1,1003 @@
+{
+  "orpha": "394",
+  "slug": "homocystinuria-due-to-cystathionine-beta-synthase-deficiency",
+  "name": "Homocystinuria due to cystathionine beta-synthase deficiency",
+  "synonyms": [
+    "CBS-deficient HCU",
+    "Classical homocystinuria",
+    "Cystathionine beta-synthase deficiency",
+    "Cystathionine beta-synthase-deficient homocystinuria",
+    "Homocystinuria due to CBS deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:394",
+      "url": "https://www.orpha.net/en/disease/detail/394",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Morris 2017: Guidelines for the diagnosis and management of cystathionine beta-synthase deficiency",
+      "url": "https://doi.org/10.1007/s10545-016-9979-0",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Batycka 2023: Relationship between Bone Mineral Density and Selected Parameters of Calcium-Phosphate Economy with Dietary Management and Metabolic Control in Polish Pediatric Patients with Classical Homocystinuria-A Preliminary Study",
+      "url": "https://doi.org/10.3390/nu15092112",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Bittmann 2023: Current and Novel Therapeutical Approaches of Classical Homocystinuria in Childhood With Special Focus on Enzyme Replacement Therapy, Liver-Directed Therapy and Gene Therapy",
+      "url": "https://doi.org/10.14740/jocmr4843",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Kojur 2026: Expanding the mutational and clinical spectrum of classical homocystinuria: analysis of ten iranian patients and a literature review of global CBS variants",
+      "url": "https://doi.org/10.1007/s00438-026-02533-w",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Yap 2001: Vascular outcome in patients with homocystinuria due to cystathionine beta-synthase deficiency treated chronically: a multicenter observational study",
+      "url": "https://doi.org/10.1161/hq1201.100225",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Abbott 1987: Psychiatric manifestations of homocystinuria due to cystathionine beta-synthase deficiency: prevalence, natural history, and relationship to neurologic impairment and vitamin B6-responsiveness",
+      "url": "https://doi.org/10.1002/ajmg.1320260427",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Ficicioglu 2025: Safety and efficacy of pegtibatinase enzyme replacement therapy in adults with classical homocystinuria in the COMPOSE phase 1/2 randomized trial",
+      "url": "https://doi.org/10.1016/j.gim.2025.101456",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Stabler 2017: Potential Misdiagnosis of Hyperhomocysteinemia due to Cystathionine Beta-Synthase Deficiency During Pregnancy",
+      "url": "https://doi.org/10.1007/8904_2017_15",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "This is a rare inherited condition. It affects how the body breaks down methionine. A lack of an enzyme called cystathionine beta-synthase causes homocysteine to build up in the blood. This can harm the eyes, bones, brain, and blood vessels. The condition varies greatly in severity. Some people have no symptoms. Others have serious problems affecting many body systems.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Cystathionine beta-synthase (CBS) deficiency is a rare inherited disorder in the methionine catabolic pathway, in which the impaired synthesis of cystathionine leads to accumulation of homocysteine."
+      },
+      {
+        "src": "S2",
+        "quote": "The main clinical features are dislocation of the optic lenses, osteoporosis and a ‘marfanoid’ habitus, learning difficulties and a predisposition to thromboembolism."
+      },
+      {
+        "src": "S2",
+        "quote": "There is a wide spectrum of severity , from individuals who are currently asymptomatic to those with severe multi-system disease , with a wide range of ages at presentation."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "CBS deficiency is an autosomal recessive inborn error of metabolism. The enzyme cystathionine beta-synthase, which is predominantly expressed in the liver, pancreas, kidney and brain, is required to convert homocysteine to cystathionine. When this enzyme is deficient, homocysteine accumulates, methionine levels are usually increased, and cystathionine and cysteine levels are low.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CBS deficiency impairs the conversion of Hcy to cystathionine and leads to its accumulation."
+        },
+        {
+          "src": "S2",
+          "quote": "CBS is expressed predominantly in liver, pancreas, kidney and brain."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "CBS deficiency is characterised biochemically by an accumulation of Hcy, decreased synthesis of cystathionine and cysteine and usually by increased Met (Orendac et al ; Stabler et al )."
+        }
+      ]
+    },
+    {
+      "text": "The range of symptoms is wide. Patients with severe disease usually show signs in childhood. These include lens dislocation, learning difficulties, and skeletal abnormalities. Patients with mild disease are likely to present as adults. They often have thromboembolism and respond to treatment with pyridoxine. The specific type of disease generally relates to whether it responds to pyridoxine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Severely affected patients usually present in childhood with ectopia lentis, learning difficulties and skeletal abnormalities."
+        },
+        {
+          "src": "S2",
+          "quote": "In contrast, mildly affected patients are likely to present as adults with thromboembolism and to respond to treatment with pyridoxine."
+        },
+        {
+          "src": "S2",
+          "quote": "The phenotype broadly relates to pyridoxine-responsiveness."
+        }
+      ]
+    },
+    {
+      "text": "Blood clots are the main cause of illness and early death in this condition. Without treatment, half of all patients have a vascular event by 30 years of age. Long-term treatment designed to lower plasma homocysteine significantly reduces cardiovascular risk.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Vascular system: thromboembolism is the major cause of morbidity and early death."
+        },
+        {
+          "src": "S10",
+          "quote": "Half of all untreated patients have a vascular event by 30 years of age."
+        },
+        {
+          "src": "S10",
+          "quote": "Treatment regimens designed to lower plasma homocysteine significantly reduce cardiovascular risk in cystathionine beta-synthase deficiency despite imperfect biochemical control."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often delayed because patients see many different specialists. Plasma total homocysteine is the first test used. To confirm the diagnosis, doctors measure cystathionine synthase activity in fibroblasts or plasma. They may also perform mutation analysis of the CBS gene. Neither technique can detect abnormalities in every case.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients can present to many different specialists and diagnosis is often delayed."
+        },
+        {
+          "src": "S2",
+          "quote": "Plasma total homocysteine ( tHcy ) should be the frontline test for diagnosis of CBS deficiency."
+        },
+        {
+          "src": "S2",
+          "quote": "CBS deficiency should be confirmed by measurement of cystathionine synthase activity in fibroblasts or plasma and / or by mutation analysis of the CBS gene."
+        },
+        {
+          "src": "S2",
+          "quote": "Neither technique can be relied on to demonstrate abnormalities in all cases ."
+        }
+      ]
+    },
+    {
+      "text": "Treatment aims to lower plasma total homocysteine to a safe level while maintaining normal nutrition. Pyridoxine-responsive patients target below 50 μmol/L. The guideline recommends keeping total homocysteine levels below 100 μmol/L. Dietary management with methionine restriction and betaine are key components. Pegtibatinase is an enzyme replacement therapy being evaluated in a phase 1/2 clinical trial.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment aims to lower the plasma tHcy concentration to a safe level whilst maintaining normal nutrition , including normal concentrations of methionine and other essential AA."
+        },
+        {
+          "src": "S2",
+          "quote": "In pyridoxine-responsive patients the target for plasma tHcy should be < 50 μmol / L."
+        },
+        {
+          "src": "S2",
+          "quote": "We recommend keeping tHcy levels below 100 μmol / L but this may need revision when very long term data become available."
+        },
+        {
+          "src": "S2",
+          "quote": "Dietary treatment should be considered for all patients with CBS deficiency unless target Hcy levels are achieved entirely by pyridoxine supplementation."
+        },
+        {
+          "src": "S2",
+          "quote": "Additional treatment with betaine can help patients who find it difficult to adhere to dietary restrictions and to attain good metabolic control (see Betaine treatment)."
+        },
+        {
+          "src": "S18",
+          "quote": "the phase 1/2 COMPOSE trial (NCT03406611) evaluated pegtibatinase enzyme replacement therapy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth worldwide",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "A review of 2,664 cases found the most common signs were lens dislocation (55.5%), intellectual disability (42%), and a tall, thin body build (24%).",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "We clinically and genetically characterized ten affected individuals from ten Iranian consanguineous families and combined these data with 2,654 previously published cases (a total of 2,664)."
+        },
+        {
+          "src": "S8",
+          "quote": "The most frequent clinical manifestations were ectopia lentis (55.5%), intellectual disability (42%), and marfanoid habitus (24%)."
+        }
+      ],
+      "value": "Ectopia lentis (55.5%)"
+    },
+    {
+      "text": "Without treatment, half of all patients have a vascular event by 30 years of age.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Half of all untreated patients have a vascular event by 30 years of age."
+        }
+      ],
+      "value": "Half"
+    },
+    {
+      "text": "Relative risk of vascular events with long-term treatment vs untreated controls",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Without treatment, 112 vascular events would have been expected, for a relative risk of 0.09 (95% CI 0.036 to 0.228; P<0.0001)."
+        }
+      ],
+      "value": "0.09"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "CBS deficiency impairs the conversion of homocysteine to cystathionine and leads to its accumulation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CBS deficiency impairs the conversion of Hcy to cystathionine and leads to its accumulation."
+        }
+      ]
+    },
+    {
+      "text": "Without sufficient enzyme activity, the conversion of homocysteine to cystathionine is impaired, and homocysteine accumulates.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CBS deficiency impairs the conversion of Hcy to cystathionine and leads to its accumulation."
+        }
+      ]
+    },
+    {
+      "text": "Raised homocysteine modifies sulfhydryl groups on proteins and interferes with cross-linking in proteins such as elastin; this is thought to cause lens dislocation and skeletal abnormalities.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Raised Hcy concentrations modify sulfhydryl groups on proteins and interfere with the cross-linking of sulfhydryl groups in proteins such as elastin; this is thought to cause the lens dislocation and skeletal abnormalities."
+        }
+      ]
+    },
+    {
+      "text": "Raised homocysteine also alters intracellular signaling, causes endoplasmic reticulum stress with endothelial dysfunction, and impairs thrombolysis; these mechanisms may be responsible for thromboembolism and vascular disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Raised Hcy concentrations also alter intracellular signaling and cause endoplasmic reticulum stress with endothelial dysfunction (Schienle et al ; Lai and Kan ); these mechanisms together with impaired thrombolysis may be responsible for thromboembolism and vascular disease (Schienle et al )."
+        }
+      ]
+    },
+    {
+      "text": "Higher levels of S-adenosylhomocysteine can interfere with methylation reactions. Lower levels of cystathionine and cysteine are linked to cell death, oxidative stress, and changes in structural proteins. These changes may contribute to problems in connective tissue.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Increased SAH impairs methylation reactions and decreased cystathionine and cysteine are associated with apoptosis, oxidative stress and alterations of structural proteins such as fibrillin, which may contribute to connective tissue abnormalities."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Slower development of movement and thinking happens in most patients during the first two years of life. Without treatment, the lens of the eye usually moves out of place during childhood, at least in patients who do not respond to pyridoxine. This may be preceded by worsening short-sightedness.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "As the earliest symptom, psychomotor retardation occurs in the majority of patients already during the first two years of life."
+        },
+        {
+          "src": "S2",
+          "quote": "Eye: ectopia lentis (dislocation of the lenses) is the ocular hallmark of the disease. Without treatment, it usually occurs during childhood, at least in pyridoxine unresponsive patients. It may be preceded by progressive myopia (Mudd et al ; Picker and Levy )."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "By age 30, half of all untreated patients have had a vascular event. About 30% suffer a thromboembolic event by age 20, and about half by age 30.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Half of all untreated patients have a vascular event by 30 years of age."
+        },
+        {
+          "src": "S7",
+          "quote": "About 30% suffer a thromboembolic event by the age of 20, about half by the age of 30."
+        }
+      ],
+      "age": "20-30 years",
+      "title": "Young adulthood"
+    },
+    {
+      "text": "Mildly affected, pyridoxine-responsive patients are likely to present as adults with thromboembolism. Some may remain asymptomatic throughout life, especially those homozygous for the p.I278T mutation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In contrast, mildly affected patients are likely to present as adults with thromboembolism and to respond to treatment with pyridoxine."
+        },
+        {
+          "src": "S2",
+          "quote": "It is likely that many of these patients remain asymptomatic throughout life, especially those homozygous for the p.I278T mutation (Skovby et al )."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Ectopia lentis (dislocation of the lenses) is the ocular hallmark. Myopia is frequent and may precede lens dislocation. Other eye findings include amblyopia, strabismus, glaucoma, cataract, retinal detachment and optic atrophy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Eye: ectopia lentis (dislocation of the lenses) is the ocular hallmark of the disease."
+        },
+        {
+          "src": "S1",
+          "quote": "Ectopia lentis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myopia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Amblyopia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Strabismus: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Glaucoma: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cataract: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Retinal detachment: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Optic atrophy: Occasional (29-5%)."
+        },
+        {
+          "src": "S2",
+          "quote": "It may be preceded by progressive myopia (Mudd et al ; Picker and Levy )."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Patients tend to have excessive height and limb length, osteoporosis, and bone deformities such as pectus excavatum or carinatum, genu valgum, scoliosis and kyphosis. Recurrent fractures are very frequent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Skeleton: patients tend to have excessive height and limb length (dolichostenomelia and arachnodactyly) and are prone to osteoporosis, at least after childhood. Various bone deformities and abnormal X-ray findings may also be present (Brenton )."
+        },
+        {
+          "src": "S1",
+          "quote": "Osteoporosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arachnodactyly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Disproportionate tall stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent fractures: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pectus excavatum: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pectus carinatum: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Kyphosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Genu valgum: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skeleton",
+      "name": "Skeleton"
+    },
+    {
+      "text": "Intellectual disability, seizures, psychiatric and behavioural problems, and extrapyramidal signs are common, especially in pyridoxine-unresponsive patients. Approaching 90% of pyridoxine-unresponsive patients have learning difficulties without treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Central nervous system: intellectual, psychiatric and behavioural problems are all common, especially in pyridoxine unresponsive patients (Abbott et al ; El Bashir et al ). Without treatment, approaching 90 % pyridoxine unresponsive patients have learning difficulties (Mudd et al ). Seizures and extrapyramidal signs are also quite frequent features."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Psychosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Depression: Occasional (29-5%)."
+        }
+      ],
+      "part": "Central nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "Blood clots that travel in the blood are the main blood-vessel problem. Clots in veins are more common than clots in arteries, but clots can affect any part of the body. Pulmonary embolism, reduced blood flow to the brain, arterial and venous clots, and arteriovenous malformations have all been reported.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Vascular system: thromboembolism is the major cause of morbidity and early death. Venous thrombosis is more common than arterial but it can affect any part of the body (Mudd ; Magner et al ; Karaca et al )."
+        },
+        {
+          "src": "S1",
+          "quote": "Pulmonary embolism: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebral ischemia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arterial thrombosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Venous thrombosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arteriovenous malformation: Frequent (79-30%)."
+        }
+      ],
+      "part": "Vascular system",
+      "name": "Blood vessels"
+    },
+    {
+      "text": "Dental crowding is very frequent. Sparse scalp hair is frequent, and hypopigmentation of the skin is an occasional finding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dental crowding: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Sparse scalp hair: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypopigmentation of the skin: Occasional (29-5%)."
+        }
+      ],
+      "part": "Other",
+      "name": "Teeth, hair and skin"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular densitometry (DXA) is indicated for patients with classical homocystinuria to monitor bone mineral density, as well as the use of additional calcium and vitamin D3 supplementation.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The results of the study indicate the need for regular densitometry in patients with HCU and also the use of additional calcium and vitamin D3 supplementation."
+        }
+      ],
+      "organ": "Bones",
+      "test": "Bone mineral density (DXA)",
+      "who": "Patients with HCU",
+      "start": "",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Plasma total homocysteine is the first test. In untreated patients, levels are usually above 100 micromoles per litre but may be lower. The diagnosis is very likely if high total homocysteine is accompanied by high or borderline high plasma methionine. It is further supported if sensitive methods show low plasma cystathionine concentrations with an increased methionine-to-cystathionine ratio.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Plasma total homocysteine ( tHcy ) should be the frontline test for diagnosis of CBS deficiency."
+        },
+        {
+          "src": "S2",
+          "quote": "In untreated patients with CBS deficiency , tHcy concentrations are usually above 100 μmol / L but they may be lower. The diagnosis is very likely if elevated tHcy is accompanied by high or borderline high plasma Met concentrations and further supported if sensitive methods demonstrate low plasma cystathionine concentrations with an increased Met-to-cystathionine ratio ."
+        }
+      ]
+    },
+    {
+      "text": "To confirm the diagnosis, doctors need to measure cystathionine synthase activity in skin cells or blood, and/or look for changes in the CBS gene. Neither test alone can find all cases. If one test does not confirm the diagnosis, the other test should be done.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CBS deficiency should be confirmed by measurement of cystathionine synthase activity in fibroblasts or plasma and / or by mutation analysis of the CBS gene. Neither technique can be relied on to demonstrate abnormalities in all cases ."
+        },
+        {
+          "src": "S2",
+          "quote": "In summary, if one of these techniques (enzyme or DNA analysis) does not confirm a diagnosis of CBS deficiency the other test should be done in a patient with metabolite abnormalities suggestive of this disease."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis can be hidden in people with mild disease who are taking pyridoxine, or pyridoxine-fortified multivitamins or foods, before blood tests. It is important to avoid any pyridoxine supplements for at least 2 weeks before the blood sample is taken.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis can be masked in patients with mild disease who are taking pyridoxine or pyridoxine-fortified multivitamins and foods prior to biochemical testing ."
+        },
+        {
+          "src": "S2",
+          "quote": "Since pyridoxine is contained in many vitamin supplements as well as in fortified foods and drinks, it is important to avoid intake of any pyridoxine supplements for at least 2 weeks before sampling plasma for tHcy measurement, although occasionally a wash-out period of up to 1-2 months may be needed (Orendac et al ; Stabler et al )."
+        }
+      ]
+    },
+    {
+      "text": "Newborn screening using methionine as a primary marker has limited sensitivity. 20%-50% of pyridoxine non-responsive cases may be missed, and the majority of pyridoxine-responsive patients are likely to be missed. Specificity of methionine as a primary marker may be substantially increased by analysing total homocysteine as a second tier marker.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The sensitivity of Met for detecting newborns with CBS deficiency is not exactly known and 20 %-50 % of pyridoxine non-responsive cases may be missed (Naughten et al ; Gan-Schreier et al )."
+        },
+        {
+          "src": "S2",
+          "quote": "Although the pyridoxine responsive form of CBS deficiency represented 44 % of patients in the largest cohort reported so far (Mudd et al ), Met most likely fails to detect the majority of pyridoxine responsive patients (Mudd )."
+        },
+        {
+          "src": "S2",
+          "quote": "Specificity of Met as a primary marker may be substantially increased by analysing tHcy as a second tier marker and calculating the Met / tHcy ratio ."
+        }
+      ]
+    },
+    {
+      "text": "During pregnancy, a patient with this condition may have high cystathionine levels. The fetus, exposed to high homocysteine and methionine, makes more cystathionine. The fetus cannot clear this because it lacks cystathionine gamma-lyase. So, cystathionine returns to the mother's circulation. This can lead to a wrong diagnosis of the cause of high homocysteine.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "This data demonstrates that the fetus when exposed to high homocysteine and methionine has increased synthesis of cystathionine which cannot be cleared because the fetus lacks cystathionine gamma-lyase, and thus cystathionine is returned to the mother's circulation."
+        },
+        {
+          "src": "S20",
+          "quote": "This situation could lead to a misdiagnosis of the cause of hyperhomocysteinemia in a previously undiagnosed pregnant CBS deficient patient."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Marfan syndrome shares some features with this condition, including a tall, slender build, long fingers, lens dislocation, and short-sightedness. This condition should be ruled out in all cases by measuring total homocysteine in the blood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Severely affected patients with CBS deficiency share some clinical features with Marfan syndrome, including tall slender body habitus, arachnodactyly, lens dislocation and myopia (Schimke et al )."
+        },
+        {
+          "src": "S2",
+          "quote": "To ensure that a treatable diagnosis is not missed, CBS deficiency should be excluded in all cases by measuring plasma tHcy."
+        }
+      ],
+      "name": "Marfan syndrome"
+    },
+    {
+      "text": "Other genetic conditions linked to lens dislocation without injury include Weill Marchesani syndrome, Ehlers Danlos syndrome, and sulfite oxidase deficiency.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Other genetic conditions associated with non-traumatic lens dislocation include Weill Marchesani syndrome, Ehlers Danlos syndrome and sulfite oxidase deficiency (Sadiq and Vanderveen )."
+        }
+      ],
+      "name": "Weill Marchesani syndrome, Ehlers Danlos syndrome, sulfite oxidase deficiency"
+    },
+    {
+      "text": "Other causes of high homocysteine include inherited problems with homocysteine remethylation, vitamin deficiencies (especially vitamin B12), kidney problems, and medication. These can be told apart by the pattern of blood metabolites: remethylation disorders show high cystathionine and low or low normal methionine, while this condition shows low to low normal cystathionine and high to high normal methionine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Other causes of hyperhomocysteinemia include inborn errors of Hcy remethylation, vitamin deficiencies (especially B 12 ), renal insufficiency and medication."
+        },
+        {
+          "src": "S2",
+          "quote": "In contrast, genetic and nutritional disorders of Hcy remethylation lead to raised plasma cystathionine and low or low normal methionine concentrations (Orendac et al ; Stabler et al ; Bartl et al )."
+        },
+        {
+          "src": "S2",
+          "quote": "Patients with CBS deficiency have low to low normal cystathionine (reference range typically between 0.05-0.08 and 0.35-0.5 μmol/L) and high to high normal methionine concentrations (reference range typically between 12-15 and 40-45 μmol/L) with a grossly abnormal ratio of these two metabolites."
+        }
+      ],
+      "name": "Homocysteine remethylation disorders, vitamin B12 deficiency, renal insufficiency"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Vitamin B6 is used to treat patients who respond to it. If a patient's total homocysteine in the blood falls below 50 micromoles per litre on vitamin B6, they do not need any other treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients who achieve plasma tHcy levels below 50 μmol / l on pyridoxine are clearly responsive and do not need any other treatment."
+        },
+        {
+          "src": "S7",
+          "quote": "Pyridoxine-responsive cases are treated with pharmacological doses of pyridoxine, vitamin D, and additional administration of folic acid and vitamin B12."
+        },
+        {
+          "src": "S2",
+          "quote": "Peripheral neuropathy is the most important adverse effect of pyridoxine."
+        }
+      ],
+      "name": "Pyridoxine (vitamin B6)",
+      "use": "Treatment for pyridoxine-responsive CBS deficiency",
+      "watch": "Peripheral neuropathy is the most important adverse effect.",
+      "standing": "In use"
+    },
+    {
+      "text": "Dietary management with methionine restriction is required for most pyridoxine-unresponsive patients. The diet is very low in natural protein, with supplements of a methionine-free amino acid mixture. Lifelong treatment is required.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most pyridoxine-unresponsive patients require a diet that is very low in natural protein , with supplements of a Met-free L-AA mixture. Lifelong treatment is required ."
+        },
+        {
+          "src": "S5",
+          "quote": "The first-line treatment method for HCU is a methionine-restricted diet supplemented with protein replacers (without methionine)."
+        },
+        {
+          "src": "S2",
+          "quote": "the diet is complex and difficult so poor adherence is common (Lawson-Yuen and Levy ; Schiff and Blom )."
+        },
+        {
+          "src": "S2",
+          "quote": "Excessive Met restriction, with plasma Met concentrations that are sometimes below the normal range, may impair growth and neurodevelopmental progress in children."
+        },
+        {
+          "src": "S5",
+          "quote": "some deficiencies of vitamins and minerals such as B vitamins, iron, calcium, copper, zinc and essential fatty acids may occur."
+        }
+      ],
+      "name": "Methionine-restricted diet",
+      "use": "Core treatment for pyridoxine-unresponsive CBS deficiency",
+      "watch": "The diet is complex and difficult so poor adherence is common. Excessive methionine restriction may impair growth and neurodevelopmental progress in children. Nutritional deficiencies of vitamins and minerals can occur.",
+      "standing": "In use"
+    },
+    {
+      "text": "Betaine (anhydrous betaine) helps lower homocysteine levels by boosting the remethylation pathway. It can help patients who find it hard to stick to dietary limits and to keep their metabolism well controlled. It also allows more methionine in the diet.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Additional treatment with betaine can help patients who find it difficult to adhere to dietary restrictions and to attain good metabolic control (see Betaine treatment). Betaine lowers Hcy levels, potentially allowing an increase in Met intake (Walter et al )."
+        },
+        {
+          "src": "S5",
+          "quote": "Some patients receive an anhydrous betaine (Cystadane ® ), which participates in the remethylation of homocysteine to methionine and helps to maintain normal homocysteine values."
+        },
+        {
+          "src": "S2",
+          "quote": "Met restriction in individuals treated with betaine can also prevent excessively raised Met levels and the possible risks associated with these—see Side effects of betaine (statement #28: grade of recommendation C-D) (Pullon ; Garland et al ; Lawson-Yuen and Levy )."
+        }
+      ],
+      "name": "Betaine (anhydrous betaine / Cystadane)",
+      "use": "Adjunctive treatment to lower homocysteine, especially in pyridoxine-unresponsive or partially responsive patients",
+      "watch": "Can raise methionine levels; methionine restriction may be needed to prevent excessively raised methionine.",
+      "standing": "In use"
+    },
+    {
+      "text": "Folate and vitamin B12 supplementation is recommended for all patients. Folate deficiency must be avoided, and vitamin B12 levels should be monitored and supplemented if deficient.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All patients should receive adequate folate supplementation. Vitamin B 12 should be monitored and supplemented if deficient ."
+        }
+      ],
+      "name": "Folate and vitamin B12 supplementation",
+      "use": "Supportive treatment for all patients with CBS deficiency",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Pegtibatinase (OT-58) is an enzyme replacement therapy. In the COMPOSE phase 1/2 trial, it was generally well tolerated and substantially reduced total homocysteine levels, with a relative reduction of 57% at 1.5 mg/kg twice weekly and 67% at 2.5 mg/kg twice weekly.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Pegtibatinase was generally well tolerated and substantially reduced tHcy levels, demonstrating potential as a treatment for HCU."
+        },
+        {
+          "src": "S18",
+          "quote": "At the 2 highest doses, substantial tHcy reductions were observed after treatment (relative reduction: 57% for 1.5 mg/kg BIW; 67% for 2.5 mg/kg BIW)"
+        },
+        {
+          "src": "S18",
+          "quote": "Overall, 24 participants were enrolled."
+        },
+        {
+          "src": "S18",
+          "quote": "15 participants (62.5%) experienced ≥1 treatment-related treatment-emergent adverse event (most commonly injection-site reactions; 1 serious [acute urticaria])."
+        }
+      ],
+      "name": "Pegtibatinase (OT-58)",
+      "use": "Enzyme replacement therapy for classical homocystinuria",
+      "watch": "Injection-site reactions were the most common treatment-related adverse event. 1 serious adverse event (acute urticaria) was reported. The trial was small (24 participants).",
+      "standing": "In trials"
+    },
+    {
+      "text": "Pegtarviliase (AEB-4104) is another enzyme replacement therapy being studied in a phase 1/2 trial. It is administered weekly with one dose over 4 weeks. Preclinical studies showed up to 55% reduction of homocysteine levels after 12 weeks.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Another enzyme replacement drug, pegtarviliase, is studied in the USA in a phase 1/2 study and is applicated weekly with one dose over 4 weeks."
+        },
+        {
+          "src": "S7",
+          "quote": "Pegtarviliase Up to 55% reduction of homocysteine levels after 12 weeks of application in recent preclinical studies"
+        }
+      ],
+      "name": "Pegtarviliase (AEB-4104)",
+      "use": "Enzyme replacement therapy for classical homocystinuria",
+      "watch": "Still in phase 1/2 trial; long-term safety and efficacy not yet established.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Liver transplants have worked well in six children and adults. One 24-year-old man was cured by the transplant. He did not need any drugs or a strict diet after the operation. Doctors should only consider this surgery for very severe cases where other treatments have failed.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Liver transplantation was performed successfully in six pediatric and also adult patients, whereas one 24 years old man with HCU was cured after liver transplantation and did not receive any drugs or restrictive diet after surgery."
+        },
+        {
+          "src": "S7",
+          "quote": "The decision to perform a liver transplantation should be ruled in special severe cases, where other therapy options are not successful."
+        },
+        {
+          "src": "S7",
+          "quote": "Side effects after liver transplantation frequently occur up to graft-versus-host situations."
+        }
+      ],
+      "name": "Liver transplantation",
+      "use": "Curative treatment for severe CBS deficiency when other options fail",
+      "watch": "Side effects after liver transplantation frequently occur up to graft-versus-host situations. Small number of patients treated.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "CBS deficiency is passed down in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "Since CBS deficiency is an autosomal recessive condition, family members at risk for the disease should be tested by measuring tHcy or, in exceptional cases, by molecular genetic or enzymatic analysis."
+        },
+        {
+          "src": "S2",
+          "quote": "Targeted mutation analysis in individuals at risk for genetic variants segregating in the family is suitable for detecting heterozygotes and for prenatal testing using chorionic villi or amniocytes."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    },
+    {
+      "text": "If a child is found to have the condition, family members at risk should be offered blood tests. Genetic testing of the CBS gene is useful to confirm the deficiency. It also helps identify carriers and for testing before birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "When an index case is detected , screening of at-risk family members should be offered using biochemical testing ."
+        },
+        {
+          "src": "S2",
+          "quote": "Molecular genetic analysis of the CBS gene is helpful for the confirmation of CBS deficiency and for carrier and prenatal testing ."
+        }
+      ],
+      "q": "What testing is available for family members?"
+    },
+    {
+      "text": "Doctors can diagnose the condition before birth. If both parents' genetic changes are known, genetic testing is the best method for early pregnancy checks. Enzyme tests can be done on cells from the amniotic fluid, but not on placenta tissue. Testing embryos before they are placed in the womb is also possible.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Molecular analysis is the preferred technique for the first-trimester prenatal diagnosis if the mutations in both parents are known. Alternatively , enzyme analysis can be performed in cultured amniocytes but not in chorionic villi. Pre-implantation genetic testing is feasible ."
+        }
+      ],
+      "q": "What options are available for prenatal diagnosis?"
+    }
+  ],
+  "living": [
+    {
+      "text": "For patients found early, treatment can aim to stop all health problems caused by CBS deficiency. It can also help them grow normally and eat well. This allows them to work and have a family. Sticking to the diet plan prevented eye lens dislocation, weak bones, and blood clots. It also led to normal intelligence.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For early diagnosed patients , treatment can realistically aim to prevent all the complications of CBS deficiency , whilst maintaining normal growth and nutrition and allowing the patient normal opportunities for employment and family life."
+        },
+        {
+          "src": "S2",
+          "quote": "These studies found that good compliance with dietary treatment prevented ectopia lentis, osteoporosis and thromboembolic events (Wilcken and Turner ; Wilcken and Wilcken ; Yap and Naughten ; Yap et al ; Yap et al , , ); it also led to normal intelligence."
+        }
+      ],
+      "title": "Daily life and outlook"
+    },
+    {
+      "text": "Compliance with treatment often deteriorates, particularly in adolescence. Particular efforts should be made to keep total homocysteine levels in the target range in adolescents and young adults, as high levels at this age may lead to lens subluxation and possibly psychiatric issues, and thromboembolism is the main concern.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Compliance with treatment often deteriorates, particularly in adolescence, as in other disorders (Walter et al )."
+        },
+        {
+          "src": "S2",
+          "quote": "Particular efforts should be made to keep tHcy levels in the target range in adolescents and young adults and patients must be made aware of the dire consequences of poor compliance. Thromboembolism is the main concern; high tHcy levels at this age may also lead to lens subluxation and possibly psychiatric issues."
+        }
+      ],
+      "title": "Adolescence and young adulthood"
+    },
+    {
+      "text": "Mental health and behavior issues are common. In a study of 63 people, 51% had serious psychiatric disorders. The main types were episodic depression, chronic behavior disorders, chronic obsessive-compulsive disorder, and personality disorders.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Accordingly, we evaluated 63 persons with homocystinuria due to cystathionine beta-synthase deficiency for psychiatric disturbance, intelligence, evidence of other CNS problems, and responsiveness to vitamin B6."
+        },
+        {
+          "src": "S12",
+          "quote": "The overall rate of clinically significant psychiatric disorders was 51%, predominated by four diagnostic categories: episodic depression (10%), chronic disorders of behavior (17%), chronic obsessive-compulsive disorder (5%), and personality disorders (19%)."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "During pregnancy, a person with CBS deficiency may have high levels of cystathionine. This can happen because the baby, when exposed to high homocysteine and methionine, makes more cystathionine. The baby cannot clear it because it lacks cystathionine gamma-lyase, so it goes back into the mother’s blood. This can make it hard to find the true cause of high homocysteine. Checking the mother’s cystathionine levels during pregnancy could show how much the baby is exposed to homocysteine.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "This data demonstrates that the fetus when exposed to high homocysteine and methionine has increased synthesis of cystathionine which cannot be cleared because the fetus lacks cystathionine gamma-lyase, and thus cystathionine is returned to the mother's circulation."
+        },
+        {
+          "src": "S20",
+          "quote": "This situation could lead to a misdiagnosis of the cause of hyperhomocysteinemia in a previously undiagnosed pregnant CBS deficient patient."
+        },
+        {
+          "src": "S20",
+          "quote": "It is possible that monitoring maternal cystathionine during gestation could provide another measure of fetal exposure to homocysteine."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Bone mineral density can be lower than expected in children and adolescents with classical homocystinuria. A small study of 11 patients found the median lumbar spine z-score was -1.4. The study indicated the need for regular densitometry and additional calcium and vitamin D3 supplementation.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A total of 11 patients with HCU whose median age was 9.3 years were enrolled in the study."
+        },
+        {
+          "src": "S5",
+          "quote": "The median z-score value of the lumbar spine BMD was −1.4 (range −2.6 to 1.5), corresponding with the broad age range."
+        },
+        {
+          "src": "S5",
+          "quote": "The results of the study indicate the need for regular densitometry in patients with HCU and also the use of additional calcium and vitamin D3 supplementation."
+        }
+      ],
+      "title": "Bone health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Target plasma total homocysteine level for pyridoxine-unresponsive patients",
+      "a": {
+        "text": "The guideline recommends keeping plasma total homocysteine below 100 μmol/L, noting that current evidence suggests patients are unlikely to develop complications if levels are maintained below 120 μmol/L, but levels fluctuate and complications are serious.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Current evidence suggests that patients are unlikely to develop complications if the plasma total homocysteine concentration is maintained below 120 μmol/L. Nevertheless, we recommend keeping the concentration below 100 μmol/L because levels fluctuate and the complications associated with high levels are so serious."
+          }
+        ]
+      },
+      "b": {
+        "text": "Some members of the group that wrote the guidelines wanted stricter targets, for example below 70 or 80 micromoles per litre. They pointed out that levels can vary even in patients who follow treatment very closely, and that we do not yet have data on outcomes over a very long time. Other members thought the target should be below 120 micromoles per litre. They said lower targets are hard to keep to consistently, and that they may put nutrition at risk.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Some GDG members thought the aim should be to keep tHcy concentrations below 120 μmol/L because there is evidence to support this; lower target levels are hard to achieve consistently in young adults and may even risk compromising nutrition. Other GDG members favoured stricter targets (e.g. below 70 or 80 μmol/L), as there are fluctuations even in the most compliant of patients and we still do not have very long term outcome data."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is my child's pyridoxine responsiveness, and what does that mean for their treatment plan?",
+        "What are the specific biochemical targets for my child's total homocysteine level?",
+        "How often will we need to have blood tests to monitor treatment?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What signs of poor metabolic control should we watch for at home?",
+        "How can we make the diet easier to follow, especially as my child gets older?",
+        "What should we do if my child is unwell or has a fever, as this can affect their levels?"
+      ]
+    },
+    {
+      "when": "Planning ahead",
+      "qs": [
+        "What are the long-term risks if treatment is not kept up, especially in adolescence?",
+        "What monitoring is needed for bones, eyes and blood vessels, and how often?",
+        "What are the options for genetic testing for other family members?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not know the exact number of people with CBS deficiency in the population. Estimates range from 1 in 1,800 to 1 in 900,000. These numbers come from different ways of finding patients, such as newborn screening or clinical diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The true population frequency is unknown with estimates ranging from 1:1800 to 1:900,000 based on birth incidence of patients detected by newborn screening and/or estimates from clinically ascertained patients (Mudd et al ; Zschocke et al ; Gan-Schreier et al )."
+        }
+      ]
+    },
+    {
+      "text": "It is unknown what proportion of pyridoxine-responsive patients develop complications, as this group has been under-represented in most series.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis is often missed in these patients and the group has been under-represented in most series, including the classical description of the natural history (Mudd et al ). For this reason, it is unknown what proportion of pyridoxine-responsive patients develop complications."
+        }
+      ]
+    },
+    {
+      "text": "There are no long-term studies linking total homocysteine levels to health outcomes. It is not possible to predict total homocysteine accurately from free homocysteine. This is because measurements of free homocysteine vary naturally.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "No long term data relating tHcy concentrations to outcome have been published and it is not possible to predict the tHcy accurately from the fHcy due to the inherent variability in the measurement of fHcy and the wide confidence interval, as discussed above (see Biochemical diagnosis (statement #4: grade of recommendation C))."
+        }
+      ]
+    },
+    {
+      "text": "The exact way CBS deficiency affects the body is not fully understood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The pathophysiology of CBS deficiency is not fully understood."
+        }
+      ]
+    },
+    {
+      "text": "The sensitivity of methionine as a primary marker for the pyridoxine-responsive form of the disease in newborn screening is largely unknown and probably very low.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Newborn screening for CBS deficiency can be performed by detecting elevated Met , Met-to-phenylalanine ratio and/or hyperhomocysteinemia in DBS although tHcy has only exceptionally been used as a primary marker."
+        },
+        {
+          "src": "S2",
+          "quote": "For the pyridoxine-responsive form of the disease , sensitivity is largely unknown and probably very low."
+        }
+      ]
+    }
+  ]
+}

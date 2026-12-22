@@ -1,0 +1,751 @@
+{
+  "orpha": "1465",
+  "slug": "coffin-siris-syndrome",
+  "name": "Coffin-Siris syndrome",
+  "synonyms": [
+    "CSS"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1465",
+      "url": "https://www.orpha.net/en/disease/detail/1465",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Vergano 2014: Clinical features, diagnostic criteria, and management of Coffin-Siris syndrome",
+      "url": "https://doi.org/10.1002/ajmg.c.31411",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Mannino 2018: First data from a parent-reported registry of 81 individuals with Coffin-Siris syndrome: Natural history and management recommendations",
+      "url": "https://doi.org/10.1002/ajmg.a.40471",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Sweeney 2018: The case for early use of rapid whole-genome sequencing in management of critically ill infants: late diagnosis of Coffin-Siris syndrome in an infant with left congenital diaphragmatic hernia, congenital heart disease, and recurrent infections",
+      "url": "https://doi.org/10.1101/mcs.a002469",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Ozkan 2017: Successful difficult airway management of a child with Coffin-siris syndrome",
+      "url": "https://doi.org/10.1002/ccr3.1045",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Wu 2023: Integrating whole-genome sequencing and transcriptomic findings in the diagnosis and management of Coffin-Siris syndrome",
+      "url": "https://doi.org/10.1016/j.braindev.2023.05.006",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Diel 2021: First observation of secondary childhood glaucoma in Coffin-Siris syndrome: a case report and literature review",
+      "url": "https://doi.org/10.1186/s12886-020-01788-0",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Zarate 2016: SMARCE1, a rare cause of Coffin-Siris Syndrome: Clinical description of three additional cases",
+      "url": "https://doi.org/10.1002/ajmg.a.37722",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Miraldi 2020: Systemic and ocular manifestations of a patient with mosaic ARID1A-associated Coffin-Siris syndrome and review of select mosaic conditions with ophthalmic manifestations",
+      "url": "https://doi.org/10.1002/ajmg.c.31839",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Gofin 2022: Evidence for an association between Coffin-Siris syndrome and congenital diaphragmatic hernia",
+      "url": "https://doi.org/10.1002/ajmg.a.62889",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Cárcamo 2022: \"Cancer in ARID1A-Coffin-Siris syndrome: Review and report of a child with hepatoblastoma\"",
+      "url": "https://doi.org/10.1016/j.ejmg.2022.104600",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Apicella 2025: First report of Coffin-Siris Syndrome with SMARCB1 variant, normal intelligence and mild selective neuropsychological deficits: A case report and literature review",
+      "url": "https://doi.org/10.1080/13854046.2024.2372879",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Wu 2024: Identification of a novel phenotype of external ear deformity related to Coffin-Siris syndrome-9 and literature review",
+      "url": "https://doi.org/10.1002/ajmg.a.63626",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Ciliberto 2023: Epilepsy in Coffin-Siris syndrome: A report from the international CSS registry and review of the literature",
+      "url": "https://doi.org/10.1002/ajmg.a.62979",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "van 2022: Discovering a new part of the phenotypic spectrum of Coffin-Siris syndrome in a fetal cohort",
+      "url": "https://doi.org/10.1016/j.gim.2022.04.010",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Coffin-Siris syndrome is a rare genetic condition that affects the brain, face, fingers, and other body parts. It is caused by changes in genes that make parts of the BAF complex.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Coffin-Siris syndrome (CSS; MIM 135900) is a multisystem congenital anomaly syndrome caused by mutations in the genes in the Brg-1 associated factors (BAF) complex."
+      },
+      {
+        "src": "S2",
+        "quote": "Coffin-Siris syndrome (OMIM#135900) is a multiple congenital anomaly syndrome classically characterized by hypo- or aplasia of the fifth digit nails or phalanges, as well as coarse facial features, sparse scalp hair, and moderate to severe cognitive and/or developmental delay."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Coffin-Siris syndrome is a multisystem condition caused by changes in genes that make parts of the BAF complex. It is inherited in an autosomal dominant way.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Coffin-Siris syndrome (CSS; MIM 135900) is a multisystem congenital anomaly syndrome caused by mutations in the genes in the Brg-1 associated factors (BAF) complex."
+        },
+        {
+          "src": "S4",
+          "quote": "Inheritance is autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "The classic signs include a small or missing fingernail or bone on the fifth finger or toe, coarse facial features, and sparse scalp hair. Developmental delay and intellectual disability are universal, meaning every person with the condition has some degree of delay. The severity of these features can vary widely from person to person.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Coffin-Siris syndrome (OMIM#135900) is a multiple congenital anomaly syndrome classically characterized by hypo- or aplasia of the fifth digit nails or phalanges, as well as coarse facial features, sparse scalp hair, and moderate to severe cognitive and/or developmental delay."
+        },
+        {
+          "src": "S3",
+          "quote": "Varying degrees of developmental and intellectual delay are universal."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on managing the specific problems each person has. Early diagnosis can help families plan for the right kind of support and care.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In addition, we offer surveillance and management recommendations based on the medical issues encountered in this cohort to help guide physicians and patients' families."
+        },
+        {
+          "src": "S4",
+          "quote": "For this particular patient earlier diagnosis may have shortened the clinical course, obviating suffering for the patient and family and reducing expenditures for the health-care system."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "What causes it",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Coffin-Siris syndrome (CSS; MIM 135900) is a multisystem congenital anomaly syndrome caused by mutations in the genes in the Brg-1 associated factors (BAF) complex."
+        }
+      ],
+      "value": "Gene changes in the BAF complex"
+    },
+    {
+      "text": "A classic sign",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Coffin-Siris syndrome (OMIM#135900) is a multiple congenital anomaly syndrome classically characterized by hypo- or aplasia of the fifth digit nails or phalanges, as well as coarse facial features, sparse scalp hair, and moderate to severe cognitive and/or developmental delay."
+        }
+      ],
+      "value": "Small or missing fifth fingernail or toe bone"
+    },
+    {
+      "text": "How it is passed on",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in one of the BAF genes causes the condition. Inheritance is autosomal dominant.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Inheritance is autosomal dominant."
+        },
+        {
+          "src": "S3",
+          "quote": "Coffin-Siris syndrome (CSS; MIM 135900) is a multisystem congenital anomaly syndrome caused by mutations in the genes in the Brg-1 associated factors (BAF) complex."
+        }
+      ]
+    },
+    {
+      "text": "This change affects how cells grow and develop.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "ARID1B is a component of a chromatin remodeling complex involved in cell cycle activation and is one of the genes that cause Coffin–Siris syndrome (CSS)."
+        }
+      ]
+    },
+    {
+      "text": "The face, fingers, and other body parts do not form in the usual way, and there is cognitive and/or developmental delay.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Coffin-Siris syndrome (OMIM#135900) is a multiple congenital anomaly syndrome classically characterized by hypo- or aplasia of the fifth digit nails or phalanges, as well as coarse facial features, sparse scalp hair, and moderate to severe cognitive and/or developmental delay."
+        }
+      ]
+    },
+    {
+      "text": "The child is born with these features, which may include a small fifth fingernail, coarse facial features, and extra body hair.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Classically, individuals with CSS have been described with hypo- or aplasia of the fifth digit nails or phalanges (hence the term \"fifth digit syndrome\"). Other physical features seen include growth restriction, coarse facial features, hypertrichosis or hirsutism, sparse scalp hair, dental anomalies, and other organ-system abnormalities."
+        }
+      ]
+    },
+    {
+      "text": "Developmental delay and intellectual disability are universal.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Varying degrees of developmental and intellectual delay are universal."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: Some problems, like a hole in the diaphragm or heart defects, can be seen on a scan.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Prenatal anomalies that were frequently observed in our cohort include hydrocephalus, agenesis of the corpus callosum, hypoplastic left heart syndrome, persistent left vena cava, diaphragmatic hernia, renal agenesis, and intrauterine growth restriction."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Prenatal"
+    },
+    {
+      "text": "The baby may have low muscle tone and have trouble feeding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Floppy infant: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn"
+    },
+    {
+      "text": "Recurrent upper respiratory tract infections are common. The child may be found to have a heart problem.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Recurrent upper respiratory tract infections: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal heart morphology: Frequent (79-30%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "Developmental delay and intellectual disability are universal. Some people have problems with the corpus callosum (the bridge between the two halves of the brain), or hydrocephalus (fluid in the brain).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Varying degrees of developmental and intellectual delay are universal."
+        },
+        {
+          "src": "S1",
+          "quote": "Agenesis of corpus callosum: Occasional (29-5%)."
+        },
+        {
+          "src": "S19",
+          "quote": "Prenatal anomalies that were frequently observed in our cohort include hydrocephalus, agenesis of the corpus callosum, hypoplastic left heart syndrome, persistent left vena cava, diaphragmatic hernia, renal agenesis, and intrauterine growth restriction."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "Coarse facial features are common. The scalp hair is often sparse. The nose may be short.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Coarse facial features: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Sparse scalp hair: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short nose: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face and head",
+      "name": "Face and head"
+    },
+    {
+      "text": "A small or missing fingernail or bone on the fifth finger or toe is a classic sign.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Coffin-Siris syndrome (OMIM#135900) is a multiple congenital anomaly syndrome classically characterized by hypo- or aplasia of the fifth digit nails or phalanges, as well as coarse facial features, sparse scalp hair, and moderate to severe cognitive and/or developmental delay."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoplastic fifth fingernail: Frequent (79-30%)."
+        }
+      ],
+      "part": "Fingers and toes",
+      "name": "Fingers and toes"
+    },
+    {
+      "text": "Some people have a hole in the heart or other heart defects.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal heart morphology: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ventricular septal defect: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "A hole in the diaphragm can occur. Recurrent upper respiratory tract infections are common.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "An association between genes that cause CSS and congenital diaphragmatic hernia (CDH) has been suggested based on case reports and the analysis of CSS and CDH cohorts."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent upper respiratory tract infections: Frequent (79-30%)."
+        }
+      ],
+      "part": "Lungs and breathing",
+      "name": "Lungs and breathing"
+    },
+    {
+      "text": "Some people have visual impairment, or, occasionally, glaucoma (high pressure in the eye).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S8",
+          "quote": "These findings indicate that secondary glaucoma is an occasional finding in patients with Coffin-Siris syndrome."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Hearing problems are common. Some people have a small or malformed outer ear.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S15",
+          "quote": "Here, we reported a Chinese male with unilateral microtia and bilateral sensorineural deafness who showed CSS-like manifestations, including dysmorphic facial features, impaired neurodevelopment, and fingers/toes malformations."
+        }
+      ],
+      "part": "Ears and hearing",
+      "name": "Ears and hearing"
+    },
+    {
+      "text": "The bones may grow more slowly than usual. Some people have a curved spine (scoliosis) or joints that are too loose.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed skeletal maturation: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint hypermobility: Frequent (79-30%)."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Bones and joints"
+    },
+    {
+      "text": "The teeth may come in late. Some people have a large tongue or a small lower jaw, which can make breathing difficult.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed eruption of teeth: Frequent (79-30%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Because of micrognathia, macroglossia, hypotonia, and lax joint, airway management can be difficult in a child as well as mental problems due to poor communication ."
+        }
+      ],
+      "part": "Mouth and teeth",
+      "name": "Mouth and teeth"
+    },
+    {
+      "text": "Some people have a kidney that is shaped differently or a problem with the tube that carries urine from the kidney to the bladder.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Horseshoe kidney: Occasional (29-5%)."
+        },
+        {
+          "src": "S10",
+          "quote": "The patient presented with a significant medical history of accommodative esotropia and hyperopia, macrocephaly, polydactyly, global developmental delay, hypotonia, ureteropelvic junction (UPJ) obstruction, and brain MRI abnormalities."
+        }
+      ],
+      "part": "Kidneys and bladder",
+      "name": "Kidneys and bladder"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Eye check: People with Coffin-Siris syndrome should have a specific eye check, as eye problems can occur.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "we suggest that patients with Coffin-Siris syndrome should receive specific ophthalmological screening."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmological screening",
+      "who": "All people with Coffin-Siris syndrome",
+      "start": "Not specified",
+      "repeat": "Not specified"
+    },
+    {
+      "text": "Liver check: People with a change in the ARID1A gene should have their liver checked, as there is a higher chance of a type of liver cancer called hepatoblastoma.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "ARID1A-CSS should be included among the cancer predisposition syndromes associated with an increased risk of hepatoblastoma and tumour surveillance considered for these patients."
+        }
+      ],
+      "organ": "Liver",
+      "test": "Tumour surveillance",
+      "who": "People with ARID1A-related Coffin-Siris syndrome",
+      "start": "Not specified",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A doctor may suspect Coffin-Siris syndrome based on the physical features. However, a confirmed diagnosis needs a genetic test that finds a change in one of the known genes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A suspected diagnosis can be made based on the typical CSS clinical features; however, molecular genetic testing is necessary for a confirmed diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Standard genetic tests, like a chromosome microarray, may not find the cause. Whole-genome sequencing may be needed.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Three CSS-like patients with negative results in the WES and chromosomal microarray analysis (CMA) were recruited in this study."
+        },
+        {
+          "src": "S6",
+          "quote": "We used whole-genome sequencing (WGS) technology to sequence the peripheral blood of the three families."
+        }
+      ]
+    },
+    {
+      "text": "Some features, like the classic small fifth fingernail, may be very subtle or missing.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The classic phenotype of CSS with hypoplastic distal phalanges and nails of the fifth fingers, the most distinct and objective of the classic features of CSS, is not always seen."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is a related condition caused by changes in the same group of genes.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Mutations in the BAF (SWI/SNF)-complex subunits (SMARCA4, SMARCE1, SMARCB1, SMARCA2, ARID1B, and ARID1A) have been shown to cause not only CSS, but also related disorders including Nicolaides-Baraitser (MIM 601358) syndrome and ARID1B-intellectual disability syndrome (MIM 614562)."
+        }
+      ],
+      "name": "Nicolaides-Baraitser syndrome"
+    },
+    {
+      "text": "This is a related condition caused by changes in the same group of genes, but without the classic physical features like the small fifth fingernail.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Mutations in the BAF (SWI/SNF)-complex subunits (SMARCA4, SMARCE1, SMARCB1, SMARCA2, ARID1B, and ARID1A) have been shown to cause not only CSS, but also related disorders including Nicolaides-Baraitser (MIM 601358) syndrome and ARID1B-intellectual disability syndrome (MIM 614562)."
+        },
+        {
+          "src": "S3",
+          "quote": "We propose that changes in the BAF complex may represent a spectrum of disorders, including both ARID1B-related nonsyndromic intellectual disability (ARID1B-ID) and CSS with classic physical features."
+        }
+      ],
+      "name": "ARID1B-intellectual disability syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Antiseizure medicines: These are used to control seizures in people who have them. In one study, all but one patient had their seizures controlled with these medicines.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "In all but one patient, seizures were controlled on antiseizure medications (ASMs)."
+        }
+      ],
+      "name": "Antiseizure medications",
+      "use": "To control seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Feeding support: Some people need help with feeding, which may include a tube through the stomach (gastrostomy tube) to help them get enough food and drink.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "She had feeding intolerance and underwent a Nissen Gastrostomy tube placement at 4 mo of age."
+        }
+      ],
+      "name": "Gastrostomy tube",
+      "use": "To help with feeding",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Some people need surgery to fix a heart defect, such as a hole in the heart or a problem with the aorta.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At 3 mo of age she underwent aortic arch hypoplasia repair with ventricular septal defect closure."
+        }
+      ],
+      "name": "Heart surgery",
+      "use": "To fix a heart defect",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If a person has a hole in the diaphragm, they may need surgery to fix it.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "She required significant respiratory and inotropic support postbirth but was able to undergo CDH repair on day of life (DOL) 5."
+        }
+      ],
+      "name": "Diaphragm repair",
+      "use": "To fix a hole in the diaphragm",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Eye treatment: People with glaucoma may need early treatment to improve their visual outcome.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "As early treatment may improve the visual outcome of patients with glaucoma, we suggest that patients with Coffin-Siris syndrome should receive specific ophthalmological screening."
+        }
+      ],
+      "name": "Glaucoma treatment",
+      "use": "To improve visual outcome",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Coffin-Siris syndrome is inherited in an autosomal dominant way. In some cases, the change is new in the child and not present in the parents.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Inheritance is autosomal dominant."
+        },
+        {
+          "src": "S8",
+          "quote": "The variant had occurred de novo."
+        }
+      ],
+      "q": "Is this a new change in my child?"
+    },
+    {
+      "text": "The condition is described as autosomal dominant.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "What is the chance of my next child having this?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with Coffin-Siris syndrome have developmental delay and intellectual disability, though the degree can vary. Some may have specific learning difficulties, like with maths or memory.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Varying degrees of developmental and intellectual delay are universal."
+        },
+        {
+          "src": "S14",
+          "quote": "The patient demonstrated normal intelligence and adaptive functioning, with specific deficits in arithmetic and selective difficulties in verbal learning and long-term memory."
+        }
+      ],
+      "title": "School and learning"
+    },
+    {
+      "text": "Some people have behavioural problems, such as being aggressive or having autistic-like behaviour.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Aggressive behavior: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Autistic behavior: Occasional (29-5%)."
+        }
+      ],
+      "title": "Behaviour"
+    },
+    {
+      "text": "Feeding difficulties are very common. A tube through the stomach may be used to help with feeding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties: Very frequent (99-80%)."
+        },
+        {
+          "src": "S4",
+          "quote": "She had feeding intolerance and underwent a Nissen Gastrostomy tube placement at 4 mo of age."
+        }
+      ],
+      "title": "Feeding and eating"
+    },
+    {
+      "text": "Regular checks are important to monitor for medical issues.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In addition, we offer surveillance and management recommendations based on the medical issues encountered in this cohort to help guide physicians and patients' families."
+        }
+      ],
+      "title": "Health checks"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the condition always severe?",
+      "a": {
+        "text": "Some sources say that developmental delay and intellectual disability are universal and usually moderate to severe.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Coffin-Siris syndrome (OMIM#135900) is a multiple congenital anomaly syndrome classically characterized by hypo- or aplasia of the fifth digit nails or phalanges, as well as coarse facial features, sparse scalp hair, and moderate to severe cognitive and/or developmental delay."
+          },
+          {
+            "src": "S3",
+            "quote": "Varying degrees of developmental and intellectual delay are universal."
+          }
+        ]
+      },
+      "b": {
+        "text": "One report describes a person with a SMARCB1 change who had normal intelligence and only mild learning difficulties.",
+        "evidence": [
+          {
+            "src": "S14",
+            "quote": "The patient demonstrated normal intelligence and adaptive functioning, with specific deficits in arithmetic and selective difficulties in verbal learning and long-term memory."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the chance that this is a new change in my child?",
+        "What tests do we need to confirm the diagnosis?",
+        "Who can help us understand what this means for our child's future?"
+      ]
+    },
+    {
+      "when": "When planning care",
+      "qs": [
+        "What health checks does my child need, and how often?",
+        "Who should we see to check for heart, kidney, or eye problems?",
+        "What kind of support can my child get at school?"
+      ]
+    },
+    {
+      "when": "When thinking about the family",
+      "qs": [
+        "What is the chance of my next child having this condition?",
+        "Should my partner or I have any genetic tests?",
+        "Is there a support group for families with Coffin-Siris syndrome?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known why some people with the same gene change have very different symptoms. Some have normal intelligence.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Our case suggests avenues for future research to identify specific modifiers of phenotypic expression to explain variability in intellect among patients and pinpoint potential targets for gene therapy."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known why some people with Coffin-Siris syndrome develop liver cancer. More research is needed to understand the role of the ARID1A gene in this.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The role of ARID1A in the pathogenesis and outcome of hepatoblastoma deserves further investigation."
+        }
+      ]
+    }
+  ]
+}

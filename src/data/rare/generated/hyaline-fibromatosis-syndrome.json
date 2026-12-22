@@ -1,0 +1,569 @@
+{
+  "orpha": "498474",
+  "slug": "hyaline-fibromatosis-syndrome",
+  "name": "Hyaline fibromatosis syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:498474",
+      "url": "https://www.orpha.net/en/disease/detail/498474",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Albusta 2023: Multisystemic Manifestations of Hyaline Fibromatosis Syndrome: Implications for Diagnosis and Management",
+      "url": "https://doi.org/10.7759/cureus.47250",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Casas-Alba 2018: Hyaline fibromatosis syndrome: Clinical update and phenotype-genotype correlations",
+      "url": "https://doi.org/10.1002/humu.23638",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Knežević 2020: Gingival Hypertrophy in a Child with Hyaline Fibromatosis Syndrome",
+      "url": "https://doi.org/10.15644/asc54/1/8",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Hyaline fibromatosis syndrome is a rare genetic condition. It happens when abnormal material builds up in the skin, soft tissues, and bones. Signs may be present at birth or show up in early childhood. Stiff joints are usually the first and most common symptom.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Hyaline fibromatosis syndrome (HFS) is a rare autosomal recessive disorder characterized by the deposition of hyaline material in the skin, soft tissues, and bones."
+      },
+      {
+        "src": "S6",
+        "quote": "The first signs may be present at birth or appear during infancy, and joint stiffness is the first, most common, symptom."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hyaline fibromatosis syndrome (HFS) is a rare condition that affects the body’s connective tissue. It is passed down in an autosomal recessive way, which means a child needs two changed copies of the ANTXR2 gene to be affected. The condition was once split into two names: infantile systemic hyalinosis and juvenile hyaline fibromatosis. It is now seen as one range of the same disease. A build-up of hyaline material can occur in the skin, soft tissues, and bones.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hyaline fibromatosis syndrome (HFS) is the unifying term for infantile systemic hyalinosis and juvenile hyaline fibromatosis. HFS is a rare autosomal recessive disorder of the connective tissue caused by mutations in the gene for anthrax toxin receptor-2 (ANTXR2)."
+        },
+        {
+          "src": "S3",
+          "quote": "Hyaline fibromatosis syndrome (HFS) is a rare autosomal recessive disorder characterized by the deposition of hyaline material in the skin, soft tissues, and bones."
+        }
+      ]
+    },
+    {
+      "text": "The ANTXR2 gene sits on chromosome 4q21.21. It makes a protein that helps move collagen fibres and other parts of the extracellular matrix. When the gene is changed, this movement can be disrupted, and hyaline material can build up in different tissues. The type and position of the change often affect how severe the disease is. Missense changes in exons 1 to 12, and changes that create an early stop signal, are linked to the severe form. Missense changes in exons 13 to 17 are linked to the mild form.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The ANTXR2 gene, also known as the capillary morphogenesis gene 2 (CMG2), is located in chromosome 4q21.21 and encodes a transmembrane protein called anthrax toxin receptor 2. The protein is involved in the transportation of collagen fibers and other extracellular matrix components."
+        },
+        {
+          "src": "S4",
+          "quote": "This review provides evidence to reinforce the previous hypothesis that missense mutations in exons 1-12 and mutations leading to a premature stop codon lead to the severe form of the disease, while missense pathogenic variants in exons 13-17 lead to the mild form of the disease."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on clinical presentation and confirmed by genetic testing. Skin biopsy can show diffuse deposition of eosinophilic material in the dermis and subcutaneous tissues. A multidisciplinary team approach is recommended for management.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of HFS is based on clinical presentation and confirmed by genetic testing."
+        },
+        {
+          "src": "S3",
+          "quote": "Accordingly, a skin biopsy was performed, which showed diffuse deposition of eosinophilic material in the dermis and subcutaneous tissues, consistent with hyaline fibromatosis."
+        },
+        {
+          "src": "S4",
+          "quote": "Multidisciplinary team approach is recommended."
+        }
+      ]
+    },
+    {
+      "text": "Management is mainly supportive and focuses on managing symptoms through physiotherapy, nutritional support, regular dental care, and psychosocial support.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The management of HFS is mainly supportive, and there is no cure for this disorder."
+        },
+        {
+          "src": "S3",
+          "quote": "The treatment focuses on managing the symptoms through physiotherapy, analgesics, nutritional support, regular dental care, and psychosocial support."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Fewer than 1 in 1,000,000 people worldwide have this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is inherited in an autosomal recessive manner and is believed to be caused by mutations in the anthrax toxin receptor 2 (ANTXR2) gene."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Most common symptoms",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most common symptoms of HFS are skin lesions, joint contractures, and bone deformities."
+        }
+      ],
+      "value": "Skin lesions, joint contractures, bone deformities"
+    },
+    {
+      "text": "Cure",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The management of HFS is mainly supportive, and there is no cure for this disorder."
+        }
+      ],
+      "value": "No cure"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "It is thought that mutations in the ANTXR2 gene disrupt the transportation of extracellular matrix components.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "it is thought that mutations in this gene disrupt the transportation of extracellular matrix components, leading to the deposition of hyaline material in various tissues and organs."
+        }
+      ]
+    },
+    {
+      "text": "This leads to the deposition of hyaline material in various tissues and organs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "it is thought that mutations in this gene disrupt the transportation of extracellular matrix components, leading to the deposition of hyaline material in various tissues and organs."
+        }
+      ]
+    },
+    {
+      "text": "People with HFS often have skin lesions, joint contractures, and bone deformities.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most common symptoms of HFS are skin lesions, joint contractures, and bone deformities."
+        }
+      ]
+    },
+    {
+      "text": "A main reason for poor nutrient absorption is that hyaline material builds up in the gut.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "One of the primary causes is malabsorption, which in turn is due to the accumulation of hyaline material in the gastrointestinal tract."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In newborns and babies, the first signs may be there at birth or show up during infancy. Joint stiffness is usually the first and most common symptom. In severe cases, even light handling can cause extreme pain.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The first signs may be present at birth or appear during infancy, and joint stiffness is the first, most common, symptom."
+        },
+        {
+          "src": "S4",
+          "quote": "Extreme pain at minimal handling in a newborn is the presentation pattern most frequently seen in grade 4 patients (life-limiting disease)."
+        }
+      ],
+      "age": "Neonatal/Infancy",
+      "title": "Neonatal/Infancy"
+    },
+    {
+      "text": "Joint contractures, hyperpigmented macules over bony prominences, and gingival hypertrophy may develop. Subcutaneous growths may appear.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Other manifestations include joint contractures, hyperpigmented macules over bony prominences of the joints, and gingival hypertrophy."
+        },
+        {
+          "src": "S6",
+          "quote": "The symptom that raises suspicion of HFS is present later, along with subcutaneous growths."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "The disease may progress to involve internal organs, leading to enteropathy with extensive protein loss, chronic diarrhea, and frequent infections.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The progression of the disease includes enteropathy with extensive protein loss, chronic diarrhea and frequent infections."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "On the skin, firm lumps can appear on the face, scalp, trunk, and limbs. These skin problems can break open, become infected, and leave scars or disfigurement. Darker patches of skin over bony areas are also a manifestation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Skin lesions in HFS usually constitute firm nodules that appear on the face, scalp, trunk, and extremities. The skin lesions can also ulcerate and become infected, leading to scarring and disfigurement."
+        },
+        {
+          "src": "S6",
+          "quote": "Other manifestations include joint contractures, hyperpigmented macules over bony prominences of the joints, and gingival hypertrophy."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "In the joints, painful stiffness and contractures can occur. These usually affect the elbows, knees, and ankles. They can cause pain, stiffness, and reduced movement.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Joint contractures in HFS usually involve the elbows, knees, and ankles, which can lead to pain, stiffness, and limited mobility."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "In the bones, deformities can affect different bones in the body. This can lead to malformation and abnormal growth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Bone deformities in HFS can affect various bones in the body, resulting in malformation and abnormal growth."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "In one child, severe gum overgrowth made eating and speaking difficult.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We present a case of a five-year-old girl with severe gingival hypertrophy that caused difficulties in eating and speaking."
+        }
+      ],
+      "part": "Mouth",
+      "name": "Mouth"
+    },
+    {
+      "text": "In the gut, a build-up of hyaline material can make the intestinal walls thicker and more fibrous. This can stop the body from absorbing nutrients properly. It can lead to malabsorption and chronic diarrhoea.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hyaline material can lead to thickening and fibrosis of the intestinal walls, which can impair the absorption of nutrients from the diet."
+        },
+        {
+          "src": "S6",
+          "quote": "The progression of the disease includes enteropathy with extensive protein loss, chronic diarrhea and frequent infections."
+        }
+      ],
+      "part": "Gastrointestinal tract",
+      "name": "Gastrointestinal tract"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on clinical presentation and confirmed by genetic testing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of HFS is based on clinical presentation and confirmed by genetic testing."
+        }
+      ]
+    },
+    {
+      "text": "A skin biopsy can show a widespread build-up of eosinophilic material in the dermis and the tissue under the skin. This finding is consistent with hyaline fibromatosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Accordingly, a skin biopsy was performed, which showed diffuse deposition of eosinophilic material in the dermis and subcutaneous tissues, consistent with hyaline fibromatosis."
+        }
+      ]
+    },
+    {
+      "text": "Doctors may confuse this condition with Farber disease, I-cell disease (also called mucolipidosis II), Pseudo-Hurler polydistrophy (also called mucolipidosis IIIa), or lipoid proteinosis of Urbach and Wiethe.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pathological differential diagnosis includes Farber disease, I-cell disease (mucolipidosis II), Pseudo-Hurler polydistrophy (mucolipidosis IIIa) and lipoid proteinosis of Urbach and Wiethe."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Farber disease",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pathological differential diagnosis includes Farber disease, I-cell disease (mucolipidosis II), Pseudo-Hurler polydistrophy (mucolipidosis IIIa) and lipoid proteinosis of Urbach and Wiethe."
+        }
+      ],
+      "name": "Farber disease"
+    },
+    {
+      "text": "I-cell disease (mucolipidosis II)",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pathological differential diagnosis includes Farber disease, I-cell disease (mucolipidosis II), Pseudo-Hurler polydistrophy (mucolipidosis IIIa) and lipoid proteinosis of Urbach and Wiethe."
+        }
+      ],
+      "name": "I-cell disease (mucolipidosis II)"
+    },
+    {
+      "text": "Pseudo-Hurler polydistrophy (mucolipidosis IIIa)",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pathological differential diagnosis includes Farber disease, I-cell disease (mucolipidosis II), Pseudo-Hurler polydistrophy (mucolipidosis IIIa) and lipoid proteinosis of Urbach and Wiethe."
+        }
+      ],
+      "name": "Pseudo-Hurler polydistrophy (mucolipidosis IIIa)"
+    },
+    {
+      "text": "Lipoid proteinosis of Urbach and Wiethe",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pathological differential diagnosis includes Farber disease, I-cell disease (mucolipidosis II), Pseudo-Hurler polydistrophy (mucolipidosis IIIa) and lipoid proteinosis of Urbach and Wiethe."
+        }
+      ],
+      "name": "Lipoid proteinosis of Urbach and Wiethe"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Physiotherapy aims to improve joint mobility and muscle strength.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Joint contractures are mainly managed with physiotherapy, with the aim of improving joint mobility and muscle strength."
+        }
+      ],
+      "name": "Physiotherapy",
+      "use": "To improve joint mobility and muscle strength",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Nutritional support, including specialized formulas and albumin infusions, was given to help the child gain weight.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Our patient was referred to a pediatric gastroenterologist and nutritionist, both of whom provided him with extensive nutritional support whereby he was given elemental formula and multiple albumin infusions to correct his low albumin levels."
+        },
+        {
+          "src": "S3",
+          "quote": "After extensive nutritional support and multiple albumin infusions, the patient was able to gain weight"
+        }
+      ],
+      "name": "Nutritional support",
+      "use": "To manage faltering growth",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Regular dental care was used to manage gum overgrowth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Gingival hypertrophy was managed with regular dental care."
+        }
+      ],
+      "name": "Regular dental care",
+      "use": "To manage gingival hypertrophy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Intralesional corticosteroid therapy significantly decreased the size of skin nodules.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "He also received intralesional corticosteroid therapy, which significantly decreased the size of the skin nodules."
+        }
+      ],
+      "name": "Intralesional corticosteroid therapy",
+      "use": "To decrease the size of skin nodules",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical excision is used to remove skin nodules, though some studies have reported recurrence after the procedure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Skin nodules were traditionally managed with surgical excision, although some studies have reported a recurrence of nodules post-surgical excision."
+        }
+      ],
+      "name": "Surgical excision",
+      "use": "To remove skin nodules",
+      "watch": "Recurrence of nodules post-surgical excision",
+      "standing": "In use"
+    },
+    {
+      "text": "Gingivectomy with electrocautery was performed under general endotracheal anesthesia, resulting in a satisfactory postoperative appearance with healthy deciduous teeth.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "due to the functional impairments, a gingivectomy with electrocautery was performed, in general endotracheal anesthesia, resulting in satisfactory postoperative appearance, with healthy deciduous teeth"
+        }
+      ],
+      "name": "Gingivectomy",
+      "use": "To manage gingival hypertrophy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Some studies have said penicillamine can help stiff joints. But there is not enough evidence to show it works well.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Some studies have reported the use of penicillamine to improve joint contractures. Nonetheless, data on its effectiveness remains limited."
+        }
+      ],
+      "name": "Penicillamine",
+      "use": "To improve joint contractures",
+      "watch": "Data on its effectiveness remains limited",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is passed down when a child gets a faulty gene from both parents. Doctors think changes in the ANTXR2 gene cause it.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is inherited in an autosomal recessive manner and is believed to be caused by mutations in the anthrax toxin receptor 2 (ANTXR2) gene."
+        }
+      ],
+      "q": "How is HFS inherited?"
+    },
+    {
+      "text": "A genetic counsellor can give more information about how the condition is inherited and the risk for future children.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The parents were referred to a genetic counselor who provided them with more information regarding the pattern of inheritance and the risk of having another child with HFS."
+        }
+      ],
+      "q": "What is the risk of having another child with HFS?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Caring for a baby or young child with a complex medical condition can be stressful and challenging. This can affect the mental health and well-being of parents and caregivers. Support groups, counselling, and respite care can help reduce the burden on caregivers and improve the family’s overall quality of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The stress and challenges associated with caring for an infant or young child with a complex medical condition can have a significant impact on the mental health and well-being of parents and caregivers. Access to support groups, counseling, and respite care can help reduce caregiver burden and improve the overall quality of life for families affected by HFS."
+        }
+      ],
+      "title": "Mental health and caregiver support"
+    },
+    {
+      "text": "In one child, severe gum overgrowth caused difficulties in eating and speaking.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We present a case of a five-year-old girl with severe gingival hypertrophy that caused difficulties in eating and speaking."
+        }
+      ],
+      "title": "Eating and speaking"
+    },
+    {
+      "text": "Joint contractures can lead to pain, stiffness, and limited mobility.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Joint contractures in HFS usually involve the elbows, knees, and ankles, which can lead to pain, stiffness, and limited mobility."
+        }
+      ],
+      "title": "Mobility and physical activity"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis of HFS?",
+        "What does the genetic testing show about the specific mutation?",
+        "How will the diagnosis affect the management plan?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the goals of physiotherapy for my child?",
+        "How often will my child need dental care for gingival hypertrophy?",
+        "What are the risks and benefits of surgical excision for skin nodules?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the risk of having another child with HFS?",
+        "Can my other children be tested for the ANTXR2 mutation?",
+        "What support is available for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact role of ANTXR2 in causing HFS is not fully understood. It is thought that changes in this gene disrupt the movement of extracellular matrix components, which leads to a build-up of hyaline material in various tissues and organs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The role of ANTXR2 in the pathogenesis of HFS is not fully understood, but it is thought that mutations in this gene disrupt the transportation of extracellular matrix components, leading to the deposition of hyaline material in various tissues and organs."
+        }
+      ]
+    },
+    {
+      "text": "The best type, frequency, and length of physiotherapy are not well established. More research is needed to see how effective different physiotherapy approaches are in HFS.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, the optimal type, frequency, and duration of physiotherapy interventions are not well established, and further research is needed to evaluate the effectiveness of different physiotherapy interventions in HFS."
+        }
+      ]
+    },
+    {
+      "text": "We do not yet fully know what this glassy material is made of or where it comes from. Some studies suggest that a change in the ANTXR2 gene, which causes a receptor not to work properly, can make the body's outside-cell material less stable and harder to control.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Although the composition and origin of the hyaline substance is not yet fully known, some studies indicate that mutation of the ANTXR2 gene, due to receptor dysfunction, leads to destabilization and dysregulation of extracellular matrix components."
+        }
+      ]
+    }
+  ]
+}

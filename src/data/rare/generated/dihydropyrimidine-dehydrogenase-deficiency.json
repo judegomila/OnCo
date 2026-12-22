@@ -1,0 +1,501 @@
+{
+  "orpha": "1675",
+  "slug": "dihydropyrimidine-dehydrogenase-deficiency",
+  "name": "Dihydropyrimidine dehydrogenase deficiency",
+  "synonyms": [
+    "Familial pyrimidinemia"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1675",
+      "url": "https://www.orpha.net/en/disease/detail/1675",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Etienne-Grimaldi 2023: Current diagnostic and clinical issues of screening for dihydropyrimidine dehydrogenase deficiency",
+      "url": "https://doi.org/10.1016/j.ejca.2022.11.028",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Diasio 2022: Testing for Dihydropyrimidine Dehydrogenase Deficiency to Individualize 5-Fluorouracil Therapy",
+      "url": "https://doi.org/10.3390/cancers14133207",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "White 2022: Dihydropyrimidine Dehydrogenase Deficiency and Implementation of Upfront DPYD Genotyping",
+      "url": "https://doi.org/10.1002/cpt.2667",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Hagiwara 2022: Severe Gastrointestinal Disorder Due to Capecitabine Associated with Dihydropyrimidine Dehydrogenase Deficiency: A Case Report and Literature Review",
+      "url": "https://doi.org/10.2169/internalmedicine.8636-21",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Authors 2025: Dihydropyrimidine Dehydrogenase Deficiency Testing for Patients Treated With 5-Fluorouracil and Capecitabine: Health Technologies, Health Systems",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42127236/",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Dihydropyrimidine dehydrogenase deficiency is a rare inherited condition in which the body cannot break down certain chemicals called pyrimidines. It can cause developmental problems and seizures in some children, and it makes certain cancer drugs very dangerous.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Dihydropyrimidine dehydrogenase deficiency. ORPHA:1675. Also called: Familial pyrimidinemia."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S1",
+        "quote": "Seizure: Frequent (79-30%). Global developmental delay: Frequent (79-30%)."
+      },
+      {
+        "src": "S3",
+        "quote": "Fluoropyrimidine drugs (FP) are the backbone of many chemotherapy protocols for treating solid tumours. The rate-limiting step of fluoropyrimidine catabolism is dihydropyrimidine dehydrogenase (DPD), and deficiency in DPD activity can result in severe and even fatal toxicity."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Dihydropyrimidine dehydrogenase (DPD) is an enzyme that breaks down pyrimidines, including uracil and thymine, and is also responsible for breaking down fluoropyrimidine chemotherapy drugs.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Dihydropyrimidine dehydrogenase (DPD) is the first rate-determining enzyme in the catabolism of pyrimidine bases uracil and thymine and is also known as an important enzyme that catalyzes the metabolic degradation of FPs."
+        },
+        {
+          "src": "S4",
+          "quote": "DPD is the initial and rate-defining step of the uracil catabolism pathway, which also converts 5-FU to inactive metabolites."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern, meaning a child must inherit two copies of the affected gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S6",
+          "quote": "It is known that the DPD gene is inherited in an autosomal recessive manner, so it may be worthwhile to measure DPD activity in close relatives when FP anticancer drugs are used."
+        }
+      ]
+    },
+    {
+      "text": "In children, the condition can present with developmental delay, seizures, and characteristic facial features.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Open mouth: Occasional (29-5%). High palate: Occasional (29-5%). Microcephaly: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be made through genetic testing for variants in the DPYD gene or by measuring DPD enzyme activity in blood cells. Genetic testing is becoming more common, but its accuracy can vary depending on a person's ancestry.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genotype-based approaches to identify DPD deficiency are becoming more common and offer potential advantages over phenotypic tests, including high diagnostic accuracy with results that are not influenced by environmental factors or methodological differences in sample handling and processing."
+        },
+        {
+          "src": "S4",
+          "quote": "Unfortunately, targeted genetic tests likely have extremely limited utility in individuals with non-European ancestry, where the four well-studied risk variants are exceedingly uncommon and other variants predominate."
+        },
+        {
+          "src": "S4",
+          "quote": "To measure DPD activity, PBMC lysates are incubated with labeled 5-FU, and degradation products are separated and measured using HPLC and a radio-isotope detector or mass spectrometry, depending on the type of label used."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "A major risk with cancer treatment",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fluoropyrimidine drugs (FP) are the backbone of many chemotherapy protocols for treating solid tumours. The rate-limiting step of fluoropyrimidine catabolism is dihydropyrimidine dehydrogenase (DPD), and deficiency in DPD activity can result in severe and even fatal toxicity."
+        }
+      ],
+      "value": "Severe toxicity from chemotherapy"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the DPYD gene can mean the body makes less of the DPD enzyme. This can lead to very serious side effects. These can be so bad that a person needs hospital care, intensive care, or can even be fatal.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "DPYD variant genotypes can result in decreased DPD production, leading to the development of severe toxicities resulting in hospitalization, intensive care admission, and even death."
+        }
+      ]
+    },
+    {
+      "text": "DPD is the first and most important step in breaking down uracil. It also turns the cancer drug 5-FU into inactive forms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "DPD is the initial and rate-defining step of the uracil catabolism pathway, which also converts 5-FU to inactive metabolites."
+        }
+      ]
+    },
+    {
+      "text": "If DPD activity is low, a person can have very serious side effects from cancer drugs. These can even be fatal.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fluoropyrimidine drugs (FP) are the backbone of many chemotherapy protocols for treating solid tumours. The rate-limiting step of fluoropyrimidine catabolism is dihydropyrimidine dehydrogenase (DPD), and deficiency in DPD activity can result in severe and even fatal toxicity."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In infancy, some children may be floppy or have feeding difficulties.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Floppy infant: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Occasional (29-5%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early signs"
+    },
+    {
+      "text": "In childhood, seizures and learning difficulties may become apparent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Frequent (79-30%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Development and seizures"
+    },
+    {
+      "text": "This condition can affect people of any age. If DPD activity is low, a person is at risk of very serious side effects from fluoropyrimidine chemotherapy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S3",
+          "quote": "Fluoropyrimidine drugs (FP) are the backbone of many chemotherapy protocols for treating solid tumours. The rate-limiting step of fluoropyrimidine catabolism is dihydropyrimidine dehydrogenase (DPD), and deficiency in DPD activity can result in severe and even fatal toxicity."
+        }
+      ],
+      "age": "All ages",
+      "title": "Risk with cancer treatment"
+    }
+  ],
+  "body": [
+    {
+      "text": "Developmental delay and seizures are common. Some children may have a smaller or larger head size.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Macrocephaly: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "Some people have characteristic facial features, such as a high palate, wide-set eyes, or a short neck.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "High palate: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertelorism: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short neck: Occasional (29-5%)."
+        }
+      ],
+      "part": "Face and head",
+      "name": "Face and head"
+    },
+    {
+      "text": "Problems with the eyes, such as crossed eyes or nearsightedness, can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Strabismus: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myopia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The first signs are often gut problems. These happened in 75% of cases. They tended to appear before blood-related side effects.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The main initial symptoms were gastrointestinal toxicities, accounting for 75% of the cases, which tended to appear earlier than hematologic toxicities."
+        }
+      ],
+      "part": "Gut",
+      "name": "Gut"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Several countries recommend testing for DPD deficiency before treatment. This can be done by genetic testing or by measuring enzyme activity. Doses are then adjusted to reduce bad reactions.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Pretreatment DPD deficiency testing, via genotyping, or phenotyping, followed by dose adjustments is recommended in several countries to reduce adverse drug reactions."
+        }
+      ],
+      "organ": "Blood",
+      "test": "DPD deficiency testing",
+      "who": "People about to receive fluoropyrimidine chemotherapy",
+      "start": "Before treatment",
+      "repeat": "Before treatment"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Genetic testing to find DPD deficiency is becoming more common. It has some advantages over tests that measure enzyme activity. It is very accurate. Results are not affected by outside factors or how the sample is handled.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genotype-based approaches to identify DPD deficiency are becoming more common and offer potential advantages over phenotypic tests, including high diagnostic accuracy with results that are not influenced by environmental factors or methodological differences in sample handling and processing."
+        }
+      ]
+    },
+    {
+      "text": "There are good methods for measuring DPD activity in blood cells. But the test is technical and takes time. This means it is mostly used in research.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Despite well-established methods for measuring DPD activity in PBMCs, the technical and time-consuming nature of the assay limits its use to primarily the research setting."
+        }
+      ]
+    },
+    {
+      "text": "Genetic tests may miss some people, especially those who are not of European ancestry, because the common gene changes tested for are rare in other groups.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Unfortunately, targeted genetic tests likely have extremely limited utility in individuals with non-European ancestry, where the four well-studied risk variants are exceedingly uncommon and other variants predominate."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "DPD deficiency was suspected because the person had many severe side effects from capecitabine early on. It was confirmed by finding a low DPD activity level in blood cells.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "DPD deficiency was suspected because he developed many severe adverse events of capecitabine early and was finally confirmed based on the finding of a low DPD activity level in peripheral blood mononuclear cells."
+        }
+      ],
+      "name": "Other chemotherapy side effects"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Several countries recommend testing for DPD deficiency before treatment. This is followed by dose adjustments to reduce bad reactions.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Pretreatment DPD deficiency testing, via genotyping, or phenotyping, followed by dose adjustments is recommended in several countries to reduce adverse drug reactions."
+        }
+      ],
+      "name": "Dose adjustment of chemotherapy",
+      "use": "To reduce the risk of severe reactions in people with DPD deficiency",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If a person with DPD deficiency has a severe reaction to a fluoropyrimidine drug, the drug must be stopped immediately.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "in patients with DPD deficiency who present with early severe adverse events, such as hematologic and gastrointestinal toxicities, it is important to discontinue FP and prevent their aggravation."
+        }
+      ],
+      "name": "Stopping the cancer drug",
+      "use": "To prevent a severe reaction from getting worse",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is passed down in an autosomal recessive way. This means both parents must carry a change in the DPYD gene for their child to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S6",
+          "quote": "It is known that the DPD gene is inherited in an autosomal recessive manner, so it may be worthwhile to measure DPD activity in close relatives when FP anticancer drugs are used."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "This condition is inherited in an autosomal recessive way. This means both parents must carry a change in the DPYD gene for their child to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S6",
+          "quote": "It is known that the DPD gene is inherited in an autosomal recessive manner, so it may be worthwhile to measure DPD activity in close relatives when FP anticancer drugs are used."
+        }
+      ],
+      "q": "What are the chances for my other children?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The DPD gene is inherited in an autosomal recessive way. It may be worth measuring DPD activity in close relatives if they are given fluoropyrimidine cancer drugs.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is known that the DPD gene is inherited in an autosomal recessive manner, so it may be worthwhile to measure DPD activity in close relatives when FP anticancer drugs are used."
+        }
+      ],
+      "title": "Telling your healthcare team"
+    },
+    {
+      "text": "DPD plays a central role in how the body handles 5-FU and the risk of toxicity. This is shown by drug interactions between 5-FU and antiviral uracil nucleoside analogs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The central role of DPD in determining 5-FU exposure and toxicity risk is further exemplified by the drug–drug interactions noted between 5-FU and antiviral uracil nucleoside analogs."
+        }
+      ],
+      "title": "Other medicines"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What tests were done to find out my child has this condition?",
+        "What does the result of the genetic test mean for my child's health?",
+        "Could my child's symptoms be caused by something else?"
+      ]
+    },
+    {
+      "when": "About treatment and safety",
+      "qs": [
+        "What medicines should my child avoid because of this condition?",
+        "What should we do if my child has a bad reaction to a medicine?",
+        "Does my child need any special check-ups?"
+      ]
+    },
+    {
+      "when": "About the family",
+      "qs": [
+        "Should my other children be tested for this condition?",
+        "What are the chances of my next child having this condition?",
+        "Can I be tested to see if I am a carrier?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known how common this condition is in the world.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how well genetic tests work for people from diverse ethnic origins.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "This raises uncertainties about the transferability of the safety and effectiveness of these approaches to patients from diverse ethnic origins."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether a person's gut function will fully recover after a severe reaction to a fluoropyrimidine drug.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "However, it remains unclear whether or not the gastrointestinal function would improve."
+        }
+      ]
+    }
+  ]
+}

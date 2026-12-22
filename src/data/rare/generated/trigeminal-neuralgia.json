@@ -1,0 +1,703 @@
+{
+  "orpha": "221091",
+  "slug": "trigeminal-neuralgia",
+  "name": "Trigeminal neuralgia",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:221091",
+      "url": "https://www.orpha.net/en/disease/detail/221091",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bendtsen 2019: European Academy of Neurology guideline on trigeminal neuralgia",
+      "url": "https://doi.org/10.1111/ene.13950",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Cruccu 2008: AAN-EFNS guidelines on trigeminal neuralgia management",
+      "url": "https://doi.org/10.1111/j.1468-1331.2008.02185.x",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Bendtsen 2020: Advances in diagnosis, classification, pathophysiology, and management of trigeminal neuralgia",
+      "url": "https://doi.org/10.1016/s1474-4422(20)30233-7",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Zakrzewska 2011: Trigeminal neuralgia: the diagnosis and management of this excruciating and poorly understood facial pain",
+      "url": "https://doi.org/10.1136/pgmj.2009.080473",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Zakrzewska 1989: Oxcarbazepine: a new drug in the management of intractable trigeminal neuralgia",
+      "url": "https://doi.org/10.1136/jnnp.52.4.472",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Maarbjerg 2017: Trigeminal neuralgia - diagnosis and treatment",
+      "url": "https://doi.org/10.1177/0333102416687280",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Cruccu 2016: Trigeminal neuralgia: New classification and diagnostic grading for practice and research",
+      "url": "https://doi.org/10.1212/wnl.0000000000002840",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Gambeta 2020: Trigeminal neuralgia: An overview from pathophysiology to pharmacological treatments",
+      "url": "https://doi.org/10.1177/1744806920901890",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Tuleasca 2019: Stereotactic radiosurgery for trigeminal neuralgia: a systematic review",
+      "url": "https://doi.org/10.3171/2017.9.jns17545",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "De 2016: Prevalence of trigeminal neuralgia: A systematic review",
+      "url": "https://doi.org/10.1016/j.adaj.2016.02.014",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Fromm 1984: Baclofen in the treatment of trigeminal neuralgia: double-blind study and long-term follow-up",
+      "url": "https://doi.org/10.1002/ana.410150306",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Wu 2012: Botulinum toxin type A for the treatment of trigeminal neuralgia: results from a randomized, double-blind, placebo-controlled trial",
+      "url": "https://doi.org/10.1177/0333102412441721",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Régis 2016: Long-term safety and efficacy of Gamma Knife surgery in classical trigeminal neuralgia: a 497-patient historical cohort study",
+      "url": "https://doi.org/10.3171/2015.2.jns142144",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Kondziolka 1998: Gamma knife radiosurgery for trigeminal neuralgia: results and expectations",
+      "url": "https://doi.org/10.1001/archneur.55.12.1524",
+      "kind": "study"
+    },
+    "S37": {
+      "label": "NCT07453511: Identification of Possible Trigeminal Neuralgia",
+      "url": "https://clinicaltrials.gov/study/NCT07453511",
+      "kind": "trial"
+    },
+    "S55": {
+      "label": "FDA label: Carbamazepine",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00aa4948-6ff6-48ed-9e45-ecbb7a65452c",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Trigeminal neuralgia is a nerve condition that causes sudden, severe, stabbing pain in the face. It is not inherited and usually affects one side of the face, often triggered by light touch, chewing, or talking.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Trigeminal neuralgia is a very painful neurological condition with severe, stimulus-evoked, short-lasting stabbing pain attacks in the face."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Not applicable."
+      },
+      {
+        "src": "S10",
+        "quote": "Painful symptoms associated with TN are virtually always unilateral."
+      },
+      {
+        "src": "S11",
+        "quote": "Examples of stimuli that trigger attacks of pain include a slight touch of the face, tooth brushing, and activation of the masticatory and facial muscles during speech and feeding."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Trigeminal neuralgia is a neurological condition causing severe, brief, stabbing facial pain. It is classified into three types: classical (caused by a blood vessel pressing on the nerve), secondary (caused by another condition), and idiopathic (no visible cause).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Trigeminal neuralgia is a very painful neurological condition with severe, stimulus-evoked, short-lasting stabbing pain attacks in the face."
+        },
+        {
+          "src": "S2",
+          "quote": "The use of the most recent classification system is recommended, which diagnoses TN as primary TN, either classical or idiopathic depending on the degree of neurovascular contact, or as secondary TN caused by pathology other than neurovascular contact."
+        },
+        {
+          "src": "S10",
+          "quote": "Classical TN requires demonstration of morphologic changes in the trigeminal nerve root from vascular compression. Secondary TN is due to an identifiable underlying neurologic disease. TN of unknown etiology is labeled idiopathic."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies heavily on the patient's description of the pain. Magnetic resonance imaging (MRI) is recommended to look for a blood vessel pressing on the nerve or to find other causes. If MRI cannot be done, testing the trigeminal reflexes can help.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The diagnosis is made on history alone, and time needs to be taken to elicit the key features and differentiate from toothache or one of the trigeminal autonomic cephalalgias."
+        },
+        {
+          "src": "S2",
+          "quote": "Magnetic resonance imaging (MRI), using a combination of three high-resolution sequences, should be performed as part of the work-up in TN patients, because no clinical characteristics can exclude secondary TN. If MRI is not possible, trigeminal reflexes can be used."
+        },
+        {
+          "src": "S4",
+          "quote": "MRI using specific sequences should be a part of the diagnostic workup to detect a possible neurovascular contact and exclude secondary causes."
+        }
+      ]
+    },
+    {
+      "text": "Carbamazepine and oxcarbazepine are the first-choice medicines for long-term pain control. If these do not work well or cause too many side effects, other medicines like lamotrigine, gabapentin, or baclofen can be tried. Surgery is recommended if pain is not controlled by medicine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For long-term treatment, carbamazepine or oxcarbazepine are recommended as drugs of first choice. Lamotrigine, gabapentin, botulinum toxin type A, pregabalin, baclofen and phenytoin may be used either alone or as add-on therapy."
+        },
+        {
+          "src": "S2",
+          "quote": "It is recommended that patients should be offered surgery if pain is not sufficiently controlled medically or if medical treatment is poorly tolerated."
+        }
+      ]
+    },
+    {
+      "text": "Microvascular decompression is the first-line surgery for classical trigeminal neuralgia. It is the only non-destructive procedure. Other surgical options include ablative procedures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Microvascular decompression is recommended as first-line surgery in patients with classical TN."
+        },
+        {
+          "src": "S6",
+          "quote": "The only non-destructive procedure is microvascular decompression (MVD). The ablative procedures give a 50% chance of patients being pain free for 4 years, compared with 70% of patients at 10 years after MVD."
+        }
+      ]
+    },
+    {
+      "text": "The condition can have a profound effect on quality of life. Psychological and nursing support is recommended alongside medical and surgical treatment. The pain can be so severe that people may avoid eating or talking for fear of triggering an attack.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Trigeminal neuralgia is defined as sudden, usually unilateral, severe, brief, stabbing recurrent episodes of pain within the distribution of one or more branches of the trigeminal nerve, which has a profound effect on quality of life."
+        },
+        {
+          "src": "S2",
+          "quote": "In addition to medical and surgical management, it is recommended that patients are offered psychological and nursing support."
+        },
+        {
+          "src": "S11",
+          "quote": "When attacks of pain become very frequent, patients become unable to perform their daily activities, and even avoid eating and communicating for fear of triggering a new crisis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, United States: 1-9 / 100 000. Annual incidence, United Kingdom: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000 people per year"
+    },
+    {
+      "text": "Who is most affected",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The proportion between women and men who had TN was 3 to 1, and those in the age bracket between 37 and 67 years were the most affected."
+        }
+      ],
+      "value": "Women are 3 times more likely to be affected than men"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Aging is a risk factor for the development of trigeminal pain, commonly occurring in patients over 50 years old."
+        }
+      ],
+      "value": "Usually over 50 years old"
+    },
+    {
+      "text": "First-line treatment",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For long-term treatment, carbamazepine or oxcarbazepine are recommended as drugs of first choice."
+        }
+      ],
+      "value": "Carbamazepine or oxcarbazepine"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A blood vessel presses on the trigeminal nerve, or the nerve is damaged by another condition.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In a significant proportion of the patients, the demyelination is caused by a neurovascular conflict with morphological changes such as compression of the trigeminal root."
+        },
+        {
+          "src": "S9",
+          "quote": "STN is caused by multiple sclerosis or a space-occupying lesion affecting the trigeminal nerve."
+        }
+      ]
+    },
+    {
+      "text": "This pressure or damage strips away the protective coating (myelin) on the nerve fibres.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Demyelination of primary sensory trigeminal afferents in the root entry zone is the predominant pathophysiological mechanism."
+        },
+        {
+          "src": "S9",
+          "quote": "In a significant proportion of the patients, the demyelination is caused by a neurovascular conflict with morphological changes such as compression of the trigeminal root."
+        }
+      ]
+    },
+    {
+      "text": "The damaged nerve fibres may start sending incorrect pain signals.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Most likely, demyelination paves the way for generation of ectopic impulses and ephaptic crosstalk."
+        }
+      ]
+    },
+    {
+      "text": "Trigeminal neuralgia causes sudden, severe, stabbing pain in the face, often triggered by a stimulus.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Trigeminal neuralgia is a very painful neurological condition with severe, stimulus-evoked, short-lasting stabbing pain attacks in the face."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start in adolescence, but it is commonly occurring in people over 50.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Elderly."
+        },
+        {
+          "src": "S11",
+          "quote": "Aging is a risk factor for the development of trigeminal pain, commonly occurring in patients over 50 years old."
+        }
+      ],
+      "age": "Adolescent to Elderly",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Causes severe, brief, stabbing pain in one or more areas of the face supplied by the trigeminal nerve. The pain is usually on one side.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Trigeminal neuralgia is defined as sudden, usually unilateral, severe, brief, stabbing recurrent episodes of pain within the distribution of one or more branches of the trigeminal nerve"
+        },
+        {
+          "src": "S10",
+          "quote": "Painful symptoms associated with TN are virtually always unilateral."
+        }
+      ],
+      "part": "Face",
+      "name": "Facial pain"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is usually made by listening to the patient's description of the pain. It is important to distinguish it from toothache or other types of facial pain.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The diagnosis is made on history alone, and time needs to be taken to elicit the key features and differentiate from toothache or one of the trigeminal autonomic cephalalgias."
+        }
+      ]
+    },
+    {
+      "text": "MRI is recommended to look for a blood vessel pressing on the nerve or to find other causes. If MRI is not possible, trigeminal reflexes can be tested.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Magnetic resonance imaging (MRI), using a combination of three high-resolution sequences, should be performed as part of the work-up in TN patients, because no clinical characteristics can exclude secondary TN. If MRI is not possible, trigeminal reflexes can be used."
+        },
+        {
+          "src": "S4",
+          "quote": "MRI using specific sequences should be a part of the diagnostic workup to detect a possible neurovascular contact and exclude secondary causes."
+        }
+      ]
+    },
+    {
+      "text": "Finding a blood vessel touching the nerve on an MRI does not confirm the diagnosis. It is used to help decide if surgery is suitable.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Neurovascular contact plays an important role in primary TN, but demonstration of a neurovascular contact should not be used to confirm the diagnosis of TN. Rather, it may help to decide if and when a patient should be referred for microvascular decompression."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The pain can be mistaken for a dental problem, leading to unnecessary dental treatment.",
+      "evidence": [
+        {
+          "src": "S37",
+          "quote": "Trigeminal neuralgia (TN) is a severe type of non-dental orofacial pain that can feel like sudden electric shocks in the face and is often mistaken for tooth pain or other dental problems. This can lead to delays in referral and unnecessary, sometimes irreversible, dental treatment."
+        }
+      ],
+      "name": "Toothache"
+    },
+    {
+      "text": "These are other types of facial pain that need to be distinguished from trigeminal neuralgia.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The diagnosis is made on history alone, and time needs to be taken to elicit the key features and differentiate from toothache or one of the trigeminal autonomic cephalalgias."
+        }
+      ],
+      "name": "Trigeminal autonomic cephalalgias"
+    },
+    {
+      "text": "Pain following a shingles infection can look similar.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Important differential diagnoses include trigeminal autonomic cephalalgias, posttraumatic or postherpetic pain and other facial pains."
+        }
+      ],
+      "name": "Postherpetic pain"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Carbamazepine is a medicine that blocks sodium channels in the nerve to stop pain signals. It is the first-choice treatment for long-term pain control.",
+      "evidence": [
+        {
+          "src": "S55",
+          "quote": "Carbamazepine is indicated in the treatment of the pain associated with true trigeminal neuralgia."
+        },
+        {
+          "src": "S2",
+          "quote": "For long-term treatment, carbamazepine or oxcarbazepine are recommended as drugs of first choice."
+        },
+        {
+          "src": "S11",
+          "quote": "CBZ blocks VGSCs resulting in inhibition of action potentials, reduction of synaptic transmission, and stabilization of the membrane potential in hyperexcitable neurons."
+        },
+        {
+          "src": "S55",
+          "quote": "The most frequently observed adverse reactions, particularly during the initial phases of therapy, are dizziness, drowsiness, unsteadiness, nausea, and vomiting."
+        },
+        {
+          "src": "S55",
+          "quote": "The most severe adverse reactions have been observed in the hemopoietic system and skin (see BOXED WARNING ), the liver, and the cardiovascular system."
+        },
+        {
+          "src": "S55",
+          "quote": "Skin: Toxic epidermal necrolysis (TEN) and Stevens-Johnson syndrome (SJS) (see BOXED WARNING ), Acute Generalized Exanthematous Pustulosis (AGEP), pruritic and erythematous rashes, urticaria, photosensitivity reactions, alterations in skin pigmentation, exfoliative dermatitis, erythema multiforme and nodosum, purpura, aggravation of disseminated lupus erythematosus, alopecia, diaphoresis, onychomadesis and hirsutism."
+        }
+      ],
+      "name": "Carbamazepine",
+      "use": "First-line treatment for long-term pain control",
+      "watch": "Can cause dizziness, drowsiness, and skin rashes. It can also affect the blood and liver.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Oxcarbazepine is similar to carbamazepine and is also a first-choice treatment. It may be better tolerated by some people.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For long-term treatment, carbamazepine or oxcarbazepine are recommended as drugs of first choice."
+        },
+        {
+          "src": "S3",
+          "quote": "Carbamazepine (stronger evidence) or oxcarbazepine (better tolerability) should be offered as first-line treatment for pain control."
+        },
+        {
+          "src": "S8",
+          "quote": "The efficacy and tolerability of oxcarbazepine, a keto derivative of carbamazepine, has been assessed in six patients (two males, four females; mean age 61 years, range 42-77), with trigeminal neuralgia refractory to carbamazepine therapy, over a period of 6 months."
+        },
+        {
+          "src": "S8",
+          "quote": "Oxcarbazepine was well tolerated and no significant side effects were identified, though a mild hyponatraemia was observed during high doses (greater than 28 and greater than 35 mg/kg/day) in two patients."
+        }
+      ],
+      "name": "Oxcarbazepine",
+      "use": "First-line treatment for long-term pain control",
+      "watch": "Can cause low sodium levels in the blood, especially at higher doses.",
+      "standing": "In use"
+    },
+    {
+      "text": "Lamotrigine can be used alone or added to other medicines.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Lamotrigine, gabapentin, botulinum toxin type A, pregabalin, baclofen and phenytoin may be used either alone or as add-on therapy."
+        },
+        {
+          "src": "S11",
+          "quote": "There is currently a weak recommendation for lamotrigine as add-on or monotherapy for TN pain management, but unlike phenytoin, it is not recommended for acute pain exacerbations, since doses must be escalated slowly in order to avoid rashes."
+        }
+      ],
+      "name": "Lamotrigine",
+      "use": "Add-on therapy or alone",
+      "watch": "Doses must be increased slowly to avoid skin rashes.",
+      "standing": "In use"
+    },
+    {
+      "text": "Gabapentin can be used alone or added to other medicines for pain control.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Lamotrigine, gabapentin, botulinum toxin type A, pregabalin, baclofen and phenytoin may be used either alone or as add-on therapy."
+        }
+      ],
+      "name": "Gabapentin",
+      "use": "Add-on therapy or alone if first-line treatments fail",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Baclofen can be used alone or added to other medicines. It works by affecting the brain and spinal cord to reduce pain signals.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Lamotrigine, gabapentin, botulinum toxin type A, pregabalin, baclofen and phenytoin may be used either alone or as add-on therapy."
+        },
+        {
+          "src": "S18",
+          "quote": "Baclofen significantly decreased the number of painful paroxysms in 7 of the 10 patients."
+        },
+        {
+          "src": "S11",
+          "quote": "Baclofen is a GABA B receptor agonist acting on the β subunit of receptors expressed on neurons at the spinal cord level and brain."
+        },
+        {
+          "src": "S11",
+          "quote": "Oral use of baclofen is limited by adverse effects, which affect between 25% and 75% of patients and include mainly muscle weakness, nausea, somnolence, and paraesthesia."
+        }
+      ],
+      "name": "Baclofen",
+      "use": "Add-on therapy or alone",
+      "watch": "Can cause muscle weakness, nausea, and sleepiness.",
+      "standing": "In use"
+    },
+    {
+      "text": "Phenytoin can be used alone or added to other medicines. It was one of the first drugs used for this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Lamotrigine, gabapentin, botulinum toxin type A, pregabalin, baclofen and phenytoin may be used either alone or as add-on therapy."
+        },
+        {
+          "src": "S11",
+          "quote": "In fact, phenytoin was the first drug introduced for the treatment of TN in 1942, and in the following decades evidence accumulated regarding its effectiveness in TN pain management (for review, see Keppel Hesselink and Schatman )."
+        }
+      ],
+      "name": "Phenytoin",
+      "use": "Add-on therapy or alone",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Botulinum toxin type A can be injected into the skin or mouth where the pain is felt. It may help reduce pain in some people.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Lamotrigine, gabapentin, botulinum toxin type A, pregabalin, baclofen and phenytoin may be used either alone or as add-on therapy."
+        },
+        {
+          "src": "S22",
+          "quote": "BTX-A significantly reduced pain intensity at week 2 and pain attack frequency at week 1."
+        },
+        {
+          "src": "S22",
+          "quote": "Aim To investigate the efficacy, safety and tolerability of intradermal and/or submucosal administration of botulinum toxin type A (BTX-A) for patients with trigeminal neuralgia (TN)."
+        }
+      ],
+      "name": "Botulinum toxin type A",
+      "use": "Add-on therapy or alone",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Microvascular decompression is the first-line surgery for classical trigeminal neuralgia. In one study, 70% of patients were pain free at 10 years after the procedure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Microvascular decompression is recommended as first-line surgery in patients with classical TN."
+        },
+        {
+          "src": "S6",
+          "quote": "The only non-destructive procedure is microvascular decompression (MVD). The ablative procedures give a 50% chance of patients being pain free for 4 years, compared with 70% of patients at 10 years after MVD."
+        }
+      ],
+      "name": "Microvascular decompression",
+      "use": "First-line surgery for classical trigeminal neuralgia",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Gamma knife radiosurgery uses focused radiation to damage the nerve and stop pain signals. It is an option for drug-resistant trigeminal neuralgia.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "At present, one can conclude that RS is a safe and effective therapy for drug-resistant trigeminal neuralgia."
+        },
+        {
+          "src": "S23",
+          "quote": "Retrogasserian GKS proved to be safe and effective in the long term and in a very large number of patients."
+        },
+        {
+          "src": "S24",
+          "quote": "Stereotactic radiosurgery using the gamma knife can be used to inactivate a specified volume in the brain by cross firing 201 photon beams."
+        },
+        {
+          "src": "S13",
+          "quote": "Specific to hypesthesia, the crude rates (all Barrow Neurological Institute Pain Intensity Scale scores included) ranged from 0% to 68.8% (mean 21.7%, median 19%) for GKS, from 11.4% to 49.7% (mean 27.6%, median 28.5%) for LINAC, and from 11.8% to 51.2% (mean 29.1%, median 18.7%) for CKR."
+        }
+      ],
+      "name": "Gamma knife radiosurgery",
+      "use": "For drug-resistant trigeminal neuralgia",
+      "watch": "Can cause facial numbness.",
+      "standing": "In use"
+    },
+    {
+      "text": "Eslicarbazepine is a medicine being studied for this condition. It is the active form of oxcarbazepine.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Eslicarbazepine is the active metabolite of OXC and was approved in Europe in 2009 and in 2013 by the FDA and Health Canada as an adjunctive therapy in adults with partial-onset seizures."
+        },
+        {
+          "src": "S11",
+          "quote": "Efficacy and safety of eslicarbazepine in TN patients was first assessed in 2018."
+        },
+        {
+          "src": "S11",
+          "quote": "The results of this open-label study that included 15 patients suggested that eslicarbazepine is an effective, safe, and well-tolerated treatment for TN."
+        },
+        {
+          "src": "S11",
+          "quote": "It is noteworthy that around 60% of the patients presented adverse events, mainly lightheadedness, severe dizziness, and hyponatremia and 4 of the 15 patients discontinued treatment for this reason."
+        }
+      ],
+      "name": "Eslicarbazepine",
+      "use": "Being studied in clinical trials",
+      "watch": "Can cause dizziness and low sodium levels.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Trigeminal neuralgia is not inherited. It is not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The pain can make it hard to eat or talk, as these actions can trigger an attack. People may avoid these activities for fear of pain.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "When attacks of pain become very frequent, patients become unable to perform their daily activities, and even avoid eating and communicating for fear of triggering a new crisis."
+        }
+      ],
+      "title": "Daily activities"
+    },
+    {
+      "text": "The condition can lead to anxiety and depression. Psychological support is recommended as part of the treatment.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "This, in turn, can lead to a severe impairment of life quality and mental health in these patients."
+        },
+        {
+          "src": "S2",
+          "quote": "In addition to medical and surgical management, it is recommended that patients are offered psychological and nursing support."
+        },
+        {
+          "src": "S11",
+          "quote": "In fact, it is probable that the prevalence of TN in the general populations is underestimated, as studies in this condition are very challenging and population aging is increasing. Likewise, the two main TN-related comorbidities, that is, anxiety and depression, are often underdiagnosed and undertreated and just recently have gained attention."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Support groups can provide information and help for people living with the condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Patient support groups provide information and support to those in pain and play a crucial role."
+        }
+      ],
+      "title": "Support"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "Could my facial pain be something other than trigeminal neuralgia, like a dental problem?",
+        "Do I need an MRI scan to check for a blood vessel pressing on my nerve?",
+        "What are the signs that my pain might be caused by another condition, like multiple sclerosis?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Which medicine is likely to work best for me, and what side effects should I watch for?",
+        "If the medicine does not work well, what are the surgical options available to me?",
+        "How long will it take to see if the treatment is working?"
+      ]
+    },
+    {
+      "when": "Living with the condition",
+      "qs": [
+        "What can I do to avoid triggering a pain attack?",
+        "Can you refer me to a psychologist or a support group?",
+        "What should I do if my pain suddenly gets much worse?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of trigeminal neuralgia is not fully understood. In about 10% of people, no cause can be found even after tests and surgery.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The etiology of TN and the underlying mechanisms of this condition are still poorly understood and based on the etiology, TN is classified into idiopathic TN, classic TN, and secondary TN. The first is characterized by unknown causes, and in approximately 10% of patients, even after surgical procedures or magnetic resonance imaging, the disease remains without a diagnosed cause."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear why some people develop the condition and others do not, even when a blood vessel is touching the nerve.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "MRI may reveal neurovascular contact of the trigeminal nerve root, but the frequency of blood vessel contact with asymptomatic trigeminal nerve roots cautions against the implementation of contact alone as a diagnostic criterion."
+        }
+      ]
+    }
+  ]
+}

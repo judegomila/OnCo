@@ -1,0 +1,379 @@
+{
+  "orpha": "243",
+  "slug": "46-xx-gonadal-dysgenesis",
+  "name": "46,XX gonadal dysgenesis",
+  "synonyms": [
+    "46,XX complete gonadal dysgenesis",
+    "46,XX ovarian dysgenesis",
+    "46,XX pure gonadal dysgenesis",
+    "Hypergonadotropic ovarian dysgenesis",
+    "XX female gonadal dysgenesis",
+    "XX-GD"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:243",
+      "url": "https://www.orpha.net/en/disease/detail/243",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Huang 2016: Clinical features and management of 33 patients with 46,XX pure gonadal dysgenesis",
+      "url": "https://doi.org/10.1080/09513590.2016.1190820",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Ciaccio 2012: Preserved fertility in a patient with a 46,XY disorder of sex development due to a new heterozygous mutation in the NR5A1/SF-1 gene: evidence of 46,XY and 46,XX gonadal dysgenesis phenotype variability in multiple members of an affected kindred",
+      "url": "https://doi.org/10.1159/000338346",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "46,XX gonadal dysgenesis is a condition where the ovaries do not develop or work properly. This usually means puberty does not start on time and fertility is reduced.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "46,XX gonadal dysgenesis. ORPHA:243. Also called: 46,XX complete gonadal dysgenesis; 46,XX ovarian dysgenesis; 46,XX pure gonadal dysgenesis; Hypergonadotropic ovarian dysgenesis; XX female gonadal dysgenesis; XX-GD."
+      },
+      {
+        "src": "S1",
+        "quote": "Primary amenorrhea: Very frequent (99-80%). Delayed puberty: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Decreased fertility: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "46,XX gonadal dysgenesis is a condition affecting the development of the ovaries in people with a female chromosome pattern. The ovaries are often underdeveloped or do not function correctly.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "46,XX gonadal dysgenesis. ORPHA:243. Also called: 46,XX complete gonadal dysgenesis; 46,XX ovarian dysgenesis; 46,XX pure gonadal dysgenesis; Hypergonadotropic ovarian dysgenesis; XX female gonadal dysgenesis; XX-GD."
+        },
+        {
+          "src": "S1",
+          "quote": "Gonadal dysgenesis: Obligate (100%). Premature ovarian insufficiency: Obligate (100%)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is caused by changes in various genes, including PSMC3IP, NUP107, SPIDR, MSH4, POLR3H, BNC1, ZSWIM7, FIGLA, FSHR, MRPS22, BMP15, and NR5A1. It can be inherited in different ways, including autosomal dominant, autosomal recessive, or X-linked recessive patterns.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: PSMC3IP, NUP107, SPIDR, MSH4, POLR3H, BNC1, ZSWIM7, FIGLA, FSHR, MRPS22, BMP15, NR5A1."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Not applicable, X-linked recessive."
+        }
+      ]
+    },
+    {
+      "text": "Common signs include primary amenorrhea (not starting periods), delayed puberty, and high levels of hormones that stimulate the ovaries. Many people also have low levels of the hormone estradiol and may develop thin bones (osteopenia or osteoporosis).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Primary amenorrhea: Very frequent (99-80%). Delayed puberty: Very frequent (99-80%). Increased circulating gonadotropin level: Very frequent (99-80%). Decreased serum estradiol: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Osteopenia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Reduced bone mineral density: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Osteoporosis of vertebrae: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "The chance of a tumor is small but not zero. In the study of 33 people, one patient was found to have a dysgerminoma. The study says optimal care includes hormone replacement therapy and close follow-up.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The objective of the study is to summarize the clinical characteristics of 33 patients' cohort (46,XX pure gonadal dysgenesis, 46,XX PGD), discuss the management, and propose treatment suggestions."
+        },
+        {
+          "src": "S2",
+          "quote": "Dysgeminoma was found in one patient. We concluded that gonadal dysgenesis in 46,XX PGD causes secondary sexual characteristic absence, tendency of taller, osteoporosis, infertility, and sexual health problems. There is minor chance of tumor occurrence for the patients. Optimal care including HRT and close follow-up are required."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Ovaries do not work",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gonadal dysgenesis: Obligate (100%). Premature ovarian insufficiency: Obligate (100%)."
+        }
+      ],
+      "value": "100%"
+    },
+    {
+      "text": "Not starting periods",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Primary amenorrhea: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    },
+    {
+      "text": "High hormone levels",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Increased circulating gonadotropin level: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    },
+    {
+      "text": "Thin bones",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Osteopenia: Frequent (79-30%)."
+        }
+      ],
+      "value": "30-79%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The ovaries become underdeveloped or stop working properly.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gonadal dysgenesis: Obligate (100%). Premature ovarian insufficiency: Obligate (100%)."
+        }
+      ]
+    },
+    {
+      "text": "The body does not make enough of the hormone estradiol.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Decreased serum estradiol: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Puberty may be delayed or not start at all, and periods may not begin.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult."
+        },
+        {
+          "src": "S1",
+          "quote": "Primary amenorrhea: Very frequent (99-80%). Delayed puberty: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "The ovaries are often underdeveloped (streak ovaries) or do not work, leading to a lack of hormones.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Streak ovary: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Premature ovarian insufficiency: Obligate (100%)."
+        }
+      ],
+      "part": "Ovaries",
+      "name": "Ovaries"
+    },
+    {
+      "text": "Bones can become thin and weak, with reduced bone mineral density and osteoporosis of the vertebrae.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Osteopenia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Reduced bone mineral density: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Osteoporosis of vertebrae: Frequent (79-30%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "Puberty may not happen, meaning breasts may not develop and pubic hair may be sparse.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Aplasia/Hypoplasia of the breasts: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Sparse pubic hair: Frequent (79-30%)."
+        }
+      ],
+      "part": "Breasts and hair",
+      "name": "Breasts and hair"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is often found when a teenager does not start puberty or periods on time. Doctors check hormone levels, which usually show high levels of hormones that stimulate the ovaries and low levels of estradiol.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Primary amenorrhea: Very frequent (99-80%). Delayed puberty: Very frequent (99-80%). Increased circulating gonadotropin level: Very frequent (99-80%). Decreased serum estradiol: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "A similar condition can occur in people with a male chromosome pattern. It can be caused by the same genes, such as NR5A1, and can appear in multiple members of a family.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In humans, steroidogenic factor 1 (NR5A1/SF-1) mutations have been reported to cause gonadal dysgenesis, with or without adrenal failure, in both 46,XY and 46,XX individuals."
+        },
+        {
+          "src": "S4",
+          "quote": "A kindred with multiple affected members presenting gonadal dysgenesis was studied."
+        }
+      ],
+      "name": "46,XY gonadal dysgenesis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Hormone replacement therapy (HRT) is used to support puberty. In a study of 33 people, after two years of treatment, all had breast development and their uterus grew.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Individualized hormone replacement therapy (HRT) was initiated after diagnosis. After 2 years of treatment, all patients had obvious breast development; the uterus showed (2.38 ± 0.60) × (1.38 ± 0.70) × (1.38 ± 0.55) cm growth."
+        },
+        {
+          "src": "S2",
+          "quote": "The objective of the study is to summarize the clinical characteristics of 33 patients' cohort (46,XX pure gonadal dysgenesis, 46,XX PGD), discuss the management, and propose treatment suggestions."
+        }
+      ],
+      "name": "Hormone replacement therapy (HRT)",
+      "use": "To support puberty",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can be inherited in different ways, including autosomal dominant, autosomal recessive, or X-linked recessive.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Not applicable, X-linked recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "In some families, the same gene change can cause different symptoms in different people. For example, one person might have 46,XX gonadal dysgenesis while another has a 46,XY condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We have previously reported extreme within-family variability in affected 46,XY patients."
+        }
+      ],
+      "q": "Why do family members have different symptoms?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Most people with this condition cannot have children naturally. However, some people with specific gene changes may have a small amount of egg supply left, though this is rare.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Decreased fertility: Very frequent (99-80%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Even though low ovarian reserve with preserved fertility has been reported in females harboring NR5A1 gene mutations, fertility has only been observed in one reported case in affected 46,XY individuals."
+        }
+      ],
+      "title": "Fertility"
+    },
+    {
+      "text": "In a study of 33 people, the rate of thin bones fell from 69.70% to 22.22% and the rate of osteoporosis fell from 18.18% to 0.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The objective of the study is to summarize the clinical characteristics of 33 patients' cohort (46,XX pure gonadal dysgenesis, 46,XX PGD), discuss the management, and propose treatment suggestions."
+        },
+        {
+          "src": "S2",
+          "quote": "The incidence of osteopenia changed from 69.70% to 22.22% and that of osteoporosis changed from 18.18% to 0."
+        }
+      ],
+      "title": "Bone health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Which specific gene is causing this condition in my child?",
+        "What are the chances of my other children being affected?",
+        "What kind of hormone therapy is best for my child?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How often should we check bone density?",
+        "What are the long-term effects of hormone therapy?",
+        "How can we support my child's emotional well-being?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What are the options for having a biological child?",
+        "How can we protect my child's bones as they get older?",
+        "Who should we see for regular check-ups?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact number of people who have this condition is not known.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown. Prevalence at birth, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

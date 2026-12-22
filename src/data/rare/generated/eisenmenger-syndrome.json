@@ -1,0 +1,668 @@
+{
+  "orpha": "97214",
+  "slug": "eisenmenger-syndrome",
+  "name": "Eisenmenger syndrome",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:97214",
+      "url": "https://www.orpha.net/en/disease/detail/97214",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Lacassie 2004: Management of Eisenmenger syndrome in pregnancy with sildenafil and L-arginine",
+      "url": "https://doi.org/10.1097/01.aog.0000125148.82698.65",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Arvanitaki 2020: Eisenmenger syndrome: diagnosis, prognosis and clinical management",
+      "url": "https://doi.org/10.1136/heartjnl-2020-316665",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Oechslin 2010: The Adult Patient with Eisenmenger Syndrome: A Medical Update after Dana Point Part III: Specific Management and Surgical Aspects",
+      "url": "https://doi.org/10.2174/157340310793566127",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Foster 1984: The anaesthetic management of the Eisenmenger syndrome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6385803/",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Arvanitaki 2022: Eisenmenger Syndrome: JACC State-of-the-Art Review",
+      "url": "https://doi.org/10.1016/j.jacc.2022.01.022",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Chaix 2019: Eisenmenger Syndrome: A Multisystem Disorder-Do Not Destabilize the Balanced but Fragile Physiology",
+      "url": "https://doi.org/10.1016/j.cjca.2019.10.002",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Yuan 2016: Eisenmenger Syndrome in Pregnancy",
+      "url": "https://doi.org/10.5935/1678-9741.20160062",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Banerjee 2024: Update on Eisenmenger syndrome - Review of pathophysiology and recent progress in risk assessment and management",
+      "url": "https://doi.org/10.1016/j.ijcchd.2024.100520",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Favoccia 2019: Eisenmenger syndrome and other types of pulmonary arterial hypertension related to adult congenital heart disease",
+      "url": "https://doi.org/10.1080/14779072.2019.1623024",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Galiè 2006: Bosentan therapy in patients with Eisenmenger syndrome: a multicenter, double-blind, randomized, placebo-controlled study",
+      "url": "https://doi.org/10.1161/circulationaha.106.630715",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Sandoval 2001: Nocturnal oxygen therapy in patients with the Eisenmenger syndrome",
+      "url": "https://doi.org/10.1164/ajrccm.164.9.2106076",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Gatzoulis 2019: Evaluation of Macitentan in Patients With Eisenmenger Syndrome",
+      "url": "https://doi.org/10.1161/circulationaha.118.033575",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Mukhopadhyay 2006: Phosphodiesterase-5 inhibitor in Eisenmenger syndrome: a preliminary observational study",
+      "url": "https://doi.org/10.1161/circulationaha.105.603001",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Chau 2007: Effects of chronic sildenafil in patients with Eisenmenger syndrome versus idiopathic pulmonary arterial hypertension",
+      "url": "https://doi.org/10.1016/j.ijcard.2006.10.018",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Mukhopadhyay 2011: Clinical efficacy of phosphodiesterase-5 inhibitor tadalafil in Eisenmenger syndrome--a randomized, placebo-controlled, double-blind crossover study",
+      "url": "https://doi.org/10.1111/j.1747-0803.2011.00561.x",
+      "kind": "study"
+    },
+    "S32": {
+      "label": "NCT07356778: A Study of Sotatercept for Patients With Eisenmenger Syndrome or Unrepaired Shunt-Associated Pulmonary Arterial Hypertension Resistant to Vasodilator Therapy",
+      "url": "https://clinicaltrials.gov/study/NCT07356778",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Eisenmenger syndrome is a severe form of high blood pressure in the lung arteries that develops when a hole in the heart is left unrepaired. The high pressure forces blood to flow the wrong way, mixing oxygen-poor blood into the body and causing a bluish tint to the skin.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Eisenmenger syndrome (ES) represents the most severe phenotype of pulmonary arterial hypertension (PAH) associated with congenital heart disease (CHD) and occurs in patients with large unrepaired shunts."
+      },
+      {
+        "src": "S11",
+        "quote": "A large nonrestrictive systemic left-to-right shunt triggers the development of pulmonary vascular disease, progressive pulmonary arterial hypertension, and increasing pulmonary vascular resistance at the systemic level, which ultimately results in shunt reversal."
+      },
+      {
+        "src": "S15",
+        "quote": "It is characterised by a severe rise in pulmonary vascular resistance resulting in shunt reversal and cyanosis."
+      },
+      {
+        "src": "S13",
+        "quote": "Chronic hypoxemia is a cardinal manifestation of ES, a consequence of right-to-left or bidirectional shunt as well as impaired pulmonary diffusion in the context of pulmonary vascular remodeling."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Eisenmenger syndrome is the most severe form of pulmonary arterial hypertension linked to congenital heart disease. It occurs when a large, unrepaired hole in the heart causes high pressure in the lung arteries, eventually reversing the direction of blood flow and causing a bluish tint to the skin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Eisenmenger syndrome (ES) represents the most severe phenotype of pulmonary arterial hypertension (PAH) associated with congenital heart disease (CHD) and occurs in patients with large unrepaired shunts."
+        },
+        {
+          "src": "S11",
+          "quote": "A large nonrestrictive systemic left-to-right shunt triggers the development of pulmonary vascular disease, progressive pulmonary arterial hypertension, and increasing pulmonary vascular resistance at the systemic level, which ultimately results in shunt reversal."
+        },
+        {
+          "src": "S15",
+          "quote": "It is characterised by a severe rise in pulmonary vascular resistance resulting in shunt reversal and cyanosis."
+        }
+      ]
+    },
+    {
+      "text": "The condition is a multisystem disorder. The chronic low oxygen levels lead to an overproduction of red blood cells. This puts strain on the heart, kidneys, and brain, and increases the risk of blood clots and bleeding.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Eisenmenger syndrome (ES) is still encountered and remains a complex clinical entity with multisystem involvement, including secondary erythrocytosis, increased thrombotic and bleeding diathesis, high arrhythmogenic risk, progressive heart failure, and premature death."
+        },
+        {
+          "src": "S13",
+          "quote": "ES is a multisystem disease, with hematologic, cardiovascular, renal, neurologic, immune, and other manifestations, each of which inform its management."
+        },
+        {
+          "src": "S13",
+          "quote": "In response to chronic hypoxemia, there is increased erythropoietin release in the kidneys, which stimulates red blood cell production in the bone marrow and increases circulating red blood cell mass and hemoglobin."
+        }
+      ]
+    },
+    {
+      "text": "Care must be provided by a specialized team in a tertiary center. The main goal of treatment is to maintain the patient's fragile stability. While new medicines have improved how well people can exercise and live, the condition remains serious and long-term survival is still poor.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "ES is still prevalent and requires a multidisciplinary approach by adult CHD experts in tertiary centres."
+        },
+        {
+          "src": "S3",
+          "quote": "The primary goal of care is to maintain patients' fragile stability."
+        },
+        {
+          "src": "S3",
+          "quote": "Although the recent use of advanced PAH therapies has substantially improved functional capacity and increased life expectancy, long-term survival remains poor."
+        }
+      ]
+    },
+    {
+      "text": "Doctors use specific markers to predict how the condition is progressing. These include how well a person can exercise, their oxygen levels, and certain blood tests.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Impaired exercise tolerance, decreased arterial oxygen saturation, iron deficiency, pre-tricuspid shunts, arrhythmias, increased brain natriuretic peptide, echocardiographic indices of right ventricular dysfunction and hospitalisation for heart failure predict mortality."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per million"
+    },
+    {
+      "text": "The main physical sign",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Central cyanosis is the primary clinical manifestation leading to secondary erythrocytosis and various multiorgan complications that increase morbidity and affect quality of life."
+        }
+      ],
+      "value": "Cyanosis"
+    },
+    {
+      "text": "The most common cause of death",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Despite these developments, ES mortality remains high, with heart failure being the most common cause of death."
+        }
+      ],
+      "value": "Heart failure"
+    },
+    {
+      "text": "The first-line medicine for people with symptoms",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Endothelin receptor antagonists are used as first-line treatment in symptomatic patients, while phosphodiesterase-5 inhibitors may be added."
+        }
+      ],
+      "value": "Endothelin receptor antagonists"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Coughing up blood is a serious complication that can be life-threatening. Major cases require evaluation by a multidisciplinary team.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Hemoptysis (which is discussed below) is the most common and life-threatening bleeding complication, the others are less common."
+        },
+        {
+          "src": "S6",
+          "quote": "Major hemoptysis requires evaluation by a multidisciplinary team."
+        }
+      ],
+      "sign": "Coughing up blood"
+    }
+  ],
+  "how": [
+    {
+      "text": "Over time, the condition leads to an irreversible rise in pressure in the lung arteries, causing blood to flow the wrong way and low oxygen levels in the body.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Over time, this leads to an irreversible elevation in pulmonary vascular resistance resulting in a right-to-left or bidirectional shunt and systemic hypoxemia."
+        }
+      ]
+    },
+    {
+      "text": "The pressure in the lung arteries becomes so high that blood starts to flow the other way, from the right side of the heart to the left.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "A large nonrestrictive systemic left-to-right shunt triggers the development of pulmonary vascular disease, progressive pulmonary arterial hypertension, and increasing pulmonary vascular resistance at the systemic level, which ultimately results in shunt reversal."
+        }
+      ]
+    },
+    {
+      "text": "This reversed flow causes a bluish color to the skin.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "It is characterised by a severe rise in pulmonary vascular resistance resulting in shunt reversal and cyanosis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can begin in childhood, adolescence, or adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "age": "Childhood to Adulthood",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Heart failure is the most common cause of death in people with the condition.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Despite these developments, ES mortality remains high, with heart failure being the most common cause of death."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The low oxygen levels cause the body to make more red blood cells.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "In response to chronic hypoxemia, there is increased erythropoietin release in the kidneys, which stimulates red blood cell production in the bone marrow and increases circulating red blood cell mass and hemoglobin."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    },
+    {
+      "text": "The kidneys can be affected by the chronic low oxygen levels, leading to a reduced ability to filter waste from the blood.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Chronic kidney disease is prevalent in ES. Individuals with chronic hypoxemia and secondary erythrocytosis are at risk for lower glomerular filtration rate (GFR) and proteinuria."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "The brain is at risk from blood clots, which can cause a stroke.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Cerebral thrombosis is also of concern; one study found a 47 % incidence of MRI-detected evidence of prior cerebral infarctions in patients with cyanotic congenital heart disease (70 % of whom had ES), though only 21 % had a history of a clinically diagnosed stroke."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is usually found when a person has a bluish tint to their skin, which is a sign of low oxygen levels in the blood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Central cyanosis is the primary clinical manifestation leading to secondary erythrocytosis and various multiorgan complications that increase morbidity and affect quality of life."
+        }
+      ]
+    },
+    {
+      "text": "Doctors use a procedure called cardiac catheterization to measure the pressure in the lung arteries and find the hole in the heart.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Cardiac catheterization can be used to locate the defect and detect pulmonary arterial pressure ."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The condition is specifically linked to a hole in the heart that has not been repaired.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Eisenmenger syndrome (ES) represents the most severe phenotype of pulmonary arterial hypertension (PAH) associated with congenital heart disease (CHD) and occurs in patients with large unrepaired shunts."
+        }
+      ],
+      "name": "Pulmonary arterial hypertension"
+    },
+    {
+      "text": "This condition causes a big increase in the pressure in the blood vessels of the lungs. This can make blood flow the wrong way and turn the skin blue.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "It is characterised by a severe rise in pulmonary vascular resistance resulting in shunt reversal and cyanosis."
+        }
+      ],
+      "name": "Other cyanotic heart conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Bosentan is a medicine that blocks a substance called endothelin, which makes blood vessels narrow. It is used as a first-line treatment for people with symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Endothelin receptor antagonists are used as first-line treatment in symptomatic patients, while phosphodiesterase-5 inhibitors may be added."
+        },
+        {
+          "src": "S19",
+          "quote": "Bosentan was well tolerated and improved exercise capacity and hemodynamics without compromising peripheral oxygen saturation."
+        },
+        {
+          "src": "S19",
+          "quote": "Bosentan Randomized Trial of Endothelin Antagonist Therapy-5 (BREATHE-5) was a 16-week, multicenter, randomized, double-blind, placebo-controlled study evaluating the effect of bosentan, a dual endothelin receptor antagonist, on systemic pulse oximetry (primary safety end point) and pulmonary vascular resistance (primary efficacy end point) in patients with World Health Organization functional class III Eisenmenger syndrome."
+        }
+      ],
+      "name": "Bosentan",
+      "use": "To improve exercise capacity and blood flow in the lungs",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Tadalafil is another medicine in the same group as sildenafil. It has been shown to improve how far a person can walk and their oxygen levels.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "In this first short-term placebo-controlled trial of tadalafil in patients of ES, the drug was well tolerated and significantly improved exercise capacity, functional class, SO(2) , and pulmonary hemodynamics."
+        },
+        {
+          "src": "S24",
+          "quote": "We studied the effects of tadalafil, a phosphodiesterase-5 inhibitor, on short-term hemodynamics, tolerability, and efficacy over a 12-week period in patients of Eisenmenger syndrome having a pulmonary vascular pathology similar to idiopathic pulmonary arterial hypertension."
+        },
+        {
+          "src": "S26",
+          "quote": "Sildenafil increases pulmonary blood flow and improves cyanosis in patients with Eisenmenger syndrome."
+        }
+      ],
+      "name": "Tadalafil",
+      "use": "To improve exercise capacity and oxygen levels",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Epoprostenol is a medicine given through a drip in the vein. Its use in people with the condition has been hampered by concerns for an indwelling central line, which may predispose the patient to embolic strokes from line-related thrombi or infection.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Continuous intravenous epoprostenol has been proven to be effective in WHO Group I PAH, with symptomatic, hemodynamic, and mortality benefit."
+        },
+        {
+          "src": "S13",
+          "quote": "Its use in patients with PAH-CHD and ES has been hampered by concerns for an indwelling central line in the presence of a right-to-left shunt, which may pre-dispose the patient to embolic strokes from line-related thrombi or infection."
+        }
+      ],
+      "name": "Epoprostenol",
+      "use": "To improve blood flow in the lungs",
+      "watch": "It carries a risk of blood clots and stroke.",
+      "standing": "In use"
+    },
+    {
+      "text": "Iloprost is a medicine that is breathed in. It has been shown to improve how well a person can exercise and the function of the right side of the heart.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Inhaled iloprost increases 6MWD, and subjective quality of life measures, and RV function, though this effect may be attenuated when added to background maximal oral therapy."
+        }
+      ],
+      "name": "Iloprost",
+      "use": "To improve exercise capacity and heart function",
+      "watch": "Its effect may be reduced when added to other medicines.",
+      "standing": "In use"
+    },
+    {
+      "text": "Selexipag is an oral medicine that has been shown to improve blood flow and exercise capacity in a small group of people with the condition.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Selexipag, an oral selective prostacyclin receptor agonist with benefit in PAH, has been shown to have hemodynamic and functional benefit in a small case series of ES patients, though the magnitude of benefit and tolerability is lower in these patients than in patients with PAH after defect correction."
+        }
+      ],
+      "name": "Selexipag",
+      "use": "To improve blood flow and exercise capacity",
+      "watch": "The benefit is lower than in other forms of pulmonary hypertension.",
+      "standing": "In use"
+    },
+    {
+      "text": "Sotatercept is a new medicine that is being tested in clinical trials to see if it can help people with the condition who are resistant to vasodilator therapy.",
+      "evidence": [
+        {
+          "src": "S32",
+          "quote": "This study will test whether adding sotatercept to usual medicines for pulmonary arterial hypertension (PAH) can help adults who have PAH due to unrepaired congenital heart defects (atrial or ventricular septal defect, or patent ductus arteriosus), including Eisenmenger syndrome."
+        },
+        {
+          "src": "S32",
+          "quote": "About 36 adults (age ≥18 years) in Japan whose PAH has not improved enough with pulmonary vasodilators may join."
+        }
+      ],
+      "name": "Sotatercept",
+      "use": "To help people with the condition who are resistant to vasodilator therapy",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Sildenafil is a phosphodiesterase-5 inhibitor that has been shown to improve exercise capacity, functional class, and hemodynamics in people with Eisenmenger syndrome. It may be added to endothelin receptor antagonists.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Endothelin receptor antagonists are used as first-line treatment in symptomatic patients, while phosphodiesterase-5 inhibitors may be added."
+        },
+        {
+          "src": "S13",
+          "quote": "The PDE5 inhibitors sildenafil and tadalafil have both been found to be associated with improvements in exercise capacity, functional class, and hemodynamics in patients with ES in small randomized controlled trials."
+        },
+        {
+          "src": "S26",
+          "quote": "Sildenafil increases pulmonary blood flow and improves cyanosis in patients with Eisenmenger syndrome."
+        }
+      ],
+      "name": "Sildenafil",
+      "use": "Symptomatic pulmonary arterial hypertension in Eisenmenger syndrome",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Macitentan is an endothelin receptor antagonist. In a randomised trial, it did not work better than a dummy treatment for the main measure, which was how much people with Eisenmenger syndrome could exercise. The test looked at change from the start to week 16. In a bigger, newer randomised trial called MAESTRO, this type of drug did not seem to help.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "Macitentan did not show superiority over placebo on the primary end point of change from baseline to week 16 in exercise capacity in patients with Eisenmenger syndrome."
+        },
+        {
+          "src": "S23",
+          "quote": "a hemoglobin decrease from baseline of ≥2 g/dL occurred in 36.0% versus 8.9% of patients"
+        },
+        {
+          "src": "S13",
+          "quote": "In the larger more recent randomized placebo-controlled MAESTRO trial, the ERA macitentan was not associated with benefit."
+        }
+      ],
+      "name": "Macitentan",
+      "use": "Pulmonary arterial hypertension in Eisenmenger syndrome",
+      "watch": "A hemoglobin decrease from baseline of 2 g/dL or more occurred in 36.0% of patients on macitentan versus 8.9% on placebo.",
+      "standing": "In use"
+    },
+    {
+      "text": "Oxygen therapy is used to improve hypoxic condition and reduce pulmonary artery pressure in people with Eisenmenger syndrome. A study found that nocturnal oxygen therapy does not modify the natural history of advanced Eisenmenger syndrome.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Facemask oxygen can improve patients' hypoxic condition and reduces pulmonary artery pressure."
+        },
+        {
+          "src": "S22",
+          "quote": "We conclude that NOT does not modify the natural history of patients with advanced Eisenmenger Syndrome."
+        }
+      ],
+      "name": "Oxygen therapy",
+      "use": "Hypoxemia in Eisenmenger syndrome",
+      "watch": "Nocturnal oxygen therapy did not modify the natural history of advanced Eisenmenger syndrome in a study.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with the condition can lead an active life in early adulthood.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "It is, however, compatible with leading an active life in early adulthood and due to advances in medical therapy it is not uncommon for patients with this syndrome to live to 30 years or more."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Pregnancy is very risky for women with the condition and is advised against.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In our view, ES is even today an absolute contraindication to pregnancy."
+        },
+        {
+          "src": "S12",
+          "quote": "Pregnancy should ideally be avoided in a woman with Eisenmenger syndrome concerning the high maternal mortality rate and probable poor prognosis of the baby."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Traveling by plane is generally safe for people with the condition, and they do not need to bring extra oxygen with them.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Patients with ES do not need to be advised against air travels and do not require in-flight nasal oxygen."
+        }
+      ],
+      "title": "Travel"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is pregnancy ever safe?",
+      "a": {
+        "text": "Some sources say that pregnancy is an absolute contraindication and should be avoided at all costs.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "In our view, ES is even today an absolute contraindication to pregnancy."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources report cases where women with the condition were able to have a successful pregnancy with the help of specialized medicines and care.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "This combination was associated with significant improvement in the mother's clinical and hemodynamic condition and fetal well-being."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Is routine blood thinning needed?",
+      "a": {
+        "text": "Some sources suggest that blood thinners may be needed to prevent clots in the lungs.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Anticoagulation may be offered to patients with thrombus material in the central pulmonary artery or in case of pulmonary artery-to-pulmonary artery embolism."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say that there is no evidence that routine blood thinning helps and that it can increase the risk of bleeding.",
+        "evidence": [
+          {
+            "src": "S13",
+            "quote": "The routine use of anticoagulation (i.e. in the absence of known thrombus or strong risk factor for thromboembolism such as atrial arrhythmias) is not recommended given competing thrombotic and hemorrhagic risks, and there does not appear to be an impact of anticoagulation on long-term survival."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the specific type of hole in my heart?",
+        "How is my condition affecting my other organs?",
+        "What are the main risks I need to watch out for?"
+      ]
+    },
+    {
+      "when": "When starting a new medicine",
+      "qs": [
+        "What is this medicine for and how will it help me?",
+        "What are the possible side effects?",
+        "How will we know if the medicine is working?"
+      ]
+    },
+    {
+      "when": "When planning a procedure or surgery",
+      "qs": [
+        "What are the specific risks of this procedure for my condition?",
+        "What precautions will the team take to keep me safe?",
+        "What should I do if I have a problem after the procedure?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known which specific medicines or combinations of medicines are best for each person with the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Due to the lack of evidence, current guidelines do not provide a clear therapeutic strategy regarding treatment escalation."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how to best predict when a person's condition will get worse, so that the right treatment can be started at the right time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Finally, the development of a risk score is of utmost importance to guide clinical therapy."
+        }
+      ]
+    }
+  ]
+}

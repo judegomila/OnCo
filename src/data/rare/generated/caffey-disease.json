@@ -1,0 +1,517 @@
+{
+  "orpha": "1310",
+  "slug": "caffey-disease",
+  "name": "Caffey disease",
+  "synonyms": [
+    "Infantile cortical hyperostosis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1310",
+      "url": "https://www.orpha.net/en/disease/detail/1310",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Baksi 2026: Dental management considerations in a child with sequelae of infantile cortical hyperostosis (Caffey disease): a case report",
+      "url": "https://doi.org/10.3389/fdmed.2026.1858800",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Lee 2021: Differential Diagnosis between Child Abuse and Infantile Cortical Hyperostosis: A Case Report and Literature Review",
+      "url": "https://doi.org/10.3390/ijerph182212269",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Chapman 2020: Radiographic overlap of recurrent Caffey disease and chronic recurrent multifocal osteomyelitis (CRMO) with considerations of molecular origins",
+      "url": "https://doi.org/10.1007/s00247-019-04590-3",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Caffey disease is a rare inflammatory bone condition that usually starts in infancy. It causes painful swelling of bones, often the jaw, along with fever and irritability. It typically settles on its own, though some children are left with changes to their jaw or bones.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Infantile cortical hyperostosis (Caffey disease) is a rare, self-limiting inflammatory disorder of early infancy characterized by subperiosteal new bone formation and a clinical triad of fever, soft tissue swelling, and hyperirritability, often accompanied by episodic inflammatory exacerbations."
+      },
+      {
+        "src": "S2",
+        "quote": "The mandible is one of the most frequently affected bones, and craniofacial involvement may result in facial asymmetry, tenderness, and functional disturbances during a critical stage of craniofacial growth and primary dentition development."
+      },
+      {
+        "src": "S2",
+        "quote": "Although the disease generally resolves spontaneously, residual craniofacial changes and functional sequelae may interfere with feeding, oral function, and caregiverassisted hygiene practices, potentially affecting oral health."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Caffey disease is a rare inflammatory bone condition that usually settles on its own in early childhood. It brings repeated episodes of new bone forming under the bone's outer covering, with fever, swelling and irritability. The jaw is one of the bones most often affected, along with the collarbones and long bones.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Infantile cortical hyperostosis (Caffey disease) is a rare, self-limiting inflammatory disorder of early infancy characterized by subperiosteal new bone formation and a clinical triad of fever, soft tissue swelling, and hyperirritability, often accompanied by episodic inflammatory exacerbations."
+        },
+        {
+          "src": "S2",
+          "quote": "Infantile cortical hyperostosis (Caffey disease) is an uncommon, self-limiting inflammatory disorder characterized by episodic subperiosteal bone formation, most frequently involving the mandible, clavicle, and long bones."
+        }
+      ]
+    },
+    {
+      "text": "The condition typically begins between birth and five months of age and usually resolves by two years. However, recurrent or delayed onset in older children or adolescents can occur. The disease may be linked to a genetic mutation in the COL1A1 gene, which codes for the alpha-one chain of type 1 collagen.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The bone changes typically begin between birth and five months of age and resolve by two years."
+        },
+        {
+          "src": "S4",
+          "quote": "Interestingly, the disease may not just occur in the infant, and it may be due to a genetic mutation in the alpha-one chain of type 1 collagen (COL1A1). Recurrent or delayed onset in the older child or adolescent also occurs."
+        }
+      ]
+    },
+    {
+      "text": "Radiological findings typically show subperiosteal cortical hyperostosis involving the mandible, long bones, clavicles, scapulae, and ribs. In the long bones, the pattern usually involves the diaphysis with sparing of the epiphysis. Mandibular involvement is seen in 70 to 90% of cases and is a key feature for diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Radiological findings of subperiosteal cortical hyperostosis typically involve the mandible, long bones, clavicles, scapulae, and ribs; however, any bone may be involved."
+        },
+        {
+          "src": "S3",
+          "quote": "The pattern of long bone invasion includes the diaphysis, with sparing of the epiphysis."
+        },
+        {
+          "src": "S3",
+          "quote": "Mandibular involvement is seen in 70–90% of the cases and can be useful to differentiate Caffey disease from child abuse."
+        }
+      ]
+    },
+    {
+      "text": "Caffey disease can be mistaken for child abuse because both can show new bone forming around the bones. Key differences include the jaw and skull being affected in Caffey disease, the ends of long bones being spared, and no actual fractures. A careful clinical and radiological assessment is needed to tell them apart.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Caffey disease may resemble a fracture with cortical hyperostosis and should be ruled out along with a few other metabolic diseases, prior to determining a diagnosis of child abuse."
+        },
+        {
+          "src": "S3",
+          "quote": "First, unlike the bone lesions of Caffey disease that characteristically involve the mandible and skull, no flat bone involvement was evident in our case."
+        },
+        {
+          "src": "S3",
+          "quote": "Second, in Caffey disease, a diaphyseal involvement with sparing of the epiphysis is common; however, the periosteal thickening observed in this case was at the epiphysis and metaphysis."
+        },
+        {
+          "src": "S3",
+          "quote": "Third and most importantly, there were cortical disruptions of bone indicating a fracture."
+        }
+      ]
+    },
+    {
+      "text": "The condition usually settles on its own, but some children are left with changes to the face and jaw. These can make feeding, mouth use and tooth cleaning harder, which may affect oral health. Long-term follow-up is advised to spot any later effects.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although the disease generally resolves spontaneously, residual craniofacial changes and functional sequelae may interfere with feeding, oral function, and caregiverassisted hygiene practices, potentially affecting oral health."
+        },
+        {
+          "src": "S2",
+          "quote": "Long-term monitoring is therefore essential to identify any delayed effects."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Mandible involvement",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mandibular involvement is seen in 70–90% of the cases and can be useful to differentiate Caffey disease from child abuse."
+        }
+      ],
+      "value": "70 to 90%"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The bone changes typically begin between birth and five months of age and resolve by two years."
+        }
+      ],
+      "value": "Birth to 5 months"
+    },
+    {
+      "text": "Typical age of resolution",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The bone changes typically begin between birth and five months of age and resolve by two years."
+        }
+      ],
+      "value": "By 2 years"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Unknown."
+        }
+      ],
+      "value": "Autosomal dominant or unknown"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition may be caused by a genetic change in the COL1A1 gene, which makes the alpha-one chain of type 1 collagen.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Interestingly, the disease may not just occur in the infant, and it may be due to a genetic mutation in the alpha-one chain of type 1 collagen (COL1A1)."
+        }
+      ]
+    },
+    {
+      "text": "The condition involves new bone forming under the periosteum, the membrane that covers the bone. This is called subperiosteal new bone formation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Infantile cortical hyperostosis (Caffey disease) is a rare, self-limiting inflammatory disorder of early infancy characterized by subperiosteal new bone formation and a clinical triad of fever, soft tissue swelling, and hyperirritability, often accompanied by episodic inflammatory exacerbations."
+        }
+      ]
+    },
+    {
+      "text": "The jaw is one of the bones most often affected. Involvement of the face and jaw can bring facial asymmetry, tenderness and problems with mouth function.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The mandible is one of the most frequently affected bones, and craniofacial involvement may result in facial asymmetry, tenderness, and functional disturbances during a critical stage of craniofacial growth and primary dentition development."
+        }
+      ]
+    },
+    {
+      "text": "The condition usually resolves on its own by around two years of age, but some children may be left with residual changes to their jaw or bones.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The bone changes typically begin between birth and five months of age and resolve by two years."
+        },
+        {
+          "src": "S2",
+          "quote": "Although the disease generally resolves spontaneously, residual craniofacial changes and functional sequelae may interfere with feeding, oral function, and caregiverassisted hygiene practices, potentially affecting oral health."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Bone changes typically begin between birth and five months of age.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The bone changes typically begin between birth and five months of age and resolve by two years."
+        }
+      ],
+      "age": "Birth to 5 months",
+      "title": "Onset"
+    },
+    {
+      "text": "The disease usually resolves by two years of age.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The bone changes typically begin between birth and five months of age and resolve by two years."
+        }
+      ],
+      "age": "By 2 years",
+      "title": "Resolution"
+    },
+    {
+      "text": "Recurrent or delayed onset can occur in older children or adolescents.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Recurrent or delayed onset in the older child or adolescent also occurs."
+        }
+      ],
+      "age": "Older child or adolescent",
+      "title": "Recurrence"
+    }
+  ],
+  "body": [
+    {
+      "text": "The jaw (mandible) is one of the most frequently affected bones, involved in 70 to 90% of cases. This can lead to facial asymmetry and tenderness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mandibular involvement is seen in 70–90% of the cases and can be useful to differentiate Caffey disease from child abuse."
+        },
+        {
+          "src": "S2",
+          "quote": "The mandible is one of the most frequently affected bones, and craniofacial involvement may result in facial asymmetry, tenderness, and functional disturbances during a critical stage of craniofacial growth and primary dentition development."
+        }
+      ],
+      "part": "Jaw (mandible)",
+      "name": "Mandible"
+    },
+    {
+      "text": "Long bones can be affected, usually involving the shaft (diaphysis) while sparing the ends (epiphysis).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Radiological findings of subperiosteal cortical hyperostosis typically involve the mandible, long bones, clavicles, scapulae, and ribs; however, any bone may be involved."
+        },
+        {
+          "src": "S3",
+          "quote": "The pattern of long bone invasion includes the diaphysis, with sparing of the epiphysis."
+        }
+      ],
+      "part": "Long bones",
+      "name": "Long bones"
+    },
+    {
+      "text": "The collarbones (clavicles), shoulder blades (scapulae), and ribs can also be involved, though any bone may be affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Radiological findings of subperiosteal cortical hyperostosis typically involve the mandible, long bones, clavicles, scapulae, and ribs; however, any bone may be involved."
+        }
+      ],
+      "part": "Collarbones, shoulder blades, ribs",
+      "name": "Other bones"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on clinical features such as fever, soft tissue swelling and pain, together with radiological findings of subperiosteal cortical hyperostosis, particularly in the mandible and long bones.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Caffey disease is a rare condition characterized by massive hyperostosis with fever, soft tissue swelling, and pain."
+        },
+        {
+          "src": "S3",
+          "quote": "Radiological findings of subperiosteal cortical hyperostosis typically involve the mandible, long bones, clavicles, scapulae, and ribs; however, any bone may be involved."
+        }
+      ]
+    },
+    {
+      "text": "It can be mistaken for child abuse and other metabolic bone diseases. A thorough evaluation is needed to rule out these conditions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Caffey disease may resemble a fracture with cortical hyperostosis and should be ruled out along with a few other metabolic diseases, prior to determining a diagnosis of child abuse."
+        },
+        {
+          "src": "S3",
+          "quote": "Other medical conditions to be considered include osteopenia of prematurity, rickets, scurvy, secondary hyperparathyroidism, Menkes kinky hair syndrome, as well as some skeletal dysplasias, malignancies, neuromuscular disorders or other diseases that result in osteopenia because of limited mobility."
+        }
+      ]
+    },
+    {
+      "text": "The condition may be due to a genetic mutation in COL1A1, though genetic confirmation was not available in one reported case.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Interestingly, the disease may not just occur in the infant, and it may be due to a genetic mutation in the alpha-one chain of type 1 collagen (COL1A1)."
+        },
+        {
+          "src": "S2",
+          "quote": "Genetic confirmation of COL1A1 mutation was not available."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Child abuse",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Caffey disease may resemble a fracture with cortical hyperostosis and should be ruled out along with a few other metabolic diseases, prior to determining a diagnosis of child abuse."
+        },
+        {
+          "src": "S3",
+          "quote": "First, unlike the bone lesions of Caffey disease that characteristically involve the mandible and skull, no flat bone involvement was evident in our case."
+        },
+        {
+          "src": "S3",
+          "quote": "Second, in Caffey disease, a diaphyseal involvement with sparing of the epiphysis is common; however, the periosteal thickening observed in this case was at the epiphysis and metaphysis."
+        },
+        {
+          "src": "S3",
+          "quote": "Third and most importantly, there were cortical disruptions of bone indicating a fracture."
+        }
+      ],
+      "name": "Child abuse"
+    },
+    {
+      "text": "Osteogenesis imperfecta",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Osteogenesis imperfecta (OI), one of the major differential diagnoses of child abuse, is a genetic disorder of collagen formation that results in brittle bones."
+        }
+      ],
+      "name": "Osteogenesis imperfecta"
+    },
+    {
+      "text": "Chronic recurrent multifocal osteomyelitis (CRMO)",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In more recent years, another type of inflammatory bone disorder, chronic sterile osteomyelitis, has been frequently recognized and, depending on the radiographic stage or the diagnostic modality used, may have characteristics overlapping with Caffey disease."
+        }
+      ],
+      "name": "Chronic recurrent multifocal osteomyelitis (CRMO)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "The condition is self-limiting and usually settles on its own.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Infantile cortical hyperostosis (Caffey disease) is a rare, self-limiting inflammatory disorder of early infancy characterized by subperiosteal new bone formation and a clinical triad of fever, soft tissue swelling, and hyperirritability, often accompanied by episodic inflammatory exacerbations."
+        },
+        {
+          "src": "S2",
+          "quote": "Although the disease generally resolves spontaneously, residual craniofacial changes and functional sequelae may interfere with feeding, oral function, and caregiverassisted hygiene practices, potentially affecting oral health."
+        }
+      ],
+      "name": "Spontaneous resolution",
+      "use": "Natural course of the disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Dental management may be required for children with residual jaw changes and early childhood caries. This can include restorations, extractions, and preventive care, sometimes under general anaesthesia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Considering high caries risk, extent of disease, limited cooperation, and systemic status, full-mouth rehabilitation under general anesthesia was undertaken."
+        },
+        {
+          "src": "S2",
+          "quote": "Treatment included glass ionomer restorations in posterior teeth, anterior composite restoration, extraction of a non-restorable molar, pit and fissure sealants, and topical fluoride application."
+        }
+      ],
+      "name": "Dental management",
+      "use": "Management of early childhood caries and residual jaw changes",
+      "watch": "Requires individualized, multidisciplinary planning.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern is listed as autosomal dominant or unknown. The condition may be linked to a mutation in the COL1A1 gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Unknown."
+        },
+        {
+          "src": "S4",
+          "quote": "Interestingly, the disease may not just occur in the infant, and it may be due to a genetic mutation in the alpha-one chain of type 1 collagen (COL1A1)."
+        }
+      ],
+      "q": "What is the chance of my child inheriting this condition?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Residual jaw changes can interfere with feeding and oral function, which may affect oral health.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although the disease generally resolves spontaneously, residual craniofacial changes and functional sequelae may interfere with feeding, oral function, and caregiverassisted hygiene practices, potentially affecting oral health."
+        }
+      ],
+      "title": "Feeding and oral health"
+    },
+    {
+      "text": "Children with residual jaw changes and developmental delays may be at higher risk of early childhood caries.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Residual mandibular enlargement, feeding difficulty, and developmental challenges resulting from the disease may predispose affected children to early childhood caries (ECC)."
+        }
+      ],
+      "title": "Dental care"
+    },
+    {
+      "text": "Long-term monitoring is recommended to identify any delayed effects of the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Long-term monitoring is therefore essential to identify any delayed effects."
+        }
+      ],
+      "title": "Monitoring"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests do we need to rule out other conditions like child abuse or osteogenesis imperfecta?",
+        "Is genetic testing for COL1A1 available, and what would it tell us?",
+        "How will we know if the disease is resolving or if there are any long-term effects?"
+      ]
+    },
+    {
+      "when": "Treatment and care",
+      "qs": [
+        "What can we do at home to help with feeding and oral hygiene?",
+        "How often should we see a dentist, and what should we look for?",
+        "Are there any signs of a flare-up that should make us contact the medical team?"
+      ]
+    },
+    {
+      "when": "Family and future",
+      "qs": [
+        "What is the chance of my other children or future children being affected?",
+        "Should other family members be tested for the COL1A1 mutation?",
+        "What kind of long-term monitoring is recommended as my child grows?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the disease is not fully understood, though it may be linked to a COL1A1 mutation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Interestingly, the disease may not just occur in the infant, and it may be due to a genetic mutation in the alpha-one chain of type 1 collagen (COL1A1)."
+        }
+      ]
+    },
+    {
+      "text": "The direct link between Caffey disease and early childhood caries is not established and is thought to be indirect.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "While these risk pathways are biologically plausible, there is a lack of disease-specific evidence linking infantile cortical hyperostosis to ECC, and current understanding is largely extrapolated from broader pediatric and medically compromised populations."
+        }
+      ]
+    },
+    {
+      "text": "Evidence linking Caffey disease to altered occlusal development is limited.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, evidence linking Caffey disease to altered occlusal development remains limited."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "orpha": "899",
+  "slug": "walker-warburg-syndrome",
+  "name": "Walker-Warburg syndrome",
+  "synonyms": [
+    "HARD syndrome",
+    "Hydrocephalus-agyria-retinal dysplasia syndrome",
+    "WWS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:899",
+      "url": "https://www.orpha.net/en/disease/detail/899",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Martínez-Lage 1995: Neurosurgical management of Walker-Warburg syndrome",
+      "url": "https://doi.org/10.1007/bf00570255",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Al 2018: B3GALNT2-Related Dystroglycanopathy: Expansion of the Phenotype with Novel Mutation Associated with Muscle-Eye-Brain Disease, Walker-Warburg Syndrome, Epileptic Encephalopathy-West Syndrome, and Sensorineural Hearing Loss",
+      "url": "https://doi.org/10.1055/s-0038-1651519",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Nabhan 2017: Cystic kidneys in fetal Walker-Warburg syndrome with POMT2 mutation: Intrafamilial phenotypic variability in four siblings and review of literature",
+      "url": "https://doi.org/10.1002/ajmg.a.38393",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Walker-Warburg syndrome is a genetic condition that is passed down in families. It is very rare, with fewer than 1 in 1,000,000 people in the UK having it.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S1",
+        "quote": "How common: Point prevalence, United Kingdom: &lt;1 / 1 000 000."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Walker-Warburg syndrome is a severe form of congenital muscular dystrophy. It is caused by problems with a protein called alpha-dystroglycan. It affects the central nervous system, eyes, and muscles. It is inherited in an autosomal recessive pattern. This means a child must inherit two copies of the altered gene, one from each parent. It is linked to at least 15 different genes. These include POMT1, POMT2, POMGNT1, FKTN, and ISPD. The condition often leads to death in the first weeks of life.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Walker-Warburg syndrome (WWS) is a severe form of congenital muscular dystrophy secondary to α-dystroglycanopathy with muscle, brain, and eye abnormalities often leading to death in the first weeks of life."
+        },
+        {
+          "src": "S4",
+          "quote": "It is transmitted in an autosomal recessive pattern, and has been linked to at least 15 different genes; including protein O-mannosyltransferase 1 (POMT1), protein O-mannosyltransferase 2 (POMT2), protein O-mannose beta-1,2-N acetylglucosaminyltransferase (POMGNT1), fukutin (FKTN), isoprenoid synthase domain-containing protein (ISPD), and other genes."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterised by severe brain malformations, such as lissencephaly (a smooth brain surface) and hydrocephalus (fluid on the brain), as well as eye abnormalities and muscle weakness. These features are present from birth or even before.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The affected child has severe neurological disease since birth, including muscle disease manifested as hypotonia, muscle weakness, and wasting with elevated creatine kinase, eye disease including microphthalmia and blindness, brain disease with extensive brain malformations including massive hydrocephalus, diffuse cobblestone-lissencephaly, deformed craniocervical junction, and pontocerebellar hypoplasia."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be made through imaging of the brain, such as computed tomography (CT), which can show the characteristic brain defects. Genetic testing can confirm the diagnosis by identifying mutations in one of the known genes, such as POMT2.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis was established by the detection of lissencephaly, hydrocephalus, and cerebellar malformation on computed tomography."
+        },
+        {
+          "src": "S4",
+          "quote": "Whole exome sequencing of the fetus revealed a highly conserved missense mutation in POMT2 that is known to cause WWS with brain and eye anomalies."
+        }
+      ]
+    },
+    {
+      "text": "Management can include surgery to drain fluid from the brain (ventriculoperitoneal shunt) or to repair an encephalocele (a sac of brain tissue outside the skull).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Eight patients were treated with ventriculoperitoneal shunts and seven underwent encephalocele repair."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "A rare genetic condition",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: point prevalence, united kingdom: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Inherited in an autosomal recessive pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Affects the brain, eyes, and muscles",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Walker-Warburg syndrome (WWS) is a severe form of congenital muscular dystrophy secondary to α-dystroglycanopathy with muscle, brain, and eye abnormalities often leading to death in the first weeks of life."
+        }
+      ],
+      "value": "Brain, eyes, muscles"
+    },
+    {
+      "text": "Often diagnosed before or at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ],
+      "value": "Antenatal, Infancy, Neonatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Walker-Warburg syndrome is a severe form of congenital muscular dystrophy caused by a problem with a protein called alpha-dystroglycan. It affects the muscles, brain and eyes. It often leads to death in the first weeks of life.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Walker-Warburg syndrome (WWS) is a severe form of congenital muscular dystrophy secondary to α-dystroglycanopathy with muscle, brain, and eye abnormalities often leading to death in the first weeks of life."
+        }
+      ]
+    },
+    {
+      "text": "Changes in the B3GALNT2 gene have recently been linked to dystroglycanopathy. This is a well-known type of congenital muscular dystrophy. The gene makes an enzyme that helps add sugar to a protein called alpha-dystroglycan.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mutations in B3GALNT2 , encoding a glycosyltransferase enzyme involved in α-dystroglycan glycosylation, have been recently associated with dystroglycanopathy, a well-recognized subtype of congenital muscular dystrophy (CMD)."
+        }
+      ]
+    },
+    {
+      "text": "Brain disease with widespread brain defects. These include a large build-up of fluid in the brain, a bumpy and smooth brain surface, a deformed joint between the skull and neck, and underdevelopment of the brainstem and cerebellum.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "brain disease with extensive brain malformations including massive hydrocephalus, diffuse cobblestone-lissencephaly, deformed craniocervical junction, and pontocerebellar hypoplasia."
+        }
+      ]
+    },
+    {
+      "text": "The eyes are affected, leading to vision problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "eye disease including microphthalmia and blindness, brain disease with extensive brain malformations including massive hydrocephalus, diffuse cobblestone-lissencephaly, deformed craniocervical junction, and pontocerebellar hypoplasia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Brain abnormalities can be seen on scans.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "termination of the fourth pregnancy based on antenatal MRI identification of brain and kidney anomalies that heralded proper and deep clinical phenotyping."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Babies are very weak, with poor muscle tone and difficulty moving.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The affected child has severe neurological disease since birth, including muscle disease manifested as hypotonia, muscle weakness, and wasting with elevated creatine kinase, eye disease including microphthalmia and blindness, brain disease with extensive brain malformations including massive hydrocephalus, diffuse cobblestone-lissencephaly, deformed craniocervical junction, and pontocerebellar hypoplasia."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "At birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "Severe malformations such as lissencephaly (smooth brain), hydrocephalus (fluid on the brain), and cerebellar hypoplasia (underdeveloped cerebellum).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Lissencephaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hydrocephalus: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebellar hypoplasia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Problems such as microphthalmia (small eyes), retinal dysplasia (abnormal retina), and blindness.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microphthalmia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Retinal dysplasia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "eye disease including microphthalmia and blindness"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Weakness, low tone (hypotonia), and wasting.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Muscle weakness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "muscle disease manifested as hypotonia, muscle weakness, and wasting with elevated creatine kinase"
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "Cystic kidneys have been reported in some cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "large cystic kidneys in the fetus and another sibling."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Brain scans (CT) showing characteristic malformations like lissencephaly and hydrocephalus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis was established by the detection of lissencephaly, hydrocephalus, and cerebellar malformation on computed tomography."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing to find a mutation in one of the known genes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Whole exome sequencing of the fetus revealed a highly conserved missense mutation in POMT2 that is known to cause WWS with brain and eye anomalies."
+        }
+      ]
+    },
+    {
+      "text": "Prenatal diagnosis using MRI.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "termination of the fourth pregnancy based on antenatal MRI identification of brain and kidney anomalies that heralded proper and deep clinical phenotyping."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Surgery to repair an encephalocele (a sac of brain tissue outside the skull).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Eight patients were treated with ventriculoperitoneal shunts and seven underwent encephalocele repair."
+        }
+      ],
+      "name": "Encephalocele repair",
+      "use": "To repair an encephalocele",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific gene mutation has been found?",
+        "What does this mean for my child's development?",
+        "What support services are available for our family?"
+      ]
+    },
+    {
+      "when": "For future pregnancies",
+      "qs": [
+        "What are the chances of having another child with this condition?",
+        "What prenatal testing options are available?",
+        "Can we be tested to see if we are carriers?"
+      ]
+    },
+    {
+      "when": "For daily care",
+      "qs": [
+        "How can we manage my child's muscle weakness?",
+        "What should we do if my child has a seizure?",
+        "Who can help us with my child's vision problems?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition was unknown at the time of some early reports.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present its cause is unknown, but clinical evidence strongly suggests that it is an autosomal-recessively inherited disorder."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "orpha": "429",
+  "slug": "hypochondroplasia",
+  "name": "Hypochondroplasia",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:429",
+      "url": "https://www.orpha.net/en/disease/detail/429",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Schlüter 2011: Diagnostics and management of sleep-related respiratory disturbances in children with skeletal dysplasia caused by FGFR3 mutations (achondroplasia and hypochondroplasia)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21873755/",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Dauber 2027: Diagnosis of hypochondroplasia: international Delphi consensus recommendations",
+      "url": "https://doi.org/10.1038/s41574-026-01296-z",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Paley 2021: Extensive Limb Lengthening for Achondroplasia and Hypochondroplasia",
+      "url": "https://doi.org/10.3390/children8070540",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Sabir 2021: Earlier detection of hypochondroplasia: A large single-center UK case series and systematic review",
+      "url": "https://doi.org/10.1002/ajmg.a.61912",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Yao 2019: Identification of a novel mutation of FGFR3 gene in a large Chinese pedigree with hypochondroplasia by next-generation sequencing: A case report and brief literature review",
+      "url": "https://doi.org/10.1097/md.0000000000014157",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Muguet 2019: Acanthosis nigricans, hypochondroplasia, and FGFR3 mutations: Findings with five new patients, and a review of the literature",
+      "url": "https://doi.org/10.1111/pde.13748",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Tanaka 2003: The comparison of the effects of short-term growth hormone treatment in patients with achondroplasia and with hypochondroplasia",
+      "url": "https://doi.org/10.1507/endocrj.50.69",
+      "kind": "study"
+    },
+    "S10": {
+      "label": "Pinto 2014: Efficacy and safety of growth hormone treatment in children with hypochondroplasia: comparison with an historical cohort",
+      "url": "https://doi.org/10.1159/000364807",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Chen 2013: Detection of a de novo Y278C mutation in FGFR3 in a pregnancy with severe fetal hypochondroplasia: prenatal diagnosis and literature review",
+      "url": "https://doi.org/10.1016/j.tjog.2013.10.023",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Galetaki 2026: Parental Perception of Quality of Life and Impact of Short Stature in Children with Hypochondroplasia and Other Genetic Causes of Short Stature",
+      "url": "https://doi.org/10.1159/000545318",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Reddy 2026: Natural history of hypochondroplasia: A retrospective, matched-cohort study using the Clinical Practice Research Datalink (CPRD) Aurum database",
+      "url": "https://doi.org/10.1016/j.bone.2026.118016",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Galetaki 2026: Phase 2 Trial of Vosoritide Use in Patients with Hypochondroplasia: A Pharmacokinetic/Pharmacodynamic Analysis",
+      "url": "https://doi.org/10.1159/000542102",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Hypochondroplasia is a rare genetic condition that causes disproportionate short stature and a relatively large head. It is often mild and can be easily overlooked during infancy.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Hypochondroplasia is a skeletal dysplasia caused by pathogenic variants in FGFR3 and characterized by disproportionate short stature and relative macrocephaly."
+      },
+      {
+        "src": "S5",
+        "quote": "Classically HCH presents in toddlers or school-age children, as limb-to-trunk disproportion and is often mild and easily overlooked during infancy."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hypochondroplasia is a rare, autosomal dominant skeletal dysplasia caused by pathogenic variants in the FGFR3 gene. It is characterized by disproportionate short stature, short limbs, and variable lumbar lordosis. It is generally considered the mildest form of chondrodysplasia.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Hypochondroplasia (HCH) is a rare autosomal dominant skeletal dysplasia condition caused by FGFR3 mutations leading to disproportionate short stature."
+        },
+        {
+          "src": "S6",
+          "quote": "Hypochondroplasia (HCH) is the mildest form of chondrodysplasia characterized by disproportionate short stature, short extremities, and variable lumbar lordosis."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be challenging, particularly in early childhood or in individuals with mild presentations, which often leads to delayed diagnosis. An international Delphi consensus has proposed diagnostic criteria, integrating clinical, anthropometric, radiographic, neuroimaging, and genetic findings to standardize diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnostic uncertainty remains common, particularly in early childhood and in individuals with mild or atypical presentations, leading to delayed diagnosis, inconsistent management, and challenges in counselling and care planning."
+        },
+        {
+          "src": "S3",
+          "quote": "The panel integrated clinical, anthropometric, radiographic, neuroimaging and genetic criteria to define diagnostic categories that can be applied across diverse health-care settings globally."
+        }
+      ]
+    },
+    {
+      "text": "While often mild, individuals with hypochondroplasia can experience medical complications and psychosocial consequences. A retrospective study found that people with hypochondroplasia had higher rates of cardiovascular, orthopaedic, respiratory, and mental health events compared to matched controls, highlighting the need for coordinated, multidisciplinary care.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Individuals can be affected by medical complications and psychosocial consequences and have unmet needs for multidisciplinary care."
+        },
+        {
+          "src": "S15",
+          "quote": "The highest event rates for participants with hypochondroplasia involved cardiovascular, orthopaedic, respiratory, mental health, and ear, nose and throat (ENT) systems."
+        },
+        {
+          "src": "S15",
+          "quote": "Event rates for the selected comorbidities combined were higher in participants with hypochondroplasia versus controls (rate ratio [RR] 2.13, 95% confidence interval [CI] 1.98-2.28)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Primary Gene",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: FGFR3."
+        }
+      ],
+      "value": "FGFR3"
+    },
+    {
+      "text": "Very Frequent Feature",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Brachydactyly: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Brachydactyly (99-80%)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A pathogenic variant in the FGFR3 gene is present.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Hypochondroplasia (HCH) is a rare autosomal dominant skeletal dysplasia condition caused by FGFR3 mutations leading to disproportionate short stature."
+        }
+      ]
+    },
+    {
+      "text": "The variant affects the FGFR3 protein.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This heterozygous mutation results in substitution of serine for phenylalanine at amino acid 351 (p.S351F) and co-segregates with the phenotype in this family."
+        }
+      ]
+    },
+    {
+      "text": "This leads to limb-to-trunk disproportion.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Classically HCH presents in toddlers or school-age children, as limb-to-trunk disproportion and is often mild and easily overlooked during infancy."
+        }
+      ]
+    },
+    {
+      "text": "The result is disproportionate short stature.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hypochondroplasia is a skeletal dysplasia caused by pathogenic variants in FGFR3 and characterized by disproportionate short stature and relative macrocephaly."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Antenatal: The condition can sometimes be detected before birth, which may show reduced femur and humerus length, and increased biparietal diameter and head circumference.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Key markers (consistent in both groups) included reduced; femur length, humeral length and increased; biparietal diameter and head circumference."
+        },
+        {
+          "src": "S5",
+          "quote": "Inclusion criteria were patients with confirmed molecular HCH diagnosis (by age 3 years) and presenting with short long-bones or large head size on antenatal ultrasound scan."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Infancy: The condition is often mild and can be easily overlooked during the first year of life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Classically HCH presents in toddlers or school-age children, as limb-to-trunk disproportion and is often mild and easily overlooked during infancy."
+        }
+      ],
+      "age": "Infancy",
+      "title": "First year"
+    },
+    {
+      "text": "The difference in limb and trunk length becomes more apparent, which is the classical time for presentation.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Classically HCH presents in toddlers or school-age children, as limb-to-trunk disproportion and is often mild and easily overlooked during infancy."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Toddler and school-age"
+    },
+    {
+      "text": "Some individuals are not diagnosed until they are adults.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Mean age (standard deviation) at first recorded hypochondroplasia code was 29.20 (20.2) years."
+        }
+      ],
+      "age": "Adult",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition can cause short fingers and toes (brachydactyly), bowing of the long bones, and changes in the shape of the pelvis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Brachydactyly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Bowing of the long bones: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of pelvic girdle bone morphology: Frequent (79-30%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Skeletal system"
+    },
+    {
+      "text": "A relatively large head (macrocephaly) is an occasional feature of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Macrocephaly: Occasional (29-5%)."
+        }
+      ],
+      "part": "Head",
+      "name": "Head"
+    },
+    {
+      "text": "In some patients, extensive darkening and thickening of the skin (acanthosis nigricans) can develop, often starting in childhood.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Early development of extensive acanthosis nigricans (AN) is a key feature in some patients who have hypochondroplasia (HCH) in association with FGFR3 mutations."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Sleep study: A sleep study (polysomnography) is recommended for children with achondroplasia to check for sleep-related breathing problems, even if they do not have obvious symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We therefore think that not only those children with a history suggestive of SRD, but all achondroplastic children should be evaluated by PSG."
+        }
+      ],
+      "organ": "Sleep",
+      "test": "Polysomnography",
+      "who": "Children",
+      "start": "Not specified",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on a combination of clinical features, measurements, X-rays, brain scans, and genetic testing. An international consensus has proposed diagnostic criteria to help standardize the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The panel integrated clinical, anthropometric, radiographic, neuroimaging and genetic criteria to define diagnostic categories that can be applied across diverse health-care settings globally."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be detected before birth on an ultrasound scan. Prenatal molecular diagnosis is also possible.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Prenatal diagnosis of abnormal ultrasound findings suspicious of ACH should include a differential diagnosis of HCH by molecular analysis of FGFR3."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often delayed, particularly in early childhood or in people with mild or atypical presentations.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnostic uncertainty remains common, particularly in early childhood and in individuals with mild or atypical presentations, leading to delayed diagnosis, inconsistent management, and challenges in counselling and care planning."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Hypochondroplasia is often considered on the differential diagnosis when achondroplasia is suspected. Molecular analysis of the FGFR3 gene can distinguish between them.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Prenatal diagnosis of abnormal ultrasound findings suspicious of ACH should include a differential diagnosis of HCH by molecular analysis of FGFR3."
+        }
+      ],
+      "name": "Achondroplasia"
+    },
+    {
+      "text": "This study looks at how hypochondroplasia and other genetic causes of short stature, such as changes in the ACAN or NPR2 genes, or RASopathies, affect quality of life.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "This study investigates the impact of hypochondroplasia and other genetic causes (ACAN, NPR2 mutations, and RASopathy) of short stature on QoL."
+        }
+      ],
+      "name": "Other genetic causes of short stature"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Recombinant human growth hormone (r-hGH) has been studied in children with hypochondroplasia. Studies have shown it can improve growth rate and height, particularly when started early, but the effect varies greatly between individuals.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "r-hGH treatment is well tolerated and effective in improving growth in HCH patients, particularly when started early."
+        },
+        {
+          "src": "S10",
+          "quote": "The treatment effect varies greatly and must be evaluated for each patient during treatment to determine the value of continued therapy."
+        }
+      ],
+      "name": "Recombinant human growth hormone (r-hGH)",
+      "use": "To improve growth in children with hypochondroplasia",
+      "watch": "The treatment effect varies greatly and must be evaluated for each patient.",
+      "standing": "In use"
+    },
+    {
+      "text": "Extensive limb lengthening is a surgical procedure that can increase height. A long-term study showed it can be done safely and can lead to an increase in height into the normal range.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This long-term follow-up study shows that ELL can be done safely even with large lengthenings and that 4-segment lengthening may offer advantages over 2-segment lengthening."
+        },
+        {
+          "src": "S4",
+          "quote": "This is the first study to show that ELL can lead to an increase of height into the normal height range."
+        },
+        {
+          "src": "S4",
+          "quote": "There were few permanent sequelae of complications. The most serious was one paraparesis."
+        }
+      ],
+      "name": "Extensive limb lengthening",
+      "use": "To increase height",
+      "watch": "It is a major surgery with potential for complications, such as the one case of paraparesis reported in a study.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Hypochondroplasia is inherited in an autosomal dominant pattern. This means a person with the condition has one copy of the altered gene. In some cases, it is inherited from a parent, while in others it arises as a new mutation in the person and is not present in their parents.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S12",
+          "quote": "We describe a prenatal molecular diagnosis of hypochondroplasia (HCH) in a pregnancy not at risk of HCH"
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Studies have found that people with hypochondroplasia and other genetic causes of short stature may have lower quality of life scores in multiple domains compared to people with idiopathic short stature or growth hormone deficiency. Older age, male sex, and shorter stature may make these effects worse.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Patients with hypochondroplasia and other genetic causes of short stature had lower scores in multiple domains of QoL compared to ISS/GHD."
+        },
+        {
+          "src": "S13",
+          "quote": "Older age, male sex, and shorter stature may exacerbate effects on QoL."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "The condition can be associated with a higher burden of medical problems. Coordinated, multidisciplinary management starting early in life is recommended.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "These results highlight the medical burden of hypochondroplasia and need for coordinated, multidisciplinary management starting early in life."
+        }
+      ],
+      "title": "Medical care"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic variant that has been found, and what does it mean for my child's health?",
+        "What are the major and minor diagnostic criteria, and how does my child's presentation fit them?",
+        "What kind of multidisciplinary care team should we be seeing, and how often should we have check-ups?"
+      ]
+    },
+    {
+      "when": "Discussing treatment",
+      "qs": [
+        "Is my child a candidate for vosoritide or growth hormone therapy, and what are the expected benefits and risks?",
+        "How will we monitor my child's response to treatment, and how long will they need to be on it?",
+        "What are the long-term effects of the treatments we are considering?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What kind of support is available for my child's emotional and social well-being?",
+        "What should we expect as my child grows older, and what kind of medical problems might they be at risk for?",
+        "How can we prepare for genetic counselling for the rest of our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Mutational screening of the FGFR3 gene is still far from complete.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "However, mutational screening of the FGFR3 gene is still far from completeness."
+        }
+      ]
+    },
+    {
+      "text": "The long-term effects of growth hormone treatment on final height and bone mineral density in people with hypochondroplasia are not yet fully understood and require further studies.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Further studies would be required to confirm the other beneficial effects of GH treatment such as increase in bone mineral density in ACH and HCH and the effect on the final height."
+        }
+      ]
+    },
+    {
+      "text": "More studies are needed to identify which patient characteristics can predict how well a person will respond to vosoritide therapy and what their clinical outcomes will be.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "More studies are needed to identify specific patient characteristics that can predict response to therapy and clinical outcomes."
+        }
+      ]
+    }
+  ]
+}

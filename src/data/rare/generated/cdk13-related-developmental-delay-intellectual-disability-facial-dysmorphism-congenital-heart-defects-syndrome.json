@@ -1,0 +1,631 @@
+{
+  "orpha": "646278",
+  "slug": "cdk13-related-developmental-delay-intellectual-disability-facial-dysmorphism-congenital-heart-defects-syndrome",
+  "name": "CDK13-related developmental delay-intellectual disability-facial dysmorphism-congenital heart defects syndrome",
+  "synonyms": [
+    "CDK13-related disorder"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:646278",
+      "url": "https://www.orpha.net/en/disease/detail/646278",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Contrò 2025: CDK13-Related Disorder: Novel Insights From A Series of 27 Cases and Recommendations for Clinical Management",
+      "url": "https://doi.org/10.1111/cge.14726",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Hamilton 2019: CDK13-related disorder",
+      "url": "https://doi.org/10.1016/bs.adgen.2018.11.001",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Yakubov 2019: One-month-old girl presenting with pseudohypoaldosteronism leading to the diagnosis of CDK13-related disorder: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s13256-019-2319-x",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "CDK13-related disorder is a rare genetic condition that affects development, the face and the heart. It is caused by a change in the CDK13 gene and is usually new in the child, not inherited. It is very rare, with fewer than one in a million people affected worldwide.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "CDK13-related developmental delay-intellectual disability-facial dysmorphism-congenital heart defects syndrome. ORPHA:646278. Also called: CDK13-related disorder."
+      },
+      {
+        "src": "S1",
+        "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+      },
+      {
+        "src": "S4",
+        "quote": "CDK13 -related disorder is inherited in an autosomal dominant manner, and all cases are the result of a de novo CDK13 pathogenic variant."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "CDK13-related disorder is a rare autosomal dominant condition caused by pathogenic variants in the CDK13 gene. It was first described in 2016 and is characterised by congenital heart defects, intellectual disability, and distinctive facial features. The condition is extremely rare, affecting fewer than one in a million people worldwide.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In 2016, Sifrim and colleagues described the first group of patients carrying heterozygous pathogenic variants in CDK13 and sharing major clinical features mainly consisting of congenital heart defects, intellectual disability and peculiar facial features (Congenital Heart Defects, Dysmorphic Facial Features, and Intellectual Developmental Disorder; CHDFIDD, OMIM # 617360)."
+        },
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "A recent guideline based on 27 cases expanded the known clinical spectrum, identifying complex craniosynostosis, variable skeletal features such as cranio-cervical anomalies, and an ocular phenotype that includes bilateral congenital glaucoma, posterior embryotoxon, buphthalmos, and Duane anomaly. Two cases of mother-to-daughter transmission were also observed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Here we describe a group of 27 previously unreported patients to more accurately profile the clinical spectrum associated with CDK13 variants, disclosing novel associated findings, such as complex craniosynostosis and variable skeletal features (e.g., cranio-cervical anomalies)."
+        },
+        {
+          "src": "S2",
+          "quote": "We also focused on the ocular phenotype that appears to include bilateral congenital glaucoma, posterior embriotoxon, buphthalmos and Duane anomaly."
+        },
+        {
+          "src": "S2",
+          "quote": "Finally, we observed two cases of mother-to-daughter transmission."
+        }
+      ]
+    },
+    {
+      "text": "A review looked at 44 reported cases. It pointed out key signs, such as specific facial features, trouble feeding in infancy, and structural problems with the heart or brain. The review found many missense mutations in the protein kinase domain. It suggests a trend toward milder symptoms in patients with mutations predicted to cause haploinsufficiency. Missense mutations affecting amino acid residue 842 appear most likely to link to structural malformations.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In this chapter, we review the 44 cases of CDK13-related disorder reported to date, highlighting key clinical pointers to this diagnosis including characteristic craniofacial features, feeding difficulties in infancy, and the presence of structural heart or brain malformations."
+        },
+        {
+          "src": "S3",
+          "quote": "The spectrum of reported mutations is also described, demonstrating an excess of missense mutations arising in the protein kinase domain."
+        },
+        {
+          "src": "S3",
+          "quote": "Exploration of genotype-phenotype correlations suggests a trend toward milder phenotypes in patients with mutations predicted to cause haploinsufficiency of CDK13, while missense mutations affecting amino acid residue 842 appear most likely to be associated with structural malformations."
+        }
+      ]
+    },
+    {
+      "text": "A review gave care advice. It stressed the need for a baseline echocardiogram, careful watching for feeding and swallowing issues, and regular developmental checks. It also said researchers must clear up doubts about whether CDK13 haploinsufficiency causes the disease. More long-term data from large groups is needed to guide clinical care.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Differential diagnosis and recommendations for clinical care of patients with CDK13-related disorder are also described, emphasizing baseline echocardiography, vigilance for feeding and swallowing difficulties, and regular developmental evaluation as key components of care."
+        },
+        {
+          "src": "S3",
+          "quote": "Finally, future directions for CDK13 research are discussed, including the need to resolve uncertainty regarding pathogenicity of CDK13 haploinsufficiency, and to gather further longitudinal data from large cohorts in order to inform the clinical care of patients with this diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "A case report described a one-month-old girl who presented with pseudohypoaldosteronism, which led to the diagnosis of CDK13-related disorder. The authors concluded that the pseudohypoaldosteronism was probably a coincidental finding, because only limited information is known about CDK13-related disorders.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A 37-day-old Yemenite Jewish girl was presented to our institution with a clinical picture of pseudohypoaldosteronism due to abnormal facial features and a psychomotor developmental delay."
+        },
+        {
+          "src": "S4",
+          "quote": "Probably pseudohypoaldosteronism was a coincidental finding in this girl with a CDK13 mutation, but because only limited information is known about CDK13-related disorders, further investigation could be more informative to clarify this presentation."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Fewer than 1 in 1,000,000"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S4",
+          "quote": "CDK13 -related disorder is inherited in an autosomal dominant manner, and all cases are the result of a de novo CDK13 pathogenic variant."
+        }
+      ],
+      "value": "Autosomal dominant, all cases de novo"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy."
+        }
+      ],
+      "value": "Infancy or childhood"
+    },
+    {
+      "text": "Main features",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In 2016, Sifrim and colleagues described the first group of patients carrying heterozygous pathogenic variants in CDK13 and sharing major clinical features mainly consisting of congenital heart defects, intellectual disability and peculiar facial features (Congenital Heart Defects, Dysmorphic Facial Features, and Intellectual Developmental Disorder; CHDFIDD, OMIM # 617360)."
+        }
+      ],
+      "value": "Heart defects, intellectual disability, facial features"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This can lead to differences in how the face and heart develop before birth, and to intellectual disability.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In 2016, Sifrim and colleagues described the first group of patients carrying heterozygous pathogenic variants in CDK13 and sharing major clinical features mainly consisting of congenital heart defects, intellectual disability and peculiar facial features (Congenital Heart Defects, Dysmorphic Facial Features, and Intellectual Developmental Disorder; CHDFIDD, OMIM # 617360)."
+        }
+      ]
+    },
+    {
+      "text": "After birth, children may have feeding difficulties and structural problems with the heart or brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In this chapter, we review the 44 cases of CDK13-related disorder reported to date, highlighting key clinical pointers to this diagnosis including characteristic craniofacial features, feeding difficulties in infancy, and the presence of structural heart or brain malformations."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In infancy, children may have feeding difficulties and distinctive facial features. Some may also have heart or brain differences found at birth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In this chapter, we review the 44 cases of CDK13-related disorder reported to date, highlighting key clinical pointers to this diagnosis including characteristic craniofacial features, feeding difficulties in infancy, and the presence of structural heart or brain malformations."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "The face may have distinctive features such as a flat midface, broad nasal bridge, small mouth, low-set ears, and wide-set eyes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "all patients are characterized with developmental delay (motor and speech domains) and variable craniofacial features (hypertelorism, flat midface, broad nasal bridge, small mouth, low-set ears)"
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "The heart may have structural defects, most commonly atrial or ventricular septal defects (holes between the heart chambers).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "structural heart defects (most commonly atrial or ventricular septal defects)"
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The brain may have structural differences such as a thin or missing corpus callosum (the bridge of nerve fibres between the two halves of the brain), or Chiari malformations (where part of the brain extends into the spinal canal).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "structural brain abnormalities (hypoplastic or absent corpus callosum, periventricular leukomalacia or gliosis, Chiari malformations)"
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The eyes may be affected, with findings such as bilateral congenital glaucoma (high pressure in the eyes from birth), posterior embryotoxon, buphthalmos (enlarged eyes), and Duane anomaly (a problem with eye movement).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We also focused on the ocular phenotype that appears to include bilateral congenital glaucoma, posterior embriotoxon, buphthalmos and Duane anomaly."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The skull and spine may have differences, including complex craniosynostosis (where the bones of the skull join too early) and cranio-cervical anomalies (differences at the junction of the skull and neck).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "disclosing novel associated findings, such as complex craniosynostosis and variable skeletal features (e.g., cranio-cervical anomalies)"
+        }
+      ],
+      "part": "Skull and spine",
+      "name": "Skull and spine"
+    },
+    {
+      "text": "Feeding can be difficult, with problems such as gastroesophageal reflux (stomach acid flowing back into the food pipe) and velopharyngeal dysfunction (a problem with the soft palate and throat muscles).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Other common findings are feeding difficulties (gastroesophageal reflux, velopharyngeal dysfunction)"
+        }
+      ],
+      "part": "Feeding",
+      "name": "Feeding"
+    },
+    {
+      "text": "The kidneys may be affected in some cases, with findings such as duplicated or dilated collecting systems, or fused renal ectopia (where the kidneys are joined together or in an unusual position).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Bostwick et al. reported three patients with renal abnormalities (duplicated or dilated collecting systems, fused renal ectopia)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    }
+  ],
+  "checks": [
+    {
+      "text": "An echocardiogram (a scan of the heart) is recommended as a baseline check.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "emphasizing baseline echocardiography, vigilance for feeding and swallowing difficulties, and regular developmental evaluation as key components of care."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Echocardiography",
+      "who": "Children with CDK13-related disorder",
+      "start": "Baseline",
+      "repeat": "Baseline"
+    },
+    {
+      "text": "Regular developmental evaluation is recommended.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "emphasizing baseline echocardiography, vigilance for feeding and swallowing difficulties, and regular developmental evaluation as key components of care."
+        }
+      ],
+      "organ": "Development",
+      "test": "Developmental evaluation",
+      "who": "Children with CDK13-related disorder",
+      "start": "Regularly",
+      "repeat": "Regularly"
+    },
+    {
+      "text": "Vigilance for feeding and swallowing difficulties is recommended.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "emphasizing baseline echocardiography, vigilance for feeding and swallowing difficulties, and regular developmental evaluation as key components of care."
+        }
+      ],
+      "organ": "Feeding",
+      "test": "Feeding and swallowing assessment",
+      "who": "Children with CDK13-related disorder",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "No official clinical diagnostic criteria exist yet. Signs like developmental delay and unusual facial features suggest the condition, but they are not enough on their own. The diagnosis mainly relies on molecular genetic testing to find changes in the CDK13 gene.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although no clinical diagnostic criteria have been published, the clinical findings of developmental delay and facial dysmorphic features are suggestive, and the diagnosis of CDK13 -related disorder primarily depends on molecular genetic testing."
+        }
+      ]
+    },
+    {
+      "text": "A workup for suspected CDK13-related disorder should include a thorough physical examination, an MRI of the brain, an echocardiogram, and consultations with a neurologist, cardiologist, dietitian, and geneticist. More extensive research, such as radiology of the spine, may also be needed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Workup for suspected CDK13 gene mutations should include diligent physical examination; MRI of the brain; echocardiography; and consultations with a neurologist, cardiologist, dietitian, and geneticist."
+        },
+        {
+          "src": "S4",
+          "quote": "More extensive research may be required (such as radiology of the spine)."
+        }
+      ]
+    },
+    {
+      "text": "In one case, an infant presented with pseudohypoaldosteronism, which led to the diagnosis of CDK13-related disorder. The authors concluded that the pseudohypoaldosteronism was probably a coincidental finding.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A 37-day-old Yemenite Jewish girl was presented to our institution with a clinical picture of pseudohypoaldosteronism due to abnormal facial features and a psychomotor developmental delay."
+        },
+        {
+          "src": "S4",
+          "quote": "Probably pseudohypoaldosteronism was a coincidental finding in this girl with a CDK13 mutation, but because only limited information is known about CDK13-related disorders, further investigation could be more informative to clarify this presentation."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Pseudohypoaldosteronism type 1 can be mistaken for CDK13-related disorder. In one case, the clinical presentation corresponded to pseudohypoaldosteronism type 1, but no mutations in the NR3C2 gene were found.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although the clinical presentation corresponded to pseudohypoaldosteronism type 1, we could not genetically confirm this."
+        },
+        {
+          "src": "S4",
+          "quote": "No mutations in the previously described gene NR3C2 (cytogenetic location 4q31.23), encoding the mineralocorticoid receptor, were found."
+        }
+      ],
+      "name": "Pseudohypoaldosteronism type 1"
+    },
+    {
+      "text": "Congenital adrenal hyperplasia (CAH) can be considered when an infant has high potassium and metabolic acidosis, but it is ruled out by normal levels of 17-hydroxyprogesterone and 21-alpha-hydroxylase, and a normal synacthen test.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hyperkalemic metabolic acidosis gave rise to the suspicion of congenital adrenal hyperplasia (CAH)."
+        },
+        {
+          "src": "S4",
+          "quote": "Further testing revealed elevated levels of renin and aldosterone but normal levels of 17-hydroxyprogesterone and 21-α-hydroxylase."
+        },
+        {
+          "src": "S4",
+          "quote": "The result of a synacthen test to exclude late-onset CAH was normal."
+        }
+      ],
+      "name": "Congenital adrenal hyperplasia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Treatment is aimed at the person's own problems. These can include a heart scan at the start, watching for trouble with eating and swallowing, and regular checks on how the child is developing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Differential diagnosis and recommendations for clinical care of patients with CDK13-related disorder are also described, emphasizing baseline echocardiography, vigilance for feeding and swallowing difficulties, and regular developmental evaluation as key components of care."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "Managing individual features",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In one child, the doctors tried Enfamil AR and omeprazole. This helped a little.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Empirically, Enfamil AR (Mead Johnson & Co., Chicago, IL, USA) and a proton pump inhibitor (omeprazole 10 mg twice daily) were started with moderate response."
+        }
+      ],
+      "name": "Feeding support and proton pump inhibitors",
+      "use": "Feeding difficulties and gastroesophageal reflux",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If pseudohypoaldosteronism is present, it may be treated with kayexalate (a medicine that lowers potassium levels). In one case, this was given five times per week until the child was 2 years old.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Treatment with kayexalate was initiated with gradual normalization of the potassium levels, and it was continued five times per week until it was stopped when the girl reached the age of 2 years."
+        }
+      ],
+      "name": "Kayexalate",
+      "use": "Pseudohypoaldosteronism (if present)",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Neurological follow-up is recommended, along with support in daily life such as suitable schooling and proper nutrition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The follow-up is very individual-dependent but includes neurological follow-up, as well as support in daily life, such as suitable schooling and proper nutrition."
+        }
+      ],
+      "name": "Neurological follow-up and daily life support",
+      "use": "Ongoing management",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "CDK13-related disorder is passed on in a way called autosomal dominant. In every case so far, the change in the CDK13 gene has appeared for the first time in the child.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CDK13 -related disorder is inherited in an autosomal dominant manner, and all cases are the result of a de novo CDK13 pathogenic variant."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "In one case, the parents were tested and found to have normal CDK13 genes, and advice for prenatal diagnosis was not given because of the very low risk of recurrence. Two cases of mother-to-daughter transmission have been observed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genetic counseling was provided, and the parents underwent genetic testing, which revealed normal CDK13 genes."
+        },
+        {
+          "src": "S4",
+          "quote": "Advice for prenatal diagnosis was not given, owing to the very low risk of recurrence."
+        },
+        {
+          "src": "S2",
+          "quote": "Finally, we observed two cases of mother-to-daughter transmission."
+        }
+      ],
+      "q": "What are the chances of it happening again in the family?"
+    },
+    {
+      "text": "No individuals with CDK13-related disorder are known to reproduce.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "No individuals with CDK13 -related disorder are known to reproduce."
+        }
+      ],
+      "q": "Can someone with this condition have children?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In one case, a child received appropriate education and needed assistance with many general daily activities.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "She receives appropriate education."
+        },
+        {
+          "src": "S4",
+          "quote": "she needs assistance with many general daily activities."
+        }
+      ],
+      "title": "School and daily life"
+    },
+    {
+      "text": "In one case, a child had behaviour problems and was regularly seen by a neurologist and a psychiatrist.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "She has moderate mental retardation and behavior problems."
+        },
+        {
+          "src": "S4",
+          "quote": "She is regularly seen by a neurologist and a psychiatrist in the outpatient clinic."
+        }
+      ],
+      "title": "Mental health and behaviour"
+    },
+    {
+      "text": "In one case, a child was still hypotonic at age 8.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At the age of 8 years, she is still hypotonic."
+        }
+      ],
+      "title": "Movement and muscle tone"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Are all cases de novo?",
+      "a": {
+        "text": "One source says the condition is passed down in an autosomal dominant way. It also states that every case comes from a new CDK13 pathogenic variant.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "CDK13 -related disorder is inherited in an autosomal dominant manner, and all cases are the result of a de novo CDK13 pathogenic variant."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another source reports two cases of mother-to-daughter transmission.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Finally, we observed two cases of mother-to-daughter transmission."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What specific features of my child's condition are we seeing, and how do they fit with CDK13-related disorder?",
+        "What tests do we need to do now, and what are they looking for?",
+        "Who will be involved in my child's care, and how often will we see them?"
+      ]
+    },
+    {
+      "when": "When planning ongoing care",
+      "qs": [
+        "What kind of support will my child need at school and at home?",
+        "How will we monitor my child's heart, brain, and development over time?",
+        "What should we watch for at home that would mean we need to contact the team quickly?"
+      ]
+    },
+    {
+      "when": "When thinking about the family",
+      "qs": [
+        "What are the chances of this happening again in our family?",
+        "Should other family members be tested?",
+        "What support is available for us as a family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known whether CDK13 haploinsufficiency (having only one working copy of the gene) is a cause of the condition, and more research is needed to resolve this uncertainty.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the need to resolve uncertainty regarding pathogenicity of CDK13 haploinsufficiency"
+        }
+      ]
+    },
+    {
+      "text": "More longitudinal data from large cohorts is needed to inform clinical care.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "to gather further longitudinal data from large cohorts in order to inform the clinical care of patients with this diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "It is not known whether the pseudohypoaldosteronism seen in one case was a coincidental finding or related to the CDK13 mutation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Probably pseudohypoaldosteronism was a coincidental finding in this girl with a CDK13 mutation, but because only limited information is known about CDK13-related disorders, further investigation could be more informative to clarify this presentation."
+        }
+      ]
+    },
+    {
+      "text": "The exact mechanism by which missense variants have a greater phenotypic impact is hypothesized to be a dominant-negative mechanism, but functional studies to validate this have not yet been carried out.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The greater phenotypic impact of missense variants is hypothesized to occur due to a dominant-negative mechanism, by which the mutant protein acts to sequester cyclin K in inactive complexes."
+        },
+        {
+          "src": "S3",
+          "quote": "Functional studies to validate this hypothesis have not yet been carried out, however."
+        }
+      ]
+    }
+  ]
+}

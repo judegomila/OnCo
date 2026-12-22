@@ -1,0 +1,672 @@
+{
+  "orpha": "50839",
+  "slug": "cat-scratch-disease",
+  "name": "Cat-scratch disease",
+  "synonyms": [
+    "Bartonellosis due to Bartonella henselae infection"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:50839",
+      "url": "https://www.orpha.net/en/disease/detail/50839",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Reed 1998: Bartonella henselae neuroretinitis in cat scratch disease. Diagnosis, management, and sequelae",
+      "url": "https://doi.org/10.1016/s0161-6420(98)93028-7",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ridder 2005: Cat-scratch disease: Otolaryngologic manifestations and management",
+      "url": "https://doi.org/10.1016/j.otohns.2004.09.019",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Rosen 1999: Conservative management of documented neuroretinitis in cat scratch disease associated with Bartonella henselae infection",
+      "url": "https://doi.org/10.1046/j.1440-1606.1999.00174.x",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Koutantou 2023: Limitations of Serological Diagnosis of Typical Cat Scratch Disease and Recommendations for the Diagnostic Procedure",
+      "url": "https://doi.org/10.1155/2023/4222511",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Johnson 2020: Ocular complications of cat scratch disease",
+      "url": "https://doi.org/10.1136/bjophthalmol-2019-315239",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Chang 2016: Disseminated cat-scratch disease: case report and review of the literature",
+      "url": "https://doi.org/10.1179/2046905515y.0000000005",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Zellali 2019: Multifocal pelvic osteomyelitis in a child associated with cat-scratch disease: a case report and review of the literature",
+      "url": "https://doi.org/10.1080/20469047.2018.1476304",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Tirotta 2021: Hepatosplenic Cat Scratch Disease: Description of Two Cases Undergoing Contrast-Enhanced Ultrasound for Diagnosis and Follow-Up and Systematic Literature Review",
+      "url": "https://doi.org/10.1007/s42399-021-00940-1",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Puspitasari 2025: Uncovering the truth about cat-scratch disease",
+      "url": "https://doi.org/10.5455/ovj.2025.v15.i5.5",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Karti 2021: Posterior Segment Manifestations of Cat-scratch Disease: A Mini-review of the Clinical and Multi-modal Imaging Features",
+      "url": "https://doi.org/10.1080/01658107.2021.1939393",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Lafenetre 2016: [Osteomyelitis in cat scratch disease: A case report and literature review]",
+      "url": "https://doi.org/10.1016/j.arcped.2015.11.009",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Ma 2024: Atypical Cat Scratch Disease With Splenic Lesion Mimicking Kawasaki Disease in a Healthy 5-Year-old Girl",
+      "url": "https://doi.org/10.1097/inf.0000000000004148",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Saito 2025: Disseminated cat-scratch disease during abatacept therapy for rheumatoid arthritis in an older patient: A case report and review of the literature",
+      "url": "https://doi.org/10.1016/j.jiac.2025.102732",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Bass 1998: Prospective randomized double blind placebo-controlled evaluation of azithromycin for treatment of cat-scratch disease",
+      "url": "https://doi.org/10.1097/00006454-199806000-00002",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Czarnetzki 1975: Cat-scratch disease skin test. Studies of specificity and histopathologic features",
+      "url": "https://doi.org/10.1001/archderm.1975.01630180064007",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Bilavsky 2012: Cat scratch disease during pregnancy",
+      "url": "https://doi.org/10.1097/aog.0b013e3182479387",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Cat-scratch disease is an infection caused by the bacterium Bartonella henselae. It typically causes a skin spot at the injury site and swollen lymph nodes, with fever and feeling unwell. It can also cause infections in the eyes or other organs.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Cat-scratch disease (CSD) is a systemic infection caused by the facultative, rod-shaped, nonmotile, Gram-negative, intracellular zoonotic bacillus Bartonella henselae"
+      },
+      {
+        "src": "S6",
+        "quote": "Patients with CSD typically develop lesions at the site where the skin is broken together with regional lymphadenopathy but may go on to exhibit systemic symptoms and with deep-seated infections at a range of sites including the eye."
+      },
+      {
+        "src": "S1",
+        "quote": "Fever: Very frequent (99-80%). Lymphadenopathy: Very frequent (99-80%). Erythematous papule: Very frequent (99-80%). Anorexia: Frequent (79-30%). Malaise: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cat-scratch disease is a bacterial infection caused by Bartonella henselae. It is the most common cause of bacterial infectious lymphadenopathy, particularly in children. The infection is usually acquired through a scratch or bite from an infected cat, with cat fleas acting as the main vector for transmission.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cat scratch disease (CSD) is the most common cause of bacterial infectious lymphadenopathy, especially in children, but its diagnosis still remains challenging."
+        },
+        {
+          "src": "S10",
+          "quote": "The pathogenesis of CSD starts when a tiny wound from an infected cat's bite or scratch allows the bacteria B. henselae to enter the human body."
+        },
+        {
+          "src": "S10",
+          "quote": "Cat fleas ( Ctenocephalides felis ) are the main vectors of B. henselae transmission."
+        }
+      ]
+    },
+    {
+      "text": "The typical presentation involves a skin lesion at the site of inoculation and regional lymphadenopathy. Fever is very frequent. In 5-10% of cases it can become systemic. Ocular involvement is a well-recognised complication.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fever: Very frequent (99-80%). Lymphadenopathy: Very frequent (99-80%). Erythematous papule: Very frequent (99-80%)."
+        },
+        {
+          "src": "S7",
+          "quote": "Cat scratch disease (CSD) can present as a systemic disease in 5-10% of cases and lead to various disease entities."
+        },
+        {
+          "src": "S11",
+          "quote": "The eye is the most commonly affected organ in disseminated CSD and ocular bartonellosis has been reported in 5-10% of CSD patients."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis remains challenging. Serological assays are widely used but have variable sensitivity. Molecular assays, particularly PCR, are considered the gold standard for confirmation, and lymph node biopsy is recommended in suspicious cases. Culture is rarely successful due to the fastidious nature of the organism.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It was revealed that sensitivities of serological assays varied from 10% to 100%. Indeed, more than half of the studies reported a sensitivity lower than 70%, while 71% of them had a sensitivity lower than 80%."
+        },
+        {
+          "src": "S5",
+          "quote": "It is considered that molecular assays should be the gold standard technique for CSD confirmation, and physicians are reinforced to proceed to lymph node biopsy in suspicious CSD cases."
+        },
+        {
+          "src": "S6",
+          "quote": "Bartonella spp. are fastidious bacteria that are difficult to culture from clinical specimens so microbiological diagnosis is frequently made on the basis of positive serology for anti- Bartonella antibodies or detection of bacterial DNA by PCR."
+        }
+      ]
+    },
+    {
+      "text": "CSD can be mistaken for other conditions, including Kawasaki disease, tuberculosis, and malignant lymphoma. In immunosuppressed patients, particularly those on biological agents, CSD may present as a fever of unknown origin with multiorgan involvement, requiring comprehensive histological and microbiological assessment to differentiate it from these conditions.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Atypical cat scratch disease (CSD) and Kawasaki disease (KD) are differential diagnoses of pediatric febrile illnesses."
+        },
+        {
+          "src": "S14",
+          "quote": "CSD may present as a fever of unknown origin with extranodal involvement affecting organs, such as the liver, spleen, bones, and central nervous system, or causing infective endocarditis, complicating the diagnosis."
+        },
+        {
+          "src": "S14",
+          "quote": "In immunosuppressed patients receiving biological agents for rheumatic diseases, a comprehensive evaluation is crucial. This should include a detailed medical history, physical examination, and comprehensive histological and microbiological assessments to differentiate CSD from conditions such as tuberculosis and malignant lymphoma."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common cause of bacterial lymph node swelling",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cat scratch disease (CSD) is the most common cause of bacterial infectious lymphadenopathy, especially in children, but its diagnosis still remains challenging."
+        }
+      ],
+      "value": "Most common bacterial cause"
+    },
+    {
+      "text": "Fever, swollen lymph nodes, and a skin spot at the injury site occur in the vast majority of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fever: Very frequent (99-80%). Lymphadenopathy: Very frequent (99-80%). Erythematous papule: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "The disease can present as a systemic disease in a small proportion of cases.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Cat scratch disease (CSD) can present as a systemic disease in 5-10% of cases and lead to various disease entities."
+        }
+      ],
+      "value": "5-10%"
+    },
+    {
+      "text": "Serological tests have variable accuracy, with sensitivity ranging from 10% to 100% across different studies.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It was revealed that sensitivities of serological assays varied from 10% to 100%."
+        }
+      ],
+      "value": "10-100%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A scratch or bite from an infected cat breaks the skin, allowing Bartonella henselae bacteria to enter the body. Cat fleas are the main vectors for transmission of the bacteria.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The pathogenesis of CSD starts when a tiny wound from an infected cat's bite or scratch allows the bacteria B. henselae to enter the human body."
+        },
+        {
+          "src": "S10",
+          "quote": "Cat fleas ( Ctenocephalides felis ) are the main vectors of B. henselae transmission."
+        }
+      ]
+    },
+    {
+      "text": "The body's immune system is activated as an initial reaction to the bacteria. A small red spot or bump (papule) is a very frequent sign of the infection.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The innate immune system, which includes neutrophils and macrophages, is activated as an initial reaction."
+        },
+        {
+          "src": "S1",
+          "quote": "Erythematous papule: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The bacteria travel to nearby lymph nodes, where they cause swelling. This is a very frequent sign of the disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Patients with CSD typically develop lesions at the site where the skin is broken together with regional lymphadenopathy"
+        },
+        {
+          "src": "S1",
+          "quote": "Lymphadenopathy: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "In some people, the bacteria spread to other parts of the body, such as the eyes, liver, spleen, or brain, causing systemic disease.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In humans, B. henselae can spread and infect the liver, spleen, eyes, and central nervous system in certain people."
+        },
+        {
+          "src": "S7",
+          "quote": "Cat scratch disease (CSD) can present as a systemic disease in 5-10% of cases and lead to various disease entities."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Cat-scratch disease can occur at any age. It is especially common in children.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S5",
+          "quote": "Cat scratch disease (CSD) is the most common cause of bacterial infectious lymphadenopathy, especially in children, but its diagnosis still remains challenging."
+        }
+      ],
+      "age": "All ages",
+      "title": "Any age"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin may show a small red spot or bump at the site of the scratch or bite. This is a very frequent sign of the infection.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Erythematous papule: Very frequent (99-80%)."
+        },
+        {
+          "src": "S6",
+          "quote": "Patients with CSD typically develop lesions at the site where the skin is broken"
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Lymph nodes near the site of the injury, or in the neck, can become swollen. This is a very frequent feature of the disease.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Lymphadenopathy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Cervicofacial lymphadenopathy was the most common manifestation."
+        }
+      ],
+      "part": "Lymph nodes",
+      "name": "Lymph nodes"
+    },
+    {
+      "text": "The eyes can be affected in about 5-10% of cases, with inflammation of the optic nerve and retina (neuroretinitis), which can cause blurred vision and, in some cases, lasting visual problems.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The eye is the most commonly affected organ in disseminated CSD and ocular bartonellosis has been reported in 5-10% of CSD patients."
+        },
+        {
+          "src": "S2",
+          "quote": "After 1 to 2 years, two eyes had residual disc pallor, afferent pupillary defects, retinal pigmentary changes, and mildly decreased visual acuity."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The spleen can develop small areas of infection. Enlargement of the liver and spleen is occasional.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Abdominal computed tomography scan demonstrated enlarged right inguinal lymph nodes and multiple small round hypodensities in the spleen."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatosplenomegaly: Occasional (29-5%)."
+        }
+      ],
+      "part": "Liver and spleen",
+      "name": "Liver and spleen"
+    },
+    {
+      "text": "Bones can rarely become infected (osteomyelitis), which can be difficult to diagnose and may be missed if the history of cat contact is not taken carefully.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Bone infections in cat-scratch disease (CSD) are uncommon and the diagnosis can be missed."
+        },
+        {
+          "src": "S12",
+          "quote": "Osteomyelitis caused by B. henselae is a rare clinical manifestation. The diagnosis can be difficult, but the medical history must be accurate to search for contact with a cat and a cat scratch."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "The central nervous system can rarely be affected, causing non-infectious meningitis. This is a very rare complication.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Non-infectious meningitis: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Central nervous system",
+      "name": "Central nervous system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Serological tests (blood tests for antibodies) are widely used but have variable accuracy, with sensitivity ranging from 10% to 100% across different studies.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It was revealed that sensitivities of serological assays varied from 10% to 100%."
+        },
+        {
+          "src": "S10",
+          "quote": "The best initial test for CSD is an enzyme-linked immunosorbent assay or an indirect fluorescence assay."
+        }
+      ]
+    },
+    {
+      "text": "Molecular tests, particularly PCR (which detects the bacteria's DNA), are considered the gold standard for confirming the diagnosis. Lymph node biopsy is recommended in suspicious cases.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is considered that molecular assays should be the gold standard technique for CSD confirmation, and physicians are reinforced to proceed to lymph node biopsy in suspicious CSD cases."
+        },
+        {
+          "src": "S8",
+          "quote": "Serological tests were negative but DNA was detected by polymerase chain reaction assay of a lymph node."
+        }
+      ]
+    },
+    {
+      "text": "Culture of the bacteria is rarely successful because Bartonella henselae is a fastidious organism that is difficult to grow in the laboratory. Diagnosis is therefore usually made on the basis of serology or PCR.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Bartonella spp. are fastidious bacteria that are difficult to culture from clinical specimens so microbiological diagnosis is frequently made on the basis of positive serology for anti- Bartonella antibodies or detection of bacterial DNA by PCR."
+        }
+      ]
+    },
+    {
+      "text": "The disease can be mistaken for other conditions, including Kawasaki disease, tuberculosis, and malignant lymphoma. A detailed medical history is crucial for differentiation, especially in immunosuppressed patients.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Atypical cat scratch disease (CSD) and Kawasaki disease (KD) are differential diagnoses of pediatric febrile illnesses."
+        },
+        {
+          "src": "S14",
+          "quote": "In immunosuppressed patients receiving biological agents for rheumatic diseases, a comprehensive evaluation is crucial. This should include a detailed medical history, physical examination, and comprehensive histological and microbiological assessments to differentiate CSD from conditions such as tuberculosis and malignant lymphoma."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Atypical CSD with splenic lesions can mimic Kawasaki disease in children. A history of cat contact and imaging of the spleen can help distinguish the two.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Atypical cat scratch disease (CSD) and Kawasaki disease (KD) are differential diagnoses of pediatric febrile illnesses."
+        },
+        {
+          "src": "S13",
+          "quote": "A history of contact with cats and multiple granulomatous lesions in the spleen on abdominal ultrasonography led to a clinical diagnosis of atypical CSD."
+        }
+      ],
+      "name": "Kawasaki disease"
+    },
+    {
+      "text": "CSD can be mistaken for tuberculosis, particularly in immunosuppressed patients. Histological and microbiological assessment is needed to differentiate the two.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In immunosuppressed patients receiving biological agents for rheumatic diseases, a comprehensive evaluation is crucial. This should include a detailed medical history, physical examination, and comprehensive histological and microbiological assessments to differentiate CSD from conditions such as tuberculosis and malignant lymphoma."
+        }
+      ],
+      "name": "Tuberculosis"
+    },
+    {
+      "text": "The skin test for CSD can show similar histological features to sarcoidosis, and both conditions can cause granulomatous inflammation.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Microscopical examination of biopsy specimens from cat-scratch skin test sites, performed in patients with cat-scratch disease (CSD), sarcoidosis, tuberculosis, and other granulomatous diseases, showed noncaseating granulomatous dermal inflammation in 11 of 12 patients with CSD and in some patients with sarcoidosis or tuberculosis."
+        }
+      ],
+      "name": "Sarcoidosis"
+    },
+    {
+      "text": "In immunosuppressed patients, CSD can be mistaken for malignant lymphoma. Comprehensive histological and microbiological assessment is crucial.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In immunosuppressed patients receiving biological agents for rheumatic diseases, a comprehensive evaluation is crucial. This should include a detailed medical history, physical examination, and comprehensive histological and microbiological assessments to differentiate CSD from conditions such as tuberculosis and malignant lymphoma."
+        }
+      ],
+      "name": "Malignant lymphoma"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Azithromycin is an antibiotic that has been shown to speed the resolution of lymph node swelling in the first month of treatment for typical cat-scratch disease. However, after 30 days, there is no significant difference in the rate or degree of resolution compared to placebo.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Treatment of patients with typical cat-scratch disease with oral azithromycin for five days affords significant clinical benefit as measured by total decrease in lymph node volume within the first month of treatment."
+        },
+        {
+          "src": "S15",
+          "quote": "After 30 days there was no significant difference in rate or degree of resolution between the two groups."
+        }
+      ],
+      "name": "Azithromycin",
+      "use": "Typical cat-scratch disease",
+      "watch": "No long-term benefit over placebo after 30 days",
+      "standing": "In use"
+    },
+    {
+      "text": "Doxycycline and rifampin are antibiotics that have been used in combination to treat neuroretinitis associated with cat-scratch disease. In a small case series, this combination appeared to shorten the course of the disease and hasten visual recovery, though some patients had mild lasting visual problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients received oral doxycycline 100 mg and rifampin 300 mg twice daily for 4 to 6 weeks and were observed for an average of 16 months (range, 10-24 months)."
+        },
+        {
+          "src": "S2",
+          "quote": "Compared to historic cases, doxycycline and rifampin appeared to shorten the course of disease and hasten visual recovery."
+        },
+        {
+          "src": "S2",
+          "quote": "Long-term prognosis is good, but some individuals may acquire a mild postinfectious optic neuropathy."
+        }
+      ],
+      "name": "Doxycycline and rifampin",
+      "use": "Neuroretinitis associated with cat-scratch disease",
+      "watch": "Some patients may have mild lasting visual problems",
+      "standing": "In use"
+    },
+    {
+      "text": "Observation without antibiotics is an appropriate option for neuroretinitis associated with cat-scratch disease, as the disease is self-limited. One case report documented prompt resolution without antibiotic therapy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our patient's neuroretinitis resolved promptly without antibiotic therapy."
+        },
+        {
+          "src": "S4",
+          "quote": "Optimal treatment for the disease has not been established and observation combined with patient education remains an appropriate option."
+        }
+      ],
+      "name": "Observation",
+      "use": "Neuroretinitis associated with cat-scratch disease",
+      "watch": "Optimal treatment has not been established",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Cat-scratch disease is not inherited. It is an infection caused by the bacterium Bartonella henselae, usually passed from cats to people through a scratch or bite. There is no genetic component to the disease.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S10",
+          "quote": "The pathogenesis of CSD starts when a tiny wound from an infected cat's bite or scratch allows the bacteria B. henselae to enter the human body."
+        }
+      ],
+      "q": "Is cat-scratch disease inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In a surveillance study, six pregnant women with cat-scratch disease gave birth to healthy newborns without congenital anomalies. One woman had a spontaneous abortion in the first month of pregnancy, but causality to the disease could not be established. Close monitoring of infected women during pregnancy is advisable.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "The other six women gave birth to healthy newborns without congenital anomalies."
+        },
+        {
+          "src": "S19",
+          "quote": "With the exception of one early spontaneous abortion in which causality to cat scratch disease could not be established, neither deleterious effects of cat scratch disease on newborns nor reports of long-term sequelae were found."
+        },
+        {
+          "src": "S19",
+          "quote": "Close monitoring of infected women during pregnancy is advisable until more data are available to determine the optimal diagnostic and therapeutic approach."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "You can help stop cat-scratch disease by getting rid of fleas on your cat. It is also important to stop serious injuries from cats.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Eliminating fleas from cats and preventing severe injuries from cats are two ways to prevent CSD."
+        }
+      ],
+      "title": "Prevention"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should antibiotics be used to treat neuroretinitis associated with cat-scratch disease?",
+      "a": {
+        "text": "In a study of seven patients, doxycycline and rifampin appeared to shorten the course of the disease and hasten visual recovery.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Seven consecutive patients with neuroretinitis and cat scratch disease participated."
+          },
+          {
+            "src": "S2",
+            "quote": "Compared to historic cases, doxycycline and rifampin appeared to shorten the course of disease and hasten visual recovery."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another case report found that neuroretinitis resolved promptly without antibiotic therapy, and the authors noted that optimal treatment has not been established and that observation remains an appropriate option.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Our patient's neuroretinitis resolved promptly without antibiotic therapy."
+          },
+          {
+            "src": "S4",
+            "quote": "Optimal treatment for the disease has not been established and observation combined with patient education remains an appropriate option."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests are needed to confirm cat-scratch disease, and how reliable are they?",
+        "Could this be something else, and how can we rule that out?",
+        "Do I need a lymph node biopsy, and what does that involve?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "Do I need antibiotics, or will this settle on its own?",
+        "What are the risks and benefits of the treatment you are recommending?",
+        "How long will the treatment take, and what should I expect?"
+      ]
+    },
+    {
+      "when": "Follow-up",
+      "qs": [
+        "What signs should I watch for that would mean I need to come back sooner?",
+        "Do I need any follow-up tests or scans?",
+        "How can I prevent getting cat-scratch disease again?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The optimal treatment for cat-scratch disease-associated eye infections, including the role of antibiotics, has not been established due to the lack of clinical trials.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Due to the lack of clinical trials, the evidence base for optimal management of patients with CSD-associated eye infections (including the role of antibiotics) is weak, being derived from single reports or small, uncontrolled case series."
+        }
+      ]
+    },
+    {
+      "text": "The optimal diagnostic and therapeutic approach for cat-scratch disease during pregnancy is not yet known, and close monitoring is advisable until more data are available.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Close monitoring of infected women during pregnancy is advisable until more data are available to determine the optimal diagnostic and therapeutic approach."
+        }
+      ]
+    },
+    {
+      "text": "There are no specific markers for the follow-up of hepatosplenic cat-scratch disease.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Also there are no specific markers for the follow-up."
+        }
+      ]
+    }
+  ]
+}

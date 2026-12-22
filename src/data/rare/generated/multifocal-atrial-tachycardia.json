@@ -1,0 +1,412 @@
+{
+  "orpha": "3282",
+  "slug": "multifocal-atrial-tachycardia",
+  "name": "Multifocal atrial tachycardia",
+  "synonyms": [
+    "Chaotic atrial tachycardia",
+    "MAT"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3282",
+      "url": "https://www.orpha.net/en/disease/detail/3282",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Fish 1996: Characteristics and management of chaotic atrial tachycardia of infancy",
+      "url": "https://doi.org/10.1016/s0002-9149(96)00536-x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Chen 2022: Progress of Pathogenesis in Pediatric Multifocal Atrial Tachycardia",
+      "url": "https://doi.org/10.3389/fped.2022.922464",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Arsura 1988: A randomized, double-blind, placebo-controlled study of verapamil and metoprolol in treatment of multifocal atrial tachycardia",
+      "url": "https://doi.org/10.1016/s0002-9343(88)80088-3",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "McCord 1998: Usefulness of intravenous magnesium for multifocal atrial tachycardia in patients with chronic obstructive pulmonary disease",
+      "url": "https://doi.org/10.1016/s0002-9149(97)00809-6",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Ueng 2000: Radiofrequency catheter modification of atrioventricular junction in patients with COPD and medically refractory multifocal atrial tachycardia",
+      "url": "https://doi.org/10.1378/chest.117.1.52",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "FDA label: Digoxin",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b7e5c6e-e052-41b0-a4ce-05dfe62faaaf",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Multifocal atrial tachycardia is a fast, irregular heart rhythm. It usually appears in babies, and often settles on its own.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Multifocal atrial tachycardia (MAT) is defined as irregular P-P, R-R, and P-R intervals, isoelectric baseline between P waves, and ventricular rate over 100 beats/min."
+      },
+      {
+        "src": "S3",
+        "quote": "82% of patients diagnosed with MAT in infancy, whose lungs and heart are both immature."
+      },
+      {
+        "src": "S3",
+        "quote": "However, fetal atrial tissue has a strong ability to regenerate and differentiate and MAT is self-limited, so most patients with MAT have the favorable outcome."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Multifocal atrial tachycardia is a fast heart rhythm with an irregular pattern. It is defined by three or more different P-wave shapes on an electrocardiogram, irregular intervals between beats, and a heart rate over 100 beats per minute. It is a rare form of supraventricular tachycardia in children, making up less than 1% of cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Multifocal atrial tachycardia (MAT) is defined as the presence of 3 or more P wave morphologies, which is characterized by irregular P-P, R-R, and P-R intervals, isoelectric baseline between the P waves, and ventricular rate over 100 beats/min on the electrocardiogram (–)."
+        },
+        {
+          "src": "S3",
+          "quote": "MAT accounts for less than 1% of supraventricular tachycardia in pediatric arrhythmia"
+        }
+      ]
+    },
+    {
+      "text": "The condition is most common in infancy, with 82% of cases diagnosed in the first year of life. This is thought to be because the heart's upper chambers are still developing and are more vulnerable to electrical problems during this time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "82% of patients diagnosed with MAT in infancy, whose lungs and heart are both immature."
+        },
+        {
+          "src": "S3",
+          "quote": "Most cases of MAT have been detected in infancy and utero, which suggests that immaturity and vulnerability of the atrial cells are responsible for the infantile-dominated distribution of MAT."
+        }
+      ]
+    },
+    {
+      "text": "Several factors can trigger the condition, including problems during pregnancy, congenital heart disease, heart surgery, high blood pressure in the lungs, and infections. These factors can cause inflammation, changes in the nervous system that controls the heart, or problems with the electrical channels in heart cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The occurrence of pediatric MAT is affected by gestational disease, congenital heart disease, post-cardiac surgery, pulmonary hypertension, and infectious diseases, which promote MAT via inflammation, redistribution of the autonomic nervous system, and abnormal ion channels."
+        }
+      ]
+    },
+    {
+      "text": "For most children, the outlook is good. However, in some cases, it can lead to serious problems like a persistent arrhythmia. These bad outcomes are more likely when the condition is not found or treated early.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although the prognosis of pediatric MAT in most patients is favorable, adverse outcomes of MAT have been reported, such as cardiogenic death (3%), respiratory failure (6%), or persistent arrhythmia (7%), due to delayed diagnosis and poorly controlled MAT."
+        }
+      ]
+    },
+    {
+      "text": "Medicines like metoprolol or magnesium can be used to slow the heart rate. In difficult cases where medicines do not work, a procedure called atrioventricular junction modification may be considered to control the heart rate.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We conclude that metoprolol appears to be more effective than verapamil in treating multifocal atrial tachycardia."
+        },
+        {
+          "src": "S5",
+          "quote": "Intravenous magnesium is an effective drug for rate control in multifocal atrial tachycardia."
+        },
+        {
+          "src": "S6",
+          "quote": "AV junction modification offers an effective therapy for controlling ventricular rate in medically refractory MAT."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 in 1,000,000"
+    },
+    {
+      "text": "The main heart rhythm finding",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Tachycardia: Obligate (100%)."
+        }
+      ],
+      "value": "100%"
+    },
+    {
+      "text": "How often it is found in infancy",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "82% of patients diagnosed with MAT in infancy, whose lungs and heart are both immature."
+        }
+      ],
+      "value": "82%"
+    },
+    {
+      "text": "Share of childhood supraventricular tachycardia",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "MAT accounts for less than 1% of supraventricular tachycardia in pediatric arrhythmia"
+        }
+      ],
+      "value": "Less than 1%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A problem during pregnancy, a heart defect, or an illness can affect the occurrence of the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The occurrence of pediatric MAT is affected by gestational disease, congenital heart disease, post-cardiac surgery, pulmonary hypertension, and infectious diseases"
+        }
+      ]
+    },
+    {
+      "text": "This stress leads to inflammation or changes in the heart's electrical system.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "which promote MAT via inflammation, redistribution of the autonomic nervous system, and abnormal ion channels."
+        }
+      ]
+    },
+    {
+      "text": "Several different spots in the upper heart chambers start firing electrical signals at the same time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "pediatric MAT is associated with multiple enhanced automatic lesions located in the atrium or abnormal automaticity of a single lesion located in the pulmonary veins via multiple pathways to trigger electrical activity."
+        }
+      ]
+    },
+    {
+      "text": "The heart beats fast and irregularly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Multifocal atrial tachycardia (MAT) is defined as irregular P-P, R-R, and P-R intervals, isoelectric baseline between P waves, and ventricular rate over 100 beats/min."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the womb or at birth, the fast rhythm can sometimes be detected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S3",
+          "quote": "Most cases of MAT have been detected in infancy and utero"
+        }
+      ],
+      "age": "Infancy, Neonatal",
+      "title": "In the womb or at birth"
+    },
+    {
+      "text": "In infancy, the condition is most often diagnosed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "82% of patients diagnosed with MAT in infancy, whose lungs and heart are both immature."
+        }
+      ],
+      "age": "Infancy",
+      "title": "In infancy"
+    },
+    {
+      "text": "It can appear after heart surgery or with other ongoing heart or lung conditions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The occurrence of pediatric MAT is affected by gestational disease, congenital heart disease, post-cardiac surgery, pulmonary hypertension, and infectious diseases"
+        }
+      ],
+      "age": "Childhood",
+      "title": "In childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The heart beats fast and irregularly. This can sometimes lead to the heart not pumping blood as well as it should.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal left ventricular function: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Left ventricular dilatation: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "It can make it hard for a baby to breathe or feed.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dyspnea: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Occasional (29-5%)."
+        }
+      ],
+      "part": "Breathing and feeding",
+      "name": "Breathing and feeding"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is found using an electrocardiogram (ECG), which shows a fast, irregular rhythm with at least three different P-wave shapes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Multifocal atrial tachycardia (MAT) is defined as the presence of 3 or more P wave morphologies, which is characterized by irregular P-P, R-R, and P-R intervals, isoelectric baseline between the P waves, and ventricular rate over 100 beats/min on the electrocardiogram (–)."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Metoprolol is a medicine that can be given to treat multifocal atrial tachycardia. In a study, it was more effective than another medicine called verapamil.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We conclude that metoprolol appears to be more effective than verapamil in treating multifocal atrial tachycardia."
+        },
+        {
+          "src": "S4",
+          "quote": "However, careful patient selection is necessary in its use."
+        }
+      ],
+      "name": "Metoprolol",
+      "use": "To treat multifocal atrial tachycardia",
+      "watch": "Careful patient selection is necessary in its use.",
+      "standing": "In use"
+    },
+    {
+      "text": "Magnesium can be given through a drip into a vein to help control the heart rate and may help the heart return to its normal rhythm.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Intravenous magnesium is an effective drug for rate control in multifocal atrial tachycardia. In addition, magnesium may be helpful in restoring sinus rhythm."
+        }
+      ],
+      "name": "Magnesium",
+      "use": "To control the heart rate and restore normal rhythm",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Official guidance says digoxin should not be used to treat multifocal atrial tachycardia.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Digoxin should not be used for the treatment of multifocal atrial tachycardia."
+        }
+      ],
+      "name": "Digoxin",
+      "use": "Not for this condition",
+      "watch": "",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Propafenone was used in a small study of seven infants with chaotic atrial tachycardia and no structural heart disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Chaotic atrial tachycardia was observed in 7 infants without underlying structural heart disease. Clinical presentation and approach to management are discussed, with particular attention to the use of propafenone for this uncommon pediatric arrhythmia."
+        }
+      ],
+      "name": "Propafenone",
+      "use": "Treatment of chaotic atrial tachycardia in infants",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Babies with this condition may have trouble feeding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Occasional (29-5%)."
+        }
+      ],
+      "title": "Feeding"
+    },
+    {
+      "text": "It can make it hard to breathe.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dyspnea: Occasional (29-5%)."
+        }
+      ],
+      "title": "Movement and activity"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What is causing my child's heart to beat this way?",
+        "Are there any other heart or lung problems we should check for?",
+        "How often will we need to do an ECG to monitor the rhythm?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Which medicine is best for my child, and what are the side effects?",
+        "What should we do if the heart rate gets very fast at home?",
+        "Is my child a candidate for a procedure if the medicines don't work?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "Will this rhythm stop on its own as my child gets older?",
+        "Are there any activities my child should avoid?",
+        "What are the signs that the condition is getting worse?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact reasons why the heart's electrical system goes wrong in this condition are not fully understood, especially the role of ion channels.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, the pathogenesis of pediatric MAT, particularly in ion channel, still needs further studies, and explore the pathway to MAT prevention and better therapeutic target."
+        }
+      ]
+    }
+  ]
+}

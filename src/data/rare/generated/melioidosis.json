@@ -1,0 +1,848 @@
+{
+  "orpha": "31202",
+  "slug": "melioidosis",
+  "name": "Melioidosis",
+  "synonyms": [
+    "Burkholderia pseudomallei infection"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:31202",
+      "url": "https://www.orpha.net/en/disease/detail/31202",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Cheng 2005: Melioidosis: epidemiology, pathophysiology, and management",
+      "url": "https://doi.org/10.1128/cmr.18.2.383-416.2005",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Sullivan 2020: 2020 Review and revision of the 2015 Darwin melioidosis treatment guideline; paradigm drift not shift",
+      "url": "https://doi.org/10.1371/journal.pntd.0008659",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Wuthiekanun 2006: Management of melioidosis",
+      "url": "https://doi.org/10.1586/14787210.4.3.445",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "McLeod 2015: Clinical presentation and medical management of melioidosis in children: a 24-year prospective study in the Northern Territory of Australia and review of the literature",
+      "url": "https://doi.org/10.1093/cid/ciu733",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Limmathurotsakul 2015: Consensus on the development of vaccines against naturally acquired melioidosis",
+      "url": "https://doi.org/10.3201/eid2106.141480",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Inglis 2006: Clinical guideline for diagnosis and management of melioidosis",
+      "url": "https://doi.org/10.1590/s0036-46652006000100001",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Wiersinga 2018: Melioidosis",
+      "url": "https://doi.org/10.1038/nrdp.2017.107",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Gassiep 2020: Human Melioidosis",
+      "url": "https://doi.org/10.1128/cmr.00006-19",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Meumann 2024: Burkholderia pseudomallei and melioidosis",
+      "url": "https://doi.org/10.1038/s41579-023-00972-5",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Birnie 2019: Global burden of melioidosis in 2015: a systematic review and data synthesis",
+      "url": "https://doi.org/10.1016/s1473-3099(19)30157-4",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Hinjoy 2018: Melioidosis in Thailand: Present and Future",
+      "url": "https://doi.org/10.3390/tropicalmed3020038",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Mukhopadhyay 2018: Melioidosis in South Asia (India, Nepal, Pakistan, Bhutan and Afghanistan)",
+      "url": "https://doi.org/10.3390/tropicalmed3020051",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Perumal 2017: Melioidosis: Clinical impact and public health threat in the tropics",
+      "url": "https://doi.org/10.1371/journal.pntd.0004738",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "White 1989: Halving of mortality of severe melioidosis by ceftazidime",
+      "url": "https://doi.org/10.1016/s0140-6736(89)90768-x",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Simpson 1999: Comparison of imipenem and ceftazidime as therapy for severe melioidosis",
+      "url": "https://doi.org/10.1086/520219",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Chetchotisakd 2014: Trimethoprim-sulfamethoxazole versus trimethoprim-sulfamethoxazole plus doxycycline as oral eradicative treatment for melioidosis (MERTH): a multicentre, double-blind, non-inferiority, randomised controlled trial",
+      "url": "https://doi.org/10.1016/s0140-6736(13)61951-0",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Cheng 2004: Outcomes of patients with melioidosis treated with meropenem",
+      "url": "https://doi.org/10.1128/aac.48.5.1763-1765.2004",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Suputtamongkol 1994: Ceftazidime vs. amoxicillin/clavulanate in the treatment of severe melioidosis",
+      "url": "https://doi.org/10.1093/clinids/19.5.846",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Chantratita 2023: Characteristics and One Year Outcomes of Melioidosis Patients in Northeastern Thailand: A Prospective, Multicenter Cohort Study",
+      "url": "https://doi.org/10.1016/j.lansea.2022.100118",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Cheng 2007: A randomized controlled trial of granulocyte colony-stimulating factor for the treatment of severe sepsis due to melioidosis in Thailand",
+      "url": "https://doi.org/10.1086/519261",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Chaowagul 1999: A comparison of chloramphenicol, trimethoprim-sulfamethoxazole, and doxycycline with doxycycline alone as maintenance therapy for melioidosis",
+      "url": "https://doi.org/10.1086/520218",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Melioidosis is a serious infection caused by the bacterium Burkholderia pseudomallei, found in soil and water in tropical areas. It can affect the lungs, blood, and other organs, and can be life-threatening, especially in people with diabetes.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Burkholderia pseudomallei is a Gram-negative environmental bacterium and the aetiological agent of melioidosis, a life-threatening infection that is estimated to account for ∼89,000 deaths per year worldwide."
+      },
+      {
+        "src": "S12",
+        "quote": "Burkholderia pseudomallei, the causative agent of melioidosis, is found in soil and water of tropical and subtropical regions globally."
+      },
+      {
+        "src": "S10",
+        "quote": "Diabetes mellitus is a major risk factor for melioidosis, and the global diabetes pandemic could increase the number of fatalities caused by melioidosis."
+      },
+      {
+        "src": "S3",
+        "quote": "Melioidosis, caused by the Gram-negative bacterium Burkholderia pseudomallei , is an infectious disease with diverse clinical presentations including pneumonia, localised cutaneous lesion, bacteraemia without evident focus, septic arthritis and osteomyelitis, and severe sepsis with multiple organ abscesses."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Melioidosis is an infectious disease caused by the environmental bacterium Burkholderia pseudomallei, which is found in soil and water in tropical and subtropical regions. It is endemic in Southeast Asia and northern Australia. The disease can present in many ways, ranging from a localised skin infection to severe sepsis with multiple organ abscesses.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Burkholderia pseudomallei, the causative agent of melioidosis, is found in soil and water of tropical and subtropical regions globally."
+        },
+        {
+          "src": "S10",
+          "quote": "Melioidosis is endemic across tropical areas, especially in southeast Asia and northern Australia."
+        },
+        {
+          "src": "S3",
+          "quote": "Melioidosis, caused by the Gram-negative bacterium Burkholderia pseudomallei , is an infectious disease with diverse clinical presentations including pneumonia, localised cutaneous lesion, bacteraemia without evident focus, septic arthritis and osteomyelitis, and severe sepsis with multiple organ abscesses."
+        }
+      ]
+    },
+    {
+      "text": "Diabetes is a common risk factor, present in around 70% of cases in some studies. Other risk factors include hazardous alcohol use, chronic lung disease, chronic kidney disease, and immunosuppression. In children, the disease is less common and often presents as a localised skin infection.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "The median age was 55 years, 975 (72%) were male, and 951 (70%) had diabetes."
+        },
+        {
+          "src": "S3",
+          "quote": "Risk factors include diabetes mellitus, hazardous alcohol use, chronic lung disease, chronic renal disease and immunosuppression from disease or therapy, with only 20% of cases having no identifiable risk factor."
+        },
+        {
+          "src": "S6",
+          "quote": "Melioidosis is less common in children than adults. The clinical spectrum of disease varies greatly between the 2 groups."
+        },
+        {
+          "src": "S6",
+          "quote": "Primary cutaneous melioidosis was the commonest presentation in children (60% vs 13%; P"
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on growing the bacterium from a clinical sample, such as blood, sputum, or pus. The organism can be difficult to identify and is sometimes mistaken for a contaminant or another bacterium. Serology can support a diagnosis but is not definitive. There are no widely available rapid diagnostic tests.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Disease manifestations are protean, and no inexpensive, practical, and accurate rapid diagnostic tests are commercially available; diagnosis relies on culture of the organism."
+        },
+        {
+          "src": "S8",
+          "quote": "However, B. pseudomallei can be difficult to identify reliably, and can be confused with closely related bacteria, some of which may be dismissed as insignificant culture contaminants."
+        },
+        {
+          "src": "S8",
+          "quote": "Serological tests can help to support a diagnosis of melioidosis, but by themselves do not provide a definitive diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Treatment has two phases. The first is an intensive phase with intravenous antibiotics, usually ceftazidime or a carbapenem such as meropenem, for at least 10 to 14 days. The second is an eradication phase with oral antibiotics, usually trimethoprim-sulfamethoxazole, for at least 12 weeks to prevent relapse. Surgery to drain abscesses or debride infected material may also be needed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinical trial evidence supports the use of ceftazidime or a carbapenem antibiotic for initial parenteral therapy, which should be administered for at least 10-14 days. This is followed by a prolonged course of oral antimicrobial therapy with trimethoprim-sulfamethoxazole (TMP-SMX) with or without doxycycline."
+        },
+        {
+          "src": "S3",
+          "quote": "B pseudomallei has broad intrinsic antimicrobial resistance and prolonged therapy is required for cure, comprising an intravenous intensive phase with ceftazidime or meropenem or imipenem, followed by an oral eradication phase of at least 12 weeks, usually with trimethoprim-sulfamethoxazole."
+        },
+        {
+          "src": "S11",
+          "quote": "The principles of management of this condition are drainage and debridement of infected material and appropriate antimicrobial therapy."
+        }
+      ]
+    },
+    {
+      "text": "Relapse is a known risk, and the choice and duration of oral eradication therapy are the most important determinants. A vaccine is under development but not yet available.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The risk of melioidosis relapse was 9.7% in a large study in Thailand with choice and duration of oral eradication therapy being the most important determinants of relapse and duration of intravenous therapy not itself having an influence."
+        },
+        {
+          "src": "S7",
+          "quote": "Several candidates for a vaccine against Burkholderia pseudomallei, the causal bacterium of melioidosis, have been developed, and a rational approach is now needed to select and advance candidates for testing in relevant nonhuman primate models and in human clinical trials."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Melioidosis is caused by a bacterium found in soil and water in tropical areas, and it can be life-threatening.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Burkholderia pseudomallei, the causative agent of melioidosis, is found in soil and water of tropical and subtropical regions globally."
+        },
+        {
+          "src": "S10",
+          "quote": "Burkholderia pseudomallei is a Gram-negative environmental bacterium and the aetiological agent of melioidosis, a life-threatening infection that is estimated to account for ∼89,000 deaths per year worldwide."
+        }
+      ],
+      "value": "Life-threatening infection"
+    },
+    {
+      "text": "Diabetes is present in around 70% of cases in a large Thai study.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "The median age was 55 years, 975 (72%) were male, and 951 (70%) had diabetes."
+        }
+      ],
+      "value": "70% had diabetes"
+    },
+    {
+      "text": "Treatment requires a long course of antibiotics, with an intravenous phase followed by at least 12 weeks of oral therapy to prevent relapse.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "B pseudomallei has broad intrinsic antimicrobial resistance and prolonged therapy is required for cure, comprising an intravenous intensive phase with ceftazidime or meropenem or imipenem, followed by an oral eradication phase of at least 12 weeks, usually with trimethoprim-sulfamethoxazole."
+        }
+      ],
+      "value": "At least 12 weeks oral therapy"
+    },
+    {
+      "text": "In a large study in northeastern Thailand, 34% of patients died within one year of diagnosis.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "335/1345 (25%) patients died within one month and 448/1322 (34%) of patients died within one year."
+        }
+      ],
+      "value": "34% died within one year"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The bacterium Burkholderia pseudomallei lives in soil and water in tropical areas. People can be exposed through direct contact with contaminated soil or water, inhalation of dust, or ingestion.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Burkholderia pseudomallei, the causative agent of melioidosis, is found in soil and water of tropical and subtropical regions globally."
+        },
+        {
+          "src": "S11",
+          "quote": "Transmission is by direct inoculation, inhalation, or ingestion."
+        }
+      ]
+    },
+    {
+      "text": "The bacterium can enter the body through a break in the skin, the lungs, or the digestive tract. It is able to survive inside a broad range of cells, which helps it persist.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Disease manifestations can range from acute septicaemia to chronic infection, as the facultative intracellular lifestyle and virulence factors of B. pseudomallei promote survival and persistence of the pathogen within a broad range of cells, and the bacteria can manipulate the host's immune responses and signalling pathways to escape surveillance."
+        },
+        {
+          "src": "S10",
+          "quote": "The majority of patients present with sepsis, but specific clinical presentations and their severity vary depending on the route of bacterial entry (skin penetration, inhalation or ingestion), host immune function and bacterial strain and load."
+        }
+      ]
+    },
+    {
+      "text": "Diabetes is a major risk factor for melioidosis. The majority of patients present with sepsis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Diabetes mellitus is a major risk factor for melioidosis, and the global diabetes pandemic could increase the number of fatalities caused by melioidosis."
+        },
+        {
+          "src": "S10",
+          "quote": "The majority of patients present with sepsis, but specific clinical presentations and their severity vary depending on the route of bacterial entry (skin penetration, inhalation or ingestion), host immune function and bacterial strain and load."
+        }
+      ]
+    },
+    {
+      "text": "This leads to symptoms such as fever, pneumonia, lung abscesses, sepsis, and shock.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fever: Frequent (79-30%). Pneumonia: Frequent (79-30%). Respiratory tract infection: Frequent (79-30%). Acute infectious pneumonia: Frequent (79-30%). Lung abscess: Frequent (79-30%). Shock: Frequent (79-30%). Bacteremia: Frequent (79-30%). Sepsis: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Melioidosis can occur at any age. In children, it is less common than in adults, and most children who get it have no recognised risk factors. The most common presentation in children is a localised skin infection.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S6",
+          "quote": "Melioidosis is less common in children than adults. The clinical spectrum of disease varies greatly between the 2 groups."
+        },
+        {
+          "src": "S6",
+          "quote": "Most children (84%) had no recognized risk factors for melioidosis, and 80% presented during the wet season."
+        },
+        {
+          "src": "S6",
+          "quote": "Primary cutaneous melioidosis was the commonest presentation in children (60% vs 13%; P"
+        }
+      ],
+      "age": "Children",
+      "title": "Children"
+    },
+    {
+      "text": "In a large Thai study, the median age was 55 years, and most patients were male. Diabetes was present in 70% of cases. Most patients had lung infection or bacteraemia, and many required intensive care.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "The median age was 55 years, 975 (72%) were male, and 951 (70%) had diabetes."
+        },
+        {
+          "src": "S27",
+          "quote": "565 (42%) patients presented with lung infection, 1042 (77%) were bacteremic, 442 (33%) received vasopressors/inotropes and 547 (40%) received mechanical ventilation."
+        }
+      ],
+      "age": "Adults",
+      "title": "Adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "Pneumonia is a frequent presentation, and lung abscesses can form. In a systematic review, pneumonia was the most common outcome, occurring in 35.7% of patients.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Pneumonia, intra-abdominal abscess, and sepsis were the most common outcomes, with pneumonia occurring in 3633 (35·7%, 95% uncertainty interval [UI] 34·8-36·6) of 10 175 patients"
+        },
+        {
+          "src": "S1",
+          "quote": "Pneumonia: Frequent (79-30%). Respiratory tract infection: Frequent (79-30%). Acute infectious pneumonia: Frequent (79-30%). Lung abscess: Frequent (79-30%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "The blood can be affected, leading to bacteraemia (bacteria in the blood) and sepsis. In a large Thai study, 77% of patients had bacteraemia. Shock is a frequent symptom.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "565 (42%) patients presented with lung infection, 1042 (77%) were bacteremic, 442 (33%) received vasopressors/inotropes and 547 (40%) received mechanical ventilation."
+        },
+        {
+          "src": "S1",
+          "quote": "Bacteremia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Sepsis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Shock: Frequent (79-30%)."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    },
+    {
+      "text": "Abscesses can form in the liver, spleen, and other organs. In a systematic review, intra-abdominal abscess was the second most common outcome, occurring in 18.3% of patients. Prostatic abscesses are also described and may require drainage.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "intra-abdominal abscess in 1619 (18·3%, 17·5-19·1) of 8830 patients"
+        },
+        {
+          "src": "S1",
+          "quote": "Splenic abscess: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Liver abscess: Occasional (29-5%)."
+        },
+        {
+          "src": "S3",
+          "quote": "In addition, large deep abscess, such as prostatic abscesses require drainage for cure."
+        }
+      ],
+      "part": "Liver, spleen, and other organs",
+      "name": "Liver, spleen, and other organs"
+    },
+    {
+      "text": "The skin can be affected, with abscesses, cellulitis, or unusual skin infections. In children, a localised skin infection is the most common presentation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cutaneous abscess: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Unusual skin infection: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cellulitis: Occasional (29-5%)."
+        },
+        {
+          "src": "S6",
+          "quote": "Primary cutaneous melioidosis was the commonest presentation in children (60% vs 13%; P"
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The bones and joints can be affected, causing osteomyelitis (bone infection) and septic arthritis (joint infection). Persisting osteomyelitis may require surgery.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Septic arthritis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Foot osteomyelitis: Very rare (<4-1%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Persisting osteomyelitis requiring surgery was an important reason for recrudescence as was unrecognized osteomyelitis for relapse."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Bones and joints"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on growing the bacterium from a clinical sample. This is the gold standard. The organism can be difficult to identify reliably.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Disease manifestations are protean, and no inexpensive, practical, and accurate rapid diagnostic tests are commercially available; diagnosis relies on culture of the organism."
+        },
+        {
+          "src": "S15",
+          "quote": "Diagnosis of melioidosis thus requires the facilities and expertise of the microbiology laboratory through isolation and identification of B . pseudomallei , which remains the ‘gold standard’ for diagnosis of the infection."
+        },
+        {
+          "src": "S8",
+          "quote": "However, B. pseudomallei can be difficult to identify reliably, and can be confused with closely related bacteria, some of which may be dismissed as insignificant culture contaminants."
+        }
+      ]
+    },
+    {
+      "text": "Serology can support a diagnosis but is not definitive on its own. A point-of-care test called the Active Melioidosis Detect Lateral Flow Immunoassay has shown promising results but needs further development before it can be recommended.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Serological tests can help to support a diagnosis of melioidosis, but by themselves do not provide a definitive diagnosis."
+        },
+        {
+          "src": "S15",
+          "quote": "One such test, the Active Melioidosis Detect Lateral Flow Immunoassay (AMD-LFA) (InBios Inc., Seattle, WA, USA), has shown promising results as a ‘point-of-care’ (POC) test for early diagnosis of melioidosis."
+        },
+        {
+          "src": "S15",
+          "quote": "However, the test gave some weak false-positive results on urine specimens and thus needs further development and evaluation before it can be recommended as a POC test in endemic regions like South Asia."
+        }
+      ]
+    },
+    {
+      "text": "The disease can be missed because the bacterium is sometimes mistaken for a contaminant or another organism. Clinical features are not characteristic and can mimic other infections such as tuberculosis.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Melioidosis is endemic throughout Thailand, but it is still not uncommon that microbiological facilities misidentify Burkholderia pseudomallei as a contaminant or another organism."
+        },
+        {
+          "src": "S15",
+          "quote": "The clinical features of melioidosis are not characteristic and may be confused with those of many other tropical diseases, especially tuberculosis."
+        },
+        {
+          "src": "S15",
+          "quote": "Wrinkled B. pseudomallei colonies are frequently thought to be aerobic spore bearing bacteria, which are relatively common environmental contaminants, and discarded."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Melioidosis can be mistaken for tuberculosis. The clinical features are not characteristic and can overlap with many other tropical diseases.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The clinical features of melioidosis are not characteristic and may be confused with those of many other tropical diseases, especially tuberculosis."
+        }
+      ],
+      "name": "Tuberculosis"
+    },
+    {
+      "text": "The bacterium can be confused with other bacteria in the laboratory, such as Pseudomonas species or closely related bacteria, which may be dismissed as contaminants.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Any oxidase-positive Gram-negative, non-lactose fermenting bacillus is likely to be considered as a ‘pseudomonad’ or ‘ Pseudomonas sp.’, which is unlikely to be identified further to the species level."
+        },
+        {
+          "src": "S8",
+          "quote": "However, B. pseudomallei can be difficult to identify reliably, and can be confused with closely related bacteria, some of which may be dismissed as insignificant culture contaminants."
+        }
+      ],
+      "name": "Other bacteria (e.g. Pseudomonas)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Doxycycline is an oral antibiotic that can be used in combination with trimethoprim-sulfamethoxazole for the eradication phase. However, a trial found that doxycycline alone cannot be recommended for first-line oral maintenance treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This is followed by a prolonged course of oral antimicrobial therapy with trimethoprim-sulfamethoxazole (TMP-SMX) with or without doxycycline."
+        },
+        {
+          "src": "S29",
+          "quote": "Doxycycline alone cannot be recommended for a first-line regimen of oral maintenance treatment of melioidosis."
+        }
+      ],
+      "name": "Doxycycline",
+      "use": "Eradication phase (oral), in combination",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Amoxicillin-clavulanate is an alternative antibiotic for children, pregnant women, and patients who cannot tolerate first-line therapy. A randomised trial found it was safe and effective as initial treatment, but ceftazidime remained the treatment of choice for severe melioidosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Amoxicillin-clavulanate is an alternative for children, pregnant women and for patients with intolerance to first-line therapy."
+        },
+        {
+          "src": "S26",
+          "quote": "Parenteral amoxicillin/clavulanate is a safe and effective initial treatment, but parenteral ceftazidime remains the treatment of choice for severe melioidosis."
+        }
+      ],
+      "name": "Amoxicillin-clavulanate",
+      "use": "Alternative for children, pregnant women, or intolerance to first-line therapy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to drain abscesses or debride infected bone and tissue is an important part of management, especially for osteomyelitis, septic arthritis, and deep-seated abscesses. These patients often require multiple procedures.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The principles of management of this condition are drainage and debridement of infected material and appropriate antimicrobial therapy."
+        },
+        {
+          "src": "S3",
+          "quote": "The recrudescence and relapse events highlight the importance of debridement and drainage in managing melioidosis osteomyelitis, septic arthritis and deep-seated abscess. Operative debridement is associated with lower rates of representation in patients with septic arthritis and osteomyelitis, and these patients often require multiple procedures."
+        }
+      ],
+      "name": "Surgery (drainage and debridement)",
+      "use": "For abscesses, osteomyelitis, septic arthritis, and deep-seated collections",
+      "watch": "Patients often require multiple procedures.",
+      "standing": "In use"
+    },
+    {
+      "text": "A drug called granulocyte colony-stimulating factor (G-CSF) was tested in a controlled trial for serious blood infection caused by melioidosis in Thailand. Patients taking it lived longer, but it did not reduce the death rate.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "Receipt of G-CSF is associated with a longer duration of survival but is not associated with a mortality benefit in patients with severe sepsis who are suspected of having melioidosis in Thailand."
+        }
+      ],
+      "name": "Granulocyte colony-stimulating factor (G-CSF)",
+      "use": "Studied for severe sepsis",
+      "watch": "No mortality benefit was shown.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Ceftazidime is a parenteral antibiotic used to treat severe melioidosis. In one trial, it was associated with lower overall mortality than conventional treatment, and it is described as the treatment of choice for severe melioidosis.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Ceftazidime treatment was associated with a 50% (95% CI 19-81%) lower overall mortality than conventional treatment (74% vs 37%; p = 0.009) and should now become the treatment of choice for severe melioidosis."
+        },
+        {
+          "src": "S26",
+          "quote": "Parenteral amoxicillin/clavulanate is a safe and effective initial treatment, but parenteral ceftazidime remains the treatment of choice for severe melioidosis."
+        },
+        {
+          "src": "S20",
+          "quote": "Treatment failure after 48 hours was more common among patients treated with ceftazidime (P = .011)."
+        }
+      ],
+      "name": "Ceftazidime",
+      "use": "Treatment for severe melioidosis",
+      "watch": "In one trial, treatment failure after 48 hours was more common among patients treated with ceftazidime than imipenem.",
+      "standing": "In use"
+    },
+    {
+      "text": "Meropenem is an intravenous antibiotic used to treat severe melioidosis, generally reserved for those requiring admission to the Intensive Care Unit. It has been shown to be an alternative to ceftazidime and imipenem in the treatment of melioidosis.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "We conclude that meropenem (1 g or 25 mg/kg every 8 h intravenously for >/=14 days) is an alternative to ceftazidime and imipenem in the treatment of melioidosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Ceftazidime is used for most cases, with meropenem generally reserved for those with severe disease requiring admission to the Intensive Care Unit (ICU)."
+        },
+        {
+          "src": "S24",
+          "quote": "One patient had a possible drug fever associated with the use of meropenem."
+        }
+      ],
+      "name": "Meropenem",
+      "use": "Treatment for severe melioidosis",
+      "watch": "One patient had a possible drug fever associated with the use of meropenem.",
+      "standing": "In use"
+    },
+    {
+      "text": "Trimethoprim-sulfamethoxazole is an oral antibiotic used for the eradication phase of melioidosis treatment. It has been shown to be not inferior to trimethoprim-sulfamethoxazole plus doxycycline for the oral phase, and is preferable on the basis of safety and tolerance.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Our findings suggest that TMP-SMX is not inferior to TMP-SMX plus doxycycline for the oral phase of melioidosis treatment, and is preferable on the basis of safety and tolerance by patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Oral trimethoprim-sulfamethoxazole is added during intensive phase therapy in cutaneous melioidosis, osteomyelitis or septic arthritis, central nervous system infection and with deep seated collections."
+        },
+        {
+          "src": "S4",
+          "quote": "Resistance of B. pseudomallei to these drugs is rare, with the exception of TMP-SMX; resistance rates are approximately 2.5% in Australia and 13-16% in Thailand."
+        }
+      ],
+      "name": "Trimethoprim-sulfamethoxazole",
+      "use": "Eradication phase treatment for melioidosis",
+      "watch": "Resistance rates are approximately 2.5% in Australia and 13-16% in Thailand",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Melioidosis is an infectious disease caused by exposure to the bacterium in the environment. People with certain health conditions, such as diabetes, are more likely to become ill if exposed.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Melioidosis follows environmental exposure to B. pseudomallei and is associated with comorbidities that affect the immune response, such as diabetes, and with socioeconomic disadvantage."
+        },
+        {
+          "src": "S11",
+          "quote": "Risk factors for melioidosis include male sex, diabetes mellitus, alcohol abuse, and immunosuppression."
+        }
+      ],
+      "q": "Is melioidosis inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with risk factors such as diabetes, open skin wounds, or chronic kidney disease should avoid direct contact with soil and standing water in endemic areas. Wearing boots and drinking boiled or bottled water can reduce the risk.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Patients with open skin wounds, diabetes, or chronic renal disease are at higher risk for melioidosis and should avoid direct contact with soil and standing water in endemic regions."
+        },
+        {
+          "src": "S15",
+          "quote": "Although it is likely that the risk of disease can be reduced by simple measures such as the use of protective gear such as boots and consumption of boiled or bottled water, there are no current guidelines implemented in India or other South Asian countries for prevention of melioidosis."
+        }
+      ],
+      "title": "Prevention"
+    },
+    {
+      "text": "Treatment is long, with an intravenous phase that may require hospitalisation or outpatient parenteral antibiotic therapy, followed by a prolonged course of oral antibiotics. Adherence to the oral phase is important to prevent relapse, but it can be difficult due to side effects.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "After initial stabilisation and management in hospital the majority of patients were treated with outpatient parental antibiotic therapy."
+        },
+        {
+          "src": "S3",
+          "quote": "Nevertheless, failure to complete the oral eradication therapy phase was implicated in some recrudescence and relapse cases, notably despite substantial durations of initial intravenous therapy."
+        },
+        {
+          "src": "S22",
+          "quote": "This regimen is used in Thailand but is associated with side-effects and poor adherence by patients, and TMP-SMX alone is recommended in Australia."
+        },
+        {
+          "src": "S4",
+          "quote": "This is followed by a prolonged course of oral antimicrobial therapy with trimethoprim-sulfamethoxazole (TMP-SMX) with or without doxycycline."
+        }
+      ],
+      "title": "Treatment and adherence"
+    },
+    {
+      "text": "In children, melioidosis with encephalomyelitis can result in severe residual disability. Prompt diagnosis is important, especially in endemic areas.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Melioidosis with encephalomyelitis can result in severe residual disability. Prompt diagnosis requires a high index of clinical suspicion in endemic areas."
+        }
+      ],
+      "title": "Children and disability"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is doxycycline needed in the oral eradication phase?",
+      "a": {
+        "text": "A large randomised trial in Thailand found that trimethoprim-sulfamethoxazole alone was not inferior to the combination with doxycycline and was better tolerated, suggesting doxycycline is not necessary.",
+        "evidence": [
+          {
+            "src": "S22",
+            "quote": "Our findings suggest that TMP-SMX is not inferior to TMP-SMX plus doxycycline for the oral phase of melioidosis treatment, and is preferable on the basis of safety and tolerance by patients."
+          }
+        ]
+      },
+      "b": {
+        "text": "However, the standard oral regimen based on trial evidence in Thailand is trimethoprim-sulfamethoxazole plus doxycycline, and a guideline notes that future studies aim to address whether doxycycline is a necessary component.",
+        "evidence": [
+          {
+            "src": "S22",
+            "quote": "The standard oral regimen based on trial evidence is trimethoprim-sulfamethoxaxole (TMP-SMX) plus doxycycline."
+          },
+          {
+            "src": "S4",
+            "quote": "Future studies aim to address whether meropenem is superior to ceftazidime during parenteral therapy, and whether doxycycline is a necessary component of oral treatment."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely site of infection, and how will this affect the length of treatment?",
+        "What tests are needed to confirm the diagnosis, and how long will they take?",
+        "Are there any risk factors in my family's history that we should be aware of?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the signs of a relapse that we should watch for?",
+        "What side effects should we expect from the oral antibiotics, and when should we contact the team?",
+        "How will we know if the treatment is working, and what follow-up tests are planned?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "How long do we need to continue the oral antibiotics, and what happens if we miss doses?",
+        "Are there any activities we should avoid to prevent re-infection?",
+        "What long-term effects might this infection have, and what support is available?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The true global burden of melioidosis is difficult to know, as the disease is vastly under-reported. Modelled estimates predict 165,000 cases and 89,000 deaths per year, but these are estimates.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Modelled estimates of the global burden predict that melioidosis remains vastly under-reported, and a call has been made for it to be recognized as a neglected tropical disease by the World Health Organization."
+        },
+        {
+          "src": "S3",
+          "quote": "Modelling proposed that there were an estimated 165,000 human cases and 89,000 deaths worldwide per year."
+        }
+      ]
+    },
+    {
+      "text": "The ecological niche of the organism has not been clearly defined, although it is associated with soil and water. Environmental determinants of infection, apart from a close association with rainfall, are not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The ecological niche of the organism has yet to be clearly defined, although the organism is associated with soil and water."
+        },
+        {
+          "src": "S2",
+          "quote": "Environmental determinants of this infection, apart from a close association with rainfall, are yet to be elucidated."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether meropenem is superior to ceftazidime during parenteral therapy, or whether doxycycline is a necessary component of oral treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Future studies aim to address whether meropenem is superior to ceftazidime during parenteral therapy, and whether doxycycline is a necessary component of oral treatment."
+        }
+      ]
+    },
+    {
+      "text": "The true burden and distribution of melioidosis in South Asia is unknown. There are no surveillance systems in place in these countries.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "However, much more work needs to be done before we will know the true burden and distribution of melioidosis across South Asia."
+        },
+        {
+          "src": "S15",
+          "quote": "There are no surveillance systems in place for melioidosis in South Asian countries."
+        }
+      ]
+    }
+  ]
+}

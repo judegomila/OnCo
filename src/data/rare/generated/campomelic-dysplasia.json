@@ -1,0 +1,468 @@
+{
+  "orpha": "140",
+  "slug": "campomelic-dysplasia",
+  "name": "Campomelic dysplasia",
+  "synonyms": [
+    "Campomelic dwarfism"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:140",
+      "url": "https://www.orpha.net/en/disease/detail/140",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Nelson 2011: Campomelic dysplasia: airway management in two patients and an update on clinical-molecular correlations in the head and neck",
+      "url": "https://doi.org/10.1177/000348941112001009",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Li 2024: Long-Term Outcomes of Airway Management in 6 Children With Campomelic Dysplasia",
+      "url": "https://doi.org/10.1177/00034894241290098",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Higeta 2018: Familial campomelic dysplasia due to maternal germinal mosaicism",
+      "url": "https://doi.org/10.1111/cga.12279",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Narimatsu 2022: Palatoplasty for the Patient With Campomelic Dysplasia-Report of a Case and Review of the Literature",
+      "url": "https://doi.org/10.1177/1055665621992654",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Massardier 2008: Campomelic dysplasia: echographic suspicion in the first trimester of pregnancy and final diagnosis of two cases",
+      "url": "https://doi.org/10.1159/000176299",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Mattos 2015: Clinical and molecular characterization of a Brazilian cohort of campomelic dysplasia patients, and identification of seven new SOX9 mutations",
+      "url": "https://doi.org/10.1590/s1415-475738120140147",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Campomelic dysplasia is a genetic condition that affects the long bones and is associated with head and neck anomalies. It is caused by a change in the SOX9 gene and is usually found before or shortly after birth.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Campomelic dysplasia. ORPHA:140. Also called: Campomelic dwarfism."
+      },
+      {
+        "src": "S1",
+        "quote": "Genes: SOX9."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Antenatal, Neonatal."
+      },
+      {
+        "src": "S2",
+        "quote": "Campomelic dysplasia is a rare and historically lethal skeletal dysplasia with a variable but recognizable phenotype; it affects the long bones and is associated with a variety of head and neck anomalies."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Campomelic dysplasia is an autosomal dominant skeletal dysplasia caused by heterozygous mutations in the SOX9 gene. Most cases are sporadic, resulting from a new mutation, though familial cases due to parental germinal mosaicism have been reported.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Campomelic dysplasia is an autosomal dominant skeletal dysplasia caused by heterozygous SOX9 mutations. Most patients are sporadic due to a de novo mutation. Familial campomelic dysplasia is very rare."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by a recognizable phenotype affecting the long bones and head and neck. Many patients have airway obstruction at multiple levels.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Campomelic dysplasia is a rare and historically lethal skeletal dysplasia with a variable but recognizable phenotype; it affects the long bones and is associated with a variety of head and neck anomalies."
+        },
+        {
+          "src": "S2",
+          "quote": "Many patients with campomelic dysplasia have airway obstruction at multiple levels."
+        }
+      ]
+    },
+    {
+      "text": "Historically, the condition was considered lethal, often due to respiratory failure in the neonatal period. However, recent case series show that long-term survivorship is feasible with airway reconstruction and management.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although campomelic dysplasia was historically considered a lethal form of congenital skeletal dysplasia, with many patients succumbing to respiratory failure due to tracheobronchomalacia in the neonatal period, airway reconstruction and long-term survivorship is feasible in children with campomelic dysplasia and significant airway disease."
+        }
+      ]
+    },
+    {
+      "text": "In individuals with a 46,XY chromosome pattern, sex reversal occurs in up to three-quarters of cases. Male pseudohermaphroditism and ambiguous genitalia are frequent features of the condition.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Up to three quarters of 46, XY individuals may be sex-reversed."
+        },
+        {
+          "src": "S1",
+          "quote": "Male pseudohermaphroditism: Frequent (79-30%). Ambiguous genitalia: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth, worldwide",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 / 100 000"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SOX9."
+        }
+      ],
+      "value": "SOX9"
+    },
+    {
+      "text": "Sex reversal in 46,XY individuals",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Up to three quarters of 46, XY individuals may be sex-reversed."
+        }
+      ],
+      "value": "Up to three quarters"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the SOX9 gene affects the development of cartilage cells.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Lethal CD is usually due to heterozygous mutations in SOX9, a major regulator of chondrocytic development."
+        }
+      ]
+    },
+    {
+      "text": "The condition typically includes bowed lower limbs and a bell-shaped thorax.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In addition to bowed lower limbs, CD typically includes the following: disproportionate short stature, flat face, micrognathia, cleft palate, bell-shaped thorax, and club feet."
+        }
+      ]
+    },
+    {
+      "text": "Many patients with campomelic dysplasia have airway obstruction at multiple levels.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Many patients with campomelic dysplasia have airway obstruction at multiple levels."
+        }
+      ]
+    },
+    {
+      "text": "Airway issues, specifically tracheobronchomalacia, can lead to respiratory failure, which is a major cause of early death.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "many patients succumbing to respiratory failure due to tracheobronchomalacia in the neonatal period"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Antenatal: The condition can be suspected during pregnancy, sometimes as early as the first trimester, through ultrasound.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We describe 2 cases of CD suspected by ultrasonography in the first trimester."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Neonatal: The condition is often recognized at birth. Respiratory distress is a frequent and serious concern in the first weeks of life.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        },
+        {
+          "src": "S3",
+          "quote": "many patients succumbing to respiratory failure due to tracheobronchomalacia in the neonatal period"
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn"
+    },
+    {
+      "text": "With modern airway management, some children can survive into childhood and beyond. Procedures like palatoplasty may be performed once respiratory conditions are stable.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "airway reconstruction and long-term survivorship is feasible in children with campomelic dysplasia and significant airway disease."
+        },
+        {
+          "src": "S5",
+          "quote": "We performed a Furlow palatoplasty when the patient was 2 years 9 months of age, after respiratory conditions had stabilized."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Bowed long bones, a narrow chest, and small, abnormally formed shoulder blades are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Bowing of the long bones: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Narrow chest: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Small abnormally formed scapulae: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Skeletal"
+    },
+    {
+      "text": "The condition is associated with laryngomalacia, tracheomalacia, and tracheobronchomalacia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Laryngomalacia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tracheomalacia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tracheobronchomalacia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Airway",
+      "name": "Respiratory"
+    },
+    {
+      "text": "Features can include a flat face, a small jaw (micrognathia), a cleft palate, and a short neck.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Flat face: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Micrognathia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cleft palate: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short neck: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Head and Neck",
+      "name": "Craniofacial"
+    },
+    {
+      "text": "In people with a 46,XY chromosome pattern, sex reversal can occur.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Up to three quarters of 46, XY individuals may be sex-reversed."
+        }
+      ],
+      "part": "Genitals",
+      "name": "Reproductive"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis can be suspected during pregnancy using ultrasound, particularly if there are lower limb anomalies and a thickening of the neck (hygroma colli).",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "When first trimester hygroma colli is accompanied by specific findings of the lower limbs, the diagnosis of CD can be investigated through SOX9 mutation analysis."
+        }
+      ]
+    },
+    {
+      "text": "In most patients, changes in or near the SOX9 gene are the cause.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mutations in or around the SOX9 gene have been identified as the molecular origin in most patients."
+        }
+      ]
+    },
+    {
+      "text": "Doctors usually do not find this condition until the middle of the second trimester or later.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The diagnosis is not usually made until the mid-second trimester or later."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Airway reconstruction is a surgical procedure. In a small case series of six children, four achieved decannulation (removal of the tracheostomy tube) after this procedure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Four individuals underwent open airway reconstruction and achieved decannulation."
+        }
+      ],
+      "name": "Airway reconstruction",
+      "use": "To manage airway obstruction",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Palatoplasty is a surgery to repair a cleft palate. It is rare in this condition due to the high risk of respiratory distress in infants, but can be performed once the child's breathing is stable.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Palatoplasty is rare due to a high lethality rate in infants from respiratory distress."
+        },
+        {
+          "src": "S5",
+          "quote": "We performed a Furlow palatoplasty when the patient was 2 years 9 months of age, after respiratory conditions had stabilized."
+        }
+      ],
+      "name": "Palatoplasty",
+      "use": "To repair a cleft palate",
+      "watch": "High risk of respiratory distress in infants.",
+      "standing": "In use"
+    },
+    {
+      "text": "In a small group of six children with campomelic dysplasia, some had a tracheostomy and ventilator support because their airway was blocked at several levels. Four had open airway surgery and later had their tracheostomy tube removed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This case series describes the outcomes of airway management, including airway reconstruction, in 6 patients with campomelic dysplasia and tracheostomy/ventilator dependence secondary to multilevel airway obstruction."
+        },
+        {
+          "src": "S3",
+          "quote": "Four individuals underwent open airway reconstruction and achieved decannulation."
+        }
+      ],
+      "name": "Tracheostomy",
+      "use": "For breathing when the airway is blocked at several levels",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is autosomal dominant, meaning one copy of the changed gene is enough to cause it. Most cases are new (de novo) mutations. However, a parent can pass it on if they have germinal mosaicism, where some of their egg or sperm cells carry the change.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Campomelic dysplasia is an autosomal dominant skeletal dysplasia caused by heterozygous SOX9 mutations. Most patients are sporadic due to a de novo mutation."
+        },
+        {
+          "src": "S4",
+          "quote": "We report on a familial campomelic dysplasia caused by maternal germinal mosaicism."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Because of the rare possibility of parental mosaicism, a careful clinical examination of both parents is recommended, even if they appear healthy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We suggest that a meticulous clinical examination of the parents, even if they are superficially healthy, is needed to avoid overlooking germinal mosaicism of SOX9 mutations."
+        }
+      ],
+      "q": "Can a healthy parent pass it on?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Long-term survivorship is now possible for some children with the condition, thanks to advances in airway management.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "airway reconstruction and long-term survivorship is feasible in children with campomelic dysplasia and significant airway disease."
+        }
+      ],
+      "title": "Long-term survival"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific SOX9 mutation has been found?",
+        "What are the main risks to my child's breathing in the first few months?",
+        "What kind of team will be involved in my child's care?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the goals of the airway reconstruction surgery?",
+        "How will we know if the surgery has been successful?",
+        "What are the signs of a breathing problem that we should watch for at home?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the chances of having another child with this condition?",
+        "What kind of support is available for our family?",
+        "How will my child's care change as they grow older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There are no clear links between the specific SOX9 mutation and the severity of the condition (genotype-phenotype correlation).",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "No clear genotype-phenotype correlations were observed."
+        }
+      ]
+    }
+  ]
+}

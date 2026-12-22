@@ -1,0 +1,505 @@
+{
+  "orpha": "67046",
+  "slug": "3-methylglutaconic-aciduria-type-1",
+  "name": "3-methylglutaconic aciduria type 1",
+  "synonyms": [
+    "3-methylglutaconyl-CoA hydratase deficiency",
+    "3MG-CoA hydratase deficiency",
+    "MGA1"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:67046",
+      "url": "https://www.orpha.net/en/disease/detail/67046",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Tavasoli 2017: Early infantile presentation of 3-methylglutaconic aciduria type 1 with a novel mutation in AUH gene: A case report and literature review",
+      "url": "https://doi.org/10.1016/j.braindev.2017.04.007",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Nardecchia 2022: 3-Methylglutaconic Aciduria Type I Due to AUH Defect: The Case Report of a Diagnostic Odyssey and a Review of the Literature",
+      "url": "https://doi.org/10.3390/ijms23084422",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "3-methylglutaconic aciduria type 1 is an inherited disorder of leucine breakdown that can affect the brain and nerves. Diagnosis may be delayed until adulthood.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "3-Methylglutaconic aciduria type I (MGA1) causes neurological problems which are present during infancy or childhood but the diagnosis may be delayed until adulthood."
+      },
+      {
+        "src": "S4",
+        "quote": "3-methylglutaconic aciduria type i (mgca1) is an inborn error of the leucine degradation pathway caused by pathogenic variants in the auh gene, which encodes 3-methylglutaconyl-coenzyme a hydratase (mgh)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "3-methylglutaconic aciduria type 1 (MGCA1) is an inherited fault in how the body breaks down the amino acid leucine. It is caused by harmful changes in the AUH gene. This gene makes an enzyme called 3-methylglutaconyl-coenzyme A hydratase (MGH). MGH handles the fifth step in breaking down leucine. When this enzyme is missing, a substance called 3-methylglutaconyl-coenzyme A builds up. The body turns this into 3-methylglutaconic acid, which then leaves the body in urine.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "3-methylglutaconic aciduria type i (mgca1) is an inborn error of the leucine degradation pathway caused by pathogenic variants in the auh gene, which encodes 3-methylglutaconyl-coenzyme a hydratase (mgh)."
+        },
+        {
+          "src": "S4",
+          "quote": "MGH catalyses the fifth step in the leucine degradation pathway, the reversible hydration of 3-methylglutaconyl-coenzyme A (3-MG-CoA) to 3-hydroxy-3-methylglutaryl-coenzyme A (HMG-CoA)."
+        },
+        {
+          "src": "S4",
+          "quote": "MGH deficiency results in 3-MG-CoA accumulation within the mitochondrial matrix, which in turn is converted to 3-methylglutaconic acid by coenzyme A thioester bond hydrolytic cleavage, followed by export of 3-methylglutaconic acid from the mitochondrion."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms vary greatly. Some people have no signs, while others have severe brain damage affecting the basal ganglia. Other reported features include a weakened heart muscle, early puberty, attention deficit hyperactivity disorder, learning difficulties, and changes in brain white matter seen on magnetic resonance imaging scans. We do not know the natural course of MGCA1.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients affected by this disease manifest a wide range of clinical signs, ranging from no or mild symptoms to mild neurological impairment, acute encephalopathy, severe encephalopathy with basal ganglia involvement, and slowly progressive leukoencephalopathy presenting in adulthood."
+        },
+        {
+          "src": "S4",
+          "quote": "Dilated cardiomyopathy, central precocious puberty, attention deficient hyperactivity disorder, learning disability, and white matter alterations on magnetic resonance imaging have also been described."
+        },
+        {
+          "src": "S4",
+          "quote": "The natural history of MGCA1 is not known and patients diagnosed with this disease may have variable clinical symptoms."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be challenging. A next-generation sequencing panel for 3-methylglutaconic aciduria may fail to identify the cause, as seen in a case where microdeletions encompassing the AUH gene were only detected by single nucleotide polymorphism array analysis. Enzyme activity measurement can confirm the biochemical diagnosis when genetic testing is inconclusive.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A next-generation sequencing (NGS) panel for 3-methylglutaconic aciduria failed to establish a definitive diagnosis."
+        },
+        {
+          "src": "S4",
+          "quote": "To further investigate the strong biochemical indication, we measured MGH activity, which was markedly decreased."
+        },
+        {
+          "src": "S4",
+          "quote": "Finally, single nucleotide polymorphism array analysis disclosed the presence of two microdeletions in compound heterozygosity encompassing the AUH gene, which confirmed the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Management in reported cases has included levocarnitine supplementation and slow dietary protein restriction. In one case, a child diagnosed via newborn screening was started on levocarnitine and protein restriction, and at 31 months showed mild clumsiness and an expressive language disorder. Further follow-up is needed to assess outcomes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The patient was then supplemented with levocarnitine and protein intake was slowly decreased."
+        },
+        {
+          "src": "S4",
+          "quote": "As soon as the enzyme activity assay result arrived (at 20 months old), the patient started levocarnitine at 80 mg/kg/day and her dietary protein intake was slowly decreased."
+        },
+        {
+          "src": "S4",
+          "quote": "At the last examination (31 months of age), her statural and ponderal growth were normal (height 26th percentile, weight 74th percentile, head circumference 52nd percentile), and she showed mild clumsiness and an expressive language disorder."
+        },
+        {
+          "src": "S4",
+          "quote": "Further follow-up is needed to assess the outcome of this condition in this patient diagnosed by means of newborn screening."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or neonatal period"
+    },
+    {
+      "text": "Diagnosed cases",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "To date, MGCA1 has been diagnosed in 19 subjects and has been associated with a variable clinical picture, ranging from no symptoms to severe encephalopathy with basal ganglia involvement."
+        }
+      ],
+      "value": "19 subjects"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A harmful change in the AUH gene causes a fault in an enzyme called 3-methylglutaconyl-coenzyme A hydratase (MGH).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "3-methylglutaconic aciduria type i (mgca1) is an inborn error of the leucine degradation pathway caused by pathogenic variants in the auh gene, which encodes 3-methylglutaconyl-coenzyme a hydratase (mgh)."
+        }
+      ]
+    },
+    {
+      "text": "Without enough MGH, 3-methylglutaconyl-coenzyme A builds up inside the mitochondria.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "MGH deficiency results in 3-MG-CoA accumulation within the mitochondrial matrix, which in turn is converted to 3-methylglutaconic acid by coenzyme A thioester bond hydrolytic cleavage, followed by export of 3-methylglutaconic acid from the mitochondrion."
+        }
+      ]
+    },
+    {
+      "text": "The built-up 3-methylglutaconyl-coenzyme A is converted to 3-methylglutaconic acid, which leaves the mitochondria.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "MGH deficiency results in 3-MG-CoA accumulation within the mitochondrial matrix, which in turn is converted to 3-methylglutaconic acid by coenzyme A thioester bond hydrolytic cleavage, followed by export of 3-methylglutaconic acid from the mitochondrion."
+        }
+      ]
+    },
+    {
+      "text": "The condition can affect the brain and nerves, leading to symptoms that range from none to severe developmental problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "3-Methylglutaconic aciduria type I (MGA1) causes neurological problems which are present during infancy or childhood but the diagnosis may be delayed until adulthood."
+        },
+        {
+          "src": "S4",
+          "quote": "Patients affected by this disease manifest a wide range of clinical signs, ranging from no or mild symptoms to mild neurological impairment, acute encephalopathy, severe encephalopathy with basal ganglia involvement, and slowly progressive leukoencephalopathy presenting in adulthood."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Neurological problems may be present during this time. Diagnosis may be delayed until adulthood in some cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "3-Methylglutaconic aciduria type I (MGA1) causes neurological problems which are present during infancy or childhood but the diagnosis may be delayed until adulthood."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy, Childhood",
+      "title": "Infancy and childhood"
+    },
+    {
+      "text": "Some people may develop slowly progressive leukoencephalopathy, which is a condition affecting the white matter of the brain, presenting in adulthood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients affected by this disease manifest a wide range of clinical signs, ranging from no or mild symptoms to mild neurological impairment, acute encephalopathy, severe encephalopathy with basal ganglia involvement, and slowly progressive leukoencephalopathy presenting in adulthood."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition can cause a wide range of neurological signs, from no symptoms to severe encephalopathy with basal ganglia involvement. Other reported features include delayed speech and language development, global developmental delay, seizures, spastic tetraparesis, dystonia, and progressive cerebellar ataxia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients affected by this disease manifest a wide range of clinical signs, ranging from no or mild symptoms to mild neurological impairment, acute encephalopathy, severe encephalopathy with basal ganglia involvement, and slowly progressive leukoencephalopathy presenting in adulthood."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Spastic tetraparesis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dystonia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Progressive cerebellar ataxia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "Microcephaly, which is a smaller than expected head size, has been reported in some people with this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Occasional (29-5%)."
+        }
+      ],
+      "part": "Head",
+      "name": "Head"
+    },
+    {
+      "text": "Hepatomegaly, which is an enlarged liver, has been reported in some people with this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Occasional (29-5%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Dilated cardiomyopathy, a condition where the heart muscle becomes enlarged and weakened, has been described in some people with this condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Dilated cardiomyopathy, central precocious puberty, attention deficient hyperactivity disorder, learning disability, and white matter alterations on magnetic resonance imaging have also been described."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Failure to thrive, which means a child does not grow as expected, is a very frequent finding in people with this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Failure to thrive: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Growth",
+      "name": "Growth"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Genetic testing can identify pathogenic variants in the AUH gene. However, a next-generation sequencing panel may fail to detect the cause, as microdeletions encompassing the AUH gene may require single nucleotide polymorphism array analysis to identify.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A next-generation sequencing (NGS) panel for 3-methylglutaconic aciduria failed to establish a definitive diagnosis."
+        },
+        {
+          "src": "S4",
+          "quote": "Finally, single nucleotide polymorphism array analysis disclosed the presence of two microdeletions in compound heterozygosity encompassing the AUH gene, which confirmed the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Enzyme activity measurement in lymphocytes can confirm the biochemical diagnosis when genetic testing is inconclusive. Markedly reduced MGH activity supports the diagnosis of MGCA1.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "To further investigate the strong biochemical indication, we measured MGH activity, which was markedly decreased."
+        },
+        {
+          "src": "S4",
+          "quote": "The enzyme assay revealed markedly reduced MGH activity in the lymphocytes of our patient (<0.02 nmol/(min.mg prot), reference values 1.4–4.8 nmol/(min.mg prot)), confirming the biochemical diagnosis of MGCA1."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "3-methylglutaconic aciduria type 1 can be mistaken for other inborn errors of metabolism that cause 3-methylglutaconic aciduria, including secondary forms caused by disorders of phospholipid remodelling, mitochondrial membrane-associated proteins, or unknown origin. The biochemical pattern in urine can help distinguish primary from secondary forms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Secondary 3-methylglutaconic acidurias include disorders of phospholipid remodelling (such as in TAZ defects/Barth syndrome, SERAC1 defects/MEGDEL syndrome, and Sengers syndrome), mitochondrial membrane-associated proteins (such as in OPA3 defects/Costeff syndrome, DNAJC19 defects/DCMA syndrome, and TMEM70 defects), or unknown origin (as in CLPB defects and in 3-methylglutaconic acidurias not otherwise specified), and the list of disease-causing genes is growing."
+        },
+        {
+          "src": "S4",
+          "quote": "In the urine of patients with primary 3-methylglutaconic acidurias, there is also excess 3-hydroxyisovaleric acid derived from unmetabolized 3-hydroxyisovaleryl-coenzyme A ester, a leucine oxidation intermediate from just upstream of 3-MG-CoA, and subsequent HMG-CoA formations."
+        }
+      ],
+      "name": "Other 3-methylglutaconic acidurias"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Levocarnitine supplementation has been used in reported cases of MGCA1. In one case, a child was started on levocarnitine at 80 mg/kg/day and showed mild clumsiness and an expressive language disorder at 31 months. Further follow-up is needed to assess outcomes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The patient was then supplemented with levocarnitine and protein intake was slowly decreased."
+        },
+        {
+          "src": "S4",
+          "quote": "As soon as the enzyme activity assay result arrived (at 20 months old), the patient started levocarnitine at 80 mg/kg/day and her dietary protein intake was slowly decreased."
+        },
+        {
+          "src": "S4",
+          "quote": "At the last examination (31 months of age), her statural and ponderal growth were normal (height 26th percentile, weight 74th percentile, head circumference 52nd percentile), and she showed mild clumsiness and an expressive language disorder."
+        },
+        {
+          "src": "S4",
+          "quote": "Further follow-up is needed to assess the outcome of this condition in this patient diagnosed by means of newborn screening."
+        }
+      ],
+      "name": "Levocarnitine",
+      "use": "Treatment after diagnosis",
+      "watch": "Further follow-up is needed to assess outcomes",
+      "standing": "In use"
+    },
+    {
+      "text": "Dietary protein restriction has been used in reported cases of MGCA1. In one case, a child's dietary protein intake was slowly decreased after diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The patient was then supplemented with levocarnitine and protein intake was slowly decreased."
+        },
+        {
+          "src": "S4",
+          "quote": "As soon as the enzyme activity assay result arrived (at 20 months old), the patient started levocarnitine at 80 mg/kg/day and her dietary protein intake was slowly decreased."
+        }
+      ],
+      "name": "Dietary protein restriction",
+      "use": "Treatment after diagnosis",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "3-methylglutaconic aciduria type 1 is inherited in an autosomal recessive pattern. This means a child must inherit two copies of the pathogenic variant, one from each parent, to have the condition. Parents are typically carriers of one copy each and do not have the condition themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "In segregation analysis of his family, both parents were heterozygous for the respective mutation, confirming obligate parental carrier status and segregation of the mutation."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    },
+    {
+      "text": "A high percentage of parents of affected patients are related by blood. Some experts question if the severe symptoms in some patients are due to the MGH defect or to another, not yet found, genetic fault.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The percentage of consanguinity in the parents of affected patients is quite high and some authors question whether the severe clinical picture of some patients is related to the MGH defect or to another, still undiscovered, genetic defect."
+        }
+      ],
+      "q": "Does family history matter?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with MGCA1 may experience a wide range of symptoms, from none to severe developmental problems. The natural history of the condition is not known, so it is difficult to predict what the future may hold for an individual.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients affected by this disease manifest a wide range of clinical signs, ranging from no or mild symptoms to mild neurological impairment, acute encephalopathy, severe encephalopathy with basal ganglia involvement, and slowly progressive leukoencephalopathy presenting in adulthood."
+        },
+        {
+          "src": "S4",
+          "quote": "The natural history of MGCA1 is not known and patients diagnosed with this disease may have variable clinical symptoms."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests were done to confirm the diagnosis, and what do the results mean for my child?",
+        "Is there a chance that my child's condition could change over time, and how will we know?",
+        "What should we watch for at home, and when should we seek urgent medical help?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the goals of the treatment plan, and how will we know if it is working?",
+        "What are the possible side effects of the treatments, and how will we manage them?",
+        "How often will my child need to be monitored, and what tests will be done?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What support services are available for my child's development and education?",
+        "How can we prepare for the future, and what should we expect as my child grows older?",
+        "What genetic counselling is available for our family, and what does it mean for future children?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The natural course of MGCA1 is not known. Patients diagnosed with this condition may have different symptoms. More follow-up is needed to check outcomes in a child found through newborn screening.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The natural history of MGCA1 is not known and patients diagnosed with this disease may have variable clinical symptoms."
+        },
+        {
+          "src": "S4",
+          "quote": "Further follow-up is needed to assess the outcome of this condition in this patient diagnosed by means of newborn screening."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known if newborn screening works well for MGCA1. This is because the condition is rare and lacks a clear clinical picture. The condition is on the secondary list for newborn screening programs. This is because few patients have been described and the clinical signs are uncertain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Tandem mass spectrometry now allows newborn screening for more than 40 metabolic disorders simultaneously, but evidence of its effectiveness for some diseases has yet to be established due to the low prevalence and lack of a clinical phenotype."
+        },
+        {
+          "src": "S4",
+          "quote": "MGCA1 belongs to the secondary panel of newborn screening programs due to the low number of patients described and the uncertainty about the clinical phenotype."
+        }
+      ]
+    },
+    {
+      "text": "Some experts question if the severe symptoms in some patients are due to the MGH defect or to another, not yet found, genetic fault.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The percentage of consanguinity in the parents of affected patients is quite high and some authors question whether the severe clinical picture of some patients is related to the MGH defect or to another, still undiscovered, genetic defect."
+        }
+      ]
+    }
+  ]
+}

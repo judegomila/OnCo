@@ -1,0 +1,652 @@
+{
+  "orpha": "1652",
+  "slug": "dent-disease",
+  "name": "Dent disease",
+  "synonyms": [
+    "Dent syndrome",
+    "Low-molecular-weight proteinuria with hypercalciuria and nephrocalcinosis",
+    "Renal Fanconi syndrome with nephrocalcinosis and renal stones",
+    "X-linked recessive hypercalciuric hypophosphatemic rickets",
+    "X-linked recessive nephrolithiasis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1652",
+      "url": "https://www.orpha.net/en/disease/detail/1652",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bökenkamp 2025: Dent disease: clinical practice recommendations",
+      "url": "https://doi.org/10.1093/ndt/gfaf003",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Gianesello 2021: Genetics and phenotypic heterogeneity of Dent disease: the dark side of the moon",
+      "url": "https://doi.org/10.1007/s00439-020-02219-2",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Dent disease is a rare inherited kidney condition that mainly affects boys and men. It causes the kidneys to lose small proteins and calcium in the urine, which can lead to kidney stones, calcium build-up in the kidneys, and slowly worsening kidney function.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Dent disease is a rare X-linked tubulopathy that is characterized by low-molecular-weight proteinuria associated with hypercalciuria, which may lead to nephrolithiasis, nephrocalcinosis, and kidney failure between the third and fifth decades of life in 30%-80% of affected males."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Dent disease is a rare X-linked disorder of the proximal tubule. It is caused by changes in the CLCN5 gene (Dent disease 1) or the OCRL gene (Dent disease 2) in most cases, but in 25% to 35% of cases no known gene change has been found. The main problem is that the kidney cannot reabsorb small proteins, so they spill into the urine. This is called low-molecular-weight proteinuria and is present in all people with the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dent disease is a rare X-linked tubulopathy that is characterized by low-molecular-weight proteinuria associated with hypercalciuria, which may lead to nephrolithiasis, nephrocalcinosis, and kidney failure between the third and fifth decades of life in 30%-80% of affected males."
+        },
+        {
+          "src": "S2",
+          "quote": "There is genetic heterogeneity for DD, with ∼50%–60% of patients harbouring pathogenic variants in CLCN5 (chloride channel 5 gene; classified as Dent disease 1, DD1), some 15% with pathogenic variants in OCRL (oculo-cerebrorenal syndrome of Lowe gene, classified as Dent disease 2, DD2) and the remaining 25%–35% of patients having neither identifiable CLCN5 nor OCRL variants."
+        },
+        {
+          "src": "S2",
+          "quote": "As low-molecular-weight proteins are reabsorbed by receptor-mediated endocytosis in proximal tubular cells, low-molecular-weight proteinuria is an obligate finding in DD."
+        }
+      ]
+    },
+    {
+      "text": "The condition is more common in males because the genes are on the X chromosome. About 50% to 60% of cases are caused by changes in the CLCN5 gene, and about 15% by changes in the OCRL gene. In the remaining 25% to 35% of cases, no known gene change has been found. The exact number of people with Dent disease is unknown, but estimates suggest it affects between 1 in 400,000 and 1 in 1,000,000 people.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is genetic heterogeneity for DD, with ∼50%–60% of patients harbouring pathogenic variants in CLCN5 (chloride channel 5 gene; classified as Dent disease 1, DD1), some 15% with pathogenic variants in OCRL (oculo-cerebrorenal syndrome of Lowe gene, classified as Dent disease 2, DD2) and the remaining 25%–35% of patients having neither identifiable CLCN5 nor OCRL variants."
+        },
+        {
+          "src": "S2",
+          "quote": "Based on nationwide registries from Japan (91 patients), France (108 patients), and Great Britain (62 patients), a prevalence of between 1 in 400 000 and 1 in 1 000 000 may be estimated."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Low-molecular-weight protein in the urine is found in all people with Dent disease and is the key sign that points to the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All patients with DD have low-molecular-weight proteinuria and screening for this is the first crucial step in establishing the diagnosis (for details, see section Proteinuria, below)."
+        },
+        {
+          "src": "S2",
+          "quote": "As low-molecular-weight proteins are reabsorbed by receptor-mediated endocytosis in proximal tubular cells, low-molecular-weight proteinuria is an obligate finding in DD."
+        }
+      ],
+      "value": "All patients"
+    },
+    {
+      "text": "About 50% to 60% of cases are caused by changes in the CLCN5 gene, and about 15% by changes in the OCRL gene. In the remaining 25% to 35%, no known gene change is found.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is genetic heterogeneity for DD, with ∼50%–60% of patients harbouring pathogenic variants in CLCN5 (chloride channel 5 gene; classified as Dent disease 1, DD1), some 15% with pathogenic variants in OCRL (oculo-cerebrorenal syndrome of Lowe gene, classified as Dent disease 2, DD2) and the remaining 25%–35% of patients having neither identifiable CLCN5 nor OCRL variants."
+        }
+      ],
+      "value": "50%-60% CLCN5, 15% OCRL"
+    },
+    {
+      "text": "The condition is X-linked recessive, which means it mainly affects males. Females can carry the gene change, and more than half have low levels of protein in the urine, about 30% have high calcium in the urine, and some 20% develop calcium build-up in the kidneys and kidney stones later in life.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "More than one-half of female carriers have low levels of low-molecular-weight proteinuria. About 30% have hypercalciuria and some 20% develop nephrocalcinosis and kidney stones later in life and incidentally CKD."
+        }
+      ],
+      "value": "X-linked recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The small proteins that are not reabsorbed build up in the urine, causing low-molecular-weight proteinuria. This is the most consistent sign of the condition and the first thing to check when making a diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All patients with DD have low-molecular-weight proteinuria and screening for this is the first crucial step in establishing the diagnosis (for details, see section Proteinuria, below)."
+        },
+        {
+          "src": "S2",
+          "quote": "As low-molecular-weight proteins are reabsorbed by receptor-mediated endocytosis in proximal tubular cells, low-molecular-weight proteinuria is an obligate finding in DD."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the excess calcium in the urine can form stones in the kidneys (nephrolithiasis) or calcium deposits in the kidney tissue (nephrocalcinosis).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dent disease is a rare X-linked tubulopathy that is characterized by low-molecular-weight proteinuria associated with hypercalciuria, which may lead to nephrolithiasis, nephrocalcinosis, and kidney failure between the third and fifth decades of life in 30%-80% of affected males."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In early childhood, proteinuria is present and may be found by chance. Hypercalciuria is common in children and young adults, detected in 61% to 73% of this age group. Nephrocalcinosis can often be seen from childhood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "While proteinuria is present during the entire course of the disease, hypercalciuria is detected in 61%–73% of children and young adults compared with 14%–19% of adults."
+        },
+        {
+          "src": "S2",
+          "quote": "Nephrocalcinosis is often detectable from childhood while kidney stones manifest at a later age."
+        },
+        {
+          "src": "S2",
+          "quote": "Patients may present with incidentally noted proteinuria, which can be very significant, reaching several grams per day, sometimes leading to an erroneous diagnosis of ‘steroid-resistant nephrotic syndrome’."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Kidney stones may appear at a later age than the calcium build-up in the kidneys, which can be seen from childhood. In two large European studies, the median or mean age for stage 2 chronic kidney disease was 13.2 or 14.1 years, and for stage 3 it was 17 or 25 years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nephrocalcinosis is often detectable from childhood while kidney stones manifest at a later age."
+        },
+        {
+          "src": "S2",
+          "quote": "In two large European series median/mean age in patients with normal eGFR was 9.5 years, whereas age of patients with CKD2, CKD3, CKD4, and CKD5 was 13.2/14.1, 17/25.0, 33.0/35.3, and 51.5/39.9 years, respectively."
+        }
+      ],
+      "age": "Adolescence and young adulthood",
+      "title": "Adolescence and young adulthood"
+    },
+    {
+      "text": "In the 30s to 50s, kidney failure develops in 30% to 80% of affected males. Hypercalciuria is detected in only 14% to 19% of adults. Four out of ten people aged 30 to 40, three out of nine aged 40 to 50, and three out of four aged 50 to 60 had kidney failure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dent disease is a rare X-linked tubulopathy that is characterized by low-molecular-weight proteinuria associated with hypercalciuria, which may lead to nephrolithiasis, nephrocalcinosis, and kidney failure between the third and fifth decades of life in 30%-80% of affected males."
+        },
+        {
+          "src": "S2",
+          "quote": "hypercalciuria is detected in 61%–73% of children and young adults compared with 14%–19% of adults."
+        },
+        {
+          "src": "S2",
+          "quote": "Four out of ten patients aged 30–40 years, three out of nine aged 40–50 years, and three out of four aged 50–60 years had kidney failure."
+        }
+      ],
+      "age": "30s to 50s",
+      "title": "30s to 50s"
+    }
+  ],
+  "body": [],
+  "checks": [
+    {
+      "text": "Kidney ultrasound should be repeated every year if there are no symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The intensity of clinical and biochemical monitoring depends on the severity of clinical and biochemical abnormalities and is usually at intervals of 3–6 months, while ultrasound is repeated on a yearly basis in the absence of complaints."
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Kidney ultrasound",
+      "who": "All people with Dent disease",
+      "start": "",
+      "repeat": "Yearly"
+    },
+    {
+      "text": "Bone health should be monitored with blood tests (calcium, phosphate, alkaline phosphatase, vitamin D, parathyroid hormone) in children. An X-ray of the hand may be needed if blood tests are abnormal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We recommend monitoring bone health biochemically (serum calcium, phosphate, alkaline phosphatase, bicarbonate, 25-OH vitamin D, and PTH) and performing hand X-ray in case of abnormal blood tests in children with DD (Grade B, moderate)."
+        }
+      ],
+      "organ": "Bones",
+      "test": "Blood tests and hand X-ray",
+      "who": "Children with Dent disease",
+      "start": "",
+      "repeat": "As recommended by the care team"
+    },
+    {
+      "text": "Female carriers should be checked at least once in adulthood with a kidney ultrasound, urine calcium test, low-molecular-weight proteinuria test, and kidney function test.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We suggest evaluation of female carriers of DD at least once at adult age (kidney ultrasound, urine calcium/creatinine ratio, low-molecular-weight proteinuria and kidney function) (Grade C, moderate)."
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Kidney ultrasound, urine tests, and kidney function test",
+      "who": "Female carriers",
+      "start": "In adulthood",
+      "repeat": "At least once"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis can be missed because there are no obvious symptoms. Some people are found to have proteinuria by chance, while others present with kidney stones, calcium build-up in the kidneys, or unexplained kidney disease. A high level of suspicion is needed, especially in males with a family history of kidney problems on the mother's side.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis of DD can easily be missed because of the absence of obvious diagnostic symptoms. Patients may present with incidentally noted proteinuria, which can be very significant, reaching several grams per day, sometimes leading to an erroneous diagnosis of ‘steroid-resistant nephrotic syndrome’."
+        },
+        {
+          "src": "S2",
+          "quote": "Proteinuria without nephrotic syndrome (normal plasma albumin, no oedema), hypercalciuria/nephrocalcinosis/urolithiasis, hypokalaemia, or unexplained CKD in a male patient are all symptoms that should prompt consideration of the diagnosis, especially in the context of a history of kidney failure in male relatives on the maternal side."
+        }
+      ]
+    },
+    {
+      "text": "The first key test is to check for low-molecular-weight proteinuria in the urine. This is found in all people with Dent disease. If this is present, especially with high calcium in the urine, the diagnosis is strongly suggested.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All patients with DD have low-molecular-weight proteinuria and screening for this is the first crucial step in establishing the diagnosis (for details, see section Proteinuria, below)."
+        },
+        {
+          "src": "S2",
+          "quote": "Thus, the combination of low-molecular-weight proteinuria and hypercalciuria strongly suggests a diagnosis of DD."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing of the CLCN5 and OCRL genes can confirm the diagnosis. However, about 20% to 25% of people with a clinical diagnosis have a negative genetic test, so a negative result does not rule out the condition. In advanced kidney disease, genetic testing may be the only way to make the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nevertheless, in ∼20%–25% of cases with clinical diagnosis the genetic test is negative, indicating that further genetic heterogeneity of DD is likely to exist."
+        },
+        {
+          "src": "S2",
+          "quote": "In advanced stages of CKD, only genetic testing may allow making the diagnosis."
+        },
+        {
+          "src": "S2",
+          "quote": "We recommend genetic testing of the CLCN5 and OCRL genes to confirm the clinical diagnosis of DD1 or DD2 in the following situations (Grade B, strong):"
+        }
+      ]
+    },
+    {
+      "text": "Kidney biopsy is not recommended. Checking for low-molecular-weight proteinuria before a biopsy can help avoid unnecessary procedures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We recommend not to perform kidney biopsy in patients with DD."
+        },
+        {
+          "src": "S2",
+          "quote": "Systematic screening for low-molecular-weight proteinuria in male patients with proteinuria but normal or near-normal plasma albumin levels can raise the suspicion of DD and thus eliminate non-informative kidney biopsies."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Dent disease can be mistaken for steroid-resistant nephrotic syndrome or focal segmental glomerulosclerosis because some people have large amounts of protein in the urine. However, in Dent disease, the blood albumin level is normal and there is no swelling, which is different from true nephrotic syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients may present with incidentally noted proteinuria, which can be very significant, reaching several grams per day, sometimes leading to an erroneous diagnosis of ‘steroid-resistant nephrotic syndrome’."
+        },
+        {
+          "src": "S2",
+          "quote": "Proteinuria without nephrotic syndrome (normal plasma albumin, no oedema), hypercalciuria/nephrocalcinosis/urolithiasis, hypokalaemia, or unexplained CKD in a male patient are all symptoms that should prompt consideration of the diagnosis, especially in the context of a history of kidney failure in male relatives on the maternal side."
+        },
+        {
+          "src": "S4",
+          "quote": "Although Dent disease is a proximal tubulopathy, steroid resistant nephrotic syndrome (SRNS), focal segmental glomerulosclerosis (FSGS), or minimal change disease (MCD)—all typical consequences of glomerular dysfunction—are the clinical diagnosis most often advanced prior to the molecular diagnosis of Dent disease in childhood (Li et al. ; Trautmann et al. )."
+        }
+      ],
+      "name": "Steroid-resistant nephrotic syndrome / Focal segmental glomerulosclerosis"
+    },
+    {
+      "text": "Dent disease can be confused with other causes of proximal tubular dysfunction, such as Lowe syndrome. Lowe syndrome, for example, has more severe eye and brain problems, while Dent disease 2 has milder versions of these features.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Once low-molecular-weight proteinuria has been established, the differential diagnosis mainly includes other causes of proximal tubular dysfunction, both genetic and acquired (Table )."
+        },
+        {
+          "src": "S2",
+          "quote": "Extrarenal manifestations of patients with DD2 are very mild compared with full-blown Lowe syndrome and may include punctuated congenital cataract, mild developmental delay, and short stature."
+        }
+      ],
+      "name": "Other proximal tubular disorders (e.g., Lowe syndrome)"
+    },
+    {
+      "text": "Dent disease is usually associated with low-molecular-weight proteinuria and a family history of kidney problems in males. The combination of proteinuria and high urine calcium is a strong clue.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Thus, the combination of low-molecular-weight proteinuria and hypercalciuria strongly suggests a diagnosis of DD."
+        },
+        {
+          "src": "S2",
+          "quote": "Proteinuria without nephrotic syndrome (normal plasma albumin, no oedema), hypercalciuria/nephrocalcinosis/urolithiasis, hypokalaemia, or unexplained CKD in a male patient are all symptoms that should prompt consideration of the diagnosis, especially in the context of a history of kidney failure in male relatives on the maternal side."
+        }
+      ],
+      "name": "Other causes of kidney stones"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Citrate (such as potassium citrate) may be considered to help prevent kidney stones, especially if there is calcium build-up in the kidneys. However, there have been no human trials proving it works in Dent disease, and it can cause stomach upset or a rash. Urine pH should be monitored because very alkaline urine can lead to a different type of stone.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We suggest that citrate treatment may be considered in patients with DD, in particular in the presence of nephrocalcinosis/stone disease (Grade C, weak)."
+        },
+        {
+          "src": "S2",
+          "quote": "There have been no human trials studying the efficacy of citrate supplementation in DD."
+        },
+        {
+          "src": "S2",
+          "quote": "Other potential side effects include upper gastrointestinal disturbance (stomach pains, bloating, nausea) and rash."
+        },
+        {
+          "src": "S2",
+          "quote": "In patients treated with potassium citrate urinary pH should be monitored, as alkaline urine carries the risk of calcium phosphate precipitation."
+        }
+      ],
+      "name": "Citrate (potassium citrate)",
+      "use": "To help prevent kidney stones",
+      "watch": "Stomach upset, rash, and risk of calcium phosphate stones if urine becomes too alkaline",
+      "standing": "In use"
+    },
+    {
+      "text": "Phosphate supplements may be given if blood phosphate is low and there are signs of rickets or osteomalacia. However, because the kidney leaks phosphate, taking supplements can increase phosphate in the urine and raise the risk of kidney stones or calcium build-up. There are no studies specifically on phosphate supplements in Dent disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We suggest treating patients with DD using phosphate salts in case of hypophosphatemia and signs of rickets of osteomalacia (Grade X, weak)."
+        },
+        {
+          "src": "S2",
+          "quote": "There are no studies addressing phosphate supplementation in DD."
+        },
+        {
+          "src": "S2",
+          "quote": "Because of the tubular leak, phosphate supplementation increases urinary phosphate excretion, further increasing the risk of nephrocalcinosis/-lithiasis."
+        }
+      ],
+      "name": "Phosphate supplements",
+      "use": "To treat low blood phosphate and rickets or osteomalacia",
+      "watch": "Increased risk of kidney stones or calcium build-up",
+      "standing": "In use"
+    },
+    {
+      "text": "Vitamin D levels should be checked, and supplements given if low. However, active vitamin D (calcitriol) should not be given because levels are already high in Dent disease. Blood calcium, vitamin D, and urine calcium need close monitoring if supplements are taken.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We suggest measurement of serum vitamin D level in patients with DD and supplementation if low. Serum 1.25(OH) 2 vitamin D (if measurement is available), calcium, and hypercalciuria need close monitoring if vitamin D supplements are given (Grade X, weak)."
+        },
+        {
+          "src": "S2",
+          "quote": "Active vitamin D supplementation is not indicated as calcitriol levels are high."
+        }
+      ],
+      "name": "Vitamin D supplements",
+      "use": "To treat low vitamin D levels",
+      "watch": "Active vitamin D should not be used",
+      "standing": "In use"
+    },
+    {
+      "text": "Vitamin A levels should be checked if there are eye symptoms such as night blindness or dry eyes, because the kidney loses retinol-binding protein, which carries vitamin A. If vitamin A is low, supplements can reverse the symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We recommend vigilance for ocular symptoms of vitamin A deficiency, which should prompt measurement of retinol levels and supplementation if low (Grade B, moderate)."
+        },
+        {
+          "src": "S2",
+          "quote": "Retinol-binding protein is lost as part of low-molecular-weight proteinuria. This can lead to vitamin A deficiency."
+        },
+        {
+          "src": "S2",
+          "quote": "Symptoms are reversible with vitamin A repletion."
+        }
+      ],
+      "name": "Vitamin A supplements",
+      "use": "To treat vitamin A deficiency",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Growth hormone may be considered for short stature, but only if growth failure continues despite good control of the metabolic problems or if kidney disease is stage 3 or higher. There are a few reports of improved growth, but the studies were short and did not follow people to their final adult height.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We suggest that treatment with growth hormone (GH) for short stature in patients with DD should only be considered if growth failure persists despite adequate metabolic control or in CKD 3 or higher (Grade D, weak)."
+        },
+        {
+          "src": "S2",
+          "quote": "There are a few reports indicating improved growth velocity in DD patients. However, the short observation period and a lack of final height data limit strong conclusions."
+        }
+      ],
+      "name": "Growth hormone",
+      "use": "To treat short stature",
+      "watch": "Only considered if growth failure persists despite metabolic control or in advanced kidney disease; evidence is limited",
+      "standing": "In use"
+    },
+    {
+      "text": "Thiazide diuretics (such as hydrochlorothiazide or chlorthalidone) are not recommended as routine treatment. There is no evidence they help kidney function or prevent stones long-term. People with Dent disease 2 are especially at risk of severe dehydration and acute kidney injury.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We recommend that thiazide treatment should not be used systematically in DD."
+        },
+        {
+          "src": "S2",
+          "quote": "Still, there are no data on the long-term effect of thiazides on kidney function or stone formation in DD."
+        },
+        {
+          "src": "S2",
+          "quote": "DD2 patients are even more susceptible to severe dehydration and acute kidney injury when treated with thiazides."
+        }
+      ],
+      "name": "Thiazide diuretics",
+      "use": "Not recommended as routine treatment",
+      "watch": "Risk of severe dehydration and acute kidney injury in Dent disease 2; no proven long-term benefit",
+      "standing": "Stopped"
+    },
+    {
+      "text": "ACE inhibitors and angiotensin receptor blockers are not recommended as routine treatment to protect the kidneys. Although some people have large amounts of protein in the urine, the protein loss is from the tubules, not the glomeruli, so these drugs are not expected to help. Small case series did not show a reduction in proteinuria, and the drugs can cause low blood pressure and dehydration.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We suggest that ACE inhibitors (ACEis) or angiotensin receptor blockers (ARBs) should not be used routinely as nephroprotective treatment in patients with DD (Grade C, moderate)."
+        },
+        {
+          "src": "S2",
+          "quote": "Published case series failed to demonstrate a decrease in proteinuria during ACEi/ARB treatment, which is not unexpected considering the tubular (rather than glomerular) origin of proteinuria in DD."
+        },
+        {
+          "src": "S2",
+          "quote": "The risk/benefit ratio must be well balanced when treating DD patients with an ACEi/ARB as potential side effects such as hypotension have been reported and there is an increased risk in hypovolaemia."
+        }
+      ],
+      "name": "ACE inhibitors and angiotensin receptor blockers",
+      "use": "Not recommended as routine treatment",
+      "watch": "Risk of low blood pressure and dehydration; no proven benefit",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "Dent disease is inherited in an X-linked recessive pattern. This means the gene is on the X chromosome, and males (who have one X and one Y) are usually the ones affected. Females (who have two X chromosomes) can carry the gene change, and more than half have low levels of protein in the urine, about 30% have high calcium in the urine, and some 20% develop calcium build-up in the kidneys and kidney stones later in life.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "More than one-half of female carriers have low levels of low-molecular-weight proteinuria. About 30% have hypercalciuria and some 20% develop nephrocalcinosis and kidney stones later in life and incidentally CKD."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "If the mother carries the gene change, there is a 50% chance in each pregnancy of passing it on. All sons of an affected father will be unaffected, and all daughters will be carriers.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If the mother of the affected male carries a heterozygous disease-causing variant, the chance of transmitting it is 50% in each pregnancy."
+        },
+        {
+          "src": "S2",
+          "quote": "All sons of affected fathers will be unaffected while all daughters will be heterozygous carriers."
+        }
+      ],
+      "q": "What are the chances for my children?"
+    },
+    {
+      "text": "Genetic testing can be done for the mother to find out if she is a carrier or if the change is new. Prenatal testing and preimplantation genetic testing are possible if the family's gene change is known.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We recommend performing genetic testing in relatives of males with DD as follows: Mothers in order to determine whether the mother is a heterozygous carrier or if the variant is de novo (Grade X, strong)."
+        },
+        {
+          "src": "S2",
+          "quote": "Prenatal testing and preimplantation genetic testing are possible if a disease-causing pathogenic variant in the CLCN5 or OCRL genes has been identified in the family."
+        }
+      ],
+      "q": "Can other family members be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Growth can be affected, especially in Dent disease 2. Short stature is more common in Dent disease 2 than in Dent disease 1. Growth hormone may be considered if growth failure continues despite good metabolic control or in advanced kidney disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Growth is compromised in 27% and 54% of patients with DD1 and DD2, respectively."
+        },
+        {
+          "src": "S2",
+          "quote": "We suggest that treatment with growth hormone (GH) for short stature in patients with DD should only be considered if growth failure persists despite adequate metabolic control or in CKD 3 or higher (Grade D, weak)."
+        }
+      ],
+      "title": "Growth"
+    },
+    {
+      "text": "Eye issues can happen, particularly in Dent disease 2. Some children may be born with cloudy lenses, known as cataracts. A lack of vitamin A can lead to poor vision in the dark and dry eyes. If tests are available, doctors should check vitamin A levels.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If present, congenital cataract strongly indicates DD2."
+        },
+        {
+          "src": "S2",
+          "quote": "Symptoms of vitamin A deficiency are night-blindness and dry eyes, which should prompt measurement of vitamin A levels if available."
+        }
+      ],
+      "title": "Eyes"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does Dent disease 2 cause kidney failure earlier than Dent disease 1?",
+      "a": {
+        "text": "Some studies suggest that kidney function is worse in Dent disease 2 than in Dent disease 1. In one analysis, kidney failure was more common in Dent disease 2 (44%) than in Dent disease 1 (28%).",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Sakakibara et al. reported a significantly worse renal function in patients with DD2 than in cases of DD1 (Sakakibara et al. ), a finding also supported by our analysis: renal failure occurred more in DD2 than DD1 (44% vs 28%, p < 0.01) (Table )."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies did not find a difference in the timing of kidney function decline between the two types. The guideline notes that while some papers suggest earlier impairment in Dent disease 2, this was not observed by others.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "A number of papers suggest that kidney function impairment starts earlier in DD2 than in DD1, but this was not observed by others."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of Dent disease does my child have, and what does that mean for his or her long-term kidney health?",
+        "What tests will we need to do regularly, and how often?",
+        "Who on the care team has experience with Dent disease, and how will we be involved in a specialist centre?"
+      ]
+    },
+    {
+      "when": "During follow-up",
+      "qs": [
+        "Are there any changes in my child's kidney function, urine tests, or bone health that we should be worried about?",
+        "Do we need to adjust any treatments, such as citrate or phosphate supplements, based on recent results?",
+        "What signs or symptoms should make us contact the team urgently?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Can my child's siblings or other family members be tested for the gene change?",
+        "What are the chances of passing the gene change to future children, and what options do we have for prenatal or preimplantation testing?",
+        "How can we support my child's growth, bone health, and overall well-being at home?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how the damage to the proximal tubule leads to the slow loss of kidney function over time. The mechanisms behind this transition remain to be fully understood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The mechanisms behind the transition from proximal tubular dysfunction to progressive chronic kidney disease (CKD) in DD remain to be deciphered."
+        }
+      ]
+    },
+    {
+      "text": "We do not know what causes the remaining 20% to 25% of Dent disease cases where no change in the CLCN5 or OCRL genes is found. It is likely that other genes are involved, but we have not found them yet.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nevertheless, in ∼20%–25% of cases with clinical diagnosis the genetic test is negative, indicating that further genetic heterogeneity of DD is likely to exist."
+        },
+        {
+          "src": "S4",
+          "quote": "Whether mutations in a third (as yet unknown) gene could be responsible for DD3 remains to be seen, but previous reports do not support this hypothesi"
+        }
+      ]
+    },
+    {
+      "text": "There is no proven treatment to stop or slow the progression of kidney disease in Dent disease. The slow, insidious course of the disease makes it difficult to design clinical trials, and no reliable marker exists to predict long-term outcomes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "While progress has been made in the last decades to get more insight into the pathophysiology and natural course of DD, little is known about how to reduce stone formation and how to prevent the progressive loss of kidney function."
+        },
+        {
+          "src": "S2",
+          "quote": "Designing prospective randomized therapeutic trials in humans will be difficult, however, due to the insidious and variable deterioration of kidney function and the absence of a reliable surrogate marker for long-term prognosis."
+        }
+      ]
+    }
+  ]
+}

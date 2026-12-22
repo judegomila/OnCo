@@ -1,0 +1,276 @@
+{
+  "orpha": "45",
+  "slug": "adenosine-monophosphate-deaminase-deficiency",
+  "name": "Adenosine monophosphate deaminase deficiency",
+  "synonyms": [
+    "AMP deaminase deficiency",
+    "Myoadenylate deaminase deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:45",
+      "url": "https://www.orpha.net/en/disease/detail/45",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Dawe 2018: Peripartum anaesthetic management of a patient with Brugada syndrome and myoadenylate deaminase deficiency",
+      "url": "https://doi.org/10.1016/j.ijoa.2018.02.008",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Verzijl 1998: Genetic characteristics of myoadenylate deaminase deficiency",
+      "url": "https://doi.org/10.1002/ana.410440124",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Adenosine monophosphate deaminase deficiency is an inherited condition that can cause muscle pain and weakness after exercise. A study in the Dutch population found that myoadenylate deaminase deficiency is a harmless genetic variant.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S1",
+        "quote": "Signs and how often they occur: Myalgia: Very frequent (99-80%). Muscle spasm: Very frequent (99-80%). Limb muscle weakness: Very frequent (99-80%). Exercise-induced myalgia: Very frequent (99-80%). Exercise-induced muscle fatigue: Very frequent (99-80%)."
+      },
+      {
+        "src": "S3",
+        "quote": "We therefore conclude that in the Dutch population, secondary MAD deficiency is merely a \"coincidental\" finding, and that MAD deficiency is a harmless genetic variant."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Adenosine monophosphate deaminase deficiency is an inherited condition affecting muscle function. It is caused by changes in the AMPD1 or AMPD3 genes and is passed down in an autosomal recessive pattern. The condition can present at any age, and its overall frequency in the world is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: AMPD1, AMPD3."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "Muscle pain, cramps, weakness, and fatigue that happen during or after exercise are very common in people with the condition. A study in the Dutch population found that myoadenylate deaminase deficiency is a harmless genetic variant.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Myalgia: Very frequent (99-80%). Muscle spasm: Very frequent (99-80%). Limb muscle weakness: Very frequent (99-80%). Exercise-induced myalgia: Very frequent (99-80%). Exercise-induced muscle fatigue: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "We therefore conclude that in the Dutch population, secondary MAD deficiency is merely a \"coincidental\" finding, and that MAD deficiency is a harmless genetic variant."
+        }
+      ]
+    },
+    {
+      "text": "There are two types of the condition: primary (inherited) and secondary (acquired). A study found that the same genetic change causes both types, suggesting that secondary deficiency is just a coincidental finding in the Dutch population.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Two types of myoadenylate deaminase (MAD) deficiency have been described, primary or inherited, and secondary or acquired MAD deficiency."
+        },
+        {
+          "src": "S3",
+          "quote": "We demonstrated the same underlying molecular defect, a C34T transition, in both types of deficiency."
+        },
+        {
+          "src": "S3",
+          "quote": "We therefore conclude that in the Dutch population, secondary MAD deficiency is merely a \"coincidental\" finding, and that MAD deficiency is a harmless genetic variant."
+        }
+      ]
+    },
+    {
+      "text": "The condition is the most common cause of muscle disease in people of Caucasian descent. There is some evidence that it may make people more likely to develop a reaction to certain anaesthetic drugs, known as malignant hyperthermia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Myoadenylate deaminase deficiency, also known as adenosine monophosphate deaminase deficiency, is the commonest cause of myopathy in Caucasians."
+        },
+        {
+          "src": "S2",
+          "quote": "There is evidence that myoadenylate deaminase deficiency can predispose patients to developing malignant hyperthermia when exposed to specific anaesthetic agents."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Muscle symptoms",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Myalgia: Very frequent (99-80%). Muscle spasm: Very frequent (99-80%). Limb muscle weakness: Very frequent (99-80%). Exercise-induced myalgia: Very frequent (99-80%). Exercise-induced muscle fatigue: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: AMPD1, AMPD3."
+        }
+      ],
+      "value": "AMPD1 or AMPD3"
+    },
+    {
+      "text": "Harmless variant in the Dutch population",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We therefore conclude that in the Dutch population, secondary MAD deficiency is merely a \"coincidental\" finding, and that MAD deficiency is a harmless genetic variant."
+        }
+      ],
+      "value": "Harmless in the Dutch population"
+    },
+    {
+      "text": "Anaesthetic risk",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is evidence that myoadenylate deaminase deficiency can predispose patients to developing malignant hyperthermia when exposed to specific anaesthetic agents."
+        }
+      ],
+      "value": "Possible"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "When a person exercises, their muscles may become painful or tired.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Exercise-induced myalgia: Very frequent (99-80%). Exercise-induced muscle fatigue: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "For most people, this is a harmless genetic difference and does not cause serious problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We therefore conclude that in the Dutch population, secondary MAD deficiency is merely a \"coincidental\" finding, and that MAD deficiency is a harmless genetic variant."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start at any age, from childhood to adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Any age"
+    }
+  ],
+  "body": [
+    {
+      "text": "People may have muscle pain, cramps, weakness, and tiredness, especially after exercise.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Myalgia: Very frequent (99-80%). Muscle spasm: Very frequent (99-80%). Limb muscle weakness: Very frequent (99-80%). Exercise-induced myalgia: Very frequent (99-80%). Exercise-induced muscle fatigue: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle symptoms"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is passed down in an autosomal recessive way. This means a person needs to inherit two copies of the changed gene, one from each parent, to have the condition. Parents who carry one copy usually do not have symptoms.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People may find that exercise causes muscle pain or tiredness.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Exercise-induced myalgia: Very frequent (99-80%). Exercise-induced muscle fatigue: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Exercise"
+    },
+    {
+      "text": "Surgery: There is a possible link between the condition and a reaction to some anaesthetic drugs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is evidence that myoadenylate deaminase deficiency can predispose patients to developing malignant hyperthermia when exposed to specific anaesthetic agents."
+        }
+      ],
+      "title": "Surgery and anaesthetics"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About the condition",
+      "qs": [
+        "Is this a harmless genetic difference for my child?",
+        "Will my child have symptoms all the time, or only after exercise?",
+        "How common is this condition in the world?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "What kind of exercise is safe for my child?",
+        "Should we tell the school about this condition?",
+        "Are there any foods or drinks we should avoid?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What should we tell a doctor if my child needs an operation?",
+        "Can my child have children of their own in the future?",
+        "Do we need to have any regular check-ups?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not known how common the condition is in the world.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

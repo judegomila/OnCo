@@ -1,0 +1,397 @@
+{
+  "orpha": "451607",
+  "slug": "cutaneous-pseudolymphoma",
+  "name": "Cutaneous pseudolymphoma",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:451607",
+      "url": "https://www.orpha.net/en/disease/detail/451607",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Mitteldorf 2020: Cutaneous pseudolymphoma-A review on the spectrum and a proposal for a new classification",
+      "url": "https://doi.org/10.1111/cup.13532",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Miguel 2018: Treatment of Cutaneous Pseudolymphoma: A Systematic Review",
+      "url": "https://doi.org/10.2340/00015555-2841",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Mitteldorf 2017: Cutaneous Pseudolymphoma",
+      "url": "https://doi.org/10.1016/j.path.2017.01.002",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Etesami 2023: Drug-induced cutaneous pseudolymphoma: A systematic review of the literature",
+      "url": "https://doi.org/10.1111/ajd.13951",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Mizuno 2022: Idiopathic Cutaneous Pseudolymphoma Treated Successfully with Hydroxychloroquine: A Case Report and Literature Review",
+      "url": "https://doi.org/10.2340/actadv.v102.3201",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Cutaneous pseudolymphoma is a skin condition where immune cells build up in the skin, forming lumps or patches that can look like lymphoma. It is a reactive process, not a true lymphoma.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Cutaneous pseudolymphoma (CPL) is a reactive polyclonal T- or B-cell lymphoproliferative process."
+      },
+      {
+        "src": "S2",
+        "quote": "Cutaneous pseudolymphomas (PSLs) belong to a group of lymphocytic infiltrates that histopathologically and/or clinically simulate lymphomas."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cutaneous pseudolymphoma (CPL) is a reactive, polyclonal lymphoproliferative process that can appear as localized or disseminated skin lesions. The condition is often idiopathic, but can also occur as a response to various triggers such as contact dermatitis, arthropod reactions, or bacterial infections.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cutaneous pseudolymphoma (CPL) is a reactive polyclonal T- or B-cell lymphoproliferative process. CPL may appear as localized or disseminated skin lesions. While most cases of CPL are idiopathic, they may also occur as a response to, for example, contact dermatitis, arthropod reactions, and bacterial infections."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis involves clinicopathologic correlation, which is important to make the diagnosis. The condition can be classified into four main groups based on histopathologic and/or clinical presentation: nodular PSL, pseudo-mycosis fungoides and simulators of other cutaneous T-cell lymphomas, other PSL representing distinct clinical entities, and intravascular PSL.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinicopathological correlation is important to make the diagnosis. Four main groups of cutaneous PSL can be distinguished based on histopathologic and/or clinical presentation: (a) nodular PSL; (b) pseudo-mycosis fungoides (pseudo-MF) and simulators of other CTCLs; (c) other PSL (representing distinct clinical entities); and (d) intravascular PSL."
+        }
+      ]
+    },
+    {
+      "text": "A drug can cause cutaneous pseudolymphoma (CPL). Many different drugs have been linked to it. A review of reported cases found the most common drug types were blood pressure medicines, anti-seizure medicines, monoclonal antibodies, and antidepressants. The middle time between taking the drug and the skin condition appearing was 120 days.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Drug-induced cutaneous pseudolymphoma (CPL) is a common form of pseudolymphoma and there are numerous drugs associated with it."
+        },
+        {
+          "src": "S5",
+          "quote": "The most-reported drug categories causing CPL were anti-hypertensives (17.9%), anticonvulsants (14.6%), monoclonal antibodies (13.4%) and antidepressants (11.2%)."
+        },
+        {
+          "src": "S5",
+          "quote": "The median time interval between drug intake and CPL occurrence was 120 days (range 1-7300 days)."
+        }
+      ]
+    },
+    {
+      "text": "CPL usually has a good outlook. If a trigger is found, it should be stopped. If no cause is found, the patient should be watched closely. Treatments include creams, injections into the skin, tablets or other medicines, and physical treatments. There is no set treatment for cases that do not respond to the first treatments.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The prognosis of CPL is good, but the underlying disease process should be taken into account. If an antigenic stimulus is identified, it should be removed. In patients with idiopathic CPL, a close follow-up control strategy should be adopted."
+        },
+        {
+          "src": "S3",
+          "quote": "Treatment options include topical and intralesional agents, systemic agents, and physical modalities."
+        },
+        {
+          "src": "S6",
+          "quote": "Although topical application and local injection of corticosteroids are the most common treatments for idiopathic CPL, there has been no established treatment for cases that are intractable to these treatments."
+        }
+      ]
+    },
+    {
+      "text": "In 76 cases, 62 (81.5%) had T-cell infiltrations on the skin biopsy. Positive reports were CD4 (94.0%), CD8 (93.0%), and CD30 (87.5%). It mostly affects middle-aged people, with almost no difference between men and women. It appears as itchy bumps, lumps, and flat patches.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Histopathological evaluation of 76 cases revealed 62 (81.5%) reports of T-cell infiltrations. Furthermore, positive reports of CD4 (94.0%), CD8 (93.0%) and CD30 (87.5%) were noted."
+        },
+        {
+          "src": "S5",
+          "quote": "It mostly presents in middle-aged patients with almost no gender difference as pruritic papules, nodules and plaques."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 per 1,000,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult, Elderly."
+        }
+      ],
+      "value": "Adult and Elderly"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Not applicable"
+    },
+    {
+      "text": "Prognosis",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The prognosis of CPL is good, but the underlying disease process should be taken into account."
+        }
+      ],
+      "value": "Good"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A trigger such as an insect bite, infection, or unknown cause causes immune cells to build up in the skin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "While most cases of CPL are idiopathic, they may also occur as a response to, for example, contact dermatitis, arthropod reactions, and bacterial infections."
+        }
+      ]
+    },
+    {
+      "text": "These immune cells form a reactive, polyclonal lymphoproliferative process in the skin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cutaneous pseudolymphoma (CPL) is a reactive polyclonal T- or B-cell lymphoproliferative process."
+        }
+      ]
+    },
+    {
+      "text": "This leads to localized or disseminated skin lesions that can appear as pruritic papules, nodules, or plaques.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CPL may appear as localized or disseminated skin lesions."
+        },
+        {
+          "src": "S5",
+          "quote": "It mostly presents in middle-aged patients with almost no gender difference as pruritic papules, nodules and plaques."
+        }
+      ]
+    },
+    {
+      "text": "The lesions can mimic lymphoma both clinically and histologically.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cutaneous pseudolymphomas (PSLs) belong to a group of lymphocytic infiltrates that histopathologically and/or clinically simulate lymphomas."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Adults and elderly people are the main age groups affected by cutaneous pseudolymphoma.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult, Elderly."
+        }
+      ],
+      "age": "Adult and Elderly",
+      "title": "Adult and Elderly"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin is the primary site affected, with lesions that can be localized or disseminated. These can appear as pruritic papules, nodules, or plaques.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CPL may appear as localized or disseminated skin lesions."
+        },
+        {
+          "src": "S5",
+          "quote": "It mostly presents in middle-aged patients with almost no gender difference as pruritic papules, nodules and plaques."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "To make the diagnosis, the doctor must look at both the symptoms and the skin biopsy together. This is needed to tell CPL apart from cutaneous lymphomas.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinicopathologic correlation is essential to achieve the final diagnosis in cutaneous PSL and to differentiate it from cutaneous lymphomas."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Cutaneous pseudolymphoma can be mistaken for cutaneous lymphomas, as it can simulate lymphomas both clinically and histologically. Careful clinicopathologic correlation is needed to tell them apart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cutaneous pseudolymphomas (PSLs) belong to a group of lymphocytic infiltrates that histopathologically and/or clinically simulate lymphomas."
+        },
+        {
+          "src": "S4",
+          "quote": "Clinicopathologic correlation is essential to achieve the final diagnosis in cutaneous PSL and to differentiate it from cutaneous lymphomas."
+        }
+      ],
+      "name": "Cutaneous lymphomas"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Creams and local injections of corticosteroids are the most common treatments for idiopathic CPL. But there is no set treatment for cases that do not respond to these.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Although topical application and local injection of corticosteroids are the most common treatments for idiopathic CPL, there has been no established treatment for cases that are intractable to these treatments."
+        }
+      ],
+      "name": "Topical and local injection of corticosteroids",
+      "use": "First-line treatment for idiopathic CPL",
+      "watch": "May not work for all cases; no established treatment for intractable cases",
+      "standing": "In use"
+    },
+    {
+      "text": "If a trigger is found, it should be stopped. This is an important part of managing CPL when a cause is found.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "If an antigenic stimulus is identified, it should be removed."
+        }
+      ],
+      "name": "Removal of antigenic stimulus",
+      "use": "When a cause is identified",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Other treatments reported for CPL include systemic corticosteroids, surgical removal, ultraviolet light therapy, and radiotherapy.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In addition to the topical application and local injection of corticosteroids, various treatments, including systemic corticosteroids, surgical excision, ultraviolet light therapy, and radiotherapy, have been reported for CPL."
+        }
+      ],
+      "name": "Systemic corticosteroids, surgical excision, ultraviolet light therapy, and radiotherapy",
+      "use": "Various cases of CPL",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Treatments include creams, injections into the skin, tablets or other medicines, and physical treatments. A treatment plan for CPL based on each cause has been suggested, using the literature from the last 25 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment options include topical and intralesional agents, systemic agents, and physical modalities. The final part of the review proposes a treatment algorithm for CPL according to each aetiology, based on the literature of the last 25 years."
+        }
+      ],
+      "name": "Topical and intralesional agents, systemic agents, and physical modalities",
+      "use": "Various cases of CPL based on aetiology",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance is not applicable for cutaneous pseudolymphoma.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "If no cause is found, the patient should be watched closely to monitor the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In patients with idiopathic CPL, a close follow-up control strategy should be adopted."
+        }
+      ],
+      "title": "Follow-up"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "How do you know this is pseudolymphoma and not a lymphoma?",
+        "What tests were done to check for a cause like a drug or infection?",
+        "What does the biopsy show about the type of cells involved?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What is the plan if the first treatment does not work?",
+        "Are there any treatments that are not recommended for my case?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "Follow-up",
+      "qs": [
+        "How often will I need to come back for check-ups?",
+        "What signs should I watch for that mean I should contact you sooner?",
+        "Is there anything I should avoid that could make the condition worse?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Different causes have been described, such as Borrelia sp., injected substances, tattoos, and arthropod bites. But in many cases no cause can be found, so it is called idiopathic PSL.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Different causative agents (e.g., Borrelia sp., injected substances, tattoo, arthropod bite) have been described, but in many cases no cause can be identified, hence the term idiopathic PSL."
+        }
+      ]
+    },
+    {
+      "text": "There is no set treatment for cases that do not respond to first treatments like creams and local injections of corticosteroids.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Although topical application and local injection of corticosteroids are the most common treatments for idiopathic CPL, there has been no established treatment for cases that are intractable to these treatments."
+        }
+      ]
+    },
+    {
+      "text": "Future research should focus on randomized controlled trials and long-term outcome studies. These were not found in the current review.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Future research should focus on randomized controlled trials and studies on long-term outcomes, which were not identified in the current review."
+        }
+      ]
+    }
+  ]
+}

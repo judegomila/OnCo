@@ -1,0 +1,549 @@
+{
+  "orpha": "18",
+  "slug": "distal-renal-tubular-acidosis",
+  "name": "Distal renal tubular acidosis",
+  "synonyms": [
+    "Classic RTA",
+    "Familial distal primary acidosis",
+    "Renal tubular acidosis type 1",
+    "dRTA"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:18",
+      "url": "https://www.orpha.net/en/disease/detail/18",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Soares 2019: Distal renal tubular acidosis: genetic causes and management",
+      "url": "https://doi.org/10.1007/s12519-019-00260-4",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Asmara 2025: Complicated Pregnancy in a Patient with Distal Renal Tubular Acidosis, Systemic Lupus Erythematosus, and Antiphospholipid Syndrome: A Rare Case and Management Strategies",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41502198/",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Wagner 2023: The pathophysiology of distal renal tubular acidosis",
+      "url": "https://doi.org/10.1038/s41581-023-00699-9",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Giglio 2021: Distal renal tubular acidosis: a systematic approach from diagnosis to treatment",
+      "url": "https://doi.org/10.1007/s40620-021-01032-y",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Fuster 2018: Incomplete Distal Renal Tubular Acidosis and Kidney Stones",
+      "url": "https://doi.org/10.1053/j.ackd.2018.05.007",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Vallés 2018: Hypokalemic Distal Renal Tubular Acidosis",
+      "url": "https://doi.org/10.1053/j.ackd.2018.05.003",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Watanabe 2018: Improving outcomes for patients with distal renal tubular acidosis: recent advances and challenges ahead",
+      "url": "https://doi.org/10.2147/phmt.s174459",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Distal renal tubular acidosis is a kidney condition where the tubes have trouble adding acid to urine, so the blood becomes too acidic. It can cause slow growth, weak bones, calcium deposits in the kidneys, and low potassium.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Distal renal tubular acidosis (dRTA) is a kidney tubulopathy that causes a state of normal anion gap metabolic acidosis due to impairment of urine acidification."
+      },
+      {
+        "src": "S1",
+        "quote": "Nephrocalcinosis: Very frequent (99-80%). Chronic metabolic acidosis: Very frequent (99-80%). Hypokalemia: Very frequent (99-80%). Reduced bone mineral density: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Failure to thrive: Frequent (79-30%). Growth delay: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Distal renal tubular acidosis (dRTA) is a kidney disorder where the distal tubules have impaired urine acidification, leading to a normal anion gap metabolic acidosis. In children, it is usually genetic, while in adults it is often acquired from autoimmune diseases, medications, or uropathies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In pediatric patients, the most frequent etiology of dRTA is the genetic alteration of genes responsible for the codification of distal tubule channels, whereas, in adult patients, dRTA is more commonly secondary to autoimmune diseases, use of medications and uropathies."
+        },
+        {
+          "src": "S2",
+          "quote": "Distal renal tubular acidosis (dRTA) is a kidney tubulopathy that causes a state of normal anion gap metabolic acidosis due to impairment of urine acidification."
+        }
+      ]
+    },
+    {
+      "text": "The condition is caused by mutations in genes like SLC4A1, ATP6V1B1, and ATP6V0A4. It can be inherited in an autosomal dominant or autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Inherited forms of dRTA are caused by variants in SLC4A1, ATP6V1B1, ATP6V0A4, FOXI1, WDR72 and probably in other genes that are yet to be discovered."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Not applicable."
+        }
+      ]
+    },
+    {
+      "text": "Untreated dRTA can lead to serious complications, including rickets in children, osteomalacia in adults, and chronic kidney disease. It also increases the risk of kidney stones and calcium deposits in the kidneys.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Unrecognized or insufficiently treated dRTA can cause rickets and failure to thrive in children, osteomalacia in adults, nephrolithiasis and nephrocalcinosis."
+        },
+        {
+          "src": "S5",
+          "quote": "Electrolyte disorders are also often present and poorly controlled dRTA can increase the risk of developing chronic kidney disease."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on replacing the missing acid with oral alkali and potassium. This helps correct the blood chemistry, improves growth in children, and lowers the frequency of kidney stones.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The oral alkali and potassium supplementation can correct the biochemical defects, improve clinical manifestations and avoid nephrolithiasis and nephrocalcinosis."
+        },
+        {
+          "src": "S6",
+          "quote": "Maintaining normal serum bicarbonate levels raises urinary citrate, lowers the frequency of nephrolithiasis, and restores normal growth in children."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Calcium deposits in the kidneys",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Nephrocalcinosis: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Low potassium levels",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypokalemia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Renal potassium wasting: Frequent (79-30%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Bone thinning",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Reduced bone mineral density: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Hearing loss",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Occasional (29-5%)."
+        }
+      ],
+      "value": "Occasional"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A gene change or an autoimmune disease can cause the kidney's distal tubules to fail to acidify urine properly.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Inherited forms of dRTA are caused by variants in SLC4A1, ATP6V1B1, ATP6V0A4, FOXI1, WDR72 and probably in other genes that are yet to be discovered."
+        },
+        {
+          "src": "S5",
+          "quote": "Acquired forms of dRTA are caused by various types of autoimmune diseases or adverse effects of some drugs."
+        },
+        {
+          "src": "S2",
+          "quote": "Distal renal tubular acidosis (dRTA) is a kidney tubulopathy that causes a state of normal anion gap metabolic acidosis due to impairment of urine acidification."
+        }
+      ]
+    },
+    {
+      "text": "Because the kidneys cannot add acid to the urine, the urine stays too alkaline (high pH).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Impaired acid excretion by the collecting duct system causes distal renal tubular acidosis (dRTA), which is characterized by the failure to acidify urine below pH 5.5."
+        }
+      ]
+    },
+    {
+      "text": "The body's blood becomes too acidic (metabolic acidosis) and potassium levels in the blood drop.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Distal renal tubular acidosis (DRTA) is defined as hyperchloremic, non-anion gap metabolic acidosis with impaired urinary acid excretion in the presence of a normal or moderately reduced glomerular filtration rate."
+        },
+        {
+          "src": "S8",
+          "quote": "Hypokalemia is a striking finding that accounts for muscle weakness and requires continued treatment together with alkali-based therapies."
+        }
+      ]
+    },
+    {
+      "text": "The acid in the blood pulls calcium out of the bones, leading to weak bones and high levels of calcium in the urine.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Protons that accumulate during metabolic acidosis are buffered by the skeleton, inhibiting osteoblast and promoting osteoclast activity, which results in bone reabsorption, negative calcium balance, and hypercalciuria."
+        }
+      ]
+    },
+    {
+      "text": "High calcium and low citrate in the urine cause calcium to build up in the kidneys (nephrocalcinosis) or form stones.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In addition to hypercalciuria, proximal tubular citrate reabsorption is stimulated by acidosis, resulting in hypocitraturia. Together, these urinary changes favor early onset nephrocalcinosis, and less frequently nephrolithiasis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy and childhood: Symptoms often start early, including slow growth, vomiting, and frequent urination. Hearing loss may also begin in early childhood.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Subjects with hereditary forms of dRTA may develop symptoms very early, even during infancy, including failure to thrive, vomiting, polydipsia, polyuria, feeding problems, and episodes of dehydration."
+        },
+        {
+          "src": "S6",
+          "quote": "ATP6V1B1 pathogenic variants are associated with the early onset of severe SNHL, whereas those in the ATP6V0A4 gene have a more variable hearing phenotype, ranging from early to late onset SNHL."
+        }
+      ],
+      "age": "Infancy and childhood",
+      "title": "Early symptoms and hearing loss"
+    },
+    {
+      "text": "Adolescence and adulthood: Some people are not diagnosed until they are older. In adults, the condition is more often caused by other diseases like Sjögren's syndrome.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The primary or inherited form of dRTA is mostly diagnosed in infancy, childhood, or young adulthood, while the acquired secondary form, as a consequence of other disorders or medications, can happen at any age, although it is more commonly seen in adults."
+        },
+        {
+          "src": "S6",
+          "quote": "Among the acquired forms, dRTA associated to Sjogren syndrome (SS) is the most common."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Delayed diagnosis and acquired causes"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main issue is the inability to acidify urine, which leads to kidney stones and calcium deposits (nephrocalcinosis).",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The clinical phenotype in patients with DRTA is characterized by stunted growth with bone abnormalities in children as well as nephrocalcinosis and nephrolithiasis that develop as the consequence of hypercalciuria, hypocitraturia, and relatively alkaline urine."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney stones and calcium deposits"
+    },
+    {
+      "text": "Chronic acidosis causes the body to pull calcium from the bones, leading to thin bones, bone pain, and a higher risk of fractures.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Protons that accumulate during metabolic acidosis are buffered by the skeleton, inhibiting osteoblast and promoting osteoclast activity, which results in bone reabsorption, negative calcium balance, and hypercalciuria."
+        },
+        {
+          "src": "S6",
+          "quote": "Up to 20% of patients complain of bone pain and have bone fractures."
+        },
+        {
+          "src": "S1",
+          "quote": "Reduced bone mineral density: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Thin bones and fractures"
+    },
+    {
+      "text": "Some people develop sensorineural hearing loss, which can be progressive and may require hearing aids or cochlear implants.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "SNHL may require hearing aids or cochlear implants. Since it may worsen progressively during childhood it requires periodic monitoring."
+        }
+      ],
+      "part": "Ears",
+      "name": "Hearing loss"
+    },
+    {
+      "text": "Low potassium levels can cause muscle weakness. The condition can also cause muscle spasms and, rarely, paralysis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Hypokalemia is a striking finding that accounts for muscle weakness and requires continued treatment together with alkali-based therapies."
+        },
+        {
+          "src": "S1",
+          "quote": "Intermittent painful muscle spasms: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Paralysis: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle weakness and spasms"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Abdominal ultrasound to check for kidney stones and calcium deposits.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "In addition, abdominal ultrasonography should be regularly checked to detect nephrocalcinosis and nephrolithiasis."
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Abdominal ultrasound",
+      "who": "People with dRTA",
+      "start": "",
+      "repeat": "Regularly"
+    },
+    {
+      "text": "Hearing tests to monitor for progressive hearing loss.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Since it may worsen progressively during childhood it requires periodic monitoring."
+        }
+      ],
+      "organ": "Ears",
+      "test": "Hearing tests",
+      "who": "Children with dRTA and hearing loss",
+      "start": "",
+      "repeat": "Periodically"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on clinical signs and laboratory tests. Genetic testing is used to confirm the specific gene involved.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The diagnosis of dRTA is based on the observation of clinical signs and laboratory tests, but increasingly relies on genetic analyses to confirm pathogenic variants of in the classical dRTA genes, SLC4A1 , ATP6V1B1, and ATP6V0A4 ."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed if symptoms are mild or if it is the 'incomplete' form, which is often only found by provocative acid-loading challenges.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "an attenuated forme fruste called incomplete dRTA typically evades clinical testing and is only uncovered by provocative acid-loading challenges."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Cortical nephrocalcinosis (calcium in the outer part of the kidney) should make doctors look for other conditions, such as primary hyperoxaluria.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Of note, nephrocalcinosis is always medullary; cortical nephrocalcinosis should always prompt considering other diagnoses, such as primary hyperoxaluria."
+        }
+      ],
+      "name": "Primary hyperoxaluria"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Oral alkali is the main treatment to correct blood acidity and prevent stones.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The oral alkali and potassium supplementation can correct the biochemical defects, improve clinical manifestations and avoid nephrolithiasis and nephrocalcinosis."
+        }
+      ],
+      "name": "Oral alkali",
+      "use": "Correcting blood acidity and preventing stones",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Treatment is given to treat low potassium levels, which can cause muscle weakness.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Hypokalemia is a striking finding that accounts for muscle weakness and requires continued treatment together with alkali-based therapies."
+        }
+      ],
+      "name": "Potassium treatment",
+      "use": "Treating low potassium levels",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "ADV7103 is a new prolonged-release formulation of potassium citrate and bicarbonate designed to be taken twice a day.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Recently, a new formulation, termed ADV7103, was developed. It allows a reduction in dose administration frequency to twice-a-day using a prolonged release granular formulation of K citrate (1/3) and K bicarbonate (2/3)."
+        },
+        {
+          "src": "S6",
+          "quote": "A phase 3 multicenter, open label study including 37 patients (including dRTA adults, adolescents, children and infants) found that ADV7103 was superior in controlling metabolic acidosis."
+        }
+      ],
+      "name": "ADV7103",
+      "use": "Managing metabolic acidosis with fewer daily doses",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Hearing aids or cochlear implants are used to help people with hearing loss caused by the condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "These patients usually require hearing aids and/or cochlear implants to improve hearing."
+        }
+      ],
+      "name": "Hearing aids or cochlear implants",
+      "use": "Improving hearing",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can be inherited in an autosomal dominant or autosomal recessive pattern. This means a child can inherit it from one or both parents.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Not applicable."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Genetic testing is important for providing accurate genetic counseling to families and defining the prognosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Molecular diagnosis is essential to provide adequate genetic counseling to patients and their families, to define prognosis, and to perform genotype–phenotype correlations."
+        }
+      ],
+      "q": "What does genetic testing mean for my family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy can be hard. It may need large amounts of potassium and bicarbonate to keep the body's salt and acid levels steady.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Throughout her pregnancy, she required significant potassium and bicarbonate supplementation to maintain electrolyte and acid-base balance."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is incomplete dRTA a separate condition?",
+      "a": {
+        "text": "Some sources suggest it is a distinct clinical entity.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "It is still uncertain whether idRTA is a distinct clinical entity or part of the dRTA spectrum."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources suggest it is just one end of a spectrum of urinary acidification.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "However, urinary acidification capacity is not a dichotomous but rather a continuous trait, so incomplete dRTA is not a distinct entity but may be one end of a spectrum."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific gene or cause of my child's dRTA?",
+        "How often will we need to check blood and urine levels?",
+        "What are the signs that the treatment is not working well?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How can we make the alkali treatment easier to take?",
+        "What should we do if my child has stomach upset from the medicine?",
+        "How do we know if the dose needs to be changed as they grow?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "What are the long-term risks to the kidneys and bones?",
+        "How often should we have hearing tests?",
+        "What should we tell the school or other doctors about this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of chronic kidney disease in people with dRTA is not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Although the precise pathogenic mechanisms of CKD in patients with dRTA are unknown, the combination of nephrocalcinosis and hypokalemia, which results in tubulointerstitial damage, or kidney damage after repeated episodes of dehydration and acute kidney injury have been suggested as potential causal factors."
+        }
+      ]
+    },
+    {
+      "text": "It is still unclear whether incomplete dRTA is a separate condition or part of the dRTA spectrum.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is still uncertain whether idRTA is a distinct clinical entity or part of the dRTA spectrum."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,580 @@
+{
+  "orpha": "99948",
+  "slug": "charcot-marie-tooth-disease-type-4a",
+  "name": "Charcot-Marie-Tooth disease type 4A",
+  "synonyms": [
+    "CMT4A"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:99948",
+      "url": "https://www.orpha.net/en/disease/detail/99948",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Pareyson 2009: Diagnosis, natural history, and management of Charcot-Marie-Tooth disease",
+      "url": "https://doi.org/10.1016/s1474-4422(09)70110-3",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Murphy 2012: Charcot-Marie-Tooth disease: frequency of genetic subtypes and guidelines for genetic testing",
+      "url": "https://doi.org/10.1136/jnnp-2012-302451",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Laurá 2018: Prevalence and orthopedic management of foot and ankle deformities in Charcot-Marie-Tooth disease",
+      "url": "https://doi.org/10.1002/mus.25724",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Hoyle 2015: The genetics of Charcot-Marie-Tooth disease: current trends and future implications for diagnosis and management",
+      "url": "https://doi.org/10.2147/tacg.s69969",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Corrado 2016: Rehabilitation Management of the Charcot-Marie-Tooth Syndrome: A Systematic Review of the Literature",
+      "url": "https://doi.org/10.1097/md.0000000000003278",
+      "kind": "guideline"
+    }
+  },
+  "tldr": {
+    "text": "Charcot-Marie-Tooth disease type 4A is an inherited nerve condition caused by changes in the GDAP1 gene. It usually starts in infancy or at birth.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Charcot-Marie-Tooth disease type 4A. ORPHA:99948. Also called: CMT4A.\nGenes: GDAP1.\nAge of onset: Infancy, Neonatal.\nInheritance: Autosomal recessive."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Charcot-Marie-Tooth disease type 4A is an autosomal recessive condition caused by changes in the GDAP1 gene. It is part of the Charcot-Marie-Tooth disease spectrum, which is the most common inherited neuromuscular disorder.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Charcot-Marie-Tooth disease type 4A. ORPHA:99948. Also called: CMT4A.\nGenes: GDAP1.\nAge of onset: Infancy, Neonatal.\nInheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "Charcot-Marie-Tooth disease is the most common inherited neuromuscular disorder."
+        }
+      ]
+    },
+    {
+      "text": "Clinical features of CMT4A are frequent and include decreased nerve conduction velocity, abnormal foot morphology, pes cavus, distal muscle weakness, and distal sensory impairment. Other common signs include poor fine and gross motor coordination, motor delay, areflexia, and vocal cord paresis. The disease course is variable due to genotypic and phenotypic heterogeneity.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Decreased nerve conduction velocity: Very frequent (99-80%). Abnormal foot morphology: Very frequent (99-80%). Pes cavus: Very frequent (99-80%). Distal muscle weakness: Very frequent (99-80%). Distal sensory impairment: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Poor fine motor coordination: Very frequent (99-80%). Poor gross motor coordination: Very frequent (99-80%). Motor delay: Frequent (79-30%). Areflexia: Frequent (79-30%). Vocal cord paresis: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Disease course is variable because of genotypic and phenotypic heterogeneity."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis requires a careful assessment of the clinical presentation, mode of inheritance, nerve-conduction studies, and DNA testing. Patients with an unusual phenotype should be considered for referral to an expert to maximise the chance of reaching a molecular diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnostic approach requires careful assessment of clinical presentation and mode of inheritance, nerve-conduction studies, and DNA testing, and current research is focused on assessing natural history and finding effective treatments."
+        },
+        {
+          "src": "S3",
+          "quote": "Any patient with CMT without a mutation in these four genes or with an unusual phenotype should be considered for referral for an expert opinion to maximise the chance of reaching a molecular diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no specific drug therapy for Charcot-Marie-Tooth disease. Management is essentially supportive, focusing on rehabilitation therapy and surgical procedures for skeletal deformities. Foot deformities are frequent complications that often require orthopedic surgery. Conservative measures such as physical therapy and orthoses are first-line treatments.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there is no drug therapy for Charcot-Marie-Tooth disease, and rehabilitation therapy and surgical procedures for skeletal deformities are the only available treatments, although best practice has not been defined."
+        },
+        {
+          "src": "S4",
+          "quote": "Foot deformities are frequent complications in Charcot-Marie-Tooth disease (CMT) patients, often requiring orthopedic surgery."
+        },
+        {
+          "src": "S4",
+          "quote": "The indication for surgery is usually determined by failure of conservative measures, such as physical therapy and use of orthoses, which are first‐line treatments for foot deformities in CMT."
+        }
+      ]
+    },
+    {
+      "text": "Research into Charcot-Marie-Tooth disease is ongoing, with a focus on identifying therapeutic targets and assessing natural history. Animal models are proving useful for this purpose. There are no established disease-modifying therapies at this time.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnostic approach requires careful assessment of clinical presentation and mode of inheritance, nerve-conduction studies, and DNA testing, and current research is focused on assessing natural history and finding effective treatments."
+        },
+        {
+          "src": "S2",
+          "quote": "Animal models are proving useful for the identification of therapeutic targets and approaches."
+        },
+        {
+          "src": "S5",
+          "quote": "There are no established disease-modifying therapies to date."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "CMT4A is an autosomal recessive condition, meaning a child must inherit two copies of the changed gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "The condition is caused by changes in the GDAP1 gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: GDAP1."
+        }
+      ],
+      "value": "GDAP1"
+    },
+    {
+      "text": "Symptoms typically begin in infancy or the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy, Neonatal"
+    },
+    {
+      "text": "The worldwide point prevalence of CMT4A is currently unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the GDAP1 gene is inherited from both parents.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: GDAP1.\nAge of onset: Infancy, Neonatal.\nInheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The gene change affects the peripheral nerves, leading to decreased nerve conduction velocity and loss of nerve fibers.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Decreased nerve conduction velocity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Decreased number of large peripheral myelinated nerve fibers: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Distal muscle weakness and sensory impairment are very frequent features of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Distal muscle weakness: Very frequent (99-80%). Distal sensory impairment: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Foot deformities, poor coordination, and difficulty walking are frequent features of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal foot morphology: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Poor fine motor coordination: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Unsteady gait: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Inability to walk: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset is in infancy or the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy, Neonatal",
+      "title": "Early signs"
+    },
+    {
+      "text": "Motor delay and poor coordination are frequent features of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Motor delay: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Poor fine motor coordination: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Poor gross motor coordination: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Development"
+    },
+    {
+      "text": "Foot deformities, unsteady gait, and inability to walk are frequent features of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal foot morphology: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Unsteady gait: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Inability to walk: Frequent (79-30%)."
+        }
+      ],
+      "age": "Progression",
+      "title": "Mobility"
+    }
+  ],
+  "body": [
+    {
+      "text": "The peripheral nerves are affected, leading to decreased conduction velocity and loss of myelinated nerve fibers.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Decreased nerve conduction velocity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Decreased number of large peripheral myelinated nerve fibers: Frequent (79-30%)."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Peripheral nerves"
+    },
+    {
+      "text": "Muscles in the limbs become weak, particularly in the distal areas (hands and feet), leading to wasting and poor coordination.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Distal muscle weakness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Distal amyotrophy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Poor fine motor coordination: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Musculoskeletal system",
+      "name": "Muscles"
+    },
+    {
+      "text": "The feet often develop abnormal shapes, such as high arches (pes cavus) and hammertoes, which can affect walking.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal foot morphology: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pes cavus: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hammertoe: Frequent (79-30%)."
+        }
+      ],
+      "part": "Musculoskeletal system",
+      "name": "Feet"
+    },
+    {
+      "text": "Sensation is impaired in the hands and feet, affecting the ability to feel pain, vibration, and position.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Distal sensory impairment: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Impaired distal proprioception: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Impaired distal vibration sensation: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Impaired pain sensation: Frequent (79-30%)."
+        }
+      ],
+      "part": "Sensory system",
+      "name": "Sensation"
+    },
+    {
+      "text": "The vocal cords can be affected, leading to a hoarse voice and vocal cord paresis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Vocal cord paresis: Frequent (79-30%). Hoarse voice: Frequent (79-30%)."
+        }
+      ],
+      "part": "Respiratory system",
+      "name": "Vocal cords"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis involves a careful assessment of the clinical presentation and mode of inheritance.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnostic approach requires careful assessment of clinical presentation and mode of inheritance, nerve-conduction studies, and DNA testing, and current research is focused on assessing natural history and finding effective treatments."
+        }
+      ]
+    },
+    {
+      "text": "Nerve-conduction studies are used to confirm the presence of a sensorimotor polyneuropathy and to classify it into demyelinating or axonal subtypes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "EDx can be used to confirm a clinically suspected sensorimotor polyneuropathy and exclude other possible mimicking conditions such as hereditary motor neuropathy or distal myopathy. Motor conduction velocities on nerve conduction study are particularly helpful to classify sensorimotor polyneuropathies into demyelinating versus axonal pathophysiological subtypes."
+        }
+      ]
+    },
+    {
+      "text": "To find the cause, doctors look carefully at the signs and symptoms, how the condition runs in the family, nerve tests, and DNA tests. If the signs are unusual, the person should be sent to a specialist. This gives the best chance of finding a DNA change.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnostic approach requires careful assessment of clinical presentation and mode of inheritance, nerve-conduction studies, and DNA testing, and current research is focused on assessing natural history and finding effective treatments."
+        },
+        {
+          "src": "S3",
+          "quote": "Any patient with CMT without a mutation in these four genes or with an unusual phenotype should be considered for referral for an expert opinion to maximise the chance of reaching a molecular diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "CMT4A can be mistaken for other forms of Charcot-Marie-Tooth disease, as clinical presentations are remarkably similar.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Generally speaking, however, CMT clinical presentations are remarkably similar, and there is not enough phenotypic discriminatory value to rely on clinical clues alone for diagnosis of genetic type."
+        }
+      ],
+      "name": "Other CMT subtypes"
+    },
+    {
+      "text": "When one side is more affected than the other, when nerve signals slow down over time, or when signals stop, these signs usually point to a condition that is not inherited, such as chronic immune demyelinating polyneuropathy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Asymmetric involvement, temporal dispersion, and conduction block typically imply acquired diseases like chronic immune demyelinating polyneuropathy."
+        }
+      ],
+      "name": "Acquired inflammatory neuropathies"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Rehabilitation therapy is a mainstay of treatment, with strength and endurance training shown to improve functionality and activities of daily living.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there is no drug therapy for Charcot-Marie-Tooth disease, and rehabilitation therapy and surgical procedures for skeletal deformities are the only available treatments, although best practice has not been defined."
+        },
+        {
+          "src": "S8",
+          "quote": "strength or endurance trainings improve functionality and ADLs of affected patients, while orthotic role is, at the moment, not completely clear."
+        }
+      ],
+      "name": "Rehabilitation therapy",
+      "use": "To improve strength, functionality, and daily activities",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Orthoses, such as ankle-foot orthoses, are used as first-line treatments for foot deformities and to improve walking balance and performance.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The indication for surgery is usually determined by failure of conservative measures, such as physical therapy and use of orthoses, which are first‐line treatments for foot deformities in CMT."
+        },
+        {
+          "src": "S8",
+          "quote": "The results showed that AFO prescription is relevant for improving walking balance and performance."
+        }
+      ],
+      "name": "Orthoses",
+      "use": "To support the feet and improve walking",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If gentle treatments do not work, a bone and joint surgeon may need to operate on a badly shaped foot. Operations can include releasing the plantar fascia, moving tendons, or lengthening tendons.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Orthopedic surgery is frequently required for CMT patients to correct severe foot deformities. The goals of surgical intervention for patients with CMT are to obtain a plantigrade foot and to correct the bony deformities and muscle imbalance."
+        },
+        {
+          "src": "S4",
+          "quote": "Several procedures have been described in isolation and in combination for the correction of foot deformities. These include soft tissue procedures, such as plantar fascia release, tendon transfers, and tendon lengthening, which are usually performed for mild flexible deformities."
+        },
+        {
+          "src": "S4",
+          "quote": "The indication for surgery is usually determined by failure of conservative measures, such as physical therapy and use of orthoses, which are first‐line treatments for foot deformities in CMT."
+        }
+      ],
+      "name": "Orthopedic surgery",
+      "use": "To correct severe foot deformities",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "CMT4A is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is CMT4A inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with CMT4A may experience difficulties with fine and gross motor coordination.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Poor fine motor coordination: Very frequent (99-80%). Poor gross motor coordination: Very frequent (99-80%)."
+        }
+      ],
+      "title": "School and daily life"
+    },
+    {
+      "text": "Mobility can be significantly affected, with an unsteady gait and, in some cases, an inability to walk.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Unsteady gait: Frequent (79-30%). Inability to walk: Frequent (79-30%)."
+        }
+      ],
+      "title": "Mobility"
+    },
+    {
+      "text": "Vocal cord paresis and a hoarse voice are frequent features of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Vocal cord paresis: Frequent (79-30%). Hoarse voice: Frequent (79-30%)."
+        }
+      ],
+      "title": "Speech"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific tests are needed to confirm a diagnosis of CMT4A?",
+        "How will the diagnosis affect the management plan for my child?",
+        "Should we be referred to a genetic counselor or a specialist in inherited neuropathies?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What type of rehabilitation therapy is most suitable for my child's current abilities?",
+        "When would orthopedic surgery be considered for foot deformities?",
+        "Are there any clinical trials for CMT4A that my child might be eligible for?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of my other children or future children being affected by CMT4A?",
+        "Should my siblings be tested for the GDAP1 gene change?",
+        "How can we support my child's emotional well-being as they grow older?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The worldwide point prevalence of CMT4A is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "There is no medicine for Charcot-Marie-Tooth disease. The only treatments are rehabilitation and surgery to fix bone problems. We do not know the best way to do this yet.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there is no drug therapy for Charcot-Marie-Tooth disease, and rehabilitation therapy and surgical procedures for skeletal deformities are the only available treatments, although best practice has not been defined."
+        }
+      ]
+    },
+    {
+      "text": "Only a few studies have looked at the long-term results of foot surgery for people with CMT. Because of this, we do not have enough evidence to say what the best surgical treatment is.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The long‐term results of surgical procedures on foot deformities in CMT patients have been addressed in just a few studies,, so evidence regarding optimal surgical management for these patients is lacking."
+        }
+      ]
+    }
+  ]
+}

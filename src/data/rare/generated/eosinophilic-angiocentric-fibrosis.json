@@ -1,0 +1,447 @@
+{
+  "orpha": "449566",
+  "slug": "eosinophilic-angiocentric-fibrosis",
+  "name": "Eosinophilic angiocentric fibrosis",
+  "synonyms": [
+    "IgG4-related eosinophilic angiocentric fibrosis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:449566",
+      "url": "https://www.orpha.net/en/disease/detail/449566",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ahn 2018: Eosinophilic Angiocentric Fibrosis: A Review and Update of Its Association With Immunoglobulin G4-Related Disease",
+      "url": "https://doi.org/10.5858/arpa.2017-0223-rs",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Heft 2017: A Case Report and Systematic Review of Eosinophilic Angiocentric Fibrosis of the Paranasal Sinuses",
+      "url": "https://doi.org/10.1177/0003489417696510",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Chew 2022: Eosinophilic angiocentric fibrosis and immunoglobulin 4-related disease revisited",
+      "url": "https://doi.org/10.1111/his.14646",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Han 2021: Eosinophilic Angiocentric Fibrosis Invading the Nasal Septum: A Case Report and Review of Literature",
+      "url": "https://doi.org/10.1177/0145561320964266",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Javadirad 2022: Eosinophilic angiocentric fibrosis of the sinonasal tract: a case report and review of the literature",
+      "url": "https://doi.org/10.1177/03000605221126039",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Lin 2023: Eosinophilic Angiocentric Fibrosis of the Orbit: A Clinicopathologic Review of 6 Novel Cases With Review of the Literature",
+      "url": "https://doi.org/10.1016/j.ajo.2023.07.016",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Gradecki 2025: Eosinophilic Angiocentric Fibrosis: An Uncommon Entity in the Spectrum of IgG4-related Disease",
+      "url": "https://doi.org/10.1007/s12105-025-01795-x",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Eosinophilic angiocentric fibrosis is a rare, slow-growing inflammatory condition that causes thickening and scarring around blood vessels, most often in the head and neck region. It is not cancer.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Eosinophilic angiocentric fibrosis is a rare indolent lesion of the head and neck region that has characteristic histologic findings of onionskin fibrosis and prominent eosinophils."
+      },
+      {
+        "src": "S6",
+        "quote": "Eosinophilic angiocentric fibrosis (EAF) is a rare chronic benign disorder of unknown etiology and is characterized by submucosal thickening and fibrosis in the upper respiratory tract."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Eosinophilic angiocentric fibrosis (EAF) is a rare, slowly progressive fibroinflammatory disorder. It primarily affects the sinonasal tract and upper respiratory tract, though it can also involve the orbit. The condition is characterized by the formation of tumefactive (mass-like) lesions.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Eosinophilic angiocentric fibrosis (EAF) is a rare and slowly progressive disease, which usually involves the sino-nasal structures and upper respiratory tract."
+        },
+        {
+          "src": "S9",
+          "quote": "Eosinophilic angiocentric fibrosis (EAF) is a rare, indolent, tumefactive condition that most commonly involves the sinonasal and upper respiratory tract and orbit."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause of EAF is unknown. It has historically been linked to hypersensitivity or previous trauma. More recently, it has been suggested to be part of the spectrum of IgG4-related disease (IgG4-RD), although only a small proportion of patients meet the formal criteria for this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Its pathogenesis has been poorly understood and has been most commonly attributed to hypersensitivity or previous trauma. Recently, the lesion has been included in the spectrum of immunoglobulin G4 (IgG4)-related disease."
+        },
+        {
+          "src": "S4",
+          "quote": "Using the currently available data, a small proportion of patients with EAF met the criteria for IgG4-RD."
+        }
+      ]
+    },
+    {
+      "text": "A biopsy showing specific histological features is used to diagnose the condition. These include a dense fibrotic stroma with a perivascular 'onion skin' whorling pattern and a dense inflammatory infiltrate containing eosinophils, lymphocytes, and plasma cells. The absence of necrosis and granulomas helps distinguish it from other conditions.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The histopathologic characteristics of EAF include a dense fibrotic stroma with a perivascular “onion skin-like” whorling pattern and a dense inflammatory infiltrate consisting of lymphocytes, plasma cells, eosinophils, and some neutrophils."
+        },
+        {
+          "src": "S9",
+          "quote": "True granulomatous inflammation, infectious organisms, and necrosis are not features of EAF."
+        }
+      ]
+    },
+    {
+      "text": "Looking inside with a camera can be a good way to treat an EAF tumour. It often removes the whole growth. In some people, the disease can get worse even if they take corticosteroid medicine. So, regular check-ups are very important.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This review suggests that an endoscopic approach to EAF tumor is a viable option, frequently yielding complete resection."
+        },
+        {
+          "src": "S6",
+          "quote": "The disease may progress in some patients, even with corticosteroid therapy. Therefore, close follow up is essential."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Most common symptom",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "the most common manifestation was nasal obstruction (66.7%)"
+        }
+      ],
+      "value": "Nasal obstruction"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "patients are typically adults ranging in age from 16 to 79 years."
+        }
+      ],
+      "value": "Adults"
+    },
+    {
+      "text": "Recurrence rate after complete surgery",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Of surgical patients, 62% underwent a complete resection with a recurrence rate of 20%."
+        }
+      ],
+      "value": "20%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition starts with an inflammatory response around small blood vessels in the nose or sinuses, often involving eosinophils (a type of white blood cell).",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The disease starts as a focal perivascular subepithelial exudate of eosinophils with a collection of plasma cells and lymphocytes without fibrinoid necrosis."
+        }
+      ]
+    },
+    {
+      "text": "As the inflammation continues, the body produces dense scar tissue (fibrosis) that wraps around the blood vessels in a characteristic 'onion skin' pattern.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "These foci form widespread areas of perivascular fibrosis with marked angiocentric rotation."
+        }
+      ]
+    },
+    {
+      "text": "This scarring causes the lining of the nose or sinuses to thicken and become stuck to the underlying structures.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This process leads to thickening and turbidity of the mucosa, which becomes adherent to the underlying structures."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the scarring can narrow the airways or block the nose, leading to symptoms like obstruction.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "As the fibrosis progresses, the lymphoblastic component recedes but the eosinophils remain. The fibrosis does not resolve, and the resulting stenosis requires surgical resection."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "EAF is an adult condition. Most people are diagnosed between the ages of 16 and 79. The median age is around 46 years.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "patients are typically adults ranging in age from 16 to 79 years."
+        },
+        {
+          "src": "S3",
+          "quote": "Median patient age was 46 years."
+        }
+      ],
+      "age": "Adults",
+      "title": "Adult onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "This is the most common site. It can cause nasal obstruction.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The most common anatomic site involved was the nose (77.8%), the most common manifestation was nasal obstruction (66.7%)"
+        },
+        {
+          "src": "S6",
+          "quote": "EAF of the sinonasal tract is a benign but progressive disease. Surgery is helpful in patients with obstructive symptoms."
+        }
+      ],
+      "part": "Nose and sinuses",
+      "name": "Sinonasal tract"
+    },
+    {
+      "text": "The condition can spread to the area around the eyes, causing swelling, pain, or pressure on the eye (proptosis).",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "nasal symptoms, proptosis, periorbital swelling, and pain being the most common presenting symptoms."
+        }
+      ],
+      "part": "Eyes and orbit",
+      "name": "Orbit"
+    },
+    {
+      "text": "In some cases, it can affect the lower respiratory tract, leading to breathing difficulties.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There have also been occasional reports of lower respiratory tract involvement with airway narrowing."
+        }
+      ],
+      "part": "Airways",
+      "name": "Lower respiratory tract"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Long-term follow-up is essential because the disease can progress or come back, even after treatment.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The disease may progress in some patients, even with corticosteroid therapy. Therefore, close follow up is essential."
+        }
+      ],
+      "organ": "General",
+      "test": "Clinical follow-up",
+      "who": "All patients",
+      "start": "After diagnosis",
+      "repeat": "Long-term"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A biopsy is the only way to confirm the diagnosis. The tissue sample must show specific patterns of scarring and inflammation.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A definitive diagnosis of EAF relies on histopathologic findings that include inflammation, infiltration of eosinophils, fibrotic bundles around the arteries, and an onion skin-like pattern with fibrotic stroma"
+        }
+      ]
+    },
+    {
+      "text": "Imaging tests like CT or MRI can show soft tissue swelling and changes in the bone.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The disease is diagnosed radiologically by computed tomography or MRI. Soft tissue swelling, sinus opacification, thinning of the surrounding bone, turbidity of the nasal cavity and sinuses with or without bone erosion, sclerosis, and focal bone destruction are noted in radiographic reports."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Granulomatosis with polyangiitis (GPA): This is a type of vasculitis. It can be told apart from EAF because GPA shows tissue death and granulomas. These are not seen in EAF.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The histopathologic findings of Wegener’s granulomatosis include granulomatous vasculitis, geographic necrosis, and a positive C-ANCA test."
+        },
+        {
+          "src": "S9",
+          "quote": "EAF can be distinguished from GPA and EGPA by the absence of necrosis and granulomatous inflammation."
+        }
+      ],
+      "name": "Granulomatosis with polyangiitis"
+    },
+    {
+      "text": "Eosinophilic granulomatosis with polyangiitis (EGPA): Also known as Churg-Strauss syndrome. It is characterised by eosinophilic vasculitis and often has a positive P-ANCA test.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Churg–Strauss syndrome is characterized by eosinophilic vasculitis, fibrinoid necrosis with granuloma, and a positive P-ANCA test."
+        }
+      ],
+      "name": "Eosinophilic granulomatosis with polyangiitis"
+    },
+    {
+      "text": "This condition involves dense lymph masses with prominent germinal centers. Unlike EAF, it lacks the typical angiocentric rotation pattern of scarring around blood vessels.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In Kimura disease, dense lymph masses with prominent germinal centers are dominant, and although fibrosis is present, it lacks the typical angiocentric rotation pattern characteristic of EAF."
+        }
+      ],
+      "name": "Kimura disease"
+    },
+    {
+      "text": "This is a skin condition that can look similar to EAF under a microscope. EAF is sometimes called an 'extracutaneous' (outside the skin) version of this lesion.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "EAF is also referred to as an extracutaneous GF lesion."
+        }
+      ],
+      "name": "Granuloma faciale"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery is the main treatment. It involves removing the mass, often using an endoscope (a small camera) to reach the nose and sinuses.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Surgical excision is the mainstay of treatment for EAF, with either complete excision or debulking."
+        },
+        {
+          "src": "S3",
+          "quote": "This review suggests that an endoscopic approach to EAF tumor is a viable option, frequently yielding complete resection."
+        }
+      ],
+      "name": "Surgical resection",
+      "use": "To remove the mass and relieve obstruction",
+      "watch": "The disease has a high risk of recurrence, especially if the mass cannot be completely removed.",
+      "standing": "In use"
+    },
+    {
+      "text": "Corticosteroids are often used to reduce inflammation. They can be given as a pill, an injection, or directly into the lesion.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The most common pharmacologic agent used was a corticosteroid (38.9%)."
+        },
+        {
+          "src": "S9",
+          "quote": "Systemic and intralesional corticosteroid therapy are also used; however, patients who undergo complete surgical excision have the best outcomes regardless of medical therapy."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "To reduce inflammation and shrink the lesion",
+      "watch": "The disease may progress in some patients even with corticosteroid therapy.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "EAF is not considered a genetic condition. It is not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [
+    {
+      "q": "Is EAF a form of IgG4-related disease?",
+      "a": {
+        "text": "Some experts think EAF may be part of a group of illnesses called IgG4-related disease.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Recently, the lesion has been included in the spectrum of immunoglobulin G4 (IgG4)-related disease."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other research suggests that only a small number of EAF patients meet the formal criteria for IgG4-related disease. This means the link is not clear for everyone.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Using the currently available data, a small proportion of patients with EAF met the criteria for IgG4-RD."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the exact stage of the condition (early or late)?",
+        "Do I need to be tested for IgG4-related disease?",
+        "What are the chances of the mass coming back after surgery?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "Is surgery the best option for me, or should we try medication first?",
+        "What are the side effects of the steroids or immunosuppressants I am being given?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "How often will I need to come back for check-ups?",
+        "What symptoms should I look out for that might mean it is coming back?",
+        "Are there any lifestyle changes I should make to help my recovery?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of EAF is still not known. It is unclear why it happens in some people and not others.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Eosinophilic angiocentric fibrosis (EAF) is a rare chronic benign disorder of unknown etiology"
+        }
+      ]
+    }
+  ]
+}

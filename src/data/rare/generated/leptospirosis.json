@@ -1,0 +1,631 @@
+{
+  "orpha": "509",
+  "slug": "leptospirosis",
+  "name": "Leptospirosis",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:509",
+      "url": "https://www.orpha.net/en/disease/detail/509",
+      "kind": "orphanet"
+    },
+    "S4": {
+      "label": "Goarant 2016: Leptospirosis: risk factors and management challenges in developing countries",
+      "url": "https://doi.org/10.2147/rrtm.s102543",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Sykes 2022: Role of Diagnostics in Epidemiology, Management, Surveillance, and Control of Leptospirosis",
+      "url": "https://doi.org/10.3390/pathogens11040395",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Murillo 2020: Leptospirosis in cats: Current literature review to guide diagnosis and management",
+      "url": "https://doi.org/10.1177/1098612x20903601",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Picardeau 2017: Virulence of the zoonotic agent of leptospirosis: still terra incognita?",
+      "url": "https://doi.org/10.1038/nrmicro.2017.5",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Karpagam 2020: Leptospirosis: a neglected tropical zoonotic infection of public health importance-an updated review",
+      "url": "https://doi.org/10.1007/s10096-019-03797-4",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Cagliero 2018: Leptospirosis Pathophysiology: Into the Storm of Cytokines",
+      "url": "https://doi.org/10.3389/fcimb.2018.00204",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Bradley 2023: Leptospirosis and the Environment: A Review and Future Directions",
+      "url": "https://doi.org/10.3390/pathogens12091167",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Gomes-Solecki 2017: Animal Models of Leptospirosis: Of Mice and Hamsters",
+      "url": "https://doi.org/10.3389/fimmu.2017.00058",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Soo 2020: Leptospirosis: Increasing importance in developing countries",
+      "url": "https://doi.org/10.1016/j.actatropica.2019.105183",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Watt 1988: Placebo-controlled trial of intravenous penicillin for severe and late leptospirosis",
+      "url": "https://doi.org/10.1016/s0140-6736(88)91230-5",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Takafuji 1984: An efficacy trial of doxycycline chemoprophylaxis against leptospirosis",
+      "url": "https://doi.org/10.1056/nejm198402233100805",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "McClain 1984: Doxycycline therapy for leptospirosis",
+      "url": "https://doi.org/10.7326/0003-4819-100-5-696",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Phimda 2007: Doxycycline versus azithromycin for treatment of leptospirosis and scrub typhus",
+      "url": "https://doi.org/10.1128/aac.00508-07",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Panaphut 2003: Ceftriaxone compared with sodium penicillin g for treatment of severe leptospirosis",
+      "url": "https://doi.org/10.1086/375226",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Panaphut 2002: Prognostic factors of death in leptospirosis: a prospective cohort study in Khon Kaen, Thailand",
+      "url": "https://doi.org/10.1016/s1201-9712(02)90137-2",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Edwards 1988: Penicillin therapy in icteric leptospirosis",
+      "url": "https://doi.org/10.4269/ajtmh.1988.39.388",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Daher 2004: Pattern of renal function recovery after leptospirosis acute renal failure",
+      "url": "https://doi.org/10.1159/000079922",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "Martínez 2004: [Efficacy and safety of a vaccine against human leptospirosis in Cuba]",
+      "url": "https://doi.org/10.1590/s1020-49892004000400005",
+      "kind": "study"
+    },
+    "S32": {
+      "label": "NCT04211649: Comparing Two Antibiotic Therapy Periods (3 Versus 7 Days) in Patients With Mild Leptospirosis and Seen at the Hospital in 5 French Overseas Departments (Martinique, Guadeloupe, French Guiana, Reunion, Mayotte)",
+      "url": "https://clinicaltrials.gov/study/NCT04211649",
+      "kind": "trial"
+    },
+    "S33": {
+      "label": "NCT07611591: Ex Vivo Study of Leukocyte Responses in the Blood of Patients With Leptospirosis and ex Vivo Testing of a New Host-targeted Therapeutic Strategy to Restore Phagocytosis of Leptospira",
+      "url": "https://clinicaltrials.gov/study/NCT07611591",
+      "kind": "trial"
+    },
+    "S37": {
+      "label": "NCT06945822: Characterizing the Host Response to Leptospirosis for Better Diagnosis and Prognosis - NIHFI",
+      "url": "https://clinicaltrials.gov/study/NCT06945822",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Leptospirosis is an infection caused by bacteria called Leptospira. It is spread from animals, usually through urine that has contaminated the environment. Most cases are mild, but some can become serious and cause multi-organ injuries.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Pathogenic leptospires are the bacterial agents of leptospirosis, which is an emerging zoonotic disease that affects animals and humans worldwide."
+      },
+      {
+        "src": "S16",
+        "quote": "Transmission occurs when chronically infected animals excrete live bacteria in their urine, contaminating the environment."
+      },
+      {
+        "src": "S13",
+        "quote": "Most human infections are mild or asymptomatic. However, 10% of human leptospirosis cases develop into severe forms, including high leptospiremia, multi-organ injuries, and a dramatically increased mortality rate, which can relate to a sepsis-like phenotype."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Leptospirosis is a zoonotic bacterial infection caused by pathogenic spirochetes of the genus Leptospira. It is a neglected tropical disease with a worldwide distribution, affecting both humans and animals. The disease is often underdiagnosed because its early symptoms are non-specific and mimic other acute febrile illnesses.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Leptospirosis is a neglected tropical zoonosis caused by pathogenic spirochetes of the genus Leptospira ."
+        },
+        {
+          "src": "S15",
+          "quote": "Leptospirosis is a zoonotic disease of global importance with significant morbidity and mortality. However, the disease is frequently overlooked and underdiagnosed, leading to uncertainty of the true scale and severity of the disease."
+        },
+        {
+          "src": "S4",
+          "quote": "Clinical presentation of leptospirosis is nonspecific and variable, and most of the early signs and symptoms point to the so-called \"acute fever of unknown origin\", a major diagnostic challenge in tropical and subtropical areas."
+        }
+      ]
+    },
+    {
+      "text": "The primary reservoirs for Leptospira are rodents, although other mammals can also contribute to human infections. Humans are accidental hosts. The bacteria enter the body through damaged skin or mucous membranes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Rodents are known as the main reservoir animals, but other mammals may also significantly contribute to human infections in some settings."
+        },
+        {
+          "src": "S13",
+          "quote": "Humans are accidental hosts of pathogenic Leptospira ."
+        },
+        {
+          "src": "S16",
+          "quote": "Leptospira sp. enter their hosts through damaged skin and mucosa."
+        }
+      ]
+    },
+    {
+      "text": "The clinical course of leptospirosis can range from a mild, flu-like illness to a severe, life-threatening condition. Approximately 10% of cases progress to a severe form characterized by multi-organ injury, including acute kidney failure, jaundice, and pulmonary hemorrhage. This severe phase is often associated with a cytokine storm and subsequent immunoparalysis.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "However, 10% of human leptospirosis cases develop into severe forms, including high leptospiremia, multi-organ injuries, and a dramatically increased mortality rate, which can relate to a sepsis-like phenotype."
+        },
+        {
+          "src": "S11",
+          "quote": "The clinical manifestations of leptospirosis range from flu-like illness to acute kidney failure (AKF), pneumonia, jaundice, pulmonary hemorrhages, etc."
+        },
+        {
+          "src": "S13",
+          "quote": "uncontrolled cytokine production can result in a cytokine storm process, followed by a state of immunoparalysis, which can lead to sepsis and associated organ failures."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is a significant challenge due to the lack of clinical suspicion and the non-specific nature of the symptoms. Biological confirmation relies on methods that are often not readily available. Rapid point-of-care diagnostics are essential for managing acute infections and controlling outbreaks.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Early diagnosis remains a challenge due to a lack of clinical suspicion among physicians, its non-specific symptoms and a limited availability of rapid point-of-care diagnostic tests."
+        },
+        {
+          "src": "S4",
+          "quote": "Confirmation of leptospirosis relies on biological diagnosis, which unfortunately uses tricky methods seldom available."
+        },
+        {
+          "src": "S5",
+          "quote": "Rapid diagnostics that can be applied at the point-of-care; NAAT and lateral flow serologic tests are essential for management of acute infection and control of outbreaks."
+        }
+      ]
+    },
+    {
+      "text": "Treatment with antibiotics is needed, particularly when started rapidly. Doxycycline is effective for chemoprophylaxis. Severe cases require intensive care, including management of renal and respiratory failure.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There is a need for good awareness of leptospirosis and rapid antibiotic treatment based on clinical and epidemiological suspicion."
+        },
+        {
+          "src": "S19",
+          "quote": "This study demonstrated the value of doxycycline as a prophylactic drug against leptospirosis."
+        },
+        {
+          "src": "S4",
+          "quote": "Severe leptospirosis cases include renal and/or respiratory failure and shock, necessitating intensive care, also seldom available or with limited capacity."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Global Burden",
+      "evidence": [
+        {
+          "src": "S32",
+          "quote": "A recent systematic review by Costa et al. (2015) places leptospirosis among the leading zoonotic causes of morbidity and mortality worldwide, with 1.03 million cases and 58,900 deaths each year."
+        }
+      ],
+      "value": "1.03 million cases"
+    },
+    {
+      "text": "Severity Rate",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "However, 10% of human leptospirosis cases develop into severe forms, including high leptospiremia, multi-organ injuries, and a dramatically increased mortality rate, which can relate to a sepsis-like phenotype."
+        }
+      ],
+      "value": "10%"
+    },
+    {
+      "text": "Primary Reservoir",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Rodents are known as the main reservoir animals, but other mammals may also significantly contribute to human infections in some settings."
+        }
+      ],
+      "value": "Rodents"
+    },
+    {
+      "text": "Prophylaxis Efficacy",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Twenty cases of leptospirosis occurred in the placebo group (an attack rate of 4.2 per cent), as compared with only one case in the doxycycline group (attack rate, 0.2 per cent, P less than 0.001), yielding an efficacy of 95.0 per cent."
+        }
+      ],
+      "value": "95.0%"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Severe leptospirosis can quickly lead to life-threatening problems, especially if it is not treated. These problems can include kidney failure, breathing failure, or shock. They may need care in an intensive care unit.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, leptospirosis can rapidly evolve to life-threatening complications, especially if left untreated."
+        },
+        {
+          "src": "S4",
+          "quote": "Severe leptospirosis cases include renal and/or respiratory failure and shock, necessitating intensive care, also seldom available or with limited capacity."
+        }
+      ],
+      "sign": "Kidney failure, breathing failure, or shock"
+    },
+    {
+      "text": "The presence of oliguria (low urine output), hyperkalemia (high potassium), pulmonary rales (crackles in the lungs), or hypotension (low blood pressure) on admission indicates a high risk of death and requires intensive care and early intervention.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Conclusion The presence of oliguria, hyperkalemia, pulmonary rales, or hypotension on admission in patients with leptospirosis indicated high risk of death. Intensive care and early intervention should be provided for patients who present with these risk factors."
+        }
+      ],
+      "sign": "Very little urine, high potassium, crackles in the lungs, or low blood pressure"
+    }
+  ],
+  "how": [
+    {
+      "text": "Animals, primarily rodents, carry the Leptospira bacteria in their kidneys and shed them in their urine, contaminating the environment.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Infected reservoir animals, typically mice and rats, are asymptomatic, carry the pathogen in their renal tubules, and shed pathogenic spirochetes in their urine, contaminating the environment."
+        }
+      ]
+    },
+    {
+      "text": "Humans are exposed to the bacteria mainly from animal sources or through recreational activities in contaminated water.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In people, the disease is acquired mainly from animal sources or through recreational activities in contaminated water."
+        }
+      ]
+    },
+    {
+      "text": "The bacteria enter the human body through damaged skin or mucous membranes.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Leptospira sp. enter their hosts through damaged skin and mucosa."
+        }
+      ]
+    },
+    {
+      "text": "Once inside, the bacteria trigger an inflammatory response. In some, uncontrolled cytokine production causes a cytokine storm, leading to severe organ damage.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "During infection, the triggering of the inflammatory response, especially through the production of cytokines, is essential for the early elimination of pathogens. However, uncontrolled cytokine production can result in a cytokine storm process, followed by a state of immunoparalysis, which can lead to sepsis and associated organ failures."
+        }
+      ]
+    }
+  ],
+  "ages": [],
+  "body": [
+    {
+      "text": "The kidneys can be affected, which can lead to acute kidney failure. In some cases, renal function recovers completely, but the ability to concentrate urine may remain impaired.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The clinical manifestations of leptospirosis range from flu-like illness to acute kidney failure (AKF), pneumonia, jaundice, pulmonary hemorrhages, etc."
+        },
+        {
+          "src": "S29",
+          "quote": "Conclusion After leptospirosis ARF, renal function recovery is fast and complete after 6 months, except for urinary concentration capacity."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Jaundice (yellowing of the skin and eyes) can occur.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The clinical manifestations of leptospirosis range from flu-like illness to acute kidney failure (AKF), pneumonia, jaundice, pulmonary hemorrhages, etc."
+        },
+        {
+          "src": "S1",
+          "quote": "Jaundice: Occasional (29-5%)."
+        }
+      ],
+      "part": "General",
+      "name": "Jaundice"
+    },
+    {
+      "text": "The lungs can be affected by pneumonia and pulmonary hemorrhage (bleeding in the lungs). In one study, pulmonary hemorrhage was the most common cause of death.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The clinical manifestations of leptospirosis range from flu-like illness to acute kidney failure (AKF), pneumonia, jaundice, pulmonary hemorrhages, etc."
+        },
+        {
+          "src": "S25",
+          "quote": "The causes of death included: a) pulmonary hemorrhage in eight (47.1%) patients; b) complicated acute renal failure in three (17.6%) patients; c) multiple organ failure in three (17.6%) patients; d) acute respiratory distress syndrome in two (11.8%) patients, and e) irreversible shock in one (5.9%) patient."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "The eyes can be affected, with symptoms such as conjunctival hyperemia (red eyes) and, rarely, uveitis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Conjunctival hyperemia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Uveitis: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often difficult because the early symptoms are non-specific. Confirmation relies on biological tests, which may not be available in all settings.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Early diagnosis remains a challenge due to a lack of clinical suspicion among physicians, its non-specific symptoms and a limited availability of rapid point-of-care diagnostic tests."
+        },
+        {
+          "src": "S4",
+          "quote": "Confirmation of leptospirosis relies on biological diagnosis, which unfortunately uses tricky methods seldom available."
+        }
+      ]
+    },
+    {
+      "text": "Tests that look for the germ directly include growing it in a lab, looking at tissue under a microscope, and tests that copy its genetic material. Tests that look for the body's response include the microscopic agglutination test and the enzyme-linked immunosorbent assay.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Methods of direct detection of Leptospira spp. include culture, histopathology and immunostaining of tissues or clinical specimens, and nucleic acid amplification tests (NAATs). Indirect serologic methods to detect leptospiral antibodies include the microscopic agglutination test (MAT), the enzyme-linked immunosorbent assay (ELISA), and lateral flow methods."
+        }
+      ]
+    },
+    {
+      "text": "We need quick tests that can be done right next to the patient. These are needed to treat sudden illness and stop outbreaks. New methods are also needed. These include loop-mediated isothermal amplification and CRISPR-based tests.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Rapid diagnostics that can be applied at the point-of-care; NAAT and lateral flow serologic tests are essential for management of acute infection and control of outbreaks."
+        },
+        {
+          "src": "S5",
+          "quote": "Novel approaches are needed, such as loop mediated isothermal amplification (LAMP) and clustered regularly interspaced short palindromic repeats (CRISPR)-based approaches to leptospiral nucleic acid detection."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Leptospirosis can be mistaken for influenza, dengue fever, and other acute febrile illnesses because its early symptoms (fever, headache, myalgia) are very similar.",
+      "evidence": [
+        {
+          "src": "S33",
+          "quote": "Its nonspecific onset-fever, headache, myalgia-mimics influenza, dengue, and other acute febrile illnesses, making diagnosis difficult."
+        },
+        {
+          "src": "S37",
+          "quote": "These symptoms are very similar to those observed in influenza, dengue fever and other acute febrile illnesses, making diagnosis very difficult."
+        }
+      ],
+      "name": "Influenza, dengue fever, and other acute febrile illnesses"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Doxycycline is an effective antibiotic for treating leptospirosis. It has been shown to reduce the duration of illness and prevent the shedding of bacteria in the urine. It is also used for chemoprophylaxis.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Doxycycline reduced the duration of illness by 2 days and favorably affected fever, malaise, headache, and myalgias. Treatment prevented leptospiruria and had no adverse effects. Doxycycline is effective in therapy for patients with leptospirosis."
+        },
+        {
+          "src": "S19",
+          "quote": "This study demonstrated the value of doxycycline as a prophylactic drug against leptospirosis."
+        }
+      ],
+      "name": "Doxycycline",
+      "use": "Treatment and prophylaxis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Penicillin is used to treat severe leptospirosis, although its effect on clinical outcome in icteric leptospirosis is less clear.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Intravenous penicillin should be given to patients with severe leptospirosis, even if therapy can be begun only late in the course of their disease."
+        },
+        {
+          "src": "S27",
+          "quote": "We conclude that penicillin has little effect on clinical outcome in icteric leptospirosis."
+        }
+      ],
+      "name": "Penicillin",
+      "use": "Treatment of severe leptospirosis",
+      "watch": "Little effect on clinical outcome in icteric leptospirosis.",
+      "standing": "In use"
+    },
+    {
+      "text": "Ceftriaxone is an alternative antibiotic for treating severe leptospirosis. It has been shown to be equally effective as penicillin, with the added benefit of once-daily administration.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "Ceftriaxone and sodium penicillin G were equally effective for the treatment of severe leptospirosis. Once-daily administration and the extended spectrum of ceftriaxone against bacteria provide additional benefits over intravenous penicillin."
+        }
+      ],
+      "name": "Ceftriaxone",
+      "use": "Treatment of severe leptospirosis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Azithromycin is another antibiotic option for treating leptospirosis. It was found to be not inferior to doxycycline in efficacy and was better tolerated, though it is more expensive and less readily available.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "The efficacy of azithromycin was not inferior to that of doxycycline for the treatment of both leptospirosis and scrub typhus, with comparable fever clearance times in the two treatment arms."
+        },
+        {
+          "src": "S22",
+          "quote": "Azithromycin was better tolerated than doxycycline but is more expensive and less readily available."
+        }
+      ],
+      "name": "Azithromycin",
+      "use": "Treatment of leptospirosis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Vax-SPIRAL is a vaccine for leptospirosis. A trial found it safe and effective. It stopped 78.1% of people from getting sick.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "The efficacy of the vax-SPIRAL vaccine was 78.1% (95% confidence interval (CI): 59.2% to 88.3%), and the relative risk of becoming ill with leptospirosis after receiving the leptospirosis vaccine was 0.22 (95% CI: 0.12 to 0.41)."
+        },
+        {
+          "src": "S30",
+          "quote": "Conclusion The vax-SPIRAL vaccine proved to be safe and efficacious for leptospirosis control. The vaccine is recommended for use in preventing this disease among groups at risk of contracting it."
+        }
+      ],
+      "name": "Vax-SPIRAL",
+      "use": "Prevention",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Leptospirosis is not an inherited condition. It is an infection acquired from the environment, through contact with urine that has contaminated the environment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S16",
+          "quote": "Transmission occurs when chronically infected animals excrete live bacteria in their urine, contaminating the environment."
+        }
+      ],
+      "q": "Is leptospirosis inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People at higher risk of leptospirosis include healthcare professionals, animal caretakers, farmers, agricultural workers, fishermen, and those involved in rescue operations in flood-affected areas.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Every individual has a risk of getting infected as domestic and wild animals carry leptospires; the at-risk population varies from the healthcare professionals, animal caretakers, farmers and agricultural workers, fishermen, rodent catchers, water sports people, National Disaster Response Force (NDRF) personnel, people who volunteer rescue operations in flood-affected areas, sanitary workers, sewage workers, etc."
+        }
+      ],
+      "title": "Occupational and environmental risk"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is penicillin effective for icteric leptospirosis?",
+      "a": {
+        "text": "One study concluded that penicillin has little effect on clinical outcome in icteric leptospirosis.",
+        "evidence": [
+          {
+            "src": "S27",
+            "quote": "We conclude that penicillin has little effect on clinical outcome in icteric leptospirosis."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another study found that people with severe leptospirosis should get penicillin through a drip into a vein, even if treatment starts late in the illness.",
+        "evidence": [
+          {
+            "src": "S18",
+            "quote": "Intravenous penicillin should be given to patients with severe leptospirosis, even if therapy can be begun only late in the course of their disease."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm leptospirosis in my case?",
+        "How likely is it that my symptoms are caused by leptospirosis?",
+        "What other illnesses could be causing these symptoms?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Which antibiotic is best for my condition?",
+        "How long will I need to take the medication?",
+        "What side effects should I watch for?"
+      ]
+    },
+    {
+      "when": "Prevention",
+      "qs": [
+        "How can I protect myself and my family from leptospirosis?",
+        "Is there a vaccine available for us?",
+        "What should I do if I have been exposed to contaminated water?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The basic biology and virulence factors of leptospires remain poorly characterized. There are unknowns about the pathogen in the environment that are important for future study.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "However, the basic biology and virulence factors of leptospires remain poorly characterized."
+        },
+        {
+          "src": "S15",
+          "quote": "this paper reviews the current understanding of the pathogen in the environment and highlights the unknowns that are most important for future study."
+        }
+      ]
+    },
+    {
+      "text": "It is not known what part cats play in spreading leptospirosis. Clinical presentation of the disease is rare in cats.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Clinical presentation of this disease in cats is rare and it is not known what role cats have in the transmission of leptospirosis."
+        }
+      ]
+    }
+  ]
+}

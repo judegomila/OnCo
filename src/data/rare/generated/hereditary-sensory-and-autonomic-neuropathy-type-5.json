@@ -1,0 +1,497 @@
+{
+  "orpha": "64752",
+  "slug": "hereditary-sensory-and-autonomic-neuropathy-type-5",
+  "name": "Hereditary sensory and autonomic neuropathy type 5",
+  "synonyms": [
+    "CIP",
+    "Congenital insensitivity to pain and thermal analgesia",
+    "HSAN5",
+    "Hereditary sensory and autonomic neuropathy type V"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:64752",
+      "url": "https://www.orpha.net/en/disease/detail/64752",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Elhennawy 2017: Oral manifestations, dental management, and a rare homozygous mutation of the PRDM12 gene in a boy with hereditary sensory and autonomic neuropathy type VIII: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s13256-017-1387-z",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Higeta 2022: Pregnancy in hereditary sensory and autonomic neuropathy type V: A case report and literature review",
+      "url": "https://doi.org/10.1016/j.tjog.2021.11.019",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Kuhn 2008: Treatment of life-threatening self-injurious behavior secondary to hereditary sensory and autonomic neuropathy type II: a controlled case study",
+      "url": "https://doi.org/10.1177/0883073807309236",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Hereditary sensory and autonomic neuropathy type 5 is a rare inherited nerve condition that starts in infancy. It causes a reduced ability to feel pain and temperature, which can lead to unnoticed injuries and poor wound healing.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Hereditary sensory and autonomic neuropathy type 5. ORPHA:64752. Also called: CIP; Congenital insensitivity to pain and thermal analgesia; HSAN5; Hereditary sensory and autonomic neuropathy type V."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy, Neonatal."
+      },
+      {
+        "src": "S1",
+        "quote": "Pain insensitivity: Frequent (79-30%). Decreased number of small peripheral myelinated nerve fibers: Frequent (79-30%). Impaired temperature sensition: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Poor wound healing: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Painless fractures due to injury: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hereditary sensory and autonomic neuropathy type 5 (HSAN5) is an autosomal recessive condition caused by changes in the NGF or NTRK1 genes. It is characterized by a reduced ability to feel pain and temperature, which leads to a high risk of unnoticed injuries and poor wound healing.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: NGF, NTRK1."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Pain insensitivity: Frequent (79-30%). Decreased number of small peripheral myelinated nerve fibers: Frequent (79-30%). Impaired temperature sensition: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Poor wound healing: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Painless fractures due to injury: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is extremely rare, with a point prevalence of less than 1 in 1,000,000 in both Europe and Japan. Clinical features frequently include abnormalities of the teeth and gums, a flattened cheekbone area, deeply set eyes, and a reduced ability to sweat.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: &lt;1 / 1 000 000. Point prevalence, Japan: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the dentition: Frequent (79-30%). Abnormality of the gingiva: Frequent (79-30%). Malar flattening: Frequent (79-30%). Deeply set eye: Frequent (79-30%). Anhidrosis: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Because people with HSAN5 cannot feel pain, they are at risk for severe self-injury, particularly to the mouth and teeth, which can lead to early tooth loss and dental infections. Mild intellectual disability is also a frequent feature of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the dentition: Frequent (79-30%). Abnormality of the gingiva: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, mild: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Insensitivity to pain leads to severe oral mutilations, such as tooth luxation, severe dental attrition, premature tooth loss, bite wounds, and ulcerations."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is challenging due to the rarity of the disease and its similarity to other conditions that cause self-injury. It is usually confirmed through a combination of clinical presentation, genetic analysis, and specialized nerve tests.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis of HSAN is challenging due to its rarity, similarity in clinical presentation to other auto-aggression or self-mutilation diseases, and lack of simple diagnostic tests."
+        },
+        {
+          "src": "S2",
+          "quote": "It is mainly confirmed by the clinical presentation, genetic analysis, pharmacological tests, and neuropathological examinations."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: &lt;1 / 1 000 000. Point prevalence, Japan: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or at birth"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: NGF, NTRK1."
+        }
+      ],
+      "value": "NGF and NTRK1"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Decreased number of small peripheral myelinated nerve fibers: Frequent (79-30%).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: NGF, NTRK1."
+        },
+        {
+          "src": "S1",
+          "quote": "Decreased number of small peripheral myelinated nerve fibers: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "People with this condition often cannot feel pain or changes in temperature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pain insensitivity: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Impaired temperature sensition: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Without the warning of pain, the person may injure themselves, such as breaking a bone or biting their mouth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Painless fractures due to injury: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Insensitivity to pain leads to severe oral mutilations, such as tooth luxation, severe dental attrition, premature tooth loss, bite wounds, and ulcerations."
+        }
+      ]
+    },
+    {
+      "text": "Poor wound healing and problems with the teeth and gums are frequent in this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Poor wound healing: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the dentition: Frequent (79-30%). Abnormality of the gingiva: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present from birth or early infancy, with a reduced ability to feel pain and temperature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Pain insensitivity: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Impaired temperature sensition: Frequent (79-30%)."
+        }
+      ],
+      "age": "Birth to infancy",
+      "title": "Early signs"
+    },
+    {
+      "text": "As teeth come in, the person may start to injure their mouth and teeth, leading to early tooth loss and dental problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Oral manifestations of HSAN are important, since they are one of the first complaints presented by affected patients. They can be detected early in life, starting with the eruption of the primary dentition."
+        },
+        {
+          "src": "S2",
+          "quote": "Insensitivity to pain leads to severe oral mutilations, such as tooth luxation, severe dental attrition, premature tooth loss, bite wounds, and ulcerations."
+        }
+      ],
+      "age": "Teething years",
+      "title": "Dental and oral issues"
+    }
+  ],
+  "body": [
+    {
+      "text": "The nerves that carry pain and temperature signals are reduced or not working, which is a frequent feature of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Decreased number of small peripheral myelinated nerve fibers: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pain insensitivity: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Impaired temperature sensition: Frequent (79-30%)."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nerve damage"
+    },
+    {
+      "text": "People with this condition often have problems with their teeth and gums, including early tooth loss and damage from biting.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the dentition: Frequent (79-30%). Abnormality of the gingiva: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Insensitivity to pain leads to severe oral mutilations, such as tooth luxation, severe dental attrition, premature tooth loss, bite wounds, and ulcerations."
+        }
+      ],
+      "part": "Mouth and teeth",
+      "name": "Dental and gum problems"
+    },
+    {
+      "text": "The person may have a flattened cheekbone area and deeply set eyes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Malar flattening: Frequent (79-30%). Deeply set eye: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Facial features"
+    },
+    {
+      "text": "The body may not sweat as much as usual.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Anhidrosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Reduced sweating"
+    },
+    {
+      "text": "Injuries to the bones can happen without pain, leading to fractures.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Painless fractures due to injury: Frequent (79-30%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bone injuries"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis can be difficult because the condition is rare and can look like other conditions that cause self-injury. It is usually confirmed by looking at the person's symptoms, doing genetic tests, and performing specialized nerve tests.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis of HSAN is challenging due to its rarity, similarity in clinical presentation to other auto-aggression or self-mutilation diseases, and lack of simple diagnostic tests."
+        },
+        {
+          "src": "S2",
+          "quote": "It is mainly confirmed by the clinical presentation, genetic analysis, pharmacological tests, and neuropathological examinations."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "HSAN5 can be mistaken for other conditions that cause self-injury, such as Smith-Magenis syndrome or Lesch-Nyhan syndrome. These can be told apart by genetic tests and looking for other specific symptoms, like movement problems in Lesch-Nyhan syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The following differential diagnoses of auto-aggression syndromes were suspected: congenital insensitivity to pain and anhidrosis (CIPA), Smith–Magenis syndrome, Lesch–Nyhan syndrome, or pantothenate kinase-associated neurodegeneration (PKAN)."
+        },
+        {
+          "src": "S2",
+          "quote": "As for Lesch–Nyhan syndrome, patients have dystonia and ballism, which were not symptoms of our patient."
+        }
+      ],
+      "name": "Other self-injury conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Management involves the work of specialized medical and dental teams. Psychological support from parents is necessary to help the child understand their condition and prevent further injuries.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Interdisciplinary work of specialized medical and dental teams and development of a standardized treatment protocols are essential for the management of the disease."
+        },
+        {
+          "src": "S2",
+          "quote": "The parents of patients with HSAN play a crucial role in the management of the condition, since their psychological support is necessary to help the child understand his or her condition and prevent further injuries."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To manage symptoms and prevent injuries",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Dental care is a key part of management. This can include regular cleanings, protecting the teeth from damage, and sometimes using mouthguards or other devices to prevent self-injury.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nowadays, there are many dental treatment options for the prevention of self-mutilating behavior, varying from the elimination of sharp tooth surfaces by grinding or restoring them with resin composite, to the use of intraoral appliances such as mouthguards."
+        },
+        {
+          "src": "S2",
+          "quote": "Professional dental cleaning, behavioral management, and routine check-up appointments were the cornerstones of our treatment plan."
+        }
+      ],
+      "name": "Dental management",
+      "use": "To prevent and treat dental problems",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Behavioral therapy can be used to help reduce self-injurious behavior. One study of a person with a related condition showed that a type of therapy called habit reversal treatment could significantly reduce the frequency of self-injury.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "A simplified version of a habit reversal treatment was used, consisting of awareness training, self-monitoring, competing responses, and social support."
+        },
+        {
+          "src": "S19",
+          "quote": "Treatment resulted in a 98% reduction in the rate of self-injurious behavior relative to pretreatment baseline rates."
+        }
+      ],
+      "name": "Behavioral therapy",
+      "use": "To reduce self-injurious behavior",
+      "watch": "Evidence is from a single case study of a person with a related condition.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is this condition passed down in the family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy can be managed with the help of a multidisciplinary team. In one case, a person with this condition had a successful pregnancy and delivery by cesarean section.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "A multidisciplinary team including her decided to undergo cesarean section due to her short stature and the risk of an emergency in normal delivery."
+        },
+        {
+          "src": "S10",
+          "quote": "She successfully gave birth at 38 weeks of gestation by cesarean section under general anesthesia following an uneventful pregnancy course."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "People with this condition may have mild intellectual disability. Psychological support is important to help them understand their condition and prevent further injuries.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, mild: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "The parents of patients with HSAN play a crucial role in the management of the condition, since their psychological support is necessary to help the child understand his or her condition and prevent further injuries."
+        }
+      ],
+      "title": "Mental health and learning"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What are the main signs we should look for at home?",
+        "How often should we see a dentist and a doctor?",
+        "What kind of genetic tests can confirm the diagnosis?"
+      ]
+    },
+    {
+      "when": "When managing daily life",
+      "qs": [
+        "What can we do to protect our child's teeth and skin?",
+        "How can we help our child understand that they cannot feel pain?",
+        "What should we do if we notice a wound that is not healing?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the chances of our other children having this condition?",
+        "Are there any new treatments being researched for this condition?",
+        "Who can we contact for support and advice?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There are many gaps in the knowledge about how to best manage this condition, and more research is needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There are many knowledge gaps concerning the management of patients with hereditary sensory and autonomic neuropathy-VIII, therefore more research on an international basis is needed."
+        }
+      ]
+    }
+  ]
+}

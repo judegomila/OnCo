@@ -1,0 +1,325 @@
+{
+  "orpha": "1988",
+  "slug": "femoral-facial-syndrome",
+  "name": "Femoral-facial syndrome",
+  "synonyms": [
+    "FFS",
+    "FHUFS",
+    "Femoral hypoplasia-unusual facies syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1988",
+      "url": "https://www.orpha.net/en/disease/detail/1988",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Iohom 2002: Airway management in a baby with femoral hypoplasia-unusual facies syndrome",
+      "url": "https://doi.org/10.1046/j.1460-9592.2002.00846.x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Pang 2023: Pre-Epiglottic Baton Plate in the Management of Upper Airway Obstruction in an Infant with Femoral Facial Syndrome: A Case Report",
+      "url": "https://doi.org/10.1177/10556656211059705",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Lacarrubba-Flores 2018: Femoral-facial syndrome: A review of the literature and 14 additional patients including a monozygotic discordant twin pair",
+      "url": "https://doi.org/10.1002/ajmg.a.40425",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Femoral-facial syndrome is a rare condition present from birth. It causes short or missing thigh bones and a distinctive face, often with a cleft palate and a small lower jaw.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Femoral-facial syndrome (FFS, OMIM 134780), also known as femoral hypoplasia-unusual face syndrome, is a rare sporadic syndrome associated with maternal diabetes, and comprising femoral hypoplasia/agenesis and a distinct facies characterized by micrognathia, cleft palate, and other minor dysmorphisms."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Antenatal, Neonatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Other findings can include clubfoot, hip problems, and short stature. Some other findings may be part of the syndrome or may occur because of maternal diabetes, which is a common risk factor.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clubfoot (55.9%) was commonly observed. Other observed findings may be part of FFS or may be simply concurrent anomalies since maternal diabetes is a common risk factor."
+        },
+        {
+          "src": "S1",
+          "quote": "Hip dysplasia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Talipes equinovarus: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short stature: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Airway problems can occur because of the small lower jaw. In one case, a baby needed a special tube placed through a mask to open the airway because standard methods failed. In another, a small plate was placed in the airway to help a child breathe.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We report the successful fibreoptic intubation through a laryngeal mask airway (LMA) while maintaining spontaneous respiration in an anaesthetized 3-month-old female infant with femoral hypoplasia-unusual facies syndrome, in whom direct laryngoscopy and intubation proved impossible."
+        },
+        {
+          "src": "S3",
+          "quote": "The pre-epiglottic baton plate can be a simple, non-invasive and effective tool for the clinical management of syndromic patients with mild-to-moderate upper airway obstruction due to micrognathia."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Thigh bones",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Femoral involvement was most frequently hypoplasia, observed in 91.2% of patients"
+        }
+      ],
+      "value": "Short in 91.2%"
+    },
+    {
+      "text": "Face",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the typical facies was characterized by micrognathia (97%), cleft palate (61.8%)"
+        }
+      ],
+      "value": "Small jaw and cleft palate"
+    },
+    {
+      "text": "Pregnancy link",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "While maternal diabetes was the only common feature observed during pregnancy (50.8%)"
+        }
+      ],
+      "value": "Maternal diabetes in 50.8%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A review found no evidence for a single gene cause, so the condition is not passed from parent to child in a simple way. Maternal diabetes is often present during pregnancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "While maternal diabetes was the only common feature observed during pregnancy (50.8%), no evidence for a monogenic basis was found."
+        }
+      ]
+    },
+    {
+      "text": "The thigh bones are often short or absent, and the face has a small lower jaw and other features.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Femoral involvement was most frequently hypoplasia, observed in 91.2% of patients, and the typical facies was characterized by micrognathia (97%), cleft palate (61.8%)"
+        }
+      ]
+    },
+    {
+      "text": "The small lower jaw can make it hard to breathe.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The pre-epiglottic baton plate can be a simple, non-invasive and effective tool for the clinical management of syndromic patients with mild-to-moderate upper airway obstruction due to micrognathia."
+        }
+      ]
+    },
+    {
+      "text": "Other parts of the body, such as the hips and feet, may also be affected, and short stature is frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hip dysplasia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Talipes equinovarus: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short stature: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In one child, airway support was needed in the first year because the small lower jaw blocked the airway.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We present the case of a ten-month old infant with FFS who had retroglossal obstruction and who was treated with a pre-epiglottic baton plate."
+        },
+        {
+          "src": "S3",
+          "quote": "The pre-epiglottic baton plate can be a simple, non-invasive and effective tool for the clinical management of syndromic patients with mild-to-moderate upper airway obstruction due to micrognathia."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "Thigh bones are often short or missing. Hips may not form correctly, and feet may be turned in.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Femoral involvement was most frequently hypoplasia, observed in 91.2% of patients"
+        },
+        {
+          "src": "S1",
+          "quote": "Hip dysplasia: Frequent (79-30%). Talipes equinovarus: Frequent (79-30%)."
+        }
+      ],
+      "part": "Legs and hips",
+      "name": "Legs and hips"
+    },
+    {
+      "text": "The face has a small lower jaw, a cleft palate, a short nose, a long area between the nose and upper lip, and a thin upper lip. Ears may be low-set.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the typical facies was characterized by micrognathia (97%), cleft palate (61.8%), and minor dysmorphisms (frontal bossing 63.6%, short nose 91.7%, long philtrum 94.9%, and thin upper lip 92.3%)"
+        },
+        {
+          "src": "S1",
+          "quote": "Low-set ears: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "The airway can be narrow because of the small lower jaw, which can make breathing difficult.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The pre-epiglottic baton plate can be a simple, non-invasive and effective tool for the clinical management of syndromic patients with mild-to-moderate upper airway obstruction due to micrognathia."
+        }
+      ],
+      "part": "Airway",
+      "name": "Airway"
+    },
+    {
+      "text": "The spine may have problems with how the bones divide, and the ribs may be shaped unusually. The heart and kidneys can also be affected, though this may be related to maternal diabetes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Vertebral segmentation defect: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal rib morphology: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal cardiovascular system morphology: Occasional (29-5%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Other observed findings may be part of FFS or may be simply concurrent anomalies since maternal diabetes is a common risk factor."
+        }
+      ],
+      "part": "Spine, ribs, heart, kidneys",
+      "name": "Spine, ribs, heart, kidneys"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is not inherited in a simple pattern. A review found no evidence for a single gene cause, and a pair of identical twins where only one was affected supports this. Maternal diabetes is often present during pregnancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "While maternal diabetes was the only common feature observed during pregnancy (50.8%), no evidence for a monogenic basis was found. Moreover, a monozygotic discordant twin pair was described reinforcing the absence of a major genetic factor associated with FFS."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Growth can be affected by short stature, and hip problems are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hip dysplasia: Frequent (79-30%)."
+        }
+      ],
+      "title": "Movement and growth"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What tests confirmed the diagnosis?",
+        "Could any other condition explain the features?",
+        "What does the diagnosis mean for my child's future?"
+      ]
+    },
+    {
+      "when": "About care",
+      "qs": [
+        "What should we watch for with breathing and feeding?",
+        "What surgeries or treatments are likely, and when?",
+        "Who on the team looks after the airway, the cleft, and the legs?"
+      ]
+    },
+    {
+      "when": "About the family",
+      "qs": [
+        "Could this happen again in another pregnancy?",
+        "Should we have genetic counselling?",
+        "What support is available for us as a family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "A review found no evidence for a single gene cause. Maternal diabetes was the only common feature observed during pregnancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "While maternal diabetes was the only common feature observed during pregnancy (50.8%), no evidence for a monogenic basis was found."
+        }
+      ]
+    }
+  ]
+}

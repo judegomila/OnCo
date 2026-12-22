@@ -1,0 +1,353 @@
+{
+  "orpha": "263479",
+  "slug": "fuchs-heterochromic-iridocyclitis",
+  "name": "Fuchs heterochromic iridocyclitis",
+  "synonyms": [
+    "FHI"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:263479",
+      "url": "https://www.orpha.net/en/disease/detail/263479",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "You 2013: Surgical management of secondary glaucoma in Fuchs' heterochromic iridocyclitis",
+      "url": "https://doi.org/10.1007/s00417-013-2312-9",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Soheilian 1997: Surgical management of cataract and posterior chamber intraocular lens implantation in Fuchs' heterochromic iridocyclitis",
+      "url": "https://doi.org/10.1023/a:1026490902566",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Toniolo 2017: Risk Factors for Glaucoma in a Cohort of Patients with Fuchs Heterochromic Iridocyclitis",
+      "url": "https://doi.org/10.1080/09273948.2016.1199712",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Bhargava 2016: Phacoemulsification Versus Manual Small Incision Cataract Surgery in Patients With Fuchs Heterochromic Iridocyclitis",
+      "url": "https://doi.org/10.1097/apo.0000000000000191",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Esfandiari 2018: Fuchs heterochromic iridocyclitis-associated glaucoma: a retrospective comparison of primary Ahmed glaucoma valve implantation and trabeculectomy with mitomycin C",
+      "url": "https://doi.org/10.12688/f1000research.15244.2",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Fuchs heterochromic iridocyclitis is an eye condition that starts in adulthood. It can cause the two eyes to look different colours, clouding of the lens, and glaucoma.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Fuchs heterochromic iridocyclitis. ORPHA:263479. Also called: FHI.\nAge of onset: Adult."
+      },
+      {
+        "src": "S1",
+        "quote": "Heterochromia iridis: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Cataract: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Glaucoma: Occasional (29-5%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Fuchs heterochromic iridocyclitis (FHI) is an eye condition that starts in adulthood. It can cause a difference in eye colour between the two eyes, clouding of the lens, and glaucoma.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fuchs heterochromic iridocyclitis. ORPHA:263479. Also called: FHI.\nAge of onset: Adult."
+        },
+        {
+          "src": "S1",
+          "quote": "Heterochromia iridis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cataract: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Glaucoma: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "The most common signs include iris atrophy, keratic precipitates on the cornea, inflammatory cells in the anterior chamber, and vitreous floaters. Cataracts and blurred vision are also frequent. Glaucoma occurs in a smaller proportion of patients.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Iris atrophy: Very frequent (99-80%). Corneal keratic precipitates: Very frequent (99-80%). Anterior chamber inflammatory cells: Very frequent (99-80%). Vitreous floaters: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cataract: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Blurred vision: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Glaucoma: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "A study of 88 patients with Fuchs heterochromic iridocyclitis found that 26% had ocular hypertension or glaucoma at presentation, and this rose to 39% by four years. Risk factors for developing glaucoma include being aged 50 or over and having a cataract at the time of diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Retrospective analysis of 88 patients with FHC."
+        },
+        {
+          "src": "S5",
+          "quote": "At presentation with FHC, 52% of patients had a cataract and 26% of patients had ocular hypertension/glaucoma. The estimated percentage of patients with a cataract or ocular hypertension/glaucoma by 4 years after presentation was 71% (CI: 58-81%) and 39% (CI: 28-51%), respectively."
+        },
+        {
+          "src": "S5",
+          "quote": "Patients aged ≥50 years had significantly greater risk of developing glaucoma (p = 0.0065). After adjusting for age-group, having a cataract at presentation was associated with increased risk of glaucoma (p = 0.032)."
+        }
+      ]
+    },
+    {
+      "text": "Trabeculectomy with mitomycin C is a moderately effective procedure for glaucoma. In some cases, an Ahmed glaucoma valve may offer a higher success rate than trabeculectomy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Trabeculectomy with MMC is a moderately effective procedure for patients with secondary glaucoma."
+        },
+        {
+          "src": "S7",
+          "quote": "Primary AGV had a higher success rate than trabeculectomy, with patients also needing fewer medications for the management of FHIC-associated glaucoma."
+        }
+      ]
+    },
+    {
+      "text": "Cataract surgery is well tolerated in people with FHI. Both phacoemulsification and manual small incision cataract surgery have been shown to achieve good visual outcomes with low complication rates. A vitrectomy may be performed at the same time to improve vision.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Implantation of a posterior chamber intraocular lens can be well tolerated in patients with Fuchs' heterochromic iridocyclitis. Vitrectomy, whenever indicated in addition to cataract extraction, improves visual rehabilitation."
+        },
+        {
+          "src": "S6",
+          "quote": "Both techniques achieved good visual outcomes with low rates of complications."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "value": "Adult"
+    },
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Risk of developing ocular hypertension or glaucoma by 4 years",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The estimated percentage of patients with a cataract or ocular hypertension/glaucoma by 4 years after presentation was 71% (CI: 58-81%) and 39% (CI: 28-51%), respectively."
+        }
+      ],
+      "value": "39%"
+    },
+    {
+      "text": "Very frequent sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Iris atrophy: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Iris atrophy"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This inflammation can cause the iris to thin and change colour, making the two eyes look different.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Iris atrophy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Heterochromia iridis: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the inflammation can lead to a clouding of the lens (cataract) and blurred vision.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cataract: Frequent (79-30%). Blurred vision: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition starts in adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adult",
+      "title": "Onset"
+    },
+    {
+      "text": "By four years after diagnosis, about 39% of people may have developed raised eye pressure or glaucoma.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The estimated percentage of patients with a cataract or ocular hypertension/glaucoma by 4 years after presentation was 71% (CI: 58-81%) and 39% (CI: 28-51%), respectively."
+        }
+      ],
+      "age": "4 years after presentation",
+      "title": "Glaucoma risk"
+    }
+  ],
+  "body": [
+    {
+      "text": "Inflammation of the iris and ciliary body, which can lead to a difference in eye colour, clouding of the lens, and raised eye pressure.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Iris atrophy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Heterochromia iridis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cataract: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Glaucoma: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eye",
+      "name": "Fuchs heterochromic iridocyclitis"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is identified by examining the eye for signs of inflammation, such as keratic precipitates on the cornea, inflammatory cells in the anterior chamber, and vitreous floaters. A difference in eye colour is a common but not universal sign.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Corneal keratic precipitates: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anterior chamber inflammatory cells: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Vitreous floaters: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Heterochromia iridis: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "An Ahmed glaucoma valve is another surgical option for glaucoma. It had a higher success rate than trabeculectomy and patients needed fewer medications.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Primary AGV had a higher success rate than trabeculectomy, with patients also needing fewer medications for the management of FHIC-associated glaucoma."
+        }
+      ],
+      "name": "Ahmed glaucoma valve",
+      "use": "To lower eye pressure in glaucoma",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cataract surgery, such as phacoemulsification or manual small incision cataract surgery, is well tolerated and can improve vision. A vitrectomy may be done at the same time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Implantation of a posterior chamber intraocular lens can be well tolerated in patients with Fuchs' heterochromic iridocyclitis. Vitrectomy, whenever indicated in addition to cataract extraction, improves visual rehabilitation."
+        },
+        {
+          "src": "S6",
+          "quote": "Both techniques achieved good visual outcomes with low rates of complications."
+        }
+      ],
+      "name": "Cataract surgery",
+      "use": "To treat a clouded lens and improve vision",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What are the chances of me developing glaucoma?",
+        "How often will I need to have my eye pressure checked?",
+        "What are the signs that my condition is getting worse?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "Which type of surgery is best for my eyes?",
+        "What are the risks of the surgery?",
+        "What will my recovery be like?"
+      ]
+    },
+    {
+      "when": "During follow-up",
+      "qs": [
+        "Are my eye drops working well enough?",
+        "Do I need any changes to my treatment?",
+        "What should I do if my vision changes suddenly?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

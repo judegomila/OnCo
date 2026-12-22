@@ -1,0 +1,251 @@
+{
+  "orpha": "1926",
+  "slug": "diabetic-embryopathy",
+  "name": "Diabetic embryopathy",
+  "synonyms": [
+    "Diabetes-induced teratogenicity"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1926",
+      "url": "https://www.orpha.net/en/disease/detail/1926",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Dong 2016: New development of the yolk sac theory in diabetic embryopathy: molecular mechanism and link to structural birth defects",
+      "url": "https://doi.org/10.1016/j.ajog.2015.09.082",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Eriksson 2016: The status of diabetic embryopathy",
+      "url": "https://doi.org/10.3109/03009734.2016.1165317",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Schoenfeld 1995: Yolk sac concentration of prostaglandin E2 in diabetic pregnancy: further clues to the etiology of diabetic embryopathy",
+      "url": "https://doi.org/10.1016/0090-6980(95)00084-4",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Diabetic embryopathy is a group of birth defects that can occur when a baby develops in a mother with type 1 or type 2 diabetes. It can affect the heart and spine.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Both type 1 and type 2 diabetic pregnancy carry a significant risk for fetal maldevelopment, and the precise reasons for the diabetes-induced teratogenicity are not clearly identified."
+      },
+      {
+        "src": "S1",
+        "quote": "Signs and how often they occur: Abnormal aortic morphology: Very frequent (99-80%). Vertebral segmentation defect: Very frequent (99-80%). Abnormality of the pulmonary artery: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Diabetic embryopathy refers to structural birth defects. Both type 1 and type 2 diabetes in the mother are linked to these defects, with malformation rates estimated at around 5% to 6% in large studies.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Both type 1 and type 2 diabetic pregnancy carry a significant risk for fetal maldevelopment, and the precise reasons for the diabetes-induced teratogenicity are not clearly identified."
+        },
+        {
+          "src": "S3",
+          "quote": "In two recent large meta-studies it was found that the malformation rate in type 1 diabetic pregnancy did not differ from that of type 2 diabetic pregnancy, and both rates were estimated to be around 5%–6%."
+        }
+      ]
+    },
+    {
+      "text": "The yolk sac, which feeds the embryo in the very early stages, is particularly sensitive to high sugar levels. In one small study, the yolk sacs of women with diabetes had no detectable levels of prostaglandin E2, a chemical needed for normal development, while the yolk sacs of women without diabetes did.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The yolk sac vascular system is the first system to develop during embryogenesis; therefore, it is the most sensitive to hyperglycemia."
+        },
+        {
+          "src": "S4",
+          "quote": "The mean prostaglandin E2 level in normal controls was 3605 pg/mL, and was undetected in all of the yolk sacs aspirated from diabetic women (P < 0.001)."
+        }
+      ]
+    },
+    {
+      "text": "Genetics also plays a part. Animal studies show that the genes of both the mother and the baby can influence whether a defect occurs. This means that not every baby exposed to diabetes will develop a birth defect.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These findings indicate that both the maternal and fetal genomes are involved in the etiology of diabetes-induced (skeletal) malformations in rodent diabetic pregnancy."
+        },
+        {
+          "src": "S3",
+          "quote": "The suggestion was that altered gene expression and increased variability of gene expression together constitute the molecular correlates for the incomplete phenotype penetrance in diabetic pregnancy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Risk of birth defects",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In two recent large meta-studies it was found that the malformation rate in type 1 diabetic pregnancy did not differ from that of type 2 diabetic pregnancy, and both rates were estimated to be around 5%–6%."
+        }
+      ],
+      "value": "5%, 6%"
+    },
+    {
+      "text": "Most common defects",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Abnormal aortic morphology: Very frequent (99-80%). Vertebral segmentation defect: Very frequent (99-80%). Abnormality of the pulmonary artery: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Heart and spine"
+    },
+    {
+      "text": "Cause",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The maternal teratogenic factors most often indicated are hyperglycemia and hyperketonemia."
+        }
+      ],
+      "value": "High blood sugar"
+    }
+  ],
+  "urgent": [],
+  "how": [],
+  "ages": [],
+  "body": [
+    {
+      "text": "Problems with the heart's structure, such as holes in the walls between the chambers or twisted blood vessels, are very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal cardiovascular system morphology: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ventricular septal defect: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tetralogy of Fallot: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Cardiovascular"
+    },
+    {
+      "text": "The bones of the spine may not form in the right way, and the tailbone can be underdeveloped.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Vertebral segmentation defect: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal sacrum morphology: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Spine and skeleton",
+      "name": "Musculoskeletal"
+    },
+    {
+      "text": "The brain can be smaller than usual, and the parts that connect the two halves of the brain may be missing or thin.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Aplasia/Hypoplasia of the corpus callosum: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Nervous system"
+    },
+    {
+      "text": "The kidneys may be small or missing, and the tubes that carry urine from the kidneys to the bladder can be duplicated.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal hypoplasia/aplasia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ureteral duplication: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Kidneys and bladder",
+      "name": "Urinary system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Diabetic embryopathy is not inherited in the usual way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Before pregnancy",
+      "qs": [
+        "What is the best target for my blood sugar levels before I try to conceive?",
+        "How often should I have my HbA1c checked while I am trying for a baby?",
+        "Are there any medicines I should stop or change before I get pregnant?"
+      ]
+    },
+    {
+      "when": "During pregnancy",
+      "qs": [
+        "What kind of scans will I have to check the baby's heart and spine?",
+        "How will my diabetes team work with my midwife and obstetrician?",
+        "What signs should I look for that might mean the baby is not growing well?"
+      ]
+    },
+    {
+      "when": "After birth",
+      "qs": [
+        "What tests will my baby need to check for any hidden problems?",
+        "Who will look after my baby if they have a heart or kidney problem?",
+        "How can I get support for my family while we adjust to caring for a baby with a birth defect?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact reason why high blood sugar causes birth defects is not fully known.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Both type 1 and type 2 diabetic pregnancy carry a significant risk for fetal maldevelopment, and the precise reasons for the diabetes-induced teratogenicity are not clearly identified."
+        }
+      ]
+    },
+    {
+      "text": "It is not known how common diabetic embryopathy is worldwide, as there is no reliable data on its point prevalence.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

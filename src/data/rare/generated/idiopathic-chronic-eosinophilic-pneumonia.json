@@ -1,0 +1,695 @@
+{
+  "orpha": "2902",
+  "slug": "idiopathic-chronic-eosinophilic-pneumonia",
+  "name": "Idiopathic chronic eosinophilic pneumonia",
+  "synonyms": [
+    "Chronic eosinophilic pneumonia"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2902",
+      "url": "https://www.orpha.net/en/disease/detail/2902",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Suzuki 2018: Long-term management and persistent impairment of pulmonary function in chronic eosinophilic pneumonia: A review of the previous literature",
+      "url": "https://doi.org/10.1016/j.alit.2017.12.004",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Crowe 2019: Chronic eosinophilic pneumonia: clinical perspectives",
+      "url": "https://doi.org/10.2147/tcrm.s157882",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Carbone 2024: Acute and chronic eosinophilic pneumonia: an overview",
+      "url": "https://doi.org/10.3389/fmed.2024.1355247",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Murillo 2024: Monoclonal antibodies in idiopathic chronic eosinophilic pneumonia: a scoping review",
+      "url": "https://doi.org/10.1186/s12890-024-02868-3",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Scelfo 2026: New perspectives in the treatment of chronic eosinophilic pneumonia in the era of targeted therapies",
+      "url": "https://doi.org/10.3389/fimmu.2026.1893402",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Previtero 2026: Fibrotic chronic eosinophilic pneumonia: from inflammation to fibrosis and therapeutic implications",
+      "url": "https://doi.org/10.1183/16000617.0076-2026",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Oyama 2015: Efficacy of short-term prednisolone treatment in patients with chronic eosinophilic pneumonia",
+      "url": "https://doi.org/10.1183/09031936.00199614",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Li 2026: Distinct clinical phenotypes and outcomes in pediatric chronic eosinophilic pneumonia: a 12- year retrospective cohort study",
+      "url": "https://doi.org/10.1007/s00431-026-07183-z",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Vernon-Elliot 2024: Critical deterioration of chronic eosinophilic pneumonia during pregnancy",
+      "url": "https://doi.org/10.1136/bcr-2023-259019",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Idiopathic chronic eosinophilic pneumonia is an inflammatory lung disease in which white blood cells called eosinophils build up in the lung. It causes cough, breathlessness and chest shadows that usually settle quickly with steroid tablets, but it can come back.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Chronic eosinophilic pneumonia (CEP) is an inflammatory disease characterized by accumulations of eosinophils in the lung with unknown etiology."
+      },
+      {
+        "src": "S4",
+        "quote": "Presenting symptoms include dyspnea, which is present in 60%–90% of patients, and cough, which is present in about 90% of patients."
+      },
+      {
+        "src": "S4",
+        "quote": "A hallmark feature for CEP seen on chest radiography is that of peripheral opacities, which are seen in almost all cases and are migratory in about a quarter of cases."
+      },
+      {
+        "src": "S4",
+        "quote": "CEP generally responds rapidly to treatment, which primarily consists of corticosteroid therapy, but relapses are common."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Idiopathic chronic eosinophilic pneumonia is an inflammatory lung disease of unknown cause. Eosinophils, a type of white blood cell, collect in the lung. It is the most common of the eosinophilic pneumonias in areas where parasitic infections are rare.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Chronic eosinophilic pneumonia (CEP) is an inflammatory disease characterized by accumulations of eosinophils in the lung with unknown etiology."
+        },
+        {
+          "src": "S4",
+          "quote": "it is, however, the most common of the eosinophilic pneumonias in nontropical areas where prevalence of parasitic infections is low."
+        }
+      ]
+    },
+    {
+      "text": "It affects people of all ages, though it is rare in children. Women are affected about twice as often as men, and the average age at diagnosis is around 45. Most people are non-smokers, and many have asthma or other allergic conditions.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S4",
+          "quote": "Although it may present in every age group, it is thought to be rare in children, and does have a 2:1 female predominance and a mean age of 45 years at time of diagnosis."
+        },
+        {
+          "src": "S4",
+          "quote": "Most patients are nonsmokers, and in fact it is thought that <10% diagnosed are smokers."
+        },
+        {
+          "src": "S4",
+          "quote": "As many as two-thirds of patients have a prior history of asthma and approximately half a history of atopy, ranging from eczema to nasal polyposis, to urticaria."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms develop gradually over weeks to months. Breathlessness and cough are the most common, with fever, weight loss and night sweats also possible. Blood tests usually show raised eosinophils, and chest scans show shadows, often at the edges of the lungs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the onset of CEP tends to be progressive or subacute, with symptoms developing over the course of several weeks to months before a diagnosis is made."
+        },
+        {
+          "src": "S4",
+          "quote": "Presenting symptoms include dyspnea, which is present in 60%–90% of patients, and cough, which is present in about 90% of patients."
+        },
+        {
+          "src": "S4",
+          "quote": "patients experience systemic symptoms including fatigue, malaise, fever, night sweats, anorexia, and weight loss."
+        },
+        {
+          "src": "S4",
+          "quote": "blood eosinophilia is often a diagnostic criterion for CEP with mean values of eosinophils of 5,000–6,000/mm 3 , representing 20%–30% of leukocytes on differential."
+        },
+        {
+          "src": "S4",
+          "quote": "A hallmark feature for CEP seen on chest radiography is that of peripheral opacities, which are seen in almost all cases and are migratory in about a quarter of cases."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is made by combining symptoms, blood or lung fluid eosinophilia, and characteristic chest imaging, after ruling out other causes such as infections, drugs or other lung diseases. A lung biopsy is usually not needed. The condition can be mistaken for other lung problems, so a high level of suspicion is required.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The diagnosis is made after careful consideration of other secondary causes of eosinophilia, such as infectious, drugs, or toxic etiologies."
+        },
+        {
+          "src": "S4",
+          "quote": "Given the utility of the aforementioned findings including eosinophilia, biopsy for pathologic confirmation is usually not necessary."
+        },
+        {
+          "src": "S4",
+          "quote": "The diagnosis of CEP needs a heightened clinical suspicion as there are no absolute diagnostic criteria, and it has features, which overlap with various other pulmonary diseases."
+        },
+        {
+          "src": "S4",
+          "quote": "Although CEP was originally a histological diagnosis, it is now typically diagnosed based upon the combination of greater than 2 weeks of respiratory symptoms, BAL and/or blood eosinophilia (usually with BAL cell count differential >40% or serum eosinophils >1,000/mm 3 ), pulmonary infiltrates with a peripheral predominance, and exclusion of other known causes of eosinophilic lung diseases."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is with oral corticosteroids, to which the condition usually responds dramatically and fairly rapidly. However, relapse is common, affecting about half of people, and some need long-term low-dose steroids. This carries risks such as diabetes, osteoporosis and infections. Newer treatments are being explored.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Response to OCS is usually dramatic and fairly rapid, with both clinical improvement and resolution of infiltrates on imaging."
+        },
+        {
+          "src": "S2",
+          "quote": "Approximately 50% of patients with CEP experience relapse."
+        },
+        {
+          "src": "S4",
+          "quote": "In these patients, there is risk of development of steroid-related adverse effects, including hyperglycemia, diabetes mellitus, osteoporosis, psychosis, and infectious complications such as pulmonary nontuberculous mycobacterium."
+        },
+        {
+          "src": "S4",
+          "quote": "Novel therapies are being explored as more information is being discovered about the pathophysiology of eosinophilic disease processes."
+        },
+        {
+          "src": "S4",
+          "quote": "Among the other half of patients with relapse, repeat OCS dosing or even maintenance low-dose OCS long-term may be required."
+        }
+      ]
+    },
+    {
+      "text": "The short-term outlook is generally good, but some people have lasting changes in lung function. The condition should be seen as potentially chronic, needing long-term management rather than a short course of treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The short-term prognosis for patients with CEP is generally favorable, given the remarkable and timely clinical improvement with corticosteroids."
+        },
+        {
+          "src": "S4",
+          "quote": "as many as 37%–50% of the patients may have persistent defects after treatment."
+        },
+        {
+          "src": "S2",
+          "quote": "CEP should be considered a potentially chronic disease requiring long-term management, rather than an acute or sub-acute disease requiring short-time therapy only."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Iceland",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Iceland: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per million per year"
+    },
+    {
+      "text": "Who it affects",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "it is thought to be rare in children, and does have a 2:1 female predominance and a mean age of 45 years at time of diagnosis."
+        }
+      ],
+      "value": "Women 2:1, average age 45"
+    },
+    {
+      "text": "Response to treatment",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Response to OCS is usually dramatic and fairly rapid, with both clinical improvement and resolution of infiltrates on imaging."
+        }
+      ],
+      "value": "Rapid with steroids"
+    },
+    {
+      "text": "Relapse",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Approximately 50% of patients with CEP experience relapse."
+        }
+      ],
+      "value": "About half"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause is unknown, but eosinophils, a type of white blood cell, build up in the lungs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Chronic eosinophilic pneumonia (CEP) is an inflammatory disease characterized by accumulations of eosinophils in the lung with unknown etiology."
+        }
+      ]
+    },
+    {
+      "text": "These cells release substances that cause inflammation and damage in the lung tissue and air sacs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "proinflammatory degranulation of eosinophils releases these toxic substances into the tissues, which contributes to the pathophysiology of eosinophilic disorders."
+        }
+      ]
+    },
+    {
+      "text": "This leads to shadows on chest scans.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A hallmark feature for CEP seen on chest radiography is that of peripheral opacities, which are seen in almost all cases and are migratory in about a quarter of cases."
+        }
+      ]
+    },
+    {
+      "text": "People with the condition often have cough and breathlessness.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Presenting symptoms include dyspnea, which is present in 60%–90% of patients, and cough, which is present in about 90% of patients."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Children: The condition is rare in children, but it can occur. A small study of 13 children found it was strongly linked to allergies, and some had a longer, more difficult course.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "it is thought to be rare in children"
+        },
+        {
+          "src": "S12",
+          "quote": "Thirteen patients (median age 2.92 years; 61.5% male) were included, with 84.6% having allergic comorbidities."
+        },
+        {
+          "src": "S12",
+          "quote": "After a median follow-up of 35.4 months, 8 patients (61.5%) achieved cure, while 5 (38.5%) had a protracted course."
+        }
+      ],
+      "age": "Children",
+      "title": "Rare in children"
+    },
+    {
+      "text": "Adults: Most people are diagnosed in middle age, with an average age of 45. Women are affected about twice as often as men.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "it is thought to be rare in children, and does have a 2:1 female predominance and a mean age of 45 years at time of diagnosis."
+        }
+      ],
+      "age": "Adults",
+      "title": "Most common in middle age"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main effect is on the lungs. Eosinophils build up in the lung, causing inflammation. This leads to cough, breathlessness, and sometimes wheezing or crackles heard on examination.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Chronic eosinophilic pneumonia (CEP) is an inflammatory disease characterized by accumulations of eosinophils in the lung with unknown etiology."
+        },
+        {
+          "src": "S4",
+          "quote": "Presenting symptoms include dyspnea, which is present in 60%–90% of patients, and cough, which is present in about 90% of patients."
+        },
+        {
+          "src": "S4",
+          "quote": "On examination, lung auscultation can reveal wheezing or crackles in as many as one-third of patients"
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Blood tests usually show a high number of eosinophils. Other markers of inflammation, such as C-reactive protein and erythrocyte sedimentation rate, are often raised.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "blood eosinophilia is often a diagnostic criterion for CEP with mean values of eosinophils of 5,000–6,000/mm 3 , representing 20%–30% of leukocytes on differential."
+        },
+        {
+          "src": "S4",
+          "quote": "ESR and CRP are often elevated with the inflammation."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    },
+    {
+      "text": "Some people have general symptoms such as fever, weight loss, night sweats and feeling tired. Less commonly, joint pain or skin changes can occur.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "patients experience systemic symptoms including fatigue, malaise, fever, night sweats, anorexia, and weight loss."
+        },
+        {
+          "src": "S4",
+          "quote": "Occasionally extrathoracic manifestations such as arthralgias, nonspecific skin manifestations, pericardial effusion, or abnormal liver enzymes are detected."
+        }
+      ],
+      "part": "Whole body",
+      "name": "Whole body"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on a combination of symptoms lasting more than two weeks, high eosinophils in the blood or lung fluid, and characteristic chest imaging, after other causes have been ruled out.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "it is now typically diagnosed based upon the combination of greater than 2 weeks of respiratory symptoms, BAL and/or blood eosinophilia (usually with BAL cell count differential >40% or serum eosinophils >1,000/mm 3 ), pulmonary infiltrates with a peripheral predominance, and exclusion of other known causes of eosinophilic lung diseases."
+        }
+      ]
+    },
+    {
+      "text": "Chest scans, especially CT, are very helpful. They typically show shadows at the edges of the lungs, which can look like the reverse of the pattern seen in fluid on the lungs from heart failure.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Computing tomography can further characterize pulmonary findings and define CEP, with a higher sensitivity."
+        },
+        {
+          "src": "S4",
+          "quote": "There is a classic pattern of “photographic negative pulmonary edema” described which mimics the reversal of the shadows usually seen in acute pulmonary edema."
+        }
+      ]
+    },
+    {
+      "text": "A lung biopsy is usually not needed. It can be difficult to get a good sample.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Given the utility of the aforementioned findings including eosinophilia, biopsy for pathologic confirmation is usually not necessary."
+        },
+        {
+          "src": "S4",
+          "quote": "Transbronchial lung biopsy can be limited by small biopsy samples or incorrect site of biopsy."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed or delayed because it looks like other lung problems. People already on steroids may have lower eosinophil counts, making diagnosis harder.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The diagnosis of CEP needs a heightened clinical suspicion as there are no absolute diagnostic criteria, and it has features, which overlap with various other pulmonary diseases."
+        },
+        {
+          "src": "S4",
+          "quote": "Diagnostic uncertainty can arise in those already on steroids, which may reduce or mask eosinophilia."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is a different, more sudden condition. It comes on over days, not weeks or months, and can be more severe, sometimes needing a ventilator. It is also more common in smokers.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "acute eosinophilic pneumonia (AEP) is characterized by a more rapid onset of symptoms and can be seen with fever and diffuse infiltrates on imaging."
+        },
+        {
+          "src": "S4",
+          "quote": "There is a greater potential for a rapid and severe decompensation in respiratory status, sometimes over the course of hours or days, and sometimes ending with mechanical ventilation with an acute respiratory distress syndrome picture."
+        },
+        {
+          "src": "S4",
+          "quote": "acute eosinophilic pneumonia has been reported to be associated with exposure to chemicals and medications and is frequently associated with cigarette smoke exposure unlike CEP."
+        }
+      ],
+      "name": "Acute eosinophilic pneumonia"
+    },
+    {
+      "text": "This is another inflammatory lung disease that can look similar on scans. It can be told apart by the level of eosinophils in the lung fluid, which is usually higher in chronic eosinophilic pneumonia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This high level of eosinophils may also be helpful in differentiating CEP from COP, which shares many common features."
+        },
+        {
+          "src": "S5",
+          "quote": "However, it is sometimes difficult to differentiate CEP from organizing pneumonia (OP) because eosinophils could be slightly increased in BAL of cryptogenic OP and HRCT features may be similar."
+        }
+      ],
+      "name": "Cryptogenic organizing pneumonia"
+    },
+    {
+      "text": "This is a condition that affects blood vessels and can involve the lungs and other organs. A certain antibody is found in 40% of people with it.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "EGPA shares several common features with CEP. Known as a small vessel vasculitis, it is a multisystem disorder that primarily affects the pulmonary system but can involve the gastrointestinal, cardiac, renal, skin, and nervous systems."
+        },
+        {
+          "src": "S4",
+          "quote": "Perinuclear antineutrophil cytoplasmic antibody positivity with specificity for myeloperoxidase occurs in 40% of patients."
+        }
+      ],
+      "name": "Eosinophilic granulomatosis with polyangiitis"
+    },
+    {
+      "text": "Allergic bronchopulmonary aspergillosis is an allergic reaction to a fungus. It can happen in people who have asthma or cystic fibrosis. It may make asthma hard to control. It can also cause mucus plugs in the airways. Tests may show high levels of IgE, a protein in the blood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Allergic bronchopulmonary aspergillosis is seen in some patients with asthma as well as cystic fibrosis. It often presents as difficult to control asthma with productive cough including mucus plugs."
+        },
+        {
+          "src": "S4",
+          "quote": "Workup often reveals pulmonary infiltrates, central bronchiectasis, elevated IgE levels, and peripheral eosinophilia."
+        }
+      ],
+      "name": "Allergic bronchopulmonary aspergillosis"
+    },
+    {
+      "text": "Some medicines can cause a similar picture. This should be considered if a new medication was recently started.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Drug-induced eosinophilic pneumonia should be considered in patients who meet criteria for eosinophilic pneumonia with dyspnea, pulmonary infiltrates, eosinophilia, and especially in those who recently started a new medication."
+        }
+      ],
+      "name": "Drug-induced eosinophilic pneumonia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Oral corticosteroids (such as prednisone or prednisolone) are the main treatment. They usually work very quickly, with symptoms and chest scan changes improving. The dose is then slowly reduced.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The mainstay of treatment is based on oral corticosteroid (OCS) therapy, with a goal of inducing remission as well as reducing the possibility of relapse."
+        },
+        {
+          "src": "S4",
+          "quote": "Response to OCS is usually dramatic and fairly rapid, with both clinical improvement and resolution of infiltrates on imaging."
+        },
+        {
+          "src": "S4",
+          "quote": "Initial treatment is typically oral prednisone dosed at 0.5–0.6 mg/kg/day with the dose tapering off by one-half after confirmation of both clinical and radiologic resolution."
+        }
+      ],
+      "name": "Oral corticosteroids",
+      "use": "Main treatment to control the disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Inhaled corticosteroids have been tried to help reduce the need for oral steroids, but one study suggests they may not be effective on their own.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Low-dose inhaled corticosteroids (ICS) have been used previously to assist with tapering and discontinuing OCS."
+        },
+        {
+          "src": "S4",
+          "quote": "a study performed by Minakuchi et al suggests that ICS may not be an effective monotherapy."
+        }
+      ],
+      "name": "Inhaled corticosteroids",
+      "use": "To help reduce oral steroid use",
+      "watch": "May not be effective as the only treatment.",
+      "standing": "In use"
+    },
+    {
+      "text": "Mepolizumab is an antibody that targets interleukin-5, a signal that drives eosinophils. It is approved for severe asthma and has been used in small studies and case reports for chronic eosinophilic pneumonia, where it helped control relapses and allowed steroid reduction.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Mepolizumab and reslizumab prevent binding of circulating IL-5 to eosinophils."
+        },
+        {
+          "src": "S4",
+          "quote": "In a large multicenter randomized controlled trial involving 621 patients, mepolizumab reduced the rate of asthma exacerbations in severe eosinophilic asthma."
+        },
+        {
+          "src": "S6",
+          "quote": "With mepolizumab, some patients were given the approved dose for granulomatosis with polyangiitis (EGPA) and others were given the approved dose for severe eosinophilic asthma."
+        },
+        {
+          "src": "S6",
+          "quote": "With both doses, a significant reduction in the annual relapse rate was observed with mepolizumab, both falling to a value of 0."
+        },
+        {
+          "src": "S6",
+          "quote": "The decrease in OS dose began after the 3rd month of management, and only one patient did not tolerate the decrease."
+        }
+      ],
+      "name": "Mepolizumab",
+      "use": "To control relapses and reduce steroid use in people who do not respond well to steroids alone",
+      "watch": "Evidence is limited to small studies and case reports.",
+      "standing": "In use"
+    },
+    {
+      "text": "Benralizumab is another antibody that targets the interleukin-5 receptor. It has been used in case reports for chronic eosinophilic pneumonia, with reports of symptom improvement.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Benralizumab neutralizes IL-5 function by binding the alpha subunit of the IL-5 receptor and is also able to induce apoptosis of target cells via antibody-dependent cell-mediated cytotoxicity."
+        },
+        {
+          "src": "S6",
+          "quote": "Benralizumab showed similar results with only one case being resolved after 30 months."
+        }
+      ],
+      "name": "Benralizumab",
+      "use": "To control relapses and reduce steroid use",
+      "watch": "Evidence is limited to case reports.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not thought to be inherited. It is not passed from parent to child in a simple way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "One case report describes a woman whose condition became very severe during pregnancy. This suggests pregnancy may be a risk factor for a serious flare.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "We report a case of a woman in her 40s with previously stable, steroid-responsive CEP who experienced a critical deterioration of her CEP at 25 weeks of gestation during her third pregnancy."
+        },
+        {
+          "src": "S13",
+          "quote": "this case demonstrates the potential for severe exacerbations in the setting of pregnancy and highlights pregnancy as a potential risk factor for disease progression"
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Daily life: People need regular follow-up with their healthcare team because the condition is chronic and steroids are hard to stop. Some may need long-term low-dose steroids, which can cause side effects.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CEP should be considered a potentially chronic disease requiring long-term management, rather than an acute or sub-acute disease requiring short-time therapy only."
+        },
+        {
+          "src": "S4",
+          "quote": "Close follow-up is important given the difficulty in weaning patients from glucocorticoids with many patients developing sequelae of chronic glucocorticoid therapy."
+        }
+      ],
+      "title": "Daily life and follow-up"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do I need to rule out other causes of my symptoms?",
+        "How likely is it that my condition will come back after treatment?",
+        "What are the signs of a relapse that I should watch for at home?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How will we know if the treatment is working?",
+        "What are the main side effects of the steroids I am taking, and how can we reduce them?",
+        "Are there any new treatments that might help me avoid long-term steroids?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "How often will I need chest scans and blood tests?",
+        "What should I do if my symptoms come back?",
+        "Is there anything I should avoid, such as certain medicines or exposures?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not known.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Chronic eosinophilic pneumonia (CEP) is an inflammatory disease characterized by accumulations of eosinophils in the lung with unknown etiology."
+        }
+      ]
+    },
+    {
+      "text": "The best dose and length of steroid treatment is not clear. One study found no difference in relapse rates between 3 and 6 months of treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There are no firm dose or duration guidelines."
+        },
+        {
+          "src": "S10",
+          "quote": "No difference was observed in the rate of relapse between the 3- and 6-month prednisolone treatment groups for patients with CEP."
+        }
+      ]
+    },
+    {
+      "text": "The long-term role of newer antibody treatments is not yet established. More studies are needed to see how well they work over time.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Despite encouraging results, larger prospective studies are needed to better define their role in the long-term management of this disease."
+        }
+      ]
+    },
+    {
+      "text": "It is not fully understood how to best treat the lasting scarring (fibrosis) that some people develop in their lungs.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "a substantial proportion of patients develops progressive fibrotic changes over time, challenging the traditional view of chronic eosinophilic pneumonia as a fully reversible condition."
+        },
+        {
+          "src": "S8",
+          "quote": "Available data on the use of IL-5-targeted therapies in fibrotic disease are limited, and no prospective studies have specifically addressed this patient population."
+        }
+      ]
+    }
+  ]
+}

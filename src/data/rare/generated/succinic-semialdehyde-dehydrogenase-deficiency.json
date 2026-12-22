@@ -1,0 +1,549 @@
+{
+  "orpha": "22",
+  "slug": "succinic-semialdehyde-dehydrogenase-deficiency",
+  "name": "Succinic semialdehyde dehydrogenase deficiency",
+  "synonyms": [
+    "4-hydroxybutyric aciduria",
+    "Gamma-hydroxybutyric aciduria",
+    "SSADH deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:22",
+      "url": "https://www.orpha.net/en/disease/detail/22",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Tokatly 2024: Consensus guidelines for the diagnosis and management of succinic semialdehyde dehydrogenase deficiency",
+      "url": "https://doi.org/10.1016/j.ymgme.2024.108363",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Savaş 2025: Anesthetic Management of a Pediatric Patient With Succinic Semialdehyde Dehydrogenase Deficiency Undergoing Dental Procedures",
+      "url": "https://doi.org/10.1155/cria/3794766",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Didiášová 2020: Succinic Semialdehyde Dehydrogenase Deficiency: An Update",
+      "url": "https://doi.org/10.3390/cells9020477",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Lee 2022: Understanding the Molecular Mechanisms of Succinic Semialdehyde Dehydrogenase Deficiency (SSADHD): Towards the Development of SSADH-Targeted Medicine",
+      "url": "https://doi.org/10.3390/ijms23052606",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Colijn 2020: The characterization of psychotic symptoms in succinic semialdehyde dehydrogenase deficiency: a review",
+      "url": "https://doi.org/10.1097/ypg.0000000000000264",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Lapalme-Remis 2015: Natural history of succinic semialdehyde dehydrogenase deficiency through adulthood",
+      "url": "https://doi.org/10.1212/wnl.0000000000001906",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Pearl 2021: Succinic Semialdehyde Dehydrogenase Deficiency: Review of the Natural History Study",
+      "url": "https://doi.org/10.1177/0883073820981262",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "Schreiber 2021: A Randomized Controlled Trial of SGS-742, a γ-aminobutyric acid B (GABA-B) Receptor Antagonist, for Succinic Semialdehyde Dehydrogenase Deficiency",
+      "url": "https://doi.org/10.1177/08830738211012804",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Succinic semialdehyde dehydrogenase deficiency is a rare inherited disorder of brain chemical balance. It causes learning difficulties, movement problems, and sometimes seizures.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Succinic semialdehyde dehydrogenase deficiency (SSADHD) (OMIM #271980) is a rare autosomal recessive metabolic disorder caused by pathogenic variants of ALDH5A1."
+      },
+      {
+        "src": "S2",
+        "quote": "The clinical phenotype of SSADHD includes a broad spectrum of non-pathognomonic symptoms such as cognitive disabilities, communication and language deficits, movement disorders, epilepsy, sleep disturbances, attention problems, anxiety, and obsessive-compulsive traits."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Succinic semialdehyde dehydrogenase deficiency is a rare, inherited metabolic condition. It happens when a gene called ALDH5A1 does not work properly. This gene makes an enzyme needed to break down a brain chemical called GABA. When the enzyme is missing, GABA and other related chemicals build up in the body.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Succinic semialdehyde dehydrogenase deficiency (SSADHD) (OMIM #271980) is a rare autosomal recessive metabolic disorder caused by pathogenic variants of ALDH5A1."
+        },
+        {
+          "src": "S2",
+          "quote": "Deficiency of SSADH results in accumulation of γ-aminobutyric acid (GABA) and other GABA-related metabolites."
+        }
+      ]
+    },
+    {
+      "text": "The condition affects people in different ways. Seizures happen in most people with the condition, starting in late childhood. The symptoms usually do not get worse over time, except for the seizures.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The clinical picture of SSADH-D is highly heterogeneous, and in many cases, the somewhat nonspecific nature of the symptoms may delay the diagnosis of patients without prior family history of the disease."
+        },
+        {
+          "src": "S5",
+          "quote": "Starting in late childhood, most patients (around 60%) develop epileptic seizures, ranging from absence seizures to generalized forms of epilepsy, which are also present in adult patients."
+        },
+        {
+          "src": "S5",
+          "quote": "Apart from the seizure phenotype, the disease usually does not exhibit a further progressive course."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure that fixes the missing enzyme. Treatment focuses on managing symptoms. This includes speech, occupational, and physiotherapy, and psychotherapy for older patients. Researchers are working on new treatments, such as gene therapy, but these are not yet available.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "At present, there is no curative treatment for SSADH-D that directly addresses the enzyme defect, although some treatment options are starting to emerge (see )."
+        },
+        {
+          "src": "S5",
+          "quote": "Conventional treatment approaches include speech, occupational, and physiotherapy, whereas with older patients, psychotherapy is also frequently applied."
+        },
+        {
+          "src": "S2",
+          "quote": "Current treatment options for SSADHD remain supportive, but there are ongoing attempts to develop targeted genetic therapies."
+        }
+      ]
+    },
+    {
+      "text": "Doctors usually look for high levels of GHB in the urine and then confirm the diagnosis with a genetic test. Some people are not diagnosed until they are older.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diagnosis of SSADH-D is presently based on the detection of GHB in the organic acid profile in urine."
+        },
+        {
+          "src": "S5",
+          "quote": "Genetic testing should always be used to confirm biochemical findings that point to SSADH-D."
+        },
+        {
+          "src": "S12",
+          "quote": "Diagnosis in adulthood is rare."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 in 1,000,000"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Main brain chemical affected",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Deficiency of SSADH results in accumulation of γ-aminobutyric acid (GABA) and other GABA-related metabolites."
+        }
+      ],
+      "value": "GABA and other GABA-related metabolites"
+    },
+    {
+      "text": "Gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ALDH5A1."
+        }
+      ],
+      "value": "ALDH5A1"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two copies of a faulty ALDH5A1 gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Heterozygous carriers of one defective allele show no clinical signs of the disease, whereas the patients who are either homozygous or compound heterozygous for disease-causing variants are affected to a varying degree."
+        }
+      ]
+    },
+    {
+      "text": "A faulty gene means the body has low or absent activity of an enzyme called SSADH.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "SSADH-D is caused by a defect in the catabolism of GABA, the main inhibitory neurotransmitter of the CNS."
+        },
+        {
+          "src": "S5",
+          "quote": "In SSADH-deficient patients, the GABA metabolic pathway is disrupted due to low or absent activity of SSADH."
+        }
+      ]
+    },
+    {
+      "text": "Because the enzyme is missing or weak, a brain chemical called GABA is not broken down as it should be.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In SSADH-deficient patients, the GABA metabolic pathway is disrupted due to low or absent activity of SSADH."
+        }
+      ]
+    },
+    {
+      "text": "GABA and other related chemicals then build up in the brain and body.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Deficiency of SSADH results in accumulation of γ-aminobutyric acid (GABA) and other GABA-related metabolites."
+        },
+        {
+          "src": "S7",
+          "quote": "Both GABA and GHB are accumulated in the brain and body fluids (cerebrospinal fluid, blood) up to pathologic levels, resulting in numerous downstream neurological and metabolic abnormalities."
+        }
+      ]
+    },
+    {
+      "text": "People with the condition can have symptoms like learning difficulties, movement problems, and seizures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical phenotype of SSADHD includes a broad spectrum of non-pathognomonic symptoms such as cognitive disabilities, communication and language deficits, movement disorders, epilepsy, sleep disturbances, attention problems, anxiety, and obsessive-compulsive traits."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In infancy, a baby may be floppy (hypotonia) and may not reach early milestones like sitting or crawling on time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "SSADH deficiency is characterized by a relatively nonprogressive encephalopathy characterized by mild ataxia, hypotonia associated with hyporeflexia and developmental delay in the first 2 years of life."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "In early childhood, problems with speech and language become more obvious. Some children may show aggressive behavior.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mental retardation and language delay are seen in most patients. Attention deficit and hyperactivity, aggressive behaviors in early childhood, and anxiety and obsessive‐compulsive behaviors in adolescence and adulthood are more frequently observed."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Early childhood"
+    },
+    {
+      "text": "In late childhood, seizures may start. These can be different types, such as absence seizures or generalized seizures.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Starting in late childhood, most patients (around 60%) develop epileptic seizures, ranging from absence seizures to generalized forms of epilepsy, which are also present in adult patients."
+        }
+      ],
+      "age": "Late childhood",
+      "title": "Late childhood"
+    },
+    {
+      "text": "In adolescence and adulthood, anxiety and obsessive-compulsive behaviors may become more common. Seizures can continue and may become harder to control.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Attention deficit and hyperactivity, aggressive behaviors in early childhood, and anxiety and obsessive‐compulsive behaviors in adolescence and adulthood are more frequently observed."
+        },
+        {
+          "src": "S13",
+          "quote": "Epilepsy is present in half and increases in incidence and severity, as do psychiatric symptoms, in adolescence and adulthood."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Adolescence and adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "This is the main part of the body affected. It leads to learning difficulties, problems with movement (like being unsteady on your feet), and seizures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical phenotype of SSADHD includes a broad spectrum of non-pathognomonic symptoms such as cognitive disabilities, communication and language deficits, movement disorders, epilepsy, sleep disturbances, attention problems, anxiety, and obsessive-compulsive traits."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "People with the condition often have low muscle tone (hypotonia), which can make them feel floppy and affect their movement.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "The condition can affect a person's mood and behavior. This can include anxiety, attention problems, and in some cases, psychosis (seeing or hearing things that are not there).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical phenotype of SSADHD includes a broad spectrum of non-pathognomonic symptoms such as cognitive disabilities, communication and language deficits, movement disorders, epilepsy, sleep disturbances, attention problems, anxiety, and obsessive-compulsive traits."
+        },
+        {
+          "src": "S10",
+          "quote": "In addition to developmental delay, intellectual disability, hypotonia, ataxia, and seizures, a variety of neuropsychiatric symptoms may occur, including psychosis."
+        }
+      ],
+      "part": "Mood and behavior",
+      "name": "Mood and behavior"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors often start by checking a urine test for high levels of GHB.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diagnosis of SSADH-D is presently based on the detection of GHB in the organic acid profile in urine."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test is then used to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Genetic testing should always be used to confirm biochemical findings that point to SSADH-D."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed because its symptoms are similar to other conditions. It can sometimes be found through tests for autism or in newborn screening.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "SSADH-D can present as an autism spectrum disorder, and the ALDH5A1 gene has been included in the commercially available autism gene panels."
+        },
+        {
+          "src": "S5",
+          "quote": "The diagnostic rate could also be improved, e.g., by introducing newborn screening programs for organic acidurias, since it has recently been shown that the diagnosis of SSADH-D may be possible from a dried bloodspot."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for autism spectrum disorder, as the symptoms can be very similar.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "SSADH-D can present as an autism spectrum disorder, and the ALDH5A1 gene has been included in the commercially available autism gene panels."
+        }
+      ],
+      "name": "Autism spectrum disorder"
+    },
+    {
+      "text": "It can also be mistaken for other conditions that cause learning difficulties and movement problems, because the symptoms are not unique to this condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The clinical picture of SSADH-D is highly heterogeneous, and in many cases, the somewhat nonspecific nature of the symptoms may delay the diagnosis of patients without prior family history of the disease."
+        }
+      ],
+      "name": "Other neurodevelopmental disorders"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Medicines to control seizures, such as lamotrigine and carbamazepine, have been used. Magnesium valproate has shown efficacy in one adolescent patient.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A broad spectrum of antiepileptic medications has been used in patients with SSADH-D, including the sodium channel blockers lamotrigine and carbamazepine."
+        },
+        {
+          "src": "S5",
+          "quote": "Magnesium valproate has shown efficacy in seizure control in one adolescent patient, but it has also been described to inhibit residual SSADH activity."
+        }
+      ],
+      "name": "Antiepileptic medications",
+      "use": "To control seizures",
+      "watch": "Valproate can reduce the activity of the missing enzyme.",
+      "standing": "In use"
+    },
+    {
+      "text": "SGS-742 is a medicine that blocks a type of GABA receptor. A trial found it did not improve thinking or brain activity in people with this condition.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "SGS-742 failed to produce improved cognition and normalization of cortical excitability as measured by the Adaptive Behavior Assessment Scale and transcranial magnetic stimulation."
+        },
+        {
+          "src": "S14",
+          "quote": "Our data do not support the current use of SGS-742 in succinic semialdehyde dehydrogenase deficiency."
+        }
+      ],
+      "name": "SGS-742",
+      "use": "To improve thinking and brain activity",
+      "watch": "It did not show benefit in a clinical trial.",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Speech, occupational, and physiotherapy are used as part of treatment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Conventional treatment approaches include speech, occupational, and physiotherapy, whereas with older patients, psychotherapy is also frequently applied."
+        }
+      ],
+      "name": "Therapies",
+      "use": "As part of treatment",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is passed down in an autosomal recessive way. This means a person needs to inherit two faulty copies of the gene to have the condition. Parents who carry one faulty copy do not have the condition themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S5",
+          "quote": "Heterozygous carriers of one defective allele show no clinical signs of the disease, whereas the patients who are either homozygous or compound heterozygous for disease-causing variants are affected to a varying degree."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with the condition may experience anxiety, attention problems, and obsessive-compulsive behaviors. In some cases, psychosis can occur, especially in adolescence or young adulthood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical phenotype of SSADHD includes a broad spectrum of non-pathognomonic symptoms such as cognitive disabilities, communication and language deficits, movement disorders, epilepsy, sleep disturbances, attention problems, anxiety, and obsessive-compulsive traits."
+        },
+        {
+          "src": "S10",
+          "quote": "Psychosis occurs in a minority of SSADH-deficient individuals, and most commonly presents as auditory or visual hallucinations with an onset in adolescence or young adulthood."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "People with the condition often have low muscle tone and unsteady movements (ataxia).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ataxia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Movement"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the condition progressive?",
+      "a": {
+        "text": "Some sources say the condition does not get worse over time, except for seizures.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Apart from the seizure phenotype, the disease usually does not exhibit a further progressive course."
+          }
+        ]
+      },
+      "b": {
+        "text": "One case report describes a person whose condition got worse over time, with more seizures and a decline in their state.",
+        "evidence": [
+          {
+            "src": "S12",
+            "quote": "The illness had a progressive course with escalating seizures in the index case, with fatality at age 63."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "Could the symptoms be caused by something else?",
+        "Should we have a genetic test?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the goals of the treatment plan?",
+        "What side effects should we watch for with the medicines?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "What kind of support does my child need at school?",
+        "How can we help with movement and balance at home?",
+        "What should we do if a seizure happens?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood why some people have more severe symptoms than others, even if they have the same genetic changes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Even in a single family with two or more affected children harboring the same pathogenic variants of SSADH, the degree of disability and the symptoms can vary greatly."
+        },
+        {
+          "src": "S5",
+          "quote": "The exact cause of this variability despite the same genetic background is not known."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear which of the built-up chemicals is the main cause of the symptoms.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, it is not clear which ones of these neuroactive substances are the main contributors to the neuronal impairment observed in SSADH-D, since a large excess of many of these compounds can exert neurotoxic effects."
+        }
+      ]
+    }
+  ]
+}

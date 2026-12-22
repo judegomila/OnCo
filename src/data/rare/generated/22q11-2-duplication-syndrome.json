@@ -1,0 +1,621 @@
+{
+  "orpha": "1727",
+  "slug": "22q11-2-duplication-syndrome",
+  "name": "22q11.2 duplication syndrome",
+  "synonyms": [
+    "22q11.2 microduplication syndrome",
+    "Dup(22)(q11)",
+    "Duplication 22q11.2",
+    "Trisomy 22q11.2"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1727",
+      "url": "https://www.orpha.net/en/disease/detail/1727",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bisba 2026: Chromosome 22q11.2 Microduplication Syndrome: A Review of the Literature and 12 New Cases",
+      "url": "https://doi.org/10.3390/genes17070844",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Liao 2026: [Prenatal diagnosis of 22q11.2 microduplication syndrome in a three-generation family: Clinical-genetic characteristics and literature review]",
+      "url": "https://doi.org/10.3760/cma.j.cn511374-20240910-00537",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Vyas 2019: 22q11.2 duplication: a review of neuropsychiatric correlates and a newly observed case of prototypic sociopathy",
+      "url": "https://doi.org/10.1101/mcs.a004291",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Mei 2019: [Prenatal diagnosis and pregnancy outcomes of 22q11.2 duplication syndrome: analysis of 8 cases]",
+      "url": "https://doi.org/10.3785/j.issn.1008-9292.2019.08.13",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "22q11.2 duplication syndrome is a rare genetic condition where extra copies of a small piece of chromosome 22 are present. It can affect the heart and neurodevelopment.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "22q11.2 microduplication syndrome is a rare genetic disorder characterized by the presence of one or two additional copies of a segment within the 22q11.2 region of chromosome 22."
+      },
+      {
+        "src": "S2",
+        "quote": "Common clinical features include neurodevelopmental disorders, and cardiac anomalies."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "22q11.2 duplication syndrome is caused by one or two extra copies of a segment on chromosome 22. The condition is autosomal dominant. Some people who carry the change have no signs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "22q11.2 microduplication syndrome is a rare genetic disorder characterized by the presence of one or two additional copies of a segment within the 22q11.2 region of chromosome 22."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S2",
+          "quote": "the duplication syndrome is characterized by milder manifestations, reduced penetrance, and a higher frequency of apparently unaffected carriers"
+        }
+      ]
+    },
+    {
+      "text": "The most common features are neurodevelopmental, including developmental delay, intellectual disability, speech and language problems, autism spectrum disorder, attention-deficit hyperactivity disorder, and low muscle tone. Heart problems, especially conotruncal defects such as Tetralogy of Fallot, are also common. Other reported features include facial differences, kidney problems, hearing loss, and endocrine issues.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "neurodevelopmental manifestations represented the largest phenotypic category and included developmental delay, intellectual disability, speech and language impairment, autism spectrum disorder (ASD), attention-deficit/hyperactivity disorder (ADHD), and hypotonia."
+        },
+        {
+          "src": "S2",
+          "quote": "Cardiac anomalies mainly consisted of conotruncal defects, including Tetralogy of Fallot"
+        },
+        {
+          "src": "S2",
+          "quote": "Additional systemic manifestations included renal abnormalities, endocrine disorders, hearing loss, and variable dysmorphic facial features"
+        }
+      ]
+    },
+    {
+      "text": "The condition is difficult to predict. There is no clear link between the size or position of the duplication and the symptoms a person has. Some people have no features at all, while others have significant developmental or health problems. This makes genetic counselling, especially before birth, very challenging.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "No clear genotype–phenotype correlation was observed in our cohort with respect to duplication size or breakpoint location."
+        },
+        {
+          "src": "S2",
+          "quote": "the same duplication may be associated with markedly different clinical outcomes even within the same family"
+        },
+        {
+          "src": "S2",
+          "quote": "counseling must rely on probabilistic rather than deterministic models, taking into consideration the known variability and incomplete penetrance associated with this condition"
+        }
+      ]
+    },
+    {
+      "text": "In a review of 691 people, 73% of the cases where parents were tested had inherited the duplication from a parent. In many families, the parent who carries the change has no noticeable symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The combined dataset included 691 individuals, comprising 679 cases from the literature and 12 newly identified cases from our laboratory."
+        },
+        {
+          "src": "S2",
+          "quote": "Inheritance data were available in 341 cases, revealing that a considerable proportion of duplications were inherited from a parent (249/341 of cases, 73.0%)"
+        },
+        {
+          "src": "S3",
+          "quote": "52.3% (23/44) of the cases had inherited the variant from a phenotypically normal parent"
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually made with chromosomal microarray analysis, which can detect the extra copy of chromosome material. The condition can be found before birth, often after an ultrasound shows something unusual, or after birth when a child has developmental or health problems. Because the symptoms are so varied, the condition is often missed or diagnosed late.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All duplications were detected using chromosomal microarray analysis (array-CGH)."
+        },
+        {
+          "src": "S2",
+          "quote": "in the prenatal setting, detection of the syndrome occurs incidentally after nonspecific referral indications such as ultrasound findings or abnormal screening results"
+        },
+        {
+          "src": "S2",
+          "quote": "the duplication counterpart has gained increasing attention due to its clinical variability and under-recognition"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Chance of inheriting from a parent",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Inheritance data were available in 341 cases, revealing that a considerable proportion of duplications were inherited from a parent (249/341 of cases, 73.0%)"
+        }
+      ],
+      "value": "73%"
+    },
+    {
+      "text": "Penetrance (how often the change causes symptoms)",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The penetrance of 22q11.2 duplication was approximately 29.5% (13/44)"
+        }
+      ],
+      "value": "Approximately 29.5%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person has one or two extra copies of a small piece of chromosome 22, in the 22q11.2 region.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "22q11.2 microduplication syndrome is a rare genetic disorder characterized by the presence of one or two additional copies of a segment within the 22q11.2 region of chromosome 22."
+        }
+      ]
+    },
+    {
+      "text": "The extra copies can affect brain structure, clinical symptoms, speech, language, and cognition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recent research has identified intriguing gene-dosage effects of the 22q11.2 locus on brain structure, clinical symptoms, speech-language and cognition."
+        }
+      ]
+    },
+    {
+      "text": "This can lead to neurodevelopmental disorders and heart problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Common clinical features include neurodevelopmental disorders, and cardiac anomalies."
+        }
+      ]
+    },
+    {
+      "text": "Because the effect varies so much from person to person, some people have no signs at all, while others have milder manifestations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the duplication syndrome is characterized by milder manifestations, reduced penetrance, and a higher frequency of apparently unaffected carriers"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: The change can be detected on a prenatal test, often after an ultrasound shows something unusual or a blood screening test gives a high result. There are no ultrasound signs that are specific to this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "in the prenatal setting, detection of the syndrome occurs incidentally after nonspecific referral indications such as ultrasound findings or abnormal screening results"
+        },
+        {
+          "src": "S2",
+          "quote": "there are no ultrasound findings strongly associated with the duplication"
+        }
+      ],
+      "age": "Before birth",
+      "title": "Prenatal"
+    },
+    {
+      "text": "At birth or in early childhood: Some babies are born with heart problems, facial differences, or low muscle tone.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Postnatal referrals included dysmorphic facial features (not described), cardiac anomalies (such as Tetralogy of Fallot), and other findings (hypotonia, endocrine findings-GH deficiency, hypothyroidism)."
+        }
+      ],
+      "age": "Birth to early childhood",
+      "title": "Birth and early childhood"
+    },
+    {
+      "text": "Problems with development, heart, facial features, and eyes may lead to a diagnosis later in childhood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "postnatally diagnosed individuals were most frequently referred for genetic evaluation due to neurodevelopmental disorders, cardiac anomalies, dysmorphic facial features and ophthalmological anomalies."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Problems with the heart, especially conotruncal defects such as Tetralogy of Fallot, are common. Other heart problems that have been reported include ventricular septal defect, transposition of the great arteries, and hypoplastic left heart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cardiac anomalies mainly consisted of conotruncal defects, including Tetralogy of Fallot"
+        },
+        {
+          "src": "S1",
+          "quote": "Ventricular septal defect: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tetralogy of Fallot: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Transposition of the great arteries: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoplastic left heart: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Cardiac"
+    },
+    {
+      "text": "Developmental delay, intellectual disability, speech and language problems, autism spectrum disorder, attention-deficit hyperactivity disorder, and low muscle tone are the most common features. Seizures have also been reported.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "neurodevelopmental manifestations represented the largest phenotypic category and included developmental delay, intellectual disability, speech and language impairment, autism spectrum disorder (ASD), attention-deficit/hyperactivity disorder (ADHD), and hypotonia."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Neurodevelopmental"
+    },
+    {
+      "text": "Facial differences can include a narrow face, wide-set eyes, a high forehead, a depressed nasal ridge, and downslanted eyes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Narrow face: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertelorism: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "High forehead: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Depressed nasal ridge: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Downslanted palpebral fissures: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Facial"
+    },
+    {
+      "text": "Speech can sound nasal (hypernasal speech). Cleft palate has also been reported.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypernasal speech: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cleft palate: Frequent (79-30%)."
+        }
+      ],
+      "part": "Speech and swallowing",
+      "name": "Speech and swallowing"
+    },
+    {
+      "text": "Kidney problems, including hydronephrosis (swelling of the kidney), have been reported.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hydronephrosis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Kidneys and urinary system",
+      "name": "Renal"
+    },
+    {
+      "text": "Problems with the immune system, including underdevelopment of the thymus, have been reported.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Aplasia/Hypoplasia of the thymus: Occasional (29-5%). Abnormality of immune system physiology: Occasional (29-5%)."
+        }
+      ],
+      "part": "Immune system",
+      "name": "Immune"
+    },
+    {
+      "text": "Eye problems, most commonly refractive errors (such as short-sightedness), have been reported.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "ophthalmological findings most commonly involved refractive errors"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Hearing loss has been reported.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Occasional (29-5%)."
+        }
+      ],
+      "part": "Hearing",
+      "name": "Hearing"
+    },
+    {
+      "text": "Problems with hormones, including growth hormone deficiency and hypothyroidism, have been reported.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "endocrine findings-GH deficiency, hypothyroidism"
+        }
+      ],
+      "part": "Endocrine system",
+      "name": "Endocrine"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is diagnosed with chromosomal microarray analysis. It can be done before birth using amniocentesis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All duplications were detected using chromosomal microarray analysis (array-CGH)."
+        },
+        {
+          "src": "S6",
+          "quote": "Eight fetuses with 22q11.2 duplication syndrome diagnosed by chromosome microarray analysis (CMA) through amniocentesis"
+        }
+      ]
+    },
+    {
+      "text": "Before birth, the condition is often found by chance, after an ultrasound shows something unusual or a blood screening test gives a high result. There are no ultrasound signs that are specific to this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "in the prenatal setting, detection of the syndrome occurs incidentally after nonspecific referral indications such as ultrasound findings or abnormal screening results"
+        },
+        {
+          "src": "S2",
+          "quote": "there are no ultrasound findings strongly associated with the duplication"
+        }
+      ]
+    },
+    {
+      "text": "After birth, the condition is often diagnosed when a child has developmental problems, heart problems, or facial differences. Because the symptoms are so varied, the condition can be missed or diagnosed late.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "postnatally diagnosed individuals were most frequently referred for genetic evaluation due to neurodevelopmental disorders, cardiac anomalies, dysmorphic facial features and ophthalmological anomalies."
+        },
+        {
+          "src": "S2",
+          "quote": "the duplication counterpart has gained increasing attention due to its clinical variability and under-recognition"
+        }
+      ]
+    },
+    {
+      "text": "In many cases, the parent who carries the change has no noticeable symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "52.3% (23/44) of the cases had inherited the variant from a phenotypically normal parent"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "22q11.2 deletion syndrome (DiGeorge syndrome): This condition usually causes more consistent and severe symptoms, including heart defects and immune problems. The duplication is usually milder and more variable.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the 22q11.2 deletion syndrome is typically associated with a more consistent and severe phenotype, including well-recognized features such as heart defects and immunodeficiency."
+        },
+        {
+          "src": "S2",
+          "quote": "the duplication syndrome is characterized by milder manifestations, reduced penetrance, and a higher frequency of apparently unaffected carriers"
+        }
+      ],
+      "name": "22q11.2 deletion syndrome"
+    },
+    {
+      "text": "Because the symptoms are so varied, the condition can be under-recognized and cause diagnostic uncertainty.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the duplication presents with a markedly broader and often milder clinical spectrum, contributing to under-recognition and diagnostic uncertainty"
+        }
+      ],
+      "name": "Other genetic conditions"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is autosomal dominant, meaning one copy of the change is enough to cause features. However, many people who carry the change have no signs at all.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S2",
+          "quote": "the duplication syndrome is characterized by milder manifestations, reduced penetrance, and a higher frequency of apparently unaffected carriers"
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "In a review of 341 cases where parents were tested, 73% had inherited the duplication from a parent. In many families, the parent who carries the change has no noticeable symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Inheritance data were available in 341 cases, revealing that a considerable proportion of duplications were inherited from a parent (249/341 of cases, 73.0%)"
+        },
+        {
+          "src": "S3",
+          "quote": "52.3% (23/44) of the cases had inherited the variant from a phenotypically normal parent"
+        }
+      ],
+      "q": "Can a parent pass it on if they have no symptoms?"
+    },
+    {
+      "text": "Because the same change can cause very different symptoms in different people, it is hard to predict what a child will have. Genetic counselling can help families understand the range of possibilities.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the same duplication may be associated with markedly different clinical outcomes even within the same family"
+        },
+        {
+          "src": "S2",
+          "quote": "counseling must rely on probabilistic rather than deterministic models, taking into consideration the known variability and incomplete penetrance associated with this condition"
+        }
+      ],
+      "q": "Can we predict what our child will have?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some people with the condition have autism, attention problems, or anxiety. Other reported features include obsessive-compulsive disorder and schizophrenia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Anxiety: Occasional (29-5%)."
+        },
+        {
+          "src": "S2",
+          "quote": "behavioral difficulties and neuropsychiatric manifestations, such as autism spectrum traits and attention-deficit disorders, have been increasingly recognized in affected individuals"
+        },
+        {
+          "src": "S5",
+          "quote": "Other reported features of this duplication include cardiac, genital, and facial abnormalities as well as a range of neuropsychiatric manifestations including autism, attention deficit/hyperactivity disorder (ADHD), developmental delays, obsessive–compulsive disorder (OCD), and schizophrenia."
+        }
+      ],
+      "title": "Behaviour and mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How often does the change cause symptoms?",
+      "a": {
+        "text": "One study found that about 29.5% of people with the change had symptoms.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "The penetrance of 22q11.2 duplication was approximately 29.5% (13/44)"
+          }
+        ]
+      },
+      "b": {
+        "text": "Another review found that more than 70% of cases were inherited from a parent.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "the syndrome exhibits variable expressivity and reduced penetrance, with more than 70% of the findings to be inherited by one of the parents"
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What size and position is the duplication, and does that tell us anything about what to expect?",
+        "Should we test the parents to see if the change was inherited?",
+        "What other tests do we need to check for heart, kidney, or other problems?"
+      ]
+    },
+    {
+      "when": "About day-to-day life",
+      "qs": [
+        "What kind of support does my child need at school?",
+        "Who should we see for speech, learning, or behaviour problems?",
+        "How often should we have heart or other health check-ups?"
+      ]
+    },
+    {
+      "when": "About the family",
+      "qs": [
+        "What are the chances of having another child with the same change?",
+        "Can we have genetic counselling to understand the range of possibilities?",
+        "What should we watch for as our child grows up?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known which genes in the duplicated region are most important for causing symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "there is no clear evidence about which genes are critical for the 22q11.2 microduplication syndrome to be identified"
+        }
+      ]
+    },
+    {
+      "text": "In one study, no clear link was found between the size or position of the duplication and the symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "No clear genotype–phenotype correlation was observed in our cohort with respect to duplication size or breakpoint location."
+        }
+      ]
+    },
+    {
+      "text": "It is not known how common the condition is in the general population.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

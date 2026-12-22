@@ -1,0 +1,522 @@
+{
+  "orpha": "98815",
+  "slug": "self-limited-epilepsy-with-autonomic-seizures",
+  "name": "Self-limited epilepsy with autonomic seizures",
+  "synonyms": [
+    "Benign childhood occipital epilepsy, Panayiotopoulos type",
+    "Early-onset benign childhood occipital epilepsy",
+    "Panayiotopoulos syndrome",
+    "SeLEAS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:98815",
+      "url": "https://www.orpha.net/en/disease/detail/98815",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ferrie 2006: Panayiotopoulos syndrome: a consensus view",
+      "url": "https://doi.org/10.1017/s0012162206000508",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ferrie 2007: Autonomic status epilepticus in Panayiotopoulos syndrome and other childhood and adult epilepsies: a consensus view",
+      "url": "https://doi.org/10.1111/j.1528-1167.2007.01087.x",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Graziosi 2019: Misdiagnosis and pitfalls in Panayiotopoulos syndrome",
+      "url": "https://doi.org/10.1016/j.yebeh.2019.07.016",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Hodges 2016: Neuropsychological findings associated with Panayiotopoulos syndrome in three children",
+      "url": "https://doi.org/10.1016/j.yebeh.2015.11.012",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Zontek 2022: Gastrointestinal and Autonomic Symptoms-How to Improve the Diagnostic Process in Panayiotopoulos Syndrome?",
+      "url": "https://doi.org/10.3390/children9060814",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Oguni 2023: A reappraisal of interictal EEG characteristics in self-limited epilepsy with autonomic seizures, formerly known as Panayiotopoulos syndrome or early-onset benign occipital epilepsy",
+      "url": "https://doi.org/10.1016/j.ejpn.2023.08.004",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Akca 2019: Panayiotopoulos syndrome and Gastaut syndrome are distinct entities in terms of neuropsychological findings",
+      "url": "https://doi.org/10.1016/j.yebeh.2019.106447",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Self-limited epilepsy with autonomic seizures is a childhood epilepsy that causes seizures with strong autonomic symptoms, such as vomiting and pallor. It usually starts between ages 3 and 6 and often stops by the teenage years.",
+    "evidence": [
+      {
+        "src": "S7",
+        "quote": "The onset of PS ranges between 3–6 years, with the peak age of 4–5 years."
+      },
+      {
+        "src": "S8",
+        "quote": "O EEG foci evolve to multifocal EEG foci with a O-Fp or CPT predominance with age and disappear by 12∼16 years old."
+      },
+      {
+        "src": "S5",
+        "quote": "Panayiotopoulos syndrome (PS) is a frequent (6% among children of 1-15 years) and benign epileptic syndrome, characterized by predominantly autonomic symptoms (emesis, pallor, flushing, cyanosis, mydriasis/miosis, cardiorespiratory and thermoregulatory alterations, incontinence of urine and/or feces, hypersalivation, and modifications of intestinal motility) associated with simple motor focal seizures, which can be followed by secondary generalization."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Self-limited epilepsy with autonomic seizures, also known as Panayiotopoulos syndrome, is a common, benign childhood epilepsy. It is classified as an autonomic epilepsy rather than an occipital epilepsy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Self-limited epilepsy with autonomic seizures. ORPHA:98815. Also called: Benign childhood occipital epilepsy, Panayiotopoulos type; Early-onset benign childhood occipital epilepsy; Panayiotopoulos syndrome; SeLEAS."
+        },
+        {
+          "src": "S2",
+          "quote": "We conclude that PS is a common idiopathic, benign seizure disorder of childhood, which should be classified as an autonomic epilepsy, rather than an occipital epilepsy."
+        }
+      ]
+    },
+    {
+      "text": "The syndrome typically begins between ages 3 and 6, with a peak at 4 to 5 years. It affects children with normal physical and cognitive development. The EEG pattern changes with age, starting with occipital foci and evolving to multifocal patterns before disappearing by ages 12 to 16.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The onset of PS ranges between 3–6 years, with the peak age of 4–5 years. It affects children with normal physical and cognitive development."
+        },
+        {
+          "src": "S8",
+          "quote": "The interictal EEG characteristics of SeLEAS are multifocal EEG foci with age-dependent predominant locations; occipital (O) at 2-5 years old, and occipital and frontopolar (synchronous and independent O and Fp spikes) at 4-7 years old and centro-parieto-temporal (CPT) at 6-10 years old. O EEG foci evolve to multifocal EEG foci with a O-Fp or CPT predominance with age and disappear by 12∼16 years old."
+        }
+      ]
+    },
+    {
+      "text": "Seizures are predominantly autonomic, with vomiting occurring in almost 75% of episodes. Other symptoms include pallor, flushing, cyanosis, pupil changes, and cardiorespiratory alterations. Seizures often occur during sleep and can be prolonged, with about 50% lasting more than 30 minutes, sometimes evolving into autonomic status epilepticus.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It is essential as well that vomiting appears in almost 75 percent of PS episodes."
+        },
+        {
+          "src": "S7",
+          "quote": "Seizures in PS are usually observed during night sleep or daytime naps. Around 50% of seizures are partial or generalized tonic. It is crucial that approximately fifty percent of seizures are prolonged, last more than 30 min and often evolve into autonomic status epilepticus."
+        },
+        {
+          "src": "S5",
+          "quote": "characterized by predominantly autonomic symptoms (emesis, pallor, flushing, cyanosis, mydriasis/miosis, cardiorespiratory and thermoregulatory alterations, incontinence of urine and/or feces, hypersalivation, and modifications of intestinal motility) associated with simple motor focal seizures, which can be followed by secondary generalization."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis is based on medical history and symptoms, and is confirmed by EEG. EEG is the gold standard, showing EEG abnormalities associated with occipital spikes or occipital paroxysms in about 70 percent of affected children. The syndrome can mimic many other conditions, including gastroenteritis, encephalitis, syncope, migraine, and sleep disorders.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The diagnostic process is mainly based on medical history and presented symptomsand should be confirmed by EEG findings. Performing an EEG seems to be the gold standard in the diagnostic process and helps to exclude non-epileptic diseases, as well as it could be a tool to distinguish PS from other childhood epileptic syndromes."
+        },
+        {
+          "src": "S7",
+          "quote": "About 70 percent of affected children have EEG abnormalities associated with occipital spikes or occipital paroxysms."
+        },
+        {
+          "src": "S5",
+          "quote": "Panayiotopoulos syndrome can be extremely insidious, because it can mimic several condition, such as gastroenteritis, gastroesophageal reflux disease, encephalitis, syncope, migraine, sleep disorders, or even metabolic diseases."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is not always required due to the benign nature of the syndrome. However, prolonged seizures lasting more than 10 minutes or status epilepticus may require pharmacological treatment. The prognosis is very good, although 21% of cases may evolve into other childhood or juvenile epileptic syndromes.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Because of the benign nature of PS, anti-epileptic treatment is not always required. In the case of prolonged seizures that last more than 10 min or status epilepticus some pharmacological treatment methods should be implemented."
+        },
+        {
+          "src": "S7",
+          "quote": "Prognosis in this syndrome is very good, although 21 percent of cases are prone to evolve to other kinds of childhood or juvenile epileptic syndrome, including juvenile myoclonic epilepsy or Rolandic epileptic syndrome."
+        }
+      ]
+    },
+    {
+      "text": "Some studies suggest that children with this syndrome may have cognitive difficulties, particularly in visual memory and processing. A small study of three children found notable impairments on visual memory tasks. A study of 20 patients found that visual memory was impaired only in the group with this syndrome, and reading problems were prominent.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Neuropsychological findings suggest that the patients had notable impairments on visual memory tasks, especially in comparison with verbal memory."
+        },
+        {
+          "src": "S10",
+          "quote": "Twenty patients with PS, 20 patients with GS, and 20 healthy controls have been recruited."
+        },
+        {
+          "src": "S10",
+          "quote": "Verbal memory problems were eminent in both of the patient groups; whereas, visual memory was impaired only in the group with PS. Psychomotor speed was affected in both groups. Reading problems were prominent only in the patients with PS."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Vomiting is a key symptom",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It is essential as well that vomiting appears in almost 75 percent of PS episodes."
+        }
+      ],
+      "value": "75%"
+    },
+    {
+      "text": "Seizures often happen during sleep",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Seizures in PS are usually observed during night sleep or daytime naps."
+        }
+      ],
+      "value": "Sleep"
+    },
+    {
+      "text": "About half of seizures are prolonged",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It is crucial that approximately fifty percent of seizures are prolonged, last more than 30 min and often evolve into autonomic status epilepticus."
+        }
+      ],
+      "value": "50%"
+    },
+    {
+      "text": "In about 70 percent of affected children, an EEG test shows abnormal activity linked to spikes in the back of the brain.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "About 70 percent of affected children have EEG abnormalities associated with occipital spikes or occipital paroxysms."
+        }
+      ],
+      "value": "70%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause is not fully known, but there are indications of a genetic basis. A mutation in the SCN1A gene has been linked to the syndrome and could be a determinant of its severity.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Though there are indications of a genetic basis, the exact genes involved in the syndrome development have not been discovered. The p.Phe218.Leu mutation of SCN1A (2q24.3; MIM #182389) gene is known as a genetic factor in general epilepsy with febrile seizures plus type 2 (GEFSP2; 2q24.3; MIM #604403). It also has been linked with PS and could be a determinant of the disorder’s severity."
+        }
+      ]
+    },
+    {
+      "text": "Epileptic activity may spread to higher-level brain regions, causing focal seizures that may evolve into generalized seizures.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Primary epileptogenic activity may spread to higher-order brain areas and result in focal seizures that could evolve into generalized seizures."
+        }
+      ]
+    },
+    {
+      "text": "The seizures present with predominantly autonomic symptoms, such as nausea, retching and vomiting, which can be followed by loss of consciousness.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The most characteristic clinical features of PS are associated with the autonomic system include nausea, retching and vomiting, pupils’ dilation-mydriasis or constriction-miosis, excessive salivation, turning pale, cyanosis or flashing, deviation of head and eyes, urine or/and feces incontinence, sweating, cardiorespiratory system dysfunction, heart rhythm abnormalities such astachycardia, altered thermoregulatory responses or abnormal intestinal contractions."
+        },
+        {
+          "src": "S7",
+          "quote": "The typical seizure starts with nausea and vomiting, which is later accompanied bydifferent grades of loss of consciousness."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset is typically between ages 3 and 6, with a peak at 4 to 5 years.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The onset of PS ranges between 3–6 years, with the peak age of 4–5 years."
+        }
+      ],
+      "age": "3-6 years",
+      "title": "Early childhood"
+    },
+    {
+      "text": "The EEG pattern changes as the child grows. Between ages 2 and 5, the main abnormal activity is in the back of the brain. Between ages 4 and 7, it is in the back and front of the brain. Between ages 6 and 10, it is in the middle, side and back areas.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The interictal EEG characteristics of SeLEAS are multifocal EEG foci with age-dependent predominant locations; occipital (O) at 2-5 years old, and occipital and frontopolar (synchronous and independent O and Fp spikes) at 4-7 years old and centro-parieto-temporal (CPT) at 6-10 years old."
+        }
+      ],
+      "age": "2-10 years",
+      "title": "Childhood"
+    },
+    {
+      "text": "The EEG abnormalities usually go away by ages 12 to 16, and the condition is self-limited.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "O EEG foci evolve to multifocal EEG foci with a O-Fp or CPT predominance with age and disappear by 12∼16 years old."
+        }
+      ],
+      "age": "12-16 years",
+      "title": "Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "The autonomic nervous system is primarily affected, causing symptoms like vomiting, pallor, flushing, cyanosis, pupil changes, and cardiorespiratory alterations.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "characterized by predominantly autonomic symptoms (emesis, pallor, flushing, cyanosis, mydriasis/miosis, cardiorespiratory and thermoregulatory alterations, incontinence of urine and/or feces, hypersalivation, and modifications of intestinal motility)"
+        }
+      ],
+      "part": "Autonomic nervous system",
+      "name": "Autonomic symptoms"
+    },
+    {
+      "text": "The brain is affected, with epileptic activity that may spread to higher-level brain regions. This can cause focal seizures that may evolve into generalized seizures, and loss of consciousness.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Primary epileptogenic activity may spread to higher-order brain areas and result in focal seizures that could evolve into generalized seizures."
+        },
+        {
+          "src": "S7",
+          "quote": "The typical seizure starts with nausea and vomiting, which is later accompanied bydifferent grades of loss of consciousness."
+        }
+      ],
+      "part": "Brain",
+      "name": "Seizures and consciousness"
+    },
+    {
+      "text": "The eyes may be affected, with deviation of the eyes or head, and pupil dilation or constriction.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "deviation of head and eyes, urine or/and feces incontinence, sweating, cardiorespiratory system dysfunction, heart rhythm abnormalities such astachycardia, altered thermoregulatory responses or abnormal intestinal contractions."
+        },
+        {
+          "src": "S7",
+          "quote": "pupils dilation (mydriasis) or constriction (myosis)"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eye and head deviation"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors diagnose the condition using the medical history, symptoms, and an EEG. The EEG is the gold standard. It helps rule out non-epileptic conditions and distinguish this syndrome from other childhood epileptic syndromes.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The diagnostic process is mainly based on medical history and presented symptomsand should be confirmed by EEG findings. Performing an EEG seems to be the gold standard in the diagnostic process and helps to exclude non-epileptic diseases, as well as it could be a tool to distinguish PS from other childhood epileptic syndromes."
+        }
+      ]
+    },
+    {
+      "text": "About 70 percent of affected children have EEG abnormalities linked to spikes in the back of the brain. In rare cases, the EEG does not show epileptic foci.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "About 70 percent of affected children have EEG abnormalities associated with occipital spikes or occipital paroxysms."
+        },
+        {
+          "src": "S8",
+          "quote": "In rare cases, the EEGs do not have epileptic EEG foci."
+        }
+      ]
+    },
+    {
+      "text": "The syndrome can be mistaken for many other conditions, including gastroenteritis, encephalitis, syncope, migraine, and sleep disorders.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Panayiotopoulos syndrome can be extremely insidious, because it can mimic several condition, such as gastroenteritis, gastroesophageal reflux disease, encephalitis, syncope, migraine, sleep disorders, or even metabolic diseases."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for gastroenteritis, gastroesophageal reflux disease, encephalitis, syncope, migraine, sleep disorders, or metabolic diseases.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Panayiotopoulos syndrome can be extremely insidious, because it can mimic several condition, such as gastroenteritis, gastroesophageal reflux disease, encephalitis, syncope, migraine, sleep disorders, or even metabolic diseases."
+        }
+      ],
+      "name": "Non-epileptic conditions"
+    },
+    {
+      "text": "It can be confused with other epileptic syndromes, such as Rolandic epilepsy and Gastaut syndrome (childhood occipital visual epilepsy).",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Differential diagnosis includes other forms of epileptic syndromes such asRolandic epilepsy, described as self-limited epilepsy with centrotemporal spikes, and childhood occipital visual epilepsy named Gastaut syndrome."
+        }
+      ],
+      "name": "Other epileptic syndromes"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Anti-epileptic treatment is not always required because of the benign nature of the syndrome. However, prolonged seizures lasting more than 10 minutes or status epilepticus may require pharmacological treatment.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Because of the benign nature of PS, anti-epileptic treatment is not always required. In the case of prolonged seizures that last more than 10 min or status epilepticus some pharmacological treatment methods should be implemented."
+        }
+      ],
+      "name": "Anti-epileptic medication",
+      "use": "For prolonged seizures or status epilepticus",
+      "watch": "Not always required",
+      "standing": "In use"
+    },
+    {
+      "text": "Seizures in this syndrome can be averted by smaller doses of midazolam compared to encephalopathic ones.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Seizures in patients with PS able to be averted by smaller doses of midazolam in comparison to encephalopathic ones"
+        }
+      ],
+      "name": "Midazolam",
+      "use": "To stop seizures",
+      "watch": "Smaller doses may be effective",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "There are indications of a genetic basis, but the exact genes involved have not been discovered. A mutation in the SCN1A gene has been linked to the syndrome and could be a determinant of its severity.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Though there are indications of a genetic basis, the exact genes involved in the syndrome development have not been discovered. The p.Phe218.Leu mutation of SCN1A (2q24.3; MIM #182389) gene is known as a genetic factor in general epilepsy with febrile seizures plus type 2 (GEFSP2; 2q24.3; MIM #604403). It also has been linked with PS and could be a determinant of the disorder’s severity."
+        }
+      ],
+      "q": "Is there a genetic link?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In a small study of three children, the patients had weak skills in number work and spelling. These skills partly depend on visual memory. This may affect how well they do in these areas. Finding these problems early may help make educational and support programs.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Academically, the patients were weak in numerical operations and spelling, which both rely partially on visual memory and may affect achievement in these areas."
+        },
+        {
+          "src": "S6",
+          "quote": "Identifying such difficulties may be helpful in creating educational and remedial assistance programs for children with this syndrome, as well as developing appropriate presentation of information to these children in school."
+        }
+      ],
+      "title": "School and learning"
+    },
+    {
+      "text": "The outlook for this syndrome is very good. However, 21 percent of cases may change into other types of childhood or teenage epilepsy. These include juvenile myoclonic epilepsy or Rolandic epileptic syndrome.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Prognosis in this syndrome is very good, although 21 percent of cases are prone to evolve to other kinds of childhood or juvenile epileptic syndrome, including juvenile myoclonic epilepsy or Rolandic epileptic syndrome."
+        }
+      ],
+      "title": "Long-term outlook"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the syndrome associated with cognitive impairments?",
+      "a": {
+        "text": "A small study of three children found notable impairments on visual memory tasks.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Neuropsychological findings suggest that the patients had notable impairments on visual memory tasks, especially in comparison with verbal memory."
+          }
+        ]
+      },
+      "b": {
+        "text": "A study of 20 patients found that visual memory was impaired only in the group with this syndrome, and reading problems were prominent, but there were no noteworthy behavioral problems compared with healthy subjects.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "Twenty patients with PS, 20 patients with GS, and 20 healthy controls have been recruited."
+          },
+          {
+            "src": "S10",
+            "quote": "Verbal memory problems were eminent in both of the patient groups; whereas, visual memory was impaired only in the group with PS. Psychomotor speed was affected in both groups. Reading problems were prominent only in the patients with PS. Writing and arithmetic skills were defective in both patient groups. There were no noteworthy behavioral problems in comparison to healthy subjects."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my child's symptoms?",
+        "What tests are needed to confirm the diagnosis?",
+        "How can we tell this apart from other conditions?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Does my child need medication, or will the seizures stop on their own?",
+        "What should we do if a seizure lasts a long time?",
+        "Are there any side effects to watch for?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "Are there any activities my child should avoid?",
+        "How can we support my child's learning at school?",
+        "When should we expect the seizures to stop?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact genes involved in the syndrome's development have not been discovered.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Though there are indications of a genetic basis, the exact genes involved in the syndrome development have not been discovered."
+        }
+      ]
+    },
+    {
+      "text": "The pathogenesis and most appropriate management of autonomic status epilepticus are poorly understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Its pathogenesis and most appropriate management are poorly understood."
+        }
+      ]
+    },
+    {
+      "text": "More data are required to create algorithms that can predict the exposure to various complications of the syndrome.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "More data arerequired to create algorithms that will be able to predict the exposure to various complications of PS."
+        }
+      ]
+    }
+  ]
+}

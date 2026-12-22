@@ -1,0 +1,760 @@
+{
+  "orpha": "579",
+  "slug": "mucopolysaccharidosis-type-1",
+  "name": "Mucopolysaccharidosis type 1",
+  "synonyms": [
+    "Alpha-L-iduronidase deficiency",
+    "MPS1",
+    "MPSI",
+    "Mucopolysaccharidosis type I"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:579",
+      "url": "https://www.orpha.net/en/disease/detail/579",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "de 2011: Enzyme replacement therapy and/or hematopoietic stem cell transplantation at diagnosis in patients with mucopolysaccharidosis type I: results of a European consensus procedure",
+      "url": "https://doi.org/10.1186/1750-1172-6-55",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Langereis 2013: Treatment of hip dysplasia in patients with mucopolysaccharidosis type I after hematopoietic stem cell transplantation: results of an international consensus procedure",
+      "url": "https://doi.org/10.1186/1750-1172-8-155",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Abelin 2014: Surgical management of thoracolumbar kyphosis in mucopolysaccharidosis type 1 in a reference center",
+      "url": "https://doi.org/10.1007/s10545-013-9630-2",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Kuiper 2019: Treatment of thoracolumbar kyphosis in patients with mucopolysaccharidosis type I: results of an international consensus procedure",
+      "url": "https://doi.org/10.1186/s13023-019-0997-5",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Hampe 2020: Mucopolysaccharidosis Type I: A Review of the Natural History and Molecular Pathology",
+      "url": "https://doi.org/10.3390/cells9081838",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Kubaski 2020: Mucopolysaccharidosis Type I",
+      "url": "https://doi.org/10.3390/diagnostics10030161",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Jameson 2019: Enzyme replacement therapy with laronidase (Aldurazyme ® ) for treating mucopolysaccharidosis type I",
+      "url": "https://doi.org/10.1002/14651858.cd009354.pub5",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Dornelles 2017: Efficacy and safety of intravenous laronidase for mucopolysaccharidosis type I: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1371/journal.pone.0184065",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Braunlin 2006: Cardiac findings after enzyme replacement therapy for mucopolysaccharidosis type I",
+      "url": "https://doi.org/10.1016/j.amjcard.2006.02.047",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Arn 2009: Characterization of surgical procedures in patients with mucopolysaccharidosis type I: findings from the MPS I Registry",
+      "url": "https://doi.org/10.1016/j.jpeds.2008.12.024",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Chen 2020: Intrathecal enzyme replacement for cognitive decline in mucopolysaccharidosis type I, a randomized, open-label, controlled pilot study",
+      "url": "https://doi.org/10.1016/j.ymgme.2019.11.007",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Tomi 2006: First pregnancy and life after preimplantation genetic diagnosis by polar body analysis for mucopolysaccharidosis type I",
+      "url": "https://doi.org/10.1016/s1472-6483(10)60864-4",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Harmatz 2024: α-L-iduronidase fused with humanized anti-human transferrin receptor antibody (lepunafusp alfa) for mucopolysaccharidosis type I: A phase 1/2 trial",
+      "url": "https://doi.org/10.1016/j.ymthe.2024.01.009",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Mucopolysaccharidosis type 1 is a condition where a missing enzyme lets sugar-like substances build up in the body's tissues. This build-up causes progressive multi-organ dysfunction.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Mucopolysaccharidosis type I (MPS I) is a lysosomal storage disorder that results in the accumulation of glycosaminoglycans causing progressive multi-organ dysfunction."
+      },
+      {
+        "src": "S6",
+        "quote": "Mucopolysaccharidosis type I (MPS I) is a rare lysosomal storage disorder caused by deficiency of the enzyme alpha-L-iduronidase (IDUA) which is involved in the degradation of the glycosaminoglycans (GAGs) dermatan sulphate and heparan sulphate"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Mucopolysaccharidosis type I (MPS I) is a genetic condition passed down from both parents. It is a type of lysosomal storage disorder. It is caused by a lack of the enzyme alpha-L-iduronidase. This leads to a build-up of glycosaminoglycans, specifically dermatan sulfate and heparan sulfate, in almost all body tissues. This causes disease in multiple body systems. The range of symptoms is very broad. It ranges from the severe Hurler form (MPS I-H), which involves progressive damage to the central nervous system, to the milder Scheie form (MPS I-S), which has no central nervous system involvement.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Mucopolysaccharidosis type I (MPS I) is an autosomal recessive lysosomal storage disorder caused by a deficiency of the lysosomal hydrolase α-L-iduronidase (IDUA). The progressive accumulation of the glycosaminoglycans (GAGs) heparan sulfate and dermatan sulfate in virtually all body tissues leads to progressive multisystem disease."
+        },
+        {
+          "src": "S2",
+          "quote": "Its clinical spectrum is very broad and varies from the severe Hurler phenotype (MPS I-H) which is characterized by early and progressive central nervous system (CNS) involvement to the attenuated Scheie phenotype (MPS I-S) with no CNS involvement."
+        }
+      ]
+    },
+    {
+      "text": "The standard treatment for patients with the severe Hurler form is early haematopoietic stem cell transplantation (HSCT). This is preferably done before the age of 2.5 years. It can help preserve cognitive function as well as improving physical symptoms. Enzyme replacement therapy (ERT) with laronidase is used to treat the non-neurological symptoms of MPS I. However, the bone disease, including hip dysplasia and thoracolumbar kyphosis, does not respond well to either HSCT or ERT.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "While intravenous enzyme replacement therapy (ERT; recombinant IDUA, laronidase) is indicated for the treatment of the non-neurological manifestations of MPS I, hematopoietic stem cell transplantation (HSCT) is the treatment of choice for patients with the MPS I-H phenotype. In contrast to ERT, HSCT can preserve cognitive function in addition to ameliorating many of the somatic symptoms of MPS I. Due to the progressive nature of the CNS disease, HSCT should be performed at an early stage of the disease, preferably before the age of 2.5 years."
+        },
+        {
+          "src": "S4",
+          "quote": "Although HSCT has shown favorable effects related to several important clinical outcome parameters, the skeletal disease is particularly unresponsive to this treatment, with a variable progression of genu valgum, thoracolumbar kyphosis and hip dysplasia."
+        },
+        {
+          "src": "S6",
+          "quote": "Unfortunately, it is not alleviated by treatment with hematopoietic cell transplantation (HCT) or enzyme replacement therapy (ERT)."
+        }
+      ]
+    },
+    {
+      "text": "Bone problems, collectively called dysostosis multiplex, are often present at birth and are progressive. They include shortened long bones, short and wide collarbones, wide oar-shaped ribs, and an underdeveloped odontoid process. There is also anterior beaking of the lower thoracic and upper lumbar vertebrae, leading to secondary thoracolumbar kyphosis. Other features include bullet-shaped finger and toe bones, dysplastic femoral heads, coxa valga, and genu valgum. Progressive thoracolumbar kyphosis is now a clinically relevant skeletal complication, with a reported prevalence of 70 to 80%.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Skeletal manifestations in MPS I, collectively referred to as dysostosis multiplex, are often present at birth and are progressive. Findings include shortened long bones, short and wide clavicles, wide oarshaped ribs, odontoid hypoplasia, anterior beaking of the lower thoracic and upper lumbar vertebral bodies with secondary thoracolumbar kyphosis, bullet shaped phalanges, dysplastic femoral heads, coxa valga and genu valgum."
+        },
+        {
+          "src": "S6",
+          "quote": "With increased life expectancy, progressive thoracolumbar kyphosis is now a clinically relevant skeletal complication in MPS I patients with a reported prevalence of 70–80%."
+        }
+      ]
+    },
+    {
+      "text": "Heart disease is a common complication. Progressive heart valve problems are found in the majority (60 to 90%) of patients. Long-term enzyme replacement therapy has some clear benefits for the heart muscle. However, the heart valves appear unresponsive. The ultimate effect on the coronary blood vessels is unknown.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Cardiac disease is a common complication in patients affected with MPS I and progressive cardiac valve pathology can be found in the majority (60–90%) of patients."
+        },
+        {
+          "src": "S18",
+          "quote": "In conclusion, long-term enzyme replacement therapy has some clear benefits for the myocardium, but the cardiac valves appear unresponsive, and the ultimate effect on the coronary vasculature is unknown."
+        }
+      ]
+    },
+    {
+      "text": "Respiratory and pulmonary manifestations include upper airway obstruction manifesting in noisy breathing, snoring, and sleep apnea. As the disease progresses, tracheobronchial manifestations can emerge, including narrowing of the tracheal lumen, tracheomalacia, and bronchomalacia. Skeletal deformities of the thoracic cage also predispose patients to restrictive lung disease.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Upper airway obstruction manifests in noisy breathing, snoring, and sleep apnea."
+        },
+        {
+          "src": "S7",
+          "quote": "Initially, respiratory symptoms are more pronounced in the upper airways, but as the disease progresses, tracheobronchial manifestations can emerge, which in severe cases are frequently the cause of death. GAG deposits cause narrowing of the tracheal lumen and deformities of the trachea itself. Alterations in collagen fibers can further weaken the trachea and result in tracheomalacia and bronchomalacia."
+        },
+        {
+          "src": "S7",
+          "quote": "Finally, skeletal deformities of the thoracic cage predispose MPS I patients for restrictive lung disease."
+        }
+      ]
+    },
+    {
+      "text": "Hearing loss is common and often appears during the first year of life. It involves both conductive and sensorineural components. Eye problems include corneal clouding. This is often an early sign, occurring within the first year of life. In children with the severe Hurler form, cognitive development slows down starting around 6 to 9 months of age. It stagnates during the second year of life. It then progresses to a decline, unless the patient receives appropriate treatment at a young age.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Hearing loss in patients with MPS IH is common and presents often during the first year of life. Both conductive and sensorineural components are involved."
+        },
+        {
+          "src": "S7",
+          "quote": "Corneal clouding usually affects both eyes and progresses from photophobia in the early stages to a milky, ground glass appearance. It is often an early, albeit mild, sign and occurs within the first year of life."
+        },
+        {
+          "src": "S7",
+          "quote": "In children with MPS IH, cognitive development slows down beginning around 6–9 months of age, stagnates during the second year of life, and progresses to a decline thereafter, unless the patient receives appropriate treatment at a young age."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "The enzyme that is missing",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "caused by deficiency of the enzyme alpha-L-iduronidase (IDUA)"
+        }
+      ],
+      "value": "Alpha-L-iduronidase"
+    },
+    {
+      "text": "The substances that build up",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "which is involved in the degradation of the glycosaminoglycans (GAGs) dermatan sulphate and heparan sulphate"
+        }
+      ],
+      "value": "Dermatan and heparan sulfate"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two copies of a faulty gene, one from each parent, which means their body does not make enough of the enzyme alpha-L-iduronidase.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S6",
+          "quote": "Mucopolysaccharidosis type I (MPS I) is a rare lysosomal storage disorder caused by deficiency of the enzyme alpha-L-iduronidase (IDUA)"
+        }
+      ]
+    },
+    {
+      "text": "Without this enzyme, two types of sugar-like molecules called glycosaminoglycans (dermatan sulfate and heparan sulfate) cannot be broken down properly.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "which is involved in the degradation of the glycosaminoglycans (GAGs) dermatan sulphate and heparan sulphate"
+        }
+      ]
+    },
+    {
+      "text": "These molecules build up in the tissues throughout the body, leading to progressive multisystem disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The progressive accumulation of the glycosaminoglycans (GAGs) heparan sulfate and dermatan sulfate in virtually all body tissues leads to progressive multisystem disease."
+        }
+      ]
+    },
+    {
+      "text": "The build-up causes the tissues to absorb more water and become inflated.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Extracellular GAG deposits cause the tissue to absorb more water and become inflated."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the ongoing build-up interferes with the organization of collagen and elastin fibers.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "GAG deposits and GAG-laden cells also interfere with the organization of collagen and elastin fibers."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the first 6 months of life, early symptoms can include hernias, coarse facial features, recurrent rhinitis, upper airway obstructions in the absence of infection, and thoracolumbar kyphosis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Earliest symptoms, which present during the first 6 months of life, include hernias, coarse facial features, recurrent rhinitis and/or upper airway obstructions in the absence of infection, and thoracolumbar kyphosis."
+        }
+      ],
+      "age": "0-6 months",
+      "title": "First 6 months"
+    },
+    {
+      "text": "In children with the severe Hurler form, cognitive development slows down starting around 6 to 9 months of age. It stagnates during the second year of life. It then progresses to a decline, unless the patient receives appropriate treatment at a young age.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In children with MPS IH, cognitive development slows down beginning around 6–9 months of age, stagnates during the second year of life, and progresses to a decline thereafter, unless the patient receives appropriate treatment at a young age."
+        }
+      ],
+      "age": "6-9 months onwards",
+      "title": "Cognitive development"
+    },
+    {
+      "text": "Late manifestations include lower airway obstructions and cognitive decline.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Finally, late manifestations including lower airway obstructions and cognitive decline emerge."
+        }
+      ],
+      "age": "",
+      "title": "Late manifestations"
+    }
+  ],
+  "body": [
+    {
+      "text": "The bones are affected by a condition called dysostosis multiplex. This includes shortened long bones, short and wide collarbones, wide oar-shaped ribs, and bullet-shaped finger and toe bones. The bones in the spine are underdeveloped. This may lead to a curved spine, with or without a sideways curve. Problems with the hips lead to a complex form of hip dysplasia. This is often accompanied by the top of the thigh bone becoming deformed, slipping out of place, or coming completely out of the socket.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Skeletal manifestations in MPS I, collectively referred to as dysostosis multiplex, are often present at birth and are progressive. Findings include shortened long bones, short and wide clavicles, wide oarshaped ribs, odontoid hypoplasia, anterior beaking of the lower thoracic and upper lumbar vertebral bodies with secondary thoracolumbar kyphosis, bullet shaped phalanges, dysplastic femoral heads, coxa valga and genu valgum."
+        },
+        {
+          "src": "S4",
+          "quote": "Typically, the growth of the long bones is stunted, vertebral bodies are hypoplastic, which may result in kyphosis with or without scoliosis, and the knees are in the valgus position. Hip abnormalities, due to failure of ossification of the lateral acetabular roof, medial proximal epiphyseal growth failure of the femur and coxa valga, lead to a complex form of hip dysplasia that is often accompanied by deformation, subluxation or dislocation of the femoral head"
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Skeletal system"
+    },
+    {
+      "text": "The respiratory system is affected by upper airway obstruction, which manifests in noisy breathing, snoring, and sleep apnea. As the disease progresses, tracheobronchial manifestations can emerge, including narrowing of the tracheal lumen, tracheomalacia, and bronchomalacia. Skeletal deformities of the thoracic cage predispose patients to restrictive lung disease.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Upper airway obstruction manifests in noisy breathing, snoring, and sleep apnea."
+        },
+        {
+          "src": "S7",
+          "quote": "Initially, respiratory symptoms are more pronounced in the upper airways, but as the disease progresses, tracheobronchial manifestations can emerge, which in severe cases are frequently the cause of death. GAG deposits cause narrowing of the tracheal lumen and deformities of the trachea itself. Alterations in collagen fibers can further weaken the trachea and result in tracheomalacia and bronchomalacia."
+        },
+        {
+          "src": "S7",
+          "quote": "Finally, skeletal deformities of the thoracic cage predispose MPS I patients for restrictive lung disease."
+        }
+      ],
+      "part": "Lungs and airways",
+      "name": "Respiratory system"
+    },
+    {
+      "text": "The eyes are affected by corneal clouding, which is often an early sign occurring within the first year of life. Other ocular manifestations include glaucoma, retinal degeneration, and optic nerve swelling.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Corneal clouding usually affects both eyes and progresses from photophobia in the early stages to a milky, ground glass appearance. It is often an early, albeit mild, sign and occurs within the first year of life."
+        },
+        {
+          "src": "S7",
+          "quote": "Ocular manifestations of MPS I are caused by GAG deposits in the majority of ocular tissues and include corneal clouding, ocular hypertension/glaucoma, retinal degeneration, optic nerve swelling/atrophy, refractive errors, and ocular motility abnormalities."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Hearing loss is common and often appears during the first year of life. It involves both conductive and sensorineural components. Recurrent middle ear infections are a universal problem with the disease. They can be a presenting symptom.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Hearing loss in patients with MPS IH is common and presents often during the first year of life. Both conductive and sensorineural components are involved."
+        },
+        {
+          "src": "S7",
+          "quote": "Recurrent otitis media is a universal problem with the disease and can be a presenting symptom."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "In the severe Hurler form, the central nervous system is affected. Cognitive development slows down starting around 6 to 9 months of age. It stagnates during the second year of life. It then progresses to a decline, unless the patient receives appropriate treatment at a young age. Anatomically, patients display abnormalities in the white matter, dilated perivascular spaces, atrophy, cervical spinal cord compression, and hydrocephalus.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In children with MPS IH, cognitive development slows down beginning around 6–9 months of age, stagnates during the second year of life, and progresses to a decline thereafter, unless the patient receives appropriate treatment at a young age."
+        },
+        {
+          "src": "S7",
+          "quote": "Anatomically, MPS IH patients display abnormalities in the white matter dilated perivascular spaces (PVS), atrophy, cervical spinal cord compression, and hydrocephalus."
+        }
+      ],
+      "part": "Brain and spinal cord",
+      "name": "Central nervous system"
+    },
+    {
+      "text": "The liver and spleen can become enlarged (hepatosplenomegaly), which is common. Although the organs may be vastly enlarged, storage of glycosaminoglycans in the liver and spleen does not lead to organ dysfunction.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Protuberance of the abdomen caused by progressive hepatosplenomegaly is common. Although the organs may be vastly enlarged, storage of GAGs in the liver and spleen does not lead to organ dysfunction."
+        }
+      ],
+      "part": "Liver and spleen",
+      "name": "Liver and spleen"
+    },
+    {
+      "text": "The face can show coarse features. These include a broad nose and flared nostrils, prominent brow ridges, large rounded cheeks, thick lips, and an enlarged protruding tongue. The skin may be thickened and inelastic.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Parents’ early observation often includes their child’s unusual appearance, including hirsutism, enlarged head, and characteristic facial features: a broad nose and flared nostrils, prominent supraorbital ridges, large rounded cheeks, thick lips, and an enlarged protruding tongue."
+        },
+        {
+          "src": "S7",
+          "quote": "The skin may be thickened and inelastic."
+        }
+      ],
+      "part": "Face and skin",
+      "name": "Face and skin"
+    }
+  ],
+  "checks": [
+    {
+      "text": "For people with MPS I, scans of the spine and brain using MRI are advised every two years. Before any surgery to fix a curved spine, it is vital to use MRI to check the spine and brain. This is to see if the spinal canal is narrowed, if the spinal cord is squeezed, and if there is extra fluid in the brain. These problems can happen in places away from the main curve.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "While spinal and brain MRIs are recommended every other year in MPS I patients, it is essential to assess the spinal column and brain by MRI prior to kyphosis surgery for the presence and degree of spinal stenosis and cord compression at sites away from the deformity, as well as hydrocephalus."
+        }
+      ],
+      "organ": "Spine and brain",
+      "test": "MRI",
+      "who": "All patients",
+      "start": "From diagnosis",
+      "repeat": "Every other year"
+    },
+    {
+      "text": "Hearing loss is common in MPS I. It often starts early and gets worse over time. For this reason, hearing tests should be done regularly for people with MPS I.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Because of the high frequency of hearing loss, its early onset, and progressive nature, auditory tests should be performed regularly in MPS I patients."
+        }
+      ],
+      "organ": "Ears",
+      "test": "Audiometry",
+      "who": "All patients",
+      "start": "",
+      "repeat": "Regularly"
+    },
+    {
+      "text": "People with MPS I should have their eyes checked often. This is recommended every six months to every year.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Frequent (half-yearly to annual) assessments of ocular manifestations are recommended for patients with MPS I."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ocular assessment",
+      "who": "All patients",
+      "start": "",
+      "repeat": "Half-yearly to annual"
+    },
+    {
+      "text": "Soon after a diagnosis of MPS I, all patients should be checked for hip problems. This check should look at how bad the problems are. It should use X-rays and include at least one front view X-ray of the pelvis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The presence and severity of hip abnormalities should be assessed soon after the diagnosis of MPS I in all patients. This should be done according to radiographic studies and include at least an AP pelvic X-ray study."
+        }
+      ],
+      "organ": "Hips",
+      "test": "AP pelvic X-ray",
+      "who": "All patients",
+      "start": "Soon after diagnosis",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is based on the quantification of alpha-L-iduronidase coupled with glycosaminoglycan analysis and gene sequencing.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The diagnosis is based on the quantification of α-l-iduronidase coupled with glycosaminoglycan analysis and gene sequencing."
+        }
+      ]
+    },
+    {
+      "text": "The first signs of the condition are not specific, which makes early diagnosis hard. A baby with the condition looks healthy at birth. The signs that appear in the first six months are vague, so the diagnosis is often delayed.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "However, the initial symptoms are nonspecific and impede early diagnosis."
+        },
+        {
+          "src": "S7",
+          "quote": "At birth, the afflicted neonate appears healthy; and symptoms that develop during the first 6 months of life are vague and thus, diagnosis is often delayed."
+        }
+      ]
+    },
+    {
+      "text": "Newborn screening can now find MPS I early. This means treatment can start within the first days of life. This may lead to a big change in how the disease progresses.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Newborn screening is now allowing the early identification of MPS I patients, who can then be treated within their first days of life, potentially leading to a dramatic change in the disease's progression."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The way hip problems develop in people with severe MPS I (MPS I-H) is different from the more common type of hip problem called developmental dysplasia of the hip (DDH). Because of this, information about how DDH develops cannot be used to predict what will happen to the hips in people with severe MPS I who have had a transplant.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Because the pathophysiology of hip dysplasia in MPS I-H patients differs from the relatively common developmental dysplasia of the hip (DDH), data on the course of the disease in DDH cannot be used to predict the course of the hip dysplasia in transplanted MPS I-H patients."
+        }
+      ],
+      "name": "Developmental dysplasia of the hip"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Laronidase (Aldurazyme) is a medicine given through a drip into a vein. It is used to treat the non-brain symptoms of MPS I. In a randomised, double-blind, placebo-controlled study of 45 patients, laronidase showed statistically significant improvements in lung function (measured by forced vital capacity) and in the distance walked in six minutes, compared to a placebo. Levels of certain waste products in the urine were also significantly reduced. There were improvements in an enlarged liver, sleep apnoea, and shallow breathing. Antibodies against laronidase were found in nearly all patients in the treatment group, but this had no clear effect on their health. Reactions to the infusion happened in both groups, but all were mild and none needed medical treatment or stopping the infusion. At the currently recommended dose, laronidase does not cross the blood-brain barrier and so has no effect on the central nervous system.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "One study (45 participants) met the inclusion criteria. This double-blind, placebo-controlled, randomised, multinational study looked at laronidase at a dose of 0.58 mg/kg/week versus placebo in people with mucopolysaccharidosis type I. All primary outcomes listed in this review were studied in this study. The laronidase group achieved statistically significant improvements in per cent predicted forced vital capacity compared to placebo, MD 5.60 (95% confidence intervals 1.24 to 9.96) (low-quality evidence) and in the six-minute-walk test (mean improvement of 38.1 metres in the laronidase group; P = 0.039, when using a prospectively planned analysis of covariance) (low-quality evidence). The levels of urinary glycoaminoglycans were also significantly reduced (low-quality evidence). In addition, there were improvements in hepatomegaly, sleep apnoea and hypopnoea. Laronidase antibodies were detected in nearly all participants in the treatment group with no apparent clinical effect and titres were reducing by the end of the study (very low-quality evidence). Infusion-related adverse reactions occurred in both groups but all were mild and none necessitated medical intervention or infusion cessation (low-quality evidence)."
+        },
+        {
+          "src": "S15",
+          "quote": "At the currently recommended dosage, laronidase does not cross the blood–brain barrier and, therefore, has no effect on the central nervous system."
+        },
+        {
+          "src": "S4",
+          "quote": "While intravenous enzyme replacement therapy (ERT; recombinant IDUA, laronidase) is indicated for the treatment of the non-neurological manifestations of MPS I"
+        }
+      ],
+      "name": "Laronidase (Aldurazyme)",
+      "use": "To treat the non-neurological manifestations of MPS I",
+      "watch": "Infusion-related adverse reactions, which are usually mild. Antibodies to the drug are common but have no apparent clinical effect. It does not cross the blood-brain barrier and has no effect on the central nervous system.",
+      "standing": "In use"
+    },
+    {
+      "text": "For the severe Hurler form, a stem cell transplant is the treatment of choice. Unlike enzyme replacement, it can help keep brain function intact while also easing many of the body's symptoms. Because the brain disease worsens over time, the transplant should be done early, ideally before 2.5 years of age. A European consensus says this is the preferred treatment for severe cases diagnosed before 2.5 years. For some people with an intermediate form, a transplant may be considered if a suitable donor is available, but there are no data on how well it works for that form. All people with the condition, including those who have not had a transplant or whose transplant has failed, may benefit significantly from enzyme replacement therapy. This should be started at diagnosis and may help while waiting for a transplant.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "While intravenous enzyme replacement therapy (ERT; recombinant IDUA, laronidase) is indicated for the treatment of the non-neurological manifestations of MPS I, hematopoietic stem cell transplantation (HSCT) is the treatment of choice for patients with the MPS I-H phenotype. In contrast to ERT, HSCT can preserve cognitive function in addition to ameliorating many of the somatic symptoms of MPS I. Due to the progressive nature of the CNS disease, HSCT should be performed at an early stage of the disease, preferably before the age of 2.5 years."
+        },
+        {
+          "src": "S2",
+          "quote": "1) The preferred treatment for patients with MPS I-H diagnosed before age 2.5 yrs is HSCT; 2) In individual patients with an intermediate phenotype HSCT may be considered if there is a suitable donor. However, there are no data on efficacy of HSCT in patients with this phenotype; 3) All MPS I patients including those who have not been transplanted or whose graft has failed may benefit significantly from ERT; 4) ERT should be started at diagnosis and may be of value in patients awaiting HSCT."
+        }
+      ],
+      "name": "Hematopoietic stem cell transplantation (HSCT)",
+      "use": "To treat the severe Hurler phenotype (MPS I-H), to preserve cognitive function and ameliorate somatic symptoms",
+      "watch": "It should be performed at an early stage of the disease, preferably before the age of 2.5 years. There are no data on efficacy in patients with an intermediate phenotype.",
+      "standing": "In use"
+    },
+    {
+      "text": "A treatment that gives laronidase directly into the fluid around the brain and spinal cord is being tested. A randomised, open-label, controlled pilot study of this treatment in eight people with a milder form of MPS I and cognitive impairment found no significant effect on cognitive impairment over a two-year treatment period. Side effects included pain (at the injection site, in the back, or in the groin), headache, neck spasm, and temporary blurry vision. There were seven serious side effects, one of which was judged as possibly related (a headache that required hospitalisation).",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "This study is a randomized, open-label, controlled pilot study of intrathecal laronidase in eight attenuated MPS I patients with cognitive impairment."
+        },
+        {
+          "src": "S25",
+          "quote": "There was no significant effect of intrathecal laronidase on cognitive impairment in older, attenuated MPS I patients over a two-year treatment period."
+        },
+        {
+          "src": "S25",
+          "quote": "Adverse events included pain (injection site, back, groin), headache, neck spasm, and transient blurry vision. There were seven serious adverse events, one judged as possibly related (headache requiring hospitalization)."
+        }
+      ],
+      "name": "Intrathecal laronidase",
+      "use": "To treat cognitive impairment in attenuated MPS I",
+      "watch": "Pain, headache, neck spasm, and transient blurry vision. In a small pilot study of 8 patients, there was no significant effect on cognitive impairment over two years.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Lepunafusp alfa is a new genetically modified protein. It is made by joining IDUA (an enzyme) with an antibody that targets the transferrin receptor. A first-in-human study was done to check the safety, how the body handles the drug, and its possible effectiveness in 18 people with MPS I. No major safety problems were seen. A drop in heparan sulfate in the fluid around the brain and spinal cord suggested the drug successfully crossed the blood-brain barrier. Lower levels of waste products in the urine and blood suggested its effect on the body was similar to that of laronidase.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "We have developed a novel genetically modified protein consisting of IDUA fused with humanized anti-human transferrin receptor antibody (lepunafusp alfa; JR-171), which has been shown in nonclinical studies to be distributed to major organs, including the brain, bringing about systemic reductions in heparan sulfate (HS) and dermatan sulfate concentrations."
+        },
+        {
+          "src": "S27",
+          "quote": "Subsequently, a first-in-human study was conducted to evaluate the safety, pharmacokinetics, and exploratory efficacy of JR-171 in 18 patients with MPS I. No notable safety issues were observed."
+        },
+        {
+          "src": "S27",
+          "quote": "Decreased HS in the cerebrospinal fluid suggested successful delivery of JR-171 across the BBB, while suppressed urine and serum concentrations of the substrates indicated that its somatic efficacy was comparable to that of laronidase."
+        }
+      ],
+      "name": "Lepunafusp alfa (JR-171)",
+      "use": "To treat systemic and central nervous system symptoms of MPS I",
+      "watch": "No notable safety issues were observed in a first-in-human study of 18 patients.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Early corrective surgery for people with severe MPS I (MPS I-H) and hip problems should be considered. A group of experts concluded this. However, they did not fully agree on whether this surgery should be offered to all people with hip problems to prevent complications, or whether a more cautious approach is better, where surgery is only done for those who develop significant symptoms from their hip problems. Early surgery is mainly aimed at preventing complications (like pain or dislocation) later in life. It needs to be done at a relatively early age, before the head of the thigh bone becomes deformed. Because the thigh bone and hip socket do not have enough ability to reshape, these operations are best done before the age of 6 to 7 years, or earlier, to try to prevent the deformity from getting worse.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The panel concluded that early corrective surgery for MPS I-H patients with hip dysplasia should be considered. However, there was no full consensus as to whether such a procedure should be offered to all patients with hip dysplasia to prevent complications or whether a more conservative approach with surgical intervention only in those patients who develop clinically relevant symptoms due to the hip dysplasia is warranted."
+        },
+        {
+          "src": "S4",
+          "quote": "Early reconstructive surgery is primarily aimed at the prevention of complications (pain, dislocation) later in life and needs to be performed at a relatively early age, before deformation of the femoral head."
+        },
+        {
+          "src": "S4",
+          "quote": "Because of the lack of sufficient remodeling potential of the femur and acetabulum, these procedures are best performed before the age of 6–7 years or earlier to attempt to prevent progressive deformity."
+        }
+      ],
+      "name": "Early corrective hip surgery",
+      "use": "To prevent complications (pain, dislocation) later in life in patients with hip dysplasia",
+      "watch": "It should be performed at a relatively early age, before deformation of the femoral head, ideally before the age of 6-7 years. There is no full consensus on whether it should be offered to all patients.",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery is needed when a curved spine keeps getting worse despite orthopaedic treatment, which makes the imbalance of the trunk worse. Based on our experience, a type of surgery that fuses the spine all the way around should be recommended to achieve a stable correction. Managing the surgery requires a team of different specialists because of the multiple body systems affected and the neurological risks specific to metabolic disorders. The timing of surgery depends on how fast the spinal curve is progressing and how flexible it is, whether there are symptoms, the child's growth potential, and any other health conditions. If surgery is needed, it is generally done between the ages of 5 and 13.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Surgery is necessary when kyphosis is progressive despite orthopedic management, aggravating the multifactorial trunk imbalance. Regarding our experience, circumferential arthrodesis should be recommended to achieve stable correction. Surgical management requires a multidisciplinary approach due to multisystemic failure and neurological risks specific to metabolic disorders."
+        },
+        {
+          "src": "S6",
+          "quote": "The timing of surgery depends on the progression and flexibility of the spinal deformity, the presence of symptoms, growth potential and comorbidities. If indicated, surgery is generally performed between 5 and 13 years of age."
+        }
+      ],
+      "name": "Kyphosis surgery",
+      "use": "To correct progressive thoracolumbar kyphosis",
+      "watch": "Surgery is generally performed between 5 and 13 years of age. It requires a multidisciplinary approach due to multisystemic failure and neurological risks.",
+      "standing": "In use"
+    },
+    {
+      "text": "Supportive care is vital for a good quality of life. It may involve several operations over a person's lifetime. The most frequent operations are myringotomies (small cuts in the eardrum) and related procedures, hernia repair, removal of the adenoids and tonsils, and carpal tunnel release.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Supportive care is very important to improve quality of life and might include several surgeries throughout the life course."
+        },
+        {
+          "src": "S23",
+          "quote": "The most common were myringotomies and related procedures, hernia repair, adenoidectomy/tonsillectomy, and carpal-tunnel release."
+        }
+      ],
+      "name": "Supportive care and surgeries",
+      "use": "To improve quality of life and manage specific symptoms",
+      "watch": "May include several surgeries throughout the life course, such as myringotomies, hernia repair, adenoidectomy/tonsillectomy, and carpal-tunnel release.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "MPS I is an autosomal recessive condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Preimplantation genetic diagnosis may help at-risk couples avoid pregnancies with known genetic diseases. For mucopolysaccharidosis type I, analyzing polar bodies is a workable method for this testing. It may be an acceptable option for couples with moral objections to selecting embryos, or in countries where genetic testing of embryos is banned.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "Preimplantation genetic diagnosis (PGD) may help couples at risk to avoid pregnancies with known genetic diseases."
+        },
+        {
+          "src": "S26",
+          "quote": "For MPS I, PB analysis is a feasible way to perform PGD and it may be an acceptable alternative for couples with moral objections to embryo selection, or for countries in which genetic testing of the embryo is prohibited."
+        }
+      ],
+      "q": "What are the options for family planning?"
+    }
+  ],
+  "living": [],
+  "differ": [
+    {
+      "q": "Should early corrective hip surgery be offered to all patients with hip dysplasia?",
+      "a": {
+        "text": "Most experts favour early corrective surgery. This aims to stop the hip joint from gradually slipping out of place. It also helps prevent joint wear and tear later on. The goal of early reconstructive surgery is to avoid future problems like pain or the hip coming completely out of its socket. This operation needs to happen at a relatively young age. It must be done before the ball of the hip bone becomes misshapen.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Most experts preferred early corrective surgery to prevent progressive hip subluxation and subsequent arthrosis."
+          },
+          {
+            "src": "S4",
+            "quote": "Early reconstructive surgery is primarily aimed at the prevention of complications (pain, dislocation) later in life and needs to be performed at a relatively early age, before deformation of the femoral head."
+          }
+        ]
+      },
+      "b": {
+        "text": "A small number of panel members chose a more conservative approach. They only recommended surgery if long-term hip pain developed. This pain is caused by the ball of the hip bone not fitting correctly into the socket. Not every patient will develop pain or a dislocated hip. Therefore, specialists may choose to watch the hip condition closely. They would only consider surgery if symptoms appear that affect the patient’s quality of life.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Since not all patients develop hip pain or functional disabilities as a consequence of hip dysplasia, at least not before early adolescence, a minority of panel members opted for a more conservative approach. They elected surgical intervention only if chronic hip pain, due to the misalignment of the femoral head and acetabulum, develops."
+          },
+          {
+            "src": "S4",
+            "quote": "As not all patients will develop pain and/or hip dislocation, specialists may also choose to monitor the hip dysplasia and only consider surgery when symptoms develop that interfere with the patient’s quality of life."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific phenotype of my child's MPS I, and how will this affect their treatment plan?",
+        "What are the signs and symptoms we should watch for in the early stages of the disease?",
+        "How will we monitor the progression of the disease, and how often will we need to have check-ups?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "What are the benefits and risks of the recommended treatment for my child's specific phenotype?",
+        "How will the treatment affect my child's cognitive development and physical abilities?",
+        "What are the potential side effects of the treatment, and how will they be managed?"
+      ]
+    },
+    {
+      "when": "For long-term care",
+      "qs": [
+        "What kind of support services will my child need as they grow older, such as special education or physical therapy?",
+        "How will we manage the long-term effects of the disease on my child's bones, heart, and lungs?",
+        "What are the options for family planning and genetic testing for future children?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The pathomechanisms involved in cognitive impairment are not fully understood. They appear to be dependent on defects in heparan sulfate metabolism. This is because individuals with mucopolysaccharidosis disorders that retain normal heparan sulfate catabolism show normal cognitive development.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The pathomechanisms involved in cognitive impairment are not fully understood, but appear to be dependent on defects in heparan sulfate (HS) metabolism, as individuals with MPS disorders that retain normal HS catabolism show normal cognitive development."
+        }
+      ]
+    },
+    {
+      "text": "The ultimate effect of long-term enzyme replacement therapy on the coronary vasculature is unknown.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "In conclusion, long-term enzyme replacement therapy has some clear benefits for the myocardium, but the cardiac valves appear unresponsive, and the ultimate effect on the coronary vasculature is unknown."
+        }
+      ]
+    }
+  ]
+}

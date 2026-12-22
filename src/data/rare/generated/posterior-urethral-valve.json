@@ -1,0 +1,580 @@
+{
+  "orpha": "93110",
+  "slug": "posterior-urethral-valve",
+  "name": "Posterior urethral valve",
+  "synonyms": [
+    "PUV"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:93110",
+      "url": "https://www.orpha.net/en/disease/detail/93110",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Rabinowitz 1979: Upper tract management when posterior urethral valve ablation is insufficient",
+      "url": "https://doi.org/10.1016/s0022-5347(17)56414-9",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Lukong 2014: Role of vesicostomy in the management of posterior urethral valve in Sub-Saharan Africa",
+      "url": "https://doi.org/10.1016/j.jpurol.2013.06.004",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Magawa 2018: In utero spontaneous bladder rupture in a fetus with posterior urethral valve: A case report of prenatal diagnosis and management",
+      "url": "https://doi.org/10.1111/jog.13646",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Rojas-Ticona 2020: Serial voiding urosonography in posterior urethral valve diagnosis and management in pediatric patients",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32166922/",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Gabrielson 2023: Infantile versus childhood posterior urethral valve diagnosis: management patterns and clinical outcomes at opposite ends of the spectrum",
+      "url": "https://doi.org/10.1016/j.jpurol.2023.05.013",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Tharwat 2025: Bladder Neck Incision in Posterior Urethral Valve Management: a Meta-Analysis with Insights into Adjunctive Bladder Interventions",
+      "url": "https://doi.org/10.1007/s11934-025-01309-w",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Wong 2016: Why do undescended testes and posterior urethral valve occur together?",
+      "url": "https://doi.org/10.1007/s00383-016-3883-4",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Ekarat 2023: Posterior urethral valve in thai boys",
+      "url": "https://doi.org/10.1186/s12887-023-04281-x",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Abdelhalim 2020: Effect of Early Oxybutynin Treatment on Posterior Urethral Valve Outcomes in Infants: A Randomized Controlled Trial",
+      "url": "https://doi.org/10.1097/ju.0000000000000691",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Schober 2010: Pyospermia in an adult cohort with persistent lower urinary tract symptoms and a history of ablated posterior urethral valve",
+      "url": "https://doi.org/10.1016/j.jpurol.2010.09.003",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Sharma 2001: Prognostic significance of distal renal tubular acidosis in posterior urethral valve",
+      "url": "https://doi.org/10.1007/s004670100590",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Kahraman 2025: Impact of posterior urethral valve on patient quality of life and caregiver burden",
+      "url": "https://doi.org/10.1007/s00345-025-05970-1",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Elkashef 2026: Efficacy and Tolerability of Overnight Bladder Drainage Post Posterior Urethral Valve Ablation on Upper and Lower Urinary Tracts: A Randomized Controlled Trial",
+      "url": "https://doi.org/10.1097/ju.0000000000005226",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "ELghareeb 2026: Concomitant Bladder Neck Incision in Patients with Posterior Urethral Valve and Blad-der Neck Hypertrophy: Short-term Outcomes of a Randomized Controlled Trial",
+      "url": "https://doi.org/10.1590/s1677-5538.ibju.2025.0539",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "NCT06439862: Study of the Quality of Life in School Aged-children With Posterior Urethral Valves",
+      "url": "https://clinicaltrials.gov/study/NCT06439862",
+      "kind": "trial"
+    },
+    "S27": {
+      "label": "NCT06737016: Efficacy and Safety of Tamsulosin for Children with Posterior Urethral Valve.",
+      "url": "https://clinicaltrials.gov/study/NCT06737016",
+      "kind": "trial"
+    },
+    "S28": {
+      "label": "NCT07527442: Efficacy and Safety of Circumcision Alone on Risk of Febrile Urinary Tract Infections in Boys With Posterior Urethral Valves: a Prospective Randomized Open-label Multicentric Trial Enriched With Historic Controls.",
+      "url": "https://clinicaltrials.gov/study/NCT07527442",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Posterior urethral valve is a birth defect where a thin membrane blocks the male urethra. It traps urine in the bladder and can damage the kidneys before birth.",
+    "evidence": [
+      {
+        "src": "S15",
+        "quote": "Posterior urethral valve (PUV) is the most common congenital bladder outlet obstruction in boys, causing renal damage beginning in utero."
+      },
+      {
+        "src": "S26",
+        "quote": "Posterior urethral valves (PUV) are the most common congenital obstructive lesion of the urethra, affecting from 1 per 3000 to 1 per 8000 live births."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Posterior urethral valve is a congenital obstruction of the male urethra that can cause significant renal damage from fetal life. It is the most common cause of congenital bladder outlet obstruction in boys.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Posterior urethral valve (PUV) is the most common congenital bladder outlet obstruction in boys, causing renal damage beginning in utero."
+        }
+      ]
+    },
+    {
+      "text": "A late diagnosis of posterior urethral valve reflects an overall milder disease process.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "These findings provide evidence that a late PUV diagnosis reflects an overall milder disease process."
+        }
+      ]
+    },
+    {
+      "text": "Most boys are managed by primary valve ablation. Bladder neck incision combined with valve ablation can improve bladder function and reduce the need for additional interventions compared to valve ablation alone.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Of 105 boys with posterior urethral valves managed during a 10-year period most were managed by primary valve ablation."
+        },
+        {
+          "src": "S8",
+          "quote": "BNI combined with valve ablation could improves bladder function and reduces the need for additional interventions compared to VA alone."
+        }
+      ]
+    },
+    {
+      "text": "Lifelong follow-up for kidney and bladder function is essential for all patients with posterior urethral valve.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Lifelong follow-up for renal and bladder functions is essential for all PUV patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Chronic kidney disease",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Chronic kidney disease: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Vesicoureteral reflux",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Vesicoureteral reflux: Frequent (79-30%)."
+        }
+      ],
+      "value": "Frequent"
+    },
+    {
+      "text": "Undescended testes in patients with posterior urethral valve",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "UDT occurred in 12-17 % of PUV compared with 1-2 % in the control population, consistent with a 10-fold increase."
+        }
+      ],
+      "value": "12-17%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Posterior urethral valves are the most common congenital obstructive lesion of the urethra.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "Posterior urethral valves (PUV) are the most common congenital obstructive lesion of the urethra, affecting from 1 per 3000 to 1 per 8000 live births."
+        }
+      ]
+    },
+    {
+      "text": "The membrane blocks urine from leaving the bladder.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Posterior urethral valve (PUV) is the most common congenital bladder outlet obstruction in boys, causing renal damage beginning in utero."
+        }
+      ]
+    },
+    {
+      "text": "Bladder dysfunction in infancy is due to an overactive and small poorly compliant bladder.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "Bladder dysfunction is due to an overactive and small poorly compliant bladder during infancy."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In one case, a fetus with posterior urethral valve was found to have low amniotic fluid (oligohydramnios) and fluid in the abdomen (fetal ascites) at 26 weeks of pregnancy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Fetal ascites and oligohydramnios were diagnosed at 26 weeks' gestational age."
+        }
+      ],
+      "age": "Fetal",
+      "title": "Fetal"
+    },
+    {
+      "text": "Presentation can include urinary tract infections, poor urine stream, or dribbling.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The most common presentations were urinary tract infection (UTI), poor urine stream and urinary dribbling in 26 (33.8%), 19 (24.7%) and 11 (14.3%) boys, respectively."
+        }
+      ],
+      "age": "Infant/Child",
+      "title": "Infant/Child"
+    },
+    {
+      "text": "A late diagnosis of posterior urethral valve reflects an overall milder disease process.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "These findings provide evidence that a late PUV diagnosis reflects an overall milder disease process."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Bladder outlet obstruction is a frequent finding in posterior urethral valve.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Bladder outlet obstruction: Frequent (79-30%)."
+        }
+      ],
+      "part": "Urethra",
+      "name": "Urethra"
+    },
+    {
+      "text": "The bladder can become overactive and develop diverticula.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Bladder diverticulum: Occasional (29-5%)."
+        },
+        {
+          "src": "S26",
+          "quote": "Bladder dysfunction is due to an overactive and small poorly compliant bladder during infancy."
+        }
+      ],
+      "part": "Bladder",
+      "name": "Bladder"
+    },
+    {
+      "text": "The kidneys can swell (hydronephrosis) and develop chronic kidney disease.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hydronephrosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Chronic kidney disease: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    }
+  ],
+  "checks": [
+    {
+      "text": "All patients need lifelong checks of kidney and bladder function.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Lifelong follow-up for renal and bladder functions is essential for all PUV patients."
+        }
+      ],
+      "organ": "Kidneys and bladder",
+      "test": "Renal and bladder function tests",
+      "who": "All patients",
+      "start": "After diagnosis",
+      "repeat": "Lifelong"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "In one case, prenatal diagnosis included finding low amniotic fluid (oligohydramnios) and fluid in the abdomen (fetal ascites) at 26 weeks of pregnancy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Fetal ascites and oligohydramnios were diagnosed at 26 weeks' gestational age."
+        }
+      ]
+    },
+    {
+      "text": "Voiding cystourethrogram is a key test to confirm the valve and check for reflux.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "voiding/expressive cystourethrogram confirmed dilated posterior urethra and vesicoureteric reflux in all 23 patients."
+        }
+      ]
+    },
+    {
+      "text": "Repeated ultrasound scans of the bladder while a child passes urine can help doctors check on children with a blockage in the back of the urethra.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Serial voiding urosonography (SVU) is a useful complementary test in pediatric patients with posterior urethral valve."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Distal urethral mucocele was diagnosed in a study of pediatric patients with suspected posterior urethral valve.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "15 PUV cases, 1 case of distal urethral mucocele, and 1 case of bladder diverticulum obstructing the urethra were diagnosed."
+        }
+      ],
+      "name": "Distal urethral mucocele"
+    },
+    {
+      "text": "Bladder diverticulum obstructing the urethra was diagnosed in a study of pediatric patients with suspected posterior urethral valve.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "15 PUV cases, 1 case of distal urethral mucocele, and 1 case of bladder diverticulum obstructing the urethra were diagnosed."
+        }
+      ],
+      "name": "Bladder diverticulum"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Valve ablation is the primary treatment to remove the obstruction.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Of 105 boys with posterior urethral valves managed during a 10-year period most were managed by primary valve ablation."
+        }
+      ],
+      "name": "Valve ablation",
+      "use": "To remove the obstructing valve",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A small opening made from the bladder to the skin can be a useful short-term way to drain urine in babies and young children with a blockage in the back of the urethra, if the kidneys and tubes above are not blocked and if a specialist cannot easily remove the blockage with a camera.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Vesicostomy is a useful temporising mode of urinary diversion in neonates and infants with posterior urethral valve (in the absence of unobstructed upper tracts) when facilities for endoscopic valve ablation are not readily available."
+        }
+      ],
+      "name": "Vesicostomy",
+      "use": "Temporary urinary diversion",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Bladder neck incision combined with valve ablation can improve bladder function and reduce the need for additional interventions compared to valve ablation alone.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "BNI combined with valve ablation could improves bladder function and reduces the need for additional interventions compared to VA alone."
+        }
+      ],
+      "name": "Bladder neck incision",
+      "use": "To improve voiding dysfunction after valve ablation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In babies, a medicine called oxybutynin may help the swelling in the kidneys and the backflow of urine into the tubes improve after a camera is used to remove the blockage, but regular checks are still needed.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Oxybutynin enhances hydronephrosis improvement and vesicoureteral reflux resolution following primary endoscopic valve ablation in infants but periodic monitoring is warranted."
+        }
+      ],
+      "name": "Oxybutynin",
+      "use": "To improve bladder function after valve ablation",
+      "watch": "Periodic monitoring is warranted",
+      "standing": "In use"
+    },
+    {
+      "text": "Tamsulosin, a selective alpha-1 adrenergic blocker, is being studied as therapy in children with posterior urethral valve post valve ablation.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "To determine whether there is a role for Tamsulosin, A Selective Alpha-1 Adrenergic Blocker, as therapy in children with Posterior Urethral Valve post valve ablation , and whether there are side effects involved."
+        }
+      ],
+      "name": "Tamsulosin",
+      "use": "As therapy in children with posterior urethral valve post valve ablation",
+      "watch": "Side effects are being evaluated in a clinical trial",
+      "standing": "In trials"
+    },
+    {
+      "text": "Draining the bladder overnight may improve swelling in the kidneys, backflow of urine, growth of the kidney tissue, problems with the shape and working of the bladder, daytime wetting, and large amounts of urine at night that remain after a camera is used to remove the blockage, but it may not be comfortable for the child.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "OBD, apart from patients' tolerability, improves HN, VUR, renal parenchymal growth, abnormal bladder morphology and dynamics, daytime continence, and nocturnal polyuria that persist after EVA with no consequent renal function affection or febrile UTIs."
+        }
+      ],
+      "name": "Overnight bladder drainage",
+      "use": "To improve upper and lower urinary tract function after valve ablation",
+      "watch": "Patients' tolerability is a concern",
+      "standing": "In use"
+    },
+    {
+      "text": "Antibiotic prophylaxis is used to prevent febrile urinary tract infections in boys with posterior urethral valves. A trial is comparing circumcision alone with circumcision plus antibiotic prophylaxis for this purpose.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "Boys with posterior urethral valves (PUV) are at increased risk of developing febrile urinary tract infections (fUTIs). As shown in the CIRCUP trial, circumcision plus antibiotic prophylaxis reduces the risk of FUTIs compared with antibiotic prophylaxis alone. This multicenter randomised controlled trial prospectively compares circumcision alone with circumcision plus antibiotic prophylaxis for the prevention of fUTIs in boys with PUV, enriched with external historical data from the CIRCUP trial)"
+        }
+      ],
+      "name": "Antibiotic prophylaxis",
+      "use": "Prevention of febrile urinary tract infections",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can be inherited in an autosomal recessive or X-linked recessive pattern, but it is also not applicable in some cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive, Not applicable, X-linked recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Boys aged 7-18 years with posterior urethral valve experience lower quality of life than healthy peers.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Boys aged 7-18 years with PUV experience lower QoL than healthy peers."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "Lower urinary tract symptoms are a major factor in reduced quality of life and increased caregiver burden.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Lower urinary tract symptoms are a major contributing factor to both reduced QoL in patients and increased caregiver burden."
+        }
+      ],
+      "title": "Caregiver burden"
+    },
+    {
+      "text": "Some young men may experience fertility issues due to infections in the reproductive tract.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "A significant finding of pyospermia and bacterial growth in semen culture is reported in a subpopulation of young men with a history of PUV and severe lower urinary tract symptoms. This may have an impact on fertility."
+        }
+      ],
+      "title": "Fertility"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does bladder neck incision improve outcomes?",
+      "a": {
+        "text": "A meta-analysis suggests it improves bladder function and reduces need for additional interventions.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "BNI combined with valve ablation could improves bladder function and reduces the need for additional interventions compared to VA alone."
+          }
+        ]
+      },
+      "b": {
+        "text": "A randomised trial found that adding BNI to VA did not lead to fewer short-term reoperations or better upper urinary tract results than VA alone.",
+        "evidence": [
+          {
+            "src": "S24",
+            "quote": "Concomitant BNI with VA does not confer a lower short-term reoperation rate or better upper urinary tract outcomes compared to VA only."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "How severe is the blockage and what does it mean for my child's kidneys?",
+        "What tests will we need to check the bladder and kidneys?",
+        "What are the options for treatment and what are the risks of each?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "What signs of infection or kidney problems should we watch for at home?",
+        "How often will we need follow-up appointments and what will they involve?",
+        "What can we do to help my child's bladder recover?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What are the chances of my child developing kidney disease later in life?",
+        "How will this condition affect my child's school and social life?",
+        "What should we expect in terms of fertility and adult health?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The cause of the link between undescended testes and posterior urethral valve is uncertain.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Four main theories of causation have been proposed, each of which have some merit but little supporting evidence, leaving the cause of simultaneous occurrence of PUV and UDT uncertain."
+        }
+      ]
+    },
+    {
+      "text": "The prognostic significance of distal renal tubular acidosis in the development of overt nephropathy in children with posterior urethral valves is not clear.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The prognostic significance of distal renal tubular acidosis (DRTA) in the development of overt nephropathy (ON) in children with posterior urethral valves (PUV) is not clear."
+        }
+      ]
+    }
+  ]
+}

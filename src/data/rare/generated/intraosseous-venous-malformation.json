@@ -1,0 +1,344 @@
+{
+  "orpha": "715923",
+  "slug": "intraosseous-venous-malformation",
+  "name": "Intraosseous venous malformation",
+  "synonyms": [
+    "Low-flow vascular malformation of the bone",
+    "IOVM"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:715923",
+      "url": "https://www.orpha.net/en/disease/detail/715923",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Srinivasan 2019: Intraosseous venous malformation of the craniofacial region: diagnosis and management",
+      "url": "https://doi.org/10.1016/j.bjoms.2019.10.308",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Fábián 2018: Intraosseous venous malformation of the zygomatico-orbital complex. Case report and literature review with focus on confusions in vascular lesion terms",
+      "url": "https://doi.org/10.1007/s10006-018-0691-0",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Bhattacharjee 2024: Blood within the bone: orbital intraosseous venous malformation",
+      "url": "https://doi.org/10.1080/01676830.2024.2303761",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Shabto 2025: Intraosseous venous malformation of the frontal bone with extension into the frontal sinus and orbit",
+      "url": "https://doi.org/10.1080/01676830.2024.2363218",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Intraosseous venous malformation is a rare, slow-growing disorder of the bone. It is present from before birth or at birth.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Age of onset: Antenatal, Neonatal."
+      },
+      {
+        "src": "S4",
+        "quote": "OIVM is an exceptionally rare disorder with a gradually progressive benign course."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Intraosseous venous malformation (IOVM) is a rare vascular lesion that develops within the bone. It is a low-flow malformation. In one report, eight cases were inappropriately labelled as haemangioma by clinicians, pathologists, and radiologists.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Also called: Low-flow vascular malformation of the bone; IOVM."
+        },
+        {
+          "src": "S2",
+          "quote": "We report eight cases of intraosseous venous malformation that were inappropriately labelled as haemangioma by clinicians, pathologists, and radiologists."
+        }
+      ]
+    },
+    {
+      "text": "The condition is present from before birth or at birth. The facial bones, including the frontal and zygomatic bones, are commonly involved. The lesion grows slowly and can expand the bone.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        },
+        {
+          "src": "S4",
+          "quote": "Frontal and zygomatic bones were most frequently affected and expansile bony lesion was the most common CT scan finding."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is made using cross-sectional imaging and histological and immunohistochemical investigations, including GLUT1 staining. Histology shows vascular spaces lined by endothelial cells, separated by bony tissue.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We highlight tailored management, and describe the clinical features, results of investigations to aid accurate designation (histological and immunohistochemical, including GLUT1 staining and cross-sectional imaging), and outcomes."
+        },
+        {
+          "src": "S4",
+          "quote": "Histopathology revealed vascular spaces with endothelial lining, separated by bony trabeculae in all patients."
+        }
+      ]
+    },
+    {
+      "text": "Treatment options include surgical ablation, intravascular embolization, and primary reconstruction. Complete excision with reconstruction of the resultant defect is the preferred treatment strategy and without known recurrence.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Complete excision with reconstruction of resultant defect is the preferred treatment strategy and without known recurrence."
+        },
+        {
+          "src": "S3",
+          "quote": "We present a case for zygomatic intraosseous venous malformation of traumatic etiology with growth dynamics presentation and a multidisciplinary treatment approach, with intravascular embolization surgical ablation and primary reconstructruction using a titanium patient-specific implant (PSI), and a review of the literature for intraosseous vascular lesions of the facial skeleton focusing on the diagnostic syntagms used by the involved medical personnel, to shed light on the confusions over these terms."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Before birth or at birth"
+    },
+    {
+      "text": "How it behaves",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "OIVM is an exceptionally rare disorder with a gradually progressive benign course."
+        }
+      ],
+      "value": "Slow-growing and benign"
+    },
+    {
+      "text": "Common locations",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Frontal and zygomatic bones were most frequently affected and expansile bony lesion was the most common CT scan finding."
+        }
+      ],
+      "value": "Facial bones"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition can be present from before birth or at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "The lesion can cause the bone to expand.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Frontal and zygomatic bones were most frequently affected and expansile bony lesion was the most common CT scan finding."
+        }
+      ]
+    },
+    {
+      "text": "The condition can cause the eye to bulge.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Proptosis was noted in five cases (83.33%), and the duration of symptoms ranged from 6 months to 10 years."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The malformation is present.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Antenatal, Neonatal",
+      "title": "Before birth or at birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "The malformation is inside the bone and can cause it to expand.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Frontal and zygomatic bones were most frequently affected and expansile bony lesion was the most common CT scan finding."
+        }
+      ],
+      "part": "Bone",
+      "name": "Bone"
+    },
+    {
+      "text": "Proptosis, or bulging of the eye, was noted in five cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Proptosis was noted in five cases (83.33%), and the duration of symptoms ranged from 6 months to 10 years."
+        }
+      ],
+      "part": "Eye",
+      "name": "Eye"
+    },
+    {
+      "text": "In one case, the malformation extended into the frontal sinus and orbit.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We present a novel case of intraosseous venous malformation of the frontal bone with dehiscence of the inner table of the frontal calvarium and extension into the frontal sinus and orbit."
+        }
+      ],
+      "part": "Sinuses",
+      "name": "Sinuses"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Imaging, such as CT scans, is used to see the lesion and how it affects the bone.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Frontal and zygomatic bones were most frequently affected and expansile bony lesion was the most common CT scan finding."
+        }
+      ]
+    },
+    {
+      "text": "A biopsy is taken to confirm the diagnosis. The tissue shows vascular spaces lined by endothelial cells, separated by bony tissue.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Histopathology revealed vascular spaces with endothelial lining, separated by bony trabeculae in all patients."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "In one report, eight cases of intraosseous venous malformation were inappropriately labelled as haemangioma by clinicians, pathologists, and radiologists. Investigations to aid accurate designation include histological and immunohistochemical tests, including GLUT1 staining, and cross-sectional imaging.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We report eight cases of intraosseous venous malformation that were inappropriately labelled as haemangioma by clinicians, pathologists, and radiologists."
+        },
+        {
+          "src": "S2",
+          "quote": "We highlight tailored management, and describe the clinical features, results of investigations to aid accurate designation (histological and immunohistochemical, including GLUT1 staining and cross-sectional imaging), and outcomes."
+        }
+      ],
+      "name": "Haemangioma"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Two patients were regularly followed-up after incision biopsy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "two were regularly followed-up after incision biopsy (33.33%)."
+        }
+      ],
+      "name": "Observation",
+      "use": "Monitoring after biopsy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "The lesion is removed, and the bone is reconstructed. This is the preferred treatment strategy and without known recurrence.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Complete excision with reconstruction of resultant defect is the preferred treatment strategy and without known recurrence."
+        }
+      ],
+      "name": "Surgical removal",
+      "use": "Removing the lesion and reconstructing the bone",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Blood flow to the lesion is reduced before surgery.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Three patients underwent pre-operative embolization of feeders followed by en bloc excision of mass and surgical reconstruction (50%); one patient was managed with partial excision (16.66%) while two were regularly followed-up after incision biopsy (33.33%)."
+        }
+      ],
+      "name": "Embolization",
+      "use": "Reducing blood flow before surgery",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern. This means a child must inherit two copies of the gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of vascular lesion does my child have?",
+        "How will we know if it is growing?",
+        "What are the signs of a haemangioma versus a venous malformation?"
+      ]
+    },
+    {
+      "when": "Before treatment",
+      "qs": [
+        "What are the risks of surgery for this type of lesion?",
+        "Is embolization needed before surgery?",
+        "What will the reconstruction look like?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "How often will we need to check the lesion?",
+        "What should we watch for at home?",
+        "Can the lesion come back after treatment?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

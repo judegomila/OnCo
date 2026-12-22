@@ -1,0 +1,435 @@
+{
+  "orpha": "1207",
+  "slug": "pulmonary-atresia-with-ventricular-septal-defect",
+  "name": "Pulmonary atresia with ventricular septal defect",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1207",
+      "url": "https://www.orpha.net/en/disease/detail/1207",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Kwak 2011: Surgical management of pulmonary atresia with ventricular septal defect: early total correction versus shunt",
+      "url": "https://doi.org/10.1016/j.athoracsur.2011.01.014",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Belli 2007: Surgical management of pulmonary atresia with ventricular septal defect in late adolescence and adulthood",
+      "url": "https://doi.org/10.1016/j.ejcts.2006.11.035",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Garrocho-Rangel 2017: Dental management of pediatric patients affected by pulmonary atresia with ventricular septal defect: A scoping review",
+      "url": "https://doi.org/10.4317/medoral.21864",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Mair 2003: Management of Pulmonary Atresia with Ventricular Septal Defect",
+      "url": "https://doi.org/10.1007/s11936-003-0047-3",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Ikai 2018: Surgical strategies for pulmonary atresia with ventricular septal defect associated with major aortopulmonary collateral arteries",
+      "url": "https://doi.org/10.1007/s11748-018-0948-4",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Abdel 2019: Imaging of Pulmonary Atresia With Ventricular Septal Defect",
+      "url": "https://doi.org/10.1097/rct.0000000000000938",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Elhedai 2022: Comparison of staged repair versus single-stage complete repair for pulmonary atresia with ventricular septal defect: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1007/s12055-021-01296-w",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Trezzi 2022: The Modern Surgical Approach to Pulmonary Atresia with Ventricular Septal Defect and Major Aortopulmonary Collateral Arteries",
+      "url": "https://doi.org/10.3390/children9040515",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Wong-Siegel 2025: Pulmonary Atresia and Ventricular Septal Defect Without Major Aortopulmonary Collateral Arteries: Diagnostic Evaluation and the Role of Ductal Stenting",
+      "url": "https://doi.org/10.1177/21501351241269953",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Gurson 2025: Pulmonary Atresia With Ventricular Septal Defect Without Major Aorto-Pulmonary Collateral Arteries: Echocardiography and the Role of Computed Tomography and Magnetic Resonance Imaging",
+      "url": "https://doi.org/10.1177/21501351241289128",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Drenthen 2006: Pregnancy after biventricular repair for pulmonary atresia with ventricular septal defect",
+      "url": "https://doi.org/10.1016/j.amjcard.2006.01.094",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Lertsakulpiriya 2020: Current era outcomes of pulmonary atresia with ventricular septal defect: A single center cohort in Thailand",
+      "url": "https://doi.org/10.1038/s41598-020-61879-2",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Muhali 2026: Complex Cyanotic Congenital Heart Disease in Pregnancy: Survival With Unrepaired Pulmonary Atresia and Ventricular Septal Defect - A Case Report",
+      "url": "https://doi.org/10.1177/11795468261460805",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Pulmonary atresia with ventricular septal defect is a complex congenital heart condition where the right ventricle is blocked from sending blood to the lungs and a hole exists between the heart's lower chambers. This prevents normal blood flow to the lungs, causing low oxygen levels in the blood.",
+    "evidence": [
+      {
+        "src": "S15",
+        "quote": "pulmonary atresia with ventricular septal defect (pa/vsd) is a complex cyanotic congenital heart disease with a wide-range of presentations and treatment strategies, depending on the source of pulmonary circulation, anatomy of pulmonary arteries (pas), and major aortopulmonary collateral arteries (mapcas)."
+      },
+      {
+        "src": "S16",
+        "quote": "Pulmonary atresia with ventricular septal defect and systemic-to-pulmonary collateral supply is a severe conotruncal malformation characterized by complete right ventricular outflow tract obstruction, a large ventricular septal defect, and absence of a main pulmonary artery."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pulmonary atresia with ventricular septal defect is a complex congenital heart disease where the right ventricle is completely blocked from sending blood to the lungs, and a hole exists between the heart's lower chambers. This condition prevents normal blood flow from the heart to the lungs, leading to low oxygen levels in the blood.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "pulmonary atresia with ventricular septal defect (pa/vsd) is a complex cyanotic congenital heart disease with a wide-range of presentations and treatment strategies, depending on the source of pulmonary circulation, anatomy of pulmonary arteries (pas), and major aortopulmonary collateral arteries (mapcas)."
+        },
+        {
+          "src": "S16",
+          "quote": "Pulmonary atresia with ventricular septal defect and systemic-to-pulmonary collateral supply is a severe conotruncal malformation characterized by complete right ventricular outflow tract obstruction, a large ventricular septal defect, and absence of a main pulmonary artery."
+        }
+      ]
+    },
+    {
+      "text": "This condition changes a lot from person to person. Different sources of blood flow to the lungs make the heart defect more complex. They also lead to different ways of treating it.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Pulmonary atresia with ventricular septal defect and major aortopulmonary collaterals is a complex congenital heart defect that includes a heterogeneous subgroup of patients. Variation in the sources of pulmonary blood flow contributes to the complexity of the lesion and the diversity of approaches to its management."
+        }
+      ]
+    },
+    {
+      "text": "Treatment typically involves surgical repair, which can be done in one stage or multiple stages. Modern surgical techniques have improved outcomes, with many patients achieving complete repair.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Regardless of the strategy, outcomes have altered the natural history of the disease, with a complete repair rate of approximately 80% and low early and late mortality rates."
+        },
+        {
+          "src": "S7",
+          "quote": "Unifocalization procedures have permitted eventual complete correction in patients with nonconfluent pulmonary artery segments, and advances in infant surgery have enabled most patients to achieve correction in the early childhood years."
+        }
+      ]
+    },
+    {
+      "text": "Corrected patients may need periodic conduit replacement because the ideal extracardiac conduit has yet to be developed.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Although the ideal extracardiac conduit has yet to be developed, necessitating periodic conduit replacement in corrected patients, the late results in this group of patients are generally excellent, with many now achieving survival well into the adulthood years with good quality of life."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 per 10,000 births"
+    },
+    {
+      "text": "Complete repair rate",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Regardless of the strategy, outcomes have altered the natural history of the disease, with a complete repair rate of approximately 80% and low early and late mortality rates."
+        }
+      ],
+      "value": "Approximately 80%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The pulmonary valve is completely blocked (atresia), preventing blood from flowing from the right ventricle to the lungs.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Pulmonary atresia with ventricular septal defect and systemic-to-pulmonary collateral supply is a severe conotruncal malformation characterized by complete right ventricular outflow tract obstruction, a large ventricular septal defect, and absence of a main pulmonary artery."
+        }
+      ]
+    },
+    {
+      "text": "A hole (ventricular septal defect) exists between the heart's lower chambers, allowing blood to mix.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Pulmonary atresia with ventricular septal defect and systemic-to-pulmonary collateral supply is a severe conotruncal malformation characterized by complete right ventricular outflow tract obstruction, a large ventricular septal defect, and absence of a main pulmonary artery."
+        }
+      ]
+    },
+    {
+      "text": "People with pulmonary atresia and a ventricular septal defect do not have forward blood flow to the lungs. They need a treatment in the newborn period to keep or improve this blood flow.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Patients with pulmonary atresia (PA) and a ventricular septal defect (VSD), similar to those with tetralogy of Fallot and PA without major aortopulmonary collateral arteries, lack antegrade pulmonary blood flow, and thus require a neonatal intervention for stabilization or augmentation of pulmonary blood flow."
+        }
+      ]
+    },
+    {
+      "text": "Low oxygen levels in the blood (cyanosis) result from this condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This disorder leads to the systemic circulation of oxygen-poor blood (cyanosis), with associated features and consequences in the oral cavity."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns may require urgent intervention to stabilize blood flow to the lungs.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Patients with pulmonary atresia (PA) and a ventricular septal defect (VSD), similar to those with tetralogy of Fallot and PA without major aortopulmonary collateral arteries, lack antegrade pulmonary blood flow, and thus require a neonatal intervention for stabilization or augmentation of pulmonary blood flow."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Neonatal intervention"
+    },
+    {
+      "text": "Infants may undergo surgical repair, either as a single-stage or staged procedure, to correct the heart defect.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We changed our surgical strategy for pulmonary atresia with ventricular septal defect from shunt operation to early total correction as an initial procedure since 2004."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Surgical repair"
+    },
+    {
+      "text": "Corrected patients may require periodic conduit replacement.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Although the ideal extracardiac conduit has yet to be developed, necessitating periodic conduit replacement in corrected patients, the late results in this group of patients are generally excellent, with many now achieving survival well into the adulthood years with good quality of life."
+        }
+      ],
+      "age": "",
+      "title": "Follow-up procedures"
+    },
+    {
+      "text": "Patients with unoperated or palliated pulmonary atresia with ventricular septal defect can reach adult age but remain symptomatic.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In presence of adequate pulmonary blood flow, patients presenting with unoperated or palliated pulmonary atresia with ventricular septal defect (PA/VSD) can reach adult age. However, they remain symptomatic with a limited life expectancy."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Long-term monitoring"
+    }
+  ],
+  "body": [
+    {
+      "text": "The heart's right ventricle is blocked from sending blood to the lungs.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Pulmonary atresia with ventricular septal defect and systemic-to-pulmonary collateral supply is a severe conotruncal malformation characterized by complete right ventricular outflow tract obstruction, a large ventricular septal defect, and absence of a main pulmonary artery."
+        }
+      ],
+      "part": "Heart",
+      "name": "Right ventricle obstruction"
+    },
+    {
+      "text": "This condition leads to the systemic circulation of oxygen-poor blood (cyanosis).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This disorder leads to the systemic circulation of oxygen-poor blood (cyanosis), with associated features and consequences in the oral cavity."
+        }
+      ],
+      "part": "",
+      "name": "Poor oxygenation"
+    },
+    {
+      "text": "Collateral arteries (MAPCAs) may develop to supply blood to the lungs, but these can be variable and complex.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Pulmonary atresia with ventricular septal defect and major aortopulmonary collaterals is a complex congenital heart defect that includes a heterogeneous subgroup of patients. Variation in the sources of pulmonary blood flow contributes to the complexity of the lesion and the diversity of approaches to its management."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Collateral arteries"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Pulmonary atresia with ventricular septal defect is usually diagnosed by echocardiography, which can be done prenatally or after birth.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Pulmonary atresia with ventricular septal defect (PA-VSD) is usually diagnosed by transthoracic or fetal echocardiography, with the prenatal diagnosis being feasible and accurate if fetal cardiology services are available."
+        }
+      ]
+    },
+    {
+      "text": "Cardiac computed tomography can be used to demonstrate the pulmonary artery anatomy and define coronary artery, systemic and pulmonary venous, and aortic arch anatomies.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Cardiac computed tomography (CT) can answer many of the questions not answered by TTE, including demonstrating the PA anatomy and defining coronary artery, systemic and pulmonary venous, and aortic arch anatomies."
+        }
+      ]
+    },
+    {
+      "text": "Before surgery, scans using computed tomography angiography and magnetic resonance angiography are important. They show the full anatomy and help plan treatment.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Preoperative imaging of pulmonary atresia with ventricular septal defect with computed tomography angiography and magnetic resonance angiography is important for complete anatomical delineation and planning for treatment."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Tetralogy of Fallot",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Patients with pulmonary atresia (PA) and a ventricular septal defect (VSD), similar to those with tetralogy of Fallot and PA without major aortopulmonary collateral arteries, lack antegrade pulmonary blood flow, and thus require a neonatal intervention for stabilization or augmentation of pulmonary blood flow."
+        }
+      ],
+      "name": "Tetralogy of Fallot"
+    },
+    {
+      "text": "Pulmonary atresia without major aortopulmonary collateral arteries",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Patients with pulmonary atresia (PA) and a ventricular septal defect (VSD), similar to those with tetralogy of Fallot and PA without major aortopulmonary collateral arteries, lack antegrade pulmonary blood flow, and thus require a neonatal intervention for stabilization or augmentation of pulmonary blood flow."
+        }
+      ],
+      "name": "Pulmonary atresia without MAPCAs"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "The aim of surgery is to separate the body and lung blood circuits. It also aims to keep right ventricular pressure as low as possible.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Unifocalization and rehabilitation focus on mobilization of collateral arteries and growth of native pulmonary arteries, respectively, with the ultimate surgical goal of achieving separated systemic and pulmonary circulations with the lowest possible right ventricular pressure."
+        }
+      ],
+      "name": "Surgical repair",
+      "use": "To correct the heart defect",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "After the main repair, keeping right ventricular pressure as low as possible is essential. This may need combination or hybrid therapy using catheter and surgical treatment.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Furthermore, for the maintenance of the lowest possible right ventricular pressure after definitive repair, combination therapy or hybrid therapy with catheter and surgical intervention is essential."
+        }
+      ],
+      "name": "Catheter-based interventions",
+      "use": "To maintain the lowest possible right ventricular pressure after definitive repair",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ductal stenting is a management option for patients with pulmonary atresia and a ventricular septal defect.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The role of ductal stenting in the management of these patients, and the current literature supporting it, will be reviewed."
+        }
+      ],
+      "name": "Ductal stenting",
+      "use": "To manage pulmonary atresia and ventricular septal defect",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Successful pregnancy in patients with biventricular repair of pulmonary atresia with ventricular septal defect is possible, although often complicated by serious clinically significant events.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In conclusion, successful pregnancy in patients with biventricular repair of PAVSD is possible, although often complicated by serious clinically significant events."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Early diagnosis and treatment, together with long-term follow-up of children with pulmonary atresia with ventricular septal defect, are the best approaches for achieving enhanced patient psychological well-being and good quality of life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Pediatric Dentists should bear in mind that early diagnosis and treatment, together a long-term follow-up of children with PA/VSD, continue to be the best approaches for achieving enhanced patient psychological well-being and, in consequence, their good quality of life."
+        }
+      ],
+      "title": "Dental care"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific anatomy of my child's heart and lungs?",
+        "What are the options for treatment, and what are the risks and benefits of each?",
+        "How will my child's condition be monitored over time?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What is the goal of the surgery, and what are the expected outcomes?",
+        "What are the potential complications of the surgery?",
+        "How will my child recover after the surgery?"
+      ]
+    },
+    {
+      "when": "Long-term follow-up",
+      "qs": [
+        "What are the signs of complications that I should watch for?",
+        "How often will my child need to see a cardiologist?",
+        "Are there any restrictions on physical activity or other activities?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The optimal timing and technique for surgical repair is still being studied.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Future high-quality randomised studies with robust methodological qualities are encouraged to evaluate the optimal timing and technique for repair of PAVSD, by analysing more outcomes in large patient groups and multi-centre studies."
+        }
+      ]
+    }
+  ]
+}

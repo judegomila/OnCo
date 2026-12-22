@@ -1,0 +1,691 @@
+{
+  "orpha": "79481",
+  "slug": "pemphigus-foliaceus",
+  "name": "Pemphigus foliaceus",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:79481",
+      "url": "https://www.orpha.net/en/disease/detail/79481",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Porro 2019: Consensus on the treatment of autoimmune bullous dermatoses: pemphigus vulgaris and pemphigus foliaceus - Brazilian Society of Dermatology",
+      "url": "https://doi.org/10.1590/abd1806-4841.2019940206",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Loh 2017: Rituximab in the management of juvenile pemphigus foliaceus",
+      "url": "https://doi.org/10.5070/d3236035373",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Tavakolpour 2018: Pemphigus trigger factors: special focus on pemphigus vulgaris and pemphigus foliaceus",
+      "url": "https://doi.org/10.1007/s00403-017-1790-8",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Hans-Filho 2018: Fogo selvagem: endemic pemphigus foliaceus",
+      "url": "https://doi.org/10.1590/abd1806-4841.20188235",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Lee 2021: Network meta-analysis-based comparison of first-line steroid-sparing adjuvants in the treatment of pemphigus vulgaris and pemphigus foliaceus",
+      "url": "https://doi.org/10.1016/j.jaad.2020.08.028",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Masmoudi 2019: Update on immunogenetics of Tunisian endemic pemphigus foliaceus",
+      "url": "https://doi.org/10.1002/jlb.mr0318-132r",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Matthews 2022: Comorbid mental health issues in patients with pemphigus vulgaris and pemphigus foliaceus",
+      "url": "https://doi.org/10.1111/ced.14916",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Evans 2019: Childhood pemphigus foliaceus presenting as a polycyclic eruption: Case report and review of the literature",
+      "url": "https://doi.org/10.1111/pde.13750",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Mimouni 2003: Treatment of pemphigus vulgaris and pemphigus foliaceus with mycophenolate mofetil",
+      "url": "https://doi.org/10.1001/archderm.139.6.739",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Augusto 2012: Activating KIR and HLA Bw4 ligands are associated to decreased susceptibility to pemphigus foliaceus, an autoimmune blistering skin disease",
+      "url": "https://doi.org/10.1371/journal.pone.0039991",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Maho-Vaillant 2022: FcRn Antagonism Leads to a Decrease of Desmoglein-Specific B Cells: Secondary Analysis of a Phase 2 Study of Efgartigimod in Pemphigus Vulgaris and Pemphigus Foliaceus",
+      "url": "https://doi.org/10.3389/fimmu.2022.863095",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Yang 2020: Validation of the BIOCHIP test for the diagnosis of bullous pemphigoid, pemphigus vulgaris and pemphigus foliaceus",
+      "url": "https://doi.org/10.1111/jdv.15770",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Kokolios 2018: New onset pemphigus foliaceus during pregnancy: A rare case",
+      "url": "https://doi.org/10.1016/j.ijwd.2017.10.010",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Sadeghinia 2026: Efficacy and tolerability of rituximab in patients with pemphigus foliaceus: a single-centre retrospective cohort study",
+      "url": "https://doi.org/10.1093/skinhd/vzag025",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Pemphigus foliaceus is an autoimmune blistering skin disease. It causes bullous skin lesions, and frequent signs include crusting, redness, scaling, and scalp abnormalities.",
+    "evidence": [
+      {
+        "src": "S14",
+        "quote": "Pemphigus foliaceus (PF) is an autoimmune blistering skin disease characterized by the presence of bullous skin lesions, the absence of mucous tissue involvement, and the production of auto-antibodies directed against a keratinocyte transmembrane protein localized in the desmosome and member of the cadherines, desmoglein 1."
+      },
+      {
+        "src": "S1",
+        "quote": "Abnormality of the scalp: Frequent (79-30%). Crusting erythematous dermatitis: Frequent (79-30%). Abnormal blistering of the skin: Frequent (79-30%). Erythema: Frequent (79-30%). Erythematous plaque: Frequent (79-30%). Scaling skin: Frequent (79-30%). Skin erosion: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pemphigus foliaceus is an autoimmune blistering disease where the immune system produces antibodies against desmoglein 1, a protein that helps skin cells stick together. This causes the upper layers of the skin to separate, a process called acantholysis, leading to blisters.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Pemphigus foliaceus (PF) is an autoimmune blistering skin disease characterized by the presence of bullous skin lesions, the absence of mucous tissue involvement, and the production of auto-antibodies directed against a keratinocyte transmembrane protein localized in the desmosome and member of the cadherines, desmoglein 1."
+        },
+        {
+          "src": "S14",
+          "quote": "These pathogenic auto-antibodies are responsible for the intra-epidermal formation of blisters through the loss of keratinocyte adhesion, the so-called acantholysis process."
+        }
+      ]
+    },
+    {
+      "text": "The condition is most common in middle age. In endemic areas, it often affects young people and adults exposed to rural environments. The disease is usually chronic.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pemphigus foliaceus (PF) is a blistering disorder most commonly presenting in middle age."
+        },
+        {
+          "src": "S10",
+          "quote": "It affects young people and adults who have been exposed to rural areas, with occurrence of familial cases."
+        },
+        {
+          "src": "S10",
+          "quote": "The progression is usually chronic, and therapy varies according to clinical presentation, but generally requires systemic corticosteroid therapy associated with adjuvant immunosuppressive treatment to decrease the adverse effects of corticosteroids."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed through a skin biopsy and immunofluorescence tests, which look for specific antibodies. Some tests may have a learning curve or interpretation bias. Because the blisters are fragile, doctors often see erosions and crusts rather than intact blisters.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Clinical suspicion should be confirmed with histopathological and immunofluorescence tests, among others."
+        },
+        {
+          "src": "S21",
+          "quote": "The BIOCHIP mosaic-based immunofluorescence test is potentially a simple, time and effort saving test that can aid in the diagnosis and screening of BP, PV and PF. However, there is potential for interpretation bias and a learning curve that needs to be taken into consideration."
+        },
+        {
+          "src": "S10",
+          "quote": "Flaccid blisters readily rupture to yield erosive-crusty lesions that sometimes resemble seborrheic dermatitis, actinic keratosis, and chronic cutaneous lupus erythematosus."
+        }
+      ]
+    },
+    {
+      "text": "Treatment usually starts with oral corticosteroids to control the disease, often combined with other immunosuppressive drugs to reduce the steroid dose and its side effects. Many patients eventually reach a stable state on low-dose medication or achieve remission.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In moderate and severe cases of pemphigus vulgaris and foliaceus, systemic corticosteroid therapy (prednisone or prednisolone) is the treatment of choice."
+        },
+        {
+          "src": "S3",
+          "quote": "Adjuvant drugs, usually immunosuppressive drugs (azathioprine, mycophenolate mofetil, methotrexate, cyclophosphamide) may be prescribed as corticosteroid sparers in refractory cases or with contraindications to corticosteroids to minimize side effects."
+        },
+        {
+          "src": "S10",
+          "quote": "Once the disease is under control, many patients remain stable on low-dose medication, and a significant proportion achieve remission."
+        }
+      ]
+    },
+    {
+      "text": "Mental health is a significant concern, as anxiety and depression are much more common in people with pemphigus than in the general population. The stress of the disease and the side effects of long-term steroid use can both affect psychological well-being. Routine screening for mental health issues is recommended.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Published work suggests that the incidence of anxiety and depression is much higher in patients with pemphigus compared with both the general population and with patients having other chronic skin disorders."
+        },
+        {
+          "src": "S15",
+          "quote": "Corticosteroids, which are associated with depression in chronic use, are the current first-line therapy for pemphigus and have been identified as a potential confounder and independent risk factor for mental health comorbidity in pemphigus."
+        },
+        {
+          "src": "S15",
+          "quote": "In conclusion, we have identified a high incidence of mental health comorbidity in pemphigus, and recommend routine screening of patients with pemphigus for mental health issues and signposting toward mental health services as an initial measure to address this."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Germany",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Germany: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Main symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal blistering of the skin: Frequent (79-30%)."
+        }
+      ],
+      "value": "Abnormal blistering"
+    },
+    {
+      "text": "Where it appears",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the scalp: Frequent (79-30%)."
+        }
+      ],
+      "value": "Scalp"
+    },
+    {
+      "text": "Mouth involvement",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "the absence of mucous tissue involvement"
+        }
+      ],
+      "value": "Absent"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The immune system mistakenly creates antibodies against desmoglein 1, a protein in the skin.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "the production of auto-antibodies directed against a keratinocyte transmembrane protein localized in the desmosome and member of the cadherines, desmoglein 1."
+        }
+      ]
+    },
+    {
+      "text": "These antibodies cause the skin cells to lose their grip on each other, a process called acantholysis.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "These pathogenic auto-antibodies are responsible for the intra-epidermal formation of blisters through the loss of keratinocyte adhesion, the so-called acantholysis process."
+        }
+      ]
+    },
+    {
+      "text": "Because the blisters form in the very top layer of the skin, the condition is considered more benign than other pemphigus diseases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "As PF is restricted to the superficial epidermis, it is considered more benign than other pemphigus diseases."
+        }
+      ]
+    },
+    {
+      "text": "The broken blisters leave behind erosive-crusty patches that can look like other skin conditions.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Flaccid blisters readily rupture to yield erosive-crusty lesions that sometimes resemble seborrheic dermatitis, actinic keratosis, and chronic cutaneous lupus erythematosus."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Childhood: Rare, but can occur. It may present in unusual ways, such as ring-shaped or polycyclic patterns.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Pemphigus foliaceus (PF) is an autoimmune bullous disorder that has occasionally been reported to present as a polycyclic or arcuate eruption in children."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Unusual patterns"
+    },
+    {
+      "text": "Adolescence: Can occur. Rituximab has been used successfully in a small number of teenagers with stubborn cases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Juvenile PF was defined as disease diagnosis between ages 12-17."
+        },
+        {
+          "src": "S6",
+          "quote": "Five cases have been reported. The indication for rituximab in most cases was refractory PF unresponsive to systemic glucocorticoids and non-steroidal adjuvant therapies. All cases demonstrated significant improvement or complete remission and most experienced no adverse events."
+        }
+      ],
+      "age": "Adolescence (12-17)",
+      "title": "Teenage onset"
+    },
+    {
+      "text": "Middle age: This is the most common age for the condition to appear.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Pemphigus foliaceus (PF) is a blistering disorder most commonly presenting in middle age."
+        }
+      ],
+      "age": "Middle age",
+      "title": "Most common onset"
+    },
+    {
+      "text": "Endemic areas: In places like Brazil, it often affects young people and adults who have been exposed to rural environments.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "It affects young people and adults who have been exposed to rural areas, with occurrence of familial cases."
+        },
+        {
+          "src": "S10",
+          "quote": "Brazil has the world's largest number of patients, mainly in the Central-West region, but the disease has also been reported in other South American countries."
+        }
+      ],
+      "age": "Young people and adults (endemic areas)",
+      "title": "Endemic exposure"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main area affected. It causes abnormal blistering, leaving red, scaly patches and skin erosion. Itching is common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal blistering of the skin: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Erythema: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Erythematous plaque: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scaling skin: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Skin erosion: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pruritus: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Blisters and crusts"
+    },
+    {
+      "text": "A very common site for the skin changes to appear.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the scalp: Frequent (79-30%)."
+        }
+      ],
+      "part": "Scalp",
+      "name": "Scalp involvement"
+    },
+    {
+      "text": "The mouth is usually not affected in pemphigus foliaceus.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "the absence of mucous tissue involvement"
+        }
+      ],
+      "part": "Mouth",
+      "name": "Usually spared"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Clinical suspicion should be confirmed with histopathological and immunofluorescence tests.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Clinical suspicion should be confirmed with histopathological and immunofluorescence tests, among others."
+        }
+      ]
+    },
+    {
+      "text": "Immunofluorescence tests are used to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Clinical suspicion should be confirmed with histopathological and immunofluorescence tests, among others."
+        }
+      ]
+    },
+    {
+      "text": "Some newer tests may have a learning curve for the lab staff and a risk of misinterpretation.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "The BIOCHIP mosaic-based immunofluorescence test is potentially a simple, time and effort saving test that can aid in the diagnosis and screening of BP, PV and PF. However, there is potential for interpretation bias and a learning curve that needs to be taken into consideration."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be delayed if the skin changes look like other conditions, such as seborrheic dermatitis or ring-shaped rashes.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Flaccid blisters readily rupture to yield erosive-crusty lesions that sometimes resemble seborrheic dermatitis, actinic keratosis, and chronic cutaneous lupus erythematosus."
+        },
+        {
+          "src": "S16",
+          "quote": "We present a case of childhood PF presenting as an annular and polycyclic eruption, which initially led to a diagnostic conundrum and a delay in diagnosis"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The erosive-crusty lesions can sometimes look like this skin condition.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Flaccid blisters readily rupture to yield erosive-crusty lesions that sometimes resemble seborrheic dermatitis, actinic keratosis, and chronic cutaneous lupus erythematosus."
+        }
+      ],
+      "name": "Seborrheic dermatitis"
+    },
+    {
+      "text": "The erosive-crusty lesions can sometimes look like this skin condition.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Flaccid blisters readily rupture to yield erosive-crusty lesions that sometimes resemble seborrheic dermatitis, actinic keratosis, and chronic cutaneous lupus erythematosus."
+        }
+      ],
+      "name": "Actinic keratosis"
+    },
+    {
+      "text": "This is a form of lupus that affects the skin and can have a similar appearance to pemphigus foliaceus.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Flaccid blisters readily rupture to yield erosive-crusty lesions that sometimes resemble seborrheic dermatitis, actinic keratosis, and chronic cutaneous lupus erythematosus."
+        }
+      ],
+      "name": "Chronic cutaneous lupus erythematosus"
+    },
+    {
+      "text": "Ring-shaped rashes: In children, the condition can appear as ring-shaped or polycyclic patterns.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Pemphigus foliaceus (PF) is an autoimmune bullous disorder that has occasionally been reported to present as a polycyclic or arcuate eruption in children."
+        }
+      ],
+      "name": "Polycyclic or arcuate eruptions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Oral corticosteroids (like prednisone) are the main treatment for moderate to severe cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In moderate and severe cases of pemphigus vulgaris and foliaceus, systemic corticosteroid therapy (prednisone or prednisolone) is the treatment of choice."
+        }
+      ],
+      "name": "Oral corticosteroids",
+      "use": "Moderate to severe cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Rituximab has been shown to be very effective for achieving remission.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Among the 7 steroid-sparing adjuvants evaluated, rituximab was the most effective for achieving remission and was more effective than steroid alone (odds ratio, 14.35; 95% confidence interval [CI], 4.71-43.68)."
+        },
+        {
+          "src": "S29",
+          "quote": "Rituximab (RTX) is not yet approved by the US Food and Drug Administration for the treatment of PF."
+        }
+      ],
+      "name": "Rituximab",
+      "use": "As a steroid-sparing adjuvant",
+      "watch": "It is not yet approved by the US Food and Drug Administration for this specific condition.",
+      "standing": "In use"
+    },
+    {
+      "text": "For milder cases, smaller doses of oral steroids, a drug called dapsone, or strong steroid creams applied to the skin can be used.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For milder cases, smaller doses of oral corticosteroid, dapsone and topical corticosteroids are options."
+        }
+      ],
+      "name": "Milder case treatments (low-dose steroids, dapsone, topical steroids)",
+      "use": "Milder cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For severe cases that do not respond to other treatments, treatments like intravenous pulse steroids, intravenous immunoglobulin, or plasmapheresis can be used.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In severe and nonresponsive cases, corticosteroids in the form of intravenous pulse therapy, immunoglobulin and plasmapheresis / immunoadsorption can be administered."
+        }
+      ],
+      "name": "Severe case treatments (IV pulse steroids, IV immunoglobulin, plasmapheresis)",
+      "use": "Severe and nonresponsive cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Mycophenolate mofetil is an adjuvant immunosuppressive drug that can be used to reduce the need for corticosteroids in refractory cases of pemphigus foliaceus or when corticosteroids are contraindicated. In a study of 11 people with pemphigus foliaceus, 45% achieved remission and 36% achieved partial remission.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Adjuvant drugs, usually immunosuppressive drugs (azathioprine, mycophenolate mofetil, methotrexate, cyclophosphamide) may be prescribed as corticosteroid sparers in refractory cases or with contraindications to corticosteroids to minimize side effects."
+        },
+        {
+          "src": "S18",
+          "quote": "The study included 42 consecutive patients with pemphigus (31 with pemphigus vulgaris and 11 with pemphigus foliaceus) who had relapses during prednisone taper or had clinically significant adverse effects from previous drug therapy."
+        },
+        {
+          "src": "S18",
+          "quote": "Remission was achieved in 22 (71%) and 5 (45%) of patients with pemphigus vulgaris and pemphigus foliaceus, respectively."
+        },
+        {
+          "src": "S18",
+          "quote": "Partial remission was achieved in 1 (3%) and 4 (36%), respectively."
+        }
+      ],
+      "name": "Mycophenolate mofetil",
+      "use": "corticosteroid-sparing adjuvant in refractory pemphigus foliaceus or when corticosteroids are contraindicated",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is usually not inherited in a simple way. However, in endemic areas, there are reports of families where more than one person has the disease, suggesting a mix of genetic and environmental factors.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "It affects young people and adults who have been exposed to rural areas, with occurrence of familial cases."
+        },
+        {
+          "src": "S10",
+          "quote": "The etiology is multifactorial and includes genetic, immune, and environmental factors"
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "There is some evidence that certain genes may make a person less likely to develop the condition.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "We found significant negative association between activating genes and PF. The activating KIR genes may have an overlapping effect in the PF susceptibility and the presence of more than three activating genes was protective (OR=0.49, p=0.003)."
+        }
+      ],
+      "q": "Are there genetic links?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Anxiety and depression are much more common in people with pemphigus. The side effects of long-term steroid use can play a part.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Published work suggests that the incidence of anxiety and depression is much higher in patients with pemphigus compared with both the general population and with patients having other chronic skin disorders."
+        },
+        {
+          "src": "S15",
+          "quote": "Corticosteroids, which are associated with depression in chronic use, are the current first-line therapy for pemphigus and have been identified as a potential confounder and independent risk factor for mental health comorbidity in pemphigus."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "The condition is very rare during pregnancy. If it does occur, the main goal is to control the mother's disease while keeping the baby safe. Treatment is decided on a case-by-case basis.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "Although pemphigus during pregnancy is a rare disease and treatment guidelines have not yet been elucidated, the management of these cases is individually evaluated. In all cases, the primary goal should be the control of the maternal disease along with the safety of the fetus."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "The disease can cause a significant burden on daily life. It is a chronic condition, meaning it is long-term.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Although rare, they confer a stark symptomatic burden upon patients that significantly impacts daily life."
+        },
+        {
+          "src": "S10",
+          "quote": "The progression is usually chronic, and therapy varies according to clinical presentation, but generally requires systemic corticosteroid therapy associated with adjuvant immunosuppressive treatment to decrease the adverse effects of corticosteroids."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is rituximab the best first-line treatment?",
+      "a": {
+        "text": "A network meta-analysis of several trials found that rituximab was the most effective treatment for achieving remission and for reducing the total amount of steroids needed.",
+        "evidence": [
+          {
+            "src": "S12",
+            "quote": "Among the 7 steroid-sparing adjuvants evaluated, rituximab was the most effective for achieving remission and was more effective than steroid alone (odds ratio, 14.35; 95% confidence interval [CI], 4.71-43.68)."
+          },
+          {
+            "src": "S12",
+            "quote": "Rituximab, azathioprine, and cyclophosphamide pulse therapy enabled the reduction of the cumulative glucocorticoid doses compared to the use of steroid alone: mean differences, -11,830.5 mg (95% CI, -14,089.48 to -9571.52), -3032.48 mg (-4700.74 to -1364.22), and -2469.54 mg (-4128.42 to -810.66), respectively."
+          }
+        ]
+      },
+      "b": {
+        "text": "However, a Brazilian consensus guideline still lists oral corticosteroids as the treatment of choice for moderate and severe cases, with rituximab described as a 'promising alternative'.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "In moderate and severe cases of pemphigus vulgaris and foliaceus, systemic corticosteroid therapy (prednisone or prednisolone) is the treatment of choice."
+          },
+          {
+            "src": "S3",
+            "quote": "Immunobiological drugs, particularly rituximab, appear as a promising alternative."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do I need to confirm the diagnosis?",
+        "How will we know if the treatment is working?",
+        "What are the most common side effects of the treatment you are suggesting?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How can I reduce the dose of steroids I am taking?",
+        "What should I do if I notice new blisters or if my skin gets worse?",
+        "Can you refer me to a mental health professional to help me cope with the stress of the disease?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What are the signs that my disease is going into remission?",
+        "How often will I need to have my blood tested?",
+        "Is there anything I can do to prevent the disease from coming back?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "While some triggers have been suggested, more research is needed to confirm these links.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Although those triggers may be a real threat, more studies are needed to support these hypotheses."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet clear if there is a two-way relationship between mental health and the severity of the disease. In other words, it is unknown if poor mental health makes the skin condition worse, or if the skin condition simply causes poor mental health.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Current evidence is unclear whether a bidirectional relationship exists between mental health and pemphigus severity, and more thorough research is required to develop understanding of this issue."
+        }
+      ]
+    },
+    {
+      "text": "The long-term effects of newer treatments like efgartigimod are not yet known. More studies with larger groups of people are needed to confirm their benefits.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Further studies in larger populations with an appropriate placebo control are needed to confirm these potentially important observations to establish long-term clinical responses in autoimmune diseases."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,396 @@
+{
+  "orpha": "141",
+  "slug": "canavan-disease",
+  "name": "Canavan disease",
+  "synonyms": [
+    "ACY2 deficiency",
+    "Aminoacylase 2 deficiency",
+    "Aspartoacylase deficiency",
+    "Spongy degeneration of the brain"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:141",
+      "url": "https://www.orpha.net/en/disease/detail/141",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Wei 2022: The pathogenesis of, and pharmacological treatment for, Canavan disease",
+      "url": "https://doi.org/10.1016/j.drudis.2022.05.019",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Grønbæk-Thygesen 2024: Cellular and molecular mechanisms of aspartoacylase and its role in Canavan disease",
+      "url": "https://doi.org/10.1186/s13578-024-01224-6",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Merrill 2016: Cytotoxic edema and diffusion restriction as an early pathoradiologic marker in canavan disease: case report and review of the literature",
+      "url": "https://doi.org/10.1186/s13023-016-0549-1",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Roscoe 2016: Non-genetic therapeutic approaches to Canavan disease",
+      "url": "https://doi.org/10.1016/j.jns.2016.05.012",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Rossler 2023: Canavan's spongiform leukodystrophy (Aspartoacylase deficiency) with emphasis on sonographic features in infancy: description of a case report and review of the literature",
+      "url": "https://doi.org/10.1007/s40477-022-00667-2",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Traeger 1998: The clinical course of Canavan disease",
+      "url": "https://doi.org/10.1016/s0887-8994(97)00185-9",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Bley 2021: The natural history of Canavan disease: 23 new cases and comparison with patients from literature",
+      "url": "https://doi.org/10.1186/s13023-020-01659-3",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Leone 2025: Oligodendrocyte-targeted adeno-associated virus gene therapy for Canavan disease in children: a phase 1/2 trial",
+      "url": "https://doi.org/10.1038/s41591-025-03919-w",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "NCT04998396: A Study of AAV9 Gene Therapy in Participants With Canavan Disease (CANaspire Clinical Trial)",
+      "url": "https://clinicaltrials.gov/study/NCT04998396",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Canavan disease is an inherited condition that damages the white matter in the brain. It usually starts in early infancy and causes movement problems, with the head often growing larger than expected.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Canavan disease (CD) is an inherited leukodystrophy resulting from mutations in the gene encoding aspartoacylase (ASPA)."
+      },
+      {
+        "src": "S13",
+        "quote": "Early hallmarks of CD are severe psychomotor disability and macrocephaly that develop within the first 18 months of life."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Canavan disease is a rare, inherited disorder of the brain's white matter, known as a leukodystrophy. It is caused by changes in the ASPA gene, which means the body cannot break down a chemical called N-acetylaspartate. This chemical builds up in the brain and damages the myelin, the protective layer around nerve fibres.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Canavan disease (CD) is an inherited leukodystrophy resulting from mutations in the gene encoding aspartoacylase (ASPA). ASPA is highly expressed in oligodendrocytes and catalyzes the cleavage of N-acetylaspartate (NAA) to produce aspartate and acetate."
+        },
+        {
+          "src": "S6",
+          "quote": "Canavan disease (CD) is a rare leukodystrophy characterized by diffuse spongiform white matter degeneration, dysmyelination and intramyelinic oedema with consequent impairment of psychomotor development and early death."
+        },
+        {
+          "src": "S6",
+          "quote": "its deficiency leads to abnormally high central nervous system NAA levels."
+        }
+      ]
+    },
+    {
+      "text": "The condition is passed down in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S3",
+          "quote": "Canavan disease is an autosomal recessive and lethal neurological disorder, characterized by the spongy degeneration of the white matter in the brain."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms usually begin between 3 and 6 months of age. Babies may seem normal at first. The head often grows larger than usual, a sign called macrocephaly.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Most children are reported to have the infantile form, becoming symptomatic between 3 and 6 months of age, after an unremarkable prenatal and perinatal course."
+        },
+        {
+          "src": "S13",
+          "quote": "Onset of symptoms was between 0 and 6 months. Psychomotor development of patients was limited to abilities that are usually gained within the first year of life. Macrocephaly became apparent between 4 and 18 months of age."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no cure for Canavan disease. Researchers are actively studying gene therapies that aim to replace the missing enzyme, and some early trials have shown promising signs of improved brain function.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There is no cure or treatment for Canavan disease, and disease progression is poorly understood."
+        },
+        {
+          "src": "S15",
+          "quote": "Treatment reduced NAA concentrations in cerebrospinal fluid (P = 0.0008), increased myelination (P = 0.0137) and improved MSEL developmental outcomes (P = 0.0171)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Specific population: 1-9 / 100 000. Prevalence at birth, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Most children are reported to have the infantile form, becoming symptomatic between 3 and 6 months of age, after an unremarkable prenatal and perinatal course."
+        }
+      ],
+      "value": "3-6 months"
+    },
+    {
+      "text": "A common sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Macrocephaly: Frequent (79-30%)."
+        }
+      ],
+      "value": "Large head size"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is passed down in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "N-acetylaspartate builds up in the brain.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "its deficiency leads to abnormally high central nervous system NAA levels."
+        }
+      ]
+    },
+    {
+      "text": "This leads to problems with movement and learning.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "consequent impairment of psychomotor development and early death."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the first few months of life, a baby may seem normal but may start to show symptoms.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Most children are reported to have the infantile form, becoming symptomatic between 3 and 6 months of age, after an unremarkable prenatal and perinatal course."
+        }
+      ],
+      "age": "3-6 months",
+      "title": "Early infancy"
+    },
+    {
+      "text": "Between 4 and 18 months, the head may start to grow larger than usual.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Macrocephaly became apparent between 4 and 18 months of age."
+        }
+      ],
+      "age": "4-18 months",
+      "title": "Late infancy"
+    },
+    {
+      "text": "As the child gets older, they may develop seizures, which are more common in the first ten years of life.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Seizure frequency was highest towards the end of the first decade."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain's white matter is damaged.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "characterized by the spongy degeneration of the white matter in the brain."
+        }
+      ],
+      "part": "Brain",
+      "name": "White matter"
+    },
+    {
+      "text": "The head often grows larger than expected, a sign called macrocephaly.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Macrocephaly: Frequent (79-30%)."
+        }
+      ],
+      "part": "Head",
+      "name": "Head size"
+    },
+    {
+      "text": "Vision can be affected, with some children developing optic atrophy, which is damage to the nerve that carries information from the eye to the brain.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Optic atrophy: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Vision"
+    },
+    {
+      "text": "Muscles may become weak or stiff.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertonia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle tone"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors often use a brain scan called an MRI. A special type of MRI called MR spectroscopy is also used.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Imaging diagnosis is principally based on MRI with important role of MR spectroscopy."
+        }
+      ]
+    },
+    {
+      "text": "Canavan disease is caused by changes in the ASPA gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Canavan disease (CD) is an inherited leukodystrophy resulting from mutations in the gene encoding aspartoacylase (ASPA)."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "This is a gene therapy that uses a virus to deliver a working copy of the ASPA gene into the brain. In a small trial, it showed early signs of improving brain function.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Treatment reduced NAA concentrations in cerebrospinal fluid (P = 0.0008), increased myelination (P = 0.0137) and improved MSEL developmental outcomes (P = 0.0171)."
+        },
+        {
+          "src": "S15",
+          "quote": "This open-label phase 1/2 clinical study uses a novel recombinant vector, rAAV-Olig001, with selective tropism for oligodendrocytes, to deliver gene therapy for Canavan disease (CD), a rare leukodystrophy characterized by defective aspartoacylase and elevated N-acetyl-aspartic acid (NAA) concentrations."
+        }
+      ],
+      "name": "rAAV-Olig001-ASPA (MYR-101)",
+      "use": "To replace the missing enzyme in the brain",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "This is another gene therapy being tested in a clinical trial.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The main objective of this trial is to evaluate the safety, tolerability, and pharmacodynamic activity of BBP-812, an investigational AAV9-based gene therapy, in pediatric participants with Canavan disease."
+        }
+      ],
+      "name": "BBP-812",
+      "use": "To replace the missing enzyme in the brain",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "What does the MRI scan show about my child's brain?",
+        "Who can we speak to about genetic counselling?"
+      ]
+    },
+    {
+      "when": "When planning care",
+      "qs": [
+        "What therapies can help my child's development?",
+        "How often will we need to see the specialist team?",
+        "What should we watch for at home?"
+      ]
+    },
+    {
+      "when": "Thinking about the future",
+      "qs": [
+        "Are there any clinical trials my child could join?",
+        "How can we support my child's education and daily life?",
+        "What support is available for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood why some children with the same gene changes have different levels of severity. Researchers think other factors, such as modifying genes or the environment, may play a role.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The variable clinical course cannot be explained by genetic heterogeneity but probably depends on environmental factors and/or modifying genes."
+        }
+      ]
+    },
+    {
+      "text": "The exact way in which the build-up of N-acetylaspartate damages the brain is still being studied. There are several theories, but none has been proven.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "On the physiological level, the mechanism of pathogenicity remains somewhat obscure, with multiple, not mutually exclusive, suggested hypotheses."
+        }
+      ]
+    }
+  ]
+}

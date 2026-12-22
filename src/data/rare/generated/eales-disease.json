@@ -1,0 +1,502 @@
+{
+  "orpha": "40923",
+  "slug": "eales-disease",
+  "name": "Eales disease",
+  "synonyms": [
+    "Idiopathic retinal perivasculitis",
+    "Idiopathic retinal vasculitis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:40923",
+      "url": "https://www.orpha.net/en/disease/detail/40923",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Das 2010: Eales' disease: diagnosis and management",
+      "url": "https://doi.org/10.1038/eye.2009.315",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Biswas 2013: Eales' disease - current concepts in diagnosis and management",
+      "url": "https://doi.org/10.1186/1869-5760-3-11",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Kumar 2016: Ultra-wide field angiography in the management of Eales disease",
+      "url": "https://doi.org/10.4103/0301-4738.190138",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Mercuț 2024: A Multidisciplinary Approach to the Management of Eales Disease: A Case Report and Review of the Literature",
+      "url": "https://doi.org/10.3390/jpm14030235",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Errera 2016: [Eales' disease]",
+      "url": "https://doi.org/10.1016/j.jfo.2016.03.001",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Biswas 2018: Long-Term Outcomes of a Large Cohort of Patients with Eales' Disease",
+      "url": "https://doi.org/10.1080/09273948.2017.1298817",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Patwardhan 2011: Role of intravitreal bevacizumab in Eales disease with dense vitreous hemorrhage: a prospective randomized control study",
+      "url": "https://doi.org/10.1097/iae.0b013e3181f2a27f",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Eales disease is an inflammatory condition of the veins in the retina, usually in young adults. It can cause repeated bleeding into the jelly of the eye.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Eales' disease is an idiopathic inflammatory venous occlusive disease. It primarily affects young adults and is often bilateral."
+      },
+      {
+        "src": "S2",
+        "quote": "Recurrent vitreous haemorrhage is the hall mark of Eales' disease."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Eales disease is an inflammatory blockage of the veins in the eye. It has no known cause. It mostly affects young adults. It often affects both eyes. It has three overlapping stages. These are vein inflammation, vein blockage, and new blood vessel growth in the retina. Repeated bleeding into the jelly-like fluid in the eye is the main sign.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Eales' disease is an idiopathic inflammatory venous occlusive disease. It primarily affects young adults and is often bilateral. It is characterized by three overlapping stages of venous inflammation (vasculitis), occlusion, and retinal neovascularization."
+        },
+        {
+          "src": "S2",
+          "quote": "Recurrent vitreous haemorrhage is the hall mark of Eales' disease."
+        }
+      ]
+    },
+    {
+      "text": "Doctors usually diagnose it by examining the eye. They must rule out other conditions in the body or eye that can look the same. The cause seems to involve several factors. Studies point to the human leukocyte antigen, the immune system attacking the retina, the DNA of the tuberculosis germ, and damage from free radicals.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis is mostly clinical and requires exclusion of other systemic or ocular conditions that could present with similar retinal features."
+        },
+        {
+          "src": "S3",
+          "quote": "In recent years, immunological, molecular biological, and biochemical studies have indicated the role of human leukocyte antigen, retinal autoimmunity, Mycobacterium tuberculosis genome, and free radical-mediated damage in the etiopathogenesis of this disease. However, its etiology appears to be multifactorial."
+        }
+      ]
+    },
+    {
+      "text": "Treatment depends on the stage. In the active inflammatory stage, doctors use steroid tablets. In later stages with poor blood flow and new blood vessels, they use laser treatment. The outlook for sight is good if treatment starts early.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The management depends on the stage of the disease and consists of medical treatment with oral corticosteroids in the active inflammatory stage and laser photocoagulation in the advanced retinal ischemia and neovascularization stages."
+        },
+        {
+          "src": "S2",
+          "quote": "Visual prognosis is good if treated early in the course of the disease."
+        }
+      ]
+    },
+    {
+      "text": "A retrospective study of 500 patients with over 10 years of follow-up found that patients using oral steroids during the acute stage and those who received laser therapy had significantly better visual outcomes at the final visit compared to those who did not receive these treatments.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "We included 500 patients (898 eyes) with mean follow-up duration of 15.8 years (10-25 years), and 81% patients had bilateral disease. Patients using oral steroid during acute stage disease had significantly better visual outcome at the final visit [0.42 logMar(6/18) ± 0.723 logMar(6/30)] compared to patients who did not receive oral steroids [(0.5907 logMar(6/24) ± 0.945 logMar(6/48)] (p = 0.004). Patients who received laser therapy had significantly better visual outcome at the final visit [(0.415 logMar(6/18) ± 0.66 logMar(6/30)] compared to those who did not undergo laser treatment [(0.9237 logMar(6/48) ± 1.31 logMar(6/120)] (p"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult."
+        }
+      ],
+      "value": "Adolescent, Adult"
+    },
+    {
+      "text": "A frequent symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Vitreous hemorrhage: Frequent (79-30%)."
+        }
+      ],
+      "value": "Vitreous hemorrhage (79-30%)"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial, Not applicable."
+        }
+      ],
+      "value": "Multigenic/multifactorial"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Inflammation of the small peripheral retinal veins (vasculitis) occurs.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This is a result of inflammation of small peripheral retinal veins."
+        }
+      ]
+    },
+    {
+      "text": "The disease is characterized by peripheral retinal ischemia (lack of blood flow).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Eales disease (ED) is a vaso-proliferative disorder of the retina characterized by peripheral retinal ischemia, neovascularization (NV) and recurrent vitreous hemorrhages."
+        }
+      ]
+    },
+    {
+      "text": "New blood vessels (neovascularization) grow in the retina.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Eales disease (ED) is a vaso-proliferative disorder of the retina characterized by peripheral retinal ischemia, neovascularization (NV) and recurrent vitreous hemorrhages."
+        }
+      ]
+    },
+    {
+      "text": "Bleeding into the vitreous (the jelly of the eye) can cause sudden vision loss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Indeed, the most common presentation of Eales' disease is a sudden painless loss of vision because of vitreous hemorrhage."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The disease begins in adolescence or adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult."
+        }
+      ],
+      "age": "Adolescent, Adult",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition primarily affects the peripheral retina, causing lack of blood flow and the growth of new blood vessels. This can lead to bleeding into the eye (vitreous hemorrhage), swelling of the macula (macular edema), and detachment of the retina (retinal detachment).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Eales disease (ED) is a vaso-proliferative disorder of the retina characterized by peripheral retinal ischemia, neovascularization (NV) and recurrent vitreous hemorrhages."
+        },
+        {
+          "src": "S1",
+          "quote": "Cystoid macular edema: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tractional retinal detachment: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [
+    {
+      "text": "If the vein inflammation is quiet, patients can be checked every 6 months to 1 year.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients with inactive retinal vasculitis can be observed periodically at 6-month to 1-year intervals."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Observation",
+      "who": "Patients with inactive retinal vasculitis",
+      "start": "",
+      "repeat": "6-month to 1-year intervals"
+    },
+    {
+      "text": "If there is fresh bleeding into the eye, and the retina is still in place, patients can be watched every 4 to 6 weeks.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients with fresh vitreous hemorrhage also are asked for observation at intervals of 4 to 6 weeks if the underlying retina is found to be attached by indirect ophthalmoscopy or by ultrasound."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Observation",
+      "who": "Patients with fresh vitreous hemorrhage",
+      "start": "",
+      "repeat": "4 to 6 weeks"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors usually diagnose it by examining the eye. They must rule out other conditions in the body or eye that can look the same. It is a diagnosis of exclusion.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis is mostly clinical and requires exclusion of other systemic or ocular conditions that could present with similar retinal features."
+        },
+        {
+          "src": "S5",
+          "quote": "ED is a diagnosis of exclusion and is particularly common in the Indian subcontinent with an estimated incidence of 1 in 200–250 ophthalmic patients."
+        }
+      ]
+    },
+    {
+      "text": "Fluorescein angiography plays a crucial role in detecting new blood vessels and documenting peripheral retinal changes. Ultra-wide field angiography can help in the exact localization of capillary nonperfusion and may change the treatment plan.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Fundus fluorescein angiography (FFA) plays a crucial role in detecting NV."
+        },
+        {
+          "src": "S5",
+          "quote": "UWF fluorescein angiography was helpful in the documentation of peripheral retinal changes (in 67% of eyes), exact localization of capillary nonperfusion (CNP) (in 54% of eyes), and in determination of vascular involvement (in 21% of eyes). In 33% of eyes, immediate treatment plan changed because of changes picked up on UWF angiography."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Eales disease can be mistaken for other conditions that cause retinal vasculitis, such as tuberculosis, sarcoidosis, syphilis, and immunological disorders. It can also be confused with branch retinal vein occlusion, sickle cell retinopathy, diabetic retinopathy, Coat's disease.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Patients with peripheral retinal periphlebitis were labeled ED after exclusion of other common causes of retinal vasculitis such as tuberculosis, sarcoidosis, syphilis, and immunological disorders."
+        },
+        {
+          "src": "S7",
+          "quote": "A differential diagnosis should include branch retinal vein occlusion, sickle cell retinopathy, diabetic retinopathy, Coat’s disease, sarcoidosis, tuberculosis, and syphilis."
+        }
+      ],
+      "name": "Other retinal vasculitis and vascular conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Systemic corticosteroids are the mainstay of therapy in the active perivasculitis stage of Eales' disease. They are used to control retinal vasculitis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Corticosteroids remain the mainstay of the therapy in the active perivasculitis stage of Eales' disease."
+        },
+        {
+          "src": "S7",
+          "quote": "Systemic corticosteroids are the primary treatment option at the inflammatory stage to control retinal vasculitis."
+        }
+      ],
+      "name": "Systemic corticosteroids",
+      "use": "Active inflammatory stage",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Laser treatment is the main treatment in the stage where new blood vessels grow. It burns off areas of the retina that are not getting enough blood. This aims to prevent repeated bleeding and the retina pulling away.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Photocoagulation is the mainstay of treatment in the proliferative stage of Eales' disease."
+        },
+        {
+          "src": "S5",
+          "quote": "One of the crucial steps of management in ED, once NV occurs, is to ablate the peripheral ischemic areas with laser photocoagulation so as to avoid complications such as recurrent vitreous hemorrhages and tractional retinal detachment."
+        }
+      ],
+      "name": "Laser photocoagulation",
+      "use": "Proliferative stage",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to remove the jelly-like fluid in the eye is kept for eyes where bleeding has not cleared after 3 months. Early surgery has been shown to improve sight in most patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The usual management is initially conservative, and vitrectomy is reserved for eyes with nonresolving vitreous hemorrhage at the end of 3 months."
+        },
+        {
+          "src": "S3",
+          "quote": "Uncomplicated pars plana vitrectomy has shown improvement of visual acuity in majority of patients."
+        }
+      ],
+      "name": "Pars plana vitrectomy",
+      "use": "Nonresolving vitreous hemorrhage",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A steroid injection into the eye may be used as extra treatment if the central part of the retina is swollen. It has been reported to give good results and control the inflammation well.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Intravitreal triamcinolone may be used as an adjuvant in the presence of macular edema."
+        },
+        {
+          "src": "S3",
+          "quote": "Good results and adequate control of inflammation with the use of intravitreal triamcinolone in patients with Eales' disease have been reported previously."
+        }
+      ],
+      "name": "Intravitreal triamcinolone",
+      "use": "Macular edema",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "An injection of bevacizumab into the eye has been reported to help new blood vessels and mild bleeding shrink. However, a planned study with a control group found that repeated injections may not speed up the clearing of thick bleeding or reduce the need for surgery. The retina pulling away may be a serious complication.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Also recently, bevacizumab has been shown to be effective in regressing neovascularization and mild hemorrhage secondary to Eales disease, if given every 4 weeks, thereby hastening the process of resolution of dense vitreous hemorrhage or reduce the need for vitrectomy."
+        },
+        {
+          "src": "S17",
+          "quote": "Our study showed that repeated intravitreal bevacizumab in patients with Eales disease with dense vitreous hemorrhage may not hasten the resolution of vitreous hemorrhage or reduce the need for vitrectomy. Moreover, tractional retinal detachment may be a serious complication of therapy and hence should be closely monitored because it entails a poor visual prognosis."
+        }
+      ],
+      "name": "Intravitreal bevacizumab",
+      "use": "Retinal neovascularization and vitreous hemorrhage",
+      "watch": "Tractional retinal detachment",
+      "standing": "In use"
+    },
+    {
+      "text": "Drugs that suppress the immune system, such as cyclosporine and azathioprine, are kept for patients whose steroid treatment does not work, or who must stop it, or cannot take it because of side effects.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Because the corticosteroids usually work very well in the acute inflammatory stage of Eales' disease, steroid-sparing immunosuppressive agents like cyclosporine and azathioprine are reserved for patients for whom corticosteroids are not effective or must be discontinued and/or are contraindicated because of their side effects."
+        }
+      ],
+      "name": "Immunosuppressive agents (e.g., cyclosporine, azathioprine)",
+      "use": "When corticosteroids are not effective or contraindicated",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance of Eales disease is described as multigenic/multifactorial, but it is also noted as not applicable. This suggests it is not a simple inherited condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial, Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Progression is often bilateral, which necessitates regular follow-up.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Progression is often bilateral, which necessitates regular follow-up."
+        }
+      ],
+      "title": "Follow-up"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does intravitreal bevacizumab help with dense vitreous hemorrhage in Eales disease?",
+      "a": {
+        "text": "Some reports suggest bevacizumab is effective in regressing neovascularization and mild hemorrhage, potentially hastening the resolution of dense vitreous hemorrhage or reducing the need for vitrectomy.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Also recently, bevacizumab has been shown to be effective in regressing neovascularization and mild hemorrhage secondary to Eales disease, if given every 4 weeks, thereby hastening the process of resolution of dense vitreous hemorrhage or reduce the need for vitrectomy."
+          }
+        ]
+      },
+      "b": {
+        "text": "A prospective randomized control study found that repeated intravitreal bevacizumab may not hasten the resolution of dense vitreous hemorrhage or reduce the need for vitrectomy, and it may be associated with a risk of tractional retinal detachment.",
+        "evidence": [
+          {
+            "src": "S17",
+            "quote": "Our study showed that repeated intravitreal bevacizumab in patients with Eales disease with dense vitreous hemorrhage may not hasten the resolution of vitreous hemorrhage or reduce the need for vitrectomy. Moreover, tractional retinal detachment may be a serious complication of therapy and hence should be closely monitored because it entails a poor visual prognosis."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What stage of Eales disease does my child have?",
+        "What other conditions have been ruled out to make this diagnosis?",
+        "How often will we need to come in for check-ups?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the main risks or side effects of the treatment we are starting?",
+        "What signs should we look for that mean we need to contact you urgently?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What is the long-term outlook for my child's vision?",
+        "Are there any lifestyle changes or precautions we should be aware of?",
+        "Who should we contact if we have questions between appointments?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The cause of Eales disease is not clear and seems to involve several factors. The role of the DNA of the tuberculosis germ in causing the disease is not yet proven.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, its etiology appears to be multifactorial."
+        },
+        {
+          "src": "S3",
+          "quote": "The role of the M. tuberculosis genome in the pathogenesis of Eales' disease is yet to be ascertained."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear if laser treatment helps in the inflammatory stage. It is also not clear if laser treatment of all four parts of the retina is needed, or if treating only the affected parts is enough.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As vitreous hemorrhage could occur at any stage of Eales' disease, we are unclear whether laser photocoagulation could be beneficial in the inflammatory stage of the disease. It is also unclear whether panretinal photocoagulation involving all four quadrants is necessary, similar to diabetic retinopathy, or a segmental scatter photocoagulation of the involved quadrants of the retina, similar to branch retinal vein occlusion, will suffice."
+        }
+      ]
+    }
+  ]
+}

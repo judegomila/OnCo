@@ -1,0 +1,415 @@
+{
+  "orpha": "53271",
+  "slug": "muenke-syndrome",
+  "name": "Muenke syndrome",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:53271",
+      "url": "https://www.orpha.net/en/disease/detail/53271",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Murali 2019: Muenke syndrome: Medical and surgical comorbidities and long-term management",
+      "url": "https://doi.org/10.1002/ajmg.a.61199",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Samra 2016: Assessing the midface in Muenke syndrome: A cephalometric analysis and review of the literature",
+      "url": "https://doi.org/10.1016/j.bjps.2016.06.017",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Sun 2025: [A case report of Muenke syndrome with soft cleft palate and literature review]",
+      "url": "https://doi.org/10.7518/hxkq.2024.2024244",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Kruszka 2016: Muenke syndrome: An international multicenter natural history study",
+      "url": "https://doi.org/10.1002/ajmg.a.37528",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "NCT07535372: ASO Treatment for Syndromic Craniosynostoses",
+      "url": "https://clinicaltrials.gov/study/NCT07535372",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Muenke syndrome is a genetic condition that causes some of the skull's joints to close too early. This can change the shape of the head and face and may affect hearing and development.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Muenke syndrome (MIM #602849), the most common syndromic craniosynostosis, results from the recurrent pathogenic p.P250R variant in FGFR3."
+      },
+      {
+        "src": "S5",
+        "quote": "Muenke syndrome is an autosomal dominant disorder characterized by coronal suture craniosynostosis, hearing loss, developmental delay, carpal, and calcaneal fusions, and behavioral differences."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Muenke syndrome is the most common syndromic form of craniosynostosis, caused by a specific change in the FGFR3 gene. It is inherited in an autosomal dominant pattern, meaning one copy of the changed gene is enough to cause the condition. The condition shows wide variation in how it affects different people, a feature known as variable expressivity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Muenke syndrome (MIM #602849), the most common syndromic craniosynostosis, results from the recurrent pathogenic p.P250R variant in FGFR3. Affected patients exhibit wide phenotypic variability."
+        },
+        {
+          "src": "S5",
+          "quote": "Muenke syndrome is an autosomal dominant disorder characterized by coronal suture craniosynostosis, hearing loss, developmental delay, carpal, and calcaneal fusions, and behavioral differences. Reduced penetrance and variable expressivity contribute to the wide spectrum of clinical findings."
+        }
+      ]
+    },
+    {
+      "text": "Early closure of the coronal sutures in the skull is a frequent feature of the condition. Midface underdevelopment was part of the original description, but recent data suggests it is not a common feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Coronal craniosynostosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "While a part of the original description of Muenke syndrome, clinically significant midface hypoplasia is not a common feature."
+        }
+      ]
+    },
+    {
+      "text": "Beyond the skull, people with Muenke syndrome often experience hearing loss and developmental or behavioral differences. Hearing loss is very common, and many individuals also face challenges with development, intellectual disability, or attention-related issues.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Hearing loss was identified in 70.8%, developmental delay in 66.3%, intellectual disability in 35.6%, attention deficit/hyperactivity disorder in 23.7%, and seizures in 20.2%."
+        },
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Many people with Muenke syndrome have fusions in the bones of the hands and feet.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Carpal synostosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tarsal synostosis: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is currently only surgery. This involves reshaping the skull early on, followed by further repair operations. These surgeries have serious risks, such as heavy bleeding, infection, and the bone fusing shut again. New treatments using RNA have shown promise. In cells taken from patients, these methods can target the specific genetic change to help correct abnormal bone growth.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Current management is exclusively surgical, relying on early cranial vault remodelling and subsequent reconstructive procedures, which carry substantial risks (e.g. blood loss, infection, re-synostosis) and do not address the underlying molecular etiology."
+        },
+        {
+          "src": "S6",
+          "quote": "Recent advances in RNA-based therapeutics have demonstrated the potential of mutation-specific approaches to normalize aberrant osteogenic differentiation in patient-derived cells."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common syndromic craniosynostosis",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Muenke syndrome (MIM #602849), the most common syndromic craniosynostosis, results from the recurrent pathogenic p.P250R variant in FGFR3."
+        }
+      ],
+      "value": "Most common"
+    },
+    {
+      "text": "Incidence at birth",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Muenke syndrome constitutes the most common syndromic form of craniosynostosis, with an incidence of 1 in 30,000 births"
+        }
+      ],
+      "value": "1 in 30,000"
+    },
+    {
+      "text": "Prevalence at birth worldwide",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 / 100 000"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the FGFR3 gene leads to the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Muenke syndrome (MIM #602849), the most common syndromic craniosynostosis, results from the recurrent pathogenic p.P250R variant in FGFR3."
+        }
+      ]
+    },
+    {
+      "text": "The early closure changes the shape of the head and can affect the face.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Syndromic craniosynostoses (SCS) are rare genetic disorders defined by premature cranial suture fusion, resulting in abnormal craniofacial development and constrained brain growth."
+        }
+      ]
+    },
+    {
+      "text": "The condition can also affect hearing, development, and the bones of the hands and feet.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Muenke syndrome is an autosomal dominant disorder characterized by coronal suture craniosynostosis, hearing loss, developmental delay, carpal, and calcaneal fusions, and behavioral differences."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can be present before birth or at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Antenatal, Neonatal",
+      "title": "Before and at birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skull may have joints that close too early, and a short and wide head shape is a frequent feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Coronal craniosynostosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Brachycephaly: Frequent (79-30%)."
+        }
+      ],
+      "part": "Head",
+      "name": "Skull"
+    },
+    {
+      "text": "Hearing loss is a frequent feature of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Hearing"
+    },
+    {
+      "text": "The bones of the hands and feet may fuse together.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Carpal synostosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tarsal synostosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Hands and feet",
+      "name": "Skeletal"
+    },
+    {
+      "text": "The face may have a high, narrow palate and flattened cheeks.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Malar flattening: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "High, narrow palate: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Facial"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition can be found through genetic testing for a change in the FGFR3 gene.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A heterozygous missense mutation c.749C>G (p.P250A) was identified in the FGFR3 gene through genetic testing."
+        }
+      ]
+    },
+    {
+      "text": "In one reported case, head shape and hearing loss were typical features of the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The patient exhibited typical features including coronal synostosis, bilateral hearing loss, right accessory auricle, and developmental delays"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Muenke syndrome can be mistaken for other craniosynostosis syndromes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This article reports a differential diagnosis with other craniosynostosis syndromes and provides a reference for clinical diagnosis and treatment."
+        }
+      ],
+      "name": "Other craniosynostosis syndromes"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery is the current standard for managing the skull changes in Muenke syndrome.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Current management is exclusively surgical, relying on early cranial vault remodelling and subsequent reconstructive procedures, which carry substantial risks (e.g. blood loss, infection, re-synostosis) and do not address the underlying molecular etiology."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To correct the shape of the skull",
+      "watch": "Risks include blood loss, infection, and the sutures closing again.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern, meaning one copy of the changed gene is enough to cause it.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "In some families, the change is new and not present in either parent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "de novo mutations were confirmed in 33% of the families in which proband and both parents were genetically tested"
+        }
+      ],
+      "q": "Can it be a new change?"
+    },
+    {
+      "text": "In many cases, one of the parents is a mutation carrier.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "in the remaining 66% one of the parents was a mutation carrier."
+        }
+      ],
+      "q": "What are the chances for a child?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with Muenke syndrome may face developmental and behavioral challenges.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "developmental delay in 66.3%, intellectual disability in 35.6%, attention deficit/hyperactivity disorder in 23.7%"
+        }
+      ],
+      "title": "Development and behavior"
+    },
+    {
+      "text": "Hearing loss is common, identified in 70.8% of participants in a large study.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Hearing loss was identified in 70.8%"
+        }
+      ],
+      "title": "Hearing"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is midface underdevelopment a common feature?",
+      "a": {
+        "text": "Midface underdevelopment was part of the original description of the syndrome.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Max Muenke included midface hypoplasia as part of the clinical syndrome caused by the Pro250Arg FGFR3 mutation that now bears his name."
+          }
+        ]
+      },
+      "b": {
+        "text": "Recent data suggests that clinically significant midface underdevelopment is not a common feature.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "While a part of the original description of Muenke syndrome, clinically significant midface hypoplasia is not a common feature."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What specific change in the FGFR3 gene was found?",
+        "Is the change new or inherited from a parent?",
+        "What other tests are needed to check for hearing or development?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the risks and benefits of surgery for the skull?",
+        "How often will we need to check the head shape after surgery?",
+        "Are there any clinical trials for non-surgical treatments?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "What support is available for hearing or development?",
+        "How can we help with any behavioral challenges?",
+        "What should we watch for as the child grows?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

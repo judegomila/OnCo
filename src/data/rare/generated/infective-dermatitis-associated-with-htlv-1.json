@@ -1,0 +1,382 @@
+{
+  "orpha": "289347",
+  "slug": "infective-dermatitis-associated-with-htlv-1",
+  "name": "Infective dermatitis associated with HTLV-1",
+  "synonyms": [
+    "IDH",
+    "Infective dermatitis associated with human T-lymphotropic virus type 1",
+    "Infective dermatitis associated with human T-lymphotropic virus type I"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:289347",
+      "url": "https://www.orpha.net/en/disease/detail/289347",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Rosa 2022: Progression of Infective Dermatitis Associated with HTLV-1 to Adult T-Cell Leukemia/Lymphoma-Case Report and Literature Review",
+      "url": "https://doi.org/10.1097/dad.0000000000002044",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Weiler 2019: Infective dermatitis associated with HTLV-1 infection in a girl from Trinidad: Case report and review of literature",
+      "url": "https://doi.org/10.1111/pde.13702",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Bravo 2020: Infective dermatitis: A purely cutaneous manifestation of HTLV-1 infection",
+      "url": "https://doi.org/10.1053/j.semdp.2019.04.002",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Infective dermatitis linked to HTLV-1 is a rare, long-term skin problem. It causes severe eczema that becomes infected. This condition often starts in childhood and can return.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "IDH is a chronic relapsing infected eczema of childhood"
+      },
+      {
+        "src": "S3",
+        "quote": "Infective dermatitis (ID) associated with Human T-cell leukemia virus type-1 (HTLV-1) is a rare form of severe superinfected eczema"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Infective dermatitis associated with HTLV-1 (IDH) is a rare skin condition associated with the human T-cell lymphotropic virus type 1 (HTLV-1). It is characterized by a chronic, relapsing, and severely infected eczema. While it was initially described in children, it can also present in adults. The condition is most commonly seen in the Caribbean islands and Latin America.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "IDH is a chronic relapsing infected eczema of childhood"
+        },
+        {
+          "src": "S3",
+          "quote": "Infective dermatitis (ID) associated with Human T-cell leukemia virus type-1 (HTLV-1) is a rare form of severe superinfected eczema seen mostly in the Caribbean islands and Latin America."
+        },
+        {
+          "src": "S4",
+          "quote": "Although initially described in children in Jamaica, it is well documented that the disease can also present in adults."
+        }
+      ]
+    },
+    {
+      "text": "The clinical presentation typically involves an oozing dermatitis affecting the scalp, face, retroauricular areas, neck, and intertriginous areas such as the axilla and groin. Histologically, it can show a superficial perivascular dermatitis or a lichenoid dermatitis. The epidermal hyperplasia may mimic psoriasis, and the infiltrate is composed of a predominance of CD8-positive lymphocytes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical picture is of an oozing dermatitis affecting the scalp, face, retroauricular areas, the neck, and intertrigious areas, such as the axilla and groin."
+        },
+        {
+          "src": "S4",
+          "quote": "Histologically it has two patterns: a superficial perivascular dermatitis or a lichenoid dermatitis."
+        },
+        {
+          "src": "S4",
+          "quote": "The epidermal hyperplasia may mimic psoriasis."
+        },
+        {
+          "src": "S4",
+          "quote": "The infiltrate is composed of a predominance of CD8-positive lymphocytes, analogous to what is seen in tropical spastic paraparesis."
+        }
+      ]
+    },
+    {
+      "text": "Antibiotics often work quickly. But doctors must keep checking for problems that can come from the HTLV-1 virus. These problems include adult T-cell leukaemia/lymphoma (ATL) and a nerve condition called HTLV-1 associated myelopathy/tropical spastic paraparesis (HAM/TSP). In young people, the skin condition IDH has been reported to turn into ATL.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although rapid response to antibiotic treatment is observed, patients should be monitored for development of complications associated with this retroviral infection, including T-cell leukemia/lymphoma (ATLL) and HTLV-1 associated myelopathy/tropical spastic paraparesis (HAM/TSP)."
+        },
+        {
+          "src": "S2",
+          "quote": "Progression of IDH to ATL during the course of IDH has been previously reported in 3 young patients, two of them from Bahia (Brazil)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be challenging for clinicians and dermatopathologists, particularly in endemic areas. The condition can be confused with many common dermatological conditions, such as atopic dermatitis and contact dermatitis. An important differential diagnosis is with mycosis fungoides, an important difference being the lack of marked lymphocytic atypia in IDH.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Infectious dermatitis patients may be confused with many common dermatological conditions, such a atopic dermatitis and contact dermatitis."
+        },
+        {
+          "src": "S4",
+          "quote": "Its diagnosis represent a challenge both to clinicians and dermatopathologists working in endemic areas."
+        },
+        {
+          "src": "S4",
+          "quote": "An important differential diagnosis is with mycosis fungoides, with epidermotropism, alignment of lymphocytes along the epidermal junction, lymphocytes in halo and wiry bundles of collagen in the papillary dermis."
+        },
+        {
+          "src": "S4",
+          "quote": "An important difference is the lack of marked lymphocytic atypia."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "value": "Childhood"
+    },
+    {
+      "text": "Geographic distribution",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "seen mostly in the Caribbean islands and Latin America."
+        }
+      ],
+      "value": "Caribbean and Latin America"
+    },
+    {
+      "text": "Associated complications",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "including T-cell leukemia/lymphoma (ATLL) and HTLV-1 associated myelopathy/tropical spastic paraparesis (HAM/TSP)."
+        }
+      ],
+      "value": "ATL and HAM/TSP"
+    },
+    {
+      "text": "Treatment response",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although rapid response to antibiotic treatment is observed"
+        }
+      ],
+      "value": "Rapid response to antibiotics"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The human T-cell lymphotropic virus type 1 is a type of virus. It can cause serious illness, such as a skin condition called infective dermatitis associated with HTLV-1.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The human T-cell lymphotropic virus type 1 is a retrovirus that may cause severe diseases such as infective dermatitis associated with HTLV-1 (IDH)"
+        }
+      ]
+    },
+    {
+      "text": "Infective dermatitis associated with HTLV-1 is a chronic, relapsing, and infected eczema, typically starting in childhood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "IDH is a chronic relapsing infected eczema of childhood"
+        }
+      ]
+    },
+    {
+      "text": "The skin condition presents as an oozing dermatitis affecting areas like the scalp, face, neck, and groin.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical picture is of an oozing dermatitis affecting the scalp, face, retroauricular areas, the neck, and intertrigious areas, such as the axilla and groin."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the condition can be associated with the development of other serious diseases linked to the virus, such as adult T-cell leukemia/lymphoma.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Progression of IDH to ATL during the course of IDH has been previously reported in 3 young patients"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Childhood: The condition typically starts in childhood as a chronic, relapsing, infected eczema.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "IDH is a chronic relapsing infected eczema of childhood"
+        }
+      ],
+      "age": "Childhood",
+      "title": "Onset"
+    },
+    {
+      "text": "Adulthood: While initially described in children, the disease can also present in adults. Progression to adult T-cell leukemia/lymphoma has been reported in young adults.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although initially described in children in Jamaica, it is well documented that the disease can also present in adults."
+        },
+        {
+          "src": "S2",
+          "quote": "We present the case of a 22-year-old man who had IDH since childhood and developed ATL 18 months ago."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Presentation and progression"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition causes a chronic, relapsing, and infected eczema. It presents as an oozing dermatitis affecting the scalp, face, retroauricular areas, neck, and intertriginous areas such as the axilla and groin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "IDH is a chronic relapsing infected eczema of childhood"
+        },
+        {
+          "src": "S4",
+          "quote": "The clinical picture is of an oozing dermatitis affecting the scalp, face, retroauricular areas, the neck, and intertrigious areas, such as the axilla and groin."
+        }
+      ],
+      "part": "Skin",
+      "name": "Dermatitis"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis can be challenging for clinicians and dermatopathologists, particularly in endemic areas. The condition can be confused with many common dermatological conditions, such as atopic dermatitis and contact dermatitis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Its diagnosis represent a challenge both to clinicians and dermatopathologists working in endemic areas."
+        },
+        {
+          "src": "S4",
+          "quote": "Infectious dermatitis patients may be confused with many common dermatological conditions, such a atopic dermatitis and contact dermatitis."
+        }
+      ]
+    },
+    {
+      "text": "Doctors must also consider mycosis fungoides, a type of skin lymphoma. One key difference is that IDH does not show strong signs of abnormal lymphocytes. The skin cells in IDH are mostly CD8-positive lymphocytes. This is similar to what is seen in tropical spastic paraparesis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "An important differential diagnosis is with mycosis fungoides, with epidermotropism, alignment of lymphocytes along the epidermal junction, lymphocytes in halo and wiry bundles of collagen in the papillary dermis."
+        },
+        {
+          "src": "S4",
+          "quote": "An important difference is the lack of marked lymphocytic atypia."
+        },
+        {
+          "src": "S4",
+          "quote": "The infiltrate is composed of a predominance of CD8-positive lymphocytes, analogous to what is seen in tropical spastic paraparesis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "IDH can look like common skin conditions, such as atopic dermatitis and contact dermatitis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Infectious dermatitis patients may be confused with many common dermatological conditions, such a atopic dermatitis and contact dermatitis."
+        }
+      ],
+      "name": "Atopic and contact dermatitis"
+    },
+    {
+      "text": "Mycosis fungoides is an important condition to consider. One key difference is that IDH does not show strong signs of abnormal lymphocytes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "An important differential diagnosis is with mycosis fungoides, with epidermotropism, alignment of lymphocytes along the epidermal junction, lymphocytes in halo and wiry bundles of collagen in the papillary dermis."
+        },
+        {
+          "src": "S4",
+          "quote": "An important difference is the lack of marked lymphocytic atypia."
+        }
+      ],
+      "name": "Mycosis fungoides"
+    },
+    {
+      "text": "The thickening of the top skin layer in IDH can look like psoriasis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The epidermal hyperplasia may mimic psoriasis."
+        }
+      ],
+      "name": "Psoriasis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Antibiotics often work quickly. But doctors must keep checking for problems that can come from the HTLV-1 virus. These problems include T-cell leukaemia/lymphoma (ATLL) and a nerve condition called HTLV-1 associated myelopathy/tropical spastic paraparesis (HAM/TSP).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although rapid response to antibiotic treatment is observed, patients should be monitored for development of complications associated with this retroviral infection, including T-cell leukemia/lymphoma (ATLL) and HTLV-1 associated myelopathy/tropical spastic paraparesis (HAM/TSP)."
+        }
+      ],
+      "name": "Antibiotics",
+      "use": "Treatment of infected eczema",
+      "watch": "Monitor for complications like ATL and HAM/TSP",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance is not applicable for this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm that HTLV-1 is causing my child's skin condition?",
+        "How can we tell the difference between this and other skin conditions like eczema or psoriasis?",
+        "What does the skin biopsy show, and what does it mean?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What is the best way to treat the infected eczema?",
+        "How often will we need to check for signs of other conditions linked to the virus?",
+        "What should we look for at home that would mean we need to see you sooner?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "What are the long-term risks of having this condition?",
+        "How can we manage the skin condition to prevent it from getting worse?",
+        "Who should we see if the skin condition comes back?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The worldwide point prevalence of the condition is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

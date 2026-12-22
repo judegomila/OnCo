@@ -1,0 +1,499 @@
+{
+  "orpha": "448237",
+  "slug": "zika-virus-disease",
+  "name": "Zika virus disease",
+  "synonyms": [
+    "Zika virus infection"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:448237",
+      "url": "https://www.orpha.net/en/disease/detail/448237",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Adebanjo 2017: Update: Interim Guidance for the Diagnosis, Evaluation, and Management of Infants with Possible Congenital Zika Virus Infection - United States, October 2017",
+      "url": "https://doi.org/10.15585/mmwr.mm6641a1",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Russell 2016: Update: Interim Guidance for the Evaluation and Management of Infants with Possible Congenital Zika Virus Infection - United States, August 2016",
+      "url": "https://doi.org/10.15585/mmwr.mm6533e2",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Fleming-Dutra 2016: Update: Interim Guidelines for Health Care Providers Caring for Infants and Children with Possible Zika Virus Infection--United States, February 2016",
+      "url": "https://doi.org/10.15585/mmwr.mm6507e1",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Krauer 2017: Zika Virus Infection as a Cause of Congenital Brain Abnormalities and Guillain-Barré Syndrome: Systematic Review",
+      "url": "https://doi.org/10.1371/journal.pmed.1002203",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Morrison 2017: Animal Models of Zika Virus Infection, Pathogenesis, and Immunity",
+      "url": "https://doi.org/10.1128/jvi.00009-17",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Alvarado 2017: Zika Virus Infection in Pregnancy, Microcephaly, and Maternal and Fetal Health: What We Think, What We Know, and What We Think We Know",
+      "url": "https://doi.org/10.5858/arpa.2016-0382-ra",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Honein 2017: Birth Defects Among Fetuses and Infants of US Women With Evidence of Possible Zika Virus Infection During Pregnancy",
+      "url": "https://doi.org/10.1001/jama.2016.19006",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Tebas 2021: Safety and Immunogenicity of an Anti-Zika Virus DNA Vaccine",
+      "url": "https://doi.org/10.1056/nejmoa1708120",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Shapiro-Mendoza 2017: Pregnancy Outcomes After Maternal Zika Virus Infection During Pregnancy - U.S. Territories, January 1, 2016-April 25, 2017",
+      "url": "https://doi.org/10.15585/mmwr.mm6623e1",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Eppes 2017: Testing for Zika virus infection in pregnancy: key concepts to deal with an emerging epidemic",
+      "url": "https://doi.org/10.1016/j.ajog.2017.01.020",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Wessel 2020: Antibodies targeting epitopes on the cell-surface form of NS1 protect against Zika virus infection during pregnancy",
+      "url": "https://doi.org/10.1038/s41467-020-19096-y",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Zika virus disease is a mosquito-borne infection. It can pass from a mother to her baby during pregnancy, causing brain abnormalities including microcephaly.",
+    "evidence": [
+      {
+        "src": "S9",
+        "quote": "Zika virus (ZIKV) is an emerging mosquito-transmitted flavivirus that now causes epidemics affecting millions of people on multiple continents."
+      },
+      {
+        "src": "S8",
+        "quote": "The expert panel concluded that (a) the most likely explanation of available evidence from outbreaks of Zika virus infection and clusters of microcephaly is that Zika virus infection during pregnancy is a cause of congenital brain abnormalities including microcephaly, and (b) the most likely explanation of available evidence from outbreaks of Zika virus infection and GBS is that Zika virus infection is a trigger of GBS."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Zika virus is a mosquito-borne flavivirus. It can cause congenital Zika syndrome, a pattern of birth defects including microcephaly, brain calcifications, and eye abnormalities.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Zika virus (ZIKV) is an emerging mosquito-transmitted flavivirus that now causes epidemics affecting millions of people on multiple continents."
+        },
+        {
+          "src": "S4",
+          "quote": "Congenital Zika syndrome is a recently recognized pattern of congenital anomalies associated with Zika virus infection during pregnancy that includes microcephaly, intracranial calcifications or other brain anomalies, or eye anomalies, among others (2)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis in infants is complex due to the cross-reactivity of antibody tests with other flaviviruses like dengue. Current guidance recommends a combination of molecular testing (rRT-PCR) and serology (IgM) on samples taken directly from the infant in the first two days of life. A positive rRT-PCR confirms infection, while a positive IgM with a negative rRT-PCR indicates probable infection.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Recommended infant laboratory evaluation includes both molecular (real-time reverse transcription-polymerase chain reaction [rRT-PCR]) and serologic (immunoglobulin M [IgM]) testing. Initial samples should be collected directly from the infant in the first 2 days of life, if possible; testing of cord blood is not recommended. A positive infant serum or urine rRT-PCR test result confirms congenital Zika virus infection. Positive Zika virus IgM testing, with a negative rRT-PCR result, indicates probable congenital Zika virus infection."
+        },
+        {
+          "src": "S24",
+          "quote": "These include the following: (1) difficulty in estimating the timing of exposure for women living in endemic areas and thus limited interpretability of immunoglobulin M serologies; (2) cross-reaction of immunoglobulin serologies with other endemic flaviruses, such as dengue; (3) persistent viremia and viruria in pregnancy weeks to months after primary exposure; and (4) fetal brain malformations and anomalies preceding the sonographic detection of microcephaly."
+        }
+      ]
+    },
+    {
+      "text": "Babies with signs that match congenital Zika syndrome need a coordinated assessment by several specialists in the first month of life. Additional checks of vision, hearing, feeding, growth, and neurodevelopment are needed within the first year. Families also need ongoing psychosocial support.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Infants with abnormalities consistent with congenital Zika syndrome should have a coordinated evaluation by multiple specialists within the first month of life; additional evaluations will be needed within the first year of life, including assessments of vision, hearing, feeding, growth, and neurodevelopmental and endocrine function. Families and caregivers will also need ongoing psychosocial support and assistance with coordination of care."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most people infected with Zika virus do not develop symptoms.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Among the minority of infected women with symptoms, clinical manifestations of Zika virus infection may include fever, headache, arthralgia, myalgia, and maculopapular rash; however, only 1 of every 4-5 people who are infected have any symptoms."
+        }
+      ],
+      "value": "Most are asymptomatic"
+    },
+    {
+      "text": "A group of experts reviewed the evidence from Zika outbreaks and cases of small heads. They concluded that the most likely cause of these brain problems in babies is Zika infection during pregnancy. They also concluded that Zika infection is the most likely trigger for a nerve condition called GBS.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The expert panel concluded that (a) the most likely explanation of available evidence from outbreaks of Zika virus infection and clusters of microcephaly is that Zika virus infection during pregnancy is a cause of congenital brain abnormalities including microcephaly, and (b) the most likely explanation of available evidence from outbreaks of Zika virus infection and GBS is that Zika virus infection is a trigger of GBS."
+        }
+      ],
+      "value": "Cause"
+    },
+    {
+      "text": "In a US study of 442 completed pregnancies with laboratory evidence of possible recent Zika virus infection, 6% of fetuses or infants had birth defects potentially related to Zika virus infection.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Among 442 completed pregnancies in women (median age, 28 years; range, 15-50 years) with laboratory evidence of possible recent Zika virus infection, birth defects potentially related to Zika virus were identified in 26 (6%; 95% CI, 4%-8%) fetuses or infants."
+        }
+      ],
+      "value": "6%"
+    },
+    {
+      "text": "The risk of birth defects is highest when infection occurs in the first trimester of pregnancy.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Birth defects were reported in 9 of 85 (11%; 95% CI, 6%-19%) completed pregnancies with maternal symptoms or exposure exclusively in the first trimester (or first trimester and periconceptional period), with no reports of birth defects among fetuses or infants with prenatal exposure to Zika virus infection only in the second or third trimesters."
+        }
+      ],
+      "value": "11%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Zika virus is a mosquito-transmitted flavivirus.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Zika virus (ZIKV) is an emerging mosquito-transmitted flavivirus that now causes epidemics affecting millions of people on multiple continents."
+        }
+      ]
+    },
+    {
+      "text": "Zika virus disease can cause fever, rash, and joint pain in some people.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Skin rash: Very frequent (99-80%). Maculopapular exanthema: Very frequent (99-80%). Conjunctivitis: Frequent (79-30%). Pruritus: Frequent (79-30%). Arthritis: Frequent (79-30%). Fever: Frequent (79-30%). Headache: Frequent (79-30%). Arthralgia: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "In pregnant women, the virus can cross the placenta and infect the developing baby.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The virus has received global attention because of some of its unusual epidemiological and clinical features, including persistent infection in the male reproductive tract and sexual transmission, an ability to cross the placenta during pregnancy and infect the developing fetus to cause congenital malformations, and its association with Guillain-Barré syndrome in adults."
+        }
+      ]
+    },
+    {
+      "text": "Congenital Zika syndrome is a pattern of birth defects associated with Zika virus infection during pregnancy that includes microcephaly, brain calcifications, and eye abnormalities.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Congenital Zika syndrome is a recently recognized pattern of congenital anomalies associated with Zika virus infection during pregnancy that includes microcephaly, intracranial calcifications or other brain anomalies, or eye anomalies, among others (2)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In infants, birth defects such as microcephaly and eye abnormalities may be present at birth or develop later.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Health care providers should remain alert for abnormal findings (e.g., postnatal-onset microcephaly and eye abnormalities without microcephaly) in infants with possible congenital Zika virus exposure without apparent abnormalities at birth."
+        }
+      ],
+      "age": "Infants",
+      "title": "Infants"
+    },
+    {
+      "text": "In children under 18, acute Zika virus disease can be suspected if they have recently travelled to an affected area and have at least two symptoms such as fever or rash.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Acute Zika virus disease should be suspected in an infant or child aged <18 years who 1) traveled to or resided in an affected area within the past 2 weeks and 2) has ≥2 of the following manifestations: fever, rash, conjunctivitis, or arthralgia."
+        }
+      ],
+      "age": "Children",
+      "title": "Children"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain can be affected by microcephaly, intracranial calcifications, and other structural abnormalities in babies born to infected mothers.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Congenital Zika syndrome is a recently recognized pattern of congenital anomalies associated with Zika virus infection during pregnancy that includes microcephaly, intracranial calcifications or other brain anomalies, or eye anomalies, among others (2)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The eyes can show abnormalities such as chorioretinal atrophy, macular atrophy, and optic disc hypoplasia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Chorioretinal atrophy: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Macular atrophy: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Optic disc hypoplasia: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The skin often shows a maculopapular rash, which is a very frequent sign of Zika virus disease.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Skin rash: Very frequent (99-80%). Maculopapular exanthema: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The joints can experience pain and swelling, including arthritis and arthralgia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Arthritis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arthralgia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Wrist swelling: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ankle swelling: Occasional (29-5%)."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Infants with possible congenital Zika virus infection should have a comprehensive physical examination, vision screening, and developmental monitoring at birth and at each subsequent well-child visit.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All infants born to mothers with possible Zika virus exposure* during pregnancy should receive a standard evaluation at birth and at each subsequent well-child visit including a comprehensive physical examination, age-appropriate vision screening and developmental monitoring and screening using validated tools (3-5), and newborn hearing screen at birth, preferably using auditory brainstem response (ABR) methodology (6)."
+        }
+      ],
+      "organ": "General",
+      "test": "Comprehensive physical examination, vision screening, and developmental monitoring",
+      "who": "Infants with possible congenital Zika virus infection",
+      "start": "At birth",
+      "repeat": "At each subsequent well-child visit"
+    },
+    {
+      "text": "Babies with laboratory evidence of congenital Zika virus infection should have a full eye exam and a hearing test using auditory brainstem response testing before 1 month of age.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Infants with laboratory evidence of congenital Zika virus infection should have a comprehensive ophthalmologic exam and hearing assessment by auditory brainstem response (ABR) testing before 1 month of age."
+        }
+      ],
+      "organ": "Eyes and Ears",
+      "test": "Comprehensive ophthalmologic exam and hearing assessment by auditory brainstem response (ABR) testing",
+      "who": "Infants with laboratory evidence of congenital Zika virus infection",
+      "start": "Before 1 month of age",
+      "repeat": "Before 1 month of age"
+    },
+    {
+      "text": "Babies with signs that match congenital Zika syndrome should have further checks in the first year of life. These include assessments of vision, hearing, feeding, growth, and neurodevelopmental and endocrine function.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Infants with abnormalities consistent with congenital Zika syndrome should have a coordinated evaluation by multiple specialists within the first month of life; additional evaluations will be needed within the first year of life, including assessments of vision, hearing, feeding, growth, and neurodevelopmental and endocrine function."
+        }
+      ],
+      "organ": "General",
+      "test": "Assessments of vision, hearing, feeding, growth, and neurodevelopmental and endocrine function",
+      "who": "Infants with abnormalities consistent with congenital Zika syndrome",
+      "start": "Within the first year of life",
+      "repeat": "Within the first year of life"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis in babies involves laboratory testing of the baby's own blood or urine, as testing of cord blood is not recommended. A positive real-time reverse transcription-polymerase chain reaction test confirms infection, while a positive immunoglobulin M test with a negative real-time reverse transcription-polymerase chain reaction result indicates probable infection.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Recommended infant laboratory evaluation includes both molecular (real-time reverse transcription-polymerase chain reaction [rRT-PCR]) and serologic (immunoglobulin M [IgM]) testing. Initial samples should be collected directly from the infant in the first 2 days of life, if possible; testing of cord blood is not recommended. A positive infant serum or urine rRT-PCR test result confirms congenital Zika virus infection. Positive Zika virus IgM testing, with a negative rRT-PCR result, indicates probable congenital Zika virus infection."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be difficult because antibody tests can cross-react with other flaviviruses like dengue, and brain malformations may be present before a small head circumference is visible on ultrasound.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "These include the following: (1) difficulty in estimating the timing of exposure for women living in endemic areas and thus limited interpretability of immunoglobulin M serologies; (2) cross-reaction of immunoglobulin serologies with other endemic flaviruses, such as dengue; (3) persistent viremia and viruria in pregnancy weeks to months after primary exposure; and (4) fetal brain malformations and anomalies preceding the sonographic detection of microcephaly."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Testing for Zika in the lab can be tricky. Blood tests that look for antibodies may react to other common viruses in the area, like dengue. This makes the results hard to interpret.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "These include the following: (1) difficulty in estimating the timing of exposure for women living in endemic areas and thus limited interpretability of immunoglobulin M serologies; (2) cross-reaction of immunoglobulin serologies with other endemic flaviruses, such as dengue; (3) persistent viremia and viruria in pregnancy weeks to months after primary exposure; and (4) fetal brain malformations and anomalies preceding the sonographic detection of microcephaly."
+        }
+      ],
+      "name": "Dengue"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "There are no approved vaccines or specific medicines to treat Zika virus infection.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "There are no approved vaccines against ZIKV infection."
+        },
+        {
+          "src": "S27",
+          "quote": "There are no licensed therapeutics or vaccines available against Zika virus (ZIKV) to counteract its potential for congenital disease."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "Management of acute illness",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A DNA vaccine (GLS-5700) is being studied in a phase 1, open-label clinical trial to see if it is safe and can produce an immune response against the virus.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "In this phase 1, open-label clinical trial, we evaluated the safety and immunogenicity of a synthetic, consensus DNA vaccine (GLS-5700) encoding the ZIKV premembrane and envelope proteins in two groups of 20 participants each."
+        },
+        {
+          "src": "S18",
+          "quote": "Local reactions at the vaccination site (e.g., injection-site pain, redness, swelling, and itching) occurred in approximately 50% of the participants."
+        }
+      ],
+      "name": "GLS-5700 DNA vaccine",
+      "use": "Evaluation of safety and immunogenicity",
+      "watch": "Local reactions at the vaccination site occurred in approximately 50% of participants.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Zika virus is not inherited. It is an infection that can be passed from a mother to her baby at the time of delivery.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S5",
+          "quote": "Because maternal-infant transmission of Zika virus during delivery is possible, acute Zika virus disease should also be suspected in an infant during the first 2 weeks of life 1) whose mother traveled to or resided in an affected area within 2 weeks of delivery and 2) who has ≥2 of the following manifestations: fever, rash, conjunctivitis, or arthralgia."
+        }
+      ],
+      "q": "Is Zika virus inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Families of infants with congenital Zika syndrome will need ongoing psychosocial support and assistance with the coordination of care.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Families and caregivers will also need ongoing psychosocial support and assistance with coordination of care."
+        }
+      ],
+      "title": "Psychosocial support"
+    },
+    {
+      "text": "Pregnant women who live in or visit places where mosquitoes are spreading the Zika virus locally can catch the infection. This may cause serious brain problems in the unborn baby or newborn, including a condition called microcephaly, where the head is smaller than expected.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Pregnant women living in or traveling to areas with local mosquito-borne Zika virus transmission are at risk for Zika virus infection, which can lead to severe fetal and infant brain abnormalities and microcephaly (1)."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm if my baby has been infected with Zika virus?",
+        "How reliable are the antibody tests, and could they be confused with other viruses like dengue?",
+        "What does a positive or negative result mean for my baby's future health?"
+      ]
+    },
+    {
+      "when": "Monitoring",
+      "qs": [
+        "What specific checks will my baby need for their eyes, hearing, and development?",
+        "How often will we need to see specialists, and who will coordinate their care?",
+        "What signs should we look for at home that would mean we need to contact the team urgently?"
+      ]
+    },
+    {
+      "when": "Support",
+      "qs": [
+        "What kind of psychosocial support is available for our family?",
+        "How can we prepare for the long-term needs of a child with congenital Zika syndrome?",
+        "Are there any support groups or resources for other families in a similar situation?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known what the long-term physical and neurobehavioural outcomes will be for infants infected with Zika virus in the womb.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Additional questions include defining the potential long-term physical and neurobehavioral outcomes for infected infants, whether maternal or fetal host genetics influence the clinical outcome, and whether ZIKV infection can cause maternal morbidity."
+        }
+      ]
+    },
+    {
+      "text": "Many questions remain regarding the mechanisms of fetal brain damage and microcephaly.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Many questions remain regarding the risk factors, pathophysiology, epidemiology, and timing of maternal-fetal transmission and disease. These include mechanisms of fetal brain damage and microcephaly; the role of covariables, such as viral burden, duration of viremia, and host genetics, on vertical transmission; and the clinical and pathologic spectrum of congenital Zika syndrome."
+        }
+      ]
+    },
+    {
+      "text": "It is unclear whether the mother's or the baby's genetics influence the severity of the infection and the resulting birth defects.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Additional questions include defining the potential long-term physical and neurobehavioral outcomes for infected infants, whether maternal or fetal host genetics influence the clinical outcome, and whether ZIKV infection can cause maternal morbidity."
+        }
+      ]
+    }
+  ]
+}

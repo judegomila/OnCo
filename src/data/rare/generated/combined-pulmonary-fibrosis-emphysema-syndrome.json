@@ -1,0 +1,694 @@
+{
+  "orpha": "300564",
+  "slug": "combined-pulmonary-fibrosis-emphysema-syndrome",
+  "name": "Combined pulmonary fibrosis-emphysema syndrome",
+  "synonyms": [
+    "CPFE"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:300564",
+      "url": "https://www.orpha.net/en/disease/detail/300564",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Hage 2021: Combined Pulmonary Fibrosis and Emphysema (CPFE) Clinical Features and Management",
+      "url": "https://doi.org/10.2147/copd.s286360",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Cottin 2013: Clinical case: Combined pulmonary fibrosis and emphysema with pulmonary hypertension--clinical management",
+      "url": "https://doi.org/10.1186/1756-0500-6-s1-s2",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Koo 2016: Lung Cancer in Combined Pulmonary Fibrosis and Emphysema: A Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.1371/journal.pone.0161437",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Amariei 2019: Combined Pulmonary Fibrosis and Emphysema: Pulmonary Function Testing and a Pathophysiology Perspective",
+      "url": "https://doi.org/10.3390/medicina55090580",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Papaioannou 2016: Combined pulmonary fibrosis and emphysema: The many aspects of a cohabitation contract",
+      "url": "https://doi.org/10.1016/j.rmed.2016.05.005",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Nemoto 2023: Combined Pulmonary Fibrosis and Emphysema: A Narrative Review",
+      "url": "https://doi.org/10.1016/j.mayocp.2023.05.002",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Calaras 2023: Combined Pulmonary Fibrosis and Emphysema: Comparative Evidence on a Complex Condition",
+      "url": "https://doi.org/10.3390/biomedicines11061636",
+      "kind": "review"
+    },
+    "S23": {
+      "label": "Shah 2025: Effects of Antifibrotic Therapy in Patients with Combined Pulmonary Fibrosis and Emphysema: A US-Based Cohort Study",
+      "url": "https://doi.org/10.3390/biomedicines13102522",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Gwon 2026: The Efficacy of Antifibrotics in Combined Pulmonary Fibrosis and Emphysema: A Nationwide Multicentre Retrospective Cohort Study",
+      "url": "https://doi.org/10.1016/j.arbres.2026.08.001",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "FDA label: TYVASO",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cbc31ab1-a80f-4b50-a3b1-39910b0fb609",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Combined pulmonary fibrosis-emphysema syndrome (CPFE) is an adult lung condition where scarring (fibrosis) in the lower lungs and air-sac damage (emphysema) in the upper lungs occur together. It causes breathlessness and makes it harder for oxygen to pass into the blood, even when standard breathing tests look only mildly abnormal.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adult."
+      },
+      {
+        "src": "S11",
+        "quote": "Combined pulmonary fibrosis and emphysema (CPFE) is a clinical syndrome characterized by upper lobe emphysema and lower lobe fibrosis manifested by exercise hypoxemia, normal lung volumes, and severe reduction of diffusion capacity of carbon monoxide."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "CPFE is a chronic, progressive syndrome in which emphysema and pulmonary fibrosis coexist, typically with emphysema in the upper lung zones and fibrosis in the lower zones. It is strongly associated with heavy smoking and male sex, and is underrecognized because spirometry can appear near-normal while gas exchange is severely impaired.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Combined pulmonary fibrosis and emphysema (CPFE) is an underrecognized syndrome characterized by chronic, progressive disease with a dismal prognosis."
+        },
+        {
+          "src": "S2",
+          "quote": "Radiologically, computed tomography (CT) scans of the chest show both fibrosis predominantly in the lower zones and emphysema predominantly in the upper zones."
+        },
+        {
+          "src": "S2",
+          "quote": "There is a strong male predominance and the majority of patients are current or former heavy smokers."
+        },
+        {
+          "src": "S5",
+          "quote": "Combined pulmonary fibrosis and emphysema (CPFE) has been increasingly recognized over the past 10-15 years as a clinical entity characterized by rather severe imaging and gas exchange abnormalities, but often only mild impairment in spirometric and lung volume indices."
+        }
+      ]
+    },
+    {
+      "text": "The two components counterbalance each other on spirometry, so the forced expiratory volume in one second to forced vital capacity ratio (FEV1/FVC) and lung volumes may be preserved, giving a false sense of normalcy. The diffusing capacity of the lung for carbon monoxide (DLCO), which measures how well oxygen crosses into the blood, is typically severely reduced and is a key diagnostic clue.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The outcome of combined emphysema and fibrosis results in higher lung volumes overall on PFTs compared to patients with pulmonary fibrosis alone, and the forced expiratory volume in one second (FEV 1 )/forced vital capacity (FVC) ratio in CPFE patients is generally preserved despite the presence of emphysema on chest computed tomography (CT) imaging."
+        },
+        {
+          "src": "S5",
+          "quote": "Conversely, there appears to be an additive deleterious effect on gas exchange properties of the lungs, reflecting a loss of normally functioning alveolar capillary units and effective surface area available for gas exchange, and manifested by a uniformly observed severe reduction in the diffusing capacity for carbon monoxide (D L CO)."
+        },
+        {
+          "src": "S2",
+          "quote": "The pulmonary function tests show a relatively preserved lung function with a low diffusing capacity of the lung (DLCO)."
+        }
+      ]
+    },
+    {
+      "text": "Three complications drive the poor prognosis: pulmonary hypertension (high blood pressure in the lung arteries, WHO group 3), acute exacerbations (sudden worsening of breathing), and lung cancer. Pulmonary hypertension is present in a large proportion of patients and is a critical determinant of survival. The risk of lung cancer is substantially increased, with squamous cell carcinoma being the most common type.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Frequent co-morbidities with a higher incidence than in idiopathic pulmonary fibrosis or emphysema alone are pulmonary hypertension (WHO group 3) in 47-90% of the patients and lung cancer in 46.8% of the patients."
+        },
+        {
+          "src": "S2",
+          "quote": "Clinically, prognosis of CPFE is predominantly determined by three complications: pulmonary hypertension, acute exacerbations (AE) and lung cancer."
+        },
+        {
+          "src": "S4",
+          "quote": "SqCC was the most common type (42.3%), followed by adenocarcinoma (34.4%)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on high-resolution computed tomography (HRCT) of the chest showing the characteristic pattern of upper lobe emphysema and lower lobe fibrosis. Some patients previously diagnosed with idiopathic pulmonary fibrosis (IPF) may actually have CPFE. The exact cause is not fully understood, but smoking is a major risk factor.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The diagnosis of the CPFE syndrome is based on HRCT imaging, showing the coexistence of emphysema and pulmonary fibrosis both in varying extent and locations within the lung parenchyma."
+        },
+        {
+          "src": "S2",
+          "quote": "Radiologically, computed tomography (CT) scans of the chest show both fibrosis predominantly in the lower zones and emphysema predominantly in the upper zones."
+        },
+        {
+          "src": "S2",
+          "quote": "In a series of 110 patients initially diagnosed as IPF, 28% of the patients were reevaluated and then classified as CPFE."
+        },
+        {
+          "src": "S2",
+          "quote": "The pathogenesis and possible pathophysiologic mechanisms leading to CPFE are still largely unknown."
+        },
+        {
+          "src": "S11",
+          "quote": "It has varying prevalence worldwide with a male predominance, and with smoking history of more than 40 pack-years being a common risk factor."
+        }
+      ]
+    },
+    {
+      "text": "There is no specific approved drug treatment for CPFE. Management focuses on treating the emphysema and fibrosis components with standard therapies, and monitoring for complications. Antifibrotic drugs used in IPF may be effective in CPFE, but further trials are awaited. Lung transplantation may be considered when other options are exhausted.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Currently, no specific drug treatment is available, so treatment focuses on both the emphysema component and the fibrosis component."
+        },
+        {
+          "src": "S2",
+          "quote": "Treatment with antifibrotic drugs, such as pirfenidone and nintedanib, may be effective in CPFE but further trials are awaited."
+        },
+        {
+          "src": "S2",
+          "quote": "Lung transplantation is sometimes considered when all medical options have been attempted."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most people with CPFE are men. Most are current or former heavy smokers. At least 78% of patients in the studies were male.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although male/female ratio was not reported in all studies, the large majority of patients were male (at least 78%), most of them were current or former heavy smokers."
+        }
+      ],
+      "value": "Male predominance and heavy smoking"
+    },
+    {
+      "text": "High blood pressure in the lung arteries is found in 47% to 90% of people with CPFE. It makes the outlook worse.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Frequent co-morbidities with a higher incidence than in idiopathic pulmonary fibrosis or emphysema alone are pulmonary hypertension (WHO group 3) in 47-90% of the patients and lung cancer in 46.8% of the patients."
+        },
+        {
+          "src": "S2",
+          "quote": "The disease may progress rapidly, be aggravated by pulmonary hypertension WHO group 3 and is associated with an increased risk of lung cancer."
+        }
+      ],
+      "value": "47-90% have pulmonary hypertension"
+    },
+    {
+      "text": "People with CPFE are much more likely to get squamous cell lung cancer than people with normal lungs. The odds are 9.06 times higher (95% confidence interval 6.08 to 13.5). The cancer is often more advanced when it is found.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Compared with lung cancer population with an otherwise normal lung, the OR to develop SqCC in CPFE was 9.06 (95% CI, 6.08-13.5)."
+        },
+        {
+          "src": "S4",
+          "quote": "The stage in CPFE group was higher compared with the non-CPFE group ( P < 0.001; )."
+        }
+      ],
+      "value": "Increased lung cancer risk"
+    },
+    {
+      "text": "Standard breathing tests can look near-normal because the fibrosis and emphysema cancel each other out, but the measure of how well oxygen passes into the blood (DLCO) is usually very low.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Despite normal or only mildly impaired spirometric and lung volume indices, patients with CPFE are often severely functionally impaired with an overall rather poor prognosis."
+        },
+        {
+          "src": "S5",
+          "quote": "In all studies of CPFE patients, D L CO has been uniformly profoundly reduced, suggesting that D L CO does likely reflect the severity of illness in these patients and emphasizes the importance of the D L CO measurement when the diagnosis of CPFE is considered."
+        },
+        {
+          "src": "S2",
+          "quote": "The fibrotic (restrictive disorder) and emphysematous (obstructive disorder) components in CPFE have counterbalancing effects in lung function measurements leading to a combined disorder pattern with a relatively normal lung function."
+        }
+      ],
+      "value": "Severely reduced DLCO"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Long-term heavy smoking is linked to CPFE. In this condition, emphysema is typically found in the upper parts of the lungs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Respiratory physicians are aware of a relatively new interstitial syndrome which is linked to heavy current or former smoking called Combined Pulmonary Fibrosis and Emphysema (CPFE)."
+        },
+        {
+          "src": "S2",
+          "quote": "Radiologically, computed tomography (CT) scans of the chest show both fibrosis predominantly in the lower zones and emphysema predominantly in the upper zones."
+        }
+      ]
+    },
+    {
+      "text": "Over time, scarring (fibrosis) develops, usually in the lower parts of the lungs. The exact trigger for this fibrosis is not fully known, but smoking, possible acid reflux, and genetic factors may all contribute.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The pathogenesis and possible pathophysiologic mechanisms leading to CPFE are still largely unknown."
+        },
+        {
+          "src": "S2",
+          "quote": "Gastroesophageal reflux (GER) has been identified to be associated with interstitial lung diseases and is therefore considered a risk factor for the development of lung fibrosis."
+        },
+        {
+          "src": "S2",
+          "quote": "A genetic component may contribute to the development of CPFE."
+        },
+        {
+          "src": "S2",
+          "quote": "Radiologically, computed tomography (CT) scans of the chest show both fibrosis predominantly in the lower zones and emphysema predominantly in the upper zones."
+        },
+        {
+          "src": "S2",
+          "quote": "The large majority of patients were male (at least 78%), most of them were current or former heavy smokers."
+        }
+      ]
+    },
+    {
+      "text": "The two processes counterbalance each other on breathing tests, so the lungs may appear to have near-normal volume and airflow, but the surface area for oxygen to pass into the blood is greatly reduced.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This observation suggests the abnormal lung mechanics of each individual process are likely being counter-balanced which results in relative preservation of lung volumes and elastic recoil properties."
+        },
+        {
+          "src": "S5",
+          "quote": "This D L CO observation seems very plausible since both emphysema and fibrosis reduce the number of normally functioning alveolar capillary units and thus reduce the effective surface area available for gas exchange."
+        }
+      ]
+    },
+    {
+      "text": "People with CPFE often have breathlessness on exertion and a chronic cough. The condition is aggravated by high pressure in the lung arteries (pulmonary hypertension) and is associated with an increased risk of lung cancer.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Major symptoms include dyspnea on exertion (functional class III or IV of the New York Heart Association) in almost all patients and a chronic productive or non-productive cough."
+        },
+        {
+          "src": "S2",
+          "quote": "The disease may progress rapidly, be aggravated by pulmonary hypertension WHO group 3 and is associated with an increased risk of lung cancer."
+        }
+      ]
+    }
+  ],
+  "ages": [],
+  "body": [
+    {
+      "text": "Emphysema is typically in the upper lobes, while fibrosis is predominantly in the lower lobes. This can cause breathlessness, a chronic cough, and in some cases, swelling of the fingers (clubbing).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Radiologically, computed tomography (CT) scans of the chest show both fibrosis predominantly in the lower zones and emphysema predominantly in the upper zones."
+        },
+        {
+          "src": "S2",
+          "quote": "Other possible signs and symptoms consist of finger clubbing, hypoxemia and chest pain."
+        },
+        {
+          "src": "S2",
+          "quote": "Major symptoms include dyspnea on exertion (functional class III or IV of the New York Heart Association) in almost all patients and a chronic productive or non-productive cough."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Pulmonary hypertension can cause the right side of the heart to enlarge.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the case of pulmonary hypertension, characteristical CT findings are dilatation of the central pulmonary arteries, enlargement of the right-sided heart chambers, reduced number of peripheral pulmonary artery branches, and mosaic attenuation of the lung parenchyma."
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Heart and blood vessels"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Because of the high risk of lung cancer, regular imaging of the chest should be considered, although a specific screening schedule has not been established.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Since there is a significantly elevated risk of lung cancer in CPFE patients, radiological evaluation should be considered on a regular basis."
+        }
+      ],
+      "organ": "Lungs",
+      "test": "Chest imaging (CT scan)",
+      "who": "All people with CPFE",
+      "start": "",
+      "repeat": "Regularly (frequency not specified)"
+    },
+    {
+      "text": "Lung function tests, including the measurement of DLCO, are used to classify disease severity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Different longitudinal measurements such as lung function (FEV1, FVC, DLCO), symptoms and radiological studies (HRCT scans), are used to classify disease severity."
+        }
+      ],
+      "organ": "Lungs",
+      "test": "Pulmonary function tests (including DLCO)",
+      "who": "All people with CPFE",
+      "start": "",
+      "repeat": "Regularly (frequency not specified)"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made using a high-resolution computed tomography (HRCT) scan of the chest, which shows the characteristic pattern of emphysema in the upper lungs and fibrosis in the lower lungs. A lung biopsy may be too risky for some patients.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The diagnosis of the CPFE syndrome is based on HRCT imaging, showing the coexistence of emphysema and pulmonary fibrosis both in varying extent and locations within the lung parenchyma."
+        },
+        {
+          "src": "S2",
+          "quote": "Radiologically, computed tomography (CT) scans of the chest show both fibrosis predominantly in the lower zones and emphysema predominantly in the upper zones."
+        },
+        {
+          "src": "S2",
+          "quote": "However, in these patients, the risks of a surgical lung biopsy may be excessive and depends on age, severity of the disease, and comorbidity."
+        }
+      ]
+    },
+    {
+      "text": "CPFE can be missed because standard breathing tests (spirometry) can look near-normal. The key clue is a severely reduced DLCO, which measures how well oxygen passes from the lungs into the blood. If a person has a low DLCO but normal-looking spirometry, a CT scan should be considered.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The latter aspect may explain why some of these patients are diagnosed fairly late, since spirometry is often non-diagnostic."
+        },
+        {
+          "src": "S2",
+          "quote": "An isolated markedly impaired diffusing capacity for carbon monoxide (DLCO) in pulmonary function testing can be an important clue to the diagnosis of CPFE."
+        },
+        {
+          "src": "S2",
+          "quote": "The chances of diagnosing CPFE are best when body plethysmography and diffusion capacity are performed and subsequently computed tomography (CT) of the chest is requested."
+        }
+      ]
+    },
+    {
+      "text": "Some people who have been diagnosed with idiopathic pulmonary fibrosis (IPF) may actually have CPFE. In one series of 110 patients, 28% were reclassified as CPFE after re-evaluation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In a series of 110 patients initially diagnosed as IPF, 28% of the patients were reevaluated and then classified as CPFE."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "CPFE can be mistaken for idiopathic pulmonary fibrosis (IPF) alone, because the fibrosis pattern can look similar. However, the presence of emphysema on a CT scan, especially in the upper lobes, points to CPFE.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In a series of 110 patients initially diagnosed as IPF, 28% of the patients were reevaluated and then classified as CPFE."
+        },
+        {
+          "src": "S2",
+          "quote": "Radiologically, computed tomography (CT) scans of the chest show both fibrosis predominantly in the lower zones and emphysema predominantly in the upper zones."
+        }
+      ],
+      "name": "Idiopathic pulmonary fibrosis (IPF)"
+    },
+    {
+      "text": "CPFE can be mistaken for chronic obstructive pulmonary disease (COPD) because the criteria for COPD may not be applicable. The presence of fibrosis in the lower lobes on a CT scan is a characteristic finding of CPFE.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Radiologically, computed tomography (CT) scans of the chest show both fibrosis predominantly in the lower zones and emphysema predominantly in the upper zones."
+        },
+        {
+          "src": "S3",
+          "quote": "Despite moderate or severe emphysema, a large proportion of patients with CPFE have FEV 1 /FVC >70% indicating that GOLD criteria for chronic obstructive lung disease may not be applicable."
+        }
+      ],
+      "name": "Chronic obstructive pulmonary disease (COPD) / Emphysema alone"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Stopping smoking is an important intervention for people with CPFE. Professional counselling and medication can help with quitting.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Considering treatment options, smoking cessation is certainly indicated for both components of CPFE."
+        },
+        {
+          "src": "S2",
+          "quote": "For those that have not stopped smoking yet professional counselling in addition to smoking cessation medication is standard care."
+        }
+      ],
+      "name": "Smoking cessation",
+      "use": "To treat both emphysema and fibrosis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Inhaled bronchodilators, which help open the airways, may be effective for the emphysema component. Long-acting compounds are often preferred as they are easier to stick with than short-acting ones.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For the obstructive lung disease or emphysema component inhaled bronchodilators may be effective, especially long-acting compounds which are associated with better medication adherence than short-acting compounds."
+        }
+      ],
+      "name": "Inhaled bronchodilators",
+      "use": "To treat the emphysema component",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A combination of inhaled corticosteroids (anti-inflammatory medicine) and long-acting beta2-agonists (a type of bronchodilator) has been studied in a small group of people with CPFE. It showed that this therapy could improve lung function and reduce the frequency and severity of exacerbations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Combined inhaled corticosteroids (ICS)/long-acting beta2-agonists (LABA) have been studied in 45 patients with CPFE."
+        },
+        {
+          "src": "S2",
+          "quote": "It showed that ICS/LABA therapy could improve the lung function in patients with CPFE and reduce exacerbation frequency and severity of disease during the acute episode."
+        }
+      ],
+      "name": "Inhaled corticosteroids / long-acting beta2-agonists (ICS/LABA)",
+      "use": "To improve lung function and reduce exacerbations",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Antifibrotic drugs such as pirfenidone and nintedanib, which are approved for idiopathic pulmonary fibrosis (IPF), are being considered for CPFE. However, there is no specific approval for CPFE, and the evidence is mixed. One large study found no long-term survival benefit, while another found it slowed the decline in lung function.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment with antifibrotic drugs, such as pirfenidone and nintedanib, may be effective in CPFE but further trials are awaited."
+        },
+        {
+          "src": "S24",
+          "quote": "Although antifibrotic therapy does not demonstrate a long-term average survival advantage over a decade, it significantly attenuates the longitudinal physiological decline of lung function (DL CO ) in patients with CPFE, providing a protective brake against disease progression."
+        },
+        {
+          "src": "S23",
+          "quote": "For patients with CFPE, antifibrotic use demonstrated a trend towards increased risk of mortality at 5-year follow-up, raising concerns for \"sicker patient\" bias."
+        }
+      ],
+      "name": "Antifibrotic drugs (pirfenidone, nintedanib)",
+      "use": "To slow the progression of fibrosis",
+      "watch": "No specific approval for CPFE; evidence is conflicting, with some studies showing no survival benefit and one showing a trend towards increased mortality",
+      "standing": "In use"
+    },
+    {
+      "text": "Lung volume reduction surgery (LVR) or bronchoscopic lung volume reduction (BLVR) may be considered for people with advanced emphysema, even if there is no severe air trapping on tests.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Case reports on patients with CPFE show that they could possibly improve with lung volume reduction (LVR) in case of advanced emphysema, even without plethysmographic evidence of severe hyperinflation."
+        }
+      ],
+      "name": "Lung volume reduction (LVR/BLVR)",
+      "use": "To improve lung function in advanced emphysema",
+      "watch": "Evidence is limited to case reports",
+      "standing": "In use"
+    },
+    {
+      "text": "Lung transplantation is the ultimate treatment option for people with CPFE when lung volume reduction is not possible and lung cancer has been excluded.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If LVR is not possible and after extensive exclusion of (lung) cancer, patients should be evaluated early for lung transplantation as the ultimate treatment modality of CPFE."
+        }
+      ],
+      "name": "Lung transplantation",
+      "use": "For end-stage lung disease when other treatments have failed",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Treprostinil (brand name Tyvaso) is an inhaled medicine approved by the US Food and Drug Administration for high blood pressure in the lungs linked to scarring of the lung tissue (PH-ILD, WHO Group 3). It aims to help people exercise more. The study that proved it works mostly included people with specific causes of lung scarring. These causes were idiopathic interstitial pneumonia (45%), which includes idiopathic pulmonary fibrosis, combined pulmonary fibrosis and emphysema (25%), and connective tissue disease (22%).",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "Pulmonary hypertension associated with interstitial lung disease (PH-ILD; WHO Group 3) to improve exercise ability. The study establishing effectiveness predominately included patients with etiologies of idiopathic interstitial pneumonia (IIP) (45%) inclusive of idiopathic pulmonary fibrosis (IPF), combined pulmonary fibrosis and emphysema (CPFE) (25%), and WHO Group 3 connective tissue disease (22%)."
+        },
+        {
+          "src": "S26",
+          "quote": "Like other inhaled prostaglandins, Tyvaso may cause acute bronchospasm."
+        },
+        {
+          "src": "S26",
+          "quote": "Tyvaso inhibits platelet aggregation and increases the risk of bleeding."
+        },
+        {
+          "src": "S26",
+          "quote": "In patients with low systemic arterial pressure, treatment with Tyvaso may produce symptomatic hypotension."
+        }
+      ],
+      "name": "Treprostinil (Tyvaso)",
+      "use": "To improve exercise ability in pulmonary hypertension associated with interstitial lung disease (WHO Group 3)",
+      "watch": "Can cause low blood pressure, bleeding, and bronchospasm (narrowing of the airways)",
+      "standing": "Approved"
+    },
+    {
+      "text": "People with combined pulmonary fibrosis and emphysema are likely to need long-term oxygen therapy. In one man with the condition, long-term supplemental oxygen therapy was started in 2009.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients with CPFE are likely to require long-term oxygen therapy."
+        },
+        {
+          "src": "S3",
+          "quote": "Long-term supplemental oxygen therapy was initiated in 2009."
+        }
+      ],
+      "name": "Long-term oxygen therapy",
+      "use": "Supportive care",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "CPFE is not considered a genetic condition that is passed from parent to child. It is strongly linked to heavy smoking. Some research suggests that a person's genetic background may contribute to the development of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S2",
+          "quote": "A genetic component may contribute to the development of CPFE."
+        },
+        {
+          "src": "S6",
+          "quote": "Individual genetic background seem to predispose to the development of the disease."
+        },
+        {
+          "src": "S2",
+          "quote": "The large majority of patients were male (at least 78%), most of them were current or former heavy smokers."
+        }
+      ],
+      "q": "Is CPFE inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with CPFE often experience significant breathlessness, which can limit daily activities, exercise, and work. Long-term oxygen therapy may be needed to help with breathlessness and maintain oxygen levels in the blood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Major symptoms include dyspnea on exertion (functional class III or IV of the New York Heart Association) in almost all patients and a chronic productive or non-productive cough."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients with CPFE are likely to require long-term oxygen therapy."
+        }
+      ],
+      "title": "Daily life and breathlessness"
+    },
+    {
+      "text": "Because of the high risk of lung cancer, regular imaging of the chest should be considered for people with CPFE.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Since there is a significantly elevated risk of lung cancer in CPFE patients, radiological evaluation should be considered on a regular basis."
+        }
+      ],
+      "title": "Monitoring for lung cancer"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Do antifibrotic drugs help people with CPFE?",
+      "a": {
+        "text": "One large study found that antifibrotic therapy did not provide a long-term survival benefit over a decade, although it did slow the decline in lung function.",
+        "evidence": [
+          {
+            "src": "S24",
+            "quote": "Although antifibrotic therapy does not demonstrate a long-term average survival advantage over a decade, it significantly attenuates the longitudinal physiological decline of lung function (DL CO ) in patients with CPFE, providing a protective brake against disease progression."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another study looked at people with CPFE who took antifibrotic drugs. It found a trend towards more deaths, but this was not statistically significant. It may be because sicker patients were more likely to be given these drugs.",
+        "evidence": [
+          {
+            "src": "S23",
+            "quote": "For patients with CFPE, antifibrotic use demonstrated a trend towards increased risk of mortality at 5-year follow-up, raising concerns for \"sicker patient\" bias."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the extent of the emphysema and fibrosis in my lungs, and how is this likely to affect my day-to-day life?",
+        "How often will I need to have my lung function tested, and what changes should I look out for?",
+        "What is my personal risk of developing pulmonary hypertension or lung cancer, and how will this be monitored?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Which treatments are most likely to help me, and what are the potential side effects?",
+        "Should I be considered for lung volume reduction or a referral for lung transplantation?",
+        "Is there a clinical trial for CPFE that I might be eligible to join?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "What kind of physical activity is safe for me, and can I be referred to a pulmonary rehabilitation programme?",
+        "How can I manage my breathlessness at home and during daily tasks?",
+        "What symptoms should I watch for that would mean I need to seek urgent medical help?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is no consensus on the best way to treat CPFE. More research is needed on treatment options for people with this condition.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Although an international committee published the terminology and definitions of CPFE in 2022, consensus on exact diagnostic criteria and optimal management strategy is yet to be determined."
+        },
+        {
+          "src": "S2",
+          "quote": "There is a need for more research on CPFE especially relating to etiology, influence of genetics, treatment and prevention options."
+        }
+      ]
+    }
+  ]
+}

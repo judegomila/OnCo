@@ -1,0 +1,455 @@
+{
+  "orpha": "684",
+  "slug": "paramyotonia-congenita-of-von-eulenburg",
+  "name": "Paramyotonia congenita of Von Eulenburg",
+  "synonyms": [
+    "Paramyotonia congenita"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:684",
+      "url": "https://www.orpha.net/en/disease/detail/684",
+      "kind": "orphanet"
+    },
+    "S4": {
+      "label": "Huang 2019: Overlap of periodic paralysis and paramyotonia congenita caused by SCN4A gene mutations two family reports and literature review",
+      "url": "https://doi.org/10.1080/19336950.2019.1600967",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Chee 2025: Anaesthesia for Paramyotonia Congenita: A Narrative Review",
+      "url": "https://doi.org/10.7759/cureus.93393",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Brooks 2020: A case of paramyotonia congenita in pregnancy",
+      "url": "https://doi.org/10.1177/1753495x18816171",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Paramyotonia congenita is a rare condition. It does not get worse over time. It affects the nerves and muscles. People with this condition have episodes of stiff and weak muscles. This happens in the face, neck, and upper arms. It affects fewer than one in 100,000 people.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Paramyotonia congenita (PMC) is a rare non-progressive neuromuscular disease thought to affect fewer than one in 100,000 people."
+      },
+      {
+        "src": "S6",
+        "quote": "PMC presents as episodes of muscle stiﬀness and weakness in the face, neck, and upper limbs of variable duration."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The underlying mechanism involves an over-excitability of muscle fibres, leading to unregulated sodium ion flow that prevents muscle repolarisation and relaxation. This results in sustained contractions and an inability to relax muscles after voluntary contraction or mechanical stimulation.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is caused by an over-excitability of muscle fibres after voluntary contraction or mechanical stimulation, resulting in sustained contractions and the inability to relax muscles."
+        },
+        {
+          "src": "S6",
+          "quote": "The mutation causes a channelopathy, which results in the unregulated flow of sodium ions into skeletal muscle cells, preventing their repolarisation/relaxation."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test using next-generation sequencing can give a firm diagnosis. A short repeat exercise test can show response patterns that help tell the different non-dystrophic myotonias apart.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Next-generation genetic sequencing is the gold standard for a definitive diagnosis."
+        },
+        {
+          "src": "S6",
+          "quote": "A short repeat exercise test can show certain patterns of responses that help differentiate between the various non-dystrophic myotonias."
+        }
+      ]
+    },
+    {
+      "text": "There is no known curative treatment for Paramyotonia congenita. Treatment is mainly directed at reducing the morbidity of the disease. Mexiletine is a class 1b antiarrhythmic drug. It has a high affinity for muscle sodium channels. It has some benefit for symptomatic relief.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "As there is no known curative treatment for PMC, treatment is mainly directed at reducing the morbidity of the disease."
+        },
+        {
+          "src": "S6",
+          "quote": "Mexiletine, a class 1b antiarrhythmic drug with a high aﬃnity for muscle sodium channels, has some benefit for symptomatic relief."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Paramyotonia congenita (PMC) is a rare non-progressive neuromuscular disease thought to affect fewer than one in 100,000 people."
+        }
+      ],
+      "value": "Fewer than 1 in 100,000"
+    },
+    {
+      "text": "Primary Trigger",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Symptoms can be triggered by exposure to cold or after physical activity, and severity can vary between individuals."
+        }
+      ],
+      "value": "Cold and exercise"
+    },
+    {
+      "text": "Genetic Cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SCN4A."
+        }
+      ],
+      "value": "SCN4A"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This mutation causes a channelopathy. This leads to unregulated flow of sodium ions into skeletal muscle cells. This prevents the cells from repolarising and relaxing.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The mutation causes a channelopathy, which results in the unregulated flow of sodium ions into skeletal muscle cells, preventing their repolarisation/relaxation."
+        }
+      ]
+    },
+    {
+      "text": "The unregulated flow of sodium ions prevents the muscle from repolarising and relaxing.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The mutation causes a channelopathy, which results in the unregulated flow of sodium ions into skeletal muscle cells, preventing their repolarisation/relaxation."
+        }
+      ]
+    },
+    {
+      "text": "This leads to sustained contractions. The muscles cannot relax. Symptoms can be triggered by exposure to cold. They can also happen after physical activity. Severity can vary between individuals.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is caused by an over-excitability of muscle fibres after voluntary contraction or mechanical stimulation, resulting in sustained contractions and the inability to relax muscles."
+        },
+        {
+          "src": "S6",
+          "quote": "Symptoms can be triggered by exposure to cold or after physical activity, and severity can vary between individuals."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy and early childhood: Symptoms often begin in early childhood and can be apparent even in infancy, sometimes presenting as neonatal hypotonia.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "PMC usually presents in early childhood and can be apparent even in infancy."
+        },
+        {
+          "src": "S1",
+          "quote": "Neonatal hypotonia: Frequent (79-30%)."
+        }
+      ],
+      "age": "Infancy and early childhood",
+      "title": "Early onset"
+    },
+    {
+      "text": "Adolescence and adulthood: The condition is non-progressive.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Childhood, Infancy, Neonatal."
+        },
+        {
+          "src": "S6",
+          "quote": "Paramyotonia congenita (PMC) is a rare non-progressive neuromuscular disease thought to affect fewer than one in 100,000 people."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Ongoing symptoms"
+    }
+  ],
+  "body": [
+    {
+      "text": "Myotonia of the face and jaw is frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Myotonia of the face: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myotonia of the jaw: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face and jaw",
+      "name": "Facial and jaw stiffness"
+    },
+    {
+      "text": "Stiffness and weakness in the hands and upper limbs are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Myotonia of the upper limb: Frequent (79-30%)."
+        },
+        {
+          "src": "S6",
+          "quote": "PMC presents as episodes of muscle stiﬀness and weakness in the face, neck, and upper limbs of variable duration."
+        }
+      ],
+      "part": "Upper limbs",
+      "name": "Hand and arm stiffness"
+    },
+    {
+      "text": "In severe cases, patients may experience shortness of breath or tightness of chest wall muscles.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Patients with the most severe myotonia can sometimes present with shortness of breath or tightness of chest wall muscles."
+        }
+      ],
+      "part": "Chest and breathing",
+      "name": "Chest wall tightness"
+    },
+    {
+      "text": "There is often increased muscle bulk from hypertrophy, particularly in the face, rather than atrophy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Facial muscle hypertrophy: Frequent (79-30%)."
+        },
+        {
+          "src": "S6",
+          "quote": "On examination, there is no muscle atrophy, but there is often an increased muscle bulk from hypertrophy."
+        }
+      ],
+      "part": "Muscle bulk",
+      "name": "Muscle hypertrophy"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A modern DNA test is the best way to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Next-generation genetic sequencing is the gold standard for a definitive diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "A short repeat exercise test can help tell PMC apart from other similar conditions. In PMC, the muscle signal gets smaller during the test. Cooling the muscles makes this effect worse.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A short repeat exercise test can show certain patterns of responses that help differentiate between the various non-dystrophic myotonias."
+        },
+        {
+          "src": "S6",
+          "quote": "PMC patients will demonstrate decreased compound muscle action potential amplitudes during the short repeat exercise test, which is further exacerbated by cooling the muscles."
+        }
+      ]
+    },
+    {
+      "text": "Blood investigations are not diagnostic but can help exclude other differentials.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Blood investigations are not diagnostic of PMC, but can help to exclude other diﬀerentials."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Periodic paralysis can overlap with PMC. This is especially true when changes in the SCN4A gene are the cause.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "SCN4A gene mutations can cause the overlap of PMC and PP (especially the HypoPP2)."
+        }
+      ],
+      "name": "Periodic paralysis"
+    },
+    {
+      "text": "This can be excluded through thyroid function tests.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A thyroid function test can also be performed to exclude thyrotoxic periodic paralysis."
+        }
+      ],
+      "name": "Thyrotoxic periodic paralysis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Mexiletine is a type of heart rhythm medicine. It works well on the sodium channels in muscle. It can help ease the symptoms of myotonia.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Mexiletine, a class 1b antiarrhythmic drug with a high aﬃnity for muscle sodium channels, has some benefit for symptomatic relief."
+        }
+      ],
+      "name": "Mexiletine",
+      "use": "Symptomatic relief of myotonia",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Acetazolamide is used for symptomatic treatment to reduce the intensity of symptoms.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Acetazolamide and sodium channel blockers, such as mexiletine, are effective for reducing the intensity of symptoms."
+        }
+      ],
+      "name": "Acetazolamide",
+      "use": "Symptomatic treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Conservative measures include avoiding foods high in carbohydrates or potassium, avoiding cold weather, and avoiding sudden strenuous physical exertion.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Conservative measures such as avoidance of foods high in carbohydrates or potassium have been found to be useful."
+        },
+        {
+          "src": "S6",
+          "quote": "Patients should also be cautious to avoid exposure to cold weather and sudden strenuous physical exertion."
+        }
+      ],
+      "name": "Lifestyle modifications",
+      "use": "Reducing morbidity",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is associated with the SCN4A gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SCN4A."
+        }
+      ],
+      "q": "Genetic cause"
+    }
+  ],
+  "living": [
+    {
+      "text": "With the right care, including lifestyle and diet changes and medicines, patients can lead a normal life. This is possible even though the condition can be very disabling.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "While the disease can be debilitating, proper management with lifestyle and dietary modifications and medications can allow patients to lead a normal life."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Effect of pregnancy on symptoms",
+      "a": {
+        "text": "Pregnancy has been reported to increase symptoms of myotonia, though there is limited information on its effects on pregnancy and labour.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "Pregnancy has been reported to increase symptoms of myotonia; however, there is limited information in the literature regarding the possible effects of paramyotonia congenita on pregnancy and labour."
+          }
+        ]
+      },
+      "b": {
+        "text": "In one family, a mother's symptoms alleviated significantly during her second pregnancy.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "In the first family, the proband’s mother ( II 5) was pregnant for the first time when she was 21 years old and the second time when she was 29 years old. During her first pregnant period, the episodic weakness and myotonia did not aggravate. In the second pregnant period, the symptoms alleviated significantly."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific genetic test is needed to confirm the diagnosis?",
+        "How will the short repeat exercise test help differentiate my condition from other myotonias?",
+        "Are there any other conditions we should rule out before starting treatment?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the potential side effects of mexiletine, and how will we monitor for them?",
+        "Which specific foods or triggers should I avoid to manage my symptoms?",
+        "Is acetazolamide a suitable option for me, and how does it compare to mexiletine?"
+      ]
+    },
+    {
+      "when": "Family and Future",
+      "qs": [
+        "What is the chance of my children inheriting this condition?",
+        "How might pregnancy affect my symptoms, and what precautions should I take?",
+        "What should I tell my anaesthetist if I need surgery in the future?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is currently very little research on PMC in pregnancy. Most of the evidence comes from case reports.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There is currently very limited research on PMC in pregnancy, and most evidence is limited to case reports."
+        }
+      ]
+    },
+    {
+      "text": "The exact mechanism by which pregnancy increases symptoms of myotonia is unclear.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Brooks et al reported a case of worsening symptoms during the third trimester, although the exact mechanism is unclear."
+        }
+      ]
+    },
+    {
+      "text": "There is uncertainty as to whether severe neonatal episodic laryngospasm is an early presentation of myotonia or a separate disease entity.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Brooks et al. described that SCN4A mutations have been identified in infants who present with severe neonatal episodic laryngospasm; however, there is uncertainty as to whether it is an early presentation of myotonia or a separate disease entity."
+        }
+      ]
+    }
+  ]
+}

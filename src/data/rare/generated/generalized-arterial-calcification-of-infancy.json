@@ -1,0 +1,741 @@
+{
+  "orpha": "51608",
+  "slug": "generalized-arterial-calcification-of-infancy",
+  "name": "Generalized arterial calcification of infancy",
+  "synonyms": [
+    "Idiopathic infantile arterial calcification",
+    "Idiopathic obliterative arteriopathy",
+    "Infantile arteriosclerosis",
+    "Occlusive infantile arteriopathy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:51608",
+      "url": "https://www.orpha.net/en/disease/detail/51608",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Boyce 2020: Generalized Arterial Calcification of Infancy: New Insights, Controversies, and Approach to Management",
+      "url": "https://doi.org/10.1007/s11914-020-00577-4",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Kadiyani 2024: Generalized arterial calcification of infancy - Fetal diagnosis to postnatal management",
+      "url": "https://doi.org/10.4103/apc.apc_158_24",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Kuppuswami 2024: Prenatal Diagnosis and Management of Generalized Arterial Calcification of Infancy",
+      "url": "https://doi.org/10.1097/og9.0000000000000043",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Kawai 2022: Generalized Arterial Calcification of Infancy (GACI): Optimizing Care with a Multidisciplinary Approach",
+      "url": "https://doi.org/10.2147/jmdh.s251861",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Baujat 2024: Generalized Arterial Calcification of Infancy (GACI)",
+      "url": "https://doi.org/10.1016/s0929-693x(24)00153-2",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Castaldi 2026: Generalized Arterial Calcification of Infancy (GACI): State of the Art and Clinical Perspectives",
+      "url": "https://doi.org/10.3390/jcdd13050184",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Generalized arterial calcification of infancy is a rare inherited condition in which calcium builds up in the walls of the large and medium-sized arteries, causing them to narrow and stiffen. It usually appears in the womb or in the first months of life and can lead to serious heart and blood pressure problems.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "GACI, an autosomal recessive disorder affecting 1:200,000 people, is characterized by severe calcifications of the media of large and medium-sized arteries, accompanied by intimal proliferation leading to arterial stenosis."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The condition is highly variable in severity. ENPP1-related GACI is typically more severe, while ABCC6-related GACI may present with a milder, later-onset phenotype. The disease can be diagnosed prenatally in nearly half of cases, often due to signs of fetal distress, hydrops, or polyhydramnios.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The clinical phenotype varies according to the underlying genetic defect. ENPP1 mutations are generally associated with severe neonatal disease and high mortality, whereas ABCC6 mutations may present with a milder, later-onset phenotype."
+        },
+        {
+          "src": "S3",
+          "quote": "Nearly half of the cases are diagnosed in utero."
+        },
+        {
+          "src": "S3",
+          "quote": "Intrauterine presentation usually involves hydrops, polyhydramnios, and fetal compromise."
+        }
+      ]
+    },
+    {
+      "text": "Survivors of the neonatal period are at risk of developing hypophosphatemic rickets and persistent arterial stenoses that can lead to cardiovascular and ischemic complications. Long-term survivors may also develop musculoskeletal complications such as osteoarthritis, interosseous membrane ossification, and cervical spine fusion.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Survivors may have persistent arterial stenoses leading to cardiovascular and ischemic complications."
+        },
+        {
+          "src": "S5",
+          "quote": "Rare cases show spontaneous regression with age, while others who survive into adulthood often manifest musculoskeletal complications (osteoarthritis and interosseous membrane ossification), enthesis mineralization, and cervical spine fusion."
+        },
+        {
+          "src": "S5",
+          "quote": "Most patients with GACI eventually develop hypophosphatemic rickets."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ABCC6, ENPP1."
+        }
+      ],
+      "value": "ENPP1 and ABCC6"
+    },
+    {
+      "text": "Very frequent feature",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Arterial calcification: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Arterial calcification (80-99%)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "When there is not enough inorganic pyrophosphate, calcium and phosphate crystals can build up in the walls of large and medium-sized arteries. This process is called medial calcification.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "loss-of-function mutations in ENPP1 lead to a decrease in PPi and an imbalance in the PPi/Pi ratio, thus promoting the formation of calcification in blood vessels and soft tissues."
+        },
+        {
+          "src": "S3",
+          "quote": "GACI, an autosomal recessive disorder affecting 1:200,000 people, is characterized by severe calcifications of the media of large and medium-sized arteries, accompanied by intimal proliferation leading to arterial stenosis."
+        }
+      ]
+    },
+    {
+      "text": "The calcified arteries become stiff and narrow, which increases the workload on the heart and can lead to high blood pressure and heart failure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "GACI, an autosomal recessive disorder affecting 1:200,000 people, is characterized by severe calcifications of the media of large and medium-sized arteries, accompanied by intimal proliferation leading to arterial stenosis."
+        },
+        {
+          "src": "S8",
+          "quote": "Cardiovascular complications in GACI result from diffuse arterial calcification, leading to increased vascular stiffness, hypertension, heart failure, and an elevated risk of stroke and other cardiovascular events."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, low PPi also affects the kidneys. This can cause phosphate to be lost, leading to a form of rickets called hypophosphatemic rickets, which weakens the bones.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Patients with GACI caused by ENPP1 who survive the first 6 months of life are at risk of developing bone deformities, hypophosphatemia, hyperphosphaturia, and elevated alkaline phosphatase, with all the manifestations of autosomal recessive hypophosphatemic rickets type 2 (ARHR2, OMIM no. 613312)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the womb, the condition can cause fluid around the heart (pericardial effusion), swelling of the body (hydrops), and too much amniotic fluid (polyhydramnios).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Intrauterine presentation usually involves hydrops, polyhydramnios, and fetal compromise."
+        },
+        {
+          "src": "S4",
+          "quote": "A fetal echocardiogram showed a moderate pericardial effusion (Fig. B) and calcification of the aortic and pulmonary valves extending into the pulmonary arteries (Fig. C and D), with normal cardiac activity and rhythm."
+        }
+      ],
+      "age": "Fetal",
+      "title": "In the womb"
+    },
+    {
+      "text": "In the first months of life, infants may show signs of heart failure, breathing difficulties, and high blood pressure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Late-onset variants present with respiratory distress, feeding difficulty, cyanosis, and other signs of cardiovascular compromise within 3 months of postnatal life."
+        },
+        {
+          "src": "S5",
+          "quote": "GACI is characterized by the onset of widespread arterial calcification in the first month of life, involving large and medium-sized vessels, resulting in signs and symptoms related to the cardiovascular system (including heart failure, respiratory distress, edema, cyanosis, hypertension, and/or cardiomegaly)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "First months of life"
+    },
+    {
+      "text": "Children who survive infancy may develop rickets, hearing loss, and persistent narrowing of the arteries that can cause long-term cardiovascular problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "GACI patients who survive infancy may develop hypophosphatemic rickets."
+        },
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Survivors may have persistent arterial stenoses leading to cardiovascular and ischemic complications."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Adults who survive may experience joint problems, such as osteoarthritis and fusion of the neck bones, as well as ongoing vascular disease.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "others who survive into adulthood often manifest musculoskeletal complications (osteoarthritis and interosseous membrane ossification), enthesis mineralization, and cervical spine fusion."
+        },
+        {
+          "src": "S8",
+          "quote": "Although early mortality remains high, some patients survive into adulthood but remain at risk of progressive vascular disease, including persistent hypertension, arteriosclerosis, and recurrent ischemic events."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The large and medium-sized arteries, including the aorta, coronary, pulmonary, and renal arteries, become calcified and narrowed, which can lead to heart failure and high blood pressure.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The most frequently calcified artery in early-onset GACI is the hepatic artery (81%), followed by the aorta (80%), pulmonary artery (67%), the coronary artery (53%), and the renal artery (39%)."
+        },
+        {
+          "src": "S3",
+          "quote": "GACI, an autosomal recessive disorder affecting 1:200,000 people, is characterized by severe calcifications of the media of large and medium-sized arteries, accompanied by intimal proliferation leading to arterial stenosis."
+        },
+        {
+          "src": "S8",
+          "quote": "Cardiovascular complications in GACI result from diffuse arterial calcification, leading to increased vascular stiffness, hypertension, heart failure, and an elevated risk of stroke and other cardiovascular events."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Arteries"
+    },
+    {
+      "text": "The heart can be damaged when calcium builds up in the valves and the muscle. In GACI, calcium in blood vessels and thickening of the inner vessel walls are the main reasons for high rates of illness and death. This can lead to heart attacks and heart failure in babies. Calcium in the heart muscle is very rare, affecting fewer than 4% to 1% of cases. Calcium may also build up in the aortic and pulmonary valves and spread into the pulmonary arteries.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Myocardial calcification: Very rare (<4-1%)."
+        },
+        {
+          "src": "S4",
+          "quote": "calcification of the aortic and pulmonary valves extending into the pulmonary arteries"
+        },
+        {
+          "src": "S5",
+          "quote": "Vascular calcification and intimal proliferation are the major causes of high mortality and morbidity in GACI, which causes myocardial infarction and heart failure in infants."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The kidneys can develop calcium deposits (nephrocalcinosis) and may be involved in the development of rickets due to phosphate loss.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Nephrocalcinosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Patients with GACI caused by ENPP1 who survive the first 6 months of life are at risk of developing bone deformities, hypophosphatemia, hyperphosphaturia, and elevated alkaline phosphatase, with all the manifestations of autosomal recessive hypophosphatemic rickets type 2 (ARHR2, OMIM no. 613312)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Calcification can occur around the joints (periarticular calcification), which may cause pain and limit movement. Hearing loss is also a common feature in people with ENPP1 mutations.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Joint calcification has been reported in approximately 30–50% of infants with GACI, most often in the shoulders, hips, ankles, wrists, and sternoclavicular joint, and is reported to occur in both early and late cases of GACI."
+        },
+        {
+          "src": "S5",
+          "quote": "Calcification was also found in cervical fusion, tendons, and ligaments in contact with bone and was associated with local musculoskeletal pain."
+        }
+      ],
+      "part": "Joints and ears",
+      "name": "Joints and ears"
+    }
+  ],
+  "checks": [
+    {
+      "text": "CT imaging is used to monitor the progression or regression of vascular calcification every 3 to 4 months during infancy, and every 6 months in the second year of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The current practice for follow-up includes CT imaging every 3–4 months during infancy and after that 6 monthly in the 2 nd year of life or potentially discontinued if calcifications resolve."
+        }
+      ],
+      "organ": "Blood vessels",
+      "test": "CT imaging",
+      "who": "Infants and young children",
+      "start": "Infancy",
+      "repeat": "Every 3-4 months in infancy, then 6 monthly in the 2nd year"
+    },
+    {
+      "text": "Echocardiography is used to monitor the degree of heart muscle dysfunction and should begin in early childhood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Echocardiography to monitor the degree of myocardial dysfunction and hearing evaluation and ophthalmic screening should begin in early childhood."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Echocardiography",
+      "who": "Children",
+      "start": "Early childhood",
+      "repeat": "As recommended by the specialist team"
+    },
+    {
+      "text": "Hearing evaluations and eye screenings are recommended to check for hearing loss and retinal changes that can occur with this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Echocardiography to monitor the degree of myocardial dysfunction and hearing evaluation and ophthalmic screening should begin in early childhood."
+        },
+        {
+          "src": "S1",
+          "quote": "Angioid streaks of the fundus: Very rare (<4-1%)."
+        }
+      ],
+      "organ": "Ears and eyes",
+      "test": "Hearing evaluation and ophthalmic screening",
+      "who": "Children",
+      "start": "Early childhood",
+      "repeat": "As recommended by the specialist team"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition is often first suspected during pregnancy when ultrasound shows bright (echogenic) arteries, fluid around the heart, or swelling of the fetus.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Increased echogenicity of arterial vessels, notably the aorta, pulmonary arteries, coronary arteries, and renal arteries, is often observed as early as the second trimester, especially after 20 weeks of gestation."
+        },
+        {
+          "src": "S4",
+          "quote": "A fetal echocardiogram showed a moderate pericardial effusion (Fig. B) and calcification of the aortic and pulmonary valves extending into the pulmonary arteries (Fig. C and D), with normal cardiac activity and rhythm."
+        },
+        {
+          "src": "S3",
+          "quote": "Intrauterine presentation usually involves hydrops, polyhydramnios, and fetal compromise."
+        }
+      ]
+    },
+    {
+      "text": "After birth, a CT scan is the preferred imaging method to see the full extent of the calcification in the blood vessels throughout the body.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Therefore, whole-body computed tomography is favored as an imaging modality to assess the development of systemic calcification in GACI."
+        }
+      ]
+    },
+    {
+      "text": "A definitive diagnosis is made through genetic testing that identifies mutations in the ENPP1 or ABCC6 genes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genetic evaluation revealed a pathogenic homozygous mutation in the ENPP1 gene."
+        },
+        {
+          "src": "S3",
+          "quote": "The genetic workup sent was noted to be a homozygous mutation in ABCC6 at exon 5 C.496C>T responsible for GACI (OMIM#614473)."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis can be missed if the subtle signs of calcification on routine X-rays are overlooked, which can delay treatment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although calcification is detected as a subtle radiopaque area even on routine radiographic films, these findings are often overlooked, which has been reported as a pitfall and could result in delaying the diagnostic process."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Pseudoxanthoma elasticum (PXE) can look very similar to GACI. Both involve calcium building up in the skin, eyes, and blood vessels. However, PXE is often diagnosed in the early twenties.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "GACI and PXE have overlapping genotypes and phenotypes and have a common pathway of diffuse vascular calcification, however, they ultimately differ in disease severity."
+        },
+        {
+          "src": "S5",
+          "quote": "PXE is an autosomal recessive disorder that causes calcium and mineral deposition in elastic fibers, leading to degeneration and ectopic calcification of the skin, retina, and cardiovascular systems."
+        },
+        {
+          "src": "S5",
+          "quote": "PXE often occurs in adolescence and is usually diagnosed by the early twenties."
+        }
+      ],
+      "name": "Pseudoxanthoma elasticum (PXE)"
+    },
+    {
+      "text": "Autosomal recessive hypophosphatemic rickets type 2 (ARHR2) shares the same ENPP1 gene changes as GACI. It causes bone problems from phosphate loss.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Patients with GACI caused by ENPP1 who survive the first 6 months of life are at risk of developing bone deformities, hypophosphatemia, hyperphosphaturia, and elevated alkaline phosphatase, with all the manifestations of autosomal recessive hypophosphatemic rickets type 2 (ARHR2, OMIM no. 613312)."
+        },
+        {
+          "src": "S5",
+          "quote": "GACI is characterized by the onset of widespread arterial calcification in the first month of life, involving large and medium-sized vessels, resulting in signs and symptoms related to the cardiovascular system (including heart failure, respiratory distress, edema, cyanosis, hypertension, and/or cardiomegaly)."
+        }
+      ],
+      "name": "Autosomal recessive hypophosphatemic rickets type 2 (ARHR2)"
+    },
+    {
+      "text": "Arterial calcification due to CD73 deficiency (CALJA) is another rare genetic condition that causes calcification of the joints and arteries, but it typically starts in adulthood and does not affect the heart or major arteries in the same way.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This autosomal recessive disease, also called arterial calcification due to the deficiency of CD73 (ACDC), is characterized by calcification of the hand and foot joints and severe medial arterial and periarterial calcification, including aneurysmal dilation that primarily affects the arteries of the lower extremities."
+        },
+        {
+          "src": "S5",
+          "quote": "Coronary calcification has not been reported and none of the patients have any significant atherosclerosis, impaired renal function, hypertension, dyslipidemia, or diabetes."
+        },
+        {
+          "src": "S5",
+          "quote": "Therefore, patients with CALJA have adult onset of calcification of hand and foot capsule joints and severe calcification of aneurysmally dilated arteries of the lower extremities (eg, iliac, femoral, tibial), but not of the carotid, aorta or coronary arteries."
+        }
+      ],
+      "name": "Arterial calcification due to CD73 deficiency (CALJA)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Etidronate is a first-generation bisphosphonate that is often used as the first-line treatment to inhibit bone mineralization and potentially reduce arterial calcification.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Etidronate, a first-generation bisphosphonate acting predominantly on bone mineralization, is frequently used in GACI."
+        },
+        {
+          "src": "S4",
+          "quote": "The recommended treatment options in the literature are to give etidronate as the first line of treatment and pamidronate and sodium thiosulfate as the second line if etidronate is unavailable."
+        },
+        {
+          "src": "S4",
+          "quote": "At least one case of ulcerative esophagitis and another case of skeletal toxicity have been reported after long-term use of etidronate."
+        }
+      ],
+      "name": "Etidronate",
+      "use": "To inhibit bone mineralization and reduce calcification",
+      "watch": "Long-term use has been associated with side effects such as ulcerative esophagitis and skeletal toxicity.",
+      "standing": "In use"
+    },
+    {
+      "text": "Pamidronate is a second-line bisphosphonate used when etidronate is not available. It is given as an infusion and can cause low calcium levels in the blood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In our case, we used pamidronate as etidronate was not available."
+        },
+        {
+          "src": "S4",
+          "quote": "The recommended treatment options in the literature are to give etidronate as the first line of treatment and pamidronate and sodium thiosulfate as the second line if etidronate is unavailable."
+        },
+        {
+          "src": "S3",
+          "quote": "Pamidronate infusion was administered at 0.5 mg/kg/day for 3 days."
+        },
+        {
+          "src": "S3",
+          "quote": "The patient had asymptomatic hypocalcemia requiring supplementation after the 3 rd day of infusion."
+        }
+      ],
+      "name": "Pamidronate",
+      "use": "To reduce calcification when etidronate is unavailable",
+      "watch": "Can cause asymptomatic hypocalcemia (low blood calcium).",
+      "standing": "In use"
+    },
+    {
+      "text": "INZ-701 is a replacement therapy for the ENPP1 enzyme. It is being tested in clinical trials to raise inorganic pyrophosphate levels and prevent calcification.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "INZ-701 is a new ERT for clinical trials about GACI and other genetic disorders related to ENPP1 deficiency."
+        },
+        {
+          "src": "S8",
+          "quote": "By restoring PPi levels, INZ-701 helps prevent pathological calcium deposition in arteries and tissues, reducing the risk of severe cardiovascular complications like those seen in GACI."
+        },
+        {
+          "src": "S8",
+          "quote": "Potential side effects include allergic reactions, infusion-related reactions, and immune responses, which are generally mild and comparable to those observed with other ERTs."
+        }
+      ],
+      "name": "INZ-701 (recombinant ENPP1)",
+      "use": "To replace the missing ENPP1 enzyme and prevent calcification",
+      "watch": "Potential side effects include allergic reactions and infusion-related complications.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Standard treatments for high blood pressure, such as blood pressure medicines, are used to manage the heart and blood vessel problems in GACI.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Medications commonly used in the management of these symptoms include antihypertensive agents, diuretics, ACE inhibitors or angiotensin II receptor blockers (ARBs), all of which help to reduce blood pressure, alleviate cardiac strain, and improve circulation."
+        }
+      ],
+      "name": "Antihypertensive agents",
+      "use": "To manage high blood pressure",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Phosphate supplements and vitamin D are given to treat the rickets that can develop in children who survive the first few months of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Other supportive measures involve standard therapy for hypertension, Vitamin D and phosphorous in hypophosphatemic rickets, aspirin for coronary stenosis, anti-VEGF (vascular endothelial growth factors) in retinoid streaks, and hearing aids if there is hearing loss."
+        },
+        {
+          "src": "S5",
+          "quote": "Patients with GACI caused by ENPP1 who survive the first 6 months of life are at risk of developing bone deformities, hypophosphatemia, hyperphosphaturia, and elevated alkaline phosphatase, with all the manifestations of autosomal recessive hypophosphatemic rickets type 2 (ARHR2, OMIM no. 613312)."
+        }
+      ],
+      "name": "Phosphate and Vitamin D",
+      "use": "To treat hypophosphatemic rickets",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Aspirin may be prescribed to prevent blood clots in people who have severe narrowing of the coronary arteries.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Other supportive measures involve standard therapy for hypertension, Vitamin D and phosphorous in hypophosphatemic rickets, aspirin for coronary stenosis, anti-VEGF (vascular endothelial growth factors) in retinoid streaks, and hearing aids if there is hearing loss."
+        },
+        {
+          "src": "S8",
+          "quote": "Aspirin may also be prescribed to prevent clot formation in patients with severe coronary artery stenosis, ensuring better blood flow."
+        }
+      ],
+      "name": "Aspirin",
+      "use": "To prevent clots in coronary stenosis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Hearing aids are used in children who develop hearing loss as a result of the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Other supportive measures involve standard therapy for hypertension, Vitamin D and phosphorous in hypophosphatemic rickets, aspirin for coronary stenosis, anti-VEGF (vascular endothelial growth factors) in retinoid streaks, and hearing aids if there is hearing loss."
+        },
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "name": "Hearing aids",
+      "use": "To support hearing",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Genetic testing can be done on the parents to confirm they are carriers. If both parents are carriers, they can be offered genetic counseling.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Both parents were found to be carriers of the mutation, though they were not consanguineous."
+        },
+        {
+          "src": "S4",
+          "quote": "This case emphasizes the need for a clear understanding of the pathophysiology, the importance of genetic counseling, the parents’ comprehension of inheritance, a multidisciplinary approach to care, and accessibility to an ongoing clinical trial."
+        }
+      ],
+      "q": "Can we be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with GACI may reach developmental milestones later than expected, but some can have normal intellectual capacity. Regular checks on development are important for all infants who survive the critical early period.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Her developmental milestones are delayed, but she has normal intellectual capacity."
+        },
+        {
+          "src": "S3",
+          "quote": "Developmental monitoring is considered in all infants who survive this critical period."
+        }
+      ],
+      "title": "Development"
+    },
+    {
+      "text": "People with GACI may need to manage high blood pressure and heart health throughout their lives. Regular check-ups with a team of specialists are essential to monitor for any changes in their condition.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Follow-up within an expert and coordinated multidisciplinary team includes treatment of arterial hypertension, calcitriol and phosphorus adjustments, hearing aids, and early detection of possible angioid streaks."
+        }
+      ],
+      "title": "Long-term health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Do bisphosphonates improve survival?",
+      "a": {
+        "text": "Some studies suggest that bisphosphonate treatment can help calcifications regress.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Rutsch et al reported a retrospective observational analysis of 55 patients with systemic arterial calcification in infancy and showed that treatment with bisphosphonates was effective in the regression of calcification and was associated with an improvement in mortality."
+          }
+        ]
+      },
+      "b": {
+        "text": "A more recent report shows that bisphosphonate therapy does not improve the rate of survival when matched starting times are analyzed.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "On the other hand, a more recent report has shown that bisphosphonate therapy does not improve the rate of survival based on the analysis of matched starting times."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the best first-line treatment?",
+      "a": {
+        "text": "Etidronate is recommended as the first-line treatment in the literature.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "The recommended treatment options in the literature are to give etidronate as the first line of treatment and pamidronate and sodium thiosulfate as the second line if etidronate is unavailable."
+          }
+        ]
+      },
+      "b": {
+        "text": "Pamidronate is used in some cases when etidronate is not available.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "In our case, we used pamidronate as etidronate was not available."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of GACI does my child have, and what does that mean for their long-term health?",
+        "What are the main risks in the first few months of life, and how will we monitor for them?",
+        "Who will be part of the team looking after my child, and how often will we see them?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How will we know if the treatment is working, and what tests will we need?",
+        "What side effects should we watch for, and when should we contact the team?",
+        "Are there any clinical trials that my child might be eligible for?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "What are the chances of another child being affected, and what testing is available for us?",
+        "What support is available for us as a family, both emotionally and practically?",
+        "How can we help our child's school or nursery understand their condition and any needs they may have?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known whether commonly used medications like bisphosphonates are truly therapeutic or potentially harmful, as clinical data is limited to small, retrospective samples.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinical data is limited to small, retrospective samples; it is therefore unknown whether commonly used medications, such as bisphosphonates and hypophosphatemia treatment, are therapeutic or potentially harmful."
+        }
+      ]
+    },
+    {
+      "text": "The exact role of the ABCC6 protein in GACI is not fully understood. The substances it carries are not well known.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Its exact role in GACI is not understood yet."
+        },
+        {
+          "src": "S5",
+          "quote": "MRP6 protein belongs to a group of proteins that transport molecules across the cell membrane, but little is known about the substances transported by MRP6."
+        }
+      ]
+    },
+    {
+      "text": "There are no studies to determine the appropriate dose or duration of bisphosphonate treatment, and the long-term effects of using these drugs in young children are a concern.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There are no studies available to determine the appropriate dose or duration of treatment."
+        },
+        {
+          "src": "S4",
+          "quote": "The long skeletal half-life of bisphosphonates of up to 8 years after administration raises a major concern, especially for young children."
+        }
+      ]
+    }
+  ]
+}

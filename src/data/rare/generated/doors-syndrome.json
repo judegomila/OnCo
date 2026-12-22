@@ -1,0 +1,401 @@
+{
+  "orpha": "79500",
+  "slug": "doors-syndrome",
+  "name": "DOORS syndrome",
+  "synonyms": [
+    "Autosomal recessive deafness-onychodystrophy syndrome",
+    "Autosomal recessive hearing loss-onychodystrophy syndrome",
+    "DOOR syndrome",
+    "Deafness-onychodystrophy-osteodystrophy-intellectual disability syndrome",
+    "Deafness-onychodystrophy-osteodystrophy-intellectual disability-seizures syndrome",
+    "Deafness-onychoosteodystrophy-intellectual disability syndrome",
+    "Hearing loss-onychodystrophy-osteodystrophy-intellectual disability syndrome",
+    "Hearing loss-onychodystrophy-osteodystrophy-intellectual disability-seizures syndrome",
+    "Hearing loss-onychoosteodystrophy-intellectual disability syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:79500",
+      "url": "https://www.orpha.net/en/disease/detail/79500",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Michalek 2009: Anaesthetic management of an adult patient with DOOR syndrome: a case report",
+      "url": "https://doi.org/10.1186/1757-1626-2-7593",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Danarti 2020: Deafness, onychodystrophy, osteodystrophy, mental retardation, and seizures (DOORS) syndrome: a new case report from Indonesia and review of the literature",
+      "url": "https://doi.org/10.1684/ejd.2020.3850",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "James 2007: DOOR syndrome: clinical report, literature review and discussion of natural history",
+      "url": "https://doi.org/10.1002/ajmg.a.32054",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "DOORS syndrome is a rare inherited condition that affects hearing, nails, bones and development. It causes deafness, missing or small nails, short finger and toe bones, learning difficulties and seizures.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "DOORS syndrome (deafness, onychodystrophy, osteodystrophy, mental retardation and seizures; MIM 220500) is a rare multisystem genetic disorder, mainly characterized by sensorineural deafness, shortened terminal phalanges with small nails of hands and feet, intellectual deficit, and seizures."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "DOORS syndrome is a rare genetic disorder caused by changes in the TBC1D24 gene. It is inherited in an autosomal recessive pattern, meaning a child needs to inherit two copies of the changed gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The disease is caused by homozygous or compound heterozygous mutation in the TBC1 domain family member 24 (TBC1D24) gene (gene locus/MIM 613577) on chromosome 16p13."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The condition affects many parts of the body. Core features include sensorineural hearing loss, missing or small nails, short bones at the ends of fingers and toes, and learning difficulties. Seizures are also a common feature.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "DOORS syndrome (deafness, onychodystrophy, osteodystrophy, mental retardation and seizures; MIM 220500) is a rare multisystem genetic disorder, mainly characterized by sensorineural deafness, shortened terminal phalanges with small nails of hands and feet, intellectual deficit, and seizures."
+        },
+        {
+          "src": "S5",
+          "quote": "The hallmarks of the syndrome, represented in the DOOR acronym, include sensorineural hearing loss, hypoplastic or absent nails on the hands and feet, small or absent distal phalanges of the hands and feet, and mental retardation."
+        }
+      ]
+    },
+    {
+      "text": "People with DOORS syndrome can have a distinctive facial appearance. This can include a coarse face, a large nose with a wide bridge, a long prominent philtrum, and downturned corners of the mouth.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "DOOR syndrome is associated with characteristic, coarse facial features with large nose with wide nasal bridge, bulbous tip and anteverted nares, a long prominent philtrum and downturned corners of the mouth."
+        }
+      ]
+    },
+    {
+      "text": "The condition tends to get worse over time. Neurological problems such as seizures, hearing loss, optic atrophy, and nerve damage in the limbs can progress. Many people also have high levels of a chemical called 2-oxoglutarate in their blood and urine.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The natural history is one of a deteriorative course, with progressive neurological manifestations including sensorineural deafness, seizures from infancy, optic atrophy, and a peripheral polyneuropathy."
+        },
+        {
+          "src": "S5",
+          "quote": "The majority of patients with DOOR syndrome have elevated levels of 2-oxoglutarate in the urine and plasma."
+        }
+      ]
+    },
+    {
+      "text": "Other body systems can be affected. Heart defects and kidney problems have been reported. Because the condition is rare, with fewer than 50 cases described in medical records, each person's experience can be different.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Congenital cardiac defects have been found in approximately 20% of reported cases of DOOR syndrome."
+        },
+        {
+          "src": "S3",
+          "quote": "Genito-urinary abnormities are variable and may include one-sided renal agenesis, duplicated kidney, cystic and dysplastic kidneys, hydroureteronephrosis without obstruction or frequent urinary tract infections leading to urosepsis."
+        },
+        {
+          "src": "S3",
+          "quote": "Less than 50 cases have been reported in the medical literature"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "The main gene involved",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The disease is caused by homozygous or compound heterozygous mutation in the TBC1 domain family member 24 (TBC1D24) gene (gene locus/MIM 613577) on chromosome 16p13."
+        }
+      ],
+      "value": "TBC1D24"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "A chemical marker often found",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The majority of patients with DOOR syndrome have elevated levels of 2-oxoglutarate in the urine and plasma."
+        }
+      ],
+      "value": "High 2-oxoglutarate"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the TBC1D24 gene is passed from both parents.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The disease is caused by homozygous or compound heterozygous mutation in the TBC1 domain family member 24 (TBC1D24) gene (gene locus/MIM 613577) on chromosome 16p13."
+        }
+      ]
+    },
+    {
+      "text": "This affects the development of the inner ear, nails, and fingers or toes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The syndrome is a rare genetic disorder characterized by total or partial congenital bilateral sensorineural hearing loss resulting from anatomical malformation of the inner ear or auditory nerve, malformations of distal parts of fingers or toes, multiple malformations of the nails and mental retardation of varying degrees."
+        }
+      ]
+    },
+    {
+      "text": "In one reported baby, the child was born with hearing loss, missing or small nails, and short finger and toe bones.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A 27-day-old baby girl was brought to us with a history of recurrent seizures and absence of all finger- and toenails since birth."
+        },
+        {
+          "src": "S4",
+          "quote": "X-rays of the hands and feet showed absence of the distal phalanx of her right and left fingers II-V and the distal phalanx of her right and left toes I-V, respectively."
+        },
+        {
+          "src": "S4",
+          "quote": "Brainstem-evoked response audiometry test revealed profound bilateral sensorineural deafness."
+        }
+      ]
+    },
+    {
+      "text": "Over time, seizures and nerve problems can become more noticeable.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The natural history is one of a deteriorative course, with progressive neurological manifestations including sensorineural deafness, seizures from infancy, optic atrophy, and a peripheral polyneuropathy."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth or at birth, signs can include missing nails.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        },
+        {
+          "src": "S4",
+          "quote": "A 27-day-old baby girl was brought to us with a history of recurrent seizures and absence of all finger- and toenails since birth."
+        }
+      ],
+      "age": "Birth",
+      "title": "At birth"
+    },
+    {
+      "text": "In infancy, seizures may become apparent.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The natural history is one of a deteriorative course, with progressive neurological manifestations including sensorineural deafness, seizures from infancy, optic atrophy, and a peripheral polyneuropathy."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Over childhood and into adulthood, nerve problems and other health issues can progress.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The natural history is one of a deteriorative course, with progressive neurological manifestations including sensorineural deafness, seizures from infancy, optic atrophy, and a peripheral polyneuropathy."
+        }
+      ],
+      "age": "Childhood and beyond",
+      "title": "Childhood and beyond"
+    }
+  ],
+  "body": [
+    {
+      "text": "Deafness is a core feature.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "DOORS syndrome (deafness, onychodystrophy, osteodystrophy, mental retardation and seizures; MIM 220500) is a rare multisystem genetic disorder, mainly characterized by sensorineural deafness, shortened terminal phalanges with small nails of hands and feet, intellectual deficit, and seizures."
+        }
+      ],
+      "part": "Hearing",
+      "name": "Hearing"
+    },
+    {
+      "text": "Nails can be small, and the bones at the ends of fingers and toes can be short.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "DOORS syndrome (deafness, onychodystrophy, osteodystrophy, mental retardation and seizures; MIM 220500) is a rare multisystem genetic disorder, mainly characterized by sensorineural deafness, shortened terminal phalanges with small nails of hands and feet, intellectual deficit, and seizures."
+        }
+      ],
+      "part": "Nails and bones",
+      "name": "Nails and bones"
+    },
+    {
+      "text": "Learning difficulties and seizures are common.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "DOORS syndrome (deafness, onychodystrophy, osteodystrophy, mental retardation and seizures; MIM 220500) is a rare multisystem genetic disorder, mainly characterized by sensorineural deafness, shortened terminal phalanges with small nails of hands and feet, intellectual deficit, and seizures."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "A distinctive facial appearance can include a coarse face, wide nasal bridge, and long philtrum.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "DOOR syndrome is associated with characteristic, coarse facial features with large nose with wide nasal bridge, bulbous tip and anteverted nares, a long prominent philtrum and downturned corners of the mouth."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "Some people have heart defects.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Congenital cardiac defects have been found in approximately 20% of reported cases of DOOR syndrome."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Kidney problems can occur, including structural changes or infections.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Genito-urinary abnormities are variable and may include one-sided renal agenesis, duplicated kidney, cystic and dysplastic kidneys, hydroureteronephrosis without obstruction or frequent urinary tract infections leading to urosepsis."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Blood and urine tests may show high levels of 2-oxoglutarate, which supports the diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The majority of patients with DOOR syndrome have elevated levels of 2-oxoglutarate in the urine and plasma."
+        }
+      ]
+    },
+    {
+      "text": "The distinctive facial features can be a clue.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "DOOR syndrome is associated with characteristic, coarse facial features with large nose with wide nasal bridge, bulbous tip and anteverted nares, a long prominent philtrum and downturned corners of the mouth."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Medicines to control seizures are used. It is important to manage these carefully, especially if the person is having surgery.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Seizure control and antiepileptic medication should be optimized before anaesthesia."
+        }
+      ],
+      "name": "Antiepileptic medication",
+      "use": "Controlling seizures",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "DOORS syndrome is inherited in an autosomal recessive pattern. This means a child needs to inherit two copies of the changed gene, one from each parent. Parents who carry one copy usually do not have the condition themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some people may become less mobile over time, which can lead to other health issues like weight gain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Adult patients with DOOR syndrome are very often obese. The main contributory factor is patient immobility."
+        }
+      ],
+      "title": "Mobility and weight"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis?",
+        "What does the genetic result mean for our family?",
+        "Are there other conditions we should rule out?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What is the best plan to manage the seizures?",
+        "How should we support hearing and learning?",
+        "What should we watch for at home?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What support services are available for our child?",
+        "How often should we have check-ups?",
+        "What can we expect as our child grows?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

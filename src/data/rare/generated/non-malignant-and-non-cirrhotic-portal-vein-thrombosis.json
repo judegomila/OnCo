@@ -1,0 +1,432 @@
+{
+  "orpha": "854",
+  "slug": "non-malignant-and-non-cirrhotic-portal-vein-thrombosis",
+  "name": "Non-malignant and non-cirrhotic portal vein thrombosis",
+  "synonyms": [
+    "Non-cirrhotic and non-tumoral portal vein thrombosis",
+    "Non-malignant non-cirrhotic PVT"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:854",
+      "url": "https://www.orpha.net/en/disease/detail/854",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Hall 2011: Management of acute non-cirrhotic and non-malignant portal vein thrombosis: a systematic review",
+      "url": "https://doi.org/10.1007/s00268-011-1198-0",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Spaander 2007: Review article: The management of non-cirrhotic non-malignant portal vein thrombosis and concurrent portal hypertension in adults",
+      "url": "https://doi.org/10.1111/j.1365-2036.2007.03488.x",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Willington 2024: Current concepts in the management of non-cirrhotic non-malignant portal vein thrombosis",
+      "url": "https://doi.org/10.4254/wjh.v16.i5.751",
+      "kind": "guideline"
+    }
+  },
+  "tldr": {
+    "text": "Non-malignant and non-cirrhotic portal vein thrombosis is a blood clot in the portal vein, without cancer or cirrhosis. Complications can include intestinal infarction, variceal bleeding and portal biliopathy.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Non-cirrhotic non-malignant portal vein thrombosis (NCPVT) is an uncommon condition characterised by thrombosis of the portal vein, with or without extension into other mesenteric veins, in the absence of cirrhosis or intra-abdominal malignancy. Complications can include intestinal infarction, variceal bleeding and portal biliopathy."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "This condition is a blood clot in the portal vein. It is called non-malignant and non-cirrhotic because it happens without cancer or cirrhosis. The clot can extend into other mesenteric veins.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Non-cirrhotic non-malignant portal vein thrombosis (NCPVT) is an uncommon condition characterised by thrombosis of the portal vein, with or without extension into other mesenteric veins, in the absence of cirrhosis or intra-abdominal malignancy."
+        }
+      ]
+    },
+    {
+      "text": "Complications of this condition can include intestinal infarction, variceal bleeding and portal biliopathy. The most important complication is oesophagogastric variceal bleeding.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Complications can include intestinal infarction, variceal bleeding and portal biliopathy."
+        },
+        {
+          "src": "S3",
+          "quote": "The most important complication of extrahepatic portal vein thrombosis is oesophagogastric variceal bleeding."
+        }
+      ]
+    },
+    {
+      "text": "Myeloproliferative disease is the most common risk factor. Prothrombotic disorders are the major causes of this condition, and anticoagulation therapy is warranted in these patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Myeloproliferative disease is the most common risk factor in patients with non-cirrhotic non-malignant extrahepatic portal vein thrombosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Prothrombotic disorders are the major causes of non-cirrhotic, non-malignant extrahepatic portal vein thrombosis and anticoagulation therapy is warranted in these patients."
+        }
+      ]
+    },
+    {
+      "text": "Starting blood-thinning treatment early can fully reopen the portal vein in 38.3% of cases. It can partly reopen it in 14.0% of cases. Without treatment, the portal vein may reopen on its own in up to 16.7% of patients. Clot-dissolving treatment can cause serious complications in up to 60% of patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early systemic anticoagulation results in complete portal vein recanalization in 38.3% of cases and partial recanalization in 14.0% of cases."
+        },
+        {
+          "src": "S2",
+          "quote": "Spontaneous recanalization without treatment can only be expected in up to 16.7% of patients."
+        },
+        {
+          "src": "S2",
+          "quote": "Thrombolysis can be associated with major complications in up to 60% of patients."
+        }
+      ]
+    },
+    {
+      "text": "Outlook is good for patients with extrahepatic portal vein thrombosis that is not caused by cirrhosis or cancer. The main factor affecting the outlook is the underlying cause of the clot, not complications from portal hypertension. Endoscopic treatment is the first-line treatment for variceal bleeding.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The prognosis of patients with non-cirrhotic, non-malignant extrahepatic portal vein thrombosis is good, and is not determined by portal hypertension complications but mainly by the underlying cause of thrombosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Endoscopic treatment is the first-line treatment for variceal bleeding."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Sweden",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Sweden: 1-9 / 100 000. Annual incidence, Sweden: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 100,000 people"
+    },
+    {
+      "text": "Most common underlying cause",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Myeloproliferative disease is the most common risk factor in patients with non-cirrhotic non-malignant extrahepatic portal vein thrombosis."
+        }
+      ],
+      "value": "Myeloproliferative disease"
+    },
+    {
+      "text": "Chance of the vein opening up with blood-thinning treatment",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early systemic anticoagulation results in complete portal vein recanalization in 38.3% of cases and partial recanalization in 14.0% of cases."
+        }
+      ],
+      "value": "38.3% complete opening"
+    },
+    {
+      "text": "Main complication to watch for",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most important complication of extrahepatic portal vein thrombosis is oesophagogastric variceal bleeding."
+        }
+      ],
+      "value": "Oesophagogastric variceal bleeding"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A blood-clotting disorder or other risk factor makes the blood in the portal vein more likely to form a clot.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Prothrombotic disorders are the major causes of non-cirrhotic, non-malignant extrahepatic portal vein thrombosis and anticoagulation therapy is warranted in these patients."
+        }
+      ]
+    },
+    {
+      "text": "The clot forms in the portal vein and may spread to other veins around the gut.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Non-cirrhotic non-malignant portal vein thrombosis (NCPVT) is an uncommon condition characterised by thrombosis of the portal vein, with or without extension into other mesenteric veins, in the absence of cirrhosis or intra-abdominal malignancy."
+        }
+      ]
+    },
+    {
+      "text": "The clot blocks blood flow, which raises pressure in the veins of the gut and liver (portal hypertension).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Extrahepatic portal vein thrombosis is an important cause of non-cirrhotic portal hypertension."
+        }
+      ]
+    },
+    {
+      "text": "The high pressure can cause swollen veins in the oesophagus and stomach, damage to the bowel, or pressure on the bile ducts.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Complications can include intestinal infarction, variceal bleeding and portal biliopathy."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start at any age, from childhood to old age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main effect is on the blood vessels. The clot blocks the portal vein, which raises pressure in the veins of the gut and liver. This can lead to swollen veins in the oesophagus and stomach that may bleed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Extrahepatic portal vein thrombosis is an important cause of non-cirrhotic portal hypertension."
+        },
+        {
+          "src": "S3",
+          "quote": "The most important complication of extrahepatic portal vein thrombosis is oesophagogastric variceal bleeding."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Blood vessels"
+    },
+    {
+      "text": "Complications of this condition can include intestinal infarction.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Complications can include intestinal infarction, variceal bleeding and portal biliopathy."
+        }
+      ],
+      "part": "Bowel",
+      "name": "Intestinal infarction"
+    },
+    {
+      "text": "The clot can also press on the bile ducts, causing portal biliopathy. This can block the flow of bile from the liver and may need treatment to open the ducts.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Complications can include intestinal infarction, variceal bleeding and portal biliopathy."
+        },
+        {
+          "src": "S3",
+          "quote": "In several of the patients with extrahepatic portal vein thrombosis biliopathy changes on endoscopic retrograde cholangiography (ERCP) have been reported. Dependent on the persistence of the biliary obstruction, treatment can vary from ERCP to hepaticojejunostomy."
+        }
+      ],
+      "part": "Bile ducts",
+      "name": "Bile ducts"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "This condition is defined by a clot in the portal vein, with or without spread to other mesenteric veins, when there is no cirrhosis or intra-abdominal cancer.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Non-cirrhotic non-malignant portal vein thrombosis (NCPVT) is an uncommon condition characterised by thrombosis of the portal vein, with or without extension into other mesenteric veins, in the absence of cirrhosis or intra-abdominal malignancy."
+        }
+      ]
+    },
+    {
+      "text": "Myeloproliferative disease is the most common risk factor. Prothrombotic disorders are the major causes of this condition, and anticoagulation therapy is warranted in these patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Myeloproliferative disease is the most common risk factor in patients with non-cirrhotic non-malignant extrahepatic portal vein thrombosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Prothrombotic disorders are the major causes of non-cirrhotic, non-malignant extrahepatic portal vein thrombosis and anticoagulation therapy is warranted in these patients."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition is defined by the absence of cirrhosis and intra-abdominal malignancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Non-cirrhotic non-malignant portal vein thrombosis (NCPVT) is an uncommon condition characterised by thrombosis of the portal vein, with or without extension into other mesenteric veins, in the absence of cirrhosis or intra-abdominal malignancy."
+        }
+      ],
+      "name": "Cirrhosis"
+    },
+    {
+      "text": "This condition is defined by the absence of intra-abdominal malignancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Non-cirrhotic non-malignant portal vein thrombosis (NCPVT) is an uncommon condition characterised by thrombosis of the portal vein, with or without extension into other mesenteric veins, in the absence of cirrhosis or intra-abdominal malignancy."
+        }
+      ],
+      "name": "Cancer-related portal vein thrombosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Patients with a new blood clot outside the liver's main vein should take blood-thinning medicine for at least 3 months. If treatment starts early, the vein may open completely in 38.3% of cases. It may open partly in 14.0% of cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early systemic anticoagulation results in complete portal vein recanalization in 38.3% of cases and partial recanalization in 14.0% of cases."
+        },
+        {
+          "src": "S3",
+          "quote": "Anticoagulation therapy for at least 3 months is indicated in patients with acute extrahepatic portal vein thrombosis."
+        }
+      ],
+      "name": "Anticoagulation",
+      "use": "For acute extrahepatic portal vein thrombosis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For patients whose clot is caused by a condition that makes blood clots more likely, long-term blood-thinning treatment may be an option.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, in patients with extrahepatic portal vein thrombosis due to a prothrombotic disorder, permanent anticoagulation therapy can be considered."
+        }
+      ],
+      "name": "Long-term anticoagulation",
+      "use": "For extrahepatic portal vein thrombosis due to a prothrombotic disorder",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Clot-dissolving treatment can cause serious problems in up to 60% of patients. Use it carefully. Only consider it if the disease is getting worse and there are signs of poor blood flow to the intestines.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Thrombolysis can be associated with major complications in up to 60% of patients."
+        },
+        {
+          "src": "S2",
+          "quote": "Thrombolysis should be used with caution and only considered if the disease is progressive and signs of mesenteric ischemia are present."
+        }
+      ],
+      "name": "Thrombolysis",
+      "use": "If the disease is progressive and signs of mesenteric ischemia are present",
+      "watch": "Major complications in up to 60% of patients",
+      "standing": "In use"
+    },
+    {
+      "text": "Endoscopic treatment is the first-line treatment for variceal bleeding.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Endoscopic treatment is the first-line treatment for variceal bleeding."
+        }
+      ],
+      "name": "Endoscopic treatment",
+      "use": "For variceal bleeding",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Depending on whether the biliary obstruction persists, treatment can vary from ERCP to hepaticojejunostomy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dependent on the persistence of the biliary obstruction, treatment can vary from ERCP to hepaticojejunostomy."
+        }
+      ],
+      "name": "ERCP or surgery for bile duct blockage",
+      "use": "For biliary obstruction",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance is not applicable for this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is causing the clot in my child's portal vein?",
+        "How long will my child need blood-thinning medicine?",
+        "What tests will we need to check for swollen veins in the oesophagus and stomach?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What signs of bleeding should we watch for at home?",
+        "Can my child take part in normal school activities and sports?",
+        "How often will we need to come back for check-ups?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "Will my child need blood-thinning medicine for life?",
+        "Could this condition come back in the future?",
+        "Are there any changes we should make to our family's health checks?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The natural history of acute portal vein thrombosis is poorly described, and more well-designed trials are needed to improve understanding of the disease and its treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The natural history of acute PVT is poorly described."
+        },
+        {
+          "src": "S2",
+          "quote": "Further well-designed trials with precise outcome reporting are needed to improve our understanding of the disease."
+        }
+      ]
+    },
+    {
+      "text": "The exact point prevalence in Europe is unknown, though the annual incidence is estimated at 1-9 per 100,000.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: Unknown. Annual incidence, Europe: 1-9 / 100 000."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,568 @@
+{
+  "orpha": "140989",
+  "slug": "primary-angiitis-of-the-central-nervous-system",
+  "name": "Primary angiitis of the central nervous system",
+  "synonyms": [
+    "Isolated angiitis of the central nervous system",
+    "PACNS",
+    "PCNSV",
+    "Primary central nervous system vasculitis",
+    "Primary vasculitis of the central nervous system"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:140989",
+      "url": "https://www.orpha.net/en/disease/detail/140989",
+      "kind": "orphanet"
+    },
+    "S4": {
+      "label": "Sundaram 2022: Primary Angiitis of the Central Nervous System - Diagnosis and Management",
+      "url": "https://doi.org/10.4103/aian.aian_368_22",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Junek 2023: Current and future advances in practice: a practical approach to the diagnosis and management of primary central nervous system vasculitis",
+      "url": "https://doi.org/10.1093/rap/rkad080",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Beuker 2018: Primary angiitis of the central nervous system: diagnosis and treatment",
+      "url": "https://doi.org/10.1177/1756286418785071",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Smitka 2020: Clinical Perspective on Primary Angiitis of the Central Nervous System in Childhood (cPACNS)",
+      "url": "https://doi.org/10.3389/fped.2020.00281",
+      "kind": "review"
+    },
+    "S24": {
+      "label": "NCT07902492: Efficacy of Rituximab for Remission Maintenance in Patients With Primary Angiitis of the Central Nervous System: an Open-label, Randomized, Controlled Trial Comparing Systematic Rituximab Infusions and Azathioprine",
+      "url": "https://clinicaltrials.gov/study/NCT07902492",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Primary angiitis of the central nervous system is a rare inflammatory condition that attacks the blood vessels of the brain, spinal cord, and meninges. It can cause strokes, headaches, and cognitive changes, and it can affect people of any age.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Primary angiitis of central nervous system (PACNS) is a rare idiopathic disorder affecting blood vessels of brain, spinal cord, and meninges, consequently leading to infarct and less frequently hemorrhage."
+      },
+      {
+        "src": "S4",
+        "quote": "A majority of affected patients manifest with recurrent vascular events, cognitive decline, headache, and seizures."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: All ages."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Primary angiitis of the central nervous system (PACNS) is a rare, idiopathic inflammatory disease affecting the blood vessels of the brain, spinal cord, and meninges. The exact cause is unknown, but it involves inflammation of the vessel walls, leading to blockage or rupture of the vessels. This results in reduced blood flow (ischemia and infarcts) or bleeding (hemorrhage) in the brain and spinal cord.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Primary angiitis of central nervous system (PACNS) is a rare idiopathic disorder affecting blood vessels of brain, spinal cord, and meninges, consequently leading to infarct and less frequently hemorrhage."
+        },
+        {
+          "src": "S4",
+          "quote": "The exact mechanisms triggering immune-mediated cascade and the perpetuating pathophysiological processes damaging the cerebral blood vessels are uncertain."
+        },
+        {
+          "src": "S4",
+          "quote": "Transmural inflammation of cerebral blood vessels with subsequent parenchymal infarct and necrosis is the pathological hallmark of this condition."
+        }
+      ]
+    },
+    {
+      "text": "The clinical presentation is highly variable and non-specific. Common symptoms include headache, cognitive decline, seizures, and recurrent vascular events. It is important to distinguish PACNS from other conditions that can mimic it, such as systemic vasculitis, secondary vasculitis, non-inflammatory intracranial vasculopathies, demyelination, and neoplasm.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical manifestations of PACNS are non-specific and no single laboratory investigation or neuroimaging finding can reliably diagnose this condition."
+        },
+        {
+          "src": "S4",
+          "quote": "A majority of affected patients manifest with recurrent vascular events, cognitive decline, headache, and seizures."
+        },
+        {
+          "src": "S4",
+          "quote": "The differentials of PACNS are exhaustive and include systemic vasculitis, secondary vasculitis, non-inflammatory intracranial vasculopathies, demyelination, and neoplasm."
+        }
+      ]
+    },
+    {
+      "text": "Treatment aims to stop the inflammation and prevent further damage. It usually involves an induction phase with glucocorticoids and an immunosuppressant (often cyclophosphamide), followed by a maintenance phase with a different immunosuppressant (such as azathioprine, mycophenolate mofetil, or methotrexate) to prevent relapse. There are no randomized controlled trials for PACNS treatment, so current practice is based on observational studies and expert consensus.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Induction therapy with glucocorticoids and cyclophosphamide followed by azathioprine, mycophenolate mofetil, or methotrexate as maintenance therapy is the cornerstone of management."
+        },
+        {
+          "src": "S4",
+          "quote": "There are no randomized controlled trials to provide evidence-based treatment for PACNS."
+        },
+        {
+          "src": "S4",
+          "quote": "The current treatment practice is largely derived from large cohort studies, case series, and case reports and is also influenced by the guidelines followed in systemic vasculitis."
+        }
+      ]
+    },
+    {
+      "text": "Outcomes have improved with early and aggressive treatment. Factors associated with a higher risk of relapse include small-vessel involvement and the presence of gadolinium-enhanced lesions on MRI. Long-term follow-up with regular clinical assessments is essential to monitor for disease activity and treatment side effects.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The paradigm shift in the management of the PACNS with early aggressive induction therapy has improved the outcome in PACNS."
+        },
+        {
+          "src": "S4",
+          "quote": "Small vessel vasculitis and presence of gadolinium-enhanced lesions are associated with increased risk for relapse."
+        },
+        {
+          "src": "S4",
+          "quote": "To assess the response to treatment, the following parameters need to be monitored during each follow up visit –presence of relapse, disability (modified Rankin Scale – mRS), clinical improvement and treatment-related adverse effects."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "One study had estimated the average annual incidence rate of PACNS to be 2.4 cases per 1,000,000 person-years in Olmsted County, Minnesota, United States of America."
+        }
+      ],
+      "value": "2.4 per 1,000,000"
+    },
+    {
+      "text": "Most common symptom",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the largest series reported so far, headache was the commonest symptom (59.5%), followed by cognitive dysfunction (54%), persistent neurological deficit or ischemic stroke (40.5%), seizures (20.2%), and intracranial hemorrhage (9.8%)."
+        }
+      ],
+      "value": "Headache (59.5%)"
+    },
+    {
+      "text": "Relapse rate",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The reported relapse rate is approximately 25–30% but can be as high as 55%."
+        }
+      ],
+      "value": "25-55%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact trigger is unknown, but the condition involves an immune-mediated cascade that damages the cerebral blood vessels.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The exact sentinel event triggering the immunological cascade and the molecular mechanisms behind the preferential involvement of cerebral arteries is unknown."
+        },
+        {
+          "src": "S4",
+          "quote": "Transmural inflammation of cerebral blood vessels with subsequent parenchymal infarct and necrosis is the pathological hallmark of this condition."
+        }
+      ]
+    },
+    {
+      "text": "This inflammation causes the vessel walls to become thick, damaged, and narrowed, which reduces blood flow to the brain and spinal cord.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The stenosis and occlusion of vessels because of intimal proliferation, fibrosis, and thrombi can engender infarction."
+        }
+      ]
+    },
+    {
+      "text": "Reduced blood flow leads to areas of brain tissue dying (infarcts or strokes).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Steno-occlusive lesions of the cerebral arteries result in ischemia and infarcts."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, the weakened vessel walls can rupture, causing bleeding into the brain (hemorrhage).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Destruction and necrosis of vessel wall can cause rupture of vessels and hemorrhage."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "PACNS can affect people of any age. In adults, it most often starts in the fourth or fifth decades of life.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The disease can affect people of any age but usually occurs in the fourth or fifth decades of life."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Age of onset"
+    },
+    {
+      "text": "In children, the signs of primary angiitis of the central nervous system vary widely. Symptoms can range from mental and behavior issues. They can include brief, minor nerve problems. Or they can be lasting nerve symptoms.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The clinical presentation of PACNS is very heterogeneous, ranging from psychiatric and behavioral problems, transient minimal focal deficits, to persistent neurological symptoms."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood presentation"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain and spinal cord are the main parts of the body affected. The inflammation of the blood vessels can lead to strokes (infarcts) and bleeding (hemorrhages).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Primary angiitis of central nervous system (PACNS) is a rare idiopathic disorder affecting blood vessels of brain, spinal cord, and meninges, consequently leading to infarct and less frequently hemorrhage."
+        }
+      ],
+      "part": "Brain and spinal cord",
+      "name": "Brain and spinal cord"
+    },
+    {
+      "text": "The meninges, which are the protective membranes covering the brain and spinal cord, are also involved in the inflammation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Primary angiitis of central nervous system (PACNS) is a rare idiopathic disorder affecting blood vessels of brain, spinal cord, and meninges, consequently leading to infarct and less frequently hemorrhage."
+        }
+      ],
+      "part": "Meninges",
+      "name": "Meninges"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular follow-up with clinical assessments and imaging is recommended to monitor for disease activity, relapse, and treatment response. The frequency of these checks depends on the severity of the disease, the individual patient's response to treatment, and the local availability of imaging.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ongoing follow-up depends on disease severity, response and the local availability of imaging; however, imaging should be repeated every 3–6 months with more frequent initial clinical follow-up."
+        }
+      ],
+      "organ": "Brain",
+      "test": "Clinical assessment and imaging",
+      "who": "Patients with PACNS",
+      "start": "After diagnosis and during treatment",
+      "repeat": "Imaging every 3-6 months"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on a combination of clinical features, angiographic and/or tissue evidence of vasculitis, and exclusion of other causes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In an appropriate clinical setting, angiographic and/or tissue evidence of vasculitis is needed after excluding alternative causes for the diagnosis of PACNS."
+        }
+      ]
+    },
+    {
+      "text": "MRI of the brain is usually abnormal in most cases. Angiography can detect vasculitic changes, but these findings are not specific to PACNS and can be seen in other conditions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "MRI is abnormal in nearly all cases of PACNS"
+        },
+        {
+          "src": "S4",
+          "quote": "CA has a specificity and positive predictive value of less than 30% for diagnosing PACNS as many conditions can mimic similar angiographic appearance."
+        }
+      ]
+    },
+    {
+      "text": "CSF analysis often shows mild inflammation, such as a slightly increased number of white blood cells or protein levels. Blood tests are usually normal.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CSF may show modest elevation in proteins, cells, or both in three-fourth cases of PACNS."
+        },
+        {
+          "src": "S4",
+          "quote": "The routine blood investigations, such as blood counts, renal and liver function tests, and serum electrolytes, are usually normal in PACNS."
+        }
+      ]
+    },
+    {
+      "text": "Brain biopsy can confirm the diagnosis by showing CNS vasculitis. It is also crucial for ruling out other causes. A negative biopsy does not completely rule out PACNS, as the inflammation can be patchy or confined to large vessels that are not sampled.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Biopsy is still regarded as the gold standard for the diagnosis of PACNS not only because it can confirm the presence of CNS vasculitis but also for excluding other causes."
+        },
+        {
+          "src": "S4",
+          "quote": "Biopsy can be negative because of two main reasons – segmental nature of the inflammation (skip lesions) and when disease is confined to large vessels that are not sampled in biopsy."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Reversible cerebral vasoconstriction syndrome is a key look-alike for central nervous system vasculitis. Doctors must rule it out. This is because steroid drugs can be harmful in that condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "RCVS is the notable mimicker of CNS vasculitis and should be excluded as glucocorticoids can be deleterious in the former."
+        }
+      ],
+      "name": "Reversible cerebral vasoconstriction syndrome (RCVS)"
+    },
+    {
+      "text": "Swelling of the brain's blood vessels can happen in body-wide inflammatory diseases. It can also happen in infections. This is called secondary vasculitis. Doctors must rule this out before diagnosing primary angiitis of the central nervous system.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Inflammation of the cerebral blood vessels can occur in systemic inflammatory disorders and infections and is referred to as secondary vasculitis that needs to be excluded before diagnosing PACNS."
+        }
+      ],
+      "name": "Systemic vasculitides"
+    },
+    {
+      "text": "Infections (such as those caused by viruses like varicella-zoster or bacteria like tuberculosis) can cause inflammation of the blood vessels in the brain. Blood and CSF tests can help to identify these causes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Serological testing for human immunodeficiency virus, hepatitis B and C viruses, rapid plasma reagin, anti-varicella zoster IgG antibody, and cerebrospinal fluid (CSF) analysis including broad-based polymerase chain reaction for viruses, bacteria, and mycobacterium and various microbiological stains can detect infectious causes."
+        }
+      ],
+      "name": "Infections"
+    },
+    {
+      "text": "Intravascular large B-cell lymphoma can look like memory loss. It may respond to steroids at first. This disease is marked by large cancer cells growing inside blood vessels. A biopsy can confirm this.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Intravascular large B-cell lymphoma can present as cognitive decline and can have initial response to steroids. They are characterized by growth of large neoplastic cells within the lumen of blood vessels that can be confirmed by biopsy."
+        }
+      ],
+      "name": "Lymphoma"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Glucocorticoids (like prednisone or methylprednisolone) are used for induction therapy. They are usually given as high-dose intravenous pulses followed by oral tablets.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pulse intravenous methylprednisolone 1g/day (30 mg/kg/day in children) for a period of 3–5 days followed by oral prednisolone at a dose of 1mg/kg/day is started."
+        },
+        {
+          "src": "S4",
+          "quote": "For induction therapy, a combination of glucocorticoids and CYC is given for a period of 6 months."
+        }
+      ],
+      "name": "Glucocorticoids",
+      "use": "Induction therapy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cyclophosphamide is used in combination with glucocorticoids for the initial treatment (induction) of PACNS.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "For induction therapy, a combination of glucocorticoids and CYC is given for a period of 6 months."
+        }
+      ],
+      "name": "Cyclophosphamide",
+      "use": "Induction therapy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Azathioprine, mycophenolate mofetil, and methotrexate are used for maintenance therapy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "AZA, MMF, or MTX are given as maintenance therapy."
+        }
+      ],
+      "name": "Azathioprine, Mycophenolate mofetil, Methotrexate",
+      "use": "Maintenance therapy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A randomized controlled trial called MAINRIPAC is testing rituximab against azathioprine. It looks at keeping the disease in remission in primary angiitis of the central nervous system.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "MAINRIPAC is a multicenter, randomized, open-label controlled clinical trial evaluating the efficacy of rituximab versus azathioprine for maintenance of remission in patients with primary angiitis of the central nervous system (PACNS)."
+        }
+      ],
+      "name": "Rituximab vs Azathioprine (MAINRIPAC trial)",
+      "use": "To determine the best maintenance therapy",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Antiplatelet therapy with aspirin is recommended as secondary prophylaxis in suspected childhood primary angiitis of the central nervous system, and for long-term treatment the combination of aspirin for at least 2 years with clopidogrel for 6 to 12 months is recommended.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "In suspected cPACNS, the use of low-dose acetylsalicylic acid (ASA) is recommended as secondary prophylaxis."
+        },
+        {
+          "src": "S15",
+          "quote": "For long-term treatment, we recommend the combination of ASA for ≥2 years with clopidogrel for 6–12 months."
+        }
+      ],
+      "name": "Antiplatelet therapy",
+      "use": "Secondary prevention of further ischaemic events in childhood primary angiitis of the central nervous system",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In definite childhood primary angiitis of the central nervous system, initial anticoagulation is started with low-molecular-weight heparin, preferably with enoxaparin, or unfractionated heparin at therapeutic doses.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "In definite cPACNS, initial anticoagulation is started with low-molecular-weight heparin (LMWH) preferentially with enoxaparin or unfractionated heparin (UFH) at therapeutic doses."
+        }
+      ],
+      "name": "Anticoagulation",
+      "use": "Initial anticoagulation in definite childhood primary angiitis of the central nervous system",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "PACNS is not considered an inherited condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Living with primary angiitis of the central nervous system needs proper stroke care. This includes checks by speech therapists, physiotherapists, occupational therapists, and social workers. It also involves providing support devices. It includes changes to diet, movement, and the home environment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Given the neurological deficits associated with CNSV, in addition to its propensity to present with ischaemic stroke, appropriate stroke care is the other important cornerstone of therapy in addition to pharmacotherapy. This includes assessments by speech pathology, physiotherapy, occupational therapy and social work, in addition to provision of supportive devices and modifications to diet, mobility and environment."
+        }
+      ],
+      "title": "Daily life and support"
+    },
+    {
+      "text": "Cyclophosphamide is contraindicated during pregnancy.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Furthermore, clinicians should be aware of the most relevant side effects of cyclophosphamide, that is, infection (especially bladder problems), cancer and infertility. In addition, it is contraindicated during pregnancy."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the best maintenance therapy?",
+      "a": {
+        "text": "Some experts recommend azathioprine, mycophenolate mofetil, or methotrexate as standard maintenance options.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "AZA, MMF, or MTX are given as maintenance therapy."
+          }
+        ]
+      },
+      "b": {
+        "text": "A current trial is investigating whether rituximab is better than azathioprine for maintaining remission.",
+        "evidence": [
+          {
+            "src": "S24",
+            "quote": "MAINRIPAC is a multicenter, randomized, open-label controlled clinical trial evaluating the efficacy of rituximab versus azathioprine for maintenance of remission in patients with primary angiitis of the central nervous system (PACNS)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my symptoms, and how certain are you of the diagnosis?",
+        "What other conditions could be causing these symptoms, and how have they been ruled out?",
+        "Do I need a brain biopsy to confirm the diagnosis, and what are the risks and benefits?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the goals of my treatment, and how will we know if it is working?",
+        "What are the possible side effects of my medications, and how can we manage them?",
+        "How often will I need to have blood tests and scans, and what are they looking for?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What is my risk of the disease coming back (relapse), and what are the signs to watch for?",
+        "How will this condition and its treatment affect my long-term health?",
+        "What lifestyle changes can I make to support my recovery and overall well-being?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of PACNS is not known.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The exact sentinel event triggering the immunological cascade and the molecular mechanisms behind the preferential involvement of cerebral arteries is unknown."
+        }
+      ]
+    },
+    {
+      "text": "No single test can prove a person has PACNS.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There is no single clinical, laboratory, or radiological finding that can confidently diagnose PACNS."
+        }
+      ]
+    },
+    {
+      "text": "The optimal duration of treatment is not clear. It is not known how long most people need to be on immunosuppressive therapy, and this is currently decided on a case-by-case basis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Currently, there are no data to suggest whether there is an appropriate duration of immunosuppression in CNSV, and there is significant variation in practice in terms of the duration of therapy, ranging from 5 years to lifelong immunosuppression based on the individual patient profile."
+        }
+      ]
+    }
+  ]
+}

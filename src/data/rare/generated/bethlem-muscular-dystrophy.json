@@ -1,0 +1,596 @@
+{
+  "orpha": "610",
+  "slug": "bethlem-muscular-dystrophy",
+  "name": "Bethlem muscular dystrophy",
+  "synonyms": [
+    "Bethlem myopathy",
+    "LGMD D5 collagen 6-related dystrophy",
+    "LGMD D5 collagen VI-related dystrophy",
+    "LGMD R22 collagen 6-related dystrophy",
+    "LGMD R22 collagen VI-related dystrophy",
+    "Mild form of COL6-related dystrophy",
+    "Mild form of collagen VI-related dystrophy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:610",
+      "url": "https://www.orpha.net/en/disease/detail/610",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "McGarrigle 2024: Anaesthesia management of a patient with Bethlem Myopathy for elective tonsillectomy: a case report",
+      "url": "https://doi.org/10.1186/s12871-024-02539-0",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Idoux 2019: [Unraveling the pathophysiology of Bethlem Myopathy using a unique zebrafish model for the disease]",
+      "url": "https://doi.org/10.1051/medsci/2019182",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Hicks 2008: A refined diagnostic algorithm for Bethlem myopathy",
+      "url": "https://doi.org/10.1212/01.wnl.0000307749.66438.6d",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Flöck 2014: Progressive cardiac dysfunction in Bethlem myopathy during pregnancy",
+      "url": "https://doi.org/10.1097/aog.0000000000000101",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Silverstein 2023: Bethlem Myopathy (Collagen VI-Related Dystrophies): A Retrospective Cohort Study on Musculoskeletal Pathologies and Clinical Course",
+      "url": "https://doi.org/10.1097/bpo.0000000000002283",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Bethlem muscular dystrophy is a rare inherited muscle condition that causes progressive weakness and joint stiffness. It usually starts in childhood and is milder than some related conditions, but it can affect breathing later in life.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Bethlem Myopathy is a collagen VI-related myopathy presenting as a rare hereditary muscular disorder with progressive muscular weakness and joint contractures."
+      },
+      {
+        "src": "S2",
+        "quote": "It typically presents in early childhood, with a delay in reaching motor milestones."
+      },
+      {
+        "src": "S2",
+        "quote": "It is considered a more benign variant of Collagen VI myopathy, with Ullrich myopathy positioned on the severe end of the clinical spectrum."
+      },
+      {
+        "src": "S2",
+        "quote": "A progressive decline in pulmonary function can present later into adulthood."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Bethlem muscular dystrophy is a rare, inherited muscle disorder caused by changes in genes that make collagen VI, a protein that helps hold muscle tissue together. It is part of a group of conditions called collagen VI-related myopathies. The condition is usually milder than Ullrich congenital muscular dystrophy, which is the severe end of the same spectrum.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bethlem Myopathy is a collagen VI-related myopathy presenting as a rare hereditary muscular disorder with progressive muscular weakness and joint contractures."
+        },
+        {
+          "src": "S2",
+          "quote": "It is considered a more benign variant of Collagen VI myopathy, with Ullrich myopathy positioned on the severe end of the clinical spectrum."
+        },
+        {
+          "src": "S3",
+          "quote": "BM is caused by mutations in one of the genes encoding one of the three α-chains of collagen VI (COLVI), a component of the skeletal muscle extracellular matrix."
+        }
+      ]
+    },
+    {
+      "text": "The main features are progressive weakness in the muscles closest to the body (proximal muscles) and stiffness in the joints (contractures). People with the condition may also have loose joints in the hands and feet. Muscle weakness is the most common symptom, and many people need help with walking or use mobility aids as the condition progresses.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Progressive proximal muscle weakness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Flexion contracture: Very frequent (99-80%)."
+        },
+        {
+          "src": "S6",
+          "quote": "Muscle weakness was the most common presenting symptom (65.2%), and 73.9% of patients required some use of assistive or mobility devices."
+        },
+        {
+          "src": "S2",
+          "quote": "the disorder is characterised by progressive proximal muscle weakness, peripheral joint laxity and joint contractures."
+        }
+      ]
+    },
+    {
+      "text": "The condition can affect the lungs and heart. Breathing muscles can become weaker over time, usually later in adulthood, which can lead to a need for breathing support at night. The heart can also be affected, sometimes causing problems with the right side of the heart or high blood pressure in the lungs. In one case, a woman's heart function got worse during pregnancy but improved after the baby was born.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This respiratory decline can carry secondary cardiovascular consequences due to the progressive nature of restrictive lung disease, including right sided heart disease and pulmonary hypertension."
+        },
+        {
+          "src": "S2",
+          "quote": "This decline in respiratory function is variable and occurs later in adulthood, typically after 40 years of age, with some requiring the initiation of nocturnal non-invasive ventiltion."
+        },
+        {
+          "src": "S5",
+          "quote": "We report a case of progressive deterioration of left ventricular function during pregnancy in a patient with Bethlem myopathy."
+        },
+        {
+          "src": "S5",
+          "quote": "Myocardial function recovered postpartum with improvement of clinical symptoms."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for Bethlem muscular dystrophy. Treatment focuses on managing symptoms, such as using aids to help with mobility and surgery to correct joint problems. Anaesthesia can be challenging because of the risk of breathing problems and a difficult airway.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "should possibly lead to identify therapeutic targets for this currently incurable disease."
+        },
+        {
+          "src": "S6",
+          "quote": "Physicians and surgeons should appropriately counsel patients and families about the clinical course of this disorder and the potential need for mobility assistance or surgical procedures."
+        },
+        {
+          "src": "S2",
+          "quote": "Awareness of potential complications including a difficult airway, cardiovascular and respiratory implications as well as the need for specialised monitoring and positioning is crucial to ensure a safe peri-operative course."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in the UK",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, United Kingdom: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 in 1,000,000"
+    },
+    {
+      "text": "Most common symptom",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Muscle weakness was the most common presenting symptom (65.2%)"
+        }
+      ],
+      "value": "Muscle weakness"
+    },
+    {
+      "text": "Average age at diagnosis in one study of 23 children",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "An IRB-approved retrospective cohort study (n=23) from 2 pediatric institutions with a confirmed diagnosis of BM."
+        },
+        {
+          "src": "S6",
+          "quote": "diagnosis was delayed until 8.22 years old on average."
+        }
+      ],
+      "value": "8.22 years"
+    },
+    {
+      "text": "Percentage of patients in one study who needed mobility aids",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "73.9% of patients required some use of assistive or mobility devices."
+        }
+      ],
+      "value": "73.9%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in one of the genes that make collagen VI, a protein that helps hold muscle tissue together, means the muscle does not have enough of this protein.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "BM is caused by mutations in one of the genes encoding one of the three α-chains of collagen VI (COLVI), a component of the skeletal muscle extracellular matrix."
+        },
+        {
+          "src": "S1",
+          "quote": "Reduced muscle collagen VI: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Without enough collagen VI, the structure of the muscle is weakened, which can affect how the muscle cells handle calcium, a chemical the muscle needs to work properly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In patient and col6a1 Δex14 zebrafish muscles, the structure of the sarcoplasmic reticulum has been found to be altered, thus suggesting dysfunction in intracellular Ca 2+ handling and/or in ion channels that are known to control Ca 2+ homeostasis and to play pivotal roles in muscle function and pathogenesis."
+        }
+      ]
+    },
+    {
+      "text": "The weakened muscles become less strong over time, especially the muscles closest to the body, such as those in the hips and shoulders.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Progressive proximal muscle weakness: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "As the muscles weaken, the joints can become stiff and fixed in a bent position (contractures), and the joints in the hands and feet can become loose.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Flexion contracture: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "the disorder is characterised by progressive proximal muscle weakness, peripheral joint laxity and joint contractures."
+        }
+      ]
+    },
+    {
+      "text": "Over many years, the breathing muscles can also become weaker, which can make it harder to breathe, especially at night, and can put strain on the heart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This respiratory decline can carry secondary cardiovascular consequences due to the progressive nature of restrictive lung disease, including right sided heart disease and pulmonary hypertension."
+        },
+        {
+          "src": "S2",
+          "quote": "This decline in respiratory function is variable and occurs later in adulthood, typically after 40 years of age, with some requiring the initiation of nocturnal non-invasive ventiltion."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In infancy and early childhood, a child may take longer than expected to reach movement milestones, such as sitting up or walking. This is often the first sign that something is not right.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It typically presents in early childhood, with a delay in reaching motor milestones."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy."
+        }
+      ],
+      "age": "Infancy and early childhood",
+      "title": "First signs"
+    },
+    {
+      "text": "In one study, 30.4% of patients had scoliosis and 57.1% of those needed surgery for it.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Overall, 30.4% of patients were diagnosed with scoliosis; 57.1% required operative intervention for their scoliosis"
+        }
+      ],
+      "age": "Adolescence and young adulthood",
+      "title": "Joint problems"
+    },
+    {
+      "text": "In adulthood, especially after the age of 40, breathing muscles can become weaker. Some people may need a machine to help them breathe at night. The heart can also be affected, sometimes causing problems with the right side of the heart or high blood pressure in the lungs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This decline in respiratory function is variable and occurs later in adulthood, typically after 40 years of age, with some requiring the initiation of nocturnal non-invasive ventiltion."
+        },
+        {
+          "src": "S2",
+          "quote": "This respiratory decline can carry secondary cardiovascular consequences due to the progressive nature of restrictive lung disease, including right sided heart disease and pulmonary hypertension."
+        }
+      ],
+      "age": "Adulthood (especially after 40)",
+      "title": "Breathing and heart"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main feature is progressive weakness, especially in the muscles closest to the body (hips, shoulders). The muscles may also become smaller (amyotrophy).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Progressive proximal muscle weakness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Generalized amyotrophy: Occasional (29-5%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle weakness and shrinkage"
+    },
+    {
+      "text": "Joints can become stiff and fixed in a bent position (contractures). The joints in the hands and feet can also become loose.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Flexion contracture: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "the disorder is characterised by progressive proximal muscle weakness, peripheral joint laxity and joint contractures."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joint stiffness and looseness"
+    },
+    {
+      "text": "The breathing muscles can become weaker over time, usually later in adulthood. This can make it harder to breathe, especially at night, and some people may need a machine to help them breathe.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This decline in respiratory function is variable and occurs later in adulthood, typically after 40 years of age, with some requiring the initiation of nocturnal non-invasive ventiltion."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Breathing problems"
+    },
+    {
+      "text": "The heart can be affected, sometimes causing problems with the right side of the heart or high blood pressure in the lungs. In one case, a woman's heart function got worse during pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This respiratory decline can carry secondary cardiovascular consequences due to the progressive nature of restrictive lung disease, including right sided heart disease and pulmonary hypertension."
+        },
+        {
+          "src": "S5",
+          "quote": "We report a case of progressive deterioration of left ventricular function during pregnancy in a patient with Bethlem myopathy."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart problems"
+    },
+    {
+      "text": "The spine can curve sideways (scoliosis), and the hips can be poorly formed (acetabular dysplasia). The feet and ankles can also become deformed.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Overall, 30.4% of patients were diagnosed with scoliosis; 57.1% required operative intervention for their scoliosis; 43.5% of patients had acetabular dysplasia"
+        },
+        {
+          "src": "S6",
+          "quote": "91.3% of patients developed foot and ankle deformities"
+        }
+      ],
+      "part": "Bones and spine",
+      "name": "Spine and bone problems"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Heart check (echocardiogram): In one case, a person with Bethlem muscular dystrophy had a heart check every six months to monitor for any changes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "he attended biannual surveilling transthoracic echocardiograms, under the care of a cardiologist."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Echocardiogram",
+      "who": "People with Bethlem muscular dystrophy",
+      "start": "Not specified",
+      "repeat": "Every six months"
+    },
+    {
+      "text": "Eye check: In one case, a person with Bethlem muscular dystrophy had an eye check every year.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "He receives annual eye examinations under the care of an ophthalmologist."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Eye examination",
+      "who": "People with Bethlem muscular dystrophy",
+      "start": "Not specified",
+      "repeat": "Every year"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Bethlem muscular dystrophy can be hard to diagnose because it looks like other muscle conditions. A muscle biopsy may not always show clear signs. A test that looks at collagen VI in skin cells can help guide genetic testing, which is the most reliable way to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Unlike UCMD, BM is difficult to diagnose because of its clinical overlap with other contractural phenotypes and the lack of sensitivity of standard muscle biopsy immunohistochemical diagnostic techniques."
+        },
+        {
+          "src": "S4",
+          "quote": "Immunofluorescent labeling of collagen VI in fibroblast cultures is a useful addition to current diagnostic services for Bethlem myopathy (BM). It can be used to guide molecular genetic testing, the gold standard diagnostic technique for BM, in a cost-effective and time-saving manner."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is the severe end of the same group of conditions. It starts earlier and is much more serious. People with Ullrich may never be able to walk or may lose the ability to walk by age 10. Breathing problems also start much earlier.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In contrast, Ullrich myopathy, also a collagen VI- related myopathy, manifests at an earlier age and is characterised by a more pronounced phenotypic severity."
+        },
+        {
+          "src": "S2",
+          "quote": "Affected individuals may never achieve the ability to walk or may lose their ambulatory capacity by the age of 10."
+        },
+        {
+          "src": "S2",
+          "quote": "Furthermore, pulmonary function deteriorates early on, with the average age for the initiation of non-invasive ventilation being 11 years of age."
+        }
+      ],
+      "name": "Ullrich congenital muscular dystrophy"
+    },
+    {
+      "text": "Other muscle conditions: Bethlem muscular dystrophy can look like other muscle conditions that cause joint stiffness. This makes it hard to diagnose without genetic testing.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Unlike UCMD, BM is difficult to diagnose because of its clinical overlap with other contractural phenotypes and the lack of sensitivity of standard muscle biopsy immunohistochemical diagnostic techniques."
+        }
+      ],
+      "name": "Other contractural muscle conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "There is no cure for Bethlem muscular dystrophy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "should possibly lead to identify therapeutic targets for this currently incurable disease."
+        }
+      ],
+      "name": "No cure",
+      "use": "General",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery can be used to correct a curved spine (scoliosis). In one study, 57.1% of people with scoliosis needed surgery for it.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "57.1% required operative intervention for their scoliosis"
+        }
+      ],
+      "name": "Surgery",
+      "use": "To correct a curved spine (scoliosis)",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Some people may need a machine to help them breathe at night, especially as they get older. This is usually needed later in adulthood, after the age of 40.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This decline in respiratory function is variable and occurs later in adulthood, typically after 40 years of age, with some requiring the initiation of nocturnal non-invasive ventiltion."
+        }
+      ],
+      "name": "Breathing support",
+      "use": "To help with breathing when the breathing muscles become weak",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Having an operation can be more complicated for people with Bethlem muscular dystrophy. The airway can be harder to manage, and there is a risk of breathing problems after the operation. Doctors need to be careful with the types of medicines they use and how they position the person during the operation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Awareness of potential complications including a difficult airway, cardiovascular and respiratory implications as well as the need for specialised monitoring and positioning is crucial to ensure a safe peri-operative course."
+        },
+        {
+          "src": "S2",
+          "quote": "Succinylcholine is contra-indicated in myopathies, due to the risk of severe hyperkalaemia, secondary to the upregulation of extra-junctional acetylcholine-receptors ."
+        }
+      ],
+      "name": "Anaesthesia",
+      "use": "For operations",
+      "watch": "Risk of breathing problems and a difficult airway",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Bethlem muscular dystrophy can be passed down in two ways: autosomal dominant, where one copy of the changed gene is enough to cause the condition, or autosomal recessive, where two copies are needed. This means the chance of a child getting the condition depends on which type the family has.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "In one case, a person with Bethlem muscular dystrophy had relatives who had similar problems, but they had not been formally diagnosed. This shows that the condition can run in families, but not everyone may know they have it.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A family history revealed similar issues among relatives, but no previous formal diagnoses were made."
+        }
+      ],
+      "q": "Can it run in families?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In one case, a woman with Bethlem muscular dystrophy had her heart function get worse during pregnancy. She needed to have her baby early, at 36 weeks, because she was having trouble breathing. Her heart function improved after the baby was born. This shows that pregnancy can put extra strain on the heart and lungs.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We report a case of progressive deterioration of left ventricular function during pregnancy in a patient with Bethlem myopathy."
+        },
+        {
+          "src": "S5",
+          "quote": "Worsening of clinical symptoms, particularly dyspnea, necessitated delivery at 36 2/7 weeks of gestation."
+        },
+        {
+          "src": "S5",
+          "quote": "Myocardial function recovered postpartum with improvement of clinical symptoms."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Some people with Bethlem muscular dystrophy have muscle pain (myalgia). In one case, a person used over-the-counter painkillers to manage this.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "His only medications included over the counter analgesics such as acetaminophen and non-steroidal anti-inflammatory drugs for the management of myalgia related pain."
+        }
+      ],
+      "title": "Pain"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of genetic change does my child have, and how does that affect the course of the condition?",
+        "What kind of monitoring will my child need, and how often?",
+        "Who should we see for regular check-ups, and what should we watch for at home?"
+      ]
+    },
+    {
+      "when": "When planning an operation",
+      "qs": [
+        "What are the specific risks of anaesthesia for my child, and how will you manage them?",
+        "What tests do we need to do before the operation to check the heart and lungs?",
+        "How will you position my child during the operation to keep them safe and comfortable?"
+      ]
+    },
+    {
+      "when": "When thinking about family planning",
+      "qs": [
+        "What is the chance of passing the condition to my children, and how does that depend on the type of genetic change?",
+        "What kind of monitoring will I need during pregnancy, and what signs should I watch for?",
+        "Can I have a genetic test to find out if I carry the gene, and what does that mean for my family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood how a change in a protein outside the muscle cells (collagen VI) leads to problems inside the muscle cells. Researchers are using a zebrafish model to try to work this out, which may help find new treatments in the future.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Nowadays, an unresolved question is to understand how alteration of COLVI located outside the muscle cells leads to functional modifications in muscle fibers."
+        },
+        {
+          "src": "S3",
+          "quote": "this project should contribute to decipher how alteration in an extracellular matrix component transduces pathogenic signals within muscle fiber and should possibly lead to identify therapeutic targets for this currently incurable disease."
+        }
+      ]
+    }
+  ]
+}

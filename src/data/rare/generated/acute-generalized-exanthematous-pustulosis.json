@@ -1,0 +1,651 @@
+{
+  "orpha": "293173",
+  "slug": "acute-generalized-exanthematous-pustulosis",
+  "name": "Acute generalized exanthematous pustulosis",
+  "synonyms": [
+    "AGEP",
+    "Pustular drug eruption",
+    "Toxic pustuloderma"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:293173",
+      "url": "https://www.orpha.net/en/disease/detail/293173",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Parisi 2023: Acute Generalized Exanthematous Pustulosis: Clinical Features, Differential Diagnosis, and Management",
+      "url": "https://doi.org/10.1007/s40257-023-00779-3",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Hadavand 2022: Clinical presentation and management of atypical and recalcitrant acute generalized exanthematous pustulosis",
+      "url": "https://doi.org/10.1016/j.jaad.2020.09.024",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Tetart 2024: Acute generalized exanthematous pustulosis: European expert consensus for diagnosis and management",
+      "url": "https://doi.org/10.1111/jdv.20232",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "O'Brian 2021: Clinical characteristics and management of acute generalized exanthematous pustulosis with haemodynamic instability",
+      "url": "https://doi.org/10.1002/ski2.74",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Feldmeyer 2016: Acute Generalized Exanthematous Pustulosis: Pathogenesis, Genetic Background, Clinical Variants and Therapy",
+      "url": "https://doi.org/10.3390/ijms17081214",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Acute generalised exanthematous pustulosis (AGEP) is a rare, sudden, serious skin reaction, usually caused by a medicine. It can also be linked to infections, vaccines, eating certain things, or spider bites. The skin swells and turns red. Then many tiny, non-hair-folicle, germ-free pus spots appear. The skin then peels off. It usually starts quickly and clears up within a few weeks.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Acute generalized exanthematous pustulosis (AGEP) is a rare, acute, severe cutaneous adverse reaction mainly attributed to drugs, although other triggers, including infections, vaccinations, ingestion of various substances, and spider bites, have also been described. AGEP is characterized by the development of edema and erythema followed by the eruption of multiple punctate, non-follicular, sterile pustules and subsequent desquamation. AGEP typically has a rapid onset and prompt resolution within a few weeks."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "AGEP is a rare, acute, severe cutaneous adverse reaction, most often triggered by a drug but also by infections, vaccinations, or other exposures. It is characterised by swollen, red skin followed by many tiny, sterile, non-follicular pustules, and then peeling of the skin. The reaction usually starts suddenly and resolves within about 15 days.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Acute generalized exanthematous pustulosis (AGEP) is a rare, acute, severe cutaneous adverse reaction mainly attributed to drugs, although other triggers, including infections, vaccinations, ingestion of various substances, and spider bites, have also been described."
+        },
+        {
+          "src": "S2",
+          "quote": "It is characterized by the development of edematous erythema, usually in large skin folds, followed by the eruption of multiple punctate, non-follicular, sterile pustules and subsequent typical desquamation. The reaction usually resolves within 15 days, and the overall prognosis is good."
+        }
+      ]
+    },
+    {
+      "text": "The rash often begins in skin folds and on the trunk, and may be itchy. Fever and a high white blood cell count, especially neutrophils, are common. Mucous membranes are involved in about 20% of cases, usually limited to one site such as the lips. In 17 to 20% of cases there is internal organ involvement, most often of the liver, kidneys or lungs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This is accompanied by an edematous erythema and a pruritic pustular eruption that favors the trunk and intertriginous areas, often sparing the mucous membranes, followed by desquamation of the affected areas."
+        },
+        {
+          "src": "S2",
+          "quote": "Mucosal involvement occurs in approximately 20% of cases. When mucosal involvement occurs, the rash is usually limited to a single site such as the lips or buccal mucosa."
+        },
+        {
+          "src": "S2",
+          "quote": "Studies have shown that 17–20% of AGEP cases have internal organ involvement, most often hepatic, renal, or pulmonary disease."
+        },
+        {
+          "src": "S2",
+          "quote": "Prodromal signs include fever (>38°C) and generalized malaise with leukocytosis, particularly neutrophilia, with eosinophilia in up to 30% of patients."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on the clinical picture and a skin biopsy. A validated scoring system from the EuroSCAR group helps classify cases as definite, probable, possible, or not AGEP. A drug patch test can help identify the cause, but it is only positive in about half of cases, so a negative result does not rule out a drug as the trigger.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "An AGEP score was proposed by the EuroSCAR group based on morphology, clinical course, and histology. This scoring tool classifies patients with suspected AGEP as having definite, probable, possible, or no AGEP"
+        },
+        {
+          "src": "S2",
+          "quote": "A drug patch test can be used to identify the cause of AGEP. It is recommended that these tests are generally performed no sooner than 4 weeks after the resolution of AGEP but within 1 year after the adverse reaction. The sensitivity of patch testing for AGEP is estimated to be 50–58%."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is mainly supportive: stopping the suspected drug or treating the underlying cause, with topical steroids, fever-reducing medicines and antihistamines. In more severe cases, oral steroids may be used, and cyclosporine or biologic medicines such as secukinumab or infliximab have been reported in cases that do not respond. The main risk is from internal organ involvement rather than the skin itself.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment includes withdrawal of the offending drug and supportive care, including topical steroids, antipyretics, and antihistamines. In more severe cases, systemic steroids may be used."
+        },
+        {
+          "src": "S2",
+          "quote": "Cyclosporine is another option for severe AGEP with similar efficacy to oral corticosteroids that may be used in steroid-refractory cases or in patients with contraindications to steroid therapy. Secukinumab and infliximab have also been successfully used to treat refractory cases that are not responsive to drug discontinuation, supportive care, or steroids."
+        },
+        {
+          "src": "S2",
+          "quote": "AGEP cases accompanied by systemic symptoms tend to cause greater morbidity and mortality compared with AGEP cases with only cutaneous features."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "AGEP is estimated to occur in one to five people per million per year."
+        }
+      ],
+      "value": "1 to 5 per million per year"
+    },
+    {
+      "text": "Who it affects",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "AGEP has been reported more frequently in women, with a mean age of 56 years."
+        }
+      ],
+      "value": "More common in women"
+    },
+    {
+      "text": "How it starts",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "AGEP typically presents within 24–48 h of ingestion of the offending drug, with a median time of 24 h for antibiotics in particular."
+        }
+      ],
+      "value": "Usually within 24 to 48 hours of a drug"
+    },
+    {
+      "text": "How it ends",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The reaction usually resolves within 15 days, and the overall prognosis is good."
+        }
+      ],
+      "value": "Resolves within about 15 days"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The immune system reacts to the trigger, and certain cells release signals that attract white blood cells to the skin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Several pathways have been implicated in the pathogenesis of AGEP, all leading to increased interleukin (IL)-8 secretion and subsequent neutrophil migration and survival."
+        }
+      ]
+    },
+    {
+      "text": "The skin becomes red and swollen, usually starting in the skin folds.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is characterized by the development of edematous erythema, usually in large skin folds, followed by the eruption of multiple punctate, non-follicular, sterile pustules and subsequent typical desquamation."
+        }
+      ]
+    },
+    {
+      "text": "Many tiny, sterile pustules appear, often with fever and a high white blood cell count.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prodromal signs include fever (>38°C) and generalized malaise with leukocytosis, particularly neutrophilia, with eosinophilia in up to 30% of patients."
+        },
+        {
+          "src": "S2",
+          "quote": "AGEP is characterized by the development of edema and erythema followed by the eruption of multiple punctate, non-follicular, sterile pustules and subsequent desquamation."
+        }
+      ]
+    },
+    {
+      "text": "Once the trigger is removed, the pustules dry up and the skin peels, and the person usually recovers within a few weeks.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical course of AGEP is characterized by sudden onset followed by rapid resolution within days of discontinuation of the offending drug."
+        },
+        {
+          "src": "S2",
+          "quote": "AGEP is characterized by the development of edema and erythema followed by the eruption of multiple punctate, non-follicular, sterile pustules and subsequent desquamation. AGEP typically has a rapid onset and prompt resolution within a few weeks."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "AGEP can start at any age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Any age"
+    },
+    {
+      "text": "It is more often reported in women, with a mean age of 56 years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "AGEP has been reported more frequently in women, with a mean age of 56 years."
+        }
+      ],
+      "age": "Adults, mean age 56",
+      "title": "Adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin is the main part affected: red, swollen areas with many tiny sterile pustules, often in the skin folds and on the trunk, followed by peeling. Itching is common.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This is accompanied by an edematous erythema and a pruritic pustular eruption that favors the trunk and intertriginous areas, often sparing the mucous membranes, followed by desquamation of the affected areas."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Mucous membranes, such as the lips or inside of the mouth, are involved in about 20% of cases, usually at one site only.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mucosal involvement occurs in approximately 20% of cases. When mucosal involvement occurs, the rash is usually limited to a single site such as the lips or buccal mucosa."
+        }
+      ],
+      "part": "Mouth and lips",
+      "name": "Mucous membranes"
+    },
+    {
+      "text": "The liver can be affected, with raised liver enzymes in a hepatocellular or cholestatic pattern.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hepatic findings involve enzyme elevation in either a hepatocellular pattern (elevated aspartate aminotransferase and alanine aminotransferase to twice greater than normal) or a cholestatic pattern (elevated alkaline phosphatase and γ-glutamyl transferase)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "The kidneys can be affected, with a rise in creatinine suggesting acute kidney injury.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Renal findings may include creatinine >1.5 times baseline, suggestive of severe acute kidney injury."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "The lungs can be affected, with pleural effusions, low oxygen levels, or increased oxygen needs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pulmonary findings may include pleural effusions, hypoxemia, and increased oxygen requirements."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A drug patch test to identify the cause is recommended no sooner than 4 weeks after the rash has resolved, but within 1 year of the reaction.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A drug patch test can be used to identify the cause of AGEP. It is recommended that these tests are generally performed no sooner than 4 weeks after the resolution of AGEP but within 1 year after the adverse reaction."
+        }
+      ],
+      "organ": "Skin",
+      "test": "Patch test",
+      "who": "People with a confirmed or suspected drug-related AGEP",
+      "start": "After the rash has fully cleared",
+      "repeat": "No sooner than 4 weeks after resolution, within 1 year"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors diagnose AGEP by looking at the symptoms and examining a small skin sample under a microscope. A scoring system from the EuroSCAR group helps sort cases into definite, probable, possible, or not AGEP.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis of AGEP depends on clinical and histologic criteria. An AGEP score was proposed by the EuroSCAR group based on morphology, clinical course, and histology. This scoring tool classifies patients with suspected AGEP as having definite, probable, possible, or no AGEP (Table )."
+        }
+      ]
+    },
+    {
+      "text": "A skin biopsy typically shows pustules in the upper layers of the skin with swelling in the dermis and a mix of neutrophils and eosinophils.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Histologic features of AGEP are characterized by intracorneal, subcorneal, and/or intraepidermal pustules with papillary dermal edema and both neutrophilic and eosinophilic perivascular and interstitial infiltrate."
+        }
+      ]
+    },
+    {
+      "text": "A drug patch test can help identify the cause, but it is only positive in about 50 to 58% of cases. If patch tests are negative but suspicion remains high, intradermal or prick tests may be considered.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The sensitivity of patch testing for AGEP is estimated to be 50–58%. As such, when patch tests are negative but clinical suspicion remains high, intradermal tests or prick tests may be utilized next."
+        }
+      ]
+    },
+    {
+      "text": "Because infections can look similar, it is sensible to take a sample from a pustule for a smear, a culture, and sometimes a PCR test for viruses.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Due to the important differential diagnosis of infectious etiologies, it is always advisable to obtain the following from a pustule: direct smear, culture for gram stain, and consider culture for candida and polymerase chain reaction (PCR) for viral disease such as herpes based on clinical manifestations."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Pustular psoriasis can look very similar, with sterile, non-follicular pustules. Clues that point towards pustular psoriasis include joint problems. The skin sample can be hard to tell apart, but AGEP is more likely to show eosinophils and dead skin cells.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinically, the difference is usually very subtle and both conditions present with sterile, nonfollicular pustules. Pustular psoriasis may be associated with constitutional symptoms (malaise, fatigue, fever) and oral, ocular, bone, and/or joint involvement."
+        },
+        {
+          "src": "S2",
+          "quote": "the histopathology of AGEP is more likely to demonstrate neutrophilic and eosinophilic infiltrates and necrotic keratinocytes, as opposed to exclusively neutrophilic infiltrates in pustular psoriasis."
+        }
+      ],
+      "name": "Pustular psoriasis"
+    },
+    {
+      "text": "Drug reaction with eosinophilia and systemic symptoms (DRESS) can overlap with AGEP. DRESS usually takes longer to appear, with a lag of 4 to 8 weeks. It also involves the mouth or other mucous membranes more often (50% versus 20%) and affects other organs more often (91% versus 17%).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "DReSS is more likely to have mucosal involvement (50%) compared with AGEP (20%). DReSS is also more likely to have systemic involvement (91%) compared with AGEP (17%)."
+        },
+        {
+          "src": "S2",
+          "quote": "DReSS has a classically long lag period of 4–8 weeks."
+        }
+      ],
+      "name": "DRESS"
+    },
+    {
+      "text": "In a skin sample, AGEP shows small pockets of pus under or inside the top skin layer. These pockets are filled with a type of white blood cell called a neutrophil. In SJS/TEN, the skin cells die completely through the skin layer.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Histopathology of AGEP will show subcorneal or intraepidermal neutrophilic pustules, whereas SJS/TEN will show full thickness keratinocyte necrosis."
+        }
+      ],
+      "name": "SJS/TEN"
+    },
+    {
+      "text": "Bacterial folliculitis, cutaneous candidiasis, and herpes simplex virus can look like AGEP. Bacterial folliculitis follows the hair follicles. Candidiasis shows satellite pustules. Herpes shows blisters and pustules on a red base, and is more likely to be localized.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bacterial folliculitis is distinguished by the follicular pattern of bacterially infected pustules compared with the nonfollicular distribution of sterile pustules in AGEP."
+        },
+        {
+          "src": "S2",
+          "quote": "Cutaneous candidiasis typically presents with erythematous papules, plaques, and pustules, usually in intertriginous areas and often with skin maceration. Pustules typically develop at the margins of plaques, and satellite pustules may also develop."
+        },
+        {
+          "src": "S2",
+          "quote": "Herpetic viral infections may mimic AGEP due to the clinical presentation of vesicles and pustules on an erythematous base. However, herpes virus is more likely to be localized and herpes zoster is classically distributed in a dermatomal pattern."
+        }
+      ],
+      "name": "Infections (bacterial, fungal, viral)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Stopping the suspected drug is the main treatment. If the cause is an infection or other trigger, treating that underlying cause is important.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The mainstay of treatment for AGEP is withdrawal of the offending drug. In cases caused by infection or other triggers rather than a drug, treatment of the underlying cause is an important part of management."
+        }
+      ],
+      "name": "Withdrawal of the offending drug",
+      "use": "First-line treatment for drug-induced AGEP",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Topical steroids are used as supportive care to calm the skin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Supportive treatment may include topical steroids, antipyretics, and antihistamines."
+        }
+      ],
+      "name": "Topical steroids",
+      "use": "Supportive care for the skin",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Fever-reducing medicines (antipyretics) and antihistamines are used for symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Supportive treatment may include topical steroids, antipyretics, and antihistamines."
+        }
+      ],
+      "name": "Antipyretics and antihistamines",
+      "use": "Symptom relief",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Oral corticosteroids may be used in severe cases and have been reported to reduce hospital stay and morbidity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In severe cases, oral corticosteroids may be used and have been reported to be associated with reduction in length of hospital stay and morbidity."
+        }
+      ],
+      "name": "Oral corticosteroids",
+      "use": "Severe cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cyclosporine is a medicine that can be used for serious AGEP. It may be used when steroids do not work, or when steroids are not safe for the person. It can work as well as oral steroids.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cyclosporine is another option for severe AGEP with similar efficacy to oral corticosteroids that may be used in steroid-refractory cases or in patients with contraindications to steroid therapy."
+        },
+        {
+          "src": "S3",
+          "quote": "Most cases of AGEP clear rapidly with systemic corticosteroids, but severe or recalcitrant cases may require other systemic therapies, such as cyclosporine, and intravenous immunoglobulin."
+        }
+      ],
+      "name": "Cyclosporine",
+      "use": "Steroid-refractory severe AGEP",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Secukinumab and infliximab have been used successfully in refractory cases that do not respond to drug withdrawal, supportive care, or steroids.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Secukinumab and infliximab have also been successfully used to treat refractory cases that are not responsive to drug discontinuation, supportive care, or steroids."
+        },
+        {
+          "src": "S2",
+          "quote": "Due to the immunologic nature of AGEP, it is likely that other biologic medications targeting the aforementioned IL pathways can be utilized; however, further study is needed to determine the necessity, safety, dosing, and outcomes."
+        }
+      ],
+      "name": "Secukinumab and infliximab",
+      "use": "Refractory cases",
+      "watch": "Further study is needed to determine necessity, safety, dosing, and outcomes.",
+      "standing": "In use"
+    },
+    {
+      "text": "Topical emollients are recommended during the healing phase when the skin is peeling.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The healing process is characterized by cutaneous desquamation, for which topical emollients are recommended."
+        }
+      ],
+      "name": "Topical emollients",
+      "use": "Healing phase",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "AGEP is not inherited in a simple way. It is thought to involve several genes and environmental factors. Changes in the IL-36RN gene have been found more often in some patients with AGEP and pustular psoriasis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial, Not applicable."
+        },
+        {
+          "src": "S2",
+          "quote": "Mutations in the IL-36RN gene, which encodes the IL-36 receptor antagonist, have been reported to be more common in some patients diagnosed with both AGEP and pustular psoriasis than in unaffected individuals."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "AGEP can come back if the person is given the same medicine or exposed to the same trigger again.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is important to note that AGEP can recur after reintroduction of the causative drug or trigger."
+        }
+      ],
+      "title": "Avoiding the trigger"
+    },
+    {
+      "text": "In rare cases with multi-organ involvement, long-term complications such as kidney damage have been reported, though these are atypical and may resolve with the use of systemic corticosteroids.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "AGEP may, rarely, be followed by long-term complications in the event of multiorgan involvement, such as kidney damage, but this is rare and atypical and may resolve with the use of systemic corticosteroids."
+        }
+      ],
+      "title": "Long-term outlook"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Are systemic steroids effective?",
+      "a": {
+        "text": "Some sources report that oral corticosteroids are associated with reduced hospital stay and morbidity in severe cases.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "In severe cases, oral corticosteroids may be used and have been reported to be associated with reduction in length of hospital stay and morbidity."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources note that there is no strong evidence that topical or systemic corticosteroids are effective, and their use is empirical and not supported by randomized trials.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Despite the lack of strong data supporting the effectiveness of topical or systemic corticosteroids in this drug reaction, they are widely used."
+          },
+          {
+            "src": "S8",
+            "quote": "In very extensive rashes, the intake of systemic steroids for a short time can be discussed, although there is no evidence that they reduce disease duration: their use is empirical and not supported by any randomized study."
+          }
+        ]
+      }
+    },
+    {
+      "q": "How common is haemodynamic instability?",
+      "a": {
+        "text": "In one study from a specialist hospital, about 22% of patients admitted with AGEP had unstable blood pressure or circulation.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Approximately 22% of patients presenting with AGEP to a tertiary referral center had haemodynamic instability."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources describe systemic involvement, including renal, hepatic, and pulmonary, as rare, and note that haemodynamic instability is rarely reported in the literature.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "AGEP with haemodynamic instability has rarely been described in the literature"
+          },
+          {
+            "src": "S6",
+            "quote": "AGEP is associated with fever and leucocytosis, however systemic involvement, including renal, hepatic, and pulmonary, is rare."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Which drug or trigger is most likely to have caused this?",
+        "Do we need a skin biopsy to confirm the diagnosis?",
+        "What tests should we do to check for infection or organ involvement?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What symptoms should we watch for that mean we need to go back to hospital?",
+        "How long should the treatment continue, and how will we know it is working?",
+        "Are there any medicines we should avoid while recovering?"
+      ]
+    },
+    {
+      "when": "After recovery",
+      "qs": [
+        "Should we do a patch test to confirm the cause, and when is the best time?",
+        "How do we make sure the suspected drug is recorded so it is not given again?",
+        "What should we do if a similar rash appears in the future?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of AGEP is not fully understood, and it is not yet known which people are at higher risk of developing it.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The physiopathology of AGEP remains unclear, but an involvement of innate and acquired immune cells together with resident cells (keratinocytes), which recruit and activate neutrophils via production of cytokines/chemokines such as IL-17, IL-36, granulocyte-macrophage colony-stimulating factor (GM-CSF), tumor necrosis factor alpha (TNFα) and chemokine (C-X-C motif) ligand 8 (CXCL8)/IL-8, has been postulated."
+        },
+        {
+          "src": "S8",
+          "quote": "Recent research has improved our understanding of the pathophysiology of the disease but so far no markers have been identified that can predict which patients will develop the disease."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear whether changes in the IL-36RN gene lead to AGEP or to a related condition such as drug-induced generalized pustular psoriasis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "However, it is still unclear if mutations in IL-36RN lead to AGEP or, rather, to a drug-induced generalized pustular psoriasis (GPP), as it is described in some cases."
+        }
+      ]
+    },
+    {
+      "text": "There are no published randomised trials for topical or systemic treatment of AGEP.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "There are currently no published randomized trials for a topical or systemic therapy for AGEP."
+        }
+      ]
+    }
+  ]
+}

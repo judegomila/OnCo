@@ -1,0 +1,606 @@
+{
+  "orpha": "171700",
+  "slug": "diffuse-panbronchiolitis",
+  "name": "Diffuse panbronchiolitis",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:171700",
+      "url": "https://www.orpha.net/en/disease/detail/171700",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Weinberger 2019: Diffuse panbronchiolitis: A progressive fatal lung disease that is curable with azithromycin, but only if diagnosed!",
+      "url": "https://doi.org/10.1002/ppul.24226",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "He 2020: Diffuse panbronchiolitis: A case report from a Chinese consanguineous marriage family and literature review",
+      "url": "https://doi.org/10.1177/1479973120961847",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Kadota 2003: Long-term efficacy and safety of clarithromycin treatment in patients with diffuse panbronchiolitis",
+      "url": "https://doi.org/10.1016/s0954-6111(03)00042-8",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Tamaoki 1992: Effect of indomethacin on bronchorrhea in patients with chronic bronchitis, diffuse panbronchiolitis, or bronchiectasis",
+      "url": "https://doi.org/10.1164/ajrccm/145.3.548",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Kobayashi 1995: [Study on azithromycin in treatment of diffuse panbronchiolitis]",
+      "url": "https://doi.org/10.11150/kansenshogakuzasshi1970.69.711",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "Tamaoki 1994: Effect of long term treatment with oxitropium bromide on airway secretion in chronic bronchitis and diffuse panbronchiolitis",
+      "url": "https://doi.org/10.1136/thx.49.6.545",
+      "kind": "study"
+    },
+    "S9": {
+      "label": "Yamamoto 1990: [Long-term therapeutic effects of erythromycin and newquinolone antibacterial agents on diffuse panbronchiolitis]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2273658/",
+      "kind": "study"
+    },
+    "S10": {
+      "label": "She 2007: Association of HLA genes with diffuse panbronchiolitis in Chinese patients",
+      "url": "https://doi.org/10.1016/j.resp.2007.01.018",
+      "kind": "study"
+    },
+    "S11": {
+      "label": "Burioka 1998: Clinical efficacy of the FLUTTER device for airway mucus clearance in patients with diffuse panbronchiolitis",
+      "url": "https://doi.org/10.1111/j.1440-1843.1998.tb00118.x",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Kurashima 1995: Effect of thromboxane A2 synthetase inhibitor, OKY-046, on sputum in chronic bronchitis and diffuse panbronchiolitis",
+      "url": "https://doi.org/10.1183/09031936.95.08101705",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Sato 1991: Long-term effects of ofloxacin on clinical courses in patients with diffuse panbronchiolitis",
+      "url": "https://doi.org/10.1159/000238907",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Diffuse panbronchiolitis is a rare, progressive lung disease that causes chronic inflammation of the small airways. It is strongly linked to certain genes and often begins with long-standing sinusitis before lung symptoms appear.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Diffuse panbronchiolitis (DPB) is a rare progressive and eventually fatal pulmonary disease first identified in Japan and initially seen predominantly in Southeast Asia."
+      },
+      {
+        "src": "S3",
+        "quote": "Diffuse panbronchiolitis (DPB) is a chronic diffuse airway inflammatory disease, which is strongly associated with the class I human leukocyte antigen (HLA) alleles."
+      },
+      {
+        "src": "S2",
+        "quote": "Review of 181 case reports from previous publications found patients with DPB commonly had their pulmonary symptoms preceded by rhinosinusitis, frequently by many years."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Diffuse panbronchiolitis is a chronic inflammatory condition of the respiratory bronchioles. It is a complex genetic disease that predominantly affects East Asian populations, though cases have been reported in all ethnic groups. The disease is characterized by chronic cough, sputum production, and exertional dyspnea, usually accompanied by chronic sinusitis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diffuse panbronchiolitis (DPB) is a distinctive chronic progressive pulmonary disease with unknown pathogenesis and characterized by chronic inflammation in respiratory bronchioles and sinobronchial infection."
+        },
+        {
+          "src": "S3",
+          "quote": "It is a rare complex genetic disease that mainly affects East Asians and is strongly associated with the class I human leukocyte antigen (HLA)-B54 in Japanese and HLA-A11 in Koreans."
+        },
+        {
+          "src": "S2",
+          "quote": "The review further identified DPB in all ethnic groups and multiple areas outside of Southeast Asia."
+        },
+        {
+          "src": "S3",
+          "quote": "DPB is a progressive inflammatory airway disease characterized clinically by a chronic cough, sputum, exertional dyspnea and chronic sinusitis, radiologically by diffuse small nodules, and histologically by chronic inflammatory lesions around respiratory bronchioles."
+        }
+      ]
+    },
+    {
+      "text": "The disease is strongly associated with specific human leukocyte antigen (HLA) genes, particularly HLA-B54 and HLA-A11. It is generally considered to involve a combination of genetic, immune, environmental, and infectious factors. Some patients may also develop complications such as Pseudomonas aeruginosa infection.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "DPB is strongly associated with an HLA class I gene. Studies have shown that DPB is closely related to HLA-A11 and HLA-B54."
+        },
+        {
+          "src": "S3",
+          "quote": "With the development of a series of molecular genes and immunological studies, it is generally considered that DPB is a disease involving a variety of factors, including genetic, immune abnormalities, environmental and infectious factors."
+        },
+        {
+          "src": "S3",
+          "quote": "DPB is often complicated with Pseudomonas aeruginosa, Haemophilus influenzae, Klebsiella pneumoniae and other infections."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 / 1 000 000"
+    },
+    {
+      "text": "Association with sinusitis",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "More than 80% of the patients have chronic sinusitis, which usually precedes the lower respiratory tract symptoms by years."
+        }
+      ],
+      "value": "Over 80%"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "value": "Adult"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Genes, especially certain HLA genes, can make a person more likely to develop DPB.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "DPB is strongly associated with an HLA class I gene. Studies have shown that DPB is closely related to HLA-A11 and HLA-B54."
+        }
+      ]
+    },
+    {
+      "text": "Chronic sinusitis is present in more than 80% of patients and usually precedes lower respiratory tract symptoms by years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "More than 80% of the patients have chronic sinusitis, which usually precedes the lower respiratory tract symptoms by years."
+        }
+      ]
+    },
+    {
+      "text": "Inflammation spreads to the small airways in the lungs, causing chronic cough, sputum, and difficulty breathing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "DPB is a progressive inflammatory airway disease characterized clinically by a chronic cough, sputum, exertional dyspnea and chronic sinusitis, radiologically by diffuse small nodules, and histologically by chronic inflammatory lesions around respiratory bronchioles."
+        }
+      ]
+    },
+    {
+      "text": "Without treatment, the airways become damaged and widened (bronchiectasis), leading to respiratory failure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "If left untreated, DPB will progress to bronchiectasis, respiratory failure, and eventually death."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Sinusitis often precedes lung symptoms by years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "More than 80% of the patients have chronic sinusitis, which usually precedes the lower respiratory tract symptoms by years."
+        }
+      ],
+      "age": "",
+      "title": "Sinusitis precedes lung symptoms"
+    },
+    {
+      "text": "Adolescence: Symptoms may start, including chronic sinusitis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "They all got sick from adolescence and suffered from chronic sinusitis for many years."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Symptoms start"
+    },
+    {
+      "text": "Adulthood: Diagnosis is most commonly made in adults, though 13% of cases are diagnosed in children.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although diagnosis was most commonly made in adults, 13% of the diagnoses were made in children and nine of the adult cases described onset in childhood."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Diagnosis"
+    }
+  ],
+  "body": [
+    {
+      "text": "Chronic inflammation of the small airways causes cough, sputum, and difficulty breathing. Imaging shows diffuse small nodules.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "DPB is a progressive inflammatory airway disease characterized clinically by a chronic cough, sputum, exertional dyspnea and chronic sinusitis, radiologically by diffuse small nodules, and histologically by chronic inflammatory lesions around respiratory bronchioles."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Airway inflammation"
+    },
+    {
+      "text": "Chronic sinusitis is a common feature, often preceding lung symptoms by many years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "More than 80% of the patients have chronic sinusitis, which usually precedes the lower respiratory tract symptoms by years."
+        }
+      ],
+      "part": "Sinuses",
+      "name": "Chronic sinusitis"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on clinical criteria, including persistent cough, sputum, and dyspnea, a history of chronic sinusitis, and characteristic findings on chest imaging such as centrilobular micronodules.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnostic criteria are: (i) persistent cough, sputum and exertional dyspnea; (ii) a history of, or current chronic sinusitis; (iii) bilateral diffuse small nodular shadows on a plain chest X-ray or centrilobular micronodules on chest CT."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often misdiagnosed or missed, leading to delays in treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Because of misdiagnosis or missed diagnosis, they all missed the opportunity of early treatment, leading to further aggravation of their condition."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "DPB and asthma both block the airways. This makes it hard to tell them apart when a person has both.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "DPB and asthma are obstructive airway diseases, which are difficult to make a clear diagnosis when they co-exist."
+        }
+      ],
+      "name": "Asthma"
+    },
+    {
+      "text": "One patient was told they had chronic bronchitis for many years before being correctly diagnosed with DPB.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Before being diagnosed with DPB, case 1 had been misdiagnosed with chronic bronchitis for many years, while case 2 had been only diagnosed with bronchial asthma for many years."
+        }
+      ],
+      "name": "Chronic bronchitis"
+    },
+    {
+      "text": "DPB and bronchiectasis are closely linked. DPB can happen at the same time as bronchiectasis, or it can lead to bronchiectasis in later stages.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "DPB has a very well-established relationship with bronchiectasis. DPB can occur simultaneously with bronchiectasis or progress to bronchiectasis in its advanced stage."
+        }
+      ],
+      "name": "Bronchiectasis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "In one hospital stay, a patient was given azithromycin, 500 mg a day, and their breathing symptoms clearly improved. In a study, 60 patients were given azithromycin, 250 mg, twice a week for about 3 months. In 52 of them, the treatment worked in 84.6% of cases (44 out of 52).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In this hospitalization, we treated the patient with azithromycin (500 mg per day), and the respiratory symptoms of the patient were obviously improved."
+        },
+        {
+          "src": "S7",
+          "quote": "AZM, 250 mg, was intermittently administered to a total of 60 patients twice a weeks, for 3 months as a rule, and its efficacy was clinically evaluated in 52 patients and the safety in 55. The rate of efficacy was 84.6% (44/52)."
+        }
+      ],
+      "name": "Azithromycin",
+      "use": "Treatment of DPB",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In most patients, lung function improved within 6 months. The amount of air they could breathe out in one second went up from an average of 1.74 litres to 2.31 litres.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pulmonary function improved in most of the patients within 6 months: the forced expiratory volume in one second showed a maximal increase from a mean (SE) value of 1.74 (0.12) l at baseline to 2.31 (0.22) l at 6 months (P < 0.01) and the volume (l) of forced vital capacity also showed a maximal increase within 6 months."
+        }
+      ],
+      "name": "Clarithromycin",
+      "use": "Treatment of DPB",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Patients given erythromycin had better breathing when active, better chest X-rays, better blood gas results, lower ESR, lower cold coagulation titer, and less sputum, compared with patients given a newer type of antibiotic.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Patients treated with erythromycin showed significant improvement of dyspnea on exertion, findings of chest X-ray, data on blood gas analysis, rate of ESR, titer of cold coagulation and amount of sputum, compared with patients treated with the newquinolone antibacterial agent."
+        }
+      ],
+      "name": "Erythromycin",
+      "use": "Treatment of DPB",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Corticosteroids, such as prednisone, may be used to relieve dyspnea in patients who do not respond fully to macrolide therapy. However, long-term use can increase the risk of infections, including tuberculosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Corticosteroid can quickly relieve the dyspnea symptoms and accelerate the absorption of chronic airway inflammation. It is mainly suitable for those who still have obvious dyspnea after treatment with macrolides, or patients with slow absorption of small pulmonary nodules."
+        },
+        {
+          "src": "S3",
+          "quote": "However, long-term use of corticosteroids has a progressive destructive effect on human immune function, reducing the autoimmune defense mechanism and increasing the risk of various infectious diseases, especially tuberculosis infection."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Relief of dyspnea",
+      "watch": "Long-term use increases the risk of infections, including tuberculosis.",
+      "standing": "In use"
+    },
+    {
+      "text": "Patients who breathed in 2 ml of indomethacin, 1.2 micrograms per ml, three times a day for 14 days produced less sputum. It fell from 189 grams a day to 95 grams a day.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Patients who inhaled 2 ml of indomethacin (1.2 micrograms/ml) three times a day for 14 days showed a decrease in the amount of sputum, from 189 +/- 19 to 95 +/- 21 g/day (p less than 0.001) and an increase in the solid component of sputum without alterations in parameters of systemic inflammatory responses."
+        }
+      ],
+      "name": "Indomethacin",
+      "use": "Reduction of sputum",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Oxitropium bromide improved the amount of air breathed out in one second and reduced sputum from an average of 61 grams a day to 42 grams a day. A placebo had no effect.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Oxitropium bromide increased FEV1 and decreased the mean (SE) sputum production from 61(4) to 42(3) g/day after treatment, whereas placebo had no effect."
+        }
+      ],
+      "name": "Oxitropium bromide",
+      "use": "Improvement of airflow and reduction of sputum",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "The FLUTTER device was found to be effective at clearing mucus from the airways.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "We conclude that the use of FLUTTER is effective in clearing mucus from the airways."
+        }
+      ],
+      "name": "FLUTTER device",
+      "use": "Mucus clearance",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Patients given OKY-046 had a 22% drop in sputum volume after 1 month and a 39% drop after 3 months.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Patients treated with OKY-046 showed a significant decrease (22%) in sputum volume after 1 month, and a 39% decrease after 3 months."
+        }
+      ],
+      "name": "OKY-046",
+      "use": "Reduction of sputum",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Lung function tests, including vital capacity and oxygen levels, improved significantly with ofloxacin. Acute flare-ups and hospital stays also became less common and shorter.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Pulmonary function tests including percent vital capacity, arterial oxygen tension and arterial-alveolar oxygen tension difference significantly improved with OFX. In addition, the incidence of acute exacerbation and the duration of hospitalization were reduced."
+        }
+      ],
+      "name": "Ofloxacin",
+      "use": "Management of chronic respiratory infections",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Long-term azithromycin is used to treat diffuse panbronchiolitis. In a study of 60 patients, the rate of efficacy was 84.6%, and adverse reactions were observed in 4 of the 55 patients.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In the treatment of diffuse panbronchiolitis, azithromycin (AZM), a new macrolide antibiotic with 15-membered lactone ring, was studied for its efficacy and safety."
+        },
+        {
+          "src": "S7",
+          "quote": "AZM, 250 mg, was intermittently administered to a total of 60 patients twice a weeks, for 3 months as a rule, and its efficacy was clinically evaluated in 52 patients and the safety in 55."
+        },
+        {
+          "src": "S7",
+          "quote": "The rate of efficacy was 84.6% (44/52)."
+        },
+        {
+          "src": "S7",
+          "quote": "Adverse reactions were observed in 4 of the 55 patients (7.3%), 1 patient each with rash, itching, diarrhea, and a gastric symptom (heavy feeling in the stomach)."
+        }
+      ],
+      "name": "Long-term azithromycin",
+      "use": "to treat diffuse panbronchiolitis",
+      "watch": "adverse reactions include rash, itching, diarrhea, and a gastric symptom",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "DPB is a rare, complex genetic disease that mainly affects East Asians. It is strongly linked to HLA-B54 in Japanese people and HLA-A11 in Korean people. There are also a few reports of families where more than one person has DPB.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is a rare complex genetic disease that mainly affects East Asians and is strongly associated with the class I human leukocyte antigen (HLA)-B54 in Japanese and HLA-A11 in Koreans."
+        },
+        {
+          "src": "S3",
+          "quote": "Similarly, there are few reports of DPB family clustering."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    },
+    {
+      "text": "DPB is strongly linked to certain HLA genes, such as HLA-B54 and HLA-A11. Some people with DPB do not have these particular genes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "DPB is strongly associated with an HLA class I gene. Studies have shown that DPB is closely related to HLA-A11 and HLA-B54."
+        },
+        {
+          "src": "S3",
+          "quote": "However, the two sisters with DPB were both negative for HLA-A11 and HLA-B54, but positive for HLA-A24 and HLA-B13."
+        }
+      ],
+      "q": "What genes are involved?"
+    },
+    {
+      "text": "Marriage between close relatives may raise the risk of DPB. However, this link is not fully understood and needs more research.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We suspect that the two sisters' disease susceptibility may be caused by their parents' consanguineous marriage."
+        },
+        {
+          "src": "S3",
+          "quote": "The influence of consanguineous marriage on this disease remains to be further studied."
+        }
+      ],
+      "q": "Does family history matter?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some patients may experience complications such as infections.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "DPB is often complicated with Pseudomonas aeruginosa, Haemophilus influenzae, Klebsiella pneumoniae and other infections."
+        }
+      ],
+      "title": "Complications"
+    },
+    {
+      "text": "Early diagnosis and treatment are crucial for improving outcomes and preventing the progression of the disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is a treatable disease if detected early and treated correctly."
+        }
+      ],
+      "title": "Importance of early treatment"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Which HLA genes are most strongly associated with DPB?",
+      "a": {
+        "text": "In Japanese and Korean people, two immune system markers, HLA-B54 and HLA-A11, are strongly linked to DPB.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "It is a rare complex genetic disease that mainly affects East Asians and is strongly associated with the class I human leukocyte antigen (HLA)-B54 in Japanese and HLA-A11 in Koreans."
+          }
+        ]
+      },
+      "b": {
+        "text": "In Chinese patients, the HLA-A2 marker was less common in people with DPB than in healthy controls. This suggests a negative link. The HLA-B markers did not show a significant effect.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "The most marked difference between the patients and the controls was the decreased frequency of HLA-A2 (p=0.001, OR=0.12), which showed a negative association with the disease; however, there was no significant contribution of HLA-B loci."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What are the specific criteria that led to my diagnosis of DPB?",
+        "How will my condition be monitored over time?",
+        "What are the signs that my condition is worsening?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the potential side effects of my medication?",
+        "How long will I need to take my medication?",
+        "What should I do if I experience side effects?"
+      ]
+    },
+    {
+      "when": "For family planning",
+      "qs": [
+        "Is there a genetic test for DPB?",
+        "What is the risk of my children developing DPB?",
+        "Should my family members be tested for HLA genes?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of DPB is still unclear. It is thought to involve a mix of genetic, immune, environmental, and infectious factors.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "With the development of a series of molecular genes and immunological studies, it is generally considered that DPB is a disease involving a variety of factors, including genetic, immune abnormalities, environmental and infectious factors."
+        }
+      ]
+    },
+    {
+      "text": "The effect of marriage between close relatives on the risk of DPB is not fully understood and needs more research.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The influence of consanguineous marriage on this disease remains to be further studied."
+        }
+      ]
+    },
+    {
+      "text": "The best length of time for macrolide treatment in DPB is not clearly defined.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The two sisters was treated with azithromycin for 2 years but showed no signs of recovery. The duration of treatment remains unclear."
+        }
+      ]
+    }
+  ]
+}

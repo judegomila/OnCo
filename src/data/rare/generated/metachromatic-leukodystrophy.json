@@ -1,0 +1,519 @@
+{
+  "orpha": "512",
+  "slug": "metachromatic-leukodystrophy",
+  "name": "Metachromatic leukodystrophy",
+  "synonyms": [
+    "Arylsulfatase A deficiency",
+    "MLD"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:512",
+      "url": "https://www.orpha.net/en/disease/detail/512",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Laugwitz 2024: Newborn screening in metachromatic leukodystrophy - European consensus-based recommendations on clinical management",
+      "url": "https://doi.org/10.1016/j.ejpn.2024.03.003",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Adang 2024: Consensus guidelines for the monitoring and management of metachromatic leukodystrophy in the United States",
+      "url": "https://doi.org/10.1016/j.jcyt.2024.03.487",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Laugwitz 2026: European expert recommendations for comprehensive pre-treatment, treatment-phase and post-treatment care of patients with metachromatic leukodystrophy treated with autologous haematopoietic stem and progenitor cell gene therapy",
+      "url": "https://doi.org/10.1016/j.ejpn.2026.06.004",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Fumagalli 2026: Timely diagnosis of early-onset forms of metachromatic leukodystrophy: an Italian consensus study",
+      "url": "https://doi.org/10.1186/s13052-026-02329-z",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Laugwitz 2026: Clinical management of metachromatic leukodystrophy cases identified in the German and Austrian Newborn screening pilots",
+      "url": "https://doi.org/10.1186/s13023-026-04620-y",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Shaimardanova 2020: Metachromatic Leukodystrophy: Diagnosis, Modeling, and Treatment Approaches",
+      "url": "https://doi.org/10.3389/fmed.2020.576221",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Beerepoot 2019: Peripheral neuropathy in metachromatic leukodystrophy: current status and future perspective",
+      "url": "https://doi.org/10.1186/s13023-019-1220-4",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Armstrong 2023: A systematic review of clinical effectiveness and safety for historical and current treatment options for metachromatic leukodystrophy in children, including atidarsagene autotemcel",
+      "url": "https://doi.org/10.1186/s13023-023-02814-2",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Asbreuk 2025: Metachromatic Leukodystrophy: New Therapy Advancements and Emerging Research Directions",
+      "url": "https://doi.org/10.1212/wnl.0000000000213817",
+      "kind": "review"
+    },
+    "S21": {
+      "label": "Fumagalli 2022: Lentiviral haematopoietic stem-cell gene therapy for early-onset metachromatic leukodystrophy: long-term results from a non-randomised, open-label, phase 1/2 trial and expanded access",
+      "url": "https://doi.org/10.1016/s0140-6736(21)02017-1",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Boucher 2015: Long-term outcomes after allogeneic hematopoietic stem cell transplantation for metachromatic leukodystrophy: the largest single-institution cohort report",
+      "url": "https://doi.org/10.1186/s13023-015-0313-y",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Harrington 2019: Insights into the natural history of metachromatic leukodystrophy from interviews with caregivers",
+      "url": "https://doi.org/10.1186/s13023-019-1060-2",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Solders 2014: Hematopoietic SCT: a useful treatment for late metachromatic leukodystrophy",
+      "url": "https://doi.org/10.1038/bmt.2014.93",
+      "kind": "study"
+    },
+    "S40": {
+      "label": "FDA label: LENMELDY",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b3e307a7-561b-43b6-a784-9cb1dcfc5196",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Metachromatic leukodystrophy is a rare inherited disorder that damages the protective coating of nerves in the brain and body. It causes a gradual loss of movement, thinking, and other skills. It is caused by a missing enzyme that lets harmful substances build up.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Metachromatic leukodystrophy (MLD) is a rare autosomal recessive lysosomal storage disorder resulting from arylsulfatase A enzyme deficiency, leading to toxic sulfatide accumulation. As a result affected individuals exhibit progressive neurodegeneration."
+      },
+      {
+        "src": "S10",
+        "quote": "Metachromatic leukodystrophy is a lysosomal storage disease, which is characterized by damage of the myelin sheath that covers most of nerve fibers of the central and peripheral nervous systems."
+      },
+      {
+        "src": "S17",
+        "quote": "MLD is characterized by demyelination and neurodegeneration of the central and peripheral nervous system, manifesting as progressive motor and cognitive defects in affected individuals."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Metachromatic leukodystrophy is a rare, inherited lysosomal storage disorder. It is caused by a lack of the enzyme arylsulfatase A, which leads to a build-up of harmful substances called sulfatides. This build-up damages the myelin sheath, the protective coating around nerve fibres in the brain, spinal cord, and peripheral nerves. The damage causes a progressive loss of nerve function, leading to a decline in movement, thinking, and other abilities.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Metachromatic leukodystrophy (MLD) is a rare autosomal recessive lysosomal storage disorder resulting from arylsulfatase A enzyme deficiency, leading to toxic sulfatide accumulation. As a result affected individuals exhibit progressive neurodegeneration."
+        },
+        {
+          "src": "S10",
+          "quote": "Metachromatic leukodystrophy is a lysosomal storage disease, which is characterized by damage of the myelin sheath that covers most of nerve fibers of the central and peripheral nervous systems."
+        },
+        {
+          "src": "S17",
+          "quote": "MLD is characterized by demyelination and neurodegeneration of the central and peripheral nervous system, manifesting as progressive motor and cognitive defects in affected individuals."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern. The severity of the disease is linked to how much of the enzyme is still working, which depends on the specific genetic changes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S10",
+          "quote": "The severity of clinical course in metachromatic leukodystrophy is determined by the residual ARSA activity, depending on the type of mutation."
+        }
+      ]
+    },
+    {
+      "text": "The disease is classified into different forms based on when symptoms first appear: late-infantile, early-juvenile, late-juvenile, and adult. The earlier the symptoms start, the faster the condition tends to progress. In the late-infantile form, symptoms usually begin in the first two years of life.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Traditionally, MLD has been classified according to age at onset (late-infantile, early-juvenile and late-juvenile, and adult MLD), with earlier forms leading to more rapid neurologic decline."
+        },
+        {
+          "src": "S28",
+          "quote": "Patients with late-infantile MLD had a mean age of 1.5 years at symptom onset and 2.6 years at diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis involves a combination of genetic and biochemical tests. Newborn screening is becoming available in some areas and can identify babies with the condition before they show any symptoms, which is important for starting treatment early.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis should include both genetic and biochemical testing"
+        },
+        {
+          "src": "S8",
+          "quote": "NBS technique for MLD in dried blood spots has recently been demonstrated to be robust and highly accurate."
+        },
+        {
+          "src": "S8",
+          "quote": "NBS enables reliable early identification of MLD and support streamlined care pathways leading to timely intervention."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        }
+      ],
+      "value": "Infancy to adulthood"
+    },
+    {
+      "text": "What it affects",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "damage of the myelin sheath that covers most of nerve fibers of the central and peripheral nervous systems"
+        }
+      ],
+      "value": "Nerve coating (myelin)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child gets the disease when they inherit two faulty copies of the ARSA gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S3",
+          "quote": "Metachromatic leukodystrophy (MLD) is a fatal, progressive neurodegenerative disorder caused by biallelic pathogenic mutations in the ARSA (Arylsulfatase A) gene."
+        }
+      ]
+    },
+    {
+      "text": "The body cannot make enough of the arylsulfatase A enzyme.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "resulting from arylsulfatase A enzyme deficiency"
+        }
+      ]
+    },
+    {
+      "text": "Harmful substances called sulfatides build up in the body's tissues.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "leading to toxic sulfatide accumulation"
+        }
+      ]
+    },
+    {
+      "text": "This build-up damages the myelin sheath, the protective coating around nerve fibres.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Metachromatic leukodystrophy is a lysosomal storage disease, which is characterized by damage of the myelin sheath that covers most of nerve fibers of the central and peripheral nervous systems."
+        },
+        {
+          "src": "S2",
+          "quote": "Metachromatic leukodystrophy (MLD) is a rare autosomal recessive lysosomal storage disorder resulting from arylsulfatase A enzyme deficiency, leading to toxic sulfatide accumulation."
+        }
+      ]
+    },
+    {
+      "text": "As the nerves are damaged, the child gradually loses movement, thinking, and other skills.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As a result affected individuals exhibit progressive neurodegeneration."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the adult form, symptoms start in adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adult form"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain and spinal cord are affected by damage to the myelin sheath, which can lead to problems with movement and thinking.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "damage of the myelin sheath that covers most of nerve fibers of the central and peripheral nervous systems"
+        },
+        {
+          "src": "S17",
+          "quote": "MLD is characterized by demyelination and neurodegeneration of the central and peripheral nervous system, manifesting as progressive motor and cognitive defects in affected individuals."
+        }
+      ],
+      "part": "Brain and spinal cord",
+      "name": "Central nervous system"
+    },
+    {
+      "text": "The nerves outside the brain and spinal cord are also affected. This can cause pain, foot deformities, and problems with the bladder.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "in our experience peripheral neuropathy causes significant morbidity due to neuropathic pain, foot deformities and neurogenic bladder disturbances."
+        }
+      ],
+      "part": "Peripheral nerves",
+      "name": "Peripheral nervous system"
+    },
+    {
+      "text": "The eyes and ears can be affected, leading to problems with vision and hearing.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Frequent (79-30%). Visual impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes and ears",
+      "name": "Senses"
+    }
+  ],
+  "checks": [
+    {
+      "text": "After gene therapy, children need regular check-ups to monitor their health and the treatment's effects. This includes neurological and developmental assessments, imaging, and laboratory tests.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Post-treatment guidance outlines a structured long-term follow-up programme, including neurological, developmental, imaging, and laboratory surveillance."
+        }
+      ],
+      "organ": "Whole body",
+      "test": "Neurological and developmental assessments, imaging, and laboratory tests",
+      "who": "Children treated with gene therapy",
+      "start": "After treatment",
+      "repeat": "Long-term"
+    },
+    {
+      "text": "Children who are being monitored for the disease need regular check-ups to see if symptoms are starting. This helps to decide if and when treatment should begin.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Two infants predicted to develop late-onset MLD entered structured surveillance for treatment with HSCT and have remained clinically asymptomatic for CNS signs of disease."
+        },
+        {
+          "src": "S8",
+          "quote": "clinical assessment and management guiding early treatment and surveillance at the qualified treatment center (QTC) in Tübingen."
+        }
+      ],
+      "organ": "Whole body",
+      "test": "Clinical assessment and management",
+      "who": "Children with MLD who are not yet being treated",
+      "start": "After diagnosis",
+      "repeat": "Structured surveillance"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors use both genetic and biochemical tests to make a diagnosis. Genetic tests look for changes in the ARSA gene. Biochemical tests measure how well the arylsulfatase A enzyme is working.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis should include both genetic and biochemical testing"
+        },
+        {
+          "src": "S3",
+          "quote": "Metachromatic leukodystrophy (MLD) is a fatal, progressive neurodegenerative disorder caused by biallelic pathogenic mutations in the ARSA (Arylsulfatase A) gene."
+        },
+        {
+          "src": "S8",
+          "quote": "a three-tier algorithm integrating sulfatide quantification, arylsulfatase A (ARSA) activity measurement, and ARSA sequencing."
+        }
+      ]
+    },
+    {
+      "text": "Newborn screening can identify babies with the condition before they show any symptoms. This is done by testing a small blood sample from the baby.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "NBS technique for MLD in dried blood spots has recently been demonstrated to be robust and highly accurate."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be hard to diagnose because its early signs can look like other neurological or metabolic disorders. A team of specialists is often needed to make the correct diagnosis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "early MLD may resemble many neurodegenerative and neurometabolic disorders. Therefore, accurate diagnosis requires a multidisciplinary approach including clinical evaluation, MRI, neurophysiological assessment, biochemical testing, and genetic analysis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Metachromatic leukodystrophy can be mistaken for other neurological or metabolic disorders, especially in its early stages. A combination of tests, including genetic and biochemical testing, is needed to tell them apart.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "early MLD may resemble many neurodegenerative and neurometabolic disorders. Therefore, accurate diagnosis requires a multidisciplinary approach including clinical evaluation, MRI, neurophysiological assessment, biochemical testing, and genetic analysis."
+        }
+      ],
+      "name": "Other neurological or metabolic disorders"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Atidarsagene autotemcel (LENMELDY) is a gene therapy for children with early-onset metachromatic leukodystrophy. It works by taking the child's own stem cells, giving them a working copy of the ARSA gene, and putting them back into the body. These cells then make the missing enzyme.",
+      "evidence": [
+        {
+          "src": "S40",
+          "quote": "LENMELDY is indicated for the treatment of children with pre-symptomatic late infantile (PSLI), pre-symptomatic early juvenile (PSEJ) or early symptomatic early juvenile (ESEJ) metachromatic leukodystrophy (MLD)."
+        },
+        {
+          "src": "S21",
+          "quote": "arsa-cel, a gene therapy containing an autologous haematopoietic stem and progenitor cell (HSPC) population transduced ex vivo with a lentiviral vector encoding human arylsulfatase A (ARSA) cDNA"
+        },
+        {
+          "src": "S40",
+          "quote": "5 WARNINGS AND PRECAUTIONS Thrombosis and Thromboembolic Events : Evaluate the risk factors for thrombosis prior to and after LENMEDLY infusion. Consider prophylaxis with anti-thrombotic agents prior to treatment with LENMELDY. ( 5.1 ) Encephalitis : Monitor children for signs or symptoms of encephalitis after treatment with LENMELDY. ( 5.2 ) Serious Infection : Monitor children for serious infection after myeloablative conditioning and LENMELDY infusion. ( 5.3 )"
+        },
+        {
+          "src": "S40",
+          "quote": "Risk of Insertional Oncogenesis: Monitor children for hematologic malignancies annually after treatment with LENMELDY. ( 5.7 )"
+        }
+      ],
+      "name": "Atidarsagene autotemcel (LENMELDY)",
+      "use": "Early-onset MLD",
+      "watch": "The treatment can cause serious side effects, including blood clots, brain inflammation, and serious infections. It also carries a risk of causing cancer later in life.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Hematopoietic stem cell transplantation is a treatment for people with late-onset metachromatic leukodystrophy. A US guideline says it should be considered for people with no or minimal disease involvement. In one small study, it halted disease progression in the treated patients compared with their untreated siblings.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In late-onset MLD, including late juvenile and adult subtypes, hematopoietic cell transplant (HCT) should be considered for patients with no or minimal disease involvement."
+        },
+        {
+          "src": "S29",
+          "quote": "We conclude that, in comparison with their untreated siblings, HSCT halted the progression of the disease in our treated patients."
+        },
+        {
+          "src": "S16",
+          "quote": "Furthermore, alloHSCT was associated with severe complications such as treatment-related mortality, graft versus host disease, and re-transplantation in both LI and EJ treated patients."
+        },
+        {
+          "src": "S22",
+          "quote": "Conclusions HSCT is a viable treatment option for MLD, but has significant limitations."
+        }
+      ],
+      "name": "Hematopoietic stem cell transplantation",
+      "use": "Late-onset metachromatic leukodystrophy",
+      "watch": "It has significant limitations and can cause severe complications such as treatment-related mortality and graft versus host disease.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Metachromatic leukodystrophy is inherited in an autosomal recessive pattern. This means a child must inherit two faulty copies of the ARSA gene, one from each parent, to develop the disease. Parents who carry one faulty copy are usually healthy but can pass it on to their children.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S3",
+          "quote": "Metachromatic leukodystrophy (MLD) is a fatal, progressive neurodegenerative disorder caused by biallelic pathogenic mutations in the ARSA (Arylsulfatase A) gene."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [
+    {
+      "q": "Is there an effective treatment?",
+      "a": {
+        "text": "Some sources say there is no effective treatment for the disease.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "Currently, there is no effective treatment for this disease."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say that gene therapy and stem cell transplantation are effective treatments, especially when given before symptoms start.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Treatments such as hematopoietic stem cell transplantation (HSCT) and gene therapy are effective when administered pre-symptomatically."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of metachromatic leukodystrophy does my child have?",
+        "What are the next steps for diagnosis and treatment?",
+        "Who will be involved in my child's care?"
+      ]
+    },
+    {
+      "when": "Before treatment",
+      "qs": [
+        "What are the benefits and risks of the proposed treatment?",
+        "How will my child be monitored during and after treatment?",
+        "What are the signs of a serious side effect that I should watch for?"
+      ]
+    },
+    {
+      "when": "Living with the condition",
+      "qs": [
+        "How can we support my child's learning and development?",
+        "What kind of support is available for our family?",
+        "How often will my child need check-ups?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

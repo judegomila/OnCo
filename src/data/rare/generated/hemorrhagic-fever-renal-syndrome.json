@@ -1,0 +1,628 @@
+{
+  "orpha": "340",
+  "slug": "hemorrhagic-fever-renal-syndrome",
+  "name": "Hemorrhagic fever-renal syndrome",
+  "synonyms": [
+    "Hantavirosis",
+    "Hantavirus fever"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:340",
+      "url": "https://www.orpha.net/en/disease/detail/340",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Jiang 2016: Hemorrhagic Fever with Renal Syndrome: Pathogenesis and Clinical Picture",
+      "url": "https://doi.org/10.3389/fcimb.2016.00001",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Tariq 2022: Hemorrhagic Fever with Renal Syndrome: Literature Review, Epidemiology, Clinical Picture and Pathogenesis",
+      "url": "https://doi.org/10.3947/ic.2021.0148",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Sehgal 2023: Hemorrhagic Fever with Renal Syndrome in Asia: History, Pathogenesis, Diagnosis, Treatment, and Prevention",
+      "url": "https://doi.org/10.3390/v15020561",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Tkachenko 2023: Cases of Hemorrhagic Fever with Renal Syndrome in Russia during 2000-2022",
+      "url": "https://doi.org/10.3390/v15071537",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Huggins 1991: Prospective, double-blind, concurrent, placebo-controlled clinical trial of intravenous ribavirin therapy of hemorrhagic fever with renal syndrome",
+      "url": "https://doi.org/10.1093/infdis/164.6.1119",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Ren 2022: The Clinical Characteristics and Outcomes of Hemorrhagic Fever With Renal Syndrome in Pregnancy",
+      "url": "https://doi.org/10.3389/fmed.2022.839224",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Hemorrhagic fever with renal syndrome is a viral infection caught from rodents. Person-to-person transmission has not been found, and most people recover completely.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "HFRS is caused by Hantaan virus (HTNV), Amur virus(AMV), Seoul virus (SEOV), Dobrava virus (DOBV), or Puumala virus (PUUV), each of which causes diseases with differing severity."
+      },
+      {
+        "src": "S3",
+        "quote": "Infection in humans is typically accidental and occurs when virus-containing rodent excretions such as urine, feces, or saliva are aerosolized."
+      },
+      {
+        "src": "S2",
+        "quote": "Person-to-person transmission has not been found."
+      },
+      {
+        "src": "S2",
+        "quote": "Most of the cases can recover completely, while some severe cases still have some sequelaes including headache, insomnia, hyperhidrosis, hemorrhage, and hyperdiuresis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hemorrhagic fever with renal syndrome (HFRS) is an acute zoonotic infection caused by several hantaviruses, including Hantaan, Seoul, Puumala, and Dobrava viruses. The virus is carried by rodents, and is transmitted to humans through inhalation of aerosolized rodent excreta or direct contact. Person-to-person transmission has not been found.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HFRS is caused by Hantaan virus (HTNV), Amur virus(AMV), Seoul virus (SEOV), Dobrava virus (DOBV), or Puumala virus (PUUV), each of which causes diseases with differing severity."
+        },
+        {
+          "src": "S2",
+          "quote": "The main transmission pathway from rodents to humans is aerosolized excreta inhalation and contact infection. Person-to-person transmission has not been found."
+        },
+        {
+          "src": "S3",
+          "quote": "Infection in humans is typically accidental and occurs when virus-containing rodent excretions such as urine, feces, or saliva are aerosolized."
+        }
+      ]
+    },
+    {
+      "text": "The disease typically progresses through five phases: febrile, hypotensive, oliguric, polyuric, and convalescent. The febrile phase lasts 3 to 7 days and is characterized by high fever, chills, headache, and backache. The oliguric phase, lasting 3 to 7 days, is the critical phase where acute kidney injury is most severe and where half of total fatalities occur.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinically, HFRS progresses through five phases: febrile, hypotensive, oliguric, polyuric, and convalescent."
+        },
+        {
+          "src": "S4",
+          "quote": "The febrile phase usually lasts three to seven days and is characterized by high fever, chills, headache, backache, abdominal pains, nausea, and vomiting."
+        },
+        {
+          "src": "S4",
+          "quote": "The oliguric phase lasts three to seven days. Patients are at risk of hypotension, severe pulmonary edema, and AKI, as symptoms of oliguria, anuria, proteinuria, hematuria, and azotemia are commonly described."
+        },
+        {
+          "src": "S4",
+          "quote": "This is the critical phase, as half of the total fatalities occur during this phase."
+        }
+      ]
+    },
+    {
+      "text": "The pathogenesis of HFRS is complex and involves both direct viral effects on endothelial cells and the host's immune response. The virus primarily infects vascular endothelial cells, leading to increased vascular permeability and capillary leak.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hantavirus mainly infects human vascular endothelial cells and causes extensive damage in capillaries and small vessels."
+        },
+        {
+          "src": "S3",
+          "quote": "The direct effects of viral infection on endothelial cells, as well as the immunological response to the viral infection, have been suggested to play a key role in the pathogenesis of HFRS."
+        },
+        {
+          "src": "S4",
+          "quote": "The loss of the blood tissue barrier function will increase vascular permeability leading to edema and hemorrhages."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on clinical presentation, epidemiological data, and laboratory testing. Serological assays detecting IgM and IgG antibodies are the most commonly used methods.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Human HFRS can be diagnosed using clinical and epidemiological data, along with laboratory testing."
+        },
+        {
+          "src": "S3",
+          "quote": "Serological assays that detect IgM and/or IgG antibodies to hantaviral antigens in serum are the most often used techniques for diagnostic testing of HFRS."
+        },
+        {
+          "src": "S4",
+          "quote": "Orthohantavirus diagnosis is based on clinical presentation, epidemiological data, and detection of serum antibodies."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is mainly supportive and may involve hemodialysis, oxygenation, and shock therapy. Ribavirin has been used as an antiviral treatment, with clinical trials showing it can be effective when started early. Prevention focuses on minimizing exposure to rodents and utilizing vaccination.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The treatment of HFRS is mainly supportive and dependent on the clinical manifestations of the illness and may involve hemodialysis, oxygenation, and shock therapy."
+        },
+        {
+          "src": "S2",
+          "quote": "Clinical trials have shown that, if begun early during clinical course, ribavirin can be effective against hantaviruses causing HFRS"
+        },
+        {
+          "src": "S4",
+          "quote": "Prevention measures include minimizing exposure to rodents and utilizing vaccination."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Annual incidence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Most common early symptom in Korea",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In Korea, fever (94.0%), abdominal discomfort (64.0%) and headache (50.7%) are the most common early clinical symptoms."
+        }
+      ],
+      "value": "Fever (94.0%)"
+    },
+    {
+      "text": "Incubation period",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The incubation period of HFRS generally ranges between two and four weeks; however, in some cases, it could be as long as six weeks."
+        }
+      ],
+      "value": "2-4 weeks"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person is exposed to hantavirus when virus-containing rodent excreta (urine, feces, or saliva) are aerosolized.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Infection in humans is typically accidental and occurs when virus-containing rodent excretions such as urine, feces, or saliva are aerosolized."
+        }
+      ]
+    },
+    {
+      "text": "The virus replicates in the respiratory tract and then spreads to the bloodstream, infecting vascular endothelial cells.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The initial site of orthohantavirus replication appears to be the respiratory tract."
+        },
+        {
+          "src": "S4",
+          "quote": "Then, viremia follows, making endothelial cells of the small vessels the main target of infection."
+        }
+      ]
+    },
+    {
+      "text": "Infection of endothelial cells leads to loss of barrier integrity, activation of coagulation, and activation of the immune response.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There are three main consequences of orthohantavirus infection of endothelial cells: (a) loss of the endothelium barrier integrity, (b) activation of coagulation, and (c) release of cytokines and activation of the immune response."
+        }
+      ]
+    },
+    {
+      "text": "Increased vascular permeability causes plasma leakage and is linked to symptoms such as hypotension, shock, and abdominal discomfort.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Plasma exosmosis or even hemorrhage are caused by increased vascular permeability, which is linked to a variety of clinical symptoms in HFRS, including hemoconcentration, hypotension, shock, and abdominal discomfort."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The disease can start at any age. In Russia, 2.4 per cent of HFRS cases were in children under 14.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S6",
+          "quote": "4030 (2.4%) cases among children under the age of 14 years."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    },
+    {
+      "text": "Older patients are more prone to severe acute kidney injury, shock, and other complications.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Individuals with old age are more prone to have severe AKI, as well as shock, hematuria, thrombocytopenia, and leukocytosis."
+        }
+      ],
+      "age": "Older adults",
+      "title": "Older adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "Acute kidney injury is a very frequent manifestation, occurring in 99-80% of cases. Acute tubulointerstitial nephritis is the most prominent pathological presentation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Acute kidney injury: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Kidney injury frequently occurs in HFRS and the most prominent pathological presentation is acute tubulointerstitial nephritis following the infiltration of inflammatory cells"
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Capillary leak is very frequent (99-80%). Thrombocytopenia is frequent (79-30%).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Capillary leak: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thrombocytopenia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Blood vessels"
+    },
+    {
+      "text": "Pulmonary edema and acute respiratory distress syndrome can occur. Pulmonary edema is occasional (29-5%).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pulmonary edema: Occasional (29-5%)."
+        },
+        {
+          "src": "S2",
+          "quote": "In this condition, acute progressive noncardiogenic pulmonary edema, which often presents as acute respiratory distress syndrome (ARDS), is likely to happen, and, thus, results in a high fatality rate."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Confusion is occasional (29-5%). Intracranial hemorrhage is very rare (<4-1%).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Confusion: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intracranial hemorrhage: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on exposure history, typical signs and symptoms, and blood test results. The most common tests look for IgM and IgG antibodies. IgM antibodies appear at the same time as symptoms and reach their highest level 7 to 11 days after symptoms start.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis of HFRS is based on exposure history, typical clinical manifestations, and serum test results, such as the detection of IgM or IgG antibodies against hantavirus in patient serum by enzyme-linked immunosorbent assay (ELISA) and colloidal gold method."
+        },
+        {
+          "src": "S2",
+          "quote": "HFRS patients are characterized by high levels of hantavirus IgM detected simultaneously with the onset of clinical symptoms. Serum levels of IgM will reach the maximum 7–11 days after initial symptoms."
+        }
+      ]
+    },
+    {
+      "text": "A test called RT-PCR can find the virus’s genetic material from the first day of illness. The virus may be found in urine even when it is not found in blood, so a negative RT-PCR result in blood should not rule out HFRS.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "From the first day of illness, the hantavirus genome may be identified quickly using RT-PCR with clinical samples such as blood, serum, urine or organ segments."
+        },
+        {
+          "src": "S3",
+          "quote": "Importantly, the virus was detected in urine where as it was not found in serum."
+        },
+        {
+          "src": "S3",
+          "quote": "Therefore, the urine may serve as an important specimen to detect hantavirus during the early stages of infection and HFRS should not be ruled out based on negative RT-PCR results in serum."
+        }
+      ]
+    },
+    {
+      "text": "HFRS can be mistaken for a sudden, severe stomach problem called an acute abdomen, which can lead to unnecessary surgery. In one study of 1,250 cases, 13.2 per cent were diagnosed with acute abdomen. It can also be mistaken for leptospirosis, rickettsiosis, and heart failure.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "HFRS could be misdiagnosed as an acute abdomen. It was suggested that this diagnosis could lead to unnecessary surgery and potentially life-threatening complications."
+        },
+        {
+          "src": "S4",
+          "quote": "In another study, an analysis of 1250 HFRS cases revealed that 13.2% were diagnosed with acute abdomen."
+        },
+        {
+          "src": "S4",
+          "quote": "Also, differential diagnosis with leptospirosis, rickettsiosis, and heart failure is suggested."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Leptospirosis is one of the main conditions to consider when HFRS is suspected. Both can cause kidney inflammation and a low platelet count, so the symptoms can look similar.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Leptospirosis is one of the most considered differential diagnoses with HFRS. This is explained by the pathology of leptospirosis, where tubule-interstitial nephritis and thrombocytopenia are common."
+        },
+        {
+          "src": "S4",
+          "quote": "Damage to kidney tissue and decreased thrombocyte counts are also commonly found in HFRS, making clinical symptoms of these diseases reasonably similar."
+        }
+      ],
+      "name": "Leptospirosis"
+    },
+    {
+      "text": "HFRS can be mistaken for an acute abdomen, which can lead to unnecessary surgery. Doctors suggest using a camera to look at the stomach and upper intestine, and a camera to look inside the abdomen, to help tell the two apart.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "HFRS could be misdiagnosed as an acute abdomen. It was suggested that this diagnosis could lead to unnecessary surgery and potentially life-threatening complications."
+        },
+        {
+          "src": "S4",
+          "quote": "Authors suggest that fibro gastroduodenoscopy and diagnostic laparoscopy are optimal for differential diagnosis."
+        }
+      ],
+      "name": "Acute abdomen"
+    },
+    {
+      "text": "Rickettsiosis and heart failure are also suggested as conditions to consider when HFRS is suspected.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Also, differential diagnosis with leptospirosis, rickettsiosis, and heart failure is suggested."
+        }
+      ],
+      "name": "Rickettsiosis and heart failure"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Ribavirin is an antiviral drug used to treat HFRS. Clinical trials have shown that, if started early, it can be effective against the hantaviruses that cause HFRS. In a planned study of 242 people, the risk of death was much lower in the group given ribavirin. The study was random, double-blind, and placebo-controlled. The result was statistically significant after adjusting for each person’s starting risk of death. The only side effect linked to ribavirin was a known, fully reversible drop in red blood cells after treatment ended.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinical trials have shown that, if begun early during clinical course, ribavirin can be effective against hantaviruses causing HFRS"
+        },
+        {
+          "src": "S13",
+          "quote": "A prospective, randomized, double-blind, concurrent, placebo-controlled clinical trial of intravenous ribavirin (loading dose of 33 mg/kg, 16 mg/kg every 6 h for 4 days, and 8 mg/kg every 8 h for 3 days) was conducted in 242 patients with serologically confirmed hemorrhagic fever with renal syndrome (HFRS) in the People's Republic of China."
+        },
+        {
+          "src": "S13",
+          "quote": "Mortality was significantly reduced (sevenfold decrease in risk) among ribavirin-treated patients, when comparisons were adjusted for baseline risk estimators of mortality (P = .01; two-tailed)."
+        },
+        {
+          "src": "S13",
+          "quote": "The only ribavirin-related side effect was a well-recognized, fully reversible anemia after completion of therapy."
+        }
+      ],
+      "name": "Ribavirin",
+      "use": "Antiviral treatment for HFRS",
+      "watch": "Reversible anemia",
+      "standing": "In use"
+    },
+    {
+      "text": "Supportive care is the basic treatment for HFRS. It includes keeping fluids and salts steady. In severe cases with a low platelet count and clear bleeding, platelet transfusions can be used. For critically ill patients with damage to several organs, continuous renal replacement therapy is used.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Maintaining fluid and electrolyte balance is a crucial and fundamental treatment method."
+        },
+        {
+          "src": "S2",
+          "quote": "Platelet transfusions can be used in severe cases with thrombocytopenia and obvious bleedings."
+        },
+        {
+          "src": "S2",
+          "quote": "Continuous renal replacement therapy (CRRT) has become an important and widely used therapy for critical HFRS patients accompanied with mutiorgan injury, ARDS, pulmonary edema, fluid overload, severe electrolyte disturbances, cerebropathy, and AKI."
+        }
+      ],
+      "name": "Supportive therapy",
+      "use": "Management of fluid balance and kidney function",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Monoclonal antibodies against Hantaan virus have been developed. They have been applied in healthy volunteers. Phase I and II clinical studies have shown that these antibodies can be effective in the early stage of HFRS.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "MAbs against HTNV have been developed. In China, a single-dose intravenous injection of a murine MAb against HTNV was developed and applied in healthy volunteers"
+        },
+        {
+          "src": "S4",
+          "quote": "Phase I and II clinical studies have demonstrated the therapeutic efficacy of these neutralizing antibodies in the early stage of HFRS."
+        }
+      ],
+      "name": "Monoclonal antibodies",
+      "use": "Neutralizing Hantaan virus",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Inactivated HFRS vaccines are licensed in China and Korea. The Hantavax vaccine, which uses a killed Hantaan virus, is available for sale in Korea. Since vaccination began, the number of HFRS cases has fallen significantly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, inactivated orthohantavirus vaccines are licensed in China and Korea."
+        },
+        {
+          "src": "S3",
+          "quote": "Hantavax (Korea Green Cross, Seoul, Korea), a formalin-inactivated HTNV vaccine made from rodent brain–derived virus, is commercially accessible in Korea"
+        },
+        {
+          "src": "S4",
+          "quote": "Since the beginning of vaccination, the number of HFRS cases has reduced significantly."
+        }
+      ],
+      "name": "Inactivated HFRS vaccine",
+      "use": "Prevention of HFRS",
+      "watch": "",
+      "standing": "Approved"
+    }
+  ],
+  "family": [
+    {
+      "text": "HFRS is not inherited. Person-to-person transmission has not been found.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S2",
+          "quote": "Person-to-person transmission has not been found."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "HFRS in pregnant women is a significant challenge for clinicians. Pregnant women with HFRS during the third trimester present a more severe condition, especially those with leukocytosis. However, the majority of pregnant patients can recover with comprehensive treatment and undergo normal labor. Five fetal adverse events were reported in one study.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Pregnant women with hemorrhagic fever with renal syndrome (HFRS) are a significant challenge for clinicians."
+        },
+        {
+          "src": "S19",
+          "quote": "our data show that pregnant woman with HFRS during the third trimester presents a more severe condition, especially those with leukocytosis."
+        },
+        {
+          "src": "S19",
+          "quote": "However, the majority of those pregnant patients could recover with comprehensive treatment and undergo normal labor."
+        },
+        {
+          "src": "S19",
+          "quote": "Five fetal adverse events were reported during hospitalization."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Most cases can recover completely, while some severe cases still have some sequelae including headache, insomnia, hyperhidrosis, hemorrhage, and hyperdiuresis. Convalescence is usually extended and could last up to six months.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most of the cases can recover completely, while some severe cases still have some sequelaes including headache, insomnia, hyperhidrosis, hemorrhage, and hyperdiuresis."
+        },
+        {
+          "src": "S4",
+          "quote": "Convalescence is usually extended and could last up to six months."
+        }
+      ],
+      "title": "Recovery"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is ribavirin effective in reducing mortality in HFRS?",
+      "a": {
+        "text": "In a planned study of 242 people, the risk of death was much lower in the group given ribavirin. The study was random, double-blind, and placebo-controlled. The result was statistically significant after adjusting for each person’s starting risk of death.",
+        "evidence": [
+          {
+            "src": "S13",
+            "quote": "A prospective, randomized, double-blind, concurrent, placebo-controlled clinical trial of intravenous ribavirin (loading dose of 33 mg/kg, 16 mg/kg every 6 h for 4 days, and 8 mg/kg every 8 h for 3 days) was conducted in 242 patients with serologically confirmed hemorrhagic fever with renal syndrome (HFRS) in the People's Republic of China."
+          },
+          {
+            "src": "S13",
+            "quote": "Mortality was significantly reduced (sevenfold decrease in risk) among ribavirin-treated patients, when comparisons were adjusted for baseline risk estimators of mortality (P = .01; two-tailed)."
+          }
+        ]
+      },
+      "b": {
+        "text": "One report said that after ribavirin was given, deaths rose significantly in people with haemorrhagic fever with renal syndrome (HFRS). It did not say this happened in people with haemorrhagic conjunctival syndrome (HCPS).",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "It was also reported that after the application of ribavirin, the mortality of patients with HFRS showed a significant increase but that of patients with HCPS not"
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of hantavirus caused this infection, and how does that affect the expected severity?",
+        "What tests were used to confirm the diagnosis, and were urine samples tested for the virus?",
+        "What are the warning signs that the condition is becoming more serious?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What supportive treatments are being provided, and how often will kidney function be monitored?",
+        "Is ribavirin being considered, and what are the potential benefits and risks for this specific case?",
+        "What should we watch for in terms of bleeding or changes in urine output?"
+      ]
+    },
+    {
+      "when": "After recovery",
+      "qs": [
+        "What long-term effects on kidney function should we expect, and how often should we have follow-up tests?",
+        "Are there any restrictions on physical activity or work during the convalescent phase?",
+        "What steps can we take to prevent future exposure to hantavirus?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not yet know exactly how the body’s immune reactions affect hantavirus disease. It is also unclear whether one part of this response is the main cause of the illness, while the others play a smaller role.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The precise contribution of these several host response factors to hantavirus pathology is still unknown, and it is uncertain if one component is the major cause of pathogenesis and the others are secondary contributors."
+        }
+      ]
+    },
+    {
+      "text": "We still do not fully understand how haemorrhagic fever with renal syndrome affects pregnant women. It is also not clear how the disease impacts the unborn baby.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "The clinical characteristics of HFRS in pregnant women and its influence on both the pregnant women and fetus have yet to be clarified clearly."
+        }
+      ]
+    }
+  ]
+}

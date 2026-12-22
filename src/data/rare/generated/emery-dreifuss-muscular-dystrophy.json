@@ -1,0 +1,561 @@
+{
+  "orpha": "261",
+  "slug": "emery-dreifuss-muscular-dystrophy",
+  "name": "Emery-Dreifuss muscular dystrophy",
+  "synonyms": [
+    "EDMD"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:261",
+      "url": "https://www.orpha.net/en/disease/detail/261",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Wang 2019: Cardiac Involvement in Emery-Dreifuss Muscular Dystrophy and Related Management Strategies",
+      "url": "https://doi.org/10.1536/ihj.17-604",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Sato 2016: Perinatal Management of Pregnancy Complicated by Autosomal Dominant Emery-Dreifuss Muscular Dystrophy",
+      "url": "https://doi.org/10.1055/s-0036-1581058",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Heller 2020: Emery-Dreifuss muscular dystrophy",
+      "url": "https://doi.org/10.1002/mus.26782",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Madej-Pilarczyk 2018: Clinical aspects of Emery-Dreifuss muscular dystrophy",
+      "url": "https://doi.org/10.1080/19491034.2018.1462635",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Bianchi 2018: Mechanotransduction, nuclear architecture and epigenetics in Emery Dreifuss Muscular Dystrophy: tous pour un, un pour tous",
+      "url": "https://doi.org/10.1080/19491034.2018.1460044",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Emery-Dreifuss muscular dystrophy is an inherited muscle disease that causes joint stiffness, muscle weakness, and heart problems. It is caused by changes in genes that make proteins for the nuclear envelope, and it can affect the heart in serious ways.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Emery-Dreifuss muscular dystrophy (EDMD) is a group of hereditary muscular dystrophy syndrome caused by deficiency of genes encoding nuclear envelope proteins. Patients having EDMD show the triad of muscle dystrophy, joint contracture, and cardiac disease."
+      },
+      {
+        "src": "S8",
+        "quote": "EDMD classically presents with muscle weakness, early contractures, cardiac conduction abnormalities and cardiomyopathy, although the presence and severity of these manifestations vary by subtype and individual."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Emery-Dreifuss muscular dystrophy (EDMD) is a group of inherited muscle diseases caused by changes in genes that make proteins for the nuclear envelope. The classic signs are early joint stiffness, muscle weakness, and heart problems. The heart issues are often the most serious part of the condition and can lead to sudden death.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Emery-Dreifuss muscular dystrophy (EDMD) is a group of hereditary muscular dystrophy syndrome caused by deficiency of genes encoding nuclear envelope proteins. Patients having EDMD show the triad of muscle dystrophy, joint contracture, and cardiac disease."
+        },
+        {
+          "src": "S2",
+          "quote": "In almost all patients, cardiac involvement is prevalent and is the most severe aspect of EDMD."
+        },
+        {
+          "src": "S2",
+          "quote": "Sudden death and heart failure because of left ventricular dysfunction are important causes of mortality, particularly in those patients that have the LMNA mutation."
+        }
+      ]
+    },
+    {
+      "text": "There are several types of EDMD, depending on which gene is affected. The most common types are linked to the EMD gene and the LMNA gene. Other genes like SYNE1, SYNE2, FHL1, and TMEM43 can also cause the condition. The type of gene change affects how the disease progresses and which symptoms appear first.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Associated genes include EMD, LMNA, SYNE1, SYNE2, FHL1, TMEM43, SUN1, SUN2, and TTN, encoding emerin, lamin A/C, nesprin-1, nesprin-2, FHL1, LUMA, SUN1, SUN2, and titin, respectively."
+        },
+        {
+          "src": "S8",
+          "quote": "Together, mutations in LMNA and EMD are the most common genetic causes of EDMD, accounting for around 40% of cases."
+        },
+        {
+          "src": "S8",
+          "quote": "In EDMD1, skeletal muscle symptoms usually occur before cardiac involvement, while cardiac symptoms are more likely to be an initial manifestation in EDMD2."
+        }
+      ]
+    },
+    {
+      "text": "Heart problems are the main cause of serious complications in EDMD. These include conduction defects, cardiomyopathy, atrial fibrillation, atrial standstill, and ventricular arrhythmias. People with LMNA mutations are at particularly high risk of sudden cardiac death.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cardiac disease is predominantly shown by conduction defects, atrial fibrillation/flutter, and atrial standstill. Sudden death and heart failure because of left ventricular dysfunction are important causes of mortality, particularly in those patients that have the LMNA mutation."
+        },
+        {
+          "src": "S8",
+          "quote": "Cardiac complications are found in the majority of EDMD patients. Atrial tachyarrhythmias, atrial standstill, ventricular tachyarrhythmias and cardiomyopathy are the most common manifestations."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for EDMD, but treatment focuses on managing symptoms and preventing complications. This includes physical therapy for joint stiffness, surgery for severe contractures, and cardiac treatments like pacemakers. Regular heart monitoring is essential for all patients, especially those with LMNA mutations. A multidisciplinary team approach is recommended for the best care.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Medical treatment of EDMD is limited to addressing symptoms and ambulation support; moreover, pacemaker implantation is necessary when there are severe conduction defects and bradycardia occurs."
+        },
+        {
+          "src": "S8",
+          "quote": "As there are currently no disease modifying therapies available for EDMD, management consists of appropriate clinical monitoring and symptomatic treatment."
+        },
+        {
+          "src": "S8",
+          "quote": "Physical therapy with an emphasis on stretching is the initial management strategy for this symptom; however, severe contractures may require surgical interventions, such as elongation of the Achilles tendon for ankle contractures."
+        },
+        {
+          "src": "S8",
+          "quote": "For LMNA mutations in particular, the high penetrance, especially with regard to cardiac symptoms (nearly complete by the age of 60 years), and potential severity (initial manifestation can be sudden cardiac death [SCD]) must be appreciated; therefore, everyone who harbors these mutations requires a comprehensive cardiac assessment and ongoing monitoring."
+        },
+        {
+          "src": "S2",
+          "quote": "Thus, for optimal management, a multidisciplinary approach is required."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Main symptoms",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients having EDMD show the triad of muscle dystrophy, joint contracture, and cardiac disease."
+        }
+      ],
+      "value": "Muscle weakness, joint stiffness, heart problems"
+    },
+    {
+      "text": "A serious risk",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sudden death and heart failure because of left ventricular dysfunction are important causes of mortality, particularly in those patients that have the LMNA mutation."
+        }
+      ],
+      "value": "Sudden cardiac death"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "value": "Childhood"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in a gene that makes a protein for the nuclear envelope occurs. This can be inherited from a parent or happen by chance.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Emery-Dreifuss muscular dystrophy (EDMD) is a group of hereditary muscular dystrophy syndrome caused by deficiency of genes encoding nuclear envelope proteins."
+        },
+        {
+          "src": "S8",
+          "quote": "De novo mutations are common (76% in one study)."
+        }
+      ]
+    },
+    {
+      "text": "The faulty protein weakens the structure of the cell's nucleus. This is especially a problem in muscle cells, which are under constant stress.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "A deficiency or mutation affecting any of the proteins providing this framework can result in a loss of the structural integrity of the nucleus, which can be particularly problematic for tissues that are frequently under stress, including cardiac and skeletal muscle."
+        }
+      ]
+    },
+    {
+      "text": "The damaged muscle cells do not work properly and begin to break down. This leads to weakness and stiffness in the joints.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Mutations in genes causative for EDMD, but also for other skeletal muscle phenotypes associated with nuclear envelope defects, lead to the damage and degeneration of myocytes."
+        },
+        {
+          "src": "S2",
+          "quote": "Patients having EDMD show the triad of muscle dystrophy, joint contracture, and cardiac disease."
+        }
+      ]
+    },
+    {
+      "text": "The heart's electrical system is also affected, which can cause the heart to beat too slowly, too fast, or irregularly. Over time, the heart muscle itself can become weak.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Cardiac complications are found in the majority of EDMD patients. Atrial tachyarrhythmias, atrial standstill, ventricular tachyarrhythmias and cardiomyopathy are the most common manifestations."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In early childhood, joint stiffness may appear, especially in the neck, elbows, and ankles. This often becomes more noticeable during the growth spurt in adolescence.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The contractures frequently emerge in the first decade of life, but become more evident and bothersome during the growth spurt that often occurs in adolescence."
+        },
+        {
+          "src": "S8",
+          "quote": "The second triad captures the pattern of contractures, most prominently involving neck extension, elbow flexion, and heel cord tightening."
+        }
+      ],
+      "age": "Childhood to adolescence",
+      "title": "Early signs"
+    }
+  ],
+  "body": [
+    {
+      "text": "Weakness and wasting, often in the upper arms and lower legs. The neck muscles can also be affected, leading to a fixed, extended position of the head.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The weakness commonly presents in a “humeroperoneal” pattern, affecting the proximal arms (specifically the biceps and triceps, with relative sparing of the deltoids and infraspinatus) and distal legs (predominantly the peroneal muscles, with sparing of the thighs and intrinsic foot musculature). Neck weakness is almost universal and scapular winging is common, with sparing of facial muscles."
+        },
+        {
+          "src": "S8",
+          "quote": "They can affect the paraspinal ligaments and posterior cervical musculature so significantly that the patient's neck may become fixed in an extended position."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle weakness"
+    },
+    {
+      "text": "Problems with the heart's electrical system and muscle. This can include slow or irregular heartbeats, and a weak or enlarged heart.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Cardiac complications are found in the majority of EDMD patients. Atrial tachyarrhythmias, atrial standstill, ventricular tachyarrhythmias and cardiomyopathy are the most common manifestations."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart problems"
+    }
+  ],
+  "checks": [
+    {
+      "text": "People with LMNA mutations need especially close monitoring because of the high risk of sudden cardiac death. This may include more frequent heart checks and consideration of a defibrillator.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "For LMNA mutations in particular, the high penetrance, especially with regard to cardiac symptoms (nearly complete by the age of 60 years), and potential severity (initial manifestation can be sudden cardiac death [SCD]) must be appreciated; therefore, everyone who harbors these mutations requires a comprehensive cardiac assessment and ongoing monitoring."
+        },
+        {
+          "src": "S8",
+          "quote": "Several reports recommend placement of an implantable cardioverter defibrillator (ICD) concurrently with a pacemaker in the setting of LMNA mutations due to the high risk of fatal tachyarrhythmias."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Comprehensive cardiac assessment",
+      "who": "People with LMNA mutations",
+      "start": "At diagnosis",
+      "repeat": "Ongoing"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A doctor may suspect EDMD based on classic signs such as joint stiffness, muscle weakness, and heart problems. Blood tests can show a raised creatine kinase level, which is a sign of muscle damage, but a normal level does not rule out the condition.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Clinical clues include neck extensor weakness, the classic pattern of contractures, a cardiomyopathy, bradyarrhythmias, and tachyarrhythmias."
+        },
+        {
+          "src": "S8",
+          "quote": "In patients with skeletal muscle involvement, creatine kinase (CK) levels can range from normal to 15 times the upper limit of normal. In those with exclusive cardiac involvement, CK levels are generally normal. Thus, elevated CK levels may be helpful in the diagnostic evaluation but normal CK levels do not exclude the diagnosis of EDMD."
+        }
+      ]
+    },
+    {
+      "text": "The gold standard for diagnosis is genetic testing. This can identify the specific gene change causing the condition. Other tests like muscle biopsy, electromyography (EMG), and muscle imaging can help support the diagnosis but are not definitive on their own.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The gold standard for establishing a subtype‐specific diagnosis for EDMD is genetic testing."
+        },
+        {
+          "src": "S8",
+          "quote": "Overall, electromyography (EMG) findings in EDMD are similar to those seen in other myopathies, including low amplitude, short duration motor unit action potentials and early recruitment patterns."
+        },
+        {
+          "src": "S8",
+          "quote": "Traditionally, muscle biopsy was used in the diagnostic evaluation of patients suspected of having EDMD."
+        },
+        {
+          "src": "S8",
+          "quote": "Skeletal muscle imaging can be a helpful adjunctive tool to be used alongside other diagnostic modalities."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "EDMD can be mistaken for other muscle diseases that also cause joint stiffness, such as Ullrich congenital muscular dystrophy or Bethlem myopathy. Muscle imaging can help tell them apart.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Collagenopathies such as Ullrich congenital muscular dystrophy and Bethlem myopathy may present with early contractures, as may SEPN1‐related myopathy."
+        },
+        {
+          "src": "S8",
+          "quote": "With regard to distinguishing EDMD from other muscle diseases, one study showed that muscle CT imaging can differentiate EDMD from collagen VI‐related myopathies."
+        }
+      ],
+      "name": "Ullrich congenital muscular dystrophy, Bethlem myopathy"
+    },
+    {
+      "text": "It can also be confused with limb-girdle muscular dystrophy (LGMD), another group of inherited muscle diseases. Genetic testing is the best way to tell them apart.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Due to its rarity and the phenotypic overlap with other forms of muscular dystrophy such as congenital muscular dystrophy and LGMD, diagnosing EDMD may be challenging."
+        },
+        {
+          "src": "S8",
+          "quote": "The gold standard for establishing a subtype‐specific diagnosis for EDMD is genetic testing."
+        }
+      ],
+      "name": "Limb-girdle muscular dystrophy (LGMD)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Pacemakers are used to treat slow heartbeats and conduction problems. They are often needed in people with EDMD, especially those with X-linked forms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "pacemaker implantation is necessary when there are severe conduction defects and bradycardia occurs."
+        },
+        {
+          "src": "S9",
+          "quote": "Majority of EDMD1 patients require pacemaker implantation as a primary prevention of SCD."
+        },
+        {
+          "src": "S8",
+          "quote": "1 EMD Emerin X‐linked recessive"
+        }
+      ],
+      "name": "Pacemaker",
+      "use": "Slow heartbeats and conduction problems",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Implantable cardioverter-defibrillators (ICDs) are used to prevent sudden death from dangerous heart rhythms. They are especially recommended for people with LMNA mutations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "automated defibrillation devices may be considered for those patients who have a high risk of sudden death, rate, or rhythm control."
+        },
+        {
+          "src": "S9",
+          "quote": "Contrary to EDMD1, pacemaker is not sufficient to prevent sudden cardiac death, therefore implantation of ICD is recommended."
+        },
+        {
+          "src": "S8",
+          "quote": "Several reports recommend placement of an implantable cardioverter defibrillator (ICD) concurrently with a pacemaker in the setting of LMNA mutations due to the high risk of fatal tachyarrhythmias."
+        }
+      ],
+      "name": "Implantable cardioverter-defibrillator (ICD)",
+      "use": "Preventing sudden death from dangerous heart rhythms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Physical therapy with a focus on stretching is the first-line treatment for joint stiffness.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Physical therapy with an emphasis on stretching is the initial management strategy for this symptom"
+        }
+      ],
+      "name": "Physical therapy",
+      "use": "Joint stiffness",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery can be used to lengthen tight tendons, such as the Achilles tendon. The results may not be long-lasting, and the surgery may need to be repeated.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "severe contractures may require surgical interventions, such as elongation of the Achilles tendon for ankle contractures. Procedures often need to be repeated to achieve a sustained benefit."
+        }
+      ],
+      "name": "Surgery for contractures",
+      "use": "Severe joint stiffness",
+      "watch": "Results may not be long-lasting",
+      "standing": "In use"
+    },
+    {
+      "text": "Blood-thinning medicines may be used to prevent strokes in people with atrial fibrillation. The best approach is not yet clear and is a matter of ongoing discussion.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The efficacy of antiplatelet or anticoagulation prophylaxis for atrial fibrillation and atrial flutter has not been studied in the context of EDMD; however, due to the risk of cerebral thromboembolism and myocardial infarction, prophylaxis is recommended barring contraindication."
+        }
+      ],
+      "name": "Blood-thinning medicines",
+      "use": "Preventing strokes in atrial fibrillation",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "EDMD can be inherited in different ways, depending on the gene involved. The X-linked form primarily affects males. The autosomal dominant and recessive forms affect males and females equally.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, X-linked recessive."
+        },
+        {
+          "src": "S8",
+          "quote": "In the autosomal dominant and recessive forms of EDMD, males and females are equally affected, while the X‐linked form primarily affects males, with some disease manifestations among female carriers."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Genetic counselling is recommended for all families affected by EDMD. This can help them understand the risks for future children and for other family members. It can also guide decisions about family planning.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Genetic counseling should be offered to all patients and their families to help them better understand the recurrence risks for future children as well as potential risks for other individuals in the extended family."
+        },
+        {
+          "src": "S8",
+          "quote": "Genetic counselors can also guide families regarding family planning options to curtail the risk of recurrence, such as preimplantation genetic diagnosis."
+        }
+      ],
+      "q": "Should we have genetic counselling?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy can be complicated in women with EDMD. The extra strain on the heart can lead to heart failure. Careful monitoring before, during, and after pregnancy is essential.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "CHF can occur as a direct result of the cardiac defects arising due to EDMD, and therefore, careful prenatal and postpartum management is recommended for such cases."
+        },
+        {
+          "src": "S6",
+          "quote": "In this case, CHF occurred due to the physiological increase in plasma volume during pregnancy, coupled with fluid administration during the surgery."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "The condition can affect a person's ability to work, especially in the more severe forms. Some people may be granted a certificate of total inability to work and a disability pension.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Consequently, certificate of total inability to work and disability pension are granted more often to patients with EDMD2 than EDMD1, which is associated with worse physical performance as well as more severe cardiac disease"
+        }
+      ],
+      "title": "Work"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is a pacemaker enough to prevent sudden death?",
+      "a": {
+        "text": "In the X-linked form (EDMD1), a pacemaker is often the main treatment to prevent sudden death.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "Majority of EDMD1 patients require pacemaker implantation as a primary prevention of SCD."
+          },
+          {
+            "src": "S9",
+            "quote": "Contrary to EDMD1, pacemaker is not sufficient to prevent sudden cardiac death, therefore implantation of ICD is recommended."
+          }
+        ]
+      },
+      "b": {
+        "text": "In the LMNA-related form of EDMD, a pacemaker alone will not stop sudden death. An implantable cardioverter-defibrillator (ICD) is also advised.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "Contrary to EDMD1, pacemaker is not sufficient to prevent sudden cardiac death, therefore implantation of ICD is recommended."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of EDMD does my child have, and what does that mean for their future?",
+        "What heart tests do we need, and how often will they need to be repeated?",
+        "Who should be in our care team, and how will they work together?"
+      ]
+    },
+    {
+      "when": "Managing symptoms",
+      "qs": [
+        "What can we do at home to help with the joint stiffness?",
+        "When would surgery be an option, and what are the risks and benefits?",
+        "What signs should we watch for that mean the heart problems are getting worse?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What are the chances of my other children or siblings being affected?",
+        "How might this condition affect my child's ability to work or have a family in the future?",
+        "Are there any clinical trials or new treatments we should know about?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known why some people with the same gene change have much more severe symptoms than others. The epigenetic background of patients might play an important role in this variability.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "despite the several known mutations of Lamin A/C, the genotype-phenotype correlation still remains poorly understood; this suggests that the epigenetic background of patients might play an important role during the time course of the disease."
+        }
+      ]
+    },
+    {
+      "text": "The best way to prevent strokes in people with EDMD and atrial fibrillation is not yet clear. More research is needed to find out which blood-thinning medicines work best and for whom.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The efficacy of antiplatelet or anticoagulation prophylaxis for atrial fibrillation and atrial flutter has not been studied in the context of EDMD"
+        }
+      ]
+    }
+  ]
+}

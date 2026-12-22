@@ -1,0 +1,454 @@
+{
+  "orpha": "251510",
+  "slug": "46-xy-partial-gonadal-dysgenesis",
+  "name": "46,XY partial gonadal dysgenesis",
+  "synonyms": [
+    "46,XY PGD",
+    "46,XY partial testicular dysgenesis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:251510",
+      "url": "https://www.orpha.net/en/disease/detail/251510",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Crone 2002: Management of 46, XY partial gonadal dysgenesis--revisited",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12422582/",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Wei 2023: NR5A1-related 46,XY partial gonadal dysgenesis: A case report and literature review",
+      "url": "https://doi.org/10.1097/md.0000000000036725",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Correa 2026: 46,XY DSD with Partial Gonadal Dysgenesis and Growth Failure in a Patient with 3q27.1 Microdeletion: Candidate Gene Curation After Exhaustive Literature Review",
+      "url": "https://doi.org/10.3390/ijms27020821",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Gomes 2018: Long-term outcomes and molecular analysis of a large cohort of patients with 46,XY disorder of sex development due to partial gonadal dysgenesis",
+      "url": "https://doi.org/10.1111/cen.13717",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "46,XY partial gonadal dysgenesis is a rare condition where a person has a male chromosome pattern but their gonads do not develop fully, leading to ambiguous genitalia. It can affect hormone levels and fertility.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "46, XY partial gonadal dysgenesis is a rare condition characterized by a varying degree of testicular dysgenesis, ambiguous genitalia, and usually absence of regression of Müllerian structures."
+      },
+      {
+        "src": "S1",
+        "quote": "46,XY partial gonadal dysgenesis. ORPHA:251510. Also called: 46,XY PGD; 46,XY partial testicular dysgenesis."
+      },
+      {
+        "src": "S1",
+        "quote": "Male infertility: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Decreased serum testosterone concentration: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "46,XY partial gonadal dysgenesis is a rare disorder of sex development where individuals with a 46,XY karyotype have underdeveloped gonads, leading to ambiguous genitalia and often the persistence of Müllerian structures. The condition is genetically heterogeneous, with variants in genes such as NR5A1, SRY, and MAP3K1 being common causes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "46, XY partial gonadal dysgenesis is a rare condition characterized by a varying degree of testicular dysgenesis, ambiguous genitalia, and usually absence of regression of Müllerian structures."
+        },
+        {
+          "src": "S3",
+          "quote": "Most of cases of 46,XY gonadal dysgenesis result from mutations in the SRY gene. Along with SRY, mutations in NR5A1 (SF1) and MAP3K1 are the most prevalent causes of 46,XY gonadal dysgenesis."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be challenging, often requiring a combination of clinical assessment, hormonal testing, imaging, and genetic analysis. In some cases, reanalysis of genetic data may be needed to identify the underlying cause, particularly when initial tests are negative.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The diagnosis of 46,XY gonadal dysgenesis was established through an integrated evaluation that included clinical assessment, hormonal laboratory, abdominopelvic imaging, histological studies, and genetic testing."
+        },
+        {
+          "src": "S4",
+          "quote": "When the initial NGS assessment results are negative, reanalysis of sequencing data has been shown to improve the diagnostic yield if advances in analytical capacity (including bioinformatic tools, filtering and prioritisation strategies, and coverage) are incorporated, together with an updated clinical characterisation of the patient’s phenotype."
+        }
+      ]
+    },
+    {
+      "text": "Management involves decisions on sex assignment and surgical interventions such as genital reconstructive surgery. Long-term follow-up is essential to monitor for potential complications, including gonadal tumours and psychosexual adaptation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The decision on sex assignment may be even more difficult, since future gender identity, limitations of genital reconstructive surgery and the potential for development of gonadal tumors have to be taken into consideration."
+        },
+        {
+          "src": "S5",
+          "quote": "To analyse the long-term outcomes of patients with 46,XY PGD regarding testosterone production, germ cell tumour risk, genotype and psychosexual adaptation."
+        }
+      ]
+    },
+    {
+      "text": "A study of 33 patients found that spontaneous puberty occurred in 57% of individuals, with NR5A1 variants being the most common genetic cause. Most patients reported satisfaction with their final gender and sexual life, although some required gender reassignment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A retrospective longitudinal study of 33 patients (20 assigned male and 13 patients assigned female at birth)."
+        },
+        {
+          "src": "S5",
+          "quote": "Spontaneous puberty was observed in 57% of the patients."
+        },
+        {
+          "src": "S5",
+          "quote": "NR5A1 variants were the most prevalent molecular defects (n = 6), and four of five patients harbouring them developed spontaneous puberty."
+        },
+        {
+          "src": "S5",
+          "quote": "All the patients reported satisfaction with their final gender, and most of them with their sexual life."
+        },
+        {
+          "src": "S5",
+          "quote": "Gender change was observed in four patients, two from each sex assignment group; all patients reported satisfaction with their gender at final evaluation."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "Genetic Causes",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SOX9, SRY, WT1, WWOX, ZFPM2, GATA4, NR0B1, NR5A1, MAP3K1, VAMP7, DHX37."
+        }
+      ],
+      "value": "Multiple genes"
+    },
+    {
+      "text": "Spontaneous Puberty",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Spontaneous puberty was observed in 57% of the patients."
+        }
+      ],
+      "value": "57%"
+    },
+    {
+      "text": "Gonadal Tumour Risk",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Germ cell tumours were found in two postpubertal patients (one with an abdominal gonad and one patient with Frasier syndrome)."
+        }
+      ],
+      "value": "Present in some cases"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Changes in genes such as NR5A1 can stop the testes developing normally.\nThe gene called NR5A1 makes a type of protein that helps control signals between the brain, glands and sex organs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "NR5A1 (also known as SF1) encodes an orphan nuclear receptor, which regulates the hypothalamic-pituitary-gonadal-adrenal axis."
+        },
+        {
+          "src": "S3",
+          "quote": "In our case, it was the NR5A1 mutation that caused gonadal dysgenesis and resulted in 46,XY DSD."
+        }
+      ]
+    },
+    {
+      "text": "Müllerian structures may persist because anti-Müllerian hormone production is impaired.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "SF-1 binds to and activates testis-specific enhancer of SOX9 core (TESCO), and associates with SOX9 to regulate the anti-Müllerian hormone expression, which lead to the regression of Müllerian structures."
+        },
+        {
+          "src": "S2",
+          "quote": "46, XY partial gonadal dysgenesis is a rare condition characterized by a varying degree of testicular dysgenesis, ambiguous genitalia, and usually absence of regression of Müllerian structures."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, individuals may have ambiguous genitalia, undescended gonads, or a rudimentary uterus.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genital examination showed a 2 cm long phallus (−2 SDS), penoscrotal hypospadias, partially fused shawl-like labioscrotal folds, and two palpable structures compatible with gonads in inguinal regions."
+        },
+        {
+          "src": "S4",
+          "quote": "Abdomino-pelvic ultrasound revealed a rudimentary uterus and 2 gonads in the labioscrotal folds: right 11 × 4 × 7 mm and left 12 × 6 × 7 mm, both slightly reduced as compared to normal size."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Birth"
+    },
+    {
+      "text": "During adolescence, spontaneous puberty may occur in some individuals, while others may require hormonal therapy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Spontaneous puberty was observed in 57% of the patients."
+        },
+        {
+          "src": "S3",
+          "quote": "After bilateral orchiectomy, a feminizing hormonal treatment of 0.5 mg/day of estradiol valerate tablets was started, which resulted in regression of hirsutism and clitoromegaly."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "Underdeveloped testes or streak gonads, which may increase the risk of gonadal tumours.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gonadal dysgenesis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Germ cell tumours were found in two postpubertal patients (one with an abdominal gonad and one patient with Frasier syndrome)."
+        },
+        {
+          "src": "S2",
+          "quote": "The decision on sex assignment may be even more difficult, since future gender identity, limitations of genital reconstructive surgery and the potential for development of gonadal tumors have to be taken into consideration."
+        }
+      ],
+      "part": "Gonads",
+      "name": "Gonads"
+    },
+    {
+      "text": "Ambiguous genitalia, hypospadias, micropenis, or clitoral hypertrophy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ambiguous genitalia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypospadias: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Micropenis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Clitoral hypertrophy: Very frequent (99-80%)."
+        }
+      ],
+      "part": "External genitalia",
+      "name": "External genitalia"
+    },
+    {
+      "text": "Persistence of Müllerian structures such as the uterus and fallopian tubes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "46, XY partial gonadal dysgenesis is a rare condition characterized by a varying degree of testicular dysgenesis, ambiguous genitalia, and usually absence of regression of Müllerian structures."
+        }
+      ],
+      "part": "Internal genitalia",
+      "name": "Internal genitalia"
+    },
+    {
+      "text": "Altered hormone levels, including elevated follicle-stimulating hormone and luteinizing hormone, and decreased testosterone.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Elevated circulating follicle stimulating hormone level: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Decreased serum testosterone concentration: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated circulating luteinizing hormone level: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Endocrine system",
+      "name": "Endocrine system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis involves a combination of clinical examination, hormonal testing, imaging, and genetic analysis. Karyotyping confirms the 46,XY chromosome pattern, while genetic sequencing can identify specific gene variants.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The diagnosis of 46,XY gonadal dysgenesis was established through an integrated evaluation that included clinical assessment, hormonal laboratory, abdominopelvic imaging, histological studies, and genetic testing."
+        },
+        {
+          "src": "S3",
+          "quote": "The cytogenetics revealed a 46,XY karyotype and DNA sequencing shown a variant in NR5A1."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, initial genetic tests may be negative, and reanalysis of sequencing data may be needed to find the cause.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "When the initial NGS assessment results are negative, reanalysis of sequencing data has been shown to improve the diagnostic yield if advances in analytical capacity (including bioinformatic tools, filtering and prioritisation strategies, and coverage) are incorporated, together with an updated clinical characterisation of the patient’s phenotype."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Testosterone therapy may be used to support male secondary sexual characteristics in individuals assigned male.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Administration of testosterone, removal of the uterus and adnexes, in addition to repair of the hypospadia permitted an almost normal penis to be formed with normal male micturition."
+        }
+      ],
+      "name": "Testosterone",
+      "use": "Support male development",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Estradiol therapy may be used for feminizing hormonal treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "After bilateral orchiectomy, a feminizing hormonal treatment of 0.5 mg/day of estradiol valerate tablets was started, which resulted in regression of hirsutism and clitoromegaly."
+        }
+      ],
+      "name": "Estradiol",
+      "use": "Feminizing hormonal treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical interventions such as hypospadias repair or gonadectomy may be performed to manage genital anomalies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Administration of testosterone, removal of the uterus and adnexes, in addition to repair of the hypospadia permitted an almost normal penis to be formed with normal male micturition."
+        },
+        {
+          "src": "S3",
+          "quote": "The patient underwent bilateral orchiectomy at age 12 years and was given a feminizing hormonal treatment of 0.5 mg/day of estradiol valerate tablets."
+        }
+      ],
+      "name": "Surgery",
+      "use": "Manage genital anomalies",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can be inherited in various ways, including autosomal dominant, autosomal recessive, X-linked recessive, or Y-linked patterns.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, X-linked recessive, Y-linked."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "All report satisfaction with their final gender and most with their sexual life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "All the patients reported satisfaction with their final gender, and most of them with their sexual life."
+        }
+      ],
+      "title": "Gender and sexual health"
+    },
+    {
+      "text": "Growth may be affected, particularly in syndromic cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Prenatal and postnatal growth failure has been described in patients with syndromic 46,XY DSD."
+        }
+      ],
+      "title": "Growth and development"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific genetic tests are needed to confirm the diagnosis?",
+        "How will the results of genetic testing affect the management plan?",
+        "What are the chances of this condition occurring in future siblings?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the benefits and risks of hormonal therapy for my child?",
+        "What surgical options are available, and when are they typically performed?",
+        "How will we monitor for potential complications like gonadal tumours?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "What kind of psychological support is available for my child and our family?",
+        "How often will my child need follow-up appointments as they grow older?",
+        "What should we expect in terms of fertility and sexual health in the future?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact prevalence of 46,XY partial gonadal dysgenesis worldwide is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, the specific genetic cause may not be identified even after extensive testing, and functional studies are needed to confirm the role of candidate genes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Functional studies of the proposed candidate genes could clarify whether haploinsufficiency contributes to any of the features associated with this non-recurrent deletion, helping to establish more precise genotype–phenotype correlations, guide comprehensive assessments of affected organ systems, and support individualised clinical follow-up."
+        }
+      ]
+    }
+  ]
+}

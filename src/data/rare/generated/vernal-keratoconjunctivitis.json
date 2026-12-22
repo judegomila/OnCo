@@ -1,0 +1,633 @@
+{
+  "orpha": "70476",
+  "slug": "vernal-keratoconjunctivitis",
+  "name": "Vernal keratoconjunctivitis",
+  "synonyms": [
+    "Spring catarrh"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:70476",
+      "url": "https://www.orpha.net/en/disease/detail/70476",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Leonardi 2013: Management of vernal keratoconjunctivitis",
+      "url": "https://doi.org/10.1007/s40123-013-0019-y",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Gupta 2001: Topical cyclosporin A in the management of vernal keratoconjunctivitis",
+      "url": "https://doi.org/10.1038/eye.2001.10",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Feizi 2021: Management of corneal complications in vernal keratoconjunctivitis: A review",
+      "url": "https://doi.org/10.1016/j.jtos.2020.10.005",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Sridhar 2001: Amniotic membrane transplantation in the management of shield ulcers of vernal keratoconjunctivitis",
+      "url": "https://doi.org/10.1016/s0161-6420(01)00622-4",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Verin 1999: Nedocromil sodium eye drops are more effective than sodium cromoglycate eye drops for the long-term management of vernal keratoconjunctivitis",
+      "url": "https://doi.org/10.1046/j.1365-2222.1999.00501.x",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Mehta 2022: Diagnosis, Management, and Treatment of Vernal Keratoconjunctivitis in Asia: Recommendations From the Management of Vernal Keratoconjunctivitis in Asia Expert Working Group",
+      "url": "https://doi.org/10.3389/fmed.2022.882240",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Singhal 2019: Vernal Keratoconjunctivitis",
+      "url": "https://doi.org/10.1016/j.survophthal.2018.12.001",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Addis 2018: Vernal keratoconjunctivitis",
+      "url": "https://doi.org/10.2147/opth.s129552",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Bruschi 2023: Vernal Keratoconjunctivitis: A Systematic Review",
+      "url": "https://doi.org/10.1007/s12016-023-08970-4",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Wajnsztajn 2021: Vernal keratoconjunctivitis and keratoconus",
+      "url": "https://doi.org/10.1097/aci.0000000000000765",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Zicari 2019: Vernal Keratoconjunctivitis: an update focused on clinical grading system",
+      "url": "https://doi.org/10.1186/s13052-019-0656-4",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Sacchetti 2021: Understanding Vernal Keratoconjunctivitis: Beyond Allergic Mechanisms",
+      "url": "https://doi.org/10.3390/life11101012",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Chigbu 2021: Immunopharmacology in Vernal Keratoconjunctivitis: Current and Future Perspectives",
+      "url": "https://doi.org/10.3390/ph14070658",
+      "kind": "review"
+    },
+    "S21": {
+      "label": "Sacchetti 2007: Development and testing of the quality of life in children with vernal keratoconjunctivitis questionnaire",
+      "url": "https://doi.org/10.1016/j.ajo.2007.06.028",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Hu 2007: The differences of tear function and ocular surface findings in patients with atopic keratoconjunctivitis and vernal keratoconjunctivitis",
+      "url": "https://doi.org/10.1111/j.1398-9995.2007.01414.x",
+      "kind": "study"
+    },
+    "S35": {
+      "label": "FDA label: CROMOLYN",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0527eaca-7774-42de-aeca-bb23f05fbe02",
+      "kind": "label"
+    },
+    "S36": {
+      "label": "FDA label: Verkazia",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=48651d30-9e6e-74b0-e063-6294a90a8337",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Vernal keratoconjunctivitis is a chronic allergic eye disease that mainly affects children and young adults. It causes itching and light sensitivity, and can damage the clear front surface of the eye, which may lead to vision problems.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Vernal keratoconjunctivitis (VKC) is a relatively rare, chronic form of ocular allergy that can potentially cause severe visual complications. Affecting mainly children and young adults, it is an IgE- and T cell-mediated disease, leading to a chronic inflammation in which eosinophil, lymphocyte and structural cell activation are involved."
+      },
+      {
+        "src": "S12",
+        "quote": "VKC is characterized by itching, photophobia, white mucous discharge, lacrimation, foreign body sensation, and pain due to corneal involvement of shield ulcers."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Vernal keratoconjunctivitis is a chronic allergic inflammation of the eye that mainly affects children and young adults. It is driven by immune cells, including eosinophils and T cells, and often follows a seasonal pattern, though year-round symptoms can occur. The condition is more common in warm, dry climates and affects boys more often than girls.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Vernal keratoconjunctivitis (VKC) is a relatively rare, chronic form of ocular allergy that can potentially cause severe visual complications. Affecting mainly children and young adults, it is an IgE- and T cell-mediated disease, leading to a chronic inflammation in which eosinophil, lymphocyte and structural cell activation are involved."
+        },
+        {
+          "src": "S11",
+          "quote": "Vernal keratoconjunctivitis (VKC) is a chronic allergic conjunctivitis that is most often seen in young, males. Although most types of allergic conjunctivitis do not affect vision, VKC is unusual in that damage to the cornea from the condition can result in vision loss. Although it is typically seasonal, year-round symptoms can be seen, which can lead to uncertain diagnoses being made."
+        },
+        {
+          "src": "S8",
+          "quote": "It is more prevalent in warm, dry, and windy climates, and often has a substantial impact on a patient's quality of life."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on a clinical examination by an eye specialist, as there are no specific biomarkers that confirm the condition. There are no standard diagnostic criteria, which can make diagnosis difficult.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The diagnosis is clinical, as no sure biomarkers pathognomonic of the disease have yet been identified."
+        },
+        {
+          "src": "S14",
+          "quote": "Currently there are no standardized criteria for diagnosis of VKC and there is no uniformity to define disease severity, which makes difficult to diagnose and treat the disease."
+        }
+      ]
+    },
+    {
+      "text": "Treatment aims to control inflammation and prevent long-term damage. It usually involves a combination of eye drops, including antihistamines, mast cell stabilizers, and immunomodulators like cyclosporine or tacrolimus. In severe cases, steroid eye drops may be used to reduce inflammation, but they can cause serious side effects such as high pressure in the eye and cataracts.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment of VKC requires a multiple approach that includes conservative measures and pharmacologic treatment. Patients and parents should be made aware of the long duration of disease, its chronic evolution and possible complications. Treatment should be based on the duration and frequency of symptoms and the severity of corneal involvement. Mast cell stabilizers and antihistamines have been proven to be effective for the treatment of mild to moderate forms of VKC. In the most severe cases, topical steroids can be used as rescue medication to reduce conjunctival and corneal inflammation. Immunomodulators that have been investigated for VKC treatment include topical ocular preparations of cyclosporine A and tacrolimus."
+        },
+        {
+          "src": "S7",
+          "quote": "Corticosteroids are effective but also cause serious topical side-effects in the eye, such as glaucoma and cataracts."
+        }
+      ]
+    },
+    {
+      "text": "Regular follow-up is essential to monitor for complications, particularly changes in the shape of the cornea. An annual check with a special corneal mapping test is recommended to detect keratoconus early. If keratoconus develops, procedures such as cross-linking or corneal ring implantation may be needed to manage it.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "An annual evaluation of these patients with corneal topography and/or tomography is essential for early detection of keratoconus and its timely management that includes collagen cross-linking and intrastromal corneal ring segment implantation."
+        },
+        {
+          "src": "S13",
+          "quote": "Patients with VKC should be closely monitored for KC. Prompt recognition of VKC and KC allows tight control of KC pathogenesis mechanisms, timely management of KC progression and preservation of vision and quality of life of young patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Who it affects",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Vernal keratoconjunctivitis (VKC) is a chronic, recurrent, inflammatory disease of the cornea and conjunctiva mostly affecting boys in prepubertal age."
+        }
+      ],
+      "value": "Mostly boys in prepubertal age"
+    },
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-5 / 10 000."
+        }
+      ],
+      "value": "1 to 5 in 10,000 in Europe"
+    },
+    {
+      "text": "Main symptom",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The primary symptom is intense ocular pruritus, often significant enough to affect activities of daily living."
+        }
+      ],
+      "value": "Intense itching"
+    },
+    {
+      "text": "Risk to vision",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "There is also a risk of corneal involvement, which leads to irreversible vision loss in approximately 6% of patients."
+        }
+      ],
+      "value": "About 6% may have irreversible vision loss"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The immune system reacts in the eye, causing an allergic response. The condition is more common in warm, dry climates.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "it is an IgE- and T cell-mediated disease, leading to a chronic inflammation in which eosinophil, lymphocyte and structural cell activation are involved."
+        },
+        {
+          "src": "S8",
+          "quote": "It is more prevalent in warm, dry, and windy climates, and often has a substantial impact on a patient's quality of life."
+        }
+      ]
+    },
+    {
+      "text": "Inflammatory cells, including eosinophils and T cells, are involved in the condition. The main symptom is intense itching, which can be significant enough to affect daily activities.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The predominant cell types involved are CD4 T cells and eosinophils."
+        },
+        {
+          "src": "S16",
+          "quote": "The primary symptom is intense ocular pruritus, often significant enough to affect activities of daily living."
+        }
+      ]
+    },
+    {
+      "text": "The condition can cause sores on the surface of the cornea, called shield ulcers, which can cause pain.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "VKC is characterized by itching, photophobia, white mucous discharge, lacrimation, foreign body sensation, and pain due to corneal involvement of shield ulcers."
+        }
+      ]
+    },
+    {
+      "text": "If the inflammation continues over time, it can change the shape of the cornea or cause scarring, which can blur vision.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "chronic recurrent inflammation can cause long-term visual impairment due to corneal complications including shield ulcers, infectious keratitis, keratoconus, corneal opacities, and limbal stem cell deficiency."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition usually starts in childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Onset"
+    },
+    {
+      "text": "Symptoms are often seasonal, but can occur all year round.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Although it is typically seasonal, year-round symptoms can be seen, which can lead to uncertain diagnoses being made."
+        }
+      ],
+      "age": "",
+      "title": "Course"
+    },
+    {
+      "text": "The disease often has a self-limiting course, but the risk of long-term complications remains if the cornea was damaged.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although VKC has a self-limiting course, chronic recurrent inflammation can cause long-term visual impairment due to corneal complications including shield ulcers, infectious keratitis, keratoconus, corneal opacities, and limbal stem cell deficiency."
+        }
+      ],
+      "age": "",
+      "title": "Resolution"
+    }
+  ],
+  "body": [
+    {
+      "text": "The conjunctiva, the clear film covering the white of the eye, can become abnormal. This is very frequent in the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal conjunctiva morphology: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Conjunctiva",
+      "name": "Conjunctiva"
+    },
+    {
+      "text": "The cornea, the clear front window of the eye, can become abnormal. This is very frequent in the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal cornea morphology: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Cornea",
+      "name": "Cornea"
+    },
+    {
+      "text": "The eyes may water excessively and be sensitive to light, making it hard to keep them open.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Photophobia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Epiphora: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Eyes in general",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [
+    {
+      "text": "An annual check of the cornea's shape using a special mapping test is recommended to detect keratoconus early.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "An annual evaluation of these patients with corneal topography and/or tomography is essential for early detection of keratoconus and its timely management that includes collagen cross-linking and intrastromal corneal ring segment implantation."
+        }
+      ],
+      "organ": "Cornea",
+      "test": "Corneal topography or tomography",
+      "who": "People with VKC",
+      "start": "",
+      "repeat": "Annually"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made by an eye specialist based on a clinical examination. There are no specific blood tests or scans that can confirm the condition.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The diagnosis is clinical, as no sure biomarkers pathognomonic of the disease have yet been identified."
+        }
+      ]
+    },
+    {
+      "text": "Because there are no standard diagnostic criteria, and because symptoms can occur all year round, the condition can be missed or misdiagnosed.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Currently there are no standardized criteria for diagnosis of VKC and there is no uniformity to define disease severity, which makes difficult to diagnose and treat the disease."
+        },
+        {
+          "src": "S11",
+          "quote": "Although it is typically seasonal, year-round symptoms can be seen, which can lead to uncertain diagnoses being made."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Vernal keratoconjunctivitis can be mistaken for other forms of allergic conjunctivitis, such as atopic keratoconjunctivitis. The two can be told apart by looking at the tear film and the cells on the eye's surface, which show different patterns in each condition.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Differences of the infiltrates, higher level of tear instability, lower corneal sensitivity, up-regulation of MUC1, 2, and 4, and down regulation of MUC5AC were important differential features of the ocular surface disease in AKC compared with VKC."
+        }
+      ],
+      "name": "Atopic keratoconjunctivitis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Cromolyn sodium is an eye drop used to treat vernal keratoconjunctivitis. Mast cell stabilizers, a type of eye drop, have been shown to be effective for mild to moderate forms of the condition.",
+      "evidence": [
+        {
+          "src": "S35",
+          "quote": "Cromolyn sodium ophthalmic solution, USP 4% is indicated in the treatment of vernal keratoconjunctivitis, vernal conjunctivitis, and vernal keratitis."
+        },
+        {
+          "src": "S35",
+          "quote": "The most frequently reported adverse reaction attributed to the use of cromolyn sodium ophthalmic solution, USP 4%, on the basis of reoccurrence following readministration, is transient ocular stinging or burning upon instillation."
+        },
+        {
+          "src": "S2",
+          "quote": "Mast cell stabilizers and antihistamines have been proven to be effective for the treatment of mild to moderate forms of VKC."
+        }
+      ],
+      "name": "Cromolyn sodium",
+      "use": "VKC",
+      "watch": "The most common side effect is a temporary stinging or burning feeling when the drop is put in the eye.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Cyclosporine is a topical medicine used for longer-term control of the disease. It has been shown to be effective and safe, without significant side effects.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Topical cyclosporine A has been proven to be effective in the long-term treatment of VKC, significantly improving signs and symptoms without significant side effects."
+        },
+        {
+          "src": "S3",
+          "quote": "Topical cyclosporin is a safe and effective treatment in vernal keratoconjunctivitis."
+        }
+      ],
+      "name": "Cyclosporine",
+      "use": "Long-term control of VKC",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Verkazia is an eye drop that has been approved by the US Food and Drug Administration for the treatment of vernal keratoconjunctivitis in children and adults. It is a calcineurin inhibitor immunosuppressant.",
+      "evidence": [
+        {
+          "src": "S36",
+          "quote": "Verkazia ophthalmic emulsion is indicated for the treatment of vernal keratoconjunctivitis (VKC) in children and adults."
+        },
+        {
+          "src": "S36",
+          "quote": "Verkazia ophthalmic emulsion is a calcineurin inhibitor immunosuppressant indicated for the treatment of vernal keratoconjunctivitis in children and adults ( 1 )"
+        },
+        {
+          "src": "S36",
+          "quote": "The most common adverse reactions reported in greater than 5% of patients were eye pain (12%) and eye pruritus (8%) which were usually transitory and occurred during instillation (Table 1)."
+        }
+      ],
+      "name": "Verkazia",
+      "use": "VKC in children and adults",
+      "watch": "The most common side effects are eye pain and itching, which usually happen when the drop is put in and go away quickly.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Steroid eye drops are used as rescue medication in the most severe cases to reduce inflammation. They are effective but can cause serious side effects, such as high pressure in the eye or cataracts.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the most severe cases, topical steroids can be used as rescue medication to reduce conjunctival and corneal inflammation."
+        },
+        {
+          "src": "S7",
+          "quote": "Corticosteroids are effective but also cause serious topical side-effects in the eye, such as glaucoma and cataracts."
+        }
+      ],
+      "name": "Steroid eye drops",
+      "use": "Short-term control of severe inflammation",
+      "watch": "They can cause serious side effects, such as high pressure in the eye (glaucoma) and cataracts.",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to scrape away a tough patch on the cornea, called debridement, might be necessary for a shield ulcer with an inflammatory plaque. This can be done with or without a patch made from donated tissue, called an amniotic membrane, to help the eye heal.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "For shield ulcer with inflammatory plaque, however, surgical debridement with or without amniotic membrane transplantation might be necessary."
+        },
+        {
+          "src": "S5",
+          "quote": "Amniotic membrane transplantation in combination with debridement is an effective surgical modality in the management of severe shield ulcers."
+        }
+      ],
+      "name": "Surgical debridement and amniotic membrane transplantation",
+      "use": "Severe shield ulcers",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If keratoconus develops, a procedure called collagen cross-linking can be used as part of its management.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "An annual evaluation of these patients with corneal topography and/or tomography is essential for early detection of keratoconus and its timely management that includes collagen cross-linking and intrastromal corneal ring segment implantation."
+        }
+      ],
+      "name": "Collagen cross-linking",
+      "use": "Keratoconus that develops as a complication of VKC",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In very advanced cases of keratoconus, a corneal transplant may be required. This can result in excellent visual outcomes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Corneal transplantation may be required in the advanced stage of keratoconus. Both penetrating keratoplasty and deep anterior lamellar keratoplasty can result in excellent visual outcomes in keratoconic eyes with concomitant VKC."
+        },
+        {
+          "src": "S4",
+          "quote": "Appropriate management of inflammation in the perioperative period is crucial for achieving successful outcomes after corneal transplantation."
+        }
+      ],
+      "name": "Corneal transplantation",
+      "use": "Advanced keratoconus",
+      "watch": "It is crucial to control the inflammation in the eye before and after the surgery for successful outcomes.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Vernal keratoconjunctivitis is not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The intense itching and discomfort can make it hard for a child to enjoy activities like swimming and sports.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "The children's greatest concerns were limitations on going to the pool (71%), playing sports (58%), and meeting friends (58%)."
+        },
+        {
+          "src": "S16",
+          "quote": "The primary symptom is intense ocular pruritus, often significant enough to affect activities of daily living."
+        }
+      ],
+      "title": "School and daily life"
+    },
+    {
+      "text": "Because the condition can affect vision, aggressive management is necessary, especially since vision loss in childhood can be permanent.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "As such, aggressive management of VKC is necessary, especially since vision loss in the amblyogenic age range can be permanent."
+        }
+      ],
+      "title": "Vision and learning"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the disease always seasonal?",
+      "a": {
+        "text": "Some sources describe it as a seasonal condition, although year-round symptoms can occur.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "Vernal keratoconjunctivitis, a chronic bilateral seasonal allergic inflammatory disease of the eye, is an important cause of visual debilitation and impairment of quality of life in children and young adults in certain parts of the world such as the Mediterranean areas, Central and West Africa, the Middle East, Japan, the Indian subcontinent, and South America."
+          },
+          {
+            "src": "S11",
+            "quote": "Although it is typically seasonal, year-round symptoms can be seen, which can lead to uncertain diagnoses being made."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources note that while it is often seasonal, symptoms can occur all year round, which can make diagnosis more difficult.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "Although it is typically seasonal, year-round symptoms can be seen, which can lead to uncertain diagnoses being made."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "How severe is my child's case, and what is the plan to prevent damage to the cornea?",
+        "Which eye drops should we use, and how often?",
+        "What are the signs that the treatment is not working?"
+      ]
+    },
+    {
+      "when": "During follow-up",
+      "qs": [
+        "Do we need to do the corneal shape test again, and when?",
+        "Can we reduce the number of eye drops if the symptoms are better?",
+        "What should we do if a flare-up happens in the summer?"
+      ]
+    },
+    {
+      "when": "About long-term care",
+      "qs": [
+        "Will my child outgrow this condition, and when can we expect that?",
+        "Are there any activities we should avoid to protect the eyes?",
+        "Who should we see if the vision starts to blur?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not fully understood. While it is an allergic reaction, about half of the people who have it do not have a known allergy, which suggests other factors may be involved.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The pathogenesis of VKC has not yet been completely understood, and it is still controversial. In fact, VKC is considered an ocular allergic disease due to the involvement of immunoglobulin E, eosinophils, and mast cells, and of a lymphocyte T-helper type 2 reaction. However, approximately half of VKC patients have negative allergological history and testing, suggesting that other pathogenic mechanisms participate in VKC development and severity."
+        }
+      ]
+    },
+    {
+      "text": "There are no standard rules for how to diagnose the condition or how to measure how severe it is, which makes it hard for doctors to compare treatments and decide on the best course of action.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Currently there are no standardized criteria for diagnosis of VKC and there is no uniformity to define disease severity, which makes difficult to diagnose and treat the disease."
+        }
+      ]
+    },
+    {
+      "text": "An effective and safe treatment modality for the chronic form of the disease is still being researched.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Surgery is required for the management of complications such as shield ulcer and corneal ectasia or opacity; however, the disease process and management are largely well defined, and genetic predisposition factors responsible for chronicity and an effective albeit safe treatment modality for the chronic form of the disease need further research."
+        }
+      ]
+    }
+  ]
+}

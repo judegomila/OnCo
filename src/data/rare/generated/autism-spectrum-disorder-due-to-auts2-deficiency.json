@@ -1,0 +1,524 @@
+{
+  "orpha": "352490",
+  "slug": "autism-spectrum-disorder-due-to-auts2-deficiency",
+  "name": "Autism spectrum disorder due to AUTS2 deficiency",
+  "synonyms": [
+    "ASD due to AUTS2 deficiency",
+    "AUTS2 syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:352490",
+      "url": "https://www.orpha.net/en/disease/detail/352490",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Hori 2017: Neuronal Migration and AUTS2 Syndrome",
+      "url": "https://doi.org/10.3390/brainsci7050054",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Biel 2022: AUTS2 Syndrome: Molecular Mechanisms and Model Systems",
+      "url": "https://doi.org/10.3389/fnmol.2022.858582",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Sanchez-Jimeno 2021: Attention Deficit Hyperactivity and Autism Spectrum Disorders as the Core Symptoms of AUTS2 Syndrome: Description of Five New Patients and Update of the Frequency of Manifestations and Genotype-Phenotype Correlation",
+      "url": "https://doi.org/10.3390/genes12091360",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Pauli 2021: Comparing a Novel Malformation Syndrome Caused by Pathogenic Variants in FBRSL1 to AUTS2 Syndrome",
+      "url": "https://doi.org/10.3389/fcell.2021.779009",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Sengun 2016: AUTS2 Syndrome in a 68-year-old female: Natural history and further delineation of the phenotype",
+      "url": "https://doi.org/10.1002/ajmg.a.37882",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Autism spectrum disorder due to AUTS2 deficiency is a genetic condition. It causes learning difficulties, speech delays, and physical features like a smaller head size.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Autism spectrum disorder due to AUTS2 deficiency. ORPHA:352490. Also called: ASD due to AUTS2 deficiency; AUTS2 syndrome."
+      },
+      {
+        "src": "S1",
+        "quote": "Delayed speech and language development: Very frequent (99-80%). Intellectual disability: Very frequent (99-80%). Abnormal facial shape: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Microcephaly: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "This condition is caused by changes in the AUTS2 gene, which is found on chromosome 7. The gene helps control how brain cells move during development.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The AUTS2 gene (also recently named as the “activator of transcription and developmental regulator” by the HUGO Gene Nomenclature Committee (HGNC), #14262) located on chromosome 7q11.22, was initially linked with ASDs in a study by Sultana et al., who reported that the AUTS2 gene locus was disrupted by a de novo balanced translocation in two monozygotic twins with ASDs."
+        },
+        {
+          "src": "S2",
+          "quote": "Recently, a key gene for various psychiatric diseases, the Autism susceptibility candidate 2 ( AUTS2 ), has been shown to regulate neuronal migration, which gives new insight into understanding this question."
+        }
+      ]
+    },
+    {
+      "text": "The condition is known as AUTS2 syndrome. It is a genetic disorder that can affect many parts of the body. The most common features are intellectual disability and a smaller than average head size (microcephaly). The severity of the condition can vary widely between people.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "AUTS2 syndrome is a genetic disorder that causes intellectual disability, microcephaly, and other phenotypes."
+        },
+        {
+          "src": "S3",
+          "quote": "The most common phenotypes are intellectual disability (ID) and microcephaly. Although the AUTS2 gene was named for autism susceptibility, many AUTS2 syndrome patients have an outgoing personality in childhood. Rather, the most frequent trait is ID (or developmental delay), mild to severe, in virtually all patients."
+        },
+        {
+          "src": "S4",
+          "quote": "Disruption of AUTS2 causes a syndromic form of intellectual disability (ID) known as AUTS2 syndrome (OMIM #615834), characterized by a highly variable phenotype consisting of global developmental delay (GDD) and/or ID commonly associated with the combination of microcephaly, short stature, feeding difficulties, and hypotonia, as well as recognizable facial dysmorphic features."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern, which means only one copy of the changed gene is needed to cause the condition. Most cases are caused by a new (de novo) change in the gene, meaning it was not inherited from a parent. The condition is very rare, affecting fewer than 1 in 1,000,000 people worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S4",
+          "quote": "Most variants reported to date are de novo intragenic deletions, involving one or more exons, while pathogenic sequence variants in AUTS2 only represent a small fraction of the AUTS2 mutational spectrum."
+        }
+      ]
+    },
+    {
+      "text": "The AUTS2 protein has two main jobs in the body. In the cell nucleus, it helps control which genes are turned on or off. In the cytoplasm, it helps control the cell's internal skeleton, which is important for brain cells to move and grow correctly during development. When these functions are disrupted, it can lead to the features seen in AUTS2 syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Interestingly, the AUTS2 protein has dual functions: Cytoplasmic AUTS2 regulates actin cytoskeleton to control neuronal migration and neurite extension, while nuclear AUTS2 controls transcription of various genes as a component of the polycomb complex 1 (PRC1)."
+        },
+        {
+          "src": "S3",
+          "quote": "During development, AUTS2 is expressed by specific progenitor cell and neuron types, including pyramidal neurons and Purkinje cells. AUTS2 localizes mainly in cell nuclei, where it regulates transcription and RNA metabolism. Some studies have detected AUTS2 in neurites, where it may regulate cytoskeletal dynamics."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "The most common feature is intellectual disability, which is seen in 98% of people with the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The major traits and their frequency are ID (98%), microcephaly (65%), feeding difficulties (62%), attention deficit hyperactivity disorder (ADHD) (54%), and autistic traits (52%)."
+        }
+      ],
+      "value": "98%"
+    },
+    {
+      "text": "A smaller than average head size (microcephaly) is seen in 65% of people with the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The major traits and their frequency are ID (98%), microcephaly (65%), feeding difficulties (62%), attention deficit hyperactivity disorder (ADHD) (54%), and autistic traits (52%)."
+        }
+      ],
+      "value": "65%"
+    },
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern, but most cases are new (de novo) and not inherited from a parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S4",
+          "quote": "Most variants reported to date are de novo intragenic deletions, involving one or more exons, while pathogenic sequence variants in AUTS2 only represent a small fraction of the AUTS2 mutational spectrum."
+        }
+      ],
+      "value": "Autosomal dominant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change occurs in the AUTS2 gene, which is usually a new (de novo) change and not inherited from a parent.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most variants reported to date are de novo intragenic deletions, involving one or more exons, while pathogenic sequence variants in AUTS2 only represent a small fraction of the AUTS2 mutational spectrum."
+        }
+      ]
+    },
+    {
+      "text": "The AUTS2 gene helps control how brain cells move during development.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recently, a key gene for various psychiatric diseases, the Autism susceptibility candidate 2 ( AUTS2 ), has been shown to regulate neuronal migration, which gives new insight into understanding this question."
+        }
+      ]
+    },
+    {
+      "text": "This condition can lead to intellectual disability and a smaller head size.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "AUTS2 syndrome is a genetic disorder that causes intellectual disability, microcephaly, and other phenotypes."
+        }
+      ]
+    },
+    {
+      "text": "The condition can also affect other parts of the body, leading to physical features like a smaller head size, short stature, and differences in facial shape.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Disruption of AUTS2 causes a syndromic form of intellectual disability (ID) known as AUTS2 syndrome (OMIM #615834), characterized by a highly variable phenotype consisting of global developmental delay (GDD) and/or ID commonly associated with the combination of microcephaly, short stature, feeding difficulties, and hypotonia, as well as recognizable facial dysmorphic features."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In infancy, people with the condition may have feeding difficulties and low muscle tone (hypotonia).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Generalized hypotonia: Frequent (79-30%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "The condition is present from birth or in early infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Neonatal"
+    }
+  ],
+  "body": [
+    {
+      "text": "This can lead to learning difficulties and speech delays. Some people may also have seizures, which are occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "The head and face can be affected. This can include a smaller than average head size (microcephaly), differences in facial shape, and a narrow mouth. Some people may also have differences in their eyes, such as strabismus (crossed eyes) or proptosis (bulging eyes).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal facial shape: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Narrow mouth: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Strabismus: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Proptosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Head and face",
+      "name": "Head and face"
+    },
+    {
+      "text": "The body and muscles can be affected. This can include short stature, low muscle tone (hypotonia), and feeding difficulties in infancy. Some people may also have differences in their skeleton, such as scoliosis (curved spine) or kyphosis (rounded back).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Generalized hypotonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Kyphosis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Body and muscles",
+      "name": "Body and muscles"
+    },
+    {
+      "text": "The heart can occasionally be affected. This can include an abnormal heart shape or an atrial septal defect, which is a hole in the wall between the two upper chambers of the heart.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal heart morphology: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Atrial septal defect: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A clinical geneticist can evaluate a patient, which includes a detailed history, family history, and physical examination.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinical diagnosis of the patients was performed by a pediatric neurologist and patients were evaluated by a clinical geneticist, which included a detailed anamnesis, pedigree analysis, and physical examination."
+        }
+      ]
+    },
+    {
+      "text": "It is important to note that the facial features of the condition can be very subtle and may not be obvious, especially in younger children. This can make the diagnosis more challenging.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Identification of dysmorphic facial features, which are sometimes very subtle, is highly dependent on the experience of the observer and the age of the patients, and which in younger patients may not be evident."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The condition can be mistaken for other genetic conditions that cause learning difficulties and physical features. One of these is FBRSL1 syndrome. The two conditions share many features, but FBRSL1 syndrome is more likely to have a wider range of birth defects.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The clinical spectrum includes microcephaly, facial dysmorphism, cleft palate, skin creases, skeletal anomalies and contractures, postnatal growth retardation, global developmental delay as well as respiratory problems, hearing impairment and heart defects."
+        },
+        {
+          "src": "S5",
+          "quote": "A remarkable overlap between the two syndromes was observed with a wider spectrum and higher rate of congenital malformations in children with a pathogenic variant in FBRSL1."
+        }
+      ],
+      "name": "FBRSL1 syndrome"
+    },
+    {
+      "text": "This condition can be confused with Rubinstein-Taybi syndrome. Some people with changes in the AUTS2 gene have signs that overlap with Rubinstein-Taybi syndrome. But the two conditions are caused by changes in different genes. Recently, new harmful changes in a part of the AUTS2 gene called the HX repeat region were found in people whose signs overlap with Rubinstein-Taybi syndrome. Rubinstein-Taybi syndrome is a neurodevelopmental disorder. It can cause learning difficulties, autism spectrum disorders, a small head, unusual facial features, slow growth, large thumbs and big toes, and other health problems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Recently, de novo pathogenic variants in the HX repeat region of AUTS2 were described in patients with a phenotype overlapping with Rubinstein-Taybi syndrome."
+        },
+        {
+          "src": "S5",
+          "quote": "Rubinstein-Taybi syndrome (RSTS, OMIM 180849 and OMIM 613684) is a neurodevelopmental disorder characterized by intellectual disability, autism spectrum disorders, microcephaly, facial dysmorphism, growth retardation, large thumbs and hallux and a variable degree of additional malformations and symptoms (reviewed in )."
+        }
+      ],
+      "name": "Rubinstein-Taybi syndrome"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern. This means that only one copy of the changed gene is needed to cause the condition. However, most cases are caused by a new (de novo) change in the gene, meaning it was not inherited from a parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S4",
+          "quote": "Most variants reported to date are de novo intragenic deletions, involving one or more exons, while pathogenic sequence variants in AUTS2 only represent a small fraction of the AUTS2 mutational spectrum."
+        }
+      ],
+      "q": "Is the condition inherited?"
+    },
+    {
+      "text": "In some cases, the change in the gene is inherited from a parent who has a mild form of the condition or no features at all.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The ASSS revealed that patients with small deletions at the N-terminus of AUTS2 typically present a mild phenotype; in some cases, these deletions were inherited from a mildly or unaffected parent."
+        }
+      ],
+      "q": "What is the chance of having another child with the condition?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with the condition may have learning difficulties and speech delays.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Learning and speech"
+    },
+    {
+      "text": "People with the condition may have changes in behaviour, such as autistic features or attention deficit hyperactivity disorder (ADHD).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Autistic behavior: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Attention deficit hyperactivity disorder: Occasional (29-5%)."
+        }
+      ],
+      "title": "Behaviour"
+    },
+    {
+      "text": "People with the condition may have a smaller head size, short stature, low muscle tone (hypotonia), and feeding difficulties in infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short stature: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Generalized hypotonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Frequent (79-30%)."
+        }
+      ],
+      "title": "Physical features"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the condition more common in boys or girls?",
+      "a": {
+        "text": "One study found that 80% of the patients were male (4 out of 5).",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "A total of 80% of the patients were males (4 of 5), and the mean age (±SD) at diagnosis was 7 (±4.3) years, ranging from 14 months to 12 years."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another study reported a 68-year-old female with the condition, showing that it can affect both sexes.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Here we summarize the clinical and molecular findings in a 68-year-old female with dysmorphic features, mild-to-moderate intellectual disability, and behavioral findings suggesting autism spectrum disorder."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of genetic testing do you recommend for my child?",
+        "What are the chances of my child having a more severe form of the condition?",
+        "What kind of support and therapy will my child need?"
+      ]
+    },
+    {
+      "when": "After the diagnosis",
+      "qs": [
+        "What are the long-term effects of the condition?",
+        "How can we help my child with their learning and speech?",
+        "What should we look out for in terms of their physical health?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "What is the chance of having another child with the condition?",
+        "Should my partner and I have genetic testing?",
+        "Where can we find support for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood how the AUTS2 protein works in the body. More research is needed to understand how it affects the development of the brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The physiological roles of AUTS2 in neural development have not, however, been clarified despite the fact that multiple studies have implicated the involvement of AUTS2 in brain development."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known why some people with the condition have a more severe form than others. More research is needed to understand the factors that influence the severity of the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Many other questions also remain, however, regarding the pathogenic mechanisms underlying the occurrence of various types of neuropsychiatric illnesses in individuals with AUTS2 mutations as well as the phenotypic variations in AUTS2 syndrome."
+        }
+      ]
+    }
+  ]
+}

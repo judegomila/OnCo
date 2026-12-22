@@ -1,0 +1,332 @@
+{
+  "orpha": "100984",
+  "slug": "autosomal-dominant-spastic-paraplegia-type-3",
+  "name": "Autosomal dominant spastic paraplegia type 3",
+  "synonyms": [
+    "Autosomal dominant spastic paraplegia type 3A",
+    "SPG3A",
+    "Strümpell disease"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:100984",
+      "url": "https://www.orpha.net/en/disease/detail/100984",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Cooley 1990: Autosomal dominant familial spastic paraplegia: description of a large New England family and a study of management",
+      "url": "https://doi.org/10.1111/j.1469-8749.1990.tb08530.x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Rodrigues 2020: Determinants of age at onset in a Portuguese cohort of autosomal dominant spastic paraplegia",
+      "url": "https://doi.org/10.1016/j.jns.2019.116646",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "NCT04712812: Registry and Natural History Study for Early Onset Hereditary Spastic Paraplegia",
+      "url": "https://clinicaltrials.gov/study/NCT04712812",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Autosomal dominant spastic paraplegia type 3 is a genetic condition. It is passed from parent to child and can start in childhood or adulthood. Very frequent signs include stiffness in the legs and weakness in the lower legs.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Autosomal dominant spastic paraplegia type 3. ORPHA:100984. Also called: Autosomal dominant spastic paraplegia type 3A; SPG3A; Strümpell disease."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adult, Childhood."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      },
+      {
+        "src": "S1",
+        "quote": "Lower limb spasticity: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Distal lower limb muscle weakness: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Autosomal dominant spastic paraplegia type 3 (SPG3A) is linked to the ATL1 gene. It is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ATL1."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterised by stiffness (spasticity) and weakness in the lower limbs. Most people experience very frequent lower limb spasticity, hyperreflexia, and the Babinski sign, along with distal muscle weakness.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Lower limb spasticity: Very frequent (99-80%). Lower limb hyperreflexia: Very frequent (99-80%). Babinski sign: Very frequent (99-80%). Distal lower limb muscle weakness: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Gait disturbance and spastic gait are frequent, affecting 30 to 79% of people. Other occasional features include urinary urgency, motor delay, and impaired vibratory sensation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gait disturbance: Frequent (79-30%). Spastic gait: Frequent (79-30%). Distal lower limb amyotrophy: Frequent (79-30%). Ankle clonus: Frequent (79-30%). Urinary urgency: Occasional (29-5%). Motor delay: Occasional (29-5%). Impaired vibratory sensation: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "A study of a large New England family found that the condition had a homogeneous clinical course with nearly complete penetrance. In that family, onset occurred by three years of age with involvement limited to the lower extremities, after which no significant progression was noted.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In this family, ADFSP was found to have a homogeneous clinical course, with nearly complete penetrance. Onset, with involvement limited to the lower extremities, occurred by three years of age, after which no significant progression was noted."
+        }
+      ]
+    },
+    {
+      "text": "In a Portuguese study of families with hereditary spastic paraplegia, the average age when symptoms began was lower in later generations: 38.2 years in the first, 32.3 in the second, and 17.5 in the third. The authors say this fits an anticipation pattern.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Average age at onset was 38.2 years in the first generation, 32.3 years in the second and 17.5 years in the third, with a significant decrease of average age at onset between generations (p"
+        },
+        {
+          "src": "S3",
+          "quote": "Even though the age at onset could be affected by subjectivity, our results are consistent with the presence of an anticipation phenomenon in AD-HSP."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ATL1."
+        }
+      ],
+      "value": "ATL1 gene"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "A very frequent sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Lower limb spasticity: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Lower limb spasticity"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult, Childhood."
+        }
+      ],
+      "value": "Childhood or adulthood"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern, and the gene listed is ATL1.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ATL1."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "This causes stiffness and weakness in the lower limbs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Lower limb spasticity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Distal lower limb muscle weakness: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Gait disturbance and spastic gait are frequent signs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gait disturbance: Frequent (79-30%). Spastic gait: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In one large family, onset occurred by three years of age.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Onset, with involvement limited to the lower extremities, occurred by three years of age, after which no significant progression was noted."
+        }
+      ],
+      "age": "By 3 years",
+      "title": "Early childhood"
+    },
+    {
+      "text": "The condition can also start in adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult, Childhood."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The legs are the main part of the body affected, with stiffness, weakness, and muscle wasting in the lower limbs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Lower limb spasticity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Distal lower limb muscle weakness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Distal lower limb amyotrophy: Frequent (79-30%)."
+        }
+      ],
+      "part": "Legs",
+      "name": "Lower limbs"
+    },
+    {
+      "text": "Some people experience urinary urgency.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Urinary urgency: Occasional (29-5%)."
+        }
+      ],
+      "part": "Bladder",
+      "name": "Urinary system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Treatment is generally symptomatic, meaning it aims to improve quality of life rather than slow the disease progression.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Currently, the treatment for this disorder is generally symptomatic and available therapies improve quality of life, but are grossly inefficient in slowing the disease progression."
+        }
+      ],
+      "name": "Symptomatic treatment",
+      "use": "To improve quality of life",
+      "watch": "Therapies are inefficient in slowing disease progression",
+      "standing": "In use"
+    },
+    {
+      "text": "Starting intensive support early may help the youngest family members walk more usefully.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early, aggressive habilitative care may result in more functional ambulation for the youngest family members."
+        }
+      ],
+      "name": "Habilitative care",
+      "use": "To improve walking ability in young children",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Early, aggressive habilitative care may help young children walk more functionally.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early, aggressive habilitative care may result in more functional ambulation for the youngest family members."
+        }
+      ],
+      "title": "Movement and care"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis and genes",
+      "qs": [
+        "Which specific gene test was done to confirm the diagnosis?",
+        "What does the specific gene change mean for my child's future?",
+        "Should other family members be offered genetic testing?"
+      ]
+    },
+    {
+      "when": "About daily life and care",
+      "qs": [
+        "What kind of habilitative care is best for my child's age?",
+        "How can we help my child stay as mobile as possible?",
+        "What support is available for school or work?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "How might the condition change as my child gets older?",
+        "Are there any new treatments or trials we should know about?",
+        "What should we watch for in terms of new symptoms?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The researchers say their results are consistent with an anticipation phenomenon in autosomal dominant hereditary spastic paraplegia, though they note age at onset could be affected by subjectivity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Even though the age at onset could be affected by subjectivity, our results are consistent with the presence of an anticipation phenomenon in AD-HSP."
+        }
+      ]
+    }
+  ]
+}

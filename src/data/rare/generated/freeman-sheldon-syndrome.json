@@ -1,0 +1,758 @@
+{
+  "orpha": "2053",
+  "slug": "freeman-sheldon-syndrome",
+  "name": "Freeman-Sheldon syndrome",
+  "synonyms": [
+    "Craniocarpotarsal dysplasia",
+    "Craniocarpotarsal dystrophy",
+    "Distal arthrogryposis type 2A",
+    "Freeman-Burian syndrome",
+    "Whistling face syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2053",
+      "url": "https://www.orpha.net/en/disease/detail/2053",
+      "kind": "orphanet"
+    },
+    "S4": {
+      "label": "Kalliainen 2003: Surgical management of the hand in Freeman-Sheldon syndrome",
+      "url": "https://doi.org/10.1097/01.sap.0000044149.76364.d4",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Poling 2019: Identification and Recent Approaches for Evaluation, Operative Counseling, and Management in Patients With Freeman-Burian Syndrome: Principles for Global Treatment",
+      "url": "https://doi.org/10.1097/scs.0000000000005968",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Ohyama 1997: Freeman-Sheldon syndrome: case management from age 6 to 16 years",
+      "url": "https://doi.org/10.1597/1545-1569_1997_034_0151_fsscmf_2.3.co_2",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Poling 2019: Freeman-Burian syndrome",
+      "url": "https://doi.org/10.1186/s13023-018-0984-2",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Kamal 2020: Anesthesia Challenges in the Management of Freeman-Sheldon Syndrome: Report of Two Cases and Literature Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32008616/",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Stevenson 2006: Clinical characteristics and natural history of Freeman-Sheldon syndrome",
+      "url": "https://doi.org/10.1542/peds.2005-1219",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Freeman-Sheldon syndrome is a rare inherited condition that causes a characteristic facial appearance and stiff joints. It is not progressive and intelligence is normal.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Freeman-Sheldon syndrome. ORPHA:2053. Also called: Craniocarpotarsal dysplasia; Craniocarpotarsal dystrophy; Distal arthrogryposis type 2A; Freeman-Burian syndrome; Whistling face syndrome."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+      },
+      {
+        "src": "S1",
+        "quote": "Joint stiffness: Very frequent (99-80%)."
+      },
+      {
+        "src": "S9",
+        "quote": "Neuro-cognitive function is not impaired."
+      },
+      {
+        "src": "S9",
+        "quote": "Abortion in the case of suspected FBS, however, is not recommended due to the non-lethal, non-progressive, and non-cognitively impairing hallmarks of FBS."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Freeman-Sheldon syndrome is a rare congenital myopathic craniofacial syndrome characterized by a 'whistling face' appearance, a small mouth, and an H- or V-shaped chin defect. Changes in the MYH3 gene are associated with the condition. Fibrous tissue replacing muscle is observed in some areas, which can lead to joint stiffness and contractures, particularly in the hands and feet.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Freeman-Sheldon syndrome. ORPHA:2053. Also called: Craniocarpotarsal dysplasia; Craniocarpotarsal dystrophy; Distal arthrogryposis type 2A; Freeman-Burian syndrome; Whistling face syndrome."
+        },
+        {
+          "src": "S9",
+          "quote": "Freeman-Burian syndrome (FBS) is a rare congenital myopathic craniofacial syndrome."
+        },
+        {
+          "src": "S9",
+          "quote": "diagnosis requires the following: microstomia, whistling-face appearance (pursed lips), H or V-shaped chin defect, and prominent nasolabial folds."
+        },
+        {
+          "src": "S9",
+          "quote": "Allelic variations in embryonic myosin heavy chain ( MYH3 ; MIM 160720) gene are associated with FBS."
+        },
+        {
+          "src": "S9",
+          "quote": "White fibrous tissue within histologically normal muscle fibres and complete replacement of muscle by fibrous and adipose tissue is observed operatively."
+        },
+        {
+          "src": "S9",
+          "quote": "The areas of fibrous tissue replacement behave like tendinous tissue, which is often released to reduce the contractures."
+        },
+        {
+          "src": "S1",
+          "quote": "Camptodactyly of finger: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Talipes equinovarus: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on physical findings, specifically the pathognomonic craniofacial features. Molecular testing is not required for diagnosis and may be non-diagnostic in at least 7% of cases. The condition is often misdiagnosed.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The presence of a group of craniofacial physical findings (whistling face, microstomia, prominent nasolabial folds, and H- or V-shaped chin defect) is pathognomonic for FBS"
+        },
+        {
+          "src": "S9",
+          "quote": "molecular testing may be non-diagnostic, as at least 7 % of clinical FBS cases are not explained by known pathological allelic variations"
+        },
+        {
+          "src": "S12",
+          "quote": "FSS is frequently misdiagnosed."
+        }
+      ]
+    },
+    {
+      "text": "Management involves a combination of early craniofacial reconstructive surgery and intensive physiotherapy. Non-operative interventions often yield better results than surgery for limb malformations. Anaesthesia is complex due to difficult airways and potential susceptibility to malignant hyperthermia.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Optimal care seems best achieved through a combination of early craniofacial reconstructive surgery and intensive physiotherapy for most other problems."
+        },
+        {
+          "src": "S9",
+          "quote": "The best results for limb malformations are achieved with non-operative intervention."
+        },
+        {
+          "src": "S10",
+          "quote": "The anesthetic challenges include a potentially difficult airway and intravenous access, susceptibility to malignant hyperthermia, and an unpredictable response to muscle relaxants."
+        }
+      ]
+    },
+    {
+      "text": "Most individuals are high-functioning intellectually and can lead independent lives with appropriate care. However, they may face psychosocial challenges, including poor self-image and depression. Respiratory complications can occur in the neonatal period.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Most individuals with FBS are high-functioning intellectually and, with proper early-life care, can lead normal, healthy, and independent lives."
+        },
+        {
+          "src": "S9",
+          "quote": "Poor self-image; feelings of inadequacy, anger, and rage; post-traumatic stress disorder; and depression associated with FBS have been described."
+        },
+        {
+          "src": "S9",
+          "quote": "Respiratory complications are common during the perinatal and neonatal period but are under-reported in the literature."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Freeman-Sheldon syndrome is a congenital myopathy with a reported prevalence of less than 1 per 1 million."
+        }
+      ],
+      "value": "<1 per 1 million"
+    },
+    {
+      "text": "Cognitive function",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "All individuals were cognitively normal."
+        }
+      ],
+      "value": "Normal"
+    },
+    {
+      "text": "Surgery frequency",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "An average of approximately 10 surgeries was performed on each child"
+        }
+      ],
+      "value": "~10 per child"
+    },
+    {
+      "text": "Confirmed diagnosis rate",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Only 32 referred cases (approximately 40%) met diagnostic criteria for FSS."
+        }
+      ],
+      "value": "40% of referred cases"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the MYH3 gene affects how muscle cells use energy during early development.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The most common FBS-associated allelic variations appear to disrupt adenosine triphosphate (ATP) binding to MYH3 and are suggested to influence myophysiology during early development"
+        }
+      ]
+    },
+    {
+      "text": "This leads to reduced muscle development and the replacement of muscle tissue with fibrous tissue.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "retarding muscle development, and leaving residual defects."
+        },
+        {
+          "src": "S9",
+          "quote": "complete replacement of muscle by fibrous tissue"
+        }
+      ]
+    },
+    {
+      "text": "The fibrous tissue behaves like tendon, causing stiffness and contractures.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The areas of fibrous tissue replacement behave like tendinous tissue, which is often released to reduce the contractures."
+        }
+      ]
+    },
+    {
+      "text": "These physical features, such as a small mouth and stiff joints, are present from birth.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Freeman-Burian syndrome (FBS) is a rare congenital myopathic craniofacial syndrome."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: Reduced fetal movements and polyhydramnios (too much amniotic fluid) may be reported.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Polyhydramnios and decreased foetal movements are sometimes reported."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Prenatal"
+    },
+    {
+      "text": "Feeding difficulties can occur in infancy. Respiratory complications can occur in the neonatal period.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Infancy may be characterised by failure-to-thrive for many patients with FBS due to associated dysphagia, microstomia, micrognathia, high palate, and microglossia."
+        },
+        {
+          "src": "S9",
+          "quote": "Respiratory complications are common during the perinatal and neonatal period"
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn"
+    },
+    {
+      "text": "Unexplained fevers and breathing pauses can occur. Growth may be delayed.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Idiopathic febrile and apnoeic episodes occur sometimes in infancy and early childhood."
+        },
+        {
+          "src": "S1",
+          "quote": "Failure to thrive: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Children typically walk by 19 months, but many need walking aids. Multiple surgeries are often needed.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Children walked by an average age of 19 months, but approximately 80% required ambulation-assist devices."
+        },
+        {
+          "src": "S12",
+          "quote": "An average of approximately 10 surgeries was performed on each child"
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Difficulties in infancy often improve with age. Long-term management focuses on function.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Difficulties encountered in infancy seem to stabilise and improve with age for most patients."
+        },
+        {
+          "src": "S9",
+          "quote": "long-term management should not focus exclusively on health maintenance but on continual improvement of functional outcomes."
+        }
+      ],
+      "age": "Adolescence/Adulthood",
+      "title": "Adolescence/Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "A small mouth (microstomia), pursed lips, and an H- or V-shaped chin defect are key features. The nose may be small with underdeveloped nostrils.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "diagnosis requires the following: microstomia, whistling-face appearance (pursed lips), H or V-shaped chin defect, and prominent nasolabial folds."
+        },
+        {
+          "src": "S1",
+          "quote": "Underdeveloped nasal alae: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "Downslanted eye openings and crossed eyes (strabismus) are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Downslanted palpebral fissures: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Strabismus: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Fingers may be bent (camptodactyly) and turned towards the little finger (ulnar deviation). The thumb may be small.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The hand deformities include ulnar deviation of the fingers, camptodactyly, first web space contracture, and hypoplasia of the thumb."
+        }
+      ],
+      "part": "Hands",
+      "name": "Hands"
+    },
+    {
+      "text": "Clubfoot (talipes equinovarus) is a very common feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Talipes equinovarus: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Feet",
+      "name": "Feet"
+    },
+    {
+      "text": "Curves in the spine, such as scoliosis, are very frequent and can affect breathing if severe.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S9",
+          "quote": "Patients with severe and progressive abnormal spinal curvatures can have poor long-term clinical outcomes for both pulmonary and gastrointestinal function"
+        }
+      ],
+      "part": "Spine",
+      "name": "Spine"
+    },
+    {
+      "text": "The intercostal muscles (between the ribs) may not work well. There is a potential for restrictive pulmonary disease.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The intercostal muscles are non-functional in some patients, with the diaphragm changing intrathoracic volume."
+        },
+        {
+          "src": "S9",
+          "quote": "There is the potential for restrictive pulmonary disease progressing to right heart failure."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Hearing loss is frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "A high, arched palate and crowded teeth can occur.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "high arched hard palate class II malocclusion dental crowding"
+        }
+      ],
+      "part": "Mouth and teeth",
+      "name": "Mouth and teeth"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made by looking at the physical features, especially the face. A specific group of facial findings is considered diagnostic.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The current FBS diagnostic criteria is based on physical findings"
+        },
+        {
+          "src": "S9",
+          "quote": "The presence of a group of craniofacial physical findings (whistling face, microstomia, prominent nasolabial folds, and H- or V-shaped chin defect) is pathognomonic for FBS"
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can be done but is not always helpful for diagnosis, as some people with the condition do not have a known gene change.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "molecular testing may be non-diagnostic, as at least 7 % of clinical FBS cases are not explained by known pathological allelic variations"
+        }
+      ]
+    },
+    {
+      "text": "The condition is often misdiagnosed because of its variable appearance.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "FSS is frequently misdiagnosed."
+        },
+        {
+          "src": "S9",
+          "quote": "Differential diagnosis of FBS can be fraught with difficulty, due to wide clinical variability of presentations"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is a similar condition. People with Sheldon-Hall syndrome do not have a very small mouth and have a triangular face.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "SHS exhibits a similar phenotype as classic FBS, but patients lack severe microstomia and history of dysphagia and display a triangularly shaped face; small, prominent chin; and equinovalgus."
+        }
+      ],
+      "name": "Sheldon-Hall syndrome"
+    },
+    {
+      "text": "These conditions have similar limb malformations but do not have the characteristic facial features of Freeman-Sheldon syndrome.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Distal arthrogryposis type 1A (MIM 108120) and distal arthrogryposis type 1B (MIM 614335) strongly resemble the limb malformations of FBS and SHS but lack craniofacial features."
+        }
+      ],
+      "name": "Distal arthrogryposis types 1A and 1B"
+    },
+    {
+      "text": "This condition can look similar but is distinguished by a type of muscle stiffness (myotonic myopathy) that is not present in Freeman-Sheldon syndrome.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Schwartz-Jampel syndrome is distinguished from FBS by myotonic myopathy, which is not present in FBS"
+        }
+      ],
+      "name": "Schwartz-Jampel syndrome"
+    },
+    {
+      "text": "This condition has limited mouth opening but not a truly small mouth (microstomia), and it has a different type of finger bending.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "While patients with trismus-pseudocamptodactyly syndrome have limited mouth opening, they lack true microstomia. Pseudo-camptodactyly is also a distinguishing feature not present in FBS"
+        }
+      ],
+      "name": "Trismus-pseudocamptodactyly syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "The most common operation is a mouth-widening procedure. It is done to make it easier to put a tube into the windpipe, to carry out dental work, to keep the mouth clean, to speak, and to eat.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Oral commissuroplasties for microstomia correction to facilitate oro-tracheal intubation, dental treatment, oral hygiene, speaking, and oral nutrition are the most common surgery overall."
+        },
+        {
+          "src": "S9",
+          "quote": "Even craniofacial surgeries, which often have better outcomes, require revision after eventual reformation of fibrous tissue contracting bands within normal muscle."
+        }
+      ],
+      "name": "Craniofacial surgery",
+      "use": "To widen the mouth, correct eye problems, and improve breathing and feeding.",
+      "watch": "Surgeries often need to be repeated because the fibrous tissue can contract again.",
+      "standing": "In use"
+    },
+    {
+      "text": "Treatment often focuses on areas where normal muscle has been replaced by tough, fibrous tissue. These areas may be cut open in surgery or slowly stretched with physiotherapy to reduce tightness.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Much of the therapeutic focus is on the areas of fibrous tissue replacement, which are either operatively released or gradually stretched with physiotherapy to reduce contractures."
+        },
+        {
+          "src": "S9",
+          "quote": "suboptimal outcomes result when conscientious and consistent physiotherapy is not the primary therapeutic modality"
+        }
+      ],
+      "name": "Physiotherapy",
+      "use": "To stretch muscles and reduce stiffness in the joints.",
+      "watch": "It must be consistent and ongoing to be effective.",
+      "standing": "In use"
+    },
+    {
+      "text": "The Ponseti method is described as a way to correct a foot deformity called equinovarus in Freeman-Sheldon syndrome and in distal arthrogryposis syndromes.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "the Ponseti method is described to correct equinovarus in FBS and distal arthrogryposis syndromes."
+        },
+        {
+          "src": "S9",
+          "quote": "In FBS and distal arthrogryposis patients, post-therapeutic bracing is usually required to maintain correction beyond the average 4 years of therapy for patients without FBS or distal arthrogryposis"
+        }
+      ],
+      "name": "Ponseti method",
+      "use": "To correct clubfoot (talipes equinovarus).",
+      "watch": "Bracing is usually required for longer than in other conditions to keep the correction.",
+      "standing": "In use"
+    },
+    {
+      "text": "Five hands had good outcomes, while ten had fair ones. No hand was left without use. The doctors were happiest with the results from moving certain thumb muscles, adjusting the finger straightening tendons, and releasing tight thumb muscles. Even though the hands still look different, they usually work well.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Good results were achieved in five hands and fair results in 10. There were no cases of useless hands. The authors have been most pleased with the results after crossed intrinsic transfers, centralization of extensor tendons, and intrinsic release of the thumb. Although physical deformities remain, functional adaptation is generally good."
+        },
+        {
+          "src": "S9",
+          "quote": "Multiple authors discuss hand reconstruction, which generally does not result in stable long-term results"
+        }
+      ],
+      "name": "Hand surgery",
+      "use": "To improve the function of the hands.",
+      "watch": "Results are often not stable in the long term, and physical deformities may remain.",
+      "standing": "In use"
+    },
+    {
+      "text": "Braces improved the patient's bite problem, known as Class II malocclusion. This condition also involved crowded teeth and a deep bite.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Orthodontic treatment improved the patient's Class II malocclusion, which was accompanied by crowding and a deep bite."
+        },
+        {
+          "src": "S8",
+          "quote": "Microstomia was treated with a mouth expander for 2 to 3 hours per day before active orthodontic treatment."
+        }
+      ],
+      "name": "Orthodontic treatment",
+      "use": "To correct tooth alignment and bite problems.",
+      "watch": "A mouth expander may be needed first to allow enough space for treatment.",
+      "standing": "In use"
+    },
+    {
+      "text": "Giving anaesthetic can be hard. It may be difficult to place a breathing tube or find a vein. The patient might react badly to certain drugs, causing a dangerous rise in body temperature called malignant hyperthermia. Also, the body may not respond predictably to drugs that relax muscles.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The anesthetic challenges include a potentially difficult airway and intravenous access, susceptibility to malignant hyperthermia, and an unpredictable response to muscle relaxants."
+        },
+        {
+          "src": "S9",
+          "quote": "an MH-safe anaesthetic technique is standard for FBS patients."
+        }
+      ],
+      "name": "Anaesthesia",
+      "use": "For any surgical procedures.",
+      "watch": "It is complex due to difficult airways and potential sensitivity to certain drugs.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is usually inherited in an autosomal dominant pattern, meaning there is a 50% chance of passing it to a child. However, most cases are sporadic, meaning they happen by chance and are not inherited from a parent.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Autosomal dominant inheritance is accepted and has a 50% risk of transmission."
+        },
+        {
+          "src": "S9",
+          "quote": "As most instances of FBS are sporadic, genetic counselling is not generally recommended for patients who have a child with FBS but may be offered."
+        }
+      ],
+      "q": "Is this inherited?"
+    },
+    {
+      "text": "Genetic testing can be done before pregnancy if a family has a known gene change, but it is not always possible to get a clear answer.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "For women with FBS wishing to prevent an FBS pregnancy, pre-conception testing of polar bodies is possible with targeted allelic variation testing of the MYH3 gene"
+        },
+        {
+          "src": "S9",
+          "quote": "As 7 % of clinical FBS phenotypes are unaccounted for by currently documented allelic variations, screening could be non-diagnostic."
+        }
+      ],
+      "q": "Can we test before pregnancy?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Most people have normal intelligence and can lead independent lives. However, physical limitations may affect fine motor skills and walking, which can impact daily activities.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Most individuals with FBS are high-functioning intellectually and, with proper early-life care, can lead normal, healthy, and independent lives."
+        },
+        {
+          "src": "S9",
+          "quote": "Studies are specifically needed to evaluate the unique compound psychiatric burden of craniofacial deformities and limb malformations that impact fine motor function and ambulation."
+        }
+      ],
+      "title": "School and work"
+    },
+    {
+      "text": "People with this condition may experience poor self-image, depression, or post-traumatic stress disorder. It is important to have ongoing support for emotional well-being.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Poor self-image; feelings of inadequacy, anger, and rage; post-traumatic stress disorder; and depression associated with FBS have been described."
+        },
+        {
+          "src": "S9",
+          "quote": "Untreated or unrecognised psychosocial problems can have a very deleterious effect on functional outcomes"
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Many people need walking aids. Consistent physiotherapy is key to avoiding suboptimal outcomes.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "approximately 80% required ambulation-assist devices."
+        },
+        {
+          "src": "S9",
+          "quote": "suboptimal outcomes result when conscientious and consistent physiotherapy is not the primary therapeutic modality"
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "Most pregnancies are uncomplicated, and some women have natural births. Genetic testing is available if there is a known family gene change.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Most pregnancies and deliveries involving FBS patients are uncomplicated, with some births via spontaneous vaginal delivery reported."
+        },
+        {
+          "src": "S9",
+          "quote": "MYH3 targeted allelic variation screening can also be accomplished post-conception."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What are the specific features that confirm the diagnosis?",
+        "Is genetic testing useful for our family, and what would it tell us?",
+        "What kind of team should we see for ongoing care?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Which surgeries are most likely to help, and which are less effective?",
+        "How important is physiotherapy, and how often should it be done?",
+        "What should we expect after surgery, and how do we manage recovery?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "What support is available for mental health and self-esteem?",
+        "How can we help with feeding and nutrition at home?",
+        "What should we watch for in terms of breathing or other health problems?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact population prevalence is unknown due to diagnostic challenges.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Due to insufficient data and diagnostic and nomenclature ambiguity, the true population prevalence of FBS is unknown."
+        }
+      ]
+    },
+    {
+      "text": "There is a lack of study data on the outcomes of surgical treatments.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Research in this area of scholarship is plagued by problems, especially considerable knowledge gaps and an absence of study data for operative outcomes."
+        }
+      ]
+    },
+    {
+      "text": "The cause of unexplained high fevers (hyperpyrexia) in some patients is not known.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Research may also be warranted to evaluate a possible relationship of idiopathic hyperpyrexia and stress."
+        }
+      ]
+    }
+  ]
+}

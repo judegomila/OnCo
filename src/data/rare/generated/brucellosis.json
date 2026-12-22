@@ -1,0 +1,795 @@
+{
+  "orpha": "1304",
+  "slug": "brucellosis",
+  "name": "Brucellosis",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1304",
+      "url": "https://www.orpha.net/en/disease/detail/1304",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ducrotoy 2017: Brucellosis in Sub-Saharan Africa: Current challenges for management, diagnosis and control",
+      "url": "https://doi.org/10.1016/j.actatropica.2015.10.023",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Ariza 2001: Current understanding and management of chronic hepatosplenic suppurative brucellosis",
+      "url": "https://doi.org/10.1086/319608",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Yagupsky 2019: Laboratory Diagnosis of Human Brucellosis",
+      "url": "https://doi.org/10.1128/cmr.00073-19",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Qureshi 2023: Brucellosis: epidemiology, pathogenesis, diagnosis and treatment-a comprehensive review",
+      "url": "https://doi.org/10.1080/07853890.2023.2295398",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Zheng 2018: A Systematic Review and Meta-Analysis of Epidemiology and Clinical Manifestations of Human Brucellosis in China",
+      "url": "https://doi.org/10.1155/2018/5712920",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Di 2021: Microbiological Laboratory Diagnosis of Human Brucellosis: An Overview",
+      "url": "https://doi.org/10.3390/pathogens10121623",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Esmaeilnejad-Ganji 2019: Osteoarticular manifestations of human brucellosis: A review",
+      "url": "https://doi.org/10.5312/wjo.v10.i2.54",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Liu 2024: Long ignored but making a comeback: a worldwide epidemiological evolution of human brucellosis",
+      "url": "https://doi.org/10.1080/22221751.2023.2290839",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Ariza 1992: Treatment of human brucellosis with doxycycline plus rifampin or doxycycline plus streptomycin. A randomized, double-blind study",
+      "url": "https://doi.org/10.7326/0003-4819-117-1-25",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Solera 1995: Doxycycline-rifampin versus doxycycline-streptomycin in treatment of human brucellosis due to Brucella melitensis. The GECMEI Group. Grupo de Estudio de Castilla-la Mancha de Enfermedades Infecciosas",
+      "url": "https://doi.org/10.1128/aac.39.9.2061",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Hasanjani 2006: Efficacy of gentamicin plus doxycycline versus streptomycin plus doxycycline in the treatment of brucellosis in humans",
+      "url": "https://doi.org/10.1086/501359",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Colmenero 1989: Comparative trial of doxycycline plus streptomycin versus doxycycline plus rifampin for the therapy of human brucellosis",
+      "url": "https://doi.org/10.1159/000238662",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Alp 2006: Doxycycline plus streptomycin versus ciprofloxacin plus rifampicin in spinal brucellosis [ISRCTN31053647]",
+      "url": "https://doi.org/10.1186/1471-2334-6-72",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Karabay 2004: Ofloxacin plus rifampicin versus doxycycline plus rifampicin in the treatment of brucellosis: a randomized clinical trial [ISRCTN11871179]",
+      "url": "https://doi.org/10.1186/1471-2334-4-18",
+      "kind": "study"
+    },
+    "S34": {
+      "label": "NCT07887152: All-Oral Fluoroquinolone-Based Triple Therapies for Adults With Imaging-Confirmed Osteoarticular Brucellosis",
+      "url": "https://clinicaltrials.gov/study/NCT07887152",
+      "kind": "trial"
+    },
+    "S36": {
+      "label": "FDA label: DOXYCYCLINE",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=003dd45b-1e86-4261-8bf8-f572414b59a6",
+      "kind": "label"
+    },
+    "S37": {
+      "label": "FDA label: Tetracycline Hydrochloride",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00acf413-c5d2-4a54-9d0d-56266cbc9edc",
+      "kind": "label"
+    },
+    "S38": {
+      "label": "FDA label: Minocycline",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00bf1ab3-dd22-439d-85fb-966dbb76c900",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Brucellosis is an infection caused by Brucella bacteria, usually caught from animals or contaminated animal products. It causes fever, sweating and joint pain, and can affect the bones and joints.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Brucellosis is a highly contagious zoonosis caused by bacteria of the genus Brucella and affecting domestic and wild mammals."
+      },
+      {
+        "src": "S10",
+        "quote": "Human contractions occur by consuming contaminated animal products or interacting with infected animals."
+      },
+      {
+        "src": "S16",
+        "quote": "Fever, sweating and musculoskeletal pains are observed in most patients."
+      },
+      {
+        "src": "S16",
+        "quote": "The most frequent complication of brucellosis is osteoarticular involvement, with 10% to 85% of patients affected."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Brucellosis is a zoonotic infection caused by Brucella bacteria, with B. melitensis being the most virulent species in humans. It is the most common zoonotic infection globally, with an estimated annual incidence of 500,000 human cases. The disease is endemic in specific geographic areas and is often underreported.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Brucellosis is an endemic of specific geographic areas and, although underreported, represents the most common zoonotic infection, with an annual global incidence of 500,000 cases among humans."
+        },
+        {
+          "src": "S14",
+          "quote": "Humans represent an occasional host where the infection is mainly caused by B. melitensis , which is the most virulent; B. abortus ; B. suis ; and B. canis ."
+        }
+      ]
+    },
+    {
+      "text": "The clinical presentation is variable and non-specific, which makes laboratory confirmation essential. Common manifestations include fever, fatigue, arthralgia, and muscle pain. Osteoarticular involvement is the most frequent complication, affecting 10% to 85% of patients.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The clinical presentation of brucellosis in humans is variable and unspecific, and thus, laboratory corroboration of the diagnosis is essential for the patient's proper treatment."
+        },
+        {
+          "src": "S13",
+          "quote": "The main clinical manifestations were fever, fatigue, arthralgia, and muscle pain (87%, 63%, 62%, and 56%, resp.)."
+        },
+        {
+          "src": "S16",
+          "quote": "The most frequent complication of brucellosis is osteoarticular involvement, with 10% to 85% of patients affected."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on culture, serological tests, and molecular methods. Culture remains the gold standard. Serological tests are inexpensive and have high negative predictive value but lack specificity. Molecular tests can remain positive after recovery, making interpretation difficult.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Despite the established experience with serological tests and highly sensitive nucleic acid amplification tests (NAATs), a culture is still considered the \"gold standard\" in the laboratory diagnosis of brucellosis due to its clinical and epidemiological relevance."
+        },
+        {
+          "src": "S14",
+          "quote": "Despite that, serological tests remain the main diagnostic tool, especially in endemic areas because they are inexpensive, user friendly, and have high negative predictive value."
+        },
+        {
+          "src": "S14",
+          "quote": "The main limitations of serological tests are the lack of common interpretative criteria, the suboptimal specificity due to interspecies cross-reactivity, and the low sensitivity during the early stage of disease."
+        },
+        {
+          "src": "S9",
+          "quote": "However, long-term persistence of positive molecular test results in patients that have apparently fully recovered is common and has unclear clinical significance and therapeutic implications."
+        }
+      ]
+    },
+    {
+      "text": "Prevention aims to control the disease in animals and stop people from being exposed. This involves strict rules on moving animals, requiring the use of pasteurized milk, and providing health education. It is especially important to target livestock keepers and those who help with animal births.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Interventions focused on protecting livestock keepers are needed, particularly for those assisting with goat and sheep births and the consumption of raw dairy products."
+        },
+        {
+          "src": "S17",
+          "quote": "In addition, advocacy for the inclusion of brucellosis as a globally mandated reported disease, strict restrictions on animal movement, mandated consumption of pasteurized milk, and health education are needed."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Global incidence",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Brucellosis is an endemic of specific geographic areas and, although underreported, represents the most common zoonotic infection, with an annual global incidence of 500,000 cases among humans."
+        }
+      ],
+      "value": "500,000 cases per year"
+    },
+    {
+      "text": "Most common complication",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The most frequent complication of brucellosis is osteoarticular involvement, with 10% to 85% of patients affected."
+        }
+      ],
+      "value": "Osteoarticular involvement"
+    },
+    {
+      "text": "Most virulent species",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Humans represent an occasional host where the infection is mainly caused by B. melitensis , which is the most virulent; B. abortus ; B. suis ; and B. canis ."
+        }
+      ],
+      "value": "B. melitensis"
+    },
+    {
+      "text": "Diagnostic gold standard",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Despite the established experience with serological tests and highly sensitive nucleic acid amplification tests (NAATs), a culture is still considered the \"gold standard\" in the laboratory diagnosis of brucellosis due to its clinical and epidemiological relevance."
+        }
+      ],
+      "value": "Culture"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Brucella bacteria enter the body by consuming contaminated animal products or interacting with infected animals.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Human contractions occur by consuming contaminated animal products or interacting with infected animals."
+        }
+      ]
+    },
+    {
+      "text": "The bacteria are intracellular, meaning they live inside the body's cells.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Brucella spp. are Gram-negative, non-motile, non-spore-forming, slow-growing, facultative intracellular bacteria causing brucellosis."
+        }
+      ]
+    },
+    {
+      "text": "The classic symptoms of brucellosis include fever, sweating, and muscle and joint pain.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Fever, sweating and musculoskeletal pains are observed in most patients."
+        }
+      ]
+    },
+    {
+      "text": "The most frequent complication of brucellosis is osteoarticular involvement, affecting 10% to 85% of patients.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The most frequent complication of brucellosis is osteoarticular involvement, with 10% to 85% of patients affected."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Brucellosis can affect people of all ages.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    },
+    {
+      "text": "In children, rash, respiratory and cardiac complications, and orchitis or epididymitis are more prevalent than in adults.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "There are significant differences between adults and children. Rash, respiratory and cardiac complications, and orchitis/epididymitis were more prevalent in children patients."
+        }
+      ],
+      "age": "Children",
+      "title": "Children"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver and spleen are frequently affected, with liver abnormalities occurring in 80-99% of cases. This can include an enlarged spleen.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the liver: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Splenomegaly: Frequent (79-30%)."
+        }
+      ],
+      "part": "Liver and spleen",
+      "name": "Hepatosplenic involvement"
+    },
+    {
+      "text": "Bones and joints are the most common site of complications. Spondylodiscitis is the most severe form of osteoarticular involvement.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The most frequent complication of brucellosis is osteoarticular involvement, with 10% to 85% of patients affected."
+        },
+        {
+          "src": "S16",
+          "quote": "Spondylodiscitis is the most severe form of osteoarticular involvement by brucellosis, and can have single- or multi-focal involvement."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Osteoarticular involvement"
+    },
+    {
+      "text": "The nervous system can be affected, though this is less common. In rare cases, it can cause infectious encephalitis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the nervous system: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Infectious encephalitis: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Neurobrucellosis"
+    },
+    {
+      "text": "The heart and blood vessels can be involved, but this is very rare. It can include endocarditis (infection of the heart valves) or pericarditis (inflammation of the sac around the heart).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Endocarditis: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pericarditis: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Cardiovascular involvement"
+    },
+    {
+      "text": "In men, the infection can affect the testicles (orchitis). In pregnancy, it can cause miscarriage.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Orchitis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Spontaneous abortion: Occasional (29-5%)."
+        }
+      ],
+      "part": "Reproductive system",
+      "name": "Reproductive involvement"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is challenging because symptoms are non-specific. It is confirmed using a combination of clinical findings and laboratory tests.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The clinical presentation of brucellosis in humans is variable and unspecific, and thus, laboratory corroboration of the diagnosis is essential for the patient's proper treatment."
+        }
+      ]
+    },
+    {
+      "text": "Blood culture is the gold standard for diagnosis. Modern automated systems can detect the bacteria within 5-7 days, but longer incubation may be needed for chronic cases.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Despite the established experience with serological tests and highly sensitive nucleic acid amplification tests (NAATs), a culture is still considered the \"gold standard\" in the laboratory diagnosis of brucellosis due to its clinical and epidemiological relevance."
+        },
+        {
+          "src": "S9",
+          "quote": "Modern automated blood culture systems enable detection of acute cases of brucellosis within the routine 5- to 7-day incubation protocol employed in clinical microbiology laboratories, although a longer incubation and performance of blind subcultures may be needed for protracted cases."
+        }
+      ]
+    },
+    {
+      "text": "Serological tests (blood tests for antibodies) are widely used, especially in endemic areas, as they are inexpensive. However, they can be difficult to interpret due to cross-reactivity with other species and lack of common interpretative criteria, and are less sensitive in the early stages of the disease.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Despite that, serological tests remain the main diagnostic tool, especially in endemic areas because they are inexpensive, user friendly, and have high negative predictive value."
+        },
+        {
+          "src": "S14",
+          "quote": "The main limitations of serological tests are the lack of common interpretative criteria, the suboptimal specificity due to interspecies cross-reactivity, and the low sensitivity during the early stage of disease."
+        }
+      ]
+    },
+    {
+      "text": "Molecular tests (PCR) are rapid and highly sensitive and specific. However, a positive result can persist long after recovery, so it does not always indicate an active infection.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "NAATs are rapid tests that can help diagnose brucellosis in a few hours with high sensitivity and specificity."
+        },
+        {
+          "src": "S14",
+          "quote": "Nevertheless, the interpretation of NAAT-positive results requires attention because it may not necessarily indicate an active infection but rather a low bacterial inoculum, DNA from dead bacteria, or a patient that has recovered."
+        }
+      ]
+    },
+    {
+      "text": "Brucellosis is often misdiagnosed, particularly in non-pastoral areas, which can lead to inadequate treatment and prolonged illness.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Brucellosis has a wide spectrum of clinical manifestations and it may last several days or even several years; however, it is often misdiagnosed and therefore may cause inadequate therapy and prolonged illness."
+        },
+        {
+          "src": "S13",
+          "quote": "In the nonpastoral areas, brucellosis has a high ratio of misdiagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Because its symptoms are so non-specific, brucellosis can be mistaken for other conditions. It is often misdiagnosed.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Brucellosis has a wide spectrum of clinical manifestations and it may last several days or even several years; however, it is often misdiagnosed and therefore may cause inadequate therapy and prolonged illness."
+        }
+      ],
+      "name": "General misdiagnosis"
+    },
+    {
+      "text": "When it causes back pain, it can be mistaken for other causes of sciatica or back pain. In endemic regions, brucellosis should be considered in the differential diagnosis.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Brucellosis should be considered as a differential diagnosis for sciatic and back pain, especially in endemic regions."
+        }
+      ],
+      "name": "Back pain"
+    },
+    {
+      "text": "When it causes a joint infection (septic arthritis), it can be mistaken for other types of joint infections. Patients with septic arthritis in endemic areas should be tested for brucellosis.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Patients with septic arthritis living in endemic areas also need to be evaluated in terms of brucellosis."
+        }
+      ],
+      "name": "Septic arthritis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Doxycycline is indicated for brucellosis due to Brucella species in conjunction with streptomycin.",
+      "evidence": [
+        {
+          "src": "S36",
+          "quote": "Brucellosis due to Brucella species (in conjunction with streptomycin)."
+        }
+      ],
+      "name": "Doxycycline",
+      "use": "Treatment of brucellosis",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Tetracycline is an antibiotic used to treat brucellosis. It may be used in conjunction with an aminoglycoside.",
+      "evidence": [
+        {
+          "src": "S37",
+          "quote": "Brucellosis caused by Brucella species (tetracycline may be used in conjunction with an aminoglycoside)."
+        },
+        {
+          "src": "S37",
+          "quote": "Gastrointestinal: anorexia, nausea, epigastric distress, vomiting, diarrhea, glossitis, black hairy tongue, dysphagia, enterocolitis, and inflammatory lesions (with Candida overgrowth) in the anogenital region."
+        },
+        {
+          "src": "S37",
+          "quote": "Teeth : permanent discoloration of teeth may be caused during tooth development."
+        },
+        {
+          "src": "S37",
+          "quote": "Liver : hepatotoxicity and liver failure have been observed in patients receiving tetracycline and in tetracycline-treated patients with renal impairment."
+        }
+      ],
+      "name": "Tetracycline",
+      "use": "Treatment of brucellosis",
+      "watch": "Can cause gastrointestinal issues, tooth discoloration in children, and liver problems.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Minocycline is an antibiotic used to treat brucellosis. It is indicated for use in conjunction with streptomycin.",
+      "evidence": [
+        {
+          "src": "S38",
+          "quote": "Brucellosis due to species (in conjunction with streptomycin). Brucella"
+        },
+        {
+          "src": "S38",
+          "quote": "Convulsions, dizziness, hypesthesia, paresthesia, sedation, and vertigo."
+        },
+        {
+          "src": "S38",
+          "quote": "A transient lupus-like syndrome and serum sickness-like reactions also have been reported."
+        },
+        {
+          "src": "S38",
+          "quote": "Tooth discoloration in children less than 8 years of age (see ) and also, in adults has been reported."
+        }
+      ],
+      "name": "Minocycline",
+      "use": "Treatment of brucellosis",
+      "watch": "Can cause dizziness, vertigo, and a lupus-like syndrome. It can also cause tooth discoloration in children.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Doxycycline plus streptomycin is a classic treatment for acute brucellosis. It has been shown to be more effective than doxycycline plus rifampin.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "We conclude that a doxycycline-and-rifampin regimen is less effective than the doxycycline-and-streptomycin regimen in patients with acute brucellosis."
+        },
+        {
+          "src": "S23",
+          "quote": "The combination of oral doxycycline for 45 days plus intramuscular gentamicin for 7 days is equally as effective as traditional therapy using doxycycline for 45 days plus streptomycin for 14 days."
+        }
+      ],
+      "name": "Doxycycline plus streptomycin",
+      "use": "Treatment for acute brucellosis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Doxycycline plus gentamicin is an alternative to doxycycline plus streptomycin. A study found it to be equally as effective, with gentamicin given for a shorter period (7 days).",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "The combination of oral doxycycline for 45 days plus intramuscular gentamicin for 7 days is equally as effective as traditional therapy using doxycycline for 45 days plus streptomycin for 14 days."
+        }
+      ],
+      "name": "Doxycycline plus gentamicin",
+      "use": "Alternative treatment for brucellosis",
+      "watch": "Gentamicin is given by injection.",
+      "standing": "In use"
+    },
+    {
+      "text": "For spinal brucellosis, the classic regimen of doxycycline plus streptomycin for at least 12 weeks is considered first-line. An all-oral regimen of ciprofloxacin plus rifampicin was found to be as effective in a study.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Classical regimen (doxycycline plus streptomycin), with the appropriate duration (at least 12 weeks), is still the first line antibiotics and alternative therapies should be considered when adverse drug reactions were observed."
+        },
+        {
+          "src": "S25",
+          "quote": "Despite the disadvantages (older age, more prevalent operation and abscess formation before the therapy) of the patients in the ciprofloxacin plus rifampicin group, the duration of the therapy (median 12 weeks in both groups) and clinical response were not different from the doxycycline plus streptomycin."
+        }
+      ],
+      "name": "Treatment for spinal brucellosis",
+      "use": "Treatment for spinal brucellosis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For chronic hepatosplenic suppurative brucellosis (a rare form with abscesses in the liver or spleen), surgery along with antibiotics was successful in 100% of patients in one study, compared to a lower success rate with antibiotics alone.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In the patients who underwent surgery and concomitant antibiotic therapy, early and late response was successful in 100%."
+        },
+        {
+          "src": "S5",
+          "quote": "In patients who were receiving conservative management, early response was successful in 50% and late response was successful in 33.3%."
+        },
+        {
+          "src": "S5",
+          "quote": "Sixteen episodes of CHSB (14 in the liver and 2 in the spleen) were found in 15 patients."
+        }
+      ],
+      "name": "Surgery for chronic hepatosplenic suppurative brucellosis",
+      "use": "Treatment for chronic hepatosplenic suppurative brucellosis",
+      "watch": "This is based on a small number of cases (15 patients) from one study.",
+      "standing": "In use"
+    },
+    {
+      "text": "A trial is underway to compare all-oral triple therapies (doxycycline + rifampicin + levofloxacin or moxifloxacin) against a standard regimen that includes intravenous ceftriaxone for 4 weeks.",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "All-Oral Fluoroquinolone-Based Triple Therapies for Adults With Imaging-Confirmed Osteoarticular Brucellosis"
+        },
+        {
+          "src": "S34",
+          "quote": "Tests: Doxycycline + Rifampicin + Ceftriaxone (intravenous therapy for 4 weeks), Triple oral regimen (Doxycycline + Rifampicin + Levofloxacin), Triple oral regimen (Doxycycline + Rifampicin + Moxifloxacin)."
+        },
+        {
+          "src": "S34",
+          "quote": "This parenteral regimen leads to poor treatment adherence, frequent hospital visits and heavy outpatient burdens."
+        }
+      ],
+      "name": "All-oral triple therapies for osteoarticular brucellosis",
+      "use": "Treatment for osteoarticular brucellosis",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Rifampin is used with doxycycline for brucellosis, and trials have found it less effective than doxycycline with streptomycin.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "We conclude that a doxycycline-and-rifampin regimen is less effective than the doxycycline-and-streptomycin regimen in patients with acute brucellosis."
+        },
+        {
+          "src": "S24",
+          "quote": "Although the combination doxycycline plus rifampin offers a more convenient oral administration, in the light of these results, until more extensive research is carried out, it should be considered as an alternative rather than a first choice in the treatment of human brucellosis."
+        }
+      ],
+      "name": "Rifampin",
+      "use": "Treatment of brucellosis, usually combined with doxycycline",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ceftriaxone is used as part of long-term intravenous triple therapy for osteoarticular brucellosis, and a trial is testing all-oral triple therapies.",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "Patients with osteoarticular brucellosis, the most common focal complication of brucellosis, often require long-term intravenous ceftriaxone triple therapy."
+        },
+        {
+          "src": "S34",
+          "quote": "All-Oral Fluoroquinolone-Based Triple Therapies for Adults With Imaging-Confirmed Osteoarticular Brucellosis"
+        }
+      ],
+      "name": "Ceftriaxone",
+      "use": "Treatment of osteoarticular brucellosis, as part of triple therapy",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Brucellosis is an infectious disease, not a genetic one. It is not inherited from parents. It is caught from infected animals or their products.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S10",
+          "quote": "Human contractions occur by consuming contaminated animal products or interacting with infected animals."
+        }
+      ],
+      "q": "Is brucellosis inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with brucellosis can be at risk of depression, which is an occasional finding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Depression: Occasional (29-5%)."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "The disease can cause fatigue and weakness (asthenia), which are frequent symptoms.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fatigue: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Asthenia: Frequent (79-30%)."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "In pregnancy, brucellosis can be associated with miscarriage, premature birth, and babies being small for their gestational age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Spontaneous abortion: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Premature birth: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Small for gestational age: Occasional (29-5%)."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is doxycycline plus rifampin as effective as doxycycline plus streptomycin?",
+      "a": {
+        "text": "Some studies suggest the two regimens are similarly effective.",
+        "evidence": [
+          {
+            "src": "S18",
+            "quote": "Doxycycline-rifampin combination therapy for 45 days is as effective as the classic DS combination in most patients with brucellosis; however, DR therapy might be less effective in those patients with spondylitis."
+          }
+        ]
+      },
+      "b": {
+        "text": "A multicenter trial found that doxycycline plus rifampin is less effective than doxycycline plus streptomycin in patients with acute brucellosis.",
+        "evidence": [
+          {
+            "src": "S19",
+            "quote": "We have carried out a multicenter, open, controlled trial in five general hospitals in Spain to compare the efficacy and safety of doxycycline and rifampin (DR) versus doxycycline and streptomycin (DS) for the treatment of human brucellosis."
+          },
+          {
+            "src": "S19",
+            "quote": "We conclude that a doxycycline-and-rifampin regimen is less effective than the doxycycline-and-streptomycin regimen in patients with acute brucellosis."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests are needed to confirm brucellosis, and how long will they take?",
+        "Could my symptoms be caused by something else?",
+        "What is the best treatment for my specific type of brucellosis?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What side effects should I watch for with my antibiotics?",
+        "How long will I need to take the medication?",
+        "What should I do if I feel worse or my symptoms come back?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "How will we know if the infection is completely gone?",
+        "What follow-up tests will I need?",
+        "How can I prevent getting brucellosis again?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The clinical significance and therapeutic implications of a positive molecular test (PCR) that persists long after a patient has recovered are not clear.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "However, long-term persistence of positive molecular test results in patients that have apparently fully recovered is common and has unclear clinical significance and therapeutic implications."
+        }
+      ]
+    },
+    {
+      "text": "Brucellosis is a common animal-to-human infection in many parts of the world. The best treatment plan for brucellosis has not been clearly decided. The most effective and least harmful drug treatment for human brucellosis is still unknown.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Brucellosis is a common zoonosis in many parts of the world; the best regimen for the treatment of brucellosis has not been clearly determined."
+        },
+        {
+          "src": "S27",
+          "quote": "The most effective and the least toxic chemotherapy for human brucellosis is still undetermined."
+        }
+      ]
+    }
+  ]
+}

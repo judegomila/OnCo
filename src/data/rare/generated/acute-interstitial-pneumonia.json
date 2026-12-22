@@ -1,0 +1,366 @@
+{
+  "orpha": "79126",
+  "slug": "acute-interstitial-pneumonia",
+  "name": "Acute interstitial pneumonia",
+  "synonyms": [
+    "Acute interstitial pneumonitis",
+    "Hamman-Rich syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:79126",
+      "url": "https://www.orpha.net/en/disease/detail/79126",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Feuillet 2011: [Acute interstitial pneumonia: diagnostic approach and management]",
+      "url": "https://doi.org/10.1016/j.rmr.2011.01.010",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Valladares 2025: Examining the Role of Corticosteroids in the Management of Acute Interstitial Pneumonia: A Systematic Review",
+      "url": "https://doi.org/10.14740/jocmr6186",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Vourlekis 2001: Acute interstitial pneumonitis: current understanding regarding diagnosis, pathogenesis, and natural history",
+      "url": "https://doi.org/10.1055/s-2001-17383",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Acute interstitial pneumonia is a fast-worsening lung disease that is hard to spot and hard to treat. It can cause very low oxygen levels in the blood, which may lead to acute respiratory failure.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Acute interstitial pneumonia (AIP), also known as Hamman-Rich syndrome, is a rapidly progressive interstitial lung disease. In addition to being challenging to diagnose, AIP is also difficult to treat."
+      },
+      {
+        "src": "S2",
+        "quote": "The associated hypoxemia may be severe enough to cause acute respiratory failure."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Acute interstitial pneumonia (AIP) is a spectrum of pulmonary disorders involving the lung interstitium and distal airways. Symptoms typically develop acutely, often within two weeks, and include rapidly progressive breathlessness, cough, fever, and fatigue. The condition can occur de novo or as an acute exacerbation of chronic lung disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Acute interstitial pneumonia (AIP) encompasses a spectrum of pulmonary disorders characterized by involvement of the lung interstitium and distal airways (bronchioles and alveoli). The onset of respiratory symptoms is acute, most often within two weeks. Most AIP take place de novo, but sometimes represent an acute exacerbation of chronic lung disease. The clinical presentation of AIP comprises rapidly progressive dyspnoea, associated sometimes with cough, fever, myalgia and asthenia."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on clinical evaluation, biological investigation, and bronchoalveolar lavage guided by high-resolution computed tomography. The predominant histopathological pattern is diffuse alveolar damage, but various other entities may be responsible. The diagnostic approach aims to determine the underlying pattern and search for a precise aetiology.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Various histopathological entities may be responsible for AIP although diffuse alveolar damage is the predominant pattern. The diagnostic approach to a patient presenting with AIP is to try to determine the most likely underlying histopathological pattern and to search for a precise aetiology. It relies mainly on a meticulous clinical evaluation and accurate biological investigation, essentially guided by the results of bronchoalveolar lavage performed in an area identified by abnormalities on high resolution computed tomography of the lungs."
+        }
+      ]
+    },
+    {
+      "text": "Treatment primarily focuses on supportive care, including oxygenation through mechanical ventilation, broad-spectrum antibiotics, and corticosteroids. The use of steroids is controversial, with variable results, though some studies suggest high-dose pulse therapy may improve outcomes. A systematic review of 42 cases found that 62% of patients survived, but the evidence base is limited to observational data and case reports.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment primarily focuses on supportive care, which consists of oxygenation through mechanical ventilation, administration of broad-spectrum antibiotics, and the use of corticosteroids. Although the use of steroids as empiric treatment is controversial and results on its mortality benefit are variable, some studies have shown high-dose pulse steroid therapy to be associated with better health outcomes."
+        },
+        {
+          "src": "S3",
+          "quote": "Following a thorough review, only 30 articles remained, comprising 42 patient cases. Of these cases, 62% of the patients survived, 36% expired, and 2% were unknown."
+        },
+        {
+          "src": "S3",
+          "quote": "The findings of this systematic review, primarily based on observational data from case reports, highlight the critical need for treatment guidelines for this condition."
+        }
+      ]
+    },
+    {
+      "text": "AIP is a rare condition. In Europe, at one point in time, 1 to 9 people in every 100,000 had it. It causes lung scarring that gets worse quickly. In the past, doctors often mixed it up with idiopathic pulmonary fibrosis, a different lung disease. This happened even though the two look different in symptoms, scans, tissue samples, and how long people live. Hamman and Rich first described the condition in 1935.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 100 000."
+        },
+        {
+          "src": "S7",
+          "quote": "Originally described in 1935 by the pathologists Hamman and Rich, this rare syndrome is characterized by rapidly progressive pulmonary fibrosis, leading to frequent confusion with idiopathic pulmonary fibrosis. In fact, the eponym Hamman-Rich syndrome became synonymous with idiopathic pulmonary fibrosis despite clear differences in clinical presentation, radiography, pathology, and survival."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Rapid onset",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The onset of respiratory symptoms is acute, most often within two weeks."
+        }
+      ],
+      "value": "Within two weeks"
+    },
+    {
+      "text": "Rare condition",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000 in Europe"
+    },
+    {
+      "text": "Common symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dyspnea: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Breathlessness in 80-99% of cases"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition involves the lung interstitium and distal airways.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Acute interstitial pneumonia (AIP) encompasses a spectrum of pulmonary disorders characterized by involvement of the lung interstitium and distal airways (bronchioles and alveoli)."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms develop acutely, often within two weeks, including breathlessness, cough, and fever.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the onset of respiratory symptoms is acute, most often within two weeks. most aip take place de novo, but sometimes represent an acute exacerbation of chronic lung disease. the clinical presentation of aip comprises rapidly progressive dyspnoea, associated sometimes with cough, fever, myalgia and asthenia."
+        }
+      ]
+    },
+    {
+      "text": "The damage can lead to low oxygen levels and acute respiratory failure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The associated hypoxemia may be severe enough to cause acute respiratory failure."
+        }
+      ]
+    },
+    {
+      "text": "The predominant pattern of lung damage is diffuse alveolar damage. The syndrome is characterized by rapidly progressive pulmonary fibrosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Various histopathological entities may be responsible for AIP although diffuse alveolar damage is the predominant pattern."
+        },
+        {
+          "src": "S7",
+          "quote": "this rare syndrome is characterized by rapidly progressive pulmonary fibrosis"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Acute interstitial pneumonia typically affects adults.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adult",
+      "title": "Adult onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The lungs are the primary organ affected, with involvement of the interstitium and distal airways. Common findings include breathlessness, cough, fever, and low oxygen levels. Chest imaging shows diffuse opacities, ground-glass opacification, and consolidation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "acute interstitial pneumonia (aip) encompasses a spectrum of pulmonary disorders characterized by involvement of the lung interstitium and distal airways (bronchioles and alveoli). the onset of respiratory symptoms is acute, most often within two weeks. most aip take place de novo, but sometimes represent an acute exacerbation of chronic lung disease. the clinical presentation of aip comprises rapidly progressive dyspnoea, associated sometimes with cough, fever, myalgia and asthenia. chest radiography shows diffuse pulmonary opacities."
+        },
+        {
+          "src": "S1",
+          "quote": "Ground-glass opacification on pulmonary HRCT: Very frequent (99-80%). Nodular pattern on pulmonary HRCT: Very frequent (99-80%). Reticulonodular pattern on pulmonary HRCT: Very frequent (99-80%). Interlobular septal thickening on pulmonary HRCT: Very frequent (99-80%). Parenchymal consolidation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "the associated hypoxemia may be severe enough to cause acute respiratory failure."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lung involvement"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis relies on clinical evaluation, biological investigation, and bronchoalveolar lavage guided by high-resolution computed tomography. The goal is to determine the underlying histopathological pattern and search for a precise aetiology.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnostic approach to a patient presenting with AIP is to try to determine the most likely underlying histopathological pattern and to search for a precise aetiology. It relies mainly on a meticulous clinical evaluation and accurate biological investigation, essentially guided by the results of bronchoalveolar lavage performed in an area identified by abnormalities on high resolution computed tomography of the lungs."
+        }
+      ]
+    },
+    {
+      "text": "Doctors can mistake AIP for idiopathic pulmonary fibrosis. This happens even though the two differ in symptoms, scans, tissue samples, and survival. AIP can also be confused with a late stage of acute respiratory distress syndrome. That stage has the same tissue changes as AIP.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "this rare syndrome is characterized by rapidly progressive pulmonary fibrosis, leading to frequent confusion with idiopathic pulmonary fibrosis. In fact, the eponym Hamman-Rich syndrome became synonymous with idiopathic pulmonary fibrosis despite clear differences in clinical presentation, radiography, pathology, and survival."
+        },
+        {
+          "src": "S7",
+          "quote": "Katzenstein coined the phrase acute interstitial pneumonitis to distinguish it from the fibroproliferative stage of the acute respiratory distress syndrome (ARDS), which has an identical pathology."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Idiopathic pulmonary fibrosis",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "this rare syndrome is characterized by rapidly progressive pulmonary fibrosis, leading to frequent confusion with idiopathic pulmonary fibrosis. In fact, the eponym Hamman-Rich syndrome became synonymous with idiopathic pulmonary fibrosis despite clear differences in clinical presentation, radiography, pathology, and survival."
+        }
+      ],
+      "name": "Idiopathic pulmonary fibrosis"
+    },
+    {
+      "text": "Fibroproliferative stage of acute respiratory distress syndrome",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Katzenstein coined the phrase acute interstitial pneumonitis to distinguish it from the fibroproliferative stage of the acute respiratory distress syndrome (ARDS), which has an identical pathology."
+        }
+      ],
+      "name": "Fibroproliferative stage of acute respiratory distress syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Treatment mainly focuses on supporting the body. This includes giving oxygen through a breathing machine, giving strong antibiotics that cover many germs, and giving corticosteroids.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment primarily focuses on supportive care, which consists of oxygenation through mechanical ventilation, administration of broad-spectrum antibiotics, and the use of corticosteroids."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "Primary treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Corticosteroids are given as empiric treatment, but this is debated. Results on whether they reduce deaths are mixed. Some studies have found that high-dose pulse steroid therapy is linked to better health outcomes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although the use of steroids as empiric treatment is controversial and results on its mortality benefit are variable, some studies have shown high-dose pulse steroid therapy to be associated with better health outcomes."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Empiric treatment",
+      "watch": "Controversial use; variable results on mortality benefit",
+      "standing": "In use"
+    },
+    {
+      "text": "Mechanical ventilation is used for oxygenation as part of supportive care.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment primarily focuses on supportive care, which consists of oxygenation through mechanical ventilation, administration of broad-spectrum antibiotics, and the use of corticosteroids."
+        }
+      ],
+      "name": "Mechanical ventilation",
+      "use": "Oxygenation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Broad-spectrum antibiotics are administered as part of initial therapeutic management, adapted to the clinical context.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Initial therapeutic management includes symptomatic measures, broad-spectrum antibiotic treatment adapted to the clinical context, frequently combined with systemic corticosteroid therapy."
+        }
+      ],
+      "name": "Broad-spectrum antibiotics",
+      "use": "Initial therapeutic management",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern of acute interstitial pneumonia is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely underlying cause of my condition?",
+        "What tests are needed to confirm the diagnosis?",
+        "How will my condition be monitored over time?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the expected benefits and risks of the proposed treatment?",
+        "How will I know if the treatment is working?",
+        "What side effects should I watch for?"
+      ]
+    },
+    {
+      "when": "For long-term care",
+      "qs": [
+        "What are the long-term outlooks for people with this condition?",
+        "Are there any lifestyle changes I should make?",
+        "Who should I contact if my symptoms worsen?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Many questions still linger regarding the epidemiology, pathogenesis, and outcome of acute interstitial pneumonia.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Many questions still linger regarding the epidemiology, pathogenesis, and outcome."
+        }
+      ]
+    },
+    {
+      "text": "The proper role and dosage of corticosteroids in the management of acute interstitial pneumonia is not yet fully understood, and there is a need for higher-level evidence from controlled trials and retrospective studies.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The limitations of the evidence used in this study highlight the need for a greater output of higher-level evidence in the form of controlled trials and retrospective studies to help further elucidate the proper role and dosage of corticosteroids in the management plan of AIP with the ultimate goal of enhancing clinical decision-making and patient care."
+        }
+      ]
+    }
+  ]
+}

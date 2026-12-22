@@ -1,0 +1,481 @@
+{
+  "orpha": "1942",
+  "slug": "epilepsy-with-myoclonic-atonic-seizures",
+  "name": "Epilepsy with myoclonic-atonic seizures",
+  "synonyms": [
+    "Doose syndrome",
+    "EMAS",
+    "EMAtS",
+    "Epilepsy with myoclonic-astatic seizures",
+    "MAE",
+    "Myoclonic atonic epilepsy",
+    "Myoclonic-astatic epilepsy in early childhood"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1942",
+      "url": "https://www.orpha.net/en/disease/detail/1942",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Joshi 2021: Results of an international Delphi consensus in epilepsy with myoclonic atonic seizures/ Doose syndrome",
+      "url": "https://doi.org/10.1016/j.seizure.2020.11.017",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Oguni 2022: Epilepsy with myoclonic-atonic seizures, also known as Doose syndrome: Modification of the diagnostic criteria",
+      "url": "https://doi.org/10.1016/j.ejpn.2021.11.009",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Vlakou 2025: Cenobamate in developmental and epileptic encephalopathies and generalized epilepsies: A case report on epilepsy with myoclonic-atonic seizures and systematic review of current evidence",
+      "url": "https://doi.org/10.1016/j.seizure.2025.03.012",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Guerrini 2025: Epilepsy with myoclonic-atonic seizures: an update on genetic causes, nosological limits, and treatment strategies",
+      "url": "https://doi.org/10.1016/s1474-4422(25)00032-8",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Samanta 2026: Epilepsy with myoclonic-atonic seizures: a comprehensive review with emphasis on current and emerging pharmacotherapies",
+      "url": "https://doi.org/10.1080/14737175.2026.2735961",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "National 2022: Effectiveness of antiseizure therapies for epilepsy with myoclonic-atonic seizures (Doose syndrome): Epilepsies in children, young people and adults: Evidence review R",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35700293/",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Nickels 2021: Epilepsy with myoclonic-atonic seizures (Doose syndrome): Clarification of diagnosis and treatment options through a large retrospective multicenter cohort",
+      "url": "https://doi.org/10.1111/epi.16752",
+      "kind": "study"
+    },
+    "S10": {
+      "label": "Angione 2019: Genetic testing in a cohort of patients with potential epilepsy with myoclonic-atonic seizures",
+      "url": "https://doi.org/10.1016/j.eplepsyres.2019.01.008",
+      "kind": "study"
+    },
+    "S11": {
+      "label": "Eschbach 2018: Diagnosis switching and outcomes in a cohort of patients with potential epilepsy with myoclonic-atonic seizures",
+      "url": "https://doi.org/10.1016/j.eplepsyres.2018.09.011",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Reed 2024: Efficacy of felbamate in a cohort of patients with epilepsy with myoclonic atonic seizures (EMAtS)",
+      "url": "https://doi.org/10.1016/j.eplepsyres.2024.107314",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Epilepsy with myoclonic-atonic seizures is a childhood epilepsy where children have sudden drops from loss of muscle tone. It usually starts between 1 and 6 years, and many children eventually have no seizures, though some continue to have drug-resistant seizures.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "myoclonic atonic seizure was identified among others as a mandatory seizure type with typical onset of afebrile seizures between one and six years"
+      },
+      {
+        "src": "S7",
+        "quote": "Seizures involve loss of muscle tone, resulting in a sudden drop to the ground (drop attacks), these can result in serious harm to the child."
+      },
+      {
+        "src": "S5",
+        "quote": "Although two-thirds of children attain remission from seizures without cognitive or behavioural sequelae, some continue to have drug-resistant seizures, intellectual disability, and behavioural problems."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Epilepsy with myoclonic-atonic seizures (EMAS), also known as Doose syndrome, is a childhood-onset epilepsy syndrome. It is characterised by the abrupt onset of multiple generalized seizure types, with myoclonic-atonic seizures being the mandatory feature. These seizures cause sudden drops due to loss of muscle tone.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Epilepsy with myoclonic-atonic seizures (EMAtS), historically termed Doose syndrome, is a developmental and epileptic encephalopathy characterized by the usually abrupt onset of multiple generalized seizure types, including myoclonic-atonic seizures, in early childhood."
+        },
+        {
+          "src": "S2",
+          "quote": "myoclonic atonic seizure was identified among others as a mandatory seizure type with typical onset of afebrile seizures between one and six years"
+        },
+        {
+          "src": "S7",
+          "quote": "Seizures involve loss of muscle tone, resulting in a sudden drop to the ground (drop attacks), these can result in serious harm to the child."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis can be challenging due to overlapping features with other childhood epilepsy syndromes, particularly Lennox-Gastaut syndrome. An international Delphi consensus designated a 'stormy phase' where seizures worsen. Genetic testing is important as single-gene causes have been identified in a substantial subset of patients, though the diagnostic yield remains low.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "There is overlap in the electroclinical features of many childhood epilepsy syndromes, especially those presenting with multiple seizure types, such as epilepsy with myoclonic-atonic seizures (EMAS) and Lennox-Gastaut syndrome (LGS)."
+        },
+        {
+          "src": "S2",
+          "quote": "A new term \"stormy phase\" (SP) was designated to delineate a characteristic phenotypic evolution in EMAS patients associated with seizure worsening."
+        },
+        {
+          "src": "S5",
+          "quote": "The identification of single-gene causes in a substantial subset of patients highlights the importance of genetic testing for development of personalised treatment strategies."
+        },
+        {
+          "src": "S10",
+          "quote": "While EMAS is widely accepted to have a strong genetic component, the diagnostic yield of genetic testing remains low."
+        }
+      ]
+    },
+    {
+      "text": "Traditional antiseizure medications and the ketogenic diet remain the main options. In a large cohort, diet therapy had a 79% response rate, significantly greater than the first three antiseizure drugs. Felbamate has also shown efficacy in a cohort study. Cenobamate has shown potential in a case report and systematic review.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Diet therapy was used as a second or third therapy in 19% and ultimately used in 57%; response was 79%, significantly greater than the first three ASDs (P = .005, χ 2 )."
+        },
+        {
+          "src": "S12",
+          "quote": "The efficacy of felbamate was 62%, which was greater than that of either levetiracetam or valproic acid (15%, p < 0.001% and 32%, p = 0.001 respectively) and similar to that of the ketogenic diet (69%, p = 0.8)."
+        },
+        {
+          "src": "S4",
+          "quote": "The case report highlights a patient achieving 18 months of sustained seizure freedom and improved quality of life with tapering of concomitant antiseizure medications (ASMs)."
+        },
+        {
+          "src": "S5",
+          "quote": "Traditional antiseizure medications and the ketogenic diet remain the main treatment options."
+        }
+      ]
+    },
+    {
+      "text": "The outlook varies. About two-thirds of children stop having seizures without lasting cognitive or behavioural problems. Some still have drug-resistant seizures, intellectual disability, and behavioural problems. Ongoing global developmental delays make seizure freedom less likely.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although two-thirds of children attain remission from seizures without cognitive or behavioural sequelae, some continue to have drug-resistant seizures, intellectual disability, and behavioural problems."
+        },
+        {
+          "src": "S9",
+          "quote": "Seizure freedom occurred in 57% and was less likely in the case of persistent global developmental delays (P Significance This large cohort of children with EMAS clarifies areas of variability in practice."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "myoclonic atonic seizure was identified among others as a mandatory seizure type with typical onset of afebrile seizures between one and six years"
+        }
+      ],
+      "value": "1 to 6 years"
+    },
+    {
+      "text": "Most common seizure type",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Myoclonic atonic seizures: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Myoclonic-atonic seizures"
+    },
+    {
+      "text": "Remission rate",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although two-thirds of children attain remission from seizures without cognitive or behavioural sequelae, some continue to have drug-resistant seizures, intellectual disability, and behavioural problems."
+        }
+      ],
+      "value": "Two-thirds"
+    },
+    {
+      "text": "Prevalence in childhood epilepsy",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Epilepsy with myoclonic-atonic seizures (EMAS) accounts for 1-2% of all childhood-onset epilepsies."
+        }
+      ],
+      "value": "1-2%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Myoclonic-atonic seizures cause a sudden loss of muscle tone, making the child drop to the ground.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Seizures involve loss of muscle tone, resulting in a sudden drop to the ground (drop attacks), these can result in serious harm to the child."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Afebrile seizures typically begin between 1 and 6 years of age.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "myoclonic atonic seizure was identified among others as a mandatory seizure type with typical onset of afebrile seizures between one and six years"
+        }
+      ],
+      "age": "1 to 6 years",
+      "title": "Seizure onset"
+    },
+    {
+      "text": "A 'stormy phase' may occur, where seizures worsen.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A new term \"stormy phase\" (SP) was designated to delineate a characteristic phenotypic evolution in EMAS patients associated with seizure worsening."
+        }
+      ],
+      "age": "Variable",
+      "title": "Stormy phase"
+    },
+    {
+      "text": "Many children eventually attain remission from seizures.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although two-thirds of children attain remission from seizures without cognitive or behavioural sequelae, some continue to have drug-resistant seizures, intellectual disability, and behavioural problems."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Remission"
+    }
+  ],
+  "body": [
+    {
+      "text": "Seizures cause a sudden loss of muscle tone, leading to drop attacks.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Seizures involve loss of muscle tone, resulting in a sudden drop to the ground (drop attacks), these can result in serious harm to the child."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "Some children may develop intellectual disability or behavioural problems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although two-thirds of children attain remission from seizures without cognitive or behavioural sequelae, some continue to have drug-resistant seizures, intellectual disability, and behavioural problems."
+        }
+      ],
+      "part": "Cognition and behaviour",
+      "name": "Cognition and behaviour"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on clinical features. These include myoclonic-atonic seizures and EEG findings.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At present, the most updated ILAE diagnostic manual of EMAS includes: (1) normal development and cognition before the onset of epilepsy; (2) onset of epilepsy between 6 months and 6 years of age (peak: 2-4 years); (3) myoclonic-atonic seizures (MAS) are mandatory (4) presence of generalized spike-wave discharges at 2-3 Hz without persistent focal spike discharges; and (5) exclusion of other myoclonic epilepsy syndromes."
+        }
+      ]
+    },
+    {
+      "text": "The diagnostic yield of genetic testing remains low.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "While EMAS is widely accepted to have a strong genetic component, the diagnostic yield of genetic testing remains low."
+        }
+      ]
+    },
+    {
+      "text": "Many childhood epilepsy syndromes share similar signs and test results. This is especially true for conditions with several seizure types, such as epilepsy with myoclonic-atonic seizures and Lennox-Gastaut syndrome.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "There is overlap in the electroclinical features of many childhood epilepsy syndromes, especially those presenting with multiple seizure types, such as epilepsy with myoclonic-atonic seizures (EMAS) and Lennox-Gastaut syndrome (LGS)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Lennox-Gastaut syndrome (LGS) can be mistaken for EMAS because features overlap. LGS traits include paroxysmal fast activity, slow spike-and-wave, and tonic seizures.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Classic LGS traits, including paroxysmal fast activity, slow spike-and-wave, and tonic seizures were present in 50% of the overall cohort, although a minority of these patients had a final diagnosis of LGS."
+        }
+      ],
+      "name": "Lennox-Gastaut syndrome"
+    },
+    {
+      "text": "Other myoclonic epilepsy syndromes must be ruled out for an EMAS diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "and (5) exclusion of other myoclonic epilepsy syndromes."
+        }
+      ],
+      "name": "Other myoclonic epilepsy syndromes"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "The ketogenic diet is a treatment option for drug-resistant disease. In a large cohort, it had a 79% response rate, significantly greater than the first three antiseizure drugs.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Treatment is reviewed hierarchically, from valproate, clobazam, levetiracetam and ethosuximide as commonly used first- and second-line agents to the ketogenic diet, cannabidiol, felbamate, and sulthiame for drug-resistant disease."
+        },
+        {
+          "src": "S9",
+          "quote": "Diet therapy was used as a second or third therapy in 19% and ultimately used in 57%; response was 79%, significantly greater than the first three ASDs (P = .005, χ 2 )."
+        }
+      ],
+      "name": "Ketogenic diet",
+      "use": "Treatment for drug-resistant disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Felbamate is a treatment option for drug-resistant disease. In a cohort study, its efficacy was 62%, which was greater than that of levetiracetam or valproic acid.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Treatment is reviewed hierarchically, from valproate, clobazam, levetiracetam and ethosuximide as commonly used first- and second-line agents to the ketogenic diet, cannabidiol, felbamate, and sulthiame for drug-resistant disease."
+        },
+        {
+          "src": "S12",
+          "quote": "The efficacy of felbamate was 62%, which was greater than that of either levetiracetam or valproic acid (15%, p < 0.001% and 32%, p = 0.001 respectively) and similar to that of the ketogenic diet (69%, p = 0.8)."
+        }
+      ],
+      "name": "Felbamate",
+      "use": "Treatment for drug-resistant disease",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "It is not known how epilepsy with myoclonic-atonic seizures is passed down in families. Single-gene causes have been found in a substantial subset of patients.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S5",
+          "quote": "The identification of single-gene causes in a substantial subset of patients highlights the importance of genetic testing for development of personalised treatment strategies."
+        }
+      ],
+      "q": "What is the chance of my child having this condition?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some children may develop intellectual disability or behavioural problems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although two-thirds of children attain remission from seizures without cognitive or behavioural sequelae, some continue to have drug-resistant seizures, intellectual disability, and behavioural problems."
+        }
+      ],
+      "title": "Cognition and behaviour"
+    },
+    {
+      "text": "Drop attacks can result in serious harm to the child.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Seizures involve loss of muscle tone, resulting in a sudden drop to the ground (drop attacks), these can result in serious harm to the child."
+        }
+      ],
+      "title": "Safety"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the best approach to treat drug-resistant EMAS?",
+      "a": {
+        "text": "Doctors do not yet agree on the best way to treat EMAS when medicines do not work.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Areas of lack of consensus included some seizure types that are necessary to diagnose EMAS, interictal EEG findings that prognosticate the course of EMAS, overall duration of SP, time to complete remission, and best approach to treat drug resistant EMAS."
+          }
+        ]
+      },
+      "b": {
+        "text": "Diet therapy is the most effective treatment. It should be started early in EMAS. Not responding to it was linked to not becoming seizure-free.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "Diet therapy is by far the most effective treatment; failure to respond was associated with failure to attain seizure freedom. This therapy should be used early in the treatment in EMAS."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the chance of my child having this condition?",
+        "What are the signs of a 'stormy phase'?",
+        "How can we keep my child safe from drop attacks?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of the medication?",
+        "How often should we have EEG tests?",
+        "When should we consider the ketogenic diet?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What are the long-term effects on my child's development?",
+        "How can we support my child's behaviour?",
+        "What are the signs that the treatment is not working?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The genetics of EMAS is not yet well understood.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "EMAS has been shown to have an underlying genetic component, however the genetics of this disorder is not yet well understood."
+        }
+      ]
+    },
+    {
+      "text": "The optimal antiseizure medication remains unknown.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The optimal antiseizure medication remains unknown."
+        }
+      ]
+    },
+    {
+      "text": "Doctors do not yet agree on the best way to treat EMAS when medicines do not work.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Areas of lack of consensus included some seizure types that are necessary to diagnose EMAS, interictal EEG findings that prognosticate the course of EMAS, overall duration of SP, time to complete remission, and best approach to treat drug resistant EMAS."
+        }
+      ]
+    }
+  ]
+}

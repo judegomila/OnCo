@@ -1,0 +1,484 @@
+{
+  "orpha": "293603",
+  "slug": "congenital-hereditary-endothelial-dystrophy-type-ii",
+  "name": "Congenital hereditary endothelial dystrophy type II",
+  "synonyms": [
+    "Autosomal recessive CHED",
+    "Autosomal recessive congenital hereditary endothelial dystrophy",
+    "CHED2",
+    "CHEDII",
+    "Congenital hereditary endothelial dystrophy type 2",
+    "Infantile hereditary endothelial dystrophy",
+    "Maumenee corneal dystrophy"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:293603",
+      "url": "https://www.orpha.net/en/disease/detail/293603",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Mandal 2022: A review of techniques and outcomes of endothelial keratoplasty in congenital hereditary endothelial dystrophy",
+      "url": "https://doi.org/10.4103/ijo.ijo_1313_22",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Mehta 2023: Updates on congenital hereditary endothelial dystrophy",
+      "url": "https://doi.org/10.4103/tjo.tjo-d-23-00135",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Jomar 2026: Congenital Hereditary Endothelial Dystrophy: A Review of the Molecular Pathogenesis, Genetic Basis, and Emerging Treatments",
+      "url": "https://doi.org/10.2147/opth.s553795",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Congenital hereditary endothelial dystrophy type II is a rare inherited eye condition that causes the cornea to become cloudy from birth or early infancy. It is caused by changes in the SLC4A11 gene and is passed from both parents.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Congenital hereditary endothelial dystrophy type II. ORPHA:293603. Also called: Autosomal recessive CHED; Autosomal recessive congenital hereditary endothelial dystrophy; CHED2; CHEDII; Congenital hereditary endothelial dystrophy type 2; Infantile hereditary endothelial dystrophy; Maumenee corneal dystrophy.\nGenes: SLC4A11.\nAge of onset: Infancy, Neonatal.\nInheritance: Autosomal recessive."
+      },
+      {
+        "src": "S3",
+        "quote": "Congenital hereditary endothelial dystrophy (CHED) is a rare genetic corneal disorder causing progressive cornea clouding and significant visual impairment."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Changes in the SLC4A11 gene make the SLC4A11 protein work less well, or make less of it. This throws off the normal balance of salts and water in the cornea. Too much fluid then builds up in the middle layer of the cornea, the stroma. The cornea swells and looks cloudy, like frosted glass.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Variations in the SLC4A11 gene lead to reduced activity or quantity or availability of the SLC4A11 protein, which disrupts the normal ion and water balance in the cornea resulting the accumulation of excess fluid in the corneal stroma, leading to corneal edema and opacification."
+        },
+        {
+          "src": "S2",
+          "quote": "Congenital hereditary endothelial dystrophy (CHED), an autosomal recessive disorder, is characterized by bilateral corneal clouding with a ground-glass appearance and focal gray spots due to stromal edema and Descemet membrane (DM) thickening."
+        }
+      ]
+    },
+    {
+      "text": "Clinical features include increased corneal thickness, corneal opacity, and reduced visual acuity. Nystagmus and irregular astigmatism are also seen. In some cases, the condition is associated with sensorineural hearing impairment, a syndrome known as Harboyan syndrome or corneal dystrophy and perceptive deafness (CDPD).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Irregular astigmatism: Occasional (29-5%). Blurred vision: Frequent (79-30%). Nystagmus: Occasional (29-5%). Increased corneal thickness: Very frequent (99-80%). Corneal opacity: Very frequent (99-80%). Abnormal Descemet membrane morphology: Very frequent (99-80%). Corneal stromal edema: Very frequent (99-80%). Reduced visual acuity: Frequent (79-30%). Sensorineural hearing impairment: Occasional (29-5%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Some patients with CHED also develop progressive sensorineural hearing loss (SNHL), a syndrome known as Harboyan syndrome or CDPD."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be challenging as it may be mistaken for primary congenital glaucoma. Key differentiating features include a normal corneal diameter, absence of buphthalmos, and the persistence of corneal edema despite intraocular pressure control. Genetic testing of the SLC4A11 gene can confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A child presenting with a cloudy cornea and high intraocular pressure (IOP) is a common dilemma that can result in unnecessary glaucoma surgeries in the early stages of CHED."
+        },
+        {
+          "src": "S5",
+          "quote": "Few observations point towards the diagnosis of CHED rather than PCG, including a failure of corneal clearance despite adequate IOP control with topical or surgical management, a normal-for-age corneal diameter, and the absence of buphthalmos."
+        },
+        {
+          "src": "S5",
+          "quote": "While a negative genetic result for CHED does not rule out the diagnosis, mutation analysis of SLC4A11 can be confirmatory."
+        }
+      ]
+    },
+    {
+      "text": "Management focuses on surgical intervention to restore corneal clarity and aggressive amblyopia management. Endothelial keratoplasty (EK), including DSAEK and DMEK, is now preferred over penetrating keratoplasty (PKP) due to fewer complications and faster visual recovery. The timing of surgery is critical to prevent the development of amblyopia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Penetrating keratoplasty (PKP) has been the gold-standard surgical management until recently; however, at present, endothelial keratoplasty (DSEK/DSAEK/n-DSEK: Descemet-stripping or non-Descemet stripping endothelial keratoplasty and DMEK/n-DMEK: Descemet membrane endothelial keratoplasty) is being preferred due to lesser intraoperative and postoperative complications, early visual recovery, and comparable visual outcomes."
+        },
+        {
+          "src": "S3",
+          "quote": "Amblyopia management should be as aggressive as possible with prompt refractive correction and patching therapy directed under the expert guidance of a pediatric ophthalmologist."
+        },
+        {
+          "src": "S3",
+          "quote": "Others have suggested earlier intervention, as a delay in surgery increases the risk of amblyopia to set in."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "CHED type II is a rare inherited condition. It makes the clear front window of the eye, the cornea, cloudy from birth or in early infancy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Congenital hereditary endothelial dystrophy (CHED) is a rare genetic corneal disorder causing progressive cornea clouding and significant visual impairment."
+        },
+        {
+          "src": "S3",
+          "quote": "Corneal clouding is typically present at birth or within the neonatal period."
+        }
+      ],
+      "value": "Rare genetic condition"
+    },
+    {
+      "text": "The condition is caused by changes in the SLC4A11 gene and is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SLC4A11.\nAge of onset: Infancy, Neonatal.\nInheritance: Autosomal recessive."
+        }
+      ],
+      "value": "SLC4A11 gene"
+    },
+    {
+      "text": "Endothelial keratoplasty is now the preferred surgical treatment, offering faster visual recovery and fewer complications than penetrating keratoplasty.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Penetrating keratoplasty (PKP) has been the gold-standard surgical management until recently; however, at present, endothelial keratoplasty (DSEK/DSAEK/n-DSEK: Descemet-stripping or non-Descemet stripping endothelial keratoplasty and DMEK/n-DMEK: Descemet membrane endothelial keratoplasty) is being preferred due to lesser intraoperative and postoperative complications, early visual recovery, and comparable visual outcomes."
+        }
+      ],
+      "value": "Endothelial keratoplasty"
+    },
+    {
+      "text": "Some people with this condition also develop progressive hearing loss, a syndrome known as Harboyan syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Some patients with CHED also develop progressive sensorineural hearing loss (SNHL), a syndrome known as Harboyan syndrome or CDPD."
+        }
+      ],
+      "value": "Harboyan syndrome"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child inherits two copies of a changed SLC4A11 gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "As an autosomal recessive condition, two copies of the pathogenic variant have to be inherited for a child to be affected (one from each parent)."
+        }
+      ]
+    },
+    {
+      "text": "The changed gene leads to a problem with the SLC4A11 protein, which is needed to keep the cornea clear by moving fluid and ions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Variations in the SLC4A11 gene lead to reduced activity or quantity or availability of the SLC4A11 protein, which disrupts the normal ion and water balance in the cornea resulting the accumulation of excess fluid in the corneal stroma, leading to corneal edema and opacification."
+        }
+      ]
+    },
+    {
+      "text": "Fluid builds up in the cornea, causing it to swell and become cloudy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Variations in the SLC4A11 gene lead to reduced activity or quantity or availability of the SLC4A11 protein, which disrupts the normal ion and water balance in the cornea resulting the accumulation of excess fluid in the corneal stroma, leading to corneal edema and opacification."
+        }
+      ]
+    },
+    {
+      "text": "The cloudy cornea can lead to poor vision and a condition called amblyopia (lazy eye) if not treated early.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "As the disorder manifests early in the development of the visual system, the corneal opacification may result in disabling amblyopia if not treated in a timely manner."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth or in the neonatal period, the cornea is typically cloudy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Corneal clouding is typically present at birth or within the neonatal period."
+        }
+      ],
+      "age": "Birth/Neonatal",
+      "title": "Birth"
+    },
+    {
+      "text": "In early infancy, the clouding can lead to nystagmus (involuntary eye movements) and amblyopia (lazy eye).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Nystagmus is commonly present, presumably due to severe corneal opacification at an early age."
+        },
+        {
+          "src": "S5",
+          "quote": "As the disorder manifests early in the development of the visual system, the corneal opacification may result in disabling amblyopia if not treated in a timely manner."
+        }
+      ],
+      "age": "Early infancy",
+      "title": "Early infancy"
+    },
+    {
+      "text": "In some cases, progressive hearing loss may develop, which is part of Harboyan syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Some patients with CHED also develop progressive sensorineural hearing loss (SNHL), a syndrome known as Harboyan syndrome or CDPD."
+        }
+      ],
+      "age": "Variable",
+      "title": "Variable"
+    }
+  ],
+  "body": [
+    {
+      "text": "The cornea becomes cloudy and thickened due to fluid buildup.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Increased corneal thickness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Corneal opacity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Corneal stromal edema: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Cornea",
+      "name": "Cornea"
+    },
+    {
+      "text": "The Descemet membrane is abnormally thickened.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Congenital hereditary endothelial dystrophy (CHED), an autosomal recessive disorder, is characterized by bilateral corneal clouding with a ground-glass appearance and focal gray spots due to stromal edema and Descemet membrane (DM) thickening."
+        }
+      ],
+      "part": "Descemet membrane",
+      "name": "Descemet membrane"
+    },
+    {
+      "text": "In some people, the condition is associated with hearing loss.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Occasional (29-5%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The clouding of the clear front part of the eye is usually there at birth or in the first few weeks of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Corneal clouding is typically present at birth or within the neonatal period."
+        }
+      ]
+    },
+    {
+      "text": "It can be mistaken for primary congenital glaucoma, especially if the eye pressure is high.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A child presenting with a cloudy cornea and high intraocular pressure (IOP) is a common dilemma that can result in unnecessary glaucoma surgeries in the early stages of CHED."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing for changes in the SLC4A11 gene can confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "While a negative genetic result for CHED does not rule out the diagnosis, mutation analysis of SLC4A11 can be confirmatory."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Primary congenital glaucoma can look the same. But in CHED, the cornea is usually the right size for the child's age. Also, the clouding does not clear up when the pressure inside the eye is brought under control.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Few observations point towards the diagnosis of CHED rather than PCG, including a failure of corneal clearance despite adequate IOP control with topical or surgical management, a normal-for-age corneal diameter, and the absence of buphthalmos."
+        }
+      ],
+      "name": "Primary congenital glaucoma"
+    },
+    {
+      "text": "Posterior polymorphous corneal dystrophy is an autosomal dominant disorder that is generally asymptomatic, slowly progressive, and usually bilateral but asymmetric.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Posterior polymorphous corneal dystrophy PPCD is an autosomal dominant disorder, generally asymptomatic, slowly progressive, and usually bilateral but asymmetric."
+        }
+      ],
+      "name": "Posterior polymorphous corneal dystrophy"
+    },
+    {
+      "text": "Mucopolysaccharidosis can also cause corneal clouding in infancy, but it is associated with other body features like skeletal abnormalities.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "MPS are the heterogeneous group of lysosomal storage disorders caused by the intra and extracellular abnormal glycosaminoglycans accumulation. These may present with corneal opacity in the neonatal or later period."
+        },
+        {
+          "src": "S3",
+          "quote": "One must look for systemic features like – dwarfism, facial, skeletal abnormalities, hepatosplenomegaly or mental retardation for differential diagnosis."
+        }
+      ],
+      "name": "Mucopolysaccharidosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Endothelial keratoplasty (EK) is a surgery where a thin layer of the cornea is replaced. It is now preferred over penetrating keratoplasty because it has fewer complications and faster visual recovery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Penetrating keratoplasty (PKP) has been the gold-standard surgical management until recently; however, at present, endothelial keratoplasty (DSEK/DSAEK/n-DSEK: Descemet-stripping or non-Descemet stripping endothelial keratoplasty and DMEK/n-DMEK: Descemet membrane endothelial keratoplasty) is being preferred due to lesser intraoperative and postoperative complications, early visual recovery, and comparable visual outcomes."
+        },
+        {
+          "src": "S5",
+          "quote": "Descemet’s membrane endothelial keratoplasty (DMEK) has the advantages of a faster visual recovery and a lower rejection rate (1%) compared to that of DSAEK (10%), because a very thin layer of DM and endothelium is transplanted, closely replicating the natural anatomy of the cornea."
+        }
+      ],
+      "name": "Endothelial keratoplasty (EK)",
+      "use": "To restore corneal clarity",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Nonsteroidal anti-inflammatory drugs (NSAIDs) are being studied as a potential treatment to rescue mutated endothelial cells.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "An ongoing clinical trial ( NCT04843839 ) in India started in 2021 and is currently evaluating the effectiveness of nepafenac 0.1% in patients with CHED aged 9 years or younger."
+        },
+        {
+          "src": "S3",
+          "quote": "Elevated oxidative stress in CHED corneal tissue suggests potential benefits from anti-inflammatory drugs to rescue mutated endothelial cells."
+        }
+      ],
+      "name": "Nonsteroidal anti-inflammatory drugs (NSAIDs)",
+      "use": "To potentially reduce corneal clouding",
+      "watch": "Still being studied in clinical trials.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern, which means a child must inherit two copies of the changed gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "Inheritance pattern"
+    },
+    {
+      "text": "If both parents are carriers, there is a 25% chance with each pregnancy that their child will have the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "it is necessary for genetic counseling of the patient and to explain that the risk of having a sibling with CHED is 25% and the risk of the patient having affected offspring is very low provided the patient avoids consanguineous marriages."
+        }
+      ],
+      "q": "Risk to siblings"
+    },
+    {
+      "text": "Genetic counseling is recommended for families to understand the inheritance pattern and the risks for future children.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "it is necessary for genetic counseling of the patient and to explain that the risk of having a sibling with CHED is 25% and the risk of the patient having affected offspring is very low provided the patient avoids consanguineous marriages."
+        }
+      ],
+      "q": "Genetic counseling"
+    }
+  ],
+  "living": [],
+  "differ": [
+    {
+      "q": "Timing of surgery",
+      "a": {
+        "text": "Some experts recommend waiting until strabismus or nystagmus develops before surgery.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Sajjadi et al . have recommended waiting until strabismus or nystagmus develops before attempting surgical intervention in CHED."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other experts suggest earlier intervention to prevent amblyopia.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Others have suggested earlier intervention, as a delay in surgery increases the risk of amblyopia to set in."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic change that is causing this condition?",
+        "What are the chances of my other children or future children being affected?",
+        "What are the signs of amblyopia that we should look for at home?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What are the risks and benefits of the different types of corneal transplant?",
+        "How soon after surgery can we start amblyopia treatment?",
+        "What should we expect in the recovery period?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "How often will my child need eye check-ups?",
+        "What are the signs of graft rejection that we should watch for?",
+        "Are there any new treatments being developed for this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact function of the SLC4A11 protein in the human cornea is not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The exact function of SLC4A11 in human cornea is not yet clear."
+        }
+      ]
+    },
+    {
+      "text": "The optimal timing for surgical intervention is still a matter of debate.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The correct timing for surgical intervention is still unclear."
+        }
+      ]
+    }
+  ]
+}

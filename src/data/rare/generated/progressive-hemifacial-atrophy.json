@@ -1,0 +1,574 @@
+{
+  "orpha": "1214",
+  "slug": "progressive-hemifacial-atrophy",
+  "name": "Progressive hemifacial atrophy",
+  "synonyms": [
+    "Hemifacial atrophy",
+    "PHA",
+    "Parry-Romberg syndrome",
+    "Progressive facial hemiatrophy",
+    "Romberg syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1214",
+      "url": "https://www.orpha.net/en/disease/detail/1214",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Grippaudo 2004: Management of craniofacial development in the Parry-Romberg syndrome: report of two patients",
+      "url": "https://doi.org/10.1597/02-066",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Glaser 2020: Linear Scleroderma of the Head - Updates in management of Parry Romberg Syndrome and En coup de sabre: A rapid scoping review across subspecialties",
+      "url": "https://doi.org/10.5152/eurjrheum.2019.19183",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Scolozzi 2014: Total mandibular subapical osteotomy and Le Fort I osteotomy using piezosurgery and computer-aided designed and manufactured surgical splints: a favorable combination of three techniques in the management of severe mouth asymmetry in Parry-Romberg syndrome",
+      "url": "https://doi.org/10.1016/j.joms.2013.09.044",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Segna 2017: Parry Romberg Syndrome and linear facial scleroderma: management in pediatric population",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28691464/",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Bahakeem 2025: Anesthetic Management of a Patient With Parry-Romberg Syndrome: A Case Report",
+      "url": "https://doi.org/10.7759/cureus.89051",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Bucher 2016: Ophthalmological manifestations of Parry-Romberg syndrome",
+      "url": "https://doi.org/10.1016/j.survophthal.2016.03.009",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Schultz 2019: Parry Romberg Syndrome",
+      "url": "https://doi.org/10.1016/j.cps.2018.11.007",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Arif 2020: Parry-Romberg syndrome: a mini review",
+      "url": "https://doi.org/10.15570/actaapa.2020.39",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Khamaganova 2017: Progressive Hemifacial Atrophy and Linear Scleroderma En Coup de Sabre: A Spectrum of the Same Disease?",
+      "url": "https://doi.org/10.3389/fmed.2017.00258",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Anderson 2018: Remission of seizures with immunosuppressive therapy in Parry-Romberg syndrome and en coup de sabre linear scleroderma: Case report and brief review of the literature",
+      "url": "https://doi.org/10.1111/pde.13647",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Hixon 2021: Epilepsy in Parry-Romberg syndrome and linear scleroderma en coup de sabre: Case series and systematic review including 140 patients",
+      "url": "https://doi.org/10.1016/j.yebeh.2021.108068",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Chen 2020: Parry-Romberg Syndrome With Hemimasticatory Spasm: A Rare Combination",
+      "url": "https://doi.org/10.1097/scs.0000000000006228",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Miller 1995: Progressive hemifacial atrophy. A natural history study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8719679/",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "De 2015: Overlap between linear scleroderma, progressive facial hemiatrophy and immune-inflammatory encephalitis in a paediatric cohort",
+      "url": "https://doi.org/10.1007/s00431-015-2532-6",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Panda 2014: Parry-Romberg syndrome with hemimasticatory spasm in pregnancy; A dystonia mimic",
+      "url": "https://doi.org/10.4103/0976-3147.131675",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Progressive hemifacial atrophy is a rare condition where one side of the face slowly wastes away, affecting skin, fat, muscle, and bone. It usually starts in the first two decades of life and often involves the nervous system.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Parry-Romberg syndrome, or progressive hemifacial atrophy, is a rare disorder of unknown etiology. Patients present with unilateral atrophy of skin that may progress to involve underlying fat, muscle, and osseocartilaginous structures. Neurologic complications are common."
+      },
+      {
+        "src": "S12",
+        "quote": "Parry-Romberg syndrome (PRS) is a rare disorder of uncertain etiology that is characterized by progressive atrophy of the soft and hard tissues of face, typically occurring in the first 2 decades of life."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Progressive hemifacial atrophy, also known as Parry-Romberg syndrome, is a rare condition of unknown cause. It involves the slow, progressive wasting of soft and hard tissues on one side of the face. The condition typically begins in the first two decades of life, with a female predominance. The severity of the deformity often depends on the age of onset, with earlier onset leading to more severe changes.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Parry-Romberg syndrome (PRS) is a rare disorder of uncertain etiology that is characterized by progressive atrophy of the soft and hard tissues of face, typically occurring in the first 2 decades of life. It is more commonly seen in females."
+        },
+        {
+          "src": "S12",
+          "quote": "The severity of deformity varies depending on the age of onset of disease. Those in whom the disease starts at an earlier age will have more severe deformity."
+        },
+        {
+          "src": "S10",
+          "quote": "Patients present with unilateral atrophy of skin that may progress to involve underlying fat, muscle, and osseocartilaginous structures."
+        }
+      ]
+    },
+    {
+      "text": "The disease course is usually slowly progressive. The exact cause is not known, but autoimmune, neurogenic, and infectious mechanisms have been suggested. Some evidence points to a possible common immune-inflammatory process, particularly when the condition overlaps with linear scleroderma en coup de sabre.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The disease progresses slowly with gradual atrophy, frequently associated with neurological, ophthalmological, and other system involvement, resulting in secondary complications."
+        },
+        {
+          "src": "S8",
+          "quote": "Although the exact etiology remains uncertain, autoimmune, neurogenic, and infectious mechanisms have been suggested."
+        },
+        {
+          "src": "S21",
+          "quote": "Our findings of circulating ANA, intradermal lymphocytes and IgG, intrathecal IgG production and clinical improvement with immunosuppressive therapy endorse the concept of a possible common immune-inflammatory pathogenesis."
+        }
+      ]
+    },
+    {
+      "text": "Neurological and ophthalmological complications are common. Neurological issues can include seizures. Brain imaging often shows abnormalities on the same side as the facial atrophy. Ophthalmological findings may include enophthalmos (sunken eye), eyelid changes, and corneal or retinal problems. Because of these potential complications, a comprehensive multispecialty evaluation is recommended to monitor disease activity and record any involvement of other body systems.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Analysis showed that intracranial abnormalities and epileptic foci localized ipsilateral to the external (skin, eye, mouth) manifestations by imaging or EEG in 92% and 80% of cases, respectively."
+        },
+        {
+          "src": "S9",
+          "quote": "The most common periocular disorders include enophthalmos, eyelid, and orbit alterations. The most frequent ocular disorders include corneal and retinal changes, and the most common neuro-ophthalmological disorders involve optic nerve, ocular motor and pupillary dysfunction."
+        },
+        {
+          "src": "S3",
+          "quote": "We propose comprehensive evaluations across subspecialties at the baseline and follow-up levels to monitor disease activity and record extracutaneous manifestations, treatment algorithms, and surgical intervention considerations."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, United States: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "typically occurring in the first 2 decades of life."
+        }
+      ],
+      "value": "First 2 decades"
+    },
+    {
+      "text": "Very frequent facial sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Facial asymmetry: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Facial asymmetry"
+    },
+    {
+      "text": "Frequent neurological complication",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        }
+      ],
+      "value": "Seizures"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause is unknown, but autoimmune, neurogenic, and infectious mechanisms have been suggested.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Although the exact etiology remains uncertain, autoimmune, neurogenic, and infectious mechanisms have been suggested."
+        }
+      ]
+    },
+    {
+      "text": "The skin on one side of the face begins to atrophy.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Patients present with unilateral atrophy of skin that may progress to involve underlying fat, muscle, and osseocartilaginous structures."
+        },
+        {
+          "src": "S12",
+          "quote": "Parry-Romberg syndrome (PRS) is a rare disorder of uncertain etiology that is characterized by progressive atrophy of the soft and hard tissues of face, typically occurring in the first 2 decades of life."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the atrophy can involve the underlying fat, muscle, and bone.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Patients present with unilateral atrophy of skin that may progress to involve underlying fat, muscle, and osseocartilaginous structures."
+        }
+      ]
+    },
+    {
+      "text": "The disease usually progresses slowly before it stabilizes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "They typically start during childhood and slowly progress before stabilizing."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition typically starts in the first two decades of life. Earlier onset is associated with more severe deformity.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "typically occurring in the first 2 decades of life."
+        },
+        {
+          "src": "S12",
+          "quote": "Those in whom the disease starts at an earlier age will have more severe deformity."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Orthodontic therapy can be used during puberty to help maintain parallelism of the facial planes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "To correct problems affecting craniofacial development of these patients, occurring during puberty, an orthodontic appliance was employed, which helps maintain parallelism of the facial planes, in particular the mandibular plane."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    },
+    {
+      "text": "The disease usually stabilizes after a period of progression. Once stable, reconstructive surgery can be planned to improve facial symmetry.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "After self-limited disease stabilization, various reconstructive options may be used to restore patients' facial symmetry."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main feature is the slow wasting of skin, fat, muscle, and bone on one side of the face, leading to facial asymmetry.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "PRS is characterized by unilateral facial atrophy of the skin, subcutaneous tissue, muscles, and bones with at least 1 dermatome supplied by the trigeminal nerve."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "Neurological complications are common and can include seizures, trigeminal neuralgia, and headaches. Brain imaging often shows abnormalities on the same side as the facial changes.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The trigeminal neuralgia, facial paresthesia, severe headache, and epilepsy are the most common complications of PHA"
+        },
+        {
+          "src": "S15",
+          "quote": "Analysis showed that intracranial abnormalities and epileptic foci localized ipsilateral to the external (skin, eye, mouth) manifestations by imaging or EEG in 92% and 80% of cases, respectively."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "Ophthalmological manifestations are common and can include a sunken eye (enophthalmos), eyelid changes, and problems with the cornea or retina.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The most common periocular disorders include enophthalmos, eyelid, and orbit alterations. The most frequent ocular disorders include corneal and retinal changes"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The condition can affect the jaw, teeth, and gums, leading to dental misalignment and changes in the shape of the mouth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Facial asymmetry represents the most common sequela and can involve the soft tissues, craniomaxillofacial skeleton, dentoalveolar area, and temporomandibular joint."
+        }
+      ],
+      "part": "Mouth and teeth",
+      "name": "Mouth and teeth"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Comprehensive evaluations across subspecialties are recommended at baseline and follow-up to monitor disease activity and record any involvement of other body systems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We propose comprehensive evaluations across subspecialties at the baseline and follow-up levels to monitor disease activity and record extracutaneous manifestations, treatment algorithms, and surgical intervention considerations."
+        }
+      ],
+      "organ": "Whole body",
+      "test": "Multispecialty evaluation",
+      "who": "All patients",
+      "start": "At diagnosis",
+      "repeat": "At baseline and follow-up"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Brain imaging, such as MRI, can detect neurological abnormalities even when there are no obvious symptoms.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The absence of pathologic neurologic changes in some cases does not prove the intactness of neural system. The advanced magnetic resonance imaging (MRI) detected the white matter hypersignal on T2-weighted and FLAIR sequences, leptomeningeal enhancement, intracranial calcifications, and brain atrophy."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Linear scleroderma en coup de sabre (ECDS) is a close look-alike condition. It is likely a milder form on the same disease spectrum. Mucosal and eye problems are more frequent in PHA.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "This brief review describes PRS in detail and compares it with linear morphea en coup de sabre (ECDS), its close differential, which is likely to be a milder variant sharing the same spectrum of disease."
+        },
+        {
+          "src": "S13",
+          "quote": "Mucosal involvement and ophthalmological disorders are more frequent in PHA than in ECDS."
+        }
+      ],
+      "name": "Linear scleroderma en coup de sabre"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Methotrexate is an immunosuppressive medicine used to treat active disease. It has been shown to improve skin findings and reduce seizure burden in some patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Methotrexate and glucocorticoids remain the most frequent choice for immunosuppressive treatment"
+        },
+        {
+          "src": "S14",
+          "quote": "We explore a case in which skin findings and seizure burden improved with methotrexate therapy."
+        }
+      ],
+      "name": "Methotrexate",
+      "use": "Active disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Glucocorticoids (steroids) are another immunosuppressive treatment often used for active disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Methotrexate and glucocorticoids remain the most frequent choice for immunosuppressive treatment"
+        }
+      ],
+      "name": "Glucocorticoids",
+      "use": "Active disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Autologous fat grafting is a surgical procedure used to restore volume in the face. It is suitable for mild to moderate soft tissue defects and can be repeated if needed.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "autologous fat grafting has been proved to be a suitable technique, due to its low morbidity, repeatability and efficacy in correcting volume defects and in improving skin texture."
+        },
+        {
+          "src": "S10",
+          "quote": "Serial autologous fat grafting has shown favorable results in reconstruction of mild or moderate soft tissue deficiency"
+        }
+      ],
+      "name": "Autologous fat grafting",
+      "use": "Soft tissue defects",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Orthodontic therapy can be used during puberty to help present a more harmonic face at the end of puberty.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The use of orthodontic therapy allows patients affected by hemifacial progressive atrophy to present a more harmonic face at the end of puberty when final reconstruction can be planned."
+        }
+      ],
+      "name": "Orthodontic therapy",
+      "use": "Craniofacial development",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Botulinum toxin type A can be used to treat hemimasticatory spasm. It can occur in people with PHA.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Injection of botulinum toxin type A is an effective way to treat hemimasticatory spasm"
+        }
+      ],
+      "name": "Botulinum toxin type A",
+      "use": "Hemimasticatory spasm",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In one person with this condition during pregnancy, jaw spasms responded to carbamazepine, but the facial atrophy continued.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "The spasm responded to carbamazepine but hemifacial atrophy persists."
+        }
+      ],
+      "name": "Carbamazepine",
+      "use": "jaw spasms",
+      "watch": "In one person, the facial atrophy continued despite the medicine.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not usually inherited. Only one case of familial PHA has been described in the literature. This suggests it is not a typical genetic disorder.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The only one case of familial PHA was described by Anderson and colleagues."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The visible facial deformity can cause social and psychological trauma for people with the condition.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Due to the visible facial deformity, such patients usually suffer from social and psychological trauma."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Pregnancy has been associated with the onset or worsening of symptoms in one case, though this is not well understood.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "To our best knowledge, onset and worsening of this syndrome in pregnancy has not been described earlier which might be correlated either with some hormonal imbalance or some unknown mechanisms."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is PHA the same disease as linear scleroderma en coup de sabre (ECDS)?",
+      "a": {
+        "text": "Some experts think these are the same disease, or at least part of the same group. They see ECDS as a milder form.",
+        "evidence": [
+          {
+            "src": "S12",
+            "quote": "This brief review describes PRS in detail and compares it with linear morphea en coup de sabre (ECDS), its close differential, which is likely to be a milder variant sharing the same spectrum of disease."
+          }
+        ]
+      },
+      "b": {
+        "text": "Progressive hemifacial atrophy and linear scleroderma en coup de sabre have certain differences in their neurological and ophthalmological features.",
+        "evidence": [
+          {
+            "src": "S13",
+            "quote": "However, there are certain differences in neurological and ophthalmological changes in the diseases."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do we need to check for brain and eye involvement?",
+        "How will we know if the disease is still active or has stabilized?",
+        "Who should be part of our care team?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the benefits and risks of the suggested treatment?",
+        "How many fat grafting procedures might we need?",
+        "What should we watch for after surgery?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "How often do we need follow-up appointments?",
+        "What can we do to support our child's emotional well-being?",
+        "Are there any support groups or resources you can recommend?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause and pathophysiology of the condition are unknown.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The cause and pathophysiology are unknown."
+        }
+      ]
+    },
+    {
+      "text": "It may be difficult to differentiate between disease acceleration and normal evolution.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "But in fact, it may be difficult to differentiate disease acceleration from normal evolution."
+        }
+      ]
+    }
+  ]
+}

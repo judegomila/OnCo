@@ -1,0 +1,597 @@
+{
+  "orpha": "2108",
+  "slug": "hallermann-streiff-syndrome",
+  "name": "Hallermann-Streiff syndrome",
+  "synonyms": [
+    "François dyscephalic syndrome",
+    "Oculomandibulofacial syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2108",
+      "url": "https://www.orpha.net/en/disease/detail/2108",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Sataloff 1984: Airway management in Hallermann-Streiff syndrome",
+      "url": "https://doi.org/10.1016/s0196-0709(84)80022-8",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Dulong 2018: Diagnosis and Innovative Multidisciplinary Management of Hallermann-Streiff Syndrome: 20-Year Follow-Up of a Patient",
+      "url": "https://doi.org/10.1177/1055665618765829",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Kim 1998: [Management of difficult airway during induction of anesthesia in a patient with Hallermann-Streiff syndrome]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9720337/",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Schmidt 2018: Hallermann-Streiff syndrome: A missing molecular link for a highly recognizable syndrome",
+      "url": "https://doi.org/10.1002/ajmg.c.31668",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Preudhomme 2022: Hallermann Streiff syndrome: Cranio-facial manifestations systematic review and report of two cases",
+      "url": "https://doi.org/10.1016/j.jormas.2021.11.002",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Sims 2023: Hallermann-Streiff Syndrome in Concordant Monozygotic Twins With Congenital Cataracts, Exudative Retinal Detachments, and One Case of Corneal Perforation Requiring Keratoplasty",
+      "url": "https://doi.org/10.1097/ico.0000000000003286",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Godzieba 2021: Diagnosis, Early Care, and Treatment of Hallermann-Streiff Syndrome: A Review of the Literature",
+      "url": "https://doi.org/10.3928/19382359-20210415-01",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Abbas 2026: Hallermann-Streiff syndrome: A systematic review of the published literature",
+      "url": "https://doi.org/10.1016/j.jobcr.2026.101485",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Cavender 2026: A review of Hallermann-Streiff syndrome demonstrates clinical overlap with other conditions",
+      "url": "https://doi.org/10.1186/s13023-026-04277-7",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Hendrix 1991: Successful pregnancy in a patient with Hallermann-Streiff syndrome",
+      "url": "https://doi.org/10.1016/0002-9378(91)90594-h",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Cabral 1994: [Hallermann-Streiff syndrome and pregnancy. Report of a case]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8063190/",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Hallermann-Streiff syndrome is a rare congenital condition that mainly affects the head, face, eyes, hair, and jaw. It is present from before birth and can cause complex airway challenges.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Hallermann-Streiff syndrome. ORPHA:2108. Also called: François dyscephalic syndrome; Oculomandibulofacial syndrome."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+      },
+      {
+        "src": "S12",
+        "quote": "Hallermann-Streiff syndrome is an extremely rare congenital disorder characterized by craniofacial dysmorphism, ocular abnormalities, hypotrichosis, and mandibular hypoplasia, frequently associated with complex airway challenges."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hallermann-Streiff syndrome (HSS) is a rare congenital disorder with a highly recognizable facial appearance. The molecular basis is still unknown. The condition affects the head, face, eyes, hair, and jaw, and is frequently associated with complex airway challenges.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Hallermann-Streiff syndrome is such a disorder for which the molecular basis is still unknown although it represents a highly recognizable phenotype."
+        },
+        {
+          "src": "S12",
+          "quote": "Hallermann-Streiff syndrome is an extremely rare congenital disorder characterized by craniofacial dysmorphism, ocular abnormalities, hypotrichosis, and mandibular hypoplasia, frequently associated with complex airway challenges."
+        }
+      ]
+    },
+    {
+      "text": "The clinical diagnosis is primarily based on the typical facial gestalt and the presence of seven cardinal findings: congenital cataracts, microphthalmia, recognizable facial features, sparse hair, skin atrophy, dental anomalies, and short stature. There is no specific genetic test available for diagnosis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The clinical diagnosis is mainly given by the very typical facial gestalt of patients."
+        },
+        {
+          "src": "S13",
+          "quote": "Hallermann-Streiff syndrome (HSS) is a rare genetic condition characterized by seven cardinal findings comprising congenital cataracts, microphthalmia, recognizable facial features, sparse hair with hypotrichosis, skin atrophy, dental anomalies, and short stature."
+        },
+        {
+          "src": "S13",
+          "quote": "the lack of a genetic test or other biomarker has complicated an accurate delineation of the condition."
+        }
+      ]
+    },
+    {
+      "text": "Airway management is a critical concern in HSS. Anatomic abnormalities can make intubation and tracheotomy unusually difficult, and patients are predisposed to airway emergencies. Specialized anesthetic management is often required.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hallermann-Streiff syndrome and other craniofacial anomalies predispose patients to airway emergencies. Anatomic abnormalities may render both intubation and tracheotomy unusually difficult."
+        },
+        {
+          "src": "S12",
+          "quote": "Airway involvement was reported in over half of cases, ranging from mild obstruction to life-threatening respiratory compromise requiring tracheostomy or specialized anesthetic management."
+        }
+      ]
+    },
+    {
+      "text": "Ophthalmologic abnormalities are common. Congenital cataracts, microphthalmia, and strabismus are frequently observed. Some patients may develop corneal perforation, which may require surgical intervention like keratoplasty.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Ophthalmologic abnormalities were common, including congenital cataracts (76%), microphthalmia (65%), and strabismus (59%)."
+        },
+        {
+          "src": "S9",
+          "quote": "We describe 2 rare cases of Hallermann-Streiff syndrome in monozygotic twins complicated by corneal perforation requiring penetrating keratoplasty in 1 eye of 1 twin."
+        }
+      ]
+    },
+    {
+      "text": "An early care and treatment schedule based on the presented symptoms has been proposed. The condition is usually sporadic, with rare reports of familial inheritance.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "We propose an early care and treatment schedule based on the presented symptoms."
+        },
+        {
+          "src": "S13",
+          "quote": "Around 200 patients have been reported and almost all cases have been sporadic."
+        },
+        {
+          "src": "S12",
+          "quote": "One report documented three-generation familial inheritance."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Around 200 patients have been reported and almost all cases have been sporadic."
+        }
+      ],
+      "value": "Approximately 200 cases reported worldwide"
+    },
+    {
+      "text": "Main features",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Hallermann-Streiff syndrome (HSS) is a rare genetic condition characterized by seven cardinal findings comprising congenital cataracts, microphthalmia, recognizable facial features, sparse hair with hypotrichosis, skin atrophy, dental anomalies, and short stature."
+        }
+      ],
+      "value": "Seven cardinal findings"
+    },
+    {
+      "text": "Airway risk",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Airway involvement was reported in over half of cases, ranging from mild obstruction to life-threatening respiratory compromise requiring tracheostomy or specialized anesthetic management."
+        }
+      ],
+      "value": "Over half of cases have airway involvement"
+    },
+    {
+      "text": "Diagnosis",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The clinical diagnosis is mainly given by the very typical facial gestalt of patients."
+        }
+      ],
+      "value": "Based on facial appearance"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Severe upper airway obstruction and respiratory depression can occur during anaesthesia, and mask ventilation may be impossible.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "During induction of anesthesia with halothane and nitrous oxide, severe upper airway obstruction and respiratory depression occurred. The mask ventilation with jaw lift maneuver was impossible."
+        }
+      ],
+      "sign": "Difficulty breathing or inability to ventilate during anaesthesia"
+    },
+    {
+      "text": "Airway problems were seen in more than half of the people studied. These problems could be mild, or they could be so serious that breathing was in danger. In the worst cases, a surgical opening in the neck (tracheostomy) or special care during anaesthesia was needed.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Airway involvement was reported in over half of cases, ranging from mild obstruction to life-threatening respiratory compromise requiring tracheostomy or specialized anesthetic management."
+        }
+      ],
+      "sign": "Life-threatening respiratory compromise"
+    }
+  ],
+  "how": [
+    {
+      "text": "The condition can be present from before birth (antenatal), in infancy, or at birth (neonatal).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "The molecular basis of Hallermann-Streiff syndrome is still unknown, although it represents a highly recognizable phenotype.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Hallermann-Streiff syndrome is such a disorder for which the molecular basis is still unknown although it represents a highly recognizable phenotype."
+        }
+      ]
+    },
+    {
+      "text": "This leads to characteristic facial features, eye abnormalities (like cataracts and microphthalmia), sparse hair, skin atrophy, dental anomalies, and short stature.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Hallermann-Streiff syndrome (HSS) is a rare genetic condition characterized by seven cardinal findings comprising congenital cataracts, microphthalmia, recognizable facial features, sparse hair with hypotrichosis, skin atrophy, dental anomalies, and short stature."
+        }
+      ]
+    },
+    {
+      "text": "Hallermann-Streiff syndrome is frequently associated with complex airway challenges.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Hallermann-Streiff syndrome is an extremely rare congenital disorder characterized by craniofacial dysmorphism, ocular abnormalities, hypotrichosis, and mandibular hypoplasia, frequently associated with complex airway challenges."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present, with features like microphthalmia and congenital cataracts.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Developmental cataract: Very frequent (99-80%). Microphthalmia: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Antenatal/Neonatal",
+      "title": "Before birth or at birth"
+    },
+    {
+      "text": "Sparse hair and skin atrophy are very frequent features.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Alopecia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dermal atrophy: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Early genioplasty and dental implantation before growth completion can improve facial growth and provide orthodontic anchorage.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Indeed, early genioplasty and dental implantation before growth completion were performed. These steps allowed to improve facial growth and to provide orthodontic anchorage, respectively."
+        }
+      ],
+      "age": "Adolescence/Adulthood",
+      "title": "Adolescence/Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Characteristic facial features include a parrot-beak nose, micrognathia (small jaw), and a prominent skull. Craniofacial malformations are the most easily recognizable signs.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "common cranio-facial manifestations are craniofacial malformation with a « parrot beak » nose, micrognathia, aprominent skull, sutures closing anomaly, malocclusion, dental anomalies, eyebrows and eyelash lack and atrophy of the nose skin."
+        },
+        {
+          "src": "S8",
+          "quote": "Cranio-facial deformities are the main signs detected and the most easily recognizable."
+        }
+      ],
+      "part": "Head and face",
+      "name": "Head and face"
+    },
+    {
+      "text": "Congenital cataracts, microphthalmia (small eyes), and strabismus (crossed eyes) are common. Complications can include corneal perforation.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Ophthalmologic abnormalities were common, including congenital cataracts (76%), microphthalmia (65%), and strabismus (59%)."
+        },
+        {
+          "src": "S9",
+          "quote": "We describe 2 rare cases of Hallermann-Streiff syndrome in monozygotic twins complicated by corneal perforation requiring penetrating keratoplasty in 1 eye of 1 twin."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Sparse hair (hypotrichosis) and skin atrophy are very frequent features.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Alopecia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dermal atrophy: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Hair and skin",
+      "name": "Hair and skin"
+    },
+    {
+      "text": "Proportionate short stature, reduced bone mineral density, and recurrent fractures are common. Short ribs and rib exostoses are also very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Proportionate short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Reduced bone mineral density: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent fractures: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short ribs: Very frequent (99-80%). Rib exostoses: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "Anatomic abnormalities can cause complex airway challenges, including obstruction and difficulty with intubation or tracheotomy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hallermann-Streiff syndrome and other craniofacial anomalies predispose patients to airway emergencies. Anatomic abnormalities may render both intubation and tracheotomy unusually difficult."
+        }
+      ],
+      "part": "Airway",
+      "name": "Airway"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors usually make the diagnosis by looking at the very typical look of the face. Because there is no genetic test or other marker to confirm it, it has been hard to define the condition exactly.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The clinical diagnosis is mainly given by the very typical facial gestalt of patients."
+        },
+        {
+          "src": "S13",
+          "quote": "the lack of a genetic test or other biomarker has complicated an accurate delineation of the condition."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be mistaken for other genetic conditions due to clinical overlap. The original reports of HSS may have described patients with heterogeneous conditions.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Our findings reveal a consistent phenotype but highlight the diagnostic challenges associated with HSS, including clinical overlap with other genetic conditions."
+        },
+        {
+          "src": "S13",
+          "quote": "It is also likely that the original reports of HSS described patients with heterogeneous conditions."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "HSS can be mistaken for other genetic conditions due to clinical overlap. The lack of a genetic test makes accurate delineation difficult.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Our findings reveal a consistent phenotype but highlight the diagnostic challenges associated with HSS, including clinical overlap with other genetic conditions."
+        },
+        {
+          "src": "S13",
+          "quote": "the lack of a genetic test or other biomarker has complicated an accurate delineation of the condition."
+        }
+      ],
+      "name": "Other genetic conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Interventions are multidisciplinary, and an early care and treatment schedule based on the presented symptoms has been proposed.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "We propose an early care and treatment schedule based on the presented symptoms."
+        },
+        {
+          "src": "S12",
+          "quote": "Interventions were multidisciplinary, with most cases showing partial improvement, although severe neonatal respiratory failure remained fatal."
+        }
+      ],
+      "name": "Multidisciplinary care",
+      "use": "Overall management",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Early genioplasty and dental implantation before growth completion can improve facial growth and provide orthodontic anchorage. Complementary orthognathic surgery can achieve satisfactory occlusion and refined aesthetics.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Indeed, early genioplasty and dental implantation before growth completion were performed. These steps allowed to improve facial growth and to provide orthodontic anchorage, respectively."
+        },
+        {
+          "src": "S3",
+          "quote": "Complementary orthognathic surgery achieved satisfactory occlusion and refined aesthetics."
+        }
+      ],
+      "name": "Genioplasty and dental implantation",
+      "use": "To improve facial growth and provide orthodontic anchorage",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cataract extraction with near total capsulectomy is performed for congenital cataracts. Some patients may require additional procedures like endocyclophotocoagulation for recurrent glaucoma or keratoplasty for corneal perforation.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "They underwent bilateral cataract extraction with near total capsulectomy."
+        },
+        {
+          "src": "S9",
+          "quote": "Both twins experienced recurrent glaucoma, for which twin 1 underwent successful endocyclophotocoagulation in both eyes and twin 2 in the left eye alone."
+        },
+        {
+          "src": "S9",
+          "quote": "The fellow eye developed 2 sites of perilimbal corneal descemetoceles with associated dellen at the inferotemporal limbal corneal junction leading to spontaneous perforation of 1 site, requiring a full-thickness corneal graft."
+        }
+      ],
+      "name": "Cataract extraction and ophthalmologic procedures",
+      "use": "To treat congenital cataracts and related complications",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Hallermann-Streiff syndrome and other problems with the skull and face can put patients at risk of airway emergencies. The shape of the airway can make it very hard to put a breathing tube in, or to make a surgical opening in the neck. Airway problems were seen in more than half of the people studied. These problems could be mild, or they could be so serious that breathing was in danger. In the worst cases, a surgical opening in the neck (tracheostomy) or special care during anaesthesia was needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hallermann-Streiff syndrome and other craniofacial anomalies predispose patients to airway emergencies. Anatomic abnormalities may render both intubation and tracheotomy unusually difficult."
+        },
+        {
+          "src": "S12",
+          "quote": "Airway involvement was reported in over half of cases, ranging from mild obstruction to life-threatening respiratory compromise requiring tracheostomy or specialized anesthetic management."
+        }
+      ],
+      "name": "Specialized anesthetic management",
+      "use": "To manage airway challenges during procedures",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is usually sporadic, with almost all cases occurring without a family history. However, one report documented three-generation familial inheritance.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Around 200 patients have been reported and almost all cases have been sporadic."
+        },
+        {
+          "src": "S12",
+          "quote": "One report documented three-generation familial inheritance."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy in patients with HSS is rare, but successful pregnancies have been reported. Reproductive capacity has not been extensively studied.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Reproductive capacity has not been studied in patients with Hallermann-Streiff syndrome, but successful pregnancy in these patients is rare."
+        },
+        {
+          "src": "S15",
+          "quote": "Productive capacity has not been studied in these patients. Successful pregnancy is rare."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What are the specific features of my child's condition?",
+        "What tests are needed to confirm the diagnosis?",
+        "What is the long-term outlook for my child?"
+      ]
+    },
+    {
+      "when": "For airway management",
+      "qs": [
+        "What are the risks of anaesthesia for my child?",
+        "What precautions should be taken during medical procedures?",
+        "What should we do if my child has breathing difficulties?"
+      ]
+    },
+    {
+      "when": "For eye care",
+      "qs": [
+        "What are the options for treating my child's cataracts?",
+        "What are the risks of eye surgery?",
+        "How often will my child need eye check-ups?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The molecular basis of Hallermann-Streiff syndrome is still unknown. The etiology for almost all cases remains unknown.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Hallermann-Streiff syndrome is such a disorder for which the molecular basis is still unknown although it represents a highly recognizable phenotype."
+        },
+        {
+          "src": "S13",
+          "quote": "the etiology for almost all cases remains unknown."
+        }
+      ]
+    },
+    {
+      "text": "Reproductive capacity in patients with HSS has not been studied, and successful pregnancy is rare.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Reproductive capacity has not been studied in patients with Hallermann-Streiff syndrome, but successful pregnancy in these patients is rare."
+        }
+      ]
+    }
+  ]
+}

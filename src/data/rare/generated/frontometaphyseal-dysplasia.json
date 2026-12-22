@@ -1,0 +1,457 @@
+{
+  "orpha": "1826",
+  "slug": "frontometaphyseal-dysplasia",
+  "name": "Frontometaphyseal dysplasia",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1826",
+      "url": "https://www.orpha.net/en/disease/detail/1826",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Mehta 1988: The anaesthetic management of an infant with frontometaphyseal dysplasia (Gorlin-Cohen syndrome)",
+      "url": "https://doi.org/10.1111/j.1399-6576.1988.tb02775.x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ganigara 2014: Airway management of a child with frontometaphyseal dysplasia (Gorlin Cohen syndrome)",
+      "url": "https://doi.org/10.4103/0970-9185.130100",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Sun 2022: Frontometaphyseal dysplasia 2 associated with thoracic deformity, and pulmonary arterial hypertension: a case report and review of literature",
+      "url": "https://doi.org/10.5546/aap.2022.eng.e278",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Li 2026: [Genetic analysis of a child with Frontometaphyseal dysplasia 1 due to variant of FLNA gene and literature review]",
+      "url": "https://doi.org/10.3760/cma.j.cn511374-20251202-00698",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Frontometaphyseal dysplasia is a rare inherited bone disorder that affects the skull and long bones. It can be passed down in families or can appear for the first time.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Frontometaphyseal dysplasia (FMD), also called Gorlin-Cohen syndrome, is a rare hereditary X-linked dominant craniotubular bone disorder."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant, X-linked dominant."
+      },
+      {
+        "src": "S5",
+        "quote": "Analysis of the inheritance pattern showed that 2 of the 14 patients carried de novo variants, and the remaining 12 patients were from 9 families, with their mothers as heterozygous carriers (one mosaic)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Frontometaphyseal dysplasia (FMD) is a rare genetic bone disorder. It is part of the otopalatodigital spectrum, which includes related conditions like otopalatodigital syndrome and Melnick-Needles syndrome. The condition is associated with changes in the FLNA or MAP3K7 genes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FMD belongs to the otopalatodigital spectrum syndromes that includes four phenotypically related conditions, otopalatodigital syndrome Types 1 and 2, FMD and Melnick-Needles syndrome."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: FLNA, MAP3K7."
+        }
+      ]
+    },
+    {
+      "text": "The condition is very rare, with fewer than 30 cases described in the literature. It can be inherited in an X-linked dominant pattern. Some cases are new (de novo), meaning they are not inherited from a parent.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Frontometaphyseal dysplasia (FMD), also called Gorlin Cohen syndrome, is a hereditary X-linked dominant syndrome described in 1969 with less than 30 cases described in the literature."
+        },
+        {
+          "src": "S5",
+          "quote": "Analysis of the inheritance pattern showed that 2 of the 14 patients carried de novo variants, and the remaining 12 patients were from 9 families, with their mothers as heterozygous carriers (one mosaic)."
+        }
+      ]
+    },
+    {
+      "text": "Common features include a small lower jaw (micrognathia), a wide nasal bridge, and abnormal facial shape. Skeletal problems such as scoliosis and skeletal dysplasia are also very frequent. Hearing loss can also occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Micrognathia: Very frequent (99-80%). Hearing impairment: Very frequent (99-80%). Wide nasal bridge: Very frequent (99-80%). Downslanted palpebral fissures: Very frequent (99-80%). Abnormal facial shape: Very frequent (99-80%). Scoliosis: Very frequent (99-80%). Skeletal dysplasia: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can involve using CT scans to see the specific bone changes. Genetic testing can find a change in the FLNA or MAP3K7 genes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This case emphasizes the important clinical value of CT and VR in the diagnosis of FMD2. We can clearly find the characteristics of FMD2 by CT examination, indicating its great significance for the prompt diagnosis and treatment of FMD2 patients."
+        },
+        {
+          "src": "S5",
+          "quote": "Whole-exome sequencing (WES) was carried out, and candidate variant was validated by Sanger sequencing."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: FLNA, MAP3K7."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: FLNA, MAP3K7."
+        }
+      ],
+      "value": "FLNA and MAP3K7"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, X-linked dominant."
+        }
+      ],
+      "value": "X-linked or autosomal dominant"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "value": "At birth"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This leads to changes in the shape of the skull and face, such as a prominent brow and a small lower jaw.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Micrognathia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Wide nasal bridge: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Prominent supraorbital ridges: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The long bones in the arms and legs can become bowed, and the joints may become stiff.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Progressive bowing of long bones: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint contracture of the hand: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "People with this condition can have hearing loss, a narrow airway, and kidney or urinary tract problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Subglottic stenosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hydronephrosis: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "At birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skull and face can have a prominent brow, wide-set eyes, a broad nose, and a small lower jaw.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Micrognathia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Wide nasal bridge: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertelorism: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Prominent supraorbital ridges: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Head and face",
+      "name": "Head and face"
+    },
+    {
+      "text": "The long bones in the arms and legs can become bowed, and the spine may curve (scoliosis).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Progressive bowing of long bones: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bones and spine",
+      "name": "Bones and spine"
+    },
+    {
+      "text": "The hands can have short fingers, broad thumbs, and stiff joints.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short phalanx of finger: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Broad thumb: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint contracture of the hand: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Hands",
+      "name": "Hands"
+    },
+    {
+      "text": "The ears can have conductive or sensorineural hearing loss.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Conductive hearing impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears and hearing",
+      "name": "Ears and hearing"
+    },
+    {
+      "text": "The airway can be narrow, which can make breathing or anaesthesia more difficult.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Subglottic stenosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "These patients have facial asymmetry, mandibular hypoplasia, bradycardia, restrictive lung disease, primary pulmonary hypertension, skeletal abnormalities and difficult endotracheal intubation."
+        }
+      ],
+      "part": "Airway and lungs",
+      "name": "Airway and lungs"
+    },
+    {
+      "text": "The kidneys and urinary tract can have problems like swelling of the kidney or blockages.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hydronephrosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ureteral obstruction: Frequent (79-30%)."
+        }
+      ],
+      "part": "Kidneys and urinary tract",
+      "name": "Kidneys and urinary tract"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "CT scans can show the specific bone changes in this condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This case emphasizes the important clinical value of CT and VR in the diagnosis of FMD2. We can clearly find the characteristics of FMD2 by CT examination, indicating its great significance for the prompt diagnosis and treatment of FMD2 patients."
+        }
+      ]
+    },
+    {
+      "text": "Genetic tests, such as whole-exome sequencing, can find a change in the FLNA gene.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Whole-exome sequencing (WES) was carried out, and candidate variant was validated by Sanger sequencing."
+        },
+        {
+          "src": "S5",
+          "quote": "WES revealed that he has harbored a hemizygous missense variant c.3557C>T (p.Ser1186Leu) in exon 22 of the FLNA gene, which showed a strong correlation with his clinical phenotype."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "FMD is part of a group of related conditions called the otopalatodigital spectrum. This group includes otopalatodigital syndrome types 1 and 2, FMD, and Melnick-Needles syndrome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FMD belongs to the otopalatodigital spectrum syndromes that includes four phenotypically related conditions, otopalatodigital syndrome Types 1 and 2, FMD and Melnick-Needles syndrome."
+        }
+      ],
+      "name": "Otopalatodigital spectrum syndromes"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Orthopaedic surgery, such as osteotomy (cutting and straightening a bone), can be used to correct long bones.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The presentation describes the airway management of a 2-year-old child suffering from FMD with significant retrognathia, posted for major long bone corrective osteotomy."
+        },
+        {
+          "src": "S2",
+          "quote": "We describe an infant with frontometaphyseal dysplasia, who presented to us twice for anaesthesia for orthopaedic surgery."
+        }
+      ],
+      "name": "Orthopaedic surgery",
+      "use": "To correct long bones",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Anaesthetic care may use drugs that keep the person breathing on their own during the operation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Induction with a combination of dexmedetomidine and ketamine preceded a successful endotracheal intubation under spontaneous ventilation."
+        },
+        {
+          "src": "S2",
+          "quote": "Light premedication along with atropine, ECG and blood pressure monitoring, gradual inhalational induction and intubation of the spontaneously breathing patient, careful positioning and postoperative CPAP are recommended."
+        }
+      ],
+      "name": "Anaesthetic care",
+      "use": "To safely give anaesthesia for surgery",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "FMD can be inherited in an X-linked dominant or autosomal dominant pattern. This means a change in one copy of the gene can cause the condition. In X-linked cases, mothers can be carriers and pass the change to their children.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, X-linked dominant."
+        },
+        {
+          "src": "S5",
+          "quote": "Analysis of the inheritance pattern showed that 2 of the 14 patients carried de novo variants, and the remaining 12 patients were from 9 families, with their mothers as heterozygous carriers (one mosaic)."
+        }
+      ],
+      "q": "How is it passed down in families?"
+    },
+    {
+      "text": "Some cases are new (de novo), meaning the change happened for the first time in the child and was not inherited from a parent. This can happen even if neither parent has the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Sanger sequencing confirmed this variant to be de novo in origin."
+        }
+      ],
+      "q": "Can it happen if neither parent has it?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "Can we have a genetic test to find the exact change?",
+        "What does the CT scan show about the bones?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What surgery might be needed for the bones?",
+        "How will the anaesthetic team plan for the airway?",
+        "What can we do to help with hearing or kidney problems?"
+      ]
+    },
+    {
+      "when": "About the family",
+      "qs": [
+        "How is this passed down in our family?",
+        "Can other family members be tested?",
+        "What should we watch for in a new baby?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is no systematic description of the imaging characteristics of FMD2 in CT scans.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Moreover, no systematic description of the imaging characteristics of FMD2 in computed tomography (CT) is available."
+        }
+      ]
+    }
+  ]
+}

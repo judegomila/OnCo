@@ -1,0 +1,540 @@
+{
+  "orpha": "756",
+  "slug": "pseudohypoaldosteronism-type-1",
+  "name": "Pseudohypoaldosteronism type 1",
+  "synonyms": [
+    "PHA type 1",
+    "PHA1"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:756",
+      "url": "https://www.orpha.net/en/disease/detail/756",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Amin 2013: Pseudohypoaldosteronism type 1: clinical features and management in infancy",
+      "url": "https://doi.org/10.1530/edm-13-0010",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Güran 2011: Critical points in the management of pseudohypoaldosteronism type 1",
+      "url": "https://doi.org/10.4274/jcrpe.v3i2.20",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Adachi 2020: Dietary potassium restriction attenuates urinary sodium wasting in the generalized form of pseudohypoaldosteronism type 1",
+      "url": "https://doi.org/10.1007/s13730-019-00441-0",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Pseudohypoaldosteronism type 1 is a rare group of disorders where the body does not respond to the hormone aldosterone. This causes salt loss and high potassium in the blood, usually appearing in the neonatal period. It is split into a kidney-only form and a systemic form affecting multiple organs.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Type 1 pseudohypoaldosteronism (PHA) is a rare heterogeneous group of disorders characterised by resistance to aldosterone action. There is resultant salt wasting in the neonatal period, with hyperkalaemia and metabolic acidosis."
+      },
+      {
+        "src": "S2",
+        "quote": "Type 1 PHA can be further classified into i) renal type 1 (autosomal dominant (AD)) and ii) multiple target organ defect/systemic type 1 (autosomal recessive (AR))."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pseudohypoaldosteronism type 1 (PHA1) is a rare group of disorders caused by resistance to the hormone aldosterone. This leads to the body losing salt and retaining potassium, which can be life-threatening in newborns. The condition is split into two main types: a kidney-only form and a systemic form that affects multiple organs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Type 1 pseudohypoaldosteronism (PHA) is a rare heterogeneous group of disorders characterised by resistance to aldosterone action. There is resultant salt wasting in the neonatal period, with hyperkalaemia and metabolic acidosis."
+        },
+        {
+          "src": "S2",
+          "quote": "Type 1 PHA can be further classified into i) renal type 1 (autosomal dominant (AD)) and ii) multiple target organ defect/systemic type 1 (autosomal recessive (AR))."
+        },
+        {
+          "src": "S3",
+          "quote": "Affected patients develop life-threatening, neonatal-onset salt loss, hyperkalemia, acidosis, and elevated aldosterone levels due to end-organ resistance to aldosterone."
+        }
+      ]
+    },
+    {
+      "text": "The kidney-only form is inherited in an autosomal dominant pattern. The systemic form is inherited in an autosomal recessive pattern. In the systemic form, symptoms are typically severe and persist into adulthood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Renal type 1 PHA has an autosomal dominant (AD) pattern of inheritance with heterogeneous mutations on the gene coding for the mineralocorticoid receptor , resulting in an absence of binding of aldosterone to the receptor ."
+        },
+        {
+          "src": "S2",
+          "quote": "The systemic form of type 1 PHA is an autosomal recessive (AR) disorder caused by mutations on the epithelial sodium channel (ENaC) . In this form, symptoms are typically severe and persist into adulthood ."
+        }
+      ]
+    },
+    {
+      "text": "In the systemic form, there is defective sodium transport in many organs, including the lung, kidney, colon, sweat and salivary glands. This means salt levels are elevated in sweat, saliva and stool. A positive sweat test can help complete the diagnostic picture for this type.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is defective sodium transport in many organs containing the ENaC, including the lung, kidney, colon, sweat and salivary glands. Consequently, sodium chloride is also elevated in sweat, saliva and stool ."
+        },
+        {
+          "src": "S2",
+          "quote": "A positive saliva or sweat test showing increased sodium and chloride levels helps to complete the diagnostic picture for AR PHA ."
+        }
+      ]
+    },
+    {
+      "text": "Doctors can only be sure of type 1 PHA after tests show the body does not respond to aldosterone alone. They must first rule out other conditions, such as congenital adrenal hyperplasia. This means checking how the adrenal glands work, including blood cortisol levels, 17-hydroxyprogesterone levels, and a urine steroid test.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Only after results confirm isolated resistance to aldosterone can the diagnosis of type 1 PHA be confidently made."
+        },
+        {
+          "src": "S2",
+          "quote": "The differential diagnosis of type 1 PHA includes adrenal disorders such as adrenal hypoplasia and congenital adrenal hyperplasia; thus, adrenal function including cortisol levels, 17-hydroxyprogesterone and a urinary steroid profile are required."
+        }
+      ]
+    },
+    {
+      "text": "For the kidney-only form, treatment is extra salt. This is usually no longer needed by age 1 to 3. The systemic form is harder to manage. These children are likely to have frequent episodes of electrolyte imbalance that need urgent correction.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Renal PHA type 1 responds well to salt supplementation, whereas management of patients with systemic PHA type 1 proves more difficult as they are likely to get frequent episodes of electrolyte imbalance requiring urgent correction."
+        },
+        {
+          "src": "S2",
+          "quote": "Treatment in AD PHA type 1 is with sodium supplementation, which generally becomes unnecessary by 1–3 years of age ."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is at birth in the United Kingdom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, United Kingdom: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Newborn period"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ],
+      "value": "Two types"
+    },
+    {
+      "text": "Main blood findings",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All subjects had hyperkalaemia, hyponatraemia, with elevated renin and aldosterone levels."
+        }
+      ],
+      "value": "High potassium, low sodium"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Flares of pustules, or skin lesions like seborrheic dermatitis or folliculitis, can appear just before and during severe salt-wasting attacks. This finding should alert doctors and families to an impending salt-wasting crisis so they can take preventive measures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In the follow-up of this patient, we have observed flares of pustules especially in the dependent parts of the body just before and during the severe salt-wasting attacks. Indeed, patients with PHA-1 may present with seborrheic dermatitis, folliculitis or miliaria rubra-like lesions preceding severe salt-wasting crises."
+        },
+        {
+          "src": "S3",
+          "quote": "This finding should alert physicians and families about impending salt-wasting crises to take preventive measures."
+        }
+      ],
+      "sign": "New skin rash or red bumps"
+    }
+  ],
+  "how": [
+    {
+      "text": "Inactivating mutations in the mineralocorticoid receptor cause the kidney-only form, whereas inactivating mutations in the epithelial sodium channel subunit genes are the cause of the more severe systemic form.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Inactivating mutations in the mineralocorticoid receptor cause renal PHA type 1 whereas inactivating mutations in the ENaC subunit genes are the cause of the more severe systemic form of the disease ."
+        }
+      ]
+    },
+    {
+      "text": "Because the body does not respond to aldosterone, there is resultant salt wasting in the neonatal period, with high potassium and metabolic acidosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Type 1 pseudohypoaldosteronism (PHA) is a rare heterogeneous group of disorders characterised by resistance to aldosterone action. There is resultant salt wasting in the neonatal period, with hyperkalaemia and metabolic acidosis."
+        }
+      ]
+    },
+    {
+      "text": "Patients with this condition have elevated renin and aldosterone levels, which confirms the body is making the hormone but not responding to it.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All subjects had hyperkalaemia, hyponatraemia, with elevated renin and aldosterone levels."
+        },
+        {
+          "src": "S2",
+          "quote": "Type 1 pseudohypoaldosteronism (PHA) is a rare heterogeneous group of disorders characterised by resistance to aldosterone action."
+        }
+      ]
+    },
+    {
+      "text": "In the first few weeks of life, babies with this condition may present with weight loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Initial presentation ranged from 4 to 28 days of age. Six had weight loss as a presenting feature."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborn period: Babies may show signs in the first few weeks of life, such as weight loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Initial presentation ranged from 4 to 28 days of age. Six had weight loss as a presenting feature."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Early symptoms"
+    },
+    {
+      "text": "Infancy: Babies with the systemic form may need a feeding tube and intensive fluid and electrolyte management.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Systemic PHA type 1 requires aggressive and intensive fluid and electrolyte management. Securing an enteral feeding route and i.v. access are essential to facilitate ongoing therapy."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Intensive care"
+    },
+    {
+      "text": "Toddler years: Children with the kidney-only form often no longer need salt supplements by age 1 to 3.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment in AD PHA type 1 is with sodium supplementation, which generally becomes unnecessary by 1–3 years of age ."
+        }
+      ],
+      "age": "1-3 years",
+      "title": "Improvement"
+    }
+  ],
+  "body": [
+    {
+      "text": "The kidneys lose salt and cannot remove potassium, leading to low sodium and high potassium in the blood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The salt loss is restricted to the kidney, and biochemically, it is characterised by salt wasting, with hyponatraemia, hyperkalaemia and a metabolic acidosis"
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Salt loss"
+    },
+    {
+      "text": "In the systemic form, patients typically have a chronic lung problem. This is marked by repeated coughing and wheezing, with no clear bacterial airway infection.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In AR PHA type 1, patients typically demonstrate a chronic pulmonary syndrome, characterised by recurrent coughing and wheezing without identifiable bacterial airway infection ."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Breathing problems"
+    },
+    {
+      "text": "The skin may show a rash or red bumps, which can be a warning sign that a salt-wasting crisis is coming.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "patients with PHA-1 may present with seborrheic dermatitis, folliculitis or miliaria rubra-like lesions preceding severe salt-wasting crises."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin changes"
+    },
+    {
+      "text": "The body loses salt through the stool, as sodium chloride levels are elevated in sweat, saliva and stool.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Consequently, sodium chloride is also elevated in sweat, saliva and stool ."
+        }
+      ],
+      "part": "Gut",
+      "name": "Salt loss in stool"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Blood tests to check sodium and potassium levels are needed regularly, especially during times of illness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In these patients, close serum electrolyte monitoring is needed in the follow-up. At least twice daily serum electrolyte control is fundamental during the salt-losing crises."
+        }
+      ],
+      "organ": "Blood",
+      "test": "Electrolyte levels",
+      "who": "All patients",
+      "start": "Diagnosis",
+      "repeat": "At least twice daily during crises"
+    },
+    {
+      "text": "A sweat test can be done to check for high salt levels, which helps confirm the systemic form of the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A positive saliva or sweat test showing increased sodium and chloride levels helps to complete the diagnostic picture for AR PHA ."
+        }
+      ],
+      "organ": "Sweat",
+      "test": "Sweat test",
+      "who": "Suspected systemic form",
+      "start": "Diagnosis",
+      "repeat": "As needed"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made only after results confirm isolated resistance to aldosterone.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Only after results confirm isolated resistance to aldosterone can the diagnosis of type 1 PHA be confidently made."
+        }
+      ]
+    },
+    {
+      "text": "Doctors must rule out other conditions that cause similar blood results, such as congenital adrenal hyperplasia. This involves checking cortisol levels and other hormones.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The differential diagnosis of type 1 PHA includes adrenal disorders such as adrenal hypoplasia and congenital adrenal hyperplasia; thus, adrenal function including cortisol levels, 17-hydroxyprogesterone and a urinary steroid profile are required."
+        }
+      ]
+    },
+    {
+      "text": "A sweat test showing high salt levels can help confirm the systemic form.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A positive saliva or sweat test showing increased sodium and chloride levels helps to complete the diagnostic picture for AR PHA ."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Congenital adrenal hyperplasia is a condition that must be ruled out. It is told apart by checking adrenal function, including cortisol levels, 17-hydroxyprogesterone, and a urine steroid test.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The differential diagnosis of type 1 PHA includes adrenal disorders such as adrenal hypoplasia and congenital adrenal hyperplasia; thus, adrenal function including cortisol levels, 17-hydroxyprogesterone and a urinary steroid profile are required."
+        }
+      ],
+      "name": "Congenital adrenal hyperplasia"
+    },
+    {
+      "text": "The systemic form of PHA1 can cause a positive sweat test, which is also a sign of cystic fibrosis. Doctors look at the whole picture to tell them apart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Unless clinicians are aware of this association, a positive sweat test may result in an incorrect diagnosis of cystic fibrosis, as both disorders cause excessive salt loss from sweat glands."
+        }
+      ],
+      "name": "Cystic fibrosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Salt supplements are used to treat the kidney-only form, which responds well to this treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Renal PHA type 1 responds well to salt supplementation, whereas management of patients with systemic PHA type 1 proves more difficult as they are likely to get frequent episodes of electrolyte imbalance requiring urgent correction."
+        }
+      ],
+      "name": "Salt supplements",
+      "use": "To treat the kidney-only form",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines that bind to potassium in the gut, called cation-exchange resins, are part of the mainstay of treatment. They can be given by mouth or as a rectal enema, but care is needed as they can cause bowel obstruction or other intestinal problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The mainstay of the treatment in PHA-1 should include sodium chloride supplements plus cation-exchange resins."
+        },
+        {
+          "src": "S3",
+          "quote": "In the newborn period, it is recommended that potassium polystyrene drugs be administered as rectal enema, since oral administration may cause bowel obstruction."
+        },
+        {
+          "src": "S3",
+          "quote": "On the other hand, particular care is needed with rectal administration as excessive dosage or inadequate dilution could result in impaction of the resin, intestinal haemorrhage or in colonic necrosis."
+        }
+      ],
+      "name": "Potassium-lowering resins",
+      "use": "To lower high potassium",
+      "watch": "Can cause bowel obstruction or intestinal problems",
+      "standing": "In use"
+    },
+    {
+      "text": "Sodium bicarbonate is given to correct the acid build-up in the blood (metabolic acidosis).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Metabolic acidosis can be managed by oral NaHCO3."
+        }
+      ],
+      "name": "Sodium bicarbonate",
+      "use": "To correct acid build-up",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Indomethacin is a medicine that reduces urine output and reduces renal sodium losses. It has been used in the systemic form to help regulate fluid balance.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "indomethacin was utilised due to its inhibition of prostaglandin synthesis, which results in a decrease in urine output and a reduction in renal sodium losses ."
+        },
+        {
+          "src": "S2",
+          "quote": "The successful use of indomethacin in systemic PHA to help to regulate fluid balance has been previously described , and in Patient 6, this has helped to stabilise the electrolytes and allow longer periods of time at home."
+        }
+      ],
+      "name": "Indomethacin",
+      "use": "To reduce salt loss in urine",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Dietary potassium restriction is one of the indispensable treatments for the generalized form of the condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In conclusion, dietary potassium restriction is one of the indispensable treatments for generalized PHA1."
+        }
+      ],
+      "name": "Low-potassium diet",
+      "use": "Indispensable treatment for the generalized form",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The kidney-only form is autosomal dominant. The systemic form is autosomal recessive.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Type 1 PHA can be further classified into i) renal type 1 (autosomal dominant (AD)) and ii) multiple target organ defect/systemic type 1 (autosomal recessive (AR))."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Genetic testing can be used to confirm the diagnosis of the systemic form.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A positive sweat test may help endorse a diagnosis of AR PHA and genetic testing can be confirmatory."
+        }
+      ],
+      "q": "Can we have genetic testing?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Babies with the systemic form may need a feeding tube and intensive fluid and electrolyte management.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Systemic PHA type 1 requires aggressive and intensive fluid and electrolyte management. Securing an enteral feeding route and i.v. access are essential to facilitate ongoing therapy."
+        }
+      ],
+      "title": "Daily care"
+    },
+    {
+      "text": "Children with the kidney-only form can stop their salt supplements by age 1 to 3.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment in AD PHA type 1 is with sodium supplementation, which generally becomes unnecessary by 1–3 years of age ."
+        }
+      ],
+      "title": "Long-term outlook"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Which type of pseudohypoaldosteronism does my child have?",
+        "What are the main risks we should watch for at home?",
+        "Who is the specialist team that will look after my child?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How often do we need to check my child's blood levels?",
+        "What should we do if my child is not eating well?",
+        "How do we manage the salt supplements and other medicines?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "Will my child need these treatments for life?",
+        "What are the chances of my next child being affected?",
+        "How can we get support for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There may be variation in how severe the disease is in patients with the same mutation. There does not appear to be any significant link between the different genetic types and the clinical features.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Over 50 different genotypes have been described, but there does not appear to be any significant correlation with clinical phenotype, and there may be variation in disease severity in patients with the same mutation ."
+        }
+      ]
+    }
+  ]
+}

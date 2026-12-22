@@ -1,0 +1,510 @@
+{
+  "orpha": "564",
+  "slug": "meckel-syndrome",
+  "name": "Meckel syndrome",
+  "synonyms": [
+    "Dysencephalia splanchnocystica",
+    "Meckel-Gruber syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S2": {
+      "label": "Hartill 2017: Meckel-Gruber Syndrome: An Update on Diagnosis, Clinical Management, and Research Advances",
+      "url": "https://doi.org/10.3389/fped.2017.00244",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Miyazu 2005: Anesthetic and airway management of general anesthesia in a patient with Meckel-Gruber syndrome",
+      "url": "https://doi.org/10.1007/s00540-005-0329-x",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Junior 2024: Neurosurgical intervention for the Meckel-Gruber Syndrome: A systematic review",
+      "url": "https://doi.org/10.1007/s00381-024-06346-3",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Liu 2026: Compound heterozygous mutations in CC2D2A cause Meckel-Gruber syndrome: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s13256-026-06070-3",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Meckel syndrome is a severe condition that affects the brain, kidneys, and liver before birth. It is usually lethal in the womb or immediately after birth, though one unusual survivor has been described.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Meckel–Gruber syndrome is a lethal developmental syndrome characterized by posterior fossa abnormalities (most frequently occipital encephalocele) (Figures A,B), bilateral enlarged cystic kidneys (Figures C–E), and hepatic developmental defects that include ductal plate malformation associated with hepatic fibrosis and cysts (Figure F)."
+      },
+      {
+        "src": "S2",
+        "quote": "Meckel–Gruber syndrome is lethal in utero or immediately after birth, often due to pulmonary hypoplasia, although an unusual survivor has been described aged 28 months."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Meckel syndrome is a rare, lethal autosomal recessive ciliopathy. It is the most severe condition in a group of disorders caused by problems with the primary cilium, a tiny structure on cells that helps guide development. The condition is highly variable and genetically complex, with mutations in at least 17 different genes known to cause it.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Meckel-Gruber syndrome (MKS) is a lethal autosomal recessive congenital anomaly syndrome caused by mutations in genes encoding proteins that are structural or functional components of the primary cilium. Conditions that are caused by mutations in ciliary genes are collectively termed the ciliopathies, and MKS represents the most severe condition in this group of disorders."
+        },
+        {
+          "src": "S7",
+          "quote": "It owns extreme phenotypic and genetic heterogeneity, and is associated with mutations in at least one of the 17 genes, but these mutations seem to explain only 50–60% of MGS cases."
+        }
+      ]
+    },
+    {
+      "text": "The classic features are a sac at the back of the head (occipital encephalocele), large cystic kidneys, and liver problems such as a ductal plate malformation. Extra fingers or toes (postaxial polydactyly) are a common additional feature, seen in 70 to 80% of cases. Other features, seen in 25 to 40% of fetuses, include a cleft palate, heart defects, and underdeveloped lungs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Meckel–Gruber syndrome is a lethal developmental syndrome characterized by posterior fossa abnormalities (most frequently occipital encephalocele) (Figures A,B), bilateral enlarged cystic kidneys (Figures C–E), and hepatic developmental defects that include ductal plate malformation associated with hepatic fibrosis and cysts (Figure F)."
+        },
+        {
+          "src": "S2",
+          "quote": "A common additional feature is postaxial polydactyly, usually affecting both hands and feet (Figure A), which is seen in 70–80% of cases (–, )."
+        },
+        {
+          "src": "S2",
+          "quote": "Other occasional features, seen in 25–40% of fetuses include bowing and shortening of the long bones, abnormalities of the male genitalia, microcephaly or anencephaly, cleft lip and palate, and other craniofacial abnormalities, congenital heart defects, and pulmonary hypoplasia."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often made prenatally using ultrasound, which can detect the cystic kidneys, encephalocele, and polydactyly as early as the first trimester. A definitive diagnosis is often confirmed by genetic testing, such as multi-gene panels or whole-exome sequencing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Transabdominal ultrasonography, performed at 10–14 weeks gestation, has been shown to successfully detect several of the fetal anomalies associated with MKS, including polycystic kidneys (from 9 weeks gestation), occipital encephalocele (from 13 weeks), and polydactyly (from 11 weeks), in both high-risk and low-risk pregnancies (Figure B) (–)."
+        },
+        {
+          "src": "S7",
+          "quote": "This case highlights that prenatal ultrasonography remains critical for early detection of MGS hallmarks, especially in resource-limited Settings. Second, WES-based molecular autopsy is crucial for definitive diagnosis and genetic counseling."
+        },
+        {
+          "src": "S2",
+          "quote": "Definitive diagnosis is often possible by using DNA testing to screen for mutations in the known MKS genes. Molecular diagnostic strategies include mutation screening of individual genes or targeted clonal sequencing of multi-gene panels."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern, meaning both parents must carry a copy of the faulty gene. For parents who have had a child with Meckel syndrome, the chance of it happening again in a future pregnancy is 25%.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Autosomal recessive (AR) inheritance for MKS is confirmed by equal occurrence in males and females, concordance in monozygotic twins, examples of affected siblings, and, in some cases, parental consanguinity. If the condition has occurred in previous pregnancies then the recurrence risk is 25%."
+        },
+        {
+          "src": "S7",
+          "quote": "For carrier parents, the risk of having a fetus with MKS in each pregnancy is 25%, with equal distribution between both genders."
+        }
+      ]
+    },
+    {
+      "text": "In rare cases where a baby is born alive, care may involve procedures like a gastrostomy for reflux or neurosurgery for the encephalocele, though the prognosis remains very poor.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A 2-year-old girl with Meckel-Gruber syndrome was scheduled for cardioplasty and gastrostomy for gastroesophageal reflux under general anesthesia."
+        },
+        {
+          "src": "S6",
+          "quote": "Our findings suggest that neurosurgical intervention, especially for managing encephaloceles, may offer some improvement in survival, albeit within a context of generally poor prognosis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The worldwide incidence of MKS has been estimated at 1 in 135,000 live births, but higher incidences of MKS are observed in endogamous populations, such as Gujarati Indians, Tatars, Hutterites, and in Finland where 1 in every 9,000 live births is affected."
+        }
+      ],
+      "value": "1 in 135,000"
+    },
+    {
+      "text": "The chance of it happening again in a family",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If the condition has occurred in previous pregnancies then the recurrence risk is 25%."
+        }
+      ],
+      "value": "25%"
+    },
+    {
+      "text": "How often encephalocele is seen",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "A large epidemiological review assessed the incidence of typical phenotypes as follows: encephalocele, 83.8%; polycystic kidneys, 97.7%; polydactyly, 87.3%; fibrotic/cystic changes of the liver, 65.5% in postmortem examination."
+        }
+      ],
+      "value": "83.8%"
+    },
+    {
+      "text": "How many genes are known to cause it",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It owns extreme phenotypic and genetic heterogeneity, and is associated with mutations in at least one of the 17 genes, but these mutations seem to explain only 50–60% of MGS cases."
+        }
+      ],
+      "value": "17 genes"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in one of the cilia genes is passed from both parents to the baby.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Autosomal recessive (AR) inheritance for MKS is confirmed by equal occurrence in males and females, concordance in monozygotic twins, examples of affected siblings, and, in some cases, parental consanguinity."
+        }
+      ]
+    },
+    {
+      "text": "The condition is caused by changes in genes that make proteins which are parts of the primary cilium, a tiny cell structure that helps send signals during early development.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Meckel-Gruber syndrome (MKS) is a lethal autosomal recessive congenital anomaly syndrome caused by mutations in genes encoding proteins that are structural or functional components of the primary cilium."
+        },
+        {
+          "src": "S2",
+          "quote": "The primary cilium is a microtubule-based organelle, projecting from the apical surface of vertebrate cells. It acts as an \"antenna\" that receives and transduces chemosensory and mechanosensory signals, but also regulates diverse signaling pathways, such as Wnt and Shh, that have important roles during embryonic development."
+        }
+      ]
+    },
+    {
+      "text": "This disrupts the signals that tell the brain, kidneys, and liver how to form, leading to the classic triad of features.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A common molecular etiology appears to be disruption of ciliary TZ structure and function, affecting essential developmental signaling and the regulation of secondary messengers."
+        },
+        {
+          "src": "S2",
+          "quote": "Meckel–Gruber syndrome is a lethal developmental syndrome characterized by posterior fossa abnormalities (most frequently occipital encephalocele) (Figures A,B), bilateral enlarged cystic kidneys (Figures C–E), and hepatic developmental defects that include ductal plate malformation associated with hepatic fibrosis and cysts (Figure F)."
+        }
+      ]
+    },
+    {
+      "text": "The kidneys do not work properly, which can lead to a shortage of amniotic fluid (oligohydramnios) in the womb.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Abnormal fetal renal function is a frequent cause of oligohydramnios or anhydramnios, a common complication of an MKS pregnancy."
+        }
+      ]
+    },
+    {
+      "text": "The low fluid level can then cause the lungs to be underdeveloped (pulmonary hypoplasia), which is a common reason the condition is not compatible with life.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "MGS is a lethal disease with a perinatal mortality of 100%. The leading cause of death is pulmonary hypoplasia induced by oligohydramnios, while kidney failure is the main reason of early neonatal death."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth (antenatal): The condition can be found during pregnancy on an ultrasound scan. Features like cystic kidneys, a sac at the back of the head, and extra fingers or toes can be seen from the first trimester.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Transabdominal ultrasonography, performed at 10–14 weeks gestation, has been shown to successfully detect several of the fetal anomalies associated with MKS, including polycystic kidneys (from 9 weeks gestation), occipital encephalocele (from 13 weeks), and polydactyly (from 11 weeks), in both high-risk and low-risk pregnancies (Figure B) (–)."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "The condition is usually not compatible with life. Most babies die in the womb or shortly after birth, often because their lungs are underdeveloped.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Meckel–Gruber syndrome is lethal in utero or immediately after birth, often due to pulmonary hypoplasia, although an unusual survivor has been described aged 28 months."
+        }
+      ],
+      "age": "Perinatal",
+      "title": "At birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "A sac at the back of the skull (occipital encephalocele) is the most frequent brain problem. Other brain problems, such as partial defects of the connection between the brain's halves (corpus callosum), can also occur.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Central nervous system (CNS) defects are considered to be obligate features of MKS but appear to have a variable presentation, varying between total craniorachischisis, partial defects of the corpus callosum, Dandy–Walker malformation, and most frequently occipital encephalocele."
+        }
+      ],
+      "part": "Brain and head",
+      "name": "Brain and head"
+    },
+    {
+      "text": "The kidneys are usually large and filled with many fluid-filled sacs (cysts). This is called cystic kidney dysplasia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Renal cystic dysplasia is the most characteristic feature of MKS, but differs from those typical of polycystic kidney disease. The degree of cyst formation varies between individuals with MKS, but the kidneys will often be grossly enlarged, causing massive swelling of the abdomen (Figures A,D)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "The liver has a developmental problem called ductal plate malformation, where the small tubes that carry bile do not form correctly. This can lead to scarring (fibrosis) and cysts in the liver.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In addition to cystic kidney dysplasia, hepatic involvement is an obligate feature of MKS. The typical histology shows bile duct proliferation and dilation (Figure F), associated with excess collagenous connective tissues, which are thought to arise from the incomplete development of the hepatic biliary system."
+        },
+        {
+          "src": "S2",
+          "quote": "Meckel–Gruber syndrome is a lethal developmental syndrome characterized by posterior fossa abnormalities (most frequently occipital encephalocele) (Figures A,B), bilateral enlarged cystic kidneys (Figures C–E), and hepatic developmental defects that include ductal plate malformation associated with hepatic fibrosis and cysts (Figure F)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Extra fingers or toes (polydactyly) are a very common feature, usually on the outer side of the hands and feet (postaxial).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A common additional feature is postaxial polydactyly, usually affecting both hands and feet (Figure A), which is seen in 70–80% of cases (–, )."
+        }
+      ],
+      "part": "Hands and feet",
+      "name": "Hands and feet"
+    },
+    {
+      "text": "The lungs may be underdeveloped (pulmonary hypoplasia), often because of a shortage of amniotic fluid in the womb.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Potter’s sequence is frequent (pulmonary hypoplasia, growth restriction, club feet, and contractures) with a distinctive facies (comprising slanting forehead, flattened nose, and low-set ears) (Figure A), and is secondary to oligohydramnios or anhydramnios during pregnancy."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Prenatal ultrasound can show the cystic kidneys, the sac at the back of the head, and extra fingers or toes. These signs can sometimes be seen as early as 9 to 13 weeks of pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Transabdominal ultrasonography, performed at 10–14 weeks gestation, has been shown to successfully detect several of the fetal anomalies associated with MKS, including polycystic kidneys (from 9 weeks gestation), occipital encephalocele (from 13 weeks), and polydactyly (from 11 weeks), in both high-risk and low-risk pregnancies (Figure B) (–)."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing is used to confirm the diagnosis. This can involve DNA testing to look for changes in the known genes. Multi-gene panels or whole-exome sequencing are used because the condition can be caused by many different genes. Testing a sample of the placenta (chorionic villus sampling) can be used for prenatal diagnosis in at-risk pregnancies once a change is known in the family.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Definitive diagnosis is often possible by using DNA testing to screen for mutations in the known MKS genes. Molecular diagnostic strategies include mutation screening of individual genes or targeted clonal sequencing of multi-gene panels."
+        },
+        {
+          "src": "S2",
+          "quote": "However, once a pathogenic variant in a family has been identified, then prenatal genetic diagnosis by chorionic villus sampling can be prioritized for at-risk pregnancies."
+        },
+        {
+          "src": "S7",
+          "quote": "WES-based molecular autopsy is crucial for definitive diagnosis and genetic counseling."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis can be tricky because the features can vary so much. It can be mistaken for other conditions, such as Joubert syndrome, which is also a ciliopathy. Bardet-Biedl syndrome can also be confused with Meckel syndrome. Genetic testing helps to tell these apart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "MKS has a highly variable phenotype, extreme genetic heterogeneity, and displays allelism with other related ciliopathies such as Joubert syndrome, presenting significant challenges to diagnosis."
+        },
+        {
+          "src": "S2",
+          "quote": "In particular, the prenatal features of BBS (polydactyly, renal defects, hepatic anomalies, genital hypoplasia, and heart malformations) can lead to a misdiagnosis of MKS."
+        },
+        {
+          "src": "S2",
+          "quote": "The extensive range of differential diagnoses and the broad allelism between different ciliopathies highlights the clinical need for accurate molecular diagnosis and the refinement of genotype–phenotype correlations."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is a related ciliopathy that can look similar. However, Joubert syndrome is not usually lethal, and children with it often survive and have developmental delays. Genetic testing is needed to tell them apart.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Ciliopathies with overlapping characteristics with MGS are JBTS, and at least 10 genes have been documented to cause both conditions, including the mutations of CC2D2A gene in our case. JBTS usually presents with neurodevelopmental abnormalities with pathologic neuroradiological manifestations, characterized by developmental delay, hypotonia, irregular respiratory abnormalities, abnormal eye movements, and cerebellar vermicular dysplasia/hypoplasia with brain stem abnormalities leading to radiological “molar tooth sign”. Some children with JBTS die in infancy, but most survive, with varying developmental outcomes. In contrast, MGS is a typical perinatal lethal syndrome."
+        },
+        {
+          "src": "S2",
+          "quote": "The extensive range of differential diagnoses and the broad allelism between different ciliopathies highlights the clinical need for accurate molecular diagnosis and the refinement of genotype–phenotype correlations."
+        }
+      ],
+      "name": "Joubert syndrome"
+    },
+    {
+      "text": "This is another ciliopathy that can be mistaken for Meckel syndrome before birth because they share features like extra fingers, kidney problems, and liver issues.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In particular, the prenatal features of BBS (polydactyly, renal defects, hepatic anomalies, genital hypoplasia, and heart malformations) can lead to a misdiagnosis of MKS."
+        }
+      ],
+      "name": "Bardet-Biedl syndrome"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Meckel syndrome is inherited in an autosomal recessive way. This means a child needs to inherit two copies of the faulty gene, one from each parent, to have the condition. The parents are usually healthy carriers.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Autosomal recessive (AR) inheritance for MKS is confirmed by equal occurrence in males and females, concordance in monozygotic twins, examples of affected siblings, and, in some cases, parental consanguinity."
+        },
+        {
+          "src": "S7",
+          "quote": "For carrier parents, the risk of having a fetus with MKS in each pregnancy is 25%, with equal distribution between both genders."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "If a couple has had a child with Meckel syndrome, there is a 25% chance that each future pregnancy will also be affected. This risk is the same for boys and girls.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If the condition has occurred in previous pregnancies then the recurrence risk is 25%."
+        },
+        {
+          "src": "S7",
+          "quote": "For carrier parents, the risk of having a fetus with MKS in each pregnancy is 25%, with equal distribution between both genders."
+        }
+      ],
+      "q": "What is the chance of it happening again?"
+    },
+    {
+      "text": "Genetic counseling is very important for families. It helps parents understand the condition, their risks, and the options available for future pregnancies, such as prenatal testing or preimplantation genetic testing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Since MKS has an AR inheritance pattern, couples with a previously affected child should have the opportunity for genetic counseling with a medical professional in order to discuss the nature, inheritance, and implications of an MKS diagnosis."
+        },
+        {
+          "src": "S7",
+          "quote": "The recommended clinical options included preimplantation genetic testing (PGT) or first-trimester chorionic villus sampling (CVS) for prenatal diagnosis."
+        }
+      ],
+      "q": "What support is available for the family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "For families planning future pregnancies, options like preimplantation genetic testing (PGT) or early prenatal diagnosis can be discussed with a genetic counselor to help them make informed choices.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The recommended clinical options included preimplantation genetic testing (PGT) or first-trimester chorionic villus sampling (CVS) for prenatal diagnosis."
+        },
+        {
+          "src": "S2",
+          "quote": "Since MKS has an AR inheritance pattern, couples with a previously affected child should have the opportunity for genetic counseling with a medical professional in order to discuss the nature, inheritance, and implications of an MKS diagnosis."
+        }
+      ],
+      "title": "Future pregnancies"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How many genes cause the condition?",
+      "a": {
+        "text": "One source says at least 17 genes are known to cause Meckel syndrome.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "It owns extreme phenotypic and genetic heterogeneity, and is associated with mutations in at least one of the 17 genes, but these mutations seem to explain only 50–60% of MGS cases."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another source says mutations in 14 genes have been identified as causative, with a few more implicated in individual families.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "To date, mutations in 14 genes (including TXNDC15 ) are identified as causative for MKS (Table ). Mutations in a further three genes, specifically C5orf42, CSPP1, and CEP55, are implicated on the basis of pathogenic private mutations in individual families with either MKS or MKS-like phenotypes (Table )."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific features on the ultrasound led you to suspect Meckel syndrome?",
+        "What genetic tests can we do to confirm the diagnosis?",
+        "What are the chances of this happening again in a future pregnancy?"
+      ]
+    },
+    {
+      "when": "For future pregnancies",
+      "qs": [
+        "What are our options for testing in a future pregnancy?",
+        "Can we have genetic counseling to understand our risks better?",
+        "Is preimplantation genetic testing (PGT) an option for us?"
+      ]
+    },
+    {
+      "when": "For support",
+      "qs": [
+        "What kind of emotional support is available for our family?",
+        "Are there any support groups for families in a similar situation?",
+        "Who can we contact if we have more questions later on?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known why the condition looks so different from one person to the next. Researchers are still trying to understand what causes this variability.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The mechanistic basis of phenotypic variability in MKS still remains largely unclear, and it is undefined what the relative contributions are made by modifier alleles in other genes, in contrast to the general stochastic effects of variability in developmental signaling during embryogenesis."
+        }
+      ]
+    },
+    {
+      "text": "The known genes only explain about 50-60% of cases. The genes that cause the remaining cases have not yet been found.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In total, mutations in these genes appear to explain only 50–60% of MKS cases."
+        },
+        {
+          "src": "S2",
+          "quote": "The entire series of causative genes for MKS, MKS-like, and related ciliopathy phenotypes are therefore incomplete, but the remaining genes will be either uncommon or carry private mutations that are likely to be represented by single families."
+        }
+      ]
+    }
+  ]
+}

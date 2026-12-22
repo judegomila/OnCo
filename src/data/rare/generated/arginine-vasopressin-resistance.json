@@ -1,0 +1,642 @@
+{
+  "orpha": "223",
+  "slug": "arginine-vasopressin-resistance",
+  "name": "Arginine vasopressin resistance",
+  "synonyms": [
+    "Nephrogenic diabetes insipidus"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:223",
+      "url": "https://www.orpha.net/en/disease/detail/223",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Flynn 2024: Central and nephrogenic diabetes insipidus: updates on diagnosis and management",
+      "url": "https://doi.org/10.3389/fendo.2024.1479764",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Levtchenko 2025: International expert consensus statement on the diagnosis and management of congenital nephrogenic diabetes insipidus (arginine vasopressin resistance)",
+      "url": "https://doi.org/10.1038/s41581-024-00897-z",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Milano 2017: Hereditary Nephrogenic Diabetes Insipidus: Pathophysiology and Possible Treatment. An Update",
+      "url": "https://doi.org/10.3390/ijms18112385",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Bichet 2016: Genetic forms of nephrogenic diabetes insipidus (NDI): Vasopressin receptor defect (X-linked) and aquaporin defect (autosomal recessive and dominant)",
+      "url": "https://doi.org/10.1016/j.beem.2016.02.010",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Bockenhauer 2017: Nephrogenic diabetes insipidus",
+      "url": "https://doi.org/10.1097/mop.0000000000000473",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Gao 2020: AQP2: Mutations Associated with Congenital Nephrogenic Diabetes Insipidus and Regulation by Post-Translational Modifications and Protein-Protein Interactions",
+      "url": "https://doi.org/10.3390/cells9102172",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Fotso 2021: A double-blind, randomized, placebo-controlled pilot trial of atorvastatin for nephrogenic diabetes insipidus in lithium users",
+      "url": "https://doi.org/10.1111/bdi.12973",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Capasso 2025: The natural history of untreated X-linked nephrogenic diabetes insipidus with mutation in the vasopressin V2 receptor gene",
+      "url": "https://doi.org/10.1007/s13730-024-00954-3",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "FDA label: Desmopressin",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00077597-e9a3-0fea-12bf-244eaa17b9ff",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Arginine vasopressin resistance is a rare inherited disorder where the kidneys cannot respond to the hormone that concentrates urine. This causes large volumes of dilute urine and a constant risk of dehydration.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Congenital nephrogenic diabetes insipidus (NDI; also known as arginine vasopressin resistance) is a rare inherited disorder of water homeostasis, caused by insensitivity of the distal nephron to arginine vasopressin. Consequently, the kidney loses its ability to concentrate urine, which leads to polyuria, polydipsia and the risk of hypertonic dehydration."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Arginine vasopressin resistance, also known as congenital nephrogenic diabetes insipidus, is a rare inherited condition affecting water balance. The kidneys fail to respond to arginine vasopressin, leading to an inability to concentrate urine. This results in persistent polyuria and polydipsia, with a significant risk of hypertonic dehydration.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Congenital nephrogenic diabetes insipidus (NDI; also known as arginine vasopressin resistance) is a rare inherited disorder of water homeostasis, caused by insensitivity of the distal nephron to arginine vasopressin. Consequently, the kidney loses its ability to concentrate urine, which leads to polyuria, polydipsia and the risk of hypertonic dehydration."
+        }
+      ]
+    },
+    {
+      "text": "The condition is primarily caused by mutations in the AVPR2 gene, which is inherited in an X-linked recessive pattern and accounts for about 90% of cases. Mutations in the AQP2 gene cause the remaining cases, which are inherited in an autosomal recessive or dominant pattern. Most of these mutations lead to proteins that are trapped in the endoplasmic reticulum and cannot reach the cell membrane.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "About 90% of patients with congenital NDI are males with X-linked NDI who have mutations in the vasopressin V2 receptor (AVPR2) gene encoding the vasopressin V2 receptor. In less than 10% of the families studied, congenital NDI has an autosomal recessive or autosomal dominant mode of inheritance with mutations in the aquaporin-2 (AQP2) gene. When studied in vitro, most AVPR2 and AQP2 mutations lead to proteins trapped in the endoplasmic reticulum and are unable to reach the plasma membrane."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis depends on showing that the urine cannot be made strong enough, even when the body has high levels of the hormone vasopressin, or when a synthetic version called desmopressin is given. Genetic testing of the AVPR2 gene is used to confirm the diagnosis. In children born to parents who are closely related, AQP2 gene sequencing is done first.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The clinical diagnosis of NDI relies on the demonstration of a reduced ability to concentrate the urine, despite the presence of high plasma AVP or the parenteral administration of AVP or desmopressin (DDAVP ® ). To confirm/establish the diagnosis in a proband, male or female, genetic testing is performed on the AVPR2 gene by sequencing and deletion/duplication analysis. AQP2 gene sequencing is performed first in cases of affected children from consanguineous parents."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for the condition. Management is focused on preventing dehydration and reducing urine output. This involves ensuring adequate water intake, a low-salt and low-protein diet, and the use of medications such as diuretics and nonsteroidal anti-inflammatory drugs (NSAIDs).",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "A real cure for nephrogenic diabetes insipidus (NDI) is still missing, and the main symptoms of the disease are handled with s continuous supply of water, a restrictive diet, and nonspecific drugs. Unfortunately, the current therapeutic options are limited and only partially beneficial."
+        },
+        {
+          "src": "S8",
+          "quote": "The main strategy for handling NDI is to replace the urinary water loss by adequate fluid supply in combination with a low-salt and low-protein diet to minimize the obligatory water excretion. NDI standard therapy includes the use of diuretics and nonsteroidal anti-inflammatory drugs (NSAIDs) and can only partially reduce polyuria."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis and management of this condition are complex and require a multidisciplinary approach involving specialists in paediatric and adult nephrology, urology, and clinical genetics. An international expert consensus has been developed to provide guidance on diagnosis, treatment, and follow-up for both children and adults.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The diagnosis and management of NDI are very challenging and require an integrated, multidisciplinary approach. Here, we present 36 recommendations for diagnosis, treatment and follow-up in both children and adults, as well as emergency management, genetic counselling and family planning, for patients with NDI. These recommendations were formulated and graded by an international group of experts in NDI from paediatric and adult nephrology, urology and clinical genetics from the European Rare Kidney Disease Reference Network and the European Society of Paediatric Nephrology, as well as patient advocates, and were validated by a voting panel in a Delphi process."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 1 000 000. Prevalence at birth, Specific population: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Most common inheritance pattern",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "About 90% of patients with congenital NDI are males with X-linked NDI who have mutations in the vasopressin V2 receptor (AVPR2) gene encoding the vasopressin V2 receptor."
+        }
+      ],
+      "value": "X-linked"
+    },
+    {
+      "text": "Core symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Nephrogenic diabetes insipidus: Obligate (100%)."
+        }
+      ],
+      "value": "100%"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or Neonatal"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Severe dehydration can be life-threatening, especially when a person cannot drink enough to keep up with urine loss. It can lead to a dangerous rise in blood sodium levels.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In addition, we emphasize the need for further research on different aspects of this potentially life-threatening disorder to support the development of evidence-based guidelines in the future."
+        },
+        {
+          "src": "S3",
+          "quote": "In instances where the thirst mechanism is impaired (acute illness, altered cognition, vomiting, respiratory failure), patients should be admitted to the hospital to treat the hypernatremic dehydration that ultimately develops from the inability to keep up with oral intake."
+        }
+      ],
+      "sign": "Signs of severe dehydration, such as lethargy, altered mental status, or an inability to drink enough fluids, especially during an illness."
+    },
+    {
+      "text": "A rapid and severe rise in blood sodium (hypernatremia) can cause brain shrinkage, which can lead to serious complications like intracranial bleeding, convulsions, or coma.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Excessive water loss and severe hypernatremia can lead to cerebral dehydration and brain shrinkage. When occurring slowly, the brain has time to adapt and minimize long-term complications. Patients may experience non-specific symptoms of vomiting and nausea that can progress to lethargy and altered mental status. On the other hand, the brain does not have time to compensate in the setting of abrupt tonicity changes with acute, severe hypernatremia. In these cases, complications of acute brain shrinkage include intracranial bleeding, convulsions, or coma."
+        }
+      ],
+      "sign": "Sudden onset of confusion, seizures, or a significant change in behaviour."
+    }
+  ],
+  "how": [
+    {
+      "text": "A mutation in the AVPR2 or AQP2 gene is inherited.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Mutations of either AVPR2 or AQP2 result in a genetic disease known as nephrogenic diabetes insipidus, which is characterized by the lack of responsiveness of the collecting duct to the antidiuretic action of AVP."
+        }
+      ]
+    },
+    {
+      "text": "The mutation causes the vasopressin V2 receptor or the aquaporin-2 water channel protein to be trapped inside the cell, unable to reach the cell membrane.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "When studied in vitro, most AVPR2 and AQP2 mutations lead to proteins trapped in the endoplasmic reticulum and are unable to reach the plasma membrane."
+        }
+      ]
+    },
+    {
+      "text": "The kidney is unable to reabsorb water and concentrate urine, leading to the production of large volumes of dilute urine (polyuria).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Consequently, the kidney loses its ability to concentrate urine, which leads to polyuria, polydipsia and the risk of hypertonic dehydration."
+        }
+      ]
+    },
+    {
+      "text": "The body responds to the fluid loss with intense thirst (polydipsia), and if fluid intake is not sufficient, it can lead to dehydration and a high level of sodium in the blood (hypernatremia).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Polydipsia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypernatremia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypernatremic dehydration: Very frequent (99-80%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Consequently, the kidney loses its ability to concentrate urine, which leads to polyuria, polydipsia and the risk of hypertonic dehydration."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Neonatal/Infancy: Symptoms often appear in the first week of life and can include irritability, poor feeding, and failure to thrive. The condition is often diagnosed during the first year of life.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The urine concentrating defect is present at birth, and symptoms arise during the first week of life as irritability, poor feeding, and failure to thrive."
+        },
+        {
+          "src": "S13",
+          "quote": "Symptoms often develop in patients with congenital NDI quickly after birth and the majority of newborns are diagnosed during the first year of life."
+        }
+      ],
+      "age": "Neonatal/Infancy",
+      "title": "Early signs"
+    },
+    {
+      "text": "In children, the disease may cause severe dehydration, vomiting, constipation, poor weight gain, and slow growth. Long-lasting high urine output can lead to an enlarged bladder and kidney problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pediatric patients often present with severe dehydration, vomiting, constipation, failure to thrive, and growth retardation."
+        },
+        {
+          "src": "S8",
+          "quote": "Persistent polyuria can lead to the development of kidney megacystis, trabeculated bladder, hydroureter, and hydronephrosis."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Growth and urinary issues"
+    },
+    {
+      "text": "Adulthood: Adults may develop orthostatic hypotension (low blood pressure on standing), and long-term complications from persistent polyuria such as megacystis hydronephrosis and hydroureter.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Adult patients gradually develop orthostatic hypotension, megacystis hydronephrosis, and hydroureter because of persistent polyuria (reviewed in)."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Long-term effects"
+    }
+  ],
+  "body": [
+    {
+      "text": "The primary issue is the inability to concentrate urine, leading to constant production of large volumes of dilute urine. This can cause structural changes over time, such as hydronephrosis (swelling of the kidneys).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Consequently, the kidney loses its ability to concentrate urine, which leads to polyuria, polydipsia and the risk of hypertonic dehydration."
+        },
+        {
+          "src": "S8",
+          "quote": "Persistent polyuria can lead to the development of kidney megacystis, trabeculated bladder, hydroureter, and hydronephrosis."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney function"
+    },
+    {
+      "text": "The constant high volume of urine can cause the bladder to become enlarged (megacystis) and the ureters to become dilated (hydroureter).",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Persistent polyuria can lead to the development of kidney megacystis, trabeculated bladder, hydroureter, and hydronephrosis."
+        }
+      ],
+      "part": "Bladder and Ureters",
+      "name": "Urinary tract structure"
+    },
+    {
+      "text": "If a high level of sodium in the blood (hypernatremia) happens suddenly, it can cause the brain to shrink, which can lead to serious complications like seizures or coma. Repeated dehydration can also cause mental retardation, although this is rare if the condition is diagnosed and treated early.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Excessive water loss and severe hypernatremia can lead to cerebral dehydration and brain shrinkage. When occurring slowly, the brain has time to adapt and minimize long-term complications. Patients may experience non-specific symptoms of vomiting and nausea that can progress to lethargy and altered mental status. On the other hand, the brain does not have time to compensate in the setting of abrupt tonicity changes with acute, severe hypernatremia. In these cases, complications of acute brain shrinkage include intracranial bleeding, convulsions, or coma."
+        },
+        {
+          "src": "S8",
+          "quote": "Repeated episodes of dehydration can cause mental retardation, which is a serious complication of NDI, probably secondary to hypoxic episodes. However, if diagnosed early and treated, mental retardation is rare in NDI patients."
+        }
+      ],
+      "part": "Brain",
+      "name": "Neurological risk"
+    },
+    {
+      "text": "In infants and children, the condition can lead to failure to thrive and growth delay.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Failure to thrive: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Growth delay: Occasional (29-5%)."
+        }
+      ],
+      "part": "Growth",
+      "name": "Physical development"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular check-ups, including kidney scans and tests of kidney function, are essential for managing the condition well and preventing serious complications.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "Regular follow-up, including renal ultrasound and monitoring of renal function, is essential for effectively managing NDI and improving patient outcomes."
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Renal ultrasound and monitoring of renal function",
+      "who": "Patients with NDI",
+      "start": "After diagnosis",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is often delayed after a 'diagnostic odyssey' involving false leads. It is based on demonstrating that the kidneys cannot concentrate urine, even when the body is dehydrated or given the hormone desmopressin.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Unfortunately, NDI is still often recognized late after a 'diagnostic odyssey' involving false leads and dangerous treatments."
+        },
+        {
+          "src": "S8",
+          "quote": "The clinical diagnosis of NDI relies on the demonstration of a reduced ability to concentrate the urine, despite the presence of high plasma AVP or the parenteral administration of AVP or desmopressin (DDAVP ® )."
+        }
+      ]
+    },
+    {
+      "text": "A water deprivation test is a key diagnostic tool. In this test, a patient's water intake is restricted, and their urine is monitored. In people with this condition, the urine remains dilute even after dehydration.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The gold standard diagnostic test for DI is an indirect water deprivation test. The premise behind this test is that when healthy patients are deprived of water, their bodies will appropriately concentrate urine to above 800 mOsm/kg. When patients with DI are deprived of water, the kidneys remain unable to concentrate urine and will continue to have hypotonic polyuria with a urine osmolality under 300 mOsm/kg. This is usually performed in a hospital setting or an endocrine testing center due to the need for close monitoring and medical supervision with labs every few hours during the test."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing of the AVPR2 gene is used to confirm the diagnosis. In children born to parents who are closely related, AQP2 gene sequencing is done first.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "To confirm/establish the diagnosis in a proband, male or female, genetic testing is performed on the AVPR2 gene by sequencing and deletion/duplication analysis. AQP2 gene sequencing is performed first in cases of affected children from consanguineous parents."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be mistaken for other causes of excessive urination, such as primary polydipsia (excessive thirst and drinking) or other forms of diabetes insipidus. A detailed history and specific tests are needed to tell them apart.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This diagnosis must be distinguished from primary polydipsia and other causes of hypotonic polyuria."
+        },
+        {
+          "src": "S3",
+          "quote": "A detailed history including dietary and fluid intake, medication reconciliation, head trauma or surgery, headache or visual changes, presence or absence of thirst, and family history will help to elucidate the etiology of polyuria and polydipsia. Diagnostic testing, however, is critical to confirm hypotonic polyuria and distinguish between CDI, NDI, and primary polydipsia."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition can be told apart from the other by checking the blood sodium level. A high serum sodium above 147 mmol/L points to diabetes insipidus when there is dilute, large-volume urine. A low serum sodium below 135 mmol/L points to primary polydipsia.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "An elevated serum sodium >147 mmol/L is diagnostic of DI in the setting of hypotonic polyuria, while a low serum sodium <135 mmol/L is diagnostic of primary polydipsia."
+        }
+      ],
+      "name": "Primary polydipsia"
+    },
+    {
+      "text": "This is another form of diabetes insipidus where the brain does not produce enough of the hormone arginine vasopressin. It is distinguished by giving desmopressin; in central diabetes insipidus, the urine becomes concentrated, whereas in this condition, it does not.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Central diabetes insipidus (CDI): characterized by deficient ADH secretion from the posterior pituitary."
+        },
+        {
+          "src": "S3",
+          "quote": "After desmopressin is given, an increase in the urine osmolality >50% is consistent with complete central DI and to a lesser degree in partial CDI. No or minimal increase (<15%) in urine osmolality after desmopressin is consistent with complete NDI."
+        }
+      ],
+      "name": "Central diabetes insipidus"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Adequate water intake is the mainstay of treatment to prevent dehydration and a high level of sodium in the blood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Since the reversal of renal resistance to ADH is often not possible due to long-standing tubular damage or congenital mutations, the mainstay of treatment is adequate water intake to avoid dehydration and hypernatremia."
+        }
+      ],
+      "name": "Water intake",
+      "use": "To prevent dehydration and hypernatremia",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A low-salt and low-protein diet is recommended to reduce the amount of waste the kidneys need to process, which in turn reduces urine output.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Minimizing osmotic load is recommended in patients with NDI. Restricting the amount of protein and sodium ingested will in turn decrease the amount of protein metabolites and sodium excreted. This has been shown to cause reduction in urinary frequency."
+        }
+      ],
+      "name": "Low-solute diet",
+      "use": "To reduce urine output",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Thiazide diuretics, such as hydrochlorothiazide, are used to reduce urine output.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "An early study in patients with NDI showed treatment with hydrochlorothiazide combined with a standard diet containing 9 mEq of sodium per day led to a decrease in urine output to about 50% of baseline after 3 days."
+        }
+      ],
+      "name": "Thiazide diuretics",
+      "use": "To reduce urine output",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Potassium-sparing diuretics like amiloride may be used in combination with thiazides to help reduce urine output and prevent the loss of potassium.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Potassium sparing agents such as amiloride might have an additive effect with thiazide diuretics via a mechanism likely involving the inhibition of potassium loss induced by thiazides."
+        }
+      ],
+      "name": "Amiloride",
+      "use": "To reduce urine output and prevent potassium loss",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Nonsteroidal anti-inflammatory drugs (NSAIDs) such as indomethacin can reduce urine output by 25% to 50%. The combination with hydrochlorothiazide has an additive effect.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "NSAIDs such as Ibuprofen and indomethacin improve urinary concentration defects in NDI patients in which urine output can be reduced by 25% to 50%, and the combination with Hydrochlorothiazide has an additive effect."
+        }
+      ],
+      "name": "NSAIDs (e.g., indomethacin)",
+      "use": "To reduce urine output",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Desmopressin is generally ineffective for this condition, except in some cases of partial resistance where it may be tried at high doses.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "Desmopressin acetate tablets are ineffective for the treatment of nephrogenic diabetes insipidus."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients with partial NDI may respond to supraphysiologic doses of desmopressin. A nationwide survey in Japan revealed that patients with congenital NDI were treated with DDAVP therapy, which was effective in about 25% of patients."
+        }
+      ],
+      "name": "Desmopressin",
+      "use": "For partial nephrogenic diabetes insipidus",
+      "watch": "It is ineffective for nephrogenic diabetes insipidus.",
+      "standing": "In use"
+    },
+    {
+      "text": "Atorvastatin, a cholesterol-lowering drug, was tested in a pilot trial for people with this condition caused by lithium. The trial found that it did not significantly improve the kidneys' ability to concentrate urine compared to a placebo.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Among lithium users with NDI, atorvastatin 20 mg/d did not significantly improve urinary osmolality compared to placebo over a 12-week period."
+        }
+      ],
+      "name": "Atorvastatin",
+      "use": "To improve urine concentrating ability in lithium-induced NDI",
+      "watch": "A pilot trial found it was not significantly effective.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Less common forms are autosomal recessive or autosomal dominant, caused by mutations in the AQP2 gene.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "A minority of patients (about 10%) show an autosomal recessive (MIM #222000) or dominant trait (MIM #125800) as a result of mutations in the AQP2 gene, located on chromosome 12q13."
+        }
+      ],
+      "q": "What are the other inheritance patterns?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The persistent need to drink and frequent voiding can adversely affect psychological development and quality of life, particularly by interrupting the sleep cycle.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Nevertheless, the psychological development of these patients is adversely affected by the persistent need to drink and frequent voiding."
+        },
+        {
+          "src": "S3",
+          "quote": "This may require significant fluid intake, which can lead to bothersome polyuria, nocturia, interrupted sleep cycle, and poor quality of life."
+        }
+      ],
+      "title": "Quality of life and sleep"
+    },
+    {
+      "text": "In infants and children, the high fluid intake can be challenging. In some cases of growth failure, a gastrostomy tube (a feeding tube) may be needed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "High fluid intake can also be challenging in children and infants; growth failure may require placement of a gastrostomy tube."
+        }
+      ],
+      "title": "Feeding in infancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is desmopressin effective?",
+      "a": {
+        "text": "Some sources state that desmopressin is ineffective for the treatment of nephrogenic diabetes insipidus.",
+        "evidence": [
+          {
+            "src": "S28",
+            "quote": "Desmopressin acetate tablets are ineffective for the treatment of nephrogenic diabetes insipidus."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources note that patients with partial nephrogenic diabetes insipidus may respond to high doses of desmopressin, with one survey finding it effective in about 25% of patients with the congenital form.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Patients with partial NDI may respond to supraphysiologic doses of desmopressin. A nationwide survey in Japan revealed that patients with congenital NDI were treated with DDAVP therapy, which was effective in about 25% of patients."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic mutation, and what does it mean for my child's long-term health?",
+        "How will we monitor for dehydration, and what are the early warning signs we should look for at home?",
+        "What kind of specialist team will be involved in my child's care, and how often should we have follow-up appointments?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What is the goal of the current treatment plan, and how will we know if it is working?",
+        "What are the potential side effects of the medications, and how will we monitor for them?",
+        "How should we manage fluid intake during an illness, such as a fever or gastroenteritis?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the implications for other family members, and who else should be offered genetic testing?",
+        "What are the options for genetic counselling and family planning?",
+        "Are there any clinical trials or new treatments that we should be aware of?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "A real cure for the condition is still missing. Current treatments are limited and only partially beneficial.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "A real cure for nephrogenic diabetes insipidus (NDI) is still missing, and the main symptoms of the disease are handled with s continuous supply of water, a restrictive diet, and nonspecific drugs. Unfortunately, the current therapeutic options are limited and only partially beneficial."
+        }
+      ]
+    },
+    {
+      "text": "There is no consensus on when to try high-dose desmopressin for patients with partial resistance.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "While DDAVP can be considered in a patient with partial NDI, there is no consensus when to trial high dose DDAVP."
+        }
+      ]
+    },
+    {
+      "text": "The precise length of time for which lithium use leads to irreversible nephrogenic diabetes insipidus is not well-established.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Prolonged use of lithium will predispose to irreversible NDI, though the precise length of time for this is not well-established."
+        }
+      ]
+    }
+  ]
+}

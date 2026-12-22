@@ -1,5 +1,26 @@
 {
   "childhood-onset-schizophrenia": "Clozapine, the one medicine the sources show working best, is missing as a treatment; it appears only as the comparator for others (sample check, 21 December 2026).",
   "hemifacial-spasm": "Botulinum toxin, the main treatment, is missing; it is mentioned only as what oral medicines are an alternative to (sample check, 21 December 2026).",
-  "infectious-anterior-uveitis": "Both treatments listed are for non-infectious anterior uveitis, a different condition; the antimicrobial treatment is missing (sample check, 21 December 2026)."
+  "infectious-anterior-uveitis": "Both treatments listed are for non-infectious anterior uveitis, a different condition; the antimicrobial treatment is missing (sample check, 21 December 2026).",
+  "phenylketonuria": "the treatment list leaves out the low-phenylalanine diet, the main treatment (sample check, 22 December 2026)",
+  "proximal-spinal-muscular-atrophy": "no treatments listed, though nusinersen, risdiplam and gene therapy are approved; sources were about non-5q forms",
+  "galactokinase-deficiency": "the treatment list leaves out the galactose-restricted diet",
+  "glycine-encephalopathy": "the only treatment listed is an anaesthetic from one case report; sodium benzoate and dextromethorphan are missing",
+  "chilblain-lupus": "the only treatment listed is JAK inhibitors; first treatments are missing",
+  "griscelli-syndrome": "the treatment list is one case of macrophage activation syndrome; stem cell transplant is missing",
+  "familial-dilated-cardiomyopathy-with-conduction-defect-due-to-lmna-mutation": "the only treatment listed is lonafarnib, the progeria drug",
+  "dengue-fever": "lists a homeopathic product as an FDA-labelled treatment, and a cytokine study as a treatment",
+  "dextrocardia": "the treatments are single case reports of valve surgery, not care for dextrocardia",
+  "porencephaly": "the treatments are antipsychotics given to one patient",
+  "iatrogenic-creutzfeldt-jakob-disease": "the treatments listed are prevention measures, not treatments",
+  "3mc-syndrome": "the open model's own wording breaks a house rule the gates enforce (an \"as of\" stamp in the summary), 22 December 2026",
+  "adult-refsum-disease": "the open model's own wording breaks a house rule the gates enforce (\"spike\" in the summary), 22 December 2026",
+  "maple-syrup-urine-disease": "the open model's own wording breaks a house rule the gates enforce (\"spike\" in the summary), 22 December 2026",
+  "corticobasal-syndrome": "the open model's own wording breaks a house rule the gates enforce (tone: \"relentlessly\"), 22 December 2026",
+  "infantile-neurovisceral-acid-sphingomyelinase-deficiency": "the open model's own wording breaks a house rule the gates enforce (tone: \"uniformly fatal\"), 22 December 2026",
+  "limb-body-wall-complex": "the open model's own wording breaks a house rule the gates enforce (tone: \"poor outlook\" in the short summary), 22 December 2026",
+  "mitochondrial-neurogastrointestinal-encephalomyopathy": "the open model's own wording breaks a house rule the gates enforce (tone: \"relentlessly\"), 22 December 2026",
+  "sunct-syndrome": "the open model's own wording breaks a house rule the gates enforce (tone: \"devastating\"), 22 December 2026",
+  "wilson-disease": "the open model's own wording breaks a house rule the gates enforce (tone: \"invariably fatal\"), 22 December 2026",
+  "self-limited-epilepsy-with-centrotemporal-spikes": "the open model's own wording breaks a house rule the gates enforce (\"spikes\" in the summary, here the EEG sense), 22 December 2026"
 }

@@ -1,0 +1,415 @@
+{
+  "orpha": "62",
+  "slug": "alpha-sarcoglycan-related-limb-girdle-muscular-dystrophy-r3",
+  "name": "Alpha-sarcoglycan-related limb-girdle muscular dystrophy R3",
+  "synonyms": [
+    "Alpha-sarcoglycan-related LGMD R3",
+    "Alpha-sarcoglycanopathy",
+    "Autosomal recessive limb-girdle muscular dystrophy type 2D",
+    "LGMD due to alpha-sarcoglycan deficiency",
+    "LGMD type 2D",
+    "LGMD2D",
+    "Limb-girdle muscular dystrophy due to alpha-sarcoglycan deficiency",
+    "Limb-girdle muscular dystrophy type 2D"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:62",
+      "url": "https://www.orpha.net/en/disease/detail/62",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Carson 2022: Genotype-phenotype correlations in alpha-sarcoglycanopathy: a systematic review",
+      "url": "https://doi.org/10.1007/s11845-021-02855-1",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Mendell 2010: Sustained alpha-sarcoglycan gene expression after gene transfer in limb-girdle muscular dystrophy, type 2D",
+      "url": "https://doi.org/10.1002/ana.22251",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Mendell 2009: Limb-girdle muscular dystrophy type 2D gene therapy restores alpha-sarcoglycan and associated proteins",
+      "url": "https://doi.org/10.1002/ana.21732",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Sewry 1996: Abnormalities in alpha-, beta- and gamma-sarcoglycan in patients with limb-girdle muscular dystrophy",
+      "url": "https://doi.org/10.1016/s0960-8966(96)00389-6",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Alpha-sarcoglycan-related limb-girdle muscular dystrophy is an inherited muscle-wasting condition. It weakens the muscles around the shoulders and hips.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Mutations in the alpha-sarcoglycan gene cause limb-girdle muscular dystrophy 2D, an autosomal recessive muscle wasting disorder primarily affecting the muscles of the shoulder and pelvic girdles."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "This condition is caused by changes in the SGCA gene. It is passed down in an autosomal recessive pattern. It is a muscle wasting disorder that primarily affects the muscles of the shoulder and pelvic girdles.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SGCA."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "Mutations in the alpha-sarcoglycan gene cause limb-girdle muscular dystrophy 2D, an autosomal recessive muscle wasting disorder primarily affecting the muscles of the shoulder and pelvic girdles."
+        }
+      ]
+    },
+    {
+      "text": "The condition is very rare. In the United Kingdom, fewer than 1 in 1,000,000 people are estimated to have it. It usually starts in childhood or adolescence. Common signs include a waddling walk and a raised level of a muscle enzyme called creatine kinase in the blood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "point prevalence, united kingdom: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Childhood."
+        },
+        {
+          "src": "S1",
+          "quote": "Waddling gait: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated circulating creatine kinase concentration: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "The exact symptoms and how quickly the condition progresses can vary widely, even between people in the same family. Some people may lose the ability to walk by the age of 12, particularly if a related protein called gamma-sarcoglycan is completely missing. In a small study, those with this condition had normal early movement milestones, normal intelligence, and good heart and lung function, unlike people with Duchenne muscular dystrophy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Clinical severity and progression was variable between and within families but early loss of ambulation, at or before the age of 12 years, was associated with a total absence of gamma-sarcoglycan."
+        },
+        {
+          "src": "S5",
+          "quote": "In contrast to patients with Duchenne muscular dystrophy (DMD), our patients with sarcoglycan deficiencies had normal early motor milestones, normal intellect, and good respiratory and cardiac function."
+        }
+      ]
+    },
+    {
+      "text": "Early small studies showed that a treatment designed to deliver a working copy of the SGCA gene into muscle could restore the missing protein. In these trials, the treatment was given to a small number of people and showed that the gene could be expressed in the muscle for several months, though longer-term studies are needed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Persistent alpha-sarcoglycan gene expression was achieved for 6 months in 2 of 3 LGMD2D subjects."
+        },
+        {
+          "src": "S4",
+          "quote": "Sustained gene expression was seen, but studies over longer time periods without immunotherapy will be required for design of vascular delivery gene therapy trials."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in the UK",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "point prevalence, united kingdom: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Fewer than 1 in 1,000,000"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Childhood."
+        }
+      ],
+      "value": "Childhood or adolescence"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "A common blood test finding",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Elevated circulating creatine kinase concentration: Frequent (79-30%)."
+        }
+      ],
+      "value": "Raised creatine kinase"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Difficulty climbing stairs and limited shoulder movement are frequent signs of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Difficulty climbing stairs: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Limited shoulder movement: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "A waddling walk and frequent falls are common signs of this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Waddling gait: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Frequent falls: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In early childhood, the condition may not be obvious, as early movement milestones are usually normal.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In contrast to patients with Duchenne muscular dystrophy (DMD), our patients with sarcoglycan deficiencies had normal early motor milestones, normal intellect, and good respiratory and cardiac function."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Early childhood"
+    },
+    {
+      "text": "The condition usually starts in childhood or adolescence. Frequent signs include a waddling walk, frequent falls, and difficulty climbing stairs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Childhood."
+        },
+        {
+          "src": "S1",
+          "quote": "Waddling gait: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Frequent falls: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Difficulty climbing stairs: Frequent (79-30%)."
+        }
+      ],
+      "age": "Childhood or adolescence",
+      "title": "Childhood or adolescence"
+    },
+    {
+      "text": "In some people, the condition can progress to the point where they lose the ability to walk, sometimes by the age of 12, especially if a related protein is completely missing.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "early loss of ambulation, at or before the age of 12 years, was associated with a total absence of gamma-sarcoglycan."
+        }
+      ],
+      "age": "By age 12 in some cases",
+      "title": "By age 12 in some cases"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition primarily affects the muscles of the shoulder and pelvic girdles. Frequent signs include proximal muscle weakness, a waddling walk, and difficulty climbing stairs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "primarily affecting the muscles of the shoulder and pelvic girdles."
+        },
+        {
+          "src": "S1",
+          "quote": "Proximal muscle weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Waddling gait: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Difficulty climbing stairs: Frequent (79-30%)."
+        }
+      ],
+      "part": "Muscles of the hips and shoulders",
+      "name": "Muscles of the hips and shoulders"
+    },
+    {
+      "text": "The calf muscles may appear larger than usual, a condition called pseudohypertrophy, even though they are weak.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Calf muscle pseudohypertrophy: Frequent (79-30%)."
+        }
+      ],
+      "part": "Calf muscles",
+      "name": "Calf muscles"
+    },
+    {
+      "text": "The spine can become curved, with an inward curve in the lower back (hyperlordosis) or a sideways curve (scoliosis).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hyperlordosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thoracic scoliosis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spine"
+    },
+    {
+      "text": "Joints, particularly the ankles, can become stiff and tight, a condition called contracture, which can make walking on the toes more likely.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Achilles tendon contracture: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tip-toe gait: Frequent (79-30%)."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A blood test showing a high level of creatine kinase is a common sign.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Elevated circulating creatine kinase concentration: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "A muscle biopsy can be used to look for missing or reduced levels of the sarcoglycan proteins. This test can help guide which genetic tests to do next.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Immunocytochemistry is thus useful for directing molecular studies."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for Duchenne muscular dystrophy, but people with this condition usually have normal early movement milestones and good heart and lung function, which helps tell them apart.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In contrast to patients with Duchenne muscular dystrophy (DMD), our patients with sarcoglycan deficiencies had normal early motor milestones, normal intellect, and good respiratory and cardiac function."
+        }
+      ],
+      "name": "Duchenne muscular dystrophy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Gene therapy is being studied as a way to treat the underlying cause of the condition. In small early trials, a treatment was given to a few people to deliver a working copy of the SGCA gene into their muscles. This showed that the missing protein could be made in the muscle for several months, but more research is needed to see if it works long-term.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Persistent alpha-sarcoglycan gene expression was achieved for 6 months in 2 of 3 LGMD2D subjects."
+        },
+        {
+          "src": "S4",
+          "quote": "Sustained gene expression was seen, but studies over longer time periods without immunotherapy will be required for design of vascular delivery gene therapy trials."
+        }
+      ],
+      "name": "Gene therapy",
+      "use": "To replace the missing SGCA gene in muscle cells",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is passed down in an autosomal recessive way. This means a child needs to inherit two changed copies of the SGCA gene, one from each parent, to have the condition. Parents who carry one changed copy are usually healthy themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it passed down?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What specific changes were found in the SGCA gene?",
+        "How might these changes affect how the condition progresses?",
+        "What regular check-ups will we need?"
+      ]
+    },
+    {
+      "when": "When planning care",
+      "qs": [
+        "What can we do to keep muscles strong and joints flexible?",
+        "Who can help us with school or work adjustments?",
+        "What support is available for the family?"
+      ]
+    },
+    {
+      "when": "When thinking about the future",
+      "qs": [
+        "Are there any clinical trials we could take part in?",
+        "What should we watch out for as the condition changes?",
+        "How can we get genetic advice for other family members?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly why people with the same genetic changes can have very different symptoms and progress at different speeds.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This study demonstrates the vast variation in disease severity seen between patients possessing the same mutation, highlighting the difficulty identifying genotype-phenotype correlations in this condition."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known if gene therapy will be a long-term treatment for this condition, as longer-term studies are needed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Sustained gene expression was seen, but studies over longer time periods without immunotherapy will be required for design of vascular delivery gene therapy trials."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,599 @@
+{
+  "orpha": "566243",
+  "slug": "resistance-to-thyroid-hormone-due-to-a-mutation-in-thyroid-hormone-receptor-beta",
+  "name": "Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
+  "synonyms": [
+    "RTHb",
+    "Resistance to thyroid hormone beta",
+    "Resistance to thyroid hormone due to a mutation in TRb"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:566243",
+      "url": "https://www.orpha.net/en/disease/detail/566243",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Awad 2026: Lingual thyroid and resistance to thyroid hormone beta due to a novel THRB c.1312 C > T mutation in a child: diagnostic pitfalls and management",
+      "url": "https://doi.org/10.1007/s12020-026-04685-6",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Pappa 2021: Resistance to Thyroid Hormone Beta: A Focused Review",
+      "url": "https://doi.org/10.3389/fendo.2021.656551",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Pappa 2018: Human Genetics of Thyroid Hormone Receptor Beta: Resistance to Thyroid Hormone Beta (RTHβ)",
+      "url": "https://doi.org/10.1007/978-1-4939-7902-8_18",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Yang 2026: A case of resistance to thyroid hormone beta and literature review: Case report",
+      "url": "https://doi.org/10.1097/md.0000000000048504",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Van 2026: Cardiovascular, bone and educational outcomes in resistance to thyroid hormone beta: a Belgian retrospective cohort study",
+      "url": "https://doi.org/10.1530/etj-26-0294",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Resistance to thyroid hormone beta is a condition in which the body's tissues do not respond normally to thyroid hormones. Changes in the THRB gene cause it. Symptoms can include a swollen thyroid gland and a fast heartbeat.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Resistance to thyroid hormone (RTH) is a clinical syndrome defined by impaired sensitivity to thyroid hormone (TH) and its more common form is caused by mutations in the thyroid hormone receptor beta (THRB) gene, termed RTHβ."
+      },
+      {
+        "src": "S1",
+        "quote": "Goiter: Very frequent (99-80%). Tachycardia: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Resistance to thyroid hormone beta (RTHβ) is a genetic disorder where tissues are less responsive to thyroid hormones, even though blood levels of these hormones are high. The condition is typically caused by changes in the THRB gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Resistance to thyroid hormone (RTH) is a clinical syndrome defined by impaired sensitivity to thyroid hormone (TH) and its more common form is caused by mutations in the thyroid hormone receptor beta (THRB) gene, termed RTHβ."
+        },
+        {
+          "src": "S4",
+          "quote": "Resistance to thyroid hormone beta (RTHβ) is a syndrome characterized by reduced responsiveness of peripheral tissues to thyroid hormone (TH). Affected individuals have consistently high TH levels and non-suppressed thyrotropin in the absence of acute illness, drugs, or alterations in TH binding proteins."
+        }
+      ]
+    },
+    {
+      "text": "The hallmark of RTHβ is high levels of thyroid hormones in the blood alongside a thyroid-stimulating hormone (TSH) level that is not suppressed. People with the condition maintain a nearly euthyroid state, meaning their overall metabolic state is close to normal despite the high hormone levels.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The distinctive biochemical feature of RTHβ is high serum free iodothyronine levels (principally free T 4 ) with normal or high TSH concentration."
+        },
+        {
+          "src": "S3",
+          "quote": "Individuals with RTHβ maintain a nearly euthyroid state compensated by the high TH level in concert with the tissue expression level of the mutant receptor."
+        }
+      ]
+    },
+    {
+      "text": "Because different parts of the body use different types of thyroid hormone receptors, symptoms can vary widely. Some tissues may show signs of too much thyroid hormone, such as a fast heartbeat, while others may show signs of too little, such as a swollen thyroid gland (goiter). This variability means that treatment is tailored to the specific symptoms of each individual.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As a result, management is tailored to the specific symptoms of TH excess or deprivation encountered in the affected individual as currently there is no available therapy to fully correct the TRβ defect."
+        },
+        {
+          "src": "S3",
+          "quote": "Thus, features of TH deficiency and excess may co-exist, producing sinus tachycardia in the heart expressing mainly the WT TRα and goiter by TSH stimulation, as the pituitary expresses mainly TRβ including the mutant form."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be challenging, particularly when RTHβ occurs alongside other thyroid conditions like an ectopic thyroid gland. Persistent high TSH levels despite clinical euthyroidism on levothyroxine should prompt a re-evaluation for RTHβ.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This case highlights the diagnostic delay that may occur when RTHβ coexists with congenital hypothyroidism due to ectopic thyroid, and underscores that persistent unexplained TSH elevation despite clinical euthyroidism on levothyroxine should prompt reassessment for RTHβ even when an alternative diagnosis is established."
+        },
+        {
+          "src": "S3",
+          "quote": "The diagnosis of RTHβ becomes quite challenging in the presence of concomitant thyroid pathology, a subject addressed in greater detail below."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no cure for RTHβ. Management focuses on controlling symptoms, such as using medication to reduce the size of a goiter. In some cases, a strategy of giving a high dose of thyroid hormone every other day has been used to shrink the thyroid gland without causing side effects of too much hormone.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "No specific therapy to fully correct the TRβ defect is currently available."
+        },
+        {
+          "src": "S3",
+          "quote": "An approach of administering supraphysiologic doses of T 3 every other day (250 µg in the case of TRβ R243Q) was successful in drastically reducing goiter size in a young patient without inducing thyrotoxic symptoms, as serum T 3 rapidly declined reaching levels lower than baseline before the ingestion of the next L-T 3 dose."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, United States: 1-9 / 100 000. Prevalence at birth, Japan: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The inheritance of RTHβ is typically autosomal dominant."
+        }
+      ],
+      "value": "Typically autosomal dominant"
+    },
+    {
+      "text": "Most common symptom in children",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Learning difficulties were the most frequently reported problem in children (60%)."
+        }
+      ],
+      "value": "Learning difficulties (60%)"
+    },
+    {
+      "text": "Common adult symptom",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Among adults, common symptoms included palpitations (55%), anxiety or nervousness (40%) and goitre (35%)."
+        }
+      ],
+      "value": "Palpitations (55%)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The faulty receptor makes the body's tissues less sensitive to thyroid hormones.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Resistance to thyroid hormone beta (RTHβ) is a syndrome characterized by reduced responsiveness of peripheral tissues to thyroid hormone (TH)."
+        }
+      ]
+    },
+    {
+      "text": "This results in high levels of thyroid hormones in the blood and a TSH level that is not suppressed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Affected individuals have consistently high TH levels and non-suppressed thyrotropin in the absence of acute illness, drugs, or alterations in TH binding proteins."
+        }
+      ]
+    },
+    {
+      "text": "Different tissues respond differently to the high hormone levels, leading to a mix of symptoms like a fast heartbeat or a swollen thyroid.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Thus, features of TH deficiency and excess may co-exist, producing sinus tachycardia in the heart expressing mainly the WT TRα and goiter by TSH stimulation, as the pituitary expresses mainly TRβ including the mutant form."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The precise incidence of the condition is unknown because most neonatal screening programs are based on TSH.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As most neonatal screening programs are based on TSH measured in dry blood spots, the precise incidence of RTHβ is unknown."
+        }
+      ],
+      "age": "Birth",
+      "title": "Neonatal screening"
+    },
+    {
+      "text": "In childhood, learning difficulties are the most frequently reported problem, affecting 60% of children in a Belgian cohort study.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Learning difficulties were the most frequently reported problem in children (60%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Learning difficulties"
+    },
+    {
+      "text": "In adulthood, common symptoms include palpitations, anxiety, and a swollen thyroid gland (goiter). Cardiovascular issues like atrial fibrillation and high blood pressure are also common.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Among adults, common symptoms included palpitations (55%), anxiety or nervousness (40%) and goitre (35%)."
+        },
+        {
+          "src": "S7",
+          "quote": "Cardiovascular comorbidities were common, including atrial fibrillation (35%), hypertension (33%) and cerebrovascular events (8%)."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Cardiovascular and thyroid symptoms"
+    }
+  ],
+  "body": [
+    {
+      "text": "The thyroid gland can become enlarged (goiter).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Goiter is frequently observed in individuals with RTHβ but is usually of little consequence."
+        }
+      ],
+      "part": "Thyroid gland",
+      "name": "Goiter"
+    },
+    {
+      "text": "The heart may beat faster (tachycardia). Cardiovascular comorbidities are common, including atrial fibrillation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Thus, features of TH deficiency and excess may co-exist, producing sinus tachycardia in the heart expressing mainly the WT TRα and goiter by TSH stimulation, as the pituitary expresses mainly TRβ including the mutant form."
+        },
+        {
+          "src": "S7",
+          "quote": "Cardiovascular comorbidities were common, including atrial fibrillation (35%), hypertension (33%) and cerebrovascular events (8%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Tachycardia and atrial fibrillation"
+    },
+    {
+      "text": "The brain and nervous system can be affected, leading to learning difficulties and attention deficit hyperactivity disorder (ADHD).",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Learning difficulties were the most frequently reported problem in children (60%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Attention deficit hyperactivity disorder: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Learning difficulties and ADHD"
+    },
+    {
+      "text": "The bones can be affected, with some people developing osteopenia (low bone density) or osteoporosis (brittle bones).",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Bone densitometry revealed osteopenia and osteoporosis in 75 and 17% of screened adults, respectively."
+        }
+      ],
+      "part": "Bones",
+      "name": "Osteopenia and osteoporosis"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is based on blood tests showing high levels of thyroid hormones with a TSH level that is not suppressed. Genetic testing can confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The distinctive biochemical feature of RTHβ is high serum free iodothyronine levels (principally free T 4 ) with normal or high TSH concentration."
+        },
+        {
+          "src": "S6",
+          "quote": "Based on the patient's history, physical examination, imaging studies, and genetic testing, the diagnosis of resistance to thyroid hormone was definitively established."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed or misdiagnosed, especially when it occurs alongside other thyroid problems like an ectopic thyroid gland.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This case highlights the diagnostic delay that may occur when RTHβ coexists with congenital hypothyroidism due to ectopic thyroid, and underscores that persistent unexplained TSH elevation despite clinical euthyroidism on levothyroxine should prompt reassessment for RTHβ even when an alternative diagnosis is established."
+        },
+        {
+          "src": "S6",
+          "quote": "Resistance to thyroid hormone (RTH) syndrome is an uncommon disorder of thyroid function that is frequently misdiagnosed or overlooked clinically."
+        }
+      ]
+    },
+    {
+      "text": "Testing family members can be helpful.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Thus, testing of first-degree relatives is helpful and cost effective."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "RTHβ can be mistaken for a TSH-secreting pituitary adenoma (TSH-oma), a type of tumor in the pituitary gland.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "After excluding assay interference as a cause of discrepant thyroid function tests, the principal other condition to be considered in the differential diagnosis of RTHβ is TSH secreting pituitary adenoma (TSH-oma), particularly in the absence of family history."
+        }
+      ],
+      "name": "TSH-secreting pituitary adenoma (TSH-oma)"
+    },
+    {
+      "text": "It can also be confused with familial dysalbuminemic hyperthyroxinemia (FDH), a condition that causes high levels of thyroid hormones in the blood without causing hyperthyroidism.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Conditions that increase the serum iodothyronine levels in the absence of thyrotoxicosis must be considered, including familial dysalbuminemic hyperthyroxinemia (FDH)."
+        }
+      ],
+      "name": "Familial dysalbuminemic hyperthyroxinemia (FDH)"
+    },
+    {
+      "text": "When RTHβ occurs with an ectopic thyroid gland, it can be mistaken for congenital hypothyroidism. This can lead to a delay in the correct diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This case highlights the diagnostic delay that may occur when RTHβ coexists with congenital hypothyroidism due to ectopic thyroid, and underscores that persistent unexplained TSH elevation despite clinical euthyroidism on levothyroxine should prompt reassessment for RTHβ even when an alternative diagnosis is established."
+        }
+      ],
+      "name": "Congenital hypothyroidism"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Levothyroxine is a thyroid hormone medication. It can be used to maintain normal thyroid hormone levels, especially when RTHβ occurs with other thyroid conditions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Levothyroxine maintained free thyroxine within the upper reference range and clinical euthyroidism; however, biochemical control as judged by TSH was persistently suboptimal."
+        }
+      ],
+      "name": "Levothyroxine",
+      "use": "To maintain normal thyroid hormone levels",
+      "watch": "May not fully control TSH levels",
+      "standing": "In use"
+    },
+    {
+      "text": "3,3,5-triiodothyroacetic acid (Triac) is a thyroid hormone analogue. It can be used to suppress TSH and reduce symptoms like a fast heartbeat and goiter.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Alternative options to consider include 3,3,5-triiodothyroacetic acid (Triac), a thyroid hormone analogue with thyromimetic effects on pituitary and liver tissue that may be used to suppress TSH, combination of levothyroxine with beta-blocker to alleviate tachycardia along with calcium and vitamin D supplementation to prevent bone loss acceleration."
+        },
+        {
+          "src": "S3",
+          "quote": "Triac therapy has been used in few RTHβ cases and was found beneficial in partially alleviating thyrotoxic symptoms including tachycardia, excessive perspiration, attention deficit disorders, as well as goiter."
+        }
+      ],
+      "name": "3,3,5-triiodothyroacetic acid (Triac)",
+      "use": "To suppress TSH and reduce symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Beta-blockers can be used to help with a fast heartbeat (tachycardia).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Alternative options to consider include 3,3,5-triiodothyroacetic acid (Triac), a thyroid hormone analogue with thyromimetic effects on pituitary and liver tissue that may be used to suppress TSH, combination of levothyroxine with beta-blocker to alleviate tachycardia along with calcium and vitamin D supplementation to prevent bone loss acceleration."
+        }
+      ],
+      "name": "Beta-blockers",
+      "use": "To alleviate tachycardia",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Calcium and vitamin D supplements can be used to prevent bone loss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Alternative options to consider include 3,3,5-triiodothyroacetic acid (Triac), a thyroid hormone analogue with thyromimetic effects on pituitary and liver tissue that may be used to suppress TSH, combination of levothyroxine with beta-blocker to alleviate tachycardia along with calcium and vitamin D supplementation to prevent bone loss acceleration."
+        }
+      ],
+      "name": "Calcium and vitamin D",
+      "use": "To prevent bone loss",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery can be used to remove a goiter, but it is often not effective because the goiter tends to grow back.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, in the occasion of larger symptomatic goiter, a surgical approach is usually ineffective, as goiter tends to re-occur."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To remove a goiter",
+      "watch": "Goiter tends to grow back",
+      "standing": "In use"
+    },
+    {
+      "text": "Radioactive iodine can be used to prevent disease recurrence. It leads to a lifelong need for levothyroxine.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In these cases, thyroidectomy and radioactive iodine ablation to prevent disease recurrence result in lifelong levothyroxine replacement therapy, and in RTHβ persistently high serum TSH."
+        }
+      ],
+      "name": "Radioactive iodine",
+      "use": "To prevent disease recurrence",
+      "watch": "Leads to lifelong need for levothyroxine",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "RTHβ is usually passed down in a family in an autosomal dominant way. This means a change in just one copy of the THRB gene can cause the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The inheritance of RTHβ is typically autosomal dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Testing first-degree relatives can be helpful.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Thus, testing of first-degree relatives is helpful and cost effective."
+        }
+      ],
+      "q": "Should family members be tested?"
+    },
+    {
+      "text": "Women with RTHβ have a higher rate of early miscarriages than women without the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, a significantly higher rate of early miscarriages was observed in women with RTHβ compared to spouses of males with RTHβ or unaffected first-degree relatives independent of maternal age and parity."
+        }
+      ],
+      "q": "What are the risks during pregnancy?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Learning difficulties are common in children with RTHβ.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Learning difficulties were the most frequently reported problem in children (60%)."
+        }
+      ],
+      "title": "Education"
+    },
+    {
+      "text": "Anxiety and nervousness are common symptoms in adults.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Among adults, common symptoms included palpitations (55%), anxiety or nervousness (40%) and goitre (35%)."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Cardiovascular issues like atrial fibrillation and high blood pressure are common in adults.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Cardiovascular comorbidities were common, including atrial fibrillation (35%), hypertension (33%) and cerebrovascular events (8%)."
+        }
+      ],
+      "title": "Cardiovascular health"
+    },
+    {
+      "text": "Women with RTHβ have a higher rate of early miscarriages. Their babies may have lower birth weights if they are not affected by the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, a significantly higher rate of early miscarriages was observed in women with RTHβ compared to spouses of males with RTHβ or unaffected first-degree relatives independent of maternal age and parity."
+        },
+        {
+          "src": "S3",
+          "quote": "In addition, unaffected newborns of mothers with RTHβ had significantly lower birth weight and suppressed TSH at birth compared to offspring of unaffected mothers, arguing that they were exposed in a hypercatabolic intrauterine environment of high TH concentration, whereas infants with RTHβ were protected from the toxic effect of TH excess."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the association between RTHβ and autoimmune thyroid disease due to high TSH levels?",
+      "a": {
+        "text": "One study suggests that high TSH levels in RTHβ may stimulate the immune system. This could lead to autoimmune thyroid disease.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "A proposed pathophysiologic mechanism by the group of Gavin et al. invoked chronic stimulation of intrathyroidal lymphocytes by elevated TSH in RTHβ leading to pro-inflammatory cytokine production and thyrocyte destruction."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another study found that the prevalence of autoimmune thyroid disease was not influenced by the type of THRB mutation. This argues against high TSH being the cause.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Yet, in the study of Barkoff et al., the prevalence of AITD by age group was not influenced by the TRβ genotype which argues against high TSH being the cause of AITD."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific change in the THRB gene, and how might it affect my symptoms?",
+        "How will this condition be monitored over time?",
+        "Are there any specific tests I should have to check for other health problems?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the goals of my treatment, and how will we know if it is working?",
+        "What side effects should I watch for, and what should I do if I experience them?",
+        "How often will I need to have my thyroid hormone levels checked?"
+      ]
+    },
+    {
+      "when": "For family planning",
+      "qs": [
+        "What are the risks to my pregnancy and my baby if I have RTHβ?",
+        "Should my family members be tested for the condition?",
+        "Are there any genetic counseling services available to help us understand the inheritance pattern?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact number of people with RTHβ is unknown. This is because most newborn screening tests check TSH, which may not find the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As most neonatal screening programs are based on TSH measured in dry blood spots, the precise incidence of RTHβ is unknown."
+        }
+      ]
+    },
+    {
+      "text": "It is not fully understood how the epigenetic effect of RTHβ is passed on across generations.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although the exact mechanism of this transgenerational epigenetic inheritance is not fully characterized, it is thought to involve possible modulation of the imprinted deiodinase 3 gene that regulates local TH availability at a tissue specific level."
+        }
+      ]
+    },
+    {
+      "text": "It remains unclear whether prolonged exposure to high thyroid hormone levels could have similar implications in adult life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It remains unclear whether prolonged exposure to high TH levels could have similar implications in adult life."
+        }
+      ]
+    }
+  ]
+}

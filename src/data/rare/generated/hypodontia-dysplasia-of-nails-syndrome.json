@@ -1,0 +1,468 @@
+{
+  "orpha": "2228",
+  "slug": "hypodontia-dysplasia-of-nails-syndrome",
+  "name": "Hypodontia-dysplasia of nails syndrome",
+  "synonyms": [
+    "Hypodontia-nail dysgenesis syndrome",
+    "Tooth and nail syndrome",
+    "Witkop syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2228",
+      "url": "https://www.orpha.net/en/disease/detail/2228",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Subramaniam 2008: Witkop's tooth and nail syndrome: a multifaceted approach to dental management",
+      "url": "https://doi.org/10.4103/0970-4388.40317",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Wicomb 2004: Dental implications of Tooth-Nail dysplasia (Witkop syndrome): a report of an affected family and an approach to dental management",
+      "url": "https://doi.org/10.17796/jcpd.28.2.p273r7k4tp561285",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Najmuddin 2020: Autosomal dominant mutation of MSX1 gene causing tooth and nail syndrome",
+      "url": "https://doi.org/10.11604/pamj.2020.36.229.23019",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Hypodontia-dysplasia of nails syndrome is a rare inherited condition that affects the development of teeth and nails. It is caused by a change in the MSX1 gene and is passed from parent to child. People with this condition often have missing teeth and brittle nails, which may improve as they get older.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Hypodontia-dysplasia of nails syndrome. ORPHA:2228. Also called: Hypodontia-nail dysgenesis syndrome; Tooth and nail syndrome; Witkop syndrome."
+      },
+      {
+        "src": "S1",
+        "quote": "Genes: MSX1."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      },
+      {
+        "src": "S2",
+        "quote": "Witkop's tooth and nail syndrome is a rare autosomal dominant disorder of ectodermal dysplasia characterized by hypodontia and nail dysplasia."
+      },
+      {
+        "src": "S4",
+        "quote": "Tooth and Nail Syndrome or Nail Dysplasias with Hypodontiaor Witkop´s Syndrome is an autosomal dominant condition present at birth and improves by age."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hypodontia-dysplasia of nails syndrome, also known as Witkop syndrome, is a rare autosomal dominant condition classified as an ectodermal dysplasia. It is caused by mutations in the MSX1 gene, which plays a significant role in tooth formation. The condition is characterized by the failure of development and eruption of teeth, along with nail dysplasia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Witkop's tooth and nail syndrome is a rare autosomal dominant disorder of ectodermal dysplasia characterized by hypodontia and nail dysplasia. Mutations in MSX-1 have been shown to be associated with this syndrome. There is failure of development and eruption of the dentition."
+        },
+        {
+          "src": "S4",
+          "quote": "The gene MSX1 is responsible for tooth and nail syndrome, which was recognized in 2001. This gene is identified as significant in tooth formation and due to the mutation of an inoperative protein results in Witkop´s tooth and nail syndrome."
+        }
+      ]
+    },
+    {
+      "text": "Teeth problems are very common in this condition. Many people have fewer teeth than usual, teeth that come in late, or teeth that are pointed or narrow. The teeth most often missing are the upper front teeth, the upper pointed teeth, and the second back teeth. The number of missing teeth can be small, or it can be very large.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypodontia: Very frequent (99-80%). Delayed eruption of teeth: Very frequent (99-80%). Conical tooth: Very frequent (99-80%)."
+        },
+        {
+          "src": "S4",
+          "quote": "The most common teeth missing are maxillary incisors, canines, and second molars which was noted in both of our cases. The severity of hypodontia differed in the available literature from a few missing teeth to extreme hypodontia."
+        }
+      ]
+    },
+    {
+      "text": "Nail involvement is also very frequent, affecting both fingernails and toenails. Nails may be spoon-shaped (koilonychia), brittle, and slow-growing. The nail deformities tend to improve with age. Toenails are often affected more severely than fingernails.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal fingernail morphology: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoplastic toenails: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fragile nails: Very frequent (99-80%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Nails exhibit koilonychia (spoon-shaped), onychorrhexis (easily breakable), and they are generally slow-growing. These defects are usually alleviated with age affecting toenails more severely than fingernails."
+        }
+      ]
+    },
+    {
+      "text": "Unlike other forms of ectodermal dysplasia, this condition does not involve the sweat glands or hair in a significant way. The condition is equally likely to affect males and females. Early diagnosis is essential to manage the functional, aesthetic, and psychological impacts.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is very rare, and the incidence is reported to be 1-2: 10000, equally affecting both male and female."
+        },
+        {
+          "src": "S4",
+          "quote": "It is a type of Ectodermal dysplasia without hairs and sweat gland involvement."
+        },
+        {
+          "src": "S4",
+          "quote": "An early diagnosis is essential to avoid future functional, aesthetic, and psychological problems."
+        }
+      ]
+    },
+    {
+      "text": "Management requires a multidisciplinary approach, primarily focusing on dental care. This may include prosthetic replacement with removable, implant-supported, or combined options, depending on the severity of the missing teeth. Genetic counseling is also important.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The treatment of the affected individuals involves an interdisciplinary approach with prosthetic replacement, including removable, mixed implant-supported, or combination of these options. It depends on the severity of the disease."
+        },
+        {
+          "src": "S3",
+          "quote": "Diagnostic differentiation from other conditions in this category is necessary for effective dental management and genetic counseling."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Frequency of missing teeth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypodontia: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (99-80%)"
+    },
+    {
+      "text": "Frequency of nail abnormalities",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal fingernail morphology: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (99-80%)"
+    },
+    {
+      "text": "Incidence",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is very rare, and the incidence is reported to be 1-2: 10000, equally affecting both male and female."
+        }
+      ],
+      "value": "1-2: 10000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the MSX1 gene, which is important for tooth development, causes the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The gene MSX1 is responsible for tooth and nail syndrome, which was recognized in 2001. This gene is identified as significant in tooth formation and due to the mutation of an inoperative protein results in Witkop´s tooth and nail syndrome."
+        }
+      ]
+    },
+    {
+      "text": "This change affects the development of the teeth, leading to some or many permanent teeth not forming or not coming through.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is failure of development and eruption of the dentition."
+        }
+      ]
+    },
+    {
+      "text": "The teeth that do form may have an unusual shape, such as being cone-shaped or having narrow crowns.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Tooth shape may vary; the most common forms are conical and narrow crowns."
+        }
+      ]
+    },
+    {
+      "text": "The same genetic change also affects the nails, causing them to be brittle, slow-growing, and often with a spoon shape.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Nails exhibit koilonychia (spoon-shaped), onychorrhexis (easily breakable), and they are generally slow-growing."
+        }
+      ]
+    },
+    {
+      "text": "The nail problems are usually more noticeable in childhood and tend to get better as the person gets older.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "These defects are usually alleviated with age affecting toenails more severely than fingernails."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, the condition is present.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Tooth and Nail Syndrome or Nail Dysplasias with Hypodontiaor Witkop´s Syndrome is an autosomal dominant condition present at birth and improves by age."
+        }
+      ],
+      "age": "Birth",
+      "title": "Present at birth"
+    },
+    {
+      "text": "Nail problems are often more severe in childhood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The nail involvement is more severe in childhood."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Nails more affected in childhood"
+    },
+    {
+      "text": "During the teenage years, the missing teeth can have a significant impact on a person's physical and psychological well-being.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The inborn missing teeth can gravely impair the patient's bodily and psychologically, mainly during teenage."
+        }
+      ],
+      "age": "Teenage",
+      "title": "Psychological impact"
+    },
+    {
+      "text": "As people get older, the nail problems often improve and may not be obvious in adulthood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Affected people also show nail deformity, which is worse in childhood and gets better over the age, which may not be evident in adulthood"
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Nails improve"
+    }
+  ],
+  "body": [
+    {
+      "text": "In the two cases described, the most commonly missing teeth were the upper front teeth, canines, and second molars.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most common teeth missing are maxillary incisors, canines, and second molars which was noted in both of our cases."
+        }
+      ],
+      "part": "Teeth",
+      "name": "Teeth"
+    },
+    {
+      "text": "Both fingernails and toenails can be affected. They may be brittle, slow-growing, and spoon-shaped. The toenails are often more severely affected than the fingernails.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Nails exhibit koilonychia (spoon-shaped), onychorrhexis (easily breakable), and they are generally slow-growing. These defects are usually alleviated with age affecting toenails more severely than fingernails."
+        }
+      ],
+      "part": "Nails",
+      "name": "Nails"
+    },
+    {
+      "text": "While the condition is a type of ectodermal dysplasia, it does not typically involve the hair or sweat glands in a significant way.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is a type of Ectodermal dysplasia without hairs and sweat gland involvement."
+        }
+      ],
+      "part": "Hair",
+      "name": "Hair"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition can be suspected based on nail abnormalities. A strong suspicion is raised if one or more toenails or fingernails are absent.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It can be identified after the birth and gives a strong suspicion if one or more toe or fingernails are absent."
+        }
+      ]
+    },
+    {
+      "text": "Radiological investigations, such as a panoramic radiograph, can confirm the absence of permanent tooth buds in the jaws.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Investigation: panoramic radiograph confirmed the clinical data, showed periapical infection with right maxillary anterior teeth, generalised absence of permanent tooth bud in both maxillary and mandibular arch was shocking."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test can be done to confirm the diagnosis by looking for a mutation in the MSX1 gene, which is located on chromosome 4p16.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A genetic evaluation can be carried out to validate the diagnosis which was done in both of our cases including their parents and the results confirmed the mutation at MSX1 gene located on chromosome 4p16."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition is different from the hypohidrotic form of ectodermal dysplasia because it does not involve the sweat glands and hair.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This condition differs from hypohidrotic form of Ectodermal dysplasia as there is no involvement of sweat glands and hairs."
+        }
+      ],
+      "name": "Hypohidrotic ectodermal dysplasia"
+    },
+    {
+      "text": "This is another type of tooth and nail syndrome, but it has a different pattern of inheritance.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There are two types of tooth and nail syndrome (Witkop syndrome and Fried syndrome), which differ in the pattern of inheritance."
+        }
+      ],
+      "name": "Fried tooth and nail syndrome"
+    },
+    {
+      "text": "This condition also involves missing teeth, but it is a different type of ectodermal dysplasia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In mesoectodermal dysplasia the symptoms are anodontia and hypodontia."
+        }
+      ],
+      "name": "Mesoectodermal dysplasia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Prosthetic replacement is a main part of the treatment. This can involve removable dentures, implants, or a combination of both, depending on how many teeth are missing.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The treatment of the affected individuals involves an interdisciplinary approach with prosthetic replacement, including removable, mixed implant-supported, or combination of these options. It depends on the severity of the disease."
+        }
+      ],
+      "name": "Prosthetic replacement",
+      "use": "To replace missing teeth",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern. This means that a person with the condition has one copy of the changed gene, which is usually passed down from a parent who also has the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is brought about by a single duplicate of a responsible gene that is most often taken from a parent who is affected as well by the disease."
+        }
+      ],
+      "q": "How is the condition passed down in the family?"
+    },
+    {
+      "text": "Because it is autosomal dominant, a child of a person with the condition may inherit the changed gene and have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "What is the chance of my child having the condition?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The missing teeth can have a significant impact on a person's physical and psychological well-being, especially during the teenage years.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The inborn missing teeth can gravely impair the patient's bodily and psychologically, mainly during teenage."
+        }
+      ],
+      "title": "Psychological impact"
+    },
+    {
+      "text": "The nail problems are usually more severe in childhood but tend to improve as the person gets older, and may not be obvious in adulthood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Affected people also show nail deformity, which is worse in childhood and gets better over the age, which may not be evident in adulthood"
+        }
+      ],
+      "title": "Nail improvement"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "Can we have a genetic test to look for the MSX1 gene change?",
+        "What will the treatment plan look like for my child's teeth?"
+      ]
+    },
+    {
+      "when": "Discussing treatment",
+      "qs": [
+        "What are the options for replacing the missing teeth?",
+        "When is the best time to start dental treatment?",
+        "How will we look after the teeth that are present?"
+      ]
+    },
+    {
+      "when": "Thinking about the future",
+      "qs": [
+        "What can we expect for my child's nails as they get older?",
+        "How can we support my child's emotional well-being?",
+        "What should we watch out for as my child grows up?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact point prevalence of the condition worldwide is not known.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

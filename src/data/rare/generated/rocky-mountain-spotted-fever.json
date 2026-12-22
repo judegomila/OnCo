@@ -1,0 +1,643 @@
+{
+  "orpha": "83311",
+  "slug": "rocky-mountain-spotted-fever",
+  "name": "Rocky Mountain spotted fever",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:83311",
+      "url": "https://www.orpha.net/en/disease/detail/83311",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Biggs 2016: Diagnosis and Management of Tickborne Rickettsial Diseases: Rocky Mountain Spotted Fever and Other Spotted Fever Group Rickettsioses, Ehrlichioses, and Anaplasmosis - United States",
+      "url": "https://doi.org/10.15585/mmwr.rr6502a1",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Gottlieb 2018: The Evaluation and Management of Rocky Mountain Spotted Fever in the Emergency Department: a Review of the Literature",
+      "url": "https://doi.org/10.1016/j.jemermed.2018.02.043",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Linnemann 1978: The clinical presentations of Rocky Mountain spotted fever. Comments on recognition and management based on a study of 63 patients",
+      "url": "https://doi.org/10.1177/000992287801700901",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Álvarez-Hernández 2017: Rocky Mountain spotted fever in Mexico: past, present, and future",
+      "url": "https://doi.org/10.1016/s1473-3099(17)30173-1",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Zazueta 2021: Rocky Mountain Spotted Fever in a Large Metropolitan Center, Mexico-United States Border, 2009-2019",
+      "url": "https://doi.org/10.3201/eid2706.191662",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Drexler 2017: Fatal Rocky Mountain Spotted Fever along the United States-Mexico Border, 2013-2016",
+      "url": "https://doi.org/10.3201/eid2310.170309",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Jay 2020: Clinical characteristics of Rocky Mountain spotted fever in the United States: A literature review",
+      "url": "https://doi.org/10.4103/0972-9062.310863",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Kjemtrup 2022: A forty-year review of Rocky Mountain spotted fever cases in California shows clinical and epidemiologic changes",
+      "url": "https://doi.org/10.1371/journal.pntd.0010738",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Álvarez-Hernández 2024: Rocky Mountain Spotted Fever in Mexico: A Call to Action",
+      "url": "https://doi.org/10.4269/ajtmh.24-0265",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Stallings 2001: Rocky Mountain spotted fever and pregnancy: a case report and review of the literature",
+      "url": "https://doi.org/10.1097/00006254-200101000-00023",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Licona-Enriquez 2017: Rocky Mountain Spotted Fever and Pregnancy: Four Cases from Sonora, Mexico",
+      "url": "https://doi.org/10.4269/ajtmh.16-0917",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Herbert 1982: Rocky Mountain spotted fever in pregnancy: differential diagnosis and treatment",
+      "url": "https://doi.org/10.1097/00007611-198209000-00008",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Roggli 1985: Pulmonary pathology of Rocky Mountain spotted fever (RMSF) in children",
+      "url": "https://doi.org/10.3109/15513818509025902",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "FDA label: DOXYCYCLINE",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=003dd45b-1e86-4261-8bf8-f572414b59a6",
+      "kind": "label"
+    },
+    "S24": {
+      "label": "FDA label: Tetracycline Hydrochloride",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00acf413-c5d2-4a54-9d0d-56266cbc9edc",
+      "kind": "label"
+    },
+    "S25": {
+      "label": "FDA label: Minocycline",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00bf1ab3-dd22-439d-85fb-966dbb76c900",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Rocky Mountain spotted fever is a serious bacterial infection spread by tick bites. It causes fever, headache, and sometimes a rash, and can damage blood vessels and organs if not treated quickly.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Rocky Mountain spotted fever (RMSF), a life-threatening and rapidly progressing tickborne disease, is caused by infection with the bacterium Rickettsia rickettsii ."
+      },
+      {
+        "src": "S10",
+        "quote": "Onset of infection is characterized by nonspecific signs and symptoms that include fever, headache, and muscle pain."
+      },
+      {
+        "src": "S4",
+        "quote": "Symptoms can include fever, headache, photophobia, malaise, myalgias, and a petechial rash that begins on the wrists and ankles and spreads to the trunk."
+      },
+      {
+        "src": "S10",
+        "quote": "Progressing damage to the vascular endothelium can result in organ failure, cutaneous necrosis, and death."
+      },
+      {
+        "src": "S10",
+        "quote": "RMSF is frequently fatal for persons who do not receive appropriate therapy with a tetracycline-class drug during the first 5 days of illness"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Rocky Mountain spotted fever (RMSF) is a tickborne zoonosis caused by the bacterium Rickettsia rickettsii. It is transmitted to humans through the bite of infected hard ticks, including the American dog tick, Rocky Mountain wood tick, and the brown dog tick. The disease is found throughout the Americas.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Rocky Mountain spotted fever, a tick-borne zoonosis caused by Rickettsia rickettsii, is among the most lethal of all infectious diseases in the Americas."
+        },
+        {
+          "src": "S12",
+          "quote": "Known tick-vector species of RMSF in the US include the Rocky Mountain wood tick ( Dermacentor andersoni ) and the American dog tick ( D . variabilis)."
+        },
+        {
+          "src": "S14",
+          "quote": "The pathogen can be transmitted to human beings through the bite of infected hard ticks of the genera Rhipicephalus , Dermacentor , Amblyomma , and Haemaphysalis ."
+        },
+        {
+          "src": "S9",
+          "quote": "Rocky Mountain spotted fever (RMSF), a severe and potentially deadly tickborne disease caused by Rickettsia rickettsii bacteria , occurs throughout the Americas."
+        },
+        {
+          "src": "S12",
+          "quote": "The brown dog tick ( Rhipicephalus sanguineus ) has been identified as an effective RMSF vector in the US."
+        }
+      ]
+    },
+    {
+      "text": "Early diagnosis is challenging because initial symptoms are nonspecific and can mimic other illnesses. The classic triad of fever, headache, and rash is not always present, and a rash may be absent in up to 15% of patients. Delayed diagnosis can be fatal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early signs and symptoms of these illnesses are nonspecific or mimic other illnesses, which can make diagnosis challenging."
+        },
+        {
+          "src": "S4",
+          "quote": "Rash may not occur in ≤15% of patients, and the classic triad of fever, headache, and rash is also not definitive."
+        },
+        {
+          "src": "S4",
+          "quote": "Delayed diagnosis can be fatal."
+        }
+      ]
+    },
+    {
+      "text": "Doxycycline is the treatment of choice for suspected RMSF in adults, children, and pregnant patients. Guidelines emphasize that early empiric therapy, started before confirmatory test results are available, can prevent severe disease and death. Treatment should not be delayed while waiting for a rash to appear or for laboratory confirmation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "recognize that doxycycline is the treatment of choice for suspected tickborne rickettsial diseases in adults and children"
+        },
+        {
+          "src": "S4",
+          "quote": "Doxycycline is the treatment of choice in adults, children, and pregnant patients."
+        },
+        {
+          "src": "S2",
+          "quote": "understand that early empiric antibacterial therapy can prevent severe disease and death"
+        },
+        {
+          "src": "S10",
+          "quote": "Doxycycline should be initiated immediately whenever a rickettsial disease, including RMSF, is suspected and should never be delayed while awaiting the appearance of a rash or confirmatory laboratory result."
+        }
+      ]
+    },
+    {
+      "text": "In endemic areas, particularly in northern Mexico and the US-Mexico border region, RMSF has become a significant public health concern. Outbreaks are often associated with high populations of free-roaming dogs infested with brown dog ticks. The disease disproportionately affects vulnerable populations, including children and people living in poverty.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Cases of disease occur primarily in impoverished neighborhoods, where the presence of large populations of stray dogs infested with infected brown dog ticks greatly increase the human risk for exposure to the pathogen"
+        },
+        {
+          "src": "S14",
+          "quote": "The national highest incidence and mortality of RMSF occur in this region, resulting in a case-fatality rate that ranges annually between 10% and 50%, primarily affecting vulnerable groups such as children, elderly adults, and persons living in poverty."
+        },
+        {
+          "src": "S14",
+          "quote": "Nowhere is this more evident than in northern Mexico, primarily along the United States-Mexican border, where extremely high rates of morbidity and mortality disproportionately impact vulnerable populations such as children, older adults, migrants, and people living in poverty."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Cause",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "RMSF occurs through transmission of Rickettsia rickettsii by an infected tick."
+        }
+      ],
+      "value": "Bacterial infection"
+    },
+    {
+      "text": "Transmission",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The brown dog tick ( Rhipicephalus sanguineus ) has been identified as an effective RMSF vector in the US."
+        }
+      ],
+      "value": "Tick bite"
+    },
+    {
+      "text": "Treatment",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "recognize that doxycycline is the treatment of choice for suspected tickborne rickettsial diseases in adults and children"
+        }
+      ],
+      "value": "Doxycycline"
+    },
+    {
+      "text": "Severity",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "RMSF is frequently fatal for persons who do not receive appropriate therapy with a tetracycline-class drug during the first 5 days of illness"
+        }
+      ],
+      "value": "Potentially fatal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "An infected tick bites a person and passes the bacterium Rickettsia rickettsii into the blood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "RMSF occurs through transmission of Rickettsia rickettsii by an infected tick."
+        },
+        {
+          "src": "S14",
+          "quote": "The pathogen can be transmitted to human beings through the bite of infected hard ticks of the genera Rhipicephalus , Dermacentor , Amblyomma , and Haemaphysalis ."
+        }
+      ]
+    },
+    {
+      "text": "The body reacts with a fever and inflammation, causing symptoms like headache, muscle pain, and sometimes a rash.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Symptoms can include fever, headache, photophobia, malaise, myalgias, and a petechial rash that begins on the wrists and ankles and spreads to the trunk."
+        },
+        {
+          "src": "S10",
+          "quote": "A skin punch biopsy specimen obtained from a rash lesion on the lower abdomen ≈2 weeks after illness onset revealed spotted fever group Rickettsia (SFGR) antigens in the endothelial cells of inflamed small blood vessels in the dermis."
+        }
+      ]
+    },
+    {
+      "text": "If the infection is not treated with antibiotics, the damage to blood vessels can lead to organ failure and death.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "RMSF is frequently fatal for persons who do not receive appropriate therapy with a tetracycline-class drug during the first 5 days of illness"
+        },
+        {
+          "src": "S10",
+          "quote": "Progressing damage to the vascular endothelium can result in organ failure, cutaneous necrosis, and death."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Rocky Mountain spotted fever can start at any age. It can affect children and adults.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "General"
+    },
+    {
+      "text": "In Mexico, children and adolescents make up a large portion of cases and deaths, with extremely high rates in northern Mexico.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The majority of confirmed cases of RMSF in Mexico involved children and adolescents, with almost half of the incidence and mortality occurring in this group."
+        },
+        {
+          "src": "S14",
+          "quote": "Nowhere is this more evident than in northern Mexico, primarily along the United States-Mexican border, where extremely high rates of morbidity and mortality disproportionately impact vulnerable populations such as children, older adults, migrants, and people living in poverty."
+        }
+      ],
+      "age": "Children and adolescents",
+      "title": "Higher risk in outbreaks"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin may develop a rash, often starting on the wrists and ankles. In severe cases, the skin on the hands and feet can become dark and die (necrosis).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "a petechial rash that begins on the wrists and ankles and spreads to the trunk"
+        },
+        {
+          "src": "S10",
+          "quote": "Respiratory failure and cutaneous necrosis of the extremities were common end-stage manifestations of this severe disease."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The brain and nervous system can be affected, leading to confusion, seizures, or changes in mental status.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Seizures 32 (4.22) 30 (8.80) 2 (0.48) <0.001"
+        },
+        {
+          "src": "S12",
+          "quote": "neurologic-related symptoms (9–39%) such as altered mental status, weakness, lethargy, and photophobia"
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "The lungs can be involved, causing breathing difficulties or fluid in the lungs, even if the person does not have many coughing symptoms.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Although pulmonary disease is not always clinically apparent in children with RMSF, involvement of the pulmonary microcirculation is a frequent event in fatal cases and may contribute to the development of non-cardiogenic pulmonary edema."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "The liver and kidneys can be damaged, leading to abnormal blood test results and, in severe cases, organ failure.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Laboratory evaluation may demonstrate hyponatremia, anemia, thrombocytopenia, abnormal liver enzymes, and elevated coagulation tests."
+        },
+        {
+          "src": "S10",
+          "quote": "Progressing damage to the vascular endothelium can result in organ failure, cutaneous necrosis, and death."
+        },
+        {
+          "src": "S10",
+          "quote": "He subsequently sought care at an emergency department in Nogales, Arizona, USA, where he was found to have fever; hypotension; hepatomegaly; splenomegaly; thrombocytopenia; and elevated levels of creatinine, hepatic transaminases, and bilirubin."
+        },
+        {
+          "src": "S10",
+          "quote": "Admitting documents at the tertiary care facility noted acute kidney and liver failure."
+        }
+      ],
+      "part": "Liver and kidneys",
+      "name": "Liver and kidneys"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors often make the diagnosis from the signs and symptoms. They look for a history of a tick bite or time in an area where the disease is common. They also look for fever and a rash. Early signs are not specific to this disease. This can mean the illness is missed or mistaken for something else.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A clinical diagnosis should be based on the history of tick exposure and the presence of fever and the typical exanthem."
+        },
+        {
+          "src": "S2",
+          "quote": "Early signs and symptoms of these illnesses are nonspecific or mimic other illnesses, which can make diagnosis challenging."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests for antibodies (serology) are commonly used but can be negative in the first week of illness. A four-fold rise in antibody levels between two blood samples taken weeks apart is needed for confirmation in many cases.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Because IgG titers are reflective of the host immune response to R. rickettsii , these titers are not expected to be elevated in the first several days of illness, when most patients seek medical attention."
+        },
+        {
+          "src": "S12",
+          "quote": "a confirmed rmsf case was defined as a case-patient reporting compatible illness (measured or reported fever plus one of the following: chills, sweats, headache muscle pain, joint pain, eye pain, gastrointestinal involvement, rash, cough, or hypotension) and confirmatory laboratory results of a four-fold titer change (complement fixation or immunofluorescent antibody [ifa] test [igg]), dna detecti"
+        },
+        {
+          "src": "S12",
+          "quote": "Among confirmed cases, median time between first and second sera samples was 21 days, range 8 to 30 days."
+        }
+      ]
+    },
+    {
+      "text": "Polymerase chain reaction (PCR) tests can detect the bacterium's DNA in blood or a skin biopsy. These tests are more specific but may be negative early in the illness and are not always available.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Various studies indicate that the clinical sensitivities of molecular assays are low early in the illness, but increase as the disease progresses and the patient becomes severely ill."
+        },
+        {
+          "src": "S12",
+          "quote": "Molecular tests such as species-specific real-time PCR of rash biopsies can provide more specific and rapid results for confirmation and have been shown to be a valuable tool for identifying specific Rickettsia spp. such as Rickettsia 364D from eschars of Pacific Coast tick fever in California."
+        },
+        {
+          "src": "S12",
+          "quote": "However, these diagnostic tests are currently limited in availability through CDPH, CDC, and some public health laboratories."
+        },
+        {
+          "src": "S9",
+          "quote": "Confirmed cases include those in patients with a serum IgG titer > 64 to R. rickettsii antigens, determined by an indirect immunofluorescence antibody (IFA) assay on serum samples, and those for whom PCR evaluation of a whole blood specimen demonstrates DNA of a spotted fever group Rickettsia (SFGR)."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, the diagnosis is only made after death, through testing of tissue samples at autopsy.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "1 (3%) confirmed case (Case 1 above) was serologically negative but post-mortem tissues were positive by PCR, sequencing, and immunohistochemical staining."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Rocky Mountain spotted fever can be hard to tell apart from other serious infections and non-infections. These include measles, leptospirosis, thrombotic thrombocytopenic purpura, and meningococcemia. This is especially true in the early stages.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "RMSF can be difficult to distinguish from various other life-threatening infectious and noninfectious conditions, including measles, leptospirosis, thrombotic thrombocytopenic purpura, and meningococcemia, particularly during the early stages of disease."
+        }
+      ],
+      "name": "Other febrile illnesses"
+    },
+    {
+      "text": "In places where mosquito-borne viruses are common, it can be hard to tell Rocky Mountain spotted fever apart from Zika, dengue, or chikungunya virus infections. These can have similar early signs, including fever, muscle pain, joint pain, and rash.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Differentiation becomes even more challenging in light of recent epidemics of arboviral infections such as those caused by Zika, dengue, and chikungunya viruses, which can have similar signs and symptoms early in illness, including fever, myalgia, arthralgia, and rash."
+        }
+      ],
+      "name": "Mosquito-borne viruses"
+    },
+    {
+      "text": "In pregnant women, the early signs of Rocky Mountain spotted fever may be mistaken for normal changes in pregnancy.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Early clinical manifestations may be mistaken for normal pregnancy changes."
+        }
+      ],
+      "name": "Pregnancy-related conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Doxycycline is the recommended antibiotic for treating suspected Rocky Mountain spotted fever in adults and children. It is also the treatment of choice for pregnant patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "recognize that doxycycline is the treatment of choice for suspected tickborne rickettsial diseases in adults and children"
+        },
+        {
+          "src": "S4",
+          "quote": "Doxycycline is the treatment of choice in adults, children, and pregnant patients."
+        },
+        {
+          "src": "S23",
+          "quote": "Doxycycline is indicated for the treatment of the following infections: Rocky Mountain spotted fever"
+        }
+      ],
+      "name": "Doxycycline",
+      "use": "First-line treatment for RMSF",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Tetracycline is indicated for the treatment of Rocky Mountain spotted fever.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Infections caused by rickettsia including Rocky Mountain spotted fever, typhus group infections, Q fever, rickettsialpox."
+        },
+        {
+          "src": "S24",
+          "quote": "Tetracycline is indicated in the treatment of infections caused by susceptible strains of the designated organisms in the conditions listed below:"
+        }
+      ],
+      "name": "Tetracycline",
+      "use": "Treatment for Rocky Mountain spotted fever",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Minocycline is indicated for the treatment of Rocky Mountain spotted fever.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Minocycline hydrochloride capsules are indicated in the treatment of the following infections due to susceptible strains of the designated microorganisms: Rocky Mountain spotted fever, typhus fever and the typhus group, Q fever, rickettsialpox and tick fevers caused by rickettsiae."
+        }
+      ],
+      "name": "Minocycline",
+      "use": "Treatment for Rocky Mountain spotted fever",
+      "watch": "",
+      "standing": "Approved"
+    }
+  ],
+  "family": [
+    {
+      "text": "Rocky Mountain spotted fever is not inherited. It is an infection caused by a bacterium that is spread through the bite of an infected tick. There is no genetic risk to family members, but they may be at risk if they are exposed to the same ticks.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S4",
+          "quote": "RMSF occurs through transmission of Rickettsia rickettsii by an infected tick."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some people who recover from Rocky Mountain spotted fever may have long-term health problems. In one group, 24 people (16%) reported chronic problems. These included speech difficulties in 7 people (5%) and balance issues, called ataxia, in 5 people (3%).",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Twenty-four (16%) reported chronic sequelae, including speech impairment (7, 5%) and ataxia (5, 3%)."
+        }
+      ],
+      "title": "Long-term effects"
+    },
+    {
+      "text": "Pregnant women can get Rocky Mountain spotted fever. The infection has not been shown to pass from mother to baby before birth in humans. However, it can be serious for the mother. In one report, three patients in their first trimester had miscarriages.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Vertical transmission of RMSF has not been documented in humans."
+        },
+        {
+          "src": "S18",
+          "quote": "Three of the patients in their first trimester of pregnancy suffered spontaneous abortions."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the best antibiotic for pregnant women with RMSF?",
+      "a": {
+        "text": "Older guidelines recommend chloramphenicol as the treatment of choice for pregnant women.",
+        "evidence": [
+          {
+            "src": "S17",
+            "quote": "Although doxycycline is the recommended therapy for children and nonpregnant women, chloramphenicol remains the recommended therapy for women during pregnancy."
+          }
+        ]
+      },
+      "b": {
+        "text": "Guidelines state that doxycycline is the treatment of choice for pregnant patients.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Doxycycline is the treatment of choice in adults, children, and pregnant patients."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first visit",
+      "qs": [
+        "Could my symptoms be Rocky Mountain spotted fever?",
+        "Do I need to start antibiotics right away, even if tests are not back yet?",
+        "What signs should I watch for that mean I need to go to the hospital?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How long will I need to take the antibiotic?",
+        "What side effects should I look out for from the medication?",
+        "When will I know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "After recovery",
+      "qs": [
+        "Do I need any follow-up tests to check my organs?",
+        "What are the chances of having long-term problems?",
+        "How can I protect my family and pets from ticks?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known how long a potential vaccine would provide protection.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Despite these findings, the duration of protection conferred by the WCA vaccine is still unclear."
+        },
+        {
+          "src": "S14",
+          "quote": "Overall, it was noted that potentially effective human and canine vaccine candidates exist in experimental phases."
+        }
+      ]
+    },
+    {
+      "text": "The exact role of many wild animals as reservoirs for the bacterium is not fully understood.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Research should include not only small rodents but also medium-sized mammals that are regionally endemic across the country, because little is known at the national level about their role as reservoirs and/or amplifying hosts of different species of Rickettsia ."
+        }
+      ]
+    }
+  ]
+}

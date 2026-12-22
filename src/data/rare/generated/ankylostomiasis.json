@@ -1,0 +1,540 @@
+{
+  "orpha": "78",
+  "slug": "ankylostomiasis",
+  "name": "Ankylostomiasis",
+  "synonyms": [
+    "Ancylostomiasis",
+    "Hookworm infection"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:78",
+      "url": "https://www.orpha.net/en/disease/detail/78",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Loukas 2016: Hookworm infection",
+      "url": "https://doi.org/10.1038/nrdp.2016.88",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Anisuzzaman, 2020: Schistosomiasis and hookworm infection in humans: Disease burden, pathobiology and anthelmintic vaccines",
+      "url": "https://doi.org/10.1016/j.parint.2020.102051",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Stracke 2020: Zoonotic Ancylostomiasis: An Update of a Continually Neglected Zoonosis",
+      "url": "https://doi.org/10.4269/ajtmh.20-0060",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Chapman 2021: Experimental human hookworm infection: a narrative historical review",
+      "url": "https://doi.org/10.1371/journal.pntd.0009908",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Haldeman 2020: Human hookworm infection: Is effective control possible? A review of hookworm control efforts and future directions",
+      "url": "https://doi.org/10.1016/j.actatropica.2019.105214",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Ness 2020: Maternal Hookworm Infection and Its Effects on Maternal Health: A Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.4269/ajtmh.20-0503",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Umbrello 2021: Hookworm infection in infants: a case report and review of literature",
+      "url": "https://doi.org/10.1186/s13052-021-00981-1",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Tan 2017: Hookworm Infection Caused Acute Intestinal Bleeding Diagnosed by Capsule: A Case Report and Literature Review",
+      "url": "https://doi.org/10.3347/kjp.2017.55.4.417",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Loukas 2005: Vaccination with recombinant aspartic hemoglobinase reduces parasite load and blood loss after hookworm infection in dogs",
+      "url": "https://doi.org/10.1371/journal.pmed.0020295",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Ankylostomiasis is a parasitic infection of the small intestine caused by soil-transmitted hookworms, which feed on blood and can lead to iron deficiency anaemia. It affects people of all ages, with children and women of childbearing age at higher risk of complications.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Hookworms are soil-transmitted nematode parasites that can reside for many years in the small intestine of their human hosts; Necator americanus is the predominant infecting species. Adult worms feed on the blood of a host and can cause iron deficiency anaemia, especially in high-risk populations (children and women of childbearing age)."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: All ages."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hookworm disease is caused by roundworm parasites found in soil. The main type that infects people is Necator americanus. Ancylostoma ceylanicum is a common hookworm in dogs in Asia. It is the second most common hookworm found in humans in Southeast Asia and the Pacific. Adult worms live in the small intestine. They feed on the host's blood. This causes long-term iron deficiency anaemia. This is especially common in children and women of childbearing age.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hookworms are soil-transmitted nematode parasites that can reside for many years in the small intestine of their human hosts; Necator americanus is the predominant infecting species. Adult worms feed on the blood of a host and can cause iron deficiency anaemia, especially in high-risk populations (children and women of childbearing age)."
+        },
+        {
+          "src": "S4",
+          "quote": "The expanded use of molecular diagnostic assays for differentiating hookworm species infections during STH surveys has now implicated A. ceylanicum , a predominant hookworm of dogs in Asia, as the second most common hookworm species infecting humans in Southeast Asia and the Pacific."
+        }
+      ]
+    },
+    {
+      "text": "The global burden of hookworm infection is substantial, with estimates ranging from 406 to 480 million infections worldwide. The disease is responsible for over 4 million disability-adjusted life years lost annually and has a significant economic impact exceeding US$100 billion globally. Infection prevalence typically rises with age, reaching a plateau in young adults.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hookworm infections are classified as the most impactful of the human soil-transmitted helminth (STH) infections, causing a disease burden of ∼4 million disability-adjusted life years, with a global prevalence of 406-480 million infections."
+        },
+        {
+          "src": "S5",
+          "quote": "Globally, an estimated 450 million people have chronic hookworm infection, which results in an estimated 2.1 million disability-adjusted life years lost and accounts for over US$100 billion in global economic losses."
+        },
+        {
+          "src": "S9",
+          "quote": "Infection prevalence typically rises with increasing age and reaches a plateau in young adults, indeed evidence from China and Southeast Asia shows that the highest prevalence is found among middle-aged subjects."
+        }
+      ]
+    },
+    {
+      "text": "Treatment with anthelmintic drugs is available and widely used, but efficacy varies and the drugs do not prevent reinfection. Control strategies focus on improving water quality, sanitation, and hygiene, with mass deworming programs targeting school-aged and preschool-aged children in endemic countries. A human hookworm vaccine is under development through public-private partnerships, with very few candidates reaching clinical trials.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although anthelmintic drugs are available and widely used, their efficacy varies and the drugs do not prevent reinfection. Thus, other control strategies aimed at improving water quality, sanitation and hygiene are needed. In addition, efforts are underway to develop a human hookworm vaccine through public-private partnerships."
+        },
+        {
+          "src": "S6",
+          "quote": "Since 2001, control of the STHs has been attempted via single-dose mass deworming of at-risk school-aged and preschool-aged children within STH-endemic countries, with the goal of morbidity reduction."
+        },
+        {
+          "src": "S3",
+          "quote": "Despite tremendous efforts, very few anthelmintic vaccine candidates such as Na-GST-1, Na-APR-1 and Na-ASP-2 against HW, and Sm28GST/Sh28GST, Sm-p80, Sm14 and Sm-TSP-1/SmTSP-2 against schistosomiasis reached up to the clinical trials."
+        }
+      ]
+    },
+    {
+      "text": "Pregnancy is a particularly vulnerable time for hookworm infection. This is because it affects both the mother's and the unborn baby's health. Pregnant women with hookworm infection were more likely to have anaemia. In newborns and infants, the exact way infection happens is still unclear. For babies who show symptoms before 5 to 8 weeks of age, vertical transmission should be considered.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Pregnancy is an especially vulnerable time for hookworm infection because of its effect on both maternal and subsequently fetal health."
+        },
+        {
+          "src": "S7",
+          "quote": "Pregnant women with hookworm infection were more likely to have anemia (combined odds ratio [cOR] 2.55 [2.20, 2.96], P P < 0.001)."
+        },
+        {
+          "src": "S9",
+          "quote": "In newborns and infants, the exact mechanism of infection still remains unclear. For those subjects who become symptomatic before the age of 5–8 weeks, a vertical transmission should be considered."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Global prevalence",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hookworm infections are classified as the most impactful of the human soil-transmitted helminth (STH) infections, causing a disease burden of ∼4 million disability-adjusted life years, with a global prevalence of 406-480 million infections."
+        }
+      ],
+      "value": "406-480 million infections worldwide"
+    },
+    {
+      "text": "Disability-adjusted life years lost annually",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Almost 500 million people in developing tropical countries are infected, and simulation models estimate that hookworm infection is responsible for >4 million disability-adjusted life years lost annually."
+        }
+      ],
+      "value": ">4 million DALYs"
+    },
+    {
+      "text": "Economic impact",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Globally, an estimated 450 million people have chronic hookworm infection, which results in an estimated 2.1 million disability-adjusted life years lost and accounts for over US$100 billion in global economic losses."
+        }
+      ],
+      "value": "Over US$100 billion in global economic losses"
+    },
+    {
+      "text": "Pregnancy risk",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Pregnant women with hookworm infection were more likely to have anemia (combined odds ratio [cOR] 2.55 [2.20, 2.96], P P < 0.001)."
+        }
+      ],
+      "value": "2.55 times higher odds of anaemia in pregnant women"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Hookworms propagate infection by penetrating skin.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In 1896, a serendipitous laboratory accident led to the understanding that hookworms propagate infection by penetrating skin, a theory that was then confirmed with the first experimental human infection, reported in 1901."
+        }
+      ]
+    },
+    {
+      "text": "The Wakana syndrome describes a dry, irritable cough linked to the worms entering the upper airways.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the Wakana syndrome describes a dry irritable cough associated with penetration of upper airways."
+        }
+      ]
+    },
+    {
+      "text": "When adult worms reach the intestine, this is sometimes linked to stomach and gut symptoms such as upper stomach discomfort, nausea, wind, and feeling full early.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Arrival of adult worms in the intestine is, in some cases, associated with gastrointestinal symptoms such as epigastric discomfort, nausea, flatulence, and early satiety."
+        }
+      ]
+    },
+    {
+      "text": "Adult worms attach to the intestinal lining and feed on blood, causing chronic blood loss.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "To feed on erythrocytes, adult hookworms damage the small intestinal mucosa, causing mucosal haemorrhage."
+        }
+      ]
+    },
+    {
+      "text": "Adult worms feed on the host's blood and can cause iron deficiency anaemia, especially in high-risk groups (children and women of childbearing age).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Adult worms feed on the blood of a host and can cause iron deficiency anaemia, especially in high-risk populations (children and women of childbearing age)."
+        }
+      ]
+    }
+  ],
+  "ages": [],
+  "body": [
+    {
+      "text": "A pruritic (itchy) rash, known as ground itch, occurs at the site of larval penetration.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ground itch is the pruritic dermal reaction produced on dermal penetration by hookworm larvae"
+        }
+      ],
+      "part": "Skin",
+      "name": "Ground itch"
+    },
+    {
+      "text": "A dry, irritable cough (Wakana syndrome) can occur as larvae penetrate the upper airways.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the Wakana syndrome describes a dry irritable cough associated with penetration of upper airways."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Wakana syndrome"
+    },
+    {
+      "text": "When adult worms reach the intestine, this is sometimes linked to stomach and gut symptoms such as upper stomach discomfort, nausea, wind, and feeling full early. Hookworm infections are rare causes of sudden stomach and gut bleeding.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Arrival of adult worms in the intestine is, in some cases, associated with gastrointestinal symptoms such as epigastric discomfort, nausea, flatulence, and early satiety."
+        },
+        {
+          "src": "S10",
+          "quote": "Hookworm infections are rare causes of acute gastrointestinal bleeding."
+        }
+      ],
+      "part": "Intestines",
+      "name": "Gastrointestinal symptoms and bleeding"
+    },
+    {
+      "text": "Adult worms feed on the host's blood and can cause iron deficiency anaemia, especially in high-risk groups (children and women of childbearing age).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Adult worms feed on the blood of a host and can cause iron deficiency anaemia, especially in high-risk populations (children and women of childbearing age)."
+        }
+      ],
+      "part": "Blood",
+      "name": "Iron deficiency anaemia"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Stool examination for hookworm eggs is the traditional diagnostic method, but the eggs of different hookworm species are indistinguishable under a microscope.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Ova/larvae detection in stools is diagnostic, but the correct nematode identification may be challenging. In fact, microscopical diagnosis is influenced by the type of organism, its life cycle and the amount of egg or larval shedding. Furthermore, the eggs of A. duodenale and N. americanus are indistinguishable at the microscopic observation."
+        }
+      ]
+    },
+    {
+      "text": "Molecular tests, such as real-time PCR, can tell hookworm species apart and are more accurate than looking under a microscope.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Molecular methods can overcome these potential obstacles. In particular, RT-PCR provides an increased detection rate and a significantly higher specificity, enabling the distinction between the different species, which is helpful also to choose the appropriate therapy, considering the potential variation in the response to chemotherapeutic intervention."
+        }
+      ]
+    },
+    {
+      "text": "Sometimes an unexplained rise in eosinophils may be a major clue, usually in mild infection cases.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Sometimes unexplained eosinophilia may be a major clue usually in mild infection cases."
+        }
+      ]
+    },
+    {
+      "text": "Capsule endoscopy may offer a better way to diagnose intestinal hookworm infections.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Capsule endoscopy may offer a better means of diagnosis for intestinal hookworm infections."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Albendazole is a benzimidazole worm-killing drug used to treat hookworm infection. A single 400 mg dose of albendazole works better than a single 500 mg dose of mebendazole. Three daily doses in a row of either drug improve both cure rates and egg-reduction rates.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The 2 most commonly used drugs for treatment are mebendazole and albendazole, both of which are benzimidazole anthelmintic drugs. The drugs act by inhibiting microtubule polymerization in invertebrates, thereby killing adult worms. A single 400 mg dose of albendazole is more effective than a single 500 mg dose of mebendazole. Three consecutive daily doses of either drug improve both cure and egg reduction rates."
+        }
+      ],
+      "name": "Albendazole",
+      "use": "Treatment of hookworm infection",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Mebendazole is a benzimidazole worm-killing drug used to treat hookworm infection. Worldwide, benzimidazole drugs are recommended for individual treatment using different protocols: albendazole 400 mg as a single dose, or mebendazole 500 mg as a single dose, or mebendazole 100 mg twice a day for 3 days.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The 2 most commonly used drugs for treatment are mebendazole and albendazole, both of which are benzimidazole anthelmintic drugs."
+        },
+        {
+          "src": "S9",
+          "quote": "Globally, the use of benzimidazoles with different protocols (albendazole 400 mg single dose, or mebendazole 500 mg single dose, or mebendazole 100 mg twice daily for 3 days) is recommended for individual treatment, although more doses of albendazole may be needed to control the infection."
+        }
+      ],
+      "name": "Mebendazole",
+      "use": "Treatment of hookworm infection",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Despite much effort, very few hookworm vaccine candidates have reached clinical trials. Examples include Na-GST-1, Na-APR-1 and Na-ASP-2. Vaccinating dogs with a lab-made Ac-APR-1 protein caused antibody and cell responses. After being exposed to A. caninum larvae, vaccinated dogs had significantly fewer hookworms. They also had lower egg counts in their faeces than control dogs. Most importantly, the vaccinated dogs were protected from blood loss. Most did not develop anaemia, the main serious result of hookworm disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite tremendous efforts, very few anthelmintic vaccine candidates such as Na-GST-1, Na-APR-1 and Na-ASP-2 against HW, and Sm28GST/Sh28GST, Sm-p80, Sm14 and Sm-TSP-1/SmTSP-2 against schistosomiasis reached up to the clinical trials."
+        },
+        {
+          "src": "S16",
+          "quote": "We show that vaccination of dogs with recombinant Ac-APR-1 induced antibody and cellular responses and resulted in significantly reduced hookworm burdens (p = 0.056) and fecal egg counts (p = 0.018) in vaccinated dogs compared to control dogs after challenge with infective larvae of A. caninum. Most importantly, vaccinated dogs were protected against blood loss (p = 0.049) and most did not develop anemia, the major pathologic sequela of hookworm disease."
+        }
+      ],
+      "name": "Hookworm vaccines (Na-GST-1, Na-APR-1, Na-ASP-2)",
+      "use": "Prevention of hookworm infection (under development)",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Hookworm infection is not passed from parent to child. Although rare, larvae can be passed from mother to child through breastfeeding or through the placenta.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S9",
+          "quote": "Although infrequent, vertical transmission of larvae can occur through breastfeeding and transplacentally."
+        }
+      ],
+      "q": "Is hookworm infection inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The resulting long-term iron-deficiency anaemia can cause stunted growth and cognitive problems in children.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The resultant chronic iron deficiency anemia can lead to stunted growth and cognitive deficits in children, reduced work capacity in adults, and a variety of pregnancy complications."
+        }
+      ],
+      "title": "School and learning"
+    },
+    {
+      "text": "The resultant chronic iron deficiency anemia can lead to reduced work capacity in adults.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The resultant chronic iron deficiency anemia can lead to stunted growth and cognitive deficits in children, reduced work capacity in adults, and a variety of pregnancy complications."
+        }
+      ],
+      "title": "Work"
+    },
+    {
+      "text": "Pregnancy is a particularly vulnerable time for hookworm infection because it affects both the mother's and then the baby's health. Even with current advice to treat worms in pregnant women, heavy hookworm infection, co-infection with malaria, and later anaemia still persist.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Pregnancy is an especially vulnerable time for hookworm infection because of its effect on both maternal and subsequently fetal health."
+        },
+        {
+          "src": "S7",
+          "quote": "Despite current deworming recommendations in pregnant women, heavy hookworm burden, coinfection with malaria, and subsequent anemia persist."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the global prevalence of hookworm infection?",
+      "a": {
+        "text": "Some sources estimate 406-480 million infections worldwide.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Hookworm infections are classified as the most impactful of the human soil-transmitted helminth (STH) infections, causing a disease burden of ∼4 million disability-adjusted life years, with a global prevalence of 406-480 million infections."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources estimate around 450 million or 472 million infections.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Globally, an estimated 450 million people have chronic hookworm infection, which results in an estimated 2.1 million disability-adjusted life years lost and accounts for over US$100 billion in global economic losses."
+          },
+          {
+            "src": "S9",
+            "quote": "Overall, almost 472 million people in developing rural countries are infected."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the annual disability-adjusted life year (DALY) burden of hookworm infection?",
+      "a": {
+        "text": "Some sources say hookworm causes more than 4 million disability-adjusted life years lost each year.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Almost 500 million people in developing tropical countries are infected, and simulation models estimate that hookworm infection is responsible for >4 million disability-adjusted life years lost annually."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources give lower figures, such as 2.1 million or 845 thousand disability-adjusted life years lost.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Globally, an estimated 450 million people have chronic hookworm infection, which results in an estimated 2.1 million disability-adjusted life years lost and accounts for over US$100 billion in global economic losses."
+          },
+          {
+            "src": "S3",
+            "quote": "HW is estimated to cause 65,000 deaths annually, accounts for 845 thousand DALYs as well as to cause 6-35.3% loss in productivity."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm hookworm infection and distinguish between species?",
+        "Could my symptoms be caused by something else, such as cutaneous larva migrans?",
+        "How sensitive is stool examination for detecting hookworm eggs?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Which anthelmintic drug is most appropriate for my case, and how many doses will I need?",
+        "What side effects should I watch for during treatment?",
+        "How will we know if the treatment has been successful?"
+      ]
+    },
+    {
+      "when": "Prevention and follow-up",
+      "qs": [
+        "What steps can I take to prevent reinfection, such as wearing shoes or improving sanitation?",
+        "How often should I be retested after treatment?",
+        "Are there any vaccines or new treatments being developed that I should know about?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "In newborns and infants, the exact way infection happens is still unclear.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In newborns and infants, the exact mechanism of infection still remains unclear."
+        }
+      ]
+    },
+    {
+      "text": "There is a paucity of data on the impact of the zoonotic hookworm species Ancylostoma ceylanicum on human health at a population level.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Despite this, with the exception of sporadic case reports, there is a paucity of data available on the impact of this emerging zoonosis on human health at a population level."
+        }
+      ]
+    },
+    {
+      "text": "Whether interruption of soil-transmitted helminth transmission can be achieved apart from significant economic growth remains unanswered.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Whether interruption of STH transmission can be achieved apart from significant economic growth remains unanswered, but likely the implementation of intensive, integrated control programs will be necessary to achieve that goal."
+        }
+      ]
+    },
+    {
+      "text": "The best clinical management of hookworm infection in young infants is not yet defined, and further studies are needed.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Currently, no guidelines are available for the treatment and the follow-up of young infants. Despite the potential benefit of a treatment, further studies are needed to define the best clinical management of these cases."
+        }
+      ]
+    }
+  ]
+}

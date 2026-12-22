@@ -1,0 +1,429 @@
+{
+  "orpha": "719939",
+  "slug": "central-conducting-lymphatic-anomaly",
+  "name": "Central conducting lymphatic anomaly",
+  "synonyms": [
+    "CCLA"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:719939",
+      "url": "https://www.orpha.net/en/disease/detail/719939",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Amore 2021: Chylous cyst-venous shunt for the management of central conducting lymphatic anomaly",
+      "url": "https://doi.org/10.1016/j.jvscit.2021.02.005",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Garlisi 2024: Central conducting lymphatic anomaly: from bench to bedside",
+      "url": "https://doi.org/10.1172/jci172839",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Liu 2022: Genetics etiologies and genotype phenotype correlations in a cohort of individuals with central conducting lymphatic anomaly",
+      "url": "https://doi.org/10.1038/s41431-022-01123-9",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "NCT02399527: Lymphatic Anomalies Registry for the Assessment of Outcome Data",
+      "url": "https://clinicaltrials.gov/study/NCT02399527",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Central conducting lymphatic anomaly (CCLA) is a complex disorder of the body's central lymphatic channels, such as the thoracic duct. It causes these vessels to become dilated, tortuous, or leaky, leading to a build-up of lymph fluid in the chest, abdomen, or other areas. It can appear at any age, from infancy to adulthood.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Central conducting lymphatic anomaly (CCLA) is a complex lymphatic anomaly characterized by abnormalities of the central lymphatics and may present with nonimmune fetal hydrops, chylothorax, chylous ascites, or lymphedema."
+      },
+      {
+        "src": "S3",
+        "quote": "CCLA is one of the most heterogeneous types of CLA, as it encompasses any anomaly or dysfunction affecting the central lymphatic channels (thoracic duct and/or the cisterna chyli), which may become dilated, tortuous, or leaky."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Diagnosis of CCLA has historically been difficult due to the lack of concrete diagnostic criteria and limited availability of central lymphatic imaging. However, recent advances in imaging, such as dynamic contrast magnetic resonance lymphangiography (DCMRL), and in genomics, such as deep sequencing and the use of cell-free DNA, have significantly improved the ability to diagnose the condition and identify its underlying genetic causes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CCLA lacks concrete diagnostic criteria, and there is limited availability of central lymphatic imaging, which leaves some affected individuals with a symptomatic diagnosis (e.g., chylous ascites)."
+        },
+        {
+          "src": "S3",
+          "quote": "recent advances in imaging, such as dynamic contrast magnetic resonance lymphangiography, and in genomics, such as deep sequencing and utilization of cell-free DNA, have improved diagnosis and refined both genotype and phenotype."
+        }
+      ]
+    },
+    {
+      "text": "The genetics of CCLA are complex and not fully established. It can be caused by germline or somatic pathogenic variants. Mosaic and germline RASopathies, which involve the upregulation of the RAS/MAPK signaling pathway, are the most common genetic causes. Other identified genes include PIEZO1, FOXC2, EPHB4, MDFIC, JAG1, PIK3CA, GBA, and GBE1. Chromosomal disorders, such as Down syndrome (Trisomy 21) and 22q11.2 deletion syndrome, have also been linked to CCLA.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mosaic and germline RASopathies due to pathogenic variants that result in upregulation of the RAS/MAPK signaling pathway are the most common causes of CCLA (, , –)."
+        },
+        {
+          "src": "S3",
+          "quote": "Other single-gene causes that have been described include PIEZO1 , FOXC2 , EPHB4 , MDFIC , JAG1 , PIK3CA , GBA , and GBE1 (, , –)."
+        },
+        {
+          "src": "S3",
+          "quote": "The most common is Down syndrome, caused by the presence of an additional chromosome 21. 22q11.2 deletion syndrome, previously known as velocardiofacial syndrome, has been identified in individuals with CCLA."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "What it affects",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CCLA is classified by the International Society for the Study of Vascular Anomalies as a channel-type lymphatic malformation, consisting of a complicated lymphatic malformation that affects the paraxial lymphatic system, including the thoracic duct, cisterna chyli, and lumbar trunks and their tributaries."
+        }
+      ],
+      "value": "Central lymphatic channels"
+    },
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        }
+      ],
+      "value": "Any age"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Mosaic and germline RASopathies due to pathogenic variants that result in upregulation of the RAS/MAPK signaling pathway are the most common causes of CCLA (, , –)."
+        }
+      ],
+      "value": "Often RASopathies"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "CCLA covers any problem with the main lymph channels, such as the thoracic duct or the cisterna chyli. These channels may become widened, twisted, or leaky.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CCLA is one of the most heterogeneous types of CLA, as it encompasses any anomaly or dysfunction affecting the central lymphatic channels (thoracic duct and/or the cisterna chyli), which may become dilated, tortuous, or leaky."
+        }
+      ]
+    },
+    {
+      "text": "The central lymphatic channels, such as the thoracic duct, become dilated, twisted, or leaky.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CCLA is one of the most heterogeneous types of CLA, as it encompasses any anomaly or dysfunction affecting the central lymphatic channels (thoracic duct and/or the cisterna chyli), which may become dilated, tortuous, or leaky."
+        }
+      ]
+    },
+    {
+      "text": "This leads to abnormal drainage of lymphatic fluid and reflux (backflow).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This group of complex lymphatic malformations with unclarified etiology results in abnormal function and structure of the involved lymphatic vessels, manifesting as lymphangiectasia, abnormal drainage of lymphatic fluid, lymphatic reflux, and effusion accumulation."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Complex lymphatic anomalies can start in infancy. In some babies, it may show up as nonimmune fetal hydrops, which is fluid around the body before birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        },
+        {
+          "src": "S3",
+          "quote": "Individuals affected by CCLA may present with nonimmune fetal hydrops, pleural effusions, ascites, anasarca, protein-losing enteropathy, plastic bronchitis, pulmonary lymphatic perfusion, and even lymphedema (, , –)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early signs"
+    },
+    {
+      "text": "CCLA can also start or be found in adulthood. In adults, it may cause complex symptoms such as chylous cysts, which are fluid-filled sacs, or fistulas, which are abnormal channels.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        },
+        {
+          "src": "S2",
+          "quote": "We present the case of a 45-year-old man who had presented with ubiquitous chylous reflux that manifested as a bilateral inguinal chylous cutaneous fistula and a voluminous right cervical chylous cyst."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Later presentation"
+    }
+  ],
+  "body": [
+    {
+      "text": "Lymph fluid can collect in the abdomen (ascites).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Individuals affected by CCLA may present with nonimmune fetal hydrops, pleural effusions, ascites, anasarca, protein-losing enteropathy, plastic bronchitis, pulmonary lymphatic perfusion, and even lymphedema (, , –)."
+        }
+      ],
+      "part": "Abdomen",
+      "name": "Abdomen"
+    },
+    {
+      "text": "Lymphedema (swelling) can occur, and chylous fistulas (leaks) can appear on the skin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Individuals affected by CCLA may present with nonimmune fetal hydrops, pleural effusions, ascites, anasarca, protein-losing enteropathy, plastic bronchitis, pulmonary lymphatic perfusion, and even lymphedema (, , –)."
+        },
+        {
+          "src": "S2",
+          "quote": "We present the case of a 45-year-old man who had presented with ubiquitous chylous reflux that manifested as a bilateral inguinal chylous cutaneous fistula and a voluminous right cervical chylous cyst."
+        }
+      ],
+      "part": "Limbs and Skin",
+      "name": "Limbs and Skin"
+    },
+    {
+      "text": "In one report of a 45-year-old man, a large chylous cyst formed in the neck.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We present the case of a 45-year-old man who had presented with ubiquitous chylous reflux that manifested as a bilateral inguinal chylous cutaneous fistula and a voluminous right cervical chylous cyst."
+        }
+      ],
+      "part": "Neck",
+      "name": "Neck"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis can be hard because CCLA does not have clear diagnostic rules. Doctors often diagnose it based on symptoms, such as chylous ascites, which is lymph fluid in the belly, and on scans.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CCLA lacks concrete diagnostic criteria, and there is limited availability of central lymphatic imaging, which leaves some affected individuals with a symptomatic diagnosis (e.g., chylous ascites)."
+        }
+      ]
+    },
+    {
+      "text": "Dynamic contrast magnetic resonance lymphangiography (DCMRL) is a key imaging technique that allows for the visualization of central lymphatic flow.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dynamic contrast-enhanced magnetic resonance lymphangiography (DCMRL) is essential for the diagnosis of lymphatic conduction disorders. This allows for dedicated visualization of central lymphatic flow (, –)."
+        }
+      ]
+    },
+    {
+      "text": "Aspiration of fluid collections can help confirm the presence of chyle, which indicates a dysfunction in the lymphatic system.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Aspiration of fluid collections can readily determine whether the fluid is chylous fluid. The presence of chyle indicates dysfunction at the mesenteric or retroperitoneal level or above the cisterna chyli owing to reflux."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "CCLA can be hard to tell apart from GLA because they share many symptoms, such as leakage and reflux of lymph fluid, and fluid build-up. GLA is marked by lymphatic vessels growing into organs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CCLA is difficult to distinguish from other lymphatic conditions owing to the common presenting characteristics and patterns that significantly overlap with those of other related groups such as generalized lymphatic anomaly."
+        },
+        {
+          "src": "S3",
+          "quote": "GLA is characterized by the invasion of lymphatic vessels into organs, such as the spleen, medullary bone, and the surrounding soft tissue due to the abnormal proliferation of LECs."
+        }
+      ],
+      "name": "Generalized lymphatic anomaly (GLA)"
+    },
+    {
+      "text": "This condition, also called vanishing bone disease, involves bone being reabsorbed on its own because lymphatic vessels overgrow. It can be told apart from generalized lymphatic anomaly by its distinct bone changes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "GSD, also known as vanishing bone disease, involves the spontaneous reabsorption of cortical bone due to the hyperproliferation of surrounding lymphatic vessels (–)."
+        },
+        {
+          "src": "S2",
+          "quote": "The imaging patterns of generalized lymphatic anomaly and Gorham-Stout disease have been segregated by their distinctive bone lesions and periosteum features."
+        }
+      ],
+      "name": "Gorham-Stout disease (GSD)"
+    },
+    {
+      "text": "Kaposiform lymphangiomatosis overlaps with generalized lymphatic anomaly in some ways, but it is defined by the unique spindle-shaped shape of the affected lymphatic endothelial cells seen on biopsy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "KLA has some phenotypic overlap with GLA but is defined by the unique spindle-shaped morphology of affected LECs on biopsy (–)."
+        }
+      ],
+      "name": "Kaposiform lymphangiomatosis (KLA)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Sirolimus is an mTOR inhibitor that has been used to treat lymphatic malformations. It has shown good results in some trials, but the evidence for its use in CCLA is not yet enough. In one early trial, three people with CCLA had worsening disease while on treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Medical treatment such as sirolimus (an mTOR [mechanistic target of rapamycin] inhibitor) has been shown in several trials to have good results in the management of lymphatic malformations., , , However, to date, the evidence is not sufficient regarding its application to treat CCLAs."
+        },
+        {
+          "src": "S3",
+          "quote": "The initial trial included only three participants with CCLA, who all had progressive disease while on treatment."
+        }
+      ],
+      "name": "Sirolimus",
+      "use": "To manage lymphatic malformations",
+      "watch": "Evidence for its use in CCLA is not sufficient; some patients had progressive disease.",
+      "standing": "In use"
+    },
+    {
+      "text": "Sclerotherapy has limited effect in complex lymphatic anomalies, and in one case, the cyst got bigger after treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Complex lymphatic anomalies are usually treated by either surgical resection or sclerotherapy after unsuccessful medical treatment. However, sclerotherapy has limited efficacy, and surgical resection has high complication rates."
+        },
+        {
+          "src": "S2",
+          "quote": "As a first step, the patient underwent sclerotherapy with bleomycin 0.5 mg/kg body weight, not exceeding 10 U at a time, with good tolerance to the procedure. After 3 months of follow-up, the cyst had increased in size."
+        }
+      ],
+      "name": "Sclerotherapy",
+      "use": "To shrink lymphatic malformations",
+      "watch": "Limited efficacy; may not work for all patients.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Complex lymphatic anomalies can be caused by germline, or inherited, or somatic, or acquired, genetic changes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Genetic causes of CCLA may be germline or somatic. Germline genetic cause can easily be discovered from leukocyte genomic DNA isolated from either a saliva or blood sample. Somatic causes must be identified from an affected tissue source, which often can be complicated in CCLA."
+        }
+      ],
+      "q": "Is the cause inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Complex lymphatic anomalies can be severely disabling.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These symptoms can be severely debilitating and even lead to death."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "We do not know enough about how complex lymphatic anomalies changes over time, what it does to people in the long term, what makes it worse, or which treatments help most.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the understanding of the natural history, long-term outcomes, risk factors for morbidity and mortality, and the relative benefit of medical therapies and procedures is limited."
+        }
+      ],
+      "title": "Medical care"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific type of CCLA my child has, and what does that mean for their symptoms?",
+        "What genetic testing is recommended, and what will it tell us?",
+        "What are the goals of treatment, and what are the realistic expectations?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the potential side effects of the proposed treatment, and how will we monitor for them?",
+        "How will we know if the treatment is working?",
+        "What should we do if symptoms get worse or new symptoms appear?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the long-term outlook and potential complications of CCLA?",
+        "Are there any clinical trials or new treatments that my child might be eligible for?",
+        "How can we support my child's emotional and social well-being?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not yet know the exact cause of complex lymphatic anomalies. There are also few known genetic diagnoses linked to it.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The genetics of CCLA have yet not been fully established."
+        },
+        {
+          "src": "S4",
+          "quote": "There is also a paucity of known genetic diagnoses associated with CCLA."
+        }
+      ]
+    },
+    {
+      "text": "We do not know enough about how complex lymphatic anomalies changes over time or what it does to people in the long term. More research is needed to find out what makes it worse and which treatments help most.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the understanding of the natural history, long-term outcomes, risk factors for morbidity and mortality, and the relative benefit of medical therapies and procedures is limited."
+        }
+      ]
+    },
+    {
+      "text": "We do not yet know whether the different genetic causes of complex lymphatic anomalies work in different or similar ways. More research is needed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Further research is needed to differentiate whether the genetic causes associated with CCLA (single-gene syndromes, mosaic somatic pathogenic mutations, aneuploidy, etc.) have disparate or similar underlying pathogenic mechanisms."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,453 @@
+{
+  "orpha": "1928",
+  "slug": "congenital-lobar-emphysema",
+  "name": "Congenital lobar emphysema",
+  "synonyms": [
+    "Congenital lobar hyperinflation",
+    "Infantile lobar hyperinflation"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1928",
+      "url": "https://www.orpha.net/en/disease/detail/1928",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Olutoye 2000: Prenatal diagnosis and management of congenital lobar emphysema",
+      "url": "https://doi.org/10.1053/jpsu.2000.6084",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Man 1983: Congenital lobar emphysema: problems in diagnosis and management",
+      "url": "https://doi.org/10.1136/adc.58.9.709",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Kunisaki 2019: Current operative management of congenital lobar emphysema in children: A report from the Midwest Pediatric Surgery Consortium",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2019.02.043",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Tempe 2010: Congenital lobar emphysema: pitfalls and management",
+      "url": "https://doi.org/10.4103/0971-9784.58836",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Dogan 2004: Surgical management of infants with congenital lobar emphysema and concomitant congenital heart disease",
+      "url": "https://doi.org/10.1532/hsf98.20041041",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Tuğcu 2022: Surgery versus conservative management in congenital lobar emphysema: follow up and indicators for surgery",
+      "url": "https://doi.org/10.1007/s00383-022-05086-2",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Demir 2019: Congenital lobar emphysema: diagnosis and treatment options",
+      "url": "https://doi.org/10.2147/copd.s170581",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Gan 2021: Fatal congenital lobar emphysema in a puerpera: a case report and literature review",
+      "url": "https://doi.org/10.1186/s12890-021-01787-x",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Critchley 1995: Adult congenital lobar emphysema in pregnancy",
+      "url": "https://doi.org/10.1136/thx.50.8.909",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Congenital lobar emphysema is a rare birth defect where a lung lobe over-inflates with air. This can push the heart and other organs to one side and cause breathing trouble, usually from birth.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Congenital lobar emphysema (CLE) is a rare anomaly of lung development that usually presents in the neonatal period with respiratory distress and pulmonary lobar hyperinflation."
+      },
+      {
+        "src": "S1",
+        "quote": "Mediastinal shift: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital lobar emphysema (CLE) is a rare developmental lung malformation where one or more lobes become over-inflated due to partial obstruction. It typically presents in the neonatal period with respiratory distress.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Congenital lobar emphysema (CLE) is a rare anomaly of lung development that usually presents in the neonatal period with respiratory distress and pulmonary lobar hyperinflation."
+        },
+        {
+          "src": "S8",
+          "quote": "Congenital lobar emphysema (CLE), a rare developmental lung malformation, involves the hyperaeration of one or more lung lobes caused by partial obstruction and occurs at a rate of 1/20,000-30,000 live births."
+        }
+      ]
+    },
+    {
+      "text": "The left upper lobe and right middle lobe are the most commonly affected areas. The over-inflated lobe can push the mediastinum (the space between the lungs) to the other side.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In imaging studies, the most frequently affected lobe of CLE is the left upper lobe, followed by the right middle lobe."
+        },
+        {
+          "src": "S5",
+          "quote": "It appears with varying degrees of respiratory distress, clinical and radiological evidence of over-aeration of the upper and middle lobes, mediastinal shift and hypoxia."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be challenging because the condition is often mistaken for pneumonia or a pneumothorax (collapsed lung). Early recognition is critical, as surgical intervention can be life-saving.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Its early recognition and surgical intervention can be life-saving. Even today, despite advanced diagnostic techniques, pitfalls in diagnosis and management are not uncommon and the condition may be mistaken for pneumothorax or pneumonia."
+        }
+      ]
+    },
+    {
+      "text": "Treatment depends on the severity of symptoms. While lobectomy (removal of the affected lobe) is the usual treatment, conservative management is increasingly used for mild or moderate disease.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "During the past two decades, conservative treatment options have increased for patients with mild and moderate disease."
+        },
+        {
+          "src": "S3",
+          "quote": "Treatment was usually by lobectomy but 2 older children presenting late with mild symptoms were managed conservatively with satisfactory results."
+        }
+      ]
+    },
+    {
+      "text": "Prenatal scans can sometimes detect CLE, but it is less commonly detected before birth than other lung malformations. Even if a lesion appears to shrink during pregnancy, babies still need careful monitoring after birth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Among lung malformations, CLE is associated with several unique features, including a low prenatal detection rate, a predilection for the upper/middle lobes, and infrequent utilization of thoracoscopy."
+        },
+        {
+          "src": "S2",
+          "quote": "These cases provide insight into the prenatal course of CLE and underscore the need for continued postnatal evaluation of fetuses even those in whom the lesions appear to have resolved in utero."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "occurs at a rate of 1/20,000-30,000 live births"
+        }
+      ],
+      "value": "1 in 20,000 to 30,000"
+    },
+    {
+      "text": "Most common location",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "the most frequently affected lobe of CLE is the left upper lobe, followed by the right middle lobe"
+        }
+      ],
+      "value": "Left upper lobe"
+    },
+    {
+      "text": "Prenatal detection",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A lung mass was detected prenatally in 13 (24.5%) compared to 331 (73.1%) in non-CLE cases"
+        }
+      ],
+      "value": "24.5%"
+    },
+    {
+      "text": "Associated heart defects",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In the literature a 12% to 20% concomitance rate is given."
+        }
+      ],
+      "value": "12% to 20%"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Collapsed lung, particularly when it affects multiple lobes or pushes the chest organs to one side, can be dangerous. It needs quick and strong treatment to stop serious problems.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "CLE, especially with multilobar involvement or mediastinal shift, could be life-threatening and should be promptly and aggressively treated to prevent severe complications."
+        }
+      ],
+      "sign": "Mediastinal shift"
+    }
+  ],
+  "how": [
+    {
+      "text": "A part of the lung is partially blocked.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "involves the hyperaeration of one or more lung lobes caused by partial obstruction"
+        }
+      ]
+    },
+    {
+      "text": "Air gets trapped in the affected lobe.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "these neonates with CLE showed marked air-trapping and respiratory distress"
+        }
+      ]
+    },
+    {
+      "text": "The over-inflated lobe pushes the heart and other organs to the other side.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "clinical and radiological evidence of over-aeration of the upper and middle lobes, mediastinal shift and hypoxia"
+        }
+      ]
+    },
+    {
+      "text": "The healthy lung is compressed.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Hyperinflation of the right upper lobe crossed the midline, leading to a deviation of the mediastinal structure to the left hemithorax and severe compression of the left lung."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns often present with severe respiratory distress shortly after birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "usually presents in the neonatal period with respiratory distress and pulmonary lobar hyperinflation"
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborns"
+    },
+    {
+      "text": "Children may present later with milder symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "2 older children presenting late with mild symptoms were managed conservatively with satisfactory results."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Children"
+    },
+    {
+      "text": "Adults are usually asymptomatic, but some may experience coughing or recurrent pneumonia.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Adults with CLE are usually asymptomatic and only a small fraction may present with coughing, recurrent pneumonia and respiratory distress."
+        }
+      ],
+      "age": "Adult",
+      "title": "Adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "The lungs are the primary site, with one or more lobes becoming over-inflated.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "involves the hyperaeration of one or more lung lobes"
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "The central structures of the chest can be pushed to one side, and low oxygen levels can occur.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "mediastinal shift and hypoxia"
+        }
+      ],
+      "part": "Heart and mediastinum",
+      "name": "Heart and mediastinum"
+    },
+    {
+      "text": "The chest wall may become asymmetrical.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Asymmetry of the thorax: Occasional (29-5%)."
+        }
+      ],
+      "part": "Chest wall",
+      "name": "Chest wall"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often made using clinical and radiological evidence that shows over-inflation of a lung lobe.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "clinical and radiological evidence of over-aeration of the upper and middle lobes"
+        }
+      ]
+    },
+    {
+      "text": "It can be mistaken for pneumonia or a pneumothorax.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the condition may be mistaken for pneumothorax or pneumonia"
+        }
+      ]
+    },
+    {
+      "text": "Prenatal ultrasound can detect the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The routine use of prenatal ultrasonography has resulted in the early identification and serial evaluation of congenital lung lesions."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Pneumonia",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the condition may be mistaken for pneumothorax or pneumonia"
+        }
+      ],
+      "name": "Pneumonia"
+    },
+    {
+      "text": "Pneumothorax (collapsed lung)",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the condition may be mistaken for pneumothorax or pneumonia"
+        }
+      ],
+      "name": "Pneumothorax"
+    },
+    {
+      "text": "Cystic adenomatoid malformation",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "similar to that seen with other congenital lung lesions such as cystic adenomatoid malformation and bronchopulmonary sequestration"
+        }
+      ],
+      "name": "Cystic adenomatoid malformation"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Conservative management is used for mild or moderate cases.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "conservative treatment options have increased for patients with mild and moderate disease"
+        }
+      ],
+      "name": "Conservative management",
+      "use": "Mild or moderate symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery for heart defects may be performed at the same time as lobectomy if a heart condition is present.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "we suggest that in addition to lobectomy, operative treatment of cardiac lesions be performed."
+        }
+      ],
+      "name": "Combined cardiac surgery",
+      "use": "Concomitant congenital heart disease",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Surgery has been performed during pregnancy without adverse effects to the mother or fetus.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Thoracotomy and left upper lobectomy were performed during the pregnancy without adverse effects to the mother or fetus."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "In one study, patients who had surgery could take part in normal exercise.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Normal exercise activity was found in all patients."
+        }
+      ],
+      "title": "Movement"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Which lung lobe is affected and how severe is the over-inflation?",
+        "Is there any shift of the heart or other organs?",
+        "What are the signs that we should seek emergency help?"
+      ]
+    },
+    {
+      "when": "Before treatment",
+      "qs": [
+        "Is surgery the best option for my child's specific case?",
+        "What are the risks of surgery compared to conservative management?",
+        "How will my child's breathing be monitored after treatment?"
+      ]
+    },
+    {
+      "when": "Long-term follow-up",
+      "qs": [
+        "How often will we need to have check-ups?",
+        "Are there any long-term effects on lung growth or development?",
+        "What should we look for if symptoms return?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

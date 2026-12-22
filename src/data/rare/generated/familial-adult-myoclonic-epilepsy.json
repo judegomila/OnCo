@@ -1,0 +1,575 @@
+{
+  "orpha": "86814",
+  "slug": "familial-adult-myoclonic-epilepsy",
+  "name": "Familial adult myoclonic epilepsy",
+  "synonyms": [
+    "ADCME",
+    "Autosomal dominant cortical myoclonus and epilepsy",
+    "BAFME",
+    "Benign adult familial myoclonus epilepsy",
+    "FAME",
+    "FCMTE",
+    "Familial cortical myoclonic tremor and epilepsy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:86814",
+      "url": "https://www.orpha.net/en/disease/detail/86814",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "van 2018: Familial Cortical Myoclonic Tremor and Epilepsy, an Enigmatic Disorder: From Phenotypes to Pathophysiology and Genetics. A Systematic Review",
+      "url": "https://doi.org/10.7916/d85155wj",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Lagorio 2019: Familial adult myoclonic epilepsy: A new expansion repeats disorder",
+      "url": "https://doi.org/10.1016/j.seizure.2019.03.009",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Cen 2016: Rational search for genes in familial cortical myoclonic tremor with epilepsy, clues from recent advances",
+      "url": "https://doi.org/10.1016/j.seizure.2015.12.004",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Uzun 2023: Familial Adult Myoclonic Epilepsy: Clinical and Genetic Approach to an Under-recognized Disease",
+      "url": "https://doi.org/10.29399/npa.28252",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Ishiura 2025: [Molecular genetics of benign adult familial myoclonus epilepsy]",
+      "url": "https://doi.org/10.5692/clinicalneurol.cn-002111",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Familial adult myoclonic epilepsy is an inherited condition that causes hand tremors, muscle jerks, and seizures. It usually starts in the second decade of life and tends to progress slowly over time.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Familial adult myoclonic epilepsy (FAME), also described with different acronyms (ADCME, BAFME, FEME, FCTE and others), is a high-penetrant autosomal dominant condition featuring cortical hand tremors, myoclonic jerks, and occasional/rare convulsive seizures."
+      },
+      {
+        "src": "S3",
+        "quote": "The disease usually starts in the second decade of life and has been genetically associated with at least 4 different loci (8q24, 2p11.1-q12.2, 5p15.31-p15 and 3q26.32-3q28)."
+      },
+      {
+        "src": "S3",
+        "quote": "FAME has a slow but progressive clinical course occurring with intellectual disability and worsening of both tremor and myoclonus although with a less severe decline compared to other progressive myoclonic epilepsies."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Familial adult myoclonic epilepsy (FAME) is an autosomal dominant condition. It features cortical hand tremors, myoclonic jerks, and occasional or rare convulsive seizures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Familial adult myoclonic epilepsy (FAME), also described with different acronyms (ADCME, BAFME, FEME, FCTE and others), is a high-penetrant autosomal dominant condition featuring cortical hand tremors, myoclonic jerks, and occasional/rare convulsive seizures."
+        }
+      ]
+    },
+    {
+      "text": "The disease typically begins in the second decade of life, often with involuntary tremor-like finger movements. Seizures, usually generalized tonic-clonic or myoclonic, tend to develop later in the course of the disease. The clinical course is slow but progressive, with a worsening of tremor and myoclonus over time, though the decline is less severe than in other progressive myoclonic epilepsies.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The first symptom of this rare condition is involuntary tremor-like finger movements that appear often in the second decade. Generalized tonic-clonic and myoclonic seizures are the most common types of seizures which develop later in the course of the disease."
+        },
+        {
+          "src": "S3",
+          "quote": "FAME has a slow but progressive clinical course occurring with intellectual disability and worsening of both tremor and myoclonus although with a less severe decline compared to other progressive myoclonic epilepsies."
+        }
+      ]
+    },
+    {
+      "text": "FAME is genetically heterogeneous, with multiple loci and genes identified. Recent research has identified abnormal pentanucleotide repeat expansions (TTTCA and TTTTA) in the introns of several genes, including SAMD12, TNRC6A, RAPGEF2, STARD7, MARCHF6, YEATS2, and RAI1, as the cause of different types of the disease. The involvement of RNA-mediated toxicity is assumed to be the pathomechanism.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Recent studies disclose abnormal pentanucleotide repeat expansions of intronic TTTCA and TTTTA that are involved in the pathogenesis of FAME."
+        },
+        {
+          "src": "S6",
+          "quote": "we identified TTTCA and TTTTA repeat expansions in intron 4 of SAMD12 as a cause of BAFME type 1. We also found TTTCA and TTTTA repeat expansions in TNRC6A and RAPGEF2 also cause the disease (BAFME types 6 and 7, respectively), thus proposing a concept of repeat motif-phenotype correlation. After that, TTTCA and TTTTA repeat expansions in STARD7, MARCHF6, YEATS2, and RAI1 have been identified as causes of BAFME types 2, 3, 4, and 8."
+        },
+        {
+          "src": "S6",
+          "quote": "The involvement of RNA-mediated toxicity, particularly of UUUCA repeats, is assumed to be the pathomechanism of this disease."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is supported by clinical features and electrophysiological investigations. Electroencephalography (EEG) usually shows normal background activity, sometimes with generalized spike and wave activities. Giant somatosensory evoked potentials and long loop latency reflexes can indicate the cortical origin of the myoclonus. The condition is often under-recognized and can be misdiagnosed due to its insidious progression and similarity to other phenotypes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis is supported by clinical features and electrophysiological investigations as jerk-locked back averaging, C-reflex, and somatosensory-evoked potential."
+        },
+        {
+          "src": "S5",
+          "quote": "Electroencephalography shows usually normal background activity with/without generalized spike and wave activities. Giant somato-sensory evoked potentials (SEP) and long loop latency reflexes which indicate the cortical origin can be detected."
+        },
+        {
+          "src": "S5",
+          "quote": "The insidious progression of the clinical findings and similarity in phenotypes may lead to misdiagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Valproate, levetiracetam, and benzodiazepines (such as clonazepam) are considered first-line treatments.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Valproate, levetiracetam, and benzodiazepines are considered the first-line treatments."
+        },
+        {
+          "src": "S2",
+          "quote": "Preferred treatment is with valproate (mind teratogenicity), levetiracetam, and/or clonazepam."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The disease usually starts in the second decade of life"
+        }
+      ],
+      "value": "Second decade of life"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Prevalence is unknown since this condition is often under-recognized, but it is estimated to be less than 1/35,000."
+        }
+      ],
+      "value": "Less than 1/35,000"
+    },
+    {
+      "text": "Genes",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: CTNND2, CNTN2, ADRA2B, SAMD12, YEATS2, MARCHF6, RAPGEF2, TNRC6A."
+        }
+      ],
+      "value": "CTNND2, CNTN2, ADRA2B, SAMD12, YEATS2, MARCHF6, RAPGEF2, TNRC6A"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits a gene change from a parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "Clues from studies indicate that the genes involved should be expressed in the cerebellum, especially in Purkinje cells.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clues from neuropathological, clinical, neurophysiological and neuroimaging studies indicate that the candidate causative genes should be expressed in the cerebellum, especially in Purkinje cells, and be associated with calcium signaling and GABA receptors."
+        }
+      ]
+    },
+    {
+      "text": "The condition features cortical hand tremors, myoclonic jerks, and occasional or rare convulsive seizures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Familial adult myoclonic epilepsy (FAME), also described with different acronyms (ADCME, BAFME, FEME, FCTE and others), is a high-penetrant autosomal dominant condition featuring cortical hand tremors, myoclonic jerks, and occasional/rare convulsive seizures."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the tremors and jerks can worsen.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FAME has a slow but progressive clinical course occurring with intellectual disability and worsening of both tremor and myoclonus although with a less severe decline compared to other progressive myoclonic epilepsies."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Second decade of life: The first symptom is often involuntary tremor-like finger movements.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The first symptom of this rare condition is involuntary tremor-like finger movements that appear often in the second decade."
+        }
+      ],
+      "age": "Second decade of life",
+      "title": "Onset of symptoms"
+    },
+    {
+      "text": "Later in the course of the disease: Generalized tonic-clonic and myoclonic seizures may develop.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Generalized tonic-clonic and myoclonic seizures are the most common types of seizures which develop later in the course of the disease."
+        }
+      ],
+      "age": "Later in the course of the disease",
+      "title": "Development of seizures"
+    },
+    {
+      "text": "Over time: The tremor and myoclonus can worsen, and intellectual disability can occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FAME has a slow but progressive clinical course occurring with intellectual disability and worsening of both tremor and myoclonus although with a less severe decline compared to other progressive myoclonic epilepsies."
+        }
+      ],
+      "age": "Over time",
+      "title": "Progression"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition affects the brain, leading to tremors, myoclonus, and seizures. Pathological changes have been located in the cerebellum.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pathological changes have been located in the cerebellum."
+        },
+        {
+          "src": "S3",
+          "quote": "Familial adult myoclonic epilepsy (FAME), also described with different acronyms (ADCME, BAFME, FEME, FCTE and others), is a high-penetrant autosomal dominant condition featuring cortical hand tremors, myoclonic jerks, and occasional/rare convulsive seizures."
+        }
+      ],
+      "part": "Brain",
+      "name": "Neurological symptoms"
+    },
+    {
+      "text": "Involuntary tremor-like finger movements are often the first symptom.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The first symptom of this rare condition is involuntary tremor-like finger movements that appear often in the second decade."
+        }
+      ],
+      "part": "Hands",
+      "name": "Tremor"
+    },
+    {
+      "text": "Night blindness has been described as an additional clinical symptom.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Additional clinical symptoms enlarging the clinical spectrum have been described, such as cognitive decline, migraine, night blindness."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Night blindness"
+    },
+    {
+      "text": "Migraine and headache have been described as additional clinical symptoms.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Additional clinical symptoms enlarging the clinical spectrum have been described, such as cognitive decline, migraine, night blindness."
+        },
+        {
+          "src": "S1",
+          "quote": "Headache: Occasional (29-5%)."
+        }
+      ],
+      "part": "Head",
+      "name": "Migraine and headache"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is supported by clinical features and electrophysiological investigations, such as jerk-locked back averaging, C-reflex, and somatosensory-evoked potential.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis is supported by clinical features and electrophysiological investigations as jerk-locked back averaging, C-reflex, and somatosensory-evoked potential."
+        }
+      ]
+    },
+    {
+      "text": "Electroencephalography (EEG) usually shows normal background activity, sometimes with generalized spike and wave activities. Giant somatosensory evoked potentials and long loop latency reflexes can indicate the cortical origin of the myoclonus.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Electroencephalography shows usually normal background activity with/without generalized spike and wave activities. Giant somato-sensory evoked potentials (SEP) and long loop latency reflexes which indicate the cortical origin can be detected."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often under-recognized and can be misdiagnosed due to its insidious progression and similarity to other phenotypes, such as juvenile myoclonic epilepsy, progressive myoclonic epilepsy, and essential tremor.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The insidious progression of the clinical findings and similarity in phenotypes may lead to misdiagnosis. Clinical and electroclinical international collaborations may help distinguish FAME from other myoclonic epilepsies including juvenile myoclonic epilepsy and slow-progressive forms of progressive myoclonic epilepsy and movement disorders like essential tremor."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "FAME can look like juvenile myoclonic epilepsy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Clinical and electroclinical international collaborations may help distinguish FAME from other myoclonic epilepsies including juvenile myoclonic epilepsy and slow-progressive forms of progressive myoclonic epilepsy and movement disorders like essential tremor."
+        }
+      ],
+      "name": "Juvenile myoclonic epilepsy"
+    },
+    {
+      "text": "FAME can look like slow-progressive forms of progressive myoclonic epilepsy. But FAME has a less severe decline.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Clinical and electroclinical international collaborations may help distinguish FAME from other myoclonic epilepsies including juvenile myoclonic epilepsy and slow-progressive forms of progressive myoclonic epilepsy and movement disorders like essential tremor."
+        },
+        {
+          "src": "S3",
+          "quote": "FAME has a slow but progressive clinical course occurring with intellectual disability and worsening of both tremor and myoclonus although with a less severe decline compared to other progressive myoclonic epilepsies."
+        }
+      ],
+      "name": "Progressive myoclonic epilepsy"
+    },
+    {
+      "text": "FAME can look like essential tremor.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Clinical and electroclinical international collaborations may help distinguish FAME from other myoclonic epilepsies including juvenile myoclonic epilepsy and slow-progressive forms of progressive myoclonic epilepsy and movement disorders like essential tremor."
+        }
+      ],
+      "name": "Essential tremor"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Valproate is a first-line treatment for FAME. It must be used with caution because it can cause birth defects.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Valproate, levetiracetam, and benzodiazepines are considered the first-line treatments."
+        },
+        {
+          "src": "S2",
+          "quote": "Preferred treatment is with valproate (mind teratogenicity), levetiracetam, and/or clonazepam."
+        }
+      ],
+      "name": "Valproate",
+      "use": "First-line treatment",
+      "watch": "Teratogenicity (risk of birth defects)",
+      "standing": "In use"
+    },
+    {
+      "text": "Levetiracetam is a first-line treatment for FAME.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Valproate, levetiracetam, and benzodiazepines are considered the first-line treatments."
+        },
+        {
+          "src": "S2",
+          "quote": "Preferred treatment is with valproate (mind teratogenicity), levetiracetam, and/or clonazepam."
+        }
+      ],
+      "name": "Levetiracetam",
+      "use": "First-line treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Benzodiazepines, such as clonazepam, are first-line treatments for FAME.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Valproate, levetiracetam, and benzodiazepines are considered the first-line treatments."
+        },
+        {
+          "src": "S2",
+          "quote": "Preferred treatment is with valproate (mind teratogenicity), levetiracetam, and/or clonazepam."
+        }
+      ],
+      "name": "Benzodiazepines (e.g., clonazepam)",
+      "use": "First-line treatment",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "FAME is passed down in a family in a way called autosomal dominant. This means a person only needs to inherit one copy of the changed gene from a parent to develop the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "The condition is highly penetrant, meaning most people who inherit the gene change will develop symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Familial adult myoclonic epilepsy (FAME), also described with different acronyms (ADCME, BAFME, FEME, FCTE and others), is a high-penetrant autosomal dominant condition featuring cortical hand tremors, myoclonic jerks, and occasional/rare convulsive seizures."
+        }
+      ],
+      "q": "Will everyone with the gene change get the condition?"
+    },
+    {
+      "text": "Genetic testing can identify the specific gene change, which can help confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "we identified TTTCA and TTTTA repeat expansions in intron 4 of SAMD12 as a cause of BAFME type 1. We also found TTTCA and TTTTA repeat expansions in TNRC6A and RAPGEF2 also cause the disease (BAFME types 6 and 7, respectively), thus proposing a concept of repeat motif-phenotype correlation. After that, TTTCA and TTTTA repeat expansions in STARD7, MARCHF6, YEATS2, and RAI1 have been identified as causes of BAFME types 2, 3, 4, and 8."
+        }
+      ],
+      "q": "Can we do genetic testing?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition is slow but progressive, with a worsening of tremor and myoclonus over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FAME has a slow but progressive clinical course occurring with intellectual disability and worsening of both tremor and myoclonus although with a less severe decline compared to other progressive myoclonic epilepsies."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Cognitive decline and intellectual disability can occur.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Additional clinical symptoms enlarging the clinical spectrum have been described, such as cognitive decline, migraine, night blindness."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Occasional (29-5%)."
+        }
+      ],
+      "title": "Cognitive function"
+    },
+    {
+      "text": "Migraine and headache are additional clinical symptoms.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Additional clinical symptoms enlarging the clinical spectrum have been described, such as cognitive decline, migraine, night blindness."
+        },
+        {
+          "src": "S1",
+          "quote": "Headache: Occasional (29-5%)."
+        }
+      ],
+      "title": "Headaches"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the prevalence of FAME?",
+      "a": {
+        "text": "The prevalence is estimated to be less than 1/35,000.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Prevalence is unknown since this condition is often under-recognized, but it is estimated to be less than 1/35,000."
+          }
+        ]
+      },
+      "b": {
+        "text": "The point prevalence in Japan is 1-9 per 100,000, and worldwide it is unknown.",
+        "evidence": [
+          {
+            "src": "S1",
+            "quote": "How common: Point prevalence, Japan: 1-9 / 100 000. Point prevalence, Worldwide: Unknown."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis of FAME?",
+        "How can we distinguish FAME from other conditions like essential tremor or juvenile myoclonic epilepsy?",
+        "What is the role of genetic testing in confirming the diagnosis?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the first-line treatments for FAME, and what are their side effects?",
+        "How can we manage the tremors and myoclonus in daily life?",
+        "What should we do if a seizure occurs?"
+      ]
+    },
+    {
+      "when": "Family and Future",
+      "qs": [
+        "What is the chance of passing the gene change to our children?",
+        "Can we do genetic testing for other family members?",
+        "What support is available for families affected by FAME?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact molecular pathomechanism of FAME is not yet fully understood. Finding molecular targets for more efficient treatments is a next step.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The next step will be understanding the molecular pathomechanism of BAFME and identifying molecular targets of more efficient therapeutic approaches."
+        }
+      ]
+    },
+    {
+      "text": "The worldwide prevalence of FAME is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "FAME is not classified as an individual epileptic syndrome by the International League Against Epilepsy. There are still some question marks about this under-recognized disease.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, as it is not classified as an individual epileptic syndrome by the ILAE, there are still some question marks about this under-recognized disease."
+        }
+      ]
+    }
+  ]
+}

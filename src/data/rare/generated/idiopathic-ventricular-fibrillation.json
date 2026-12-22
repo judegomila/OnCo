@@ -1,0 +1,584 @@
+{
+  "orpha": "228140",
+  "slug": "idiopathic-ventricular-fibrillation",
+  "name": "Idiopathic ventricular fibrillation",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:228140",
+      "url": "https://www.orpha.net/en/disease/detail/228140",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Authors 1997: Survivors of out-of-hospital cardiac arrest with apparently normal heart. Need for definition and standardized clinical evaluation. Consensus Statement of the Joint Steering Committees of the Unexplained Cardiac Arrest Registry of Europe and of the Idiopathic Ventricular Fibrillation Registry of the United States",
+      "url": "https://doi.org/10.1161/01.cir.95.1.265",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Frontera 2019: Long-Term Follow-Up of Idiopathic Ventricular Fibrillation in a Pediatric Population: Clinical Characteristics, Management, and Complications",
+      "url": "https://doi.org/10.1161/jaha.118.011172",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Lipton 2015: Challenges in the diagnosis and management of idiopathic ventricular fibrillation",
+      "url": "https://doi.org/10.1016/j.hrcr.2015.02.008",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Lévy 2011: ECG repolarization syndrome abnormalities (J wave syndromes) and idiopathic ventricular fibrillation: diagnostic and management",
+      "url": "https://doi.org/10.1007/s10840-011-9597-6",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Blom 2018: Life-long tailoring of diagnosis and management of patients with idiopathic ventricular fibrillation-future perspectives in research",
+      "url": "https://doi.org/10.1007/s12471-018-1123-3",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Adamek 2025: Management of recurrent idiopathic ventricular fibrillation: a case report from diagnosis to successful ablation",
+      "url": "https://doi.org/10.1093/ehjcr/ytaf247",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Haïssaguerre 2020: Idiopathic Ventricular Fibrillation: Role of Purkinje System and Microstructural Myocardial Abnormalities",
+      "url": "https://doi.org/10.1016/j.jacep.2020.03.010",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Belhassen 2022: Short-Coupled Idiopathic Ventricular Fibrillation: A Literature Review With Extended Follow-Up",
+      "url": "https://doi.org/10.1016/j.jacep.2022.04.013",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Cheniti 2018: Mapping and Ablation of Idiopathic Ventricular Fibrillation",
+      "url": "https://doi.org/10.3389/fcvm.2018.00123",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Almahameed 2020: Idiopathic Ventricular Fibrillation: Diagnosis, Ablation of Triggers, Gaps in Knowledge, and Future Directions",
+      "url": "https://doi.org/10.19102/icrm.2020.110604",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Belhassen 2022: Red Flags in Syncope: Clues for the Diagnosis of Idiopathic Ventricular Fibrillation",
+      "url": "https://doi.org/10.1016/j.amjmed.2022.06.020",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Haïssaguerre 2002: Mapping and ablation of idiopathic ventricular fibrillation",
+      "url": "https://doi.org/10.1161/01.cir.0000027564.55739.b1",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Belhassen 2009: Excellent long-term reproducibility of the electrophysiologic efficacy of quinidine in patients with idiopathic ventricular fibrillation and Brugada syndrome",
+      "url": "https://doi.org/10.1111/j.1540-8159.2008.02235.x",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Remme 2001: Diagnosis and long-term follow-up of the Brugada syndrome in patients with idiopathic ventricular fibrillation",
+      "url": "https://doi.org/10.1053/euhj.2000.2366",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Conte 2019: Out-of-hospital cardiac arrest due to idiopathic ventricular fibrillation in patients with normal electrocardiograms: results from a multicentre long-term registry",
+      "url": "https://doi.org/10.1093/europace/euz221",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "NCT07405229: MEdical Treatment in Idiopathic Ventricular Fibrillation Patients",
+      "url": "https://clinicaltrials.gov/study/NCT07405229",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Idiopathic ventricular fibrillation is a rare cause of sudden cardiac arrest. It is a diagnosis of exclusion. This means doctors use it when they cannot find another cause. It applies to people who survived a cardiac arrest. Ideally, the arrest was recorded as ventricular fibrillation. Doctors must rule out known heart, lung, metabolic, or poison-related causes through clinical checks.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Idiopathic ventricular fibrillation is a rare cause of sudden cardiac arrest, defined as ‘resuscitated cardiac arrest, preferably with documentation of ventricular fibrillation, for which known cardiac, respiratory, metabolic, and toxicological aetiologies have been excluded through clinical evaluation’."
+      },
+      {
+        "src": "S13",
+        "quote": "Idiopathic ventricular fibrillation (IVF) is a diagnosis of exclusion made when no underlying cause is identified in a cardiac arrest survivor."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Idiopathic ventricular fibrillation is a diagnosis of exclusion made in survivors of cardiac arrest when no underlying cause is identified. It is a rare cause of sudden cardiac arrest, accounting for approximately 5% to 7% of aborted cardiac arrest cases. Patients typically present with a structurally normal heart, though the average age at presentation is around 38 years.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Idiopathic ventricular fibrillation (IVF) is a diagnosis of exclusion made when no underlying cause is identified in a cardiac arrest survivor."
+        },
+        {
+          "src": "S9",
+          "quote": "Idiopathic ventricular fibrillation is responsible for approximately 5%-7% of cases of aborted cardiac arrest."
+        },
+        {
+          "src": "S6",
+          "quote": "In general, patients with idiopathic ventricular fibrillation are young (average age: 38) and present with a structurally normal heart."
+        }
+      ]
+    },
+    {
+      "text": "Minimal diagnostic tests are needed to rule out an underlying structural heart disease. These include non-invasive tests such as blood biochemistry, a physical examination, a clinical history, an ECG, an exercise stress test, a 24-hour Holter recording, and an echocardiogram. Invasive tests like coronary angiography, right and left ventricular cineangiography, and an electrophysiological study are also part of the minimal tests. If these tests are normal, provocation tests for Brugada syndrome and coronary artery spasm are recommended.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Minimal diagnostic tests for the exclusion of an underlying structural heart disease include non-invasive (blood biochemistry, physical examination and clinical history, ECG, exercise stress test, 24-hour Holter recording, and echocardiogram) and invasive (coronary angiography, right and left ventricular cineangiography, and electrophysiological study) examinations."
+        },
+        {
+          "src": "S6",
+          "quote": "When these tests reveal no abnormalities, provocation tests for Brugada syndrome (ajmaline/flecainide test) and coronary artery spasm (ergonovine/acetylcholine test) are recommended."
+        }
+      ]
+    },
+    {
+      "text": "Even after careful checks, the true cause may stay hidden. Conditions like focal cardiomyopathy, myocarditis, or fibrosis can be silent at first. Temporary electrolyte imbalances can also be silent. Between 7 and 35% of patients may get a different diagnosis later. This can happen because the disease progresses. It can also happen because doctors use better tests. In a group of children, a small number developed a clear clinical pattern during long-term follow-up.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is recognized that despite careful evaluation, conditions such as focal cardiomyopathy, myocarditis, or fibrosis and transient electrolyte abnormalities may remain silent."
+        },
+        {
+          "src": "S6",
+          "quote": "Of patients with idiopathic ventricular fibrillation, 7 to 35% reveal a different diagnosis during follow-up due to disease progression or more extensive or more sophisticated diagnostic evaluation."
+        },
+        {
+          "src": "S3",
+          "quote": "In pediatric patients with IVF , a minority develop a definite clinical phenotype during long-term follow-up."
+        }
+      ]
+    },
+    {
+      "text": "The risk of recurrence is significant. In a pediatric cohort, 57% of patients had recurrence of ventricular arrhythmias during a median follow-up of 109 months. In a large cohort with normal ECGs, 21% experienced an arrhythmic recurrence over a median follow-up of 63 months. Recurrent ventricular fibrillation is common, and the risk remains elevated over years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "During a median 109±12 months of follow-up, 31 patients (57%) had recurrence of ventricular arrhythmias, mainly VF ."
+        },
+        {
+          "src": "S24",
+          "quote": "Over a median follow-up of 63 months (interquartile range: 25-110 months), 12 patients died (5%); in four of them (1.6%) the lethal event was of cardiac origin. Patients treated with antiarrhythmic drugs only had a higher rate of cardiovascular death compared to patients who received an ICD (16% vs. 0.4%, P = 0.001). Fifty-two patients (21%) experienced an arrhythmic recurrence."
+        },
+        {
+          "src": "S3",
+          "quote": "Over the years, the risk of recurrent arrhythmic events continues to be elevated, and therefore, in addition to implantation of cardiac defibrillators, these patients should be followed up closely."
+        }
+      ]
+    },
+    {
+      "text": "Medical treatment is mostly based on trial and error. Some patients need ablation if their heart rhythm problems do not respond to drugs. Implantable cardioverter-defibrillators can save lives. However, they do not stop the heart rhythm problems from coming back. This leaves patients at risk for electrical storms. Neither medical treatment nor catheter ablation offers complete protection from sudden death.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Medical therapy is largely empirical and ablation may be required in patients with drug-refractory arrhythmia."
+        },
+        {
+          "src": "S7",
+          "quote": "While implantable cardioverter-defibrillators (ICDs) provide life-saving therapy, they do not prevent arrhythmia recurrence, leaving patients vulnerable to electrical storms."
+        },
+        {
+          "src": "S4",
+          "quote": "However, neither medical therapy nor catheter ablation provides absolute protection from sudden death."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown worldwide"
+    },
+    {
+      "text": "Proportion of aborted cardiac arrests",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Idiopathic ventricular fibrillation is responsible for approximately 5%-7% of cases of aborted cardiac arrest."
+        }
+      ],
+      "value": "5-7%"
+    },
+    {
+      "text": "Average age at presentation",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In general, patients with idiopathic ventricular fibrillation are young (average age: 38) and present with a structurally normal heart."
+        }
+      ],
+      "value": "38 years"
+    },
+    {
+      "text": "Recurrence rate",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Fifty-two patients (21%) experienced an arrhythmic recurrence."
+        }
+      ],
+      "value": "21%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person experiences a sudden cardiac arrest due to ventricular fibrillation, where the lower heart chambers quiver instead of pumping blood.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Idiopathic ventricular fibrillation is a rare cause of sudden cardiac arrest, defined as ‘resuscitated cardiac arrest, preferably with documentation of ventricular fibrillation, for which known cardiac, respiratory, metabolic, and toxicological aetiologies have been excluded through clinical evaluation’."
+        }
+      ]
+    },
+    {
+      "text": "The person is resuscitated, and extensive testing is performed to look for a cause.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Minimal diagnostic tests for the exclusion of an underlying structural heart disease include non-invasive (blood biochemistry, physical examination and clinical history, ECG, exercise stress test, 24-hour Holter recording, and echocardiogram) and invasive (coronary angiography, right and left ventricular cineangiography, and electrophysiological study) examinations."
+        }
+      ]
+    },
+    {
+      "text": "No structural, electrical, or metabolic cause is found, leading to a diagnosis of idiopathic ventricular fibrillation.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Idiopathic ventricular fibrillation (IVF) is a diagnosis of exclusion made when no underlying cause is identified in a cardiac arrest survivor."
+        }
+      ]
+    },
+    {
+      "text": "The person is at risk of another episode, so they are usually fitted with an implantable cardioverter-defibrillator and followed up closely.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Over the years, the risk of recurrent arrhythmic events continues to be elevated, and therefore, in addition to implantation of cardiac defibrillators, these patients should be followed up closely."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can occur at any age, though the average age at presentation is around 38 years.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S6",
+          "quote": "In general, patients with idiopathic ventricular fibrillation are young (average age: 38) and present with a structurally normal heart."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    },
+    {
+      "text": "In a pediatric cohort, 57% of patients had recurrence of ventricular arrhythmias during follow-up. In a separate registry, age 16 or younger at the time of the first event was a predictor of arrhythmic recurrence.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "During a median 109±12 months of follow-up, 31 patients (57%) had recurrence of ventricular arrhythmias, mainly VF ."
+        },
+        {
+          "src": "S24",
+          "quote": "Age ≤16 years at the time of the first ventricular arrhythmia was the only predictor of arrhythmic recurrence on multivariable analysis [hazard ratio (HR) 0.41, 95% confidence interval (CI) 0.18-0.92; P = 0.03]."
+        }
+      ],
+      "age": "Children and young adults",
+      "title": "Children and young adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition affects the heart's electrical system, causing the lower chambers (ventricles) to quiver instead of pumping. The heart structure is usually normal, but microstructural cardiomyopathic areas may be present.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In general, patients with idiopathic ventricular fibrillation are young (average age: 38) and present with a structurally normal heart."
+        },
+        {
+          "src": "S8",
+          "quote": "Recent studies have shown the high incidence of microstructural cardiomyopathic areas, which act as the substrate of ventricular fibrillation re-entries."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Noninvasive tests should be repeated every year as part of careful follow-up.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Therefore, patients should undergo careful follow-up, with noninvasive tests repeated every year."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Noninvasive tests",
+      "who": "Patients with idiopathic ventricular fibrillation",
+      "start": "After diagnosis",
+      "repeat": "Every year"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Idiopathic ventricular fibrillation is a diagnosis of exclusion. It is made when a person survives a cardiac arrest due to ventricular fibrillation, and no underlying cause is identified. The workup includes minimal diagnostic tests such as blood biochemistry, ECG, echocardiogram, exercise stress test, Holter monitoring, coronary angiography, and electrophysiological study. Provocation tests for Brugada syndrome and coronary artery spasm are also recommended.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Idiopathic ventricular fibrillation (IVF) is a diagnosis of exclusion made when no underlying cause is identified in a cardiac arrest survivor."
+        },
+        {
+          "src": "S2",
+          "quote": "Minimal diagnostic tests for the exclusion of an underlying structural heart disease include non-invasive (blood biochemistry, physical examination and clinical history, ECG, exercise stress test, 24-hour Holter recording, and echocardiogram) and invasive (coronary angiography, right and left ventricular cineangiography, and electrophysiological study) examinations."
+        },
+        {
+          "src": "S6",
+          "quote": "When these tests reveal no abnormalities, provocation tests for Brugada syndrome (ajmaline/flecainide test) and coronary artery spasm (ergonovine/acetylcholine test) are recommended."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition can be mistaken for idiopathic ventricular fibrillation. Provocation tests with ajmaline or flecainide can help distinguish between the two. In one study, 3% to 24% of patients initially diagnosed with idiopathic ventricular fibrillation were found to have Brugada syndrome depending on the diagnostic criteria used.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "When these tests reveal no abnormalities, provocation tests for Brugada syndrome (ajmaline/flecainide test) and coronary artery spasm (ergonovine/acetylcholine test) are recommended."
+        },
+        {
+          "src": "S23",
+          "quote": "Depending on the diagnostic criteria used, the Brugada syndrome was observed in 3% to 24% of patients with idiopathic ventricular fibrillation, underlining the importance of defining the precise diagnostic criteria in these patients."
+        }
+      ],
+      "name": "Brugada syndrome"
+    },
+    {
+      "text": "Catecholaminergic polymorphic ventricular tachycardia can be mistaken for idiopathic ventricular fibrillation. Isoproterenol or epinephrine testing and exercise stress testing are used to exclude it.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Isoproterenol or epinephrine testing and exercise stress testing (using a modified Bruce protocol adapted for pediatric patients) were performed to exclude long‐QT syndrome and catecholaminergic polymorphic ventricular tachycardia (VT)."
+        }
+      ],
+      "name": "Catecholaminergic polymorphic ventricular tachycardia"
+    },
+    {
+      "text": "This condition can be mistaken for idiopathic ventricular fibrillation. Isoproterenol or epinephrine testing and exercise stress testing are used to rule it out.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Isoproterenol or epinephrine testing and exercise stress testing (using a modified Bruce protocol adapted for pediatric patients) were performed to exclude long‐QT syndrome and catecholaminergic polymorphic ventricular tachycardia (VT)."
+        }
+      ],
+      "name": "Long QT syndrome"
+    },
+    {
+      "text": "These conditions may remain silent initially despite careful evaluation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is recognized that despite careful evaluation, conditions such as focal cardiomyopathy, myocarditis, or fibrosis and transient electrolyte abnormalities may remain silent."
+        }
+      ],
+      "name": "Focal cardiomyopathy, myocarditis, or fibrosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "An implantable cardioverter-defibrillator provides life-saving therapy for ventricular fibrillation, but it does not prevent the arrhythmia from recurring.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The management of ER syndrome (associated with idiopathic VF) is clearly the insertion of an implantable cardioverter defibrillator (ICD)."
+        },
+        {
+          "src": "S7",
+          "quote": "While implantable cardioverter-defibrillators (ICDs) provide life-saving therapy, they do not prevent arrhythmia recurrence, leaving patients vulnerable to electrical storms."
+        }
+      ],
+      "name": "Implantable cardioverter-defibrillator (ICD)",
+      "use": "To treat ventricular fibrillation and provide life-saving therapy",
+      "watch": "Does not prevent arrhythmia recurrence",
+      "standing": "In use"
+    },
+    {
+      "text": "Quinidine works very well to stop sustained ventricular fibrillation from starting again during a heart rhythm test. This is true for people with idiopathic ventricular fibrillation and Brugada syndrome. These heart rhythm problems usually start in the Purkinje system. In men, this is often the right ventricle. In women, it is often the left ventricle. These problems respond well to quinidine. They also respond well to a procedure that targets abnormal activity in the Purkinje fibers.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Quinidine is very effective in preventing the reinduction of sustained ventricular fibrillation (VF) during electrophysiologic study (EPS) in patients with idiopathic VF and Brugada syndrome."
+        },
+        {
+          "src": "S16",
+          "quote": "These arrhythmias mainly originate from the Purkinje system (usually the right ventricle in men and the left ventricle in women) and favorably respond to quinidine as well as to ablation therapy targeting Purkinje-fibers ectopic activity."
+        }
+      ],
+      "name": "Quinidine",
+      "use": "To suppress ventricular fibrillation episodes",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "It is not known if low-dose beta-blocker treatment is beneficial in these patients, and a study is investigating the effect of beta-blocker treatment to reduce arrhythmic burden in idiopathic ventricular fibrillation patients.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "It is not known if low-doselow dose betablocker treatment is beneficial in these patients. This study investigates the effect of betablocker treatment to reduce arrhythmic burden in IVF patients."
+        }
+      ],
+      "name": "Beta-blockers",
+      "use": "To reduce arrhythmic burden",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Catheter ablation targeting ventricular premature beat triggers is associated with a long-term freedom from ventricular fibrillation recurrence, but it does not provide absolute protection from sudden death.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "During a follow-up of 24+/-28 months, 24 patients (89%) had no recurrence of ventricular fibrillation without drug."
+        },
+        {
+          "src": "S4",
+          "quote": "However, neither medical therapy nor catheter ablation provides absolute protection from sudden death."
+        }
+      ],
+      "name": "Catheter ablation",
+      "use": "To eliminate triggers for ventricular fibrillation",
+      "watch": "Does not provide absolute protection from sudden death; recurrence can occur",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance: The inheritance pattern is listed as autosomal dominant or not applicable. When a putative mutation is identified, cascade screening is performed in family members.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "When a putative mutation was identified, cascade screening was performed in family members."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    },
+    {
+      "text": "Family history: A family history of sudden cardiac death is present in some patients. In a pediatric cohort, 28% of patients had a family history of sudden cardiac death, but it is not always present.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fifteen patients (28%) had a family history of SCD (10 [67%] a first‐degree relative; 3 [20%] a second‐degree relative; 2 [13%] a third‐degree relative)."
+        }
+      ],
+      "q": "Does a family history of sudden cardiac death matter?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The risk of recurrent arrhythmic events continues to be elevated over the years, and patients should be followed up closely in addition to implantation of cardiac defibrillators.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Over the years, the risk of recurrent arrhythmic events continues to be elevated, and therefore, in addition to implantation of cardiac defibrillators, these patients should be followed up closely."
+        }
+      ],
+      "title": "School and work"
+    },
+    {
+      "text": "The experience of receiving implantable cardioverter-defibrillator shocks can be distressing.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Patient perspective: ‘The experience of receiving ICD shocks was distressing’; however, the patient expressed gratitude for the medical team’s intervention."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the role of genetic testing in diagnosis?",
+      "a": {
+        "text": "Genetic tests can find a likely cause in up to 27% of sudden, unexplained deaths in children and young adults.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "Genetic testing allows identification of a likely causative mutation in up to 27% of unexplained sudden deaths in children and young adults."
+          }
+        ]
+      },
+      "b": {
+        "text": "The yield of genetic testing is minimal, and variants of uncertain significance are often detected.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Even with next generation sequencing, which screens large gene panels at once, the yield is minimal and variants of uncertain significance are often detected."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests were done to rule out other causes?",
+        "Is there a chance this could be a genetic condition?",
+        "What are the signs of a recurrence that I should watch for?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Why is an implantable cardioverter-defibrillator recommended for me?",
+        "Are there any medicines that can reduce the risk of another episode?",
+        "What are the risks and benefits of catheter ablation in my case?"
+      ]
+    },
+    {
+      "when": "About follow-up",
+      "qs": [
+        "How often will I need to have check-ups and tests?",
+        "What changes in my symptoms should I report to my doctor?",
+        "How can I manage my stress and physical activity safely?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact underlying mechanism of idiopathic ventricular fibrillation remains elusive. The natural history and long-term outcome in pediatric patients are poorly characterized. It is not known if low-dose beta-blocker treatment is beneficial in these patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "While the exact underlying mechanism remains elusive, the Purkinje system appears to be critically involved in many cases."
+        },
+        {
+          "src": "S3",
+          "quote": "The natural history and long-term outcome in pediatric patients with idiopathic ventricular fibrillation ( IVF ) are poorly characterized."
+        },
+        {
+          "src": "S30",
+          "quote": "It is not known if low-doselow dose betablocker treatment is beneficial in these patients."
+        }
+      ]
+    }
+  ]
+}

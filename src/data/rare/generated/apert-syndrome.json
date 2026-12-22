@@ -1,0 +1,505 @@
+{
+  "orpha": "87",
+  "slug": "apert-syndrome",
+  "name": "Apert syndrome",
+  "synonyms": [
+    "ACS1",
+    "Acrocephalosyndactyly type 1"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:87",
+      "url": "https://www.orpha.net/en/disease/detail/87",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Fearon 2003: Treatment of the hands and feet in Apert syndrome: an evolution in management",
+      "url": "https://doi.org/10.1097/01.prs.0000065908.60382.17",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Kaplan 1991: Clinical assessment and multispecialty management of Apert syndrome",
+      "url": "https://doi.org/10.1016/s0094-1298(20)30817-8",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Raposo-Amaral 2020: Apert Syndrome Management: Changing Treatment Algorithm",
+      "url": "https://doi.org/10.1097/scs.0000000000006105",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Raposo-Amaral 2012: Apert syndrome: quality of life and challenges of a management protocol in Brazil",
+      "url": "https://doi.org/10.1097/scs.0b013e318258814a",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Xie 2016: Management of the Airway in Apert Syndrome",
+      "url": "https://doi.org/10.1097/scs.0000000000002333",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Oberoi 2012: Craniofacial team management in Apert syndrome",
+      "url": "https://doi.org/10.1016/j.ajodo.2012.01.003",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Tan 2018: Apert syndrome: magnetic resonance imaging (MRI) of associated intracranial anomalies",
+      "url": "https://doi.org/10.1007/s00381-017-3670-0",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Willie 2022: Cleft Palate in Apert Syndrome",
+      "url": "https://doi.org/10.3390/jdb10030033",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Das 2018: Research advances in Apert syndrome",
+      "url": "https://doi.org/10.1016/j.jobcr.2017.05.006",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Varlas 2024: Emphasis on Early Prenatal Diagnosis and Perinatal Outcomes Analysis of Apert Syndrome",
+      "url": "https://doi.org/10.3390/diagnostics14141480",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Kumari 2023: Unraveling the Complexity of Apert Syndrome: Genetics, Clinical Insights, and Future Frontiers",
+      "url": "https://doi.org/10.7759/cureus.47281",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Li 2025: From FGFR2 mutations to precision management: a review of prenatal diagnosis and multidisciplinary interventions in apert syndrome",
+      "url": "https://doi.org/10.3389/fped.2025.1658654",
+      "kind": "review"
+    },
+    "S24": {
+      "label": "NCT07535372: ASO Treatment for Syndromic Craniosynostoses",
+      "url": "https://clinicaltrials.gov/study/NCT07535372",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Apert syndrome is a rare genetic condition that causes the skull bones to fuse too early, which can change the shape of the head and face. It also causes the fingers and toes to be joined together.",
+    "evidence": [
+      {
+        "src": "S17",
+        "quote": "Apert syndrome (AS), also known as type I acrocephalosyndactyly, is a rare congenital condition characterized by craniosynostosis resulting from missense mutations in the fibroblast growth factor receptor 2 ( FGFR2 ) gene."
+      },
+      {
+        "src": "S18",
+        "quote": "Apert syndrome is a severe autosomal dominant disorder caused by recurrent FGFR2 mutations, characterized by the prenatal triad of craniosynostosis, midface hypoplasia, and symmetric syndactyly."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Apert syndrome is a rare, inherited condition that affects the development of the skull, face, and limbs. It is caused by changes in the FGFR2 gene, which leads to the premature fusion of skull bones (craniosynostosis), underdevelopment of the middle of the face (midface hypoplasia), and the joining of fingers and toes (syndactyly).",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Apert syndrome (AS), also known as type I acrocephalosyndactyly, is a rare congenital condition characterized by craniosynostosis resulting from missense mutations in the fibroblast growth factor receptor 2 ( FGFR2 ) gene."
+        },
+        {
+          "src": "S18",
+          "quote": "Apert syndrome is a severe autosomal dominant disorder caused by recurrent FGFR2 mutations, characterized by the prenatal triad of craniosynostosis, midface hypoplasia, and symmetric syndactyly."
+        }
+      ]
+    },
+    {
+      "text": "Management of Apert syndrome requires a multidisciplinary team approach. Treatment often includes surgical interventions, orthodontics, and psychological support. Early intervention can significantly improve function and appearance.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This is a multiple-malformation syndrome and, as such, health care must involve attention to multiple systems."
+        },
+        {
+          "src": "S17",
+          "quote": "The multidisciplinary approach to AS management involves surgical interventions, orthodontics, and psychological support."
+        },
+        {
+          "src": "S17",
+          "quote": "Although no curative treatment exists, early interventions can significantly improve function and aesthetics."
+        }
+      ]
+    },
+    {
+      "text": "People with Apert syndrome may have a midface that is set back (midface retrusion), a cleft palate, and abnormalities of the genitourinary system. The condition can also affect cognitive development, although this varies from person to person.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Midface retrusion: Frequent (79-30%). Abnormality of the genitourinary system: Occasional (29-5%). Cleft palate: Occasional (29-5%)."
+        },
+        {
+          "src": "S10",
+          "quote": "Cognitive development of patients has been linked to associated CNS anomalies, timing of surgery and social aspects."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "What causes it",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Apert syndrome (AS), also known as type I acrocephalosyndactyly, is a rare congenital condition characterized by craniosynostosis resulting from missense mutations in the fibroblast growth factor receptor 2 ( FGFR2 ) gene."
+        }
+      ],
+      "value": "FGFR2 gene"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Apert syndrome is an inherited condition with autosomal dominant transmission."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Main features",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Apert syndrome is a severe autosomal dominant disorder caused by recurrent FGFR2 mutations, characterized by the prenatal triad of craniosynostosis, midface hypoplasia, and symmetric syndactyly."
+        }
+      ],
+      "value": "Craniosynostosis, midface hypoplasia, syndactyly"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the FGFR2 gene affects how the bones of the skull develop.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Apert syndrome (AS), also known as type I acrocephalosyndactyly, is a rare congenital condition characterized by craniosynostosis resulting from missense mutations in the fibroblast growth factor receptor 2 ( FGFR2 ) gene."
+        }
+      ]
+    },
+    {
+      "text": "This causes the bones of the skull to fuse together too early, a condition called craniosynostosis.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Apert syndrome is one of the several genetic syndromes associated with craniosynostosis, a condition that includes premature fusion of one or multiple cranial sutures."
+        }
+      ]
+    },
+    {
+      "text": "The early fusion of the skull bones can change the shape of the head and face.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Apert syndrome is a severe autosomal dominant disorder caused by recurrent FGFR2 mutations, characterized by the prenatal triad of craniosynostosis, midface hypoplasia, and symmetric syndactyly."
+        }
+      ]
+    },
+    {
+      "text": "The same gene change also affects the development of the fingers and toes, causing them to be joined together (syndactyly).",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Apert syndrome is a severe autosomal dominant disorder caused by recurrent FGFR2 mutations, characterized by the prenatal triad of craniosynostosis, midface hypoplasia, and symmetric syndactyly."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborn period",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        },
+        {
+          "src": "S18",
+          "quote": "Apert syndrome is a severe autosomal dominant disorder caused by recurrent FGFR2 mutations, characterized by the prenatal triad of craniosynostosis, midface hypoplasia, and symmetric syndactyly."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "The features of the condition, such as the shape of the head and the joined fingers and toes, are present at birth."
+    },
+    {
+      "text": "Infancy and childhood",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment can be separated into two phases, early (syndactyly releases) and late (functional osteotomies)."
+        },
+        {
+          "src": "S4",
+          "quote": "Craniofacial surgeries were performed on a total of 38 patients."
+        }
+      ],
+      "age": "Infancy and childhood",
+      "title": "Surgery to separate the fingers and toes is done in an early phase of treatment. Other surgeries to correct the shape of the skull and face may also be needed."
+    }
+  ],
+  "body": [
+    {
+      "text": "Head and face",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Brachyturricephaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoplasia of the maxilla: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Broad forehead: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Proptosis: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Head and face",
+      "name": "The skull may be tall and narrow (brachycephaly), and the middle of the face may be underdeveloped (midface hypoplasia). A broad forehead and eyes that appear to stick out (proptosis) are also very frequent features."
+    },
+    {
+      "text": "Hands and feet",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Toe syndactyly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Finger syndactyly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S18",
+          "quote": "the distinctive \"mitten hands/sock feet\" syndactyly pattern best visualized via advanced 3D ultrasound in late gestation."
+        }
+      ],
+      "part": "Hands and feet",
+      "name": "The fingers and toes are often joined together (syndactyly), which can look like 'mitten hands' and 'sock feet'."
+    },
+    {
+      "text": "Ears, nose, and throat",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Otitis media: Occasional (29-5%). Sensorineural hearing impairment: Occasional (29-5%). Choanal atresia: Occasional (29-5%)."
+        },
+        {
+          "src": "S8",
+          "quote": "Obstructive apneas arise because of decreased airway caliber, which may occur in the form of congenital bony nasal stenosis, choanal atresia, a deviated nasal septum, a narrowed nasopharynx, a thick long soft palate, lateral palatal swellings, and a tracheal cartilage sleeve."
+        }
+      ],
+      "part": "Ears, nose, and throat",
+      "name": "People with Apert syndrome may have problems with their ears, such as middle ear infections (otitis media) and hearing loss. They may also have a blockage in the back of the nose (choanal atresia), which can make breathing difficult."
+    },
+    {
+      "text": "Brain and nervous system",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hydrocephalus: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ventriculomegaly: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Chiari malformation: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "The condition can be associated with problems in the brain, such as an buildup of fluid (hydrocephalus) or a condition where part of the brain moves into the spinal canal (Chiari malformation)."
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular check-ups with a multidisciplinary team",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In addition to a planned strategy for surgical management, family history must be considered and consultations requested with a geneticist, ophthalmologist, child development specialist, and an otorhinolaryngologist in addition to the \"team\" members described."
+        },
+        {
+          "src": "S9",
+          "quote": "Management requires team care from infancy to adulthood."
+        }
+      ],
+      "organ": "General",
+      "test": "Multidisciplinary team review",
+      "who": "People with Apert syndrome",
+      "start": "From infancy",
+      "repeat": "As recommended by the team"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Prenatal diagnosis",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Prenatal identification of these features enables essential coordinated care, including thorough parental counseling, proactive perinatal planning for potential airway compromise, and coordinated neonatal care involving craniofacial, genetic, and neurodevelopmental specialists."
+        }
+      ]
+    },
+    {
+      "text": "Postnatal diagnosis",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "A definitive diagnosis relies on targeted FGFR2 sequencing."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Other craniosynostosis syndromes",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "These conditions, including Muenke, Saethre-Chotzen, Crouzon, Apert, Pfeiffer and craniofrontonasal syndromes, are typically caused by gain- or loss-of-function variants in key regulators of suture biology such as FGFR1/2/3, TWIST1 and TCF12."
+        }
+      ],
+      "name": "Muenke, Saethre-Chotzen, Crouzon, Pfeiffer, and craniofrontonasal syndromes"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to separate the fingers and toes",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment can be separated into two phases, early (syndactyly releases) and late (functional osteotomies)."
+        },
+        {
+          "src": "S2",
+          "quote": "There were 13 incomplete secondary syndactylies that required a subsequent operative release (10 spaces treated at the author's center and three treated elsewhere), of a total of 342 spaces (3 percent author incidence)."
+        }
+      ],
+      "name": "Syndactyly release surgery",
+      "use": "To separate the joined fingers and toes",
+      "watch": "There is a risk of the fingers or toes becoming joined again (secondary syndactyly).",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to correct the shape of the skull and face",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Posterior vault distraction osteogenesis incorporated into an updated algorithm results in a lower blood transfusion rate."
+        },
+        {
+          "src": "S4",
+          "quote": "Craniofacial surgeries were performed on a total of 38 patients."
+        }
+      ],
+      "name": "Craniofacial surgery",
+      "use": "To correct the shape of the skull and face",
+      "watch": "There is a risk of blood loss and the need for a blood transfusion.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Apert syndrome is an inherited condition with autosomal dominant transmission."
+        }
+      ],
+      "q": "How is Apert syndrome inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Quality of life",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The cohort of Apert patients presented a satisfactory quality of life."
+        }
+      ],
+      "title": "People with Apert syndrome can have a satisfactory quality of life."
+    },
+    {
+      "text": "Psychosocial support",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The quality of life for AS patients is influenced by psychosocial factors, necessitating comprehensive support for both patients and their families."
+        }
+      ],
+      "title": "Emotional and social support is important for people with Apert syndrome and their families."
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the specific gene change that is causing my child's Apert syndrome?",
+        "What are the main health issues we should watch out for in the early months?",
+        "What kind of surgeries will my child likely need, and when?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What are the risks and benefits of the proposed surgery?",
+        "How will the surgery affect my child's breathing and feeding?",
+        "What should we expect during the recovery period?"
+      ]
+    },
+    {
+      "when": "For long-term care",
+      "qs": [
+        "How will my child's development be monitored over time?",
+        "What kind of support is available for my child's education and social development?",
+        "How can we best support our child's emotional well-being?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact role of the FGFR2 gene change in causing the features of Apert syndrome is still being studied.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Although a causal gene has been defined, the precise role of this mutation in producing craniofacial dysmorphology and other related abnormalities is in the process of discovery."
+        },
+        {
+          "src": "S17",
+          "quote": "Apert syndrome (AS), also known as type I acrocephalosyndactyly, is a rare congenital condition characterized by craniosynostosis resulting from missense mutations in the fibroblast growth factor receptor 2 ( FGFR2 ) gene."
+        }
+      ]
+    },
+    {
+      "text": "The specific pathways and cell mechanisms that lead to cleft palate in Apert syndrome are not fully understood.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Although the genetic causes underlying Apert syndrome have been identified, the downstream signaling pathways and cellular mechanisms responsible for cleft palate are still elusive."
+        }
+      ]
+    }
+  ]
+}

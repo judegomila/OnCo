@@ -1,0 +1,632 @@
+{
+  "orpha": "698260",
+  "slug": "carotid-web",
+  "name": "Carotid web",
+  "synonyms": [
+    "AFMD",
+    "Atypical FMD",
+    "Atypical fibromuscular dysplasia",
+    "CaW",
+    "Carotid diaphragm"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:698260",
+      "url": "https://www.orpha.net/en/disease/detail/698260",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Patel 2022: Interventional compared with medical management of symptomatic carotid web: A systematic review",
+      "url": "https://doi.org/10.1016/j.jstrokecerebrovasdis.2022.106682",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Khan 2025: Carotid Revascularization Versus Medical Management for Ischemic Stroke with Ipsilateral Carotid Web: A Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.1002/ana.27280",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Burke 2025: Long-Term Outcomes and Management of Atypical Carotid Web in Nonagenarian",
+      "url": "https://doi.org/10.14740/jmc4339",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Asim 2024: Carotid Web Management in Symptomatic Patients: A Case Report and Literature Review",
+      "url": "https://doi.org/10.7759/cureus.73857",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Rosiak 2026: Carotid Web-Associated Ischemic Stroke in a Young Woman: Diagnostic Pitfalls and Endovascular Management",
+      "url": "https://doi.org/10.12659/ajcr.953876",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Nabhan 2026: Management Dilemma of an Asymptomatic Carotid Web in a High-Risk Patient: A Case Report",
+      "url": "https://doi.org/10.7759/cureus.105420",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Zhang 2018: A Systematic Literature Review of Patients With Carotid Web and Acute Ischemic Stroke",
+      "url": "https://doi.org/10.1161/strokeaha.118.021907",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Mac 2020: Carotid web: an occult mechanism of embolic stroke",
+      "url": "https://doi.org/10.1136/jnnp-2020-323938",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Liang 2023: The carotid web: Current research status and imaging features",
+      "url": "https://doi.org/10.3389/fnins.2023.1104212",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Zedde 2025: Carotid Web: An Update Focusing on Its Relationship With Fibromuscular Dysplasia and Therapeutic Strategy",
+      "url": "https://doi.org/10.5853/jos.2025.00626",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Rivoire 2025: Carotid web: Pathophysiology, diagnostic, and therapeutic options. A narrative review",
+      "url": "https://doi.org/10.1177/1358863x241282635",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Guglielmi 2021: Assessment of Recurrent Stroke Risk in Patients With a Carotid Web",
+      "url": "https://doi.org/10.1001/jamaneurol.2021.1101",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "NCT06336083: Familial Form of Carotid Web: a Doppler Ultrasound Study",
+      "url": "https://clinicaltrials.gov/study/NCT06336083",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "A carotid web is a small, shelf-like growth inside the main artery in the neck that carries blood to the brain. It is not caused by fatty build-up. It can send a clot to the brain and cause a stroke. This is more likely in younger people who do not have the usual stroke risk factors. Doctors can easily miss it unless they think to look for it.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Carotid web (CaW) is non-atheromatous, shelf-like intraluminal projection, generally affecting the posterolateral wall of the proximal internal carotid artery, and associated with embolic stroke, particularly in younger patients without traditional stroke risk factors."
+      },
+      {
+        "src": "S6",
+        "quote": "It is easy to miss the diagnosis without a high index of suspicion."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Carotid web is a non-atherosclerotic, shelf-like projection of fibrous tissue. It is considered an atypical form of intimal fibromuscular dysplasia. The web disrupts normal blood flow, creating areas of stagnation that favor thrombus formation and subsequent embolism.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Internal carotid artery webs (ICAWs) have been described as noninflammatory, nonatherosclerotic shelf-like projections of intimal fibrous tissue which may be the culprit for embolic stroke of unknown origin. Carotid webs are an atypical form of intimal fibromuscular dysplasia (FMD) and internal carotid webs create areas of stagnation and recirculation distal to the web that favor thrombus formation and embolism."
+        }
+      ]
+    },
+    {
+      "text": "One review looked at 282 people with a symptomatic carotid web. Their average age was 49.5 years. 61.7% were women. 76.6% were black. Common stroke risk factors were less common here than in other stroke types. These included high blood pressure in 28.6%, high cholesterol in 14.6%, diabetes in 7.0%, and smoking in 19.8%.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Among a total of symptomatic 282 CaW patients across 14 series, age was 49.5 (44-55.7) years, 61.7% were women, and 76.6% were black. Traditional stroke risk factors were less frequent than the other stroke causes, including hypertension in 28.6%, hyperlipidemia 14.6%, DM 7.0%, and smoking 19.8%."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is challenging because the web is subtle and does not typically cause significant stenosis. It can be missed or misdiagnosed as an atherosclerotic plaque, dissection, or thrombus. It can be readily visualised on computed tomography angiography. Duplex ultrasound is operator-dependent and may miss the lesion.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Although they can be readily visualised on CTA, carotid webs may be missed or misinterpreted because they do not typically cause haemodynamically significant stenosis and can mimic arterial dissection, non-calcified atherosclerotic plaque and intraluminal thrombus."
+        },
+        {
+          "src": "S6",
+          "quote": "Colour duplex ultrasonography is the current first-line imaging modality for the investigation of extracranial carotid artery disease, but it is operator-dependent, which could be a factor leading to carotid artery webs being misdiagnosed as isolated atherosclerotic plaques."
+        }
+      ]
+    },
+    {
+      "text": "In one study of 30 people with a carotid web, 17% had a recurrent stroke within 2 years. A meta-analysis found a significantly lower risk of recurrent ischaemic stroke with carotid revascularization.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "During 2 years of follow-up, 5 of 30 patients (17%) with CW had a recurrent stroke compared with 5 of 168 patients (3%) without CW (adjusted hazard ratio, 4.9; 95% CI, 1.4-18.1)."
+        },
+        {
+          "src": "S4",
+          "quote": "The meta-analysis revealed a significantly lower risk of recurrent ischemic stroke with carotid revascularization (relative risk 0.11, 95% confidence interval 0.06-0.28, p 2 = 14.5%)."
+        }
+      ]
+    },
+    {
+      "text": "The management of asymptomatic carotid webs remains uncertain, with no specific guidelines available. Current practice varies, with some experts advocating observation alone while others suggest antiplatelet therapy.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In asymptomatic carotid webs with no thrombus, the optimal preventive strategy remains uncertain. Some experts advocate observation alone in the absence of thrombus or neurological symptoms, whereas others suggest antiplatelet therapy due to the theoretical risk of thrombus formation within the flow-disturbance zone created by the web."
+        },
+        {
+          "src": "S15",
+          "quote": "No guidelines are available to manage patients with asymptomatic CaWebs."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Carotid web is a rare cause of stroke, estimated to account for 1-2% of all ischemic strokes and up to 10-20% of cryptogenic strokes in young adults.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "CaW is estimated to account for approximately 1% to 2% of all ischemic strokes and up to 10% to 20% of cryptogenic strokes in young adults, making its recognition clinically important despite its rarity."
+        }
+      ],
+      "value": "1-2% of all ischemic strokes"
+    },
+    {
+      "text": "The mean age of presentation is 49.5 years, with women more frequently affected than men.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Among a total of symptomatic 282 CaW patients across 14 series, age was 49.5 (44-55.7) years, 61.7% were women, and 76.6% were black."
+        }
+      ],
+      "value": "Mean age 49.5 years"
+    },
+    {
+      "text": "In one study of 30 people with a carotid web, 17% had a recurrent stroke within 2 years.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "During 2 years of follow-up, 5 of 30 patients (17%) with CW had a recurrent stroke compared with 5 of 168 patients (3%) without CW (adjusted hazard ratio, 4.9; 95% CI, 1.4-18.1)."
+        }
+      ],
+      "value": "17% recurrence within 2 years"
+    },
+    {
+      "text": "Carotid revascularization (endarterectomy or stenting) is associated with significantly lower recurrence rates compared to medical management alone.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The meta-analysis revealed a significantly lower risk of recurrent ischemic stroke with carotid revascularization (relative risk 0.11, 95% confidence interval 0.06-0.28, p 2 = 14.5%)."
+        }
+      ],
+      "value": "Significantly lower recurrence with revascularization"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A shelf-like projection of fibrous tissue forms in the internal carotid artery. It creates areas of stagnation and recirculation distal to the web that favour thrombus formation and embolism.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Internal carotid artery webs (ICAWs) have been described as noninflammatory, nonatherosclerotic shelf-like projections of intimal fibrous tissue which may be the culprit for embolic stroke of unknown origin."
+        },
+        {
+          "src": "S5",
+          "quote": "Internal carotid webs create areas of stagnation and recirculation distal to the web that favor thrombus formation and embolism."
+        }
+      ]
+    },
+    {
+      "text": "The web creates areas of blood stagnation and recirculation distal to the lesion, which favor the formation of blood clots (thrombus).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "internal carotid webs create areas of stagnation and recirculation distal to the web that favor thrombus formation and embolism."
+        }
+      ]
+    },
+    {
+      "text": "A clot forms on or near the web and can break loose, traveling through the bloodstream.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Altered haemodynamics distal to the web cause flow stagnation and remote embolisation of fibrin-based clots."
+        }
+      ]
+    },
+    {
+      "text": "In one case report, a clot blocked a blood vessel in the brain, causing an ischemic stroke with symptoms such as speech difficulties and weakness.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "A 40-year-old woman presented with sudden speech disturbances and right-sided weakness. Neurological examination revealed mixed aphasia and mild right hemiparesis (National Institutes of Health Stroke Scale score of 8)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Carotid web has been reported in older adults, including a rare case in a 90-year-old man.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We describe a rare case of a 90-year-old male who presented with a significantly sclerosed symptomatic right ICAW without evidence of comorbid atherosclerotic disease."
+        }
+      ],
+      "age": "Older adults (rare, up to 90 years)",
+      "title": "Rare in older adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "A carotid web is often found in the carotid bulb or at the start of the internal carotid artery. It is a thin layer of tissue that grows from the artery wall and sticks out into the open space inside the vessel.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The carotid web is commonly found in the carotid bulb or the beginning of the internal carotid artery. It presents as a thin layer of proliferative intimal tissue originating from the arterial wall and extending into the vessel lumen."
+        }
+      ],
+      "part": "Internal carotid artery (carotid bulb)",
+      "name": "Carotid web location"
+    },
+    {
+      "text": "The web disrupts normal blood flow in the carotid artery, creating areas of stagnation that favor clot formation and embolism.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "internal carotid webs create areas of stagnation and recirculation distal to the web that favor thrombus formation and embolism."
+        }
+      ],
+      "part": "Brain (via embolism from carotid artery)",
+      "name": "Stroke mechanism"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often challenging because the web is subtle and does not typically cause significant stenosis. It is easily missed or misdiagnosed as an atherosclerotic plaque, dissection, or thrombus. A high index of suspicion is needed.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Although they can be readily visualised on CTA, carotid webs may be missed or misinterpreted because they do not typically cause haemodynamically significant stenosis and can mimic arterial dissection, non-calcified atherosclerotic plaque and intraluminal thrombus."
+        },
+        {
+          "src": "S6",
+          "quote": "It is easy to miss the diagnosis without a high index of suspicion."
+        }
+      ]
+    },
+    {
+      "text": "Computed tomography angiography (CTA) is the most reliable imaging modality for diagnosing carotid web. It can resolve calcium and create multiplanar reconstructions, which are essential to visualize the shelf-like morphology.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "It is best demonstrated and diagnosed on CT angiography (CTA) of the neck because of its ability to resolve calcium and create multiplanar reconstructions."
+        },
+        {
+          "src": "S7",
+          "quote": "In some cases, sagittal CTA reconstruction is essential to reveal its shelf-like morphology."
+        }
+      ]
+    },
+    {
+      "text": "Colour duplex ultrasound is the main first test used to check for problems in the carotid arteries outside the skull. However, the result depends on the skill of the person doing the scan. This can lead to carotid webs being mistaken for simple fatty build-up. Webs are easy to miss on ultrasound. It is wise to use a second test, such as a CT angiogram, before deciding a web is not the cause.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Colour duplex ultrasonography is the current first-line imaging modality for the investigation of extracranial carotid artery disease, but it is operator-dependent, which could be a factor leading to carotid artery webs being misdiagnosed as isolated atherosclerotic plaques."
+        },
+        {
+          "src": "S6",
+          "quote": "Carotid artery webs are easily overlooked on ultrasound, and a second modality, such as CTA, is advisable before ruling out this aetiology."
+        }
+      ]
+    },
+    {
+      "text": "Digital subtraction angiography (DSA) is considered the gold standard when interventional treatment is planned or when there is diagnostic uncertainty. It can directly visualize the altered hemodynamics associated with the web.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "DSA is usually considered in cases of diagnostic uncertainty and when interventional treatment of ischemic stroke or carotid web is considered."
+        },
+        {
+          "src": "S5",
+          "quote": "The altered hemodynamics associated with carotid webs can be directly visualized by digital subtraction angiography, although this was not performed for this patient."
+        }
+      ]
+    },
+    {
+      "text": "A comprehensive workup is necessary to exclude other causes of stroke, including cardiac sources (echocardiography, Holter ECG), autoimmune disorders, and thrombophilia. This is particularly important in younger patients.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "To exclude alternative stroke etiologies, Holter ECG monitoring, transthoracic echocardiography, and transesophageal echocardiography were performed. No clinically significant arrhythmias, structural cardiac abnormalities, or patent foramen ovale were identified."
+        },
+        {
+          "src": "S7",
+          "quote": "Given the patient’s young age, history of recurrent miscarriages, and heavy menstrual bleeding, the diagnostic workup was extended to include evaluation for autoimmune disorders and inherited or acquired thrombophilia."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Carotid web can be mistaken for an atherosclerotic plaque, particularly an ulcerated plaque. However, atherosclerotic plaques are often irregular and frequently contain calcifications, whereas carotid webs are smooth and non-calcified.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "On DUS, a carotid web appears as a smooth, shelf-like projection with no calcification. However, atherosclerotic plaques are often irregular and frequently contain calcifications."
+        },
+        {
+          "src": "S7",
+          "quote": "The most frequently reported diagnostic pitfall is misclassifying CaW as an ulcerated atherosclerotic plaque."
+        }
+      ],
+      "name": "Atherosclerotic plaque"
+    },
+    {
+      "text": "A tear in the artery lining usually shows up as a flap, a spiral shape, and two channels (true and false). Blood clots often look uneven or move around. A CT angiogram also did not show the usual signs of an artery tear, such as a long narrow section, a double channel, or a flap.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Dissection usually presents as an intimal flap, spiral configuration, and the presence of true and false lumens, whereas thrombi often appear irregular or mobile."
+        },
+        {
+          "src": "S7",
+          "quote": "CTA also did not demonstrate typical imaging features of arterial dissection, such as long-segment stenosis, a double lumen, or an intimal flap."
+        }
+      ],
+      "name": "Carotid artery dissection"
+    },
+    {
+      "text": "Thrombi often appear irregular or mobile, whereas carotid webs are smooth and shelf-like.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "thrombi often appear irregular or mobile."
+        },
+        {
+          "src": "S9",
+          "quote": "On DUS, a carotid web appears as a smooth, shelf-like projection with no calcification."
+        }
+      ],
+      "name": "Intraluminal thrombus"
+    },
+    {
+      "text": "Carotid web can be mistaken for fibromuscular dysplasia (FMD) or a pseudoaneurysm.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "CaW is also frequently overlooked or misdiagnosed as carotid dissection, carotid bulb thrombus, fibromuscular dysplasia, pseudoaneurysm, or non-calcified plaque."
+        }
+      ],
+      "name": "Fibromuscular dysplasia or pseudoaneurysm"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Mechanically, placing a stent in the carotid artery pushes the web flat against the artery wall. This smooths the inner surface and reduces uneven blood flow that can encourage clots. Because it is a minor procedure, carotid artery stenting is often chosen for young adults.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Mechanically, carotid artery stenting apposes the CaW against the arterial wall, smoothing the luminal surface and reducing local flow disturbances that favor thrombus formation."
+        },
+        {
+          "src": "S7",
+          "quote": "Consequently, carotid artery stenting is often preferred in young adults due to its minimally invasive nature."
+        }
+      ],
+      "name": "Carotid artery stenting",
+      "use": "To smooth the luminal surface and prevent recurrent stroke in symptomatic patients",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Antiplatelet therapy is recommended for secondary stroke prevention in people with a carotid web in the territory of their stroke or transient ischaemic attack when no other cause is found. In one study of 30 people with a carotid web, 17% had a recurrent stroke within 2 years.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "During 2 years of follow-up, 5 of 30 patients (17%) with CW had a recurrent stroke compared with 5 of 168 patients (3%) without CW (adjusted hazard ratio, 4.9; 95% CI, 1.4-18.1)."
+        },
+        {
+          "src": "S9",
+          "quote": "The 2021 American Heart Association/American Stroke Association guideline for prevention of stroke in patients with stroke or transient ischemic attack recommends antiplatelet therapy (Class I, Level B-NR) in patients with carotid webs within the vascular territory of ischemic stroke or transient ischemic attack in whom no alternative cause of stroke is identified."
+        }
+      ],
+      "name": "Antiplatelet therapy",
+      "use": "For secondary stroke prevention in symptomatic patients",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Blood-thinning medication may be a better medical choice. It might stop clots from forming in the still pocket of the carotid web. However, there is limited evidence in medical records. Also, the fibrous web may not change shape on its own, so most patients may need a permanent fix.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Anticoagulation may be a preferable medical option, as it may prevent thrombus forming in the static pocket of the carotid web. However, evidence is limited in the literature, and the presence of the fibrous web without remodeling potential may require definitive treatment in most patients."
+        }
+      ],
+      "name": "Anticoagulant therapy",
+      "use": "To prevent thrombus formation in symptomatic patients",
+      "watch": "Limited evidence; may not be sufficient in most patients",
+      "standing": "In use"
+    },
+    {
+      "text": "For asymptomatic carotid webs, management remains uncertain. Some experts advocate observation alone, while others suggest antiplatelet therapy. There are no specific guidelines for asymptomatic cases.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In asymptomatic carotid webs with no thrombus, the optimal preventive strategy remains uncertain. Some experts advocate observation alone in the absence of thrombus or neurological symptoms, whereas others suggest antiplatelet therapy due to the theoretical risk of thrombus formation within the flow-disturbance zone created by the web."
+        },
+        {
+          "src": "S15",
+          "quote": "No guidelines are available to manage patients with asymptomatic CaWebs."
+        }
+      ],
+      "name": "Observation or antiplatelet therapy",
+      "use": "For asymptomatic carotid webs",
+      "watch": "Uncertain benefit; no specific guidelines",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "There is no evidence of familial forms of carotid web. However, a study is currently recruiting to determine the prevalence of carotid web among relatives of patients with carotid web using carotid Doppler ultrasound.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "There is no evidence of familial forms of carotid web. The aim of this study is to determine the prevalence of carotid web among relatives of patient with carotid web using carotid doppler ultrasound."
+        }
+      ],
+      "q": "Is carotid web inherited?"
+    },
+    {
+      "text": "Orphanet lists the inheritance as 'Not applicable', suggesting it is not considered a hereditary condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "What is the inheritance pattern?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with carotid web, particularly those who are younger, may have a greater life-long risk of stroke recurrence. This makes preventative intervention important.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Since carotid webs are more common in a population of relatively younger patients, this group might be expected to have a greater life-long risk of stroke recurrence, with preventative intervention, therefore, being more likely to be of benefit."
+        }
+      ],
+      "title": "Long-term risk"
+    },
+    {
+      "text": "People with carotid web who are asymptomatic may be advised to make lifestyle changes, such as smoking cessation and regular physical activity, to reduce overall cardiovascular risk.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Intensive lifestyle modification, including smoking cessation and structured physical activity, was strongly recommended."
+        }
+      ],
+      "title": "Lifestyle modifications"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is carotid revascularization or medical management the preferred treatment for symptomatic carotid web?",
+      "a": {
+        "text": "Carotid revascularization (endarterectomy or stenting) is associated with significantly lower recurrence rates compared to medical management alone.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "The meta-analysis revealed a significantly lower risk of recurrent ischemic stroke with carotid revascularization (relative risk 0.11, 95% confidence interval 0.06-0.28, p 2 = 14.5%)."
+          }
+        ]
+      },
+      "b": {
+        "text": "In one study of 30 people with a carotid web, 17% had a recurrent stroke within 2 years. Guidelines recommend antiplatelet therapy for people with a carotid web in the territory of their stroke or transient ischaemic attack when no other cause is found.",
+        "evidence": [
+          {
+            "src": "S20",
+            "quote": "During 2 years of follow-up, 5 of 30 patients (17%) with CW had a recurrent stroke compared with 5 of 168 patients (3%) without CW (adjusted hazard ratio, 4.9; 95% CI, 1.4-18.1)."
+          },
+          {
+            "src": "S9",
+            "quote": "The 2021 American Heart Association/American Stroke Association guideline for prevention of stroke in patients with stroke or transient ischemic attack recommends antiplatelet therapy (Class I, Level B-NR) in patients with carotid webs within the vascular territory of ischemic stroke or transient ischemic attack in whom no alternative cause of stroke is identified."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Is carotid endarterectomy or carotid artery stenting the preferred revascularization method?",
+      "a": {
+        "text": "Carotid endarterectomy carries a lower risk of periprocedural stroke and is favored by some surgeons, particularly given the circumferential, fibrotic nature of these lesions.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "We would favor carotid endarterectomy over carotid artery stenting given the circumferential, fibrotic nature of these lesions."
+          },
+          {
+            "src": "S7",
+            "quote": "While carotid endarterectomy carries a lower risk of periprocedural stroke, and carotid artery stenting carries a lower risk of open surgical complications, young patients show similar outcomes for both procedures."
+          }
+        ]
+      },
+      "b": {
+        "text": "Carotid artery stenting is often preferred in young adults because it is minimally invasive.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "Consequently, carotid artery stenting is often preferred in young adults due to its minimally invasive nature."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "How certain are you that this is a carotid web and not another condition like a plaque or dissection?",
+        "What imaging tests do you recommend to confirm the diagnosis?",
+        "What other causes of stroke have been ruled out?"
+      ]
+    },
+    {
+      "when": "Discussing treatment",
+      "qs": [
+        "What are the risks and benefits of surgery versus stenting for my case?",
+        "How effective is medical management alone in preventing another stroke?",
+        "What follow-up imaging will I need after treatment?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What lifestyle changes can I make to reduce my risk of another stroke?",
+        "How often will I need to be monitored for recurrence?",
+        "What symptoms should I watch for that would require immediate medical attention?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The true prevalence of carotid web in the general population remains unknown, though it is estimated to be less than 1%.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Their prevalence in the general population remains unknown but is estimated to be less than 1%, with a higher prevalence reported among women of African descent."
+        }
+      ]
+    },
+    {
+      "text": "There are no specific guidelines available for the management of asymptomatic carotid webs.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "No guidelines are available to manage patients with asymptomatic CaWebs."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause is still only a theory. However, it is seen as a condition affecting a relatively younger group of people who have strokes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The exact aetiology remains theoretical, but it is regarded as a condition of a relatively younger stroke population."
+        }
+      ]
+    },
+    {
+      "text": "The natural history and optimal management of carotid web are unclear, and there are no randomized controlled trials about therapy.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The natural history and optimal management of CW are unclear."
+        },
+        {
+          "src": "S14",
+          "quote": "Treatment options in symptomatic cases include medical therapy (single or dual antiplatelets) or interventional approach (surgery or stenting), but there are no randomized controlled trials about therapy."
+        }
+      ]
+    }
+  ]
+}

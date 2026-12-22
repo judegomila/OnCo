@@ -1,0 +1,775 @@
+{
+  "orpha": "228349",
+  "slug": "cln2-disease",
+  "name": "CLN2 disease",
+  "synonyms": [
+    "NCL2",
+    "Neuronal ceroid lipofuscinosis type 2"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:228349",
+      "url": "https://www.orpha.net/en/disease/detail/228349",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Williams 2017: Management Strategies for CLN2 Disease",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2017.01.034",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Fietz 2016: Diagnosis of neuronal ceroid lipofuscinosis type 2 (CLN2 disease): Expert recommendations for early detection and laboratory diagnosis",
+      "url": "https://doi.org/10.1016/j.ymgme.2016.07.011",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Mole 2021: Guidelines on the diagnosis, clinical assessments, treatment and management for CLN2 disease patients",
+      "url": "https://doi.org/10.1186/s13023-021-01813-5",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Schwering 2021: Development of the \"Hamburg Best Practice Guidelines for ICV-Enzyme Replacement therapy (ERT) in CLN2 Disease\" Based on 6 Years Treatment Experience in 48 Patients",
+      "url": "https://doi.org/10.1177/0883073821989154",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Sampaio 2023: Clinical management and diagnosis of CLN2 disease: consensus of the Brazilian experts group",
+      "url": "https://doi.org/10.1055/s-0043-1761434",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Fote 2025: Management of positive cerebrospinal fluid cultures from intraventricular reservoirs of neuronal ceroid lipofuscinosis type 2 patients: one institution's experience",
+      "url": "https://doi.org/10.3171/2025.4.peds24452",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Specchio 2020: Changing Times for CLN2 Disease: The Era of Enzyme Replacement Therapy",
+      "url": "https://doi.org/10.2147/tcrm.s241048",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Kohlschütter 2016: CLN2 Disease (Classic Late Infantile Neuronal Ceroid Lipofuscinosis)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27491216/",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Nickel 2018: Disease characteristics and progression in patients with late-infantile neuronal ceroid lipofuscinosis type 2 (CLN2) disease: an observational cohort study",
+      "url": "https://doi.org/10.1016/s2352-4642(18)30179-2",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "NCT05791864: A Registrational Study of TTX-381 to Treat Vision Loss in CLN2 Disease",
+      "url": "https://clinicaltrials.gov/study/NCT05791864",
+      "kind": "trial"
+    },
+    "S28": {
+      "label": "FDA label: Brineura",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=485ab3c5-0359-4878-872f-2fe1e7df4047",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "CLN2 disease is a rare, inherited condition that causes the brain and eyes to deteriorate rapidly in early childhood. It is caused by a missing enzyme, leading to a build-up of waste in nerve cells. A treatment called cerliponase alfa can slow the loss of walking.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "CLN2 disease (neuronal ceroid lipofuscinosis type 2) is a rare, autosomal recessive, pediatric-onset, rapidly progressive neurodegenerative lysosomal storage disorder caused by tripeptidyl peptidase 1 (TPP1) enzyme deficiency, and is characterized by language delay, seizures, rapid cognitive and motor decline, blindness, and early death."
+      },
+      {
+        "src": "S10",
+        "quote": "The deficiency of TPP1 causes the lysosomal accumulation of a material called ceroid lipofuscin."
+      },
+      {
+        "src": "S28",
+        "quote": "BRINEURA is indicated to slow the loss of ambulation in pediatric patients with neuronal ceroid lipofuscinosis type 2 (CLN2 disease), also known as tripeptidyl peptidase 1 (TPP1) deficiency."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "CLN2 disease is a rare, inherited lysosomal storage disorder. It is caused by a deficiency of the enzyme tripeptidyl peptidase 1 (TPP1), which leads to a build-up of waste material called ceroid lipofuscin in the brain and retina. This causes progressive loss of nerve cells, resulting in dementia, epilepsy, and blindness.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CLN2 disease (neuronal ceroid lipofuscinosis type 2) is a rare, autosomal recessive, pediatric-onset, rapidly progressive neurodegenerative lysosomal storage disorder caused by tripeptidyl peptidase 1 (TPP1) enzyme deficiency, and is characterized by language delay, seizures, rapid cognitive and motor decline, blindness, and early death."
+        },
+        {
+          "src": "S10",
+          "quote": "The deficiency of TPP1 causes the lysosomal accumulation of a material called ceroid lipofuscin."
+        },
+        {
+          "src": "S10",
+          "quote": "The disease affects mainly the brain and the retina and is characterized by progressive dysfunction of the central nervous system, leading to dementia, epilepsy, loss of motor function and blindness."
+        }
+      ]
+    },
+    {
+      "text": "The classic form of the disease typically begins between the ages of 2 and 4 years. Early signs are often a delay in speech and the start of seizures. This is followed by a rapid decline in the child's ability to walk, talk, and see. Without treatment, the disease leads to death in childhood or early adolescence.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CLN2 disease most commonly presents with seizures and/or ataxia in the late-infantile period (ages 2-4), often in combination with a history of language delay, followed by progressive childhood dementia, motor and visual deterioration, and early death."
+        },
+        {
+          "src": "S16",
+          "quote": "In the combined DEM-CHILD and WCMC dataset, median age was 35·0 months (IQR 24·0-38·5) at first clinical symptom, 37·0 months (IQR 35·0 -42·0) at first seizure, and 54·0 months (IQR 47·5-60·0) at diagnosis."
+        },
+        {
+          "src": "S9",
+          "quote": "Neuronal ceroid lipofuscinosis type 2 (CLN2 disease) is a progressive neurodegenerative disease that results in early-onset, severe, progressive, neurological disabilities, leading to death in late childhood or early adolescence."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be delayed because the early symptoms are common in other childhood conditions. Confirmation requires a blood test to show low levels of the TPP1 enzyme and a genetic test to find two faulty copies of the TPP1 gene. An electroencephalogram (EEG) showing a specific reaction to flashing lights can also support the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Early diagnosis is important to optimize clinical care and improve outcomes; however, currently, delays in diagnosis are common due to low disease awareness, nonspecific clinical presentation, and limited access to diagnostic testing in some regions."
+        },
+        {
+          "src": "S3",
+          "quote": "To confirm clinical suspicion of CLN2 disease, the recommended gold standard for laboratory diagnosis is demonstration of deficient TPP1 enzyme activity (in leukocytes, fibroblasts, or dried blood spots) and the identification of causative mutations in each allele of the TPP1/CLN2 gene."
+        },
+        {
+          "src": "S6",
+          "quote": "The most suggestive electroencephalographic pattern of CLN2 is a flash-by-flash generalized or occipital photoparoxystic response especially to low-frequency stimulus (1–2Hz)"
+        }
+      ]
+    },
+    {
+      "text": "Management of CLN2 disease requires a team of specialists. Care focuses on maintaining quality of life. As the disease progresses, the focus shifts from maintaining function to ensuring quality of life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Management goals and strategies are consistent among experts globally and are guided by the principles of pediatric palliative care. Goals and interventions evolve as the disease progresses, with a shift in focus from maintenance of function early in the disease to maintenance of quality of life. A multidisciplinary approach is critical for optimal patient care."
+        },
+        {
+          "src": "S4",
+          "quote": "A paediatric neurologist, rare disease specialist with clinical experience in CLN2 disease supported by a local multidisciplinary team, should lead the patient’s care"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "CLN2 disease is very rare, with an estimated 14,000 people affected worldwide.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is estimated that 14,000 people in the world have CLN2."
+        }
+      ],
+      "value": "14,000"
+    },
+    {
+      "text": "The classic form of the disease usually starts between the ages of 2 and 4 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CLN2 disease most commonly presents with seizures and/or ataxia in the late-infantile period (ages 2-4), often in combination with a history of language delay, followed by progressive childhood dementia, motor and visual deterioration, and early death."
+        }
+      ],
+      "value": "2-4 years"
+    },
+    {
+      "text": "A specific treatment, cerliponase alfa, is available to slow the loss of walking.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "BRINEURA is indicated to slow the loss of ambulation in pediatric patients with neuronal ceroid lipofuscinosis type 2 (CLN2 disease), also known as tripeptidyl peptidase 1 (TPP1) deficiency."
+        }
+      ],
+      "value": "Cerliponase alfa"
+    },
+    {
+      "text": "The disease is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A fever, headache, or vomiting after a treatment infusion could be a sign of a serious infection of the device used to give the medicine. This needs immediate medical attention.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "watch for signs of infection and increased intracranial pressure (eg, swelling of skin around device, headache, cerebrospinal fluid leakage, vomiting, fever, and changes in mental status); seek immediate medical care if any of these signs occur—patients are equipped with an emergency phone number to contact the NCL expert team 24/7"
+        }
+      ],
+      "sign": "Fever, headache, or vomiting after a treatment infusion"
+    },
+    {
+      "text": "Seizures in CLN2 disease can be life-threatening. A plan for emergency treatment should be in place for home and school.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Seizures in CLN2 disease can be life-threatening, and emergency seizure management plans for home and school should be put in place."
+        }
+      ],
+      "sign": "A seizure"
+    },
+    {
+      "text": "Signs of a severe allergic reaction, including anaphylaxis, are a medical emergency.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "Inform patients and caregivers of the symptoms of life-threatening hypersensitivity reactions, including anaphylaxis and to seek immediate medical care should symptoms occur."
+        }
+      ],
+      "sign": "Signs of a severe allergic reaction"
+    }
+  ],
+  "how": [
+    {
+      "text": "A child inherits two faulty copies of the gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "This means the body does not make enough of the TPP1 enzyme, which is needed to break down waste in the cells.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The deficiency of TPP1 causes the lysosomal accumulation of a material called ceroid lipofuscin."
+        }
+      ]
+    },
+    {
+      "text": "Waste material called ceroid lipofuscin builds up in the cells of the brain and eyes.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The deficiency of TPP1 causes the lysosomal accumulation of a material called ceroid lipofuscin."
+        },
+        {
+          "src": "S10",
+          "quote": "The disease affects mainly the brain and the retina and is characterized by progressive dysfunction of the central nervous system, leading to dementia, epilepsy, loss of motor function and blindness."
+        }
+      ]
+    },
+    {
+      "text": "This build-up leads to a loss of brain function.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The deficiency of TPP1 causes the lysosomal accumulation of a material called ceroid lipofuscin."
+        },
+        {
+          "src": "S10",
+          "quote": "The disease affects mainly the brain and the retina and is characterized by progressive dysfunction of the central nervous system, leading to dementia, epilepsy, loss of motor function and blindness."
+        }
+      ]
+    },
+    {
+      "text": "The child then develops symptoms such as speech delay, seizures, and a loss of the ability to walk and see.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CLN2 disease (neuronal ceroid lipofuscinosis type 2) is a rare, autosomal recessive, pediatric-onset, rapidly progressive neurodegenerative lysosomal storage disorder caused by tripeptidyl peptidase 1 (TPP1) enzyme deficiency, and is characterized by language delay, seizures, rapid cognitive and motor decline, blindness, and early death."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before age 2, children usually develop normally.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Except for frequent language delay, affected children develop normally until age 2-4 years followed by a sudden onset of seizures and a rapid decline in psychomotor function, leading to death by early adolescence."
+        }
+      ],
+      "age": "0-2 years",
+      "title": "Normal early development"
+    },
+    {
+      "text": "Between ages 2 and 4, the first signs often appear, such as a delay in speech or the start of seizures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CLN2 disease most commonly presents with seizures and/or ataxia in the late-infantile period (ages 2-4), often in combination with a history of language delay, followed by progressive childhood dementia, motor and visual deterioration, and early death."
+        }
+      ],
+      "age": "2-4 years",
+      "title": "First symptoms appear"
+    },
+    {
+      "text": "After the first symptoms, the child's ability to walk, talk, and see declines rapidly. Blindness typically develops by age 5 or 6.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Multiple forms of CLN2 disease exist. In the more common form of the disease patients present with slowing of development and psychomotor regression, language delay and typically followed by epilepsy between the ages of 2 and 4, subsequently developing retinal degeneration and blindness by 5 or 6 years of age."
+        }
+      ],
+      "age": "4-6 years",
+      "title": "Rapid decline in abilities"
+    },
+    {
+      "text": "In the later stages, the child becomes unable to walk or talk. The focus of care shifts to maintaining school attendance and social interactions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although children with untreated CLN2 disease are typically unable to walk, talk and are visually impaired by the age of 6, hearing is preserved, and it is essential to maintain school attendance for as long as possible and continue social interactions."
+        }
+      ],
+      "age": "6+ years",
+      "title": "Advanced disease"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain is the main part of the body affected. The disease causes progressive dysfunction of the central nervous system, leading to dementia, seizures, and a loss of movement and coordination.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The disease affects mainly the brain and the retina and is characterized by progressive dysfunction of the central nervous system, leading to dementia, epilepsy, loss of motor function and blindness."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The eyes are also affected. The disease causes the retina, the light-sensitive layer at the back of the eye, to degenerate, leading to blindness.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Multiple forms of CLN2 disease exist. In the more common form of the disease patients present with slowing of development and psychomotor regression, language delay and typically followed by epilepsy between the ages of 2 and 4, subsequently developing retinal degeneration and blindness by 5 or 6 years of age."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The muscles and joints can be affected. This can lead to stiffness (spasticity) and involuntary movements.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The complex movement disorder phenotype associated with CLN2 disease includes non-epileptic myoclonus as a hallmark as well as dystonia, spasticity, chorea, athetosis, and tremors."
+        }
+      ],
+      "part": "Muscles and joints",
+      "name": "Muscles and joints"
+    },
+    {
+      "text": "The lungs can be affected in the later stages. Breathing problems can become serious.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Respiratory complications may quickly become life-threatening, especially in the latter stages of CLN2 disease."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A specialist eye check is recommended every 6 months, or at least once a year.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Age-appropriate evaluations by an ophthalmologist are recommended every 6 months if possible, or at least annually"
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Eye examination",
+      "who": "Ophthalmologist",
+      "start": "Diagnosis",
+      "repeat": "Every 6 months or annually"
+    },
+    {
+      "text": "A scan of the brain (MRI) is recommended at diagnosis and can be repeated as needed to monitor the disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "MRI of the brain is recommended at diagnosis if not already performed in patients with CLN2 and should be repeated as needed"
+        }
+      ],
+      "organ": "Brain",
+      "test": "MRI scan",
+      "who": "",
+      "start": "Diagnosis",
+      "repeat": "As needed"
+    },
+    {
+      "text": "A test of the brain's electrical activity (EEG) is used to monitor the disease progression.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In order to monitor the disease progression, it is recommended that a patient receives baseline assessment to track disease progression, a series of tests where possible including EEG, Visual Exam, Epilepsy Record and Medication Utilisations, a record of MRI scans and cognitive testing. These exams focusing on physical and neurological manifestations should be repeated on an interval agreed to by the MDT (6 months or annually)"
+        }
+      ],
+      "organ": "Brain",
+      "test": "EEG",
+      "who": "",
+      "start": "Diagnosis",
+      "repeat": "Every 6 months or annually"
+    },
+    {
+      "text": "Regular multi-system assessments are recommended to track how the disease is progressing and to plan care.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Ongoing and regular multi-system monitoring and assessments are recommended to track the natural history of CLN2, monitor the impact of treatment and assess the need for treatment interventions to manage the symptoms of CLN2. These should be conducted at every clinic visit, annually or in some cases as clinically indicated"
+        }
+      ],
+      "organ": "Whole body",
+      "test": "Clinical assessment",
+      "who": "",
+      "start": "",
+      "repeat": "At every clinic visit, annually, or as needed"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors may suspect CLN2 disease in a young child who has a delay in speech and new seizures. An EEG test, which records the brain's electrical activity, can show a specific pattern of reaction to flashing lights that is common in this condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Late-infantile CLN2 disease should be considered in young children with delayed acquisition of, or decline in, language and new onset of seizures."
+        },
+        {
+          "src": "S6",
+          "quote": "The most suggestive electroencephalographic pattern of CLN2 is a flash-by-flash generalized or occipital photoparoxystic response especially to low-frequency stimulus (1–2Hz)"
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis is confirmed by a blood test that shows low levels of the TPP1 enzyme and a genetic test that finds two faulty copies of the TPP1 gene. If both tests are not possible, either one alone can confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "To confirm clinical suspicion of CLN2 disease, the recommended gold standard for laboratory diagnosis is demonstration of deficient TPP1 enzyme activity (in leukocytes, fibroblasts, or dried blood spots) and the identification of causative mutations in each allele of the TPP1/CLN2 gene."
+        },
+        {
+          "src": "S3",
+          "quote": "When it is not possible to perform both analyses, either demonstration of a) deficient TPP1 enzyme activity in leukocytes or fibroblasts, or b) detection of two pathogenic mutations in trans is diagnostic for CLN2 disease."
+        }
+      ]
+    },
+    {
+      "text": "A scan of the brain (MRI) can show that the brain and the part that controls balance (cerebellum) are shrinking.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The abnormalities observed in the brain MRI of patients with CLN2 are cerebral and cerebellar atrophy, reduced volume of gray matter, and periventricular white matter hyper signal (consensus; LE: 4)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often delayed because the early symptoms are common in other childhood conditions and many doctors are not familiar with CLN2 disease. Testing siblings is important, as they may also be affected.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The diagnosis and management of CLN2 are challenging and need improvement. Most clinicians are unfamiliar with the disease, and initial symptoms are common in other neurological diseases."
+        },
+        {
+          "src": "S6",
+          "quote": "In a family with a case of CLN2, testing should be extended for all siblings of the same age, for those younger, and for those who are older with little age difference, regardless of symptoms (consensus; LE: 5)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "CLN2 disease can be mistaken for other types of neuronal ceroid lipofuscinosis (NCL), which are a group of similar inherited conditions. The specific enzyme test can tell them apart.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "When clinical signs suggest an NCL, TPP1 enzyme activity should be among the first tests performed (together with the palmitoyl-protein thioesterase enzyme activity assay to rule out CLN1 disease)."
+        }
+      ],
+      "name": "Other neuronal ceroid lipofuscinoses (NCLs)"
+    },
+    {
+      "text": "The early symptoms can look like other childhood neurological conditions. This can make diagnosis challenging.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The diagnosis and management of CLN2 are challenging and need improvement. Most clinicians are unfamiliar with the disease, and initial symptoms are common in other neurological diseases."
+        }
+      ],
+      "name": "Other childhood neurological conditions"
+    },
+    {
+      "text": "An atypical form of CLN2 disease can present with movement problems (ataxia) and be mistaken for other inherited movement disorders, such as spinocerebellar ataxia. Testing for the TPP1 enzyme is recommended for children with unexplained ataxia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Reduced TPP1 activity is implicated in other heterogeneous autosomal recessive ataxias such as SCAR7 the phenotype previously described as Type 7 Autosomal Recessive Spinocerebellar Ataxia or other atypical presentations of CLN2 disease; thus the diagnostic workup for unexplained spinocerebellar ataxias should also include analysis of TPP1 enzyme activity."
+        }
+      ],
+      "name": "Spinocerebellar ataxia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Cerliponase alfa (Brineura) is an enzyme replacement therapy. It is approved to slow the loss of walking in children with CLN2 disease.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "BRINEURA is indicated to slow the loss of ambulation in pediatric patients with neuronal ceroid lipofuscinosis type 2 (CLN2 disease), also known as tripeptidyl peptidase 1 (TPP1) deficiency."
+        },
+        {
+          "src": "S4",
+          "quote": "However, the enzyme replacement therapy cerliponase alpha (Brineura®, BioMarin Pharmaceutical Inc.) was approved by the FDA and EMA in 2017, following efficacy in attenuating the progression of disease in affected children."
+        }
+      ],
+      "name": "Cerliponase alfa (Brineura)",
+      "use": "To slow the loss of walking",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "A device, called a reservoir, is placed. This allows the medicine to be given into the brain fluid. The catheter needs to be changed every 4 years.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Rickham or Ommaya reservoirs can be used as an intracerebroventricular (ICV) drug delivery device for the administration of medications into the cerebrospinal fluid."
+        },
+        {
+          "src": "S6",
+          "quote": "The ICV catheter must be changed every 4 years to decrease the infection or CSF leakage risk (consensus; LE: 5)."
+        }
+      ],
+      "name": "Intraventricular reservoir (e.g., Ommaya or Rickham)",
+      "use": "To deliver the enzyme replacement therapy into the brain fluid",
+      "watch": "The main risks are infection of the device and the device leaking.",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines called anti-epileptic drugs (AEDs) are used to control seizures. Valproate, clobazam, clonazepam, and levetiracetam are often used first. Some medicines, like carbamazepine and phenytoin, can make certain types of seizures worse and should be avoided.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The most recommended drugs as first-line therapy are valproate, clobazam, clonazepam, and levetiracetam (consensus; LE: 5)."
+        },
+        {
+          "src": "S6",
+          "quote": "Carbamazepine should be avoided, as it can worsen myoclonic seizures in patients with CLN2 (consensus; LE: 4)."
+        },
+        {
+          "src": "S4",
+          "quote": "Certain AEDs such as carbamazepine and phenytoin have been reported to exacerbate myoclonus and should be avoided."
+        }
+      ],
+      "name": "Anti-epileptic drugs (e.g., valproate, levetiracetam)",
+      "use": "To control seizures",
+      "watch": "Some AEDs can worsen certain types of seizures.",
+      "standing": "In use"
+    },
+    {
+      "text": "A gene therapy using a virus to deliver a working copy of the gene into brain cells is being studied in a clinical trial. Early results showed no serious side effects from the virus itself, but a clear benefit was not proven in the small number of patients treated.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "A small number of patients have been treated the same way using an AAV2-vector for gene transfer to the brain. Although there were no serious adverse events unequivocally attributable to the vector used, there were some serious adverse effects, and a clinical benefit was not clearly evident under the conditions of the experiment."
+        },
+        {
+          "src": "S10",
+          "quote": "A phase I/phase II study using a AAVrh10 vector is presently recruiting patients."
+        }
+      ],
+      "name": "Gene therapy (AAV vector)",
+      "use": "To treat the cause of the disease by replacing the faulty gene",
+      "watch": "It is still being studied, and a clear benefit has not yet been proven.",
+      "standing": "In trials"
+    },
+    {
+      "text": "A treatment called TTX-381 is being studied in a clinical trial to treat the eye problems caused by CLN2 disease. It is given by an injection under the retina of the eye.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "This is a registrational, first-in-human, open-label, dose escalation and expansion study evaluating the safety, tolerability and effectiveness of TTX-381, administered by injection under the retina, for the treatment of eye problems caused by CLN2 (Batten disease)."
+        }
+      ],
+      "name": "TTX-381",
+      "use": "To treat vision loss",
+      "watch": "It is still being studied in a clinical trial.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Haematopoietic stem cell transplantation (HSCT) has been studied but there is no evidence that it helps children with CLN2 disease. It is not recommended as a treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There is no evidence currently that HSCT benefits patients with CLN2 and at this time is not recommended or approved as a treatment"
+        }
+      ],
+      "name": "Haematopoietic stem cell transplantation (HSCT)",
+      "use": "To treat the disease",
+      "watch": "There is no evidence that it is effective.",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "CLN2 disease is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S6",
+          "quote": "Neuronal ceroid lipofuscinosis type 2 (CLN2) disease, formerly known as classical late-infantile neuronal ceroid lipofuscinosis or Jansky-Bielschowsky disease (OMIM#204500), is a neurodegenerative genetic disorder with an autosomal recessive inheritance."
+        }
+      ],
+      "q": "How is CLN2 disease inherited?"
+    },
+    {
+      "text": "In a family where one child has CLN2 disease, it is recommended to test siblings, even if they do not have symptoms.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In a family with a case of CLN2, testing should be extended for all siblings of the same age, for those younger, and for those who are older with little age difference, regardless of symptoms (consensus; LE: 5)."
+        }
+      ],
+      "q": "Should my other children be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "It is important to keep the child at school for as long as possible. The focus of education shifts from learning new things to maintaining the skills the child already has.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although children with untreated CLN2 disease are typically unable to walk, talk and are visually impaired by the age of 6, hearing is preserved, and it is essential to maintain school attendance for as long as possible and continue social interactions."
+        },
+        {
+          "src": "S4",
+          "quote": "There should be a shift in the approach to an educative model which focuses on maintenance of functional abilities rather than gaining new ones."
+        }
+      ],
+      "title": "School and education"
+    },
+    {
+      "text": "Physiotherapy, occupational therapy, and speech therapy can help to maintain function and support communication for as long as possible.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Physical, occupational, speech, and other supporting therapy interventions are recommended for patients in order to maintain activity and the highest of quality of life"
+        },
+        {
+          "src": "S4",
+          "quote": "Adaptations and support for communication is essential and a speech and language expert should be involved in all patients with CLN2"
+        }
+      ],
+      "title": "Movement and communication"
+    },
+    {
+      "text": "Pain can be difficult to assess because the child may not be able to say where it hurts. The team should look for other causes of discomfort, such as constipation, and treat pain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Assessing pain in CLN2 children is challenging because of their lack of language. Therefore patients should be assessed carefully for any possible cause for pain and treatment should be specified accordingly: Gastrointestinal problems such as constipation and gastric reflux are frequent sources of pain."
+        }
+      ],
+      "title": "Pain management"
+    },
+    {
+      "text": "Sleep problems are very common. Melatonin and good sleep habits can help. It is also important for the family to get enough rest, as this is vital for everyone's well-being.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "More than 90% of patients with CLN2 present sleep disorders. Melatonin helps regulate the sleep and wake cycle, especially in patients with impaired vision, and non-pharmacological measures, such as sleep hygiene, could also be beneficial (consensus; LE: 5)."
+        },
+        {
+          "src": "S4",
+          "quote": "Maintaining proper sleep is vitally important for the patient and the caregivers; therefore it is important to ensure good and sufficient sleep for the whole family"
+        }
+      ],
+      "title": "Sleep"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should a positive culture from the brain fluid device always lead to the device being removed?",
+      "a": {
+        "text": "Traditionally, a positive culture from the device is managed by removing and replacing the device and giving antibiotics.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "Traditionally, positive cerebrospinal fluid (CSF) cultures obtained from implanted ventricular reservoirs are managed with device replacement and antibiotic treatment."
+          }
+        ]
+      },
+      "b": {
+        "text": "One hospital's experience suggests that a positive culture with common skin bacteria can be monitored without removing the device.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "The authors' experience has shown that nonvirulent infection of ventricular reservoirs with low virulence skin flora can be monitored without intervention."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What are the specific genetic changes that cause my child's CLN2 disease?",
+        "What is the plan for testing my other children?",
+        "Who will be on the team looking after my child, and how often will we see them?"
+      ]
+    },
+    {
+      "when": "When starting treatment",
+      "qs": [
+        "What are the benefits and risks of cerliponase alfa for my child?",
+        "What are the signs of a serious side effect I should watch for at home?",
+        "What is the plan if my child has a reaction to the treatment?"
+      ]
+    },
+    {
+      "when": "As the disease progresses",
+      "qs": [
+        "How are we managing my child's pain and other symptoms?",
+        "What can we do to support my child's communication and quality of life?",
+        "How can we get support for the rest of the family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known what the normal job of the TPP1 enzyme is, or exactly how the build-up of waste material leads to the death of nerve cells.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The natural substrate of TPP1 is not known, nor is the connection between storage process and neurodegeneration, which is characterized by loss of neurons."
+        }
+      ]
+    },
+    {
+      "text": "There is not enough evidence to say what the best time is to start treatment for a child who has a confirmed diagnosis but no symptoms yet.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "However, there is not enough evidence to define the best time to start treatment in those patients as the clinical trial only evaluated symptomatic patients (consensus; LE: 5)."
+        }
+      ]
+    },
+    {
+      "text": "There is not enough data to establish clear rules for when to stop the enzyme replacement therapy.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There is not enough data to establish the criteria for discontinuing the use of cerliponase α (consensus; LE: 5)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,667 @@
+{
+  "orpha": "83597",
+  "slug": "acute-disseminated-encephalomyelitis",
+  "name": "Acute disseminated encephalomyelitis",
+  "synonyms": [
+    "ADEM",
+    "Acute demyelinating encephalomyelitis",
+    "Acute disseminated encephalitis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:83597",
+      "url": "https://www.orpha.net/en/disease/detail/83597",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Alexander 2011: Acute disseminated encephalomyelitis: Treatment guidelines",
+      "url": "https://doi.org/10.4103/0972-2327.83095",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Marin 2013: The magnetic resonance imaging appearance of monophasic acute disseminated encephalomyelitis: an update post application of the 2007 consensus criteria",
+      "url": "https://doi.org/10.1016/j.nic.2012.12.005",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Wang 2021: Assessment and Management of Acute Disseminated Encephalomyelitis (ADEM) in the Pediatric Patient",
+      "url": "https://doi.org/10.1007/s40272-021-00441-7",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Pohl 2016: Acute disseminated encephalomyelitis: Updates on an inflammatory CNS syndrome",
+      "url": "https://doi.org/10.1212/wnl.0000000000002825",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Manzano 2021: Acute Disseminated Encephalomyelitis and Acute Hemorrhagic Leukoencephalitis Following COVID-19: Systematic Review and Meta-synthesis",
+      "url": "https://doi.org/10.1212/nxi.0000000000001080",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Mikaeloff 2007: Acute disseminated encephalomyelitis cohort study: prognostic factors for relapse",
+      "url": "https://doi.org/10.1016/j.ejpn.2006.11.007",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Acute disseminated encephalomyelitis (ADEM) is an inflammatory condition that causes damage to the protective covering of nerves in the brain and spinal cord. It typically occurs in children after an infection or vaccination, causing widespread neurological symptoms and changes in mental state.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Acute disseminated encephalomyelitis (ADEM) is a monophasic, postinfectious or postvaccineal acute inflammatory demyelinating disorder of central nervous system (CNS)."
+      },
+      {
+        "src": "S5",
+        "quote": "Acute disseminated encephalomyelitis (ADEM) is an inflammatory demyelinating disease of the central nervous system that typically presents in childhood and is associated with encephalopathy and multifocal brain lesions."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "ADEM is an immune-mediated demyelinating disorder of the central nervous system. It is characterized by multifocal neurological deficits and encephalopathy, which is a mandatory criterion for diagnosis according to the International Pediatric Multiple Sclerosis Study Group consensus.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Acute disseminated encephalomyelitis (ADEM) is an immunologically mediated inflammatory disease of the central nervous system (CNS) resulting in multifocal demyelinating lesions affecting the gray and white matter of the brain and spinal cord."
+        },
+        {
+          "src": "S3",
+          "quote": "One of the most significant changes proposed by this definition was the mandatory inclusion of encephalopathy as a clinical symptom in patients presenting with ADEM."
+        },
+        {
+          "src": "S3",
+          "quote": "In 2007 the International Pediatric Multiple Sclerosis Study Group proposed a consensus definition for ADEM for application in research and clinical settings."
+        }
+      ]
+    },
+    {
+      "text": "The pathophysiology involves a transient autoimmune response directed at myelin or other self-antigens, possibly through molecular mimicry or non-specific activation of autoreactive T-cell clones. Histologically, it is characterized by perivenous demyelination and infiltration of vessel walls and perivascular spaces by lymphocytes, plasma cells, and monocytes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The pathophysiology involves transient autoimmune response directed at myelin or other self-antigens, possibly by molecular mimicry or by nonspecific activation of autoreactive T-cell clones."
+        },
+        {
+          "src": "S2",
+          "quote": "Histologically, ADEM is characterized by perivenous demyelination and infiltration of vessel wall and perivascular spaces by lymphocytes, plasma cells, and monocytes."
+        }
+      ]
+    },
+    {
+      "text": "There is no single test to prove this condition. Doctors must carefully rule out other causes. Magnetic resonance imaging (MRI) is the most important scan to use. It typically shows many patchy, bright areas on T2-weighted images. These areas are uneven, affect both sides of the brain, and are found in the white matter, deep gray nuclei, and spinal cord.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In the absence of a specific diagnostic test, ADEM is considered a diagnosis of exclusion, and ADEM mimics, especially those requiring a different treatment approach, have to be carefully ruled out."
+        },
+        {
+          "src": "S3",
+          "quote": "Magnetic resonance (MR) imaging of the brain is the most important paraclinical tool available to aid in the diagnosis of ADEM and to distinguish the clinical presentation from other inflammatory and noninflammatory neurologic diseases."
+        },
+        {
+          "src": "S3",
+          "quote": "From the listed studies, the typical MR imaging findings described in ADEM are widespread, bilateral, asymmetric patchy areas of homogeneous or slightly inhomogeneous increased signal intensity on T2-weighted imaging within the white matter, deep gray nuclei, and spinal cord."
+        }
+      ]
+    },
+    {
+      "text": "The long-term prognosis is generally favorable for nonmeasles cases, with most studies reporting a full recovery in 50%, 75% of patients within 1 to 6 months. However, some children may have persistent neurocognitive deficits, including difficulties with attention, processing speed, and executive functioning.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The prognosis of nonmeasles cases is favorable and most studies report a full recovery in 50%–75% of patients, in a period of 1–6 months after the illness."
+        },
+        {
+          "src": "S5",
+          "quote": "A minority may have persistent cognitive and/or physical deficits, including difficulties with attention, slower processing speed, deficits in visual motor integration, and poor executive functioning."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Incidence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000 (Europe)"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "All ages"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Not applicable"
+    },
+    {
+      "text": "Encephalopathy",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Encephalopathy: Obligate (100%)."
+        }
+      ],
+      "value": "Obligate (100%)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The immune system mistakenly attacks the myelin sheath.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There is a general consensus that ADEM is an immune-mediated disorder resulting from an autoimmune reaction to myelin."
+        }
+      ]
+    },
+    {
+      "text": "This attack causes inflammation and damage to the myelin, leading to multifocal demyelinating lesions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Acute disseminated encephalomyelitis (ADEM) is an immunologically mediated inflammatory disease of the central nervous system (CNS) resulting in multifocal demyelinating lesions affecting the gray and white matter of the brain and spinal cord."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "ADEM can happen at any age. It is most often seen in children.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is most commonly seen in the pediatric population, but can occur at any age."
+        }
+      ],
+      "age": "All ages",
+      "title": "General"
+    },
+    {
+      "text": "In children, the average age of onset is reported as 7.4 plus or minus 1.3 years. The middle age of onset is 8 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The mean age of onset in the pediatric population is reported to be 7.4 ± 1.3 years of age and the median age of onset is 8 years, according to a recent meta-analysis."
+        }
+      ],
+      "age": "Children",
+      "title": "Pediatric"
+    },
+    {
+      "text": "Encephalitic illness is more common in children younger than 3 years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Encephalitic illness is more common in children younger than 3 years."
+        }
+      ],
+      "age": "Under 3 years",
+      "title": "Young children"
+    }
+  ],
+  "body": [
+    {
+      "text": "Brain scans show widespread, patchy bright areas on T2-weighted images. These areas are uneven and affect both sides. They are found in the white matter, deep gray nuclei, and spinal cord. The damage is more common in the deep white matter and the white matter next to the brain surface. It is less common in the white matter near the fluid-filled spaces in the brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "From the listed studies, the typical MR imaging findings described in ADEM are widespread, bilateral, asymmetric patchy areas of homogeneous or slightly inhomogeneous increased signal intensity on T2-weighted imaging within the white matter, deep gray nuclei, and spinal cord."
+        },
+        {
+          "src": "S3",
+          "quote": "Within the white matter, juxtacortical and deep white matter is involved more frequently than is periventricular white matter, which is an important contrast to patients with MS."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Spinal cord damage can affect the central gray matter, the outer white matter, or both. The damaged areas can be short, covering one or two spine bones. Or they can be long, covering three or more spine bones.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Abnormal hyperintense signal on T2 and short tau inversion recovery (STIR) images can involve the central gray matter, peripheral white matter, or a mixed pattern."
+        },
+        {
+          "src": "S5",
+          "quote": "Spinal cord lesions can be short, spanning one to two vertebral segments, or longitudinally extensive, extending to three or more vertebral segments."
+        }
+      ],
+      "part": "Spinal cord",
+      "name": "Spinal cord"
+    },
+    {
+      "text": "Optic neuritis can occur, leading to vision changes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "ADEM can also be associated with optic neuritis and transverse myelitis, leading to vision changes and extremity weakness/urinary retention, respectively."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A follow-up MRI of the brain at 3 to 6 months is recommended. This is to check how ADEM lesions change and to see if they shrink in a pattern commonly seen with ADEM.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Follow-up MRI brain at 3–6 months is recommended to assess the evolution of ADEM lesions and verify whether they regress in a pattern commonly seen with ADEM."
+        }
+      ],
+      "organ": "Brain",
+      "test": "MRI brain",
+      "who": "Children with ADEM",
+      "start": "3-6 months after the initial attack",
+      "repeat": "3-6 months"
+    },
+    {
+      "text": "We follow children every 6 to 12 months after ADEM. This is to check for any new thinking or behaviour problems caused by the illness.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We follow children every 6–12 months after ADEM to assess for emergence of cognitive or behavioral sequelae of the illness, such as specific learning disabilities, cognitive and physical fatigue, attention-deficit/hyperactivity disorder, mood disorders, and seizures, among others."
+        }
+      ],
+      "organ": "General",
+      "test": "Clinical follow-up",
+      "who": "Children with ADEM",
+      "start": "After ADEM",
+      "repeat": "Every 6-12 months"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors mainly diagnose ADEM using clinical signs and scans. There are no specific lab tests or unique scan results that confirm it. The diagnosis depends on ruling out other causes. This includes infections and other inflammatory conditions that damage nerve coverings.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "ADEM is primarily a clinical and radiological diagnosis, with no specific confirmatory laboratory tests or pathognomonic imaging findings. It rests on excluding alternate etiologies, particularly infections and other inflammatory demyelinating syndromes."
+        }
+      ]
+    },
+    {
+      "text": "The International Pediatric Multiple Sclerosis Study Group defined ADEM. It is a first episode of multiple clinical problems in the central nervous system. The cause is likely inflammation that damages nerve coverings. The patient has encephalopathy, which is brain dysfunction, that cannot be explained by fever. No new clinical or MRI findings appear three months or more after the start. Brain MRI is abnormal during the first three months.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The International Pediatric Multiple Sclerosis Study Group defined ADEM as follows: A first polyfocal, clinical CNS event with presumed inflammatory demyelinating cause. Encephalopathy that cannot be explained by fever. No new clinical and magnetic resonance imaging (MRI) findings emerge ≥3 months after the onset. Brain MRI is abnormal during the acute (3-month) phase."
+        }
+      ]
+    },
+    {
+      "text": "A scan called magnetic resonance imaging (MRI), with or without contrast dye, can look for the multiple brain lesions typical of ADEM. A type of MRI sequence called T2-weighted fluid-attenuated inversion recovery (T2-FLAIR) often shows the problem best. It usually looks like poorly defined, uneven bright areas. These range in size from less than 1 cm to large, joined white matter abnormalities.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Brain MRI brain with and without contrast can be used to evaluate for the multifocal brain lesions characteristic of ADEM. T2-weighted fluid-attenuated inversion recovery (T2-FLAIR) sequences often demonstrate the pathology best, which typically appears as poorly demarcated and asymmetric hyperintensities, ranging in size from <1 cm to multiple-centimeter confluent white matter abnormalities."
+        }
+      ]
+    },
+    {
+      "text": "Doctors should test the fluid around the brain and spinal cord. This fluid is called cerebrospinal fluid, or CSF. The tests check the number and types of cells. They also measure protein, glucose, and the pressure when the fluid is drained. In people with ADEM, it is common to find more white blood cells and higher protein levels in the CSF. In children with ADEM, fewer than 20% have specific protein patterns called oligoclonal bands in the CSF.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cerebrospinal fluid (CSF) analysis should include cell count and differential, protein, glucose, and opening pressure."
+        },
+        {
+          "src": "S5",
+          "quote": "CSF pleocytosis and increased protein are common in patients with ADEM."
+        },
+        {
+          "src": "S5",
+          "quote": "Fewer than 20% of children with ADEM have oligoclonal bands in the CSF."
+        }
+      ]
+    },
+    {
+      "text": "Testing for MOG IgG and NMO IgG is increasingly used. These cell-based tests are both sensitive and specific for the related CNS demyelinating disorders. It is important to check for these conditions because they need closer follow-up, as they can be relapsing syndromes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Testing for MOG IgG and NMO IgG are increasingly utilized, as these cell-based assays are both sensitive and specific for the respective CNS demyelinating disorders. It is important to assess for these conditions as they require closer follow-up given their potential to be relapsing syndromes, particularly NMOSD, in which immunosuppressive therapy should be initiated after the incident attack."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Acute disseminated encephalomyelitis (ADEM) and multiple sclerosis (MS) are now seen as separate conditions. They can usually be told apart even when the illness first starts. However, studies of tissue samples have found cases that look like a mix of the two. The importance of these mixed cases is not yet clear. Without a blood or body test that can tell the two apart, doctors cannot be certain which one a person has at the first visit.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "ADEM and multiple sclerosis are currently viewed as distinct entities, generally distinguishable even at disease onset. However, pathologic studies have demonstrated transitional cases of yet unclear significance."
+        },
+        {
+          "src": "S2",
+          "quote": "In the absence of a biological marker, the distinction between ADEM and MS cannot be made with certainty at the time of first presentation."
+        }
+      ],
+      "name": "Multiple sclerosis"
+    },
+    {
+      "text": "If a child has nerve signs, symptoms, and a confused or drowsy brain, especially after a fever, the first job is to check for a bacterial or viral infection of the brain and spinal cord. A spinal tap and an MRI scan should be done as soon as possible. Doctors may also start antibiotics or antiviral medicines right away.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The first priority in a patient presenting with neurologic signs and symptoms and encephalopathy, particularly in the presence of a preceding febrile illness, is to rule out bacterial or viral infection of the CNS. Therefore, a lumbar puncture and MR imaging should be completed as soon as possible and empiric antimicrobial therapy should be considered."
+        }
+      ],
+      "name": "Infections"
+    },
+    {
+      "text": "If a large lump that looks like a tumour is seen on scans, along with a large form of ADEM or MS, doctors should think about a benign or cancerous tumour, a rare type of MS (including Schilder disease or Marburg disease), or a brain abscess. The choice depends on the child’s symptoms and signs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "If a large tumor-like lesion is present in addition to tumefactive ADEM or MS, one should consider a benign or malignant tumor, one of the MS variants (including Schilder and Marburg variants), or brain abscess depending on the clinical picture."
+        }
+      ],
+      "name": "Tumors"
+    },
+    {
+      "text": "In children whose thinking or alertness stays poor, a test that records brain waves (an electroencephalogram, or EEG) can help. It can show how badly the brain is affected, by looking for slow waves in one area or across the whole brain. It can also look for hidden seizures that may be causing the change in thinking. In very rare cases, a small piece of brain tissue may need to be taken for testing. This is especially true if doctors think the blood vessels in the brain and spinal cord may be inflamed. Large, tumour-like areas on scans may also worry doctors about a cancer. If so, a test of the fluid around the brain and spinal cord can be done to look for abnormal cells. If a child has a fever, high ferritin levels, abnormal liver blood tests, and low blood cell counts, doctors should consider testing for a rare condition called haemophagocytic lymphohistiocytosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In children with persistent changes in mental status or poor level of alertness, an electroencephalogram can be helpful to characterize the degree of encephalopathy as defined by focal or generalized slowing of the brain waves and to investigate for subclinical seizures that could be contributing to altered mentation."
+        },
+        {
+          "src": "S5",
+          "quote": "In very rare cases, a brain biopsy may be indicated, particularly if primary angiitis of the CNS is considered as part of the differential diagnosis."
+        },
+        {
+          "src": "S5",
+          "quote": "Alternatively, large tumefactive lesions may raise concern for a neoplastic process. If so, CSF evaluation for cytology and flow cytometry can also be considered."
+        },
+        {
+          "src": "S5",
+          "quote": "Hemophagocytic lymphohistiocytosis workup should be considered in a child who has symptoms of fever, elevated ferritin, elevated liver function tests, and cytopenias."
+        }
+      ],
+      "name": "Metabolic and genetic disorders"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "If high-dose steroids do not work, the next step is plasma exchange. There is Class Ib evidence for plasma exchange. A course of 4 to 6 plasma exchanges has been shown to be linked with moderate to marked and lasting improvement. A large amount of plasma can be removed in each exchange if the child does not have problems with the automatic body systems. Signs that improvement is more likely include being male, having normal reflexes, and starting treatment early. In centres that do not have the equipment for standard plasma exchange, a small-volume manual plasma exchange can be done. This involves taking blood, spinning it in a machine, removing 250 to 300 millilitres of plasma, and giving the blood cells back. This can be done twice a day for 7 to 10 days.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If high-dose corticosteroids fail, the next step will be plasma exchange (PE) and there is Class Ib evidence for PE."
+        },
+        {
+          "src": "S2",
+          "quote": "A course of 4–6 PEs have been shown to be associated with moderate to marked and sustained improvement."
+        },
+        {
+          "src": "S2",
+          "quote": "One could remove a large volume of plasma per exchange if there are no problems of autonomic dysfunction."
+        },
+        {
+          "src": "S2",
+          "quote": "Predictors associated with improvement include male sex, preserved reflexes, and early initiation of treatment."
+        },
+        {
+          "src": "S2",
+          "quote": "In centers that do not have this facility for conventional PE, one could modify and improvise to do a small volume manual plasma exchange—by doing a phlebotomy, centrifuging the blood, remove 250–300 mL of plasma and return the cells."
+        },
+        {
+          "src": "S2",
+          "quote": "One could do this twice a day for 7–10 days."
+        }
+      ],
+      "name": "Plasma exchange",
+      "use": "Second-line treatment for ADEM if corticosteroids fail",
+      "watch": "Autonomic dysfunction and hypotension would preclude the use of PE",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravenous immunoglobulin (IVIg), given at 0.4 grams per kilogram of body weight each day for 5 days, is another option. However, it is expensive, and the evidence for this treatment in ADEM is Class IV. Improvement is seen within 2 to 3 days. Because there are no randomised controlled trials, and with the evidence available, either plasma exchange or IVIg could be used as the second treatment when steroids fail. The choice should be made for each child, depending on how severe the disease is, any complications, and any other health problems. For example, problems with the automatic body systems and low blood pressure would make plasma exchange unsuitable. Case reports suggest that IVIg may work better in patients with involvement of the nerves outside the brain and spinal cord, and plasma exchange in patients with large areas of nerve damage. Methylprednisolone together with IVIg has been used successfully in patients with unusual features, and it could be tried for severe, aggressive, and atypical disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Intravenous immunoglobulin (IVIg) (0.4 gm/kg/day for 5 days) is another option, but there is a constraint of high cost and the evidence for this modality of treatment in ADEM is Class IV."
+        },
+        {
+          "src": "S2",
+          "quote": "The improvement is seen within 2–3 days."
+        },
+        {
+          "src": "S2",
+          "quote": "In the absence of randomized controlled trials and with the available evidence, either plasma exchange or IVIg, could be the second-line treatment, when corticosteroids fail."
+        },
+        {
+          "src": "S2",
+          "quote": "The choice of second-line treatment should be individualized, depending on the severity of the disease, complications, and comorbidities."
+        },
+        {
+          "src": "S2",
+          "quote": "For example, autonomic dysfunction and hypotension would preclude the use of PE."
+        },
+        {
+          "src": "S2",
+          "quote": "Anecdotal reports suggest that IVIg may be more effective in patients with peripheral nervous system involvement and PE in patients with tumefactive demyelination."
+        },
+        {
+          "src": "S2",
+          "quote": "Methyl prednisolone along with IVIg has been successfully used in patients with atypical features and could be tried for fulminant, aggressive, and atypical disease."
+        }
+      ],
+      "name": "Intravenous immunoglobulin",
+      "use": "Second-line treatment for ADEM if corticosteroids fail",
+      "watch": "High cost; evidence is Class IV",
+      "standing": "In use"
+    },
+    {
+      "text": "Cyclophosphamide and cooling the body have been used successfully in patients with severe ADEM. Removing part of the skull to make room for a swollen brain has been reported to save the lives of patients with massive, life-threatening brain swelling that does not respond to usual medical treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cyclophosphamide and hypothermia have been used with success in patients with fulminant ADEM."
+        },
+        {
+          "src": "S2",
+          "quote": "Decompressive hemi-craniectomy has been reported to be life saving in patients with massive life-threatening cerebral edema refractory to conventional medical management."
+        }
+      ],
+      "name": "Cyclophosphamide and hypothermia",
+      "use": "Treatment for fulminant ADEM",
+      "watch": "Used in fulminant cases",
+      "standing": "In use"
+    },
+    {
+      "text": "In cases of severe and hard-to-treat forms of ADEM, treatments such as rituximab and/or cyclophosphamide have been used with some positive results. However, the vast majority of cases of ADEM in children respond well to first- and second-line treatments. If the expected response is missing, doctors should suspect other diagnoses and consider the effects of ADEM complications, such as bleeding, raised pressure in the skull, and injury from lack of oxygen and blood flow.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In cases of fulminant and refractory ADEM variants, therapies such as rituximab and/or cyclophosphamide have been utilized with some positive results."
+        },
+        {
+          "src": "S5",
+          "quote": "However, the vast majority of cases of pediatric ADEM respond well to first- and second-line therapies, and lack of expected response should increase suspicion for alternative diagnoses and consideration of the impact of ADEM sequelae such as hemorrhage, increased intracranial pressure, and hypoxic-ischemic injury."
+        }
+      ],
+      "name": "Rituximab and cyclophosphamide",
+      "use": "Treatment for fulminant and refractory ADEM variants",
+      "watch": "Used in fulminant and refractory cases",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance: Not applicable.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is ADEM inherited?"
+    },
+    {
+      "text": "A higher risk of the illness coming back was linked with optic neuritis (hazard ratio, 5.23; 95% confidence interval, 2 to 13.65), a family history of inflammatory nerve damage in the brain and spinal cord (7.79; 1.54 to 39.5), Barkhof multiple sclerosis (MS) criteria on MRI (2.52; 1.04 to 6.12), and no nerve problems after the first attack (3.79; 1.12 to 12.85).",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "An increased risk of relapse was associated with optic neuritis (hazard ratio, 5.23; 95% CI, 2-13.65), familial history of central nervous system inflammatory demyelination (7.79; 1.54-39.5), Barkhof multiple sclerosis (MS) criteria on MRI (2.52; 1.04-6.12) and no neurological sequelae after first attack (3.79; 1.12-12.85)."
+        }
+      ],
+      "q": "Does a family history of demyelinating disease increase the risk of relapse?"
+    }
+  ],
+  "living": [
+    {
+      "text": "If there is concern about these issues, a full test of thinking and behaviour can help. It can guide parents’ expectations and help arrange suitable support at school.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A comprehensive neuropsychological evaluation when there is concern for these issues can be helpful in guiding parental expectations and facilitating appropriate school accommodations."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "We see children every 6 to 12 months after ADEM. We check for any new thinking or behaviour problems from the illness. These can include specific learning difficulties, mental and physical tiredness, attention-deficit/hyperactivity disorder, mood disorders, and seizures, among others.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We follow children every 6–12 months after ADEM to assess for emergence of cognitive or behavioral sequelae of the illness, such as specific learning disabilities, cognitive and physical fatigue, attention-deficit/hyperactivity disorder, mood disorders, and seizures, among others."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Starting physical, occupational, and speech therapy early, when needed, can help a child recover sooner and more fully.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Early initiation of physical, occupational, and speech therapy, when applicable, can help facilitate earlier and more complete recovery."
+        }
+      ],
+      "title": "Movement"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the incidence of ADEM?",
+      "a": {
+        "text": "Annual incidence, Europe: 1-9 / 1 000 000.",
+        "evidence": [
+          {
+            "src": "S1",
+            "quote": "Annual incidence, Europe: 1-9 / 1 000 000."
+          }
+        ]
+      },
+      "b": {
+        "text": "ADEM is reported to happen in 0.4 to 0.8 people per 100,000 each year. It more often affects children and young adults. This may be because this age group has more rashes and other infections, and more vaccinations.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "The annual incidence of ADEM is reported to be 0.4–0.8 per 100,000 and the disease more commonly affects children and young adults, probably related to the high frequency of exanthematous and other infections and vaccination in this age group."
+          }
+        ]
+      }
+    },
+    {
+      "q": "What is the prognosis of ADEM?",
+      "a": {
+        "text": "Older studies found that 20% of people died. Many survivors had lasting nerve problems. This was probably because many cases followed measles. Newer studies suggest the outlook is better.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Earlier studies reported a mortality rate of 20% with a high incidence of neurologic sequelae in those who survived probably it was related to high incidence of postmeasles ADEM. However, recent studies suggest a favorable prognosis."
+          }
+        ]
+      },
+      "b": {
+        "text": "Compared with ADEM cases before the pandemic, reported cases of ADEM and AHLE after COVID-19 often started in older people. They often had a severe infection before the illness. Brain scans often showed an unusually high rate of bleeding. They usually had poor nerve outcomes.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "In contrast to ADEM cases from the prepandemic era, reported post-COVID-19 ADEM and AHLE cases were often advanced in age at onset, experienced severe antecedent infection, displayed an unusually high rate of hemorrhage on neuroimaging, and routinely had poor neurologic outcomes, including a high mortality rate."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my child's ADEM?",
+        "What tests are needed to rule out other conditions?",
+        "What is the expected course of the illness?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the potential side effects of the treatment?",
+        "How will we know if the treatment is working?",
+        "What should we do if my child's symptoms worsen?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "What follow-up tests are needed?",
+        "What are the signs of a relapse?",
+        "How can we support my child's recovery at home?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not fully understand what causes ADEM. It is also still debated how ADEM is related to multiple sclerosis (MS).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The precise mechanisms implicated in ADEM are not well known, and the relationship between the pathogenesis of ADEM and MS continues to remain a matter of controversy."
+        }
+      ]
+    },
+    {
+      "text": "There is not enough research on whether starting treatment early or later makes a difference. We also do not know how strongly to push for stronger treatments later, to help children with ADEM think and learn well in the long term.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There has not been sufficient research on the effect of early versus delayed implementation of acute therapies and how aggressively second-line therapies should be pursued in an effort to optimize long-term neurocognitive outcomes in pediatric ADEM."
+        }
+      ]
+    },
+    {
+      "text": "We do not know how often these gene changes appear, or whether they will be useful for ADEM in the future.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The exact frequency of expression of these alleles and their future clinical utility in ADEM is currently unknown."
+        }
+      ]
+    }
+  ]
+}

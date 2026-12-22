@@ -1,0 +1,524 @@
+{
+  "orpha": "221098",
+  "slug": "glossopharyngeal-neuralgia",
+  "name": "Glossopharyngeal neuralgia",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:221098",
+      "url": "https://www.orpha.net/en/disease/detail/221098",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Patel 2002: Microvascular decompression in the management of glossopharyngeal neuralgia: analysis of 217 cases",
+      "url": "https://doi.org/10.1097/00006123-200204000-00004",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Rey-Dios 2013: Current neurosurgical management of glossopharyngeal neuralgia and technical nuances for microvascular decompression surgery",
+      "url": "https://doi.org/10.3171/2012.12.focus12391",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Soh 1999: The glossopharyngeal nerve, glossopharyngeal neuralgia and the Eagle's syndrome--current concepts and management",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10741197/",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Spina 2019: The emerging role of gamma knife radiosurgery in the management of glossopharyngeal neuralgia",
+      "url": "https://doi.org/10.1007/s10143-017-0886-0",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Palanisamy 2018: Management of Recurrent Glossopharyngeal Neuralgia Following Microvascular Decompression Surgery",
+      "url": "https://doi.org/10.1016/j.wneu.2018.06.136",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Khan 2017: Trigeminal Neuralgia, Glossopharyngeal Neuralgia, and Myofascial Pain Dysfunction Syndrome: An Update",
+      "url": "https://doi.org/10.1155/2017/7438326",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Revuelta-Gutiérrez 2016: Microvascular decompression for glossopharyngeal neuralgia through a microasterional approach: A case series",
+      "url": "https://doi.org/10.4103/2152-7806.181824",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Park 2023: Glossopharyngeal Neuralgia",
+      "url": "https://doi.org/10.3340/jkns.2022.0178",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Du 2020: Neurosurgical Choice for Glossopharyngeal Neuralgia: A Benefit-Harm Assessment of Long-Term Quality of Life",
+      "url": "https://doi.org/10.1093/neuros/nyaa325",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "FDA label: Carbamazepine",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00aa4948-6ff6-48ed-9e45-ecbb7a65452c",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Glossopharyngeal neuralgia is an uncommon nerve disorder that causes sudden, severe, electric-shock-like pain in the throat, ear, or tongue. It is usually triggered by swallowing, chewing, or talking, and can sometimes cause a drop in heart rate or fainting.",
+    "evidence": [
+      {
+        "src": "S9",
+        "quote": "GPN consists of spasmodic, momentary, and severe sharp pain in the posterior area of the throat, tonsillar fossa, base of the tongue, ear canal, and areas inferior to the angle of the mandible. Generally, the pain persists for seconds to minutes and is often triggered by chewing, coughing, yawning, talking, and swallowing."
+      },
+      {
+        "src": "S12",
+        "quote": "It is characterized by a sudden onset lancinating pain usually localized in the sensory distribution of the IX cranial nerve associated with excessive vagal outflow, which leads to bradycardia, hypotension, syncope, or cardiac arrest."
+      },
+      {
+        "src": "S3",
+        "quote": "Glossopharyngeal neuralgia (GPN) is an uncommon facial pain syndrome often misdiagnosed as trigeminal neuralgia."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The most common cause of glossopharyngeal neuralgia is neurovascular conflict at the level of the root exit zone of the glossopharyngeal and vagus nerves, most frequently by the posterior inferior cerebellar artery. Some patients experience vagal symptoms, including bradycardia, syncope, or cardiac arrest, which can be life-threatening.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Neurovascular conflict at the level of the root exit zone of these cranial nerves is believed to be the cause of this pain syndrome in most cases."
+        },
+        {
+          "src": "S12",
+          "quote": "Glossopharyngeal and vagus nerve compression was from the posterior inferior cerebellar artery in eleven cases (78.5%), vertebral artery in two cases (14.2%), and choroid plexus in one case (7.1%)."
+        },
+        {
+          "src": "S4",
+          "quote": "At times, it may be life-threatening as a result of associated cardiovascular consequences."
+        }
+      ]
+    },
+    {
+      "text": "First-line medical management includes carbamazepine, gabapentin, and pregabalin. For patients who do not respond to medication, microvascular decompression is considered the first line of treatment. Gamma knife radiosurgery is an alternative for patients who are not suitable for microvascular decompression.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Carbamazepine, gabapentin, and pregabalin are first-line pharmacological treatments for GPN."
+        },
+        {
+          "src": "S7",
+          "quote": "Microvascular decompression (MVD) is considered the first line of treatment in medically refractive idiopathic GPN"
+        },
+        {
+          "src": "S13",
+          "quote": "Gamma Knife radiosurgery can be an alternative option when a patient is ineligible for MVD, though it is categorized as a destructive procedure."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Annual incidence in the United States",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, United States: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Most common presenting symptoms",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common presenting symptoms were throat and ear pain and throat pain alone"
+        }
+      ],
+      "value": "Throat and ear pain, or throat pain alone"
+    },
+    {
+      "text": "Reported recurrence rate after microvascular decompression",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "the recurrence rate is reported to be 7.1%."
+        }
+      ],
+      "value": "7.1%"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Fainting or a sudden drop in heart rate during a pain attack",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At times, it may be life-threatening as a result of associated cardiovascular consequences."
+        },
+        {
+          "src": "S12",
+          "quote": "In some cases, it is associated with excessive vagal outflow; which leads to bradycardia, hypotension, syncope, or cardiac arrest."
+        }
+      ],
+      "sign": "Fainting, feeling the heart beat very slowly, or feeling faint during a pain attack"
+    }
+  ],
+  "how": [
+    {
+      "text": "A blood vessel presses on the glossopharyngeal nerve at the root exit zone, which is believed to be the cause of the pain syndrome in most cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Neurovascular conflict at the level of the root exit zone of these cranial nerves is believed to be the cause of this pain syndrome in most cases."
+        }
+      ]
+    },
+    {
+      "text": "This pressure damages the protective coating (myelin) on the nerve, causing the nerve to become overly sensitive and fire pain signals incorrectly.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Vascular compression on the REZ in GPN, as in hemifacial spasm (HFS) or TN, may lead to microscopic disruption of the integrity of myelination, and then, in turn, ephaptic transmission in the nerve fibers."
+        }
+      ]
+    },
+    {
+      "text": "Everyday actions like swallowing, chewing, or talking trigger the sensitive nerve, causing sudden, severe, sharp pain that lasts for seconds to minutes.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "GPN consists of spasmodic, momentary, and severe sharp pain in the posterior area of the throat, tonsillar fossa, base of the tongue, ear canal, and areas inferior to the angle of the mandible. Generally, the pain persists for seconds to minutes and is often triggered by chewing, coughing, yawning, talking, and swallowing."
+        }
+      ]
+    },
+    {
+      "text": "In some people, the pain also triggers the nearby vagus nerve, which can cause a sudden drop in heart rate or blood pressure, leading to fainting.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "In some cases, it is associated with excessive vagal outflow; which leads to bradycardia, hypotension, syncope, or cardiac arrest."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Glossopharyngeal neuralgia can start in the teenage years, in adult life, or in old age. It is most common in middle-aged and older adults.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Elderly."
+        },
+        {
+          "src": "S2",
+          "quote": "with an overall mean patient age of 50.2 years (standard deviation, 14.4 yr)."
+        }
+      ],
+      "age": "Adolescent to elderly",
+      "title": "Age of onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Sudden, severe, stabbing pain in the back of the throat, tonsil area, or base of the tongue.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "GPN consists of spasmodic, momentary, and severe sharp pain in the posterior area of the throat, tonsillar fossa, base of the tongue"
+        }
+      ],
+      "part": "Throat and tongue",
+      "name": "Pain"
+    },
+    {
+      "text": "Pain can radiate to the deep part of the ear on the same side as the throat pain.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "More than half of the patients with GPN also complain a radiating neuralgic pain to the deep ipsilateral ear"
+        }
+      ],
+      "part": "Ear",
+      "name": "Radiating pain"
+    },
+    {
+      "text": "The pain can trigger the vagus nerve, causing a slow heart rate, low blood pressure, or fainting.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "In some cases, it is associated with excessive vagal outflow; which leads to bradycardia, hypotension, syncope, or cardiac arrest."
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Cardiovascular effects"
+    },
+    {
+      "text": "Glossopharyngeal neuralgia can be a severe debilitating disease with depression, suicidal tendencies, and a fear of swallowing.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "it can be a severe debilitating disease with depression, suicidal tendencies, fear of swallowing, loss of weight and under-nutrition."
+        }
+      ],
+      "part": "Mental health",
+      "name": "Depression and suicidal tendencies"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The distribution of the pain is the key feature that separates glossopharyngeal neuralgia from trigeminal neuralgia. The condition is often mistaken for trigeminal neuralgia.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "What can separate GPN and TN is always the distribution of the pain, not the pain characteristics or precipitation factors"
+        },
+        {
+          "src": "S3",
+          "quote": "Glossopharyngeal neuralgia (GPN) is an uncommon facial pain syndrome often misdiagnosed as trigeminal neuralgia."
+        }
+      ]
+    },
+    {
+      "text": "Magnetic resonance imaging and magnetic resonance angiography are used to look for a blood vessel pressing on the nerve and to rule out other causes like tumours or hard tissue changes.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "To determine if vascular compression, any malignancy, or hard tissue change has occurred, magnetic resonance angiography (MRA) and 3D CT-angiography, magnetic resonance imaging (MRI) can be useful."
+        }
+      ]
+    },
+    {
+      "text": "An injection of a local anaesthetic near the trigger point may help identify whether the pain is otologic.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Lignocaine (2%) or bupivacaine (0.5%) injection into the area close to the trigger point may be helpful for the identification of otologic pain."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Trigeminal neuralgia is a condition glossopharyngeal neuralgia is often mistaken for. The key difference is where the pain is. The tongue base is where the innervation by the glossopharyngeal nerve overlaps with that by the trigeminal nerve.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "What can separate GPN and TN is always the distribution of the pain, not the pain characteristics or precipitation factors; 4) the tongue base is where innervation by the GN overlaps with that by the trigeminal nerve."
+        },
+        {
+          "src": "S3",
+          "quote": "Glossopharyngeal neuralgia (GPN) is an uncommon facial pain syndrome often misdiagnosed as trigeminal neuralgia."
+        }
+      ],
+      "name": "Trigeminal neuralgia"
+    },
+    {
+      "text": "This is caused by an elongated styloid process in the neck. It is an important secondary cause of glossopharyngeal neuralgia that must be ruled out, often with a panoramic radiograph.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The Eagle's syndrome due to an elongated styloid process is the most important cause of secondary glossopharyngeal neuralgia."
+        },
+        {
+          "src": "S9",
+          "quote": "GPN secondary to Eagle's syndrome is identified by a panoramic radiograph."
+        }
+      ],
+      "name": "Eagle's syndrome"
+    },
+    {
+      "text": "Myofascial pain dysfunction syndrome causes dull, aching, radiating pain that is more acute in jaw movement.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "MPDS is characterized by a dull, aching, radiating pain and is more acute in jaw movement."
+        }
+      ],
+      "name": "Myofascial pain dysfunction syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Carbamazepine is a medicine used to treat the pain of glossopharyngeal neuralgia. The FDA label says beneficial results have been reported in glossopharyngeal neuralgia.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Trigeminal Neuralgia Carbamazepine is indicated in the treatment of the pain associated with true trigeminal neuralgia. Beneficial results have also been reported in glossopharyngeal neuralgia."
+        },
+        {
+          "src": "S9",
+          "quote": "Carbamazepine, gabapentin, and pregabalin are first-line pharmacological treatments for GPN."
+        }
+      ],
+      "name": "Carbamazepine",
+      "use": "Pain relief",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Gabapentin is a first-line medicine for glossopharyngeal neuralgia pain.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Carbamazepine, gabapentin, and pregabalin are first-line pharmacological treatments for GPN."
+        }
+      ],
+      "name": "Gabapentin",
+      "use": "Pain relief",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Pregabalin is a first-line medicine for glossopharyngeal neuralgia pain.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Carbamazepine, gabapentin, and pregabalin are first-line pharmacological treatments for GPN."
+        }
+      ],
+      "name": "Pregabalin",
+      "use": "Pain relief",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Gamma knife radiosurgery is a destructive procedure that uses radiation to treat the nerve. It is an option for people who cannot have open surgery, but the pain may come back.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Gamma Knife radiosurgery can be an alternative option when a patient is ineligible for MVD, though it is categorized as a destructive procedure."
+        },
+        {
+          "src": "S5",
+          "quote": "GKRS represented a valuable and effective treatment option for the management of GPN. Pain control and complication rates are better than those reported by other ablative procedures and microvascular decompression; however, future studies should be focused on the long-term efficacy of GKRS."
+        }
+      ],
+      "name": "Gamma knife radiosurgery",
+      "use": "Pain relief for people who cannot have open surgery",
+      "watch": "The pain may come back, and people may need another session or a different treatment.",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "The pain can make eating and drinking difficult, leading to a fear of swallowing, weight loss, and not getting enough nutrition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "it can be a severe debilitating disease with depression, suicidal tendencies, fear of swallowing, loss of weight and under-nutrition."
+        }
+      ],
+      "title": "Eating and drinking"
+    },
+    {
+      "text": "Depression and anxiety are frequent features of glossopharyngeal neuralgia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Depression: Frequent (79-30%). Anxiety: Frequent (79-30%)."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is microvascular decompression (MVD) or nerve sectioning (rhizotomy) the better surgery?",
+      "a": {
+        "text": "Microvascular decompression is the first-line surgical treatment for glossopharyngeal neuralgia that does not respond to medicine. In one study, long-term complications occurred much less frequently after microvascular decompression than after vagoglossopharyngeal rhizotomy (nerve sectioning).",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "Microvascular decompression (MVD) is considered the first line of treatment in medically refractive idiopathic GPN"
+          },
+          {
+            "src": "S20",
+            "quote": "long-term complications occurred much more frequently following VGR (3.0% vs 50.0%, P .99)."
+          }
+        ]
+      },
+      "b": {
+        "text": "Cutting the nerve gives more long-term pain relief than microvascular decompression. The difference is small and not statistically significant.",
+        "evidence": [
+          {
+            "src": "S20",
+            "quote": "The long-term rate of pain relief was slightly, but not significantly, lower following MVD than VGR (83.6% vs 91.7%, P = .528)."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Is Gamma knife radiosurgery a good alternative to open surgery?",
+      "a": {
+        "text": "Gamma knife radiosurgery is a useful way to treat severe pain that comes from the nerves that run down the back of the throat. In this report, keeping the pain under control and avoiding problems worked better than with some other nerve-cutting treatments and with a surgery that moves blood vessels away from these nerves.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "GKRS represented a valuable and effective treatment option for the management of GPN. Pain control and complication rates are better than those reported by other ablative procedures and microvascular decompression"
+          }
+        ]
+      },
+      "b": {
+        "text": "The long-term success of Gamma knife radiosurgery is uncertain, as the pain may come back and more studies are needed to see if it works over many years.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "however, future studies should be focused on the long-term efficacy of GKRS."
+          },
+          {
+            "src": "S13",
+            "quote": "Given that the recurrence following initial improvement was not exceptional in both reports, candidates for GKRS should be informed that they may need another session of GKRS or a different treatment modality."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "How do you know my pain is from the glossopharyngeal nerve and not another nerve?",
+        "What tests do I need to rule out other causes of my pain?",
+        "What are the first-line medicines you would try, and what are their side effects?"
+      ]
+    },
+    {
+      "when": "If surgery is being considered",
+      "qs": [
+        "What are the chances of my pain coming back after microvascular decompression?",
+        "What are the main risks of the surgery, and how likely are they?",
+        "What would my daily life be like in the weeks after the operation?"
+      ]
+    },
+    {
+      "when": "For long-term management",
+      "qs": [
+        "What should I do if I feel my heart rate drop or feel faint during a pain attack?",
+        "How can I get support for the anxiety or depression that comes with this pain?",
+        "Who should I contact if my current treatment stops working?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how many people have glossopharyngeal neuralgia worldwide. The point prevalence is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "The long-term effectiveness of Gamma knife radiosurgery for glossopharyngeal neuralgia is not yet fully known. More studies are needed.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "however, future studies should be focused on the long-term efficacy of GKRS."
+        }
+      ]
+    }
+  ]
+}

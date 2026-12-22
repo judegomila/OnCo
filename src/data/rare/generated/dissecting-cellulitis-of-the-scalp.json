@@ -1,0 +1,503 @@
+{
+  "orpha": "345",
+  "slug": "dissecting-cellulitis-of-the-scalp",
+  "name": "Dissecting cellulitis of the scalp",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:345",
+      "url": "https://www.orpha.net/en/disease/detail/345",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Arneja 2007: Management of fulminant dissecting cellulitis of the scalp in the pediatric population: Case report and literature review",
+      "url": "https://doi.org/10.1177/229255030701500406",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Hintze 2016: Surgical Management and Reconstruction of Hoffman's Disease (Dissecting Cellulitis of the Scalp)",
+      "url": "https://doi.org/10.1155/2016/2123037",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Baneu 2021: Surgical management of dissecting cellulitis of the scalp using free latissimus dorsi flap and meshed split-thickness skin graft: A case report",
+      "url": "https://doi.org/10.1097/md.0000000000024092",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Zheng 2026: Surgical management of dissecting cellulitis of the scalp: a narrative review of techniques, patient selection, and integration with medical therapy",
+      "url": "https://doi.org/10.1080/09546634.2026.2748257",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Masson 2023: Treatments for Dissecting Cellulitis of the Scalp: A Systematic Review and Treatment Algorithm",
+      "url": "https://doi.org/10.1007/s13555-023-01018-7",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Heidari 2025: A systematic review of tumor necrosis factor-α blockers, anti-interleukins, and small molecule inhibitors for dissecting cellulitis of the scalp treatment",
+      "url": "https://doi.org/10.1186/s13023-025-03720-5",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Zagelbaum 2022: Dissecting cellulitis of the scalp associated with peripheral and axial spondyloarthritis: report of a case and review of the literature",
+      "url": "https://doi.org/10.1007/s10067-022-06128-9",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Valtellini 2026: Dissecting Cellulitis of the Scalp: Current Insights and Therapeutic Advances",
+      "url": "https://doi.org/10.1007/s40257-026-01028-z",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Salloum 2026: Metabolic and Psychiatric Comorbidities in Dissecting Cellulitis of the Scalp: A Retrospective Cohort Study and Scoping Review",
+      "url": "https://doi.org/10.1007/s13555-026-01861-4",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Dissecting cellulitis of the scalp is a rare inflammatory skin condition that causes painful nodules, abscesses, and interconnected tunnels under the scalp, leading to scarring and hair loss. It most often affects young adult men, and symptoms often return after therapy stops.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Dissecting cellulitis of the scalp is a rare, primary neutrophilic cicatricial alopecia that manifests with painful nodules, abscesses, and interconnected sinus tracts. It predominantly affects young adult men and frequently coexists with other follicular occlusion disorders, including hidradenitis suppurativa and acne conglobata."
+      },
+      {
+        "src": "S10",
+        "quote": "Although a wide array of therapeutic options has been explored, which range from oral antibiotics and retinoids to biologic agents, evidence-based guidelines remain lacking, and disease recurrence is common upon treatment cessation."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Dissecting cellulitis of the scalp (DCS), also known as Hoffman's disease, is a chronic inflammatory condition of the scalp. While it has traditionally been described as affecting young Black men, recent data suggest a broader demographic profile, including diverse racial groups and a strong association with metabolic and psychiatric comorbidities.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dissecting cellulitis of the scalp (Hoffman's disease or perifolliculitis capitis abscedens et suffodiens) is a chronic inflammatory condition characterized by recurrent suppurative and tender pustules and sinus tract formation and often leading to scarring and alopecia most commonly affecting the hair bearing regions of the scalp."
+        },
+        {
+          "src": "S13",
+          "quote": "These findings challenge the conventional characterization of DCS as a disorder primarily of Black men and instead emphasize global heterogeneity. We instead support an association of DCS with male sex, metabolic dysfunction associated comorbidities, and psychiatric comorbidities."
+        }
+      ]
+    },
+    {
+      "text": "The pathogenesis of DCS involves the blockage of hair follicles by keratin (hyperkeratosis), leading to follicular dilation and rupture. This triggers an inflammatory response involving neutrophils and granulomas. Genetic, hormonal, and bacterial factors are believed to play a role.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The pathogenesis of dissecting cellulitis of the scalp involves follicular hyperkeratosis causing occlusion of the pilosebaceous apparatus. Subsequent follicular dilation and potential secondary infection can occur. This in turn can lead to follicular rupture, perifolliculitis, and a neutrophilic and granulomatous inflammatory response."
+        },
+        {
+          "src": "S8",
+          "quote": "Both genetics and hormonal factors, as well as bacterial propagations, have claimed to possess a crucial role in the pathology of HS and DCS."
+        }
+      ]
+    },
+    {
+      "text": "There is no standard treatment or evidence-based guideline for DCS. Management is challenging due to the recalcitrant nature of the disease. For severe, refractory cases, surgical excision of the affected scalp followed by reconstruction is an option.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There is no standard treatment. In refractory cases, surgical management is reported."
+        },
+        {
+          "src": "S7",
+          "quote": "Overall, randomized controlled trials are needed to evaluate various treatment regimens for DCS and provide patients with a robust, evidence-based approach to therapy."
+        }
+      ]
+    },
+    {
+      "text": "Surgical management is typically reserved for patients who have failed medical therapy. It involves the resection of the diseased scalp, followed by reconstruction using skin grafts or flaps. While surgery can achieve disease remission, it results in permanent hair loss in the treated area.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Surgical excision is an option for cases refractory to medical therapy and severe disease. This involves scalp resection to a level deep to the disease, followed by split-thickness skin grafting."
+        },
+        {
+          "src": "S5",
+          "quote": "Wide excision with graft or flap reconstruction provides the most durable local control for extensive medically refractory DCS at the cost of permanent alopecia and higher operative morbidity."
+        }
+      ]
+    },
+    {
+      "text": "DCS is associated with significant psychological distress due to the disfiguring nature of the condition. The long-term complications of the disease include an increased risk of osteomyelitis (bone infection) and squamous cell carcinoma within the scarred tissue.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Severe cases of dissecting cellulitis of the scalp can lead to marked disfigurement, poor cosmetic appearance, and bad odor. This may cause significant psychological distress and loss of quality of life."
+        },
+        {
+          "src": "S3",
+          "quote": "The most concerning end points of disease include an increased risk for osteomyelitis of the underlying calvarium and squamous cell carcinoma within the diseased cutaneous tissue."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "It is a rare inflammatory condition that causes scarring and hair loss.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Dissecting cellulitis of the scalp is a rare, primary neutrophilic cicatricial alopecia that manifests with painful nodules, abscesses, and interconnected sinus tracts."
+        }
+      ],
+      "value": "Rare"
+    },
+    {
+      "text": "It most commonly affects young adult men, though it can occur in other groups.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "It predominantly affects young adult men and frequently coexists with other follicular occlusion disorders, including hidradenitis suppurativa and acne conglobata."
+        }
+      ],
+      "value": "Young adult men"
+    },
+    {
+      "text": "There is no standard treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There is no standard treatment. In refractory cases, surgical management is reported."
+        }
+      ],
+      "value": "No standard treatment"
+    },
+    {
+      "text": "Severe cases can lead to bone infection or skin cancer in the scarred area.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most concerning end points of disease include an increased risk for osteomyelitis of the underlying calvarium and squamous cell carcinoma within the diseased cutaneous tissue."
+        }
+      ],
+      "value": "Osteomyelitis and cancer risk"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Hair follicles become blocked by a buildup of keratin (a protein in the skin).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The pathogenesis of dissecting cellulitis of the scalp involves follicular hyperkeratosis causing occlusion of the pilosebaceous apparatus."
+        }
+      ]
+    },
+    {
+      "text": "The blocked follicle swells and eventually ruptures, spilling its contents into the surrounding skin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Subsequent follicular dilation and potential secondary infection can occur. This in turn can lead to follicular rupture, perifolliculitis, and a neutrophilic and granulomatous inflammatory response."
+        }
+      ]
+    },
+    {
+      "text": "Repeated episodes of inflammation and infection lead to abscesses and sinus tracts, which can cause scarring and hair loss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As a result of these repeated episodes of inflammation and infection abscesses and sinus tracts form with eventual scarring and alopecia."
+        }
+      ]
+    },
+    {
+      "text": "Over time, these abscesses connect to form tunnels (sinus tracts) under the skin, leading to permanent scarring and hair loss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As a result of these repeated episodes of inflammation and infection abscesses and sinus tracts form with eventual scarring and alopecia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition occurs more frequently in African-American men between the ages of 18 and 40.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It occurs more frequently in African–American men between 18 and 40 years-old."
+        }
+      ],
+      "age": "18-40 years",
+      "title": "Young adulthood"
+    },
+    {
+      "text": "Cases have been reported in adolescents, which is an atypical age for this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The present paper reports a fulminant form of the disease in an atypical age of presentation, adolescence."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Other ages"
+    }
+  ],
+  "body": [
+    {
+      "text": "The scalp is the primary area affected, with painful nodules, abscesses, and tunnels forming under the skin. This leads to scarring and hair loss.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Dissecting cellulitis of the scalp is a rare, primary neutrophilic cicatricial alopecia that manifests with painful nodules, abscesses, and interconnected sinus tracts."
+        }
+      ],
+      "part": "Scalp",
+      "name": "Scalp"
+    },
+    {
+      "text": "In severe cases, the infection can spread to the bone of the skull (osteomyelitis).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most concerning end points of disease include an increased risk for osteomyelitis of the underlying calvarium and squamous cell carcinoma within the diseased cutaneous tissue."
+        }
+      ],
+      "part": "Skull bone",
+      "name": "Skull bone"
+    },
+    {
+      "text": "The condition can be associated with joint inflammation (spondyloarthritis) in some people.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Seronegative axial and peripheral spondyloarthritis may occur in the setting of isolated DCS as well with concomitant HS and AC."
+        }
+      ],
+      "part": "Joints and spine",
+      "name": "Joints and spine"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made based on the appearance of the scalp lesions and confirmed by a skin biopsy (histopathology).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The diagnosis of DCS has been established on the basis of the clinical appearance and has been confirmed histopathologically."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be difficult to diagnose, and delays in diagnosis have been reported.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "For our patient it took 5 years to be correctly diagnosed. Delays in diagnosis, similar to our case, have been reported in literature."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for other scalp conditions such as staphylococcus infection, fungal infection, folliculitis keloidalis, carbuncle, sycosis, or folliculitis decalvans.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "During this period, several antibiotics were used and local dressings were applied, under the suspicion of different diagnoses such as: S taphylococcus infection, Candida infection, folicullitis keloidalis, carbuncle, sycosis, folliculitis decalvans."
+        }
+      ],
+      "name": "Other scalp infections and inflammatory conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Isotretinoin is an oral retinoid often used as a first-line therapy. It has been shown to improve symptoms in many people, but symptoms often return after the medicine is stopped.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Isotretinoin has been the most studied oral retinoid for DCS with an overall response rate of 91% (142/156); 25.4% (29/114) of patients treated with isotretinoin had concomitant acne."
+        },
+        {
+          "src": "S4",
+          "quote": "Others recommend isotretinoin as the first line therapy, but frequent relapses after discontinuation are reported."
+        }
+      ],
+      "name": "Isotretinoin",
+      "use": "To treat the condition",
+      "watch": "Symptoms often return after stopping the medicine.",
+      "standing": "In use"
+    },
+    {
+      "text": "Systemic antibiotics are commonly used to treat the infection and inflammation. They can provide improvement, but the disease often relapses after the course is finished.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The overall response rate to systemic antibiotic treatments across studies was 97.8% (91/93)."
+        },
+        {
+          "src": "S7",
+          "quote": "A retrospective cohort study by Badaoui et al. described moderate improvement in 40 patients who received various systemic antibiotics; however, patients relapsed frequently after discontinuation of treatment."
+        }
+      ],
+      "name": "Systemic antibiotics",
+      "use": "To treat infection and reduce inflammation",
+      "watch": "Relapse is common after stopping the medicine.",
+      "standing": "In use"
+    },
+    {
+      "text": "Adalimumab is an immunomodulator that has been shown to be effective in many people, but it is not a cure and symptoms can return if it is stopped.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Adalimumab (ADA) was the most studied, and overall 94.1% (16/17) of patients exhibited a response to the immunomodulator."
+        },
+        {
+          "src": "S3",
+          "quote": "In a case series of 3 patients with dissecting cellulitis of the scalp and treated with adalimumab, clinical remission was achieved in all 3 cases after 8 weeks with some evidence of residual pathological changes. However, when treatment was terminated, the patient's symptoms returned within 4 weeks."
+        }
+      ],
+      "name": "Adalimumab",
+      "use": "To treat the condition",
+      "watch": "Symptoms can return after stopping.",
+      "standing": "In use"
+    },
+    {
+      "text": "Infliximab has been used for this condition and has shown improvement in many patients.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "A response rate of 85.7% (12/14) was observed for infliximab (IFX) treatment across two retrospective cohort studies and five case reports/series."
+        }
+      ],
+      "name": "Infliximab",
+      "use": "To treat the condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Photodynamic therapy (PDT) has been studied in small trials and has shown improvement in many people, but recurrence is common.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Oral retinoids and photodynamic therapy were the most extensively studied medical and procedural interventions, respectively."
+        },
+        {
+          "src": "S7",
+          "quote": "Feng 2021, China, retrospective cohort* 5% ALA-PDT (2–11 tx, media n = 3 tx) n = 12 M, ages 15–53 Comorbidities: HS ( n = 4); hyperthyroidism, T2DM, HTN, AC ( n = 1) PFT: oral abx, oral retinoids, CAM; CT: continuation of previously failed systemic medications ( n = 12) After last session: 83.3% (10/12) had improvement of at least 1 symptom; 90% (9/10) of those with improvement had recurrences (immediately or within 1–6 months) AE: scalp pain, crusting"
+        }
+      ],
+      "name": "Photodynamic therapy (PDT)",
+      "use": "To treat lesions",
+      "watch": "Recurrence is common. Side effects can include pain and crusting.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not considered to be inherited in a simple way. It is not applicable to inheritance patterns like dominant or recessive traits.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Severe cases of the condition can cause significant psychological distress due to disfigurement, poor cosmetic appearance, and bad odor.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Severe cases of dissecting cellulitis of the scalp can lead to marked disfigurement, poor cosmetic appearance, and bad odor. This may cause significant psychological distress and loss of quality of life."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "The condition is associated with metabolic comorbidities and psychiatric comorbidities.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "We instead support an association of DCS with male sex, metabolic dysfunction associated comorbidities, and psychiatric comorbidities."
+        }
+      ],
+      "title": "Metabolic and psychiatric health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the condition primarily a disease of Black men?",
+      "a": {
+        "text": "Some sources describe it as predominantly affecting young adult men of African American descent.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "It is part of the “follicular occlusion triad,” along with acne conglobate and hidradenitis suppurativa, and occurs most frequently in adult African American men between the second and fourth decades of life."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources note that recent data shows a broader demographic profile, including diverse racial groups, and challenge the idea that it is primarily a disease of Black men.",
+        "evidence": [
+          {
+            "src": "S13",
+            "quote": "These findings challenge the conventional characterization of DCS as a disorder primarily of Black men and instead emphasize global heterogeneity."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "Could my symptoms be something else, and how can we be sure it is dissecting cellulitis?",
+        "Do I need a biopsy to confirm the diagnosis?",
+        "What other conditions can look like this?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the goals of treatment for my specific case?",
+        "What are the risks and benefits of the medicine you are recommending?",
+        "What should I do if my symptoms come back after I stop the medicine?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "How can I manage the emotional impact of this condition?",
+        "What are the long-term risks of this disease, such as scarring or infection?",
+        "When should I consider surgery as an option?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause (etiology) of the condition is unknown.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Dissecting cellulitis of the scalp or Hoffman disease or Perifolliculitis Capitis Abscedens et Suffodiens is described as a rare condition of unknown etiology that affects the scalp, characterized by recurrent pustules, nodules with purulent drainage and interconnected sinus tract formation leading to scarring and alopecia."
+        }
+      ]
+    },
+    {
+      "text": "There is no consensus on the optimal medical management, and more research is needed to establish the role of early surgical intervention and to monitor long-term surgical outcomes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There is no consensus regarding the optimal medical management of dissecting cellulitis of the scalp as the rarity of the disease results in data being limited to case reports and small case series."
+        },
+        {
+          "src": "S3",
+          "quote": "Further research is required to establish role of early surgical intervention and to monitor long-term surgical outcome."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,844 @@
+{
+  "orpha": "1464",
+  "slug": "univentricular-heart",
+  "name": "Univentricular heart",
+  "synonyms": [
+    "Double inlet atrioventricular connection"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1464",
+      "url": "https://www.orpha.net/en/disease/detail/1464",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Davies 2015: Decision-Making for Surgery in the Management of Patients with Univentricular Heart",
+      "url": "https://doi.org/10.3389/fped.2015.00061",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Garisto 2010: Initial single-center experience with levosimendan infusion for perioperative management of univentricular heart with ductal-dependent systemic circulation",
+      "url": "https://doi.org/10.1177/2150135110378310",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "van 2018: State of the art of the Fontan strategy for treatment of univentricular heart disease",
+      "url": "https://doi.org/10.12688/f1000research.13792.1",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Khoshhal 2019: Surgical palliation of univentricular heart disease in children with Down's syndrome: A systematic review",
+      "url": "https://doi.org/10.1016/j.jtumed.2018.10.006",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Cantinotti 2026: Systematic Echocardiographic Assessment of the Univentricular Heart Across the Stages of Fontan Palliation: A Practical Guide with Focus on Emerging 3D and 4D Imaging Modalities and Thromboembolic Complications from AEPC Imaging Working Group",
+      "url": "https://doi.org/10.3390/jcm15093520",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Shibbani 2024: Molecular Pathways and Animal Models of Tricuspid Atresia and Univentricular Heart",
+      "url": "https://doi.org/10.1007/978-3-031-44087-8_55",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Ishigami 2017: Intracoronary Cardiac Progenitor Cells in Single Ventricle Physiology: The PERSEUS (Cardiac Progenitor Cell Infusion to Treat Univentricular Heart Disease) Randomized Phase 2 Trial",
+      "url": "https://doi.org/10.1161/circresaha.116.310253",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Müller 2009: Exercise capacity, quality of life, and daily activity in the long-term follow-up of patients with univentricular heart and total cavopulmonary connection",
+      "url": "https://doi.org/10.1093/eurheartj/ehp305",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "Saliba 2001: Quality of life and perceived health status in surviving adults with univentricular heart",
+      "url": "https://doi.org/10.1136/heart.86.1.69",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Hadjicosta 2022: Cohort study of intervened functionally univentricular heart in England and Wales (2000-2018)",
+      "url": "https://doi.org/10.1136/heartjnl-2021-319677",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Nilofer 2012: Successful pregnancy in a patient with univentricular heart and pulmonary stenosis",
+      "url": "https://doi.org/10.4103/1995-705x.99232",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Osmers 1995: [Normal pregnancy duration after maternal Fontan operation of univentricular heart]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8528955/",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Univentricular heart is a congenital condition where only one heart chamber is fully developed. It causes mixing of oxygen-rich and oxygen-poor blood, leading to low oxygen levels.",
+    "evidence": [
+      {
+        "src": "S7",
+        "quote": "Functionally univentricular congenital heart disease (CHD), in which only one ventricle is fully developed, poses a complex clinical problem."
+      },
+      {
+        "src": "S7",
+        "quote": "In unpalliated univentricular CHD, cyanosis occurs because of mixing of saturated and unsaturated blood in the heart."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy, Neonatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Univentricular heart is a group of complex congenital heart defects where only one ventricle is fully developed. The most common specific diagnoses include hypoplastic left heart syndrome (25-67%), tricuspid atresia (15-24%), and double inlet left ventricle (14-18%).",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Functionally univentricular congenital heart disease (CHD), in which only one ventricle is fully developed, poses a complex clinical problem."
+        },
+        {
+          "src": "S7",
+          "quote": "Functionally univentricular CHD entails different morphological diagnoses, the most common of which are hypoplastic left heart syndrome (HLHS) (25 to 67% of functionally univentricular hearts), tricuspid atresia (15 to 24%), and double inlet left ventricle (14 to 18%)"
+        }
+      ]
+    },
+    {
+      "text": "Without treatment, the single heart chamber gets too much blood because it handles both body and lung blood flow at once. Mixed blood in the heart causes blue skin. The condition needs a step-by-step surgery to lower the strain on the single chamber.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In unpalliated univentricular CHD, cyanosis occurs because of mixing of saturated and unsaturated blood in the heart."
+        },
+        {
+          "src": "S7",
+          "quote": "The SV is also exposed to volume overload as it drains both systemic and pulmonary venous return at the same time."
+        },
+        {
+          "src": "S7",
+          "quote": "The Fontan strategy reduces volume overload and restores normoxemia."
+        }
+      ]
+    },
+    {
+      "text": "The usual treatment is a set of operations done at different ages, called the Fontan strategy. First, the single working heart chamber is joined to the main artery. This can need a big operation, such as the Norwood procedure, for children with hypoplastic left heart syndrome. Next, around 3 to 6 months old, a tube is made from the top body vein to the lung artery. This is called a bidirectional Glenn. Finally, the full Fontan operation is usually done between 18 months and 4 years old.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "A staged TCPC, in which a series of operations is performed at different ages, is the current standard of care."
+        },
+        {
+          "src": "S7",
+          "quote": "First, the single ventricle (SV) needs to be connected to the aorta, which may require extensive surgery, such as the Norwood procedure for HLHS."
+        },
+        {
+          "src": "S7",
+          "quote": "At about 3 to 6 months of age, a partial cavopulmonary connection (PCPC), connecting the superior caval vein to the pulmonary artery (that is, bidirectional Glenn procedure), is performed."
+        },
+        {
+          "src": "S7",
+          "quote": "Completion of the TCPC is usually performed between 18 months and 4 years of age."
+        }
+      ]
+    },
+    {
+      "text": "Long-term problems with the Fontan circulation can include irregular heartbeats, blood clots that travel, and a condition where the gut loses protein. This circulation works without a lower heart chamber pumping blood to the lungs. People need specialist care for life.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Complications of the Fontan circulation, such as cardiac arrhythmia, thromboembolism, and protein-losing enteropathy, are discussed."
+        },
+        {
+          "src": "S7",
+          "quote": "This comes at the expense of the lack of a ventricle supplying energy to the pulmonary circulation."
+        },
+        {
+          "src": "S7",
+          "quote": "These patients require a lifetime of highly specialized care and significant health-care resources."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Most common specific diagnosis",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "the most common of which are hypoplastic left heart syndrome (HLHS) (25 to 67% of functionally univentricular hearts)"
+        }
+      ],
+      "value": "Hypoplastic left heart syndrome"
+    },
+    {
+      "text": "Incidence of protein-losing enteropathy after Fontan",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Protein-losing enteropathy (PLE) is a devastating complication of the Fontan circulation in which loss of protein in the gastrointestinal tract occurs, leading to low albumin levels, edema, pleural effusions, and ascites. Incidences of between 3 and 29% have been reported"
+        }
+      ],
+      "value": "3-29%"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Severe cyanosis (oxygen saturation below 70%) in a neonate with univentricular heart may indicate inadequate pulmonary blood flow and requires urgent surgical palliation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Creation of a reliable and effective source of pulmonary blood flow with a shunt procedure (see below) should be undertaken when severe cyanosis (O 2 Sat <70%) is present."
+        }
+      ],
+      "sign": "Severe blue color of the skin or lips, or oxygen saturation below 70%"
+    },
+    {
+      "text": "Signs of volume overload and congestive heart failure, such as growth failure, fast heart rate, and fast breathing, suggest excessive pulmonary blood flow and may require early surgical intervention to control the flow.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "in patients with excessive pulmonary blood flow, the onset of signs and symptoms consistent with volume overload and occasionally congestive heart failure (growth failure, tachycardia, tachypnea, the need for mechanical ventilation) suggest the need for pulmonary banding."
+        }
+      ],
+      "sign": "Poor weight gain, very fast heart rate, or very fast breathing"
+    }
+  ],
+  "how": [
+    {
+      "text": "During fetal development, the heart does not form two fully functional pumping chambers (ventricles). Instead, only one ventricle is fully developed.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Functionally univentricular congenital heart disease (CHD), in which only one ventricle is fully developed, poses a complex clinical problem."
+        }
+      ]
+    },
+    {
+      "text": "Because there is only one ventricle, oxygen-rich blood from the lungs and oxygen-poor blood from the body mix together in the heart.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In unpalliated univentricular CHD, cyanosis occurs because of mixing of saturated and unsaturated blood in the heart."
+        }
+      ]
+    },
+    {
+      "text": "This mixing results in lower-than-normal oxygen levels in the blood, which can cause a blue tint to the skin (cyanosis).",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In unpalliated univentricular CHD, cyanosis occurs because of mixing of saturated and unsaturated blood in the heart."
+        },
+        {
+          "src": "S1",
+          "quote": "Cyanosis: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "The single ventricle must pump blood to both the body and the lungs, placing a heavy volume load on the heart muscle.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The SV is also exposed to volume overload as it drains both systemic and pulmonary venous return at the same time."
+        }
+      ]
+    },
+    {
+      "text": "This overload can lead to heart failure and poor growth, especially as the natural resistance in the lung blood vessels falls after birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Congestive heart failure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Failure to thrive: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Congestive heart failure due to pulmonary overcirculation as pulmonary vascular resistance falls"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Neonatal period: The condition is often identified at birth or in the first few days of life. Initial management focuses on stabilizing the baby and balancing blood flow to the lungs and body, often using a medication called prostaglandin E1 to keep a natural connection (ductus arteriosus) open.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S2",
+          "quote": "Early perinatal management of patients with univentricular heart is focused on identification of the anatomy (which may constitute an immediate risk to the patient after birth) and on stabilization with the usual measures to control the volume and pressure load to the ventricle while enabling adequate systemic delivery of oxygen."
+        },
+        {
+          "src": "S2",
+          "quote": "prostaglandin E (PGE 1) remains the mainstay of medical treatment to maintain patency of the ductus arteriosus."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Birth and first weeks of life"
+    },
+    {
+      "text": "Infancy (first few months): The first surgical operation, such as the Norwood procedure, is typically performed to connect the single ventricle to the aorta. This is often done in the first few weeks of life.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The ages at staged surgery were: initial palliation 11.5 (IQR 5.5-43.5) days"
+        },
+        {
+          "src": "S7",
+          "quote": "First, the single ventricle (SV) needs to be connected to the aorta, which may require extensive surgery, such as the Norwood procedure for HLHS."
+        }
+      ],
+      "age": "Infancy",
+      "title": "First surgery"
+    },
+    {
+      "text": "Infancy (3-6 months): The second operation, a bidirectional Glenn procedure, is performed to connect the superior vena cava directly to the pulmonary artery.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "At about 3 to 6 months of age, a partial cavopulmonary connection (PCPC), connecting the superior caval vein to the pulmonary artery (that is, bidirectional Glenn procedure), is performed."
+        },
+        {
+          "src": "S18",
+          "quote": "cavopulmonary shunt 9.2 (IQR 6.0-17.1) months"
+        }
+      ],
+      "age": "3-6 months",
+      "title": "Second surgery"
+    },
+    {
+      "text": "Toddler to early childhood (18 months to 4 years): The final operation, the Fontan procedure, is performed to complete the total cavopulmonary connection.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Completion of the TCPC is usually performed between 18 months and 4 years of age."
+        },
+        {
+          "src": "S18",
+          "quote": "Fontan 56.2 (IQR 45.5-70.3) months"
+        }
+      ],
+      "age": "18 months to 4 years",
+      "title": "Final surgery"
+    },
+    {
+      "text": "Adulthood: Patients who have completed the Fontan procedure require lifelong monitoring for complications such as heart rhythm problems, blood clots, and protein-losing enteropathy.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "These patients require a lifetime of highly specialized care and significant health-care resources."
+        },
+        {
+          "src": "S7",
+          "quote": "Complications of the Fontan circulation, such as cardiac arrhythmia, thromboembolism, and protein-losing enteropathy, are discussed."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Lifelong follow-up"
+    }
+  ],
+  "body": [
+    {
+      "text": "The single ventricle is exposed to volume overload. Heart rhythm disturbances (arrhythmias) are common. The atrioventricular valves can also leak (regurgitation), which is a common complication.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The SV is also exposed to volume overload as it drains both systemic and pulmonary venous return at the same time."
+        },
+        {
+          "src": "S7",
+          "quote": "The most commonly reported event is cardiac arrhythmia."
+        },
+        {
+          "src": "S10",
+          "quote": "Atrioventricular (AV) valve regurgitation is a common complication of significant prognostic implications in Fontan patients"
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The Fontan circulation can cause a serious lung problem called plastic bronchitis. In this condition, large jelly-like plugs form in the airways. This is thought to happen because lymph fluid drains straight into the airways.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Plastic bronchitis is a serious pulmonary complication of the Fontan circulation in which large gelatinous casts are formed in the airways."
+        },
+        {
+          "src": "S7",
+          "quote": "It is thought to be related to abnormal lymphatic drainage directly into the airways, resulting in cast formation."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Chronic high pressure in the veins returning blood to the heart leads to congestion in the liver. Over time, this can cause liver scarring (fibrosis) and even cirrhosis. Liver function abnormalities are a known long-term complication.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The elevated systemic venous pressures encountered in the Fontan circulation lead to chronic venous congestion in the liver."
+        },
+        {
+          "src": "S7",
+          "quote": "Liver function abnormalities, cirrhosis, and even hepatocellular carcinoma have been reported following Fontan surgery."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Protein-losing enteropathy is a serious complication where protein is lost in the gastrointestinal tract, leading to low albumin levels, swelling (edema), and fluid in the abdomen (ascites). It is thought to be caused by impairments in lymphatic drainage.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Protein-losing enteropathy (PLE) is a devastating complication of the Fontan circulation in which loss of protein in the gastrointestinal tract occurs, leading to low albumin levels, edema, pleural effusions, and ascites."
+        },
+        {
+          "src": "S7",
+          "quote": "It is thought to be caused, in part, by impairments in the lymphatic drainage."
+        }
+      ],
+      "part": "Gastrointestinal tract",
+      "name": "Gastrointestinal tract"
+    },
+    {
+      "text": "Blood flow can be slow in the Fontan circuit, which promotes the formation of blood clots (thromboembolism). Clots can form in several anatomical locations.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Blood flow can be slow in the Fontan circuit because of the absence of a prepulmonary pump. This promotes coagulation."
+        },
+        {
+          "src": "S10",
+          "quote": "In patients with Fontan physiology, thrombus formation is most observed in several anatomical locations due to hemodynamic alterations that contribute to stasis and hypercoagulability."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Blood vessels"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Liver checks using blood tests and scans are advised at least every 3-5 years for children and at least every 1-3 years for adult Fontan patients to watch for liver disease.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The elevated systemic venous pressures encountered in the Fontan circulation lead to chronic venous congestion in the liver. However, the exact mechanism for Fontan-associated liver disease remains unknown, as does how best to monitor progression , . The American College of Cardiology recently provided a position statement on the subject, advising laboratory and imaging screening at least every 3–5 years in children and at least every 1–3 years in adult Fontan patients ."
+        }
+      ],
+      "organ": "Liver",
+      "test": "Laboratory and imaging screening",
+      "who": "Children and adults with Fontan circulation",
+      "start": "After Fontan procedure",
+      "repeat": "At least every 3-5 years in children and at least every 1-3 years in adults"
+    }
+  ],
+  "diagnosis": [],
+  "alike": [
+    {
+      "text": "Univentricular heart is a group of conditions, not a single disease. The most common specific diagnoses are hypoplastic left heart syndrome, tricuspid atresia, and double inlet left ventricle.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Functionally univentricular CHD entails different morphological diagnoses, the most common of which are hypoplastic left heart syndrome (HLHS) (25 to 67% of functionally univentricular hearts), tricuspid atresia (15 to 24%), and double inlet left ventricle (14 to 18%)"
+        }
+      ],
+      "name": "Other complex congenital heart defects"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Prostaglandin E1 (PGE1) is a medication used to keep the ductus arteriosus (a natural connection between two major blood vessels) open. This is critical for babies whose blood flow to the body or lungs depends on this connection.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "prostaglandin E (PGE 1) remains the mainstay of medical treatment to maintain patency of the ductus arteriosus."
+        },
+        {
+          "src": "S2",
+          "quote": "In either case, maintenance of ductal patency is critical to providing adequate systemic oxygen delivery."
+        },
+        {
+          "src": "S2",
+          "quote": "Particularly concerning among single-ventricle patients are apnea and the potential for compromise of gastrointestinal perfusion. These side effects are dose-dependent; therefore, the dose should be titrated to the lowest level required to maintain ductal patency."
+        }
+      ],
+      "name": "Prostaglandin E1 (PGE1)",
+      "use": "To keep the ductus arteriosus open",
+      "watch": "Side effects include apnea (pauses in breathing) and potential compromise of blood flow to the gut. The dose should be titrated to the lowest level required.",
+      "standing": "In use"
+    },
+    {
+      "text": "The bidirectional Glenn procedure (superior cavopulmonary connection) is the second-stage surgery. It connects the superior vena cava directly to the pulmonary artery, reducing the volume load on the single ventricle while maintaining oxygen delivery to the body.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "At about 3 to 6 months of age, a partial cavopulmonary connection (PCPC), connecting the superior caval vein to the pulmonary artery (that is, bidirectional Glenn procedure), is performed."
+        },
+        {
+          "src": "S2",
+          "quote": "The second-stage procedure relieves the volume load on the single ventricle while maintaining systemic oxygen delivery."
+        },
+        {
+          "src": "S2",
+          "quote": "when performed in the first 2 months of age is likely to result in elevated cavopulmonary pressures and cyanosis"
+        }
+      ],
+      "name": "Bidirectional Glenn procedure",
+      "use": "Second-stage surgery to reduce the workload on the single ventricle",
+      "watch": "It is typically performed between 3 and 6 months of age. Performing it too early (in the first 2 months) is likely to result in high pressures and low oxygen levels.",
+      "standing": "In use"
+    },
+    {
+      "text": "The Fontan procedure (total cavopulmonary connection) is the final stage of surgery. It completes the separation of the body and lung circulations. This is usually done between 18 months and 4 years of age.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Completion of the TCPC is usually performed between 18 months and 4 years of age."
+        },
+        {
+          "src": "S7",
+          "quote": "The Fontan strategy achieves separation of the systemic and pulmonary circulation and reduction of ventricular volume overload."
+        },
+        {
+          "src": "S7",
+          "quote": "However, the resulting Fontan physiology is associated with high morbidity."
+        },
+        {
+          "src": "S7",
+          "quote": "Complications of the Fontan circulation, such as cardiac arrhythmia, thromboembolism, and protein-losing enteropathy, are discussed."
+        },
+        {
+          "src": "S7",
+          "quote": "Liver function abnormalities, cirrhosis, and even hepatocellular carcinoma have been reported following Fontan surgery"
+        },
+        {
+          "src": "S7",
+          "quote": "Because of the multiple inherent hemodynamic challenges of the Fontan circulation, it is generally considered a palliative procedure"
+        }
+      ],
+      "name": "Fontan procedure",
+      "use": "Final-stage surgery to separate the body and lung circulations",
+      "watch": "The resulting Fontan circulation is associated with high long-term morbidity, including arrhythmias, blood clots, and liver disease. It is a palliative, not corrective, procedure.",
+      "standing": "In use"
+    },
+    {
+      "text": "Anticoagulation, using anti-platelet drugs (like aspirin) or vitamin K antagonists (like warfarin), is commonly used to reduce the risk of blood clots in the Fontan circulation, where blood flow is slow.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Anticoagulation, in the form of anti-platelet drugs or vitamin K antagonists (VKAs), is commonly indicated considering the increased risk for thromboembolic events"
+        },
+        {
+          "src": "S7",
+          "quote": "Blood flow can be slow in the Fontan circuit because of the absence of a prepulmonary pump. This promotes coagulation."
+        },
+        {
+          "src": "S7",
+          "quote": "A meta-analysis by Alsaied et al . showed that both acetylsalicylic acid and VKA were equally effective in preventing thromboembolic complications . However, if international normalized ratio (INR) is not properly controlled, outcomes on VKA are worse compared with acetylsalicylic acid ."
+        },
+        {
+          "src": "S7",
+          "quote": "However, no NOAC agent currently has US Food and Drug Administration approval for use in children."
+        }
+      ],
+      "name": "Anticoagulation (anti-platelet drugs or vitamin K antagonists)",
+      "use": "To reduce the risk of blood clots",
+      "watch": "A meta-analysis showed that aspirin and vitamin K antagonists were equally effective, but outcomes on vitamin K antagonists are worse if the international normalized ratio (INR) is not properly controlled. Novel oral anticoagulants are not currently approved for use in children.",
+      "standing": "In use"
+    },
+    {
+      "text": "Cardiac transplantation is the only treatment that truly corrects the abnormal Fontan physiology. It is used as a last resort for patients with a failing Fontan circulation.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Cardiac transplantation is the only treatment that truly corrects Fontan physiology, and it is employed in the failing Fontan circulation."
+        },
+        {
+          "src": "S2",
+          "quote": "Due to limitation in donor availability, cardiac transplantation cannot provide a comprehensive treatment option for those patients with single-ventricle physiology, but has become the bail-out strategy for selected patients with a failed palliative strategy either with or without preserved ventricular function."
+        }
+      ],
+      "name": "Cardiac transplantation",
+      "use": "For patients with a failing Fontan circulation",
+      "watch": "It is limited by donor availability.",
+      "standing": "In use"
+    },
+    {
+      "text": "Intracoronary infusion of cardiosphere-derived cells (CDCs) is a cell therapy being studied to improve cardiac function in patients with single ventricle physiology. A phase 2 randomized trial showed it favorably affected cardiac function by reverse remodeling.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Intracoronary infusion of CDCs after staged palliation favorably affected cardiac function by reverse remodeling in patients with single ventricle physiology."
+        },
+        {
+          "src": "S12",
+          "quote": "We conducted a phase 2 randomized controlled study to assign in a 1:1 ratio 41 patients who had single ventricle physiology undergoing stage 2 or 3 palliation to receive intracoronary infusion of CDCs"
+        }
+      ],
+      "name": "Intracoronary infusion of cardiosphere-derived cells (CDCs)",
+      "use": "To improve cardiac function",
+      "watch": "This is based on a small phase 2 trial (41 patients). It is not yet a standard treatment.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Levosimendan is a medication that has been studied for its safety and efficacy in the perioperative management of neonates with univentricular heart. A small study of 20 neonates found it was safe and potentially beneficial on postoperative hemodynamic and metabolic parameters.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Levosimendan infusion in a cohort of neonates with univentricular anatomy was safe and potentially beneficial on postoperative hemodynamic and metabolic parameters."
+        },
+        {
+          "src": "S5",
+          "quote": "Twenty consecutive neonates scheduled for the Norwood procedure with Blalock Taussig shunt were prospectively enrolled."
+        }
+      ],
+      "name": "Levosimendan",
+      "use": "Perioperative management to support heart function",
+      "watch": "This is based on a small single-center study of 20 neonates. It is not yet a standard treatment.",
+      "standing": "In trials"
+    },
+    {
+      "text": "The Norwood procedure is commonly performed for a univentricular heart with blocked blood flow out of the heart to the body. In this operation, the main artery to the lungs is used as the main pathway for blood to the body. It is the procedure of choice when the blockage is associated with a narrow or blocked aortic arch.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The Norwood procedure is commonly performed among patients with univentricular hearts and systemic outflow obstruction."
+        },
+        {
+          "src": "S2",
+          "quote": "The most common procedures used in the relief of systemic outflow tract obstruction are the DKS and Norwood procedures. In both cases, the main pulmonary artery is used as the main pathway for the systemic outflow."
+        },
+        {
+          "src": "S2",
+          "quote": "In cases when the systemic outflow obstruction is associated with aortic arch hypoplasia and/or coarctation of the aorta, then Norwood procedure is the procedure of choice."
+        }
+      ],
+      "name": "Norwood procedure",
+      "use": "Surgery for a univentricular heart with blocked blood flow out of the heart to the body",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Exercise: Ability to exercise is moderately lower than in healthy people. Average peak oxygen use is between 61 and 74% of expected levels. Exercise ability has been shown to drop over time. However, exercise training can be done well and can improve quality of life.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Fontan patients have a moderately decreased exercise capacity compared with healthy controls"
+        },
+        {
+          "src": "S7",
+          "quote": "Mean peak oxygen uptake ranges from 61 to 74% of predicted values"
+        },
+        {
+          "src": "S7",
+          "quote": "Exercise capacity in the Fontan patient has been shown to decrease over time"
+        },
+        {
+          "src": "S7",
+          "quote": "Exercise training can be done successfully in Fontan patients and can improve quality of life, functional class, and health perception in a short-term follow-up"
+        }
+      ],
+      "title": "Exercise and physical activity"
+    },
+    {
+      "text": "Most studies report a diminished quality of life compared with healthy controls, with physical and emotional functioning being the most affected. However, a selected group of adults with univentricular heart have reported a satisfying quality of life, with scores similar to the normal population.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Most studies report a diminished quality of life in Fontan patients compared with healthy controls"
+        },
+        {
+          "src": "S7",
+          "quote": "Physical and emotional functioning are the most severely affected domains"
+        },
+        {
+          "src": "S14",
+          "quote": "The Duke scores of adults with univentricular heart were similar to the normal population."
+        },
+        {
+          "src": "S14",
+          "quote": "a selected group of adults with univentricular heart had a satisfying quality of life."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "Pregnancy in people who had a Fontan operation for a single-ventricle heart has historically been seen as not allowed. However, there are reports of successful pregnancies and deliveries, including after a Fontan operation. These cases show it is possible but needs careful management.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Up to now pregnancy in patients with a previous Fontan operation for definitive palliation of a univentricular heart has been regarded as contraindicated."
+        },
+        {
+          "src": "S25",
+          "quote": "The presented case is the third published pregnancy after Fontal operation and the second with a successful fetal outcome."
+        },
+        {
+          "src": "S24",
+          "quote": "We report the successful management of a parturient with a single ventricle, and pulmonary stenosis."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Despite their diminished exercise capacity, patients after the Fontan procedure show a fairly normal daily activity pattern. In one study, 72% of patients met the recommendations of the United Kingdom Expert Consensus Group for daily activity.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Despite their diminished exercise capacity, patients after TCPC show a fairly normal activity pattern."
+        },
+        {
+          "src": "S13",
+          "quote": "Daily activity was within the recommendations of the United Kingdom Expert Consensus Group (> or =60 min, > or =3 metabolic equivalent, > or =5 days/week) in 72% of the investigated patients."
+        }
+      ],
+      "title": "Daily activity"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should children with Down's syndrome and a univentricular heart undergo the full Fontan procedure?",
+      "a": {
+        "text": "Some experts argue against it. The majority of paediatric cardiac surgeons do not recommend the complete Fontan procedure for these children, preferring to stop at the Glenn shunt stage. Some cardiologists are convinced by the risk of persistent pulmonary hypertension and the long-term complications of Fontan surgery.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "The majority of paediatric cardiac surgeons did not recommend the complete Fontan procedure; conversely, the use of a Glenn shunt (superior cavopulmonary connection) was preferred."
+          },
+          {
+            "src": "S9",
+            "quote": "The impact of such risk factors has convinced some cardiologists to discourage complete Fontan procedure in children with DS, considering the inevitable long-term complications of Fontan surgery."
+          },
+          {
+            "src": "S9",
+            "quote": "Children with DS usually have small and abnormal airways, making them more prone to developing persistent pulmonary hypertension (PHT), which in turn adversely affects the outcome of univentricular repair (Fontan procedure)."
+          }
+        ]
+      },
+      "b": {
+        "text": "A step-by-step operation that finishes with a full Fontan repair provides acceptable medium-term results. Some research shows that if lung blood pressure is considered, having Down's syndrome by itself does not lead to more deaths after the Fontan operation.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "A staged surgical procedure ending with complete Fontan repair provides acceptable medium-term results."
+          },
+          {
+            "src": "S9",
+            "quote": "When accounting for the PVR, DS alone is not associated with an increased mortality in patients with single-ventricle anatomy."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific type of univentricular heart my child has?",
+        "What are the goals of the first surgery, and what are the main risks?",
+        "How will my child's blood flow be managed before the first operation?"
+      ]
+    },
+    {
+      "when": "After each surgery",
+      "qs": [
+        "What are the signs of complications I should watch for at home?",
+        "When is the next surgery planned, and what will it involve?",
+        "How will my child's heart function be monitored between surgeries?"
+      ]
+    },
+    {
+      "when": "Long-term follow-up",
+      "qs": [
+        "What are the long-term complications of the Fontan circulation, and how are they monitored?",
+        "What are the recommendations for exercise and physical activity for my child?",
+        "What are the signs that my child's heart function may be declining?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact molecular pathways that lead to normal valve formation are not completely understood. While some genes and pathways have been identified as suspects in tricuspid atresia, no true mouse model can be said to represent tricuspid atresia.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Although we have not completely elucidated the molecular pathways that lead to normal valve formation, we have identified a few major players in this process."
+        },
+        {
+          "src": "S11",
+          "quote": "While several mouse models exist that include part of the TA abnormality as their phenotype, no true mouse model can be said to represent TA."
+        }
+      ]
+    },
+    {
+      "text": "The optimal timing for the final Fontan surgery is a matter of debate. Some argue for an earlier surgery to avoid prolonged volume overload on the heart, while others argue for a later surgery to reduce the time the patient spends in the abnormal Fontan circulation.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Some controversy regarding the timing of TCPC surgery exists."
+        },
+        {
+          "src": "S7",
+          "quote": "Proponents of early TCPC argue that a prolonged period of volume overload leads to adverse cardiac remodeling and reduced cardiac function."
+        },
+        {
+          "src": "S7",
+          "quote": "Others argue that the Fontan circulation inherently leads to complications and that surgery should be delayed to reduce the amount of time in Fontan physiology."
+        }
+      ]
+    },
+    {
+      "text": "The long-term role of drug therapy in the Fontan circulation is not yet clear. While some drugs can decrease pulmonary vascular resistance in the short term, no long-term benefit has been demonstrated.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Drug therapy has been shown to be able to decrease pulmonary vascular resistance in the short-term, making this a promising therapy for the Fontan patient."
+        },
+        {
+          "src": "S7",
+          "quote": "However, currently, no long-term benefit has been demonstrated."
+        },
+        {
+          "src": "S7",
+          "quote": "The role of drug therapy in the Fontan circulation needs to be studied more extensively."
+        }
+      ]
+    },
+    {
+      "text": "The effect of systemic to pulmonary venous and aortopulmonary collaterals (abnormal blood vessels) on the Fontan circulation remains poorly understood. It is not clear how these collaterals develop or why some patients are more prone to them.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The effect of systemic to pulmonary venous and aortopulmonary collaterals on the Fontan circulation remains poorly understood."
+        },
+        {
+          "src": "S7",
+          "quote": "How these collaterals develop and why some patients seem more prone to this development remain to be determined."
+        }
+      ]
+    }
+  ]
+}

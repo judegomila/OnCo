@@ -1,0 +1,309 @@
+{
+  "orpha": "970",
+  "slug": "hereditary-sensory-and-autonomic-neuropathy-type-2",
+  "name": "Hereditary sensory and autonomic neuropathy type 2",
+  "synonyms": [
+    "Autosomal recessive sensory radicular neuropathy",
+    "HSAN2",
+    "Hereditary sensory and autonomic neuropathy type II",
+    "Neurogenic acroosteolysis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:970",
+      "url": "https://www.orpha.net/en/disease/detail/970",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kamath 2022: Hereditary Sensory and Autonomic Neuropathy Type II in a Female Child with Multiple Orthopaedic Ailments: Diagnosis and Operative Management",
+      "url": "https://doi.org/10.1007/s43465-022-00671-y",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Elhennawy 2017: Oral manifestations, dental management, and a rare homozygous mutation of the PRDM12 gene in a boy with hereditary sensory and autonomic neuropathy type VIII: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s13256-017-1387-z",
+      "kind": "guideline"
+    },
+    "S15": {
+      "label": "Kuhn 2008: Treatment of life-threatening self-injurious behavior secondary to hereditary sensory and autonomic neuropathy type II: a controlled case study",
+      "url": "https://doi.org/10.1177/0883073807309236",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Hereditary sensory and autonomic neuropathy type 2 is a rare inherited nerve condition that mainly affects the nerves that carry pain and touch signals.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Hereditary Sensory and Autonomic Neuropathy (HSAN) Type II is an autosomal recessive genetic disease which presents predominantly with sensory neuropathy and neuropathic ulcers."
+      },
+      {
+        "src": "S1",
+        "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hereditary sensory and autonomic neuropathy type 2 is an inherited disorder of the peripheral nerves. It is passed down in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hereditary Sensory and Autonomic Neuropathy (HSAN) Type II is an autosomal recessive genetic disease which presents predominantly with sensory neuropathy and neuropathic ulcers."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The condition is very rare, with fewer than one in a million people affected worldwide. The main problem is a loss of sensation, which leads to injuries and ulcers.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S2",
+          "quote": "Hereditary Sensory and Autonomic Neuropathy (HSAN) Type II is an autosomal recessive genetic disease which presents predominantly with sensory neuropathy and neuropathic ulcers."
+        }
+      ]
+    },
+    {
+      "text": "Several genes can cause this condition, including SCN9A, WNK1, RETREG1, and KIF1A.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SCN9A, WNK1, RETREG1, KIF1A."
+        }
+      ]
+    },
+    {
+      "text": "Management focuses on prevention. The main goal is to protect the feet from injury. This includes careful foot care.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Orthopaedic conditions may be a major presentation of the disease, and the prevention of superficial trauma and foot care is the only definitive management."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or neonatal period"
+    },
+    {
+      "text": "Main problem",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hereditary Sensory and Autonomic Neuropathy (HSAN) Type II is an autosomal recessive genetic disease which presents predominantly with sensory neuropathy and neuropathic ulcers."
+        }
+      ],
+      "value": "Loss of sensation and ulcers"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in one of the genes (SCN9A, WNK1, RETREG1, or KIF1A) is linked to the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SCN9A, WNK1, RETREG1, KIF1A."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a loss of sensation, especially the ability to feel pain, temperature, and touch.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HSAN-IIA 201300 AR Childhood Self-mutilation behavior resulting in extensive orofacial injuries, weakness, acropathy Loss of pain, temperature and touch sensation, no autonomic dysfunction Normal WNK1/12p13.33"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy and neonatal period: Symptoms begin very early in life.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early signs"
+    },
+    {
+      "text": "Childhood: Self-mutilation behavior can result in extensive orofacial injuries, weakness, and acropathy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HSAN-IIA 201300 AR Childhood Self-mutilation behavior resulting in extensive orofacial injuries, weakness, acropathy Loss of pain, temperature and touch sensation, no autonomic dysfunction Normal WNK1/12p13.33"
+        }
+      ],
+      "age": "Childhood",
+      "title": "Injuries and bone changes"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main problem is in the sensory nerves. These nerves do not work properly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hereditary Sensory and Autonomic Neuropathy (HSAN) Type II is an autosomal recessive genetic disease which presents predominantly with sensory neuropathy and neuropathic ulcers."
+        }
+      ],
+      "part": "Nerves",
+      "name": "Sensory nerves"
+    },
+    {
+      "text": "The feet are at risk of injury. This can lead to ulcers (open sores) and bone loss (acroosteolysis).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Acroosteolysis (feet): Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Hereditary Sensory and Autonomic Neuropathy (HSAN) Type II is an autosomal recessive genetic disease which presents predominantly with sensory neuropathy and neuropathic ulcers."
+        }
+      ],
+      "part": "Feet",
+      "name": "Ulcers and bone loss"
+    },
+    {
+      "text": "Abnormal cortical bone morphology is very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal cortical bone morphology: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Bone deformities"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The genes known to cause the condition include SCN9A, WNK1, RETREG1, or KIF1A.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SCN9A, WNK1, RETREG1, KIF1A."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Foot care and prevention of injury are the mainstays of treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Orthopaedic conditions may be a major presentation of the disease, and the prevention of superficial trauma and foot care is the only definitive management."
+        }
+      ],
+      "name": "Foot care",
+      "use": "Prevention of injury and ulcers",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Daily life requires careful attention to the feet to prevent injury.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Orthopaedic conditions may be a major presentation of the disease, and the prevention of superficial trauma and foot care is the only definitive management."
+        }
+      ],
+      "title": "Daily care"
+    },
+    {
+      "text": "Behavioral interventions may be a viable option for treating self-injury.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "This case study illustrates that behavioral interventions may be a viable option for treating self-injury secondary to hereditary sensory and autonomic neuropathies."
+        }
+      ],
+      "title": "Emotional support"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the specific gene that is causing this condition in our child?",
+        "What are the main things we should watch out for at home?",
+        "How often should we have our child's feet checked?"
+      ]
+    },
+    {
+      "when": "When planning care",
+      "qs": [
+        "What kind of shoes or footwear would you recommend?",
+        "How can we help our child understand that they are not feeling pain?",
+        "What should we do if we find a sore or cut on their feet or hands?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "What are the chances of our other children or future children being affected?",
+        "Can we have genetic testing to see if we are carriers?",
+        "Is there a support group for families with this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "HSAN Type II is a rare condition. In the small number of reported cases, researchers have mainly focused on finding the genetic signs of the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HSAN Type II is a rare disease, and in the few cases that have been reported, the focus has been on identifying genetic markers of the disease."
+        }
+      ]
+    }
+  ]
+}

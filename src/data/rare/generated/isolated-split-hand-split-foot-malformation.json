@@ -1,0 +1,531 @@
+{
+  "orpha": "2440",
+  "slug": "isolated-split-hand-split-foot-malformation",
+  "name": "Isolated split hand-split foot malformation",
+  "synonyms": [
+    "Ectrodactyly",
+    "SHFM",
+    "Split hand foot malformation"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2440",
+      "url": "https://www.orpha.net/en/disease/detail/2440",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ota 2008: Management of evaporative dry eye in ectrodactyly-ectodermal dysplasia-clefting syndrome",
+      "url": "https://doi.org/10.1097/opx.0b013e31818527cd",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Pettit 2010: Ectrodactyly-ectodermal dysplasia-clefting syndrome: the oral hygiene management of a patient with EEC",
+      "url": "https://doi.org/10.1111/j.1754-4505.2010.00162.x",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Peimer 1990: Digital augmentation for ectrodactyly: management and planning",
+      "url": "https://doi.org/10.1016/s0749-0712(21)01059-3",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Elhamouly 2019: Dental management of a child with ectrodactyly ectodermal dysplasia cleft lip/palate syndrome: A case report",
+      "url": "https://doi.org/10.1111/scd.12364",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Raza 2025: Surgical management of ectrodactyly-associated foot deformity in a child: a case report",
+      "url": "https://doi.org/10.1186/s13256-025-05389-7",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Garrocho-Rangel 2023: Oral management of children/adolescents with ectrodactyly-ectodermal dysplasia-clefting (EEC) syndrome: A scoping review",
+      "url": "https://doi.org/10.1111/scd.12752",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Kantaputra 2019: Genetic regulatory pathways of split-hand/foot malformation",
+      "url": "https://doi.org/10.1111/cge.13434",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Guero 2019: Insights into the pathogenesis and treatment of split/hand foot malformation (cleft hand/foot)",
+      "url": "https://doi.org/10.1177/1753193418807375",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Paththinige 2019: Split hand/foot malformation with long bone deficiency associated with BHLHA9 gene duplication: a case report and review of literature",
+      "url": "https://doi.org/10.1186/s12881-019-0839-2",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Enriquez 2016: Recurrence of split hand/foot malformation, cleft lip/palate, and severe urogenital abnormalities due to germline mosaicism for TP63 mutation",
+      "url": "https://doi.org/10.1002/ajmg.a.37816",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Klar 2016: Split hand/foot malformation genetics supports the chromosome 7 copy segregation mechanism for human limb development",
+      "url": "https://doi.org/10.1098/rstb.2015.0415",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Brunelle 2019: WNT10B variants in split hand/foot malformation: Report of three novel families and review of the literature",
+      "url": "https://doi.org/10.1002/ajmg.a.61177",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Bothra 2025: Lacrimal Drainage Anomalies in Goldenhar, Rubinstein-Taybi, and Ectodermal-Ectrodactyly-Clefting Syndromes",
+      "url": "https://doi.org/10.1080/08820538.2024.2355310",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Split hand/foot malformation is a rare birth defect. It means some middle fingers or toes are missing or did not form correctly. This makes the hand or foot look split. It is caused by changes in genes that guide limb development in the womb.",
+    "evidence": [
+      {
+        "src": "S7",
+        "quote": "Ectrodactyly, also called split hand/foot malformation, is a rare birth defect where some middle fingers or toes are missing or not formed properly, making the hand or foot look split."
+      },
+      {
+        "src": "S9",
+        "quote": "The mutations in SHFM-related genes lead to dysregulation of Fgf8 in the central portion of the apical ectodermal ridge (AER) and subsequently lead to misexpression of a number of downstream target genes, failure of stratification of the AER, and thus SHFM."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Split hand/foot malformation affects the central rays of the hands and feet. It presents as a spectrum from minor shortening of a central digit to the complete absence of two, three, or four rays. The condition can occur on its own or as part of more complex syndromes, though the isolated form lacks the extra-limb features seen in syndromic variants.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Cleft hand or split hand foot malformation is a sequence of phenotypes, from a minor shortening of the central digit to a complete absence of the third ray and in the most severe cases, absence of two, three or four rays."
+        },
+        {
+          "src": "S11",
+          "quote": "Ectrodactyly may occur as an isolated anomaly affecting only one or more limbs, or in syndromic forms with extra-limb manifestations."
+        }
+      ]
+    },
+    {
+      "text": "The condition is genetically heterogeneous, with mutations in several genes including TP63, DLX5, DLX6, WNT10B, and BHLHA9. These genes share a regulatory pathway involved in the development of the central parts of the hands and feet. Mutations lead to dysregulation of Fgf8 in the apical ectodermal ridge, causing the malformation.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Split-hand/foot malformation (SHFM) is caused by mutations in TP63, DLX5, DLX6, FGF8, FGFR1, WNT10B, and BHLHA9."
+        },
+        {
+          "src": "S9",
+          "quote": "The mutations in SHFM-related genes lead to dysregulation of Fgf8 in the central portion of the apical ectodermal ridge (AER) and subsequently lead to misexpression of a number of downstream target genes, failure of stratification of the AER, and thus SHFM."
+        }
+      ]
+    },
+    {
+      "text": "Inheritance is mostly autosomal dominant, but autosomal recessive and X-linked recessive patterns have also been described. Intra-familial clinical variability is common, with incomplete penetrance meaning some people with the gene change do not show signs of the condition. Sporadic cases without a family history also occur.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Inheritance is mostly autosomal dominant but sporadic cases without family history are also reported, resulting from a de novo mutation/deletion/duplication."
+        },
+        {
+          "src": "S10",
+          "quote": "Intra-familial clinical variability is the rule, with incomplete penetrance."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, X-linked recessive."
+        }
+      ]
+    },
+    {
+      "text": "Major hand operations are usually started by age 2 and finished by age 4. For EEC syndrome, a medical and dental team is needed.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The major procedures should be started by age 2 years and finished by age 4; unfortunately, it is most often not advisable to perform microvascular surgery at such an early age."
+        },
+        {
+          "src": "S8",
+          "quote": "A medical/dental multidisciplinary approach is needed for the management of EEC syndrome."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Very frequent sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Oligodactyly: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Oligodactyly"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or Neonatal"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "One of the most frequently described is the TP6 3 gene that accounts for about 10% of isolated SHFM."
+        }
+      ],
+      "value": "TP63 gene"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Genes that guide limb development, such as TP63 or DLX5, have changes that cause the condition.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Split-hand/foot malformation (SHFM) is caused by mutations in TP63, DLX5, DLX6, FGF8, FGFR1, WNT10B, and BHLHA9."
+        }
+      ]
+    },
+    {
+      "text": "This disrupts the apical ectodermal ridge, a structure in the developing limb.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The mutations in SHFM-related genes lead to dysregulation of Fgf8 in the central portion of the apical ectodermal ridge (AER) and subsequently lead to misexpression of a number of downstream target genes, failure of stratification of the AER, and thus SHFM."
+        }
+      ]
+    },
+    {
+      "text": "The condition arises from disrupted development during limb bud formation.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Ectrodactyly arises from disrupted ectodermal development during limb bud formation."
+        }
+      ]
+    },
+    {
+      "text": "The child is born with a cleft hand or foot and missing or underdeveloped middle digits.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Ectrodactyly, also called split hand/foot malformation, is a rare birth defect where some middle fingers or toes are missing or not formed properly, making the hand or foot look split."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, the child has the missing or underdeveloped fingers or toes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Birth",
+      "title": "Neonatal"
+    },
+    {
+      "text": "Major surgical procedures are generally recommended to start by age 2 and be finished by age 4.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The major procedures should be started by age 2 years and finished by age 4; unfortunately, it is most often not advisable to perform microvascular surgery at such an early age."
+        }
+      ],
+      "age": "2 to 4 years",
+      "title": "Early childhood"
+    },
+    {
+      "text": "In older children or adults, modifying functional patterns is generally avoided as it does not lead to significant benefits.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Modification of functional patterns, even though they are abnormal or the result of incomplete anatomy, should be avoided in the older child or adult because tinkering does not lead to significant benefits."
+        }
+      ],
+      "age": "Older childhood or adulthood",
+      "title": "Later years"
+    }
+  ],
+  "body": [
+    {
+      "text": "The central fingers or toes are missing or underdeveloped, creating a cleft. The feet are often more severely affected than the hands.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The feet are more severely affected than the hands and there is a frequent asymmetry without obvious side-bias."
+        },
+        {
+          "src": "S10",
+          "quote": "Cleft hand or split hand foot malformation is a sequence of phenotypes, from a minor shortening of the central digit to a complete absence of the third ray and in the most severe cases, absence of two, three or four rays."
+        }
+      ],
+      "part": "Hands and feet",
+      "name": "Limbs"
+    },
+    {
+      "text": "In syndromic forms, there can be dry eye, corneal disease, or problems with the tear drainage system.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A single observational case report of a 22-year-old Japanese male with evaporative dry eye and corneal epithelial disease because of lipid layer abnormality resulting from meibomian gland agenesis was treated successfully with low dose lipid base ointment application."
+        },
+        {
+          "src": "S16",
+          "quote": "Those with EECS ( n = 5) presented with a greater involvement of proximal lacrimal drainage system compared with Goldenhar syndrome and RTS, including anomalies like punctal agenesis, incomplete punctal canalization (IPC), ectopic puncta, canalicular stenosis, and complex CNLDO."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Syndromic forms can involve cleft lip or palate and dental complications.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This paper discusses the effects of EEC and the dental complications typically associated with this syndrome."
+        },
+        {
+          "src": "S6",
+          "quote": "This report represents a clinical case of 5 years and 6 months-old male child with ectrodactyly ectodermal dysplasia cleft lip and palate syndrome requiring treatment of his carious teeth."
+        }
+      ],
+      "part": "Mouth and teeth",
+      "name": "Mouth"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "X-rays can show which bones are missing.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The patient's radiological evaluation confirmed the absence of corresponding metatarsals and phalanges."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing is needed to confirm the cause and distinguish isolated SHFM from syndromic forms. It can be challenging due to the variety of genes involved.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The clinical and genetic heterogeneity of SHFM and SHFLD render the precise diagnosis of the condition challenging, and genetic testing to detect the underlying chromosomal or genetic defect is necessary for confirmation."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The limb changes can happen on their own or as part of a syndrome such as ectrodactyly-ectodermal dysplasia-cleft syndrome.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "This condition can happen on its own or as part of more complicated syndromes such as ectrodactyly-ectodermal dysplasia-cleft syndrome."
+        }
+      ],
+      "name": "EEC syndrome"
+    },
+    {
+      "text": "It can be confused with other limb malformations, but genetic testing helps to tell them apart.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Such testing could distinguish EEC syndrome from isolated ectrodactyly, thus making the diagnosis and prognosis more accurate."
+        }
+      ],
+      "name": "Other limb malformations"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to add bony tissue if fingers are missing or inadequate.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Skeletal augmentation is useful if fingers are missing or inadequate, and it is necessary to add bony tissue."
+        },
+        {
+          "src": "S5",
+          "quote": "In general, in order to grow, skeletal transfers must be performed on very young children or must include vascularized physes; complex cases may require microvascular composite toe-to-hand transfer."
+        }
+      ],
+      "name": "Skeletal augmentation",
+      "use": "To add bone if fingers are missing or inadequate",
+      "watch": "Must be performed on very young children or include vascularized physes to grow.",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to lengthen bones in the hand or foot.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Distraction-lengthening for intercalary skeletal enhancement is indicated for patients with multiple hypoplastic, aplastic, and missing digits, but the cosmetic result is limited."
+        }
+      ],
+      "name": "Distraction-lengthening",
+      "use": "For patients with multiple underdeveloped or missing digits",
+      "watch": "The cosmetic result is limited.",
+      "standing": "In use"
+    },
+    {
+      "text": "In one child, removing a misplaced bone and two toes improved weight-bearing and the look of the foot.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The patient underwent a ray amputation of the first and fourth digits, along with the removal of the ectopic phalanx."
+        },
+        {
+          "src": "S7",
+          "quote": "The surgical procedure resulted in improved weight-bearing and cosmetic appearance."
+        },
+        {
+          "src": "S7",
+          "quote": "Parents were counseled to avoid weight-bearing activities on the left foot to promote healing, with an estimated recovery period of at least 2 weeks due to the thicker plantar skin."
+        }
+      ],
+      "name": "Ray amputation",
+      "use": "To remove a misplaced bone or digit in a foot with ectrodactyly",
+      "watch": "The foot must not bear weight for at least 2 weeks.",
+      "standing": "In use"
+    },
+    {
+      "text": "Ointment for dry eye in syndromic forms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Low dose lipid base ointment application may be a promising treatment modality for the ocular surface disease in ectrodactyly-ectodermal dysplasia (EEC)-clefting syndrome, which seems to help in alleviating the subjective complaints and in improving the objective clinical findings."
+        }
+      ],
+      "name": "Lipid base ointment",
+      "use": "For dry eye and corneal disease",
+      "watch": "Based on a single case report.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can be inherited in an autosomal dominant, autosomal recessive, or X-linked recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, X-linked recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Intra-familial clinical variability is the rule, with incomplete penetrance.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Intra-familial clinical variability is the rule, with incomplete penetrance."
+        }
+      ],
+      "q": "Can a parent have the gene change but not the condition?"
+    },
+    {
+      "text": "Parents may look healthy and have normal blood tests, yet have a child with the condition due to germline mosaicism.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Parental clinical examinations and lymphocyte DNA analyses were normal. This report illustrates the potential severity of urogenital defects in TP63-related disorders, which may be detectable with fetal ultrasonography. It highlights the need to counsel for the possibility of germline mosaicism in TP63-associated disorders."
+        }
+      ],
+      "q": "What if the parents look healthy?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy is possible, but families may want genetic counseling to understand the risks for future children.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "This report illustrates the potential severity of urogenital defects in TP63-related disorders, which may be detectable with fetal ultrasonography. It highlights the need to counsel for the possibility of germline mosaicism in TP63-associated disorders."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What causes the condition?",
+      "a": {
+        "text": "Some sources say it is caused by mutations in specific genes like TP63 or DLX5.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "Split-hand/foot malformation (SHFM) is caused by mutations in TP63, DLX5, DLX6, FGF8, FGFR1, WNT10B, and BHLHA9."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources propose a more complex mechanism involving how chromosomes are passed on during cell division, not just the gene itself.",
+        "evidence": [
+          {
+            "src": "S13",
+            "quote": "We propose that the DNA double helical structure itself causes the development of sister cells' gene regulation asymmetry."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What specific gene or chromosome change caused this?",
+        "Is this an isolated form or part of a syndrome?",
+        "What tests do we need to confirm the diagnosis?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the goals of the surgery for my child?",
+        "When is the best time to start treatment?",
+        "What are the realistic expectations for how the hand or foot will look and work?"
+      ]
+    },
+    {
+      "when": "About the family",
+      "qs": [
+        "What is the chance of this happening in another child?",
+        "Should other family members be tested?",
+        "What does incomplete penetrance mean for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of sporadic cases, where there is no family history, is not fully understood.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The aetiology of sporadic cases also remains unknown; we propose the same chromosomal basis for their origin too."
+        }
+      ]
+    }
+  ]
+}

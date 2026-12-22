@@ -1,0 +1,559 @@
+{
+  "orpha": "90289",
+  "slug": "localized-scleroderma",
+  "name": "Localized scleroderma",
+  "synonyms": [
+    "Localized fibrosing scleroderma"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:90289",
+      "url": "https://www.orpha.net/en/disease/detail/90289",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Knobler 2017: European Dermatology Forum S1-guideline on the diagnosis and treatment of sclerosing diseases of the skin, Part 1: localized scleroderma, systemic sclerosis and overlap syndromes",
+      "url": "https://doi.org/10.1111/jdv.14458",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Kreuter 2016: German guidelines for the diagnosis and therapy of localized scleroderma",
+      "url": "https://doi.org/10.1111/ddg.12724",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Asano 2018: Diagnostic criteria, severity classification and guidelines of localized scleroderma",
+      "url": "https://doi.org/10.1111/1346-8138.14161",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Hunzelmann 1998: Management of localized scleroderma",
+      "url": "https://doi.org/10.1016/s1085-5629(98)80060-6",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Hawley 2014: United Kingdom survey of current management of juvenile localized scleroderma",
+      "url": "https://doi.org/10.1093/rheumatology/keu212",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Li 2018: Scleroderma in Children and Adolescents: Localized Scleroderma and Systemic Sclerosis",
+      "url": "https://doi.org/10.1016/j.pcl.2018.04.002",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Torok 2019: Immunopathogenesis of Pediatric Localized Scleroderma",
+      "url": "https://doi.org/10.3389/fimmu.2019.00908",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Martini 2018: Disease course and long-term outcome of juvenile localized scleroderma: Experience from a single pediatric rheumatology Centre and literature review",
+      "url": "https://doi.org/10.1016/j.autrev.2018.02.004",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Constantin 2018: Development of minimum standards of care for juvenile localized scleroderma",
+      "url": "https://doi.org/10.1007/s00431-018-3144-8",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Lis-Święty 2017: Localized scleroderma: clinical and epidemiological features with emphasis on adulthood- versus childhood-onset disease differences",
+      "url": "https://doi.org/10.1111/jdv.14197",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Lis-Święty 2017: A systematic review of tools for determining activity of localized scleroderma in paediatric and adult patients",
+      "url": "https://doi.org/10.1111/jdv.13790",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Wang 2021: Aesthetic and therapeutic outcome of fat grafting for localized Scleroderma treatment: From basic study to clinical application",
+      "url": "https://doi.org/10.1111/jocd.13941",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Zulian 2011: Methotrexate treatment in juvenile localized scleroderma: a randomized, double-blind, placebo-controlled trial",
+      "url": "https://doi.org/10.1002/art.30264",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Kreuter 2006: A randomized controlled study of low-dose UVA1, medium-dose UVA1, and narrowband UVB phototherapy in the treatment of localized scleroderma",
+      "url": "https://doi.org/10.1016/j.jaad.2005.11.1063",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Kreuter 2005: Pulsed high-dose corticosteroids combined with low-dose methotrexate in severe localized scleroderma",
+      "url": "https://doi.org/10.1001/archderm.141.7.847",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Kroft 2009: Effectiveness, side-effects and period of remission after treatment with methotrexate in localized scleroderma and related sclerotic skin diseases: an inception cohort study",
+      "url": "https://doi.org/10.1111/j.1365-2133.2008.09017.x",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "Ardalan 2017: Predictors of Longitudinal Quality of Life in Juvenile Localized Scleroderma",
+      "url": "https://doi.org/10.1002/acr.23101",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Localized scleroderma is a rare inflammatory skin condition. It can affect the skin and sometimes the underlying subcutaneous tissue, muscles, joints, and bones.",
+    "evidence": [
+      {
+        "src": "S15",
+        "quote": "Localized scleroderma is a rare inflammatory skin disorder that affects the skin and sometimes underlying subcutaneous tissue, muscles or bones."
+      },
+      {
+        "src": "S4",
+        "quote": "Depending on the subtype, severity, and site affected, adjacent structures such as adipose tissue, muscles, joints, and bones may be involved."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Localized scleroderma is a complex disease. It causes inflammation and fibrosis of the skin. Evidence suggests it is a systemic autoimmune disorder. There is a strong link to a family history of autoimmune disease. It also shares certain immune markers, called HLA types, with rheumatoid arthritis.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Localized scleroderma (LS) is a complex disease characterized by a mixture of inflammation and fibrosis of the skin that, especially in the pediatric population, also affects extracutaneous tissues ranging from muscle to the central nervous system."
+        },
+        {
+          "src": "S12",
+          "quote": "Although developmental origins have been hypothesized, evidence points to LS as a systemic autoimmune disorder, as there is a strong correlation to family history of autoimmune disease, the presence of shared HLA types with rheumatoid arthritis, high frequency of auto-antibodies, and elevated circulating chemokines and cytokines associated with T-helper cell, IFNγ, and other inflammatory pathways."
+        }
+      ]
+    },
+    {
+      "text": "The condition can present in different patterns, or subtypes. In children, the linear subtype is more common and is more likely to involve the muscles, joints, and eyes. In adults, plaque and generalized subtypes are more frequent. The disease can be aggressive in some cases, with persistent activity or relapses even after many years.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Adults presented with plaque and generalized subtype more often than paediatric patients. Linear subtype, musculoskeletal, neurologic and ophthalmologic involvement were more frequent, among children."
+        },
+        {
+          "src": "S13",
+          "quote": "JLS in some patients can be a very aggressive disease with persistent activity after >10 years and/or several disease relapses."
+        }
+      ]
+    },
+    {
+      "text": "Treatment aims to control inflammation and limit and stabilize damage before it becomes irreversible. Because tissue damage establishes early in the disease course, prompt diagnosis and start of appropriate treatment are crucial. Careful assessment for extra-cutaneous manifestations and joint assessments between Dermatology and Rheumatology are key features to improve and standardize care.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "As tissue damage establishes early in disease course a prompt diagnosis and start of appropriate treatment is crucial to control inflammation, to limit and stabilize damage, before it become irreversible."
+        },
+        {
+          "src": "S14",
+          "quote": "Careful assessment for extra-cutaneous manifestations including synovitis, brain involvement, and uveitis were key features together with joint assessments between Dermatology and Rheumatology to improve and standardize care."
+        }
+      ]
+    },
+    {
+      "text": "Morbidity is common in localized scleroderma, with patients at risk for severe disfigurement and functional impairment. The condition can also affect quality of life, with factors like the number of extra-cutaneous manifestations and being female associated with a greater negative impact.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Morbidity is common, with patients at risk for severe disfigurement and functional impairment."
+        },
+        {
+          "src": "S30",
+          "quote": "The number of extracutaneous manifestations (ECMs; e.g., joint contracture and hemifacial atrophy) and female sex predicted negative QoL impact, defined as a Children's Dermatology Life Quality Index score >1 (P = 0.019 for ECMs and P = 0.002 for female sex)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "The most common sign of the condition",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Thickened skin: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Thickened skin"
+    },
+    {
+      "text": "The age at which it can start",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "All ages"
+    },
+    {
+      "text": "A complication that is more frequent in children",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Linear subtype, musculoskeletal, neurologic and ophthalmologic involvement were more frequent, among children."
+        }
+      ],
+      "value": "Musculoskeletal involvement"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The immune system mistakenly attacks the skin, causing inflammation.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "evidence points to LS as a systemic autoimmune disorder, as there is a strong correlation to family history of autoimmune disease, the presence of shared HLA types with rheumatoid arthritis, high frequency of auto-antibodies, and elevated circulating chemokines and cytokines associated with T-helper cell, IFNγ, and other inflammatory pathways."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, the process spreads to the tissues underneath, such as fat, muscles, and bones.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Depending on the subtype, severity, and site affected, adjacent structures such as adipose tissue, muscles, joints, and bones may be involved."
+        }
+      ]
+    },
+    {
+      "text": "This can result in severe disfigurement and functional impairment.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Morbidity is common, with patients at risk for severe disfigurement and functional impairment."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start at any age, from childhood to adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    },
+    {
+      "text": "In children, the linear subtype is more common and is more likely to involve the muscles, joints, and eyes.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Linear subtype, musculoskeletal, neurologic and ophthalmologic involvement were more frequent, among children."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In adults, plaque and generalized subtypes are more frequent.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Adults presented with plaque and generalized subtype more often than paediatric patients."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin becomes thick and can change color, with patches of darker or lighter skin.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Thickened skin: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hyperpigmentation of the skin: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypopigmented skin patches: Occasional (29-5%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Joint pain is frequent, and flexion contracture is occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Arthralgia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Flexion contracture: Occasional (29-5%)."
+        }
+      ],
+      "part": "Muscles and joints",
+      "name": "Muscles and joints"
+    },
+    {
+      "text": "The face can be affected, leading to asymmetry or a loss of fat under the skin.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Facial asymmetry: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Progressive loss of facial adipose tissue: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hemifacial atrophy: Occasional (29-5%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "The eyes can be affected, with inflammation of the middle layer of the eye (uveitis) being an occasional finding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Uveitis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The teeth and mouth can be affected, with issues like abnormal tooth development or misalignment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the dentition: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dental malocclusion: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short dental roots: Occasional (29-5%)."
+        }
+      ],
+      "part": "Teeth and mouth",
+      "name": "Teeth and mouth"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "We created diagnostic criteria and a severity classification for localized scleroderma. This was because no established diagnostic criteria or widely accepted severity classification existed for the disease.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We established diagnostic criteria and severity classification of localized scleroderma because there is no established diagnostic criteria or widely accepted severity classification of the disease."
+        }
+      ]
+    },
+    {
+      "text": "Doctors described what active skin patches look like on infrared heat cameras, ultrasound scans, and other imaging tests. However, these scans only helped when doctors also looked at the patient's symptoms and history.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "For infrared thermography, ultrasound and other imaging techniques, the features of active lesions were described, but were only useful with appropriate clinical correlation."
+        }
+      ]
+    },
+    {
+      "text": "There can be a significant delay in diagnosis for both children and adults.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "There was significant delay in diagnosis in both groups of patients."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Localized scleroderma can be difficult to distinguish from other sclerosing diseases of the skin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These diseases mostly manifest in different clinical subtypes according to cutaneous and extracutaneous involvement and can sometimes be difficult to distinguish from each other."
+        }
+      ],
+      "name": "Other sclerosing skin diseases"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Methotrexate works well for juvenile localized scleroderma and is easy for the body to handle. It treated various hardening skin diseases effectively. Patients often stayed well for a long time, and the drug had relatively few side effects.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Our findings indicate that MTX is efficacious in the treatment of juvenile localized scleroderma and is well tolerated."
+        },
+        {
+          "src": "S27",
+          "quote": "MTX was an effective treatment for various sclerotic skin diseases with a long period of remission and relatively low toxicity."
+        }
+      ],
+      "name": "Methotrexate",
+      "use": "To treat juvenile localized scleroderma",
+      "watch": "It has relatively low toxicity.",
+      "standing": "In use"
+    },
+    {
+      "text": "These results suggest that giving high doses of corticosteroids in pulses, along with low doses of methotrexate taken by mouth, is helpful and safe for patients with localized scleroderma.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "These data suggest that pulsed high-dose corticosteroids combined with orally administered low-dose methotrexate therapy is beneficial and safe in the treatment of patients with LS."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "In combination with methotrexate for severe localized scleroderma",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Light therapy is a good treatment choice for localized scleroderma. The benefits outweigh the risks. Doctors should consider using UVA1 light therapy early in the treatment plan.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Phototherapy, as previously reported in several noncontrolled trials, is an effective therapeutic option in LS, with a favorable risk/benefit ratio. UVA1 phototherapy should be considered among the first approaches in the management of LS."
+        }
+      ],
+      "name": "Phototherapy (UVA1)",
+      "use": "To treat localized scleroderma",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Between 49% and 80% of skin specialists used creams or ultraviolet light. Only 0% to 8% of child rheumatologists used these treatments.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Topical treatments and ultraviolet light were used by 49-80% of dermatologists and 0-8% paediatric rheumatologists."
+        }
+      ],
+      "name": "Topical treatments",
+      "use": "To treat localized scleroderma",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Fat grafting has been proved to produce aesthetic and therapeutic outcomes in localized scleroderma patients. This includes the improvement of soft tissue atrophy, skin fibrosis, and pigmentation.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Fat grafting has been proved to produce aesthetic and therapeutic outcomes on LoS patients, including the improvement of soft tissue atrophy, skin fibrosis and pigmentation."
+        }
+      ],
+      "name": "Fat grafting",
+      "use": "To improve soft tissue atrophy, skin fibrosis and pigmentation",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Localized scleroderma is not inherited in a simple way. However, there is a link to a family history of other autoimmune diseases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S12",
+          "quote": "evidence points to LS as a systemic autoimmune disorder, as there is a strong correlation to family history of autoimmune disease"
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can have a significant impact on a child's quality of life. Factors like the number of extra-cutaneous manifestations and being female are associated with a greater negative impact.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "The number of extracutaneous manifestations (ECMs; e.g., joint contracture and hemifacial atrophy) and female sex predicted negative QoL impact, defined as a Children's Dermatology Life Quality Index score >1 (P = 0.019 for ECMs and P = 0.002 for female sex)."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "Because the disease can relapse, it is important to have regular follow-up appointments, especially in the first two years after treatment has stopped.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Clinicians must be aware that children with JLS may present disease reactivation so it is important to closely follow-up patients, particularly in the first 2 years after discontinuation of treatment when disease relapses may occur more frequently."
+        }
+      ],
+      "title": "Follow-up"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What subtype of localized scleroderma does my child have?",
+        "What are the goals of treatment for my child?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What side effects should I watch for with the medicines my child is taking?",
+        "How often will my child need to have their skin checked?",
+        "What should I do if I think my child's condition is getting worse?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "How long will my child need to be monitored for a relapse?",
+        "What are the signs of a relapse that I should look for?",
+        "What can we do to help my child cope with the long-term effects of the condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of localized scleroderma is not yet known.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The pathogenesis of the different types of localized scleroderma is still unknown."
+        }
+      ]
+    },
+    {
+      "text": "There are no validated biological markers that can be used to measure the activity of the disease.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "No validated biological markers were available as correlative laboratory parameters of LoS activity."
+        }
+      ]
+    }
+  ]
+}

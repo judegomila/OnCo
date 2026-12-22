@@ -1,0 +1,346 @@
+{
+  "orpha": "75377",
+  "slug": "central-areolar-choroidal-dystrophy",
+  "name": "Central areolar choroidal dystrophy",
+  "synonyms": [
+    "Areolar atrophy of the macula",
+    "CACD",
+    "Central areolar choroidal sclerosis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:75377",
+      "url": "https://www.orpha.net/en/disease/detail/75377",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kazmierczak 2022: New Insights on the Regulatory Gene Network Disturbed in Central Areolar Choroidal Dystrophy-Beyond Classical Gene Candidates",
+      "url": "https://doi.org/10.3389/fgene.2022.886461",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Banerjee 2026: Choroidal dystrophies part I: A comprehensive review of central areolar choroidal dystrophy",
+      "url": "https://doi.org/10.4103/ijo.ijo_2253_25",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Smailhodzic 2011: Central areolar choroidal dystrophy (CACD) and age-related macular degeneration (AMD): differentiating characteristics in multimodal imaging",
+      "url": "https://doi.org/10.1167/iovs.11-7926",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Feigl 2001: [Multifocal ERG in central areolar choroidal dystrophy]",
+      "url": "https://doi.org/10.1007/s003470170028",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Central areolar choroidal dystrophy is a rare inherited eye condition that slowly damages the macula, the part of the eye needed for sharp central vision. It usually starts in adulthood and can lead to a gradual loss of central sight.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Central areolar choroidal dystrophy (CACD) is a rare hereditary disease that mainly affects the macula, resulting in progressive and usually profound visual loss."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adult."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Central areolar choroidal dystrophy is a rare inherited condition that mainly affects the macula, the central part of the retina. It causes a slow, progressive loss of central vision. The condition is part of a group of inherited retinal diseases called choroidal dystrophies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Central areolar choroidal dystrophy (CACD) is a rare hereditary disease that mainly affects the macula, resulting in progressive and usually profound visual loss."
+        },
+        {
+          "src": "S3",
+          "quote": "Choroidal dystrophies are a heterogeneous group of inherited retinal conditions marked by degenerative changes of the choroid, retinal pigment epithelium, and photoreceptors."
+        }
+      ]
+    },
+    {
+      "text": "The condition is usually inherited in an autosomal dominant pattern, meaning one copy of a changed gene is enough to cause it. Several genes have been linked to the condition, including PRPH2, GUCA1A, and GUCY2D. Not all cases are explained by these genes, and research is ongoing to find more.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: PRPH2, GUCA1A, GUCY2D."
+        },
+        {
+          "src": "S2",
+          "quote": "The identified genetic variants do not explain all observed clinical features, calling for further whole-genome and functional studies for this disease."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no effective treatment for this condition. New imaging and genetic testing methods are helping doctors understand the condition better.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Being part of congenital retinal dystrophies, it may have an autosomal dominant or recessive inheritance and, until now, has no effective treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "Recent advances in multimodal imaging alongside next-generation genetic testing have redefined disease characterization and diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be mistaken for age-related macular degeneration, especially the type with geographic atrophy. Special eye scans can help tell them apart.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Late-onset central areolar choroidal dystrophy (CACD) may easily be confused with geographic atrophy (GA) in AMD."
+        },
+        {
+          "src": "S4",
+          "quote": "Although outer retinal atrophy is the clinically common feature in advanced CACD as well as GA, there are microstructural alterations on high-resolution SD-OCT and FAF imaging that allow for the differentiation between CACD and AMD."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, France: 1-9 / 100 000. Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "value": "Adulthood"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Current treatment",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Being part of congenital retinal dystrophies, it may have an autosomal dominant or recessive inheritance and, until now, has no effective treatment."
+        }
+      ],
+      "value": "No effective treatment"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in one of several genes is linked to this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mutations of six genes ( PRPH2, GUCA1A, GUCY2D, CDHR1, ABCA4 , and TTLL5 ) are implicated in the monogenic dominant inheritance of CACD."
+        }
+      ]
+    },
+    {
+      "text": "Some of the genes involved in this condition help the light-sensing cells in the eye work and repair themselves.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "They are functionally related to photoreceptors (either in the phototransduction process, as in the case of GUCY2D , or the recovery of retinal photodegradation in photoreceptors for GUCA1A, or the formation and maintenance of specific structures within photoreceptors for PRPH2 )."
+        }
+      ]
+    },
+    {
+      "text": "The condition involves the wasting away of the choriocapillaries, the retinal pigment epithelium, and the light-sensing cells in the centre of the retina.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Central areolar choroidal dystrophy is an autosomal dominant inherited disorder with central atrophy of the choriocapillaries, the retinal pigment epithelium (RPE) and the photoreceptors."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a slow loss of vision, which can be severe.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Central areolar choroidal dystrophy (CACD) is a rare hereditary disease that mainly affects the macula, resulting in progressive and usually profound visual loss."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition starts in adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition mainly affects the macula. This can cause a slow loss of vision. The light-sensing cells in the fovea can lose their outer segments.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Central areolar choroidal dystrophy (CACD) is a rare hereditary disease that mainly affects the macula, resulting in progressive and usually profound visual loss."
+        },
+        {
+          "src": "S1",
+          "quote": "Foveal photoreceptor outer segment loss on macular OCT: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Macula"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Eye scans can show changes in the macula that help tell this condition apart from other eye conditions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "To detect discerning features, the morphologic changes in CACD patients and in AMD patients were assessed with confocal scanning laser ophthalmoscopy (cSLO), fundus autofluorescence (FAF), and spectral-domain optical coherence tomography (SD-OCT)."
+        }
+      ]
+    },
+    {
+      "text": "The genes currently known do not explain all the features of the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The identified genetic variants do not explain all observed clinical features, calling for further whole-genome and functional studies for this disease."
+        }
+      ]
+    },
+    {
+      "text": "A special eye test called multifocal electroretinography can detect early changes in the macula, even when other tests look normal. This can be useful for early diagnosis and follow-up.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The mf-ERG is a valuable tool in detecting central areolar choroidal dystrophy and might be useful in early detection and follow-up, when ophthalmoscopy and full-field ERG are still normal."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition can look very similar to central areolar choroidal dystrophy, especially the type with geographic atrophy. Special eye scans can help tell them apart.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Late-onset central areolar choroidal dystrophy (CACD) may easily be confused with geographic atrophy (GA) in AMD."
+        },
+        {
+          "src": "S4",
+          "quote": "Although outer retinal atrophy is the clinically common feature in advanced CACD as well as GA, there are microstructural alterations on high-resolution SD-OCT and FAF imaging that allow for the differentiation between CACD and AMD."
+        }
+      ],
+      "name": "Age-related macular degeneration"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "There is currently no effective treatment for this condition. New imaging and genetic testing methods are helping doctors understand the condition better.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Being part of congenital retinal dystrophies, it may have an autosomal dominant or recessive inheritance and, until now, has no effective treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "Recent advances in multimodal imaging alongside next-generation genetic testing have redefined disease characterization and diagnosis."
+        }
+      ],
+      "name": "No effective treatment",
+      "use": "Management",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern. This means one copy of a changed gene is enough to cause it.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of eye scans do I need to monitor my condition?",
+        "How often should I have my eyes checked?",
+        "Can genetic testing help confirm my diagnosis?"
+      ]
+    },
+    {
+      "when": "About family",
+      "qs": [
+        "What is the chance of my children inheriting the condition?",
+        "Should my family members have their eyes checked?",
+        "What does autosomal dominant inheritance mean for my family?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "What can I do to make reading and other tasks easier?",
+        "Are there any new treatments being studied for this condition?",
+        "How can I keep as much vision as possible for as long as possible?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Not all cases of the condition are explained by the genes currently known. More research is needed to find other genes that may be involved.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The identified genetic variants do not explain all observed clinical features, calling for further whole-genome and functional studies for this disease."
+        }
+      ]
+    },
+    {
+      "text": "More research is needed to understand how the condition develops and to find new treatments.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Continued research into genotype-phenotype correlations and emerging therapies holds promise for improving patient outcomes."
+        }
+      ]
+    }
+  ]
+}

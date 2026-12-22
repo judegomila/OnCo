@@ -1,0 +1,436 @@
+{
+  "orpha": "1934",
+  "slug": "early-infantile-developmental-and-epileptic-encephalopathy",
+  "name": "Early infantile developmental and epileptic encephalopathy",
+  "synonyms": [
+    "EIDEE",
+    "Early infantile epileptic encephalopathy with suppression-bursts",
+    "Ohtahara syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1934",
+      "url": "https://www.orpha.net/en/disease/detail/1934",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Patel 2024: The anesthetic management of a child with ohtahara syndrome and severe stridor: a case report",
+      "url": "https://doi.org/10.1186/s12887-024-04907-8",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ahmad 2026: Ohtahara syndrome in early infancy: A case report and review of the literature",
+      "url": "https://doi.org/10.1097/md.0000000000051537",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Samanta 2026: Early infantile developmental and epileptic encephalopathy: clinical spectrum, diagnosis, outcomes, and evolving treatment strategies",
+      "url": "https://doi.org/10.1016/j.braindev.2026.104581",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Otsuka 2010: STXBP1 mutations cause not only Ohtahara syndrome but also West syndrome--result of Japanese cohort study",
+      "url": "https://doi.org/10.1111/j.1528-1167.2010.02767.x",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Early infantile developmental and epileptic encephalopathy is a severe brain condition that starts in the first months of life. It causes difficult-to-control seizures.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Early infantile developmental and epileptic encephalopathy (EIDEE) is among the most severe epilepsy syndromes, with onset before three months of age and an estimated incidence of approximately 10 per 100,000 live births."
+      },
+      {
+        "src": "S3",
+        "quote": "Ohtahara syndrome (OS), also known as early infantile epileptic encephalopathy, is a rare and severe neurologic condition characterized by early-onset intractable seizures, tonic spasms, and a characteristic suppression-burst pattern on electroencephalography."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "This condition is one of the most severe forms of epilepsy, usually starting before three months of age. It is defined by frequent seizures that are hard to control with medicine, an abnormal neurological exam, and a specific pattern on the brain's electrical tracing called burst-suppression.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Early infantile developmental and epileptic encephalopathy (EIDEE) is among the most severe epilepsy syndromes, with onset before three months of age and an estimated incidence of approximately 10 per 100,000 live births."
+        },
+        {
+          "src": "S4",
+          "quote": "The 2022 International League Against Epilepsy classification unified the historically distinct Ohtahara syndrome and early myoclonic encephalopathy under a single diagnostic framework defined by frequent drug-resistant tonic and/or myoclonic seizures, an abnormal neurological examination, and an abnormal interictal electroencephalogram-most characteristically a burst-suppression pattern."
+        }
+      ]
+    },
+    {
+      "text": "Children with this condition often have low muscle tone, a head that is smaller than expected, and problems with seeing. As they get older, the condition often changes into other severe forms of epilepsy, such as infantile epileptic spasms syndrome or Lennox-Gastaut syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical phenotype is characterized by central hypotonia, postnatal microcephaly, cortical visual impairment, and age-dependent syndromic evolution toward infantile epileptic spasms syndrome or Lennox-Gastaut syndrome in the majority of patients."
+        }
+      ]
+    },
+    {
+      "text": "Treatment depends on the cause. Some conditions can be treated with vitamins, which gives a much better outlook. For others, medicines that target specific proteins in the brain are used. New treatments that change genes are being tested, but there have been early safety concerns.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Outcomes are poor overall and strongly etiology-dependent: vitamin-responsive disorders carry a substantially more favorable prognosis, whereas mortality reaches 25% in genetic cohorts."
+        },
+        {
+          "src": "S4",
+          "quote": "Genotype-guided pharmacotherapy is now applicable to a clinically meaningful subset of patients, with sodium channel blockers, potassium channel openers, and emerging antisense oligonucleotide therapies representing important therapeutic advances."
+        },
+        {
+          "src": "S4",
+          "quote": "Gene therapy trials are underway but have encountered early safety signals, underscoring the vulnerability of this population."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Early infantile developmental and epileptic encephalopathy (EIDEE) is among the most severe epilepsy syndromes, with onset before three months of age and an estimated incidence of approximately 10 per 100,000 live births."
+        }
+      ],
+      "value": "10 per 100,000 live births"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Early infantile developmental and epileptic encephalopathy (EIDEE) is among the most severe epilepsy syndromes, with onset before three months of age and an estimated incidence of approximately 10 per 100,000 live births."
+        }
+      ],
+      "value": "Before 3 months"
+    },
+    {
+      "text": "Chance of finding a cause",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Electroencephalography remains essential for syndromic classification, while systematic metabolic screening and early trio whole-exome or whole-genome sequencing are central to the etiologic workup, achieving diagnostic yields of 60-65%."
+        }
+      ],
+      "value": "60-65%"
+    },
+    {
+      "text": "Main brain tracing pattern",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The 2022 International League Against Epilepsy classification unified the historically distinct Ohtahara syndrome and early myoclonic encephalopathy under a single diagnostic framework defined by frequent drug-resistant tonic and/or myoclonic seizures, an abnormal neurological examination, and an abnormal interictal electroencephalogram-most characteristically a burst-suppression pattern."
+        }
+      ],
+      "value": "Burst-suppression"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The brain's electrical activity becomes very abnormal, showing a pattern called burst-suppression.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The 2022 International League Against Epilepsy classification unified the historically distinct Ohtahara syndrome and early myoclonic encephalopathy under a single diagnostic framework defined by frequent drug-resistant tonic and/or myoclonic seizures, an abnormal neurological examination, and an abnormal interictal electroencephalogram-most characteristically a burst-suppression pattern."
+        }
+      ]
+    },
+    {
+      "text": "The condition is defined by frequent seizures that are hard to control with medicine.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The 2022 International League Against Epilepsy classification unified the historically distinct Ohtahara syndrome and early myoclonic encephalopathy under a single diagnostic framework defined by frequent drug-resistant tonic and/or myoclonic seizures, an abnormal neurological examination, and an abnormal interictal electroencephalogram-most characteristically a burst-suppression pattern."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by low muscle tone, a head that may be smaller than expected, and problems with vision.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical phenotype is characterized by central hypotonia, postnatal microcephaly, cortical visual impairment, and age-dependent syndromic evolution toward infantile epileptic spasms syndrome or Lennox-Gastaut syndrome in the majority of patients."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before 3 months: The condition usually starts.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Early infantile developmental and epileptic encephalopathy (EIDEE) is among the most severe epilepsy syndromes, with onset before three months of age and an estimated incidence of approximately 10 per 100,000 live births."
+        }
+      ],
+      "age": "Before 3 months",
+      "title": "Early infancy"
+    },
+    {
+      "text": "As the child grows: The condition often changes into other severe forms of epilepsy, such as infantile epileptic spasms syndrome or Lennox-Gastaut syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical phenotype is characterized by central hypotonia, postnatal microcephaly, cortical visual impairment, and age-dependent syndromic evolution toward infantile epileptic spasms syndrome or Lennox-Gastaut syndrome in the majority of patients."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Development"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main part of the body affected. It causes low muscle tone, a head that may be smaller than expected, and problems with vision.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical phenotype is characterized by central hypotonia, postnatal microcephaly, cortical visual impairment, and age-dependent syndromic evolution toward infantile epileptic spasms syndrome or Lennox-Gastaut syndrome in the majority of patients."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Problems with seeing can happen because the part of the brain that processes sight is affected.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical phenotype is characterized by central hypotonia, postnatal microcephaly, cortical visual impairment, and age-dependent syndromic evolution toward infantile epileptic spasms syndrome or Lennox-Gastaut syndrome in the majority of patients."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Low muscle tone is common.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical phenotype is characterized by central hypotonia, postnatal microcephaly, cortical visual impairment, and age-dependent syndromic evolution toward infantile epileptic spasms syndrome or Lennox-Gastaut syndrome in the majority of patients."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made by looking at the child's symptoms, doing a neurological exam, and checking the brain's electrical activity with an electroencephalogram (EEG). The EEG usually shows a burst-suppression pattern.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The 2022 International League Against Epilepsy classification unified the historically distinct Ohtahara syndrome and early myoclonic encephalopathy under a single diagnostic framework defined by frequent drug-resistant tonic and/or myoclonic seizures, an abnormal neurological examination, and an abnormal interictal electroencephalogram-most characteristically a burst-suppression pattern."
+        }
+      ]
+    },
+    {
+      "text": "In places where advanced tests are not available, the diagnosis can be harder to make.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Early diagnosis and management are particularly challenging in resource-limited settings where access to genetic and metabolic testing is limited."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Infantile epileptic spasms syndrome (West syndrome): Children with this condition often change into it as they get older. A gene change in STXBP1 can be found in both conditions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical phenotype is characterized by central hypotonia, postnatal microcephaly, cortical visual impairment, and age-dependent syndromic evolution toward infantile epileptic spasms syndrome or Lennox-Gastaut syndrome in the majority of patients."
+        },
+        {
+          "src": "S5",
+          "quote": "Two de novo nucleotide alterations of STXBP1 were identified in two patients with Ohtahara and West syndrome, respectively."
+        }
+      ],
+      "name": "Infantile epileptic spasms syndrome"
+    },
+    {
+      "text": "This is another severe form of epilepsy that this condition can change into.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical phenotype is characterized by central hypotonia, postnatal microcephaly, cortical visual impairment, and age-dependent syndromic evolution toward infantile epileptic spasms syndrome or Lennox-Gastaut syndrome in the majority of patients."
+        }
+      ],
+      "name": "Lennox-Gastaut syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Medicines that block sodium channels in the brain are used to treat seizures in some children, depending on the cause.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genotype-guided pharmacotherapy is now applicable to a clinically meaningful subset of patients, with sodium channel blockers, potassium channel openers, and emerging antisense oligonucleotide therapies representing important therapeutic advances."
+        }
+      ],
+      "name": "Sodium channel blockers",
+      "use": "To treat seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines that open potassium channels in the brain are used to treat seizures in some children, depending on the cause.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genotype-guided pharmacotherapy is now applicable to a clinically meaningful subset of patients, with sodium channel blockers, potassium channel openers, and emerging antisense oligonucleotide therapies representing important therapeutic advances."
+        }
+      ],
+      "name": "Potassium channel openers",
+      "use": "To treat seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Gene therapy is being tested to treat the cause of the condition by changing the child's genes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Gene therapy trials are underway but have encountered early safety signals, underscoring the vulnerability of this population."
+        }
+      ],
+      "name": "Gene therapy",
+      "use": "To treat the cause of the condition",
+      "watch": "Early safety signals have been seen",
+      "standing": "In trials"
+    },
+    {
+      "text": "Sodium valproate is a medicine that can be used to treat seizures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The patient was treated with oral sodium valproate and adjunctive brivaracetam."
+        }
+      ],
+      "name": "Sodium valproate",
+      "use": "To treat seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Brivaracetam is a medicine that can be used to treat seizures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The patient was treated with oral sodium valproate and adjunctive brivaracetam."
+        }
+      ],
+      "name": "Brivaracetam",
+      "use": "To treat seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Vitamins can be used to treat some causes of this condition, and children with these causes have a much better outlook.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Outcomes are poor overall and strongly etiology-dependent: vitamin-responsive disorders carry a substantially more favorable prognosis, whereas mortality reaches 25% in genetic cohorts."
+        }
+      ],
+      "name": "Vitamins",
+      "use": "To treat some causes of the condition",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition can be passed down in different ways, including autosomal dominant, autosomal recessive, and X-linked recessive. In some cases, it is not passed down at all.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Not applicable, X-linked recessive."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    },
+    {
+      "text": "Some gene changes are new, meaning they were not present in either parent.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Two de novo nucleotide alterations of STXBP1 were identified in two patients with Ohtahara and West syndrome, respectively."
+        }
+      ],
+      "q": "Is the gene change new in my child?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with this condition often have low muscle tone, which can make it hard for them to hold their head up.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical phenotype is characterized by central hypotonia, postnatal microcephaly, cortical visual impairment, and age-dependent syndromic evolution toward infantile epileptic spasms syndrome or Lennox-Gastaut syndrome in the majority of patients."
+        },
+        {
+          "src": "S2",
+          "quote": "On exam, the patient had noisy breathing, was non-verbal with developmental delay, and had poor head control with significant central hypotonia."
+        }
+      ],
+      "title": "Movement and daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What is the most likely cause of my child's condition?",
+        "What tests do we still need to do to find the cause?",
+        "What does the burst-suppression pattern on the EEG mean for my child?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Which medicines are best for my child's specific cause?",
+        "Are there any new treatments or clinical trials my child could be part of?",
+        "What should we watch for as side effects of the medicines?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "How can we support my child's development and learning?",
+        "What kind of support is available for our family?",
+        "How often should we see the specialist team?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known what the long-term natural history of this condition is for all children, and more research is needed to understand it better.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Critical unmet needs include earlier molecular diagnosis, precision therapies targeting developmental outcomes beyond seizure control, and prospective international registries to characterize the long-term natural history of EIDEE."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how to treat the developmental problems that come with this condition, beyond just controlling the seizures.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Critical unmet needs include earlier molecular diagnosis, precision therapies targeting developmental outcomes beyond seizure control, and prospective international registries to characterize the long-term natural history of EIDEE."
+        }
+      ]
+    }
+  ]
+}

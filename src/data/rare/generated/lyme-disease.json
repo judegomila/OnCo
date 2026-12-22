@@ -1,0 +1,733 @@
+{
+  "orpha": "91546",
+  "slug": "lyme-disease",
+  "name": "Lyme disease",
+  "synonyms": [
+    "Lyme borreliosis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:91546",
+      "url": "https://www.orpha.net/en/disease/detail/91546",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Stanek 2011: Lyme borreliosis: clinical case definitions for diagnosis and management in Europe",
+      "url": "https://doi.org/10.1111/j.1469-0691.2010.03175.x",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Kilpatrick 2017: Lyme disease ecology in a changing world: consensus, uncertainty and critical gaps for improving control",
+      "url": "https://doi.org/10.1098/rstb.2016.0117",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Moore 2016: Current Guidelines, Common Clinical Pitfalls, and Future Directions for Laboratory Diagnosis of Lyme Disease, United States",
+      "url": "https://doi.org/10.3201/eid2207.151694",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Steere 2016: Lyme borreliosis",
+      "url": "https://doi.org/10.1038/nrdp.2016.90",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Sanchez 2016: Diagnosis, Treatment, and Prevention of Lyme Disease, Human Granulocytic Anaplasmosis, and Babesiosis: A Review",
+      "url": "https://doi.org/10.1001/jama.2016.2884",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Marques 2021: Comparison of Lyme Disease in the United States and Europe",
+      "url": "https://doi.org/10.3201/eid2708.204763",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Stanek 2018: Lyme borreliosis-from tick bite to diagnosis and treatment",
+      "url": "https://doi.org/10.1093/femsre/fux047",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Coburn 2021: Lyme Disease Pathogenesis",
+      "url": "https://doi.org/10.21775/cimb.042.473",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Sprong 2018: Control of Lyme borreliosis and other Ixodes ricinus-borne diseases",
+      "url": "https://doi.org/10.1186/s13071-018-2744-5",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Klempner 2001: Two controlled trials of antibiotic treatment in patients with persistent symptoms and a history of Lyme disease",
+      "url": "https://doi.org/10.1056/nejm200107123450202",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Dattwyler 1988: Treatment of late Lyme borreliosis--randomised comparison of ceftriaxone and penicillin",
+      "url": "https://doi.org/10.1016/s0140-6736(88)92011-9",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Shadick 1994: The long-term clinical outcomes of Lyme disease. A population-based retrospective cohort study",
+      "url": "https://doi.org/10.7326/0003-4819-121-8-199410150-00002",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Wormser 2003: Duration of antibiotic therapy for early Lyme disease. A randomized, double-blind, placebo-controlled trial",
+      "url": "https://doi.org/10.7326/0003-4819-138-9-200305060-00005",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Berende 2016: Randomized Trial of Longer-Term Therapy for Symptoms Attributed to Lyme Disease",
+      "url": "https://doi.org/10.1056/nejmoa1505425",
+      "kind": "study"
+    },
+    "S34": {
+      "label": "NCT07561294: A Study to Evaluate the Safety, Reactogenicity, and Immunogenicity of mRNA-1982 to Prevent Lyme Disease in Healthy Participants (18 to 70 Years of Age)",
+      "url": "https://clinicaltrials.gov/study/NCT07561294",
+      "kind": "trial"
+    },
+    "S46": {
+      "label": "FDA label: Cefuroxime",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0303526e-6781-4d38-adf9-13903722d937",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Lyme disease is a bacterial infection spread by ticks that can affect the skin, joints, heart, and nervous system. It usually starts with a spreading skin rash and is treated with antibiotics.",
+    "evidence": [
+      {
+        "src": "S8",
+        "quote": "Lyme borreliosis is a tick-borne disease that predominantly occurs in temperate regions of the northern hemisphere and is primarily caused by the bacterium Borrelia burgdorferi in North America and Borrelia afzelii or Borrelia garinii in Europe and Asia. Infection usually begins with an expanding skin lesion, known as erythema migrans (referred to as stage 1), which, if untreated, can be followed by early disseminated infection, particularly neurological abnormalities (stage 2), and by late infection, especially arthritis in North America or acrodermatitis chronica atrophicans in Europe (stage 3)."
+      },
+      {
+        "src": "S11",
+        "quote": "Treatment is usually with antibiotics for 2 to 4 weeks; most patients recover uneventfully."
+      },
+      {
+        "src": "S6",
+        "quote": "If the infection is not treated, the bacteria might spread hematogenously and cause early disseminated Lyme disease, which can manifest as multiple EM skin lesions, facial palsy, meningitis, or carditis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Lyme disease is caused by Borrelia bacteria carried by Ixodes ticks. In the US, the main cause is B. burgdorferi; in Europe, B. afzelii and B. garinii are common. The bacteria can spread to other parts of the body if not treated.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Lyme disease, or Lyme borreliosis, is the most common tickborne disease in the United States and Europe. In both locations, Ixodes species ticks transmit the Borrelia burgdorferi sensu lato bacteria species responsible for causing the infection. The diversity of Borrelia species that cause human infection is greater in Europe; the 2 B. burgdorferi s.l. species collectively responsible for most infections in Europe, B. afzelii and B. garinii, are not found in the United States, where most infections are caused by B. burgdorferi sensu stricto."
+        },
+        {
+          "src": "S11",
+          "quote": "Lyme borreliosis is caused by certain genospecies of the Borrelia burgdorferi sensu lato complex, which are transmitted by hard ticks of the genus Ixodes."
+        },
+        {
+          "src": "S8",
+          "quote": "Infection usually begins with an expanding skin lesion, known as erythema migrans (referred to as stage 1), which, if untreated, can be followed by early disseminated infection, particularly neurological abnormalities (stage 2), and by late infection, especially arthritis in North America or acrodermatitis chronica atrophicans in Europe (stage 3)."
+        }
+      ]
+    },
+    {
+      "text": "The disease has three stages: early localized (skin rash), early disseminated (nerves, heart, multiple rashes), and late (joints, skin changes in Europe). Symptoms can vary widely and are often non-specific, making diagnosis challenging.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There are 3 stages of B. burgdorferi infection: early localized, early disseminated, and late disseminated. The classic sign of localized infection is erythema migrans (EM), which is defined as a gradually expanding annular lesion > 5 cm in diameter. Approximately 70%–80% of persons with Lyme disease have EM. Accompanying signs and symptoms might include fever, lymphadenopathy, myalgias, or arthralgias. If the infection is not treated, the bacteria might spread hematogenously and cause early disseminated Lyme disease, which can manifest as multiple EM skin lesions, facial palsy, meningitis, or carditis. Recurrent large-joint arthritis is the hallmark of late disseminated disease."
+        },
+        {
+          "src": "S3",
+          "quote": "The non-specific nature of many of its clinical manifestations presents a diagnostic challenge and concise case definitions are essential for its satisfactory management."
+        },
+        {
+          "src": "S8",
+          "quote": "by late infection, especially arthritis in North America or acrodermatitis chronica atrophicans in Europe (stage 3)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on clinical signs and serology. A typical skin rash in an endemic area can be diagnosed without blood tests. For other symptoms, two-tiered serologic testing is standard, but it has low sensitivity in early infection. PCR and culture are rarely used due to low sensitivity.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Patients with an erythema migrans lesion and epidemiologic risk can receive a diagnosis without laboratory testing. For all other patients, laboratory testing is necessary to confirm the diagnosis, but proper interpretation depends on symptoms and timing of illness. The recommended laboratory test in the United States is 2-tiered serologic analysis consisting of an enzyme-linked immunoassay or immunofluorescence assay, followed by reflexive immunoblotting. Sensitivity of 2-tiered testing is low (30%-40%) during early infection while the antibody response is developing (window period). For disseminated Lyme disease, sensitivity is 70%-100%. Specificity is high (>95%) during all stages of disease."
+        },
+        {
+          "src": "S11",
+          "quote": "Laboratory support-mainly by serology-is essential for diagnosis, except in the case of typical erythema migrans."
+        },
+        {
+          "src": "S6",
+          "quote": "PCR can provide highly specific evidence of B. burgdorferi nucleic acid in a variety of samples, including synovial fluid, skin biopsy tissue, blood, and CSF. However, its clinical utility is limited by low sensitivity (particularly for blood and CSF samples) and its potential for contamination."
+        },
+        {
+          "src": "S6",
+          "quote": "Because B. burgdorferi is a slow-growing organism, current culturing methods are labor-intensive and have poor sensitivity. Culturing is generally not recommended for purposes other than research or for corroboration of disease acquired in regions previously unrecognized for risk of infection."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is with antibiotics for 2-4 weeks. Most patients recover fully. However, some may have persistent symptoms after treatment (post-treatment Lyme disease syndrome), for which prolonged antibiotics have not been shown to help in controlled trials.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Treatment is usually with antibiotics for 2 to 4 weeks; most patients recover uneventfully. There is no convincing evidence for antibiotic treatment longer than 4 weeks and there is no reliable evidence for survival of borreliae in adequately treated patients."
+        },
+        {
+          "src": "S17",
+          "quote": "In intention-to-treat analyses, there were no significant differences in the outcomes with prolonged antibiotic treatment as compared with placebo. Among the seropositive patients who were treated with antibiotics, there was improvement in the score on the physical-component summary scale of the SF-36, the mental-component summary scale, or both in 37 percent, no change in 29 percent, and worsening in 34 percent; among seropositive patients receiving placebo, there was improvement in 40 percent, no change in 26 percent, and worsening in 34 percent (P=0.96 for the comparison between treatment groups). The results were similar for the seronegative patients. Conclusions There is considerable impairment of health-related quality of life among patients with persistent symptoms despite previous antibiotic treatment for acute Lyme disease. However, in these two trials, treatment with intravenous and oral antibiotics for 90 days did not improve symptoms more than placebo."
+        }
+      ]
+    },
+    {
+      "text": "The disease is more common in certain regions and is increasing in many areas due to environmental changes. It is not inherited and can affect people of all ages.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Lyme disease is the most common tick-borne disease in temperate regions of North America, Europe and Asia, and the number of reported cases has increased in many regions as landscapes have been altered."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages. Inheritance: Not applicable."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common tick-borne disease in the US and Europe",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Lyme disease, or Lyme borreliosis, is the most common tickborne disease in the United States and Europe."
+        }
+      ],
+      "value": "Most common tick-borne disease"
+    },
+    {
+      "text": "Typical skin rash occurs in 70-80% of cases",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Approximately 70%–80% of persons with Lyme disease have EM."
+        }
+      ],
+      "value": "70-80%"
+    },
+    {
+      "text": "Most patients recover fully with antibiotics",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Treatment is usually with antibiotics for 2 to 4 weeks; most patients recover uneventfully."
+        }
+      ],
+      "value": "Most recover"
+    },
+    {
+      "text": "Fatal outcome is extremely rare",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Fatal outcome is extremely rare and is due to severe heart involvement; fetal involvement is not reliably ascertained."
+        }
+      ],
+      "value": "Extremely rare"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "An infected Ixodes tick transmits Borrelia bacteria to a person.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Lyme borreliosis is caused by certain genospecies of the Borrelia burgdorferi sensu lato complex, which are transmitted by hard ticks of the genus Ixodes."
+        }
+      ]
+    },
+    {
+      "text": "The disease usually begins with an expanding skin rash (erythema migrans) at the site of the tick bite, usually 1-2 weeks after the bite.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The first stage is characterized by the hallmark EM, an erythematous expanding skin lesion at the site of the tick-bite (Fig. ), usually occurring 1–2 weeks after the tick-bite."
+        }
+      ]
+    },
+    {
+      "text": "If untreated, the bacteria can spread through the blood to other parts of the body, causing early disseminated disease with multiple rashes, facial nerve palsy, meningitis, or heart inflammation.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "If the infection is not treated, the bacteria might spread hematogenously and cause early disseminated Lyme disease, which can manifest as multiple EM skin lesions, facial palsy, meningitis, or carditis."
+        }
+      ]
+    },
+    {
+      "text": "In late disease, the bacteria can affect joints (causing arthritis) or, in Europe, cause a chronic skin condition called acrodermatitis chronica atrophicans.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Recurrent large-joint arthritis is the hallmark of late disseminated disease."
+        },
+        {
+          "src": "S8",
+          "quote": "by late infection, especially arthritis in North America or acrodermatitis chronica atrophicans in Europe (stage 3)."
+        }
+      ]
+    },
+    {
+      "text": "In people, most of the tissue damage appears to result from the body's inflammatory reactions, even when there are low numbers of bacteria in the affected sites.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Most of the tissue damage, which is seen in non-reservoir hosts, appears to result from host inflammatory reactions, despite the low numbers of bacteria in affected sites."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Lyme disease can occur at any age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Any age"
+    }
+  ],
+  "body": [
+    {
+      "text": "A common sign is erythema migrans, an expanding rash. In late disease, especially in Europe, a chronic skin condition called acrodermatitis chronica atrophicans can occur.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The classic sign of localized infection is erythema migrans (EM), which is defined as a gradually expanding annular lesion > 5 cm in diameter. Approximately 70%–80% of persons with Lyme disease have EM."
+        },
+        {
+          "src": "S8",
+          "quote": "by late infection, especially arthritis in North America or acrodermatitis chronica atrophicans in Europe (stage 3)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Early disseminated disease can cause facial nerve palsy (weakness on one side of the face), meningitis (inflammation of the membranes around the brain and spinal cord), or other nerve problems. Late neurologic disease is uncommon in the US but can include peripheral neuropathy or encephalopathy.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "early disseminated Lyme disease, which can manifest as multiple EM skin lesions, facial palsy, meningitis, or carditis. Recurrent large-joint arthritis is the hallmark of late disseminated disease. Late neurologic Lyme disease is uncommon in the United States. Symptoms might include peripheral neuropathy, encephalopathy, or encephalomyelitis."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nervous system"
+    },
+    {
+      "text": "Carditis (inflammation of the heart) can occur in early disseminated disease. Atrioventricular block is an occasional feature of the disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "early disseminated Lyme disease, which can manifest as multiple EM skin lesions, facial palsy, meningitis, or carditis."
+        },
+        {
+          "src": "S1",
+          "quote": "Atrioventricular block: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Recurrent large-joint arthritis is the hallmark of late disseminated disease. It can cause joint swelling.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Recurrent large-joint arthritis is the hallmark of late disseminated disease."
+        },
+        {
+          "src": "S1",
+          "quote": "Arthritis: Frequent (79-30%). Joint swelling: Frequent (79-30%)."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "Uveitis (inflammation of the middle layer of the eye) and photophobia (sensitivity to light) can occur occasionally.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Uveitis: Occasional (29-5%). Photophobia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A typical skin rash (erythema migrans) in someone who lives in or has traveled to an area where Lyme disease is common can be diagnosed without blood tests.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Patients with an erythema migrans lesion and epidemiologic risk can receive a diagnosis without laboratory testing."
+        }
+      ]
+    },
+    {
+      "text": "In the US, the usual way to check for other symptoms is a two-step blood test. The first test is called an enzyme-linked immunoassay or an immunofluorescence assay. If that result is positive or unclear, a second test called an immunoblot is done.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The recommended laboratory test in the United States is 2-tiered serologic analysis consisting of an enzyme-linked immunoassay or immunofluorescence assay, followed by reflexive immunoblotting."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests can be negative in the first few weeks of infection (window period), so a negative test does not rule out early Lyme disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Sensitivity of 2-tiered testing is low (30%-40%) during early infection while the antibody response is developing (window period)."
+        }
+      ]
+    },
+    {
+      "text": "A test called PCR is not usually used to make a diagnosis because it often misses the infection, especially in blood and cerebrospinal fluid. It can still help in certain cases, such as testing fluid from a joint.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "PCR can provide highly specific evidence of B. burgdorferi nucleic acid in a variety of samples, including synovial fluid, skin biopsy tissue, blood, and CSF. However, its clinical utility is limited by low sensitivity (particularly for blood and CSF samples) and its potential for contamination. Synovial fluid PCR is >75% sensitive for Lyme arthritis and might be useful in conjunction with other synovial fluid analyses to differentiate Lyme arthritis from other arthritides."
+        }
+      ]
+    },
+    {
+      "text": "In Europe, testing for intrathecal antibody production in cerebrospinal fluid is important for diagnosing Lyme neuroborreliosis, as there are multiple Borrelia species and high background antibody levels.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Testing for intrathecal antibody production is integral in the diagnosis of Lyme neuroborreliosis in Europe, where multiple Borrelia species and high background seroprevalence limit the usefulness of serologic analysis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Southern tick-associated rash illness (STARI) can cause a rash similar to erythema migrans but is caused by a different tick-borne illness in the southeastern US. The cause of STARI is not yet known.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "even EM-like lesions—once considered pathognomonic for Lyme disease—can be caused by other conditions, such as Southern tick-associated rash illness, a tickborne illness found primarily in the southeastern United States for which an infectious etiology has not been identified."
+        }
+      ],
+      "name": "Southern tick-associated rash illness (STARI)"
+    },
+    {
+      "text": "Rheumatoid arthritis, multiple sclerosis, and fibromyalgia are among the other conditions tested in Lyme disease diagnosis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Other conditions tested include fibromyalgia, severe periodontitis, rheumatoid arthritis, and multiple sclerosis."
+        }
+      ],
+      "name": "Rheumatoid arthritis, multiple sclerosis, fibromyalgia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Cefuroxime axetil is an antibiotic approved by the FDA for early Lyme disease in adults and children 13 years and older. It is given orally for 20 days.",
+      "evidence": [
+        {
+          "src": "S46",
+          "quote": "Cefuroxime axetil tablet is a cephalosporin antibacterial drug indicated for the treatment of the following infections due to susceptible bacteria: (1) Pharyngitis/tonsillitis (adults and pediatric patients) ( 1.1 ) Acute bacterial otitis media (pediatric patients) ( 1.2 ) Acute bacterial maxillary sinusitis (adults and pediatric patients) ( 1.3 ) Acute bacterial exacerbations of chronic bronchitis (adults and pediatric patients 13 years and older) ( 1.4 ) Uncomplicated skin and skin-structure infections (adults and pediatric patients 13 years and older) ( 1.5 ) Uncomplicated urinary tract infections (adults and pediatric patients 13 years and older) ( 1.6 ) Uncomplicated gonorrhea (adults and pediatric patients 13 years and older) ( 1.7 ) Early Lyme disease (adults and pediatric patients 13 years and older) ( 1.8 )"
+        },
+        {
+          "src": "S46",
+          "quote": "Early Lyme Disease with 20-Day Regimen: Two multicenter trials assessed cefuroxime axetil tablets 500 mg twice daily for 20 days. The most common drug-related adverse experiences were diarrhea (10.6%), Jarisch-Herxheimer reaction (5.6%), and vaginitis (5.4%)."
+        },
+        {
+          "src": "S46",
+          "quote": "Serious and occasionally fatal hypersensitivity (anaphylactic) reactions have been reported in patients on β-lactam antibacterials, including cefuroxime axetil [see Adverse Reactions ( 6.2 )] ."
+        }
+      ],
+      "name": "Cefuroxime axetil",
+      "use": "Early Lyme disease",
+      "watch": "Diarrhea, Jarisch-Herxheimer reaction, vaginitis; serious allergic reactions possible",
+      "standing": "Approved"
+    },
+    {
+      "text": "Doxycycline is an antibiotic commonly used to treat early Lyme disease. It is effective for erythema migrans and early neurologic Lyme disease in ambulatory patients.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The efficacy of oral doxycycline, amoxicillin, and cefuroxime axetil for treating Lyme disease has been established in multiple trials. Ceftriaxone is recommended when parenteral antibiotic therapy is recommended. Multiple trials have shown efficacy for a 10-day course of oral doxycycline for treatment of erythema migrans and for a 14-day course for treatment of early neurologic Lyme disease in ambulatory patients."
+        },
+        {
+          "src": "S24",
+          "quote": "Diarrhea occurred significantly more often in the doxycycline-ceftriaxone group (35%) than in either of the other two groups (P"
+        }
+      ],
+      "name": "Doxycycline",
+      "use": "Early Lyme disease, early neurologic Lyme disease",
+      "watch": "Diarrhea",
+      "standing": "In use"
+    },
+    {
+      "text": "Amoxicillin is an antibiotic used to treat Lyme disease.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The efficacy of oral doxycycline, amoxicillin, and cefuroxime axetil for treating Lyme disease has been established in multiple trials."
+        }
+      ],
+      "name": "Amoxicillin",
+      "use": "Lyme disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ceftriaxone is an intravenous antibiotic used for more severe forms of Lyme disease. It is recommended when parenteral therapy is needed.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Ceftriaxone is recommended when parenteral antibiotic therapy is recommended."
+        },
+        {
+          "src": "S22",
+          "quote": "23 patients with clinically active late Lyme disease were randomly assigned to intravenous treatment with either penicillin or ceftriaxone. Of the 10 treated with penicillin, 5 were judged treatment failures; of the 13 who received ceftriaxone, only 1 did not respond. An additional 31 patients were subsequently treated with ceftriaxone 4 g/day (n = 17) or 2 g/day (n = 14); success rates in both groups were comparable to those in the cohort randomised to ceftriaxone. Patients unresponsive to ceftriaxone were more likely to have received corticosteroid treatment."
+        }
+      ],
+      "name": "Ceftriaxone",
+      "use": "Severe Lyme disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Prolonged antibiotic treatment (longer than 4 weeks) has not been shown to help people with persistent symptoms after Lyme disease treatment. Controlled trials found no benefit over placebo.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "There is no convincing evidence for antibiotic treatment longer than 4 weeks and there is no reliable evidence for survival of borreliae in adequately treated patients."
+        },
+        {
+          "src": "S17",
+          "quote": "In intention-to-treat analyses, there were no significant differences in the outcomes with prolonged antibiotic treatment as compared with placebo. Among the seropositive patients who were treated with antibiotics, there was improvement in the score on the physical-component summary scale of the SF-36, the mental-component summary scale, or both in 37 percent, no change in 29 percent, and worsening in 34 percent; among seropositive patients receiving placebo, there was improvement in 40 percent, no change in 26 percent, and worsening in 34 percent (P=0.96 for the comparison between treatment groups). The results were similar for the seronegative patients. Conclusions There is considerable impairment of health-related quality of life among patients with persistent symptoms despite previous antibiotic treatment for acute Lyme disease. However, in these two trials, treatment with intravenous and oral antibiotics for 90 days did not improve symptoms more than placebo."
+        }
+      ],
+      "name": "Prolonged antibiotics",
+      "use": "Persistent symptoms after treatment",
+      "watch": "No benefit over placebo",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Vaccines for Lyme disease are in development. A previous vaccine was available in the US. New vaccines are being tested in clinical trials.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "A vaccine protecting against LB is currently unavailable in Europe, but a potential vaccine has recently been tested in a Phase I/II trial, and another LB vaccine is being developed for the European market as well. Based on the experiences with a previous Lyme vaccine that was on the American market, with an effectivity between 62% and 85%, it remains to be seen whether a Lyme vaccine will be widely accepted and used, or only cost-effective for high risk groups."
+        },
+        {
+          "src": "S34",
+          "quote": "This clinical study will evaluate the safety, reactogenicity, and immunogenicity of monovalent mRNA-1982, a messenger ribonucleic acid (mRNA) vaccine to prevent Lyme disease in healthy adults aged 18 to 70 years old."
+        }
+      ],
+      "name": "Lyme disease vaccines",
+      "use": "Prevention",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "In a study of people with ongoing symptoms linked to Lyme disease, some took clarithromycin with hydroxychloroquine. Longer antibiotic courses did not improve health-related quality of life more than shorter courses.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "we assigned patients with persistent symptoms attributed to Lyme disease--either related temporally to proven Lyme disease or accompanied by a positive IgG or IgM immunoblot assay for Borrelia burgdorferi--to receive a 12-week oral course of doxycycline, clarithromycin plus hydroxychloroquine, or placebo."
+        },
+        {
+          "src": "S25",
+          "quote": "In patients with persistent symptoms attributed to Lyme disease, longer-term antibiotic treatment did not have additional beneficial effects on health-related quality of life beyond those with shorter-term treatment."
+        }
+      ],
+      "name": "Clarithromycin",
+      "use": "Persistent symptoms attributed to Lyme disease",
+      "watch": "No added benefit over shorter-term treatment in a trial of persistent symptoms",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Lyme disease is not inherited. It is an infection caused by bacteria transmitted by ticks, so it cannot be passed from parent to child through genes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S11",
+          "quote": "Lyme borreliosis is caused by certain genospecies of the Borrelia burgdorferi sensu lato complex, which are transmitted by hard ticks of the genus Ixodes."
+        }
+      ],
+      "q": "Is Lyme disease inherited?"
+    },
+    {
+      "text": "It is not reliably known whether the disease affects the fetus.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Fatal outcome is extremely rare and is due to severe heart involvement; fetal involvement is not reliably ascertained."
+        }
+      ],
+      "q": "What if I am pregnant and have Lyme disease?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Most people with Lyme disease recover uneventfully with appropriate antibiotic treatment. However, some may have persistent symptoms that affect their quality of life.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Treatment is usually with antibiotics for 2 to 4 weeks; most patients recover uneventfully."
+        },
+        {
+          "src": "S17",
+          "quote": "There is considerable impairment of health-related quality of life among patients with persistent symptoms despite previous antibiotic treatment for acute Lyme disease."
+        }
+      ],
+      "title": "Work and school"
+    },
+    {
+      "text": "People with persistent symptoms after Lyme disease treatment may be better helped with other forms of treatment or rehabilitation.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Some of these patients may benefit from (additional) antibiotic treatment, while others may be better helped with other forms of treatment or rehabilitation."
+        }
+      ],
+      "title": "Managing persistent symptoms"
+    },
+    {
+      "text": "It is not reliably known whether the disease affects the fetus.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Fatal outcome is extremely rare and is due to severe heart involvement; fetal involvement is not reliably ascertained."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "People with persistent symptoms after treatment for Lyme disease have considerable impairment in their health-related quality of life.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "There is considerable impairment of health-related quality of life among patients with persistent symptoms despite previous antibiotic treatment for acute Lyme disease."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "People who have had Lyme disease may have more musculoskeletal problems and a higher chance of verbal memory problems than people who have not had the disease.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "Compared with the control group (n = 43), the Lyme group (n = 38; mean duration from disease onset to study evaluation, 6.2 years) had more arthralgias (61% compared with 16%; P Conclusions Persons with a history of Lyme disease have more musculoskeletal impairment and a higher prevalence of verbal memory impairment when compared with those without a history of Lyme disease. Our findings suggest that disseminated Lyme disease may be associated with long-term morbidity."
+        }
+      ],
+      "title": "Getting older"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Are prolonged antibiotics helpful for persistent symptoms after Lyme disease treatment?",
+      "a": {
+        "text": "Some people who still have symptoms after treatment may benefit from extra antibiotics. Others may do better with different treatment or rehabilitation.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "Some of these patients may benefit from (additional) antibiotic treatment, while others may be better helped with other forms of treatment or rehabilitation."
+          }
+        ]
+      },
+      "b": {
+        "text": "Controlled trials have shown that prolonged antibiotics do not improve symptoms more than placebo in people with persistent symptoms after Lyme disease treatment.",
+        "evidence": [
+          {
+            "src": "S17",
+            "quote": "In intention-to-treat analyses, there were no significant differences in the outcomes with prolonged antibiotic treatment as compared with placebo. Among the seropositive patients who were treated with antibiotics, there was improvement in the score on the physical-component summary scale of the SF-36, the mental-component summary scale, or both in 37 percent, no change in 29 percent, and worsening in 34 percent; among seropositive patients receiving placebo, there was improvement in 40 percent, no change in 26 percent, and worsening in 34 percent (P=0.96 for the comparison between treatment groups). The results were similar for the seronegative patients. Conclusions There is considerable impairment of health-related quality of life among patients with persistent symptoms despite previous antibiotic treatment for acute Lyme disease. However, in these two trials, treatment with intravenous and oral antibiotics for 90 days did not improve symptoms more than placebo."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "Could my symptoms be caused by something other than Lyme disease?",
+        "Do I need blood tests to confirm the diagnosis, or can it be diagnosed from the rash alone?",
+        "How soon after a tick bite should I be tested, and could a negative test be a false negative?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Which antibiotic is best for my type of Lyme disease, and for how long?",
+        "What side effects should I watch for during treatment?",
+        "What should I do if my symptoms do not improve after finishing antibiotics?"
+      ]
+    },
+    {
+      "when": "Prevention and follow-up",
+      "qs": [
+        "How can I prevent getting Lyme disease again?",
+        "Do I need to be tested again in the future, or will my antibodies stay positive for a long time?",
+        "What signs should I look for that might mean I need to see a doctor again?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how the bacteria cause the varied symptoms of Lyme disease, despite the low numbers of bacteria in affected tissues.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The mechanisms by which a paucity of organisms (in comparison to many other infectious diseases) can cause varied and in some cases profound inflammation and symptoms remains mysterious but are the subjects of diverse ongoing investigations."
+        }
+      ]
+    },
+    {
+      "text": "It is not known how often co-infections with other tick-borne pathogens cause disease in humans and how they affect the course of Lyme disease.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "How often these infections cause disease or to what extent co-infections affect the course of LB needs further investigation."
+        }
+      ]
+    },
+    {
+      "text": "It is not known whether a laboratory test can reliably distinguish between a past and an active Borrelia infection.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "A laboratory test that is able to adequately differentiate between a past and active Borrelia infection is desired for these patients."
+        }
+      ]
+    },
+    {
+      "text": "It is not known how the different genotypes of Borrelia burgdorferi affect disease severity in humans.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Key areas of uncertainty include: (i) the precise influence of deer abundance on tick abundance, (ii) how tick populations are regulated, (iii) assembly of host communities and tick-feeding patterns across different habitats, (iv) reservoir competence of host species, and (v) pathogenicity for humans of different genotypes of Borrelia burgdorferi"
+        }
+      ]
+    }
+  ]
+}

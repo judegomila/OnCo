@@ -1,0 +1,373 @@
+{
+  "orpha": "83",
+  "slug": "antley-bixler-syndrome",
+  "name": "Antley-Bixler syndrome",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:83",
+      "url": "https://www.orpha.net/en/disease/detail/83",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Adolphs 2011: Antley-Bixler-syndrome--staged management of craniofacial malformations from birth to adolescence--a case report",
+      "url": "https://doi.org/10.1016/j.jcms.2010.10.026",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Boia 2014: Antley-Bixler syndrome: surgical management of ambiguous genitalia - a case report",
+      "url": "https://doi.org/10.1159/000356857",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Xie 2018: [Advance in clinical research on Antley-Bixler syndrome]",
+      "url": "https://doi.org/10.3760/cma.j.issn.1003-9406.2018.02.031",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Singh 2025: Antley-Bixler syndrome: a case report on virtual planning for monobloc distraction osteogenesis and a surgical intervention narrative review",
+      "url": "https://doi.org/10.1016/j.jormas.2025.102382",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Fan 2019: Novel phenotypes and genotypes in Antley-Bixler syndrome caused by cytochrome P450 oxidoreductase deficiency: based on the first cohort of Chinese children",
+      "url": "https://doi.org/10.1186/s13023-019-1283-2",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Antley-Bixler syndrome is a rare condition that affects the development of the skull, face, and bones. It can also cause problems with the body's hormone production and the development of the genitals.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Antley-Bixler syndrome (ABS) is a rare congenital malformation involving multiple craniofacial, musculoskeletal and urogenital malformations."
+      },
+      {
+        "src": "S4",
+        "quote": "Antley-Bixler syndrome (ABS) is a rare childhood disorder affecting skeletal development. Some patients may also have genital anomalies and impaired steroidogenesis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Antley-Bixler syndrome is a rare condition that affects the growth of the skull, face, and skeleton. It is caused by changes in specific genes or by exposure to certain medicines during pregnancy. The condition can be inherited in different ways, including autosomal dominant and autosomal recessive patterns.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        },
+        {
+          "src": "S4",
+          "quote": "The etiology of ABS is complex, which included autosomal dominant form caused by FGFR2 gene mutations, autosomal recessive form caused by POR gene mutations, and high oral dose of fluconazole during pregnancy."
+        }
+      ]
+    },
+    {
+      "text": "The condition is divided into two main genetic types. Type 1 is caused by changes in the FGFR2 gene and does not affect hormone production. Type 2 is caused by changes in the POR gene and is linked to problems with the body's ability to make certain hormones.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "ABS is a heterogeneous disorder; two genetically distinctive forms have been observed: type 1 involves mutations in the FGFR2 gene (10q26) without impairment of steroidogenesis, whereas type 2 involves mutations in the gene encoding cytochrome P450 oxidoreductase (POR), an enzyme which plays a direct role in steroidogenesis."
+        }
+      ]
+    },
+    {
+      "text": "Management of the condition is complex and usually involves a team of specialists. Treatment often requires several steps over time, and the airway can become blocked.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Like in other craniofacial dysostosis syndromes malformation of neuro- and viscerocranium is complex and requires a staged age- and growth-related interdisciplinary management with respect to the individual situation."
+        },
+        {
+          "src": "S4",
+          "quote": "Patients may die from dyspnea due to upper respiratory tract obstruction."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It was first described in 1975 by Antley and Bixler, and since then fewer than 50 cases have been reported in the literature."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Main features",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Posteriorly rotated ears: Very frequent (99-80%). Brachycephaly: Very frequent (99-80%). Delayed cranial suture closure: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Skull and face changes"
+    },
+    {
+      "text": "Genetic causes",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mutations in the fibroblast growth factor receptor 2 (FGFR2) as well as mutations in the cytochrome P450 oxidoreductase (OR) gene have been verified."
+        }
+      ],
+      "value": "FGFR2 or POR genes"
+    },
+    {
+      "text": "Hormone issues",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Type 2 ABS is an autosomal recessive disorder, and it is associated with abnormal genitalia in both sexes due to impaired steroidogenesis."
+        }
+      ],
+      "value": "Impaired steroidogenesis"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Trouble breathing or breathing that sounds like a whistle",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients may die from dyspnea due to upper respiratory tract obstruction."
+        }
+      ],
+      "sign": "Struggling to breathe"
+    }
+  ],
+  "how": [
+    {
+      "text": "This leads to the bones of the skull and face joining together too early or not growing in the right shape.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Complex disturbance of craniofacial growth due to premature synostoses of the cranial base and vault results in a characteristic phenotype."
+        }
+      ]
+    },
+    {
+      "text": "The bones of the arms and legs may also be affected, causing them to be bent or joined together.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinical features include a typical trapezoidal face with craniosynostosis, midface hypoplasia and a flat nose, femoral or humeral bowing, radiohumeral synostosis and multiple joint contractures."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, the body's hormone production is also affected, which can change how the genitals develop.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Type 2 ABS is an autosomal recessive disorder, and it is associated with abnormal genitalia in both sexes due to impaired steroidogenesis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "At birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "At birth"
+    },
+    {
+      "text": "In one report, a girl was followed by a craniofacial team from birth to adolescence.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This case report of a female patient born in 1994 suffering from that rare syndrome describes the interdisciplinary long-term management in one craniofacial centre over 16 years from birth to adolescence."
+        }
+      ],
+      "age": "Childhood to adolescence",
+      "title": "Childhood to adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "Head and face",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Posteriorly rotated ears: Very frequent (99-80%). Brachycephaly: Very frequent (99-80%). Delayed cranial suture closure: Very frequent (99-80%). Anteverted nares: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Head and face",
+      "name": "Head and face"
+    },
+    {
+      "text": "Bones and joints",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal rib morphology: Very frequent (99-80%). Narrow chest: Very frequent (99-80%). Arachnodactyly: Very frequent (99-80%). Joint stiffness: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Bones and joints"
+    },
+    {
+      "text": "Genitals and hormones",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Type 2 ABS is an autosomal recessive disorder, and it is associated with abnormal genitalia in both sexes due to impaired steroidogenesis."
+        }
+      ],
+      "part": "Genitals and hormones",
+      "name": "Genitals and hormones"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors look at the face and bones. They also do a genetic test to check for changes in the genes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Additional urogenital and cardiac malformations can be associated however diagnosis is based on a characteristic craniofacial deformity in association with humeroradial synostosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Genetic testing confirmed the diagnosis of ABS."
+        }
+      ]
+    },
+    {
+      "text": "In one case, the child was seen by many different doctors before the condition was recognized.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Interestingly, despite displaying the typical clinical aspect of POR deficiency, the patient underwent several medical examinations and was seen by a number of different doctors before the suspicion of ABS was raised."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Reported surgical techniques for ABS include fronto-orbital advancement, midfacial advancement, and distraction osteogenesis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Surgical techniques that were reported on included fronto-orbital advancement, midfacial advancement, distraction osteogenesis and others."
+        }
+      ],
+      "name": "Craniofacial surgery",
+      "use": "For craniofacial deformities in ABS",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Steroid replacement therapy is used for people with PORD, and the dose is set for each person.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Steroid replacement therapy for patients with PORD requires individually tailored dosing."
+        }
+      ],
+      "name": "Hormone replacement",
+      "use": "For people with PORD",
+      "watch": "Doses must be adjusted for each person",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can be passed down in different ways. Type 2 ABS is an autosomal recessive disorder.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        },
+        {
+          "src": "S3",
+          "quote": "Type 2 ABS is an autosomal recessive disorder, and it is associated with abnormal genitalia in both sexes due to impaired steroidogenesis."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with this condition need regular care from a team of specialists to manage their face and skull.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Like in other craniofacial dysostosis syndromes malformation of neuro- and viscerocranium is complex and requires a staged age- and growth-related interdisciplinary management with respect to the individual situation."
+        }
+      ],
+      "title": "Ongoing care"
+    },
+    {
+      "text": "For those with hormone issues, managing the condition can involve adjustments to their hormone treatment.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Steroid replacement therapy for patients with PORD requires individually tailored dosing."
+        }
+      ],
+      "title": "Hormone management"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of Antley-Bixler syndrome does my child have?",
+        "What are the main risks we need to watch for?",
+        "Who will be on the team looking after my child?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What is the goal of this operation?",
+        "What are the possible risks and side effects?",
+        "How will my child's breathing be checked after the surgery?"
+      ]
+    },
+    {
+      "when": "For long-term care",
+      "qs": [
+        "How often will we need to see the specialists?",
+        "What should we do if we notice any new problems?",
+        "How can we support my child's emotional well-being?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known how common the condition is in the general population.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

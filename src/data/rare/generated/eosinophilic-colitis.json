@@ -1,0 +1,438 @@
+{
+  "orpha": "402035",
+  "slug": "eosinophilic-colitis",
+  "name": "Eosinophilic colitis",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:402035",
+      "url": "https://www.orpha.net/en/disease/detail/402035",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Alfadda 2011: Eosinophilic colitis: epidemiology, clinical features, and current management",
+      "url": "https://doi.org/10.1177/1756283x10392443",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Impellizzeri 2019: Eosinophilic colitis: A clinical review",
+      "url": "https://doi.org/10.1016/j.dld.2019.04.011",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Díaz 2018: Eosinophilic colitis: Case series and literature review",
+      "url": "https://doi.org/10.1016/j.prp.2017.09.029",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Macaigne 2020: Eosinophilic colitis in adults",
+      "url": "https://doi.org/10.1016/j.clinre.2020.02.019",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Giudici 2020: Eosinophilic colitis: clinical review and 2020 update",
+      "url": "https://doi.org/10.23736/s1121-421x.20.02656-2",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Thirumal 2025: Is Eosinophilic Colitis a Forerunner of Inflammatory Bowel Disease?",
+      "url": "https://doi.org/10.1007/s11894-025-01009-y",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Eosinophilic colitis is a rare inflammatory bowel condition where white blood cells called eosinophils build up in the colon. It causes symptoms like diarrhea and stomach pain, and it can appear in two main age groups: infants and young adults.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "EC is a heterogeneous entity with a bimodal age distribution, presenting with either an acute self-limited bloody diarrhea in otherwise healthy infants or as a more chronic relapsing colitis in young adults."
+      },
+      {
+        "src": "S3",
+        "quote": "Eosinophilic colitis is a rare entity characterized by the presence of a high eosinophilic infiltrate into the colonic wall in symptomatic patients, more often presenting with abdominal pain or diarrhea."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Eosinophilic colitis is a rare condition where eosinophils, a type of white blood cell, build up in the colon. It is considered a diagnosis of exclusion, meaning doctors must rule out other causes of eosinophil buildup, such as infections, medications, or food allergies, before making a diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Eosinophilic colitis is a rare entity characterized by the presence of a high eosinophilic infiltrate into the colonic wall in symptomatic patients, more often presenting with abdominal pain or diarrhea."
+        },
+        {
+          "src": "S3",
+          "quote": "In addition, eosinophilic colitis is a diagnosis of exclusion, once all other causes of colonic eosinophilia (food allergens, infections, drugs, etc.) have been excluded."
+        }
+      ]
+    },
+    {
+      "text": "The condition has a bimodal age distribution, meaning it most commonly affects two distinct age groups: infants and young adults. In infants, it often presents as an acute, self-limiting case of bloody diarrhea that is frequently linked to food allergies. In young adults, it tends to be a more chronic, relapsing form of colitis. The underlying cause in adults is thought to be related to altered hypersensitivity, specifically T lymphocyte-mediated reactions that are not associated with IgE.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "EC is a heterogeneous entity with a bimodal age distribution, presenting with either an acute self-limited bloody diarrhea in otherwise healthy infants or as a more chronic relapsing colitis in young adults."
+        },
+        {
+          "src": "S2",
+          "quote": "The pathophysiology of primary EC appears related to altered hypersensitivity, principally as a food allergy in infants and T lymphocyte-mediated (i.e. non-IgE associated) in young adults."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is challenging because there are no standardized, codified guidelines for diagnostic criteria, particularly regarding the specific number of eosinophils needed to confirm the disease. Diagnosis relies heavily on histopathology, which involves examining tissue samples from the colon under a microscope to identify an excess of eosinophils. Some experts suggest that finding more than 40 eosinophils per high-power field in at least two different parts of the colon could be a useful diagnostic criterion.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "To date the lack of codified guidelines regarding the diagnostic criteria and the eosinophil threshold values for each colonic segment are the main diagnostic challenge for eosinophilic colitis."
+        },
+        {
+          "src": "S7",
+          "quote": "The presence of over 40 Eo per high-power field (×400) in at least two different colonic segments could be suggested as the criterion for the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Treatment options are limited and are primarily based on case reports and small case series, as there are no large, prospective randomized controlled trials. For infants, dietary elimination of the offending food often resolves the condition within days. For adolescents and adults, more aggressive medical management is typically required, including the use of glucocorticoids, anti-histamines, leukotriene receptor antagonists, and newer biologic therapies that target specific immune proteins like interleukin-5 (IL-5) and IgE.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Therapeutic approaches are based on case reports and small case series, as prospective randomized controlled trials are lacking."
+        },
+        {
+          "src": "S2",
+          "quote": "Eosinophilic colitis in infants is a rather benign, frequently food-related entity and dietary elimination of the aggressor often resolves the disorder within days."
+        },
+        {
+          "src": "S2",
+          "quote": "Adolescent or older patients require more aggressive medical management including: glucocorticoids, anti-histamines, leukotriene receptors antagonists as well as novel approaches employing biologics that target interleukin-5 (IL-5) and IgE."
+        }
+      ]
+    },
+    {
+      "text": "Recent research suggests a potential link between eosinophilic colitis and inflammatory bowel disease (IBD). Some evidence indicates that a subset of patients with eosinophilic colitis may progress to develop IBD. Key factors that might predict this progression include a high density of eosinophils on biopsy and a poor response to, or relapse after, standard treatment. This has led experts to recommend that clinicians remain vigilant for signs of IBD in patients with persistent or severe symptoms despite standard therapy.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "However, recent studies suggest that a subset of patients with EoC may progress to develop IBD."
+        },
+        {
+          "src": "S9",
+          "quote": "The key predictive factors include high eosinophilic density on colonic biopsy and poor response or relapse following standard therapy."
+        },
+        {
+          "src": "S9",
+          "quote": "Available current literature suggests that clinicians should be vigilant with persistent or severe symptomatic patients despite standard treatment to evaluate for IBD."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Who it affects",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "EC is a heterogeneous entity with a bimodal age distribution, presenting with either an acute self-limited bloody diarrhea in otherwise healthy infants or as a more chronic relapsing colitis in young adults."
+        }
+      ],
+      "value": "Infants and young adults"
+    },
+    {
+      "text": "Main symptoms",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Eosinophilic colitis is a rare entity characterized by the presence of a high eosinophilic infiltrate into the colonic wall in symptomatic patients, more often presenting with abdominal pain or diarrhea."
+        }
+      ],
+      "value": "Diarrhea and pain"
+    },
+    {
+      "text": "Diagnosis method",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In addition, eosinophilic colitis is a diagnosis of exclusion, once all other causes of colonic eosinophilia (food allergens, infections, drugs, etc.) have been excluded."
+        }
+      ],
+      "value": "Diagnosis of exclusion"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The cause of primary eosinophilic colitis seems linked to changes in how the immune system reacts. In babies, this is mainly a food allergy. In young adults, it is driven by T cells, not IgE antibodies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The pathophysiology of primary EC appears related to altered hypersensitivity, principally as a food allergy in infants and T lymphocyte-mediated (i.e. non-IgE associated) in young adults."
+        }
+      ]
+    },
+    {
+      "text": "Eosinophilic colitis is a rare condition. It is defined by a high number of eosinophils, a type of white blood cell, building up in the wall of the large intestine. Patients with symptoms often have stomach pain or diarrhoea.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Eosinophilic colitis is a rare entity characterized by the presence of a high eosinophilic infiltrate into the colonic wall in symptomatic patients, more often presenting with abdominal pain or diarrhea."
+        }
+      ]
+    },
+    {
+      "text": "Eosinophilic colitis is a rare inflammatory disease. It is part of a group of conditions called eosinophilic gastrointestinal disorders. Doctors diagnose it when they find a primary build-up of eosinophils in the colon wall of a patient who has symptoms.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Eosinophilic colitis (EC) is a rare inflammatory disease included in the chapter of eosinophilic gastrointestinal disorders (EGIDs), diagnosed by the presence of primary eosinophilic infiltrate in the colon wall in symptomatic patients."
+        }
+      ]
+    },
+    {
+      "text": "Symptomatic patients more often present with abdominal pain or diarrhea.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Eosinophilic colitis is a rare entity characterized by the presence of a high eosinophilic infiltrate into the colonic wall in symptomatic patients, more often presenting with abdominal pain or diarrhea."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In infants, the condition presents as an acute self-limited bloody diarrhea in otherwise healthy infants.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "EC is a heterogeneous entity with a bimodal age distribution, presenting with either an acute self-limited bloody diarrhea in otherwise healthy infants or as a more chronic relapsing colitis in young adults."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infants"
+    },
+    {
+      "text": "In young adults, the condition presents as a more chronic relapsing colitis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "EC is a heterogeneous entity with a bimodal age distribution, presenting with either an acute self-limited bloody diarrhea in otherwise healthy infants or as a more chronic relapsing colitis in young adults."
+        }
+      ],
+      "age": "Young adulthood",
+      "title": "Young adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "The colon is the main part of the body affected. Eosinophils build up in the colon wall. This is associated with symptoms like diarrhea, abdominal pain, and sometimes rectal bleeding.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Eosinophilic colitis is a rare entity characterized by the presence of a high eosinophilic infiltrate into the colonic wall in symptomatic patients, more often presenting with abdominal pain or diarrhea."
+        },
+        {
+          "src": "S5",
+          "quote": "Most patients consulted with diarrhea (86%) and 3 patients also suffered from rectal bleeding."
+        }
+      ],
+      "part": "Colon",
+      "name": "Colon"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made by examining tissue samples from the colon under a microscope (histopathology) to find an excess of eosinophils. Because there are no standardized criteria, doctors must also rule out other causes of eosinophil buildup, such as infections, medications, or food allergies, which makes it a diagnosis of exclusion.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In addition, eosinophilic colitis is a diagnosis of exclusion, once all other causes of colonic eosinophilia (food allergens, infections, drugs, etc.) have been excluded."
+        },
+        {
+          "src": "S2",
+          "quote": "Although standardized criteria are not yet established, the diagnosis of EC depends on histopathology that identifies an excess of eosinophils."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Inflammatory bowel disease (IBD) is another condition it can be mistaken for. Some evidence suggests that a subset of patients with eosinophilic colitis may actually progress to develop IBD, so clinicians are advised to be vigilant for this possibility, especially if symptoms persist despite standard treatment.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "However, recent studies suggest that a subset of patients with EoC may progress to develop IBD."
+        },
+        {
+          "src": "S9",
+          "quote": "Available current literature suggests that clinicians should be vigilant with persistent or severe symptomatic patients despite standard treatment to evaluate for IBD."
+        }
+      ],
+      "name": "Inflammatory bowel disease"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "For infants, removing the food that is causing the reaction from the diet often resolves the condition within days.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Eosinophilic colitis in infants is a rather benign, frequently food-related entity and dietary elimination of the aggressor often resolves the disorder within days."
+        }
+      ],
+      "name": "Dietary elimination",
+      "use": "Infants",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Glucocorticoids are part of the more aggressive medical management required for adolescents and adults.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Adolescent or older patients require more aggressive medical management including: glucocorticoids, anti-histamines, leukotriene receptors antagonists as well as novel approaches employing biologics that target interleukin-5 (IL-5) and IgE."
+        }
+      ],
+      "name": "Glucocorticoids",
+      "use": "Adolescents and adults",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Anti-histamines are used as part of the medical management for adolescents and adults.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Adolescent or older patients require more aggressive medical management including: glucocorticoids, anti-histamines, leukotriene receptors antagonists as well as novel approaches employing biologics that target interleukin-5 (IL-5) and IgE."
+        }
+      ],
+      "name": "Anti-histamines",
+      "use": "Adolescents and adults",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Leukotriene receptor antagonists are used as part of the medical management for adolescents and adults.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Adolescent or older patients require more aggressive medical management including: glucocorticoids, anti-histamines, leukotriene receptors antagonists as well as novel approaches employing biologics that target interleukin-5 (IL-5) and IgE."
+        }
+      ],
+      "name": "Leukotriene receptor antagonists",
+      "use": "Adolescents and adults",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "The potential efficacy of budesonide has been demonstrated in the vast majority of cases studied.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "There is no consensus on the treatment of EoC, but the potential efficacy of corticosteroids and budesonide has been demonstrated in the vast majority of cases studied."
+        }
+      ],
+      "name": "Budesonide",
+      "use": "Adults",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Orphanet lists the inheritance as not applicable.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "For infants, the condition is often a benign, food-related entity that can be resolved with dietary changes. For young adults, the condition is more chronic and relapsing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Eosinophilic colitis in infants is a rather benign, frequently food-related entity and dietary elimination of the aggressor often resolves the disorder within days."
+        },
+        {
+          "src": "S2",
+          "quote": "EC is a heterogeneous entity with a bimodal age distribution, presenting with either an acute self-limited bloody diarrhea in otherwise healthy infants or as a more chronic relapsing colitis in young adults."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What other causes of eosinophil buildup have been ruled out?",
+        "How many eosinophils were found in the biopsy, and what does that number mean?",
+        "What is the plan for monitoring the condition over time?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the goals of the proposed treatment?",
+        "What are the potential side effects of the medications being considered?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "Long-term outlook",
+      "qs": [
+        "What is the risk of this condition progressing to inflammatory bowel disease?",
+        "What are the signs that the condition is flaring up?",
+        "Are there any lifestyle or dietary changes that can help manage symptoms?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause and pathogenesis of eosinophilic colitis are unknown.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "EC etiology and pathogenesis is unknown."
+        }
+      ]
+    },
+    {
+      "text": "There is a lack of codified guidelines regarding diagnostic criteria, especially the specific number of eosinophils needed to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "To date the lack of codified guidelines regarding the diagnostic criteria and the eosinophil threshold values for each colonic segment are the main diagnostic challenge for eosinophilic colitis."
+        }
+      ]
+    },
+    {
+      "text": "The natural history of eosinophilic colitis is not well understood, and there is a lack of longitudinal data to make firm conclusions about its progression.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The lack of standardized diagnostic criteria and limited longitudinal data hinder firm conclusions and warrant future prospective multicenter studies."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,464 @@
+{
+  "orpha": "85162",
+  "slug": "facial-onset-sensory-and-motor-neuronopathy",
+  "name": "Facial onset sensory and motor neuronopathy",
+  "synonyms": [
+    "FOSMN syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:85162",
+      "url": "https://www.orpha.net/en/disease/detail/85162",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Zheng 2016: Facial onset sensory and motor neuronopathy",
+      "url": "https://doi.org/10.1007/s10072-016-2686-7",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "de 2021: Facial Onset Sensory and Motor Neuronopathy: New Cases, Cognitive Changes, and Pathophysiology",
+      "url": "https://doi.org/10.1212/cpj.0000000000000834",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Hu 2023: Facial onset sensory and motor neuronopathy (FOSMN syndrome): Cases series and systematic review",
+      "url": "https://doi.org/10.1007/s10072-023-06703-1",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Facial onset sensory and motor neuronopathy (FOSMN) is a rare condition that gets worse slowly. It affects the nerves that control movement. It begins with strange feelings in the face. These feelings may move to the scalp, neck, upper body, and limbs. Later, the nerves that control muscles may be damaged.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Facial onset sensory and motor neuronopathy (FOSMN) is a recently defined slowly progressive motor neuron disorder. It is characterized by facial onset sensory abnormalities which may spread to the scalp, neck, upper trunk and extremities, followed by lower motor neuron deficits."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Following the initial sensory symptoms, lower motor neuron deficits develop, often concurrently or later. These include bulbar symptoms like difficulty speaking (dysarthria) and swallowing (dysphagia), muscle weakness, cramps, and twitching (fasciculations). The spread of motor weakness follows the same cranial-to-caudal pattern as the sensory loss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Lower motor neuron features present later or concurrently with the sensory deficits. These include dysphagia, dysarthria, fasciculations, muscle weakness, and muscle atrophy, along the same rostral-caudal direction."
+        },
+        {
+          "src": "S2",
+          "quote": "Bulbar symptoms, such as dysarthria and dysphagia, muscle weakness, cramps and fasciculations, can present later in the course of the disease."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause of FOSMN is unknown, but evidence suggests it is a neurodegenerative disorder, likely a TDP-43 proteinopathy within the amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD) spectrum. There is no consistent evidence for an autoimmune cause. Autopsy findings in several cases have revealed TDP-43 pathology.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although not conclusive, the balance of evidence suggests that FOSMN is most likely to be a TDP-43 proteinopathy within the amyotrophic lateral sclerosis-FTD spectrum."
+        },
+        {
+          "src": "S3",
+          "quote": "Despite reports of autoantibodies, there is no consistent evidence to suggest an autoimmune pathogenesis. Four of 6 autopsies had TAR DNA-binding protein (TDP) 43 pathology."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is currently based on expert opinion, as there are no formal diagnostic criteria or definitive tests. Key diagnostic features include a history of facial sensory onset followed by weakness and cranial-caudal spread. Cognitive and behavioral changes, such as those seen in frontotemporal dementia, have been reported in a subset of patients during follow-up.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At present, there is no diagnostic test that can definitively confirm FOSMN nor are there existing diagnostic criteria. The diagnosis is based on expert opinion and relies predominantly on a history of facial onset sensory symptoms, followed by facial weakness and a subsequent cranial-caudal spread of symptoms."
+        },
+        {
+          "src": "S3",
+          "quote": "During follow-up, cognitive and behavioral changes became apparent in 8 patients, suggesting that changes within the spectrum of frontotemporal dementia (FTD) are a part of the natural history of FOSMN."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 per 1,000,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The mean age at onset is approximately 55 years (range 7–78 years)."
+        }
+      ],
+      "value": "Mean 55 years"
+    },
+    {
+      "text": "Documented cases",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FOSMN is a rare neurologic syndrome, with a total of 100 documented patients worldwide to date."
+        }
+      ],
+      "value": "100 patients"
+    },
+    {
+      "text": "Bulbar symptoms",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ninety-seven percent of the patients developed bulbar symptoms."
+        }
+      ],
+      "value": "97% of patients"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition begins with sensory symptoms in the face, typically causing numbness or tingling in the area supplied by the trigeminal nerve.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It has a characteristic phenotype with paresthesia and numbness arising within the trigeminal nerve distribution"
+        }
+      ]
+    },
+    {
+      "text": "Over time, the sensory symptoms slowly spread downwards from the face to the scalp, neck, and upper trunk.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "which slowly spreads to the scalp and thereafter descends to the neck, upper trunk, upper extremities, and in some cases to the lower extremities."
+        }
+      ]
+    },
+    {
+      "text": "Lower motor neuron damage appears later or at the same time as the sensory symptoms, leading to muscle weakness, wasting, and twitching along the same rostral-caudal direction.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Lower motor neuron features present later or concurrently with the sensory deficits. These include dysphagia, dysarthria, fasciculations, muscle weakness, and muscle atrophy, along the same rostral-caudal direction."
+        }
+      ]
+    },
+    {
+      "text": "As the disease progresses, it can affect the muscles used for speaking and swallowing, leading to bulbar symptoms, and respiratory muscle weakness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is followed by motor weakness spreading along the same craniocaudal distribution, progressing to bulbar symptoms, weakness of the extremities, and respiratory motor impairment."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset is typically in adulthood, with a mean age of around 55 years, though cases have been reported in children and the elderly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The mean age at onset is approximately 55 years (range 7–78 years)."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult, Elderly."
+        }
+      ],
+      "age": "Adult",
+      "title": "Typical onset"
+    },
+    {
+      "text": "Sensory symptoms in the face are usually the first sign, followed by weakness in the neck and arms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Typically, FOSMN present with slowly evolving numbness of the face followed by neck and arm weakness."
+        }
+      ],
+      "age": "Early course",
+      "title": "Sensory onset"
+    },
+    {
+      "text": "Muscle weakness and bulbar symptoms, such as difficulty swallowing, can develop later in the disease course.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bulbar symptoms, such as dysarthria and dysphagia, muscle weakness, cramps and fasciculations, can present later in the course of the disease."
+        }
+      ],
+      "age": "Later course",
+      "title": "Motor involvement"
+    }
+  ],
+  "body": [
+    {
+      "text": "Numbness, tingling, and muscle weakness and wasting of the facial muscles. Difficulty speaking (dysarthria) and swallowing (dysphagia) are common.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It has a characteristic phenotype with paresthesia and numbness arising within the trigeminal nerve distribution"
+        },
+        {
+          "src": "S3",
+          "quote": "resulting in bulbar symptoms (dysarthria and dysphagia), fasciculations, atrophy, and weakness of the involved muscles."
+        }
+      ],
+      "part": "Face",
+      "name": "Facial and bulbar involvement"
+    },
+    {
+      "text": "Sensory loss spreads downwards from the face to the neck, shoulders, and upper limbs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most cases developed progressive sensory deficits, starting in the trigeminal nerve distribution and slowly spreading to the scalp, neck, shoulders, upper extremities, and in a few cases to the lower extremities."
+        }
+      ],
+      "part": "Neck and arms",
+      "name": "Upper body spread"
+    },
+    {
+      "text": "In some cases, the sensory symptoms can spread to the lower extremities.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "and in some cases to the lower extremities."
+        }
+      ],
+      "part": "Legs",
+      "name": "Lower body spread"
+    },
+    {
+      "text": "Some patients develop cognitive and behavioral changes, such as those seen in frontotemporal dementia, during long-term follow-up.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "During follow-up, cognitive and behavioral changes became apparent in 8 patients, suggesting that changes within the spectrum of frontotemporal dementia (FTD) are a part of the natural history of FOSMN."
+        }
+      ],
+      "part": "Brain",
+      "name": "Cognitive changes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "No single test can confirm FOSMN. A specialist makes the diagnosis by looking at the pattern of symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At present, there is no diagnostic test that can definitively confirm FOSMN nor are there existing diagnostic criteria. The diagnosis is based on expert opinion and relies predominantly on a history of facial onset sensory symptoms, followed by facial weakness and a subsequent cranial-caudal spread of symptoms."
+        }
+      ]
+    },
+    {
+      "text": "Abnormal blink reflexes are a key feature, present in almost all cases. Electromyography (EMG) shows signs of nerve damage in a pattern that matches the symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Blink reflexes are abnormal in all cases but 2 cases, varying from unilateral to bilateral delayed or absent R1 and/or R2 responses. Needle electromyography showed signs of denervation and/or reinnervation in all patients, spreading in a cranial-caudal distribution."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests and spinal fluid are usually normal. MRI scans may show some changes, such as midcervical cord atrophy, but these do not explain the symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Laboratory investigations are generally unremarkable. Mildly elevated CK levels may be found, but never exceeding >5 × upper limit normal. CSF is also normal. MRI studies in patients with FOSMN do not explain the symptoms, although mild to moderate midcervical cord atrophy has been reported in several cases"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "FOSMN can be mistaken for ALS, especially when weakness in the face, throat, or tongue is the main feature. FOSMN is thought to be an atypical form of ALS.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In cases in which bulbar weakness is progressive or the predominant feature, ALS (and ALS mimics) needs to be considered, particularly because it has been suggested that FOSMN is an atypical form of ALS."
+        }
+      ],
+      "name": "Amyotrophic lateral sclerosis (ALS)"
+    },
+    {
+      "text": "If a patient only has sensory symptoms in the face, this condition is a main alternative diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In patients with isolated sensory signs, idiopathic trigeminal neuropathy or a central lesion is the main alternative."
+        }
+      ],
+      "name": "Idiopathic trigeminal neuropathy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A feeding tube (gastrostomy) may be needed if swallowing becomes difficult and leads to severe weight loss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Weight loss resulting from dysphagia in FOSMN may be severe, and in 34 cases, gastrostomy was indicated."
+        }
+      ],
+      "name": "Gastrostomy",
+      "use": "To provide nutrition when swallowing is difficult",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The way FOSMN is inherited is unknown. No families with more than one person having FOSMN have been reported.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S3",
+          "quote": "To date, no cases with a positive family history of FOSMN are reported."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Swallowing difficulties can lead to severe weight loss, which may require a feeding tube.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Weight loss resulting from dysphagia in FOSMN may be severe, and in 34 cases, gastrostomy was indicated."
+        }
+      ],
+      "title": "Nutrition and swallowing"
+    },
+    {
+      "text": "Some patients may develop changes in behavior or thinking.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "During follow-up, cognitive and behavioral changes became apparent in 8 patients, suggesting that changes within the spectrum of frontotemporal dementia (FTD) are a part of the natural history of FOSMN."
+        }
+      ],
+      "title": "Cognitive and behavioral changes"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is FOSMN an autoimmune or neurodegenerative disease?",
+      "a": {
+        "text": "Some evidence points to an autoimmune cause, as autoantibodies have been found in some patients and partial responses to immunotherapy have been reported.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "An autoimmune origin is supported by the fact that autoantibodies were present in 14 patients with FOSMN."
+          },
+          {
+            "src": "S3",
+            "quote": "Immune-modulating therapy is often initiated in FOSMN, and (partial) response has been reported, which would also support an autoimmune etiology."
+          }
+        ]
+      },
+      "b": {
+        "text": "The evidence points to FOSMN being a neurodegenerative disease. This is supported by TDP-43 protein changes found at autopsy.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Although not conclusive, the balance of evidence suggests that FOSMN is most likely to be a TDP-43 proteinopathy within the amyotrophic lateral sclerosis-FTD spectrum."
+          },
+          {
+            "src": "S3",
+            "quote": "Perhaps most convincing is that the autopsies of 4 FOSMN cases revealed intraneuronal TDP-43 inclusions, which is the pathologic hallmark of ALS and FTD."
+          }
+        ]
+      }
+    },
+    {
+      "q": "How common is FOSMN?",
+      "a": {
+        "text": "A review identified a total of 100 documented patients worldwide.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "FOSMN is a rare neurologic syndrome, with a total of 100 documented patients worldwide to date."
+          }
+        ]
+      },
+      "b": {
+        "text": "A review identified a total of 71 cases.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "We identified a total of 71 cases, including 4 cases from our database and 67 ones from online searching."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What other conditions have been ruled out to confirm this diagnosis?",
+        "What tests, like blink reflex or EMG, support the diagnosis of FOSMN?",
+        "How often should we be seen for follow-up appointments?"
+      ]
+    },
+    {
+      "when": "Managing symptoms",
+      "qs": [
+        "What can we do to help with swallowing difficulties and prevent weight loss?",
+        "When would a feeding tube or breathing support be considered?",
+        "Should we be screened for changes in memory or behavior?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What is the expected course of the disease for my specific case?",
+        "Are there any clinical trials or new treatments we should know about?",
+        "How can we get support for the emotional and practical challenges of this diagnosis?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of FOSMN is unknown. It is not yet clear whether it is an autoimmune or a neurodegenerative disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The main hypotheses are that FOSMN is either a neurodegenerative or an autoimmune disorder."
+        }
+      ]
+    },
+    {
+      "text": "There are no formal diagnostic criteria for FOSMN, and it is not certain that all documented patients truly have the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Because there are no formal diagnostic criteria, we cannot be sure that all documented patients indeed have FOSMN."
+        }
+      ]
+    },
+    {
+      "text": "The frequency of cognitive and behavioral changes in FOSMN is not known, as data is missing for a large number of patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There are no available data on cognition and behavioral changes in the remaining 89 cases; therefore, we are unable to provide an estimate of the frequency of these changes in FOSMN."
+        }
+      ]
+    }
+  ]
+}

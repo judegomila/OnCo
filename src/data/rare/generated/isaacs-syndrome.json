@@ -1,0 +1,468 @@
+{
+  "orpha": "84142",
+  "slug": "isaacs-syndrome",
+  "name": "Isaacs syndrome",
+  "synonyms": [
+    "Continuous muscle fiber activity syndrome",
+    "Isaacs-Mertens syndrome",
+    "Quantal squander syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:84142",
+      "url": "https://www.orpha.net/en/disease/detail/84142",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Morgan 1997: Peripartum management of a patient with Isaacs' syndrome",
+      "url": "https://doi.org/10.1007/bf03013340",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Shanahan 2017: Osteopathic Manipulative Treatment in the Management of Isaacs Syndrome",
+      "url": "https://doi.org/10.7556/jaoa.2017.035",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Tani 2024: Oral management for a patient with trismus accompanied by Isaacs' syndrome: a case report",
+      "url": "https://doi.org/10.1186/s12903-024-04485-2",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Lertnawapan 2017: Isaacs' syndrome in a patient with dermatomyositis: case report and review of the literature",
+      "url": "https://doi.org/10.1111/1756-185x.12881",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Arimura 2026: Movement disorders with autoimmune neuromuscular origin: an overview of Isaacs' syndrome, stiff person syndrome, immune-mediated rippling muscle disease",
+      "url": "https://doi.org/10.1007/s00702-026-03220-1",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Lide 2014: Isaacs' syndrome in pregnancy",
+      "url": "https://doi.org/10.1136/bcr-2014-206704",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Isaacs syndrome is a rare condition where nerves that control muscles become overactive, causing muscles to twitch, cramp, and stay stiff. It can affect people of any age and is very uncommon, with fewer than one in a million people affected worldwide.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "isaacs syndrome. orpha:84142. also called: continuous muscle fiber activity syndrome; isaacs-mertens syndrome; quantal squander syndrome. age of onset: all ages. inheritance: not applicable. how common: cases/families, worldwide: &lt;1 / 1 000 000."
+      },
+      {
+        "src": "S7",
+        "quote": "Isaacs' syndrome is a rare neuromuscular disorder of continuous muscle fibre activity resulting from peripheral nerve hyperexcitability. Symptoms commonly include myokymia (muscle twitching at rest), pseudomyotonia (delayed muscle relaxation), muscle cramps and stiffness."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Isaacs syndrome is a rare neuromuscular disorder characterised by continuous muscle fibre activity due to peripheral nerve hyperexcitability. The condition is extremely rare, with fewer than one in a million people affected worldwide, and can present at any age. It is often associated with autoimmunity, paraneoplastic disorders, genetic predisposition, or toxin exposure, though there is no known cure.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Isaacs’ syndrome is an autoimmune disorder characterized by spontaneous and/or continuous muscle fiber activity that results from peripheral nerve hyperexcitability (PNH)."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S3",
+          "quote": "Pathogenesis includes autoimmunity, paraneoplastic disorders, genetic predisposition, or toxin exposure. There is no known cure for Isaacs syndrome."
+        }
+      ]
+    },
+    {
+      "text": "The condition is caused by dysfunction of voltage-gated potassium channels, leading to abnormal nerve signalling at the neuromuscular junction. This results in muscles that do not relax properly after contraction, a phenomenon known as pseudomyotonia. The overactive nerves cause muscles to twitch continuously, leading to the characteristic symptoms of cramping and visible muscle rippling.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ultimately he developed typical symptoms of Isaacs' syndrome which is an autoimmune channelopathy from voltage gated potassium channel antibody (anti-VGKC) leading to dysfunction of axonal discharge at neuromuscular junctions."
+        },
+        {
+          "src": "S4",
+          "quote": "Isaacs’ syndrome is an autoimmune disorder characterized by spontaneous and/or continuous muscle fiber activity that results from peripheral nerve hyperexcitability (PNH). Clinical symptoms include muscle cramps, fasciculations, myokymia (i.e., undulating movements of the skin surface), and pseudomyotonia (i.e., delayed relaxation after contraction)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis typically involves electromyography (EMG), which shows myokymic discharges in 30-79% of cases. Blood tests may detect anti-CASPR2 antibodies, also found in 30-79% of patients. Movement disorders associated with neuromuscular diseases are often underrecognized.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: EMG: myokymic discharges: Frequent (79-30%). Anti-CASPR2: Frequent (79-30%)."
+        },
+        {
+          "src": "S6",
+          "quote": "Movement disorders associated with neuromuscular diseases are often underrecognized, yet they represent a distinct clinical entity."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is primarily symptomatic, with immune therapy often required and potentially beneficial. Plasmapheresis has shown particular promise, with many investigators noting a response to this treatment. Anticonvulsants, immunosuppressive therapy, and plasma exchange are commonly used.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Initial treatment is symptomatic; however, immune therapy is often required and can be beneficial. In particular, many investigators have noted a response to plasmapheresis treatment."
+        },
+        {
+          "src": "S7",
+          "quote": "Treatment commonly includes anticonvulsants, immunosuppressive therapy and plasma exchange."
+        }
+      ]
+    },
+    {
+      "text": "The condition can affect multiple body systems, including the muscles, nervous system, and potentially the mouth and jaw. Some patients experience trismus (limited mouth opening), excessive sweating, weight loss, and abnormal brain wave patterns. Close collaboration between neurologists and other specialists, such as dentists, is important for comprehensive management.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This case report underscores the importance of close collaboration between neurologists and dentists who encounter similar cases while furnishing valuable insights to inform dental treatment planning."
+        },
+        {
+          "src": "S1",
+          "quote": "Hyperhidrosis: Frequent (79-30%). Weight loss: Frequent (79-30%). EEG abnormality: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Fewer than 1 in 1,000,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "All ages"
+    },
+    {
+      "text": "Key diagnostic finding",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: EMG: myokymic discharges: Frequent (79-30%)."
+        }
+      ],
+      "value": "Myokymic discharges on EMG"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition begins with dysfunction of voltage-gated potassium channels in the nerves that control muscles.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ultimately he developed typical symptoms of Isaacs' syndrome which is an autoimmune channelopathy from voltage gated potassium channel antibody (anti-VGKC) leading to dysfunction of axonal discharge at neuromuscular junctions."
+        }
+      ]
+    },
+    {
+      "text": "Peripheral nerve hyperexcitability causes the peripheral nerves to become overactive, leading to spontaneous and continuous muscle fibre activity.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Isaacs’ syndrome is an autoimmune disorder characterized by spontaneous and/or continuous muscle fiber activity that results from peripheral nerve hyperexcitability (PNH)."
+        }
+      ]
+    },
+    {
+      "text": "Common symptoms include muscle twitching at rest, delayed muscle relaxation, muscle cramps and stiffness.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Symptoms commonly include myokymia (muscle twitching at rest), pseudomyotonia (delayed muscle relaxation), muscle cramps and stiffness."
+        }
+      ]
+    },
+    {
+      "text": "Over time, this leads to the characteristic symptoms of muscle stiffness, cramping, visible muscle rippling, and excessive sweating.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Isaacs syndrome is a rare neuromuscular disorder characterized by chronic muscle stiffness, cramping, fasciculations, myokymia, and hyperhidrosis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can present at any age, from childhood to old age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition primarily affects muscles, causing stiffness, cramping, twitching, and visible rippling. Calf muscles may become enlarged.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Isaacs syndrome is a rare neuromuscular disorder characterized by chronic muscle stiffness, cramping, fasciculations, myokymia, and hyperhidrosis."
+        },
+        {
+          "src": "S1",
+          "quote": "Calf muscle hypertrophy: Frequent (79-30%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "The peripheral nerves become hyperexcitable, sending continuous signals to muscles. Brain wave patterns may also be abnormal.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Isaacs’ syndrome is an autoimmune disorder characterized by spontaneous and/or continuous muscle fiber activity that results from peripheral nerve hyperexcitability (PNH)."
+        },
+        {
+          "src": "S1",
+          "quote": "EEG abnormality: Frequent (79-30%)."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nervous system"
+    },
+    {
+      "text": "One person with Isaacs' syndrome had jaw tightness. They also had swelling and pain in the gum around their right lower first molar.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A patient with trismus due to Isaacs' syndrome experienced swelling and pain in the gingiva surrounding his right lower first molar."
+        }
+      ],
+      "part": "Mouth and jaw",
+      "name": "Mouth and jaw"
+    },
+    {
+      "text": "Excessive sweating is a common symptom, affecting 30-79% of people with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hyperhidrosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Sweat glands",
+      "name": "Sweat glands"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Electromyography (EMG) shows myokymic discharges in 30-79% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: EMG: myokymic discharges: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Movement disorders associated with neuromuscular diseases are often underrecognized. Some patients are initially given a provisional diagnosis before confirmation.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Movement disorders associated with neuromuscular diseases are often underrecognized, yet they represent a distinct clinical entity."
+        },
+        {
+          "src": "S4",
+          "quote": "As these symptoms gradually worsened, he underwent various tests at the neurology department, resulting in a provisional diagnosis of Isaacs’ syndrome."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Many investigators have noted a response to plasmapheresis treatment. In one case, it improved mouth opening for 8-12 weeks, though the effect was temporary.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Initial treatment is symptomatic; however, immune therapy is often required and can be beneficial. In particular, many investigators have noted a response to plasmapheresis treatment."
+        },
+        {
+          "src": "S4",
+          "quote": "Plasmapheresis therapy transiently reduced trismus, rendering dental interventions feasible, albeit temporarily."
+        },
+        {
+          "src": "S4",
+          "quote": "Plasma exchange was conducted for approximately 6 weeks, following which the patient could maintain a mouth opening distance of approximately 35 mm for 8–12 weeks."
+        }
+      ],
+      "name": "Plasmapheresis",
+      "use": "To improve symptoms such as muscle stiffness and limited mouth opening",
+      "watch": "The effect is temporary.",
+      "standing": "In use"
+    },
+    {
+      "text": "Anticonvulsants are commonly used in treatment. In pregnancy, newer drugs such as lamotrigine may be preferred due to concerns about the safety of older anticonvulsants.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Treatment commonly includes anticonvulsants, immunosuppressive therapy and plasma exchange."
+        },
+        {
+          "src": "S7",
+          "quote": "Anticonvulsant may have to be used in pregnancy, and given the potential teratogenicity with several of these agents; preference should be given to newer drugs such as lamotrigine."
+        }
+      ],
+      "name": "Anticonvulsants",
+      "use": "To manage symptoms",
+      "watch": "Some anticonvulsants may be harmful to a developing baby, so newer drugs may be preferred in pregnancy.",
+      "standing": "In use"
+    },
+    {
+      "text": "Immunosuppressive therapy is often required and can be beneficial in managing the autoimmune nature of the condition. This may include medications such as steroids or azathioprine, though some patients may experience allergic reactions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Initial treatment is symptomatic; however, immune therapy is often required and can be beneficial."
+        },
+        {
+          "src": "S4",
+          "quote": "At the start of treatment, pharmacological interventions, for example, the administration of steroids and azathioprine or gabapentin, were attempted to alleviate symptoms; however, these were discontinued because of allergic reactions."
+        }
+      ],
+      "name": "Immunosuppressive therapy",
+      "use": "To reduce the immune response causing the condition",
+      "watch": "Some patients may experience allergic reactions to these medications.",
+      "standing": "In use"
+    },
+    {
+      "text": "Pregabalin, baclofen, gabapentin, and loxoprofen have been used for symptomatic management of myokymia, neuromyotonia, and related pain. Japanese traditional herbal medicine Shakuyaku-kanzo-to has also been used for these symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Neurologists utilized pregabalin, baclofen, gabapentin, shakuyaku-kanzo-to, and loxoprofen for symptomatic management of myokymia, neuromyotonia, and related pain."
+        }
+      ],
+      "name": "Symptomatic medications",
+      "use": "To manage myokymia, neuromyotonia, and related pain",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition may be inherited or acquired. Given the autosomal dominant inheritance pattern mentioned in one source, genetic counselling is recommended for pregnant women with the condition.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It is caused by voltage-gated potassium channel dysfunction and may be inherited or acquired. Treatment commonly includes anticonvulsants, immunosuppressive therapy and plasma exchange. To date only two cases of Isaacs' syndrome in pregnancy have been reported. We present a case of maternal Isaacs' along with a review of the literature. There are few reports of Isaacs' syndrome in pregnancy, but all are associated with favourable outcomes. Given the autosomal dominant inheritance pattern, genetic counselling of the gravida is recommended."
+        }
+      ],
+      "q": "Inheritance"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnant women may need to take anti-seizure medicines. Some of these drugs can cause birth defects. Doctors should usually choose newer options, like lamotrigine.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "There are few reports of Isaacs' syndrome in pregnancy, but all are associated with favourable outcomes."
+        },
+        {
+          "src": "S2",
+          "quote": "Isaacs' syndrome is an extremely rare peripheral motor neuron disorder. This patient was successfully managed with epidural analgesia for labour and delivered a healthy child with no congenital anomalies."
+        },
+        {
+          "src": "S7",
+          "quote": "Anticonvulsant may have to be used in pregnancy, and given the potential teratogenicity with several of these agents; preference should be given to newer drugs such as lamotrigine."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "In one case, a patient with Isaacs syndrome experienced limited mouth opening, which made dental treatment challenging. Close collaboration between neurologists and dentists is important, and dental treatment may need to be timed with periods when mouth opening improves, such as after plasmapheresis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This case report underscores the importance of close collaboration between neurologists and dentists who encounter similar cases while furnishing valuable insights to inform dental treatment planning."
+        },
+        {
+          "src": "S4",
+          "quote": "Plasmapheresis therapy transiently reduced trismus, rendering dental interventions feasible, albeit temporarily."
+        }
+      ],
+      "title": "Dental care"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests do I need to confirm the diagnosis?",
+        "Could my symptoms be caused by another condition?",
+        "How often should I have follow-up tests?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the benefits and risks of the treatments being offered?",
+        "How long will the effects of plasmapheresis last?",
+        "Are there any treatments that are not suitable for me?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "How can I manage my symptoms at home?",
+        "What should I do if my symptoms get worse?",
+        "How can I prepare for dental or medical procedures?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is no known cure for Isaacs syndrome. The pathogenesis includes autoimmunity, paraneoplastic disorders, genetic predisposition, or toxin exposure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There is no known cure for Isaacs syndrome."
+        },
+        {
+          "src": "S3",
+          "quote": "Pathogenesis includes autoimmunity, paraneoplastic disorders, genetic predisposition, or toxin exposure."
+        }
+      ]
+    },
+    {
+      "text": "Orphanet said we do not know how common Isaacs’ syndrome is. By 2013, about 100 to 200 cases had been reported in 41 countries.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Orphanet reported that although the prevalence of Isaacs’ syndrome remains unknown, there were approximately 100–200 reported cases across 41 countries by 2013."
+        }
+      ]
+    }
+  ]
+}

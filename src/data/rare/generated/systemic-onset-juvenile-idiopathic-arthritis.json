@@ -1,0 +1,840 @@
+{
+  "orpha": "85414",
+  "slug": "systemic-onset-juvenile-idiopathic-arthritis",
+  "name": "Systemic-onset juvenile idiopathic arthritis",
+  "synonyms": [
+    "Still disease",
+    "Systemic-onset JIA"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:85414",
+      "url": "https://www.orpha.net/en/disease/detail/85414",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Néel 2018: Diagnostic and management of life-threatening Adult-Onset Still Disease: a French nationwide multicenter study and systematic literature review",
+      "url": "https://doi.org/10.1186/s13054-018-2012-2",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Wang 2019: Population pharmacokinetics of tacrolimus in pediatric patients with systemic-onset juvenile idiopathic arthritis: Initial dosage recommendations",
+      "url": "https://doi.org/10.3892/etm.2019.8129",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Mertz 2026: Reported Clinical Practice in Still Disease in France in 2024: A Descriptive Analysis and Comparison With Current Different National Guidelines",
+      "url": "https://doi.org/10.1097/rhu.0000000000002402",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Cimaz 2016: Systemic-onset juvenile idiopathic arthritis",
+      "url": "https://doi.org/10.1016/j.autrev.2016.07.004",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Ambler 2022: Refractory systemic onset juvenile idiopathic arthritis: current challenges and future perspectives",
+      "url": "https://doi.org/10.1080/07853890.2022.2095431",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Tsuboi 2022: Activation mechanisms of monocytes/macrophages in adult-onset Still disease",
+      "url": "https://doi.org/10.3389/fimmu.2022.953730",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Chantarogh 2017: Clinical improvement of renal amyloidosis in a patient with systemic-onset juvenile idiopathic arthritis who received tocilizumab treatment: a case report and literature review",
+      "url": "https://doi.org/10.1186/s12882-017-0573-y",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Balay-Dustrude 2026: Clinical Features and Outcome Measures Across Still Disease (Systemic Juvenile Idiopathic Arthritis and Adult-Onset Still Disease) Cohorts Worldwide: A Systematic Literature Review",
+      "url": "https://doi.org/10.3899/jrheum.2025-0822",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Yokota 2008: Efficacy and safety of tocilizumab in patients with systemic-onset juvenile idiopathic arthritis: a randomised, double-blind, placebo-controlled, withdrawal phase III trial",
+      "url": "https://doi.org/10.1016/s0140-6736(08)60454-7",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Quartier 2011: A multicentre, randomised, double-blind, placebo-controlled trial with the interleukin-1 receptor antagonist anakinra in patients with systemic-onset juvenile idiopathic arthritis (ANAJIS trial)",
+      "url": "https://doi.org/10.1136/ard.2010.134254",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Horneff 2017: Experience with etanercept, tocilizumab and interleukin-1 inhibitors in systemic onset juvenile idiopathic arthritis patients from the BIKER registry",
+      "url": "https://doi.org/10.1186/s13075-017-1462-2",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Klein 2020: Long-term surveillance of biologic therapies in systemic-onset juvenile idiopathic arthritis: data from the German BIKER registry",
+      "url": "https://doi.org/10.1093/rheumatology/kez577",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Systemic-onset juvenile idiopathic arthritis (SOJIA) is a systemic inflammatory disease. It is characterized clinically by fever, lymphadenopathy, arthritis, rash, and serositis.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Systemic-onset juvenile idiopathic arthritis (SoJIA) is a systemic inflammatory disease which has up to now been classified as a category of juvenile idiopathic arthritis."
+      },
+      {
+        "src": "S6",
+        "quote": "It is characterized clinically by fever, lymphadenopathy, arthritis, rash, and serositis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "SOJIA is a systemic inflammatory disease that starts in childhood and is thought to involve the innate immune system rather than behaving like other forms of juvenile idiopathic arthritis.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Systemic-onset juvenile idiopathic arthritis (SoJIA) is a systemic inflammatory disease which has up to now been classified as a category of juvenile idiopathic arthritis. However, in this context, systemic inflammation has been associated with dysregulation of the innate immune system, suggesting that it may rather be part of the spectrum of autoinflammatory disorders."
+        }
+      ]
+    },
+    {
+      "text": "Common features include fever, a skin rash, joint swelling, swollen glands, and inflammation of the membranes around the heart or lungs. Blood tests often show raised inflammation markers and sometimes an increased ferritin level.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Skin rash: Very frequent (99-80%). Arthritis: Very frequent (99-80%). Joint swelling: Very frequent (99-80%). Fever: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Lymphadenopathy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pericarditis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pleural effusion: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated erythrocyte sedimentation rate: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated circulating C-reactive protein concentration: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Increased circulating ferritin concentration: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "About 40% of people have a single bout of illness (monocyclic), 10% have repeated bouts (polycyclic), and 50% have a chronic course. Most patients reach inactive disease or low disease activity.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "SJIA disease course varies with approximately 40% having a monocyclic disease course, 10% with a polycyclic course, and 50% with a chronic course."
+        },
+        {
+          "src": "S7",
+          "quote": "Multiple long term outcome studies demonstrate that most patients (60–80%) can achieve disease remission or minimal disease activity."
+        }
+      ]
+    },
+    {
+      "text": "Serious complications include macrophage activation syndrome (MAS), a life-threatening surge of inflammation. MAS occurs in roughly 10 to 30% of people with SOJIA.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Macrophage activation syndrome (MAS), a life-threatening cytokine storm, is also a complication in a subset of patients."
+        },
+        {
+          "src": "S7",
+          "quote": "MAS develops in 10–30% of patients with SJIA."
+        }
+      ]
+    },
+    {
+      "text": "Treatment now centres on blocking the inflammatory messengers interleukin-1 (IL-1) or interleukin-6 (IL-6). Canakinumab (an IL-1 blocker) and tocilizumab (an IL-6 blocker) are approved for SOJIA. Around one in seven people still have active disease despite these medicines.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Subsequently, IL-1 blockade with canakinumab has been further studied and has gained United States Food and Drug Administration (US FDA) approval for the treatment of SJIA."
+        },
+        {
+          "src": "S7",
+          "quote": "IL-6 blockade has similarly been effective, and tocilizumab is US FDA approved for SJIA treatment."
+        },
+        {
+          "src": "S7",
+          "quote": "Even in the post-biologic era, approximately 1 in 7 children will continue to have long-term disease activity."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: 1-9 / 100 000. Annual incidence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1 to 9 per 100,000 worldwide"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        },
+        {
+          "src": "S7",
+          "quote": "The International League of Associations for Rheumatology (ILAR) classifies systemic onset juvenile idiopathic arthritis (SJIA) as occurring in children under age 16 with fever for at least 2 weeks, of which there must be 3 consecutive days of quotidian fever, arthritis in one or more joints and with at least one of the following: evanescent erythematous rash, generalised lymphadenopathy, hepatomegaly, splenomegaly, or serositis."
+        }
+      ],
+      "value": "Before age 16"
+    },
+    {
+      "text": "Share with fever and rash",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Skin rash: Very frequent (99-80%). Arthritis: Very frequent (99-80%). Joint swelling: Very frequent (99-80%). Fever: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (80 to 99%)"
+    },
+    {
+      "text": "Share who develop macrophage activation syndrome",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "MAS develops in 10–30% of patients with SJIA."
+        }
+      ],
+      "value": "10 to 30%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause is not known, but several genes appear to play a part.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: HLA-DRB1, MIF, IL6, LACC1."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial, Unknown."
+        }
+      ]
+    },
+    {
+      "text": "In this disease, the body's first line of immune defence is dysregulated, and two inflammatory signals, interleukin-1 and interleukin-6, play a major role.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "systemic inflammation has been associated with dysregulation of the innate immune system"
+        },
+        {
+          "src": "S6",
+          "quote": "IL-1 and IL-6 play a major role in the pathogenesis of SoJIA, and treatment with IL-1 and IL-6 inhibitors has shown to be highly effective."
+        }
+      ]
+    },
+    {
+      "text": "These messengers drive fever, a rash, and inflammation of the joints and the linings around the heart and lungs.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is characterized clinically by fever, lymphadenopathy, arthritis, rash, and serositis."
+        },
+        {
+          "src": "S6",
+          "quote": "IL-1 and IL-6 play a major role in the pathogenesis of SoJIA"
+        }
+      ]
+    },
+    {
+      "text": "If inflammation continues, it can wear down the joints and, in some children, trigger a dangerous runaway immune response called macrophage activation syndrome.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "However, complications of SoJIA, including macrophage activation syndrome, limitations in functional outcome by arthritis and long-term damage from chronic inflammation continue to be a major issue in patients' care."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset is in childhood, before age 16, and is recognised when a child has daily fever for at least two weeks, arthritis, and at least one other feature such as rash, swollen glands, enlarged liver or spleen, or inflammation of the membrane around the heart or lungs.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The International League of Associations for Rheumatology (ILAR) classifies systemic onset juvenile idiopathic arthritis (SJIA) as occurring in children under age 16 with fever for at least 2 weeks, of which there must be 3 consecutive days of quotidian fever, arthritis in one or more joints and with at least one of the following: evanescent erythematous rash, generalised lymphadenopathy, hepatomegaly, splenomegaly, or serositis."
+        }
+      ],
+      "age": "childhood (before 16)",
+      "title": "Onset"
+    },
+    {
+      "text": "Children with a chronic course can develop stiff, damaged joints that limit movement, and growth may be delayed.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Growth delay: Occasional (29-5%)."
+        },
+        {
+          "src": "S7",
+          "quote": "Prior to the advent of targeted biologic therapies, patients with a chronic disease course often went on to have severe, erosive, polyarticular arthritis"
+        },
+        {
+          "src": "S6",
+          "quote": "limitations in functional outcome by arthritis and long-term damage from chronic inflammation continue to be a major issue in patients' care."
+        }
+      ],
+      "age": "school-age and adolescence",
+      "title": "Joint and growth effects"
+    },
+    {
+      "text": "Some people whose illness started in childhood go on to have adult-onset Still disease, which is considered the same condition in adults.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Still disease, which includes systemic juvenile idiopathic arthritis (sJIA) and adult-onset Still disease (AOSD), has historically had age-related treatment differences."
+        },
+        {
+          "src": "S15",
+          "quote": "Adult-onset Still disease (AOSD) and sJIA are widely considered to comprise a single disease spectrum"
+        }
+      ],
+      "age": "adulthood",
+      "title": "Course into adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Joints swell and ache; in a chronic course the joints may be damaged.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Arthritis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint swelling: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arthralgia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S7",
+          "quote": "Prior to the advent of targeted biologic therapies, patients with a chronic disease course often went on to have severe, erosive, polyarticular arthritis"
+        }
+      ],
+      "part": "Joints and muscles",
+      "name": "Joints"
+    },
+    {
+      "text": "A skin rash is very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Skin rash: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The lining of the heart (pericarditis) and the lining of the lungs (pleural effusion) can become inflamed, and the heart muscle itself can be affected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pericarditis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pleural effusion: Occasional (29-5%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Eight patients had evidence of myocarditis (40%)"
+        }
+      ],
+      "part": "Heart and lungs",
+      "name": "Heart and lungs"
+    },
+    {
+      "text": "The liver and spleen may enlarge, and the kidneys can be affected, including by glomerulonephritis or amyloid build-up.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Glomerulonephritis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Splenomegaly: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Occasional (29-5%)."
+        },
+        {
+          "src": "S7",
+          "quote": "Secondary amyloidosis (AA amyloid), caused by the deposition of serum amyloid A (SAA), is a life-threatening complication of prolonged systemic inflammation. This usually manifests as renal dysfunction and has a high mortality rate."
+        }
+      ],
+      "part": "Liver, spleen and kidneys",
+      "name": "Abdomen and kidneys"
+    },
+    {
+      "text": "Swollen lymph nodes are common, and bones may lose density (osteopenia).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Lymphadenopathy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Osteopenia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Lymph nodes and bones",
+      "name": "Lymph nodes and bones"
+    },
+    {
+      "text": "The eyes can be affected by anterior uveitis, an inflammation inside the front of the eye.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Anterior uveitis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "No single test can prove this condition. Doctors identify it by looking for a pattern of daily fever, joint swelling, and signs such as a rash, swollen glands, or an enlarged liver or spleen. They also rule out infection, cancer, and other immune system disorders.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "While differential diagnosis is broad (infection, malignancy, autoimmunity) there is no single biological nor pathological finding specific for AOSD. Thus it is an experience-based diagnosis."
+        },
+        {
+          "src": "S7",
+          "quote": "The International League of Associations for Rheumatology (ILAR) classifies systemic onset juvenile idiopathic arthritis (SJIA) as occurring in children under age 16 with fever for at least 2 weeks, of which there must be 3 consecutive days of quotidian fever, arthritis in one or more joints and with at least one of the following: evanescent erythematous rash, generalised lymphadenopathy, hepatomegaly, splenomegaly, or serositis."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests usually show raised markers of inflammation (erythrocyte sedimentation rate and C-reactive protein) and sometimes an increased ferritin level. A low proportion of glycosylated ferritin adds support to the diagnosis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Elevated erythrocyte sedimentation rate: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated circulating C-reactive protein concentration: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Increased circulating ferritin concentration: Occasional (29-5%)."
+        },
+        {
+          "src": "S9",
+          "quote": "The study concluded that increased ferritin and decreased glycosylated ferritin levels could be powerful diagnostic markers of AOSD."
+        }
+      ]
+    },
+    {
+      "text": "Because the symptoms can look like a serious infection, the diagnosis is sometimes delayed. People may be given several courses of antibiotics before doctors consider this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Suspected diagnoses included septic shock, pneumonia, angiocholitis, Lemierre syndrome, Rickettsiosis, Leptospirosis, drug reaction. As shown in Fig. , many antibiotics were prescribed before AOSD was eventually considered."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Serious bacterial infection (sepsis) can look very similar, with high fever, high white-cell count and lung changes, and is the main condition that must be ruled out.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "AOSD should be recognized as a rare cause of sepsis mimic in patients with fever of unknown origin admitted to the ICU."
+        },
+        {
+          "src": "S2",
+          "quote": "High-grade fever, sore throat, lung infiltrates, hepatic cytolysis, and neutrophilic leukocytosis clearly misguided clinicians"
+        }
+      ],
+      "name": "Sepsis"
+    },
+    {
+      "text": "Cancer (malignancy) and other autoimmune diseases need to be excluded.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "differential diagnosis is broad (infection, malignancy, autoimmunity)"
+        }
+      ],
+      "name": "Malignancy and other autoimmune diseases"
+    },
+    {
+      "text": "This condition is different from other types of juvenile idiopathic arthritis in its symptoms, outlook, and response to standard immunosuppressant medicines.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The disease is in fact unique with regard to the other JIA categories, in terms of clinical manifestations, prognosis, and response to conventional immunosuppressant therapies."
+        }
+      ],
+      "name": "Other juvenile idiopathic arthritis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Steroids (such as prednisolone) are often used at the start to bring inflammation down quickly, but about half of people with very severe disease do not get well on steroids alone, and long use brings its own risks.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All patients received corticosteroids. Response rate was 50%."
+        },
+        {
+          "src": "S7",
+          "quote": "patients with a chronic disease course often went on to have severe, erosive, polyarticular arthritis often requiring long term glucocorticoids for arthritis control resulting in associated glucocorticoid toxicity."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "To control inflammation, especially at the start",
+      "watch": "Long-term use can cause toxicity; not enough on its own in severe disease.",
+      "standing": "In use"
+    },
+    {
+      "text": "Methotrexate is often added alongside other treatments.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "While methotrexate is often used as adjunctive treatment for SJIA, other csDMARDs are used with less frequency."
+        }
+      ],
+      "name": "Methotrexate",
+      "use": "Added to other treatments",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cyclosporine is used for macrophage activation syndrome, where T-cell activity is critical. In a small study of 13 children with stubborn disease, all had their systemic symptoms settle within a month and their steroid dose fell by about half.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Calcineurin inhibitors, particularly cyclosporine, have been used for decades in the treatment of SJIA."
+        },
+        {
+          "src": "S7",
+          "quote": "Cyclosporine is particularly useful in the treatment of MAS, in which T cell secreted IFN-γ is critical."
+        },
+        {
+          "src": "S7",
+          "quote": "Of 13 patients with steroid dependent and refractory SJIA, all had resolution of systemic symptoms within one month of initiation of cyclosporine along with normalisation of serum markers of inflammation. Glucocorticoid dose was able to be decreased by an average 50% at a median of about 2 months."
+        }
+      ],
+      "name": "Cyclosporine",
+      "use": "Stubborn SOJIA and macrophage activation syndrome",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In a small study of 6 children, all had better blood results and were able to lower their steroids. A modelling study helped suggest starting doses based on body weight.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In one recent single centre retrospective case series from Shanghai, of 6 patients with SJIA treated with tacrolimus, all had improvements in laboratory parameters and were able to lower glucocorticoids."
+        },
+        {
+          "src": "S4",
+          "quote": "Based on initial dosage recommendations, the regimen of 0.5 mg every 24 h (q24h) appeared to be most suitable for subjects with a body weight of 5 kg"
+        }
+      ],
+      "name": "Tacrolimus",
+      "use": "Stubborn SOJIA",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In three small case series and one small trial of 13 children, most children improved and were able to reduce their steroids, but thalidomide can harm an unborn baby and can damage nerves.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Three small case series and one small trial provide some anecdotal evidence for its use in refractory cases."
+        },
+        {
+          "src": "S7",
+          "quote": "The single trial assessed the utility of thalidomide in refractory disease in 13 patients from 4 different centres. Eleven of the 13 patients had improvements in erythrocyte sedimentation rate, anaemia, at least 50% improvement in disease score, and were able to decrease glucocorticoid usage."
+        },
+        {
+          "src": "S7",
+          "quote": "While thalidomide is a well-known teratogen and can cause neuropathy, it can still be considered, particularly in resource limited settings."
+        }
+      ],
+      "name": "Thalidomide",
+      "use": "Stubborn SOJIA, especially where other options are hard to get",
+      "watch": "Can harm an unborn baby and can cause nerve damage; evidence comes from small studies.",
+      "standing": "In use"
+    },
+    {
+      "text": "In small studies before modern biologics, children with severe disease improved and were able to stop steroids, but it carries a risk of cancer and infertility.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In a small trial prior to the biologic era, 4 patients with severe refractory disease had positive responses to intravenous (IV) CYC given monthly. All patients were ablet to discontinue glucocorticoids and 3 achieved inactive disease."
+        },
+        {
+          "src": "S7",
+          "quote": "However, CYC has many side effects including increased risk of malignancy and the risk of infertility limiting its usefulness in the long term."
+        }
+      ],
+      "name": "Cyclophosphamide",
+      "use": "Severe, stubborn SOJIA",
+      "watch": "Risk of cancer and infertility.",
+      "standing": "In use"
+    },
+    {
+      "text": "Rituximab removes B-cells from the blood. In an open study of 44 children with stubborn disease, 98% had at least a 30% improvement by 24 weeks and 25% went into remission.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Rituximab, a monoclonal antibody that depletes B cells, has shown some efficacy."
+        },
+        {
+          "src": "S7",
+          "quote": "Forty-four patients with refractory SJIA (prior to the availability of IL-1 or IL-6 blockade) were treated with rituximab in a prospective, open label, uncontrolled trial. Patients were treated every 24 weeks if there was ongoing disease activity. After 24 weeks, 98% achieved an ACR30 and 25% of patients were able to achieve remission."
+        }
+      ],
+      "name": "Rituximab",
+      "use": "Stubborn SOJIA",
+      "watch": "Open, uncontrolled study.",
+      "standing": "In use"
+    },
+    {
+      "text": "Etanercept has been tried but works poorly for the whole-body symptoms. In one survey of 82 children taking it, 45% had a poor response, and 33% stopped because it did not work or their disease flared.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Kimura et al. highlight this suboptimal response in their paper that surveyed 82 SJIA patients on etanercept. Response was poor in 45%, 33% discontinued etanercept due to lack of response or flare and 2.4% developed MAS while on etanercept."
+        },
+        {
+          "src": "S22",
+          "quote": "ETA has been used in the past but it is clearly less effective and its use in systemic JIA has markedly decreased in Germany."
+        }
+      ],
+      "name": "Etanercept",
+      "use": "Less effective for the whole-body symptoms of SOJIA",
+      "watch": "Poor response is common; macrophage activation syndrome has been reported on it.",
+      "standing": "In use"
+    },
+    {
+      "text": "In a small case series of 4 children whose disease was dependent on steroids despite other medicines, adding abatacept let them reduce their steroids.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In this case series, 4 patients with glucocorticoid dependent disease despite use of anakinra, methotrexate, and cyclosporine had significant improvement in disease control and were able to reduce glucocorticoid dosage with the addition of abatacept"
+        }
+      ],
+      "name": "Abatacept",
+      "use": "Add-on for stubborn SOJIA",
+      "watch": "Evidence is a small case series.",
+      "standing": "In use"
+    },
+    {
+      "text": "In a small case series of 14 people, 7 went into remission. One child with this condition and lung disease also improved. A trial in children is ongoing.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In a case series of 14 patients from China who received tofacitinib, 7 achieved remission and the remainder were partial responders"
+        },
+        {
+          "src": "S7",
+          "quote": "Another case report demonstrates success with the use of ruxolitinib in a 4 year old SJIA complicated by drug reaction to anakinra and canakinumab with development of ILD."
+        },
+        {
+          "src": "S7",
+          "quote": "There is currently a clinical trial using tofacitinib for treatment of children with SJIA with active systemic features"
+        }
+      ],
+      "name": "JAK inhibitors (for example tofacitinib)",
+      "use": "Being studied for stubborn SOJIA",
+      "watch": "Mostly case reports so far; trial results are awaited.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Anakinra is an interleukin-1 receptor antagonist that has been shown to be effective in systemic-onset juvenile idiopathic arthritis, with a small trial finding 8 of 12 patients responded after one month. It is also used for macrophage activation syndrome, a life-threatening complication.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "To assess the efficacy of the interleukin 1 receptor antagonist anakinra in systemic-onset juvenile idiopathic arthritis (SJIA). Methods A multicentre, randomised, double-blind, placebo-controlled trial was conducted. The primary objective was to compare the efficacy of a 1-month treatment with anakinra (2 mg/kg subcutaneous daily, maximum 100 mg) with a placebo between two groups each with 12 patients with SJIA. Response was defined by a 30% improvement of the paediatric American College of Rheumatology criteria for JIA, resolution of systemic symptoms and a decrease of at least 50% of both C-reactive protein and erythrocyte sedimentation rate compared with baseline. After month 1 (M1), patients taking placebo were switched to anakinra. Secondary objectives included tolerance and efficacy assessment for 12 months, and analyses of treatment effect on blood gene expression profiling. Results At M1, 8/12 responders were receiving anakinra and 1 responder receiving placebo (p=0.003). Ten patients from the placebo group switched to anakinra; nine were responders at M2. Between M1 and M12, six patients stopped treatment owing to an adverse event (n=2), lack of efficacy (n=2) or a disease flare (n=2). Blood gene expression profiling at enrollment and at 6 months' follow-up showed one set of dysregulated genes that reverted to normal values in the clinical responders and a different set, including interferon (IFN)-inducible genes, that was induced by anakinra. Conclusions Anakinra treatment is effective in SJIA, at least in the short term. It is associated with normalisation of blood gene expression profiles in clinical responders and induces a de novo IFN signature. Trial registration number NCT00339157."
+        },
+        {
+          "src": "S7",
+          "quote": "MAS, a life-threatening manifestation of SJIA, can be difficult to treat. Treatments vary based on severity, but standard treatments include high doses of IV glucocorticoids, cyclosporine, and high doses of anakinra."
+        }
+      ],
+      "name": "Anakinra",
+      "use": "Systemic-onset juvenile idiopathic arthritis and macrophage activation syndrome",
+      "watch": "Six patients in a small trial stopped treatment due to adverse events, lack of efficacy, or disease flare.",
+      "standing": "In use"
+    },
+    {
+      "text": "Tocilizumab is an antibody that blocks the interleukin-6 receptor. In a randomised trial of children with systemic-onset juvenile idiopathic arthritis who had not responded to conventional treatment, 80% of those continuing tocilizumab maintained a response compared with 17% of those switched to placebo. A separate case report describes tocilizumab being used for renal amyloidosis, a rare complication of the disease, but this is not an approved use.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "We investigated the efficacy and safety of tocilizumab, an anti-interleukin-6-receptor monoclonal antibody, in children with this disorder. Methods 56 children (aged 2-19 years) with disease refractory to conventional treatment were given three doses of tocilizumab 8 mg/kg every 2 weeks during a 6-week open-label lead-in phase. Patients achieving an American College of Rheumatology Pediatric (ACR Pedi) 30 response and a C-reactive protein concentration (CRP) of less than 5 mg/L were randomly assigned to receive placebo or to continue tocilizumab treatment for 12 weeks or until withdrawal for rescue medication in a double-blind phase. The primary endpoint of the double-blind phase was an ACR Pedi 30 response and CRP concentration of less than 15 mg/L. Patients responding to tocilizumab and needing further treatment were enrolled in an open-label extension phase for at least 48 weeks. The analysis was done by intention to treat. This study is registered with ClinicalTrials.gov, numbers NCT00144599 (for the open-label lead-in and double-blind phases) and NCT00144612 (for the open-label extension phase). Findings At the end of the open-label lead-in phase, ACR Pedi 30, 50, and 70 responses were achieved by 51 (91%), 48 (86%), and 38 (68%) patients, respectively. 43 patients continued to the double-blind phase and were included in the efficacy analysis. Four (17%) of 23 patients in the placebo group maintained an ACR Pedi 30 response and a CRP concentration of less than 15 mg/L compared with 16 (80%) of 20 in the tocilizumab group (p Interpretation Tocilizumab is effective in children with systemic-onset juvenile idiopathic arthritis. It might therefore be a suitable treatment in the control of this disorder, which has so far been difficult to manage."
+        },
+        {
+          "src": "S7",
+          "quote": "Tocilizumab was US FDA approved for SJIA in children ≥ 2 years of age in 2011."
+        },
+        {
+          "src": "S13",
+          "quote": "Refractory SJIA associated with renal amyloidosis is an uncommon cause of proteinuria in adolescents. Tocilizumab may be a beneficial treatment for renal amyloidosis in patients with SJIA."
+        },
+        {
+          "src": "S26",
+          "quote": "Cytopenia and hepatic events occurred with a higher frequency with tocilizumab and canakinumab."
+        }
+      ],
+      "name": "Tocilizumab",
+      "use": "Systemic-onset juvenile idiopathic arthritis",
+      "watch": "In a long-term safety study, low blood cell counts and liver problems were reported more often with tocilizumab than with other biologics.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Canakinumab is an interleukin-1 inhibitor. In a trial of children with systemic-onset juvenile idiopathic arthritis, 83% of those given canakinumab achieved a 30% improvement in disease activity at 15 days, compared with 10% of those given placebo.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The IL-1 inhibitor canakinumab was approved by the US FDA in 2013 for the treatment of SJIA in children over 2 years of age."
+        },
+        {
+          "src": "S7",
+          "quote": "In the canakinumab trial, the primary end point was met with 83% of patients achieving an ACR30 response at 15 days (compared to 10% in placebo arm)."
+        },
+        {
+          "src": "S26",
+          "quote": "Macrophage activation syndrome occurred in all cohorts with a higher frequency in patients with canakinumab (3.2/100 PY) and tocilizumab (2.5/100 PY) vs anakinra (0.83/100 PY) and etanercept (0.5/100 PY)."
+        }
+      ],
+      "name": "Canakinumab",
+      "use": "Systemic-onset juvenile idiopathic arthritis",
+      "watch": "In a long-term safety study, macrophage activation syndrome was reported more often in children taking canakinumab than in those taking anakinra or etanercept.",
+      "standing": "Approved"
+    }
+  ],
+  "family": [
+    {
+      "text": "Several genes are involved and the inheritance is not fully worked out.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial, Unknown."
+        }
+      ],
+      "q": "What does genetic testing add?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Keeping the disease quiet is important to protect growing joints and bones, since untreated chronic inflammation can limit how well a child moves as they grow.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "limitations in functional outcome by arthritis and long-term damage from chronic inflammation continue to be a major issue in patients' care."
+        }
+      ],
+      "title": "Movement and growth"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What other illnesses have you ruled out, and how confident are you in the diagnosis of SOJIA?",
+        "Which blood tests and scans do you recommend, and how often will you repeat them?",
+        "Who should we contact, and how quickly, if the fever or symptoms suddenly get worse?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Which treatment do you recommend first, and what would make you switch it?",
+        "What side effects should we watch for at home, and which ones mean we should call you straight away?",
+        "How will you track whether the treatment is working, and what counts as a good response?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What are the chances of the disease settling completely, and what would that look like?",
+        "How will you protect my child's joints and growth over the coming years?",
+        "Is there anything we should think about for school, sports, or travel while the disease is active?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "No single test can confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "While differential diagnosis is broad (infection, malignancy, autoimmunity) there is no single biological nor pathological finding specific for AOSD. Thus it is an experience-based diagnosis."
+        },
+        {
+          "src": "S6",
+          "quote": "Systemic-onset juvenile idiopathic arthritis (SoJIA) is a systemic inflammatory disease which has up to now been classified as a category of juvenile idiopathic arthritis."
+        }
+      ]
+    },
+    {
+      "text": "Whether the life-threatening form of the disease is a truly separate type, or simply the result of late diagnosis, has not been settled.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Whether life-threatening AOSD is a distinct subset or merely the result of diagnostic delay remains to be determined."
+        }
+      ]
+    },
+    {
+      "text": "There is no agreed definition of what counts as 'stubborn' (refractory) disease.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "There is no current agreed upon definition for refractory SJIA"
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether a child who does not respond to one interleukin-6 blocker might respond to a different one.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It is unclear if patients that fail tocilizumab might respond to a different IL-6 inhibitor and more data is needed to evaluate this possibility."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "orpha": "52427",
+  "slug": "retinitis-punctata-albescens",
+  "name": "Retinitis punctata albescens",
+  "synonyms": [
+    "RPA"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:52427",
+      "url": "https://www.orpha.net/en/disease/detail/52427",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Espinosa-Barberi 2020: A multimodal study and management of retinitis punctata albescens",
+      "url": "https://doi.org/10.22336/rjo.2020.35",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Bocquet 2021: Retinitis Punctata Albescens and RLBP1 -Allied Phenotypes: Phenotype-Genotype Correlation and Natural History in the Aim of Gene Therapy",
+      "url": "https://doi.org/10.1016/j.xops.2021.100052",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Retinitis punctata albescens is an inherited eye condition that causes a gradual loss of vision. It is a type of retinal dystrophy, meaning the light-sensing cells in the back of the eye slowly stop working. Difficulty seeing in the dark is a very frequent feature.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Retinitis punctata albescens (RPA) is a progressive retinal rod-cone dystrophy, primarily of autosomal recessive inheritance, considered an atypical or incomplete variant of retinitis pigmentosa (RP)."
+      },
+      {
+        "src": "S1",
+        "quote": "Progressive visual loss: Very frequent (99-80%). Nyctalopia: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Retinitis punctata albescens (RPA) is a progressive retinal rod-cone dystrophy. It is considered an atypical or incomplete variant of retinitis pigmentosa. The condition is primarily inherited in an autosomal recessive pattern, though autosomal dominant inheritance has also been described.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Retinitis punctata albescens (RPA) is a progressive retinal rod-cone dystrophy, primarily of autosomal recessive inheritance, considered an atypical or incomplete variant of retinitis pigmentosa (RP)."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The hallmark of the condition is the presence of rounded, white or yellowish deposits in the retina, particularly around the equator. These deposits are visible during a fundus examination. The condition is associated with night blindness (nyctalopia), reduced visual acuity, and changes in the electroretinogram (ERG).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is characterized by the funduscopic finding of rounded white-yellowish deposits in the retina, especially at the level of the equator. It is associated with nyctalopia, decreased visual acuity (BCVA), campimetric alterations, and reduction or absence of response to stimuli in the electroretinogram (ERG), as well as RP."
+        },
+        {
+          "src": "S1",
+          "quote": "Yellow/white lesions of the retina: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can confirm the diagnosis. Mutations in the RLBP1 gene have been identified in patients with the condition. Other genes linked to the condition include PRPH2, RDH5, and RHO.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: PRPH2, RDH5, RHO, RLBP1."
+        },
+        {
+          "src": "S2",
+          "quote": "The genetic test was positive for the mutation in the gene that codes for retinaldehyde-binding protein 1 (RLBP1), so the diagnosis of retinitis punctata albescens was confirmed."
+        }
+      ]
+    },
+    {
+      "text": "A study looked at 21 patients from 15 families. Every patient had vision worse than 20/200. Eye scans showed loss of the interdigitation and ellipsoid lines. The foveal thickness was also reduced. The researchers suggested specific scan measurements for gene therapy eligibility. An ellipsoid line width over 1200 μm is one indicator. A central thickness over 130 to 150 μm is another. These measurements should show detectable ellipsoid and interdigitation lines.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Twenty-one patients (15 families) were included."
+        },
+        {
+          "src": "S3",
+          "quote": "Independently of genotype, all patients showed a visual acuity of worse than 20/200, an ellipsoid line width of less than 1000 μm, and a mean foveal thickness of less than 130 to 150 μm, with loss of both the interdigitation and ellipsoid lines."
+        },
+        {
+          "src": "S3",
+          "quote": "An ellipsoid line width of more than 1200 μm and a central thickness of more than 130 to 150 μm with detectable ellipsoid and interdigitation lines should be 2 prerequisite imaging indicators for gene therapy."
+        }
+      ]
+    },
+    {
+      "text": "Cystoid macular edema (CME), a swelling of the central retina, can occur as a complication. In one case report, a patient's CME was partially controlled with topical dorzolamide eye drops, but worsened when the treatment was stopped. The treatment was then maintained chronically.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In subsequent reviews, the patient presented several episodes of cystic macular edema (CME) of less than 500µ, which have been partially controlled by treatment with topical dorzolamide every 12 hours, occasionally using different oral acetazolamide guidelines."
+        },
+        {
+          "src": "S2",
+          "quote": "Due to the worsening of the CME after the suspension of the topical treatment, the application of topical dorzolamide has been maintained chronically."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "value": "Childhood"
+    },
+    {
+      "text": "Very frequent symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Progressive visual loss: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Progressive visual loss"
+    },
+    {
+      "text": "A gene linked to the condition",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The genetic test was positive for the mutation in the gene that codes for retinaldehyde-binding protein 1 (RLBP1), so the diagnosis of retinitis punctata albescens was confirmed."
+        }
+      ],
+      "value": "RLBP1 gene mutation"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The RLBP1 gene codes for a protein called cellular retinaldehyde-binding protein 1 (CRALBP). This protein helps the eye's light-sensing cells (rods and cones) form visual pigments.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The RLPB1 gene codes for the so-called cellular retinaldehyde-binding protein 1 (CRALBP), whose function is to bind to 11-cis-retinol that will be transformed into 11-cis-retinal to form visual pigments in both cones and rods, have as main manifestation the reduction of vision, starting with nyctalopia."
+        }
+      ]
+    },
+    {
+      "text": "This leads to the progressive degeneration of the rod and cone cells in the retina.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Retinitis punctata albescens (RPA) is a progressive retinal rod-cone dystrophy, primarily of autosomal recessive inheritance, considered an atypical or incomplete variant of retinitis pigmentosa (RP)."
+        }
+      ]
+    },
+    {
+      "text": "White or yellowish deposits appear in the retina, which are a key sign of the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is characterized by the funduscopic finding of rounded white-yellowish deposits in the retina, especially at the level of the equator."
+        }
+      ]
+    },
+    {
+      "text": "The main manifestation is the reduction of vision, starting with night blindness (nyctalopia).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "have as main manifestation the reduction of vision, starting with nyctalopia."
+        }
+      ]
+    },
+    {
+      "text": "Over time, vision in the center and the sides of the visual field can also become affected, leading to a gradual loss of overall sight.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Progressive visual loss: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Central scotoma: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Peripheral visual field loss: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition has an age of onset in childhood. In one case, a 10-year-old woman had night blindness as the main symptom.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        },
+        {
+          "src": "S2",
+          "quote": "We presented a 10-year-old woman who had nyctalopia as the main symptomatology."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Early symptoms"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition affects the retina, the light-sensitive layer at the back of the eye. It causes white or yellowish deposits, night blindness, reduced visual acuity, and changes in the visual field. The macula, the central part of the retina, can be affected by atrophy or swelling (cystoid macular edema).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is characterized by the funduscopic finding of rounded white-yellowish deposits in the retina, especially at the level of the equator. It is associated with nyctalopia, decreased visual acuity (BCVA), campimetric alterations, and reduction or absence of response to stimuli in the electroretinogram (ERG), as well as RP."
+        },
+        {
+          "src": "S1",
+          "quote": "Macular atrophy: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cystoid macular edema: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Retina and macula"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made through a combination of clinical eye exams, neurophysiological tests, and genetic testing. A fundus exam will show the characteristic white-yellowish deposits. Genetic testing for genes like RLBP1 can confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Formerly, the diagnosis was based on clinical and neurophysiological tests. At present, a more complete study can be carried out to characterize the damage of the retinal outer layers, as well as the possible additional complications."
+        },
+        {
+          "src": "S2",
+          "quote": "The genetic test was positive for the mutation in the gene that codes for retinaldehyde-binding protein 1 (RLBP1), so the diagnosis of retinitis punctata albescens was confirmed."
+        },
+        {
+          "src": "S2",
+          "quote": "It is characterized by the funduscopic finding of rounded white-yellowish deposits in the retina, especially at the level of the equator."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "RPA is considered an atypical or incomplete variant of retinitis pigmentosa (RP).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Retinitis punctata albescens (RPA) is a progressive retinal rod-cone dystrophy, primarily of autosomal recessive inheritance, considered an atypical or incomplete variant of retinitis pigmentosa (RP)."
+        }
+      ],
+      "name": "Retinitis pigmentosa"
+    },
+    {
+      "text": "Fundus albipunctatus (FA) is another retinal dystrophy related to RPA. The phenotypes can overlap.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "relations with other retinal dystrophies, such as Bothnia retinal dystrophy (BD), Newfoundland rod-cone dystrophy (NFRCD), and fundus albipunctatus (FA), so it can be stated that there is heterogeneity of phenotypic expression, according to the structure of the compromised protein."
+        }
+      ],
+      "name": "Fundus albipunctatus"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Topical dorzolamide is an eye drop used to treat cystoid macular edema (CME), a swelling of the central retina that can occur as a complication of RPA. In one case, it was used to partially control CME, but the swelling worsened when the treatment was stopped.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In subsequent reviews, the patient presented several episodes of cystic macular edema (CME) of less than 500µ, which have been partially controlled by treatment with topical dorzolamide every 12 hours, occasionally using different oral acetazolamide guidelines."
+        },
+        {
+          "src": "S2",
+          "quote": "Due to the worsening of the CME after the suspension of the topical treatment, the application of topical dorzolamide has been maintained chronically."
+        }
+      ],
+      "name": "Topical dorzolamide",
+      "use": "To treat cystoid macular edema (CME)",
+      "watch": "The condition can worsen if the treatment is stopped.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Retinitis punctata albescens is usually inherited in an autosomal recessive pattern. Autosomal dominant inheritance has also been described.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Retinitis punctata albescens (RPA) is a progressive retinal rod-cone dystrophy, primarily of autosomal recessive inheritance, considered an atypical or incomplete variant of retinitis pigmentosa (RP)."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific gene change has been found, and what does it mean for the progression of the condition?",
+        "What are the expected changes in vision over the next few years?",
+        "What are the signs of complications like cystoid macular edema that we should watch for?"
+      ]
+    },
+    {
+      "when": "During follow-up",
+      "qs": [
+        "How often should we have eye exams and what tests will be done?",
+        "What are the options for managing cystoid macular edema if it develops?",
+        "Are there any new treatments or clinical trials we should be aware of?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "What is the chance of other family members being affected or being carriers?",
+        "What support services are available for low vision and daily living?",
+        "Who can we contact for genetic counselling for future family planning?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Future vision depends on how much the macula has wasted away. This damage happens as the disease progresses. The condition usually gets worse over time.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The visual prognosis depends on the degree of macular atrophy generated during the course of the pathology, which is usually progressive."
+        }
+      ]
+    }
+  ]
+}

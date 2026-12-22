@@ -1,0 +1,805 @@
+{
+  "orpha": "97353",
+  "slug": "dementia-pugilistica",
+  "name": "Dementia pugilistica",
+  "synonyms": [
+    "Boxer's dementia",
+    "Chronic traumatic encephalopathy",
+    "Punch-drunk syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:97353",
+      "url": "https://www.orpha.net/en/disease/detail/97353",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "McKee 2016: The first NINDS/NIBIB consensus meeting to define neuropathological criteria for the diagnosis of chronic traumatic encephalopathy",
+      "url": "https://doi.org/10.1007/s00401-015-1515-z",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Bieniek 2021: The Second NINDS/NIBIB Consensus Meeting to Define Neuropathological Criteria for the Diagnosis of Chronic Traumatic Encephalopathy",
+      "url": "https://doi.org/10.1093/jnen/nlab001",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Pierre 2021: Chronic Traumatic Encephalopathy: Update on Current Clinical Diagnosis and Management",
+      "url": "https://doi.org/10.3390/biomedicines9040415",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Cantu 2019: Management of chronic traumatic encephalopathy",
+      "url": "https://doi.org/10.1080/14737175.2019.1633916",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Antonius 2014: Behavioral health symptoms associated with chronic traumatic encephalopathy: a critical review of the literature and recommendations for treatment and research",
+      "url": "https://doi.org/10.1176/appi.neuropsych.13090201",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "McKee 2023: Chronic traumatic encephalopathy (CTE): criteria for neuropathological diagnosis and relationship to repetitive head impacts",
+      "url": "https://doi.org/10.1007/s00401-023-02540-w",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "McKee 2016: Repetitive Head Impacts and Chronic Traumatic Encephalopathy",
+      "url": "https://doi.org/10.1016/j.nec.2016.05.009",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Katsumoto 2019: Tau Pathology in Chronic Traumatic Encephalopathy and Alzheimer's Disease: Similarities and Differences",
+      "url": "https://doi.org/10.3389/fneur.2019.00980",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Hay 2016: Chronic Traumatic Encephalopathy: The Neuropathological Legacy of Traumatic Brain Injury",
+      "url": "https://doi.org/10.1146/annurev-pathol-012615-044116",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Smith 2019: Chronic traumatic encephalopathy - confusion and controversies",
+      "url": "https://doi.org/10.1038/s41582-018-0114-8",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "VanItallie 2019: Traumatic brain injury (TBI) in collision sports: Possible mechanisms of transformation into chronic traumatic encephalopathy (CTE)",
+      "url": "https://doi.org/10.1016/j.metabol.2019.07.007",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Forrest 2019: Chronic Traumatic Encephalopathy (CTE) Is Absent From a European Community-Based Aging Cohort While Cortical Aging-Related Tau Astrogliopathy (ARTAG) Is Highly Prevalent",
+      "url": "https://doi.org/10.1093/jnen/nlz017",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Daneshvar 2026: Prevalence of chronic traumatic encephalopathy at death in National Football League players: retrospective population based cohort study, 2008-21",
+      "url": "https://doi.org/10.1136/bmj-2026-100418",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Rodriguez 2026: Clinicopathological study of chronic traumatic encephalopathy pathology in a population-based cohort",
+      "url": "https://doi.org/10.1093/jnen/nlaf150",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Dementia pugilistica, now called chronic traumatic encephalopathy (CTE), is a brain disease linked to repeated head knocks that harms thinking, behaviour and movement.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Dementia pugilistica. ORPHA:97353. Also called: Boxer's dementia; Chronic traumatic encephalopathy; Punch-drunk syndrome."
+      },
+      {
+        "src": "S9",
+        "quote": "the corresponding clinical condition is known as traumatic encephalopathy syndrome (TES)."
+      },
+      {
+        "src": "S4",
+        "quote": "Clinically, CTE presents with a spectrum of symptoms including changes in behavior, cognition and motor symptoms like impulsivity, paranoia, rage behaviors, headaches, memory deficits, impaired attention, dysphagia, dysarthria, and coordination problems."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Dementia pugilistica is the original name for what is now called chronic traumatic encephalopathy (CTE). It is a neurodegenerative disease, meaning the brain slowly breaks down, linked to repeated head knocks, historically seen in boxers but now recognised in nonboxers exposed to repetitive mild or single moderate or severe head injuries.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dementia pugilistica. ORPHA:97353. Also called: Boxer's dementia; Chronic traumatic encephalopathy; Punch-drunk syndrome."
+        },
+        {
+          "src": "S2",
+          "quote": "In 1928, the pathologist and medical examiner, Harrison Stanford Martland, introduced the term ‘punch-drunk’ to describe the clinical features of a distinct neuropsychiatric syndrome that affected boxers; a condition that later came to be known as ‘dementia pugilistica’."
+        },
+        {
+          "src": "S13",
+          "quote": "During the past decade, growing recognition of this pathology in autopsy studies of nonboxers who were exposed to repetitive, mild traumatic brain injury, or to a single, moderate or severe traumatic brain injury, has led to an awareness that it is exposure to traumatic brain injury that carries with it a risk of this neurodegenerative disease, not the sport or the circumstance in which the injury is sustained."
+        }
+      ]
+    },
+    {
+      "text": "The defining sign is clumps of an abnormal form of a protein called tau sitting around tiny blood vessels at the bottom of the grooves (sulci) of the brain, in an uneven patchwork. Expert panels have agreed on this as the mark that separates CTE from other tau diseases, and on a minimum amount needed to call it CTE.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Based on these results, the panel defined the pathognomonic lesion of CTE as an accumulation of abnormal hyperphosphorylated tau (p-tau) in neurons and astroglia distributed around small blood vessels at the depths of cortical sulci and in an irregular pattern."
+        },
+        {
+          "src": "S3",
+          "quote": "The group endorsed a single pathognomonic lesion in the cortex as the minimum threshold for CTE."
+        },
+        {
+          "src": "S9",
+          "quote": "The pathology of CTE is unique, characterized by a pathognomonic lesion consisting of a perivascular accumulation of neuronal phosphorylated tau (p-tau) variably alongside astrocytic aggregates at the depths of the cortical sulci"
+        }
+      ]
+    },
+    {
+      "text": "There is no test that can confirm the condition in a living person. Doctors can suspect it, sometimes using the research term traumatic encephalopathy syndrome (TES), but a firm diagnosis needs examination of the brain after death. Scans and blood or spinal-fluid markers are still being tested and none is approved for this purpose.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Like many other neurodegenerative conditions, at present, CTE can only be definitively diagnosed by post-mortem examination of brain tissue."
+        },
+        {
+          "src": "S4",
+          "quote": "While CTE remains a histologic diagnosis, identification of radiographic signs and correlates of disease severity remains a high priority."
+        },
+        {
+          "src": "S4",
+          "quote": "While no single fluid biomarker is sufficient or approved for diagnosis, several studies are continually investigating further fluid biomarker candidates."
+        },
+        {
+          "src": "S9",
+          "quote": "Presently, CTE can be definitively diagnosed only by postmortem neuropathological examination; the corresponding clinical condition is known as traumatic encephalopathy syndrome (TES)."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms span three areas: memory and thinking (such as impaired attention), behaviour (violent behaviour, explosivity, loss of control, impulsivity, rage) and mood (especially depression). Movement problems such as slurred speech, trouble swallowing and coordination problems can appear.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinically, CTE presents with a spectrum of symptoms including changes in behavior, cognition and motor symptoms like impulsivity, paranoia, rage behaviors, headaches, memory deficits, impaired attention, dysphagia, dysarthria, and coordination problems."
+        },
+        {
+          "src": "S4",
+          "quote": "The core diagnostic features present in more than 70% of confirmed CTE cases without comorbidities falls into the three domains: cognitive, behavioral, mood."
+        },
+        {
+          "src": "S10",
+          "quote": "CTE is associated with violent behaviors, explosivity, loss of control, depression, suicide, memory loss and cognitive changes."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is aimed at easing symptoms. No medicine is licensed for this condition; doctors use drugs off-label, and use non-pharmacologic treatments. Preventing head knocks is the only method of prevention.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There are no FDA-approved medications for CTE. They are used “off-label” and primarily target symptomology."
+        },
+        {
+          "src": "S4",
+          "quote": "Prevention of TBI remains the only method of prevention."
+        },
+        {
+          "src": "S5",
+          "quote": "There are non-pharmacologic and pharmacologic treatments for the symptoms of CTE that improve the quality of daily life."
+        }
+      ]
+    },
+    {
+      "text": "How common it is is hard to pin down. In one population-based series of 1,151 people, seven (0.6%) met the criteria; among 338 former National Football League players who donated their brains, 315 (93.2%) had the changes.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "Neuropathological evaluation was conducted on brain samples from 1151 individuals in the University of São Paulo Biobank for Aging Studies collected from 2004 to 2022."
+        },
+        {
+          "src": "S26",
+          "quote": "Seven cases (0.6%) met criteria for CTE-NC, mean age at death 73.4 ± 12.5 years; 1 was female."
+        },
+        {
+          "src": "S25",
+          "quote": "Among 1712 NFL players who died, 338 (19.7%) players' brains were studied, 315 (93.2%) of whom had a diagnosis of CTE"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Name",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dementia pugilistica. ORPHA:97353. Also called: Boxer's dementia; Chronic traumatic encephalopathy; Punch-drunk syndrome."
+        }
+      ],
+      "value": "Chronic traumatic encephalopathy (CTE)"
+    },
+    {
+      "text": "Definite test",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Like many other neurodegenerative conditions, at present, CTE can only be definitively diagnosed by post-mortem examination of brain tissue."
+        }
+      ],
+      "value": "Only after death"
+    },
+    {
+      "text": "Main symptom areas",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The core diagnostic features present in more than 70% of confirmed CTE cases without comorbidities falls into the three domains: cognitive, behavioral, mood."
+        }
+      ],
+      "value": "Thinking, behaviour, mood"
+    },
+    {
+      "text": "No medicine is licensed for this condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There are no FDA-approved medications for CTE."
+        }
+      ],
+      "value": "None"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Repeated knocks to the head injure brain fibres and tiny blood vessels, especially at the bottoms of the brain's grooves.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Repetitive head trauma causes lesions at traumatic stress points leading to axonal injury, micro-hemorrhages and subsequent loss of blood brain barrier integrity."
+        },
+        {
+          "src": "S9",
+          "quote": "Computational 3-D and finite element models predict the perivascular and sulcal location of p-tau pathology as these brain regions undergo the greatest mechanical deformation during head impact injury."
+        }
+      ]
+    },
+    {
+      "text": "The injury sets off inflammation and the brain starts laying down an abnormal form of the protein tau.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "These insults trigger an inflammatory cascade and a deposition of phosphorylated tau (p-tau) protein, amyloid-beta (Aβ), TDP-43, neurofibrillary triangles, neutrophil neurites, astrocytic tangles, neuronal loss and cerebral atrophy with white matter changes."
+        }
+      ]
+    },
+    {
+      "text": "Over years to decades the tau spreads in an uneven way from the outer brain to deeper regions such as the medial temporal lobe.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The evidence shows that CTE begins focally in cerebral cortex and over the decades, slowly progresses to involve widespread regions of medial temporal lobe, basal ganglia, diencephalon, and brainstem."
+        }
+      ]
+    },
+    {
+      "text": "In later stages, thinking begins to falter, and brain weight falls noticeably.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, the hallmark of stages 3 and 4 is a significantly decreasing brain weight with increasing severity of cognitive abnormalities."
+        }
+      ]
+    },
+    {
+      "text": "Because the changes keep building even without further knocks, symptoms tend to creep in slowly and worsen over time rather than appearing suddenly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CTE is characterized by progressive neurodegeneration in the absence of further trauma through incompletely understood secondary injury cascades."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Adult onset. Symptoms are noticed in adulthood, and decades may pass after the exposures before they become evident.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        },
+        {
+          "src": "S16",
+          "quote": "Depending on age, genetic make-up (in particular, being a carrier of one or two ApoE4 alleles), the number of TBIs sustained, their severity, the time periods involved, and many other factors that affect vulnerability, decades may pass after occurrence of one or more TBIs before sequelae such as AD, PD, sALS or CTE become clinically evident."
+        }
+      ],
+      "age": "Adulthood (decades after exposure)",
+      "title": "What can happen, and when"
+    },
+    {
+      "text": "Early changes (research stage 1) are confined to one or two small patches at the groove bottoms, most often in the forehead area.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In stage I CTE, there were 1 or 2 isolated epicenters of NFTs, astrocytic tangles and dot-like neurites arranged around small blood vessels at the depths of the sulci, most frequently in the frontal cortex."
+        }
+      ],
+      "age": "Early pathology (silent)",
+      "title": "First patches"
+    },
+    {
+      "text": "In the next stage, three or more patches are found in several areas of the outer brain, the patches are larger, and tangles are found in the shallow layers of nearby cortex.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In stage II CTE, 3 or more CTE lesions were found in multiple cortical regions. The lesions were larger and superficial NFTs were found in adjacent cortices."
+        }
+      ],
+      "age": "Growing patches",
+      "title": "More patches"
+    },
+    {
+      "text": "In heavier involvement the disease reaches the memory centre and deep brain centres, and the brain visibly shrinks.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "By stage III, macroscopic features, such as cerebral atrophy, ventricular enlargement, and abnormalities of the septum pellucidum, were often found."
+        },
+        {
+          "src": "S3",
+          "quote": "In CTE stage IV, cerebral, medial temporal lobe and diencephalic atrophy were found grossly."
+        }
+      ],
+      "age": "Advanced disease",
+      "title": "Spread and shrinkage"
+    }
+  ],
+  "body": [
+    {
+      "text": "Outer brain (cerebral cortex): the first site of the tau patches, most often the forehead area; shrinkage of the cortex is a later sign.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In stage I CTE, there were 1 or 2 isolated epicenters of NFTs, astrocytic tangles and dot-like neurites arranged around small blood vessels at the depths of the sulci, most frequently in the frontal cortex."
+        },
+        {
+          "src": "S4",
+          "quote": "Finally, in stage 4, there is significant reduction in brain weight due to widespread cerebral cortical atrophy of the medial temporal lobe, thalamus, hypothalamus, and mammillary bodies, along with complete depigmentation of substantia nigra."
+        }
+      ],
+      "part": "Brain surface (cortex)",
+      "name": "Outer brain"
+    },
+    {
+      "text": "Deep brain centres (thalamus, the tiny memory-linked mammillary bodies, the midbrain): involved in heavy disease, with pigment loss in areas that help movement.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In CTE stage IV, cerebral, medial temporal lobe and diencephalic atrophy were found grossly. There was depigmentation of the substantia nigra and locus coeruleus."
+        }
+      ],
+      "part": "Thalamus, mammillary bodies, midbrain",
+      "name": "Deep centres"
+    },
+    {
+      "text": "Movement and balance: slurred speech, coordination problems and trouble swallowing are reported symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinically, CTE presents with a spectrum of symptoms including changes in behavior, cognition and motor symptoms like impulsivity, paranoia, rage behaviors, headaches, memory deficits, impaired attention, dysphagia, dysarthria, and coordination problems."
+        }
+      ],
+      "part": "Balance and coordination",
+      "name": "Movement"
+    },
+    {
+      "text": "Mind and mood: depression, aggression, feeling unable to control oneself are linked to the condition; suicide has been reported in connection with it.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Chronic traumatic encephalopathy (CTE) is a neurodegenerative syndrome that has been linked to serious psychiatric symptoms, including depression, aggression, and suicidal behavior."
+        },
+        {
+          "src": "S10",
+          "quote": "CTE is associated with violent behaviors, explosivity, loss of control, depression, suicide, memory loss and cognitive changes."
+        }
+      ],
+      "part": "Behaviour and mood",
+      "name": "Mood and conduct"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A firm diagnosis is only possible after death, when a pathologist looks at the brain with special stains that pick up the abnormal tau. Routine stains can miss the patches.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Like many other neurodegenerative conditions, at present, CTE can only be definitively diagnosed by post-mortem examination of brain tissue."
+        },
+        {
+          "src": "S2",
+          "quote": "Of note, the Bielschowsky silver stain does not always detect the diagnostically significant focal perivascular cortical tau lesions, and the panel recommended p-tau immunohistochemistry for the diagnosis of CTE using AT8 immunostaining or equivalent p-tau antibody (CP-13 or PHF-1)."
+        }
+      ]
+    },
+    {
+      "text": "Even after death, early cases can be missed if the wrong slices are taken: a sampling plan that catches most cases still misses about a fifth of the earliest ones, so extra slices from the foreheads, temples and the deep centre holding the mammillary bodies are advised when suspicion is high.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This has been shown in pilot studies to detect 80 % of CTE cases; however, 20 % of CTE cases, all early stage, would be missed by this sampling scheme."
+        },
+        {
+          "src": "S2",
+          "quote": "In addition, if there is a high index of suspicion of CTE, we recommend taking extra sections of frontal and temporal cortices, and hypothalamus including the mammillary body"
+        }
+      ]
+    },
+    {
+      "text": "A research set of rules called traumatic encephalopathy syndrome (TES) asks about repeated head knocks, symptoms lasting at least a year, and core problems with mood, thinking or behaviour, but it is not a proven test and opinions on how to diagnose it in life are not settled.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "TES as a diagnostic criterion is based on the clinical features commonly found in CTE and consist of five criteria: history of multiple impacts, absence of comorbid disease that could account for symptoms, presence of symptoms for at least 12 months, presence of at least on core clinical features (e.g., Mood, cognitive or behavioral impairment), and the presence of supportive features like decline over at least 12 months, headache, or impulsivity."
+        },
+        {
+          "src": "S4",
+          "quote": "Still, there remains various proposed clinical classifications and varying diagnostic criteria; consensus within the academic community has not been reached."
+        }
+      ]
+    },
+    {
+      "text": "Scans and blood or spinal-fluid markers are being researched, but none is approved to diagnose this condition, and the usual scan findings such as brain shrinkage are not specific to it.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Unfortunately, recurrent structural findings, such as grey matter atrophy, ventricular enlargement, and cavum septum pellucidum, are not specific to CTE and structural findings are therefore not sufficient to diagnose CTE."
+        },
+        {
+          "src": "S4",
+          "quote": "While no single fluid biomarker is sufficient or approved for diagnosis, several studies are continually investigating further fluid biomarker candidates."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Both have tau tangles and, sometimes, amyloid plaques, but the pattern differs. In this condition the tangles cluster around small vessels at the groove bottoms and favour the shallow layers of the cortex, while in Alzheimer's they are more spread out and favour the deeper layers, and amyloid plaques are denser.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Beta-amyloid (Aβ) plaques are found in 52% of individuals with CTE, however when they occur, they are typically less dense and more diffuse than in Alzheimer's disease."
+        },
+        {
+          "src": "S4",
+          "quote": "While tau protein deposition occurs primarily in the superficial cortical layers with perivascular predilection in CTE, the Alzheimer’s disease is characterized by predominant neurofibrillary tangles in deep cortical laminae."
+        },
+        {
+          "src": "S11",
+          "quote": "Hyperphosphorylated tau deposition usually begins in the perivascular area of the sulci in the cerebral cortex, then spreads unevenly in the cortex in CTE, while AD shows diffuse distribution of hyperphosphorylated tau in the cortical areas."
+        }
+      ],
+      "name": "Alzheimer's disease"
+    },
+    {
+      "text": "These can look superficially similar, with tau in star-shaped support cells near the surface, but they lack the nerve-cell tangles around vessels that define this condition, and expert panels stress they are not diagnostic of it.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The panel unanimously confirmed that, based on case material available, purely astrocytic perivascular p-tau lesions (including subpial ARTAG) did not meet criteria for CTE."
+        },
+        {
+          "src": "S3",
+          "quote": "Furthermore, clusters of p-tau-immunoreactive astrocytes in the white matter of the frontal and temporal cortex, basal ganglia, lateral or medial brainstem were considered consistent with ARTAG, and not specific features of CTE."
+        }
+      ],
+      "name": "Ageing-related tau astrogliopathy (ARTAG)"
+    },
+    {
+      "text": "Other tau diseases (primary age-related tauopathy, argyrophilic grain disease): these can overlap, and experts reviewing the same pictures sometimes swapped diagnoses, but panels built careful rules to keep them apart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The primary objective for the first meeting was to determine whether CTE was a distinctive tauopathy that could be reliably distinguished from other tauopathies using the preliminary criteria."
+        },
+        {
+          "src": "S3",
+          "quote": "In case #29, 4 of 8 (50%) reviewers considered the diagnosis to be CTE in the first round; the alternative diagnoses were ARTAG and PART (3) and AGD (1)."
+        }
+      ],
+      "name": "Other tau diseases"
+    },
+    {
+      "text": "Post-concussion symptoms after a knock: these can mimic the condition, and it is not yet known whether they share the same underlying changes, so telling them apart in life is genuinely hard.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Differentiation of these various manifestations of CTE from other forms of TBI like post-concussive syndrome, remains difficult, and it is unknown whether they share neuropathological features."
+        }
+      ],
+      "name": "Post-concussion symptoms"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Galantamine, donepezil and rivastigmine are borrowed from the treatment of Alzheimer's disease to ease memory problems; none is licensed for this condition, so they are used outside their official label.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Drugs used for memory impairment parallel those used in Alzheimer’s disease like galantamine, donezepil, and rivastigmine."
+        },
+        {
+          "src": "S4",
+          "quote": "There are no FDA-approved medications for CTE. They are used “off-label” and primarily target symptomology."
+        }
+      ],
+      "name": "Galantamine, donepezil, rivastigmine",
+      "use": "Memory problems",
+      "watch": "Not licensed for this condition; used off-label",
+      "standing": "In use"
+    },
+    {
+      "text": "Stimulants such as methylphenidate, and dopamine medicines such as carbidopa/levodopa, pramipexole, amantadine and memantine, may be used to help with low drive (apathy) and attention.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In addition to stimulants like methylphenidate, dopamine agonists like carbidopa/levodopa, pramipexole amantadine, memantine, may treat apathy. Furthermore, these stimulants can treat impaired attention."
+        }
+      ],
+      "name": "Methylphenidate; carbidopa/levodopa, pramipexole, amantadine, memantine",
+      "use": "Apathy, attention",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Antidepressants and anti-worry medicines such as sertraline and escitalopram may be offered for low mood and anxiety, but care is advised because of a side-effect risk of thoughts of self-harm, which is well documented in connection with this condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Depression and anxiety medications include sertraline and escitalopram, though they with caution considering its side effect of suicidality as suicide is well-documented in CTE."
+        }
+      ],
+      "name": "Sertraline, escitalopram",
+      "use": "Depression and anxiety",
+      "watch": "Caution advised over a side-effect risk of thoughts of self-harm",
+      "standing": "In use"
+    },
+    {
+      "text": "Non-drug support is a mainstay: cognitive rehabilitation, motor and vestibular therapy, mood and behaviour therapy, mindfulness, a Mediterranean-style diet, aerobic exercise and occupational-ocular therapy for vision problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Non-pharmaceutical management recommendations include cognitive rehabilitation, motor therapy, mood and behavior therapy, mindfulness, the Mediterranean diet, and aerobic exercise."
+        },
+        {
+          "src": "S4",
+          "quote": "Vestibular rehabilitative therapy is also recommended for those with inner ear injury resultant from repetitive TBI. Occupational-ocular therapy is recommended for those with visual disturbances."
+        }
+      ],
+      "name": "Cognitive, motor, vestibular, mood and behaviour therapies; diet and exercise",
+      "use": "Day-to-day symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Preventing further head knocks is the clearest protective step: avoiding impact, using protective gear (which cannot stop a knock-out blow), removing someone from play after a knock, and following graded return-to-play guidance are the measures highlighted.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Within the contact sports, which are common facilitators of repetitive mild TBI (rmTBI), preventative measures include contact rule changes and protective equipment, with an acknowledgement that no protective equipment can prevent a concussion."
+        },
+        {
+          "src": "S4",
+          "quote": "Immediate removal from play with strict supervised return to play guidelines and proper medical management remains a crucial element in prevention of second impact syndrome and other sequalae."
+        }
+      ],
+      "name": "Head-injury prevention (rules, protective equipment, return-to-play guidance)",
+      "use": "Prevention",
+      "watch": "No equipment fully prevents a knock-out blow",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "One source mentions that carrying a variant of the fat-protein gene (apolipoprotein E, ApoE e4) is being studied as a possible factor that influences how the damage unfolds, alongside things like the age someone starts contact sport, but it describes this as part of an incomplete picture, not as a family trait that causes the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "these changes can be associated with inhibition of neuronal growth following brain injury. Moreover, the progression of this neurodegenerative pathology is also influenced by the age at which an individual begins playing contact sports, and even exposure to performance-enhancing drugs."
+        },
+        {
+          "src": "S16",
+          "quote": "Depending on age, genetic make-up (in particular, being a carrier of one or two ApoE4 alleles), the number of TBIs sustained, their severity, the time periods involved, and many other factors that affect vulnerability, decades may pass after occurrence of one or more TBIs before sequelae such as AD, PD, sALS or CTE become clinically evident."
+        }
+      ],
+      "q": "Does a family gene raise the risk?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Work and daily tasks: memory and planning can slip, which can make everyday tasks harder over time.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cognitive symptoms include impairments in memory and executive functioning."
+        }
+      ],
+      "title": "Work and everyday tasks"
+    },
+    {
+      "text": "Mental health deserves close attention: low mood, aggression and thoughts of self-harm have been linked to the condition, though proving a direct cause is hard because of the mix of other factors involved.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Chronic traumatic encephalopathy (CTE) is a neurodegenerative syndrome that has been linked to serious psychiatric symptoms, including depression, aggression, and suicidal behavior."
+        },
+        {
+          "src": "S6",
+          "quote": "makes it difficult to reliably establish a causal relationship between CTE and the onset of behavioral health problems."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Getting older: the condition tends to unfold over decades, and in older people it can be tangled up with other age-related brain changes, which makes diagnosis trickier and means a person's picture may reflect more than one process.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "decades may pass after occurrence of one or more TBIs before sequelae such as AD, PD, sALS or CTE become clinically evident."
+        },
+        {
+          "src": "S3",
+          "quote": "The consensus panel agreed that recognition of CTE pathology was more challenging in older individuals due to the increased prevalence of aging-related tau pathologies, notably ARTAG and PART."
+        }
+      ],
+      "title": "Later life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Can a single bad knock cause it?",
+      "a": {
+        "text": "The condition is tied to repeated knocks, and one review summarises that the bulk of published cases involve known repeated exposure.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "Over 97% of CTE cases published have been reported in individuals with known exposure to repetitive head impacts (RHI), including concussions and nonconcussive impacts, most often experienced through participation in contact sports."
+          }
+        ]
+      },
+      "b": {
+        "text": "Some reports describe similar brain changes after a single moderate or severe head injury, so repeated knocks may not be the only route.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "evidence suggests that a single moderate or severe traumatic brain injury can also induce progressive neuropathological changes."
+          }
+        ]
+      }
+    },
+    {
+      "q": "How common is it really?",
+      "a": {
+        "text": "In a Brazilian population-based series of 1,151 people, seven (0.6%) met the criteria, and in a European community series of 310 nobody did.",
+        "evidence": [
+          {
+            "src": "S26",
+            "quote": "Neuropathological evaluation was conducted on brain samples from 1151 individuals in the University of São Paulo Biobank for Aging Studies collected from 2004 to 2022."
+          },
+          {
+            "src": "S26",
+            "quote": "Seven cases (0.6%) met criteria for CTE-NC"
+          },
+          {
+            "src": "S20",
+            "quote": "This study determined the prevalence of chronic traumatic encephalopathy (CTE) and cortical aging-related tau astrogliopathy (ARTAG) in a European community-based population (n = 310)."
+          },
+          {
+            "src": "S20",
+            "quote": "No case fulfilling CTE consensus criteria was found."
+          }
+        ]
+      },
+      "b": {
+        "text": "Among 338 former National Football League players who donated their brains, 315 (93.2%) showed the changes.",
+        "evidence": [
+          {
+            "src": "S25",
+            "quote": "338 (19.7%) players' brains were studied, 315 (93.2%) of whom had a diagnosis of CTE"
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What signs in my family member fit the pattern your team sees, and which could be something else?",
+        "Are there any scans or blood or spinal-fluid tests that would help, and what would they actually show?",
+        "If you suspect this, what is the honest limit of what we can confirm while they are alive?"
+      ]
+    },
+    {
+      "when": "About day-to-day care",
+      "qs": [
+        "Which symptoms should we treat first, and how will we know a medicine is helping?",
+        "Could you refer us for the memory, movement and mood support that is recommended?",
+        "Who can we call if mood or behaviour suddenly gets worse?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What should we watch for as the years go by, and how often should we review?",
+        "If they take part in contact sport or head knocks, what protection is realistic?",
+        "How can we prepare for brain donation or record keeping if that matters to the family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact number of people who have the condition is not known, and figuring this out will probably need a way to detect it in living people.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The incidence and prevalence of CTE remain unknown and will likely require methods of in vivo detection and diagnosis to make a clear determination."
+        }
+      ]
+    },
+    {
+      "text": "How much head injury is actually needed to cause it, and how the damage keeps spreading once started, are openly described as unsettled.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "more research is needed to determine the nature and degree of brain injury necessary to cause this neurodegeneration"
+        },
+        {
+          "src": "S4",
+          "quote": "CTE is characterized by progressive neurodegeneration in the absence of further trauma through incompletely understood secondary injury cascades."
+        }
+      ]
+    },
+    {
+      "text": "There is no agreed way to diagnose it in a living person, and the research criteria proposed so far have not been validated.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "the clinical diagnostic criteria have not been agreed upon and the current neuropathological characterization of CTE is acknowledged as preliminary"
+        },
+        {
+          "src": "S4",
+          "quote": "there is unfortunately no consensus among the scientific community on which to use. Furthermore, there is little research assessing these criteria’s diagnostic validity."
+        }
+      ]
+    },
+    {
+      "text": "Whether the mood and behaviour problems truly come from the brain changes themselves, rather than from other factors, is not settled, partly because of a shortage of long-running studies.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "the paucity of longitudinal prospective studies on CTE, combined with a lack of research-accepted diagnostic criteria for identifying individuals who are considered at risk for CTE, makes it difficult to reliably establish a causal relationship between CTE and the onset of behavioral health problems."
+        }
+      ]
+    },
+    {
+      "text": "A useful test to rule the condition out at autopsy has not been defined, and how the brain changes line up with the symptoms a person shows is still being worked out.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The question of how extensive the sampling must be to “rule out” CTE was discussed, but no data were available to make this determination."
+        },
+        {
+          "src": "S2",
+          "quote": "Future investigation will be needed to understand the relationship of the pathology to the clinical symptoms"
+        }
+      ]
+    }
+  ]
+}

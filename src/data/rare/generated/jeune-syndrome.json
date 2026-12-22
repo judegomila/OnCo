@@ -1,0 +1,446 @@
+{
+  "orpha": "474",
+  "slug": "jeune-syndrome",
+  "name": "Jeune syndrome",
+  "synonyms": [
+    "Asphyxiating thoracic dystrophy of the newborn",
+    "JATD",
+    "Jeune asphyxiating thoracic dystrophy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:474",
+      "url": "https://www.orpha.net/en/disease/detail/474",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "O'Brien 2015: Management of Thoracic Insufficiency Syndrome in Patients With Jeune Syndrome Using the 70 mm Radius Vertical Expandable Prosthetic Titanium Rib",
+      "url": "https://doi.org/10.1097/bpo.0000000000000383",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Poyner 2013: Jeune syndrome: considerations for management of asphyxiating thoracic dystrophy",
+      "url": "https://doi.org/10.1891/0730-0832.32.5.342",
+      "kind": "guideline"
+    }
+  },
+  "tldr": {
+    "text": "Jeune syndrome is a rare genetic disorder that causes a small, narrow chest and short limbs. It can cause breathing difficulties, and other complications can include kidney, liver, and eye problems.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Jeune syndrome (JS), or asphyxiating thoracic dystrophy, is a rare genetic disorder characterized by a small, narrow thorax, with associated shortening of limbs."
+      },
+      {
+        "src": "S3",
+        "quote": "Children with JS present with variable degrees of respiratory distress, frequently lethal in the neonatal period."
+      },
+      {
+        "src": "S3",
+        "quote": "Other associated complications include renal, hepatic, gastrointestinal, and retinal dysfunction."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Jeune syndrome is a rare autosomal recessive skeletal dysplasia. It is characterised by a small, narrow thorax and short limbs. It is linked to changes in genes including IFT80, DYNC2H1, and WDR19.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Jeune syndrome (JS), or asphyxiating thoracic dystrophy, is a rare genetic disorder characterized by a small, narrow thorax, with associated shortening of limbs."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: IFT80, DYNC2H1, TTC21B, WDR19, IFT140, DYNC2I1, IFT172, DYNC2I2, CEP120, DYNC2LI1, KIAA0753."
+        }
+      ]
+    },
+    {
+      "text": "Breathing trouble is a serious danger in the first weeks of life. It can be life-threatening in the neonatal period.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Children with JS present with variable degrees of respiratory distress, frequently lethal in the neonatal period."
+        }
+      ]
+    },
+    {
+      "text": "Beyond the chest, the syndrome can affect multiple organ systems. Common skeletal findings include short ribs, abnormal pelvis, and short fingers and toes. Other features can include kidney disease (nephronophthisis), liver problems, and retinal pigment abnormalities.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Abnormal metaphysis morphology: Frequent (79-30%). Brachydactyly: Frequent (79-30%). Postaxial hand polydactyly: Occasional (29-5%). Abnormality of the liver: Occasional (29-5%). Toe syndactyly: Occasional (29-5%). Short foot: Frequent (79-30%). Postaxial foot polydactyly: Occasional (29-5%). Respiratory insufficiency: Frequent (79-30%). Abnormality of pelvic girdle bone morphology: Very frequent (99-80%). Skeletal dysplasia: Very frequent (99-80%). Micromelia: Very frequent (99-80%). Short stature: Occasional (29-5%). Aplasia/Hypoplasia of the lungs: Occasional (29-5%). Abnormality of retinal pigmentation: Occasional (29-5%). Feeding difficulties in infancy: Occasional (29-5%). Short thorax: Very frequent (99-80%). Cone-shaped epiphysis: Frequent (79-30%). Renal insufficiency: Occasional (29-5%). Nephronophthisis: Occasional (29-5%). Nephropathy: Occasional (29-5%). Abnormal sternum morphology: Frequent (79-30%). Abnormal rib morphology: Very frequent (99-80%). Narrow chest: Very frequent (99-80%). Abnormality of the clavicle: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Other associated complications include renal, hepatic, gastrointestinal, and retinal dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "Management focuses on stabilising and supporting breathing. Surgical correction of the chest using vertical expandable prosthetic titanium ribs (VEPTR) has been used to treat the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Management focuses on stabilization and support of respiratory function. Treatment may be palliative in nature or corrective."
+        },
+        {
+          "src": "S2",
+          "quote": "Since 1991, vertical expandable prosthetic titanium rib Dynamic PosteroLateral Expansion Thoracoplasty was used at our institution for treatment of JS."
+        }
+      ]
+    },
+    {
+      "text": "The prognosis is usually poor. Comorbidities associated with the condition can lead to serious organ dysfunction in later years. Families need genetic counselling and education about the lifelong needs of the child.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Even with increased research into treatment of this disorder, prognosis is usually poor."
+        },
+        {
+          "src": "S3",
+          "quote": "Comorbidities associated with JS lead to serious organ dysfunction in later years."
+        },
+        {
+          "src": "S3",
+          "quote": "Families who have a child with JS need genetic counseling and education focusing on the seriousness of the disorder, the risks and benefits of treatment, and the lifelong needs of those with JS."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Narrow chest",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Narrow chest: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Short limbs",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Micromelia: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Breathing difficulties",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Respiratory insufficiency: Frequent (79-30%)."
+        }
+      ],
+      "value": "Frequent"
+    },
+    {
+      "text": "Kidney disease",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Nephronophthisis: Occasional (29-5%)."
+        }
+      ],
+      "value": "Occasional"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Severe breathing distress in a newborn",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Children with JS present with variable degrees of respiratory distress, frequently lethal in the neonatal period."
+        }
+      ],
+      "sign": "A baby struggling to breathe"
+    }
+  ],
+  "how": [
+    {
+      "text": "Jeune syndrome is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterised by a small, narrow chest and short limbs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Jeune syndrome (JS), or asphyxiating thoracic dystrophy, is a rare genetic disorder characterized by a small, narrow thorax, with associated shortening of limbs."
+        }
+      ]
+    },
+    {
+      "text": "Jeune syndrome can lead to thoracic insufficiency syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Jeune syndrome (JS) often results in lethal thoracic insufficiency syndrome."
+        }
+      ]
+    },
+    {
+      "text": "This leads to breathing difficulties, which can be severe in the first weeks of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Children with JS present with variable degrees of respiratory distress, frequently lethal in the neonatal period."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can have an onset before birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Respiratory distress is frequent and can be life-threatening.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Children with JS present with variable degrees of respiratory distress, frequently lethal in the neonatal period."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn period"
+    },
+    {
+      "text": "In one study, the first VEPTR operation happened at an average age of 23 months. The youngest child was 7 months old, and the oldest was 62 months old. The team followed the children for an average of 8.4 years. The shortest follow-up was 2.3 years, and the longest was 15.6 years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mean age at initial implant was 23 months (7 to 62 mo) with an average 8.4 years (2.3 to 15.6 y) of follow-up."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Comorbidities can lead to serious organ dysfunction in later years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Comorbidities associated with JS lead to serious organ dysfunction in later years."
+        }
+      ],
+      "age": "Later years",
+      "title": "Later years"
+    }
+  ],
+  "body": [
+    {
+      "text": "The chest is short and the ribs are abnormal.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short thorax: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal rib morphology: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Chest",
+      "name": "Chest"
+    },
+    {
+      "text": "The arms and legs are short, and the fingers and toes may be short.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Micromelia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Brachydactyly: Frequent (79-30%)."
+        }
+      ],
+      "part": "Limbs",
+      "name": "Limbs"
+    },
+    {
+      "text": "Some people develop kidney disease, such as nephronophthisis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Nephronophthisis: Occasional (29-5%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Other associated complications include renal, hepatic, gastrointestinal, and retinal dysfunction."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Liver problems can occur in some people.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the liver: Occasional (29-5%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Changes in the pigment of the retina may occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of retinal pigmentation: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition can have an onset before birth or at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "The condition is linked to changes in specific genes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: IFT80, DYNC2H1, TTC21B, WDR19, IFT140, DYNC2I1, IFT172, DYNC2I2, CEP120, DYNC2LI1, KIAA0753."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Vertical expandable prosthetic titanium rib (VEPTR) surgery is used to treat the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Since 1991, vertical expandable prosthetic titanium rib Dynamic PosteroLateral Expansion Thoracoplasty was used at our institution for treatment of JS."
+        }
+      ],
+      "name": "Vertical expandable prosthetic titanium rib (VEPTR) surgery",
+      "use": "To treat the condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Respiratory support is used to stabilise breathing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Management focuses on stabilization and support of respiratory function."
+        }
+      ],
+      "name": "Respiratory support",
+      "use": "To stabilise breathing",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Jeune syndrome is inherited in an autosomal recessive pattern. This means a child must inherit two copies of the changed gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Families with a child who has JS should get genetic counselling. This helps them understand how serious the condition is. It also explains the risks and benefits of treatment. It covers the child's lifelong needs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Families who have a child with JS need genetic counseling and education focusing on the seriousness of the disorder, the risks and benefits of treatment, and the lifelong needs of those with JS."
+        }
+      ],
+      "q": "What does genetic counselling involve?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Families need education on the lifelong needs of the child, including the seriousness of the disorder and the risks and benefits of treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Families who have a child with JS need genetic counseling and education focusing on the seriousness of the disorder, the risks and benefits of treatment, and the lifelong needs of those with JS."
+        }
+      ],
+      "title": "Lifelong needs"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic cause of my child's condition?",
+        "What are the main risks to my child's breathing in the coming months?",
+        "What kind of respiratory support will my child need?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What are the benefits and risks of the proposed chest surgery?",
+        "How will the surgery affect my child's breathing and growth?",
+        "What are the chances of complications from the surgery?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "How often will my child need to be checked for kidney and liver problems?",
+        "What signs should we look for that show my child's condition is changing?",
+        "How can we support my child's development and daily life?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The point prevalence of Jeune syndrome worldwide is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

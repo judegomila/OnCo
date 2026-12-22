@@ -1,0 +1,625 @@
+{
+  "orpha": "398124",
+  "slug": "neonatal-lupus-erythematosus",
+  "name": "Neonatal lupus erythematosus",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:398124",
+      "url": "https://www.orpha.net/en/disease/detail/398124",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Buyon 2009: Cardiac manifestations of neonatal lupus erythematosus: guidelines to management, integrating clues from the bench and bedside",
+      "url": "https://doi.org/10.1038/ncprheum1018",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Derdulska 2021: Neonatal lupus erythematosus - practical guidelines",
+      "url": "https://doi.org/10.1515/jpm-2020-0543",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Chunharas 2002: Neonatal lupus erythematosus: clinical manifestations and management",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12549810/",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Liszewska 2022: Neonatal lupus erythematosus - prevention is better than cure",
+      "url": "https://doi.org/10.5114/ada.2022.122601",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Erden 2020: Geoepidemiology and clinical characteristics of neonatal lupus erythematosus: a systematic literature review of individual patients’ data",
+      "url": "https://doi.org/10.3906/sag-1910-39",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Sun 2025: Neonatal lupus erythematosus: an acquired autoimmune disease to be taken seriously",
+      "url": "https://doi.org/10.1080/07853890.2025.2476049",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Yokogawa 2017: Neonatal lupus erythematosus",
+      "url": "https://doi.org/10.2177/jsci.40.124",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Drohan 2021: Neonatal lupus erythematosus presenting as orolabial ulcerations: Two cases and a review of the literature",
+      "url": "https://doi.org/10.1111/pde.14555",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Diaz 2021: Ethnicity and Neonatal Lupus Erythematosus Manifestations Risk in a Large Multiethnic Cohort",
+      "url": "https://doi.org/10.3899/jrheum.201338",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Ma 2024: High-risk groups of neonatal lupus erythematosus in term infants: a birth cohort study",
+      "url": "https://doi.org/10.1007/s00431-023-05283-8",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Neonatal lupus erythematosus is a temporary autoimmune condition in newborns caused by antibodies passed from the mother. It can affect the skin, heart, liver, and blood, with most symptoms fading as the antibodies leave the baby's body, though heart problems may be permanent.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Neonatal lupus erythematosus is an autoimmune disease acquired during fetal life as a result of transplacental passage of maternal anti-Sjögren's-syndrome-related antigen A (anti-SSA/Ro), anti-Sjögren's-syndrome-related antigen B (anti-SSB/La) or anti-U1 ribonucleoprotein (anti-U1-RNP) antinuclear autoantibodies."
+      },
+      {
+        "src": "S3",
+        "quote": "Clinical manifestations include skin lesions, congenital heart block, hepatobiliary involvement and cytopenias."
+      },
+      {
+        "src": "S3",
+        "quote": "Most of the disorders disappear spontaneously after clearance of maternal antibodies. Cardiac symptoms, however, are not self-resolving and often pacemaker implantation is required."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Neonatal lupus erythematosus (NLE) is an acquired autoimmune condition resulting from the transplacental passage of maternal autoantibodies, including anti-SSA/Ro, anti-SSB/La, or anti-U1-RNP, to the fetus. The condition is not inherited but is passively acquired during pregnancy. Clinical manifestations are diverse and can involve the skin, heart, liver, and hematological systems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Neonatal lupus erythematosus is an autoimmune disease acquired during fetal life as a result of transplacental passage of maternal anti-Sjögren's-syndrome-related antigen A (anti-SSA/Ro), anti-Sjögren's-syndrome-related antigen B (anti-SSB/La) or anti-U1 ribonucleoprotein (anti-U1-RNP) antinuclear autoantibodies."
+        },
+        {
+          "src": "S5",
+          "quote": "Neonatal lupus erythematosus (NLE) is a congenital autoimmune condition in which the transplacental passage of immunoglobulin G (IgG) directed against auto-antigens causes clinical symptoms in the foetus or neonate."
+        },
+        {
+          "src": "S3",
+          "quote": "Clinical manifestations include skin lesions, congenital heart block, hepatobiliary involvement and cytopenias."
+        }
+      ]
+    },
+    {
+      "text": "Doctors diagnose the condition by looking at symptoms and checking for specific antibodies in the mother's or baby's blood. About half of mothers show no signs of illness, which can delay diagnosis. All pregnant women should be tested for antinuclear antibodies to allow early treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis is based on clinical presentation and the presence of typical antibodies in the mother's or infant's serum."
+        },
+        {
+          "src": "S3",
+          "quote": "However, in half of the cases, the mother is asymptomatic, which may delay the diagnosis and have negative impact on the child's prognosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Testing for antinuclear antibodies should be considered in every pregnant woman since early treatment with hydroxychloroquine or intravenous immunoglobulin (IVIG) has proven to be effective in preventing congenital heart block."
+        }
+      ]
+    },
+    {
+      "text": "Preventative therapy with hydroxychloroquine (HCQ) has been shown to reduce the recurrence rate of CHB in subsequent pregnancies by approximately 50%. Intravenous immunoglobulin (IVIG) is also being evaluated as a prophylactic approach. Early treatment is crucial as advanced heart block can develop rapidly, sometimes within two weeks of a normal sinus rhythm.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Preventative therapy with hydroxychloroquine (HCQ) reduces the recurrence rate of CHB in subsequent pregnancies by ~50%."
+        },
+        {
+          "src": "S2",
+          "quote": "Intravenous immunoglobulin is being evaluated as a potential prophylactic approach in mothers who have previously had an affected child."
+        },
+        {
+          "src": "S2",
+          "quote": "A disturbing observation that has emerged from current research efforts is the rapidity of disease progression, with advanced heart block and life-threatening cardiomyopathy being observed less than 2 weeks after detection of a normal sinus rhythm."
+        }
+      ]
+    },
+    {
+      "text": "The prevalence of NLE at birth in the United States is estimated at 1-9 per 100,000. The condition shows no significant sex difference in incidence, though there may be differential distribution of clinical features across ethnic groups. Most cases of CHB are diagnosed between the 18th and 26th week of gestation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, United States: 1-9 / 100 000."
+        },
+        {
+          "src": "S7",
+          "quote": "NLE incidence shows no sex difference, but there is a differential distribution of clinical features across ethnic groups."
+        },
+        {
+          "src": "S6",
+          "quote": "Most CHB cases (72.9%) were diagnosed between the 18th and 26th week of gestation."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth in the United States",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, United States: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Most common manifestation",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The most frequently reported clinical manifestations of NLE were congenital heart block (CHB, 65.2%), cutaneous lupus (33.1%), and cytopenias (15.5%)."
+        }
+      ],
+      "value": "Congenital heart block (65.2%)"
+    },
+    {
+      "text": "Maternal status",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, ~ 50% of affected mothers are asymptomatic despite carrying those aAbs."
+        }
+      ],
+      "value": "50% asymptomatic"
+    },
+    {
+      "text": "Heart problems are the most serious. One is congenital heart block (CHB). About 18% of babies with CHB die.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cardiac manifestations are the most severe, including congenital heart block (CHB), with a mortality rate of ~18%."
+        }
+      ],
+      "value": "~18%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Maternal autoantibodies cross the placenta",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Neonatal lupus erythematosus is an autoimmune disease acquired during fetal life as a result of transplacental passage of maternal anti-Sjögren's-syndrome-related antigen A (anti-SSA/Ro), anti-Sjögren's-syndrome-related antigen B (anti-SSB/La) or anti-U1 ribonucleoprotein (anti-U1-RNP) antinuclear autoantibodies."
+        }
+      ]
+    },
+    {
+      "text": "Antibodies cause inflammation and damage in fetal organs",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The disease involves autoantibody-induced inflammation, apoptosis, fibrosis, calcium channel dysregulation in cardiomyocytes, and increased interferon expression."
+        }
+      ]
+    },
+    {
+      "text": "Clinical symptoms develop in the fetus or newborn",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Neonatal lupus erythematosus (NLE) is a congenital autoimmune condition in which the transplacental passage of immunoglobulin G (IgG) directed against auto-antigens causes clinical symptoms in the foetus or neonate."
+        }
+      ]
+    },
+    {
+      "text": "Most symptoms resolve as antibodies clear, but heart damage may persist",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most of the disorders disappear spontaneously after clearance of maternal antibodies. Cardiac symptoms, however, are not self-resolving and often pacemaker implantation is required."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "During pregnancy (18-26 weeks): Most cases of congenital heart block are diagnosed",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Most CHB cases (72.9%) were diagnosed between the 18th and 26th week of gestation."
+        }
+      ],
+      "age": "18-26 weeks gestation",
+      "title": "Congenital heart block diagnosis"
+    },
+    {
+      "text": "Birth to 6 weeks: Skin rashes typically appear",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Skin rashes mostly erupted at 3-6 weeks old."
+        }
+      ],
+      "age": "3-6 weeks old",
+      "title": "Skin rash onset"
+    },
+    {
+      "text": "First 12 months: Maternal antibodies clear from the baby's body",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The clearance time of specific autoantibodies was 12 months after birth."
+        }
+      ],
+      "age": "Up to 12 months",
+      "title": "Antibody clearance"
+    }
+  ],
+  "body": [
+    {
+      "text": "Rashes, often appearing 3-6 weeks after birth, usually resolve within 6 months but can leave telangiectasia (visible blood vessels)",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Skin rashes mostly erupted at 3-6 weeks old."
+        },
+        {
+          "src": "S8",
+          "quote": "In contrast, cutaneous NL, which is more common than cardiac NL, usually resolves in six months."
+        },
+        {
+          "src": "S4",
+          "quote": "Telangiectasia was the most common sequelae especially in patients who had periorbital lesions resembling raccoon's eyes."
+        }
+      ],
+      "part": "Skin",
+      "name": "Cutaneous manifestations"
+    },
+    {
+      "text": "Congenital heart block is a life-threatening complication that is not self-resolving and often requires pacemaker implantation",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cardiac symptoms, however, are not self-resolving and often pacemaker implantation is required."
+        },
+        {
+          "src": "S8",
+          "quote": "Cardiac NL, occurring in 1-2% of anti-SS-A antibody-positive mothers, is a life-threatening complication with a mortality rate of 20% and a pacemaker implantation rate of 70%."
+        }
+      ],
+      "part": "Heart",
+      "name": "Cardiac manifestations"
+    },
+    {
+      "text": "Hepatobiliary involvement including elevated liver enzymes and hepatomegaly",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinical manifestations include skin lesions, congenital heart block, hepatobiliary involvement and cytopenias."
+        },
+        {
+          "src": "S4",
+          "quote": "Other clinical manifestations were thrombocytopenia, hepatosplenomegaly and mild elevation of liver enzymes."
+        }
+      ],
+      "part": "Liver",
+      "name": "Hepatobiliary involvement"
+    },
+    {
+      "text": "Cytopenias including thrombocytopenia",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinical manifestations include skin lesions, congenital heart block, hepatobiliary involvement and cytopenias."
+        },
+        {
+          "src": "S4",
+          "quote": "Four of six patients had thrombocytopenia."
+        }
+      ],
+      "part": "Blood",
+      "name": "Hematological manifestations"
+    }
+  ],
+  "checks": [
+    {
+      "text": "One way to check is to do repeated heart scans. These look for a long PR interval.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "One approach has been the implementation of serial echocardiography to monitor for a prolonged PR interval."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Echocardiography",
+      "who": "",
+      "start": "",
+      "repeat": "Serial monitoring"
+    },
+    {
+      "text": "Close fetal monitoring starting at 16 weeks of gestation for antibody-positive individuals",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Antibody-positive individuals require appropriate reproductive counselling and advice, along with close foetal monitoring starting at 16 weeks of gestation and postnatal prognostic follow-up."
+        }
+      ],
+      "organ": "Fetus",
+      "test": "Fetal monitoring",
+      "who": "Antibody-positive individuals",
+      "start": "16 weeks of gestation",
+      "repeat": "Close monitoring"
+    },
+    {
+      "text": "Postnatal follow-up within one year for high-risk infants",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "All of these patients need to be followed up closely within one year after birth."
+        }
+      ],
+      "organ": "Infant",
+      "test": "Clinical follow-up",
+      "who": "High-risk infants",
+      "start": "Birth",
+      "repeat": "Within one year"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors diagnose the condition by looking at symptoms and checking for specific antibodies in the mother's or baby's blood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis is based on clinical presentation and the presence of typical antibodies in the mother's or infant's serum."
+        }
+      ]
+    },
+    {
+      "text": "If an infant presents characteristic cutaneous or cardiac manifestations, the mother should be tested for anti-SS-A antibody",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Since half of NL cases occur in asymptomatic mothers, if an infant presents characteristic cutaneous or cardiac manifestations of NL, the mother should be tested for anti-SS-A antibody."
+        }
+      ]
+    },
+    {
+      "text": "Testing for antinuclear antibodies should be considered in every pregnant woman",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Testing for antinuclear antibodies should be considered in every pregnant woman since early treatment with hydroxychloroquine or intravenous immunoglobulin (IVIG) has proven to be effective in preventing congenital heart block."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Orolabial ulcerations in newborns can be a presenting manifestation of NLE and should be included in the differential diagnosis",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "NLE should be included in the differential diagnosis of orolabial ulcerations in the newborn, especially since mothers of affected infants may be asymptomatic."
+        }
+      ],
+      "name": "Orolabial ulcerations"
+    },
+    {
+      "text": "None had a full heart block. One had abnormal heart tracing changes. These matched Wolff-Parkinson-White syndrome (WPW).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "None had a complete heart block but one had abnormal electrocardiograph (ECG) changes compatible with Wolff-Parkinson-White syndrome (WPW)."
+        }
+      ],
+      "name": "Wolff-Parkinson-White syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Hydroxychloroquine (HCQ) is used preventatively to reduce the risk of congenital heart block in subsequent pregnancies",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Preventative therapy with hydroxychloroquine (HCQ) reduces the recurrence rate of CHB in subsequent pregnancies by ~50%."
+        },
+        {
+          "src": "S3",
+          "quote": "Testing for antinuclear antibodies should be considered in every pregnant woman since early treatment with hydroxychloroquine or intravenous immunoglobulin (IVIG) has proven to be effective in preventing congenital heart block."
+        }
+      ],
+      "name": "Hydroxychloroquine",
+      "use": "Prevention of congenital heart block",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravenous immunoglobulin (IVIG) is being evaluated as a prophylactic approach and is effective for severe thrombocytopenia",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Intravenous immunoglobulin is being evaluated as a potential prophylactic approach in mothers who have previously had an affected child."
+        },
+        {
+          "src": "S4",
+          "quote": "The authors conclude that IVIG in the dose of 1 g/kg for 1-2 days is an effective treatment for NLE with severe thrombocytopenia especially when corticosteroid is contraindicated."
+        }
+      ],
+      "name": "Intravenous immunoglobulin (IVIG)",
+      "use": "Treatment of severe thrombocytopenia",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Pacemaker implantation is required for complete atrioventricular block to maintain cardiac function",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cardiac symptoms, however, are not self-resolving and often pacemaker implantation is required."
+        },
+        {
+          "src": "S7",
+          "quote": "Implantation of a pacemaker is effective in maintaining cardiac function in children with complete atrioventricular block."
+        }
+      ],
+      "name": "Pacemaker implantation",
+      "use": "Treatment of complete atrioventricular block",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Blood transfusion may be needed for gastrointestinal bleeding",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Three of six needed blood transfusion to replace blood loss from gastrointestinal bleeding."
+        }
+      ],
+      "name": "Blood transfusion",
+      "use": "Treatment of gastrointestinal bleeding",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This is not passed down from parents. It is linked to antibodies in the mother. If a mother has anti-SS-A antibodies, the risk of a child with heart NLE is ten times higher if a previous child had heart NLE.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S8",
+          "quote": "In mothers positive for anti-SS-A antibody, the risk of having a child with cardiac NL increases ten-fold and five-fold for a previous child with cardiac NL and cutaneous NL, respectively."
+        }
+      ],
+      "q": "What is the chance my next child will be affected?"
+    },
+    {
+      "text": "Approximately 50% of affected mothers are asymptomatic, so family history may not be obvious.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, ~ 50% of affected mothers are asymptomatic despite carrying those aAbs."
+        }
+      ],
+      "q": "Do I need to be tested if I have no symptoms?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Most symptoms resolve spontaneously as maternal antibodies clear from the infant's circulation, typically within 12 months.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most of the disorders disappear spontaneously after clearance of maternal antibodies."
+        },
+        {
+          "src": "S13",
+          "quote": "The clearance time of specific autoantibodies was 12 months after birth."
+        }
+      ],
+      "title": "Symptom resolution"
+    },
+    {
+      "text": "Some patients may experience sequelae such as irreversible congenital heart block, neuropsychiatric disorders, and developmental delays.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Symptoms associated with NLE may improve with antibody depletion, but some patients may experience sequelae such as irreversible CHB, neuropsychiatric disorders and developmental delays."
+        }
+      ],
+      "title": "Long-term effects"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is there an association between ethnicity and NLE risk or manifestations?",
+      "a": {
+        "text": "Some studies suggest differences in NLE characteristics based on geographical origin, with CHB being more frequent in European or American patients and skin involvement more common in Asian patients.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "We found differences in NLE characteristics based on study geographical origin, with CHB being much more frequent in patients of European or American descent (49.4% and 35%, respectively), while reports originating from Asia reported a higher prevalence of skin involvement (45.2%)."
+          }
+        ]
+      },
+      "b": {
+        "text": "A big study of many different ethnic groups found no link between a child's background and the risk of neonatal lupus erythematosus (NLE) or its specific symptoms.",
+        "evidence": [
+          {
+            "src": "S12",
+            "quote": "In a large multiethnic cohort, there was no association between a child's ethnicity and NLE risk or specific NLE manifestations."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Before pregnancy",
+      "qs": [
+        "Should I be tested for anti-SSA/Ro and anti-SSB/La antibodies before trying to conceive?",
+        "What is my individual risk of having a child with congenital heart block?",
+        "What preventative treatments are available and when should they be started?"
+      ]
+    },
+    {
+      "when": "During pregnancy",
+      "qs": [
+        "How often will my baby's heart be monitored with echocardiography?",
+        "What signs should I watch for that might indicate a problem with my baby's heart?",
+        "What is the plan if my baby develops heart block?"
+      ]
+    },
+    {
+      "when": "After birth",
+      "qs": [
+        "What symptoms should I watch for in my baby in the first few months?",
+        "How long will my baby need to be monitored for liver and blood problems?",
+        "What long-term effects might my baby experience, and how will they be managed?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "No single sign has been found to predict if a high-risk baby will get NLE.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "No single factor has been found to predict whether offspring at high-risk of NLE whose mothers are positive for anti-SSA, SSB and/or RNP will develop NLE."
+        }
+      ]
+    },
+    {
+      "text": "Research is heavily focused on identifying the fetal and environmental factors that convert disease susceptibility to disease development.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Basic and clinical research is heavily focused on identifying fetal and environmental factors that convert disease susceptibility to disease development."
+        }
+      ]
+    },
+    {
+      "text": "Large-scale epidemiologic investigations and prospective clinical studies are needed to improve understanding and standardize clinical management.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Epidemiologic investigations and clinical studies on NLE are currently inadequate, and large-scale epidemiologic investigations, prospective clinical studies, and basic research are needed in the future to improve the understanding of the disease and the standardization of its clinical management."
+        }
+      ]
+    }
+  ]
+}

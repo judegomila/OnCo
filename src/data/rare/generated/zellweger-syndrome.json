@@ -1,0 +1,465 @@
+{
+  "orpha": "912",
+  "slug": "zellweger-syndrome",
+  "name": "Zellweger syndrome",
+  "synonyms": [
+    "Cerebrohepatorenal syndrome",
+    "Severe PBD-ZSD",
+    "Severe peroxisome biogenesis disorder-Zellweger spectrum disorder",
+    "ZS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:912",
+      "url": "https://www.orpha.net/en/disease/detail/912",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Lertsirivorakul 2014: Oral manifestations and dental management of a child with Zellweger syndrome",
+      "url": "https://doi.org/10.1111/scd.12003",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Yang 2024: [Zellweger syndrome caused by PEX6 gene variation in 2 cases and literature review]",
+      "url": "https://doi.org/10.3760/cma.j.cn112140-20230914-00191",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Zellweger syndrome is a rare condition passed from both parents. It happens when tiny parts of the cell called peroxisomes do not work well. Babies are born with a different face shape and nerve problems. Many body systems are affected. It is usually present from birth.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Zellweger syndrome (ZS) is a rare autosomal recessive disorder, resulting from an impairment in peroxisome function. It is characterized by craniofacial dysmorphism and neurological abnormalities, and involves several systems"
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Neonatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Zellweger syndrome is a rare condition passed down from both parents. It happens because peroxisomes, which are tiny parts inside cells, do not work properly. Babies with this condition often have unusual facial features and problems with the nervous system. It affects several body systems and is usually present from birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Zellweger syndrome (ZS) is a rare autosomal recessive disorder, resulting from an impairment in peroxisome function. It is characterized by craniofacial dysmorphism and neurological abnormalities, and involves several systems"
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "Zellweger syndrome is inherited in an autosomal recessive pattern. The genes involved include PEX1, PEX2, PEX3, PEX5, PEX6, PEX10, PEX12, PEX13, PEX14, PEX16, PEX19, PEX26, and PEX11B.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: PEX2, PEX1, PEX10, PEX12, PEX13, PEX14, PEX16, PEX19, PEX26, PEX3, PEX5, PEX6, PEX11B."
+        }
+      ]
+    },
+    {
+      "text": "Babies with Zellweger syndrome often have a flat face, a depressed nasal bridge, and low muscle tone. They may also have feeding difficulties, an enlarged liver, and delays in development. Some babies do not survive beyond infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Abnormal pinna morphology: Very frequent (99-80%). Death in infancy: Very frequent (99-80%). Respiratory insufficiency: Very frequent (99-80%). Hepatomegaly: Very frequent (99-80%). EEG abnormality: Very frequent (99-80%). Skeletal dysplasia: Very frequent (99-80%). Short stature: Very frequent (99-80%). Depressed nasal bridge: Very frequent (99-80%). Severe muscular hypotonia: Very frequent (99-80%). Corneal opacity: Very frequent (99-80%). Very long chain fatty acid accumulation: Very frequent (99-80%). Feeding difficulties in infancy: Very frequent (99-80%). Epiphyseal stippling: Very frequent (99-80%). Flat face: Very frequent (99-80%). Profound global developmental delay: Very frequent (99-80%). Cognitive impairment: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Doctors can diagnose Zellweger syndrome by doing genetic testing. Brain scans may show problems with the structure of the brain. Biochemical parameters may indicate elevated bile acids.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Zellweger syndrome was confirmed by whole exome sequencing, and the results revealed PEX6 gene variation in the 2 neonates"
+        },
+        {
+          "src": "S3",
+          "quote": "Biochemical parameters indicated elevated bile acids, and the cranial ultrasound showed the enlarged bilateral ventricles and subependymal cyst in both 2 neonates."
+        }
+      ]
+    },
+    {
+      "text": "Parents should clean the child’s teeth at home. Regular dental check-ups are also needed to keep the mouth healthy. Some children with Zellweger syndrome live into late childhood. They have many health problems. These are a special worry for the child’s dentist and the anaesthetist. Working with the medical team is essential for the best care.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Oral home care by the parent and regular recall visits were essential to maintain good oral health. Children with ZS may survive into late childhood. They, however, present multiple health problems that are of special concern for not only the pediatric dentist but also the anesthesiologist. Collaboration with the medical team is essential for optimal care of these patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Zellweger syndrome is a rare condition passed from both parents. It happens when tiny parts of the cell called peroxisomes do not work well.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Zellweger syndrome (ZS) is a rare autosomal recessive disorder, resulting from an impairment in peroxisome function."
+        }
+      ],
+      "value": "Rare genetic condition"
+    },
+    {
+      "text": "Babies with the condition often have a flat face, low muscle tone, and feeding problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Flat face: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Severe muscular hypotonia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Common signs"
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive way, which means a child needs two copies of a changed gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The inheritance is autosomal recessive.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The condition results from an impairment in peroxisome function.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "resulting from an impairment in peroxisome function"
+        }
+      ]
+    },
+    {
+      "text": "Very long chain fatty acid accumulation is very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Very long chain fatty acid accumulation: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The condition causes a different face shape and nerve problems. It affects several body systems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is characterized by craniofacial dysmorphism and neurological abnormalities, and involves several systems"
+        }
+      ]
+    },
+    {
+      "text": "Signs and symptoms of Zellweger syndrome include a flat face, low muscle tone, and feeding problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Flat face: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Severe muscular hypotonia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Babies are usually affected from birth. They may have a flat face, low muscle tone, and feeding problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Flat face: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Severe muscular hypotonia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn"
+    },
+    {
+      "text": "Babies with Zellweger syndrome may have seizures, delays in development, and an enlarged liver.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Profound global developmental delay: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Some children may survive into late childhood, but they often have ongoing health problems that need care.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Children with ZS may survive into late childhood. They, however, present multiple health problems that are of special concern for not only the pediatric dentist but also the anesthesiologist."
+        }
+      ],
+      "age": "Late childhood",
+      "title": "Late childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain can be affected, causing seizures, delays in development, and problems with thinking and learning.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Profound global developmental delay: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cognitive impairment: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The liver can be enlarged. Jaundice is also very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Jaundice: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "The kidneys can have problems with their structure, such as multicystic kidney dysplasia and hydronephrosis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Multicystic kidney dysplasia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hydronephrosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "The eyes can be affected, causing problems with vision, such as cataracts or changes in the retina.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Frequent (79-30%). Cataract: Frequent (79-30%). Chorioretinal abnormality: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The ears can be affected, causing hearing problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Oral home care by the parent and regular recall visits are essential to maintain good oral health.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Oral home care by the parent and regular recall visits were essential to maintain good oral health."
+        }
+      ],
+      "organ": "Oral health",
+      "test": "Oral check-ups",
+      "who": "Parent",
+      "start": "",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors can diagnose Zellweger syndrome by doing genetic testing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Zellweger syndrome was confirmed by whole exome sequencing, and the results revealed PEX6 gene variation in the 2 neonates"
+        }
+      ]
+    },
+    {
+      "text": "Brain scans may show problems with the structure of the brain, such as enlarged ventricles.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the cranial ultrasound showed the enlarged bilateral ventricles and subependymal cyst in both 2 neonates."
+        }
+      ]
+    },
+    {
+      "text": "Clinical features include hearing loss and vision impairment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinical features included hearing loss (19 cases), developmental delay (19 cases), vision impairment (19 cases), elevated very long chain fatty acids (17 cases), brain malformations (15 cases), hypotonia (12 cases), hepatic insufficiency (12 cases), distinctive facies (10 cases), and dental impairment (9 cases)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Doctors should think about Zellweger spectrum disorder if a newborn has weak muscles, trouble feeding, a distinctive face, brain malformations, or fails a hearing test. In older children, think about it if they have retinitis pigmentosa, sensorineural hearing loss, weak tooth enamel, or developmental delays.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Zellweger spectrum disorder should be considered when neonates show hypotonia, feeding difficulty, distinctive facial appearance, brain malformations and failure of hearing screening, or when older children show retinitis pigmentosa, sensorineural hearing loss, amelogenesis imperfecta and developmental delays."
+        }
+      ],
+      "name": "Other developmental conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Oral home care by the parent and regular recall visits are essential to maintain good oral health.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Oral home care by the parent and regular recall visits were essential to maintain good oral health."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "Managing oral health",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Zellweger syndrome is inherited in an autosomal recessive way. This means a child needs to inherit two copies of a changed gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [
+    {
+      "q": "How serious is the condition?",
+      "a": {
+        "text": "Some sources say that most babies do not survive beyond infancy.",
+        "evidence": [
+          {
+            "src": "S1",
+            "quote": "Death in infancy: Very frequent (99-80%)."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say that some children may survive into late childhood.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Children with ZS may survive into late childhood."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "What does the condition mean for our child's health?",
+        "Who can help us understand the genetic results?"
+      ]
+    },
+    {
+      "when": "Planning care",
+      "qs": [
+        "What kind of care will our child need?",
+        "How often will we need to see the doctor?",
+        "What signs should we watch for at home?"
+      ]
+    },
+    {
+      "when": "Thinking about the future",
+      "qs": [
+        "What are the chances for future children?",
+        "Can family members be tested?",
+        "What support is available for our family?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

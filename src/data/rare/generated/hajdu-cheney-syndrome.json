@@ -1,0 +1,565 @@
+{
+  "orpha": "955",
+  "slug": "hajdu-cheney-syndrome",
+  "name": "Hajdu-Cheney syndrome",
+  "synonyms": [
+    "Acroosteolysis dominant type",
+    "Acroosteolysis with osteoporosis and changes in skull and mandible",
+    "Arthrodentoosteodysplasia",
+    "Cheney syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:955",
+      "url": "https://www.orpha.net/en/disease/detail/955",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Falls 2021: Operative Management of Spinal Deformity Secondary to Hajdu-Cheney Syndrome",
+      "url": "https://doi.org/10.7759/cureus.17334",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Kokita 2023: A case of safe airway management by fiber-optic nasotracheal intubation in general anesthesia in a pediatric patient with Hajdu-Cheney syndrome: a case report",
+      "url": "https://doi.org/10.1186/s40981-023-00627-7",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Ndongo 2022: Surgical management of high-grade lumbar spondylolisthesis associated with Hajdu-Cheney syndrome: illustrative case",
+      "url": "https://doi.org/10.3171/case22171",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Canalis 2016: Hajdu-Cheney Syndrome, a Disease Associated with NOTCH2 Mutations",
+      "url": "https://doi.org/10.1007/s11914-016-0311-6",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Cortés-Martín 2020: Hajdu-Cheney Syndrome: A Systematic Review of the Literature",
+      "url": "https://doi.org/10.3390/ijerph17176174",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Pittaway 2018: Bisphosphonate therapy for spinal osteoporosis in Hajdu-Cheney syndrome - new data and literature review",
+      "url": "https://doi.org/10.1186/s13023-018-0795-5",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Aida 2022: Progress and Current Status in Hajdu-Cheney Syndrome with Focus on Novel Genetic Research",
+      "url": "https://doi.org/10.3390/ijms231911374",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Zeng 2020: Distinct severity of phenotype in Hajdu-Cheney syndrome: a case report and literature review",
+      "url": "https://doi.org/10.1186/s12891-020-3181-0",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Lee 2018: Dental implications in Hajdu-Cheney syndrome: A novel case report and review of the literature",
+      "url": "https://doi.org/10.1111/odi.12859",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Kim 2026: Temporal Bone CT Findings in Hajdu-Cheney Syndrome: Case Report with Review of the Literature",
+      "url": "https://doi.org/10.3174/ajnr.a9121",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Hajdu-Cheney syndrome is a rare genetic bone disorder that causes thinning and loss of bone, especially in the fingers and toes. It is associated with a change in the NOTCH2 gene and usually runs in families, though some cases are new.",
+    "evidence": [
+      {
+        "src": "S7",
+        "quote": "Hajdu–Cheney syndrome (HCS) is a rare genetic disease that causes acroosteolysis and generalized osteoporosis, accompanied by a series of developmental skeletal disorders and multiple clinical and radiological manifestations."
+      },
+      {
+        "src": "S7",
+        "quote": "It has an autosomal dominant inheritance, although there are several sporadic non-hereditary cases."
+      },
+      {
+        "src": "S7",
+        "quote": "The gene that has been associated with Hajdu-Cheney syndrome is NOTCH2 ."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The NOTCH2 mutation leads to a truncated, stable protein that causes excessive NOTCH signalling. In animal models, this results in increased osteoclast activity and bone resorption, which is thought to underlie the severe bone loss seen in people with HCS. The exact mechanism in humans is not fully understood.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Hajdu-Cheney syndrome (HCS) is a rare disease associated with mutations in NOTCH2 leading to the translation of a truncated NOTCH2 stable protein. As a consequence, a gain-of-NOTCH2 function is manifested."
+        },
+        {
+          "src": "S3",
+          "quote": "The osteopenia observed in mutant mice with NOTCH2 gain-of-function has been shown to be caused by an increased osteoclast number and induction of receptor activator of nuclear factor kappa-B ligand (RANK-L) production from osteoblasts, though the exact mechanism of underlying bone loss in humans is uncertain."
+        }
+      ]
+    },
+    {
+      "text": "The condition has a wide and variable clinical spectrum that evolves over time. Common features include short stature, joint hypermobility, premature tooth loss, and skull changes including open sutures and Wormian bones. Basilar invagination is a skeletal malformation that can occur.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The described phenotype and clinical signs and symptoms are many, varied, and evolve over time."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint hypermobility: Frequent (79-30%). Hypertelorism: Very frequent (99-80%). Long philtrum: Very frequent (99-80%). Micrognathia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Skeletal malformations may include Wormian bones, open cranial sutures, basilar invagination, premature loss of teeth, midfacial flattening, and short stature."
+        }
+      ]
+    },
+    {
+      "text": "There is no curative treatment for HCS. Bisphosphonates have shown some benefit in improving spinal bone density in small studies, but they do not stop the bone loss in the fingers and toes. Poor bone quality is a major concern during surgery.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "As few as 50 cases of this disease, for which there is currently no curative treatment, have been reported to date."
+        },
+        {
+          "src": "S9",
+          "quote": "In 14 courses of treatment (82%), there was an increase in BMD with bisphosphonate treatment, but the impact (in terms of change in spinal BMD z-score) appeared to be less with advancing age (p = 0.01). There was no evidence that acro-osteolysis was prevented."
+        },
+        {
+          "src": "S3",
+          "quote": "Perhaps the largest operative concern in patients with HCS, however, is their limited bone quality."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is suspected from the physical appearance and imaging findings, but confirmed by genetic testing of the NOTCH2 gene, specifically exon 34. Because the features can resemble other conditions, a careful differential diagnosis is needed. The condition can be mistaken for other causes of bone loss, such as hyperparathyroidism, scleroderma, psoriasis, or neuropathic disorders.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The gold standard for its diagnosis is genetic sequencing of exon 34 of NOTCH2 gene."
+        },
+        {
+          "src": "S7",
+          "quote": "The diagnosis of HCS is suspected via the observation of physical appearance and radiological findings, but the final diagnosis is reached via genetic sequencing of exon 34 of NOTCH2 ."
+        },
+        {
+          "src": "S5",
+          "quote": "Therefore, clinicians must have a wide differential diagnosis and perform extensive evaluations to differentiate HCS from other disorders such as hyperparathyroidism, scleroderma, psoriasis, and neuropathic disorders, which are all causes of acro-osteolysis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: NOTCH2."
+        }
+      ],
+      "value": "NOTCH2"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "A key bone feature",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Characteristic findings include acro-osteolysis of the distal phalanges (84% of cases) and severe osteoporosis (60% of cases), which is a key finding affecting a wide variety of skeletal groups."
+        }
+      ],
+      "value": "Acro-osteolysis in 84% of cases"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the NOTCH2 gene leads to a protein that is too active.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Hajdu-Cheney syndrome (HCS) is a rare disease associated with mutations in NOTCH2 leading to the translation of a truncated NOTCH2 stable protein. As a consequence, a gain-of-NOTCH2 function is manifested."
+        }
+      ]
+    },
+    {
+      "text": "In mice with the same gene change, the extra activity affects how bone cells work, causing the body to break down bone faster. However, the exact mechanism of bone loss in humans is not yet known.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The osteopenia observed in mutant mice with NOTCH2 gain-of-function has been shown to be caused by an increased osteoclast number and induction of receptor activator of nuclear factor kappa-B ligand (RANK-L) production from osteoblasts, though the exact mechanism of underlying bone loss in humans is uncertain."
+        }
+      ]
+    },
+    {
+      "text": "The bones become thin and weak, especially in the fingers and toes, and can affect a wide variety of skeletal groups.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Characteristic findings include acro-osteolysis of the distal phalanges (84% of cases) and severe osteoporosis (60% of cases), which is a key finding affecting a wide variety of skeletal groups."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the weak bones can break, leading to difficulty with walking and needing help with everyday activities.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The generalized osteoporosis and the development of acroosteolysis will cause fractures, difficulty with walking, and dependency for everyday life activities."
+        }
+      ]
+    },
+    {
+      "text": "In some people, the skull and spine changes can press on the brain or spinal cord, causing neurological problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This leads to significant morbidity resulting from local cervicomedullary and spinal cord compression."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start in infancy. Fractures can even happen before birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy."
+        },
+        {
+          "src": "S7",
+          "quote": "Hoey et al.’s study stands out as it reports a case with intrauterine fractures"
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "The bones become thin and weak throughout the body. The fingertips and toes are often affected first, with the bone at the end of the finger or toe breaking down. The spine can develop compression fractures and deformities, and long bones can bend or break.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Characteristic findings include acro-osteolysis of the distal phalanges (84% of cases) and severe osteoporosis (60% of cases), which is a key finding affecting a wide variety of skeletal groups."
+        },
+        {
+          "src": "S7",
+          "quote": "Musculoskeletal alterations: short stature, short neck, fractures of long bones, joint laxity, biconcave vertebrae, kyphoscoliosis, cervical instability, vertebral collapse, genu valgum, serpentine fibula, acroosteolysis, pseudoclubbing, short fingers, Hippocratic fingers, progressive distal bone resorption, bone demineralization, osteopenia, and osteoporosis."
+        }
+      ],
+      "part": "Bones and skeleton",
+      "name": "Bones and skeleton"
+    },
+    {
+      "text": "The skull can have a distinctive shape, with a prominent back of the head, open sutures (the lines where the skull bones meet), and extra small bones called Wormian bones. The base of the skull can be flattened (platybasia), which can press on the brainstem.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Cranial alterations: bathrocephaly, presence of multiple wormian bones, delayed suture closure, thickened dome of the skull, absent frontal sinuses, elongated sella turcica, small jaw, basilar invagination, dolichocephaly, and occipital prominence."
+        },
+        {
+          "src": "S4",
+          "quote": "An important neurological issue is platybasia, which may cause compression of the brain stem, the cranial nerve, and the cerebellum."
+        }
+      ],
+      "part": "Head and skull",
+      "name": "Head and skull"
+    },
+    {
+      "text": "The face often has a coarse appearance, with a small jaw, wide-set eyes, a long line from the nose to the upper lip, and thick eyebrows. The teeth can be affected, with early loss of teeth, gum disease, and problems with the roots of the teeth.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Facial alterations: coarse and dysmorphic facies, elongated philtrum, micrognathia, low-set ears, telecanthus, sinofridia, bushy eyebrows, long eyelashes, wide nose, high arched palate, premature denture loss, jaw malocclusion, hirsutism, and hypertelorism."
+        },
+        {
+          "src": "S12",
+          "quote": "We described the genotype and phenotype correlation and the related dental complications. These results will advance the understanding of the NOTCH2 signaling in periodontitis and root resorption."
+        }
+      ],
+      "part": "Face and teeth",
+      "name": "Face and teeth"
+    },
+    {
+      "text": "The heart can be affected, with holes in the walls between the chambers or a blood vessel that does not close after birth. The kidneys can develop cysts. Hearing loss is also a known clinical manifestation.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Cardiovascular alterations: congenital heart disease, patent arterial duct, and sept defects."
+        },
+        {
+          "src": "S7",
+          "quote": "Renal alterations: hypospadias, cryptorchidism, renal cysts, and kidney failure."
+        },
+        {
+          "src": "S14",
+          "quote": "While hearing loss is a known clinical manifestation of HCS, specific imaging findings have not been reported."
+        }
+      ],
+      "part": "Heart, kidneys, and ears",
+      "name": "Heart, kidneys, and ears"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors often suspect HCS from the child's or adult's physical appearance and from X-rays or other scans that show the bone changes. The diagnosis is confirmed by a genetic test that looks for a change in the NOTCH2 gene, specifically in exon 34.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The diagnosis of HCS is suspected via the observation of physical appearance and radiological findings, but the final diagnosis is reached via genetic sequencing of exon 34 of NOTCH2 ."
+        },
+        {
+          "src": "S5",
+          "quote": "The gold standard for its diagnosis is genetic sequencing of exon 34 of NOTCH2 gene."
+        }
+      ]
+    },
+    {
+      "text": "Because the features can be mild or look like other conditions, the diagnosis can be delayed. Some people are first thought to have a different condition, such as Down syndrome, before genetic testing reveals the true cause.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Its highly variable phenotypes make early diagnosis challenging."
+        },
+        {
+          "src": "S4",
+          "quote": "She was initially suspected to have Down syndrome due to her characteristic facial features and atrial septal defect (ASD), but chromosome testing revealed a normal karyotype."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "HCS can be mistaken for other conditions that also cause bone loss in the fingers and toes, such as hyperparathyroidism, scleroderma, psoriasis, or neuropathic disorders. It can also be confused with other bone disorders like progeria or pycnodysostosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Therefore, clinicians must have a wide differential diagnosis and perform extensive evaluations to differentiate HCS from other disorders such as hyperparathyroidism, scleroderma, psoriasis, and neuropathic disorders, which are all causes of acro-osteolysis."
+        },
+        {
+          "src": "S7",
+          "quote": "Progeria and pycnodysostosis are another type of disorder that cause congenital acroosteolysis."
+        }
+      ],
+      "name": "Other causes of bone loss in the fingers and toes"
+    },
+    {
+      "text": "The facial features can sometimes lead to a mistaken diagnosis of Down syndrome, but a chromosome test will show this is not the case. The condition can also be confused with Alagille syndrome because of a genetic link, or with lateral meningocele, which has similar features but is a different disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "She was initially suspected to have Down syndrome due to her characteristic facial features and atrial septal defect (ASD), but chromosome testing revealed a normal karyotype."
+        },
+        {
+          "src": "S7",
+          "quote": "There are studies on the differential diagnosis between HCS and lateral meningocele considering phenotypic similarities and with Alagille syndrome because of their genetic links."
+        }
+      ],
+      "name": "Conditions with similar facial features or genetic links"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "In a small study of 15 people with HCS, 82% of treatment courses showed an increase in bone density in the spine. However, the effect was less in older people, and the bone loss in the fingers and toes was not stopped. Bone density can drop quickly after the treatment is stopped.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "We describe the clinical features, treatment regimens and response to bisphosphonate treatment in 7 newly described patients aged 6-39 with HCS, and pooled the data with that from 8 previously published cases (a total of 17 courses of treatment in 15 individuals)."
+        },
+        {
+          "src": "S9",
+          "quote": "In 14 courses of treatment (82%), there was an increase in BMD with bisphosphonate treatment, but the impact (in terms of change in spinal BMD z-score) appeared to be less with advancing age (p = 0.01). There was no evidence that acro-osteolysis was prevented."
+        },
+        {
+          "src": "S9",
+          "quote": "Although individual response is variable and age-related, the data support a role for bisphosphonates in preventing or treating spinal osteoporosis in HCS, but bone loss from the lumbar spine may be rapid after cessation."
+        }
+      ],
+      "name": "Bisphosphonates",
+      "use": "To treat or prevent osteoporosis in the spine",
+      "watch": "Effect is less in older people; does not stop bone loss in fingers and toes; bone density may drop after stopping",
+      "standing": "In use"
+    },
+    {
+      "text": "Denosumab has been tried in people with HCS to increase bone mineral density, but the bone loss in the fingers and toes continued even with treatment.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Adami et al. tried obtaining an increase in bone mineral density with denosumab but acroosteolysis persisted."
+        }
+      ],
+      "name": "Denosumab",
+      "use": "To increase bone mineral density",
+      "watch": "Does not stop bone loss in fingers and toes",
+      "standing": "In trials"
+    },
+    {
+      "text": "Surgery is sometimes needed to correct spinal deformity. Because the bones are very weak, these operations are difficult. The results in the short term have been good in the few cases reported, but it is not known if the benefits last long-term.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Perhaps the largest operative concern in patients with HCS, however, is their limited bone quality."
+        },
+        {
+          "src": "S3",
+          "quote": "It is uncertain whether operative deformity correction and stabilization provide lasting beneficial outcomes in these patients given the expected skeletal progression."
+        },
+        {
+          "src": "S3",
+          "quote": "Six months following surgery, both patients reported excellent outcomes with significant improvement in symptoms."
+        }
+      ],
+      "name": "Surgery for spinal deformity",
+      "use": "To correct spinal deformity",
+      "watch": "Difficult due to weak bones; long-term benefit is uncertain",
+      "standing": "In use"
+    },
+    {
+      "text": "Vitamin D and calcium supplements are recommended to help support bone quality when appropriate.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Bone quality should be optimized with vitamin D and calcium supplementation when appropriate."
+        }
+      ],
+      "name": "Vitamin D and calcium",
+      "use": "To support bone quality",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "HCS is usually passed from parent to child in an autosomal dominant pattern, which means one copy of the changed gene is enough to cause the condition. However, some cases are new (sporadic), meaning the change happened for the first time in the child and neither parent has it.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S7",
+          "quote": "It has an autosomal dominant inheritance, although there are several sporadic non-hereditary cases."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Because the condition affects the bones and can cause mobility problems, it can be hard to do everyday activities. Some people may need help with walking or other tasks as the condition progresses. The condition can also affect a person's quality of life significantly.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The generalized osteoporosis and the development of acroosteolysis will cause fractures, difficulty with walking, and dependency for everyday life activities."
+        },
+        {
+          "src": "S10",
+          "quote": "HCS is characterized by progressive bone destruction, has complex wide-range clinical manifestations, and significantly impacts the patient's quality of life."
+        }
+      ],
+      "title": "Everyday life and mobility"
+    },
+    {
+      "text": "People with HCS may have dental problems, including early loss of teeth. Fractures are a prominent feature and are associated with significant morbidity.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Facial alterations: coarse and dysmorphic facies, elongated philtrum, micrognathia, low-set ears, telecanthus, sinofridia, bushy eyebrows, long eyelashes, wide nose, high arched palate, premature denture loss, jaw malocclusion, hirsutism, and hypertelorism."
+        },
+        {
+          "src": "S9",
+          "quote": "Fractures are a prominent feature and are associated with significant morbidity."
+        }
+      ],
+      "title": "Dental care and fractures"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How many cases have been reported?",
+      "a": {
+        "text": "Some sources say fewer than 100 cases have been described in the medical literature.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Hajdu-Cheney syndrome (HCS) is an exceedingly rare disease with fewer than 100 cases described in the medical literature."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say that as few as 50 cases have been reported to date.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "As few as 50 cases of this disease, for which there is currently no curative treatment, have been reported to date."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About diagnosis and genetics",
+      "qs": [
+        "What specific change in the NOTCH2 gene was found, and what does it mean for my child's condition?",
+        "Is there a chance this change was new (sporadic) or was it passed down from a parent?",
+        "Should other family members be offered genetic testing?"
+      ]
+    },
+    {
+      "when": "About treatment and bone health",
+      "qs": [
+        "What are the options for treating the bone thinning, and what are the benefits and risks of each?",
+        "How often will we need to have bone density scans, and what will the results tell us?",
+        "What can we do at home to help protect the bones and prevent falls?"
+      ]
+    },
+    {
+      "when": "About daily life and future care",
+      "qs": [
+        "What signs should we watch for that would mean we need to seek urgent medical help?",
+        "How can we support my child's dental health, and how often should they see a dentist?",
+        "What kind of support or equipment might help with mobility as the condition progresses?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanism by which the NOTCH2 mutation causes bone loss in humans is not fully understood. It is also not known whether surgical correction of spinal deformities provides lasting benefits, given that the underlying bone condition continues to progress.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Though the exact mechanism in humans is not yet known, the defect results in various skeletal abnormalities including severe osteoporosis placing these patients at high risk for progressive spinal deformity."
+        },
+        {
+          "src": "S3",
+          "quote": "It is uncertain whether operative deformity correction and stabilization provide lasting beneficial outcomes in these patients given the expected skeletal progression."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,674 @@
+{
+  "orpha": "395",
+  "slug": "homocystinuria-due-to-methylene-tetrahydrofolate-reductase-deficiency",
+  "name": "Homocystinuria due to methylene tetrahydrofolate reductase deficiency",
+  "synonyms": [
+    "MTHFR deficiency",
+    "Methylene tetrahydrofolate reductase deficiency"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:395",
+      "url": "https://www.orpha.net/en/disease/detail/395",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Huemer 2017: Guidelines for diagnosis and management of the cobalamin-related remethylation disorders cblC, cblD, cblE, cblF, cblG, cblJ and MTHFR deficiency",
+      "url": "https://doi.org/10.1007/s10545-016-9991-4",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Gales 2018: Adolescence/adult onset MTHFR deficiency may manifest as isolated and treatable distinct neuro-psychiatric syndromes",
+      "url": "https://doi.org/10.1186/s13023-018-0767-9",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Li 2026: Novel MTHFR variants manifesting with hereditary spastic paraplegia and recurrent pulmonary embolism: a case report and literature review of adult-onset severe MTHFR deficiency",
+      "url": "https://doi.org/10.1007/s10072-025-08801-8",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Yin 2024: Severe hyperhomocysteinemia due to MTHFR deficiency caused by a new mutation: A case report and literature review",
+      "url": "https://doi.org/10.11817/j.issn.1672-7347.2024.240214",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Huemer 2019: Phenotype, treatment practice and outcome in the cobalamin-dependent remethylation disorders and MTHFR deficiency: Data from the E-HOD registry",
+      "url": "https://doi.org/10.1002/jimd.12041",
+      "kind": "study"
+    },
+    "S9": {
+      "label": "Karalar 2026: Clinical spectrum and genetic landscape of MTHFR deficiency: a cohort study including novel variants",
+      "url": "https://doi.org/10.1007/s10072-026-09447-w",
+      "kind": "study"
+    },
+    "S11": {
+      "label": "FDA label: Cystadane",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=31a684d0-cd98-4e46-b43a-ccbd17c41559",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "MTHFR deficiency is a rare inherited condition. It stops the body making enough of a folate form needed to recycle homocysteine. This causes homocysteine to build up. It is treatable. Early treatment can prevent serious problems.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "5,10-methylenetetrahydrofolate reductase (MTHFR) deficiency leads to impaired provision of 5-MTHF resulting in decreased function of methionine synthase"
+      },
+      {
+        "src": "S2",
+        "quote": "Remethylation defects are rare inherited disorders in which impaired remethylation of homocysteine to methionine leads to accumulation of homocysteine and perturbation of numerous methylation reactions."
+      },
+      {
+        "src": "S2",
+        "quote": "We strongly recommend betaine treatment in individuals with MTHFR deficiency; it improves the outcome and prevents disease when given early."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "MTHFR deficiency is an autosomal recessive disorder. The enzyme 5,10-methylenetetrahydrofolate reductase is needed to make 5-methyltetrahydrofolate. When this step fails, homocysteine builds up in the blood, and the body's methylation reactions are disturbed.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "5,10-methylenetetrahydrofolate reductase (MTHFR) deficiency leads to impaired provision of 5-MTHF resulting in decreased function of methionine synthase"
+        },
+        {
+          "src": "S2",
+          "quote": "Remethylation defects are rare inherited disorders in which impaired remethylation of homocysteine to methionine leads to accumulation of homocysteine and perturbation of numerous methylation reactions."
+        }
+      ]
+    },
+    {
+      "text": "The condition can start in infancy or neonatal life, but it can also present at any age. In babies, common signs are feeding difficulties, low muscle tone, reduced alertness, and breathing pauses. In older children and adults, the picture often includes cognitive decline and psychiatric symptoms. A single neurological sign, such as epilepsy or a stiff gait, can be the only problem for years before the diagnosis is made.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S2",
+          "quote": "MTHFR deficiency mainly presents in early childhood but can potentially present at any age with a high prevalence of cognitive impairment."
+        },
+        {
+          "src": "S2",
+          "quote": "Neonates and young infants often manifest with feeding difficulties, decreased consciousness, hydrocephalus and muscular hypotonia. Apnoea is a frequent complication"
+        },
+        {
+          "src": "S5",
+          "quote": "A total of 41% presented a single neurological manifestation that could stay isolated during at least 3 years, delaying achievement of the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis is made by finding very high total homocysteine in the blood, usually above 50 micromoles per litre and often above 100. Methionine is low or normal, which helps separate this from other causes of high homocysteine. The diagnosis is confirmed by genetic testing of the MTHFR gene or by measuring enzyme activity in skin cells. Common gene variants such as C677T do not cause this severe form.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "THcy levels usually are >50 but mostly >100 μmol/L in untreated patients with remethylation disorders"
+        },
+        {
+          "src": "S2",
+          "quote": "Methionine is low or normal in remethylation disorders while it is usually elevated or at least borderline normal in CBS deficiency"
+        },
+        {
+          "src": "S2",
+          "quote": "We strongly recommend diagnostic confirmation by molecular genetic analysis and/or direct or indirect enzyme assays in cultured skin fibroblasts (or lymphocytes) in experienced laboratories."
+        },
+        {
+          "src": "S2",
+          "quote": "Polymorphisms in general including the most investigated thermolabile variant c.677C>T in MTHFR are not responsible for severe remethylation disorders"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown worldwide"
+    },
+    {
+      "text": "Blood marker",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "THcy levels usually are >50 but mostly >100 μmol/L in untreated patients with remethylation disorders"
+        }
+      ],
+      "value": "Homocysteine usually above 50 micromoles per litre"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Treatment",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We strongly recommend betaine treatment in individuals with MTHFR deficiency; it improves the outcome and prevents disease when given early."
+        }
+      ],
+      "value": "Betaine is strongly recommended"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A baby who is very sleepy, not feeding, or stopping their breathing needs urgent medical help. The guideline lists decreased consciousness and apnoea as part of the neonatal picture, and the registry notes that early treatment reduces severe complications.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Neonates and young infants often manifest with feeding difficulties, decreased consciousness, hydrocephalus and muscular hypotonia. Apnoea is a frequent complication"
+        },
+        {
+          "src": "S2",
+          "quote": "We strongly recommend to initiate treatment with parenteral hydroxocobalamin without delay in any suspected remethylation disorder; it significantly improves survival and incidence of severe complications."
+        }
+      ],
+      "sign": "A baby who is very sleepy, not feeding, or stopping their breathing"
+    }
+  ],
+  "how": [
+    {
+      "text": "A change in both copies of the MTHFR gene causes MTHFR deficiency.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "5,10-methylenetetrahydrofolate reductase (MTHFR) deficiency is an autosomal recessive metabolic disorder caused by biallelic pathogenic variants in the MTHFR gene."
+        }
+      ]
+    },
+    {
+      "text": "Without enough 5-methyltetrahydrofolate, the enzyme methionine synthase does not work well.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "5,10-methylenetetrahydrofolate reductase (MTHFR) deficiency leads to impaired provision of 5-MTHF resulting in decreased function of methionine synthase"
+        }
+      ]
+    },
+    {
+      "text": "Homocysteine builds up in the blood. The body's methylation reactions are disturbed. MTHFR deficiency impairs myelination and brain development.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Remethylation defects are rare inherited disorders in which impaired remethylation of homocysteine to methionine leads to accumulation of homocysteine and perturbation of numerous methylation reactions."
+        },
+        {
+          "src": "S9",
+          "quote": "Methylene tetrahydrofolate reductase (MTHFR) deficiency is a rare inherited metabolic disorder that impairs myelination and brain development, leading to primary clinical manifestations, particularly neurological deficits."
+        }
+      ]
+    },
+    {
+      "text": "The build-up and the missing methylation products are associated with problems in the brain, nerves, and blood vessels.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hyperhomocysteinaemias are predominantly associated with neurocognitive and vascular pathology."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the first month of life, babies may have feeding difficulties, low muscle tone, reduced alertness, seizures, and breathing pauses. Hydrocephalus, where there is too much fluid in the brain, can also occur.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Neonates and young infants often manifest with feeding difficulties, decreased consciousness, hydrocephalus and muscular hypotonia. Apnoea is a frequent complication"
+        },
+        {
+          "src": "S2",
+          "quote": "Neonates (0–28 days) Encephalopathy Lethargy, apnoea Feeding difficulties Muscular hypotonia Seizures Nystagmus Anaemia/thrombocytopenia or pancytopenia, megaloblastosis Haemolytic uremic syndrome Cardiomyopathy Hydrocephalus Pulmonary hypertension"
+        }
+      ],
+      "age": "Newborn and first month",
+      "title": "Newborn and first month"
+    },
+    {
+      "text": "In the first year, children may have poor weight gain, ongoing brain problems, seizures, and developmental delay or regression. Visual problems such as nystagmus, where the eyes move quickly back and forth, can appear.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Infants (1–12 months) Growth failure/poor weight gain Acute progressive encephalopathy/apnoea Chronic encephalopathy Muscular hypotonia Developmental disability/regression Seizures Recurrent acute behavioural changes/lethargy Visual inattention/Nystagmus Anaemia/thrombocytopenia or pancytopenia, megaloblastosis Haemolytic uremic syndrome Pulmonary hypertension"
+        }
+      ],
+      "age": "First year",
+      "title": "First year"
+    },
+    {
+      "text": "In childhood, symptoms can include walking problems, spasticity, seizures, behavioural or psychiatric changes, and cognitive decline. Blood clots can occur at this age.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Children (1–12 years) Chronic Encephalopathy Muscular hypotonia or spasticity Developmental disability/regression or dementia Seizures Neuropsychiatric disturbance/personality changes Intermittent acute behavioural changes/lethargy Acute progressive encephalopathy/apnoea Subacute degeneration of the cord Paraesthesia Incontinence Ataxia/spasticity Progressive limb weakness (legs>arms) Haemolytic uremic syndrome Thromboembolic events Recurrent venous thrombosis Pulmonary thromboembolism Cerebrovascular events Pulmonary hypertension"
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In adolescence and adulthood, the condition can present with cognitive decline, psychiatric symptoms, walking problems, and spasticity. Some adults have a single sign, such as epilepsy or a stiff gait, for years before diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Adolescents and adults (>12 years) Chronic encephalopathy Developmental disability/regression or dementia Neuropsychiatric disturbance Personality changes Intermittent acute behavioural changes/lethargy Acute progressive encephalopathy Subacute degeneration of the spinal cord Paraesthesia Incontinence Ataxia/spasticity Progressive limb weakness (legs>arms) Thromboembolic events Recurrent venous thrombosis Pulmonary thromboembolism Cerebrovascular events Pulmonary hypertension"
+        },
+        {
+          "src": "S5",
+          "quote": "A total of 41% presented a single neurological manifestation that could stay isolated during at least 3 years, delaying achievement of the diagnosis."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Adolescence and adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain and nerves are the main parts affected. People may have seizures, cognitive decline, walking problems, spasticity, and changes in the white matter of the brain seen on scans. The spinal cord can also be affected, causing numbness, weakness, and bladder problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Morphological central nervous system abnormality: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gait disturbance: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Subacute combined degeneration of the spinal cord may be the presenting symptom in late onset patients or the consequence of insufficient treatment. Symptoms are progressive and include numbness of lower extremities, gait disturbances, incontinence, progressive leg weakness with spastic paraparesis and tetraplegia"
+        },
+        {
+          "src": "S5",
+          "quote": "Brain MRI showed a mostly periventricular white matter changes in 71% of cases."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "The blood vessels can be affected, with a risk of blood clots in the legs, lungs, or brain. This can lead to deep vein thrombosis, pulmonary embolism, or stroke.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Deep venous thrombosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thromboembolic stroke: Occasional (29-5%)."
+        },
+        {
+          "src": "S6",
+          "quote": "We report a case associated with two novel MTHFR pathogenic variants manifesting this clinical phenotype."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Blood vessels"
+    },
+    {
+      "text": "Visual problems such as nystagmus and optic atrophy have been reported, though they are very rare.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Nystagmus: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Optic atrophy: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Blood and bone marrow problems are not typical. Megaloblastic anaemia, where the bone marrow makes large, immature red blood cells, is only rarely reported in older children and adults with long-standing neurological problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Individuals with MTHFR deficiency do not usually present with haematological abnormalities. There are just a few reports of older children and adults with megaloblastic anaemia in association with long-standing neurological manifestations"
+        }
+      ],
+      "part": "Blood and bone marrow",
+      "name": "Blood and bone marrow"
+    }
+  ],
+  "checks": [
+    {
+      "text": "The guideline recommends measuring plasma total homocysteine in any patient with neurological, visual, or haematological symptoms, spinal cord degeneration, atypical haemolytic uraemic syndrome, or unexplained blood clots.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We strongly recommend measuring plasma total homocysteine in any patient presenting with the combination of neurological and/or visual and/or haematological symptoms, subacute spinal cord degeneration, atypical haemolytic uraemic syndrome or unexplained vascular thrombosis."
+        }
+      ],
+      "organ": "Blood",
+      "test": "Plasma total homocysteine",
+      "who": "Anyone with neurological, visual, or haematological symptoms, spinal cord degeneration, atypical haemolytic uraemic syndrome, or unexplained blood clots",
+      "start": "When symptoms appear",
+      "repeat": "Not specified in the guideline"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The first test is a blood test for total homocysteine. In untreated people with this condition, levels are usually above 50 micromoles per litre and often above 100. The blood sample should be centrifuged within an hour or kept cold.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "THcy levels usually are >50 but mostly >100 μmol/L in untreated patients with remethylation disorders"
+        },
+        {
+          "src": "S2",
+          "quote": "We recommend the blood sample for tHcy to be centrifuged within an hour and kept at +4° or frozen until analysis."
+        }
+      ]
+    },
+    {
+      "text": "To separate this from other causes of high homocysteine, the team will also check methionine, methylmalonic acid, folate, and vitamin B12. Methionine is low or normal in MTHFR deficiency. It is high in cystathionine beta-synthase deficiency.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "To further discriminate remethylation disorders from other hyperhomocysteinaemias, determination of urinary (or plasma) MMA (Fowler and Jakobs ), plasma Met, blood acylcarnitine profile, serum vitamin B12 and folate are required and should promptly be determined"
+        },
+        {
+          "src": "S2",
+          "quote": "Methionine is low or normal in remethylation disorders while it is usually elevated or at least borderline normal in CBS deficiency"
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis is confirmed by genetic testing of the MTHFR gene or by measuring enzyme activity in skin cells. Most mutations are private, meaning they are found in only one family. The type of mutation does not predict how severe the condition will be.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We strongly recommend diagnostic confirmation by molecular genetic analysis and/or direct or indirect enzyme assays in cultured skin fibroblasts (or lymphocytes) in experienced laboratories."
+        },
+        {
+          "src": "S2",
+          "quote": "For MTHFR deficiency (OMIM 6070993) the majority of mutations are private and neither type nor location of mutation correlates with clinical phenotype"
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed because a single neurological sign, such as epilepsy or a stiff gait, can be the only problem for years. It can also be mistaken for other conditions that cause high homocysteine, such as vitamin B12 or folate deficiency.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A total of 41% presented a single neurological manifestation that could stay isolated during at least 3 years, delaying achievement of the diagnosis."
+        },
+        {
+          "src": "S2",
+          "quote": "All clinical presentations of genetic disorders of remethylation can be mimicked by common conditions, which reduce the availability of folate or cobalamin such as nutritional deficiency, acquired malabsorption or drug-associated effects"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Vitamin B12 or folate deficiency can look the same, with high homocysteine and sometimes anaemia. The difference is that in vitamin B12 deficiency, methylmalonic acid is also high. In folate deficiency, folate levels are low. In MTHFR deficiency, vitamin B12 and folate levels are normal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mild to moderate hyperhomocysteinaemia is common in vitamin B12 or folate deficiencies but also in very severe vitamin B6 deficiency and in patients with renal failure or hypothyroidism."
+        },
+        {
+          "src": "S2",
+          "quote": "While megaloblastic anaemia with increased MCV and hypersegmented neutrophils on blood film are found in both vitamin B12 and folate deficiencies, elevated MMA is only observed in functional vitamin B12 deficiency"
+        },
+        {
+          "src": "S2",
+          "quote": "In the case of normal serum vitamin B12 and folate levels, TC deficiency, primary remethylation and transulfuration disorders should be considered."
+        }
+      ],
+      "name": "Vitamin B12 or folate deficiency"
+    },
+    {
+      "text": "Cystathionine beta-synthase deficiency, another cause of homocystinuria, can be confused with MTHFR deficiency. The key difference is that methionine is high in cystathionine beta-synthase deficiency. It is low or normal in MTHFR deficiency.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The plasma Met concentration differentiates between remethylation disorders and deficiency of CBS, a key enzyme of the transulfuration pathway. Methionine is low or normal in remethylation disorders while it is usually elevated or at least borderline normal in CBS deficiency"
+        }
+      ],
+      "name": "Cystathionine beta-synthase deficiency"
+    },
+    {
+      "text": "Other rare genetic conditions can mimic this disorder, including transcobalamin deficiency, which is biochemically and clinically indistinguishable from some cobalamin disorders, and MTHFD1 deficiency, which affects folate metabolism and can cause mild high homocysteine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "transcobalamin (TC) deficiency is biochemically and clinically indistinguishable from combined cobalamin disorders"
+        },
+        {
+          "src": "S2",
+          "quote": "The recently discovered MTHFD1 deficiency (Watkins and Rosenblatt ) affects folate metabolism and can cause mild hyperhomocysteinaemia."
+        }
+      ],
+      "name": "Other rare genetic conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Betaine is a medicine that helps the body use a chemical called methyl. The guideline strongly recommends it for people with MTHFR deficiency. It says that giving it early can improve the result and stop the disease from getting worse.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "CYSTADANE is a methylating agent indicated in pediatric and adult patients for the treatment of homocystinuria to decrease elevated homocysteine blood concentrations."
+        },
+        {
+          "src": "S2",
+          "quote": "We strongly recommend betaine treatment in individuals with MTHFR deficiency; it improves the outcome and prevents disease when given early."
+        }
+      ],
+      "name": "Betaine",
+      "use": "To lower high homocysteine and improve the course of MTHFR deficiency",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Folic acid and vitamin B12 are used as part of metabolic treatment. In a case report of two adult siblings, treatment with B9, B12, and betaine stopped their seizures and allowed them to stop anti-epileptic drugs. In another case, betaine lowered homocysteine within a week and symptoms improved.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Upon diagnosis, both patients received metabolic treatment comprising B9, B12 and betaine which has stopped the occurrence of seizures, allowing discontinuation of anti-epileptic drugs."
+        },
+        {
+          "src": "S7",
+          "quote": "After betaine supplementation, the plasma homocysteine levels decreased within a week, and the symptoms improved."
+        }
+      ],
+      "name": "Folic acid and vitamin B12",
+      "use": "To support folate and B12 metabolism as part of treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Anti-epileptic drugs may be used to control seizures, but in the two adult siblings described, their seizures stopped after metabolic treatment and the drugs were stopped. This is from a small case report, so it may not apply to everyone.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Upon diagnosis, both patients received metabolic treatment comprising B9, B12 and betaine which has stopped the occurrence of seizures, allowing discontinuation of anti-epileptic drugs."
+        }
+      ],
+      "name": "Anti-epileptic drugs",
+      "use": "To control seizures",
+      "watch": "In the two adults described, seizures stopped after metabolic treatment and the drugs were stopped. This is from a small case report.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "MTHFR deficiency is inherited in an autosomal recessive way. This means a child needs to inherit two changed copies of the MTHFR gene to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S6",
+          "quote": "5,10-methylenetetrahydrofolate reductase (MTHFR) deficiency is an autosomal recessive metabolic disorder caused by biallelic pathogenic variants in the MTHFR gene."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Prenatal diagnosis is possible if the mutations in the affected child and the carrier status of the parents are known. The guideline recommends molecular genetic analysis from chorionic villi or amniotic fluid samples in individual cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If prenatal diagnosis is considered in individual cases we recommend to perform molecular genetic analysis from chorionic villi or amniotic fluid samples given that mutations in the index case and carrier status in the parents have been identified"
+        }
+      ],
+      "q": "Can we find out before the next baby is born?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Walking problems and spasticity can make movement harder. Gait disturbance and spasticity are very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gait disturbance: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Lower limb spasticity: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "The FDA label for betaine states that data from a small number of case reports and post-marketing experience have not found any drug-related risks for major birth defects, miscarriage, or negative outcomes for the mother or baby.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Available data from a limited number of published case reports and postmarketing experience with CYSTADANE use in pregnancy have not identified any drug associated risks for major birth defects, miscarriage, or adverse maternal or fetal outcomes."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Psychiatric symptoms, including psychotic episodes, can occur. Behavioural and psychiatric problems can evolve over time despite treatment in some cases, and late-onset cases may present with non-specific psychiatric symptoms that respond to treatment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Psychotic episodes: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "In early onset cases, behavioural problems and psychiatric symptoms can evolve over time despite treatment"
+        },
+        {
+          "src": "S2",
+          "quote": "Late-onset cases may present with rather non-specific psychiatric and behavioural symptoms, which respond well to timely treatment"
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does treatment fully reverse symptoms?",
+      "a": {
+        "text": "One case report says early treatment with betaine can fully reverse the symptoms, describing a 21-year-old whose homocysteine levels fell within a week and whose symptoms improved.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "In October 2022, the Second Xiangya Hospital of Central South University admitted a 21-year-old male patient with neuropsychiatric disorders, presenting primarily with cognitive decline, limb tremors, abnormal mental and behavioral symptoms, seizures, and gait disturbances. These symptoms had gradually developed over 5 years, worsening significantly in the past year. The patient's plasma homocysteine levels were 10 times higher than normal, and brain MRI revealed brain atrophy and significant abnormal signals in the bilateral paraventricular nuclei and heads of the bilateral caudate nuclei. Further genetic testing identified a paternal mutation c.1604G>A (p.R535Q) and a maternal mutation c.227T>G (p.L76R) of the MTHFR gene. After betaine supplementation, the plasma homocysteine levels decreased within a week, and the symptoms improved. The patient was ultimately diagnosed with severe hyperhomocysteinemia due to MTHFR deficiency. The c.227T>G (p.L76R) mutation represents a novel missense mutation in the MTHFR gene associated with MTHFR deficiency, but further research is needed to confirm its potential pathogenicity. Early treatment with betaine can fully reverse the symptoms."
+          }
+        ]
+      },
+      "b": {
+        "text": "A registry study suggests that treatment improves the clinical course and lowers the risk of illness, particularly when started early. However, brain and eye symptoms respond less well. The guideline also points out that even if the neurological condition stabilises or gets better, long-term effects remain in many patients, especially if treatment was delayed.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "Treatment improves the clinical course of remethylation disorders and reduces morbidity, especially if started early, but neurocognitive and eye symptoms are less responsive."
+          },
+          {
+            "src": "S2",
+            "quote": "Even if the neurologic status stabilises or improves with therapy, the sequelae remain in a large proportion of patients (Whitehead ; Watkins and Rosenblatt ), especially if the initiation of treatment was delayed or insufficient"
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the exact result of the genetic test, and what does it mean for my child's treatment?",
+        "How often will we need to check homocysteine levels, and what level is the target?",
+        "What signs should we watch for that would mean we need to seek help urgently?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "How will we know if the treatment is working, and how quickly should we see improvement?",
+        "What are the common side effects of betaine, and what should we do if they appear?",
+        "Can we stop any other medicines, such as anti-epileptic drugs, if the treatment is working well?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What support is available for learning, behaviour, or mental health?",
+        "How will we manage the risk of blood clots, and what symptoms should we look for?",
+        "What should we know about having more children, and can we have genetic counselling?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact way the build-up of homocysteine and the missing methylation products cause the symptoms is not fully understood. The guideline lists five main hypotheses, including direct toxicity of metabolites, missing products, impaired methylation capacity, oxidative stress, and impaired non-enzymatic protein functions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Our understanding of the pathophysiology of the remethylation disorders and MTHFR deficiency is incomplete. At present, there are five main hypotheses: (A) direct toxicity of metabolites, (B) missing products, (C) impaired methylation capacity, (D) oxidative stress, (E) impaired non-enzymatic protein functions."
+        }
+      ]
+    },
+    {
+      "text": "The worldwide prevalence of the condition is unknown, according to Orphanet.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "There is insufficient data on the effectiveness of newborn screening programmes for MTHFR deficiency.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, sufficient data on efficacy of NBS programs for these disorders is lacking."
+        }
+      ]
+    }
+  ]
+}

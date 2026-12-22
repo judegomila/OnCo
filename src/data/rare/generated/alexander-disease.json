@@ -1,0 +1,751 @@
+{
+  "orpha": "58",
+  "slug": "alexander-disease",
+  "name": "Alexander disease",
+  "synonyms": [
+    "AxD"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:58",
+      "url": "https://www.orpha.net/en/disease/detail/58",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Yoshida 2011: Nationwide survey of Alexander disease in Japan and proposed new guidelines for diagnosis",
+      "url": "https://doi.org/10.1007/s00415-011-6056-3",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Sosunov 2018: Alexander disease: an astrocytopathy that produces a leukodystrophy",
+      "url": "https://doi.org/10.1111/bpa.12601",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Messing 2018: Alexander disease",
+      "url": "https://doi.org/10.1016/b978-0-444-64076-5.00044-2",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Hagemann 2022: Alexander disease: models, mechanisms, and medicine",
+      "url": "https://doi.org/10.1016/j.conb.2021.10.002",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Messing 2019: Refining the concept of GFAP toxicity in Alexander disease",
+      "url": "https://doi.org/10.1186/s11689-019-9290-0",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Pajares 2023: Alexander disease: the road ahead",
+      "url": "https://doi.org/10.4103/1673-5374.369097",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Grossi 2024: A systematic review and meta-analysis of GFAP gene variants in Alexander disease",
+      "url": "https://doi.org/10.1038/s41598-024-75383-4",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Benzoni 2020: Severe worsening of adult-onset Alexander disease after minor head trauma: Report of two patients and review of the literature",
+      "url": "https://doi.org/10.1016/j.jocn.2020.03.033",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Yoshida 2020: Clinical characteristics of Alexander disease",
+      "url": "https://doi.org/10.2217/nmt-2020-0022",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Mura 2021: Alexander disease evolution over time: data from an Italian cohort of pediatric-onset patients",
+      "url": "https://doi.org/10.1016/j.ymgme.2021.11.009",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Suthar 2025: Neurological manifestations and clinical outcomes in pediatric Alexander disease: single-center cohort and identification of novel GFAP variants",
+      "url": "https://doi.org/10.1016/j.braindev.2025.104488",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "NCT04849741: A Study to Evaluate the Safety and Efficacy of Zilganersen (ION373) in Patients With Alexander Disease (AxD)",
+      "url": "https://clinicaltrials.gov/study/NCT04849741",
+      "kind": "trial"
+    },
+    "S22": {
+      "label": "FDA label: ZANVASTRO",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=af6ca330-46d3-4ed6-b2af-bd6db3133fd1",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Alexander disease is a rare brain condition that damages the white matter. It can begin in infancy, childhood, or adulthood, and symptoms include seizures, muscle stiffness, and swallowing problems.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Alexander disease (AxD) is a rare neurodegenerative disorder characterized by white matter degeneration and formation of cytoplasmic inclusions."
+      },
+      {
+        "src": "S10",
+        "quote": "Patients can be distinguished based on the age of onset (AOO) of the disease: infantile (0–2 years), juvenile (3–12 years), and adult (> 13 years), characterized by progressively increasing severity ."
+      },
+      {
+        "src": "S1",
+        "quote": "Seizure: Very frequent (99-80%). Spasticity: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Dysphagia: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Alexander disease is a primary astrocyte disorder caused by pathogenic variants in the GFAP gene, which encodes the major intermediate filament protein of astrocytes. The condition is classified as a leukodystrophy because the astrocyte pathology leads to white matter degeneration and variable neuronal loss.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Alexander Disease (AxD) is a degenerative disorder caused by mutations in the GFAP gene, which encodes the major intermediate filament of astrocytes. As other cells in the CNS do not express GFAP, AxD is a primary astrocyte disease."
+        },
+        {
+          "src": "S4",
+          "quote": "AxD is also characterized by white matter degeneration, a pathology that has led it to be included in the \"leukodystrophies.\" Furthermore, variable degrees of neuronal loss take place."
+        }
+      ]
+    },
+    {
+      "text": "The disease is inherited in an autosomal dominant pattern, with most variants being heterozygous. A large proportion of cases arise from de novo mutations, particularly in severe early-onset forms, while inherited variants are more common in adult-onset disease.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "With the exception of one participant known to date, all GFAP variants are heterozygous, thus conferring the disease autosomal dominant inheritance."
+        },
+        {
+          "src": "S10",
+          "quote": "Typically, Arg variants arise de novo , particularly in severe early-onset cases. Conversely, non-Arg changes are more common in adult-onset ALXDRD, and are often inherited as an autosomal dominant trait."
+        }
+      ]
+    },
+    {
+      "text": "Clinical presentation varies widely by age of onset. Infantile and juvenile forms typically feature developmental delay, seizures, macrocephaly, and frontal white matter abnormalities on MRI. Adult-onset disease is characterized by bulbar signs, muscle weakness, and signal abnormalities or atrophy of the medulla oblongata and cervical spinal cord.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The main characteristics of infantile and juvenile AxD include delayed psychomotor development or mental retardation, convulsions, macrocephaly, and predominant cerebral white matter abnormalities in the frontal lobe on brain MRI."
+        },
+        {
+          "src": "S2",
+          "quote": "The main characteristics of adult AxD include bulbar signs, muscle weakness with hyperreflexia, and signal abnormalities and/or atrophy of medulla oblongata and cervical spinal cord on MRI."
+        }
+      ]
+    },
+    {
+      "text": "Definitive diagnosis requires genetic testing for GFAP variants, as clinical features can overlap with other conditions and lead to misdiagnosis. GFAP levels in cerebrospinal fluid and blood may also be elevated and could serve as biomarkers for monitoring treatment response.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "To ensure correct diagnosis of AxD, the physician should understand the importance of the process of GFAP genetic testing, which provides definitive diagnosis."
+        },
+        {
+          "src": "S8",
+          "quote": "This phenomenon begins in the astrocyte, but is also evident in the cerebrospinal fluid (CSF) of most patients and even in blood of some. The release of detectable levels of GFAP into body fluids that are more accessible for biopsy is a feature that may prove useful for following the response to experimental therapies."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Cause",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Alexander Disease (AxD) is a degenerative disorder caused by mutations in the GFAP gene, which encodes the major intermediate filament of astrocytes."
+        }
+      ],
+      "value": "GFAP gene mutation"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Prevalence in Japan",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prevalence of AxD in Japan was estimated to be approximately 1 case per 2.7 million individuals."
+        }
+      ],
+      "value": "1 in 2.7 million"
+    },
+    {
+      "text": "Approved treatment",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "ZANVASTRO is indicated for the treatment of Alexander disease in pediatric and adult patients."
+        }
+      ],
+      "value": "Zilganersen (ZANVASTRO)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A harmful change in the GFAP gene is present. This is usually a single copy, called heterozygous. The change can be passed down from a parent or can appear new, called de novo.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "With the exception of one participant known to date, all GFAP variants are heterozygous, thus conferring the disease autosomal dominant inheritance."
+        },
+        {
+          "src": "S10",
+          "quote": "Regarding the genetic variants, 28.9% are identified as de novo , 11.1% are inherited, and the occurrence is unknown in 60% of cases."
+        }
+      ]
+    },
+    {
+      "text": "The changed GFAP protein stops the normal building of intermediate filaments. These are structural proteins inside astrocytes. Astrocytes are support cells in the brain.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Remarkably, the mutant proteins display a dominant behavior disrupting the assembly of the intermediate filament network and eliciting the formation of characteristic protein aggregates, known as Rosenthal fibers, in the cytoplasm of astrocytes."
+        },
+        {
+          "src": "S4",
+          "quote": "Alexander Disease (AxD) is a degenerative disorder caused by mutations in the GFAP gene, which encodes the major intermediate filament of astrocytes. As other cells in the CNS do not express GFAP, AxD is a primary astrocyte disease."
+        }
+      ]
+    },
+    {
+      "text": "This leads to the accumulation of protein aggregates called Rosenthal fibers and a toxic gain-of-function in the astrocytes.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Alexander disease is a primary disorder of astrocytes caused by gain-of-function mutations in the gene for glial fibrillary acidic protein (GFAP), which lead to protein aggregation and a reactive astrocyte response, with devastating effects on the central nervous system."
+        },
+        {
+          "src": "S9",
+          "quote": "Remarkably, the mutant proteins display a dominant behavior disrupting the assembly of the intermediate filament network and eliciting the formation of characteristic protein aggregates, known as Rosenthal fibers, in the cytoplasm of astrocytes."
+        }
+      ]
+    },
+    {
+      "text": "The damaged astrocytes can no longer support neurons and oligodendrocytes properly, leading to white matter degeneration (leukodystrophy) and neuronal loss.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "AxD is also characterized by white matter degeneration, a pathology that has led it to be included in the \"leukodystrophies.\" Furthermore, variable degrees of neuronal loss take place."
+        },
+        {
+          "src": "S9",
+          "quote": "Either due to the impairment of supporting functions or toxic effects of astrocytes carrying mutant GFAP, intercellular communication with neurons, and putatively with oligodendrocytes forming the myelin around axons, and brain homeostasis are compromised in AxD leading to neurodegeneration."
+        }
+      ]
+    },
+    {
+      "text": "The resulting damage to the brain and spinal cord causes the clinical symptoms, which vary depending on the age of onset and the specific brain regions affected.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The clinical features of ALXDRD vary from infantile-onset cerebral white matter involvement to adult-onset brainstem involvement."
+        },
+        {
+          "src": "S2",
+          "quote": "The main characteristics of adult AxD include bulbar signs, muscle weakness with hyperreflexia, and signal abnormalities and/or atrophy of medulla oblongata and cervical spinal cord on MRI."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Neonatal (under 30 days): May present with hydrocephalus secondary to aqueductal stenosis and a rapidly evolving course.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "A further classification in the infantile subgroup has been introduced to recognize neonatal ALXDRD, i.e. infants aged less than 30 days of age, who occasionally present with hydrocephalus secondary to aqueductal stenosis ."
+        },
+        {
+          "src": "S14",
+          "quote": "One patient suffered from a Neonatal presentation and showed a rapidly evolving course which led to death within the second year of life (Type Ia)."
+        }
+      ],
+      "age": "Neonatal (under 30 days)",
+      "title": "Neonatal"
+    },
+    {
+      "text": "Infantile (0-2 years): Characterized by seizures, megalencephaly (enlarged head), gradual loss of intellectual function, and developmental delay.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "While infantile patients are generally characterized by seizures, megalencephaly, gradual loss of intellectual function, and developmental delay"
+        },
+        {
+          "src": "S10",
+          "quote": "Patients can be distinguished based on the age of onset (AOO) of the disease: infantile (0–2 years), juvenile (3–12 years), and adult (> 13 years), characterized by progressively increasing severity ."
+        }
+      ],
+      "age": "Infantile (0-2 years)",
+      "title": "Infantile"
+    },
+    {
+      "text": "Juvenile (3-12 years): Features can include delayed psychomotor development, convulsions, macrocephaly, and frontal white matter abnormalities on MRI.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The main characteristics of infantile and juvenile AxD include delayed psychomotor development or mental retardation, convulsions, macrocephaly, and predominant cerebral white matter abnormalities in the frontal lobe on brain MRI."
+        },
+        {
+          "src": "S10",
+          "quote": "Patients can be distinguished based on the age of onset (AOO) of the disease: infantile (0–2 years), juvenile (3–12 years), and adult (> 13 years), characterized by progressively increasing severity ."
+        }
+      ],
+      "age": "Juvenile (3-12 years)",
+      "title": "Juvenile"
+    },
+    {
+      "text": "Adult (over 13 years): Typically presents with bulbar signs (affecting speech and swallowing), muscle weakness with hyperreflexia, and signal abnormalities or atrophy of the medulla oblongata and cervical spinal cord on MRI.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The main characteristics of adult AxD include bulbar signs, muscle weakness with hyperreflexia, and signal abnormalities and/or atrophy of medulla oblongata and cervical spinal cord on MRI."
+        },
+        {
+          "src": "S10",
+          "quote": "Patients can be distinguished based on the age of onset (AOO) of the disease: infantile (0–2 years), juvenile (3–12 years), and adult (> 13 years), characterized by progressively increasing severity ."
+        }
+      ],
+      "age": "Adult (over 13 years)",
+      "title": "Adult"
+    }
+  ],
+  "body": [
+    {
+      "text": "White matter degeneration, particularly in the frontal lobes in infantile/juvenile forms, and brainstem (medulla oblongata) involvement in adult forms. Can cause macrocephaly/megalencephaly (enlarged head), seizures, intellectual disability, and developmental delay.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The main characteristics of infantile and juvenile AxD include delayed psychomotor development or mental retardation, convulsions, macrocephaly, and predominant cerebral white matter abnormalities in the frontal lobe on brain MRI."
+        },
+        {
+          "src": "S2",
+          "quote": "The main characteristics of adult AxD include bulbar signs, muscle weakness with hyperreflexia, and signal abnormalities and/or atrophy of medulla oblongata and cervical spinal cord on MRI."
+        },
+        {
+          "src": "S1",
+          "quote": "Macrocephaly: Very frequent (99-80%). Intellectual disability: Very frequent (99-80%). Seizure: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Signal abnormalities and/or atrophy of the cervical spinal cord, particularly in adult-onset disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The main characteristics of adult AxD include bulbar signs, muscle weakness with hyperreflexia, and signal abnormalities and/or atrophy of medulla oblongata and cervical spinal cord on MRI."
+        }
+      ],
+      "part": "Spinal cord",
+      "name": "Spinal cord"
+    },
+    {
+      "text": "Spasticity (muscle stiffness), hyperreflexia (overactive reflexes), and clonus are very frequent. Gait disturbance is frequent. Muscle weakness is occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Spasticity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hyperreflexia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Clonus: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gait disturbance: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Muscle weakness: Occasional (29-5%)."
+        }
+      ],
+      "part": "Muscles and movement",
+      "name": "Muscles and movement"
+    },
+    {
+      "text": "Abnormality of speech or vocalization is very frequent. Dysarthria (slurred speech) and dysphagia (difficulty swallowing) are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of speech or vocalization: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysarthria: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysphagia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Speech and swallowing",
+      "name": "Speech and swallowing"
+    },
+    {
+      "text": "Abnormality of eye movement, ptosis (drooping eyelid), nystagmus (involuntary eye movements), and diplopia (double vision) are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of eye movement: Frequent (79-30%). Ptosis: Frequent (79-30%). Nystagmus: Frequent (79-30%). Diplopia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Abnormal autonomic nervous system physiology is occasional, and can manifest as hyperhidrosis (excessive sweating), hypothermia, hypotension, or hypertension.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal autonomic nervous system physiology: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hyperhidrosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypothermia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypotension: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertension: Occasional (29-5%)."
+        }
+      ],
+      "part": "Autonomic nervous system",
+      "name": "Autonomic nervous system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "MRI findings are characteristic but vary by age of onset. Infantile/juvenile forms show predominant cerebral white matter abnormalities in the frontal lobe. Adult forms show signal abnormalities and/or atrophy of the medulla oblongata and cervical spinal cord.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The main characteristics of infantile and juvenile AxD include delayed psychomotor development or mental retardation, convulsions, macrocephaly, and predominant cerebral white matter abnormalities in the frontal lobe on brain MRI."
+        },
+        {
+          "src": "S2",
+          "quote": "The main characteristics of adult AxD include bulbar signs, muscle weakness with hyperreflexia, and signal abnormalities and/or atrophy of medulla oblongata and cervical spinal cord on MRI."
+        }
+      ]
+    },
+    {
+      "text": "Misdiagnosis can occur because different clinical features are seen in infantile and adult forms. Neonatal and juvenile types may present atypically and delay correct diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, a definitive diagnosis remains difficult because of uncertain prevalence, and different clinical features seen in infantile AxD and adult AxD may lead to confusion and misdiagnosis."
+        },
+        {
+          "src": "S17",
+          "quote": "Neonatal and juvenile types may present atypically and delay correct diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Alexander disease can be mistaken for other conditions, particularly because of the variable clinical presentation. The different features in infantile versus adult forms can lead to confusion.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, a definitive diagnosis remains difficult because of uncertain prevalence, and different clinical features seen in infantile AxD and adult AxD may lead to confusion and misdiagnosis."
+        }
+      ],
+      "name": "Other conditions"
+    },
+    {
+      "text": "Adult-onset Alexander disease can be confused with other more prevalent neurodegenerative disorders. Increased awareness has led to its inclusion in the differential diagnosis of these conditions.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "This shift could be attributed to heightened awareness and recognition of ALXDRD in the differential diagnosis of other more prevalent neurodegenerative disorders."
+        }
+      ],
+      "name": "Other neurodegenerative disorders"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Zilganersen, sold as ZANVASTRO, is a type of medicine called an antisense oligonucleotide. It is used to treat Alexander disease in children and adults.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "ZANVASTRO is indicated for the treatment of Alexander disease in pediatric and adult patients. ZANVASTRO is a glial fibrillary acidic protein (GFAP)-directed antisense oligonucleotide indicated for the treatment of Alexander disease in pediatric and adult patients."
+        },
+        {
+          "src": "S19",
+          "quote": "The purpose of this study is to evaluate the safety and efficacy of zilganersen (ION373) in improving or stabilizing gross motor function across the full range of affected domains in patients with AxD."
+        }
+      ],
+      "name": "Zilganersen (ZANVASTRO)",
+      "use": "Treatment of Alexander disease",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Antiepileptic drugs are used to manage seizures, which are a very frequent feature of the disease.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "From the clinical perspective, in lack of treatment, the therapeutic approaches employed to date are symptomatic and include antiepileptic drugs, supportive strategies, and surgical procedures, such as shunt surgery in case treatment of a hydrocephalous is needed."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Very frequent (99-80%)."
+        }
+      ],
+      "name": "Antiepileptic drugs",
+      "use": "Management of seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Shunt surgery may be needed to treat hydrocephalus, which is an occasional feature of the disease, particularly in the neonatal form.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "From the clinical perspective, in lack of treatment, the therapeutic approaches employed to date are symptomatic and include antiepileptic drugs, supportive strategies, and surgical procedures, such as shunt surgery in case treatment of a hydrocephalous is needed."
+        },
+        {
+          "src": "S10",
+          "quote": "A further classification in the infantile subgroup has been introduced to recognize neonatal ALXDRD, i.e. infants aged less than 30 days of age, who occasionally present with hydrocephalus secondary to aqueductal stenosis ."
+        }
+      ],
+      "name": "Shunt surgery",
+      "use": "Treatment of hydrocephalus",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Supportive strategies are part of the therapeutic approach, as there is no standard treatment.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "From the clinical perspective, in lack of treatment, the therapeutic approaches employed to date are symptomatic and include antiepileptic drugs, supportive strategies, and surgical procedures, such as shunt surgery in case treatment of a hydrocephalous is needed. Nevertheless, there is no standard treatment."
+        }
+      ],
+      "name": "Supportive strategies",
+      "use": "General management",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Alexander disease is inherited in an autosomal dominant pattern. This means a change in one copy of the gene is enough to cause the disorder. Most variants are heterozygous.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "With the exception of one participant known to date, all GFAP variants are heterozygous, thus conferring the disease autosomal dominant inheritance."
+        }
+      ],
+      "q": "Inheritance pattern"
+    },
+    {
+      "text": "A significant proportion of cases are caused by de novo (new) mutations, meaning they were not inherited from a parent. This is particularly common in severe early-onset forms. However, inherited variants do occur, and in these cases, the risk of recurrence exists.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Typically, Arg variants arise de novo , particularly in severe early-onset cases. Conversely, non-Arg changes are more common in adult-onset ALXDRD, and are often inherited as an autosomal dominant trait. In fact, in these cases, the risk of recurrence exists since the manifestation and progression of symptoms frequently occur beyond the reproductive years."
+        }
+      ],
+      "q": "De novo vs. inherited"
+    },
+    {
+      "text": "When a variant is inherited, it is more often passed from the mother. The reason for this is not known.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Of the inherited variants, mostly are maternally transmitted (60.7%), compared to 24.6% that are paternally transmitted ( p < 0.01)"
+        },
+        {
+          "src": "S10",
+          "quote": "Unfortunately, the explanation for why the inherited GFAP variants are predominantly of maternal origin is not known"
+        }
+      ],
+      "q": "Parental transmission"
+    }
+  ],
+  "living": [
+    {
+      "text": "The disease can affect movement, speech, swallowing, and cognitive function.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Spasticity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of speech or vocalization: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysphagia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Patients with Alexander disease may experience emotional lability and depression, which are frequent features.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Emotional lability: Frequent (79-30%). Depression: Frequent (79-30%)."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "There is no data on the use of the approved treatment, zilganersen, in pregnant women. The benefits of breastfeeding for a child's development and health should be considered. This should be weighed against the mother's need for the medicine. It should also be weighed against any possible harmful effects on the breastfed child.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "There are no available data on ZANVASTRO use in pregnant women to inform drug-associated risk of major birth defects, miscarriage, or adverse maternal or fetal outcomes."
+        },
+        {
+          "src": "S22",
+          "quote": "The developmental and health benefits of breastfeeding should be considered along with the mother’s clinical need for ZANVASTRO and any potential adverse effects on the breastfed child from ZANVASTRO or from the underlying maternal condition."
+        }
+      ],
+      "title": "Pregnancy and breastfeeding"
+    },
+    {
+      "text": "Clinicians should inform patients with adult-onset Alexander disease to minimize the risk of head trauma, as there are reports of rapid worsening after minor head trauma.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Clinicians should inform ALXDRD patients to minimize the risk of head trauma."
+        },
+        {
+          "src": "S12",
+          "quote": "We report two AO-ALXDRD cases with rapid worsening after minor head trauma."
+        }
+      ],
+      "title": "Head trauma"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Prevalence of adult-onset cases",
+      "a": {
+        "text": "A systematic review and meta-analysis revealed a higher than expected percentage of adult patients with Alexander disease, suggesting a substantial proportion of adult cases that may have been previously overlooked.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "In an attempt to clarify the effects of GFAP variants in ALXDRD, numerous studies were collected and analyzed. In particular, we systematically searched for GFAP variants associated with ALXDRD and collected information on the location within the gene and protein, prediction of deleteriousness/pathogenicity, occurrence, sex and country of origin of patients, DNA source, genetic testing, and clinical signs. To identify possible associations, statistical analyses and meta-analyses were applied, thus revealing a higher than expected percentage of adult patients with ALXDRD."
+          }
+        ]
+      },
+      "b": {
+        "text": "Earlier reports and classifications often emphasized the high prevalence of infantile cases, which may have led to an under-recognition of adult-onset disease.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "Unlike the initially reported high prevalence of infantile cases , our observations reveal a substantial proportion of adult ALXDRD patients, which allowed us to identify previously overlooked correlations."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About diagnosis and genetics",
+      "qs": [
+        "What specific GFAP variant does my child have, and what does that mean for their prognosis?",
+        "Was the variant inherited or is it a new (de novo) mutation?",
+        "What is the chance of this happening again in another child of ours?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Is my child a candidate for zilganersen (ZANVASTRO)?",
+        "What are the most common side effects of zilganersen, and how will we monitor for them?",
+        "What supportive therapies are available to help with my child's symptoms?"
+      ]
+    },
+    {
+      "when": "About daily life and future",
+      "qs": [
+        "What kind of support services (e.g., speech therapy, physical therapy, occupational therapy) would be helpful for my child?",
+        "How can we prepare for changes in my child's abilities over time?",
+        "What should we watch for that would mean we need to seek urgent medical help?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact ways in which GFAP mutations cause disease are not well understood. Many parts of Alexander disease are still a mystery. This includes the first events in GFAP building up and astrocyte damage. It also includes the link between astrocyte problems and myelin loss. It also includes the differences in age of onset and how severe the disease is.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The precise mechanisms by which mutations lead to disease are poorly understood."
+        },
+        {
+          "src": "S7",
+          "quote": "Despite these efforts, many aspects of Alexander disease have remained enigmatic, particularly the initiating events in GFAP accumulation and astrocyte pathology, the relation between astrocyte dysfunction and myelin deficits, and the variability in age of onset and disease severity."
+        }
+      ]
+    },
+    {
+      "text": "The role of the different GFAP forms is not known. Their effect on the structure and function of intermediate filaments is also unknown. The effect of oxidative post-translational changes on normal and changed GFAP is only just being studied.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The role of the different GFAP isoforms and their impact on intermediate filament structure, and function remain unknown. Furthermore, it is needed to decipher how AxD mutations impact the synthesis of the isoforms, their structure and their ability to incorporate into the network. The impact of oxidative posttranslational modifications on wt and the mutated GFAPs is only starting to be studied"
+        }
+      ]
+    },
+    {
+      "text": "It is not known why inherited GFAP changes are mostly from the mother.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Unfortunately, the explanation for why the inherited GFAP variants are predominantly of maternal origin is not known"
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how closely GFAP levels in the cerebrospinal fluid and blood match those in the brain and spinal cord. This is important for checking how an individual is responding to treatment.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "For Alexander disease, application of the ASO approach to treatment will require better understanding of how closely the GFAP levels in CSF and blood reflect those in the brain and spinal cord, so that each individual’s response to treatment can be assessed in the least invasive way possible."
+        }
+      ]
+    }
+  ]
+}

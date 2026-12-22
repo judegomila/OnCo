@@ -1,0 +1,439 @@
+{
+  "orpha": "2623",
+  "slug": "geleophysic-dysplasia",
+  "name": "Geleophysic dysplasia",
+  "synonyms": [
+    "Geleophysic dwarfism"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2623",
+      "url": "https://www.orpha.net/en/disease/detail/2623",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Cheng 2018: A report of three families with FBN1-related acromelic dysplasias and review of literature for genotype-phenotype correlation in geleophysic dysplasia",
+      "url": "https://doi.org/10.1016/j.ejmg.2017.11.018",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Scott 2005: Natural history of cardiac involvement in geleophysic dysplasia",
+      "url": "https://doi.org/10.1002/ajmg.a.30450",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Lee 2013: A Japanese child with geleophysic dysplasia caused by a novel mutation of FBN1",
+      "url": "https://doi.org/10.1016/j.gene.2012.10.060",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Geleophysic dysplasia is a rare genetic condition that affects the skeleton, skin, and heart. It causes short stature, short hands and feet, and thickened skin, and can lead to serious heart valve problems.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Geleophysic dysplasia (GD) is a rare disorder characterized by severe short stature, short hands and feet, limited joint mobility, skin thickening, characteristic facial features (e.g., a \"happy\" face), and cardiac valvular disorders that often result in an early death."
+      },
+      {
+        "src": "S1",
+        "quote": "Geleophysic dysplasia. ORPHA:2623. Also called: Geleophysic dwarfism."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Geleophysic dysplasia is a rare skeletal dysplasia characterized by short stature, short hands and feet, limited joint mobility, and thickened skin. It is caused by mutations in the ADAMTSL2 or FBN1 genes. The condition is associated with characteristic facial features, including a 'happy' face, full cheeks, a shortened nose, and a long, flat philtrum.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Geleophysic dysplasia (GD) is a rare disorder characterized by severe short stature, short hands and feet, limited joint mobility, skin thickening, characteristic facial features (e.g., a \"happy\" face), and cardiac valvular disorders that often result in an early death."
+        },
+        {
+          "src": "S4",
+          "quote": "The genes ADAMTSL2 (a disintegrin-like and metalloprotease with thrombospondin type 1 motif-like 2) and FBN1 (fibrillin 1) were recently identified as causative genes for GD."
+        },
+        {
+          "src": "S4",
+          "quote": "At the age of 11 months, she was referred to our hospital because of very short stature for her age (-4.4 standard deviations of the age-matched value) and a \"happy\" face with full cheeks, a shortened nose, hypertelorism, and a long and flat philtrum, characteristic of GD."
+        }
+      ]
+    },
+    {
+      "text": "Cardiac involvement is a major feature of the condition, frequently presenting as valvular disease. This can lead to secondary hypertrophy and cardiac failure. In two children described in a study, pulmonary stenosis was recognized within a few months of birth. The cardiac involvement can be progressive, even in apparently stable forms of the disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The condition is frequently associated with cardiac valvular disease, which may result in secondary hypertrophy and cardiac failure."
+        },
+        {
+          "src": "S3",
+          "quote": "Pulmonary stenosis was recognized in both within a few months of birth."
+        },
+        {
+          "src": "S3",
+          "quote": "The natural history of his disorder highlights that the cardiac involvement seen in apparently stable forms of geleophysic dysplasia is frequently progressive."
+        }
+      ]
+    },
+    {
+      "text": "Genetic studies have identified mutations in the FBN1 gene, specifically in the transforming growth factor-β-binding protein-like domain 5 (TB5), as a cause of the condition. There is a genotype-phenotype correlation, where certain facial features like a long flat philtrum and thin upper lip are more consistently found in patients with ADAMTSL2 mutations than those with FBN1 mutations.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Similar to the previously reported cases of GD, the mutation in the current patient was located in the TB5 domain, which suggests that abnormalities in this domain of FBN1 are responsible for GD."
+        },
+        {
+          "src": "S2",
+          "quote": "We found that tip-toeing gait, long flat philtrum and thin upper upper lip were more consistently found in GD patients with ADAMTSL2 mutations than in those with FBN1 mutations."
+        }
+      ]
+    },
+    {
+      "text": "The condition is extremely rare, with fewer than 1 in 1,000,000 cases worldwide. It can be inherited in an autosomal recessive or autosomal dominant pattern. Other common features include conductive hearing impairment, recurrent ear infections, and airway obstruction.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Conductive hearing impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent ear infections: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Airway obstruction: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Short stature",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (99-80%)"
+    },
+    {
+      "text": "Cardiac valvular disease",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The condition is frequently associated with cardiac valvular disease, which may result in secondary hypertrophy and cardiac failure."
+        }
+      ],
+      "value": "Frequent"
+    },
+    {
+      "text": "Short hands and feet",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Geleophysic dysplasia (GD) is a rare disorder characterized by severe short stature, short hands and feet, limited joint mobility, skin thickening, characteristic facial features (e.g., a \"happy\" face), and cardiac valvular disorders that often result in an early death."
+        }
+      ],
+      "value": "Characteristic"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 / 1 000 000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the ADAMTSL2 or FBN1 gene is present.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The genes ADAMTSL2 (a disintegrin-like and metalloprotease with thrombospondin type 1 motif-like 2) and FBN1 (fibrillin 1) were recently identified as causative genes for GD."
+        }
+      ]
+    },
+    {
+      "text": "This leads to abnormal development of the skeleton, skin, and heart.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Geleophysic dysplasia (GD) is a rare disorder characterized by severe short stature, short hands and feet, limited joint mobility, skin thickening, characteristic facial features (e.g., a \"happy\" face), and cardiac valvular disorders that often result in an early death."
+        }
+      ]
+    },
+    {
+      "text": "At 11 months, the child was sent to hospital because she was very short for her age. Her height was 4.4 standard deviations below the average for her age. She had a 'happy' face with full cheeks, a short nose, wide-set eyes, and a long, flat area between the nose and upper lip. These features are typical of Geleophysic dysplasia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At the age of 11 months, she was referred to our hospital because of very short stature for her age (-4.4 standard deviations of the age-matched value) and a \"happy\" face with full cheeks, a shortened nose, hypertelorism, and a long and flat philtrum, characteristic of GD."
+        }
+      ]
+    },
+    {
+      "text": "Heart valve problems, such as pulmonary stenosis, can develop and worsen over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pulmonary stenosis was recognized in both within a few months of birth."
+        },
+        {
+          "src": "S3",
+          "quote": "The natural history of his disorder highlights that the cardiac involvement seen in apparently stable forms of geleophysic dysplasia is frequently progressive."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the womb, the condition can cause intrauterine growth retardation and polyhydramnios.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intrauterine growth retardation: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Polyhydramnios: Frequent (79-30%)."
+        }
+      ],
+      "age": "Prenatal",
+      "title": "Prenatal"
+    },
+    {
+      "text": "At 11 months, very short stature and characteristic facial features are visible. In two children described in a study, pulmonary stenosis was recognized within a few months of birth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At the age of 11 months, she was referred to our hospital because of very short stature for her age (-4.4 standard deviations of the age-matched value) and a \"happy\" face with full cheeks, a shortened nose, hypertelorism, and a long and flat philtrum, characteristic of GD."
+        },
+        {
+          "src": "S3",
+          "quote": "Pulmonary stenosis was recognized in both within a few months of birth."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "In childhood, the child may experience recurrent ear infections, conductive hearing impairment, and airway obstruction. Cardiac problems can become more significant and may require surgical intervention.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Recurrent ear infections: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Conductive hearing impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Airway obstruction: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "The younger child shows no signs of cardiac decompensation at the age of 7 years whilst her older cousin has developed a significant pulmonary gradient requiring surgical intervention in the second decade of life."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skeleton is affected, causing short stature, short hands and feet, and limited joint mobility.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Geleophysic dysplasia (GD) is a rare disorder characterized by severe short stature, short hands and feet, limited joint mobility, skin thickening, characteristic facial features (e.g., a \"happy\" face), and cardiac valvular disorders that often result in an early death."
+        }
+      ],
+      "part": "Skeleton",
+      "name": "Skeleton"
+    },
+    {
+      "text": "The skin becomes thickened.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Geleophysic dysplasia (GD) is a rare disorder characterized by severe short stature, short hands and feet, limited joint mobility, skin thickening, characteristic facial features (e.g., a \"happy\" face), and cardiac valvular disorders that often result in an early death."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The heart can develop valvular disease, such as pulmonary stenosis, which can lead to cardiac failure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The condition is frequently associated with cardiac valvular disease, which may result in secondary hypertrophy and cardiac failure."
+        },
+        {
+          "src": "S3",
+          "quote": "Pulmonary stenosis was recognized in both within a few months of birth."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The face has characteristic features, including a 'happy' face, full cheeks, a shortened nose, and a long, flat philtrum.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At the age of 11 months, she was referred to our hospital because of very short stature for her age (-4.4 standard deviations of the age-matched value) and a \"happy\" face with full cheeks, a shortened nose, hypertelorism, and a long and flat philtrum, characteristic of GD."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "The ears can be affected by recurrent infections and conductive hearing impairment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Recurrent ear infections: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Conductive hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [
+    {
+      "text": "Geleophysic dysplasia is a clinically distinct entity from other acromelic dysplasias, such as Weill-Marchesani syndrome and Acromicric dysplasia, which share characteristics like short stature, short hands, and stiff joints.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Weill-Marchesani syndrome (WMS), Geleophysic dysplasia (GD) and Acromicric dysplasia (AD) are clinically distinct entities within this group of disorders and are characterized by short stature, short hands, stiff joints, skin thickening, facial anomalies, normal intelligence and skeletal abnormalities."
+        }
+      ],
+      "name": "Weill-Marchesani syndrome and Acromicric dysplasia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgical intervention may be required for significant heart valve problems, such as a significant pulmonary gradient.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The younger child shows no signs of cardiac decompensation at the age of 7 years whilst her older cousin has developed a significant pulmonary gradient requiring surgical intervention in the second decade of life."
+        }
+      ],
+      "name": "Surgical intervention for heart valve problems",
+      "use": "To treat significant heart valve problems",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can be inherited in an autosomal recessive or autosomal dominant pattern. This means it can be passed from parents to children.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ],
+      "q": "How is the condition inherited?"
+    },
+    {
+      "text": "The genes ADAMTSL2 and FBN1 were identified as causative genes for the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The genes ADAMTSL2 (a disintegrin-like and metalloprotease with thrombospondin type 1 motif-like 2) and FBN1 (fibrillin 1) were recently identified as causative genes for GD."
+        }
+      ],
+      "q": "What genetic tests are available?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with the condition may experience recurrent ear infections and conductive hearing impairment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Recurrent ear infections: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Conductive hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "title": "Hearing and ears"
+    },
+    {
+      "text": "Airway obstruction is a frequent feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Airway obstruction: Frequent (79-30%)."
+        }
+      ],
+      "title": "Breathing"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific genetic test confirmed the diagnosis?",
+        "Which gene mutation was found, and what does that mean for my child's health?",
+        "Are there any other conditions that look similar that we should be aware of?"
+      ]
+    },
+    {
+      "when": "Heart health",
+      "qs": [
+        "How often should my child's heart be checked?",
+        "What are the signs that the heart valve problem is getting worse?",
+        "What are the options if surgery is needed?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "How can we support my child's hearing and ear health?",
+        "What can we do to help with breathing difficulties?",
+        "Are there any special considerations for school or physical activity?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "A large-scale study involving multidisciplinary collaboration is needed to consolidate the findings on the relationship between specific gene mutations and the physical features of the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A large scale study involving multidisciplinary collaboration would be needed to consolidate our findings."
+        }
+      ]
+    }
+  ]
+}

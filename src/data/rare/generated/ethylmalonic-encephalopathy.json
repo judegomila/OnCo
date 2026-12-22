@@ -1,0 +1,552 @@
+{
+  "orpha": "51188",
+  "slug": "ethylmalonic-encephalopathy",
+  "name": "Ethylmalonic encephalopathy",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:51188",
+      "url": "https://www.orpha.net/en/disease/detail/51188",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kitzler 2019: Acute and Chronic Management in an Atypical Case of Ethylmalonic Encephalopathy",
+      "url": "https://doi.org/10.1007/8904_2018_136",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Walsh 2010: Novel ETHE1 mutation in a carrier couple having prior offspring affected with ethylmalonic encephalopathy: Genetic analysis, clinical management and reproductive outcome",
+      "url": "https://doi.org/10.3892/mmr_00000243",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Grings 2022: Mitochondrial Dysfunction and Redox Homeostasis Impairment as Pathomechanisms of Brain Damage in Ethylmalonic Encephalopathy: Insights from Animal and Human Studies",
+      "url": "https://doi.org/10.1007/s10571-020-00976-2",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Platt 2023: Ethylmalonic Encephalopathy: a literature review and two new cases of mild phenotype",
+      "url": "https://doi.org/10.1007/s10072-023-06904-8",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Tao 2020: Identification of a novel homozygous nonsense variant in a Chinese patient with ethylmalonic encephalopathy and a genotype-phenotype spectrum review",
+      "url": "https://doi.org/10.1016/j.cca.2020.05.051",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Yoon 2001: Therapeutic trial in the first three Asian cases of ethylmalonic encephalopathy: response to riboflavin",
+      "url": "https://doi.org/10.1023/a:1013948409790",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Ethylmalonic encephalopathy is a rare inherited metabolic disorder that damages the brain and body. It is caused by a build-up of a toxic gas called hydrogen sulfide, which the body cannot break down properly. This leads to severe brain damage, chronic diarrhea, and bleeding spots on the skin.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Ethylmalonic encephalopathy (EE) is a severe intoxication disorder caused by mutations in the ETHE1 gene that encodes a mitochondrial sulfur dioxygenase involved in the catabolism of hydrogen sulfide."
+      },
+      {
+        "src": "S4",
+        "quote": "Patients usually present with early onset severe brain damage associated to encephalopathy, chronic hemorrhagic diarrhea and vascular lesions with petechial purpura and orthostatic acrocyanosis whose pathophysiology is poorly known."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Ethylmalonic encephalopathy (EE) is a rare, autosomal recessive metabolic disorder caused by mutations in the ETHE1 gene. This gene provides instructions for making an enzyme in the mitochondria that breaks down hydrogen sulfide (H2S). When this enzyme is missing or not working, H2S builds up to toxic levels in the body, leading to a condition known as an intoxication-type metabolic disorder.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ethylmalonic encephalopathy (EE) is a rare intoxication-type metabolic disorder with multisystem involvement. It is caused by mutations in ETHE1, which encodes the ETHE1 enzyme in the mitochondrial matrix that plays a key role in hydrogen sulfide (H 2 S) detoxification acting as a sulphur dioxygenase."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "In EE, the body builds up hydrogen sulfide and a waste product called thiosulfate. It also builds up ethylmalonic acid. This happens because hydrogen sulfide blocks an enzyme called short-chain acyl-CoA dehydrogenase. The condition starts in infancy or in the newborn period.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is biochemically characterized by tissue accumulation of hydrogen sulfide and its by-product thiosulfate, as well as of ethylmalonic acid due to hydrogen sulfide-induced inhibition of short-chain acyl-CoA dehydrogenase."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "EE is a condition passed down in a way that a child needs two faulty copies of the gene, one from each parent. It causes a steady worsening of brain and nerve function. Most children do not live past the age of ten. In a review of 70 cases, eight had a milder form and a slower decline in brain and nerve function.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ethylmalonic encephalopathy (EE) is an autosomally recessive inherited disorder with a relentlessly progressive decline in neurological function, usually fatal by the age of ten."
+        },
+        {
+          "src": "S5",
+          "quote": "Of the 70 cases, eight had a mild phenotype and slow neurological progression with low levels of ethylmalonic acid (EMA) and C4 acylcarnitine."
+        }
+      ]
+    },
+    {
+      "text": "Beyond the brain, EE affects the blood vessels and the gut. Patients often experience chronic hemorrhagic diarrhea and vascular lesions that cause petechial purpura (small red or purple spots on the skin) and orthostatic acrocyanosis (bluish discoloration of the hands and feet when standing). The exact reason for these vascular changes is not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients usually present with early onset severe brain damage associated to encephalopathy, chronic hemorrhagic diarrhea and vascular lesions with petechial purpura and orthostatic acrocyanosis whose pathophysiology is poorly known."
+        }
+      ]
+    },
+    {
+      "text": "Measuring ethylmalonic acid and C4 acylcarnitine during a metabolic crisis is key to diagnosing EE. This can help start treatment early and prevent further brain crises. Patients with harmful changes in the ETHE1 gene have very high thiosulfate levels. This is a reliable sign of hydrogen sulfide levels.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Measuring EMA and C4 acylcarnitine during metabolic attacks is critical to diagnosing EE, allowing for early treatment initiation to prevent further encephalopathic crises."
+        },
+        {
+          "src": "S2",
+          "quote": "Patients with pathogenic mutations in ETHE1 have markedly increased thiosulfate, which is a reliable index of H 2 S levels."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "The main cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ETHE1."
+        }
+      ],
+      "value": "ETHE1 gene"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or Neonatal"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two copies of a non-working ETHE1 gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "EE is caused by changes in the ETHE1 gene. This gene makes the ETHE1 enzyme in the mitochondria. The enzyme helps break down hydrogen sulfide. It acts as a sulphur dioxygenase.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is caused by mutations in ETHE1, which encodes the ETHE1 enzyme in the mitochondrial matrix that plays a key role in hydrogen sulfide (H 2 S) detoxification acting as a sulphur dioxygenase."
+        }
+      ]
+    },
+    {
+      "text": "In EE, the body builds up hydrogen sulfide and a waste product called thiosulfate.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is biochemically characterized by tissue accumulation of hydrogen sulfide and its by-product thiosulfate, as well as of ethylmalonic acid due to hydrogen sulfide-induced inhibition of short-chain acyl-CoA dehydrogenase."
+        }
+      ]
+    },
+    {
+      "text": "The toxic gas stops an enzyme called short-chain acyl-CoA dehydrogenase from working, leading to a build-up of ethylmalonic acid.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is biochemically characterized by tissue accumulation of hydrogen sulfide and its by-product thiosulfate, as well as of ethylmalonic acid due to hydrogen sulfide-induced inhibition of short-chain acyl-CoA dehydrogenase."
+        }
+      ]
+    },
+    {
+      "text": "People with EE often have severe brain damage early on. This is linked to encephalopathy, which is brain swelling or inflammation. They also have long-lasting diarrhoea with blood. They can have blood vessel problems, small purple spots on the skin, and blue or purple hands and feet when standing.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients usually present with early onset severe brain damage associated to encephalopathy, chronic hemorrhagic diarrhea and vascular lesions with petechial purpura and orthostatic acrocyanosis whose pathophysiology is poorly known."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "EE starts in infancy or in the newborn period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Early signs"
+    },
+    {
+      "text": "EE starts in infancy or in the newborn period. People with EE often have severe brain damage early on. This is linked to encephalopathy, which is brain swelling or inflammation. They also have long-lasting diarrhoea with blood. They can have blood vessel problems, small purple spots on the skin, and blue or purple hands and feet when standing.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S4",
+          "quote": "Patients usually present with early onset severe brain damage associated to encephalopathy, chronic hemorrhagic diarrhea and vascular lesions with petechial purpura and orthostatic acrocyanosis whose pathophysiology is poorly known."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Progression"
+    },
+    {
+      "text": "EE is a condition passed down in a way that a child needs two faulty copies of the gene, one from each parent. It causes a steady worsening of brain and nerve function. Most children do not live past the age of ten.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ethylmalonic encephalopathy (EE) is an autosomally recessive inherited disorder with a relentlessly progressive decline in neurological function, usually fatal by the age of ten."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Long-term impact"
+    }
+  ],
+  "body": [
+    {
+      "text": "The most severe damage occurs here, leading to encephalopathy (brain swelling or dysfunction), low muscle tone, loss of skills, seizures, and abnormal movements.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Encephalopathy: Very frequent (99-80%). Ethylmalonic aciduria: Very frequent (99-80%). Petechiae: Frequent (79-30%). Acrocyanosis: Frequent (79-30%). Intellectual disability: Frequent (79-30%). Seizure: Frequent (79-30%). Ataxia: Frequent (79-30%). Generalized hypotonia: Frequent (79-30%). Failure to thrive: Frequent (79-30%). Diarrhea: Frequent (79-30%). Abnormality of extrapyramidal motor function: Frequent (79-30%). Developmental regression: Frequent (79-30%). Lactic acidosis: Frequent (79-30%). Abnormal pyramidal sign: Frequent (79-30%). Abnormal basal ganglia MRI signal intensity: Frequent (79-30%). Neurodevelopmental delay: Frequent (79-30%). Retinal vascular tortuosity: Frequent (79-30%). Abnormal brainstem MRI signal intensity: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Neurological"
+    },
+    {
+      "text": "Chronic diarrhea is a very common feature and can sometimes be hemorrhagic (containing blood).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients usually present with early onset severe brain damage associated to encephalopathy, chronic hemorrhagic diarrhea and vascular lesions with petechial purpura and orthostatic acrocyanosis whose pathophysiology is poorly known."
+        }
+      ],
+      "part": "Gastrointestinal system",
+      "name": "Digestive"
+    },
+    {
+      "text": "People with EE often have blood vessel problems, small purple spots on the skin, and blue or purple hands and feet when standing.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients usually present with early onset severe brain damage associated to encephalopathy, chronic hemorrhagic diarrhea and vascular lesions with petechial purpura and orthostatic acrocyanosis whose pathophysiology is poorly known."
+        }
+      ],
+      "part": "Skin and blood vessels",
+      "name": "Vascular"
+    },
+    {
+      "text": "Retinal vascular tortuosity (twisting of the blood vessels in the retina) is a frequent finding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Retinal vascular tortuosity: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Ocular"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Genetic testing can identify variants in the ETHE1 gene, as shown in a patient where it identified a homozygous nonsense variant.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The patient displayed recurrent petechiae, intermittent jaundice, protracted diarrhea, and extensive developmental regression. Genetic testing identified a homozygous nonsense variant, c.295C > T (p. Q99*), in the ETHE1 gene."
+        }
+      ]
+    },
+    {
+      "text": "Patients with harmful changes in the ETHE1 gene have very high thiosulfate levels. Measuring ethylmalonic acid and C4 acylcarnitine during a metabolic crisis is key to diagnosing EE.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with pathogenic mutations in ETHE1 have markedly increased thiosulfate, which is a reliable index of H 2 S levels."
+        },
+        {
+          "src": "S5",
+          "quote": "Measuring EMA and C4 acylcarnitine during metabolic attacks is critical to diagnosing EE, allowing for early treatment initiation to prevent further encephalopathic crises."
+        }
+      ]
+    },
+    {
+      "text": "Brain scans (MRI) show abnormal basal ganglia signal intensity in frequent cases (79-30%) and abnormal brainstem signal intensity in occasional cases (29-5%).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal basal ganglia MRI signal intensity: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal brainstem MRI signal intensity: Occasional (29-5%)."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Metronidazole (MNZ) is an antibiotic used to lower the chronic load of hydrogen sulfide in the body.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recently introduced treatment strategies in EE, such as combined use of metronidazole (MNZ) and N-acetylcysteine (NAC), are aimed at lowering chronic H 2 S load."
+        }
+      ],
+      "name": "Metronidazole",
+      "use": "To lower chronic hydrogen sulfide levels",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "N-acetylcysteine (NAC) is used alongside metronidazole in a treatment strategy aimed at lowering chronic hydrogen sulfide load.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recently introduced treatment strategies in EE, such as combined use of metronidazole (MNZ) and N-acetylcysteine (NAC), are aimed at lowering chronic H 2 S load."
+        }
+      ],
+      "name": "N-acetylcysteine",
+      "use": "To lower chronic hydrogen sulfide levels",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Continuous renal replacement therapy (CRRT) was employed during an acute episode of metabolic decompensation to regain metabolic control.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "During an acute episode of metabolic decompensation, we employed continuous renal replacement therapy (CRRT) to regain metabolic control."
+        }
+      ],
+      "name": "Continuous renal replacement therapy (CRRT)",
+      "use": "To regain metabolic control during acute crises",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In a small study of three patients, slight improvement in motor functions, cognitive behaviours and chronic mucoid diarrhoea was observed after treatment with riboflavin and/or coenzyme Q10.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In all three cases, we observed slight improvement in motor functions, cognitive behaviours and chronic mucoid diarrhoea after treatment with riboflavin and/or coenzyme Q10 treatment."
+        }
+      ],
+      "name": "Riboflavin and Coenzyme Q10",
+      "use": "To improve motor function and diarrhea",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Liver transplantation has been considered as a treatment option, but experience with it is currently limited.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Reducing the accumulation and inducing detoxification of sulfide is the main long-term treatment strategy for EE, including metronidazole, N-acetylcysteine (NAC), dietary modification, liver transplantation and continuous renal replacement therapy (CRRT)."
+        },
+        {
+          "src": "S5",
+          "quote": "Experience with liver transplantation, diet and CRRT, is currently limited."
+        }
+      ],
+      "name": "Liver transplantation",
+      "use": "To reduce sulfide accumulation",
+      "watch": "Experience is currently limited.",
+      "standing": "In use"
+    },
+    {
+      "text": "Changing the diet is part of the main long-term treatment for EE. The aim is to reduce the build-up of sulfide and help the body break it down.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Reducing the accumulation and inducing detoxification of sulfide is the main long-term treatment strategy for EE, including metronidazole, N-acetylcysteine (NAC), dietary modification, liver transplantation and continuous renal replacement therapy (CRRT)."
+        }
+      ],
+      "name": "Dietary modification",
+      "use": "To manage the condition",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "EE is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S3",
+          "quote": "Ethylmalonic encephalopathy (EE) is an autosomally recessive inherited disorder with a relentlessly progressive decline in neurological function, usually fatal by the age of ten."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "EE is passed down in a way that a child needs two faulty copies of the gene, one from each parent. If a child is diagnosed, the family should have careful genetic testing and advice. This is especially important if the parents want more children.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S3",
+          "quote": "A diagnosis of EE should initiate careful genetic evaluation and counselling, particularly if the parents intend to have additional offspring."
+        }
+      ],
+      "q": "What are the chances for future children?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Ethylmalonic encephalopathy (EE) is a genetic condition passed down from both parents. It causes a steady and unending loss of brain and nerve function. Most children with this condition do not live past the age of ten. Starting a team-based treatment plan early, using several therapies together, is essential. This helps stop permanent damage to the nervous system.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ethylmalonic encephalopathy (EE) is an autosomally recessive inherited disorder with a relentlessly progressive decline in neurological function, usually fatal by the age of ten."
+        },
+        {
+          "src": "S5",
+          "quote": "An early multidisciplinary approach with combination therapies is vital to prevent irreversible neurological damage."
+        }
+      ],
+      "title": "Daily care"
+    },
+    {
+      "text": "Pregnancy and family planning are significant concerns for parents who are carriers. Genetic analysis can be used to provide a confirmatory diagnosis and to discuss options such as pre-implantation genetic diagnosis or the use of donor sperm.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A diagnosis of EE should initiate careful genetic evaluation and counselling, particularly if the parents intend to have additional offspring."
+        },
+        {
+          "src": "S3",
+          "quote": "Although consideration was given to in vitro fertilisation, embryo biopsy and single gene pre-implantation genetic diagnosis, the couple decided to first utilise a less aggressive therapeutic approach with donor sperm insemination."
+        }
+      ],
+      "title": "Family planning"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the disease always fatal in early childhood?",
+      "a": {
+        "text": "EE is a condition passed down in a way that a child needs two faulty copies of the gene, one from each parent. It causes a steady worsening of brain and nerve function. Most children do not live past the age of ten.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Ethylmalonic encephalopathy (EE) is an autosomally recessive inherited disorder with a relentlessly progressive decline in neurological function, usually fatal by the age of ten."
+          }
+        ]
+      },
+      "b": {
+        "text": "A review of 70 reported cases found that eight had a milder phenotype with slow neurological progression and low levels of ethylmalonic acid and C4 acylcarnitine. The current age of alive patients with this milder phenotype was significantly higher than in the classical phenotype.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Of the 70 cases, eight had a mild phenotype and slow neurological progression with low levels of ethylmalonic acid (EMA) and C4 acylcarnitine."
+          },
+          {
+            "src": "S5",
+            "quote": "The current age of alive patients in the published articles with mild phenotype was significantly higher than the classical phenotype. (p=0.002)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific mutations in the ETHE1 gene were found, and how might they affect the severity of the condition?",
+        "What are the expected biochemical markers we should monitor, and how often should we have blood and urine tests?",
+        "What is the plan for managing acute metabolic crises if they occur?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How will we know if the current treatment with metronidazole and N-acetylcysteine is working?",
+        "What are the signs of a metabolic decompensation that should make us go to the hospital immediately?",
+        "Are there any dietary changes we should make at home to help manage the condition?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the options for genetic testing for other family members who might be carriers?",
+        "What should we expect in terms of the child's development and what kind of support services are available?",
+        "Are there any clinical trials or new treatments we should be aware of?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact reason for the vascular changes seen in EE, such as petechial purpura and orthostatic acrocyanosis, is not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients usually present with early onset severe brain damage associated to encephalopathy, chronic hemorrhagic diarrhea and vascular lesions with petechial purpura and orthostatic acrocyanosis whose pathophysiology is poorly known."
+        }
+      ]
+    },
+    {
+      "text": "The precise pathogenesis of ethylmalonic encephalopathy has not been fully elucidated.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The precise pathogenesis of ethylmalonic encephalopathy has not been fully elucidated, but riboflavin treatment may be helpful."
+        }
+      ]
+    }
+  ]
+}

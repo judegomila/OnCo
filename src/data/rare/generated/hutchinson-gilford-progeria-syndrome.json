@@ -1,0 +1,437 @@
+{
+  "orpha": "740",
+  "slug": "hutchinson-gilford-progeria-syndrome",
+  "name": "Hutchinson-Gilford progeria syndrome",
+  "synonyms": [
+    "HGPS",
+    "Progeria"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:740",
+      "url": "https://www.orpha.net/en/disease/detail/740",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Rajan 2025: Anesthetic management of a child with Hutchinson-Gilford progeria syndrome",
+      "url": "https://doi.org/10.4103/joacp.joacp_90_24",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Ozmarasali 2026: Epidural hematoma in a pediatric patient with Hutchinson-Gilford progeria syndrome: management considerations: a case report",
+      "url": "https://doi.org/10.1186/s41016-026-00431-z",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Ahmed 2018: Hutchinson-Gilford Progeria Syndrome: A Premature Aging Disease",
+      "url": "https://doi.org/10.1007/s12035-017-0610-7",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Harhouri 2018: An overview of treatment strategies for Hutchinson-Gilford Progeria syndrome",
+      "url": "https://doi.org/10.1080/19491034.2018.1460045",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Benedicto 2021: Molecular and Cellular Mechanisms Driving Cardiovascular Disease in Hutchinson-Gilford Progeria Syndrome: Lessons Learned from Animal Models",
+      "url": "https://doi.org/10.3390/cells10051157",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Piekarowicz 2019: Hutchinson-Gilford Progeria Syndrome-Current Status and Prospects for Gene Therapy Treatment",
+      "url": "https://doi.org/10.3390/cells8020088",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Cisneros 2023: Hutchinson-Gilford Progeria Syndrome: Cellular Mechanisms and Therapeutic Perspectives",
+      "url": "https://doi.org/10.1016/j.arcmed.2023.06.002",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Gordon 2016: Clinical Trial of the Protein Farnesylation Inhibitors Lonafarnib, Pravastatin, and Zoledronic Acid in Children With Hutchinson-Gilford Progeria Syndrome",
+      "url": "https://doi.org/10.1161/circulationaha.116.022188",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "FDA label: Zokinvy",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=956a142f-35d6-4fe3-8aef-7e4878d275ed",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Hutchinson-Gilford progeria syndrome is a genetic condition that makes the body age much faster than usual. It is caused by a change in the LMNA gene and leads to cardiovascular complications.",
+    "evidence": [
+      {
+        "src": "S12",
+        "quote": "Hutchinson-Gilford progeria syndrome (HGPS) is a sporadic, autosomal dominant disorder characterized by premature and accelerated aging symptoms leading to death at the mean age of 14.6 years usually due to cardiovascular complications."
+      },
+      {
+        "src": "S12",
+        "quote": "HGPS is caused by a de novo point mutation in the LMNA gene encoding the intermediate filament proteins lamins A and C which are structural components of the nuclear lamina."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The main health problems come from the heart and blood vessels. The blood vessels become stiff and develop atherosclerosis, which can lead to heart attacks or strokes. This is the main reason people with the condition die, typically during the first or second decade of life.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Patients develop severe vascular alterations, mainly massive vascular smooth muscle cell loss, vessel stiffening, calcification, fibrosis, and generalized atherosclerosis, as well as electrical, structural, and functional anomalies in the heart."
+        },
+        {
+          "src": "S14",
+          "quote": "As a result, most HGPS patients die of myocardial infarction, heart failure, or stroke typically during the first or second decade of life."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for the condition. One medicine, lonafarnib, has been approved to reduce the risk of death. It is a farnesyl transferase inhibitor.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Despite these insights, no curative treatment exists; currently, only the farnesyl transferase inhibitor lonafarnib has been approved by the Food and Drug Administration (FDA), reported to extend life expectancy by approximately 1.6 years."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "What causes it",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "HGPS is caused by a de novo point mutation in the LMNA gene encoding the intermediate filament proteins lamins A and C which are structural components of the nuclear lamina."
+        }
+      ],
+      "value": "LMNA gene change"
+    },
+    {
+      "text": "Main health risk",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "As a result, most HGPS patients die of myocardial infarction, heart failure, or stroke typically during the first or second decade of life."
+        }
+      ],
+      "value": "Heart and blood vessel problems"
+    },
+    {
+      "text": "Approved medicine",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "currently, only the farnesyl transferase inhibitor lonafarnib has been approved by the Food and Drug Administration (FDA), reported to extend life expectancy by approximately 1.6 years."
+        }
+      ],
+      "value": "Lonafarnib"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A sudden drop in alertness or a new weakness after even a small bump to the head can be a sign of bleeding inside the skull. This needs emergency care because the blood vessels are very fragile and the bleeding can get worse quickly.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "HGPS patients are highly susceptible to intracranial hemorrhage even after minor trauma due to progerin-induced vasculopathy."
+        },
+        {
+          "src": "S5",
+          "quote": "In the presence of an acute traumatic EDH in HGPS, the choice of surgical intervention is dictated by the unpredictable and rapid expansion of the hematoma following a lucid interval, which poses an immediate life-threatening risk due to the underlying vascular fragility."
+        }
+      ],
+      "sign": "Confusion, drowsiness, or weakness after a head bump"
+    }
+  ],
+  "how": [
+    {
+      "text": "A new change in the LMNA gene happens in the child. This gene is responsible for making a protein that helps hold the cell's nucleus in shape.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "HGPS is caused by a de novo point mutation in the LMNA gene encoding the intermediate filament proteins lamins A and C which are structural components of the nuclear lamina."
+        }
+      ]
+    },
+    {
+      "text": "Because of the change, the cell makes an abnormal protein called progerin instead of the normal one.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "This mutation leads to the production of a truncated toxic form of lamin A, issued from aberrant splicing and called progerin."
+        }
+      ]
+    },
+    {
+      "text": "The progerin builds up in the cell's nucleus and sticks to the inside of the nuclear membrane. This damages the nucleus and makes the cell work poorly.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Progerin is aberrantly anchored to the nuclear envelope disrupting a plethora of molecular processes; nonetheless, how progerin exerts a cascade of deleterious alterations at the cellular and systemic levels is not fully understood."
+        }
+      ]
+    },
+    {
+      "text": "The damage to the blood vessels and heart gets worse over time, which can lead to serious problems like heart attacks or strokes.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "As a result, most HGPS patients die of myocardial infarction, heart failure, or stroke typically during the first or second decade of life."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, the child may look normal or have only a few subtle signs. The condition is not usually obvious right away.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "It could not be diagnosed at birth, but after the age of 2 years, visible, prominent symptoms can be observed."
+        }
+      ],
+      "age": "Birth to 2 years",
+      "title": "Early signs"
+    },
+    {
+      "text": "Doctors could not spot the condition when the baby was born. However, clear signs usually appear once the child is over 2 years old.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "It could not be diagnosed at birth, but after the age of 2 years, visible, prominent symptoms can be observed."
+        }
+      ],
+      "age": "After 2 years",
+      "title": "Visible changes"
+    },
+    {
+      "text": "In the first or second decade of life, the risk of serious heart and blood vessel problems is high. This is when heart attacks or strokes are most likely to happen.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "As a result, most HGPS patients die of myocardial infarction, heart failure, or stroke typically during the first or second decade of life."
+        }
+      ],
+      "age": "First or second decade",
+      "title": "Highest risk"
+    }
+  ],
+  "body": [
+    {
+      "text": "The layer of fat under the skin is lost, and the veins can become swollen.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "HGPS is characterized by the presence of aging-associated symptoms, including lack of subcutaneous fat, alopecia, swollen veins, growth retardation, age spots, joint contractures, osteoporosis, cardiovascular pathology, and death due to heart attacks and strokes in childhood."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin changes"
+    },
+    {
+      "text": "The bones can become thin and brittle, and the joints can become stiff.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "HGPS is characterized by the presence of aging-associated symptoms, including lack of subcutaneous fat, alopecia, swollen veins, growth retardation, age spots, joint contractures, osteoporosis, cardiovascular pathology, and death due to heart attacks and strokes in childhood."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Bone and joint problems"
+    },
+    {
+      "text": "The heart and blood vessels are affected by a condition called atherosclerosis, and the vessels become stiff.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Patients develop severe vascular alterations, mainly massive vascular smooth muscle cell loss, vessel stiffening, calcification, fibrosis, and generalized atherosclerosis, as well as electrical, structural, and functional anomalies in the heart."
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Heart and blood vessel disease"
+    },
+    {
+      "text": "The face can have a small jaw. The mouth may be small, and the upper airway can be narrow, which makes mask ventilation and intubation difficult.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Small mouth, small mandible, and narrow upper airway make mask ventilation and intubation difficult."
+        }
+      ],
+      "part": "Face and airway",
+      "name": "Face and airway"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition can be confirmed with a genetic test that looks for a change in the LMNA gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Singleton exome sequencing showed C168G variant located in the alpha rod domain 1 A of the LMNA gene, diagnostic of progeria."
+        }
+      ]
+    },
+    {
+      "text": "The condition is not usually obvious at birth. The signs become more visible as the child gets older, usually after the age of 2.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "It could not be diagnosed at birth, but after the age of 2 years, visible, prominent symptoms can be observed."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The condition is one of the progeroid syndromes.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "It is one of the progeroid syndromes also known as Hutchinson-Gilford progeria syndrome (HGPS)."
+        }
+      ],
+      "name": "Other progeroid syndromes"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Other medicines, like pravastatin and zoledronic acid, have been studied in combination with lonafarnib. They may help with bone health but do not seem to add much benefit for the heart and blood vessels.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Comparisons with lonafarnib monotherapy treatment reveal additional bone mineral density benefit but likely no added cardiovascular benefit with the addition of pravastatin and zoledronic acid."
+        }
+      ],
+      "name": "Pravastatin and zoledronic acid",
+      "use": "To help with bone health",
+      "watch": "They do not seem to add much benefit for the heart and blood vessels.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Zokinvy (lonafarnib) is a farnesyltransferase inhibitor for people aged 12 months and older with a body surface area of 0.39 m2 and above with Hutchinson-Gilford progeria syndrome, to reduce the risk of death. In the trials behind its approval, 63 people took it for a median of 2.2 years, and the most common reactions were vomiting, diarrhoea, infection, nausea, loss of appetite, tiredness, upper respiratory tract infection, stomach pain, muscle and bone pain, electrolyte changes, weight loss, headache, low blood cell counts, raised liver enzymes, low blood bicarbonate, cough, high blood pressure, and raised alanine aminotransferase. It lengthens the heart's electrical recovery time (QTc interval), so it should not be used with other medicines that do the same, and in people with a history of heart rhythm problems, slow heart rate, or low potassium or magnesium. Blood tests for electrolytes, blood counts and liver enzymes, an ECG, kidney function tests, and eye checks are needed during treatment. It can harm a baby in pregnancy, so women who could become pregnant need effective contraception. It is not for other progeroid syndromes or processing-proficient progeroid laminopathies.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "ZOKINVY is indicated in patients 12 months of age and older with a body surface area (BSA) of 0.39 m 2 and above: To reduce the risk of mortality in Hutchinson-Gilford Progeria Syndrome (HGPS)"
+        },
+        {
+          "src": "S25",
+          "quote": "ZOKINVY is a farnesyltransferase inhibitor indicated in patients 12 months of age and older with a body surface area of 0.39 m 2 and above: ( 1 ) To reduce risk of mortality in Hutchinson-Gilford Progeria Syndrome."
+        },
+        {
+          "src": "S25",
+          "quote": "The most common adverse reactions (incidence ≥25%) are vomiting, diarrhea, infection, nausea, decreased appetite, fatigue, upper respiratory tract infection, abdominal pain, musculoskeletal pain, electrolyte abnormalities, decreased weight, headache, myelosuppression, increased aspartate aminotransferase, decreased blood bicarbonate, cough, hypertension, and increased alanine aminotransferase."
+        },
+        {
+          "src": "S25",
+          "quote": "ZOKINVY prolongs the QTc interval. Prolongation of the QTc interval increases the risk of Torsade de pointes, other serious arrhythmias, and sudden death. Avoid use of ZOKINVY in patients with a history of cardiac arrhythmias, as well as in other circumstances that may increase the risk of the occurrence of Torsade de pointes or sudden death, including symptomatic bradycardia, hypokalemia, or hypomagnesemia. Avoid use of ZOKINVY in combination with other drugs known or suspected to prolong the QTc interval [see Drug Interactions (7.1) ] . Monitor ECGs prior to initiating ZOKINVY, during treatment, and as clinically indicated."
+        },
+        {
+          "src": "S25",
+          "quote": "Laboratory Abnormalities: Monitor for changes in electrolytes, complete blood counts, and liver enzymes. ( 5.3 ) Nephrotoxicity: Caused nephrotoxicity in rats. Monitor renal function at regular intervals. ( 5.4 , 13.2 ) Retinal Toxicity: Caused rod-dependent, low-light vision decline in monkeys. Perform ophthalmological evaluation at regular intervals and at the onset of any new visual changes. ( 5.5 , 13.2 )"
+        },
+        {
+          "src": "S25",
+          "quote": "Embryo-Fetal Toxicity: Can cause fetal harm. Advise females of reproductive potential of the risk to a fetus and to use effective contraception. ( 5.7 , 8.1 , 8.3 )"
+        },
+        {
+          "src": "S25",
+          "quote": "Limitations of Use ZOKINVY is not indicated for other Progeroid Syndromes or processing-proficient Progeroid Laminopathies. Based upon its mechanism of action, ZOKINVY would not be expected to be effective in these populations."
+        },
+        {
+          "src": "S25",
+          "quote": "In these two studies, a total of 63 patients received ZOKINVY for a median duration of 2.2 years, with approximately 1.9 years at the recommended dose of 150 mg/m 2 twice daily."
+        }
+      ],
+      "name": "Zokinvy (lonafarnib)",
+      "use": "To reduce the risk of death in Hutchinson-Gilford progeria syndrome",
+      "watch": "QTc interval prolongation, drug interactions, electrolyte and blood count changes, liver enzyme changes, kidney and eye effects, and harm to a baby in pregnancy",
+      "standing": "Approved"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is usually not passed on from a parent. Because most people with the condition do not live long enough to have children, it is very rare for it to be inherited.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "It is usually not inherited because a patient normally dies before the age of reproduction."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "The condition can be inherited in an autosomal dominant or autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ],
+      "q": "Can it be passed on?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The skin is very fragile and can be damaged easily. It is important to protect the skin from pressure.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Neurosurgical management was further complicated by severe skin atrophy and ankylosis, requiring meticulous positioning with silicone gel pads and limiting neck rotation to 15° to prevent spinal injury."
+        }
+      ],
+      "title": "Skin care"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What are the signs that we should watch for at home?",
+        "How often will we need to come in for check-ups?",
+        "Who is the best person to call if we have a worry?"
+      ]
+    },
+    {
+      "when": "When talking about treatment",
+      "qs": [
+        "What are the benefits and risks of the medicine we are being offered?",
+        "How will we know if the medicine is working?",
+        "What should we do if we have a side effect?"
+      ]
+    },
+    {
+      "when": "When planning for the future",
+      "qs": [
+        "How will this affect our child's school and daily life?",
+        "What kind of support is available for our family?",
+        "How can we help our child to be as comfortable as possible?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Scientists do not fully understand how the abnormal protein causes all the different problems in the body.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Progerin is aberrantly anchored to the nuclear envelope disrupting a plethora of molecular processes; nonetheless, how progerin exerts a cascade of deleterious alterations at the cellular and systemic levels is not fully understood."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for the condition yet.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Despite these insights, no curative treatment exists; currently, only the farnesyl transferase inhibitor lonafarnib has been approved by the Food and Drug Administration (FDA), reported to extend life expectancy by approximately 1.6 years."
+        }
+      ]
+    }
+  ]
+}

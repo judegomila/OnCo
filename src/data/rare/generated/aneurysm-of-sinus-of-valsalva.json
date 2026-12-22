@@ -1,0 +1,597 @@
+{
+  "orpha": "1054",
+  "slug": "aneurysm-of-sinus-of-valsalva",
+  "name": "Aneurysm of sinus of Valsalva",
+  "synonyms": [
+    "SOVA",
+    "SVA",
+    "Sinus of Valsalva aneurysm"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1054",
+      "url": "https://www.orpha.net/en/disease/detail/1054",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Takach 1999: Sinus of Valsalva aneurysm or fistula: management and outcome",
+      "url": "https://doi.org/10.1016/s0003-4975(99)01045-0",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Fang 2017: Anesthetic management of cesarean delivery in parturients with ruptured sinus of Valsalva aneurysm: CARE-compliant 2 case reports and literature review",
+      "url": "https://doi.org/10.1097/md.0000000000006833",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Serban 2019: The role of echocardiography in the diagnosis and management of a giant unruptured sinus of Valsalva aneurysm",
+      "url": "https://doi.org/10.11152/mu-1741",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Palma 2021: Percutaneous management of a ruptured sinus of Valsalva aneurysm in an infant",
+      "url": "https://doi.org/10.1017/s1047951121000652",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Gurbuz 2020: Surgical Management of Left Sinus of Valsalva Aneurysm Presenting with Exertional Chest Pain",
+      "url": "https://doi.org/10.21470/1678-9741-2019-0437",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Ozawa 2023: Surgical Management of Giant Unruptured Left Sinus of Valsalva Aneurysm With Severe Aortic Regurgitation",
+      "url": "https://doi.org/10.14503/thij-23-8134",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Doost 2020: Acute rupture of a sinus of Valsalva aneurysm into the right atrium: a case report and a narrative review",
+      "url": "https://doi.org/10.1186/s12872-020-01383-7",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Mao 2023: Percutaneous closure versus surgical repair for ruptured sinus of valsalva aneurysm: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.3389/fcvm.2023.1158906",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Breatnach 2018: Ruptured Sinus of Valsalva Aneurysm and Gerbode Defects: Patient and Procedural Selection: the Key to Optimising Outcomes",
+      "url": "https://doi.org/10.1007/s11886-018-1038-z",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Mi 2025: Hidden behind the mask: misdiagnosis of a ruptured sinus of Valsalva aneurysm in a young male patient-a case report and review of literature",
+      "url": "https://doi.org/10.1186/s13256-025-05143-z",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Chang 2006: Transcatheter closure of a ruptured sinus of valsalva aneurysm",
+      "url": "https://doi.org/10.1253/circj.70.1043",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Chen 2016: Normal Pregnancy and Birth Despite Ruptured Sinus of Valsalva Aneurysm: Another Case for the Record",
+      "url": "https://doi.org/10.14503/thij-14-4897",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "A sinus of Valsalva aneurysm is a rare, usually congenital bulge in the aortic root. It is often silent until it ruptures, which is a medical emergency.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "First described by Hope in 1839, sinus of Valsalva aneurysm (SVA) is a rare heart defect usually of a congenital nature, characterized by a dilatation of the coronary sinus caused by the lack of continuity between aortic media and annulus fibrosus of the aortic valve."
+      },
+      {
+        "src": "S3",
+        "quote": "Patients are often asymptomatic before the rupture of SVA, which is a life-threatening event and requires immediate recognition and intervention."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "A sinus of Valsalva aneurysm is a structural weakness where the aortic media meets the aortic valve annulus. This condition is usually present from birth, but it can also develop later due to infection, injury, surgery, inflammatory diseases, or degenerative diseases. The right coronary sinus is the most common location, accounting for 65% to 85% of cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Sinus of Valsalva Aneurysm (SVA) is an aortic root anomaly, consisting of a lack of continuity between the aortic media and the aortic annulus, caused by a structural deficiency of muscular and elastic tissue."
+        },
+        {
+          "src": "S3",
+          "quote": "The underlying histopathological etiology of SVA is usually thought to be an inherited deficiency of connective tissue and muscular tissue in the aortic sinus. However, it can also be acquired from infection, trauma, surgery, inflammatory diseases or degenerative diseases, which usually affects more than 1 sinus of Valsalva."
+        },
+        {
+          "src": "S3",
+          "quote": "About 65% to 85% of SVA originate from the right sinus of Valsalva, and those originating from the noncoronary (10% to 30%) or left sinuses (<5%) are relatively rare."
+        }
+      ]
+    },
+    {
+      "text": "The condition is frequently associated with other cardiac abnormalities, including ventricular septal defects, aortic regurgitation, and bicuspid aortic valves. In a large series of 129 patients, 32.6% had a history of endocarditis and 16.3% had a bicuspid aortic valve. These co-existing defects can complicate the clinical picture and make diagnosis more challenging.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "SVA frequently co-exist with other cardiac abnormalities, including VSD in 30% to 60% cases and aortic regurgitation in 44% to 50% cases, which may present a diagnostic conundrum because the diverse clinical presentations."
+        },
+        {
+          "src": "S2",
+          "quote": "Between 1956 and 1997, 129 patients presented with a ruptured (64 cases; 49.6%) or nonruptured (65 cases; 50.4%) SVAF. The patients included 88 men and 41 women, with a mean age of 39.1 years. Associated findings included a history of endocarditis (42 cases; 32.6%), a bicuspid aortic valve (21 cases; 16.3%), a ventricular septal defect (15 cases; 11.6%), and Marfan's syndrome (12 cases; 9.3%)."
+        }
+      ]
+    },
+    {
+      "text": "Rupture is the most frequent complication and is a life-threatening event. When it occurs, the aneurysm can rupture into the right atrium or right ventricle, creating a shunt. This results in a continuous murmur.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The most frequent complication of an SVA is rupture."
+        },
+        {
+          "src": "S9",
+          "quote": "The development of a shunt between the sinus of Valsalva and right-sided cardiac chambers results in a continuous murmur on examination."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients are often asymptomatic before the rupture of SVA, which is a life-threatening event and requires immediate recognition and intervention."
+        },
+        {
+          "src": "S9",
+          "quote": "Rupture most commonly occurs into either the right atrium or right ventricle (rarely both)."
+        }
+      ]
+    },
+    {
+      "text": "Surgical repair is the traditional treatment. Long-term outcomes are generally good, with approximately 90% event-free survival at 15 years. Percutaneous transcatheter closure may become a valuable alternative.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Satisfactory prognosis after surgical repair has been reported with approximately 90% event-free survival at 15 years."
+        },
+        {
+          "src": "S11",
+          "quote": "PC may become a valuable alternative to surgical repair for RSVA."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common location",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "About 65% to 85% of SVA originate from the right sinus of Valsalva, and those originating from the noncoronary (10% to 30%) or left sinuses (<5%) are relatively rare."
+        }
+      ],
+      "value": "Right sinus"
+    },
+    {
+      "text": "Untreated survival after rupture",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Ruptured SVAs require early surgical intervention since median survival is 3.9 years if untreated."
+        }
+      ],
+      "value": "3.9 years"
+    },
+    {
+      "text": "Long-term event-free survival after repair",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Satisfactory prognosis after surgical repair has been reported with approximately 90% event-free survival at 15 years."
+        }
+      ],
+      "value": "Approximately 90% at 15 years"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Rupture of the aneurysm into the pericardial space can cause cardiac tamponade. This is a fatal emergency.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "An extracardiac rupture of the aneurysm into the pericardium might lead to a fatal cardiac tamponade."
+        }
+      ],
+      "sign": "Cardiac tamponade"
+    }
+  ],
+  "how": [
+    {
+      "text": "A structural weakness in the wall of the aortic sinus allows the sinus to bulge outward.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Sinus of Valsalva Aneurysm (SVA) is an aortic root anomaly, consisting of a lack of continuity between the aortic media and the aortic annulus, caused by a structural deficiency of muscular and elastic tissue."
+        }
+      ]
+    },
+    {
+      "text": "The bulging sinus can potentially compress nearby structures like the coronary arteries or the right ventricular outflow tract.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinical manifestation of an unruptured SVA may range from an asymptomatic murmur to sudden death as a consequence of right ventricular outflow obstruction, infective endocarditis, arrhythmias, myocardial infarction, and ischemia due to distortion of the coronary ostia or compression of the coronary trunk."
+        }
+      ]
+    },
+    {
+      "text": "As the aneurysm enlarges, it can stretch the aortic valve leaflets, causing them to no longer close properly. This leads to aortic regurgitation, where blood leaks back into the aorta.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Progressive dilatation of the SVA can lead to aortic regurgitation secondary to displacement of valve leaflets by the aneurysm."
+        }
+      ]
+    },
+    {
+      "text": "The weakened wall of the aneurysm can eventually tear, or rupture. This creates a hole that allows high-pressure blood from the aorta to flow directly into a heart chamber, most often the right ventricle or right atrium.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The most frequent complication of an SVA is rupture."
+        },
+        {
+          "src": "S3",
+          "quote": "In a Texas Heart Institute study, most SVAs ruptured into the right ventricle (60%) or the right atrium (29%), only a few ruptured into left atrium (6%), the left ventricle (4%), or the pericardium (1%)."
+        }
+      ]
+    },
+    {
+      "text": "The sudden shunt of blood causes a continuous murmur and can quickly overwhelm the heart, leading to acute heart failure and other severe symptoms.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The development of a shunt between the sinus of Valsalva and right-sided cardiac chambers results in a continuous murmur on examination."
+        },
+        {
+          "src": "S11",
+          "quote": "Ruptured sinus of Valsalva aneurysm (RSVA) often has an abrupt onset, and can chest pain, acute heart failure, and even sudden death."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Rupture can occur at any age, but is most common between 20 and 40 years.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Aneurysm rupture usually occurs between 20 and 40 years of age but cases of rupture in infancy and octogenarians have been reported."
+        }
+      ],
+      "age": "20-40 years",
+      "title": "Most common age for rupture"
+    },
+    {
+      "text": "Rupture has been reported in infants, and a percutaneous repair was successfully performed in the youngest child reported in the literature.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ruptured sinus of Valsalva aneurysm is a rare entity in children. To our knowledge, this is the youngest child reported in the literature with a sinus of Valsalva ruptured aneurysm being successfully treated percutaneously using an AmplatzerTM Duct Occluder II Additional Sizes device."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Rupture in infancy"
+    },
+    {
+      "text": "The condition can also present in older adults. In one reported case, a 59-year-old man was diagnosed with a left sinus aneurysm that was compressing his coronary arteries.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In this case, we present a successful surgical repair of left SVA without aortic regurgitation or myocardial infarction in a 59-year-old male patient."
+        },
+        {
+          "src": "S6",
+          "quote": "A left SVA which presents with exertional chest pain due to compression of left coronary system arteries is extremely rare."
+        }
+      ],
+      "age": "Older adulthood",
+      "title": "Presentation in older adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "The aneurysm can cause the aortic valve to leak (aortic regurgitation) and can compress the coronary arteries that supply blood to the heart muscle, potentially leading to chest pain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Progressive dilatation of the SVA can lead to aortic regurgitation secondary to displacement of valve leaflets by the aneurysm."
+        },
+        {
+          "src": "S6",
+          "quote": "A left SVA which presents with exertional chest pain due to compression of left coronary system arteries is extremely rare."
+        }
+      ],
+      "part": "Heart and aorta",
+      "name": "Aortic root and valve"
+    },
+    {
+      "text": "When the aneurysm ruptures, it most often creates a hole into the right ventricle or right atrium. This causes a left-to-right shunt, which overloads the right side of the heart and can lead to right-sided heart failure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In a Texas Heart Institute study, most SVAs ruptured into the right ventricle (60%) or the right atrium (29%), only a few ruptured into left atrium (6%), the left ventricle (4%), or the pericardium (1%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Right-heart overload, right ventricular failure, and significant tricuspid regurgitation are frequent sequela of rupture into the right-sided chambers."
+        }
+      ],
+      "part": "Right heart",
+      "name": "Right ventricle and atrium"
+    },
+    {
+      "text": "In rare cases, the aneurysm can rupture into the pericardial space, the sac surrounding the heart. This can cause cardiac tamponade, a life-threatening buildup of fluid that compresses the heart.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "An extracardiac rupture of the aneurysm into the pericardium might lead to a fatal cardiac tamponade."
+        }
+      ],
+      "part": "Pericardium",
+      "name": "Pericardial space"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is often challenging because the condition is rare and its symptoms can mimic more common ailments. A new, continuous heart murmur is a key clinical sign that should prompt urgent investigation.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Misdiagnosis is common in clinical practice owing to the rarity of sinus of Valsalva aneurysm and its highly variable, often atypical clinical presentations, which can mimic more common conditions."
+        },
+        {
+          "src": "S9",
+          "quote": "Physical examination is invaluable in patient assessment - a new continuous murmur is always significant and must prompt urgent echocardiography to facilitate timely diagnosis and treatment."
+        }
+      ]
+    },
+    {
+      "text": "Echocardiography, either transthoracic or transesophageal, is the first-line imaging technique. Transesophageal echocardiography (TOE) is more accurate for defining the exact anatomy and is considered the gold standard.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Traditionally echocardiography, either transthoracic or transoesophageal, has been the first-line imaging technique."
+        },
+        {
+          "src": "S9",
+          "quote": "therefore TOE has become the gold standard imaging modality to precisely define the anatomy, and any associated cardiac anomalies."
+        }
+      ]
+    },
+    {
+      "text": "Other imaging tests, such as computed tomography (CT) and magnetic resonance imaging (MRI), can help confirm the diagnosis. Cardiac MRI offers a better assessment of how defects affect the body by measuring the volume of the shunt.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Coronary angiography, computed tomography, magnetic resonance imaging is also valuable in the diagnosis of SVA."
+        },
+        {
+          "src": "S12",
+          "quote": "Cardiac MRI provides improved assessment of the physiological impact of defects by quantifying shunt volume."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "A ruptured sinus of Valsalva aneurysm can be mistaken for a pulmonary embolism. In one case, the patient was initially treated for a pulmonary embolism, but further examination revealed a continuous heart murmur.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The patient was initially treated for presumed pulmonary embolism overnight while awaiting CTPA the next morning. However, further examination by the inpatient medical team demonstrated a continuous machinery cardiac murmur."
+        }
+      ],
+      "name": "Pulmonary embolism"
+    },
+    {
+      "text": "The continuous murmur of a ruptured aneurysm can be confused with the murmur of a patent ductus arteriosus, a different type of heart defect.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "other conditions apart from an SVA which can present with continuous murmurs include; patent ductus arteriosus, coarctation of the aorta, coronary arteriovenous fistulas and an aortopulmonary window."
+        }
+      ],
+      "name": "Patent ductus arteriosus"
+    },
+    {
+      "text": "On an echocardiogram, the shunt from a ruptured aneurysm into the right atrium can look like tricuspid regurgitation, a leak in the tricuspid valve. A transesophageal echocardiogram can confirm that the tricuspid valve itself is normal.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "To the unwary eye, the colour flow at the RV inflow view may appear like tricuspid regurgitation. However, the continuous wave Doppler clearly demonstrated a continuous wave form throughout systole and diastole (Fig. , Videos and )."
+        },
+        {
+          "src": "S9",
+          "quote": "The left-to-right shunt in the right atrium was directed towards the centre of the tricuspid valve, imitating significant tricuspid regurgitation. The tricuspid valve itself was normal in structure and function."
+        },
+        {
+          "src": "S9",
+          "quote": "The patient then underwent transoesophageal echocardiography (TOE) which showed a rupture of the right sinus of Valsalva aneurysm with shunting into the right atrium (Fig. , Video ). The left-to-right shunt in the right atrium was directed towards the centre of the tricuspid valve, imitating significant tricuspid regurgitation. The tricuspid valve itself was normal in structure and function."
+        }
+      ],
+      "name": "Tricuspid regurgitation"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Percutaneous transcatheter closure is a less invasive alternative to open-heart surgery. It involves using a catheter to place a device, such as an Amplatzer duct occluder, to close the hole in the aneurysm. It is a good option for some patients, but long-term data are still limited.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Percutaneous transcatheter closure of an SVA has been reported using different occlusive devices which obviates the need for an open-heart surgery. Experience in this field is growing but large clinical trials with long-term follow-up are lacking."
+        },
+        {
+          "src": "S16",
+          "quote": "Transcatheter closure with an Amplatzer duct occluder was attempted in all 4 patients."
+        }
+      ],
+      "name": "Percutaneous transcatheter closure",
+      "use": "Ruptured aneurysm, as an alternative to surgery",
+      "watch": "Large clinical trials with long-term follow-up are lacking.",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical repair is the traditional treatment for a ruptured sinus of Valsalva aneurysm. It involves open-heart surgery to close the aneurysm and is required for ruptured cases, as the condition has a poor prognosis if left untreated.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Surgical repair has been the traditional treatment of for the RSVA."
+        },
+        {
+          "src": "S9",
+          "quote": "In cases of rupture, prognosis is poor and surgical repair is always required."
+        }
+      ],
+      "name": "Surgical repair",
+      "use": "Ruptured sinus of Valsalva aneurysm",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Open-heart surgery is used to repair the aneurysm. It can be performed after delivery in pregnant patients with a ruptured aneurysm.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "She underwent open-heart surgery with excision of the aneurysm and pericardial patch repair of the right coronary cusp-SVA fistula"
+        },
+        {
+          "src": "S3",
+          "quote": "Surgical correction of the ruptured sinus of Valsalva aneurysms and ventricular septal defect were performed uneventfully 13 days and 7 days postpartum, respectively, for the 2 cases."
+        }
+      ],
+      "name": "Open-heart surgery",
+      "use": "Ruptured sinus of Valsalva aneurysm",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Patch repair is a surgical technique used to close the aneurysm. It has been used in cases of ruptured sinus of Valsalva aneurysm.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "She underwent open-heart surgery with excision of the aneurysm and pericardial patch repair of the right coronary cusp-SVA fistula"
+        }
+      ],
+      "name": "Patch repair",
+      "use": "Ruptured sinus of Valsalva aneurysm",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "We do not know how a sinus of Valsalva aneurysm is passed down in a family. It often happens with connective tissue problems, such as Marfan syndrome and Ehlers-Danlos syndrome.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S7",
+          "quote": "Congenital SVA is frequently associated with connective tissue disorders, such as Marfan syndrome and Ehlers-Danlos syndrome, as well as bicuspid aortic valve or ventricular septal defects."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy puts significant stress on the cardiovascular system. If a rupture happens during pregnancy, a cesarean section is preferable. Surgical repair should be done as soon as the patient's condition allows.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "During pregnancy, the cardiovascular system is progressively stressed due to increased blood volume, increased heart rate, and stroke volume, and pregnancy is extraordinarily risky for women with underlying cardiac diseases."
+        },
+        {
+          "src": "S17",
+          "quote": "Cesarean section is preferable for pregnant women with ruptured sinus of Valsalva aneurysm because the hemodynamic changes associated with labor can aggravate the aneurysm. Surgical repair should be performed as soon as the patient's condition allows."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is percutaneous closure as effective as surgery?",
+      "a": {
+        "text": "A meta-analysis of 330 patients found no significant difference in in-hospital deaths between percutaneous closure and surgical repair. However, percutaneous closure was associated with a shorter hospital stay.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "The final qualifying studies included 330 patients from 10 trials (123 in the percutaneous closure group, and 207 in the surgical repair group). When PC was compared to surgical repair, there were no statistically significant differences in in-hospital mortality (overall OR: 0.47, 95%CI 0.05-4.31, P = 0.50). However, percutaneous closure did significantly decrease the average length of hospital stay (OR: -2.13, 95% CI -3.05 to -1.20, P P = 0.41) or postoperative aortic regurgitation (overall OR: 1.54, 95%CI 0.51-4.68, P = 0.45)."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources note that while percutaneous closure is a valuable alternative, experience in this field is still growing and large clinical trials with long-term follow-up are lacking.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "Percutaneous transcatheter closure of an SVA has been reported using different occlusive devices which obviates the need for an open-heart surgery. Experience in this field is growing but large clinical trials with long-term follow-up are lacking."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the size and location of the aneurysm, and has it ruptured?",
+        "Are there any other heart defects or conditions present, such as a ventricular septal defect or a bicuspid aortic valve?",
+        "What are the risks of the aneurysm growing or rupturing if we wait?"
+      ]
+    },
+    {
+      "when": "Discussing treatment",
+      "qs": [
+        "What are the options for repair, and which one do you recommend for my specific case?",
+        "What are the risks and benefits of surgery versus a percutaneous procedure?",
+        "If surgery is needed, will my aortic valve need to be repaired or replaced?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What kind of follow-up monitoring will I need after the repair?",
+        "Are there any activities I should avoid, and when can I return to my normal routine?",
+        "Should my family members be tested for connective tissue disorders?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The natural history of an unruptured sinus of Valsalva aneurysm is not well understood. It is unclear how fast the aneurysm will grow or when it might rupture.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The natural history of the unruptured SVA is not well understood, but surgical repair should be considered if the SVA exceeds 55 mm in patients with connective tissue disease; if the growth rate of the SVA exceeds 5 mm per year; or if the SVA causes ventricular outflow obstruction, coronary artery obstruction, aortic valve regurgitation, or malignant arrhythmia."
+        }
+      ]
+    },
+    {
+      "text": "The optimal management for an asymptomatic, unruptured aneurysm is unclear. It is not always known when or if surgical intervention is warranted.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Asymptomatic unruptured SVA has an unknown natural history and optimal management is unclear."
+        }
+      ]
+    },
+    {
+      "text": "The exact inheritance pattern of the condition is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        }
+      ]
+    }
+  ]
+}

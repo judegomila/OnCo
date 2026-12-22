@@ -1,0 +1,592 @@
+{
+  "orpha": "1159",
+  "slug": "progressive-pseudorheumatoid-dysplasia",
+  "name": "Progressive pseudorheumatoid dysplasia",
+  "synonyms": [
+    "PPD",
+    "Progressive pseudorheumatoid arthropathy of childhood",
+    "Spondyloepiphyseal dysplasia tarda-progressive arthropathy syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1159",
+      "url": "https://www.orpha.net/en/disease/detail/1159",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Hartmann 2016: Biomechanics of walking in adolescents with progressive pseudorheumatoid arthropathy of childhood leads to physical activity recommendations as therapeutic focus",
+      "url": "https://doi.org/10.1016/j.clinbiomech.2015.09.015",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Torreggiani 2019: Progressive pseudorheumatoid dysplasia: a rare childhood disease",
+      "url": "https://doi.org/10.1007/s00296-018-4170-6",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Pomeranz 2019: Progressive pseudorheumatoid dysplasia: a report of three cases and a review of radiographic and magnetic resonance imaging findings",
+      "url": "https://doi.org/10.1007/s00256-019-3165-z",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Wang 2023: Progressive pseudorheumatoid dysplasia involving a novel WISP3 mutation and sacroiliac and hip arthritis: A case report and literature review",
+      "url": "https://doi.org/10.1097/md.0000000000034099",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Garabano 2024: [Bilateral total hip arthroplasty in a 15-year-old patient with progressive pseudorheumatoid dysplasia. Case report and literature review]",
+      "url": "https://doi.org/10.35366/115814",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Uludağ 2022: Specific early signs and long-term follow-up findings of progressive pseudorheumatoid dysplasia (PPRD) in the Turkish cohort",
+      "url": "https://doi.org/10.1093/rheumatology/keab926",
+      "kind": "study"
+    },
+    "S9": {
+      "label": "El 2023: Clinical and molecular characterization in a cohort of patients with progressive pseudorheumatoid dysplasia",
+      "url": "https://doi.org/10.1002/ajmg.a.63339",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Progressive pseudorheumatoid dysplasia is a rare inherited bone and cartilage condition. It causes joints to swell and stiffen, and the spine to develop abnormally, leading to a waddling walk and short stature.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Progressive pseudorheumatoid dysplasia (PPRD) is a genetic bone disorder characterised by the progressive degeneration of articular cartilage that leads to pain, stiffness and joint enlargement."
+      },
+      {
+        "src": "S1",
+        "quote": "Waddling gait: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Short stature: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Platyspondyly: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Progressive pseudorheumatoid dysplasia (PPRD) is a rare autosomal recessive skeletal dysplasia caused by mutations in the CCN6 (WISP3) gene. It is a non-inflammatory condition, meaning standard inflammatory markers like C-reactive protein and erythrocyte sedimentation rate are typically normal, which helps distinguish it from juvenile idiopathic arthritis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: CCN6."
+        },
+        {
+          "src": "S4",
+          "quote": "Patients with PPD display findings of progressive cartilage loss and secondary osteoarthritis over serial imaging studies and have an absence of elevation of inflammatory markers."
+        },
+        {
+          "src": "S5",
+          "quote": "PPRD is a rare autosomal recessive disease associated with mutations in WISP3"
+        },
+        {
+          "src": "S5",
+          "quote": "Laboratory test results were negative for human leukocyte antigen B27 (HLA-B27), rheumatoid factor, anticyclic citrullinated peptide antibodies, and antinuclear antibodies; erythrocyte sedimentation rate (ESR), C-reactive protein (CRP), and parathyroid hormone levels were normal"
+        },
+        {
+          "src": "S4",
+          "quote": "Progressive pseudorheumatoid dysplasia (PPD) is a rare disorder of postnatal skeletal and cartilage development that often presents with similar clinical findings to juvenile idiopathic arthritis."
+        }
+      ]
+    },
+    {
+      "text": "There is no specific pharmacological treatment for PPRD. Management is supportive and focuses on pain relief, physical therapy to maintain joint mobility, and surgical interventions such as joint replacement or spinal surgery for severe deformities. Genetic testing of the CCN6 gene is required for a definitive diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There is no effective treatment for PPRD. Current management is supportive and based on pain medications, physical therapy, and surgical intervention."
+        },
+        {
+          "src": "S7",
+          "quote": "Its diagnosis is only confirmed by genetic testing, and no specific pharmacological treatment is still available."
+        },
+        {
+          "src": "S5",
+          "quote": "In contrast, surgical interventions, such as hip and knee joint replacement, lower-limb realignment, and spinal surgery, are mainly performed in patients with severe joint deformities."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: CCN6."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Progressive pseudorheumatoid arthropathy of childhood is a rare disease with an estimated prevalence of approximately 1/1,000,000."
+        }
+      ],
+      "value": "1 in 1,000,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disease manifests around the age of three to eight years"
+        }
+      ],
+      "value": "3 to 8 years"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Inflammatory markers",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal C-reactive protein level: Excluded (0%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal erythrocyte sedimentation rate: Excluded (0%)."
+        }
+      ],
+      "value": "Normal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child inherits two faulty copies of the CCN6 gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: CCN6."
+        }
+      ]
+    },
+    {
+      "text": "The faulty gene affects the WISP3 protein, which is needed to keep cartilage healthy and stable.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "PPRD is due to a mutation in Wnt1-inducible signalling protein 3 (WISP3) gene, which encodes a signalling factor involved in cartilage homeostasis."
+        }
+      ]
+    },
+    {
+      "text": "Without enough healthy WISP3, the cartilage in the joints begins to wear down and degenerate.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "WISP3 mutations interfere with chondrocyte stability postnatally, resulting in hyperproliferation of immature chondrocytes and premature degeneration of the articular cartilage"
+        }
+      ]
+    },
+    {
+      "text": "As the cartilage wears away, the joints become swollen, stiff, and painful, and the bones in the spine and hands develop abnormally.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "characterised by the progressive degeneration of articular cartilage that leads to pain, stiffness and joint enlargement."
+        },
+        {
+          "src": "S1",
+          "quote": "Platyspondyly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Narrow small joints of the hand: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the joint damage leads to a waddling walk, short stature, and a loss of independent walking ability.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "A total of 47.7% lost independent walking ability at the median age of 12 years."
+        },
+        {
+          "src": "S1",
+          "quote": "Waddling gait: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short stature: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before age 3: Some children may show early signs such as bow legs (genu varum).",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Fifteen patients who had first symptoms under 3 years of age were grouped as early-onset"
+        },
+        {
+          "src": "S8",
+          "quote": "The initial symptom in the early-onset group was genu varum deformity"
+        }
+      ],
+      "age": "Under 3 years",
+      "title": "Early signs"
+    },
+    {
+      "text": "Ages 3 to 8: Symptoms typically begin with joint swelling, stiffness, and a waddling gait.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disease manifests around the age of three to eight years and progresses with symptoms of early fatigue, muscle weakness, joint swelling and stiffness."
+        },
+        {
+          "src": "S1",
+          "quote": "Waddling gait: Very frequent (99-80%)."
+        }
+      ],
+      "age": "3 to 8 years",
+      "title": "Typical onset"
+    },
+    {
+      "text": "Around age 12: Nearly half of patients may lose the ability to walk independently.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "A total of 47.7% lost independent walking ability at the median age of 12 years."
+        }
+      ],
+      "age": "12 years",
+      "title": "Mobility loss"
+    }
+  ],
+  "body": [
+    {
+      "text": "Flattened vertebrae (platyspondyly), irregular endplates, and spinal curvature (scoliosis or kyphosis).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Platyspondyly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Irregular vertebral endplates: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thoracolumbar kyphoscoliosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spinal changes"
+    },
+    {
+      "text": "Weakness and easy fatigue, which make walking difficult.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Muscle weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Easy fatigability: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Walking is difficult and can be managed with multilevel compensation movements only."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle weakness"
+    },
+    {
+      "text": "Short stature and abnormal bone structure in the hips and legs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the hip joint: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Genu valgum: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Genu varum: Occasional (29-5%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bone and growth changes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A full skeletal survey or a lateral X-ray of the spine can show the characteristic bone changes that point to the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A full skeletal survey, or at least a lateral radiograph of the spine, can direct towards a correct diagnosis"
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing of the CCN6 gene is required to confirm the diagnosis, as the condition can be mistaken for juvenile idiopathic arthritis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Its diagnosis is only confirmed by genetic testing"
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: CCN6."
+        },
+        {
+          "src": "S4",
+          "quote": "Progressive pseudorheumatoid dysplasia (PPD) is a rare disorder of postnatal skeletal and cartilage development that often presents with similar clinical findings to juvenile idiopathic arthritis."
+        }
+      ]
+    },
+    {
+      "text": "If standard DNA testing is negative, a skin biopsy may be needed to look for specific mutations that only show up in the RNA.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A skin biopsy is, therefore, indicated in patients with typical PPRD findings and negative mutation screening of genomic DNA."
+        },
+        {
+          "src": "S3",
+          "quote": "but intronic mutations in WISP3 causing splicing aberrations can only be detected by analysing WISP3 mRNA, which can be extracted from cultured skin fibroblasts."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "PPRD can be mistaken for juvenile idiopathic arthritis (JIA) because both can cause joint swelling and stiffness. However, PPRD is not inflammatory, so blood tests for inflammation are normal. Treatments for JIA do not work.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Progressive pseudorheumatoid dysplasia (PPD) is a rare disorder of postnatal skeletal and cartilage development that often presents with similar clinical findings to juvenile idiopathic arthritis."
+        },
+        {
+          "src": "S5",
+          "quote": "PPRD is considered a noninflammatory disease"
+        },
+        {
+          "src": "S5",
+          "quote": "His grandfather was diagnosed with Kashin–Beck disease, but neither of his parents were. At presentation, the patient had deformities in the chest, elbows, ankles, and knees, and his metacarpophalangeal, proximal interphalangeal, and distal interphalangeal joints were swollen but not tender."
+        },
+        {
+          "src": "S5",
+          "quote": "Laboratory test results were negative for human leukocyte antigen B27 (HLA-B27), rheumatoid factor, anticyclic citrullinated peptide antibodies, and antinuclear antibodies; erythrocyte sedimentation rate (ESR), C-reactive protein (CRP), and parathyroid hormone levels were normal"
+        },
+        {
+          "src": "S5",
+          "quote": "Additionally, he had previously been administered nonsteroidal anti-inflammatory drugs, methotrexate, and tumor necrosis factor-α inhibitors for a long time, although they were ineffective."
+        }
+      ],
+      "name": "Juvenile idiopathic arthritis"
+    },
+    {
+      "text": "Early back pain and spinal changes can lead to a misdiagnosis of spondyloarthritis. But PPRD does not have the typical inflammatory markers or HLA-B27 positivity seen in that condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Low back pain during the early stage may lead to a misdiagnosis of spondyloarthritis (SpA)."
+        },
+        {
+          "src": "S5",
+          "quote": "Laboratory test results were negative for human leukocyte antigen B27 (HLA-B27), rheumatoid factor, anticyclic citrullinated peptide antibodies, and antinuclear antibodies; erythrocyte sedimentation rate (ESR), C-reactive protein (CRP), and parathyroid hormone levels were normal"
+        }
+      ],
+      "name": "Spondyloarthritis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Physical therapy and muscle-strengthening exercises are used to help maintain joint mobility and support the muscles that are weakened by the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Therapeutic preventive strategies therefore should consider continuous muscle power exercises, stretching programmes and restrictive weight control."
+        }
+      ],
+      "name": "Physical therapy",
+      "use": "To maintain joint mobility and muscle strength",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Pain medications are used to manage the discomfort caused by joint stiffness and swelling.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Current management is supportive and based on pain medications, physical therapy, and surgical intervention."
+        },
+        {
+          "src": "S3",
+          "quote": "characterised by the progressive degeneration of articular cartilage that leads to pain, stiffness and joint enlargement."
+        }
+      ],
+      "name": "Pain medications",
+      "use": "To manage joint pain",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical interventions, such as hip and knee joint replacement or spinal surgery, may be performed for patients with severe joint deformities.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "surgical interventions, such as hip and knee joint replacement, lower-limb realignment, and spinal surgery, are mainly performed in patients with severe joint deformities."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To treat severe joint deformities",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Bisphosphonates can be used to improve osteoporosis, which is an occasional feature of the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "bisphosphonates can improve osteoporosis."
+        },
+        {
+          "src": "S1",
+          "quote": "Generalized osteoporosis: Occasional (29-5%)."
+        }
+      ],
+      "name": "Bisphosphonates",
+      "use": "To improve osteoporosis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Immunosuppressants such as methotrexate and biologic drugs are not effective for PPRD because the condition is not caused by inflammation.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Immunosuppressants such as methotrexate are ineffective"
+        },
+        {
+          "src": "S5",
+          "quote": "PPRD is considered a noninflammatory disease"
+        },
+        {
+          "src": "S5",
+          "quote": "Additionally, he had previously been administered nonsteroidal anti-inflammatory drugs, methotrexate, and tumor necrosis factor-α inhibitors for a long time, although they were ineffective."
+        }
+      ],
+      "name": "Immunosuppressants",
+      "use": "Not effective for PPRD",
+      "watch": "Ineffective",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "PPRD is inherited in an autosomal recessive pattern. This means a child must inherit two faulty copies of the CCN6 gene, one from each parent, to develop the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: CCN6."
+        }
+      ],
+      "q": "How is this condition passed down in the family?"
+    },
+    {
+      "text": "Genetic counseling is important for families to understand the risks and to discuss testing options for other family members.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Clinical and genetic analysis is important for proper genetic counseling to curb this rare disorder in the families."
+        }
+      ],
+      "q": "What are the chances of my other children having this?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "Could this be mistaken for another condition like juvenile idiopathic arthritis?",
+        "What does the genetic testing involve?"
+      ]
+    },
+    {
+      "when": "Discussing treatment",
+      "qs": [
+        "What kind of physical therapy would be best for my child?",
+        "Are there any medications that can help with the pain?",
+        "When would surgery be considered?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "How can we support my child's mobility as they grow?",
+        "What should we look out for as the condition progresses?",
+        "Can we get genetic counseling for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact role of the many different CCN6 mutations that have been reported is not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "More than 80 WISP3 mutations (Table S1, Supplemental Digital Content, http://links.lww.com/MD/J178 ) have been reported ; however, their exact role remains unclear."
+        }
+      ]
+    },
+    {
+      "text": "The specific relationship between PPRD and other conditions like spondyloarthritis and juvenile idiopathic arthritis is not yet clear.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "more cases are required to elucidate the association between specific PPRD clinical manifestations and genetic variations of WISP3 and to clarify the particular relationship between PPRD, SpA, and JIA."
+        }
+      ]
+    }
+  ]
+}

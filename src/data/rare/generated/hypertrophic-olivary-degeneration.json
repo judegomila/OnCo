@@ -1,0 +1,536 @@
+{
+  "orpha": "684290",
+  "slug": "hypertrophic-olivary-degeneration",
+  "name": "Hypertrophic olivary degeneration",
+  "synonyms": [
+    "HOD"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:684290",
+      "url": "https://www.orpha.net/en/disease/detail/684290",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Tilikete 2017: Hypertrophic Olivary Degeneration and Palatal or Oculopalatal Tremor",
+      "url": "https://doi.org/10.3389/fneur.2017.00302",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Wang 2019: Hypertrophic olivary degeneration: A comprehensive review focusing on etiology",
+      "url": "https://doi.org/10.1016/j.brainres.2019.04.024",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Onen 2018: Hypertrophic Olivary Degeneration: Neurosurgical Perspective and Literature Review",
+      "url": "https://doi.org/10.1016/j.wneu.2018.01.150",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Sabat 2016: Hypertrophic olivary degeneration: Case series and review of literature",
+      "url": "https://doi.org/10.1016/j.jns.2016.09.055",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Behzadi 2021: Bilateral Hypertrophic Olivary Degeneration Following Brainstem Insult: A Retrospective Review and Examination of Causative Pathology",
+      "url": "https://doi.org/10.1177/26331055211007445",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Ballestero 2018: Hypertrophic olivary degeneration in children after posterior fossa surgery. An underdiagnosed condition",
+      "url": "https://doi.org/10.1007/s00381-017-3705-6",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Kattah 2025: Multifaceted Mesodiencephalic Triangles: Insights into Hypertrophic Olivary Degeneration and Oculopalatal Tremor Pathophysiology",
+      "url": "https://doi.org/10.1007/s12311-025-01903-1",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Carr 2015: Frequency of bilateral hypertrophic olivary degeneration in a large retrospective cohort",
+      "url": "https://doi.org/10.1111/jon.12118",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Hypertrophic olivary degeneration is a rare brain condition where the inferior olive, a part of the brainstem, swells after damage to nearby pathways. It often causes rhythmic movements of the soft palate and sometimes the eyes, known as palatal or oculopalatal tremor.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Hypertrophic degeneration of the inferior olive is mainly observed in patients developing palatal tremor (PT) or oculopalatal tremor (OPT). This syndrome manifests as a synchronous tremor of the palate (PT) and/or eyes (OPT)"
+      },
+      {
+        "src": "S3",
+        "quote": "Hypertrophic olivary degeneration (HOD) is a rare form of trans-synaptic degeneration characterized by hypertrophy of the inferior olivary nucleus situated in the olivary body, part of the medulla oblongata"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hypertrophic olivary degeneration (HOD) is a rare neurological condition involving the swelling of the inferior olivary nucleus in the brainstem. It is a form of trans-synaptic degeneration that typically follows damage to the dentato-rubro-olivary pathway, also known as the Guillain-Mollaret triangle.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hypertrophic olivary degeneration (HOD) is a rare form of trans-synaptic degeneration characterized by hypertrophy of the inferior olivary nucleus situated in the olivary body, part of the medulla oblongata, representing a major source of input to the cerebellum. HOD typically results from focal lesions interrupting connections from the inferior olive within the dentato-rubro-olivary pathway (DROP), a region also known as the Guillain-Mollaret triangle (GMT)"
+        }
+      ]
+    },
+    {
+      "text": "The condition is most commonly triggered by structural lesions such as hemorrhagic or ischemic stroke, brain trauma, tumors, or surgical interventions. The damage disrupts inhibitory inputs to the inferior olive, leading to neuronal enlargement and abnormal oscillations that manifest as tremors.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most frequent etiologies of destructive lesion are stroke (hemorrhagic more often than ischemic), brain trauma, brainstem tumors, and surgical or gamma knife treatment of brainstem cavernoma. The most accepted explanation for this symptomatic PT/OPT is that denervated olivary neurons released from inhibitory inputs enlarge and develop sustained synchronized oscillations."
+        }
+      ]
+    },
+    {
+      "text": "Clinically, HOD presents with palatal tremor, which may be accompanied by eye oscillations (oculopalatal tremor) or other movements of the face, tongue, and larynx. While the palatal movements are often asymptomatic, the eye oscillations can cause significant visual disturbances such as oscillopsia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Symptomatic PT is characterized by involuntary movements of the soft palate and pharynx, due to rhythmic contraction of the levator veli palatine (Video in Supplementary Material)."
+        },
+        {
+          "src": "S2",
+          "quote": "Oculopalatal tremor refers to the synchronous combination of PT and pendular nystagmus."
+        },
+        {
+          "src": "S2",
+          "quote": "Other synchronous movements can be associated with palatal myoclonus, most frequently involving muscles of the gill arches: the face, the tongue, the floor of the mouth, the pharynx, the larynx, and the diaphragm (Videos and in Supplementary Material)."
+        },
+        {
+          "src": "S2",
+          "quote": "While PT is mostly asymptomatic, patients with OPT complain of disturbing oscillopsia, decreased visual acuity, with deterioration of vision-specific health-related quality of life."
+        }
+      ]
+    },
+    {
+      "text": "On MRI, HOD appears as increased T2/FLAIR signal intensity and enlargement of the inferior olive. These changes typically appear weeks to months after the initial brain injury and may persist for years, with the hypertrophy often resolving after 3 to 4 years while the signal change may remain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It appears on MRI as an increased T2/FLAIR signal intensity and enlargement of the inferior olive."
+        },
+        {
+          "src": "S2",
+          "quote": "The hypersignal appears around 1 month after the ictus and persists, while hypertrophy is not usually observed until 6 months after ictus and resolves at approximately 3–4 years after ictus (Figure )."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Primary Symptom",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinically, HOD presents classically as palatal tremor and can include dentatorubral tremor and/or ocular myoclonus."
+        }
+      ],
+      "value": "Palatal tremor"
+    },
+    {
+      "text": "Imaging Finding",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinical and radiologic hallmarks of this condition are palatal myoclonus and T2 hyperintensity of the inferior olivary complex on magnetic resonance imaging (MRI)"
+        }
+      ],
+      "value": "T2 hyperintensity"
+    },
+    {
+      "text": "Bilateral Involvement",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "A total of 102 patients had findings consistent with HOD. Of these, 76% had findings bilaterally."
+        }
+      ],
+      "value": "76% bilateral"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A structural lesion damages the dentato-rubro-olivary pathway (Guillain-Mollaret triangle).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HOD typically results from focal lesions interrupting connections from the inferior olive within the dentato-rubro-olivary pathway (DROP), a region also known as the Guillain-Mollaret triangle (GMT) (red nucleus, inferior olivary nucleus, and contralateral dentate nucleus)."
+        }
+      ]
+    },
+    {
+      "text": "The damage cuts off inhibitory signals to the inferior olivary nucleus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most accepted explanation for this symptomatic PT/OPT is that denervated olivary neurons released from inhibitory inputs enlarge and develop sustained synchronized oscillations."
+        }
+      ]
+    },
+    {
+      "text": "The affected neurons in the inferior olive swell and begin to fire in abnormal, synchronized rhythms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "denervated olivary neurons released from inhibitory inputs enlarge and develop sustained synchronized oscillations."
+        }
+      ]
+    },
+    {
+      "text": "These abnormal signals are modulated by the cerebellum, resulting in rhythmic tremors of the palate and other muscles.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The cerebellum then modulates/accentuates this signal resulting in abnormal motor output in the branchial arches."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "HOD can happen in children. It is often seen after surgery in the back of the skull for brain tumours. It is much less common in children than in adults.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "HOD has also been reported in the pediatric population in multiple literature reviews. However, the number of reported cases in pediatrics is far less common than reported cases in adults."
+        },
+        {
+          "src": "S6",
+          "quote": "The majority of reported cases in this population are secondary to posterior fossa syndrome following brain tumor resection."
+        },
+        {
+          "src": "S9",
+          "quote": "HOD is a rare complication related after PF tumors surgery and symptoms may be misdiagnosed with pediatric cerebellar mutism syndrome."
+        }
+      ],
+      "age": "Children",
+      "title": "Pediatric onset"
+    },
+    {
+      "text": "HOD usually starts at least one month and up to eight years after an injury to the brainstem or cerebellum. The middle time is 10 to 11 months.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In these cases of symptomatic PT or OPT, the condition develops at least 1 month and up to 8 years (median between 10 and 11 months) after the occurrence of the presumed anatomical lesion."
+        },
+        {
+          "src": "S2",
+          "quote": "The most frequent, studied, and reported condition is the development of PT/OPT and hypertrophic degeneration of the inferior olive in the weeks or months following a structural brainstem or cerebellar lesion."
+        }
+      ],
+      "age": "Adults",
+      "title": "Adult onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The inferior olivary nucleus in the medulla oblongata swells and shows increased signal on MRI.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It appears on MRI as an increased T2/FLAIR signal intensity and enlargement of the inferior olive."
+        },
+        {
+          "src": "S3",
+          "quote": "Hypertrophic olivary degeneration (HOD) is a rare form of trans-synaptic degeneration characterized by hypertrophy of the inferior olivary nucleus situated in the olivary body, part of the medulla oblongata, representing a major source of input to the cerebellum."
+        }
+      ],
+      "part": "Brainstem",
+      "name": "Inferior olive"
+    },
+    {
+      "text": "The soft palate and pharynx exhibit rhythmic, involuntary movements, often at a frequency of 100 to 160 per minute.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Symptomatic PT is characterized by involuntary movements of the soft palate and pharynx, due to rhythmic contraction of the levator veli palatine (Video in Supplementary Material)."
+        },
+        {
+          "src": "S2",
+          "quote": "The movements are continuous, the rhythm being most frequently between 100 and 160/min (or 1.5–3 Hz) and persist during sleep."
+        }
+      ],
+      "part": "Palate and pharynx",
+      "name": "Palatal tremor"
+    },
+    {
+      "text": "The eyes may show pendular nystagmus, which can cause oscillopsia (a sensation of the world moving) and decreased visual acuity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Oculopalatal tremor refers to the synchronous combination of PT and pendular nystagmus."
+        },
+        {
+          "src": "S2",
+          "quote": "While PT is mostly asymptomatic, patients with OPT complain of disturbing oscillopsia, decreased visual acuity, with deterioration of vision-specific health-related quality of life."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Oculopalatal tremor"
+    },
+    {
+      "text": "Other muscles from the branchial arches, such as the face, tongue, larynx, and diaphragm, may also be involved in synchronous movements.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Other synchronous movements can be associated with palatal myoclonus, most frequently involving muscles of the gill arches: the face, the tongue, the floor of the mouth, the pharynx, the larynx, and the diaphragm"
+        }
+      ],
+      "part": "Face, tongue, larynx, diaphragm",
+      "name": "Associated movements"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors mainly use a magnetic resonance imaging scan to diagnose HOD. The scan shows brighter areas and a swollen lower olive-shaped part of the brain.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Magnetic resonance scan (MRI) is the imaging modality of choice which shows signal changes with hypertrophy of the inferior olivary nucleus, as well as the primary underlying pathology."
+        }
+      ]
+    },
+    {
+      "text": "A careful neurological exam is needed to detect palatal tremor, as it is often asymptomatic and can be missed without specific testing.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Symptomatic palatal tremor is a misleading term because the palatal tremor is usually asymptomatic (rarely causes an ear click) and is missed without a careful neurologic exam."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, no structural lesion can be identified on imaging.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "In 44%, a lesion could not be identified to explain HOD."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Essential palatal tremor can look like HOD. But it is a different disease. It does not have a structural brain lesion or the typical MRI changes in the lower olive.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "EPT is therefore a different disease without HOD and does not concern this review; below, PT refers to the symptomatic form."
+        },
+        {
+          "src": "S2",
+          "quote": "EPT patients neither show involvement of eye and other muscles nor evidence of structural abnormalities of the inferior olive."
+        }
+      ],
+      "name": "Essential palatal tremor"
+    },
+    {
+      "text": "Pendular nystagmus in multiple sclerosis can be confused with oculopalatal tremor. But it is usually smaller in size and is not linked to palatal tremor or HOD on MRI.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In MS, pendular nystagmus is much more often observed without OPT."
+        },
+        {
+          "src": "S2",
+          "quote": "This pendular nystagmus is of small amplitude (1°), low mean peak velocity (6°/s), high mean frequency (4–6 Hz), and is highly regular, like a sine wave."
+        },
+        {
+          "src": "S2",
+          "quote": "Although confused with OPT, there is neither an associated PT nor HOD on MRI."
+        }
+      ],
+      "name": "Multiple sclerosis nystagmus"
+    },
+    {
+      "text": "In children, HOD symptoms may be wrongly called pediatric cerebellar mutism syndrome after surgery in the back of the skull.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "HOD is a rare complication related after PF tumors surgery and symptoms may be misdiagnosed with pediatric cerebellar mutism syndrome."
+        }
+      ],
+      "name": "Pediatric cerebellar mutism syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Gabapentin has been shown to reduce the amplitude and frequency irregularity of nystagmus in patients with oculopalatal tremor.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Only one study specifically tested gabapentin, memantine, and baclofen in a group of six patients with acquired pendular nystagmus in OPT with a significant effect of gabapentin and memantine on reduction of nystagmus amplitude and frequency irregularity."
+        }
+      ],
+      "name": "Gabapentin",
+      "use": "Eye oscillations in oculopalatal tremor",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Memantine has also shown a significant effect on reducing nystagmus amplitude and frequency irregularity in oculopalatal tremor.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Only one study specifically tested gabapentin, memantine, and baclofen in a group of six patients with acquired pendular nystagmus in OPT with a significant effect of gabapentin and memantine on reduction of nystagmus amplitude and frequency irregularity."
+        }
+      ],
+      "name": "Memantine",
+      "use": "Eye oscillations in oculopalatal tremor",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Trihexyphenidyl has been reported to improve eye and palate movements and patient complaints, though the study included various types of palatal tremor.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Another study found marked improvement of both eye and palate movements as well as complaints by patients (including audible clicks) with trihexyphenidyl; however, patients with PT following a structural lesion, EPT, and MS, but not those with OPT, were included."
+        }
+      ],
+      "name": "Trihexyphenidyl",
+      "use": "Palatal and eye movements",
+      "watch": "Study did not specifically include patients with oculopalatal tremor.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Botulinum toxin has been tested for pendular nystagmus and clicking tinnitus with variable success.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Botulinum toxin has been tested on pendular nystagmus in OPT with variable success and in clicking tinnitus in PT."
+        }
+      ],
+      "name": "Botulinum toxin",
+      "use": "Pendular nystagmus and clicking tinnitus",
+      "watch": "Variable success.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "HOD itself is not passed down from parents. But a related syndrome of progressive ataxia and palatal tremor can run in families. Known genetic causes include Alexander disease, polymerase gamma mutations, and spinocerebellar ataxia type 20. Alexander disease is usually a new mutation, but can be passed down in an autosomal dominant way. Spinocerebellar ataxia type 20 is also autosomal dominant.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S2",
+          "quote": "In the familial form, where hypertrophic degeneration of the inferior olive may not occur (or not reported), the main reported etiologies are Alexander disease, polymerase gamma mutation, and spinocerebellar ataxia type 20."
+        },
+        {
+          "src": "S2",
+          "quote": "It usually results from de novo mutations, with autosomal dominant inheritance in future generations."
+        },
+        {
+          "src": "S2",
+          "quote": "Autosomal dominant SCA20 is a rare spinocerebellar ataxia characterized by a slowly progressive ataxia and dysarthria"
+        }
+      ],
+      "q": "Is this inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The eye oscillations in oculopalatal tremor can cause oscillopsia and decreased visual acuity, which may affect daily activities and quality of life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "patients with OPT complain of disturbing oscillopsia, decreased visual acuity, with deterioration of vision-specific health-related quality of life."
+        }
+      ],
+      "title": "Vision and daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the inferior olive the source of the tremor?",
+      "a": {
+        "text": "One view is that the inferior olive is the primary oscillator, with the cerebellum modulating the signal.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "The most accepted explanation for this symptomatic PT/OPT is that denervated olivary neurons released from inhibitory inputs enlarge and develop sustained synchronized oscillations. The cerebellum then modulates/accentuates this signal resulting in abnormal motor output in the branchial arches."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another view suggests that the tremor arises from maladaptive cerebellar network plasticity rather than the olive itself.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "A plausible alternative hypothesis is that tremorogenic oscillation emerges from maladaptive cerebellar network plasticity in response to the loss of physiologic climbing fiber activity."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What caused the damage to the brain pathway that led to this condition?",
+        "Is the tremor in the palate or eyes likely to change over time?",
+        "Are there any specific tests to confirm the diagnosis besides MRI?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Which medications are most likely to help with the eye or palate movements?",
+        "What are the potential side effects of the suggested treatments?",
+        "Should we consider a referral to a specialist in movement disorders?"
+      ]
+    },
+    {
+      "when": "Family and Future",
+      "qs": [
+        "Is there a genetic test that can rule out inherited forms of this condition?",
+        "What should we watch for in terms of progression or new symptoms?",
+        "Are there support groups or resources for families dealing with this diagnosis?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanism of how the tremor is generated is still debated, with no suitable animal model available to study the condition fully.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The primary origin of tremorogenic oscillation in oculopalatal tremor syndrome is still uncertain."
+        },
+        {
+          "src": "S10",
+          "quote": "An animal model of oculopalatal tremor is needed to resolve these hypotheses."
+        }
+      ]
+    },
+    {
+      "text": "There is no single theory unifying the causes of sporadic progressive ataxia and palatal tremor, although some cases might be due to polymerase gamma mutations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is no single theory unifying etiologies of sporadic PAPT, although some of them might be due to polymerase gamma (POLG) mutation."
+        }
+      ]
+    }
+  ]
+}

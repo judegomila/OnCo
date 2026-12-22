@@ -1,0 +1,534 @@
+{
+  "orpha": "697096",
+  "slug": "cryptosporidiosis",
+  "name": "Cryptosporidiosis",
+  "synonyms": [
+    "Cryptosporidium infection"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:697096",
+      "url": "https://www.orpha.net/en/disease/detail/697096",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Juranek 1995: Cryptosporidiosis: sources of infection and guidelines for prevention",
+      "url": "https://doi.org/10.1093/clinids/21.supplement_1.s57",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Shrivastava 2017: Revisiting the global problem of cryptosporidiosis and recommendations",
+      "url": "https://doi.org/10.4103/2229-5070.202290",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Cordell 1994: Cryptosporidiosis in child care settings: a review of the literature and recommendations for prevention and control",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8036049/",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Ritchie 1994: Update on the management of intestinal cryptosporidiosis in AIDS",
+      "url": "https://doi.org/10.1177/106002809402800615",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Shrateh 2023: Successful management of life-threatening post-COVID-19 cryptosporidiosis in a renal transplant patient: a case report",
+      "url": "https://doi.org/10.11604/pamj.2023.45.10.39548",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Khalil 2018: Morbidity, mortality, and long-term consequences associated with diarrhoea from Cryptosporidium infection in children younger than 5 years: a meta-analyses study",
+      "url": "https://doi.org/10.1016/s2214-109x(18)30283-3",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Thomson 2017: Bovine cryptosporidiosis: impact, host-parasite interaction and control strategies",
+      "url": "https://doi.org/10.1186/s13567-017-0447-0",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Cacciò 2016: Human cryptosporidiosis in Europe",
+      "url": "https://doi.org/10.1016/j.cmi.2016.04.021",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Innes 2020: A One Health Approach to Tackle Cryptosporidiosis",
+      "url": "https://doi.org/10.1016/j.pt.2019.12.016",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Gerace 2019: Cryptosporidium Infection: Epidemiology, Pathogenesis, and Differential Diagnosis",
+      "url": "https://doi.org/10.1556/1886.2019.00019",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Yang 2021: Molecular Epidemiology of Human Cryptosporidiosis in Low- and Middle-Income Countries",
+      "url": "https://doi.org/10.1128/cmr.00087-19",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Helmy 2022: Cryptosporidiosis: From Prevention to Treatment, a Narrative Review",
+      "url": "https://doi.org/10.3390/microorganisms10122456",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Dong 2020: Prevalence of Cryptosporidium Infection in the Global Population: A Systematic Review and Meta-analysis",
+      "url": "https://doi.org/10.2478/s11686-020-00230-1",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Amadi 2002: Effect of nitazoxanide on morbidity and mortality in Zambian children with cryptosporidiosis: a randomised controlled trial",
+      "url": "https://doi.org/10.1016/s0140-6736(02)11401-2",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Amadi 2009: High dose prolonged treatment with nitazoxanide is not effective for cryptosporidiosis in HIV positive Zambian children: a randomised controlled trial",
+      "url": "https://doi.org/10.1186/1471-2334-9-195",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "White 1994: Paromomycin for cryptosporidiosis in AIDS: a prospective, double-blind trial",
+      "url": "https://doi.org/10.1093/infdis/170.2.419",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Hewitt 2000: Paromomycin: no more effective than placebo for treatment of cryptosporidiosis in patients with advanced human immunodeficiency virus infection. AIDS Clinical Trial Group",
+      "url": "https://doi.org/10.1086/318155",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Iroh 2021: Clofazimine for Treatment of Cryptosporidiosis in Human Immunodeficiency Virus Infected Adults: An Experimental Medicine, Randomized, Double-blind, Placebo-controlled Phase 2a Trial",
+      "url": "https://doi.org/10.1093/cid/ciaa421",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Lefay 2001: Efficacy of halofuginone lactate in the prevention of cryptosporidiosis in suckling calves",
+      "url": "https://doi.org/10.1136/vr.148.4.108",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Cryptosporidiosis is a gastrointestinal illness caused by the parasite Cryptosporidium. It causes abdominal pain and diarrhoea, and can be fatal in people with weakened immune systems.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Cryptosporidiosis is a gastrointestinal illness caused by the protozoan parasite Cryptosporidium species, which is a leading cause of diarrhea in a variety of vertebrate hosts."
+      },
+      {
+        "src": "S14",
+        "quote": "The disease manifests with abdominal pain and diarrhea similar to that of choleric infection. In the immunocompromised hosts, the parasite causes prolonged infections that can also be fatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cryptosporidiosis is a gut illness caused by a tiny parasite called Cryptosporidium. In people, it is often seen in children and those with weak immune systems. It usually starts in the small intestine, but in people with weak immune systems, it can also affect the bile ducts, lungs, or pancreas.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cryptosporidiosis is a gastrointestinal illness caused by the protozoan parasite Cryptosporidium species, which is a leading cause of diarrhea in a variety of vertebrate hosts."
+        },
+        {
+          "src": "S3",
+          "quote": "In humans, Cryptosporidium infections are commonly found in children and immunocompromised individuals. The small intestine is the most common primary site of infection in humans while extraintestinal cryptosporidiosis occurs in immunocompromised individuals affecting the biliary tract, lungs, or pancreas."
+        }
+      ]
+    },
+    {
+      "text": "Transmission occurs through the fecal-oral route by ingestion of oocysts from contaminated water, food, or surfaces. The parasite is resistant to different disinfectants including chlorine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The parasite is transmitted by ingestion of oocysts excreted in the feces of infected humans or animals. The infection can therefore be transmitted from person to person through ingestion of contaminated water (drinking water and water used for recreational purposes) or food, from animal to person, or by contact with fecally contaminated environmental surfaces."
+        },
+        {
+          "src": "S17",
+          "quote": "The infective stage (sporulated oocysts) is resistant to different disinfectants including chlorine."
+        }
+      ]
+    },
+    {
+      "text": "In people with AIDS, gut cryptosporidiosis can be a life-threatening infection that takes advantage of a weak immune system. The illness can look very different from person to person, and sometimes it goes away on its own. Giving fluids and extra nutrition is still a key part of care, because there is no treatment that can clear the infection.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Intestinal cryptosporidiosis in patients with AIDS can be a life-threatening opportunistic infection. However, there can be significant variability in disease expression, including spontaneous remission. Supportive care with hydration and nutritional supplementation remains a hallmark of therapy."
+        },
+        {
+          "src": "S11",
+          "quote": "No treatment is currently available to clear the infection, but recent progress in genetic engineering of the parasite, coupled with advances in genomics, have opened important avenues for future research."
+        }
+      ]
+    },
+    {
+      "text": "Cryptosporidium is a big problem for young farm animals, especially newborn calves. In poorer countries, it is a major cause of diarrhoea in children under 2 years old, and it can kill them.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Gastrointestinal disease caused by the apicomplexan parasite Cryptosporidium parvum is one of the most important diseases of young ruminant livestock, particularly neonatal calves."
+        },
+        {
+          "src": "S15",
+          "quote": "Cryptosporidiosis is one of the most important causes of moderate to severe diarrhea and diarrhea-related mortality in children under 2 years of age in low- and middle-income countries."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Global prevalence",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The global pooled prevalence of Cryptosporidium infection was 7.6 % (95% CI: 6.9-8.5)."
+        }
+      ],
+      "value": "7.6%"
+    },
+    {
+      "text": "Leading cause of diarrhoea in children under 5",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In 2016, Cryptosporidium infection was the fifth leading diarrhoeal aetiology in children younger than 5 years"
+        }
+      ],
+      "value": "5th"
+    },
+    {
+      "text": "Deaths in children under 5",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In 2016, Cryptosporidium infection was the fifth leading diarrhoeal aetiology in children younger than 5 years, and acute infection caused more than 48 000 deaths (95% uncertainty interval [UI] 24 600-81 900)"
+        }
+      ],
+      "value": ">48,000"
+    },
+    {
+      "text": "Resistance to disinfectants",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The infective stage (sporulated oocysts) is resistant to different disinfectants including chlorine."
+        }
+      ],
+      "value": "Chlorine-resistant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person swallows the parasite's oocysts, which can be transmitted through contaminated water, food, or contact with a contaminated surface.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The parasite is transmitted by ingestion of oocysts excreted in the feces of infected humans or animals. The infection can therefore be transmitted from person to person through ingestion of contaminated water (drinking water and water used for recreational purposes) or food, from animal to person, or by contact with fecally contaminated environmental surfaces."
+        }
+      ]
+    },
+    {
+      "text": "The disease manifests with abdominal pain and diarrhoea.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The disease manifests with abdominal pain and diarrhea similar to that of choleric infection."
+        }
+      ]
+    },
+    {
+      "text": "In people with weakened immune systems, the parasite can spread to other parts of the body, such as the biliary tract, lungs, or pancreas.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "extraintestinal cryptosporidiosis occurs in immunocompromised individuals affecting the biliary tract, lungs, or pancreas."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In children under 5 years old, it is a leading cause of illness and death from diarrhoea. Newer research has shown that the disease can have long-term effects on children who are malnourished, including stunted growth and problems with thinking.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The protozoan Cryptosporidium is a leading cause of diarrhoea morbidity and mortality in children younger than 5 years."
+        },
+        {
+          "src": "S13",
+          "quote": "Recent research has highlighted the longer-term consequences of the disease for malnourished children, involving growth stunting and cognitive deficits"
+        }
+      ],
+      "age": "Under 5 years",
+      "title": "Early childhood"
+    },
+    {
+      "text": "In patients with AIDS, it can cause severe, life-threatening disease. In patients undergoing renal transplants, it can cause severe and potentially fatal diarrhea.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cryptosporidium parvum is an important emerging pathogen in the United States and a cause of severe, life-threatening disease in patients with AIDS."
+        },
+        {
+          "src": "S7",
+          "quote": "Patients undergoing renal transplants are more likely to contract cryptosporidiosis, which can cause severe and potentially fatal diarrhea."
+        }
+      ],
+      "age": "Adults (immunocompromised)",
+      "title": "Immunocompromised adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "In people, the small intestine is the most common place where the infection starts. The illness shows up with tummy pain and diarrhoea.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The small intestine is the most common primary site of infection in humans"
+        },
+        {
+          "src": "S14",
+          "quote": "The disease manifests with abdominal pain and diarrhea similar to that of choleric infection."
+        }
+      ],
+      "part": "Gastrointestinal tract",
+      "name": "Gastrointestinal tract"
+    },
+    {
+      "text": "In immunocompromised individuals, the parasite can affect the biliary tract, lungs, or pancreas.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "extraintestinal cryptosporidiosis occurs in immunocompromised individuals affecting the biliary tract, lungs, or pancreas."
+        }
+      ],
+      "part": "Biliary tract, lungs, pancreas",
+      "name": "Extraintestinal sites"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis focuses on available diagnostic tools and molecular methods for detection.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Here, we summarized the general aspects of Cryptosporidium infection focusing on available diagnostic tools used for the diagnosis of cryptosporidiosis. Molecular methods currently available for its detection and progress in the development of new diagnostics for cryptosporidiosis are also discussed."
+        }
+      ]
+    },
+    {
+      "text": "There are possible reasons for underascertainment of cryptosporidiosis, highlighting the importance of accurate diagnosis in clinical management.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Here we explore the possible reasons for underascertainment of cryptosporidiosis and the importance of accurate diagnosis in clinical management"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The symptoms of abdominal pain and diarrhoea are similar to those of choleric infection.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The disease manifests with abdominal pain and diarrhea similar to that of choleric infection."
+        }
+      ],
+      "name": "Cholera"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Supportive care with hydration and nutritional supplementation is a hallmark of therapy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Supportive care with hydration and nutritional supplementation remains a hallmark of therapy."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To manage dehydration and nutritional loss",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Treatment with paromomycin led to better clinical and parasite-related measures in cryptosporidiosis in people with AIDS. However, it was not shown to be more effective than a dummy treatment for treating symptomatic cryptosporidial enteritis.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Paromomycin treatment resulted in improvement in both clinical and parasitologic parameters in cryptosporidiosis in AIDS."
+        },
+        {
+          "src": "S23",
+          "quote": "Paromomycin was not shown to be more effective than placebo for the treatment of symptomatic cryptosporidial enteritis."
+        }
+      ],
+      "name": "Paromomycin",
+      "use": "To treat cryptosporidiosis in patients with AIDS",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Halofuginone lactate was evaluated in a trial for the prevention of cryptosporidiosis in suckling calves.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "The efficacy of halofuginone lactate in the prevention of cryptosporidiosis in suckling calves was evaluated in a multicentre, control versus placebo, randomised, double-blind clinical trial."
+        }
+      ],
+      "name": "Halofuginone lactate",
+      "use": "To prevent cryptosporidiosis in calves",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "In a trial of Zambian children without HIV, a 3-day course improved the resolution of diarrhoea, parasitological eradication, and mortality. In children with HIV, a longer, higher-dose course did not show a clear benefit.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "A 3-day course of nitazoxanide significantly improved the resolution of diarrhoea, parasitological eradication, and mortality in HIV-seronegative, but not HIV-seropositive, children."
+        },
+        {
+          "src": "S20",
+          "quote": "We found no significant benefit in children with cryptosporidiosis despite high dose and longer treatment duration."
+        }
+      ],
+      "name": "Nitazoxanide",
+      "use": "Treatment of cryptosporidiosis",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Antiretroviral therapy treats HIV. A study of paromomycin for cryptosporidiosis in people with advanced HIV took place before highly active antiretroviral therapy became common. A trial of clofazimine for cryptosporidiosis in people living with HIV found that nearly all participants had high viral loads and low CD4 counts. This pattern suggests their antiretroviral therapy was not working. The study suggests that checking for diarrhoea and Cryptosporidium infection may help find people whose antiretroviral therapy is failing.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "we conducted a prospective, randomized, double-blind, placebo-controlled trial before the widespread introduction of highly active antiretroviral therapy (HAART)."
+        },
+        {
+          "src": "S24",
+          "quote": "Almost all part A participants had high viral loads and low CD4 counts, consistent with failure of antiretroviral (ARV) therapy."
+        },
+        {
+          "src": "S24",
+          "quote": "Screening persons living with HIV for diarrhea, and especially Cryptosporidium infection, may identify those failing ARV therapy."
+        }
+      ],
+      "name": "Antiretroviral therapy",
+      "use": "Treatment of HIV, which can lead to cryptosporidiosis",
+      "watch": "Failure of antiretroviral therapy may be identified by screening for diarrhoea and Cryptosporidium infection.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Cryptosporidiosis is an infectious disease and is not inherited. It is spread through the fecal-oral route.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S2",
+          "quote": "The parasite is transmitted by ingestion of oocysts excreted in the feces of infected humans or animals."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People having kidney transplants should be told to wash their hands often, and to stay away from young animals, sick people, and swimming pools, to lower their risk of getting infected.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Patients undergoing renal transplants should be instructed to wash their hands frequently, stay away from young animals, sick people, and swimming pools in order to lower their risk of infection."
+        }
+      ],
+      "title": "Prevention"
+    },
+    {
+      "text": "In child care settings, the disease can have a significant economic impact due to parental time lost from work, and there is a risk of transmission to immunocompromised individuals.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although the major impact of cryptosporidiosis in child care settings is economic in terms of parental time lost from work due to a child's illness, the possibility of transmission to immunocompromised individuals and health effects of cryptosporidiosis underscore the significance of this pathogen."
+        }
+      ],
+      "title": "Child care"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is paromomycin effective for cryptosporidiosis in AIDS?",
+      "a": {
+        "text": "A trial found that paromomycin improved clinical and parasitologic parameters.",
+        "evidence": [
+          {
+            "src": "S21",
+            "quote": "Paromomycin treatment resulted in improvement in both clinical and parasitologic parameters in cryptosporidiosis in AIDS."
+          }
+        ]
+      },
+      "b": {
+        "text": "A trial found that paromomycin was not more effective than placebo.",
+        "evidence": [
+          {
+            "src": "S23",
+            "quote": "Paromomycin was not shown to be more effective than placebo for the treatment of symptomatic cryptosporidial enteritis."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm cryptosporidiosis?",
+        "How long will it take to get the results?",
+        "What should I do if the first test is negative but I still have symptoms?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What is the best treatment for my child's condition?",
+        "Are there any side effects I should watch out for?",
+        "How long will the treatment take to work?"
+      ]
+    },
+    {
+      "when": "Prevention",
+      "qs": [
+        "How can I prevent my child from getting infected?",
+        "What precautions should I take at home and in public places?",
+        "When can my child return to school or child care?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The cellular immune responses induced during human infections are poorly understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, the cellular immune responses induced during human infections are poorly understood."
+        }
+      ]
+    },
+    {
+      "text": "The effectiveness of prevention and control strategies in child care settings is not well known.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Information is also needed on the effectiveness of prevention and control strategies."
+        }
+      ]
+    }
+  ]
+}

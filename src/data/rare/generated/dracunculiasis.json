@@ -1,0 +1,542 @@
+{
+  "orpha": "231",
+  "slug": "dracunculiasis",
+  "name": "Dracunculiasis",
+  "synonyms": [
+    "Dracunculosis",
+    "Guinea worm disease",
+    "Medina worm disease",
+    "Medinensis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S3": {
+      "label": "Boyce 2020: A One Health Approach for Guinea Worm Disease Control: Scope and Opportunities",
+      "url": "https://doi.org/10.3390/tropicalmed5040159",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Galán-Puchades 2019: Dracunculiasis: water-borne anthroponosis vs. food-borne zoonosis",
+      "url": "https://doi.org/10.1017/s0022149x19000713",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Pellegrino 2022: Guinea Worm Disease: A Neglected Diseases on the Verge of Eradication",
+      "url": "https://doi.org/10.3390/tropicalmed7110366",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Kim 2016: Dracunculiasis in oral and maxillofacial surgery",
+      "url": "https://doi.org/10.5125/jkaoms.2016.42.2.67",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Simonetti 2023: The current state of knowledge on dracunculiasis: a narrative review of a rare neglected disease",
+      "url": "https://doi.org/10.53854/liim-3104-9",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Belcher 1975: Failure of thiabendazole and metronidazole in the treatment and suppression of guinea worm disease",
+      "url": "https://doi.org/10.4269/ajtmh.1975.24.444",
+      "kind": "study"
+    },
+    "S10": {
+      "label": "Magnussen 1994: The effect of antibiotic- and hydrocortisone-containing ointments in preventing secondary infections in guinea worm disease",
+      "url": "https://doi.org/10.4269/ajtmh.1994.51.797",
+      "kind": "study"
+    },
+    "S11": {
+      "label": "Sharma 1979: Efficacy of metronidazole in dracunculiasis. A clinical trial",
+      "url": "https://doi.org/10.4269/ajtmh.1979.28.658",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Dupper 2026: Flubendazole reduces emerging Dracunculus medinensis in dogs in Chad: Results from a two-year study",
+      "url": "https://doi.org/10.1371/journal.pntd.0014763",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Dracunculiasis is a parasitic infection caused by a worm. People usually get it by drinking water containing tiny water fleas that carry the worm's larvae. About a year later, a worm works its way through the tissue under the skin and emerges from the skin, often on a leg. Before it emerges, it creates a painful and itchy blister.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Guinea worm disease (GWD), also known as dracunculiasis or Medina worm disease, is a neglected tropical disease (NTD) caused by a nematode, Dracunculus medinensis . Humans usually become infected by ingesting water containing copepods (small aquatic crustaceans) infected with Dracunculus larvae."
+      },
+      {
+        "src": "S5",
+        "quote": "Approximately one year after infection, female worms migrate through the subcutaneous tissue, reach the surface and emerge from the skin, often at the lower extremities. Before they emerge, they create a painful and itchy blister on the skin site."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The life cycle of the parasite requires a small aquatic crustacean called a copepod, or water flea, as an intermediate host. Humans become infected by drinking water containing copepods that carry the worm's larvae. In the stomach, the copepod is digested, releasing the larvae, which penetrate the gut wall and migrate to connective tissue where they mature into adult worms. After mating, the male worms die, and the female worms migrate to the skin, usually on the lower limbs, about 9 to 14 months after infection.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Humans contract GWD by drinking unfiltered water from wells and other stagnant water sources infested with copepods, “water fleas” too small to be seen with the naked eye. Guinea worm larvae are ingested by copepods which are ingested, in turn, by people who drink the contaminated water. In the human host, the copepod is dissolved by gastric juice, releasing Guinea worm infective larvae. Once in the stomach, the larvae penetrate the gastric or intestinal mucosa and, after a period in the abdominal cavity, migrate up to the connective tissue. Here, Dracunculus larvae mature to adult worms and, after mating, the male worms die, and female worms mature and acquire a cylindrical, white and smooth body."
+        },
+        {
+          "src": "S5",
+          "quote": "Female worms take 9 to 14 months to reach adult form, and can measure up to 1 m in length. Approximately one year after infection, female worms migrate through the subcutaneous tissue, reach the surface and emerge from the skin, often at the lower extremities."
+        }
+      ]
+    },
+    {
+      "text": "When the female worm reaches the skin, it causes a painful and itchy blister. If the blister touches water, it bursts. The worm then comes out and releases its young into the water. This allows the life cycle to continue. The worm can stick out of the skin for two to six weeks. It releases young every time the affected body part goes into water. More than 90% of worms come out below the knees. However, they can appear anywhere on the body.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Before they emerge, they create a painful and itchy blister on the skin site. Affected individuals normally seek pain relief by dipping the lower limbs in cold water, an action that leads to the rupture of the blister and the emergence of the worm from the skin. In this phase, the first stage larvae are released into the water and are then ingested by the copepods, reaching the final stage and re-starting their life cycle."
+        },
+        {
+          "src": "S5",
+          "quote": "Female worms protrude their anterior end from the ulcer and discharge first-stage larvae (640 × 23 µm) into the water. It remains protruding for the following 2–6 weeks, releasing larvae each time the infected body part is immersed in water. After this period, the worm dies."
+        },
+        {
+          "src": "S5",
+          "quote": "More than 90% of worms emerge below the knees, but they can emerge from anywhere in the body. Other common areas of worm surfacing are the head, arms, breasts, back, and scrotum."
+        }
+      ]
+    },
+    {
+      "text": "A major challenge to eradication is the discovery that the parasite can also infect animals, particularly dogs, cats, and baboons. The total number of reported canine infections grew from 498 in 2015 to 1943 in 2019. It is hypothesized that dogs are infected in the same way as humans, by drinking contaminated water, or possibly by eating infected paratenic hosts. This has led to a One Health approach to control the disease in both humans and animals.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dogs, cats, and baboons, and potentially fish and frogs, are now recognized as playing a role in the parasite’s transmission to human populations. Of these, widespread reservoir infections in dogs are considered the largest threat to eradication efforts."
+        },
+        {
+          "src": "S3",
+          "quote": "The total number of reported canine infections has grown from 498 in 2015 to 1943 infections in 2019. The pathways by which dogs are infected remain unconfirmed, but it is hypothesized they can acquire Guinea worm infection in the same way as humans (i.e., from drinking water containing infected copepods), or possibly by consuming infected paratenic hosts."
+        },
+        {
+          "src": "S3",
+          "quote": "Taken together, these suggest a need for an adjusted approach for eradicating GWD using a framework rooted in One Health, dedicated to improving disease surveillance and in animals; pinpointing the dominant routes of infection in animals; elucidating the disease burden in animals; determining transmission risk factors among animals and from animals to humans; and identifying practical ways to foster horizontal and multidisciplinary approaches."
+        }
+      ]
+    },
+    {
+      "text": "There is no vaccine or effective medical prevention for dracunculiasis. Treatment involves carefully and safely removing the whole worm. Doctors also care for the exit wound to stop infection. The main way to control the disease is to stop transmission. This includes behavioral and environmental interventions and health education campaigns. The World Health Organization has moved the eradication target to 2030.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Neither a vaccine nor effective medical prophylaxis is currently available. Case management is limited to carefully and safely removing the whole worm and tending the exit wound to prevent infection."
+        },
+        {
+          "src": "S3",
+          "quote": "GWD eradication efforts primarily rely on behavioral- and environmental-based interventions and associated health education campaigns to break the cycle of transmission between humans and the environment."
+        },
+        {
+          "src": "S5",
+          "quote": "Considering the previously unknown new routes of transmission, the World Health Organization (WHO) has further postponed the target date for the eradication of the disease from 2020 to 2030."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The parasite that causes this disease",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Guinea worm disease (GWD), also known as dracunculiasis or Medina worm disease, is a neglected tropical disease (NTD) caused by a nematode, Dracunculus medinensis ."
+        }
+      ],
+      "value": "Dracunculus medinensis"
+    },
+    {
+      "text": "The number of human cases reported worldwide in 2022",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Indeed, the most recent global report from 2022 shows only 13 cases of human dracunculiasis worldwide, the lowest annual incidence ever reported."
+        }
+      ],
+      "value": "13"
+    },
+    {
+      "text": "The time it takes for the female worm to mature and reach the skin after infection",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Female worms take 9 to 14 months to reach adult form, and can measure up to 1 m in length. Approximately one year after infection, female worms migrate through the subcutaneous tissue, reach the surface and emerge from the skin, often at the lower extremities."
+        }
+      ],
+      "value": "9 to 14 months"
+    },
+    {
+      "text": "The percentage of worms that emerge below the knees",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "More than 90% of worms emerge below the knees, but they can emerge from anywhere in the body."
+        }
+      ],
+      "value": "More than 90%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person drinks water that contains tiny water fleas (copepods) infected with the worm's larvae.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Humans contract GWD by drinking unfiltered water from wells and other stagnant water sources infested with copepods, “water fleas” too small to be seen with the naked eye."
+        }
+      ]
+    },
+    {
+      "text": "In the stomach, the water flea is digested, releasing the larvae, which then penetrate the stomach or intestinal wall.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In the human host, the copepod is dissolved by gastric juice, releasing Guinea worm infective larvae. Once in the stomach, the larvae penetrate the gastric or intestinal mucosa"
+        }
+      ]
+    },
+    {
+      "text": "The larvae travel to the connective tissue, where they mature into adult worms and mate. The male worms die, and the female worms grow to up to 1 meter in length.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "after a period in the abdominal cavity, migrate up to the connective tissue. Here, Dracunculus larvae mature to adult worms and, after mating, the male worms die, and female worms mature and acquire a cylindrical, white and smooth body."
+        },
+        {
+          "src": "S5",
+          "quote": "Female worms take 9 to 14 months to reach adult form, and can measure up to 1 m in length."
+        }
+      ]
+    },
+    {
+      "text": "About 9 to 14 months after infection, the female worm migrates to the skin, usually on a leg, and creates a painful, itchy blister.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Female worms take 9 to 14 months to reach adult form, and can measure up to 1 m in length. Approximately one year after infection, female worms migrate through the subcutaneous tissue, reach the surface and emerge from the skin, often at the lower extremities. Before they emerge, they create a painful and itchy blister on the skin site."
+        }
+      ]
+    },
+    {
+      "text": "When the blister is exposed to water, it bursts, and the worm emerges, releasing its larvae into the water to infect more water fleas and continue the cycle.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Affected individuals normally seek pain relief by dipping the lower limbs in cold water, an action that leads to the rupture of the blister and the emergence of the worm from the skin. In this phase, the first stage larvae are released into the water and are then ingested by the copepods, reaching the final stage and re-starting their life cycle."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The disease can affect people of all ages. It is more common in young adults aged 15 to 45. There is no difference in how often it affects males and females.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "GWD can affect people of all ages but is more common in young adults aged 15 to 45, with no difference in prevalence between males and females."
+        }
+      ],
+      "age": "All ages, but most common in young adults (15-45)",
+      "title": "Age of onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The most common site for the worm to emerge is the skin of the lower extremities, with more than 90% of worms appearing below the knees. However, it can emerge from anywhere on the body, including the head, arms, breasts, back, and scrotum.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "More than 90% of worms emerge below the knees, but they can emerge from anywhere in the body. Other common areas of worm surfacing are the head, arms, breasts, back, and scrotum."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The disease can cause joint problems. Acute monoarthritis (inflammation of a single joint) can occur due to direct invasion of the worm. An arthralgic syndrome (joint pain) can occur due to the deposition of calcifications in the joints. This can lead to deformities or contractures, particularly in the knees.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Articular manifestations include acute monoarthritis (due to direct invasion of the worm) or arthralgic syndrome secondary to deposition of calcifications in the joints. Joint infection may lead to deformities or contractures, particularly in the knees, where it can evolve into a destructive arthropathy."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "The worm can sometimes end up in unusual places in the body, such as the pancreas, lungs, periorbital tissue (around the eyes), testicles, pericardium (around the heart), and spinal cord. This can cause serious complications like pleurisy (inflammation of the lining of the lungs), pancreatitis (inflammation of the pancreas), and compression of the spinal cord.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "During their migration, Guinea worms occasionally end up in ectopic sites such as the pancreas, lungs, periorbital tissue, testicles, pericardium and spinal cord, causing dreadful complications such as pleurisy, pancreatitis, compression of the spinal cord, inguinal adenopathy, compression and abscess formation."
+        }
+      ],
+      "part": "Other organs",
+      "name": "Other organs"
+    },
+    {
+      "text": "In pregnant women, the migration of the larvae can be responsible for placental bleeding and abortion.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In pregnant women, larvae migration may also be responsible for placental bleeding and abortion."
+        }
+      ],
+      "part": "Pregnancy",
+      "name": "Pregnancy"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is mainly clinical. It involves watching the worm emerge from the blister. The blisters look like other common skin problems, such as bacterial infections or diabetic foot conditions. Therefore, doctors can only make a diagnosis when the female worm comes out.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Diagnosis of GWD is mainly clinical and it consists of observation of the worm emerging from the blister. Epidemiological considerations have an important role, considering the fact that the blisters cannot be distinguished from other common skin lesions, such as bacterial infections or diabetic foot-related conditions. The diagnosis can be formulated only when the female worm emerges, typically wrapping around a stick."
+        }
+      ]
+    },
+    {
+      "text": "To find active larvae, a clinician can place the part of the worm that is sticking out into a small tube of water. The first-stage larvae can then be seen under a microscope, and they have tails that come to a point.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Active larvae can be obtained by immersing the protruding adult female in a small tube or container with water. First-stage larvae, with their characteristic pointed tails, can then be observed under a microscope."
+        }
+      ]
+    },
+    {
+      "text": "Despite the simplicity of diagnosis, the disease can be misdiagnosed due to the non-specificity of the initial symptoms. In countries where the parasites Dracunculus and Onchocerca are both found, a differential diagnosis with Onchocerca is needed because of their similar clinical presentation.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Despite the simplicity of diagnosis, GWD can be misdiagnosed due to the initial symptoms’ non-specificity. In addition, in countries where the two parasites are co-endemic, differential diagnosis with Onchocerca spp is needed, because of their similar clinical presentation and to inform public health officals in charge of both Guinea worm and onchocerciasis control campaigns."
+        }
+      ]
+    },
+    {
+      "text": "The eosinophil count is often high. Serological tests can show contact with the parasite. However, these tests are not used for seroprevalence assessment or as confirmation tests.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Concerning laboratory values, eosinophil count is often increased. Serological tests can be considered to prove contact with D. medinensis . In consideration of possible cross-reactions with other nematodes, ELISA and western blot detection of IgG4 has been observed to obtain the best sensitivity and specificity. A possible confirmation of these findings can be assumed by recent studies by Priest et al. for the realization of multiplex bead assay for seroprevalence assessment among dog populations in endemic areas. Nevertheless, serological tests are not included among tools for either seroprevalence assessment or as confirmation tests."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The blisters of dracunculiasis look like other common skin problems. These include bacterial infections or diabetic foot-related conditions.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Epidemiological considerations have an important role, considering the fact that the blisters cannot be distinguished from other common skin lesions, such as bacterial infections or diabetic foot-related conditions."
+        }
+      ],
+      "name": "Bacterial skin infections and diabetic foot conditions"
+    },
+    {
+      "text": "In countries where both parasites are found, dracunculiasis can be mistaken for onchocerciasis (river blindness) because of their similar clinical presentation.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In addition, in countries where the two parasites are co-endemic, differential diagnosis with Onchocerca spp is needed, because of their similar clinical presentation and to inform public health officals in charge of both Guinea worm and onchocerciasis control campaigns."
+        }
+      ],
+      "name": "Onchocerciasis (river blindness)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "The main way to treat an active Guinea worm infection is to remove the female worm as it emerges from the skin. You must pull it out gently so it does not break or slip back into the wound. The worm needs to be alive while you are removing it. People often use a piece of gauze or a small stick. This lets the worm wrap around the object. You keep pulling slowly to draw it out. This process takes a long time, sometimes hours or days. This is because the worm can be longer than a meter.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "First-line treatment of Guinea worm active infection consists of removing the female worm when it comes out of the skin and pulling it out gently to avoid rupture or returning it inside the wound. Worms must be alive during extraction. Usually, a gauze or a small stick is used to allow the worm to roll around it, continuing to exert some traction to bring it out. This is a long process that can take hours or days, because the worm can be longer than a meter."
+        },
+        {
+          "src": "S5",
+          "quote": "During manual extraction (see below), rupture of the Guinea worm can occur, leading to an intense inflammatory reaction, as the remaining part of the dead worm starts to degrade inside the body."
+        }
+      ],
+      "name": "Worm removal",
+      "use": "To remove the adult female worm from the skin",
+      "watch": "The worm must be removed whole to avoid an intense inflammatory reaction if it breaks.",
+      "standing": "In use"
+    },
+    {
+      "text": "Support therapies like anti-inflammatory drugs and painkillers can reduce swelling and pain. Frequent dressings with antiseptic solutions may be used. Antibiotic ointments may also be applied to blisters to avoid wound infections.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Support therapies such as anti-inflammatory drugs and painkillers can be used to reduce edema and pain. Along with frequent dressings with antiseptic solutions, antibiotic ointments may be applied to blisters to avoid wound superinfections."
+        }
+      ],
+      "name": "Supportive care (painkillers, anti-inflammatories, wound care)",
+      "use": "To manage pain, swelling, and prevent secondary infections",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Tetanus vaccination is recommended for people with the disease.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Tetanus vaccination is recommended."
+        }
+      ],
+      "name": "Tetanus vaccination",
+      "use": "To prevent tetanus, a serious complication of the disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A randomized, single-blind, controlled study in Ghana found that ointments containing antibiotics were effective in reducing secondary infections and shortening the time to complete healing in patients with an emerging worm.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "A randomized, single-blind, controlled study comparing the efficacy of an ointment containing two antibiotics, one containing one antibiotic plus hydrocortisone, and no treatment in reducing secondary infections in patients with patent Guinea worm was undertaken in the northern region of Ghana. Seventy-seven patients were included. Time to complete healing was significantly shorter in the treatment groups compared with the controls (P = 0.044 and P = 0.003, respectively). Secondary infections occurred more often in the controls (P = 0.00014). Ointments containing antibiotics are recommended for application at the early stage of patent Guinea worm infection."
+        }
+      ],
+      "name": "Antibiotic ointments",
+      "use": "To prevent secondary infections of the wound",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A field drug trial found that thiabendazole and metronidazole were unsatisfactory in their anti-worm effect for treating active guinea worm disease and preventing latent worms from emerging. Only 15.5% of the treated patients expelled the worm completely.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In 1973 a field drug trial was conducted to compare effectiveness, cost, and side-effects of thiabendazole and metronidazole in treating active guinea worm disease and preventing latent worms from emerging. A mass chemotherapy campaign was planned to follow the drug trial. Only 15.5% of the treated patients expelled the worm completely, and in 28.4% of the cases worms continued to appear. Both drugs were equally unsatisfactory in their anti-helminthic effect."
+        }
+      ],
+      "name": "Thiabendazole and metronidazole",
+      "use": "To treat active infection and prevent latent worms from emerging",
+      "watch": "These drugs were found to be ineffective in a field trial.",
+      "standing": "Stopped"
+    },
+    {
+      "text": "A clinical trial of metronidazole for dracunculiasis found that the drug helped with symptoms. However, it had no preventive or worm-killing action.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "In a clinical trial of metronidazole for dracunculiasis (75 cases), the drug was effective in giving symptomatic relief but had no preventive or vermicidal action. It was well tolerated."
+        }
+      ],
+      "name": "Metronidazole",
+      "use": "To provide symptomatic relief",
+      "watch": "It does not kill the worm or prevent new worms from emerging.",
+      "standing": "In trials"
+    },
+    {
+      "text": "A cluster-randomized controlled trial in Chad found that flubendazole reduced the number of emerging adult female worms. This drug is given to dogs. Treated villages had 59.3% fewer predicted emerging worms per village per year during the second year of the study. This was compared to control villages. The drug appears to stop the development of larvae inside the worm's uterus.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Expanding on a previous clinical trial of flubendazole (FLBZ) in dogs in Chad, we conducted a cluster-randomized controlled trial in which half of enrolled villages (N = 29) were assigned to receive FLBZ and the other half (N = 27) to receive no treatment. An annual difference-in-differences analysis revealed that treated villages had 59.3% fewer predicted emerging D. medinensis adult females (95% CI: 53.8% fewer to 69.2% fewer) per village per year during the second year of the study compared to control villages. Analyses examining effects of FLBZ monthly, at the individual dog level, and through histopathology of D. medinensis female reproductive morphology, all support the conclusion that FLBZ inhibits embryogenesis and larval development within the uterus of gravid female worms."
+        }
+      ],
+      "name": "Flubendazole (for dogs)",
+      "use": "To reduce the number of emerging worms in dogs, which helps control the disease in the community",
+      "watch": "This is a new finding from a two-year study.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "In the past, the disease was called \"the disease of the empty granary\". This was because patients had difficulty going to work in fields or to school. The disease has been linked to reduced economic status and low levels of education.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In the past, dracunculiasis was known as “the disease of the empty granary” because of the difficulties patients faced in going to work in fields or to school when affected by this disease. Dracunculus medinensis (DM) is a nematode and belongs to the order of Spirurida, tissue parasites that produce eggs containing larvae and spread free larvae in the water. The life cycle of this parasite requires arthropods as intermediate hosts. GWD is listed among the common filariases, and it has been widespread in economically disadvantaged communities in tropical regions, including Africa and South Asia, where it has been associated with reduced economic status and low levels of education."
+        }
+      ],
+      "title": "Work and school"
+    },
+    {
+      "text": "In pregnant women, the migration of the larvae can be responsible for placental bleeding and abortion.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In pregnant women, larvae migration may also be responsible for placental bleeding and abortion."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the disease only spread through water, or can it also be spread through food?",
+      "a": {
+        "text": "Some sources state that the disease is transmitted exclusively via contaminated drinking water.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Dracunculiasis, otherwise known as guinea worm disease (GWD), is caused by infection with the nematode Dracunculus medinensis. This nematode is transmitted to humans exclusively via contaminated drinking water."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources suggest that the disease can also be a food-borne zoonosis, transmitted by the ingestion of paratenic (frogs) or transport (fish) hosts.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Two novel facts have emerged: the existence of animal reservoirs (mainly dogs but also cats and baboons), and possibly a new food-borne route of transmission by the ingestion of paratenic (frogs) or transport (fish) hosts. Therefore, instead of being exclusively a water-borne anthroponosis, dracunculiasis would also be a food-borne zoonosis."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "How do you know for sure that this is a guinea worm and not another skin condition?",
+        "What is the best way to remove the worm safely?",
+        "What should we do to prevent the worm from breaking during removal?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What signs of a wound infection should we watch for?",
+        "What pain relief is safe to use?",
+        "How should we care for the wound at home?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "How can we make sure our drinking water is safe?",
+        "What should we do if we see a worm in another family member or a pet?",
+        "Is there a risk of getting this disease again?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The pathways by which dogs are infected with the guinea worm remain unconfirmed. It is hypothesized that they can be infected in the same way as humans, by drinking contaminated water, or possibly by consuming infected paratenic hosts.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The pathways by which dogs are infected remain unconfirmed, but it is hypothesized they can acquire Guinea worm infection in the same way as humans (i.e., from drinking water containing infected copepods), or possibly by consuming infected paratenic hosts."
+        }
+      ]
+    },
+    {
+      "text": "It is not known whether the animal infections in the past were instances of the parasite being transmitted from humans to animals, which were then interrupted by interventions in the human population.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Whether these animal infections were instances of anthroponosis (i.e., the transmission of a pathogen from humans to a nonhuman species) that were then interrupted via interventions in the human host is not known as studies have not assessed this question."
+        }
+      ]
+    }
+  ]
+}

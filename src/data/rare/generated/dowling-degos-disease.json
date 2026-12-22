@@ -1,0 +1,386 @@
+{
+  "orpha": "79145",
+  "slug": "dowling-degos-disease",
+  "name": "Dowling-Degos disease",
+  "synonyms": [
+    "Reticular pigment anomaly of flexures"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:79145",
+      "url": "https://www.orpha.net/en/disease/detail/79145",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Tambe 2017: Successful Management of Dowling-Degos Disease with Combination of Q-switched Nd: YAG and Fractional Carbon Dioxide Laser",
+      "url": "https://doi.org/10.4103/0974-2077.204583",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Stephan 2021: Dowling-Degos disease: a review",
+      "url": "https://doi.org/10.1111/ijd.15385",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Kumar 2025: Beneath the surface: delineating the subtypes of Dowling-Degos disease",
+      "url": "https://doi.org/10.1093/bjd/ljaf286",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Papadopoulou 2022: Disseminated papular variant of Dowling-Degos disease: Histopathological features in POGLUT1 mutation",
+      "url": "https://doi.org/10.1111/ddg.14897",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Dowling-Degos disease is a rare inherited skin condition that causes dark, net-like patches in skin folds. It usually starts after puberty and can slowly spread over time.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Dowling-Degos disease is a rare autosomal dominant genodermatosis. It is characterized by acquired reticulate hyperpigmentation over the flexures, comedone-like follicular papules, and pitted perioral scars that usually develop during adulthood."
+      },
+      {
+        "src": "S4",
+        "quote": "While DDD shows wide clinical variability, a defining feature is reticulate hyperpigmentation, which typically emerges after puberty and worsens progressively thereafter."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Dowling-Degos disease is a rare inherited skin condition. It is passed down in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dowling-Degos disease is a rare autosomal dominant genodermatosis."
+        },
+        {
+          "src": "S4",
+          "quote": "Dowling-Degos disease (DDD) is a rare, genetically heterogeneous pigmentation disorder with an autosomal dominant pattern of inheritance."
+        }
+      ]
+    },
+    {
+      "text": "The main signs are dark, net-like patches of skin, small dark spots that look like blackheads, and small pits around the mouth. These usually appear after puberty and can get worse over time. The skin folds are most often affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is characterized by acquired reticulate hyperpigmentation over the flexures, comedone-like follicular papules, and pitted perioral scars that usually develop during adulthood."
+        },
+        {
+          "src": "S4",
+          "quote": "While DDD shows wide clinical variability, a defining feature is reticulate hyperpigmentation, which typically emerges after puberty and worsens progressively thereafter."
+        }
+      ]
+    },
+    {
+      "text": "Changes in five genes have been found to cause this condition: KRT5, POFUT1, POGLUT1, PSENEN, and GLMN. The specific gene can change how the condition looks. For example, changes in the KRT5 gene can lead to a net-like pattern, while changes in the POGLUT1 gene can cause a more widespread, bumpy appearance.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "To date, five causal genes have been identified: KRT5, POFUT1, POGLUT1, PSENEN and GLMN."
+        },
+        {
+          "src": "S5",
+          "quote": "While mutations in the keratin 5 (KRT5) gene favor a reticular distribution pattern, mutations in the POGLUT1 gene lead to a disseminated, papular clinical picture."
+        }
+      ]
+    },
+    {
+      "text": "Changes in the PSENEN gene can increase the chance of developing hidradenitis suppurativa, especially in people who are already at risk. The condition is also closely related to Galli-Galli disease, which looks the same but can be told apart by a skin biopsy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pathogenic PSENEN variants increase susceptibility to hidradenitis suppurativa, particularly in predisposed individuals"
+        },
+        {
+          "src": "S3",
+          "quote": "The most closely linked entity is Galli-Galli, which is clinically indistinguishable from Dowling-Degos disease and can only be distinguished by the presence of acantholysis on microscopy."
+        }
+      ]
+    },
+    {
+      "text": "There is no treatment that fixes the cause of the condition, and it is often difficult to treat. Laser therapy is a promising option for reducing the dark patches, but it can sometimes cause the skin to become darker after treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Despite advances in our understanding of the genetic architecture of DDD, no causal treatment is yet available. While symptomatic therapies such as ablative laser treatment have shown promise in terms of reducing pigmentation, potential risks have also been identified, including postinflammatory hyperpigmentation."
+        },
+        {
+          "src": "S3",
+          "quote": "Unfortunately, Dowling-Degos disease is generally progressive and recalcitrant to treatment."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult."
+        }
+      ],
+      "value": "Adolescent or adult"
+    },
+    {
+      "text": "Main skin sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Progressive reticulate hyperpigmentation: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Causal genes",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "To date, five causal genes have been identified: KRT5, POFUT1, POGLUT1, PSENEN and GLMN."
+        }
+      ],
+      "value": "Five genes"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "So far, five genes have been found that can cause this condition: KRT5, POFUT1, POGLUT1, PSENEN and GLMN.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "To date, five causal genes have been identified: KRT5, POFUT1, POGLUT1, PSENEN and GLMN."
+        }
+      ]
+    },
+    {
+      "text": "This leads to problems with how pigment is moved and how the skin structure forms, especially in the hair follicles.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The proposed pathogenesis is a loss of function mutation on chromosome 12 (in the KRT5 gene encoding for keratin 5), leading to melanosome uptake deficiencies and structural defects in hair follicles and sebaceous glands."
+        }
+      ]
+    },
+    {
+      "text": "The skin in the folds of the body starts to show dark, net-like patches.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is characterized by acquired reticulate hyperpigmentation over the flexures"
+        }
+      ]
+    },
+    {
+      "text": "Small dark spots and pits can also appear, especially around the mouth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "comedone-like follicular papules, and pitted perioral scars"
+        }
+      ]
+    },
+    {
+      "text": "These changes usually start after puberty and can slowly get more widespread over time.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "a defining feature is reticulate hyperpigmentation, which typically emerges after puberty and worsens progressively thereafter."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition usually starts in adolescence or adulthood, often after puberty.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult."
+        },
+        {
+          "src": "S4",
+          "quote": "a defining feature is reticulate hyperpigmentation, which typically emerges after puberty"
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main effect is on the skin, causing dark, net-like patches, small dark spots, and pits. The skin folds (armpits, groin, under the breasts) are most common, but the face, neck, and the areas behind the knees and elbows can also be affected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The sites commonly involved are axillae, groins, inframammary area, face, sides of the neck, popliteal and antecubital fossae, rarely genitals, vulva and back."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "In some cases, the fingernails can be affected and may look abnormal.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal fingernail morphology: Occasional (29-5%)."
+        }
+      ],
+      "part": "Nails",
+      "name": "Nails"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A skin biopsy can show a specific pattern where the rete ridges are stretched out and look like antlers.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Skin biopsy from the hyperpigmented macules revealed hyperkeratosis, elongated and bifurcated rete ridges ('antler like' rete ridges) with increased melanin pigment at the lower part of rete."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can be used to find the specific gene change.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "we propose an approach for clinical subphenotyping in patients with suspected DDD, which will facilitate targeted genetic analysis based on observed genotype-phenotype correlations."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition looks exactly the same as Dowling-Degos disease. The only way to tell them apart is with a skin biopsy, which shows a different pattern of cells in Galli-Galli disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most closely linked entity is Galli-Galli, which is clinically indistinguishable from Dowling-Degos disease and can only be distinguished by the presence of acantholysis on microscopy."
+        }
+      ],
+      "name": "Galli-Galli disease"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Creams, like adapalene, have been used. However, many different treatments, including other creams, have been tried without much success.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The patient was advised laser therapy for her facial lesions and topical adapalene 0.1% for her body lesions."
+        },
+        {
+          "src": "S2",
+          "quote": "Many different treatment options have been tried in recent years without convincing therapeutic benefits which includes depigmenting agents such as hydroquinone, as well as systemic and topical retinoids."
+        }
+      ],
+      "name": "Topical creams",
+      "use": "To help with the skin changes",
+      "watch": "They have not been very successful in treating the condition.",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "The dark patches and pits can be a source of distress and affect a person's confidence, especially if they are on the face. The condition is benign, meaning it is not cancer and does not spread to other parts of the body.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The major complaint of the patient was cosmetic disfigurement produced by the pigmented spots and pits on the face."
+        },
+        {
+          "src": "S5",
+          "quote": "Dowling-Degos disease is a rare benign genodermatosis."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is Galli-Galli disease a separate condition?",
+      "a": {
+        "text": "Some sources treat it as a separate condition that is only different on a skin biopsy.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "The most closely linked entity is Galli-Galli, which is clinically indistinguishable from Dowling-Degos disease and can only be distinguished by the presence of acantholysis on microscopy."
+          }
+        ]
+      },
+      "b": {
+        "text": "Some sources say the name Galli-Galli disease was used in the past for certain changes seen under a microscope, and that these changes can vary even within one person with Dowling-Degos disease.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Acantholytic variants of Dowling-Degos disease have historically been referred to as Galli-Galli disease, but our case study shows that the histopathological changes can vary even within a single patient."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "Could a skin biopsy confirm the diagnosis?",
+        "Is genetic testing available to find the specific gene change?",
+        "How can we tell this apart from Galli-Galli disease?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the realistic goals of laser therapy for my case?",
+        "What are the main risks of the laser treatment?",
+        "Are there any new treatments being studied for this condition?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of passing this on to my children?",
+        "Should my family members be tested for the gene change?",
+        "What should I look for in my children as they grow up?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how common this condition is worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "There is no treatment that fixes the cause of the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Despite advances in our understanding of the genetic architecture of DDD, no causal treatment is yet available."
+        }
+      ]
+    }
+  ]
+}

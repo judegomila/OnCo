@@ -1,0 +1,539 @@
+{
+  "orpha": "229",
+  "slug": "familial-aortic-dissection",
+  "name": "Familial aortic dissection",
+  "synonyms": [
+    "Annuloaortic ectasia",
+    "Cystic medial necrosis of aorta"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:229",
+      "url": "https://www.orpha.net/en/disease/detail/229",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Rammohan 1998: Management of annuloaortic ectasia in association with aortic regurgitation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9566067/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Pohahau 2025: Management of Myosin Heavy Chain 11-Associated Familial Thoracic Aortic Aneurysm and Dissection During Pregnancy in Two Siblings",
+      "url": "https://doi.org/10.1055/a-2774-6679",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Yuan 2019: Annuloaortic Ectasia and Arteritis: Clinical Features, Treatments of Choice, and Causative Relations",
+      "url": "https://doi.org/10.21470/1678-9741-2018-0252",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Jafari 2026: Identification of a novel pathogenic variant in MYLK in an Iranian family with non-syndromic familial aortic aneurysm and dissection by whole-exome sequencing and literature review",
+      "url": "https://doi.org/10.1186/s12920-026-02419-1",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Lihua 2026: A novel ACTA2 variant in sudden fatal familial thoracic aortic dissection: literature review and genotype-phenotype expansion",
+      "url": "https://doi.org/10.1016/j.legalmed.2026.102790",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Duan 2023: Analysis of the genetic contribution to thoracic aortic aneurysm or dissection in a prospective cohort of patients with familial and sporadic cases in East China",
+      "url": "https://doi.org/10.1186/s13023-023-02855-7",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Familial aortic dissection is an inherited condition that can appear at any age. It may run in families without other obvious signs.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Age of onset: All ages."
+      },
+      {
+        "src": "S4",
+        "quote": "Myosin Heavy Chain variants, MYH11 , are a less common, autosomal dominant gene associated with familial thoracic aortic aneurysm and dissection (fTAAD), often presenting without syndromic features."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Familial aortic dissection is a heritable condition where the aorta, the main artery carrying blood from the heart, becomes weakened. This weakness can lead to an aneurysm, where the artery bulges, or a dissection, where the inner layer of the artery tears. The condition is often linked to changes in genes such as MYH11, MYLK, or ACTA2.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Myosin Heavy Chain variants, MYH11 , are a less common, autosomal dominant gene associated with familial thoracic aortic aneurysm and dissection (fTAAD), often presenting without syndromic features."
+        },
+        {
+          "src": "S6",
+          "quote": "Non-syndromic familial thoracic aortic aneurysm and dissection (ns-FTAAD) is an inherited disease that follows an autosomal dominant pattern; however, pinpointing the responsible genes is often complex."
+        },
+        {
+          "src": "S7",
+          "quote": "Thoracic aortic dissection (TAD) is a life-threatening emergency frequently linked to underlying genetic variants, particularly in familial cases."
+        }
+      ]
+    },
+    {
+      "text": "The condition is typically passed down in an autosomal dominant pattern, meaning a child of an affected parent has a 50% chance of inheriting the gene change. However, not everyone with the gene change will develop symptoms, a concept known as incomplete penetrance. Some people may have a mild form, while others may have a more severe form.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "She was counseled on the 50% inheritance risk and the need for family testing, though this was initially deferred."
+        },
+        {
+          "src": "S6",
+          "quote": "The causative monogenic variants exhibit variable expressivity and incomplete penetrance."
+        },
+        {
+          "src": "S6",
+          "quote": "The observation of variable clinical outcomes among the variant carriers in this study—specifically, four individuals presenting with aneurysms while one remained phenotypically normal—clearly indicates incomplete penetrance and variable expressivity in MYLK-related ns-FTAAD."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis often involves genetic testing to identify specific gene variants. Because the condition can be silent, regular surveillance is critical for people who carry a known gene variant, even if they have no symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This case highlights the importance of genetic diagnosis, surveillance, and multidisciplinary care in managing heritable thoracic aortic disease during pregnancy."
+        },
+        {
+          "src": "S6",
+          "quote": "This non-linear genotype-phenotype correlation highlights the critical need for continuous, long-term cardiovascular surveillance for all MYLK variant carriers, even those who are currently asymptomatic."
+        },
+        {
+          "src": "S9",
+          "quote": "TAAD patients with a younger age at diagnosis or normotension were more likely to carry a P/LP variant; thus, routine genetic testing will be beneficial to a better prognosis through genetically personalized care prior to acute rupture or dissection."
+        }
+      ]
+    },
+    {
+      "text": "Treatment may involve surgery to replace the weakened part of the aorta, such as a valve-sparing root replacement or a composite graft that comprises both valve and conduit. For those with a known gene variant, a multidisciplinary team is essential to manage the risk, especially during pregnancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At 27 weeks of gestation, the patient underwent a cesarean delivery followed immediately by valve-sparing aortic root replacement, hemiarch replacement, and repair of pseudocoarctation."
+        },
+        {
+          "src": "S3",
+          "quote": "Annuloaortic ectasia associated with severe aortic regurgitation is usually managed by implanting a composite graft that comprises both valve and conduit."
+        },
+        {
+          "src": "S4",
+          "quote": "An inpatient multidisciplinary approach is essential to successfully managing evolving clinical processes and optimizing outcomes in MYH11 -associated fTAAD during pregnancy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The condition is often linked to the MYH11 gene, which is passed down in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: MYH11."
+        },
+        {
+          "src": "S4",
+          "quote": "MYH11, an autosomal dominant gene encoding smooth muscle cell myosin, is critical for vascular stability."
+        }
+      ],
+      "value": "MYH11"
+    },
+    {
+      "text": "A child of a parent with the condition has a 50% chance of inheriting the gene change.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "She was counseled on the 50% inheritance risk and the need for family testing, though this was initially deferred."
+        }
+      ],
+      "value": "50%"
+    },
+    {
+      "text": "The condition can affect people of all ages, from infancy to older adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "All ages"
+    },
+    {
+      "text": "The annual incidence of the condition is estimated to be between 1 and 9 per 1,000,000 people worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 / 1 000 000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in a gene like MYH11 or MYLK affects the smooth muscle cells in the aortic wall.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "MYH11, an autosomal dominant gene encoding smooth muscle cell myosin, is critical for vascular stability."
+        },
+        {
+          "src": "S6",
+          "quote": "Pathogenic variants in MYLK lead to insufficient kinase activity, resulting in smooth muscle cell dysfunction within the aortic wall."
+        }
+      ]
+    },
+    {
+      "text": "Cystic medial necrosis is a very frequent finding in this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cystic medial necrosis of the aorta: Very frequent (99-80%)."
+        },
+        {
+          "src": "S5",
+          "quote": "The etiological evaluations suggested that cystic medial necrosis is the most frequent etiology of AAE"
+        }
+      ]
+    },
+    {
+      "text": "Aortic root aneurysm is a frequent finding in this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Aortic root aneurysm: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "A dissection can be seen on imaging as an intimal dissection flap.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Magnetic resonance imaging (MRI) demonstrated an intimal dissection flap and aneurysmal dilation of the ascending aorta measuring 70 mm"
+        }
+      ]
+    },
+    {
+      "text": "This can lead to symptoms like chest pain and shortness of breath.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Chest pain: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Exertional dyspnea: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can appear at any age, from infancy to older adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    },
+    {
+      "text": "A patent ductus arteriosus, a related heart condition, may be repaired in infancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "As an infant, she underwent a left thoracotomy for surgical repair of a patent ductus arteriosus (PDA)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Dissections can occur during pregnancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Two pregnant siblings presented with thoracic aortic dissection during the second trimester."
+        }
+      ],
+      "age": "Pregnancy",
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Aneurysms and dissections can occur in middle-aged and older adults.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The proband died from a type A aortic dissection at 56 years of age, with carrier ages ranging from 37 to 70."
+        }
+      ],
+      "age": "Middle age and older",
+      "title": "Middle age and older"
+    }
+  ],
+  "body": [
+    {
+      "text": "The aorta is affected, with the risk of aneurysm or dissection in the ascending and descending sections.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ascending aortic dissection: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Descending thoracic aorta aneurysm: Frequent (79-30%)."
+        }
+      ],
+      "part": "Aorta",
+      "name": "Aorta"
+    },
+    {
+      "text": "The aortic valve can be affected, leading to a leaky valve (aortic regurgitation).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Aortic regurgitation: Frequent (79-30%)."
+        }
+      ],
+      "part": "Aortic valve",
+      "name": "Aortic valve"
+    },
+    {
+      "text": "Other arteries, such as those in the brain or the ductus arteriosus, can also be involved.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Patent ductus arteriosus: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dilatation of the cerebral artery: Occasional (29-5%)."
+        }
+      ],
+      "part": "Other arteries",
+      "name": "Other arteries"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Genetic testing can identify specific gene variants, such as those in MYH11 or MYLK, that are linked to the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Her genetic testing revealed a pathogenic MYH11 variant, c.3858 + 1G > A."
+        },
+        {
+          "src": "S6",
+          "quote": "Exome sequencing led to the identification of a novel variant, NM_053025.4:c.2208_2230dup (p.Ile744Argfs*9), that led to a premature stop codon and nonsense-mediated decay."
+        }
+      ]
+    },
+    {
+      "text": "Imaging tests like MRI or echocardiography are used to see the structure of the aorta and check for aneurysms or dissections.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Magnetic resonance imaging (MRI) demonstrated an intimal dissection flap and aneurysmal dilation of the ascending aorta measuring 70 mm"
+        },
+        {
+          "src": "S4",
+          "quote": "A transthoracic echocardiogram revealed severely dilated aortic root and ascending aorta, with a dissection flap originating from the aortic root"
+        }
+      ]
+    },
+    {
+      "text": "A dissection can occur without the aorta being significantly enlarged.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "dissection without aortic enlargement in 20 patients"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "People with familial aortic dissection may lack the other physical features of Marfan syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Sibling A's presentation lacked features of FBN1 -associated Marfan syndrome or TGFBR1/2 -associated Loeys–Dietz syndrome."
+        },
+        {
+          "src": "S6",
+          "quote": "They have a normal physical appearance and lack any features suggestive of Marfan syndrome, Ehlers-Danlos syndrome, Loeys-Dietz syndrome, ANCA-positive vasculitis, or Takayasu’s arteritis."
+        }
+      ],
+      "name": "Marfan syndrome"
+    },
+    {
+      "text": "The absence of a bicuspid aortic valve can help distinguish this condition from other causes of aortic dissection.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Given the patient's young age, extensive thoracoabdominal aortic dissection, history of PDA repair, and absence of hypertension and bicuspid aortic valve, HTAD was suspected."
+        }
+      ],
+      "name": "Bicuspid aortic valve"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A valve-sparing aortic root replacement is a surgery that fixes the aortic root while keeping the patient's own aortic valve.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At 27 weeks of gestation, the patient underwent a cesarean delivery followed immediately by valve-sparing aortic root replacement, hemiarch replacement, and repair of pseudocoarctation."
+        },
+        {
+          "src": "S5",
+          "quote": "The David operation with native aortic valve preservation is useful for preventing some complications associated with artificial heart valves ."
+        }
+      ],
+      "name": "Valve-sparing aortic root replacement",
+      "use": "To fix the aortic root while keeping the patient's own valve",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A composite graft that includes both a valve and a tube can be used to replace the aortic root when the aortic valve leaks severely because the aortic root has widened.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Annuloaortic ectasia associated with severe aortic regurgitation is usually managed by implanting a composite graft that comprises both valve and conduit."
+        },
+        {
+          "src": "S5",
+          "quote": "The Bentall procedure is often indicated for aortic regurgitation associated with AAE ."
+        }
+      ],
+      "name": "Bentall procedure",
+      "use": "Annuloaortic ectasia with severe aortic regurgitation",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern, which means a child of an affected parent has a 50% chance of inheriting the gene change.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "MYH11, an autosomal dominant gene encoding smooth muscle cell myosin, is critical for vascular stability."
+        },
+        {
+          "src": "S4",
+          "quote": "She was counseled on the 50% inheritance risk and the need for family testing, though this was initially deferred."
+        }
+      ],
+      "q": "What is the chance my child will inherit the condition?"
+    },
+    {
+      "text": "Not everyone who inherits the gene change will develop the condition, a concept known as incomplete penetrance.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The causative monogenic variants exhibit variable expressivity and incomplete penetrance."
+        }
+      ],
+      "q": "Why might someone have the gene change but not the condition?"
+    },
+    {
+      "text": "Family members of a person with the condition should be offered genetic testing and regular check-ups, even if they have no symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This case highlights the importance of genetic diagnosis, surveillance, and multidisciplinary care in managing heritable thoracic aortic disease during pregnancy."
+        },
+        {
+          "src": "S6",
+          "quote": "Molecular genetic confirmation enables cascade screening of at-risk relatives, including clinically unaffected family members who may carry the variant and remain at risk for late-onset vascular complications."
+        }
+      ],
+      "q": "Should my other family members be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy can increase the risk of an aortic event due to the extra strain on the heart and blood vessels. People with a known gene variant should have a plan in place with a multidisciplinary team.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Heritable thoracic aortic disease (HTAD) in the context of pregnancy compounds a potentially life-threatening condition that can lead to aortic aneurysms, dissection, or rupture with increased risk of aortic events due to physiological changes in vascular load and wall stress."
+        },
+        {
+          "src": "S4",
+          "quote": "This case underscores the value of early genetic identification and multidisciplinary care in managing heritable aortopathy during pregnancy."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Regular check-ups and imaging are essential for managing the condition and preventing serious events.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This non-linear genotype-phenotype correlation highlights the critical need for continuous, long-term cardiovascular surveillance for all MYLK variant carriers, even those who are currently asymptomatic."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the specific gene change that was found in my family?",
+        "What does this mean for my risk of an aortic event?",
+        "What kind of imaging tests will I need, and how often?"
+      ]
+    },
+    {
+      "when": "When planning a pregnancy",
+      "qs": [
+        "How does pregnancy affect my risk of an aortic dissection?",
+        "What is the plan for monitoring my aorta during pregnancy?",
+        "What are the options for delivery if my aorta is enlarged?"
+      ]
+    },
+    {
+      "when": "When discussing family testing",
+      "qs": [
+        "Which of my family members should be offered genetic testing?",
+        "What are the risks and benefits of genetic testing for my children?",
+        "What should I do if a family member is found to have the gene change but no symptoms?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is very likely that other factors help push a person towards the disease. These may include changes in how genes are switched on or off, a mix of many small gene effects, and outside triggers such as uncontrolled high blood pressure or lifestyle choices.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is highly likely that secondary determinants, including epigenetic modifiers, polygenic background, and environmental triggers such as uncontrolled hypertension or lifestyle factors, play crucial roles in reaching the disease threshold."
+        }
+      ]
+    },
+    {
+      "text": "The best time or aortic size for preventive surgery is still a challenge to determine for people with these gene changes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Although counseling patients harboring these variants regarding the optimal timing (or aortic diameter) for prophylactic intervention remains challenging, it is vastly preferable to being unaware of the pathogenic variant."
+        }
+      ]
+    }
+  ]
+}

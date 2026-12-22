@@ -1,0 +1,661 @@
+{
+  "orpha": "400",
+  "slug": "cystic-echinococcosis",
+  "name": "Cystic echinococcosis",
+  "synonyms": [
+    "Hydatid cyst",
+    "Hydatid disease",
+    "Hydatidosis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:400",
+      "url": "https://www.orpha.net/en/disease/detail/400",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Junghanss 2008: Clinical management of cystic echinococcosis: state of the art, problems, and perspectives",
+      "url": "https://doi.org/10.4269/ajtmh.2008.79.301",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Sayek 2004: Cystic hydatid disease: current trends in diagnosis and management",
+      "url": "https://doi.org/10.1007/s00595-004-2830-5",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Langer 1984: Diagnosis and management of hydatid disease of the liver. A 15-year North American experience",
+      "url": "https://doi.org/10.1097/00000658-198404000-00007",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Dziri 2009: Management of cystic echinococcosis complications and dissemination: where is the evidence?",
+      "url": "https://doi.org/10.1007/s00268-009-9982-9",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Heath 2003: Progress in control of hydatidosis using vaccination--a review of formulation and delivery of the vaccine and recommendations for practical use in control programmes",
+      "url": "https://doi.org/10.1016/s0001-706x(02)00219-x",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Deplazes 2017: Global Distribution of Alveolar and Cystic Echinococcosis",
+      "url": "https://doi.org/10.1016/bs.apar.2016.11.001",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Agudelo 2016: Cystic Echinococcosis",
+      "url": "https://doi.org/10.1128/jcm.02420-15",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Possenti 2016: Potential Risk Factors Associated with Human Cystic Echinococcosis: Systematic Review and Meta-analysis",
+      "url": "https://doi.org/10.1371/journal.pntd.0005114",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Sarkar 2016: Cystic pulmonary hydatidosis",
+      "url": "https://doi.org/10.4103/0970-2113.177449",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Velasco-Tirado 2018: Medical treatment of cystic echinococcosis: systematic review and meta-analysis",
+      "url": "https://doi.org/10.1186/s12879-018-3201-y",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Gessese 2020: Review on Epidemiology and Public Health Significance of Hydatidosis",
+      "url": "https://doi.org/10.1155/2020/8859116",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Larrieu 2019: Control of cystic echinococcosis: Background and prospects",
+      "url": "https://doi.org/10.1111/zph.12649",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Casulli 2023: Unveiling the incidences and trends of the neglected zoonosis cystic echinococcosis in Europe: a systematic review from the MEmE project",
+      "url": "https://doi.org/10.1016/s1473-3099(22)00638-7",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Gil-Grande 1993: Randomised controlled trial of efficacy of albendazole in intra-abdominal hydatid disease",
+      "url": "https://doi.org/10.1016/0140-6736(93)92361-v",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Poretti 1999: Differential immunodiagnosis between cystic hydatid disease and other cross-reactive pathologies",
+      "url": "https://doi.org/10.4269/ajtmh.1999.60.193",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Davis 1989: Multicentre clinical trials of benzimidazole-carbamates in human cystic echinococcosis (phase 2)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2692867/",
+      "kind": "study"
+    },
+    "S31": {
+      "label": "Larrieu 2001: Human cystic echinococcosis: contributions to the natural history of the disease",
+      "url": "https://doi.org/10.1080/00034980120094730",
+      "kind": "study"
+    },
+    "S34": {
+      "label": "FDA label: Albendazole",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06b5eefc-0b95-4862-b9b6-770063f2adf0",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Cystic echinococcosis is a parasitic infection that forms slow-growing cysts, most often in the liver or lungs. It is not inherited.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Alveolar echinococcosis (AE) and cystic echinococcosis (CE) are severe helminthic zoonoses."
+      },
+      {
+        "src": "S3",
+        "quote": "The growth of the cyst is often slow, and the liver and lungs are the most frequently involved organs."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Not applicable."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cystic echinococcosis is a zoonotic infection caused by the larval stages of Echinococcus granulosus. The parasite is principally transmitted between dogs and domestic livestock, particularly sheep. The disease is considered a neglected tropical disease and a rare disease in Europe.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Cystic echinococcosis (CE) is a zoonotic parasitic disease caused by the larval stages of the cestode Echinococcus granulosus."
+        },
+        {
+          "src": "S17",
+          "quote": "Cystic echinococcosis (CE), caused by Echinococcus granulosus, is a chronic and debilitating zoonotic larval cestode infection in humans, which is principally transmitted between dogs and domestic livestock, particularly sheep."
+        },
+        {
+          "src": "S11",
+          "quote": "Echinococcosis is one of the 17 neglected tropical diseases (NTDs) recognized by the World Health Organization."
+        },
+        {
+          "src": "S19",
+          "quote": "In Europe, it should be regarded as an orphan and rare disease."
+        }
+      ]
+    },
+    {
+      "text": "The liver and lungs are the most frequently involved organs. Cysts grow slowly. Symptoms can include weight loss, fatigue, and epigastric pain.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatic cysts: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "The growth of the cyst is often slow, and the liver and lungs are the most frequently involved organs."
+        },
+        {
+          "src": "S1",
+          "quote": "Weight loss: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fatigue: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Epigastric pain: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on clinical signs and symptoms and epidemiological data. Ultrasonography is important for the classification of hydatid cysts. Serological tests can be used, but cross-reactions with other parasitic diseases or tumors can occur.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis is based on clinical signs and symptoms and epidemiological data, while ultrasonography is important for the classification of hydatid cysts."
+        },
+        {
+          "src": "S24",
+          "quote": "With regard to the test specificity of the EgHF-ELISA (overall = 82%), we observed relatively frequent cross-reactions in tumor patients (6%) and in patients with other parasitic diseases."
+        }
+      ]
+    },
+    {
+      "text": "Treatment options include surgery, percutaneous aspiration, injection, and reaspiration, and medical therapy with benzimidazoles. Surgery remains the treatment of choice. Treatment outcomes are better when surgery or PAIR is combined with benzimidazole drugs given pre- and/or post-operation. Treatment with albendazole or mebendazole should be reserved for inoperable cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although certain types of hydatid cysts are successfully treated by percutaneous aspiration, injection, and reaspiration, surgery remains the treatment of choice."
+        },
+        {
+          "src": "S14",
+          "quote": "Treatment outcomes are better when surgery or PAIR (Puncture, Aspiration, Injection of protoscolicidal agent and Reaspiration) is combined with benzimidazole drugs given pre- and/or post-operation."
+        },
+        {
+          "src": "S25",
+          "quote": "At present, treatment with albendazole or mebendazole should be reserved for inoperable cases of cystic echinococcosis (under strict medical supervision) and individualized according to the patient's response and the occurrence and severity of adverse reactions."
+        }
+      ]
+    },
+    {
+      "text": "Prevention focuses on controlling the parasite in the dog-livestock cycle. This includes treating dogs with anthelmintics and vaccinating livestock. Control programs have been very successful in insular territories like New Zealand and Tasmania.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "New Zealand and Tasmania are examples of some of the first programmes to be undertaken (in insular territories) and which were very successful in the elimination of CE."
+        },
+        {
+          "src": "S7",
+          "quote": "A control program using strategic twice-yearly anthelmintic treatment of dogs is likely to be successful provided grazing animals are vaccinated as well."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common organ affected",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatic cysts: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Liver"
+    },
+    {
+      "text": "Annual incidence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Primary causative agent",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Cystic echinococcosis (CE) is a zoonotic parasitic disease caused by the larval stages of the cestode Echinococcus granulosus."
+        }
+      ],
+      "value": "Echinococcus granulosus"
+    },
+    {
+      "text": "Standard medical therapy",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Albendazole chemotherapy was found to be the primary pharmacological treatment to consider in the medical management of CE."
+        }
+      ],
+      "value": "Albendazole"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "An acute abdomen caused by a liver hydatid cyst rupturing into the peritoneum requires an emergent operation.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "An acute abdomen, owing to Liver hydatid cysts ruptured into peritoneum, requires an emergent operation."
+        }
+      ],
+      "sign": "Sudden, severe abdominal pain"
+    }
+  ],
+  "how": [
+    {
+      "text": "Living in a rural area where the disease is common, where dogs roam free and can eat animal offal, and owning a dog, seem to be among the biggest risk factors for getting this worm infection.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Living in endemic rural areas, in which free roaming dogs have access to offal and being a dog-owner, seem to be among the most significant PRFs for acquiring this parasitic infection."
+        }
+      ]
+    },
+    {
+      "text": "The developmental stage of Echinococcus is that eggs develop to oncospheres, which develop to a hydatid cyst in the intermediate host.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The developmental stage of Echinococcus is that eggs develop to oncospheres, this oncospheres develop to hydatid cyst in the intermediate host and the hydatid cyst if consumed by final host develops to the adult Echinococcus ."
+        }
+      ]
+    },
+    {
+      "text": "The liver and lungs are the most frequently involved organs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The growth of the cyst is often slow, and the liver and lungs are the most frequently involved organs."
+        }
+      ]
+    },
+    {
+      "text": "The growth of the cyst is often slow.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The growth of the cyst is often slow, and the liver and lungs are the most frequently involved organs."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Cross-sectional studies found a higher odds of infection in people over 16 years old.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "statistically significant prfs from cross-sectional studies with higher odds of outcome were age >16 years (or 6.08; 95% ci 4.05-9.13)"
+        }
+      ],
+      "age": "Over 16 years",
+      "title": "Higher odds of infection"
+    },
+    {
+      "text": "Orphanet lists the age of onset as adult.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adult",
+      "title": "Typical age of onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver is the most frequently involved organ. Cysts can cause weight loss, fatigue, epigastric pain, and cholestatic liver disease. Liver hydatid cysts can rupture into the biliary tract.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatic cysts: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Weight loss: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cholestatic liver disease: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fatigue: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Epigastric pain: Frequent (79-30%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Liver hydatid cysts ruptured into the biliary tract: Common bile duct exploration should be conducted using intraoperative cholangiography and choledoscopy."
+        }
+      ],
+      "part": "Liver",
+      "name": "Hepatic cysts"
+    },
+    {
+      "text": "Cysts in the lung are an occasional finding. Surgery is the main treatment to remove the cyst. The surgeon may need to stitch up a hole in a lung airway, and then pack the space where the cyst was.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pulmonary cyst: Occasional (29-5%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Cystic echinococcosis of the lung: Surgery is still the main therapeutic option to remove the cyst, suture bronchial fistula if necessary, followed by capitonnage."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Pulmonary cysts"
+    },
+    {
+      "text": "Cysts can rarely form in other organs, including the kidneys, heart, bones, brain, and ovaries. Cystopericystectomy is the gold standard procedure for heart cysts, and cystectomy with pericystectomy is feasible in 75% of kidney cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal cyst: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ovarian cyst: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal heart morphology: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intracranial cystic lesion: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Bone cyst: Very rare (<4-1%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Cystic echinococcosis of the heart: Cystopericystectomy is the \"gold standard\" procedure but is sometimes unsuitable for particular sites. Cystic echinococcosis of the kidney: Cystectomy with pericystectomy is feasible in 75% of cases; nephrectomy must be reserved for destroyed kidney."
+        }
+      ],
+      "part": "Other organs",
+      "name": "Disseminated cysts"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on clinical signs, symptoms, and epidemiological data.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis is based on clinical signs and symptoms and epidemiological data, while ultrasonography is important for the classification of hydatid cysts."
+        }
+      ]
+    },
+    {
+      "text": "Ultrasonography is important for the classification of hydatid cysts.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis is based on clinical signs and symptoms and epidemiological data, while ultrasonography is important for the classification of hydatid cysts."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests, such as a type called ELISA, can help support the diagnosis. But the test can sometimes give a positive result because of other parasites or cancers, so the results must be read carefully.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "With regard to the test specificity of the EgHF-ELISA (overall = 82%), we observed relatively frequent cross-reactions in tumor patients (6%) and in patients with other parasitic diseases."
+        }
+      ]
+    },
+    {
+      "text": "In areas where human cystic echinococcosis is common, ultrasound or X-ray scans have found a surprisingly high number of belly cysts in people with no symptoms.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "In areas where human cystic echinococcosis (CE) is endemic, the results of ultrasonographic or X-ray examinations have revealed a surprisingly high prevalence of abdominal cysts in asymptomatic individuals."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Serological tests can be used for differential immunodiagnosis between cystic hydatid disease and other cross-reactive pathologies.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "We assessed an Echinococcus granulosus hydatid fluid antigen-ELISA (EgHF-ELISA) as a serologic prescreening test for E. granulosus infections, supplemented by more specific confirmatory tests, including arc-5 immunoprecipitation and antigen B subunit 8-kD immunoblotting."
+        }
+      ],
+      "name": "Tumors or other parasitic diseases"
+    },
+    {
+      "text": "Cross-reactions in blood tests caused by other tapeworms can be sorted out by also using tests for E. multilocularis or for Taenia solium cysticercosis.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Cestode-related cross-reactivity can be resolved by the complementary use of E. multilocularis-specific antigens or Taenia solium cysticercosis-specific immunoblotting."
+        }
+      ],
+      "name": "Other parasitic infections"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Albendazole is a worm-killing drug used to treat cystic hydatid disease of the liver, lung, and the lining of the belly. It is the main drug treatment to consider for cystic echinococcosis. Deaths have been reported because the drug can stop the bone marrow from making blood cells. Blood counts must be checked at the start of each 28-day course and every 2 weeks while on the drug. Albendazole may harm a baby in the womb and should not be used in pregnant women, except in clinical situations where no other treatment is suitable.",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "Treatment of cystic hydatid disease of the liver, lung, and peritoneum, caused by the larval form of the dog tapeworm, Echinococcus granulosus ."
+        },
+        {
+          "src": "S14",
+          "quote": "Albendazole chemotherapy was found to be the primary pharmacological treatment to consider in the medical management of CE."
+        },
+        {
+          "src": "S34",
+          "quote": "Bone Marrow Suppression: Fatalities have been reported due to bone marrow suppression; monitor blood counts in all patients at the beginning of each 28-day cycle of therapy, and every 2 weeks while on therapy."
+        },
+        {
+          "src": "S34",
+          "quote": "Albendazole may cause fetal harm and should not be used in pregnant women except in clinical circumstances where no alternative management is appropriate."
+        }
+      ],
+      "name": "Albendazole",
+      "use": "Treatment of cystic hydatid disease of the liver, lung, and peritoneum",
+      "watch": "Bone marrow suppression and potential harm to a fetus. Blood counts must be monitored regularly.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Surgery is the main treatment for many kinds of hydatid cyst, especially those in the liver and lungs. Surgery is still the main treatment. But some kinds of hydatid cyst can be treated by a needle going through the skin to drain the cyst, put in a killing fluid, and drain it again. For lung cysts, surgery is still the main treatment to remove the cyst. The surgeon may need to stitch up a hole in a lung airway, and then pack the space where the cyst was.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although certain types of hydatid cysts are successfully treated by percutaneous aspiration, injection, and reaspiration, surgery remains the treatment of choice."
+        },
+        {
+          "src": "S5",
+          "quote": "Cystic echinococcosis of the lung: Surgery is still the main therapeutic option to remove the cyst, suture bronchial fistula if necessary, followed by capitonnage."
+        }
+      ],
+      "name": "Surgery",
+      "use": "Removal of hydatid cysts, especially in the liver and lungs",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Percutaneous aspiration, injection, and reaspiration (PAIR) is a procedure used for certain types of hydatid cysts. It involves puncture, aspiration, injection of protoscolicidal agent and reaspiration. Treatment outcomes are better when PAIR is combined with benzimidazole drugs given pre- and/or post-operation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although certain types of hydatid cysts are successfully treated by percutaneous aspiration, injection, and reaspiration, surgery remains the treatment of choice."
+        },
+        {
+          "src": "S14",
+          "quote": "Treatment outcomes are better when surgery or PAIR (Puncture, Aspiration, Injection of protoscolicidal agent and Reaspiration) is combined with benzimidazole drugs given pre- and/or post-operation."
+        }
+      ],
+      "name": "PAIR",
+      "use": "Treatment of certain types of hydatid cysts",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Mebendazole is another drug in the same family that has been used to treat hydatid disease. Albendazole was more effective than mebendazole. Mebendazole is used when cyst contents spill into the belly, and in patients whose disease cannot be treated by surgery.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Albendazole was more effective than mebendazole and adverse reactions were comparable with both treatment regimens."
+        },
+        {
+          "src": "S4",
+          "quote": "Mebendazole is used for intraperitoneal spillage of cyst contents and in patients with inoperable disease."
+        }
+      ],
+      "name": "Mebendazole",
+      "use": "Treatment of inoperable hydatid disease or after spillage of cyst contents",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Cystic echinococcosis is not inherited. It is an infection caught from the environment, so family members are not at risk from a genetic link. However, if a family lives in an endemic area, they may all be at risk of exposure.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S12",
+          "quote": "Living in endemic rural areas, in which free roaming dogs have access to offal and being a dog-owner, seem to be among the most significant PRFs for acquiring this parasitic infection."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Women who could become pregnant should use effective birth control for the whole time they are on albendazole and for one month after they stop. Albendazole may harm a baby in the womb and should not be used in pregnant women, except in clinical situations where no other treatment is suitable.",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "Advise women of reproductive potential to use effective birth control for the duration of albendazole therapy and for one month after end of therapy."
+        },
+        {
+          "src": "S34",
+          "quote": "Albendazole may cause fetal harm and should not be used in pregnant women except in clinical circumstances where no alternative management is appropriate."
+        }
+      ],
+      "title": "Pregnancy and treatment"
+    },
+    {
+      "text": "Cystic echinococcosis is a chronic and debilitating zoonotic larval cestode infection in humans. Weight loss and fatigue are frequent symptoms.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Cystic echinococcosis (CE), caused by Echinococcus granulosus, is a chronic and debilitating zoonotic larval cestode infection in humans, which is principally transmitted between dogs and domestic livestock, particularly sheep."
+        },
+        {
+          "src": "S1",
+          "quote": "Weight loss: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fatigue: Frequent (79-30%)."
+        }
+      ],
+      "title": "Impact on daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is surgery or medical treatment the primary approach?",
+      "a": {
+        "text": "Surgery is still the main treatment. But some kinds of hydatid cyst can be treated by a needle going through the skin to drain the cyst, put in a killing fluid, and drain it again.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Although certain types of hydatid cysts are successfully treated by percutaneous aspiration, injection, and reaspiration, surgery remains the treatment of choice."
+          }
+        ]
+      },
+      "b": {
+        "text": "Medical treatment with albendazole is a suitable alternative to surgery for uncomplicated hydatid liver disease, especially when used as initial treatment.",
+        "evidence": [
+          {
+            "src": "S20",
+            "quote": "The efficacy of albendazole at a dose of 10 mg/kg daily for 3 months suggests that it is a suitable alternative to surgery in uncomplicated hydatid liver disease, as initial treatment."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of cyst do I have, and what does that mean for my treatment options?",
+        "How often will I need to have imaging scans to monitor the cyst?",
+        "Are there any lifestyle changes I should make to prevent reinfection?"
+      ]
+    },
+    {
+      "when": "Before treatment",
+      "qs": [
+        "What are the risks and benefits of surgery versus medical treatment for my specific case?",
+        "If I am taking albendazole, how often will I need to have my blood tested?",
+        "What are the signs of a serious complication that I should watch for?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "How will we know if the treatment has been successful?",
+        "What is the risk of the cyst coming back, and how will that be monitored?",
+        "When can I safely plan a pregnancy if I am a woman of childbearing age?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The way cystic echinococcosis is managed has changed over many decades without proper testing of important things like how well it works, how effective it is, the rate of bad reactions, the rate of the disease coming back, and the cost.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Clinical management of cystic echinococcosis (CE) has evolved over decades without adequate evaluation of important features such as efficacy, effectiveness, rate of adverse reactions, relapse rate, and cost."
+        }
+      ]
+    }
+  ]
+}

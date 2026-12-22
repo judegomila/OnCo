@@ -1,0 +1,803 @@
+{
+  "orpha": "2382",
+  "slug": "lennox-gastaut-syndrome",
+  "name": "Lennox-Gastaut syndrome",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2382",
+      "url": "https://www.orpha.net/en/disease/detail/2382",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Arzimanoglou 2009: Lennox-Gastaut syndrome: a consensus approach on diagnosis, assessment, management, and trial methodology",
+      "url": "https://doi.org/10.1016/s1474-4422(08)70292-8",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Cross 2017: Expert Opinion on the Management of Lennox-Gastaut Syndrome: Treatment Algorithms and Practical Considerations",
+      "url": "https://doi.org/10.3389/fneur.2017.00505",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Samanta 2021: Management of Lennox-Gastaut syndrome beyond childhood: A comprehensive review",
+      "url": "https://doi.org/10.1016/j.yebeh.2020.107612",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Asadi-Pooya 2018: Lennox-Gastaut syndrome: a comprehensive review",
+      "url": "https://doi.org/10.1007/s10072-017-3188-y",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Thiele 2018: Cannabidiol in patients with seizures associated with Lennox-Gastaut syndrome (GWPCARE4): a randomised, double-blind, placebo-controlled phase 3 trial",
+      "url": "https://doi.org/10.1016/s0140-6736(18)30136-3",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Felbamate 1993: Efficacy of felbamate in childhood epileptic encephalopathy (Lennox-Gastaut syndrome)",
+      "url": "https://doi.org/10.1056/nejm199301073280105",
+      "kind": "study"
+    },
+    "S36": {
+      "label": "FDA label: Clonazepam",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=008bf7b0-df28-409f-ade1-5347a4747754",
+      "kind": "label"
+    },
+    "S38": {
+      "label": "FDA label: Felbamate",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01475688-a12b-4bae-a8df-4dd280af3cc1",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Lennox-Gastaut syndrome is a severe epileptic and developmental encephalopathy. It usually starts between ages 3 and 5 and continues into adulthood. Seizures are often hard to control, so the main focus of treatment is on learning, behaviour, and overall quality of life.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Lennox–Gastaut syndrome is a severe epileptic and developmental encephalopathy, with onset typically between the ages of 3 and 7 years (most commonly 3–5 years). The syndrome persists through adolescence and on into adulthood, and may also, rarely, have late onset."
+      },
+      {
+        "src": "S3",
+        "quote": "To date, available treatments are unlikely to lead to seizure remission in the majority of patients and therefore the primary focus of treatment should always be optimization of learning, behavioral management, and overall quality of life."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Lennox-Gastaut syndrome (LGS) is a severe epileptic and developmental encephalopathy, typically starting between ages 3 and 7, with most cases beginning at 3 to 5 years. It is characterised by multiple seizure types, abnormal electroencephalographic (EEG) features, and intellectual disability. The condition persists through adolescence and into adulthood, and may rarely have a late onset.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Lennox–Gastaut syndrome is a severe epileptic and developmental encephalopathy, with onset typically between the ages of 3 and 7 years (most commonly 3–5 years). The syndrome persists through adolescence and on into adulthood, and may also, rarely, have late onset."
+        },
+        {
+          "src": "S3",
+          "quote": "It is characterized by multiple seizure types, abnormal electroencephalographic features, and intellectual disability."
+        }
+      ]
+    },
+    {
+      "text": "Doctors diagnose this condition by looking at both the seizures and the brain scans. They look for several types of seizures, such as stiffening, dropping, and strange staring spells. They also look for a specific pattern on the brain scan called an EEG. This pattern shows slow, sharp waves. Stiffening seizures are often a key sign, but they do not always happen at the start. The brain scan pattern is not unique to this condition. Learning difficulties and behavior problems are common, but they are not required for the diagnosis because they may not be there at first.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "two key criteria that were included in the original description prevail: (i) multiple seizure types, to include tonic, atonic, and atypical absence seizures, with tonic seizures predominantly occurring at night and (ii) abnormal EEG, consisting primarily of an interictal pattern of diffuse, slow spike-wave (SSW) complexes at <3Hz, occurring during wakefulness."
+        },
+        {
+          "src": "S2",
+          "quote": "Tonic seizures, which are thought to be a characteristic sign of Lennox-Gastaut syndrome, are not present at onset and the EEG features are not pathognomonic of the disorder."
+        },
+        {
+          "src": "S3",
+          "quote": "Although intellectual disability and associated behavioral problems were originally described in all patients by Lennox and Gastaut, they are not necessarily present at its outset and, consequently, their presence or absence are not included in the diagnostic criteria."
+        }
+      ]
+    },
+    {
+      "text": "There are many causes. In many cases, a problem with the brain is the cause. This could be an injury, a birth defect, an infection, a tumor, or a gene change. However, in 25 to 33 percent of cases, doctors do not know the cause. This condition can also develop from other severe seizure disorders in babies, such as West syndrome. This happens in about 30 percent of children with this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Many cases occur as a result of a brain abnormality caused by, for example, a brain insult, developmental malformation, infection, or tumor, or a genetic mutation. However, 25–33% of cases are of unknown cause."
+        },
+        {
+          "src": "S3",
+          "quote": "LGS develops from West syndrome in approximately 30% of pediatric cases and such patients may continue to have epileptic spasms during evolution to LGS."
+        }
+      ]
+    },
+    {
+      "text": "Accurate diagnosis is often difficult because the characteristic seizure types and EEG features are not pathognomonic and they evolve and change over time. Sleep EEG is considered mandatory for diagnosis, as tonic seizures from sleep and paroxysmal fast rhythms are key diagnostic criteria. Magnetic resonance imaging (MRI) is required to assess for structural abnormalities, and genetic testing can help determine etiology and recurrence risks.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Accurate diagnosis of LGS is often difficult to achieve, not only because, when taken separately, the characteristic seizure types and electroencephalogram (EEG) features are not pathognomonic, but also because they evolve and change over time."
+        },
+        {
+          "src": "S3",
+          "quote": "Sleep EEG : the use of sleep EEG recording is considered mandatory for LGS diagnosis, since the occurrence of tonic seizures from sleep and/or the presence of paroxysmal fast rhythms are key diagnostic criteria, even in adult patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Magnetic resonance imaging (MRI) : MRI is required to assess the presence of structural abnormalities (e.g., brain tumor/malformation, tuberous sclerosis complex) that might elucidate etiology, aid differential diagnosis, and/or guide treatment decisions."
+        },
+        {
+          "src": "S3",
+          "quote": "genetic testing (i.e., targeted resequencing, array comparative genomic hybridization) can be helpful in determining an etiology and consequent recurrence risks; it may also help prevent unnecessary diagnostic investigations."
+        }
+      ]
+    },
+    {
+      "text": "Current evidence supports sodium valproate as the first treatment for newly diagnosed cases. If sodium valproate does not work on its own, evidence supports adding lamotrigine, or later rufinamide. Non-drug treatments should be considered from the start. These include surgery to remove part of the brain, a high-fat diet, a device that stimulates the vagus nerve, and surgery to cut a part of the brain. These should be used alongside seizure medicines. Most available treatments are unlikely to stop seizures completely for most patients. So, the main focus should be on improving learning, managing behavior, and overall quality of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Current evidence favors the continued use of sodium valproate (VPA) as the first-line treatment for patients with newly diagnosed de novo LGS. If VPA is ineffective alone, evidence supports lamotrigine, or subsequently rufinamide, as adjunctive therapy."
+        },
+        {
+          "src": "S3",
+          "quote": "Non-pharmacological therapies, including resective surgery, the ketogenic diet, vagus nerve stimulation, and callosotomy, should be considered for use alongside AED therapy from the outset of treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "To date, available treatments are unlikely to lead to seizure remission in the majority of patients and therefore the primary focus of treatment should always be optimization of learning, behavioral management, and overall quality of life."
+        }
+      ]
+    },
+    {
+      "text": "Patients with this condition should see a neurologist who specializes in epilepsy at least once a year. This review should include a careful check of the diagnosis and the treatment plan. Doctors should always watch for treatable causes. They should also be ready for the diagnosis to change. This is because the seizure types and brain scan features that define this condition change over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients with established LGS should undergo review by a neurologist specialized in epilepsy on at least an annual basis, including a thorough reassessment of their diagnosis and treatment plan."
+        },
+        {
+          "src": "S3",
+          "quote": "Clinicians should always be vigilant to the possibility of treatable etiologies and alert to the possibility that a patient's diagnosis may change, since the seizure types and electroencephalographic features that characterize LGS evolve over time."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Lennox–Gastaut syndrome is a severe epileptic and developmental encephalopathy, with onset typically between the ages of 3 and 7 years (most commonly 3–5 years)."
+        }
+      ],
+      "value": "3-7 years (most commonly 3-5 years)"
+    },
+    {
+      "text": "Prevalence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 per 10,000"
+    },
+    {
+      "text": "Intellectual disability",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (80-99%)"
+    },
+    {
+      "text": "Seizure remission",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "To date, available treatments are unlikely to lead to seizure remission in the majority of patients"
+        }
+      ],
+      "value": "Unlikely in majority"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "In many people, Lennox-Gastaut syndrome starts because of a problem in the brain. This can be a brain injury, a birth fault in the brain, an infection, a brain tumour, or a change in a gene. In 25 to 33 percent of cases, doctors do not know what caused it.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Many cases occur as a result of a brain abnormality caused by, for example, a brain insult, developmental malformation, infection, or tumor, or a genetic mutation. However, 25–33% of cases are of unknown cause."
+        }
+      ]
+    },
+    {
+      "text": "Lennox-Gastaut syndrome is characterized by multiple seizure types, including tonic, atonic, and atypical absence seizures. Tonic seizures predominantly occur at night.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "multiple seizure types, to include tonic, atonic, and atypical absence seizures, with tonic seizures predominantly occurring at night"
+        }
+      ]
+    },
+    {
+      "text": "Lennox-Gastaut syndrome has several seizure types, unusual brain wave test results, and intellectual disability. Intellectual disability and encephalopathy (a state of brain confusion) are very common in this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is characterized by multiple seizure types, abnormal electroencephalographic features, and intellectual disability."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%). Encephalopathy: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The seizure types and electroencephalographic features that characterize Lennox-Gastaut syndrome evolve over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the seizure types and electroencephalographic features that characterize LGS evolve over time."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "LGS may evolve from West syndrome (infantile spasms) in approximately 30% of pediatric cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "LGS develops from West syndrome in approximately 30% of pediatric cases and such patients may continue to have epileptic spasms during evolution to LGS."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "Childhood (3-5 years): Typical onset of LGS, with multiple seizure types and abnormal EEG features.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Lennox–Gastaut syndrome is a severe epileptic and developmental encephalopathy, with onset typically between the ages of 3 and 7 years (most commonly 3–5 years)."
+        }
+      ],
+      "age": "3-5 years",
+      "title": "Early childhood"
+    },
+    {
+      "text": "The condition continues through teenage years and into adult life. In rare cases, it can start later in life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The syndrome persists through adolescence and on into adulthood, and may also, rarely, have late onset."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Adolescence and adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Multiple seizure types, abnormal EEG features, intellectual disability, encephalopathy, and behavioural problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is characterized by multiple seizure types, abnormal electroencephalographic features, and intellectual disability."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%). Encephalopathy: Very frequent (99-80%). EEG with focal sharp slow waves: Very frequent (99-80%). Atypical behavior: Frequent (79-30%). Aggressive behavior: Frequent (79-30%). Autistic behavior: Frequent (79-30%). Irritability: Frequent (79-30%). Hyperactivity: Frequent (79-30%). Mental deterioration: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Falls, myoclonus, and atonic seizures are all frequent features of Lennox-Gastaut syndrome.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Falls: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Myoclonus: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Atonic seizure: Frequent (79-30%)."
+        }
+      ],
+      "part": "Body",
+      "name": "Body"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Review by a neurologist specialized in epilepsy, including reassessment of diagnosis and treatment plan.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients with established LGS should undergo review by a neurologist specialized in epilepsy on at least an annual basis, including a thorough reassessment of their diagnosis and treatment plan."
+        }
+      ],
+      "organ": "General",
+      "test": "Neurologist review",
+      "who": "Patients with established LGS",
+      "start": "After diagnosis",
+      "repeat": "At least annually"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "LGS is an electroclinical diagnosis based on multiple seizure types and abnormal EEG features. Sleep EEG is mandatory for diagnosis, as tonic seizures from sleep and paroxysmal fast rhythms are key diagnostic criteria. MRI is required to assess for structural abnormalities, and genetic testing can help determine etiology.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Sleep EEG : the use of sleep EEG recording is considered mandatory for LGS diagnosis, since the occurrence of tonic seizures from sleep and/or the presence of paroxysmal fast rhythms are key diagnostic criteria, even in adult patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Magnetic resonance imaging (MRI) : MRI is required to assess the presence of structural abnormalities (e.g., brain tumor/malformation, tuberous sclerosis complex) that might elucidate etiology, aid differential diagnosis, and/or guide treatment decisions."
+        },
+        {
+          "src": "S3",
+          "quote": "genetic testing (i.e., targeted resequencing, array comparative genomic hybridization) can be helpful in determining an etiology and consequent recurrence risks; it may also help prevent unnecessary diagnostic investigations."
+        }
+      ]
+    },
+    {
+      "text": "Doctors may miss or delay the diagnosis. This is because the typical seizure types and brain scan features are not unique to this condition. They also change over time. The slow spike-wave pattern on the brain scan may not be there at first. This is true for patients who move from another epilepsy syndrome to this one. Doctors should watch for the possibility of this diagnosis. They should actively check for brain scan abnormalities.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Accurate diagnosis of LGS is often difficult to achieve, not only because, when taken separately, the characteristic seizure types and electroencephalogram (EEG) features are not pathognomonic, but also because they evolve and change over time."
+        },
+        {
+          "src": "S3",
+          "quote": "The SSW EEG pattern may also not initially be present in patients who transition to LGS from another epilepsy syndrome, such as West syndrome (and even less in children without a history of infantile spasms). Therefore, for patients presenting with the seizure types associated with LGS, particularly tonic or atonic seizures, clinicians should be alert to the possibility of an LGS diagnosis and proactively monitor for EEG abnormalities to confirm its diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Myoclonic-atonic epilepsy, also called Doose syndrome: At diagnosis, repeated drop attacks may lead doctors to guess Lennox-Gastaut syndrome instead. However, about two-thirds of patients with myoclonic-atonic epilepsy have a good outlook. In Lennox-Gastaut syndrome, that good outlook is missing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although myoclonic-atonic epilepsy (MAE; Doose syndrome) has specific diagnostic criteria, at diagnosis the recurrent myoclonic atonic seizures seen as drop attacks may lead to a presumptive diagnosis of LGS. This particular example illustrates where delineating a correct syndrome diagnosis is of considerable prognostic importance; approximately two-thirds of patients with MAE have a favorable prognosis, whereas in LGS this is lacking."
+        }
+      ],
+      "name": "Myoclonic-atonic epilepsy (Doose syndrome)"
+    },
+    {
+      "text": "This can be confused with this condition because the brain scan features look somewhat similar. But they differ in a few ways. The background activity is normal or slightly slow. There are no fast spike discharges. There are also no stiffening seizures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Atypical benign partial epilepsy of childhood can be confused with LGS because it has somewhat similar EEG features, but these differ from those of LGS in having normal or slightly slow background activity and in lacking fast spike discharges (>10/s), with an absence of tonic seizures."
+        }
+      ],
+      "name": "Atypical benign partial epilepsy of childhood"
+    },
+    {
+      "text": "This may show drop attacks as the main seizure type. There may be signs of developmental regression at the start. However, long sleep recordings have not found stiffening seizures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The syndrome of Epileptic Encephalopathy with Continuous Spike Wave of Slow Sleep may also manifest with drop attacks as a predominant seizure manifestation, with evidence of neurodevelopmental regression at presentation, but on evaluation although bursts of SSW are seen with atonic absence seizures when awake, prolonged sleep recordings have failed to disclose tonic seizures."
+        }
+      ],
+      "name": "Epileptic Encephalopathy with Continuous Spike Wave of Slow Sleep"
+    },
+    {
+      "text": "Some focal epilepsies, for example those starting in the supplementary sensorimotor area, can cause tonic, atonic, and drop seizures. These can be mistaken for Lennox-Gastaut syndrome. An EEG with extra surface electromyography electrodes can help tell whether tonic seizures are symmetric or asymmetric.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Some forms of focal epilepsy, such as those involving the supplementary sensorimotor area, where tonic, atonic, and drop attacks may manifest, may also be misdiagnosed. Seizures arising from the supplementary sensorimotor area result in a set of clinical phenomena that usually include brief asymmetric tonic posturing of the extremities with preserved consciousness. EEG with additional surface electromyography electrodes can be useful in differentiating symmetric or asymmetric tonic seizures."
+        }
+      ],
+      "name": "Focal epilepsy (supplementary sensorimotor area)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Sodium valproate is the recommended first-line treatment for newly diagnosed de novo Lennox-Gastaut syndrome. It is broad spectrum and is very unlikely to make seizures worse. A major concern is the risk of birth defects and developmental harm to an unborn child if the mother takes valproate.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Current evidence favors the continued use of sodium valproate (VPA) as the first-line treatment for patients with newly diagnosed de novo LGS."
+        },
+        {
+          "src": "S3",
+          "quote": "most patients presenting with epilepsy characterized by generalized or multiple seizure types will initially be prescribed VPA in view of the fact that it is broad spectrum and highly unlikely to lead to aggravation of seizures."
+        },
+        {
+          "src": "S3",
+          "quote": "A major consideration in the general use of VPA has been the associated teratogenic and developmental risk to an unborn child of a mother taking VPA (–)."
+        }
+      ],
+      "name": "Sodium valproate",
+      "use": "First-line treatment for newly diagnosed de novo LGS",
+      "watch": "Teratogenic and developmental risk to an unborn child",
+      "standing": "In use"
+    },
+    {
+      "text": "Lamotrigine is licensed in Europe and the USA for seizures linked to Lennox-Gastaut syndrome. A Phase III placebo-controlled randomized controlled trial in 169 patients with Lennox-Gastaut syndrome showed it was effective and well tolerated. Valproate slows the breakdown of lamotrigine, so a lower lamotrigine dose is needed when it is added to valproate.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Lamotrigine is licensed in Europe and the USA for the treatment of seizures associated with LGS. LTG was shown to be effective and well tolerated in the treatment of LGS in a Phase III placebo-controlled RCT conducted in 169 patients with LGS (Table )."
+        },
+        {
+          "src": "S3",
+          "quote": "VPA inhibits the metabolism of LTG. Therefore, a decreased LTG dose is required when used as add-on to VPA therapy (see text footnote 1)."
+        }
+      ],
+      "name": "Lamotrigine",
+      "use": "Adjunctive therapy for seizures associated with LGS",
+      "watch": "Valproate inhibits its metabolism, requiring dose adjustment",
+      "standing": "Approved"
+    },
+    {
+      "text": "Rufinamide is licensed in Europe and the USA as an add-on treatment for seizures linked to Lennox-Gastaut syndrome. A Phase III placebo-controlled randomized controlled trial in 138 patients with Lennox-Gastaut syndrome showed it was effective. A long-term, open-label extension study showed that reductions in seizure frequency were maintained throughout the study.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Rufinamide is licensed in Europe and the USA as adjunctive treatment for seizures associated with LGS. RUF’s effectiveness in LGS was demonstrated in a Phase III placebo-controlled RCT conducted in 138 patients with LGS (Table )."
+        },
+        {
+          "src": "S3",
+          "quote": "This RCT was followed by a long-term, open-label extension study, in which all patients ( n = 124) received RUF for a median of 432 days. Reductions in seizure frequency were maintained throughout the study and tolerability observed in the initial trial was also maintained with long-term treatment."
+        }
+      ],
+      "name": "Rufinamide",
+      "use": "Adjunctive treatment for seizures associated with LGS",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Topiramate is licensed in Europe and the USA as an add-on treatment for seizures linked to Lennox-Gastaut syndrome. A Phase III placebo-controlled randomized controlled trial in 98 patients with Lennox-Gastaut syndrome showed it was effective. Topiramate is strongly linked to cognitive and behavioral side effects and may, rarely, cause Stevens-Johnson syndrome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Topiramate is licensed in Europe and the USA as adjunctive therapy for the treatment of seizures associated with LGS. TPM was shown to be effective in the treatment of LGS in a Phase III placebo-controlled RCT conducted in 98 patients with LGS (Table )."
+        },
+        {
+          "src": "S3",
+          "quote": "TPM has a high association with cognitive and behavioral AEs and may, rarely, cause Stevens–Johnson syndrome (see text footnote 5)."
+        }
+      ],
+      "name": "Topiramate",
+      "use": "Adjunctive therapy for seizures associated with LGS",
+      "watch": "Cognitive and behavioral adverse events; rare Stevens-Johnson syndrome",
+      "standing": "Approved"
+    },
+    {
+      "text": "Clobazam is licensed in Europe as an add-on treatment in epilepsy, and in the USA as an add-on treatment for seizures linked to Lennox-Gastaut syndrome. A placebo-controlled Phase III randomized controlled trial in 238 patients with Lennox-Gastaut syndrome showed it was effective. It is linked to a range of cognitive and behavioral side effects and a reported high risk of tolerance.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clobazam is licensed in Europe as adjunctive therapy in epilepsy, and in the USA as adjunctive treatment for seizures associated with LGS. The effectiveness of CLB in the treatment of LGS was demonstrated in a placebo-controlled Phase III RCT conducted in 238 patients with LGS (Table )."
+        },
+        {
+          "src": "S3",
+          "quote": "Important considerations in the use of CLB are that it is associated with a range of cognitive and behavioral AEs as well as a reported high risk of tolerance."
+        }
+      ],
+      "name": "Clobazam",
+      "use": "Adjunctive treatment for seizures associated with LGS",
+      "watch": "Cognitive and behavioral adverse events; high risk of tolerance",
+      "standing": "Approved"
+    },
+    {
+      "text": "Cannabidiol shows some promise and is generally safe when added to other medicines for children and young adults whose epilepsy does not respond to standard treatments. This includes Lennox-Gastaut syndrome and Dravet syndrome. In the first trial to share results, adding cannabidiol significantly lowered the number of drop attacks per month over 14 weeks compared with a dummy treatment. It is now being tested as an add-on option for children and adults with Lennox-Gastaut syndrome in late-stage clinical trials.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cannabidiol has some evidence of efficacy and an adequate safety profile when used as adjunctive therapy in children and young adults with treatment-resistant epilepsies, including LGS and Dravet syndrome. It is currently being assessed as a potential adjunctive treatment for children and adults with LGS in Phase III clinical trials ( ClinicalTrials.gov identifiers: NCT02318602 , NCT02224690 , NCT02224560 , and NCT02318537 )."
+        },
+        {
+          "src": "S3",
+          "quote": "In the first of these trials to report results, adjunctive cannabidiol was shown to significantly reduce the monthly frequency of drop attacks over a 14-week treatment period (primary endpoint), compared with placebo, in patients aged 2–55 years with a confirmed diagnosis of drug-resistant LGS ( p = 0.0135)."
+        },
+        {
+          "src": "S3",
+          "quote": "Cannabidiol was generally well tolerated and the most common AEs (>10% of cannabidiol-treated patients) were diarrhea, somnolence, decreased appetite, pyrexia, and vomiting (see text footnote 11). Some of these side effects may be attributable to comedication; cannabidiol is a potent inhibitor of enzymes in the cytochrome P450 pathway, and a definitive interaction has been reported with at least CLB."
+        }
+      ],
+      "name": "Cannabidiol",
+      "use": "Adjunctive therapy for seizures associated with LGS",
+      "watch": "Diarrhea, somnolence, decreased appetite, pyrexia, and vomiting; potent inhibitor of cytochrome P450 enzymes",
+      "standing": "In trials"
+    },
+    {
+      "text": "The ketogenic diet is a high-fat diet. It is designed to mimic the metabolic effects of starvation. In a placebo-controlled randomized controlled trial in 145 children with drug-resistant epilepsies, the responder rate after 3 months was significantly higher for the ketogenic diet than for no change in treatment. Several open-label studies have looked at its effectiveness specifically in patients with this condition. In one retrospective review of 71 patients, the responder rate after 6 months was 51 percent. In a prospective study, 40 percent were responders after 18 months.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The KD is a high-fat diet, designed to mimic the metabolic effects of starvation, which can be administered in a variety of ways (e.g., classical KD, medium chain triglyceride KD, modified KD). In a placebo-controlled RCT conducted in 145 children with drug-resistant epilepsies, the responder rate (>50% seizure frequency reduction) after 3 months was significantly higher for the KD versus no change in treatment (38 vs. 6%; p < 0.0001)."
+        },
+        {
+          "src": "S3",
+          "quote": "In a single-center retrospective review of 71 patients with LGS treated with the KD, the responder rate (>50% seizure frequency reduction) after 6 months was 51%; 23% of patients experienced >90% seizure reduction and one patient (1%) achieved seizure freedom (intention-to-treat analysis)."
+        },
+        {
+          "src": "S3",
+          "quote": "In a single-center prospective study, 20/61 patients with LGS were treated with KD therapy. After 18 months, 15 (75%) patients remained on the diet, 8 (40%) were responders (≥50% seizure frequency reduction), and 3 (15%) were seizure free."
+        }
+      ],
+      "name": "Ketogenic diet",
+      "use": "Non-pharmacological therapy for seizures associated with LGS",
+      "watch": "Constipation, vomiting, hunger, and lack of energy; requires a dedicated team and committed carers",
+      "standing": "In use"
+    },
+    {
+      "text": "Vagus nerve stimulation is a non-drug treatment. It has some evidence of effectiveness in this condition. A six-center, retrospective study evaluated its effectiveness in 50 patients with this condition. It showed median reductions in total seizures of 42 percent at 1 month. It was 58.2 percent at 3 months, and 57.9 percent at 6 months after implantation. Side effects are mainly related to the stimulation. They are mild to moderate in severity. They are reversible and tend to decrease over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A six-center, retrospective study evaluated the effectiveness of VNS therapy in 50 patients with LGS, by comparing pre- and postimplantation seizure frequency. Median reductions in total seizures were 42% at 1 month, 58.2% at 3 months, and 57.9% at 6 months postimplantation ( p < 0.0001 at each timepoint)."
+        },
+        {
+          "src": "S3",
+          "quote": "AEs are mainly stimulation related, mild-to-moderate in severity, reversible, and tend to decrease over time, seldom necessitating removal of the device."
+        }
+      ],
+      "name": "Vagus nerve stimulation",
+      "use": "Non-pharmacological therapy for seizures associated with LGS",
+      "watch": "Stimulation-related adverse events, mild-to-moderate, reversible",
+      "standing": "In use"
+    },
+    {
+      "text": "Corpus callosotomy is a surgical procedure that is particularly effective for atonic seizures and drop attacks. A meta-analysis compared seizure outcomes in nine studies using corpus callosotomy to treat Lennox-Gastaut syndrome with 17 studies using vagus nerve stimulation. It showed that the atonic seizure responder rate was significantly higher for corpus callosotomy than for vagus nerve stimulation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Corpus callosotomy is particularly effective in the treatment of atonic seizures and drop attacks, and has been shown to be more effective than VNS in this setting. This finding has been supported by a meta-analysis that compared seizure outcomes in nine studies in which corpus callosotomy was used to treat LGS with 17 studies in which VNS was used."
+        },
+        {
+          "src": "S3",
+          "quote": "Atonic seizure responder rate (>50% reduction) was significantly higher for corpus callosotomy versus VNS (80.0 vs. 54.1%; p < 0.05), as was the proportion of patients experiencing a >75% reduction in atonic seizure frequency (70.0 vs. 26.3%; p < 0.05)."
+        }
+      ],
+      "name": "Corpus callosotomy",
+      "use": "Surgical procedure for atonic seizures and drop attacks in LGS",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Steroids may sometimes help control atypical absence seizures, drop attacks, and non-convulsive status epilepticus. However, seizures often return. Long-term use of steroids is linked to serious side effects. These include slowed growth, high blood fats, and thinning bones. It is recommended that steroids only be used for crisis periods. There should be a clear plan for short-term use and weaning. Long-term use should be avoided.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Steroids may occasionally be helpful for controlling atypical absence seizures, drop attacks, and NCSE, but relapse is common. No RCT of steroids in LGS has yet been conducted. In addition, prolonged use of steroids is associated with serious AEs, including growth suppression, hyperlipidemia, and osteoporosis. It is recommended that steroids only be used for “crisis” periods with a clear plan for short-term use and wean, avoiding long-term use."
+        }
+      ],
+      "name": "Steroids",
+      "use": "For crisis periods with atypical absence seizures, drop attacks, and non-convulsive status epilepticus",
+      "watch": "Relapse is common; prolonged use associated with growth suppression, hyperlipidemia, and osteoporosis",
+      "standing": "In use"
+    },
+    {
+      "text": "Clonazepam is a medicine that can be used alone or added to other medicines for seizures in Lennox-Gastaut syndrome, including akinetic and myoclonic seizures. In some studies, up to 30% of people stopped getting benefit from it, often within 3 months, and a dose change may bring the benefit back. Drowsiness happened in about half of people and unsteady walking in about 30%, and behavior problems were noted in about 25%.",
+      "evidence": [
+        {
+          "src": "S36",
+          "quote": "Clonazepam tablets USP are useful alone or as an adjunct in the treatment of the Lennox-Gastaut syndrome (petit mal variant), akinetic and myoclonic seizures."
+        },
+        {
+          "src": "S36",
+          "quote": "In some studies, up to 30% of patients have shown a loss of anticonvulsant activity, often within 3 months of administration. In some cases, dosage adjustment may reestablish efficacy."
+        },
+        {
+          "src": "S36",
+          "quote": "Experience in treatment of seizures has shown that drowsiness has occurred in approximately 50% of patients and ataxia in approximately 30%. In some cases, these may diminish with time; behavior problems have been noted in approximately 25% of patients."
+        }
+      ],
+      "name": "Clonazepam",
+      "use": "Seizures in Lennox-Gastaut syndrome, including akinetic and myoclonic seizures",
+      "watch": "Up to 30% of people may stop getting benefit, often within 3 months; drowsiness, unsteady walking and behavior problems are common",
+      "standing": "Approved"
+    },
+    {
+      "text": "Felbamate is a medicine added to other treatments for seizures in Lennox-Gastaut syndrome when other options have not worked well. In a trial of 73 people, it reduced atonic seizures and total seizures, but it carries a warning about the risk of a rare blood disorder and liver failure.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "We studied the efficacy of felbamate in 73 patients ranging in age from 4 to 36 years who had the Lennox-Gastaut syndrome."
+        },
+        {
+          "src": "S20",
+          "quote": "The patients treated with felbamate had a 34 percent decrease in the frequency of atonic seizures, as compared with a 9 percent decrease in the patients who received placebo (P = 0.01). The felbamate-treated patients had a 19 percent decrease in the total frequency of seizures, as compared with a 4 percent increase in the placebo group (P = 0.002)."
+        },
+        {
+          "src": "S38",
+          "quote": "Felbamate oral suspension is recommended for use only in those patients who respond inadequately to alternative treatments and whose epilepsy is so severe that a substantial risk of aplastic anemia and/or liver failure is deemed acceptable in light of the benefits conferred by its use."
+        }
+      ],
+      "name": "Felbamate",
+      "use": "Seizures associated with Lennox-Gastaut syndrome when other treatments have not worked",
+      "watch": "There is a risk of a rare blood disorder and liver failure, so it is only used when the benefit is thought to outweigh these risks.",
+      "standing": "Approved"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance of Lennox-Gastaut syndrome is complex. Orphanet lists autosomal dominant, multigenic/multifactorial, and not applicable as possible inheritance patterns. There is no single gene for Lennox-Gastaut syndrome, but genetic testing can help determine a cause and the resulting recurrence risks. A cohort study of 356 trios with Lennox-Gastaut syndrome or infantile spasms found that at least 12% of patients had an identifiable causal de novo mutation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Multigenic/multifactorial, Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "Although there is no single gene for LGS, genetic testing (i.e., targeted resequencing, array comparative genomic hybridization) can be helpful in determining an etiology and consequent recurrence risks; it may also help prevent unnecessary diagnostic investigations."
+        },
+        {
+          "src": "S3",
+          "quote": "Collaboration between the EuroEPINOMICS and Epi4K/EPGP consortia allowed the analysis of exome-sequencing data from a cohort of 356 trios with LGS or infantile spasms, and found a total of 429 de novo mutations."
+        },
+        {
+          "src": "S3",
+          "quote": "Overall, at least 12% of patients were found to have an identifiable causal de novo mutation."
+        }
+      ],
+      "q": "What is the chance of my child having LGS?"
+    },
+    {
+      "text": "Genetic testing can help determine a cause and recurrence risks, but the genetic architecture of Lennox-Gastaut syndrome is highly heterogeneous. Seven genes were identified as having a role in epileptic encephalopathies: DNM1, ALG13, CDKL5, GABRB3, SCN1A, SCN2A, and STXBP1.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although there is no single gene for LGS, genetic testing (i.e., targeted resequencing, array comparative genomic hybridization) can be helpful in determining an etiology and consequent recurrence risks; it may also help prevent unnecessary diagnostic investigations."
+        },
+        {
+          "src": "S3",
+          "quote": "LGS is essentially an electroclinical diagnosis. Attempts have been made to determine a possible genetic etiology, but the genetic architecture of LGS is highly heterogeneous."
+        },
+        {
+          "src": "S3",
+          "quote": "Seven genes were identified as having a role in these epileptic encephalopathies: DNM1, ALG13, CDKL5, GABRB3, SCN1A, SCN2A , and STXBP1 ."
+        }
+      ],
+      "q": "What genetic tests are available and what do they show?"
+    }
+  ],
+  "living": [
+    {
+      "text": "When caring for someone with Lennox-Gastaut syndrome, the team must balance the need for treatment against the side effects. The main aim is to keep the person's overall quality of life as good as possible. The parents or caregivers, and the patient if they can, should agree on the treatment goals before a plan is chosen. Over the long term, measuring quality of life matters more than measuring seizure outcomes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "During all stages of life, management of LGS must carefully balance the need for treatment against side effects, with the patient’s overall QoL always being the primary focus, seeking optimal seizure control, rather than, necessarily, complete seizure freedom."
+        },
+        {
+          "src": "S3",
+          "quote": "Treatment goals should be agreed with the parents/caregivers and, if possible, the patient before selecting a treatment plan. Assessments of QoL are more important in the long term than measurements of seizure outcome."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "Treatment should always aim to help learning, behaviour, and quality of life. For many people, the main goal of treating LGS is not to stop all seizures. It is to reduce or stop the seizure types that cause the most problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "To date, available treatments are unlikely to lead to seizure remission in the majority of patients and therefore the primary focus of treatment should always be optimization of learning, behavioral management, and overall quality of life."
+        },
+        {
+          "src": "S3",
+          "quote": "In many patients, the main aim of LGS treatment is not necessarily to achieve seizure freedom, but to suppress or reduce the frequency of the more disabling seizure types."
+        }
+      ],
+      "title": "Learning and behavior"
+    },
+    {
+      "text": "People with LGS may find social life hard, and may face problems at school or work. Good care needs a wider view. It should not only control seizures. It should also improve quality of life by dealing with thinking and behaviour problems, sleep problems, physical disability, social disability, and problems with education and work.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Management of LGS remains problematic beyond childhood due to intractable seizures, the difficult transition from pediatric to adult neurologists, challenging behaviors, impaired cognition, poor quality of life, and disabled social life."
+        },
+        {
+          "src": "S7",
+          "quote": "However, effective management of LGS requires a broader perspective to not only control seizures but improve the quality of life by addressing cognitive and behavioral problems, sleep disturbances, physical disability, social disability, and educational and employment challenges."
+        }
+      ],
+      "title": "Social and educational challenges"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is valproate the preferred first-line treatment?",
+      "a": {
+        "text": "Current evidence supports continuing sodium valproate as the first treatment for people newly diagnosed with de novo LGS.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Current evidence favors the continued use of sodium valproate (VPA) as the first-line treatment for patients with newly diagnosed de novo LGS."
+          }
+        ]
+      },
+      "b": {
+        "text": "Many experts regard valproate, lamotrigine, and topiramate as first-line drugs.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "Valproate, lamotrigine, and topiramate are considered to be the first-line drugs by many experts."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What is the chance that my child has LGS?",
+        "What tests are needed to confirm the diagnosis?",
+        "How will the diagnosis change over time?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the goals of treatment for my child?",
+        "What are the side effects of the medications we are using?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "How can we support my child's learning and behavior?",
+        "What should we do if my child has a seizure at school or work?",
+        "How can we manage the side effects of treatment in daily life?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "In 25 to 33% of cases, the cause of LGS is unknown. There is no single gene for LGS. The genetic architecture of LGS is highly heterogeneous. The exact limits, cause, and diagnosis of the syndrome are still debated.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, 25–33% of cases are of unknown cause."
+        },
+        {
+          "src": "S3",
+          "quote": "Although there is no single gene for LGS, genetic testing (i.e., targeted resequencing, array comparative genomic hybridization) can be helpful in determining an etiology and consequent recurrence risks; it may also help prevent unnecessary diagnostic investigations."
+        },
+        {
+          "src": "S3",
+          "quote": "LGS is essentially an electroclinical diagnosis. Attempts have been made to determine a possible genetic etiology, but the genetic architecture of LGS is highly heterogeneous."
+        },
+        {
+          "src": "S2",
+          "quote": "there is debate with regard to the precise limits, cause, and diagnosis of the syndrome."
+        }
+      ]
+    },
+    {
+      "text": "The long-term safety and seizure results of adding rufinamide were recently evaluated in Japanese people with LGS in an open-label extension study. The long-term benefit and safety of cannabidiol are currently being checked in the open-label extension of a trial.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The long-term safety and seizure outcome of adjunctive RUF therapy was recently evaluated in Japanese LGS patients in an open-label extension study following a 12-week multicenter, placebo-controlled RCT."
+        },
+        {
+          "src": "S18",
+          "quote": "The long-term efficacy and safety of cannabidiol is currently being assessed in the open-label extension of this trial."
+        }
+      ]
+    }
+  ]
+}

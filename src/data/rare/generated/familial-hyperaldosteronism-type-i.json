@@ -1,0 +1,470 @@
+{
+  "orpha": "403",
+  "slug": "familial-hyperaldosteronism-type-i",
+  "name": "Familial hyperaldosteronism type I",
+  "synonyms": [
+    "Dexamethasone-sensitive hypertension",
+    "FH-I",
+    "FH1",
+    "Familial hyperaldosteronism type 1",
+    "GRA",
+    "Glucocorticoid-remediable aldosteronism",
+    "Glucocorticoid-sensitive hypertension"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:403",
+      "url": "https://www.orpha.net/en/disease/detail/403",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Sanga 2021: A systematic review of pathophysiology and management of familial hyperaldosteronism type 1 in pregnancy",
+      "url": "https://doi.org/10.1007/s12020-021-02763-5",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Tan 2023: Systematic Review of Therapeutic Agents and Long-Term Outcomes of Familial Hyperaldosteronism Type 1",
+      "url": "https://doi.org/10.1161/hypertensionaha.123.21054",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Mulatero 1998: Diagnosis of glucocorticoid-remediable aldosteronism in primary aldosteronism: aldosterone response to dexamethasone and long polymerase chain reaction for chimeric gene",
+      "url": "https://doi.org/10.1210/jcem.83.7.4946",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Stowasser 2000: Treatment of familial hyperaldosteronism type I: only partial suppression of adrenocorticotropin required to correct hypertension",
+      "url": "https://doi.org/10.1210/jcem.85.9.6834",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Wyckoff 2000: Glucocorticoid-remediable aldosteronism and pregnancy",
+      "url": "https://doi.org/10.1161/01.hyp.35.2.668",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Familial hyperaldosteronism type 1 is a rare inherited condition that causes the body to make too much of a hormone called aldosterone. This extra hormone raises blood pressure.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Familial hyperaldosteronism type 1 (FH-1) is a rare autosomal dominant form of primary aldosteronism, which features a marked phenotypic heterogeneity, ranging from mild to severe forms of arterial hypertension"
+      },
+      {
+        "src": "S5",
+        "quote": "In familial hyperaldosteronism type I, inheritance of a hybrid 11beta-hydroxylase/aldosterone synthase gene leads to ACTH-regulated overproduction of aldosterone (causing hypertension)"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The condition is caused by a specific change in the genes. Two genes that are very similar and sit close together on chromosome 8 can accidentally join together. This creates a new, hybrid gene that makes the body produce too much aldosterone in the wrong part of the adrenal gland, driven by a hormone called ACTH.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In 1992, Lifton’s laboratory identified a chimeric gene resulting from homologous recombination between the genes encoding 11-β hydroxylase (CYP11B1) and aldosterone synthase (CYP11B2). These genes share 95% homology and map close to each other on chromosome 8q24."
+        },
+        {
+          "src": "S2",
+          "quote": "In the chimeric gene, acquisition of the adrenocorticotropic hormone (ACTH) responsive elements of CYP11B1, along with the CYP11B2 sequences encoding aldosterone synthase, explained both the ectopic expression of aldosterone synthase in the adrenocortical zona fasciculata, which normally secretes cortisol, and the correction of FH-1, i.e., resolution of the hyperaldosteronism and normalization of the high blood pressure (BP) values, with suppression of the ACTH-drive by glucocorticoid treatment."
+        }
+      ]
+    },
+    {
+      "text": "People with this condition can have very different experiences. Some may only have mild high blood pressure, while others can develop serious problems like strokes or heart issues at a young age. Because the milder forms are often not recognized, the true number of people affected is likely higher than we currently know.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Reported clinical phenotypes ranged from mild arterial hypertension and aldosteronism to severe forms complicated by cardiovascular events, mainly ischemic or hemorrhagic strokes, occurring at a young age."
+        },
+        {
+          "src": "S2",
+          "quote": "FH-1 is rare in that it affects <1% of PA patients. However, since PA is common in hypertensive patients, but often overlooked, the prevalence rate of FH-1, particularly of its milder forms, likely is markedly underestimated, as most FH-1 patients present with mild clinical PA phenotypes."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed with a genetic test. A short-term test using a steroid medicine can sometimes be misleading.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This discovery lead to develop genetic testing based on long polymerase chain reaction (PCR), which permits a conclusive diagnosis of FH-1, and therefore, institution of glucocorticoid treatment."
+        },
+        {
+          "src": "S4",
+          "quote": "A short term dexamethasone suppression test of aldosterone can be misleading in identifying GRA."
+        }
+      ]
+    },
+    {
+      "text": "Treatment usually involves a steroid medicine, which lowers the body's production of the extra aldosterone. The goal is to bring blood pressure back to normal, not necessarily to completely stop the production of all the extra hormones, which can help avoid side effects from the medicine.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Hence, control of hypertension by glucocorticoid treatment was associated, in all patients, with only partial suppression of ACTH-regulated hybrid steroid and aldosterone production."
+        },
+        {
+          "src": "S5",
+          "quote": "Normalization of urinary hybrid steroid levels and abolition of ACTH-regulated aldosterone production is not a requisite for hypertension control and, if used as a treatment goal, may unnecessarily increase the risk of Cushingoid side effects."
+        }
+      ]
+    },
+    {
+      "text": "For women who are pregnant or planning to become pregnant, careful management is needed. The steroid medicine dexamethasone is usually stopped in the first part of pregnancy. If blood pressure rises later, a very low dose of dexamethasone may be used.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In FH-1 women who become aware of being pregnant, immediate withdrawal of dexamethasone followed by careful monitoring of BP values and serum K + levels is advised during the 1st trimester."
+        },
+        {
+          "src": "S2",
+          "quote": "If BP rises during the 2nd and/or the 3rd trimester, low to very low dose dexamethasone is the treatment of choice with the aim of normalizing BP but also PAC, renin and serum K + levels."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "High blood pressure is the most common sign, affecting almost everyone with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypertension: Very frequent (99-80%)."
+        }
+      ],
+      "value": "99-80%"
+    },
+    {
+      "text": "The condition is passed down in families in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "It is a rare cause of a condition called primary aldosteronism, affecting less than 1% of people with that condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "FH-1 is rare in that it affects <1% of PA patients."
+        }
+      ],
+      "value": "<1%"
+    },
+    {
+      "text": "In a review of 99 cases, the median age at diagnosis was 18 years old.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A total of 99 FH1 cases were identified from 42 studies. Most had early-onset hypertension but variable hypokalemia, hyperaldosteronism, and hyporeninemia. Of the 62 cases with a reported age of FH1 diagnosis, median age was 18 ± 17.6 years old."
+        }
+      ],
+      "value": "18 years"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the genes causes two similar genes to join together, creating a hybrid gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In 1992, Lifton’s laboratory identified a chimeric gene resulting from homologous recombination between the genes encoding 11-β hydroxylase (CYP11B1) and aldosterone synthase (CYP11B2)."
+        }
+      ]
+    },
+    {
+      "text": "In familial hyperaldosteronism type I, a mixed gene makes the adrenal gland make too much aldosterone. This happens because ACTH, a hormone, controls the gene. The extra aldosterone can raise blood pressure.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In familial hyperaldosteronism type I, inheritance of a hybrid 11beta-hydroxylase/aldosterone synthase gene leads to ACTH-regulated overproduction of aldosterone (causing hypertension)"
+        }
+      ]
+    },
+    {
+      "text": "The extra aldosterone raises blood pressure.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In familial hyperaldosteronism type I, inheritance of a hybrid 11beta-hydroxylase/aldosterone synthase gene leads to ACTH-regulated overproduction of aldosterone (causing hypertension)"
+        }
+      ]
+    },
+    {
+      "text": "The condition can present with low levels of potassium in the blood.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Glucocorticoid-remediable aldosteronism (GRA) is a hereditary form of primary hyperaldosteronism that presents with hypokalemia and hypertension from childhood onward."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start in childhood, with high blood pressure and low potassium appearing from a young age.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Glucocorticoid-remediable aldosteronism (GRA) is a hereditary form of primary hyperaldosteronism that presents with hypokalemia and hypertension from childhood onward."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In a review of 99 cases, the median age at diagnosis was 18 years old.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A total of 99 FH1 cases were identified from 42 studies. Most had early-onset hypertension but variable hypokalemia, hyperaldosteronism, and hyporeninemia. Of the 62 cases with a reported age of FH1 diagnosis, median age was 18 ± 17.6 years old."
+        }
+      ],
+      "age": "18 years (median)",
+      "title": "Median age at diagnosis"
+    },
+    {
+      "text": "Serious problems like strokes can occur at a young age, with some cases reported before the age of 40.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "those with reported cerebrovascular history had strokes or transient ischemic attacks before age 40 years."
+        }
+      ],
+      "age": "Before 40 years",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The extra aldosterone raises blood pressure.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In familial hyperaldosteronism type I, inheritance of a hybrid 11beta-hydroxylase/aldosterone synthase gene leads to ACTH-regulated overproduction of aldosterone (causing hypertension)"
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Heart and blood vessels"
+    },
+    {
+      "text": "The condition can cause low levels of potassium in the blood, and muscle weakness is an occasional finding.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Glucocorticoid-remediable aldosteronism (GRA) is a hereditary form of primary hyperaldosteronism that presents with hypokalemia and hypertension from childhood onward."
+        },
+        {
+          "src": "S1",
+          "quote": "Muscle weakness: Occasional (29-5%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is confirmed with a genetic test that looks for the specific hybrid gene. This is the most reliable way to make a diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This discovery lead to develop genetic testing based on long polymerase chain reaction (PCR), which permits a conclusive diagnosis of FH-1, and therefore, institution of glucocorticoid treatment."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests can show high levels of aldosterone and low levels of renin, which can point to the condition. However, a short-term test using a steroid medicine can sometimes be misleading and is not enough on its own.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Decreased circulating renin concentration: Very frequent (99-80%). Increased circulating aldosterone concentration: Frequent (79-30%)."
+        },
+        {
+          "src": "S4",
+          "quote": "A short term dexamethasone suppression test of aldosterone can be misleading in identifying GRA."
+        }
+      ]
+    },
+    {
+      "text": "The milder forms of the condition are often not recognized, which means the true number of people affected is likely higher than we currently know.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the prevalence rate of FH-1, particularly of its milder forms, likely is markedly underestimated, as most FH-1 patients present with mild clinical PA phenotypes."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for other forms of a condition called primary aldosteronism, such as an adenoma (a small growth) on the adrenal gland or idiopathic hyperaldosteronism. A genetic test is needed to tell them apart.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Of 117 patients, 43 were identified as having aldosterone-producing adenoma and 74 as having idiopathic hyperaldosteronism."
+        },
+        {
+          "src": "S4",
+          "quote": "In our experience, the long PCR technique is a reliable and simple test to at least exclude GRA in patients with primary aldosteronism."
+        }
+      ],
+      "name": "Other forms of primary aldosteronism"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Dexamethasone is a steroid medicine used to treat the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This discovery lead to develop genetic testing based on long polymerase chain reaction (PCR), which permits a conclusive diagnosis of FH-1, and therefore, institution of glucocorticoid treatment."
+        },
+        {
+          "src": "S5",
+          "quote": "At the time of the study, six patients were receiving dexamethasone (0.125-0.25 mg/day) and two patients were taking prednisolone (2.5 or 5 mg/day)."
+        }
+      ],
+      "name": "Dexamethasone",
+      "use": "To treat the condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Prednisolone is another steroid medicine that can be used to treat the condition. It is less likely to affect a baby during pregnancy than dexamethasone.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "At the time of the study, six patients were receiving dexamethasone (0.125-0.25 mg/day) and two patients were taking prednisolone (2.5 or 5 mg/day)."
+        },
+        {
+          "src": "S2",
+          "quote": "it was also contented that prednisolone and hydrocortisone, being inactivated by placental 11-β-hydroxysteroid dehydrogenase type 2 (11-β-HSD-2) more effectively than dexamethasone, should be preferred during pregnancy."
+        }
+      ],
+      "name": "Prednisolone",
+      "use": "To treat the condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Potassium-sparing diuretics are a type of water tablet that can be used to treat the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Of those treated, 72% received a glucocorticoid for long-term treatment compared with 22% receiving a potassium-sparing diuretic."
+        }
+      ],
+      "name": "Potassium-sparing diuretics",
+      "use": "To treat the condition",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is passed down in families in an autosomal dominant pattern. This means a child only needs to inherit one copy of the changed gene from a parent to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Because the condition is passed down in families, it is common for it to be passed from a parent to a child.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As affected patients usually reach the fertile age, transmission of the disease to offspring is common."
+        }
+      ],
+      "q": "Can it be passed to my children?"
+    }
+  ],
+  "living": [
+    {
+      "text": "For women who are pregnant or planning to become pregnant, careful management is needed. The steroid medicine dexamethasone is usually stopped in the first part of pregnancy. If blood pressure rises later, a very low dose of dexamethasone may be used.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In FH-1 women who become aware of being pregnant, immediate withdrawal of dexamethasone followed by careful monitoring of BP values and serum K + levels is advised during the 1st trimester."
+        },
+        {
+          "src": "S2",
+          "quote": "If BP rises during the 2nd and/or the 3rd trimester, low to very low dose dexamethasone is the treatment of choice with the aim of normalizing BP but also PAC, renin and serum K + levels."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Women with this condition who have high blood pressure may be at a higher risk of their blood pressure getting worse during pregnancy. However, they do not seem to have a higher risk of a condition called preeclampsia than other women.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "GRA+ women with chronic hypertension had a high rate (39%) of pregnancy-aggravated hypertension."
+        },
+        {
+          "src": "S6",
+          "quote": "In summary, GRA+ women did not seem to have an increased risk of preeclampsia."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests do I need to confirm the diagnosis?",
+        "Is a genetic test necessary, and what does it involve?",
+        "Could my symptoms be caused by something else?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the benefits and risks of the medicine you are recommending?",
+        "How will we know if the treatment is working?",
+        "What should I do if I have side effects from the medicine?"
+      ]
+    },
+    {
+      "when": "Family and Future",
+      "qs": [
+        "How can this condition affect my children?",
+        "What should I know if I am planning a pregnancy?",
+        "Who else in my family should be tested?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The true number of people affected by this condition is not known, as the milder forms are often not recognized.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the prevalence rate of FH-1, particularly of its milder forms, likely is markedly underestimated, as most FH-1 patients present with mild clinical PA phenotypes."
+        }
+      ]
+    },
+    {
+      "text": "There is a lack of long-term data on the best treatment for this condition and how it affects people over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Major gaps in the literature around FH1 patients' long-term treatment and disease outcomes still exist. Long-term outcome data are required to help inform clinicians of the best long-term treatment for FH1."
+        }
+      ]
+    }
+  ]
+}

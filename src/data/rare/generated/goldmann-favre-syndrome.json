@@ -1,0 +1,418 @@
+{
+  "orpha": "53540",
+  "slug": "goldmann-favre-syndrome",
+  "name": "Goldmann-Favre syndrome",
+  "synonyms": [
+    "ESCS",
+    "Enhanced S-cone syndrome",
+    "Retinoschisis with early nyctalopia"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:53540",
+      "url": "https://www.orpha.net/en/disease/detail/53540",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Hajali 2009: Dorzolamide use in the management of macular cysts in a patient with enhanced s-cone syndrome",
+      "url": "https://doi.org/10.1097/icb.0b013e31818faa21",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Tsang 2018: Enhanced S-Cone Syndrome (Goldmann-Favre Syndrome)",
+      "url": "https://doi.org/10.1007/978-3-319-95046-4_28",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Wang 2023: Enhanced S-cone Syndrome, a Mini-review",
+      "url": "https://doi.org/10.1007/978-3-031-27681-1_28",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Pignatto 2026: Enhanced S-cone syndrome in a family: first long-term (12-year) follow-up and literature review",
+      "url": "https://doi.org/10.1007/s00417-026-07300-6",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Nowilaty 2021: Incidence and Natural History of Retinochoroidal Neovascularization in Enhanced S-Cone Syndrome",
+      "url": "https://doi.org/10.1016/j.ajo.2020.09.010",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Goldmann-Favre syndrome is a rare inherited eye condition where the light-sensing cells in the back of the eye do not develop correctly. It causes night blindness and can lead to fluid-filled pockets in the central retina, which may affect sharp vision.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "In enhanced S-cone syndrome (ESCS), rods and red and green cone receptors are degenerated, but S-cones are enhanced (increased in number). Patients have increased sensitivity to blue light, with night blindness from an early age (from birth) and impaired central vision."
+      },
+      {
+        "src": "S1",
+        "quote": "Goldmann-Favre syndrome. ORPHA:53540. Also called: ESCS; Enhanced S-cone syndrome; Retinoschisis with early nyctalopia."
+      },
+      {
+        "src": "S5",
+        "quote": "Enhanced S-cone Syndrome (ESCS) is an autosomal recessive inherited retinal disease mostly associated with disease-causing variants in the NR2E3 gene."
+      },
+      {
+        "src": "S6",
+        "quote": "ESCS is a rare, slowly progressive autosomal recessive inherited retinal degeneration caused by variants in NR2E3 gene and characterized by pathognomonic electrophysiological features."
+      },
+      {
+        "src": "S4",
+        "quote": "Patients may also have foveal schisis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Goldmann-Favre syndrome, also known as enhanced S-cone syndrome, is a rare autosomal recessive inherited retinal degeneration mostly associated with disease-causing variants in the NR2E3 gene. The condition is characterised by rod photoreceptor precursors being misdirected to form short-wavelength (S-cone) photoreceptors, resulting in a gain of S-cone function rather than a typical loss of retinal function.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Enhanced S-cone Syndrome (ESCS) is an autosomal recessive inherited retinal disease mostly associated with disease-causing variants in the NR2E3 gene. During retinal development in ESCS, rod photoreceptor precursors are misdirected to form photoreceptors similar to short-wavelength cones, or S-cones."
+        },
+        {
+          "src": "S5",
+          "quote": "Unlike most retinal degenerative diseases, ESCS results in a gain in S-cone photoreceptor function."
+        }
+      ]
+    },
+    {
+      "text": "The key sign of this condition is a specific eye test called an electroretinogram (ERG). This test shows that the rod cells in the eye do not respond at all. The pattern of the response is the same in dim light and bright light. Looking at the back of the eye usually shows small, coin-shaped pigment changes near the blood vessels. A scan called optical coherence tomography (OCT) may show fluid-filled spaces in the macula or splitting of the retinal layers.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Electroretinograms (ERGs) in ESCS are pathognomonic and show extinguished rod response and a similar wave form in both scotopic and photopic conditions."
+        },
+        {
+          "src": "S4",
+          "quote": "The fundus shows characteristic nummular pigmentary changes along the vascular arcades at the level of the retinal pigment epithelium (RPE)."
+        },
+        {
+          "src": "S4",
+          "quote": "Patients may also have foveal schisis."
+        },
+        {
+          "src": "S6",
+          "quote": "Optical coherence tomography (OCT) confirmed a hyperreflective lesion with subretinal fluid and intraretinal cystic changes in the right eye and a peripapillary hyperreflective lesion in the left eye without exudation."
+        }
+      ]
+    },
+    {
+      "text": "The disease is slowly progressive and often leads to severe visual loss in adults. However, long-term follow-up of young patients suggests that visual acuity may remain stable for many years, even in the presence of macular schisis. There is significant clinical variability, with some patients presenting with indirect signs such as hyperopia or accommodative esotropia in early childhood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "ESCS is a slowly progressive disorder that often leads to severe visual loss in adults."
+        },
+        {
+          "src": "S6",
+          "quote": "This family report underscores the clinical variability in ESCS and suggests that the visual acuity of young patients with ESCS remains stable, even in the presence of macular schisis."
+        },
+        {
+          "src": "S6",
+          "quote": "However, in young children, the disease may manifest with indirect signs, such as hyperopia and accommodative esotropia."
+        }
+      ]
+    },
+    {
+      "text": "A serious complication is the growth of new, abnormal blood vessels in the retina and choroid. This can happen as early as age two. It may be much more common in people with this condition than doctors previously thought. This complication can be treated. Injections of anti-VEGF drugs into the eye have been shown to help prevent permanent loss of vision.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "RCN, a treatable condition, may occur as early as 2 years of age and may be much more common in patients with ESCS than previously estimated."
+        },
+        {
+          "src": "S6",
+          "quote": "These findings suggest that the use of intravitreal anti-VEGF drugs could prevent permanent visual loss secondary to CNV in ESCS."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Affected gene",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: NR2E3."
+        }
+      ],
+      "value": "NR2E3"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Childhood."
+        }
+      ],
+      "value": "Childhood or adolescence"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A variant in the NR2E3 gene disrupts the normal development of light-sensing cells in the retina.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Enhanced S-cone Syndrome (ESCS) is an autosomal recessive inherited retinal disease mostly associated with disease-causing variants in the NR2E3 gene. During retinal development in ESCS, rod photoreceptor precursors are misdirected to form photoreceptors similar to short-wavelength cones, or S-cones."
+        }
+      ]
+    },
+    {
+      "text": "Rod photoreceptor precursors are misdirected to become short-wavelength (S-cone) photoreceptors instead.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "During retinal development in ESCS, rod photoreceptor precursors are misdirected to form photoreceptors similar to short-wavelength cones, or S-cones."
+        }
+      ]
+    },
+    {
+      "text": "This results in a retina with no rods and a significantly increased number of S-cones.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Compared to a normal human retina, patients with ESCS have no rods and significantly increased numbers of S-cones."
+        }
+      ]
+    },
+    {
+      "text": "People with this condition have no working rods, which leads to night blindness. They may also have fluid-filled pockets (schisis) in the central retina.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Compared to a normal human retina, patients with ESCS have no rods and significantly increased numbers of S-cones. Night blindness is the main visual symptom"
+        },
+        {
+          "src": "S4",
+          "quote": "Patients may also have foveal schisis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In adults, ESCS gets worse slowly. It often causes very poor sight. A back-of-eye check usually shows pigment changes. These are in the retinal pigment epithelium. They are mostly along the blood vessel lines.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "ESCS is a slowly progressive disorder that often leads to severe visual loss in adults."
+        },
+        {
+          "src": "S6",
+          "quote": "In adults, fundus examination typically reveals pigmentary changes of the retinal pigment epithelium (RPE), primarily along the vascular arcades or in the mid-peripheral area"
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Progressive visual loss and pigmentary changes"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition primarily affects the retina, causing night blindness, impaired central vision, and macular cystic changes. It can also lead to retinochoroidal neovascularization and submacular fibrosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients have increased sensitivity to blue light, with night blindness from an early age (from birth) and impaired central vision."
+        },
+        {
+          "src": "S7",
+          "quote": "RCN, a treatable condition, may occur as early as 2 years of age and may be much more common in patients with ESCS than previously estimated."
+        },
+        {
+          "src": "S6",
+          "quote": "Untreated CNV may lead to persistent visual loss due to the development of fibrotic subretinal scarring and/or deprivation amblyopia."
+        },
+        {
+          "src": "S4",
+          "quote": "Patients may also have foveal schisis."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Retinal degeneration and neovascularization"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A specific eye test called an electroretinogram (ERG) shows a pattern that is characteristic of this condition. The test shows that the rod cells in the eye do not respond at all. The pattern of the response is the same in dim light and bright light. Genetic testing for changes in the NR2E3 gene can also confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Electroretinograms (ERGs) in ESCS are pathognomonic and show extinguished rod response and a similar wave form in both scotopic and photopic conditions."
+        },
+        {
+          "src": "S6",
+          "quote": "At the time of diagnosis, genetic testing of the three siblings was performed and a homozygous splice site variant c.119–2 A > C in the NR2E3 gene was identified"
+        }
+      ]
+    },
+    {
+      "text": "In young children, the disease may be missed because it can present with indirect signs such as hyperopia or accommodative esotropia, and fundus examination findings may be normal or show only subtle changes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "However, in young children, the disease may manifest with indirect signs, such as hyperopia and accommodative esotropia."
+        },
+        {
+          "src": "S6",
+          "quote": "Few studies describing the pediatric phenotype in ESCS reported that most children initially lack the typical deep nummular pigmentation and that fundus examination findings may be normal or showing subtle RPE changes along the arcades."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "In ESCS, the back of the eye shows coin-shaped pigment changes. These are along the blood vessel lines. They are in the retinal pigment epithelium. In retinitis pigmentosa, pigment builds up inside the retina.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The fundus shows characteristic nummular pigmentary changes along the vascular arcades at the level of the retinal pigment epithelium (RPE). (In retinitis pigmentosa [RP], pigment is deposited within the retina.)"
+        }
+      ],
+      "name": "Retinitis pigmentosa"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Topical carbonic anhydrase inhibitors (such as dorzolamide) are used to treat macular cystic changes. Some studies have shown they can reduce foveal cystic changes and improve visual acuity, but other reports indicate they may be ineffective in some patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The treatment of macular cysts using a topical carbonic anhydrase inhibitor twice a day can potentially reduce foveal cystic changes and possibly improve visual acuity in at least some patients with enhanced S-cone syndrome."
+        },
+        {
+          "src": "S6",
+          "quote": "No therapeutic effect was observed with topical dorzolamide in the two patients treated in our report."
+        }
+      ],
+      "name": "Topical carbonic anhydrase inhibitors",
+      "use": "Macular cystic changes",
+      "watch": "May be ineffective in some patients",
+      "standing": "In use"
+    },
+    {
+      "text": "Eye injections of anti-VEGF drugs are used. These treat new blood vessel growth. The injections can clear fluid under the retina. They may stop lasting sight loss.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The intravitreal anti-VEGF treatment led to an excellent outcome, resulting in resolution of subretinal fluid and improvement in BCVA to 20/32."
+        },
+        {
+          "src": "S6",
+          "quote": "These findings suggest that the use of intravitreal anti-VEGF drugs could prevent permanent visual loss secondary to CNV in ESCS."
+        }
+      ],
+      "name": "Intravitreal anti-VEGF injections",
+      "use": "Retinochoroidal neovascularization",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Goldmann-Favre syndrome is inherited in an autosomal recessive pattern. This means a child must inherit two copies of the mutated gene, one from each parent, to develop the condition. Parents are typically carriers and do not have the disease themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S6",
+          "quote": "a homozygous splice site variant c.119–2 A > C in the NR2E3 gene was identified, which both parents and the paternal grandmother carried heterozygously."
+        }
+      ],
+      "q": "How is the condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with Goldmann-Favre syndrome may experience night blindness and impaired central vision. However, visual acuity may remain stable for many years, particularly in young patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients have increased sensitivity to blue light, with night blindness from an early age (from birth) and impaired central vision."
+        },
+        {
+          "src": "S6",
+          "quote": "This family report underscores the clinical variability in ESCS and suggests that the visual acuity of young patients with ESCS remains stable, even in the presence of macular schisis."
+        }
+      ],
+      "title": "Daily living and vision"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic variant causing the condition in our family?",
+        "How will the condition progress over time, and what are the expected changes in vision?",
+        "What are the signs of retinochoroidal neovascularization that we should watch for at home?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the potential side effects of the prescribed eye drops or injections?",
+        "How often will we need to have eye exams and imaging tests to monitor the condition?",
+        "What should we do if we notice a sudden change in vision or new floaters?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "What is the chance of other family members being affected or being carriers?",
+        "Are there any genetic counselling services available for our family?",
+        "How can we support our child's education and daily activities given their visual needs?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact pathogenesis of retinochoroidal neovascularization in patients with enhanced S-cone syndrome is not yet fully understood, and further research is needed to establish its optimal management.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Additional research is needed to establish the pathogenesis of RCN in patients with ESCS and its optimal management."
+        }
+      ]
+    },
+    {
+      "text": "The role of modifier genes in the development of the condition and the wide range of clinical phenotypes observed in patients is not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It has been hypothesized that the wide range of clinical phenotypes observed in patients affected by ESCS may be the consequence of complex interactions involving transcriptional coregulators and genetic modifiers."
+        }
+      ]
+    }
+  ]
+}

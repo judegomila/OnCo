@@ -1,0 +1,268 @@
+{
+  "orpha": "314381",
+  "slug": "hereditary-sensory-and-autonomic-neuropathy-type-6",
+  "name": "Hereditary sensory and autonomic neuropathy type 6",
+  "synonyms": [
+    "HSAN6",
+    "Hereditary sensory and autonomic neuropathy type VI",
+    "Familial dysautonomia with contractures"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:314381",
+      "url": "https://www.orpha.net/en/disease/detail/314381",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Elhennawy 2017: Oral manifestations, dental management, and a rare homozygous mutation of the PRDM12 gene in a boy with hereditary sensory and autonomic neuropathy type VIII: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s13256-017-1387-z",
+      "kind": "guideline"
+    },
+    "S12": {
+      "label": "Sakaria 2022: A novel variant in the dystonin gene causing hereditary sensory autonomic neuropathy type VI in a male infant: Case report and literature review",
+      "url": "https://doi.org/10.1002/ajmg.a.62609",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Hereditary sensory and autonomic neuropathy type 6 is a passed-down nerve problem. It can start at birth or in early childhood. It is caused by changes in the DST gene.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Hereditary sensory and autonomic neuropathy type 6. ORPHA:314381. Also called: HSAN6; Hereditary sensory and autonomic neuropathy type VI; Familial dysautonomia with contractures."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy, Neonatal."
+      },
+      {
+        "src": "S1",
+        "quote": "Genes: DST."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hereditary sensory and autonomic neuropathy type 6 is a rare genetic disorder. It is inherited in an autosomal recessive pattern, meaning a child must inherit two copies of the changed gene, one from each parent, to develop the condition. The condition is caused by mutations in the DST gene, which is located on chromosome 6p and encodes a large protein.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S12",
+          "quote": "The DST gene is located on chromosome 6p and encodes for a large protein."
+        },
+        {
+          "src": "S12",
+          "quote": "Hereditary sensory and autonomic neuropathy (HSAN) type VI is a rare autosomal recessive disorder due to mutations affecting the a2 isoform."
+        }
+      ]
+    },
+    {
+      "text": "This condition appears in newborns or very young babies. In the medical classification of hereditary sensory and autonomic neuropathy (HSAN) types, the signs include a lack of physical and mental development, problems with the body's automatic functions, no reflexes when a doctor taps the tendons, trouble feeding and breathing, low muscle tone in newborns, not producing tears, and patches on the skin. Losing the ability to feel pain and heat is also a key sign.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HSAN-VI 614653 AR Congenital Lack of psychomotor development, autonomic abnormalities, absence of deep tendon reflexes, feeding and respiratory difficulties, neonatal hypotonia, alacrima, blotching Loss of pain and temperature sensation N/A DST/6p12.1"
+        }
+      ]
+    },
+    {
+      "text": "The condition is extremely rare, with fewer than 1 in 1,000,000 cases or families reported worldwide. A case report described a male neonate born to consanguineous parents who was found to have a novel homozygous variant in the DST gene through genome sequencing.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S12",
+          "quote": "We present a case of HSAN-VI in a male neonate born to consanguineous parents. Genome sequencing revealed a novel homozygous variant (DST_c.1118C > T; p.Pro373Leu) inherited from both parents."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The condition is caused by changes in the DST gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: DST."
+        }
+      ],
+      "value": "DST gene"
+    },
+    {
+      "text": "It is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Symptoms begin in infancy or at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or Neonatal"
+    },
+    {
+      "text": "It is extremely rare, affecting fewer than 1 in 1,000,000 people worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 / 1 000 000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This leads to problems in the development and function of sensory and autonomic nerves.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HSAN-VI 614653 AR Congenital Lack of psychomotor development, autonomic abnormalities, absence of deep tendon reflexes, feeding and respiratory difficulties, neonatal hypotonia, alacrima, blotching Loss of pain and temperature sensation N/A DST/6p12.1"
+        }
+      ]
+    },
+    {
+      "text": "As a result, the body cannot properly feel pain and temperature, and automatic functions like feeding and breathing can be affected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HSAN-VI 614653 AR Congenital Lack of psychomotor development, autonomic abnormalities, absence of deep tendon reflexes, feeding and respiratory difficulties, neonatal hypotonia, alacrima, blotching Loss of pain and temperature sensation N/A DST/6p12.1"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms are present at birth or appear in early infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Neonatal/Infancy",
+      "title": "Early onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The nervous system is affected, leading to loss of pain and temperature sensation, absence of deep tendon reflexes, and autonomic abnormalities.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HSAN-VI 614653 AR Congenital Lack of psychomotor development, autonomic abnormalities, absence of deep tendon reflexes, feeding and respiratory difficulties, neonatal hypotonia, alacrima, blotching Loss of pain and temperature sensation N/A DST/6p12.1"
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nerve function"
+    },
+    {
+      "text": "Feeding and breathing can be difficult due to the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HSAN-VI 614653 AR Congenital Lack of psychomotor development, autonomic abnormalities, absence of deep tendon reflexes, feeding and respiratory difficulties, neonatal hypotonia, alacrima, blotching Loss of pain and temperature sensation N/A DST/6p12.1"
+        }
+      ],
+      "part": "Digestive and respiratory systems",
+      "name": "Feeding and breathing"
+    },
+    {
+      "text": "The eyes may be affected by a lack of tears, known as alacrima.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HSAN-VI 614653 AR Congenital Lack of psychomotor development, autonomic abnormalities, absence of deep tendon reflexes, feeding and respiratory difficulties, neonatal hypotonia, alacrima, blotching Loss of pain and temperature sensation N/A DST/6p12.1"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Tear production"
+    },
+    {
+      "text": "The skin may show blotching, and muscle tone is low in the newborn period.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "HSAN-VI 614653 AR Congenital Lack of psychomotor development, autonomic abnormalities, absence of deep tendon reflexes, feeding and respiratory difficulties, neonatal hypotonia, alacrima, blotching Loss of pain and temperature sensation N/A DST/6p12.1"
+        }
+      ],
+      "part": "Skin and muscles",
+      "name": "Skin and muscle tone"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Genetic testing can confirm the diagnosis by identifying changes in the DST gene.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Genome sequencing revealed a novel homozygous variant (DST_c.1118C > T; p.Pro373Leu) inherited from both parents."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern. This means both parents must carry one copy of the changed gene to have a child with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S12",
+          "quote": "Genome sequencing revealed a novel homozygous variant (DST_c.1118C > T; p.Pro373Leu) inherited from both parents."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific changes were found in the DST gene?",
+        "What are the main symptoms we should expect in the early months?",
+        "What kind of support team will be involved in our child's care?"
+      ]
+    },
+    {
+      "when": "During follow-up",
+      "qs": [
+        "How often should we have check-ups for feeding and breathing?",
+        "What signs should we watch for that might mean we need to seek help quickly?",
+        "Are there any therapies that can help with muscle tone and development?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Can we have genetic testing for other family members?",
+        "What are the chances of this happening again in future pregnancies?",
+        "Are there support groups for families with this condition?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

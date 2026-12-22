@@ -1,0 +1,623 @@
+{
+  "orpha": "275761",
+  "slug": "lysosomal-acid-lipase-deficiency",
+  "name": "Lysosomal acid lipase deficiency",
+  "synonyms": [
+    "LAL deficiency",
+    "LALD"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:275761",
+      "url": "https://www.orpha.net/en/disease/detail/275761",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kohli 2020: Initial assessment and ongoing monitoring of lysosomal acid lipase deficiency in children and adults: Consensus recommendations from an international collaborative working group",
+      "url": "https://doi.org/10.1016/j.ymgme.2019.11.004",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "de 2024: Practical Recommendations for the Diagnosis and Management of Lysosomal Acid Lipase Deficiency with a Focus on Wolman Disease",
+      "url": "https://doi.org/10.3390/nu16244309",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Wierzbicka-Rucińska 2016: Diagnostic and therapeutic management of children with lysosomal acid lipase deficiency (LAL-D). Review of the literature and own experience",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27941191/",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "White 2026: Best Practices for the Nutritional Management of Infantile-Onset Lysosomal Acid Lipase Deficiency: A Case-Based Discussion",
+      "url": "https://doi.org/10.3390/nu18020233",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Pericleous 2017: Wolman's disease and cholesteryl ester storage disorder: the phenotypic spectrum of lysosomal acid lipase deficiency",
+      "url": "https://doi.org/10.1016/s2468-1253(17)30052-3",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Carter 2019: The global prevalence and genetic spectrum of lysosomal acid lipase deficiency: A rare condition that mimics NAFLD",
+      "url": "https://doi.org/10.1016/j.jhep.2018.09.028",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Pastores 2020: Lysosomal Acid Lipase Deficiency: Therapeutic Options",
+      "url": "https://doi.org/10.2147/dddt.s149264",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Strebinger 2019: Lysosomal acid lipase deficiency - early diagnosis is the key",
+      "url": "https://doi.org/10.2147/hmer.s201630",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Frampton 2016: Sebelipase Alfa: A Review in Lysosomal Acid Lipase Deficiency",
+      "url": "https://doi.org/10.1007/s40256-016-0203-2",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Maciejko 2017: Managing Cardiovascular Risk in Lysosomal Acid Lipase Deficiency",
+      "url": "https://doi.org/10.1007/s40256-017-0216-5",
+      "kind": "review"
+    },
+    "S31": {
+      "label": "FDA label: KANUMA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=83a77b9d-42f0-4645-8420-786285da7326",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Lysosomal acid lipase deficiency is a rare inherited disorder in which the body cannot break down certain fats, so they build up in the liver, blood vessels and other organs. It can range from a severe form that appears in infancy to a later-onset form that may not be found until adulthood.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Lysosomal acid lipase (LAL) deficiency is an ultra-rare, progressive, autosomal recessive disorder. Functional mutations in LIPA, the gene that encodes LAL, result in accumulation of cholesteryl esters and triglycerides in hepatocytes and in the macrophages of the intestines, vascular endothelial system, and numerous other organs."
+      },
+      {
+        "src": "S4",
+        "quote": "Lysosomal acid lipase deficiency (LAL-D) is an ultra-rare lysosomal storage disease with two distinct phenotypes, an infantile-onset form (formerly Wolman disease) and a later-onset form (formerly cholesteryl ester storage disease)."
+      },
+      {
+        "src": "S15",
+        "quote": "The adult variant of LAL-D is typically diagnosed late or even overlooked due to the unspecific nature of the presenting symptoms, which are similar to common changes observed in the context of the metabolic syndrome."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Lysosomal acid lipase deficiency is an ultra-rare, progressive, autosomal recessive disorder caused by mutations in the LIPA gene. The missing enzyme activity causes cholesteryl esters and triglycerides to accumulate in the liver, blood vessels and other organs. The clinical spectrum is broad, ranging from an infantile form to a later-onset form that may present in childhood or adulthood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Lysosomal acid lipase (LAL) deficiency is an ultra-rare, progressive, autosomal recessive disorder. Functional mutations in LIPA, the gene that encodes LAL, result in accumulation of cholesteryl esters and triglycerides in hepatocytes and in the macrophages of the intestines, vascular endothelial system, and numerous other organs."
+        },
+        {
+          "src": "S4",
+          "quote": "Lysosomal acid lipase deficiency (LAL-D) is an ultra-rare lysosomal storage disease with two distinct phenotypes, an infantile-onset form (formerly Wolman disease) and a later-onset form (formerly cholesteryl ester storage disease)."
+        },
+        {
+          "src": "S4",
+          "quote": "The later-onset form can be diagnosed in childhood or adulthood and is characterized by chronic liver injury and/or lipid profile alterations."
+        }
+      ]
+    },
+    {
+      "text": "The infantile-onset form, formerly called Wolman disease, appears in the first weeks of life. It is characterised by malnourishment, failure to thrive, gastrointestinal problems such as vomiting and diarrhoea, hepatosplenomegaly and adrenal calcifications.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Lysosomal acid lipase deficiency (LAL-D) is an ultra-rare lysosomal storage disease with two distinct phenotypes, an infantile-onset form (formerly Wolman disease) and a later-onset form (formerly cholesteryl ester storage disease)."
+        },
+        {
+          "src": "S4",
+          "quote": "The infantile-onset form occurs in the first weeks of life and is characterized by malnourishment and failure to thrive due to gastrointestinal impairment (vomiting, diarrhea, malabsorption), as well as systemic inflammation, hepatosplenomegaly, and adrenal calcifications."
+        }
+      ]
+    },
+    {
+      "text": "The later-onset form, formerly called cholesteryl ester storage disease, can be diagnosed in childhood or adulthood. It is characterised by chronic liver injury and/or lipid profile alterations. Common features include elevated liver enzymes, high cholesterol, fatty liver, progressive liver fibrosis and cirrhosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Lysosomal acid lipase deficiency (LAL-D) is an ultra-rare lysosomal storage disease with two distinct phenotypes, an infantile-onset form (formerly Wolman disease) and a later-onset form (formerly cholesteryl ester storage disease)."
+        },
+        {
+          "src": "S4",
+          "quote": "The later-onset form can be diagnosed in childhood or adulthood and is characterized by chronic liver injury and/or lipid profile alterations."
+        },
+        {
+          "src": "S5",
+          "quote": "Its presenting features commonly include elevated serum transaminase activity levels, hypercholesterolemia, fatty liver, progressive liver fibrosis, and cirrhosis."
+        }
+      ]
+    },
+    {
+      "text": "To confirm the diagnosis, doctors measure how much lysosomal acid lipase enzyme is working. A sample of dried blood is the fastest and most dependable way to do this. The condition is often wrongly called non-alcoholic fatty liver disease, hereditary dyslipidaemia, or cirrhosis of unknown cause, which can delay the correct diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "When LAL-D is suspected, enzyme activity should be determined to confirm the diagnosis, with analysis from a dried blood spot sample being the quickest and most reliable method."
+        },
+        {
+          "src": "S10",
+          "quote": "Lysosomal acid lipase deficiency-which can be diagnosed using dry blood spot testing-is often misdiagnosed as non-alcoholic fatty liver disease (NAFLD), non-alcoholic steatohepatitis (NASH), hereditary dyslipidaemia, or cryptogenic cirrhosis."
+        },
+        {
+          "src": "S5",
+          "quote": "Nonspecific clinical manifestations can lead to a delay in the diagnosis of both children and adults."
+        }
+      ]
+    },
+    {
+      "text": "Sebelipase alfa is a recombinant human lysosomal acid lipase enzyme replacement therapy approved for the treatment of LAL deficiency. Nutritional management with a low-lipid diet is also essential, particularly in infantile-onset disease.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Sebelipase alfa (Kanuma ® , Kanuma™), the first commercially available recombinant human lysosomal acid lipase (LAL), is approved in various countries worldwide, including those of the EU, the USA and Japan, as a long-term enzyme replacement therapy for patients diagnosed with LAL deficiency (LAL-D), an ultra-rare, autosomal recessive, progressive metabolic liver disease."
+        },
+        {
+          "src": "S6",
+          "quote": "Treatment takes the two-pronged approach of sebelipase alfa, a human lysosomal acid lipase enzyme replacement therapy (ERT) that improves lipid metabolism, combined with nutritional management. Dietary substrate (lipid) reduction, known as substrate reduction therapy, is essential for optimal management in LAL-D."
+        },
+        {
+          "src": "S4",
+          "quote": "In infantile-onset LAL-D, the initiation of enzyme replacement therapy (sebelipase α) and careful nutritional management with a low-lipid diet is very urgent, as prognosis is directly linked to the early initiation of specific treatment."
+        }
+      ]
+    },
+    {
+      "text": "An interdisciplinary and integrated care team is recommended to manage this systemic disease. Ongoing monitoring of hepatic, cardiovascular, and gastrointestinal systems is required.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In addition, the need to establish an interdisciplinary and integrated care team to optimize the approach to managing this systemic disease is highlighted."
+        },
+        {
+          "src": "S2",
+          "quote": "The authors present guidance for the assessment and monitoring of patients with LAL deficiency based on age and disease manifestations that include the hepatic, cardiovascular, and gastrointestinal systems."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Using 120 disease variants in LIPA, these data can reassure clinicians that LAL-D is an ultra-rare disorder."
+        }
+      ],
+      "value": "Ultra-rare"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Lysosomal acid lipase (LAL) deficiency is an ultra-rare, progressive, autosomal recessive disorder."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "The main approved treatment",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "KANUMA ® is indicated for the treatment of patients with a diagnosis of Lysosomal Acid Lipase (LAL) deficiency."
+        }
+      ],
+      "value": "Sebelipase alfa"
+    },
+    {
+      "text": "A key diagnostic test",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "When LAL-D is suspected, enzyme activity should be determined to confirm the diagnosis, with analysis from a dried blood spot sample being the quickest and most reliable method."
+        }
+      ],
+      "value": "Dried blood spot test"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Lysosomal acid lipase deficiency is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Lysosomal acid lipase (LAL) deficiency is an ultra-rare, progressive, autosomal recessive disorder."
+        }
+      ]
+    },
+    {
+      "text": "The faulty gene means the body makes little or no lysosomal acid lipase enzyme.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Lysosomal acid lipase deficiency is a rare, autosomal recessive condition caused by mutations in the gene encoding lysosomal acid lipase (LIPA) that result in reduced or absent activity of this essential enzyme."
+        }
+      ]
+    },
+    {
+      "text": "Without this enzyme, cholesteryl esters and triglycerides build up inside cells, especially in the liver, blood vessels and other organs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Functional mutations in LIPA, the gene that encodes LAL, result in accumulation of cholesteryl esters and triglycerides in hepatocytes and in the macrophages of the intestines, vascular endothelial system, and numerous other organs."
+        }
+      ]
+    },
+    {
+      "text": "The build-up of fats damages the liver, causing fatty liver, fibrosis and cirrhosis.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "LAL-D is characterized by accelerated atherosclerotic cardiovascular disease (ASCVD) and hepatic microvesicular or mixed steatosis, leading to inflammation, fibrosis, cirrhosis and liver failure."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the damaged blood vessels can lead to premature atherosclerosis (hardening of the arteries) and other cardiovascular problems.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "LAL-D is characterized by accelerated atherosclerotic cardiovascular disease (ASCVD) and hepatic microvesicular or mixed steatosis, leading to inflammation, fibrosis, cirrhosis and liver failure."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The severe infantile-onset form appears in the first weeks of life with malnourishment, failure to thrive, vomiting, diarrhoea, hepatosplenomegaly and adrenal calcifications. Without treatment, it is typically fatal within the first year.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The infantile-onset form occurs in the first weeks of life and is characterized by malnourishment and failure to thrive due to gastrointestinal impairment (vomiting, diarrhea, malabsorption), as well as systemic inflammation, hepatosplenomegaly, and adrenal calcifications. Mortality is close to 100% before one year of life in the absence of specific treatment."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "The average age of initial signs and symptoms for the later-onset form is about 5 years old.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The average age of the initial signs and symptoms of the later-onset phenotype is about 5 years old."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "The later-onset form can also be diagnosed in adulthood. It is often diagnosed late or overlooked because the symptoms are similar to common changes seen in metabolic syndrome.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The adult variant of LAL-D is typically diagnosed late or even overlooked due to the unspecific nature of the presenting symptoms, which are similar to common changes observed in the context of the metabolic syndrome."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Fat builds up in liver cells, causing fatty liver (steatosis), inflammation, fibrosis (scarring) and eventually cirrhosis. Liver failure can occur.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "LAL-D is characterized by accelerated atherosclerotic cardiovascular disease (ASCVD) and hepatic microvesicular or mixed steatosis, leading to inflammation, fibrosis, cirrhosis and liver failure."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatic fibrosis: Very frequent (99-80%). Hepatic failure: Very frequent (99-80%). Decreased liver function: Very frequent (99-80%). Microvesicular hepatic steatosis: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "LAL-D is characterized by premature atherosclerosis (hardening and narrowing of the arteries). This increases the risk of cardiovascular events such as stroke and coronary artery disease.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "LAL-D is characterized by accelerated atherosclerotic cardiovascular disease (ASCVD) and hepatic microvesicular or mixed steatosis, leading to inflammation, fibrosis, cirrhosis and liver failure."
+        },
+        {
+          "src": "S1",
+          "quote": "Precocious atherosclerosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Stroke: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Coronaryartery atherosclerosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Blood vessels and heart",
+      "name": "Blood vessels and heart"
+    },
+    {
+      "text": "The spleen can become enlarged (splenomegaly). This is a common feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatosplenomegaly: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Spleen",
+      "name": "Spleen"
+    },
+    {
+      "text": "In the infantile-onset form, the adrenal glands can develop calcifications (hardened spots). This is a characteristic feature.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The infantile-onset form occurs in the first weeks of life and is characterized by malnourishment and failure to thrive due to gastrointestinal impairment (vomiting, diarrhea, malabsorption), as well as systemic inflammation, hepatosplenomegaly, and adrenal calcifications."
+        }
+      ],
+      "part": "Adrenal glands",
+      "name": "Adrenal glands"
+    },
+    {
+      "text": "Gastrointestinal problems such as vomiting, diarrhoea and malabsorption (the body cannot absorb nutrients properly) are prominent in the infantile form, leading to malnourishment and failure to thrive.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The infantile-onset form occurs in the first weeks of life and is characterized by malnourishment and failure to thrive due to gastrointestinal impairment (vomiting, diarrhea, malabsorption), as well as systemic inflammation, hepatosplenomegaly, and adrenal calcifications."
+        }
+      ],
+      "part": "Gastrointestinal tract",
+      "name": "Gastrointestinal tract"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Ongoing monitoring of disease progression is recommended, including assessment of the hepatic, cardiovascular, and gastrointestinal systems. A schedule for ongoing monitoring is provided in the consensus guidelines.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The authors present guidance for the assessment and monitoring of patients with LAL deficiency based on age and disease manifestations that include the hepatic, cardiovascular, and gastrointestinal systems. A schedule for ongoing monitoring of disease progression is provided."
+        }
+      ],
+      "organ": "Overall",
+      "test": "Ongoing monitoring of hepatic, cardiovascular, and gastrointestinal systems",
+      "who": "Patients with LAL deficiency",
+      "start": "Based on age and disease manifestations",
+      "repeat": "As per consensus schedule"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors confirm the diagnosis by measuring lysosomal acid lipase enzyme activity. A dried blood spot test is the quickest and most reliable method. Genetic testing for changes in the LIPA gene can also be used to complement the diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "When LAL-D is suspected, enzyme activity should be determined to confirm the diagnosis, with analysis from a dried blood spot sample being the quickest and most reliable method."
+        },
+        {
+          "src": "S14",
+          "quote": "Diagnosis is based on demonstration of decreased LAL enzyme activity, complemented by analysis of the cognate gene defects."
+        },
+        {
+          "src": "S2",
+          "quote": "Functional mutations in LIPA, the gene that encodes LAL, result in accumulation of cholesteryl esters and triglycerides in hepatocytes and in the macrophages of the intestines, vascular endothelial system, and numerous other organs."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often misdiagnosed as non-alcoholic fatty liver disease, non-alcoholic steatohepatitis, hereditary dyslipidaemia, or cryptogenic cirrhosis. Nonspecific clinical manifestations can lead to a delay in diagnosis for both children and adults.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Lysosomal acid lipase deficiency-which can be diagnosed using dry blood spot testing-is often misdiagnosed as non-alcoholic fatty liver disease (NAFLD), non-alcoholic steatohepatitis (NASH), hereditary dyslipidaemia, or cryptogenic cirrhosis."
+        },
+        {
+          "src": "S5",
+          "quote": "Nonspecific clinical manifestations can lead to a delay in the diagnosis of both children and adults."
+        }
+      ]
+    },
+    {
+      "text": "When it starts in early life, it looks different from other forms. Symptoms come on quickly. These can include liver failure. Doctors may mistake it for other metabolic disorders. It can also be confused with a condition called lymphohistiocytosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Early onset LAL-D has a different clinical presentation, with acute symptoms, including liver failure, and can be confused with many other metabolic conditions or with lymphohistiocytosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "LAL-D can look like non-alcoholic fatty liver disease (NAFLD) or non-alcoholic steatohepatitis (NASH) and is often misdiagnosed as these conditions. It can be diagnosed using dry blood spot testing.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Lysosomal acid lipase deficiency-which can be diagnosed using dry blood spot testing-is often misdiagnosed as non-alcoholic fatty liver disease (NAFLD), non-alcoholic steatohepatitis (NASH), hereditary dyslipidaemia, or cryptogenic cirrhosis."
+        }
+      ],
+      "name": "Non-alcoholic fatty liver disease (NAFLD) and non-alcoholic steatohepatitis (NASH)"
+    },
+    {
+      "text": "LAL-D is often misdiagnosed as hereditary dyslipidaemia.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Lysosomal acid lipase deficiency-which can be diagnosed using dry blood spot testing-is often misdiagnosed as non-alcoholic fatty liver disease (NAFLD), non-alcoholic steatohepatitis (NASH), hereditary dyslipidaemia, or cryptogenic cirrhosis."
+        }
+      ],
+      "name": "Hereditary dyslipidaemia"
+    },
+    {
+      "text": "LAL-D can cause cirrhosis (scarring of the liver) without an obvious cause, leading to a diagnosis of cryptogenic cirrhosis. A dried blood spot test can identify the underlying cause.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Lysosomal acid lipase deficiency-which can be diagnosed using dry blood spot testing-is often misdiagnosed as non-alcoholic fatty liver disease (NAFLD), non-alcoholic steatohepatitis (NASH), hereditary dyslipidaemia, or cryptogenic cirrhosis."
+        }
+      ],
+      "name": "Cryptogenic cirrhosis"
+    },
+    {
+      "text": "When it starts in early life, it looks different from other forms. Symptoms come on quickly. These can include liver failure. Doctors may mistake it for other metabolic disorders. It can also be confused with a condition called lymphohistiocytosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Early onset LAL-D has a different clinical presentation, with acute symptoms, including liver failure, and can be confused with many other metabolic conditions or with lymphohistiocytosis."
+        }
+      ],
+      "name": "Other metabolic conditions and lymphohistiocytosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Sebelipase alfa is a treatment that replaces a missing enzyme in the body. It is made in a lab to work like a human enzyme. It is used to treat a rare condition called LAL deficiency. This condition affects the liver and gets worse over time. It is passed down from both parents. The medicine is approved in many countries, including the EU, the USA and Japan. It is given as a long-term treatment.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Sebelipase alfa (Kanuma ® , Kanuma™), the first commercially available recombinant human lysosomal acid lipase (LAL), is approved in various countries worldwide, including those of the EU, the USA and Japan, as a long-term enzyme replacement therapy for patients diagnosed with LAL deficiency (LAL-D), an ultra-rare, autosomal recessive, progressive metabolic liver disease."
+        },
+        {
+          "src": "S31",
+          "quote": "KANUMA ® is indicated for the treatment of patients with a diagnosis of Lysosomal Acid Lipase (LAL) deficiency."
+        }
+      ],
+      "name": "Sebelipase alfa (Kanuma)",
+      "use": "Long-term enzyme replacement therapy for LAL deficiency",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Nutritional management with a low-lipid diet is essential, particularly in infantile-onset disease. This approach, known as substrate reduction therapy, aims to reduce the amount of fat the body has to process. It helps to reduce systemic inflammation, and improves growth, gut function, liver health and survival.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Dietary substrate (lipid) reduction, known as substrate reduction therapy, is essential for optimal management in LAL-D. Following a nutritional plan and managing gastrointestinal disturbances together reduce systemic inflammation and improve growth, gut function, liver health, quality of life, and survival in patients with infantile-onset LAL-D."
+        },
+        {
+          "src": "S6",
+          "quote": "A multidisciplinary specialized team is necessary to manage the highly complex, multisystemic conditions in these patients."
+        }
+      ],
+      "name": "Low-lipid diet (substrate reduction therapy)",
+      "use": "Nutritional management to reduce systemic inflammation",
+      "watch": "Must be carefully managed by a multidisciplinary team.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Lysosomal acid lipase deficiency is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Lysosomal acid lipase (LAL) deficiency is an ultra-rare, progressive, autosomal recessive disorder."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A multidisciplinary specialized team is necessary to manage the complex, multisystemic nature of this condition, particularly in infantile-onset disease. An interdisciplinary and integrated care team is also recommended for managing this systemic disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A multidisciplinary specialized team is necessary to manage the highly complex, multisystemic conditions in these patients."
+        },
+        {
+          "src": "S2",
+          "quote": "In addition, the need to establish an interdisciplinary and integrated care team to optimize the approach to managing this systemic disease is highlighted."
+        }
+      ],
+      "title": "Care team"
+    },
+    {
+      "text": "Other cardiovascular risk factors such as high blood pressure, smoking and diabetes should be managed appropriately, in line with secondary prevention goals.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Other ASCVD risk factors that may be present (hypertension, tobacco use, diabetes mellitus, etc.) should be managed appropriately, consistent with secondary prevention goals."
+        }
+      ],
+      "title": "Cardiovascular risk"
+    },
+    {
+      "text": "Nutritional management is a key part of daily life, especially for those with the infantile-onset form. Following a nutritional plan and managing gastrointestinal disturbances are essential for improving growth, gut function, liver health and quality of life.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Following a nutritional plan and managing gastrointestinal disturbances together reduce systemic inflammation and improve growth, gut function, liver health, quality of life, and survival in patients with infantile-onset LAL-D."
+        }
+      ],
+      "title": "Nutrition"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of LAL deficiency does my child have, and how severe is it likely to be?",
+        "What tests are needed to confirm the diagnosis, and how soon can they be done?",
+        "Who should be part of my child's care team, and how often will we see them?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Is enzyme replacement therapy right for my child, and when should it start?",
+        "What dietary changes are needed, and who will help us with that?",
+        "What side effects should we watch for with the treatment, and what should we do if they happen?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "How will this condition affect my child's liver and heart over time?",
+        "What regular check-ups and tests will we need, and how often?",
+        "What should we do if my child gets sick or has a reaction to the treatment?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not known whether people aged 65 years and older respond differently to sebelipase alfa than younger patients, as clinical trials did not include any patients in this age group.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "Clinical trials of KANUMA did not include any patients aged 65 years old and older. It is not known whether they respond differently than younger patients."
+        }
+      ]
+    },
+    {
+      "text": "It is not known if sebelipase alfa is present in human milk, or what the effects might be on a breastfed infant or on milk production.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "There are no data on the presence of sebelipase alfa in human milk, the effects on the breastfed infant, or the effects on milk production."
+        }
+      ]
+    },
+    {
+      "text": "We do not know the usual risk of birth defects or miscarriage for the people who take this medicine.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "The background risk of major birth defects and miscarriage for the indicated population is unknown."
+        }
+      ]
+    }
+  ]
+}

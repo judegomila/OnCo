@@ -1,0 +1,551 @@
+{
+  "orpha": "46724",
+  "slug": "brain-arteriovenous-malformation-nidus-type",
+  "name": "Brain arteriovenous malformation, nidus type",
+  "synonyms": [
+    "Cerebral arteriovenous malformation"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:46724",
+      "url": "https://www.orpha.net/en/disease/detail/46724",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Starke 2009: Treatment guidelines for cerebral arteriovenous malformation microsurgery",
+      "url": "https://doi.org/10.1080/02688690902977662",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Deruty 1990: Association of cerebral arteriovenous malformation and cerebral aneurysm. Diagnosis and management",
+      "url": "https://doi.org/10.1007/bf01405792",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Iansek 1983: Application of decision analysis to management of cerebral arteriovenous malformation",
+      "url": "https://doi.org/10.1016/s0140-6736(83)92868-4",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Fukuda 2013: Pregnancy and delivery management in patients with cerebral arteriovenous malformation: a single-center experience",
+      "url": "https://doi.org/10.2176/nmc.53.565",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Solomon 2000: Management of residual dysplastic vessels after cerebral arteriovenous malformation resection: implications for postoperative angiography",
+      "url": "https://doi.org/10.1097/00006123-200005000-00004",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Fu 2008: The application of ultrasound in the management of cerebral arteriovenous malformation",
+      "url": "https://doi.org/10.1007/s12264-008-1013-6",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Byun 2020: Radiosurgery for Cerebral Arteriovenous Malformation (AVM) : Current Treatment Strategy and Radiosurgical Technique for Large Cerebral AVM",
+      "url": "https://doi.org/10.3340/jkns.2020.0008",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Lv 2018: Review of de novo cerebral arteriovenous malformation: haemorrhage risk, treatment approaches and outcomes",
+      "url": "https://doi.org/10.1177/1971400918759811",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Lak 2022: Seizure Outcomes After Interventional Treatment in Cerebral Arteriovenous Malformation-Associated Epilepsy: A Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.1016/j.wneu.2021.09.063",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Sackey 2017: Highlights on Cerebral Arteriovenous Malformation Treatment Using Combined Embolization and Stereotactic Radiosurgery: Why Outcomes are Controversial?",
+      "url": "https://doi.org/10.7759/cureus.1266",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Park 2021: An acquired cerebral arteriovenous malformation after brain abscess treatment: case report and a review of the literature",
+      "url": "https://doi.org/10.1007/s00381-021-05050-w",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Zhong 2021: Management of Acute Hemorrhage Caused by Cerebral Arteriovenous Malformation During Pregnancy-Case Series and Literature Review",
+      "url": "https://doi.org/10.1016/j.wneu.2021.06.002",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Alshuqayfi 2025: Cerebral arteriovenous malformation calcifications: A systematic review, case series, and a proposed classification system",
+      "url": "https://doi.org/10.25259/sni_102_2025",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Liu 2014: Risk of cerebral arteriovenous malformation rupture during pregnancy and puerperium",
+      "url": "https://doi.org/10.1212/wnl.0000000000000436",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Yang 2012: Quality of life after radiosurgery for cerebral arteriovenous malformation patients who present with seizure",
+      "url": "https://doi.org/10.1111/j.1468-1331.2012.03664.x",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Brain arteriovenous malformation, nidus type is a congenital tangle of abnormal blood vessels in the brain that lacks the normal capillary network. It may be found at any age.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Arteriovenous malformations (AVMs) are congenital anomalies of the cerebrovascular system."
+      },
+      {
+        "src": "S18",
+        "quote": "Brain arteriovenous malformations (AVMs) are intracranial vascular lesions characterized by a nidus of vessels fed by an artery and drained by a vein, lacking intervening capillaries."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: All ages."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "A cerebral arteriovenous malformation (AVM) is a congenital vascular anomaly where arteries connect directly to veins without the normal capillary bed in between. This creates a shunt, known as the nidus.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Arteriovenous malformations (AVMs) are congenital anomalies of the cerebrovascular system."
+        },
+        {
+          "src": "S18",
+          "quote": "Brain arteriovenous malformations (AVMs) are intracranial vascular lesions characterized by a nidus of vessels fed by an artery and drained by a vein, lacking intervening capillaries."
+        },
+        {
+          "src": "S14",
+          "quote": "Cerebral arteriovenous malformations (AVMs) are abnormal tangling between brain arteries and veins causing an arteriovenous shunt called nidus with an intervening network of vessels from the region of formation and spans through the brain."
+        }
+      ]
+    },
+    {
+      "text": "The condition has a point prevalence in Europe estimated at 1 to 9 per 100,000 people. A small number of cases have been reported as developing de novo after brain surgery, hemorrhage, head trauma, or ischemic stroke, though the natural history of these acquired lesions remains unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 100 000."
+        },
+        {
+          "src": "S11",
+          "quote": "A small number of patients has been reported to develop a completely new or de novo arteriovenous malformation (AVM) after brain surgery, haemorrhage, head trauma or ischaemic stroke. The natural history of these lesions is unknown."
+        }
+      ]
+    },
+    {
+      "text": "The primary goal of treatment is to eliminate the risk of intracerebral hemorrhage while preserving or maximizing neurological function. Management options are chosen based on the AVM's size, location, and the patient's specific characteristics.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The goal of cerebral arteriovenous malformation (AVM) treatment is to eliminate intracerebral hemorrhage risk and to preserve or maximize neurological functions of the patient."
+        },
+        {
+          "src": "S2",
+          "quote": "Interventional planning must determine the modality or combination of modalities with the greatest success rate according to patient characteristics, AVM architecture, and the capabilities of the treatment option to fulfill the goals of treatment."
+        }
+      ]
+    },
+    {
+      "text": "For patients who present with an AVM before any bleeding occurs, some decision analyses suggest that conservative management may be preferable to immediate surgery. However, for those who have already bled, early intervention is often advised to prevent rebleeding.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The finding is that conservative treatment is preferable to surgery in patients who present with an AVM before bleeding occurs, even when the probability estimates used are those obtained under conditions more favourable to surgery."
+        },
+        {
+          "src": "S16",
+          "quote": "A high rebleed rate and high mortality from rebleeding indicate that the intervention of ruptured cAVM should not be delayed."
+        }
+      ]
+    },
+    {
+      "text": "Pregnancy in women with a cerebral AVM is a complex clinical scenario. While some studies suggest the risk of hemorrhage is not significantly increased during pregnancy or the puerperium, acute hemorrhage during pregnancy is life-threatening and presents a great challenge to clinical management.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "No increased risk of hemorrhage was found in patients with cerebral AVM during pregnancy and the puerperium."
+        },
+        {
+          "src": "S16",
+          "quote": "Acute hemorrhage caused by cerebral arteriovenous malformation (cAVM) during pregnancy is uncommon but life-threatening for both mother and fetus and presents a great challenge to clinical management."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Annual hemorrhage risk",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "AVM harbors 2.2% annual hemorrhage risk in unruptured cases and 4.5% annual hemorrhage risk of previously ruptured cases."
+        }
+      ],
+      "value": "2.2% to 4.5%"
+    },
+    {
+      "text": "Radiosurgery obliteration rate for small to medium-sized AVMs",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Stereotactic radiosurgery (SRS) have been shown excellent treatment outcomes for patients with small- to moderated sized AVM which can be achieved in 80-90% complete obliteration rate with a 2-3 years latency period."
+        }
+      ],
+      "value": "80-90%"
+    },
+    {
+      "text": "Seizure freedom after interventional treatment",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Interventional management was associated with a 56.0% probability of seizure freedom and a 73.0% probability of seizure improvement."
+        }
+      ],
+      "value": "56.0%"
+    },
+    {
+      "text": "Point prevalence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 / 100 000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A tangle of abnormal blood vessels (the nidus) forms in the brain, where arteries connect directly to veins without the normal capillary network.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Brain arteriovenous malformations (AVMs) are intracranial vascular lesions characterized by a nidus of vessels fed by an artery and drained by a vein, lacking intervening capillaries."
+        }
+      ]
+    },
+    {
+      "text": "The abnormal tangling between brain arteries and veins causes an arteriovenous shunt called the nidus.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Cerebral arteriovenous malformations (AVMs) are abnormal tangling between brain arteries and veins causing an arteriovenous shunt called nidus with an intervening network of vessels from the region of formation and spans through the brain."
+        }
+      ]
+    },
+    {
+      "text": "The AVM is associated with persistent intracerebral hemorrhage, which can cause seizures and neurological damage.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "AVM effect is debilitating to the affected individual due to associated persistent intracerebral hemorrhage, resulting in significant occurrences of seizures and neurological damage."
+        }
+      ]
+    },
+    {
+      "text": "The bleeding can lead to symptoms such as seizures or neurological deficits.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "AVM effect is debilitating to the affected individual due to associated persistent intracerebral hemorrhage, resulting in significant occurrences of seizures and neurological damage."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can be found at any age, from childhood to older adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    }
+  ],
+  "body": [
+    {
+      "text": "The malformation can cause seizures, memory or cognitive impairment, and bleeding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebral hemorrhage: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Memory impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cognitive impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Visual impairment is a frequent symptom, occurring in a significant portion of people with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Visceral angiomatosis (abnormal blood vessel growth in internal organs) and peripheral arteriovenous fistulas are very frequent findings.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Visceral angiomatosis: Very frequent (99-80%). Peripheral arteriovenous fistula: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Other organs",
+      "name": "Other organs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Angiography is still the best test for a definite diagnosis of a brain AVM.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Angiography remains the gold standard for a definitive diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Ultrasound can help diagnose, treat and follow up a brain AVM.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Ultrasound is used in the diagnosis, treatment and follow-up of cerebral arteriovenous malformation (AVM)."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, an AVM may not show up on angiography. It can then be found during surgery for another reason, such as a brain bleed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "6 of these patients were admitted because of an intracranial haemorrhage (in 3 of them the AVM, angiographically occult, was discovered at surgery)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "AVMs can be linked to aneurysms. A bleed may first be thought to come from an aneurysm, but it is actually from the AVM.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Preoperatively it was supposed that the haemorrhage was related to the aneurysm in 3 cases, and to the AVM in 3 cases. But surgery allowed one to correct this supposition. Haemorrhage was due to AVM rupture in all 6 cases, and no aneurysm had ruptured."
+        }
+      ],
+      "name": "Cerebral aneurysm"
+    },
+    {
+      "text": "After AVM removal, abnormal leftover vessels can look like the new blood vessels seen in moyamoya disease. This can make diagnosis difficult.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Differentiation of dysplastic feeding vessels that resemble the neovascularity of moyamoya disease, as distinct from residual AVM, is crucial for preserving critical brain areas."
+        }
+      ],
+      "name": "Moyamoya disease"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Microsurgery is a main treatment for a definite AVM fix.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although there is a lack of data from randomized trials to guide AVM management, microsurgery is a mainstay of therapy in patients receiving definitive intervention."
+        },
+        {
+          "src": "S4",
+          "quote": "The analysis balances risk of immediate surgical mortality and morbidity against the delayed risks inherent in conservative management."
+        }
+      ],
+      "name": "Microsurgery",
+      "use": "Definitive treatment",
+      "watch": "Risk of immediate surgical mortality and morbidity",
+      "standing": "In use"
+    },
+    {
+      "text": "Stereotactic radiosurgery (SRS) is a treatment for small to medium-sized AVMs. It closes them off in 80-90% of cases, with a 2-3 years latency period.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Stereotactic radiosurgery (SRS) have been shown excellent treatment outcomes for patients with small- to moderated sized AVM which can be achieved in 80-90% complete obliteration rate with a 2-3 years latency period."
+        }
+      ],
+      "name": "Stereotactic radiosurgery",
+      "use": "Treatment for small to medium-sized AVMs",
+      "watch": "2-3 years latency period before the AVM is closed",
+      "standing": "In use"
+    },
+    {
+      "text": "Endovascular embolization is used to shrink the AVM before other treatments.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The role of pre-SRS embolization is permanent volume reduction of the nidus and treat high-risk lesion such as AVM-related aneurysm and high-flow arteriovenous shunt."
+        }
+      ],
+      "name": "Endovascular embolization",
+      "use": "To reduce AVM size or treat high-risk features before other treatments",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Some decision analyses suggest that conservative management may be better for unruptured AVMs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The finding is that conservative treatment is preferable to surgery in patients who present with an AVM before bleeding occurs, even when the probability estimates used are those obtained under conditions more favourable to surgery."
+        }
+      ],
+      "name": "Conservative management",
+      "use": "Management of unruptured AVMs",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "There is no data available on the inheritance pattern of brain arteriovenous malformation, nidus type.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: No data available."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Women with a brain AVM can have successful pregnancies.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Pregnancy and delivery management in patients with AVM was successful in our institution."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Radiosurgery may improve quality of life and work status. This is especially true for patients who become seizure-free or have their AVM closed off.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Radiosurgery may improve QOL and employment status in AVM patients, especially patients who experience seizure freedom or AVM obliteration."
+        }
+      ],
+      "title": "Work and quality of life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the risk of AVM rupture increased during pregnancy?",
+      "a": {
+        "text": "One study of 979 women found no increased risk of hemorrhage during pregnancy or the puerperium.",
+        "evidence": [
+          {
+            "src": "S20",
+            "quote": "Participants included 979 female patients with intracranial AVM admitted to Beijing Tiantan Hospital between 1960 and 2010."
+          },
+          {
+            "src": "S20",
+            "quote": "No increased risk of hemorrhage was found in patients with cerebral AVM during pregnancy and the puerperium."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another review notes that acute hemorrhage during pregnancy is life-threatening and that the rebleed rate is about 7.1%.",
+        "evidence": [
+          {
+            "src": "S16",
+            "quote": "Acute hemorrhage caused by cerebral arteriovenous malformation (cAVM) during pregnancy is uncommon but life-threatening for both mother and fetus and presents a great challenge to clinical management."
+          },
+          {
+            "src": "S16",
+            "quote": "The rebleed rate is about 7.1% and the mortality from rebleeding is up to 25%."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the size and location of my child's AVM, and how does that affect the risk of bleeding?",
+        "What are the different treatment options available, and what are the pros and cons of each for our specific case?",
+        "How often will we need to have scans to monitor the AVM?"
+      ]
+    },
+    {
+      "when": "Before treatment",
+      "qs": [
+        "What are the specific risks of the proposed treatment, and how do they compare to the risks of not treating the AVM?",
+        "What is the expected recovery time, and what kind of follow-up will be needed after the procedure?",
+        "If we choose radiosurgery, how long will it take for the AVM to be closed, and what should we watch for in the meantime?"
+      ]
+    },
+    {
+      "when": "For a woman of childbearing age",
+      "qs": [
+        "How does having an AVM affect the safety of a pregnancy for me and my baby?",
+        "What kind of monitoring and planning will be needed if I become pregnant?",
+        "Are there any treatments that should be avoided if I am planning to have a baby?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The natural course of newly developed AVMs is unknown.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The natural history of these lesions is unknown."
+        }
+      ]
+    },
+    {
+      "text": "The pathophysiology of acquired AVMs has not been fully explained.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The pathophysiology of an acquired AVM has not been fully elucidated but the suggested pathophysiology is a combination of genetic abnormalities and inflammatory cytokines caused by previous brain insults."
+        }
+      ]
+    },
+    {
+      "text": "It is still unclear which treatment gives the best seizure outcomes for AVM-related epilepsy.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Evidence supporting different treatment modalities is continuously evolving and it remains unclear which modality offers better seizure outcomes."
+        }
+      ]
+    }
+  ]
+}

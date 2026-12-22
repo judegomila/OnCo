@@ -1,0 +1,819 @@
+{
+  "orpha": "365",
+  "slug": "glycogen-storage-disease-due-to-acid-maltase-deficiency",
+  "name": "Glycogen storage disease due to acid maltase deficiency",
+  "synonyms": [
+    "Alpha-1,4-glucosidase acid deficiency",
+    "GSD due to acid maltase deficiency",
+    "GSD type 2",
+    "GSD type II",
+    "Glycogen storage disease type 2",
+    "Glycogen storage disease type II",
+    "Glycogenosis due to acid maltase deficiency",
+    "Glycogenosis type 2",
+    "Glycogenosis type II",
+    "Pompe disease"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:365",
+      "url": "https://www.orpha.net/en/disease/detail/365",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Parenti 2024: The European reference network for metabolic diseases (MetabERN) clinical pathway recommendations for Pompe disease (acid maltase deficiency, glycogen storage disease type II)",
+      "url": "https://doi.org/10.1186/s13023-024-03373-w",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Slonim 2007: Modification of the natural history of adult-onset acid maltase deficiency by nutrition and exercise therapy",
+      "url": "https://doi.org/10.1002/mus.20665",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Umpleby 1989: The effect of a high protein diet on leucine and alanine turnover in acid maltase deficiency",
+      "url": "https://doi.org/10.1136/jnnp.52.8.954",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "NCT06391736: Evaluation of the Safety and Efficacy of Late-onset Pompe Disease Gene Therapy Drug",
+      "url": "https://clinicaltrials.gov/study/NCT06391736",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Pompe disease is an inherited condition where a missing enzyme causes sugar storage to build up in muscles, including the heart and breathing muscles. It can appear in infancy or later in life, and muscle weakness is the main problem.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Pompe disease, or glycogen storage disease type II, is a lysosomal storage disorder and a metabolic myopathy caused by deficiency of lysosomal acid alpha-glucosidase (GAA, also referred to as acid maltase)."
+      },
+      {
+        "src": "S3",
+        "quote": "Biallelic GAA gene pathogenic variants result into absent or deficient activity of the GAA enzyme, which leads to the accumulation of glycogen in the lysosomes of several cell types and tissues, particularly cardiac, skeletal, and smooth muscle cells."
+      },
+      {
+        "src": "S3",
+        "quote": "Skeletal muscle weakness dominates the clinical picture and affects both respiration (including the diaphragm) and mobility."
+      },
+      {
+        "src": "S3",
+        "quote": "However, the clinical spectrum of Pompe disease is broad and continuous, and symptoms can manifest at any age from infancy to late adulthood."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pompe disease is a lysosomal storage disorder caused by a shortage of the enzyme acid alpha-glucosidase, also called acid maltase. Without this enzyme, a type of stored sugar called glycogen builds up inside muscle cells, especially in the heart, limbs, and breathing muscles. The condition is inherited in an autosomal recessive pattern, meaning a child needs to inherit two faulty copies of the GAA gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pompe disease, or glycogen storage disease type II, is a lysosomal storage disorder and a metabolic myopathy caused by deficiency of lysosomal acid alpha-glucosidase (GAA, also referred to as acid maltase)."
+        },
+        {
+          "src": "S3",
+          "quote": "Biallelic GAA gene pathogenic variants result into absent or deficient activity of the GAA enzyme, which leads to the accumulation of glycogen in the lysosomes of several cell types and tissues, particularly cardiac, skeletal, and smooth muscle cells."
+        },
+        {
+          "src": "S3",
+          "quote": "Pompe disease is inherited in an autosomal recessive manner and is due to biallelic pathogenic variants in the GAA gene."
+        }
+      ]
+    },
+    {
+      "text": "The disease has a wide range of forms. The classic infantile form is the most severe, often appearing at birth or in the first months with a weak, floppy body, feeding problems, and a thickened heart muscle. Without treatment, it progresses quickly. The late-onset form can appear in childhood or adulthood, and is usually slower, with weakness in the hips and thighs, but usually without heart involvement.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The classic infantile form is the best delineated form of Pompe disease and at the most severe end of the clinical spectrum. The disease may be present at birth or within the first few months of life with hypotonia, feeding difficulties or respiratory problems. A hypertrophic cardiomyopathy is characteristically present and may already develop in utero."
+        },
+        {
+          "src": "S3",
+          "quote": "Without therapy the disease progresses fast, and patients do not achieve major motor milestones like sitting, standing or walking and die within the first year of life of cardiorespiratory failure."
+        },
+        {
+          "src": "S3",
+          "quote": "The phenotype of late-onset Pompe disease is extremely broad and is generally associated with slower disease progression. Patients may present at any age, but mostly after the age of 1 year during childhood or adulthood. They usually present with proximal (limb girdle) myopathy leading to progressive motor disability (more closely related to disease duration than to the age of the patient), with waddling gait, mostly without cardiac involvement."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed by measuring the enzyme's activity in blood cells, skin cells, or muscle tissue, followed by genetic testing of the GAA gene. Newborn screening can find the condition early, but it is a screening test and needs confirmation. A simple blood smear can sometimes show tell-tale spots in white blood cells, which can help point to the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of Pompe disease should be confirmed by GAA enzyme assay in at least one of the following: peripheral leukocytes/lymphocytes, cultured fibroblasts from skin biopsy, muscle biopsy."
+        },
+        {
+          "src": "S3",
+          "quote": "The molecular analysis of the GAA gene should follow the enzyme assay. This test is useful for further diagnostic confirmation and is necessary for the genetic counseling."
+        },
+        {
+          "src": "S3",
+          "quote": "Newborn screening (NBS) for Pompe disease is possible by measuring GAA activity in dried blood spots with different methods (tandem-mass spectrometry, fluorometry, microfluidics). Newborn screening is essential for timely identification and treatment of patients with the infantile-onset forms of the disease."
+        },
+        {
+          "src": "S3",
+          "quote": "First, the assay in dried blood spots is only a screening test and is not sufficient for definitive diagnosis."
+        },
+        {
+          "src": "S3",
+          "quote": "A rapid and simple complementary test to identify affected subjects is based on the detection in peripheral blood smears of PAS-positive vacuoles in lymphocytes."
+        }
+      ]
+    },
+    {
+      "text": "The main treatment is enzyme replacement therapy, where a lab-made version of the missing enzyme is given by drip into a vein. This has greatly improved survival in babies, and can help walking and breathing in older children and adults. The treatment does not cure the disease. Other supportive care, such as breathing support and physiotherapy, is also important.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Enzyme replacement therapy (ERT) with recombinant human GAA (rhGAA)."
+        },
+        {
+          "src": "S3",
+          "quote": "The licensed dose of Alglucosidase alfa is 20 mg/kg body weight, every other week, by intravenous infusion."
+        },
+        {
+          "src": "S3",
+          "quote": "ERT has changed the prospects of patients with infantile Pompe disease dramatically. Overall survival has increased, particularly in children with high-dosage treatment regimens (see also section “”). Many children learn to walk. However, children are not cured."
+        },
+        {
+          "src": "S3",
+          "quote": "Iate-onset patients: alglucosidase alfa treatment improves motor (6-min-walk test, 6-MWT) and respiratory function (forced vital capacity, FVC)."
+        },
+        {
+          "src": "S3",
+          "quote": "In addition to ERT, palliative, rehabilitative, supportive, and surgical therapies are needed to manage pulmonary, cardiac, musculoskeletal, neurological, gastrointestinal and psychological issues."
+        },
+        {
+          "src": "S3",
+          "quote": "Oxygen supplementation and/or non-invasive positive pressure ventilation should be prescribed based on underlying ventilatory abnormalities such as hypoxemia, obstructive sleep apnea, and hypoventilation."
+        },
+        {
+          "src": "S3",
+          "quote": "Passive mobilization and physiotherapy may help prevent joint contractures and deformities."
+        }
+      ]
+    },
+    {
+      "text": "People with Pompe disease need regular check-ups of the heart, lungs, and muscles. The breathing muscles, especially the diaphragm, can be affected, and breathing problems can be more noticeable when lying down. Acute breathing failure, often triggered by a chest infection, is a serious emergency.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Following diagnosis and baseline full clinical assessment patients should undergo periodic evaluation and examinations to explore heart, respiratory and muscle function (Tables and )."
+        },
+        {
+          "src": "S3",
+          "quote": "Due to the involvement of diaphragm, pulmonary function in supine position may be more affected than in upright position."
+        },
+        {
+          "src": "S3",
+          "quote": "Acute respiratory failure is the most frequent cause of death independent of the rate of progression of disease. It is more commonly a consequence of respiratory tract infection in patients with known ventilation defect."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The estimated incidence of Pompe disease has been reported to vary between 1:40,000 and 1:146,000."
+        }
+      ],
+      "value": "1 in 40,000 to 1 in 146,000 babies"
+    },
+    {
+      "text": "Main symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Muscle weakness: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Muscle weakness"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Main treatment",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Alglucosidase alfa was approved for the treatment of Pompe disease in 2006 and most of the experience gathered on the efficacy of ERT in Pompe disease has been obtained with this preparation."
+        }
+      ],
+      "value": "Enzyme replacement therapy"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Trouble breathing, especially if it comes on quickly or after a chest infection. This can be a sign of acute breathing failure, which is the most common cause of death in this condition and needs hospital care, often in a specialist breathing unit.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Acute respiratory failure is the most frequent cause of death independent of the rate of progression of disease. It is more commonly a consequence of respiratory tract infection in patients with known ventilation defect. When hospitalization is needed, the preferable location is a respiratory intensive care unit (RICU)."
+        }
+      ],
+      "sign": "Sudden or worsening trouble breathing, particularly after a chest infection"
+    }
+  ],
+  "how": [
+    {
+      "text": "A child gets two faulty copies of the GAA gene. One copy comes from each parent. This means the body cannot make enough of the enzyme acid alpha-glucosidase.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pompe disease is inherited in an autosomal recessive manner and is due to biallelic pathogenic variants in the GAA gene."
+        }
+      ]
+    },
+    {
+      "text": "Without this enzyme, a stored sugar called glycogen cannot be broken down properly. It builds up inside the cells of the heart, limbs, and breathing muscles.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Biallelic GAA gene pathogenic variants result into absent or deficient activity of the GAA enzyme, which leads to the accumulation of glycogen in the lysosomes of several cell types and tissues, particularly cardiac, skeletal, and smooth muscle cells."
+        }
+      ]
+    },
+    {
+      "text": "The build-up of glycogen and other waste material damages the muscle cells over time. This leads to weakness in the limbs and the muscles used for breathing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In addition to glycogen storage, a typical secondary feature of Pompe disease pathology is the accumulation of autophagic material in muscle fibers. Normal intracellular metabolism becomes disturbed, including mitochondrial function with oxidative stress activation, and/or cytoplasmic glycogen metabolism impairment."
+        },
+        {
+          "src": "S3",
+          "quote": "Skeletal muscle weakness dominates the clinical picture and affects both respiration (including the diaphragm) and mobility."
+        }
+      ]
+    },
+    {
+      "text": "As the muscles weaken, a person may find it hard to walk, climb stairs, or breathe deeply. In babies, the heart muscle can also become thickened, which strains the heart.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Skeletal muscle weakness dominates the clinical picture and affects both respiration (including the diaphragm) and mobility."
+        },
+        {
+          "src": "S3",
+          "quote": "A hypertrophic cardiomyopathy is characteristically present and may already develop in utero."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Between 6 months and 2 years, an atypical infantile form can appear. It is similar but usually less severe, with a less prominent heart problem. Some of these children can learn to sit or stand without treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Rarely patients with infantile Pompe disease present later (beyond 6 months of age). This atypical form of infantile Pompe disease should be suspected in infants that present within the first two years of life with generalized hypotonia, cardiac hypertrophy, mild liver enlargement, recurrent respiratory infections (due to cardiac disease and hypotonia/weakness of respiratory muscles), macroglossia. Cardiac hypertrophy is mostly less prominent than in the classic form. Development of motor milestones is delayed. Some of these children achieve the ability to sit or stand without therapy."
+        }
+      ],
+      "age": "6 months to 2 years",
+      "title": "Atypical infantile form"
+    },
+    {
+      "text": "In childhood, adolescence, or adulthood, the late-onset form can appear. It usually starts with weakness in the hips and thighs, making walking and climbing stairs hard. Breathing problems can develop early, and the heart is usually not affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients may present at any age, but mostly after the age of 1 year during childhood or adulthood. They usually present with proximal (limb girdle) myopathy leading to progressive motor disability (more closely related to disease duration than to the age of the patient), with waddling gait, mostly without cardiac involvement. Respiratory muscle involvement may occur early in the course of the disease."
+        }
+      ],
+      "age": "After 1 year",
+      "title": "Late-onset form"
+    }
+  ],
+  "body": [
+    {
+      "text": "Weakness is the main feature, usually starting in the hips, thighs, and shoulders. It can make walking, climbing stairs, and getting up from the floor difficult. The tongue muscles can also be weak.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Progressive proximal muscle weakness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Difficulty climbing stairs: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tongue muscle weakness: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gowers sign: Frequent (79-30%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle weakness"
+    },
+    {
+      "text": "In the infantile form, the heart muscle can become thickened (hypertrophic cardiomyopathy). This is usually not a feature of the late-onset form.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A hypertrophic cardiomyopathy is characteristically present and may already develop in utero."
+        },
+        {
+          "src": "S3",
+          "quote": "They usually present with proximal (limb girdle) myopathy leading to progressive motor disability (more closely related to disease duration than to the age of the patient), with waddling gait, mostly without cardiac involvement."
+        }
+      ],
+      "part": "Heart",
+      "name": "Thickened heart muscle"
+    },
+    {
+      "text": "The breathing muscles, especially the diaphragm, can be affected. This can lead to breathing problems, especially when lying down. Chest infections are frequent. Breathing problems can be a serious and life-threatening issue.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Due to the involvement of diaphragm, pulmonary function in supine position may be more affected than in upright position."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory tract infection: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Acute respiratory failure is the most frequent cause of death independent of the rate of progression of disease."
+        }
+      ],
+      "part": "Lungs and breathing",
+      "name": "Breathing muscle weakness"
+    },
+    {
+      "text": "People with Pompe disease can develop poor posture, such as a curved back (scoliosis) or a bent spine (camptocormia). Joints can become stiff and bent (contractures). Bone density can also be reduced.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Camptocormia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Flexion contracture: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Osteoporosis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Posture and joint problems"
+    },
+    {
+      "text": "The liver can become enlarged. Swallowing can become difficult, and there can be a problem with stomach acid flowing back up (gastro-oesophageal reflux).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysphagia: Occasional (29-5%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Video fluoroscopic swallowing assessment and evaluation for gastro-esophageal reflux to guide management of feeding (oral/gavage feeding)."
+        }
+      ],
+      "part": "Digestive system",
+      "name": "Swallowing and liver problems"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Heart checks, including an ECG and an ultrasound of the heart (echocardiogram), should be done at diagnosis and then at regular intervals, at least every 12 months, or more often if there is a heart problem.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "ECG and Echocardiogram should be performed at diagnosis, and at regular intervals (every 12 months or more frequently, depending on patients’ conditions, in the presence of cardiomyopathy)."
+        }
+      ],
+      "organ": "Heart",
+      "test": "ECG and echocardiogram",
+      "who": "All people with Pompe disease",
+      "start": "At diagnosis",
+      "repeat": "Every 12 months or more frequently"
+    },
+    {
+      "text": "Breathing tests, including measuring lung capacity in both sitting and lying down positions, should be done at least once a year, or more often if the person's condition changes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pulmonary function (FVC sitting, supine) should be evaluated in both sitting and supine position at least once a year or more frequently depending on patients’ conditions."
+        }
+      ],
+      "organ": "Lungs",
+      "test": "Pulmonary function tests (FVC sitting and supine)",
+      "who": "All people with Pompe disease",
+      "start": "At diagnosis",
+      "repeat": "At least once a year"
+    },
+    {
+      "text": "Muscle and movement tests should be done every 3 to 6 months for young children, and every 6 to 12 months for older children and adults.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Motor and functional assessments should be performed every 3–6 months for children under the age of five, every 6–12 months for older children and adults."
+        }
+      ],
+      "organ": "Muscles",
+      "test": "Motor and functional assessments",
+      "who": "All people with Pompe disease",
+      "start": "At diagnosis",
+      "repeat": "Every 3-6 months for under-5s; every 6-12 months for older children and adults"
+    },
+    {
+      "text": "A sleep study (polysomnography) to check breathing during sleep should be done every 12 months.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Polysomnography and/or oxycapnography should be performed every 12 months."
+        }
+      ],
+      "organ": "Lungs",
+      "test": "Polysomnography",
+      "who": "All people with Pompe disease",
+      "start": "At diagnosis",
+      "repeat": "Every 12 months"
+    },
+    {
+      "text": "Bone density scans (DEXA) should be done at diagnosis and then every 5 years, or more often if there are signs of bone problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "DEXA scans and radiographs should be performed at diagnosis and every 5 years or more frequently in the presence of clinical manifestations indicating progression of bone involvement/fractures."
+        }
+      ],
+      "organ": "Bones",
+      "test": "DEXA scan",
+      "who": "People with Pompe disease",
+      "start": "At diagnosis",
+      "repeat": "Every 5 years"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors confirm the diagnosis by measuring the GAA enzyme in blood cells, skin cells, or a muscle sample. A blood test on a dried blood spot can be a first step, but it is not enough on its own to make a final diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of Pompe disease should be confirmed by GAA enzyme assay in at least one of the following: peripheral leukocytes/lymphocytes, cultured fibroblasts from skin biopsy, muscle biopsy."
+        },
+        {
+          "src": "S3",
+          "quote": "A GAA enzyme assay in dried blood spot assay can be used as a first line test. However, this test is not sufficient for a definitive diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing of the GAA gene is done after the enzyme test to confirm the diagnosis and to help with family planning. The combination of a low enzyme level and a confirmed genetic change is the gold standard for diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The molecular analysis of the GAA gene should follow the enzyme assay. This test is useful for further diagnostic confirmation and is necessary for the genetic counseling."
+        },
+        {
+          "src": "S3",
+          "quote": "The combination of a pathological GAA assay and a genetic confirmation represents the gold standard for Pompe disease diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Newborn screening can find the condition early. However, it cannot tell the difference between the severe infantile form and the milder late-onset form, so a positive result needs careful follow-up.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Newborn screening (NBS) for Pompe disease is possible by measuring GAA activity in dried blood spots with different methods (tandem-mass spectrometry, fluorometry, microfluidics). Newborn screening is essential for timely identification and treatment of patients with the infantile-onset forms of the disease."
+        },
+        {
+          "src": "S3",
+          "quote": "Second, the NBS screening in its current form cannot discern IOPD from LOPD. LOPD patients are thereby patients in waiting requiring long term follow-up and monitoring which may create uncertainty and a psychological burden for families."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed or misdiagnosed, which can look like other muscle diseases. In some cases, genetic testing using newer methods has found Pompe disease in people who had been misdiagnosed with other conditions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Recently, NGS approaches have been exploited in cohorts of patients with skeletal muscle diseases and limb-girdle muscle dystrophies and have allowed for identification of misdiagnosed Pompe disease patients."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "In late-onset Pompe disease, it can be mistaken for other muscle-wasting conditions, such as limb-girdle muscular dystrophy or Becker muscular dystrophy. It can also be confused with inflammatory muscle diseases like polymyositis, or with other metabolic muscle disorders.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Late-onset patients Muscular dystrophies Becker muscular dystrophy Limb-girdle muscular dystrophies Scapulo-peroneal muscular atrophy Rigid spine syndrome Genetic metabolic Diseases Glycogen storage diseases (debrancher deficiency, branching enzyme deficiency, myophosphorylase deficiency, phosphofructokinase deficiency) Danon disease Mitochondrial disorders (respiratory chain disorders, beta-oxidation defects) Inflammatory myopathies Polymyositis"
+        }
+      ],
+      "name": "Muscular dystrophies and inflammatory myopathies"
+    },
+    {
+      "text": "In babies and young children, it can be mistaken for spinal muscular atrophy, congenital muscular dystrophies, or other metabolic disorders. It can also be confused with other causes of a thickened heart muscle, such as idiopathic hypertrophic cardiomyopathy or myocarditis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Infantile-onset patients and juveniles Spinal muscular atrophy Acute Werdnig-Hoffman disease Muscular dystrophies Congenital muscular dystrophies (Duchenne/Becker, Emery Dreyfuss, limb-girdle) Congenital myopathies Nemaline myopathy, fiber type disproportion, central core myopathy Inborn metabolic Diseases Glycogen storage diseases Mitochondrial disorders Peroxisomal disorders Congenital defects of glycosylation (CDG) Very long-chain acyl-CoA dehydrogenase (VLCAD) deficiency Congenital cardiac Diseases Idiopathic hypertrophic cardiomyopathy Myocarditis Endocardial fibroelastosis Lysosomal storage Diseases Danon disease Other Hypothyroidism"
+        }
+      ],
+      "name": "Spinal muscular atrophy and congenital heart conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Alglucosidase alfa is a lab-made version of the missing enzyme, given by drip into a vein. It was approved in 2006 and is the most widely used treatment. In babies, it has been shown to greatly improve the heart condition and extend survival. In older children and adults, it can improve walking and breathing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Enzyme replacement therapy (ERT) with recombinant human GAA (rhGAA)."
+        },
+        {
+          "src": "S3",
+          "quote": "The licensed dose of Alglucosidase alfa is 20 mg/kg body weight, every other week, by intravenous infusion."
+        },
+        {
+          "src": "S3",
+          "quote": "Alglucosidase alfa was approved for the treatment of Pompe disease in 2006 and most of the experience gathered on the efficacy of ERT in Pompe disease has been obtained with this preparation."
+        },
+        {
+          "src": "S3",
+          "quote": "Infantile-onset patients: Long-term alglucosidase alfa treatment substantially improves cardiomyopathy, markedly extends survival and ventilation-free survival Iate-onset patients: alglucosidase alfa treatment improves motor (6-min-walk test, 6-MWT) and respiratory function (forced vital capacity, FVC)."
+        },
+        {
+          "src": "S3",
+          "quote": "Fever, chills, erythema, drop of oxygen saturation and others immune and anaphylactic reactions might occur."
+        },
+        {
+          "src": "S3",
+          "quote": "CRIM negative patients have a higher risk of producing antibodies against recombinant enzymes when treated with enzyme replacement therapy (ERT)."
+        }
+      ],
+      "name": "Alglucosidase alfa",
+      "use": "To replace the missing enzyme and slow the disease",
+      "watch": "Infusion reactions, including fever, chills, and in rare cases, a severe allergic reaction (anaphylaxis). Some people, especially those without any of their own enzyme protein (CRIM-negative), may make antibodies against the treatment.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Avalglucosidase alfa is a newer version of the enzyme treatment, approved by the US Food and Drug Administration in 2021 and by the European Medicines Agency in 2022 for the late-onset form. It has been shown to improve walking distance compared to the older treatment, but the evidence is still limited.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Avalglucosidase alfa was approved by Food and Drug Administration (FDA) in 2021 and by European Medicines Agency (EMA) in 2022 for the treatment of late-onset Pompe disease."
+        },
+        {
+          "src": "S3",
+          "quote": "Avalglucosidase alfa probably improves 6-MWT compared to alglucosidase alfa. Avalglucosidase alfa probably makes little or no difference to % predicted FVC compared to alglucosidase alfa"
+        },
+        {
+          "src": "S3",
+          "quote": "Still limited evidence based on Avalglucosidase alfa versus alglucosidase alfa studies"
+        },
+        {
+          "src": "S3",
+          "quote": "Fever, chills, erythema, drop of oxygen saturation and others immune and anaphylactic reactions might occur."
+        }
+      ],
+      "name": "Avalglucosidase alfa",
+      "use": "To replace the missing enzyme in the late-onset form",
+      "watch": "Infusion reactions. The evidence for its benefit over the older treatment is still limited.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Cipaglucosidase alfa is another newer enzyme treatment, approved by the European Medicines Agency in 2023 for the late-onset form. It is given together with another medicine called miglustat. In studies, it may improve breathing function compared to the older treatment, but the evidence is limited.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cipaglucosidase received approval by EMA in 2023, also for the treatment of late-onset patients and in the US for ERT experienced patients to be switched from Myozyme to Cipalglucosidase."
+        },
+        {
+          "src": "S3",
+          "quote": "Compared to alglucosidase alfa plus placebo, cipaglucosidase alfa plus miglustat probably improves % predicted FVC compared to alglucosidase alfa plus placebo"
+        },
+        {
+          "src": "S3",
+          "quote": "For the second-generation recombinant enzymes (Avalglucosidase alfa, Cipaglucosidase) the efficacy has been assessed in a limited number of studies."
+        },
+        {
+          "src": "S3",
+          "quote": "Enzyme replacement therapy (ERT) with recombinant human GAA (rhGAA)."
+        }
+      ],
+      "name": "Cipaglucosidase alfa (with miglustat)",
+      "use": "To replace the missing enzyme in the late-onset form",
+      "watch": "The evidence for its benefit is still limited.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Breathing support, such as a machine that helps push air into the lungs (non-invasive ventilation), can be needed, especially at night. This is because the diaphragm, the main breathing muscle, is often weak. A team of breathing specialists should assess the need for this.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Oxygen supplementation and/or non-invasive positive pressure ventilation should be prescribed based on underlying ventilatory abnormalities such as hypoxemia, obstructive sleep apnea, and hypoventilation. Treatment modality and need for mechanical ventilation should be based on careful evaluation of respiratory function by home ventilation experts."
+        },
+        {
+          "src": "S3",
+          "quote": "In Pompe disease the diaphragm is involved leading to lower pulmonary function in supine position than in upright position and patients may need nighttime ventilation."
+        }
+      ],
+      "name": "Non-invasive ventilation",
+      "use": "To help with breathing, especially at night, when the breathing muscles are weak",
+      "watch": "Must be set up and monitored by a specialist team.",
+      "standing": "In use"
+    },
+    {
+      "text": "Physiotherapy and exercise are important to keep muscles as strong as possible and to prevent joints from becoming stiff. This should be planned by an experienced team.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Active muscle strengthening exercises, aerobic exercise therapy and home exercise program are beneficial, depending on patients’ conditions. Passive mobilization and physiotherapy may help prevent joint contractures and deformities. Rehabilitation programs should be defined by an experienced team."
+        }
+      ],
+      "name": "Physiotherapy and exercise",
+      "use": "To maintain muscle strength and prevent joint stiffness",
+      "watch": "Must be tailored to the person's abilities by an experienced team.",
+      "standing": "In use"
+    },
+    {
+      "text": "Gene therapy is being tested in clinical trials. These treatments aim to give the body a working copy of the GAA gene. They are not yet available as a standard treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In vivo and ex-vivo gene therapy approaches are under clinical development."
+        },
+        {
+          "src": "S21",
+          "quote": "This study is being conducted to evaluate the safety and effectiveness of GC301 adeno-associated virus vector expressing codon-optimized human acid alpha-glucosidase (GAA) as potential gene therapy for Pompe disease."
+        }
+      ],
+      "name": "Gene therapy (e.g., GC301)",
+      "use": "To provide a working copy of the GAA gene",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Pompe disease is inherited in an autosomal recessive way. This means a person needs to inherit two faulty copies of the GAA gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pompe disease is inherited in an autosomal recessive manner and is due to biallelic pathogenic variants in the GAA gene."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Having a baby is possible, but pregnancy can make symptoms worse or bring on new ones. It is best managed in a specialist centre. There is a slightly higher chance of stillbirth than in the general population. It is advised to continue enzyme replacement therapy during pregnancy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "While fertility is not affected, pregnancy may worsen symptoms, or cause initial symptoms to arise. Complications with pregnancy, delivery or birth were not higher, except for an increase in the rate of stillbirths (3.8% compared to the national average of 0.2–0.7%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Pregnancy should be carried out in a referral center with the support of a neonatal ward."
+        },
+        {
+          "src": "S3",
+          "quote": "Although the level of evidence available in the literature is not high, it is advisable to continue ERT during pregnancy as there are several reports on safe continuation and delivery of healthy offspring of women on ERT during pregnancy."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Weakness in the legs and hips can make walking difficult. A waddling walk is common. Fatigue is a frequent problem.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "They usually present with proximal (limb girdle) myopathy leading to progressive motor disability (more closely related to disease duration than to the age of the patient), with waddling gait, mostly without cardiac involvement."
+        },
+        {
+          "src": "S1",
+          "quote": "Fatigue: Frequent (79-30%)."
+        }
+      ],
+      "title": "Daily life and movement"
+    },
+    {
+      "text": "Living with a rare and progressive condition can be stressful for the whole family. The uncertainty of waiting for symptoms to appear, for example, can be a psychological burden. Support from patient groups can be helpful.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "LOPD patients are thereby patients in waiting requiring long term follow-up and monitoring which may create uncertainty and a psychological burden for families."
+        },
+        {
+          "src": "S3",
+          "quote": "It is important to inform patients and families about the existence of patients’ associations. This contributes to management of the disease by promoting cooperation, exchange, dialogue and even support between patients, patients’ associations and caregivers."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does a high-protein diet help?",
+      "a": {
+        "text": "One study of 34 people with adult-onset acid maltase deficiency found that following a high-protein, low-carbohydrate diet and exercise plan slowed the decline in muscle function. The authors concluded it could improve the natural history of the disease.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "In an uncontrolled, prospective study, we evaluated whether adherence to high-protein and low-carbohydrate nutrition and exercise therapy (NET) can slow the progressive deterioration of muscle function in this disease."
+          },
+          {
+            "src": "S4",
+            "quote": "Thirty-four patients have been treated with NET for periods of 2-10 years (mean 4.5 +/- 2.5)."
+          },
+          {
+            "src": "S4",
+            "quote": "We conclude that compliance with NET can slow deterioration of muscle function and improve the natural history of adult-onset acid maltase deficiency."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another, smaller study of 5 patients found that a high-protein diet lowered the rate of alanine production in the body, but there were no significant improvements in the clinical measures that were measured.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Leucine and alanine production rate was measured in 5 patients with acid maltase deficiency in the postabsorptive state, following 6 months on a normal diet with placebo and 6 months on an isocaloric high protein diet (16-22% protein)."
+          },
+          {
+            "src": "S5",
+            "quote": "After the high protein diet, alanine production rate and concentration were significantly decreased (p less than 0.05)."
+          },
+          {
+            "src": "S5",
+            "quote": "There were no significant improvements in any of the clinically relevant variables measured in these patients."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Which form of Pompe disease does my child have, and what does that mean for their future?",
+        "What tests do we still need to confirm the diagnosis and understand the genetic changes?",
+        "Who will be on the team looking after us, and how often will we need to come for check-ups?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Which enzyme replacement therapy is right for us, and what are the main risks we should watch for?",
+        "How will we know if the treatment is working, and what happens if it stops working well?",
+        "What can we do at home, like diet and exercise, to support the treatment?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "What signs should we look out for that mean we need to seek help urgently?",
+        "How can we support my child's learning and social life at school?",
+        "What support is available for us as a family, and how can we connect with other families?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The long-term effects of the newer enzyme treatments and gene therapies are not yet fully known, as they have only been used for a short time or are still in trials.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For the second-generation recombinant enzymes (Avalglucosidase alfa, Cipaglucosidase) the efficacy has been assessed in a limited number of studies."
+        },
+        {
+          "src": "S3",
+          "quote": "In vivo and ex-vivo gene therapy approaches are under clinical development."
+        }
+      ]
+    }
+  ]
+}

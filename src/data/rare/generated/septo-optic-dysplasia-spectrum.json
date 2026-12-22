@@ -1,0 +1,710 @@
+{
+  "orpha": "3157",
+  "slug": "septo-optic-dysplasia-spectrum",
+  "name": "Septo-optic dysplasia spectrum",
+  "synonyms": [
+    "De Morsier syndrome",
+    "SOD",
+    "Septo-optic dysplasia"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3157",
+      "url": "https://www.orpha.net/en/disease/detail/3157",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Venkatesan 2025: Prenatally Diagnosed Absent Septum Pellucidum and Septo-Optic Dysplasia: A Narrative Review and Practical Recommendations for Pediatric Neurologists",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2024.12.014",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Suwal 2024: Rare encounter: Adult-onset temporal lobe schizencephaly with septo-optic dysplasia - a case report on comprehensive diagnosis and management",
+      "url": "https://doi.org/10.1016/j.radcr.2024.02.094",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Ganau 2019: Neuro-Ophthalmological Manifestations Of Septo-Optic Dysplasia: Current Perspectives",
+      "url": "https://doi.org/10.2147/eb.s186307",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Sataite 2021: Septo-optic dysplasia",
+      "url": "https://doi.org/10.1016/b978-0-12-820683-6.00005-1",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Mann 2023: Neurodevelopmental impairments in children with septo-optic dysplasia spectrum conditions: a systematic review",
+      "url": "https://doi.org/10.1186/s13229-023-00559-0",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Pasca 2025: Biological pathways leading to septo-optic dysplasia: a review",
+      "url": "https://doi.org/10.1186/s13023-025-03541-6",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Lohmüller 2017: [Optic nerve hypoplasia and septo-optic dysplasia]",
+      "url": "https://doi.org/10.1007/s00347-017-0535-6",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Sepulveda 2023: Role of Fetal Magnetic Resonance Imaging in Differentiating Isolated Septal Agenesis from Septo-Optic Dysplasia: Case Study and Review",
+      "url": "https://doi.org/10.1159/000530468",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Reyes 2024: Septo-optic dysplasia plus: A case report for reviewing and recognizing this condition",
+      "url": "https://doi.org/10.7705/biomedica.7370",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Malhotra 2026: Understanding septo-optic dysplasia: Endocrine implications and ophthalmic consequences",
+      "url": "https://doi.org/10.1016/j.beem.2026.102151",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Webb 2010: Rest-activity disturbances in children with septo-optic dysplasia characterized by actigraphy and 24-hour plasma melatonin profiles",
+      "url": "https://doi.org/10.1210/jc.2010-0027",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Braga 2025: Clinical, laboratory and neuroimaging profile of patient's cohort with septo-optic dysplasia treated at a pediatric university hospital",
+      "url": "https://doi.org/10.1016/j.jped.2024.08.009",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Bellajdel 2026: Pregnancy in a woman with Kallmann-De Morsier syndrome: A case report",
+      "url": "https://doi.org/10.5653/cerm.2024.07528",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "McCarty 2025: Sleep Disturbances in Children With Septo-Optic Dysplasia: A Retrospective Cohort Study",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2025.08.013",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "NCT06760546: A Trial of Setmelanotide in Patients With Congenital Hypothalamic Obesity (Sub-study of NCT05774756)",
+      "url": "https://clinicaltrials.gov/study/NCT06760546",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Septo-optic dysplasia is a rare, inherited or sporadic brain malformation present from birth. It affects the optic nerves, the middle of the brain, and the pituitary gland, causing vision loss and hormone problems.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Septo-optic dysplasia (SOD), also known as de Morsier syndrome, is a rare congenital disorder belonging to the group of mid-line brain malformations."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant, Autosomal recessive, Multigenic/multifactorial, Not applicable."
+      },
+      {
+        "src": "S14",
+        "quote": "Septo-optic dysplasia (SOD) is a heterogeneous neurodevelopmental disorder classically defined by optic nerve hypoplasia, hypothalamo-pituitary dysfunction, and midline brain abnormalities, although the full triad is not consistently present."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The exact cause is unknown in most cases. It is thought to result from a combination of genetic factors and prenatal environmental exposures, possibly including a disruption of blood flow to the developing brain. A small number of cases are linked to specific genes such as HESX1, SOX2, SOX3, and OTX2.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "A combination of genetic predisposition and prenatal exposure to environmental factors leading to disruption is believed to come into play as the etiology of SOD."
+        },
+        {
+          "src": "S9",
+          "quote": "Generally, less than 1% of all cases have been associated with mutations in the few known SOD genes: HESX1 (MIM# 182230) , identified in 1998, and SOX3 , SOX2 , and OTX2 being recognized subsequently, involved in different stages of eyes and midline structures embryonic development."
+        }
+      ]
+    },
+    {
+      "text": "Management is not curative but focuses on treating the symptoms. This includes hormone replacement, ophthalmological care, and neuropsychological support. A tailored multidisciplinary approach is used.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "To date, SOD is not curable; nonetheless, many of its symptoms can be improved through a tailored approach, consisting of hormonal replacement, corrective ophthalmological surgery and neuropsychological support."
+        },
+        {
+          "src": "S7",
+          "quote": "In fact, although SOD is not curable, many aspects of this syndrome can be improved through a tailored multidisciplinary approach consisting in hormonal replacement, corrective ophthalmological surgery, management of epileptic seizures, and active neuropsychological support."
+        }
+      ]
+    },
+    {
+      "text": "Neurodevelopmental impairments are common. A systematic review found that over half of children with SOD spectrum conditions have intellectual disability or developmental delay, and about a third show symptoms of autism spectrum disorder. Clinicians should consider including formal assessments alongside routine care.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Of 14 studies assessing cognitive-developmental outcomes, 175 of 336 (52%) children presented with intellectual disability or developmental delay."
+        },
+        {
+          "src": "S8",
+          "quote": "A diagnosis of ASD or clinical level of symptoms was observed in 65 of 187 (35%) children across five studies."
+        },
+        {
+          "src": "S8",
+          "quote": "Clinicians should therefore consider including formal assessments of ASD symptoms and neurodevelopmental impairments alongside routine care."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 in 10,000"
+    },
+    {
+      "text": "The classic features",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "its classical triad include a) optic nerve hypoplasia (ONH), b) agenesis of septum pellucidum and corpus callosum, and c) hypoplasia of the hypothalamo-pituitary axis."
+        }
+      ],
+      "value": "Three-part triad"
+    },
+    {
+      "text": "Developmental impact",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "175 of 336 (52%) children presented with intellectual disability or developmental delay."
+        }
+      ],
+      "value": "52%"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Generally, less than 1% of all cases have been associated with mutations in the few known SOD genes"
+        }
+      ],
+      "value": "Less than 1%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During early pregnancy, the structures that become the optic nerves, pituitary gland, and middle of the brain begin to form.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Pituitary gland and optic nerves originate around the 4th–7th week of gestation, while the structure of corpus callosum differentiates as a commissural plate within the lamina terminalis during the 4th–5th week of gestation"
+        }
+      ]
+    },
+    {
+      "text": "A problem, possibly a lack of blood flow, disrupts this development.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "One of the most studied theories regarding the etiology of SOD portrays this complex neuro-ophthalmological syndrome as a vascular disruption sequence, resulting from a defect in blood circulation of the uterine-placental unit, the placental-fetal unit and/or the fetus itself."
+        }
+      ]
+    },
+    {
+      "text": "The optic nerves and septum pellucidum do not grow to their full size.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Septo-optic dysplasia is a neurological condition characterized by the underdevelopment of the optic nerve and chiasma, along with the absence or rudimentary formation of the septum pellucidum"
+        }
+      ]
+    },
+    {
+      "text": "This leads to vision problems, hormone deficiencies, and sometimes other brain or body abnormalities.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Clinically, affected children may present with nystagmus, strabismus, visual impairment, neonatal hypoglycaemia, or evolving pituitary hormone deficiencies, and remain at risk of neurodevelopmental morbidity."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth, the condition can sometimes be seen on a routine ultrasound scan.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Evaluation of the cavum septum pellucidum is required in standard second-trimester screening fetal anatomy ultrasound scans."
+        }
+      ],
+      "age": "Prenatal",
+      "title": "Prenatal"
+    },
+    {
+      "text": "In the first weeks of life, a baby may show signs of low blood sugar.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The earliest clinical manifestations usually include neonatal signs of hypoglycemia and hyperbilirubinemia with the evidence of visual impairment of heterogeneous degree."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Neonatal"
+    },
+    {
+      "text": "By the first three months, abnormal eye movements may become noticeable.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "the most frequent clinical finding of abnormal eye movements, which usually can be appreciated by the first three months of life"
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "The optic nerves may be underdeveloped, leading to visual impairment that ranges from mild to blindness. Eye movements can be abnormal, including nystagmus (involuntary eye movements) and strabismus (crossed eyes).",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The symptoms of ONH range from minimal visual dysfunction to significant visual impairment with sensory defect nystagmus and even blindness."
+        },
+        {
+          "src": "S1",
+          "quote": "Strabismus: Frequent (79-30%). Nystagmus: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The pituitary gland and hypothalamus may not work properly, leading to a lack of hormones. This can cause short stature, thyroid problems, and issues with blood sugar or water balance.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The onset of endocrine disorders is highly variable and central hypothyroidism (70%) is considered the most frequent, followed by growth hormone deficiency (55%), adrenal insufficiency (50%) and central diabetes insipidus (30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short stature: Frequent (79-30%)."
+        }
+      ],
+      "part": "Endocrine system",
+      "name": "Endocrine system"
+    },
+    {
+      "text": "The middle of the brain, including the septum pellucidum and corpus callosum, may be missing or underdeveloped. This can be associated with seizures and other brain malformations.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Agenesis of corpus callosum: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Absent septum pellucidum: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Some people have other features, such as a cleft palate, undescended testicles, or problems with hearing and smell.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cryptorchidism: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cleft palate: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anosmia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Other body parts",
+      "name": "Other body parts"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Children with SOD should have regular checks of their hormone levels, as deficiencies can develop over time.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Current evidence supports longitudinal endocrine surveillance, detailed ophthalmic assessment, and multidisciplinary care, including timely hormone replacement and developmental support where indicated."
+        }
+      ],
+      "organ": "Endocrine system",
+      "test": "Hormone blood tests",
+      "who": "Children with SOD",
+      "start": "",
+      "repeat": "Longitudinally"
+    },
+    {
+      "text": "Regular eye examinations are needed to monitor vision and eye movements.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Current evidence supports longitudinal endocrine surveillance, detailed ophthalmic assessment, and multidisciplinary care, including timely hormone replacement and developmental support where indicated."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmic assessment",
+      "who": "Children with SOD",
+      "start": "",
+      "repeat": "Longitudinally"
+    },
+    {
+      "text": "Clinicians should consider including formal assessments of behaviour and development in routine care.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Clinicians should therefore consider including formal assessments of ASD symptoms and neurodevelopmental impairments alongside routine care."
+        }
+      ],
+      "organ": "Neurodevelopment",
+      "test": "Neurodevelopmental and autism assessment",
+      "who": "Children with SOD",
+      "start": "",
+      "repeat": "Alongside routine care"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made when at least two of the three classic features are present: optic nerve hypoplasia, midline brain defects, and pituitary dysfunction.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Diagnosis is clinical and made when there are at least 2 components of the classic triad: Optic nerve hypoplasia (ONH), midline malformation, and pituitary dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "Magnetic resonance imaging (MRI) is the imaging test of choice for diagnosis.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Diagnosis requires two of these criteria and magnetic resonance is the imaging test of choice."
+        }
+      ]
+    },
+    {
+      "text": "The absence of the septum pellucidum triggers further evaluation and referral for subspecialty counseling.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The absence of septum pellucidum triggers further evaluation and referral for subspecialty counseling."
+        }
+      ]
+    },
+    {
+      "text": "It can be missed if only one feature is present, as this is not enough for a diagnosis of SOD.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "If only one element of the triad is documented, it should be referred to as a distinct entity."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Isolated optic nerve hypoplasia can look like SOD but lacks the other two features. It is considered a separate condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "it represents a separate entity from other conditions such as ONH and achiasmia syndromes which share only some of these aspects"
+        }
+      ],
+      "name": "Isolated optic nerve hypoplasia"
+    },
+    {
+      "text": "SOD-plus is a form where there are additional problems with the development of the brain's outer layer (cortex).",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "or SOD plus syndrome which is characterized by additional cortical abnormalities."
+        }
+      ],
+      "name": "SOD-plus"
+    },
+    {
+      "text": "An isolated missing septum pellucidum can be found on a scan but, if the optic nerves and pituitary are normal, it is not SOD and usually has a good outlook.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "When no such anomalies are identified, isolated ASP usually carries a good prognosis."
+        }
+      ],
+      "name": "Isolated absent septum pellucidum"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Hormone replacement therapy is used to improve symptoms of the condition.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "many of its symptoms can be improved through a tailored approach, consisting of hormonal replacement, corrective ophthalmological surgery and neuropsychological support."
+        }
+      ],
+      "name": "Hormone replacement therapy",
+      "use": "Symptoms of septo-optic dysplasia",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Corrective eye surgery can be used to treat some eye problems.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "many of its symptoms can be improved through a tailored approach, consisting of hormonal replacement, corrective ophthalmological surgery and neuropsychological support."
+        }
+      ],
+      "name": "Corrective ophthalmological surgery",
+      "use": "Eye problems",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines to control seizures are used if a person with SOD has epilepsy.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "many aspects of this syndrome can be improved through a tailored multidisciplinary approach consisting in hormonal replacement, corrective ophthalmological surgery, management of epileptic seizures, and active neuropsychological support."
+        }
+      ],
+      "name": "Anti-epileptic drugs",
+      "use": "Seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Neuropsychological support is part of the multidisciplinary approach to improve aspects of the syndrome.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "many aspects of this syndrome can be improved through a tailored multidisciplinary approach consisting in hormonal replacement, corrective ophthalmological surgery, management of epileptic seizures, and active neuropsychological support."
+        }
+      ],
+      "name": "Neuropsychological support",
+      "use": "Symptoms of septo-optic dysplasia",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Setmelanotide is being studied in a trial for people with congenital hypothalamic obesity.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "The goal of this sub-study is to learn how well Setmelanotide works to improve weight reduction, hunger, and quality of life in patients 4 years of age and older with congenital Hypothalamic Obesity (cHO)."
+        }
+      ],
+      "name": "Setmelanotide",
+      "use": "Congenital hypothalamic obesity",
+      "watch": "This is a trial, and the medicine is not yet approved for this use.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Hormonal replacement is part of the tailored approach for this condition, and one child in a review was treated with levothyroxine.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "To date, SOD is not curable; nonetheless, many of its symptoms can be improved through a tailored approach, consisting of hormonal replacement, corrective ophthalmological surgery and neuropsychological support."
+        },
+        {
+          "src": "S8",
+          "quote": "She is treated with hydrocortisone, levothyroxine, and desmopressin acetate, and also received treatment for precocious puberty."
+        }
+      ],
+      "name": "Thyroid hormone replacement",
+      "use": "SOD",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Hormonal replacement is part of the tailored approach for this condition, and one child in a review was treated with hydrocortisone.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "To date, SOD is not curable; nonetheless, many of its symptoms can be improved through a tailored approach, consisting of hormonal replacement, corrective ophthalmological surgery and neuropsychological support."
+        },
+        {
+          "src": "S8",
+          "quote": "She is treated with hydrocortisone, levothyroxine, and desmopressin acetate, and also received treatment for precocious puberty."
+        }
+      ],
+      "name": "Corticosteroid replacement",
+      "use": "Hormonal replacement",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Sex hormone replacement is part of the tailored approach for this condition, and one child in a review received treatment for precocious puberty.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "To date, SOD is not curable; nonetheless, many of its symptoms can be improved through a tailored approach, consisting of hormonal replacement, corrective ophthalmological surgery and neuropsychological support."
+        },
+        {
+          "src": "S8",
+          "quote": "She is treated with hydrocortisone, levothyroxine, and desmopressin acetate, and also received treatment for precocious puberty."
+        }
+      ],
+      "name": "Sex hormone replacement",
+      "use": "Precocious puberty",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Most cases of SOD happen by chance (sporadic) and are not inherited. In rare cases, it can be passed from parent to child in an autosomal recessive pattern, meaning both parents must carry a copy of the changed gene.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The majority of SOD diagnoses seems to be sporadic. Only rare familial cases associated to autosomal recessive inheritance have been described."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "Genetic testing can be considered, especially if there are other unusual features.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The present data suggest that investigation for a genetic etiology should be warranted in individuals with a clinical diagnosis of SOD corresponding to the presence of at least two diagnostic criteria, particularly in the presence of additional syndromic anomalies."
+        }
+      ],
+      "q": "Should we have genetic testing?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Adjustments, such as using ear defenders for sound sensitivity, can help a child cope in clinical settings.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Adjustments have now been put in place so that she attends clinic wearing ear defenders and the clinicians speak in soft tones to help her cope with her auditory sensitivities and minimise distress during clinic visits."
+        }
+      ],
+      "title": "School and daily life"
+    },
+    {
+      "text": "Sleep problems are common and can include fragmented sleep and obstructive sleep apnea. Regular screening for sleep issues is recommended.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Patients with SOD frequently have sleep disturbance and are at risk for fragmented sleep and obstructive sleep apnea. These patients may benefit from regular screening of sleep problems and evaluation by sleep medicine specialists."
+        }
+      ],
+      "title": "Sleep"
+    },
+    {
+      "text": "In one report, a woman with Kallmann-De Morsier syndrome had a pregnancy achieved through insemination, which progressed to term. This comes from a single case report.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "We report the case of ovarian stimulation in a woman with Kallmann-De Morsier syndrome, resulting in a pregnancy achieved through insemination, which progressed to term."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the main cause of SOD?",
+      "a": {
+        "text": "One theory is that it is caused by a problem with blood flow to the developing brain.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "One of the most studied theories regarding the etiology of SOD portrays this complex neuro-ophthalmological syndrome as a vascular disruption sequence, resulting from a defect in blood circulation of the uterine-placental unit, the placental-fetal unit and/or the fetus itself."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another view is that it cannot be explained by a single event, but is related to alterations at different stages of neurodevelopment.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "Concurrent alterations in brain structures with different timing in development of SOD corroborates the hypothesis that the cause for this syndrome is related to an alteration in different stages of neurodevelopment and cannot be explained by one isolated event, whether vascular or not."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Which of the three classic features does my child have?",
+        "What tests do we need to check for hormone problems?",
+        "Who will be on the team looking after my child?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "What kind of support is available for my child's vision and learning?",
+        "What should we do if my child has trouble sleeping?",
+        "How often will we need to see the endocrinologist?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "Is there a chance my other children could be affected?",
+        "What are the long-term effects of hormone treatment?",
+        "How can we get a formal assessment for any behavioural or developmental concerns?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of SOD is not known in most cases.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The precise etiology of septo-optic dysplasia (SOD) remains elusive"
+        }
+      ]
+    },
+    {
+      "text": "We do not yet fully understand how common these autistic-like behaviours are in children with SOD, or what they look like.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Autistic-like behaviours have been reported; however, their nature and prevalence remain to be fully understood."
+        }
+      ]
+    },
+    {
+      "text": "The reason for sleep problems in SOD is not clear.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "the pathophysiological basis underlying sleep disorders in SOD remains largely unknown."
+        }
+      ]
+    }
+  ]
+}

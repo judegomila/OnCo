@@ -1,0 +1,457 @@
+{
+  "orpha": "41751",
+  "slug": "bietti-crystalline-dystrophy",
+  "name": "Bietti crystalline dystrophy",
+  "synonyms": [
+    "BCD",
+    "Bietti crystalline corneoretinal dystrophy",
+    "Bietti crystalline retinopathy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:41751",
+      "url": "https://www.orpha.net/en/disease/detail/41751",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Saatci 2023: Diagnostic and Management Strategies of Bietti Crystalline Dystrophy: Current Perspectives",
+      "url": "https://doi.org/10.2147/opth.s388292",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ng 2016: Genetics of Bietti Crystalline Dystrophy",
+      "url": "https://doi.org/10.1097/apo.0000000000000209",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Tsang 2018: Inborn Errors of Metabolism: Bietti Crystalline Dystrophy",
+      "url": "https://doi.org/10.1007/978-3-319-95046-4_40",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Zhao 2025: Bietti crystalline corneoretinal dystrophy: Advances in understanding and gene therapeutic approaches",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41306488/",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Wang 2024: Gene replacement therapy in Bietti crystalline corneoretinal dystrophy: an open-label, single-arm, exploratory trial",
+      "url": "https://doi.org/10.1038/s41392-024-01806-3",
+      "kind": "study"
+    },
+    "S10": {
+      "label": "Chen 2025: Safety and Vision Outcomes Following Gene Therapy for Bietti Crystalline Dystrophy: A Nonrandomized Clinical Trial",
+      "url": "https://doi.org/10.1001/jamaophthalmol.2024.5619",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Bietti crystalline dystrophy is a rare inherited eye condition that causes crystals to build up in the retina, leading to progressive vision loss. It is caused by changes in the CYP4V2 gene and is inherited in an autosomal recessive pattern.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Bietti crystalline dystrophy (BCD) is a rare, genetically determined chorioretinal dystrophy presenting with intraretinal crystalline deposits and varying degrees of progressive chorioretinal atrophy commencing at the posterior pole."
+      },
+      {
+        "src": "S2",
+        "quote": "BCD is an autosomal recessive disease associated with mutations in the CYP4V2 gene."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Bietti crystalline dystrophy is a progressive chorioretinal dystrophy. It is characterised by sparkling crystals in the cornea and retina. The retinal pigment epithelium and choriocapillaris gradually waste away. The disease is caused by two faulty copies of the CYP4V2 gene. This gene makes a fatty acid hydroxylase that helps with lipid metabolism. When lipid metabolism is defective, cholesterol or cholesterol esters build up in the retina and cornea.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bietti crystalline dystrophy (BCD) is a rare, genetically determined chorioretinal dystrophy characterized by sparkling crystals in the cornea and retina with progressive chorioretinal atrophy mainly commencing at the posterior pole."
+        },
+        {
+          "src": "S2",
+          "quote": "CYP4V2 is involved in converting fatty acid precursors into n-3 polyunsaturated fatty acids and has a preferential activity for hydroxylating the terminal carbon of saturated, medium-chain fatty acids to produce dicarboxylic fatty acids, which are then processed by mitochondrial β-oxidation."
+        },
+        {
+          "src": "S2",
+          "quote": "Defect in lipid metabolism causes deficient lipid binding, elongation, or desaturation and leads to the accumulation of cholesterol or cholesterol esters in the retina, cornea, conjunctiva, fibroblasts, and lymphocytes."
+        },
+        {
+          "src": "S2",
+          "quote": "BCD is an autosomal recessive disease associated with mutations in the CYP4V2 gene."
+        }
+      ]
+    },
+    {
+      "text": "Visual impairment commonly begins between the second and third decades of life. By the fifth or sixth decade, vision loss can become severe enough to cause legal blindness. The disease can be subclassified into early, intermediate, and advanced stages.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Visual impairment commonly occurs between the second and third decades of life."
+        },
+        {
+          "src": "S2",
+          "quote": "By the fifth or sixth decade of life, vision loss can become so severe that the patient may potentially become legally blind."
+        },
+        {
+          "src": "S2",
+          "quote": "Disease can be subclassified by Yuzawa et al as early, intermediate and advanced disease and later with some minor modifications by Mataftsi et al in the context of clinical features."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on multimodal imaging and genetic testing. In advanced stages, widespread fundus atrophy can make it hard to tell BCD apart from other retinal conditions, such as retinitis pigmentosa. This makes genetic testing essential for an accurate diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Multitudes of multimodal imaging modalities can be utilized to demonstrate the clinical features, course, and complications of the disease."
+        },
+        {
+          "src": "S7",
+          "quote": "In advanced stages of BCD, widespread fundus atrophy can make it challenging to differentiate BCD from other serious retinal conditions such as retinitis pigmentosa and choroidopathy. Therefore, genetic testing for double allele mutations becomes essential for accurate diagnosis of patients and their family members, particularly when assessing genetic risks for offspring."
+        }
+      ]
+    },
+    {
+      "text": "Complications of BCD include macular neovascularization, cystoid macular edema, and macular holes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Macular neovascularization (MNV) can complicate the clinical course in almost all of the chorioretinal dystrophies as it may be seen with any pathological process disturbing the RPE and Bruch’s membrane."
+        },
+        {
+          "src": "S2",
+          "quote": "Cystoid macular edema (CME) is another rare complication of BCD and can be one of the main causes of central visual deterioration."
+        },
+        {
+          "src": "S2",
+          "quote": "Macular hole is a rare clinical feature of BCD but its pathogenesis is still somewhat undetermined."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Causative gene",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: CYP4V2."
+        }
+      ],
+      "value": "CYP4V2"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult."
+        }
+      ],
+      "value": "Adolescent to Adult"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Bietti crystalline dystrophy (BCD) has been estimated to occur in 1 in 67,000 people; it is more common in people of East Asian descent."
+        }
+      ],
+      "value": "1 in 67,000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Mutations in the CYP4V2 gene lead to defective lipid metabolism.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "BCD is an autosomal recessive disease associated with mutations in the CYP4V2 gene."
+        },
+        {
+          "src": "S2",
+          "quote": "The disorder is characterized by the reduced conversion of the fatty acid precursors into n-3-polyunsaturated fatty acids."
+        }
+      ]
+    },
+    {
+      "text": "This defect causes accumulation of cholesterol or cholesterol esters in the retina and cornea.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Defect in lipid metabolism causes deficient lipid binding, elongation, or desaturation and leads to the accumulation of cholesterol or cholesterol esters in the retina, cornea, conjunctiva, fibroblasts, and lymphocytes."
+        }
+      ]
+    },
+    {
+      "text": "Progressive atrophy of the retinal pigment epithelium and choriocapillaris begins at the posterior pole and extends to the peripheral retina.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "During the disease course, RPE atrophy and loss of choriocapillaris occur first at the posterior pole and then extend to the peripheral retina as well."
+        }
+      ]
+    },
+    {
+      "text": "Tests of the eye's electrical activity show that the light-sensing cells in the eyes of people with BCD get worse over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Electroretinographic assessments have revealed progressive dysfunction of rod and cone photoreceptors in patients with BCD."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Visual impairment commonly begins in the second or third decade of life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Visual impairment commonly occurs between the second and third decades of life."
+        }
+      ],
+      "age": "Adolescence to early adulthood",
+      "title": "Early symptoms"
+    },
+    {
+      "text": "Marked central vision impairment, night blindness, and constriction of visual fields can be noted in conjunction with disease progression between the second and fourth decades of life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Marked central vision impairment, nyctalopia, and constriction of visual fields can be noted in conjunction with the disease progression between the 2nd and 4th decades of life."
+        }
+      ],
+      "age": "Adolescence to early adulthood",
+      "title": "Progression"
+    }
+  ],
+  "body": [
+    {
+      "text": "Crystalline deposits in the retina and cornea, progressive atrophy of the retinal pigment epithelium and choriocapillaris.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bietti crystalline dystrophy (BCD) is a rare, genetically determined chorioretinal dystrophy characterized by sparkling crystals in the cornea and retina with progressive chorioretinal atrophy mainly commencing at the posterior pole."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eye"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Clinical examination reveals crystalline deposits in the cornea, which can be detected by slit-lamp biomicroscopy or specular microscopy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These corneal crystal deposits can be detected by slit-lamp biomicroscopy or specular microscopy in one-third to one-half of patients with BCD and corneal involvement seems to be more frequent in northern European descent patients."
+        }
+      ]
+    },
+    {
+      "text": "Multimodal imaging including optical coherence tomography and optical coherence tomography angiography helps characterize the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recent genetic developments and utilization of newer diagnostic techniques including optical coherence tomography (OCT) and optical coherence tomography angiography (OCTA) have added important new information to our current understanding of BCD."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing for double allele mutations is essential for accurate diagnosis, especially in advanced stages where the disease can be mistaken for other retinal conditions.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In advanced stages of BCD, widespread fundus atrophy can make it challenging to differentiate BCD from other serious retinal conditions such as retinitis pigmentosa and choroidopathy. Therefore, genetic testing for double allele mutations becomes essential for accurate diagnosis of patients and their family members, particularly when assessing genetic risks for offspring."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "In advanced stages, BCD can be hard to tell apart from retinitis pigmentosa because of widespread fundus atrophy.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In advanced stages of BCD, widespread fundus atrophy can make it challenging to differentiate BCD from other serious retinal conditions such as retinitis pigmentosa and choroidopathy."
+        }
+      ],
+      "name": "Retinitis pigmentosa"
+    },
+    {
+      "text": "BCD can also be mistaken for choroidopathy in advanced stages.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In advanced stages of BCD, widespread fundus atrophy can make it challenging to differentiate BCD from other serious retinal conditions such as retinitis pigmentosa and choroidopathy."
+        }
+      ],
+      "name": "Choroidopathy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Gene therapy with ZVS101e is being studied in clinical trials. In a first-in-human trial, 77.8% of treated eyes showed improvement in visual acuity at 180 days, with a mean increase of 9.0 letters. The treatment showed a favourable safety profile with no serious adverse events.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Compared with that measured at baseline, 77.8% of the treated eyes showed improvement in best-corrected visual acuity (BCVA) on day 180, with a mean ± standard deviation increase of 9.0 ± 10.8 letters in the 9 eyes analyzed (p = 0.021)."
+        },
+        {
+          "src": "S8",
+          "quote": "Overall, 73 treatment-emergent adverse events were reported, with the majority (98.6%) being of mild or moderate intensity and considered to be procedure- or corticosteroid-related; no treatment-related serious adverse events or local/systemic immune toxicities were observed."
+        },
+        {
+          "src": "S8",
+          "quote": "We conclude that the favorable safety profile and visual improvements identified in this trial encourage the continued development of rAAV2/8-hCYP4V2 (named ZVS101e)."
+        }
+      ],
+      "name": "ZVS101e",
+      "use": "Gene therapy for BCD",
+      "watch": "Mild to moderate adverse events",
+      "standing": "In trials"
+    },
+    {
+      "text": "Gene therapy is being tested in clinical trials for BCD. In a nonrandomized trial, the treated eye improved by an average of 13.9 letters at 12 months, compared with 6.3 letters in the untreated eye. No serious side effects linked to the treatment were seen.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "At 12 months, the study eye improved by a mean (SD) letter score of 13.9 (13.1) compared with 6.3 (7.4) in the nonstudy eye."
+        },
+        {
+          "src": "S10",
+          "quote": "No severe adverse events related to the treatment were observed."
+        },
+        {
+          "src": "S10",
+          "quote": "This open-label, dose-escalation nonrandomized clinical trial was conducted from February 2023 to May 2024 at 2 study sites in China."
+        }
+      ],
+      "name": "NGGT001",
+      "use": "Gene therapy for BCD",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Injections of anti-VEGF drugs into the eye are used to treat new blood vessel growth in the macula, a complication of BCD. This treatment has been reported to help the new blood vessels shrink and improve reduced vision.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Thus, intravitreal anti-VEGF injection is the generally recommended treatment in eyes with active MNV and BCD nowadays."
+        },
+        {
+          "src": "S2",
+          "quote": "Overall, anti-vascular endothelial growth factor therapy has been reported to be effective for CNV regression and the improvement of decreased vision."
+        }
+      ],
+      "name": "Anti-VEGF injections",
+      "use": "Treatment of macular neovascularization",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Carbonic anhydrase inhibitors may be beneficial for treating cystoid macular edema. Case reports suggest that patients with diffuse retinal pigment epithelial disease respond better to these inhibitors than those with retinal vascular disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The treatment of CME in association with BCD is still uncertain but systemic and topical carbonic anhydrase enzyme inhibitors could be beneficial in CME according to some case reports."
+        },
+        {
+          "src": "S2",
+          "quote": "Patients with diffuse RPE disease respond better to carbonic anhydrase inhibitors than those with retinal vascular disease, such as diabetes or vascular occlusion."
+        }
+      ],
+      "name": "Carbonic anhydrase inhibitors",
+      "use": "Treatment of cystoid macular edema",
+      "watch": "Effectiveness is uncertain and based on case reports",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Bietti crystalline dystrophy is inherited in an autosomal recessive pattern. This means a person must inherit two copies of the mutated CYP4V2 gene, one from each parent, to develop the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: CYP4V2."
+        }
+      ],
+      "q": "Inheritance pattern"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis of Bietti crystalline dystrophy?",
+        "How often should I have eye exams to monitor the progression of the disease?",
+        "What are the signs of complications I should watch for?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Are there any clinical trials for gene therapy that my family member might be eligible for?",
+        "What are the potential risks and benefits of the available treatments?",
+        "How will we know if a treatment is working?"
+      ]
+    },
+    {
+      "when": "Family planning",
+      "qs": [
+        "What is the chance of passing this condition to our children?",
+        "Should our other family members be tested for the CYP4V2 mutation?",
+        "What genetic counseling options are available for us?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The origin and biochemical composition of the crystalline deposits in BCD are still unclear.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The origin and biochemical composition of the crystals are still unclear."
+        }
+      ]
+    },
+    {
+      "text": "A genotype-phenotype correlation has not been established yet. However, there are efforts to correlate clinical and imaging findings with the genotype.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Over 100 mutations have been defined in the CYP4V2 gene thus far, however, a genotype–phenotype correlation has not been established yet, although there are some efforts to correlate the clinical and/or imaging findings with the genotype."
+        }
+      ]
+    },
+    {
+      "text": "The treatment of cystoid macular edema in association with BCD is still uncertain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The treatment of CME in association with BCD is still uncertain but systemic and topical carbonic anhydrase enzyme inhibitors could be beneficial in CME according to some case reports."
+        }
+      ]
+    }
+  ]
+}

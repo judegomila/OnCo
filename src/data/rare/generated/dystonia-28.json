@@ -1,0 +1,492 @@
+{
+  "orpha": "589618",
+  "slug": "dystonia-28",
+  "name": "Dystonia 28",
+  "synonyms": [
+    "DYT28",
+    "KMT2B-related dystonia"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:589618",
+      "url": "https://www.orpha.net/en/disease/detail/589618",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Zech 2019: Update on KMT2B-Related Dystonia",
+      "url": "https://doi.org/10.1007/s11910-019-1007-y",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Mahale 2026: Clinical, imaging and genetic profile of KMT2B-related dystonia: a review of published cases",
+      "url": "https://doi.org/10.1007/s00702-026-03153-9",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Dhar 2023: KMT2B-Related Dystonia in Indian Patients With Literature Review and Emphasis on Asian Cohort",
+      "url": "https://doi.org/10.14802/jmd.23035",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Dystonia 28 is a genetic movement disorder linked to changes in the KMT2B gene. It usually starts in childhood with twisting movements in the limbs that can spread to the whole body.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Dystonia 28. ORPHA:589618. Also called: DYT28; KMT2B-related dystonia."
+      },
+      {
+        "src": "S2",
+        "quote": "DYT-KMT2B is characterized phenotypically by limb-onset childhood dystonia that tends to spread progressively, resulting in generalized dystonia with cranio-cervical involvement."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Dystonia 28, also known as KMT2B-related dystonia, is a monogenic movement disorder caused by variants in the KMT2B gene. It is inherited in an autosomal dominant pattern, though most cases arise from new, de novo mutations. The condition typically presents in childhood with limb-onset dystonia that progressively spreads to become generalized, often involving the head and neck.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S2",
+          "quote": "Most mutations are de novo and expected to mediate epigenetic dysregulation by inducing KMT2B haploinsufficiency."
+        },
+        {
+          "src": "S2",
+          "quote": "DYT-KMT2B is characterized phenotypically by limb-onset childhood dystonia that tends to spread progressively, resulting in generalized dystonia with cranio-cervical involvement."
+        }
+      ]
+    },
+    {
+      "text": "Clinical features vary but frequently include intellectual disability, speech and swallowing difficulties, short stature, and microcephaly. Brain imaging often shows a specific finding of low signal in the globus pallidus on susceptibility-weighted MRI. Some patients also have endocrine problems such as hypothyroidism or early puberty.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysarthria: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysphagia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short stature: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Globus pallidus hypointensity on susceptibility-weighted imaging: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypothyroidism: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Precocious puberty: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing shows two main types of changes: protein-truncating variants and missense variants. Protein-truncating changes are linked to more severe features, including facial differences, microcephaly, and endocrine problems. Missense changes tend to appear later and are more often associated with psychiatric symptoms. There are also differences between Asian and European/American groups, with the latter showing more segmental dystonia, intellectual disability, and psychiatric issues.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Protein-truncating variants were associated with more severe phenotypes, including cervical/laryngeal dystonia, dysmorphism, microcephaly, endocrinopathies, and wheelchair dependence, whereas missense variants showed later onset and more frequent psychiatric features."
+        },
+        {
+          "src": "S3",
+          "quote": "The European/American cohort had higher rates of segmental dystonia, intellectual disability, psychiatric manifestations, status dystonicus and and pallidal hypointensity."
+        }
+      ]
+    },
+    {
+      "text": "Deep brain stimulation has a sustained response in 93% (27/29) of patients, including restoration of independent ambulation. Childhood-onset dystonia presentations should prompt a search for KMT2B mutations to enable specific counseling and treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sustained response to deep brain stimulation (DBS), including restoration of independent ambulation, is seen in 93% (27/29) of patients."
+        },
+        {
+          "src": "S2",
+          "quote": "Childhood-onset dystonia presentations should prompt a search for KMT2B mutations, preferentially via next-generation-sequencing and genomic-array technologies, to enable specific counseling and treatment."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most people with this condition have twisting movements that affect the whole body.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Generalized dystonia: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "A specific brain scan finding is seen in most people with this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Globus pallidus hypointensity on susceptibility-weighted imaging: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Most cases are caused by a new change in the gene, not passed down from a parent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most mutations are de novo and expected to mediate epigenetic dysregulation by inducing KMT2B haploinsufficiency."
+        }
+      ],
+      "value": "Mostly new"
+    },
+    {
+      "text": "Deep brain stimulation helped most people in one study group.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sustained response to deep brain stimulation (DBS), including restoration of independent ambulation, is seen in 93% (27/29) of patients."
+        }
+      ],
+      "value": "93% response"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This leads to twisting or stiff movements, usually starting in the limbs in childhood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "DYT-KMT2B is characterized phenotypically by limb-onset childhood dystonia that tends to spread progressively, resulting in generalized dystonia with cranio-cervical involvement."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the movements often spread to the arms, trunk, head, and neck.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "DYT-KMT2B is characterized phenotypically by limb-onset childhood dystonia that tends to spread progressively, resulting in generalized dystonia with cranio-cervical involvement."
+        }
+      ]
+    },
+    {
+      "text": "Some people also develop delays in thinking, speech, or swallowing, and changes in the brain visible on scans.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Neurodevelopmental delay: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Globus pallidus hypointensity on susceptibility-weighted imaging: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy and early childhood: Movements usually start in the legs, often around age four.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The seven identified patients with KMT2B-related dystonia had a median age at onset of four years."
+        },
+        {
+          "src": "S4",
+          "quote": "The majority experienced onset in the lower limbs (n = 5, 71.4%), with generalization at a median duration of 2 years."
+        }
+      ],
+      "age": "Infancy and early childhood",
+      "title": "Onset"
+    },
+    {
+      "text": "Childhood: The twisting movements often spread to the whole body within a couple of years.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The majority experienced onset in the lower limbs (n = 5, 71.4%), with generalization at a median duration of 2 years."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Spread"
+    }
+  ],
+  "body": [
+    {
+      "text": "Twisting or stiff movements in the legs are frequent, while those in the arms are occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Leg dystonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arm dystonia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Legs and arms",
+      "name": "Limbs"
+    },
+    {
+      "text": "Twisting of the neck (torticollis) is frequent, and some people have jaw or face movements.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Torticollis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Oromandibular dystonia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Head and neck",
+      "name": "Head and neck"
+    },
+    {
+      "text": "Difficulty speaking clearly and swallowing are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dysarthria: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysphagia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Speech and swallowing",
+      "name": "Speech and swallowing"
+    },
+    {
+      "text": "Scans often show a specific area of low signal in the globus pallidus.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Globus pallidus hypointensity on susceptibility-weighted imaging: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Short stature and a smaller-than-average head size are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Frequent (79-30%)."
+        }
+      ],
+      "part": "Body size",
+      "name": "Body size"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A brain scan showing low signal in the globus pallidus on susceptibility-weighted imaging is a very frequent finding in this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Globus pallidus hypointensity on susceptibility-weighted imaging: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing, especially next-generation sequencing, is the preferred way to search for changes in the KMT2B gene in children with early-onset dystonia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Childhood-onset dystonia presentations should prompt a search for KMT2B mutations, preferentially via next-generation-sequencing and genomic-array technologies, to enable specific counseling and treatment."
+        }
+      ]
+    },
+    {
+      "text": "Some people are first thought to have idiopathic dystonia, which means the cause is unknown, before genetic testing finds the KMT2B change.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Mutations in the KMT2B gene have been identified in patients previously diagnosed with idiopathic dystonia."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for idiopathic dystonia, where no cause is found. Genetic testing tells them apart by finding the KMT2B change.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Mutations in the KMT2B gene have been identified in patients previously diagnosed with idiopathic dystonia."
+        }
+      ],
+      "name": "Idiopathic dystonia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "In a group of 29 people, 93% had a lasting response to deep brain stimulation, and many could walk on their own again.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sustained response to deep brain stimulation (DBS), including restoration of independent ambulation, is seen in 93% (27/29) of patients."
+        }
+      ],
+      "name": "Deep brain stimulation",
+      "use": "To treat dystonia",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is inherited in an autosomal dominant way, but most cases are new changes that were not passed down from a parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S2",
+          "quote": "Most mutations are de novo and expected to mediate epigenetic dysregulation by inducing KMT2B haploinsufficiency."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some people have intellectual disability, which is frequent. Others may have anxiety, low mood, or attention problems, which are occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Depression: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anxiety: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Attention deficit hyperactivity disorder: Occasional (29-5%)."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Do Asian and European/American groups have the same features?",
+      "a": {
+        "text": "One review found that Asian groups had more generalized dystonia, while European/American groups had more segmental dystonia, intellectual disability, and psychiatric issues.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Asian cohort patients had male predominance and a higher frequency of generalized dystonia, whereas the European/American cohort had female predominance, more segmental dystonia, higher rates of intellectual disability, psychiatric manifestations, status dystonicus, and pallidal hypointensity."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another study of an Indian group found lower rates of facial differences, microcephaly, intellectual disability, and brain scan changes compared to the largest published group.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Compared to the largest cohort of patients with KMT2B-related disorders, the Asian cohort, comprising 42 patients, had a lower prevalence of female patients, facial dysmorphism, microcephaly, intellectual disability, and MRI abnormalities."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Do different types of gene changes cause different symptoms?",
+      "a": {
+        "text": "One review found that protein-truncating changes were linked to more severe features like facial differences and endocrine problems, while missense changes appeared later and had more psychiatric symptoms.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Protein-truncating variants were associated with more severe phenotypes, including cervical/laryngeal dystonia, dysmorphism, microcephaly, endocrinopathies, and wheelchair dependence, whereas missense variants showed later onset and more frequent psychiatric features."
+          }
+        ]
+      },
+      "b": {
+        "text": "A study of Indian patients found that microcephaly and short stature were more common in people with missense changes, while facial differences were more common in those with truncating changes.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "While microcephaly and short stature were more common in patients with missense mutations, facial dysmorphism was more common in patients with truncating variants."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What does the brain scan finding mean for my child?",
+        "Which genetic test is best to confirm the diagnosis?",
+        "Could this have been missed earlier?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Is deep brain stimulation a good option for my child?",
+        "What are the main risks of the surgery?",
+        "How long does the improvement usually last?"
+      ]
+    },
+    {
+      "when": "About family",
+      "qs": [
+        "What is the chance of my other children having this?",
+        "Should my partner have genetic testing?",
+        "What support is available for the family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully known how the gene changes in different parts of the world lead to different symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The geographical influence on genotype-phenotype correlations remain incompletely characterized."
+        }
+      ]
+    },
+    {
+      "text": "More large studies are needed to confirm that the KMT2B gene change can predict how well deep brain stimulation will work.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Prospective multicenter studies are desirable to establish KMT2B mutational status as a DBS outcome predictor."
+        }
+      ]
+    }
+  ]
+}

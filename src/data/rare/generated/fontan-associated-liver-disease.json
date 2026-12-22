@@ -1,0 +1,1221 @@
+{
+  "orpha": "699068",
+  "slug": "fontan-associated-liver-disease",
+  "name": "Fontan-associated liver disease",
+  "synonyms": [
+    "FALD"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:699068",
+      "url": "https://www.orpha.net/en/disease/detail/699068",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Emamaullee 2020: Fontan-Associated Liver Disease: Screening, Management, and Transplant Considerations",
+      "url": "https://doi.org/10.1161/circulationaha.120.045597",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "de 2023: Fontan-associated liver disease: Diagnosis, surveillance, and management",
+      "url": "https://doi.org/10.3389/fped.2023.1100514",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Tsuchihashi 2024: Fontan-associated liver disease: the importance of multidisciplinary teamwork in its management",
+      "url": "https://doi.org/10.3389/fmed.2024.1354857",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Jarasvaraparn 2026: Long-Term Care in Fontan Circulation: Surveillance and Management of Fontan-Associated Liver Disease and Protein-Losing Enteropathy",
+      "url": "https://doi.org/10.1007/s11886-026-02378-0",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Perucca 2021: Radiologic follow-up in Fontan-associated liver disease in Europe: European Society of Paediatric Radiology survey demonstrates the need for a consensus protocol",
+      "url": "https://doi.org/10.1007/s00247-021-05172-y",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Kanto 2026: Consensus Statements on the Clinical Practice for Patients With Fontan-Associated Liver Disease",
+      "url": "https://doi.org/10.1253/circj.cj-26-0698",
+      "kind": "guideline"
+    },
+    "S16": {
+      "label": "Seol 2024: Clinical predictors and noninvasive imaging in Fontan-associated liver disease: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1097/hc9.0000000000000580",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Munsterman 2019: The clinical spectrum of Fontan-associated liver disease: results from a prospective multimodality screening cohort",
+      "url": "https://doi.org/10.1093/eurheartj/ehy620",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Armstrong 2025: Non-invasive fibrosis tools lack clinical utility for identifying advanced fibrosis in Fontan-associated liver disease: a retrospective cohort study",
+      "url": "https://doi.org/10.1136/bmjgast-2024-001733",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Fontan-associated liver disease is a liver condition that develops in people who have had the Fontan operation, a heart surgery for single-ventricle congenital heart disease. It is caused by the high venous pressure and low blood flow of the Fontan circulation, which congests the liver and leads to scarring (fibrosis), and sometimes cirrhosis or liver cancer.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "The Fontan operation is a lifesaving procedure for patients with functional single-ventricle congenital heart disease, where hypoplastic left heart syndrome is the most frequent anomaly. Hemodynamic changes following Fontan circulation creation are now increasingly recognized to cause multiorgan affection, where the development of a chronic liver disease, Fontan-associated liver disease (FALD), is one of the most important morbidities."
+      },
+      {
+        "src": "S3",
+        "quote": "FALD is a distinctive type of congestive hepatopathy, and its pathogenesis is thought to be a multifactorial process driven by increased nonpulsatile central venous pressure and decreased cardiac output, both of which are inherent in the Fontan circulation."
+      },
+      {
+        "src": "S3",
+        "quote": "In the advanced stage of liver injury, complications of portal hypertension often occur, and there is a risk of developing secondary liver cancer, reported at young age."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adolescent, Adult, Childhood. Inheritance: Not applicable."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Fontan-associated liver disease (FALD) is a chronic liver condition that develops in people who have undergone the Fontan procedure, a surgical palliation for single-ventricle congenital heart disease. The Fontan circulation is characterised by chronically elevated central venous pressure and reduced cardiac output, which together cause persistent hepatic congestion. This congestion leads to sinusoidal dilatation, fibrosis, and in some cases cirrhosis. The condition is now recognised as nearly universal in Fontan patients, with fibrosis detectable in virtually all by adolescence, though the degree of progression varies widely between individuals.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The main features of the Fontan circulation are increased central venous pressure (CVP), low cardiac output, and lymphatic overflow with obstruction."
+        },
+        {
+          "src": "S2",
+          "quote": "Surveillance biopsies have demonstrated that virtually 100% of these patients develop clinically silent fibrosis by adolescence."
+        },
+        {
+          "src": "S3",
+          "quote": "Virtually, all patients with a Fontan circulation develop liver congestion, resulting in fibrosis and cirrhosis, and most patients experience childhood onset."
+        },
+        {
+          "src": "S6",
+          "quote": "The histologic alterations in FALD are characterized by fibrosis, mainly in the central venous and sinusoidal regions, and dilatation of the sinusoids, reflective of hepatic congestion."
+        }
+      ]
+    },
+    {
+      "text": "The causes of FALD are multiple and not fully understood. High central venous pressure is passed to the liver veins and sinusoids, reducing the pressure difference between portal and hepatic veins and impairing portal inflow. Reduced heart output further reduces blood flow to the gut. Sinusoidal congestion and mechanical stretch activate liver sinusoidal endothelial cells and hepatic stellate cells, which produce extracellular matrix components including collagen, starting scarring. Other factors include small clots in the liver, lymphatic congestion, neurohormonal activation, and chronic low-grade inflammation. Scarring may begin before the Fontan operation is finished, with pre-Fontan insults contributing to early liver damage.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "This elevated CVP inherent within the Fontan circulation is directly transmitted to the hepatic veins and sinusoids, reducing the portal–hepatic venous gradient and impairing portal inflow. Reduced cardiac output further compromises splanchnic perfusion, increasing reliance on hepatic arterial flow."
+        },
+        {
+          "src": "S7",
+          "quote": "Sinusoidal congestion and mechanical stretch activate liver sinusoidal endothelial cells (LSECs) and hepatic stellate cells (HSCs). HSCs respond to mechanical stress by producing fibronectin and extracellular matrix components, initiating fibrosis."
+        },
+        {
+          "src": "S7",
+          "quote": "A prothrombotic environment with intrahepatic microthrombi also contributes to fibrogenesis."
+        },
+        {
+          "src": "S7",
+          "quote": "Lymphatic congestion leads to hepatic edema and fibrosis, with increased hepatic lymphangiogenesis similar to cirrhosis."
+        },
+        {
+          "src": "S7",
+          "quote": "Fontan patients demonstrate neurohormonal activation, including elevated renin–angiotensin–aldosterone levels, which promote collagen synthesis and fibrosis."
+        },
+        {
+          "src": "S7",
+          "quote": "Although mechanical congestion predominates, chronic low-grade inflammation appears contributory."
+        },
+        {
+          "src": "S3",
+          "quote": "there are indications that in utero pre-Fontan insults may have implications for fibrosis development and that FALD may start early, in childhood, with the development of subclinical fibrosis and cirrhosis into adolescence, which progresses to end-stage liver disease."
+        }
+      ]
+    },
+    {
+      "text": "FALD is often subclinical for years, making early surveillance essential. Symptoms vary by stage: early disease may present only with hepatomegaly due to congestion, while advanced disease can manifest with ascites, jaundice, variceal bleeding, and hepatic encephalopathy. Laboratory findings are characteristically only slightly affected by liver congestion, with mild increases in gamma-glutamyl transferase, aminotransferases, and alkaline phosphatase being common. Serum albumin may be decreased. The presence of ascites in the Fontan circulation can make it difficult to distinguish between cardiac and hepatic dysfunction; brain natriuretic peptide can help differentiate the two. Portal hypertension is an important feature that contributes to adverse outcomes and may influence the decision for liver transplantation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "FALD most often exhibits subclinical development during the early phases. This demonstrates the need for disease detection screening. Clinical and laboratory findings vary according to the disease stage, and in many pediatric patients, they may be subtle, resulting only in hepatomegaly due to congestion."
+        },
+        {
+          "src": "S3",
+          "quote": "In late-stage and decompensated liver disease, ascites, jaundice, variceal bleeding, and hepatic encephalopathy may play a role and suggest the presence of PHTN, which is associated with adverse outcomes in the population with a Fontan circulation."
+        },
+        {
+          "src": "S3",
+          "quote": "To differentiate ascites of hepatic from cardiac origin, brain natriuretic peptide (BNP) can be used to exclude a cardiac origin."
+        },
+        {
+          "src": "S3",
+          "quote": "Laboratory findings are characteristically only slightly affected by liver congestion. There are often increased aminotransferases in approximately 30% of cases accompanied by a slight increase in alkaline phosphatase (ALP), gamma-glutamyl transferase (GGT), and indirect bilirubin, in addition to a prolongation of prothrombin time (–)."
+        },
+        {
+          "src": "S3",
+          "quote": "Decreased serum albumin is noted in 30%–50% of patients with chronic heart failure."
+        },
+        {
+          "src": "S3",
+          "quote": "Identifying PHTN is important for optimizing clinical management, that is, screening for variceal bleeding and diuretic medication, and may implicate health outcomes and the decision for liver transplantation."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis of FALD is challenging. Liver biopsy remains the gold standard for staging fibrosis, but it carries risks of bleeding due to anticoagulant medication and high central venous pressure, and sampling errors are frequent owing to the patchy distribution of fibrosis. Non-invasive methods including ultrasound, CT, MRI, elastography, and serological scoring systems have limitations in this population. Congestion can confound imaging findings and liver stiffness measurements, making it difficult to distinguish early fibrosis from congestion alone. The congestive hepatic fibrosis score (CHFS) and modified Ishak congestive hepatic score have been developed to better capture the unique histological pattern of FALD, which involves periportal, centrilobular, and sinusoidal fibrosis coexisting. No single non-invasive test has been validated as a reliable substitute for biopsy in routine surveillance.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Liver biopsy remains the gold standard for the diagnosis of adult noncongestive liver disease. Nevertheless, this is more complicated in the case of FALD because there may be sample errors due to the heterogeneous nature and patchy distribution of fibrosis."
+        },
+        {
+          "src": "S3",
+          "quote": "In FALD, periportal, centrilobular, and sinusoidal fibrosis coexist, unlike other inflammatory diseases such as viral hepatitis or alcohol-induced liver disease, where there is centrizonal portal-based fibrosis secondary to hepatic congestion."
+        },
+        {
+          "src": "S7",
+          "quote": "Liver biopsy remains the gold standard for fibrosis assessment and is often used for surveillance or transplant evaluation. However, its routine use, particularly in children, is limited by bleeding risk related to anticoagulation, congestion, and thrombocytopenia."
+        },
+        {
+          "src": "S3",
+          "quote": "Imaging alone cannot reliably detect early stages of fibrosis. Ubiquitous liver congestion in FALD can present with confounding imaging features that resemble advanced cirrhosis. Congestion is also a confounder for noninvasive imaging of fibrosis biomarkers, such as elastography."
+        },
+        {
+          "src": "S3",
+          "quote": "In a study of adult patients with congestive hepatopathy (only two with a Fontan circulation), a new scoring system for congestive hepatic fibrosis was developed. Taking into account central and portal fibrosis, the “congestive hepatic fibrosis score” was suggested. Furthermore, studies have combined two of these scoring systems in the “modified Ishak congestive hepatic score,” which accounts for both portal and early central fibrosis with a more refined scale that could be more representative of FALD histology."
+        },
+        {
+          "src": "S3",
+          "quote": "Most serological tests used to estimate liver fibrosis in other chronic liver diseases have been evaluated in FALD, although most studies did not include data on histology as the gold standard nor considered the intrinsic limitations of these noninvasive parameters (–)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Nearly universal fibrosis",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surveillance biopsies have demonstrated that virtually 100% of these patients develop clinically silent fibrosis by adolescence."
+        }
+      ],
+      "value": "Virtually 100% of Fontan patients develop liver fibrosis by adolescence"
+    },
+    {
+      "text": "Cirrhosis risk",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Liver fibrosis is now recognized as an early and nearly universal complication after the Fontan procedure, with cirrhosis affecting approximately 43% of patients by 30 years post-operation."
+        }
+      ],
+      "value": "Approximately 43% of patients develop cirrhosis by 30 years after the Fontan operation"
+    },
+    {
+      "text": "Liver cancer risk",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "HCC is a rare complication with an estimated prevalence of 0.18%–1.3% in the population with a Fontan circulation."
+        }
+      ],
+      "value": "0.18% to 1.3% of Fontan patients develop hepatocellular carcinoma"
+    },
+    {
+      "text": "Population size",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The number of patients with a Fontan circulation is steadily increasing and was estimated to be 66 per million in 2020, of whom 55% are adults, 17% adolescents, and 28% children."
+        }
+      ],
+      "value": "66 per million people had a Fontan circulation in 2020"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Bleeding from swollen veins in the stomach is a serious problem. It happens in 9.3% to 38% of people after the Fontan operation. It is less common in children, affecting about 9%. This suggests it is a late problem. Bleeding can be fatal, with a death risk of 15% to 20%. Doctors often recommend a camera test of the upper gut for adults with liver scarring or signs of high blood pressure in the liver.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Variceal bleeding can be reported after the Fontan procedure, with a variable incidence ranging from 9.3%–38%. In children, the prevalence of varices is even lower (about 9%), which suggests that its development is a late complication. Because of the high risk of mortality of this complication (15%–20%), upper gastrointestinal endoscopy is commonly recommended for adult patients with cirrhosis or signs of PHTN."
+        }
+      ],
+      "sign": "Vomiting blood or passing black, tarry stools"
+    }
+  ],
+  "how": [
+    {
+      "text": "The Fontan operation connects the body's veins directly to the pulmonary arteries, bypassing the heart's pumping chamber for the lungs. This creates a circulation with chronically elevated central venous pressure and reduced cardiac output.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The main features of the Fontan circulation are increased central venous pressure (CVP), low cardiac output, and lymphatic overflow with obstruction."
+        },
+        {
+          "src": "S6",
+          "quote": "The Fontan operation, which directly connects the superior and inferior vena cava to the pulmonary artery, is a palliative surgery for children with a functional or anatomic single ventricle."
+        }
+      ]
+    },
+    {
+      "text": "The elevated venous pressure is transmitted to the liver's veins and sinusoids (tiny blood vessels), causing persistent congestion. This reduces the pressure gradient that normally drives blood from the portal vein into the liver, impairing normal liver blood flow.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "This elevated CVP inherent within the Fontan circulation is directly transmitted to the hepatic veins and sinusoids, reducing the portal–hepatic venous gradient and impairing portal inflow."
+        }
+      ]
+    },
+    {
+      "text": "The congestion and mechanical stretch of the liver's sinusoids activate specialised cells (hepatic stellate cells and liver sinusoidal endothelial cells) that produce collagen and other extracellular matrix proteins. This leads to the gradual build-up of scar tissue (fibrosis) in the liver, particularly in the central and sinusoidal regions.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Sinusoidal congestion and mechanical stretch activate liver sinusoidal endothelial cells (LSECs) and hepatic stellate cells (HSCs). HSCs respond to mechanical stress by producing fibronectin and extracellular matrix components, initiating fibrosis."
+        },
+        {
+          "src": "S6",
+          "quote": "The histologic alterations in FALD are characterized by fibrosis, mainly in the central venous and sinusoidal regions, and dilatation of the sinusoids, reflective of hepatic congestion."
+        }
+      ]
+    },
+    {
+      "text": "Over time, fibrosis can progress to bridging fibrosis and cirrhosis. In some patients, the liver develops nodules, which can be benign (such as focal nodular hyperplasia) or malignant (hepatocellular carcinoma, cholangiocarcinoma). Portal hypertension may develop, leading to complications such as varices, ascites, and splenomegaly.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "As fibrosis progresses, bridging fibrosis and fibrous septa form, ultimately resulting in cirrhosis."
+        },
+        {
+          "src": "S3",
+          "quote": "In the advanced stage of liver injury, complications of portal hypertension often occur, and there is a risk of developing secondary liver cancer, reported at young age."
+        },
+        {
+          "src": "S3",
+          "quote": "Nodules of different sizes are frequent in FALD. They range from hyperplastic nodules to FNH, FNH-like lesions, regenerative nodules, malignant lesions including hepatocellular neoplasms (adenoma and carcinoma), and cholangiocarcinoma."
+        },
+        {
+          "src": "S3",
+          "quote": "The definition of advanced FALD with cirrhosis consists of a combination of supportive findings from clinical, laboratory, and imaging parameters of the liver and abdomen (presence of varices, portosystemic collaterals, ascites, and splenomegaly)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Childhood: Liver damage may begin before or soon after the Fontan operation. Subclinical fibrosis can develop in childhood, often without symptoms. Hepatomegaly (enlarged liver) due to congestion may be the only sign. Benign liver nodules are more common in children than malignant ones.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "there are indications that in utero pre-Fontan insults may have implications for fibrosis development and that FALD may start early, in childhood, with the development of subclinical fibrosis and cirrhosis into adolescence, which progresses to end-stage liver disease."
+        },
+        {
+          "src": "S6",
+          "quote": "compared with adolescent and adult patients who underwent a Fontan procedure as children, pediatric postoperative patients typically do not experience HCC but instead often show benign focal liver lesions, including focal nodular hyperplasia (FNH) and nodular regenerative hyperplasia (NRH)."
+        },
+        {
+          "src": "S3",
+          "quote": "Clinical and laboratory findings vary according to the disease stage, and in many pediatric patients, they may be subtle, resulting only in hepatomegaly due to congestion."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Early liver changes"
+    },
+    {
+      "text": "Adolescence: Fibrosis is detectable in virtually all Fontan patients by adolescence, though it is usually clinically silent. Gastroesophageal varices can begin to appear around this time, approximately 10 years after the Fontan procedure. Screening for varices is recommended when patients become adolescents or 10 years after surgery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surveillance biopsies have demonstrated that virtually 100% of these patients develop clinically silent fibrosis by adolescence."
+        },
+        {
+          "src": "S6",
+          "quote": "GEVs can already be present in adolescents, that is, approximately 10 years after the Fontan procedure. Therefore, screening and monitoring of GEVs is encouraged for patients who meet these age or postsurgery milestones."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Fibrosis and early varices"
+    },
+    {
+      "text": "More adults now have a Fontan circulation. About 43% of patients have cirrhosis by 30 years after surgery. Advanced FALD is linked to worse long-term survival. Care focuses on choosing between a heart transplant alone or a heart and liver transplant together.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Liver fibrosis is now recognized as an early and nearly universal complication after the Fontan procedure, with cirrhosis affecting approximately 43% of patients by 30 years post-operation."
+        },
+        {
+          "src": "S7",
+          "quote": "Severity of FALD independently predicts worse long-term survival post-Fontan. In 512 patients, > 50% developed severe FALD by 35 years, tripling mortality (HR ~ 3.38)."
+        },
+        {
+          "src": "S6",
+          "quote": "Given the increased survival rates, the number of patients with Fontan circulation is anticipated to increase—from 66 per million in 2020 to an estimated 79 per million in 2030—with a corresponding increase in the proportion of adult Fontan patients from 55 to 64%."
+        },
+        {
+          "src": "S7",
+          "quote": "Management centers on deciding between isolated heart transplantation (IHT) or combined heart–liver transplantation (CHLT), as liver transplantation alone is generally contraindicated due to elevated CVP and limited cardiac reserve."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Advanced disease and transplant considerations"
+    }
+  ],
+  "body": [
+    {
+      "text": "The primary organ affected. Congestion leads to sinusoidal dilatation, fibrosis (particularly in the central and sinusoidal regions), and potentially cirrhosis. The liver may become enlarged (hepatomegaly) with bulging contours. Nodules are common and can be benign (focal nodular hyperplasia, regenerative nodules) or malignant (hepatocellular carcinoma, cholangiocarcinoma). The right lobe may atrophy while the caudate and left lobes hypertrophy in advanced disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Common findings with all techniques involve an enlarged liver with bulging contours and a dilated inferior vena cava and hepatic veins due to elevated CVP."
+        },
+        {
+          "src": "S3",
+          "quote": "With time, cirrhosis develops and atrophy of the right lobe may be observed with a nodular surface."
+        },
+        {
+          "src": "S6",
+          "quote": "The histologic alterations in FALD are characterized by fibrosis, mainly in the central venous and sinusoidal regions, and dilatation of the sinusoids, reflective of hepatic congestion."
+        },
+        {
+          "src": "S3",
+          "quote": "Nodules of different sizes are frequent in FALD. They range from hyperplastic nodules to FNH, FNH-like lesions, regenerative nodules, malignant lesions including hepatocellular neoplasms (adenoma and carcinoma), and cholangiocarcinoma."
+        },
+        {
+          "src": "S3",
+          "quote": "Severe fibrosis is observed with CT and MRI as surface nodularity, blunt liver margins, a smaller or atrophic right lobe, and hypertrophy of the caudate and left lobe (–)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Portal hypertension can lead to gastroesophageal varices (enlarged veins in the oesophagus and stomach), which carry a risk of life-threatening bleeding. Ascites (fluid build-up in the abdomen) may occur from hepatic, cardiac, or protein-losing enteropathy causes. Protein-losing enteropathy (PLE) involves protein loss from the gut, leading to oedema, and nutritional problems. PLE can occur earlier than liver cirrhosis, sometimes within months of the Fontan operation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Variceal bleeding can be reported after the Fontan procedure, with a variable incidence ranging from 9.3%–38%."
+        },
+        {
+          "src": "S6",
+          "quote": "PLE occurs earlier (i.e., at 3–8 years postoperatively) than liver cirrhosis, HCC, and GEVs, with some cases of PLE occurring only several months after a Fontan operation."
+        },
+        {
+          "src": "S6",
+          "quote": "Clinical symptoms of PLE include persistent edema, abdominal distention, diarrhea, pleural ascites, and, in severe cases, growth and nutritional disorders and sepsis secondary to hypogammaglobulinemia"
+        },
+        {
+          "src": "S6",
+          "quote": "GEVs can occur as a result of portal hypertension due to advanced liver fibrosis and cirrhosis in patients after Fontan procedure. GEVs can cause life-threatening events (e.g., rupture and bleeding) in Fontan postoperative patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Importantly, the presence of ascites in the Fontan circulation can make it difficult to diagnose whether there is a combined cardiac and hepatic dysfunction or the presence of PLE."
+        }
+      ],
+      "part": "Gastrointestinal tract",
+      "name": "Gastrointestinal tract"
+    },
+    {
+      "text": "The Fontan circulation itself is the underlying cause of FALD. Chronic low flow can harm heart function. Arrhythmias are common, developing in the second or third decades of life. Heart failure and visceral congestion can change gut blood flow and increase intestinal permeability. Liver scarring has been linked to heart muscle scarring, suggesting a body-wide scarring environment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "there is an increasing awareness that chronic low flow in the Fontan circulation has a deleterious effect on cardiac function itself, but it also causes complications in nearly all organ systems, such as the lungs, brain, liver, bowels, kidneys, musculoskeletal system, and lymphatic system."
+        },
+        {
+          "src": "S3",
+          "quote": "However, different organ complications develop over time, and most patients develop arrhythmias in the second or third decades of life."
+        },
+        {
+          "src": "S3",
+          "quote": "Finally, heart failure and visceral congestion alter intestinal perfusion with ischemia and increase intestinal permeability, with bacterial translocation events and systemic inflammation."
+        },
+        {
+          "src": "S3",
+          "quote": "Interestingly, liver fibrosis was correlated with myocardial fibrosis in a study of young adult patients with a Fontan circulation and was associated with an increase in fibrogenic serum biomarkers, including matrix metalloproteinases and tissue inhibitors of metalloproteinases, suggesting a profibrotic environment and deleterious effects on end-organ function."
+        }
+      ],
+      "part": "Heart and circulation",
+      "name": "Heart and circulation"
+    },
+    {
+      "text": "Scarring can develop in the kidneys in FALD, as part of the multiorgan effects of the Fontan circulation. Kidney dysfunction is a predictor of post-transplant death.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Beyond the liver, other organs (i.e., kidneys and myocardium) can develop fibrosis in FALD."
+        },
+        {
+          "src": "S7",
+          "quote": "Predictors of posttransplant mortality include prolonged time from Fontan failure to transplant, high MELD-XI score, renal dysfunction, and evidence of portal hypertension or varices."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Lymphatic congestion and overflow are inherent features of the Fontan circulation. Increased lymphangiogenesis in the liver has been shown to contribute to widening of the hepatic sinusoids. Poor lymph drainage may worsen liver dysfunction, tissue inflammation, and scarring. Lymphatic abnormalities are also central to the pathophysiology of protein-losing enteropathy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Increased lymph angiogenesis in the liver has been shown to contribute to dilatation of the hepatic sinusoids, and poor lymph drainage may likely contribute to aggravating liver dysfunction, tissue inflammation, and fibrosis."
+        },
+        {
+          "src": "S7",
+          "quote": "Lymphatic congestion leads to hepatic edema and fibrosis, with increased hepatic lymphangiogenesis similar to cirrhosis. Elevated lymphatic pressure contributes to protein-losing enteropathy."
+        },
+        {
+          "src": "S3",
+          "quote": "The main features of the Fontan circulation are increased central venous pressure (CVP), low cardiac output, and lymphatic overflow with obstruction."
+        }
+      ],
+      "part": "Lymphatic system",
+      "name": "Lymphatic system"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Experts suggest a personal plan for checks to find liver cancer early. The first check includes blood tests. You should have more tests every 2 to 3 years. After 10 years from the Fontan operation, these checks should happen more often. Ultrasound or a special MRI scan can track scarring. Other scans can find specific lumps.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Expert consensus recommends individualized monitoring to enable early detection before HCC. Baseline evaluation includes biochemical tests, with repeat assessments every 2–3 years, increasing in frequency after 10 years post-Fontan. Imaging with US or MR elastography monitors fibrosis, while cross-sectional imaging detects focal lesions."
+        }
+      ],
+      "organ": "Liver",
+      "test": "Biochemical tests, ultrasound or MR elastography, and cross-sectional imaging",
+      "who": "All patients with a Fontan circulation",
+      "start": "Baseline, then every 2 to 3 years, increasing in frequency after 10 years post-Fontan",
+      "repeat": "Every 2 to 3 years, increasing in frequency after 10 years post-Fontan"
+    },
+    {
+      "text": "Doctors recommend checking for swollen veins in the oesophagus and stomach. This should happen when patients become teenagers or 10 years after surgery. A camera test of the upper gut is the best way to check. A CT scan of the abdomen is another option. If the platelet count is below 119 x 10^9/L, a CT scan may be used to find the veins.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Therefore, when post-Fontan patients become adolescents or when they are 10 years after surgery, they are recommended to receive screening for GEVs. Duodenogastroscopy is the gold-standard screening method for GEVs; abdominal dynamic CT examination is another option."
+        },
+        {
+          "src": "S6",
+          "quote": "a previous study demonstrated that a platelet count below 119 × 10 9 /L may prompt the use of abdominal dynamic CT to identify GEVs."
+        }
+      ],
+      "organ": "Oesophagus and stomach",
+      "test": "Upper endoscopy (duodenogastroscopy) or abdominal dynamic CT",
+      "who": "Post-Fontan patients who are adolescents or 10 years after surgery",
+      "start": "Adolescence or 10 years post-Fontan",
+      "repeat": "As recommended by the care team"
+    },
+    {
+      "text": "Routine screening for protein-losing enteropathy includes serum albumin, total protein, and fecal alpha-1-antitrypsin every 3 to 4 years in children under 12, and every 1 to 3 years in adolescents and adults.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Routine screening includes serum albumin, total protein, and fecal α1-antitrypsin (A1AT) every 3–4 years in children < 12 and every 1–3 years in adolescents/adults."
+        }
+      ],
+      "organ": "Gastrointestinal tract",
+      "test": "Serum albumin, total protein, and fecal alpha-1-antitrypsin",
+      "who": "All patients with a Fontan circulation",
+      "start": "Routine screening",
+      "repeat": "Every 3 to 4 years in children under 12; every 1 to 3 years in adolescents and adults"
+    },
+    {
+      "text": "Screening for hepatitis B and C is advised. Vaccines for hepatitis A and B are generally recommended to prevent infection. In patients operated on before hepatitis C screening began in 1992, the prevalence of hepatitis C was five times higher than in the healthy population.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Screening for hepatitis B and C is advised. To prevent an infection from the hepatitis A or B virus, both vaccines are generally recommended."
+        },
+        {
+          "src": "S3",
+          "quote": "In patients operated on before hepatitis C screening, which started in 1992, the prevalence of hepatitis C had a fivefold increase compared to the healthy population."
+        }
+      ],
+      "organ": "Liver",
+      "test": "Hepatitis B and C screening; hepatitis A and B vaccination",
+      "who": "Patients with a Fontan circulation",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "This liver disease is often silent. It is usually found by routine scans or blood tests during long-term care, or by a liver biopsy. We do not know the true number of cases. It is likely missed because there is no single agreed definition. Different definitions use blood markers, scan and blood scores, or tissue and clinical checks. The condition is defined as the full range of liver problems caused by the Fontan blood flow. This includes different levels of scarring, liver cirrhosis, a benign liver lump, blood test signs of liver damage, and liver cancer.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the true incidence of FALD is not known and likely under-recognized since there is no consensus on a uniformly accepted definition of the disease."
+        },
+        {
+          "src": "S3",
+          "quote": "The broad spectrum of liver disease and its consequences, attributable to Fontan hemodynamics. FALD includes varying is degrees of hepatic fibrosis, compensated and decompensated cirrhosis, focal nodular hyperplasia [FNH], laboratory evidence of hepatic injury or impaired synthetic function, and hepatocellular neoplastic lesions"
+        },
+        {
+          "src": "S6",
+          "quote": "FALD is often clinically asymptomatic and is suggested through regular imaging or bloodwork or is diagnosed through liver biopsy during long-term follow-up."
+        },
+        {
+          "src": "S3",
+          "quote": "There are different definitions of FALD based on serological biomarkers, combined radiological and serological scores, and histological and clinical evaluations."
+        }
+      ]
+    },
+    {
+      "text": "A liver biopsy is the best test for diagnosing adult liver disease that is not caused by congestion. But it is harder in FALD. It is not good for regular follow-up. This is because of bleeding risk from blood-thinning medicine and high central venous pressure. It can also miss the true amount of scarring because the scarring is patchy. In children, sedation and general anaesthesia are often needed. A transjugular biopsy is done during a heart catheterisation. It is safer for bleeding and lets doctors check blood flow at the same time. But it can overestimate the scarring grade. This is because the sample is taken more centrally, where the disease is worse. The congestive hepatic fibrosis score and the modified Ishak congestive hepatic score are used to assess the unique pattern of FALD.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "With the invasive procedure, there is a potentially increased risk of bleeding due to anticoagulant medication and high CVP, and biopsy is therefore not suitable for routine longitudinal follow-up."
+        },
+        {
+          "src": "S3",
+          "quote": "Performing transjugular biopsies during cardiac catheterization has an advantage over percutaneous biopsies in that they are safer with regard to bleeding and allow for the simultaneous assessment of hemodynamic data. Nevertheless, they are equally challenging with the risk of producing unreliable samples that overestimate the grade of fibrosis, since sampling is mainly performed more centrally close to the liver veins, where the disease is thought to be more pronounced."
+        },
+        {
+          "src": "S3",
+          "quote": "In the pediatric population, sedation and general anesthesia are often required."
+        },
+        {
+          "src": "S3",
+          "quote": "Liver biopsy remains the gold standard for the diagnosis of adult noncongestive liver disease. Nevertheless, this is more complicated in the case of FALD because there may be sample errors due to the heterogeneous nature and patchy distribution of fibrosis."
+        },
+        {
+          "src": "S3",
+          "quote": "In a study of adult patients with congestive hepatopathy (only two with a Fontan circulation), a new scoring system for congestive hepatic fibrosis was developed. Taking into account central and portal fibrosis, the “congestive hepatic fibrosis score” was suggested. Furthermore, studies have combined two of these scoring systems in the “modified Ishak congestive hepatic score,” which accounts for both portal and early central fibrosis with a more refined scale that could be more representative of FALD histology."
+        }
+      ]
+    },
+    {
+      "text": "Imaging plays an important role in diagnosis and monitoring. Ultrasound is an easy bedside technique suitable for first evaluation but cannot reliably detect early fibrotic changes. CT and MRI provide more detailed information on the liver parenchyma and abdominal organs. Common findings include an enlarged liver with bulging contours, dilated inferior vena cava and hepatic veins, and a characteristic peripheral, reticular, and patchy enhancement pattern on contrast imaging. However, imaging findings are commonly not observed until fibrosis is moderate to severe due to the mixed effects of congestion (swelling) and fibrosis (shrinking). MRI is preferred over CT in children and young adults to avoid ionising radiation, but CT is recommended when MRI is not possible due to incompatible cardiac devices.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "US cannot reliably detect early fibrotic changes in the liver, but it can be important in the serial follow-up of more gross parenchymal changes combined with hemodynamic changes."
+        },
+        {
+          "src": "S3",
+          "quote": "Imaging findings are commonly not observed until the degree of fibrosis is moderate to severe due to the mixed and competing effects of hepatic congestion (swelling) and fibrosis (shrinking)."
+        },
+        {
+          "src": "S3",
+          "quote": "Serial CT examinations should be avoided in children and young adults because they are more sensitive to radiation. This is particularly important in patients with congenital heart disease, who have a higher risk of developing cancer."
+        },
+        {
+          "src": "S3",
+          "quote": "Although operator-dependent, US is an easy bedside technique suitable for the first evaluation of the liver parenchyma."
+        },
+        {
+          "src": "S3",
+          "quote": "Cross-sectional techniques, such as CT and especially MRI, can provide more detailed and accurate complementary information on the liver parenchyma and all abdominal organs."
+        },
+        {
+          "src": "S3",
+          "quote": "Common findings with all techniques involve an enlarged liver with bulging contours and a dilated inferior vena cava and hepatic veins due to elevated CVP."
+        },
+        {
+          "src": "S3",
+          "quote": "For the Fontan circulation, the vascular contrast enhancement pattern on CT and MRI of the liver demonstrates a distinct peripheral, reticular, and patchy enhancement pattern during the late arterial and portal venous phases, which equilibrates with the background signal of the liver during the delayed phase."
+        },
+        {
+          "src": "S3",
+          "quote": "Hepatic MRI is preferable; however, MRI is more expensive and requires a longer examination time. Furthermore, MRI may not be possible owing to incompatible cardiac devices; therefore, in these cases, CT of the liver is recommended."
+        }
+      ]
+    },
+    {
+      "text": "Elastography, using ultrasound or MRI, measures how stiff the liver is. High stiffness numbers are common in Fontan patients. There is no clear link between these numbers and actual scarring seen under a microscope. Small studies show some link between MRI elastography and scarring stages, but evidence is limited. Tracking stiffness over time in one patient may be a useful sign of disease progress. Unexpectedly high values might show that the Fontan blood flow is failing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "High elastography values are often obtained within the range found for advanced cirrhosis in adult chronic liver disease; however, there is no clear correlation with fibrosis based on the histology of adult and pediatric patients (, , –)."
+        },
+        {
+          "src": "S3",
+          "quote": "MRE uses shear wave deformation technology as in US. There is still little evidence of the correlation between MRE and fibrosis staging in FALD; however, a small study with adult patients revealed a strong correlation between liver stiffness and histology and time since the Fontan surgery."
+        },
+        {
+          "src": "S3",
+          "quote": "it is possible that liver stiffness measurements performed under standardized conditions over time in individual patients may be valuable biomarkers of FALD development, and unexpected high values from US or MR elastography might indicate Fontan conduit failure."
+        }
+      ]
+    },
+    {
+      "text": "Nodules of different sizes are common in FALD. They range from benign hyperplastic nodules and focal nodular hyperplasia to malignant lesions, including hepatocellular carcinoma and cholangiocarcinoma. Suspicious imaging findings that need a biopsy include nodules larger than 10 mm with rapid growth. They also include contrast enhancement patterns of early or late washout, or an atypical signal on MRI basic sequences. The Liver Imaging Reporting and Data System criteria are not reliable in the Fontan setting. This is because of a higher risk of wrongly diagnosing a malignancy. But they can still guide monitoring suspicion and direct further evaluation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Suspicious imaging findings of nodules that require further investigation with biopsy consist of (1) nodules >10 mm in diameter with rapid growth, (2) contrast enhancement pattern of early or late washout from CT or MRI, alternatively, hypo-or heterogeneous enhancement of the nodule on MRI hepatobiliary phase, and (3) An atypical signal on MRI basic sequences."
+        },
+        {
+          "src": "S3",
+          "quote": "for the diagnosis of a malignant lesion in the setting of congestive hepatopathy, the LIRADS criteria are not reliable due to an increased risk of falsely diagnosing a malignancy"
+        },
+        {
+          "src": "S3",
+          "quote": "Nodules of different sizes are frequent in FALD. They range from hyperplastic nodules to FNH, FNH-like lesions, regenerative nodules, malignant lesions including hepatocellular neoplasms (adenoma and carcinoma), and cholangiocarcinoma."
+        },
+        {
+          "src": "S3",
+          "quote": "Nevertheless, the LIRADS is still considered a useful tool for monitoring suspicion of HCC and guiding further evaluation, but it should be interpreted with caution."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition can look like other chronic liver diseases, but the tissue pattern is unique. In this condition, scarring happens around the portal veins, in the centre of the liver lobes, and in the small blood vessels. This is different from viral hepatitis or alcohol damage, where scarring is based in the centre of the lobes. Inflammation in the liver is rare in this condition. In other inflammatory liver diseases, it is a key feature. We do not fully understand why portal scarring happens. Tissue reports suggest that damage before the Fontan operation may play a part.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In FALD, periportal, centrilobular, and sinusoidal fibrosis coexist, unlike other inflammatory diseases such as viral hepatitis or alcohol-induced liver disease, where there is centrizonal portal-based fibrosis secondary to hepatic congestion."
+        },
+        {
+          "src": "S6",
+          "quote": "In contrast, infiltration of the liver by inflammatory cells occurs only rarely in FALD."
+        },
+        {
+          "src": "S3",
+          "quote": "The etiology of portal fibrosis in FALD is not fully understood, and histopathological reports suggest a contribution of injury from pre-Fontan insults."
+        }
+      ],
+      "name": "Viral hepatitis and alcohol-induced liver disease"
+    },
+    {
+      "text": "FALD can be confused with other causes of ascites in Fontan patients. Ascites can result from hepatic dysfunction, cardiac failure, or protein-losing enteropathy. Brain natriuretic peptide (BNP) can help differentiate cardiac from hepatic origin: a BNP above 364 pg/mL supports cardiac ascites (sensitivity 98%, specificity 99%), while a BNP below 182 pg/mL argues against it. Evaluating serum albumin in ascites to measure the gradient between ascites total protein and serum, along with BNP, may help differentiate the origin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Importantly, the presence of ascites in the Fontan circulation can make it difficult to diagnose whether there is a combined cardiac and hepatic dysfunction or the presence of PLE."
+        },
+        {
+          "src": "S7",
+          "quote": "BNP > 364 pg/mL supports cardiac ascites (sensitivity 98%, specificity 99%), whereas BNP < 182 pg/mL argues against it."
+        },
+        {
+          "src": "S3",
+          "quote": "Evaluating serum albumin in ascites to measure gradient ascite total protein and serum BNP may help differentiate the origin of ascites as cardiac or hepatic."
+        }
+      ],
+      "name": "Cardiac ascites and protein-losing enteropathy"
+    },
+    {
+      "text": "Benign lumps, like focal nodular hyperplasia or regenerative nodules, can look like cancer on scans. Blood congestion can make the liver background look brighter. This can make the lumps look darker than they are in a specific scan phase. The LI-RADS rules, used to identify cancer, are not reliable here. This is because benign lumps can show signs usually seen in cancer. A biopsy may be needed to rule out cancer if scans are unclear.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Congestion with increased background signal in the liver can make nodules appear falsely hypo-enhancing in the portal venous phase."
+        },
+        {
+          "src": "S3",
+          "quote": "for the diagnosis of a malignant lesion in the setting of congestive hepatopathy, the LIRADS criteria are not reliable due to an increased risk of falsely diagnosing a malignancy"
+        },
+        {
+          "src": "S6",
+          "quote": "despite the use of Gd-EOB-DTPA-enhanced MRI, differentiating HCC from FNH or NRH in the livers of post-Fontan patients can remain difficult. In these cases, ultrasound-guided percutaneous targeted biopsy of a focal liver lesion may be necessary to exclude the possibility of HCC"
+        }
+      ],
+      "name": "Benign liver nodules (FNH, regenerative nodules) vs hepatocellular carcinoma"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Sildenafil is a pulmonary vasodilator that reduces pulmonary vascular resistance. It is used to improve haemodynamics in the Fontan circulation, which may help prevent FALD. It addresses the underlying circulatory problem.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "well-documented pharmacological treatment options are limited to agents that decrease pulmonary vascular resistance, such as sildenafil and bosentan."
+        },
+        {
+          "src": "S6",
+          "quote": "pulmonary vasodilators are described to reduce pulmonary artery resistance and increase vascular compliance, pulmonary artery diameter, and cardiac output in Fontan patients, thus those pulmonary vasodilators are also included in medications to prevent FALD."
+        }
+      ],
+      "name": "Sildenafil",
+      "use": "To reduce pulmonary vascular resistance and improve Fontan circulation haemodynamics",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Bosentan is a pulmonary vasodilator that reduces pulmonary vascular resistance. Like sildenafil, it is used to improve haemodynamics in the Fontan circulation and may help prevent FALD.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "well-documented pharmacological treatment options are limited to agents that decrease pulmonary vascular resistance, such as sildenafil and bosentan."
+        },
+        {
+          "src": "S6",
+          "quote": "pulmonary vasodilators are described to reduce pulmonary artery resistance and increase vascular compliance, pulmonary artery diameter, and cardiac output in Fontan patients, thus those pulmonary vasodilators are also included in medications to prevent FALD."
+        }
+      ],
+      "name": "Bosentan",
+      "use": "To reduce pulmonary vascular resistance and improve Fontan circulation haemodynamics",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Diuretics are used to manage ascites associated with FALD and protein-losing enteropathy. They are part of the general management of fluid overload in Fontan patients.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The medical treatment of PLE in post-Fontan patients typically involves a combination of diuretics, digitalis, afterload reduction (e.g., ACE inhibitor), low-fat diet and MCT oil, and intermittent infusion of albumin and gamma globulins."
+        },
+        {
+          "src": "S7",
+          "quote": "Ascites occurs in 4–58% of patients and is managed with sodium restriction, diuretics, and paracentesis."
+        }
+      ],
+      "name": "Diuretics",
+      "use": "To manage ascites",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Blood-thinning medicine is used to prevent clots. Clotting events are reported in 17% to 33% of patients with single-ventricle heart conditions. Many experts support blood thinners if there are clots in the heart chambers, heart rhythm problems, past clots, or an open hole in the heart wall. However, there is no agreement on using clot prevention specifically for this liver disease. There are also few guidelines for children.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Thromboembolic events are reported with an estimated prevalence of 17%–33% in patients with single-ventricle physiology and are associated with increased morbidity and mortality."
+        },
+        {
+          "src": "S3",
+          "quote": "Many authors support that anticoagulation is indicated in the presence or history of atrial thrombi, atrial arrhythmias, previous thromboembolic events, or a patent fenestration (–)."
+        },
+        {
+          "src": "S3",
+          "quote": "On the other hand, there is still no consensus on the use of thromboprophylaxis for FALD and limited guidelines exist for pediatric patients."
+        }
+      ],
+      "name": "Anticoagulation therapy",
+      "use": "To prevent thromboembolic events in Fontan patients",
+      "watch": "No consensus on use specifically for FALD; limited guidelines for pediatric patients.",
+      "standing": "In use"
+    },
+    {
+      "text": "Heart transplant is a treatment for patients with the Fontan circulation. It can stabilise or improve liver disease. In children with mild or controlled liver disease, a heart transplant alone is possible. Scans after the transplant often show that liver problems have stabilised or improved. We do not fully know if structural liver changes can be reversed after a heart transplant. However, one study found that the liver’s ability to repair itself was higher than expected compared to other reversible liver diseases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the ability to reverse structural liver changes due to FALD after a heart transplant and conversion to biventricular circulation is not known, but in one study, regenerative capacity was reported to be higher than expected compared to those of other reversible liver diseases."
+        },
+        {
+          "src": "S7",
+          "quote": "Retrospective studies demonstrate IHT is feasible in children and young adults with mild or compensated FALD. Post-IHT imaging often shows stabilization or regression of hepatic abnormalities, with 1- and 5-year survival comparable to other indications."
+        }
+      ],
+      "name": "Heart transplantation",
+      "use": "Treatment for Fontan circulation; may stabilise or improve liver disease",
+      "watch": "The ability to reverse structural liver changes is not fully known; continued liver surveillance is essential as FALD features may persist and risk for hepatocellular carcinoma remains.",
+      "standing": "In use"
+    },
+    {
+      "text": "Combined heart-liver transplantation is considered for patients with advanced FALD, including those with cirrhosis, decompensation, or hepatocellular carcinoma. Outcomes are increasingly favourable, with 1-year survival above 85% to 90% and 10-year survival around 80%. Compared with isolated heart transplantation, combined heart-liver transplantation demonstrates lower rejection rates and improved graft survival. Liver transplantation alone is not recommended because the underlying high central venous pressure would persist and damage the new liver.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "CHLT outcomes are increasingly favorable, with 1-year survival > 85–90% and 10-year survival ~ 80%."
+        },
+        {
+          "src": "S7",
+          "quote": "Compared with IHT, CHLT demonstrates lower rejection rates and improved graft survival, reflecting immunologic benefits such as donor chimerism, alloantibody clearance, and T-cell modulation."
+        },
+        {
+          "src": "S3",
+          "quote": "Liver transplantation alone is not recommended because the cause of liver failure and high CVP will remain and be deleterious for the new liver."
+        },
+        {
+          "src": "S7",
+          "quote": "CHLT is indicated in advanced hepatic dysfunction, portal hypertension (PHTN), or hepatocellular carcinoma (HCC)."
+        }
+      ],
+      "name": "Combined heart-liver transplantation",
+      "use": "For advanced FALD with cirrhosis, decompensation, or hepatocellular carcinoma",
+      "watch": "No clear guidelines for selecting combined over isolated heart transplantation; decisions rely on liver function, portal hypertension, hepatocellular carcinoma, and institutional expertise.",
+      "standing": "In use"
+    },
+    {
+      "text": "A procedure called TACE is the most common treatment for liver cancer in these patients. This is based on a review of 65 confirmed cases. Other options include chemotherapy through the liver artery, heat treatment, proton beam therapy, and surgery to remove the tumour. The choice depends on how well the liver works and the number and size of the tumours.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "HCC in patients with FALD has been treated through transcatheter arterial chemoembolization, hepatic arterial infusion chemotherapy, radiofrequency ablation, proton beam therapy, and surgical resection."
+        },
+        {
+          "src": "S6",
+          "quote": "a systematic review including 65 biopsy-proven HCCs in patients with FALD demonstrated that transcatheter arterial chemoembolization was the most common intervention."
+        },
+        {
+          "src": "S6",
+          "quote": "Although the HCC treatment options used depend on a patient’s liver function and the number and size of the tumors, a systematic review including 65 biopsy-proven HCCs in patients with FALD demonstrated that transcatheter arterial chemoembolization was the most common intervention."
+        }
+      ],
+      "name": "Transcatheter arterial chemoembolisation (TACE) and other hepatocellular carcinoma treatments",
+      "use": "To treat hepatocellular carcinoma in FALD",
+      "watch": "Surgical resection is not commonly performed due to reduced liver function, portal hypertension, and high cardiovascular impact. Portal hypertension is a relative contraindication to hepatic resection.",
+      "standing": "In use"
+    },
+    {
+      "text": "BRTO is a treatment for swollen veins in the oesophagus and stomach. It is used when a connection between the stomach and kidney vein exists. BRTO is better than a camera-based treatment in these cases. This is because the liquid cannot leak into the main blood flow and cause a lung clot. A test during the procedure should measure vein pressure. This is because BRTO can make high pressure in the liver worse.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In BRTO, a gastro-renal shunt can be used to access target GEVs. In cases with a gastro-renal shunt, BRTO is a preferable therapeutic approach because it, unlike endoscopic sclerotherapy, lacks the risk of leakage of the sclerosing agent into the systemic circulation, leading to pulmonary embolization."
+        },
+        {
+          "src": "S6",
+          "quote": "An intraoperative shunt occlusion test should be performed during BRTO in post-Fontan patients to measure the venous pressure at the time of shunt occlusion; given that post-Fontan GEVs arise due to portal hypertension, BRTO may exacerbate the increased portal pressure, thus it is recommended to evaluate the IVC pressure by the preliminary transient balloon occlusion test."
+        },
+        {
+          "src": "S6",
+          "quote": "In BRTO, a gastro-renal shunt can be used to access target GEVs. In cases with a gastro-renal shunt, BRTO is a preferable therapeutic approach because it, unlike endoscopic sclerotherapy, lacks the risk of leakage of the sclerosing agent into the systemic circulation, leading to pulmonary embolization. An intraoperative shunt occlusion test should be performed during BRTO in post-Fontan patients to measure the venous pressure at the time of shunt occlusion; given that post-Fontan GEVs arise due to portal hypertension, BRTO may exacerbate the increased portal pressure, thus it is recommended to evaluate the IVC pressure by the preliminary transient balloon occlusion test. Otherwise, Fontan track stenting (conduit or pulmonary branches) may be considered to improve the IVC compliance. In addition, because BRTO carries a risk of postoperative development of esophageal varices, endoscopic follow-up is recommended."
+        }
+      ],
+      "name": "Balloon-occluded retrograde transvenous obliteration (BRTO)",
+      "use": "To treat gastroesophageal varices in post-Fontan patients with a gastro-renal shunt",
+      "watch": "May exacerbate increased portal pressure; an intraoperative shunt occlusion test is recommended. Carries a risk of postoperative development of esophageal varices, so endoscopic follow-up is recommended.",
+      "standing": "In use"
+    },
+    {
+      "text": "Endoscopic procedures, including endoscopic sclerotherapy and ligation, are used to treat esophageal varices. For gastric varices, treatment depends on the presence of gastro-renal shunts and may involve endoscopic procedures or BRTO.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Whereas esophageal varices generally are addressed through endoscopic means, such as endoscopic sclerotherapy and ligation, GEVs are treated through endoscopic procedures or BRTO depending on the presence of gastro-renal shunts."
+        }
+      ],
+      "name": "Endoscopic sclerotherapy and ligation",
+      "use": "To treat esophageal varices",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Doctors can try to improve how blood flows through the Fontan circuit. This may mean keeping or widening a small hole in the heart, or using a stent to open a blocked blood vessel in the lungs. Other steps may be needed to make sure there are no narrow spots in the circuit, or to deal with extra blood vessels that form between veins. There is no clear rule about when or how to do this. Each person’s case is decided on its own.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Optimization of the Fontan circuit: Determining any possible surgical or interventional method to improve hemodynamics in the Fontan circulation is important. This includes interventions such as maintaining or enlarging fenestration, the stenting of pulmonary vascular obstructions, or other measures to ensure that there is no stenosis in the Fontan circuit and manage venovenous collaterals."
+        },
+        {
+          "src": "S3",
+          "quote": "There are no clear recommendations on when and how to intervene, and decisions are made on an individual case-by-case basis."
+        }
+      ],
+      "name": "Fontan circuit optimisation (fenestration, stenting)",
+      "use": "To improve haemodynamics in the Fontan circulation",
+      "watch": "No clear recommendations on when and how to intervene; decisions are individual.",
+      "standing": "In use"
+    },
+    {
+      "text": "Blood-thinning treatments are being studied as a possible way to treat Fontan-associated liver disease. This is because small blood clots in the liver may play a part in the liver becoming scarred. A recent study found that not taking warfarin, and having the organs in the body in a mirror-image position, were linked to liver cancer developing after Fontan surgery. Warfarin is thought to be able to stop liver cancer developing, but more research is needed to confirm this.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Anticoagulation strategies are being investigated as potential therapies."
+        },
+        {
+          "src": "S6",
+          "quote": "a recent study disclosed that the lack of warfarin treatment and situs inversus were associated with HCC development after Fontan surgery. Because thrombus formation is involved in the pathomechanism of liver fibrogenesis, which is the first stage in the development of HCC, warfarin treatment is anticipated to prevent HCC development, and this expectation should be clarified through further study."
+        }
+      ],
+      "name": "Warfarin (for potential hepatocellular carcinoma prevention)",
+      "use": "Investigated for potential prevention of hepatocellular carcinoma in FALD",
+      "watch": "This is based on a recent study and should be clarified through further research; not yet established as a standard preventive treatment.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Fontan-associated liver disease is not passed from parent to child. It is a complication of the Fontan operation. This operation is done to treat a type of heart problem present from birth, where the heart has only one working chamber. The liver disease is caused by the way blood flows after the Fontan operation, not by a gene passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "FALD is a distinctive type of congestive hepatopathy, and its pathogenesis is thought to be a multifactorial process driven by increased nonpulsatile central venous pressure and decreased cardiac output, both of which are inherent in the Fontan circulation."
+        },
+        {
+          "src": "S3",
+          "quote": "The Fontan operation is a lifesaving procedure for patients with functional single-ventricle congenital heart disease, where hypoplastic left heart syndrome is the most frequent anomaly."
+        }
+      ],
+      "q": "Is Fontan-associated liver disease inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "School and daily activities: The Fontan operation can help children take part in normal activities at school and during their teenage years. Training the leg muscles, and training the heart and lungs, can directly affect how the heart works in the Fontan circulation.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Fontan circulation alleviates cyanosis and heart failure, allowing children to engage in normal activities during school and adolescence."
+        },
+        {
+          "src": "S6",
+          "quote": "it has been reported that appropriate training of the lower limbs as well as cardiopulmonary training can directly influence cardiac function in the Fontan circulation."
+        }
+      ],
+      "title": "School and physical activity"
+    },
+    {
+      "text": "People who have had the Fontan operation face serious mental health challenges. They often have many operations and repeated hospital stays, and a high number of complications, even though they are young. This group is more likely to have a mental health diagnosis (65%) than healthy people of the same age (22%). It is important to give them care that supports their mental health and can continue over time. This helps with checking for liver disease and acting on it when needed. A team of different health professionals is needed. This should include psychiatrists and psychologists, as well as support from social services.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Post-Fontan patients are exposed to severe mental health challenges, with multiple surgeries and repeated hospitalizations and a high incidence of complications despite their young age. Indeed, this population has a higher probability of psychiatric diagnosis (65%) than their healthy peers (22%)."
+        },
+        {
+          "src": "S6",
+          "quote": "Providing them appropriate and sustainable care that addresses their mental health is important for effective surveillance and appropriate intervention in FALD, therefore a multidisciplinary, collaborative team that includes psychiatrists and psychologists as well as social services support from local welfare departments and health programs is required."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Moving from children’s to adult care: Many people who have had the Fontan operation will need to move from children’s heart services to adult heart services. If they stop going to hospital, this can disrupt checking for liver disease and delay treatment. The help from parents becomes less as the patient grows up. It is important to give care that supports mental health and helps with this move. This helps with checking for liver disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Consequently, many post-Fontan patients with complex backgrounds will need to be transferred from pediatric to adult cardiology services."
+        },
+        {
+          "src": "S6",
+          "quote": "Post-Fontan patients receive considerable physical and mental support from their parents during childhood, but the contribution of parental care diminishes as these patients progress to adulthood. Consequently, many post-Fontan patients may discontinue follow-up after they transfer from the pediatric cardiology service to adult care units."
+        },
+        {
+          "src": "S6",
+          "quote": "The discontinuation of hospital visits caused by insufficient mental health support will disturb FALD surveillance and delay intervention in FALD patients."
+        },
+        {
+          "src": "S6",
+          "quote": "Providing them appropriate and sustainable care that addresses their mental health is important for effective surveillance and appropriate intervention in FALD, therefore a multidisciplinary, collaborative team that includes psychiatrists and psychologists as well as social services support from local welfare departments and health programs is required."
+        }
+      ],
+      "title": "Transition to adult care"
+    },
+    {
+      "text": "For people who lose protein through their gut, a diet high in protein and low in fat is recommended. It should include medium-chain triglycerides. These are a type of fat that does not need to be carried through the lymph system. Vitamins that dissolve in fat, iron, and electrolytes are often given as supplements. For general liver health, a healthy diet is advised.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "A high-protein (> 2 g/kg/day), low-fat (< 25% calories) diet enriched with medium-chain triglycerides bypasses lymphatic transport. Fat-soluble vitamins, iron, and electrolytes are commonly supplemented."
+        },
+        {
+          "src": "S3",
+          "quote": "Such patients should be advised to engage in regular physical activity and a healthy diet, while avoiding alcohol, other hepatotoxic substances, and drugs."
+        }
+      ],
+      "title": "Diet and nutrition"
+    },
+    {
+      "text": "Alcohol and liver-harming substances: People should avoid alcohol, other things that can harm the liver, and drugs, to protect their liver. Other liver conditions, such as non-alcoholic fatty liver disease with inflammation, liver disease caused by alcohol, and other autoimmune liver diseases, can make Fontan-associated liver disease develop faster. These should be found and treated.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Such patients should be advised to engage in regular physical activity and a healthy diet, while avoiding alcohol, other hepatotoxic substances, and drugs."
+        },
+        {
+          "src": "S3",
+          "quote": "Coincident diseases, such as non-alcoholic steatohepatitis, alcohol-induced liver disease, and other autoimmune liver diseases, can accelerate the development of FALD and should be identified and treated."
+        }
+      ],
+      "title": "Alcohol and hepatotoxic substances"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Do non-invasive imaging tools accurately reflect liver fibrosis severity in FALD?",
+      "a": {
+        "text": "A review of 42 studies found that non-invasive imaging tests, especially magnetic resonance elastography and shear wave elastography, matched biopsy results well. Blood tests such as platelet count, the aspartate aminotransferase to platelet ratio index, and the fibrosis-4 index were also linked to how severe the scarring was.",
+        "evidence": [
+          {
+            "src": "S16",
+            "quote": "A total of 42 studies were identified, of which 12 conducted meta-analyses and subgroup analyses of the severity of liver fibrosis using liver biopsies."
+          },
+          {
+            "src": "S16",
+            "quote": "Noninvasive imaging modalities, particularly magnetic resonance elastography and shear wave elastography, demonstrated strong correlations with biopsy-confirmed fibrosis severity."
+          },
+          {
+            "src": "S16",
+            "quote": "Platelet count, aspartate aminotransferase to platelet ratio index, and fibrosis-4 index were significantly associated with fibrosis severity, with severe fibrosis showing lower platelet counts and higher aspartate aminotransferase to platelet ratio index and fibrosis-4 index levels."
+          }
+        ]
+      },
+      "b": {
+        "text": "A study of 38 patients found that routine scans, transient elastography, and blood markers could not accurately measure liver scarring. Scarring did not match elastography, liver stiffness, or MRI/CT scores. Another study of 71 patients found that although higher liver stiffness was linked to scarring, no single number could rule out the need for a biopsy in many people.",
+        "evidence": [
+          {
+            "src": "S17",
+            "quote": "Thirty-eight of 49 referred patients (27 ± 6.6 years, 73.7% male) underwent the complete screening protocol."
+          },
+          {
+            "src": "S17",
+            "quote": "Routine imaging, transient elastography, and serum biomarkers are unable to accurately assess severity of liver fibrosis in this cohort."
+          },
+          {
+            "src": "S17",
+            "quote": "Fibrosis severity neither correlated to ELF® and liver stiffness, nor to (semi-) quantitative fibrosis parameters on MRI/CT."
+          },
+          {
+            "src": "S20",
+            "quote": "71 patients (58% male) were included."
+          },
+          {
+            "src": "S20",
+            "quote": "Despite an association with higher LSM, there was no cut-off which could negate the need for biopsy in a significant population."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Is liver biopsy safe and reliable in FALD?",
+      "a": {
+        "text": "A study of 71 patients found that liver biopsy was safe, with no major bleeding after the procedure, and remains the only reliable way to diagnose advanced scarring in FALD.",
+        "evidence": [
+          {
+            "src": "S20",
+            "quote": "71 patients (58% male) were included."
+          },
+          {
+            "src": "S20",
+            "quote": "There were no significant bleeding events post biopsy."
+          },
+          {
+            "src": "S20",
+            "quote": "Liver biopsy is safe and remains the only method of reliably diagnosing advanced fibrosis in FALD."
+          }
+        ]
+      },
+      "b": {
+        "text": "Liver biopsy has risks. Bleeding can happen if the patient takes blood-thinning drugs or has high pressure in the main veins. The test can also miss the problem because scarring is not even. In one group of patients, 7.4% had bleeding after a needle biopsy. In 40% of cases, the biopsy showed less scarring than the liver actually had after removal. Doctors still argue about using biopsy to check scarring in this condition. This is because of the risks and the weak link between biopsy results and how the patient feels.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "With the invasive procedure, there is a potentially increased risk of bleeding due to anticoagulant medication and high CVP, and biopsy is therefore not suitable for routine longitudinal follow-up."
+          },
+          {
+            "src": "S7",
+            "quote": "In one series, percutaneous biopsy had a 7.4% bleeding rate in Fontan patients and fibrosis was underestimated in 40% of pre-transplant biopsies compared with explants."
+          },
+          {
+            "src": "S3",
+            "quote": "In conclusion, the utility of biopsy for staging fibrosis in FALD is still under debate, given its risks and poor correlation with clinical outcomes."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About diagnosis and monitoring",
+      "qs": [
+        "What is the current stage of my child's liver fibrosis, and how was it assessed?",
+        "How often will we need liver imaging and blood tests, and what changes might we see over time?",
+        "What signs or symptoms should we watch for that would mean we need to contact the team urgently?"
+      ]
+    },
+    {
+      "when": "About treatment and daily life",
+      "qs": [
+        "Are there any medicines or substances we should avoid to protect the liver?",
+        "What kind of physical activity is safe and recommended for my child?",
+        "How can we support my child's mental health given the demands of long-term follow-up?"
+      ]
+    },
+    {
+      "when": "About the future and specialist care",
+      "qs": [
+        "What is the plan for transitioning from paediatric to adult care, and who will be involved?",
+        "Under what circumstances would heart or combined heart-liver transplantation be considered?",
+        "What is the risk of liver cancer, and how will it be monitored?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The true number of people with Fontan-associated liver disease is not known. It is probably under-recognised because there is no single agreed definition of the disease. There are different definitions. Some are based on blood tests, some on a combination of scans and blood tests, and some on liver tissue samples and clinical findings.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the true incidence of FALD is not known and likely under-recognized since there is no consensus on a uniformly accepted definition of the disease."
+        },
+        {
+          "src": "S3",
+          "quote": "There are different definitions of FALD based on serological biomarkers, combined radiological and serological scores, and histological and clinical evaluations."
+        }
+      ]
+    },
+    {
+      "text": "It is not known whether the structural changes in the liver caused by Fontan-associated liver disease can be reversed after a heart transplant and the heart is changed to a two-chamber circulation. One study reported that the liver’s ability to repair itself was higher than expected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the ability to reverse structural liver changes due to FALD after a heart transplant and conversion to biventricular circulation is not known, but in one study, regenerative capacity was reported to be higher than expected compared to those of other reversible liver diseases."
+        }
+      ]
+    },
+    {
+      "text": "There is no established plan for checking the liver with scans. This includes which methods to use and how often. This makes it impossible to compare data between centres. There is some agreement that ultrasound is useful for screening, and that MRI is useful for looking at liver nodules in more detail. This could be the basis for a shared plan. But a consensus plan is still needed.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "there is no established surveillance protocol for liver imaging concerning methods or time intervals, which makes it impossible to compare data among centers."
+        },
+        {
+          "src": "S8",
+          "quote": "The relative agreement on usefulness of US as a screening tool in liver fibrosis and cirrhosis and of MRI in liver nodule characterization might be the basis for the development of a shared protocol."
+        },
+        {
+          "src": "S8",
+          "quote": "This survey highlighted the need for a consensus protocol for liver imaging follow-up in Fontan patients."
+        }
+      ]
+    },
+    {
+      "text": "The link between lymph fluid overflowing, blood congestion, and damage to organs such as the liver and gut is still not well understood. Recent studies have shown that the bacteria in the gut may play an important role in liver congestion. But their role in the Fontan circulation has not been studied.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The relationship between lymphatic overflow, congestion, and end-organ damage, such as liver fibrosis and PLE, is still not well understood."
+        },
+        {
+          "src": "S3",
+          "quote": "Recent studies have shown that the intestinal microbiome may play an important role in congestive hepatopathy, but its role in the Fontan circulation has not been investigated."
+        }
+      ]
+    },
+    {
+      "text": "There are no clear rules for choosing between a heart transplant alone and a heart-and-liver transplant. Different hospitals use different criteria, and each case is decided on its own. We urgently need a standard way to stage FALD and set transplant criteria, to improve results and make the best use of donor organs.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "No standardized guidelines exist for selecting CHLT over IHT; decisions rely on liver function, PHTN, HCC, and institutional expertise."
+        },
+        {
+          "src": "S7",
+          "quote": "standardized FALD staging and transplant criteria are urgently needed to optimize outcomes and organ allocation."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether a test called AFP-L3% (a form of alpha-fetoprotein) can help find liver cancer in people who have had the Fontan operation. There is also doubt about whether the usual alpha-fetoprotein blood test is a reliable sign of liver cancer in these patients. Some studies found that 21.7% to 26% of people with liver cancer after the Fontan operation had normal alpha-fetoprotein levels.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "the significance of lectin-bound AFP (AFP-L3%) for HCC in those patients has not yet been evaluated and therefore is unclear."
+        },
+        {
+          "src": "S6",
+          "quote": "other studies reported that 21.7–26% of HCC cases in post-Fontan patients showed normal AFP values. These conflicting data thus call into question the significance of AFP as a marker of HCC in this population."
+        }
+      ]
+    }
+  ]
+}

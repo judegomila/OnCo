@@ -1,0 +1,561 @@
+{
+  "orpha": "2806",
+  "slug": "subacute-sclerosing-leukoencephalitis",
+  "name": "Subacute sclerosing leukoencephalitis",
+  "synonyms": [
+    "Dawson encephalitis",
+    "SSPE",
+    "Subacute inclusion body encephalitis",
+    "Subacute sclerosing panencephalitis",
+    "Van Bogaert disease",
+    "Van Bogaert encephalitis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2806",
+      "url": "https://www.orpha.net/en/disease/detail/2806",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Garg 2019: Subacute sclerosing panencephalitis",
+      "url": "https://doi.org/10.1002/rmv.2058",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Mekki 2019: Subacute sclerosing panencephalitis: clinical phenotype, epidemiology, and preventive interventions",
+      "url": "https://doi.org/10.1111/dmcn.14166",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Jafri 2018: Subacute sclerosing panencephalitis - current perspectives",
+      "url": "https://doi.org/10.2147/phmt.s126293",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Hashimoto 2021: Advances in Antiviral Therapy for Subacute Sclerosing Panencephalitis",
+      "url": "https://doi.org/10.3390/molecules26020427",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Garg 2024: Movement Disorders in Patients with Subacute Sclerosing Panencephalitis: A Systematic Review",
+      "url": "https://doi.org/10.1002/mdc3.14062",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Garg 2025: Subacute Sclerosing Panencephalitis: Recent Advances in Pathogenesis, Diagnosis, and Treatment",
+      "url": "https://doi.org/10.4103/aian.aian_1112_24",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Gunasekaran 2025: Subacute sclerosing panencephalitis",
+      "url": "https://doi.org/10.1016/j.spen.2025.101207",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Mubbashir 2025: Subacute Sclerosing Panencephalitis: Impact on Public Health, Current Insights, and Future Perspectives",
+      "url": "https://doi.org/10.1002/brb3.70292",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Dyken 1982: Long-term follow-up of patients with subacute sclerosing panencephalitis treated with inosiplex",
+      "url": "https://doi.org/10.1002/ana.410110407",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Jones 1982: Inosiplex therapy in subacute sclerosing panencephalitis. A multicentre, non-randomised study in 98 patients",
+      "url": "https://doi.org/10.1016/s0140-6736(82)92097-9",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Silverberg 1979: Inosiplex in the treatment of subacute sclerosing panencephalitis",
+      "url": "https://doi.org/10.1001/archneur.1979.00500420084012",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Eroglu 2008: Long-term follow-up of patients with adult-onset subacute sclerosing panencephalitis",
+      "url": "https://doi.org/10.1016/j.jns.2008.07.033",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Subacute sclerosing panencephalitis is a slowly progressive brain disorder caused by mutant measles virus. It usually appears years after measles, causing cognitive decline, periodic myoclonus, gait abnormalities, and vision loss.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Subacute sclerosing panencephalitis (SSPE) is a slowly progressive brain disorder caused by mutant measles virus."
+      },
+      {
+        "src": "S5",
+        "quote": "SSPE usually occurs 7–10 years after measles infection, but the latency varies from 1 month to 27 years."
+      },
+      {
+        "src": "S3",
+        "quote": "Clinically, SSPE is characterized by cognitive decline, periodic myoclonus, gait abnormalities, vision loss, and ultimately to a vegetative state."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The disease typically develops 7 to 10 years after a person has had measles, though the delay can range from 1 month to 27 years. The risk is highest for children who catch measles before the age of 2. The mutated virus spreads from cell to cell in the brain, causing inflammation, damage to the myelin sheath, and loss of nerve cells.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "SSPE usually occurs 7–10 years after measles infection, but the latency varies from 1 month to 27 years."
+        },
+        {
+          "src": "S9",
+          "quote": "The disease typically develops years after primary measles infection, with the highest risk observed in children infected before the age of 2 years."
+        },
+        {
+          "src": "S12",
+          "quote": "SSPE is a chronic disease of the central nervous system (CNS) that causes encephalitis, leading to the demyelination of neurons in the brain."
+        },
+        {
+          "src": "S12",
+          "quote": "The cell‐to‐cell fusion transfer and transneuronal viral spread take place due to the hyperfusogenicity of F protein"
+        },
+        {
+          "src": "S12",
+          "quote": "The persistent infection due to the mutated MeV leads to mononuclear inflammation, demyelination in the brain, and cell death of neurons and oligodendrocytes due to apoptosis."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for SSPE. Treatment focuses on managing symptoms and, in some cases, slowing the progression of the disease. Drugs such as inosine pranobex (isoprinosine) and interferon-alpha are commonly used, and ribavirin is given directly into the brain's fluid spaces in some centres. Supportive and palliative care are essential for all patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "While improvements in disease progression with immunomodulation may occur, overall there is no cure. Most therapies focus on supportive needs."
+        },
+        {
+          "src": "S5",
+          "quote": "Even though there are many drugs that have been tried in the treatment of SSPE, inosine pranobex, interferon alfa, ribavirin, and lamivudine are the most commonly used drugs in routine clinical practice."
+        },
+        {
+          "src": "S9",
+          "quote": "Symptomatic management and palliative care are needed in all patients."
+        },
+        {
+          "src": "S6",
+          "quote": "Ribavirin intracerebroventricular therapy has already been administered to several SSPE patients in Japan based on fundamental and clinical research findings from our group, with positive therapeutic effects reported in some patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: &lt;1 / 1 000 000. Annual incidence, United States: &lt;1 / 1 000 000. Annual incidence, India: 1-9 / 100 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "SSPE usually starts 7 to 10 years after a person has measles.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "SSPE usually occurs 7–10 years after measles infection, but the latency varies from 1 month to 27 years."
+        }
+      ],
+      "value": "7 to 10 years"
+    },
+    {
+      "text": "The main cause",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Subacute sclerosing panencephalitis (SSPE) is a slowly progressive brain disorder caused by mutant measles virus."
+        }
+      ],
+      "value": "Mutated measles virus"
+    },
+    {
+      "text": "The only proven way to prevent it",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A universal vaccination against measles is the only proven way to tackle this menace currently."
+        }
+      ],
+      "value": "Measles vaccination"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The risk of developing SSPE is highest for children who catch the measles virus before the age of 2.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The disease typically develops years after primary measles infection, with the highest risk observed in children infected before the age of 2 years."
+        }
+      ]
+    },
+    {
+      "text": "The virus does not fully clear from the body and enters the brain, where it hides from the immune system.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "While the acute infection is generally self-limiting, defective viral clearance can lead to the emergence of neurovirulent strains that undergo mutations within the host, evade immune surveillance, establishing chronic central nervous system (CNS) infection."
+        }
+      ]
+    },
+    {
+      "text": "The body's immune response to the virus causes inflammation in the brain, which damages the protective coating on nerve cells (myelin) and kills nerve cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The inflammatory response in the brain leads to extensive tissue damage."
+        },
+        {
+          "src": "S12",
+          "quote": "The persistent infection due to the mutated MeV leads to mononuclear inflammation, demyelination in the brain, and cell death of neurons and oligodendrocytes due to apoptosis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Adulthood: SSPE can occur in adults. In one study of 19 adult patients, the average age was 19.6 years.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Nineteen patients, 18 males and one female, ranging in age from 18 to 22, mean 19.6+/-1.5 years with SSPE were evaluated."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adult onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main part of the body affected is the brain. The disease causes inflammation, loss of the myelin coating on nerve cells, and shrinkage of the brain. This leads to a gradual loss of thinking, memory, and the ability to control movement.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinically, SSPE is characterized by cognitive decline, periodic myoclonus, gait abnormalities, vision loss, and ultimately to a vegetative state."
+        },
+        {
+          "src": "S5",
+          "quote": "Eventually, the MR images will reveal diffuse cortical atrophy, as evidenced by enlarged sulci and ventriculomegaly."
+        },
+        {
+          "src": "S12",
+          "quote": "SSPE is a chronic disease of the central nervous system (CNS) that causes encephalitis, leading to the demyelination of neurons in the brain."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Problems with the eyes are common and can sometimes be the first sign of the disease. These include inflammation of the retina and the layer behind it (chorioretinitis), swelling of the optic nerve, and loss of vision. In some cases, the retina can become scarred.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ocular findings are seen in almost 50% of cases. A variety of neuroopthalmological and retinal findings are associated with SSPE, and the classic lesion is focal necrotizing macular retinitis."
+        },
+        {
+          "src": "S5",
+          "quote": "Optic disc changes include papillitis, papilledema, and disc pallor. Retinal involvement may settle with time or eventually lead to scarring."
+        },
+        {
+          "src": "S9",
+          "quote": "Vision loss is a common presenting complaint in SSPE."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Nervous system (movement): The disease affects the parts of the brain that control movement. This can cause jerking movements (myoclonus), stiffness, unsteady walking (ataxia), and other movement problems. Seizures are also common.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Characteristic features include progressive neuropsychiatric issues, myoclonus, seizures, movement disorders and visual impairment."
+        },
+        {
+          "src": "S1",
+          "quote": "Myoclonus: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Spasticity: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ataxia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Movement",
+      "name": "Movement"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is based on a combination of the child's symptoms and specific tests. The key test is a spinal tap (lumbar puncture) to look for high levels of measles antibodies in the fluid around the brain and spinal cord (cerebrospinal fluid).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Definitive diagnosis requires demonstration of elevated measles antibody titers in cerebrospinal fluid (CSF)."
+        },
+        {
+          "src": "S9",
+          "quote": "Diagnosis is confirmed through cerebrospinal fluid analysis showing elevated antimeasles antibodies, characteristic periodic electroencephalography discharges, and neuroimaging findings like white matter hyperintensities and cerebral atrophy."
+        }
+      ]
+    },
+    {
+      "text": "An electroencephalogram (EEG), which records the brain's electrical activity, often shows a characteristic pattern of regular, high-voltage waves. This pattern is called Radermecker complexes. A brain scan (MRI) may show changes in the white matter and, in later stages, shrinkage of the brain.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "characteristic electroencepahlograhic findings that include periodic, generalized, bilaterally synchronous and symmetrical high-amplitude slow waves that recur at regular intervals of 5–15 seconds called periodic slow-wave complexes also known as “Radermecker” complexes."
+        },
+        {
+          "src": "S9",
+          "quote": "Magnetic resonance imaging (MRI) characteristically shows hyperintensities in the subcortical white matter, basal ganglia, and brainstem on T2-weighted images."
+        },
+        {
+          "src": "S9",
+          "quote": "In the advanced stages of the disease, marked cerebral atrophy along with the presence of multiple small white matter cystic lesions are significant findings"
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis can be difficult, especially in the early stages when symptoms are subtle and may be mistaken for a psychiatric problem or a learning difficulty. In developed countries, the diagnosis is often made late because the disease is so rare.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diagnosis of SSPE is often considered late in developed countries owing to its rare occurrence and the nonspecific clinical manifestations at onset."
+        },
+        {
+          "src": "S9",
+          "quote": "Patients with early subtle cognitive decline are often misinterpreted as having functional symptoms or malingering and may initially seek psychiatric evaluation."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "In the early stages, SSPE can be mistaken for a psychiatric illness or for a learning difficulty. It can also be confused with other conditions that cause seizures and movement problems, such as epilepsy, other viral brain infections, and a group of inherited brain disorders called leukodystrophies.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Differential diagnoses include epilepsy and psychiatric illnesses in early stages along with other viral encephalitides, atypical multiple sclerosis, leukodystrophies, variant Creutzfeldt–Jakob disease, and neurometabolic encephalopathies."
+        },
+        {
+          "src": "S9",
+          "quote": "Differential diagnoses for SSPE also include epileptic encephalopathies, like Dravet syndrome, Lennox-Gastaut syndrome, and West syndrome."
+        }
+      ],
+      "name": "Psychiatric illness, epilepsy, and other brain disorders"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Carbamazepine is a medicine that has been found to be helpful in controlling the jerking movements (myoclonus) in some people with SSPE. Other medicines for seizures, such as valproate and clobazam, are also used to manage symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Seizures and abnormal movements may respond to carbamazepine."
+        },
+        {
+          "src": "S9",
+          "quote": "Carbamazepine is commonly used for SSPE, showing efficacy in controlling myoclonus. Alternative medications, such as clobazam, levetiracetam, and valproate, are also considered viable options for controlling both myoclonus and seizures."
+        }
+      ],
+      "name": "Carbamazepine and other seizure medicines",
+      "use": "To control seizures and jerking movements",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A ketogenic diet is a special diet. It has been tried in SSPE and has been found to temporarily reduce the jerking movements and improve some symptoms in some people. It is not a cure.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ketogenic diet has also been tried; it was found to temporarily reduce the myoclonic jerks."
+        },
+        {
+          "src": "S9",
+          "quote": "It has shown promise in SSPE, temporarily improving myoclonic jerks, clinical symptoms, cognitive function, and EEG findings."
+        }
+      ],
+      "name": "Ketogenic diet",
+      "use": "To temporarily reduce jerking movements and improve symptoms",
+      "watch": "The effect is temporary.",
+      "standing": "In use"
+    },
+    {
+      "text": "Favipiravir and remdesivir are antiviral medicines that have shown activity against the measles virus in the laboratory. They are being investigated as possible treatments for SSPE, but there is not yet enough evidence to say they work in people.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Recent studies have investigated the potential role of other nucleic acid analogs, favipiravir and remdesivir, in SSPE."
+        },
+        {
+          "src": "S12",
+          "quote": "A study by Hashimoto et al. confirmed Favipiravir's antiviral activity against the SSPE virus for the first time by testing its efficacy against the MeV (Edmonston strain) and SSPE virus (Yamagata‐1 strain) in vitro."
+        },
+        {
+          "src": "S6",
+          "quote": "Remdesivir specifically inhibits polymerases of various RNA viruses, such as phyllovirus, henipavirus, and coronavirus, and exhibits broad spectrum activity against paramyxovirus infections, including those caused by measles virus."
+        }
+      ],
+      "name": "Favipiravir and remdesivir",
+      "use": "Being investigated as a treatment for SSPE",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Steroids and intravenous immunoglobulin (a treatment using antibodies from donated blood) are no longer recommended for SSPE.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Steroids and intravenous immunoglobulin are no longer recommended for the treatment of SSPE."
+        }
+      ],
+      "name": "Steroids and intravenous immunoglobulin",
+      "use": "Were once used for SSPE",
+      "watch": "No longer recommended.",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "SSPE is not an inherited condition. It is caused by a virus, so it cannot be passed from parent to child in the way that genetic diseases are. However, there are rare reports of more than one child in the same family being affected, which suggests that some people may have a genetic make-up that makes them more likely to develop SSPE after a measles infection. The genes involved are not yet known.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S12",
+          "quote": "a report revealed that affected children among the same sibling group, especially twins, suggested increased genetic association (Lebon et al.). Although, for familial forms of SSPE, the genes involved are unknown and require further investigation."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Mood and behaviour changes are a common early sign of SSPE. People with the condition may feel depressed, or show signs of a psychotic illness, such as hearing or seeing things that are not there. Atypical behaviour is very frequent, reported in 80 to 99% of cases. Depression is frequent, reported in 30 to 79% of cases.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Many patients initially present with psychiatric symptoms, including schizophrenia-like psychosis featuring hallucinations, delusions, and disorganized thinking."
+        },
+        {
+          "src": "S1",
+          "quote": "Atypical behavior: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Depression: Frequent (79-30%)."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "As the disease progresses, people with SSPE develop jerking movements and eventually become unable to move or speak at all. Periodic jerking movements cause walking difficulties and frequent falls.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Periodic myoclonus results in difficulties with walking and frequent falls."
+        },
+        {
+          "src": "S9",
+          "quote": "Eventually, they become akinetic and mute."
+        }
+      ],
+      "title": "Movement and daily care"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does inosine pranobex (isoprinosine) help?",
+      "a": {
+        "text": "Some studies suggest it helps. A large study of 98 patients found that those who took inosiplex lived significantly longer than those who did not. Another study found it had a beneficial effect in 10 of 15 patients.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "Inosiplex was administered to 98 patients with subacute sclerosing panencephalitis (SSPE) in the United States and Canada for variable periods of time up to 9.5 years."
+          },
+          {
+            "src": "S15",
+            "quote": "In the inosiplex-treated patients the actuarial probability of survival at 2, 4, 6, and 8 years from onset of SSPE was 78%, 69%, 65%, and 61%, compared with 38%, 20%, 14%, and 8% in a composite control group (p less than 0.01 for all four comparisons)."
+          },
+          {
+            "src": "S14",
+            "quote": "Inosiplex had an apparently beneficial effect on morbidity and mortality in 10 of the 15 patients tested."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies are less clear. One study of six patients found no clear benefit. A long-term follow-up of adult patients found that the treatment did not change the overall outcome.",
+        "evidence": [
+          {
+            "src": "S20",
+            "quote": "Six patients with subacute sclerosing panencephalitis were treated with the antiviral agent inosiplex."
+          },
+          {
+            "src": "S20",
+            "quote": "The effect of inosiplex in these patients is not evident since this group demonstrated a pattern of progression similar to that seen in subacute sclerosing panencephalitis without specific treatment."
+          },
+          {
+            "src": "S25",
+            "quote": "we suggest that isoprinosine alone or in combination with intraventricular interferon did not change the prognosis in long-term follow-up periods."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do we need to do to confirm the diagnosis?",
+        "How soon can we start treatment, and what are the first steps?",
+        "Who will be our main point of contact for questions and updates?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "What are the benefits and risks of the medicines you are recommending?",
+        "How will we know if the treatment is working, and how often will we be reviewed?",
+        "What should we do if we see any new or worsening symptoms?"
+      ]
+    },
+    {
+      "when": "For planning and support",
+      "qs": [
+        "What kind of support is available for us as a family, such as counselling or a support group?",
+        "How can we get help with school or work for our child?",
+        "What should we expect in the coming months, and how can we prepare?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact reason why some people develop SSPE after measles and others do not is not fully understood. The specific genes involved are not yet known. The cause of SSPE is not yet fully understood. For family forms of SSPE, the genes involved are unknown and need more study.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The pathogenesis of SSPE is yet to be elucidated"
+        },
+        {
+          "src": "S12",
+          "quote": "Although, for familial forms of SSPE, the genes involved are unknown and require further investigation."
+        }
+      ]
+    }
+  ]
+}

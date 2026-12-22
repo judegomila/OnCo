@@ -1,0 +1,575 @@
+{
+  "orpha": "699683",
+  "slug": "fibro-adipose-vascular-anomaly",
+  "name": "Fibro-adipose vascular anomaly",
+  "synonyms": [
+    "FAVA",
+    "Fibro-fatty vascular anomaly",
+    "Fibroadipose vascular anomaly"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:699683",
+      "url": "https://www.orpha.net/en/disease/detail/699683",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Wang 2020: Surgical Management of Fibroadipose Vascular Anomaly of the Lower Extremities",
+      "url": "https://doi.org/10.1097/bpo.0000000000001406",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Wang 2023: Fibro-adipose vascular anomaly (FAVA) - diagnosis, staging and management",
+      "url": "https://doi.org/10.1186/s13023-023-02961-6",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Shaikh 2024: Fibroadipose Vascular Anomaly: Diagnosis and Treatment",
+      "url": "https://doi.org/10.1016/j.tvir.2024.100961",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Xiong 2025: Clinicopathological Characteristics, Gene Mutations, and Treatment of Fibro-adipose Vascular Anomaly: A Case Series From China and Literature Review",
+      "url": "https://doi.org/10.1097/sap.0000000000004303",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Sun 2024: Progress about the fibro-adipose vascular anomaly: A review",
+      "url": "https://doi.org/10.1097/md.0000000000037225",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Fibro-adipose vascular anomaly is a rare, non-inherited growth of fat, scar-like tissue and abnormal veins in a limb muscle and fascia. It causes a painful lump that can slowly stiffen the joint.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Fibro-adipose vascular anomaly (FAVA) is a rare, complex mesenchymal entity with fibro-adipose venous infiltration of muscles and fascia. This condition is typically featured by localized swelling, severe and persistent pain, phlebectasia, contracture, and joint deformity of the affected limb."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Not applicable."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The usual presentation is a hard, enlarging intramuscular mass with persistent, severe pain and progressive limited joint movement. Pain is often worse with activity and may be only mildly relieved by elevation. Muscle atrophy and contracture develop slowly over years if not present at first.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Usually, children presented with an enlarging painful mass, local swelling, and progressive limited range of motion (Fig. ). The mass was typically hard on palpation. Pain was aggravated by exercise, and mildly mitigate by elevation of the affected limb. But the lesions didn’t shrink by elevating the limb on palpation. If limb atrophy and contracture were not present on initial presentation, they slowly developed within years."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually made from clinical features, ultrasound and MRI; biopsy is not routinely required. Misdiagnosis is frequent.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A clear diagnosis of FAVA can typically be established by physical examination, ultrasonography, and MRI."
+        },
+        {
+          "src": "S3",
+          "quote": "Based on all points above, it is not difficult to diagnose FAVA, so a biopsy is usually not required for diagnosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Misdiagnosis of this specific entity is frequent owing to the underrecognization, rarity, variable and overlapping symptoms, and confusing nomenclature of this condition."
+        }
+      ]
+    },
+    {
+      "text": "Management is surgery-based. In early stages, surgery alone can be curative. For unresectable lesions and major nerve involvement, oral sirolimus or alpelisib is used. Sclerotherapy is generally ineffective for long-term pain control and may worsen fibrosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Surgery-based comprehensive management can typically improve pain and contracture. Oral sirolimus or alpelisib plays an important role in treatment of unresectable lesions and major nerve involvement. Surgery alone can be curative in early stage FAVA."
+        },
+        {
+          "src": "S3",
+          "quote": "Sclerotherapy may mildly reduce pain shortly; however, it seems ineffective for pain control in the long term. Additionally, sclerotherapy may aggravate the fibrotic tissue producing, result in a nerve injury, and be potentially harmful to contracture."
+        }
+      ]
+    },
+    {
+      "text": "Genetic studies have found somatic, mosaic PIK3CA mutations in some lesions, placing FAVA within the PIK3CA-related overgrowth spectrum. The long-term risk of recurrence remains unknown.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Recently, somatic, mosaic gain-of-function mutations of the phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha (PIK3CA) gene were identified in FAVA lesion. It belongs to PIK3CA -related overgrowth spectrum (PROS)."
+        },
+        {
+          "src": "S3",
+          "quote": "Whether the disease would recur remains unknown because of a lack of long-term, prospective studies, especially in patients with potential residual disease in major nerve, although we have not yet observed local recurrence."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Most common site",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common location of FAVA was in the calf (49%), followed by the thigh (40%)."
+        }
+      ],
+      "value": "Calf"
+    },
+    {
+      "text": "Sex difference",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There was a female predominance, with 23 female (72%) and 9 male (28%) in the cohort."
+        }
+      ],
+      "value": "More common in girls"
+    },
+    {
+      "text": "Typical age at presentation",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Only one lesion was noticed during infancy; the remaining presented at age 1 to 20 years (median, 7 years)."
+        }
+      ],
+      "value": "Childhood to young adulthood"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The results point to the fascia, the thin layer of tissue under the skin, as the starting point. The condition may be caused by a group of cell signals called the PI3K/AKT/mTOR pathway.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These findings suggest a fascia origin of FAVA. Accordingly, some authors reported the mTOR pathway components were expressed in abnormal fibrous tissue, adipose tissue and vascular anomalies of FAVA, suggesting that FAVA might be a mesenchymal origin caused by PI3K/AKT/mTOR pathway."
+        }
+      ]
+    },
+    {
+      "text": "The growing mass replaces normal muscle and can surround nerves and veins.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dense fibro-adipose tissue was typically seen within individual muscles/groups, completely replacing the skeletal muscle along the muscular fascia."
+        },
+        {
+          "src": "S3",
+          "quote": "Lesions frequently surrounded the neurovascular structures within the leg. Nerves were encompassed in thick peri-neural venous anomaly, fat, and fibrosis."
+        }
+      ]
+    },
+    {
+      "text": "The child or young person notices a painful, enlarging lump in the limb.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Usually, children presented with an enlarging painful mass, local swelling, and progressive limited range of motion (Fig. )."
+        }
+      ]
+    },
+    {
+      "text": "If limb atrophy and contracture were not present at first, they can slowly develop within years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "If limb atrophy and contracture were not present on initial presentation, they slowly developed within years."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy: rarely, a lesion may be noticed in infancy, but this is uncommon.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Only one lesion was noticed during infancy; the remaining presented at age 1 to 20 years (median, 7 years)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Rarely noticed"
+    },
+    {
+      "text": "Childhood to young adulthood: in one study of 32 people, all but one presented between ages 1 and 20, with a median age of 7 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Only one lesion was noticed during infancy; the remaining presented at age 1 to 20 years (median, 7 years)."
+        },
+        {
+          "src": "S3",
+          "quote": "Thirty-two patients with FAVA were diagnosed and managed in our center."
+        }
+      ],
+      "age": "1 to 20 years",
+      "title": "Usual presentation"
+    },
+    {
+      "text": "After presentation: if limb atrophy and joint contracture were not present at first, they can slowly develop within years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "If limb atrophy and contracture were not present on initial presentation, they slowly developed within years."
+        }
+      ],
+      "age": "After presentation",
+      "title": "Progression"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main feature is dense tissue replacing muscle.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dense fibro-adipose tissue was typically seen within individual muscles/groups, completely replacing the skeletal muscle along the muscular fascia."
+        }
+      ],
+      "part": "Muscle",
+      "name": "Muscle"
+    },
+    {
+      "text": "Joint deformity with ankylosis and possible limb length discrepancy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "stage III (deformity stage) - Joint deformity with ankylosis and possible limb length discrepancy"
+        }
+      ],
+      "part": "Joint",
+      "name": "Joint"
+    },
+    {
+      "text": "Nerves can be surrounded by the lesion, causing neuropathic pain and, after surgery, persistent symptoms if the nerve is involved.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Lesions frequently surrounded the neurovascular structures within the leg. Nerves were encompassed in thick peri-neural venous anomaly, fat, and fibrosis."
+        },
+        {
+          "src": "S2",
+          "quote": "Lesions with direct nerve involvement were associated with persistent neuropathic symptoms at latest follow-up (P=0.002) as well as symptomatic residual disease and/or recurrence requiring further treatment (P=0.01)."
+        }
+      ],
+      "part": "Nerve",
+      "name": "Nerve"
+    },
+    {
+      "text": "Secondary changes can occur, but direct bone infiltration has not been observed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Direct bony infiltration by FAVA was not observed. Bony changes on images could be interpreted as secondary reactions, or results from extrinsic compression."
+        }
+      ],
+      "part": "Bone",
+      "name": "Bone"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is usually made from the clinical picture, ultrasound and MRI. A biopsy is not usually needed when the features are typical.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A clear diagnosis of FAVA can typically be established by physical examination, ultrasonography, and MRI."
+        },
+        {
+          "src": "S3",
+          "quote": "Based on all points above, it is not difficult to diagnose FAVA, so a biopsy is usually not required for diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "It is frequently misdiagnosed as a venous malformation, hemangioma or growing pain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most common previous diagnoses were venous malformation (VM) (n = 22), hemangioma (n = 5), arteriovenous malformation (n = 2), and growing pain (n = 2)"
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing for PIK3CA can support the diagnosis in atypical cases, but a mutation is not confirmatory on its own.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Therefore, PIK3CA mutation detecting in specimens can be considered to aid the diagnosis of FAVA if clinical features are atypical. But, it is noteworthy that somatic and mosaic PIK3CA mutation is not a confirmative term for FAVA diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The most common mistaken diagnosis is a venous malformation. On an MRI scan, FAVA shows signals that are the same brightness or brighter than normal on T1-weighted images. This happens because of extra fibrofatty tissue. A venous malformation looks darker on T1-weighted images and brighter on T2-weighted images.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most common previous diagnoses were venous malformation (VM) (n = 22), hemangioma (n = 5), arteriovenous malformation (n = 2), and growing pain (n = 2)"
+        },
+        {
+          "src": "S6",
+          "quote": "Venous malformations typically display low-density shadows on T1-weighted images and high-density shadows on T2-weighted images. Patients with venous malformations containing stones often exhibit clearer imaging on T2-weighted images. In contrast, FAVA demonstrates isointense or hyperintense signals on T1-weighted images due to the excessive proliferation of fibrofatty tissue."
+        }
+      ],
+      "name": "Venous malformation"
+    },
+    {
+      "text": "Arteriovenous malformations show direct connections from arteries to veins. FAVA does not have these connections.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In arteriovenous malformations, there is abnormal direct connectivity between the small arteries and veins, including a mixture of malformed blood vessels."
+        },
+        {
+          "src": "S3",
+          "quote": "There was no arterio-venous shunt or increase in the arterial flow on color Doppler interrogation."
+        }
+      ],
+      "name": "Arteriovenous malformation"
+    },
+    {
+      "text": "KT syndrome does not have the extra growth of fat tissue seen in FAVA.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Unlike FAVA, KT syndrome does not involve abnormal fat hyperplasia."
+        }
+      ],
+      "name": "Klippel-Trenaunay syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Oral sirolimus has been used for unresectable lesions and major nerve involvement. Long-term side effects are not yet known.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Oral sirolimus or alpelisib plays an important role in treatment of unresectable lesions and major nerve involvement."
+        },
+        {
+          "src": "S3",
+          "quote": "Long term side-effects of oral therapy remain unknown."
+        }
+      ],
+      "name": "Sirolimus",
+      "use": "For unresectable lesions and major nerve involvement",
+      "watch": "Long-term side effects unknown",
+      "standing": "In use"
+    },
+    {
+      "text": "Alpelisib has been used in one patient with reported pain control.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Oral alpelisib also successfully managed the pain in one patient."
+        }
+      ],
+      "name": "Alpelisib",
+      "use": "For pain control",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Sclerotherapy is generally ineffective for long-term pain control and may worsen fibrosis and contracture, though it may give short-term pain relief.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Sclerotherapy may mildly reduce pain shortly; however, it seems ineffective for pain control in the long term. Additionally, sclerotherapy may aggravate the fibrotic tissue producing, result in a nerve injury, and be potentially harmful to contracture."
+        }
+      ],
+      "name": "Sclerotherapy",
+      "use": "Sometimes used",
+      "watch": "Ineffective long-term; may worsen fibrosis and contracture",
+      "standing": "In use"
+    },
+    {
+      "text": "Percutaneous cryoablation has been used to control symptoms, with short-term pain relief reported, but some patients had recurrence of pain and contracture, and it is difficult to achieve complete ablation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Image-guided percutaneous cryoablation was also successfully used to control symptoms in FAVA at short-term follow-up. However, radical ablation is difficult to achieve with these treatments. Some authors reported contracture subsequently increased and pain recurred in some patients after cryoablation."
+        }
+      ],
+      "name": "Cryoablation",
+      "use": "To control pain and symptoms",
+      "watch": "Pain and contracture may recur; incomplete ablation",
+      "standing": "In use"
+    },
+    {
+      "text": "Tendon lengthening, transfer, neurolysis, capsulotomy and stretching exercises are used alongside surgery.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Personalized treatment was required in patients with stage III disease, including radical/partial/staged resection, Achilles lengthening/tenotomy, joint capsulotomy, neurolysis/neurectomy, tendon transfer, stretching exercises, and oral sirolimus/alpelisib."
+        }
+      ],
+      "name": "Rehabilitation and adjunctive procedures",
+      "use": "Alongside surgery",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical removal of the affected tissue can improve symptoms, and may cure the condition in early stages. In one study of 35 people, 14 had symptoms that came back or remained and needed more treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In carefully selected patients, surgical excision of FAVA results in improvement of symptoms. However, symptomatic residual disease and/or recurrence are not uncommon."
+        },
+        {
+          "src": "S3",
+          "quote": "Surgery alone can be curative in early stage FAVA."
+        },
+        {
+          "src": "S2",
+          "quote": "Between 2007 and 2016, all 35 patients that underwent excision of lower-extremity FAVA were retrospectively reviewed using a combination of medical records, radiologic findings, and telemedicine reviews."
+        },
+        {
+          "src": "S2",
+          "quote": "Fourteen patients (40%) had symptomatic residual disease or recurrence of FAVA requiring further treatment."
+        }
+      ],
+      "name": "Surgical excision",
+      "use": "To remove the lesion",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "FAVA is not inherited. It is caused by changes in the cells of the affected tissue, not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "Recently, somatic, mosaic gain-of-function mutations of the phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha (PIK3CA) gene were identified in FAVA lesion."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Stretching exercises can help improve limb atrophy and contracture.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "They can undergo subsequent stretching exercises when pain is resolved. Limb atrophy and contracture would be improved."
+        }
+      ],
+      "title": "School and daily activities"
+    },
+    {
+      "text": "Sirolimus has been reported to relieve pain and improve quality of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In literature, sirolimus has shown a rapid and promising outcome that resulted in relief of pain, regression of lesion, and improvement of quality of life in FAVA patients."
+        }
+      ],
+      "title": "Mental health and quality of life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is sclerotherapy useful?",
+      "a": {
+        "text": "One review states that interventional radiology procedures, including sclerotherapy, are effective in long-term control of symptoms.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Interventional radiology procedures, such as percutaneous cryoablation, sclerotherapy, and embolization, are effective in long term control of symptoms."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another source states that sclerotherapy is ineffective for long-term pain control and may worsen fibrosis and contracture.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Sclerotherapy may mildly reduce pain shortly; however, it seems ineffective for pain control in the long term. Additionally, sclerotherapy may aggravate the fibrotic tissue producing, result in a nerve injury, and be potentially harmful to contracture."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the stage of the lesion, and what does that mean for treatment?",
+        "Which muscles and nerves are involved, and how will that affect the plan?",
+        "Do we need genetic testing, and what would it change?"
+      ]
+    },
+    {
+      "when": "Before treatment",
+      "qs": [
+        "What are the expected benefits and risks of surgery in our case?",
+        "Is the lesion resectable, or would oral medication be more appropriate?",
+        "What will recovery look like, and how long will rehabilitation take?"
+      ]
+    },
+    {
+      "when": "During follow-up",
+      "qs": [
+        "How will we know if the lesion is coming back?",
+        "What symptoms should make us contact the team urgently?",
+        "What long-term effects might the treatment have on the limb?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known whether FAVA will recur, especially when there is residual disease near a major nerve, because long-term prospective studies are lacking.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Whether the disease would recur remains unknown because of a lack of long-term, prospective studies, especially in patients with potential residual disease in major nerve, although we have not yet observed local recurrence."
+        }
+      ]
+    },
+    {
+      "text": "The long-term side effects of oral sirolimus or alpelisib are not yet known.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Long term side-effects of oral therapy remain unknown."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause of FAVA is not fully understood. Changes in the PIK3CA gene are found in some cases, but not all.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The etiology of FAVA remains unclear."
+        },
+        {
+          "src": "S6",
+          "quote": "Whereas not all FAVA patients exhibited PIK3CA gene mutations, which is consistent with previous research by Luks et al, the role of PIK3CA gene mutations in lesion formation remains uncertain, with some scholars suggesting a lack of significant correlation between PIK3CA gene mutations and FAVA."
+        }
+      ]
+    }
+  ]
+}

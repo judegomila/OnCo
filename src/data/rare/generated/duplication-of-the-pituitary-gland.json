@@ -1,0 +1,570 @@
+{
+  "orpha": "314621",
+  "slug": "duplication-of-the-pituitary-gland",
+  "name": "Duplication of the pituitary gland",
+  "synonyms": [
+    "DPG-plus syndrome",
+    "Duplication of the pituitary gland-plus syndrome",
+    "Hypophyseal duplication"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:314621",
+      "url": "https://www.orpha.net/en/disease/detail/314621",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Noguchi 2017: Surgical Management of Duplication of the Pituitary Gland-Plus Syndrome With Epignathus, Cleft Palate, Duplication of Mandible, and Lobulated Tongue",
+      "url": "https://doi.org/10.1097/scs.0000000000003324",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Khwankaew 2024: Perinatal management for fetal oral epignathus with duplication of the pituitary gland (DPG)-plus syndrome: A case report and literature review",
+      "url": "https://doi.org/10.1002/ijgo.15766",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Prezioso 2021: Duplication of the Pituitary Gland (DPG)-Plus Syndrome Associated With Midline Anomalies and Precocious Puberty: A Case Report and Review of the Literature",
+      "url": "https://doi.org/10.3389/fendo.2021.685888",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Buasri 2025: New patients with duplication of the pituitary gland-plus syndrome, including a <i>PTCH2</i> variant and a literature review",
+      "url": "https://doi.org/10.1136/jmg-2024-110417",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Duplication of the pituitary gland-plus syndrome is a very rare developmental condition where the pituitary gland forms in two parts. It causes a wide range of midline defects, including cleft palate, brain and spine abnormalities, and often a mass in the mouth or nose.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Duplication of the pituitary gland (DPG)-plus syndrome is a very rare developmental disorder with few cases described in the literature and characterized by multiple midline and central nervous system malformations."
+      },
+      {
+        "src": "S5",
+        "quote": "Duplication of the pituitary gland (DPG)-plus syndrome is an extremely rare developmental malformation comprising duplicated pituitary glands, abnormal basilar artery, palatal cleft, nasopharyngeal/oropharyngeal teratoma and abnormal cervical spines."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Duplication of the pituitary gland-plus syndrome (DPG-plus) is an extremely rare developmental malformation. It is defined by the presence of two pituitary glands, alongside a constellation of other midline and central nervous system defects. The condition is thought to arise from a defect in blastogenesis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Duplication of the pituitary gland (DPG)-plus syndrome is an extremely rare developmental malformation comprising duplicated pituitary glands, abnormal basilar artery, palatal cleft, nasopharyngeal/oropharyngeal teratoma and abnormal cervical spines."
+        },
+        {
+          "src": "S4",
+          "quote": "It is likely induced by a blastogenesis defect and can be associated with endocrine anomalies, such as precocious or delayed puberty."
+        }
+      ]
+    },
+    {
+      "text": "The clinical presentation is highly variable but typically includes craniofacial anomalies such as cleft palate, hypertelorism (widely spaced eyes), and a bifid or duplicated tongue. A significant proportion of patients also have a nasopharyngeal or oropharyngeal mass, most commonly a teratoma. Vertebral malformations, particularly affecting the cervical spine, and central nervous system defects like agenesis of the corpus callosum are also frequent.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The leading anomalies identified were double pituitary gland (100%), defects of midline sella turcica (68.6%), cleft palate (68.6%), hypothalamic mass/enlargement (58.8%), intraoral teratoma/dermoid (58.8%), cleft/fusion or duplication of the vertebrae (56.9%), arterial abnormalities (43.1%) and bifid/trifid tongue (23.5%)."
+        },
+        {
+          "src": "S4",
+          "quote": "DPG-plus syndrome is usually related with multiple craniofacial anomalies like hypertelorism, cleft palate, craniopharyngeal canal, oropharyngeal teratomas, duplication of the sella, agenesis, or hypoplasia of the corpus callosum, broadening of the optic chiasma, duplication of the infundibulum, tubo-mamillary fusion, absent olfactory bulbs, duplication of the basilar artery, supernumerary teeth and duplication of the lips, tongue, and mandible."
+        }
+      ]
+    },
+    {
+      "text": "Endocrine dysfunction is a major clinical feature. This can manifest as central precocious puberty, particularly in females, or as hypogonadotropic hypogonadism with delayed sexual development, more commonly seen in males. Other endocrine issues such as hypothyroidism or hyperprolactinemia have been reported.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Endocrine alterations are frequent in DPG-plus syndrome. As shown in , many patients, such as the child reported in this case, show precocious puberty, others may present with hypogonadotropic hypogonadism with delayed sexual development, hypothyroidism, or hyperprolactinemia"
+        },
+        {
+          "src": "S5",
+          "quote": "About 81.8% (9/11) of the female patients developed precocious puberty, whereas none of the male patients experienced such a problem; instead, these male patients (2/2) had hypogonadotropic hypogonadism."
+        }
+      ]
+    },
+    {
+      "text": "The genetic basis of DPG-plus syndrome remains unclear. While no single causative gene has been confirmed, recent research has identified a variant in the PTCH2 gene, which is involved in the Sonic Hedgehog (SHH) signalling pathway. This has led to a hypothesis that the condition may result from a 'double hit' in SHH pathway genes, involving a combination of germline and somatic mutations or oligogenic inheritance.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We propose that DPG-plus syndrome may result from a double hit in one of the genes involved in SHH signalling, arising from a germline pathogenic variant with mosaicism for a somatic pathogenic variant or digenic/oligogenic inheritance of the SHH signalling-related genes."
+        },
+        {
+          "src": "S5",
+          "quote": "It is too premature to conclude that there is an association between PTCH2 and DPG-plus syndrome and that this variant predisposed the patient to the development of DPG-plus syndrome."
+        }
+      ]
+    },
+    {
+      "text": "Management focuses on addressing the specific anomalies present. This can involve surgical intervention for airway obstruction caused by oral or nasal masses, correction of cleft palate, and repair of tongue or mandibular duplication. Endocrinological monitoring may benefit individuals with early diagnoses.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Five days after birth, tracheotomy and epignathus resection were performed. At 7 months of age, the excess tissue of the duplicated mandible was resected at the area of adhesion on the lingual side, and the duplicated tongue and lip were reconstructed. A palatoplasty was performed at 20 months of age."
+        },
+        {
+          "src": "S5",
+          "quote": "Endocrinological monitoring may benefit individuals with early diagnoses, and further research is needed to provide a deeper understanding of the syndrome."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Extremely rare"
+    },
+    {
+      "text": "The most common associated features",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The leading anomalies identified were double pituitary gland (100%), defects of midline sella turcica (68.6%), cleft palate (68.6%), hypothalamic mass/enlargement (58.8%), intraoral teratoma/dermoid (58.8%), cleft/fusion or duplication of the vertebrae (56.9%), arterial abnormalities (43.1%) and bifid/trifid tongue (23.5%)."
+        }
+      ],
+      "value": "Double pituitary gland, defects of the midline sella turcica, cleft palate, hypothalamic mass/enlargement, and intraoral teratoma/dermoid"
+    },
+    {
+      "text": "Sex distribution",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "80% were female patients."
+        }
+      ],
+      "value": "More common in females"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or at birth"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "It is thought that the condition starts in blastogenesis. This is the early stage of growth that happens in the first 4 weeks after conception, before organs begin to form.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is hypothesized that it occurs during blastogenesis, a process that develops during the first 4 weeks of development, after conception and before organogenesis."
+        }
+      ]
+    },
+    {
+      "text": "This problem may involve the front part of the notochord and/or the precaudal plate splitting. This has not been shown in animal models.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It was proposed that the splitting of the rostral part of the notochord and/or precaudal plate could result in duplication of the hypophysis, double pituitary gland, palatal cleft and double tongue; however, this has not been proven by animal models."
+        }
+      ]
+    },
+    {
+      "text": "It has been suggested that the front part of the notochord and/or the precaudal plate splitting could cause a double pituitary gland, a cleft palate, and a double tongue. This has not been shown in animal models.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It was proposed that the splitting of the rostral part of the notochord and/or precaudal plate could result in duplication of the hypophysis, double pituitary gland, palatal cleft and double tongue; however, this has not been proven by animal models."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by a range of anomalies, including a double pituitary gland, defects of the midline sella turcica, cleft palate, hypothalamic mass or enlargement, intraoral teratoma or dermoid, cleft, fusion or duplication of the vertebrae, arterial abnormalities, and bifid or trifid tongue.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The leading anomalies identified were double pituitary gland (100%), defects of midline sella turcica (68.6%), cleft palate (68.6%), hypothalamic mass/enlargement (58.8%), intraoral teratoma/dermoid (58.8%), cleft/fusion or duplication of the vertebrae (56.9%), arterial abnormalities (43.1%) and bifid/trifid tongue (23.5%)."
+        }
+      ]
+    },
+    {
+      "text": "The abnormal development of the hypothalamus and pituitary gland may be clinically associated with endocrine abnormalities.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The hypothalamus and hypophysis involvement may be clinically associated with endocrine abnormalities."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition has an age of onset in infancy or the neonatal period. It may be identified in early infancy due to visible signs such as multiple malformations in the oral cavity.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S2",
+          "quote": "A 1-day-old male infant was referred to our department for evaluation of multiple malformations in his oral cavity."
+        }
+      ],
+      "age": "Birth to infancy",
+      "title": "Birth to infancy"
+    },
+    {
+      "text": "In early childhood, children may undergo several surgeries to correct the cleft palate, repair the tongue, and remove any remaining masses. Feeding difficulties may require a special tube.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At 7 months of age, the excess tissue of the duplicated mandible was resected at the area of adhesion on the lingual side, and the duplicated tongue and lip were reconstructed. A palatoplasty was performed at 20 months of age."
+        },
+        {
+          "src": "S5",
+          "quote": "The patient experienced multiple episodes of aspiration pneumonia during the age of 6–9 months due to oral motor dysfunction and gastro-oesophageal reflux disease, necessitating the placement of a gastrostomy tube for feeding."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Early childhood"
+    },
+    {
+      "text": "In later childhood, hormone problems may show up. In girls, this can include early breast development and faster growth. These children may develop hormone problems later in life because the link between the brain and the hormone glands is disrupted.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A 5.9-year-old female child was admitted to our Clinic for premature thelarche and acceleration of growth."
+        },
+        {
+          "src": "S5",
+          "quote": "Sporadically, the patients develop endocrinological abnormalities later in life as a consequence of the disrupted hypothalamic–pituitary–gonadal axis."
+        }
+      ],
+      "age": "Later childhood",
+      "title": "Later childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The pituitary gland and its stalk are duplicated. The floor of the third ventricle in the brain may be thickened, and the pituitary fossa (sella turcica) may be broad.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At birth, magnetic resonance imaging (MRI) was obtained and showed paired infundibula extending inferiorly to two small pituitary glands, and a broad pituitary fossa. There was also a characteristic thickening of the floor of the third ventricle extending from the median eminence to the mammillary bodies."
+        }
+      ],
+      "part": "Brain and pituitary",
+      "name": "Brain and pituitary"
+    },
+    {
+      "text": "Common features include a cleft palate, a duplicated tongue, widely spaced eyes (hypertelorism), and duplication of the mandible. A mass, often a teratoma, can grow in the mouth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "DPG-plus syndrome is usually related with multiple craniofacial anomalies like hypertelorism, cleft palate, craniopharyngeal canal, oropharyngeal teratomas, duplication of the sella, agenesis, or hypoplasia of the corpus callosum, broadening of the optic chiasma, duplication of the infundibulum, tubo-mamillary fusion, absent olfactory bulbs, duplication of the basilar artery, supernumerary teeth and duplication of the lips, tongue, and mandible."
+        }
+      ],
+      "part": "Face and mouth",
+      "name": "Face and mouth"
+    },
+    {
+      "text": "Problems with the spine bones are common. These can include splits or fusions of the spine bones, an open spinal cord, a double spinal cord, or a tethered cord.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Vertebral malformations are also reported in DPG-plus syndrome, and they are commonly characterized by cleft or fusion of the vertebral bodies, rachischisis or duplication of the spinal cord, and tethered cord."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spine"
+    },
+    {
+      "text": "The condition can affect the development of the brain, leading to issues such as agenesis (absence) or hypoplasia (underdevelopment) of the corpus callosum, the bundle of nerves connecting the two halves of the brain. This can be associated with developmental delays.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "DPG-plus syndrome is usually related with multiple craniofacial anomalies like hypertelorism, cleft palate, craniopharyngeal canal, oropharyngeal teratomas, duplication of the sella, agenesis, or hypoplasia of the corpus callosum, broadening of the optic chiasma, duplication of the infundibulum, tubo-mamillary fusion, absent olfactory bulbs, duplication of the basilar artery, supernumerary teeth and duplication of the lips, tongue, and mandible."
+        },
+        {
+          "src": "S5",
+          "quote": "Some cases were found to have mild to severe global developmental delays."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nervous system"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Endocrinological monitoring may benefit individuals with early diagnoses.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Endocrinological monitoring may benefit individuals with early diagnoses, and further research is needed to provide a deeper understanding of the syndrome."
+        }
+      ],
+      "organ": "Endocrine system",
+      "test": "Endocrine monitoring",
+      "who": "Individuals with DPG-plus syndrome",
+      "start": "Early diagnosis",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The prenatal diagnosis of epignathus presents a unique challenge for physicians, with differential diagnosis usually based on the anatomic location of the tumor. Postnatally, the condition may be identified when an infant is referred for evaluation of multiple malformations in the oral cavity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The prenatal diagnosis of epignathus presents a unique challenge for physicians. Differential diagnosis is usually based on the anatomic location of the tumor."
+        },
+        {
+          "src": "S2",
+          "quote": "A 1-day-old male infant was referred to our department for evaluation of multiple malformations in his oral cavity."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can involve brain and pituitary imaging, such as an MRI, which may show paired infundibula extending to two small pituitary glands and a broad pituitary fossa.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At birth, magnetic resonance imaging (MRI) was obtained and showed paired infundibula extending inferiorly to two small pituitary glands, and a broad pituitary fossa."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test may be done to look for a cause. This can include a chromosomal microarray. A chromosomal microarray can rule out large missing or extra pieces of DNA. It is too early to say that specific gene changes, like PTCH2, are linked to DPG-plus syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Based on the CMA analysis, we excluded genomic imbalance due to chromosomal microdeletion/microduplication as the cause underlying DPG-plus syndrome in the present patients."
+        },
+        {
+          "src": "S5",
+          "quote": "It is too premature to conclude that there is an association between PTCH2 and DPG-plus syndrome and that this variant predisposed the patient to the development of DPG-plus syndrome."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "A growth in the mouth or nose in DPG-plus syndrome, such as epignathus, can be mistaken for other types of tumours. The diagnosis is based on the location of the mass and the presence of other associated anomalies.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Differential diagnosis is usually based on the anatomic location of the tumor. Typical prenatal ultrasound characteristics of epignathus include a mixed solid and cystic lesion with vascularity in the solid component, originating from the hard or soft palate, and it is often associated with other anomalies such as craniofacial clefts or trans-sphenoidal intracranial extension."
+        }
+      ],
+      "name": "Other oral or nasal tumours"
+    },
+    {
+      "text": "The endocrine problems, particularly precocious puberty, can be mistaken for other causes of early puberty. A full clinical and imaging assessment is needed to identify the underlying DPG-plus syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This case shows that DPG-plus syndrome must be considered in presence of midline and craniofacial malformations and endocrinological evaluations should be performed for the prompt and appropriate management of pubertal anomalies."
+        }
+      ],
+      "name": "Other causes of precocious puberty"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery can be used to address physical anomalies. This includes removing oral or nasal masses (like teratomas), repairing the cleft palate, and reconstructing the duplicated tongue, lip, or mandible.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Five days after birth, tracheotomy and epignathus resection were performed. At 7 months of age, the excess tissue of the duplicated mandible was resected at the area of adhesion on the lingual side, and the duplicated tongue and lip were reconstructed. A palatoplasty was performed at 20 months of age."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To remove masses, repair clefts, and reconstruct duplicated structures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For endocrine problems like central precocious puberty, treatment with a GnRH analogue (such as triptorelin) is used. This medicine slows down the process of puberty, helping to protect the child's final height and manage the physical changes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The child started suppression treatment with Triptorelin depot, and it is still ongoing. In particular, as current international guidelines for the treatment of Central Precocious Puberty suggest, she is doing intramuscular administration of 3,75 mg Triptorelin, every 28 days."
+        },
+        {
+          "src": "S4",
+          "quote": "After 6 months of therapy, height velocity rate was stabilized to a normal rate; after 1 year of therapy, her bone age was less accelerated (advanced of about 18 months instead of 3 years), with improvement in prediction of final height."
+        }
+      ],
+      "name": "GnRH analogues (e.g., Triptorelin)",
+      "use": "To treat central precocious puberty",
+      "watch": "Treatment is long-term and requires regular monitoring of growth and bone age.",
+      "standing": "In use"
+    },
+    {
+      "text": "If a child is found to have central adrenal insufficiency (low cortisol production), they may be treated with hydrocortisone, a steroid hormone. This is given as a low-dose medication.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Evaluation for pituitary hormones was done, which indicated normal thyroid functions and a low level of morning cortisol at 0.53 µg/dL (normal range 5–25 µg/dL) with ACTH 25.8 pg/mL (normal range 15–20 µg/dL), leading to a suspicion of central adrenal insufficiency. Treatment with a low dose of hydrocortisone was given."
+        }
+      ],
+      "name": "Hydrocortisone",
+      "use": "To treat central adrenal insufficiency",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Blastogenesis defects are sporadic and have a low empiric recurrence risk.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Blastogenesis defects are sporadic and have a low empiric recurrence risk."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    },
+    {
+      "text": "The condition is more common in females, but the reason for this is not known. There are no recognized genetic mutations associated with the syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "DPG-plus syndrome affects female patients more than male patients, with a 4:1 ratio, but there is yet no explanation for this discrepancy."
+        },
+        {
+          "src": "S4",
+          "quote": "There are no recognized genetic mutations associated with DPG-plus syndrome."
+        }
+      ],
+      "q": "Why is it more common in girls?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In two reported cases, children with DPG-plus syndrome had delays in development, especially in speech and language. One child also had attention and hyperactivity problems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Her developmental milestones were normal except for the delayed expressive language, in which she could speak a few one-syllable words."
+        },
+        {
+          "src": "S5",
+          "quote": "The patient is 4 years old, has normal growth parameters (75th centile for weight and height) and has achieved psychomotor development with mildly delayed language expression and mild attention deficit and hyperactivity noted."
+        }
+      ],
+      "title": "Development and learning"
+    },
+    {
+      "text": "In one reported case, a child had feeding challenges in infancy due to oral motor dysfunction and gastro-oesophageal reflux disease, which led to aspiration pneumonia (food or liquid going into the lungs). This child needed a gastrostomy tube (a feeding tube into the stomach) for feeding.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The patient experienced multiple episodes of aspiration pneumonia during the age of 6–9 months due to oral motor dysfunction and gastro-oesophageal reflux disease, necessitating the placement of a gastrostomy tube for feeding."
+        }
+      ],
+      "title": "Feeding"
+    },
+    {
+      "text": "Endocrinological monitoring may benefit individuals with early diagnoses.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Endocrinological monitoring may benefit individuals with early diagnoses, and further research is needed to provide a deeper understanding of the syndrome."
+        }
+      ],
+      "title": "Endocrine health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the cause of DPG-plus syndrome?",
+      "a": {
+        "text": "One idea is that the problem starts in blastogenesis. This is the early stage of growth that happens in the first 4 weeks after conception, before organs begin to form.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "It is hypothesized that it occurs during blastogenesis, a process that develops during the first 4 weeks of development, after conception and before organogenesis."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another, more recent hypothesis is that it may be a genetic condition resulting from a 'double hit' in genes involved in the Sonic Hedgehog (SHH) signalling pathway.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "We propose that DPG-plus syndrome may result from a double hit in one of the genes involved in SHH signalling, arising from a germline pathogenic variant with mosaicism for a somatic pathogenic variant or digenic/oligogenic inheritance of the SHH signalling-related genes."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific anomalies does my child have, and how will they be managed?",
+        "What is the plan for surgery, and how many procedures might be needed?",
+        "Who will be on the team caring for my child, and how will they work together?"
+      ]
+    },
+    {
+      "when": "During follow-up",
+      "qs": [
+        "What signs of endocrine problems should we watch for?",
+        "How often will my child need to see an endocrinologist?",
+        "What can we do to support my child's development and learning?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What is the long-term outlook for my child?",
+        "Is there a risk of the condition happening again in our family?",
+        "Are there any support groups or resources for families with DPG-plus syndrome?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of DPG-plus syndrome is not known. There are no known gene changes linked to the syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The aetiology of this disorder is unknown."
+        },
+        {
+          "src": "S4",
+          "quote": "There are no recognized genetic mutations associated with DPG-plus syndrome."
+        }
+      ]
+    },
+    {
+      "text": "The reason why the condition is much more common in females than in males is not understood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "DPG-plus syndrome affects female patients more than male patients, with a 4:1 ratio, but there is yet no explanation for this discrepancy."
+        }
+      ]
+    },
+    {
+      "text": "The long-term progression and full range of possible health issues in people with DPG-plus syndrome are not fully known, due to the extreme rarity of the condition and the small number of reported cases.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "With less than 60 cases reported worldwide, the condition’s aetiology, clinical progression and prevalence remain extremely limited."
+        }
+      ]
+    }
+  ]
+}

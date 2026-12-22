@@ -1,0 +1,375 @@
+{
+  "orpha": "1198",
+  "slug": "colonic-atresia",
+  "name": "Colonic atresia",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1198",
+      "url": "https://www.orpha.net/en/disease/detail/1198",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Karnak 2001: Colonic atresia: surgical management and outcome",
+      "url": "https://doi.org/10.1007/s003830100009",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Pohlson 1988: Individualized management of colonic atresia",
+      "url": "https://doi.org/10.1016/s0002-9610(88)80146-6",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Cox 2005: Colonic atresia: spectrum of presentation and pitfalls in management. A review of 14 cases",
+      "url": "https://doi.org/10.1007/s00383-005-1488-4",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Saha 2018: Demographic Study and Management of Colonic Atresia: Single-Center Experience with Review of Literature",
+      "url": "https://doi.org/10.4103/jiaps.jiaps_219_17",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Dassinger 2009: Management of colonic atresia with primary resection and anastomosis",
+      "url": "https://doi.org/10.1007/s00383-009-2401-3",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Haxhija 2011: Management of isolated and associated colonic atresia",
+      "url": "https://doi.org/10.1007/s00383-010-2802-3",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Ladan 2023: Colonic atresia and hirschsprung disease: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s13256-023-03969-z",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Cabrera 2021: Colonic atresia: a rare entity in the newborn. A six-case report and a bibliographic review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33826259/",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Patoulias 2019: Early diagnosis and surgical intervention untie the Gordian knot in newborns with colonic atresia: report of two cases and review of the literature",
+      "url": "https://doi.org/10.24425/fmc.2019.131137",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Colonic atresia is a rare birth defect that causes bowel obstruction in newborns.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Colonic atresia (CA) is a very rare cause of intestinal obstruction"
+      },
+      {
+        "src": "S11",
+        "quote": "Colonic atresia is a rare malformation accounting for 1.8-15% of all intestinal atresias."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Colonic atresia is a rare congenital condition where the colon is blocked. It is one of the least common causes of neonatal intestinal obstruction, accounting for less than 10% of gastrointestinal atresias. It can be associated with other birth defects such as gastroschisis or multiple small-intestinal atresias.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Atresia of the colon represents the least common cause of neonatal intestinal obstruction, comprising less than 10 percent of gastrointestinal atresias."
+        },
+        {
+          "src": "S2",
+          "quote": "Associated anomalies were multiple small-intestinal atresias (MSIA) (n=4), gastroschisis (GS) (n=2), pyloric atresia (n=1), Hirschsprung's disease (n=1), and complex urologic abnormalities (n=1)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can involve imaging such as abdominal X-rays and contrast enemas. In some cases, prenatal ultrasound can detect colonic dilation, leading to a diagnosis before birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Plain abdominal X-ray films showed findings of intestinal obstruction in 14 cases; a barium enema demonstrated a distal atretic segment and microcolon in 4."
+        },
+        {
+          "src": "S12",
+          "quote": "The second case was a type III atresia at the level of the ascending colon, which was early diagnosed via pregenital ultrasonography, in which colonic dilation was depicted."
+        }
+      ]
+    },
+    {
+      "text": "Surgical management varies depending on the patient's condition and the presence of associated anomalies. A staged approach involving an initial colostomy followed by a definitive repair is the preferred choice. The choice of surgery is individualized.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Operative therapy of colonic atresia should be individualized, based on the condition of the patient at presentation and the presence of associated birth defects."
+        },
+        {
+          "src": "S5",
+          "quote": "Staged procedure with initial colostomy followed by definitive procedure is the preferred choice."
+        }
+      ]
+    },
+    {
+      "text": "Outcomes are generally excellent for isolated colonic atresia, with a short hospital stay. However, the presence of associated anomalies can complicate the clinical course.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Isolated colonic atresia is amenable with a short hospital stay and an excellent outcome."
+        },
+        {
+          "src": "S2",
+          "quote": "The type of surgery (primary anastomosis without prior colostomy) and associated abnormalities are the major determinants of poor outcome."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Colonic atresia is a rare cause of bowel obstruction in newborns.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Colonic atresia (CA) is a very rare cause of intestinal obstruction"
+        }
+      ],
+      "value": "Rare birth defect"
+    },
+    {
+      "text": "It accounts for less than 10% of all gastrointestinal atresias, making it one of the least common causes of neonatal intestinal obstruction.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Atresia of the colon represents the least common cause of neonatal intestinal obstruction, comprising less than 10 percent of gastrointestinal atresias."
+        }
+      ],
+      "value": "Less than 10% of GI atresias"
+    },
+    {
+      "text": "Surgical management is individualized, with options including a staged approach involving an initial colostomy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Operative therapy of colonic atresia should be individualized, based on the condition of the patient at presentation and the presence of associated birth defects."
+        },
+        {
+          "src": "S5",
+          "quote": "Staged procedure with initial colostomy followed by definitive procedure is the preferred choice."
+        }
+      ],
+      "value": "Individualized surgery"
+    },
+    {
+      "text": "Outcomes are generally excellent for isolated colonic atresia, but associated anomalies can complicate the clinical course.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Isolated colonic atresia is amenable with a short hospital stay and an excellent outcome."
+        },
+        {
+          "src": "S2",
+          "quote": "The type of surgery (primary anastomosis without prior colostomy) and associated abnormalities are the major determinants of poor outcome."
+        }
+      ],
+      "value": "Excellent outcome if isolated"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Clinical signs of colonic atresia include abdominal distension, absence of defecation, and bilious to fecal vomit.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The most relevant clinical signs included abdominal distension, absence of defecation, and bilious to fecal vomit."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is made through imaging, such as abdominal X-rays and contrast enemas, which show the blockage and the state of the bowel.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Plain abdominal X-ray films showed findings of intestinal obstruction in 14 cases; a barium enema demonstrated a distal atretic segment and microcolon in 4."
+        }
+      ]
+    },
+    {
+      "text": "Treatment by operation for colonic atresia (a blockage in the large bowel present at birth) is planned for each child. The plan depends on how the child is when they arrive and whether they have other birth defects.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Operative therapy of colonic atresia should be individualized, based on the condition of the patient at presentation and the presence of associated birth defects."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Colonic atresia is a congenital condition, meaning it is present at birth. Symptoms typically appear in the first few days of life, such as abdominal distension and failure to pass meconium.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        },
+        {
+          "src": "S11",
+          "quote": "The most relevant clinical signs included abdominal distension, absence of defecation, and bilious to fecal vomit."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Symptoms at birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "The colon is the main part of the body affected by colonic atresia. The blockage can occur in different parts of the colon, such as the transverse or sigmoid colon.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The most common site was transverse colon ( n = 5)."
+        },
+        {
+          "src": "S12",
+          "quote": "The first case was a type I sigmoid atresia."
+        }
+      ],
+      "part": "Colon",
+      "name": "Colonic blockage"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is typically made through imaging such as abdominal X-rays and contrast enemas. In some cases, prenatal ultrasound can detect colonic dilation, leading to a diagnosis before birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Plain abdominal X-ray films showed findings of intestinal obstruction in 14 cases; a barium enema demonstrated a distal atretic segment and microcolon in 4."
+        },
+        {
+          "src": "S12",
+          "quote": "The second case was a type III atresia at the level of the ascending colon, which was early diagnosed via pregenital ultrasonography, in which colonic dilation was depicted."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Colonic atresia can be associated with other conditions, such as Hirschsprung's disease or multiple small-intestinal atresias. Hirschsprung's disease is a rare association and is usually diagnosed as a complication of atresia treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Associated anomalies were multiple small-intestinal atresias (MSIA) (n=4), gastroschisis (GS) (n=2), pyloric atresia (n=1), Hirschsprung's disease (n=1), and complex urologic abnormalities (n=1)."
+        },
+        {
+          "src": "S10",
+          "quote": "Hirschsprung Disease is a rare association of Colon atresia and is usually diagnosed as a complication of atresia treatment."
+        }
+      ],
+      "name": "Hirschsprung's disease"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Primary anastomosis is a surgical approach suitable for uncomplicated colonic atresia, which can be managed with little morbidity.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Uncomplicated colonic atresia can be managed by primary repair with little morbidity."
+        }
+      ],
+      "name": "Primary anastomosis",
+      "use": "To manage uncomplicated colonic atresia",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A staged approach involves creating an initial colostomy, followed by a definitive repair at a later date. This is the preferred choice in some studies.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Staged procedure with initial colostomy followed by definitive procedure is the preferred choice."
+        }
+      ],
+      "name": "Staged repair with colostomy",
+      "use": "To manage colonic atresia",
+      "watch": "Requires multiple surgeries",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance pattern for colonic atresia is listed as not applicable.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is colonic atresia inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The long-term outlook for colonic atresia is generally excellent.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Long-term outlook, as in small bowel atresia is generally excellent."
+        }
+      ],
+      "title": "Long-term outlook"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is primary anastomosis or a staged approach better?",
+      "a": {
+        "text": "Some sources suggest that primary anastomosis is suitable for uncomplicated cases, with little morbidity.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Uncomplicated colonic atresia can be managed by primary repair with little morbidity."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources recommend a staged approach with an initial colostomy as the preferred choice.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Staged procedure with initial colostomy followed by definitive procedure is the preferred choice."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What type of surgery is recommended for my child, and why?",
+        "What are the risks of the chosen surgical approach?",
+        "How will my child's bowel function after the surgery?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "What signs should I watch for that might indicate a complication?",
+        "How long will my child be in the hospital?",
+        "What follow-up care is needed after the surgery?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "Will my child need any further surgeries?",
+        "Are there any long-term effects on bowel function?",
+        "How can I support my child's nutrition and growth?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

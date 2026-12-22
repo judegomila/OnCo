@@ -1,0 +1,553 @@
+{
+  "orpha": "99950",
+  "slug": "charcot-marie-tooth-disease-type-4d",
+  "name": "Charcot-Marie-Tooth disease type 4D",
+  "synonyms": [
+    "CMT4D",
+    "HMSN, Lom type",
+    "HMSN-Lom",
+    "Hereditary motor and sensory neuropathy, Lom type"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:99950",
+      "url": "https://www.orpha.net/en/disease/detail/99950",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Pareyson 2009: Diagnosis, natural history, and management of Charcot-Marie-Tooth disease",
+      "url": "https://doi.org/10.1016/s1474-4422(09)70110-3",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Laurá 2018: Prevalence and orthopedic management of foot and ankle deformities in Charcot-Marie-Tooth disease",
+      "url": "https://doi.org/10.1002/mus.25724",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Hoyle 2015: The genetics of Charcot-Marie-Tooth disease: current trends and future implications for diagnosis and management",
+      "url": "https://doi.org/10.2147/tacg.s69969",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Corrado 2016: Rehabilitation Management of the Charcot-Marie-Tooth Syndrome: A Systematic Review of the Literature",
+      "url": "https://doi.org/10.1097/md.0000000000003278",
+      "kind": "guideline"
+    },
+    "S12": {
+      "label": "Morena 2019: Charcot-Marie-Tooth: From Molecules to Therapy",
+      "url": "https://doi.org/10.3390/ijms20143419",
+      "kind": "review"
+    },
+    "S21": {
+      "label": "Pareyson 2011: Ascorbic acid in Charcot-Marie-Tooth disease type 1A (CMT-TRIAAL and CMT-TRAUK): a double-blind randomised trial",
+      "url": "https://doi.org/10.1016/s1474-4422(11)70025-4",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Attarian 2014: An exploratory randomised double-blind and placebo-controlled phase 2 study of a combination of baclofen, naltrexone and sorbitol (PXT3003) in patients with Charcot-Marie-Tooth disease type 1A",
+      "url": "https://doi.org/10.1186/s13023-014-0199-0",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Charcot-Marie-Tooth disease type 4D is an inherited nerve condition that can cause distal muscle weakness in the legs and arms. It is caused by changes in the NDRG1 gene and is passed from both parents.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Charcot-Marie-Tooth disease type 4D. ORPHA:99950. Also called: CMT4D; HMSN, Lom type; HMSN-Lom; Hereditary motor and sensory neuropathy, Lom type.\nGenes: NDRG1.\nAge of onset: Adolescent, Childhood.\nInheritance: Autosomal recessive."
+      },
+      {
+        "src": "S1",
+        "quote": "Distal lower limb muscle weakness: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Distal upper limb muscle weakness: Occasional (29-5%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Charcot-Marie-Tooth disease type 4D (CMT4D) is an autosomal recessive form of Charcot-Marie-Tooth disease caused by changes in the NDRG1 gene. It is also known as hereditary motor and sensory neuropathy, Lom type. The condition typically begins in childhood or adolescence and is characterised by a demyelinating peripheral neuropathy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Charcot-Marie-Tooth disease type 4D. ORPHA:99950. Also called: CMT4D; HMSN, Lom type; HMSN-Lom; Hereditary motor and sensory neuropathy, Lom type.\nGenes: NDRG1.\nAge of onset: Adolescent, Childhood.\nInheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Demyelinating peripheral neuropathy: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The most common features are very frequent (occurring in 80-99% of people) and include decreased motor nerve conduction velocity, decreased amplitude of sensory action potentials, and distal lower limb muscle weakness. Frequent features (occurring in 30-79%) include sensorineural hearing impairment, motor delay, abnormal foot morphology, unsteady gait, distal muscle weakness, and lower limb amyotrophy (muscle wasting).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Decreased motor nerve conduction velocity: Very frequent (99-80%). Decreased amplitude of sensory action potentials: Very frequent (99-80%). Demyelinating peripheral neuropathy: Very frequent (99-80%). Distal lower limb muscle weakness: Very frequent (99-80%). Sensorineural hearing impairment: Frequent (79-30%). Motor delay: Frequent (79-30%). Abnormal foot morphology: Frequent (79-30%). Unsteady gait: Frequent (79-30%). Distal muscle weakness: Frequent (79-30%). Lower limb amyotrophy: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Occasional features (occurring in 5-29%) include split hand, pes cavus (high-arched feet), hammertoe, postural tremor, inability to walk, kyphoscoliosis (curvature of the spine), distal sensory impairment, somatic sensory dysfunction, proximal muscle weakness, distal upper limb muscle weakness, upper limb amyotrophy, and skewfoot.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Split hand: Occasional (29-5%). Pes cavus: Occasional (29-5%). Hammertoe: Occasional (29-5%). Postural tremor: Occasional (29-5%). Inability to walk: Occasional (29-5%). Kyphoscoliosis: Occasional (29-5%). Distal sensory impairment: Occasional (29-5%). Somatic sensory dysfunction: Occasional (29-5%). Proximal muscle weakness: Occasional (29-5%). Distal upper limb muscle weakness: Occasional (29-5%). Upper limb amyotrophy: Occasional (29-5%). Skewfoot: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no specific drug therapy for Charcot-Marie-Tooth disease. Management is supportive and focuses on rehabilitation therapy and surgical procedures for skeletal deformities. Animal models have shown promising results for progesterone antagonists, neurotrophic factors, ascorbic acid, and curcumin, but these have not yet been proven effective in humans for this specific subtype.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there is no drug therapy for Charcot-Marie-Tooth disease, and rehabilitation therapy and surgical procedures for skeletal deformities are the only available treatments, although best practice has not been defined. Animal models are proving useful for the identification of therapeutic targets and approaches. Progesterone antagonists, neurotrophic factors, ascorbic acid, and curcumin have shown promising results in experimental models, and ascorbic acid is being studied in large randomised controlled trials."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The gene responsible for this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: NDRG1."
+        }
+      ],
+      "value": "NDRG1"
+    },
+    {
+      "text": "How the condition is passed down in families.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "The typical age when symptoms first appear.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Childhood."
+        }
+      ],
+      "value": "Childhood or adolescence"
+    },
+    {
+      "text": "The frequency of the main nerve problem in this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Demyelinating peripheral neuropathy: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (80-99%)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the NDRG1 gene is inherited from both parents.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: NDRG1.\nAge of onset: Adolescent, Childhood.\nInheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "Nerve tests often show decreased motor nerve conduction velocity and decreased amplitude of sensory action potentials.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Decreased motor nerve conduction velocity: Very frequent (99-80%). Decreased amplitude of sensory action potentials: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "This results in muscle weakness and wasting, particularly in the lower limbs, and can lead to an unsteady gait and abnormal foot shape.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Distal lower limb muscle weakness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Unsteady gait: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Distal muscle weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Lower limb amyotrophy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal foot morphology: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms typically begin in childhood or adolescence.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Childhood."
+        }
+      ],
+      "age": "Childhood or adolescence",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Muscle weakness and wasting (amyotrophy) are very common in the lower limbs and can also affect the upper limbs. This can lead to an unsteady gait and, in some cases, an inability to walk.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Distal lower limb muscle weakness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Unsteady gait: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Distal muscle weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Lower limb amyotrophy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Inability to walk: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Distal upper limb muscle weakness: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Upper limb amyotrophy: Occasional (29-5%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "Abnormal foot morphology is frequent, and occasional features include pes cavus (high-arched feet), hammertoe, and skewfoot. Kyphoscoliosis (curvature of the spine) is also an occasional feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal foot morphology: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pes cavus: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hammertoe: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Kyphoscoliosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Skewfoot: Occasional (29-5%)."
+        }
+      ],
+      "part": "Feet and spine",
+      "name": "Feet and spine"
+    },
+    {
+      "text": "Sensorineural hearing impairment is a frequent feature of this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors diagnose the condition by looking closely at symptoms and how it runs in families. They also use nerve tests and DNA checks. Research now focuses on understanding how the disease changes over time and finding treatments that work.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnostic approach requires careful assessment of clinical presentation and mode of inheritance, nerve-conduction studies, and DNA testing, and current research is focused on assessing natural history and finding effective treatments."
+        }
+      ]
+    },
+    {
+      "text": "Nerve-conduction studies are used to confirm a clinically suspected sensorimotor polyneuropathy and to classify it into demyelinating versus axonal subtypes. In Charcot-Marie-Tooth disease type 4D, a demyelinating peripheral neuropathy is very frequent.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "EDx can be used to confirm a clinically suspected sensorimotor polyneuropathy and exclude other possible mimicking conditions such as hereditary motor neuropathy or distal myopathy. Motor conduction velocities on nerve conduction study are particularly helpful to classify sensorimotor polyneuropathies into demyelinating versus axonal pathophysiological subtypes."
+        },
+        {
+          "src": "S1",
+          "quote": "Charcot-Marie-Tooth disease type 4D. ORPHA:99950. Also called: CMT4D; HMSN, Lom type; HMSN-Lom; Hereditary motor and sensory neuropathy, Lom type.\nGenes: NDRG1.\nAge of onset: Adolescent, Childhood.\nInheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Demyelinating peripheral neuropathy: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Finding the exact gene fault is very important. It helps doctors predict how the illness will go. It also helps families understand how it is passed on. In the future, it may allow treatments aimed at the specific fault. The gene linked to Charcot-Marie-Tooth disease type 4D is NDRG1.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The genetic diagnosis of CMT is critical for accurate prognostication, genetic counseling, and in the future, specific targeted therapies."
+        },
+        {
+          "src": "S1",
+          "quote": "Charcot-Marie-Tooth disease type 4D. ORPHA:99950. Also called: CMT4D; HMSN, Lom type; HMSN-Lom; Hereditary motor and sensory neuropathy, Lom type.\nGenes: NDRG1.\nAge of onset: Adolescent, Childhood.\nInheritance: Autosomal recessive."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Charcot-Marie-Tooth disease can be mistaken for other conditions, such as hereditary motor neuropathy or distal myopathy. Electrodiagnostic studies can help exclude these conditions.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "EDx can be used to confirm a clinically suspected sensorimotor polyneuropathy and exclude other possible mimicking conditions such as hereditary motor neuropathy or distal myopathy."
+        }
+      ],
+      "name": "Other hereditary neuropathies"
+    },
+    {
+      "text": "It can also be mistaken for acquired inflammatory neuropathies, such as chronic immune demyelinating polyneuropathy. However, features of demyelination in CMT are usually uniform and symmetric, whereas acquired diseases often show asymmetric involvement, temporal dispersion, and conduction block.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Features of demyelination on nerve conduction study in patients with CMT are usually uniform and symmetric without conduction blocks or temporal dispersion. Asymmetric involvement, temporal dispersion, and conduction block typically imply acquired diseases like chronic immune demyelinating polyneuropathy."
+        }
+      ],
+      "name": "Acquired inflammatory neuropathies"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Rehabilitation therapy is a mainstay of treatment for Charcot-Marie-Tooth disease. It includes strength or endurance training, which has been shown to improve functionality and activities of daily living.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there is no drug therapy for Charcot-Marie-Tooth disease, and rehabilitation therapy and surgical procedures for skeletal deformities are the only available treatments, although best practice has not been defined."
+        },
+        {
+          "src": "S8",
+          "quote": "strength or endurance trainings improve functionality and ADLs of affected patients, while orthotic role is, at the moment, not completely clear."
+        }
+      ],
+      "name": "Rehabilitation therapy",
+      "use": "To improve functionality and daily activities",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical procedures are used to correct skeletal deformities, such as foot deformities. The goals are to obtain a plantigrade foot and to correct bony deformities and muscle imbalance. Surgery is usually considered when conservative measures like physical therapy and orthoses have failed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there is no drug therapy for Charcot-Marie-Tooth disease, and rehabilitation therapy and surgical procedures for skeletal deformities are the only available treatments, although best practice has not been defined."
+        },
+        {
+          "src": "S4",
+          "quote": "The goals of surgical intervention for patients with CMT are to obtain a plantigrade foot and to correct the bony deformities and muscle imbalance. The indication for surgery is usually determined by failure of conservative measures, such as physical therapy and use of orthoses, which are first‐line treatments for foot deformities in CMT."
+        }
+      ],
+      "name": "Surgical procedures",
+      "use": "To correct skeletal deformities",
+      "watch": "Best practice has not been defined.",
+      "standing": "In use"
+    },
+    {
+      "text": "Ankle-foot orthoses (AFOs) are used to improve walking economy in patients with significant ankle dorsiflexion weakness. They can help with balance and gait.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ankle foot orthoses can improve walking economy in patients with significant ankle dorsiflexion weakness."
+        },
+        {
+          "src": "S12",
+          "quote": "Ankle-foot orthoses (AFOs) are externally applied devices that have typically been prescribed for foot drop and can improve balance and gait in patients with CMT."
+        }
+      ],
+      "name": "Ankle-foot orthoses (AFOs)",
+      "use": "To improve walking and balance",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Splints that help the thumb move across the hand have been shown to improve hand function. This is true for people with severe weakness in the small muscles of the hand.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Thumb opposition splints have been shown to improve hand function in those with more severe intrinsic hand muscle weakness."
+        }
+      ],
+      "name": "Thumb opposition splints",
+      "use": "To improve hand function",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ascorbic acid (vitamin C) has been studied in large randomised controlled trials for Charcot-Marie-Tooth disease type 1A, but it has not shown significant beneficial effects in humans.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Progesterone antagonists, neurotrophic factors, ascorbic acid, and curcumin have shown promising results in experimental models, and ascorbic acid is being studied in large randomised controlled trials."
+        },
+        {
+          "src": "S21",
+          "quote": "Ascorbic acid supplementation had no significant effect on neuropathy compared with placebo after 2 years, suggesting that no evidence is available to support treatment with ascorbic acid in adults with CMT1A."
+        }
+      ],
+      "name": "Ascorbic acid",
+      "use": "To treat neuropathy",
+      "watch": "It has not shown significant beneficial effects in human trials for CMT1A.",
+      "standing": "Stopped"
+    },
+    {
+      "text": "A combination of baclofen, naltrexone, and sorbitol (PXT3003) has been studied for Charcot-Marie-Tooth disease type 1A. An exploratory phase 2 study showed some early evidence for consistent improvement beyond stabilization.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "An exploratory human clinical study has shown some recent promise for a combination of baclofen, naltrexone, and sorbitol (PXT3003), showing early evidence for consistent improvement beyond stabilization."
+        },
+        {
+          "src": "S26",
+          "quote": "The highest dose (HD) showed consistent evidence of improvement beyond stabilization. CMTNS and ONLS, with a significant improvement of respectively of 8% (0.4% - 16.2%) and 12.1% (2% - 23.2%) in the HD group versus the pool of all other groups, appear to be the most sensitive clinical endpoints to treatment despite their quasi-stability over one year under Placebo."
+        }
+      ],
+      "name": "PXT3003 (baclofen, naltrexone, sorbitol)",
+      "use": "To treat neuropathy",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Charcot-Marie-Tooth disease type 4D is inherited in an autosomal recessive manner.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with this condition may experience an unsteady gait and, in some cases, an inability to walk.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Unsteady gait: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Inability to walk: Occasional (29-5%)."
+        }
+      ],
+      "title": "Mobility"
+    },
+    {
+      "text": "Sensorineural hearing impairment is a frequent feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "title": "Hearing"
+    },
+    {
+      "text": "Motor delay is a frequent feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Motor delay: Frequent (79-30%)."
+        }
+      ],
+      "title": "Development"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific tests are needed to confirm the diagnosis of CMT4D?",
+        "How will the genetic test results affect our family's future planning?",
+        "Who can we speak to for genetic counselling?"
+      ]
+    },
+    {
+      "when": "Management",
+      "qs": [
+        "What type of rehabilitation therapy is best for my child's specific symptoms?",
+        "When should we consider a referral to an orthopedic surgeon for foot deformities?",
+        "How can we manage the hearing impairment associated with this condition?"
+      ]
+    },
+    {
+      "when": "Prognosis",
+      "qs": [
+        "How might this condition affect my child's ability to walk in the future?",
+        "What are the long-term goals for managing this condition?",
+        "Are there any clinical trials that my child might be eligible for?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The point prevalence of Charcot-Marie-Tooth disease type 4D worldwide is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "There is no scientific evidence yet on the best rehabilitation treatment for Charcot-Marie-Tooth disease. More studies with more patients are needed to show how useful braces are and to set the standard for treatment.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Although the conservative intervention is the only treatment for the disease, there is no scientific evidence so far on rehabilitation treatment."
+        },
+        {
+          "src": "S8",
+          "quote": "Physiotherapy treatment is a useful tool to manage CMT; more studies on a larger number of cases are needed to define orthosis utility and to establish the gold standard of the treatment."
+        }
+      ]
+    }
+  ]
+}

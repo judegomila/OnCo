@@ -1,0 +1,531 @@
+{
+  "orpha": "98919",
+  "slug": "miller-fisher-syndrome",
+  "name": "Miller Fisher syndrome",
+  "synonyms": [
+    "Cranial variant of GBS",
+    "Cranial variant of Guillain-Barré syndrome",
+    "Fisher syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:98919",
+      "url": "https://www.orpha.net/en/disease/detail/98919",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Mori 2012: Fisher syndrome: clinical features, immunopathogenesis and management",
+      "url": "https://doi.org/10.1586/ern.11.182",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Noioso 2023: Miller Fisher syndrome: an updated narrative review",
+      "url": "https://doi.org/10.3389/fneur.2023.1250774",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Mori 2007: Intravenous immunoglobulin therapy for Miller Fisher syndrome",
+      "url": "https://doi.org/10.1212/01.wnl.0000258673.31824.61",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Chida 1999: Recurrent Miller Fisher syndrome: clinical and laboratory features and HLA antigens",
+      "url": "https://doi.org/10.1016/s0022-510x(99)00095-7",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Ono 2015: Clinical Features of Miller-Fisher Syndrome in Pregnancy",
+      "url": "https://doi.org/10.1155/2015/840680",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Ángel-Páez 2021: Miller Fisher syndrome treated with plasmapheresis during pregnancy: Case report and review of the literature",
+      "url": "https://doi.org/10.18597/rcog.3611",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Nadaraj 2025: Navigating Diagnostic Dilemmas: Miller Fisher Syndrome in Pregnancy Masquerading As Stroke",
+      "url": "https://doi.org/10.7759/cureus.98877",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Miller Fisher syndrome is a rare immune-mediated nerve condition, a variant of Guillain-Barré syndrome, that causes eye movement problems, unsteady walking, and absent reflexes. It usually follows an infection and most people recover fully.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Miller Fisher syndrome (MFS) is considered a rare variant of Guillain-Barré syndrome (GBS), a group of acute-onset immune-mediated neuropathies characterized by the classic triad of ataxia, areflexia, and ophthalmoparesis."
+      },
+      {
+        "src": "S5",
+        "quote": "MFS is an immune-mediated disease with onset most frequently following infection."
+      },
+      {
+        "src": "S5",
+        "quote": "Although MFS is generally self-limited and has excellent prognosis, rare recurrent forms have been documented."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Miller Fisher syndrome is a rare variant of Guillain-Barré syndrome, an immune-mediated neuropathy. It classically presents with a triad of ophthalmoparesis (weak eye muscles), ataxia (unsteady walking), and areflexia (absent reflexes). The condition is thought to be triggered by an infection, most often of the upper respiratory tract, which leads to the production of antibodies against a nerve component called GQ1b.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Miller Fisher syndrome (MFS) is considered a rare variant of Guillain-Barré syndrome (GBS), a group of acute-onset immune-mediated neuropathies characterized by the classic triad of ataxia, areflexia, and ophthalmoparesis."
+        },
+        {
+          "src": "S5",
+          "quote": "The infectious antecedent appears to be present in the majority of patients: previous infection of the upper respiratory apparatus is most frequent (56–76% of patients)."
+        },
+        {
+          "src": "S5",
+          "quote": "The underlying mechanism seems to be that of “molecular mimicry:” The immune system's activation of the lipo-oligosaccharides (LOS) present on the membrane of these pathogens, which are similar in shape to gangliosides (GQ1b, GM1, and GD1a), would lead to the production of autoantibodies."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on clinical features and is supported by tests. Anti-GQ1b antibodies are found in about 85% of patients. A spinal tap may show high protein levels, but this is not always present early on. The H-reflex is typically absent.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diagnosis of MFS is based on clinical aspects and may be supported by laboratory investigations."
+        },
+        {
+          "src": "S5",
+          "quote": "Anti-ganglioside GQ1b antibodies, detected in ~85% of patients, play a role in the pathogenesis of the syndrome."
+        },
+        {
+          "src": "S5",
+          "quote": "In the cerebrospinal fluid (CSF), hyperproteinorrachia, a marker of GBS, may not be an early finding and may not be present in all cases, i.e., it can be found in ~47% of patients."
+        },
+        {
+          "src": "S5",
+          "quote": "A constant abnormality in patients with MFS appears to be the absence of the H reflex."
+        }
+      ]
+    },
+    {
+      "text": "The natural course of the disease is self-limiting. Recovery times vary by symptom: ataxia typically resolves in about 35 days, eye movement problems in about 3 months, and reflexes can take longer. While rare, some people experience a recurrence of the syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The natural history of the disease is self-limiting."
+        },
+        {
+          "src": "S5",
+          "quote": "The average resolution time of symptoms varies depending on the symptom considered: recovery from ataxia takes 35 days (10–121), ophthalmoplegia takes 3 months (93 days, 18–244), and areflexia of the 3 symptoms is the most variable (64 days, 10–650)."
+        },
+        {
+          "src": "S5",
+          "quote": "Although rare cases of recurrent MFS have also been recorded in the literature, a review by Ishii et al. found that 12% of MFS patients presented a recurrent form."
+        }
+      ]
+    },
+    {
+      "text": "Treatment options include intravenous immunoglobulin (IVIG) and plasma exchange. A study found that IVIG slightly improved recovery time, but the overall outcome was similar to those who received no treatment, likely because the condition is self-limiting. Plasma exchange did not appear to improve symptoms or recovery time.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "IVIg slightly hastened the amelioration of ophthalmoplegia and ataxia, but the times of the disappearances of those symptoms were similar among three groups."
+        },
+        {
+          "src": "S15",
+          "quote": "In Miller Fisher syndrome, IVIg and plasmapheresis seem not to have influenced patients' outcomes, presumably because of good natural recovery."
+        },
+        {
+          "src": "S5",
+          "quote": "Plasmapheresis would neither improve symptomatology nor recovery time."
+        }
+      ]
+    },
+    {
+      "text": "Miller Fisher syndrome can overlap with other conditions, including Bickerstaff brainstem encephalitis, which is a related condition that also involves the brain. It can also overlap with classic Guillain-Barré syndrome. In some cases, it has been reported following COVID-19 infection.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Antibodies against GQ1b ganglioside are present in Bickerstaff brainstem encephalitis (BBE) as well as MFS. BBE is an even rarer related condition in which ataxia and ophthalmoparesis are accompanied by impaired consciousness and hyperreflexia."
+        },
+        {
+          "src": "S5",
+          "quote": "MFS was found to overlap with other disorders within 7 days of onset in ~50% of cases: classic GBS (15%), pharyngeal-cervical-brachial GBS (23%), and BBE (12%), which may place MFS within a continuous spectrum disorder."
+        },
+        {
+          "src": "S5",
+          "quote": "COVID-19 (coronavirus disease 2019) appears to be a possible infective antecedent to MFS."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The classic symptoms",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "MFS classically presents itself with a symptomatological triad characterized by ophthalmoparesis, ataxia, and osteotendinous areflexia, appearing in ~80% of patients."
+        }
+      ],
+      "value": "Triad of symptoms"
+    },
+    {
+      "text": "A blood test for anti-GQ1b antibodies is positive in most people with the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Anti-ganglioside GQ1b antibodies, detected in ~85% of patients, play a role in the pathogenesis of the syndrome."
+        }
+      ],
+      "value": "~85%"
+    },
+    {
+      "text": "In one follow-up, all patients recovered fully, though it can take several months for all symptoms to disappear.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "At outpatient follow-up, all patients were free of ataxia, ophthalmoplegia, and areflexia after an average of 6 months, returning to their normal activities with no functional limitations."
+        }
+      ],
+      "value": "Excellent recovery"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person has an infection, often of the upper respiratory tract.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The infectious antecedent appears to be present in the majority of patients: previous infection of the upper respiratory apparatus is most frequent (56–76% of patients)."
+        }
+      ]
+    },
+    {
+      "text": "The immune system reacts to the infection by making antibodies.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The immune system's activation of the lipo-oligosaccharides (LOS) present on the membrane of these pathogens, which are similar in shape to gangliosides (GQ1b, GM1, and GD1a), would lead to the production of autoantibodies."
+        }
+      ]
+    },
+    {
+      "text": "These antibodies mistakenly attack a substance called GQ1b on the nerves.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The immune system's activation of the lipo-oligosaccharides (LOS) present on the membrane of these pathogens, which are similar in shape to gangliosides (GQ1b, GM1, and GD1a), would lead to the production of autoantibodies."
+        },
+        {
+          "src": "S5",
+          "quote": "GQ1b is a ganglioside present in the paranodal myelin, mainly at the level of oculomotor nerves (III-IV and VI cranial nerves), dorsal root ganglia (DRG), and fibers of neuromuscular spindles."
+        }
+      ]
+    },
+    {
+      "text": "This damages the nerves that control eye movement, balance, and reflexes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "GQ1b is a ganglioside present in the paranodal myelin, mainly at the level of oculomotor nerves (III-IV and VI cranial nerves), dorsal root ganglia (DRG), and fibers of neuromuscular spindles."
+        },
+        {
+          "src": "S5",
+          "quote": "The localization of the ganglioside explains the symptomatological triad of patients with ophthalmoparesis, ataxia, and areflexia due to the involvement of the muscle spindles."
+        }
+      ]
+    },
+    {
+      "text": "This leads to the classic symptoms of weak eye muscles, unsteady walking, and absent reflexes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "MFS classically presents itself with a symptomatological triad characterized by ophthalmoparesis, ataxia, and osteotendinous areflexia, appearing in ~80% of patients."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can happen at any age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    },
+    {
+      "text": "In one study, the average age at onset was 36 years.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It takes into account 19 cases of MFS documented from 1995 to 2005: epidemiologically, there is a clear male prevalence (M>F 84%), early age onset (36 years on average), and autumn–winter peak (73% of cases), which corresponds with the higher incidence of respiratory infections (URIs)."
+        }
+      ],
+      "age": "36 years (average in one study)",
+      "title": "Average onset in one study"
+    }
+  ],
+  "body": [],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is mainly based on the classic symptoms of eye muscle weakness, unsteady walking, and absent reflexes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The diagnosis of MFS is based on clinical aspects and may be supported by laboratory investigations."
+        },
+        {
+          "src": "S5",
+          "quote": "MFS classically presents itself with a symptomatological triad characterized by ophthalmoparesis, ataxia, and osteotendinous areflexia, appearing in ~80% of patients."
+        }
+      ]
+    },
+    {
+      "text": "A blood test for anti-GQ1b antibodies is positive in about 85% of cases. This test is more useful than a spinal tap in the first week.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Anti-ganglioside GQ1b antibodies, detected in ~85% of patients, play a role in the pathogenesis of the syndrome."
+        },
+        {
+          "src": "S5",
+          "quote": "The anti-GQ1b Ab dosage appears to be much more useful than the proteins in the CSF during the 1st week."
+        }
+      ]
+    },
+    {
+      "text": "A spinal tap (lumbar puncture) may show high protein levels, but this is not always present, especially early on. It is found in about 47% of patients.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In the cerebrospinal fluid (CSF), hyperproteinorrachia, a marker of GBS, may not be an early finding and may not be present in all cases, i.e., it can be found in ~47% of patients."
+        }
+      ]
+    },
+    {
+      "text": "A specific test called the H-reflex is usually absent. This test checks the nerves that control reflexes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A constant abnormality in patients with MFS appears to be the absence of the H reflex."
+        },
+        {
+          "src": "S5",
+          "quote": "The disappearance of this late reflex, the neurophysiological equivalent of the myotatic reflex, appears to be ascribable to the impairment of the fibers of the neuromuscular spindle that present the GQ1b epitope on the surface, which is responsible for ataxia and areflexia."
+        }
+      ]
+    },
+    {
+      "text": "Brain scans (MRI) are usually normal, but in rare cases, they may show signs of inflammation in the nerve roots or brain.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There are usually no abnormalities in MFS through routine neuroimaging. In rare cases, neuroimaging shows nerve root enhancement and signs of the involvement of the central nervous system."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Bickerstaff brainstem encephalitis (BBE) is a related condition that can look similar. It is told apart by the presence of drowsiness or confusion and increased reflexes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "BBE is an even rarer related condition in which ataxia and ophthalmoparesis are accompanied by impaired consciousness and hyperreflexia."
+        }
+      ],
+      "name": "Bickerstaff brainstem encephalitis"
+    },
+    {
+      "text": "Classic Guillain-Barré syndrome (GBS) can overlap with Miller Fisher syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "MFS was found to overlap with other disorders within 7 days of onset in ~50% of cases: classic GBS (15%), pharyngeal-cervical-brachial GBS (23%), and BBE (12%), which may place MFS within a continuous spectrum disorder."
+        }
+      ],
+      "name": "Guillain-Barré syndrome"
+    },
+    {
+      "text": "Wernicke's encephalopathy can be mistaken for Miller Fisher syndrome. It is told apart by changes in mental state.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The differential diagnosis of MFS includes Wernicke's encephalopathy (WE) which is characterized by a clinical triad (nystagmus and ophthalmoplegia, mental status changes, and ataxia), myasthenia gravis, and brainstem stroke."
+        }
+      ],
+      "name": "Wernicke's encephalopathy"
+    },
+    {
+      "text": "A brainstem stroke can also look like Miller Fisher syndrome.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "An acute presentation of MFS can mimic a posterior circulation stroke."
+        }
+      ],
+      "name": "Brainstem stroke"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Intravenous immunoglobulin is a treatment for Miller Fisher syndrome. In a study of 92 patients, it slightly improved the condition and recovery time, but the time for symptoms to disappear was similar to those who had no immune treatment, and it did not seem to change the final outcome.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "We analyzed clinical recovery of 92 patients with Miller Fisher syndrome who had been treated with IV immunoglobulin (IVIg; n = 28), plasmapheresis (n = 23), and no immune treatment (n = 41). IVIg slightly hastened the amelioration of ophthalmoplegia and ataxia, but the times of the disappearances of those symptoms were similar among three groups. In Miller Fisher syndrome, IVIg and plasmapheresis seem not to have influenced patients' outcomes, presumably because of good natural recovery."
+        }
+      ],
+      "name": "Intravenous immunoglobulin",
+      "use": "Treatment for Miller Fisher syndrome",
+      "watch": "It did not seem to change the final outcome in a study of 92 patients.",
+      "standing": "In use"
+    },
+    {
+      "text": "Plasmapheresis is a treatment for Miller Fisher syndrome. In a study of 92 patients, the time for ophthalmoplegia and ataxia to disappear was similar in people treated with plasmapheresis, intravenous immunoglobulin, or no immune treatment. The study found that plasmapheresis did not seem to change the final outcome.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "We analyzed clinical recovery of 92 patients with Miller Fisher syndrome who had been treated with IV immunoglobulin (IVIg; n = 28), plasmapheresis (n = 23), and no immune treatment (n = 41). IVIg slightly hastened the amelioration of ophthalmoplegia and ataxia, but the times of the disappearances of those symptoms were similar among three groups. In Miller Fisher syndrome, IVIg and plasmapheresis seem not to have influenced patients' outcomes, presumably because of good natural recovery."
+        }
+      ],
+      "name": "Plasmapheresis",
+      "use": "Treatment for Miller Fisher syndrome",
+      "watch": "In a study of 92 patients, the time for ophthalmoplegia and ataxia to disappear was similar with plasmapheresis, intravenous immunoglobulin, or no immune treatment.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not thought to be inherited in a simple way. It is considered to be caused by a combination of genes and environmental factors.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial, Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "A rare form of the condition can come back. In one study, all people whose condition returned had the gene marker HLA-DR2. This marker was more common in them than in healthy people.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Serological HLA typing showed that all recurrent patients were both HLA-Cw3 and -DR2 positive. However, out of 13 non-recurrent patients examined, six had HLA-Cw3, and four had HLA-DR2. The frequency of HLA-DR2 among the recurrent patients was significantly higher than among healthy controls (corrected P = 0.038), and was also higher than among the non-recurrent patients but not significantly."
+        }
+      ],
+      "q": "Can it come back?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In one study, all patients recovered fully and returned to their normal activities without any lasting problems. This can take an average of 6 months.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "At outpatient follow-up, all patients were free of ataxia, ophthalmoplegia, and areflexia after an average of 6 months, returning to their normal activities with no functional limitations."
+        }
+      ],
+      "title": "Recovery"
+    },
+    {
+      "text": "The condition has been reported in pregnant women. In the few cases reported, no pregnancy complications were documented. However, more research is needed.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "No obstetric complications have be documented so far."
+        },
+        {
+          "src": "S19",
+          "quote": "The impact of the Miller Fisher variant on the normal course of gestation and on long-term perinatal outcomes is unknown."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does IVIG help?",
+      "a": {
+        "text": "In one study, IVIG made ophthalmoplegia and ataxia improve a little faster. But the time until those symptoms went away was about the same in all three groups.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "IVIg slightly hastened the amelioration of ophthalmoplegia and ataxia, but the times of the disappearances of those symptoms were similar among three groups."
+          }
+        ]
+      },
+      "b": {
+        "text": "In Miller Fisher syndrome, IVIG and plasmapheresis do not seem to have changed how patients ended up. This is probably because the condition usually gets better on its own.",
+        "evidence": [
+          {
+            "src": "S15",
+            "quote": "In Miller Fisher syndrome, IVIg and plasmapheresis seem not to have influenced patients' outcomes, presumably because of good natural recovery."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do I need to confirm the diagnosis?",
+        "Could this be a related condition like Bickerstaff brainstem encephalitis?",
+        "How long will it take for my symptoms to improve?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the benefits and risks of IVIG or plasma exchange for me?",
+        "What can I do at home to help my recovery?",
+        "When should I come back to the hospital if I get worse?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "Is there a chance this could happen again?",
+        "Are there any long-term effects I should watch for?",
+        "What should I tell my other doctors about this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully known why some people get the condition and others do not.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hence, the pathogenesis of FS has been made much clearer, although there are still some unanswered questions."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear what role some other antibodies, such as anti-GAD, play in causing the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Anti-GAD plays an uncertain role in the pathogenesis of MFS."
+        }
+      ]
+    },
+    {
+      "text": "It is not known how the condition affects pregnancy and the baby in the long term.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "The impact of the Miller Fisher variant on the normal course of gestation and on long-term perinatal outcomes is unknown."
+        }
+      ]
+    }
+  ]
+}

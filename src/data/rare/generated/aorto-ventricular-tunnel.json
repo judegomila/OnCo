@@ -1,0 +1,426 @@
+{
+  "orpha": "3400",
+  "slug": "aorto-ventricular-tunnel",
+  "name": "Aorto-ventricular tunnel",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3400",
+      "url": "https://www.orpha.net/en/disease/detail/3400",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Protopapas 2020: Surgical Management of Aorto-Ventricular Tunnel. A Multicenter Study",
+      "url": "https://doi.org/10.1053/j.semtcvs.2020.01.011",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Kathare 2015: Diagnosis and management of aorto-left ventricular tunnel",
+      "url": "https://doi.org/10.4103/0974-2069.157021",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Kalyanasundaram 2022: Transcatheter management of aorto-right ventricular tunnel: A surprise in the catheterization laboratory",
+      "url": "https://doi.org/10.4103/apc.apc_108_21",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Bassareo 2025: Aorto-Left Ventricular Tunnel: The First Systematic Review of An Uncommon Entity (177 Worldwide Cases from 1965 to 2024)",
+      "url": "https://doi.org/10.31083/rcm26005",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Aorto-ventricular tunnel is a rare birth defect where a channel forms between the aorta and a heart chamber, usually the left ventricle. It causes blood to leak backwards, which can strain the heart and lead to heart failure, often in infancy.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Aorto-ventricular tunnel (AoVT), a rare congenital anomaly, is a channel originating in the ascending aorta just above the sinotubular junction and leading to the cavity of the left ventricle (AoLVT), or, rarely, the right (AoRVT)."
+      },
+      {
+        "src": "S3",
+        "quote": "Most of the patients develop symptoms of heart failure during the first year of life."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Aorto-ventricular tunnel is a rare congenital heart defect where an abnormal channel connects the ascending aorta to a ventricle. It is most often a channel to the left ventricle (aorto-left ventricular tunnel), but can rarely connect to the right ventricle. The condition is extremely rare, with fewer than 1 in 1,000,000 cases reported worldwide.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Aorto-ventricular tunnel (AoVT), a rare congenital anomaly, is a channel originating in the ascending aorta just above the sinotubular junction and leading to the cavity of the left ventricle (AoLVT), or, rarely, the right (AoRVT)."
+        },
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "The defect typically originates above the right coronary sinus of the aorta. This abnormal connection allows blood to flow from the aorta into the ventricle, causing a form of aortic regurgitation that is not due to the valve itself. This chronic volume overload leads to progressive enlargement of the left ventricle and can result in heart failure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The tunnel originated above the right coronary sinus in 28 (77.8%) patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Chronic preload due to regurgitation leading to left ventricular (LV) dilatation is seen in asymptomatic grown-up patients."
+        },
+        {
+          "src": "S3",
+          "quote": "The usual presentation of the disease is during infancy or early childhood with heart failure symptoms due to chronic non-valvular aortic regurgitation and diastolic steal that starts right from the fetal life."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is primarily made using echocardiography, which can identify the tunnel and associated aortic regurgitation. In some cases, cardiac catheterization, CT, or MRI may be needed to clarify the anatomy, particularly the relationship between the tunnel and the coronary arteries.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Echocardiography is the single most important test for the diagnosis of ALVT; cardiac catheterization is required only in those cases with inadequate information about coronary artery anatomy."
+        },
+        {
+          "src": "S6",
+          "quote": "Initial diagnostic observations are usually made using echocardiography, and subsequently refined by means of catheterization, CT or MRI."
+        }
+      ]
+    },
+    {
+      "text": "Surgical repair is recommended as soon as possible after diagnosis. Medical management is only used to control heart failure symptoms while waiting for surgery. Transcatheter closure may be an option in selected cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Early diagnosis and surgical correction are essential to prevent irreversible myocardial dysfunction and heart failure."
+        },
+        {
+          "src": "S6",
+          "quote": "Surgery should be performed as soon as possible following diagnosis, particularly due to the inefficacy of medical treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "Medical management is only for control of heart failure in neonates and while awaiting surgery."
+        },
+        {
+          "src": "S6",
+          "quote": "In selected cases, transcatheter closure may represent a valid option."
+        }
+      ]
+    },
+    {
+      "text": "Long-term follow-up is essential after repair. A significant complication is the development or worsening of aortic regurgitation, which can occur in up to 50% of patients and may eventually require aortic valve replacement.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Valvular aortic regurgitation is a major long-term complication after surgery, requiring valve replacement in as many as 50% of reported cases."
+        },
+        {
+          "src": "S6",
+          "quote": "All treated patients require life-long follow-up for recurrence of ALVT, aortic valve regurgitation, left ventricular dysfunction, and aneurysmal dilatation of the ascending aorta."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Most common type",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Aorto-ventricular tunnel (ALVT) presents as an extracardiac channel that passes outside the heart, linking the ascending aorta beyond the sinotubular junction to the left (90%) or right (10%) ventricular chamber."
+        }
+      ],
+      "value": "90% to the left ventricle"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or Neonatal"
+    },
+    {
+      "text": "Standard treatment",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Surgery should be performed as soon as possible following diagnosis, particularly due to the inefficacy of medical treatment."
+        }
+      ],
+      "value": "Surgery"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A birth defect causes an abnormal channel to form between the aorta and a heart chamber.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Aorto-ventricular tunnel (AoVT), a rare congenital anomaly, is a channel originating in the ascending aorta just above the sinotubular junction and leading to the cavity of the left ventricle (AoLVT), or, rarely, the right (AoRVT)."
+        }
+      ]
+    },
+    {
+      "text": "This channel allows blood to leak from the aorta into the ventricle when the heart relaxes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The color Doppler demonstrated to and fro flow in the tunnel due to systolic forward flow and diastolic non-valvular regurgitation."
+        }
+      ]
+    },
+    {
+      "text": "The extra blood causes the ventricle to enlarge.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Chronic preload due to regurgitation leading to left ventricular (LV) dilatation is seen in asymptomatic grown-up patients."
+        }
+      ]
+    },
+    {
+      "text": "Over time, this strain can lead to heart failure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Early diagnosis and surgical correction are essential to prevent irreversible myocardial dysfunction and heart failure."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the womb, the condition can sometimes be detected by ultrasound.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Antenatal diagnosis by fetal echocardiography combined with color flow Doppler is feasible after 18 weeks’ gestation."
+        }
+      ],
+      "age": "Prenatal",
+      "title": "Prenatal"
+    },
+    {
+      "text": "In the first year of life, many babies develop signs of heart failure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most of the patients develop symptoms of heart failure during the first year of life."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "A small number of people are symptom-free and have survived to adulthood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although a small number of patients are symptom-free and have survived to adulthood; most patients’ natural history of this lesion is progressive deterioration in heart function and death in the first year of life."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main effect is on the heart, causing the left ventricle to enlarge and potentially leading to heart failure. The aortic valve can also be damaged, leading to a leak (aortic regurgitation).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Chronic preload due to regurgitation leading to left ventricular (LV) dilatation is seen in asymptomatic grown-up patients."
+        },
+        {
+          "src": "S3",
+          "quote": "Valvular aortic regurgitation is a major long-term complication after surgery, requiring valve replacement in as many as 50% of reported cases."
+        },
+        {
+          "src": "S3",
+          "quote": "Early diagnosis and surgical correction are essential to prevent irreversible myocardial dysfunction and heart failure."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The aorta, the main artery from the heart, can become enlarged (aneurysm).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Aortic root aneurysm: Frequent (79-30%)."
+        },
+        {
+          "src": "S6",
+          "quote": "All treated patients require life-long follow-up for recurrence of ALVT, aortic valve regurgitation, left ventricular dysfunction, and aneurysmal dilatation of the ascending aorta."
+        }
+      ],
+      "part": "Aorta",
+      "name": "Aorta"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular check-ups are needed for life to monitor the aortic valve and the size of the aorta.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "All treated patients require life-long follow-up for recurrence of ALVT, aortic valve regurgitation, left ventricular dysfunction, and aneurysmal dilatation of the ascending aorta."
+        }
+      ],
+      "organ": "Heart and Aorta",
+      "test": "",
+      "who": "All treated patients",
+      "start": "After surgery",
+      "repeat": "Life-long"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition is usually found by an echocardiogram (ultrasound of the heart). This test can show the tunnel and the abnormal blood flow. In some cases, other tests like a CT scan, MRI, or cardiac catheterization (a procedure where a thin tube is put into a blood vessel) may be needed to get a clearer picture of the anatomy, especially the coronary arteries.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Echocardiography is the single most important test for the diagnosis of ALVT; cardiac catheterization is required only in those cases with inadequate information about coronary artery anatomy."
+        },
+        {
+          "src": "S6",
+          "quote": "Initial diagnostic observations are usually made using echocardiography, and subsequently refined by means of catheterization, CT or MRI."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "A ruptured sinus of Valsalva aneurysm can be mistaken for a tunnel. The opening in a ruptured aneurysm is in the sinus of the aortic valve.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Another close differential diagnosis is a ruptured sinus of Valsalva aneurysm, which has its orifice in the sinus of the aortic valve."
+        }
+      ],
+      "name": "Ruptured sinus of Valsalva aneurysm"
+    },
+    {
+      "text": "This is an abnormal connection between a coronary artery (which supplies blood to the heart muscle) and a heart chamber.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It also differs from a coronary artery AV fistula, which is an abnormal connection between one of the coronary arteries to one of the cardiac chambers."
+        }
+      ],
+      "name": "Coronary artery fistula"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to close the tunnel is the main treatment. This is usually done by patch closure. The aortic valve may also be repaired at the same time. This is recommended as soon as the condition is diagnosed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surgical repair by patch closure, with concomitant aortic valve repair as needed, is associated with good results."
+        },
+        {
+          "src": "S6",
+          "quote": "Surgery should be performed as soon as possible following diagnosis, particularly due to the inefficacy of medical treatment."
+        }
+      ],
+      "name": "Surgical repair",
+      "use": "To close the tunnel and repair the aortic valve",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not known to be inherited. There are no links to any known genetic syndrome.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S6",
+          "quote": "No links have been found between ALVT and any acknowledged genetic syndrome."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "After successful surgery, people will need regular check-ups with their heart team for the rest of their life to monitor their aortic valve and aorta. This is important because the aortic valve can develop a leak over time.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "All treated patients require life-long follow-up for recurrence of ALVT, aortic valve regurgitation, left ventricular dysfunction, and aneurysmal dilatation of the ascending aorta."
+        }
+      ],
+      "title": "Long-term follow-up"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of tunnel does my child have, and where exactly is it located?",
+        "How big is the tunnel, and how is it affecting my child's heart?",
+        "What are the risks of waiting for surgery, and when is the best time to have it?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What is the plan for closing the tunnel, and will the aortic valve need to be repaired?",
+        "What are the main risks of the surgery for my child?",
+        "What will the recovery look like, and how long will my child be in hospital?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "How often will my child need to have an echocardiogram?",
+        "What signs should we watch for that might mean the aortic valve is starting to leak?",
+        "Are there any activities my child should avoid, and when can they return to normal life?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is not fully understood. It is thought to be due to a problem with the development of the heart's outflow tract.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The etiology of aorto-ventricular tunnel is uncertain. It appears to result from a combination of maldevelopment of the cushions, which give rise to the pulmonary and aortic roots, and abnormal separation of these structures."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known why some babies who have the tunnel closed in early infancy develop a leak in their aortic valve later.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although it was observed that patients who were operated within the first six months of life had documented normalization of left ventricular size and function, the etiology of progressive dilatation of aortic root and development of valvular aortic regurgitation noted in patients who underwent tunnel closure in early infancy is yet unknown."
+        }
+      ]
+    }
+  ]
+}

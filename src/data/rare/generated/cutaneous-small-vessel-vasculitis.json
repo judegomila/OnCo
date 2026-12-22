@@ -1,0 +1,494 @@
+{
+  "orpha": "889",
+  "slug": "cutaneous-small-vessel-vasculitis",
+  "name": "Cutaneous small vessel vasculitis",
+  "synonyms": [
+    "Cutaneous hypersensitivity vasculitis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:889",
+      "url": "https://www.orpha.net/en/disease/detail/889",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Goeser 2014: A practical approach to the diagnosis, evaluation, and management of cutaneous small-vessel vasculitis",
+      "url": "https://doi.org/10.1007/s40257-014-0076-6",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Loricera 2015: Single-organ cutaneous small-vessel vasculitis according to the 2012 revised International Chapel Hill Consensus Conference Nomenclature of Vasculitides: a study of 60 patients from a series of 766 cutaneous vasculitis cases",
+      "url": "https://doi.org/10.1093/rheumatology/keu295",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Micheletti 2023: Cutaneous Small Vessel Vasculitis: A Practical Guide to Diagnosis and Management",
+      "url": "https://doi.org/10.1007/s40257-022-00736-6",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Alpsoy 2026: Recommendations for the diagnostic work-up of cutaneous small vessel vasculitis - Position Statement of the European Academy of Dermatology and Venereology Vasculitis and Vasculopathy Task Force",
+      "url": "https://doi.org/10.1111/jdv.70249",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Fletcher 2026: Cutaneous small-vessel vasculitis with predominant IgM or IgG immune deposits on direct immunofluorescence: What does it mean in clinical practice and how does it fit within the dermatologic addendum to the 2012 revised International Chapel Hill Consensus Conference Nomenclature of Vasculitides? A retrospective review of 14 patients at Mayo Clinic",
+      "url": "https://doi.org/10.1093/skinhd/vzag077",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Fiorillo 2022: Leukocytoclastic vasculitis (cutaneous small-vessel vasculitis) after COVID-19 vaccination",
+      "url": "https://doi.org/10.1016/j.jaut.2021.102783",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Ho 2017: Cutaneous Small-Vessel Vasculitis in Two Children with Inflammatory Bowel Disease: Case Series and Review of the Literature",
+      "url": "https://doi.org/10.1111/pde.13218",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Olson 2025: Cutaneous small vessel vasculitis in the COVID-19 era: a systematic review",
+      "url": "https://doi.org/10.1093/skinhd/vzaf004",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Cutaneous small vessel vasculitis is an inflammation of the tiny blood vessels in the skin. It usually causes raised purple spots on the legs and is usually self-limited.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Cutaneous small-vessel vasculitis (CSVV) is a disorder characterized by neutrophilic inflammation predominantly limited to the superficial cutaneous postcapillary venules."
+      },
+      {
+        "src": "S2",
+        "quote": "The most common clinical presentation of CSVV consists of symmetrically distributed palpable purpura of the lower extremities."
+      },
+      {
+        "src": "S9",
+        "quote": "It results from neutrophilic inflammation within and around dermal vessels and is usually self-limited."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cutaneous small vessel vasculitis (CSVV) is an inflammation of the small blood vessels in the skin. It can happen on its own or be triggered by an infection, a medicine, or another illness. The most common sign is raised purple spots, usually on the legs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cutaneous small-vessel vasculitis (CSVV) is a disorder characterized by neutrophilic inflammation predominantly limited to the superficial cutaneous postcapillary venules."
+        },
+        {
+          "src": "S2",
+          "quote": "CSVV may be idiopathic or may have a defined cause such as infection, medication, connective tissue disease, or malignancy."
+        },
+        {
+          "src": "S2",
+          "quote": "The most common clinical presentation of CSVV consists of symmetrically distributed palpable purpura of the lower extremities."
+        }
+      ]
+    },
+    {
+      "text": "Doctors need to check whether the problem is only in the skin or if other organs are involved. A skin biopsy is a key test for diagnosis. Blood tests and a full medical history help find the cause.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In general, lesional skin biopsy samples should be examined with light microscopy and direct immunofluorescence for adult patients with suspected CSVV."
+        },
+        {
+          "src": "S2",
+          "quote": "A complete history, review of systems, physical examination, and selected laboratory studies also should be performed to assess for inciting causes or extracutaneous involvement of CSVV."
+        },
+        {
+          "src": "S5",
+          "quote": "They agreed that the diagnosis of CSVV relies on a combination of clinical manifestations, laboratory findings and histopathology."
+        }
+      ]
+    },
+    {
+      "text": "Treatment depends on how long the condition has lasted and how severe it is. If a cause is found, treating that cause is the first step. For ongoing cases, medicines like colchicine or dapsone are often tried first.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment varies and depends on the chronicity of CSVV, the severity of cutaneous involvement, and the presence or absence of both an underlying cause and extracutaneous involvement of CSVV."
+        },
+        {
+          "src": "S2",
+          "quote": "An isolated episode of CSVV associated with a known inciting factor may be managed by removal or treatment of the trigger, along with symptomatic measures."
+        },
+        {
+          "src": "S2",
+          "quote": "First-line systemic treatments for chronic, idiopathic CSVV include colchicine or dapsone, used singly or in combination."
+        }
+      ]
+    },
+    {
+      "text": "Most people with skin-only CSVV recover fully. A small number may have the condition come back.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "After a median follow-up of 4 months, complete recovery was observed in all the patients, although relapses occurred in 8% of patients."
+        },
+        {
+          "src": "S3",
+          "quote": "SoCSVV defined according to the 2012 CHCC may be considered a benign disease usually associated with drugs and/or a previous infection."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common sign",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common clinical presentation of CSVV consists of symmetrically distributed palpable purpura of the lower extremities."
+        }
+      ],
+      "value": "Raised purple spots on the legs"
+    },
+    {
+      "text": "Common triggers",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The main precipitating factors for SoCSVV were drugs [26 patients (52%)] and previous infection [17 patients (34%)]"
+        }
+      ],
+      "value": "Medicines and infections"
+    },
+    {
+      "text": "Typical outcome",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "After a median follow-up of 4 months, complete recovery was observed in all the patients, although relapses occurred in 8% of patients."
+        }
+      ],
+      "value": "Full recovery in most"
+    },
+    {
+      "text": "How it is confirmed",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "They agreed that the diagnosis of CSVV relies on a combination of clinical manifestations, laboratory findings and histopathology."
+        }
+      ],
+      "value": "Skin biopsy and blood tests"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition may be idiopathic, or it may have a defined cause such as an infection or a medicine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CSVV may be idiopathic or may have a defined cause such as infection, medication, connective tissue disease, or malignancy."
+        }
+      ]
+    },
+    {
+      "text": "The pathogenesis involves immune complex deposition in small blood vessels.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The pathogenesis involves immune complex deposition in small blood vessels, leading to activation of the complement system and recruitment of leukocytes."
+        }
+      ]
+    },
+    {
+      "text": "These clumps deposit in the small blood vessels.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The pathogenesis involves immune complex deposition in small blood vessels, leading to activation of the complement system and recruitment of leukocytes."
+        }
+      ]
+    },
+    {
+      "text": "This leads to the recruitment of white blood cells.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The pathogenesis involves immune complex deposition in small blood vessels, leading to activation of the complement system and recruitment of leukocytes."
+        }
+      ]
+    },
+    {
+      "text": "The most common clinical presentation consists of palpable purpura on the lower extremities.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common clinical presentation of CSVV consists of symmetrically distributed palpable purpura of the lower extremities."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "It can happen at any age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main effect is on the skin, causing spots, rashes, and hives.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Purpura: Very frequent (99-80%). Skin rash: Frequent (79-30%). Urticaria: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Some people also have joint pain or muscle aches.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Arthralgia: Frequent (79-30%). Myalgia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Joints and muscles",
+      "name": "Joints and muscles"
+    },
+    {
+      "text": "In some cases, the condition can affect other organs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CSVV may also be associated with extracutaneous disease or systemic vasculitis."
+        }
+      ],
+      "part": "Other organs",
+      "name": "Other organs"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A skin biopsy is recommended to confirm the diagnosis and check for immune deposits.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "When the latter is suspected, a skin biopsy for direct immunofluorescence (DIF) should be obtained from an early, partially blanchable macule because the type of perivascular immunoglobulin is important for further diagnosis."
+        }
+      ],
+      "organ": "Skin",
+      "test": "Skin biopsy",
+      "who": "Adults with suspected CSVV",
+      "start": "At diagnosis",
+      "repeat": "As needed"
+    },
+    {
+      "text": "Blood tests are used to look for the cause and check for organ involvement.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A comprehensive medical history and selected laboratory testing should be conducted to investigate organ involvement, potential causes and associated conditions."
+        }
+      ],
+      "organ": "Blood",
+      "test": "Laboratory testing",
+      "who": "All patients",
+      "start": "At diagnosis",
+      "repeat": "As needed"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made by combining the look of the skin, blood tests, and a skin biopsy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "They agreed that the diagnosis of CSVV relies on a combination of clinical manifestations, laboratory findings and histopathology."
+        }
+      ]
+    },
+    {
+      "text": "A biopsy taken from an early spot is best for finding the type of immune deposits.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "When the latter is suspected, a skin biopsy for direct immunofluorescence (DIF) should be obtained from an early, partially blanchable macule because the type of perivascular immunoglobulin is important for further diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "For a routine haematoxylin and eosin biopsy, the choice of site depends on the look of the lesions.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The proper selection of biopsy sites for routine HE biopsy depends on the morphology of lesions."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for IgA vasculitis, which looks the same but has different immune deposits.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Cutaneous IgM/IgG immune complex vasculitis is a newly recognized provisional subtype of single-organ vasculitis that is clinically indistinguishable from IgA vasculitis."
+        }
+      ],
+      "name": "IgA vasculitis"
+    },
+    {
+      "text": "In children with tummy pain, doctors must rule out more common causes of CSVV and tummy pain. These include immunoglobulin A vasculitis, infectious colitis, and drug-induced vasculitis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "After excluding more common causes of CSVV and abdominal pain in children, including immunoglobulin A vasculitis (previously Henoch-Schönlein purpura), infectious colitis, and drug-induced vasculitis, alternative diagnoses such as CSVV secondary to IBD or systemic vasculitis with gastrointestinal involvement must be considered."
+        }
+      ],
+      "name": "Other skin rashes and infections"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "This is a medicine that helps reduce inflammation. It is often tried first for ongoing cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "First-line systemic treatments for chronic, idiopathic CSVV include colchicine or dapsone, used singly or in combination."
+        }
+      ],
+      "name": "Colchicine",
+      "use": "Ongoing or chronic cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "This is another anti-inflammatory medicine used for ongoing cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "First-line systemic treatments for chronic, idiopathic CSVV include colchicine or dapsone, used singly or in combination."
+        }
+      ],
+      "name": "Dapsone",
+      "use": "Ongoing or chronic cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "These are stronger medicines used if the first-line treatments do not work.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recurrent, chronic, or severely symptomatic CSVV that does not respond to the aforementioned therapies may require initiation of an immunosuppressive agent such as azathioprine, mycophenolate mofetil, methotrexate, cyclosporine, or rituximab."
+        }
+      ],
+      "name": "Azathioprine, mycophenolate mofetil, methotrexate, cyclosporine, or rituximab",
+      "use": "Severe or treatment-resistant cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "These are used to reduce inflammation, especially in some subtypes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Early analysis of 14 patients revealed that cutaneous IgM/IgG immune complex vasculitis was mainly skin limited, and treatment with topical and oral corticosteroids typically resulted in complete resolution without recurrence."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Inflammation",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not inherited. It is not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Most people recover fully and can return to their normal activities.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "After a median follow-up of 4 months, complete recovery was observed in all the patients, although relapses occurred in 8% of patients."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "If a medicine caused the condition, stopping that medicine is part of the treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "An isolated episode of CSVV associated with a known inciting factor may be managed by removal or treatment of the trigger, along with symptomatic measures."
+        }
+      ],
+      "title": "Medicines"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "Is the problem only in the skin, or could it be affecting other organs?",
+        "What tests do we need to find the cause?",
+        "How long will the spots take to fade?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of this medicine?",
+        "How will we know if the treatment is working?",
+        "What should I do if the spots come back?"
+      ]
+    },
+    {
+      "when": "After recovery",
+      "qs": [
+        "How can I prevent it from coming back?",
+        "Are there any activities I should avoid?",
+        "When should I come back for a check-up?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Studies on how to classify, assess, and manage skin vasculitis are ongoing.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Studies relevant to the classification, evaluation, and management of skin vasculitis are ongoing."
+        }
+      ]
+    },
+    {
+      "text": "There is no standard way to diagnose it yet, which is why experts are working on new guidelines.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Given their diverse forms and symptoms and the lack of a standardized diagnostic approach, it is crucial to establish clear and consensus-driven recommendations for diagnosis."
+        }
+      ]
+    }
+  ]
+}

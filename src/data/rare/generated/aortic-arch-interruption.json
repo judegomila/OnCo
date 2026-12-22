@@ -1,0 +1,363 @@
+{
+  "orpha": "2299",
+  "slug": "aortic-arch-interruption",
+  "name": "Aortic arch interruption",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2299",
+      "url": "https://www.orpha.net/en/disease/detail/2299",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Zahka 1980: Management of aortic arch interruption with prostaglandin E1 infusion and microporous expanded polytetrafluoroethylene grafts",
+      "url": "https://doi.org/10.1016/0002-9149(80)90358-6",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Benatar 1989: Aortic arch interruption in the neonate, with emphasis on early diagnosis and management",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2928878/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Federici 2019: Native Aortic Arch Interruption in Adulthood: Surgical Management",
+      "url": "https://doi.org/10.1055/s-0039-1688957",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Goudar 2016: Echocardiography of coarctation of the aorta, aortic arch hypoplasia, and arch interruption: strategies for evaluation of the aortic arch",
+      "url": "https://doi.org/10.1017/s1047951116001670",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Aortic arch interruption is a rare heart condition present at birth where the main artery from the heart is broken. This blocks blood flow to the lower body, causing weak or missing pulses and often heart failure in newborns.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Interruption of the aortic arch (IAA) is a rare but lethal congenital cardiovascular anomaly."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy, Neonatal."
+      },
+      {
+        "src": "S3",
+        "quote": "all of whom presented in the 1st week of life with congestive cardiac failure and diminished or absent pulses."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Aortic arch interruption is a rare congenital heart defect where the aorta, the main artery carrying blood from the heart, is not fully connected. This condition is typically detected in the first week of life when babies show signs of heart failure and weak pulses.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Interruption of the aortic arch (IAA) is a rare but lethal congenital cardiovascular anomaly."
+        },
+        {
+          "src": "S3",
+          "quote": "all of whom presented in the 1st week of life with congestive cardiac failure and diminished or absent pulses."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often associated with other heart defects, such as a hole in the wall between the heart's lower chambers (ventricular septal defect). The diagnosis can be difficult to make, though missing pulses in the arms and legs are a key clinical clue.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ventricular septal defect: Frequent (79-30%)."
+        },
+        {
+          "src": "S3",
+          "quote": "The diagnosis of this condition is difficult to make, although the absence of pulses may provide an important clinical clue (particularly if the left brachial and femoral pulses are involved)."
+        }
+      ]
+    },
+    {
+      "text": "Management may involve giving prostaglandin E1 to keep a fetal blood vessel open, which restores blood flow to the lower body and kidneys. This may be life-saving. Surgery to reconstruct the aorta may use a synthetic graft.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Using prostaglandins to re-establish ductal patency may be life-saving in these patients, since this restores blood flow to the lower trunk and kidneys."
+        },
+        {
+          "src": "S2",
+          "quote": "Prostaglandin E1 infusion and a microporous expanded polytetrafluoroethylene graft were used in the management of eight infants, all less than 4 days old, with interruption of the aortic arch."
+        }
+      ]
+    },
+    {
+      "text": "A very small number of people may survive into adulthood if the body develops new blood vessels (collaterals) around the break. In these rare adult cases, surgery may involve bypassing the blockage rather than repairing the aorta directly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We present our experience with an unusual form of native adult aortic coarctation presenting as a complete interruption of the aortic arch."
+        },
+        {
+          "src": "S4",
+          "quote": "The extensive and impressive arterial collateralization around the interruption site, along with a thin aortic wall and poorly mobilizable descending aorta, are usually present in this pathology."
+        },
+        {
+          "src": "S4",
+          "quote": "The patient underwent extra-anatomic ascending-to-descending aortic bypass through median sternotomy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "At birth"
+    },
+    {
+      "text": "A key sign to look for",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "the absence of pulses may provide an important clinical clue (particularly if the left brachial and femoral pulses are involved)."
+        }
+      ],
+      "value": "Missing pulses"
+    },
+    {
+      "text": "A common associated heart defect",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ventricular septal defect: Frequent (79-30%)."
+        }
+      ],
+      "value": "Hole in the heart"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The aorta, the main artery from the heart, fails to form a complete connection during pregnancy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Interruption of the aortic arch (IAA) is a rare but lethal congenital cardiovascular anomaly."
+        }
+      ]
+    },
+    {
+      "text": "This break blocks the flow of blood from the heart to the lower body and kidneys.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "this restores blood flow to the lower trunk and kidneys."
+        }
+      ]
+    },
+    {
+      "text": "After birth, when a fetal blood vessel (the ductus arteriosus) closes, the blockage becomes critical.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Using prostaglandins to re-establish ductal patency may be life-saving in these patients, since this restores blood flow to the lower trunk and kidneys."
+        }
+      ]
+    },
+    {
+      "text": "Babies with this condition may present with heart failure and weak or missing pulses.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "all of whom presented in the 1st week of life with congestive cardiac failure and diminished or absent pulses."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the first week of life, babies typically show signs of heart failure, along with weak or missing pulses.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "all of whom presented in the 1st week of life with congestive cardiac failure and diminished or absent pulses."
+        }
+      ],
+      "age": "Newborn",
+      "title": "First week of life"
+    },
+    {
+      "text": "In rare cases where a person survives into adulthood, they may have high blood pressure in their arms and no pulse in their legs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical picture was characterized by severe hypertension of the upper extremities with bilateral noninvasive brachial pressure values around 170/100 mm Hg. Femoral pulsatility was absent."
+        }
+      ],
+      "age": "Adult",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The heart may show signs of strain, such as a thickened left chamber (left ventricular hypertrophy) or a hole between the lower chambers (ventricular septal defect).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Left ventricular hypertrophy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ventricular septal defect: Frequent (79-30%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "People with this condition can have high blood pressure in the arms and weak or missing pulses.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Blood pressure substantially higher in arms than legs: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Absent pulse: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Blood vessels",
+      "name": "Blood vessels"
+    },
+    {
+      "text": "People with this condition can have breathing difficulties and fast breathing (tachypnea).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Respiratory distress: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tachypnea: Frequent (79-30%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis can be difficult to make. A key clinical clue is the absence of pulses, especially in the arms and legs. Doctors use ultrasound of the heart (echocardiography) as the main tool to confirm the diagnosis and for serial follow-up.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of this condition is difficult to make, although the absence of pulses may provide an important clinical clue (particularly if the left brachial and femoral pulses are involved)."
+        },
+        {
+          "src": "S5",
+          "quote": "Echocardiography is the modality of choice for the diagnosis and serial follow-up of aortic arch pathology."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Aortic arch interruption and a narrowing of the aorta (coarctation of the aorta) are part of the same spectrum of problems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There is a spectrum of pathology of obstruction of the aortic arch, ranging from coarctation of the aorta with and without hypoplasia of the arch to interrupted aortic arch."
+        }
+      ],
+      "name": "Coarctation of the aorta"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Prostaglandin E1 is a medicine given as a drip into a vein. It is used to keep a fetal blood vessel open, which restores blood flow to the lower body and kidneys. It may be life-saving.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Using prostaglandins to re-establish ductal patency may be life-saving in these patients, since this restores blood flow to the lower trunk and kidneys."
+        },
+        {
+          "src": "S2",
+          "quote": "Five of the six infants receiving prostaglandin E1 responded dramatically to this therapy, with return of lower limb pulses and lessening of metabolic acidosis."
+        }
+      ],
+      "name": "Prostaglandin E1",
+      "use": "To restore blood flow to the lower body before surgery",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to repair the aorta is a treatment. This often involves using a synthetic graft to bridge the gap in the artery. In one study, seven infants underwent surgery, there were no deaths from the surgery itself, and the graft worked well in most cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Seven infants subsequently underwent aortic reconstruction with a polytetrafluoroethylene graft."
+        },
+        {
+          "src": "S2",
+          "quote": "There were no operative deaths, and in up to 3 years of follow-up of these patients, graft obstruction occurred in only one patient and this graft was successfully revised."
+        }
+      ],
+      "name": "Aortic reconstruction with a graft",
+      "use": "To fix the break in the aorta",
+      "watch": "The graft can sometimes become blocked, but this can be fixed with another operation.",
+      "standing": "In use"
+    },
+    {
+      "text": "For the rare person who survives into adulthood, a different type of surgery is used. This involves creating a new path for blood to flow around the blockage (a bypass), rather than trying to fix the aorta directly, because the area is fragile and hard to operate on.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The patient underwent extra-anatomic ascending-to-descending aortic bypass through median sternotomy."
+        },
+        {
+          "src": "S4",
+          "quote": "These factors made direct aortic replacement challenging and dangerous in terms of bleeding risk."
+        }
+      ],
+      "name": "Extra-anatomic aortic bypass",
+      "use": "To bypass the blockage in adults",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What other heart defects does my child have, and how will they be treated?",
+        "How soon will surgery need to happen?",
+        "What are the risks of the surgery for my child's specific case?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "How will prostaglandin E1 be given, and what should we watch for?",
+        "What will the surgery involve, and how long will it take?",
+        "What will the first few days in hospital be like after the operation?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "How often will we need to come back for check-ups?",
+        "What signs should we look for at home that mean we should call you?",
+        "Will my child need any more operations in the future?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

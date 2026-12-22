@@ -1,0 +1,455 @@
+{
+  "orpha": "1041",
+  "slug": "hydrops-fetalis",
+  "name": "Hydrops fetalis",
+  "synonyms": [
+    "Fetal anasarca",
+    "Fetal hydrops",
+    "Generalized fetal edema",
+    "HF"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1041",
+      "url": "https://www.orpha.net/en/disease/detail/1041",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Society 2015: Society for maternal-fetal medicine (SMFM) clinical guideline #7: nonimmune hydrops fetalis",
+      "url": "https://doi.org/10.1016/j.ajog.2014.12.018",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Zwiers 2018: The near disappearance of fetal hydrops in relation to current state-of-the-art management of red cell alloimmunization",
+      "url": "https://doi.org/10.1002/pd.5355",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Swain 1999: Prenatal diagnosis and management of nonimmune hydrops fetalis",
+      "url": "https://doi.org/10.1111/j.1479-828x.1999.tb03398.x",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Maidman 1980: Prenatal diagnosis and management of nonimmunologic hydrops fetalis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7432727/",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Songdej 2017: An international registry of survivors with Hb Bart's hydrops fetalis syndrome",
+      "url": "https://doi.org/10.1182/blood-2016-08-697110",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Mone 2021: Fetal hydrops and the Incremental yield of Next-generation sequencing over standard prenatal Diagnostic testing (FIND) study: prospective cohort study and meta-analysis",
+      "url": "https://doi.org/10.1002/uog.23652",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Quinn 2021: A systematic review of monogenic etiologies of nonimmune hydrops fetalis",
+      "url": "https://doi.org/10.1038/s41436-020-00967-0",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Al-Kouatly 2023: Diagnostic yield from prenatal exome sequencing for non-immune hydrops fetalis: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1111/cge.14309",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "King 2018: Potential new approaches to the management of the Hb Bart's hydrops fetalis syndrome: the most severe form of α-thalassemia",
+      "url": "https://doi.org/10.1182/asheducation-2018.1.353",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Swearingen 2020: Nonimmune Hydrops Fetalis",
+      "url": "https://doi.org/10.1016/j.clp.2019.10.001",
+      "kind": "review"
+    },
+    "S22": {
+      "label": "Iskaros 1997: Outcome of nonimmune hydrops fetalis diagnosed during the first half of pregnancy",
+      "url": "https://doi.org/10.1016/s0029-7844(97)00290-1",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Ratanasiri 2009: Incidence, causes and pregnancy outcomes of hydrops fetalis at Srinagarind Hospital, 1996-2005: a 10-year review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19459517/",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Nonimmune hydrops fetalis is a sign of an underlying problem, such as a heart condition, infection, or blood disorder, rather than a single disease.",
+    "evidence": [
+      {
+        "src": "S18",
+        "quote": "Understanding NIHF to be a symptom or an end-stage status of a variety of fetal conditions, along with improved fetal diagnostics and interventions, has changed the landscape for at least some fetuses."
+      },
+      {
+        "src": "S2",
+        "quote": "The most common etiologies include cardiovascular, chromosomal, and hematologic abnormalities, followed by structural fetal anomalies, complications of monochorionic twinning, infection, and placental abnormalities."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hydrops fetalis is defined as the accumulation of fluid in two or more fetal compartments. The most common causes of nonimmune hydrops include cardiovascular, chromosomal, and hematologic abnormalities, followed by structural anomalies, complications of twinning, infection, and placental issues.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Hydrops fetalis (HF), accumulation of fluid in two or more fetal compartments, is life-threatening to the fetus."
+        },
+        {
+          "src": "S2",
+          "quote": "The most common etiologies include cardiovascular, chromosomal, and hematologic abnormalities, followed by structural fetal anomalies, complications of monochorionic twinning, infection, and placental abnormalities."
+        }
+      ]
+    },
+    {
+      "text": "Evaluation begins with an antibody screen to rule out immune causes, followed by detailed ultrasound, echocardiography, and middle cerebral artery Doppler to check for anemia. Genetic testing, including karyotype or chromosomal microarray, is recommended regardless of whether structural anomalies are seen.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Evaluation of hydrops begins with an antibody screen (indirect Coombs test) to determine if it is nonimmune, detailed sonography of the fetus(es) and placenta, including echocardiography and assessment for fetal arrhythmia, and middle cerebral artery Doppler evaluation for anemia, as well as fetal karyotype and/or chromosomal microarray analysis, regardless of whether a structural fetal anomaly is identified."
+        }
+      ]
+    },
+    {
+      "text": "Treatment depends on the underlying cause and gestational age. Delivery should take place at a facility capable of stabilizing and treating critically ill newborns.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recommended treatment depends on the underlying etiology and gestational age; preterm delivery is recommended only for obstetric indications including development of mirror syndrome."
+        },
+        {
+          "src": "S2",
+          "quote": "Such pregnancies should be delivered at a facility with the capability to stabilize and treat critically ill newborns."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Fluid build-up",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Hydrops fetalis (HF), accumulation of fluid in two or more fetal compartments, is life-threatening to the fetus."
+        }
+      ],
+      "value": "2 or more areas"
+    },
+    {
+      "text": "Genetic testing yield",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Thirty-one studies reporting 445 NIHF cases had a 37% (95% CI: 32%-41%) diagnostic rate."
+        }
+      ],
+      "value": "37%"
+    },
+    {
+      "text": "Incidence",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "During the period of study, the incidence of hydrops fetalis was 1.80 per 1,000 total births (82 cases of 45,499 total births)."
+        }
+      ],
+      "value": "1.80 per 1,000"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Mirror syndrome is a serious type of high blood pressure during pregnancy. It can happen when the baby has too much fluid in their body. In most cases, the baby needs to be born.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Mirror syndrome is a form of severe preeclampsia that may develop in association with fetal hydrops and in most cases necessitates delivery."
+        }
+      ],
+      "sign": "Severe preeclampsia symptoms in the mother"
+    }
+  ],
+  "how": [
+    {
+      "text": "An underlying problem, such as a heart defect, infection, or blood disorder, develops in the fetus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common etiologies include cardiovascular, chromosomal, and hematologic abnormalities, followed by structural fetal anomalies, complications of monochorionic twinning, infection, and placental abnormalities."
+        }
+      ]
+    },
+    {
+      "text": "In red cell alloimmunization, the mother's antibodies may pass through the placenta. This can damage the baby's red blood cells and cause anaemia. If this is not treated, it may lead to the baby's heart failing, fluid build-up in the body, and death.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The maternal antibodies may cross the placenta and cause fetal hemolysis and anemia, which, if untreated, may lead to fetal heart failure, hydrops, and death."
+        }
+      ]
+    },
+    {
+      "text": "Fluid accumulates in two or more fetal compartments.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Hydrops fetalis (HF), accumulation of fluid in two or more fetal compartments, is life-threatening to the fetus."
+        }
+      ]
+    },
+    {
+      "text": "The fluid build-up can be seen on an ultrasound scan. As more problem pregnancies are checked with ultrasound, hydrops fetalis is being diagnosed before birth more often.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "As problem pregnancies are increasingly subjected to ultrasound evaluation, the prenatal diagnosis of hydrops fetalis is being made more and more frequently."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Hydrops can be detected before birth, with an onset that is antenatal. It can be found in the first half of pregnancy, often associated with chromosomal abnormalities.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal."
+        },
+        {
+          "src": "S22",
+          "quote": "Nonimmune fetal hydrops diagnosed before 18 weeks' gestation is associated with a higher incidence of aneuploidy than hydrops diagnosed during the second half of pregnancy."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition involves fluid build-up in various parts of the body, including the abdomen (ascites), around the heart (pericardial effusion), in the lungs (pleural effusion), and under the skin (generalized edema).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ascites: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nonimmune hydrops fetalis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Capillary leak: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Increased placental thickness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pericardial effusion: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pleural effusion: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Generalized edema: Occasional (29-5%)."
+        }
+      ],
+      "part": "Multiple areas",
+      "name": "Fluid build-up"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Evaluation includes an antibody screen, detailed sonography, echocardiography, middle cerebral artery Doppler, and fetal karyotype or chromosomal microarray analysis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Evaluation of hydrops begins with an antibody screen (indirect Coombs test) to determine if it is nonimmune, detailed sonography of the fetus(es) and placenta, including echocardiography and assessment for fetal arrhythmia, and middle cerebral artery Doppler evaluation for anemia, as well as fetal karyotype and/or chromosomal microarray analysis, regardless of whether a structural fetal anomaly is identified."
+        }
+      ],
+      "organ": "Fetus",
+      "test": "Antibody screen, sonography, echocardiography, Doppler, karyotype/microarray",
+      "who": "Fetus",
+      "start": "At diagnosis",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "A full workup includes blood tests to check for immune causes, genetic testing, and scans of the heart and blood flow.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Evaluation of hydrops begins with an antibody screen (indirect Coombs test) to determine if it is nonimmune, detailed sonography of the fetus(es) and placenta, including echocardiography and assessment for fetal arrhythmia, and middle cerebral artery Doppler evaluation for anemia, as well as fetal karyotype and/or chromosomal microarray analysis, regardless of whether a structural fetal anomaly is identified."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, a cause is not found even after extensive testing. Exome sequencing can help identify a genetic cause in cases where standard tests are negative.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In spite of extensive antenatal and postnatal investigation no cause could be established in 14 (35%) cases."
+        },
+        {
+          "src": "S10",
+          "quote": "In the extended PAGE study cohort, the additional diagnostic yield of ES over CMA or karyotyping was 25.0% (7/28) in all NIHF cases, 21.4% (3/14) in those with isolated NIHF and 28.6% (4/14) in those with non-isolated NIHF."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Nonimmune hydrops is defined by the presence of two or more abnormal fetal fluid collections without red cell alloimmunization.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nonimmune hydrops is the presence of ≥2 abnormal fetal fluid collections in the absence of red cell alloimmunization."
+        }
+      ],
+      "name": "Nonimmune hydrops"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Intrauterine transfusion is used to treat fetal anemia caused by red cell alloimmunization or certain infections like parvovirus B19.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In the 1980s, important progress in the treatment of fetuses with severe HDFN was made by the introduction of intravascular intrauterine transfusion (IUT), now the cornerstone in prenatal management."
+        },
+        {
+          "src": "S4",
+          "quote": "the fifth fetus had repeated intrauterine transfusions because of human parvovirus B19-induced anaemia."
+        }
+      ],
+      "name": "Intrauterine transfusion",
+      "use": "Fetal anemia",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Corticosteroids may be used in some cases, particularly where the cause is idiopathic or amenable to treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Candidates for corticosteroids and antepartum surveillance include those with an idiopathic etiology, an etiology amenable to prenatal or postnatal treatment, and those in whom intervention is planned if fetal deterioration occurs."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Idiopathic or treatable causes",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Delivery is recommended only for obstetric reasons, including the development of mirror syndrome, which is a form of severe pre-eclampsia that in most cases requires delivery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recommended treatment depends on the underlying etiology and gestational age; preterm delivery is recommended only for obstetric indications including development of mirror syndrome."
+        },
+        {
+          "src": "S2",
+          "quote": "Mirror syndrome is a form of severe preeclampsia that may develop in association with fetal hydrops and in most cases necessitates delivery."
+        }
+      ],
+      "name": "Delivery",
+      "use": "For obstetric indications, including mirror syndrome",
+      "watch": "Only recommended for obstetric indications",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Some causes of hydrops fetalis are genetic, such as alpha-thalassemia. In couples of Southeast Asian origin, many pregnancies carry a 1 in 4 risk of producing a fetus with hemoglobin Bart's hydrops fetalis syndrome.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Consequently, many pregnancies in couples of Southeast Asian origin carry a 1 in 4 risk of producing a fetus inheriting no functional α-globin genes (ζ--/ζ--), leading to hemoglobin (Hb) Bart's hydrops fetalis syndrome (BHFS)."
+        }
+      ],
+      "q": "What is the chance of this happening again?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A team of different health experts helps families make choices. This support covers decisions about the pregnancy, possible treatments for the baby, and care after birth. Sometimes, this also means choosing comfort care.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Multidisciplinary counseling and shared decision making are critical to supporting families through pregnancy decisions, potential fetal therapeutic interventions, neonatal management decisions, and at times accepting or transitioning to palliative care."
+        }
+      ],
+      "title": "Pregnancy and birth"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is exome sequencing useful for diagnosis?",
+      "a": {
+        "text": "Exome sequencing should be considered in the workup for nonimmune hydrops fetalis.",
+        "evidence": [
+          {
+            "src": "S13",
+            "quote": "ES should be considered in the diagnostic workup of NIHF with and without associated ultrasound findings regardless of history of recurrence or consanguinity."
+          }
+        ]
+      },
+      "b": {
+        "text": "More studies are needed to assess if broad sequencing approaches are useful in clinical management.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "Studies are needed to assess if broad sequencing approaches like exome sequencing are useful in clinical management of HF."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of the fluid build-up?",
+        "What tests are needed to find the cause?",
+        "What are the next steps for monitoring the baby?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the risks and benefits of the proposed treatment?",
+        "How will we know if the treatment is working?",
+        "What should we watch for at home?"
+      ]
+    },
+    {
+      "when": "After birth",
+      "qs": [
+        "What kind of care will the baby need after birth?",
+        "What are the long-term outlooks for the baby?",
+        "What support is available for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "In many cases, a cause for hydrops fetalis is not found even after extensive testing. The long-term outcomes for survivors of certain genetic causes, such as Hb Bart's hydrops fetalis syndrome, are still being studied.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In spite of extensive antenatal and postnatal investigation no cause could be established in 14 (35%) cases."
+        },
+        {
+          "src": "S9",
+          "quote": "In the future, once we have accrued sufficient cases, we aim to build on this study and provide information to allow counseling of at-risk couples."
+        }
+      ]
+    }
+  ]
+}

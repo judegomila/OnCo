@@ -1,0 +1,429 @@
+{
+  "orpha": "705",
+  "slug": "pendred-syndrome",
+  "name": "Pendred syndrome",
+  "synonyms": [
+    "Goiter-deafness syndrome",
+    "Goiter-hearing loss syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:705",
+      "url": "https://www.orpha.net/en/disease/detail/705",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Wémeau 2017: Pendred syndrome",
+      "url": "https://doi.org/10.1016/j.beem.2017.04.011",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Biggs 2020: Outcomes of Cochlear Implantation in Patients with Pendred syndrome: A Systematic Review and Narrative Synthesis",
+      "url": "https://doi.org/10.5152/iao.2020.9039",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Chen 2024: Variability in Inner Ear Morphology Among a Family With Pendred Syndrome Due to a SLC26A4 Gene Variant",
+      "url": "https://doi.org/10.1177/00034894241261491",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Manuelli 2026: Audiological Features in Pendred Syndrome: A Scoping Review",
+      "url": "https://doi.org/10.65717/iao.2026.262401",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Reardon 1999: Prevalence, age of onset, and natural history of thyroid disease in Pendred syndrome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10465108/",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Mey 2019: The Natural History of Hearing Loss in Pendred Syndrome and Non-Syndromic Enlarged Vestibular Aqueduct",
+      "url": "https://doi.org/10.1097/mao.0000000000002140",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "Fujioka 2020: A phase I/IIa double blind single institute trial of low dose sirolimus for Pendred syndrome/DFNB4",
+      "url": "https://doi.org/10.1097/md.0000000000019763",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Pendred syndrome is a genetic condition causing hearing loss and inner ear changes, along with an enlarged thyroid gland. It is inherited in an autosomal recessive pattern.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Pendred syndrome. ORPHA:705. Also called: Goiter-deafness syndrome; Goiter-hearing loss syndrome.\nGenes: SLC26A4, KCNJ10, FOXI1.\nAge of onset: Infancy, Neonatal.\nInheritance: Autosomal recessive."
+      },
+      {
+        "src": "S2",
+        "quote": "Pendred syndrome is an autosomal recessive disorder that is classically defined by the combination of sensorineural deafness/hearing impairment, goiter, and an abnormal organification of iodide with or without hypothyroidism."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pendred syndrome is a genetic condition caused by mutations in the SLC26A4 gene, which encodes the protein pendrin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pendred syndrome is caused by biallelic mutations in the SLC26A4/PDS gene, which encodes the multifunctional anion exchanger pendrin."
+        },
+        {
+          "src": "S4",
+          "quote": "Pendred syndrome, an autosomal recessive disorder, is often associated with pathogenic variants of the SLC26A4 gene that encodes the pendrin protein."
+        }
+      ]
+    },
+    {
+      "text": "The hallmark feature is sensorineural hearing loss, often accompanied by structural abnormalities in the inner ear, such as an enlarged vestibular aqueduct or cochlear hypoplasia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The hallmark of the syndrome is the impaired hearing, which is associated with inner ear malformations such as an enlarged vestibular aqueduct (EVA)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the inner ear: Very frequent (99-80%). Sensorineural hearing impairment: Very frequent (99-80%). Hypoplasia of the cochlea: Very frequent (99-80%). Enlarged vestibular aqueduct: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Thyroid involvement typically presents as a goiter, which is an enlargement of the thyroid gland. Most individuals remain euthyroid (having normal thyroid function), but some develop hypothyroidism.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Goitre was present in 43 (83%) of the cohort (28 F, 15 M), generally developing after the age of 10 years, 56% remained euthyroid (age range 9-37 years), and 19 patients (44%) had objective evidence of hypothyroidism, all of whom had goitre."
+        },
+        {
+          "src": "S2",
+          "quote": "The thyroid phenotype is variable and may be modified by the nutritional iodine intake."
+        }
+      ]
+    },
+    {
+      "text": "Hearing loss in Pendred syndrome is usually progressive and can lead to severe or profound deafness in childhood. High-frequency hearing tends to deteriorate faster than low-frequency hearing.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "On average, the PTA progressed to 80 dB HL by the age of 6 years for the entire cohort, and 3.2 years for the biallelic (M2) affected individuals."
+        },
+        {
+          "src": "S7",
+          "quote": "Audiometric profiles related to age show faster deterioration in high frequencies than in low frequencies."
+        }
+      ]
+    },
+    {
+      "text": "Cochlear implantation outcomes in patients with Pendred syndrome are generally positive, though long-term data are limited.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hearing outcomes were generally good with patients experiencing useful functional improvement. A total of 46 minor complications were reported in 78 cases."
+        },
+        {
+          "src": "S3",
+          "quote": "However, outcomes reported in published studies lack long term follow up."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Frequency of hearing loss",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Frequency of goiter",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Goiter: Frequent (79-30%)."
+        }
+      ],
+      "value": "Frequent"
+    },
+    {
+      "text": "Estimated contribution to hereditary deafness",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Pendred syndrome (PS) is one of the main causes of congenital hearing loss and is estimated to be the cause of 4-7.5% of hereditary deafness cases worldwide."
+        }
+      ],
+      "value": "4-7.5%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Pendred syndrome is caused by mutations in the SLC26A4 gene, which encodes the protein pendrin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pendred syndrome is caused by biallelic mutations in the SLC26A4/PDS gene, which encodes the multifunctional anion exchanger pendrin."
+        }
+      ]
+    },
+    {
+      "text": "This affects the inner ear's ability to maintain proper fluid composition. The condition is also associated with structural changes like an enlarged vestibular aqueduct.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the inner ear, pendrin functions as a chloride/bicarbonate exchanger that is essential for maintaining the composition and the potential of the endolymph."
+        },
+        {
+          "src": "S2",
+          "quote": "The hallmark of the syndrome is the impaired hearing, which is associated with inner ear malformations such as an enlarged vestibular aqueduct (EVA)."
+        }
+      ]
+    },
+    {
+      "text": "These changes result in sensorineural hearing loss, which is often progressive.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Pendred syndrome is an autosomal recessive disorder that is classically defined by the combination of sensorineural deafness/hearing impairment, goiter, and an abnormal organification of iodide with or without hypothyroidism."
+        },
+        {
+          "src": "S8",
+          "quote": "Pendred syndrome (PDS)/DFNB 4 is a disorder with fluctuating and progressive hearing loss, vertigo, and thyroid goiter."
+        }
+      ]
+    },
+    {
+      "text": "In the thyroid, pendrin may be involved in iodide transport. This is suggested by the thyroid features seen in people with the condition, such as goiter and impaired iodine organification.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Functional studies have demonstrated that pendrin can mediate iodide efflux in heterologous cells. This, together with the thyroid phenotype observed in humans (goiter, impaired iodine organification) suggests that pendrin could be involved in iodide efflux into the lumen, one of the steps required for thyroid hormone synthesis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy/Neonatal period: Hearing loss is present, though some babies may pass initial screening.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S7",
+          "quote": "Although hearing levels reached severe to profound during childhood, almost 1/2 had passed neonatal hearing screening, at least monaurally, emphasizing the need for close follow-up."
+        }
+      ],
+      "age": "Infancy/Neonatal",
+      "title": "Early Childhood"
+    },
+    {
+      "text": "After age 10: Goiter typically begins to develop.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Goitre was present in 43 (83%) of the cohort (28 F, 15 M), generally developing after the age of 10 years, 56% remained euthyroid (age range 9-37 years), and 19 patients (44%) had objective evidence of hypothyroidism, all of whom had goitre."
+        }
+      ],
+      "age": "After age 10",
+      "title": "Goiter Development"
+    }
+  ],
+  "body": [
+    {
+      "text": "Structural abnormalities such as an enlarged vestibular aqueduct and cochlear hypoplasia are very frequent. Sensorineural hearing loss is also very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the inner ear: Very frequent (99-80%). Sensorineural hearing impairment: Very frequent (99-80%). Hypoplasia of the cochlea: Very frequent (99-80%). Enlarged vestibular aqueduct: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Inner Ear",
+      "name": "Hearing Loss"
+    },
+    {
+      "text": "Enlargement (goiter) is a frequent feature, occurring in about 83% of a specific cohort, usually developing after age 10. Some individuals may develop hypothyroidism.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Goitre was present in 43 (83%) of the cohort (28 F, 15 M), generally developing after the age of 10 years, 56% remained euthyroid (age range 9-37 years), and 19 patients (44%) had objective evidence of hypothyroidism, all of whom had goitre."
+        }
+      ],
+      "part": "Thyroid Gland",
+      "name": "Goiter and Hypothyroidism"
+    },
+    {
+      "text": "Under normal conditions, there is no kidney problem. However, severe metabolic alkalosis has been reported in some patients when exposed to an increased alkali load.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "While there is no renal phenotype under basal conditions, severe metabolic alkalosis has been reported in Pendred syndrome patients exposed to an increased alkali load."
+        }
+      ],
+      "part": "Kidney",
+      "name": "Metabolic Alkalosis"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis can be challenging because the condition presents in different clinical variants. A thorough knowledge of the condition is needed for diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Pendred syndrome may occur in different clinical variants, which can make diagnosis challenging. It is therefore crucial for clinicians to have a detailed knowledge of the condition."
+        }
+      ]
+    },
+    {
+      "text": "Some individuals may pass initial neonatal hearing screenings despite having hearing loss, highlighting the importance of ongoing monitoring.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Although hearing levels reached severe to profound during childhood, almost 1/2 had passed neonatal hearing screening, at least monaurally, emphasizing the need for close follow-up."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing for the SLC26A4 gene is a key diagnostic tool, particularly when the classic symptoms are present.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This report highlights the significance of genetic testing and familial consultation when a proband exhibits typical Pendred syndrome symptoms."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Cochlear implantation is used for individuals with Pendred syndrome. Studies show generally good hearing outcomes and useful functional improvement, although long-term follow-up data are limited.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hearing outcomes were generally good with patients experiencing useful functional improvement. A total of 46 minor complications were reported in 78 cases."
+        },
+        {
+          "src": "S3",
+          "quote": "However, outcomes reported in published studies lack long term follow up."
+        }
+      ],
+      "name": "Cochlear Implantation",
+      "use": "For Pendred syndrome",
+      "watch": "Long-term follow-up data are limited",
+      "standing": "In use"
+    },
+    {
+      "text": "We planned a study to see if a low dose of sirolimus could help with the changing and worsening hearing loss and balance problems in Pendred syndrome. We would check each person's hearing and balance symptoms every day.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "we planned a study to examine effects of low dose oral administration of sirolimus for the fluctuating and progressive hearing loss, and the balance disorder of PDS by daily monitor of their audio-vestibular symptoms."
+        }
+      ],
+      "name": "Sirolimus",
+      "use": "To treat fluctuating and progressive hearing loss and balance disorder",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Pendred syndrome is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "What is the chance my child will inherit this?"
+    },
+    {
+      "text": "Because of the autosomal recessive inheritance, it is important to trace the family history and screen siblings once a diagnosis is made.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Given its autosomal recessive inheritance, tracing the family history and screening siblings become crucial once a diagnosis of Pendred syndrome is confirmed."
+        }
+      ],
+      "q": "Should my siblings be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Hearing loss can impact a child's language development.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Pendred syndrome is a condition in which hearing loss is among the main features and can manifest at early stages, eventually impacting children's language development."
+        }
+      ],
+      "title": "Language Development"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At Diagnosis",
+      "qs": [
+        "What type of hearing loss does my child have?",
+        "Will my child's hearing get worse over time?",
+        "What tests are needed to confirm the diagnosis?"
+      ]
+    },
+    {
+      "when": "Regarding Treatment",
+      "qs": [
+        "Is cochlear implantation right for my child?",
+        "What are the risks and benefits of a cochlear implant?",
+        "Are there any new treatments being researched?"
+      ]
+    },
+    {
+      "when": "About the Family",
+      "qs": [
+        "Should my siblings be tested for this condition?",
+        "Can we speak to a genetic counselor?",
+        "How might this affect future pregnancies?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is still controversy regarding the exact physiological roles of pendrin compared to other proteins like anoctamin in the thyroid.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This review provides an overview on the clinical spectrum of Pendred syndrome, the functional data on pendrin with a focus on its potential role in the thyroid, as well as the controversy surrounding the relative physiological roles of pendrin and anoctamin."
+        }
+      ]
+    },
+    {
+      "text": "More research is needed to understand the disease better, particularly through large, multicenter studies.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Further studies on large, multicenter case series will therefore be essential to expand knowledge of the disease and enable multidisciplinary development of care."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "orpha": "300547",
+  "slug": "autosomal-recessive-infantile-hypercalcemia",
+  "name": "Autosomal recessive infantile hypercalcemia",
+  "synonyms": [
+    "Familial infantile hypercalcemia with suppressed intact parathyroid hormone",
+    "IIH",
+    "Idiopathic infantile hypercalcemia",
+    "Infantile hypercalcaemia type 1"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:300547",
+      "url": "https://www.orpha.net/en/disease/detail/300547",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "De 2019: CYP24A1 and SLC34A1 genetic defects associated with idiopathic infantile hypercalcemia: from genotype to phenotype",
+      "url": "https://doi.org/10.1515/cclm-2018-1208",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Marks 2016: Idiopathic infantile hypercalcemia: case report and review of the literature",
+      "url": "https://doi.org/10.1515/jpem-2015-0133",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Zheng 2023: Clinical heterogeneity and therapeutic options for idiopathic infantile hypercalcemia caused by CYP24A1 pathogenic variant",
+      "url": "https://doi.org/10.1515/jpem-2023-0147",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Autosomal recessive infantile hypercalcemia is a rare genetic condition that causes very high calcium levels in the blood, usually starting in infancy. It is caused by changes in the CYP24A1 or SLC34A1 genes. The condition can lead to kidney stones and other complications if not managed carefully.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Autosomal recessive infantile hypercalcemia. ORPHA:300547. Also called: Familial infantile hypercalcemia with suppressed intact parathyroid hormone; IIH; Idiopathic infantile hypercalcemia; Infantile hypercalcaemia type 1."
+      },
+      {
+        "src": "S1",
+        "quote": "Genes: SLC34A1, CYP24A1."
+      },
+      {
+        "src": "S2",
+        "quote": "IIH typically affects infants and pediatric patients with a syndrome characterized by severe hypercalcemia, hypercalciuria, suppressed parathyroid hormone level and nephrolithiasis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Autosomal recessive infantile hypercalcemia (IIH) is a rare metabolic disorder caused by loss-of-function mutations in the CYP24A1 gene. CYP24A1 encodes the vitamin D-24 hydroxylase enzyme, which is responsible for breaking down active vitamin D. When this enzyme is not working properly, active vitamin D builds up, leading to increased calcium absorption from the gut and decreased calcium excretion by the kidneys. This results in high levels of calcium in the blood (hypercalcemia) and urine (hypercalciuria).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Loss of function mutations in the CYP24A1 gene, involved in vitamin D catabolism and in calcium homeostasis, are known to be the genetic drivers of both idiopathic infantile hypercalcemia (IIH) and adult renal stone disease."
+        },
+        {
+          "src": "S3",
+          "quote": "Inadequate 24-hydroxylase-enzyme activity renders these individuals unable to degrade active vitamin D, resulting in hypercalcemia due to increased intestinal calcium absorption, decreased renal calcium excretion, and increased osteoclastic bone activity."
+        }
+      ]
+    },
+    {
+      "text": "The condition typically presents in infancy or the neonatal period, but it can persist undiagnosed into adulthood. In adults, it may cause an increased risk of kidney calcifications (nephrocalcinosis) and other kidney complications. The clinical presentation can vary widely, a feature known as clinical heterogeneity, which is influenced by the specific genetic changes and environmental factors.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S2",
+          "quote": "IIH may also persist undiagnosed into adulthood, causing an increased risk of nephrocalcinosis and renal complication."
+        },
+        {
+          "src": "S2",
+          "quote": "To note, a clinical heterogeneity characterizes IIH manifestation, principally due to the controversial gene-dose effect and, to the strong influence of environmental factors."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed through genetic testing, which is currently the only reliable diagnostic tool. Blood tests typically show high calcium levels, high vitamin D levels, high calcium in the urine, and low parathyroid hormone (PTH) levels. In patients with SLC34A1 mutations, low phosphate levels (hypophosphatemia) are also a typical finding.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genetic analysis remains the only reliable diagnostic tool."
+        },
+        {
+          "src": "S4",
+          "quote": "Laboratory investigations showed hypercalcemia, elevated vitamin D levels, hypercalciuria, and low parathyroid hormone."
+        },
+        {
+          "src": "S2",
+          "quote": "In SLC34A1 mutated carriers, hypophosphatemia is also a typical biochemical tract."
+        }
+      ]
+    },
+    {
+      "text": "There is no definitive cure for this condition. Treatment focuses on controlling symptoms. This includes blocking the production and intake of vitamin D, which is the preferred treatment option. Other medications that have been used to control symptoms include bisphosphonates, calcitonin, and rifampicin. Because the body cannot break down active vitamin D, even therapeutic doses of vitamin D can be harmful.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although there is no definitive cure for HCINF1, multiple drugs, including bisphosphonates, calcitonin, and rifampicin, have been used to control its symptoms. Blocking the production and intake of vitamin D is the preferred treatment option."
+        },
+        {
+          "src": "S3",
+          "quote": "Clinicians should be aware that even therapeutic doses of vitamin D can prove harmful for patients with CYP24A1 mutations."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SLC34A1, CYP24A1."
+        }
+      ],
+      "value": "CYP24A1 and SLC34A1"
+    },
+    {
+      "text": "Most common symptoms",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Kidney stones or renal calcifications were the most common clinical manifestations of the disease, followed by polyuria and developmental delay."
+        }
+      ],
+      "value": "Kidney stones or calcifications"
+    },
+    {
+      "text": "Diagnosis method",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genetic analysis remains the only reliable diagnostic tool."
+        }
+      ],
+      "value": "Genetic testing"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This condition is caused by changes in the CYP24A1 or SLC34A1 genes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SLC34A1, CYP24A1."
+        }
+      ]
+    },
+    {
+      "text": "The body cannot break down active vitamin D properly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Inadequate 24-hydroxylase-enzyme activity renders these individuals unable to degrade active vitamin D"
+        }
+      ]
+    },
+    {
+      "text": "This leads to too much calcium being absorbed from food and not enough being removed by the kidneys.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "resulting in hypercalcemia due to increased intestinal calcium absorption, decreased renal calcium excretion"
+        }
+      ]
+    },
+    {
+      "text": "High calcium levels build up in the blood and urine, which can cause kidney stones.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "IIH typically affects infants and pediatric patients with a syndrome characterized by severe hypercalcemia, hypercalciuria, suppressed parathyroid hormone level and nephrolithiasis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy or neonatal period: The condition typically starts in early life.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early life"
+    },
+    {
+      "text": "Adulthood: If not diagnosed earlier, the condition can persist into adulthood, increasing the risk of kidney calcifications and other kidney complications.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "IIH may also persist undiagnosed into adulthood, causing an increased risk of nephrocalcinosis and renal complication."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Later life"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition causes high levels of calcium in the blood (hypercalcemia) and low levels of parathyroid hormone (PTH).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "IIH typically affects infants and pediatric patients with a syndrome characterized by severe hypercalcemia, hypercalciuria, suppressed parathyroid hormone level and nephrolithiasis."
+        }
+      ],
+      "part": "Blood",
+      "name": "High calcium in blood"
+    },
+    {
+      "text": "Increased bone activity (osteoclastic bone activity) can occur, which contributes to the high calcium levels in the blood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "resulting in hypercalcemia due to increased intestinal calcium absorption, decreased renal calcium excretion, and increased osteoclastic bone activity."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bone changes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Genetic testing is the only reliable way to diagnose this condition. Laboratory tests can show high calcium in the blood, high vitamin D, high calcium in the urine, and low parathyroid hormone.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genetic analysis remains the only reliable diagnostic tool."
+        },
+        {
+          "src": "S4",
+          "quote": "Laboratory investigations showed hypercalcemia, elevated vitamin D levels, hypercalciuria, and low parathyroid hormone."
+        }
+      ]
+    },
+    {
+      "text": "In patients with SLC34A1 mutations, low phosphate levels are also a typical finding.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In SLC34A1 mutated carriers, hypophosphatemia is also a typical biochemical tract."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Blocking vitamin D production and intake is the preferred treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Blocking the production and intake of vitamin D is the preferred treatment option."
+        }
+      ],
+      "name": "Vitamin D restriction",
+      "use": "To control symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Bisphosphonates have been used to help control symptoms of high calcium.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "multiple drugs, including bisphosphonates, calcitonin, and rifampicin, have been used to control its symptoms."
+        }
+      ],
+      "name": "Bisphosphonates",
+      "use": "To control high calcium symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Calcitonin has been used to help control symptoms of high calcium.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "multiple drugs, including bisphosphonates, calcitonin, and rifampicin, have been used to control its symptoms."
+        }
+      ],
+      "name": "Calcitonin",
+      "use": "To control high calcium symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Rifampicin has been used to help control symptoms of high calcium.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "multiple drugs, including bisphosphonates, calcitonin, and rifampicin, have been used to control its symptoms."
+        }
+      ],
+      "name": "Rifampicin",
+      "use": "To control high calcium symptoms",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with CYP24A1 mutations need to be careful about their vitamin D intake, as even therapeutic doses can be harmful.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinicians should be aware that even therapeutic doses of vitamin D can prove harmful for patients with CYP24A1 mutations."
+        }
+      ],
+      "title": "Diet and supplements"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific gene changes were found, and what do they mean for my child's health?",
+        "How will we monitor my child's calcium and vitamin D levels?",
+        "What signs should we watch for that might mean my child's calcium levels are too high?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "How should we manage vitamin D in my child's diet and supplements?",
+        "What are the risks and benefits of the medications being considered?",
+        "How often will we need to check my child's kidney function?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What are the long-term risks for my child's kidneys?",
+        "Should other family members be tested for the gene changes?",
+        "What support is available for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact reasons for the wide variation in how this condition presents in different people are not fully understood. This is thought to be due to the specific genetic changes and environmental factors.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "To note, a clinical heterogeneity characterizes IIH manifestation, principally due to the controversial gene-dose effect and, to the strong influence of environmental factors."
+        }
+      ]
+    }
+  ]
+}

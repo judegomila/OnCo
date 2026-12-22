@@ -1,0 +1,428 @@
+{
+  "orpha": "443084",
+  "slug": "baroreflex-failure",
+  "name": "Baroreflex failure",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:443084",
+      "url": "https://www.orpha.net/en/disease/detail/443084",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Biaggioni 2019: Blood Pressure Management in Afferent Baroreflex Failure: JACC Review Topic of the Week",
+      "url": "https://doi.org/10.1016/j.jacc.2019.10.027",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Robertson 1995: Diagnosis and management of baroreflex failure",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11541912/",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Lamotte 2021: Natural History of Afferent Baroreflex Failure in Adults",
+      "url": "https://doi.org/10.1212/wnl.0000000000012149",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Graboyes 2026: Baroreflex Failure After Surgical Resection of Bilateral Carotid Body Tumors: A Systematic Review",
+      "url": "https://doi.org/10.1002/lary.71026",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Norcliffe-Kaufmann 2020: Carbidopa for Afferent Baroreflex Failure in Familial Dysautonomia: A Double-Blind Randomized Crossover Clinical Trial",
+      "url": "https://doi.org/10.1161/hypertensionaha.120.15267",
+      "kind": "study"
+    },
+    "S9": {
+      "label": "Triantafyllou 2026: Overlap of Afferent Baroreflex Failure and Lower Cranial Neuropathies in Long-term Oropharyngeal Cancer Survivors Postradiation Therapy: Secondary Analysis of a Prospective Registry Cohort",
+      "url": "https://doi.org/10.1016/j.adro.2026.102121",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Baroreflex failure is a condition where the body's automatic blood pressure controls stop working. This causes sudden, extreme swings between very high and very low blood pressure, which can lead to organ damage.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "The clinical picture is characterized by extreme blood pressure lability with severe hypertensive crises, hypotensive episodes, and orthostatic hypotension, making it the most difficult form of hypertension to manage."
+      },
+      {
+        "src": "S8",
+        "quote": "This leads to excessive blood pressure variability with falls and frequent surges that damage the organs."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Baroreflex failure is a condition where the body's automatic blood pressure controls stop working. This is usually caused by damage to the carotid sinus nerve, often from neck surgery or radiation. The main symptom is extreme blood pressure lability, with severe high blood pressure crises and low blood pressure episodes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Afferent baroreflex failure is most often due to damage of the carotid sinus nerve because of neck surgery or radiation."
+        },
+        {
+          "src": "S2",
+          "quote": "The clinical picture is characterized by extreme blood pressure lability with severe hypertensive crises, hypotensive episodes, and orthostatic hypotension, making it the most difficult form of hypertension to manage."
+        }
+      ]
+    },
+    {
+      "text": "A review of 104 patients found that head and neck radiation was the most common cause (86.5%), followed by neck surgery (5.8%). The most common findings were orthostatic hypotension (91.3%), hypertension (87.5%), and fluctuating blood pressure (78.8%).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A total of 104 patients with ABF were identified. Head and neck radiation was the most common etiology (86.5%), followed by neck surgery (5.8%) and other causes (7.7%)."
+        },
+        {
+          "src": "S5",
+          "quote": "The most common findings were hypertension (87.5%), fluctuating blood pressure (78.8%), orthostatic hypotension (91.3%), syncope (58.6%), headache (22.1%), and tachycardia (20.2%)."
+        }
+      ]
+    },
+    {
+      "text": "We do not have much research to show what works best. Doctors make choices based on how the disease affects the body, how medicines act, and anecdotal experience. We aim to improve quality of life. Making the blood pressure completely normal is almost never possible. We often use long-acting central sympatholytic drugs, used at the lowest doses that prevent the largest hypertensive surges.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is little evidence-based data to guide treatment. Recommendations rely on understanding the underlying pathophysiology, relevant clinical pharmacology, and anecdotal experience."
+        },
+        {
+          "src": "S2",
+          "quote": "The goal of treatment should be improving quality of life rather than normalization of blood pressure, which is rarely achievable."
+        },
+        {
+          "src": "S2",
+          "quote": "Long-acting central sympatholytic drugs are the mainstay of treatment, used at the lowest doses that prevent the largest hypertensive surges."
+        }
+      ]
+    },
+    {
+      "text": "A trial in 22 patients with familial dysautonomia showed that carbidopa, a drug that suppresses catecholamine production, significantly reduced blood pressure variability and systolic blood pressure peaks compared to placebo. This provides evidence that carbidopa can be effective in reducing blood pressure variability in patients with congenital afferent baroreflex failure.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Among the 22 patients enrolled (13 females/8 males), the median age was 26 (range, 12-59 years)."
+        },
+        {
+          "src": "S8",
+          "quote": "The SD of systolic BP variability was reduced at both carbidopa doses (low dose: 17±4; high dose: 18±5 mm Hg) compared with placebo (23±7 mm Hg; P =0.0013), and there was a significant reduction in the systolic BP peaks on active treatment ( P =0.0015)."
+        },
+        {
+          "src": "S8",
+          "quote": "This study provides class Ib evidence that carbidopa can reduce blood pressure variability in patients with congenital afferent baroreflex failure."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common cause",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Head and neck radiation was the most common etiology (86.5%), followed by neck surgery (5.8%) and other causes (7.7%)."
+        }
+      ],
+      "value": "Head and neck radiation (86.5%)"
+    },
+    {
+      "text": "Most common symptom",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The most common findings were hypertension (87.5%), fluctuating blood pressure (78.8%), orthostatic hypotension (91.3%), syncope (58.6%), headache (22.1%), and tachycardia (20.2%)."
+        }
+      ],
+      "value": "Orthostatic hypotension (91.3%)"
+    },
+    {
+      "text": "Treatment goal",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The goal of treatment should be improving quality of life rather than normalization of blood pressure, which is rarely achievable."
+        }
+      ],
+      "value": "Improve quality of life"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Damage to the carotid sinus nerve",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Afferent baroreflex failure is most often due to damage of the carotid sinus nerve because of neck surgery or radiation."
+        }
+      ]
+    },
+    {
+      "text": "Loss of automatic blood pressure control",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical picture is characterized by extreme blood pressure lability with severe hypertensive crises, hypotensive episodes, and orthostatic hypotension, making it the most difficult form of hypertension to manage."
+        }
+      ]
+    },
+    {
+      "text": "Extreme blood pressure swings",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Baroreflex failure has a range of presentations, varying from the acute onset of a hypertensive crisis to a chronically volatile blood pressure and heart rate with hypertensive surges in response to stress, punctuated by periods of normal or even low blood pressure during rest."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms like falls and organ damage",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "This leads to excessive blood pressure variability with falls and frequent surges that damage the organs."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "All ages",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Can occur at any age"
+    }
+  ],
+  "body": [
+    {
+      "text": "Blood pressure and heart rate",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Baroreflex failure has a range of presentations, varying from the acute onset of a hypertensive crisis to a chronically volatile blood pressure and heart rate with hypertensive surges in response to stress, punctuated by periods of normal or even low blood pressure during rest."
+        }
+      ],
+      "part": "Cardiovascular system",
+      "name": "Extreme blood pressure and heart rate swings"
+    },
+    {
+      "text": "Fainting and headaches",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The most common findings were hypertension (87.5%), fluctuating blood pressure (78.8%), orthostatic hypotension (91.3%), syncope (58.6%), headache (22.1%), and tachycardia (20.2%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Fainting and headaches"
+    },
+    {
+      "text": "Organ damage from high blood pressure",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "This leads to excessive blood pressure variability with falls and frequent surges that damage the organs."
+        }
+      ],
+      "part": "Multiple organs",
+      "name": "Organ damage from blood pressure surges"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Autonomic reflex testing",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We performed a retrospective chart review of all patients who underwent standardized autonomic reflex testing between 2000 and 2020 and had confirmation of the diagnosis of ABF by an autonomic disorders specialist."
+        }
+      ]
+    },
+    {
+      "text": "Blood pressure monitoring",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Variables included demographic, all-cause mortality, medications, ABF manifestations, comorbidities, and laboratory (autonomic testing, blood pressure monitoring, echocardiogram, brain imaging, plasma catecholamines, serum sodium level, and kidney function tests)."
+        }
+      ]
+    },
+    {
+      "text": "Can be missed in cancer survivors",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Afferent baroreflex failure (ABF) is an underrecognized late complication of radiation therapy (RT) in oropharyngeal cancer (OPC) survivors."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Other causes of labile hypertension",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Differentiating this syndrome from other causes of labile hypertension is essential in devising effective treatment."
+        }
+      ],
+      "name": "Other causes of labile hypertension"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "These are the main medicines used to prevent the largest sudden rises in blood pressure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Long-acting central sympatholytic drugs are the mainstay of treatment, used at the lowest doses that prevent the largest hypertensive surges."
+        }
+      ],
+      "name": "Long-acting central sympatholytic drugs",
+      "use": "To prevent large hypertensive surges",
+      "watch": "Must be used at the lowest effective dose",
+      "standing": "In use"
+    },
+    {
+      "text": "This can be added to control remaining high blood pressure episodes, often triggered by mental stress or exertion.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Short-acting clonidine should be avoided because of rebound hypertension, but can be added to control residual hypertensive episodes, often triggered by mental stress or exertion."
+        }
+      ],
+      "name": "Short-acting clonidine",
+      "use": "To control residual hypertensive episodes",
+      "watch": "Can cause rebound hypertension",
+      "standing": "In use"
+    },
+    {
+      "text": "These can be used if necessary to manage episodes of low blood pressure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hypotensive episodes can be managed with countermeasures and short-acting pressor agents if necessary."
+        }
+      ],
+      "name": "Short-acting pressor agents",
+      "use": "To manage hypotensive episodes",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In a trial of 22 people with familial dysautonomia, this drug reduced blood pressure variability and systolic blood pressure peaks in patients with congenital afferent baroreflex failure.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Carbidopa is a selective DOPA-decarboxylase inhibitor that suppresses catecholamines production outside the brain."
+        },
+        {
+          "src": "S8",
+          "quote": "Among the 22 patients enrolled (13 females/8 males), the median age was 26 (range, 12-59 years)."
+        },
+        {
+          "src": "S8",
+          "quote": "The SD of systolic BP variability was reduced at both carbidopa doses (low dose: 17±4; high dose: 18±5 mm Hg) compared with placebo (23±7 mm Hg; P =0.0013), and there was a significant reduction in the systolic BP peaks on active treatment ( P =0.0015)."
+        },
+        {
+          "src": "S8",
+          "quote": "This study provides class Ib evidence that carbidopa can reduce blood pressure variability in patients with congenital afferent baroreflex failure."
+        }
+      ],
+      "name": "Carbidopa",
+      "use": "To reduce blood pressure variability in congenital afferent baroreflex failure",
+      "watch": "Evidence is from a trial in familial dysautonomia",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Not applicable",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Quality of life is the main treatment goal",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The goal of treatment should be improving quality of life rather than normalization of blood pressure, which is rarely achievable."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Stress and exertion can trigger high blood pressure",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Short-acting clonidine should be avoided because of rebound hypertension, but can be added to control residual hypertensive episodes, often triggered by mental stress or exertion."
+        }
+      ],
+      "title": "Triggers"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm baroreflex failure?",
+        "How often should my blood pressure be monitored?",
+        "What are the signs that my condition is getting worse?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the goals of my treatment?",
+        "What are the side effects of my medications?",
+        "What should I do if I have a high blood pressure crisis?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "What activities should I avoid?",
+        "How can I manage stress to prevent blood pressure surges?",
+        "When should I seek emergency help?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "True incidence and long-term clinical course",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The true incidence and long-term clinical course of BRF remain poorly defined."
+        }
+      ]
+    },
+    {
+      "text": "Optimal management",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The optimal management of CBTs remains unclear, though surgical resection of bilateral CBTs warrants individualized consideration based on age, tumor characteristics, genetic risk, and treatment goals."
+        }
+      ]
+    }
+  ]
+}

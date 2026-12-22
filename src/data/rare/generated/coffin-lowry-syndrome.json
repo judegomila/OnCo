@@ -1,0 +1,445 @@
+{
+  "orpha": "192",
+  "slug": "coffin-lowry-syndrome",
+  "name": "Coffin-Lowry syndrome",
+  "synonyms": [
+    "CLS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:192",
+      "url": "https://www.orpha.net/en/disease/detail/192",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Hirakawa 2017: Perioperative management of a patient with Coffin-Lowry syndrome complicated by severe obesity: A case report and literature review",
+      "url": "https://doi.org/10.1097/md.0000000000009026",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Chirilas 2026: Challenges in Diagnosis and Management of Coffin-Lowry Syndrome-Single-Center Experience",
+      "url": "https://doi.org/10.3390/diagnostics16070990",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Fischer 2018: Animal Models for Coffin-Lowry Syndrome: RSK2 and Nervous System Dysfunction",
+      "url": "https://doi.org/10.3389/fnbeh.2018.00106",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Maity 2025: Coffin-Lowry syndrome: a systematic review of RPS6KA3 confirmed cases and implications for diagnosis and counseling",
+      "url": "https://doi.org/10.3389/fgene.2025.1715229",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Welborn 2018: The natural history of spinal deformity in patients with Coffin-Lowry syndrome",
+      "url": "https://doi.org/10.1302/1863-2548.12.170101",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Coffin-Lowry syndrome is a rare inherited condition that affects thinking and movement. It is caused by a change in the RPS6KA3 gene. In one study of 10 people, eight were boys and two were girls.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Coffin-Lowry syndrome (CLS) is a rare X-linked disease caused by pathogenic variants in the RPS6KA3 gene. It is generally characterized by syndromic intellectual disability and distinctive facial features, skeletal abnormalities, stimulus-induced drop attacks in males, and variable manifestations in females."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: X-linked dominant."
+      },
+      {
+        "src": "S5",
+        "quote": "We report clinical and genetic findings in a series of 10 cases, eight males and two females"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Coffin-Lowry syndrome (CLS) is a rare X-linked genetic disorder caused by pathogenic variants in the RPS6KA3 gene. It is characterized by intellectual disability, distinctive facial features, and skeletal abnormalities. Males are generally more severely affected than females, who may show variable manifestations.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Coffin-Lowry syndrome (CLS) is a rare X-linked disease caused by pathogenic variants in the RPS6KA3 gene. It is generally characterized by syndromic intellectual disability and distinctive facial features, skeletal abnormalities, stimulus-induced drop attacks in males, and variable manifestations in females."
+        }
+      ]
+    },
+    {
+      "text": "A systematic review of 72 confirmed cases found that developmental delay and intellectual disability were the most frequent features. Musculoskeletal deformities such as kyphoscoliosis and pectus anomalies, as well as neurologic involvement including stimulus-induced drop attacks (SIDEs), seizures, and spasticity, were also common.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Methods We conducted a systematic review of published cases (n = 72) following PRISMA guidelines. Demographic, phenotypic, and genotypic data were extracted, standardized, and summarized using descriptive statistics. Associations between mutation type and key clinical features were assessed with Chi-square or Fisher's exact tests. Diagnostic approaches and global distribution were also analyzed. Results The cohort comprised 50 males (69.4%) and 22 females (30.6%), median age 12 years (range: 1-45). Developmental delay (87.5%) and intellectual disability (66.7%) were the most frequent features, alongside musculoskeletal deformities (kyphoscoliosis 33.3%, pectus anomalies 19.4%) and neurologic involvement (SIDEs 12.5%, seizures 15.3%, spasticity 5.6%)."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing is essential for diagnosis, particularly when clinical features are subtle or atypical. A single-center experience of 10 cases highlighted the importance of molecular diagnosis and the need for multidisciplinary coordination, often limited to resources available in reference centers.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Methods : We report clinical and genetic findings in a series of 10 cases, eight males and two females, evaluated at the Regional Centre of Medical Genetics Dolj-Emergency Clinical County Hospital Craiova. Results : Genetic testing identified 10 de novo variants in the RPS6KA3 gene consisting of six missense mutations, one nonsense variant, one frameshift, and two variants in non-coding or intronic regions. Case management requires multidisciplinary coordination and is limited to resources mostly available in reference centers. Conclusions : CLS highlights the importance of molecular diagnosis in rare genetic disorders, particularly when clinical features are subtle or atypical."
+        }
+      ]
+    },
+    {
+      "text": "Spinal problems are a major worry in CLS. In a study looking back at six boys, every one had serious spinal changes. These included a severe, worsening curve in the upper back, a curve at the lower back, and a sideways curve. Half had hard lumps in a back ligament. These lumps were linked to nerve problems.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Methods In this institutional review board-approved study, we performed a multinational retrospective review of six male CLS patients, aged 13 to 22 years at final follow-up, for a mean of 7.25 years (3 to 13). Results All showed delayed skeletal maturity. Three had calcifications of their lower cervical ligamentum flavum, all experienced neural axis abnormalities, including lower extremity weakness, numbness and tingling and in one, quadriparesis. Only two were ambulatory at final follow-up.All had significant spinal abnormalities, including severe progressive thoracic lordosis, thoracolumbar kyphosis and scoliosis. All had undergone spinal fusion or were being evaluated for surgery."
+        },
+        {
+          "src": "S10",
+          "quote": "Despite our small cohort we found 50% had calcifications and 100% had neurologic consequences associated with those calcifications."
+        }
+      ]
+    },
+    {
+      "text": "Anesthetic management in CLS can be complex due to difficult airway management. The characteristic facial features, including retrognathia and large tongue, are associated with difficult ventilation and intubation. Maintaining spontaneous breathing during anesthesia induction is recommended.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In particular, the characteristic facial features of CLS, including retrognathia and large tongue, are associated with difficult ventilation and/or intubation, which is a serious problem of anesthesia management."
+        },
+        {
+          "src": "S3",
+          "quote": "Spontaneous breathing should be maintained during anesthesia induction in case of CLS patients."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked dominant."
+        }
+      ],
+      "value": "X-linked dominant"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Most frequent feature",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Developmental delay (87.5%) and intellectual disability (66.7%) were the most frequent features"
+        }
+      ],
+      "value": "Developmental delay"
+    },
+    {
+      "text": "Spinal deformity",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "There was a 100% rate of deformity progression."
+        }
+      ],
+      "value": "100% progression"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change (mutation) in the RPS6KA3 gene on the X chromosome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Coffin-Lowry syndrome (CLS) is a rare X-linked disease caused by pathogenic variants in the RPS6KA3 gene."
+        }
+      ]
+    },
+    {
+      "text": "This affects the RSK2 protein, which is important for the nervous system.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Loss of function mutations in the rsk2 gene cause Coffin-Lowry syndrome (CLS), which is associated with multiple symptoms including severe mental disabilities. Despite the characterization of ribosomal S6 kinase 2 (RSK2) as a protein kinase acting as a downstream effector of the well characterized ERK MAP-kinase signaling pathway, it turns out to be a challenging task to link RSK2 to specific neuronal processes dysregulated in case of mutation."
+        }
+      ]
+    },
+    {
+      "text": "This leads to intellectual disability, and distinctive facial and skeletal features.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is generally characterized by syndromic intellectual disability and distinctive facial features, skeletal abnormalities, stimulus-induced drop attacks in males, and variable manifestations in females."
+        }
+      ]
+    },
+    {
+      "text": "Over time, some people develop spinal deformities and calcifications that can press on the spinal cord.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "All had significant spinal abnormalities, including severe progressive thoracic lordosis, thoracolumbar kyphosis and scoliosis."
+        },
+        {
+          "src": "S10",
+          "quote": "Three had calcifications of their lower cervical ligamentum flavum, all experienced neural axis abnormalities, including lower extremity weakness, numbness and tingling and in one, quadriparesis."
+        },
+        {
+          "src": "S10",
+          "quote": "Aiming to avoid spinal cord compression and improve or avoid neurological deterioration."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Feeding difficulties are often seen in infancy. Low muscle tone is very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Feeding and development"
+    }
+  ],
+  "body": [
+    {
+      "text": "Intellectual disability, developmental delay, seizures, spasticity, and stimulus-induced drop attacks (SIDEs).",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Developmental delay (87.5%) and intellectual disability (66.7%) were the most frequent features, alongside musculoskeletal deformities (kyphoscoliosis 33.3%, pectus anomalies 19.4%) and neurologic involvement (SIDEs 12.5%, seizures 15.3%, spasticity 5.6%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Neurological"
+    },
+    {
+      "text": "Distinctive facial features, including a depressed nasal bridge, thick nasal alae, and coarse facial features.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Depressed nasal bridge: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Thick nasal alae: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Coarse facial features: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Facial"
+    },
+    {
+      "text": "Skeletal abnormalities, including scoliosis, kyphosis, pectus excavatum, and tapered fingers.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Kyphosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pectus excavatum: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tapered finger: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skeleton",
+      "name": "Skeletal"
+    },
+    {
+      "text": "Cardiac abnormalities, such as cardiomyopathy and abnormal valve morphology, can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cardiomyopathy: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal mitral valve morphology: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Cardiac"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Frequent evaluation of the spine is recommended to monitor for deformity progression and to avoid spinal cord compression.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "the natural history of CLS supports frequent patient evaluation and a lower threshold for correction of spinal deformities."
+        },
+        {
+          "src": "S10",
+          "quote": "Aiming to avoid spinal cord compression and improve or avoid neurological deterioration."
+        }
+      ],
+      "organ": "Spine",
+      "test": "Spinal evaluation",
+      "who": "People with CLS",
+      "start": "",
+      "repeat": "Frequently"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Genetic testing is the main way to confirm the diagnosis. This can include sequencing approaches such as Sanger sequencing, whole exome sequencing (WES), or next-generation sequencing panels.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Diagnostic methods varied, with most cases confirmed by sequencing approaches (e.g., Sanger, WES, next-generation sequencing panels), supplemented by array-based CNV detection."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Care requires coordination between several health workers, mostly in reference centers.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Case management requires multidisciplinary coordination and is limited to resources mostly available in reference centers."
+        }
+      ],
+      "name": "Multidisciplinary care",
+      "use": "Overall management",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Spinal surgery, such as spinal fusion, may be needed to correct spinal deformities and prevent or improve neurological problems.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "All had undergone spinal fusion or were being evaluated for surgery."
+        },
+        {
+          "src": "S10",
+          "quote": "Aiming to avoid spinal cord compression and improve or avoid neurological deterioration."
+        }
+      ],
+      "name": "Spinal fusion",
+      "use": "To correct spinal deformities",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Anesthetic management requires special care due to the risk of difficult airway management. Maintaining spontaneous breathing during induction is recommended.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Spontaneous breathing should be maintained during anesthesia induction in case of CLS patients."
+        },
+        {
+          "src": "S3",
+          "quote": "In particular, the characteristic facial features of CLS, including retrognathia and large tongue, are associated with difficult ventilation and/or intubation, which is a serious problem of anesthesia management."
+        }
+      ],
+      "name": "Anesthetic management",
+      "use": "For surgery",
+      "watch": "Difficult airway",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Coffin-Lowry syndrome is inherited in an X-linked dominant pattern. This means the gene is on the X chromosome. Drop attacks are seen in males, while features in females can vary.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked dominant."
+        },
+        {
+          "src": "S5",
+          "quote": "stimulus-induced drop attacks in males, and variable manifestations in females."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Families should get genetic advice. For families at risk, some fertility treatments can be an option. These include tests on embryos before pregnancy, such as PGT-A/M.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "underscore the utility of reproductive technologies such as PGT-A/M for at-risk families."
+        }
+      ],
+      "q": "What are the options for future children?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific gene change caused my child's condition?",
+        "What does this mean for my child's development?",
+        "What kind of support and therapies will we need?"
+      ]
+    },
+    {
+      "when": "About the spine",
+      "qs": [
+        "How often should we check my child's spine?",
+        "What are the signs of spinal cord compression?",
+        "When would surgery be considered?"
+      ]
+    },
+    {
+      "when": "About the family",
+      "qs": [
+        "Could my other children be affected?",
+        "What are the chances of this happening again?",
+        "What genetic testing is available for the family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood how the RSK2 protein is linked to the specific nerve problems seen in CLS.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "it turns out to be a challenging task to link RSK2 to specific neuronal processes dysregulated in case of mutation."
+        }
+      ]
+    },
+    {
+      "text": "The relationship between the type of gene change and the severity of intellectual disability is not consistent.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "No consistent clustering of intellectual disability severity by mutation type was observed."
+        }
+      ]
+    }
+  ]
+}

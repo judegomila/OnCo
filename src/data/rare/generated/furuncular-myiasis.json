@@ -1,0 +1,438 @@
+{
+  "orpha": "591",
+  "slug": "furuncular-myiasis",
+  "name": "Furuncular myiasis",
+  "synonyms": [
+    "Furunculoid myiasis",
+    "Furunculous myiasis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:591",
+      "url": "https://www.orpha.net/en/disease/detail/591",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Andriotti 2021: Effectiveness of sarolaner in the clinical management of furuncular myiasis in dogs naturally infested with Dermatobia hominis (Diptera: Cuterebridae)",
+      "url": "https://doi.org/10.1186/s13071-021-04910-3",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Blănaru 2025: Furuncular cutaneous myiasis after travel in South America: case report and epidemiologic, diagnostic and management considerations",
+      "url": "https://doi.org/10.1186/s40794-025-00274-z",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "D'Amico 2026: Imported Furuncular Myiasis in a Non-Endemic Setting: Two Case Reports of <i>Dermatobia hominis</i> Infection in Romania and a Review of Reports from Southeast and Eastern Europe",
+      "url": "https://doi.org/10.3390/tropicalmed11050110",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Furuncular myiasis is a skin condition where a fly larva lives under the skin, causing a painful, boil-like lump. It is not inherited and can affect people of any age.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Age of onset: All ages."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Not applicable."
+      },
+      {
+        "src": "S3",
+        "quote": "Furuncular myiasis is the most recognizable form, presenting with painful nodules containing larvae"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Furuncular myiasis is a skin condition caused by the larvae of certain flies, most commonly Dermatobia hominis in Central and South America and Cordylobia anthropophaga in sub-Saharan Africa. It is not an inherited condition and can occur at any age.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Furuncular myiasis is most frequently caused by Dermatobia hominis in Central and South America, Cordylobia anthropophaga in sub-Saharan Africa, and Wohlfahrtia spp. in Eastern Europe, the Middle East, and parts of Asia."
+        },
+        {
+          "src": "S4",
+          "quote": "In humans, furuncular myiasis is a skin condition most commonly caused by the larvae of Dermatobia hominis (Linnaeus, 1781; human botfly) and Cordylobia anthropophaga (Blanchard & Beranger-Feraud, 1872; tumbu fly)"
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often misdiagnosed as a bacterial skin infection, such as cellulitis or an abscess. Key diagnostic clues include a persistent nodule with a central punctum, serous discharge, and a recent history of travel to an endemic area.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Furuncular myiasis is often misdiagnosed as cellulitis or abscess due to nonspecific symptoms."
+        },
+        {
+          "src": "S3",
+          "quote": "Key diagnostic clues include persistent nodules with central punctum, serous discharge, and recent travel to endemic areas."
+        }
+      ]
+    },
+    {
+      "text": "Management typically involves the mechanical or surgical extraction of the larva, followed by local wound care and monitoring for secondary infection. Occlusion of the breathing pore with substances like petroleum jelly can facilitate removal. Intact extraction is preferred to avoid a hypersensitivity reaction to larval antigens.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Management typically involves mechanical or surgical larval extraction, wound care, and monitoring for secondary infection."
+        },
+        {
+          "src": "S4",
+          "quote": "Furuncular myiasis can be managed by occluding the larval respiratory spiracles with substances such as petroleum jelly (Vaseline), clear nail polish, pork fat, tobacco tar, raw beef, or bacon strips."
+        },
+        {
+          "src": "S3",
+          "quote": "Larva should be removed intact to avoid hypersensitivity reaction to the larval antigens."
+        }
+      ]
+    },
+    {
+      "text": "Preventive measures for travellers include using insect repellents, wearing protective clothing, and using insecticide-treated nets. Pre-travel medical consultations are crucial for providing preventive advice and education on insect protection.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Preventive measures include insect repellents, protective clothing, and use of insecticide-treated nets."
+        },
+        {
+          "src": "S3",
+          "quote": "Pre-travel medical consultations are crucial for providing vaccinations, preventive advice, and education on insect protection."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common cause in Central and South America",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Furuncular myiasis is most frequently caused by Dermatobia hominis in Central and South America"
+        }
+      ],
+      "value": "Dermatobia hominis"
+    },
+    {
+      "text": "Typical presentation",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Furuncular myiasis is the most recognizable form, presenting with painful nodules containing larvae"
+        }
+      ],
+      "value": "Painful nodules"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "All ages"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Not applicable"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A fly, such as the human botfly, deposits an egg or larva on the skin, often via a blood-feeding insect like a mosquito.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Dermatobia hominis glues eggs to blood-feeding arthropods (often mosquitoes) that deliver first-instar larvae to the skin, where warmth triggers hatching and penetration."
+        }
+      ]
+    },
+    {
+      "text": "The larva hatches and penetrates the skin.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Dermatobia hominis glues eggs to blood-feeding arthropods (often mosquitoes) that deliver first-instar larvae to the skin, where warmth triggers hatching and penetration."
+        }
+      ]
+    },
+    {
+      "text": "The condition presents with painful nodules containing larvae.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Furuncular myiasis is the most recognizable form, presenting with painful nodules containing larvae"
+        }
+      ]
+    },
+    {
+      "text": "The nodule develops a central opening, or punctum, which is a key diagnostic clue.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Key diagnostic clues include persistent nodules with central punctum, serous discharge, and recent travel to endemic areas."
+        }
+      ]
+    },
+    {
+      "text": "The person may feel itching, pain, or a sensation of movement within the lesion.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Infested human patients report pruritus, a sensation of movement and nocturnal stabbing pain within the lesions."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can occur at any age, from childhood to old age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin is the primary site of infection, presenting as painful, boil-like nodules.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Furuncular myiasis is the most recognizable form, presenting with painful nodules containing larvae"
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is primarily clinical, based on the patient's medical history and physical examination.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosing myiasis is primarily clinical, relying on a patient’s medical history and physical examination."
+        }
+      ]
+    },
+    {
+      "text": "A key clue is a persistent nodule with a central punctum and a recent history of travel to an endemic area.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Key diagnostic clues include persistent nodules with central punctum, serous discharge, and recent travel to endemic areas."
+        }
+      ]
+    },
+    {
+      "text": "Ultrasound can help identify the larva.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ultrasound can aid in identifying larvae, while laboratory confirmation enhances epidemiological surveillance."
+        }
+      ]
+    },
+    {
+      "text": "A lab test can identify the exact type of fly. This may use a microscope or a genetic test called PCR.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "laboratory confirmation through microscopic or molecular methods (e.g., PCR) would have been useful for precise etiological determination and epidemiological surveillance."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Cellulitis or abscess",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Furuncular myiasis is often misdiagnosed as cellulitis or abscess due to nonspecific symptoms."
+        }
+      ],
+      "name": "Cellulitis or abscess"
+    },
+    {
+      "text": "Sebaceous cysts or furunculosis",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "cases may be missed or misdiagnosed (e.g., sebaceous cysts or furunculosis)."
+        }
+      ],
+      "name": "Sebaceous cysts or furunculosis"
+    },
+    {
+      "text": "Folliculitis, epidermal cyst, or an embedded foreign body",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Differential diagnosis includes folliculitis, furuncle, epidermal cyst, or an embedded foreign body with secondary impetigo"
+        }
+      ],
+      "name": "Folliculitis, epidermal cyst, or an embedded foreign body"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Extraction of the larva is the cornerstone of treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Prompt recognition and extraction of larvae remain the cornerstone of effective treatment."
+        }
+      ],
+      "name": "Larval extraction",
+      "use": "To remove the larva from the skin",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Occlusion of the breathing pore with substances like petroleum jelly can be used to manage the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Furuncular myiasis can be managed by occluding the larval respiratory spiracles with substances such as petroleum jelly (Vaseline), clear nail polish, pork fat, tobacco tar, raw beef, or bacon strips."
+        }
+      ],
+      "name": "Occlusion with petroleum jelly",
+      "use": "To manage the condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Ivermectin, a larvicide, has been successfully used in the treatment of human myiasis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ivermectin, a larvicide used in the treatment of livestock was successfully used in the treatment of human myiasis."
+        }
+      ],
+      "name": "Ivermectin",
+      "use": "As a larvicide to treat human myiasis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Local wound care and monitoring for secondary infection are part of the management.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Management typically involves mechanical or surgical larval extraction, wound care, and monitoring for secondary infection."
+        }
+      ],
+      "name": "Wound care",
+      "use": "To support healing and prevent secondary infection",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Furuncular myiasis is not an inherited condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Preventive measures include using insect repellents, wearing protective clothing, and using insecticide-treated nets.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Preventive measures include insect repellents, protective clothing, and use of insecticide-treated nets."
+        }
+      ],
+      "title": "Travel"
+    },
+    {
+      "text": "Pre-travel medical consultations are recommended to receive preventive advice and education on insect protection.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pre-travel medical consultations are crucial for providing vaccinations, preventive advice, and education on insect protection."
+        }
+      ],
+      "title": "Pre-travel consultation"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "Could this nodule be a furuncular myiasis?",
+        "Do I need an ultrasound to locate the larva?",
+        "What are the key signs that point to this diagnosis?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What is the best way to remove the larva in my case?",
+        "Should the breathing pore be occluded before extraction?",
+        "What wound care should I follow after the larva is removed?"
+      ]
+    },
+    {
+      "when": "Prevention",
+      "qs": [
+        "What preventive measures should I take if I travel to an endemic area?",
+        "Is there a specific insect repellent you recommend?",
+        "Should I see a travel medicine clinic before my next trip?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The worldwide point prevalence of furuncular myiasis is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "The efficacy of sarolaner against first-stage larvae of Dermatobia hominis remains to be clinically assessed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, the efficacy of sarolaner against D. hominis first-stage larvae, which are deposited on the hosts’ skin by phoretic dipterans, remains to be clinically assessed."
+        }
+      ]
+    }
+  ]
+}

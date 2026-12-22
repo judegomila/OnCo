@@ -1,0 +1,378 @@
+{
+  "orpha": "88619",
+  "slug": "familial-acute-necrotizing-encephalopathy",
+  "name": "Familial acute necrotizing encephalopathy",
+  "synonyms": [
+    "ADANE",
+    "Recurrent acute necrotizing encephalopathy"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:88619",
+      "url": "https://www.orpha.net/en/disease/detail/88619",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Zhang 2026: Familial acute necrotizing encephalopathy temporally associated with SARS-CoV-2 infection: Two case reports and literature review",
+      "url": "https://doi.org/10.1097/md.0000000000050329",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Ciampana 2026: Late-onset RANBP2-associated acute necrotizing encephalopathy (ANE1): a familial case series and a systematic review",
+      "url": "https://doi.org/10.1007/s00415-026-14256-4",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Cavaliere 2026: Familial, recurrent or genetic acute necrotizing encephalopathy of childhood: a systematic review and a case report. Focus on atypical events and on the role on immunizations",
+      "url": "https://doi.org/10.1016/j.ejpn.2026.06.007",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Acute necrotizing encephalopathy is a rare brain disorder in which the brain is damaged after an infection. It causes rapidly progressive neurological deterioration.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Acute Necrotizing Encephalopathy (ANE) is a rare para-infectious encephalopathy typically affecting young children, characterized by symmetric bilateral thalamic lesions on magnetic resonance imaging (MRI)."
+      },
+      {
+        "src": "S2",
+        "quote": "ANE is a rare but life-threatening encephalopathy characterized by rapidly progressive neurological deterioration and distinctive bilateral symmetrical brain lesions."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Familial acute necrotizing encephalopathy (ANE1) is a rare brain disorder triggered by infections. It is associated with changes in the RANBP2 gene. It typically affects young children, but it can also appear in teenagers and adults.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Familial or recurrent forms are associated with heterozygous RAN-binding protein 2 (RANBP2) variants and classified as ANE type 1 (ANE1)."
+        },
+        {
+          "src": "S3",
+          "quote": "Acute Necrotizing Encephalopathy (ANE) is a rare para-infectious encephalopathy typically affecting young children, characterized by symmetric bilateral thalamic lesions on magnetic resonance imaging (MRI). Adolescent- or adult-onset remains exceptional."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern, meaning one changed gene copy is enough to raise the risk. However, not everyone with the gene change develops symptoms, a pattern called incomplete penetrance. This means a parent can carry the change without ever having the illness.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S3",
+          "quote": "Their father and another brother were asymptomatic carriers, supporting incomplete penetrance."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on reducing the immune attack and supporting the body during the acute phase. High-dose steroids and intravenous immunoglobulin are commonly used. Some people recover well, while others have lasting problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early recognition, prompt neuroimaging, and timely initiation of high-dose corticosteroids and intravenous immunoglobulin remain the cornerstones of current management and may improve neurological outcomes."
+        },
+        {
+          "src": "S3",
+          "quote": "The proband, a 20-year-old woman, presented with a mild post-infectious encephalopathy and bilateral thalamic lesions, with good recovery after immunomodulatory therapy."
+        },
+        {
+          "src": "S2",
+          "quote": "Previous studies have demonstrated that survivors frequently experience persistent cognitive impairment, motor dysfunction, epilepsy, or other neurological sequelae despite aggressive immunomodulatory therapy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: RANBP2."
+        }
+      ],
+      "value": "RANBP2"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Most common trigger",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although the influenza virus remains the most frequently reported trigger, increasing evidence indicates that SARS-CoV-2 infection may also be associated with the development of ANE."
+        }
+      ],
+      "value": "Viral infections"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "In people with the gene change, the immune response becomes too strong and releases harmful chemicals that damage the blood-brain barrier.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Excessive cytokine release, blood–brain barrier disruption, and immune-mediated injury are considered the principal mechanisms underlying neurological damage."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Most cases start in early childhood, with a median age of onset around 2 years old.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Ninety-two patients were analysed (91 literature cases and 1 novel case) (median onset age 24 months; 62% male; RANBP2 mutations in 81% of tested individuals)."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Typical onset"
+    },
+    {
+      "text": "Some people develop symptoms in their teens or as adults, though this is rare.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Adolescent- or adult-onset remains exceptional."
+        }
+      ],
+      "age": "Adolescence or adulthood",
+      "title": "Late onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "People often have problems with movement, such as stiffness, weakness, or difficulty walking.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Spasticity: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gait disturbance: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Generalized muscle weakness: Frequent (79-30%)."
+        }
+      ],
+      "part": "Muscles and movement",
+      "name": "Muscles and movement"
+    },
+    {
+      "text": "Thinking and learning can be affected, leading to intellectual disability or developmental regression.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Developmental regression: Frequent (79-30%)."
+        }
+      ],
+      "part": "Thinking and learning",
+      "name": "Thinking and learning"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors look for sudden brain symptoms after an infection, along with specific patterns on brain MRI scans.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis of ANE in our patients was supported by the characteristic clinical presentation, typical MRI findings, normal CSF analysis, and exclusion of alternative neurological disorders."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing for changes in the RANBP2 gene can confirm the diagnosis, especially if symptoms happen more than once or run in the family.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Whole-exome sequencing in the proband identified the heterozygous RANBP2 variant c.1754C > T (p.Thr585Met), confirmed by Sanger sequencing in her brother, enabling a retrospective diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Some families with similar symptoms do not have RANBP2 changes, so the diagnosis can be missed if only that gene is tested.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, many patients with familial clustering do not harbor detectable RANBP2 mutations, suggesting that additional susceptibility genes remain to be identified."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for viral encephalitis, but ANE usually has normal fluid around the brain and no virus found in it.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Viral encephalitis was regarded as less likely because CSF analysis showed normal cell counts and protein concentrations, and microbiological investigations were negative."
+        }
+      ],
+      "name": "Viral encephalitis"
+    },
+    {
+      "text": "It can be confused with autoimmune encephalitis, but ANE has a very specific pattern of brain damage on scans.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Autoimmune encephalitis was considered unlikely owing to the absence of characteristic clinical manifestations and supportive laboratory findings."
+        },
+        {
+          "src": "S2",
+          "quote": "The diagnosis of ANE in our patients was supported by the characteristic clinical presentation, typical MRI findings, normal CSF analysis, and exclusion of alternative neurological disorders."
+        }
+      ],
+      "name": "Autoimmune encephalitis"
+    },
+    {
+      "text": "It can look like acute disseminated encephalomyelitis, but ANE damage is symmetrical while that condition is usually patchy and uneven.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Acute disseminated encephalomyelitis was excluded because the MRI findings demonstrated the typical bilateral symmetrical thalamic and basal ganglia lesions characteristic of ANE rather than asymmetric multifocal demyelinating lesions."
+        }
+      ],
+      "name": "Acute disseminated encephalomyelitis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "High-dose steroids are used to manage the disease and may improve neurological outcomes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early recognition, prompt neuroimaging, and timely initiation of high-dose corticosteroids and intravenous immunoglobulin remain the cornerstones of current management and may improve neurological outcomes."
+        }
+      ],
+      "name": "High-dose corticosteroids",
+      "use": "To manage the disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravenous immunoglobulin is used to manage the disease and may improve neurological outcomes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early recognition, prompt neuroimaging, and timely initiation of high-dose corticosteroids and intravenous immunoglobulin remain the cornerstones of current management and may improve neurological outcomes."
+        }
+      ],
+      "name": "Intravenous immunoglobulin",
+      "use": "To manage the disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Supportive treatments and intensive neurological monitoring are provided according to clinical conditions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Supportive treatments and intensive neurological monitoring were also provided according to clinical conditions."
+        }
+      ],
+      "name": "Supportive intensive care",
+      "use": "To support the body during illness",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant way, which means one changed gene copy from a parent can be passed on. However, not everyone who inherits the change will get the illness.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S3",
+          "quote": "Their father and another brother were asymptomatic carriers, supporting incomplete penetrance."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some people have lasting problems with thinking, learning, or controlling their movements.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Previous studies have demonstrated that survivors frequently experience persistent cognitive impairment, motor dysfunction, epilepsy, or other neurological sequelae despite aggressive immunomodulatory therapy."
+        }
+      ],
+      "title": "Long-term effects"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis?",
+        "Could this be caused by something else?",
+        "What does the gene result mean for my family?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the goals of the treatment?",
+        "What side effects should we watch for?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "After recovery",
+      "qs": [
+        "What kind of rehabilitation will my child need?",
+        "How often should we have follow-up scans?",
+        "What signs should make us go back to the hospital?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Doctors do not yet know if there are other genes that can cause this condition, as some families do not have the RANBP2 change.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, many patients with familial clustering do not harbor detectable RANBP2 mutations, suggesting that additional susceptibility genes remain to be identified."
+        }
+      ]
+    }
+  ]
+}

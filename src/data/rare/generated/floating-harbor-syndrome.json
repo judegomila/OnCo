@@ -1,0 +1,479 @@
+{
+  "orpha": "2044",
+  "slug": "floating-harbor-syndrome",
+  "name": "Floating-Harbor syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2044",
+      "url": "https://www.orpha.net/en/disease/detail/2044",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Menzies 2020: Intracranial vascular pathology in two further patients with Floating-Harbor syndrome: Proposals for cerebrovascular disease risk management",
+      "url": "https://doi.org/10.1016/j.ejmg.2019.103785",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Messina 2016: When chromatin organisation floats astray: the Srcap gene and Floating-Harbor syndrome",
+      "url": "https://doi.org/10.1136/jmedgenet-2016-103842",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Homma 2019: Growth and Clinical Characteristics of Children with Floating-Harbor Syndrome: Analysis of Current Original Data and a Review of the Literature",
+      "url": "https://doi.org/10.1159/000503782",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "He 2025: Recombinant human growth hormone treatment of Floating-Harbor syndrome: a case report and literature review",
+      "url": "https://doi.org/10.1186/s12887-025-05437-7",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Li 2019: [Floating-Harbor syndrome: a case report and literature review]",
+      "url": "https://doi.org/10.7499/j.issn.1008-8830.2019.12.011",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Floating-Harbor syndrome is a rare condition. It is caused by changes in the SRCAP gene. It is passed from parent to child in an autosomal dominant pattern. It can affect a person's height, speech, and the look of their face. It can also affect blood vessels in the brain.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Floating-Harbor syndrome (FHS) is a rare, heritable disorder caused by variants in the SRCAP gene. Most individuals with FHS have characteristic facial features, short stature, and speech and language impairment."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      },
+      {
+        "src": "S2",
+        "quote": "We report two young adults with FHS who presented with intracranial haemorrhage likely secondary to cerebrovascular aneurysms, with devastating consequences, making a total of four FHS patients reported with significant cerebrovascular abnormalities."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Floating-Harbor syndrome (FHS) is a rare, autosomal dominant condition caused by variants in the SRCAP gene, typically nonsense or frameshift mutations in exons 33 and 34 that produce a truncated protein. It is characterised by short stature, delayed bone maturation, distinctive facial features, and speech and language impairment.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "FHS is a rare autosomal dominant genetic disorder characterized by short stature, facial deformities, delayed bone mineralization, speech disorders, and intellectual disabilities."
+        },
+        {
+          "src": "S6",
+          "quote": "FHS has a genetic pattern caused by nonsense or frameshift mutations in exons 33 and 34 of the SRCAP gene, which are believed to produce C-terminally truncated SRCAP protein variants that lack an AT-hook motif with DNA binding activity and maybe the main negative factor triggering FHS attacks."
+        }
+      ]
+    },
+    {
+      "text": "This condition has likely been missed in many people. This is because doctors may not recognise its signs, and genetic tests were not always available. Around 100 people with the condition have been reported in medical records. Most of these people were under 20 when reported. This makes it hard to give accurate medical advice to adults with the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although FHS has been likely under-diagnosed due to a combination of lack of recognition of the clinical phenotype and limited access to genomic testing, it is a rare condition with around 100 individuals reported in the medical literature. Case series have been biased towards younger individuals (vast majority <20 years of age) meaning that it has been challenging to provide accurate medical advice for affected individuals in adulthood."
+        }
+      ]
+    },
+    {
+      "text": "Recent reports show a serious link with brain blood vessel disease. Two young adults with the condition had bleeding inside the skull. This was likely caused by weak spots in brain blood vessels. This brings the total to four reported people with the condition who had serious brain blood vessel problems. Three of these four people had high blood pressure. At least one had normal kidney structure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We report two young adults with FHS who presented with intracranial haemorrhage likely secondary to cerebrovascular aneurysms, with devastating consequences, making a total of four FHS patients reported with significant cerebrovascular abnormalities. Three of four patients had hypertension, at least one in conjunction with normal renal structure."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Around 100 people with this condition have been reported in the medical literature.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "it is a rare condition with around 100 individuals reported in the medical literature."
+        }
+      ],
+      "value": "100"
+    },
+    {
+      "text": "Short stature and speech delay are very frequent features, occurring in 80% to 99% of people with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%). Speech apraxia: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    },
+    {
+      "text": "Four people with the condition have been reported with significant cerebrovascular abnormalities, including aneurysms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "making a total of four FHS patients reported with significant cerebrovascular abnormalities."
+        }
+      ],
+      "value": "4"
+    },
+    {
+      "text": "Most people with the condition are born small for their gestational age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Small for gestational age: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Neurological symptoms need timely investigation because they may suggest cerebrovascular disease, which has caused devastating consequences in some people with this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We advise that patients with FHS should have annual blood pressure monitoring from adolescence, renal ultrasound at diagnosis repeated in adulthood, and timely investigation of any neurological symptoms."
+        },
+        {
+          "src": "S2",
+          "quote": "We report two young adults with FHS who presented with intracranial haemorrhage likely secondary to cerebrovascular aneurysms, with devastating consequences, making a total of four FHS patients reported with significant cerebrovascular abnormalities."
+        }
+      ],
+      "sign": "Neurological symptoms"
+    }
+  ],
+  "how": [
+    {
+      "text": "A change in the SRCAP gene leads to a shortened protein that does not work properly.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "FHS has a genetic pattern caused by nonsense or frameshift mutations in exons 33 and 34 of the SRCAP gene, which are believed to produce C-terminally truncated SRCAP protein variants that lack an AT-hook motif with DNA binding activity and maybe the main negative factor triggering FHS attacks."
+        }
+      ]
+    },
+    {
+      "text": "Growth slows down in infancy, leading to short stature.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Short stature is the most typical characteristic of FHS, and the birth size of FHS patients is usually normal, and the growth rate begins to slow down in infancy."
+        }
+      ]
+    },
+    {
+      "text": "The condition also affects the brain and speech, causing language delays and sometimes intellectual disability.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, mild: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In infancy, growth rate begins to slow down.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Short stature is the most typical characteristic of FHS, and the birth size of FHS patients is usually normal, and the growth rate begins to slow down in infancy."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "In childhood, short stature and delayed bone age are common.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "At first evaluation, 6 patients had a height standard deviation score (SDS) ≤-2 and 1 had short stature in relation to their target height. Bone age was usually delayed, which rapidly advanced during puberty."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In adolescence, bone age rapidly advances during puberty. Blood pressure monitoring is recommended from this age.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Bone age was usually delayed, which rapidly advanced during puberty."
+        },
+        {
+          "src": "S2",
+          "quote": "We advise that patients with FHS should have annual blood pressure monitoring from adolescence"
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    },
+    {
+      "text": "In adulthood, renal ultrasound should be repeated, and there is a risk of cerebrovascular disease such as aneurysms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We advise that patients with FHS should have annual blood pressure monitoring from adolescence, renal ultrasound at diagnosis repeated in adulthood, and timely investigation of any neurological symptoms."
+        },
+        {
+          "src": "S2",
+          "quote": "We report two young adults with FHS who presented with intracranial haemorrhage likely secondary to cerebrovascular aneurysms, with devastating consequences, making a total of four FHS patients reported with significant cerebrovascular abnormalities."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The face often has a triangular shape and a wide mouth. The neck may be short.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Triangular face: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Wide mouth: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short neck: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face and neck",
+      "name": "Face and neck"
+    },
+    {
+      "text": "Growth is affected, leading to short stature. Bones may mature slowly, and there can be skeletal abnormalities like short fingers.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed skeletal maturation: Frequent (79-30%)."
+        },
+        {
+          "src": "S6",
+          "quote": "skeletal abnormalities (short finger deformity, clubbed finger, oblique finger deformity, short thumb, joint protrusion, clavicle abnormality)"
+        }
+      ],
+      "part": "Bones and growth",
+      "name": "Bones and growth"
+    },
+    {
+      "text": "Speech and language development are often delayed. Some people have intellectual disability, which is usually mild to moderate.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, mild: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, moderate: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain and speech",
+      "name": "Brain and speech"
+    },
+    {
+      "text": "The kidneys can be affected, with issues like swelling of the kidney's collecting area or cysts. The heart can also have defects, though these are very rare.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dilatation of the renal pelvis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Renal cyst: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Atrial septal defect: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Kidneys and heart",
+      "name": "Kidneys and heart"
+    },
+    {
+      "text": "The blood vessels in the brain can be affected, leading to aneurysms, which can cause bleeding.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We report two young adults with FHS who presented with intracranial haemorrhage likely secondary to cerebrovascular aneurysms, with devastating consequences, making a total of four FHS patients reported with significant cerebrovascular abnormalities."
+        }
+      ],
+      "part": "Brain blood vessels",
+      "name": "Brain blood vessels"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Blood pressure should be checked every year from adolescence.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We advise that patients with FHS should have annual blood pressure monitoring from adolescence"
+        }
+      ],
+      "organ": "Blood pressure",
+      "test": "Blood pressure monitoring",
+      "who": "People with FHS",
+      "start": "Adolescence",
+      "repeat": "Annual"
+    },
+    {
+      "text": "A kidney ultrasound should be done at diagnosis and repeated in adulthood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "renal ultrasound at diagnosis repeated in adulthood"
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Renal ultrasound",
+      "who": "People with FHS",
+      "start": "Diagnosis",
+      "repeat": "Repeated in adulthood"
+    },
+    {
+      "text": "A magnetic resonance angiography (MRA) should be considered to check for brain aneurysms, especially in people with high blood pressure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For patients with FHS, particularly with hypertension, we advise that clinicians should consider at least one MRA (Magnetic Resonance Imaging with Angiography) to check for cerebral aneurysms."
+        }
+      ],
+      "organ": "Brain blood vessels",
+      "test": "MRA",
+      "who": "People with FHS, particularly with hypertension",
+      "start": "Not specified",
+      "repeat": "At least one"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition is often missed or misdiagnosed because it is rare and not widely recognised. Genetic testing can help confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "FHS is rare in clinical practice, which may lead to missed diagnosis and misdiagnosis, and gene detection may help with the clinical diagnosis of FHS in children."
+        }
+      ]
+    },
+    {
+      "text": "Doctors may diagnose Floating-Harbor syndrome by looking at a person's signs and symptoms. They may also do a genetic test to look for changes in the SRCAP gene.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "For patients with characteristic clinical manifestations, the diagnosis of FHS should be considered, and further pathogenic gene sequencing analysis should be performed to assist in the diagnosis."
+        },
+        {
+          "src": "S6",
+          "quote": "The genetic characteristic is a heterozygous nonsense mutation of the SRCAP gene."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern. This means one copy of the changed gene is enough to cause the condition. Some cases are new (de novo), meaning they are not inherited from a parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S6",
+          "quote": "Sanger sequencing analysis of this region in the parent sample of the patient did not detect this mutation, indicating that it is a denovo mutation in the patient."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with this condition may need early intervention programs, special education, and professional training to help with growth, development, and behaviour.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Children with FHS require early intervention programs, special education, and professional training to address growth and developmental disorders, behavioral management by a behavioral specialist or psychologist, and consideration of medication as needed."
+        }
+      ],
+      "title": "Education and development"
+    },
+    {
+      "text": "Standardised treatment is usually given for problems with vision, teeth, and kidneys.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In general, standardized treatment is usually given for problems such as vision, teeth, and kidney diseases."
+        }
+      ],
+      "title": "Daily care"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific changes in the SRCAP gene were found, and what do they mean for my child's health?",
+        "What regular checks should we do to monitor my child's growth and development?",
+        "How can we support my child's speech and language development at home?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the signs that growth hormone therapy is working, and how often will we check this?",
+        "What side effects should we watch for with growth hormone therapy?",
+        "How will we manage any behavioural or emotional challenges my child might have?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the long-term risks for my child's brain and blood vessels, and how will we monitor them?",
+        "What support is available for my child as they grow older and start school?",
+        "How can we prepare for any changes in my child's health as they enter adulthood?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact molecular mechanisms behind the condition are not fully understood, and more research is needed to understand how the gene changes lead to the symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Truncated SRCAP protein variants have been implicated in the mechanism of FHS, but the molecular bases underlying the disease must still be elucidated and investigating the molecular defects leading to the onset of FHS remains a challenge."
+        }
+      ]
+    },
+    {
+      "text": "The real benefit and safety of growth hormone therapy for this condition need more studies to be established.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Further studies are necessary to establish the real benefit and safety of rhGH therapy in these patients."
+        }
+      ]
+    }
+  ]
+}

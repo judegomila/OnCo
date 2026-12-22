@@ -1,0 +1,625 @@
+{
+  "orpha": "110",
+  "slug": "bardet-biedl-syndrome",
+  "name": "Bardet-Biedl syndrome",
+  "synonyms": [
+    "BBS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:110",
+      "url": "https://www.orpha.net/en/disease/detail/110",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Priya 2016: Bardet-Biedl syndrome: Genetics, molecular pathophysiology, and disease management",
+      "url": "https://doi.org/10.4103/0301-4738.194328",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Dollfus 2024: Bardet-Biedl syndrome improved diagnosis criteria and management: Inter European Reference Networks consensus statement and recommendations",
+      "url": "https://doi.org/10.1038/s41431-024-01634-7",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Shoemaker 2024: Bardet-Biedl syndrome: A clinical overview focusing on diagnosis, outcomes and best-practice management",
+      "url": "https://doi.org/10.1111/dom.15494",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Caba 2022: Monitoring and Management of Bardet-Biedl Syndrome: What the Multi-Disciplinary Team Can Do",
+      "url": "https://doi.org/10.2147/jmdh.s274739",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Beales 2025: Hyperphagia in Bardet-Biedl syndrome: Pathophysiology, burden, and management",
+      "url": "https://doi.org/10.1111/obr.13915",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Forsythe 2018: Managing Bardet-Biedl Syndrome-Now and in the Future",
+      "url": "https://doi.org/10.3389/fped.2018.00023",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Suspitsin 2016: Bardet-Biedl Syndrome",
+      "url": "https://doi.org/10.1159/000445491",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Tsang 2018: Ciliopathy: Bardet-Biedl Syndrome",
+      "url": "https://doi.org/10.1007/978-3-319-95046-4_33",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Moore 2005: Clinical and genetic epidemiology of Bardet-Biedl syndrome in Newfoundland: a 22-year prospective, population-based, cohort study",
+      "url": "https://doi.org/10.1002/ajmg.a.30406",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "Khan 2023: Exome sequencing in a Romanian Bardet-Biedl syndrome cohort revealed an overabundance of causal BBS12 variants",
+      "url": "https://doi.org/10.1002/ajmg.a.63322",
+      "kind": "study"
+    },
+    "S37": {
+      "label": "FDA label: Imcivree",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=70c3ccf7-4df0-4c75-ba07-fede9970c8d9",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Bardet-Biedl syndrome is an inherited condition that affects several body systems. It causes vision loss, extra fingers or toes, obesity, kidney problems, and developmental delay.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Bardet-Biedl syndrome (BBS) is a genetic disorder characterized by early-onset obesity, polydactyly, genital and kidney anomalies, developmental delay and vision loss due to rod-cone dystrophy."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive, Oligogenic."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Bardet-Biedl syndrome is a rare, autosomal recessive multisystem disorder caused by defects in genes that affect the primary cilium. It is a type of ciliopathy, meaning the faulty cilia disrupt how organs develop and function. The condition is genetically diverse, with more than 20 genes known to cause it, and it has heterogeneous clinical manifestations.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Bardet-Biedl syndrome (BBS) is a genetic disorder characterized by early-onset obesity, polydactyly, genital and kidney anomalies, developmental delay and vision loss due to rod-cone dystrophy. BBS is an autosomal recessive disorder with >20 implicated genes."
+        },
+        {
+          "src": "S5",
+          "quote": "Bardet - Biedl syndrome is a rare autosomal recessive multisystem non-motile ciliopathy. It has heterogeneous clinical manifestations. It is caused by mutations in 26 genes encoding BBSome proteins, chaperonines, and IFT complex."
+        }
+      ]
+    },
+    {
+      "text": "The main features are retinal dystrophy, which leads to progressive vision loss; central obesity; extra fingers or toes; learning difficulties; and kidney and genital problems. The onset of these features is variable. Because the symptoms are so varied, the diagnosis can be difficult and is sometimes only made after significant vision loss has occurred.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The main clinical features are: retinal cone-rod dystrophy, central obesity, postaxial polydactyly, cognitive impairment, hypogonadism and genitourinary anomalies, and kidney disease. The onset of clinical manifestations is variable which makes the diagnosis difficult in some patients."
+        },
+        {
+          "src": "S2",
+          "quote": "However, the awareness of the disease is comparatively low and most often noticed only after severe vision loss in patients, which is usually in the first decade of the patient's age."
+        }
+      ]
+    },
+    {
+      "text": "Management requires a team of specialists because so many body systems are involved. There is no cure for the syndrome itself, but treatments can manage specific symptoms. For example, a medicine called setmelanotide is approved to help with the severe obesity that is common in this condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Because of the multiple system involvement, a multidisciplinary approach is necessary."
+        },
+        {
+          "src": "S4",
+          "quote": "While there is no cure for BBS, setmelanotide is a new pharmacotherapy approved for treatment of obesity in BBS."
+        }
+      ]
+    },
+    {
+      "text": "Kidney problems are a major long-term concern and can lead to kidney failure. Regular monitoring of kidney function is essential throughout a person's life. Early management of kidney issues is important for improving long-term outcomes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Kidney and urinary track involvements warrants lifespan attention, as chronic kidney failure can occur and early management might improve outcome."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Vision loss",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Retinal dystrophy: Obligate (100%)."
+        }
+      ],
+      "value": "100%"
+    },
+    {
+      "text": "Obesity",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Obesity: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    },
+    {
+      "text": "Kidney disease",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Chronic kidney disease: Frequent (79-30%)."
+        }
+      ],
+      "value": "30-79%"
+    },
+    {
+      "text": "Extra fingers or toes",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Postaxial polydactyly: Frequent (79-30%)."
+        }
+      ],
+      "value": "30-79%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two faulty copies of a gene that affects the primary cilium, a tiny structure on cells that helps them sense their environment and send signals.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Primary cilia play a key role in sensory perception and various signaling pathways. Any defect in them leads to group of disorders called ciliopathies, and Bardet-Biedl syndrome (BBS, OMIM 209900) is one among them."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive, Oligogenic."
+        }
+      ]
+    },
+    {
+      "text": "Because the cilia do not work properly, the development and function of many different organs are disrupted.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In BBS, the functioning of various systemic organs (with ciliated cells) gets deranged and results in systemic manifestations."
+        }
+      ]
+    },
+    {
+      "text": "This leads to issues with the brain's control of hunger, which leads to obesity.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In patients with BBS, dysfunction of the immotile primary cilia in the hypothalamic melanocortin-4 receptor (MC4R) pathway responsible for controlling energy balance, hunger, and satiety results in severe hyperphagia manifesting in food-seeking behaviors that drive the development of obesity early in childhood."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the problems can worsen. For example, vision loss becomes severe by about age 30, and kidney function can gradually decline, sometimes leading to kidney failure.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Vision becomes markedly impaired by about age 30 years."
+        },
+        {
+          "src": "S3",
+          "quote": "Kidney and urinary track involvements warrants lifespan attention, as chronic kidney failure can occur and early management might improve outcome."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Some features may be present before birth or in infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Childhood, Infancy, Neonatal."
+        }
+      ],
+      "age": "Antenatal to Infancy",
+      "title": "Early signs"
+    },
+    {
+      "text": "In early childhood, obesity often becomes noticeable due to constant hunger.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In patients with BBS, dysfunction of the immotile primary cilia in the hypothalamic melanocortin-4 receptor (MC4R) pathway responsible for controlling energy balance, hunger, and satiety results in severe hyperphagia manifesting in food-seeking behaviors that drive the development of obesity early in childhood."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Obesity"
+    },
+    {
+      "text": "Vision loss from retinal dystrophy typically becomes obvious by around age 6.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The syndrome involves mixed rod-cone dystrophy (which becomes obvious by 6 years of age)."
+        }
+      ],
+      "age": "Around age 6",
+      "title": "Vision loss"
+    }
+  ],
+  "body": [
+    {
+      "text": "The retina, the light-sensitive layer at the back of the eye, degenerates. This causes a condition called retinal dystrophy, which leads to poor night vision, sensitivity to light, and eventually severe vision loss or blindness.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Retinal dystrophy: Obligate (100%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nyctalopia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Photophobia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Blindness: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Retinal dystrophy"
+    },
+    {
+      "text": "The kidneys can have structural problems, such as cysts or scarring. Over time, kidney function can decline, leading to chronic kidney disease and, in some cases, kidney failure that requires dialysis or a transplant.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Around 50–80% of BBS patients have renal malformations (like cyst, agenesis or scarring) and renal dysfunction leading to end-stage renal disease."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney disease"
+    },
+    {
+      "text": "People may have learning difficulties, speech delays, and mood issues like anxiety or depression.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cognitive impairment: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anxiety: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Depression: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Learning and mood"
+    },
+    {
+      "text": "Some people are born with extra fingers or toes, usually on the side away from the body's midline. The fingers or toes may also be short or joined together.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Postaxial polydactyly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Syndactyly: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Brachydactyly: Frequent (79-30%)."
+        }
+      ],
+      "part": "Hands and feet",
+      "name": "Extra or joined digits"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Eye care is needed for the early onset retinal degeneration, using specific functional and imaging technologies and care for severe visual impairment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For ophthalmology, the early onset retinal degeneration requires ad hoc functional and imaging technologies and specific care for severe visual impairment."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Eye exam",
+      "who": "Ophthalmology team",
+      "start": "",
+      "repeat": ""
+    },
+    {
+      "text": "The kidneys and urinary system need care for life. Chronic kidney failure can happen. Treating it early may lead to better results.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Kidney and urinary track involvements warrants lifespan attention, as chronic kidney failure can occur and early management might improve outcome."
+        }
+      ],
+      "organ": "Kidneys",
+      "test": "Kidney and urinary tract monitoring",
+      "who": "",
+      "start": "",
+      "repeat": "Lifelong"
+    },
+    {
+      "text": "Hormone specialists now have better ways to help with early-onset obesity and its health effects. They can assess eating issues more clearly. Lifestyle plans have improved. New medicines are also available.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For endocrinology, among other manifestations, early onset obesity and its complications has benefited from better evaluation of eating behaviour problems, improved lifestyle programs, and from novel pharmacological therapies."
+        }
+      ],
+      "organ": "Metabolism",
+      "test": "Evaluation of eating behaviour problems, lifestyle programs, and pharmacological therapies",
+      "who": "Endocrinology team",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors often use a careful look at physical signs and a full family history to make the diagnosis. A genetic test can help confirm the diagnosis by checking for changes in the known BBS genes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Careful clinical history and genetic testing can help determine the diagnosis and a multidisciplinary team is necessary to guide clinical management."
+        }
+      ]
+    },
+    {
+      "text": "Because the symptoms can be so varied, some people may only have one or two features, which can make the diagnosis difficult. Advances in genetic testing are helping to find more cases that were previously missed.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "As a result of the diagnostic developments, a small number of patients with only one or two clinical features of Bardet-Biedl syndrome are being diagnosed."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is another ciliopathy that can be mistaken for BBS.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The differential diagnosis for BBS includes other ciliopathies, such as Alstrom syndrome, and other genetic obesity syndromes, such as Prader-Willi syndrome."
+        }
+      ],
+      "name": "Alström syndrome"
+    },
+    {
+      "text": "This is a genetic obesity syndrome that can be considered in the differential diagnosis of BBS.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The differential diagnosis for BBS includes other ciliopathies, such as Alstrom syndrome, and other genetic obesity syndromes, such as Prader-Willi syndrome."
+        }
+      ],
+      "name": "Prader-Willi syndrome"
+    },
+    {
+      "text": "This condition looks similar to BBS, with vision loss and obesity, but it usually causes stiffness in the legs (spasticity) and does not include extra fingers or toes.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Bardet-Biedl syndrome (BBS) and Laurence-Moon syndrome (LMS) have a similar phenotype, which includes retinal dystrophy, obesity, and hypogenitalism. They are differentiated by the presence of spasticity and the absence of polydactyly in LMS."
+        }
+      ],
+      "name": "Laurence-Moon syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Setmelanotide (brand name Imcivree) is a medicine. It is used to lower extra body weight. It also helps keep weight down over time. It is for adults and children aged 2 and older with Bardet-Biedl syndrome. The drug targets a specific body pathway. This helps reduce extreme hunger and weight.",
+      "evidence": [
+        {
+          "src": "S37",
+          "quote": "IMCIVREE is indicated to reduce excess body weight and maintain weight reduction long term in adults and pediatric patients aged [ see Dosage and Administration (2.1) ]: 4 years and older with acquired hypothalamic obesity (HO) 2 years and older with syndromic or monogenic obesity due to: o Bardet-Biedl syndrome (BBS)"
+        },
+        {
+          "src": "S7",
+          "quote": "targeted treatment with the novel MC4R agonist setmelanotide now offers an effective management option to reduce hyperphagia and weight in patients with BBS, improving overall health and quality of life."
+        },
+        {
+          "src": "S37",
+          "quote": "Most common adverse reactions (incidence ≥20% in at least 1 indication) included skin hyperpigmentation, injection site reactions, nausea, headache, diarrhea, abdominal pain, vomiting, depression, and spontaneous penile erection."
+        },
+        {
+          "src": "S37",
+          "quote": "Depression and suicidal ideation have occurred. Monitor patients for new onset or worsening depression or suicidal thoughts or behaviors."
+        },
+        {
+          "src": "S37",
+          "quote": "Serious hypersensitivity reactions (e.g., anaphylaxis) have been reported."
+        }
+      ],
+      "name": "Setmelanotide (Imcivree)",
+      "use": "To reduce excess body weight and maintain weight reduction in people with BBS.",
+      "watch": "Common side effects include skin darkening, injection site reactions, and nausea. It can also cause depression or suicidal thoughts, and serious allergic reactions are possible.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Lifestyle changes, including a healthy diet and regular physical activity, are a key part of managing weight and overall health. These are often the first steps in treatment.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Until recently, the only treatment strategies available were lifestyle and diet modifications."
+        }
+      ],
+      "name": "Lifestyle and diet modifications",
+      "use": "To manage weight and improve overall health.",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A multidisciplinary team provides ongoing care for the different symptoms.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Because of the multiple system involvement, a multidisciplinary approach is necessary."
+        }
+      ],
+      "name": "Multidisciplinary care",
+      "use": "To manage the various symptoms and complications of BBS.",
+      "watch": "Requires coordination between several different specialists.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Bardet-Biedl syndrome is inherited in an autosomal recessive pattern and can show oligogenic inheritance.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive, Oligogenic."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Bardet-Biedl syndrome is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive, Oligogenic."
+        }
+      ],
+      "q": "What are the chances for future children?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The constant hunger can affect school and work, as well as social and family relationships.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "These behaviors have negative impacts on many areas of the lives of patients with BBS and their families/caregivers, including sleep, mood, school/work, and social/family relationships."
+        }
+      ],
+      "title": "School and work"
+    },
+    {
+      "text": "People with BBS may feel stigmatised because of their weight and hunger.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Additionally, many patients feel stigmatized due to their hyperphagia-associated food-seeking behaviors and the resulting obesity, which exacerbates the impacts of hyperphagia on quality of life."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "The medicine setmelanotide should be stopped if pregnancy is recognised, unless the benefits outweigh the risks.",
+      "evidence": [
+        {
+          "src": "S37",
+          "quote": "Discontinue IMCIVREE when pregnancy is recognized unless the benefits of therapy outweigh the potential risks to the fetus."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How many genes cause BBS?",
+      "a": {
+        "text": "Different sources list different numbers of genes known to cause the condition, including more than 20, 26, and 28.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "BBS is an autosomal recessive disorder with >20 implicated genes."
+          },
+          {
+            "src": "S5",
+            "quote": "It is caused by mutations in 26 genes encoding BBSome proteins, chaperonines, and IFT complex."
+          },
+          {
+            "src": "S30",
+            "quote": "Twenty-eight genes involved in ciliary structure or function have been implicated in BBS"
+          }
+        ]
+      },
+      "b": {
+        "text": "The most recent sources suggest that 26 to 28 genes are currently known to be involved in Bardet-Biedl syndrome.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "BBS is an autosomal recessive ciliopathy with at least 26 genes identified to date."
+          },
+          {
+            "src": "S30",
+            "quote": "Twenty-eight genes involved in ciliary structure or function have been implicated in BBS"
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the specific genetic cause of my child's BBS?",
+        "Which specialists will be involved in my child's care team?",
+        "What are the most important things to watch for in the first few years?"
+      ]
+    },
+    {
+      "when": "For managing symptoms",
+      "qs": [
+        "What is the best plan for managing my child's weight and hunger?",
+        "How often will we need to check my child's kidney function?",
+        "What kind of support is available for my child's learning and vision?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "How will this condition affect my child's health as they get older?",
+        "What are the options for genetic testing for other family members?",
+        "Are there any clinical trials my child might be eligible for?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood why the same genetic change can cause such different symptoms in different people. The relationship between a person's specific genes and their symptoms is not clear.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The genotype-phenotype relationship in BBS is not clear, and there may be additional modifying factors."
+        }
+      ]
+    },
+    {
+      "text": "Progress in DNA testing technologies is likely to rapidly resolve limitations in BBS diagnosis, but much slower improvement is expected with regard to BBS treatment.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Progress in DNA testing technologies is likely to rapidly resolve all limitations in BBS diagnosis; however, much slower improvement is expected with regard to BBS treatment."
+        }
+      ]
+    }
+  ]
+}

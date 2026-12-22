@@ -1,0 +1,444 @@
+{
+  "orpha": "37",
+  "slug": "acrodermatitis-enteropathica",
+  "name": "Acrodermatitis enteropathica",
+  "synonyms": [
+    "AEZ",
+    "Acrodermatitis enteropathica, zinc deficiency type",
+    "Inherited zinc deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:37",
+      "url": "https://www.orpha.net/en/disease/detail/37",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bellini 2024: Acquired and Inherited Zinc Deficiency-Related Diseases in Children: A Case Series and a Narrative Review",
+      "url": "https://doi.org/10.3390/pediatric16030051",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Zhong 2020: Analysis of the relationship between the mutation site of the SLC39A4 gene and acrodermatitis enteropathica by reporting a rare Chinese twin: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s12887-020-1942-4",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Cui 2025: Acrodermatitis enteropathica in the pediatric population: a literature review of real-world studies",
+      "url": "https://doi.org/10.3389/fnut.2025.1590075",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Acrodermatitis enteropathica is a rare inherited condition that stops the gut from absorbing zinc. It usually appears in infancy with a rash around the mouth and bottom, hair loss, and diarrhea.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Acrodermatitis enteropathica (AE) is a rare autosomal recessive hereditary skin disease caused by mutations in the SLC39A4 gene and is characterized by periorificial dermatitis, alopecia and diarrhoea due to insufficient zinc absorption."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy, Neonatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Acrodermatitis enteropathica is an autosomal recessive disorder caused by mutations in the SLC39A4 gene, which encodes the ZIP4 zinc transporter. This defect impairs zinc absorption in the small intestine, leading to systemic zinc deficiency. The condition is rare, with an estimated incidence of 1 in 500,000.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Acrodermatitis enteropathica (AE; OMIM 201100) is an autosomal recessive genetic disease that causes severe zinc deficiency and has an incidence rate of 1/500,000. The zinc deficiency is due to the SLC39A4 gene mutation, which limits the zinc absorption of the ZIP4 transporter in the small intestines, resulting in insufficient zinc absorption in the duodenum and jejunum."
+        },
+        {
+          "src": "S2",
+          "quote": "AE is a rare autosomal recessive disorder, with an incidence rate of 1:500,000 and no apparent predilection for race or sex."
+        }
+      ]
+    },
+    {
+      "text": "The classic clinical triad of acral dermatitis, alopecia, and diarrhea is observed in less than 20% of cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Irrespective of its cause, zinc deficiency clinically presents with the classic triad of acral dermatitis, alopecia, and diarrhea; however, this pathognomonic triad is observed in less than 20% of AE cases, as reported in our case series with no evidence of diarrhea."
+        },
+        {
+          "src": "S4",
+          "quote": "Only 44 patients (21.1%) exhibited the triad of dermatitis, diarrhea, and alopecia simultaneously."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be challenging because plasma zinc levels may be normal in some patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Laboratory diagnosis requires the detection of zinc in serum, urine or hair, but the results are often unspecific and nonsensitive; thus, some patients with zinc levels can appear normal."
+        }
+      ]
+    },
+    {
+      "text": "Zinc supplementation is the cornerstone of treatment. For hereditary acrodermatitis enteropathica, lifelong replacement is required, often at higher doses than for acquired deficiency. Clinical improvement is usually seen within days to weeks, even before serum zinc levels normalize.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In contrast, in AE, a 1 mg/kg/day dose may not be sufficient, requiring higher doses and lifelong zinc replacement."
+        },
+        {
+          "src": "S2",
+          "quote": "For AE, TSZD, and other secondary zinc deficiencies, therapy consists of zinc supplementation, which leads to clinical and dermatological improvement within days, even before a significant increase in serum zinc levels."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Incidence",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "AE is a rare autosomal recessive disorder, with an incidence rate of 1:500,000 and no apparent predilection for race or sex."
+        }
+      ],
+      "value": "1 in 500,000"
+    },
+    {
+      "text": "Classic triad",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Irrespective of its cause, zinc deficiency clinically presents with the classic triad of acral dermatitis, alopecia, and diarrhea; however, this pathognomonic triad is observed in less than 20% of AE cases, as reported in our case series with no evidence of diarrhea."
+        }
+      ],
+      "value": "Less than 20%"
+    },
+    {
+      "text": "Treatment",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In contrast, in AE, a 1 mg/kg/day dose may not be sufficient, requiring higher doses and lifelong zinc replacement."
+        }
+      ],
+      "value": "Lifelong zinc"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the SLC39A4 gene affects the ZIP4 transporter, which plays a crucial role in the intestinal absorption of zinc.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In most cases, AE is caused by mutations in SLC39A4 , located on chromosome 8q24.3, which encodes the zinc transporter protein ZIP4."
+        },
+        {
+          "src": "S2",
+          "quote": "ZIP4 plays a crucial role in the intestinal absorption of zinc, and its loss of function impairs zinc uptake, leading to systemic zinc deficiency and characteristic clinical features of AE."
+        }
+      ]
+    },
+    {
+      "text": "This prevents the body from absorbing enough zinc from food.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "ZIP4 plays a crucial role in the intestinal absorption of zinc, and its loss of function impairs zinc uptake, leading to systemic zinc deficiency and characteristic clinical features of AE."
+        }
+      ]
+    },
+    {
+      "text": "Low zinc levels can cause skin and gastrointestinal injuries.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Zinc deficiency can present in various clinical symptoms, such as growth retardation, decreased immune function and different skin or gastrointestinal injuries."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms typically appear in infancy, often after weaning from breast milk.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "AE is classically present in bottle-fed infants at 4–10 weeks or in breastfed infants shortly after weaning, whereas TNZD typically occurs earlier in exclusively breastfed infants, indicating insufficient zinc in breastmilk, and often resolves after weaning."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy: Symptoms usually begin in infancy or the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early onset"
+    },
+    {
+      "text": "In children, later signs can include mental or mood problems, low sex hormone levels, slow growth, and a weakened immune system.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Advanced AE symptoms may include neuropsychiatric disorders, hypogonadism, growth retardation and immune system dysfunction."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Long-term effects"
+    }
+  ],
+  "body": [
+    {
+      "text": "Red, scaly, or blistering rashes around the mouth, bottom, and on the hands and feet.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cutaneous findings typically include periorificial and symmetric acral dermatitis with erythematous, scaly plaques with vesiculation and crusting, alopecia, and impaired wound healing."
+        }
+      ],
+      "part": "Skin",
+      "name": "Dermatitis"
+    },
+    {
+      "text": "Stomach and bowel signs, such as loose stools, poor absorption of food, and poor growth, may appear.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Gastrointestinal symptoms, such as diarrhea, malabsorption, and failure to thrive, may manifest because of impaired zinc-dependent enzyme activity and immune function."
+        }
+      ],
+      "part": "Gut",
+      "name": "Diarrhea"
+    },
+    {
+      "text": "Hair loss (alopecia) is a common feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Alopecia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Hair",
+      "name": "Alopecia"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Plasma zinc levels should be measured every 3 to 6 months.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with hereditary AE should take elemental zinc at a dose of 3 mg/kg per day, and plasma zinc levels should be measured every 3–6 months."
+        }
+      ],
+      "organ": "Blood",
+      "test": "Plasma zinc",
+      "who": "Patients with hereditary AE",
+      "start": "After diagnosis",
+      "repeat": "Every 3 to 6 months"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Blood, urine, or hair tests can look for zinc, but these tests are often not specific or sensitive enough. Some patients may have normal zinc levels.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Laboratory diagnosis requires the detection of zinc in serum, urine or hair, but the results are often unspecific and nonsensitive; thus, some patients with zinc levels can appear normal."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing for SLC39A4 mutations can confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The zinc absorption test is cumbersome to use, and the SLC39A4 gene test can confirm the disease."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Acrodermatitis enteropathica can be mistaken for other skin conditions like psoriasis or severe atopic dermatitis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Differential diagnosis should include other skin disorders that may resemble the characteristic lesions of AE and other acquired zinc deficiencies. Among these, psoriasis, severe atopic dermatitis, oral lichen planus, Behçet’s disease, autoimmune bullous diseases (pemphigus vulgaris and bullous pemphigoid), inherited bullous diseases (inherited epidermolysis bullosa), and hyperpigmentation (melasma) may present symmetrical lesions similar to those present in zinc deficiencies."
+        }
+      ],
+      "name": "Psoriasis, atopic dermatitis"
+    },
+    {
+      "text": "It can also resemble skin rashes caused by metabolic disorders, known as acrodermatitis dysmetabolica.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Acrodermatitis enteropathica-like skin eruptions can be observed in patients with inherited metabolic diseases. For this group of diseases, the terms acrodermatitis dysmetabolica or acrodermatitis acidemica have been proposed."
+        }
+      ],
+      "name": "Acrodermatitis dysmetabolica"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Zinc tablets are the main treatment for acquired zinc deficiency. They can be given by mouth or by injection, depending on how severe the problem is and what is causing it. In acrodermatitis enteropathica, a dose of 1 mg per kg of body weight per day may not be enough. Higher doses and lifelong zinc replacement may be needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Zinc supplementation is the cornerstone of therapy for acquired zinc deficiency and is administered orally or parenterally, depending on the severity and underlying cause."
+        },
+        {
+          "src": "S2",
+          "quote": "In contrast, in AE, a 1 mg/kg/day dose may not be sufficient, requiring higher doses and lifelong zinc replacement."
+        }
+      ],
+      "name": "Zinc supplementation",
+      "use": "To treat zinc deficiency",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Skin care and infection prevention are important supportive measures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "General treatment includes protein and vitamin supplementation and blood transfusion if necessary. Skin cleansing should be properly conducted to prevent infection."
+        }
+      ],
+      "name": "Skin care",
+      "use": "To prevent infection and support healing",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "What is the chance of a child being affected?"
+    },
+    {
+      "text": "In one reported case, a family study revealed that the parents were heterozygous carriers of the mutations.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A family study revealed that the boys' parents were heterozygous carriers of these two mutations."
+        }
+      ],
+      "q": "Are the parents carriers?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Because zinc deficiency diseases in children are complex, a team of doctors is needed. This can include paediatricians, dermatologists, geneticists, and nutritionists, to give the best care and outcomes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The complexity of zinc deficiency-related diseases in children underscores the need for a multidisciplinary approach involving pediatricians, dermatologists, geneticists, and nutritionists to optimize patient care and outcomes."
+        }
+      ],
+      "title": "Medical care"
+    },
+    {
+      "text": "Skin cleansing should be properly conducted to prevent infection.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Skin cleansing should be properly conducted to prevent infection."
+        }
+      ],
+      "title": "Home care"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the best dose of zinc?",
+      "a": {
+        "text": "Some sources suggest 3 mg/kg/day for hereditary AE.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Patients with hereditary AE should take elemental zinc at a dose of 3 mg/kg per day, and plasma zinc levels should be measured every 3–6 months."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources note that 1-3 mg/kg/day is the most commonly used effective dosage.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Among the 174 AE patients who received zinc supplementation at various dosages, 159 (91.4%) demonstrated therapeutic efficacy, with 1-3 mg/kg/day as the most commonly used effective dosage."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic mutation?",
+        "How often will we need to check zinc levels?",
+        "What are the signs of a relapse?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How should we manage skin care at home?",
+        "What should we do if the rash returns?",
+        "Are there any foods that affect zinc absorption?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the long-term effects of zinc treatment?",
+        "How will this affect my child's growth and development?",
+        "What should we tell school or childcare providers?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact prevalence of transient neonatal zinc deficiency is unknown and it may be underdiagnosed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The exact prevalence of TNZD is unknown, but it may be underdiagnosed, and reports are especially common for infants being delivered prematurely or with low birth weight because of their negative zinc balance (see below)."
+        }
+      ]
+    },
+    {
+      "text": "There is no agreement on the best dose for zinc treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, there is a lack of consensus regarding the optimal dosage for zinc therapy."
+        }
+      ]
+    }
+  ]
+}

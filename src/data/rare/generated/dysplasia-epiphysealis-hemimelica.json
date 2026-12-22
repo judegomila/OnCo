@@ -1,0 +1,573 @@
+{
+  "orpha": "1822",
+  "slug": "dysplasia-epiphysealis-hemimelica",
+  "name": "Dysplasia epiphysealis hemimelica",
+  "synonyms": [
+    "Trevor disease"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1822",
+      "url": "https://www.orpha.net/en/disease/detail/1822",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kuo 1998: Dysplasia epiphysealis hemimelica: clinical features and management",
+      "url": "https://doi.org/10.1097/00004694-199807000-00028",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ho 1986: The role of arthrography in the management of dysplasia epiphysealis hemimelica",
+      "url": "https://doi.org/10.1007/bf00354065",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Lui 2024: Arthroscopic Management of Dysplasia Epiphysealis Hemimelica (Trevor Disease) of the Ankle",
+      "url": "https://doi.org/10.1016/j.eats.2024.103005",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Degnan 2018: More Than Epiphyseal Osteochondromas: Updated Understanding of Imaging Findings in Dysplasia Epiphysealis Hemimelica (Trevor Disease)",
+      "url": "https://doi.org/10.2214/ajr.18.19712",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Artioli 2024: Unveiling dysplasia epiphysealis hemimelica (Trevor's disease) in the foot and ankle: A systematic review",
+      "url": "https://doi.org/10.1016/j.jor.2024.02.036",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Kc 2022: An unconventional presentation of Hip Joint Trevor disease with the involvement of the whole capital femoral epiphysis: A case report and literature review",
+      "url": "https://doi.org/10.5152/j.aott.2022.21102",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Bani 2025: Trevor Disease With Unusual Carpal Bone Involvement: A Case Report and Literature Review",
+      "url": "https://doi.org/10.5435/jaaosglobal-d-25-00328",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Benes 2023: Isolated Dysplasia Epiphysealis Hemimelica (Trevor Disease) of the Acetabulum: Literature Review",
+      "url": "https://doi.org/10.5435/jaaosglobal-d-23-00138",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Shahcheraghi 2017: The Natural History of the Development of Trevor Disease of the Hip and Subsequent Arthroplasty: A Case Report",
+      "url": "https://doi.org/10.2106/jbjs.cc.16.00277",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Dysplasia epiphysealis hemimelica (Trevor disease) is a rare, non-inherited bone disorder where cartilage grows unevenly on one side of a joint's end, most often in the ankle or knee. It usually appears in childhood.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Dysplasia epiphysealis hemimelica (Trevor disease) is a rare skeletal development disorder of childhood, characterized by irregular ossification centers, which may develop together or individually, leading to asymmetric epiphyseal cartilage overgrowth, affecting 1 side of the epiphyses or the epiphyses equivalents (the medial side being affected twice as often as the lateral), until skeletal maturity is reached."
+      },
+      {
+        "src": "S6",
+        "quote": "Dysplasia epiphysealis hemimelica is a rare non-inherited condition characterized by the unilateral predominance of osteochondromas in one or more epiphyses, with ankles and knees being the most affected joints."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Dysplasia epiphysealis hemimelica (DEH) is a rare developmental bone disorder characterized by asymmetric overgrowth of cartilage on one side of an epiphysis. It is non-hereditary and typically affects children between 2 and 14 years of age, with a 3:1 male predominance. The ankle and knee are the most commonly affected joints, with the talus being the most frequent specific site.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Dysplasia epiphysealis hemimelica (Trevor disease) is a rare skeletal development disorder of childhood, characterized by irregular ossification centers, which may develop together or individually, leading to asymmetric epiphyseal cartilage overgrowth, affecting 1 side of the epiphyses or the epiphyses equivalents (the medial side being affected twice as often as the lateral), until skeletal maturity is reached."
+        },
+        {
+          "src": "S4",
+          "quote": "It is a nonhereditary disorder, and no environmental determinant is identified."
+        },
+        {
+          "src": "S4",
+          "quote": "It most commonly affects children in the 2- to 14-year age group and has a 3 times higher male preponderance."
+        },
+        {
+          "src": "S4",
+          "quote": "The lower limb is most frequently affected, especially the ankle joint, followed by the knee joint."
+        },
+        {
+          "src": "S6",
+          "quote": "The talus was the most prevalent location and clinical presentations included mass and pain in 54% of cases."
+        }
+      ]
+    },
+    {
+      "text": "The condition is classified into three types: localized (one epiphysis affected), classic (multiple epiphyses in the same limb), and generalized (entire limb affected). EXT1 and EXT2 gene expression is normal in DEH, distinguishing it from osteochondroma.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Trevor disease can be classified as “localized” (only 1 epiphysis is affected), “classic” (more than 1 epiphysis in the same limb is affected), or “generalized” (the entire limb is affected)."
+        },
+        {
+          "src": "S4",
+          "quote": "EXT1 and EXT2 gene expression studies differentiate Trevor disease (normal gene expression) from osteochondroma (low gene expression)."
+        }
+      ]
+    },
+    {
+      "text": "Clinical presentation often includes a painless swelling or mass. The natural history involves continued growth of the lesion until skeletal maturity.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Typical patient presentation includes painless swelling or asymmetric gait because of localized overgrowth of cartilage."
+        },
+        {
+          "src": "S8",
+          "quote": "As the natural history of DEH is continued growth until skeletal maturity, with associated early pathologic physeal closure, and the condition is not known to progress to malignancy, asymptomatic lesions are generally managed conservatively."
+        }
+      ]
+    },
+    {
+      "text": "Plain radiographs show asymmetric epiphyseal overgrowth. MRI is useful for defining the extent of the cartilaginous mass and its relationship to the joint. Histopathology is not pathognomonic as it resembles osteochondroma.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The characteristic radiographic findings include asymmetrical epiphyseal overgrowth of osteochondroma-like appearance."
+        },
+        {
+          "src": "S4",
+          "quote": "Magnetic resonance (MR) imaging helps to delineate the soft tissue margins and the extent of epiphyseal involvement, as well as differentiate the epiphyseal tissue from the accessory ossification center."
+        },
+        {
+          "src": "S4",
+          "quote": "The histopathologic diagnosis is not pathognomonic as it resembles osteochondroma, with varying degrees of endochondral ossification as well as hyaline cartilage cap."
+        }
+      ]
+    },
+    {
+      "text": "Management depends on symptoms and lesion location. Asymptomatic patients are managed with observation until skeletal maturity. Surgical excision is recommended for symptomatic lesions. Intra-articular lesions are more challenging and carry a higher risk of recurrence and secondary arthritis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Asymptomatic patients are treated nonoperatively, under close follow-up, until skeletal maturity. Operative management is reserved for symptomatic lesions."
+        },
+        {
+          "src": "S4",
+          "quote": "Intra-articular lesions tend to be complicated with recurrence and deformities. Lesion excision may induce hyperemia and further abnormal bone growth. Excision of intra-articular lesions may lead to secondary degenerative changes."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Annual incidence worldwide",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Most common age of onset",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It most commonly affects children in the 2- to 14-year age group"
+        }
+      ],
+      "value": "2 to 14 years"
+    },
+    {
+      "text": "Male to female ratio",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It most commonly affects children in the 2- to 14-year age group and has a 3 times higher male preponderance."
+        },
+        {
+          "src": "S8",
+          "quote": "It shows a preference for male patients, with a reported male-to-female ratio of approximately 3:1."
+        }
+      ],
+      "value": "3:1"
+    },
+    {
+      "text": "Most commonly affected joint",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The talus was the most prevalent location"
+        }
+      ],
+      "value": "Ankle (talus)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is characterized by cartilage growing unevenly on one side of a joint's end (epiphysis).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Dysplasia epiphysealis hemimelica (Trevor disease) is a rare skeletal development disorder of childhood, characterized by irregular ossification centers, which may develop together or individually, leading to asymmetric epiphyseal cartilage overgrowth, affecting 1 side of the epiphyses or the epiphyses equivalents (the medial side being affected twice as often as the lateral), until skeletal maturity is reached."
+        }
+      ]
+    },
+    {
+      "text": "This overgrowth forms a mass that resembles an osteochondroma but arises from the epiphysis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The hallmark of DEH is the development of cartilaginous overgrowth at the epiphyses of the long bones. These lesions are composed of hyaline cartilage and resemble osteochondromas."
+        }
+      ]
+    },
+    {
+      "text": "As the child grows, the mass enlarges.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "As the natural history of DEH is continued growth until skeletal maturity"
+        }
+      ]
+    },
+    {
+      "text": "The uneven growth can lead to limb length discrepancy.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The mechanical effect of an enlarging mass restricts joint motion while the stimulating effect of these lesions can either accelerate or, less commonly, decrease limb growth, potentially resulting in limb length discrepancies."
+        }
+      ]
+    },
+    {
+      "text": "Early osteoarthritis can develop.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "which may result in pain, growth disturbance, and early development of osteoarthritis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset is typically in early childhood, with most children affected between 2 and 14 years of age.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It most commonly affects children in the 2- to 14-year age group"
+        }
+      ],
+      "age": "2-14 years",
+      "title": "Childhood"
+    },
+    {
+      "text": "The lesion continues to grow during the growth years.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "As the natural history of DEH is continued growth until skeletal maturity"
+        }
+      ],
+      "age": "Growth years",
+      "title": "Growth"
+    },
+    {
+      "text": "Growth of the lesion stops once skeletal maturity is reached.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "until skeletal maturity is reached"
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Skeletal Maturity"
+    }
+  ],
+  "body": [
+    {
+      "text": "The ankle is the most common site, particularly the talus. This can cause pain.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The talus was the most prevalent location and clinical presentations included mass and pain in 54% of cases."
+        }
+      ],
+      "part": "Ankle",
+      "name": "Ankle"
+    },
+    {
+      "text": "The knee is the second most common site.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The lower limb is most frequently affected, especially the ankle joint, followed by the knee joint."
+        }
+      ],
+      "part": "Knee",
+      "name": "Knee"
+    },
+    {
+      "text": "In one reported case, the hip was affected, causing gait disturbance and hip instability.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Herein, we report a 9-year-old boy with Trevor disease involving the hip causing hip subluxation, instability, and gait disturbances."
+        }
+      ],
+      "part": "Hip",
+      "name": "Hip"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "DEH can be diagnosed on plain radiographs of the affected areas.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dysplasia epiphysealis hemimelica can be diagnosed on plain radiographs of the affected areas."
+        }
+      ]
+    },
+    {
+      "text": "MRI is helpful for defining the extent of the osteocartilaginous mass and its relationship to the joint. It can also identify a cleavage plane between the lesion and normal bone.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "MRI was helpful in defining the site and extent of the osteocartilaginous mass and provided detailed images of associated joint deformity. Often there was a clear plane of separation between the lesion and the normal epiphysis."
+        }
+      ]
+    },
+    {
+      "text": "CT scans are useful for surgical planning, providing a 3D view of the lesion. They can help differentiate the pathology from the normal growth plate.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A computed tomography (CT) scan can help to differentiate the pathology from the normal physis and is useful for planning resection."
+        },
+        {
+          "src": "S4",
+          "quote": "A 3-dimensional CT scan can provide an overall picture of the lesion for preoperative planning and parents’ understanding of the disease."
+        }
+      ]
+    },
+    {
+      "text": "A tissue test cannot give a final answer, because the growth looks like an osteochondroma. Tests that check the genes EXT1 and EXT2 can help tell DEH apart from an osteochondroma.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The histopathologic diagnosis is not pathognomonic as it resembles osteochondroma, with varying degrees of endochondral ossification as well as hyaline cartilage cap."
+        },
+        {
+          "src": "S4",
+          "quote": "EXT1 and EXT2 gene expression studies differentiate Trevor disease (normal gene expression) from osteochondroma (low gene expression)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "DEH growths look like osteochondromas under a microscope. However, osteochondromas start from the metaphysis, while DEH starts from the epiphysis. EXT1 and EXT2 gene activity is low in osteochondroma but normal in DEH.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Osteochondromas originate from the metaphysis and have characteristic cartilaginous caps with distinct zones of chondrocyte maturation. By contrast, DEH lesions arise from the epiphysis and show no recognizable organization in chondrocyte maturation."
+        },
+        {
+          "src": "S4",
+          "quote": "EXT1 and EXT2 gene expression studies differentiate Trevor disease (normal gene expression) from osteochondroma (low gene expression)."
+        },
+        {
+          "src": "S4",
+          "quote": "The histopathologic diagnosis is not pathognomonic as it resembles osteochondroma, with varying degrees of endochondral ossification as well as hyaline cartilage cap."
+        }
+      ],
+      "name": "Osteochondroma"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Observation is the standard for asymptomatic patients. The lesion is monitored until skeletal maturity.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Asymptomatic patients are treated nonoperatively, under close follow-up, until skeletal maturity."
+        }
+      ],
+      "name": "Observation",
+      "use": "Asymptomatic lesions",
+      "watch": "Requires close follow-up to monitor for growth or symptoms.",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical excision is recommended for symptomatic lesions, especially those causing mechanical block or deformity.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Operative management is reserved for symptomatic lesions. If the lesion causes epiphyseal asymmetry or mechanical block of the ankle motion, resection of the exostosis is required."
+        }
+      ],
+      "name": "Surgical excision",
+      "use": "Symptomatic lesions",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Arthroscopic management is an option for specific ankle lesions, particularly those causing anterior impingement. It allows for smaller incisions and better visualization.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The arthroscopic approach should be considered for patients with intra-articular lesions."
+        },
+        {
+          "src": "S4",
+          "quote": "It is indicated for symptomatic dysplasia epiphysealis hemimelica of the ankle with major protuberance at the lateral part of the talar body causing anterior ankle impingement."
+        },
+        {
+          "src": "S4",
+          "quote": "The advantages of this technique include small incisions and better cosmetic outcome, minimal soft tissue trauma, accurate assessment of the lesions, and detection of other intra-articular pathologies."
+        }
+      ],
+      "name": "Arthroscopic management",
+      "use": "Symptomatic ankle lesions with anterior impingement",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Arthrodesis (joint fusion) or arthroplasty (joint replacement) may be considered in severe cases where the joint is destroyed.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "As the joint was completely damaged, the only option was to perform either an arthrodesis or arthroplasty."
+        }
+      ],
+      "name": "Arthrodesis or arthroplasty",
+      "use": "Severe cases with joint destruction",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Osteotomy, or cutting and resetting a bone, is listed among the surgical options for this condition, including corrective osteotomies. It has been used in reported cases, such as a child with hip involvement who had a varus derotation osteotomy, and a girl with an acetabular lesion who had a triple innominate osteotomy plus a femoral osteotomy to ensure hip stability.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Treatment of Trevor disease depends on symptoms, severity of the disease, and location of the lesion. It may vary from clinical monitoring to surgery, including complete or incomplete resection of the lesion, corrective osteotomies, and hemi-epiphysiodesis."
+        },
+        {
+          "src": "S7",
+          "quote": "Keret (1992) (8) 1 12/M Entire capital femoral epiphysis and acetabulum No other associate lesion Excision of acetabular and femoral head mass N/A N/A Varus derotation osteotomy"
+        },
+        {
+          "src": "S9",
+          "quote": "Wenger and Adamcyzk described a case of a 7-year-old girl with an extensive intra-articular lesion involving the superior and posterior articular surface of the acetabulum. In addition to a similar anterior approach with hip dislocation, the patient underwent triple innominate osteotomy plus femoral osteotomy to ensure hip stability with no evidence of recurrence at 3-year follow-up."
+        }
+      ],
+      "name": "Osteotomy",
+      "use": "To correct deformity or ensure joint stability in reported cases",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "DEH is not passed down in families. There is no known family pattern, and it is not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is a nonhereditary disorder, and no environmental determinant is identified."
+        },
+        {
+          "src": "S8",
+          "quote": "The condition is unilateral and sporadic, with no known hereditary pattern or familial predisposition."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with no symptoms do not need surgery. Doctors watch them closely until their bones stop growing.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Asymptomatic patients are treated nonoperatively, under close follow-up, until skeletal maturity."
+        }
+      ],
+      "title": "Medical Follow-up"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should asymptomatic intra-articular lesions be removed early?",
+      "a": {
+        "text": "Some experts recommend early removal of localized intra-articular lesions, even if asymptomatic, to improve joint congruity and avoid cartilage damage.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Early removal of localized intra-articular lesions should be considered, even asymptomatic, to improve the joint congruity and avoid the risk of articular cartilage damage and early osteoarthritis."
+          }
+        ]
+      },
+      "b": {
+        "text": "Others recommend conservative management for asymptomatic lesions, with surgery reserved for those that become symptomatic.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "asymptomatic lesions are generally managed conservatively."
+          },
+          {
+            "src": "S4",
+            "quote": "Operative management is reserved for symptomatic lesions."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of DEH does my child have (localized, classic, or generalized)?",
+        "Which joints are affected, and how will this be monitored?",
+        "What are the signs that the lesion is growing or causing problems?"
+      ]
+    },
+    {
+      "when": "Discussing treatment",
+      "qs": [
+        "Is surgery necessary for my child's symptoms, or can we continue with observation?",
+        "What are the risks of surgery, especially if the lesion is inside the joint?",
+        "What is the goal of the surgery, and what should we expect afterward?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "How often will my child need follow-up appointments and imaging?",
+        "What activities should my child avoid or modify?",
+        "What are the long-term risks, such as arthritis or limb length difference?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of DEH is unknown.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Dysplasia epiphysealis hemimelica (DEH), also known as Trevor disease, is a rare pathologic proliferation of cartilage with unknown etiology"
+        }
+      ]
+    },
+    {
+      "text": "The natural history of the disease is not fully clear because many cases are treated during childhood.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The natural history of this disease is not clear because the lesions often are treated during childhood."
+        }
+      ]
+    }
+  ]
+}

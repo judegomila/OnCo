@@ -1,0 +1,470 @@
+{
+  "orpha": "945",
+  "slug": "acalvaria",
+  "name": "Acalvaria",
+  "synonyms": [
+    "Primary acalvaria"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:945",
+      "url": "https://www.orpha.net/en/disease/detail/945",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ouma 2019: Acalvaria - report of a case and discussion of the literature",
+      "url": "https://doi.org/10.1080/02688697.2017.1322685",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Elveren 2024: Acalvaria: a case report of a rare congenital malformation and a review of the literature",
+      "url": "https://doi.org/10.1007/s00381-023-06266-8",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Ragab 2026: Acalvaria: First Surviving Case From Egypt-Case Report and Comprehensive Review of the Literature",
+      "url": "https://doi.org/10.1227/neu.0000000000003732",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Acalvaria is a rare birth defect where the flat bones of the skull are missing. The skull base and brain can be normal. Most reported cases are fatal in the neonatal period, but at least one child has survived and developed normally.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Acalvaria is a rare condition indeed, defined as the absence of the flat bones of the skull, as well as the associated muscles and dura, with, in some cases, normal skull base bones and normal brain structures."
+      },
+      {
+        "src": "S4",
+        "quote": "Most reported cases are fatal in the neonatal period."
+      },
+      {
+        "src": "S4",
+        "quote": "The patient, now 3-month-old, demonstrates normal growth and neurological development despite the absence of calvarial bones and defective posterior cervical vertebral arches, with no neurological deficits."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Acalvaria is an extremely rare congenital malformation defined by the absence of the flat bones of the skull, along with associated muscles and dura. The skull base, facial bones, and brain tissue are typically preserved and normal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Acalvaria is a rare condition indeed, defined as the absence of the flat bones of the skull, as well as the associated muscles and dura, with, in some cases, normal skull base bones and normal brain structures."
+        },
+        {
+          "src": "S4",
+          "quote": "Acalvaria is an extremely rare congenital malformation characterized by the absence of calvarial bones, with preservation of the skull base, facial bones, and usually normal brain tissue."
+        }
+      ]
+    },
+    {
+      "text": "The condition is generally considered fatal, with most reported cases dying in the neonatal period. However, there are a few reports of extended survival, including one 11-year-old child and a 3-month-old infant who showed normal growth and neurological development.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It has been reported as a fatal congenital condition, because of the failure of afflicted children to survive for extended periods. There have, however, been reports of extended survival. The first report of this condition was in 1996, involving an 11-year-old child who had severe mental retardation."
+        },
+        {
+          "src": "S4",
+          "quote": "Most reported cases are fatal in the neonatal period."
+        },
+        {
+          "src": "S4",
+          "quote": "The patient, now 3-month-old, demonstrates normal growth and neurological development despite the absence of calvarial bones and defective posterior cervical vertebral arches, with no neurological deficits."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause and development of acalvaria are not well understood. It is associated with other neurological and systemic anomalies, which makes its origin difficult to understand.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite the embryological origin and pathogenesis remaining largely enigmatic, it has critical implications for the prenatal and postnatal therapeutic strategies."
+        },
+        {
+          "src": "S3",
+          "quote": "Varied associations with other neurological and systemic anomalies pose a significant ambiguity regarding its etiopathogenesis."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be challenging because the condition is so rare and can be missed on prenatal ultrasound. It must be carefully distinguished from similar conditions like anencephaly, exencephaly, and acrania using detailed imaging and an understanding of embryological development.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We present a case of a newborn diagnosed with acalvaria malformation along with a review of the literature, emphasizing the importance of distinguishing this rare condition from malformations such as anencephaly, exencephaly and acrania."
+        },
+        {
+          "src": "S3",
+          "quote": "Differential diagnosis remains intricate, relying on nuanced ultrasonographic examinations and an informed interpretation of embryological developments."
+        },
+        {
+          "src": "S3",
+          "quote": "Through our report of an acalvaria-affected newborn undetectable in prenatal ultrasound, we highlight the implications of rarity - the obstacle in uniform diagnosis and the resultant therapeutic challenge."
+        }
+      ]
+    },
+    {
+      "text": "There is no standardized treatment protocol for acalvaria due to its rarity. Accurate diagnosis, counseling, and follow-up are important.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The rarity of acalvaria constrains the establishment of a definitive incidence rate or a standardized treatment protocol."
+        },
+        {
+          "src": "S4",
+          "quote": "It underscores the importance of accurate diagnosis, counseling, and follow-up in such rare congenital anomalies."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000 births in Europe"
+    },
+    {
+      "text": "What is missing",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "defined as the absence of the flat bones of the skull, as well as the associated muscles and dura"
+        }
+      ],
+      "value": "Flat skull bones, muscles, and dura"
+    },
+    {
+      "text": "What is usually normal",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "with preservation of the skull base, facial bones, and usually normal brain tissue"
+        }
+      ],
+      "value": "Skull base, facial bones, and brain tissue"
+    },
+    {
+      "text": "Survival",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most reported cases are fatal in the neonatal period."
+        }
+      ],
+      "value": "Usually fatal in early life, but survival is possible"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause is not known, but the condition has an embryological origin.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite the embryological origin and pathogenesis remaining largely enigmatic"
+        }
+      ]
+    },
+    {
+      "text": "The flat bones of the skull, along with their associated muscles and dura, are absent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "defined as the absence of the flat bones of the skull, as well as the associated muscles and dura"
+        }
+      ]
+    },
+    {
+      "text": "The skull base, facial bones, and brain are typically formed normally.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "with preservation of the skull base, facial bones, and usually normal brain tissue"
+        }
+      ]
+    },
+    {
+      "text": "A detailed clinical, radiological, and imaging evaluation was conducted on a full-term male infant diagnosed with acalvaria.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A detailed clinical, radiological, and imaging evaluation of a full-term male infant diagnosed with acalvaria was conducted."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition develops during fetal development and may not be seen on prenatal ultrasound.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        },
+        {
+          "src": "S3",
+          "quote": "Through our report of an acalvaria-affected newborn undetectable in prenatal ultrasound"
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "The baby is born with the missing skull bones. Most cases are fatal in the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        },
+        {
+          "src": "S4",
+          "quote": "Most reported cases are fatal in the neonatal period."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "At birth"
+    },
+    {
+      "text": "A few children have survived into later life. One 3-month-old infant showed normal growth and development, and one 11-year-old child was reported, though with severe mental retardation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The patient, now 3-month-old, demonstrates normal growth and neurological development despite the absence of calvarial bones and defective posterior cervical vertebral arches, with no neurological deficits."
+        },
+        {
+          "src": "S2",
+          "quote": "The first report of this condition was in 1996, involving an 11-year-old child who had severe mental retardation."
+        }
+      ],
+      "age": "Infancy and beyond",
+      "title": "Infancy and beyond"
+    }
+  ],
+  "body": [
+    {
+      "text": "The flat bones of the skull are missing, but the skull base and facial bones are preserved, and the brain is usually normal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "defined as the absence of the flat bones of the skull, as well as the associated muscles and dura, with, in some cases, normal skull base bones and normal brain structures."
+        },
+        {
+          "src": "S4",
+          "quote": "characterized by the absence of calvarial bones, with preservation of the skull base, facial bones, and usually normal brain tissue."
+        }
+      ],
+      "part": "Skull",
+      "name": "Skull"
+    },
+    {
+      "text": "The brain is usually normal, though some cases have been associated with other neurological anomalies.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "with preservation of the skull base, facial bones, and usually normal brain tissue."
+        },
+        {
+          "src": "S3",
+          "quote": "Varied associations with other neurological and systemic anomalies pose a significant ambiguity regarding its etiopathogenesis."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The condition can be associated with other anomalies, including hand polydactyly, cleft palate, hydrocephalus, and heart defects, though these are not always present.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Postaxial hand polydactyly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Skull defect: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of neuronal migration: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cleft palate: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hydrocephalus: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal cardiovascular system morphology: Occasional (29-5%)."
+        }
+      ],
+      "part": "Other parts",
+      "name": "Other parts"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A detailed clinical, radiological, and imaging evaluation was conducted on a full-term male infant, and imaging confirmed the diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A detailed clinical, radiological, and imaging evaluation of a full-term male infant diagnosed with acalvaria was conducted."
+        },
+        {
+          "src": "S4",
+          "quote": "Imaging confirmed the diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "It can sometimes be missed on prenatal ultrasound, especially because the condition is so rare and doctors may not be familiar with it.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Through our report of an acalvaria-affected newborn undetectable in prenatal ultrasound, we highlight the implications of rarity - the obstacle in uniform diagnosis and the resultant therapeutic challenge."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis requires careful distinction from similar conditions like anencephaly, exencephaly, and acrania, using detailed ultrasound and an understanding of how the skull and brain develop.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "emphasizing the importance of distinguishing this rare condition from malformations such as anencephaly, exencephaly and acrania."
+        },
+        {
+          "src": "S3",
+          "quote": "Differential diagnosis remains intricate, relying on nuanced ultrasonographic examinations and an informed interpretation of embryological developments."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Acalvaria can be mistaken for anencephaly, but in acalvaria the brain is usually normal.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "emphasizing the importance of distinguishing this rare condition from malformations such as anencephaly, exencephaly and acrania."
+        },
+        {
+          "src": "S4",
+          "quote": "with preservation of the skull base, facial bones, and usually normal brain tissue."
+        }
+      ],
+      "name": "Anencephaly"
+    },
+    {
+      "text": "Acalvaria can be mistaken for exencephaly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "emphasizing the importance of distinguishing this rare condition from malformations such as anencephaly, exencephaly and acrania."
+        }
+      ],
+      "name": "Exencephaly"
+    },
+    {
+      "text": "Acalvaria can be mistaken for acrania, which is a different diagnosis that must be carefully distinguished.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "emphasizing the importance of distinguishing this rare condition from malformations such as anencephaly, exencephaly and acrania."
+        }
+      ],
+      "name": "Acrania"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The inheritance pattern of acalvaria is not known. It is not listed as having a specific inheritance pattern in the available sources.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "One 3-month-old infant with acalvaria showed normal growth and neurological development, suggesting that some children can develop normally if they survive.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The patient, now 3-month-old, demonstrates normal growth and neurological development despite the absence of calvarial bones and defective posterior cervical vertebral arches, with no neurological deficits."
+        }
+      ],
+      "title": "Development"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What exactly is missing in my child's skull, and are the brain and skull base normal?",
+        "Are there any other conditions or anomalies associated with my child's acalvaria?",
+        "What tests will be done to confirm the diagnosis and rule out similar conditions?"
+      ]
+    },
+    {
+      "when": "About care",
+      "qs": [
+        "What kind of follow-up will my child need, and how often?",
+        "Who on the team will be monitoring my child's development?",
+        "What should we watch for at home that would mean we need to contact the team urgently?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What can we expect for my child's growth and development in the coming months and years?",
+        "Are there any support groups or resources for families in a similar situation?",
+        "What should we ask about for future pregnancies, if we plan to have more children?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause and how the condition develops are not well understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite the embryological origin and pathogenesis remaining largely enigmatic"
+        }
+      ]
+    },
+    {
+      "text": "There is no standardized treatment protocol because the condition is so rare.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The rarity of acalvaria constrains the establishment of a definitive incidence rate or a standardized treatment protocol."
+        }
+      ]
+    },
+    {
+      "text": "The worldwide prevalence is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

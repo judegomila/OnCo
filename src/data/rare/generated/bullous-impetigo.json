@@ -1,0 +1,414 @@
+{
+  "orpha": "36237",
+  "slug": "bullous-impetigo",
+  "name": "Bullous impetigo",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:36237",
+      "url": "https://www.orpha.net/en/disease/detail/36237",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Brazel 2021: Staphylococcal Scalded Skin Syndrome and Bullous Impetigo",
+      "url": "https://doi.org/10.3390/medicina57111157",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Mannschreck 2020: Disseminated bullous impetigo and atopic dermatitis: Case series and literature review",
+      "url": "https://doi.org/10.1111/pde.14032",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Cohen 2016: Bullous impetigo and pregnancy: Case report and review of blistering conditions in pregnancy",
+      "url": "https://doi.org/10.5070/d3224030625",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Bullous impetigo is a skin infection caused by Staphylococcus aureus bacteria. It causes fluid-filled blisters that burst easily, leaving scaly patches and a thin brown crust. It is most common in infants and children under 2, and usually heals within two to three weeks without treatment.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Bullous impetigo is almost exclusively caused by S. aureus . It is characterized by small vesicles that progress to form flaccid bullae. These bullae can rupture very easily, which leaves behind collarettes of scale and a thin brown crust."
+      },
+      {
+        "src": "S2",
+        "quote": "Bullous impetigo is mostly commonly seen in infants and children, and 90% of cases occur in children less than 2 years old."
+      },
+      {
+        "src": "S2",
+        "quote": "The infection heals in 14–21 days without treatment and within 10 days with treatment."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Bullous impetigo is a highly contagious bacterial skin infection that affects the superficial layers of the epidermis. It is almost exclusively caused by Staphylococcus aureus strains that produce exfoliative toxins. These toxins cleave desmoglein-1, a protein that holds skin cells together, leading to the formation of fragile blisters.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is a highly contagious infection of the skin that affects the superficial layers of the epidermis."
+        },
+        {
+          "src": "S2",
+          "quote": "Bullous impetigo is almost exclusively caused by S. aureus ."
+        },
+        {
+          "src": "S2",
+          "quote": "The exfoliative toxins A, B, and D, produced locally by these strains of Staphylococcus aureus , cleave desmoglein-1. This results in loss of keratinocyte adhesion in the granular layer of the epidermis."
+        }
+      ]
+    },
+    {
+      "text": "The condition is most common in infants and children, with 90% of cases occurring in those under two years old. It is often misdiagnosed, particularly in children with atopic dermatitis, where it may be mistaken for an eczema flare, scabies, or eczema herpeticum.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bullous impetigo is mostly commonly seen in infants and children, and 90% of cases occur in children less than 2 years old."
+        },
+        {
+          "src": "S3",
+          "quote": "All children were initially misdiagnosed; the majority (67%) were misdiagnosed with AD flares, and other misdiagnoses included scabies, eczema herpeticum, ecthyma, varicella, and eczema coxsackium."
+        }
+      ]
+    },
+    {
+      "text": "Clinically, the infection presents as small vesicles that rapidly progress to flaccid blisters containing clear or yellow fluid. These blisters rupture easily, leaving behind red annular erosions and a rim of scale. Unlike non-bullous impetigo, it does not typically form a honey-colored crust.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "They begin as small vesicles, which rapidly progress to superficial flaccid bullae containing clear or yellow fluid that becomes dark or purulent."
+        },
+        {
+          "src": "S2",
+          "quote": "Often, the blisters rupture, resulting in red annular erosions and a rim of scale."
+        },
+        {
+          "src": "S2",
+          "quote": "In contrast to nonbullous impetigo, bullous impetigo does not form a honey-colored crust."
+        }
+      ]
+    },
+    {
+      "text": "While generally a self-limited condition that heals within 14 to 21 days without treatment, it can rarely progress to Staphylococcal Scalded Skin Syndrome (SSSS). SSSS is a more severe, systemic condition where the toxins spread through the blood, causing a more generalized rash and severe presentation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "While complications may arise, impetigo is generally a self-limited condition. The infection heals in 14–21 days without treatment and within 10 days with treatment."
+        },
+        {
+          "src": "S2",
+          "quote": "Bullous impetigo can rarely progress to SSSS, which presents with systemic symptoms, such a fever, malaise, and poor feeding."
+        },
+        {
+          "src": "S2",
+          "quote": "SSSS is from the systemic spread of these toxins, resulting in a more generalized rash and severe presentation."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually made based on clinical presentation and history. Bacterial cultures can be used to confirm the diagnosis and are particularly important if methicillin-resistant Staphylococcus aureus (MRSA) is suspected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "History and clinical presentation are usually sufficient to make the diagnosis of bullous impetigo."
+        },
+        {
+          "src": "S2",
+          "quote": "However, bacterial cultures can be used to confirm the diagnosis and should also be obtained if resistant strains, such as methicillin-resistant Staphylococcus aureus , are suspected."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common age group",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bullous impetigo is mostly commonly seen in infants and children, and 90% of cases occur in children less than 2 years old."
+        }
+      ],
+      "value": "90% under 2 years"
+    },
+    {
+      "text": "Primary cause",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bullous impetigo is almost exclusively caused by S. aureus ."
+        }
+      ],
+      "value": "Staphylococcus aureus"
+    },
+    {
+      "text": "Healing time without treatment",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The infection heals in 14–21 days without treatment and within 10 days with treatment."
+        }
+      ],
+      "value": "14-21 days"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Staphylococcus aureus bacteria can infect the skin in two ways. They can enter healthy skin directly. Or, a wound or weak skin can become infected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Primary impetigo is due to direct bacterial invasion of normal skin. Alternatively, secondary impetigo occurs when a previous wound site or an area of compromised skin becomes infected."
+        }
+      ]
+    },
+    {
+      "text": "The bacteria release exfoliative toxins locally at the site of infection.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The exfoliative toxins A, B, and D, produced locally by these strains of Staphylococcus aureus , cleave desmoglein-1."
+        }
+      ]
+    },
+    {
+      "text": "These toxins break down desmoglein-1, a protein that holds skin cells together in the upper layer of the skin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This results in loss of keratinocyte adhesion in the granular layer of the epidermis."
+        }
+      ]
+    },
+    {
+      "text": "Small blisters form and quickly become loose, shallow blisters. They hold clear or yellow fluid. This fluid can turn dark or pus-like.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "They begin as small vesicles, which rapidly progress to superficial flaccid bullae containing clear or yellow fluid that becomes dark or purulent."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Bullous impetigo is most common in infants and children, with 90% of cases occurring in those under two years old.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bullous impetigo is mostly commonly seen in infants and children, and 90% of cases occur in children less than 2 years old."
+        }
+      ],
+      "age": "Under 2 years",
+      "title": "Infants and young children"
+    },
+    {
+      "text": "While most common in young children, bullous impetigo can occur in adults, including pregnant women.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Bullous impetigo should be considered in the differential diagnosis of common skin diseases presenting as blistersin pregnant women."
+        }
+      ],
+      "age": "Adults",
+      "title": "Adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "Sores are usually on the body, arms, and legs, and in skin folds such as the armpits, neck, and nappy area. The area around the mouth is also often affected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The lesions of bullous impetigo are usually found on the trunk, extremities, and intertriginous areas, such as the axillae, neck folds, and diaper area."
+        },
+        {
+          "src": "S2",
+          "quote": "The perioral area is often involved."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors usually diagnose it from the child's story and how they look. A swab to grow the bacteria can confirm it. This is advised if a resistant type, such as MRSA, is suspected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "History and clinical presentation are usually sufficient to make the diagnosis of bullous impetigo."
+        },
+        {
+          "src": "S2",
+          "quote": "However, bacterial cultures can be used to confirm the diagnosis and should also be obtained if resistant strains, such as methicillin-resistant Staphylococcus aureus , are suspected."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Bullous impetigo can be mistaken for atopic dermatitis flares, scabies, eczema herpeticum, ecthyma, varicella, and eczema coxsackium. It can also be confused with Staphylococcal Scalded Skin Syndrome (SSSS), which initially presents as diffuse erythema with flexural prominence.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "All children were initially misdiagnosed; the majority (67%) were misdiagnosed with AD flares, and other misdiagnoses included scabies, eczema herpeticum, ecthyma, varicella, and eczema coxsackium."
+        },
+        {
+          "src": "S2",
+          "quote": "This differs from SSSS, which initially presents as diffuse erythema with flexural prominence that over time can progress to flaccid bullae with superficial desquamation."
+        }
+      ],
+      "name": "Atopic dermatitis, scabies, eczema herpeticum, ecthyma, varicella, eczema coxsackium, SSSS"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "For limited disease, topical mupirocin is typically the first-line treatment. Other topical options include retapamulin or ozenoxacin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For limited disease due to MSSA or MRSA, first line treatment is typically topical mupirocin."
+        },
+        {
+          "src": "S2",
+          "quote": "Other topical options include retapamulin or ozenoaxcin."
+        }
+      ],
+      "name": "Topical mupirocin, retapamulin, ozenoxacin",
+      "use": "Limited disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For extensive disease, systemic antibiotics are used. For methicillin-sensitive Staphylococcus aureus (MSSA), cephalexin or dicloxacillin are first-line treatments. Second-line options include oral erythromycin or clarithromycin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If disease is extensive (more than 5 lesions), resistant to topical therapy, or has associated complications such as cellulitis, systemic antibiotics can be pursued."
+        },
+        {
+          "src": "S2",
+          "quote": "For MSSA, cephalexin or dicloxacillin are first-line treatments."
+        },
+        {
+          "src": "S2",
+          "quote": "Second-line treatments for extensive disease include oral erythromycin or clarithromycin."
+        }
+      ],
+      "name": "Cephalexin, dicloxacillin, erythromycin, clarithromycin",
+      "use": "Extensive disease due to MSSA",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For extensive disease caused by methicillin-resistant Staphylococcus aureus (MRSA), first-line treatment options include doxycycline or clindamycin. Trimethoprim-sulfamethoxazole also provides coverage for MRSA but will not cover streptococcal disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For extensive impetigo due to MRSA, first-line treatment options include doxycycline or clindamycin."
+        },
+        {
+          "src": "S2",
+          "quote": "Trimethoprim–sulfamethoxazole also provides coverage for MRSA but will not provide coverage for streptococcal disease."
+        }
+      ],
+      "name": "Doxycycline, clindamycin, trimethoprim-sulfamethoxazole",
+      "use": "Extensive disease due to MRSA",
+      "watch": "Trimethoprim-sulfamethoxazole does not cover streptococcal disease",
+      "standing": "In use"
+    },
+    {
+      "text": "In a report of children with widespread bullous impetigo and eczema, all were given antibiotics by injection or mouth and their symptoms cleared within 24 to 48 hours. The writers suggest cephalosporins for simple cases because clindamycin resistance is high.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "All children were treated with systemic antibiotics and experienced resolution of symptoms within 24-48 hours."
+        },
+        {
+          "src": "S3",
+          "quote": "Given the high rate of clindamycin resistance observed in this series, we recommend cephalosporins to treat uncomplicated cases of DBI."
+        }
+      ],
+      "name": "Systemic antibiotics (e.g., cephalosporins)",
+      "use": "Disseminated bullous impetigo",
+      "watch": "High rate of clindamycin resistance observed in one series",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Bullous impetigo is a contagious infection, but it is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S2",
+          "quote": "It is a highly contagious infection of the skin that affects the superficial layers of the epidermis."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Bullous impetigo is a highly contagious infection. Proper hygiene measures, such as handwashing and barrier techniques, can help prevent recurrence.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is a highly contagious infection of the skin that affects the superficial layers of the epidermis."
+        },
+        {
+          "src": "S2",
+          "quote": "Relapse can be prevented with proper hygiene measures, such as barrier techniques, handwashing, and proper cleaning of equipment."
+        }
+      ],
+      "title": "Prevention and hygiene"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "Could this be bullous impetigo rather than an eczema flare or another skin condition?",
+        "Do we need a bacterial culture to confirm the diagnosis or check for MRSA?",
+        "What are the signs that this might be progressing to a more serious condition like SSSS?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Is topical or oral antibiotic treatment more appropriate for the extent of the infection?",
+        "Are there any specific antibiotics we should avoid due to resistance or allergies?",
+        "How long should the treatment continue, and when should we expect to see improvement?"
+      ]
+    },
+    {
+      "when": "Prevention",
+      "qs": [
+        "What hygiene measures can we take at home to prevent the infection from spreading to other family members?",
+        "When is it safe for my child to return to school or daycare?",
+        "Should we consider decolonization if the infection keeps coming back?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact point prevalence of bullous impetigo worldwide is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

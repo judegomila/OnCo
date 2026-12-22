@@ -1,0 +1,620 @@
+{
+  "orpha": "270",
+  "slug": "oculopharyngeal-muscular-dystrophy",
+  "name": "Oculopharyngeal muscular dystrophy",
+  "synonyms": [
+    "OPMD"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:270",
+      "url": "https://www.orpha.net/en/disease/detail/270",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Christopher 2001: Oculopharyngeal muscular dystrophy complicating airway management",
+      "url": "https://doi.org/10.1378/chest.120.6.2101",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Jordan 2022: Oculopharyngeal Muscular Dystrophy Ptosis, Mueller's Muscle Involvement, and a Review of Management Over 34 Years",
+      "url": "https://doi.org/10.1097/iop.0000000000002118",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Reintjes 2026: Oculopharyngeal muscular dystrophy: diagnosis, management and multisystem care",
+      "url": "https://doi.org/10.1136/pn-2026-005241",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Yamashita 2021: Recent Progress in Oculopharyngeal Muscular Dystrophy",
+      "url": "https://doi.org/10.3390/jcm10071375",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Smith 2023: Emerging and established biomarkers of oculopharyngeal muscular dystrophy",
+      "url": "https://doi.org/10.1016/j.nmd.2023.09.010",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Lin 2020: Severe Ocular Complications After Blepharoptosis Correction in the Oculopharyngeal Muscular Dystrophy Patient: Literature Review and Case Presentation",
+      "url": "https://doi.org/10.1097/sap.0000000000002198",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Oelbrandt 2026: Recent progress in emerging therapeutics and evaluation of oculopharyngeal muscular dystrophy",
+      "url": "https://doi.org/10.1097/wco.0000000000001508",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Alberti 2026: Oculopharyngeal Muscular Dystrophy: From Molecular Pathogenesis to Gene Therapy",
+      "url": "https://doi.org/10.1007/s12035-026-06251-7",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Périé 2014: Autologous myoblast transplantation for oculopharyngeal muscular dystrophy: a phase I/IIa clinical study",
+      "url": "https://doi.org/10.1038/mt.2013.155",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Alonso-Jimenez 2019: Muscle MRI in a large cohort of patients with oculopharyngeal muscular dystrophy",
+      "url": "https://doi.org/10.1136/jnnp-2018-319578",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "Youssof 2017: Dysphagia-related quality of life in oculopharyngeal muscular dystrophy: Psychometric properties of the SWAL-QOL instrument",
+      "url": "https://doi.org/10.1002/mus.25441",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Youssof 2016: The relationship between physical symptoms and health-related quality of life in oculopharyngeal muscular dystrophy",
+      "url": "https://doi.org/10.1002/mus.24932",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Roth 2022: Assessment of PABPN1 nuclear inclusions on a large cohort of patients and in a human xenograft model of oculopharyngeal muscular dystrophy",
+      "url": "https://doi.org/10.1007/s00401-022-02503-7",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Mathieu 1997: A pilot study on upper esophageal sphincter dilatation for the treatment of dysphagia in patients with oculopharyngeal muscular dystrophy",
+      "url": "https://doi.org/10.1016/s0960-8966(97)00092-8",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Alonso-Pérez 2022: Clinical and genetic features of a large homogeneous cohort of oculopharyngeal muscular dystrophy patients from the Canary Islands",
+      "url": "https://doi.org/10.1111/ene.15252",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Fradet 1997: Upper esophageal sphincter myotomy in oculopharyngeal muscular dystrophy: long-term clinical results",
+      "url": "https://doi.org/10.1016/s0960-8966(97)00090-4",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Eura 2023: Characteristics of the muscle involvement along the disease progression in a large cohort of oculopharyngodistal myopathy compared to oculopharyngeal muscular dystrophy",
+      "url": "https://doi.org/10.1007/s00415-023-11906-9",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Palma 2026: Clinical and genetic features of a large cohort of oculopharyngeal muscular dystrophy patients from Sesimbra, Portugal",
+      "url": "https://doi.org/10.1016/j.nmd.2026.107483",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "NCT06185673: A Study to Evaluate the Safety and Clinical Activity of Intramuscular Doses of BB-301 Administered to Subjects With Oculopharyngeal Muscular Dystrophy With Dysphagia",
+      "url": "https://clinicaltrials.gov/study/NCT06185673",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Oculopharyngeal muscular dystrophy is a rare, inherited muscle disease that usually starts in middle age. It slowly weakens the eyelids, throat and limbs, making it hard to see, swallow and move.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Oculopharyngeal muscular dystrophy (OPMD) is a rare, late-onset disorder caused by pathogenic expansions in the PABPN1 (poly(A)-binding protein nuclear 1) gene. It is characterised by progressive ptosis, dysphagia and proximal limb weakness."
+      },
+      {
+        "src": "S10",
+        "quote": "Oculopharyngeal muscular dystrophy (OPMD) is a rare, late-onset, autosomal dominant muscular dystrophy caused by a trinucleotide GCN repeat expansion in the PABPN1 gene on chromosome 14q11.2."
+      },
+      {
+        "src": "S10",
+        "quote": "The disease is clinically characterised by progressive ptosis, dysphagia, and proximal limb weakness, with onset typically between the fifth and sixth decades."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Oculopharyngeal muscular dystrophy is a rare, late-onset, progressive muscle disease. It is caused by an expansion of a repeated section of the PABPN1 gene. This change makes the protein misfold and form clumps inside the muscle cell nucleus.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Oculopharyngeal muscular dystrophy (OPMD) is a rare, late-onset disorder caused by pathogenic expansions in the PABPN1 (poly(A)-binding protein nuclear 1) gene."
+        },
+        {
+          "src": "S10",
+          "quote": "The expanded polyalanine tract in PABPN1 promotes protein misfolding and formation of tubulofilamentous intranuclear inclusions, the histopathological hallmark of the disease."
+        }
+      ]
+    },
+    {
+      "text": "The disease usually starts in a person's fifties or sixties. The first signs are often drooping eyelids and difficulty swallowing. As it progresses, weakness spreads to the muscles of the shoulders and hips. The pace is slow, but it is steady.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The disease is clinically characterised by progressive ptosis, dysphagia, and proximal limb weakness, with onset typically between the fifth and sixth decades."
+        },
+        {
+          "src": "S5",
+          "quote": "Oculopharyngeal muscular dystrophy (OPMD) is a late-onset intractable myopathy, characterized by slowly progressive ptosis, dysphagia, and proximal limb weakness."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed by a genetic test that looks for the repeat expansion in the PABPN1 gene. A muscle biopsy can also be used as a supporting tool, but the genetic test is the main way to confirm the diagnosis. Imaging of the muscles can show a pattern of fatty replacement that helps support the diagnosis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Diagnosis relies on molecular genetic testing of the PABPN1 GCN repeat expansion, while PABPN1 immunofluorescence on muscle biopsy provides a highly sensitive and specific ancillary tool."
+        },
+        {
+          "src": "S12",
+          "quote": "An early combination of fat replacement in the tongue, adductor magnus and soleus can be helpful for differential diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no medicine that can stop or reverse the disease. Care focuses on managing the symptoms. This includes surgery to lift the eyelids and procedures to help with swallowing. A gene therapy called BB-301 is being tested in a clinical trial.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Current treatment is primarily surgical to alleviate ptosis and dysphagia; however, no disease-modifying therapy is currently available."
+        },
+        {
+          "src": "S10",
+          "quote": "The therapeutic landscape is evolving, with BB-301, an adeno-associated virus-based gene therapy employing a DNA-directed RNA interference (ddRNAi) silence-and-replace strategy, currently in a Phase 1b/2a clinical trial."
+        }
+      ]
+    },
+    {
+      "text": "Because the disease affects the throat and airway, it can make surgery and anaesthesia more complicated. The swallowing problems can lead to food going into the lungs. Care teams need to be aware of these risks when planning any procedures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Complications of OPMD include ptosis and progressive dysphagia leading to eventual malnutrition and aspiration."
+        },
+        {
+          "src": "S4",
+          "quote": "Due to the rarity of OPMD, patient care in general hospitals may be compromised by limited expertise, particularly during ocular, pharyngeal or gastrointestinal procedures. This can cause unnecessary complications which may be life-threatening."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "What causes it",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is caused by the abnormal expansion of the alanine-encoding (GCN)n trinucleotide repeat in the exon 1 of the polyadenosine (poly[A]) binding protein nuclear 1 gene (11-18 repeats in OPMD instead of the normal 10 repeats)."
+        }
+      ],
+      "value": "PABPN1 gene change"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The disease is clinically characterised by progressive ptosis, dysphagia, and proximal limb weakness, with onset typically between the fifth and sixth decades."
+        }
+      ],
+      "value": "Fifth or sixth decade"
+    },
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "OPMD affects approximately 1:100,000 individuals in Europe, with substantially higher prevalence in specific founder populations, reaching 1:600 among Bukharan Jews and 1:1,000 in French Canadians."
+        }
+      ],
+      "value": "About 1 in 100,000 in Europe"
+    },
+    {
+      "text": "How it is passed on",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Oculopharyngeal muscular dystrophy (OPMD) is a rare, late-onset, autosomal dominant muscular dystrophy caused by a trinucleotide GCN repeat expansion in the PABPN1 gene on chromosome 14q11.2."
+        }
+      ],
+      "value": "Autosomal dominant"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the PABPN1 gene makes a protein with a longer-than-usual section of the same amino acid.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is caused by the abnormal expansion of the alanine-encoding (GCN)n trinucleotide repeat in the exon 1 of the polyadenosine (poly[A]) binding protein nuclear 1 gene (11-18 repeats in OPMD instead of the normal 10 repeats)."
+        }
+      ]
+    },
+    {
+      "text": "This changed protein misfolds and forms clumps inside the nucleus of muscle cells.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The expanded polyalanine tract in PABPN1 promotes protein misfolding and formation of tubulofilamentous intranuclear inclusions, the histopathological hallmark of the disease."
+        }
+      ]
+    },
+    {
+      "text": "The clumps and the reduced function of the protein damage the muscle cells over time.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Our data obtained on human OPMD samples add support to the dual non-exclusive models in OPMD combining toxic PABPN1 intranuclear inclusions together with PABPN1 loss of function which altogether result in this late-onset and muscle selective disease."
+        }
+      ]
+    },
+    {
+      "text": "The muscles of the eyelids and throat are affected first, causing drooping eyelids and trouble swallowing.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Oculopharyngeal muscular dystrophy (OPMD) is a rare muscle disease characterized by an onset of weakness in the pharyngeal and eyelid muscles."
+        }
+      ]
+    },
+    {
+      "text": "Weakness then spreads to the muscles of the shoulders, hips and legs, making movement harder.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The disease is clinically characterised by progressive ptosis, dysphagia, and proximal limb weakness, with onset typically between the fifth and sixth decades."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the fifties or sixties, the first signs usually appear, most often drooping eyelids or difficulty swallowing.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The disease is clinically characterised by progressive ptosis, dysphagia, and proximal limb weakness, with onset typically between the fifth and sixth decades."
+        },
+        {
+          "src": "S18",
+          "quote": "The most frequent symptom at onset was ptosis (85.2%) followed by dysphagia (12%)."
+        }
+      ],
+      "age": "Fifties to sixties",
+      "title": "First signs"
+    },
+    {
+      "text": "Weakness in the arms and legs and swallowing problems can get worse over time. Some people may need help with walking.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The severity of the disease was milder in the Canary cohort compared to European patients as limb weakness (35.1% vs. 50.4%), the proportion of patients that require assistance for walking or use a wheelchair (9.3% vs. 27.4%), and needed of surgery because of severe dysphagia (4.6% vs. 22.8%) was higher in the European cohort."
+        },
+        {
+          "src": "S10",
+          "quote": "The disease is clinically characterised by progressive ptosis, dysphagia, and proximal limb weakness, with onset typically between the fifth and sixth decades."
+        }
+      ],
+      "age": "Adult life",
+      "title": "Progression"
+    }
+  ],
+  "body": [
+    {
+      "text": "The eyelids droop, which can block the view. The muscles that move the eyes can also be weak.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ptosis: Very frequent (99-80%). Ophthalmoplegia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The muscles of the throat and tongue become weak, making it hard to swallow. This can lead to food going into the airway.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dysphagia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tongue muscle weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Complications of OPMD include ptosis and progressive dysphagia leading to eventual malnutrition and aspiration."
+        }
+      ],
+      "part": "Throat and tongue",
+      "name": "Throat and tongue"
+    },
+    {
+      "text": "The muscles around the shoulders, hips and upper legs become weak. This makes it harder to lift the arms, climb stairs or get up from a chair.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Limb-girdle muscle weakness: Frequent (79-30%). Axial muscle weakness: Frequent (79-30%)."
+        }
+      ],
+      "part": "Limbs",
+      "name": "Limbs"
+    },
+    {
+      "text": "The amount of air a person can breathe out can be reduced.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Reduced forced expiratory volume in one second: Frequent (79-30%)."
+        }
+      ],
+      "part": "Chest",
+      "name": "Chest"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A blood test is used to look for the repeat expansion in the PABPN1 gene. This is the main way to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Diagnosis relies on molecular genetic testing of the PABPN1 GCN repeat expansion, while PABPN1 immunofluorescence on muscle biopsy provides a highly sensitive and specific ancillary tool."
+        }
+      ]
+    },
+    {
+      "text": "A muscle biopsy can show the characteristic clumps of protein inside the muscle cells. This can support the diagnosis, especially if the genetic test is not available or is unclear.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Diagnosis relies on molecular genetic testing of the PABPN1 GCN repeat expansion, while PABPN1 immunofluorescence on muscle biopsy provides a highly sensitive and specific ancillary tool."
+        }
+      ]
+    },
+    {
+      "text": "Scans of the muscles, such as MRI, can show a pattern of fatty replacement that is typical of this condition. This can help when the diagnosis is uncertain.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "An early combination of fat replacement in the tongue, adductor magnus and soleus can be helpful for differential diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis can be delayed. In one study, the average time between the first symptoms and a confirmed diagnosis was five years.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Median age at symptom onset was 50 years, with a median diagnostic delay of five years."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Oculopharyngodistal myopathy can look similar, but it causes weakness in the hands and feet rather than the shoulders and hips. Muscle scans can help tell them apart.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Oculopharyngodistal myopathy (OPDM) is an autosomal dominant myopathy clinically characterized by distal muscle weakness."
+        },
+        {
+          "src": "S20",
+          "quote": "For differentiating OPDM and OPMD, severely affected gluteus medius/minimus and adductor magnus was indicative of OPMD."
+        }
+      ],
+      "name": "Oculopharyngodistal myopathy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to lift the eyelids can be done in different ways depending on which muscles are affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A combined Mueller's-aponeurotic advancement is more effective at elevating the eyelid than simply advancing the aponeurosis when Mueller's is fatty infiltrated at the time of external levator advancement surgery in our experience."
+        },
+        {
+          "src": "S7",
+          "quote": "Blepharoptosis correction in oculopharyngeal muscular dystrophy (OPMD) patients may result in severe ocular complications owing to lagophthalmos and ophthalmoplegia."
+        }
+      ],
+      "name": "Eyelid surgery",
+      "use": "To lift drooping eyelids",
+      "watch": "There is a risk of the eye not closing properly after surgery, which can lead to severe eye problems.",
+      "standing": "In use"
+    },
+    {
+      "text": "A procedure called cricopharyngeal myotomy can help with swallowing. It works for some people, but the benefit can wear off over time.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "As a whole, after a mean follow-up of 6.2 years, surgery succeeded in 18 patients (49%), gave a partial improvement in 12 (32%) and failed in seven (19%)."
+        },
+        {
+          "src": "S19",
+          "quote": "Nevertheless, the very long-term follow-up (8 years later) has shown a recurrence of the swallowing and tracheobronchial symptoms in many cases."
+        }
+      ],
+      "name": "Cricopharyngeal myotomy",
+      "use": "To help with swallowing",
+      "watch": "The benefit may not last, and swallowing problems can come back after several years.",
+      "standing": "In use"
+    },
+    {
+      "text": "A procedure called upper esophageal sphincter dilatation was tested in a small study. It helped some people with swallowing, but more research is needed.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The results of this pilot study showed that UES dilatation with Maloney bougie or achalasia dilator may be an effective treatment of moderate dysphagia in patients with OPMD."
+        },
+        {
+          "src": "S17",
+          "quote": "However, further studies with larger sample sizes are needed to corroborate these results and to assess long-term outcome."
+        }
+      ],
+      "name": "Upper esophageal sphincter dilatation",
+      "use": "To help with swallowing",
+      "watch": "This is based on a small pilot study, and it is not clear if the benefit lasts long-term.",
+      "standing": "In trials"
+    },
+    {
+      "text": "A study looked at putting a person's own muscle cells into the throat. In this small study of 12 people, it was safe and swallowing did not get worse for 10 people.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Short and long-term (2 years) safety and tolerability were observed in all the patients, with no adverse effects."
+        },
+        {
+          "src": "S11",
+          "quote": "There was an improvement in the quality of life score for all 12 patients, and no functional degradation in swallowing was observed for 10 patients."
+        }
+      ],
+      "name": "Autologous myoblast transplantation",
+      "use": "To help with swallowing",
+      "watch": "This is based on a small phase I/IIa study, and it is not yet a standard treatment.",
+      "standing": "In trials"
+    },
+    {
+      "text": "BB-301 is a gene therapy being tested in a clinical trial. It is given by injection into the throat muscles to see if it can improve swallowing.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "The primary objectives of the study are to evaluate the safety of BB-301, to identify the best dose of BB-301 to administer to patients, and to characterize how well BB-301 works to improve the symptoms of dysphagia in patients with OPMD."
+        },
+        {
+          "src": "S28",
+          "quote": "BB-301 will be injected directly into the middle pharyngeal constrictor muscle and the inferior pharyngeal constrictor muscle of the throat through the use of an open surgical procedure conducted under general anesthesia."
+        },
+        {
+          "src": "S10",
+          "quote": "The therapeutic landscape is evolving, with BB-301, an adeno-associated virus-based gene therapy employing a DNA-directed RNA interference (ddRNAi) silence-and-replace strategy, currently in a Phase 1b/2a clinical trial."
+        }
+      ],
+      "name": "BB-301",
+      "use": "To improve swallowing",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "Swallowing problems can make eating tiring and can affect a person's quality of life.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Severe impairments were observed in eating duration, burden, and fatigue scales."
+        }
+      ],
+      "title": "Eating"
+    },
+    {
+      "text": "Weakness in the legs can affect a person's quality of life.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Lower extremity functional impairment explained a significant proportion of variance in PCS and MCS."
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "The condition can affect a person's overall well-being.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "HRQoL was reduced in OPMD compared with population norms."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How severe is the disease?",
+      "a": {
+        "text": "In one group of patients from the Canary Islands, the disease seemed milder, with fewer people needing help to walk or surgery for swallowing.",
+        "evidence": [
+          {
+            "src": "S18",
+            "quote": "The severity of the disease was milder in the Canary cohort compared to European patients as limb weakness (35.1% vs. 50.4%), the proportion of patients that require assistance for walking or use a wheelchair (9.3% vs. 27.4%), and needed of surgery because of severe dysphagia (4.6% vs. 22.8%) was higher in the European cohort."
+          }
+        ]
+      },
+      "b": {
+        "text": "In a larger European group, more people had limb weakness, needed help walking, and needed surgery for swallowing.",
+        "evidence": [
+          {
+            "src": "S18",
+            "quote": "The severity of the disease was milder in the Canary cohort compared to European patients as limb weakness (35.1% vs. 50.4%), the proportion of patients that require assistance for walking or use a wheelchair (9.3% vs. 27.4%), and needed of surgery because of severe dysphagia (4.6% vs. 22.8%) was higher in the European cohort."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What tests do I need to confirm the diagnosis?",
+        "Can my family members be tested for the gene change?",
+        "How long does it usually take to get a diagnosis?"
+      ]
+    },
+    {
+      "when": "About day-to-day life",
+      "qs": [
+        "What can I do to make eating safer and easier?",
+        "Are there exercises or therapies that can help with weakness?",
+        "How can I protect my eyes if my eyelids droop?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the options for surgery, and what are the risks?",
+        "Are there any clinical trials I could take part in?",
+        "Who should I see if I have trouble swallowing or breathing?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood why the pace of progression varies from person to person.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Disease progression seemed to be milder in the (GCN)15 OPMD Canary cohort than in other cohorts with shorter expansions suggesting that other factors, apart from the expansion size, could be involved in the progression of the disease."
+        }
+      ]
+    },
+    {
+      "text": "There is a need for better ways to measure how fast the disease is getting worse without doing a muscle biopsy. Researchers are looking for these better ways to track progression.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "the slow progression of OPMD poses a significant challenge to clinical monitoring and a barrier to assessing the efficacy of treatments during clinical trials. Accordingly, there is a pressing need for more sensitive measures of OPMD progression, particularly those which do not require a muscle biopsy."
+        }
+      ]
+    }
+  ]
+}

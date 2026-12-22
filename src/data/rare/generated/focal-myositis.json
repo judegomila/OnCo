@@ -1,0 +1,537 @@
+{
+  "orpha": "48918",
+  "slug": "focal-myositis",
+  "name": "Focal myositis",
+  "synonyms": [
+    "Focal nodular myositis",
+    "Inflammatory pseudotumor of skeletal muscle"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:48918",
+      "url": "https://www.orpha.net/en/disease/detail/48918",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Pan 2024: An effective strategy with tofacitinib for the management of focal myositis with rheumatoid arthritis: a case report",
+      "url": "https://doi.org/10.3389/fimmu.2024.1502410",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Molitierno 2025: A rare case of focal myositis affecting the sternocleidomastoid muscle: diagnostic challenges and management strategies",
+      "url": "https://doi.org/10.36185/2532-1900-1552",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Matsuda 2025: Focal Myositis of the Masseter Muscle Masquerading as Temporomandibular Disorder: Diagnostic Challenges and Management",
+      "url": "https://doi.org/10.7759/cureus.88768",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Devic 2016: Focal myositis: A review",
+      "url": "https://doi.org/10.1016/j.nmd.2016.08.014",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Wang 2018: Case report: A rare case of focal myositis presenting as Sartorius muscle contracture: A case report and review of literature",
+      "url": "https://doi.org/10.1097/md.0000000000010766",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Milani 2017: Recurrent Focal Myositis in Childhood: A Case Report and Systematic Review of the Literature",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2017.01.002",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Gallay 2017: [Focal myositis: An unknown disease]",
+      "url": "https://doi.org/10.1016/j.revmed.2017.06.015",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Pugliese 2024: Focal myositis: a literature review of clinical and immunopathological aspects",
+      "url": "https://doi.org/10.36185/2532-1900-536",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Focal myositis is a rare, benign inflammatory condition that causes a localized swelling or mass in a single muscle or muscle group. It is not inherited and usually resolves on its own or with treatment, though it can occasionally recur.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Focal myositis is a rare, localized, benign, self-limiting, and non-suppurative inflammatory lesion of the skeletal muscle that may occasionally occur as a complication of rheumatic diseases."
+      },
+      {
+        "src": "S4",
+        "quote": "Focal myositis is a rare inflammatory disease of skeletal muscle, manifesting as localized mass limited to a single muscle or muscle group."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Not applicable."
+      },
+      {
+        "src": "S10",
+        "quote": "Spontaneous remission occurs within weeks or months after the first symptoms, relapse is unusual."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Focal myositis is a rare, benign inflammatory condition that presents as a rapidly growing, localized mass within a single muscle or muscle group. It is restricted to one area and is not associated with extramuscular manifestations. The condition is most commonly found in the lower limbs, particularly the quadriceps and gastrocnemius muscles, but can occur in any muscle, including the head, neck, and trunk.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Defined as an isolated inflammatory pseudotumour usually restricted to one skeletal muscle, clinical presentation of focal myositis is that of a rapidly growing solitary mass within a single muscle, usually in the lower limbs."
+        },
+        {
+          "src": "S4",
+          "quote": "In most cases the disease affects the lower limbs, particularly the quadriceps and gastrocnemius muscles. However, involvement of other muscles, including those in the upper extremities, trunk, head and neck region has been reported."
+        },
+        {
+          "src": "S10",
+          "quote": "At the opposite from the other idiopathic inflammatory myopathies, they are restricted to a single muscle or to a muscle group. They are not associated with extramuscular manifestations, and they have a good prognosis without any treatment."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause of focal myositis is unknown. Various triggers have been proposed, including trauma, nerve lesions, infections, autoimmune diseases, and ischemia, but no single cause has been identified. In some cases, it may be associated with underlying rheumatic conditions. The condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Various factors have been proposed as potential triggers including trauma, denervation, infection, autoimmune processes and ischemia, however the etiology is still not clear."
+        },
+        {
+          "src": "S3",
+          "quote": "Focal myositis is a rare, localized, benign, self-limiting, and non-suppurative inflammatory lesion of the skeletal muscle that may occasionally occur as a complication of rheumatic diseases."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is challenging because the condition can mimic more common problems such as soft tissue tumors or temporomandibular joint disorders. Magnetic resonance imaging (MRI) is a key diagnostic tool, showing muscle swelling and inflammation, but a muscle biopsy is required to confirm the diagnosis and rule out other causes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Focal myositis (FM) is a rare, localized inflammatory muscle disease that is often incorrectly diagnosed due to nonspecific symptoms, especially in the head and neck region."
+        },
+        {
+          "src": "S5",
+          "quote": "The clinical presentation of FM often mimics more common conditions such as neoplastic lesions of vascular or inflammatory origin and soft-tissue sarcoma, due to overlapping symptoms such as localized swelling, pain, and impaired function."
+        },
+        {
+          "src": "S5",
+          "quote": "Particularly in the head and neck region, FM has similar clinical symptoms such as trismus and swelling, which closely resemble temporomandibular disorders (TMD), leading to early incorrect diagnosis and delayed treatment."
+        },
+        {
+          "src": "S4",
+          "quote": "Imaging techniques, particularly muscle MRI, serve a crucial diagnostic role, showing focal enlargement of the affected muscle with increased signal on T2-weighted sequences reflecting inflammatory changes"
+        },
+        {
+          "src": "S11",
+          "quote": "However, muscle biopsy seems to be the only diagnostic tool to differentiate among FM and other localized soft tissue masses."
+        }
+      ]
+    },
+    {
+      "text": "Treatment depends on the severity of symptoms. Many cases resolve spontaneously without treatment. For patients with significant pain, corticosteroids are generally effective. In cases where corticosteroids are not effective or cause dependence, second-line immunosuppressive agents may be used. Surgery can be considered if conservative measures fail and the patient's quality of life is greatly affected.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In several cases, especially those with indolent or mild symptoms, spontaneous resolution has been observed in the absence of specific treatment."
+        },
+        {
+          "src": "S4",
+          "quote": "The most severe cases, in which pain is a prominent symptom, generally respond favorably to corticosteroids, as in the case of our patient."
+        },
+        {
+          "src": "S4",
+          "quote": "For cases that are refractory to corticosteroids or when steroid-sparing is desirable, a second line immunosuppressive agents may be employed."
+        },
+        {
+          "src": "S7",
+          "quote": "However, if these conservative measures failed and the patient's quality of life is greatly affected, appropriate surgical treatments should be adopted."
+        }
+      ]
+    },
+    {
+      "text": "The prognosis is generally favorable. Most cases resolve within weeks to months, and recurrence is uncommon. However, some patients may experience recurrent episodes or, rarely, progression to a systemic inflammatory condition. Long-term follow-up and active surveillance are required, especially if therapeutic changes or reductions occur.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Spontaneous remission occurs within weeks or months after the first symptoms, relapse is unusual."
+        },
+        {
+          "src": "S11",
+          "quote": "In most cases the process solves spontaneously or after immunosuppressant therapy, but sometimes it recurs or progresses to a systemic inflammation."
+        },
+        {
+          "src": "S4",
+          "quote": "The possibility of recurrence and/or systemic spread of the inflammatory process requires long-term follow-up and active surveillance especially if therapeutic changes or reductions occur."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Most common location",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In most cases the disease affects the lower limbs, particularly the quadriceps and gastrocnemius muscles."
+        }
+      ],
+      "value": "Lower limbs"
+    },
+    {
+      "text": "Typical course",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Spontaneous remission occurs within weeks or months after the first symptoms, relapse is unusual."
+        }
+      ],
+      "value": "Self-limiting"
+    },
+    {
+      "text": "Key diagnostic test",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "However, muscle biopsy seems to be the only diagnostic tool to differentiate among FM and other localized soft tissue masses."
+        }
+      ],
+      "value": "Muscle biopsy"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "An unknown trigger, possibly trauma, infection, or an immune response, causes inflammation in a single muscle or muscle group.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Various factors have been proposed as potential triggers including trauma, denervation, infection, autoimmune processes and ischemia, however the etiology is still not clear."
+        },
+        {
+          "src": "S4",
+          "quote": "Focal myositis is a rare inflammatory disease of skeletal muscle, manifesting as localized mass limited to a single muscle or muscle group."
+        }
+      ]
+    },
+    {
+      "text": "The inflammation leads to a rapidly growing solitary mass within a single muscle.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "clinical presentation of focal myositis is that of a rapidly growing solitary mass within a single muscle, usually in the lower limbs."
+        }
+      ]
+    },
+    {
+      "text": "The swelling may cause pain and sometimes limited movement of the nearby joint.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Muscle weakness: Occasional (29-5%). Limitation of joint mobility: Occasional (29-5%). Weight loss: Occasional (29-5%). Fever: Occasional (29-5%). Elevated circulating creatine kinase concentration: Frequent (79-30%). Myalgia: Occasional (29-5%). Myositis: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, the inflammation leads to fibrosis (scar tissue) in the muscle, which can cause lasting stiffness or contracture if not treated early.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Persistent trismus remained due to fibrosis, highlighting the importance of early diagnosis and intervention."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Focal myositis can occur at any age, from childhood to old age. In children, it usually affects the calf muscle. The condition is generally benign in children, with a favorable outcome.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "According to previously reported statistics, FM can occur at any age (7–94 years old) especially the mid-adult age, with no gender difference."
+        },
+        {
+          "src": "S9",
+          "quote": "In children, the calf was the most frequently involved muscle."
+        },
+        {
+          "src": "S9",
+          "quote": "Focal myositis has a favorable outcome in children."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "The condition is most commonly diagnosed in adults, particularly in middle age. It can occur in both men and women with no significant difference.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "According to previously reported statistics, FM can occur at any age (7–94 years old) especially the mid-adult age, with no gender difference."
+        }
+      ],
+      "age": "Adult",
+      "title": "Adult"
+    }
+  ],
+  "body": [],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis can be delayed because the symptoms can mimic more common conditions. A muscle biopsy is needed to confirm the diagnosis and rule out other causes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Particularly in the head and neck region, FM has similar clinical symptoms such as trismus and swelling, which closely resemble temporomandibular disorders (TMD), leading to early incorrect diagnosis and delayed treatment."
+        },
+        {
+          "src": "S11",
+          "quote": "However, muscle biopsy seems to be the only diagnostic tool to differentiate among FM and other localized soft tissue masses."
+        }
+      ]
+    },
+    {
+      "text": "Magnetic resonance imaging (MRI) is a key tool, showing muscle swelling and inflammation. However, MRI findings are not specific enough to confirm the diagnosis on their own.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Imaging techniques, particularly muscle MRI, serve a crucial diagnostic role, showing focal enlargement of the affected muscle with increased signal on T2-weighted sequences reflecting inflammatory changes"
+        },
+        {
+          "src": "S4",
+          "quote": "These radiological features are suggestive of inflammatory myopathy but lack of absolute specificity, so muscle biopsy is performed in most cases to confirm the diagnosis and exclude other causes."
+        }
+      ]
+    },
+    {
+      "text": "A muscle biopsy is required to confirm the diagnosis and rule out other localized soft tissue masses. The biopsy typically shows inflammatory cells, muscle fiber changes, and fibrosis.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "However, muscle biopsy seems to be the only diagnostic tool to differentiate among FM and other localized soft tissue masses."
+        },
+        {
+          "src": "S6",
+          "quote": "Pathological histological features include marked variation in fibre size, inflammatory infiltrates mostly composed of T CD4+ lymphocytes and macrophages, degenerating/regenerating fibres and interstitial fibrosis."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests may show elevated inflammatory markers, but these are not specific to focal myositis. In some cases, creatine kinase levels are normal.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Laboratory findings are not specific, inflammatory markers can be slightly elevated with CK values within normal limits, as in our patient, unlike other inflammatory myopathies such as polymyositis or dermatomyositis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Focal myositis can be mistaken for infections, soft tissue tumors, nodular fasciitis, or systemic inflammatory myopathies. It can also mimic temporomandibular joint disorders when it affects the jaw muscles.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The differential diagnosis of focal myositis is broad, considering the nonspecific presentation feature of a localized muscle mass, includes infectious and proliferative myositis, nodular fasciitis, soft tissue malignancy and localized manifestations of systemic inflammatory myopathies."
+        },
+        {
+          "src": "S5",
+          "quote": "Particularly in the head and neck region, FM has similar clinical symptoms such as trismus and swelling, which closely resemble temporomandibular disorders (TMD), leading to early incorrect diagnosis and delayed treatment."
+        }
+      ],
+      "name": "Infections, tumors, and other myopathies"
+    },
+    {
+      "text": "A muscle biopsy can be used to tell focal myositis apart from other conditions such as benign soft tissue tumors, malignant sarcomas, proliferative myositis, and nodular fasciitis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Neoplastic conditions, such as benign soft tissue tumors or malignant sarcomas, as well as other inflammatory pseudotumors, such as proliferative myositis and nodular fasciitis, were excluded with muscle biopsy."
+        }
+      ],
+      "name": "How to tell"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Corticosteroids (such as prednisone or methylprednisolone) are generally effective for patients with significant pain and can lead to improvement in symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most severe cases, in which pain is a prominent symptom, generally respond favorably to corticosteroids, as in the case of our patient."
+        },
+        {
+          "src": "S3",
+          "quote": "Treatment with intravenous methylprednisolone (40 mg daily) led to significant improvement in both pain and fever, as well as reduced inflammatory markers."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Treatment for significant pain",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Methotrexate is a steroid-sparing agent that can be used for long-term disease control. It helps to reduce the corticosteroid dosage and improve symptom control.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "For long-term disease control, methotrexate was introduced as a steroid-sparing agent."
+        },
+        {
+          "src": "S4",
+          "quote": "Our patient demonstrated a favorable response to methotrexate, allowing for a reduction in corticosteroid dosage and better symptom control."
+        }
+      ],
+      "name": "Methotrexate",
+      "use": "Steroid-sparing agent for long-term control",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Tofacitinib has been used in a case of focal myositis associated with rheumatoid arthritis. It may be considered as an alternative when corticosteroid tapering is difficult.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In cases where corticosteroid tapering proves difficult, tofacitinib may be considered as an alternative therapeutic strategy."
+        },
+        {
+          "src": "S3",
+          "quote": "Tofacitinib (5 mg twice daily) was added to the regimen, resulting in significant symptom improvement after two weeks."
+        }
+      ],
+      "name": "Tofacitinib",
+      "use": "Alternative when corticosteroid tapering is difficult",
+      "watch": "This is based on a single case report.",
+      "standing": "In use"
+    },
+    {
+      "text": "Nonsteroidal anti-inflammatory drugs (NSAIDs) and physiotherapy can be used to relieve muscle pain and some minor complications.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In addition, muscle pain and some minor complications can relieved by some conservative treatments such as nonsteroidal antiinflammatory drugs (NSAIDs), physiotherapy, and steroid treatment."
+        }
+      ],
+      "name": "NSAIDs and physiotherapy",
+      "use": "Mild cases or supportive care",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery can be considered if conservative measures fail and the patient's quality of life is greatly affected. In one case, surgery involved releasing the contracted tendon.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "However, if these conservative measures failed and the patient's quality of life is greatly affected, appropriate surgical treatments should be adopted."
+        },
+        {
+          "src": "S7",
+          "quote": "The patient received a surgery under general anesthesia to release the contracted Sartorius tendon."
+        }
+      ],
+      "name": "Surgery",
+      "use": "Persistent contractures",
+      "watch": "Should be reserved for selected cases where noninvasive methods have failed.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Focal myositis is not inherited. There is no known genetic pattern, and it does not run in families. The chance of a child developing the condition is not increased by a parent having it.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "If fibrosis (scar tissue) develops, it can cause lasting stiffness or limited movement in the affected area.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Persistent trismus remained due to fibrosis, highlighting the importance of early diagnosis and intervention."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "People with focal myositis may need to attend regular follow-up appointments, especially if therapeutic changes or reductions occur. This helps to monitor for recurrence or any changes in the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The possibility of recurrence and/or systemic spread of the inflammatory process requires long-term follow-up and active surveillance especially if therapeutic changes or reductions occur."
+        }
+      ],
+      "title": "Follow-up"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of the swelling in my muscle?",
+        "Do I need a biopsy to confirm the diagnosis, and what will it show?",
+        "How long will it take for the swelling to go down?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of the medication I am being given?",
+        "How will we know if the treatment is working?",
+        "What should I do if my symptoms come back when the dose is reduced?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "How often will I need follow-up appointments?",
+        "Is there a risk of the condition coming back?",
+        "Are there any activities I should avoid to prevent stiffness?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of focal myositis is not known. While various triggers have been proposed, no single cause has been identified.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The etiology is still unknown, various triggers have been proposed including trauma, denervation, infection, autoimmune processes, and ischemia."
+        }
+      ]
+    },
+    {
+      "text": "More research is needed to understand the genetic and environmental factors that may contribute to the condition, as well as to find better biomarkers for diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Despite these insights, many cases are idiopathic, and further research into genetic predisposition, environmental factors, and novel biomarkers such as myositis-specific autoantibodies and microRNAs is needed to improve our understanding of FM pathogenesis."
+        }
+      ]
+    }
+  ]
+}

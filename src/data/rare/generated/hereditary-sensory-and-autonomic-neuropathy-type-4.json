@@ -1,0 +1,660 @@
+{
+  "orpha": "642",
+  "slug": "hereditary-sensory-and-autonomic-neuropathy-type-4",
+  "name": "Hereditary sensory and autonomic neuropathy type 4",
+  "synonyms": [
+    "CIPA",
+    "Congenital insensitivity to pain with anhidrosis",
+    "HSAN4",
+    "Hereditary sensory and autonomic neuropathy type IV"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:642",
+      "url": "https://www.orpha.net/en/disease/detail/642",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Rozentsveig 2004: The anaesthetic management of patients with congenital insensitivity to pain with anhidrosis",
+      "url": "https://doi.org/10.1046/j.1460-9592.2003.01235.x",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Zlotnik 2015: Anesthetic Management of Patients with Congenital Insensitivity to Pain with Anhidrosis: A Retrospective Analysis of 358 Procedures Performed Under General Anesthesia",
+      "url": "https://doi.org/10.1213/ane.0000000000000912",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Neves 2009: Traumatic lesions from congenital insensitivity to pain with anhidrosis in a pediatric patient: dental management",
+      "url": "https://doi.org/10.1111/j.1600-9657.2009.00810.x",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Wang 2017: Anesthetic management during adenotonsillectomy for twins with congenital insensitivity to pain with anhidrosis: two case reports",
+      "url": "https://doi.org/10.1186/s13256-017-1406-0",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Qiu 2020: Anesthetic management of children with congenital insensitivity to pain with anhidrosis",
+      "url": "https://doi.org/10.1002/ped4.12152",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Takeuchi 2018: Anesthetic management of a patient with congenital insensitivity to pain with anhidrosis by coadministration of remifentanil",
+      "url": "https://doi.org/10.1186/s40981-018-0208-8",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Indo 2018: NGF-dependent neurons and neurobiology of emotions and feelings: Lessons from congenital insensitivity to pain with anhidrosis",
+      "url": "https://doi.org/10.1016/j.neubiorev.2018.01.013",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Liu 2018: Phenotypic heterogeneity of intellectual disability in patients with congenital insensitivity to pain with anhidrosis: A case report and literature review",
+      "url": "https://doi.org/10.1177/0300060517747164",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Varma 2016: Congenital insensitivity to pain and anhidrosis: Case report and review of findings along neuro-immune axis in the disorder",
+      "url": "https://doi.org/10.1016/j.jns.2016.09.037",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Cho 2024: Clinical and genetic characteristics of three patients with congenital insensitivity to pain with anhidrosis: Case reports and a review of the literature",
+      "url": "https://doi.org/10.1002/mgg3.2430",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Ikrama 2024: Congenital insensitivity to pain with anhidrosis: a literature review and the advocacy for stem cell therapeutic interventions",
+      "url": "https://doi.org/10.1177/26330040241292378",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Baker 2025: Ocular Manifestations in Congenital Insensitivity to Pain with Anhidrosis: A Window into a Rare Syndrome",
+      "url": "https://doi.org/10.3390/vision9030062",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Jiao 2023: From the Destruction of Two Lumbar Segments to Thoracic-Lumbar-Pelvic Fusion: A Case Caused by Congenital Insensitivity to Pain with Anhidrosis and Literature Review",
+      "url": "https://doi.org/10.1111/os.13746",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Gu 2024: [Progress in the diagnosis and treatment of Congenital insensitivity to pain with anhidrosis]",
+      "url": "https://doi.org/10.3760/cma.j.cn511374-20240112-00035",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Chen 2019: [Congenital insensitivity to pain with anhidrosis: A case report and literature review]",
+      "url": "https://doi.org/10.11817/j.issn.1672-7347.2019.190390",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Li 2024: Genetic etiology study in a large cohort with congenital insensitivity to pain with anhidrosis",
+      "url": "https://doi.org/10.1097/j.pain.0000000000003252",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Hereditary sensory and autonomic neuropathy type 4 is a rare inherited nerve condition that starts in infancy. It very often stops the body from feeling pain and sweating, and it is often linked to repeated injuries, infections, and fevers.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Hereditary sensory and autonomic neuropathy type 4. ORPHA:642. Also called: CIPA; Congenital insensitivity to pain with anhidrosis; HSAN4; Hereditary sensory and autonomic neuropathy type IV."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Childhood, Infancy, Neonatal."
+      },
+      {
+        "src": "S1",
+        "quote": "Pain insensitivity: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Anhidrosis: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Recurrent fever: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Self-mutilation: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Recurrent Staphylococcus aureus infections: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "This condition is a rare autosomal recessive disorder caused by changes in the NTRK1 gene, which makes a protein needed for nerve growth. When this gene does not work, the body loses the nerve cells that carry pain signals and control sweating.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: NTRK1."
+        },
+        {
+          "src": "S10",
+          "quote": "Congenital insensitivity to pain with anhidrosis (CIPA) is an autosomal recessive genetic disorder due to loss-of-function mutations in the NTRK1 gene encoding TrkA."
+        },
+        {
+          "src": "S10",
+          "quote": "Individuals with CIPA lack NGF-dependent neurons, including NGF-dependent primary afferents and sympathetic postganglionic neurons, in otherwise intact systems."
+        }
+      ]
+    },
+    {
+      "text": "The main signs are a lack of pain feeling, no sweating, and repeated fevers. Self-mutilation is also very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pain insensitivity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anhidrosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent fever: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Self-mutilation: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Many people with this condition also have learning difficulties or intellectual disability. The severity of these learning problems can depend on exactly where the change is in the gene. Some people have milder symptoms and can live independently, while others need a wheelchair and more support.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S11",
+          "quote": "We found that intellectual disability was correlated with the specific Ntrk1 protein domain that a mutation jeopardized."
+        },
+        {
+          "src": "S11",
+          "quote": "Mutations located peripheral to the Ntrk1 protein do not influence important functional domains and tend to cause milder symptoms without intellectual disability."
+        },
+        {
+          "src": "S8",
+          "quote": "Because of self-mutilation such as tongue or finger biting, his mouth and limbs were deformed; however, he lived independently and had a job."
+        },
+        {
+          "src": "S11",
+          "quote": "She required a wheelchair for ambulation because of deformation of her right hip joint, right knee, and left ankle."
+        }
+      ]
+    },
+    {
+      "text": "The body's temperature control is also affected. Because the sweat glands do not work, the body cannot cool down by sweating. This can cause sudden, very high fevers.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Congenital insensitivity to pain with anhidrosis (CIPA, or hereditary sensory and autonomic neuropathy type IV) is a rare, autosomal recessive disease, related to a mutation in the TrkA gene, characterized by inability to sweat, insensitivity to pain and recurrent episodes of hyperpyrexia."
+        },
+        {
+          "src": "S6",
+          "quote": "Patients with CIPA experience anhidrosis because their sweat glands lack sympathetic cholinergic innervation. Hence, they are unable to regulate body temperature through sweating and radiation."
+        },
+        {
+          "src": "S11",
+          "quote": "Classic symptoms of CIPA include recurrent unexplained fevers without sweating, self-mutilating behavior (e.g., biting of the tongue, lips, and distal extremities), recurrent bone fractures and Charcot arthropathy, nonhealing ulcers and injuries, and psychomotor retardation."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for this condition. Care focuses on preventing injuries, treating infections, and providing supportive care. A team of doctors, including a dentist, is often needed to help manage the many different problems that can happen.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Management focuses on preventing injuries, controlling infections, and providing supportive care, as there is no definitive cure for CIPA."
+        },
+        {
+          "src": "S5",
+          "quote": "It is important to include the dentist on the multidisciplinary team to reduce the frequency and severity of the self-inflicted lesions in these patients, also to prevent complications."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Pain insensitivity",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pain insensitivity: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "No sweating",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Anhidrosis: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Self-harm",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Self-mutilation: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Intellectual disability",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the NTRK1 gene means the protein it makes does not work properly. This protein helps nerve cells survive and be maintained during development.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Congenital insensitivity to pain with anhidrosis (CIPA) is an autosomal recessive genetic disorder due to loss-of-function mutations in the NTRK1 gene encoding TrkA."
+        },
+        {
+          "src": "S10",
+          "quote": "The NGF-TrkA system supports the survival and maintenance of NGF-dependent neurons during development."
+        }
+      ]
+    },
+    {
+      "text": "Without this protein, the nerve cells that carry pain signals and control sweating do not survive during early development.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Individuals with CIPA lack NGF-dependent neurons, including NGF-dependent primary afferents and sympathetic postganglionic neurons, in otherwise intact systems."
+        },
+        {
+          "src": "S11",
+          "quote": "The pain insensitivity in patients with CIPA is caused by an absence of small-diameter thinly myelinated primary afferent or unmyelinated neurons, and the anhidrosis is caused by a deficiency of sympathetic postganglionic neurons."
+        }
+      ]
+    },
+    {
+      "text": "The child very often cannot feel pain or temperature, and cannot sweat.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pain insensitivity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anhidrosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Impaired temperature sensition: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The child very often hurts themselves, and has repeated fevers and infections.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Self-mutilation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent fever: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent Staphylococcus aureus infections: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Signs usually start in infancy or early childhood, such as high fevers and not sweating.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy, Neonatal."
+        },
+        {
+          "src": "S13",
+          "quote": "CIPA symptoms including recurrent fever, pain insensitivity, and anhidrosis manifested at the age of 1 year (age range: 0.3-8 years)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early signs"
+    },
+    {
+      "text": "As the child grows, they may start to hurt themselves, such as biting their tongue or fingers, and may have learning difficulties.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Self-mutilation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S11",
+          "quote": "Self-mutilating behavior was first observed at age 6 years and resulted in finger, ankle, tibia, hip, and femur fractures."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Injuries and learning"
+    },
+    {
+      "text": "Over time, repeated injuries can lead to bone problems and joint damage. One patient needed a wheelchair because of joint deformation.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Neuropathic arthropathy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Painless fractures due to injury: Frequent (79-30%)."
+        },
+        {
+          "src": "S11",
+          "quote": "She required a wheelchair for ambulation because of deformation of her right hip joint, right knee, and left ankle."
+        }
+      ],
+      "age": "Adolescence and adulthood",
+      "title": "Bone and joint problems"
+    }
+  ],
+  "body": [
+    {
+      "text": "The nerves that carry pain and temperature signals are missing or not working.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pain insensitivity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Impaired temperature sensition: Very frequent (99-80%)."
+        },
+        {
+          "src": "S11",
+          "quote": "The pain insensitivity in patients with CIPA is caused by an absence of small-diameter thinly myelinated primary afferent or unmyelinated neurons, and the anhidrosis is caused by a deficiency of sympathetic postganglionic neurons."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nerves"
+    },
+    {
+      "text": "The sweat glands do not work, so the body cannot cool down by sweating.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Anhidrosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Aplasia of the sweat glands: Very frequent (99-80%)."
+        },
+        {
+          "src": "S6",
+          "quote": "Patients with CIPA experience anhidrosis because their sweat glands lack sympathetic cholinergic innervation. Hence, they are unable to regulate body temperature through sweating and radiation."
+        }
+      ],
+      "part": "Skin",
+      "name": "Sweat glands"
+    },
+    {
+      "text": "Repeated injuries can cause bone fractures. Joint damage and bone infections are also frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Painless fractures due to injury: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Neuropathic arthropathy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Osteomyelitis: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Bones"
+    },
+    {
+      "text": "The eyes can be affected, with a reduced blink reflex and corneal ulcers.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Decreased corneal reflex: Occasional (29-5%)."
+        },
+        {
+          "src": "S16",
+          "quote": "The most common ocular manifestations were the absence of corneal reflex in 56 patients (47.5%, bilateral in 56), whereas corneal ulcerations were the second most common manifestation in 46 patients (38.98%, bilateral in 8), followed by corneal opacity in 32 patients (27.11%, bilateral in 19)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors suspect this condition from the signs. A genetic test can confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "The diagnosis of CIPA mainly relies on clinical observation and genetic testing."
+        },
+        {
+          "src": "S19",
+          "quote": "Genetic molecular genetic analysis is helpful to diagnose and discover new gene mutations."
+        },
+        {
+          "src": "S20",
+          "quote": "The precise diagnosis of CIPA relies on the identification of pathogenic genotypes."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis can be missed because the signs can be different in each person. Some people may not have all the classic signs, which can make it harder to recognize.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "CIPA being rare in North America, diagnosis is often missed due to variable presentation."
+        },
+        {
+          "src": "S13",
+          "quote": "All three patients exhibited variable phenotypes and disease severity."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "There is no medicine that cures this condition. Care focuses on preventing injuries, treating infections, and controlling temperature.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Management focuses on preventing injuries, controlling infections, and providing supportive care, as there is no definitive cure for CIPA."
+        },
+        {
+          "src": "S18",
+          "quote": "Currently there is lack of effective treatment, and it is mainly treated by cooling, anti-inflammatory and strengthened guardianization."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To manage the day-to-day problems of the condition",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A dentist is part of the care team to help prevent and treat mouth and tooth injuries.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is important to include the dentist on the multidisciplinary team to reduce the frequency and severity of the self-inflicted lesions in these patients, also to prevent complications."
+        }
+      ],
+      "name": "Dental care",
+      "use": "To prevent and treat mouth and tooth injuries",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery may be needed to fix bone problems or repair injuries, but it can be complicated by various complications.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "From the limited experience on the management of CIPA-related Charcot spine, surgical correction is still the first-line treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "CIPA remains a challenge for anesthesiologists. Because of the rare nature of this disorder, the risk of various complications is difficult to predict."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To fix bone problems or repair injuries",
+      "watch": "Risk of various complications during anaesthesia",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is passed down in an autosomal recessive way. This means a child needs to inherit two changed copies of the gene, one from each parent, to have the condition. Parents who carry one copy usually do not have the condition themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S19",
+          "quote": "c.36G>A and c.851-33T>A were inherited from his father and mother, respectively."
+        }
+      ],
+      "q": "How is this passed down in the family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some people with this condition can live independently and have a job, while others need a wheelchair and more support. The level of support needed depends on how severe the bone and joint problems are.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Because of self-mutilation such as tongue or finger biting, his mouth and limbs were deformed; however, he lived independently and had a job."
+        },
+        {
+          "src": "S11",
+          "quote": "She required a wheelchair for ambulation because of deformation of her right hip joint, right knee, and left ankle."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Learning difficulties are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Specific learning disability: Frequent (79-30%)."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "Because the body cannot cool down by sweating, cooling measures are used.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Patients with CIPA experience anhidrosis because their sweat glands lack sympathetic cholinergic innervation. Hence, they are unable to regulate body temperature through sweating and radiation."
+        },
+        {
+          "src": "S18",
+          "quote": "Currently there is lack of effective treatment, and it is mainly treated by cooling, anti-inflammatory and strengthened guardianization."
+        }
+      ],
+      "title": "Temperature control"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis?",
+        "What does the gene result mean for my child?",
+        "Can other family members be tested?"
+      ]
+    },
+    {
+      "when": "About day-to-day care",
+      "qs": [
+        "How can we prevent injuries at home and school?",
+        "What should we do if my child has a high fever?",
+        "How often should we see a dentist?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What kind of support will my child need at school?",
+        "What can we expect as my child gets older?",
+        "Are there any new treatments being studied?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly why some people with this condition have learning difficulties and others do not, even though they have changes in the same gene.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "This discrepancy indicates that there may be other factors modifying the phenotypes of CIPA."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how to best manage anaesthesia for these patients, because there are so few people with this condition who have had surgery.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Because of the rare nature of this disorder, the risk of various complications is difficult to predict."
+        },
+        {
+          "src": "S7",
+          "quote": "Because of a lack of patients with CIPA, especially surgical cases, more research and discussion on how to provide reasonable intraoperative anesthetic management for such patients are required."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,604 @@
+{
+  "orpha": "33543",
+  "slug": "kleine-levin-syndrome",
+  "name": "Kleine-Levin syndrome",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:33543",
+      "url": "https://www.orpha.net/en/disease/detail/33543",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Arnulf 2012: Diagnosis, disease course, and management of patients with Kleine-Levin syndrome",
+      "url": "https://doi.org/10.1016/s1474-4422(12)70187-4",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Parmar 2017: Successful Long-term Management of a Child with Kleine-Levin Syndrome with Low-dose Lithium",
+      "url": "https://doi.org/10.4103/0253-7176.211741",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Khan 2026: Perioperative Anesthetic Management of Kleine-Levin Syndrome: Current Evidence, Mechanistic Rationale, and a Proposed Practice Framework",
+      "url": "https://doi.org/10.7759/cureus.114751",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Arnulf 2018: Kleine-Levin syndrome: A neuropsychiatric disorder",
+      "url": "https://doi.org/10.1016/j.neurol.2018.03.005",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "de 2016: Pharmacological treatment for Kleine-Levin syndrome",
+      "url": "https://doi.org/10.1002/14651858.cd006685.pub4",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Engström 2018: Neuroimaging in the Kleine-Levin Syndrome",
+      "url": "https://doi.org/10.1007/s11910-018-0866-y",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "AlShareef 2018: Kleine-Levin syndrome: clues to aetiology",
+      "url": "https://doi.org/10.1007/s11325-017-1617-z",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Qasrawi 2023: An Update on Kleine-Levin Syndrome",
+      "url": "https://doi.org/10.1007/s40675-022-00246-1",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Al 2017: The \"Known Unknowns\" of Kleine-Levin Syndrome: A Review and Future Prospects",
+      "url": "https://doi.org/10.1016/j.jsmc.2017.03.012",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Afolabi-Brown 2018: Kleine-Levin Syndrome",
+      "url": "https://doi.org/10.1016/j.prrv.2016.12.004",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Kleine-Levin syndrome is a rare sleep disorder that causes repeated episodes of severe sleepiness, confusion, and unusual behaviour, mostly in teenagers. Between episodes, people usually return to normal.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Kleine-Levin syndrome is a rare sleep disorder that mainly affects adolescents and is characterised by relapsing-remitting episodes of severe hypersomnia, cognitive impairment, apathy, derealisation, and psychiatric and behavioural disturbances."
+      },
+      {
+        "src": "S2",
+        "quote": "Between episodes, patients generally have normal sleep patterns, cognition, mood, and eating habits."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Kleine-Levin syndrome is a rare sleep disorder that comes and goes. It mainly affects teenagers, and boys are more often affected than girls. During an episode, a person may sleep for very long periods, think less clearly, feel flat, feel that the world is unreal, and have mental or behavioural problems. Just over half of patients eat a lot, have strong sexual urges (mainly boys), or feel low (mainly girls). About 30% feel anxious, have false beliefs, or see or hear things that are not there.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Kleine-Levin syndrome is a rare sleep disorder that mainly affects adolescents and is characterised by relapsing-remitting episodes of severe hypersomnia, cognitive impairment, apathy, derealisation, and psychiatric and behavioural disturbances. Boys are more frequently affected than girls. Just over half of patients have hyperphagia, are hypersexual (mainly boys), or have depressed mood (mainly girls), and 30% become anxious, delusional, and have hallucinations."
+        }
+      ]
+    },
+    {
+      "text": "The first episode of long sleep is often started by an infection. Episodes can come back every 1 to 12 months, and the condition lasts a median of 14 years. It can last much longer if it starts in childhood or adulthood than if it starts in adolescence. Between episodes, sleep, thinking, mood, and eating are usually normal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The first episode of hypersomnia is often triggered by an infection, with relapses occurring every 1-12 months for a median of 14 years; disease duration can be much longer with childhood or adult onset than in patients with adolescent onset. Between episodes, patients generally have normal sleep patterns, cognition, mood, and eating habits."
+        }
+      ]
+    },
+    {
+      "text": "Some symptoms are similar to those in brain inflammation, but scans and blood tests are usually normal. During an episode, a brain wave test might show slow activity across the brain or in one area. Functional scans have shown reduced activity in the thalamus and hypothalamus, and in the frontal and temporal lobes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although some symptoms are similar to those in patients with encephalopathy, imaging and laboratory findings are unremarkable. The first episode of hypersomnia is often triggered by an infection, with relapses occurring every 1-12 months for a median of 14 years; disease duration can be much longer with childhood or adult onset than in patients with adolescent onset. Between episodes, patients generally have normal sleep patterns, cognition, mood, and eating habits. During episodes, electroencephalography might show diffuse or local slow activity. Functional imaging studies have revealed hypoactivity in thalamic and hypothalamic regions, and in the frontal and temporal lobes."
+        }
+      ]
+    },
+    {
+      "text": "The cause of Kleine-Levin syndrome is not known, but evidence suggests it could be a repeated inflammatory brain infection. Up to 5% of cases run in families, although no abnormal gene has yet been found. Episodes of long sleep tend to become less frequent and to disappear as people get older. However, 28% of patients have episodes lasting more than 30 days, and around 15% have no signs of recovery after more than 20 years of living with the disorder.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The cause of KLS is not known, but evidence suggests it could be a recurrent inflammatory encephalitis. Up to 5% of cases are familial, although no abnormal gene has yet been found. Hypersomnia episodes tend to become less frequent and to disappear with advancing age. However, 28% of patients have long-lasting episodes (>30 days), and around 15% have no signs of recovery after >20 years of living with the disorder."
+        }
+      ]
+    },
+    {
+      "text": "Thinking and mental health should be checked regularly when there are no symptoms, as 20 to 40% develop long-term mild thinking problems or mood disorders. Lithium treatment helps reduce how often episodes happen, and steroid injections into a vein can shorten long episodes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Patients' cognitive and psychiatric status should be regularly checked during asymptomatic periods, as 20-40% develop long-term mild cognitive impairment or mood disorders. Lithium therapy is beneficial for reducing episode frequency, and intravenous steroids can reduce the duration of long episodes."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-9 / 1 000 000. Point prevalence, France: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per million"
+    },
+    {
+      "text": "Who it affects most",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Boys are more frequently affected than girls."
+        },
+        {
+          "src": "S2",
+          "quote": "Kleine-Levin syndrome is a rare sleep disorder that mainly affects adolescents and is characterised by relapsing-remitting episodes of severe hypersomnia, cognitive impairment, apathy, derealisation, and psychiatric and behavioural disturbances."
+        }
+      ],
+      "value": "Adolescent boys"
+    },
+    {
+      "text": "Typical episode duration",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is characterized by episodes lasting from 1 to several weeks"
+        }
+      ],
+      "value": "1 to several weeks"
+    },
+    {
+      "text": "Recovery between episodes",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Between episodes, patients generally have normal sleep patterns, cognition, mood, and eating habits."
+        }
+      ],
+      "value": "Generally normal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause is unknown, but evidence suggests it could be a recurrent inflammatory encephalitis or an autoimmune process.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The cause of KLS is not known, but evidence suggests it could be a recurrent inflammatory encephalitis."
+        },
+        {
+          "src": "S9",
+          "quote": "An autoimmune aetiology is consistent with the available data."
+        }
+      ]
+    },
+    {
+      "text": "An infection or other trigger may start the first episode of hypersomnia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The first episode of hypersomnia is often triggered by an infection"
+        },
+        {
+          "src": "S5",
+          "quote": "Reported episode triggers include infection, sleep deprivation, alcohol exposure, head trauma, and psychological stress; however, their causal relationship remains uncertain, and perioperative recurrence has not been prospectively demonstrated."
+        }
+      ]
+    },
+    {
+      "text": "During an episode, the person sleeps for most of the day and may show confusion, apathy, derealisation, and behavioural changes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Kleine-Levin syndrome is a rare sleep disorder that mainly affects adolescents and is characterised by relapsing-remitting episodes of severe hypersomnia, cognitive impairment, apathy, derealisation, and psychiatric and behavioural disturbances."
+        }
+      ]
+    },
+    {
+      "text": "Episodes last from 1 to several weeks, then the person usually returns to normal.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is characterized by episodes lasting from 1 to several weeks"
+        },
+        {
+          "src": "S2",
+          "quote": "Between episodes, patients generally have normal sleep patterns, cognition, mood, and eating habits."
+        }
+      ]
+    },
+    {
+      "text": "Relapses can occur every 1-12 months, for a median of 14 years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "with relapses occurring every 1-12 months for a median of 14 years"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Most commonly begins during adolescence, with a median age of onset of 15 years.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "the median age of onset of 15 years (4–82 years, 81% during second decade)"
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Typical onset"
+    },
+    {
+      "text": "The condition can begin in childhood or adulthood. In these cases, it may last much longer than in people who develop it during their teenage years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "disease duration can be much longer with childhood or adult onset than in patients with adolescent onset"
+        }
+      ],
+      "age": "Childhood or adulthood",
+      "title": "Other onset ages"
+    },
+    {
+      "text": "Episodes of long sleep tend to become less frequent and to disappear as people get older.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Hypersomnia episodes tend to become less frequent and to disappear with advancing age."
+        }
+      ],
+      "age": "Advancing age",
+      "title": "Course over time"
+    }
+  ],
+  "body": [
+    {
+      "text": "People may sleep for very long periods. These episodes can last up to two weeks and happen several times a year.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The cardinal KLS symptom is recurrent hypersomnia, with sleep episodes that can last as long as 2 weeks and recur several times a year."
+        }
+      ],
+      "part": "Sleep",
+      "name": "Hypersomnia"
+    },
+    {
+      "text": "Confusion, slowness, amnesia, derealisation, and apathy during episodes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is characterized by episodes lasting from 1 to several weeks, and comprises neurological (hypersomnia, confusion, slowness, amnesia) and neuropsychiatric symptoms (derealization and apathy)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Cognitive and neuropsychiatric symptoms"
+    },
+    {
+      "text": "Hyperphagia (excessive eating), hypersexuality, anxiety, depressed mood, hallucinations, and delusions may arise during episodes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Some psychiatric symptoms (megaphagia, hypersexuality, anxiety, depressed mood, hallucinations, delusions) arise during episodes, albeit less frequently"
+        }
+      ],
+      "part": "Behaviour",
+      "name": "Behavioural and psychiatric symptoms"
+    },
+    {
+      "text": "Brain imaging: Functional scans have shown reduced activity in the thalamus and hypothalamus, and in the frontal and temporal lobes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Functional imaging studies have revealed hypoactivity in thalamic and hypothalamic regions, and in the frontal and temporal lobes."
+        }
+      ],
+      "part": "Brain",
+      "name": "Functional imaging findings"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Thinking and mental health should be checked regularly when there are no symptoms, as 20 to 40% develop long-term mild thinking problems or mood disorders.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Patients' cognitive and psychiatric status should be regularly checked during asymptomatic periods, as 20-40% develop long-term mild cognitive impairment or mood disorders."
+        }
+      ],
+      "organ": "Cognitive and psychiatric status",
+      "test": "Regular checks",
+      "who": "People with Kleine-Levin syndrome",
+      "start": "During asymptomatic periods",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is made from the symptoms, based on repeated episodes of long sleep lasting from two days to four weeks, with at least one episode a year, and eating a lot, usually starting in early adolescence in boys.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "According to the International Classification of Sleepiness Disorders, 3rd version (ICSD-3), revised in 2014, the Kleine-Levin syndrome is a disorder characterized by recurrent episodes of hypersomnia that last from two days to four weeks, with at least annual recurrence, and hyperphagia (rapid consumption of a large amount of food), usually with onset in early adolescence in males but occasionally in later life and in women."
+        }
+      ]
+    },
+    {
+      "text": "There are currently no standard blood or body markers, and no specific scan findings, which makes diagnosing Kleine-Levin syndrome difficult.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "There are currently neither standard biomarkers nor specific imaging study findings, making the diagnosis of KLS a challenge."
+        }
+      ]
+    },
+    {
+      "text": "Kleine-Levin syndrome is often wrongly diagnosed and treated as another sleep disorder, neurological disorder, or psychiatric condition.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The prevalence of KLS may be underestimated as it is often misdiagnosed and managed as another sleep disorder, neurological disorder or psychiatric condition."
+        }
+      ]
+    },
+    {
+      "text": "Some symptoms are similar to those in brain inflammation, but scans and blood tests are normal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although some symptoms are similar to those in patients with encephalopathy, imaging and laboratory findings are unremarkable."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "KLS can be mistaken for other sleep disorders, neurological disorders, or psychiatric conditions.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The prevalence of KLS may be underestimated as it is often misdiagnosed and managed as another sleep disorder, neurological disorder or psychiatric condition."
+        }
+      ],
+      "name": "Other sleep, neurological, or psychiatric conditions"
+    },
+    {
+      "text": "Sudden, severe sleepiness (more than 18 hours a day) that comes back often helps doctors tell KLS apart from other mental health conditions.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "However, sudden severe (>18h/day of sleep) and recurrent hypersomnia helps to differentiate KLS from other psychiatric mimics."
+        }
+      ],
+      "name": "Psychiatric mimics"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Lithium may help reduce how often episodes happen. In one study of 130 people, lithium made KLS attacks less frequent and shorter. But a recent report on 108 people found it worked in only 24% of cases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Lithium therapy is beneficial for reducing episode frequency"
+        },
+        {
+          "src": "S9",
+          "quote": "In an open-label controlled study of 130 patients, lithium decreased the frequency and duration of KLS attacks."
+        },
+        {
+          "src": "S3",
+          "quote": "However, a recent report of 108 patients suggested its effectiveness in only 24% of cases."
+        }
+      ],
+      "name": "Lithium",
+      "use": "Reducing episode frequency",
+      "watch": "Effectiveness in only 24% of cases in one study of 108 patients",
+      "standing": "In use"
+    },
+    {
+      "text": "For serious cases, doctors may use stimulants or mood stabilisers. These medicines can help.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Stimulants and mood stabilisers can be beneficial in the treatment of severe cases."
+        }
+      ],
+      "name": "Stimulants and mood stabilisers",
+      "use": "Treatment of severe cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Risperidone may improve psychotic symptoms and normalise sleep cycles.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Risperidone may improve psychotic symptoms and normalise sleep cycles."
+        }
+      ],
+      "name": "Risperidone",
+      "use": "Improving psychotic symptoms and normalising sleep cycles",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Dopamine agonists, if used early, and gabapentin may both be effective.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Dopamine agonists, if used early, and gabapentin may both be effective."
+        }
+      ],
+      "name": "Dopamine agonists, gabapentin",
+      "use": "May be effective",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Energy-boosting drugs like modafinil may help. However, they might just hide the symptoms rather than change the disease itself.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Stimulants such as modafinil may have benefit but may mask symptoms rather than truly modifying the underlying disease process."
+        }
+      ],
+      "name": "Modafinil",
+      "use": "May have benefit",
+      "watch": "May mask symptoms rather than truly modifying the underlying disease process",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Up to 5% of cases run in families. No abnormal gene has been found yet.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Up to 5% of cases are familial, although no abnormal gene has yet been found."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "Genetic links were found in some patients with KLS. This includes changes in the TRANK1 gene found in a global study. It also includes several rare changes in the LMOD3 gene.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Genetic links were reported in some patients with KLS, like variation in TRANK1 in a worldwide case-control genome-wide association in patients with KLS, in addition to several uncommon variations in the LMOD3 gene, some of which are likely to be pathogenic, discovered by linkage analysis and exome sequencing in a sizable Saudi Arabian family with KLS and a European cohort of KLS patients."
+        }
+      ],
+      "q": "Are there known genes?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Episodes of excessive sleep tend to happen less often as people get older. They may eventually stop.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Hypersomnia episodes tend to become less frequent and to disappear with advancing age."
+        }
+      ],
+      "title": "Getting older"
+    },
+    {
+      "text": "People with KLS have a higher risk of developing new mental health problems during follow-up.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "patients with KLS are at a higher risk of developing emerging psychiatric disorders during follow-up."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "The outlook is generally good. Episodes usually become milder and less frequent before they stop completely in most patients.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The prognosis, however, is felt to be overall favorable, as episodes become progressively milder and less frequent before resolving entirely in most patients."
+        }
+      ],
+      "title": "Prognosis"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is lithium effective?",
+      "a": {
+        "text": "Lithium therapy is beneficial for reducing episode frequency.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Lithium therapy is beneficial for reducing episode frequency"
+          }
+        ]
+      },
+      "b": {
+        "text": "A recent report on 108 patients suggested it worked in only 24% of cases.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "However, a recent report of 108 patients suggested its effectiveness in only 24% of cases."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my child's episodes?",
+        "How long do episodes typically last in people with Kleine-Levin syndrome?",
+        "What tests can help rule out other conditions?"
+      ]
+    },
+    {
+      "when": "During an episode",
+      "qs": [
+        "What should we do to keep my child safe during an episode?",
+        "Are there any treatments that can shorten an episode?",
+        "When should we seek urgent medical help?"
+      ]
+    },
+    {
+      "when": "Between episodes",
+      "qs": [
+        "How often should we check my child's cognitive and psychiatric status?",
+        "What are the signs that an episode is starting?",
+        "Are there any lifestyle changes that can help prevent episodes?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The cause of Kleine-Levin syndrome is not known.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The cause of KLS is not known"
+        }
+      ]
+    },
+    {
+      "text": "There are no standard blood tests or specific scan results yet. This makes diagnosing KLS difficult.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "There are currently neither standard biomarkers nor specific imaging study findings, making the diagnosis of KLS a challenge."
+        }
+      ]
+    },
+    {
+      "text": "There are no consistently effective therapies.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Furthermore, there are no consistently effective therapies."
+        }
+      ]
+    },
+    {
+      "text": "The etiology, pathophysiology, and optimal management of KLS remain uncertain.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The etiology, pathophysiology, and optimal management of KLS remain uncertain."
+        }
+      ]
+    }
+  ]
+}

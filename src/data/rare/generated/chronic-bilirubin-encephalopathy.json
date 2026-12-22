@@ -1,0 +1,506 @@
+{
+  "orpha": "529808",
+  "slug": "chronic-bilirubin-encephalopathy",
+  "name": "Chronic bilirubin encephalopathy",
+  "synonyms": [
+    "BIND",
+    "Bilirubin-induced neurological dysfunction",
+    "CBE",
+    "KSD",
+    "Kernicterus spectrum disorder"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:529808",
+      "url": "https://www.orpha.net/en/disease/detail/529808",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Lai 2021: The Association between Serum Bilirubin and Kernicterus Spectrum Disorder: A Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.1159/000519497",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Can 2026: Motor manifestations of kernicterus spectrum disorder: Diagnosis and treatment",
+      "url": "https://doi.org/10.1016/j.semperi.2026.152325",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Cellucci 2026: Bilirubin-induced neurological dysfunction in the visual system",
+      "url": "https://doi.org/10.1016/j.semperi.2026.152304",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Gelineau-Morel 2024: Predictive and diagnostic measures for kernicterus spectrum disorder: a prospective cohort study",
+      "url": "https://doi.org/10.1038/s41390-023-02810-z",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Chronic bilirubin encephalopathy is a long-term brain injury caused by high levels of bilirubin in a newborn. It can lead to movement problems, hearing loss, and learning difficulties.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Kernicterus Spectrum Disorder (KSD) is a chronic neurologic condition resulting from bilirubin neurotoxicity and remains a leading global cause of dyskinetic cerebral palsy (CP)."
+      },
+      {
+        "src": "S1",
+        "quote": "Sensorineural hearing impairment: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Intellectual disability: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Chronic bilirubin encephalopathy, also known as kernicterus spectrum disorder, is a chronic neurological condition caused by bilirubin neurotoxicity. It is a leading global cause of dyskinetic cerebral palsy. The injury primarily affects the globus pallidus and related neural networks, leading to characteristic movement disorders such as dystonia and choreoathetosis. These symptoms often emerge months after the initial episode of hyperbilirubinemia, which can contribute to underrecognition and missed opportunities for early intervention.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Kernicterus Spectrum Disorder (KSD) is a chronic neurologic condition resulting from bilirubin neurotoxicity and remains a leading global cause of dyskinetic cerebral palsy (CP)."
+        },
+        {
+          "src": "S3",
+          "quote": "Injury to the globus pallidus and related neural networks leads to characteristic movement disorders, most commonly dystonia and choreoathetosis, which often emerge months after the episode of hyperbilirubinemia."
+        },
+        {
+          "src": "S3",
+          "quote": "This delay contributes to underrecognition and missed opportunities for early intervention."
+        }
+      ]
+    },
+    {
+      "text": "The prevalence at birth is estimated to be between 1 and 9 per 100,000 in the United States, Canada, and Denmark. Very frequent signs include neonatal hyperbilirubinemia, prolonged neonatal jaundice, and abnormal auditory evoked potentials. Frequent signs include intellectual disability, seizures, hypertonia, and sensorineural hearing impairment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Denmark: 1-9 / 100 000. Prevalence at birth, United States: 1-9 / 100 000. Prevalence at birth, Canada: 1-9 / 100 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Neonatal hyperbilirubinemia: Very frequent (99-80%). Prolonged neonatal jaundice: Very frequent (99-80%). Abnormal auditory evoked potentials: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Doctors can use several tools to help diagnose this condition. These include a modified score for brain damage from high bilirubin, brain scans, scales to rate twisting movements, and a set of tests for this condition. One study followed patients over time. It found that brain scans done in the first weeks of life do not reliably predict the condition. But a score of 3 or more on arrival was 100% sensitive and 83% specific for the disorder. A brain scan at 3 or 12 months can confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Available predictive and diagnostic tools include the modified Bilirubin-Induced Neurologic Dysfunction (BIND) score, brain magnetic resonance imaging, dystonia rating scales, and the KSD diagnostic toolkit."
+        },
+        {
+          "src": "S5",
+          "quote": "Neonatal MRIs do not reliably predict KSD."
+        },
+        {
+          "src": "S5",
+          "quote": "Neonatal BIND-M ≥ 3 was 100% sensitive and 83% specific for KSD."
+        },
+        {
+          "src": "S5",
+          "quote": "Brain MRI at 3 or 12 months can confirm KSD."
+        }
+      ]
+    },
+    {
+      "text": "There are few treatments for the movement problems in this condition. But doctors can use what is known about similar movement disorders. Current options include tablets, injections of a toxin that relaxes muscles, a pump that delivers a muscle relaxant into the spinal fluid, a device that stimulates the brain, and therapy. These should be chosen to fit the patient's movement pattern, functional goals, and patient priorities. More research is needed to find which treatments work and who is most likely to benefit.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although evidence for treatment of movement disorders specific to KSD remains limited, management can be informed by the broader literature on dyskinetic CP and acquired dystonia."
+        },
+        {
+          "src": "S3",
+          "quote": "Current interventions include oral medications, botulinum neurotoxin injections, intrathecal baclofen, deep brain stimulation (DBS), and rehabilitation therapies."
+        },
+        {
+          "src": "S3",
+          "quote": "Interventions should be individualized according to motor phenotype, functional goals, and patient priorities."
+        },
+        {
+          "src": "S3",
+          "quote": "Future research is needed to define effective interventions, identify individuals most likely to benefit from specific therapies, and develop personalized treatment strategies."
+        }
+      ]
+    },
+    {
+      "text": "The condition can also affect the visual system. Research indicates that while the striate cortex is not affected by neonatal exposure to bilirubin, higher-order functions are affected. This can have ramifications for how these functions are tested and managed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We have demonstrated that the striate cortex is not affected by neonatal exposure to bilirubin, but higher-order functions are."
+        },
+        {
+          "src": "S4",
+          "quote": "We illustrate how these functions can be tested and the ramifications of bilirubin-induced extrastriate dysfunction."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Denmark: 1-9 / 100 000. Prevalence at birth, United States: 1-9 / 100 000. Prevalence at birth, Canada: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Leading cause of dyskinetic cerebral palsy",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Kernicterus Spectrum Disorder (KSD) is a chronic neurologic condition resulting from bilirubin neurotoxicity and remains a leading global cause of dyskinetic cerebral palsy (CP)."
+        }
+      ],
+      "value": "Global"
+    },
+    {
+      "text": "A changed score of 3 or more in the first weeks of life was 100% sensitive and 83% specific for this condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Neonatal BIND-M ≥ 3 was 100% sensitive and 83% specific for KSD."
+        }
+      ],
+      "value": "100%"
+    },
+    {
+      "text": "Frequency of sensorineural hearing impairment",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "value": "30-79%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Kernicterus spectrum disorder is a chronic neurologic condition resulting from bilirubin neurotoxicity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Kernicterus Spectrum Disorder (KSD) is a chronic neurologic condition resulting from bilirubin neurotoxicity"
+        }
+      ]
+    },
+    {
+      "text": "Damage to the globus pallidus and the brain circuits linked to it can cause typical movement problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Injury to the globus pallidus and related neural networks leads to characteristic movement disorders"
+        }
+      ]
+    },
+    {
+      "text": "The injury results in characteristic movement disorders, most commonly dystonia and choreoathetosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Injury to the globus pallidus and related neural networks leads to characteristic movement disorders, most commonly dystonia and choreoathetosis"
+        }
+      ]
+    },
+    {
+      "text": "These movement disorders often emerge months after the episode of hyperbilirubinemia.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "most commonly dystonia and choreoathetosis, which often emerge months after the episode of hyperbilirubinemia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "High levels of bilirubin and jaundice occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Neonatal hyperbilirubinemia: Very frequent (99-80%). Prolonged neonatal jaundice: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Neonatal period"
+    },
+    {
+      "text": "Movement disorders such as dystonia and choreoathetosis may emerge months after the initial jaundice.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "most commonly dystonia and choreoathetosis, which often emerge months after the episode of hyperbilirubinemia."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "Injury to the globus pallidus and related neural networks leads to movement disorders. The condition is a leading cause of dyskinetic cerebral palsy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Injury to the globus pallidus and related neural networks leads to characteristic movement disorders"
+        },
+        {
+          "src": "S3",
+          "quote": "Kernicterus Spectrum Disorder (KSD) is a chronic neurologic condition resulting from bilirubin neurotoxicity and remains a leading global cause of dyskinetic cerebral palsy (CP)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Sensorineural hearing impairment is a frequent sign, occurring in 30-79% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "The condition can affect the visual system, specifically higher-order functions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We have demonstrated that the striate cortex is not affected by neonatal exposure to bilirubin, but higher-order functions are."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Hypertonia, which is increased muscle tone, is a frequent sign, occurring in 30-79% of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypertonia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The modified Bilirubin-Induced Neurologic Dysfunction (BIND) score is a valuable screening tool. A score of 3 or higher at admission was 100% sensitive and 83% specific for the condition in a prospective study.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Neonatal BIND-M ≥ 3 was 100% sensitive and 83% specific for KSD."
+        },
+        {
+          "src": "S5",
+          "quote": "The modified BIND scale obtained at admission for neonatal hyperbilirubinemia is a valuable screening tool to assess risk for developing KSD."
+        }
+      ]
+    },
+    {
+      "text": "A brain scan at 3 or 12 months can confirm the diagnosis. But scans done in the first weeks of life do not reliably predict it.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Brain MRI at 3 or 12 months can confirm KSD."
+        },
+        {
+          "src": "S5",
+          "quote": "Neonatal MRIs do not reliably predict KSD."
+        }
+      ]
+    },
+    {
+      "text": "The Barry-Albright Dystonia scale and brain scans can be used to establish a diagnosis of kernicterus spectrum disorder in at-risk infants as early as 3 months.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The Barry Albright Dystonia scale and brain MRI can be used to establish a diagnosis of KSD in at-risk infants as early as 3 months."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Oral medications are used to manage movement disorders, though evidence specific to this condition is limited.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Current interventions include oral medications, botulinum neurotoxin injections, intrathecal baclofen, deep brain stimulation (DBS), and rehabilitation therapies."
+        },
+        {
+          "src": "S3",
+          "quote": "Although evidence for treatment of movement disorders specific to KSD remains limited"
+        }
+      ],
+      "name": "Oral medications",
+      "use": "Movement disorders",
+      "watch": "Evidence specific to this condition is limited",
+      "standing": "In use"
+    },
+    {
+      "text": "Botulinum neurotoxin injections are used to manage movement disorders, though evidence specific to this condition is limited.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Current interventions include oral medications, botulinum neurotoxin injections, intrathecal baclofen, deep brain stimulation (DBS), and rehabilitation therapies."
+        },
+        {
+          "src": "S3",
+          "quote": "Although evidence for treatment of movement disorders specific to KSD remains limited"
+        }
+      ],
+      "name": "Botulinum neurotoxin injections",
+      "use": "Movement disorders",
+      "watch": "Evidence specific to this condition is limited",
+      "standing": "In use"
+    },
+    {
+      "text": "Intrathecal baclofen is used to manage movement disorders, though evidence specific to this condition is limited.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Current interventions include oral medications, botulinum neurotoxin injections, intrathecal baclofen, deep brain stimulation (DBS), and rehabilitation therapies."
+        },
+        {
+          "src": "S3",
+          "quote": "Although evidence for treatment of movement disorders specific to KSD remains limited"
+        }
+      ],
+      "name": "Intrathecal baclofen",
+      "use": "Movement disorders",
+      "watch": "Evidence specific to this condition is limited",
+      "standing": "In use"
+    },
+    {
+      "text": "Deep brain stimulation is used to manage movement disorders, though evidence specific to this condition is limited.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Current interventions include oral medications, botulinum neurotoxin injections, intrathecal baclofen, deep brain stimulation (DBS), and rehabilitation therapies."
+        },
+        {
+          "src": "S3",
+          "quote": "Although evidence for treatment of movement disorders specific to KSD remains limited"
+        }
+      ],
+      "name": "Deep brain stimulation",
+      "use": "Movement disorders",
+      "watch": "Evidence specific to this condition is limited",
+      "standing": "In use"
+    },
+    {
+      "text": "Rehabilitation therapies are used to manage movement disorders, though evidence specific to this condition is limited.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Current interventions include oral medications, botulinum neurotoxin injections, intrathecal baclofen, deep brain stimulation (DBS), and rehabilitation therapies."
+        },
+        {
+          "src": "S3",
+          "quote": "Although evidence for treatment of movement disorders specific to KSD remains limited"
+        }
+      ],
+      "name": "Rehabilitation therapies",
+      "use": "Movement disorders",
+      "watch": "Evidence specific to this condition is limited",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What is the best way to screen for this condition in my baby?",
+        "When should we have a brain MRI to confirm the diagnosis?",
+        "What are the signs that I should look for at home?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the goals of the recommended treatments?",
+        "How will we know if the treatments are working?",
+        "What are the potential side effects of the treatments?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "What kind of support services are available for my child?",
+        "How often should we have follow-up appointments?",
+        "What can we do to help my child's development at home?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is not enough strong evidence to show that the level of bilirubin in the blood on its own predicts brain and development problems in most babies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Conclusions Despite the importance of this question, there is insufficient high-quality evidence on the independent prognostic value of TSB for adverse neurodevelopmental outcomes in most neonatal populations."
+        }
+      ]
+    },
+    {
+      "text": "More research is needed to find which treatments work, who is most likely to benefit from specific therapies, and how to make treatment plans that fit each person.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Future research is needed to define effective interventions, identify individuals most likely to benefit from specific therapies, and develop personalized treatment strategies."
+        }
+      ]
+    }
+  ]
+}

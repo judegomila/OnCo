@@ -1,0 +1,375 @@
+{
+  "orpha": "2616",
+  "slug": "3m-syndrome",
+  "name": "3M syndrome",
+  "synonyms": [
+    "3-M syndrome",
+    "Yakut short stature syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2616",
+      "url": "https://www.orpha.net/en/disease/detail/2616",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Elsayed 2025: An Update on 3M Syndrome: Review of Clinical and Molecular Aspects and Report of Additional Families",
+      "url": "https://doi.org/10.1002/ajmg.a.64068",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Alhuthil 2025: 3M syndrome in Saudi Arabia: a case series study and literature review",
+      "url": "https://doi.org/10.3389/fendo.2025.1666468",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Bacchi 2025: 3-M syndrome: evolution of the phenotype over time",
+      "url": "https://doi.org/10.1186/s13052-025-02172-8",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Xu 2023: [Clinical characteristics of four children with 3M syndrome and a literature review]",
+      "url": "https://doi.org/10.3760/cma.j.cn511374-20220527-00357",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "3M syndrome is a rare inherited condition that causes short growth before and after birth, along with a distinctive face and bone changes. It is passed from parents in an autosomal recessive way, and most people have normal intelligence.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "3M syndrome is a rare autosomal recessive disorder characterized by short stature and recognizable facial and musculoskeletal features."
+      },
+      {
+        "src": "S4",
+        "quote": "3-M syndrome (OMIM# 273750, 612921, 614205) is a rare autosomal recessive disease characterized by severe pre- and post-natal growth retardation, bulbous nose, short thorax, prominent abdomen, slight slender tubular bones, tall vertebral bodies, and normal intelligence."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The face has a recognizable pattern, though it can change as a person gets older. In babies, the most helpful signs are a short chest, a full belly, prominent heels, and a nose with a bulbous tip and upturned nostrils. In older children, the face may look less distinctive, but the nose often remains a key feature.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "we propose that the main features for guiding clinical suspicion, already evident in the neonatal period, are short length/short stature, short thorax, protuberant abdomen, prominent heels, and a characteristic appearance of the nose, with a bulbous or fleshy nasal tip, anteverted nares and often a depressed, concave bridge."
+        },
+        {
+          "src": "S4",
+          "quote": "At later ages, it is much more difficult to suspect 3-M syndrome because the radiological signs are always vague and the clinical signs are less and less evident: in addition to the short stature, there remains a slightly protuberant abdomen that may be overlooked by the clinician because it looks like a common anatomical variant, and the characteristic appearance of the nose."
+        }
+      ]
+    },
+    {
+      "text": "Bone changes are a core part of the condition. X-rays often show thin long bones, tall spine bones, and flared ends of the bones. These signs can be very subtle, especially in babies, and can be missed if a doctor is not looking for them.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "we also highlight the mild radiological signs (Fig. ) such as slender long bones, tall vertebral bodies and flared metaphyses, which must be carefully evaluated together with radiologists expert in skeletal dysplasias, because they are very mild, but significant nonetheless"
+        },
+        {
+          "src": "S3",
+          "quote": "While skeletal anomalies are not apparent at birth, they gradually manifest, including delayed bone maturation, elongated and slender tubular bones, and heightened vertebral bodies."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is inherited in accordance with an autosomal recessive pattern, and is considered very uncommon, with approximately 200 cases reported worldwide."
+        }
+      ],
+      "value": "About 200 cases reported worldwide"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: CUL7, OBSL1, CCDC8."
+        }
+      ],
+      "value": "CUL7, OBSL1, CCDC8"
+    },
+    {
+      "text": "Most common gene",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The CUL7 gene, initially documented in 2005, is responsible for 77.5% of genetically confirmed cases"
+        }
+      ],
+      "value": "CUL7 (77.5% of confirmed cases)"
+    },
+    {
+      "text": "Intelligence",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Normal Intellect 39/39 100% 20/22 91% 5/5 100%"
+        }
+      ],
+      "value": "Normal in most people"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This disruption affects how growth signals are processed, particularly in the bones and cartilage, leading to slow growth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Experimental work indicates that perturbations of CUL7 can dysregulate IRS-1 handling and downstream PI3K–AKT signaling, contributing to impaired chondrocyte proliferation and skeletal growth despite ostensibly intact upstream GH stimulation."
+        }
+      ]
+    },
+    {
+      "text": "The baby is small at birth, and the slow growth continues after birth, resulting in short stature throughout childhood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Individuals diagnosed with 3MS experience profound prenatal growth retardation, attributed to fetal growth delays, leading to a diminished birth weight."
+        },
+        {
+          "src": "S3",
+          "quote": "The growth impediments persist beyond birth, manifesting as a consistent pattern of delayed growth throughout childhood and adolescence, culminating in a stature significantly below the average."
+        }
+      ]
+    },
+    {
+      "text": "As the child grows, the facial features may become less obvious, but the short stature and bone changes remain. The nose often stays a key identifying feature.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At later ages, it is much more difficult to suspect 3-M syndrome because the radiological signs are always vague and the clinical signs are less and less evident: in addition to the short stature, there remains a slightly protuberant abdomen that may be overlooked by the clinician because it looks like a common anatomical variant, and the characteristic appearance of the nose."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: Growth is slow, and the baby is usually small at birth. This can sometimes be seen on a pregnancy scan.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Individuals diagnosed with 3MS experience profound prenatal growth retardation, attributed to fetal growth delays, leading to a diminished birth weight."
+        },
+        {
+          "src": "S4",
+          "quote": "During pregnancy, ultrasound indicated the possibility of a skeletal dysplasia, but the mother was unwilling to undergo prenatal invasive investigations."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Prenatal"
+    }
+  ],
+  "body": [],
+  "checks": [
+    {
+      "text": "Regular check-ups with a pediatric orthopedic specialist and a physiatrist (a doctor who specializes in physical medicine and rehabilitation) are recommended to monitor bone and joint problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is therefore important in these patients to have a follow-up care with periodic pediatric orthopedic and physiatric check-ups."
+        }
+      ],
+      "organ": "Bones and joints",
+      "test": "Orthopedic and physiatric check-ups",
+      "who": "People with 3M syndrome",
+      "start": "From diagnosis",
+      "repeat": "Periodic"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "X-rays can show thin long bones, tall spine bones, and flared ends of the bones. These signs are often very mild and can be missed if a doctor is not looking for them. A radiologist who is an expert in bone conditions should review the images.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "we also highlight the mild radiological signs (Fig. ) such as slender long bones, tall vertebral bodies and flared metaphyses, which must be carefully evaluated together with radiologists expert in skeletal dysplasias, because they are very mild, but significant nonetheless"
+        }
+      ]
+    },
+    {
+      "text": "Sometimes, a genetic test finds a change that is not clearly harmful. In these cases, a functional test may be needed to see if the change affects how the gene works. This can help confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It also underlines the clinical relevance of Next Generation Sequencing and functional studies, which may be necessary to confirm the pathogenicity of some variants, becoming an essential part of the multidisciplinary management of patients."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "3M syndrome can be mistaken for other conditions that cause short stature, especially in babies when the signs are subtle. Other bone conditions, or skeletal dysplasias, can look similar. The key to telling them apart is the combination of the distinctive face, the pattern of bone changes on X-ray, and a genetic test.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This may lead to underestimating the central role of radiological evaluation in the differential diagnosis of 3 M syndrome from other short stature syndromes."
+        },
+        {
+          "src": "S4",
+          "quote": "In the case of 3-M syndrome, it is surprising how the radiological evaluation can often detect signs that are too vague to clearly orient the diagnostic process. If a precise suspicion has not already been formulated by the neonatologist, the pediatrician or the clinical geneticist, these signs can easily be overlooked."
+        },
+        {
+          "src": "S3",
+          "quote": "The diagnostic criteria for 3MS include proportionate short stature, characteristic facial and skeletal features, with confirmation typically achieved by identifying pathogenic variants in the CUL7 , OBSL1 , or CCDC8 genes."
+        }
+      ],
+      "name": "Other short stature syndromes"
+    },
+    {
+      "text": "In babies, the bone changes on X-ray can be very mild and look like normal variation. This can make it hard to tell 3M syndrome apart from other conditions. A careful review by a radiologist who is an expert in bone conditions is important.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the case of 3-M syndrome, it is surprising how the radiological evaluation can often detect signs that are too vague to clearly orient the diagnostic process. If a precise suspicion has not already been formulated by the neonatologist, the pediatrician or the clinical geneticist, these signs can easily be overlooked."
+        },
+        {
+          "src": "S4",
+          "quote": "we also highlight the mild radiological signs (Fig. ) such as slender long bones, tall vertebral bodies and flared metaphyses, which must be carefully evaluated together with radiologists expert in skeletal dysplasias, because they are very mild, but significant nonetheless"
+        }
+      ],
+      "name": "Normal bone variation"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "In one small study of 8 children, growth hormone led to a modest improvement in growth speed, from 5.3 to 6.1 cm per year. This was a small study, so the results may not apply to all people.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Altun et al. (2025) observed modest but statistically significant improvements in annual growth velocity (from 5.3 to 6.1 cm/year) in eight pediatric cases, despite evidence of underlying GH resistance indicated by elevated IGF-1 levels in some patients."
+        }
+      ],
+      "name": "Growth hormone (small study)",
+      "use": "To help with growth",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery may be needed to correct bone and joint problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Beyond pharmacological interventions, the comprehensive management of 3MS includes surgical interventions for skeletal and joint abnormalities, as well as adaptive measures for persistent short stature."
+        }
+      ],
+      "name": "Surgery for bone and joint problems",
+      "use": "To correct bone and joint problems",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Genetic counseling is recommended for families. This helps parents understand how the condition is inherited, the chance of it happening again in future children, and the options for testing before or during pregnancy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Furthermore, genetic counseling is recommended for affected families to explain the autosomal recessive inheritance pattern, discuss the 25% recurrence risk, and review options such as preimplantation genetic testing and prenatal ultrasound for early diagnosis."
+        }
+      ],
+      "name": "Genetic counseling",
+      "use": "To help families understand inheritance and options",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "3M syndrome is inherited in an autosomal recessive way. This means a child needs two changed copies of a gene to be affected. Parents are usually carriers, meaning they have one changed copy but do not have the condition themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Options for families who want to know before or during a future pregnancy include preimplantation genetic testing and prenatal ultrasound.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Furthermore, genetic counseling is recommended for affected families to explain the autosomal recessive inheritance pattern, discuss the 25% recurrence risk, and review options such as preimplantation genetic testing and prenatal ultrasound for early diagnosis."
+        }
+      ],
+      "q": "What options are there for future pregnancies?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Regular check-ups with a specialist who deals with bones and joints are important.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is therefore important in these patients to have a follow-up care with periodic pediatric orthopedic and physiatric check-ups."
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "Most people have normal intelligence.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Normal Intellect 39/39 100% 20/22 91% 5/5 100%"
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific gene change in my child, and what does it mean for their health?",
+        "What are the main signs we should watch for as my child grows?",
+        "Who should we see for regular check-ups, and how often?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Is growth hormone likely to help my child, and how will we know if it is working?",
+        "What are the risks and side effects of the treatments being considered?",
+        "Are there any other treatments or therapies that might help?"
+      ]
+    },
+    {
+      "when": "About the family",
+      "qs": [
+        "What is the chance of this happening again in a future child?",
+        "What options do we have for testing before or during a pregnancy?",
+        "How can we get support for our child and our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known why some people respond to growth hormone and others do not. The genetic background, particularly changes in the CUL7 and OBSL1 genes, is thought to influence the response, but more research is needed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The genetic background of 3MS, particularly mutations in the CUL7 and OBSL1 genes, is thought to influence this variable response and contribute to the observed GH resistance (Xu et al., 2023)."
+        }
+      ]
+    },
+    {
+      "text": "The long-term effects of growth hormone therapy are not fully understood. More research is needed to see how it affects people over many years.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The long-term efficacy of growth hormone therapy for patients with 3M syndrome remains to be observed."
+        }
+      ]
+    }
+  ]
+}

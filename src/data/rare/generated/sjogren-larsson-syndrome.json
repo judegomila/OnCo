@@ -1,0 +1,519 @@
+{
+  "orpha": "816",
+  "slug": "sjogren-larsson-syndrome",
+  "name": "Sjögren-Larsson syndrome",
+  "synonyms": [
+    "Fatty acid alcohol oxidoreductase deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:816",
+      "url": "https://www.orpha.net/en/disease/detail/816",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bindu 2020: Sjogren-Larsson Syndrome: Mechanisms and Management",
+      "url": "https://doi.org/10.2147/tacg.s193969",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Haddad 1999: The orthopaedic presentation and management of Sjögren-Larsson syndrome",
+      "url": "https://doi.org/10.1097/00004694-199909000-00012",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Cho 2018: Clinical, biochemical, and genetic aspects of Sjögren-Larsson syndrome",
+      "url": "https://doi.org/10.1111/cge.13058",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Tsang 2018: Ciliopathy: Sjögren-Larsson Syndrome",
+      "url": "https://doi.org/10.1007/978-3-319-95046-4_36",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Sarret 2012: Sjögren-Larsson syndrome: novel mutations in the ALDH3A2 gene in a French cohort",
+      "url": "https://doi.org/10.1016/j.jns.2011.08.006",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Staps 2019: Daily Functioning and Quality of Life in Patients with Sjögren-Larsson Syndrome",
+      "url": "https://doi.org/10.1055/s-0038-1676854",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Sjögren-Larsson syndrome is a rare inherited condition that affects the skin and brain. It is caused by a faulty gene that leads to a deficiency of an enzyme, causing dry, scaly skin, stiff muscles and learning difficulties.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Sjogren Larsson syndrome (SLS) is a rare autosomal recessive inborn error of lipid metabolism due to mutations in the ALDH3A2 that result in a deficiency of fatty aldehyde dehydrogenase (FALDH)."
+      },
+      {
+        "src": "S2",
+        "quote": "The classical triad of ichthyosis, mental retardation and spasticity characterizes clinical features."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Sjögren-Larsson syndrome is a rare, inherited disorder of lipid metabolism. It is caused by changes in the ALDH3A2 gene, which leads to a shortage of the enzyme fatty aldehyde dehydrogenase. This causes harmful fats to build up in the skin, brain and eyes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sjogren Larsson syndrome (SLS) is a rare autosomal recessive inborn error of lipid metabolism due to mutations in the ALDH3A2 that result in a deficiency of fatty aldehyde dehydrogenase (FALDH)."
+        },
+        {
+          "src": "S2",
+          "quote": "Deficiency of fatty acid aldehyde dehydrogenase (FALDH) causes an accumulation of fatty alcohols and fatty aldehydes, leading to altered cell-membrane integrity primarily affecting skin, eyes, and the central nervous system."
+        }
+      ]
+    },
+    {
+      "text": "The condition is usually passed down in an autosomal recessive pattern. This means a child needs to inherit two faulty copies of the gene, one from each parent, to be affected. The condition is more common in Sweden, where it was first described, but it occurs worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "The syndrome has a high prevalence in Sweden where it was first described, but now known to occur worldwide."
+        }
+      ]
+    },
+    {
+      "text": "The main features are dry, scaly skin (ichthyosis), stiff muscles (spasticity) and learning difficulties. Many people also have problems with their eyes, including tiny white dots in the retina that are a key sign of the condition. Babies with the condition are often born early.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The classical triad of ichthyosis, mental retardation and spasticity characterizes clinical features."
+        },
+        {
+          "src": "S2",
+          "quote": "\"Glistening white dots\" in the retina is a pathognomic clinical feature."
+        },
+        {
+          "src": "S2",
+          "quote": "Preterm birth is common."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure for Sjögren-Larsson syndrome. Treatment focuses on managing the symptoms. A team of different specialists usually works together to care for each person.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Currently, there is no effective or curative therapy for SLS."
+        },
+        {
+          "src": "S2",
+          "quote": "Management requires a multidisciplinary team consisting of neurologists, dermatologists, ophthalmologists and rehabilitation specialists."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Sweden: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1 to 9 per 1,000,000 at birth in Sweden"
+    },
+    {
+      "text": "Main symptoms",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The classical triad of ichthyosis, mental retardation and spasticity characterizes clinical features."
+        }
+      ],
+      "value": "Skin, brain and muscle"
+    },
+    {
+      "text": "Key eye sign",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "\"Glistening white dots\" in the retina is a pathognomic clinical feature."
+        }
+      ],
+      "value": "White dots in the retina"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child inherits two faulty copies of the gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The faulty gene means the body cannot make enough of the enzyme fatty aldehyde dehydrogenase.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sjogren Larsson syndrome (SLS) is a rare autosomal recessive inborn error of lipid metabolism due to mutations in the ALDH3A2 that result in a deficiency of fatty aldehyde dehydrogenase (FALDH)."
+        }
+      ]
+    },
+    {
+      "text": "Without this enzyme, fatty alcohols and fatty aldehydes build up in the body's cells.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Deficiency of fatty acid aldehyde dehydrogenase (FALDH) causes an accumulation of fatty alcohols and fatty aldehydes, leading to altered cell-membrane integrity primarily affecting skin, eyes, and the central nervous system."
+        }
+      ]
+    },
+    {
+      "text": "This build-up damages the skin, brain and eyes, causing the main symptoms of the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Deficiency of fatty acid aldehyde dehydrogenase (FALDH) causes an accumulation of fatty alcohols and fatty aldehydes, leading to altered cell-membrane integrity primarily affecting skin, eyes, and the central nervous system."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Babies are often born early, and the dry, scaly skin is usually present at birth or appears in early infancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Preterm birth is common in patients with SLS."
+        },
+        {
+          "src": "S2",
+          "quote": "Ichthyosis is usually apparent at birth or develops in infancy."
+        }
+      ],
+      "age": "Birth to infancy",
+      "title": "Early signs"
+    },
+    {
+      "text": "Nerve problems start in the first or second year of life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Neurologic symptoms have onset during either first year or second year of life."
+        }
+      ],
+      "age": "First to second year",
+      "title": "Movement difficulties"
+    },
+    {
+      "text": "Tiny white dots in the retina may appear in early childhood and can become more noticeable as the child gets older.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Glistening yellow-white crystalline inclusions in foveal and parafoveal areas are almost pathognomonic (Fig. 36.1). These inclusions are evident at 1-2 years old and increase with age."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Eye changes"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin becomes dry, scaly and itchy. This is called ichthyosis and can affect most of the body, though the face is often spared.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Often the entire body is affected, though a relative sparing of the central face is seen."
+        },
+        {
+          "src": "S2",
+          "quote": "The icthyosis is prominent in flexural areas of the neck and lower abdomen and has a disturbing pruritic character."
+        }
+      ],
+      "part": "Skin",
+      "name": "Ichthyosis"
+    },
+    {
+      "text": "The muscles become stiff, especially in the legs. This can make walking difficult and may lead to a person needing a wheelchair.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Motor disability with spasticity is prominent in legs more than arms."
+        },
+        {
+          "src": "S2",
+          "quote": "Even though some of them eventually walk with the use of braces or canes, the majority becomes wheelchair dependent."
+        }
+      ],
+      "part": "Muscles and movement",
+      "name": "Spasticity"
+    },
+    {
+      "text": "The brain's white matter is affected, and seizures occur in 35 to 40% of patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Magnetic resonance imaging of the brain demonstrates leukoencephalopathy predominant in the periventricular region."
+        },
+        {
+          "src": "S2",
+          "quote": "Isolated or infrequent seizures occur in 35–40% of the patients."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Leukoencephalopathy"
+    },
+    {
+      "text": "Glistening white dots can appear in the retina.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "\"Glistening white dots\" in the retina is a pathognomic clinical feature."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Retinal crystals"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on the typical symptoms, demonstration of the enzyme deficiency, and the presence of mutations in the ALDH3A2 gene. A scan of the brain can show changes in the white matter.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis is based on the typical phenotype, demonstration of the enzyme deficiency and presence of biallelic mutations in the ALDH3A2 ."
+        },
+        {
+          "src": "S2",
+          "quote": "Magnetic resonance imaging of the brain demonstrates leukoencephalopathy predominant in the periventricular region."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test can confirm the diagnosis by looking for changes in the ALDH3A2 gene. In some cases, a skin sample is taken to check the level of the missing enzyme.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis requires measurement of FALDH activity in cultured fibroblasts or mutation analysis of the FALDH gene."
+        },
+        {
+          "src": "S12",
+          "quote": "when clinical and MR features are present, direct sequencing of the ALDH3A2 gene in SLS is of particular interest without necessity of a skin biopsy for enzymatic assay in order to propose genetic counsel"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Sjögren-Larsson syndrome can be mistaken for cerebral palsy. A distinctive clinical sign helps to distinguish it from other neurocutaneous syndromes.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "the differential diagnoses of SLS are briefly illustrated, covering cerebral palsy and other genetic or neurocutaneous syndromes mimicking the syndrome."
+        },
+        {
+          "src": "S2",
+          "quote": "This distinctive clinical sign helps to distinguish SLS from other neurocutaneous syndromes."
+        }
+      ],
+      "name": "Cerebral palsy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Moisturising creams and lotions are used to help repair the skin's water barrier.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This mainly consists of measures to restore the epidermal water barrier, which includes moisturizing lotions, removing excess scales with keratolytic agents or using retinoids."
+        }
+      ],
+      "name": "Moisturising creams",
+      "use": "Skin symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines called retinoids, such as acitretin, can be given by mouth to improve the skin. They need to be carefully managed by a specialist.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Short-acting retinoid acitretin is effective in patients with SLS."
+        },
+        {
+          "src": "S2",
+          "quote": "Regular medical supervision and follow up and titration of the doses by a dermatologist are essential for patients receiving retinoic acid therapy."
+        }
+      ],
+      "name": "Acitretin",
+      "use": "Skin symptoms",
+      "watch": "Needs specialist supervision",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines such as baclofen can be given to help relax stiff muscles. In some cases, the medicine is given directly into the fluid around the spine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The current treatment of spasticity in patients with SLS is symptomatic which include muscle relaxants, benzodiazepines and anticholinergic drugs as well as oral baclofen."
+        },
+        {
+          "src": "S2",
+          "quote": "Intrathecal baclofen therapy has been tried in patients with SLS with a favorable therapeutic response."
+        }
+      ],
+      "name": "Baclofen",
+      "use": "Stiff muscles",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Physiotherapy and surgery to lengthen tight muscles can help with movement and prevent joints from becoming fixed in one position.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We reviewed a cohort of children with Sjögren-Larsson syndrome who were successfully managed with early physiotherapy and later soft-tissue surgery."
+        },
+        {
+          "src": "S2",
+          "quote": "They are also benefitted by early physiotherapy and surgical procedures such as tendon lengthening, adductor release and dorsal rhizotomy."
+        }
+      ],
+      "name": "Physiotherapy and surgery",
+      "use": "Movement and stiffness",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A medicine called zileuton has been tested to help with itching. It worked for some people in early tests, but a larger, more careful study did not show the same clear benefit.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment of five SLS patients with zileuton for three months resulted in favorable effects on pruritis score, general well being and background activity of electroencephalographic studies."
+        },
+        {
+          "src": "S2",
+          "quote": "However, these findings could not be replicated in a double-blind cross over study involving 10 SLS patients."
+        }
+      ],
+      "name": "Zileuton",
+      "use": "Itching",
+      "watch": "Benefits not confirmed in a larger study",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Sjögren-Larsson syndrome is passed down in an autosomal recessive way. This means both parents must carry one faulty copy of the gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with the condition often need help with daily tasks and may use a wheelchair. However, many are able to take part in social activities and report being content with their quality of life.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Despite the large disruptions of daily functioning, patients with SLS are according to their parents generally content with their quality of life and participation."
+        },
+        {
+          "src": "S2",
+          "quote": "Even though some of them eventually walk with the use of braces or canes, the majority becomes wheelchair dependent."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Early support from a speech and language therapist is recommended to help with communication.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In order to optimize the speech-language development, early intervention is recommended."
+        }
+      ],
+      "title": "Speech and language"
+    },
+    {
+      "text": "Itching is one of the most often reported problems.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Most often reported problems were itchy skin, reduced mobility, and dependency."
+        }
+      ],
+      "title": "Itching"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "What does the genetic result mean for our family?",
+        "Who will be part of our child's care team?"
+      ]
+    },
+    {
+      "when": "Managing symptoms",
+      "qs": [
+        "What is the best plan for managing the skin and itching?",
+        "How can we help with stiffness and movement?",
+        "What support is available for speech and learning?"
+      ]
+    },
+    {
+      "when": "Looking ahead",
+      "qs": [
+        "Are there any new treatments or trials we should know about?",
+        "How often should we have eye and brain checks?",
+        "What should we watch for as our child grows up?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood exactly how the disease causes all of its symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most important one being lack of definition of the single pathogenic mechanism, explaining all the symptoms of the disease."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known if fixing the skin cells could also help with the brain and nerve symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "it is not clear if the correction of skin cells can influence the neurological symptoms by lowering the systemic load of accumulated fatty aldehydes."
+        }
+      ]
+    }
+  ]
+}

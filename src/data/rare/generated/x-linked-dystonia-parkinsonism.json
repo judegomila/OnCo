@@ -1,0 +1,510 @@
+{
+  "orpha": "53351",
+  "slug": "x-linked-dystonia-parkinsonism",
+  "name": "X-linked dystonia-parkinsonism",
+  "synonyms": [
+    "DYT3",
+    "Lubag",
+    "Lubag syndrome",
+    "XDP"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:53351",
+      "url": "https://www.orpha.net/en/disease/detail/53351",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Bragg 2019: X-Linked Dystonia-Parkinsonism: recent advances",
+      "url": "https://doi.org/10.1097/wco.0000000000000708",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Abejero 2019: Long-term outcomes of pallidal deep brain stimulation in X-linked dystonia parkinsonism (XDP): Up to 84 months follow-up and review of literature",
+      "url": "https://doi.org/10.1016/j.parkreldis.2018.09.022",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Arasaratnam 2021: Neuroimaging and neuropathology studies of X-linked dystonia parkinsonism",
+      "url": "https://doi.org/10.1016/j.nbd.2020.105186",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Kawarai 2017: Clinicopathological Phenotype and Genetics of X-Linked Dystonia-Parkinsonism (XDP; DYT3; Lubag)",
+      "url": "https://doi.org/10.3390/brainsci7070072",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Chin 2023: X-linked dystonia parkinsonism: epidemiology, genetics, clinical features, diagnosis, and treatment",
+      "url": "https://doi.org/10.1007/s13760-022-02144-3",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Alonto 2024: A scoping review on the diagnosis and treatment of X-linked dystonia-parkinsonism",
+      "url": "https://doi.org/10.1016/j.parkreldis.2023.105949",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Ramos 2026: The Clinical, Genetic, Psychosocial, and Care Landscape of X-Linked Dystonia-Parkinsonism in Filipino Men: A Scoping Review",
+      "url": "https://doi.org/10.1177/15579883261467125",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Rosales 2011: The broadening application of chemodenervation in X-linked dystonia-parkinsonism (Part II): an open-label experience with botulinum toxin-A (Dysport®) injections for oromandibular, lingual, and truncal-axial dystonias",
+      "url": "https://doi.org/10.3109/00207454.2011.558260",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "X-linked dystonia-parkinsonism is a rare inherited movement disorder that mainly affects men of Filipino descent. It causes muscle stiffness and twisting movements, followed by slowness and tremor.",
+    "evidence": [
+      {
+        "src": "S8",
+        "quote": "X-linked dystonia parkinsonism (XDP) is a rare X-linked recessive degenerative movement disorder that only affects Filipino descent, predominantly males."
+      },
+      {
+        "src": "S11",
+        "quote": "The mutation causes a biphasic clinical course, beginning with focal dystonia in early to middle adulthood and progressing to generalized dystonia, as well as Parkinsonian symptoms, including bradykinesia, stiffness, and postural instability."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "X-linked dystonia-parkinsonism is a progressive neurodegenerative movement disorder that is endemic to the Philippines, particularly among men with ancestry from Panay Island. It is caused by a genetic alteration in the TAF1 gene, specifically a SINE-VNTR-Alu (SVA) retrotransposon insertion that includes a hexameric DNA repeat expansion.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "X-linked dystonia parkinsonism (XDP) is a rare X-linked recessive degenerative movement disorder that only affects Filipino descent, predominantly males. Its underlying cause is associated with the genetic alterations in the TAF1/DYT3 multiple transcription system. SINE-VNTR-Alu (SVA) retrotransposon insertion was suggested to be the responsible genetic mutation."
+        },
+        {
+          "src": "S3",
+          "quote": "XDP is associated with a SINE-VNTR-Alu (SVA)-type retrotransposon insertion within the TAF1 gene. This element includes a hexameric DNA repeat expansion, (CCCTCT)n, the length of which varies among patients and is inversely correlated to age of disease onset."
+        },
+        {
+          "src": "S6",
+          "quote": "XDP is originally endemic to the island of Panay in the Philippines."
+        }
+      ]
+    },
+    {
+      "text": "The clinical course is biphasic. It typically begins in the late 30s to early 40s with focal dystonia. This usually generalizes within a few years. Parkinsonian features become more prominent later, often between the seventh and tenth year after onset.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The onset of the disease usually occurs in the late 30s to early 40s (mean, 39.67; range, 12–64). It usually starts with focal dystonia (94.3%), although some patients first present with parkinsonism (5.7%). On average, focal dystonia becomes generalized within four years (range, 1–23 years), and most patients (84%) present with generalized dystonia within five years of disease onset."
+        },
+        {
+          "src": "S6",
+          "quote": "Dystonia is typically predominant until the seventh year of illness. Parkinsonism becomes gradually more prominent between the seventh and 10th year after onset. The mean duration from onset to predominant parkinsonism is 14 years (range, 7–25) years."
+        }
+      ]
+    },
+    {
+      "text": "Neuropathological studies show progressive neuronal loss in the striatum, specifically the caudate nucleus and putamen. Non-motor symptoms, including cognitive impairment and mood disorders, are also common.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The major neuropathology of XDP is progressive neuronal loss in the neostriatum (i.e., the caudate nucleus and putamen)."
+        },
+        {
+          "src": "S8",
+          "quote": "Nonmotor symptoms like cognitive impairment and mood disorders are also common among XDP patients."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing for the SVA insertion in the TAF1 gene is confirmatory. No existing treatment can slow disease progression, and therapeutic benefits are frequently limited or short-lived.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The detection of the SVA retrotransposon insertion within the TAF1 gene is confirmatory for XDP."
+        },
+        {
+          "src": "S11",
+          "quote": "No existing treatment can slow disease progression, and the therapeutic benefits are frequently limited or short-lived."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The onset of the disease usually occurs in the late 30s to early 40s (mean, 39.67; range, 12–64)."
+        }
+      ],
+      "value": "Late 30s to early 40s"
+    },
+    {
+      "text": "Prevalence in the Philippines",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "As of 2001, its prevalence rate for the entire Philippines was 0.31 per 100,000, although it was as high as 5.24 per 100,000 in the island of Panay."
+        }
+      ],
+      "value": "0.31 to 5.24 per 100,000"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "XDP is associated with a SINE-VNTR-Alu (SVA)-type retrotransposon insertion within the TAF1 gene."
+        }
+      ],
+      "value": "TAF1 gene mutation"
+    },
+    {
+      "text": "Primary brain area affected",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The major neuropathology of XDP is progressive neuronal loss in the neostriatum (i.e., the caudate nucleus and putamen)."
+        }
+      ],
+      "value": "Striatum"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "In cell models, a genetic change in the TAF1 gene leads to reduced expression of certain TAF1 transcripts.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In cell models, the SVA alters TAF1 splicing and reduces levels of full-length transcript."
+        }
+      ]
+    },
+    {
+      "text": "The major neuropathology of XDP is progressive loss of specific neurons in the striatum.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The major neuropathology of XDP is progressive neuronal loss in the neostriatum (i.e., the caudate nucleus and putamen)."
+        }
+      ]
+    },
+    {
+      "text": "At the early 'dystonia' stage, there is a specific loss of neurons in a part of the striatum called the striosome.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "at the “dystonia” stage (B,D), striatal pathology is characterized by a compartmental loss of medium spiny neurons (MSNs) in the dorsal striatum, where the striosome compartment is severely depleted but the matrix compartment is relatively spared."
+        }
+      ]
+    },
+    {
+      "text": "As the disease progresses to the parkinsonian phase, there is more widespread loss of neurons in the striatum.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "in the parkinsonian phase (C), there is a greater loss of MSNs in both the striosome and matrix compartments, which leads to a marked reduction in the interactions of their fibers with the globus pallidus and other extrastriatal brain regions."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms typically begin in the late 30s to early 40s, though they can start as early as the mid-teens or as late as the mid-60s.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The onset of the disease usually occurs in the late 30s to early 40s (mean, 39.67; range, 12–64)."
+        }
+      ],
+      "age": "Late 30s to early 40s",
+      "title": "Onset"
+    },
+    {
+      "text": "The initial focal dystonia usually spreads to become generalized within four to five years of onset.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "On average, focal dystonia becomes generalized within four years (range, 1–23 years), and most patients (84%) present with generalized dystonia within five years of disease onset."
+        }
+      ],
+      "age": "Within 4-5 years of onset",
+      "title": "Generalization"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain, specifically the striatum (caudate and putamen), shows progressive neuronal loss, which is the major neuropathology of the disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The major neuropathology of XDP is progressive neuronal loss in the neostriatum (i.e., the caudate nucleus and putamen)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Striatum"
+    },
+    {
+      "text": "Muscles throughout the body can be affected by generalized dystonia, including the jaw, neck, limbs, and trunk.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Generalized dystonia affects the craniofacial and cervical segments, the upper and lower limbs, and the trunk."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Dystonia"
+    },
+    {
+      "text": "The mouth and throat can be affected, leading to problems with swallowing.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Impaired oropharyngeal swallow response: Occasional (29-5%)."
+        }
+      ],
+      "part": "Mouth and throat",
+      "name": "Swallowing"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors diagnose XDP from the person’s history and a physical exam. A genetic test for the SVA insertion in the TAF1 gene confirms the diagnosis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "XDP diagnosis relies on clinical history and physical examination."
+        },
+        {
+          "src": "S9",
+          "quote": "The detection of the SVA retrotransposon insertion within the TAF1 gene is confirmatory for XDP."
+        }
+      ]
+    },
+    {
+      "text": "Neuroimaging, such as MRI, can support the diagnosis. However, these changes can be normal in the early stages of the disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A review of magnetic resonance imaging films from 46 patients with XDP by Pasco et al. indicated six of the patients had normal findings, while 40 had abnormal findings. All six films without abnormal findings were imaged during the early dystonic phase."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be delayed, often by one to two years, due to geographic and socioeconomic constraints.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Most individuals exhibiting symptoms must wait one to two years before receiving a definitive diagnosis. This delay frequently arises from geographic and socioeconomic constraints."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "XDP shares features of Parkinson's disease symptomatology.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Thus, XDP shares features of Parkinson's disease symptomatology, in addition to the genetic predisposition and presence of striatal atrophy resembling Huntington's disease."
+        }
+      ],
+      "name": "Parkinson's disease"
+    },
+    {
+      "text": "The combination of dystonia and parkinsonism is a striking clinical feature of XDP.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The striking clinical feature in patients with XDP is the contradictory biphasic movement disorder manifestation, namely dystonia and parkinsonism."
+        }
+      ],
+      "name": "XDP"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Bilateral pallidal deep brain stimulation (DBS) is a surgical treatment that has been shown to provide significant and sustained improvement in dystonia symptoms. Its effect on parkinsonism is more variable.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Bilateral pallidal DBS should be considered as a treatment option for XDP. It is effective in the first 12 months in controlling dystonia with variable response in controlling parkinsonism."
+        },
+        {
+          "src": "S9",
+          "quote": "Pallidal deep brain stimulation (DBS) has been shown to provide significant improvement in the dystonia and quality of life of patients with XDP for a longer time."
+        }
+      ],
+      "name": "Pallidal deep brain stimulation (DBS)",
+      "use": "To treat severe dystonia and parkinsonism",
+      "watch": "The effect on parkinsonism is variable and may not be as strong as on dystonia.",
+      "standing": "In use"
+    },
+    {
+      "text": "Oral medications such as levodopa, dopamine agonists, anticholinergics, and benzodiazepines have been tried but generally provide only limited or no benefit.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Oral medications such as benzodiazepines, anticholinergic agents, antipsychotic agents, and anti-parkinsonian medications have failed to show convincing benefit."
+        },
+        {
+          "src": "S9",
+          "quote": "No effective oral medications are available for the management of XDP."
+        }
+      ],
+      "name": "Oral medications",
+      "use": "To manage symptoms of dystonia and parkinsonism",
+      "watch": "They are generally not effective or provide only marginal, short-lived relief.",
+      "standing": "In use"
+    },
+    {
+      "text": "Injections of botulinum toxin type A (BoNT-A) have been used to treat jaw, tongue, and trunk dystonia in XDP. In one study, 109 dystonias were treated. The median effect lasted 16 weeks for jaw dystonia, 12 weeks for tongue dystonia, and 11 weeks for trunk dystonia. The most common side effects were dry mouth and difficulty swallowing.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "BoNT-A (Dysport®) was injected in a total 109 dystonias of XDP. Our cohort included: 50 cases in the oromandibular area (jaw opening: 32 cases, jaw closing: 12 cases, and jaw deviation: 6 cases); 35 cases in the lingual area (tongue protrusion: 27 cases and tongue curling: 8 cases); and, 24 cases in the truncal-axial area (flexor: 12 cases, extensor: 7 cases, and lateral-extensor: 5 cases)."
+        },
+        {
+          "src": "S12",
+          "quote": "The median duration of BoNT-A effect was 16 weeks for oromandibular, 12 weeks for lingual, and 11 weeks for truncal-axial dystonias."
+        },
+        {
+          "src": "S12",
+          "quote": "The most frequent adverse events were mouth dryness and dysphagia."
+        }
+      ],
+      "name": "Botulinum toxin",
+      "use": "For jaw, tongue, and trunk dystonia",
+      "watch": "Mouth dryness and difficulty swallowing",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is associated with a founder effect, meaning the genetic mutation likely originated from a single ancestor on Panay Island in the Philippines.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Clinical and geographical analyses suggest that the disease-causing genetic defect is derived from a founder born in Panay Island in the Philippines, in whom a single de novo genetic defect occurred."
+        }
+      ],
+      "q": "Why is it more common in some families?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The progressive nature of the disease can lead to significant disability in daily activities, affecting a person's ability to work, perform household tasks, and maintain independence.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The functional impairment caused by severe dystonia or end-stage parkinsonism usually induces severe disability in activities of daily living (ADL)."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Mental health is a significant concern. 14.3% of patients have major depression and 35.7% have anxiety disorders. Qualitative analysis revealed stigma and identity loss.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Notably, 14.3% of patients with XDP have major depression, according to the Diagnostic and Statistical Manual-IV (DSM-IV) criteria. In addition, 35.7% of patients with XDP have anxiety disorders"
+        },
+        {
+          "src": "S11",
+          "quote": "Qualitative analysis revealed stigma and identity loss, caregiver burden, financial hardship, and coping and resilience."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Caregivers of people with XDP experience emotional exhaustion, financial strain, and social isolation.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Caregivers experience emotional exhaustion, financial strain, and social isolation."
+        }
+      ],
+      "title": "Caregivers"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the most effective treatment?",
+      "a": {
+        "text": "Pallidal deep brain stimulation (DBS) is considered the best current option.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "As of now, pallidal DBS is deemed to be the best option."
+          }
+        ]
+      },
+      "b": {
+        "text": "Deep brain stimulation (DBS) can help, but it does not help everyone. Results depend on how far the disease has gone and where the electrodes are put. No treatment can slow the disease itself.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "Deep brain stimulation (DBS), particularly targeting the globus pallidus internus (GPi), has demonstrated long-term benefits in motor function and quality of life for some patients, although outcomes vary depending on the disease stage and electrode placement. No existing treatment can slow disease progression, and the therapeutic benefits are frequently limited or short-lived."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the chance that other family members, including female relatives, might be affected or be carriers?",
+        "What are the expected next steps in my treatment plan?",
+        "How often should I have follow-up appointments and what tests will be done?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the potential side effects of the proposed treatment, and how can they be managed?",
+        "How will we know if the treatment is working, and what are the signs of improvement?",
+        "What should I do if I experience a sudden worsening of my symptoms?"
+      ]
+    },
+    {
+      "when": "For long-term planning",
+      "qs": [
+        "What kind of support is available for my mental health and for my family?",
+        "Are there any clinical trials or new treatments that I might be eligible for?",
+        "How can I best prepare for the changes that the disease may bring to my daily life and work?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact variant within the TAF1 gene that causes the disease has not been definitively identified.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Although the exact disease-causing genetic variant remains to be elucidated, decreased expression levels of specific TAF1 transcripts have been demonstrated in postmortem brain, blood, and fibroblasts obtained from patients with XDP."
+        }
+      ]
+    },
+    {
+      "text": "The precise molecular and cellular mechanisms by which the TAF1 gene defect leads to the selective loss of neurons in the striatum are not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A further study on the specific link between the DYT3-specific impairment of the TAF1 gene and striatal cell vulnerability would be required to determine the precise pathomechanism by which progressive neurodegeneration occurs selectively in the neostriatum at maturity in XDP."
+        }
+      ]
+    },
+    {
+      "text": "More studies are needed to understand the specific damage and signs of illness in the brains of people with XDP.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, further research is required to reveal the detailed pathology and indicators of disease in the XDP brain."
+        }
+      ]
+    }
+  ]
+}

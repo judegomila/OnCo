@@ -1,0 +1,948 @@
+{
+  "orpha": "238624",
+  "slug": "idiopathic-intracranial-hypertension",
+  "name": "Idiopathic intracranial hypertension",
+  "synonyms": [
+    "Benign intracranial hypertension",
+    "IIH",
+    "Pseudotumor cerebri"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:238624",
+      "url": "https://www.orpha.net/en/disease/detail/238624",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Markey 2016: Understanding idiopathic intracranial hypertension: mechanisms, management, and future directions",
+      "url": "https://doi.org/10.1016/s1474-4422(15)00298-7",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Mollan 2016: Evolving evidence in adult idiopathic intracranial hypertension: pathophysiology and management",
+      "url": "https://doi.org/10.1136/jnnp-2015-311302",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Biousse 2012: Update on the pathophysiology and management of idiopathic intracranial hypertension",
+      "url": "https://doi.org/10.1136/jnnp-2011-302029",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Corbett 1989: The rational management of idiopathic intracranial hypertension",
+      "url": "https://doi.org/10.1001/archneur.1989.00520460025008",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Nicholson 2019: Venous sinus stenting for idiopathic intracranial hypertension: a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1136/neurintsurg-2018-014172",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Hornby 2018: Metabolic Concepts in Idiopathic Intracranial Hypertension and Their Potential for Therapeutic Intervention",
+      "url": "https://doi.org/10.1097/wno.0000000000000684",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "NORDIC 2014: Effect of acetazolamide on visual function in patients with idiopathic intracranial hypertension and mild visual loss: the idiopathic intracranial hypertension treatment trial",
+      "url": "https://doi.org/10.1001/jama.2014.3312",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Wall 2014: The idiopathic intracranial hypertension treatment trial: clinical profile at baseline",
+      "url": "https://doi.org/10.1001/jamaneurol.2014.133",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Sinclair 2010: Low energy diet and intracranial pressure in women with idiopathic intracranial hypertension: prospective cohort study",
+      "url": "https://doi.org/10.1136/bmj.c2701",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Celebisoy 2007: Treatment of idiopathic intracranial hypertension: topiramate vs acetazolamide, an open-label study",
+      "url": "https://doi.org/10.1111/j.1600-0404.2007.00905.x",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Mitchell 2023: The effect of GLP-1RA exenatide on idiopathic intracranial hypertension: a randomized clinical trial",
+      "url": "https://doi.org/10.1093/brain/awad003",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Mulla 2015: Headache determines quality of life in idiopathic intracranial hypertension",
+      "url": "https://doi.org/10.1186/s10194-015-0521-9",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "NCT07946315: Tirzepatide for the REduction of AceTazolamide in Idiopathic Intracranial Hypertension",
+      "url": "https://clinicaltrials.gov/study/NCT07946315",
+      "kind": "trial"
+    },
+    "S38": {
+      "label": "NCT07985835: Genetic Determinants of Idiopathic Intracranial Hypertension",
+      "url": "https://clinicaltrials.gov/study/NCT07985835",
+      "kind": "trial"
+    },
+    "S44": {
+      "label": "NCT07191873: Tirzepatide in Idiopathic Intracranial Hypertension Trial",
+      "url": "https://clinicaltrials.gov/study/NCT07191873",
+      "kind": "trial"
+    },
+    "S45": {
+      "label": "NCT07995494: MRI-RI and MR Scoring in the Diagnosis of Idiopathic Intracranial Hypertension",
+      "url": "https://clinicaltrials.gov/study/NCT07995494",
+      "kind": "trial"
+    },
+    "S50": {
+      "label": "NCT07645833: Eptinezumab for Chronic Headache in Idiopathic Intracranial Hypertension",
+      "url": "https://clinicaltrials.gov/study/NCT07645833",
+      "kind": "trial"
+    },
+    "S51": {
+      "label": "FDA label: LIDO-MP40",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2f9abc9-0d6b-45be-a7be-6c4244657f00",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Idiopathic intracranial hypertension is a rare condition where pressure inside the skull is too high. It mostly affects young women who are overweight. It can cause serious problems, such as lasting sight loss and very bad headaches.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Idiopathic intracranial hypertension is a disorder characterised by raised intracranial pressure that predominantly affects young, obese women."
+      },
+      {
+        "src": "S4",
+        "quote": "IIH is a rare disorder, while obesity is common."
+      },
+      {
+        "src": "S4",
+        "quote": "IIH causes significant morbidity, including permanent visual loss in up to 25% of cases with reports of 1–2% of new cases being registered blind per year and disabling headache in the majority."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Idiopathic intracranial hypertension (IIH) is a rare disorder characterised by raised intracranial pressure of unknown cause, after all other causes have been excluded. It predominantly affects women of reproductive age who are overweight or obese, with peak presentation between ages 20 and 40. The incidence is rising in line with the global increase in obesity.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Idiopathic intracranial hypertension (IIH) is characterised by raised intracranial pressure (ICP) of unknown cause, when all other causes of raised ICP have been excluded."
+        },
+        {
+          "src": "S4",
+          "quote": "With peak presentation being between ages 20 and 40 years; an overwhelming female predominance and a strong association with obesity; IIH, is well known as a disorder that affects overweight women of reproductive age."
+        },
+        {
+          "src": "S4",
+          "quote": "There are a number of indicators that incidence and prevalence of IIH are rising, likely related to increasing prevalence of obesity worldwide"
+        },
+        {
+          "src": "S4",
+          "quote": "IIH is a rare disorder, while obesity is common."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis requires a combination of clinical features, neuroimaging to exclude other causes, and a lumbar puncture to measure the opening pressure of the cerebrospinal fluid. The most recent diagnostic criteria (Friedman et al) require papilloedema, a normal neurological examination except for sixth cranial nerve abnormalities, normal neuroimaging, normal CSF composition, and an elevated lumbar puncture opening pressure of 25 cm CSF or greater in adults.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most recent proposal by Friedman et al reflects the more accepted LP opening pressures (OP) of 25 cm CSF or greater in normal weighted adults and 28 cm CSF or greater in children."
+        },
+        {
+          "src": "S4",
+          "quote": "Diagnosis of IIH is definite if the patient fulfils A–E Papilloedema. Normal neurological examination except for sixth cranial nerve abnormalities. Neuroimaging: Normal brain parenchyma without evidence of hydrocephalus, mass or structural lesion, and no abnormal meningeal enhancement on MRI, with and without gadolinium, for typical patients (female and obese), and MRI, with and without gadolinium, and magnetic resonance venography for others; if MRI is unavailable or contraindicated, contrast-enhanced CT may be used. Normal CSF composition. Elevated lumbar puncture opening pressure (≥250 mm CSF in adults) in a properly performed lumbar puncture."
+        }
+      ]
+    },
+    {
+      "text": "Treatment aims to protect vision and reduce headache. Weight loss is an effective disease-modifying treatment, with a 6% reduction in body weight associated with improved visual function. Acetazolamide is the main drug treatment and has been shown in a randomised controlled trial to provide a modest improvement in visual field function. For medically refractory cases, surgical options include optic nerve sheath fenestration, CSF diversion, and venous sinus stenting.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Investigators of the Idiopathic Intracranial Hypertension Treatment Trial (IIHTT) reported beneficial effects of acetazolamide in patients with mild visual loss. Studies have also established weight loss as an effective disease-modifying treatment"
+        },
+        {
+          "src": "S4",
+          "quote": "On the basis of small studies showed that reduction of body weight by 6% was associated with improved visual function and papilledema grade in IIH"
+        },
+        {
+          "src": "S4",
+          "quote": "The IIHTT provides class 1 evidence that acetazolamide use provides a modest improvement in visual field function in patients with IIH with mild loss."
+        },
+        {
+          "src": "S4",
+          "quote": "If medical therapy fails, is not tolerated, or there is fulminant IIH, more aggressive measures should be considered. Management options include serial LP; optic nerve sheath fenestration (ONSF); neurosurgery employing shunts and stenting of the transverse venous sinuses."
+        },
+        {
+          "src": "S4",
+          "quote": "Acetazolamide is currently considered the mainstay of pharmacological management in IIH."
+        },
+        {
+          "src": "S17",
+          "quote": "Design, setting, and participants Multicenter, randomized, double-masked, placebo-controlled study of acetazolamide in 165 participants with IIH and mild visual loss who received a low-sodium weight-reduction diet."
+        }
+      ]
+    },
+    {
+      "text": "The pathophysiology of IIH is incompletely understood. Proposed mechanisms include altered cerebrospinal fluid dynamics, the role of obesity as an endocrine organ, and anatomical abnormalities of the cerebral venous sinus system. Most patients with IIH have stenosis of the transverse sinuses, which may be a result of raised pressure externally deforming the sinuses rather than a primary cause.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The underlying pathogenesis of IIH is uncertain. Raised ICP is a uniform characteristic, but the mechanism by which ICP is elevated in IIH is not clear."
+        },
+        {
+          "src": "S4",
+          "quote": "Improvements in brain venography imaging reveal that most patients with IIH have anatomical abnormalities of the cerebral venous sinus system. These include stenosis of the dominant or both transverse sinuses."
+        },
+        {
+          "src": "S4",
+          "quote": "Reducing ICP has led to resolution of stenosis in some patients, suggesting that the stenoses are a result of raised ICP externally deforming the venous sinuses, and not a primarily cause."
+        },
+        {
+          "src": "S4",
+          "quote": "IIH likely represents a disorder of CSF regulation, potentially through CSF hypersecretion or reduced drainage."
+        },
+        {
+          "src": "S12",
+          "quote": "The role of fat distribution in IIH is questioned, and the concept of adipose tissue functioning as an endocrine organ driving IIH is discussed."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Who is most affected",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "With peak presentation being between ages 20 and 40 years; an overwhelming female predominance and a strong association with obesity; IIH, is well known as a disorder that affects overweight women of reproductive age."
+        }
+      ],
+      "value": "Women aged 20-40"
+    },
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 per 10,000 in Europe"
+    },
+    {
+      "text": "Main risk to vision",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "IIH causes significant morbidity, including permanent visual loss in up to 25% of cases with reports of 1–2% of new cases being registered blind per year and disabling headache in the majority."
+        }
+      ],
+      "value": "Up to 25% permanent visual loss"
+    },
+    {
+      "text": "Most common symptom",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Headache is the most common presenting symptom of IIH, which can be highly heterogeneous, often described as daily, bilateral, frontal or retroocular."
+        }
+      ],
+      "value": "Headache"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "We do not know the exact cause of IIH. It is thought to be a problem with how the fluid around the brain is made or drained. This can build up pressure inside the skull.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "IIH likely represents a disorder of CSF regulation, potentially through CSF hypersecretion or reduced drainage."
+        }
+      ]
+    },
+    {
+      "text": "Headache is the most common presenting symptom of IIH, often described as daily. Other symptoms include pulsatile tinnitus and double vision.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Headache is the most common presenting symptom of IIH, which can be highly heterogeneous, often described as daily, bilateral, frontal or retroocular."
+        },
+        {
+          "src": "S4",
+          "quote": "Pulsatile tinnitus is common and may be unilateral or bilateral."
+        },
+        {
+          "src": "S4",
+          "quote": "Diplopia occurs in one-third to two-thirds of patients with IIH at presentation."
+        }
+      ]
+    },
+    {
+      "text": "Being overweight is a strong risk factor for IIH. Gaining weight is linked to a higher chance of getting the condition and to it coming back.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Obesity is a consistent risk factor for the development of IIH. Correlations between body mass index (BMI) and risk of IIH have been demonstrated, as have associations between increase in weight and disease recurrence."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "IIH most often starts in young adults, with the peak age between 20 and 40. It is far more common in women than in men.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "With peak presentation being between ages 20 and 40 years; an overwhelming female predominance and a strong association with obesity; IIH, is well known as a disorder that affects overweight women of reproductive age."
+        }
+      ],
+      "age": "20-40 years",
+      "title": "Peak age of onset"
+    },
+    {
+      "text": "Children can also get IIH. In children, the cause and course of the illness may be different from in adults. For children, the pressure measured during a lumbar puncture must be 28 cm of fluid or higher to meet the criteria.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Both adults and children can be affected by IIH, however, paediatric IIH may have different pathogenesis and clinical course and is not discussed in this article."
+        },
+        {
+          "src": "S4",
+          "quote": "The most recent proposal by Friedman et al reflects the more accepted LP opening pressures (OP) of 25 cm CSF or greater in normal weighted adults and 28 cm CSF or greater in children."
+        }
+      ],
+      "age": "Children",
+      "title": "Children"
+    }
+  ],
+  "body": [
+    {
+      "text": "People with IIH often have daily headaches, which can be bilateral, frontal, or behind the eyes. Other associated symptoms include nausea, vomiting, and changes in mood or concentration.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Headache is the most common presenting symptom of IIH, which can be highly heterogeneous, often described as daily, bilateral, frontal or retroocular."
+        },
+        {
+          "src": "S4",
+          "quote": "Other associated symptoms include mood disturbance and impairments in memory and concentration."
+        },
+        {
+          "src": "S1",
+          "quote": "Vomiting: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nausea: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and skull",
+      "name": "Head and brain"
+    },
+    {
+      "text": "People with IIH can have papilloedema (swelling of the optic nerve), which is frequent. This can be associated with blurred vision, transient visual obscurations (brief greying out of vision), and permanent visual field loss. Double vision can occur due to weakness of the sixth cranial nerve.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Visual loss is the major morbidity in IIH."
+        },
+        {
+          "src": "S4",
+          "quote": "Transient visual obscurations (TVO) are characterised by transient visual loss or greying out of the vision, and are usually related to postural changes or straining."
+        },
+        {
+          "src": "S4",
+          "quote": "Diplopia occurs in one-third to two-thirds of patients with IIH at presentation. It tends to be binocular and horizontal, as a consequence of abducens nerve palsy, and can resolve with normalisation of ICP."
+        },
+        {
+          "src": "S1",
+          "quote": "Papilledema: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Blurred vision: Occasional (29-5%)."
+        },
+        {
+          "src": "S4",
+          "quote": "IIH causes significant morbidity, including permanent visual loss in up to 25% of cases with reports of 1–2% of new cases being registered blind per year and disabling headache in the majority."
+        }
+      ],
+      "part": "Eyes and vision",
+      "name": "Eyes"
+    },
+    {
+      "text": "Pulsatile tinnitus, a sound in the ears that is in time with the heartbeat, is a common symptom. It can be in one or both ears.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pulsatile tinnitus is common and may be unilateral or bilateral."
+        },
+        {
+          "src": "S18",
+          "quote": "pulse synchronous tinnitus in 52%"
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "The back and neck: Back pain, neck pain, and pain radiating down the arms or legs can occur.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Back pain, neck pain and radicular pain frequently occur."
+        }
+      ],
+      "part": "Back and neck",
+      "name": "Back and neck"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular eye examinations are essential to monitor for changes in vision and the optic nerves. This includes visual fields, fundus photographs, intraocular pressure measurement, and visual acuity at each follow-up visit.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Careful vision monitoring is essential and should be done in collaboration with an ophthalmologist. Visual fields, fundus photographs, intraocular pressure measurement, and visual acuity should be performed at each follow-up visit."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Vision monitoring",
+      "who": "All people with IIH",
+      "start": "",
+      "repeat": "At each follow-up visit"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors diagnose IIH by looking at the patient’s signs, brain scans, and a lumbar puncture. The latest criteria from Friedman and others require swollen optic nerves, a normal neurological exam except for sixth nerve problems, normal brain scans, normal fluid composition, and a high opening pressure of 25 cm of fluid or more in adults.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnosis of IIH is definite if the patient fulfils A–E Papilloedema. Normal neurological examination except for sixth cranial nerve abnormalities. Neuroimaging: Normal brain parenchyma without evidence of hydrocephalus, mass or structural lesion, and no abnormal meningeal enhancement on MRI, with and without gadolinium, for typical patients (female and obese), and MRI, with and without gadolinium, and magnetic resonance venography for others; if MRI is unavailable or contraindicated, contrast-enhanced CT may be used. Normal CSF composition. Elevated lumbar puncture opening pressure (≥250 mm CSF in adults) in a properly performed lumbar puncture."
+        },
+        {
+          "src": "S45",
+          "quote": "Diagnosis currently rests on the Revised Friedman criteria, which require papilledema, a normal neurological examination apart from cranial-nerve abnormalities, neuroimaging without a secondary cause, normal CSF composition and a lumbar opening pressure (OP) of at least 25 cmH2O in adults."
+        }
+      ]
+    },
+    {
+      "text": "Neuroimaging (MRI or CT) is essential to exclude other causes of raised intracranial pressure, such as a brain tumour, hydrocephalus, or cerebral venous sinus thrombosis. MRI with contrast and venography is the preferred imaging method.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Brain imaging has a central role in excluding space-occupying lesions, obstructive hydrocephalus and cerebral venous sinus thrombosis once papilloedema has been diagnosed."
+        },
+        {
+          "src": "S4",
+          "quote": "Ideally, MRI head and orbits with intravenous contrast and MR or CT venography should be performed."
+        }
+      ]
+    },
+    {
+      "text": "A lumbar puncture is needed to measure the fluid pressure and to rule out other causes. The patient lies on their side, and the fluid is sent for tests.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Following brain imaging, LP is mandatory to record the CSF opening pressure and exclude a secondary cause. It is performed with the patient relaxed in the lateral decubitus position."
+        },
+        {
+          "src": "S4",
+          "quote": "CSF from the diagnostic LP is sent for microscopy, measurement of protein, glucose and, if indicated, cytology, culture and assessment of xanthochromia."
+        }
+      ]
+    },
+    {
+      "text": "IIH can be missed if the optic nerves are not swollen. In these cases, a diagnosis can be suggested if brain scans show at least three signs of high pressure, such as an empty sella, flattening of the back of the eye, or narrowing of the transverse sinuses.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In the absence of papilloedema or sixth nerve palsy, a diagnosis of IIH can be suggested but not made if B–E are satisfied, and in addition at least 3 of the following are present on neuroimaging: Empty sella. Flattening of the posterior aspect of the globe. Distension of the perioptic subarachnoid space with or without a tortuous optic nerve. Transverse venous sinus stenosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "IIH can be confused with other causes of high pressure in the skull, such as a brain tumour, hydrocephalus, or a blood clot in the brain veins. Brain scans are essential to rule these out.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Brain imaging has a central role in excluding space-occupying lesions, obstructive hydrocephalus and cerebral venous sinus thrombosis once papilloedema has been diagnosed."
+        }
+      ],
+      "name": "Other causes of raised intracranial pressure"
+    },
+    {
+      "text": "IIH can be mistaken for migraine, as the headaches can look similar. However, swollen optic nerves and high fluid pressure on a lumbar puncture help to tell IIH apart.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Features consistent with migraine, including unilateral throbbing, with nausea and photophobia are also reported."
+        },
+        {
+          "src": "S4",
+          "quote": "Diagnosis of IIH is definite if the patient fulfils A–E Papilloedema. Normal neurological examination except for sixth cranial nerve abnormalities. Neuroimaging: Normal brain parenchyma without evidence of hydrocephalus, mass or structural lesion, and no abnormal meningeal enhancement on MRI, with and without gadolinium, for typical patients (female and obese), and MRI, with and without gadolinium, and magnetic resonance venography for others; if MRI is unavailable or contraindicated, contrast-enhanced CT may be used. Normal CSF composition. Elevated lumbar puncture opening pressure (≥250 mm CSF in adults) in a properly performed lumbar puncture."
+        }
+      ],
+      "name": "Migraine"
+    },
+    {
+      "text": "Pseudopapilloedema can be mistaken for early papilloedema. Ocular ultrasound or CT imaging can help to distinguish between the two, as optic nerve head drusen (calcifications) are readily seen on CT.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pseudopapilloedema must be distinguished from early papilloedema. Ocular ultrasound may be useful in differentiating optic nerve oedema from drusen and measuring fluid in the optic nerve sheath."
+        },
+        {
+          "src": "S4",
+          "quote": "Additionally, the calcification in optic nerve head drusen are readily seen on CT imaging, therefore, revisiting imaging performed may be useful."
+        }
+      ],
+      "name": "Pseudopapilloedema"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Acetazolamide is a medicine that reduces how much fluid is made around the brain. It is the main drug treatment for IIH. In a randomised trial (IIHTT), it gave a small improvement in vision compared to a dummy pill, but both groups improved. Common side effects are tiredness, nausea, diarrhoea, vomiting, and tingling.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Acetazolamide is currently considered the mainstay of pharmacological management in IIH. It is a potent enzyme inhibitor of carbonic anhydrase, and it impedes the activity at the choroid plexus reducing CSF secretion."
+        },
+        {
+          "src": "S4",
+          "quote": "The IIHTT provides class 1 evidence that acetazolamide use provides a modest improvement in visual field function in patients with IIH with mild loss."
+        },
+        {
+          "src": "S4",
+          "quote": "Indeed, in the IIHTT, adverse effects of fatigue, nausea, diarrhoea, vomiting and paraesthesia were significantly higher in the acetazolamide group."
+        },
+        {
+          "src": "S17",
+          "quote": "Design, setting, and participants Multicenter, randomized, double-masked, placebo-controlled study of acetazolamide in 165 participants with IIH and mild visual loss who received a low-sodium weight-reduction diet."
+        },
+        {
+          "src": "S17",
+          "quote": "The mean improvement in PMD was greater with acetazolamide (1.43 dB, from -3.53 dB at baseline to -2.10 dB at month 6; n = 86) than with placebo (0.71 dB, from -3.53 dB to -2.82 dB; n = 79); the difference was 0.71 dB (95% CI, 0 to 1.43 dB; P = .050)."
+        }
+      ],
+      "name": "Acetazolamide",
+      "use": "To reduce cerebrospinal fluid production and lower intracranial pressure",
+      "watch": "Fatigue, nausea, diarrhoea, vomiting, and tingling",
+      "standing": "In use"
+    },
+    {
+      "text": "Losing weight is an effective treatment that can change the course of IIH. A 6% drop in body weight has been linked to better vision and less swelling of the optic nerves. A low-calorie diet can significantly lower pressure, headache scores, and optic nerve swelling. However, keeping the weight off long-term is hard, and gaining it back can bring symptoms back.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Studies have also established weight loss as an effective disease-modifying treatment"
+        },
+        {
+          "src": "S4",
+          "quote": "On the basis of small studies showed that reduction of body weight by 6% was associated with improved visual function and papilledema grade in IIH"
+        },
+        {
+          "src": "S4",
+          "quote": "Internal comparators prediet and postdiet within the same patient demonstrated significantly reduced ICP measurements (−8 cm CSF, p<0.001), headache scores and papilloedema."
+        },
+        {
+          "src": "S4",
+          "quote": "Long-term maintenance of weight loss is notoriously difficult and is typically as little as 2–4 kg at 2 years, irrespective of the dietary regime followed."
+        },
+        {
+          "src": "S19",
+          "quote": "Women with idiopathic intracranial hypertension who followed a low energy diet for three months had significantly reduced intracranial pressure compared with pressure measured in the three months before the diet, as well as improved symptoms and reduced papilloedema."
+        },
+        {
+          "src": "S4",
+          "quote": "In keeping with this, patients in the Birmingham weight loss study were noted to regain weight in the year following discontinuation in the study and, consequently, their symptoms and signs of IIH relapsed, a documented phenomenon in IIH."
+        }
+      ],
+      "name": "Weight loss",
+      "use": "To lower intracranial pressure and improve symptoms",
+      "watch": "Long-term maintenance is difficult, and weight regain can lead to relapse",
+      "standing": "In use"
+    },
+    {
+      "text": "Topiramate is a medicine that can be used to treat IIH. It has been shown to improve vision and can cause weight loss. However, it can affect thinking and is not recommended for people with a history of severe depression. It may also help people with IIH who also have migraine-like headaches.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Topiramate use was first reported in a prospective open label study of 40 patients using both topiramate (daily dose range 100–150 mg) and acetazolamide daily (dose range 1000–1500 mg); however, no placebo group was included."
+        },
+        {
+          "src": "S4",
+          "quote": "A statistically significant improvement in visual field was detected with both drugs, with no statistically significant difference found when compared with each other."
+        },
+        {
+          "src": "S4",
+          "quote": "The side effect profile is similar to acetazolamide, however, adverse cognitive effects can occur, and the drug is not recommended for use in patients with a history of severe depression."
+        },
+        {
+          "src": "S20",
+          "quote": "Prominent weight loss was recorded in the topiramate group."
+        },
+        {
+          "src": "S4",
+          "quote": "Additionally, as topiramate is a first-line agent for migraine prevention (National Institute for Clinical Excellence Guideline CG150) it may have additional benefit for those patients with IIH with coexisting migraine-like headaches (68% at diagnosis)."
+        }
+      ],
+      "name": "Topiramate",
+      "use": "To treat IIH and may help with migraine-like headaches",
+      "watch": "Cognitive side effects; not recommended for people with a history of severe depression",
+      "standing": "In use"
+    },
+    {
+      "text": "Optic nerve sheath fenestration is a surgical procedure that relieves raised pressure around the optic nerves by making a small cut in the membrane surrounding the nerve. It is considered a preferred option for people with visual symptoms, particularly if there is vision loss in one eye. In a meta-analysis of 712 patients, 59% had an improvement in vision, 44% had resolution of headache, and 80% had a reduction in papilloedema. Complications can include double vision and, rarely, permanent vision loss.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "ONSF aims to relieve raised CSF pressure in the subarachnoid space surrounding the optic nerves by incision of the meninges enclosing the optic nerve. It is regarded by some as the preferred option for patients with visual symptoms, particularly if there is unilateral visual compromise."
+        },
+        {
+          "src": "S4",
+          "quote": "A recent meta analysis included 712 patients who underwent ONSF: 59% had an improvement in vision, 44% resolution of headache, and 80% reduction in papilloedema."
+        },
+        {
+          "src": "S4",
+          "quote": "Complications included diplopia and pupil abnormalities with permanent visual loss reported in 1–2% secondary to retinal vascular occlusion or traumatic optic neuropathy."
+        }
+      ],
+      "name": "Optic nerve sheath fenestration",
+      "use": "To relieve pressure around the optic nerves and protect vision",
+      "watch": "Double vision and, rarely, permanent vision loss",
+      "standing": "In use"
+    },
+    {
+      "text": "CSF diversion surgery (shunting) involves placing a tube to drain extra fluid from the spine to another part of the body, such as the abdomen. It is used when drugs fail or in severe cases. Complications can include infection, blockage, and the need for more surgery, which has been reported in up to 51% of patients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In LPS, a catheter inserted into the subarachnoid space at the level of the lumbar spine is then tunnelled under the skin, continuing around the oblique muscles and into the peritoneal cavity where the drained CSF is absorbed."
+        },
+        {
+          "src": "S4",
+          "quote": "Complications of CSF diversion surgery include shunt infection, shunt obstruction, intra-abdominal pain and CSF leak."
+        },
+        {
+          "src": "S4",
+          "quote": "Shunt revisions have been reported in 51% of patients and multiple revisions required in 30%."
+        },
+        {
+          "src": "S4",
+          "quote": "If medical therapy fails, is not tolerated, or there is fulminant IIH, more aggressive measures should be considered. Management options include serial LP; optic nerve sheath fenestration (ONSF); neurosurgery employing shunts and stenting of the transverse venous sinuses."
+        }
+      ],
+      "name": "CSF diversion surgery (shunting)",
+      "use": "To drain excess cerebrospinal fluid and lower intracranial pressure",
+      "watch": "Shunt infection, blockage, and the need for revision surgery",
+      "standing": "In use"
+    },
+    {
+      "text": "Venous sinus stenting is a procedure where a small metal mesh tube (stent) is placed in a narrowed vein in the brain to improve blood flow and lower intracranial pressure. It is used in people with IIH who have not responded to medical treatment and who have a narrowing of the transverse sinuses. In a systematic review of 474 patients, 93.7% had an improvement in papilloedema, 79.6% had an improvement or resolution of headache, and 90.3% had resolution of pulsatile tinnitus. The rate of major complications was 1.9%.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In a total of 474 patients. 418 were female (88%). The mean age of the patients was 35, while the mean body mass index (BMI) was 35 kg/m 2 . Median follow-up was 18 months. The overall rate of improvement in papilloedema was 93.7% (95% CI 90.5% to 96.9%), while the overall rate of improvement or resolution of headache was 79.6% (95% CI 73.3% to 85.9%)."
+        },
+        {
+          "src": "S10",
+          "quote": "Pulsatile tinnitus resolved in 90.3% (95% CI 83.8% to 96.70%), while the overall rate of recurrence of IIH symptoms after stenting was 9.8% (95% CI 6.7% to 13%). The rate of major complications was 1.9% (95% CI 0.07% to 3.1%)."
+        },
+        {
+          "src": "S10",
+          "quote": "Venous sinus stenting in patients with IIH who are refractory to medical therapy appears to have an excellent safety profile and is associated with significant improvements in headaches, pulsatile tinnitus, and papilledema."
+        },
+        {
+          "src": "S4",
+          "quote": "Improvements in brain venography imaging reveal that most patients with IIH have anatomical abnormalities of the cerebral venous sinus system. These include stenosis of the dominant or both transverse sinuses."
+        }
+      ],
+      "name": "Venous sinus stenting",
+      "use": "To improve blood flow in narrowed veins and lower intracranial pressure in people who have not responded to medical treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Lumbar puncture (spinal tap) can be used as a temporary measure to lower intracranial pressure while waiting for surgery or in pregnant women who wish to avoid medication. A single lumbar puncture may be all that is needed to put IIH into remission in some cases. However, the relief is usually temporary, as the pressure tends to rise again within weeks.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Occasionally, a single LP may be all that is required to put IIH into remission. Serial LP are useful temporising measures while awaiting surgery, or in pregnant patients who wish to avoid medical therapy."
+        },
+        {
+          "src": "S4",
+          "quote": "LP may reverse transverse venous sinus collapse by lowering CSF pressure, therefore, providing temporary relief until the sinus re-collapses, usually within weeks."
+        },
+        {
+          "src": "S4",
+          "quote": "Complications include low-pressure headaches, CSF leak and CSF infection."
+        }
+      ],
+      "name": "Lumbar puncture",
+      "use": "To temporarily lower intracranial pressure",
+      "watch": "Low-pressure headaches, cerebrospinal fluid leak, and infection",
+      "standing": "In use"
+    },
+    {
+      "text": "Exenatide is a medicine that is being studied in a small randomised trial to see if it can lower intracranial pressure in IIH. In this trial of 16 women, exenatide significantly lowered intracranial pressure at 2.5 hours, 24 hours, and 12 weeks compared to placebo. No serious safety signals were noted. This is a small pilot study, and further research is needed.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "Among the 16 women recruited, 15 completed the study (mean age 28 ± 9, body mass index 38.1 ± 6.2 kg/m2, intracranial pressure 30.6 ± 5.1 cmCSF). Exenatide significantly and meaningfully lowered intracranial pressure at 2.5 h -5.7 ± 2.9 cmCSF (P = 0.048); 24 h -6.4 ± 2.9 cmCSF (P = 0.030); and 12 weeks -5.6 ± 3.0 cmCSF (P = 0.058). No serious safety signals were noted."
+        },
+        {
+          "src": "S23",
+          "quote": "Here, we translate these findings into patients by conducting a randomized, placebo-controlled, double-blind trial to assess the effect of exenatide, a GLP-1 receptor agonist, on intracranial pressure in idiopathic intracranial hypertension."
+        },
+        {
+          "src": "S23",
+          "quote": "These data provide confidence to proceed to a phase 3 trial in idiopathic intracranial hypertension and highlight the potential to utilize GLP-1 receptor agonist in other conditions characterized by raised intracranial pressure."
+        }
+      ],
+      "name": "Exenatide",
+      "use": "Being studied to see if it can lower intracranial pressure in IIH",
+      "watch": "This is a small pilot study, and further research is needed",
+      "standing": "In trials"
+    },
+    {
+      "text": "Tirzepatide is a medicine being tested in clinical trials to see if it can help treat IIH. One trial is checking if it can reduce the need for acetazolamide. Another is a phase 4 trial comparing it with a placebo to see if it can lower intracranial pressure.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "The goal of this clinical trial is to learn if tirzepatide, a dual GIP/GLP-1 receptor agonist, helps to treat idiopathic intracranial hypertension (IIH) when added to acetazolamide, which is the standard medical therapy for IIH."
+        },
+        {
+          "src": "S29",
+          "quote": "Does tirzepatide lower the mean daily acetazolamide dose at 12 months?"
+        },
+        {
+          "src": "S44",
+          "quote": "This will be a randomized, double-blind, parallel, placebo-controlled trial of 60 participants. The primary analysis will be a statistical comparison of the estimates of the mean difference in the 12-month change in intracranial pressure (ICP) between participants assigned to the tirzepatide and Placebo arms in 1:1 randomization using the intention-to-treat (ITT) population."
+        },
+        {
+          "src": "S44",
+          "quote": "Status: RECRUITING. Phase: PHASE4."
+        }
+      ],
+      "name": "Tirzepatide",
+      "use": "Being studied to see if it can help treat IIH and lower intracranial pressure",
+      "watch": "Trials are ongoing, and results are not yet available",
+      "standing": "In trials"
+    },
+    {
+      "text": "Eptinezumab is a medicine that is being studied in a phase 3 trial to see if it can reduce the frequency and disability of chronic headaches in people with IIH.",
+      "evidence": [
+        {
+          "src": "S50",
+          "quote": "The goal of this clinical trial is to learn if eptinezumab can reduce headache frequency and headache-related disability in adults with idiopathic intracranial hypertension (IIH) and chronic headache."
+        },
+        {
+          "src": "S50",
+          "quote": "Status: NOT_YET_RECRUITING. Phase: PHASE3."
+        }
+      ],
+      "name": "Eptinezumab",
+      "use": "Being studied to see if it can reduce chronic headaches in IIH",
+      "watch": "Trial is ongoing, and results are not yet available",
+      "standing": "In trials"
+    },
+    {
+      "text": "Methylprednisolone acetate is a steroid medicine. Its US label lists raised pressure inside the skull with swelling of the optic nerve, called pseudotumor cerebri, as a reaction that can happen, usually after treatment is stopped. The label does not say it is used to treat this condition.",
+      "evidence": [
+        {
+          "src": "S51",
+          "quote": "Neurologic/Psychiatric Convulsions, depression, emotional instability, euphoria, headache, increased intracranial pressure with papilledema (pseudotumor cerebri) usually following discontinuation of treatment, insomnia, mood swings, neuritis, neuropathy, paresthesia, personality changes, psychic disorders, vertigo."
+        },
+        {
+          "src": "S51",
+          "quote": "INDICATIONS AND USAGE A. For Intramuscular Administration When oral therapy is not feasible and the strength, dosage form, and route of administration of the drug reasonably lend the preparation to the treatment of the condition, the intramuscular use of Methylprednisolone Acetate Injectable Suspension USP is indicated as follows:"
+        }
+      ],
+      "name": "Methylprednisolone acetate",
+      "use": "Not for this condition; listed as a possible reaction",
+      "watch": "Raised pressure inside the skull with swelling of the optic nerve, usually after treatment is stopped",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "IIH is not inherited. It is not caused by a genetic condition that is passed from parent to child. However, a study is currently underway to investigate the genetic factors that may contribute to the development of IIH.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S38",
+          "quote": "GEN-IIH is a prospective, multicenter, non-randomized study designed to investigate genetic and molecular determinants of idiopathic intracranial hypertension (IIH)."
+        }
+      ],
+      "q": "Is IIH inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "IIH can have a significant impact on quality of life. People with IIH often report higher levels of anxiety, depression, and fatigue compared to the general population. Headache is the main factor that affects quality of life, and effective headache management is important.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Studies verify that IIH has a significant effect on health-related quality of life (QOL) patients with IIH have also been found to have higher levels of anxiety, depression and fatigue than controls."
+        },
+        {
+          "src": "S27",
+          "quote": "QOL in IIH patients is significantly reduced. It improved with weight loss alongside significant improvement in clinical measures and headache. However, headache was the only clinical outcome that correlated with enhanced QOL."
+        }
+      ],
+      "title": "Mental health and quality of life"
+    },
+    {
+      "text": "IIH can affect work and daily activities. In the USA, 57% of patients report significant lost earnings, and 31% have changed their occupation because of the condition. The impact on family life and earning potential can be great.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "in the USA, total economic costs are estimated at greater than US$444 million per annum, and 57% of patients report significant lost earnings with 31% changing occupation."
+        },
+        {
+          "src": "S4",
+          "quote": "The impact on their family life, occupation and earning potential is great."
+        }
+      ],
+      "title": "Work and daily life"
+    },
+    {
+      "text": "Pregnancy can be a challenge for women with IIH. Lumbar puncture can be used as a temporary measure to lower intracranial pressure in pregnant women who wish to avoid medication. However, the condition can also occur during pregnancy, although this is not well understood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Serial LP are useful temporising measures while awaiting surgery, or in pregnant patients who wish to avoid medical therapy."
+        },
+        {
+          "src": "S4",
+          "quote": "Intracranial hypertension in women using hormonal contraception and during pregnancy has been reported but is unsubstantiated, as many of these cases have occurred in women with other risk factors for IIH."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is venous sinus stenosis a cause or a result of IIH?",
+      "a": {
+        "text": "Some sources suggest that venous sinus stenosis is a result of raised intracranial pressure externally deforming the veins, rather than a primary cause. Reducing the pressure has led to resolution of the stenosis in some patients.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Reducing ICP has led to resolution of stenosis in some patients, suggesting that the stenoses are a result of raised ICP externally deforming the venous sinuses, and not a primarily cause."
+          }
+        ]
+      },
+      "b": {
+        "text": "Some sources think that a narrowing of the veins that drain the brain may cause IIH. This can slow the flow of the fluid around the brain, which keeps the pressure high. This idea has led to a treatment called venous sinus stenting.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Additionally, elevated venous sinus pressure in the setting of venous sinus stenosis, may impair CSF drainage at the arachnoid granulation tissue further exacerbating a cycle of intracranial hypertension. This has led to the rational for transverse sinus stenting."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely cause of my raised intracranial pressure?",
+        "What are the risks to my vision if the condition is not treated?",
+        "What tests do I need to monitor my vision and intracranial pressure?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of the medicines I am taking, and what should I do if I experience them?",
+        "How much weight loss do I need to aim for, and what support is available to help me achieve this?",
+        "When would surgery be considered, and what are the risks and benefits of the different options?"
+      ]
+    },
+    {
+      "when": "Living with IIH",
+      "qs": [
+        "How can I manage my headaches on a day-to-day basis?",
+        "What impact might IIH have on my work, driving, or pregnancy?",
+        "Who can I talk to if I am feeling anxious or depressed about my condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of IIH is not known. While obesity, female sex, and hormonal factors are associated with the condition, the underlying trigger and the mechanisms that drive the raised intracranial pressure are still poorly understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pathogenesis has not been fully elucidated, but several causal factors have been proposed."
+        },
+        {
+          "src": "S12",
+          "quote": "The incidence of IIH is increasing and yet the underlying trigger and the fueling pathological mechanisms are still poorly understood."
+        },
+        {
+          "src": "S12",
+          "quote": "The facts that implicate sex and obesity in IIH and headache are examined."
+        },
+        {
+          "src": "S12",
+          "quote": "The impact of androgen metabolism in IIH is reviewed as is the emerging role of glucagon-like-peptide-1 analogues in modulating intracranial pressure."
+        }
+      ]
+    },
+    {
+      "text": "We do not fully understand how being overweight causes IIH. There is a strong link between the two. However, the exact biological reasons are not clear. IIH is a rare condition. Being overweight is very common.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Despite the association between IIH and an obese phenotype, the pathological mechanisms tying the two together are unclear, and IIH is a rare disorder, while obesity is common."
+        }
+      ]
+    },
+    {
+      "text": "Lowering the pressure inside the skull has cleared up narrowing of the veins in some people. This suggests the narrowing happens because high pressure squashes the veins from the outside, rather than being the main cause. The amount of narrowing does not always match the level of pressure or the degree of vision loss.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The degree of stenosis does not appear to uniformly correlate with ICP or visual loss."
+        },
+        {
+          "src": "S4",
+          "quote": "Reducing ICP has led to resolution of stenosis in some patients, suggesting that the stenoses are a result of raised ICP externally deforming the venous sinuses, and not a primarily cause."
+        }
+      ]
+    },
+    {
+      "text": "There is no agreement on the best way to treat IIH. Questions remain about the optimal evidence-based approach, particularly regarding the use of acetazolamide, CSF shunting, and venous sinus stenting.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There continues to be no evidence based consensus or formal guidelines regarding management and treatment of the disease."
+        },
+        {
+          "src": "S4",
+          "quote": "For clinicians managing patients with IIH, questions remain about the optimal evidence-based approach for management."
+        },
+        {
+          "src": "S5",
+          "quote": "However, many questions remain regarding the efficacy of acetazolamide, CSF shunting procedures and cerebral transverse venous sinus stenting."
+        }
+      ]
+    }
+  ]
+}

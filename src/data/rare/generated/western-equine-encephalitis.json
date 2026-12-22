@@ -1,0 +1,321 @@
+{
+  "orpha": "83593",
+  "slug": "western-equine-encephalitis",
+  "name": "Western equine encephalitis",
+  "synonyms": [
+    "Western equine encephalomyelitis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:83593",
+      "url": "https://www.orpha.net/en/disease/detail/83593",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Stromberg 2020: Vaccine Advances against Venezuelan, Eastern, and Western Equine Encephalitis Viruses",
+      "url": "https://doi.org/10.3390/vaccines8020273",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Wang 2025: Western equine encephalitis virus: A comprehensive review of epidemics, transmission, hosts, and strategies for mitigation",
+      "url": "https://doi.org/10.1080/21505594.2025.2580162",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Blanco 2026: Western Equine Encephalitis Virus in Blood Donors during Outbreak, Argentina, 2023-2024",
+      "url": "https://doi.org/10.3201/eid3208.260078",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Western equine encephalitis is a viral infection that can cause brain inflammation. Most people have no symptoms or only mild illness, but some develop serious neurological problems.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "In humans, WEEV infection leads to central nervous system damage, resulting in encephalitis and severe neurological sequelae"
+      },
+      {
+        "src": "S4",
+        "quote": "Like other alphaviruses, WEEV can induce viremia in humans during the early stages of infection, which is asymptomatic in most cases."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Western equine encephalitis virus (WEEV) is a type of virus. It has a single strand of RNA. This RNA is positive-sense. The virus belongs to the Alphavirus group. It is part of the Togaviridae family. WEEV is a mix of two other viruses. These are eastern equine encephalitis virus and Sindbis virus. The virus moves naturally between mosquitoes and birds. Humans and horses are dead-end hosts. This means the virus does not spread from them to others.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The western equine encephalitis virus (WEEV) is a positive single-stranded RNA virus belonging to the Alphavirus genus within the Togaviridae family. It is a recombinant of the New World Alphavirus eastern equine encephalitis virus (EEEV) and the Old World Alphavirus Sindbis virus."
+        },
+        {
+          "src": "S3",
+          "quote": "As an arthropod-borne virus, WEEV cycles naturally between mosquito vectors and vertebrate hosts, including amplifying hosts like birds and dead-end hosts such as humans, horses, and other mammals."
+        }
+      ]
+    },
+    {
+      "text": "The main mosquito that carries this virus is Culex tarsalis. It can pass the virus from birds to mammals. In people, infection is usually mild or has no symptoms, but it can lead to brain inflammation. Babies are at higher risk of serious neurological problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The primary vector is Culex tarsalis , which can transmit the virus from birds to mammals, leading to central nervous system diseases and even death."
+        },
+        {
+          "src": "S3",
+          "quote": "Unlike EEE, which is highly virulent, most human cases of WEE are asymptomatic, with mortality rates ranging from 3% to 15%."
+        },
+        {
+          "src": "S3",
+          "quote": "Infants, due to their higher susceptibility, often suffer severe neurological outcomes and sequelae, including convulsions, quadriplegia, spasticity, or rigidity."
+        }
+      ]
+    },
+    {
+      "text": "Doctors use lab tests to find this virus. These tests include PCR, growing the virus in cells, and blood tests. These are called serological tests. The symptoms do not show which encephalitis type a person has. Other types include VEE or EEE. In Argentina, there was an outbreak. We tested 637 blood donors from affected areas. We found one donor who had the virus. This person had no symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Accurate diagnosis of WEEV infection relies on laboratory methods such as PCR, viral cell culture, and serological tests, given the lack of specific clinical symptoms distinguishing it from other encephalitides like VEE or EEE."
+        },
+        {
+          "src": "S4",
+          "quote": "Among 637 donors residing in outbreak-affected areas, we detected 1 asymptomatic viremic donor."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Incubation period",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Typically, a few patients experience mild symptoms such as fever, chills, headache, and myalgia after a 2 to 7-day incubation period, which may be followed by more severe encephalitic symptoms."
+        }
+      ],
+      "value": "2-7 days"
+    },
+    {
+      "text": "Symptomatic-to-asymptomatic ratio in children under 4 years of age",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Estimated symptomatic-to-asymptomatic ratio is ≈1:58 in children <4 years of age and 1:1,150 in adults, which is one of the main reasons it is so difficult to determine the true effect of WEEV circulation in the general population."
+        }
+      ],
+      "value": "1:58"
+    },
+    {
+      "text": "Primary vector",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The primary vector is Culex tarsalis , which can transmit the virus from birds to mammals, leading to central nervous system diseases and even death."
+        }
+      ],
+      "value": "Culex tarsalis"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The transmission cycle primarily involves the mosquito Culex tarsalis and birds that carry the virus in their blood, such as house finches and house sparrows.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The transmission cycle primarily involves the vector Culex tarsalis and avian hosts with viremic blood, such as house finches and house sparrows."
+        }
+      ]
+    },
+    {
+      "text": "An infected mosquito bites a human or horse, transmitting the virus.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "WEEV can infect mammals through mosquito bites or aerosol exposure."
+        }
+      ]
+    },
+    {
+      "text": "In some people, the virus causes inflammation and damage to brain tissue, leading to encephalitis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In humans, WEEV infection leads to central nervous system damage, resulting in encephalitis and severe neurological sequelae"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Babies and very young children are at the highest risk. They are more likely to have long-term nerve problems after infection. These problems can include convulsions. They can also include quadriplegia, spasticity, or rigidity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Infants, due to their higher susceptibility, often suffer severe neurological outcomes and sequelae, including convulsions, quadriplegia, spasticity, or rigidity."
+        },
+        {
+          "src": "S2",
+          "quote": "Infants and very young children have the highest risk of developing neurological sequelae after WEEV infection."
+        }
+      ],
+      "age": "Infants and young children",
+      "title": "Highest risk of severe neurological outcomes"
+    },
+    {
+      "text": "Adults with infection may experience intellectual deterioration and personality changes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In contrast, adults with WEEV infection may experience intellectual deterioration and personality changes"
+        }
+      ],
+      "age": "Adults",
+      "title": "Cognitive and personality changes"
+    },
+    {
+      "text": "Older people are at higher risk. They may develop Parkinsonism after infection.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "while the elderly are at an increased risk of developing Parkinsonism as a result of WEEV infection."
+        }
+      ],
+      "age": "Elderly",
+      "title": "Risk of Parkinsonism"
+    }
+  ],
+  "body": [
+    {
+      "text": "The virus causes damage to the central nervous system, including neuronal destruction, microglial nests, and spongy lesions. These are often concentrated in the striatum, thalamic nuclei, pontine nuclei, and cerebellum.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The invasion of neurons by WEEV leads to its replication and subsequent pathological lesions characterized by neuronal destruction, microglial nests, and amorphous spongy lesions. These lesions are often concentrated in the striatum, thalamic nuclei, pontine nuclei, and the Purkinje and molecular cell layers of the cerebellum."
+        }
+      ],
+      "part": "Brain",
+      "name": "Central nervous system damage"
+    },
+    {
+      "text": "Hypoventilation can happen as a complication. This is a problem with breathing. It may start with breathing trouble during the day. At night, the person may be more sensitive to chemical smells. This can happen if the brain stem is damaged. The brain stem controls breathing. It can also happen if the vagus nerve is damaged. This nerve helps control breathing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hypoventilation, a complication of encephalitis, often starts with respiratory distress during the day and progresses to heightened sensitivity to chemical stimuli at night. This may result from the destruction of the brain stem, where the respiratory center is located, or from damage to the vagus nerve, which is crucial for regulating respiration."
+        }
+      ],
+      "part": "Brain stem",
+      "name": "Respiratory complications"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis relies on laboratory methods including PCR, viral cell culture, and serological tests. There are no specific clinical symptoms that distinguish it from other encephalitides like Venezuelan or eastern equine encephalitis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Accurate diagnosis of WEEV infection relies on laboratory methods such as PCR, viral cell culture, and serological tests, given the lack of specific clinical symptoms distinguishing it from other encephalitides like VEE or EEE."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Western equine encephalitis can be mistaken for eastern equine encephalitis or Venezuelan equine encephalitis, as they present with similar symptoms and lack specific distinguishing clinical features.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Accurate diagnosis of WEEV infection relies on laboratory methods such as PCR, viral cell culture, and serological tests, given the lack of specific clinical symptoms distinguishing it from other encephalitides like VEE or EEE."
+        }
+      ],
+      "name": "Eastern and Venezuelan equine encephalitis"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Western equine encephalitis is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People who survive infection may have long-term neurological symptoms, including seizures, weakness, hearing loss, speech disorders, and intellectual defects. Infants and young children are at highest risk of these sequelae.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "WEEV initial infection in humans is usually mild but has a lethality rate of 3–7%, and up to 50% of survivors have permanent neurological symptoms. Infants and very young children have the highest risk of developing neurological sequelae after WEEV infection. These neurological complications include seizures, depression, paranoia, weakness, hearing loss, anxiety, speech disorders, and intellectual defects."
+        }
+      ],
+      "title": "Long-term neurological effects"
+    },
+    {
+      "text": "Prevention includes boosting the immune system. It also includes using protective measures. Wear clothes that cover all exposed skin. Use insect repellents that work well. Spend less time outside when mosquitoes are most active.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Effective prevention should focus on both internal immune system activation and external protective measures. This includes wearing protective clothing to cover all exposed skin, using effective insect repellents, and reducing outdoor activities during peak mosquito breeding seasons."
+        }
+      ],
+      "title": "Prevention"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm western equine encephalitis?",
+        "How long does it take to get results from these tests?",
+        "What other conditions could cause these symptoms?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What supportive care will be provided?",
+        "What symptoms should we watch for at home?",
+        "When should we seek emergency help?"
+      ]
+    },
+    {
+      "when": "Recovery",
+      "qs": [
+        "What long-term effects might my child have?",
+        "What follow-up appointments are needed?",
+        "How can we prevent future mosquito bites?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not fully understand how WEEV interacts with mosquitoes. We also do not know if the virus passes through mosquito eggs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite advances in understanding macroscopic pathology and defense barriers, specific interaction mechanisms between WEEV and mosquitoes remain incomplete, and vertical transmission through mosquito eggs is still unknown."
+        }
+      ]
+    },
+    {
+      "text": "More research is needed. We need to understand the molecular mechanisms. These are the body’s processes at a tiny level. We need to see how WEEV interacts with neurons and neuroglia. These are cells in the central nervous system.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Further research is needed to explore the pathophysiological molecular mechanisms of WEEV interactions with neurons and neuroglia in the CNS."
+        }
+      ]
+    }
+  ]
+}

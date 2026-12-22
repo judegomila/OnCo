@@ -1,0 +1,1068 @@
+{
+  "orpha": "727",
+  "slug": "microscopic-polyangiitis",
+  "name": "Microscopic polyangiitis",
+  "synonyms": [
+    "MPA",
+    "Micropolyangiitis",
+    "Microscopic polyarteritis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:727",
+      "url": "https://www.orpha.net/en/disease/detail/727",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bossuyt 2017: Position paper: Revised 2017 international consensus on testing of ANCAs in granulomatosis with polyangiitis and microscopic polyangiitis",
+      "url": "https://doi.org/10.1038/nrrheum.2017.140",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Ahn 2012: Clinical features and outcome of microscopic polyangiitis under a new consensus algorithm of ANCA-associated vasculitides in Korea",
+      "url": "https://doi.org/10.1007/s00296-011-2079-4",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Schirmer 2023: Systematic literature review informing the 2022 update of the EULAR recommendations for the management of ANCA-associated vasculitis (AAV): part 1-treatment of granulomatosis with polyangiitis and microscopic polyangiitis",
+      "url": "https://doi.org/10.1136/rmdopen-2023-003082",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Jayne 2008: Challenges in the management of microscopic polyangiitis: past, present and future",
+      "url": "https://doi.org/10.1097/bor.0b013e3282f370d1",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Sada 2024: Clinical practice guidelines of the Japan Research Committee of the Ministry of Health, Labour, and Welfare for Intractable Vasculitis for the management of microscopic polyangiitis and granulomatosis with polyangiitis: The 2023 update - secondary publication",
+      "url": "https://doi.org/10.1093/mr/road081",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Chevet 2025: Aging in Granulomatosis with Polyangiitis and Microscopic Polyangiitis: From Pathophysiology to Clinical Management",
+      "url": "https://doi.org/10.1007/s40266-025-01210-8",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Odler 2023: [Diagnosis and therapy of granulomatosis with polyangiitis and microscopic polyangiitis-2023: consensus of the Austrian society of nephrology (ÖGN) and Austrian society of rheumatology (ÖGR)]",
+      "url": "https://doi.org/10.1007/s00508-023-02262-9",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Iudici 2016: Childhood-onset granulomatosis with polyangiitis and microscopic polyangiitis: systematic review and meta-analysis",
+      "url": "https://doi.org/10.1186/s13023-016-0523-y",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Kronbichler 2016: Evaluation and validation of biomarkers in granulomatosis with polyangiitis and microscopic polyangiitis",
+      "url": "https://doi.org/10.1093/ndt/gfv336",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Sakai 2017: Current clinical evidence of tocilizumab for the treatment of ANCA-associated vasculitis: a prospective case series for microscopic polyangiitis in a combination with corticosteroids and literature review",
+      "url": "https://doi.org/10.1007/s10067-017-3752-0",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Karras 2018: Microscopic Polyangiitis: New Insights into Pathogenesis, Clinical Features and Therapy",
+      "url": "https://doi.org/10.1055/s-0038-1673387",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Decker 2016: Microscopic Polyangiitis with Spinal Cord Involvement: A Case Report and Review of the Literature",
+      "url": "https://doi.org/10.1016/j.jstrokecerebrovasdis.2016.01.034",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Kim 2021: Interstitial Lung Disease and Diffuse Alveolar Hemorrhage, the Two Key Pulmonary Manifestations in Microscopic Polyangiitis",
+      "url": "https://doi.org/10.4046/trd.2021.0065",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Nachman 1996: Treatment response and relapse in antineutrophil cytoplasmic autoantibody-associated microscopic polyangiitis and glomerulonephritis",
+      "url": "https://doi.org/10.1681/asn.v7133",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Suppiah 2011: A model to predict cardiovascular events in patients with newly diagnosed Wegener's granulomatosis and microscopic polyangiitis",
+      "url": "https://doi.org/10.1002/acr.20433",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Cabral 2016: Comparing Presenting Clinical Features in 48 Children With Microscopic Polyangiitis to 183 Children Who Have Granulomatosis With Polyangiitis (Wegener's): An ARChiVe Cohort Study",
+      "url": "https://doi.org/10.1002/art.39729",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Puéchal 2016: Long-Term Outcomes Among Participants in the WEGENT Trial of Remission-Maintenance Therapy for Granulomatosis With Polyangiitis (Wegener's) or Microscopic Polyangiitis",
+      "url": "https://doi.org/10.1002/art.39450",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Silva 2010: Mycophenolate mofetil for induction and maintenance of remission in microscopic polyangiitis with mild to moderate renal involvement--a prospective, open-label pilot trial",
+      "url": "https://doi.org/10.2215/cjn.06010809",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Suzuki 2019: Chest High-Resolution CT Findings of Microscopic Polyangiitis: A Japanese First Nationwide Prospective Cohort Study",
+      "url": "https://doi.org/10.2214/ajr.18.20967",
+      "kind": "study"
+    },
+    "S33": {
+      "label": "NCT02593565: Vasculitis Pregnancy Registry",
+      "url": "https://clinicaltrials.gov/study/NCT02593565",
+      "kind": "trial"
+    },
+    "S34": {
+      "label": "NCT01241305: One-Time DNA Study for Vasculitis",
+      "url": "https://clinicaltrials.gov/study/NCT01241305",
+      "kind": "trial"
+    },
+    "S36": {
+      "label": "NCT07451847: Comparison of a Strategy Based on Clinico-biological Monitoring Versus Pre-emptive Rituximab Treatment in Cases of ANCA Reappearance in Granulomatosis With Polyangiitis and Microscopic Polyangiitis.",
+      "url": "https://clinicaltrials.gov/study/NCT07451847",
+      "kind": "trial"
+    },
+    "S38": {
+      "label": "NCT07664709: Ocular Manifestations of Granulomatosis With Polyangiitis.",
+      "url": "https://clinicaltrials.gov/study/NCT07664709",
+      "kind": "trial"
+    },
+    "S41": {
+      "label": "NCT06758271: Special Drug Use-results Survey for Long-term Use（Avacopan）",
+      "url": "https://clinicaltrials.gov/study/NCT06758271",
+      "kind": "trial"
+    },
+    "S43": {
+      "label": "FDA label: Truxima",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9af3ddc7-4217-417a-ac89-8704edc5bc44",
+      "kind": "label"
+    },
+    "S45": {
+      "label": "FDA label: TAVNEOS",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c93cbc0b-29a3-46a5-9c85-41815ea5cf4a",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Microscopic polyangiitis is a condition where the body's immune system attacks small blood vessels, causing inflammation. This damage most often affects the kidneys and lungs, leading to symptoms like blood in the urine and fever.",
+    "evidence": [
+      {
+        "src": "S14",
+        "quote": "Microscopic polyangiitis (MPA) is one of the main clinical presentations of antineutrophil cytoplasmic antibody (ANCA)-associated vasculitides."
+      },
+      {
+        "src": "S14",
+        "quote": "The most frequently affected organs in this disease are the kidneys and the lungs."
+      },
+      {
+        "src": "S1",
+        "quote": "Renal insufficiency: Very frequent (99-80%). Glomerulonephritis: Very frequent (99-80%). Hematuria: Very frequent (99-80%). Skin rash: Very frequent (99-80%). Fever: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Microscopic polyangiitis (MPA) is an antineutrophil cytoplasmic antibody (ANCA)-associated vasculitis, with anti-myeloperoxidase (MPO) antibodies found in nearly 80% of patients. The condition predominantly affects adults, with the average age of diagnosis typically between 65 and 75 years, though it can occur in childhood.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Microscopic polyangiitis (MPA) is one of the main clinical presentations of antineutrophil cytoplasmic antibody (ANCA)-associated vasculitides."
+        },
+        {
+          "src": "S14",
+          "quote": "the anti-myeloperoxidase (MPO) specificity of ANCAs is observed in almost 80% of MPA patients."
+        },
+        {
+          "src": "S8",
+          "quote": "microscopic polyangiitis (MPA) between 65 and 75 years."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult, Childhood."
+        }
+      ]
+    },
+    {
+      "text": "The clinical presentation is often non-specific, which can delay diagnosis. Common features include constitutional symptoms such as fever and weight loss, musculoskeletal pain, and skin rashes. Kidney involvement is a hallmark of the disease. Lung involvement is also common, manifesting as diffuse alveolar hemorrhage or interstitial lung disease.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "ANCA-associated vasculitides (AAV) are rare, complex systemic diseases that are often difficult to diagnose, because of unspecific clinical symptoms at presentation."
+        },
+        {
+          "src": "S14",
+          "quote": "General signs such as fever and weight loss, muscular and articular symptoms, peripheral neuropathy, and cutaneous involvement may also reveal the disease."
+        },
+        {
+          "src": "S11",
+          "quote": "Renal disease was a hallmark of MPA (94 % [95 % CI 89-97])."
+        },
+        {
+          "src": "S17",
+          "quote": "The two key pulmonary manifestations, interstitial lung disease (ILD) and diffuse alveolar hemorrhage (DAH), increase the morbidity and death rate of patients with MPA."
+        }
+      ]
+    },
+    {
+      "text": "Treatment aims to induce remission and maintain it to prevent relapse. Standard induction therapy typically involves glucocorticoids combined with either cyclophosphamide or rituximab. For maintenance, rituximab is associated with lower relapse rates compared to azathioprine. Newer agents like avacopan can help reduce the need for long-term glucocorticoid use. Plasma exchange is not recommended in addition to standard treatment for severe cases according to recent Japanese guidelines.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "We suggest a combination of glucocorticoid and cyclophosphamide or rituximab for remission induction therapy."
+        },
+        {
+          "src": "S4",
+          "quote": "Use of RTX for maintenance of remission is associated with lower relapse rates compared with azathioprine (AZA, LoE 1b)."
+        },
+        {
+          "src": "S4",
+          "quote": "Avacopan can be used to rapidly taper and replace GC (LoE 1b)."
+        },
+        {
+          "src": "S7",
+          "quote": "we suggest against the use of plasma exchange in addition to the standard treatment in severe cases of MPA/GPA."
+        }
+      ]
+    },
+    {
+      "text": "In children, MPA often presents with more severe kidney disease than in granulomatosis with polyangiitis. The median age of onset is younger than in granulomatosis with polyangiitis.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Patients with MPA were significantly younger than those with GPA (median age 11 years versus 14 years)."
+        },
+        {
+          "src": "S24",
+          "quote": "Renal pathologic features were frequently found in both groups (75% of patients with MPA versus 83% of patients with GPA) but tended toward greater severity in those with MPA"
+        }
+      ]
+    },
+    {
+      "text": "The direct pathogenic role of anti-myeloperoxidase (MPO) antibodies has been demonstrated in animal models.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The direct pathogenic role of anti-MPO antibodies has been proven in animal models, in which the disease was transmitted by transfer of anti-MPO antibodies or anti-MPO-specific splenocytes."
+        }
+      ]
+    },
+    {
+      "text": "The PREP-ANCA study is currently investigating whether treating patients when ANCA levels rise can prevent relapses.",
+      "evidence": [
+        {
+          "src": "S36",
+          "quote": "The PREP-ANCA study seeks to establish a more personalized treatment strategy for ANCA-associated vasculitides by assessing the efficacy of pre-emptive rituximab administration upon ANCA repositivity in preventing relapses in granulomatosis with polyangiitis and microscopic polyangiitis."
+        }
+      ]
+    },
+    {
+      "text": "Cardiovascular disease is a significant concern for people with MPA. A study of 535 patients found that 14% experienced a cardiovascular event within five years of diagnosis. Risk factors include older age, high blood pressure, and the type of ANCA present. This highlights the need for managing traditional cardiovascular risk factors alongside the vasculitis.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Within 5 years of diagnosis of WG or MPA, 14% of patients will have a CV event."
+        },
+        {
+          "src": "S21",
+          "quote": "Seventy-four (13.8%) of 535 patients with 5 years of followup from the EUVAS trials had at least 1 CV event"
+        },
+        {
+          "src": "S21",
+          "quote": "The independent determinants of CV outcomes were older age (odds ratio [OR] 1.45, 95% confidence interval [95% CI] 1.11-1.90), diastolic hypertension (OR 1.97, 95% CI 0.98-3.95), and positive proteinase 3 (PR3) antineutrophil cytoplasmic antibody (ANCA) status (OR 0.39, 95% CI 0.20-0.74)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "MPA is a rare condition, with an estimated annual incidence of 1 to 9 cases per 100,000 people in Europe.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 / 100 000"
+    },
+    {
+      "text": "Kidney problems are a very frequent feature, affecting up to 99% of people with MPA.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal insufficiency: Very frequent (99-80%). Glomerulonephritis: Very frequent (99-80%)."
+        }
+      ],
+      "value": "99-80%"
+    },
+    {
+      "text": "The average age of diagnosis is typically between 65 and 75 years.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "microscopic polyangiitis (MPA) between 65 and 75 years."
+        }
+      ],
+      "value": "65-75 years"
+    },
+    {
+      "text": "Anti-myeloperoxidase (MPO) antibodies are found in almost 80% of people with MPA.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "the anti-myeloperoxidase (MPO) specificity of ANCAs is observed in almost 80% of MPA patients."
+        }
+      ],
+      "value": "almost 80%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The body's immune system mistakenly creates antibodies, often against an enzyme called myeloperoxidase, in the white blood cells.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "the anti-myeloperoxidase (MPO) specificity of ANCAs is observed in almost 80% of MPA patients."
+        },
+        {
+          "src": "S14",
+          "quote": "The direct pathogenic role of anti-MPO antibodies has been proven in animal models"
+        }
+      ]
+    },
+    {
+      "text": "Microscopic polyangiitis is an antineutrophil cytoplasmic antibody (ANCA)-associated vasculitis that causes necrotizing inflammation of small blood vessels.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Microscopic polyangiitis (MPA) is an ANCA-associated vasculitis (AAV; ANCA denotes antineutrophil cytoplasmic antibody) that causes necrotizing inflammation of small blood vessels."
+        }
+      ]
+    },
+    {
+      "text": "The inflammation damages the blood vessels, which can lead to bleeding or blockage.",
+      "evidence": [
+        {
+          "src": "S38",
+          "quote": "inflammation within small vessels leads to damage of the vessel walls, resulting either in rupture or occlusion of the vessel lumen."
+        }
+      ]
+    },
+    {
+      "text": "MPA can cause symptoms such as kidney failure or lung bleeding.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Necrotizing and crescentic glomerulonephritis can be revealed by rapidly progressive renal failure"
+        },
+        {
+          "src": "S17",
+          "quote": "The two key pulmonary manifestations, interstitial lung disease (ILD) and diffuse alveolar hemorrhage (DAH), increase the morbidity and death rate of patients with MPA."
+        }
+      ]
+    },
+    {
+      "text": "Damage to the kidneys may get worse slowly. This can lead to kidney failure. It may happen without other major health problems.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "kidney injury can be more slowly progressive and lead to end-stage renal disease without major extrarenal manifestations."
+        }
+      ]
+    },
+    {
+      "text": "Treatment with immunosuppressive medicines aims to bring the disease into remission.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "We suggest a combination of glucocorticoid and cyclophosphamide or rituximab for remission induction therapy."
+        }
+      ]
+    },
+    {
+      "text": "Long-term management is needed to keep the disease in remission and prevent it from coming back, which is called a relapse.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Use of RTX for maintenance of remission is associated with lower relapse rates compared with azathioprine (AZA, LoE 1b)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "MPA can begin in childhood. In children, it often starts around adolescence and is more common in girls. Kidney problems are a key feature and can be more severe than in granulomatosis with polyangiitis.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Childhood-onset GPA and MPA occurred predominantly in female subjects during adolescence."
+        },
+        {
+          "src": "S24",
+          "quote": "Patients with MPA were significantly younger than those with GPA (median age 11 years versus 14 years)."
+        },
+        {
+          "src": "S24",
+          "quote": "Renal pathologic features were frequently found in both groups (75% of patients with MPA versus 83% of patients with GPA) but tended toward greater severity in those with MPA"
+        }
+      ],
+      "age": "Childhood and adolescence (median age 11)",
+      "title": "Childhood and adolescence"
+    },
+    {
+      "text": "The typical age for diagnosis is between 65 and 75 years old.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "microscopic polyangiitis (MPA) between 65 and 75 years."
+        }
+      ],
+      "age": "Older adulthood (65-75 years)",
+      "title": "Older adulthood"
+    },
+    {
+      "text": "As people with MPA get older, the disease can be more challenging to manage. Frailty becomes an important factor when choosing treatments, and the risk of side effects from immunosuppressive medicines, such as infections, increases.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Frailty must be a key consideration in therapeutic decision-making, especially when balancing the efficacy of immunosuppressants with potential side effects."
+        },
+        {
+          "src": "S8",
+          "quote": "The immunosuppressive treatment of AAV reduces the immune response to environmental pathogens, with rituximab worsening age-related hypogammaglobulinemia."
+        }
+      ],
+      "age": "Older age",
+      "title": "Older age"
+    }
+  ],
+  "body": [
+    {
+      "text": "The kidneys are among the most commonly affected organs. The disease causes a type of inflammation called glomerulonephritis. This can lead to blood in the urine and a rapid decline in kidney function.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The most frequently affected organs in this disease are the kidneys and the lungs."
+        },
+        {
+          "src": "S14",
+          "quote": "Necrotizing and crescentic glomerulonephritis can be revealed by rapidly progressive renal failure"
+        },
+        {
+          "src": "S1",
+          "quote": "Renal insufficiency: Very frequent (99-80%). Glomerulonephritis: Very frequent (99-80%). Hematuria: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "The lungs are a key site of involvement. This can happen in two main ways: as diffuse alveolar hemorrhage or as interstitial lung disease.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The two key pulmonary manifestations, interstitial lung disease (ILD) and diffuse alveolar hemorrhage (DAH), increase the morbidity and death rate of patients with MPA."
+        },
+        {
+          "src": "S17",
+          "quote": "ILD is more common in MPA than in other ANCA-associated vasculitis subsets and is primarily associated with myeloperoxidase-ANCA."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Skin problems are common and can include a rash, palpable purpura, or skin ulcers.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Skin rash: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Palpable purpura: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Skin ulcer: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The nerves can be affected, a condition called multiple mononeuropathy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Multiple mononeuropathy: Frequent (79-30%)."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nervous system"
+    },
+    {
+      "text": "General symptoms like fever and feeling tired are common, while weight loss is occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fever: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fatigue: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Weight loss: Occasional (29-5%)."
+        }
+      ],
+      "part": "Whole body",
+      "name": "Whole body"
+    },
+    {
+      "text": "Joints and muscles can be affected, causing pain.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Arthralgia: Frequent (79-30%). Myalgia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Joints and muscles",
+      "name": "Joints and muscles"
+    },
+    {
+      "text": "The heart can be involved, leading to inflammation of the sac around the heart (pericarditis) or heart failure.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Congestive heart failure: Occasional (29-5%). Pericarditis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "The digestive system can be affected, causing symptoms like abdominal pain, diarrhea, or bleeding in the gut.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Diarrhea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abdominal pain: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gastrointestinal hemorrhage: Frequent (79-30%)."
+        }
+      ],
+      "part": "Digestive system",
+      "name": "Digestive system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often difficult because the early symptoms are not specific to MPA.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "ANCA-associated vasculitides (AAV) are rare, complex systemic diseases that are often difficult to diagnose, because of unspecific clinical symptoms at presentation."
+        }
+      ]
+    },
+    {
+      "text": "A blood test for antineutrophil cytoplasmic antibodies (ANCA) is a key part of the diagnosis. In MPA, the test usually looks for antibodies against myeloperoxidase (MPO). However, some people with MPA do not have these antibodies, which can make diagnosis harder.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "the anti-myeloperoxidase (MPO) specificity of ANCAs is observed in almost 80% of MPA patients."
+        },
+        {
+          "src": "S6",
+          "quote": "diagnostic problems remain with antineutrophil cytoplasm antibody-negative cases"
+        }
+      ]
+    },
+    {
+      "text": "A specific pattern of inflammation called crescentic glomerulonephritis is a very frequent feature of the disease.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Crescentic glomerulonephritis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S14",
+          "quote": "Necrotizing and crescentic glomerulonephritis can be revealed by rapidly progressive renal failure"
+        }
+      ]
+    },
+    {
+      "text": "Blood in the urine is a very frequent finding, and chest scans are used to look for lung problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hematuria: Very frequent (99-80%)."
+        },
+        {
+          "src": "S28",
+          "quote": "The aim of this study was to assess pulmonary lesions in Japanese patients with MPA."
+        }
+      ]
+    },
+    {
+      "text": "In children, the median time to diagnosis was 1.6 months. This delay suggests that recognition of these systemic vasculitides is suboptimal.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "The median time to diagnosis was 1.6 months in the MPA group"
+        },
+        {
+          "src": "S24",
+          "quote": "Delay in diagnosis suggests that recognition of these systemic vasculitides is suboptimal."
+        }
+      ]
+    },
+    {
+      "text": "Other conditions that can look similar, such as granulomatosis with polyangiitis (GPA) or polyarteritis nodosa (PAN), have numerous overlapping features.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The classification system for antineutrophil cytoplasmic antibodies (ANCA)-associated vasculitis and polyarteritis nodosa had its limitations due to numerous overlapping features of these disease entities."
+        }
+      ]
+    },
+    {
+      "text": "The international consensus recommends using high-quality blood tests (immunoassays) to check for MPO- and PR3-ANCAs as the main way to screen for the disease, rather than the older method of looking at cell patterns under a microscope.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The present Consensus Statement proposes that high-quality immunoassays can be used as the primary screening method for patients suspected of having the ANCA-associated vaculitides GPA and MPA without the categorical need for IIF"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Granulomatosis with polyangiitis (GPA) is a condition that can look similar to MPA. GPA is defined by airway or eye involvement, which is not typical for MPA.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Airway/eye involvement was absent among patients with MPA, because these GPA-defining features preclude a diagnosis of MPA within the EMA algorithm."
+        }
+      ],
+      "name": "Granulomatosis with polyangiitis (GPA)"
+    },
+    {
+      "text": "Polyarteritis nodosa (PAN) is another vasculitis that can look similar, as the two conditions have numerous overlapping features.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The classification system for antineutrophil cytoplasmic antibodies (ANCA)-associated vasculitis and polyarteritis nodosa had its limitations due to numerous overlapping features of these disease entities."
+        }
+      ],
+      "name": "Polyarteritis nodosa (PAN)"
+    },
+    {
+      "text": "In children, MPA can be difficult to recognize, leading to a delay in diagnosis.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Delay in diagnosis suggests that recognition of these systemic vasculitides is suboptimal."
+        }
+      ],
+      "name": "Other childhood illnesses"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Rituximab is an antibody that targets and removes a type of white blood cell called B-cells. It is used with steroids to calm the immune system and bring the disease into remission. It is also used to keep the disease in remission long-term.",
+      "evidence": [
+        {
+          "src": "S43",
+          "quote": "TRUXIMA (rituximab-abbs) is a CD20-directed cytolytic antibody indicated for the treatment of adult patients with: Non-Hodgkin's Lymphoma (NHL) ( 1.1 ). Relapsed or refractory, low grade or follicular, CD20-positive B-cell NHL as a single agent. Previously untreated follicular, CD20-positive, B-cell NHL in combination with first line chemotherapy and, in patients achieving a complete or partial response to a rituximab product in combination with chemotherapy, as single-agent maintenance therapy. Non-progressing (including stable disease), low-grade, CD20-positive, B-cell NHL as a single agent after first-line cyclophosphamide, vincristine, and prednisone (CVP) chemotherapy. Previously untreated diffuse large B-cell, CD20-positive NHL in combination with (cyclophosphamide, doxorubicin, vincristine, and prednisone) (CHOP) or other anthracycline-based chemotherapy regimens. Chronic Lymphocytic Leukemia (CLL) ( 1.2 ). Previously untreated and previously treated CD20-positive CLL in combination with fludarabine and cyclophosphamide (FC). Rheumatoid Arthritis (RA) in combination with methotrexate in adult patients with moderately-to severely-active RA who have inadequate response to one or more TNF antagonist therapies ( 1.3 ). Granulomatosis with Polyangiitis (GPA) (Wegener’s Granulomatosis) and Microscopic Polyangiitis (MPA) in adult patients in combination with glucocorticoids ( 1.4 ). Moderate to severe Pemphigus Vulgaris (PV) in adult patients ( 1.5 )"
+        },
+        {
+          "src": "S4",
+          "quote": "Cyclophosphamide and rituximab (RTX) show similar efficacy for remission induction (level of evidence (LoE) 1a) but RTX is more effective in relapsing disease (LoE 1b)."
+        },
+        {
+          "src": "S4",
+          "quote": "Use of RTX for maintenance of remission is associated with lower relapse rates compared with azathioprine (AZA, LoE 1b)."
+        },
+        {
+          "src": "S43",
+          "quote": "Infections: Withhold TRUXIMA and institute appropriate anti-infective therapy ( 5.6 )."
+        },
+        {
+          "src": "S43",
+          "quote": "Rituximab products can cause severe, including fatal, infusion-related reactions."
+        },
+        {
+          "src": "S43",
+          "quote": "Hepatitis B virus (HBV) reactivation, in some cases resulting in fulminant hepatitis, hepatic failure and death, can occur in patients treated with drugs classified as CD20-directed cytolytic antibodies, including rituximab products."
+        },
+        {
+          "src": "S43",
+          "quote": "Embryo-Fetal toxicity: Can cause fetal harm. Advise females of reproductive potential of the potential risk to a fetus and use of effective contraception ( 5.11 )."
+        }
+      ],
+      "name": "Rituximab",
+      "use": "To induce and maintain remission",
+      "watch": "It can cause serious infections, reactions during the infusion, and can reactivate hepatitis B. It can also cause harm to a baby if taken during pregnancy.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Cyclophosphamide is used with steroids to treat active MPA and bring it into remission.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "We suggest a combination of glucocorticoid and cyclophosphamide or rituximab for remission induction therapy."
+        },
+        {
+          "src": "S19",
+          "quote": "Initial treatment with cyclophosphamide and corticosteroids rather than corticosteroids alone results in a lower frequency of relapse."
+        }
+      ],
+      "name": "Cyclophosphamide",
+      "use": "To induce remission",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Glucocorticoids are used at the start of treatment to reduce inflammation, and then the dose is slowly reduced over time.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "We suggest a combination of glucocorticoid and cyclophosphamide or rituximab for remission induction therapy."
+        },
+        {
+          "src": "S4",
+          "quote": "Glucocorticoid (GC) protocols with faster tapering result in similar remission rates but lower rates of serious infections (LoE 1b)."
+        }
+      ],
+      "name": "Glucocorticoids",
+      "use": "To reduce inflammation during induction and maintenance",
+      "watch": "Long-term use can cause serious infections.",
+      "standing": "In use"
+    },
+    {
+      "text": "Avacopan is a newer medicine that blocks a part of the immune system called the complement system. It is used alongside standard treatment to help reduce the amount of glucocorticoids a person needs.",
+      "evidence": [
+        {
+          "src": "S45",
+          "quote": "TAVNEOS is a complement 5a receptor (C5aR) antagonist indicated as an adjunctive treatment of adult patients with severe active anti-neutrophil cytoplasmic autoantibody (ANCA)-associated vasculitis (granulomatosis with polyangiitis [GPA] and microscopic polyangiitis [MPA]) in combination with standard therapy including glucocorticoids."
+        },
+        {
+          "src": "S4",
+          "quote": "Avacopan can be used to rapidly taper and replace GC (LoE 1b)."
+        },
+        {
+          "src": "S45",
+          "quote": "Hepatotoxicity: Increase in liver function tests occurred in clinical trials. Obtain liver function tests before initiation of therapy and monitor as clinically indicated. ( 5.1 )"
+        },
+        {
+          "src": "S45",
+          "quote": "Serious Hypersensitivity Reactions: Cases of angioedema occurred in a clinical trial. Observe for signs and symptoms of angioedema and manage accordingly. ( 5.2 )"
+        },
+        {
+          "src": "S45",
+          "quote": "Hepatitis B Virus (HBV) Reactivation: Cases of HBV reactivation occurred in a clinical trial. Withhold TAVNEOS and institute appropriate anti-infective therapy. ( 5.3 )"
+        }
+      ],
+      "name": "Avacopan",
+      "use": "To reduce the need for glucocorticoids",
+      "watch": "It can cause liver problems, so liver function tests are needed regularly. It can also cause serious allergic reactions and reactivate hepatitis B.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Azathioprine is an immunosuppressant that can be used to keep MPA in remission after the initial treatment. However, it is less effective than rituximab at preventing the disease from coming back.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Use of RTX for maintenance of remission is associated with lower relapse rates compared with azathioprine (AZA, LoE 1b)."
+        },
+        {
+          "src": "S25",
+          "quote": "The results of this long-term analysis confirm that AZA and MTX are comparable treatment options for maintaining remission of GPA or MPA."
+        }
+      ],
+      "name": "Azathioprine",
+      "use": "To maintain remission",
+      "watch": "It is less effective than rituximab at preventing relapse.",
+      "standing": "In use"
+    },
+    {
+      "text": "Methotrexate is another medicine that can be used to maintain remission. Long-term studies show it is as effective as azathioprine for this purpose.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "The results of this long-term analysis confirm that AZA and MTX are comparable treatment options for maintaining remission of GPA or MPA."
+        }
+      ],
+      "name": "Methotrexate",
+      "use": "To maintain remission",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Mycophenolate mofetil (MMF) is an immunosuppressant that has been studied as an alternative to cyclophosphamide for people with mild to moderate kidney involvement.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "This prospective pilot trial explored whether mycophenolate mofetil (MMF) represents an effective alternative to CYC for induction and maintenance of remission in MPA with mild to moderate renal involvement."
+        },
+        {
+          "src": "S27",
+          "quote": "MMF represents an alternative to CYC for induction and maintenance of remission in patients with MPO-ANCA-associated MPA with mild to moderate renal disease."
+        }
+      ],
+      "name": "Mycophenolate mofetil",
+      "use": "As an alternative to cyclophosphamide for mild to moderate kidney disease",
+      "watch": "Evidence comes from small pilot studies.",
+      "standing": "In use"
+    },
+    {
+      "text": "Older studies suggested plasma exchange could help in severe cases, but more recent evidence is mixed. Recent guidelines suggest against using it in addition to standard treatment.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Plasma exchange improves renal recovery rates in severe presentations in a randomized trial."
+        },
+        {
+          "src": "S4",
+          "quote": "Data on plasma exchange are inconsistent depending on the analysed trial populations but meta-analyses based on randomised controlled trials demonstrate a reduction of the risk of end-stage kidney disease at 1 year but not during long-term follow-up (LoE 1a)."
+        },
+        {
+          "src": "S7",
+          "quote": "we suggest against the use of plasma exchange in addition to the standard treatment in severe cases of MPA/GPA."
+        }
+      ],
+      "name": "Plasma exchange",
+      "use": "For severe disease, particularly with kidney involvement",
+      "watch": "Recent guidelines suggest against its routine use as the long-term benefit is unclear.",
+      "standing": "In use"
+    },
+    {
+      "text": "Tocilizumab has been used in a few cases of MPA. One small study found that combining it with high-dose steroids could lead to serious infections.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The purpose of this study is to report the efficacy and safety of a combination of tocilizumab (TCZ) and high-dose corticosteroid (CS) in two patients with microscopic polyangiitis (MPA)"
+        },
+        {
+          "src": "S13",
+          "quote": "However, the other patient had serious infection probably associated with the combination of TCZ and high-dose CS."
+        }
+      ],
+      "name": "Tocilizumab",
+      "use": "As a potential treatment for MPA",
+      "watch": "Evidence is from very small studies. It may increase the risk of serious infections when combined with high-dose steroids.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Microscopic polyangiitis is not an inherited condition. It is not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is MPA inherited?"
+    },
+    {
+      "text": "Research is ongoing to understand the genetic factors that may make some people more likely to develop the disease.",
+      "evidence": [
+        {
+          "src": "S34",
+          "quote": "The purpose of this study is to identify genes that increase the risk of developing vasculitis, a group of severe diseases that feature inflammation of blood vessels."
+        }
+      ],
+      "q": "Can we have a genetic test for MPA?"
+    },
+    {
+      "text": "Microscopic polyangiitis is not an inherited condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Does having a parent with MPA increase my child's risk?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Some treatments, like rituximab, can harm a developing baby.",
+      "evidence": [
+        {
+          "src": "S43",
+          "quote": "Embryo-Fetal toxicity: Can cause fetal harm. Advise females of reproductive potential of the potential risk to a fetus and use of effective contraception ( 5.11 )."
+        },
+        {
+          "src": "S33",
+          "quote": "The purpose of this study is to learn about the experience of women with vasculitis who become pregnant."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Within 5 years of diagnosis, 14% of patients with MPA or granulomatosis with polyangiitis will have a cardiovascular event.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Within 5 years of diagnosis of WG or MPA, 14% of patients will have a CV event."
+        }
+      ],
+      "title": "Daily life and monitoring"
+    },
+    {
+      "text": "Medicines that lower the immune system, used to treat MPA, can make it easier to catch infections. It is important to take care, for example by having the vaccinations that are advised.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The immunosuppressive treatment of AAV reduces the immune response to environmental pathogens"
+        },
+        {
+          "src": "S8",
+          "quote": "prophylactic measures, including vaccination and Pneumocystis pneumonia prevention, as well as strategies to mitigate glucocorticoid side effects, should be implemented in AAV management."
+        }
+      ],
+      "title": "Infection risk"
+    },
+    {
+      "text": "Feeling very tired is a common symptom of MPA.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fatigue: Frequent (79-30%)."
+        }
+      ],
+      "title": "Work and school"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should plasma exchange be used for severe MPA?",
+      "a": {
+        "text": "Some older studies and reviews suggest that plasma exchange can improve kidney recovery in severe cases of MPA.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Plasma exchange improves renal recovery rates in severe presentations in a randomized trial."
+          }
+        ]
+      },
+      "b": {
+        "text": "More recent guidelines suggest against using plasma exchange in addition to standard treatment, as the long-term benefit is not clear.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "we suggest against the use of plasma exchange in addition to the standard treatment in severe cases of MPA/GPA."
+          },
+          {
+            "src": "S4",
+            "quote": "Data on plasma exchange are inconsistent depending on the analysed trial populations but meta-analyses based on randomised controlled trials demonstrate a reduction of the risk of end-stage kidney disease at 1 year but not during long-term follow-up (LoE 1a)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the exact type of vasculitis I have, and how do you know?",
+        "Which organs are affected, and how severe is the damage?",
+        "What are the goals of treatment, and how will we know if it is working?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the main side effects of my medicines, and how can I manage them?",
+        "How often will I need blood tests and check-ups?",
+        "What signs of a relapse should I watch for, and what should I do if I see them?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "How long will I need to be on treatment?",
+        "What are the chances of the disease coming back, and how can we reduce that risk?",
+        "How can I protect my heart and kidneys in the long term?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The direct pathogenic role of anti-myeloperoxidase (MPO) antibodies has been proven in animal models.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The direct pathogenic role of anti-MPO antibodies has been proven in animal models"
+        },
+        {
+          "src": "S34",
+          "quote": "The purpose of this study is to identify genes that increase the risk of developing vasculitis"
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known which biomarkers are best for predicting when a relapse is about to happen. Research is ongoing to find reliable tests that can help doctors monitor the disease more accurately.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Further investigations to confirm our preliminary results are clearly warranted, including the reliability to predict disease relapses."
+        },
+        {
+          "src": "S6",
+          "quote": "Improved biomarkers are needed to assist in drug selection, monitoring and prognosis."
+        }
+      ]
+    },
+    {
+      "text": "The long-term effects of newer treatments like avacopan are still being studied. A survey in Japan is currently looking at the safety and effectiveness of using it for a long time.",
+      "evidence": [
+        {
+          "src": "S41",
+          "quote": "The purpose of this survey is evaluating the safety and efficacy of long-term administration of avacopan for Japanese patients with microscopic polyangiitis or granulomatosis with polyangiitis under actual conditions of use."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear whether treating a person when their ANCA levels rise, before they have any symptoms of a relapse, is the best way to prevent the disease from coming back. A study called PREP-ANCA is currently investigating this question.",
+      "evidence": [
+        {
+          "src": "S36",
+          "quote": "The PREP-ANCA study seeks to establish a more personalized treatment strategy for ANCA-associated vasculitides by assessing the efficacy of pre-emptive rituximab administration upon ANCA repositivity in preventing relapses in granulomatosis with polyangiitis and microscopic polyangiitis."
+        }
+      ]
+    },
+    {
+      "text": "We do not fully understand how getting older and the immune system changing with age affect how MPA starts and gets worse.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The role of immunosenescence and aging in AAV pathogenesis and progression is underexplored, despite potential implications in the understanding of the disease, and potentially for disease management."
+        }
+      ]
+    },
+    {
+      "text": "The best long-term maintenance treatment to minimize side effects is still an area of active research. Different medicines have different benefits and risks, and the optimal choice for each person is not always clear.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Future studies are warranted to determine the optimal maintenance immunosuppressive regimen to minimize side effects of immunosuppression."
+        }
+      ]
+    }
+  ]
+}

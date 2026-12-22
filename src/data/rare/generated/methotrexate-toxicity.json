@@ -1,0 +1,568 @@
+{
+  "orpha": "565782",
+  "slug": "methotrexate-toxicity",
+  "name": "Methotrexate toxicity",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:565782",
+      "url": "https://www.orpha.net/en/disease/detail/565782",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ortiz-Alvarez 2004: Guidelines for blood test monitoring of methotrexate toxicity in juvenile idiopathic arthritis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15570658/",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Young 2019: DAMPAned Methotrexate: A Case Report and Review of the Management of Acute Methotrexate Toxicity",
+      "url": "https://doi.org/10.1177/2054358119895078",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Purzycki 2025: Extracorporeal management of severe methotrexate toxicity and acute kidney injury in the absence of glucarpidase",
+      "url": "https://doi.org/10.1136/bcr-2025-267929",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Kotharu 2025: Methotrexate Toxicity Management in Polymyalgia Rheumatica: A Case Report",
+      "url": "https://doi.org/10.55729/2000-9666.1531",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Hamed 2022: Overview of Methotrexate Toxicity: A Comprehensive Literature Review",
+      "url": "https://doi.org/10.7759/cureus.29518",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Ouellette 2022: Fatal low-dose methotrexate toxicity: A case report and literature review",
+      "url": "https://doi.org/10.1111/dth.15945",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Chan 2025: Navigating methotrexate toxicity: Examining the therapeutic roles of folinic acid and glucarpidase",
+      "url": "https://doi.org/10.1111/bcp.16096",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Tome 2025: High-flux hemodialysis as rescue therapy for high-dose methotrexate toxicity: case series and clinical insights",
+      "url": "https://doi.org/10.3389/fmed.2025.1495705",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Kivity 2014: Clinical characteristics and risk factors for low dose methotrexate toxicity: a cohort of 28 patients",
+      "url": "https://doi.org/10.1016/j.autrev.2014.08.027",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Sparks 2017: Investigating methotrexate toxicity within a randomized double-blinded, placebo-controlled trial: Rationale and design of the Cardiovascular Inflammation Reduction Trial-Adverse Events (CIRT-AE) Study",
+      "url": "https://doi.org/10.1016/j.semarthrit.2017.02.003",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Wang 2020: Association between SLCO1A2 genetic variation and methotrexate toxicity in human rheumatoid arthritis treatment",
+      "url": "https://doi.org/10.1002/jbt.22513",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Bhargava 2023: Comparison of two doses of leucovorin in severe low-dose methotrexate toxicity - a randomized controlled trial",
+      "url": "https://doi.org/10.1186/s13075-023-03054-2",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Methotrexate toxicity is a harmful reaction to the drug methotrexate. It can happen at any age and is not inherited.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Methotrexate toxicity. ORPHA:565782.\nAge of onset: All ages.\nInheritance: Not applicable."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Methotrexate is a medicine used for many conditions, including cancers, rheumatoid arthritis, and ectopic pregnancy. Toxicity can occur at low or high doses and affects multiple body systems.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Methotrexate (MTX) is significantly more effective than and has a considerable advantage over placebo in patients with severe and persistent rheumatoid arthritis (RA). The drug is used to treat a variety of malignant disorders (leukemia and cancer of the lung, breast, and uterus) and ectopic pregnancy."
+        },
+        {
+          "src": "S10",
+          "quote": "Methotrexate (MTX) toxicity varies depending on factors such as dosing frequency (acute or repeated), dosage (low or high) and the administration route (oral, parenteral or intrathecal)."
+        }
+      ]
+    },
+    {
+      "text": "The kidneys are central to methotrexate clearance. When kidney function is poor, the drug builds up and causes more severe toxicity. High-dose methotrexate is especially risky for the kidneys.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "MTX is eliminated via the kidneys, which are capable of excretion and reabsorption within the renal tubules."
+        },
+        {
+          "src": "S10",
+          "quote": "Renal impairment can trigger or exacerbate MTX toxicity."
+        },
+        {
+          "src": "S6",
+          "quote": "Methotrexate (MTX) is widely used in oncology but carries a risk of severe nephrotoxicity, especially at high doses."
+        }
+      ]
+    },
+    {
+      "text": "Common signs include changes in liver enzymes, vomiting and stomach pain. In severe cases, the bone marrow can stop working well. This is the most serious side effect and carries the highest risk of death.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Decreased liver function: Frequent (79-30%). Vomiting: Frequent (79-30%). Abdominal pain: Frequent (79-30%). Elevated circulating hepatic transaminase concentration: Frequent (79-30%)."
+        },
+        {
+          "src": "S9",
+          "quote": "Myelosuppression is considered the most serious side effect with the highest risk of mortality."
+        }
+      ]
+    },
+    {
+      "text": "Treatment of severe methotrexate toxicity has three main goals: clearance of methotrexate from the bloodstream, folinic acid therapy, and organ treatment. Glucarpidase can decrease serum methotrexate concentrations by 90% to 95% within 15 minutes.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Treatment of severe MTX toxicity has three main goals: clearance of MTX from the bloodstream, folinic acid therapy, and organ treatment."
+        },
+        {
+          "src": "S10",
+          "quote": "Glucarpidase, a recombinant bacterial enzyme, has a high affinity for MTX and folate analogues in the intravascular or intrathecal systems. It decreases serum MTX concentrations by 90%-95% within 15 min."
+        }
+      ]
+    },
+    {
+      "text": "Risk factors include kidney problems, older age, not taking folic acid, and taking other medicines that interact with methotrexate. Serum levels of methotrexate do not correlate with toxicity, so folinic acid rescue therapy should be started as soon as methotrexate toxicity is suspected.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Risk factors for toxicity include renal insufficiency, advanced age, lack of folate supplementation, drug interactions, and medication errors."
+        },
+        {
+          "src": "S9",
+          "quote": "Importantly, serum levels of MTX do not correlate with toxicity; therefore, folinic acid rescue therapy should be started as soon as MTX toxicity is suspected."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Most common serious problem",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Pancytopenia was the most common manifestation of low dose MTX toxicity detected in 78.5% of the patients."
+        }
+      ],
+      "value": "Low blood counts"
+    },
+    {
+      "text": "Key risk factor",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Risk factors for toxicity include renal insufficiency, advanced age, lack of folate supplementation, drug interactions, and medication errors."
+        }
+      ],
+      "value": "Kidney problems"
+    },
+    {
+      "text": "Main antidote",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The preferred antidote for MTX poisoning is folinic acid."
+        }
+      ],
+      "value": "Folinic acid"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Methotrexate is a chemotherapy drug. It mainly works by blocking the folic acid cycle.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Methotrexate (MTX) is a chemotherapeutic agent that acts primarily by inhibiting the folic acid cycle."
+        }
+      ]
+    },
+    {
+      "text": "Methotrexate is removed by the kidneys. The kidney tubes can both excrete and reabsorb it.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "MTX is eliminated via the kidneys, which are capable of excretion and reabsorption within the renal tubules."
+        }
+      ]
+    },
+    {
+      "text": "Renal impairment can trigger or exacerbate methotrexate toxicity.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Renal impairment can trigger or exacerbate MTX toxicity."
+        }
+      ]
+    },
+    {
+      "text": "This causes symptoms like decreased liver function, vomiting, abdominal pain, and elevated circulating hepatic transaminase concentration.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Decreased liver function: Frequent (79-30%). Vomiting: Frequent (79-30%). Abdominal pain: Frequent (79-30%). Elevated circulating hepatic transaminase concentration: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Children",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Objective To assess the utility of the American College of Rheumatology guidelines for monitoring methotrexate (MTX)-related toxicity in a cohort of children with juvenile idiopathic arthritis (JIA)."
+        }
+      ],
+      "age": "Children",
+      "title": "Toxicity can occur in children taking methotrexate for conditions like juvenile idiopathic arthritis. Blood tests are used to monitor for liver and blood problems."
+    }
+  ],
+  "body": [
+    {
+      "text": "Liver",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Decreased liver function: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated circulating hepatic transaminase concentration: Frequent (79-30%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "The liver can be damaged, showing up as decreased liver function and elevated circulating hepatic transaminase concentration."
+    },
+    {
+      "text": "Kidneys",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal insufficiency: Occasional (29-5%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "The kidneys can be injured, showing up as renal insufficiency."
+    },
+    {
+      "text": "Blood and bone marrow",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Leukopenia: Occasional (29-5%). Megaloblastic anemia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Blood and bone marrow",
+      "name": "The blood can be affected, showing up as leukopenia and megaloblastic anemia."
+    },
+    {
+      "text": "Mouth and gut",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Vomiting: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abdominal pain: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Oral ulcer: Occasional (29-5%)."
+        }
+      ],
+      "part": "Mouth and gut",
+      "name": "The mouth and gut can be affected, causing vomiting, abdominal pain, and oral ulcers."
+    },
+    {
+      "text": "Lungs",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Interstitial pneumonitis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "The lungs can be affected, showing up as interstitial pneumonitis."
+    }
+  ],
+  "checks": [
+    {
+      "text": "Blood tests for liver and blood counts",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Eighty-nine patients with JIA treated with MTX were monitored prospectively: aspartate aminotransferase (AST), alanine aminotransferase (ALT), complete blood count (CBC), and differential blood count were measured prior to starting MTX, and then monthly."
+        }
+      ],
+      "organ": "Blood",
+      "test": "Liver enzymes and blood counts",
+      "who": "Children with juvenile idiopathic arthritis",
+      "start": "Before starting methotrexate",
+      "repeat": "Monthly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors suspect methotrexate toxicity based on blood tests. Low blood counts and raised liver enzymes are key signs.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Upon evaluation, he was found to have pancytopenia and transaminitis, raising concern for methotrexate toxicity."
+        }
+      ]
+    },
+    {
+      "text": "Blood levels of methotrexate do not always match how sick a person is. A normal level does not rule out serious toxicity.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Importantly, serum levels of MTX do not correlate with toxicity; therefore, folinic acid rescue therapy should be started as soon as MTX toxicity is suspected."
+        }
+      ]
+    },
+    {
+      "text": "Some methotrexate blood tests can also react with a breakdown product called DAMPA. This can make methotrexate levels look higher than they really are for much longer than the current guideline expects.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cross-reactivity between commercial methotrexate immunoassays with DAMPA led to falsely elevated methotrexate concentrations for much longer than expected based on the current guideline (5 days instead of"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Viral infection",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ninety-five percent of patients with SABT had symptoms consistent with a viral infection when the SABT was drawn and MTX dose was withheld until results had normalized on repeat testing."
+        }
+      ],
+      "name": "Viral infection"
+    },
+    {
+      "text": "Abnormal blood tests in children on methotrexate are often caused by a viral infection rather than the drug itself. Doctors may wait and see if the tests improve before blaming methotrexate.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ninety-five percent of patients with SABT had symptoms consistent with a viral infection when the SABT was drawn and MTX dose was withheld until results had normalized on repeat testing."
+        }
+      ],
+      "name": "Viral infection"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Folinic acid is the preferred antidote for methotrexate poisoning and is highly beneficial in preventing bone marrow suppression, stomach and gut problems, and nerve effects after high-dose methotrexate.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The preferred antidote for MTX poisoning is folinic acid."
+        },
+        {
+          "src": "S8",
+          "quote": "Leucovorin is highly beneficial in preventing myelosuppression, gastric toxicity, and neurotoxic effects after HD-MTX therapy."
+        },
+        {
+          "src": "S10",
+          "quote": "The required folinic acid dosage differs for low-dose and high-dose MTX toxicities."
+        }
+      ],
+      "name": "Folinic acid (leucovorin)",
+      "use": "To reverse methotrexate toxicity and protect healthy cells",
+      "watch": "The right dose depends on whether the methotrexate dose was low or high.",
+      "standing": "In use"
+    },
+    {
+      "text": "Glucarpidase is an enzyme that decreases serum methotrexate concentrations by 90% to 95% within 15 minutes. It is licensed for high plasma methotrexate levels in patients with compromised renal function who have delayed methotrexate elimination.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Glucarpidase has been licensed for the treatment of high plasma MTX levels of >1 μmol/L in patients with compromised renal function who have delayed MTX elimination."
+        },
+        {
+          "src": "S10",
+          "quote": "Glucarpidase, a recombinant bacterial enzyme, has a high affinity for MTX and folate analogues in the intravascular or intrathecal systems. It decreases serum MTX concentrations by 90%-95% within 15 min."
+        },
+        {
+          "src": "S10",
+          "quote": "Its use is limited by its significant cost and lack of availability."
+        }
+      ],
+      "name": "Glucarpidase",
+      "use": "To rapidly lower methotrexate levels in the blood when kidneys cannot clear it",
+      "watch": "It is expensive and not always available. It is mainly used for high-dose toxicity with kidney problems.",
+      "standing": "Approved"
+    },
+    {
+      "text": "High-flux haemodialysis can help clear high-dose methotrexate when glucarpidase is not easily available. More than one session may be needed because methotrexate levels in the blood can rise again.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "These findings suggest that HF-HD is an effective therapeutic option for HD-MTX toxicity management in settings where glucarpidase is not readily available, although repeated sessions may be required due to the observed rebound in serum methotrexate levels."
+        }
+      ],
+      "name": "Dialysis",
+      "use": "To remove methotrexate from the blood when kidneys are failing and glucarpidase is not available",
+      "watch": "Multiple sessions may be needed because methotrexate levels can rise again after a session.",
+      "standing": "In use"
+    },
+    {
+      "text": "Giving fluids, supporting kidney function and making the urine more alkaline are also important ways to manage methotrexate toxicity.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Additionally, fluid hydration, renal support and urine alkalinization are important adjunctive therapies for managing MTX toxicities."
+        }
+      ],
+      "name": "Fluids and urine alkalinization",
+      "use": "To help manage methotrexate toxicity",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Methotrexate toxicity is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this inherited?"
+    },
+    {
+      "text": "Some people have gene differences that make them more likely to have problems with methotrexate. Genetic variations in the SLCO1A2 gene are risk factors for methotrexate toxicity and contribute to the prediction of methotrexate-related toxicity in rheumatoid arthritis treatment.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Therefore, genetic variations in SLCO1A2 gene are risk factors for MTX toxicity and its information contributes to the prediction of MTX-related toxicity in RA treatment."
+        }
+      ],
+      "q": "Can genes affect the risk?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Lack of folate supplementation and medication errors are risk factors for methotrexate toxicity.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Risk factors for toxicity include renal insufficiency, advanced age, lack of folate supplementation, drug interactions, and medication errors."
+        }
+      ],
+      "title": "Daily habits"
+    },
+    {
+      "text": "Drug interactions are a risk factor for methotrexate toxicity.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Risk factors for toxicity include renal insufficiency, advanced age, lack of folate supplementation, drug interactions, and medication errors."
+        }
+      ],
+      "title": "Medicine safety"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How often should blood tests be done in children?",
+      "a": {
+        "text": "In one study of children with juvenile idiopathic arthritis, blood tests were taken before starting methotrexate and then monthly.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Eighty-nine patients with JIA treated with MTX were monitored prospectively: aspartate aminotransferase (AST), alanine aminotransferase (ALT), complete blood count (CBC), and differential blood count were measured prior to starting MTX, and then monthly."
+          }
+        ]
+      },
+      "b": {
+        "text": "One study found that routine blood tests every 4 to 8 weeks in children with juvenile idiopathic arthritis are unnecessarily frequent.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Conclusion Routine blood tests every 4 to 8 weeks in children with JIA are unnecessarily frequent."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Starting treatment",
+      "qs": [
+        "What are the signs of methotrexate toxicity I should watch for?",
+        "How often will I need blood tests, and what do they check?",
+        "Should I take folic acid, and if so, how much and when?"
+      ]
+    },
+    {
+      "when": "If I feel unwell",
+      "qs": [
+        "What symptoms mean I should call you or go to the hospital?",
+        "Should I stop taking methotrexate if I feel sick, or should I wait for your advice?",
+        "What other medicines or supplements could interact with methotrexate?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "How does my kidney function affect my methotrexate dose?",
+        "What should I do if I miss a dose or take it by mistake?",
+        "Are there any tests that can tell me if I am at higher risk of toxicity?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The role of low dose methotrexate in potential serious toxicities remains unclear despite its common use.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The role of low dose methotrexate (LDM) in potential serious toxicities remains unclear despite its common use."
+        }
+      ]
+    },
+    {
+      "text": "The best dose of folinic acid for severe low-dose methotrexate toxicity is not clear, varying from 15 to 25 mg every 6 hours.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Leucovorin (folinic acid) is a commonly used antidote for severe toxicity with low-dose methotrexate, but its optimum dose is unclear, varying from 15 to 25 mg every 6-h."
+        }
+      ]
+    }
+  ]
+}

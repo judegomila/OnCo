@@ -1,0 +1,527 @@
+{
+  "orpha": "3342",
+  "slug": "arterial-tortuosity-syndrome",
+  "name": "Arterial tortuosity syndrome",
+  "synonyms": [
+    "ATS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3342",
+      "url": "https://www.orpha.net/en/disease/detail/3342",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ajayan 2022: Anesthetic Management of a Patient With Arterial Tortuosity Syndrome Undergoing Cerebral Revascularization Surgery-A Case Report",
+      "url": "https://doi.org/10.1213/xaa.0000000000001593",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Alzayer 2026: Anesthetic management of an infant with arterial tortuosity syndrome undergoing combined laparoscopic procedures: a case report",
+      "url": "https://doi.org/10.3389/fped.2026.1929151",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Ekhator 2023: Arterial Tortuosity Syndrome: Unraveling a Rare Vascular Disorder",
+      "url": "https://doi.org/10.7759/cureus.44906",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Alshair 2024: Total pulmonary arterial reconstruction in a patient with arterial tortuosity syndrome affecting the pulmonary artery: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s13019-024-02905-6",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Allen 2009: Successful outcome in pregnancy with arterial tortuosity syndrome",
+      "url": "https://doi.org/10.1097/aog.0b013e3181a99e52",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Arterial tortuosity syndrome is a rare inherited connective tissue disorder that causes the body's large and medium-sized arteries to become elongated and twisted. This can lead to narrowed or bulging blood vessels.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Arterial tortuosity syndrome is a rare hereditary autosomal recessive connective tissue disorder characterized by elongation and tortuosity of the large- and medium-sized arteries."
+      },
+      {
+        "src": "S3",
+        "quote": "Arterial tortuosity syndrome (ATS) is a rare autosomal recessive connective-tissue disorder marked by elongation and tortuosity of major arteries, predisposing affected patients to aneurysm formation, stenosis, and arterial dissection."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Arterial tortuosity syndrome is a rare autosomal recessive condition caused by changes in the SLC2A10 gene. This gene makes a protein called GLUT10, which helps move vitamin C into cells. Without enough of this protein, the body cannot build strong collagen and elastin, which are the materials that keep blood vessels flexible and sturdy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Arterial tortuosity syndrome (ATS) is a rare autosomal recessive connective tissue disorder caused by pathogenic variants in SLC2A10, which encodes the glucose transporter GLUT10. Loss of functional GLUT10 is believed to impair elastin and collagen maturation in the arterial wall, leading to reduced vascular integrity and marked arterial tortuosity."
+        },
+        {
+          "src": "S4",
+          "quote": "The genetic cause of ATS has been linked to missense mutations in the SLC2A10 gene, which encodes the GLUT10 protein. This protein is essential for the transport of ascorbate, a cofactor in collagen and elastin biosynthesis."
+        }
+      ]
+    },
+    {
+      "text": "People with this syndrome often have a distinct look, including a long face, a high-arched roof of the mouth, and small jaws. Their skin may be very stretchy, and their joints may be loose. They may also have hernias, where part of the intestine pushes through a weak spot in the muscle wall.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Typical facial characteristics associated with ATS include a long face, down-slanted palpebral fissures, convex nasal ridge, full cheeks, micrognathia, high palate, and, in some cases, cleft palate or bifid uvula."
+        },
+        {
+          "src": "S3",
+          "quote": "Beyond vascular involvement, ATS is frequently associated with a distinctive pattern of connective tissue manifestations, including diaphragmatic hernia, hyperextensible skin, joint laxity, arachnodactyly, and characteristic craniofacial features such as micrognathia and a high-arched palate."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis involves physical exams and genetic testing. Because the condition is so rare, doctors may first suspect it based on a child's appearance or a family history of similar health issues. Once a specific gene change is found, it confirms the diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Molecular genetic testing is essential for the definitive diagnosis of ATS. Mutations in the SLC2A10 gene, which codes for the GLUT10 protein, are responsible for the disorder."
+        },
+        {
+          "src": "S3",
+          "quote": "At presentation, ATS was suspected based on craniofacial features and family history, and the diagnosis was later confirmed by genetic testing."
+        }
+      ]
+    },
+    {
+      "text": "There is no single medicine that cures the syndrome. Instead, care focuses on treating specific problems as they appear. This might include surgery. A team of specialists, including cardiologists and geneticists, works together to manage the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Currently, there are no specific targeted therapies available for ATS. The management approaches primarily involve symptom relief, blood pressure control, and surgical interventions."
+        },
+        {
+          "src": "S4",
+          "quote": "A coordinated effort from a team of clinical geneticists, cardiologists, ophthalmologists, orthopedists, and other specialists is essential for providing comprehensive care."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SLC2A10."
+        }
+      ],
+      "value": "SLC2A10"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy."
+        }
+      ],
+      "value": "Infancy or childhood"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the SLC2A10 gene affects a protein called GLUT10.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Arterial tortuosity syndrome (ATS) is a rare autosomal recessive connective tissue disorder caused by pathogenic variants in SLC2A10, which encodes the glucose transporter GLUT10."
+        }
+      ]
+    },
+    {
+      "text": "Without this protein, the body cannot build strong collagen and elastin, which are the materials that keep blood vessels flexible.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Loss of functional GLUT10 is believed to impair elastin and collagen maturation in the arterial wall, leading to reduced vascular integrity and marked arterial tortuosity."
+        }
+      ]
+    },
+    {
+      "text": "The blood vessels become long and twisted.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Arterial tortuosity syndrome is a rare hereditary autosomal recessive connective tissue disorder characterized by elongation and tortuosity of the large- and medium-sized arteries."
+        }
+      ]
+    },
+    {
+      "text": "These changes in the vessels can affect blood flow to the heart and lungs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The cardiovascular system serves as the primary source of morbidity and mortality in ATS. Prominent features encompass aortic tortuosity, tortuosity observed in other arteries, aortic root aneurysm, pulmonary artery stenosis, aortic stenosis, and autonomic dysfunction."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In early childhood, the condition may be noticed because of a heart murmur or a bluish tint to the skin. Some children have a distinct facial appearance.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Typically emerging in early childhood, common initial indications include cardiac murmurs or cyanosis."
+        },
+        {
+          "src": "S3",
+          "quote": "Physical examination revealed several craniofacial and connective tissue features suggestive of ATS, including an elongated facial appearance, micrognathia, a high-arched palate, arachnodactyly, and hyperextensible skin."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Early signs"
+    },
+    {
+      "text": "In childhood, the signs of connective tissue involvement become more pronounced, prompting the need for further assessment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The signs of connective tissue involvement become more pronounced with age, prompting the need for further assessment."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Growing signs"
+    },
+    {
+      "text": "Regular monitoring is essential to track the progression of the condition and its associated manifestations.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Regular surveillance is crucial to monitoring the progression of ATS and its associated manifestations."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Long-term monitoring"
+    }
+  ],
+  "body": [
+    {
+      "text": "The heart and major arteries are prominently affected. The aorta (the main artery from the heart) can become long and twisted, and the root of the aorta can bulge into an aneurysm.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Prominent features encompass aortic tortuosity, tortuosity observed in other arteries, aortic root aneurysm, pulmonary artery stenosis, aortic stenosis, and autonomic dysfunction."
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Cardiovascular"
+    },
+    {
+      "text": "The arteries that carry blood to the lungs can become obstructed, which can cause high blood pressure in the right side of the heart.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It results in right ventricular outflow obstruction with subsequent right ventricular hypertension, hypertrophy, dilation, and dysfunction."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Pulmonary"
+    },
+    {
+      "text": "The skin may be stretchy. Joints may be loose, and there may be other skeletal abnormalities.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Generalized connective tissue features include joint hypermobility, joint pain, cutis laxa (stretchable skin), inguinal hernia, diaphragmatic/sliding hernia, pectus deformity, arachnodactyly, scoliosis, and other skeletal abnormalities."
+        }
+      ],
+      "part": "Skin and bones",
+      "name": "Connective tissue"
+    }
+  ],
+  "checks": [
+    {
+      "text": "An ultrasound of the heart is recommended every three months until the age of five. After that, it is usually done once a year if the aortic diameters are within normal limits.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Echocardiography is recommended every three months until the age of five years, followed by annual assessments if aortic diameters are within normal limits (for arterial tortuosity, aneurysms, stenosis, or dilatation of aortic root)."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Echocardiography",
+      "who": "Children",
+      "start": "",
+      "repeat": "Every 3 months until age 5, then annually"
+    },
+    {
+      "text": "A scan of the blood vessels may be done once a year at first, and then every three years in older children and adults if things are stable.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "MRA or CT scans with 3D reconstructions may be done annually from birth or the time of diagnosis and every three years in older children and adults under stable conditions."
+        }
+      ],
+      "organ": "Blood vessels",
+      "test": "MRA or CT scan",
+      "who": "Older children and adults",
+      "start": "Birth or diagnosis",
+      "repeat": "Annually, then every 3 years"
+    },
+    {
+      "text": "Blood pressure should be checked at every visit to the doctor to make sure it is not too high.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Blood pressure measurement should be conducted at each visit for systemic hypertension."
+        }
+      ],
+      "organ": "Blood pressure",
+      "test": "Blood pressure measurement",
+      "who": "",
+      "start": "",
+      "repeat": "At each visit"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors may suspect the condition because of a child's physical appearance or because of a family history of similar health problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At presentation, ATS was suspected based on craniofacial features and family history, and the diagnosis was later confirmed by genetic testing."
+        }
+      ]
+    },
+    {
+      "text": "Scans are used to look at the shape of the blood vessels and assess the extent of vascular abnormalities.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Imaging plays a crucial role in diagnosing and assessing the extent of vascular abnormalities in ATS."
+        }
+      ]
+    },
+    {
+      "text": "The final diagnosis is made with a genetic test that looks for changes in the SLC2A10 gene. This test confirms that the condition is present.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Molecular genetic testing is essential for the definitive diagnosis of ATS. Mutations in the SLC2A10 gene, which codes for the GLUT10 protein, are responsible for the disorder."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Marfan syndrome",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "ATS is one of many conditions associated with arterial tortuosity, including Marfan syndrome and Loeys-Dietz syndrome."
+        }
+      ],
+      "name": "Marfan syndrome"
+    },
+    {
+      "text": "Loeys-Dietz syndrome",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "ATS is one of many conditions associated with arterial tortuosity, including Marfan syndrome and Loeys-Dietz syndrome."
+        }
+      ],
+      "name": "Loeys-Dietz syndrome"
+    },
+    {
+      "text": "Ehlers-Danlos syndrome",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The earliest reports of ATS in the literature were by Ertugrul and Beuren and were labeled as a unique subset of Ehlers-Danlos Syndrome due to the similarities in the musculoskeletal features."
+        }
+      ],
+      "name": "Ehlers-Danlos syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "These medicines may be considered for this condition, but it is not yet known if they work well for it.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Medical treatment with beta-adrenergic blockers or other medications like angiotensin-converting enzyme inhibitors (ACE-I) and angiotensin II receptor 1 (ATIIR1) antagonists such as losartan may be considered. However, the efficacy of these treatments in ATS has not been established."
+        }
+      ],
+      "name": "Beta-blockers and blood pressure medicines",
+      "use": "For this condition",
+      "watch": "Efficacy in ATS is not established.",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery may be needed to repair the aortic valve or to treat peripheral arteries.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Surgical treatment involving a valve-sparing procedure can be an option to prevent the need for chronic anticoagulation."
+        },
+        {
+          "src": "S7",
+          "quote": "We believe that surgical treatment provides the optimum outcomes when compared to transcather approaches especially when the peripheral arteries are involved."
+        }
+      ],
+      "name": "Surgical repair",
+      "use": "To repair the aortic valve or treat peripheral arteries",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For some narrowed arteries, a doctor may use a small balloon to widen the blood vessel.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In addition to surgical management catheter directed interventions can be used as well, mainly balloon dilation and stent placement in the tortuous stenotic segments."
+        }
+      ],
+      "name": "Balloon dilation",
+      "use": "To widen narrowed arteries",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is passed down in an autosomal recessive way. This means a child must inherit two copies of the changed gene, one from each parent, to have the condition. Parents who carry one copy are usually healthy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Homozygous or compound heterozygous mutations in SLC2A10 result in ATS, while heterozygous carriers typically do not show vascular anomalies."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with this condition are usually advised to avoid contact sports or activities that involve heavy straining.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Contact sports, competitive sports, and isometric exercise should be avoided."
+        }
+      ],
+      "title": "Physical activity"
+    },
+    {
+      "text": "Pregnancy can be high-risk for women with this condition.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "We describe the pregnancy and delivery with this high-risk connective tissue disorder involving generalized abnormalities of the vasculature."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Psychological issues, particularly in adolescence, may require psychological guidance.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Psychological issues, particularly in adolescence, may require psychological guidance."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Which treatment is better for narrowed lung arteries?",
+      "a": {
+        "text": "Surgery is often preferred because it provides more lasting results, especially when the smaller branches of the arteries are involved.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "We believe that surgical treatment provides the optimum outcomes when compared to transcather approaches especially when the peripheral arteries are involved."
+          }
+        ]
+      },
+      "b": {
+        "text": "Catheter-based treatments, like balloon dilation, are sometimes used to widen narrowed arteries.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "In addition to surgical management catheter directed interventions can be used as well, mainly balloon dilation and stent placement in the tortuous stenotic segments."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What specific tests do we need to check the health of our child's heart and blood vessels?",
+        "How often will we need to come in for scans or ultrasounds?",
+        "Who is the best specialist to lead our child's care?"
+      ]
+    },
+    {
+      "when": "When planning for the future",
+      "qs": [
+        "What are the risks for my other children or for future pregnancies?",
+        "Are there any activities or sports my child should avoid?",
+        "What signs should we watch for that mean we need to go to the hospital?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "What are the benefits and risks of the suggested surgery or procedure?",
+        "Are there any medicines that can help protect the blood vessels?",
+        "How will we know if a treatment is working?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There are no specific medicines that target the root cause of the condition yet.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Currently, there are no specific targeted therapies available for ATS."
+        }
+      ]
+    },
+    {
+      "text": "The clinical presentation and progression of this condition vary from person to person, so each case needs an individualized approach to management.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The variable clinical presentation and progression of ATS necessitate an individualized approach to management."
+        }
+      ]
+    }
+  ]
+}

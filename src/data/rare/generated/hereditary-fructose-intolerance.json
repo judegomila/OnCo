@@ -1,0 +1,506 @@
+{
+  "orpha": "469",
+  "slug": "hereditary-fructose-intolerance",
+  "name": "Hereditary fructose intolerance",
+  "synonyms": [
+    "Hereditary fructose-1-phosphate aldolase deficiency",
+    "Hereditary fructosemia"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:469",
+      "url": "https://www.orpha.net/en/disease/detail/469",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Bell 1987: Current practices and improved recommendations for treating hereditary fructose intolerance",
+      "url": "https://doi.org/10.1016/s0002-8223(21)03182-5",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Úbeda 2024: Clinical Practice Guidelines for the Diagnosis and Management of Hereditary Fructose Intolerance",
+      "url": "https://doi.org/10.3390/diseases12030044",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Maines 2025: The role of the analysis of sialotransferrin isoforms in the management of hereditary fructose intolerance: a systematic review",
+      "url": "https://doi.org/10.1007/s40200-024-01527-y",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Buziau 2020: Recent advances in the pathogenesis of hereditary fructose intolerance: implications for its treatment and the understanding of fructose-induced non-alcoholic fatty liver disease",
+      "url": "https://doi.org/10.1007/s00018-019-03348-2",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Singh 2022: Hereditary fructose intolerance: A comprehensive review",
+      "url": "https://doi.org/10.5409/wjcp.v11.i4.321",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Pinheiro 2021: Epidemiological aspects of hereditary fructose intolerance: A database study",
+      "url": "https://doi.org/10.1002/humu.24282",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Ferreira 2017: Hereditary fructose intolerance mimicking a biochemical phenotype of mucolipidosis: A review of the literature of secondary causes of lysosomal enzyme activity elevation in serum",
+      "url": "https://doi.org/10.1002/ajmg.a.38023",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Tang 2022: Estimation of hereditary fructose intolerance prevalence in the Chinese population",
+      "url": "https://doi.org/10.1186/s13023-022-02487-3",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Debray 2021: Effect of a high fructose diet on metabolic parameters in carriers for hereditary fructose intolerance",
+      "url": "https://doi.org/10.1016/j.clnu.2021.01.026",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "Debray 2018: Are heterozygous carriers for hereditary fructose intolerance predisposed to metabolic disturbances when exposed to fructose?",
+      "url": "https://doi.org/10.1093/ajcn/nqy092",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Janssen 2023: Quality of life of adult patients with hereditary fructose intolerance",
+      "url": "https://doi.org/10.1016/j.ymgme.2023.107701",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Izquierdo-García 2026: Dietary Patterns in a Nationwide Cohort of Patients with Hereditary Fructose Intolerance",
+      "url": "https://doi.org/10.3390/nu18050771",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Zuriaga 2024: Descriptive Analysis of Carrier and Affected Hereditary Fructose Intolerance in Women during Pregnancy",
+      "url": "https://doi.org/10.3390/healthcare12050573",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "NCT03655223: Early Check: Expanded Screening in Newborns",
+      "url": "https://clinicaltrials.gov/study/NCT03655223",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Hereditary fructose intolerance is an inherited condition caused by a loss of function in the aldolase B gene.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Hereditary fructose intolerance or hereditary fructosemia is an autosomal recessive metabolic disorder caused by a loss of function in the aldolase B gene."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hereditary fructose intolerance (HFI) is an autosomal recessive disorder caused by changes in the ALDOB gene, which lowers the enzyme aldolase B. Without this enzyme, the body cannot process fructose properly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hereditary fructose intolerance or hereditary fructosemia is an autosomal recessive metabolic disorder caused by a loss of function in the aldolase B gene."
+        },
+        {
+          "src": "S9",
+          "quote": "Hereditary fructose intolerance (HFI) is an inborn error of fructose metabolism of autosomal recessive inheritance caused by pathogenic variants in the ALDOB gene that lead to aldolase B deficiency in the liver, kidneys, and intestine."
+        }
+      ]
+    },
+    {
+      "text": "When a person with HFI eats fructose, the sugar builds up inside cells and drains the cell’s stored energy. This causes sudden illness such as sickness, stomach pain, and low blood sugar.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In patients with HFI, ingestion of fructose results in accumulation of Fru 1P and depletion of ATP, which are believed to cause symptoms, such as nausea, vomiting, hypoglycemia, and liver and kidney failure."
+        },
+        {
+          "src": "S4",
+          "quote": "Individuals with fructose intolerance may acutely experience postprandial symptoms such as hypoglycemia, vomiting, and abdominal distension."
+        }
+      ]
+    },
+    {
+      "text": "If fructose is eaten regularly over time, the liver and kidneys can become damaged even if the person feels fine. Long-term problems can include fatty liver, kidney tube trouble, slow growth, and gut symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Despite proper treatment, chronic complications such as fatty liver, Fanconi syndrome, growth deficiency, and irritable bowel syndrome may arise."
+        },
+        {
+          "src": "S8",
+          "quote": "Liver manifestations include an asymptomatic increase of transaminases, steatohepatitis and rarely liver failure. Renal involvement usually occurs in the form of proximal renal tubular acidosis and may lead to chronic renal insufficiency."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is a strict diet without fructose, sucrose, or sorbitol. People who follow the diet closely are expected to live normally, though some still develop liver fat because of the missing enzyme.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The crux of HFI management lies in the absolute avoidance of foods containing fructose, sucrose, and sorbitol (FSS)."
+        },
+        {
+          "src": "S8",
+          "quote": "Patients with HFI who adhere strictly to FSS free diet have an excellent prognosis with a normal lifespan."
+        },
+        {
+          "src": "S7",
+          "quote": "Both aldolase B-deficient mice (fed a very low fructose diet) and HFI patients (treated with a fructose-restricted diet) displayed greater intrahepatic fat content when compared to controls."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Very common symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abdominal pain: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Stomach pain"
+    },
+    {
+      "text": "Most people inherit two changed copies of the gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "One estimate says this disorder affects 1 in 20,000 people.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This disorder affects 1 in 20,000 people, constituting a rare disease with a favorable prognosis through adherence to a fructose-free diet."
+        }
+      ],
+      "value": "About 1 in 20,000"
+    },
+    {
+      "text": "Avoiding fructose, sucrose, and sorbitol is the core of daily care.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The crux of HFI management lies in the absolute avoidance of foods containing fructose, sucrose, and sorbitol (FSS)."
+        }
+      ],
+      "value": "Fructose-free diet"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the ALDOB gene means the body makes too little of the enzyme aldolase B.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "pathogenic variants in the ALDOB gene that lead to aldolase B deficiency in the liver, kidneys, and intestine"
+        }
+      ]
+    },
+    {
+      "text": "After eating fructose, fructose-1-phosphate builds up in the body.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "ingestion of fructose results in accumulation of Fru 1P and depletion of ATP"
+        }
+      ]
+    },
+    {
+      "text": "The build-up of fructose-1-phosphate and a drop in ATP are believed to cause symptoms.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "accumulation of Fru 1P and depletion of ATP, which are believed to cause symptoms"
+        }
+      ]
+    },
+    {
+      "text": "Symptoms can include nausea, vomiting, low blood sugar, and liver and kidney failure.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "symptoms, such as nausea, vomiting, hypoglycemia, and liver and kidney failure"
+        }
+      ]
+    }
+  ],
+  "ages": [],
+  "body": [
+    {
+      "text": "The liver can swell, store extra fat, or in severe cases fail.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Occasional (29-5%)."
+        },
+        {
+          "src": "S8",
+          "quote": "Liver manifestations include an asymptomatic increase of transaminases, steatohepatitis and rarely liver failure."
+        }
+      ],
+      "part": "liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Kidneys can develop tube problems that leak useful substances, sometimes leading to long-term kidney weakness.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Renal involvement usually occurs in the form of proximal renal tubular acidosis and may lead to chronic renal insufficiency."
+        }
+      ],
+      "part": "kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "The gut can react with diarrhoea, constipation, and bloating.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Diarrhea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Constipation: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abdominal distention: Occasional (29-5%)."
+        }
+      ],
+      "part": "gut",
+      "name": "Gut"
+    },
+    {
+      "text": "Blood phosphate can fall, while uric acid and magnesium can rise, and clotting may be affected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypophosphatemia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hyperuricemia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypermagnesemia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the coagulation cascade: Occasional (29-5%)."
+        }
+      ],
+      "part": "blood",
+      "name": "Blood"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors look at symptoms to help identify the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Our aim was to compile pertinent information on the differential diagnosis of this pathology based on patient symptoms, facilitating the development of a diagnostic algorithm for early identification."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test is preferred to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "For confirmation, a genetic test is favored over the measurement of aldolase B activity in the liver biopsy specimen."
+        }
+      ]
+    },
+    {
+      "text": "Early detection of the disease poses significant challenges.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, early detection of the disease poses significant challenges."
+        }
+      ]
+    },
+    {
+      "text": "A voluntary screening programme called Early Check tests newborns for a selected panel of conditions.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Early Check provides voluntary screening of newborns for a selected panel of conditions."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "In one reported case, HFI looked like a storage disease called mucolipidosis because several blood tests were unusual.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "We describe a patient with failure to thrive, hepatomegaly, liver dysfunction, and elevation of multiple plasma lysosomal enzyme activities mimicking mucolipidosis II or III, in whom a diagnosis of hereditary fructose intolerance (HFI) was ultimately obtained."
+        }
+      ],
+      "name": "Storage diseases"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "People with this condition must follow a diet for life. They must avoid foods that contain fructose, sucrose, and sorbitol.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The crux of HFI management lies in the absolute avoidance of foods containing fructose, sucrose, and sorbitol (FSS)."
+        },
+        {
+          "src": "S17",
+          "quote": "Treatment consists of a lifelong diet restricted in fructose, sucrose, and sorbitol (FSS)."
+        }
+      ],
+      "name": "Fructose, sucrose, and sorbitol-free diet",
+      "use": "Treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Regular talks with a dietitian help families keep track of hidden sugars in food, drinks, and medicines.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Repeated dietary counseling is advocated with regard to allowed foods, sweeteners, and medications to ensure long-term dietary compliance."
+        }
+      ],
+      "name": "Dietary counselling",
+      "use": "Help maintain safe food choices",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "HFI is passed down in an autosomal recessive way, meaning a child needs two changed copies of the ALDOB gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S9",
+          "quote": "autosomal recessive inheritance caused by pathogenic variants in the ALDOB gene"
+        }
+      ],
+      "q": "Is my child’s condition autosomal recessive?"
+    },
+    {
+      "text": "People who carry one copy are called heterozygotes or carriers.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Six heterozygotes for HFI (hHFI) and 6 controls (Ctrl) were studied"
+        },
+        {
+          "src": "S14",
+          "quote": "Eight subjects heterozygous for HFI (hHFI; 4 men, 4 women) and 8 control subjects"
+        }
+      ],
+      "q": "Could I be a carrier?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Adults with HFI had a generally good quality of life, but scored lower on vitality and general mental health.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Although patients with HFI showed to have a generally good quality of life, they scored lower on vitality and general mental health, and reported a greater social impact of the disease."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "Pregnant women with HFI may face nausea, vomiting, and cravings, and some continue to have liver issues after delivery.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Pregnant women with HFI did not significantly differ in physical and emotional states, except for nausea, vomiting, and cravings."
+        },
+        {
+          "src": "S18",
+          "quote": "Post-pregnancy, HFI patients and carriers exhibited persistent hepatic issues."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How common is HFI?",
+      "a": {
+        "text": "One guideline puts the overall figure near 1 in 20,000.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "This disorder affects 1 in 20,000 people, constituting a rare disease with a favorable prognosis through adherence to a fructose-free diet."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another study estimates it is much rarer in the Chinese population, around 1 in 504,678.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "The estimated Chinese HFI prevalence was approximately 1/504,678, which was much lower than that for non-Finland European (1/23,147), Finnish in Finland (1/55,539), admixed American (1/132,801) and Ashkenazi Jewish (1/263,150) populations."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is my child’s exact ALDOB gene result?",
+        "Which foods and medicines contain hidden fructose?",
+        "Who will monitor the liver and kidneys?"
+      ]
+    },
+    {
+      "when": "During everyday care",
+      "qs": [
+        "How often should we meet a dietitian?",
+        "What should we do if my child vomits after a meal?",
+        "Can my child take part in school trips safely?"
+      ]
+    },
+    {
+      "when": "Looking ahead",
+      "qs": [
+        "Should siblings be offered carrier testing?",
+        "Will my child’s care move smoothly into adulthood?",
+        "Are there any emerging treatments we should watch for?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet settled which sialotransferrin isoform is most valuable for monitoring HFI patients.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There is no consensus about which isoform of sialoTf is more valuable for monitoring HFI patients."
+        }
+      ]
+    }
+  ]
+}

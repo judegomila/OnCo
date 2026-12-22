@@ -1,0 +1,468 @@
+{
+  "orpha": "101102",
+  "slug": "charcot-marie-tooth-disease-type-2h",
+  "name": "Charcot-Marie-Tooth disease type 2H",
+  "synonyms": [
+    "AR-CMT2C",
+    "Autosomal recessive axonal CMT4C2",
+    "Axonal Charcot-Marie-Tooth disease with pyramidal involvement",
+    "CMT2H"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:101102",
+      "url": "https://www.orpha.net/en/disease/detail/101102",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Pareyson 2009: Diagnosis, natural history, and management of Charcot-Marie-Tooth disease",
+      "url": "https://doi.org/10.1016/s1474-4422(09)70110-3",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Laurá 2018: Prevalence and orthopedic management of foot and ankle deformities in Charcot-Marie-Tooth disease",
+      "url": "https://doi.org/10.1002/mus.25724",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Hoyle 2015: The genetics of Charcot-Marie-Tooth disease: current trends and future implications for diagnosis and management",
+      "url": "https://doi.org/10.2147/tacg.s69969",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Chetlin 2004: Resistance training effectiveness in patients with Charcot-Marie-Tooth disease: recommendations for exercise prescription",
+      "url": "https://doi.org/10.1016/j.apmr.2003.12.025",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Corrado 2016: Rehabilitation Management of the Charcot-Marie-Tooth Syndrome: A Systematic Review of the Literature",
+      "url": "https://doi.org/10.1097/md.0000000000003278",
+      "kind": "guideline"
+    },
+    "S28": {
+      "label": "Johnson 2014: Quality-of-life in Charcot-Marie-Tooth disease: the patient's perspective",
+      "url": "https://doi.org/10.1016/j.nmd.2014.06.433",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Charcot-Marie-Tooth disease type 2H is an inherited nerve condition. It is caused by changes in the GDAP1 gene and is inherited in an autosomal recessive way.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Charcot-Marie-Tooth disease type 2H. ORPHA:101102. Also called: AR-CMT2C; Autosomal recessive axonal CMT4C2; Axonal Charcot-Marie-Tooth disease with pyramidal involvement; CMT2H."
+      },
+      {
+        "src": "S1",
+        "quote": "Genes: GDAP1."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Charcot-Marie-Tooth disease type 2H is a form of an inherited nerve disorder. It is an axonal neuropathy and is associated with pyramidal involvement. The condition is caused by changes in the GDAP1 gene and is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Also called: AR-CMT2C; Autosomal recessive axonal CMT4C2; Axonal Charcot-Marie-Tooth disease with pyramidal involvement; CMT2H."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: GDAP1."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "This condition is very rare, with fewer than one case per million people worldwide. Symptoms typically begin in childhood. It causes slowly progressive wasting, weakness, and sensory loss in the arms and legs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        },
+        {
+          "src": "S4",
+          "quote": "Clinically, it is characterized by slowly progressive distal wasting, weakness, and sensory loss affecting the lower and upper limbs."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis usually involves a combination of clinical examination, nerve conduction studies, and genetic testing. Nerve conduction studies help classify the neuropathy as axonal or demyelinating.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnostic approach requires careful assessment of clinical presentation and mode of inheritance, nerve-conduction studies, and DNA testing"
+        },
+        {
+          "src": "S5",
+          "quote": "Motor conduction velocities on nerve conduction study are particularly helpful to classify sensorimotor polyneuropathies into demyelinating versus axonal pathophysiological subtypes."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no specific drug treatment for Charcot-Marie-Tooth disease type 2H. Management is supportive and focuses on rehabilitation and surgical procedures for skeletal deformities.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there is no drug therapy for Charcot-Marie-Tooth disease, and rehabilitation therapy and surgical procedures for skeletal deformities are the only available treatments"
+        },
+        {
+          "src": "S5",
+          "quote": "Treatment for patients with CMT is essentially supportive at this point."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "value": "Childhood"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: GDAP1."
+        }
+      ],
+      "value": "GDAP1"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way and is caused by changes in the GDAP1 gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: GDAP1."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The condition is described as an axonal Charcot-Marie-Tooth disease.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Also called: AR-CMT2C; Autosomal recessive axonal CMT4C2; Axonal Charcot-Marie-Tooth disease with pyramidal involvement; CMT2H."
+        }
+      ]
+    },
+    {
+      "text": "This leads to symptoms like weakness, wasting, and loss of sensation, usually starting in the feet and legs and slowly moving up the body.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinically, it is characterized by slowly progressive distal wasting, weakness, and sensory loss affecting the lower and upper limbs."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms typically begin in childhood, often with tripping, ankle twisting, or clumsiness when walking.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        },
+        {
+          "src": "S8",
+          "quote": "The disease starts in the first decade, with a distal involvement of the lower limbs, associated with hypotony and hyposthenia; the first symptoms are: tripping on the forefoot, ankle twisting, clumsiness when walking, calves cramps"
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Over time: The condition is slowly progressive. Weakness and sensory loss can spread to the upper limbs, and foot deformities like high arches and hammer toes may develop.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinically, it is characterized by slowly progressive distal wasting, weakness, and sensory loss affecting the lower and upper limbs."
+        },
+        {
+          "src": "S8",
+          "quote": "in time, the stepping horse-like gait appears. Other evidence includes foot deformities, such as hammer-like toes and hollow feet."
+        }
+      ],
+      "age": "Progression",
+      "title": "Progression"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition is described as an axonal Charcot-Marie-Tooth disease.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Also called: AR-CMT2C; Autosomal recessive axonal CMT4C2; Axonal Charcot-Marie-Tooth disease with pyramidal involvement; CMT2H."
+        }
+      ],
+      "part": "Nerves",
+      "name": "Nerves"
+    },
+    {
+      "text": "The condition is characterized by slowly progressive distal wasting and weakness affecting the lower and upper limbs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinically, it is characterized by slowly progressive distal wasting, weakness, and sensory loss affecting the lower and upper limbs."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "Foot problems are common. These include high arches, curled toes, inward-turning heels, and loose ankles. These issues are a main cause of disability in Charcot-Marie-Tooth disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Foot deformities, namely forefoot cavus, clawtoes, hindfoot varus, and ankle instability, are frequently observed and are a major source of the disability associated with CMT"
+        }
+      ],
+      "part": "Feet",
+      "name": "Feet"
+    },
+    {
+      "text": "The condition is described as having pyramidal involvement.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Also called: AR-CMT2C; Autosomal recessive axonal CMT4C2; Axonal Charcot-Marie-Tooth disease with pyramidal involvement; CMT2H."
+        }
+      ],
+      "part": "Brain and spinal cord",
+      "name": "Brain and spinal cord"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors must carefully check the symptoms. They also need to see how the condition runs in the family.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnostic approach requires careful assessment of clinical presentation and mode of inheritance"
+        }
+      ]
+    },
+    {
+      "text": "Nerve conduction studies are done to see how fast electrical signals travel through the nerves. This helps to tell if the problem is with the myelin (the covering of the nerve) or the axon (the core of the nerve).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnostic approach requires careful assessment of clinical presentation and mode of inheritance, nerve-conduction studies, and DNA testing"
+        },
+        {
+          "src": "S5",
+          "quote": "Motor conduction velocities on nerve conduction study are particularly helpful to classify sensorimotor polyneuropathies into demyelinating versus axonal pathophysiological subtypes."
+        }
+      ]
+    },
+    {
+      "text": "The diagnostic approach requires DNA testing. The gene associated with this condition is GDAP1.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnostic approach requires careful assessment of clinical presentation and mode of inheritance, nerve-conduction studies, and DNA testing"
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: GDAP1."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Charcot-Marie-Tooth disease looks very similar in most people. Symptoms alone are not enough to tell which genetic type a person has.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Generally speaking, however, CMT clinical presentations are remarkably similar, and there is not enough phenotypic discriminatory value to rely on clinical clues alone for diagnosis of genetic type."
+        }
+      ],
+      "name": "Other types of Charcot-Marie-Tooth disease"
+    },
+    {
+      "text": "Nerve tests can confirm nerve damage. They can also rule out other conditions. These include hereditary motor neuropathy or distal myopathy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "EDx can be used to confirm a clinically suspected sensorimotor polyneuropathy and exclude other possible mimicking conditions such as hereditary motor neuropathy or distal myopathy."
+        }
+      ],
+      "name": "Other inherited nerve conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Resistance training has been shown to improve strength and daily activities in people with Charcot-Marie-Tooth disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Resistance training improved strength and ADLs equally in men and women."
+        },
+        {
+          "src": "S8",
+          "quote": "strength or endurance trainings improve functionality and ADLs of affected patients"
+        }
+      ],
+      "name": "Physical therapy and exercise",
+      "use": "To improve strength and daily activities",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Braces for the ankle and foot can help people walk more easily. This is useful if the muscles that lift the foot are weak. These braces are the first treatment for foot problems in Charcot-Marie-Tooth disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The indication for surgery is usually determined by failure of conservative measures, such as physical therapy and use of orthoses, which are first‐line treatments for foot deformities in CMT."
+        },
+        {
+          "src": "S5",
+          "quote": "Ankle foot orthoses can improve walking economy in patients with significant ankle dorsiflexion weakness."
+        }
+      ],
+      "name": "Orthoses",
+      "use": "To improve walking economy in patients with significant ankle dorsiflexion weakness",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Many people with Charcot-Marie-Tooth disease need surgery. This is to fix severe foot problems. Doctors usually suggest surgery only if other treatments fail. These other treatments include physical therapy and braces.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Orthopedic surgery is frequently required for CMT patients to correct severe foot deformities."
+        },
+        {
+          "src": "S4",
+          "quote": "The indication for surgery is usually determined by failure of conservative measures, such as physical therapy and use of orthoses, which are first‐line treatments for foot deformities in CMT."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To correct severe foot deformities",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Resistance training improved strength and activities of daily living equally in men and women with Charcot-Marie-Tooth disease.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Resistance training improved strength and ADLs equally in men and women."
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "Many symptoms affect the quality of life for adults with Charcot-Marie-Tooth disease.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "There are multiple symptoms that impact Charcot-Marie-Tooth quality-of-life in adults."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of Charcot-Marie-Tooth disease does my child have?",
+        "What does this mean for my child's future?",
+        "What tests do we need to do to confirm the diagnosis?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "What kind of physical therapy would be best for my child?",
+        "Does my child need an ankle-foot orthosis?",
+        "When would surgery be considered for foot problems?"
+      ]
+    },
+    {
+      "when": "When thinking about the family",
+      "qs": [
+        "Should my other children be tested?",
+        "What are the chances of my future children having this condition?",
+        "Can we speak to a genetic counselor?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is currently no medicine to treat Charcot-Marie-Tooth disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, there is no drug therapy for Charcot-Marie-Tooth disease"
+        }
+      ]
+    }
+  ]
+}

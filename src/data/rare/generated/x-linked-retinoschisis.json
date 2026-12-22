@@ -1,0 +1,714 @@
+{
+  "orpha": "792",
+  "slug": "x-linked-retinoschisis",
+  "name": "X-linked retinoschisis",
+  "synonyms": [
+    "X-linked juvenile retinoschisis",
+    "XLRS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:792",
+      "url": "https://www.orpha.net/en/disease/detail/792",
+      "kind": "orphanet"
+    },
+    "S4": {
+      "label": "Sen 2020: Surgical management of a large retinal cyst in X-linked retinoschisis with internal drainage: Report of an unusual case",
+      "url": "https://doi.org/10.4103/ijo.ijo_2336_19",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Babu 2018: Commentary: Nuances in management of rhegmatogenous retinal detachment in X-linked juvenile retinoschisis",
+      "url": "https://doi.org/10.4103/ijo.ijo_1492_18",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Ben 2026: Surgical management of vitreoretinal complications in X-linked retinoschisis: long-term outcomes in a pediatric population",
+      "url": "https://doi.org/10.1007/s00417-026-07376-0",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Rao 2018: Congenital X-Linked Retinoschisis: An Updated Clinical Review",
+      "url": "https://doi.org/10.22608/apo.201803",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Vijayasarathy 2022: Of men and mice: Human X-linked retinoschisis and fidelity in mouse modeling",
+      "url": "https://doi.org/10.1016/j.preteyeres.2021.100999",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Ku 2023: X-Linked Retinoschisis",
+      "url": "https://doi.org/10.1101/cshperspect.a041288",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Grigg 2020: Outcome measures in juvenile X-linked retinoschisis: A systematic review",
+      "url": "https://doi.org/10.1038/s41433-020-0848-6",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Tsang 2018: X-linked Juvenile Retinoschisis",
+      "url": "https://doi.org/10.1007/978-3-319-95046-4_10",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Wakabayashi 2023: Typical and atypical clinical presentations of X-Linked retinoschisis: A case series and literature review",
+      "url": "https://doi.org/10.1016/j.survophthal.2023.01.008",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Fortunato 2023: X-linked retinoschisis: mutation spectrum and genotype-phenotype relationship in an Italian pediatric cohort",
+      "url": "https://doi.org/10.1080/13816810.2022.2141790",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Bakr 2026: Outcomes of Vitreoretinal Surgery for X-Linked Retinoschisis: A Systematic Review and Meta-Analysis of the Current Literature",
+      "url": "https://doi.org/10.4103/joco.joco_322_25",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Cukras 2018: Retinal AAV8-RS1 Gene Therapy for X-Linked Retinoschisis: Initial Findings from a Phase I/IIa Trial by Intravitreal Delivery",
+      "url": "https://doi.org/10.1016/j.ymthe.2018.05.025",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Xiao 2016: X-Linked Retinoschisis: Phenotypic Variability in a Chinese Family",
+      "url": "https://doi.org/10.1038/srep20118",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Chen 2014: Novel mutations of the RS1 gene in a cohort of Chinese families with X-linked retinoschisis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24505212/",
+      "kind": "study"
+    },
+    "S30": {
+      "label": "Liang 2026: Subretinal Gene Therapy for X-Linked Retinoschisis",
+      "url": "https://doi.org/10.1056/nejmoa2515953",
+      "kind": "study"
+    },
+    "S31": {
+      "label": "Kiraly 2023: Morphological and functional parameters in X-linked retinoschisis patients-A multicentre retrospective cohort study",
+      "url": "https://doi.org/10.3389/fmed.2023.1331889",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "X-linked retinoschisis is an inherited eye condition that causes the inner layers of the retina to split, forming fluid-filled cavities. It occurs exclusively in males, leading to reduced central vision that usually begins in childhood.",
+    "evidence": [
+      {
+        "src": "S14",
+        "quote": "X-linked juvenile retinoschisis (XLRS) occurs exclusively in males and is characterized by visual loss that begins in early childhood; patients are usually school-age and are experiencing visual disturbances, especially in reading."
+      },
+      {
+        "src": "S10",
+        "quote": "XLRS causes bilateral reduced acuities from young age, and on clinical exam and by ocular coherence tomography (OCT) the neurosensory retina shows foveo-macular cystic schisis cavities in the outer plexiform (OPL) and inner nuclear layers (INL)."
+      },
+      {
+        "src": "S4",
+        "quote": "X-linked retinoschisis (XLRS) is a retinal dystrophy caused by the mutation in the RS1 gene and results in schisis or splitting of the inner layers of the retina."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "X-linked retinoschisis is an inherited retinal dystrophy caused by loss-of-function mutations in the RS1 gene on the X chromosome. The condition is characterised by splitting of the superficial retinal layers, most notably in the macula, which disrupts synaptic signal transmission from photoreceptors to bipolar cells.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "It results from loss-of-function RS1 gene mutations on the X-chromosome."
+        },
+        {
+          "src": "S10",
+          "quote": "INL disorganization disrupts synaptic signal transmission from photoreceptors to ON-bipolar cells, and this reduces the electroretinogram (ERG) bipolar b-wave disproportionately to photoreceptor a-wave changes."
+        },
+        {
+          "src": "S9",
+          "quote": "CXLRS is an X-linked inherited retinal degeneration characterized by splitting of the superficial layers of the retina."
+        },
+        {
+          "src": "S11",
+          "quote": "The condition was first observed in two affected brothers by Josef Haas in 1898 and is clinically diagnosed by characteristic intraretinal cysts arranged in a petaloid \"spoke-wheel\" pattern centered in the macula."
+        }
+      ]
+    },
+    {
+      "text": "The disease typically presents in infancy or school-age with variable severity. Most patients show a characteristic 'spoke-wheel' pattern of cystic cavities in the macula. While the majority of retinal cavities remain stable throughout life, a subset of patients will progress to peripheral retinoschisis, which can lead to complications such as vitreous haemorrhage and retinal detachment.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The condition was first observed in two affected brothers by Josef Haas in 1898 and is clinically diagnosed by characteristic intraretinal cysts arranged in a petaloid \"spoke-wheel\" pattern centered in the macula."
+        },
+        {
+          "src": "S9",
+          "quote": "The majority of retinoschisis cavities remain stable throughout life and may spontaneously collapse. However, a select number of patients progress to macula-involving peripheral retinoschisis, rhegmatogenous, and combined tractional-rhegmatogenous detachments that require further intervention."
+        },
+        {
+          "src": "S10",
+          "quote": "XLRS manifests between infancy and school-age with variable phenotypic presentation and without reliable genotype-phenotype correlations."
+        },
+        {
+          "src": "S15",
+          "quote": "Relatively common features reported include rhegmatogenous or tractional retinal detachment, vitreous hemorrhage, retinal pigment epithelial changes, vitreous veils, and various retinal vascular abnormalities with or without exudation."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually made through clinical examination and optical coherence tomography (OCT), which reveals the characteristic intraretinal splitting. Genetic testing for the RS1 gene is used to confirm the diagnosis and provide genetic counselling. The electroretinogram (ERG) typically shows an 'electronegative' response, where the b-wave is disproportionately reduced compared to the a-wave.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "When clinical electroretinogram (ERG) testing began in the 1960s, XLRS was noted to have a characteristic reduction of the dark-adapted b-wave amplitude despite normal or usually nearly normal a-wave amplitudes, which became known as the \"electronegative ERG response\" of XLRS disease."
+        },
+        {
+          "src": "S12",
+          "quote": "Identifying the causative mutation is helpful in confirming diagnosis and genetic counselling."
+        },
+        {
+          "src": "S26",
+          "quote": "Importantly, OCT has proven vital for XLRS diagnosis in children."
+        },
+        {
+          "src": "S10",
+          "quote": "XLRS causes bilateral reduced acuities from young age, and on clinical exam and by ocular coherence tomography (OCT) the neurosensory retina shows foveo-macular cystic schisis cavities in the outer plexiform (OPL) and inner nuclear layers (INL)."
+        }
+      ]
+    },
+    {
+      "text": "Current medical management is limited. Carbonic anhydrase inhibitors (such as dorzolamide or acetazolamide) have been used to reduce cystic changes, though results in clinical trials have been mixed. For severe complications like retinal detachment or persistent vitreous haemorrhage, vitreoretinal surgery is required, though it often requires multiple procedures.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Although several advances have been made over the past several decades, medical therapy remains limited to case series‒based carbonic anhydrase therapy and prophylactic laser retinopexy."
+        },
+        {
+          "src": "S18",
+          "quote": "Vitreoretinal surgery for XLRS-related complications can achieve favorable final anatomical outcomes in most cases, although multiple procedures are frequently required and visual recovery is variable and often modest."
+        },
+        {
+          "src": "S12",
+          "quote": "The second group reporting VA outcomes was for studies assessing the effects of topical or systemic carbonic anhydrase inhibitors (Table ). Yang et al.’s was the only one of six studies in this group to report no improvement with carbonic anhydrase inhibitors. The other five studies all reported significant improvement in VA."
+        },
+        {
+          "src": "S12",
+          "quote": "Andreuzzi et al. 36 17 (47.2%) Retrospective Intervention BCVA OCT (qualitative) Carbonic anhydrase inhibitors type (number of patients) Dorzolamide (31) Brinzolamide (3) Acetazolamide (1) Combination (1)"
+        },
+        {
+          "src": "S8",
+          "quote": "Surgical indications were categorized as retinal detachment (RD), progressive macular schisis, or persistent vitreous hemorrhage (VH)."
+        }
+      ]
+    },
+    {
+      "text": "Gene therapy is an active area of research. Early phase I/II trials using intravitreal delivery of AAV vectors showed safety but limited functional improvement. More recent studies using subretinal delivery have shown structural improvements, such as the closure of macular cavities, though long-term functional benefits are still being evaluated.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Two human phase I/II therapeutic XLRS gene augmentation studies were initiated; and although these did not yield definitive improvement in visual function, they gave significant new knowledge and experience, which positions the field for further near-term clinical testing with enhanced, next-generation gene therapy for XLRS patients."
+        },
+        {
+          "src": "S30",
+          "quote": "SS-OCT imaging showed closure of the macular schisis cavity by week 13 in the treated eye in all 12 patients."
+        },
+        {
+          "src": "S19",
+          "quote": "The eye of each participant with worse acuity (≤63 letters; Snellen 20/63) received the AAV8-RS1 gene vector by intravitreal injection."
+        },
+        {
+          "src": "S19",
+          "quote": "The investigational product was generally well tolerated in all but one individual."
+        },
+        {
+          "src": "S30",
+          "quote": "No clinically meaningful changes in the function of photoreceptor and bipolar cells or macular retinal sensitivity were observed in the treated eyes."
+        },
+        {
+          "src": "S30",
+          "quote": "Methods We administered a single subretinal injection of an AAV8 vector containing human RS1 complementary DNA (scAAV8-hRS1) into one eye of patients 5 to 18 years of age who had X-linked retinoschisis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "X-linked retinoschisis (XLRS) is an inherited vitreoretinal dystrophy causing visual impairment in males starting at a young age with an estimated prevalence of 1:5000 to 1:25,000."
+        }
+      ],
+      "value": "1 in 5,000 to 25,000"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        }
+      ],
+      "value": "X-linked recessive"
+    },
+    {
+      "text": "Primary gene",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: RS1."
+        }
+      ],
+      "value": "RS1"
+    },
+    {
+      "text": "Typical onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        }
+      ],
+      "value": "Infancy, childhood, adolescence, and adulthood"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the RS1 gene on the X chromosome leads to a lack of the retinoschisin protein.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "It results from loss-of-function RS1 gene mutations on the X-chromosome."
+        },
+        {
+          "src": "S19",
+          "quote": "Retinoschisin protein is secreted principally in the outer retina, and its absence results in retinal cavities, synaptic dysfunction, reduced visual acuity, and susceptibility to retinal detachment."
+        }
+      ]
+    },
+    {
+      "text": "Without retinoschisin, the layers of the retina that should be held together begin to split, creating fluid-filled cavities.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "X-linked retinoschisis (XLRS) is a retinal dystrophy caused by the mutation in the RS1 gene and results in schisis or splitting of the inner layers of the retina."
+        },
+        {
+          "src": "S19",
+          "quote": "Retinoschisin protein is secreted principally in the outer retina, and its absence results in retinal cavities, synaptic dysfunction, reduced visual acuity, and susceptibility to retinal detachment."
+        }
+      ]
+    },
+    {
+      "text": "These cavities usually form in the macula, which is the center of the retina.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "clinically diagnosed by characteristic intraretinal cysts arranged in a petaloid \"spoke-wheel\" pattern centered in the macula."
+        },
+        {
+          "src": "S14",
+          "quote": "patients are usually school-age and are experiencing visual disturbances, especially in reading."
+        }
+      ]
+    },
+    {
+      "text": "The splitting disrupts the electrical signals between retinal cells, leading to reduced visual acuity and an abnormal electroretinogram.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "INL disorganization disrupts synaptic signal transmission from photoreceptors to ON-bipolar cells, and this reduces the electroretinogram (ERG) bipolar b-wave disproportionately to photoreceptor a-wave changes."
+        },
+        {
+          "src": "S10",
+          "quote": "XLRS causes bilateral reduced acuities from young age, and on clinical exam and by ocular coherence tomography (OCT) the neurosensory retina shows foveo-macular cystic schisis cavities in the outer plexiform (OPL) and inner nuclear layers (INL)."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, the splitting extends to the peripheral retina, where it can cause bleeding or the retina to pull away from the back of the eye.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "a select number of patients progress to macula-involving peripheral retinoschisis, rhegmatogenous, and combined tractional-rhegmatogenous detachments that require further intervention."
+        },
+        {
+          "src": "S15",
+          "quote": "Relatively common features reported include rhegmatogenous or tractional retinal detachment, vitreous hemorrhage, retinal pigment epithelial changes, vitreous veils, and various retinal vascular abnormalities with or without exudation."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infancy: Some children are born with the condition or develop it in their first year. In severe cases, large cysts can form behind the lens, which may be mistaken for other conditions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Although X-linked retinoschisis is a common retinal degeneration condition, the presence of a large retinal cyst obscuring the visual axis in an infant is a rare presentation."
+        },
+        {
+          "src": "S4",
+          "quote": "Herein, we describe such a case of a child who presented to us with the diagnosis of retinal detachment in both the eyes. However, following multimodal imaging and electrophysiology, the child was found to have bilateral juvenile retinoschisis with a large retinoschisis cyst involving the visual axis seen intraoperatively in the left eye."
+        },
+        {
+          "src": "S4",
+          "quote": "Since the retinal cyst was retrolental, lensectomy was necessary to approach the cyst."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early childhood"
+    },
+    {
+      "text": "Adulthood: Vision usually remains relatively stable for decades. However, many people may develop glaucoma (high pressure in the eye) or experience a slow decline in central vision as the macula becomes atrophic.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Vision is affected progressively with age, leading to poor central vision after the fifth decade of life."
+        },
+        {
+          "src": "S12",
+          "quote": "The most frequent presentation coincides with school screening or commencement of school, followed by minimal or slow progression until the fourth or fifth decade when central atrophy intervenes."
+        },
+        {
+          "src": "S1",
+          "quote": "Glaucoma: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Older age"
+    }
+  ],
+  "body": [
+    {
+      "text": "The centre of the retina develops cystic cavities, often in a 'spoke-wheel' pattern. This leads to reduced central vision and difficulty with fine tasks like reading.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "clinically diagnosed by characteristic intraretinal cysts arranged in a petaloid \"spoke-wheel\" pattern centered in the macula."
+        },
+        {
+          "src": "S14",
+          "quote": "patients are usually school-age and are experiencing visual disturbances, especially in reading."
+        }
+      ],
+      "part": "Macula",
+      "name": "Retina"
+    },
+    {
+      "text": "In about half of cases, the retinal layers split in the outer parts of the eye. This can lead to vitreous haemorrhage (bleeding into the gel of the eye) or retinal detachment.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "While peripheral retinoschisis is present in around 50% of cases, RRD develops in nearly 20% of cases."
+        },
+        {
+          "src": "S4",
+          "quote": "Nearly half of all the cases show an inferotemporal peripheral schisis with vitreous hemorrhages and/or retinal detachments due to unsupported retinal vessels in about 5% as was seen in our case as well."
+        }
+      ],
+      "part": "Peripheral retina",
+      "name": "Vitreous"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Clinical examination: A doctor looks at the back of the eye to see the characteristic 'spoke-wheel' pattern of cysts in the macula.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "clinically diagnosed by characteristic intraretinal cysts arranged in a petaloid \"spoke-wheel\" pattern centered in the macula."
+        }
+      ]
+    },
+    {
+      "text": "Optical Coherence Tomography (OCT): This imaging test provides a detailed cross-section of the retina, confirming the splitting of the retinal layers.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "Importantly, OCT has proven vital for XLRS diagnosis in children."
+        },
+        {
+          "src": "S10",
+          "quote": "XLRS causes bilateral reduced acuities from young age, and on clinical exam and by ocular coherence tomography (OCT) the neurosensory retina shows foveo-macular cystic schisis cavities in the outer plexiform (OPL) and inner nuclear layers (INL)."
+        }
+      ]
+    },
+    {
+      "text": "Electroretinogram (ERG): This test measures the electrical response of the retina to light. In XLRS, the b-wave is typically much smaller than the a-wave (an 'electronegative' response).",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "XLRS was noted to have a characteristic reduction of the dark-adapted b-wave amplitude despite normal or usually nearly normal a-wave amplitudes, which became known as the \"electronegative ERG response\" of XLRS disease."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing: Sequencing the RS1 gene confirms the diagnosis and is important for family planning and counselling.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Identifying the causative mutation is helpful in confirming diagnosis and genetic counselling."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: RS1."
+        },
+        {
+          "src": "S29",
+          "quote": "The identification of the specific mutation in each pedigree will allow future determination of female carrier status for genetic counseling purposes."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "In infants, a large schisis cavity can look like a retinal detachment on ultrasound or examination. However, in schisis the split is within the retinal layers, whereas in detachment the whole retina separates from the back of the eye.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This is in contrast to retinal detachment in which the separation is between the neurosensory retina and retinal pigment epithelium (RPE)."
+        },
+        {
+          "src": "S4",
+          "quote": "X-linked retinoschisis (XLRS) is a retinal dystrophy caused by the mutation in the RS1 gene and results in schisis or splitting of the inner layers of the retina."
+        },
+        {
+          "src": "S4",
+          "quote": "Herein, we describe such a case of a child who presented to us with the diagnosis of retinal detachment in both the eyes. However, following multimodal imaging and electrophysiology, the child was found to have bilateral juvenile retinoschisis with a large retinoschisis cyst involving the visual axis seen intraoperatively in the left eye."
+        }
+      ],
+      "name": "Retinal detachment"
+    },
+    {
+      "text": "In rare cases, a large retinal cyst with old blood has been mistaken for a malignant eye tumour, leading to unnecessary removal of the eye (enucleation).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Zimmerman and Spencer reported a couple of cases where enucleation was performed on the basis of suspected malignant melanoma of choroid, which were diagnosed to be retinoschisis later."
+        },
+        {
+          "src": "S4",
+          "quote": "Ruiz reported enucleation of a blind eye with long standing retinal detachment which was diagnosed clinically as malignant melanoma, later found to be a macrocyst of the retina with organized hemorrhage."
+        }
+      ],
+      "name": "Choroidal melanoma"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Carbonic anhydrase inhibitors (e.g., dorzolamide, acetazolamide): These are eye drops or tablets used to reduce the fluid in the retinal cavities. Some studies show a reduction in cyst size and a small improvement in vision, but results are not consistent across all patients.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Five of the six interventional studies showed an improvement in VA and four a reduction in spectral domain optical coherence tomography (SD-OCT) parameters for central macular thickness (CMT)."
+        },
+        {
+          "src": "S12",
+          "quote": "The second group reporting VA outcomes was for studies assessing the effects of topical or systemic carbonic anhydrase inhibitors (Table ). Yang et al.’s was the only one of six studies in this group to report no improvement with carbonic anhydrase inhibitors. The other five studies all reported significant improvement in VA."
+        },
+        {
+          "src": "S12",
+          "quote": "Andreuzzi et al. 36 17 (47.2%) Retrospective Intervention BCVA OCT (qualitative) Carbonic anhydrase inhibitors type (number of patients) Dorzolamide (31) Brinzolamide (3) Acetazolamide (1) Combination (1)"
+        }
+      ],
+      "name": "Carbonic anhydrase inhibitors",
+      "use": "To reduce retinal cystic changes",
+      "watch": "Results are variable; some studies show no significant improvement in vision or macular thickness.",
+      "standing": "In use"
+    },
+    {
+      "text": "This is used for complications like retinal detachment or persistent vitreous haemorrhage. It can be very complex in these eyes and often requires more than one operation to keep the retina attached.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Vitreoretinal surgery for XLRS-related complications can achieve favorable final anatomical outcomes in most cases, although multiple procedures are frequently required and visual recovery is variable and often modest."
+        },
+        {
+          "src": "S8",
+          "quote": "Surgical indications were categorized as retinal detachment (RD), progressive macular schisis, or persistent vitreous hemorrhage (VH)."
+        },
+        {
+          "src": "S18",
+          "quote": "Visual outcomes are reported narratively; approximately 50%-80% of eyes demonstrated BCVA improvement, although recovery was often limited by preexisting macular pathology, chronic disease, and amblyopia."
+        }
+      ],
+      "name": "Vitreoretinal surgery",
+      "use": "To treat retinal detachment or vitreous haemorrhage",
+      "watch": "High rate of reoperation; visual recovery is often limited by pre-existing damage to the macula.",
+      "standing": "In use"
+    },
+    {
+      "text": "Subretinal gene therapy (scAAV8-hRS1): A newer approach where a healthy copy of the RS1 gene is placed under the retina. In a small study of 12 patients, this led to the closure of macular cavities in all treated eyes, though it has not yet shown a clear improvement in visual function.",
+      "evidence": [
+        {
+          "src": "S30",
+          "quote": "SS-OCT imaging showed closure of the macular schisis cavity by week 13 in the treated eye in all 12 patients."
+        },
+        {
+          "src": "S30",
+          "quote": "No clinically meaningful changes in the function of photoreceptor and bipolar cells or macular retinal sensitivity were observed in the treated eyes."
+        },
+        {
+          "src": "S30",
+          "quote": "Methods We administered a single subretinal injection of an AAV8 vector containing human RS1 complementary DNA (scAAV8-hRS1) into one eye of patients 5 to 18 years of age who had X-linked retinoschisis."
+        }
+      ],
+      "name": "Subretinal gene therapy",
+      "use": "To restore retinal structure by providing a working RS1 gene",
+      "watch": "Currently in trials; long-term safety and functional benefits are still being studied.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Intravitreal gene therapy (AAV8-RS1): An earlier approach where the gene is injected into the gel of the eye. Phase I/II trials showed it was generally safe, but it did not lead to a significant improvement in vision or retinal function.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Two human phase I/II therapeutic XLRS gene augmentation studies were initiated; and although these did not yield definitive improvement in visual function, they gave significant new knowledge and experience, which positions the field for further near-term clinical testing with enhanced, next-generation gene therapy for XLRS patients."
+        },
+        {
+          "src": "S19",
+          "quote": "This phase I/IIa single-center, prospective, open-label, three-dose-escalation clinical trial administered vector to nine participants with pathogenic RS1 mutations. The eye of each participant with worse acuity (≤63 letters; Snellen 20/63) received the AAV8-RS1 gene vector by intravitreal injection."
+        },
+        {
+          "src": "S19",
+          "quote": "The investigational product was generally well tolerated in all but one individual. Ocular events included dose-related inflammation that resolved with topical and oral corticosteroids."
+        }
+      ],
+      "name": "Intravitreal gene therapy",
+      "use": "To provide a working RS1 gene to the retina",
+      "watch": "Limited functional benefit in early trials; dose-related inflammation can occur.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is X-linked recessive, meaning it is carried on the X chromosome. It occurs exclusively in males. Mothers can be carriers and pass the gene to their children, but carrier females generally remain asymptomatic.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        },
+        {
+          "src": "S14",
+          "quote": "X-linked juvenile retinoschisis (XLRS) occurs exclusively in males and is characterized by visual loss that begins in early childhood; patients are usually school-age and are experiencing visual disturbances, especially in reading."
+        },
+        {
+          "src": "S14",
+          "quote": "Carrier females generally remain asymptomatic."
+        }
+      ],
+      "q": "Inheritance pattern"
+    },
+    {
+      "text": "Carrier females are generally asymptomatic, meaning they do not usually show signs of the disease. However, genetic testing can be used to identify carriers in the family for counselling purposes.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Carrier females generally remain asymptomatic."
+        },
+        {
+          "src": "S29",
+          "quote": "The identification of the specific mutation in each pedigree will allow future determination of female carrier status for genetic counseling purposes."
+        }
+      ],
+      "q": "Carrier status"
+    }
+  ],
+  "living": [
+    {
+      "text": "Most children are of school age. They have trouble seeing, which makes reading hard.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "patients are usually school-age and are experiencing visual disturbances, especially in reading."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Effect of carbonic anhydrase inhibitors",
+      "a": {
+        "text": "Carbonic anhydrase inhibitors are eye drops or tablets used to reduce the fluid in the retinal cavities. Some studies show a reduction in cyst size and a significant improvement in vision, but results are not consistent across all patients.",
+        "evidence": [
+          {
+            "src": "S12",
+            "quote": "Five of the six interventional studies showed an improvement in VA and four a reduction in spectral domain optical coherence tomography (SD-OCT) parameters for central macular thickness (CMT)."
+          },
+          {
+            "src": "S12",
+            "quote": "The second group reporting VA outcomes was for studies assessing the effects of topical or systemic carbonic anhydrase inhibitors (Table ). Yang et al.’s was the only one of six studies in this group to report no improvement with carbonic anhydrase inhibitors. The other five studies all reported significant improvement in VA."
+          },
+          {
+            "src": "S9",
+            "quote": "Although several advances have been made over the past several decades, medical therapy remains limited to case series‒based carbonic anhydrase therapy and prophylactic laser retinopexy."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies, including a multicentre cohort, found that these treatments did not significantly change retinal thickness or functional outcomes.",
+        "evidence": [
+          {
+            "src": "S31",
+            "quote": "Oral and/or topical CAI treatment did not significantly alter the CRT ( p = 0.34)."
+          },
+          {
+            "src": "S31",
+            "quote": "In our cohort, longitudinal functional changes were not significant, likely attributed to the short average follow-up period. Furthermore, CAI treatment didn't influence both morphological and functional outcomes."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of retinoschisis does my child have, and what does that mean for their future vision?",
+        "How often will we need to come in for eye checks, and what are the warning signs of a complication?",
+        "Can we have a referral for genetic counselling to understand the risks for other family members?"
+      ]
+    },
+    {
+      "when": "During follow-up",
+      "qs": [
+        "Is the condition stable, or do you see any signs of progression in the peripheral retina?",
+        "Are there any new treatments or clinical trials that might be suitable for my child?",
+        "What low-vision aids or school support can help my child with their daily tasks?"
+      ]
+    },
+    {
+      "when": "If complications arise",
+      "qs": [
+        "Is surgery necessary now, and what are the risks of waiting?",
+        "How many operations might be needed, and what is the realistic goal for vision after surgery?",
+        "How will we monitor the eye after surgery to make sure the retina stays attached?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known which specific factors cause the disease to progress in some people but not others.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "It remains unclear which factors affect the time course of developing outer retinal atrophy."
+        }
+      ]
+    },
+    {
+      "text": "There is no clear link between the specific genetic mutation and how severe the condition will be (genotype-phenotype correlation).",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The literature data so far mostly agree on the absence of a clear genotype-phenotype correlation in XLRS."
+        }
+      ]
+    }
+  ]
+}

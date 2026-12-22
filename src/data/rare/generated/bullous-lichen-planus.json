@@ -1,0 +1,449 @@
+{
+  "orpha": "33408",
+  "slug": "bullous-lichen-planus",
+  "name": "Bullous lichen planus",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:33408",
+      "url": "https://www.orpha.net/en/disease/detail/33408",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Patil 2012: Oral bullous lichen planus: Case report and review of management",
+      "url": "https://doi.org/10.4103/0976-237x.103634",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Liakopoulou 2017: Bullous lichen planus - a review",
+      "url": "https://doi.org/10.3315/jdcr.2017.1239",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Papara 2022: Challenges and pitfalls between lichen planus pemphigoides and bullous lichen planus",
+      "url": "https://doi.org/10.1111/ajd.13808",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "de 2020: Bullous lichen planus and anti-programmed cell death-1 therapy: Case report and literature review",
+      "url": "https://doi.org/10.1016/j.annder.2019.07.008",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Sciuca 2022: Desquamative Gingivitis in the Context of Autoimmune Bullous Dermatoses and Lichen Planus-Challenges in the Diagnosis and Treatment",
+      "url": "https://doi.org/10.3390/diagnostics12071754",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Shah 2022: Lichen planus pemphigoides: A unique form of bullous and lichenoid eruptions secondary to nivolumab",
+      "url": "https://doi.org/10.1111/dth.15432",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Bullous lichen planus is a rare skin condition where fluid-filled blisters form on top of typical lichen planus lesions. It is often mistaken for other blistering diseases, especially lichen planus pemphigoides.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Bullous lichen planus is a rare variant of lichen planus. It is characterized by vesicles or bullae, which usually develop in the context of pre-existing LP lesions. It is often misdiagnosed and should be differentiated from other subepidermal bullous diseases especially lichen planus pemphigoides."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Bullous lichen planus is a rare form of lichen planus. It is marked by the appearance of small fluid-filled blisters or larger blisters. These usually form where lichen planus is already present.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Bullous lichen planus is a rare variant of lichen planus. It is characterized by vesicles or bullae, which usually develop in the context of pre-existing LP lesions."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often misdiagnosed and must be carefully differentiated from other subepidermal bullous diseases, particularly lichen planus pemphigoides. A thorough dermatological examination along with distinctive histological and immunopathological characteristics is required for an accurate diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is often misdiagnosed and should be differentiated from other subepidermal bullous diseases especially lichen planus pemphigoides."
+        },
+        {
+          "src": "S4",
+          "quote": "Therefore, diagnosis can often be challenging, requiring a thorough dermatological examination along with distinctive histological and immunopathological characteristics."
+        }
+      ]
+    },
+    {
+      "text": "Under the microscope, the skin shows changes where the top layer meets the deeper layer, and blisters form inside the lowest layer of the top skin. This happens because of heavy inflammation. When these findings appear with a negative immunofluorescence test, they suggest that bullous lichen planus is an overactive form of lichen planus, not a separate disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This is evident on histology, with alteration of the dermo-epidermal junction and intrabasal bullae as a consequence of extensive inflammation. The histologic features in conjunction with the negative immunofluoresence indicate that bullous lichen planus is a form of \"hyper-reactive lichen planus\" rather than a distinct entity."
+        }
+      ]
+    },
+    {
+      "text": "There is no standard treatment for bullous lichen planus. Doctors have reported that creams or tablets containing corticosteroids, dapsone, and acitretin can help manage the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There is no standard treatment of bullous lichen planus. Topical and systemic corticosteroids, dapsone and acitretin have been described as effective choices."
+        }
+      ]
+    },
+    {
+      "text": "Bullous lichen planus has also been reported as a rare cutaneous adverse effect of anti-programmed cell death-1 (anti-PD1) immunotherapy. In such cases, systemic steroids and withdrawal of the immunotherapy can result in clinical improvement.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Bullous lichen planus has been reported only rarely in the context of nivolumab therapy."
+        },
+        {
+          "src": "S5",
+          "quote": "Systemic steroids and withdrawal of immunotherapy resulted in clinical improvement."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Bullous lichen planus is a rare variant of lichen planus.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Bullous lichen planus is a rare variant of lichen planus."
+        }
+      ],
+      "value": "Rare variant"
+    },
+    {
+      "text": "This condition is marked by small fluid-filled blisters or larger blisters. These usually appear on top of existing lichen planus spots.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is characterized by vesicles or bullae, which usually develop in the context of pre-existing LP lesions."
+        }
+      ],
+      "value": "Blisters on existing lesions"
+    },
+    {
+      "text": "Doctors suspect the diagnosis based on how the skin looks. They confirm it by examining a skin sample under a microscope and by doing an immunofluorescence test.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis is based on clinical suspicion and is confirmed by histopathology and immunofluoresence."
+        }
+      ],
+      "value": "Biopsy and immunofluorescence"
+    },
+    {
+      "text": "There is no standard treatment for bullous lichen planus.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "There is no standard treatment of bullous lichen planus."
+        }
+      ],
+      "value": "No standard treatment"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Lichen planus is a chronic inflammatory condition that affects the skin and mucous membranes.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "LP is a relatively common chronic inflammatory disease, with a T cell mediated mechanism, of unknown etiology that affects the mucous membranes, skin and nails."
+        }
+      ]
+    },
+    {
+      "text": "In bullous lichen planus, extensive inflammation causes an alteration of the dermo-epidermal junction.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This is evident on histology, with alteration of the dermo-epidermal junction and intrabasal bullae as a consequence of extensive inflammation."
+        }
+      ]
+    },
+    {
+      "text": "Bullous lichen planus shows the usual lichen planus spots. It also causes blisters on the affected skin or the skin next to it.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The clinical features of bullous lichen planus include typical lichen planus lesions, accompanied by the formation of bullae on the affected or perilesional skin."
+        }
+      ]
+    },
+    {
+      "text": "The condition is seen as an overactive form of lichen planus, not a separate disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The histologic features in conjunction with the negative immunofluoresence indicate that bullous lichen planus is a form of \"hyper-reactive lichen planus\" rather than a distinct entity."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Orphanet notes that the age of onset for bullous lichen planus can be in childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood onset"
+    },
+    {
+      "text": "A case report describes a 34-year-old female patient diagnosed with bullous lichen planus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A 34-year-old female patient with the chief complaint of burning sensation in the oral cavity associated with generalized pruritis, scalp and skin lesions diagnosed as Bullous lichen planus"
+        }
+      ],
+      "age": "34 years",
+      "title": "Adult onset"
+    },
+    {
+      "text": "A case report describes a 68-year-old man who developed secondary bullous lichen planus associated with nivolumab therapy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Three months after beginning treatment with nivolumab for metastatic clear-cell renal carcinoma, a 68-year-old man presented pruritic purplish papules on his limbs that subsequently became bullous."
+        }
+      ],
+      "age": "68 years",
+      "title": "Older adult onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition affects the skin. It shows the usual lichen planus spots, along with blisters forming on the affected skin or the skin around it.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The clinical features of bullous lichen planus include typical lichen planus lesions, accompanied by the formation of bullae on the affected or perilesional skin."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "In one reported case, the condition affected the oral cavity, with burning sensations, fluid-filled vesicles, and lesions on the buccal mucosa and hard palate.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A 34-year-old female patient with the chief complaint of burning sensation in the oral cavity associated with generalized pruritis, scalp and skin lesions diagnosed as Bullous lichen planus"
+        },
+        {
+          "src": "S2",
+          "quote": "On intra-oral examination solitary mixed red and white lesions, irregular in shape, measuring about 2 ×3 cm i.r.t right posterior buccal mucosa extending anteriorly from mesial of 45 posteriorly distal to 48, superiorly from occlusal plane of 14 inferiorly up to buccal vestibule i.r.t 45 46 47 48 regions, surface presented with bullae filled with clear fluid measuring about 1 ×0.8 cm, margins are irregular with pseudo membrane slough in the posterior buccal mucosal region, surrounding buccal mucosa was normal."
+        },
+        {
+          "src": "S2",
+          "quote": "Hard palate showed solitary white lesion measuring about 1.5 ×1 cm irregular in shape, extending anteriorly from mid-palatal raphe posteriorly to line joining distal surface of 13 23, white papules, interspersed with striae, surrounding mucosa was normal."
+        }
+      ],
+      "part": "Oral cavity",
+      "name": "Oral cavity"
+    },
+    {
+      "text": "The condition can affect the scalp, presenting with hair loss and ulcerative lesions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Scalp had isolated central area of hair loss, solitary ulcerative lesion measuring about 3 ×4 cm, margins were irregular, floor covered with yellow slough, tender on palpation."
+        }
+      ],
+      "part": "Scalp",
+      "name": "Scalp"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors suspect the diagnosis based on how the skin looks. They confirm it by examining a skin sample under a microscope and by doing an immunofluorescence test.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis is based on clinical suspicion and is confirmed by histopathology and immunofluoresence."
+        }
+      ]
+    },
+    {
+      "text": "This condition is often misdiagnosed. It needs to be told apart from other blistering skin diseases that form under the top skin layer, especially lichen planus pemphigoides.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is often misdiagnosed and should be differentiated from other subepidermal bullous diseases especially lichen planus pemphigoides."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be difficult. It needs a careful skin check by a specialist, plus clear findings from a skin sample under a microscope and from immunopathology tests.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Therefore, diagnosis can often be challenging, requiring a thorough dermatological examination along with distinctive histological and immunopathological characteristics."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Bullous lichen planus should be differentiated from lichen planus pemphigoides, another rare dermatosis characterised by blisters and lichenoid lesions.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is often misdiagnosed and should be differentiated from other subepidermal bullous diseases especially lichen planus pemphigoides."
+        },
+        {
+          "src": "S4",
+          "quote": "Lichen planus pemphigoides (LPP) and bullous lichen planus (BLP) are rare dermatoses, which are characterised by blisters and lichenoid lesions."
+        }
+      ],
+      "name": "Lichen planus pemphigoides"
+    },
+    {
+      "text": "Bullous lichen planus can be mistaken for other subepidermal bullous diseases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is often misdiagnosed and should be differentiated from other subepidermal bullous diseases especially lichen planus pemphigoides."
+        }
+      ],
+      "name": "Other subepidermal bullous diseases"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Topical and systemic corticosteroids have been described as effective choices for treating bullous lichen planus.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Topical and systemic corticosteroids, dapsone and acitretin have been described as effective choices."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "To treat bullous lichen planus",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Dapsone has been described as an effective choice for treating bullous lichen planus.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Topical and systemic corticosteroids, dapsone and acitretin have been described as effective choices."
+        }
+      ],
+      "name": "Dapsone",
+      "use": "To treat bullous lichen planus",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Acitretin has been described as an effective choice for treating bullous lichen planus.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Topical and systemic corticosteroids, dapsone and acitretin have been described as effective choices."
+        }
+      ],
+      "name": "Acitretin",
+      "use": "To treat bullous lichen planus",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In cases of secondary bullous lichen planus associated with anti-PD1 immunotherapy, systemic steroids and withdrawal of the immunotherapy resulted in clinical improvement.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Systemic steroids and withdrawal of immunotherapy resulted in clinical improvement."
+        }
+      ],
+      "name": "Withdrawal of immunotherapy",
+      "use": "To treat secondary bullous lichen planus associated with anti-PD1 therapy",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Orphanet lists the inheritance of bullous lichen planus as autosomal dominant, but also notes it as not applicable.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A case report describes a patient with bullous lichen planus who was treated with systemic prednisolone, levamisole, and benzydamine oral rinse, and was free of lesions after one year of follow-up.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A 34-year-old female patient with the chief complaint of burning sensation in the oral cavity associated with generalized pruritis, scalp and skin lesions diagnosed as Bullous lichen planus and treated with systemic prednisolone, levamisole, benzydamine oral rinse. Patient is in follow up since 1 year and free of lesions."
+        }
+      ],
+      "title": "Follow-up"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm bullous lichen planus and rule out other blistering diseases?",
+        "How will my child's condition be monitored over time?",
+        "What are the signs that the condition is getting worse?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the potential side effects of the recommended treatments?",
+        "How long will the treatment take to work?",
+        "What should I do if the blisters do not improve?"
+      ]
+    },
+    {
+      "when": "Daily life",
+      "qs": [
+        "Are there any foods or activities I should avoid?",
+        "How can I manage the itching and discomfort at home?",
+        "When should I seek urgent medical help?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of lichen planus is of unknown etiology.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "LP is a relatively common chronic inflammatory disease, with a T cell mediated mechanism, of unknown etiology that affects the mucous membranes, skin and nails."
+        }
+      ]
+    },
+    {
+      "text": "It is not known why bullous pemphigoid develops in patients taking PD-1 inhibitors.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The reason for BP development in patients receiving PD-1 inhibitors is unknown."
+        }
+      ]
+    }
+  ]
+}

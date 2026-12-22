@@ -1,0 +1,542 @@
+{
+  "orpha": "205",
+  "slug": "crigler-najjar-syndrome",
+  "name": "Crigler-Najjar syndrome",
+  "synonyms": [
+    "Bilirubin uridinediphosphate glucuronosyltransferase deficiency",
+    "Bilirubin-UGT deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:205",
+      "url": "https://www.orpha.net/en/disease/detail/205",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Jansen 1999: Diagnosis and management of Crigler-Najjar syndrome",
+      "url": "https://doi.org/10.1007/pl00014330",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Tcaciuc 2021: Management of Crigler-Najjar syndrome",
+      "url": "https://doi.org/10.15386/mpr-2234",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Wilson 2013: Recommendations for pregnancies in patients with crigler-najjar syndrome",
+      "url": "https://doi.org/10.1007/8904_2012_142",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Chaubal 2016: Management of pregnancy in Crigler Najjar syndrome type 2",
+      "url": "https://doi.org/10.4254/wjh.v8.i11.530",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Al-Shurafa 2001: Management of Crigler-Najjar Syndrome type I",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11426237/",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Dhawan 2020: Disease burden of Crigler-Najjar syndrome: Systematic review and future perspectives",
+      "url": "https://doi.org/10.1111/jgh.14853",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Ebrahimi 2018: Crigler-Najjar Syndrome: Current Perspectives and the Application of Clinical Genetics",
+      "url": "https://doi.org/10.2174/1871530318666171213153130",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Sambati 2024: Therapeutic Options for Crigler-Najjar Syndrome: A Scoping Review",
+      "url": "https://doi.org/10.3390/ijms252011006",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Fard 2026: Crigler-Najjar Syndrome (Type 1) - A Case Report and Review of Literature",
+      "url": "https://doi.org/10.4103/aam.aam_427_26",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "van 1996: Current therapy for Crigler-Najjar syndrome type 1: report of a world registry",
+      "url": "https://doi.org/10.1002/hep.510240205",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "D'Antiga 2023: Gene Therapy in Patients with the Crigler-Najjar Syndrome",
+      "url": "https://doi.org/10.1056/nejmoa2214084",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Smets 2019: Phase I/II Trial of Liver-derived Mesenchymal Stem Cells in Pediatric Liver-based Metabolic Disorders: A Prospective, Open Label, Multicenter, Partially Randomized, Safety Study of One Cycle of Heterologous Human Adult Liver-derived Progenitor Cells (HepaStem) in Urea Cycle Disorders and Crigler-Najjar Syndrome Patients",
+      "url": "https://doi.org/10.1097/tp.0000000000002605",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Strauss 2020: Crigler-Najjar Syndrome Type 1: Pathophysiology, Natural History, and Therapeutic Frontier",
+      "url": "https://doi.org/10.1002/hep.30959",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Junge 2023: Mild Crigler-Najjar Syndrome with Progressive Liver Disease-A Multicenter Retrospective Cohort Study",
+      "url": "https://doi.org/10.3390/children10091431",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Wang 2011: A new frame-shifting mutation of UGT1A1 gene causes type I Crigler-Najjar syndrome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22340355/",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Crigler-Najjar syndrome is a rare inherited condition where the liver cannot process bilirubin, a yellow waste product, causing it to build up in the blood. This can lead to severe jaundice and, in the most serious form, permanent brain damage if not treated.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Crigler-Najjar syndrome is a rare autosomal recessive inherited non-hemolytic unconjugated hyperbilirubinemia caused by UDP-glucuronosyltransferase deficiency."
+      },
+      {
+        "src": "S4",
+        "quote": "Type 1 disease is associated with severe jaundice and neurologic impairment due to bilirubin encephalopathy that can result in permanent neurologic sequelae."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Crigler-Najjar syndrome is a rare autosomal recessive disorder caused by mutations in the UGT1A1 gene, leading to a deficiency in the enzyme UDP-glucuronosyltransferase. This enzyme is responsible for conjugating bilirubin in the liver. Without it, unconjugated bilirubin accumulates in the blood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Crigler-Najjar syndrome is a rare autosomal recessive inherited non-hemolytic unconjugated hyperbilirubinemia caused by UDP-glucuronosyltransferase deficiency."
+        },
+        {
+          "src": "S10",
+          "quote": "Crigler-Najjar Syndrome (CNS) is a rare genetic disorder caused by mutations in the UGT1A1 gene, leading to impaired bilirubin conjugation and severe unconjugated hyperbilirubinemia."
+        }
+      ]
+    },
+    {
+      "text": "There are two main forms of the condition. Type 1 is the severe form, characterized by a complete absence of enzyme activity, leading to very high bilirubin levels and a high risk of kernicterus (brain damage). Type 2 is milder, with partial enzyme activity, and patients typically survive into adulthood without neurological impairment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Type 1 disease is associated with severe jaundice and neurologic impairment due to bilirubin encephalopathy that can result in permanent neurologic sequelae. Type 2 disease is associated with a lower serum bilirubin concentration and affected patients survive into adulthood without neurologic impairment."
+        },
+        {
+          "src": "S10",
+          "quote": "CNS type 1 (CNS1), the more severe form with the complete absence of UGT1A1 activity, and CNS type 2 (CNS2), with partial enzyme activity."
+        }
+      ]
+    },
+    {
+      "text": "The condition is extremely rare, with an estimated incidence of 0.6 to 1.0 per million live births. It is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Crigler-Najjar syndrome (CNS, OMIM: 218800) is the paradigm of an inborn error of metabolism and a rare genetic disease with an estimated incidence of 0.6-1.0 per million live births."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "In Type 1, unconjugated bilirubin levels rise rapidly in the newborn period, increasing by 3 to 6 mg/dL per day. These levels can reach neurologically dangerous concentrations between 5 and 14 days of age. Without treatment, this can lead to irreversible brain injury known as kernicterus.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In patients with complete UGT1A1 deficiency (type 1 CNS [CNS-I]), unconjugated bilirubin levels increase 3-6 mg/dL/day during the newborn period and reach neurologically dangerous levels between 5 and 14 days of age."
+        },
+        {
+          "src": "S8",
+          "quote": "Crigler-Najjar syndrome (CNS) results from biallelic mutations of UGT1A1 causing partial or total loss of uridine 5'-diphosphate glucuronyltransferase activity leading to unconjugated hyperbilirubinemia and its attendant risk for irreversible neurological injury (kernicterus)."
+        }
+      ]
+    },
+    {
+      "text": "Management of Type 1 has relied on phototherapy to lower bilirubin levels, but this can become less effective and socially inconvenient as the child grows. Liver transplantation is currently the only effective therapy for Type 1, and it is recommended to be performed at a young age, ideally before brain damage occurs.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Therapy of CNS type 1 consists of phototherapy (12 h/d), followed by liver transplantation. Phototherapy, although initially very effective, is socially inconvenient and becomes less efficient in the older age group, thus also decreasing compliance."
+        },
+        {
+          "src": "S12",
+          "quote": "Currently, liver transplantation is the only effective therapy. This survey shows that, in a significant number of patients, liver transplantation is performed after some form of brain damage has already occurred. From this, one must conclude that liver transplantation should be performed at a young age, particularly in situations in which reliable administration of phototherapy cannot be guaranteed."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Crigler-Najjar syndrome (CNS, OMIM: 218800) is the paradigm of an inborn error of metabolism and a rare genetic disease with an estimated incidence of 0.6-1.0 per million live births."
+        }
+      ],
+      "value": "0.6-1.0 per million live births"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "The main risk in Type 1",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Crigler-Najjar syndrome (CNS) results from biallelic mutations of UGT1A1 causing partial or total loss of uridine 5'-diphosphate glucuronyltransferase activity leading to unconjugated hyperbilirubinemia and its attendant risk for irreversible neurological injury (kernicterus)."
+        }
+      ],
+      "value": "Kernicterus (brain damage)"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "In a newborn with Crigler-Najjar Type 1, bilirubin levels can rise rapidly and reach dangerous levels for the brain within the first two weeks of life. This is a medical emergency that requires immediate treatment to prevent permanent brain damage.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In patients with complete UGT1A1 deficiency (type 1 CNS [CNS-I]), unconjugated bilirubin levels increase 3-6 mg/dL/day during the newborn period and reach neurologically dangerous levels between 5 and 14 days of age."
+        },
+        {
+          "src": "S16",
+          "quote": "Four (14%) neonates developed kernicterus between days 14 and 45 postnatal days of life; peak B T ≥ 30 mg/dL and B T /A ≥ 1.0 mol:mol were equally predictive of perinatal brain injury (sensitivity 100%, specificity 93.3%, positive predictive value 88.0%), and starting phototherapy after age 13 days increased this risk 3.5-fold."
+        }
+      ],
+      "sign": "Severe jaundice in a newborn, especially if it worsens in the first two weeks."
+    }
+  ],
+  "how": [
+    {
+      "text": "A child inherits two copies of a mutated UGT1A1 gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "In Type 1, there is a complete absence of the enzyme's activity. In Type 2, there is partial enzyme activity.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "CNS presents in the following forms: CNS type 1 (CNS1), the more severe form with the complete absence of UGT1A1 activity, and CNS type 2 (CNS2), with partial enzyme activity."
+        }
+      ]
+    },
+    {
+      "text": "Without this enzyme, the liver cannot process bilirubin.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Crigler-Najjar syndrome is a rare autosomal recessive inherited non-hemolytic unconjugated hyperbilirubinemia caused by UDP-glucuronosyltransferase deficiency."
+        }
+      ]
+    },
+    {
+      "text": "Jaundice and high levels of unconjugated bilirubin in the blood are very frequent signs of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Jaundice: Very frequent (99-80%). Neonatal hyperbilirubinemia: Very frequent (99-80%). Unconjugated hyperbilirubinemia: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "In Type 1, very high levels of bilirubin can cause a condition called kernicterus, which leads to permanent neurological damage.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Crigler-Najjar syndrome (CNS) results from biallelic mutations of UGT1A1 causing partial or total loss of uridine 5'-diphosphate glucuronyltransferase activity leading to unconjugated hyperbilirubinemia and its attendant risk for irreversible neurological injury (kernicterus)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In Type 1, bilirubin levels rise rapidly, increasing by 3 to 6 mg/dL per day. Neurologically dangerous levels can be reached between 5 and 14 days of age.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In patients with complete UGT1A1 deficiency (type 1 CNS [CNS-I]), unconjugated bilirubin levels increase 3-6 mg/dL/day during the newborn period and reach neurologically dangerous levels between 5 and 14 days of age."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn period"
+    },
+    {
+      "text": "With consistent phototherapy, bilirubin levels can be kept within safe limits. However, levels tend to increase with age, reaching dangerous concentrations by around 18 years of age.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Consistent phototherapy with 33-103 µW/cm 2 •nm for 9.2 ± 1.1 hours/day kept B T and B T /A within safe limits throughout childhood, but B T increased 0.46 mg/dL per year to reach dangerous concentrations by 18 years of age."
+        }
+      ],
+      "age": "Infancy and childhood",
+      "title": "Infancy and childhood"
+    },
+    {
+      "text": "Patients with Type 2 generally survive into adulthood without neurological impairment. For Type 1, liver transplantation is the only effective therapy and is recommended to be performed at a young age.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Type 2 disease is associated with a lower serum bilirubin concentration and affected patients survive into adulthood without neurologic impairment."
+        },
+        {
+          "src": "S12",
+          "quote": "From this, one must conclude that liver transplantation should be performed at a young age, particularly in situations in which reliable administration of phototherapy cannot be guaranteed."
+        },
+        {
+          "src": "S12",
+          "quote": "Currently, liver transplantation is the only effective therapy."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition is caused by a defect in the liver's ability to process bilirubin. In some cases, particularly with a specific mild variant, there is a risk of developing progressive liver disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Crigler-Najjar syndrome is a rare autosomal recessive inherited non-hemolytic unconjugated hyperbilirubinemia caused by UDP-glucuronosyltransferase deficiency."
+        },
+        {
+          "src": "S19",
+          "quote": "We could confirm that patients with variant c.115C>G have a high risk of progressive liver disease (seven of fourteen), which increases with age despite having a very mild CNS phenotype."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "High levels of unconjugated bilirubin can cause a condition called kernicterus, which leads to permanent neurological damage. This can manifest as cerebral palsy, epilepsy, and developmental delay.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Crigler-Najjar syndrome (CNS) results from biallelic mutations of UGT1A1 causing partial or total loss of uridine 5'-diphosphate glucuronyltransferase activity leading to unconjugated hyperbilirubinemia and its attendant risk for irreversible neurological injury (kernicterus)."
+        },
+        {
+          "src": "S11",
+          "quote": "We describe the case of a 7-year-old girl with CNN type I and kernicterus who presented with fever and breakthrough seizures during an upper respiratory infection, with severe neurodevelopmental impairment, including spastic quadriplegic cerebral palsy, epilepsy, global developmental delay, and failure to thrive."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    }
+  ],
+  "checks": [
+    {
+      "text": "For patients with a specific mild variant of Crigler-Najjar syndrome (c.115C>G), close and specialized follow-up is needed to monitor for the development of progressive liver disease.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "In conclusion, these patients need close and specialized follow-up."
+        },
+        {
+          "src": "S19",
+          "quote": "We could confirm that patients with variant c.115C>G have a high risk of progressive liver disease (seven of fourteen), which increases with age despite having a very mild CNS phenotype."
+        }
+      ],
+      "organ": "Liver",
+      "test": "Liver function and imaging",
+      "who": "Patients with the c.115C>G variant",
+      "start": "Diagnosis",
+      "repeat": "Close and specialized follow-up"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Jaundice and high levels of unconjugated bilirubin in the blood are very frequent signs of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Jaundice: Very frequent (99-80%). Neonatal hyperbilirubinemia: Very frequent (99-80%). Unconjugated hyperbilirubinemia: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can confirm the diagnosis by identifying mutations in the UGT1A1 gene.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The identification of four novel pathogenic mutations and the analysis of residual activity of missense in UGT1A1 gene are useful for clinical diagnosis, and may reveal a new insight in enzyme activity, whereas the identification of pathogenic mutations will accelerate genetic counseling for newly identified CNS patients."
+        },
+        {
+          "src": "S20",
+          "quote": "A novel frame-shifting mutation of the UGT1A1 gene was found, confirming the diagnosis of Crigler-Najjar syndrome type I for this patient."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Phototherapy is the mainstay of treatment for Type 1. It is usually given for 12 hours a day.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Phototherapy is the mainstay of treatment but poses significant challenges to patients and their families."
+        },
+        {
+          "src": "S12",
+          "quote": "Therapy of CNS type 1 consists of phototherapy (12 h/d), followed by liver transplantation."
+        }
+      ],
+      "name": "Phototherapy",
+      "use": "To lower bilirubin levels in Type 1",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Liver transplantation is currently the only effective therapy for Crigler-Najjar Type 1. It is recommended to be performed at a young age, ideally before brain damage occurs.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Currently, liver transplantation is the only effective therapy. This survey shows that, in a significant number of patients, liver transplantation is performed after some form of brain damage has already occurred. From this, one must conclude that liver transplantation should be performed at a young age, particularly in situations in which reliable administration of phototherapy cannot be guaranteed."
+        },
+        {
+          "src": "S7",
+          "quote": "Liver transplantation is currently the only curative treatment for this syndrome. Liver transplantation prevents the severe neurological complications that are the main cause of life-long disability in Crigler-Najjar Syndrome type I. The ideal age for transplantation is 3-5 years."
+        }
+      ],
+      "name": "Liver transplantation",
+      "use": "The only effective therapy for Type 1",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Phenobarbital is a medication used to treat Type 2 Crigler-Najjar syndrome. It works by inducing the remaining enzyme activity, which helps to lower bilirubin levels. It is not effective in Type 1 because there is no enzyme to induce.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "CNS2 is milder, with patients responding well to phenobarbital and having a lower risk of kernicterus."
+        },
+        {
+          "src": "S2",
+          "quote": "In these patients the enzyme remains responsive to phenobarbital induction therapy and their bile contains low amounts of bilirubin mono- and diglucuronides. In CNS type 1 the enzyme activity is completely absent. CNS type 1 patients do not respond to phenobarbital and their bile does not contain more than traces of bilirubin conjugates."
+        }
+      ],
+      "name": "Phenobarbital",
+      "use": "To lower bilirubin levels in Type 2",
+      "watch": "It is not effective in Type 1.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Crigler-Najjar syndrome is inherited in an autosomal recessive pattern. This means that a child must inherit two copies of the mutated UGT1A1 gene, one from each parent, to develop the condition. Parents who are carriers have one copy of the mutated gene but do not have the syndrome themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S20",
+          "quote": "Both of his parents were heterozygous for the same mutation."
+        }
+      ],
+      "q": "How is the condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Women with Crigler-Najjar syndrome, particularly Type 2, can have healthy pregnancies with careful monitoring and management. The goal is to keep the mother's bilirubin levels low to protect the developing baby from the risk of neurotoxicity. Treatments like phenobarbital and phototherapy can be used during pregnancy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "During pregnancy, the developing foetus in mothers with Crigler-Najjar type 1 and 2 is exposed to raised levels of unconjugated bilirubin, with the risk of neurotoxicity. We describe two pregnancies in a patient with Crigler-Najjar type 2, who was carefully monitored prior to and during pregnancy and phototherapy adjusted to maintain serum bilirubin levels below 200 μmol/l and the bilirubin/albumin molar ratio below 50%. Both pregnancies resulted in normal delivery of healthy infants who had normal neurological development."
+        },
+        {
+          "src": "S6",
+          "quote": "patient was carefully monitored during pregnancy and treatment with phenobarbitone in low doses was adjusted such that the serum bilirubin levels were below 10 mg/dl. crigler najjar syndrome being rare needs to be diagnosed early in pregnancy to avoid adverse fetal outcomes. phenobarbitone being an inducer of enzyme udpgt is used as the first line of treatment and is not teratogenic in the low doses used."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "The main concern for people with Type 1 is the risk of brain damage (kernicterus) if bilirubin levels are not kept low. With proper treatment, this risk can be minimized.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Crigler-Najjar syndrome (CNS) results from biallelic mutations of UGT1A1 causing partial or total loss of uridine 5'-diphosphate glucuronyltransferase activity leading to unconjugated hyperbilirubinemia and its attendant risk for irreversible neurological injury (kernicterus)."
+        },
+        {
+          "src": "S11",
+          "quote": "This case highlights the devastating, irreversible neurological sequelae of untreated neonatal hyperbilirubinemia and emphasizes the importance of early diagnosis and aggressive management."
+        }
+      ],
+      "title": "Neurological health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of Crigler-Najjar syndrome does my child have, and how was this determined?",
+        "What are the immediate steps to manage my child's bilirubin levels safely?",
+        "What are the signs of brain damage that we should watch for, and when should we seek emergency help?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How effective is the current treatment, and how will we know if it is working?",
+        "What are the long-term goals for my child's treatment, and when would liver transplantation be considered?",
+        "What are the potential side effects or challenges of the treatment, and how can we manage them?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the latest research developments or clinical trials that might be relevant for my child?",
+        "How will this condition affect my child's development, education, and daily life in the long term?",
+        "What genetic counseling options are available for our family, and what are the risks for future pregnancies?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not yet know what causes the worsening liver problems in some people with a specific mild form of Crigler-Najjar syndrome (c.115C>G). We cannot currently spot early signs or reasons for a bad outcome. However, careful monitoring might help find these patients early.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Earlier predictors and causes for an unfavorable disease course are not detectable, but close follow-up could identify patients with progressive liver disease at the beginning."
+        },
+        {
+          "src": "S19",
+          "quote": "We could confirm that patients with variant c.115C>G have a high risk of progressive liver disease (seven of fourteen), which increases with age despite having a very mild CNS phenotype."
+        }
+      ]
+    },
+    {
+      "text": "The long-term safety and efficacy of newer treatments like gene therapy and cell transplantation are not yet fully established. These therapies are still in the research and trial phase, and more studies are needed to determine their role in standard care.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Gene therapy using adeno-associated virus (AAV) vectors has shown potential in preclinical studies, though challenges remain in pediatric applications due to liver growth and pre-existing immunity. Autologous hepatocyte transplantation avoids the risk of rejection but requires further research."
+        },
+        {
+          "src": "S15",
+          "quote": "This study led to European clinical trial authorization for a phase II study in a homogeneous patient cohort, with repeated infusions and intermediate doses."
+        }
+      ]
+    }
+  ]
+}

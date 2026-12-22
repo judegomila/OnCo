@@ -1,0 +1,389 @@
+{
+  "orpha": "329284",
+  "slug": "beta-propeller-protein-associated-neurodegeneration",
+  "name": "Beta-propeller protein-associated neurodegeneration",
+  "synonyms": [
+    "BPAN",
+    "NBIA5",
+    "Neurodegeneration with brain iron accumulation type 5",
+    "SENDA",
+    "Static encephalopathy of childhood with neurodegeneration in adulthood"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:329284",
+      "url": "https://www.orpha.net/en/disease/detail/329284",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Wilson 2021: Consensus clinical management guideline for beta-propeller protein-associated neurodegeneration",
+      "url": "https://doi.org/10.1111/dmcn.14980",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Takano 2016: Elevation of neuron specific enolase and brain iron deposition on susceptibility-weighted imaging as diagnostic clues for beta-propeller protein-associated neurodegeneration in early childhood: Additional case report and review of the literature",
+      "url": "https://doi.org/10.1002/ajmg.a.37432",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Hor 2019: Beta-propeller protein-associated neurodegeneration (BPAN) as a genetically simple model of multifaceted neuropathology resulting from defects in autophagy",
+      "url": "https://doi.org/10.1515/revneuro-2018-0045",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Hirano 2023: Time course of serum neuron-specific enolase levels from infancy to early adulthood in a female patient with beta-propeller protein-associated neurodegeneration",
+      "url": "https://doi.org/10.1002/ajmg.a.63135",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Özgün 2020: A rare cause of epileptic encephalopathy: a beta-propeller protein associated neurodegeneration case with a new mutation and literature review",
+      "url": "https://doi.org/10.24953/turkjped.2020.01.015",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Beta-propeller protein-associated neurodegeneration (BPAN) is a condition that affects the brain and nerves. It usually starts in childhood with developmental delay and seizures, then movement problems can appear later in life.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "BPAN typically presents with global developmental delay and epilepsy in childhood, which is followed by the onset of dystonia and parkinsonism in mid-adolescence or adulthood."
+      },
+      {
+        "src": "S1",
+        "quote": "Beta-propeller protein-associated neurodegeneration. ORPHA:329284. Also called: BPAN; NBIA5; Neurodegeneration with brain iron accumulation type 5; SENDA; Static encephalopathy of childhood with neurodegeneration in adulthood."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Beta-propeller protein-associated neurodegeneration (BPAN) is a condition that affects the brain and nerves. It is one of several disorders where iron builds up in the brain. The condition is caused by changes in a gene called WDR45, which is involved in a cell process called autophagy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "BPAN is one of several neurodegenerative disorders with brain iron accumulation along with pantothenate kinase-associated neurodegeneration, PLA2G6-associated neurodegeneration, mitochondrial membrane protein-associated neurodegeneration, fatty acid hydroxylase-associated neurodegeneration, and COASY protein-associated neurodegeneration."
+        },
+        {
+          "src": "S4",
+          "quote": "The neurodevelopmental/neurodegenerative disorder β-propeller protein-associated neurodegeneration (BPAN) resulted from heterozygous or hemizygous germline mutations/pathogenic variant of the X chromosome gene WDR45, encoding WD40 repeat protein interacting with phosphoinositides 4 (WIPI4)."
+        }
+      ]
+    },
+    {
+      "text": "The condition usually has two main stages. The first stage starts in early childhood and involves developmental delay, intellectual disability, and seizures. The second stage, which can start in adolescence or early adulthood, involves movement problems like dystonia and parkinsonism, as well as a decline in thinking and memory.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This most recently identified subtype of the spectrum of neurodegeneration with brain iron accumulation diseases is characterized by a biphasic mode of disease manifestation and progression. The first phase involves early-onset of epileptic seizures, global developmental delay, intellectual disability and autistic syndrome. Subsequently, Parkinsonism and dystonia, as well as dementia, emerge in a subacute manner in adolescence or early adulthood."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be difficult in early childhood because the signs are not always obvious. Doctors may look for iron build-up in the brain using a special type of brain scan called MRI. They may also check blood levels of a protein called neuron-specific enolase (NSE), which can be high in children with this condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinical manifestations and laboratory findings in early childhood are limited. We report a 3-year-old girl with BPAN who presented with severe developmental delay and characteristic facial features. In addition to chronic elevation of serum aspartate transaminase, lactate dehydrogenase, creatine kinase, and soluble interleukin-2 receptor, she had persistent elevation of neuron specific enolase (NSE) in serum and cerebrospinal fluid."
+        },
+        {
+          "src": "S5",
+          "quote": "It is difficult to clinically identify a patient with BPAN in childhood. Recent studies reported that serum levels of neuron-specific enolase (NSE) were elevated in children with BPAN."
+        }
+      ]
+    },
+    {
+      "text": "Treatment for BPAN is supportive, focusing on managing symptoms. This can include care for seizures, sleep problems, and behavior. Because the needs of people with BPAN change over time, a team of different health professionals is often needed to provide the best care.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The treatment for an individual with BPAN is supportive, with attention to sleep disorders, complex epilepsy, and behavioral problems. Individuals with BPAN have shifting needs throughout their life span requiring multidisciplinary care."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The condition is caused by changes in a gene called WDR45.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: WDR45."
+        }
+      ],
+      "value": "WDR45 gene"
+    },
+    {
+      "text": "It is passed down in a family in a way linked to the X chromosome.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked dominant."
+        }
+      ],
+      "value": "X-linked dominant"
+    },
+    {
+      "text": "The condition is very rare, affecting fewer than 1 in 1,000,000 people worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 / 1 000 000"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the WDR45 gene affects a cell process called autophagy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "WIPI4/WDR45 has an essential role in autophagy, acting as a phosphatidylinositol 3-phosphate binding effector that participates in autophagosome biogenesis and size control."
+        }
+      ]
+    },
+    {
+      "text": "This problem can cause iron to build up in certain parts of the brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Brain magnetic resonance imaging (MRI) shows iron deposition in the bilateral globus pallidus (GP) and substantia nigra (SN)."
+        }
+      ]
+    },
+    {
+      "text": "In early childhood, this can lead to developmental delay, intellectual disability, and seizures.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The first phase involves early-onset of epileptic seizures, global developmental delay, intellectual disability and autistic syndrome."
+        }
+      ]
+    },
+    {
+      "text": "Later in life, often in adolescence or early adulthood, the condition can cause movement problems and a decline in thinking and memory.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Subsequently, Parkinsonism and dystonia, as well as dementia, emerge in a subacute manner in adolescence or early adulthood."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In early childhood, people with BPAN may have delayed development, learning difficulties, and seizures.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The first phase involves early-onset of epileptic seizures, global developmental delay, intellectual disability and autistic syndrome."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Developmental delay and seizures"
+    },
+    {
+      "text": "In adolescence or early adulthood, movement problems like dystonia and parkinsonism, as well as a decline in thinking and memory, can appear.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Subsequently, Parkinsonism and dystonia, as well as dementia, emerge in a subacute manner in adolescence or early adulthood."
+        }
+      ],
+      "age": "Adolescence or early adulthood",
+      "title": "Movement problems and memory loss"
+    }
+  ],
+  "body": [
+    {
+      "text": "Iron can build up in specific areas of the brain, such as the globus pallidus and substantia nigra.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Brain magnetic resonance imaging (MRI) shows iron deposition in the bilateral globus pallidus (GP) and substantia nigra (SN)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Iron build-up in the brain"
+    },
+    {
+      "text": "The condition can cause problems with movement, such as stiffness, slow movement, and tremors.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Parkinsonism: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dystonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Tremor: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Rigidity: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Bradykinesia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Movement",
+      "name": "Movement problems"
+    },
+    {
+      "text": "Thinking and memory can be affected, leading to intellectual disability and dementia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dementia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%)."
+        }
+      ],
+      "part": "Thinking and memory",
+      "name": "Thinking and memory problems"
+    }
+  ],
+  "checks": [
+    {
+      "text": "A team of different health professionals should be involved in care, as the needs of people with BPAN change over time.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Individuals with BPAN have shifting needs throughout their life span requiring multidisciplinary care."
+        }
+      ],
+      "organ": "Overall health",
+      "test": "Multidisciplinary care",
+      "who": "People with BPAN",
+      "start": "Throughout life",
+      "repeat": "As needs change"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis can be difficult in early childhood. In one report of a 3-year-old girl, a special type of brain scan called MRI was used to look for iron build-up in the brain.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Clinical manifestations and laboratory findings in early childhood are limited. We report a 3-year-old girl with BPAN who presented with severe developmental delay and characteristic facial features. In addition to chronic elevation of serum aspartate transaminase, lactate dehydrogenase, creatine kinase, and soluble interleukin-2 receptor, she had persistent elevation of neuron specific enolase (NSE) in serum and cerebrospinal fluid. MRI using susceptibility-weighted imaging (SWI) demonstrated iron accumulation in the GP and SN bilaterally."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests can check for high levels of a protein called neuron-specific enolase (NSE), which can be a clue to the diagnosis in children.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is difficult to clinically identify a patient with BPAN in childhood. Recent studies reported that serum levels of neuron-specific enolase (NSE) were elevated in children with BPAN."
+        }
+      ]
+    },
+    {
+      "text": "A genetic test can look for changes in the WDR45 gene to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Targeted next-generation sequencing identified a de novo splice-site mutation, c.831-1G>C in WDR45, which resulted in aberrant splicing evidenced by reverse transcriptase-PCR."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "BPAN should be considered as a diagnosis in female patients with epilepsy, growth retardation, and autism when the cause is not known.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In conclusion; Beta-Propeller Protein Associated Neurodegeneration should be considered as an option in the diagnosis of female patients with clinical findings of epilepsy, growth retardation and autism, with unspecified etiology."
+        }
+      ],
+      "name": "Other causes of epilepsy and developmental delay"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Treatment for BPAN is supportive, meaning it focuses on managing the symptoms rather than curing the condition. This can include care for seizures, sleep problems, and behavior.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The treatment for an individual with BPAN is supportive, with attention to sleep disorders, complex epilepsy, and behavioral problems."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To manage symptoms like seizures, sleep problems, and behavior",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "BPAN is an X-linked dominant condition. This means it is caused by a change in a gene on the X chromosome. A person with one changed copy of the gene on the X chromosome will have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked dominant."
+        }
+      ],
+      "q": "How is BPAN passed down in a family?"
+    },
+    {
+      "text": "The condition is inherited in an X-linked dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked dominant."
+        }
+      ],
+      "q": "What are the chances of my child having BPAN?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with BPAN have changing needs throughout their lives. A team of different health professionals can help manage these needs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Individuals with BPAN have shifting needs throughout their life span requiring multidisciplinary care."
+        }
+      ],
+      "title": "Changing needs over time"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What are the main signs of BPAN that we should look for?",
+        "What tests do you recommend to confirm the diagnosis?",
+        "Who will be part of the team caring for my child?"
+      ]
+    },
+    {
+      "when": "When managing symptoms",
+      "qs": [
+        "How can we best manage my child's seizures?",
+        "What can we do to help with sleep problems?",
+        "Are there any therapies that can help with movement?"
+      ]
+    },
+    {
+      "when": "Thinking about the future",
+      "qs": [
+        "How will my child's needs change as they get older?",
+        "What kind of support is available for the family?",
+        "How often should we have check-ups with the medical team?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

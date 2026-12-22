@@ -1,0 +1,391 @@
+{
+  "orpha": "596448",
+  "slug": "igg4-related-systemic-disease",
+  "name": "IgG4-related systemic disease",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:596448",
+      "url": "https://www.orpha.net/en/disease/detail/596448",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Hajsadeghi 2020: A challenging case report of IgG4-related systemic disease involving the heart and retroperitoneum with a literature review of similar heart lesions",
+      "url": "https://doi.org/10.1111/echo.14828",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Hamano 2018: IgG4-related Disease - A Systemic Disease that Deserves Attention Regardless of One's Subspecialty",
+      "url": "https://doi.org/10.2169/internalmedicine.9533-17",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Zhou 2019: Pulmonary vascular involvement of IgG4-related disease: Case series with a PRISMA-compliant systemic review",
+      "url": "https://doi.org/10.1097/md.0000000000014437",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Iwamoto 2024: An overlapping case of IgG4-related disease and systemic lupus erythematosus treated with belimumab: a case-based review",
+      "url": "https://doi.org/10.1007/s00296-023-05510-3",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Cler 2024: When inflammation is not just inflammation-A review of systemic diseases of the nose and sinuses part 1: IgG4-related disease and sarcoidosis",
+      "url": "https://doi.org/10.1016/j.amjoto.2023.104213",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Valdéz-López 2026: Coexistence of systemic lupus erythematosus and IgG4-related disease: a case report and literature review",
+      "url": "https://doi.org/10.1007/s10067-026-08512-1",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Baer 2013: Rare diagnosis of IgG4-related systemic disease by lip biopsy in an international Sjögren syndrome registry",
+      "url": "https://doi.org/10.1016/j.oooo.2012.07.485",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "IgG4-related systemic disease is an inflammatory condition that can cause swelling and scarring in many organs. It often affects the pancreas, salivary glands, and tear glands, and can appear in childhood, adolescence, adulthood, and old age.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "The IgG4-related disease is a distinct, steroid-responsive fibro-inflammatory disorder of unknown etiology. This multiorgan disease is characterized by tumefactive lesions that contain rich infiltrations of IgG4-positive plasma cells, with the pancreas, and the salivary and lacrimal glands being the main involved."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "IgG4-related systemic disease is an inflammatory condition where the body's immune system causes swelling in various organs. It is characterized by a high number of a specific type of immune cell, called IgG4-positive plasma cells, gathering in the affected tissues.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "IgG4-related disease (IgG4-RD) is an inflammatory condition characterized by a high serum IgG4 concentration and the abundant infiltration of lymphocytes and IgG4-positive plasma cells in the tissue, as well as spatial (diverse clinical manifestations) and temporal (the possibility of recurrence) multiplicities."
+        }
+      ]
+    },
+    {
+      "text": "The disease can affect almost any organ in the body. It can also affect the heart and blood vessels, with more common cardiovascular involvements including inflammatory peri-aortitis, coronary arteritis, and pericarditis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "a growing body of evidence has been accumulating to suggest that various-virtually all-organs can be affected by IgG4-RD."
+        },
+        {
+          "src": "S2",
+          "quote": "The more common cardiovascular involvements include inflammatory peri-aortitis, coronary arteritis, and pericarditis."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be challenging because the symptoms can look like other conditions. Doctors often need to take a small sample of tissue, called a biopsy, to confirm the diagnosis by looking for specific immune cells and tissue structure under a microscope.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "All with other clinical features, biopsy plays a key role in the diagnosis for both diseases."
+        },
+        {
+          "src": "S11",
+          "quote": "Elevated serum IgG4 or IgG4+ plasma cells alone are insufficient to diagnose IgG4-RD in SLE; histopathology, quantitative immunostaining, and exclusion of mimickers are required."
+        }
+      ]
+    },
+    {
+      "text": "The main treatment is a type of steroid called glucocorticoids. Some people may also need other medicines, such as rituximab, which can lead to long-lasting remission.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In general, steroid therapy is effective and is considered to be the first-line treatment for IgG4-RD."
+        },
+        {
+          "src": "S9",
+          "quote": "Treatment for IgG4-RD consists primarily of steroids and rituximab which can lead to excellent and durable remission."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Japan: 1-9 / 100 000. Annual incidence, Japan: 1-9 / 100 000. Point prevalence, Denmark: 1-9 / 1 000 000. Annual incidence, Denmark: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 100,000 in Japan"
+    },
+    {
+      "text": "Most common signs",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Hashimoto thyroiditis: Frequent (79-30%). Pancreatitis: Frequent (79-30%). Antinuclear antibody positivity: Frequent (79-30%). Retroperitoneal fibrosis: Frequent (79-30%). Decreased circulating complement C3 concentration: Frequent (79-30%). Sclerosing cholangitis: Frequent (79-30%). Abnormal pancreatic duct morphology: Frequent (79-30%). Sialadenitis: Frequent (79-30%). Increased circulating IgG4 level: Frequent (79-30%). Decreased circulating complement C4 concentration: Frequent (79-30%)."
+        }
+      ],
+      "value": "Pancreatitis and salivary gland swelling"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly."
+        }
+      ],
+      "value": "Any age"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Not inherited"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause is not known, but it is thought to be an immune system problem.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The IgG4-related disease is a distinct, steroid-responsive fibro-inflammatory disorder of unknown etiology."
+        }
+      ]
+    },
+    {
+      "text": "A specific type of immune cell, called an IgG4-positive plasma cell, builds up in the organs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "IgG4-related disease (IgG4-RD) is an inflammatory condition characterized by a high serum IgG4 concentration and the abundant infiltration of lymphocytes and IgG4-positive plasma cells in the tissue"
+        }
+      ]
+    },
+    {
+      "text": "This buildup of cells and scarring causes the organs to swell.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "IgG4-related disease (IgG4-RD) is a systemic condition in which IgG4 + plasma cell infiltration and fibrosis cause organ swelling and lead to diverse clinical manifestations."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The disease can start in childhood, adolescence, adulthood, or old age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Elderly."
+        }
+      ],
+      "age": "Any age",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The pancreas can become inflamed, a condition called pancreatitis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pancreatitis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Pancreas",
+      "name": "Pancreatitis"
+    },
+    {
+      "text": "The heart and blood vessels can be involved, with more common cardiovascular involvements including inflammatory peri-aortitis, coronary arteritis, and pericarditis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The more common cardiovascular involvements include inflammatory peri-aortitis, coronary arteritis, and pericarditis."
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Cardiovascular involvement"
+    },
+    {
+      "text": "The lungs and the blood vessels in the lungs can be affected, which is rare.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "IgG4-RD with pulmonary vascular involvement is rare."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Pulmonary vascular involvement"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors look for a high level of IgG4 in the blood, but in people who also have systemic lupus erythematosus, this alone is not enough for a diagnosis.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Elevated serum IgG4 or IgG4+ plasma cells alone are insufficient to diagnose IgG4-RD in SLE; histopathology, quantitative immunostaining, and exclusion of mimickers are required."
+        }
+      ]
+    },
+    {
+      "text": "A biopsy of the affected tissue is key to confirming the diagnosis. The tissue is looked at under a microscope for the specific immune cells and a pattern of scarring.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "All with other clinical features, biopsy plays a key role in the diagnosis for both diseases."
+        },
+        {
+          "src": "S11",
+          "quote": "Histopathological evaluation revealed dense lymphoplasmacytic infiltration, storiform fibrosis, and obliterative phlebitis, with 97 IgG4 + plasma cells per high-power field and an IgG4/IgG ratio of 63%."
+        }
+      ]
+    },
+    {
+      "text": "The disease can be mistaken for other conditions, such as Küttner tumor, Mikulicz disease, or orbital inflammatory pseudotumor, which can make diagnosis difficult.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Salivary and lacrimal glands are a target of this disease and, when affected, may clinically resemble Küttner tumor, Mikulicz disease, or orbital inflammatory pseudotumor."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for Sjögren syndrome, another condition that affects the salivary and tear glands.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "He was evaluated in the context of a research registry for Sjögren syndrome and was the only 1 of 2594 registrants with minor salivary gland histopathologic findings supportive of this diagnosis."
+        }
+      ],
+      "name": "Sjögren syndrome"
+    },
+    {
+      "text": "Systemic lupus erythematosus (SLE) and IgG4-related disease can occur together in the same person.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "In conclusion, the coexistence of SLE and IgG4-RD is possible."
+        }
+      ],
+      "name": "Systemic lupus erythematosus (SLE)"
+    },
+    {
+      "text": "When it affects the salivary glands, it can look like other conditions called Küttner tumor or Mikulicz disease.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Salivary and lacrimal glands are a target of this disease and, when affected, may clinically resemble Küttner tumor, Mikulicz disease, or orbital inflammatory pseudotumor."
+        }
+      ],
+      "name": "Küttner tumor, Mikulicz disease"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Steroids, such as prednisolone, are the first-line treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In general, steroid therapy is effective and is considered to be the first-line treatment for IgG4-RD."
+        },
+        {
+          "src": "S8",
+          "quote": "Treatment was started with prednisolone at 40 mg/day, plus hydroxychloroquine, which initially improved both the SLE and IgG4-RD symptoms."
+        }
+      ],
+      "name": "Steroids (e.g., prednisolone)",
+      "use": "First-line treatment",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Rituximab is another medicine that can be used as part of the main treatment. It can lead to long-lasting remission.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Treatment for IgG4-RD consists primarily of steroids and rituximab which can lead to excellent and durable remission."
+        }
+      ],
+      "name": "Rituximab",
+      "use": "Part of the main treatment",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not known to be inherited from parents to children.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "Which organs are affected in my case?",
+        "What are the signs that the disease might be coming back?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of the medicine I am taking?",
+        "How long will I need to take the steroids?",
+        "What should I do if I think the disease is coming back?"
+      ]
+    },
+    {
+      "when": "For the long term",
+      "qs": [
+        "How often will I need to have blood tests and scans?",
+        "Is there anything I should avoid in my diet or lifestyle?",
+        "Who should I contact if I have new symptoms?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the disease is not known.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The IgG4-related disease is a distinct, steroid-responsive fibro-inflammatory disorder of unknown etiology."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet clear if it is one single disease or a group of different conditions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "further studies are needed to clarify whether IgG4-RD is indeed a distinct disease entity or a complex of disorders of different etiologies and clinical conditions."
+        }
+      ]
+    }
+  ]
+}

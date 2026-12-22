@@ -1,0 +1,636 @@
+{
+  "orpha": "183",
+  "slug": "eosinophilic-granulomatosis-with-polyangiitis",
+  "name": "Eosinophilic granulomatosis with polyangiitis",
+  "synonyms": [
+    "Churg-Strauss syndrome",
+    "EGPA",
+    "Granulomatous allergic angiitis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:183",
+      "url": "https://www.orpha.net/en/disease/detail/183",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Emmi 2023: Evidence-Based Guideline for the diagnosis and management of eosinophilic granulomatosis with polyangiitis",
+      "url": "https://doi.org/10.1038/s41584-023-00958-w",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Trivioli 2020: Eosinophilic granulomatosis with polyangiitis: understanding the disease and its management",
+      "url": "https://doi.org/10.1093/rheumatology/kez570",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Mahr 2014: Eosinophilic granulomatosis with polyangiitis (Churg-Strauss): evolutions in classification, etiopathogenesis, assessment and management",
+      "url": "https://doi.org/10.1097/bor.0000000000000015",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Moiseev 2020: International Consensus on Antineutrophil Cytoplasm Antibodies Testing in Eosinophilic Granulomatosis with Polyangiitis",
+      "url": "https://doi.org/10.1164/rccm.202005-1628so",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Watanabe 2023: Eosinophilic Granulomatosis with Polyangiitis: Latest Findings and Updated Treatment Recommendations",
+      "url": "https://doi.org/10.3390/jcm12185996",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "White 2023: Eosinophilic granulomatosis with polyangiitis: A review",
+      "url": "https://doi.org/10.1016/j.autrev.2022.103219",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Fagni 2021: Eosinophilic Granulomatosis With Polyangiitis: Dissecting the Pathophysiology",
+      "url": "https://doi.org/10.3389/fmed.2021.627776",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Fijolek 2023: Eosinophilic granulomatosis with polyangiitis - Advances in pathogenesis, diagnosis, and treatment",
+      "url": "https://doi.org/10.3389/fmed.2023.1145257",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Nguyen 2018: Eosinophilic Granulomatosis with Polyangiitis (Churg-Strauss)",
+      "url": "https://doi.org/10.1055/s-0038-1669454",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Jakes 2021: Burden of illness associated with eosinophilic granulomatosis with polyangiitis: a systematic literature review and meta-analysis",
+      "url": "https://doi.org/10.1007/s10067-021-05783-8",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Comarmond 2013: Eosinophilic granulomatosis with polyangiitis (Churg-Strauss): clinical characteristics and long-term followup of the 383 patients enrolled in the French Vasculitis Study Group cohort",
+      "url": "https://doi.org/10.1002/art.37721",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Samson 2013: Long-term outcomes of 118 patients with eosinophilic granulomatosis with polyangiitis (Churg-Strauss syndrome) enrolled in two prospective trials",
+      "url": "https://doi.org/10.1016/j.jaut.2013.03.003",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Puéchal 2017: Adding Azathioprine to Remission-Induction Glucocorticoids for Eosinophilic Granulomatosis With Polyangiitis (Churg-Strauss), Microscopic Polyangiitis, or Polyarteritis Nodosa Without Poor Prognosis Factors: A Randomized, Controlled Trial",
+      "url": "https://doi.org/10.1002/art.40205",
+      "kind": "study"
+    },
+    "S46": {
+      "label": "FDA label: FASENRA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=da6aca1a-19ed-44a4-abb7-696c7d58b784",
+      "kind": "label"
+    },
+    "S47": {
+      "label": "FDA label: Nucala",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fefb887c-e4ac-431e-8893-e9d1a5a63fea",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Eosinophilic granulomatosis with polyangiitis (EGPA) is a rare inflammatory condition that causes asthma, high levels of a type of white blood cell called eosinophils, and inflammation of small to medium-sized blood vessels. This inflammation can damage several organs.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Eosinophilic granulomatosis with polyangiitis (EGPA) is a rare anti-neutrophil cytoplasmic antibody (ANCA)-associated vasculitis, characterized by asthma, eosinophilia and granulomatous or vasculitic involvement of several organs."
+      },
+      {
+        "src": "S8",
+        "quote": "Eosinophilic granulomatosis with polyangiitis (EGPA) causes necrotizing vasculitis and eosinophil-rich granulomatous inflammation in small- to medium-sized vessels, resulting in multiple organ damage."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Eosinophilic granulomatosis with polyangiitis (EGPA) is a rare inflammatory condition that affects multiple body systems. It is part of a group of blood vessel diseases called anti-neutrophil cytoplasmic antibody (ANCA)-associated vasculitides (AAV). This condition was formerly called Churg-Strauss syndrome. Key features include asthma that starts later in life, high levels of eosinophils (a type of white blood cell), and inflammation of small to medium-sized blood vessels. EGPA acts differently from other AAV types in many ways. Because of these differences, it is often left out of studies focused on other AAV conditions.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Eosinophilic granulomatosis with polyangiitis (EGPA) is a rare, multi-system, inflammatory disease, belonging to the group of anti-neutrophil cytoplasmic antibody (ANCA)-associated vasculitides (AAV). Previously known as Churg-Strauss syndrome, EGPA is characterised by late-onset asthma, eosinophilia and vasculitis affecting small-to-medium vessels. This disease behaves differently in many aspects to the other AAV and is often excluded from AAV studies."
+        }
+      ]
+    },
+    {
+      "text": "Two main clinic-pathologic subsets are recognized: an ANCA-positive subset with predominant vasculitic manifestations such as glomerulonephritis, purpura, and mononeuritis multiplex, and an ANCA-negative subset with prominent eosinophilic manifestations such as lung infiltrates and cardiomyopathy. ANCA status is found in 30-40% of patients and determines distinct but partly overlapping disease expression.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The clinical presentation is variable, but two main clinic-pathologic subsets can be distinguished: one hallmarked by positive ANCA and predominant 'vasculitic' manifestations (e.g. glomerulonephritis, purpura and mononeuritis multiplex) and the other by negative ANCA and prominent 'eosinophilic' manifestations (e.g. lung infiltrates and cardiomyopathy)."
+        },
+        {
+          "src": "S6",
+          "quote": "Recently published large case series underlined that the presence of ANCAs, found in 30-40% of EGPA, determines distinct but partly overlapping disease expression and the major detrimental effect of heart involvement on survival."
+        }
+      ]
+    },
+    {
+      "text": "We do not fully understand how the disease starts. It probably comes from the interaction between T cells, B cells, and eosinophils. The disease is usually seen as a Th2-mediated disease. High numbers of eosinophils in the blood and tissues are a key part of the diagnosis. ANCA are known to cause damage to blood vessel walls and inflammation in the vessels by activating neutrophils in the blood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The pathogenesis is not fully understood but probably results from the interplay between T and B cells and eosinophils."
+        },
+        {
+          "src": "S12",
+          "quote": "EGPA is typically consider a Th2-mediated disease and blood and tissue eosinophilia represent the cornerstone of diagnosis. Besides, ANCA are known for inducing endothelial injury and vascular inflammation by activating the circulating neutrophils."
+        }
+      ]
+    },
+    {
+      "text": "Standard treatment uses systemic steroids. If the disease is severe, cyclophosphamide is added. Doctors have long struggled to balance controlling the disease against the side effects of the drugs. New monoclonal antibodies that target B cells and certain cytokines, such as IL-5, are becoming valid alternatives to standard immunosuppressive treatments.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Conventional treatment of EGPA relies on systemic glucocorticoids (GCs) in combination with cyclophosphamide when poor prognostic factors are present; however, the dilemma between disease control and drug-related adverse effects has long been a challenge."
+        },
+        {
+          "src": "S5",
+          "quote": "The recently developed monoclonal antibodies targeting B cells and eosinophilopoietic cytokines such as IL-5 are emerging as valid alternatives to conventional immunosuppressive therapies."
+        }
+      ]
+    },
+    {
+      "text": "Overall survival is good. However, patients often have the disease come back and keep having symptoms. There is no standard treatment for EGPA, though steroids are almost always used with other drugs. New treatments are developing beyond steroid-based immunosuppression, including interleukin-5 inhibition. There is still a big need for effective drugs that reduce the need for steroids.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The overall survival is good; however, patients frequently relapse and have persistent symptoms."
+        },
+        {
+          "src": "S11",
+          "quote": "There is no current standard therapy for EGPA although corticosteroids are almost universally used for treatment alongside other agents and encouraging modes of treatment continue to evolve beyond glucocorticoid immunosuppression (including interleukin-5 inhibition). There is therefore a significant ongoing unmet need for efficacious steroid-sparing immunosuppressing agents."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Global and European pooled estimates (95% confidence interval) of EGPA incidence were 1.22 (0.93, 1.60) and 1.07 (0.94, 1.35) cases per million person-years, respectively; global and European pooled estimates (95% confidence interval) for EGPA prevalence were 15.27 (11.89, 19.61) and 12.13 (6.98, 21.06) cases per million individuals, respectively."
+        }
+      ],
+      "value": "1.22 per million person-years"
+    },
+    {
+      "text": "Who it affects",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "At diagnosis, their mean±SD age was 50.3±15.7 years, and 91.1% had asthma (duration 9.3±10.8 years)."
+        }
+      ],
+      "value": "Mean age 50.3 years"
+    },
+    {
+      "text": "Key blood marker",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "ANCA, specific for myeloperoxidase (MPO), can be detected in 30-35% of patients with EGPA."
+        }
+      ],
+      "value": "30-35% ANCA-positive"
+    },
+    {
+      "text": "Common symptoms",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Main manifestations included peripheral neuropathy (51.4%); ear, nose, and throat (ENT) signs (48.0%); skin lesions (39.7%); lung infiltrates (38.6%); and cardiomyopathy (16.4%)."
+        }
+      ],
+      "value": "Peripheral neuropathy in 51.4%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "At diagnosis, most people had asthma, with a mean duration of 9.3 years.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "At diagnosis, their mean±SD age was 50.3±15.7 years, and 91.1% had asthma (duration 9.3±10.8 years)."
+        }
+      ]
+    },
+    {
+      "text": "A high total eosinophil count is very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Increased total eosinophil count: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Inflammation of small to medium-sized blood vessels develops, causing damage to organs.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Eosinophilic granulomatosis with polyangiitis (EGPA) causes necrotizing vasculitis and eosinophil-rich granulomatous inflammation in small- to medium-sized vessels, resulting in multiple organ damage."
+        }
+      ]
+    },
+    {
+      "text": "Main manifestations include peripheral neuropathy, ear, nose, and throat signs, skin lesions, lung infiltrates, and cardiomyopathy.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Main manifestations included peripheral neuropathy (51.4%); ear, nose, and throat (ENT) signs (48.0%); skin lesions (39.7%); lung infiltrates (38.6%); and cardiomyopathy (16.4%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At diagnosis, 91.1% of patients had asthma, with a mean duration of 9.3 years.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "At diagnosis, their mean±SD age was 50.3±15.7 years, and 91.1% had asthma (duration 9.3±10.8 years)."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Asthma onset"
+    },
+    {
+      "text": "Main manifestations include peripheral neuropathy, ear, nose, and throat signs, skin lesions, lung infiltrates, and cardiomyopathy.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Main manifestations included peripheral neuropathy (51.4%); ear, nose, and throat (ENT) signs (48.0%); skin lesions (39.7%); lung infiltrates (38.6%); and cardiomyopathy (16.4%)."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Organ involvement"
+    }
+  ],
+  "body": [
+    {
+      "text": "Asthma and lung infiltrates are very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Asthma: Very frequent (99-80%). Pulmonary infiltrates: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Respiratory"
+    },
+    {
+      "text": "Cardiomyopathy and heart failure can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypertrophic cardiomyopathy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Congestive heart failure: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Cardiac"
+    },
+    {
+      "text": "Peripheral neuropathy is very frequent, and multiple mononeuropathy is frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Peripheral neuropathy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Multiple mononeuropathy: Frequent (79-30%)."
+        }
+      ],
+      "part": "Nerves",
+      "name": "Neurological"
+    },
+    {
+      "text": "Purpura, urticaria, and skin rashes are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Purpura: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Urticaria: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Skin rash: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Dermatological"
+    },
+    {
+      "text": "Renal insufficiency and glomerulonephritis can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Renal insufficiency: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Crescentic glomerulonephritis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Renal"
+    }
+  ],
+  "checks": [
+    {
+      "text": "In EGPA, checking ANCA levels over time is only useful if the MPO-ANCA test was positive when the disease first started.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In EGPA, monitoring of ANCA is only useful when MPO-ANCA was tested positive at disease onset."
+        }
+      ],
+      "organ": "Blood",
+      "test": "ANCA testing",
+      "who": "Patients with MPO-ANCA positive at onset",
+      "start": "At diagnosis",
+      "repeat": "As recommended by specialist"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors mainly diagnose this condition from symptoms and non-invasive tests, and no gold standard test is available.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "In practice, the disease is mainly diagnosed based on the clinical symptoms and results of non-invasive tests."
+        },
+        {
+          "src": "S14",
+          "quote": "However, a gold standard test for establishing a diagnosis is not available."
+        }
+      ]
+    },
+    {
+      "text": "Any patient with eosinophilic asthma and signs that suggest EGPA should have an MPO-ANCA test. This test uses antigen-specific immunoassays. The signs include general illness, purple skin spots, nerve problems, unexplained heart, gut, or kidney disease, and lung shadows or bleeding.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "MPO-ANCA should be tested with antigen-specific immunoassays in any patient with eosinophilic asthma and clinical features suggesting EGPA, including constitutional symptoms; purpura; polyneuropathy; unexplained heart, gastrointestinal, or kidney disease; and/or pulmonary infiltrates or hemorrhage."
+        }
+      ]
+    },
+    {
+      "text": "Asthma may pre-dominate for years, and often requires chronic corticosteroids, which can mask other disease features.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "EGPA also remains a diagnostic challenge, in part because of asthma, which may pre-dominate for years, and often requires chronic corticosteroids (CS), which can mask other disease features."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Hypereosinophilic syndromes can be mistaken for EGPA. This is because they share similar clinical, radiologic, and histologic features, and a similar biomarker profile.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "As a result, careful differentiation from mimicking conditions is needed, especially from HES, given the overlapping clinical, radiologic, and histologic features, and biomarker profile."
+        }
+      ],
+      "name": "Hypereosinophilic syndrome"
+    },
+    {
+      "text": "EGPA must be told apart from several other conditions. These include hypereosinophilic syndromes and other small-vessel vasculitides.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Eosinophilic granulomatosis with polyangiitis must be differentiated from several conditions, including hypereosinophilic syndromes and other small-vessel vasculitides."
+        }
+      ],
+      "name": "Other small-vessel vasculitides"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Do not stop taking steroid medicines, whether taken as tablets or inhaled, suddenly when you start NUCALA. If it is suitable, reduce the steroid dose slowly over time. (5.4)",
+      "evidence": [
+        {
+          "src": "S47",
+          "quote": "NUCALA is an interleukin-5 (IL-5) antagonist monoclonal antibody (IgG1 kappa) indicated for: • Add-on maintenance treatment of adult and pediatric patients aged 6 years and older with severe asthma and with an eosinophilic phenotype. ( 1.1 ) • Add-on maintenance treatment of adult patients aged 18 years and older with chronic rhinosinusitis with nasal polyps (CRSwNP). ( 1.2 ) • Add-on maintenance treatment of adult patients with inadequately controlled chronic obstructive pulmonary disease (COPD) and an eosinophilic phenotype. ( 1.3 ) • The treatment of adult patients with eosinophilic granulomatosis with polyangiitis (EGPA). ( 1.4 ) • The treatment of adult and pediatric patients aged 12 years and older with hypereosinophilic syndrome (HES) for greater than or equal to 6 months without an identifiable non-hematologic secondary cause. ( 1.5 )"
+        },
+        {
+          "src": "S47",
+          "quote": "Hypersensitivity reactions (e.g., anaphylaxis, angioedema, bronchospasm, hypotension, urticaria, rash) have occurred after administration of NUCALA. Discontinue NUCALA in the event of a hypersensitivity reaction. ( 5.1 )"
+        },
+        {
+          "src": "S47",
+          "quote": "Herpes zoster infections have occurred in patients receiving NUCALA. Consider vaccination if medically appropriate. ( 5.3 )"
+        },
+        {
+          "src": "S47",
+          "quote": "Do not discontinue systemic or inhaled corticosteroids abruptly upon initiation of therapy with NUCALA. Decrease corticosteroids gradually, if appropriate. ( 5.4 )"
+        }
+      ],
+      "name": "Mepolizumab (Nucala)",
+      "use": "Treatment of EGPA",
+      "watch": "Hypersensitivity reactions, herpes zoster infections, and gradual reduction of corticosteroids if appropriate",
+      "standing": "Approved"
+    },
+    {
+      "text": "Do not stop taking steroid medicines, whether taken as tablets or inhaled, suddenly when you start FASENRA. If it is suitable, reduce the steroid dose slowly over time. (5.3)",
+      "evidence": [
+        {
+          "src": "S46",
+          "quote": "FASENRA is an interleukin-5 receptor alpha-directed cytolytic monoclonal antibody (IgG1, kappa) indicated for: • add-on maintenance treatment of adult and pediatric patients aged 6 years and older with severe asthma, and with an eosinophilic phenotype. ( 1.1 ) • treatment of adult patients with eosinophilic granulomatosis with polyangiitis (EGPA). ( 1.2 ) • treatment of adult and pediatric patients aged 12 years and older with hypereosinophilic syndrome (HES) without an identifiable non-hematologic secondary cause. ( 1.3 )"
+        },
+        {
+          "src": "S46",
+          "quote": "Hypersensitivity reactions (e.g., anaphylaxis, angioedema, urticaria, rash) have occurred after administration of FASENRA. Discontinue in the event of a hypersensitivity reaction. (5.1)"
+        },
+        {
+          "src": "S46",
+          "quote": "Do not discontinue systemic or inhaled corticosteroids abruptly upon initiation of therapy with FASENRA. Decrease corticosteroids gradually, if appropriate. (5.3)"
+        }
+      ],
+      "name": "Benralizumab (Fasenra)",
+      "use": "Treatment of EGPA",
+      "watch": "Hypersensitivity reactions and gradual reduction of corticosteroids if appropriate",
+      "standing": "Approved"
+    },
+    {
+      "text": "Corticosteroids are almost universally used for treatment alongside other agents.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "There is no current standard therapy for EGPA although corticosteroids are almost universally used for treatment alongside other agents and encouraging modes of treatment continue to evolve beyond glucocorticoid immunosuppression (including interleukin-5 inhibition)."
+        }
+      ],
+      "name": "Glucocorticoids",
+      "use": "Treatment alongside other agents",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cyclophosphamide is used in combination with glucocorticoids when poor prognostic factors are present.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Conventional treatment of EGPA relies on systemic glucocorticoids (GCs) in combination with cyclophosphamide when poor prognostic factors are present; however, the dilemma between disease control and drug-related adverse effects has long been a challenge."
+        }
+      ],
+      "name": "Cyclophosphamide",
+      "use": "For poor prognostic factors",
+      "watch": "Drug-related adverse effects",
+      "standing": "In use"
+    },
+    {
+      "text": "Azathioprine is used for maintenance therapy, but a trial found that adding it to glucocorticoids did not improve remission rates or lower relapse risk in non-severe disease.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "All patients require glucocorticoids, and for those with severe/refractory disease and FFS-defined poor prognoses, immunosuppressants should be used (cyclophosphamide for induction and azathioprine for maintenance therapy)."
+        },
+        {
+          "src": "S27",
+          "quote": "Conclusion Addition of AZA to glucocorticoids for the induction of remission of nonsevere SNVs does not improve remission rates, lower relapse risk, spare steroids, or diminish the EGPA asthma/rhinosinusitis exacerbation rate."
+        }
+      ],
+      "name": "Azathioprine",
+      "use": "Maintenance therapy",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance does not apply to EGPA.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "The disease typically occurs in patients with preexisting asthma.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "EGPA typically occurs in patients with preexisting asthma, and involves the skin, lungs, and peripheral nerves."
+        }
+      ],
+      "q": "Does it run in families?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Patients frequently relapse and have persistent symptoms.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The overall survival is good; however, patients frequently relapse and have persistent symptoms."
+        }
+      ],
+      "title": "Relapses"
+    },
+    {
+      "text": "Sequelae remained frequent, usually chronic asthma and peripheral neuropathy.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "Sequelae remained frequent, usually chronic asthma and peripheral neuropathy."
+        }
+      ],
+      "title": "Long-term effects"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does ANCA status guide treatment?",
+      "a": {
+        "text": "Right now, ANCA results cannot tell doctors which extra medicine to add to the usual steroid treatment. The choices are cyclophosphamide, rituximab, or mepolizumab.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "At present, ANCA status cannot guide treatment decisions, that is, whether cyclophosphamide, rituximab, or mepolizumab should be added to conventional glucocorticoid treatment."
+          }
+        ]
+      },
+      "b": {
+        "text": "Some signs point to different forms of the disease. However, doctors have not yet used these forms to choose different treatments.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Some evidence suggests distinct disease phenotypes, but this concept has not yet been translated to phenotype-adapted therapy."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is my ANCA status and what does it mean for my treatment?",
+        "Which organs are affected by my EGPA?",
+        "What is my Five-Factor Score and what does it tell us about my prognosis?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of my current medications and how can we manage them?",
+        "How often will I need blood tests and other monitoring?",
+        "What are the signs of a relapse and what should I do if I notice them?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What are the long-term effects of EGPA on my health?",
+        "How can I reduce my risk of relapse?",
+        "What lifestyle changes can help me manage my symptoms?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Doctors do not yet fully understand how this disease starts. However, it appears that a key part of the process involves how eosinophils work together with B and T lymphocytes.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The pathogenesis is still not fully understood, however, the interaction between eosinophils and lymphocytes B and T seems to play an important role."
+        }
+      ]
+    },
+    {
+      "text": "The role of ANCA is not clear. Only up to 40% of patients are ANCA-positive.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Furthermore, the role of ANCA is not clear, and only up to 40% of patients are ANCA-positive."
+        }
+      ]
+    },
+    {
+      "text": "A gold standard test for establishing a diagnosis is not available.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "However, a gold standard test for establishing a diagnosis is not available."
+        }
+      ]
+    }
+  ]
+}

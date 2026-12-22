@@ -1,0 +1,546 @@
+{
+  "orpha": "85446",
+  "slug": "wild-type-abeta2m-amyloidosis",
+  "name": "Wild type ABeta2M amyloidosis",
+  "synonyms": [
+    "ABeta2Mwt amyloidosis",
+    "Dialysis-related amyloidosis",
+    "Dialysis-related arthropathy",
+    "Wild type ABeta2-microglobulinic amyloidosis"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:85446",
+      "url": "https://www.orpha.net/en/disease/detail/85446",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Oda 2023: Dialysis-related Amyloidosis Presenting as a Fever of Unknown Origin: Symptoms and Management",
+      "url": "https://doi.org/10.2169/internalmedicine.1095-22",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Scarpioni 2016: Dialysis-related amyloidosis: challenges and solutions",
+      "url": "https://doi.org/10.2147/ijnrd.s84784",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "van 1991: Effect of dialysis membrane and patient's age on signs of dialysis-related amyloidosis. The Working Party on Dialysis Amyloidosis",
+      "url": "https://doi.org/10.1038/ki.1991.128",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Küchle 1996: High-flux hemodialysis postpones clinical manifestation of dialysis-related amyloidosis",
+      "url": "https://doi.org/10.1159/000169048",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Abe 2003: Effect of beta(2)-microglobulin adsorption column on dialysis-related amyloidosis",
+      "url": "https://doi.org/10.1046/j.1523-1755.2003.00235.x",
+      "kind": "study"
+    },
+    "S10": {
+      "label": "Tsuruya 2021: Association of dialysis-related amyloidosis with lower quality of life in patients undergoing hemodialysis for more than 10 years: The Kyushu Dialysis-Related Amyloidosis Study",
+      "url": "https://doi.org/10.1371/journal.pone.0256421",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Shiota 2000: Open surgical treatment for dialysis-related arthropathy in the shoulder",
+      "url": "https://doi.org/10.1067/mse.2000.104094",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Mochizuki 1999: [Usefulness of magnetic resonance imaging of the wrist for the early diagnosis of dialysis-related amyloidosis]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10077983/",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Dialysis-related amyloidosis is a condition where a protein called beta-2 microglobulin builds up as sticky fibres in the bones, joints and internal organs of people on long-term dialysis. It is not inherited.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Dialysis-related amyloidosis is a serious complication of long-term dialysis therapy and is characterized by the deposition of amyloid fibrils, principally composed of β2 microglobulins (β2M), in the osteoarticular structures and viscera."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Not applicable."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Dialysis-related amyloidosis is a complication of long-term dialysis. It is caused by the build-up of beta-2 microglobulin, a small protein normally cleared by the kidneys. When kidney function is lost, this protein accumulates in the blood and eventually forms sticky fibres that deposit in the bones, joints and internal organs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Dialysis-related amyloidosis is a serious complication of long-term dialysis therapy and is characterized by the deposition of amyloid fibrils, principally composed of β2 microglobulins (β2M), in the osteoarticular structures and viscera."
+        },
+        {
+          "src": "S3",
+          "quote": "Most of the β2M is eliminated through glomerular filtration and subsequent reabsorption and catabolism by the proximal tubules. As a consequence, the serum levels of β2M are inversely related to the glomerular filtration rate; therefore, in end-stage renal disease patients, β2M levels increase up to 60-fold."
+        }
+      ]
+    },
+    {
+      "text": "The condition is not inherited. It develops in people who have been on dialysis for many years. The risk increases with the length of time on dialysis and the age at which dialysis was started.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "DRA generally occurs in patients who undergo long-term HD for several years, but it has also been observed in patients undergoing continuous ambulatory PD (CAPD) and even in patients with renal failure before the initiation of dialytic therapy."
+        },
+        {
+          "src": "S4",
+          "quote": "Age at onset of dialysis was found to have a striking correlation with the development of carpal tunnel syndrome and bone amyloidosis, while no significant influence was found for hyperparathyroidism, sex or year of first dialysis."
+        }
+      ]
+    },
+    {
+      "text": "The main symptoms involve the joints and nerves. Carpal tunnel syndrome, where the nerve in the wrist is squeezed, is a main clinical event. Joint pain is very frequent, particularly in the shoulders and neck. Bone cysts can form. In some cases, the protein can build up in the gut, but this is much less common than in other types of amyloidosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "DRA mainly involves the osteoarticular system (bone, synovium, muscle, tendon, ligaments); the main clinical events are carpal tunnel syndrome (CTS), bone cysts, scapula–humeral periarthritis, joint arthropathy, and destructive spondyloarthropathy."
+        },
+        {
+          "src": "S1",
+          "quote": "Arthritis: Very frequent (99-80%). Neck pain: Very frequent (99-80%). Shoulder pain: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Unlike the other forms of systemic amyloidosis, visceral involvement, particularly the gastrointestinal one, is less frequent and clinically less relevant."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often delayed because the symptoms can be vague. A tissue biopsy is the most reliable way to confirm the diagnosis. Scans such as MRI can show early changes in the joints.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "According to Kidney Disease Outcomes Quality Initiative guidelines, tissue biopsy is the “gold standard” test to detect β2M for diagnosing DRA."
+        },
+        {
+          "src": "S3",
+          "quote": "Strategies of clinical surveillance are very difficult because DRA often causes nonspecific symptoms. Moreover, the pathognomonic signs pointed above (shoulder pad sign or guitar string) are uncommon and take several years to develop. So, diagnosis is often delayed until many investigations are performed, often culminating in a tissue biopsy."
+        },
+        {
+          "src": "S13",
+          "quote": "Magnetic resonance imaging (MRI) may play a more important role in the early diagnosis of DRA, because it allows direct visualization of synovitis and deposition of abnormal soft tissue."
+        }
+      ]
+    },
+    {
+      "text": "There is no cure that removes the deposits once they have formed. The main goal of treatment is to remove the protein from the blood and to ease the symptoms. Painkillers and anti-inflammatory medicines can help with joint pain. Surgery may be needed to relieve pressure on a nerve, but the condition can come back.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Since there is no etiological medical or pharmacological cure for DRA, removal of plasmatic β2M through dialysis sessions remains the cornerstone of prevention and treatment of DRA."
+        },
+        {
+          "src": "S3",
+          "quote": "Analgesics, nonsteroidal anti-inflammatory drugs, and steroids may be useful for controlling articular and bone pain."
+        },
+        {
+          "src": "S3",
+          "quote": "Surgical correction of CTS with debridement of hypertrophied synovium infiltrated by amyloid is effective in reducing median nerve compression. Unfortunately, CTS often recurs within a few years after surgery."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "A very frequent symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Arthritis: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Arthritis"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "value": "In adulthood"
+    },
+    {
+      "text": "How it is passed down in families",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Not inherited"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The kidneys normally filter a small protein called beta-2 microglobulin out of the blood. When the kidneys stop working, this protein builds up.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most of the β2M is eliminated through glomerular filtration and subsequent reabsorption and catabolism by the proximal tubules. As a consequence, the serum levels of β2M are inversely related to the glomerular filtration rate; therefore, in end-stage renal disease patients, β2M levels increase up to 60-fold."
+        }
+      ]
+    },
+    {
+      "text": "Over many years, the extra protein in the blood changes shape and forms sticky fibres.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In the long term, sustained high retention of β2M causes progressive deposition of β2M, as amyloid fibrils, in the osteoarticular system, thus resulting in the pathology known as DRA."
+        }
+      ]
+    },
+    {
+      "text": "These fibres collect in the bones, joints, muscles, tendons and ligaments, especially in the wrists, shoulders and neck.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "DRA mainly involves the osteoarticular system (bone, synovium, muscle, tendon, ligaments); the main clinical events are carpal tunnel syndrome (CTS), bone cysts, scapula–humeral periarthritis, joint arthropathy, and destructive spondyloarthropathy."
+        }
+      ]
+    },
+    {
+      "text": "The build-up squeezes nerves and weakens bones, causing pain, numbness and a higher risk of fractures.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CTS is a typical target of DRA; patients often suffer from hand pain, numbness, and dysesthesias in the distribution of the median nerve, which means decreased sensation in the thumb and index, middle, and ring fingers."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients with femoral neck cysts run the risk of pathological fractures."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition starts in adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adult",
+      "title": "Adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "Pain is very common, especially in the shoulders and neck. Bone cysts can form in the bones.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Arthritis: Very frequent (99-80%). Neck pain: Very frequent (99-80%). Shoulder pain: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "The bone cysts formed in β2M amyloidosis involve the bones above all the axial skeeton: humeral head, carpal bones, hand phalanges, femoral neck, acetabulum, tibial plateau, and distal radius."
+        }
+      ],
+      "part": "Joints and bones",
+      "name": "Joints and bones"
+    },
+    {
+      "text": "Carpal tunnel syndrome is a frequent problem. This causes pain, numbness and tingling in the thumb, index, middle and ring fingers. The muscles at the base of the thumb can be abnormal.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CTS is a typical target of DRA; patients often suffer from hand pain, numbness, and dysesthesias in the distribution of the median nerve, which means decreased sensation in the thumb and index, middle, and ring fingers."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the thenar eminence: Frequent (79-30%)."
+        }
+      ],
+      "part": "Hands and nerves",
+      "name": "Hands and nerves"
+    },
+    {
+      "text": "Build-up in the gut, heart or other organs is less frequent than in other types of amyloidosis. When it does happen, it can cause bleeding from the gut or heart failure.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Unlike the other forms of systemic amyloidosis, visceral involvement, particularly the gastrointestinal one, is less frequent and clinically less relevant."
+        },
+        {
+          "src": "S1",
+          "quote": "Congestive heart failure: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gastrointestinal hemorrhage: Occasional (29-5%)."
+        }
+      ],
+      "part": "Internal organs",
+      "name": "Internal organs"
+    }
+  ],
+  "checks": [
+    {
+      "text": "People with this condition need regular specialist follow-up to check how the disease is progressing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients with DRA need long-term surveillance and, in the shorter term, 6-monthly specialist follow-up, so as to evaluate the progression rate of the disease."
+        }
+      ],
+      "organ": "Overall",
+      "test": "Specialist follow-up",
+      "who": "People with dialysis-related amyloidosis",
+      "start": "After diagnosis",
+      "repeat": "Every 6 months"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Doctors often suspect the condition when a person on long-term dialysis develops joint symptoms. Because the symptoms can be vague, the diagnosis is often delayed.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Physicians should suspect DRA when joint symptoms occur in HD patients; scapulohumeral periarthritis could be induced by amyloid infiltration of rotator cuff muscles."
+        },
+        {
+          "src": "S3",
+          "quote": "Strategies of clinical surveillance are very difficult because DRA often causes nonspecific symptoms. Moreover, the pathognomonic signs pointed above (shoulder pad sign or guitar string) are uncommon and take several years to develop. So, diagnosis is often delayed until many investigations are performed, often culminating in a tissue biopsy."
+        }
+      ]
+    },
+    {
+      "text": "A tissue biopsy is the most reliable test. A small sample of tissue is taken and stained with a dye called Congo red. Under a special light, the protein fibres glow apple-green.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "According to Kidney Disease Outcomes Quality Initiative guidelines, tissue biopsy is the “gold standard” test to detect β2M for diagnosing DRA. Similar to other amyloid fibril proteins, in Congo red staining, β2M is Congo red positive and exhibits apple-green birefringence under polarized light."
+        }
+      ]
+    },
+    {
+      "text": "Scans such as MRI can show early changes in the joints, like swelling of the lining. Nerve tests can establish the severity of median nerve injury.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Magnetic resonance imaging (MRI) may play a more important role in the early diagnosis of DRA, because it allows direct visualization of synovitis and deposition of abnormal soft tissue."
+        },
+        {
+          "src": "S3",
+          "quote": "In order to have a complete evaluation for CTS, nerve conduction studies are necessary to establish the severity of median nerve injury."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The bone cysts can be mistaken for brown tumors, which are caused by a different condition called hyperparathyroidism. The cysts in this condition tend to grow quickly and increase in number over time.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "They may be clinically distinguished from the brown tumors of hyperparathyroidism by their rapid rate of enlargement and the increase in number over time."
+        }
+      ],
+      "name": "Brown tumors of hyperparathyroidism"
+    },
+    {
+      "text": "Cervical neck pain may reveal destructive spondyloarthropathy. A CT scan is essential to rule out an infection in the spine.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cervical neck pain may reveal destructive spondyloarthropathy induced by β2M exposure, with intervertebral disk space loss and erosion of the consecutive vertebral endplates. Computed tomography scan is essential for the differential diagnosis and to rule out the possibility of infectious diskitis."
+        }
+      ],
+      "name": "Other arthritis or spinal infection"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Studies have shown that people using high-flux dialysis membranes develop the condition less often and later than those using conventional membranes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "After 6 years of follow-up no clinical signs of DRA were found in any of the patients dialyzed with high-flux polysulfone membranes, whereas 8/10 of the conventionally dialyzed patients had CTS and/or osteoarticular lesions."
+        },
+        {
+          "src": "S4",
+          "quote": "The data demonstrate that patients treated solely by AN69 membranes display signs of bone amyloidosis less frequently than do those treated by Cell membranes."
+        }
+      ],
+      "name": "High-flux dialysis membranes",
+      "use": "To slow the build-up of the protein",
+      "watch": "It delays the condition but does not reverse it.",
+      "standing": "In use"
+    },
+    {
+      "text": "A special column called Lixelle can be added to the dialysis machine. In a small study of 17 people, adding this column to high-flux dialysis improved symptoms.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Seventeen hemodialysis patients with DRA were first treated with high-flux dialysis for a minimum of 1 year. This was followed by 1-year treatment with Lixelle column connected in series to the high-flux dialyzer."
+        },
+        {
+          "src": "S6",
+          "quote": "These results suggest that the addition of Lixelle to the high-flux dialyzer is associated with a significant clinical improvement in DRA patients."
+        }
+      ],
+      "name": "Lixelle adsorption column",
+      "use": "To remove more of the protein from the blood",
+      "watch": "Evidence comes from small studies.",
+      "standing": "In use"
+    },
+    {
+      "text": "Painkillers and anti-inflammatory medicines, including steroids, can be used to ease joint and bone pain. In one case report, a low dose of prednisolone quickly stopped a fever and joint pain that were caused by the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Analgesics, nonsteroidal anti-inflammatory drugs, and steroids may be useful for controlling articular and bone pain."
+        },
+        {
+          "src": "S2",
+          "quote": "Within 2 weeks after prednisolone 10 mg/day was started, her fever and joint pain disappeared, anemia improved, and the CRP level normalized."
+        }
+      ],
+      "name": "Painkillers and anti-inflammatory medicines",
+      "use": "To ease pain and inflammation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery can be used to relieve pressure on a nerve in the wrist or to repair a damaged joint. It can help, but the condition often comes back within a few years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Surgical correction of CTS with debridement of hypertrophied synovium infiltrated by amyloid is effective in reducing median nerve compression. Unfortunately, CTS often recurs within a few years after surgery."
+        },
+        {
+          "src": "S12",
+          "quote": "Open surgical treatment was quite effective, and relief from the clinical symptoms was maintained for a satisfactory period of time."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To relieve nerve pressure or repair joints",
+      "watch": "The condition can come back.",
+      "standing": "In use"
+    },
+    {
+      "text": "A kidney transplant is considered the best treatment. After a transplant, the protein level falls and the deposits may slowly shrink, though this does not always happen.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Successful renal transplantation causes reduction in β2M levels; it has been shown that after some years, in a patient with a well-functioning renal graft, the amyloid deposits may also regress."
+        },
+        {
+          "src": "S3",
+          "quote": "Considering that kidney transplantation is generally believed to be the optimal form of renal replacement therapy, it is fair to assume that in patients affected by DRA, the best treatment option is renal transplantation."
+        }
+      ],
+      "name": "Kidney transplant",
+      "use": "To allow the body to clear the protein naturally",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can make day-to-day tasks harder and lower quality of life. In a large study of 1,314 people, those with the condition reported a lower quality of life than those without it.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "EQ-5D-3L utility scores among patients diagnosed with DRA were significantly lower than scores in those not diagnosed with DRA."
+        },
+        {
+          "src": "S10",
+          "quote": "A total of 1,314 and 931 patients were included in the first and second studies, respectively."
+        }
+      ],
+      "title": "Quality of life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What tests do I need to confirm the diagnosis?",
+        "Could my symptoms be caused by something else?",
+        "How often should I have scans or nerve tests?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Would a different type of dialysis membrane help me?",
+        "Am I a suitable candidate for a kidney transplant?",
+        "What are the risks and benefits of surgery for my symptoms?"
+      ]
+    },
+    {
+      "when": "About day-to-day life",
+      "qs": [
+        "What can I do to protect my joints and bones?",
+        "Who can help me if my pain gets worse?",
+        "How will the condition affect my ability to work or do daily tasks?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood exactly how the protein changes shape to form the sticky fibres, or why it builds up in some people but not others, even when their blood levels are high.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, the precise mechanism of pathogenesis of DRA is not yet fully elucidated and no correlations were found between the serum levels of β2M and the onset of DRA."
+        }
+      ]
+    },
+    {
+      "text": "It is not known whether surgery to remove the deposits can replace the need for anti-inflammatory medicines, or whether new types of medicine that target the body's inflammatory response would be effective.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At present, whether or not surgical removal of amyloid can replace glucocorticoids is unknown."
+        },
+        {
+          "src": "S2",
+          "quote": "However, we were unable to find any reported case involving the use of monoclonal antibodies; therefore, their efficacy is unknown."
+        }
+      ]
+    }
+  ]
+}

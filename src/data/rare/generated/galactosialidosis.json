@@ -1,0 +1,406 @@
+{
+  "orpha": "351",
+  "slug": "galactosialidosis",
+  "name": "Galactosialidosis",
+  "synonyms": [
+    "Goldberg syndrome",
+    "Neuraminidase deficiency with beta-galactosidase deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:351",
+      "url": "https://www.orpha.net/en/disease/detail/351",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Méndez-Salado 2018: Dental Management of a Young Child Affected by Galactosialidosis and a Gigantic Abdominal Growth",
+      "url": "https://doi.org/10.1155/2018/2086157",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Sláma 2019: Quantitative natural history characterization in a cohort of 142 published cases of patients with galactosialidosis-A cross-sectional study",
+      "url": "https://doi.org/10.1002/jimd.12010",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Galactosialidosis is a rare inherited condition. It causes waste to build up inside cells. It can affect the bones and soft tissues. It is caused by changes in the CTSA gene. Parents pass it on in an autosomal recessive way.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Galactosialidosis. ORPHA:351. Also called: Goldberg syndrome; Neuraminidase deficiency with beta-galactosidase deficiency.\nGenes: CTSA.\nAge of onset: All ages.\nInheritance: Autosomal recessive."
+      },
+      {
+        "src": "S3",
+        "quote": "Galactosialidosis (GS) is a rare form of lysosomal storage disease that involves a broad spectrum of skeletal and soft tissue abnormalities."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Galactosialidosis is a rare lysosomal storage disease caused by mutations in the CTSA gene. This gene makes a protein called cathepsin A, which helps two other enzymes work: beta-galactosidase and neuraminidase 1. When cathepsin A is missing or not working well, these enzymes do not work properly, and waste products build up in the body's cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is caused by genetic mutations in the CTSA gene, which causes a deficiency or reduced activity of the protective protein cathepsin A (PCCA); PCCA forms a complex with other two glycosidases: beta-galactosidase (beta-GAL) and neuraminidase 1 (NEU1). Thus, loss of PPCA function results in a severe secondary deficiency of NEU1 and partial deficiency of beta-GAL."
+        }
+      ]
+    },
+    {
+      "text": "The build-up of waste affects many parts of the body, including the bones, eyes, ears, and brain. People with the condition often have coarse facial features, hearing problems, and changes in the spine and other bones. The eyes may show a cherry red spot in the macula, and the cornea may become cloudy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Coarse facial features: Very frequent (99-80%). Hearing impairment: Very frequent (99-80%). Abnormality of the vertebral column: Very frequent (99-80%). Intellectual disability: Very frequent (99-80%). Seizure: Very frequent (99-80%). Skeletal dysplasia: Very frequent (99-80%). Abnormal vertebral morphology: Very frequent (99-80%). Corneal opacity: Very frequent (99-80%). Cherry red spot of the macula: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "There are three main types of the condition, based on when it starts and how severe it is. The early infantile type starts in the first three months of life and is the most severe. The late infantile type starts in the first two years. The juvenile or adult type is the most common form and is more often seen in people of Japanese descent.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Based on the age of onset of the disease during childhood and disease severity, GS is classified into three subtypes. The early infantile type initiates between 0 and 3 months of age. It is the most severe form of GS and is associated with premature mortality. This form includes fetal hydrous (or hydrops fetalis , a severe life-threatening edema in the fetus or newborn), abdominal hernias, ascites, coarse face, proteinuria, telangiectasia (abnormal dilation of the superficial capillaries, arterioles, or venules, typically localized immediately below the skin surface), skeletal dysplasia (dysostosis multiplex, stippled epiphyses, and osteoporosis), nephrotic syndrome, cardiac failure, neurological deficit, and ocular defects. The most affected patients die early, within the first year of life, due to renal and cardiac involvement. The second subtype, late infantile , begins during the first 2 years of life, slowly progressing into adulthood. It is characterized primarily by absent or mild neurological/cognitive disability and mental deterioration. This condition consists of dysostosis multiplex, especially of the spine, growth retardation-associated muscular atrophy, hepatosplenomegaly, cardiac involvement (thickening of the heart valves), macroglossia, and hearing loss. Additionally, there is a third subtype of GS, the juvenile/adult type. It represents the most common form of the disorder (approximately 60%), and it is more prevalent in the Japanese population. This subtype is characterized by the presence of myoclonus (a sudden and involuntary jerking of a muscle or group of muscles), ataxia, angiokeratoma (a skin condition manifested by clusters of dilated blood vessels, thickened skin, and warty growths), mental retardation, and long survival."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is made by measuring the activity of the cathepsin A protein and confirming that the other two enzymes are also not working well. A study of published cases found that the median age at diagnosis was 19 years, with a median delay of 8 years from when symptoms first appeared.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of GS is therefore made by measuring the activity of PCCA and by confirming the secondary deficiency of beta-GAL and NEU1."
+        },
+        {
+          "src": "S7",
+          "quote": "Median age at diagnosis was 19 (IQR: 8.92-29) years, with median diagnostic delay of 8 (IQR: 4-12) years."
+        }
+      ]
+    },
+    {
+      "text": "Enzyme replacement therapy is being studied but is not yet available for use in people. It is at the preclinical stage.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Development of enzyme replacement therapy is at the preclinical stage."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown. Prevalence at birth, Sweden: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000 at birth in Sweden"
+    },
+    {
+      "text": "How it is passed on",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "All ages"
+    },
+    {
+      "text": "How long diagnosis can take",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Median age at diagnosis was 19 (IQR: 8.92-29) years, with median diagnostic delay of 8 (IQR: 4-12) years."
+        }
+      ],
+      "value": "Median delay of 8 years"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "The early infantile type can include severe swelling in the fetus or newborn, called hydrops fetalis, which is life-threatening. It can also include heart failure and kidney problems that can be dangerous.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This form includes fetal hydrous (or hydrops fetalis , a severe life-threatening edema in the fetus or newborn), abdominal hernias, ascites, coarse face, proteinuria, telangiectasia (abnormal dilation of the superficial capillaries, arterioles, or venules, typically localized immediately below the skin surface), skeletal dysplasia (dysostosis multiplex, stippled epiphyses, and osteoporosis), nephrotic syndrome, cardiac failure, neurological deficit, and ocular defects. The most affected patients die early, within the first year of life, due to renal and cardiac involvement."
+        }
+      ],
+      "sign": "Severe swelling in a baby, or signs of heart or kidney trouble"
+    }
+  ],
+  "how": [
+    {
+      "text": "A change in the CTSA gene means the body does not make enough of a protein called cathepsin A.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is caused by genetic mutations in the CTSA gene, which causes a deficiency or reduced activity of the protective protein cathepsin A (PCCA)"
+        }
+      ]
+    },
+    {
+      "text": "Without cathepsin A, two other enzymes, beta-galactosidase and neuraminidase 1, do not work properly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "PCCA forms a complex with other two glycosidases: beta-galactosidase (beta-GAL) and neuraminidase 1 (NEU1). Thus, loss of PPCA function results in a severe secondary deficiency of NEU1 and partial deficiency of beta-GAL."
+        }
+      ]
+    },
+    {
+      "text": "In this condition, waste products build up inside the body's cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Lysosomal storage diseases (LSDs) are uncommon metabolic disorders produced by an accumulation of glycoconjugates (glycosaminoglycans, glycoproteins, or glycosphingolipids) within lysosomes, which affects normal tissue architecture in diverse areas of the human body."
+        }
+      ]
+    },
+    {
+      "text": "The build-up of waste affects many parts of the body, causing the signs and symptoms of the condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Lysosomal storage diseases (LSDs) are uncommon metabolic disorders produced by an accumulation of glycoconjugates (glycosaminoglycans, glycoproteins, or glycosphingolipids) within lysosomes, which affects normal tissue architecture in diverse areas of the human body."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the first three months of life, the early infantile type can start. This is the most severe form and can include swelling in the baby, hernias, and problems with the heart and kidneys.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The early infantile type initiates between 0 and 3 months of age. It is the most severe form of GS and is associated with premature mortality. This form includes fetal hydrous (or hydrops fetalis , a severe life-threatening edema in the fetus or newborn), abdominal hernias, ascites, coarse face, proteinuria, telangiectasia (abnormal dilation of the superficial capillaries, arterioles, or venules, typically localized immediately below the skin surface), skeletal dysplasia (dysostosis multiplex, stippled epiphyses, and osteoporosis), nephrotic syndrome, cardiac failure, neurological deficit, and ocular defects."
+        }
+      ],
+      "age": "0-3 months",
+      "title": "Early infantile type"
+    },
+    {
+      "text": "In the first two years of life, the late infantile type can start. It is characterized by absent or mild neurological or cognitive disability. It can include changes in the bones, especially the spine, and problems with the heart valves.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The second subtype, late infantile , begins during the first 2 years of life, slowly progressing into adulthood. It is characterized primarily by absent or mild neurological/cognitive disability and mental deterioration. This condition consists of dysostosis multiplex, especially of the spine, growth retardation-associated muscular atrophy, hepatosplenomegaly, cardiac involvement (thickening of the heart valves), macroglossia, and hearing loss."
+        }
+      ],
+      "age": "First 2 years",
+      "title": "Late infantile type"
+    },
+    {
+      "text": "In childhood or later, the juvenile or adult type can start. This is the most common form and can include jerking movements, unsteady walking, and skin changes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Additionally, there is a third subtype of GS, the juvenile/adult type. It represents the most common form of the disorder (approximately 60%), and it is more prevalent in the Japanese population. This subtype is characterized by the presence of myoclonus (a sudden and involuntary jerking of a muscle or group of muscles), ataxia, angiokeratoma (a skin condition manifested by clusters of dilated blood vessels, thickened skin, and warty growths), mental retardation, and long survival."
+        }
+      ],
+      "age": "Childhood or later",
+      "title": "Juvenile/adult type"
+    }
+  ],
+  "body": [
+    {
+      "text": "The bones can be affected, with changes in the spine and other bones.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the vertebral column: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Skeletal dysplasia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal vertebral morphology: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Skeletal changes"
+    },
+    {
+      "text": "The eyes can be affected, with a cherry red spot in the macula and cloudiness in the cornea.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Corneal opacity: Very frequent (99-80%). Cherry red spot of the macula: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eye changes"
+    },
+    {
+      "text": "The ears can be affected, with hearing problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Hearing problems"
+    },
+    {
+      "text": "The brain and nerves can be affected, with learning difficulties and seizures.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%). Seizure: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerve problems"
+    },
+    {
+      "text": "The face can look coarse.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Coarse facial features: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Facial features"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is found by measuring the activity of the cathepsin A protein and confirming that the other two enzymes are also not working well.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of GS is therefore made by measuring the activity of PCCA and by confirming the secondary deficiency of beta-GAL and NEU1."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can take a long time. A study of published cases found that the median age at diagnosis was 19 years, with a median delay of 8 years from when symptoms first appeared.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Median age at diagnosis was 19 (IQR: 8.92-29) years, with median diagnostic delay of 8 (IQR: 4-12) years."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is passed on in an autosomal recessive way. This means that a person needs to have two copies of the changed gene, one from each parent, to have the condition. Parents who carry one copy of the changed gene do not have the condition themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is the condition passed on in the family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Learning difficulties and seizures are very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%). Seizure: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Learning and daily activities"
+    },
+    {
+      "text": "People with the condition may need support with movement. The bones can be affected, with changes in the spine and other bones, which can cause problems with movement.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the vertebral column: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Skeletal dysplasia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal vertebral morphology: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "People with the condition may need support with hearing. Hearing problems are very common in the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Hearing"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of galactosialidosis does my child have?",
+        "What tests do we need to confirm the diagnosis?",
+        "What should we expect in the next few months?"
+      ]
+    },
+    {
+      "when": "When planning care",
+      "qs": [
+        "What kind of support will my child need for learning and daily activities?",
+        "How often should we have check-ups for the eyes, ears, and bones?",
+        "Who should we see for help with seizures or movement problems?"
+      ]
+    },
+    {
+      "when": "When thinking about the future",
+      "qs": [
+        "What can we do to help my child stay as comfortable as possible?",
+        "Are there any new treatments being studied that we should know about?",
+        "How can we get support for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact number of people who have the condition is not known. The prevalence at birth in Sweden is estimated to be 1-9 per 1,000,000, but the worldwide prevalence is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown. Prevalence at birth, Sweden: 1-9 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "We do not fully understand how this disease changes over time.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The precise understanding of the natural course of the disease is limited."
+        }
+      ]
+    }
+  ]
+}

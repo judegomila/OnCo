@@ -1,0 +1,395 @@
+{
+  "orpha": "353344",
+  "slug": "idiopathic-macular-telangiectasia-type-1",
+  "name": "Idiopathic macular telangiectasia type 1",
+  "synonyms": [
+    "Aneurysmal telangiectasia",
+    "Visible and exudative idiopathic juxtafoveolar retinal telangiectasis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:353344",
+      "url": "https://www.orpha.net/en/disease/detail/353344",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Chatziralli 2017: Treatment Modalities for Idiopathic Macular Telangiectasia: An Evidence-Based Systematic Review of the Literature",
+      "url": "https://doi.org/10.3109/08820538.2015.1096399",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Jayasri 2023: A complete clinical review of idiopathic macular telangiectasia",
+      "url": "https://doi.org/10.4103/ojo.ojo_170_22",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Idiopathic macular telangiectasia type 1 is a rare eye condition that causes abnormal, widened blood vessels near the centre of the retina. It often affects one eye in middle-aged men and can lead to fluid build-up in the macula.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "It is often unilateral and middle-aged males are commonly affected, this is considered the development form of idiopathic macular telangiectasia. This type is characterized by the presence of telangiectatic vessels with aneurismal dilatations and is predominantly seen temporal to fovea with the typical presence of macular edema"
+      },
+      {
+        "src": "S1",
+        "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Idiopathic macular telangiectasia type 1, also known as aneurysmal telangiectasia, is a condition affecting the juxtafoveal capillary network. It is characterised by telangiectatic vessels with aneurysmal dilatations, predominantly located temporal to the fovea, and is typically associated with macular edema. The condition is often unilateral and has a male predominance.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is often unilateral and middle-aged males are commonly affected, this is considered the development form of idiopathic macular telangiectasia. This type is characterized by the presence of telangiectatic vessels with aneurismal dilatations and is predominantly seen temporal to fovea with the typical presence of macular edema"
+        },
+        {
+          "src": "S1",
+          "quote": "Also called: Aneurysmal telangiectasia; Visible and exudative idiopathic juxtafoveolar retinal telangiectasis."
+        }
+      ]
+    },
+    {
+      "text": "Doctors think it is a developmental type of a rare eye condition called idiopathic macular telangiectasia. In this condition, the tiny blood vessels near the centre of the retina are wider than usual. On a special eye scan, these vessels fill with dye quickly. Some nearby capillaries do not get enough blood. The pigment in the retina can change. New, abnormal blood vessels can grow under the retina.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Angiographic patterns seen include dilated vessels with prompt filling in the juxtafoveal region along with areas of capillary ischemia. Cystic or noncystic spaces in macula can be seen in cases with macular edema and OCT is a better tool in the evaluation of edema."
+        },
+        {
+          "src": "S4",
+          "quote": "Retinal pigment abnormalities with subretinal neovascularization are also seen in Type 1 idiopathic macular telangiectasia."
+        }
+      ]
+    },
+    {
+      "text": "Optical coherence tomography (OCT) can identify telangiectatic vessels. The condition can be mistaken for Coats' disease, retinal vein occlusion, or other retinopathies.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "OCT with advanced resolution can identify the presence of telangiectatic vessels as well and in general, the outer layers of retina will not be involved."
+        },
+        {
+          "src": "S4",
+          "quote": "The common differential diagnosis of aneurismal idiopathic macular telangiectasia includes Coats’ disease, central/branch retinal vein occlusion, various retinopathies (metabolic including diabetic, radiation, anemic, inflammatory, and sickle cell disease), and retinal hemangioma."
+        }
+      ]
+    },
+    {
+      "text": "Treatment options include laser photocoagulation and anti-VEGF agents. Laser photocoagulation in a grid pattern has been proven effective in improving visual acuity. Intravitreal anti-VEGF agents, including ranibizumab and bevacizumab, have been found effective in reducing macular edema.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Laser photocoagulation in the grid pattern often low-intensity burns in multiple settings has been proven effective in improving visual acuity and all dilated vessels need not be destroyed."
+        },
+        {
+          "src": "S4",
+          "quote": "Intravitreal anti-VEGF agents including the Food and Drug Administration approved ranibizumab and nonapproved bevacizumab have been found to be effective in reducing macular edema and significant improvement in visual acuity was noted."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Who it usually affects",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is often unilateral and middle-aged males are commonly affected"
+        }
+      ],
+      "value": "Middle-aged men"
+    },
+    {
+      "text": "Main feature",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This type is characterized by the presence of telangiectatic vessels with aneurismal dilatations and is predominantly seen temporal to fovea with the typical presence of macular edema"
+        }
+      ],
+      "value": "Widened blood vessels with swelling"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Not inherited"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is considered a developmental form of idiopathic macular telangiectasia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is often unilateral and middle-aged males are commonly affected, this is considered the development form of idiopathic macular telangiectasia."
+        }
+      ]
+    },
+    {
+      "text": "These blood vessels become widened and form small bulges, known as aneurysmal dilatations.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This type is characterized by the presence of telangiectatic vessels with aneurismal dilatations and is predominantly seen temporal to fovea"
+        }
+      ]
+    },
+    {
+      "text": "The condition is typically associated with macular edema, which is fluid build-up in the macula.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "with the typical presence of macular edema"
+        }
+      ]
+    },
+    {
+      "text": "This fluid build-up, called macular edema, is the most common cause of vision loss.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Visual acuity of the patients is variable, and the most common cause of vision loss is macular edema/exudation"
+        }
+      ]
+    },
+    {
+      "text": "In some cases, new abnormal blood vessels can grow under the retina.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Retinal pigment abnormalities with subretinal neovascularization are also seen in Type 1 idiopathic macular telangiectasia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition usually appears in middle age, commonly affecting men.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is often unilateral and middle-aged males are commonly affected"
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Middle age",
+      "title": "Typical onset"
+    },
+    {
+      "text": "The condition is considered a developmental form of idiopathic macular telangiectasia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is often unilateral and middle-aged males are commonly affected, this is considered the development form of idiopathic macular telangiectasia."
+        }
+      ],
+      "age": "Adult",
+      "title": "Developmental origin"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition affects the macula, the central part of the retina. It causes widened blood vessels, fluid build-up (macular edema), and in some cases, new abnormal blood vessels under the retina (subretinal neovascularization).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This type is characterized by the presence of telangiectatic vessels with aneurismal dilatations and is predominantly seen temporal to fovea with the typical presence of macular edema"
+        },
+        {
+          "src": "S4",
+          "quote": "Retinal pigment abnormalities with subretinal neovascularization are also seen in Type 1 idiopathic macular telangiectasia."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Macula"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Angiographic patterns can show wider vessels near the centre of the retina that fill with dye quickly. They can also show areas where tiny blood vessels are not getting enough blood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Angiographic patterns seen include dilated vessels with prompt filling in the juxtafoveal region along with areas of capillary ischemia."
+        }
+      ]
+    },
+    {
+      "text": "Optical coherence tomography (OCT) is an imaging test that can identify telangiectatic vessels.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "OCT with advanced resolution can identify the presence of telangiectatic vessels as well and in general, the outer layers of retina will not be involved."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be mistaken for other eye diseases, including Coats' disease, retinal vein occlusion, diabetic retinopathy, and retinal hemangioma.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the common differential diagnosis of aneurismal idiopathic macular telangiectasia includes coats disease, central/branch retinal vein occlusion, various retinopathies (metabolic including diabetic, radiation, anemic, inflammatory, and sickle cell disease), and retinal hemangioma."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Laser photocoagulation is a treatment that uses a laser. It is often done in a grid pattern with low-intensity burns. It has been proven effective in improving visual acuity. Not all dilated vessels need to be destroyed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Laser photocoagulation in the grid pattern often low-intensity burns in multiple settings has been proven effective in improving visual acuity and all dilated vessels need not be destroyed."
+        },
+        {
+          "src": "S3",
+          "quote": "In Mactel type 1, laser photocoagulation of the telangiectasia remains the mainstay in controlling macular edema"
+        }
+      ],
+      "name": "Laser photocoagulation",
+      "use": "To control macular edema and improve vision",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines called anti-VEGF injections are put into the eye. They help reduce swelling from abnormal blood vessels. Ranibizumab is approved by the US Food and Drug Administration for this use. Bevacizumab is not approved for this use. Both have been found to reduce swelling in the macula and improve eyesight. The benefit lasts longer than with steroid injections.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Intravitreal anti-VEGF agents including the Food and Drug Administration approved ranibizumab and nonapproved bevacizumab have been found to be effective in reducing macular edema and significant improvement in visual acuity was noted."
+        },
+        {
+          "src": "S4",
+          "quote": "The effects due to anti-VEGF have longer duration than triamcinolone, however, large studies are needed to know the efficacy and safety of these agents for the treatment of aneurismal telangiectasia."
+        }
+      ],
+      "name": "Anti-VEGF injections (ranibizumab, bevacizumab)",
+      "use": "To reduce macular edema and improve vision",
+      "watch": "Large studies are needed to confirm efficacy and safety.",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravitreal steroid injections, such as triamcinolone acetonide, can reduce macular edema and improve vision. However, the effect is not long-lasting, and vision may worsen within 3 months. Some people may develop complications, including raised eye pressure.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Intravitreal injection of triamcinolone acetonide reduces the macular edema due to its anti-inflammatory activity and membrane stabilization action and hence improved the visual acuity but the outcome is not long-lasting as within 3 months the visual acuity worsened and few had complications including elevated intraocular pressure."
+        }
+      ],
+      "name": "Intravitreal steroid injections (triamcinolone acetonide)",
+      "use": "To reduce macular edema and improve vision",
+      "watch": "The effect is not long-lasting, and complications such as raised eye pressure can occur.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not considered to be inherited. It is described as a developmental form.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S4",
+          "quote": "this is considered the development form of idiopathic macular telangiectasia."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with this condition may experience vision loss.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Visual acuity of the patients is variable, and the most common cause of vision loss is macular edema/exudation"
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Laser treatment may be needed to stabilize the condition. This is typically required for patients with worsening visual acuity and an abnormal vascular pattern.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "patients with worsening visual acuity and abnormal vascular pattern will require laser photocoagulation to stabilize."
+        }
+      ],
+      "title": "Treatment"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of macular telangiectasia do I have, and how do you know?",
+        "What are the chances of this affecting my other eye?",
+        "What are the main risks if I don't treat this condition?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Which treatment option is best for my specific case, and why?",
+        "What are the possible side effects of the treatment you are recommending?",
+        "How often will I need to have injections or laser treatment?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "How will this condition affect my vision over time?",
+        "What signs should I watch for that mean I need to see you urgently?",
+        "Are there any new treatments or clinical trials I should know about?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The condition is considered a developmental form of idiopathic macular telangiectasia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "this is considered the development form of idiopathic macular telangiectasia."
+        }
+      ]
+    },
+    {
+      "text": "Large studies are needed to know the efficacy and safety of anti-VEGF agents for this condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "however, large studies are needed to know the efficacy and safety of these agents for the treatment of aneurismal telangiectasia."
+        }
+      ]
+    }
+  ]
+}

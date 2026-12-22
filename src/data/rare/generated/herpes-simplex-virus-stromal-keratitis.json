@@ -1,0 +1,402 @@
+{
+  "orpha": "137599",
+  "slug": "herpes-simplex-virus-stromal-keratitis",
+  "name": "Herpes simplex virus stromal keratitis",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:137599",
+      "url": "https://www.orpha.net/en/disease/detail/137599",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Knickelbein 2009: Management of herpes simplex virus stromal keratitis: an evidence-based review",
+      "url": "https://doi.org/10.1016/j.survophthal.2008.12.004",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Lu 2020: Management of Stromal Herpes Simplex Virus Keratitis With Epithelial Ulceration Using Optical Coherence Tomography-Generated Corneal Thickness Maps",
+      "url": "https://doi.org/10.1097/ico.0000000000002423",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Pisitpayat 2021: Role of Intravenous Acyclovir in Treatment of Herpes Simplex Virus Stromal Keratitis with Ulceration: A Review of 2 Cases",
+      "url": "https://doi.org/10.12659/ajcr.930467",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Ren 2023: Role of Innate Interferon Responses at the Ocular Surface in Herpes Simplex Virus-1-Induced Herpetic Stromal Keratitis",
+      "url": "https://doi.org/10.3390/pathogens12030437",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Authors 2000: Oral acyclovir for herpes simplex virus eye disease: effect on prevention of epithelial keratitis and stromal keratitis. Herpetic Eye Disease Study Group",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10922194/",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Herpes simplex virus stromal keratitis is an immune-driven inflammation of the middle layer of the cornea, usually triggered by reactivation of the herpes simplex virus. It can cause blurred vision and, occasionally, blindness.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "HSK is an immunopathological condition and is usually the consequence of HSV-1 reactivation, anterograde transport to the corneal surface, lytic replication in the epithelial cells, and activation of the host's innate and adaptive immune responses in the cornea."
+      },
+      {
+        "src": "S1",
+        "quote": "Blurred vision: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Blindness: Occasional (29-5%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Herpes simplex virus (HSV) stromal keratitis is a major cause of corneal scarring. It is a key reason for performing penetrating keratoplasty. The disease process is immune-mediated.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Herpes simplex virus (HSV) stromal keratitis is a leading cause of corneal opacification and an important indication for penetrating keratoplasty."
+        },
+        {
+          "src": "S2",
+          "quote": "Immune regulatory drugs, such as cyclosporine A, present attractive alternatives to managing HSV stromal keratitis, given the immune-mediated pathogenesis of stromal disease."
+        }
+      ]
+    },
+    {
+      "text": "The standard of care typically involves a combination of topical corticosteroids to reduce inflammation and antiviral medications to control the virus. However, corticosteroids carry significant side effects, and antivirals are only effective when the virus is actively replicating.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Based on several observational studies and clinical trials, the current standard of care includes topical corticosteroids and antivirals."
+        },
+        {
+          "src": "S2",
+          "quote": "However, corticosteroids have significant side effects, and antivirals are only beneficial if replicating virus is present."
+        }
+      ]
+    },
+    {
+      "text": "Advanced imaging techniques, such as optical coherence tomography (OCT), are increasingly used to guide treatment. OCT-generated thickness maps can objectively measure stromal inflammation, helping clinicians differentiate stromal keratitis from other conditions and guide the tapering of steroid therapy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Pachymetric and corneal epithelial thickness maps provide an objective assessment of stromal inflammation and the following 2 clinical advantages in the management of HSV stromal keratitis with epithelial ulceration: (1) they help differentiate it from HSV epithelial keratitis with geographic ulceration and neurotrophic keratopathy and (2) offer objective measurements to guide management with topical corticosteroids until resolution of stromal edema."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Leading cause of corneal opacification",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Herpes simplex virus (HSV) stromal keratitis is a leading cause of corneal opacification and an important indication for penetrating keratoplasty."
+        }
+      ],
+      "value": "Corneal opacification"
+    },
+    {
+      "text": "Recurrence reduction with acyclovir",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The cumulative probability of a recurrence of any type of ocular HSV disease during the 1-year treatment period was 19% in the acyclovir group compared with 32% in the placebo group."
+        }
+      ],
+      "value": "19% vs 32%"
+    },
+    {
+      "text": "Most frequent symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Reduced visual acuity: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Reduced visual acuity"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "After initial replication, the herpes simplex virus enters sensory neurons and undergoes lifelong latency in the trigeminal ganglion.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "After initial lytic replication, HSV-1 enters sensory neurons and undergoes lifelong latency in the trigeminal ganglion (TG)."
+        }
+      ]
+    },
+    {
+      "text": "Throughout life, the virus can reactivate from this dormant state, which is more common in people with a weakened immune system.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Reactivation from latency occurs throughout the host's life and is more common in people with a compromised immune system."
+        }
+      ]
+    },
+    {
+      "text": "The reactivated virus travels back to the surface of the eye and replicates in the outer layer of the cornea.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "HSK is an immunopathological condition and is usually the consequence of HSV-1 reactivation, anterograde transport to the corneal surface, lytic replication in the epithelial cells, and activation of the host's innate and adaptive immune responses in the cornea."
+        }
+      ]
+    },
+    {
+      "text": "The body's immune system responds to the virus by sending inflammatory cells to the site of replication.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "HSV-1 is recognized by cell surface, endosomal, and cytoplasmic pattern recognition receptors (PRRs) and activates innate immune responses that include interferons (IFNs), chemokine and cytokine production, as well as the recruitment of inflammatory cells to the site of replication."
+        }
+      ]
+    },
+    {
+      "text": "Corneal stromal edema is a very frequent feature of this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Corneal stromal edema: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can occur at any age, from childhood to old age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Corneal stromal edema, or swelling of the middle layer of the cornea, is a very frequent feature of this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Corneal stromal edema: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Cornea",
+      "name": "Corneal swelling"
+    },
+    {
+      "text": "Herpetiform corneal ulceration may occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Herpetiform corneal ulceration: Frequent (79-30%)."
+        }
+      ],
+      "part": "Cornea",
+      "name": "Corneal ulcers"
+    },
+    {
+      "text": "Open angle glaucoma is a very frequent feature of this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Open angle glaucoma: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Eye",
+      "name": "Glaucoma"
+    },
+    {
+      "text": "The eye may produce excess tears, a condition known as epiphora.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Epiphora: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eye",
+      "name": "Excess tearing"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis can be confirmed using polymerase chain reaction (PCR) testing of corneal scrapings to identify the specific type of herpes virus.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnosis was confirmed by polymerase chain reaction (PCR) analysis. PCR testing of corneal scraping samples identified HSV-1 in the first patient and HSV-2 in the second patient."
+        }
+      ]
+    },
+    {
+      "text": "Optical coherence tomography (OCT) can be used to create thickness maps of the cornea, which help indicate a diagnosis of stromal keratitis with epithelial ulceration.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Anterior segment optical coherence tomography-generated pachymetric and corneal epithelial thickness maps showed subclinical stromal edema and irregular epithelium, thus indicating diagnoses of HSV stromal keratitis with epithelial ulceration."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "HSV stromal keratitis with epithelial ulceration can be mistaken for HSV epithelial keratitis with geographic ulceration or neurotrophic keratopathy, but OCT thickness maps can help tell them apart.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "they help differentiate it from HSV epithelial keratitis with geographic ulceration and neurotrophic keratopathy"
+        }
+      ],
+      "name": "HSV epithelial keratitis / Neurotrophic keratopathy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Topical corticosteroids are a standard part of treatment for this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Based on several observational studies and clinical trials, the current standard of care includes topical corticosteroids and antivirals."
+        }
+      ],
+      "name": "Topical corticosteroids",
+      "use": "Standard of care",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Oral acyclovir is an antiviral medication used to prevent recurrences of HSV eye disease.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Long-term suppressive oral acyclovir therapy reduces the rate of recurrent HSV epithelial keratitis and stromal keratitis."
+        }
+      ],
+      "name": "Oral acyclovir",
+      "use": "To prevent recurrences",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravenous acyclovir is an alternative treatment for severe cases with ulceration that do not respond to oral medication.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Intravenous acyclovir might be considered as an alternative treatment for patients with HSV stromal keratitis with ulceration who do not respond to oral acyclovir or those with an extensive infection on a corneal graft."
+        }
+      ],
+      "name": "Intravenous acyclovir",
+      "use": "For severe cases with ulceration",
+      "watch": "Based on small case reports",
+      "standing": "In use"
+    },
+    {
+      "text": "Penetrating keratoplasty is a corneal transplant surgery that is an important indication for this condition, which is a leading cause of corneal opacification.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Herpes simplex virus (HSV) stromal keratitis is a leading cause of corneal opacification and an important indication for penetrating keratoplasty."
+        }
+      ],
+      "name": "Penetrating keratoplasty",
+      "use": "For corneal opacification",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with this condition may experience reduced visual acuity.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Reduced visual acuity: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Vision"
+    },
+    {
+      "text": "The condition can cause blurred vision.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Blurred vision: Frequent (79-30%)."
+        }
+      ],
+      "title": "Daily activities"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm that this is herpes simplex virus stromal keratitis?",
+        "How will we know if the inflammation is getting better or worse?",
+        "What are the signs that the condition is becoming more severe?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the potential side effects of the corticosteroid eye drops?",
+        "How long will I need to take the antiviral medication?",
+        "What should I do if my symptoms do not improve with the current treatment?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "How can I reduce the risk of the condition coming back?",
+        "What kind of follow-up appointments will I need?",
+        "When would a corneal transplant be considered?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is a lack of high-quality clinical trials looking for treatments for herpes simplex virus stromal keratitis that go beyond corticosteroids and antivirals.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "High-quality clinical trials investigating therapies for HSV stromal keratitis beyond corticosteroids and antivirals are lacking."
+        }
+      ]
+    }
+  ]
+}

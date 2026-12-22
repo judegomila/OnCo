@@ -1,0 +1,582 @@
+{
+  "orpha": "261243",
+  "slug": "16p13-11-microduplication-syndrome",
+  "name": "16p13.11 microduplication syndrome",
+  "synonyms": [
+    "Dup(16)(p13.11)",
+    "Trisomy 16p13.11"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:261243",
+      "url": "https://www.orpha.net/en/disease/detail/261243",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Arslan 2022: Novel findings, mini-review and dysmorphological characterization of 16p13.11 microduplication syndrome",
+      "url": "https://doi.org/10.1002/jdn.10188",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Watanabe 2025: 16p13.11 microduplication with growth retardation and developmental disorders: a case report and literature review",
+      "url": "https://doi.org/10.18999/nagjms.87.1.144",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Li 2021: Underrepresentation of Phenotypic Variability of 16p13.11 Microduplication Syndrome Assessed With an Online Self-Phenotyping Tool (Phenotypr): Cohort Study",
+      "url": "https://doi.org/10.2196/21023",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Cai 2022: 16p13.11 microdeletion/microduplication in fetuses: investigation of associated ultrasound phenotypes, genetic anomalies, and pregnancy outcome follow-up",
+      "url": "https://doi.org/10.1186/s12884-022-05267-w",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Lv 2026: Prenatal Diagnosis and Postnatal Follow-Up of 19 Fetuses With 16p13.11 Microduplication in a Cohort of 12,038 Pregnancies From South Zhejiang",
+      "url": "https://doi.org/10.1002/mgg3.70324",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "16p13.11 microduplication syndrome is a rare genetic condition caused by an extra copy of a small piece of chromosome 16. It can affect development, learning, behaviour and growth, but the effects vary widely and some people have no noticeable signs.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "The 16p13.11 microduplication, a rare CNV, is known to cause several neurodevelopmental disorders, including developmental delay and intellectual disability, and autism spectrum disorders."
+      },
+      {
+        "src": "S6",
+        "quote": "In this cohort, most live-born children showed mild or no clinical manifestations."
+      },
+      {
+        "src": "S3",
+        "quote": "In 15.3% (18/117) of cases with this duplication exhibited short stature"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "16p13.11 microduplication is a rare copy number variant. The condition is characterised by a wide range of neurodevelopmental and physical features, but there is no established clinical consensus on its full picture, and the same duplication can lead to very different outcomes in different people.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although deletions of this region are clinically well defined, duplications are rare, and so far, there is no established clinical consensus in regard with its clinical picture, and especially the dysmorphic perspective of the disease is far from being clear."
+        },
+        {
+          "src": "S6",
+          "quote": "Prenatal interpretation of 16p13.11 microduplication remains difficult in daily practice, mainly because the same duplication may be associated with very different clinical outcomes."
+        },
+        {
+          "src": "S3",
+          "quote": "The 16p13.11 microduplication, a rare CNV, is known to cause several neurodevelopmental disorders, including developmental delay and intellectual disability, and autism spectrum disorders."
+        }
+      ]
+    },
+    {
+      "text": "A literature review of 274 cases found neurological disorders in approximately 70% of cases. Behavioural difficulties such as autism spectrum disorder or attention deficit hyperactivity disorder were reported in 66.7% of cases, and delayed motor or speech development in 74.7%. Short stature was present in 15.3% of cases. The rate of new (de novo) occurrence was low, with most duplications inherited from a parent, and more than half of carrier parents had no symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "we conducted the literature review of 274 cases associated with this duplication revealed neurological disorders in approximately 70% of cases, 15.3% of these cases were associated with short stature."
+        },
+        {
+          "src": "S3",
+          "quote": "We found that the rate of de novo occurrence of this duplication was low (12/157 cases), while more than half of the carrier parents had no symptoms (17/25 cases). In 15.3% (18/117) of cases with this duplication exhibited short stature, and 66.7% (110/165) of cases had behavioral difficulties such as autism spectrum disorder or attention deficit hyperactivity disorder, and 74.7% (130/174) of cases had delayed motor or speech development."
+        }
+      ]
+    },
+    {
+      "text": "Doctors can check for this condition before birth using a test called chromosomal microarray analysis. However, scans of the baby in the womb do not show specific signs that point to this problem. In one group of 19 unborn babies, most children who were born alive had very mild symptoms or none at all during later checks. When talking to parents, doctors should look at the scan results, how the condition runs in the family, and what is known from other cases. They should not judge the result on its own.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In prenatal counseling, this CNV should be discussed together with fetal imaging results, inheritance pattern, family history, and available follow-up data rather than interpreted as an isolated finding."
+        },
+        {
+          "src": "S5",
+          "quote": "Fetuses with 16p13.11 microdeletion/microduplication had no characteristic phenotype of intrauterine ultrasound and was in good health after birth, thus providing a reference for the perinatal management of such cases."
+        },
+        {
+          "src": "S6",
+          "quote": "Chromosomal microarray analysis (CMA) identified 16p13.11 microduplication in 19 fetuses"
+        },
+        {
+          "src": "S6",
+          "quote": "In this cohort, most live-born children showed mild or no clinical manifestations."
+        }
+      ]
+    },
+    {
+      "text": "The duplicated region contains several genes, including NDE1, which is important for brain development, MYH11, which is involved in muscle contraction, and ABCC1, which has been linked to hearing loss. The exact role of each gene in the condition's symptoms is not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In particular, NDE1 is critical for neurodevelopment which has been shown to be essential for cortical development. MYH11 is associated with muscle contraction which affects the structural integrity of the myocardium. ABCC1 is associated with non-syndromic hearing loss."
+        },
+        {
+          "src": "S3",
+          "quote": "Diagnosis of 16p13.11 microduplication remains challenging due to its diverse symptomatology and elusive genotype-phenotype correlations."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Neurological involvement",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "we conducted the literature review of 274 cases associated with this duplication revealed neurological disorders in approximately 70% of cases"
+        }
+      ],
+      "value": "About 70%"
+    },
+    {
+      "text": "Delayed motor or speech development",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "74.7% (130/174) of cases had delayed motor or speech development."
+        }
+      ],
+      "value": "74.7%"
+    },
+    {
+      "text": "New (de novo) cases",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We found that the rate of de novo occurrence of this duplication was low (12/157 cases)"
+        }
+      ],
+      "value": "12 out of 157 cases"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A small piece of chromosome 16 is present in three copies instead of two, which changes how the genes in that region work.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "16p13.11 microduplication syndrome has a variable presentation and is characterized primarily by neurodevelopmental and physical phenotypes resulting from copy number variation at chromosome 16p13.11."
+        },
+        {
+          "src": "S3",
+          "quote": "Array comparative genomic hybridization (array comparative genomic hybridization [CGH]), using a 4×180K CGH oligonucleotide microarray (Agilent Technologies), revealed patient's 16p13.11 microduplication {[GRCh37/hg19]:16p13.11 (15,125,829–16,229,700) ×3}"
+        }
+      ]
+    },
+    {
+      "text": "The extra copy can affect genes involved in brain development and muscle function.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In particular, NDE1 is critical for neurodevelopment which has been shown to be essential for cortical development. MYH11 is associated with muscle contraction which affects the structural integrity of the myocardium."
+        }
+      ]
+    },
+    {
+      "text": "In some people, this leads to delays in reaching developmental milestones such as sitting, walking or speaking.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "74.7% (130/174) of cases had delayed motor or speech development."
+        }
+      ]
+    },
+    {
+      "text": "In others, it may cause behavioural difficulties such as autism spectrum disorder or attention deficit hyperactivity disorder, or physical features such as short stature.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "66.7% (110/165) of cases had behavioral difficulties such as autism spectrum disorder or attention deficit hyperactivity disorder, and 74.7% (130/174) of cases had delayed motor or speech development."
+        },
+        {
+          "src": "S3",
+          "quote": "In 15.3% (18/117) of cases with this duplication exhibited short stature"
+        }
+      ]
+    },
+    {
+      "text": "Because the effects vary so much, some people with the duplication have no noticeable signs at all.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In this cohort, most live-born children showed mild or no clinical manifestations."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In infancy, many babies are born without obvious problems, though some may have developmental delays that become apparent over time.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In this cohort, most live-born children showed mild or no clinical manifestations."
+        },
+        {
+          "src": "S3",
+          "quote": "Her neck became stable at 4 months, she could sit without support at 8 months, she could crawl at 8 months, and she could walk by herself at 1 years and 5 months."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "In later childhood and beyond, some people may develop additional features such as short stature, and ongoing developmental support may be needed. New phenotypes may emerge over time, so continued follow-up is recommended.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Continued follow-up of the patient is necessary because new phenotypes may emerge."
+        },
+        {
+          "src": "S3",
+          "quote": "In 15.3% (18/117) of cases with this duplication exhibited short stature"
+        },
+        {
+          "src": "S3",
+          "quote": "She was referred to a developmental support center where she received developmental rehabilitation therapy."
+        }
+      ],
+      "age": "Later childhood and beyond",
+      "title": "Later childhood and beyond"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain and nervous system are commonly affected, with developmental delay, intellectual disability, autism spectrum disorder, attention deficit hyperactivity disorder, and in some cases epilepsy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The 16p13.11 microduplication, a rare CNV, is known to cause several neurodevelopmental disorders, including developmental delay and intellectual disability, and autism spectrum disorders."
+        },
+        {
+          "src": "S2",
+          "quote": "A 5-year-and-2-month-old patient who presented with epilepsy, autism and late speech onset complaints was evaluated in our genetics department."
+        },
+        {
+          "src": "S3",
+          "quote": "66.7% (110/165) of cases had behavioral difficulties such as autism spectrum disorder or attention deficit hyperactivity disorder"
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "The heart can be affected, with some cases reporting ventricular septal defect, atrial septal defect, tetralogy of Fallot, transposition of the great arteries, or coarctation of the aorta, though these are occasional findings.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ventricular septal defect: Occasional (29-5%). Atrial septal defect: Occasional (29-5%). Tetralogy of Fallot: Occasional (29-5%). Transposition of the great arteries: Occasional (29-5%). Coarctation of aorta: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Physical features may include a long head shape (dolichocephaly), a sunken chest (pectus excavatum), extra fingers or toes (polydactyly), long fingers (arachnodactyly), flat feet, and joint hypermobility.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dolichocephaly: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pectus excavatum: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hand polydactyly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arachnodactyly: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pes planus: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint hypermobility: Frequent (79-30%)."
+        }
+      ],
+      "part": "Body shape and limbs",
+      "name": "Body shape and limbs"
+    },
+    {
+      "text": "The skull may be affected in some cases, with craniosynostosis (premature fusion of skull bones) reported as an occasional finding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Craniosynostosis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Skull",
+      "name": "Skull"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is diagnosed through genetic testing, such as chromosomal microarray analysis, which can detect the extra copy of the 16p13.11 region. Diagnosis can be challenging because the symptoms vary so widely and the relationship between the genetic change and the symptoms is not fully understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis of 16p13.11 microduplication remains challenging due to its diverse symptomatology and elusive genotype-phenotype correlations."
+        },
+        {
+          "src": "S3",
+          "quote": "Array comparative genomic hybridization (array comparative genomic hybridization [CGH]), using a 4×180K CGH oligonucleotide microarray (Agilent Technologies), revealed patient's 16p13.11 microduplication"
+        }
+      ]
+    },
+    {
+      "text": "Prenatal diagnosis is possible through chromosomal microarray analysis. However, ultrasound findings in affected fetuses are not characteristic, so the condition may not be suspected based on ultrasound alone.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Chromosomal microarray analysis (CMA) identified 16p13.11 microduplication in 19 fetuses"
+        },
+        {
+          "src": "S5",
+          "quote": "Fetuses with 16p13.11 microdeletion/microduplication had no characteristic phenotype of intrauterine ultrasound"
+        }
+      ]
+    },
+    {
+      "text": "Because the duplication can be inherited from a parent who has no symptoms, parental genetic testing may be helpful to understand the inheritance pattern.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Parental analysis confirmed the same duplication in her mother"
+        },
+        {
+          "src": "S3",
+          "quote": "more than half of the carrier parents had no symptoms (17/25 cases)"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Diagnosis can be challenging because the symptoms vary widely and the link between the genetic change and the signs is not always clear. Genetic testing is important for people with short stature and developmental disorders.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diagnosis of 16p13.11 microduplication remains challenging due to its diverse symptomatology and elusive genotype-phenotype correlations."
+        },
+        {
+          "src": "S3",
+          "quote": "Comprehensive genetic evaluation is crucial for patients presenting with short stature and developmental disorders"
+        }
+      ],
+      "name": "Other causes of developmental delay or short stature"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "In one case, a child was sent to a developmental support centre. There, she had developmental rehabilitation therapy. She is seen regularly. She has started to say a few words that carry meaning. She can now communicate.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "She was referred to a developmental support center where she received developmental rehabilitation therapy."
+        },
+        {
+          "src": "S3",
+          "quote": "She is being followed up regularly, has progressed to speak a few meaningful words, and can now communicate."
+        }
+      ],
+      "name": "Developmental rehabilitation therapy",
+      "use": "To support development",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Growth hormone therapy may be considered for short stature, but in one reported case the child did not meet the criteria for this treatment and her height and weight increased steadily without it.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Regarding her short stature, she did not meet the criteria for growth hormone therapy."
+        },
+        {
+          "src": "S3",
+          "quote": "Her height and weight have increased steadily to 97.4 cm (–2.52 SD) and 12.1 kg (–3.56 SD) at 5 years of age, without growth hormone therapy."
+        }
+      ],
+      "name": "Growth hormone therapy",
+      "use": "For short stature",
+      "watch": "Not all children with short stature meet the criteria for this treatment",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The duplication is usually inherited from a parent, with a low rate of new (de novo) occurrences. More than half of carrier parents have no symptoms, which means a parent can carry the duplication and pass it on without showing any signs themselves.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We found that the rate of de novo occurrence of this duplication was low (12/157 cases), while more than half of the carrier parents had no symptoms (17/25 cases)."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Because the effects vary so much even within the same family, it is not possible to predict exactly what signs a child might have based on the duplication alone. Genetic counselling can help families understand the range of possible outcomes.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This highlights the variable expressivity and incomplete penetrance of 16p13.11 microduplication."
+        },
+        {
+          "src": "S6",
+          "quote": "In prenatal counseling, this CNV should be discussed together with fetal imaging results, inheritance pattern, family history, and available follow-up data rather than interpreted as an isolated finding."
+        }
+      ],
+      "q": "What can we expect for our child?"
+    },
+    {
+      "text": "If a parent is found to carry the duplication, genetic testing of parents can help clarify the inheritance pattern in the family.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Parental analysis confirmed the same duplication in her mother"
+        }
+      ],
+      "q": "Should other family members be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In one case, a child was sent to a developmental support centre. There, she had developmental rehabilitation therapy. She is seen regularly. She has started to say a few words that carry meaning. She can now communicate.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "She was referred to a developmental support center where she received developmental rehabilitation therapy."
+        },
+        {
+          "src": "S3",
+          "quote": "She is being followed up regularly, has progressed to speak a few meaningful words, and can now communicate."
+        }
+      ],
+      "title": "Developmental support"
+    },
+    {
+      "text": "Some people may experience anxiety or aggression, which were reported in a small self-phenotyping study of 19 participants.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "among the 19 participants, aggression and anxiety were mentioned by 3 (16%) and 4 (21%) participants, respectively, which is an increase over the numbers in previously published literature."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "In one case, a child's height and weight were tracked over time without the need for growth hormone therapy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Her height and weight have increased steadily to 97.4 cm (–2.52 SD) and 12.1 kg (–3.56 SD) at 5 years of age, without growth hormone therapy."
+        }
+      ],
+      "title": "Growth monitoring"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the duplication always harmful?",
+      "a": {
+        "text": "The duplication may be a rare benign variant, meaning it might not always cause problems.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Recurrent reciprocal deletions and duplications of 16p13.11: the deletion is a risk factor for MR/MCA while the duplication may be a rare benign variant."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies have found that the duplication is associated with neurological disorders in approximately 70% of cases.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "we conducted the literature review of 274 cases associated with this duplication revealed neurological disorders in approximately 70% of cases"
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What does the genetic test result mean for our child's development?",
+        "How likely is it that our child will have developmental or behavioural difficulties?",
+        "Should we have our other children or family members tested?"
+      ]
+    },
+    {
+      "when": "Planning care",
+      "qs": [
+        "What kind of developmental support or therapy would be helpful for our child?",
+        "How often should we have follow-up appointments to monitor development and growth?",
+        "What signs should we watch for that might mean we need to contact the team sooner?"
+      ]
+    },
+    {
+      "when": "Thinking about the future",
+      "qs": [
+        "How might this condition affect our child's education and daily life as they grow older?",
+        "What support is available for the family, including for siblings?",
+        "Is there a support group or registry we can join to learn more and connect with other families?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact role of each gene in the duplicated region in causing the condition's symptoms is not yet fully understood, and further research is needed to clarify the genotype-phenotype relationship.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Determining which specific genes in the duplicated region contribute to the phenotype remains a contentious."
+        },
+        {
+          "src": "S3",
+          "quote": "Further research is needed to explore the involvement and impact of each gene within 16p13.11 microduplication on growth and development."
+        }
+      ]
+    },
+    {
+      "text": "The clinical significance of short stature in people with this duplication is not yet clear, as previous reports have not focused on this feature.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, the clinical significance of short stature in cases with this CNV is unclear due to a lack of focus on this in previous reports."
+        }
+      ]
+    },
+    {
+      "text": "There is no established clinical consensus on the full clinical picture of the condition, especially regarding its physical features.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "so far, there is no established clinical consensus in regard with its clinical picture, and especially the dysmorphic perspective of the disease is far from being clear."
+        }
+      ]
+    }
+  ]
+}

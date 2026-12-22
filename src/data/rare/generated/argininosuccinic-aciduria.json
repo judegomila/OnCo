@@ -1,0 +1,392 @@
+{
+  "orpha": "23",
+  "slug": "argininosuccinic-aciduria",
+  "name": "Argininosuccinic aciduria",
+  "synonyms": [
+    "ASA deficiency",
+    "ASL deficiency",
+    "Argininosuccinase deficiency",
+    "Argininosuccinatelyase deficiency",
+    "Argininosuccinic acid lyase deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:23",
+      "url": "https://www.orpha.net/en/disease/detail/23",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kvedar 1991: Dietary management reverses grooving and abnormal polarization of hair shafts in argininosuccinase deficiency",
+      "url": "https://doi.org/10.1002/ajmg.1320400218",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Baruteau 2019: Argininosuccinic aciduria: Recent pathophysiological insights and therapeutic prospects",
+      "url": "https://doi.org/10.1002/jimd.12047",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Elkhateeb 2023: Natural history of epilepsy in argininosuccinic aciduria provides new insights into pathophysiology: A retrospective international study",
+      "url": "https://doi.org/10.1111/epi.17596",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Pijpers 1990: Transabdominal chorionic villus sampling in a multiple pregnancy at risk of argininosuccinic aciduria: a case report",
+      "url": "https://doi.org/10.1002/ajmg.1320360415",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "Reid 2009: Experience with the treatment of argininosuccinic aciduria during pregnancy",
+      "url": "https://doi.org/10.1007/s10545-009-1145-5",
+      "kind": "study"
+    },
+    "S11": {
+      "label": "NCT03655223: Early Check: Expanded Screening in Newborns",
+      "url": "https://clinicaltrials.gov/study/NCT03655223",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Argininosuccinic aciduria is an inherited disorder of the urea cycle. It can affect the brain, and symptoms can appear at any age.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "The first patients affected by argininosuccinic aciduria (ASA) were reported 60 years ago. The clinical presentation was initially described as similar to other urea cycle defects, but increasing evidence has shown overtime an atypical systemic phenotype with a paradoxical observation, that is, a higher rate of neurological complications contrasting with a lower rate of hyperammonaemic episodes."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: All ages."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Argininosuccinic aciduria is the second most common urea cycle defect, caused by a lack of the enzyme argininosuccinate lyase. It leads to a build-up of argininosuccinic acid and is an inherited model of systemic nitric oxide deficiency.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Inherited ASL deficiency causes argininosuccinic aciduria, the second most common urea cycle defect and an inherited model of systemic nitric oxide deficiency."
+        }
+      ]
+    },
+    {
+      "text": "The condition has a paradoxical pattern: neurological problems are common, but severe ammonia build-ups are less frequent than in other urea cycle disorders. Long-term outcomes have been disappointing, which has led to questions about the current standard of care.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The clinical presentation was initially described as similar to other urea cycle defects, but increasing evidence has shown overtime an atypical systemic phenotype with a paradoxical observation, that is, a higher rate of neurological complications contrasting with a lower rate of hyperammonaemic episodes."
+        },
+        {
+          "src": "S3",
+          "quote": "The disappointing long-term clinical outcomes of many of the patients have challenged the current standard of care and therapeutic strategy, which aims to normalize plasma ammonia and arginine levels."
+        }
+      ]
+    },
+    {
+      "text": "Epilepsy is a common feature, affecting about 60% of patients in one international study. The study suggests that a lack of dopamine in the brain may play a role, rather than the ammonia build-up itself.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Twenty-two patients (60%) presented with epilepsy. The median age at epilepsy onset was 24 months. Generalized tonic-clonic and focal seizures were most common in early-onset patients, whereas atypical absences were predominant in late-onset patients."
+        },
+        {
+          "src": "S6",
+          "quote": "This study does not support defective ureagenesis as prominent in the pathophysiology of epilepsy but suggests a role of central dopamine deficiency."
+        }
+      ]
+    },
+    {
+      "text": "Hair changes, such as fragile hair with a grooved appearance, are a feature of the condition. These changes can reverse with a low-protein diet supplemented with arginine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We have observed that the fragile hair of two untreated patients with argininosuccinic aciduria showed abnormal alternating zones of bright and dark banding by polarizing microscopy. Scanning electron microscopy documented discontinuous grooves with a 50 to 100 microns periodicity."
+        },
+        {
+          "src": "S2",
+          "quote": "After the patients were treated with a low-protein, arginine-supplemented diet, the hair assumed a normal appearance."
+        }
+      ]
+    },
+    {
+      "text": "Pregnancy in a woman with the condition can be managed with a closely monitored, protein-restricted diet and arginine supplements. In one case, this led to a healthy baby and an uneventful perinatal period for the mother.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Management with a closely monitored, protein-restricted diet, supplemented with L-arginine, resulted in the birth of a healthy infant boy and an uneventful perinatal course for the mother."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, United States: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 in 1,000,000"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "A common feature",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Twenty-two patients (60%) presented with epilepsy."
+        }
+      ],
+      "value": "60% have epilepsy"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a build-up of argininosuccinic acid and is an inherited model of systemic nitric oxide deficiency.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Inherited ASL deficiency causes argininosuccinic aciduria, the second most common urea cycle defect and an inherited model of systemic nitric oxide deficiency."
+        }
+      ]
+    },
+    {
+      "text": "People with this condition can have symptoms like developmental delay, seizures, and movement problems.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Patients present with developmental delay, epilepsy, and movement disorder."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns may be screened for the condition, and early diagnosis can lead to health and development benefits.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Early diagnosis may result in health and development benefits for the newborns."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn"
+    },
+    {
+      "text": "Epilepsy often starts in early childhood, with a median age of onset of 24 months. Generalized tonic-clonic and focal seizures are most common in these early-onset cases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The median age at epilepsy onset was 24 months. Generalized tonic-clonic and focal seizures were most common in early-onset patients, whereas atypical absences were predominant in late-onset patients."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Early childhood"
+    },
+    {
+      "text": "In late-onset cases, atypical absences are the most common type of seizure.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "atypical absences were predominant in late-onset patients."
+        }
+      ],
+      "age": "Late onset",
+      "title": "Late onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain can be affected, leading to developmental delay, seizures, and movement problems like dystonia.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Patients present with developmental delay, epilepsy, and movement disorder."
+        },
+        {
+          "src": "S1",
+          "quote": "Dystonia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The liver can be affected, with signs like an enlarged liver and, in some cases, liver scarring.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cirrhosis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "The hair can become fragile and show a grooved appearance under a microscope. These changes can reverse with a low-protein diet supplemented with arginine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the fragile hair of two untreated patients with argininosuccinic aciduria showed abnormal alternating zones of bright and dark banding by polarizing microscopy."
+        },
+        {
+          "src": "S2",
+          "quote": "After the patients were treated with a low-protein, arginine-supplemented diet, the hair assumed a normal appearance."
+        }
+      ],
+      "part": "Hair",
+      "name": "Hair"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition can be diagnosed in a baby before birth using a sample of chorionic villi, which is a small piece of tissue from the placenta.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Incorporation of radio-labeled 14C-citrulline in intact villi was deficient in both villus samples, establishing the diagnosis of argininosuccinic aciduria in both fetuses."
+        }
+      ]
+    },
+    {
+      "text": "Newborn screening can also be used to identify affected infants early, which may lead to health and development benefits.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Early diagnosis may result in health and development benefits for the newborns."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "A low-protein diet supplemented with arginine has been shown to reverse the abnormal appearance of the hair.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "After the patients were treated with a low-protein, arginine-supplemented diet, the hair assumed a normal appearance."
+        }
+      ],
+      "name": "Low-protein, arginine-supplemented diet",
+      "use": "To reverse hair changes",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Antiseizure medications are used to treat epilepsy. In one study, about 27% of patients had epilepsy that did not respond to these medications.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Seventeen patients (77%) required antiseizure medications and six (27%) had pharmacoresistant epilepsy."
+        }
+      ],
+      "name": "Antiseizure medications",
+      "use": "To treat epilepsy",
+      "watch": "Some epilepsy is resistant to treatment",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way. This means a person needs to inherit two copies of the faulty gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy can be managed with a closely monitored, protein-restricted diet and arginine supplements. In one case, this led to a healthy baby and an uneventful perinatal period for the mother.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Management with a closely monitored, protein-restricted diet, supplemented with L-arginine, resulted in the birth of a healthy infant boy and an uneventful perinatal course for the mother."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis and monitoring",
+      "qs": [
+        "What tests are used to confirm the diagnosis?",
+        "How often will we need to check blood levels of ammonia and arginine?",
+        "What are the signs of a metabolic decompensation that we should watch for?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What is the best diet plan for my child?",
+        "How much arginine does my child need, and how will we know if the dose is right?",
+        "What are the side effects of the nitrogen scavenging therapy?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What can we expect for my child's development?",
+        "How will this condition affect my child's life in the long term?",
+        "What support is available for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the hair changes is not known, but it is thought that the build-up of disease products affects the hair.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The pathogenesis of the hair changes in unknown, but our findings suggest that products generated in the disease can adversely affect metabolically active tissue such as hair."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known if the role of arginine in causing seizures is due to its neurotoxicity, and this needs further study.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A role of arginine in epileptogenesis was not supported and warrants further studies to assess the potential arginine neurotoxicity in argininosuccinic aciduria."
+        }
+      ]
+    }
+  ]
+}

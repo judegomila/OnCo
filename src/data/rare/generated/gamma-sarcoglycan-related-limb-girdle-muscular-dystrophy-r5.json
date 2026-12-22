@@ -1,0 +1,626 @@
+{
+  "orpha": "353",
+  "slug": "gamma-sarcoglycan-related-limb-girdle-muscular-dystrophy-r5",
+  "name": "Gamma-sarcoglycan-related limb-girdle muscular dystrophy R5",
+  "synonyms": [
+    "Autosomal recessive limb-girdle muscular dystrophy type 2C",
+    "Gamma-sarcoglycan-related LGMD R5",
+    "Gamma-sarcoglycanopathy",
+    "LGMD due to gamma-sarcoglycan deficiency",
+    "LGMD type 2C",
+    "LGMD2C",
+    "Limb-girdle muscular dystrophy due to gamma-sarcoglycan deficiency",
+    "Limb-girdle muscular dystrophy type 2C"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:353",
+      "url": "https://www.orpha.net/en/disease/detail/353",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Chabbi 2023: An Update of Clinical, Epidemiological, and Psychosocial Features in Gamma-Sarcoglycanopathy",
+      "url": "https://doi.org/10.3390/muscles2020012",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Ouazzani 2025: Histopathological analysis of gamma sarcoglycanopathy in Moroccan patients: A case series",
+      "url": "https://doi.org/10.1016/j.ijscr.2024.110733",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Sewry 1996: Abnormalities in alpha-, beta- and gamma-sarcoglycan in patients with limb-girdle muscular dystrophy",
+      "url": "https://doi.org/10.1016/s0960-8966(96)00389-6",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "NCT05973630: ATA-200 Gene Therapy Trial in Patients With LGMDR5",
+      "url": "https://clinicaltrials.gov/study/NCT05973630",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Gamma-sarcoglycan-related limb-girdle muscular dystrophy R5 is a muscle-weakening condition. It usually starts in childhood and causes progressive weakness in the limbs, often with enlarged calf muscles.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Gamma-sarcoglycan-related limb-girdle muscular dystrophy R5. ORPHA:353. Also called: Autosomal recessive limb-girdle muscular dystrophy type 2C; Gamma-sarcoglycan-related LGMD R5; Gamma-sarcoglycanopathy; LGMD due to gamma-sarcoglycan deficiency; LGMD type 2C; LGMD2C; Limb-girdle muscular dystrophy due to gamma-sarcoglycan deficiency; Limb-girdle muscular dystrophy type 2C."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Childhood."
+      },
+      {
+        "src": "S2",
+        "quote": "It has an onset between 3 and 10 years of age, progressive deterioration of gait, loss of ability to walk before the age of 20 years, and death before the age of 30 years."
+      },
+      {
+        "src": "S1",
+        "quote": "Calf muscle hypertrophy: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Gamma-sarcoglycan-related limb-girdle muscular dystrophy R5 (LGMDR5) is an autosomal recessive muscle disease caused by mutations in the SGCG gene. It is part of a group of muscle diseases called sarcoglycanopathies.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "The SGCG gene, whose mutations are responsible for LGMDR5, was located in chromosome 13q12 and then identified."
+        },
+        {
+          "src": "S2",
+          "quote": "The four sarcoglycans function as a tetrameric unit, with one mutation in one of their four genes, secondarily but variably affecting the expression of the three others."
+        }
+      ]
+    },
+    {
+      "text": "The condition is common in North African populations, particularly in Tunisia, where a specific mutation (c.521del) is found in almost all cases. The disease affects boys and girls.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In Tunisia, the predominant LGMDR is gamma-sarcoglycanopathy almost exclusively due to its c.521del mutation; other LGMDs have been reported more rarely."
+        },
+        {
+          "src": "S2",
+          "quote": "It has been noted that it can affect girls or boys, with or without consanguinity with relatives, sporadic or with familial cases, and varying severity among siblings is possible."
+        },
+        {
+          "src": "S3",
+          "quote": "LGMDR5, or γ-sarcoglycanopathy, is a common LGMD in North African populations due to the mutation c.525delT in the Sarcoglycan (SGC) gene."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms typically begin in early childhood, between the ages of 3 and 10. Children may have difficulty running or walking, and may fall often. A frequent sign is the enlargement of the calf muscles. Weakness in the upper limbs is also frequent.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It has an onset between 3 and 10 years of age, progressive deterioration of gait, loss of ability to walk before the age of 20 years, and death before the age of 30 years."
+        },
+        {
+          "src": "S1",
+          "quote": "Calf muscle hypertrophy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Difficulty running: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Upper limb muscle weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Frequent falls: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "In some places, diagnosis relies on muscle biopsy because genetic testing is not available. A biopsy shows a lack of the gamma-sarcoglycan protein. Blood tests often show a high level of creatine kinase, a muscle enzyme, which is a non-specific sign of muscle damage.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ck levels are significantly increased, which is a non-specific sign of the muscular dystrophy phenomenon."
+        },
+        {
+          "src": "S3",
+          "quote": "In Morocco, diagnosing Gamma Sarcoglycanopathies mainly relies on histopathological analysis of muscle biopsies due to limited genetic and molecular research access."
+        },
+        {
+          "src": "S3",
+          "quote": "Our immunohistochemical analysis showed that all patients had a complete loss of expression of anti-Gamma SG (GSG) and low expression of anti-Beta SG (BSG)."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no effective treatment for LGMDR5. Treatment focuses on managing symptoms. This includes orthopedic care to prevent joint stiffness, and monitoring of heart and lung function. A gene therapy trial is underway.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Currently, there is no effective treatment available."
+        },
+        {
+          "src": "S2",
+          "quote": "They will benefit from symptomatic therapies common to other LGMDs: prevention and repair of joint deformities and stiffness, detection and follow-up of heart disease, detection of impaired respiratory function and external respiratory support if necessary, and genetic counseling for the families."
+        },
+        {
+          "src": "S5",
+          "quote": "The purpose of ATA-003-GSAR study is to evaluate the safety and tolerability of a single intravenous infusion of ATA-200 in pediatric patients with limb girdle muscular dystrophy type 2c/R5 (LGMD R5)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It has an onset between 3 and 10 years of age, progressive deterioration of gait, loss of ability to walk before the age of 20 years, and death before the age of 30 years."
+        }
+      ],
+      "value": "3 to 10 years"
+    },
+    {
+      "text": "Common sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Calf muscle hypertrophy: Frequent (79-30%)."
+        }
+      ],
+      "value": "Enlarged calf muscles"
+    },
+    {
+      "text": "Blood test marker",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Elevated circulating creatine kinase concentration: Frequent (79-30%)."
+        }
+      ],
+      "value": "High creatine kinase"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child gets two faulty copies of the SGCG gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "The SGCG gene, whose mutations are responsible for LGMDR5, was located in chromosome 13q12 and then identified."
+        }
+      ]
+    },
+    {
+      "text": "Without gamma-sarcoglycan, the muscle cell membrane becomes unstable. This allows calcium to leak into the muscle cells, which damages them.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "mutations in γ-Sarcoglycan (35 kDa) determine gamma-sarcoglycanopathy; this condition determines sarcolemmal instability, resulting in Ca++ ion entry and CK efflux from muscle fibers."
+        }
+      ]
+    },
+    {
+      "text": "The damaged muscle cells break down. This leads to the degeneration of muscle fibers.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the destruction of the cell membrane, massive calcium penetration, extracellular leakage of muscle enzymes, then degeneration of muscle fiber, necrosis, phagocytosis, etc."
+        }
+      ]
+    },
+    {
+      "text": "The child finds it harder to walk over time. The calf muscles may appear large.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It has an onset between 3 and 10 years of age, progressive deterioration of gait, loss of ability to walk before the age of 20 years, and death before the age of 30 years."
+        },
+        {
+          "src": "S1",
+          "quote": "Calf muscle pseudohypertrophy: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "10 to 20 years: The child may lose the ability to walk independently. Joint stiffness (contractures) can develop, especially in the ankles. The spine may curve (scoliosis).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It has an onset between 3 and 10 years of age, progressive deterioration of gait, loss of ability to walk before the age of 20 years, and death before the age of 30 years."
+        },
+        {
+          "src": "S1",
+          "quote": "Achilles tendon contracture: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Occasional (29-5%)."
+        }
+      ],
+      "age": "10 to 20 years",
+      "title": "Loss of walking and joint problems"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main feature is progressive weakness in the muscles around the hips, shoulders, and legs. The calf muscles may look large (pseudohypertrophy). The tongue can also be enlarged (macroglossia).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Calf muscle pseudohypertrophy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Macroglossia: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "The most common symptoms are proximal limb-girdle muscle weakness or wasting (common in about 80–90% of cases)"
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle weakness and enlargement"
+    },
+    {
+      "text": "Some people develop heart muscle problems, such as a weakened heart (dilated cardiomyopathy) or a thickened right side of the heart (right ventricular hypertrophy).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Left ventricular systolic dysfunction: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Right ventricular hypertrophy: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Dilated heart disease, sometimes associated with restrictive respiratory damage, is the cause of limited life expectancy."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart muscle problems"
+    },
+    {
+      "text": "Breathing can become difficult. This can lead to respiratory problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dilated heart disease, sometimes associated with restrictive respiratory damage, is the cause of limited life expectancy."
+        },
+        {
+          "src": "S2",
+          "quote": "other frequent features are scoliosis (40%) cardiomyopathy (30%), respiratory deficiency (50–60%) and retractions (70%), which are frequently observed especially in advanced cases."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Breathing difficulties"
+    },
+    {
+      "text": "The spine can curve (scoliosis) and the lower back can curve inward (lumbar hyperlordosis). The tendons in the ankles can become tight (contractures), which can pull the feet into a pointed position.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Lumbar hyperlordosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Achilles tendon contracture: Occasional (29-5%)."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Spine and joint problems"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Heart function should be checked regularly to look for signs of heart muscle disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "They will benefit from symptomatic therapies common to other LGMDs: prevention and repair of joint deformities and stiffness, detection and follow-up of heart disease, detection of impaired respiratory function and external respiratory support if necessary, and genetic counseling for the families."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Heart check",
+      "who": "People with LGMDR5",
+      "start": "Diagnosis",
+      "repeat": "Regularly"
+    },
+    {
+      "text": "Lung function should be monitored to see if the breathing muscles are weakening.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "They will benefit from symptomatic therapies common to other LGMDs: prevention and repair of joint deformities and stiffness, detection and follow-up of heart disease, detection of impaired respiratory function and external respiratory support if necessary, and genetic counseling for the families."
+        }
+      ],
+      "organ": "Lungs",
+      "test": "Lung function test",
+      "who": "People with LGMDR5",
+      "start": "Diagnosis",
+      "repeat": "Regularly"
+    },
+    {
+      "text": "Joints should be checked for stiffness and tightness, which can be managed with stretching and other therapies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "They will benefit from symptomatic therapies common to other LGMDs: prevention and repair of joint deformities and stiffness, detection and follow-up of heart disease, detection of impaired respiratory function and external respiratory support if necessary, and genetic counseling for the families."
+        }
+      ],
+      "organ": "Joints",
+      "test": "Joint check",
+      "who": "People with LGMDR5",
+      "start": "Diagnosis",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "An electromyogram (EMG) can show that the problem is in the muscles, not the nerves. A muscle MRI can show which muscles are affected, which helps to narrow down the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Electromyography, by showing a typically rich, interferential, myogenic trace, with low amplitude and polyphasic potentials, helps the clinician with the diagnosis of myopathy and to rule out neurogenic, myositis, myotonic, or neuromuscular junction disorders."
+        },
+        {
+          "src": "S2",
+          "quote": "Magnetic resonance imaging (MRI) of the muscles supports the diagnostic assumption of LGMDR5 due to the appearance of muscle abnormalities and their predominant distribution in the anterior compartment of the thighs."
+        }
+      ]
+    },
+    {
+      "text": "A muscle biopsy can confirm the diagnosis by showing a lack of the gamma-sarcoglycan protein. This is especially important in places where genetic testing is not available.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In Morocco, diagnosing Gamma Sarcoglycanopathies mainly relies on histopathological analysis of muscle biopsies due to limited genetic and molecular research access."
+        },
+        {
+          "src": "S3",
+          "quote": "Our immunohistochemical analysis showed that all patients had a complete loss of expression of anti-Gamma SG (GSG) and low expression of anti-Beta SG (BSG)."
+        }
+      ]
+    },
+    {
+      "text": "The final diagnosis is made by genetic testing, which looks for changes in the SGCG gene. In Tunisia, a specific change (c.521del) is found in almost all cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the end, the molecular diagnosis follows a simple pathway: after a suggestive muscle biopsy, a simple PCR sequencing highlights the almost exclusive c.521del."
+        },
+        {
+          "src": "S2",
+          "quote": "This mutation affects almost all Tunisian LGMD patients, coming from a private foundational event, which means a foundational event in a family or a population where consanguinity is present."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Duchenne muscular dystrophy (DMD) is a condition it is often mistaken for. In LGMDR5, the heart and lungs are often healthier in the early stages, and the child's intelligence is normal.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In most cases, the clinical spectrum of LGMDR5 is non-specific Duchenne-like."
+        },
+        {
+          "src": "S4",
+          "quote": "In contrast to patients with Duchenne muscular dystrophy (DMD), our patients with sarcoglycan deficiencies had normal early motor milestones, normal intellect, and good respiratory and cardiac function."
+        }
+      ],
+      "name": "Duchenne muscular dystrophy"
+    },
+    {
+      "text": "Other types of limb-girdle muscular dystrophy (LGMD) are caused by different gene mutations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Limb-girdle muscular dystrophies (LGMDs) represent a group of muscle diseases due to monogenic mutations encoding muscle proteins that are defective for heterozygous and homozygous mutations prevalent in certain regions."
+        }
+      ],
+      "name": "Other limb-girdle muscular dystrophies"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "ATA-200 is a gene therapy being tested in a clinical trial for children with LGMDR5. The trial is looking at whether it is safe and well-tolerated. It is not yet approved for use.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The purpose of ATA-003-GSAR study is to evaluate the safety and tolerability of a single intravenous infusion of ATA-200 in pediatric patients with limb girdle muscular dystrophy type 2c/R5 (LGMD R5)."
+        }
+      ],
+      "name": "ATA-200",
+      "use": "Gene therapy for LGMDR5",
+      "watch": "Safety and tolerability are being evaluated in a clinical trial.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Orthopedic care is used to keep the joints flexible and prevent stiffness. This is a standard part of care for people with LGMDR5.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "They will benefit from symptomatic therapies common to other LGMDs: prevention and repair of joint deformities and stiffness, detection and follow-up of heart disease, detection of impaired respiratory function and external respiratory support if necessary, and genetic counseling for the families."
+        }
+      ],
+      "name": "Orthopedic care",
+      "use": "To prevent joint stiffness",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Orthopedic treatments, such as surgery to lengthen tight tendons, may be needed to correct joint problems like a tight Achilles tendon.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At age 11 years, she had normal spirometry and EKG and underwent bilateral Achilles tenotomy."
+        }
+      ],
+      "name": "Orthopedic surgery",
+      "use": "To correct joint stiffness",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If breathing becomes difficult, a machine that helps with breathing (a respirator) may be needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "They will benefit from symptomatic therapies common to other LGMDs: prevention and repair of joint deformities and stiffness, detection and follow-up of heart disease, detection of impaired respiratory function and external respiratory support if necessary, and genetic counseling for the families."
+        }
+      ],
+      "name": "Respiratory support",
+      "use": "To help with breathing",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Genetic counseling is recommended for families.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "They will benefit from symptomatic therapies common to other LGMDs: prevention and repair of joint deformities and stiffness, detection and follow-up of heart disease, detection of impaired respiratory function and external respiratory support if necessary, and genetic counseling for the families."
+        }
+      ],
+      "q": "Should we have genetic counseling?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A girl with the condition had difficulty performing physical exercises at school.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This girl had normal psychomotor development and started walking at 1 year of age. The onset of the disease occurred at the age of 6–7 years when the girl walked on tiptoes. Her teacher noticed an increasing difficulty in performing physical exercises, such as hopping on one foot."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "Adults with the condition may find it hard to do daily activities.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Looking specifically at this disease, the impairment of muscle weakness and fatigue have a noticeable impact on their daily life compared to other limb-girdle muscular dystrophies."
+        }
+      ],
+      "title": "Work"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the histological severity a reliable predictor of how the disease will progress?",
+      "a": {
+        "text": "One study of six patients in Morocco found that the severity of the muscle damage seen in a biopsy did not always match how severe the child's symptoms were.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Muscle biopsies of six patients diagnosed with γ-sarcoglycanopathy were collected over two years."
+          },
+          {
+            "src": "S3",
+            "quote": "We found both mild and severe muscular dystrophy even for patients of the same age and similar motor status."
+          }
+        ]
+      },
+      "b": {
+        "text": "Another view is that the loss of the gamma-sarcoglycan protein and the age when symptoms start are the most important factors in predicting how the disease will progress.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "The Loss of expression of a Sarcoglycan and earlier age of onset appear to be the most significant predictive markers of disease progression."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific gene mutation that has been found?",
+        "What are the chances of my other children being affected or being carriers?",
+        "What kind of regular check-ups will my child need?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the goals of the physical therapy program?",
+        "How often should we check my child's heart and lung function?",
+        "Are there any clinical trials that my child might be eligible for?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What kind of support is available for our family?",
+        "How can we help my child stay as active and independent as possible?",
+        "What should we do if my child's condition gets worse?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known why some people have a more severe form of the disease than others. Other factors, such as the environment or other genes, may play a role.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, variability would also depend on other factors, such as environmental or genetic factors."
+        }
+      ]
+    },
+    {
+      "text": "The exact mechanisms of the pathological changes in the muscle are not fully understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The mechanisms of this transformation are still unclear."
+        }
+      ]
+    }
+  ]
+}

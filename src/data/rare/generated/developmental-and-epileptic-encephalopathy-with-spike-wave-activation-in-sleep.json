@@ -1,0 +1,581 @@
+{
+  "orpha": "725",
+  "slug": "developmental-and-epileptic-encephalopathy-with-spike-wave-activation-in-sleep",
+  "name": "Developmental and epileptic encephalopathy with spike-wave activation in sleep",
+  "synonyms": [
+    "Epileptic encephalopathy with continuous spike-and-wave during slow sleep",
+    "Epileptic encephalopathy with spike-and wave activation in sleep",
+    "CSWS",
+    "CSWSS syndrome",
+    "Continuous spikes and waves during sleep",
+    "Continuous spikes and waves during slow-wave sleep",
+    "DEE-SWAS"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:725",
+      "url": "https://www.orpha.net/en/disease/detail/725",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Sánchez 2013: Continuous Spikes and Waves during Sleep: Electroclinical Presentation and Suggestions for Management",
+      "url": "https://doi.org/10.1155/2013/583531",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Freibauer 2023: The genetic landscape of developmental and epileptic encephalopathy with spike-and-wave activation in sleep",
+      "url": "https://doi.org/10.1016/j.seizure.2023.06.017",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Chapman 2024: Unmet needs in epileptic encephalopathy with spike-and-wave activation in sleep: A systematic review",
+      "url": "https://doi.org/10.1016/j.eplepsyres.2023.107278",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Licchetta 2024: Biallelic pathogenic variants of PARS2 cause developmental and epileptic encephalopathy with spike-and-wave activation in sleep",
+      "url": "https://doi.org/10.1002/mgg3.2311",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Ma 2024: Surgical treatment of epileptic encephalopathy with spike-and-wave activation in sleep: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1016/j.seizure.2024.05.008",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Andreoli 2025: Developmental and epileptic encephalopathy with spike-wave activation in sleep: From the 'functional ablation' model to a neurodevelopmental network perspective",
+      "url": "https://doi.org/10.1111/dmcn.16361",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Whitney 2024: CNKSR2-Related Developmental and Epileptic Encephalopathy with Spike-Wave Activation in Sleep: A Report of Two Additional Cases and Review of the Literature",
+      "url": "https://doi.org/10.4103/ni.ni_1191_21",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Specchio 2026: Developmental and/or epileptic encephalopathy with spike-and-wave activation in sleep: Pathophysiological insights and treatment options",
+      "url": "https://doi.org/10.1002/epi.70271",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Sahu 2026: Psychological and health-related quality of life outcomes in children with developmental and epileptic encephalopathy with spike-wave activation in sleep (D/EE-SWAS): A single-center prospective study",
+      "url": "https://doi.org/10.1016/j.eplepsyres.2026.107794",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "Gong 2026: Transcutaneous Vagus Nerve Stimulation Treatment of Epileptic Encephalopathy with Spike-and-Wave Activation in Sleep: A Prospective Cohort Study",
+      "url": "https://doi.org/10.1177/08830738251356854",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Türkyılmaz 2024: Expanding the clinical and genetic landscape of (developmental) epileptic encephalopathy with spike-and-wave activation in sleep: results from studies of a Turkish cohort",
+      "url": "https://doi.org/10.1007/s10048-024-00751-1",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "This is a rare childhood epilepsy where the brain shows increased spike-wave activity during sleep. It causes seizures and a slowing or loss of skills in thinking, language, or behaviour.",
+    "evidence": [
+      {
+        "src": "S9",
+        "quote": "Developmental and/or epileptic encephalopathy with spike-and-wave activation in sleep (D/EE-SWAS) represents a rare but severe group of childhood onset epilepsies characterized by sleep-potentiated epileptiform activity, seizures, and developmental stagnation or regression affecting cognition, language, and behavior."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The condition is a spectrum of rare childhood epileptic encephalopathies. It is defined by a specific pattern on the electroencephalogram (EEG) where spike-wave discharges become prominent during sleep, alongside seizures and a regression or stagnation in development.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Developmental and/or epileptic encephalopathy with spike-and-wave activation in sleep (D/EE-SWAS) represents a rare but severe group of childhood onset epilepsies characterized by sleep-potentiated epileptiform activity, seizures, and developmental stagnation or regression affecting cognition, language, and behavior."
+        },
+        {
+          "src": "S3",
+          "quote": "Epileptic Encephalopathy / Developmental Epileptic Encephalopathy with spike-and-wave activation in sleep (EE/DEE-SWAS) is defined as an epilepsy syndrome characterized by neurodevelopmental regression temporally related to the emergence of significant activation of spike-wave discharges in EEG during sleep."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause is often unknown, but it is highly heterogeneous. In nearly half of affected individuals, a genetic cause is identified, with pathogenic variants in genes such as GRIN2A. Structural brain lesions, particularly those affecting the thalamus or thalamocortical circuits, are another major cause, found in about half of patients.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Etiologically, D/EE-SWAS is highly heterogeneous, with pathogenic variants identified in nearly half of affected individuals, including copy number variants and single-gene disorders involving ion channels, synaptic proteins, and transcriptional regulators. GRIN2A is the most frequently implicated gene, although marked intrafamilial and interfamilial variability underscores the role of modifying genetic and network-level factors. Structural lesions-particularly those affecting thalamocortical circuits-represent another major disease substrate and are critical for treatment stratification."
+        },
+        {
+          "src": "S2",
+          "quote": "The cause of CSWS is unknown, but early developmental lesions play a major role in approximately half of the patients, and genetic associations have recently been described."
+        }
+      ]
+    },
+    {
+      "text": "The condition typically follows a predictable course. Seizures often begin between 2 and 4 years of age. This is followed by a period of neurocognitive regression, usually around 5 to 6 years. Seizures and the abnormal EEG pattern often gradually resolve between 6 and 9 years of age, but the cognitive and behavioural deficits frequently persist.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CSWS typically presents with seizures around 2-4 years of age. Neurocognitive regression occurs around 5-6 years of age, and it is accompanied by subacute worsening of EEG abnormalities and seizures. At approximately 6-9 years of age, there is a gradual resolution of seizures and EEG abnormalities, but the neurocognitive deficits persist in most patients."
+        }
+      ]
+    },
+    {
+      "text": "There are no approved treatments specifically for this condition. Corticosteroids are currently considered the most effective first-line treatment, and epilepsy surgery may be considered for carefully selected children, particularly those with a unilateral structural cause.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Despite the importance of early diagnosis and intervention for D/EE-SWAS, there is a paucity of well-controlled clinical trial data to inform treatment, and no approved treatments are available."
+        },
+        {
+          "src": "S9",
+          "quote": "Therapeutically, corticosteroids currently represent the most effective first-line treatment, demonstrating superior cognitive outcomes compared with benzodiazepines, although relapse after tapering is common, and optimal dosing strategies remain undefined. Precision medicine approaches, including N-methyl-D-aspartate receptor-targeted therapies for GRIN variants and channel-specific treatments such as primidone for TRPM3 gain of function, offer promising avenues toward disease modification. Epilepsy surgery should be considered early in children with unilateral structural etiologies, where it can provide substantial neurodevelopmental benefit."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In an outpatient pediatric series, 1 out of 440 (0.2%) epileptic children had CSWS. In tertiary pediatric epilepsy centers, around 0.5%–0.6% of patients were diagnosed with CSWS."
+        }
+      ],
+      "value": "0.2% to 0.6% of epileptic children"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CSWS typically presents with seizures around 2-4 years of age."
+        }
+      ],
+      "value": "2 to 4 years"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "pathogenic variants identified in nearly half of affected individuals"
+        }
+      ],
+      "value": "Found in nearly half of cases"
+    },
+    {
+      "text": "Approved treatments",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "no approved treatments are available"
+        }
+      ],
+      "value": "None"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Structural brain lesions, particularly those affecting thalamocortical circuits, are a major cause of the condition.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Structural lesions-particularly those affecting thalamocortical circuits-represent another major disease substrate and are critical for treatment stratification."
+        }
+      ]
+    },
+    {
+      "text": "Seizures typically begin in early childhood, around 2 to 4 years of age.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CSWS typically presents with seizures around 2-4 years of age."
+        }
+      ]
+    },
+    {
+      "text": "During sleep, the brain's electrical activity becomes abnormally active, showing near-continuous spike-waves on an EEG.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "ESES is characterized by marked sleep potentiation of epileptiform activity in the transition from wakefulness to sleep that leads to near-continuous bilateral (or occasionally lateralized) slow spikes and waves that occupy a significant proportion of nonrapid eye movement (non-REM) sleep."
+        }
+      ]
+    },
+    {
+      "text": "This persistent abnormal activity during sleep interferes with the brain's normal development and memory consolidation.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "persistent epileptiform discharges during non-rapid eye movement sleep disrupt synaptic plasticity, sleep-dependent memory consolidation, and neurodevelopmental trajectories."
+        }
+      ]
+    },
+    {
+      "text": "As a result, the child experiences a regression or stagnation in their cognitive, language, or behavioural skills.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "developmental stagnation or regression affecting cognition, language, and behavior."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the early stage before the active phase, development is clinically normal in about two-thirds of children.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "During the dormant stage, neurocognitive development is clinically normal in approximately two-thirds of cases."
+        }
+      ],
+      "age": "Dormant stage",
+      "title": "Normal development"
+    },
+    {
+      "text": "2 to 4 years: Seizures typically begin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CSWS typically presents with seizures around 2-4 years of age."
+        }
+      ],
+      "age": "2 to 4 years",
+      "title": "Seizure onset"
+    },
+    {
+      "text": "5 to 6 years: A period of neurocognitive regression often occurs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Neurocognitive regression occurs around 5-6 years of age, and it is accompanied by subacute worsening of EEG abnormalities and seizures."
+        }
+      ],
+      "age": "5 to 6 years",
+      "title": "Developmental regression"
+    },
+    {
+      "text": "6 to 9 years: Seizures and the abnormal EEG pattern often gradually resolve, but the developmental deficits usually remain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At approximately 6-9 years of age, there is a gradual resolution of seizures and EEG abnormalities, but the neurocognitive deficits persist in most patients."
+        }
+      ],
+      "age": "6 to 9 years",
+      "title": "Seizure and EEG resolution"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition is a disorder of brain network dysfunction. It involves persistent abnormal electrical activity during sleep, which disrupts normal brain development and function.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "D/EE-SWAS is now recognized as a disorder of brain network dysfunction in which persistent epileptiform discharges during non-rapid eye movement sleep disrupt synaptic plasticity, sleep-dependent memory consolidation, and neurodevelopmental trajectories."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain network dysfunction"
+    },
+    {
+      "text": "The condition causes developmental stagnation or regression, affecting a child's thinking, language, and behaviour. This can include mood fluctuations, severe behavioural impairment, and attention deficits.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "developmental stagnation or regression affecting cognition, language, and behavior."
+        },
+        {
+          "src": "S7",
+          "quote": "Hallmark features include mood fluctuations and severe behavioural impairment, with attention deficit and hyperactivity and variable intellectual deterioration, impairment of higher verbal and non-verbal reasoning skills as opposed to preservation of basic perceptive, spatial, and linguistic abilities."
+        }
+      ],
+      "part": "Cognition and behaviour",
+      "name": "Developmental regression"
+    },
+    {
+      "text": "In some cases, particularly those related to Landau-Kleffner syndrome, the regression is mainly in the language domain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Landau-Kleffner syndrome (LKS) when referring to the epileptic encephalopathy with mainly language regression."
+        }
+      ],
+      "part": "Language",
+      "name": "Language regression"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors make the diagnosis by looking at the child's symptoms, such as a loss of skills, and by checking a specific pattern on a brain wave test. The brain wave test must show clear bursts of spike-wave activity while the child is asleep.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Epileptic Encephalopathy / Developmental Epileptic Encephalopathy with spike-and-wave activation in sleep (EE/DEE-SWAS) is defined as an epilepsy syndrome characterized by neurodevelopmental regression temporally related to the emergence of significant activation of spike-wave discharges in EEG during sleep."
+        }
+      ]
+    },
+    {
+      "text": "A long brain wave test done during sleep is important for spotting this condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "highlight the importance of prolonged sleep EEG recording for the recognition of SWAS as a possible electroclinical evolution of PARS2-related DEE."
+        }
+      ]
+    },
+    {
+      "text": "A genetic cause can be found in nearly half of cases.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "pathogenic variants identified in nearly half of affected individuals"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "In this related condition, the regression is mainly in the language domain. Seizures are less prominent and may not occur at all.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Landau-Kleffner syndrome (LKS) when referring to the epileptic encephalopathy with mainly language regression."
+        },
+        {
+          "src": "S2",
+          "quote": "Seizures are not a prominent part of this syndrome, and they are either infrequent or do not even occur in 20–30% of cases."
+        }
+      ],
+      "name": "Landau-Kleffner syndrome"
+    },
+    {
+      "text": "This can be confused with the condition, but a key difference is that tonic seizures are classically absent in this condition, whereas they are a feature of Lennox-Gastaut syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The lack of tonic seizures has been classically considered a major feature of this syndrome and allows for differentiation from Lennox-Gastaut syndrome (LGS)."
+        }
+      ],
+      "name": "Lennox-Gastaut syndrome"
+    },
+    {
+      "text": "These are milder conditions on the same spectrum. They have a much more benign clinical course with only mild or no neurocognitive dysfunction.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Because of their main features, “benign” pediatric focal epileptic syndromes may be considered as part of the electroclinical spectrum of CSWS."
+        },
+        {
+          "src": "S2",
+          "quote": "Neurocognitive dysfunction, if present, is mild."
+        }
+      ],
+      "name": "Benign childhood focal epilepsies"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Corticosteroids are currently considered the most effective first-line treatment. They have been shown to improve cognitive outcomes more than benzodiazepines, but relapse after tapering is common.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Therapeutically, corticosteroids currently represent the most effective first-line treatment, demonstrating superior cognitive outcomes compared with benzodiazepines, although relapse after tapering is common, and optimal dosing strategies remain undefined."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "First-line treatment to improve cognitive outcomes",
+      "watch": "Relapse after tapering is common",
+      "standing": "In use"
+    },
+    {
+      "text": "High-dose benzodiazepines, such as diazepam, are used to reduce epileptiform activity in the short term. They can be effective but the response is often temporary.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Benzodiazepines have demonstrated efficacy in reducing epileptiform activity in the short term."
+        },
+        {
+          "src": "S2",
+          "quote": "High-dose oral diazepam (0.75–1 mg/Kg/day for 3 weeks) was also efficacious in 3 out of 8 (37.5%) patients, but the response was temporary."
+        }
+      ],
+      "name": "High-dose benzodiazepines",
+      "use": "Short-term reduction of epileptiform activity",
+      "watch": "Response is often temporary",
+      "standing": "In use"
+    },
+    {
+      "text": "Anti-seizure medications such as valproate, ethosuximide, levetiracetam, sulthiame, and lamotrigine are frequently used, often in combination.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "For the chronic management of CSWS and particularly for seizure control standard antiepileptic drugs such as valproate, ethosuximide, levetiracetam, sulthiame, and lamotrigine are frequently used. Polytherapy is often needed."
+        }
+      ],
+      "name": "Anti-seizure medications (valproate, ethosuximide, levetiracetam, sulthiame, lamotrigine)",
+      "use": "Chronic management for seizure control",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Epilepsy surgery, including procedures like hemispherectomy or focal resection, can be a safe and effective treatment for carefully selected children, especially those with a unilateral structural cause. It can lead to seizure control and improvement in cognitive function.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Epilepsy surgery is a safe and effective treatment for carefully selected children with drug-resistant EE/DEE-SWAS. Patients who underwent epilepsy surgery had reduction of seizure burden, SWAS resolution and improvements in neurocognitive and behavioral function."
+        },
+        {
+          "src": "S9",
+          "quote": "Epilepsy surgery should be considered early in children with unilateral structural etiologies, where it can provide substantial neurodevelopmental benefit."
+        },
+        {
+          "src": "S2",
+          "quote": "Patients with CSWS should undergo epilepsy surgery only after a careful evaluation of potential benefits and risks in the individual patient."
+        }
+      ],
+      "name": "Epilepsy surgery",
+      "use": "For carefully selected children with drug-resistant condition, especially with a unilateral structural cause",
+      "watch": "Requires careful evaluation of benefits and risks for the individual patient",
+      "standing": "In use"
+    },
+    {
+      "text": "Transcutaneous vagus nerve stimulation is being studied as a treatment. A small study showed it could improve cognitive scores and lead to seizure cessation in some patients.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "A 12-week transcutaneous vagus nerve stimulation resulted in a significant increase in M/CIQ (Memory/Concentration Intelligence Quotient) and in seizure cessation in 57.14% of patients."
+        }
+      ],
+      "name": "Transcutaneous vagus nerve stimulation",
+      "use": "For drug-resistant cases",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can be passed down from a parent in a pattern called autosomal dominant. Knowing the exact genetic cause helps the patient and family get clear and detailed advice about genetics.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Not applicable."
+        },
+        {
+          "src": "S15",
+          "quote": "Molecular etiology enables the patient and family to receive thorough and accurate genetic counseling as well as a personalized medicine approach."
+        }
+      ],
+      "q": "Is the condition inherited?"
+    },
+    {
+      "text": "There is marked variability in how the condition presents, even between sibling pairs. This may impact genetic counseling.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "marked intrafamilial and interfamilial variability underscores the role of modifying genetic and network-level factors."
+        },
+        {
+          "src": "S8",
+          "quote": "Phenotypic variability was observed in our cases as well as sibling pairs in the literature, which may impact genetic counseling."
+        }
+      ],
+      "q": "What are the chances of a sibling being affected?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with this condition experience substantial impairment in their quality of life, particularly in physical and social domains. This underscores the need for a multidisciplinary approach to management that goes beyond just controlling seizures.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Children with D/EE-SWAS experience substantial impairment in health-related quality of life, particularly in physical and social domains. Neurodevelopmental status, functional participation, epilepsy severity, and behavioral difficulties are key determinants of HRQoL, underscoring the need for multidisciplinary management beyond seizure control."
+        }
+      ],
+      "title": "Quality of life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the most effective first-line treatment?",
+      "a": {
+        "text": "Corticosteroids are the most effective first-line treatment, showing superior cognitive outcomes compared to benzodiazepines.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "Therapeutically, corticosteroids currently represent the most effective first-line treatment, demonstrating superior cognitive outcomes compared with benzodiazepines"
+          }
+        ]
+      },
+      "b": {
+        "text": "There is no clear consensus on a preferred or superior treatment, and management is diverse, often involving a combination of anti-seizure medications, steroids, and other strategies.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Treatment of EE/DEE-SWAS due to genetic causes was diverse, including a combination of anti-seizure medications, steroids, and other clinical strategies, with no clear consensus on a preferred or superior treatment."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the likely cause of my child's condition, and has genetic testing been done?",
+        "What does the EEG pattern mean for my child's development?",
+        "What is the expected course of the condition, and what should we watch for?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the goals of the current treatment, and how will we know if it is working?",
+        "What are the potential side effects of the medications, and how will we manage them?",
+        "How often will we need to repeat the EEG to monitor the condition?"
+      ]
+    },
+    {
+      "when": "For long-term planning",
+      "qs": [
+        "What kind of support and therapies will my child need at school and at home?",
+        "What are the long-term outlooks for my child's cognitive and behavioural development?",
+        "What are the options for genetic counseling for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known whether treatment can modify the long-term neurocognitive outcome of the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The neurocognitive outcome is generally poor, and it is currently unknown whether treatment can modify it."
+        }
+      ]
+    },
+    {
+      "text": "The etiological role of the genetic factors described in this review is largely undefined.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The etiological role of these genetic factors in CSWS is largely undefined to date."
+        }
+      ]
+    },
+    {
+      "text": "It is unclear how aggressively interictal epileptiform activity should be treated in relation to neurocognitive regression.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "it is unknown how aggressively interictal epileptiform activity in relationship with neurocognitive regression should be treated."
+        }
+      ]
+    }
+  ]
+}

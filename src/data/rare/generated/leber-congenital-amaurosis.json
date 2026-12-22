@@ -1,0 +1,413 @@
+{
+  "orpha": "65",
+  "slug": "leber-congenital-amaurosis",
+  "name": "Leber congenital amaurosis",
+  "synonyms": [
+    "Amaurosis congenita of Leber"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:65",
+      "url": "https://www.orpha.net/en/disease/detail/65",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Daich 2022: Leber congenital amaurosis/early-onset severe retinal dystrophy: current management and clinical trials",
+      "url": "https://doi.org/10.1136/bjophthalmol-2020-318483",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Kumaran 2017: Leber congenital amaurosis/early-onset severe retinal dystrophy: clinical features, molecular genetics and therapeutic interventions",
+      "url": "https://doi.org/10.1136/bjophthalmol-2016-309975",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Chiu 2021: An Update on Gene Therapy for Inherited Retinal Dystrophy: Experience in Leber Congenital Amaurosis Clinical Trials",
+      "url": "https://doi.org/10.3390/ijms22094534",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Tsang 2018: Leber Congenital Amaurosis",
+      "url": "https://doi.org/10.1007/978-3-319-95046-4_26",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Leroy 2021: LEBER CONGENITAL AMAUROSIS DUE TO CEP290 MUTATIONS-SEVERE VISION IMPAIRMENT WITH A HIGH UNMET MEDICAL NEED: A Review",
+      "url": "https://doi.org/10.1097/iae.0000000000003133",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Kondkar 2019: Leber congenital amaurosis: Current genetic basis, scope for genetic testing and personalized medicine",
+      "url": "https://doi.org/10.1016/j.exer.2019.107834",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Russell 2022: Intravitreal antisense oligonucleotide sepofarsen in Leber congenital amaurosis type 10: a phase 1b/2 trial",
+      "url": "https://doi.org/10.1038/s41591-022-01755-w",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Yang 2024: Safety and efficacy of ATSN-101 in patients with Leber congenital amaurosis caused by biallelic mutations in GUCY2D: a phase 1/2, multicentre, open-label, unilateral dose escalation study",
+      "url": "https://doi.org/10.1016/s0140-6736(24)01447-8",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Weisschuh 2018: Molecular and clinical analysis of 27 German patients with Leber congenital amaurosis",
+      "url": "https://doi.org/10.1371/journal.pone.0205380",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Leber congenital amaurosis is a group of inherited eye conditions that cause severe vision loss from birth or early infancy. It is caused by changes in one of many genes that affect the light-sensing cells of the retina.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Leber congenital amaurosis (LCA) and early-onset severe retinal dystrophy (EOSRD) are both genetically and phenotypically heterogeneous, and characterised clinically by severe congenital/early infancy visual loss, nystagmus, amaurotic pupils and markedly reduced/absent full-field electroretinograms."
+      },
+      {
+        "src": "S6",
+        "quote": "Inherited retinal dystrophies (IRDs) are a group of rare eye diseases caused by gene mutations that result in the degradation of cone and rod photoreceptors or the retinal pigment epithelium."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Leber congenital amaurosis is the earliest and most severe form of inherited retinal dystrophy. It is genetically heterogeneous, with disease-causing variants identified in 25 genes to date, accounting for 70-80% of cases. The condition is usually inherited in an autosomal recessive fashion, though rare dominant cases have been reported.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "Leber congenital amaurosis (LCA) is the earliest and most severe form of all inherited retinal dystrophies (IRD) and the most frequent cause of inherited blindness in children."
+        },
+        {
+          "src": "S4",
+          "quote": "The vast genetic heterogeneity of inherited retinal disease has been established over the last 10 - 20 years, with disease-causing variants identified in 25 genes to date associated with LCA/EOSRD, accounting for 70-80% of cases, with thereby more genes yet to be identified."
+        },
+        {
+          "src": "S26",
+          "quote": "The disorder is usually inherited in an autosomal recessive fashion, although rare dominant cases have been reported."
+        }
+      ]
+    },
+    {
+      "text": "Clinical presentation typically includes severe visual loss from birth, wandering eye movements called nystagmus, and a poor response of the pupil to light. The back of the eye may look almost normal at first, with pigmentary changes developing later. The electroretinogram, a test of retinal function, is usually markedly reduced or absent.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Also known as congenital retinitis pigmentosa (RP), patients have wandering nystagmus, with reduced vision from birth. The fundus is almost normal to start with. Later, pigmentary disturbances develop."
+        },
+        {
+          "src": "S9",
+          "quote": "These are clinically characterized by nystagmus, amaurotic pupil response and markedly reduced or in most instances completely absent full-field electroretinogram."
+        }
+      ]
+    },
+    {
+      "text": "The clinical course varies by the specific gene involved. For example, people with changes in the GUCY2D gene tend to have a stable course, while those with RPE65 changes may show a period of limited improvement followed by progressive deterioration. Those with AIPL1, CRB1, CEP290, or NMNAT1 changes show gradual progression over several decades.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Patients with GUCY2D mutations have a stable clinical course; those with RPE65 mutations show a period of limited improvement followed by progressive deterioration; and those with AIPL1, CRB1, CEP290, and NMNAT1 mutations show gradual progression over several decades."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or at birth"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The vast genetic heterogeneity of inherited retinal disease has been established over the last 10 - 20 years, with disease-causing variants identified in 25 genes to date associated with LCA/EOSRD, accounting for 70-80% of cases, with thereby more genes yet to be identified."
+        }
+      ],
+      "value": "25 genes identified"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "The disorder is usually inherited in an autosomal recessive fashion, although rare dominant cases have been reported."
+        }
+      ],
+      "value": "Usually autosomal recessive"
+    },
+    {
+      "text": "Approved treatment",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Among these clinical trials, voretigene neparvovec-rzyl (Luxturna), an adeno-associated virus vector-based gene therapy drug, was approved by the FDA for treating patients with confirmed biallelic RPE65 mutation-associated Leber Congenital Amaurosis (LCA) in 2017."
+        }
+      ],
+      "value": "Voretigene neparvovec-rzyl (for RPE65)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in a gene that is important for the health of the retina is passed from parents to a child.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Inherited retinal dystrophies (IRDs) are a group of rare eye diseases caused by gene mutations that result in the degradation of cone and rod photoreceptors or the retinal pigment epithelium."
+        }
+      ]
+    },
+    {
+      "text": "This change affects the light-sensing cells (photoreceptors) or the supporting cells in the retina, causing them to not work properly or to break down.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Inherited retinal dystrophies (IRDs) are a group of rare eye diseases caused by gene mutations that result in the degradation of cone and rod photoreceptors or the retinal pigment epithelium."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterised by severe vision loss from birth or early infancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Leber congenital amaurosis (LCA) and early-onset severe retinal dystrophy (EOSRD) are both genetically and phenotypically heterogeneous, and characterised clinically by severe congenital/early infancy visual loss, nystagmus, amaurotic pupils and markedly reduced/absent full-field electroretinograms."
+        }
+      ]
+    },
+    {
+      "text": "Patients have wandering nystagmus, with reduced vision from birth.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Also known as congenital retinitis pigmentosa (RP), patients have wandering nystagmus, with reduced vision from birth."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "This condition usually shows up in the first few years of life. It most often starts before a child is 1 year old.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It usually presents in the first few years of life, most often before the age of 1 year."
+        }
+      ],
+      "age": "Birth to 1 year",
+      "title": "Early infancy"
+    },
+    {
+      "text": "In the first few years, the back of the eye (fundus) may look almost normal. Over time, pigmentary changes may develop.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The fundus is almost normal to start with. Later, pigmentary disturbances develop."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "The course of the condition varies by gene. Some forms, like GUCY2D, are stable, while others, like CEP290, show gradual progression over decades.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Patients with GUCY2D mutations have a stable clinical course; those with RPE65 mutations show a period of limited improvement followed by progressive deterioration; and those with AIPL1, CRB1, CEP290, and NMNAT1 mutations show gradual progression over several decades."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main feature is severe vision loss. This can include poor visual acuity, uncontrolled eye movements (nystagmus), and in some cases, a cloudy lens (cataract) or a cone-shaped cornea (keratoconus).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Severely reduced visual acuity: Very frequent (99-80%). Abnormality of retinal pigmentation: Very frequent (99-80%). Abnormality of the optic disc: Very frequent (99-80%). Abnormal electroretinogram: Frequent (79-30%). Cataract: Frequent (79-30%). Hypermetropia: Frequent (79-30%). Keratoconus: Frequent (79-30%). Photophobia: Frequent (79-30%). Nystagmus: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Vision and eye structure"
+    },
+    {
+      "text": "In some cases, the condition can be associated with other features, such as seizures, low muscle tone (hypotonia), or developmental delays.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Neurological features"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on clinical eye exams and tests of retinal function. The electroretinogram (ERG) is a key test; in this condition, the response is usually very low or absent.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "These are clinically characterized by nystagmus, amaurotic pupil response and markedly reduced or in most instances completely absent full-field electroretinogram."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing is important because it can change the initial clinical diagnosis.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "In line with previous studies, the genetic results led to a revision of the initial clinical diagnosis in a substantial proportion of cases, demonstrating the importance of genetic testing in IRD."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Leber congenital amaurosis can be mistaken for other early-onset and severe inherited retinal diseases. The phenotypic overlap and the difficulty of examining an infant's eye can make the clinical diagnosis challenging.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "The phenotypic overlap with other early-onset and severe IRDs as well as difficulties associated with the ophthalmic examination of infants can complicate the clinical diagnosis."
+        }
+      ],
+      "name": "Other inherited retinal diseases"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Voretigene neparvovec-rzyl (Luxturna) is a gene therapy approved for people with Leber congenital amaurosis caused by changes in both copies of the RPE65 gene.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Among these clinical trials, voretigene neparvovec-rzyl (Luxturna), an adeno-associated virus vector-based gene therapy drug, was approved by the FDA for treating patients with confirmed biallelic RPE65 mutation-associated Leber Congenital Amaurosis (LCA) in 2017."
+        }
+      ],
+      "name": "Voretigene neparvovec-rzyl (Luxturna)",
+      "use": "For LCA caused by RPE65 mutations",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Sepofarsen is a type of medicine called an RNA antisense oligonucleotide. It is being studied for people with LCA caused by a specific change in the CEP290 gene.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Sepofarsen is an RNA antisense oligonucleotide targeting the c.2991+1655A>G variant in the CEP290 gene to treat LCA10."
+        }
+      ],
+      "name": "Sepofarsen (QR-110)",
+      "use": "For LCA caused by a specific CEP290 mutation",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "ATSN-101 is a gene therapy being studied for people with LCA caused by changes in the GUCY2D gene. It is given as an injection under the retina.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "The aim of this study was to evaluate the safety and preliminary efficacy of ascending doses of ATSN-101, a subretinal AAV5 gene therapy for LCA1."
+        }
+      ],
+      "name": "ATSN-101",
+      "use": "For LCA caused by GUCY2D mutations",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Leber congenital amaurosis is usually inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "The disorder is usually inherited in an autosomal recessive fashion, although rare dominant cases have been reported."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Doctors usually spot this condition in early childhood. Most children with LCA10 have very poor eyesight in their first ten years. This can seriously affect how they live and grow.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Usually diagnosed in early childhood, most patients with LCA10 have severe visual impairment during their first decade of life, which significantly affects the quality of life and development."
+        }
+      ],
+      "title": "Development and support"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific gene change has been found, and what does that mean for my child's long-term vision?",
+        "What are the next steps for genetic testing for the rest of our family?",
+        "Can we be referred to a specialist team for low vision and developmental support?"
+      ]
+    },
+    {
+      "when": "Discussing treatment",
+      "qs": [
+        "Is my child eligible for any approved treatments or clinical trials based on their specific gene change?",
+        "What are the potential benefits and risks of the treatments being considered?",
+        "How will we know if a treatment is working, and how often will we need to have check-ups?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What kind of support is available for my child at school and as they grow older?",
+        "What should we watch for in terms of other health issues that can be associated with this condition?",
+        "How can we connect with other families or support groups who have experience with this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Currently, there are no approved treatments for LCA10, highlighting the considerable unmet medical need associated with this condition.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Currently, there are no approved treatments, highlighting the considerable unmet medical need associated with LCA10."
+        }
+      ]
+    },
+    {
+      "text": "The long-term durability of the effects of gene therapies is still being studied. It is not yet known how long the benefits will last over many years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "After more than 10 years since the first patient with LCA received gene therapy, we also discuss future challenges, such as the overlap between different techniques and the long-term durability of efficacy."
+        }
+      ]
+    }
+  ]
+}

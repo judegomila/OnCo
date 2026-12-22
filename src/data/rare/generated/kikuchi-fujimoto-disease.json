@@ -1,0 +1,664 @@
+{
+  "orpha": "50918",
+  "slug": "kikuchi-fujimoto-disease",
+  "name": "Kikuchi-Fujimoto disease",
+  "synonyms": [
+    "Histiocytic necrotizing lymphadenitis",
+    "Kikuchi disease"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:50918",
+      "url": "https://www.orpha.net/en/disease/detail/50918",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Deaver 2014: Pathogenesis, diagnosis, and management of Kikuchi-Fujimoto disease",
+      "url": "https://doi.org/10.1177/107327481402100407",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Yalcin 2011: Management of kikuchi-fujimoto disease using glucocorticoid: a case report",
+      "url": "https://doi.org/10.1155/2011/230840",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Iszlai 2022: Successful management of Kikuchi-Fujimoto disease caused by SARS-CoV-2",
+      "url": "https://doi.org/10.1556/650.2022.32559",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Motwani 2025: Diagnostic challenges and management of kikuchi-fujimoto disease: a rare case report",
+      "url": "https://doi.org/10.1097/ms9.0000000000002861",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Yang 2026: Diagnostic Challenges and Scientific Management of Suspected Recurrent Kikuchi-Fujimoto Disease: A Case Report",
+      "url": "https://doi.org/10.12659/ajcr.952658",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Crawshaw 2020: Intensive care management of a rare case of pyrexia of unknown origin (Kikuchi-Fujimoto disease)",
+      "url": "https://doi.org/10.1177/0310057x20937314",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Mahajan 2023: Kikuchi-Fujimoto disease: A comprehensive review",
+      "url": "https://doi.org/10.12998/wjcc.v11.i16.3664",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Pepe 2016: Kikuchi-Fujimoto disease: a clinicopathologic update",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28195263/",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Phupong 2006: Kikuchi disease during pregnancy",
+      "url": "https://doi.org/10.1007/s00404-006-0197-0",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Kikuchi-Fujimoto disease is a rare, self-limiting inflammation of the lymph nodes that causes fever and tender swelling. It is not cancer.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Kikuchi-Fujimoto disease (KFD) is a rare lymphohistiocytic disorder with an unknown etiopathogenesis."
+      },
+      {
+        "src": "S2",
+        "quote": "Patients with the disease typically present with rapidly evolving tender cervical lymphadenopathy, night sweats, fevers, and headache."
+      },
+      {
+        "src": "S3",
+        "quote": "Kikuchi-Fujimoto disease, also known as histiocytic necrotizing lymphadenitis, is a self-limiting, benign, and rare systemic lymphadenitis with unknown etiology."
+      },
+      {
+        "src": "S9",
+        "quote": "Kikuchi-Fujimoto disease, a rare form of necrotizing lymphadenitis, is an uncommon, benign, self-limiting disorder of obscure etiology."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Kikuchi-Fujimoto disease (KFD) is a rare, benign, self-limiting disorder of the lymph nodes, also known as histiocytic necrotizing lymphadenitis. It typically affects young adults, with a higher prevalence in women of Asian descent, though it has been reported in other ethnic groups and geographical areas. The exact cause remains unknown.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although KFD has been reported in other ethnic groups and geographical areas, it is more frequently diagnosed in young women of Asian descent."
+        },
+        {
+          "src": "S3",
+          "quote": "Kikuchi-Fujimoto disease, also known as histiocytic necrotizing lymphadenitis, is a self-limiting, benign, and rare systemic lymphadenitis with unknown etiology."
+        },
+        {
+          "src": "S9",
+          "quote": "Kikuchi-Fujimoto disease, a rare form of necrotizing lymphadenitis, is an uncommon, benign, self-limiting disorder of obscure etiology."
+        },
+        {
+          "src": "S9",
+          "quote": "It affects mostly young adults of both genders."
+        }
+      ]
+    },
+    {
+      "text": "The clinical presentation is often nonspecific, commonly featuring fever, tender cervical lymphadenopathy, night sweats, and headache. Because these symptoms overlap with more serious conditions like lymphoma, tuberculosis, and systemic lupus erythematosus (SLE), KFD is frequently misdiagnosed. In fact, it has been misdiagnosed as malignant lymphoma in up to one-third of cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with the disease typically present with rapidly evolving tender cervical lymphadenopathy, night sweats, fevers, and headache."
+        },
+        {
+          "src": "S2",
+          "quote": "This disease is misdiagnosed as malignant lymphoma in up to one-third of cases and is associated with the development of systemic lupus erythematosus (SLE)."
+        },
+        {
+          "src": "S6",
+          "quote": "The clinical manifestations are nonspecific, and consensus diagnostic criteria are currently unavailable; therefore, it is easily misdiagnosed as lymphoma, tuberculosis, or autoimmune diseases."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on histopathological examination of an excisional lymph node biopsy. Characteristic findings include apoptotic coagulation necrosis with karyorrhectic debris, proliferation of histiocytes, plasmacytoid dendritic cells, and CD8(+) T cells, and a notable absence of neutrophils. Modern hematopathology techniques, including immunohistochemistry, have helped reduce the rate of misdiagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis is based on histopathological examination. Excisional lymph node biopsy is essential for a correct diagnosis."
+        },
+        {
+          "src": "S2",
+          "quote": "Apoptotic coagulation necrosis with karyorrhectic debris and the proliferation of histiocytes, plasmacytoid dendritic cells, and CD8(+) T cells in the absence of neutrophils are characteristic cytomorphology features."
+        },
+        {
+          "src": "S2",
+          "quote": "The introduction of modern methods into hematopathology, including immunohistochemistry, flow cytometry, and molecular clonality studies, has decreased the probability of misdiagnosis."
+        }
+      ]
+    },
+    {
+      "text": "KFD usually gets better on its own. Symptoms often clear up within one to six months. There is no cure. If symptoms are bad, doctors may give short courses of steroids, nonsteroidal anti-inflammatory drugs, or hydroxychloroquine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The natural course of the disease is typically benign."
+        },
+        {
+          "src": "S3",
+          "quote": "Disease, which has no specific treatment, self-limits itself in 1 to 6 months clinically."
+        },
+        {
+          "src": "S2",
+          "quote": "Short courses of steroids, nonsteroidal anti-inflammatory drugs, or hydroxychloroquine can be administered to patients with more severe symptoms."
+        }
+      ]
+    },
+    {
+      "text": "Long-term follow-up is recommended for patients with KFD due to an increased risk of developing systemic lupus erythematosus (SLE). SLE may precede, coexist with, or develop after KFD. Recurrence of KFD is also possible, with rates varying across different age groups.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Until reliable prognostic markers are available, patients with KFD should have continued long-term follow-up care due to their increased risk of SLE."
+        },
+        {
+          "src": "S9",
+          "quote": "SLE may occasionally precede, sometimes be associated with KFD, or develop subsequently."
+        },
+        {
+          "src": "S6",
+          "quote": "Recurrence of Kikuchi-Fujimoto disease is not uncommon, with recurrence rates varying across different age groups, ranging from 3% to 42.4%."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cervical lymphadenopathy: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Neck swelling"
+    },
+    {
+      "text": "Typical resolution time",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Disease, which has no specific treatment, self-limits itself in 1 to 6 months clinically."
+        }
+      ],
+      "value": "1 to 6 months"
+    },
+    {
+      "text": "Misdiagnosis rate",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This disease is misdiagnosed as malignant lymphoma in up to one-third of cases"
+        }
+      ],
+      "value": "Up to one-third"
+    },
+    {
+      "text": "Recurrence rate",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Recurrence of Kikuchi-Fujimoto disease is not uncommon, with recurrence rates varying across different age groups, ranging from 3% to 42.4%."
+        }
+      ],
+      "value": "3% to 42.4%"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Difficulty breathing due to neck swelling",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "the critical care community should be aware of Kikuchi-Fujimoto disease as although it is usually benign, it can rarely lead to acute airway compromise."
+        },
+        {
+          "src": "S4",
+          "quote": "in this particular case, the lymphadenopathy after the SARS-CoV-2 infection caused a life-threatening situation."
+        }
+      ],
+      "sign": "Trouble breathing"
+    }
+  ],
+  "how": [
+    {
+      "text": "A trigger, possibly a virus or an autoimmune response, activates the immune system in the lymph nodes.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The clinicopathologic features of KFD favor a T-cell and histiocytes-mediated immune response to an infectious or a non-infectious trigger."
+        }
+      ]
+    },
+    {
+      "text": "This immune response causes inflammation and the death of cells (necrosis) in the lymph node tissue.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "primarily the activation of T lymphocytes and histiocytes occurs and the activated T cells enter the apoptotic cycle manifesting with areas of necrosis in lymph nodes"
+        }
+      ]
+    },
+    {
+      "text": "The lymph node swells and becomes tender, usually in the neck.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with the disease typically present with rapidly evolving tender cervical lymphadenopathy"
+        }
+      ]
+    },
+    {
+      "text": "People with KFD typically present with systemic symptoms like fever, night sweats, and headache.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with the disease typically present with rapidly evolving tender cervical lymphadenopathy, night sweats, fevers, and headache."
+        }
+      ]
+    },
+    {
+      "text": "The immune system eventually calms down, and the lymph node swelling and symptoms resolve on their own.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Disease, which has no specific treatment, self-limits itself in 1 to 6 months clinically."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "KFD can start at any age, from babyhood to adult life. It most often affects young adults.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood, Infancy."
+        },
+        {
+          "src": "S9",
+          "quote": "It affects mostly young adults of both genders."
+        }
+      ],
+      "age": "All ages, mostly young adults",
+      "title": "Typical age of onset"
+    },
+    {
+      "text": "In children, the presentation can be atypical, and boys are affected slightly more frequently than girls, which is the opposite of the pattern seen in adults.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The presentation may be atypical in children < 6 years old."
+        },
+        {
+          "src": "S9",
+          "quote": "Among children, boys were affected slightly more frequently than girls compared to patients in the older age group in other reports."
+        }
+      ],
+      "age": "Children",
+      "title": "Children"
+    },
+    {
+      "text": "Most people are under 30. In some reports, four times as many women as men are affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Most patients are under the age of 30, with a female-to-male ratio of 4 : 1."
+        }
+      ],
+      "age": "Under 30",
+      "title": "Under 30"
+    }
+  ],
+  "body": [
+    {
+      "text": "The lymph nodes, especially in the neck, are the primary site of inflammation, causing swelling.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cervical lymphadenopathy: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Lymph nodes",
+      "name": "Lymph nodes"
+    },
+    {
+      "text": "Skin rashes, including facial erythema, occur in about 30-40% of cases.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Cutaneous involvement occurs in about 30%-40% of cases as facial erythema and nonspecific erythematous papules, plaques, acneiform or morbilliform lesions of great histologic heterogeneity."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The whole body can be affected, causing symptoms like fever, night sweats, weight loss, and fatigue.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Low-grade fever: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fatigue: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Night sweats: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Weight loss: Frequent (79-30%)."
+        }
+      ],
+      "part": "Whole body",
+      "name": "Whole body"
+    },
+    {
+      "text": "The disease can affect other organs, including the heart (myocarditis), lungs (pleural effusion), and brain (meningitis).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Myocarditis: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pleural effusion: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Meningitis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Other organs",
+      "name": "Other organs"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Long-term follow-up is recommended to monitor for the development of systemic lupus erythematosus (SLE).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Until reliable prognostic markers are available, patients with KFD should have continued long-term follow-up care due to their increased risk of SLE."
+        }
+      ],
+      "organ": "Whole body",
+      "test": "Long-term follow-up",
+      "who": "All patients",
+      "start": "After diagnosis",
+      "repeat": "Long-term"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is confirmed by an excisional lymph node biopsy, where the entire lymph node is removed and examined under a microscope.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Excisional lymph node biopsy is essential for a correct diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Characteristic findings include areas of cell death (necrosis) with debris, a high number of histiocytes and CD8+ T cells, and a lack of neutrophils.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Apoptotic coagulation necrosis with karyorrhectic debris and the proliferation of histiocytes, plasmacytoid dendritic cells, and CD8(+) T cells in the absence of neutrophils are characteristic cytomorphology features."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests can help rule out other causes of swollen neck glands. They cannot prove KFD on their own.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "No specific laboratory investigations are recommended for the diagnosis of KFD but these are advocated to exclude other causes of (cervical) lymphadenopathy."
+        }
+      ]
+    },
+    {
+      "text": "KFD is often mistaken for lymphoma, tuberculosis, or autoimmune diseases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "it is easily misdiagnosed as lymphoma, tuberculosis, or autoimmune diseases."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Malignant lymphoma",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This disease is misdiagnosed as malignant lymphoma in up to one-third of cases"
+        },
+        {
+          "src": "S9",
+          "quote": "The absence of Reed-Sternberg cells, the presence of numerous histiocytes, and relatively low mitotic rates favor the diagnosis of KFD rather than lymphoma."
+        }
+      ],
+      "name": "Malignant lymphoma"
+    },
+    {
+      "text": "Systemic lupus erythematosus (SLE)",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The histology of the lymph node in KFD can be differentiated easily from most known infectious causes of fever and lymphadenopathy but its differentiation from lymphadenopathy in SLE may be particularly difficult."
+        },
+        {
+          "src": "S10",
+          "quote": "The histological absence of neutrophils, plasmacells, as well as hematoxylin bodies, is a feature which argues against the diagnosis of SLE."
+        }
+      ],
+      "name": "Systemic lupus erythematosus (SLE)"
+    },
+    {
+      "text": "Tuberculosis",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "it is easily misdiagnosed as lymphoma, tuberculosis, or autoimmune diseases."
+        }
+      ],
+      "name": "Tuberculosis"
+    },
+    {
+      "text": "Infectious mononucleosis",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "lupus lymphadenitis, cat-scratch disease, Sweet's syndrome, Still's disease, drug eruptions, infectious mononucleosis, and viral or tubercular lymphadenitis are other common differentials."
+        }
+      ],
+      "name": "Infectious mononucleosis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Nonsteroidal anti-inflammatory drugs (NSAIDs) are used to relieve pain and fever in mild cases.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Nonsteroidal anti-inflammatory drugs (NSAIDs) usually suffice to alleviate fever and lymph node tenderness in mild cases."
+        }
+      ],
+      "name": "Nonsteroidal anti-inflammatory drugs (NSAIDs)",
+      "use": "Pain and fever relief",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Doctors have used corticosteroids, which are steroid medicines, for serious cases. This includes patients with disease outside the lymph nodes, widespread severe disease, or a condition called hemophagocytic syndrome. These treatments have worked well.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Patients with prolonged fever, severe or symptoms lasting for more than 2 wk, and recurrent disease have been treated with immunomodulators, systemic corticosteroids (prednisolone 1-2 mg/kg body weight) alone or in combination, high-dose corticosteroids and intravenous immune globulin (IVIg) especially in patients presenting with extranodal or generalized severe disease or hemophagocytic syndrome with good therapeutic outcome."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Severe cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Excisional lymph node biopsy is both a diagnostic and potentially therapeutic procedure, as removing the affected node can help resolve symptoms.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Fever usually subsides after removal of the affected lymph node suggesting the possible therapeutic benefit of excisional biopsy by removal of the focus for the inflammatory process in addition to being diagnostic."
+        }
+      ],
+      "name": "Excisional lymph node biopsy",
+      "use": "Diagnosis and symptom relief",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "No clear pattern of inheritance has been found for KFD. Rare cases have been reported in twins and siblings.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "No genetic transmission or inheritance of a definite pattern has been identified despite being reported uncommonly to affect twins and even human leukocyte antigen (HLA)-identical non-twin siblings."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "Some studies have linked KFD to certain immune system genes, which are more frequent in Japan than in Europe and the United States.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "KFD and HLA class 2 alleles have been linked suggesting a possible positive relationship between DPA1*01 and DPB1*0202 alleles which are much more frequent in Japan than in Europe and the United States."
+        }
+      ],
+      "q": "Is there a genetic link?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "When Kikuchi disease occurs in a pregnant woman, there is neither any effect of disease on the pregnant woman nor the fetus."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Mental health",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Timely diagnosis can avoid unnecessary treatments and alleviate patient anxiety."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the recurrence rate?",
+      "a": {
+        "text": "Some sources report a low recurrence rate of 3-4%.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "The process is typically limited from one to six months, with recurrence reported in 3-4% of patients."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources report a much wider range of recurrence rates, from 3% to 42.4%.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "Recurrence of Kikuchi-Fujimoto disease is not uncommon, with recurrence rates varying across different age groups, ranging from 3% to 42.4%."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the chance this is a different condition, like lymphoma or lupus?",
+        "How will we know if the biopsy results are clear?",
+        "What tests do we need to rule out other causes?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What symptoms should we watch for that might mean the disease is getting worse?",
+        "How long will the treatment take to work?",
+        "Are there any side effects we should be aware of?"
+      ]
+    },
+    {
+      "when": "After recovery",
+      "qs": [
+        "How often will we need follow-up appointments?",
+        "What signs of lupus or other autoimmune diseases should we look for?",
+        "Is there a chance the disease could come back?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of KFD is not known. Infectious agents and autoimmune responses have been suggested. No specific trigger has been proven.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although KFD was described more than 40 years ago, the etiology of this disease remains unsolved."
+        },
+        {
+          "src": "S5",
+          "quote": "The etiology of KFD remains unclear, with proposed triggers including various infectious agents and autoimmune responses, but no specific pathogen has been definitively identified."
+        }
+      ]
+    },
+    {
+      "text": "The exact link between KFD and systemic lupus erythematosus is not fully understood. SLE may precede, coexist with, or develop after KFD.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The relationship between KFD and SLE remains complex and uncertain requiring long-term follow-up because of late evolution of KFD to SLE or other autoimmune diseases after several months to years."
+        },
+        {
+          "src": "S9",
+          "quote": "SLE may occasionally precede, sometimes be associated with KFD, or develop subsequently."
+        }
+      ]
+    },
+    {
+      "text": "There are no set treatment guidelines for KFD. Advice is mostly based on case reports, small groups of cases, and expert opinion.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Treatment guidelines for KFD have not been established and recommendations are mostly based on case reports, small case series, and the opinion of the experts."
+        }
+      ]
+    }
+  ]
+}

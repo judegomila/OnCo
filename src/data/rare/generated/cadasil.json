@@ -1,0 +1,469 @@
+{
+  "orpha": "136",
+  "slug": "cadasil",
+  "name": "CADASIL",
+  "synonyms": [
+    "Cerebral autosomal dominant arteriopathy-subcortical infarcts-leukoencephalopathy",
+    "Hereditary multi-infarct dementia"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:136",
+      "url": "https://www.orpha.net/en/disease/detail/136",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Meschia 2023: Management of Inherited CNS Small Vessel Diseases: The CADASIL Example: A Scientific Statement From the American Heart Association",
+      "url": "https://doi.org/10.1161/str.0000000000000444",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Bersano 2017: CADASIL: Treatment and Management Options",
+      "url": "https://doi.org/10.1007/s11940-017-0468-z",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "del 2009: CADASIL management or what to do when there is little one can do",
+      "url": "https://doi.org/10.1586/14737175.9.2.197",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Servito 2023: Management of Coronary Artery Disease in CADASIL Patients: Review of Current Literature",
+      "url": "https://doi.org/10.3390/medicina59030586",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Muiño 2017: Systematic Review of Cysteine-Sparing NOTCH3 Missense Mutations in Patients with Clinical Suspicion of CADASIL",
+      "url": "https://doi.org/10.3390/ijms18091964",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Mizuno 2020: Clinical and Genetic Aspects of CADASIL",
+      "url": "https://doi.org/10.3389/fnagi.2020.00091",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Yuan 2024: CADASIL: A NOTCH3-associated cerebral small vessel disease",
+      "url": "https://doi.org/10.1016/j.jare.2024.01.001",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Manini 2021: CADASIL from Bench to Bedside: Disease Models and Novel Therapeutic Approaches",
+      "url": "https://doi.org/10.1007/s12035-021-02282-4",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Wang 2018: CADASIL",
+      "url": "https://doi.org/10.1016/b978-0-444-64076-5.00047-8",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Locatelli 2020: Pathophysiological Mechanisms and Potential Therapeutic Targets in Cerebral Autosomal Dominant Arteriopathy With Subcortical Infarcts and Leukoencephalopathy (CADASIL)",
+      "url": "https://doi.org/10.3389/fphar.2020.00321",
+      "kind": "review"
+    },
+    "S20": {
+      "label": "Desmond 1999: The natural history of CADASIL: a pooled analysis of previously published cases",
+      "url": "https://doi.org/10.1161/01.str.30.6.1230",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Pfefferkorn 2001: Reduced cerebrovascular CO(2) reactivity in CADASIL: A transcranial Doppler sonography study",
+      "url": "https://doi.org/10.1161/01.str.32.1.17",
+      "kind": "study"
+    },
+    "S32": {
+      "label": "NCT07692399: Safety and Efficacy of Edaravone Dexborneol Sublingual Tablets for Blood-Brain Barrier Dysfunction in CADASIL",
+      "url": "https://clinicaltrials.gov/study/NCT07692399",
+      "kind": "trial"
+    },
+    "S33": {
+      "label": "NCT05755997: CERebrolysin In CADASIL",
+      "url": "https://clinicaltrials.gov/study/NCT05755997",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "CADASIL is a rare inherited condition that damages the small blood vessels in the brain. It can cause migraines, strokes, and memory problems that get worse over time.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Lacunar infarcts and vascular dementia are important phenotypic characteristics of cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy, the most common inherited cerebral small vessel disease."
+      },
+      {
+        "src": "S5",
+        "quote": "Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL) is a rare disease that leads to migraine, mood disorders, recurrent lacunar strokes and early vascular dementia."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "CADASIL is the most common inherited small vessel disease of the brain, caused by changes in the NOTCH3 gene. It is passed down in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Lacunar infarcts and vascular dementia are important phenotypic characteristics of cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy, the most common inherited cerebral small vessel disease."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: NOTCH3."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "The condition typically starts in early or middle adulthood. Migraine with aura is often the first symptom, followed by small strokes (lacunar infarcts) and mood changes. Over time, this can lead to a stepwise decline in thinking and memory, known as vascular dementia.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "CADASIL typically becomes evident in early or middle adulthood with migraine or an ischemic event, later manifests itself through recurrent subcortical ischemic strokes leading to a stepwise decline and dementia, and results in reduced survival."
+        },
+        {
+          "src": "S14",
+          "quote": "Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL), is a hereditary small-vessels angiopathy caused by mutations in the NOTCH 3 gene, located on chromosome 19, usually affecting middle-ages adults, whose clinical manifestations include migraine with aura, recurrent strokes, mood disorders, and cognitive impairment leading to dementia and disability."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually made using brain scans (MRI) and genetic testing. MRI often shows bright areas in the brain's white matter, especially in the temporal poles and external capsules. A skin biopsy can also show specific deposits around blood vessels, which helps confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "MRI imaging shows cerebral white matter (WM) hyperintensity, particularly in the external capsule and temporal pole."
+        },
+        {
+          "src": "S9",
+          "quote": "Mutations were considered potentially pathogenic if patients had: (a) typical clinical CADASIL syndrome; (b) diffuse white matter hyperintensities; (c) the 33 NOTCH3 exons analyzed; (d) mutations that were not polymorphisms; and (e) Granular osmiophilic material (GOM) deposits in the skin biopsy."
+        }
+      ]
+    },
+    {
+      "text": "Currently, there is no treatment that can stop or slow the disease down. Care focuses on managing symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Despite the progress achieved so far, no therapies able to limit the disease progression have been found and only empiric treatments can be employed to relieve the main disease symptoms."
+        },
+        {
+          "src": "S12",
+          "quote": "To date, no therapeutic option for CADASIL is available except for few symptomatic treatments."
+        }
+      ]
+    },
+    {
+      "text": "More evidence is building that people with CADASIL may be at higher risk of heart issues, like coronary artery disease. If this heart condition is serious, a group of specialists, including neurologists, cardiologists, and cardiac surgeons, must work together to give the right care.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "There is also cumulative evidence that CADASIL patients are more susceptible to ischemic heart disease."
+        },
+        {
+          "src": "S7",
+          "quote": "A multidisciplinary approach to therapy, with perspectives from neurologists, cardiologists, and cardiac surgeons, is needed to provide the appropriate treatment to the CADASIL patient with severe coronary artery disease."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common inherited cause",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Lacunar infarcts and vascular dementia are important phenotypic characteristics of cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy, the most common inherited cerebral small vessel disease."
+        }
+      ],
+      "value": "Inherited small vessel disease"
+    },
+    {
+      "text": "Common first symptom",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Migraine was also a common initial symptom, reported by 42 patients at a younger mean age of 28.3+/-11.7 years."
+        }
+      ],
+      "value": "Migraine"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: NOTCH3."
+        }
+      ],
+      "value": "NOTCH3 gene"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the NOTCH3 gene leads to structural abnormalities in the vascular smooth-muscle protein NOTCH3, which is hypothesized to trigger arterial degeneration.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "This molecular genetic signature of CADASIL has led to the hypothesis that structural abnormalities in the vascular smooth-muscle protein NOTCH3 trigger arterial degeneration, vascular protein accumulation, and cerebrovascular failure."
+        }
+      ]
+    },
+    {
+      "text": "The small blood vessels in the brain are affected by a diffuse angiopathy.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL) is the most common hereditary cerebral small vessel disease (CSVD), pathologically characterized by a non-atherosclerotic and non-amyloid diffuse angiopathy primarily involving small to medium-sized penetrating arteries and leptomeningeal arteries."
+        }
+      ]
+    },
+    {
+      "text": "Lower response to carbon dioxide hints that the brain's blood vessels may not react properly. This is likely linked to problems in the smooth muscle cells of those vessels.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "The reduced CO(2) reactivity suggests functional impairment of cerebral vasoreactivity probably related to vascular smooth muscle cell dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "CADASIL usually shows up in early or middle adulthood with migraines or an ischemic event. Later, repeated subcortical ischemic strokes can cause a stepwise decline and dementia. The condition also leads to reduced survival.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "CADASIL typically becomes evident in early or middle adulthood with migraine or an ischemic event, later manifests itself through recurrent subcortical ischemic strokes leading to a stepwise decline and dementia, and results in reduced survival."
+        }
+      ]
+    }
+  ],
+  "ages": [],
+  "body": [
+    {
+      "text": "The brain is the main area affected. Damage to the small blood vessels can cause strokes, memory loss, and changes in mood and behavior.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL), is a hereditary small-vessels angiopathy caused by mutations in the NOTCH 3 gene, located on chromosome 19, usually affecting middle-ages adults, whose clinical manifestations include migraine with aura, recurrent strokes, mood disorders, and cognitive impairment leading to dementia and disability."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The heart and blood vessels outside the brain can also be affected. People with CADASIL may have a higher risk of coronary artery disease, which affects the heart's blood supply.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "There is also cumulative evidence that CADASIL patients are more susceptible to ischemic heart disease."
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Heart and blood vessels"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "In CADASIL, the MRI shows bright areas in the white matter, particularly in the external capsule and temporal pole.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "MRI imaging shows cerebral white matter (WM) hyperintensity, particularly in the external capsule and temporal pole."
+        }
+      ]
+    },
+    {
+      "text": "Most changes in the NOTCH3 gene affect the number of cysteines in the protein.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Several hundred mutations in NOTCH3 have been described worldwide in CADASIL, and virtually all of these mutations alter the cysteine content of the extracellular NOTCH3 gene product."
+        }
+      ]
+    },
+    {
+      "text": "A skin biopsy can be used to look for granular osmiophilic material deposits, which is one of the criteria for considering a mutation potentially pathogenic.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Mutations were considered potentially pathogenic if patients had: (a) typical clinical CADASIL syndrome; (b) diffuse white matter hyperintensities; (c) the 33 NOTCH3 exons analyzed; (d) mutations that were not polymorphisms; and (e) Granular osmiophilic material (GOM) deposits in the skin biopsy."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "CADASIL can be mistaken for other inherited small vessel diseases, such as those caused by changes in the HtrA1 or cathepsin A genes. These conditions clinically mimic the original phenotype but are caused by different genes.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "However, since that time other genetic CSVDs have been described, including the HtrA serine peptidase 1 gene-associated CSVD and the cathepsin A gene-associated CSVD, that clinically mimic the original phenotype."
+        }
+      ],
+      "name": "Other inherited small vessel diseases"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "There is no medicine that can stop CADASIL from getting worse. Treatment focuses on managing the symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Despite the progress achieved so far, no therapies able to limit the disease progression have been found and only empiric treatments can be employed to relieve the main disease symptoms."
+        }
+      ],
+      "name": "Symptomatic treatment",
+      "use": "To manage symptoms",
+      "watch": "No treatment has been proven to slow the disease down",
+      "standing": "In use"
+    },
+    {
+      "text": "Researchers are testing new treatments in clinical trials, including medicines like Cerebrolysin and Edaravone Dexborneol. These are not yet available for general use.",
+      "evidence": [
+        {
+          "src": "S33",
+          "quote": "The objective of this trial is the global risk-benefit assessment of Cerebrolysin as compared to Placebo in patients with genetically proven CADASIL."
+        },
+        {
+          "src": "S32",
+          "quote": "This study is a single-center, prospective, single-arm, self-controlled clinical trial designed to assess the safety and efficacy of edaravone dexborneol sublingual tablets for blood-brain barrier (BBB) dysfunction in patients with CADASIL."
+        }
+      ],
+      "name": "Cerebrolysin and Edaravone Dexborneol",
+      "use": "To see if they can help with the condition",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "CADASIL is passed down in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "How is CADASIL passed down in families?"
+    },
+    {
+      "text": "CADASIL is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "What are the chances of my child inheriting CADASIL?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with CADASIL may need support with daily tasks as the condition progresses. This can include help with memory and mood.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL), is a hereditary small-vessels angiopathy caused by mutations in the NOTCH 3 gene, located on chromosome 19, usually affecting middle-ages adults, whose clinical manifestations include migraine with aura, recurrent strokes, mood disorders, and cognitive impairment leading to dementia and disability."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Mood changes, such as depression or anxiety, can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Depression: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anxiety: Occasional (29-5%)."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "A team of doctors is needed to provide the appropriate treatment for patients with severe coronary artery disease.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "A multidisciplinary approach to therapy, with perspectives from neurologists, cardiologists, and cardiac surgeons, is needed to provide the appropriate treatment to the CADASIL patient with severe coronary artery disease."
+        }
+      ],
+      "title": "Medical care"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is there a treatment that can slow CADASIL down?",
+      "a": {
+        "text": "Some sources say that no treatment has been found to limit the disease progression, and only symptom relief is available.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Despite the progress achieved so far, no therapies able to limit the disease progression have been found and only empiric treatments can be employed to relieve the main disease symptoms."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources suggest that new therapeutic approaches are being investigated and could change the way the disease is treated in the future.",
+        "evidence": [
+          {
+            "src": "S12",
+            "quote": "While waiting that further studies confirm the promising results obtained, the data reviewed suggest that our therapeutic approach to the disease could be transformed, generating new hope for the future."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What does my brain scan show, and what does it mean for my condition?",
+        "How likely is it that my family members have the gene change?",
+        "What kind of support is available for mood and memory problems?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How can I manage my migraines and mood changes?",
+        "What should I do if I have signs of a stroke?",
+        "How often should I have my blood pressure and blood sugar checked?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What kind of support will I need as the condition gets worse?",
+        "How can I prepare for changes in my memory and thinking?",
+        "What should I talk about with my family regarding the condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact role of the NOTCH3 gene in causing the damage to blood vessels is not fully understood.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Though NOTCH3-associated CSVD is now a well-recognized hereditary disorder and the number of studies investigating this disease is increasing, the role of NOTCH3 in the pathogenesis of CADASIL remains elusive."
+        }
+      ]
+    },
+    {
+      "text": "The rates of progression vary between individuals and are only partially explained by differences in pathogenic mutations.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Individuals with the disease show variability in the nature and onset of symptoms and rates of progression, which are only partially explained by differences in pathogenic mutations in the NOTCH3 gene."
+        }
+      ]
+    }
+  ]
+}

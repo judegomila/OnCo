@@ -1,0 +1,404 @@
+{
+  "orpha": "90120",
+  "slug": "hereditary-motor-and-sensory-neuropathy-type-6",
+  "name": "Hereditary motor and sensory neuropathy type 6",
+  "synonyms": [
+    "CMT6",
+    "Charcot-Marie-Tooth disease type 6",
+    "HMSN 6",
+    "HMSN VI",
+    "Hereditary motor and sensory neuropathy type VI",
+    "Peripheral neuropathy and optic atrophy"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:90120",
+      "url": "https://www.orpha.net/en/disease/detail/90120",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Uygur 2001: Orthotic management of the lower limb in children with hereditary motor sensory neuropathy (HMSN)",
+      "url": "https://doi.org/10.1080/03093640108726587",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Babu 2023: Hereditary motor and sensory neuropathy type VIA with optic nerve pallor in two sisters with pathologic myopia: a case series and review",
+      "url": "https://doi.org/10.1080/13816810.2022.2116651",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Lindeman 1995: Strength training in patients with myotonic dystrophy and hereditary motor and sensory neuropathy: a randomized clinical trial",
+      "url": "https://doi.org/10.1016/s0003-9993(95)80629-6",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Matjacić 2006: Effects of dynamic balance training during standing and stepping in patients with hereditary sensory motor neuropathy",
+      "url": "https://doi.org/10.1080/09638280600646169",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Prensky 1984: The steroid treatment of hereditary motor and sensory neuropathy",
+      "url": "https://doi.org/10.1055/s-2008-1052367",
+      "kind": "study"
+    },
+    "S9": {
+      "label": "Fujisaki 2018: The natural history of hereditary motor and sensory neuropathy with proximal dominant involvement (HMSN-P) in 97 Japanese patients",
+      "url": "https://doi.org/10.5582/irdr.2017.01084",
+      "kind": "study"
+    },
+    "S10": {
+      "label": "Jagersma 2013: Severe fatigue and reduced quality of life in children with hereditary motor and sensory neuropathy 1A",
+      "url": "https://doi.org/10.1177/0883073812447681",
+      "kind": "study"
+    },
+    "S11": {
+      "label": "Lajlar 2024: Differences in respiratory function, depressive symptoms and quality of life between patients with hereditary motor and sensory neuropathy and myotonic dystrophy undergoing maintenance rehabilitation",
+      "url": "https://doi.org/10.1097/mrr.0000000000000608",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Leonardis 1996: Correlations between clinical, electrophysiological and genetic findings in hereditary motor and sensory neuropathy type I (HMSN I)",
+      "url": "https://doi.org/10.1007/bf02346335",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Hereditary motor and sensory neuropathy type 6 is an inherited condition characterized by a motor sensory axonal neuropathy and optic atrophy. It causes muscle weakness, loss of sensation, and in some cases, vision problems.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Hereditary motor and sensory neuropathy type 6. ORPHA:90120. Also called: CMT6; Charcot-Marie-Tooth disease type 6; HMSN 6; HMSN VI; Hereditary motor and sensory neuropathy type VI; Peripheral neuropathy and optic atrophy."
+      },
+      {
+        "src": "S4",
+        "quote": "HMSN6A is a neurologic disorder characterized by a motor sensory axonal neuropathy and optic atrophy."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hereditary motor and sensory neuropathy type 6 (HMSN6) is a genetic condition characterized by a motor sensory axonal neuropathy and optic atrophy. It is associated with mutations in the MFN2 or SLC25A46 genes. The condition can be inherited in an autosomal dominant or autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: MFN2, SLC25A46."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        },
+        {
+          "src": "S4",
+          "quote": "HMSN6A is a neurologic disorder characterized by a motor sensory axonal neuropathy and optic atrophy."
+        }
+      ]
+    },
+    {
+      "text": "Management includes orthotic interventions for lower limbs and physical therapy. Strength training has been shown to increase strength and improve leg-related functional performance in patients with hereditary motor and sensory neuropathy. Dynamic balance training is a useful training modality.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The lower limbs of 55 paediatric patients, with the diagnosis of hereditary motor sensory neuropathy (HMSN) referred to the Orthotics and Biomechanics Department of Hacettepe University, were assessed for appropriate orthotic intervention."
+        },
+        {
+          "src": "S5",
+          "quote": "In the HMSN group, knee torques increased. Timed motor performance did not change, although the questionnaires showed an improvement on items related to upper-leg function."
+        },
+        {
+          "src": "S6",
+          "quote": "Dynamic balance training is useful training modality for patients with HSMN."
+        }
+      ]
+    },
+    {
+      "text": "Steroid treatment has not been shown to be effective and is associated with a high incidence of complications, including excessive weight gain, compression fractures, myopathy, and psychiatric disturbances. Therefore, further trials of adrenal-corticosteroids in patients with familial HMSN-I are not justified.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In neither group was there any evidence of a significant increase in nerve conduction times, a decrease in terminal latencies, an increase in strength or a decrease in sensory loss when evaluated by quantitative methods."
+        },
+        {
+          "src": "S7",
+          "quote": "These patients were subject to a high incidence of complications from steroids possibly because of root hypertrophy, relative inactivity, and high CSF proteins. These included excessive weight gain, a compression fracture of T-12; cord compression from enlarged nerve roots; myopathy; pseudotumor; and psychiatric disturbances."
+        },
+        {
+          "src": "S7",
+          "quote": "Considering the lack of benefit of steroids and the high incidence of complications due to the medication further trials of adrenal-corticosteroids in patients who definitely have familial HMSN-I do not seem to be justified."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: MFN2, SLC25A46."
+        }
+      ],
+      "value": "MFN2, SLC25A46"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal dominant, Autosomal recessive"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 / 1 000 000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "All ages"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is associated with the MFN2 and SLC25A46 genes. It is characterized by a motor sensory axonal neuropathy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: MFN2, SLC25A46."
+        },
+        {
+          "src": "S4",
+          "quote": "HMSN6A is a neurologic disorder characterized by a motor sensory axonal neuropathy and optic atrophy."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by a motor sensory axonal neuropathy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "HMSN6A is a neurologic disorder characterized by a motor sensory axonal neuropathy and optic atrophy."
+        }
+      ]
+    },
+    {
+      "text": "The condition can also affect the optic nerves, leading to optic atrophy and vision problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "HMSN6A is a neurologic disorder characterized by a motor sensory axonal neuropathy and optic atrophy."
+        }
+      ]
+    },
+    {
+      "text": "The lower limbs of children with hereditary motor sensory neuropathy may be assessed for appropriate orthotic intervention.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The lower limbs of 55 paediatric patients, with the diagnosis of hereditary motor sensory neuropathy (HMSN) referred to the Orthotics and Biomechanics Department of Hacettepe University, were assessed for appropriate orthotic intervention."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can present at any age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition is characterized by a motor sensory axonal neuropathy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "HMSN6A is a neurologic disorder characterized by a motor sensory axonal neuropathy and optic atrophy."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Peripheral nerves"
+    },
+    {
+      "text": "The optic nerves can be affected, leading to optic atrophy and vision problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "HMSN6A is a neurologic disorder characterized by a motor sensory axonal neuropathy and optic atrophy."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Optic nerves"
+    },
+    {
+      "text": "The lower limbs of children with hereditary motor sensory neuropathy may be assessed for appropriate orthotic intervention.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The lower limbs of 55 paediatric patients, with the diagnosis of hereditary motor sensory neuropathy (HMSN) referred to the Orthotics and Biomechanics Department of Hacettepe University, were assessed for appropriate orthotic intervention."
+        }
+      ],
+      "part": "Lower limbs",
+      "name": "Muscles and bones"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A study looked at how clinical signs, nerve test results, and genetic findings matched in people with hereditary motor and sensory neuropathy type I.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "We evaluated the correlation between clinical signs, electrophysiological data and molecular genetics findings in patients with HMSN I."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "In a randomised trial, strength training gave a moderate boost in strength and leg function for the hereditary motor and sensory neuropathy group.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In the HMSN group, knee torques increased. Timed motor performance did not change, although the questionnaires showed an improvement on items related to upper-leg function."
+        },
+        {
+          "src": "S5",
+          "quote": "In conclusion, the MyD group showed neither positive nor negative effects of the training protocol, whereas the training produced a moderate increase in strength and leg-related functional performance in the HMSN group."
+        }
+      ],
+      "name": "Strength training",
+      "use": "Improving strength and functional performance",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Dynamic balance training is a useful training modality.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Dynamic balance training is useful training modality for patients with HSMN."
+        }
+      ],
+      "name": "Dynamic balance training",
+      "use": "Useful training modality",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Steroid treatment has not been shown to be effective and is associated with a high incidence of complications.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In neither group was there any evidence of a significant increase in nerve conduction times, a decrease in terminal latencies, an increase in strength or a decrease in sensory loss when evaluated by quantitative methods."
+        },
+        {
+          "src": "S7",
+          "quote": "These patients were subject to a high incidence of complications from steroids possibly because of root hypertrophy, relative inactivity, and high CSF proteins. These included excessive weight gain, a compression fracture of T-12; cord compression from enlarged nerve roots; myopathy; pseudotumor; and psychiatric disturbances."
+        }
+      ],
+      "name": "Steroid treatment",
+      "use": "Treatment of hereditary motor and sensory neuropathy",
+      "watch": "High incidence of complications, including excessive weight gain, compression fractures, myopathy, and psychiatric disturbances",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can be inherited in an autosomal dominant or autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive."
+        }
+      ],
+      "q": "Inheritance pattern"
+    }
+  ],
+  "living": [
+    {
+      "text": "Many adults with hereditary motor and sensory neuropathy 1A say they have severe tiredness and a lower quality of life. In children, 24% have severe tiredness. This is higher than 14% in a Dutch school-based group.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Severe fatigue and low quality of life are reported by a majority of adult patients with hereditary motor and sensory neuropathy 1A."
+        },
+        {
+          "src": "S10",
+          "quote": "Prevalence of severe fatigue (based on a cut-off score of the Checklist Individual Strength) was 24%, in contrast to 14% in a Dutch school-based population (P < .05)."
+        }
+      ],
+      "title": "Fatigue and quality of life"
+    },
+    {
+      "text": "Both groups had many signs of depression. 24% of people with hereditary motor and sensory neuropathy had these signs. 44% of people with myotonic dystrophy had them.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Both groups exhibited a high level of depression symptoms (HMSN 24%, MD 44%; estimated adjusted odds-ratio MD vs. HMSN 1.9, 95% CI 0.8-4.5, P = 0.127)."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific genetic tests are needed to confirm the diagnosis?",
+        "How will the condition be monitored over time?",
+        "What are the potential complications to watch for?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What types of physical therapy are recommended for my child?",
+        "Are there any specific exercises that should be avoided?",
+        "How often should we see an orthotist for lower limb support?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of other family members being affected?",
+        "What genetic counseling options are available for us?",
+        "How can we support our child's emotional well-being?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The reasons for individual differences in the progression of the disease at advanced stages are unknown.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "At advanced stages, there are larger individual differences in the progression, but the reasons for these are unknown."
+        }
+      ]
+    }
+  ]
+}

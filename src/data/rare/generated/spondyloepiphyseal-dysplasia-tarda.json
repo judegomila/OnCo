@@ -1,0 +1,470 @@
+{
+  "orpha": "93284",
+  "slug": "spondyloepiphyseal-dysplasia-tarda",
+  "name": "Spondyloepiphyseal dysplasia tarda",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:93284",
+      "url": "https://www.orpha.net/en/disease/detail/93284",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Singh 2016: Ayurvedic management of spondyloepiphyseal dysplasia tarda, a rare hereditary disorder",
+      "url": "https://doi.org/10.1016/j.jaim.2016.10.002",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Chen 2022: Multiple disc herniation in spondyloepiphyseal dysplasia tarda: A rare case report and review of the literature",
+      "url": "https://doi.org/10.1186/s12891-022-06064-4",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Mumm 2000: A five-base pair deletion in the sedlin gene causes spondyloepiphyseal dysplasia tarda in a six-generation Arkansas kindred",
+      "url": "https://doi.org/10.1210/jcem.85.9.6840",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Spondyloepiphyseal dysplasia tarda is a hereditary skeletal disorder. It causes short trunk and short stature, and joint pain and swelling may begin around 3 to 6 years of age after normal growth at birth.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Spondyloepiphyseal dysplasia tarda (SEDT) is a rare, hereditary, X-linked skeletal disorder."
+      },
+      {
+        "src": "S1",
+        "quote": "Disproportionate short-trunk short stature: Very frequent (99-80%)."
+      },
+      {
+        "src": "S3",
+        "quote": "Growth is normal at birth, however joint pain and swelling may begin to occur around 3–6 years of age."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Spondyloepiphyseal dysplasia tarda (SEDT) is a rare hereditary skeletal disorder. It is characterised by short trunk and neck with disproportionately long arms, barrel-shaped chest, and early joint problems. The condition primarily affects the articular cartilage, leading to progressive joint stiffness and enlargement.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Spondyloepiphyseal dysplasia tarda (SEDT) is a rare genetic disease in which patient suffers from short stature, short trunk and neck with disproportionately long arms, coxa vara, skeletal features such as barrel shaped chest, kyphosis, scoliosis and early arthropathy."
+        },
+        {
+          "src": "S3",
+          "quote": "The disease primarily affects the articular cartilage and is characterized by progressive joint stiffness and enlargement."
+        }
+      ]
+    },
+    {
+      "text": "There are two genetic forms of SEDT. The X-linked form is caused by mutations in the TRAPPC2 gene. The autosomal recessive form, known as SEDT with progressive arthropathy (SEDT-PA), is caused by mutations in the WISP3 gene.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The cause of X-linked SEDT is the TRAPPC2 gene mutation."
+        },
+        {
+          "src": "S3",
+          "quote": "Autosomal recessive inheritance, also known as spondyloepiphyseal dysplasia tarda with progressive arthropathy (SEDT-PA), results from mutations in the WISP3 gene."
+        }
+      ]
+    },
+    {
+      "text": "Growth is normal at birth. Joint pain and swelling may begin around 3 to 6 years of age, starting in the finger and toe joints. This can progress to involve larger joints and the spine.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Growth is normal at birth, however joint pain and swelling may begin to occur around 3–6 years of age."
+        },
+        {
+          "src": "S3",
+          "quote": "SEDT begins in the interphalangeal joints with progressive development in large joints along with spinal cord involvement."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be misdiagnosed as juvenile idiopathic arthritis (JIA) in adolescence, leading to unnecessary treatment with anti-inflammatory or antirheumatic drugs. A correct diagnosis is usually made in the second decade of life, often by an orthopaedic doctor.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, the disease was misdiagnosed as juvenile idiopathic arthritis (JIA) in adolescence, and early patients were prescribed unnecessary anti-inflammatory and antirheumatic drugs."
+        },
+        {
+          "src": "S3",
+          "quote": "A diagnosis of SEDT is usually made only in the second decade, often by orthopedic physicians due to the painful symptoms, and neurological symptoms are thought to appear after the third decade."
+        }
+      ]
+    },
+    {
+      "text": "Treatment may include orthopaedic surgery for patients with progressive neurological and joint-mobility impairments. Surgery is palliative care and does not alter the progression of the disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The best treatment for SEDT is to identify patients with progressive neurological and joint-mobility impairments and perform appropriate surgical intervention."
+        },
+        {
+          "src": "S3",
+          "quote": "However, surgery, as palliative care, does not alter the progression of the disease."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Short trunk",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Disproportionate short-trunk short stature: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Early joint problems",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Premature osteoarthritis: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Barrel-shaped chest",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Barrel-shaped chest: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Normal birth size",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Growth is normal at birth, however joint pain and swelling may begin to occur around 3–6 years of age."
+        }
+      ],
+      "value": "Typical"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the TRAPPC2 gene causes the X-linked form, and a change in the WISP3 gene causes the autosomal recessive form.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The cause of X-linked SEDT is the TRAPPC2 gene mutation."
+        },
+        {
+          "src": "S3",
+          "quote": "Autosomal recessive inheritance, also known as spondyloepiphyseal dysplasia tarda with progressive arthropathy (SEDT-PA), results from mutations in the WISP3 gene."
+        }
+      ]
+    },
+    {
+      "text": "This leads to problems in the articular cartilage, the smooth tissue that covers the ends of bones in joints.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The disease primarily affects the articular cartilage and is characterized by progressive joint stiffness and enlargement."
+        }
+      ]
+    },
+    {
+      "text": "Joints often start in the fingers and toes, and can progress to involve larger joints.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "SEDT begins in the interphalangeal joints with progressive development in large joints along with spinal cord involvement."
+        }
+      ]
+    },
+    {
+      "text": "The condition can cause movement disorders, joint contractures, a curved spine, and nerve compression.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This causes serious consequences such as movement disorders, joint contractures, scoliosis, and nerve compression."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, height and weight are usually normal.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Growth is normal at birth, however joint pain and swelling may begin to occur around 3–6 years of age."
+        }
+      ],
+      "age": "Birth",
+      "title": "Normal growth"
+    },
+    {
+      "text": "Between 3 and 6 years, joint pain and swelling may start.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Growth is normal at birth, however joint pain and swelling may begin to occur around 3–6 years of age."
+        }
+      ],
+      "age": "3-6 years",
+      "title": "Joint symptoms begin"
+    },
+    {
+      "text": "The condition can be misdiagnosed as juvenile idiopathic arthritis (JIA) in adolescence.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, the disease was misdiagnosed as juvenile idiopathic arthritis (JIA) in adolescence, and early patients were prescribed unnecessary anti-inflammatory and antirheumatic drugs."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Misdiagnosis"
+    },
+    {
+      "text": "Neurological symptoms are thought to appear after the third decade of life.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A diagnosis of SEDT is usually made only in the second decade, often by orthopedic physicians due to the painful symptoms, and neurological symptoms are thought to appear after the third decade."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Neurological symptoms"
+    }
+  ],
+  "body": [
+    {
+      "text": "The bones at the ends of the spine (vertebrae) may be flattened. The spine can become curved (scoliosis), and nerve compression can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Platyspondyly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "This causes serious consequences such as movement disorders, joint contractures, scoliosis, and nerve compression."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spine"
+    },
+    {
+      "text": "Joints can become stiff and enlarged. Early wear of the joints (osteoarthritis) is a very frequent feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Premature osteoarthritis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "The disease primarily affects the articular cartilage and is characterized by progressive joint stiffness and enlargement."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "The chest may be barrel-shaped. The arms may have an increased arm span.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Barrel-shaped chest: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Increased arm span: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Chest and limbs",
+      "name": "Chest and limbs"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is based on the person's physical features, X-rays or other scans, and genetic testing. The condition can be misdiagnosed as juvenile idiopathic arthritis (JIA).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In conclusion, the diagnosis of SEDT is based on the clinical phenotype, imaging and genetic diagnosis."
+        },
+        {
+          "src": "S3",
+          "quote": "However, the disease was misdiagnosed as juvenile idiopathic arthritis (JIA) in adolescence, and early patients were prescribed unnecessary anti-inflammatory and antirheumatic drugs."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "SEDT can be mistaken for juvenile idiopathic arthritis (JIA). In one case, blood tests for inflammation were normal.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, the disease was misdiagnosed as juvenile idiopathic arthritis (JIA) in adolescence, and early patients were prescribed unnecessary anti-inflammatory and antirheumatic drugs."
+        },
+        {
+          "src": "S3",
+          "quote": "Laboratory examination, including routine blood tests and rheumatism-related indicators showed negative results."
+        }
+      ],
+      "name": "Juvenile idiopathic arthritis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to replace a joint with an artificial one. This can help with pain and functional activity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Joint replacement surgery is an inevitable final option."
+        },
+        {
+          "src": "S3",
+          "quote": "Feng et al. conducted a mid-term follow-up of 8 confirmed patients who received the artificial joint replacement, with good improvement in pain and functional activity."
+        }
+      ],
+      "name": "Joint replacement surgery",
+      "use": "Joint problems in SEDT",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to relieve pressure on the spinal cord, with internal fixation and fusion. This can help with fatigue and walking ability in the legs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Laminectomy, spinal canal decompression, internal fixation and fusion were performed."
+        },
+        {
+          "src": "S3",
+          "quote": "Clinical outcome was satisfactory at one-year follow-up. The lower-limb fatigue was relieved, the patient could walk independently, and his examination showed osseous fusion."
+        }
+      ],
+      "name": "Spinal decompression and fusion",
+      "use": "Nerve compression in the spine",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A method using an external frame to allow passive movement of major joints. This can help release soft tissue and delay the need for a joint replacement.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "For patients with joint contractures, Ilizarov external fixation apparatus allows passive movement of major joints to release soft tissue."
+        },
+        {
+          "src": "S3",
+          "quote": "As a way to delay artificial replacement surgery."
+        }
+      ],
+      "name": "Ilizarov external fixation",
+      "use": "Joint contractures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines to strengthen bones, such as bisphosphonates, may be recommended if a person has weak bones (osteoporosis).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Before discharge, we recommend long-term anti-osteoporosis therapy with bisphosphonates due to poor bone quality."
+        }
+      ],
+      "name": "Bisphosphonates",
+      "use": "Weak bones (osteoporosis)",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "SEDT can be inherited in two main ways: X-linked and autosomal recessive. Genetic testing can be used to check if other family members carry the change.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The other is SED tarda, which appears in childhood and is divided into X-linked and autosomal recessive depending on the genotype."
+        },
+        {
+          "src": "S4",
+          "quote": "Identification of a defect in sedlin in this SEDT kindred enables carrier detection and presymptomatic diagnosis and reveals an important role for this gene in postnatal endochondral bone formation."
+        }
+      ],
+      "q": "How is SEDT inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition does not affect how long a person lives, but it can affect their quality of life due to nerve problems and joint mobility issues.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although SEDT does not affect a patient’s life expectancy, the neurologic deficits and impairment of joint mobility significantly affect quality of life, and appropriate surgical intervention is effective."
+        }
+      ],
+      "title": "Movement and independence"
+    },
+    {
+      "text": "Nerve problems and joint mobility issues can make daily activities difficult. Appropriate surgical intervention can be effective.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although SEDT does not affect a patient’s life expectancy, the neurologic deficits and impairment of joint mobility significantly affect quality of life, and appropriate surgical intervention is effective."
+        }
+      ],
+      "title": "Daily life and support"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About the diagnosis",
+      "qs": [
+        "Which type of SEDT does my child have, and how do we know?",
+        "What tests are needed to confirm the diagnosis?",
+        "Could this be mistaken for another condition, and how can we be sure?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the options to manage pain and stiffness?",
+        "When might surgery be needed, and what would it involve?",
+        "How will we know if a treatment is working?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "How might this condition change as my child grows up?",
+        "What should we watch for that needs urgent attention?",
+        "How can we support my child's independence and quality of life?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact number of people with SEDT is not known, and many cases are not diagnosed. The long-term results of surgery are not fully understood, and there is no known treatment for some joint problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The exact incidence of SEDT in the population is unknown, and most cases remain undiagnosed, with an estimated incidence of only 1 in 1 million in the UK."
+        },
+        {
+          "src": "S3",
+          "quote": "There is still a lack of long-term follow-up observations for orthopedic surgery, and therapeutic interventions for the different joint deformities remain to be discovered."
+        }
+      ]
+    }
+  ]
+}

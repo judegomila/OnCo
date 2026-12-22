@@ -1,0 +1,584 @@
+{
+  "orpha": "728725",
+  "slug": "fetus-in-fetu",
+  "name": "Fetus in fetu",
+  "synonyms": [
+    "Foetus in foetu",
+    "Fetus-in-fetu",
+    "FIF",
+    "Cryptodidymus"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:728725",
+      "url": "https://www.orpha.net/en/disease/detail/728725",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Khadaroo 2000: Fetus-in-fetu presenting as cystic meconium peritonitis: diagnosis, pathology, and surgical management",
+      "url": "https://doi.org/10.1053/jpsu.2000.6037",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Yu 2018: Perinatal diagnosis and management of oropharyngeal fetus in fetu: A case report",
+      "url": "https://doi.org/10.1002/jcu.22528",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Sharma 2024: Infantile fetiform abdominal mass: Teratoma or fetus in fetu? A case report with insights into radiological diagnosis and surgical management",
+      "url": "https://doi.org/10.1016/j.radcr.2023.12.031",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Cantarero 2023: The First Case of Fetus in Fetu in Nicaragua: The Management Experience of the Pediatric Neurosurgery Team",
+      "url": "https://doi.org/10.7759/cureus.33835",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Sun 2022: Case Report: The Medical and Surgical Management of an Infant With Extreme Prematurity and Fetus-In-Fetu",
+      "url": "https://doi.org/10.3389/fsurg.2022.856837",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Palo 2024: Demystifying Fetus-in-fetu: A Systematic Review of Its Clinical and Pathological Attributes",
+      "url": "https://doi.org/10.4103/jiaps.jiaps_67_24",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Tiwari 2016: Fetus in Fetu: Two Cases and Literature Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27941185/",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Leszczynska-Wierzba 2026: Fetus-in-Fetu: A PRISMA-Informed Narrative Review With an Illustrative Prenatal Case",
+      "url": "https://doi.org/10.14740/jocmr6423",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Samady-Khanghah 2026: Intrathoracic fetus in fetu cases found in paediatric population: a systematic review",
+      "url": "https://doi.org/10.1186/s13019-026-04632-6",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Urueña-Prado 2026: Abdominal mass secondary to fetus-in-fetu in a neonate: case report and literature review",
+      "url": "https://doi.org/10.24875/bmhim.25000016",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Taher 2020: Fetus in Fetu: Lessons Learned from a Large Multicenter Cohort Study",
+      "url": "https://doi.org/10.1055/s-0039-1698765",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Fetus in fetu is a rare birth defect in which a malformed twin grows inside the body of its sibling. It usually appears as a mass in the abdomen and is treated by removing it in surgery.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Fetus-in-fetu (FIF) is a rare congenital anomaly in which a malformed parasitic twin develops within the body of a live fetus or child."
+      },
+      {
+        "src": "S4",
+        "quote": "The most common location of FIF is retroperitoneum (80%)."
+      },
+      {
+        "src": "S4",
+        "quote": "Surgical excision is the treatment of choice as FIF also carries a small risk of malignant degeneration due to the presence of immature elements."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Fetus in fetu is a rare birth defect. A malformed twin grows inside the body of a live baby or child. It is thought to come from a problem in identical twinning. Some researchers see it as a very organised type of teratoma. It is most often found in the retroperitoneum, the space behind the abdominal wall. Most cases show up in the first year of life.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Fetus-in-fetu (FIF) is a rare congenital anomaly in which a malformed parasitic twin develops within the body of a live fetus or child."
+        },
+        {
+          "src": "S4",
+          "quote": "Multiple theories have been postulated in the pathogenesis of FIF; the most widely accepted theories include aberration in the embryogenesis in monozygotic diamniotic twinning in which one of the fetus is enclosed within the host during the ventral folding of trilaminar embryonic disc ."
+        },
+        {
+          "src": "S4",
+          "quote": "Another accepted theory suggests that it belongs to the teratoma spectrum, with FIF being a highly organized form of teratoma."
+        },
+        {
+          "src": "S4",
+          "quote": "The most common location of FIF is retroperitoneum (80%)."
+        },
+        {
+          "src": "S9",
+          "quote": "The majority of single FIF cases presented within the 1 st year of life, with a slight male predominance."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on imaging and pathology. A key feature that separates fetus in fetu from a teratoma is the presence of a vertebral column. Contrast-enhanced CT is often the main test used to map the mass, its blood supply, and its relationship to nearby organs before surgery.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "According to Willis, an axial skeleton with a vertebral column is an important criterion for distinguishing between FIF and teratoma ."
+        },
+        {
+          "src": "S4",
+          "quote": "The main investigation of choice is contrast-enhanced CT, which is helpful in identifying the exact location, fetiform structures, vertebral organization, malignant transformation, vascular supply, and relations with adjacent structures and for deciding surgical planning."
+        }
+      ]
+    },
+    {
+      "text": "The treatment is to remove the mass by surgery. The mass is usually wrapped in a capsule, so it can often be pulled away from nearby organs. Removing it all is the best treatment and usually means a very good long-term quality of life. But if the mass is near the bile ducts, surgery has a higher chance of causing problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Surgical excision is the treatment of choice as FIF also carries a small risk of malignant degeneration due to the presence of immature elements."
+        },
+        {
+          "src": "S5",
+          "quote": "FIF is often enclosed in a thin fibrous capsule, covered with a single layer of epithelium or squamous epithelium. This feature of the FIF makes the tumor surrounding the tissues and organs clear, and it is easy to detach the tumor without damaging the surrounding organs and increasing complications."
+        },
+        {
+          "src": "S15",
+          "quote": "Complete excision of FIF is the treatment of choice and generally results in excellent long-term quality of life."
+        },
+        {
+          "src": "S15",
+          "quote": "Two cases in which the FIF was in direct topographic proximity to the biliary tree suffered severe intraoperative or lethal postoperative complications."
+        }
+      ]
+    },
+    {
+      "text": "After surgery, follow-up is recommended because of a small risk of recurrence or malignant change, especially if immature tissue is found. Monitoring may include imaging and blood tests for tumor markers such as alpha-fetoprotein. Standardized follow-up protocols have not yet been established due to the rarity of the condition.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Although malignant transformation is rare, incomplete resection and immature tissue components warrant long-term surveillance."
+        },
+        {
+          "src": "S5",
+          "quote": "The patient should be carefully monitored, and alpha-fetoprotein (AFP) or β-human chorionic gonadotropin (β-HCG) levels should be evaluated in combination with imaging to detect any early signs of malignancy."
+        },
+        {
+          "src": "S14",
+          "quote": "Owing to its rarity, standardized follow-up protocols have not been established."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Most common location",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most common location of FIF is retroperitoneum (80%)."
+        }
+      ],
+      "value": "Retroperitoneum (80%)"
+    },
+    {
+      "text": "Typical age of presentation",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The majority of single FIF cases presented within the 1 st year of life, with a slight male predominance."
+        }
+      ],
+      "value": "First year of life"
+    },
+    {
+      "text": "Treatment",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Surgical excision is the treatment of choice as FIF also carries a small risk of malignant degeneration due to the presence of immature elements."
+        }
+      ],
+      "value": "Surgical excision"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Severe breathing difficulty in a newborn with a large abdominal mass",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The authors describe a newborn who presented with massive abdominal distension and severe respiratory distress."
+        }
+      ],
+      "sign": "A newborn with a swollen belly and trouble breathing"
+    }
+  ],
+  "how": [
+    {
+      "text": "A single fertilized egg splits into two identical twins, but one twin becomes trapped inside the other during early development.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the most widely accepted theories include aberration in the embryogenesis in monozygotic diamniotic twinning in which one of the fetus is enclosed within the host during the ventral folding of trilaminar embryonic disc ."
+        }
+      ]
+    },
+    {
+      "text": "The trapped twin grows abnormally and receives its blood supply from the host twin.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This happens when a malformed parasite twin gets entrapped within the body of its host twin and receives blood supply from host."
+        }
+      ]
+    },
+    {
+      "text": "As the mass grows, it can press on nearby organs, causing symptoms such as abdominal swelling, vomiting, and trouble breathing.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "FIF is usually asymptomatic and produces symptoms when it is large enough to exert a mass effect."
+        },
+        {
+          "src": "S4",
+          "quote": "The common symptoms are abdominal distension, vomiting, hydronephrosis, jaundice, and respiratory distress."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis is confirmed by examining the mass's structure after it is removed at surgery.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The final diagnosis of FIF was confirmed on Laparotomy and postoperative specimens."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can be detected during pregnancy with ultrasound, which can identify an increased risk of airway obstruction.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "High-resolution ultrasonography with 3-dimensional rendering can identify increased risks of airway obstruction in utero."
+        }
+      ],
+      "age": "Prenatal",
+      "title": "Prenatal"
+    },
+    {
+      "text": "In one reported case, a newborn had a mass on its back, with a skull-like impression and three limbs.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "At birth, a mass is observed on its dorsum that impresses a skull, but without the presence of bones, with three limbs, two upper and one lower, with an outline located transversely on the pelvic girdle and the presence of two male genitalia with agenesis of the testicles and an accessory kidney."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Newborn"
+    },
+    {
+      "text": "Most cases present within the first year of life.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The majority of single FIF cases presented within the 1 st year of life, with a slight male predominance."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "In one reviewed case, the condition was diagnosed in adolescence.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Only one case was diagnosed in adolescence."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "The most common site is the retroperitoneum, behind the abdominal wall. The mass can cause symptoms such as abdominal swelling, vomiting, and trouble breathing.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most common location of FIF is retroperitoneum (80%)."
+        },
+        {
+          "src": "S4",
+          "quote": "The common symptoms are abdominal distension, vomiting, hydronephrosis, jaundice, and respiratory distress."
+        }
+      ],
+      "part": "Abdomen",
+      "name": "Abdomen"
+    },
+    {
+      "text": "Rarely, the mass can be found in the chest, causing breathing problems or recurrent infections.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "An infant suffering from respiratory distress or even recurrent infections, particularly with a mass revealed in its chest radiography, should raise a suspicion of FIF."
+        }
+      ],
+      "part": "Chest",
+      "name": "Chest"
+    },
+    {
+      "text": "The mass can be in the mouth or throat, which can increase the risk of airway obstruction.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We describe the perinatal diagnosis and management of a fetus with oropharyngeal and cervical fetus in fetu."
+        },
+        {
+          "src": "S3",
+          "quote": "High-resolution ultrasonography with 3-dimensional rendering can identify increased risks of airway obstruction in utero."
+        }
+      ],
+      "part": "Mouth and throat",
+      "name": "Mouth and throat"
+    },
+    {
+      "text": "In one reported case, the mass was associated with a spinal defect.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A preoperative diagnosis of FIF and spinal dysraphism was made by computed tomography (CT) and magnetic resonance imaging (MRI)."
+        }
+      ],
+      "part": "Spine and pelvis",
+      "name": "Spine and pelvis"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Monitoring with imaging and blood tests for tumor markers is recommended to detect any early signs of malignancy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The patient should be carefully monitored, and alpha-fetoprotein (AFP) or β-human chorionic gonadotropin (β-HCG) levels should be evaluated in combination with imaging to detect any early signs of malignancy."
+        }
+      ],
+      "organ": "Whole body",
+      "test": "Imaging and blood tests (AFP, β-HCG)",
+      "who": "",
+      "start": "",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Imaging: Contrast-enhanced CT is used to identify the mass and its features. A vertebral column is a key sign that points to fetus in fetu rather than a teratoma.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The main investigation of choice is contrast-enhanced CT, which is helpful in identifying the exact location, fetiform structures, vertebral organization, malignant transformation, vascular supply, and relations with adjacent structures and for deciding surgical planning."
+        },
+        {
+          "src": "S4",
+          "quote": "According to Willis, an axial skeleton with a vertebral column is an important criterion for distinguishing between FIF and teratoma ."
+        }
+      ]
+    },
+    {
+      "text": "Pathology: The final diagnosis is confirmed by examining the removed mass under a microscope. This is important because the diagnosis is not made until pathological analysis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Because this diagnosis is not made until pathological analysis, all parts of the mass should be removed to prevent malignant recurrence."
+        }
+      ]
+    },
+    {
+      "text": "What can be missed: Fetus in fetu is often overlooked in the differential diagnosis of a newborn abdominal mass and can be confused with a meconium pseudocyst.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "FIF often is overlooked in the differential diagnosis of a newborn abdominal mass and, as in this case, may be confused with meconuim pseudocyst."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "A teratoma is a type of germ cell tumor that can look very similar to fetus in fetu on imaging. The key difference is that a teratoma does not have a vertebral column, and it has a higher risk of becoming cancerous.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Abdominal teratoma, a type of germ cell tumor, can be a great imaging mimicker of FIF and vice-versa, as they both can present as a heterogeneous mass with calcifications and a fat component."
+        },
+        {
+          "src": "S4",
+          "quote": "According to Willis, an axial skeleton with a vertebral column is an important criterion for distinguishing between FIF and teratoma ."
+        },
+        {
+          "src": "S4",
+          "quote": "The differentiation between FIF and organized teratoma is crucial, as teratoma has more potential for malignant degeneration than FIF and needs close follow-up with sonography and AFP serology."
+        }
+      ],
+      "name": "Teratoma"
+    },
+    {
+      "text": "In a newborn, a meconium pseudocyst may be mistaken for fetus in fetu.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "FIF often is overlooked in the differential diagnosis of a newborn abdominal mass and, as in this case, may be confused with meconuim pseudocyst."
+        }
+      ],
+      "name": "Meconium pseudocyst"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgical removal of the mass is the main treatment. The goal is to minimize the chances of recurrence.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Surgical excision is the treatment of choice as FIF also carries a small risk of malignant degeneration due to the presence of immature elements."
+        },
+        {
+          "src": "S4",
+          "quote": "In order to minimize chances of recurrence and depending upon other clinical factors, appropriate treatment usually involves 1 of the following : • Surgical resection followed by careful monitoring for disease recurrence"
+        }
+      ],
+      "name": "Surgical excision",
+      "use": "To remove the fetus in fetu mass",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Where the mass is in the mouth or throat, a special procedure called ex utero intrapartum treatment (EXIT) may be planned.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Early identification allows a multidisciplinary team to be assembled for a scheduled ex utero intrapartum treatment procedure."
+        }
+      ],
+      "name": "Ex utero intrapartum treatment (EXIT)",
+      "use": "To manage oropharyngeal cases",
+      "watch": "Requires a multidisciplinary team.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Fetus in fetu is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "After successful surgery, most children recover well and have an excellent long-term quality of life.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Complete excision of FIF is the treatment of choice and generally results in excellent long-term quality of life."
+        }
+      ],
+      "title": "Recovery and quality of life"
+    },
+    {
+      "text": "Healthcare teams consider how the family perceives the host and inner twin to aid in post-operative planning.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "From a psychological perspective, it is important to consider how the family perceives the host twin and inner twin to aid in post-operative planning."
+        }
+      ],
+      "title": "Emotional support"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is fetus in fetu a separate organism or a type of teratoma?",
+      "a": {
+        "text": "Some researchers believe it is a malformed parasitic twin that became trapped inside its sibling.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "the most widely accepted theories include aberration in the embryogenesis in monozygotic diamniotic twinning in which one of the fetus is enclosed within the host during the ventral folding of trilaminar embryonic disc ."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other researchers think it is a highly organized form of teratoma, a type of tumor made from multiple tissue types.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Another accepted theory suggests that it belongs to the teratoma spectrum, with FIF being a highly organized form of teratoma."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis and rule out a teratoma?",
+        "Where exactly is the mass located, and which organs are near it?",
+        "What are the risks of surgery, and how will they be managed?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "Who will be on the surgical team, and what is their experience with this condition?",
+        "What will the surgery involve, and how long will it take?",
+        "What should we expect in the hospital after the operation?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "What follow-up tests are needed, and how often will they be done?",
+        "What signs should we watch for that might suggest a problem?",
+        "How can we get emotional support for our family during this time?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of fetus in fetu is not fully understood.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "its developmental mechanisms remain incompletely understood."
+        },
+        {
+          "src": "S11",
+          "quote": "The true etiology is unclear."
+        }
+      ]
+    },
+    {
+      "text": "Standardized follow-up protocols have not been established due to the rarity of the condition.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Owing to its rarity, standardized follow-up protocols have not been established."
+        }
+      ]
+    }
+  ]
+}

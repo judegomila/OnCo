@@ -1,0 +1,388 @@
+{
+  "orpha": "431341",
+  "slug": "patent-urachus",
+  "name": "Patent urachus",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:431341",
+      "url": "https://www.orpha.net/en/disease/detail/431341",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Cuda 2005: Nonoperative management of a patent urachus",
+      "url": "https://doi.org/10.1016/j.urology.2005.06.121",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Pust 2007: Laparoscopic management of patent urachus in an adult man",
+      "url": "https://doi.org/10.1159/000106336",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Trong 2015: Case Report: Pre- and postnatal management of an allantoic cyst with patent urachus and single umbilical artery",
+      "url": "https://doi.org/10.12688/f1000research.6546.1",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Kwon 2022: Prenatally Ruptured Patent Urachus: A Case Report and Review of Literature",
+      "url": "https://doi.org/10.3390/medicina58111621",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Yang 2025: [Pregnancy complicated by patent urachus: A case report]",
+      "url": "https://doi.org/10.19723/j.issn.1671-167x.2025.02.027",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Patent urachus is a birth defect where the tube between the bladder and belly button stays open. It usually causes urine to leak from the navel and can lead to infections.",
+    "evidence": [
+      {
+        "src": "S10",
+        "quote": "Patent urachus is a type of urachal anomaly in which the urachus does not tail off but remains connected to the bladder in the umbilicus."
+      },
+      {
+        "src": "S12",
+        "quote": "The main clinical manifestations were umbilical leak and infection, which were the main diagnostic basis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "A patent urachus is a type of urachal abnormality in which the urachus does not close off but stays connected to the bladder at the navel. It makes up 10% to 15% of all reported urachal abnormalities. The patent urachus forms a tube connection between the navel and the front upper wall of the bladder, which still communicates with the bladder after birth.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Patent urachus is a type of urachal anomaly in which the urachus does not tail off but remains connected to the bladder in the umbilicus."
+        },
+        {
+          "src": "S2",
+          "quote": "Patent urachus accounts for 10% to 15% of all reported urachal abnormalities in the literature."
+        },
+        {
+          "src": "S12",
+          "quote": "The patent urachus creates a tube connection between the umbilicus and the anterosuperior wall of the bladder, it was termed an median umbilical ligament at birth as usual, which still communicated with the bladder after birth."
+        }
+      ]
+    },
+    {
+      "text": "The prevalence of patent urachus is very low, with a reported prevalence at birth in the United States of 1-9 per 100,000. The point prevalence worldwide is unknown. The age of onset is typically neonatal.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, United States: 1-9 / 100 000. Point prevalence, Worldwide: Unknown."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "Clinical manifestations of patent urachus include abnormality of the umbilical cord, recurrent urinary tract infections, abdominal pain, and pelvic pain. Urachal cysts and cystoceles are also frequent findings. Recurrent gram-negative bacterial infections, congenital posterior urethral valve, and neonatal omphalitis are occasional findings.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Patent urachus: Very frequent (99-80%). Abnormality of the umbilical cord: Very frequent (99-80%). Recurrent urinary tract infections: Frequent (79-30%). Abdominal pain: Frequent (79-30%). Urachal cyst: Frequent (79-30%). Pelvic pain: Frequent (79-30%). Cystocele: Frequent (79-30%). Recurrent gram-negative bacterial infections: Occasional (29-5%). Congenital posterior urethral valve: Occasional (29-5%). Neonatal omphalitis: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis of patent urachus can be made prenatally using ultrasound, which can detect a cystic mass in the umbilical cord connected to the urinary bladder. Postnatally, diagnosis can be established by magnetic resonance imaging. The main clinical manifestations are umbilical leak and infection.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "A 26-year-old Vietnamese primigravida presented at 20 weeks of gestation for evaluation of a cystic mass in the umbilical cord, which was first discovered at week 13 of pregnancy by ultrasound scan. The cystic mass originated from the root of the umbilical cord, connected to the urinary bladder, and no intestinal contents were enclosed within."
+        },
+        {
+          "src": "S5",
+          "quote": "A diagnosis of persistent patent urachus was established by magnetic resonance imaging."
+        },
+        {
+          "src": "S12",
+          "quote": "The main clinical manifestations were umbilical leak and infection, which were the main diagnostic basis."
+        }
+      ]
+    },
+    {
+      "text": "Treatment for patent urachus has traditionally relied on immediate surgery. However, conservative therapy with bladder catheter drainage has been reported to result in spontaneous closure in one case. Laparoscopic surgery is a safe option for radical excision of urachal remnant tissue.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment in the past has relied on immediate surgery. Conservative therapy with bladder catheter drainage, resulting in spontaneous closure, has not been described. We report a case of patent urachus in a 6-day-old infant who presented with urine drainage from the umbilicus. Radiographic studies confirmed a patent urachus. One week of urethral catheterization resulted in spontaneous closure of the patent urachus."
+        },
+        {
+          "src": "S5",
+          "quote": "Radical excision of urachal remnants may safely be done by laparoscopic access."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth in the United States",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, United States: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 / 100 000"
+    },
+    {
+      "text": "Percentage of urachal abnormalities",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patent urachus accounts for 10% to 15% of all reported urachal abnormalities in the literature."
+        }
+      ],
+      "value": "10% to 15%"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        }
+      ],
+      "value": "Neonatal"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Not applicable"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Normally, the urachus closes and becomes the median umbilical ligament after birth.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The patent urachus creates a tube connection between the umbilicus and the anterosuperior wall of the bladder, it was termed an median umbilical ligament at birth as usual, which still communicated with the bladder after birth."
+        }
+      ]
+    },
+    {
+      "text": "In patent urachus, the urachus fails to close, remaining connected to the bladder.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Patent urachus is a type of urachal anomaly in which the urachus does not tail off but remains connected to the bladder in the umbilicus."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Patent urachus is typically diagnosed in the neonatal period, with urine drainage from the umbilicus being a common presenting sign.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        },
+        {
+          "src": "S2",
+          "quote": "We report a case of patent urachus in a 6-day-old infant who presented with urine drainage from the umbilicus."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Neonatal period"
+    },
+    {
+      "text": "In one baby, a cystic mass in the umbilical cord connected to the urinary bladder was found by ultrasound before birth.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "A 26-year-old Vietnamese primigravida presented at 20 weeks of gestation for evaluation of a cystic mass in the umbilical cord, which was first discovered at week 13 of pregnancy by ultrasound scan. The cystic mass originated from the root of the umbilical cord, connected to the urinary bladder, and no intestinal contents were enclosed within."
+        }
+      ],
+      "age": "Prenatal",
+      "title": "Prenatal period"
+    },
+    {
+      "text": "In one man, a patent urachus was found at age 35 with recurrent urinary discharge from the umbilicus.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A 35-year-old man presented with recurrent urinary discharge from the umbilicus."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Abdominal pain is a frequent finding in people with patent urachus.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abdominal pain: Frequent (79-30%)."
+        }
+      ],
+      "part": "Abdomen",
+      "name": "Abdomen"
+    },
+    {
+      "text": "Pelvic pain is a frequent finding in people with patent urachus.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pelvic pain: Frequent (79-30%)."
+        }
+      ],
+      "part": "Pelvis",
+      "name": "Pelvis"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "In one baby, ultrasound before birth found a cystic mass in the umbilical cord connected to the urinary bladder.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "A 26-year-old Vietnamese primigravida presented at 20 weeks of gestation for evaluation of a cystic mass in the umbilical cord, which was first discovered at week 13 of pregnancy by ultrasound scan. The cystic mass originated from the root of the umbilical cord, connected to the urinary bladder, and no intestinal contents were enclosed within."
+        }
+      ]
+    },
+    {
+      "text": "Postnatal diagnosis: Magnetic resonance imaging can establish the diagnosis of patent urachus. Ultrasound, CT and MRI were important auxiliary examination methods.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A diagnosis of persistent patent urachus was established by magnetic resonance imaging."
+        },
+        {
+          "src": "S12",
+          "quote": "Ultrasound, CT and MRI were important auxi-liary examination methods."
+        }
+      ]
+    },
+    {
+      "text": "Clinical manifestations: The main clinical manifestations are umbilical leak and infection, which are the main diagnostic basis.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The main clinical manifestations were umbilical leak and infection, which were the main diagnostic basis."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Treatment in the past has relied on immediate surgery. Surgical correction is recommended if the patent urachus persists.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment in the past has relied on immediate surgery."
+        },
+        {
+          "src": "S2",
+          "quote": "If the patent urachus still persists, one should proceed to surgical correction."
+        }
+      ],
+      "name": "Surgical correction",
+      "use": "Definitive treatment for persistent patent urachus",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Radical excision of urachal remnant tissue may safely be done by laparoscopic access.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Radical excision of urachal remnants may safely be done by laparoscopic access."
+        }
+      ],
+      "name": "Laparoscopic surgery",
+      "use": "Radical excision of urachal remnant tissue",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance: Not applicable.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is patent urachus inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Women with a patent urachus are advised to have the abnormal urachus removed before they become pregnant. If a patent urachus is found during pregnancy, the navel should be kept clean and dry to prevent infection. A patent urachus does not prevent a woman from giving birth vaginally.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "it is recommended to remove abnormal urachus before pregnancy for the women complica-ted with patent urachus. if the patent urachus was found during pregnancy, the umbilicus should be kept clean and dry to avoid infection. the pregnancy complicated with patient urachus is not contraindicated to vaginal delivery."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm the diagnosis of patent urachus?",
+        "Can patent urachus be detected prenatally?",
+        "What are the main clinical manifestations of patent urachus?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the treatment options for patent urachus?",
+        "Is conservative therapy with bladder catheter drainage an option for my child?",
+        "What are the risks and benefits of surgical correction?"
+      ]
+    },
+    {
+      "when": "Follow-up",
+      "qs": [
+        "How often will my child need follow-up appointments?",
+        "What signs should I watch for that might indicate a problem?",
+        "Is there a risk of recurrent urinary tract infections?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The mechanism of patent urachus rupture is unknown.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The mechanism of patent urachus rupture is unknown."
+        }
+      ]
+    },
+    {
+      "text": "The point prevalence worldwide is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

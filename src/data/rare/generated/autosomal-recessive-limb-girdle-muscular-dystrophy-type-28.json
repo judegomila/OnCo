@@ -1,0 +1,419 @@
+{
+  "orpha": "653725",
+  "slug": "autosomal-recessive-limb-girdle-muscular-dystrophy-type-28",
+  "name": "Autosomal recessive limb-girdle muscular dystrophy, type 28",
+  "synonyms": [
+    "LGMD, type 28",
+    "LGMDR28",
+    "Limb-girdle, type 28R"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:653725",
+      "url": "https://www.orpha.net/en/disease/detail/653725",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Allen 2007: Anaesthetic management of a woman with autosomal recessive limb-girdle muscular dystrophy for emergency caesarean section",
+      "url": "https://doi.org/10.1016/j.ijoa.2007.03.003",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Audhya 2022: Progression to Loss of Ambulation Among Patients with Autosomal Recessive Limb-girdle Muscular Dystrophy: A Systematic Review",
+      "url": "https://doi.org/10.3233/jnd-210771",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Lorenzoni 2023: Single-centre experience with autosomal recessive limb-girdle muscular dystrophy: case series and literature review",
+      "url": "https://doi.org/10.1055/s-0043-1772833",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Cheung 2023: Patterns of Clinical Progression Among Patients With Autosomal Recessive Limb-Girdle Muscular Dystrophy: A Systematic Review",
+      "url": "https://doi.org/10.1097/cnd.0000000000000461",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "This is a rare inherited muscle-wasting condition. It is called autosomal recessive limb-girdle muscular dystrophy, type 28. It is caused by changes in a gene called HMGCR. Symptoms can start in childhood, adolescence, or adulthood. It is very rare, affecting fewer than 1 in 1,000,000 people worldwide.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Autosomal recessive limb-girdle muscular dystrophy, type 28. ORPHA:653725. Also called: LGMD, type 28; LGMDR28; Limb-girdle, type 28R."
+      },
+      {
+        "src": "S1",
+        "quote": "Genes: HMGCR."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adolescent, Adult, Childhood."
+      },
+      {
+        "src": "S1",
+        "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Autosomal recessive limb-girdle muscular dystrophy, type 28 (LGMDR28) is a rare genetic condition caused by mutations in the HMGCR gene. It is inherited in an autosomal recessive pattern. The condition is extremely rare, with fewer than 1 in 1,000,000 cases reported worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Autosomal recessive limb-girdle muscular dystrophy, type 28. ORPHA:653725. Also called: LGMD, type 28; LGMDR28; Limb-girdle, type 28R."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: HMGCR."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "Limb-girdle muscular dystrophies (LGMDs) are a group of myopathies that lead to progressive muscle weakness, predominantly involving the shoulder and pelvic girdles. The condition is characterized by a loss of muscle fibers. The age of onset for LGMDR can range from childhood through adulthood, and the clinical course can vary from mild forms with relatively normal function to severe forms with rapid onset and progression.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Limb-girdle muscular dystrophy (LGMD), a group of myopathies with onset after two years of life that primarily affects skeletal muscle, leads to progressive muscle weakness, predominantly involving the shoulder and pelvic girdles, caused by a loss of muscle fibers; it has a heterogeneous genetic etiology, and more than 30 directly-related genes have been reported."
+        },
+        {
+          "src": "S3",
+          "quote": "Patients with LGMD, including LGMDR, primarily present with proximal skeletal muscle weakness, but the clinical course of different LGMDR subtypes appears highly variable and the age at disease onset can range from childhood through adulthood."
+        },
+        {
+          "src": "S3",
+          "quote": "Disease severity also varies from mild forms in which patients have relatively normal function, to severe forms with rapid onset and progression."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis of LGMD typically involves genetic testing to identify pathogenic variants in the related genes. In broader LGMD cohorts, targeted next-generation sequencing panels have been used to identify variants in various genes, with success rates varying by population. Muscle biopsy and immunohistochemistry can also be used to support diagnosis, particularly when genetic testing is inconclusive or to identify a second allele defect when only a single variant is found.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Therefore, the diagnosis of LGMD may be confirmed by muscle biopsy or genetic studies identifying pathogenic variants in the related genes."
+        },
+        {
+          "src": "S4",
+          "quote": "Screening using multigene targeted NGS panels has emerged as the first-line investigation in patients with LGMD-R, but the success rate in the final diagnosis varies greatly among populations."
+        },
+        {
+          "src": "S4",
+          "quote": "In this situation, other diagnostics tools (such as multiplex ligation-dependent probe amplification[MLPA] and muscle IF/IHC) could be helpful, especially to identify a second allele defect, when heterozygous variants were initially detected by NGS analysis and muscle biopsy has dystrophic changes."
+        }
+      ]
+    },
+    {
+      "text": "Currently, there are no specific treatments available for LGMD, although several ongoing clinical trials are exploring potential therapies. Management focuses on supportive care, including rehabilitation programs. Accurate diagnosis is important for providing genetic counselling and efficient use of medical resources. Some LGMD subtypes can be mistaken for inflammatory myopathies, such as polymyositis, leading to misdiagnosis and inappropriate treatment in some cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Besides a rehabilitation program, no treatments for LGMD are currently available, despite several ongoing clinical trials."
+        },
+        {
+          "src": "S4",
+          "quote": "However, accurate diagnosis of LGMD-R is important for patients and their families, to provide genetic counselling and efficient and cost-effective use of medical resources."
+        },
+        {
+          "src": "S4",
+          "quote": "Previously, 6 genetically-confirmed patients (26%) had been misdiagnosed and treated for polymyositis (1 with calpainopathy, 3 with dysferlinopathy, ‘ with dystroglycanopathy, and 1 with anoctaminopathy)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The gene responsible for this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: HMGCR."
+        }
+      ],
+      "value": "HMGCR"
+    },
+    {
+      "text": "How the condition is passed down in families.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "How many people are affected worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 / 1 000 000"
+    },
+    {
+      "text": "When symptoms can first appear.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "value": "Childhood, Adolescent, Adult"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two copies of a changed HMGCR gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: HMGCR."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The changes in the gene affect how muscle cells are maintained and repaired.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Limb girdle muscular dystrophy (LGMD) comprises a group of rare muscular dystrophies caused by mutations in genes encoding proteins involved with muscle maintenance, function, and repair."
+        }
+      ]
+    },
+    {
+      "text": "Muscle fibres gradually weaken and are lost over time.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Limb-girdle muscular dystrophy (LGMD), a group of myopathies with onset after two years of life that primarily affects skeletal muscle, leads to progressive muscle weakness, predominantly involving the shoulder and pelvic girdles, caused by a loss of muscle fibers; it has a heterogeneous genetic etiology, and more than 30 directly-related genes have been reported."
+        }
+      ]
+    },
+    {
+      "text": "In the early stages of limb-girdle muscular dystrophy (LGMD), a person may walk in an unusual way. They might find it hard to walk or run.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "At an early stage, patients may present with an abnormal walking gait, difficulties in walking, and/or difficulties in running."
+        }
+      ]
+    },
+    {
+      "text": "As the condition progresses, walking may become more difficult, and some people may need a wheelchair.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As the disease progresses, ambulatory function may deteriorate, patients may require walking assistance, and ultimately progress to loss of ambulation (LOA) and wheelchair dependence."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Symptoms can begin in childhood, adolescence, or adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "age": "Childhood, Adolescent, Adult",
+      "title": "Age of onset"
+    },
+    {
+      "text": "In broader LGMD groups, people with early childhood-onset disease (before age 10) tend to have faster progression to loss of walking than those with later onset.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This review illustrated that patients with early childhood-onset disease tend to have faster progression to LOA than those with late childhood- or adult-onset disease, particularly in LGMDR9."
+        },
+        {
+          "src": "S3",
+          "quote": "Pediatric-onset disease was characterized based on two categories: onset before age 10 (early childhood-onset) and onset from age 10 to 18 years (late childhood-onset)."
+        }
+      ],
+      "age": "Early childhood (before 10 years)",
+      "title": "Progression"
+    }
+  ],
+  "body": [
+    {
+      "text": "Muscles around the shoulders and hips (the limb girdles) are primarily affected, leading to progressive weakness.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Limb-girdle muscular dystrophy (LGMD), a group of myopathies with onset after two years of life that primarily affects skeletal muscle, leads to progressive muscle weakness, predominantly involving the shoulder and pelvic girdles, caused by a loss of muscle fibers; it has a heterogeneous genetic etiology, and more than 30 directly-related genes have been reported."
+        }
+      ],
+      "part": "Shoulder and pelvic girdle muscles",
+      "name": "Limb girdle muscles"
+    },
+    {
+      "text": "In some LGMD subtypes, the heart can be affected, leading to cardiac involvement.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cardiac and/or respiratory function was reported for 142 patients (34.0%; all with LOA). Among these, respiratory involvement was most frequent in LGMDR3-6 (74.1%; mean [SD] age 23.9 [11.0] years) and cardiac in LGMDR9 (73.3%; mean [SD] age 23.7 [17.7] years)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Cardiac involvement"
+    },
+    {
+      "text": "In some LGMD subtypes, the breathing muscles can be affected, leading to respiratory involvement.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Cardiac and/or respiratory function was reported for 142 patients (34.0%; all with LOA). Among these, respiratory involvement was most frequent in LGMDR3-6 (74.1%; mean [SD] age 23.9 [11.0] years) and cardiac in LGMDR9 (73.3%; mean [SD] age 23.7 [17.7] years)."
+        }
+      ],
+      "part": "Lungs and breathing muscles",
+      "name": "Respiratory involvement"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors can confirm a diagnosis of limb-girdle muscular dystrophy (LGMD). They may use a muscle biopsy or genetic tests. These tests look for harmful changes in the genes linked to the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Therefore, the diagnosis of LGMD may be confirmed by muscle biopsy or genetic studies identifying pathogenic variants in the related genes."
+        }
+      ]
+    },
+    {
+      "text": "Targeted next-generation sequencing panels are often used as a first-line test, though success rates vary.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Screening using multigene targeted NGS panels has emerged as the first-line investigation in patients with LGMD-R, but the success rate in the final diagnosis varies greatly among populations."
+        }
+      ]
+    },
+    {
+      "text": "Muscle biopsy with protein testing can help when genetic tests are unclear or only one gene change is found.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In this situation, other diagnostics tools (such as multiplex ligation-dependent probe amplification[MLPA] and muscle IF/IHC) could be helpful, especially to identify a second allele defect, when heterozygous variants were initially detected by NGS analysis and muscle biopsy has dystrophic changes."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be mistaken for inflammatory muscle diseases like polymyositis, which can delay the correct diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Previously, 6 genetically-confirmed patients (26%) had been misdiagnosed and treated for polymyositis (1 with calpainopathy, 3 with dysferlinopathy, ‘ with dystroglycanopathy, and 1 with anoctaminopathy)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Inflammatory myopathies, such as polymyositis, can look similar and may be diagnosed first.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Previously, 6 genetically-confirmed patients (26%) had been misdiagnosed and treated for polymyositis (1 with calpainopathy, 3 with dysferlinopathy, ‘ with dystroglycanopathy, and 1 with anoctaminopathy)."
+        }
+      ],
+      "name": "Polymyositis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Rehabilitation programs are currently available for LGMD.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Besides a rehabilitation program, no treatments for LGMD are currently available, despite several ongoing clinical trials."
+        }
+      ],
+      "name": "Rehabilitation program",
+      "use": "Rehabilitation",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In one reported case, a person with LGMD and severe breathing difficulty had a caesarean section under anaesthesia, with an uncomplicated course.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We report the successful management of a 28-year-old parturient with an autosomal recessive limb-girdle muscular dystrophy with severe restrictive lung disease, who required non-invasive positive pressure ventilation in the third trimester of her pregnancy. At 37 weeks' gestation she had combined spinal-epidural anaesthesia for emergency caesarean section and had an uncomplicated intra- and postoperative course."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What tests can confirm the diagnosis of LGMDR28?",
+        "If genetic testing is unclear, what other tests might help?",
+        "Could this condition have been mistaken for another muscle disease?"
+      ]
+    },
+    {
+      "when": "About day-to-day care",
+      "qs": [
+        "What kind of rehabilitation or physiotherapy would be helpful?",
+        "How often should we check on breathing and heart health?",
+        "What signs should we watch for that mean the condition is getting worse?"
+      ]
+    },
+    {
+      "when": "About family planning",
+      "qs": [
+        "What are the chances of passing this condition to future children?",
+        "What genetic counselling options are available for our family?",
+        "Should other family members be tested for the gene change?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is little information on how limb-girdle muscular dystrophy R (LGMDR) develops over time. We lack studies that follow large groups of patients for many years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Data on the natural history of LGMDR are few and studies describing larger clinical cohorts followed over long periods of time are lacking."
+        }
+      ]
+    }
+  ]
+}

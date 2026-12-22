@@ -1,0 +1,565 @@
+{
+  "orpha": "974",
+  "slug": "adams-oliver-syndrome",
+  "name": "Adams-Oliver syndrome",
+  "synonyms": [
+    "AOS",
+    "Aplasia cutis congenita with distal limb anomalies",
+    "Aplasia cutis congenita with terminal transverse limb defects",
+    "Congenital scalp defects with distal limb anomalies",
+    "Congenital scalp defects with distal limb reduction anomalies"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:974",
+      "url": "https://www.orpha.net/en/disease/detail/974",
+      "kind": "orphanet"
+    },
+    "S4": {
+      "label": "Yang 2025: Cutaneous Features of Adams-Oliver Syndrome: Diagnosis, Differentiation, and Management",
+      "url": "https://doi.org/10.1111/pde.16042",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Badiu 2025: Adams-Oliver Syndrome: A Comprehensive Literature Review of Clinical, Nutritional, Genetic, and Molecular Aspects with Nursing Care Considerations",
+      "url": "https://doi.org/10.3390/ijms27010173",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Meester 2018: Elucidating the genetic architecture of Adams-Oliver syndrome in a large European cohort",
+      "url": "https://doi.org/10.1002/humu.23567",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Adams-Oliver syndrome is a rare genetic condition present at birth. It causes missing patches of skin, usually on the scalp, and short or missing fingers and toes. It can also affect the heart, brain, and eyes.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Adams-Oliver syndrome (AOS) is a rare genetic disorder primarily characterized by aplasia cutis congenita (ACC) and terminal transverse limb defects."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Antenatal, Neonatal."
+      },
+      {
+        "src": "S4",
+        "quote": "In AOS, ACC most commonly affects the vertex of the scalp but has also been reported over the parietooccipital, frontotemporal, midline, and fontanelle regions."
+      },
+      {
+        "src": "S4",
+        "quote": "Congenital heart defects occur in ~20% of individuals with AOS."
+      },
+      {
+        "src": "S4",
+        "quote": "Brain abnormalities affect 35% of probands, with structural CNS defects in 40% of those with brain involvement, and intellectual deficits in 15%."
+      },
+      {
+        "src": "S4",
+        "quote": "Ocular features include retinal detachment, cataracts, glaucoma, and vascular abnormalities."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Adams-Oliver syndrome is a rare condition caused by changes in genes. It usually means a baby is born with missing skin, often on the scalp, and missing parts of the fingers or toes. It can also affect the heart, brain, eyes, and liver. We do not know the exact cause, but it is thought to be linked to gene changes that disturb how blood vessels and body parts form during early pregnancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Adams-Oliver syndrome (AOS) is a rare genetic disorder primarily characterized by aplasia cutis congenita (ACC) and terminal transverse limb defects."
+        },
+        {
+          "src": "S4",
+          "quote": "The exact pathogenesis of AOS is unknown, but likely involves genetic variants that disrupt embryonic vascular development and morphogenesis."
+        },
+        {
+          "src": "S4",
+          "quote": "In AOS, ACC most commonly affects the vertex of the scalp but has also been reported over the parietooccipital, frontotemporal, midline, and fontanelle regions."
+        },
+        {
+          "src": "S4",
+          "quote": "The most prevalent extracutaneous finding is transverse limb defects involving the distal extremities (Figure )."
+        },
+        {
+          "src": "S4",
+          "quote": "Congenital heart defects occur in ~20% of individuals with AOS."
+        },
+        {
+          "src": "S4",
+          "quote": "Brain abnormalities affect 35% of probands, with structural CNS defects in 40% of those with brain involvement, and intellectual deficits in 15%."
+        },
+        {
+          "src": "S4",
+          "quote": "Ocular features include retinal detachment, cataracts, glaucoma, and vascular abnormalities."
+        },
+        {
+          "src": "S4",
+          "quote": "GI abnormalities affect 4% and include duodenal stenosis, esophageal atresia, tracheoesophageal fistulas, malrotation, obstruction, and hepatoportal disease."
+        }
+      ]
+    },
+    {
+      "text": "Six genes are associated with the condition: ARHGAP31, DOCK6, EOGT, RBPJ, NOTCH1, and DLL4. Autosomal dominant inheritance is most common, linked to heterozygous variants in ARHGAP31, RBPJ, NOTCH1, and DLL4. Autosomal recessive forms result from biallelic variants in DOCK6 or EOGT and are associated with more severe clinical manifestations, including neurological abnormalities and ocular anomalies.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Autosomal dominant and sporadic cases of Adams‐Oliver syndrome have been associated with heterozygous pathogenic variants in the genes ARHGAP31, RBPJ, NOTCH1 , and DLL4 ."
+        },
+        {
+          "src": "S4",
+          "quote": "Conversely, autosomal recessive forms of the condition can result from biallelic pathogenic variants in DOCK6 or EOGT."
+        },
+        {
+          "src": "S4",
+          "quote": "These recessive pathogenic variants seem to correlate with more severe clinical manifestations, including the presence of neurological abnormalities, intrauterine growth restriction, and ocular anomalies."
+        },
+        {
+          "src": "S4",
+          "quote": "However, autosomal dominant inheritance appears to be the most common pattern observed in families with this syndrome."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is primarily clinical, based on cutaneous and limb abnormalities. Genetic testing provides a molecular diagnosis in approximately one-third of instances. Imaging, including echocardiography, brain MRI or CT, and skeletal X-rays, is used to identify systemic involvement. A multidisciplinary approach is crucial for optimal care.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnosis of AOS is primarily clinical, based on cutaneous and limb abnormalities."
+        },
+        {
+          "src": "S4",
+          "quote": "Genetic analysis is especially useful in familial cases of AOS, providing a molecular diagnosis in approximately 1/3 of instances."
+        },
+        {
+          "src": "S4",
+          "quote": "Imaging supports diagnosis and should be guided by clinical features."
+        },
+        {
+          "src": "S4",
+          "quote": "MRI can help detect neuronal migration disorders, cortical dysplasia, and hydrocephalus, while CT can assess bone defects, calcifications, and cranial abnormalities."
+        },
+        {
+          "src": "S4",
+          "quote": "Echocardiography should be performed to screen for congenital heart defects, such as ASD, VSD, PDA, or pulmonary hypertension."
+        },
+        {
+          "src": "S4",
+          "quote": "Radiographs remain important for detecting skeletal anomalies, commonly showing absent or shortened phalanges or metacarpals."
+        },
+        {
+          "src": "S4",
+          "quote": "No universal management guidelines exist for AOS. However, a multidisciplinary approach involving consultation with various medical specialties is crucial for the optimal care of these patients."
+        }
+      ]
+    },
+    {
+      "text": "Management focuses on treating individual features. Small scalp defects are typically managed conservatively with wound care, while larger or complicated defects may require surgery. There is no curative treatment for the syndrome itself. Survival can be compromised by associated complications such as hydrocephalus and cardiopathies.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Conservative care is typically effective for smaller scalp defects, especially those without complications like brain herniation or CSF leakage."
+        },
+        {
+          "src": "S4",
+          "quote": "Larger scalp lesions (> 6 cm) or complicated cases may require surgery to prevent hemorrhage or infection."
+        },
+        {
+          "src": "S4",
+          "quote": "Although no curative treatment exists for AOS, the focus is on managing individual features through a multidisciplinary approach."
+        },
+        {
+          "src": "S4",
+          "quote": "This is particularly important as survival can be compromised by associated complications such as hydrocephalus, cardiopathies, and hydronephrosis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "AOS is a rare genetic disorder, with an estimated prevalence of 1 in 225,000 live births."
+        }
+      ],
+      "value": "1 in 225,000"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "In total, we identified 63 (likely) pathogenic mutations, comprising 56 distinct and 22 novel mutations, providing a molecular diagnosis in 30% of patients."
+        }
+      ],
+      "value": "30%"
+    },
+    {
+      "text": "Heart defects",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Congenital heart defects occur in ~20% of individuals with AOS."
+        }
+      ],
+      "value": "~20%"
+    },
+    {
+      "text": "Brain abnormalities",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Brain abnormalities affect 35% of probands, with structural CNS defects in 40% of those with brain involvement, and intellectual deficits in 15%."
+        }
+      ],
+      "value": "35%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Genetic variants disrupt the Notch signaling pathway critical for embryonic vascular development.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The predominant hypothesis is that AOS arises from early embryonic vascular disruption, often linked to pathogenic variants in genes involved in the Notch signaling pathway, which impair transcriptional regulation essential for normal vascular development and angiogenesis."
+        }
+      ]
+    },
+    {
+      "text": "Impaired circulation in embryonic watershed areas results in localized tissue ischemia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This theory proposes that impaired circulation in embryonic watershed areas results in localized tissue ischemia, culminating in cutaneous and cranial defects."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, the condition is present with missing patches of skin, usually on the scalp, and limb defects.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinical signs are present at birth, with the classic presentation of ACC and limb defects."
+        },
+        {
+          "src": "S4",
+          "quote": "In AOS, ACC most commonly affects the vertex of the scalp but has also been reported over the parietooccipital, frontotemporal, midline, and fontanelle regions."
+        }
+      ],
+      "age": "Birth",
+      "title": "Newborn"
+    },
+    {
+      "text": "In infancy, small scalp defects may heal on their own, while larger ones may need surgery. Heart and brain checks are recommended regularly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Conservative care is typically effective for smaller scalp defects, especially those without complications like brain herniation or CSF leakage."
+        },
+        {
+          "src": "S4",
+          "quote": "Larger scalp lesions (> 6 cm) or complicated cases may require surgery to prevent hemorrhage or infection."
+        },
+        {
+          "src": "S4",
+          "quote": "The only published recommendations, now retired, advise monitoring for systemic issues, including echocardiography every year until age three, ophthalmologic exams through age three, and ongoing neurologic assessment."
+        }
+      ],
+      "age": "Infancy (up to 3 years)",
+      "title": "Early childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Short or missing fingers and toes (terminal transverse limb defects). Webbing of fingers or toes (syndactyly) can also occur.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most prevalent extracutaneous finding is transverse limb defects involving the distal extremities (Figure )."
+        },
+        {
+          "src": "S4",
+          "quote": "Brachydactyly and syndactyly of toes 2 and 3 are most frequently reported, though polydactyly and oligodactyly also occur"
+        }
+      ],
+      "part": "Limbs",
+      "name": "Limbs"
+    },
+    {
+      "text": "Congenital heart defects occur in about 20% of people, including holes in the heart walls and narrowed valves.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Congenital heart defects occur in ~20% of individuals with AOS. These include atrial septal defects (ASD), ventricular septal defects (VSD), patent ductus arteriosus (PDA), coarctation of the aorta (CoA), aortic stenosis, hypoplastic left heart syndrome, bicuspid aortic valve, and pulmonary stenosis."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Abnormalities affect 35% of people, including structural defects, seizures, and developmental delays.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Brain abnormalities affect 35% of probands, with structural CNS defects in 40% of those with brain involvement, and intellectual deficits in 15%."
+        },
+        {
+          "src": "S4",
+          "quote": "Additional neurological features include seizures, developmental delays, microcephaly, spasticity, ataxia, and intellectual disabilities."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Features include cataracts, glaucoma, and retinal detachment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Ocular features include retinal detachment, cataracts, glaucoma, and vascular abnormalities."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Brain and development check",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The only published recommendations, now retired, advise monitoring for systemic issues, including echocardiography every year until age three, ophthalmologic exams through age three, and ongoing neurologic assessment."
+        }
+      ],
+      "organ": "Brain",
+      "test": "Neurologic assessment",
+      "who": "People with the condition",
+      "start": "",
+      "repeat": "Ongoing"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is primarily clinical, based on the presence of missing skin and limb defects. Genetic testing can confirm the diagnosis in about one-third of cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnosis of AOS is primarily clinical, based on cutaneous and limb abnormalities."
+        },
+        {
+          "src": "S4",
+          "quote": "Genetic analysis is especially useful in familial cases of AOS, providing a molecular diagnosis in approximately 1/3 of instances."
+        }
+      ]
+    },
+    {
+      "text": "Imaging such as echocardiograms, brain scans, and X-rays are used to check for heart, brain, and bone problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Imaging supports diagnosis and should be guided by clinical features."
+        },
+        {
+          "src": "S4",
+          "quote": "MRI can help detect neuronal migration disorders, cortical dysplasia, and hydrocephalus, while CT can assess bone defects, calcifications, and cranial abnormalities."
+        },
+        {
+          "src": "S4",
+          "quote": "Echocardiography should be performed to screen for congenital heart defects, such as ASD, VSD, PDA, or pulmonary hypertension."
+        },
+        {
+          "src": "S4",
+          "quote": "Radiographs remain important for detecting skeletal anomalies, commonly showing absent or shortened phalanges or metacarpals."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition also causes missing skin, but it is associated with extensive blistering and skin fragility, unlike the sharply demarcated scalp lesions in Adams-Oliver syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Unlike ACC in AOS, which presents with sharply demarcated scalp lesions and possible bony defects, ACC in epidermolysis bullosa is associated with extensive blistering and skin fragility."
+        }
+      ],
+      "name": "Epidermolysis bullosa"
+    },
+    {
+      "text": "This condition presents with hair loss and thin skin, but it is distinguished by fat herniation distributed along Blaschko's lines.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Similarly, focal dermal hypoplasia also presents with alopecia and skin atrophy, but is distinguished by its atrophic, thin skin and fat herniation distributed along Blaschko's lines."
+        }
+      ],
+      "name": "Focal dermal hypoplasia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Conservative wound care for small scalp defects",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Conservative care is typically effective for smaller scalp defects, especially those without complications like brain herniation or CSF leakage. This includes sterile saline cleansing, moisture‐retentive dressings like saline‐soaked gauze or Tegaderm, and topical antibiotics such as fusidic acid ointment."
+        }
+      ],
+      "name": "Conservative wound care",
+      "use": "Small scalp defects",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery for large or complicated scalp defects",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Larger scalp lesions (> 6 cm) or complicated cases may require surgery to prevent hemorrhage or infection."
+        }
+      ],
+      "name": "Surgery",
+      "use": "Large or complicated scalp defects",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can be inherited in an autosomal dominant or autosomal recessive pattern. Autosomal dominant is the most common. Genetic counseling is advised for family planning.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The inheritance pattern is variable, with autosomal dominant, autosomal recessive, and sporadic forms reported. However, autosomal dominant inheritance appears to be the most common pattern observed in families with this syndrome."
+        },
+        {
+          "src": "S4",
+          "quote": "Genetic counseling is strongly advised for family planning and understanding recurrence risks, given the probable autosomal dominant inheritance pattern of AOS."
+        }
+      ],
+      "q": "How is this condition inherited in our family?"
+    },
+    {
+      "text": "Some cases occur sporadically due to new genetic changes. Parental consanguinity is a risk factor for the autosomal recessive form.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, AOS can occur sporadically, as de novo genetic variants have been identified in several reported cases."
+        },
+        {
+          "src": "S4",
+          "quote": "the most significant risk factors for developing this condition are a positive family history, known genetic predisposition, and parental consanguinity in autosomal recessive cases."
+        }
+      ],
+      "q": "Could this happen again in our family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children may need speech and occupational therapy to help with developmental milestones.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Neurological monitoring is also important for managing seizures and developmental delays, with supportive therapies such as speech and occupational therapy often recommended to aid developmental milestones."
+        }
+      ],
+      "title": "School and development"
+    },
+    {
+      "text": "Specialized nursing care is crucial for managing complex symptoms and providing family support.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Specialized nursing care is crucial for managing complex symptoms, particularly wound care for aplasia cutis, and for providing family support."
+        }
+      ],
+      "title": "Mental health and support"
+    },
+    {
+      "text": "Poor feeding and growth failure are common nutritional issues that are often overlooked.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Emerging evidence also highlights the presence of nutritional issues, such as poor feeding and growth failure, which are often overlooked."
+        }
+      ],
+      "title": "Nutrition"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the prevalence of the condition?",
+      "a": {
+        "text": "1 in 225,000 live births",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "AOS is a rare genetic disorder, with an estimated prevalence of 1 in 225,000 live births."
+          }
+        ]
+      },
+      "b": {
+        "text": "1-9 per 1,000,000",
+        "evidence": [
+          {
+            "src": "S1",
+            "quote": "How common: Point prevalence, Worldwide: 1-9 / 1 000 000."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific genes were tested and what were the results?",
+        "What is the inheritance pattern in our family?",
+        "Which specialists should we see for a full check-up?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the signs of infection or bleeding we should watch for at home?",
+        "How often do we need to come in for wound care?",
+        "What can we do to help the wound heal faster?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What kind of developmental support will my child need?",
+        "Are there any long-term effects on my child's heart or brain?",
+        "What should we expect for future surgeries or checks?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact pathogenesis of the condition is not fully understood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Much about this disease remains unknown, including its exact pathogenesis and detailed genotype–phenotype correlations."
+        }
+      ]
+    },
+    {
+      "text": "There is no established relationship between specific genetic variants and the severity of skin problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, there is no established relationship between any specific genetic pathogenic variant or inheritance pattern and the severity of cutaneous manifestations in AOS."
+        }
+      ]
+    }
+  ]
+}

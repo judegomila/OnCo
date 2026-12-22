@@ -1,0 +1,414 @@
+{
+  "orpha": "726788",
+  "slug": "calcium-release-deficiency-syndrome",
+  "name": "Calcium release deficiency syndrome",
+  "synonyms": [
+    "CRDS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:726788",
+      "url": "https://www.orpha.net/en/disease/detail/726788",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kallas 2023: Calcium Release Deficiency Syndrome: A New Inherited Arrhythmia Syndrome",
+      "url": "https://doi.org/10.1016/j.ccep.2023.05.003",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Gao 2026: Calcium release deficiency syndrome: an emerging ryanodinopathy",
+      "url": "https://doi.org/10.3389/fmolb.2026.1810279",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "NCT06188689: Evaluation of A Clinical Diagnostic Test for CRDS",
+      "url": "https://clinicaltrials.gov/study/NCT06188689",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Calcium release deficiency syndrome is an inherited heart rhythm condition. A faulty gene weakens the heart's calcium release, which can trigger dangerous rhythms and sudden cardiac arrest, often with a normal resting heart tracing.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Calcium release deficiency syndrome (CRDS) is a newly described form of inherited arrhythmia caused by damaging loss-of-function variants in the cardiac ryanodine receptor (RyR2). Unlike the prototypical RyR2 gain-of-function channelopathy, known as catecholaminergic polymorphic ventricular tachycardia, patients with CRDS are predisposed to sudden death usually in the absence of any electrical abnormalities at rest or during stress electrocardiography."
+      },
+      {
+        "src": "S3",
+        "quote": "CRDS is characterized by impaired calcium release from the sarcoplasmic reticulum and fundamentally differs from the classical CPVT phenotype, necessitating distinct approaches to its diagnosis, clinical management, and therapeutic intervention."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Calcium release deficiency syndrome is a newly described inherited arrhythmia caused by loss-of-function variants in the RYR2 gene. Unlike catecholaminergic polymorphic ventricular tachycardia, which is caused by gain-of-function variants, CRDS is characterised by impaired calcium release from the sarcoplasmic reticulum. This fundamental difference necessitates distinct approaches to diagnosis, clinical management, and therapeutic intervention.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Calcium release deficiency syndrome (CRDS) is a newly described form of inherited arrhythmia caused by damaging loss-of-function variants in the cardiac ryanodine receptor (RyR2). Unlike the prototypical RyR2 gain-of-function channelopathy, known as catecholaminergic polymorphic ventricular tachycardia, patients with CRDS are predisposed to sudden death usually in the absence of any electrical abnormalities at rest or during stress electrocardiography."
+        },
+        {
+          "src": "S3",
+          "quote": "CRDS is characterized by impaired calcium release from the sarcoplasmic reticulum and fundamentally differs from the classical CPVT phenotype, necessitating distinct approaches to its diagnosis, clinical management, and therapeutic intervention."
+        }
+      ]
+    },
+    {
+      "text": "The clinical presentation of CRDS often lacks clear distinguishing features on routine clinical testing. The gold standard for identifying individuals with CRDS has been RYR2 gene mutation detection, as patients typically do not exhibit clearly distinguishable phenotypes. A subset of patients may exhibit more complex life-threatening syndromes, including the short-coupled variant of torsades de pointes and cardiomyopathy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite the consensus that a disease entity should not be defined by DNA sequencing without concern for the phenotype in clinical practice, the gold standard for identifying CRDS individuals has been RYR2 gene mutation detection thus far, since they typically do not exhibit clearly distinguishable phenotypes on routine clinical testing."
+        },
+        {
+          "src": "S3",
+          "quote": "Notably, a subset of CRDS patients exhibited more complex life-threatening syndromes, including short-coupled variant of torsades de pointes (scTdP) and cardiomyopathy."
+        }
+      ]
+    },
+    {
+      "text": "The best treatment for CRDS is not yet known. Implantable cardioverter-defibrillators have been used to prevent sudden cardiac death. Because of the abnormal electrical behaviour of CRDS, several antiarrhythmic drugs, such as quinidine, flecainide and beta-blockers, have been reported to help or ease symptoms. Flecainide seems especially effective.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Optimal therapies for patients with CRDS remain unestablished, although flecainide appears to be a promising candidate drug."
+        },
+        {
+          "src": "S3",
+          "quote": "To prevent SCD caused by CRDS, implantable cardioverter-defibrillators (ICDs) have been applied in patients."
+        },
+        {
+          "src": "S3",
+          "quote": "In addition to ICDs, based on the abnormal electrophysiological properties of CRDS, a variety of antiarrhythmic drugs such as quinidine, flecainide, and β-blockers have been reported to have a therapeutic or palliative effect on the symptoms of CRDS."
+        },
+        {
+          "src": "S3",
+          "quote": "Among these drugs, flecainide stands out for its effectiveness in treating CRDS."
+        }
+      ]
+    },
+    {
+      "text": "Research on CRDS is still early, and there are few recorded cases. Differences exist not only between patients with different mutation sites, but also between the first affected family member and relatives in families with the same genetic change. A system for sorting CRDS into groups is needed to understand its causes better, predict how it may progress, and guide personal treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Currently, research on CRDS is still in its infancy, with a relatively small number of documented cases."
+        },
+        {
+          "src": "S3",
+          "quote": "Heterogeneity exists not only among patients with different mutation sites, but also among probands and their relatives within families sharing the same genotype."
+        },
+        {
+          "src": "S3",
+          "quote": "Therefore, establishing a stratification system for CRDS is essential to facilitate a deeper understanding of its pathogenesis, predict disease progression, assess morbidity risk, and ultimately guide personalized treatment."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 / 1 000 000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "value": "Childhood to Adult"
+    },
+    {
+      "text": "Diagnostic test",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "an invasive electrophysiologic test appears to be effective in unmasking the phenotype, called the long-burst, long-pause, short-coupled ventricular extra-stimulus protocol."
+        }
+      ],
+      "value": "long-burst, long-pause, short-coupled ventricular extra-stimulus protocol"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A damaging loss-of-function variant in the RYR2 gene is inherited.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Calcium release deficiency syndrome (CRDS) is a newly described form of inherited arrhythmia caused by damaging loss-of-function variants in the cardiac ryanodine receptor (RyR2)."
+        }
+      ]
+    },
+    {
+      "text": "This primary defect leads to distinct electrophysiological remodeling, including enhanced L-type calcium current, altered sodium-calcium exchanger activity, and action potential prolongation.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Unlike the classic RyR2 GOF disorders such as CPVT, CRDS is characterized by RyR2 LOF mutations that impair systolic Ca 2+ release, leading to distinct electrophysiological remodeling including enhanced I CaL , altered NCX activity, and action potential prolongation, which predisposes patients to EADs and arrhythmias."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Age of onset can occur in childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Age of onset can occur in adolescence.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    },
+    {
+      "text": "Age of onset can occur in adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition primarily affects the heart, causing dangerous arrhythmias and a risk of sudden cardiac death. A subset of patients may also develop cardiomyopathy, including dilated cardiomyopathy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "patients with CRDS are predisposed to sudden death usually in the absence of any electrical abnormalities at rest or during stress electrocardiography."
+        },
+        {
+          "src": "S3",
+          "quote": "Notably, a subset of CRDS patients exhibited more complex life-threatening syndromes, including short-coupled variant of torsades de pointes (scTdP) and cardiomyopathy."
+        },
+        {
+          "src": "S3",
+          "quote": "Another CRDS RyR2 LOF mutation connected to heart structure abnormalities is RyR2-V4606E +/− , in which carriers were afflicted with dilated cardiomyopathy (DCM)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "So far, the best way to identify people with CRDS has been to look for a mutation in the RYR2 gene. This is because patients usually do not show clear signs on routine clinical tests. Diagnosis now also needs a cell-based test in the lab to show that an RYR2 variant causes loss of function.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite the consensus that a disease entity should not be defined by DNA sequencing without concern for the phenotype in clinical practice, the gold standard for identifying CRDS individuals has been RYR2 gene mutation detection thus far, since they typically do not exhibit clearly distinguishable phenotypes on routine clinical testing."
+        },
+        {
+          "src": "S5",
+          "quote": "Diagnosis of CRDS presently requires cellular-based in vitro confirmation that an RyR2 variant causes loss-of-function."
+        }
+      ]
+    },
+    {
+      "text": "A recent study across several centres found that a changed protocol, with a short fast rhythm followed by a pause, could tell CRDS patients apart from control groups. A clinical test that looks at the heart’s recovery response to a short fast rhythm caused by pacing and then a pause is being tested in a trial.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A recent multicenter collaborative study has reported that the introduction of an additional pacing stimulation to the effect of brief tachycardia followed by a subsequent pause (equivalent to LB + LP) enabled the distinction between CRDS patients and three control groups comprising patients suffering from supraventricular tachycardia (SVT), unexplained cardiac arrest (UCA), and CPVT."
+        },
+        {
+          "src": "S5",
+          "quote": "We hypothesize that CRDS can be diagnosed clinically through evaluation of the repolarization response to brief tachycardia, mediated by cardiac pacing, and a subsequent pause."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "CRDS is fundamentally different from the usual CPVT pattern. CPVT is caused by gain-of-function mutations. CRDS is characterized by impaired calcium release, and exercise stress tests are usually normal.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CRDS is characterized by impaired calcium release from the sarcoplasmic reticulum and fundamentally differs from the classical CPVT phenotype, necessitating distinct approaches to its diagnosis, clinical management, and therapeutic intervention."
+        },
+        {
+          "src": "S3",
+          "quote": "However, the EST results of CRDS patients are mostly negative, meaning that EST cannot reliably induce arrhythmias in individuals with CRDS."
+        },
+        {
+          "src": "S3",
+          "quote": "The genetic basis of type 1 CPVT has been established as RyR2 GOF mutations, and the underlying arrhythmogenic mechanisms have been extensively studied, forming a well-established theoretical framework."
+        }
+      ],
+      "name": "Catecholaminergic polymorphic ventricular tachycardia (CPVT)"
+    },
+    {
+      "text": "E3DS is a recognised, separate type of RyR2 channel disease. It has been described with CPVT plus extra features, such as dilated cardiomyopathy and atrial standstill. The mechanism is almost the same as CPVT alone, but in E3DS the exon 3 deletion destabilises the N-terminal structure of the RyR2 channel.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Notably, exon 3 deletion syndrome (E3DS) is an established, distinct entity of RyR2 channelopathy (ryanodinopathy), where CPVT with additional features/phenotypes e.g., dilated cardiomyopathy, atrial standstill has been described, mechanism of which is almost similar to CPVT alone, but in E3DS exon 3 deletion destabilizes the N-terminal structure of the RyR2 channel, facilitating premature pore opening and diastolic calcium leak for a longer period."
+        }
+      ],
+      "name": "Exon 3 deletion syndrome (E3DS)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Implantable cardioverter-defibrillators (ICDs) have been used in patients to prevent sudden cardiac death caused by CRDS. ICDs detect abnormal heart rhythms, deliver shocks to restore rhythm, and pace the heart, thereby correcting dangerous ventricular arrhythmias that can lead to sudden cardiac death.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "To prevent SCD caused by CRDS, implantable cardioverter-defibrillators (ICDs) have been applied in patients."
+        },
+        {
+          "src": "S3",
+          "quote": "ICDs are commonly used as cardiac monitoring devices for patients with a history of severe arrhythmias, serving the functions of sensing abnormal heart rhythm, performing cardioversion, defibrillation and pacing, thereby correcting malignant VAs predisposed to SCD, including VT and VF."
+        }
+      ],
+      "name": "Implantable cardioverter-defibrillator (ICD)",
+      "use": "Prevention of sudden cardiac death",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Quinidine and beta-blockers have been reported to help or ease the symptoms of CRDS. These drugs are also widely used to treat CPVT, because many patients with CRDS have been misdiagnosed with CPVT.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In addition to ICDs, based on the abnormal electrophysiological properties of CRDS, a variety of antiarrhythmic drugs such as quinidine, flecainide, and β-blockers have been reported to have a therapeutic or palliative effect on the symptoms of CRDS."
+        },
+        {
+          "src": "S3",
+          "quote": "Of particular note is that these drugs are also extensively prescribed in the treatment of CPVT, since a large number of patients with CRDS have been misdiagnosed with CPVT caused by RyR2 GOF mutations."
+        }
+      ],
+      "name": "Quinidine and beta-blockers",
+      "use": "Treatment of CRDS symptoms",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Calcium release deficiency syndrome is inherited in an autosomal dominant pattern. Genetic research and testing in families of CRDS patients suggested that mutations in the RYR2 gene may be responsible for the inheritance of CRDS.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S3",
+          "quote": "Genetic research and testing conducted on CRDS patients’ families suggested that mutations in the RYR2 gene (encoding RyR2) may be responsible for the inheritance of CRDS."
+        }
+      ],
+      "q": "How is the condition passed down in families?"
+    },
+    {
+      "text": "Differences exist not only between patients with different mutation sites, but also between the first affected family member and relatives in families with the same genetic change. This means family members with the same mutation may have different symptoms or different severity.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Heterogeneity exists not only among patients with different mutation sites, but also among probands and their relatives within families sharing the same genotype."
+        }
+      ],
+      "q": "Why might family members with the same mutation have different symptoms?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Assessing prognosis and following up patients with CRDS is important for finding and managing possible abnormal heartbeats and other complications. Because severe RYR2 loss-of-function mutations can have a big impact, follow-up checks for these people are essential.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Furthermore, prognostic assessment and follow-up of patients with CRDS are crucial for timely detection and management of possible arrhythmias and other complications."
+        },
+        {
+          "src": "S3",
+          "quote": "Secondly, given the potential impact of severe RyR2 LOF mutations on patients, follow-up evaluations of these individuals are imperative."
+        }
+      ],
+      "title": "Follow-up and monitoring"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm that the RYR2 variant causes loss-of-function?",
+        "Is the long-burst, long-pause, short-coupled ventricular extra-stimulus protocol available at your centre?",
+        "How will we monitor for arrhythmias if routine tests are normal?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Is an implantable cardioverter-defibrillator recommended for this person?",
+        "What are the benefits and risks of using flecainide or other antiarrhythmic drugs?",
+        "How often should we review the treatment plan?"
+      ]
+    },
+    {
+      "when": "Family and future",
+      "qs": [
+        "What is the chance of passing the RYR2 mutation to future children?",
+        "How can other family members be tested for the specific mutation?",
+        "Are there clinical trials or registries we can join to help improve care for CRDS?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not yet know exactly how different changes in the RYR2 gene cause the muscle to release too little calcium. It is also confusing that more serious changes do not always mean more serious illness, which makes it hard to judge the risk.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, the precise mechanisms by which diverse RyR2 mutations lead to Ca 2+ release deficiency remain elusive, and the paradoxical relationship between mutation severity and clinical outcomes further complicates risk assessment."
+        }
+      ]
+    },
+    {
+      "text": "We do not yet know exactly how the long pause and the short gap in the LBLPS test cause abnormal heart rhythms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In particular, the mechanism underlying how the latter two components, long-pause and short-coupled, drive arrhythmogenesis remains elusive."
+        }
+      ]
+    }
+  ]
+}

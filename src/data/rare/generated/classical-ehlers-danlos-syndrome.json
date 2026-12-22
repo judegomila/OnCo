@@ -1,0 +1,494 @@
+{
+  "orpha": "287",
+  "slug": "classical-ehlers-danlos-syndrome",
+  "name": "Classical Ehlers-Danlos syndrome",
+  "synonyms": [
+    "Classical EDS",
+    "cEDS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:287",
+      "url": "https://www.orpha.net/en/disease/detail/287",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Whitelaw 2003: Ehlers-Danlos Syndrome, classical type: case management",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14743836/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Angwin 2026: COL5A1-Related Classical Ehlers-Danlos Syndrome",
+      "url": "https://doi.org/10.1002/ajmg.c.70048",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Akhiiarova 2026: Clinical Variability of Classical Ehlers-Danlos Syndrome: A Family with Rare <i>COL5A1</i> Variant and Case-Based Review",
+      "url": "https://doi.org/10.3390/ijms27177952",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Chiarelli 2019: Cellular and Molecular Mechanisms in the Pathogenesis of Classical, Vascular, and Hypermobile Ehlers‒Danlos Syndromes",
+      "url": "https://doi.org/10.3390/genes10080609",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Okuda-Ashitaka 2023: Tenascin-X as a causal gene for classical-like Ehlers-Danlos syndrome",
+      "url": "https://doi.org/10.3389/fgene.2023.1107787",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Ritelli 2020: Multisystemic manifestations in a cohort of 75 classical Ehlers-Danlos syndrome patients: natural history and nosological perspectives",
+      "url": "https://doi.org/10.1186/s13023-020-01470-0",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Classical Ehlers-Danlos syndrome is a rare inherited condition that affects the body's connective tissue. Its core features include stretchy, fragile skin, easy bruising, thin scars, and loose joints.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Core clinical features include skin hyperextensibility, atrophic scarring, skin fragility, easy bruising and generalized joint hypermobility."
+      },
+      {
+        "src": "S4",
+        "quote": "COL5A1-related classical Ehlers-Danlos Syndrome (COL5A1-related cEDS) is a rare, autosomal dominant connective tissue disorder."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Classical Ehlers-Danlos syndrome (cEDS) is a rare, autosomal dominant connective tissue disorder caused by changes in the COL5A1 or COL5A2 genes, which disrupt the production of type V collagen. A rare form is also caused by a specific change in the COL1A1 gene.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "COL5A1-related classical Ehlers-Danlos Syndrome (COL5A1-related cEDS) is a rare, autosomal dominant connective tissue disorder. It occurs as the result of causative (pathogenic or likely pathogenic) variants within the COL5A1 gene, causing disruption to Type V collagen."
+        },
+        {
+          "src": "S10",
+          "quote": "Classical EDS (cEDS) is principally caused by heterozygous COL5A1 or COL5A2 variants and rarely by the COL1A1 p.(Arg312Cys) substitution."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by considerable clinical variability, meaning symptoms can differ significantly even within the same family. Core features include stretchy skin, fragile skin that scars easily, easy bruising, and loose joints.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The present study describes a clinical case of classical-type Ehlers-Danlos syndrome segregating across three generations, illustrating the clinical variability observed within a single family carrying a single rare pathogenic variant"
+        },
+        {
+          "src": "S4",
+          "quote": "Core clinical features include skin hyperextensibility, atrophic scarring, skin fragility, easy bruising and generalized joint hypermobility."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often difficult due to the complexity of symptoms and the lack of specific genetic tests, though molecular confirmation of a gene change is essential for a definitive diagnosis and for genetic counseling.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis of EDS is often difficult due to the complexity of symptoms and lack of specific genetic tests."
+        },
+        {
+          "src": "S4",
+          "quote": "Molecular confirmation of a heterozygous causative COL5A1 variant is essential for definitive diagnosis and genetic counseling."
+        }
+      ]
+    },
+    {
+      "text": "Management is supportive and involves a team of specialists. The focus is on preventing skin injuries, providing optimized wound care, monitoring the heart and blood vessels, and offering individualized support.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Management is supportive and multidisciplinary, focusing on prevention of skin injury, optimized wound care, cardiovascular surveillance and individualized support."
+        }
+      ]
+    },
+    {
+      "text": "While the condition affects multiple organ systems, it generally has a more favorable natural history compared to other types of Ehlers-Danlos syndrome. Abnormal scarring is the most frequent sign, while stretchy skin and loose joints are less common.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Our study confirms that cEDS is mainly characterized by cutaneous and articular involvement, though none of their hallmarks was represented in all cases and suggests a milder multisystemic involvement and a more favorable natural history compared to other EDS subtypes."
+        },
+        {
+          "src": "S10",
+          "quote": "Abnormal scarring was the most frequent and characteristic sign, skin hyperextensibility and gJHM were less common, all without any sex and age bias"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "The main genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: COL1A1, COL5A1, COL5A2."
+        }
+      ],
+      "value": "COL5A1, COL5A2, COL1A1"
+    },
+    {
+      "text": "When it usually starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy, Neonatal."
+        }
+      ],
+      "value": "Neonatal period to childhood"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the COL5A1 gene disrupts the production of type V collagen.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It occurs as the result of causative (pathogenic or likely pathogenic) variants within the COL5A1 gene, causing disruption to Type V collagen."
+        }
+      ]
+    },
+    {
+      "text": "Classical Ehlers-Danlos syndrome is caused by defects in type V collagen.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "cEDS and vEDS are caused respectively by defects in collagen V and collagen III"
+        }
+      ]
+    },
+    {
+      "text": "This weakness leads to the main symptoms: stretchy skin, fragile skin that scars easily, and loose joints.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Core clinical features include skin hyperextensibility, atrophic scarring, skin fragility, easy bruising and generalized joint hypermobility."
+        }
+      ]
+    },
+    {
+      "text": "The condition can involve multiple organ systems.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "In addition to these features, the clinical picture also involves multiple organ systems"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start in infancy or early childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy and childhood",
+      "title": "Early signs"
+    },
+    {
+      "text": "In children, doctors may look for specific facial and skin signs to help with the diagnosis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "the clinical diagnosis of cEDS may be enhanced by the accurate evaluation of orthopedic manifestations at all ages, faciocutaneous indicators in children"
+        }
+      ],
+      "age": "Childhood",
+      "title": "Diagnosis in children"
+    },
+    {
+      "text": "In adults, complications from loose joints tend to happen more often.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "joint instability complications were more recurrent in adults"
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Joint complications"
+    },
+    {
+      "text": "In older people, premature skin aging and the pattern of abnormal scarring can be seen.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "some acquired traits related to joint instability complications, premature skin aging, and patterning of abnormal scarring in older individuals"
+        }
+      ],
+      "age": "Older age",
+      "title": "Skin changes"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin is stretchy and fragile. Cigarette-paper scars are a very frequent feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hyperextensible skin: Very frequent (99-80%). Soft, doughy skin: Very frequent (99-80%). Fragile skin: Very frequent (99-80%). Striae distensae: Very frequent (99-80%). Cigarette-paper scars: Very frequent (99-80%). Atrophic scars: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Joints are loose and can dislocate. Osteoarthritis is an occasional feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Generalized joint hypermobility: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Joint dislocation: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Osteoarthritis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "The heart and blood vessels can be affected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Aortic root aneurysm: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Mitral valve prolapse: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Heart and blood vessels",
+      "name": "Heart and blood vessels"
+    },
+    {
+      "text": "The digestive system can be affected, causing issues like reflux, constipation, and hernias.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gastroesophageal reflux: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Chronic constipation: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hernia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Digestive system",
+      "name": "Digestive system"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Regular monitoring of the heart and blood vessels is recommended as part of the supportive care.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Management is supportive and multidisciplinary, focusing on prevention of skin injury, optimized wound care, cardiovascular surveillance and individualized support."
+        }
+      ],
+      "organ": "Heart and blood vessels",
+      "test": "Cardiovascular surveillance",
+      "who": "People with cEDS",
+      "start": "As part of management",
+      "repeat": "Not specified"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is often difficult because the symptoms are complex and there is a lack of specific genetic tests.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diagnosis of EDS is often difficult due to the complexity of symptoms and lack of specific genetic tests."
+        }
+      ]
+    },
+    {
+      "text": "Doctors look for major signs like stretchy skin with thin scars and loose joints, along with other minor signs.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Current major criteria are (1) skin hyperextensibility plus atrophic scars and (2) generalized joint hypermobility (gJHM). Minor criteria include additional mucocutaneous signs, epicanthal folds, gJHM complications, and an affected first-degree relative."
+        }
+      ]
+    },
+    {
+      "text": "A definitive diagnosis and genetic counseling require molecular confirmation of a change in the COL5A1 gene.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Molecular confirmation of a heterozygous causative COL5A1 variant is essential for definitive diagnosis and genetic counseling."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Classical-like Ehlers-Danlos syndrome is a separate condition. It is caused by a shortage of a protein called tenascin-X. People with it have stretchy skin and loose joints. They also bruise easily. They do not have the thin, paper-like scars seen in classical Ehlers-Danlos syndrome.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Tenascin-X (TNX) is an extracellular matrix glycoprotein for which a deficiency results in a recessive form of classical-like Ehlers-Danlos syndrome (clEDS), a heritable connective tissue disorder with hyperextensible skin without atrophic scarring, joint hypermobility, and easy bruising."
+        }
+      ],
+      "name": "Classical-like Ehlers-Danlos syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Care focuses on preventing skin injuries, wound care, and heart checks.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Management is supportive and multidisciplinary, focusing on prevention of skin injury, optimized wound care, cardiovascular surveillance and individualized support."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "Preventing skin injuries and wound care",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Specialized wound care is part of the management plan.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Management is supportive and multidisciplinary, focusing on prevention of skin injury, optimized wound care, cardiovascular surveillance and individualized support."
+        }
+      ],
+      "name": "Optimized wound care",
+      "use": "Wound care",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Regular checks of the heart and blood vessels are done to monitor for any potential issues.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Management is supportive and multidisciplinary, focusing on prevention of skin injury, optimized wound care, cardiovascular surveillance and individualized support."
+        }
+      ],
+      "name": "Cardiovascular surveillance",
+      "use": "Monitoring the heart and blood vessels",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "People with the condition need to be careful to prevent skin injuries.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Management is supportive and multidisciplinary, focusing on prevention of skin injury, optimized wound care, cardiovascular surveillance and individualized support."
+        }
+      ],
+      "title": "Preventing skin injuries"
+    },
+    {
+      "text": "There are major knowledge gaps regarding how the condition affects pregnancy and how people age with it.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Major knowledge gaps remain regarding long-term outcomes, pregnancy, aging, and genotype-phenotype correlations"
+        }
+      ],
+      "title": "Pregnancy and aging"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What are the specific signs that point to classical Ehlers-Danlos syndrome in our family?",
+        "How will we confirm the diagnosis with genetic testing?",
+        "What kind of specialist team will be involved in our care?"
+      ]
+    },
+    {
+      "when": "When managing daily life",
+      "qs": [
+        "What are the best ways to protect the skin from injuries?",
+        "How should we handle a wound to help it heal properly?",
+        "What kinds of activities are safe for the joints?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "How often do we need to check the heart and blood vessels?",
+        "What should we watch for as we get older?",
+        "How does this condition affect pregnancy?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is not enough information yet about the long-term outcomes of the condition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Major knowledge gaps remain regarding long-term outcomes, pregnancy, aging, and genotype-phenotype correlations"
+        }
+      ]
+    },
+    {
+      "text": "It is not yet fully known how the condition affects pregnancy or how people age with it.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Major knowledge gaps remain regarding long-term outcomes, pregnancy, aging, and genotype-phenotype correlations"
+        }
+      ]
+    },
+    {
+      "text": "The link between the specific gene change and the symptoms a person has is not yet clear.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Major knowledge gaps remain regarding long-term outcomes, pregnancy, aging, and genotype-phenotype correlations"
+        }
+      ]
+    }
+  ]
+}

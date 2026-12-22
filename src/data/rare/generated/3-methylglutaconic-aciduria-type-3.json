@@ -1,0 +1,289 @@
+{
+  "orpha": "67047",
+  "slug": "3-methylglutaconic-aciduria-type-3",
+  "name": "3-methylglutaconic aciduria type 3",
+  "synonyms": [
+    "Autosomal recessive optic atrophy plus syndrome",
+    "Autosomal recessive optic atrophy type 3",
+    "Costeff optic atrophy syndrome",
+    "Costeff syndrome",
+    "Infantile optic atrophy with chorea and spastic paraplegia",
+    "MGA3"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:67047",
+      "url": "https://www.orpha.net/en/disease/detail/67047",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Jones 2021: Inborn errors of metabolism associated with 3-methylglutaconic aciduria",
+      "url": "https://doi.org/10.1016/j.cca.2021.08.016",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Yahalom 2014: Costeff syndrome: clinical features and natural history",
+      "url": "https://doi.org/10.1007/s00415-014-7481-x",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "3-methylglutaconic aciduria type 3 is a rare inherited condition that mainly affects the eyes and movement. It causes optic atrophy and can lead to vision loss. It also causes movement problems such as unsteady walking and involuntary movements.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "3-methylglutaconic aciduria type 3. ORPHA:67047. Also called: Autosomal recessive optic atrophy plus syndrome; Autosomal recessive optic atrophy type 3; Costeff optic atrophy syndrome; Costeff syndrome; Infantile optic atrophy with chorea and spastic paraplegia; MGA3."
+      },
+      {
+        "src": "S7",
+        "quote": "Costeff syndrome (CS) is a rare autosomal-recessive neurological disorder, which is known almost exclusively in patients of Iraqi Jewish descent, manifesting in childhood with optic atrophy, ataxia, chorea and spastic paraparesis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The condition typically begins in childhood. Early signs can include delays in reaching movement milestones, unsteady walking (ataxia), and involuntary movements (chorea). Vision problems, caused by optic atrophy, are also a very common feature.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "First signs of neurological deficit appeared in infancy or early childhood, with delayed motor milestones, choreiform movements, ataxia and visual disturbances."
+        },
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "As people with the condition get older, the movement problems can change. The unsteady walking and involuntary movements that are prominent in childhood may not get worse, but a different type of movement problem called spasticity can develop later and tend to get more severe over time. This can make walking difficult.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Ataxia and chorea were the dominant motor features in childhood, but varied in severity among patients and did not seem to worsen with age. Pyramidal dysfunction appeared later and progressed with age (r = 0.71, p < 0.001) leading to spastic paraparesis and marked gait impairment."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "A very common feature is vision loss due to damage to the optic nerve.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Vision loss"
+    },
+    {
+      "text": "The condition usually starts in childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood."
+        }
+      ],
+      "value": "Childhood"
+    },
+    {
+      "text": "It is caused by changes in the OPA3 gene.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: OPA3, MICOS13."
+        }
+      ],
+      "value": "OPA3 gene"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is passed down in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The condition is associated with problems in how cells use energy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A growing number of inborn errors of metabolism (IEM) associated with compromised mitochondrial energy metabolism manifest an unusual phenotypic feature: 3-methylglutaconic (3MGC) aciduria."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a buildup of a chemical called 3-methylglutaconic acid, which is passed out in the urine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Subsequent hydrolysis of cis-3MGC anhydride gives rise to cis-3MGC acid, which is excreted in urine."
+        }
+      ]
+    },
+    {
+      "text": "This damage results in the main symptoms: vision loss, unsteady walking, and involuntary movements.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Very frequent (99-80%). Nystagmus: Frequent (79-30%). Intellectual disability: Frequent (79-30%). Ataxia: Frequent (79-30%). Dysarthria: Frequent (79-30%). Choreoathetosis: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In infancy or early childhood, the first signs often appear. These can include delays in reaching movement milestones, unsteady walking, and involuntary movements.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "First signs of neurological deficit appeared in infancy or early childhood, with delayed motor milestones, choreiform movements, ataxia and visual disturbances."
+        }
+      ],
+      "age": "Infancy or early childhood",
+      "title": "Early signs"
+    },
+    {
+      "text": "In childhood, the unsteady walking and involuntary movements are the main movement problems. These may not get worse as the child grows.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Ataxia and chorea were the dominant motor features in childhood, but varied in severity among patients and did not seem to worsen with age."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Movement problems"
+    },
+    {
+      "text": "As people get older, a different type of movement problem called spasticity can develop. This makes the muscles stiff and can make walking much harder. This spasticity tends to get more severe over time.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Pyramidal dysfunction appeared later and progressed with age (r = 0.71, p < 0.001) leading to spastic paraparesis and marked gait impairment."
+        }
+      ],
+      "age": "Later in life",
+      "title": "Spasticity develops"
+    }
+  ],
+  "body": [
+    {
+      "text": "The eyes are very commonly affected. Vision loss is a very frequent feature. Some people also have a condition where the eyes move quickly back and forth, called nystagmus.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Visual impairment: Very frequent (99-80%). Nystagmus: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Vision problems"
+    },
+    {
+      "text": "The brain and nerves that control movement are affected. This causes unsteady walking (ataxia), involuntary movements (chorea), and stiff muscles (spasticity). Some people also have difficulty speaking clearly (dysarthria).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ataxia: Frequent (79-30%). Dysarthria: Frequent (79-30%). Choreoathetosis: Very frequent (99-80%). Gait disturbance: Occasional (29-5%). Spastic paraparesis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Movement and speech problems"
+    },
+    {
+      "text": "The chemical 3-methylglutaconic acid is passed out in the urine. This is a very frequent feature of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "3-Methylglutaconic aciduria: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Subsequent hydrolysis of cis-3MGC anhydride gives rise to cis-3MGC acid, which is excreted in urine."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Chemical buildup"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is usually diagnosed by a combination of methods. A doctor will look at the person's symptoms, a urine test will check for high levels of 3-methylglutaconic acid, and a genetic test will look for changes in the OPA3 gene.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Patients were diagnosed based on clinical features, along with elevated urinary levels of methylglutaconic and methylglutaric acid, and by identification of the disease-causing mutation in the OPA3 gene in most."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is the condition inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What are the specific signs that suggest my child has this condition?",
+        "What tests do we need to do to confirm the diagnosis?",
+        "How will this condition affect my child's vision and movement over time?"
+      ]
+    },
+    {
+      "when": "Discussing treatment and care",
+      "qs": [
+        "What therapies can help with my child's movement and speech?",
+        "How often should we see an eye specialist to check their vision?",
+        "What kind of support is available for my child at school?"
+      ]
+    },
+    {
+      "when": "Talking about the future",
+      "qs": [
+        "What can we expect as my child gets older?",
+        "Should my other children or family members be tested?",
+        "Who can we talk to for support and advice?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not known exactly how common the condition is in the world.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

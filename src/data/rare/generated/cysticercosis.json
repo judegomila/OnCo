@@ -1,0 +1,587 @@
+{
+  "orpha": "1560",
+  "slug": "cysticercosis",
+  "name": "Cysticercosis",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1560",
+      "url": "https://www.orpha.net/en/disease/detail/1560",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Zammarchi 2013: Epidemiology and management of cysticercosis and Taenia solium taeniasis in Europe, systematic review 1990-2011",
+      "url": "https://doi.org/10.1371/journal.pone.0069537",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Rath 2010: Orbital cysticercosis: clinical manifestations, diagnosis, management, and outcome",
+      "url": "https://doi.org/10.1016/j.ophtha.2009.07.030",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Couldwell 1991: Definition of the role of contemporary surgical management in cisternal and parenchymatous cysticercosis cerebri",
+      "url": "https://doi.org/10.1097/00006123-199102000-00009",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Meena 2016: Isolated intramuscular cysticercosis: Clinicopathological features, diagnosis and management - A review",
+      "url": "https://doi.org/10.1016/j.jcot.2016.06.016",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Nash 2003: Human case management and treatment of cysticercosis",
+      "url": "https://doi.org/10.1016/s0001-706x(03)00056-1",
+      "kind": "guideline"
+    },
+    "S11": {
+      "label": "Deplazes 2019: Wildlife-transmitted Taenia and Versteria cysticercosis and coenurosis in humans and other primates",
+      "url": "https://doi.org/10.1016/j.ijppaw.2019.03.013",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Laranjo-González 2017: Epidemiology of taeniosis/cysticercosis in Europe, a systematic review: Western Europe",
+      "url": "https://doi.org/10.1186/s13071-017-2280-8",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Del 2016: Update on Cysticercosis Epileptogenesis: the Role of the Hippocampus",
+      "url": "https://doi.org/10.1007/s11910-015-0601-x",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Gonzales 2016: Pathogenesis of Taenia solium taeniasis and cysticercosis",
+      "url": "https://doi.org/10.1111/pim.12307",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Dhiman 2017: Cysticercosis of the eye",
+      "url": "https://doi.org/10.18240/ijo.2017.08.21",
+      "kind": "review"
+    },
+    "S21": {
+      "label": "Sotelo 1990: Comparison of therapeutic regimen of anticysticercal drugs for parenchymal brain cysticercosis",
+      "url": "https://doi.org/10.1007/bf00314663",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Gonzales 1996: Effective, single-dose treatment or porcine cysticercosis with oxfendazole",
+      "url": "https://doi.org/10.4269/ajtmh.1996.54.391",
+      "kind": "study"
+    },
+    "S36": {
+      "label": "NCT06565507: Oxfendazole in Mild Parenchymal Brain Cysticercosis",
+      "url": "https://clinicaltrials.gov/study/NCT06565507",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Cysticercosis is a parasitic infection caused by the larval stage of the pork tapeworm, Taenia solium. The larvae can form cysts in the brain and muscles. It is not inherited and can affect people of all ages.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Cysticercosis is caused by the invasion of human or pig tissues by the metacestode larval stage of Taenia solium."
+      },
+      {
+        "src": "S2",
+        "quote": "After the ingestion, embryos contained in the eggs are released, cross the intestinal mucosa and are then transported by the circulatory system and dispersed throughout the body producing cysts mainly in the central nervous system (CNS) and in striated muscles ."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: All ages."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Not applicable."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cysticercosis is caused by the larval stage of Taenia solium. Humans acquire the infection by ingesting tapeworm eggs, usually through the faecal-oral route. The larvae travel through the bloodstream and form cysts, most often in the central nervous system (neurocysticercosis) and striated muscles.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Humans and pigs acquire cysticercosis ingesting T. solium eggs by the fecal-oral route . After the ingestion, embryos contained in the eggs are released, cross the intestinal mucosa and are then transported by the circulatory system and dispersed throughout the body producing cysts mainly in the central nervous system (CNS) and in striated muscles ."
+        }
+      ]
+    },
+    {
+      "text": "In Europe, the disease is now mainly imported through migration and travel. Autochthonous cases are rare. The lack of specific surveillance systems means the true burden is likely underestimated.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In Europe, the disease was endemic in the past but the autochthonous natural life cycle of the parasite is currently completed very rarely. Recently, imported cases have increased in parallel to the increased number of migrations and international travels. The lack of specific surveillance systems for cysticercosis leads to underestimation of the epidemiological and clinical impacts."
+        }
+      ]
+    },
+    {
+      "text": "Neurocysticercosis is the most common parasitic infection of the human nervous system and a leading cause of epilepsy in the developing world. Clinical manifestations vary widely depending on the location, size and number of cysts, and the host's inflammatory response. It can present with seizures, or be entirely asymptomatic.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "NCC is considered to be the most common parasitic infection of the human nervous system and the most frequent preventable cause of epilepsy in the developing world being responsible for about 30% of cases of epilepsy in low resources countries ."
+        },
+        {
+          "src": "S16",
+          "quote": "Neurocysticercosis, the infection of the human nervous system by the cystic larvae of this parasite, has a protean array of clinical manifestations varying from entirely asymptomatic infections to aggressive, lethal courses. The diversity of clinical manifestations reflects a series of contributing factors which include the number, size and location of the invading parasites, and particularly the inflammatory response of the host."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is challenging because there is no single gold standard test. It relies on a combination of diagnostic criteria and serological assays such as EITB. Serology can be negative in patients with a single lesion or only calcified parasites. Misdiagnosis as a brain tumour or migraine can happen, sometimes leading to avoidable surgery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "NCC is certainly the parasite localization which is managed with more difficulties since there is not a gold standard test for the diagnosis but only diagnostic criteria and no treatment of choice but only recommendation to tailor the therapy case by case ."
+        },
+        {
+          "src": "S2",
+          "quote": "Although EITB has 100% specificity and a sensitivity of 98% in patients with two or more cerebral lesions, up to 50% of patients with a single brain lesion or with only calcified parasites may test negative –."
+        },
+        {
+          "src": "S2",
+          "quote": "In one person, NCC was misdiagnosed with migraine, cluster headache, and viral meningitis for 29 years after the onset of symptoms . Parenchymal NCC can be misdiagnosed with brain tumour and lead to avoidable surgery as in the two cases reported by Bouillot ."
+        }
+      ]
+    },
+    {
+      "text": "Management is individualised and includes antiparasitic drugs (albendazole or praziquantel) for viable cysts, corticosteroids to control inflammation, anti-seizure medication, and surgery. The clinical benefit of antiparasitic treatment in the most common presentations is not fully proven, but it is effective in reducing the parasite burden.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Treatment modalities include: (1) larvicidal drugs such as albendazole or praziquantel in patients with viable cysts; (2) corticosteroids or other agents to suppress or prevent the host's immune response; (3) anti-seizure medication(s) to treat or prevent recurrent seizures; (4) surgical interventions; and (5) the use of supportive family, social or health agencies in impaired individuals."
+        },
+        {
+          "src": "S8",
+          "quote": "Although it is known that larvicidal treatment kills viable cysts that commonly resolve or calcify, the clinical benefit of this treatment in the most common presentations is unproven."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most frequent preventable cause of epilepsy in the developing world",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "NCC is considered to be the most common parasitic infection of the human nervous system and the most frequent preventable cause of epilepsy in the developing world being responsible for about 30% of cases of epilepsy in low resources countries ."
+        }
+      ],
+      "value": "30% of epilepsy cases in low-resource countries"
+    },
+    {
+      "text": "In Europe, most cases are imported, with Latin America being the most common source.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most of imported cases were acquired in Latin America (69.8% of migrants and 44.0% of travellers)."
+        }
+      ],
+      "value": "69.8% of migrant cases from Latin America"
+    },
+    {
+      "text": "The brain is the most frequent site of cysts, causing neurocysticercosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In humans, the CNS is the most frequent localization of cysts which cause neurocysticercosis (NCC) ."
+        }
+      ],
+      "value": "Central nervous system"
+    },
+    {
+      "text": "Diagnosis is difficult and there is no single gold standard test.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "NCC is certainly the parasite localization which is managed with more difficulties since there is not a gold standard test for the diagnosis but only diagnostic criteria and no treatment of choice but only recommendation to tailor the therapy case by case ."
+        }
+      ],
+      "value": "No gold standard test"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person ingests Taenia solium eggs, or from a person who carries the adult tapeworm.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Humans can acquire cysticercosis ingesting T. solium eggs released by themselves (autoinfestation) or by another tapeworm carrier living with them or involved in the preparation of food , ."
+        }
+      ]
+    },
+    {
+      "text": "The eggs release embryos that cross the intestinal wall and enter the bloodstream.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "After the ingestion, embryos contained in the eggs are released, cross the intestinal mucosa and are then transported by the circulatory system and dispersed throughout the body producing cysts mainly in the central nervous system (CNS) and in striated muscles ."
+        }
+      ]
+    },
+    {
+      "text": "The larvae travel to various parts of the body, most commonly the brain, where they form cysts.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "After the ingestion, embryos contained in the eggs are released, cross the intestinal mucosa and are then transported by the circulatory system and dispersed throughout the body producing cysts mainly in the central nervous system (CNS) and in striated muscles ."
+        }
+      ]
+    },
+    {
+      "text": "The cysts can cause symptoms by triggering an inflammatory response from the body's immune system.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The diversity of clinical manifestations reflects a series of contributing factors which include the number, size and location of the invading parasites, and particularly the inflammatory response of the host."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Cysticercosis can affect people of all ages, from infants to the elderly.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    },
+    {
+      "text": "Orbital cysticercosis typically affects young individuals, with a median age at presentation of 13 years.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The median age at presentation was 13 years (range 2-65 years), and 93 patients (54.4%) were male."
+        }
+      ],
+      "age": "Median 13 years (range 2-65)",
+      "title": "Orbital cysticercosis"
+    }
+  ],
+  "body": [
+    {
+      "text": "Cysts in the brain (neurocysticercosis) can cause seizures, headaches, focal neurological deficits, and increased intracranial pressure. Cysts can also form in the spinal cord.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "NCC may be asymptomatic, but it can cause neurological manifestations such as seizures, headaches, focal neurological deficits, signs of increased intracranial pressure and deaths and is a leading cause of acquired epilepsy in endemic areas."
+        },
+        {
+          "src": "S1",
+          "quote": "Spinal cord lesion: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "Cysts can form in the eye or the orbit (the bony socket around the eye). This can cause swelling, bulging of the eye (proptosis), drooping eyelid (ptosis), double vision (diplopia), and restricted eye movement. It is a preventable cause of blindness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The 3 main symptoms at presentation were periocular swelling (38%), proptosis (24%), and ptosis (14%) with a median duration of 2 (range 0-24) months. The 3 main signs at presentation included ocular motility restriction (64.3%), proptosis (44.4%), and diplopia (36.8%)."
+        },
+        {
+          "src": "S18",
+          "quote": "Cysticercosis is a preventable and eradicable cause of blindness endemic in the Indian subcontinent, South-East Asia and other developing countries."
+        }
+      ],
+      "part": "Eyes and orbit",
+      "name": "Eyes and orbit"
+    },
+    {
+      "text": "Cysts can form in skeletal muscles, causing calcification. Isolated intramuscular cysticercosis is uncommon.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Calcification of muscles: Occasional (29-5%)."
+        },
+        {
+          "src": "S7",
+          "quote": "The isolated intramuscular involvement of cysticercosis is uncommon and there are only sporadic case reports available."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "Cysts can form under the skin or in soft tissues.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "skin or soft tissues 3/496 (0.8%) 6/292 (2%)"
+        }
+      ],
+      "part": "Skin and soft tissues",
+      "name": "Skin and soft tissues"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on a combination of diagnostic criteria. There is no single gold standard test. Diagnostic criteria have been proposed to classify cases as definitive or probable.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "NCC is certainly the parasite localization which is managed with more difficulties since there is not a gold standard test for the diagnosis but only diagnostic criteria and no treatment of choice but only recommendation to tailor the therapy case by case ."
+        },
+        {
+          "src": "S2",
+          "quote": "Definitive or probable case of neurocysticercosis: according to the criteria shown in , which were proposed by Del Brutto ."
+        }
+      ]
+    },
+    {
+      "text": "Neuroimaging is key. A cyst with a visible scolex (the head of the tapeworm) on CT or MRI is considered a diagnostic criterion.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "2. Cystic lesions showing the scolex on CT or MRI"
+        },
+        {
+          "src": "S2",
+          "quote": "Neuroradiological images are pathognomonic only in few cases when the scolex is visible in the cyst (named “cyst with dot” image) ."
+        }
+      ]
+    },
+    {
+      "text": "Blood tests can look for antibodies. Two common tests are EITB and ELISA. EITB is 100% specific. This means it rarely gives a wrong positive result. In people with two or more brain lesions, it detects the parasite 98% of the time. However, it may show a negative result if a person has only one lesion or only calcified parasites. ELISA has poor specificity. This is reported to be around 70% or less.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although EITB has 100% specificity and a sensitivity of 98% in patients with two or more cerebral lesions, up to 50% of patients with a single brain lesion or with only calcified parasites may test negative –."
+        },
+        {
+          "src": "S2",
+          "quote": "The main problem related to ELISA on serum is the poor specificity which is reported around 70% or less ."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis can be missed or delayed. NCC can be mistaken for migraine, viral meningitis, or a brain tumour. In one person, it was misdiagnosed for 29 years. In one review, about one third of neurosurgical procedures were done because a brain tumour was suspected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In one person, NCC was misdiagnosed with migraine, cluster headache, and viral meningitis for 29 years after the onset of symptoms . Parenchymal NCC can be misdiagnosed with brain tumour and lead to avoidable surgery as in the two cases reported by Bouillot ."
+        },
+        {
+          "src": "S2",
+          "quote": "One third of neurosurgical procedures were performed because the suspected diagnosis was cerebral neoplasm."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "NCC can be mistaken for a brain tumour, which can lead to avoidable surgery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Parenchymal NCC can be misdiagnosed with brain tumour and lead to avoidable surgery as in the two cases reported by Bouillot ."
+        }
+      ],
+      "name": "Brain tumour"
+    },
+    {
+      "text": "Cysticercosis caused by Taenia solium can be confused with infections from other tapeworms. Molecular testing may be needed to identify the species.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The etiological diagnosis of exotic cysticercoses is challenging. Usually, clinical material does not allow for a morphological identification, and serological tests are not available. These limitations have partly been overcome by molecular tools."
+        },
+        {
+          "src": "S2",
+          "quote": "In some cases, neither pathological examination nor serology can differentiate these parasites from T. solium cysticerci ."
+        }
+      ],
+      "name": "Other tapeworm infections"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Praziquantel is another antiparasitic drug used to treat viable cysts. In a study, it was effective in causing the disappearance of cystic lesions on CT scans, though albendazole was found to be more effective.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "The efficacy of different regimens of therapy for parenchymal brain cysticercosis either with praziquantel (PZQ) or with albendazole (ALB) was compared in 114 patients."
+        },
+        {
+          "src": "S21",
+          "quote": "Three months after therapy, it was apparent that both PZQ and ALB were effective, as shown by the disappearance of cystic lesions in computed tomographic scans."
+        },
+        {
+          "src": "S21",
+          "quote": "When comparing PZQ with ALB, the latter was found to be more effective than the former for both the full and the short course of treatment: 85% vs 60% and 85% vs 48% disappearance of lesions, respectively (P less than 0.001)."
+        }
+      ],
+      "name": "Praziquantel",
+      "use": "To kill viable cysts in the brain and other tissues",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Corticosteroids are used to suppress the body's inflammatory response to the cysts. This is a key part of management.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "(2) corticosteroids or other agents to suppress or prevent the host's immune response;"
+        },
+        {
+          "src": "S2",
+          "quote": "The symptomatic therapy including anti-inflammatory drugs (corticosteroids), analgesics, adequate antiepileptic treatment as for other secondary epilepsies, represents the main measure in the management of NCC"
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "To reduce inflammation around cysts and prevent or treat symptoms caused by the immune response",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Anti-seizure medication is used to treat or prevent repeated seizures in people with NCC who have had seizures or are likely to develop them.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "(3) anti-seizure medication(s) to treat or prevent recurrent seizures;"
+        },
+        {
+          "src": "S8",
+          "quote": "Anti-seizure medication should usually be employed in patients with seizures or patients who may likely develop seizures."
+        }
+      ],
+      "name": "Anti-seizure medication",
+      "use": "To treat or prevent seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery is used to relieve pressure (mass effect), remove cysts that block the flow of cerebrospinal fluid, place a shunt for hydrocephalus, or remove large or critically located cysts. In a study of patients with large cysts, 75% showed improvement after surgery.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Surgical intervention is required to alleviate mass effect, remove some cysts causing obstruction of the ventricles, shunt placement for hydrocephalus, and sometimes for removal and/or decompression of large or critically located cysts before larvicidal treatment."
+        },
+        {
+          "src": "S6",
+          "quote": "Among those who presented with cystic mass lesions predominantly affecting the brain parenchyma and cisternal spaces, 20 (8.4%; mean age, 40.2 years) with large cystic lesions subsequently underwent surgical intervention, either because of an emergent presentation or because they were refractory to medical management."
+        },
+        {
+          "src": "S6",
+          "quote": "Fifteen (75%) showed neurological or symptomatic improvement over a median follow-up period of 36.4 months. There were three surgery-related complications and no deaths."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To relieve pressure, remove obstructing cysts, or treat hydrocephalus",
+      "watch": "Surgery-related complications can occur. It is often reserved for cases that are urgent or do not respond to medical treatment.",
+      "standing": "In use"
+    },
+    {
+      "text": "Oxfendazole is a drug that has been shown to be effective in treating cysticercosis in pigs. It is being studied in a clinical trial for its use in people with mild brain cysticercosis, comparing single and multiple dose regimens with the standard treatment.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "Oxfendazole provides, for the first time, a practical, effective, inexpensive, and single-dose therapy for porcine cysticercosis."
+        },
+        {
+          "src": "S36",
+          "quote": "The goal of this clinical trial is to compare a single and multiple dose regimens of oxfendazole with the standard treatment in patients with mild (one or two lesions) parenchymal brain cysticercosis."
+        }
+      ],
+      "name": "Oxfendazole",
+      "use": "Being studied as a single-dose treatment for mild brain cysticercosis in people",
+      "watch": "Its safety and efficacy in people are still being evaluated in clinical trials.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Cysticercosis is not an inherited condition. It is an infection acquired by ingesting tapeworm eggs. A person who has the adult tapeworm (taeniasis) can release eggs, which can then infect other people in the household or those who prepare their food.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S2",
+          "quote": "Humans can acquire cysticercosis ingesting T. solium eggs released by themselves (autoinfestation) or by another tapeworm carrier living with them or involved in the preparation of food , ."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Supportive family, social or health agencies can be used for people with impairments.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "(5) the use of supportive family, social or health agencies in impaired individuals."
+        }
+      ],
+      "title": "Daily life and support"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of cysticercosis does my child have (e.g. in the brain, eyes, or muscles)?",
+        "How certain is the diagnosis, and what tests were used?",
+        "Is my child's condition active or inactive (calcified)?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What is the goal of the treatment, and what are the expected benefits?",
+        "What are the possible side effects of the medicines, and how will they be managed?",
+        "Will my child need surgery, and if so, why?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "How will we know if the treatment is working?",
+        "What follow-up scans or tests are needed, and how often?",
+        "What should we watch for at home that would mean we need to seek urgent help?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known whether hippocampal sclerosis (scarring of a part of the brain) in people with NCC is caused by the seizures themselves or by long-term inflammation from the infection.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Current information does not allow to define whether in patients with NCC, HS could result from recurrent seizure activity from a local or distant focus or from chronic recurrent inflammation."
+        }
+      ]
+    },
+    {
+      "text": "The true number of cysticercosis cases in Europe is unknown because there is a lack of specific surveillance systems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The lack of specific surveillance systems for cysticercosis leads to underestimation of the epidemiological and clinical impacts."
+        }
+      ]
+    },
+    {
+      "text": "It is unclear whether imported cases of the adult tapeworm (taeniasis) in Europe are causing new local cases of cysticercosis, although this is thought to be a limited problem.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Moreover, it is unclear if cases of imported T. solium taeniasis are now generating autochthonous cases of cysticercosis but, according to our search, it is probably a limited problem."
+        }
+      ]
+    }
+  ]
+}

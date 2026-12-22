@@ -1,0 +1,333 @@
+{
+  "orpha": "1223",
+  "slug": "balantidiasis",
+  "name": "Balantidiasis",
+  "synonyms": [
+    "Balantidiosis",
+    "Ciliary dysentery"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1223",
+      "url": "https://www.orpha.net/en/disease/detail/1223",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Thakur 2019: Balantidiasis in an Asiatic elephant and its therapeutic management",
+      "url": "https://doi.org/10.1007/s12639-018-1072-1",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "da 2021: Balantidiasis in humans: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1016/j.actatropica.2021.106069",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Gomez 2019: [Colonic balantidiasis: report of a fatal case and review of the literature]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31688855/",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Garcia-Laverde 1975: Clinical trials with metronidazole in human balantidiasis",
+      "url": "https://doi.org/10.4269/ajtmh.1975.24.781",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Khan 2013: Prevalence, hematology, and treatment of balantidiasis among donkeys in and around Lahore, Pakistan",
+      "url": "https://doi.org/10.1016/j.vetpar.2013.01.017",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Balantidiasis is an intestinal infection caused by Balantidium coli. It mainly affects the large intestine and can cause diarrhoea, sometimes with blood, though many people have no symptoms.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Balantidiasis is a zoonosis produced by Balantidium coli, which inhabits the large intestine of the pig and man. Infection is uncommon in humans and mainly affects the colon."
+      },
+      {
+        "src": "S4",
+        "quote": "Colonic balantidiasis can occur in most cases asymptomatically and reach in the most severe cases such as dysenteric diarrhea that can be complicated by low digestive bleeding and even perforation."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Balantidiasis is a zoonotic infection caused by Balantidium coli, which primarily inhabits the large intestine of pigs and humans. It is more common in developing countries and tropical or subtropical regions. The infection is often asymptomatic but can progress to severe dysenteric diarrhoea, lower digestive bleeding, or intestinal perforation in the most serious cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Balantidiasis is a zoonosis produced by Balantidium coli, which inhabits the large intestine of the pig and man. Infection is uncommon in humans and mainly affects the colon. It occurs more frequently in developing countries, tropical and subtropical regions."
+        },
+        {
+          "src": "S4",
+          "quote": "Colonic balantidiasis can occur in most cases asymptomatically and reach in the most severe cases such as dysenteric diarrhea that can be complicated by low digestive bleeding and even perforation."
+        }
+      ]
+    },
+    {
+      "text": "A review of 103 studies found that 997 people (3.98%) may have been infected with B. coli. Many of these studies came from South America and Asia, particularly Brazil and India. In Africa, Ethiopia had the highest number of infected people (47.5%). The review noted that information about human balantidiasis is generally still very scanty.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A total of 103 articles were eligible and included in this review. Out of these 103 articles, 75 were clinical case reports and 28 were epidemiological studies, indicating a frequency of 997 (3.98%) people potentially infected with B. coli."
+        },
+        {
+          "src": "S3",
+          "quote": "A considerable number of these articles were published in South America and Asia, mostly in Brazil and India, respectively. However, in Africa, Ethiopia, was observed the higher number of infected people (47.5%)."
+        },
+        {
+          "src": "S3",
+          "quote": "Information about human balantidiasis is generally still very scanty."
+        }
+      ]
+    },
+    {
+      "text": "In a reported fatal case, a 72-year-old farmer from the Peruvian highlands presented with three months of illness, starting with liquid stools containing bloodless mucus, abdominal pain, nausea, and vomiting, which progressed to dysenteric diarrhoea. Colonoscopy revealed Balantidium coli trophozoites in a fresh sample and colonic tissue biopsy. Despite treatment with amebicide and antibacterial medication, the patient developed multiple perforations in the sigmoid colon and died despite medical and surgical treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We present the case of a 72-year-old man, from the Peruvian highlands, who was a farmer and breeder of swine and sheep, who came for 3 months of illness, initially characterized by liquid stools with bloodless mucus, abdominal pain, nausea, vomiting and in the last month of illness he presents dysenteric diarrhea."
+        },
+        {
+          "src": "S4",
+          "quote": "Colonoscopy was performed due to suspicion of infectious colitis, Balantidium coli trophozoites were found in the fresh sample and colonic tissue biopsy."
+        },
+        {
+          "src": "S4",
+          "quote": "Patient receives treatment with amebicide and antibacterial without clinical improvement, presenting as a complication multiple perforation in the sigmoid colon, treated with resection and terminal colostomy. Finally, the patient died despite receiving medical and surgical treatment."
+        }
+      ]
+    },
+    {
+      "text": "Metronidazole was tested in 20 people with balantidiasis, a disease caused by Balantidium coli. Every patient also had Trichuris trichiura. The B. coli was gone from their stools by the fourth day of treatment. Later stool tests kept coming back negative. The drug was well tolerated, and no side effects were reported.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Therapeutic activity of metronidazole against Balantidium coli was evaluated by using two drug regimens in 20 human cases of balantidiasis. All patients also harbored Trichuris trichiura."
+        },
+        {
+          "src": "S6",
+          "quote": "In all patients B. coli disappeared after the 4th day of treatment. Frequent posttreatment stool examination remained negative. All patients tolerated the drug well and there were no side effects."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most cases are asymptomatic",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Colonic balantidiasis can occur in most cases asymptomatically"
+        }
+      ],
+      "value": "Asymptomatic in most cases"
+    },
+    {
+      "text": "Infection is uncommon in humans",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Infection is uncommon in humans and mainly affects the colon."
+        }
+      ],
+      "value": "Uncommon in humans"
+    },
+    {
+      "text": "A systematic review found 997 people potentially infected with B. coli across 103 articles",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A total of 103 articles were eligible and included in this review. Out of these 103 articles, 75 were clinical case reports and 28 were epidemiological studies, indicating a frequency of 997 (3.98%) people potentially infected with B. coli."
+        }
+      ],
+      "value": "997 people (3.98%) potentially infected"
+    },
+    {
+      "text": "Metronidazole cleared B. coli in all 20 patients in a clinical trial",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Therapeutic activity of metronidazole against Balantidium coli was evaluated by using two drug regimens in 20 human cases of balantidiasis."
+        },
+        {
+          "src": "S6",
+          "quote": "In all patients B. coli disappeared after the 4th day of treatment. Frequent posttreatment stool examination remained negative."
+        }
+      ],
+      "value": "Effective in 20/20 patients"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Balantidium coli infects the large intestine of pigs and humans.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Balantidiasis is a zoonosis produced by Balantidium coli, which inhabits the large intestine of the pig and man."
+        }
+      ]
+    },
+    {
+      "text": "The infection is often asymptomatic but can cause diarrhoea, sometimes with blood or mucus.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Colonic balantidiasis can occur in most cases asymptomatically and reach in the most severe cases such as dysenteric diarrhea that can be complicated by low digestive bleeding and even perforation."
+        }
+      ]
+    },
+    {
+      "text": "In severe cases, the infection can lead to lower digestive bleeding or intestinal perforation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Colonic balantidiasis can occur in most cases asymptomatically and reach in the most severe cases such as dysenteric diarrhea that can be complicated by low digestive bleeding and even perforation."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Balantidiasis can occur at all ages.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    }
+  ],
+  "body": [
+    {
+      "text": "The large intestine (colon) is the main site of infection. The parasite can also live in other organs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Balantidiasis is a zoonosis produced by Balantidium coli, which inhabits the large intestine of the pig and man. Infection is uncommon in humans and mainly affects the colon."
+        },
+        {
+          "src": "S3",
+          "quote": "The parasite, which lives in the large intestine and in other organs, can lead to serious infections that may culminate in death."
+        }
+      ],
+      "part": "Large intestine (colon)",
+      "name": "Large intestine (colon)"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made by microscopic examination of a faecal sample, which can reveal live, motile, pear-shaped ciliated Balantidium coli protozoa. Colonoscopy with tissue biopsy can also identify the parasite.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Microscopic examination of faecal sample revealed presence of live, motile and pear shaped ciliated Balantidium coli protozoa. Based on clinical and laboratory examination, the condition was diagnosed as balantidiasis."
+        },
+        {
+          "src": "S4",
+          "quote": "Colonoscopy was performed due to suspicion of infectious colitis, Balantidium coli trophozoites were found in the fresh sample and colonic tissue biopsy."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Metronidazole is used to treat balantidiasis. In a clinical trial of 20 human cases, B. coli disappeared after the fourth day of treatment in all patients, and posttreatment stool examinations remained negative. All patients tolerated the drug well with no side effects.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Therapeutic activity of metronidazole against Balantidium coli was evaluated by using two drug regimens in 20 human cases of balantidiasis."
+        },
+        {
+          "src": "S6",
+          "quote": "In all patients B. coli disappeared after the 4th day of treatment. Frequent posttreatment stool examination remained negative. All patients tolerated the drug well and there were no side effects."
+        }
+      ],
+      "name": "Metronidazole",
+      "use": "Treatment of balantidiasis",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Secnidazole was found to be 89.5% effective for the treatment of equine balantidiasis in a study of donkeys in Pakistan.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Secnidazole was 89.5% effective for the treatment of equine balantidiasis compared to 40.0% for Nigella sativa."
+        }
+      ],
+      "name": "Secnidazole",
+      "use": "Treatment of equine balantidiasis",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance is not applicable for balantidiasis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is balantidiasis inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests can confirm or rule out balantidiasis?",
+        "How often should stool samples be checked after treatment?",
+        "What other conditions could cause similar symptoms?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "Which medication is most appropriate for this case?",
+        "What side effects should we watch for during treatment?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "Prevention",
+      "qs": [
+        "What steps can we take to prevent reinfection?",
+        "Are there specific hygiene measures we should follow?",
+        "Should other family members be tested?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not known whether balantidiasis is becoming a new problem in horses, or whether it is simply an infection that has only now been reported.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It is not known if balantidiasis is an emerging problem in equines or whether it is a newly reported infection."
+        }
+      ]
+    },
+    {
+      "text": "Information about human balantidiasis is generally still very scanty.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Information about human balantidiasis is generally still very scanty."
+        }
+      ]
+    }
+  ]
+}

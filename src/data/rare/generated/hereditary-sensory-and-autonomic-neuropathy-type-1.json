@@ -1,0 +1,447 @@
+{
+  "orpha": "36386",
+  "slug": "hereditary-sensory-and-autonomic-neuropathy-type-1",
+  "name": "Hereditary sensory and autonomic neuropathy type 1",
+  "synonyms": [
+    "Hereditary sensory and autonomic neuropathy type I",
+    "HSAN1"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:36386",
+      "url": "https://www.orpha.net/en/disease/detail/36386",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Elhennawy 2017: Oral manifestations, dental management, and a rare homozygous mutation of the PRDM12 gene in a boy with hereditary sensory and autonomic neuropathy type VIII: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s13256-017-1387-z",
+      "kind": "guideline"
+    },
+    "S15": {
+      "label": "Fridman 2019: Randomized trial of l-serine in patients with hereditary sensory and autonomic neuropathy type 1",
+      "url": "https://doi.org/10.1212/wnl.0000000000006811",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Garofalo 2011: Oral L-serine supplementation reduces production of neurotoxic deoxysphingolipids in mice and humans with hereditary sensory autonomic neuropathy type 1",
+      "url": "https://doi.org/10.1172/jci57549",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Davidson 2012: Frequency of mutations in the genes associated with hereditary sensory and autonomic neuropathy in a UK cohort",
+      "url": "https://doi.org/10.1007/s00415-011-6397-y",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Hereditary sensory and autonomic neuropathy type 1 is an inherited nerve condition that mainly affects the feet and legs. It causes reduced feeling, often preceded by shooting or lancinating pain.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Hereditary sensory and autonomic neuropathy type 1. ORPHA:36386. Also called: Hereditary sensory and autonomic neuropathy type I; HSAN1."
+      },
+      {
+        "src": "S16",
+        "quote": "Hereditary sensory and autonomic neuropathy type 1 (HSAN1) causes sensory loss that predominantly affects the lower limbs, often preceded by hyperpathia and spontaneous shooting or lancinating pain."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hereditary sensory and autonomic neuropathy type 1 is a rare, inherited condition that affects the sensory and autonomic nerves. It is caused by changes in genes that make parts of an enzyme called serine palmitoyltransferase. The faulty enzyme makes harmful chemicals that damage the nerves over time.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "It is caused by several missense mutations in the genes encoding 2 of the 3 subunits of the enzyme serine palmitoyltransferase (SPT). The mutant forms of the enzyme show a shift from their canonical substrate L-serine to the alternative substrate L-alanine. This shift leads to increased formation of neurotoxic deoxysphingolipids (dSLs)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is passed down in an autosomal dominant pattern. It can start at any age, but often begins in adolescence or adulthood. Symptoms include reduced feeling in the feet and legs, and muscle weakness.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S2",
+          "quote": "HSAN-IA 162400 AD Mostly adolescence to adulthood Hearing loss, loss of distal reflexes/distal muscle weakness, (no autonomic dysfunction) Loss of pain and temperature sensation, lancinating pain Normal SPTLC1/9q22.31"
+        }
+      ]
+    },
+    {
+      "text": "People with this condition often develop sores on their feet. Bone infections and broken bones can also occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Penetrating foot ulcers: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Osteomyelitis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pathologic fracture: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "A trial showed that taking a high dose of the amino acid L-serine by mouth may slow the condition down. In the study, people who took L-serine had an improvement in a nerve score compared with those who took a placebo.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "After 1 year, the l-serine group experienced improvement in CMTNS relative to the placebo group (-1.5 units, 95% CI -2.8 to -0.1, p = 0.03), with evidence of continued improvement in the second year of treatment (-0.77, 95% CI -1.67 to 0.13, p = 0.09)."
+        },
+        {
+          "src": "S15",
+          "quote": "High-dose oral l-serine supplementation appears safe in patients with HSAN1 and is potentially effective at slowing disease progression."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How it is passed on",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "When it can start",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "All ages"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ATL1, SPTLC1, SPTLC2, ATL3."
+        }
+      ],
+      "value": "ATL1, SPTLC1, SPTLC2, ATL3"
+    },
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in one of the genes (SPTLC1, SPTLC2, ATL1, or ATL3) is passed from a parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ATL1, SPTLC1, SPTLC2, ATL3."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "The change makes the enzyme serine palmitoyltransferase work differently, so it uses the wrong building block.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The mutant forms of the enzyme show a shift from their canonical substrate L-serine to the alternative substrate L-alanine."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a build-up of harmful chemicals called deoxysphingolipids in the body.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "This shift leads to increased formation of neurotoxic deoxysphingolipids (dSLs)."
+        }
+      ]
+    },
+    {
+      "text": "These chemicals slowly damage the sensory and autonomic nerves, especially in the feet and legs.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Hereditary sensory and autonomic neuropathy type 1 (HSAN1) causes sensory loss that predominantly affects the lower limbs, often preceded by hyperpathia and spontaneous shooting or lancinating pain."
+        }
+      ]
+    },
+    {
+      "text": "People with this condition often lose feeling in the feet and legs, develop muscle weakness, and may have problems with sweating and other automatic body functions.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Distal sensory impairment: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Muscle weakness: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the autonomic nervous system: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypohidrosis or hyperhidrosis: Frequent (79-30%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start at any age, but it often begins in adolescence or adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S2",
+          "quote": "HSAN-IA 162400 AD Mostly adolescence to adulthood Hearing loss, loss of distal reflexes/distal muscle weakness, (no autonomic dysfunction) Loss of pain and temperature sensation, lancinating pain Normal SPTLC1/9q22.31"
+        }
+      ],
+      "age": "Adolescence to adulthood",
+      "title": "Typical onset"
+    },
+    {
+      "text": "In early stages, people may notice shooting or stabbing pains in the feet and legs before the feeling starts to fade.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Hereditary sensory and autonomic neuropathy type 1 (HSAN1) causes sensory loss that predominantly affects the lower limbs, often preceded by hyperpathia and spontaneous shooting or lancinating pain."
+        }
+      ],
+      "age": "Early stages",
+      "title": "Early symptoms"
+    },
+    {
+      "text": "Sores on the feet are frequent in this condition. Bone infections and broken bones can also occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Penetrating foot ulcers: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Osteomyelitis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pathologic fracture: Occasional (29-5%)."
+        }
+      ],
+      "age": "Progression",
+      "title": "Complications"
+    }
+  ],
+  "body": [
+    {
+      "text": "The feet and legs are the main areas affected. People often lose feeling in the lower limbs. Sores, bone infections, and broken bones can also occur.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Hereditary sensory and autonomic neuropathy type 1 (HSAN1) causes sensory loss that predominantly affects the lower limbs, often preceded by hyperpathia and spontaneous shooting or lancinating pain."
+        },
+        {
+          "src": "S1",
+          "quote": "Penetrating foot ulcers: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Osteomyelitis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pathologic fracture: Occasional (29-5%)."
+        }
+      ],
+      "part": "Feet and legs",
+      "name": "Lower limbs"
+    },
+    {
+      "text": "The muscles in the feet and legs can become weak. This may make it hard to lift the front of the foot when walking, and a steppage gait can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Distal muscle weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Foot dorsiflexor weakness: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Steppage gait: Frequent (79-30%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle weakness"
+    },
+    {
+      "text": "The autonomic nervous system can be affected. Problems with sweating, such as sweating too little or too much, can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the autonomic nervous system: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypohidrosis or hyperhidrosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Autonomic nervous system",
+      "name": "Sweating problems"
+    },
+    {
+      "text": "Some people may also have hearing problems or a cough, though these are less common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cough: Occasional (29-5%)."
+        }
+      ],
+      "part": "Ears and lungs",
+      "name": "Hearing and cough"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "In the UK, the p.Cys133Trp change in the SPTLC1 gene is the most common cause, so it is often tested for first in people with this condition.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The p.Cys133Trp mutation in SPTLC1 is the most common cause of HSAN in the UK population and should be screened first in all patients with sporadic or autosomal dominant HSAN."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "L-serine is an amino acid that can be taken by mouth. In a small trial, people with this condition who took a high dose of L-serine had a small improvement in a nerve score compared with those who took a placebo. It also lowered the level of harmful chemicals in the blood. More research is needed to confirm these results.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "After 1 year, the l-serine group experienced improvement in CMTNS relative to the placebo group (-1.5 units, 95% CI -2.8 to -0.1, p = 0.03), with evidence of continued improvement in the second year of treatment (-0.77, 95% CI -1.67 to 0.13, p = 0.09)."
+        },
+        {
+          "src": "S15",
+          "quote": "High-dose oral l-serine supplementation appears safe in patients with HSAN1 and is potentially effective at slowing disease progression."
+        },
+        {
+          "src": "S16",
+          "quote": "In a pilot study with 14 HSAN1 patients, L-serine supplementation similarly reduced dSL levels."
+        }
+      ],
+      "name": "L-serine",
+      "use": "To slow the condition down",
+      "watch": "It is not yet approved for this condition. More research is needed.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Because it is autosomal dominant, a child can inherit the condition from one parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "Should my other children be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The condition can affect a person's ability to walk and do daily tasks.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gait imbalance: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Impaired ability to dress oneself: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Daily activities"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What tests do I need to confirm the diagnosis?",
+        "Which genes should be tested first?",
+        "How often should I have my feet checked?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "Is L-serine right for me?",
+        "What are the side effects of L-serine?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "When planning for the future",
+      "qs": [
+        "What are the chances my children will have this condition?",
+        "Should my other children be tested?",
+        "Who can I talk to about genetic counselling?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known how common this condition is worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "More research is needed to confirm whether L-serine is effective in slowing the condition down.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "High-dose oral l-serine supplementation appears safe in patients with HSAN1 and is potentially effective at slowing disease progression."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,592 @@
+{
+  "orpha": "295000",
+  "slug": "amniotic-band-syndrome",
+  "name": "Amniotic band syndrome",
+  "synonyms": [
+    "ABS",
+    "Amniotic band sequence",
+    "Congenital constriction ring syndrome",
+    "Congenital ring constrictions",
+    "Constriction band syndrome",
+    "Streeter dysplasia"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:295000",
+      "url": "https://www.orpha.net/en/disease/detail/295000",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Sentilhes 2003: [Amniotic band syndrome: pathogenesis, prenatal diagnosis and neonatal management]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15067893/",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Moran 2007: Amniotic band syndrome of the upper extremity: diagnosis and management",
+      "url": "https://doi.org/10.5435/00124635-200707000-00005",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Inglesby 2023: Amniotic Band Syndrome: Head-to-Toe Manifestations and Clinical Management Guidelines",
+      "url": "https://doi.org/10.1097/prs.0000000000010420",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Menekse 2015: Placento-Cranial Adhesions in Amniotic Band Syndrome and the Role of Surgery in Their Management: An Unusual Case Presentation and Systematic Literature Review",
+      "url": "https://doi.org/10.1159/000433603",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Capone 2015: Novel techniques for the surgical management of abdominopelvic constriction rings in amniotic band syndrome",
+      "url": "https://doi.org/10.1097/prs.0000000000000903",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Cortez-Ortega 2017: Management of the Amniotic Band Syndrome with Cleft Palate: Literature Review and Report of a Case",
+      "url": "https://doi.org/10.1155/2017/7620416",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Rezai 2016: Amniotic Band Syndrome, Perinatal Hospice, and Palliative Care versus Active Management",
+      "url": "https://doi.org/10.1155/2016/9756987",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Schirwani 2022: Amniotic band sequence in vascular Ehlers-Danlos Syndrome (EDS): Experience of the EDS National Diagnostic Services in the UK",
+      "url": "https://doi.org/10.1016/j.ejmg.2022.104592",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Sobana 2023: Amniotic band syndrome with CNS involvement: a pediatric neurosurgeon's dilemma-a case series and literature review",
+      "url": "https://doi.org/10.1007/s00381-023-06008-w",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Wire 2026: Constriction Band Syndrome",
+      "url": "https://doi.org/10.1055/a-2913-8846",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Li 2024: [Fetoscopy for intrauterine diagnosis and treatment of amniotic band syndrome: a clinical analysis of 7 cases and literature review]",
+      "url": "https://doi.org/10.3760/cma.j.cn112141-20240228-00125",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Gam-Jensen 2023: Constrictive amniotic band syndrome, when the embryo gets caught",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37539797/",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Hata 2011: 3D/4D sonographic evaluation of amniotic band syndrome in early pregnancy: a supplement to 2D ultrasound",
+      "url": "https://doi.org/10.1111/j.1447-0756.2010.01417.x",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "Tong 2019: Low-cost sensor-integrated 3D-printed personalized prosthetic hands for children with amniotic band syndrome: A case study in sensing pressure distribution on an anatomical human-machine interface (AHMI) using 3D-printed conformal electrode arrays",
+      "url": "https://doi.org/10.1371/journal.pone.0214120",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Nardozza 2012: prenatal diagnosis of amniotic band syndrome in the third trimester of pregnancy using 3D ultrasound",
+      "url": "https://doi.org/10.4103/2156-7514.95436",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Wiener-Megnagi 1990: [Ultrasonographic diagnosis of amniotic band syndrome in pregnancy]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2258108/",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Amniotic band syndrome is a rare birth condition. It involves a group of problems present at birth. These issues mainly affect the arms and legs. They can also affect the head, face, and internal organs. The condition happens by chance.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Amniotic band syndrome is a collection of fetal congenital malformations, affecting mainly the limbs, but also the craniofacial area and internal organs."
+      },
+      {
+        "src": "S15",
+        "quote": "Constrictive amniotic band syndrome (CABS) is a rare condition which occurs sporadically"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Amniotic band syndrome (ABS) is a heterogeneous group of congenital anomalies. The condition can range from a simple digital constriction ring to complex craniofacial clefts and central nervous system abnormalities. The exact pathogenesis remains debated, with the leading theory proposing early rupture of the amnion (exogenous theory) leading to band formation, while an endogenous theory suggests a vascular origin.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Amniotic band syndrome is a group of sporadic congenital anomalies that involve the limbs, craniofacial regions and trunk, ranging from simple digital band constriction to complex craniofacial and central nervous system abnormalities."
+        },
+        {
+          "src": "S2",
+          "quote": "Two mains pathogenic mechanisms are proposed: early amnion rupture (exogenous theory) leading to fibrous bands, which entrap the fetal body; the endogenous theory privileges vascular compromise, mesoblastic strings not being a causal agent."
+        }
+      ]
+    },
+    {
+      "text": "Prenatal diagnosis is typically made via ultrasound, often in the first or second trimester. Three-dimensional (3D) and four-dimensional (4D) ultrasound can be a supplement to conventional 2D ultrasound in evaluating the condition. The diagnosis in the newborn can be challenging due to the wide spectrum of anomalies and their resemblance to other genetic or developmental deformities.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Such abnormalities are generally diagnosed at the end of the first or the beginning of the second trimester using two-dimensional ultrasonography (2DUS)."
+        },
+        {
+          "src": "S17",
+          "quote": "3D/4D ultrasound has the potential to be a supplement to conventional 2D ultrasound in evaluating amniotic band syndrome."
+        },
+        {
+          "src": "S28",
+          "quote": "The diagnosis of the syndrome in the newborn is difficult because of the wide spectrum of anomalies, and its resemblance to other genetic or developmental deformities."
+        }
+      ]
+    },
+    {
+      "text": "Doctors tailor the care plan to how serious the birth defects are. Small limb problems can often be fixed with surgery after the baby is born. However, if there are serious issues with the head, face, or internal organs, doctors may suggest ending the pregnancy. If a single band is squeezing a limb, doctors might consider cutting the band while the baby is still in the womb to stop it from being amputated. This option is still debated because we do not know exactly how the condition will develop on its own.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Termination of the pregnancy is usually proposed at the time of the diagnostic of severe craniofacial and visceral abnormalities, whereas minor limb defects can be repaired with postnatal surgery."
+        },
+        {
+          "src": "S2",
+          "quote": "In case of an isolated amniotic band with a constricted limb, in utero lysis of the band can be considered to avoid a natural amputation. However, as the exact etiology of amniotic band syndrome remains unknown and its natural course unpredictable, prenatal surgery continues to be controversial."
+        }
+      ]
+    },
+    {
+      "text": "Surgery after birth can range from simply cutting away the bands to specific repairs for missing fingers or toes. Doing the repair early is important. This usually leads to a better outcome. This is especially true for patients with swelling in the far parts of the limb and fused fingers or toes.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Depending on the severity of the constriction band, surgical intervention can range from simple excision of constriction bands to on-top-plasties in cases of digit deficiencies."
+        },
+        {
+          "src": "S3",
+          "quote": "In the patient with distal edema and acrosyndactyly, early repair portends better prognosis."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000 births in Europe"
+    },
+    {
+      "text": "Frequent features",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hydrocephalus: Frequent (79-30%). Hypertelorism: Frequent (79-30%). Abnormality of the lower limb: Frequent (79-30%). Amniotic constriction ring: Frequent (79-30%). Digital constriction ring: Frequent (79-30%)."
+        }
+      ],
+      "value": "Limb and digital constriction rings"
+    },
+    {
+      "text": "Cleft lip with or without cleft palate frequency",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "cleft lip with or without cleft palate, which is present in 14.6% of patients with this syndrome."
+        }
+      ],
+      "value": "14.6% of patients"
+    },
+    {
+      "text": "Fetoscopic surgery success rate",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The success rate of the surgery was 82% (33/40), and 78% (29/37) of the affected limbs retained good functionality."
+        }
+      ],
+      "value": "82% success rate in a review of 40 cases"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The inner membrane of the womb (amnion) ruptures early in pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "early amnion rupture (exogenous theory) leading to fibrous bands, which entrap the fetal body"
+        }
+      ]
+    },
+    {
+      "text": "Fibrous bands form from the ruptured membrane.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "partial rupture of the inner amnion prior to fusion with the outer chorion creates fibrous chorionic bands that constrict fetal parts"
+        }
+      ]
+    },
+    {
+      "text": "These bands wrap around and constrict parts of the developing baby.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "congenital anomalies occur as a result of the adherence and entrapment of fetal parts with coarse fibrous bands of the amniotic membrane"
+        }
+      ]
+    },
+    {
+      "text": "The constriction can compress parts of the fetus, leading to deformities or amputations.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "bands and strings of fibrous tissue that adhere to the fetus and can compress parts of the fetus, thus causing malformations and even limb amputation while the fetus is still in the uterus"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Antenatal: The condition develops while the baby is in the womb, often diagnosed by ultrasound in the first or second trimester.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        },
+        {
+          "src": "S20",
+          "quote": "Such abnormalities are generally diagnosed at the end of the first or the beginning of the second trimester using two-dimensional ultrasonography (2DUS)."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "In the womb"
+    },
+    {
+      "text": "Minor limb defects can be repaired with postnatal surgery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "minor limb defects can be repaired with postnatal surgery"
+        }
+      ],
+      "age": "Neonatal",
+      "title": "At birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "Constriction rings and limb abnormalities are common. Band formation most frequently affects the distal segments, including the hand.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Band formation most frequently affects the distal segments, including the hand."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the lower limb: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Digital constriction ring: Frequent (79-30%)."
+        }
+      ],
+      "part": "Limbs",
+      "name": "Limbs"
+    },
+    {
+      "text": "Cleft lip, cleft palate, and micrognathia (small jaw) can occur.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Some of the main oral manifestations include micrognathia, hyperdontia, and cleft lip with or without cleft palate"
+        },
+        {
+          "src": "S1",
+          "quote": "Cleft palate: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cleft lip: Occasional (29-5%)."
+        }
+      ],
+      "part": "Face and mouth",
+      "name": "Face and mouth"
+    },
+    {
+      "text": "Hydrocephalus (fluid in the brain) is frequent. Encephalocele (a sac of brain tissue outside the skull) is occasional. Acrania (missing part of the skull) has been reported.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hydrocephalus: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Encephalocele: Occasional (29-5%)."
+        },
+        {
+          "src": "S17",
+          "quote": "multiple amniotic bands, acrania, the absence of fingers and amputation of the toes bilaterally were clearly shown"
+        }
+      ],
+      "part": "Head and brain",
+      "name": "Head and brain"
+    },
+    {
+      "text": "Constriction rings on the torso, gastroschisis (intestines outside the body), and omphalocele (abdominal organs outside the body) can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Omphalocele: Occasional (29-5%). Gastroschisis: Occasional (29-5%)."
+        },
+        {
+          "src": "S7",
+          "quote": "Constriction bands of the trunk are rare, and a standard of surgical care remains elusive."
+        }
+      ],
+      "part": "Trunk and abdomen",
+      "name": "Trunk and abdomen"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Prenatal diagnosis is possible with ultrasound. Multiple, non-embryological anomalies, with or without visible bands, suggest the condition. 3D and 4D ultrasound can help show the spatial relationship between the bands and the baby.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "The prenatal diagnosis of the syndrome is possible when there is ultrasonographic demonstration of multiple, nonembryological anomalies, with or without visualization of amniotic bands floating in the amniotic fluid."
+        },
+        {
+          "src": "S17",
+          "quote": "The spatial relationship between the amniotic bands and the fetus was clearly visualized and easily discernible by 3D/4D ultrasound."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis in the newborn can be difficult because the wide range of anomalies can look like other genetic or developmental conditions. A comprehensive physical examination is essential.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "The diagnosis of the syndrome in the newborn is difficult because of the wide spectrum of anomalies, and its resemblance to other genetic or developmental deformities."
+        },
+        {
+          "src": "S13",
+          "quote": "Given the heterogeneity of malformations, a comprehensive physical examination is essential for accurate diagnosis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "ABS can be mistaken for other genetic or developmental deformities because of the wide spectrum of anomalies.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "The diagnosis of the syndrome in the newborn is difficult because of the wide spectrum of anomalies, and its resemblance to other genetic or developmental deformities."
+        }
+      ],
+      "name": "Other genetic or developmental deformities"
+    },
+    {
+      "text": "Vascular Ehlers-Danlos Syndrome (vEDS) has been associated with ABS. Observations suggest an increased risk of ABS in fetuses with vEDS.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Our observations suggest the increased risk of ABS in fetuses with vEDS."
+        }
+      ],
+      "name": "Vascular Ehlers-Danlos Syndrome (vEDS)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery after birth can fix small limb problems. Methods include cutting away the bands or doing specific repairs for missing digits. For patients with swelling in the far parts of the limb and fused fingers or toes, early repair usually leads to a better outcome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "minor limb defects can be repaired with postnatal surgery"
+        },
+        {
+          "src": "S13",
+          "quote": "surgical intervention can range from simple excision of constriction bands to on-top-plasties in cases of digit deficiencies"
+        },
+        {
+          "src": "S3",
+          "quote": "In the patient with distal edema and acrosyndactyly, early repair portends better prognosis."
+        }
+      ],
+      "name": "Postnatal surgery",
+      "use": "To release constrictions and repair limb defects",
+      "watch": "Timing of repair is important for functional outcome.",
+      "standing": "In use"
+    },
+    {
+      "text": "Fetoscopic surgery (in utero lysis of the band) can be considered for an isolated amniotic band with a constricted limb to prevent amputation. A review of 40 cases found an 82% success rate, but premature rupture of membranes was a common complication (48%).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In case of an isolated amniotic band with a constricted limb, in utero lysis of the band can be considered to avoid a natural amputation."
+        },
+        {
+          "src": "S14",
+          "quote": "The success rate of the surgery was 82% (33/40), and 78% (29/37) of the affected limbs retained good functionality. Premature rupture of membranes was the most common complication, with an incidence rate of 48% (16/33)."
+        }
+      ],
+      "name": "Fetoscopic surgery",
+      "use": "To release bands in the womb and prevent limb amputation",
+      "watch": "Premature rupture of membranes is a common complication.",
+      "standing": "In use"
+    },
+    {
+      "text": "For severe craniofacial and visceral abnormalities, termination of pregnancy is usually proposed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Termination of the pregnancy is usually proposed at the time of the diagnostic of severe craniofacial and visceral abnormalities"
+        }
+      ],
+      "name": "Termination of pregnancy",
+      "use": "For severe, life-threatening malformations",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "ABS is a sporadic condition and is not typically inherited. However, an association with vascular Ehlers-Danlos Syndrome (vEDS) has been reported, where the disease status of the fetus may pose the main risk.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Constrictive amniotic band syndrome (CABS) is a rare condition which occurs sporadically and should not be compared with a syndrome as it is known from genetics."
+        },
+        {
+          "src": "S10",
+          "quote": "our findings suggest that it may be the disease status of the fetus which poses the main risk."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    },
+    {
+      "text": "The frequency of ABS is not affected by fetal gender, genetic abnormality, or prenatal infection.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The frequency of this obstetric complication is not affected by fetal gender, genetic abnormality, or prenatal infection."
+        }
+      ],
+      "q": "Does the baby's gender or family history matter?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with ABS may need multiple surgeries to improve functional outcomes. They may use prosthetics.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The treatment of malformation(s) that might predispose to another fatal condition and surgery(-ies) to improve functional outcomes and patient's social acceptability should be prioritized in managing the surviving ABS patients."
+        },
+        {
+          "src": "S18",
+          "quote": "personalized prosthetic hands that contain anatomically conformal electrode arrays for children affected by amniotic band syndrome"
+        }
+      ],
+      "title": "Daily life and rehabilitation"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What causes ABS?",
+      "a": {
+        "text": "The exogenous theory suggests that early rupture of the amnion leads to fibrous bands that entrap the fetus.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "early amnion rupture (exogenous theory) leading to fibrous bands, which entrap the fetal body"
+          }
+        ]
+      },
+      "b": {
+        "text": "The endogenous theory suggests a vascular origin, where mesoblastic strings are not the causal agent.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "the endogenous theory privileges vascular compromise, mesoblastic strings not being a causal agent."
+          }
+        ]
+      }
+    },
+    {
+      "q": "Is in utero surgery safe and effective?",
+      "a": {
+        "text": "Using a small camera to cut the bands inside the womb might work well for amniotic band syndrome. This could help keep the limb working and stop it from being cut off before birth. It may also prevent the baby from dying in the womb.",
+        "evidence": [
+          {
+            "src": "S14",
+            "quote": "Fetoscopic lysis of amniotic bands may be an effective method for treating ABS, which helps preserve limb function and prevent intrauterine limb amputation and IUFD."
+          }
+        ]
+      },
+      "b": {
+        "text": "Prenatal surgery continues to be controversial because the exact etiology of ABS remains unknown and its natural course is unpredictable.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "as the exact etiology of amniotic band syndrome remains unknown and its natural course unpredictable, prenatal surgery continues to be controversial."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific parts of my baby's body are affected by the bands?",
+        "How severe are the malformations, and what does this mean for my baby's future?",
+        "What are the options for managing this condition, including surgery or termination?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What is the goal of the surgery, and what are the expected outcomes?",
+        "What are the risks and complications of the surgery?",
+        "How soon after birth should the surgery be performed?"
+      ]
+    },
+    {
+      "when": "Long-term care",
+      "qs": [
+        "What kind of rehabilitation or therapy will my child need?",
+        "How often will my child need follow-up appointments and check-ups?",
+        "What support is available for our family, such as counseling or support groups?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not know the exact cause of amniotic band syndrome. It is also hard to predict how the condition will progress naturally.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "as the exact etiology of amniotic band syndrome remains unknown and its natural course unpredictable"
+        }
+      ]
+    },
+    {
+      "text": "The pathogenesis of ABS is not yet fully understood, and there is much debate regarding the most appropriate management.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There is much debate in the plastic surgery community regarding the exact pathophysiologic mechanism for the development of ABS, and the most appropriate management."
+        }
+      ]
+    }
+  ]
+}

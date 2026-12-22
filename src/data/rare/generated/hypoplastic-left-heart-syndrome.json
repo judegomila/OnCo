@@ -1,0 +1,610 @@
+{
+  "orpha": "2248",
+  "slug": "hypoplastic-left-heart-syndrome",
+  "name": "Hypoplastic left heart syndrome",
+  "synonyms": [
+    "HLHS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2248",
+      "url": "https://www.orpha.net/en/disease/detail/2248",
+      "kind": "orphanet"
+    },
+    "S10": {
+      "label": "Ohye 2016: Current Therapy for Hypoplastic Left Heart Syndrome and Related Single Ventricle Lesions",
+      "url": "https://doi.org/10.1161/circulationaha.116.022816",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Yabrodi 2017: Hypoplastic left heart syndrome: from comfort care to long-term survival",
+      "url": "https://doi.org/10.1038/pr.2016.194",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Grossfeld 2019: Hypoplastic Left Heart Syndrome: A New Paradigm for an Old Disease?",
+      "url": "https://doi.org/10.3390/jcdd6010010",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Roeleveld 2018: Hypoplastic left heart syndrome: from fetus to fontan",
+      "url": "https://doi.org/10.1017/s104795111800135x",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Cleveland 2019: The Case for Cardiac Xenotransplantation in Neonates: Is Now the Time to Reconsider Xenotransplantation for Hypoplastic Left Heart Syndrome?",
+      "url": "https://doi.org/10.1007/s00246-018-1998-1",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "March 2017: Parents' perceptions during the transition to home for their child with a congenital heart defect: How can we support families of children with hypoplastic left heart syndrome?",
+      "url": "https://doi.org/10.1111/jspn.12185",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Siciliano 2019: Cognitive Function in Pediatric Hypoplastic Left Heart Syndrome: Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.1093/jpepsy/jsz021",
+      "kind": "review"
+    },
+    "S22": {
+      "label": "Freud 2014: Fetal aortic valvuloplasty for evolving hypoplastic left heart syndrome: postnatal outcomes of the first 100 patients",
+      "url": "https://doi.org/10.1161/circulationaha.114.009032",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Allan 1989: The natural history of the hypoplastic left heart syndrome",
+      "url": "https://doi.org/10.1016/0167-5273(89)90226-x",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Morris 1990: Hypoplastic left heart syndrome: natural history in a geographically defined population",
+      "url": "https://doi.org/10.1542/peds.85.6.977",
+      "kind": "study"
+    },
+    "S36": {
+      "label": "NCT04925024: Evaluation of Lomecel-B™ Injection in Patients With Hypoplastic Left Heart Syndrome (HLHS): A Phase IIb Clinical Trial.",
+      "url": "https://clinicaltrials.gov/study/NCT04925024",
+      "kind": "trial"
+    },
+    "S37": {
+      "label": "NCT02781922: Cardiac Stem/Progenitor Cell Infusion in Univentricular Physiology (APOLLON Trial)",
+      "url": "https://clinicaltrials.gov/study/NCT02781922",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Hypoplastic left heart syndrome is underdevelopment of the structures of the left side of the heart, including the mitral valve, left ventricle, aortic valve, and aortic arch.",
+    "evidence": [
+      {
+        "src": "S11",
+        "quote": "Hypoplastic left heart syndrome (HLHS) is defined as underdevelopment of the structures of the left side of the heart, which includes the mitral valve, left ventricle, aortic valve, and aortic arch."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Palliation can be undertaken through staged operations. The first stage, the Norwood procedure, is performed in the neonatal period. The second stage, a superior cavopulmonary connection, is typically performed at 4 to 6 months of age. The third stage, the Fontan operation, is performed at around 2 to 4 years of age.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Following birth, palliation can be undertaken through staged operations: Norwood (or hybrid) in the 1st week of life, superior cavopulmonary connection at 4-6 months of life, and finally total cavopulmonary connection (Fontan) at 2-4 years of age."
+        },
+        {
+          "src": "S12",
+          "quote": "The first, the Norwood procedure, is performed in the neonatal period, followed by the construction of a Glenn anastomosis at between 4 and 6 months of age, with conversion to the Fontan circulation achieved at around the age of 3 years."
+        }
+      ]
+    },
+    {
+      "text": "An alternative to the Norwood procedure is the hybrid approach, which combines surgical and catheter-based techniques to avoid cardiopulmonary bypass in the newborn period. It is associated with a risk of retrograde aortic arch obstruction.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "An alternative technique known as the hybrid procedure was first reported by Gibbs et al. in 1993. The less intensive approach combines interventional cardiac catheterization with off-cardiopulmonary bypass surgery."
+        },
+        {
+          "src": "S11",
+          "quote": "In children with hybrid anatomy, blood ejected into the pulmonary artery traverses the DA and provides coronary and cerebral blood flow in a retrograde manner, through the native aortic arch. Accordingly, stenosis or obstruction can occur at the sight where the DA connects to the native aorta, a complication that is termed retrograde aortic arch obstruction."
+        }
+      ]
+    },
+    {
+      "text": "Long-term survival is possible, but patients face significant morbidity. After the Fontan operation, complications can include high systemic venous pressures, arrhythmias, protein-losing enteropathy, and plastic bronchitis. Neurodevelopmental outcomes are also a concern, with studies showing lower cognitive scores compared to normative data. Heart transplantation remains an option for those who develop heart failure.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "High systemic venous pressures, abnormal ventricular morphology, thromboembolic events, and recurrent arrhythmias can create a tremendous burden of disease for these children. Exercise intolerance, congestive heart failure, hepatic dysfunction, and disease processes more specific to patients with Fontan physiology such as protein-losing enteropathy and plastic bronchitis are additional complications that can occur and further negatively impact their quality of life."
+        },
+        {
+          "src": "S19",
+          "quote": "Large effects were found for FSIQ (g = -.87, 95% CI [-1.10, -.65], M = 86.88) and PIQ (g = -.89, 95% CI [-1.11, -.68], M = 86.56), and a medium effect was found for VIQ (g = -.61, 95% CI [-.84, -.38], M = 90.82)."
+        },
+        {
+          "src": "S12",
+          "quote": "The only viable option then for long-term survival is heart transplantation."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Incidence",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "HLHS occurs 0.16–0.36 per 1,000 live births and comprises 1.4–3.8% of congenital heart disease."
+        }
+      ],
+      "value": "0.16 to 0.36 per 1,000 live births"
+    },
+    {
+      "text": "Proportion of congenital heart disease",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "HLHS occurs 0.16–0.36 per 1,000 live births and comprises 1.4–3.8% of congenital heart disease."
+        }
+      ],
+      "value": "1.4 to 3.8%"
+    },
+    {
+      "text": "Cause of early cardiac death",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Despite the relatively low incidence, it is responsible for 23% of cardiac deaths occurring in the first week of life."
+        }
+      ],
+      "value": "23% of first-week cardiac deaths"
+    },
+    {
+      "text": "Untreated survival",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "Of the affected children 15 +/- 4% died on the first day of life, 70 +/- 5% died within the first week, and 91 +/- 3% died within 30 days."
+        }
+      ],
+      "value": "91% die within 30 days"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During fetal development, the left side of the heart (including the left ventricle, mitral valve, aortic valve, and aortic arch) does not develop fully.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Hypoplastic left heart syndrome (HLHS) is defined as underdevelopment of the structures of the left side of the heart, which includes the mitral valve, left ventricle, aortic valve, and aortic arch."
+        }
+      ]
+    },
+    {
+      "text": "The right ventricle is used as the main pumping chamber for support of the systemic circulation.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The aim of the revolutionary procedure is to use the right ventricle as the main pumping chamber for support of the system circulation."
+        }
+      ]
+    },
+    {
+      "text": "At birth, the baby depends on the ductus arteriosus, a fetal blood vessel, to stay open to maintain blood flow to the body. If it closes, the baby becomes critically ill.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "At birth, an infant with this anatomy can survive as long as the ductus arteriosus (DA) remains patent and a communication between the left and right atria is present, allowing the right ventricle to maintain cardiac output to the systemic circulation."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Antenatal: The condition can sometimes be detected before birth. In some cases, the left ventricle may appear normal or even dilated in early pregnancy.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "In a fetus, examined initially at 22 weeks gestation, we identified the echocardiographic features of a dilated, hypertrophied and poorly contracting left ventricle."
+        },
+        {
+          "src": "S23",
+          "quote": "Thus, in some forms of the hypoplastic left heart syndrome, the left ventricle can be of normal size or even dilated in early pregnancy."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Prenatal period"
+    },
+    {
+      "text": "Neonatal: The first surgery (Norwood or hybrid) is performed in the first week of life. The interstage period, between the first and second surgeries, is a time of high risk.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Following birth, palliation can be undertaken through staged operations: Norwood (or hybrid) in the 1st week of life, superior cavopulmonary connection at 4-6 months of life, and finally total cavopulmonary connection (Fontan) at 2-4 years of age."
+        },
+        {
+          "src": "S11",
+          "quote": "The period of time between hospital discharge after the Norwood procedure and the stage II surgery, commonly referred to as the interstage period, has been well-recognized as a period of considerably fragility."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn period"
+    },
+    {
+      "text": "Infancy: The second surgery (bidirectional Glenn or hemi-Fontan) is typically performed at 4 to 6 months of age. The third surgery (Fontan) is performed at around 2 to 4 years of age.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Following birth, palliation can be undertaken through staged operations: Norwood (or hybrid) in the 1st week of life, superior cavopulmonary connection at 4-6 months of life, and finally total cavopulmonary connection (Fontan) at 2-4 years of age."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy and early childhood"
+    },
+    {
+      "text": "Childhood and beyond: Children who survive the surgeries are at risk of long-term complications. These include high pressure in the veins returning blood to the heart, abnormal shape of the heart's lower chambers, blood clots, and repeated irregular heartbeats. Some may need a heart transplant.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "High systemic venous pressures, abnormal ventricular morphology, thromboembolic events, and recurrent arrhythmias can create a tremendous burden of disease for these children."
+        },
+        {
+          "src": "S12",
+          "quote": "The only viable option then for long-term survival is heart transplantation."
+        }
+      ],
+      "age": "Childhood and beyond",
+      "title": "Long-term"
+    }
+  ],
+  "body": [
+    {
+      "text": "The left ventricle, mitral valve, aortic valve, and aortic arch are underdeveloped. The systemic right ventricle may fail over time.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Hypoplastic left heart syndrome (HLHS) is defined as underdevelopment of the structures of the left side of the heart, which includes the mitral valve, left ventricle, aortic valve, and aortic arch."
+        },
+        {
+          "src": "S12",
+          "quote": "over time, the systemic right ventricle may fail, leading to premature death without additional interventions."
+        }
+      ],
+      "part": "Heart",
+      "name": "Cardiovascular system"
+    },
+    {
+      "text": "Blood flow to the lungs needs careful balancing. Ideally, the single right ventricle sends equal amounts of blood to the lungs and the rest of the body. This is a 1:1 ratio. Other complications can also occur. These are more specific to people with Fontan circulation. They include protein-losing enteropathy and plastic bronchitis.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Ideally, blood flow generated by the single right ventricle will be “balanced,” so that similar amounts of blood will flow to the pulmonary and systemic circulations, i.e., at a 1:1 ratio."
+        },
+        {
+          "src": "S11",
+          "quote": "disease processes more specific to patients with Fontan physiology such as protein-losing enteropathy and plastic bronchitis are additional complications that can occur and further negatively impact their quality of life."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Respiratory system"
+    },
+    {
+      "text": "Children with hypoplastic left heart syndrome have a higher chance of learning problems. Tests show lower scores for overall intelligence, verbal intelligence, and performance intelligence than usual. This may be because of long-term brain injury, or because they do not make the expected gains as they get older.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Large effects were found for FSIQ (g = -.87, 95% CI [-1.10, -.65], M = 86.88) and PIQ (g = -.89, 95% CI [-1.11, -.68], M = 86.56), and a medium effect was found for VIQ (g = -.61, 95% CI [-.84, -.38], M = 90.82)."
+        },
+        {
+          "src": "S19",
+          "quote": "Deficits in FSIQ may reflect chronic brain injury or failure to make expected gains as children age."
+        }
+      ],
+      "part": "Brain",
+      "name": "Neurological system"
+    },
+    {
+      "text": "The Fontan circulation can lead to hepatic dysfunction. This is a long-term complication that can affect the child's quality of life.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Exercise intolerance, congestive heart failure, hepatic dysfunction, and disease processes more specific to patients with Fontan physiology such as protein-losing enteropathy and plastic bronchitis are additional complications that can occur and further negatively impact their quality of life."
+        }
+      ],
+      "part": "Liver",
+      "name": "Hepatic system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Prenatal diagnosis: In some cases, the left ventricle may appear normal or even dilated in early pregnancy, which can make the diagnosis difficult and lead to it being missed.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "Thus, in some forms of the hypoplastic left heart syndrome, the left ventricle can be of normal size or even dilated in early pregnancy. This may mean that the more subtle sign of poor left ventricular contraction could be overlooked in a routine four-chamber view obstetric scan."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "The Norwood procedure is the first stage of surgical palliation. It is performed in the neonatal period. The right ventricle is used as the main pumping chamber for the systemic circulation.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The aim of the revolutionary procedure is to use the right ventricle as the main pumping chamber for support of the system circulation."
+        },
+        {
+          "src": "S12",
+          "quote": "The first, the Norwood procedure, is performed in the neonatal period, followed by the construction of a Glenn anastomosis at between 4 and 6 months of age, with conversion to the Fontan circulation achieved at around the age of 3 years."
+        }
+      ],
+      "name": "Norwood procedure",
+      "use": "First stage of surgical palliation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "The Fontan operation is the third and final stage of surgical palliation. It is performed at around 2 to 4 years of age.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Following birth, palliation can be undertaken through staged operations: Norwood (or hybrid) in the 1st week of life, superior cavopulmonary connection at 4-6 months of life, and finally total cavopulmonary connection (Fontan) at 2-4 years of age."
+        }
+      ],
+      "name": "Fontan operation",
+      "use": "Third and final stage of surgical palliation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Heart transplant is an option for people with hypoplastic left heart syndrome for long-term survival. It is limited by the shortage of donor hearts and by deaths that can happen while waiting.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The only viable option then for long-term survival is heart transplantation."
+        },
+        {
+          "src": "S15",
+          "quote": "heart transplantation for neonates is greatly limited by the critical shortage of donor hearts, and by the associated mortality of the long pre-transplant waiting period."
+        }
+      ],
+      "name": "Heart transplantation",
+      "use": "For long-term survival",
+      "watch": "Limited by donor heart shortage and waiting list mortality.",
+      "standing": "In use"
+    },
+    {
+      "text": "Prostaglandin E1 (PGE1) is used to maintain the patency of the ductus arteriosus. It is not a long-term solution.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "In 1979, Yabek and Mann described the first reported use of prostaglandin E 1 (PGE 1 ) to maintain ductal patency in a patient with HLHS. Continuous infusion of PGE 1 , however, is not a long-term solution."
+        }
+      ],
+      "name": "Prostaglandin E1 (PGE1)",
+      "use": "To maintain ductal patency",
+      "watch": "Not a long-term solution.",
+      "standing": "In use"
+    },
+    {
+      "text": "Lomecel-B is being studied in a phase IIb trial. The trial tests whether it works in treating people with hypoplastic left heart syndrome and gathers more information about its safety.",
+      "evidence": [
+        {
+          "src": "S36",
+          "quote": "The purpose of this study is to test whether Lomecel-B™ works in treating patients with hypoplastic left heart syndrome (HLHS) and to gather additional information about the safety of Lomecel-B."
+        }
+      ],
+      "name": "Lomecel-B",
+      "use": "To treat HLHS",
+      "watch": "Safety and efficacy are still being studied.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Autologous cardiac stem cells, called JRM-001, are being studied in a phase 3 trial. The trial looks at the effectiveness and safety of injecting them into the heart's arteries after reconstructive surgery in children with a single working ventricle.",
+      "evidence": [
+        {
+          "src": "S37",
+          "quote": "The purpose of this study is to evaluate the efficacy and safety of intracoronary injection of JRM-001 after reconstructive surgery in pediatric patients with functional single ventricle"
+        },
+        {
+          "src": "S37",
+          "quote": "Cardiac Stem/Progenitor Cell Infusion in Univentricular Physiology (APOLLON Trial). Status: RECRUITING. Phase: PHASE3."
+        }
+      ],
+      "name": "Autologous cardiac stem cells (JRM-001)",
+      "use": "To improve cardiac function",
+      "watch": "Safety and efficacy are still being studied.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Fetal aortic valvuloplasty is being studied as a way to stop severe aortic valve narrowing from becoming hypoplastic left heart syndrome. A study of the first 100 patients showed encouraging short-term and intermediate-term survival for those who achieved a two-ventricle circulation.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Short- and intermediate-term survival among patients who underwent fetal aortic valvuloplasty and achieved a BV circulation postnatally is encouraging."
+        },
+        {
+          "src": "S22",
+          "quote": "We included 100 patients who underwent fetal aortic valvuloplasty for severe midgestation aortic stenosis with evolving HLHS from March 2000 to January 2013."
+        }
+      ],
+      "name": "Fetal aortic valvuloplasty",
+      "use": "To prevent progression to HLHS",
+      "watch": "Morbidity still exists, and ongoing assessment is warranted.",
+      "standing": "In trials"
+    },
+    {
+      "text": "This is the second operation in the staged plan, usually done around 4 to 6 months of age. It connects the vein from the upper body to the lung arteries, so blood from the upper body can reach the lungs without passing through the heart first.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Following birth, palliation can be undertaken through staged operations: Norwood (or hybrid) in the 1st week of life, superior cavopulmonary connection at 4-6 months of life, and finally total cavopulmonary connection (Fontan) at 2-4 years of age."
+        },
+        {
+          "src": "S11",
+          "quote": "In the current era, the procedure has been modified slightly and is commonly referred to as a bidirectional Glenn, and has become the standard of care as the second stage operation for patients with HLHS."
+        },
+        {
+          "src": "S11",
+          "quote": "The bidirectional Glenn operation consists of connecting superior the vena cava to the cranial portion of right pulmonary artery to provide blood flow to both pulmonary branches."
+        },
+        {
+          "src": "S11",
+          "quote": "During the stage II operation, only systemic venous return from the upper body is directed into the pulmonary circulation via the superior cavopulmonary anastomosis."
+        }
+      ],
+      "name": "Bidirectional Glenn shunt",
+      "use": "Second stage of the staged operations for hypoplastic left heart syndrome",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "How hypoplastic left heart syndrome is passed from parent to child is unknown. There is strong evidence for a genetic part, but a specific genetic cause is only known in a small group of patients. This fits a multifactorial cause.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S12",
+          "quote": "Although there is strong evidence for a genetic component, a specific genetic cause is only known in a small subset of patients, consistent with a multifactorial etiology for the syndrome."
+        }
+      ],
+      "q": "Is HLHS inherited?"
+    },
+    {
+      "text": "There is a higher occurrence of congenital heart defects in first-degree relatives of people with hypoplastic left heart syndrome.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "However, there was an increased occurrence of congenital heart defects in first-degree relatives of probands with hypoplastic left heart syndrome."
+        }
+      ],
+      "q": "What is the risk for my other children?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Parents of children with hypoplastic left heart syndrome report stress and anxiety linked to caring for their child. They also voice concerns with feeding their child, learning medical skills and knowledge, and a disrupted relationship between parents and their child.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Many parents voiced their concerns with feeding their child, learning medical skills and knowledge, reported a disrupted relationship between parents and their child, and identified stress and anxiety associated with taking care of a child with a CHD."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Children with hypoplastic left heart syndrome may have exercise intolerance. This is a long-term complication that can affect their quality of life.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Exercise intolerance, congestive heart failure, hepatic dysfunction, and disease processes more specific to patients with Fontan physiology such as protein-losing enteropathy and plastic bronchitis are additional complications that can occur and further negatively impact their quality of life."
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "As more children with HLHS live into adulthood, we need to know what happens to them over the long term. This includes whether they survive, how much the condition affects their daily lives, how their minds and bodies develop, how they get on with other people, and how good their life feels.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "As this population grows, it becomes increasingly important to understand the longer-term outcomes of these Fontan patients, not only in terms of survival, but also in terms of the burden of disease, neurodevelopmental outcomes, psychosocial development, and quality of life."
+        }
+      ],
+      "title": "Getting older"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the hybrid procedure a better option than the Norwood procedure?",
+      "a": {
+        "text": "Some people who support this mixed plan want better short-term survival and better long-term results, such as brain development. They say that not using the heart-lung machine in the first weeks of life may help.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "Proponents of this approach hope to improve not only short-term survival, but also potentially longer-term outcomes, such as neurodevelopment, as well."
+          },
+          {
+            "src": "S11",
+            "quote": "The avoidance of cardiopulmonary bypass is another appealing aspect of the hybrid procedure, as the use of cardiopulmonary bypass in the newborn period has been associated with abnormal neurocognitive development."
+          }
+        ]
+      },
+      "b": {
+        "text": "But most hospitals only use the mixed plan for their most fragile newborns. For most children with hypoplastic left heart syndrome, they use the older, well-known Norwood operation. The mixed plan will probably need more careful study before it is used more widely.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "Despite these encouraging results, most centers restrict use of the hybrid procedure to their most fragile neonates and rely on the more traditional and established Norwood procedure for the majority of their children with HLHS. The hybrid procedure will likely need to be subjected to more rigorous study, akin to what was accomplished with the SVR Trial, before more widespread application occurs."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of HLHS does my child have, and how does that affect their treatment options?",
+        "What are the risks and benefits of the Norwood procedure versus the hybrid procedure for my child?",
+        "What should I expect in the hospital after the first surgery?"
+      ]
+    },
+    {
+      "when": "During the interstage period",
+      "qs": [
+        "What are the warning signs that I should look for at home that would mean I need to call the team or go to the hospital?",
+        "How often will we need to have check-ups and tests before the second surgery?",
+        "What can I do to help my child eat and grow well during this time?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What are the long-term complications we should watch for after the Fontan operation?",
+        "How will my child's heart condition affect their ability to exercise and participate in school activities?",
+        "What kind of support is available for our family to help us cope with the stress and anxiety of caring for our child?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "In most cases, we do not know the exact genetic cause of HLHS. This may reflect a multifactorial etiology for the syndrome.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "In most cases, therefore, the specific genetic etiology remains unknown. This may reflect a multifactorial etiology for the syndrome."
+        }
+      ]
+    },
+    {
+      "text": "We do not know what causes the different forms of HLHS to develop. It is also not clear how a left heart chamber that is stretched, thin-walled, and weak in early pregnancy can become the thickened left heart chamber seen in the form with a narrow mitral valve.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Of greater significance is that, to date, the mechanisms underlying the development of any of the different variants remain unknown."
+        },
+        {
+          "src": "S12",
+          "quote": "An important unanswered question is how, at least in some cases, a dilated thin-walled and poorly functioning left ventricle, as seen early in fetal development, evolves into the typical thickened left ventricle as seen in the variant of the syndrome with mitral stenosis."
+        }
+      ]
+    },
+    {
+      "text": "We do not know how useful each part of a home monitoring plan is between hospital stays. Most people agree that this kind of monitoring helps children with hypoplastic left heart syndrome do well now, but the value of each individual part of these programs is still unclear.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Hence, although there should be little debate regarding the positive impact of intensive interstage home monitoring on contemporary outcomes for children with HLHS, the value of each of the individual components of these programs remains unclear."
+        }
+      ]
+    }
+  ]
+}

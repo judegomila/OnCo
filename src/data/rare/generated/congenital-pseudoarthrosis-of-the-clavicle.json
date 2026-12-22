@@ -1,0 +1,468 @@
+{
+  "orpha": "66630",
+  "slug": "congenital-pseudoarthrosis-of-the-clavicle",
+  "name": "Congenital pseudoarthrosis of the clavicle",
+  "synonyms": [
+    "Congenital pseudarthrosis of the clavicle"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:66630",
+      "url": "https://www.orpha.net/en/disease/detail/66630",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Alsaeed 2021: Surgical Management of Congenital Pseudoarthrosis of the Clavicle: A Review of Current Concepts",
+      "url": "https://doi.org/10.7759/cureus.18482",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Da 2024: Surgical Technique for Management of Congenital Pseudarthrosis of the Clavicle",
+      "url": "https://doi.org/10.1016/j.eats.2024.103043",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Depaoli 2022: Congenital Pseudarthrosis of the Clavicle in Children: A Systematic Review",
+      "url": "https://doi.org/10.3390/children9020147",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Giwnewer 2018: Congenital pseudoarthrosis of the clavicle: Should we reconsider timing and fixation method?",
+      "url": "https://doi.org/10.1177/2309499018799539",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Rehm 2023: The incidence of congenital pseudarthrosis of the clavicle and review of the literature",
+      "url": "https://doi.org/10.1097/bpb.0000000000001024",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Assouto 2022: Congenital pseudarthrosis of the clavicle: a systematic review",
+      "url": "https://doi.org/10.1007/s00264-022-05470-6",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Congenital pseudoarthrosis of the clavicle is a rare bone problem. It happens when the middle part of the collarbone does not join up correctly. Doctors often do not spot this issue until a child is three to five years old. At that age, surgery is frequently suggested.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "CPC is a rare deformity of the middle third of the clavicle not often identified until three to five years of age, at which time surgery is often recommended."
+      },
+      {
+        "src": "S4",
+        "quote": "Congenital pseudoarthrosis of the clavicle is a rare condition due to the failure of the union process of the ossification nuclei of the clavicle."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital pseudoarthrosis of the clavicle (CPC) is a rare skeletal condition where the two ossification centers of the clavicle fail to fuse, resulting in a false joint or non-union in the middle third of the bone. It is typically right-sided and has no clear sex predominance or predisposing factors. The condition is often not identified until the child is three to five years old, at which time surgery is often recommended.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Congenital pseudoarthrosis of the clavicle is a rare condition due to the failure of the union process of the ossification nuclei of the clavicle."
+        },
+        {
+          "src": "S4",
+          "quote": "The condition was typically right sided, showed no sex predominance and no clear predisposing factors."
+        },
+        {
+          "src": "S2",
+          "quote": "CPC is a rare deformity of the middle third of the clavicle not often identified until three to five years of age, at which time surgery is often recommended."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause of CPC is not fully understood, with multiple proposed causes in the literature. Spontaneous union is unknown, meaning the bone does not heal on its own. Consequently, any desired union requires surgical intervention involving open reduction and bone grafting. The most common indication for surgery is the cosmetic appearance of the irregularity, though pain, shoulder dysfunction, and prevention of complications are also reasons for treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Congenital pseudarthrosis of the clavicle is a rare phenomenon with multiple proposed causes."
+        },
+        {
+          "src": "S5",
+          "quote": "Spontaneous union is unknown, and consequently any desired union requires open reduction and bone grafting."
+        },
+        {
+          "src": "S2",
+          "quote": "The most common indication for surgery is cosmetic appearance, but other indications include pain, shoulder dysfunction, and prevention of complications later in life."
+        }
+      ]
+    },
+    {
+      "text": "Surgery usually means removing the false joint and the damaged bone, adding a bone graft (often the patient’s own bone from the hip), and fixing the bone with plates or pins. Reviews of studies suggest the bone joins in about 87.4% of cases, but major problems happen in about 15.7%. Using the patient’s own bone seems to help the bone join more often than using donated bone, animal bone, or no graft.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surgical intervention involves the resection and excision of the pseudoarthrosis, bone grafting (most commonly autologous tissue from the iliac crest), and internal fixation using plates or Kirschner wires (K-wires)."
+        },
+        {
+          "src": "S4",
+          "quote": "We confirm the generally satisfactory results of surgery, demonstrating that successful union is achievable in 87.4% of cases with a prevalence of 15.7% of major complications."
+        },
+        {
+          "src": "S7",
+          "quote": "The rate of consolidation was higher with autograft than with allograft, xenograft, or no graft (p = 0.00001), and was 100% for vascularized graft."
+        }
+      ]
+    },
+    {
+      "text": "Because the condition is so rare, there is no agreed best time or type of surgery. Some writers suggest operating at 3 to 5 years, while others suggest waiting until after age 7. A review of 191 patients found that those whose bone had joined by the last check-up were older at surgery. One review found fewer problems and better long-term results with plates.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In the event of surgical indication for congenital pseudarthrosis of the clavicle, it is recommended to perform autograft and stable fixation (level 4) after seven years old (level 4)."
+        },
+        {
+          "src": "S5",
+          "quote": "Many authors recommend performing the operation at the age of 3-5 years and using different fixation methods."
+        },
+        {
+          "src": "S7",
+          "quote": "The mean age at surgery was higher for patients who healed at the last follow-up (118 vs. 61 months, p = 0.001)."
+        },
+        {
+          "src": "S2",
+          "quote": "Plate fixation tends to have fewer complications and better long-term outcomes."
+        },
+        {
+          "src": "S7",
+          "quote": "30 were selected, reporting 191 patients and 194 clavicles."
+        }
+      ]
+    },
+    {
+      "text": "One study found it in 1 in 17,481 live births. A review found it was usually on the right side. A recent review could not find reliable proof that left-sided CPC is associated with dextrocardia. The condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We found five cases of CPC, two from the electronic database and three from our imaging review, giving an incidence of 1 of 17 481 livebirths."
+        },
+        {
+          "src": "S4",
+          "quote": "The condition was typically right sided, showed no sex predominance and no clear predisposing factors."
+        },
+        {
+          "src": "S6",
+          "quote": "We report the first CPC incidence of 0.0057%, provide the by far most inclusive CPC epidemiology based on 429 patients and could not find reliable proof that there has ever been a patient with left-sided CPC which was associated with dextrocardia."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Incidence",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We found five cases of CPC, two from the electronic database and three from our imaging review, giving an incidence of 1 of 17 481 livebirths."
+        }
+      ],
+      "value": "1 in 17,481"
+    },
+    {
+      "text": "Surgical Union Rate",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We confirm the generally satisfactory results of surgery, demonstrating that successful union is achievable in 87.4% of cases with a prevalence of 15.7% of major complications."
+        }
+      ],
+      "value": "87.4%"
+    },
+    {
+      "text": "Typical Side",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The condition was typically right sided, showed no sex predominance and no clear predisposing factors."
+        }
+      ],
+      "value": "Right-sided"
+    },
+    {
+      "text": "Age of Identification",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CPC is a rare deformity of the middle third of the clavicle not often identified until three to five years of age, at which time surgery is often recommended."
+        }
+      ],
+      "value": "3-5 years"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The two ossification centers of the clavicle fail to fuse properly during development.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Congenital pseudoarthrosis of the clavicle is a rare condition due to the failure of the union process of the ossification nuclei of the clavicle."
+        }
+      ]
+    },
+    {
+      "text": "This results in a false joint or non-union in the middle third of the collarbone.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Congenital pseudoarthrosis of the clavicle is a rare condition due to the failure of the union process of the ossification nuclei of the clavicle."
+        },
+        {
+          "src": "S2",
+          "quote": "CPC is a rare deformity of the middle third of the clavicle not often identified until three to five years of age, at which time surgery is often recommended."
+        }
+      ]
+    },
+    {
+      "text": "The condition is often not noticed until the child is three to five years old, at which time surgery is often recommended.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CPC is a rare deformity of the middle third of the clavicle not often identified until three to five years of age, at which time surgery is often recommended."
+        }
+      ]
+    },
+    {
+      "text": "Spontaneous union is unknown, so the bone does not heal on its own.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Spontaneous union is unknown, and consequently any desired union requires open reduction and bone grafting."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Neonatal to Infancy: The condition is present at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy, Neonatal."
+        }
+      ],
+      "age": "Neonatal to Infancy",
+      "title": "Present at birth"
+    },
+    {
+      "text": "3-5 years: The condition is often identified at this age, and surgery is frequently recommended.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CPC is a rare deformity of the middle third of the clavicle not often identified until three to five years of age, at which time surgery is often recommended."
+        }
+      ],
+      "age": "3-5 years",
+      "title": "Often identified"
+    },
+    {
+      "text": "Adolescence: Pain is a less common indication for surgery, but it is particularly seen in adolescent patients.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Surgical management is typically indicated either because of the cosmetic appearance of the irregularity or, less commonly, for pain, particularly in adolescent patients."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Pain may appear"
+    }
+  ],
+  "body": [
+    {
+      "text": "The middle third of the collarbone fails to join, resulting in a deformity or false joint.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Congenital pseudoarthrosis of the clavicle is a rare condition due to the failure of the union process of the ossification nuclei of the clavicle."
+        },
+        {
+          "src": "S2",
+          "quote": "CPC is a rare deformity of the middle third of the clavicle not often identified until three to five years of age, at which time surgery is often recommended."
+        }
+      ],
+      "part": "Clavicle",
+      "name": "Collarbone"
+    },
+    {
+      "text": "Shoulder dysfunction can occur, which is one of the indications for surgery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common indication for surgery is cosmetic appearance, but other indications include pain, shoulder dysfunction, and prevention of complications later in life."
+        }
+      ],
+      "part": "Shoulder",
+      "name": "Shoulder"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is often not identified until the child is three to five years old, at which time surgery is often recommended.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CPC is a rare deformity of the middle third of the clavicle not often identified until three to five years of age, at which time surgery is often recommended."
+        }
+      ]
+    },
+    {
+      "text": "Radiological studies of the clavicles can be used to identify the condition, including reviewing imaging for unrecorded cases.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We reviewed the imaging which included one or both clavicles to search for unrecorded CPC cases and reviewed all retrievable CPC publications listed in PubMed and publications quoted within these publications going back to 1910."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "Surgery is an accepted treatment for congenital pseudoarthrosis of the clavicle (CPC). It involves removing the false joint and damaged bone, adding a bone graft, and fixing the bone.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nowadays, surgical intervention is an accepted treatment for congenital pseudoarthrosis of the clavicle (CPC)."
+        },
+        {
+          "src": "S2",
+          "quote": "Surgical intervention involves the resection and excision of the pseudoarthrosis, bone grafting (most commonly autologous tissue from the iliac crest), and internal fixation using plates or Kirschner wires (K-wires)."
+        },
+        {
+          "src": "S4",
+          "quote": "We confirm the generally satisfactory results of surgery, demonstrating that successful union is achievable in 87.4% of cases with a prevalence of 15.7% of major complications."
+        }
+      ],
+      "name": "Surgery",
+      "use": "To achieve bone union",
+      "watch": "Major complications occur in 15.7% of cases.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not inherited, and there are no clear predisposing factors.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S4",
+          "quote": "The condition was typically right sided, showed no sex predominance and no clear predisposing factors."
+        }
+      ],
+      "q": "Is this inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The most common indication for surgery is the cosmetic appearance of the irregularity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common indication for surgery is cosmetic appearance, but other indications include pain, shoulder dysfunction, and prevention of complications later in life."
+        }
+      ],
+      "title": "Cosmetic appearance"
+    },
+    {
+      "text": "Pain and shoulder dysfunction are other indications for surgery.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common indication for surgery is cosmetic appearance, but other indications include pain, shoulder dysfunction, and prevention of complications later in life."
+        }
+      ],
+      "title": "Pain and movement"
+    }
+  ],
+  "differ": [
+    {
+      "q": "When should surgery be performed?",
+      "a": {
+        "text": "Some writers suggest doing the operation when the child is 3 to 5 years old.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Many authors recommend performing the operation at the age of 3-5 years and using different fixation methods."
+          }
+        ]
+      },
+      "b": {
+        "text": "A systematic review recommends performing autograft and stable fixation after seven years old.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "In the event of surgical indication for congenital pseudarthrosis of the clavicle, it is recommended to perform autograft and stable fixation (level 4) after seven years old (level 4)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "How do you know this is congenital pseudoarthrosis of the clavicle?",
+        "What are the chances of the bone healing on its own?",
+        "What other conditions could this be?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the benefits and risks of surgery?",
+        "What type of bone graft would you use?",
+        "What is the expected recovery time?"
+      ]
+    },
+    {
+      "when": "Follow-up",
+      "qs": [
+        "How often will we need to see the doctor after surgery?",
+        "What signs should we watch for that might mean the bone is not healing?",
+        "When can my child return to normal activities?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of CPC is not fully understood, and several possible causes have been suggested.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Congenital pseudarthrosis of the clavicle is a rare phenomenon with multiple proposed causes."
+        }
+      ]
+    },
+    {
+      "text": "Spontaneous union is unknown, meaning it is not known if the bone can heal on its own.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Spontaneous union is unknown, and consequently any desired union requires open reduction and bone grafting."
+        }
+      ]
+    },
+    {
+      "text": "There is no reliable proof that left-sided CPC is linked to dextrocardia.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "We report the first CPC incidence of 0.0057%, provide the by far most inclusive CPC epidemiology based on 429 patients and could not find reliable proof that there has ever been a patient with left-sided CPC which was associated with dextrocardia."
+        }
+      ]
+    }
+  ]
+}

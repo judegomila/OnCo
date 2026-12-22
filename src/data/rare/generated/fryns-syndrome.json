@@ -1,0 +1,371 @@
+{
+  "orpha": "2059",
+  "slug": "fryns-syndrome",
+  "name": "Fryns syndrome",
+  "synonyms": [
+    "Diaphragmatic hernia-facial dysmorphism-distal limb anomalies syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2059",
+      "url": "https://www.orpha.net/en/disease/detail/2059",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Slavotinek 2004: Fryns syndrome: a review of the phenotype and diagnostic guidelines",
+      "url": "https://doi.org/10.1002/ajmg.a.20381",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Ronzoni 2022: Prenatal ultrasound findings associated with PIGW variants: One more piece in the FRYNS syndrome puzzle? PIGW-related prenatal findings",
+      "url": "https://doi.org/10.1002/pd.6204",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Kosinski 2021: Diaphragmatic Hernia as a Prenatal Feature of Glycosylphosphatidylinositol Biosynthesis Defects and the Overlap With Fryns Syndrome - Literature Review",
+      "url": "https://doi.org/10.3389/fgene.2021.674722",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Dentici 2009: A 6-year-old child with Fryns syndrome: further delineation of the natural history of the condition in survivors",
+      "url": "https://doi.org/10.1016/j.ejmg.2009.09.008",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Fryns syndrome is a rare inherited condition that affects the lungs, face, and body before birth. It is linked to a hole in the muscle that separates the chest and tummy, and to smaller than usual lungs.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Fryns syndrome (FS) is the commonest autosomal recessive syndrome associated with congenital diaphragmatic hernia (CDH) and comprises CDH, pulmonary hypoplasia, craniofacial anomalies, distal limb hypoplasia, and internal malformations."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Fryns syndrome is an autosomal recessive condition. It is the most common inherited syndrome linked to a hole in the diaphragm, the muscle that separates the chest from the tummy. The lungs may also be smaller than usual.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fryns syndrome (FS) is the commonest autosomal recessive syndrome associated with congenital diaphragmatic hernia (CDH) and comprises CDH, pulmonary hypoplasia, craniofacial anomalies, distal limb hypoplasia, and internal malformations."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause of Fryns syndrome has not been established. Research suggests that genes involved in building a part of cells called glycosylphosphatidylinositol (GPI) may be involved, including PIGN and PIGW.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Despite it was reported first in 1979, its exact etiology has not been established to date."
+        },
+        {
+          "src": "S4",
+          "quote": "We suggest that also PIGW could be involved in Fryns/Fryns-like phenotypes."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: PIGN."
+        }
+      ]
+    },
+    {
+      "text": "Doctors often look for a combination of signs to make a diagnosis. A hole in the diaphragm along with short fingers or small nails is a strong sign of Fryns syndrome. A high roof of the mouth is also a common feature.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We conclude that CDH with brachytelephalangy and/or nail hypoplasia is strongly suggestive of the diagnosis and that pulmonary hypoplasia, craniofacial dysmorphism, orofacial clefting, and polyhydramnios are sufficiently frequent to be diagnostically useful."
+        },
+        {
+          "src": "S1",
+          "quote": "High palate: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be found before birth using ultrasound. Doctors may see a hole in the diaphragm, or changes in the brain, face, bones, and urinary system.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Prenatal findings shared by all the three pregnancies included facial dysmorphisms, brain malformations of the posterior fossa, skeletal and genitourinary anomalies."
+        },
+        {
+          "src": "S5",
+          "quote": "With this review, we would like to draw attention to the prenatal presentation of multiple congenital anomalies syndromes, resulting from defects in the synthesis of glycosylphosphatidylinositol anchors, to be considered in a prenatal assessment of fetuses with DH and Fryns-like phenotype."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is at birth in France",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, France: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "Main body part affected",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fryns syndrome (FS) is the commonest autosomal recessive syndrome associated with congenital diaphragmatic hernia (CDH)"
+        }
+      ],
+      "value": "Diaphragm"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Before birth"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Problems with how cells build a part called a GPI anchor are linked to Fryns syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "resulting from defects in the synthesis of glycosylphosphatidylinositol anchors"
+        }
+      ]
+    },
+    {
+      "text": "A hole in the diaphragm is a feature of Fryns syndrome that is present at birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Fryns syndrome (FS) is the commonest autosomal recessive syndrome associated with congenital diaphragmatic hernia (CDH)"
+        }
+      ]
+    },
+    {
+      "text": "The lungs may be smaller than usual, a feature called pulmonary hypoplasia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "comprises CDH, pulmonary hypoplasia, craniofacial anomalies, distal limb hypoplasia, and internal malformations."
+        }
+      ]
+    },
+    {
+      "text": "The baby may also have changes to their face, fingers, and other organs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "craniofacial anomalies, distal limb hypoplasia, and internal malformations."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: Doctors may see changes in the face, brain, bones, and urinary system on an ultrasound.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Prenatal findings shared by all the three pregnancies included facial dysmorphisms, brain malformations of the posterior fossa, skeletal and genitourinary anomalies."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Prenatal"
+    },
+    {
+      "text": "Some children who survive the first few months may have neurological impairment, which can range from mild to severe, and seizures.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Neurological impairment ranging from mild to severe was present in all patients, while seizures manifested in one third of them, often in association with central nervous system malformations."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The lungs may be smaller than usual, a feature called pulmonary hypoplasia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "comprises CDH, pulmonary hypoplasia, craniofacial anomalies, distal limb hypoplasia, and internal malformations."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Pulmonary hypoplasia"
+    },
+    {
+      "text": "The face may have a high roof of the mouth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "High palate: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Craniofacial anomalies"
+    },
+    {
+      "text": "The fingers may be short and the nails may be small or missing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "CDH with brachytelephalangy and/or nail hypoplasia is strongly suggestive of the diagnosis"
+        }
+      ],
+      "part": "Fingers and nails",
+      "name": "Distal limb hypoplasia"
+    },
+    {
+      "text": "The brain may have extra fluid or missing parts.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Other distinctive malformations that are consistent with FS include ventricular dilatation or hydrocephalus, agenesis of the corpus callosum"
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain malformations"
+    },
+    {
+      "text": "The kidneys may have multicystic kidney dysplasia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Multicystic kidney dysplasia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney issues"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A hole in the diaphragm with short fingers or small nails is a strong sign of Fryns syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We conclude that CDH with brachytelephalangy and/or nail hypoplasia is strongly suggestive of the diagnosis"
+        }
+      ]
+    },
+    {
+      "text": "Other distinctive malformations that are consistent with Fryns syndrome include changes in the brain, kidneys, and heart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Other distinctive malformations that are consistent with FS include ventricular dilatation or hydrocephalus, agenesis of the corpus callosum, neuronal or cerebellar heterotopias, abnormalities of the aorta, renal cysts, dilatation of the ureters, bicornuate uterus, renal dysplasia, proximal thumbs, and broad clavicles."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Fryns syndrome can look like other conditions that cause a hole in the diaphragm. Doctors look for the specific combination of face and finger signs to tell them apart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We conclude that CDH with brachytelephalangy and/or nail hypoplasia is strongly suggestive of the diagnosis"
+        }
+      ],
+      "name": "Other diaphragm conditions"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Fryns syndrome is passed down in an autosomal recessive way. This means a child must get two changed copies of the gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it passed down?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children who survive the first few months may have neurological impairment and seizures.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Neurological impairment ranging from mild to severe was present in all patients, while seizures manifested in one third of them, often in association with central nervous system malformations."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What are the main signs of Fryns syndrome in my child?",
+        "What tests do we need to check the lungs and other organs?",
+        "Who will be on the team to care for my child?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What are the risks of surgery for my child?",
+        "How will my child's breathing be managed after surgery?",
+        "What should we expect during recovery?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the chances of this happening again in our family?",
+        "What kind of learning or development support will my child need?",
+        "How can we find other families who have gone through this?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of Fryns syndrome is still not fully understood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Despite it was reported first in 1979, its exact etiology has not been established to date."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet clear how common the condition is worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    }
+  ]
+}

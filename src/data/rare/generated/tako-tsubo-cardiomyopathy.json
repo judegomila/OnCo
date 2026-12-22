@@ -1,0 +1,599 @@
+{
+  "orpha": "66529",
+  "slug": "tako-tsubo-cardiomyopathy",
+  "name": "Tako-Tsubo cardiomyopathy",
+  "synonyms": [
+    "Ampulla cardiomyopathy",
+    "Apical ballooning syndrome",
+    "Ballooning cardiomyopathy",
+    "Broken heart syndrome",
+    "Stress cardiomyopathy",
+    "Tako-Tsubo syndrome",
+    "Takotsubo cardiomyopathy",
+    "Takotsubo syndrome",
+    "Transient left ventricular apical ballooning syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S3": {
+      "label": "Sethi 2022: Broken Heart Syndrome: Evolving Molecular Mechanisms and Principles of Management",
+      "url": "https://doi.org/10.3390/jcm12010125",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Boyd 2020: Takotsubo cardiomyopathy: Review of broken heart syndrome",
+      "url": "https://doi.org/10.1097/01.jaa.0000654368.35241.fc",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Zvonarev 2019: Takotsubo Cardiomyopathy: Medical and Psychiatric Aspects. Role of Psychotropic Medications in the Treatment of Adults with \"Broken Heart\" Syndrome",
+      "url": "https://doi.org/10.7759/cureus.5177",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Salamanca 2023: Takotsubo syndrome: unravelling the enigma of the broken heart syndrome?-a narrative review",
+      "url": "https://doi.org/10.21037/cdt-23-283",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Parodi 2011: Natural history of tako-tsubo cardiomyopathy",
+      "url": "https://doi.org/10.1378/chest.10-1041",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "NCT05946772: Cyclosporine In Takotsubo Syndrome",
+      "url": "https://clinicaltrials.gov/study/NCT05946772",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Tako-Tsubo cardiomyopathy is a sudden, temporary weakening of the heart's main pumping chamber, usually after a strong emotional or physical stress. It looks like a heart attack on tests, but the main heart arteries are not blocked.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Broken Heart Syndrome, also known as Takotsubo Syndrome (TS), is sudden and transient dysfunction of the left and/or right ventricle which often mimics Acute Coronary Syndrome (ACS)."
+      },
+      {
+        "src": "S4",
+        "quote": "Takotsubo cardiomyopathy, also known as broken heart syndrome, apical ballooning syndrome, or stress cardiomyopathy, occurs when a stressful emotional or physical event causes the left ventricle of the heart to dilate, leading to acute heart failure."
+      },
+      {
+        "src": "S4",
+        "quote": "The syndrome presents with similar ECG and biomarker indications, so it often goes undiagnosed until coronary angiography is performed and reveals no blockage."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Tako-Tsubo cardiomyopathy is an acute, reversible condition where the left ventricle temporarily weakens, often after a stressful trigger. It closely mimics a heart attack, with similar symptoms and test results, but the coronary arteries are typically not blocked.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Broken Heart Syndrome, also known as Takotsubo Syndrome (TS), is sudden and transient dysfunction of the left and/or right ventricle which often mimics Acute Coronary Syndrome (ACS)."
+        },
+        {
+          "src": "S4",
+          "quote": "Signs and symptoms of Takotsubo cardiomyopathy are similar to acute myocardial infarction. The syndrome presents with similar ECG and biomarker indications, so it often goes undiagnosed until coronary angiography is performed and reveals no blockage."
+        },
+        {
+          "src": "S4",
+          "quote": "Takotsubo cardiomyopathy, also known as broken heart syndrome, apical ballooning syndrome, or stress cardiomyopathy, occurs when a stressful emotional or physical event causes the left ventricle of the heart to dilate, leading to acute heart failure."
+        }
+      ]
+    },
+    {
+      "text": "The exact cause is unknown, but a surge of stress hormones called catecholamines is the leading theory. The condition is much more common in postmenopausal women, though it can happen at any age and in men, especially after a physical stressor or serious illness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "According to global studies, 85% to 90% of patients with TS were women between the ages of 65 and 70."
+        },
+        {
+          "src": "S5",
+          "quote": "The plasma levels of both epinephrine and norepinephrine were significantly elevated in TTC patients, suggesting that elevated catecholamine levels might be the main contributing factor."
+        },
+        {
+          "src": "S5",
+          "quote": "In men, the predisposing factor is most likely physical stress or severe medical illness."
+        },
+        {
+          "src": "S5",
+          "quote": "It is seen in persons of any age group, however, it is more common in postmenopausal females than in males."
+        },
+        {
+          "src": "S3",
+          "quote": "However, its exact etiology is still poorly understood."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis requires a coronary angiogram to rule out a heart attack. Other tests like an echocardiogram and cardiac MRI help confirm the diagnosis and check for complications. The heart function usually recovers fully within a few months.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Therefore, prompt coronary angiography, including left ventriculography, is essential for detecting and differentiating TS from ACS."
+        },
+        {
+          "src": "S3",
+          "quote": "It is important to perform cardiac imaging studies, especially echocardiography, as soon as possible after patient presentation and to repeat these studies, as the LVWMA may resolve in hours to weeks."
+        },
+        {
+          "src": "S3",
+          "quote": "Myocardial infarction and myocarditis are two examples of diseases that can cause irreversible damage to the heart, but CMR imaging can tell them apart from TS."
+        },
+        {
+          "src": "S4",
+          "quote": "Overall, the prognosis is very good, with about 95% of patients making a full recovery."
+        },
+        {
+          "src": "S5",
+          "quote": "Complete recovery always occurs within six months from the onset of the condition."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is mainly supportive, focusing on managing heart failure and preventing complications. There is no single approved medicine for the condition itself. Some studies suggest that certain heart failure drugs may help prevent a repeat episode, but more research is needed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Treatment is largely supportive. Angiotensin-converting enzyme (ACE) inhibitors and angiotensin II receptor blockers (ARBs) may reduce the likelihood of recurrent episodes."
+        },
+        {
+          "src": "S6",
+          "quote": "Research hints at a potential role for Angiotensin-converting enzyme inhibitors and Angiotensin II receptor blockers in improving long-term prognosis in TTS patients."
+        },
+        {
+          "src": "S6",
+          "quote": "Therapeutic approaches are applied following clinical observations and guidance from experts, but we should recognize the absence of recommendations grounded in empirical evidence for addressing this elusive condition."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The heart function usually recovers fully.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Overall, the prognosis is very good, with about 95% of patients making a full recovery."
+        }
+      ],
+      "value": "95%"
+    },
+    {
+      "text": "It can look exactly like a heart attack on initial tests.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Signs and symptoms of Takotsubo cardiomyopathy are similar to acute myocardial infarction."
+        }
+      ],
+      "value": "Mimics heart attack"
+    },
+    {
+      "text": "A strong emotional or physical stress often triggers it.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Primary TS occurs when the symptoms of myocardial damage, which is typically preceded by emotional stress, are the reason for hospitalization."
+        },
+        {
+          "src": "S3",
+          "quote": "Somatic or physical stressors researched to precede TS are vigorous exercise, hyperthyroidism, alcohol/opiate withdrawal, and postoperative pain, etc.."
+        }
+      ],
+      "value": "Stress trigger"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A strong emotional or physical stressor causes the body to release a large amount of stress hormones.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Sudden somatic and/or emotional stress causes a rise in the levels of catecholamine, resulting in transient left ventricular dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "These hormones can temporarily stun the heart muscle, especially the tip of the main pumping chamber.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This is believed to contribute to apical hypokinesia, as seen in TS."
+        },
+        {
+          "src": "S3",
+          "quote": "These mechanisms of adrenergic action contribute ‘transient’ severe wall motion abnormalities in TTS patients, which suggests the protective role of the mechanisms in maintaining myocardial integrity."
+        }
+      ]
+    },
+    {
+      "text": "The stunned part of the heart balloons out instead of squeezing, while the base of the heart squeezes too hard.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Takotsubo cardiomyopathy, (also known as Tako-tsubo Syndrome, Apical Ballooning Syndrome, stress cardiomyopathy and Broken Heart Syndrome) is characterized by an acute akinesia/hypokinesia of the mid and apical segments of the left ventricle and hyperkinesia of the basal segment, leading to left ventricular dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "This causes symptoms like chest pain and shortness of breath, which look like a heart attack.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most common physical exam findings for TS are acute substernal chest pain (75.9%), dyspnea (46.9%), and syncope (7.7%) according to the International Takotsubo Registry study."
+        },
+        {
+          "src": "S3",
+          "quote": "Broken Heart Syndrome, also known as Takotsubo Syndrome (TS), is sudden and transient dysfunction of the left and/or right ventricle which often mimics Acute Coronary Syndrome (ACS)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "It can happen at any age, but is most common in women between 65 and 70.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "According to global studies, 85% to 90% of patients with TS were women between the ages of 65 and 70."
+        },
+        {
+          "src": "S5",
+          "quote": "It is seen in persons of any age group, however, it is more common in postmenopausal females than in males."
+        }
+      ],
+      "age": "65-70",
+      "title": "Most common age"
+    },
+    {
+      "text": "It has also been reported in children and even premature babies.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "TTS is not limited to adult patients and has also been described in children, even in a premature neonate born."
+        }
+      ],
+      "age": "Any age",
+      "title": "Reported in young people"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main part affected is the left ventricle, the heart's main pumping chamber. The tip (apex) often balloons out and stops squeezing properly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Takotsubo cardiomyopathy, (also known as Tako-tsubo Syndrome, Apical Ballooning Syndrome, stress cardiomyopathy and Broken Heart Syndrome) is characterized by an acute akinesia/hypokinesia of the mid and apical segments of the left ventricle and hyperkinesia of the basal segment, leading to left ventricular dysfunction."
+        }
+      ],
+      "part": "Heart (left ventricle)",
+      "name": "Left ventricle"
+    },
+    {
+      "text": "The right ventricle can also be involved in up to a third of cases, which can make the condition more serious.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Some extent of RV involvement occurs in up to one third of TTS patients, even if not immediately clinically apparent."
+        },
+        {
+          "src": "S6",
+          "quote": "The involvement of the RV has been linked to a greater occurrence of significant in-hospital cardiovascular events, which encompass heart failure, CS, and in-hospital mortality."
+        }
+      ],
+      "part": "Heart (right ventricle)",
+      "name": "Right ventricle"
+    },
+    {
+      "text": "The brain-heart connection is important. Stress and anxiety can affect the nervous system and make the heart more vulnerable.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Depression and chronic stress have been linked to anatomical alterations in the cerebrum, including decreased hippocampal volume and gray matter loss which have been connected to changes in the HPA axis in response to stress."
+        },
+        {
+          "src": "S3",
+          "quote": "A study by El-Sayed et al. demonstrated that patients with anxiety and mood disorders show increased susceptibility to Takotsubo Syndrome presumably because they are linked to an increased likelihood of stressful occurrences."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain-heart axis"
+    }
+  ],
+  "checks": [
+    {
+      "text": "An echocardiogram (ultrasound of the heart) is often repeated to track the recovery of heart function.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is important to perform cardiac imaging studies, especially echocardiography, as soon as possible after patient presentation and to repeat these studies, as the LVWMA may resolve in hours to weeks."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Echocardiogram",
+      "who": "People with Tako-Tsubo cardiomyopathy",
+      "start": "After diagnosis",
+      "repeat": "Repeated as needed to track recovery"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition is often missed at first because it looks like a heart attack. A coronary angiogram is needed to show that the main heart arteries are not blocked.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The syndrome presents with similar ECG and biomarker indications, so it often goes undiagnosed until coronary angiography is performed and reveals no blockage."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It is most often mistaken for a heart attack (acute coronary syndrome). The key difference is that the coronary arteries are not blocked in Tako-Tsubo.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Broken Heart Syndrome, also known as Takotsubo Syndrome (TS), is sudden and transient dysfunction of the left and/or right ventricle which often mimics Acute Coronary Syndrome (ACS)."
+        },
+        {
+          "src": "S4",
+          "quote": "The syndrome presents with similar ECG and biomarker indications, so it often goes undiagnosed until coronary angiography is performed and reveals no blockage."
+        }
+      ],
+      "name": "Heart attack (Acute Coronary Syndrome)"
+    },
+    {
+      "text": "It can also be confused with myocarditis (inflammation of the heart muscle). A cardiac MRI can help tell them apart.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Myocardial infarction and myocarditis are two examples of diseases that can cause irreversible damage to the heart, but CMR imaging can tell them apart from TS."
+        }
+      ],
+      "name": "Myocarditis"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Most care is about keeping the person comfortable and dealing with any other health problems. This can include medicines to help the heart, such as tablets to remove extra fluid, ACE inhibitors, and beta-blockers.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Supportive care and the management of complications and comorbidities make up the bulk of treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "The main drugs indicated are ACE inhibitors (such as lisinopril) and low-dose beta-blockers (such as metoprolol tartrate)."
+        },
+        {
+          "src": "S6",
+          "quote": "It involves a combination of diuretics when required, consideration of nitroglycerin to decrease LV filling pressures (except in patients with significant LVOTO), as well as the use of angiotensin II receptor blockers (ARBs) or angiotensin-converting enzyme inhibitors (ACEI), and beta-blockers (BB)."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To manage heart failure and complications",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Medicines called ACE inhibitors and ARBs can be used for heart failure. They may also lower the chance of the problem happening again.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Angiotensin-converting enzyme (ACE) inhibitors and angiotensin II receptor blockers (ARBs) may reduce the likelihood of recurrent episodes."
+        },
+        {
+          "src": "S6",
+          "quote": "It involves a combination of diuretics when required, consideration of nitroglycerin to decrease LV filling pressures (except in patients with significant LVOTO), as well as the use of angiotensin II receptor blockers (ARBs) or angiotensin-converting enzyme inhibitors (ACEI), and beta-blockers (BB)."
+        }
+      ],
+      "name": "ACE inhibitors and ARBs",
+      "use": "To treat heart failure and possibly prevent recurrence",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If the heart is not pumping well and there is no blockage in the left ventricle outflow tract, doctors may use medicines that make the heart beat harder, such as dobutamine. These need to be used carefully.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In patients with no LVOT obstruction, there are a few options for inotropic support, including dobutamine, dopamine, and even levosimendan, but it is important to keep in mind that all three can cause tachycardia and worsen Takotsubo cardiomyopathy."
+        }
+      ],
+      "name": "Inotropes (e.g., dobutamine)",
+      "use": "To support the heart if it is not pumping well",
+      "watch": "Can cause a fast heart rate and worsen the condition. Must be avoided if LVOTO is present.",
+      "standing": "In use"
+    },
+    {
+      "text": "If the heart is in shock, a machine may be needed to help it work. This can be a balloon pump in the aorta, or a machine called extracorporeal membrane oxygenation (ECMO). These are usually tried only when other treatments have not worked.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is important to think about advanced treatments when traditional methods have failed; high-pressure balloon catheter inserted into the aorta (IABP) and devices for ECMO assistance of the left ventricle form the terminal resort."
+        },
+        {
+          "src": "S6",
+          "quote": "In patients with LVOTO and refractory CS, mechanical circulatory support must be considered."
+        },
+        {
+          "src": "S6",
+          "quote": "Interestingly, mechanical circulatory support for TTS-related CS is on the rise, with an increased trend in the adoption of venoarterial extracorporeal membrane oxygenation and Impella, while the utilization of intra-aortic balloon pumps has decreased."
+        }
+      ],
+      "name": "Mechanical circulatory support (IABP, ECMO)",
+      "use": "For severe heart failure or shock when other treatments fail",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A trial is testing whether cyclosporine can reduce heart damage in people at high risk of a poor outcome.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "The goal of this clinical trial is to investigate the impact of repetitive acute Cyclosporine A (CsA) bolus therapy in patients suffering from TTS with an elevated risk of impaired outcome."
+        },
+        {
+          "src": "S24",
+          "quote": "The main question it aims to answer is whether CsA reduces myocardial injury (primary outcome)."
+        }
+      ],
+      "name": "Cyclosporine",
+      "use": "To see if it can reduce heart damage",
+      "watch": "This is an experimental treatment in a clinical trial.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not known to be inherited. There is no clear pattern of it running in families.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Unlike other cardiomyopathy conditions, TTC is not known to be inherited."
+        },
+        {
+          "src": "S6",
+          "quote": "Nevertheless, a hereditary pattern following multiple generations in a Mendelian fashion has not been documented for TTS, and further intensive research efforts are necessary to evaluate the potential genetic factors contributing to this syndrome."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    },
+    {
+      "text": "Some research is looking into whether certain genes might make a person more susceptible, but no clear genetic cause has been found.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The role of genetics in disease progression is becoming the focus of several upcoming studies."
+        },
+        {
+          "src": "S6",
+          "quote": "Nevertheless, a hereditary pattern following multiple generations in a Mendelian fashion has not been documented for TTS, and further intensive research efforts are necessary to evaluate the potential genetic factors contributing to this syndrome."
+        }
+      ],
+      "q": "Could my children be at risk?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Because stress is a trigger, learning healthy ways to manage stress and cope with difficult emotions is an important part of recovery.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Given that psychological stress is associated with TTC, professionals recommend that patients learn healthy coping techniques to manage their stress."
+        }
+      ],
+      "title": "Stress management"
+    },
+    {
+      "text": "Anxiety and depression are common in people with this condition, and professionals recommend learning healthy coping techniques to manage stress.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Depression levels in patients with TTC tend to fluctuate between 20.5% and 48% while the prevalence of anxiety disorders is between 26% and 56%."
+        },
+        {
+          "src": "S5",
+          "quote": "Given that psychological stress is associated with TTC, professionals recommend that patients learn healthy coping techniques to manage their stress."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Most people make a full recovery of their heart function within a few months, but some may have ongoing symptoms like chest pain or shortness of breath that lead to hospital visits.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The recurrence of TTC is rare, but recurrences of chest pain or dyspnea are common in patients with TTC and frequently lead to hospital readmission."
+        },
+        {
+          "src": "S5",
+          "quote": "Complete recovery always occurs within six months from the onset of the condition."
+        }
+      ],
+      "title": "Recovery"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the condition harmless or serious?",
+      "a": {
+        "text": "Some sources say the prognosis is very good with a high rate of full recovery.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Overall, the prognosis is very good, with about 95% of patients making a full recovery."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources say it can be linked to serious complications and a risk of death similar to a heart attack.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Although TS was once thought to be a harmless condition, recent evidence suggests that it may be linked to serious complications and mortality on par with Acute Coronary Syndrome (ACS)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do I need to confirm this is Tako-Tsubo and not a heart attack?",
+        "How will you monitor my heart function while I am in hospital?",
+        "What are the signs of complications I should watch for?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "Which medicines are you giving me and what is each one for?",
+        "Are there any medicines I should avoid because they could make my condition worse?",
+        "How will you manage my blood pressure and heart rate?"
+      ]
+    },
+    {
+      "when": "After discharge",
+      "qs": [
+        "When will I have my next heart scan to check my recovery?",
+        "What kind of stress management support can you recommend?",
+        "What should I do if I have chest pain or shortness of breath again?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the condition is still not fully understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, its exact etiology is still poorly understood."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear why the tip of the heart is usually the part that is affected.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It has not been identified why the condition disproportionately affects post-menopausal women or even why it primarily affects the mid cavity and the apex of the left ventricle."
+        }
+      ]
+    },
+    {
+      "text": "There is no agreed-upon treatment that has been proven to work in large studies.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "its treatment primarily relies on international consensus and expert recommendations without the support of randomized clinical trials."
+        }
+      ]
+    }
+  ]
+}

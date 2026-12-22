@@ -1,0 +1,518 @@
+{
+  "orpha": "506358",
+  "slug": "gabriele-de-vries-syndrome",
+  "name": "Gabriele-de Vries syndrome",
+  "synonyms": [
+    "YY1 haploinsufficiency syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:506358",
+      "url": "https://www.orpha.net/en/disease/detail/506358",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Khamirani 2022: Clinical features of patients with Yin Yang 1 deficiency causing Gabriele-de Vries syndrome: A new case and review of the literature",
+      "url": "https://doi.org/10.1111/ahg.12448",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Hollingsworth 2026: Defining Features of Gabriele-de Vries Syndrome in Adults: A Case Report and Literature Review",
+      "url": "https://doi.org/10.1002/ajmg.a.70179",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Yang 2024: Clinical analysis of Gabriele-de Vries caused by YY1 mutations and literature review",
+      "url": "https://doi.org/10.1002/mgg3.2281",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Gabriele-de Vries syndrome is a neurodevelopmental disorder caused by a change in one copy of the YY1 gene. It is inherited in an autosomal dominant pattern.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Gabriele-de Vries syndrome (GADEVS) is a neurodevelopmental disorder caused by heterozygous pathogenic variants in the YY1 gene."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal dominant."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Gabriele-de Vries syndrome is a rare autosomal dominant neurodevelopmental disorder caused by pathogenic variants in the YY1 gene. The condition is characterized by distinctive facial features, global developmental delay, intellectual disability, and feeding difficulties. Most cases are due to de novo variants, meaning they are not inherited from a parent.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Gabriele‐de Vries syndrome (GADEVS) (OMIM 617557) is a rare autosomal dominant neurodevelopmental disorder caused by mutations in the YY1 gene (OMIM 600013)."
+        },
+        {
+          "src": "S4",
+          "quote": "It was first reported by Gabriele et al. and is characterized by craniofacial deformities (generalized facial asymmetry, broad forehead, downslanted palpebral fissure, strabismus), low birth weight, feeding difficulties, varying degrees of developmental delay/intellectual disability, delayed speech and language development, behavioral phenotype (attention deficit/hyperactivity disorder, anxiety and autistic behavior, and schizoaffective disorder), neurological abnormalities (dystonia, abnormal gait, and tremor), congenital malformations, etc."
+        },
+        {
+          "src": "S2",
+          "quote": "Gabriele-de Vries syndrome is a rare autosomal dominant genetic disease caused by de novo pathogenic variants in YY1."
+        }
+      ]
+    },
+    {
+      "text": "The YY1 gene is located on chromosome 14 and encodes a transcription factor. A pathogenic variant in one copy of the gene leads to haploinsufficiency, which is the main genetic basis of this syndrome. The YY1 protein can participate in nervous system development.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The YY1 gene, located in the q32 region of chromosome 14 (14q32.2), contains five exons and encodes a zinc finger protein transcription factor composed of 414 amino acids."
+        },
+        {
+          "src": "S4",
+          "quote": "The studies of Donohoe (Donohoe et al., ) and Gabriele (Gabriele et al., ) both indicated proved that haploinsufficiency of the YY1 gene was the main genetic basis of this syndrome."
+        },
+        {
+          "src": "S4",
+          "quote": "In addition, the YY1 protein can participate in neuronal differentiation to promote nervous system development (Dos Santos et al., ) and promote the formation of peripheral myelin (Zorzi et al., )."
+        }
+      ]
+    },
+    {
+      "text": "Common features include a broad forehead, facial asymmetry, a thick lower lip, and a pointed chin. Developmental delay is very frequent, and intellectual disability is frequent. Speech and language delays are frequent. Feeding difficulties in infancy are also frequent and may require a gastrostomy tube.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Thick lower lip vermilion: Very frequent (99-80%). Malar flattening: Very frequent (99-80%). Broad forehead: Very frequent (99-80%). Bulbous nose: Very frequent (99-80%). Global developmental delay: Very frequent (99-80%). Abnormal facial shape: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pointed chin: Frequent (79-30%). Facial asymmetry: Frequent (79-30%). Posteriorly rotated ears: Frequent (79-30%). Strabismus: Frequent (79-30%). Downslanted palpebral fissures: Frequent (79-30%). Periorbital fullness: Frequent (79-30%). Atypical behavior: Frequent (79-30%). Delayed speech and language development: Frequent (79-30%). Hypotonia: Frequent (79-30%). Intellectual disability, mild: Frequent (79-30%). Intrauterine growth retardation: Frequent (79-30%). Intellectual disability, moderate: Frequent (79-30%). Feeding difficulties in infancy: Frequent (79-30%). Abnormality of upper lip vermillion: Frequent (79-30%). Gastrostomy tube feeding in infancy: Frequent (79-30%). Delayed ability to walk: Frequent (79-30%). Oral-pharyngeal dysphagia: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "Brain scans can show changes that are not unique to this syndrome, such as delayed myelination, absence of the corpus callosum, or enlarged fluid spaces. Other less common features include kidney problems and eye abnormalities. The condition is very rare, with fewer than one in a million people affected worldwide.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A variety of patients manifested nonspecific morphologic abnormalities of the central nervous system (CNS), including delayed myelination, frontal gliosis, cortical dysplasia, focal areas of encephalomalacia, lateral ventricular dilatation, white matter atrophy, and agenesis or agenesis of the corpus callosum."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Ureteropelvic junction obstruction: Occasional (29-5%). Hydronephrosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Astigmatism: Occasional (29-5%). Telecanthus: Occasional (29-5%). Ptosis: Occasional (29-5%). Hypermetropia: Occasional (29-5%)."
+        }
+      ]
+    },
+    {
+      "text": "There is no specific treatment for Gabriele-de Vries syndrome. Management focuses on symptomatic treatment and comprehensive rehabilitation therapy. Genetic testing is essential for diagnosis because the clinical investigations are generally variable and nonspecific.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There is no specific treatment for this disease, but symptomatic treatment and comprehensive rehabilitation therapy can improve the quality of life of children."
+        },
+        {
+          "src": "S4",
+          "quote": "Neurodevelopmental assessment, especially early assessment of gross and fine motor function and language, is necessary for this disease. Early detection can lead to early intervention in rehabilitation training."
+        },
+        {
+          "src": "S2",
+          "quote": "The investigations for a suspected case of Gabriele-de Vries Syndrome must involve molecular diagnosis of the disease and its underlying genetic defect because the clinical investigations are generally variable and nonspecific."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Fewer than one in a million people worldwide are affected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Fewer than one in a million"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Gabriele-de Vries syndrome (GADEVS) is a neurodevelopmental disorder caused by heterozygous pathogenic variants in the YY1 gene."
+        }
+      ],
+      "value": "YY1 gene"
+    },
+    {
+      "text": "Developmental delay",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Global developmental delay: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Facial features",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal facial shape: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "This affects how cells grow and divide.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This protein belongs to the GLI‐Kruppel family with transcriptional regulation, which can participate in the regulation of the cell cycle, such as cell proliferation, differentiation, and apoptosis, through activation and inhibition of gene expression (Atchison et al., ; Morales‐Rosado et al., )."
+        }
+      ]
+    },
+    {
+      "text": "These changes can also affect the muscles and heart, causing a range of other health problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "YY1 protein is not only involved in the whole process of neuronal cell development but also in the regulation of muscle, cardiopulmonary development, and intestinal stem cell development, which may explain the clinical phenotypes of some patients with esophageal atresia, patent foramen ovale, atrial septal defect, etc."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth, some babies grow more slowly than expected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intrauterine growth retardation: Frequent (79-30%)."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "In infancy, babies may have feeding difficulties and low muscle tone.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Frequent (79-30%)."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Infancy"
+    },
+    {
+      "text": "Delays in walking and talking are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed ability to walk: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed speech and language development: Frequent (79-30%)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "In one 63-year-old woman, the oldest person reported with this condition, mild intellectual disability, cataracts, and early-onset coronary artery disease were found.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Here, we describe the oldest patient reported to date with GADEVS-a 63-year-old woman with a c.1177_1179del YY1 variant, presenting with mild intellectual disability, bilateral cataracts, and early-onset coronary artery disease."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The face often has a broad forehead, a thick lower lip, a pointed chin, and a flattened cheek area. The ears may be set low or turned backwards.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Thick lower lip vermilion: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Malar flattening: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Broad forehead: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Bulbous nose: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal facial shape: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Pointed chin: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Facial asymmetry: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Posteriorly rotated ears: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "Muscles may have low tone. Some people have a waddling gait or finger joint hypermobility.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Waddling gait: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Finger joint hypermobility: Occasional (29-5%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "The eyes may have problems like crossed eyes, astigmatism, or farsightedness. The teeth may develop unusually.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Strabismus: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Astigmatism: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypermetropia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the dentition: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes and teeth",
+      "name": "Eyes and teeth"
+    },
+    {
+      "text": "The heart may have small defects, such as a hole between the chambers. The kidneys may have problems with urine flow, and the thyroid gland may not produce enough hormone.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Patent foramen ovale: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ureteropelvic junction obstruction: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hydronephrosis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypothyroidism: Occasional (29-5%)."
+        }
+      ],
+      "part": "Heart, kidneys, and thyroid",
+      "name": "Heart, kidneys, and thyroid"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is confirmed by genetic testing that finds a pathogenic variant in the YY1 gene. This can be done using whole-exome sequencing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The novel de novo pathogenic variant detected in this study (NM_003403:c.690delA, p.Glu231Ilefs*25) was identified by whole-exome sequencing and confirmed by Sanger sequencing."
+        }
+      ]
+    },
+    {
+      "text": "Because the physical features can be subtle and vary widely, genetic testing is crucial.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The investigations for a suspected case of Gabriele-de Vries Syndrome must involve molecular diagnosis of the disease and its underlying genetic defect because the clinical investigations are generally variable and nonspecific."
+        }
+      ]
+    },
+    {
+      "text": "If a genetic disease is strongly suspected, a test that looks at all the coding parts of a gene can be done quickly to confirm it. This can help guide treatment and genetic advice, and help predict how the illness may go.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "For patients with highly suspected genetic disease, a whole‐exon gene test can be performed as soon as possible to confirm the diagnosis, which can provide help for clinical treatment and genetic counseling to better judge the prognosis of patients."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Clinical investigations for Gabriele-de Vries syndrome are generally variable and nonspecific, so molecular diagnosis is required.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The investigations for a suspected case of Gabriele-de Vries Syndrome must involve molecular diagnosis of the disease and its underlying genetic defect because the clinical investigations are generally variable and nonspecific."
+        }
+      ],
+      "name": "Gabriele-de Vries syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "There is no specific medicine to treat the cause of Gabriele-de Vries syndrome. Care focuses on managing symptoms and supporting development.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There is no specific treatment for this disease, but symptomatic treatment and comprehensive rehabilitation therapy can improve the quality of life of children."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "Managing symptoms and supporting development",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Early detection can lead to early intervention in rehabilitation training.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Neurodevelopmental assessment, especially early assessment of gross and fine motor function and language, is necessary for this disease. Early detection can lead to early intervention in rehabilitation training."
+        }
+      ],
+      "name": "Rehabilitation therapy",
+      "use": "Early intervention in rehabilitation training",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Gabriele-de Vries syndrome is inherited in an autosomal dominant pattern and is caused by new (de novo) mutations.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S2",
+          "quote": "Gabriele-de Vries syndrome is a rare autosomal dominant genetic disease caused by de novo pathogenic variants in YY1."
+        }
+      ],
+      "q": "What is the chance of having another child with this condition?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Anxiety and attention deficit hyperactivity disorder are occasional features.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Attention deficit hyperactivity disorder: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anxiety: Occasional (29-5%)."
+        }
+      ],
+      "title": "School and daily life"
+    },
+    {
+      "text": "People with this condition may have movement difficulties, such as a waddling gait or low muscle tone.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Waddling gait: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Frequent (79-30%)."
+        }
+      ],
+      "title": "Movement"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific test confirmed the YY1 gene change?",
+        "Are there any other genes that could cause similar features?",
+        "What does the genetic result mean for my child's future development?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What therapies are recommended for my child's specific delays?",
+        "How often should we have developmental assessments?",
+        "Are there any new treatments being studied for this condition?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of having another child with this condition?",
+        "Should my other children be tested for the YY1 gene change?",
+        "Can we speak with a genetic counselor about family planning?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The long-term health of adults with Gabriele-de Vries syndrome is not well understood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Like most rare genetic syndromes, the adult manifestations of GADEVS remain poorly defined."
+        }
+      ]
+    },
+    {
+      "text": "As more cases are reported, more studies are expected to help us understand how the gene changes link to the signs and symptoms of the disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "As the number of reported cases increases, further studies are expected to improve the understanding of the association between genotype and phenotype of the disease."
+        }
+      ]
+    }
+  ]
+}

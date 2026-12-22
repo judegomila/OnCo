@@ -1,0 +1,642 @@
+{
+  "orpha": "210",
+  "slug": "cyclosporiasis",
+  "name": "Cyclosporiasis",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:210",
+      "url": "https://www.orpha.net/en/disease/detail/210",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Almeria 2019: Cyclospora cayetanensis and Cyclosporiasis: An Update",
+      "url": "https://doi.org/10.3390/microorganisms7090317",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Mathison 2021: Cyclosporiasis-Updates on Clinical Presentation, Pathology, Clinical Diagnosis, and Treatment",
+      "url": "https://doi.org/10.3390/microorganisms9091863",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Li 2020: Advances in Cyclosporiasis Diagnosis and Therapeutic Intervention",
+      "url": "https://doi.org/10.3389/fcimb.2020.00043",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Grzybek 2026: Cyclosporiasis in the molecular era: why diagnosis has improved faster than outbreak investigation",
+      "url": "https://doi.org/10.1016/j.cmi.2026.11.042",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Guo 2026: The 2026 cyclosporiasis surge in the United States of America: lessons for surveillance, prevention and control",
+      "url": "https://doi.org/10.1016/j.soh.2026.100182",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Elimian 2026: Cyclosporiasis in Pregnancy: A Narrative Review",
+      "url": "https://doi.org/10.1055/a-2979-5863",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Cyclosporiasis is an intestinal infection caused by the parasite Cyclospora cayetanensis, usually caught from contaminated food or water. It causes watery diarrhoea, cramps and fatigue. More severe disease occurs most commonly in infants, older people and those with weakened immunity.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Cyclosporiasis is a foodborne and waterborne intestinal parasitic disease caused by the coccidian parasite Cyclospora cayetanensis"
+      },
+      {
+        "src": "S4",
+        "quote": "When present, symptoms include profuse watery diarrhea, abdominal cramping, nausea, fatigue, low-grade fever, anorexia and weight loss."
+      },
+      {
+        "src": "S4",
+        "quote": "More severe disease occurs most commonly in infants, the elderly, and profoundly immunocompromised patients such as those with HIV/AIDS."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cyclosporiasis is an intestinal infection caused by the coccidian parasite Cyclospora cayetanensis. It is transmitted through the faecal-oral route, typically by ingesting sporulated oocysts in contaminated food or water. The parasite invades the epithelial cells of the duodenum and jejunum, where it multiplies, leading to damage of the small intestinal mucosa and reduced absorptive capacity.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cyclosporiasis is a foodborne and waterborne intestinal parasitic disease caused by the coccidian parasite Cyclospora cayetanensis"
+        },
+        {
+          "src": "S4",
+          "quote": "Infection is initiated by the ingestion of fully sporulated oocysts in fecally contaminated food or water. The oocysts excyst in the lumen of the small intestine, and sporozoites invade the epithelial cells lining the duodenum and jejunum."
+        },
+        {
+          "src": "S4",
+          "quote": "Parasite invasion and replication within enterocytes damages the small intestinal epithelium, leading to the disruption of the brush border, loss of membrane bound digestive enzymes, and intestinal villous blunting and atrophy."
+        },
+        {
+          "src": "S4",
+          "quote": "These changes have the overall effect of decreasing the small intestinal absorptive capacity, leading to decreased uptake of water, nutrients, and electrolytes."
+        }
+      ]
+    },
+    {
+      "text": "The disease is found worldwide, with high endemicity in tropical and subtropical regions with poor sanitation. In developed countries, cases are often linked to travel to endemic areas or seasonal outbreaks associated with imported fresh produce, such as berries, leafy greens, and herbs. The incubation period is typically around seven days, though it can range from two to 14 days or longer.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Infection is found worldwide and is highly endemic in tropical and subtropical regions with poor sanitation. Disease in developed countries is usually observed in travelers and in seasonal outbreaks associated with imported produce from endemic areas."
+        },
+        {
+          "src": "S4",
+          "quote": "Common vehicles implicated in outbreaks include raspberries, blackberries, strawberries, blueberries, basil, cilantro, snow peas, snap peas, and various lettuces."
+        },
+        {
+          "src": "S9",
+          "quote": "The incubation period for cyclosporiasis usually ranges from 2 to 14 days, occasionally longer, with symptom onset after approximately seven days in many patients"
+        }
+      ]
+    },
+    {
+      "text": "Clinical presentation varies with age and immune status. In immunocompetent individuals, the disease is often self-limiting, presenting with profuse watery diarrhoea, abdominal cramps, nausea, fatigue, and weight loss. However, severe, protracted, or chronic disease is more common in infants, the elderly, and immunocompromised patients, particularly those with HIV/AIDS. In these groups, the infection can lead to dehydration, malnutrition, and rarely death. Extra-intestinal manifestations, such as acalculous cholecystitis, have been reported in immunocompromised hosts.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "When present, symptoms include profuse watery diarrhea, abdominal cramping, nausea, fatigue, low-grade fever, anorexia and weight loss."
+        },
+        {
+          "src": "S4",
+          "quote": "More severe disease occurs most commonly in infants, the elderly, and profoundly immunocompromised patients such as those with HIV/AIDS."
+        },
+        {
+          "src": "S4",
+          "quote": "Prolonged diarrhea can result in dehydration and malnutrition and may rarely result in death, particularly in infants and individuals with other infections or morbidities."
+        },
+        {
+          "src": "S4",
+          "quote": "Rarely, C. cayetanensis may infect the biliary tract and cause acalculous cholecystitis, particularly in immunocompromised hosts."
+        },
+        {
+          "src": "S2",
+          "quote": "The disease is self-limiting in most immunocompetent patients, but it may present as a severe, protracted or chronic diarrhea in some cases, and may colonize extra-intestinal organs in immunocompromised patients."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be challenging because oocysts are shed in low numbers. Stool microscopy using modified acid-fast staining or ultraviolet autofluorescence is a common method, but multiple specimens may be required. Molecular tests, such as multiplex PCR panels, have improved detection rates but are not universally available. A negative test does not rule out the infection if the method used is not sensitive enough or if the specimen contains few oocysts. Clinical suspicion is essential, especially in patients with prolonged watery diarrhoea after exposure to raw produce.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It may be necessary to examine multiple stool specimens for C. cayetanensis to make a diagnosis of cyclosporiasis, as the number of oocysts shed in stool may be relatively few."
+        },
+        {
+          "src": "S4",
+          "quote": "For microscopic analyses, specialty stains, such as modified acid-fast and safranin, as well as ultraviolet autofluorescence, are used to enhance detection."
+        },
+        {
+          "src": "S8",
+          "quote": "A negative stool test excludes cyclosporiasis only if the method used can detect the organism, and even then specimens with few oocysts may be missed"
+        },
+        {
+          "src": "S9",
+          "quote": "In non-endemic settings, cyclosporiasis should be considered in patients with prolonged watery diarrhoea, particularly after exposure to raw produce or during a recognised outbreak."
+        },
+        {
+          "src": "S4",
+          "quote": "Only recently have nucleic acid amplification tests (NAATs) started to become available, and even then, options are limited and tests may be cost prohibitive."
+        },
+        {
+          "src": "S4",
+          "quote": "The molecular diagnosis of C. cayetanensis in stool specimens is primarily done through the use of multiplex assays that contain multiple bacterial, viral, and parasitic targets"
+        }
+      ]
+    },
+    {
+      "text": "Trimethoprim-sulfamethoxazole (TMP-SMX) is the treatment of choice, with cure rates over 90% in immunocompetent patients. It is typically given for 7-10 days. For patients with sulfa allergy, ciprofloxacin or nitazoxanide are alternatives, though they may be less effective. Immunocompromised patients may require longer courses or prophylaxis to prevent relapse. There is currently no vaccine for cyclosporiasis, so prevention focuses on improving sanitation and treating food to inactivate oocysts.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Trimethoprim/sulfamethoxazole (TMP/SMX; trade names Bactrim, Cotrim, Septra) is the treatment of choice for cyclosporiasis. It is administered at a dose of one double-strength (DS) 160 mg/800 mg tablet given orally twice per day for 7–10 days and has been shown to provide >90% cure rates in immunocompetent patients."
+        },
+        {
+          "src": "S4",
+          "quote": "Nitazoxanide or ciprofloxacin are recommended for patients that are unable to take TMP/SMX due to sulfa allergy, although treatment failure may occur."
+        },
+        {
+          "src": "S4",
+          "quote": "Profoundly immunocompromised patients such as those with AIDS and transplant recipients may require a longer course of treatment and/or a higher dose of TMP/SMX. Ongoing prophylaxis is also recommended to prevent relapse."
+        },
+        {
+          "src": "S4",
+          "quote": "There is currently no vaccine for cyclosporiasis. Instead, preventative measures focus on improving sanitation (e.g., measures to prevent human feces from entering the environment and contaminating the food and water supply) and treating food to inactivate contaminating oocysts."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The parasite that causes the infection",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cyclosporiasis is a foodborne and waterborne intestinal parasitic disease caused by the coccidian parasite Cyclospora cayetanensis"
+        }
+      ],
+      "value": "Cyclospora cayetanensis"
+    },
+    {
+      "text": "The typical time from catching the infection to symptoms starting",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The incubation period for cyclosporiasis usually ranges from 2 to 14 days, occasionally longer, with symptom onset after approximately seven days in many patients"
+        }
+      ],
+      "value": "Around 7 days"
+    },
+    {
+      "text": "The main medicine used to treat the infection",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Trimethoprim/sulfamethoxazole (TMP/SMX; trade names Bactrim, Cotrim, Septra) is the treatment of choice for cyclosporiasis."
+        }
+      ],
+      "value": "Trimethoprim-sulfamethoxazole"
+    },
+    {
+      "text": "The number of confirmed cases in the US in the 2026 season",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In its 23 October 2026 update, the Centers for Disease Control and Prevention reported 20,996 laboratory-confirmed, domestically acquired cases with symptom onset from 1 May to 31 August 2026 across 49 states and the District of Columbia"
+        }
+      ],
+      "value": "20,996"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person swallows the parasite's eggs (oocysts) in food or water that has been contaminated with faeces.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Infection is initiated by the ingestion of fully sporulated oocysts in fecally contaminated food or water."
+        }
+      ]
+    },
+    {
+      "text": "The eggs release tiny parasites in the small intestine, which invade the cells lining the gut.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The oocysts excyst in the lumen of the small intestine, and sporozoites invade the epithelial cells lining the duodenum and jejunum."
+        }
+      ]
+    },
+    {
+      "text": "The parasites multiply inside the gut cells, causing damage to the small intestinal lining.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Parasite invasion and replication within enterocytes damages the small intestinal epithelium, leading to the disruption of the brush border, loss of membrane bound digestive enzymes, and intestinal villous blunting and atrophy."
+        }
+      ]
+    },
+    {
+      "text": "The damaged gut cannot absorb water and nutrients properly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "These changes have the overall effect of decreasing the small intestinal absorptive capacity, leading to decreased uptake of water, nutrients, and electrolytes."
+        }
+      ]
+    },
+    {
+      "text": "New, non-infectious eggs are passed in the stool, which must mature in the environment before they can infect someone else.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Zygotes become oocysts in the enterocytes and are shed in an unsporulated state in the feces. Oocysts sporulate in the environment, at which time they become infective to other people."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In babies under 18 months, infection is uncommon, possibly due to protection from antibodies passed from the mother.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Infections in children <18 months of age are uncommon, which may be partially due to protection via maternal antibodies."
+        }
+      ],
+      "age": "Under 18 months",
+      "title": "Babies"
+    },
+    {
+      "text": "In young children, especially in areas where the parasite is common, the infection is most frequent. The highest risk of infection and diarrhoea is in the first five years of life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In endemic areas, on the other hand, young children are most affected by the disease."
+        },
+        {
+          "src": "S2",
+          "quote": "The highest risk of infection and diarrhea in children occur in the first five years of life."
+        }
+      ],
+      "age": "First five years",
+      "title": "Young children"
+    },
+    {
+      "text": "In older children and adults in areas where the parasite is common, infections are often milder or have no symptoms at all, possibly because of some protection built up from earlier exposures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In older children (>11 years) and adults, clinical symptoms are not always present."
+        },
+        {
+          "src": "S2",
+          "quote": "High percentages of asymptomatic carriers have been noted in endemic areas, suggesting that persistent contact with oocysts during the first years of age induces protective immunity against disease that will last into adulthood in endemic areas."
+        }
+      ],
+      "age": "Over 11 years",
+      "title": "Older children and adults"
+    },
+    {
+      "text": "In developed countries, the infection can affect people of any age.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the developed world, cyclosporiasis has been observed in the general population regardless of age."
+        }
+      ],
+      "age": "All ages",
+      "title": "In developed countries"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main part of the body affected is the small intestine. The parasite damages the cells lining the gut, which can lead to watery diarrhoea, cramps, and a reduced ability to absorb nutrients.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Parasite invasion and replication within enterocytes damages the small intestinal epithelium, leading to the disruption of the brush border, loss of membrane bound digestive enzymes, and intestinal villous blunting and atrophy."
+        },
+        {
+          "src": "S4",
+          "quote": "When present, symptoms include profuse watery diarrhea, abdominal cramping, nausea, fatigue, low-grade fever, anorexia and weight loss."
+        }
+      ],
+      "part": "Small intestine",
+      "name": "Gut"
+    },
+    {
+      "text": "In rare cases, especially in people with a weakened immune system, the parasite can spread to the bile ducts and gallbladder, causing inflammation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Rarely, C. cayetanensis may infect the biliary tract and cause acalculous cholecystitis, particularly in immunocompromised hosts."
+        }
+      ],
+      "part": "Bile ducts and gallbladder",
+      "name": "Biliary system"
+    },
+    {
+      "text": "Some people have reported other problems after an infection, such as a type of arthritis (reactive arthritis) or a nerve condition called Guillain-Barré syndrome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Some syndromes have been reported following Cyclospora infection: Guillain–Barre syndrome and reactive arthritis syndrome (formerly Reiter syndrome)."
+        }
+      ],
+      "part": "Joints and nerves",
+      "name": "Other parts"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The infection is found by looking at stool samples under a microscope. Because the parasite's eggs are not always present in large numbers, several samples may be needed. Special stains or a type of light that makes the eggs glow can help the lab find them.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It may be necessary to examine multiple stool specimens for C. cayetanensis to make a diagnosis of cyclosporiasis, as the number of oocysts shed in stool may be relatively few."
+        },
+        {
+          "src": "S4",
+          "quote": "For microscopic analyses, specialty stains, such as modified acid-fast and safranin, as well as ultraviolet autofluorescence, are used to enhance detection."
+        }
+      ]
+    },
+    {
+      "text": "A newer type of test that looks for the parasite's genetic material (DNA) in the stool is also available. These tests are often part of a panel that checks for many different gut infections at once. However, they can be expensive and options are limited.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Only recently have nucleic acid amplification tests (NAATs) started to become available, and even then, options are limited and tests may be cost prohibitive."
+        },
+        {
+          "src": "S4",
+          "quote": "The molecular diagnosis of C. cayetanensis in stool specimens is primarily done through the use of multiplex assays that contain multiple bacterial, viral, and parasitic targets"
+        }
+      ]
+    },
+    {
+      "text": "The infection can be missed if the lab only does a routine stool test and does not specifically look for this parasite. It is important to tell the doctor about eating raw fruits and vegetables, as this can help them think of cyclosporiasis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Except during seasonal outbreaks, cyclosporiasis is rarely considered by a health care provider, and C. cayetanensis may be overlooked when only routine O&P examinations are ordered."
+        },
+        {
+          "src": "S4",
+          "quote": "A history of consuming fresh leafy greens, berries, basil, and cilantro within 2 weeks prior to the onset of illness may raise the clinical suspicion for cyclosporiasis"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Cyclosporiasis can be mistaken for other gut infections that cause similar symptoms, such as cryptosporidiosis, giardiasis, or amoebiasis. It can also be confused with bacterial or viral stomach bugs.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The differential diagnosis includes bacterial and viral enteric infections and protozoal infections with overlapping presentations, including cryptosporidiosis, giardiasis and amoebiasis caused by Entamoeba histolytica"
+        }
+      ],
+      "name": "Other gut infections"
+    },
+    {
+      "text": "Under a microscope, the parasite's eggs can look similar to other things in the stool, such as amoebae or inflammatory cells, which can make diagnosis tricky. Special stains are used to tell them apart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Due to the small size (8–10 µm) and round shape of the oocysts, they can be confused with amoebae or inflammatory cells, and alternative microscopic methods are required to achieve a higher detection sensitivity"
+        }
+      ],
+      "name": "Other things in stool"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "This is the main medicine used to treat cyclosporiasis. It is an antibiotic that has been shown to cure the infection in over 90% of healthy people. It is usually given for 7 to 10 days.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Trimethoprim/sulfamethoxazole (TMP/SMX; trade names Bactrim, Cotrim, Septra) is the treatment of choice for cyclosporiasis. It is administered at a dose of one double-strength (DS) 160 mg/800 mg tablet given orally twice per day for 7–10 days and has been shown to provide >90% cure rates in immunocompetent patients."
+        },
+        {
+          "src": "S4",
+          "quote": "Nitazoxanide or ciprofloxacin are recommended for patients that are unable to take TMP/SMX due to sulfa allergy, although treatment failure may occur."
+        }
+      ],
+      "name": "Trimethoprim-sulfamethoxazole (TMP-SMX)",
+      "use": "To treat the infection",
+      "watch": "Some people may have an allergy to this type of medicine (sulfa allergy).",
+      "standing": "In use"
+    },
+    {
+      "text": "This antibiotic can be used if a person cannot take trimethoprim-sulfamethoxazole, for example because of an allergy. It may be less effective than the main treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Nitazoxanide or ciprofloxacin are recommended for patients that are unable to take TMP/SMX due to sulfa allergy, although treatment failure may occur."
+        },
+        {
+          "src": "S5",
+          "quote": "In such cases, ciprofloxacin antibiotic with having less effectivity than TMP-SMX is a suitable treatment option for cyclosporiasis in human (Verdier et al., )."
+        }
+      ],
+      "name": "Ciprofloxacin",
+      "use": "To treat the infection if the main medicine cannot be used",
+      "watch": "Treatment may not always work (treatment failure may occur).",
+      "standing": "In use"
+    },
+    {
+      "text": "This medicine is another option for people who cannot take trimethoprim-sulfamethoxazole. It has been reported to work in 71 to 87% of cases.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Nitazoxanide is another drug that can also be used in the cases of sulfonamide intolerance and ciprofloxacin resistance"
+        },
+        {
+          "src": "S5",
+          "quote": "The efficacy of nitazoxanide for cyclosporiasis was reported to be ranging from 71 to 87%."
+        }
+      ],
+      "name": "Nitazoxanide",
+      "use": "To treat the infection if the main medicine cannot be used",
+      "watch": "It may not work in all cases.",
+      "standing": "In use"
+    },
+    {
+      "text": "For people with a very weakened immune system, such as those with HIV or who have had an organ transplant, the main medicine may be given for a longer time or at a higher dose. They may also need to take a lower dose regularly for a period after the main treatment to stop the infection coming back.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Profoundly immunocompromised patients such as those with AIDS and transplant recipients may require a longer course of treatment and/or a higher dose of TMP/SMX. Ongoing prophylaxis is also recommended to prevent relapse."
+        }
+      ],
+      "name": "Longer or preventive treatment with TMP-SMX",
+      "use": "To prevent the infection coming back in people with a weakened immune system",
+      "watch": "This is a long-term treatment plan that needs to be managed by a doctor.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Cyclosporiasis is not a genetic condition, so it is not passed from parent to child in the way that some diseases are.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this a genetic condition?"
+    },
+    {
+      "text": "Direct person-to-person spread is unlikely because the parasite's eggs need time to mature in the environment before they can infect someone else. However, an infected person can contaminate food or water, which could then infect others.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Because oocysts are excreted unsporulated and need to sporulate in the environment, direct person-to-person transmission is unlikely."
+        },
+        {
+          "src": "S2",
+          "quote": "Indirect transmission can occur if an infected person contaminates the environment, the oocysts sporulate under the right conditions, and then contaminated food and water are ingested."
+        }
+      ],
+      "q": "Can I catch it from a family member?"
+    }
+  ],
+  "living": [
+    {
+      "text": "To prevent getting the infection, it is important to wash hands well, especially after using the toilet and before eating. It is safer to eat fruits and vegetables that have been cooked or peeled.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The practice of toilet use, hand washing after toilet use and before meal and proper disposal and treatment of human excreta are also important for prevention of cyclosporiasis."
+        },
+        {
+          "src": "S4",
+          "quote": "Travelers to highly endemic areas are advised to avoid eating uncooked raw vegetables and unpeeled fruits and preferentially to choose foods that are fully cooked and served hot."
+        }
+      ],
+      "title": "Prevention"
+    },
+    {
+      "text": "The infection can be a particular challenge during pregnancy because the symptoms, such as severe diarrhoea and fatigue, can lead to dehydration and other risks. The main treatment medicine can be used with care, but its use needs to be discussed with a doctor, especially considering the stage of pregnancy.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Cyclosporiasis presents with prolonged watery diarrhea, profound fatigue, and anorexia, all features of heightened concern during pregnancy, given the risks of dehydration, malnutrition, and preterm labor."
+        },
+        {
+          "src": "S11",
+          "quote": "Trimethoprim-sulfamethoxazole (TMP-SMX) remains the treatment of choice, but its use requires careful consideration of gestational timing, folate supplementation, and the risk of neonatal hyperbilirubinemia."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "The infection is often linked to eating certain types of fresh produce, such as berries, leafy greens, and herbs like basil and cilantro. Being aware of this, especially during summer months when outbreaks are more common, can help in recognising the illness.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Common vehicles implicated in outbreaks include raspberries, blackberries, strawberries, blueberries, basil, cilantro, snow peas, snap peas, and various lettuces."
+        },
+        {
+          "src": "S4",
+          "quote": "In the United States and Canada, where cyclosporiasis has become a seasonal illness in the summer, C. cayetanensis should also be considered as a primary differential in any patient presenting with compatible symptoms and illness onset during the cyclosporiasis peak period (i.e., May through August)."
+        }
+      ],
+      "title": "Food and season"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How common is the infection worldwide?",
+      "a": {
+        "text": "One review states that the overall prevalence of the parasite in humans worldwide is 3.6%.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "The overall prevalence of C. cayetanensis was 3.6% in humans worldwide"
+          }
+        ]
+      },
+      "b": {
+        "text": "Another review, citing a systematic analysis, reports a pooled prevalence of 3.4% across the studies it included.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "A systematic review and meta-analysis reported a pooled prevalence of 3.4% across included studies"
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "When first noticing symptoms",
+      "qs": [
+        "Could my symptoms be cyclosporiasis, especially given what I have eaten recently?",
+        "What tests do you recommend to check for this parasite?",
+        "How many stool samples will I need to provide, and over what period?"
+      ]
+    },
+    {
+      "when": "When discussing treatment",
+      "qs": [
+        "Is trimethoprim-sulfamethoxazole the right treatment for me, and for how long?",
+        "What are the signs that the treatment is working?",
+        "What should I do if my symptoms do not improve or come back after the treatment?"
+      ]
+    },
+    {
+      "when": "When thinking about prevention",
+      "qs": [
+        "What specific foods or drinks should I be careful about, especially during the summer?",
+        "Are there any special precautions I should take if I am planning to travel to an area where this infection is common?",
+        "How can I make sure my family does not catch the infection from me?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact amount of the parasite a person needs to swallow to get sick (the infective dose) is not known.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "there is not enough information on the infective dose"
+        }
+      ]
+    },
+    {
+      "text": "It is not fully understood how the parasite survives in the environment for long periods when there are no new infections.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The reasons for the apparent absence of symptomatic human infection for prolonged periods, where the parasite is present in the environment, and which biological conditions are needed for the survival of the parasites during these prolonged periods is unknown."
+        }
+      ]
+    },
+    {
+      "text": "There is no vaccine to prevent this infection. We still do not know much about how it spreads. More research is needed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There is currently no vaccine for cyclosporiasis."
+        },
+        {
+          "src": "S2",
+          "quote": "Further research is needed to understand many unknown epidemiological aspects of this parasitic disease."
+        }
+      ]
+    }
+  ]
+}

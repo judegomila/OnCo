@@ -1,0 +1,444 @@
+{
+  "orpha": "96176",
+  "slug": "ring-chromosome-13-syndrome",
+  "name": "Ring chromosome 13 syndrome",
+  "synonyms": [
+    "Ring 13",
+    "Ring chromosome 13"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:96176",
+      "url": "https://www.orpha.net/en/disease/detail/96176",
+      "kind": "orphanet"
+    },
+    "S6": {
+      "label": "Çakmaklı 2017: Two Cases with Ring Chromosome 13 at either End of the Phenotypic Spectrum",
+      "url": "https://doi.org/10.1159/000486775",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Hu 2021: Prenatal diagnosis of a fetus with mosaic ring chromosome 13: Case report and review of the literature",
+      "url": "https://doi.org/10.1016/j.tjog.2021.03.031",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Hu 2018: Human ring chromosome registry for cases in the Chinese population: re-emphasizing Cytogenomic and clinical heterogeneity and reviewing diagnostic and treatment strategies",
+      "url": "https://doi.org/10.1186/s13039-018-0367-3",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Ring chromosome 13 syndrome is a rare genetic condition where one chromosome 13 is circular instead of straight. It can affect growth, the brain, the face, and the genitals, with severity depending on how much genetic material is lost.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Ring chromosome 13 is a rare genetic condition with an incidence of 1/58,000 in live births. Major clinical features of patients with ring chromosome 13 include growth and developmental retardation, microcephaly, facial dysmorphism, ambiguous genitalia, anal atresia, eye malformations, retinoblastoma, and hand, foot, and toe abnormalities. The severity of the phenotype depends on the amount of genetic material lost during ring chromosome formation."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Ring chromosome 13 is a rare change in the chromosomes. It happens when the two ends of chromosome 13 join together to make a ring. How serious the signs are depends on how much genetic material is lost when the ring forms. It is found in about 1 in 58,000 live births. Common signs include slow growth and development, a small head, unusual facial features, unclear sex organs, a blocked bottom, eye problems, a type of eye cancer called retinoblastoma, and problems with the hands, feet, and toes. A ring chromosome forms when breaks happen near the ends of both arms of a chromosome and the broken ends join. This round chromosome takes the place of one normal chromosome and behaves differently during cell division.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Ring chromosome 13 is a rare genetic condition with an incidence of 1/58,000 in live births. Major clinical features of patients with ring chromosome 13 include growth and developmental retardation, microcephaly, facial dysmorphism, ambiguous genitalia, anal atresia, eye malformations, retinoblastoma, and hand, foot, and toe abnormalities. The severity of the phenotype depends on the amount of genetic material lost during ring chromosome formation."
+        },
+        {
+          "src": "S9",
+          "quote": "A ring chromosome is resulted from breakage and fusion at the telomeric or distal regions of both chromosome arms; this circular chromosome replaces one normal chromosome and presents unique mitotic behavior."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis typically requires a combination of conventional karyotyping and molecular testing such as chromosomal microarray (CMA). Karyotyping identifies the ring structure and mosaicism, while CMA is essential for detecting the specific deletions or duplications that drive the clinical phenotype, as some rings may be 'complete' with no detectable loss.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Cytogenetic examination combined with CMA can provide accurate diagnosis and effective information for genetic counseling."
+        },
+        {
+          "src": "S9",
+          "quote": "For all constitutional ring chromosomes, an integrated cytogenomic approach should be implemented for three purposes: 1) differentiating complete rings from incomplete ones, 2) delineating genomic imbalances in the ring chromosomes, and 3) defining levels of ring chromosome instability."
+        }
+      ]
+    },
+    {
+      "text": "The condition is characterized by 'dynamic mosaicism,' where the ring chromosome is unstable during cell division. This leads to a mix of cell lines in the body, including cells with the ring, cells with a missing chromosome 13 (monosomy), and cells with secondary rearrangements. This instability can vary between different tissues in the same individual.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Through each cell cycle, ring chromosomes will experience mitotic disturbance induced by ring chromosome instability and result in three different fates of stable ring transmission, ring size changes by one sister chromatid exchange, or interlocked rings by two sister chromatid exchanges."
+        },
+        {
+          "src": "S9",
+          "quote": "In a prenatal case with a ring chromosome 13, cytogenetic analysis showed similar dynamic mosaicism of ring chromosome 13, dicentric ring 13, and monosomy 13 in cultured amniocytes and cord blood leukocytes but a small marker chromosome 13 and monosomy 13 in placenta tissue"
+        }
+      ]
+    },
+    {
+      "text": "Most cases are de novo, meaning they occur as a new genetic event in the child. Cytogenetic examination combined with chromosomal microarray can provide accurate diagnosis and effective information for genetic counseling.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Excluding cases with parental denial or no follow up tests, parental studies performed in 60 families with a proband carrying a ring chromosome documented normal karyotypes for both parents. This result indicated that almost all ring chromosomes are de novo in origin."
+        },
+        {
+          "src": "S7",
+          "quote": "Cytogenetic examination combined with CMA can provide accurate diagnosis and effective information for genetic counseling."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Incidence",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Ring chromosome 13 is a rare genetic condition with an incidence of 1/58,000 in live births."
+        }
+      ],
+      "value": "1 in 58,000"
+    },
+    {
+      "text": "Common features",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Very frequent (99-80%). Growth delay: Very frequent (99-80%). Abnormal facial shape: Very frequent (99-80%). Intellectual disability, severe: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Growth delay and microcephaly"
+    },
+    {
+      "text": "Genital involvement",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypospadias: Frequent (79-30%). Bifid scrotum: Frequent (79-30%). Micropenis: Frequent (79-30%). Ambiguous genitalia: Frequent (79-30%)."
+        }
+      ],
+      "value": "Ambiguous genitalia"
+    },
+    {
+      "text": "Eye risk",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Retinoblastoma: Very rare (<4-1%)."
+        },
+        {
+          "src": "S9",
+          "quote": "Retinal defect was noted in one case with a ring chromosome 13, inferring an increased risk for retinoblastoma (OMIM#180200) caused by deletions and mutations in the RB1 gene at 13q14.2."
+        }
+      ],
+      "value": "Retinoblastoma"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A break occurs at the ends of both arms of chromosome 13.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "A ring chromosome is resulted from breakage and fusion at the telomeric or distal regions of both chromosome arms; this circular chromosome replaces one normal chromosome and presents unique mitotic behavior."
+        },
+        {
+          "src": "S9",
+          "quote": "The relative frequencies by a decreasing order were ring chromosome 13 in 14%, ring chromosome X in 12%, ring chromosome 22 in 10%, ring chromosome 15 in 9%, ring chromosomes 14 and 18 each in 7%, ring chromosomes Y, 4, 5, 6, 8, 9 and 21 each in 4%, ring chromosome 2 in 3%, ring chromosomes 3, 7, 10 and 20 each in 2%, and ring chromosomes 1, 11 and 12 each in 1%."
+        }
+      ]
+    },
+    {
+      "text": "The broken ends fuse together to form a circular ring chromosome.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "A ring chromosome is resulted from breakage and fusion at the telomeric or distal regions of both chromosome arms; this circular chromosome replaces one normal chromosome and presents unique mitotic behavior."
+        }
+      ]
+    },
+    {
+      "text": "The ring chromosome is unstable during cell division, which can lead to dynamic mosaicism with cells showing chromosomal or segmental aneuploidies.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Through each cell cycle, ring chromosomes will experience mitotic disturbance induced by ring chromosome instability and result in three different fates of stable ring transmission, ring size changes by one sister chromatid exchange, or interlocked rings by two sister chromatid exchanges."
+        },
+        {
+          "src": "S9",
+          "quote": "This ring chromosome instability presents a ‘dynamic mosaicism’ with cells showing chromosomal or segmental aneuploidies and thus a portion of cell loss from mitotic arrest and apoptosis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Antenatal: The condition can be detected before birth through ultrasound findings or prenatal genetic testing.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Childhood, Infancy, Neonatal."
+        },
+        {
+          "src": "S7",
+          "quote": "A 26-year-old woman who was second pregnancy, underwent amniocentesis at 18 weeks of gestation because of the increased nuchal translucency (NT)."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Prenatal period"
+    },
+    {
+      "text": "The condition can have an onset in the neonatal period or infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Childhood, Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "The condition can have an onset in childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Childhood, Infancy, Neonatal."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Microcephaly (small head size) and severe intellectual disability are very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, severe: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Head and Brain",
+      "name": "Head and Brain"
+    },
+    {
+      "text": "Abnormal facial shapes are very frequent, often including a wide nasal bridge, large ears (macrotia), and widely spaced eyes (hypertelorism).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal facial shape: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypertelorism: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Macrotia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Wide nasal bridge: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face",
+      "name": "Face"
+    },
+    {
+      "text": "Hypospadias (opening of the urethra on the underside of the penis), bifid scrotum, micropenis, and ambiguous genitalia are frequent features.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypospadias: Frequent (79-30%). Bifid scrotum: Frequent (79-30%). Micropenis: Frequent (79-30%). Ambiguous genitalia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Genitals",
+      "name": "Genitals"
+    },
+    {
+      "text": "Abnormalities of the bones in the hands, such as missing or underdeveloped thumbs, are frequent. Foot abnormalities can also occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Aplasia/hypoplasia involving bones of the hand: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Aplasia/Hypoplasia of the thumb: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Absent foot: Occasional (29-5%)."
+        },
+        {
+          "src": "S9",
+          "quote": "The relative frequencies by a decreasing order were ring chromosome 13 in 14%, ring chromosome X in 12%, ring chromosome 22 in 10%, ring chromosome 15 in 9%, ring chromosomes 14 and 18 each in 7%, ring chromosomes Y, 4, 5, 6, 8, 9 and 21 each in 4%, ring chromosome 2 in 3%, ring chromosomes 3, 7, 10 and 20 each in 2%, and ring chromosomes 1, 11 and 12 each in 1%."
+        }
+      ],
+      "part": "Hands and Feet",
+      "name": "Hands and Feet"
+    },
+    {
+      "text": "Eye malformations are a major feature. There is a very rare but serious risk of retinoblastoma, a type of eye cancer.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal retinal morphology: Very rare (<4-1%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Retinoblastoma: Very rare (<4-1%)."
+        },
+        {
+          "src": "S6",
+          "quote": "Major clinical features of patients with ring chromosome 13 include growth and developmental retardation, microcephaly, facial dysmorphism, ambiguous genitalia, anal atresia, eye malformations, retinoblastoma, and hand, foot, and toe abnormalities."
+        },
+        {
+          "src": "S9",
+          "quote": "The relative frequencies by a decreasing order were ring chromosome 13 in 14%, ring chromosome X in 12%, ring chromosome 22 in 10%, ring chromosome 15 in 9%, ring chromosomes 14 and 18 each in 7%, ring chromosomes Y, 4, 5, 6, 8, 9 and 21 each in 4%, ring chromosome 2 in 3%, ring chromosomes 3, 7, 10 and 20 each in 2%, and ring chromosomes 1, 11 and 12 each in 1%."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Growth delay is very frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Growth delay: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Growth",
+      "name": "Growth"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Karyotyping is the primary test to identify the ring chromosome structure and any mosaicism. It is important to count a high number of cells (metaphases) to detect low levels of the ring.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Routine chromosome analysis on a peripheral blood specimen should be performed on 100 metaphases for percentages of cells with typical ring chromosome, ring variants, and ring loss."
+        },
+        {
+          "src": "S9",
+          "quote": "The relative frequencies by a decreasing order were ring chromosome 13 in 14%, ring chromosome X in 12%, ring chromosome 22 in 10%, ring chromosome 15 in 9%, ring chromosomes 14 and 18 each in 7%, ring chromosomes Y, 4, 5, 6, 8, 9 and 21 each in 4%, ring chromosome 2 in 3%, ring chromosomes 3, 7, 10 and 20 each in 2%, and ring chromosomes 1, 11 and 12 each in 1%."
+        }
+      ]
+    },
+    {
+      "text": "A test called chromosomal microarray is used to look for missing or extra pieces of DNA at the ends or in the middle of the ring chromosome. A standard chromosome test, together with chromosomal microarray, can give an accurate diagnosis. It can also give useful information for genetic counselling. Genomic tests such as array comparative genomic hybridisation, single nucleotide polymorphism chips, or whole genome sequencing should be done to find these missing or extra pieces.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Genomic analysis by aCGH, SNP chip, or genomic sequencing should be performed to characterize the distal or interstitial copy number imbalances in the ring chromosomes."
+        },
+        {
+          "src": "S7",
+          "quote": "Cytogenetic examination combined with CMA can provide accurate diagnosis and effective information for genetic counseling."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The test found two changes on the long arm of chromosome 13. One extra stretch measured 16.293 megabases, spanning 13q21.32 to 13q31.1. One missing stretch measured 31.303 megabases, spanning 13q31.1 to 13q34.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "CMA detected a 16.293 Mb duplication at 13q21.32q31.1 and 31.303 Mb deletion at 13q31.1q34."
+        }
+      ],
+      "name": "13q deletion syndrome"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Most cases are new, meaning they are not passed down from a parent. In 60 families where the parents were tested, both parents had normal chromosomes. This suggests that almost all ring chromosomes are new. However, inherited ring chromosomes are thought to happen in about 1% of cases. In families where the ring chromosome is passed down, the signs are usually milder. But one third of the children who inherit it are more severely affected.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Excluding cases with parental denial or no follow up tests, parental studies performed in 60 families with a proband carrying a ring chromosome documented normal karyotypes for both parents. This result indicated that almost all ring chromosomes are de novo in origin."
+        },
+        {
+          "src": "S9",
+          "quote": "It was estimated that inherited ring chromosomes exist in approximately 1% of ring chromosome cases; familial cases usually presented relatively mild clinical manifestations but one third of the transmitted offspring were more severely affected."
+        }
+      ],
+      "q": "Is this inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Management includes a full clinical assessment of symptoms such as developmental delay and speech difficulties, and providing targeted therapy for medically actionable symptoms. Genetic counseling includes information about related risks in cancer predisposition.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The general principles for clinical management of ring chromosome cases should include: 1) thorough clinical assessment of developmental delay, intellectually disabilities, speech difficulties, facial features, ocular anomalies, epilepsy, genitalia dysplasia, and other related symptoms, 2) identifying medically actionable symptoms and providing targeted therapy and follow up treatments, 3) delivering genetic counseling to parents of the affected with detailed information about the disease progression and related risks in cancer predisposition and reproduction failure."
+        }
+      ],
+      "title": "Daily life and support"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific genes are missing or duplicated in my child's ring chromosome?",
+        "How much of the chromosome is involved in the ring?",
+        "What tests are needed to check for mosaicism in other tissues?"
+      ]
+    },
+    {
+      "when": "Management",
+      "qs": [
+        "What therapies can help with my child's developmental delays?",
+        "How often should we have eye exams to check for retinoblastoma?",
+        "What should we look for that would mean we need to see a doctor urgently?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of this happening again in another pregnancy?",
+        "Do you recommend genetic testing for the parents?",
+        "What support services are available for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is hard to work out the combined effects and to predict the clinical consequences. This is because ring chromosomes can change over time and can have different amounts of missing or extra DNA.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Despite an increase volume of case reports of ring chromosomes from prenatal to postnatal clinics and more detailed cytogenetic and genomic findings with the introduction of genomic technologies, it is still a challenge to interpret the compound effects and to predict the clinical consequences from the dynamic mosaicism and genomic imbalances of ring chromosomes."
+        }
+      ]
+    },
+    {
+      "text": "There is an urgent need for consensus on defining the level of ring chromosome instability by observed dynamic mosaicism.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "There is an urgent need for consensus on defining level of ring chromosome instability by observed dynamic mosaicism."
+        }
+      ]
+    }
+  ]
+}

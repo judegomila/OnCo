@@ -1,0 +1,396 @@
+{
+  "orpha": "280779",
+  "slug": "cutaneous-collagenous-vasculopathy",
+  "name": "Cutaneous collagenous vasculopathy",
+  "synonyms": [
+    "CCV"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:280779",
+      "url": "https://www.orpha.net/en/disease/detail/280779",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bondier 2017: Cutaneous Collagenous Vasculopathy: Report of Two Cases Presenting as Disseminated Telangiectasias and Review of the Literature",
+      "url": "https://doi.org/10.1097/dad.0000000000000613",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Motegi 2017: Cutaneous collagenous vasculopathy: Report of first Japanese case and review of the literature",
+      "url": "https://doi.org/10.1111/ajd.12444",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Basso 2016: Cutaneous Collagenous Vasculopathy: A Rare Form of Microangiopathy Successfully Treated with a Combination of Multiplex Laser and Optimized Pulsed Light with a Review of the Literature",
+      "url": "https://doi.org/10.1159/000439126",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Kodali 2024: Cutaneous Collagenous Vasculopathy: A Short Case Series and Literature Review",
+      "url": "https://doi.org/10.1097/dad.0000000000002662",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "S 2024: Cutaneous Collagenous Vasculopathy Treated With Pulsed Dye Laser: A Case Series and Literature Review",
+      "url": "https://doi.org/10.36849/jdd.7904",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Cutaneous collagenous vasculopathy is an acquired condition that causes small blood vessels in the skin to widen and become visible as telangiectasias. It usually starts in adulthood and is not inherited.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Cutaneous collagenous vasculopathy is a recently described idiopathic microangiopathy characterized by acquired diffuse cutaneous telangiectasias and specific histological features: dilated capillaries in the superficial dermis, with walls thickened by hyaline material containing collagen IV by immunohistochemistry."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Adult. Inheritance: Not applicable."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Cutaneous collagenous vasculopathy (CCV) is a rare, acquired microangiopathy of the superficial dermal blood vessels. It is characterised by the progressive development of diffuse, often asymptomatic, telangiectasias. The condition is idiopathic, meaning the cause is unknown, and it is not inherited. It is primarily observed in older women, with a median age of onset around 63.5 years, although cases in younger individuals have been reported.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cutaneous collagenous vasculopathy (CCV) is a rare acquired idiopathic microangiopathy characterised by the progressive development of diffuse asymptomatic telangiectasias over the skin."
+        },
+        {
+          "src": "S2",
+          "quote": "Cases were mainly observed in women (sex ratio 0.41), median age 63.5 (16-85)."
+        }
+      ]
+    },
+    {
+      "text": "The hallmark of CCV is a specific histological finding: dilated capillaries in the superficial dermis with walls thickened by hyaline material that contains collagen type IV. A skin biopsy is recommended when a patient presents with isolated, acquired, diffuse cutaneous telangiectasias to rule out this condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "When faced with isolated acquired diffuse cutaneous telangiectasias, clinicians should perform a skin biopsy to rule out cutaneous collagenous vasculopathy."
+        },
+        {
+          "src": "S3",
+          "quote": "Histologically, the presence of a thick hyaline collagenous wall around the affected capillaries, comprising the accumulation of collagen type IV, is noted."
+        }
+      ]
+    },
+    {
+      "text": "Several associations have been noted in reported cases, including a higher frequency of hypertension and diabetes compared to the general population. More recent reviews have also identified potential links with visceral malignancy and hypothyroidism, though it is not yet known if these are coincidental.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hypertension and diabetes seem more frequent in these patients than in the general population."
+        },
+        {
+          "src": "S5",
+          "quote": "We also provide a comprehensive review of all published reports of CCV to date and uncover 2 previously unreported associations: one with visceral malignancy, and the other with hypothyroidism. Whether these association are coincidental is worth investigating in future studies."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "Who it usually affects",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cases were mainly observed in women (sex ratio 0.41), median age 63.5 (16-85)."
+        }
+      ],
+      "value": "Older women"
+    },
+    {
+      "text": "Main skin sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Diffuse telangiectasia: Obligate (100%)."
+        }
+      ],
+      "value": "Diffuse telangiectasia"
+    },
+    {
+      "text": "How it is diagnosed",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "When faced with isolated acquired diffuse cutaneous telangiectasias, clinicians should perform a skin biopsy to rule out cutaneous collagenous vasculopathy."
+        }
+      ],
+      "value": "Skin biopsy"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The exact cause of cutaneous collagenous vasculopathy is not known, so it is described as idiopathic.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cutaneous collagenous vasculopathy (CCV) is a rare acquired idiopathic microangiopathy characterised by the progressive development of diffuse asymptomatic telangiectasias over the skin."
+        }
+      ]
+    },
+    {
+      "text": "Small blood vessels in the upper layer of the skin (the dermis) become dilated, or widened.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "dilated capillaries in the superficial dermis, with walls thickened by hyaline material containing collagen IV by immunohistochemistry."
+        }
+      ]
+    },
+    {
+      "text": "The walls of these widened vessels become thickened with a glassy, hyaline material that contains a specific type of collagen.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Histologically, the presence of a thick hyaline collagenous wall around the affected capillaries, comprising the accumulation of collagen type IV, is noted."
+        }
+      ]
+    },
+    {
+      "text": "The condition typically presents as fine, hair-like telangiectasias on the skin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Typical clinical presentation is fine hair telangiectasias appearing on the lower limbs and progressing toward the trunk and upper limbs, sparing the face."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition has a median age of onset of 63.5 years, with a reported range of 16 to 85 years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cases were mainly observed in women (sex ratio 0.41), median age 63.5 (16-85)."
+        }
+      ],
+      "age": "Adult",
+      "title": "Typical onset"
+    },
+    {
+      "text": "Cases have been reported in younger people, including a 17-year-old boy, showing it can occur outside the typical age range.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We herein report the case of a 17-year-old Japanese boy with symmetrical patches of diffuse telangiectasias on the bilateral extremities that persisted for 10 months."
+        }
+      ],
+      "age": "Adolescent",
+      "title": "Younger onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The skin is the main part of the body affected. The condition causes visible widening of small blood vessels, leading to fine, hair-like telangiectasias, particularly on the lower limbs, trunk, and upper limbs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Typical clinical presentation is fine hair telangiectasias appearing on the lower limbs and progressing toward the trunk and upper limbs, sparing the face."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Facial and neck involvement has been reported in some cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Facial and neck involvement are however reported."
+        }
+      ],
+      "part": "Face and neck",
+      "name": "Face and neck"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors usually spot the condition by looking at the skin. A skin biopsy then confirms it. Under the microscope, the biopsy shows small blood vessels in the top layer of the skin that are wider than usual. Their walls are thickened by a glassy material that includes a protein called collagen type IV.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "When faced with isolated acquired diffuse cutaneous telangiectasias, clinicians should perform a skin biopsy to rule out cutaneous collagenous vasculopathy."
+        },
+        {
+          "src": "S3",
+          "quote": "To establish an accurate diagnosis, it is important for dermatologists to recognise the clinical and histological characteristics of CCV and the importance of the histological analysis."
+        },
+        {
+          "src": "S2",
+          "quote": "Cutaneous collagenous vasculopathy is a recently described idiopathic microangiopathy characterized by acquired diffuse cutaneous telangiectasias and specific histological features: dilated capillaries in the superficial dermis, with walls thickened by hyaline material containing collagen IV by immunohistochemistry."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed or underdiagnosed because it looks very similar to other causes of widespread telangiectasias, such as generalised essential telangiectasia or hereditary haemorrhagic telangiectasia.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "given its clinical similarity to other primary telangiectasias, it is likely to be underreported and underdiagnosed."
+        },
+        {
+          "src": "S3",
+          "quote": "We additionally performed a review of 26 CCV patients previously reported in the English literature and summarised the clinical and histological features of generalised telangiectatic disorders, such as CCV, generalised essential telangiectasia and hereditary haemorrhagic telangiectasia."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Generalised essential telangiectasia",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We additionally performed a review of 26 CCV patients previously reported in the English literature and summarised the clinical and histological features of generalised telangiectatic disorders, such as CCV, generalised essential telangiectasia and hereditary haemorrhagic telangiectasia."
+        }
+      ],
+      "name": "Generalised essential telangiectasia"
+    },
+    {
+      "text": "Hereditary haemorrhagic telangiectasia",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We additionally performed a review of 26 CCV patients previously reported in the English literature and summarised the clinical and histological features of generalised telangiectatic disorders, such as CCV, generalised essential telangiectasia and hereditary haemorrhagic telangiectasia."
+        }
+      ],
+      "name": "Hereditary haemorrhagic telangiectasia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Pulsed dye laser (PDL) therapy has been used to treat the visible telangiectasias. Case reports have shown it can reduce the appearance of the lesions.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "a few case reports have demonstrated a reduction in the appearance of CCV-associated telangiectasias with vascular laser therapy. Here, we present two cases of CCV successfully treated with pulsed dye laser (PDL) therapy"
+        }
+      ],
+      "name": "Pulsed dye laser (PDL) therapy",
+      "use": "To reduce the appearance of telangiectasias",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A combination of multiplex laser and optimized pulsed light has been reported to result in a striking and almost complete clearance of widespread lesions in one case.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "She was treated with Multiplex PDL 595-nm/Nd:YAG 1,064-nm laser and optimized pulsed light. This approach, which has never been reported for CCV so far, resulted in a striking and almost complete clearance of the widespread lesions."
+        }
+      ],
+      "name": "Multiplex PDL 595-nm/Nd:YAG 1,064-nm laser and optimized pulsed light",
+      "use": "To clear widespread lesions",
+      "watch": "This approach has only been reported in a single case so far.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Cutaneous collagenous vasculopathy is not inherited. It is an acquired condition, meaning it develops during a person's life and is not passed down from parents to children.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S3",
+          "quote": "Cutaneous collagenous vasculopathy (CCV) is a rare acquired idiopathic microangiopathy"
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The telangiectasias are often asymptomatic, meaning they do not cause pain or other physical symptoms. However, some people may experience itching.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cutaneous collagenous vasculopathy (CCV) is a rare acquired idiopathic microangiopathy characterised by the progressive development of diffuse asymptomatic telangiectasias over the skin."
+        },
+        {
+          "src": "S1",
+          "quote": "Pruritus: Occasional (29-5%)."
+        }
+      ],
+      "title": "Daily comfort"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the chance that this condition will spread to other parts of my body?",
+        "Are there any other tests I should have to check for related conditions?",
+        "How will this condition be monitored over time?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the realistic goals of laser treatment for my specific case?",
+        "How many sessions of laser therapy might I need?",
+        "What are the possible side effects of the laser treatment?"
+      ]
+    },
+    {
+      "when": "About daily life",
+      "qs": [
+        "Are there any skin care products or sunscreens that are better for my skin?",
+        "Should I avoid certain activities or clothing that might irritate the skin?",
+        "Who can I speak to if I am worried about the appearance of the telangiectasias?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of cutaneous collagenous vasculopathy is not known.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Cutaneous collagenous vasculopathy (CCV) is a rare acquired idiopathic microangiopathy"
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known if the reported associations with visceral malignancy and hypothyroidism are coincidental or a true link.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "We also provide a comprehensive review of all published reports of CCV to date and uncover 2 previously unreported associations: one with visceral malignancy, and the other with hypothyroidism. Whether these association are coincidental is worth investigating in future studies."
+        }
+      ]
+    },
+    {
+      "text": "The optimal treatment for cutaneous collagenous vasculopathy has not been well-defined.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Optimal treatment of CCV has not been well-defined, which may be in part due to the rare nature of the condition"
+        }
+      ]
+    }
+  ]
+}

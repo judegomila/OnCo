@@ -1,0 +1,603 @@
+{
+  "orpha": "90796",
+  "slug": "46-xy-difference-of-sex-development-due-to-isolated-17-20-lyase-deficiency",
+  "name": "46,XY difference of sex development due to isolated 17,20-lyase deficiency",
+  "synonyms": [
+    "46,XY disorder of sex development due to isolated 17,20-lyase deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:90796",
+      "url": "https://www.orpha.net/en/disease/detail/90796",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Willemsen 2025: 17α-Hydroxylase/17,20-lyase Deficiency (17-OHD): A Meta-analysis of Reported Cases",
+      "url": "https://doi.org/10.1210/clinem/dgae773",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Chai 2025: Assisted reproductive treatment for primary infertility in patients with partial or isolated 17α-hydroxylase/17,20-lyase deficiency: a case series and literature review",
+      "url": "https://doi.org/10.1007/s10815-025-03491-9",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Liao 2022: An Asian case of combined 17α-hydroxylase/17,20-lyase deficiency due to homozygous p.R96Q mutation: A case report and review of the literature",
+      "url": "https://doi.org/10.3389/fendo.2022.989447",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Kawashima 2025: 46,XY 17 alpha-hydroxylase/17,20 lyase deficiency with breast development: A case report and literature review",
+      "url": "https://doi.org/10.1507/endocrj.ej24-0715",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Guo 2026: IgA nephropathy in a patient with 17α-hydroxylase/17,20-lyase deficiency caused by the CYP17A1 p. Y329fs mutation: a case report and review",
+      "url": "https://doi.org/10.1186/s12887-026-07487-x",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Siklar 2024: 17α Hydroxylase/17,20 lyase deficiency: clinical features and genetic insights from a large Turkey cohort",
+      "url": "https://doi.org/10.1007/s12020-024-03962-6",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "de 2024: Successful Pregnancy in Isolated 17,20-lyase Deficiency Without Glucocorticoid Use or Assisted Reproduction Techniques",
+      "url": "https://doi.org/10.1210/jcemcr/luae100",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "Fontenele 2025: Delayed Bone Maturation and Extended Growth Phase as Distinctive Features of 17α-Hydroxylase/17,20-Lyase Deficiency: A Retro-Prospective Study of a Large Patient Cohort",
+      "url": "https://doi.org/10.1111/cen.15261",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "This is a rare inherited condition where the body cannot make enough sex hormones, so people with a 46,XY chromosome pattern may have underdeveloped male features or appear female. It can also cause high blood pressure and low potassium.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "46,XY difference of sex development due to isolated 17,20-lyase deficiency. ORPHA:90796. Also called: 46,XY disorder of sex development due to isolated 17,20-lyase deficiency."
+      },
+      {
+        "src": "S2",
+        "quote": "Homozygous pathogenic variants in the CYP17A1 gene result in defective activity of the steroidogenic enzymes 17α-hydroxylase/17,20-lyase resulting in the clinical syndrome 17-OHD characterized by hypertension, hypokalemia, and disorders of sexual development."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S2",
+        "quote": "Loss of 17,20-lyase function results in impaired sex steroid synthesis with resultant undervirilization and disordered sexual development."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Isolated 17,20-lyase deficiency is a rare form of congenital adrenal hyperplasia caused by changes in the CYP17A1 or CYB5A genes. It is inherited in an autosomal recessive pattern, meaning a person needs two affected copies of the gene to have the condition. It is extremely rare, with fewer than 1 in 1,000,000 cases reported worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: CYB5A, CYP17A1. Age of onset: Neonatal. Inheritance: Autosomal recessive. How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S4",
+          "quote": "17α-Hydroxylase/17,20-lyase deficiency (17-OHD) is an extremely rare congenital adrenocortical hyperplasia caused by mutations in the CYP17 A1 gene, which accounts for approximately 1% of CAH with a prevalence of approximately 1:50,000 to 1:100,000 in neonates."
+        }
+      ]
+    },
+    {
+      "text": "In people with a 46,XY chromosome pattern, the condition can present as ambiguous genitalia or a female-appearing external genitalia. In people with a 46,XX chromosome pattern, it can present as primary amenorrhea, delayed puberty, and ovarian cysts. The condition is often misdiagnosed or diagnosed late, especially in females who do not have obvious genital differences at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ambiguous genitalia, male: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Female external genitalia in individual with 46,XY karyotype: Occasional (29-5%)."
+        },
+        {
+          "src": "S2",
+          "quote": "17-OHD is a rare, frequently misdiagnosed disease. Male patients are typically diagnosed earlier because of genital dysplasia associated with less severe variants, whereas female patients are typically diagnosed later from primary amenorrhea and hypertension."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed puberty: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Polycystic ovaries: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "In comparison, 46,XX patients have no apparent genital anomalies at birth, and are typically diagnosed later than 46,XY individuals, regardless of variant severity."
+        }
+      ]
+    },
+    {
+      "text": "Treatment involves glucocorticoids to suppress excess ACTH and estrogen replacement to promote epiphyseal healing and maintain the female appearance. For people with a 46,XY karyotype and female phenotype, surgical removal of any ectopic testes is required to prevent malignant transformation. Assisted reproduction can lead to successful pregnancy in some cases.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In terms of medication, glucocorticoid replacement therapy is the basis of all treatments, and hydrocortisone, dexamethasone, and prednisone are all appropriate. The purpose of glucocorticoid therapy is to suppress the stimulation of the adrenocortical zona by excessive ACTH, reducing the excess of mineralocorticoid, so as to control hypertension and hypokalemia."
+        },
+        {
+          "src": "S5",
+          "quote": "Searching for the existence of ectopic testicular tissue in 46,XY female patients with 17-OHD is important; if ectopic testes are found, surgical resection is required to prevent malignant transformation."
+        },
+        {
+          "src": "S4",
+          "quote": "Female patients with partial 17-OHD can achieve a successful pregnancy through in vitro fertilization (IVF) and subsequent FET."
+        },
+        {
+          "src": "S5",
+          "quote": "Estrogen replacement was initiated 1 month later to promote epiphyseal healing and maintain the female appearance."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Most common presenting problem in females",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Primary amenorrhea was the most common presenting problem (38.3%, n = 178), followed by cryptorchidism (15.3%, n = 71) and atypical genitalia (14.2%, n = 66)."
+        }
+      ],
+      "value": "Primary amenorrhea"
+    },
+    {
+      "text": "Genes involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: CYB5A, CYP17A1."
+        }
+      ],
+      "value": "CYP17A1, CYB5A"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Without this enzyme, the body cannot make enough androgens and estrogens, the sex hormones needed for normal sexual development.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Loss of 17,20-lyase function results in impaired sex steroid synthesis with resultant undervirilization and disordered sexual development."
+        },
+        {
+          "src": "S4",
+          "quote": "In contrast, isolated 17-OHD patients maintain normal cortisol levels but exhibit androgen and estrogen synthesis abnormalities."
+        }
+      ]
+    },
+    {
+      "text": "In people with a 46,XY chromosome pattern, the lack of androgens means the external genitalia may not develop as typically male, leading to ambiguous or female-appearing genitalia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ambiguous genitalia, male: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Male pseudohermaphroditism: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Female external genitalia in individual with 46,XY karyotype: Occasional (29-5%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Loss of 17,20-lyase function results in impaired sex steroid synthesis with resultant undervirilization and disordered sexual development."
+        }
+      ]
+    },
+    {
+      "text": "The lack of sex hormones also means puberty is delayed or does not happen, and the ovaries or testes may not develop normally.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed puberty: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Primary gonadal insufficiency: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Loss of 17,20-lyase function results in impaired sex steroid synthesis with resultant undervirilization and disordered sexual development."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, the body makes too much of other hormones that act like salt-retaining hormones, which can cause high blood pressure and low potassium.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "With deficiency of CYP17A1 enzymes 17α-hydroxylase and 17,20-lyase, accumulation of the mineralocorticoid aldosterone contributes to hypertension and hypokalemia."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth, a baby with a 46,XY chromosome pattern may have ambiguous genitalia, undescended testes, or appear to have female genitalia. A baby with a 46,XX chromosome pattern usually looks typically female at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Neonatal."
+        },
+        {
+          "src": "S2",
+          "quote": "In comparison, 46,XX patients have no apparent genital anomalies at birth, and are typically diagnosed later than 46,XY individuals, regardless of variant severity."
+        },
+        {
+          "src": "S1",
+          "quote": "Ambiguous genitalia, male: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Female external genitalia in individual with 46,XY karyotype: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cryptorchidism: Frequent (79-30%)."
+        }
+      ],
+      "age": "Newborn",
+      "title": "At birth"
+    },
+    {
+      "text": "In adolescence, people with a 46,XX chromosome pattern or a 46,XY chromosome pattern raised as female may not go through puberty. They may not get their first period, and may not develop breasts or pubic hair. This is often when the condition is first noticed in females.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Generally, patients with the 46,XX karyotype and 46,XY individuals raised as females presented in later adolescence with pubertal delay."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed puberty: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Primary amenorrhea: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Sparse pubic hair: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "17-OHD is a rare, frequently misdiagnosed disease. Male patients are typically diagnosed earlier because of genital dysplasia associated with less severe variants, whereas female patients are typically diagnosed later from primary amenorrhea and hypertension."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    },
+    {
+      "text": "In adulthood, people with the condition may have high blood pressure, low potassium, and reduced fertility. Bone density may be lower than expected, and there is a risk of ovarian cysts in people with ovaries.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Osteoporosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Polycystic ovaries: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Decreased fertility: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Common clinical presentations were hypertension (57.0%, n = 256), hypokalemia (45.4% n = 211), primary amenorrhea (38.3%, n = 178), cryptorchidism (15.3%, n = 71), and atypical genitalia (14.2%, n = 66)."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The external genitalia in people with a 46,XY chromosome pattern may be ambiguous or appear female. The vagina and uterus may be underdeveloped. In people with a 46,XX chromosome pattern, the external genitalia usually look typically female.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypoplasia of the uterus: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoplasia of the vagina: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "In comparison, 46,XX patients have no apparent genital anomalies at birth, and are typically diagnosed later than 46,XY individuals, regardless of variant severity."
+        },
+        {
+          "src": "S1",
+          "quote": "Ambiguous genitalia, male: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Female external genitalia in individual with 46,XY karyotype: Occasional (29-5%)."
+        }
+      ],
+      "part": "Genitalia",
+      "name": "Genitalia"
+    },
+    {
+      "text": "The bones may mature more slowly than expected, which can lead to a longer period of growth and a taller final height. Bone density may be lower, increasing the risk of osteoporosis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Delayed skeletal maturation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Reduced bone mineral density: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Osteoporosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S14",
+          "quote": "In this large CYP17D cohort, we verified that the prolonged hypoestrogenism that led to delayed or absent puberty was associated with decreased bone age, lower stature in childhood and adolescence, missed growth spurts, an extended growth phase, and greater final heights with frequent eunuchoid appearance."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "Hair growth in the armpits, pubic area, and body may be sparse because of low androgen levels.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sparse axillary hair: Very frequent (99-80%). Sparse pubic hair: Very frequent (99-80%). Sparse body hair: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Loss of 17,20-lyase function results in impaired sex steroid synthesis with resultant undervirilization and disordered sexual development."
+        }
+      ],
+      "part": "Skin and hair",
+      "name": "Skin and hair"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "An inguinal hernia in a young child with a female-appearing body can be an early sign. If the hernia contains testicular tissue, it should prompt further investigation for this condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In light of these findings, early-onset inguinal hernia may be another important clue suggesting the necessity for exploration of an underlying disorder such as 17-OHD, especially in phenotypically female children."
+        },
+        {
+          "src": "S5",
+          "quote": "Review of the medical history of our patient showed that, when she was 3 years old, she underwent surgery for left inguinal hernia, although the patient could not provide the pathologic biopsy result of this inguinal tissue, we consider it was most likely to be immature testicular tissue."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Complete androgen insensitivity syndrome",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Since the patient had spontaneous breast development, she was initially diagnosed with complete androgen insensitivity syndrome (CAIS). However, CAIS was subsequently ruled out due to an extremely low testosterone level, and 17OHD was suspected because of hypertension with low plasma renin activity, an elevated adrenocorticotropic hormone (ACTH) level, and decreased cortisol level."
+        }
+      ],
+      "name": "Complete androgen insensitivity syndrome"
+    },
+    {
+      "text": "Other forms of congenital adrenal hyperplasia",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Congenital adrenal hyperplasia refers to a group of autosomal recessive conditions affecting cortisol synthesis, the most common of which is 21-hydroxylase deficiency. By comparison, only approximately 1% of cases of congenital adrenal hyperplasia have 17α-hydroxylase/17,20-lyase deficiency (17-OHD) from defects in the CYP17A1 gene."
+        }
+      ],
+      "name": "Other forms of congenital adrenal hyperplasia"
+    },
+    {
+      "text": "Partial gonadal dysgenesis or testosterone synthesis defects",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Given the lack of hypertension and hypokalemia, the initial diagnosis was partial gonadal dysgenesis or testosterone synthesis defect."
+        }
+      ],
+      "name": "Partial gonadal dysgenesis or testosterone synthesis defects"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Glucocorticoids such as hydrocortisone, dexamethasone, or prednisone are used to suppress the excess adrenocorticotropic hormone that drives the overproduction of salt-retaining hormones. This helps control high blood pressure and low potassium.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In terms of medication, glucocorticoid replacement therapy is the basis of all treatments, and hydrocortisone, dexamethasone, and prednisone are all appropriate. The purpose of glucocorticoid therapy is to suppress the stimulation of the adrenocortical zona by excessive ACTH, reducing the excess of mineralocorticoid, so as to control hypertension and hypokalemia."
+        }
+      ],
+      "name": "Glucocorticoids (hydrocortisone, dexamethasone, prednisone)",
+      "use": "To control high blood pressure and low potassium",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Sex hormone replacement, such as estradiol, is used to promote epiphyseal healing and maintain the female appearance.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Estrogen replacement was initiated 1 month later to promote epiphyseal healing and maintain the female appearance."
+        },
+        {
+          "src": "S11",
+          "quote": "Hydrocortisone replacement was universal; pubertal replacement was administered to 66 cases."
+        }
+      ],
+      "name": "Sex hormone replacement (estradiol)",
+      "use": "To promote epiphyseal healing and maintain the female appearance",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgical removal of undescended or ectopic testes is recommended in people with a 46,XY chromosome pattern and a female phenotype to reduce the risk of gonadal tumors.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Searching for the existence of ectopic testicular tissue in 46,XY female patients with 17-OHD is important; if ectopic testes are found, surgical resection is required to prevent malignant transformation."
+        }
+      ],
+      "name": "Surgical removal of testes",
+      "use": "To reduce the risk of gonadal tumors",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with the condition may need regular check-ups for blood pressure and urinalysis. They may also need monitoring for testicular tissue.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "These findings underscore the importance of regular urinalysis and blood pressure monitoring in patients with 17-OHD, particularly among individuals of East Asian descent, to facilitate the early identification of potentially treatable glomerular diseases."
+        },
+        {
+          "src": "S5",
+          "quote": "The presence of AMH in this case indicated the existence of testicular tissue; meanwhile, serum tumor markers related to germ cell tumors such as AFP and beta-HCG were negative; therefore, we recommend that the patient be closely monitored."
+        }
+      ],
+      "title": "Regular check-ups"
+    },
+    {
+      "text": "Pregnancy can happen with help from fertility treatment. But it can bring more problems, like high blood pressure, pre-eclampsia, and HELLP syndrome. A specialist in pregnancy and birth should watch the patient closely.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In addition, patients with 17-OHD in the perinatal period need to be especially careful to monitor blood pressure levels to prevent adverse pregnancy outcomes."
+        },
+        {
+          "src": "S4",
+          "quote": "Although the blood pressure of these patients can be maintained with dexamethasone and other medications, these outcomes highlight the necessity for obstetricians to prioritize monitoring blood pressure during pregnancy in patients with 17-OHD in order to prevent serious complications such as preeclampsia, eclampsia, and HELLP syndrome."
+        },
+        {
+          "src": "S4",
+          "quote": "Female patients with partial 17-OHD can achieve a successful pregnancy through in vitro fertilization (IVF) and subsequent FET."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "People with the condition may have reduced fertility, but assisted reproduction can lead to successful pregnancy. Some people may be able to conceive naturally, but this is rare.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "We present a case of spontaneous pregnancy in an 18-year-old female with ILD without reproduction treatments or glucocorticoid use."
+        },
+        {
+          "src": "S4",
+          "quote": "Although there are cases of spontaneous menarche in patients with 17-OHD, the majority of reported patients with 17-OHD were unable to achieve a successful pregnancy naturally."
+        },
+        {
+          "src": "S4",
+          "quote": "Female patients with partial 17-OHD can achieve a successful pregnancy through in vitro fertilization (IVF) and subsequent FET."
+        }
+      ],
+      "title": "Fertility"
+    },
+    {
+      "text": "Support from a psychologist can be helpful to determine sexual identification.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Before receiving sex hormone replacement treatment, it is recommended that patients should consult a psychologist, have knowledge of their own disease, and determine their sexual identification; organ correction surgery is also feasible to improve the quality of life."
+        }
+      ],
+      "title": "Mental health and identity"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific gene changes were found, and what do they mean for my child's health?",
+        "Will my child need surgery, and if so, when and why?",
+        "What treatments are available, and what are the benefits and risks of each?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How often will we need to check blood pressure and potassium levels?",
+        "What are the signs that the treatment is not working or causing problems?",
+        "How will we know if the treatment is the right dose?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "What are the chances of having a child, and what options are available?",
+        "What long-term health problems should we watch for?",
+        "How can we get support for my child's emotional and social well-being?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known why some people with the condition have high blood pressure and low potassium while others do not. The relationship between the specific gene changes and the severity of symptoms is still being studied.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Ongoing research using the latest sequencing technologies and reporting systems as well as parental testing or long-read sequencing for variant segregation and enzymatic studies (particularly of missense variants) will further clarify the relationship between CYP17A1 variants and phenotypes."
+        },
+        {
+          "src": "S11",
+          "quote": "The relationship between genotype and phenotype remains elusive."
+        }
+      ]
+    }
+  ]
+}

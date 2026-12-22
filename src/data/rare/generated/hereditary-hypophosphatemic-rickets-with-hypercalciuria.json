@@ -1,0 +1,394 @@
+{
+  "orpha": "157215",
+  "slug": "hereditary-hypophosphatemic-rickets-with-hypercalciuria",
+  "name": "Hereditary hypophosphatemic rickets with hypercalciuria",
+  "synonyms": [
+    "HHRH"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:157215",
+      "url": "https://www.orpha.net/en/disease/detail/157215",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bergwitz 2019: Hereditary hypophosphatemic rickets with hypercalciuria: pathophysiology, clinical presentation, diagnosis and therapy",
+      "url": "https://doi.org/10.1007/s00424-018-2184-2",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Christensen 2021: Variable Clinical Presentation of Children with Hereditary Hypophosphatemic Rickets with Hypercalciuria: A Case Series and Review of the Literature",
+      "url": "https://doi.org/10.1159/000520299",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Dodamani 2024: Hereditary Hypophosphatemic Rickets with Hypercalciuria Presenting with Enthesopathy, Renal Cysts, and High Serum c-Terminal FGF23: Single-Center Experience and Systematic Review",
+      "url": "https://doi.org/10.1007/s00223-023-01156-2",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Hereditary hypophosphatemic rickets with hypercalciuria is a rare inherited condition where the kidneys lose too much phosphate. This causes weak bones and can lead to kidney stones.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Hereditary hypophosphatemic rickets with hypercalciuria (HHRH; OMIM: 241530) is a rare autosomal recessive disorder with an estimated prevalence of 1:250,000 that was originally described by Tieder et al. Individuals with HHRH carry compound-heterozygous or homozygous (comp/hom) loss-of-function mutations in the sodium-phosphate co-transporter NPT2c. These mutations result in the development of urinary phosphate (Pi) wasting and hypophosphatemic rickets, bowing, and short stature, as well as appropriately elevated 1,25(OH) 2 D levels, which sets this fibroblast growth factor 23 (FGF23)-independent disorder apart from the more common X-linked hypophosphatemia. The elevated 1,25(OH) 2 D levels in turn result in hypercalciuria due to enhanced intestinal calcium absorption and reduced parathyroid hormone (PTH)-dependent calcium-reabsorption in the distal renal tubules, leading to the development of kidney stones and/or nephrocalcinosis in approximately half of the individuals with HHRH."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "This condition is a rare inherited disorder caused by changes in the SLC34A3 gene, which affects how the kidneys handle phosphate. It is usually passed down in an autosomal recessive pattern, meaning a child needs to inherit two copies of the changed gene to develop the full condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hereditary hypophosphatemic rickets with hypercalciuria (HHRH; OMIM: 241530) is a rare autosomal recessive disorder with an estimated prevalence of 1:250,000 that was originally described by Tieder et al. Individuals with HHRH carry compound-heterozygous or homozygous (comp/hom) loss-of-function mutations in the sodium-phosphate co-transporter NPT2c."
+        },
+        {
+          "src": "S3",
+          "quote": "Hereditary hypophosphatemic rickets with hypercalciuria (HHRH) is a rare condition of renal phosphate wasting due to SLC34A3 mutations [Am J Hum Genet. 2006;78(2):193-201]."
+        }
+      ]
+    },
+    {
+      "text": "The main problem is that the kidneys waste too much phosphate in the urine. This low phosphate level in the blood leads to hypophosphatemic rickets. The body also has higher levels of a form of vitamin D, which then causes the kidneys to lose too much calcium, leading to kidney stones.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These mutations result in the development of urinary phosphate (Pi) wasting and hypophosphatemic rickets, bowing, and short stature, as well as appropriately elevated 1,25(OH) 2 D levels, which sets this fibroblast growth factor 23 (FGF23)-independent disorder apart from the more common X-linked hypophosphatemia. The elevated 1,25(OH) 2 D levels in turn result in hypercalciuria due to enhanced intestinal calcium absorption and reduced parathyroid hormone (PTH)-dependent calcium-reabsorption in the distal renal tubules, leading to the development of kidney stones and/or nephrocalcinosis in approximately half of the individuals with HHRH."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms can vary widely. Some people have bone symptoms, while others may only have renal symptoms. It is also possible to have no symptoms at all. The condition can be mistaken for other disorders of phosphate wasting or mineralization defects, so an accurate diagnosis is important because the treatment is different.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As found in the literature review, bone symptoms are most common (50%), followed by renal symptoms (17%), combined bone and renal symptoms (18%), and asymptomatic (9%). Conclusion These 3 cases highlight the variability of presenting signs and symptoms among individuals with HHRH. An accurate diagnosis is critical as treatment differs from other disorders of phosphate wasting, urinary stones, and mineralization defects."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on replacing the lost phosphate with oral supplements. It is important not to use active vitamin D analogues, as the body already has high levels of this hormone, and adding more would worsen the calcium loss in the urine. Long-term studies are still needed to see if phosphate alone is enough to prevent all bone and kidney problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment of HHRH and IH consists of monotherapy with oral Pi supplements, while active vitamin D analogs are contraindicated, mainly because the endogenous 1,25(OH) 2 D levels are already elevated but also to prevent further worsening of the hypercalciuria. Long-term studies to determine whether oral Pi supplementation alone is sufficient to prevent renal calcifications and bone loss, however, are lacking."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hereditary hypophosphatemic rickets with hypercalciuria (HHRH; OMIM: 241530) is a rare autosomal recessive disorder with an estimated prevalence of 1:250,000 that was originally described by Tieder et al."
+        }
+      ],
+      "value": "1 in 250,000"
+    },
+    {
+      "text": "The main cause",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hereditary hypophosphatemic rickets with hypercalciuria (HHRH) is a rare condition of renal phosphate wasting due to SLC34A3 mutations [Am J Hum Genet. 2006;78(2):193-201]."
+        }
+      ],
+      "value": "SLC34A3 gene"
+    },
+    {
+      "text": "A common complication",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The elevated 1,25(OH) 2 D levels in turn result in hypercalciuria due to enhanced intestinal calcium absorption and reduced parathyroid hormone (PTH)-dependent calcium-reabsorption in the distal renal tubules, leading to the development of kidney stones and/or nephrocalcinosis in approximately half of the individuals with HHRH."
+        }
+      ],
+      "value": "Kidney stones"
+    },
+    {
+      "text": "The main treatment",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment of HHRH and IH consists of monotherapy with oral Pi supplements, while active vitamin D analogs are contraindicated, mainly because the endogenous 1,25(OH) 2 D levels are already elevated but also to prevent further worsening of the hypercalciuria."
+        }
+      ],
+      "value": "Oral phosphate"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the SLC34A3 gene means the kidneys cannot hold onto phosphate.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Hereditary hypophosphatemic rickets with hypercalciuria (HHRH) is a rare condition of renal phosphate wasting due to SLC34A3 mutations [Am J Hum Genet. 2006;78(2):193-201]."
+        }
+      ]
+    },
+    {
+      "text": "The body loses too much phosphate in the urine, leading to low levels in the blood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These mutations result in the development of urinary phosphate (Pi) wasting and hypophosphatemic rickets, bowing, and short stature, as well as appropriately elevated 1,25(OH) 2 D levels, which sets this fibroblast growth factor 23 (FGF23)-independent disorder apart from the more common X-linked hypophosphatemia."
+        }
+      ]
+    },
+    {
+      "text": "The body has higher levels of a form of vitamin D, which causes the kidneys to lose too much calcium.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The elevated 1,25(OH) 2 D levels in turn result in hypercalciuria due to enhanced intestinal calcium absorption and reduced parathyroid hormone (PTH)-dependent calcium-reabsorption in the distal renal tubules, leading to the development of kidney stones and/or nephrocalcinosis in approximately half of the individuals with HHRH."
+        }
+      ]
+    },
+    {
+      "text": "The extra calcium in the urine can form kidney stones or calcium deposits in the kidneys.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The elevated 1,25(OH) 2 D levels in turn result in hypercalciuria due to enhanced intestinal calcium absorption and reduced parathyroid hormone (PTH)-dependent calcium-reabsorption in the distal renal tubules, leading to the development of kidney stones and/or nephrocalcinosis in approximately half of the individuals with HHRH."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start in infancy or childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy."
+        }
+      ],
+      "age": "Infancy or childhood",
+      "title": "Early signs"
+    },
+    {
+      "text": "In a review of 58 people with the condition, about 70% had early-onset symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "On systematic review of 58 probands (with biallelic SLC34A3 mutations; 35 males), early-onset HHRH and renal calcification were present in ~ 70% and late-onset HHRH in 10%."
+        }
+      ],
+      "age": "Early onset",
+      "title": "Most common start"
+    },
+    {
+      "text": "Some people do not show symptoms until later in life.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "On systematic review of 58 probands (with biallelic SLC34A3 mutations; 35 males), early-onset HHRH and renal calcification were present in ~ 70% and late-onset HHRH in 10%."
+        }
+      ],
+      "age": "Late onset",
+      "title": "Later start"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition can cause hypophosphatemic rickets, bowing, and short stature.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These mutations result in the development of urinary phosphate (Pi) wasting and hypophosphatemic rickets, bowing, and short stature, as well as appropriately elevated 1,25(OH) 2 D levels, which sets this fibroblast growth factor 23 (FGF23)-independent disorder apart from the more common X-linked hypophosphatemia."
+        }
+      ],
+      "part": "Bones",
+      "name": "Rickets"
+    },
+    {
+      "text": "The kidneys can develop stones or calcium deposits (nephrocalcinosis) because they lose too much calcium.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The elevated 1,25(OH) 2 D levels in turn result in hypercalciuria due to enhanced intestinal calcium absorption and reduced parathyroid hormone (PTH)-dependent calcium-reabsorption in the distal renal tubules, leading to the development of kidney stones and/or nephrocalcinosis in approximately half of the individuals with HHRH."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidney stones"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition is found by looking at blood and urine tests that show low phosphate and high calcium in the urine.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Patients exhibit low serum phosphorus, high 1,25-dihydroxyvitamin D, and inappropriately high urine phosphate and calcium."
+        }
+      ]
+    },
+    {
+      "text": "It can be mistaken for other conditions, such as tumoral osteomalacia, especially if other factors like iron deficiency are present.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Elevated FGF23 in another patient with hypophosphatemia, iron deficiency anemia, and noncirrhotic periportal fibrosis led to initial misdiagnosis as tumoral osteomalacia."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be confused with X-linked hypophosphatemia, but in this condition the levels of a hormone called FGF23 are not high.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These mutations result in the development of urinary phosphate (Pi) wasting and hypophosphatemic rickets, bowing, and short stature, as well as appropriately elevated 1,25(OH) 2 D levels, which sets this fibroblast growth factor 23 (FGF23)-independent disorder apart from the more common X-linked hypophosphatemia."
+        }
+      ],
+      "name": "X-linked hypophosphatemia"
+    },
+    {
+      "text": "It can be mistaken for tumoral osteomalacia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Elevated FGF23 in another patient with hypophosphatemia, iron deficiency anemia, and noncirrhotic periportal fibrosis led to initial misdiagnosis as tumoral osteomalacia."
+        }
+      ],
+      "name": "Tumoral osteomalacia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Oral phosphate supplements are the main treatment to replace the phosphate lost in the urine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment of HHRH and IH consists of monotherapy with oral Pi supplements, while active vitamin D analogs are contraindicated, mainly because the endogenous 1,25(OH) 2 D levels are already elevated but also to prevent further worsening of the hypercalciuria."
+        }
+      ],
+      "name": "Oral phosphate supplements",
+      "use": "To replace lost phosphate",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Active vitamin D analogues should not be used because the body already has high levels of vitamin D, and adding more would make the calcium loss worse.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment of HHRH and IH consists of monotherapy with oral Pi supplements, while active vitamin D analogs are contraindicated, mainly because the endogenous 1,25(OH) 2 D levels are already elevated but also to prevent further worsening of the hypercalciuria."
+        }
+      ],
+      "name": "Active vitamin D analogues",
+      "use": "Not recommended",
+      "watch": "It can worsen the loss of calcium in the urine.",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is usually passed down in an autosomal recessive pattern. This means a child needs to inherit two copies of the changed gene, one from each parent, to have the full condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Hereditary hypophosphatemic rickets with hypercalciuria (HHRH; OMIM: 241530) is a rare autosomal recessive disorder with an estimated prevalence of 1:250,000 that was originally described by Tieder et al."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "People who have only one copy of the changed gene may have a milder form of the condition, often just high calcium in the urine, which can still increase the risk of kidney stones.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Even heterozygous NPT2c mutations are frequently associated with isolated hypercalciuria (IH), which increases the risk of kidney stones or nephrocalcinosis threefold in affected individuals compared with the general population."
+        }
+      ],
+      "q": "What if a parent has one copy?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Because the condition can cause bone problems like bowing legs or short stature, it may affect how a child moves or grows.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "These mutations result in the development of urinary phosphate (Pi) wasting and hypophosphatemic rickets, bowing, and short stature, as well as appropriately elevated 1,25(OH) 2 D levels, which sets this fibroblast growth factor 23 (FGF23)-independent disorder apart from the more common X-linked hypophosphatemia."
+        }
+      ],
+      "title": "Movement and growth"
+    },
+    {
+      "text": "The condition can also affect the kidneys, so it is important to monitor for kidney stones.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The elevated 1,25(OH) 2 D levels in turn result in hypercalciuria due to enhanced intestinal calcium absorption and reduced parathyroid hormone (PTH)-dependent calcium-reabsorption in the distal renal tubules, leading to the development of kidney stones and/or nephrocalcinosis in approximately half of the individuals with HHRH."
+        }
+      ],
+      "title": "Kidney health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What tests do we need to confirm the diagnosis?",
+        "Could this be mistaken for another condition?",
+        "Do we need a genetic test?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "How much phosphate does my child need?",
+        "Why should we avoid vitamin D?",
+        "How often do we need to check the kidneys?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "Will my child's bones get stronger with treatment?",
+        "What are the long-term risks for the kidneys?",
+        "Can other family members be tested?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known how to best monitor the condition over time.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is also unknown how therapy should be monitored, whether secondary hyperparathyroidism can develop, and whether Pi requirements decrease with age, as observed in some FGF23-dependent hypophosphatemic disorders, or whether this can lead to osteoporosis."
+        }
+      ]
+    },
+    {
+      "text": "It is not known if the need for phosphate supplements changes as a person gets older.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is also unknown how therapy should be monitored, whether secondary hyperparathyroidism can develop, and whether Pi requirements decrease with age, as observed in some FGF23-dependent hypophosphatemic disorders, or whether this can lead to osteoporosis."
+        }
+      ]
+    },
+    {
+      "text": "It is not known if phosphate supplements alone are enough to prevent renal calcifications and bone loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Long-term studies to determine whether oral Pi supplementation alone is sufficient to prevent renal calcifications and bone loss, however, are lacking."
+        }
+      ]
+    }
+  ]
+}

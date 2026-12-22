@@ -1,0 +1,415 @@
+{
+  "orpha": "480531",
+  "slug": "congenital-portosystemic-shunt",
+  "name": "Congenital portosystemic shunt",
+  "synonyms": [
+    "Congenital portosystemic venous fistula"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:480531",
+      "url": "https://www.orpha.net/en/disease/detail/480531",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Mori 2019: Laparoscopic Partial Closure for Congenital Portosystemic Shunt-Indications, Postoperative Management, and Subsequent Complete Closure",
+      "url": "https://doi.org/10.1089/lap.2018.0581",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Wu 2026: Multidisciplinary management of congenital portosystemic shunt complicated by multifocal hepatoblastoma: a case report",
+      "url": "https://doi.org/10.1186/s12887-026-07743-0",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Kong 2025: Prenatal sonographic characteristics and postnatal outcomes of congenital portosystemic shunt diagnosed during the fetal period: a systematic review",
+      "url": "https://doi.org/10.1186/s13023-025-03811-3",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Rohringer 2020: Embolization of congenital portosystemic shunt presenting after pediatric liver transplantation: Case report and literature review",
+      "url": "https://doi.org/10.1111/petr.13713",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "NCT07314814: Genetic Hallmarks of Patients With Congenital Portosystemic Shunts and Portopulmonary Hypertension",
+      "url": "https://clinicaltrials.gov/study/NCT07314814",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Congenital portosystemic shunt is a rare blood vessel problem. It lets blood from the intestines bypass the liver and flow straight into the body's main circulation.",
+    "evidence": [
+      {
+        "src": "S11",
+        "quote": "Congenital portosystemic shunt (CPSS) are rare vascular malformations causing blood from the intestines to bypass the liver and directly flow into body's general circulation."
+      },
+      {
+        "src": "S5",
+        "quote": "Congenital portosystemic shunt (CPSS) is a rare vascular malformation which results in anomalous communication between the portal venous system and the systemic vein."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital portosystemic shunt (CPSS) is a rare developmental malformation where blood from the intestines bypasses the liver and flows directly into the body's general circulation. This condition can lead to various health problems, including liver tumors and portopulmonary hypertension. The prevalence at birth is estimated at 1-9 per 100,000 worldwide.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Congenital portosystemic shunt (CPSS) are rare vascular malformations causing blood from the intestines to bypass the liver and directly flow into body's general circulation."
+        },
+        {
+          "src": "S3",
+          "quote": "Congenital portosystemic shunt (CPSS) is a rare developmental malformation that predisposes individuals to an increased risk of hepatic tumors."
+        },
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-9 / 100 000."
+        }
+      ]
+    },
+    {
+      "text": "There are several types of CPSS, including umbilical-systemic shunt, ductus venosus-systemic shunt, intrahepatic portal-systemic shunt, and extrahepatic portal-systemic shunt. A systematic review found that intrahepatic portal-systemic shunt patients are more likely to have good outcomes and may benefit from a 'wait-and-see' approach, while other groups require closer monitoring.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Among the included patients, 49 (9%) had umbilical-systemic shunt (USS), 264 (50%) had ductus venosus-systemic shunt (DVSS), 159 (30%) had intrahepatic portal-systemic shunt (IHPSS), 32 (6%) had extrahepatic portal-systemic shunt (EHPSS) and 9 (2%) had mixed shunts which meant that they had more than one type of shunts."
+        },
+        {
+          "src": "S5",
+          "quote": "IHPSS patients are more likely to have good outcomes so they may benefit from the \"wait-and-see\" approach while the other groups deserve closer monitoring."
+        }
+      ]
+    },
+    {
+      "text": "A doctor can close the shunt by surgery or by a catheter. If the pressure in the portal vein is likely to be too high after a full closure, a partial closure is advised to prevent serious harm. A laparoscopic partial closure has been reported as possible and helpful when a full closure in one step is not tolerated.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Extrahepatic congenital portosystemic shunts (CPSSs) can be occluded by surgical or endovascular approaches. However, when the estimated portal vein (PV) pressure after the closure is high enough to induce symptoms associated with portal hypertension, partial closure is recommended to avoid life-threatening events."
+        },
+        {
+          "src": "S2",
+          "quote": "Minimally invasive laparoscopic partial ligation of CPSS is technically feasible and useful when the estimated PV pressure is too high to tolerate one-step complete closure."
+        }
+      ]
+    },
+    {
+      "text": "Congenital portosystemic shunts (CPSS) can sometimes lead to rare conditions like hepatoblastoma. One report described a 2-year-old boy with CPSS (Park type I) and hepatoblastoma (PRETEXT stage III). He received multidisciplinary treatment. This included removing liver segment IV, closing the shunt at the same time, using ultrasound-guided microwave ablation, and giving chemotherapy. The shunt was closed successfully. The team achieved complete local control of the tumor.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This article reports a 2‑year‑old male with CPSS (Park type I) and HB (PRETEXT stage III), who underwent a multidisciplinary treatment, including anatomical segment IV resection with concurrent shunt closure, ultrasound‑guided microwave ablation (MWA), and chemotherapy."
+        },
+        {
+          "src": "S3",
+          "quote": "The shunt was successfully occluded and complete local tumor control was achieved."
+        }
+      ]
+    },
+    {
+      "text": "CPSS can also present after pediatric liver transplantation. A case report described a 13-year-old girl who presented with a lower gastrointestinal bleed after liver transplantation. Trans-hepatic porto-venography confirmed a congenital portosystemic shunt, and successful embolization using micro-coils was performed.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This case report describes a 13-year 10-month-old girl who underwent a deceased-donor split LT for primary diagnosis of biliary atresia at the age of 12 months, who presented with a lower GI bleed."
+        },
+        {
+          "src": "S6",
+          "quote": "These findings were confirmed by trans-hepatic porto-venography, which was diagnostic and therapeutic as a successful embolization of the CEPS was performed using micro-coils."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "value": "All ages"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Not applicable"
+    },
+    {
+      "text": "Also called",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Also called: Congenital portosystemic venous fistula."
+        }
+      ],
+      "value": "Congenital portosystemic venous fistula"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A rare vascular malformation causes an abnormal connection between the portal venous system and the systemic vein.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Congenital portosystemic shunt (CPSS) is a rare vascular malformation which results in anomalous communication between the portal venous system and the systemic vein."
+        }
+      ]
+    },
+    {
+      "text": "This allows blood from the intestines to bypass the liver and flow directly into the body's general circulation.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Congenital portosystemic shunt (CPSS) are rare vascular malformations causing blood from the intestines to bypass the liver and directly flow into body's general circulation."
+        }
+      ]
+    },
+    {
+      "text": "A liver bypass can lead to several health problems. One of the most serious is high blood pressure in the lungs, called portopulmonary hypertension. A congenital portosystemic shunt also raises the chance of liver tumours.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Such liver bypass can cause several health problems, one of the most severe being portopulmonary hypertension (PoPH)."
+        },
+        {
+          "src": "S3",
+          "quote": "Congenital portosystemic shunt (CPSS) is a rare developmental malformation that predisposes individuals to an increased risk of hepatic tumors."
+        }
+      ]
+    },
+    {
+      "text": "Patients can be asymptomatic or have severe complications, requiring personalized treatment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Personalized treatment is essential as CPSS patients can be asymptomatic or have severe complications."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: CPSS can be diagnosed during the fetal period using ultrasound.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The objective of this review is to describe the prenatal ultrasonic characteristics and postnatal outcomes of CPSS diagnosed prenatally, along with providing some suggestions for perinatal monitoring."
+        }
+      ],
+      "age": "Prenatal",
+      "title": "Prenatal diagnosis"
+    },
+    {
+      "text": "In infancy: A 2-year-old with CPSS and hepatoblastoma underwent multidisciplinary treatment including shunt closure and tumor resection.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This article reports a 2‑year‑old male with CPSS (Park type I) and HB (PRETEXT stage III), who underwent a multidisciplinary treatment, including anatomical segment IV resection with concurrent shunt closure, ultrasound‑guided microwave ablation (MWA), and chemotherapy."
+        }
+      ],
+      "age": "2 years",
+      "title": "Infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "A congenital portosystemic shunt is a rare birth fault in the blood vessels. It can raise the chance of liver tumours.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Congenital portosystemic shunt (CPSS) is a rare developmental malformation that predisposes individuals to an increased risk of hepatic tumors."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "The liver bypass can cause portopulmonary hypertension, one of the most severe health problems.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Such liver bypass can cause several health problems, one of the most severe being portopulmonary hypertension (PoPH)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "CPSS can present with lower gastrointestinal bleeding, as seen in a case report of a 13-year-old after liver transplantation.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "This case report describes a 13-year 10-month-old girl who underwent a deceased-donor split LT for primary diagnosis of biliary atresia at the age of 12 months, who presented with a lower GI bleed."
+        }
+      ],
+      "part": "Gastrointestinal tract",
+      "name": "Gastrointestinal tract"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Prenatal ultrasound can detect CPSS during the fetal period.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The objective of this review is to describe the prenatal ultrasonic characteristics and postnatal outcomes of CPSS diagnosed prenatally, along with providing some suggestions for perinatal monitoring."
+        }
+      ]
+    },
+    {
+      "text": "Ultrasound and CT can reveal venous vascular anomalies consistent with CPSS.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Ultrasound and CT revealed a venous vascular anomaly involving the cecum and ascending colon, with communication of the SMV and pelvic veins consistent with a CEPS."
+        }
+      ]
+    },
+    {
+      "text": "Trans-hepatic porto-venography can confirm the diagnosis and be therapeutic.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "These findings were confirmed by trans-hepatic porto-venography, which was diagnostic and therapeutic as a successful embolization of the CEPS was performed using micro-coils."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "A shunt outside the liver can be closed off. This can be done with surgery or a procedure done through a blood vessel.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Extrahepatic congenital portosystemic shunts (CPSSs) can be occluded by surgical or endovascular approaches."
+        }
+      ],
+      "name": "Surgical or endovascular occlusion",
+      "use": "To occlude extrahepatic CPSS",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Laparoscopic partial closure is technically feasible and useful when the estimated portal vein pressure is too high to tolerate one-step complete closure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Minimally invasive laparoscopic partial ligation of CPSS is technically feasible and useful when the estimated PV pressure is too high to tolerate one-step complete closure."
+        }
+      ],
+      "name": "Laparoscopic partial closure",
+      "use": "When estimated portal vein pressure is too high for one-step complete closure",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Embolization using micro-coils can be performed for congenital extrahepatic portosystemic shunt.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "These findings were confirmed by trans-hepatic porto-venography, which was diagnostic and therapeutic as a successful embolization of the CEPS was performed using micro-coils."
+        }
+      ],
+      "name": "Embolization with micro-coils",
+      "use": "To treat congenital extrahepatic portosystemic shunt",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A child with a congenital portosystemic shunt and a liver cancer called hepatoblastoma may be treated by a team. The team may remove part of the liver, close the shunt, use microwave heat to kill cancer cells, and give chemotherapy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This article reports a 2‑year‑old male with CPSS (Park type I) and HB (PRETEXT stage III), who underwent a multidisciplinary treatment, including anatomical segment IV resection with concurrent shunt closure, ultrasound‑guided microwave ablation (MWA), and chemotherapy."
+        }
+      ],
+      "name": "Multidisciplinary treatment for CPSS with hepatoblastoma",
+      "use": "For CPSS complicated by hepatoblastoma",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance is not applicable for CPSS.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What type of CPSS does my child have?",
+        "What are the risks associated with this specific type?",
+        "What monitoring is recommended?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the treatment options for my child's CPSS?",
+        "What are the risks and benefits of each option?",
+        "When is partial closure recommended over complete closure?"
+      ]
+    },
+    {
+      "when": "Follow-up",
+      "qs": [
+        "What long-term monitoring is needed?",
+        "What symptoms should we watch for?",
+        "How often should we have follow-up appointments?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There are currently no standard rules for diagnosing or treating congenital portosystemic shunts when they occur with multifocal hepatoblastoma.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Currently, standardized diagnostic and therapeutic protocols are lacking for managing congenital portosystemic shunts accompanied by multifocal HB."
+        }
+      ]
+    },
+    {
+      "text": "Future research will assess the contribution of genetic variants to the development of portopulmonary hypertension in patients with CPSS.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Future research will assess the contribution of these genetic variants to the development of PoPH."
+        }
+      ]
+    }
+  ]
+}

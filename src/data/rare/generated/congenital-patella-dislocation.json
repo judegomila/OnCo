@@ -1,0 +1,341 @@
+{
+  "orpha": "295036",
+  "slug": "congenital-patella-dislocation",
+  "name": "Congenital patella dislocation",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:295036",
+      "url": "https://www.orpha.net/en/disease/detail/295036",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Gao 1990: Surgical management of congenital and habitual dislocation of the patella",
+      "url": "https://doi.org/10.1097/01241398-199003000-00025",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Marumo 1999: Surgical management of congenital permanent dislocation of the patella in nail patella syndrome by Stanisavljevic procedure",
+      "url": "https://doi.org/10.1007/s007760050128",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Ghanem 2000: Congenital dislocation of the patella. Part II: orthopaedic management",
+      "url": "https://doi.org/10.1097/00004694-200011000-00024",
+      "kind": "guideline"
+    }
+  },
+  "tldr": {
+    "text": "Congenital patella dislocation is a condition where the kneecap is dislocated. It can limit knee extension and affect walking.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Patellar dislocation: Obligate (100%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Gait disturbance: Frequent (79-30%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Limited knee extension: Frequent (79-30%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Congenital patella dislocation is an orthopaedic condition where the kneecap is dislocated. It is often associated with contracture of the quadriceps mechanism, which can be severe. It can be associated with other limb deformities such as foot deformities or femorotibial rotatory dislocation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The underlying pathology in both conditions was contracture of the quadriceps mechanism, which was more severe in CDP."
+        },
+        {
+          "src": "S4",
+          "quote": "A flexion contracture of the knee and femorotibial rotatory dislocation of varying degrees were present in all the cases."
+        },
+        {
+          "src": "S4",
+          "quote": "Foot deformity was associated in all the cases (clubfoot, calcaneovalgus, or congenital vertical talus)."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is typically made in infancy or neonatal period. Radiographs are used to assess associated anomalies such as patellar hypoplasia or iliac horns in syndromic cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S3",
+          "quote": "Several radiographs were taken and they showed bilateral iliac horns and hypoplasia of the bilateral humero-radial joints and of both patellae, and complete dislocation of the right patella."
+        }
+      ]
+    },
+    {
+      "text": "Management is surgical, aiming to realign the patella and correct the underlying quadriceps contracture. Procedures may include lateral release, medial plication, transfer of the lateral half of the patella tendon, and lengthening of the rectus femoris tendon. Serial casting may be used to correct knee flexion contractures.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surgical stabilization in most cases included an extensive lateral release, medial plication, and transfer of the lateral half of the patella tendon."
+        },
+        {
+          "src": "S2",
+          "quote": "Lengthening of the rectus femoris tendon was required in many cases."
+        },
+        {
+          "src": "S4",
+          "quote": "Gradual correction of knee flexion contracture with serial casting was attempted in five cases leading to an almost complete extension in two cases."
+        }
+      ]
+    },
+    {
+      "text": "Surgical outcomes are generally satisfactory, with most patients achieving a centred patella and improved knee mobility and gait. However, some patients may retain a degree of extension lag or other limitations.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "With appropriate operative procedures, satisfactory results were achieved in 36 of the 41 knees (87.8%)."
+        },
+        {
+          "src": "S4",
+          "quote": "At an average follow-up of 6.9 years, all the patients are able to walk on their operated limb, and the patella is centered in the trochlea in all the cases."
+        },
+        {
+          "src": "S3",
+          "quote": "Four years after the operation, a 30-degree extension lag still exists in the right knee, but the treatment resulted in stable alignment of the quadriceps mechanism, and notably improved gait appearance."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "&lt;1 in 1,000,000"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "At birth or in infancy"
+    },
+    {
+      "text": "Main feature",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Patellar dislocation: Obligate (100%)."
+        }
+      ],
+      "value": "Dislocated kneecap"
+    },
+    {
+      "text": "Surgical success rate",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "With appropriate operative procedures, satisfactory results were achieved in 36 of the 41 knees (87.8%)."
+        }
+      ],
+      "value": "87.8% satisfactory results"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The kneecap is dislocated at birth, due to contracture of the quadriceps mechanism.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The underlying pathology in both conditions was contracture of the quadriceps mechanism, which was more severe in CDP."
+        }
+      ]
+    },
+    {
+      "text": "Associated deformities, such as foot deformities, may also be present.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Foot deformity was associated in all the cases (clubfoot, calcaneovalgus, or congenital vertical talus)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "At birth or in the neonatal period, the dislocated kneecap is present.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "At birth"
+    }
+  ],
+  "body": [
+    {
+      "text": "The kneecap is dislocated and may be hypoplastic. This can limit knee extension and a flexion contracture may be present.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Both patellae were palpably hypoplastic, with the right patella dislocated laterally, and the knee had an extension lag of 90 degrees."
+        },
+        {
+          "src": "S4",
+          "quote": "A flexion contracture of the knee and femorotibial rotatory dislocation of varying degrees were present in all the cases."
+        }
+      ],
+      "part": "Knee",
+      "name": "Knee"
+    },
+    {
+      "text": "Thigh and leg muscles may be slightly underdeveloped. Femorotibial rotatory dislocation may also be present.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Thigh and leg muscle were slightly underdeveloped, but quadriceps muscle contraction was good."
+        },
+        {
+          "src": "S4",
+          "quote": "A flexion contracture of the knee and femorotibial rotatory dislocation of varying degrees were present in all the cases."
+        }
+      ],
+      "part": "Leg",
+      "name": "Leg"
+    },
+    {
+      "text": "Foot deformities such as clubfoot, calcaneovalgus, or congenital vertical talus may be associated.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Foot deformity was associated in all the cases (clubfoot, calcaneovalgus, or congenital vertical talus)."
+        }
+      ],
+      "part": "Foot",
+      "name": "Foot"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made by clinical examination, which reveals the dislocated kneecap and limited knee extension. Radiographs are used to assess associated anomalies.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Physical examination showed that all fingernails were deformed, with longitudinal striations, while the lunules were of an abnormal triangular shape or were missing. Both patellae were palpably hypoplastic, with the right patella dislocated laterally, and the knee had an extension lag of 90 degrees."
+        },
+        {
+          "src": "S3",
+          "quote": "Several radiographs were taken and they showed bilateral iliac horns and hypoplasia of the bilateral humero-radial joints and of both patellae, and complete dislocation of the right patella."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition can be associated with congenital permanent dislocation of the patella. It is distinguished by deformed fingernails and abnormal lunules.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We report a patient with nail patella syndrome associated with congenital permanent dislocation of the patella successfully operated on using a modified Stanisavljevic method."
+        },
+        {
+          "src": "S3",
+          "quote": "Physical examination showed that all fingernails were deformed, with longitudinal striations, while the lunules were of an abnormal triangular shape or were missing."
+        }
+      ],
+      "name": "Nail patella syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgical stabilization of the patella is a treatment. Procedures may include lateral release, medial plication, transfer of the lateral half of the patella tendon, and lengthening of the rectus femoris tendon.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Surgical stabilization in most cases included an extensive lateral release, medial plication, and transfer of the lateral half of the patella tendon."
+        },
+        {
+          "src": "S2",
+          "quote": "Lengthening of the rectus femoris tendon was required in many cases."
+        }
+      ],
+      "name": "Surgical stabilization",
+      "use": "Surgical stabilization of the patella",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Serial casting may be used to gradually correct knee flexion contractures.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Gradual correction of knee flexion contracture with serial casting was attempted in five cases leading to an almost complete extension in two cases."
+        }
+      ],
+      "name": "Serial casting",
+      "use": "To correct knee flexion contracture",
+      "watch": "It may not achieve complete extension in all cases.",
+      "standing": "In use"
+    }
+  ],
+  "family": [],
+  "living": [
+    {
+      "text": "People with this condition may experience gait disturbance and limited knee extension.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gait disturbance: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Limited knee extension: Frequent (79-30%)."
+        }
+      ],
+      "title": "Movement and daily activities"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the exact cause of the patellar dislocation in my child?",
+        "Are there any associated conditions or deformities that need to be checked for?",
+        "What are the goals of treatment for my child?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What specific surgical procedure is recommended and why?",
+        "What are the potential risks and complications of the surgery?",
+        "What is the expected recovery time and what will rehabilitation involve?"
+      ]
+    },
+    {
+      "when": "After surgery",
+      "qs": [
+        "How will we know if the surgery has been successful?",
+        "What are the signs of complications that we should watch for?",
+        "When can my child return to normal activities and sports?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

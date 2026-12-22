@@ -1,0 +1,496 @@
+{
+  "orpha": "268940",
+  "slug": "bilateral-polymicrogyria",
+  "name": "Bilateral polymicrogyria",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:268940",
+      "url": "https://www.orpha.net/en/disease/detail/268940",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kuo 2023: Identification and clinical characteristics of a novel missense ADGRG1 variant in bilateral Frontoparietal Polymicrogyria: The electroclinical change from infancy to adulthood after Callosotomy in three siblings",
+      "url": "https://doi.org/10.1002/epi4.12685",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Braden 2019: Speech and language in bilateral perisylvian polymicrogyria: a systematic review",
+      "url": "https://doi.org/10.1111/dmcn.14153",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Järvelä 2024: Heterogeneous genetic patterns in bilateral perisylvian polymicrogyria: insights from a Finnish family cohort",
+      "url": "https://doi.org/10.1093/braincomms/fcae142",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Bilateral perisylvian polymicrogyria is a brain malformation where the cortex has excessive folding and abnormal layering. It can cause movement problems, speech difficulties, and seizures. The age of onset is infancy or neonatal.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Bilateral perisylvian polymicrogyria is characterized by an excessive folding of the cerebral cortex and abnormal cortical layering. Notable clinical features include upper motoneuron dysfunction, dysarthria and asymmetric quadriparesis. Cognitive impairment and epilepsy are frequently observed."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Infancy, Neonatal."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Bilateral perisylvian polymicrogyria is a malformation of cortical development where the brain's outer layer has excessive folding and abnormal layering. Polymicrogyria is a heterogeneous condition with diverse causes and clinical presentations, ranging from nearly normal to severe disability.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Bilateral perisylvian polymicrogyria is characterized by an excessive folding of the cerebral cortex and abnormal cortical layering."
+        },
+        {
+          "src": "S2",
+          "quote": "Polymicrogyria is a heterogeneous disease with diverse etiologies and clinical manifestations, ranging from nearly normal to severe disability."
+        }
+      ]
+    },
+    {
+      "text": "Bilateral frontoparietal polymicrogyria is an autosomal recessive disorder caused by deletion or mutation in the ADGRG1 gene. Bilateral perisylvian polymicrogyria has been linked to de novo variants in genes such as DDX23, NUS1, SCN3A, TUBA1A, and TUBB2B.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bilateral frontoparietal polymicrogyria (BFPP) is an autosomal recessive genetic disease of cortical malformation caused by ADGRG1/GPR56 gene deletion/mutation."
+        },
+        {
+          "src": "S4",
+          "quote": "Pathogenic or likely pathogenic variants were identified in 5/21 (24%) of families, of which all were confirmed as de novo. These variants were identified in five genes, i.e. DDX23 , NUS1 , SCN3A , TUBA1A and TUBB2B"
+        }
+      ]
+    },
+    {
+      "text": "Notable clinical features include upper motor neuron dysfunction, dysarthria, and asymmetric quadriparesis. Speech and language impairments are common, with expressive deficits often more severe than receptive ones. Seizures are very frequent.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Notable clinical features include upper motoneuron dysfunction, dysarthria and asymmetric quadriparesis. Cognitive impairment and epilepsy are frequently observed."
+        },
+        {
+          "src": "S3",
+          "quote": "Expressive and receptive language impairment and oral structural and functional deficits are frequent in BPP. Expressive deficits are frequently more severe than receptive."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "Brain imaging typically shows thickened cortical gray matter with abnormally small, crowded gyri. In bilateral frontoparietal polymicrogyria, imaging may also reveal white matter lesions and underdevelopment of the brainstem and cerebellum, which are not seen in other types of polymicrogyria.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Diffuse thickening of the cortical gray matter with abnormally small, crowded gyri in the bilateral frontoparietal lobes were observed in all patients, compatible with BFPP."
+        },
+        {
+          "src": "S2",
+          "quote": "The brain imaging characteristics of BFPP include white matter lesions and hypo/dysgenesis of the brainstem and cerebellum, which are not seen with other types of polymicrogyria."
+        }
+      ]
+    },
+    {
+      "text": "The electroclinical course can evolve with age. In some cases, high-amplitude rhythmic activity is noted in sleep EEG during infancy, which may disappear in pre-school age. Seizures may initially be well-controlled with monotherapy but can become refractory in childhood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "High-amplitude rhythmic activity was noted in sleep EEG during infancy, which may have been due to excessive sleep spindle, and the rhythm disappeared when they were of pre-school age."
+        },
+        {
+          "src": "S2",
+          "quote": "Epilepsy was well controlled with monotherapy of clonazepam, phenobarbital, and valproic acid, respectively, for years. However, refractory epilepsy developed in all three siblings at 11, 12, and 8 years of age"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "Seizure frequency",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    },
+    {
+      "text": "Genetic cause",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bilateral frontoparietal polymicrogyria (BFPP) is an autosomal recessive genetic disease of cortical malformation caused by ADGRG1/GPR56 gene deletion/mutation."
+        }
+      ],
+      "value": "ADGRG1"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Bilateral frontoparietal polymicrogyria is a genetic disease of cortical malformation caused by deletion or mutation in the ADGRG1 gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bilateral frontoparietal polymicrogyria (BFPP) is an autosomal recessive genetic disease of cortical malformation caused by ADGRG1/GPR56 gene deletion/mutation."
+        }
+      ]
+    },
+    {
+      "text": "Bilateral perisylvian polymicrogyria is marked by too much folding of the brain's outer layer and abnormal layering of that tissue.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Bilateral perisylvian polymicrogyria is characterized by an excessive folding of the cerebral cortex and abnormal cortical layering."
+        }
+      ]
+    },
+    {
+      "text": "Upper motor neuron dysfunction and asymmetric quadriparesis are notable clinical features.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Notable clinical features include upper motoneuron dysfunction, dysarthria and asymmetric quadriparesis."
+        }
+      ]
+    },
+    {
+      "text": "In bilateral perisylvian polymicrogyria, problems with speaking and understanding speech are common. Problems with the structure and function of the mouth are also common.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Expressive and receptive language impairment and oral structural and functional deficits are frequent in BPP."
+        }
+      ]
+    },
+    {
+      "text": "Polymicrogyria is linked to a high chance of seizures. When the condition affects a wider area of the brain, seizures may start earlier.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Polymicrogyria is associated with high epileptogenicity, and more extensive distribution of polymicrogyria is associated with early seizure onset."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In three siblings, the first symptoms were motor and language delay during infancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical courses of the three siblings were similar, including a healthy newborn period, and first symptoms of motor and language delay during infancy."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early signs"
+    },
+    {
+      "text": "In childhood, seizures may become hard to control with medicine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "However, refractory epilepsy developed in all three siblings at 11, 12, and 8 years of age"
+        }
+      ],
+      "age": "Childhood",
+      "title": "Seizure evolution"
+    },
+    {
+      "text": "Adulthood: The brain structure remains mostly constant, but electroclinical symptoms can evolve.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "While the central nervous system structure anomalies described above remain mostly constant, the electroclinical symptoms usually evolve with age."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Long-term course"
+    }
+  ],
+  "body": [
+    {
+      "text": "The cortex has too many small folds. The brainstem and cerebellum may be underdeveloped. White matter lesions may be present.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Bilateral perisylvian polymicrogyria is characterized by an excessive folding of the cerebral cortex and abnormal cortical layering."
+        },
+        {
+          "src": "S2",
+          "quote": "The brain imaging characteristics of BFPP include white matter lesions and hypo/dysgenesis of the brainstem and cerebellum"
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Upper motor neuron dysfunction and asymmetric quadriparesis are notable clinical features. Spastic tetraparesis is frequent.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Notable clinical features include upper motoneuron dysfunction, dysarthria and asymmetric quadriparesis."
+        },
+        {
+          "src": "S1",
+          "quote": "Spastic tetraparesis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Movement",
+      "name": "Movement"
+    },
+    {
+      "text": "Language impairment is common. Expressive deficits are often more severe than receptive ones.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Expressive and receptive language impairment and oral structural and functional deficits are frequent in BPP. Expressive deficits are frequently more severe than receptive."
+        }
+      ],
+      "part": "Speech and Language",
+      "name": "Speech and Language"
+    },
+    {
+      "text": "Esotropia (crossed eyes) is a frequent finding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Esotropia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Sensorineural hearing impairment can occur occasionally.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Sensorineural hearing impairment: Occasional (29-5%)."
+        }
+      ],
+      "part": "Hearing",
+      "name": "Hearing"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is made by brain imaging, such as MRI, which shows the characteristic excessive folding of the cortex.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "PMG is characterized by an overfolding of the cerebral cortex and abnormal cortical layering, which is diagnosed by brain imaging such as MRI."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing, such as whole-exome sequencing, can identify the cause. In bilateral frontoparietal polymicrogyria, variants in the ADGRG1 gene are found. In bilateral perisylvian polymicrogyria, variants in genes like SCN3A and TUBA1A may be identified.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Whole-exome sequencing followed by Sanger confirmation showed that all three patients had compound heterozygous variants in the ADGRG1 gene."
+        },
+        {
+          "src": "S4",
+          "quote": "Pathogenic or likely pathogenic variants were identified in 5/21 (24%) of families, of which all were confirmed as de novo. These variants were identified in five genes, i.e. DDX23 , NUS1 , SCN3A , TUBA1A and TUBB2B"
+        }
+      ]
+    },
+    {
+      "text": "The genetic cause is not always found. In a study of 21 families with bilateral perisylvian polymicrogyria, a cause was identified in only 24% of cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pathogenic or likely pathogenic variants were identified in 5/21 (24%) of families"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Other types of polymicrogyria can be distinguished by their specific brain imaging characteristics. For example, white matter lesions and underdevelopment of the brainstem and cerebellum are seen in bilateral frontoparietal polymicrogyria but not in other types.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The brain imaging characteristics of BFPP include white matter lesions and hypo/dysgenesis of the brainstem and cerebellum, which are not seen with other types of polymicrogyria."
+        }
+      ],
+      "name": "Other polymicrogyria"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Corpus callosotomy is a surgery that can be performed to control seizures, especially epileptic drop attacks. It can provide short-term benefits, but seizures may recur.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Partial callosotomy provided short-term benefits in seizure control in Patients 1 and 2"
+        },
+        {
+          "src": "S2",
+          "quote": "Palliative anterior two‐thirds corpus callosotomy was performed at 20, 18, and 19 years of age, respectively, after which the epileptic falling seizures disappeared totally. However, recurrent epileptic falling seizures gradually occurred at about 1 year post‐operatively in Patients 1 and 2."
+        }
+      ],
+      "name": "Corpus callosotomy",
+      "use": "To control seizures, especially drop attacks",
+      "watch": "Seizures may recur after initial improvement.",
+      "standing": "In use"
+    },
+    {
+      "text": "Vagus nerve stimulation (VNS) is a neuromodulation therapy that can be used to treat epilepsy. It may provide temporary improvements in seizure frequency and cognitive function.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Vagus nerve stimulation (VNS) was only performed in Patient 3 at 12 years of age, with a maximum setting of 1.5 mA, after which both seizure frequency and cognitive power improved temporarily for approximately 1 year."
+        }
+      ],
+      "name": "Vagus nerve stimulation",
+      "use": "To treat epilepsy",
+      "watch": "Benefits may be temporary.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Bilateral frontoparietal polymicrogyria is inherited in an autosomal recessive pattern. This means a person must inherit two copies of the mutated gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bilateral frontoparietal polymicrogyria (BFPP) is an autosomal recessive genetic disease of cortical malformation caused by ADGRG1/GPR56 gene deletion/mutation."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Bilateral perisylvian polymicrogyria can be caused by de novo variants, which are new mutations that occur in the child and were not present in the parents.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pathogenic or likely pathogenic variants were identified in 5/21 (24%) of families, of which all were confirmed as de novo."
+        }
+      ],
+      "q": "Can it be a new mutation?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In three siblings, all could walk on their own at about 1.5 years old and said their first meaningful words by age 2.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All could walk independently at around 1.5 years of age and spoke their first meaningful words by the age of 2."
+        }
+      ],
+      "title": "Development"
+    },
+    {
+      "text": "Speech and language impairments are common and can be severe, particularly in expressive language. This can make communication challenging.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Expressive and receptive language impairment and oral structural and functional deficits are frequent in BPP. Expressive deficits are frequently more severe than receptive."
+        }
+      ],
+      "title": "Communication"
+    },
+    {
+      "text": "Feeding difficulties can occur, and in some severe cases, a person may need a tube for feeding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties: Occasional (29-5%)."
+        },
+        {
+          "src": "S4",
+          "quote": "The phenotype was severe, including problems of swallowing with aspiration that led to tube feeding and permanent tracheostomy as a newborn."
+        }
+      ],
+      "title": "Feeding"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific type of polymicrogyria does my child have?",
+        "What genetic tests are recommended to find the cause?",
+        "What does the MRI show about the structure of my child's brain?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the goals of seizure treatment for my child?",
+        "What are the potential side effects of the anti-seizure medications?",
+        "Is my child a candidate for epilepsy surgery or vagus nerve stimulation?"
+      ]
+    },
+    {
+      "when": "Support",
+      "qs": [
+        "What therapies can help with my child's speech and movement?",
+        "What support is available for our family?",
+        "How can we prepare for changes in my child's condition as they grow?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact worldwide prevalence of bilateral polymicrogyria is unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "The genetic cause of bilateral perisylvian polymicrogyria is not always identified. In one study, a cause was found in only 24% of families.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pathogenic or likely pathogenic variants were identified in 5/21 (24%) of families"
+        }
+      ]
+    },
+    {
+      "text": "More advanced methods are needed to fully understand the genetic background of bilateral perisylvian polymicrogyria.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "our results confirm the previously reported genetic heterogeneity of bilateral perisylvian polymicrogyria and underscore the necessity of more advanced methods to elucidate the genetic background of bilateral perisylvian polymicrogyria."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,560 @@
+{
+  "orpha": "73272",
+  "slug": "growth-delay-due-to-insulin-like-growth-factor-type-1-deficiency",
+  "name": "Growth delay due to insulin-like growth factor type 1 deficiency",
+  "synonyms": [
+    "Growth delay-deafness-intellectual disability syndrome",
+    "Growth delay-hearing loss-intellectual disability syndrome",
+    "IGF-1 deficiency",
+    "Primary insulin-like growth factor deficiency"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:73272",
+      "url": "https://www.orpha.net/en/disease/detail/73272",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Martín-Estal 2016: Intrauterine Growth Retardation (IUGR) as a Novel Condition of Insulin-Like Growth Factor-1 (IGF-1) Deficiency",
+      "url": "https://doi.org/10.1007/112_2015_5001",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Bang 2022: Pubertal Timing and Growth Dynamics in Children With Severe Primary IGF-1 Deficiency: Results From the European Increlex ® Growth Forum Database Registry",
+      "url": "https://doi.org/10.3389/fendo.2022.812568",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Haridas 2024: Characterization of Primary IGF-1 Deficiency in a Cohort of Canadian Children with Short Stature Using a Novel Algorithm Tailored to Electronic Medical Records",
+      "url": "https://doi.org/10.3390/children11060727",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "FDA label: Increlex",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a8b27a1b-a611-4f91-ad22-76d4b390c3ae",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "This is an inherited condition. The body makes too little of a growth hormone called IGF-1. It causes slow growth before and after birth, a small head, and hearing loss. It is passed down from both parents.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "Growth delay due to insulin-like growth factor type 1 deficiency. ORPHA:73272. Also called: Growth delay-deafness-intellectual disability syndrome; Growth delay-hearing loss-intellectual disability syndrome; IGF-1 deficiency; Primary insulin-like growth factor deficiency."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S1",
+        "quote": "Signs and how often they occur: Microcephaly: Very frequent (99-80%). Prelingual sensorineural hearing impairment: Very frequent (99-80%). Sensorineural hearing impairment: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Intrauterine growth retardation: Very frequent (99-80%). Small for gestational age: Very frequent (99-80%). Abnormal facial shape: Very frequent (99-80%). Short stature: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Growth delay due to insulin-like growth factor type 1 deficiency is an autosomal recessive condition linked to the IGF1 gene. It is characterized by severe growth failure both before and after birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: IGF1."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Severe intrauterine growth retardation: Very frequent (99-80%). Severe postnatal growth retardation: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is extremely rare, with fewer than one in a million cases reported worldwide. Because it is so uncommon, it may be underdiagnosed, and affected children might not receive the specific therapy available for it.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        },
+        {
+          "src": "S4",
+          "quote": "Given the sparsity of reported cases of SPIGFD worldwide, the condition may be underdiagnosed, potentially preventing affected children from receiving therapy with recombinant human IGF-1 (rhIGF-1)."
+        }
+      ]
+    },
+    {
+      "text": "A specific treatment, recombinant human IGF-1 (mecasermin), is approved for growth failure in children aged two and older with this condition. Clinical data show that treated children can experience an increase in their height standard deviation score, although puberty may start later than in other children.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "INCRELEX (mecasermin) injection is indicated for the treatment of growth failure in pediatric patients 2 years of age and older with severe primary IGF-1 deficiency or with growth hormone (GH) gene deletion who have developed neutralizing antibodies to GH."
+        },
+        {
+          "src": "S3",
+          "quote": "Children and adolescents treated with rhIGF-1 for SPIGFD with growth failure experienced an increase in height SDS in prepubertal years compared with baseline."
+        },
+        {
+          "src": "S3",
+          "quote": "Despite 1.5 years delay in pubertal start and a delayed and slightly lower PPHV, height SDS gain during puberty was maintained."
+        }
+      ]
+    },
+    {
+      "text": "The treatment carries specific risks, most notably low blood sugar (hypoglycemia), which can be severe. It must be given around meal times. The medicine can also cause allergic reactions and high pressure in the skull.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Hypoglycemia: Severe hypoglycemia leading to hypoglycemic seizures has been observed with INCRELEX treatment. Administer INCRELEX shortly before or after a meal or snack, because it has insulin-like hypoglycemic effects."
+        },
+        {
+          "src": "S5",
+          "quote": "Hypersensitivity and Allergic Reactions, including Anaphylaxis: A low number of cases indicative of anaphylaxis requiring hospitalization have been reported."
+        },
+        {
+          "src": "S5",
+          "quote": "Intracranial Hypertension : Funduscopic examination is recommended at the initiation and periodically during the course of INCRELEX therapy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Less than 1 in 1,000,000"
+    },
+    {
+      "text": "Growth before birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intrauterine growth retardation: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Hearing loss",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prelingual sensorineural hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent"
+    },
+    {
+      "text": "Approved treatment",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "INCRELEX (mecasermin) injection is indicated for the treatment of growth failure in pediatric patients 2 years of age and older with severe primary IGF-1 deficiency"
+        }
+      ],
+      "value": "Mecasermin"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A child inherits two copies of a changed IGF1 gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: IGF1."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "Because of these changes, the body makes very little of a hormone called IGF-1. This hormone is needed for growth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Insulin-like growth factor 1 (IGF-1) is an anabolic hormone with several biological activities, such as proliferation, mitochondrial protection, cell survival, tissue growth and development, anti-inflammatory, antioxidant, antifibrogenic and antiaging."
+        }
+      ]
+    },
+    {
+      "text": "In this condition, the baby often grows slowly while in the womb. They are often born small for their age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intrauterine growth retardation: Very frequent (99-80%). Small for gestational age: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "After birth, the slow growth continues, and other features like a small head, hearing loss, and learning difficulties become apparent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Severe postnatal growth retardation: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Prelingual sensorineural hearing impairment: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth, the baby may grow slowly and be born small for their gestational age.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intrauterine growth retardation: Very frequent (99-80%). Small for gestational age: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "In the womb"
+    },
+    {
+      "text": "In the first few weeks of life, a baby might have high levels of bilirubin in the blood, which can cause jaundice.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Neonatal hyperbilirubinemia: Frequent (79-30%)."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Newborn"
+    },
+    {
+      "text": "As the child grows, their small head size and hearing loss are usually noticed. Learning difficulties may also become clear.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Prelingual sensorineural hearing impairment: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The whole body grows slowly, leading to short stature. The head is often smaller than expected (microcephaly).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Short stature: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Microcephaly: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Whole body and head",
+      "name": "Growth and head size"
+    },
+    {
+      "text": "Hearing loss is very common and is usually a type where the inner ear is affected (sensorineural).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prelingual sensorineural hearing impairment: Very frequent (99-80%). Sensorineural hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Hearing"
+    },
+    {
+      "text": "The brain and nervous system can be affected, leading to learning difficulties, a short attention span, and hyperactivity.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short attention span: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hyperactivity: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Learning and behavior"
+    },
+    {
+      "text": "The face can have an unusual shape, and the jaw may be small (micrognathia). Teeth might come in late.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal facial shape: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Micrognathia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Delayed eruption of teeth: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face and mouth",
+      "name": "Face and teeth"
+    },
+    {
+      "text": "The bones can be thinner than usual (osteoporosis) and may not mature at the expected rate.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Osteoporosis: Frequent (79-30%). Delayed skeletal maturation: Frequent (79-30%)."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bone health"
+    },
+    {
+      "text": "The body's ability to use sugar can be affected, leading to insulin resistance. In some cases, blood sugar can be too low (hypoglycemia).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Insulin resistance: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypoglycemia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Metabolism",
+      "name": "Blood sugar"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Eye exams are recommended when starting treatment and then regularly to check for high pressure in the skull.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Intracranial Hypertension : Funduscopic examination is recommended at the initiation and periodically during the course of INCRELEX therapy."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Funduscopic examination",
+      "who": "Children on INCRELEX",
+      "start": "At initiation of therapy",
+      "repeat": "Periodically"
+    },
+    {
+      "text": "Regular checks of the throat are needed to rule out potential complications from the tonsils or adenoids getting too large.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Lymphoid Tissue Hypertrophy (tonsillar/adenoidal hypertrophy): Patients should have periodic examinations to rule out potential complications and receive appropriate treatment if necessary."
+        }
+      ],
+      "organ": "Throat",
+      "test": "Examination for tonsillar/adenoidal hypertrophy",
+      "who": "Children on INCRELEX",
+      "start": "During therapy",
+      "repeat": "Periodically"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition is diagnosed by finding low levels of IGF-1 in the blood while growth hormone levels are normal or high. A child's height must also be very low for their age.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Severe Primary IGF-1 deficiency (IGFD) is defined by: height standard deviation score ≤ –3.0 and basal IGF-1 standard deviation score ≤ –3.0 and normal or elevated growth hormone (GH)."
+        }
+      ]
+    },
+    {
+      "text": "A study of 4863 children with short stature found that none of the 30 who looked like they might have the condition actually did.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "From a cohort of 4863 children with short stature, our algorithm identified 30 (0.6%) patients with potential SPIGFD. Using chart reviews, we determined that none of these patients had SPIGFD."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for other causes of short stature, such as growth hormone deficiency. However, in this condition, the growth hormone level is normal or high, while the IGF-1 level is very low.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "INCRELEX is not indicated for use in patients with secondary forms of IGF-1 deficiency, such as GH deficiency, malnutrition, hypothyroidism, or chronic treatment with pharmacologic doses of anti-inflammatory corticosteroids."
+        },
+        {
+          "src": "S5",
+          "quote": "Severe Primary IGF-1 deficiency (IGFD) is defined by: height standard deviation score ≤ –3.0 and basal IGF-1 standard deviation score ≤ –3.0 and normal or elevated growth hormone (GH)."
+        }
+      ],
+      "name": "Growth hormone deficiency"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Mecasermin, sold as Increlex, is an injection. It gives the body the IGF-1 hormone it is missing. It is used to help children grow.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "INCRELEX (mecasermin) injection is indicated for the treatment of growth failure in pediatric patients 2 years of age and older with severe primary IGF-1 deficiency or with growth hormone (GH) gene deletion who have developed neutralizing antibodies to GH."
+        },
+        {
+          "src": "S5",
+          "quote": "Hypoglycemia: Severe hypoglycemia leading to hypoglycemic seizures has been observed with INCRELEX treatment."
+        },
+        {
+          "src": "S5",
+          "quote": "Hypersensitivity and Allergic Reactions, including Anaphylaxis: A low number of cases indicative of anaphylaxis requiring hospitalization have been reported."
+        },
+        {
+          "src": "S5",
+          "quote": "Intracranial Hypertension : Funduscopic examination is recommended at the initiation and periodically during the course of INCRELEX therapy."
+        }
+      ],
+      "name": "Mecasermin (Increlex)",
+      "use": "Growth failure in children aged 2 and older with severe primary IGF-1 deficiency",
+      "watch": "Low blood sugar (hypoglycemia), allergic reactions, and high pressure in the skull.",
+      "standing": "Approved"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way. This means a child must inherit two changed copies of the IGF1 gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: IGF1."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "This condition is inherited in an autosomal recessive way. This means both parents must carry one changed copy of the gene for a child to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "What are the chances for future children?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children with this condition often have learning difficulties and attention problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Short attention span: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hyperactivity: Very frequent (99-80%)."
+        }
+      ],
+      "title": "School and learning"
+    },
+    {
+      "text": "Hearing loss is very common in children with this condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prelingual sensorineural hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Hearing and speech"
+    },
+    {
+      "text": "The condition can affect the body's use of sugar.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Insulin resistance: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Blood sugar"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What are the specific blood test results that show my child has this condition?",
+        "How do we know it is not another cause of short stature?",
+        "What other tests do we need to check for hearing or learning problems?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the main risks of the IGF-1 medicine, and how do we watch for them?",
+        "How often will we need to check my child's height and blood sugar?",
+        "What should we do if my child has a low blood sugar episode?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What kind of support will my child need at school for learning and attention?",
+        "How will we manage my child's hearing loss as they get older?",
+        "What can we expect for my child's growth and development in the long term?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known if the treatment affects puberty, which is delayed in untreated children.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Puberty is delayed in untreated children and adolescents with severe primary IGF-1 deficiency (SPIGFD); to date, it has not been reported whether recombinant human insulin-like growth factor-1 mecasermin (rhIGF-1) treatment affects this."
+        }
+      ]
+    }
+  ]
+}

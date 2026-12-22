@@ -1,0 +1,569 @@
+{
+  "orpha": "891",
+  "slug": "familial-exudative-vitreoretinopathy",
+  "name": "Familial exudative vitreoretinopathy",
+  "synonyms": [
+    "Criswick-Schepens syndrome",
+    "FEVR"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:891",
+      "url": "https://www.orpha.net/en/disease/detail/891",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Tauqeer 2018: Familial Exudative Vitreoretinopathy: Pathophysiology, Diagnosis, and Management",
+      "url": "https://doi.org/10.22608/apo.201855",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Shukla 2003: Familial exudative vitreoretinopathy (FEVR). Clinical profile and management",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14750620/",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Agrawal 2022: Management and surgical outcomes of pediatric retinal detachment associated with familial exudative vitreoretinopathy - Our experience at a tertiary care ophthalmic center in North India",
+      "url": "https://doi.org/10.4103/ijo.ijo_2292_21",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Xiao 2019: Familial Exudative Vitreoretinopathy-Related Disease-Causing Genes and Norrin/ β -Catenin Signal Pathway: Structure, Function, and Mutation Spectrums",
+      "url": "https://doi.org/10.1155/2019/5782536",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Wang 2022: Genotype-phenotype associations in familial exudative vitreoretinopathy: A systematic review and meta-analysis on more than 3200 individuals",
+      "url": "https://doi.org/10.1371/journal.pone.0271326",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Coussa 2020: Novel mutation in CTNNB1 causes familial exudative vitreoretinopathy (FEVR) and microcephaly: case report and review of the literature",
+      "url": "https://doi.org/10.1080/13816810.2020.1723118",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Tao 2026: The clinical and genetic profiles, management, and treatment outcomes of familial exudative vitreoretinopathy",
+      "url": "https://doi.org/10.1016/j.survophthal.2026.05.004",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Abu 2026: Surgical outcomes of familial exudative vitreoretinopathy-associated retinal detachment: a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1186/s40942-026-00850-1",
+      "kind": "review"
+    },
+    "S23": {
+      "label": "Carrera 2021: Novel FZD4 and LRP5 mutations in a small cohort of patients with familial exudative vitreoretinopathy (FEVR)",
+      "url": "https://doi.org/10.1080/13816810.2020.1855664",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Lähteenoja 2025: Clinical and genetic characteristics and natural history of Finnish families with familial exudative vitreoretinopathy due to pathogenic FZD4 variants",
+      "url": "https://doi.org/10.1111/aos.16701",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Qi 2020: Characterization of Unique Lens Morphology in a Cohort of Children with Familial Exudative Vitreoretinopathy",
+      "url": "https://doi.org/10.1080/02713683.2020.1737715",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Familial exudative vitreoretinopathy (FEVR) is an inherited eye condition where blood vessels in the peripheral retina do not grow properly. This can lead to leakage, bleeding, and the retina pulling away from the back of the eye.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Familial exudative vitreoretinopathy (FEVR) is a heritable vitreoretinopathy characterized by anomalous retinal vascular development. The principal feature of the disease is an avascular peripheral retina. This in turn can cause further pathological changes including neovascularization, exudation, hemorrhage, and retinal detachment."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "FEVR is a heritable vitreoretinal disorder caused by defects in the Wnt signaling pathway. The hallmark of the disease is incomplete peripheral retinal vascularization, which leads to retinal ischemia and the formation of abnormal new blood vessels.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The biological basis of the disease is thought to be from defects in the Wnt signaling pathway."
+        },
+        {
+          "src": "S7",
+          "quote": "Incomplete peripheral retinal vascularization and subsequent retinal ischemia are the hallmark features of FEVR. The resultant hypoxia promotes abnormal neovascularization, which, over due course of time, results in secondary complications such as vitreoretinal traction, retinal and disk drag, retinal and vitreous hemorrhage, retinal lipid exudation, falciform retinal folds, and retinal detachments (RDs)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is genetically heterogeneous, with mutations identified in at least nine genes, including FZD4, LRP5, NDP, TSPAN12, ZNF408, KIF11, RCBTB1, CTNNB1, and JAG1. It can be inherited in an autosomal dominant, autosomal recessive, or X-linked recessive pattern, with autosomal dominant being the most common.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "So far, mutations in at least 9 genes have been attributed to the development of FEVR including NDP , FZD4 , LRP5 , TSPAN12 , ZNF408 , KIF11 , RCBTB1 , CTNNB1 , and JAG1."
+        },
+        {
+          "src": "S3",
+          "quote": "Many gene mutations have been implicated, and these can be inherited in an autosomal dominant (most common), autosomal recessive, and X-linked recessive fashion."
+        }
+      ]
+    },
+    {
+      "text": "Clinical presentation varies widely, from asymptomatic to severe complications such as retinal detachment. Retinal detachment occurs in 21% to 64% of cases. The severity of the disease is often correlated with the specific gene mutation, with NDP and FZD4 mutations typically associated with more severe phenotypes.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The majority of patients with FEVR remain asymptomatic, and it is not uncommon to miss the diagnosis or erroneously report it as some form of nonspecific vitreoretinopathy."
+        },
+        {
+          "src": "S7",
+          "quote": "However, the development of RDs is not uncommon in FEVR and can ensue in 21%–64% of these cases."
+        },
+        {
+          "src": "S10",
+          "quote": "We found that the patients with NDP and FZD4 suffer more severe symptoms, among which 86.4% patients of NDP and 78.6% patients of FZD4 were in the advanced stage of FEVR."
+        }
+      ]
+    },
+    {
+      "text": "Management is stage-based. Early-stage disease is typically managed with laser photocoagulation to the avascular retina to prevent progression. Advanced disease with retinal detachment requires surgical intervention, such as scleral buckling or vitrectomy. The choice of surgery depends on the type of detachment and the stage of the disease.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The current treatment paradigm involves laser photocoagulation of the avascular peripheral retina for neovascular sequelae and vitreoretinal surgery for progressive retinal detachment."
+        },
+        {
+          "src": "S10",
+          "quote": "Scleral buckling is generally recommended for patients in stage 3, while vitrectomy is mainly used for stages 4 and 5."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant, Autosomal recessive, X-linked recessive."
+        }
+      ],
+      "value": "Autosomal dominant, autosomal recessive, or X-linked recessive"
+    },
+    {
+      "text": "Risk of retinal detachment",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "However, the development of RDs is not uncommon in FEVR and can ensue in 21%–64% of these cases."
+        }
+      ],
+      "value": "21% to 64%"
+    },
+    {
+      "text": "Genetic testing yield",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Pathogenic mutations (most commonly in FZD4, LRP5, NDP) were identified in 43% of cases."
+        }
+      ],
+      "value": "43%"
+    },
+    {
+      "text": "Surgical reattachment rate",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Across 19 studies, the pooled retinal reattachment rate was 79.1% (95% CI, 69.6–86.2%) with substantial heterogeneity (I² = 50.4%, τ² = 0.27, p for heterogeneity = 0.0015)."
+        }
+      ],
+      "value": "79.1%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in a gene involved in the Norrin/β-catenin signaling pathway disrupts the normal growth of blood vessels in the retina.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The proteins encoded by NDP , FZD4 , LRP5 , TSPAN12 , and CTNNB1 genes participate in the Norrin/ β -catenin pathway, the signaling which is critical for retinal angiogenesis by controlling retinal vascular growth and architecture."
+        },
+        {
+          "src": "S3",
+          "quote": "The biological basis of the disease is thought to be from defects in the Wnt signaling pathway."
+        }
+      ]
+    },
+    {
+      "text": "This results in an area of the retina that lacks blood vessels (avascular retina), which becomes starved of oxygen (ischemic).",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Incomplete peripheral retinal vascularization and subsequent retinal ischemia are the hallmark features of FEVR."
+        }
+      ]
+    },
+    {
+      "text": "The oxygen-starved retina promotes the growth of new, abnormal blood vessels (neovascularization).",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The resultant hypoxia promotes abnormal neovascularization, which, over due course of time, results in secondary complications such as vitreoretinal traction, retinal and disk drag, retinal and vitreous hemorrhage, retinal lipid exudation, falciform retinal folds, and retinal detachments (RDs)."
+        }
+      ]
+    },
+    {
+      "text": "These abnormal vessels can leak fluid and blood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This in turn can cause further pathological changes including neovascularization, exudation, hemorrhage, and retinal detachment."
+        }
+      ]
+    },
+    {
+      "text": "The process can eventually cause the retina to detach from the back of the eye.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This in turn can cause further pathological changes including neovascularization, exudation, hemorrhage, and retinal detachment."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can present in infancy or the neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy/Neonatal",
+      "title": "Early onset"
+    },
+    {
+      "text": "Complications such as tractional and exudative retinal detachments tend to occur at a younger age.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It has been observed that FEVR-associated TRD and ERD usually occur at a younger age, while the development of RRD would take time."
+        }
+      ],
+      "age": "Younger age",
+      "title": "Childhood"
+    },
+    {
+      "text": "Rhegmatogenous retinal detachments tend to develop later.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It has been observed that FEVR-associated TRD and ERD usually occur at a younger age, while the development of RRD would take time."
+        }
+      ],
+      "age": "Later",
+      "title": "Later onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The primary site of the disease is the retina, specifically the peripheral retina, which fails to develop a full network of blood vessels.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The principal feature of the disease is an avascular peripheral retina."
+        }
+      ],
+      "part": "Eyes (Retina)",
+      "name": "Retinal involvement"
+    },
+    {
+      "text": "In some cases, particularly those associated with mutations in the CTNNB1 gene, the condition can be associated with microcephaly (a smaller than average head size) and mild developmental delay.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "We present the clinical and genetic findings of a two-month-old infant with microcephaly, mild motor developmental delay, and FEVR, who required urgent surgical interventions."
+        }
+      ],
+      "part": "Brain/Development",
+      "name": "Extraretinal features"
+    }
+  ],
+  "checks": [
+    {
+      "text": "People in the family of someone with FEVR should be checked. This is because the disease can show no signs at first. The check uses a dye test called fluorescein angiography.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Examination with wide-field fluorescein angiography is essential and can identify the disease in its earlier stages, enabling timely treatment, in addition to helping identify asymptomatic family members."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Family screening with fluorescein angiography",
+      "who": "Family members",
+      "start": "",
+      "repeat": ""
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis relies on wide-field fluorescein angiography, which is essential for identifying the disease in its early stages.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Examination with wide-field fluorescein angiography is essential and can identify the disease in its earlier stages, enabling timely treatment, in addition to helping identify asymptomatic family members."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can be used to confirm the diagnosis by identifying a mutation in one of the known FEVR genes. However, a negative genetic test does not rule out the condition, as not all genetic causes are known.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Pathogenic mutations (most commonly in FZD4, LRP5, NDP) were identified in 43% of cases."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be difficult to diagnose and is often missed or misdiagnosed as other conditions.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The majority of patients with FEVR remain asymptomatic, and it is not uncommon to miss the diagnosis or erroneously report it as some form of nonspecific vitreoretinopathy."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "FEVR can be hard to spot. Doctors may miss it or call it a general eye problem.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The majority of patients with FEVR remain asymptomatic, and it is not uncommon to miss the diagnosis or erroneously report it as some form of nonspecific vitreoretinopathy."
+        }
+      ],
+      "name": "Nonspecific vitreoretinopathy"
+    },
+    {
+      "text": "It can also be confused with retinopathy of prematurity (ROP), which affects premature babies. FEVR can occur in babies born at full term, which helps to distinguish it from ROP.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The diagnostic criteria utilized to confirm FEVR were: 1) lack of peripheral retinal vascular development in ≥1 eye, 2) birth at full term or preterm with a disease course incompatible with retinopathy of prematurity (ROP), and 3) variable degrees of nonperfusion, vitreoretinal traction, subretinal exudation, or retinal neovascularization occurring at any age."
+        }
+      ],
+      "name": "Retinopathy of prematurity (ROP)"
+    },
+    {
+      "text": "Norrie disease can look very like FEVR. It is hard to tell them apart. This is because not everyone with Norrie disease has hearing loss or learning difficulties.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The ocular features and retinal changes observed in Norrie disease are similar to those observed in cases of FEVR. Not all the Norrie disease patients have mental retardation and develop a progressive sensorineural hearing loss; it is really difficult to distinguish Norrie disease from FEVR."
+        }
+      ],
+      "name": "Norrie disease"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Laser photocoagulation is a procedure used to treat the avascular part of the retina. It is used to treat new blood vessel problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The current treatment paradigm involves laser photocoagulation of the avascular peripheral retina for neovascular sequelae and vitreoretinal surgery for progressive retinal detachment."
+        }
+      ],
+      "name": "Laser photocoagulation",
+      "use": "To treat new blood vessel problems",
+      "watch": "It is a procedure and not a medicine.",
+      "standing": "In use"
+    },
+    {
+      "text": "Cryotherapy is a procedure used as an alternative to laser photocoagulation depending on the severity of the disease.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Prophylactic photocoagulation/cryotherapy or surgical treatment was done depending on the severity of the disease."
+        }
+      ],
+      "name": "Cryotherapy",
+      "use": "As an alternative to laser photocoagulation",
+      "watch": "It is a procedure and not a medicine.",
+      "standing": "In use"
+    },
+    {
+      "text": "Scleral buckling is a surgical procedure. It is often used for stage 3 disease.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Scleral buckling is generally recommended for patients in stage 3, while vitrectomy is mainly used for stages 4 and 5."
+        }
+      ],
+      "name": "Scleral buckling",
+      "use": "For stage 3 disease",
+      "watch": "It is a surgical procedure.",
+      "standing": "In use"
+    },
+    {
+      "text": "Vitrectomy is a surgical procedure. It is mainly used for stages 4 and 5.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Scleral buckling is generally recommended for patients in stage 3, while vitrectomy is mainly used for stages 4 and 5."
+        }
+      ],
+      "name": "Vitrectomy",
+      "use": "For stages 4 and 5",
+      "watch": "It is a surgical procedure.",
+      "standing": "In use"
+    },
+    {
+      "text": "Injections of anti-VEGF drugs are sometimes used to help treat the blood vessel problems in FEVR. Their use in FEVR is still debated.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The role of intravitreal anti-VEGF therapy as an adjuvant for treating the vascular and exudative characteristics of FEVR is controversial."
+        }
+      ],
+      "name": "Anti-VEGF therapy",
+      "use": "As an adjuvant to treat vascular characteristics",
+      "watch": "Its role is controversial.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "FEVR can be passed down in three ways: autosomal dominant, autosomal recessive, or X-linked recessive.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Many gene mutations have been implicated, and these can be inherited in an autosomal dominant (most common), autosomal recessive, and X-linked recessive fashion."
+        }
+      ],
+      "q": "How is FEVR inherited?"
+    },
+    {
+      "text": "A family history of FEVR can support a diagnosis. However, not having a family history may not be very important.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It is pertinent to note that a positive family history encourages and corroborates a diagnosis of FEVR and its absence may not be of much significance."
+        }
+      ],
+      "q": "Should family members be tested?"
+    },
+    {
+      "text": "The severity of the condition can vary significantly, even among family members who carry the same gene mutation. This is known as variable expressivity.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "The clinical phenotype was variable even among family members with the same FZD4 variant."
+        }
+      ],
+      "q": "Will my child's condition be as severe as a relative's?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In some cases, the condition can cause significant nearsightedness (myopia) or astigmatism.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "The contraction of the posterior capsule caused unique lens changes resulting in myopia in nine eyes of six children and astigmatism in eight eyes of five children."
+        }
+      ],
+      "title": "Vision and school"
+    },
+    {
+      "text": "The condition is lifelong and requires ongoing monitoring by an ophthalmologist, even if the disease is stable. This is because the disease can progress or have late exacerbations.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Timely diagnosis and intervention is essential in view of the lifelong progression of the disease, late exacerbations, frequent involvement of family members, and poor surgical results."
+        }
+      ],
+      "title": "Long-term monitoring"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is there a link between the specific gene mutation and the severity of the disease?",
+      "a": {
+        "text": "Some studies suggest a strong link, with certain mutations like NDP and FZD4 being associated with more severe disease.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "We found that the patients with NDP and FZD4 suffer more severe symptoms, among which 86.4% patients of NDP and 78.6% patients of FZD4 were in the advanced stage of FEVR."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies have found that the relationship between the gene mutation and the clinical features is complex and not always predictable.",
+        "evidence": [
+          {
+            "src": "S23",
+            "quote": "A broad phenotypic spectrum was noted and no clear genotypic-phenotypic correlation was observed."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What stage is the disease in each of my child's eyes?",
+        "What are the signs of progression that we should watch for at home?",
+        "How often will my child need eye checks, and what will they involve?"
+      ]
+    },
+    {
+      "when": "Discussing treatment",
+      "qs": [
+        "What are the benefits and risks of the proposed treatment?",
+        "What happens if we choose not to have treatment right now?",
+        "How will we know if the treatment is working?"
+      ]
+    },
+    {
+      "when": "Planning for the future",
+      "qs": [
+        "Who else in our family should be screened for FEVR?",
+        "What kind of vision can we expect in the long term?",
+        "Are there any support groups or resources you can recommend?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact reason why the disease presents differently in different parts of the world is not known. Disparities in how the disease is defined may be a factor.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The exact reason for the varied presentation among the different geographic regions is unknown, but disparities in defining the disease have been proposed to be a possible explanation."
+        }
+      ]
+    },
+    {
+      "text": "The long-term prognosis can change over time, as the disease is known to progress even after an initial period of stability.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Although our mean follow-up period was considerably good (3.32 years), the long-term prognosis can alter in view of known progression of disease after initial stability."
+        }
+      ]
+    },
+    {
+      "text": "The role of anti-VEGF therapy in the management of FEVR is not yet fully understood, and more research is needed.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Nonetheless, future prospective studies are needed to better understand the pathogenesis of FEVR and the role of anti-VEGF therapy in its management."
+        }
+      ]
+    }
+  ]
+}

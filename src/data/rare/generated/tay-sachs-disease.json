@@ -1,0 +1,491 @@
+{
+  "orpha": "845",
+  "slug": "tay-sachs-disease",
+  "name": "Tay-Sachs disease",
+  "synonyms": [
+    "Beta-hexosaminidase subunit alpha deficiency",
+    "GM2 gangliosidosis, Tay-Sachs variant",
+    "GM2 gangliosidosis, hexosaminidase A deficiency variant",
+    "HEXA disorder"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:845",
+      "url": "https://www.orpha.net/en/disease/detail/845",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Solovyeva 2018: New Approaches to Tay-Sachs Disease Therapy",
+      "url": "https://doi.org/10.3389/fphys.2018.01663",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Picache 2022: Therapeutic Strategies For Tay-Sachs Disease",
+      "url": "https://doi.org/10.3389/fphar.2022.906647",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Riboldi 2022: Diagnostic Tips from a Video Series and Literature Review of Patients with Late-Onset Tay-Sachs Disease",
+      "url": "https://doi.org/10.5334/tohm.726",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Hussein 2018: Preconception risk assessment for thalassaemia, sickle cell disease, cystic fibrosis and Tay-Sachs disease",
+      "url": "https://doi.org/10.1002/14651858.cd010849.pub3",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "González-Sánchez 2025: Advances in Diagnosis, Pathological Mechanisms, Clinical Impact, and Future Therapeutic Perspectives in Tay-Sachs Disease",
+      "url": "https://doi.org/10.3390/neurolint17070098",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Mengel 2026: [Late-onset manifestation of Tay-Sachs disease-A disease of the cerebellum and motor neurons with psychiatric sequelae]",
+      "url": "https://doi.org/10.1007/s00115-026-01985-0",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Cecchi 2019: Screening for Tay-Sachs disease carriers by full-exon sequencing with novel variant interpretation outperforms enzyme testing in a pan-ethnic cohort",
+      "url": "https://doi.org/10.1002/mgg3.836",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Tay-Sachs disease is a rare inherited disorder that damages the brain and nerves. It is caused by a missing enzyme, which makes a fatty substance build up in nerve cells. Symptoms start in infancy or later and get worse over time.",
+    "evidence": [
+      {
+        "src": "S8",
+        "quote": "Tay-Sachs disease (TSD) is a rare and severe neurodegenerative disorder inherited in an autosomal recessive manner. It is caused by a deficiency of the enzyme hexosaminidase A, which is responsible for the degradation of GM2 gangliosides-lipids that accumulate in the nerve cells of the central nervous system."
+      },
+      {
+        "src": "S8",
+        "quote": "TSD is classified into infantile, juvenile, and adult forms based on the age of onset."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Tay-Sachs disease is an autosomal recessive lysosomal storage disorder caused by mutations in the HEXA gene. This leads to a deficiency of the enzyme beta-hexosaminidase A, causing GM2 ganglioside to accumulate in nerve cells. The buildup of this substance damages the central nervous system, leading to progressive neurodegeneration.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Tay-Sachs disease belongs to the group of autosomal-recessive lysosomal storage metabolic disorders. This disease is caused by β-hexosaminidase A (HexA) enzyme deficiency due to various mutations in α-subunit gene of this enzyme, resulting in GM2 ganglioside accumulation predominantly in lysosomes of nerve cells."
+        },
+        {
+          "src": "S3",
+          "quote": "Tay-Sachs disease is characterized by acute neurodegeneration preceded by activated microglia expansion, macrophage and astrocyte activation along with inflammatory mediator production."
+        }
+      ]
+    },
+    {
+      "text": "The disease has three main forms based on age of onset: infantile, juvenile, and late-onset. The infantile form is the most common and severe, with symptoms starting around 6 months of age. The juvenile form appears between 2 and 10 years, while the late-onset form can appear in adolescence or adulthood and progresses more slowly.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Tay-Sachs is classified into three clinical forms according to age of onset and symptom severity: the classic infantile form, which is the most common and severe; a juvenile (subacute) form; and an adult-onset form, which progresses more slowly and tends to present with milder symptoms."
+        },
+        {
+          "src": "S8",
+          "quote": "Infantile-onset, or type I TSD, is the most common and severe form. Children typically appear normal at birth but begin to show developmental regression around six months of age, accompanied by seizures and hyperacusis."
+        },
+        {
+          "src": "S8",
+          "quote": "Juvenile TSD presents between 2 and 10 years of age and is caused by reduced activity of the HexA enzyme."
+        },
+        {
+          "src": "S8",
+          "quote": "Symptom onset often occurs in adolescence or early adulthood, may also occur in the 3rd to 4th decade in life, or later."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on measuring hexosaminidase A enzyme activity, followed by genetic testing to confirm the mutation. Prenatal diagnosis is available for families at risk. Carrier screening is used in populations with higher carrier frequencies, such as Ashkenazi Jewish communities.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Diagnosis is based on enzymatic testing showing reduced or absent hexosaminidase A activity, confirmed by genetic testing. Prenatal diagnosis and genetic counseling play a key role in prevention and reproductive decision-making, especially in high-risk populations."
+        },
+        {
+          "src": "S8",
+          "quote": "In high-risk populations, such as the Ashkenazi Jewish community, preventive strategies include preconception carrier screening programs aimed at informing reproductive decisions and reducing the likelihood of two carriers conceiving an affected child."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no approved cure or disease-modifying treatment for Tay-Sachs disease. Management is primarily supportive, focusing on symptom relief, airway protection, seizure control, and nutrition. Research is ongoing into gene therapy, enzyme replacement, and substrate reduction therapy, but these have not yet shown significant clinical benefit in humans.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Currently, there is no approved therapy or cure. This review summarizes multiple drug development strategies for TSD, including enzyme replacement therapy, pharmaceutical chaperone therapy, substrate reduction therapy, gene therapy, and hematopoietic stem cell replacement therapy."
+        },
+        {
+          "src": "S8",
+          "quote": "Management of TSD is primarily supportive, focusing on airway protection, management of infectious complications, seizure control, adequate nutrition, early physiotherapy, and intensive occupational therapy."
+        },
+        {
+          "src": "S8",
+          "quote": "Currently, enzyme replacement therapy, bone marrow transplantation, and substrate reduction therapy have demonstrated limited efficacy in preventing neurodegeneration in TSD."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Typical age of onset for the most common form",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The infantile form, which is characterized by onset around 6 months of age and very low HexA activity levels (<0.5%), rapidly manifests with mental and motor developmental delay."
+        }
+      ],
+      "value": "Around 6 months"
+    },
+    {
+      "text": "Carrier frequency in Ashkenazi Jewish population",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disease is highly prevalent among the AJ population, where the carrier frequency is 1 in 31 people."
+        }
+      ],
+      "value": "1 in 31"
+    },
+    {
+      "text": "Approved treatments",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Currently, there is no approved therapy or cure."
+        }
+      ],
+      "value": "None"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the HEXA gene means the body cannot make enough of the enzyme beta-hexosaminidase A.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This disease is caused by β-hexosaminidase A (HexA) enzyme deficiency due to various mutations in α-subunit gene of this enzyme"
+        }
+      ]
+    },
+    {
+      "text": "Without this enzyme, a fatty substance called GM2 ganglioside builds up inside the lysosomes of nerve cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "resulting in GM2 ganglioside accumulation predominantly in lysosomes of nerve cells."
+        }
+      ]
+    },
+    {
+      "text": "The buildup of GM2 ganglioside causes nerve cells to die, leading to irreversible brain damage.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The inability to break down these lipids leads to their progressive accumulation, resulting in irreversible brain damage."
+        },
+        {
+          "src": "S8",
+          "quote": "Neuronal death is recognized as a central mechanism in the pathophysiology of GM2 gangliosidoses."
+        }
+      ]
+    },
+    {
+      "text": "As nerve cells are lost, the brain and spinal cord are damaged, leading to loss of movement, vision, and other neurological functions.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "GM2 ganglioside accumulation occurs throughout the body but is most prominent in the central nervous system, where gangliosides are particularly abundant. Consequently, both TSD and SD lead to progressive neurological deterioration."
+        },
+        {
+          "src": "S8",
+          "quote": "The pathophysiology of TSD involves the storage of GM2 gangliosides in neurons, leading to neuronal loss, dendritic changes, and progressive neurological impairment, such as motor deficits, hypotonia, vision deterioration, and seizures."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Infants usually appear normal at birth but start to show loss of skills around 6 months of age.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Children typically appear normal at birth but begin to show developmental regression around six months of age, accompanied by seizures and hyperacusis."
+        }
+      ],
+      "age": "Infancy (around 6 months)",
+      "title": "Infantile form"
+    },
+    {
+      "text": "Children with the juvenile form may show clumsiness, muscle weakness, and incoordination between 2 and 10 years of age.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Juvenile TSD presents between 2 and 10 years of age and is caused by reduced activity of the HexA enzyme. Earlier symptom onset is associated with a more rapid disease progression. Initial manifestations commonly include clumsiness, muscle weakness, and incoordination."
+        }
+      ],
+      "age": "Childhood (2-10 years)",
+      "title": "Juvenile form"
+    },
+    {
+      "text": "People with the late-onset form may develop symptoms in adolescence or adulthood, such as unsteady walking, or psychiatric problems.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Symptom onset often occurs in adolescence or early adulthood, may also occur in the 3rd to 4th decade in life, or later. Clinical manifestations are heterogeneous and may include cognitive impairment, psychiatric symptoms such as depression, and cerebellar signs including dysarthria, dystonia, ataxia, and tremor."
+        }
+      ],
+      "age": "Adolescence or adulthood",
+      "title": "Late-onset form"
+    }
+  ],
+  "body": [
+    {
+      "text": "Nerve cells in the cerebellum, basal ganglia, brain stem, spinal cord, and autonomic nervous system are damaged.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A similar process develops in the neurons of the cerebellum, basal ganglia, brain stem, spinal cord, spinal ganglia, and also in neurons of the autonomic nervous system."
+        }
+      ],
+      "part": "Brain and spinal cord",
+      "name": "Nervous system"
+    },
+    {
+      "text": "The eyes can be affected, with a cherry-red spot on the retina.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Ganglion cells in the retina also swell and contain GM2 gangliosides, particularly, along the edges of the macula. As a result, a cherry red spot appears in the macula and emphasizes the normal color of the actual choroid, contrasting with the pale, swollen ganglion cells in the affected part of the retina."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Muscles may become weak.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Muscle weakness: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors usually suspect Tay-Sachs disease based on symptoms and a physical exam. A blood test measures the level of hexosaminidase A enzyme activity. Low or absent activity suggests the diagnosis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The usual clinical findings of progressive weakness with inattention, developmental delay, exaggerated startle response, coupled with physical findings such as hyperreflexia, generalized hypotonia with clonus, or a cherry-red spot, warrant further evaluation for gangliosidosis. The first step in the evaluation is based on the measurement of serum levels of total hexosaminidase and hexosaminidase A."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing is then done to confirm the diagnosis by looking for mutations in the HEXA gene.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "If the initial tests show reduced enzyme activity, molecular diagnostics should always be performed."
+        },
+        {
+          "src": "S8",
+          "quote": "TSD is specifically caused by mutations in the HEXA gene, which encodes the alpha subunit of the beta-hexosaminidase A enzyme located on chromosome 15q23."
+        }
+      ]
+    },
+    {
+      "text": "Prenatal diagnosis can be done during pregnancy using chorionic villus sampling or amniocentesis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Prenatal testing using fetal cells can be performed between 10 and 12 weeks (chorionic villus sampling) or 15 and 18 weeks (amniocentesis) of gestation in families where HexA enzyme analysis and molecular genetic testing exclude the presence of a pseudodeficiency allele in one parent and both parents are heterozygous."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Sandhoff disease is a similar condition. It can look almost the same as Tay-Sachs disease, but it may also affect the liver.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Clinically, SD is almost indistinguishable from TSD, except for the presence of visceral and skeletal involvement such as hepatomegaly, which is frequent in Sandhoff but not in Tay–Sachs."
+        }
+      ],
+      "name": "Sandhoff disease"
+    },
+    {
+      "text": "GM2 activator protein deficiency is another form of GM2 gangliosidosis. It has normal enzyme levels but still causes the same buildup of GM2 ganglioside.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Unlike classic TSD, patients with the AB variant have normal levels of HexA and HexB. The accumulation of gangliosides is due to deficiency of the intralysosomal GM2 activator protein, which is necessary for the degradation of GM2 gangliosides."
+        }
+      ],
+      "name": "GM2 activator protein deficiency"
+    },
+    {
+      "text": "Late-onset Tay-Sachs disease can be mistaken for other conditions like amyotrophic lateral sclerosis, spinal muscular atrophy, or psychiatric disorders.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "LOTS should be added to the list of differential diagnosis of anterior horn cell disorders, neuromuscular diseases, or ataxias, as well as in the event of acute onset of psychosis or mood disorders in young adults."
+        }
+      ],
+      "name": "Other neurological and psychiatric conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Supportive care is the main treatment. This includes helping with breathing, feeding, seizures, and physical therapy to keep muscles as strong as possible.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Management of TSD is primarily supportive, focusing on airway protection, management of infectious complications, seizure control, adequate nutrition, early physiotherapy, and intensive occupational therapy."
+        }
+      ],
+      "name": "Supportive care",
+      "use": "To manage symptoms and keep the person comfortable",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Gene therapy is being studied as a way to fix the missing enzyme. Some early trials in people have shown it is safe.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Recent clinical studies have shown that AAV gene therapy using a combination of AAVrh8-HEXA and AAVrh8-HEXB vectors is feasible and well-tolerated in patients with infantile TSD."
+        }
+      ],
+      "name": "Gene therapy",
+      "use": "To replace the missing enzyme",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Tay-Sachs disease is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Before pregnancy, carrier screening is used in high-risk populations, such as Ashkenazi Jewish communities, to help couples make informed reproductive decisions.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In high-risk populations, such as the Ashkenazi Jewish community, preventive strategies include preconception carrier screening programs aimed at informing reproductive decisions and reducing the likelihood of two carriers conceiving an affected child."
+        }
+      ],
+      "q": "Should I be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with the late-onset form may need help with daily tasks as the disease progresses.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "In late-onset forms, patients experience progressive motor impairment and gait disturbances, often requiring adaptive equipment and mobility assistance."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "Serious mental health problems often happen as the disease goes on. This is more common in people who also have problems with how their brain and nerves develop, and who show signs of cerebellar symptoms. In the group studied, 62.5% had a psychiatric disorder.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Severe psychiatric disorders regularly occur in the course of the disease, particularly in those patients who have neurological developmental disorders and manifestation of cerebellar symptoms. The prevalence of psychiatric disorders is 62.5%."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "Families may need to make decisions about pregnancy and family planning. Genetic counseling can help explain the risks and the options available.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Identifying and counselling couples at genetic risk of the conditions before pregnancy enables them to make fully informed reproductive decisions, with some of these choices not being available if genetic counselling is only offered in an antenatal setting."
+        }
+      ],
+      "title": "Family planning"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is enzyme testing or genetic testing better for carrier screening?",
+      "a": {
+        "text": "Some experts say enzyme testing is good enough for carrier screening in groups where it has been well studied, like the Ashkenazi Jewish population.",
+        "evidence": [
+          {
+            "src": "S18",
+            "quote": "Although enzyme testing has been optimized and widely used for carrier screening in Ashkenazi Jewish (AJ) individuals, it has unproven sensitivity and specificity in a pan-ethnic population."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other experts say genetic testing is more accurate than enzyme testing for carrier screening, and that this may warrant a reconsideration of existing guidelines.",
+        "evidence": [
+          {
+            "src": "S18",
+            "quote": "Our results suggest that performance of an NGS-based TSD carrier screen that interrogates the entire coding region and employs novel variant interpretation exceeds that of Hex A enzyme testing, warranting a reconsideration of existing guidelines."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What form of Tay-Sachs disease does my child have?",
+        "What tests do we need to confirm the diagnosis?",
+        "Who can help us with genetic counseling?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What supportive care options are available for my child?",
+        "Are there any clinical trials we could join?",
+        "How will we know if a treatment is working?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What should we watch for as the disease progresses?",
+        "How can we help my child stay comfortable?",
+        "What support is available for our family?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

@@ -1,0 +1,549 @@
+{
+  "orpha": "42",
+  "slug": "medium-chain-acyl-coa-dehydrogenase-deficiency",
+  "name": "Medium chain acyl-CoA dehydrogenase deficiency",
+  "synonyms": [
+    "ACADM deficiency",
+    "Carnitine deficiency secondary to medium-chain acyl-CoA dehydrogenase deficiency",
+    "MCAD deficiency",
+    "MCADD",
+    "Medium chain acyl-coenzyme A dehydrogenase deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:42",
+      "url": "https://www.orpha.net/en/disease/detail/42",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Feillet 2012: [Medium-chain acyl-CoA-dehydrogenase (MCAD) deficiency: French consensus for neonatal screening, diagnosis, and management]",
+      "url": "https://doi.org/10.1016/j.arcped.2011.10.025",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Rücklová 2021: Impact of Newborn Screening and Early Dietary Management on Clinical Outcome of Patients with Long Chain 3-Hydroxyacyl-CoA Dehydrogenase Deficiency and Medium Chain Acyl-CoA Dehydrogenase Deficiency-A Retrospective Nationwide Study",
+      "url": "https://doi.org/10.3390/nu13092925",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "McGregor 2021: Management Principles for Acute Illness in Patients With Medium-Chain Acyl-Coenzyme A Dehydrogenase Deficiency",
+      "url": "https://doi.org/10.1542/peds.2020-040303",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Afreh-Mensah 2021: Coexistence of medium chain acyl-CoA dehydrogenase deficiency (MCADD) and type 1 diabetes (T1D): a management challenge",
+      "url": "https://doi.org/10.1136/bcr-2020-239325",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Banaszak 2025: Effects of dietary management for medium-chain acyl-CoA dehydrogenase deficiency (MCADD) on eating behaviour in childhood, adolescence and young adulthood",
+      "url": "https://doi.org/10.1186/s40795-025-01209-9",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Mason 2023: Medium-chain Acyl-COA dehydrogenase deficiency: Pathogenesis, diagnosis, and treatment",
+      "url": "https://doi.org/10.1002/edm2.385",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Derks 2006: The natural history of medium-chain acyl CoA dehydrogenase deficiency in the Netherlands: clinical presentation and outcome",
+      "url": "https://doi.org/10.1016/j.jpeds.2005.12.028",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Santos 2007: Acute liver failure in pregnancy associated with maternal MCAD deficiency",
+      "url": "https://doi.org/10.1007/s10545-006-0520-8",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Lee 2005: L-carnitine and exercise tolerance in medium-chain acyl-coenzyme A dehydrogenase (MCAD) deficiency: a pilot study",
+      "url": "https://doi.org/10.1007/s10545-005-5262-5",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Madsen 2013: Patients with medium-chain acyl-coenzyme a dehydrogenase deficiency have impaired oxidation of fat during exercise but no effect of L-carnitine supplementation",
+      "url": "https://doi.org/10.1210/jc.2012-3791",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "MCAD deficiency is a condition passed from parents to child. The body cannot turn certain fats into energy. This can lead to very low blood sugar, especially when a child is ill or has not eaten. With careful feeding, the natural history of the condition has been radically modified.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Medium-chain acyl-coenzyme A dehydrogenase deficiency (MCADD) is a fatty acid oxidation disorder in which the patient is unable to break down fats to produce energy."
+      },
+      {
+        "src": "S5",
+        "quote": "In MCADD during periods of fasting or acute illness, there are insufficient ketones to compensate for the glucose energy deficit, resulting in an hypoketotic hypoglycaemia alongside a build-up of fatty acids."
+      },
+      {
+        "src": "S2",
+        "quote": "The mainstay of treatment consists in avoiding prolonged fast and prescribing l-carnitine for patients who exhibit a deficiency in plasma carnitine. This management has radically modified the natural history of MCAD deficiency."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Patients may present acutely with low blood sugar, high ammonia levels, and liver enlargement, usually triggered by a prolonged fast or an infection. Without early diagnosis, the condition can lead to severe brain injury or sudden death. Newborn screening has significantly reduced the number of severe episodes and long-term disabilities.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients may present acutely with hyperammonemia, hypoglycemia, encephalopathy, and hepatomegaly, mainly after a prolonged fast of intercurrent infection. Sudden death related to heartbeat disorders may also occur."
+        },
+        {
+          "src": "S3",
+          "quote": "In the MCADD cohort, we included 69 patients (15 before, 54 after ENBS). The estimated incidence rose from 0.7/100,000 before to 4.3/100,000 after ENBS. We confirmed a significant decrease in the number of episodes of acute encephalopathy and lower proportion of intellectual disability after ENBS"
+        },
+        {
+          "src": "S8",
+          "quote": "MCADD is typically diagnosed within the first two years of life and is characterized by hypoketotic hypoglycaemia and vomiting that may progress to seizures and coma in times of catabolic stress or prolonged fasting."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is usually suspected through blood tests showing acylcarnitine levels or urine tests. Confirmation requires genetic testing of the ACADM gene. Some individuals may remain asymptomatic throughout life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis of MCAD deficiency is suspected on the plasma acylcarnitine and/or the urinary organic acid profile. The diagnosis is confirmed by molecular biology and the enzymatic activity for patients who are not homozygous for the main mutation c.985A>G."
+        },
+        {
+          "src": "S8",
+          "quote": "Definitive diagnosis of MCADD requires sequencing of the ACADM gene for identification of mutations, as well as reduced MCAD activity in patient fibroblasts as determined through LC–MS/MS, typically ranging between 10% and 35% of regular enzyme activity."
+        },
+        {
+          "src": "S2",
+          "quote": "However, some MCAD-deficient individuals may remain asymptomatic throughout life."
+        }
+      ]
+    },
+    {
+      "text": "Long-term management focuses on preventing metabolic crises by avoiding fasting. While L-carnitine is sometimes prescribed for those with low plasma levels, its overall benefit remains a topic of debate among clinicians. On follow-up, some patients report fatigue, muscle pain, and reduced exercise tolerance.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The mainstay of treatment consists in avoiding prolonged fast and prescribing l-carnitine for patients who exhibit a deficiency in plasma carnitine."
+        },
+        {
+          "src": "S8",
+          "quote": "Dietary supplementation of L‐carnitines is controversial. L‐carnitines have historically been prescribed as a supplement to MCADD patients as part of a long‐term management plan at a dosage of 100 mg/kg/day; some patients require a lower dose of 50 mg/kg/day due to the side effect of fish‐smelling body odour resulting from the drug."
+        },
+        {
+          "src": "S12",
+          "quote": "On follow-up, a total of 44 patients reported fatigue (35%; 28/80), muscle pain (31%; 25/80), and/or reduced exercise tolerance (39%; 31/80). Cardiac evaluation in 11 adult patients revealed no abnormalities in cardiac function explaining these complaints."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "MCAD deficiency is the most common problem with how the body breaks down fats for energy. In areas near France, it affects between 1 in 10,000 and 1 in 27,000 people.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "MCAD deficiency is the most common fatty acid oxidation disorder, with the prevalence varying from 1/10,000 to 1/27,000 in the countries adjacent to France."
+        }
+      ],
+      "value": "Most common FAO"
+    },
+    {
+      "text": "The condition is passed down in a way called autosomal recessive. It involves a gene called ACADM.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ACADM. Age of onset: Infancy, Neonatal. Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Newborn screening has led to a significant drop in severe metabolic episodes and intellectual disability.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "We confirmed a significant decrease in the number of episodes of acute encephalopathy and lower proportion of intellectual disability after ENBS ( p G variant and more severe heart involvement in LCHADD patients."
+        }
+      ],
+      "value": "Reduced morbidity"
+    },
+    {
+      "text": "The genetic change c.985A>G is found in about 60% of symptomatic homozygous patients.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Approximately 60% of symptomatic homozygous patients present with a missense mutation in ACADM (c.985A > G) in which lysine is exchanged for glutamate at position 304, ultimately resulting in complete protein misfolding and loss of function (Figure )."
+        }
+      ],
+      "value": "c.985A>G"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A child with MCAD deficiency who has a fit during an illness needs urgent medical help. This can be a sign of severe metabolic stress.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Hypoglycaemic episodes are the characterizing feature of MCADD. Individuals may present with hypoglycaemia‐related seizures, which are indicative of severe metabolic stress, and may quickly progress to complete metabolic decompensation, vomiting, coma, and death."
+        },
+        {
+          "src": "S4",
+          "quote": "This disorder places children at risk for metabolic decompensation during periods of stress, such as routine childhood illnesses."
+        }
+      ],
+      "sign": "Seizures during illness"
+    },
+    {
+      "text": "A swollen or tender liver (hepatomegaly) is a sign of severe, life-threatening illness and should be treated as an acute medical emergency.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Hepatomegaly is a sign of severe, life‐threatening illness, and should therefore be considered an acute medical emergency."
+        }
+      ],
+      "sign": "Swollen or tender liver"
+    }
+  ],
+  "how": [
+    {
+      "text": "The ACADM gene gives the body instructions for making an enzyme. This enzyme is needed to break down medium-chain fats.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "MCADD is an autosomal recessive inherited metabolic disorder caused by mutations to the ACADM gene on chromosome 1p31, ultimately impacting the function of MCAD."
+        },
+        {
+          "src": "S5",
+          "quote": "The enzyme, medium chain acyl-CoA dehydrogenase is important in the breakdown of medium chain fats into acetyl-CoA to produce ketones."
+        }
+      ]
+    },
+    {
+      "text": "During fasting or illness, the body cannot produce enough ketones or glucose, leading to low blood sugar.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In MCADD during periods of fasting or acute illness, there are insufficient ketones to compensate for the glucose energy deficit, resulting in an hypoketotic hypoglycaemia alongside a build-up of fatty acids."
+        }
+      ]
+    },
+    {
+      "text": "The build-up of fatty acids can affect the brain, causing altered brain function.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This build-up of fatty acids can be neurotoxic and lead to altered brain function and even unexpected death."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In adults, symptoms can be triggered by prolonged fasting or the consumption of alcohol.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "While adult presentations of MCADD are rare, many occur after recent ingestion of alcohol and subsequent vomiting; it is thought that alcohol ingestion was accompanied by prolonged fasting."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver is often affected, which can lead to an enlarged liver (hepatomegaly) and changes in liver function tests.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Decreased liver function: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Frequent (79-30%)."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "Muscles may experience pain or reduced exercise tolerance, though heart function was normal in a small group of adult patients with these complaints.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "On follow-up, a total of 44 patients reported fatigue (35%; 28/80), muscle pain (31%; 25/80), and/or reduced exercise tolerance (39%; 31/80). Cardiac evaluation in 11 adult patients revealed no abnormalities in cardiac function explaining these complaints."
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "The heart can be affected in some cases, with reports of irregular heartbeats (arrhythmias).",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Arrhythmias can be induced by the accumulation of medium‐chain acylcarnitines in MCADD, particularly in infancy. In neonatal cases, prolongation of the QT interval has also been reported."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    }
+  ],
+  "checks": [
+    {
+      "text": "People with MCAD deficiency are advised to have regular check-ups. These cover their general health, their metabolism, and their mental health.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Their follow-up included the regular clinical, metabolic, and psychological assessment of the MCADD patients and additional regular cardiologic, ophthalmologic, and neurologic examination of the LCHADD/MTPD patients."
+        }
+      ],
+      "organ": "General/Metabolic",
+      "test": "Clinical and metabolic assessment",
+      "who": "Patients with MCAD deficiency",
+      "start": "After diagnosis",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Newborn screening uses a blood spot test to look for high levels of octanoylcarnitine (C8) and decanoylcarnitine (C10).",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Medium chain length acylcarnitines, specifically octanoyl‐carnitine (C 8 ) and decanoyl‐carnitine (C 10 ) are measured on newborn screening blood spot cards using tandem mass spectrometry."
+        }
+      ]
+    },
+    {
+      "text": "A firm diagnosis is made by testing the ACADM gene for changes and measuring the enzyme in skin cells. This is usually between 10% and 35% of normal.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Definitive diagnosis of MCADD requires sequencing of the ACADM gene for identification of mutations, as well as reduced MCAD activity in patient fibroblasts as determined through LC–MS/MS, typically ranging between 10% and 35% of regular enzyme activity."
+        }
+      ]
+    },
+    {
+      "text": "Urine tests can look for specific markers like n-hexanoylglycine, which is helpful for people who do not show high levels in their blood.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Asymptomatic individuals may show normal acylcarnitine levels using tandem mass spectrometry, and therefore require urine acylglycine assays to demonstrate elevated n‐hexanoylglycine (HG), 3‐phenylpropionylglycine, octanoylglycine (OG) and suberylglycine (SG)."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "MCAD deficiency can be mistaken for a condition called Reye-like syndrome, which is characterized by acute metabolic encephalopathy.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Reye‐like syndrome is characterized by acute metabolic encephalopathy caused by inborn errors of metabolism, MCADD among them. All causes of a Reye‐like syndrome should be considered in the differential diagnosis of MCADD."
+        }
+      ],
+      "name": "Reye-like syndrome"
+    },
+    {
+      "text": "Ornithine transcarbamylase (OTC) deficiency can cause similar symptoms like lethargy and vomiting, but it is a urea cycle disorder that shows very high ammonia levels.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Ornithine transcarbamylase (OTC) deficiency, a rare X‐linked genetic disorder resulting in accumulation of ammonia, may result in similar clinical findings like lethargy and vomiting, though biochemical findings should display high concentrations of ammonia typical of urea cycle disorders."
+        }
+      ],
+      "name": "Ornithine transcarbamylase (OTC) deficiency"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Avoiding fasting is a mainstay of managing the condition. This involves avoiding prolonged periods of starvation and providing carbohydrates during illness to prevent low blood sugar.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The mainstay of treatment consists in avoiding prolonged fast and prescribing l-carnitine for patients who exhibit a deficiency in plasma carnitine."
+        },
+        {
+          "src": "S5",
+          "quote": "Management includes avoiding prolonged periods of starvation, consuming high carbohydrate drinks during periods of illness and in symptomatic patients, reversal of catabolism and sustained anabolism by provision of simple carbohydrates by mouth or intravenously."
+        }
+      ],
+      "name": "Dietary management (Avoiding fasting)",
+      "use": "Preventing metabolic crises",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "L-carnitine is sometimes given as a supplement to patients with MCAD deficiency. However, its overall benefit is debated, and some studies show it does not improve exercise tolerance or prevent complications.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Dietary supplementation of L‐carnitines is controversial. L‐carnitines have historically been prescribed as a supplement to MCADD patients as part of a long‐term management plan at a dosage of 100 mg/kg/day; some patients require a lower dose of 50 mg/kg/day due to the side effect of fish‐smelling body odour resulting from the drug."
+        },
+        {
+          "src": "S17",
+          "quote": "The use of carnitine supplementation in MCADD cannot be supported by the present findings."
+        }
+      ],
+      "name": "L-carnitine",
+      "use": "Supplementing low plasma carnitine levels",
+      "watch": "May cause fish-smelling body odour; benefit is unverified.",
+      "standing": "In use"
+    },
+    {
+      "text": "During an acute illness or crisis, simple carbohydrates are given by mouth to quickly raise blood sugar and stop the body from breaking down its own tissues.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Reversal of catabolism and prevention of hypoglycaemia should be the immediate priority, and to this end simple carbohydrates may be given by mouth; provision of the substrates for glycolysis and subsequently the citric acid cycle, allows for sufficient energy production and symptom reversal."
+        }
+      ],
+      "name": "Acute glucose administration",
+      "use": "Treating metabolic decompensation",
+      "watch": "Must be started immediately during a crisis.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "MCAD deficiency is passed down in an autosomal recessive way. This means both parents must carry one copy of the changed gene for a child to be affected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S8",
+          "quote": "MCADD is an autosomal recessive inherited metabolic disorder caused by mutations to the ACADM gene on chromosome 1p31, ultimately impacting the function of MCAD."
+        }
+      ],
+      "q": "How is MCAD deficiency inherited?"
+    },
+    {
+      "text": "Genetic testing is often recommended for siblings and other first-degree relatives, particularly given the autosomal recessive nature of the disease.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Genetic sequencing is often recommended for first‐degree relatives upon the diagnosis of MCADD within a family with no prior known affected individuals, particularly given the autosomal recessive nature of disease inheritance."
+        }
+      ],
+      "q": "Should siblings be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Parents often find that the diet makes daily life harder when the child is a baby, especially when keeping safe gaps between meals. In most of the people studied, eating habits were normal. Also, the rate of being overweight was not higher when the data was gathered.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Dietary interventions placed a higher burden on family life in infancy (0-4 years) than at the time of the survey. Maintaining a safe fasting interval was the main reason for restrictions in family life."
+        },
+        {
+          "src": "S7",
+          "quote": "The results showed that most of the study participants did not exhibit abnormal eating behaviour. Additionally, the patients did not show an increased prevalence of being overweight at the time of data collection."
+        }
+      ],
+      "title": "Family life and diet"
+    },
+    {
+      "text": "Some people may experience fatigue, muscle pain, or reduced exercise tolerance. Physical therapy may be helpful for those who develop muscle concerns after a metabolic episode.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "On follow-up, a total of 44 patients reported fatigue (35%; 28/80), muscle pain (31%; 25/80), and/or reduced exercise tolerance (39%; 31/80)."
+        },
+        {
+          "src": "S8",
+          "quote": "Physical therapy in consultation with a physician may be indicated in patients who develop muscular concerns following an episode of MCADD symptoms."
+        }
+      ],
+      "title": "Movement and exercise"
+    },
+    {
+      "text": "There are reports of liver problems during pregnancy in mothers who did not know they had the condition.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "We describe acute liver failure associated with an undiagnosed maternal medium-chain acyl-CoA dehydrogenase (MCAD) deficiency."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does L-carnitine help people with MCAD deficiency?",
+      "a": {
+        "text": "A pilot study found that L-carnitine supplementation can improve exercise tolerance and peak oxygen uptake in a small number of patients.",
+        "evidence": [
+          {
+            "src": "S16",
+            "quote": "This study was designed as a pilot to examine the effects of L-carnitine on exercise tolerance in patients with MCAD deficiency."
+          },
+          {
+            "src": "S16",
+            "quote": "All four patients showed biologically significant improvement in peak oxygen uptake (peak VO2, 18-32% improvement), VO2 at a heart rate of 170 beats/min (15-23% improvement), VO2 at anaerobic threshold (27-42% improvement), and/or oxygen pulse (10-32% improvement)."
+          }
+        ]
+      },
+      "b": {
+        "text": "One study found that L-carnitine does not improve the body's ability to use fat for energy during exercise and that its use cannot be supported by the findings.",
+        "evidence": [
+          {
+            "src": "S17",
+            "quote": "Palmitate oxidation and FAO rates were unchanged by the l-carnitine supplementation. Conclusion Our results indicate that patients with MCADD have an impaired ability to increase FAO during exercise but less so than that observed in patients with a number of other disorders of fat oxidation, which explains the milder skeletal muscle phenotype in MCADD. The use of carnitine supplementation in MCADD cannot be supported by the present findings."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What are the specific genetic changes in our child's ACADM gene?",
+        "How often should we check our child's blood and urine levels?",
+        "What should we do if our child has a fever or is not eating well?"
+      ]
+    },
+    {
+      "when": "During follow-up",
+      "qs": [
+        "Is our child's weight and growth on track for their age?",
+        "Do we need to see a specialist for muscle or heart checks?",
+        "How can we help our child stay active without overexerting them?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Should our other children or relatives be tested for the gene?",
+        "What are the signs of a metabolic crisis we should look for at home?",
+        "How can we manage the diet when we are travelling or at school?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known why some people with the same genetic changes have very mild symptoms while others have severe crises.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Importantly, the link between genotype and phenotype is ambiguous at best; even well‐established pathogenic mutations like c.985 A > G display a wide range of symptoms and outcomes."
+        }
+      ]
+    },
+    {
+      "text": "Evidence suggests that people with MCAD deficiency and similar fatty acid metabolic disorders have a higher risk of developing chronic kidney disease as they get older. This includes fat building up in the kidney and scarring of the kidney tissue.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Evidence suggests that individuals with MCADD and similar FA metabolic disorders are at higher risk of developing chronic renal disease as they age, namely fatty infiltration of the kidney and tubulointerstitial fibrosis."
+        }
+      ]
+    }
+  ]
+}

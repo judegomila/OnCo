@@ -1,0 +1,396 @@
+{
+  "orpha": "3378",
+  "slug": "trisomy-13-syndrome",
+  "name": "Trisomy 13 syndrome",
+  "synonyms": [
+    "Patau syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:3378",
+      "url": "https://www.orpha.net/en/disease/detail/3378",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Gandhi 2024: A 29-Year-Old Patient With Patau Syndrome: A Case Report on Medical Management",
+      "url": "https://doi.org/10.7759/cureus.51471",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Franco 2026: Neonatal Teeth in Patau Syndrome: A Rare Oral Phenotype and Bedside Surgical Management",
+      "url": "https://doi.org/10.1177/10556656261504126",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Alyazidi 2025: Multidisciplinary Intervention for Patau Syndrome Patient with Long-Term Survival: A Case Report of Single Institution-Based Detailed Clinical Management",
+      "url": "https://doi.org/10.4103/jmau.jmau_54_22",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Satgé 2017: A tumor profile in Patau syndrome (trisomy 13)",
+      "url": "https://doi.org/10.1002/ajmg.a.38294",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Harfsheno 2023: First Trimester Screening Tests Pregnancy and Trisomy 13 Syndrome, Sex Chromosome Aneuploidy in Iran: A Cross-Sectional Study",
+      "url": "https://doi.org/10.22074/ijfs.2022.542511.1220",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Trisomy 13, also called Patau syndrome, is a chromosomal condition where a person has an extra copy of chromosome 13. It is a clinically severe condition with multiple malformations.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Patau syndrome (trisomy 13) is a chromosomal abnormality with multiple malformations due to an additional copy of chromosome 13."
+      },
+      {
+        "src": "S4",
+        "quote": "Trisomy 13 is a clinically severe condition wherein has a median life expectancy of 7 to 10 days, approximately 90% of patients end up dying during the 1 st year of life."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Trisomy 13 is a rare congenital malformation syndrome caused by an extra copy of chromosome 13, most often due to nondisjunction during meiosis. It has a prevalence of 1 in 10,000 to 20,000 live births.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Trisomy 13 (also referred to as Patau syndrome) is a rare congenital malformation syndrome due to an additional copy of chromosome 13, most commonly to nondisjunction in meiosis."
+        },
+        {
+          "src": "S4",
+          "quote": "The syndrome has a prevalence of 1:10,000–20,000."
+        }
+      ]
+    },
+    {
+      "text": "The condition involves multisystem disorders, including dysmorphic features and malformations. Common features include microphthalmia, cleft lip and palate, and polydactyly, which form the classic triad of the syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The syndrome is characterized by a multisystem involvement of disorders which includes dysmorphic features and malformations."
+        },
+        {
+          "src": "S4",
+          "quote": "Microphthalmia, cleft lip and palate, and polydactyly are the triad of trisomy 13."
+        }
+      ]
+    },
+    {
+      "text": "Management is highly individualized and often involves a multidisciplinary team. This can include surgical interventions, such as a cardiac shunt or tracheostomy, and dental care.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Following multidisciplinary evaluation, both teeth were extracted at the bedside under local anesthesia and cardiorespiratory monitoring, without complications."
+        },
+        {
+          "src": "S4",
+          "quote": "She had an atrioventricular septal defect shunt since birth and underwent a tracheostomy 6 months ago."
+        }
+      ]
+    },
+    {
+      "text": "A review of the literature found 17 reported malignancies in people with Patau syndrome. The small number of cases suggests there is not an increased risk of cancer, though the types of tumors differ from those seen in other trisomies.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "we found 17 malignancies reported in individuals with Patau syndrome."
+        },
+        {
+          "src": "S7",
+          "quote": "The small number of reported malignant tumors suggests that there is not an increased risk of cancer in the context of trisomy 13."
+        },
+        {
+          "src": "S7",
+          "quote": "The tumor profile in Patau syndrome differs from that observed in Edwards syndrome (trisomy 18) and Down syndrome (trisomy 21), suggesting that the supernumerary chromosome 13 could promote particular tumor formations as it does particular malformations."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The syndrome has a prevalence of 1:10,000–20,000."
+        }
+      ],
+      "value": "1 in 10,000-20,000"
+    },
+    {
+      "text": "Classic triad",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Microphthalmia, cleft lip and palate, and polydactyly are the triad of trisomy 13."
+        }
+      ],
+      "value": "Microphthalmia, cleft lip/palate, polydactyly"
+    },
+    {
+      "text": "Long-term survival",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "longer survival rates are observed in mosaic trisomy 13 but are also highly associated with intrauterine growth restriction, cardiac defects, psychomotor impairment, and central nervous system malformations."
+        }
+      ],
+      "value": "Possible in mosaic cases"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "An extra copy of chromosome 13 is present, usually due to nondisjunction during meiosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Trisomy 13 (also referred to as Patau syndrome) is a rare congenital malformation syndrome due to an additional copy of chromosome 13, most commonly to nondisjunction in meiosis."
+        }
+      ]
+    },
+    {
+      "text": "This condition is caused by an extra copy of chromosome 13. It affects many body systems. People with it often have unusual physical features and birth defects.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Trisomy 13 (also referred to as Patau syndrome) is a rare congenital malformation syndrome due to an additional copy of chromosome 13, most commonly to nondisjunction in meiosis."
+        },
+        {
+          "src": "S4",
+          "quote": "The syndrome is characterized by a multisystem involvement of disorders which includes dysmorphic features and malformations."
+        }
+      ]
+    },
+    {
+      "text": "Small eyes, a cleft lip and palate, and extra fingers or toes are the three main signs of trisomy 13.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Microphthalmia, cleft lip and palate, and polydactyly are the triad of trisomy 13."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Global developmental delay was noticed from early infancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Global developmental delay was noticed from early infancy."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Early childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Common features include median cleft lip, cleft palate, anophthalmia, and microphthalmia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Median cleft lip: Very frequent (99-80%). Cleft palate: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Anophthalmia: Very frequent (99-80%). Microphthalmia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Head and face",
+      "name": "Head and face"
+    },
+    {
+      "text": "Cardiac abnormalities are very frequent, including ventricular septal defect, atrial septal defect, and patent ductus arteriosus.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Ventricular septal defect: Very frequent (99-80%). Atrial septal defect: Very frequent (99-80%). Patent ductus arteriosus: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Severe intellectual disability and global developmental delay are very frequent. Seizures are also a common feature.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability, severe: Very frequent (99-80%). Severe global developmental delay: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Seizure: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "Postaxial hand polydactyly (extra fingers or toes) is a very frequent finding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Postaxial hand polydactyly: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Extremities",
+      "name": "Extremities"
+    },
+    {
+      "text": "Abnormalities of the ureter and hydronephrosis are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the ureter: Frequent (79-30%). Hydronephrosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Kidneys and urinary system",
+      "name": "Kidneys and urinary system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Prenatal diagnosis can be made through screening tests in the first trimester, such as nuchal translucency, and confirmed by fetal karyotype.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Evaluating the first trimester screening tests, including nuchal translucency (NT), crown-rump length (CRL) and pregnancy-associated plasma protein-A (PAPP-A), and free beta of human chorionic gonadotropin (fβhCG) was performed. For a definitive diagnosis of T13 and SCA syndrome, fetal karyotype was evaluated."
+        }
+      ]
+    },
+    {
+      "text": "A case report describes a cytogenetically confirmed case of complete trisomy 13.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This report describes the first cytogenetically confirmed case of complete trisomy 13 associated with a highly mobile mandibular neonatal tooth and a contralateral eruption cyst associated with an unerupted tooth, managed by bedside surgery in the neonatal intensive care unit."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "One patient had a heart defect with a shunt from birth. They had a tracheostomy six months ago.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "She had an atrioventricular septal defect shunt since birth and underwent a tracheostomy 6 months ago."
+        }
+      ],
+      "name": "Surgical interventions",
+      "use": "To address specific malformations",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Patau syndrome is associated with a 25% to 50% prevalence of epilepsy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "He also reported that Patau syndrome is associated with a 25%–50% prevalence of epilepsy."
+        }
+      ],
+      "name": "Epilepsy management",
+      "use": "To manage seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "This case shows why early recognition, individual care, and hospital dental care are important. These steps can help prevent airway problems in newborns with trisomy 13 who have many health issues.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "This case expands the oral phenotypic spectrum of trisomy 13 and underscores the importance of early recognition, individualized management, and Hospital Dentistry in preventing airway-related complications in medically complex newborns."
+        }
+      ],
+      "name": "Multidisciplinary care",
+      "use": "To manage complex medical needs",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Trisomy 13, also called Patau syndrome, is a rare birth defect condition. It is caused by an extra copy of chromosome 13. This most often happens when chromosomes do not separate properly during egg or sperm formation.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Trisomy 13 (also referred to as Patau syndrome) is a rare congenital malformation syndrome due to an additional copy of chromosome 13, most commonly to nondisjunction in meiosis."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "Screening before marriage and genetic counseling should be expanded. This can help identify and reduce hereditary conditions. This is especially important in countries where relatives often marry. Raising awareness can also reduce the emotional and financial burden on families and the health system.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Premarital screening and genetic counseling should expand to identify and decrease the number of hereditary syndromes, especially in countries with higher consanguinity rates and parents’ awareness must be raised to reduce the emotional and financial burden on the family and health system."
+        }
+      ],
+      "q": "What are the chances of it happening again?"
+    }
+  ],
+  "living": [
+    {
+      "text": "This case shows the serious disabilities that can be expected in a child with Patau syndrome who lives a long time.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This case highlights the significant disabilities that can be expected from a child with Patau syndrome with long survival."
+        }
+      ],
+      "title": "Long-term outlook"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific features of trisomy 13 does my child have?",
+        "What is the expected course of the condition for my child?",
+        "What kind of support and resources are available for our family?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the goals of the proposed surgery or treatment?",
+        "What are the potential risks and benefits of this intervention?",
+        "How will we manage my child's pain and comfort during and after the procedure?"
+      ]
+    },
+    {
+      "when": "For long-term care",
+      "qs": [
+        "What kind of ongoing monitoring will my child need?",
+        "How can we best support my child's development and quality of life?",
+        "Who should we contact if we have concerns or if my child's condition changes?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The types of tumors in Patau syndrome are not well understood. This condition occurs in 1 in 10,000 to 1 in 20,000 live births. The small number of reported cancers suggests there is no increased risk of cancer in trisomy 13.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "for Patau syndrome (constitutional trisomy 13), which occurs in 1/10,000-1/20,000 live births, the tumor profile has not been well characterized."
+        },
+        {
+          "src": "S7",
+          "quote": "The small number of reported malignant tumors suggests that there is not an increased risk of cancer in the context of trisomy 13."
+        }
+      ]
+    }
+  ]
+}

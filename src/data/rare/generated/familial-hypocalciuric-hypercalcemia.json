@@ -1,0 +1,702 @@
+{
+  "orpha": "405",
+  "slug": "familial-hypocalciuric-hypercalcemia",
+  "name": "Familial hypocalciuric hypercalcemia",
+  "synonyms": [
+    "FBH",
+    "FBHH",
+    "FHH",
+    "Familial benign hypercalcemia",
+    "Familial benign hypocalciuric hypercalcemia"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:405",
+      "url": "https://www.orpha.net/en/disease/detail/405",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Goldsweig 2024: Familial hypocalciuric hypercalcemia in an infant: diagnosis and management quandaries",
+      "url": "https://doi.org/10.1093/jbmr/zjae137",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Lee 2018: Familial hypocalciuric hypercalcemia and related disorders",
+      "url": "https://doi.org/10.1016/j.beem.2018.05.004",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Marx 2017: Calcimimetic Use in Familial Hypocalciuric Hypercalcemia-A Perspective in Endocrinology",
+      "url": "https://doi.org/10.1210/jc.2017-01606",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Höppner 2022: Disorders of the Calcium Sensing Signaling Pathway: From Familial Hypocalciuric Hypercalcemia (FHH) to Life Threatening Conditions in Infancy",
+      "url": "https://doi.org/10.3390/jcm11092595",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Zahedi 2021: Persistent hypercalcemia with similar familial Hypocalciuric hypercalcemia features: a case report and literature review",
+      "url": "https://doi.org/10.1186/s12902-021-00881-9",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "He 2025: Case Report: Familial hypocalciuric hypercalcemia type 1 with a novel mutation combined with Gitelman syndrome and a review of the literature",
+      "url": "https://doi.org/10.3389/fendo.2025.1503128",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Ghaznavi 2016: The Biochemical Profile of Familial Hypocalciuric Hypercalcemia and Primary Hyperparathyroidism during Pregnancy and Lactation: Two Case Reports and Review of the Literature",
+      "url": "https://doi.org/10.1155/2016/2725486",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Jakobsen 2013: Muscle function and quality of life are not impaired in familial hypocalciuric hypercalcemia: a cross-sectional study on physiological effects of inactivating variants in the calcium-sensing receptor gene (CASR)",
+      "url": "https://doi.org/10.1530/eje-13-0224",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Familial hypocalciuric hypercalcemia is a benign condition with high blood calcium, low calcium in urine, and parathyroid hormone levels that are not suppressed. It is usually found in people with no symptoms and usually needs no treatment.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Familial hypocalciuric hypercalcemia (FHH) is typically a benign condition characterized by elevated serum calcium, low urinary calcium excretion, and non-suppressed circulating levels of parathyroid hormone (PTH), usually requiring no intervention."
+      },
+      {
+        "src": "S5",
+        "quote": "Clinically, FHH is a benign, typically asymptomatic disease and usually presents with the biochemical triad: life-long, non-progressive hypercalcemia, normal or slightly increased serum PTH levels and hypocalciuria."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Familial hypocalciuric hypercalcemia (FHH) is a group of inherited conditions caused by reduced activity of the calcium-sensing receptor (CaSR) or its downstream signaling proteins. The body's set point for blood calcium is shifted higher, so the parathyroid glands do not reduce parathyroid hormone (PTH) secretion as they should, and the kidneys reabsorb more calcium than usual.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "FHH reflects heterozygous germline mutation of CASR, GNA11, or AP2S1. These mutations inactivate the CaSRs in the parathyroid cell. Thereby, they shift the serum calcium set point to higher values and cause hypercalcemia."
+        },
+        {
+          "src": "S5",
+          "quote": "LOF of CaSR (in FHH1) or its downstream partner signaling proteins (in FHH2 and FHH3) result in an elevation of the body’s calcium set point, defined as the serum calcium concentration at which PTH secretion is half-maximal."
+        },
+        {
+          "src": "S5",
+          "quote": "Further, CaSR is expressed in the nephron of the kidneys and in the LOF situation, the renal threshold for calcium is increased and results in low renal calcium excretion compared to the enhanced filtered load of calcium."
+        }
+      ]
+    },
+    {
+      "text": "There are three main types. FHH1 is caused by changes in the CASR gene and is the most common. FHH2 is caused by changes in the GNA11 gene and is the rarest. FHH3 is caused by changes in the AP2S1 gene and may have a more noticeable effect on the body, including higher calcium levels, low bone mineral density, and cognitive impairment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "FHH1, due to heterozygous inactivating variants in the calcium-sensing receptor gene (CASR), accounts for the majority of cases. FHH2, due to variants in GNA11, encoding the α-subunit of the downstream signaling protein, G11, is the rarest form of FHH. FHH3, resulting from variants in AP2S1, may present with a more pronounced phenotype than FHH1 or FHH2."
+        },
+        {
+          "src": "S5",
+          "quote": "The phenotypes of the different subtypes of FHH are generally similar, aside from some reports of more symptomatic disease in FHH3 with more severe hypercalcemia, hypermagnesemia as well as more pronounced hypocalciuria. Low bone mineral density (BMD) and cognitive impairment have been reported in FHH3, aswell."
+        }
+      ]
+    },
+    {
+      "text": "The main clinical challenge is to distinguish FHH from primary hyperparathyroidism (PHPT), because the blood test results can look similar. Misdiagnosis can lead to unnecessary surgery on the parathyroid glands, which does not fix the high calcium in FHH.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Failure to diagnose FHH can result in unwarranted treatment or surgery for the mistaken diagnosis of primary hyperparathyroidism (PHPT), given the significant overlap of biochemical features."
+        },
+        {
+          "src": "S4",
+          "quote": "Subtotal parathyroidectomy in FHH is virtually always followed by persistent hypercalcemia, and this treatment is not recommended."
+        }
+      ]
+    },
+    {
+      "text": "In rare cases, a baby can be born with a severe form called neonatal severe primary hyperparathyroidism (NSHPT). This usually happens when the baby inherits two faulty copies of the CASR gene. This severe form needs treatment to lower calcium and PTH levels.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "NSHPT [OMIM #239200] is a clinically severe, ultra-rare disease associated with a high mortality usually caused by homozygous or compound heterozygous inactivating mutations in CaSR."
+        },
+        {
+          "src": "S5",
+          "quote": "In NSHPT (due to homozygous or compound heterozygous mutations in CaSR ), therapeutic interventions must aim to lower calcium and PTH levels until a diagnosis is established and a definite (surgical) treatment can be pursued."
+        }
+      ]
+    },
+    {
+      "text": "For adults with high calcium levels or symptoms, a medicine called cinacalcet can be offered. It works by making the calcium sensors more sensitive. It has been shown to lower calcium levels in case reports, and its use in children is not established.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Calcimimetics can be offered to adults with FHH and those in whom the serum calcium level is >0.25 mM (1 mg/dL) beyond the upper limit of normal or with possible symptoms of hypercalcemia."
+        },
+        {
+          "src": "S4",
+          "quote": "Calcimimetic drugs, such as cinacalcet, are allosteric agonists at the CaSR. They enhance the effect of extracellular calcium at the CaSR in the parathyroid cell; in particular, they can decrease PTH secretion and serum calcium levels."
+        },
+        {
+          "src": "S4",
+          "quote": "There were reports of 16 cases of FHH treated by calcimimetics, with success reported in 14 (88%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Their safety and efficacy in children younger than age 18 years is not established."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In 2002, Hinnie et al. estimated a minimal prevalence for FHH of 1 in 78,000 (1.3 cases in 100,000). However, in a recent report, Dershem et al., presented results from whole exome analyses in 51,289 probands of the DiscovEHR cohort in northern USA and detected a prevalence of CaSR mutations (giving rise to FHH1) of 74.1 per 100,000."
+        }
+      ],
+      "value": "1.3 to 74.1 per 100,000"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "Main blood test finding",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypercalcemia: Obligate (100%). Hypocalciuria: Obligate (100%)."
+        }
+      ],
+      "value": "High blood calcium and low urine calcium"
+    },
+    {
+      "text": "Usual course",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Familial hypocalciuric hypercalcemia (FHH) is typically a benign condition characterized by elevated serum calcium, low urinary calcium excretion, and non-suppressed circulating levels of parathyroid hormone (PTH), usually requiring no intervention."
+        }
+      ],
+      "value": "Usually mild and stable"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A baby with a severe form of the condition can become very unwell in the first days of life. This is a medical emergency that needs urgent hospital treatment to lower calcium levels.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Infants with NSHPT develop significant and symptomatic hypercalcemia with muscular weakness, respiratory distress, fractures, and failure to thrive in the early days of life. Swift and rigorous interventions to decrease calcium levels and suppress PTH secretion are necessary to decrease mortality in this condition."
+        }
+      ],
+      "sign": "A newborn baby who is weak, struggling to breathe, or not feeding well"
+    }
+  ],
+  "how": [
+    {
+      "text": "A change in one of three genes (CASR, GNA11, or AP2S1) means the body's calcium sensors do not work properly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Familial hypocalciuric hypercalcemia (FHH) causes hypercalcemia by three genetic mechanisms: inactivating mutations in the calcium-sensing receptor, the G-protein subunit α 11 , or adaptor-related protein complex 2, sigma 1 subunit."
+        }
+      ]
+    },
+    {
+      "text": "Because the sensors are less sensitive, the body thinks the blood calcium is lower than it really is.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Thereby, they shift the serum calcium set point to higher values and cause hypercalcemia."
+        }
+      ]
+    },
+    {
+      "text": "The parathyroid glands do not reduce parathyroid hormone (PTH) secretion as they should because the calcium sensors in them do not work fully.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "These mutations inactivate the CaSRs in the parathyroid cell. Thereby, they shift the serum calcium set point to higher values and cause hypercalcemia."
+        },
+        {
+          "src": "S5",
+          "quote": "LOF of CaSR (in FHH1) or its downstream partner signaling proteins (in FHH2 and FHH3) result in an elevation of the body’s calcium set point, defined as the serum calcium concentration at which PTH secretion is half-maximal."
+        }
+      ]
+    },
+    {
+      "text": "The kidneys reabsorb more calcium than usual, so less is lost in the urine.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Inactivation of the mutant CaSRs in the kidney accounts for the relative hypocalciuria in FHH."
+        },
+        {
+          "src": "S5",
+          "quote": "Further, CaSR is expressed in the nephron of the kidneys and in the LOF situation, the renal threshold for calcium is increased and results in low renal calcium excretion compared to the enhanced filtered load of calcium."
+        }
+      ]
+    },
+    {
+      "text": "This leads to a lifelong pattern of high blood calcium, normal or slightly high PTH, and low urine calcium.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Clinically, FHH is a benign, typically asymptomatic disease and usually presents with the biochemical triad: life-long, non-progressive hypercalcemia, normal or slightly increased serum PTH levels and hypocalciuria."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the womb, a baby with a faulty gene inherited from the father may start making too much parathyroid hormone (PTH) because the mother's normal calcium levels feel too low to the baby.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In contrast, when the mutation is paternally derived or sporadic (de novo), this result in differing calcium setpoints in mother and fetus with a different calcium need and thus conflicting regulation of calcium levels."
+        },
+        {
+          "src": "S5",
+          "quote": "In these pregnancies, the normocalcemic maternal environment is sensed as hypocalcemic by the fetus and thus induces fetal hyperparathyroidism to support increased fetal calcium levels at the expense of skeletal mineralization."
+        }
+      ],
+      "age": "Before birth",
+      "title": "In the womb"
+    },
+    {
+      "text": "High blood calcium starts in the first week of life and stays stable through adulthood. Most people with FHH have no symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hypercalcemia begins in the first week of life and remains stable throughout adulthood."
+        },
+        {
+          "src": "S5",
+          "quote": "Clinically, FHH is a benign, typically asymptomatic disease and usually presents with the biochemical triad: life-long, non-progressive hypercalcemia, normal or slightly increased serum PTH levels and hypocalciuria."
+        }
+      ],
+      "age": "Newborn to adulthood",
+      "title": "From birth onwards"
+    },
+    {
+      "text": "In rare cases, a baby can be born with a severe form (NSHPT) with very high calcium, weak muscles, breathing problems, and bone fractures. This needs urgent treatment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Infants with NSHPT develop significant and symptomatic hypercalcemia with muscular weakness, respiratory distress, fractures, and failure to thrive in the early days of life."
+        }
+      ],
+      "age": "First days of life",
+      "title": "Newborn (severe form)"
+    }
+  ],
+  "body": [
+    {
+      "text": "The parathyroid glands do not reduce parathyroid hormone (PTH) secretion as they should because the calcium sensors in them do not work fully.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "These mutations inactivate the CaSRs in the parathyroid cell. Thereby, they shift the serum calcium set point to higher values and cause hypercalcemia."
+        },
+        {
+          "src": "S5",
+          "quote": "LOF of CaSR (in FHH1) or its downstream partner signaling proteins (in FHH2 and FHH3) result in an elevation of the body’s calcium set point, defined as the serum calcium concentration at which PTH secretion is half-maximal."
+        }
+      ],
+      "part": "Parathyroid glands",
+      "name": "Parathyroid glands"
+    },
+    {
+      "text": "The kidneys reabsorb more calcium than usual, so the urine has less calcium than expected for the high blood level.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Inactivation of the mutant CaSRs in the kidney accounts for the relative hypocalciuria in FHH."
+        },
+        {
+          "src": "S5",
+          "quote": "Further, CaSR is expressed in the nephron of the kidneys and in the LOF situation, the renal threshold for calcium is increased and results in low renal calcium excretion compared to the enhanced filtered load of calcium."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Blood calcium is high but usually stable. PTH is normal or slightly high. Phosphate in the blood is often low. Magnesium may be slightly high.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Clinically, FHH is a benign, typically asymptomatic disease and usually presents with the biochemical triad: life-long, non-progressive hypercalcemia, normal or slightly increased serum PTH levels and hypocalciuria. Serum phosphate levels are often reduced, circulating levels of 25OHD are reported as normal in FHH . However, as discussed below, vitamin D status may influence the phenotype of FHH. 1,25-(OH)2D levels are normal or elevated and mild hypermagnesemia may be present."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    },
+    {
+      "text": "Bone density is usually normal in people with FHH.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although, PTH is elevated in FHH, patients generally have BMDs and Z-scores comparable to normal controls."
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    },
+    {
+      "text": "Some people may get chondrocalcinosis (calcium deposits in joint cartilage). This is occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Chondrocalcinosis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "In rare cases, the pancreas can be affected, causing pancreatitis (inflammation of the pancreas). This is very rare.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pancreatitis: Very rare (<4-1%)."
+        }
+      ],
+      "part": "Pancreas",
+      "name": "Pancreas"
+    }
+  ],
+  "checks": [
+    {
+      "text": "For people being treated with cinacalcet, the medicine should be paused for 1 to 3 weeks every 1 to 2 years.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In long-term use, periodic holidays of 1 to 3 weeks off the drug should be tried at 1- to 2-year intervals."
+        }
+      ],
+      "organ": "Blood calcium and PTH levels",
+      "test": "Drug holiday from cinacalcet",
+      "who": "People on cinacalcet",
+      "start": "After starting treatment",
+      "repeat": "Every 1 to 2 years"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition is usually found by chance when blood tests show high calcium. A 24-hour urine test is needed to check how much calcium is in the urine. A low calcium-to-creatinine clearance ratio (CCCR) helps confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It is important that 24-h urine calcium and creatinine be included in the initial workup of hypercalcemia. FHH should be considered if low or even low normal urinary calcium levels are found in what is typically an asymptomatic hypercalcemic patient."
+        },
+        {
+          "src": "S5",
+          "quote": "In general, a CCCR less than 0.01 is considered to proof FHH."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can confirm the diagnosis by looking for changes in the CASR, GNA11, or AP2S1 genes. However, about one-third of people with FHH do not have a mutation found in the CASR gene.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "It’s important to note that approximately one-third of individuals with FHH have no mutations within the CASR gene."
+        },
+        {
+          "src": "S5",
+          "quote": "The clinical presentation in FHH1 and FHH2 is usually similar. Mutation analysis of AP2S1 gene for FHH3 should be performed in FHH patients with marked hypermagnesemia, cognitive impairment and low bone mineral density."
+        },
+        {
+          "src": "S5",
+          "quote": "FHH2 (OMIM: 145981) is caused by inactivating mutations of the gene GNA11 located on chromosome 19p, encoding the Gα11 protein."
+        }
+      ]
+    },
+    {
+      "text": "In pregnancy and breastfeeding, the calcium-to-creatinine clearance ratio (CCCR) can be unreliable, so genetic testing or checking family members' blood calcium may be needed.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Physiological changes in calcium handling during pregnancy and lactation can alter CCCR, making it a less useful tool to distinguish PHPT from FHH."
+        },
+        {
+          "src": "S11",
+          "quote": "To avoid diagnostic error of women with hypercalcemia during pregnancy and lactation, calcium biochemistry of first-degree relatives and genetic testing of select patients are recommended."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Primary hyperparathyroidism (PHPT) can look very similar in blood tests. The key difference is that in PHPT, the urine calcium is usually normal or high, while in FHH it is low. However, there is overlap, and some people with PHPT can have a low CCCR.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Determinations of urinary calcium excretion greatly aid in distinguishing PHPT from FHH, but overlap still exists in certain cases."
+        },
+        {
+          "src": "S8",
+          "quote": "In PHPT, although the renal reabsorption of calcium is higher than normal due to the high PTH level, hypercalciuria still occurs. However, in FHH due to CASR inactivation, a general calcium hyposensitivity occurs which results in more tubular calcium reabsorption. So, calcium/creatinine clearance ratio (CCCR = [24 h urine calcium/ total plasma calcium] × [plasma creatinine /24 h urine creatinine]) is lower in FHH compared to PHPT."
+        },
+        {
+          "src": "S8",
+          "quote": "In 63% patients with surgically verified PHPT, CCCR was below 2% where both FHH and primary hyperparathyroidism are overlapping."
+        }
+      ],
+      "name": "Primary hyperparathyroidism (PHPT)"
+    },
+    {
+      "text": "An autoimmune condition called FHH-like syndrome can cause the same blood test pattern. It is caused by antibodies against the calcium-sensing receptor.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Patients with CASR autoantibodies mimic the hereditary FHH in biochemical phenotype and could develop FHH-like syndrome."
+        },
+        {
+          "src": "S8",
+          "quote": "Auto-immune hypocalciuric hypercalcemia is different in pathogenesis from the one caused by inactivating mutations of the CASR."
+        }
+      ],
+      "name": "FHH-like syndrome (autoimmune)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Cinacalcet is a medicine that makes the calcium sensors more sensitive. It can lower blood calcium and PTH levels. It is not approved for FHH, but it can be offered to adults with high calcium or symptoms. It has not been established as safe in children under 18.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Calcimimetic drugs, such as cinacalcet, are allosteric agonists at the CaSR. They enhance the effect of extracellular calcium at the CaSR in the parathyroid cell; in particular, they can decrease PTH secretion and serum calcium levels."
+        },
+        {
+          "src": "S4",
+          "quote": "Calcimimetics can be offered to adults with FHH and those in whom the serum calcium level is >0.25 mM (1 mg/dL) beyond the upper limit of normal or with possible symptoms of hypercalcemia."
+        },
+        {
+          "src": "S4",
+          "quote": "Their safety and efficacy in children younger than age 18 years is not established."
+        },
+        {
+          "src": "S4",
+          "quote": "They are approved by the US Food and Drug Administration in adults with secondary hyperparathyroidism who undergo dialysis (since 2004), in adults with PHPT without a good surgical option (since 2011), and in adults with PHPT resulting from parathyroid carcinoma (since 2004)."
+        },
+        {
+          "src": "S4",
+          "quote": "Principal adverse effects in treatment of PHPT include hypocalcemia (6% vs 0% in placebo), nausea (30% vs 18% in placebo), and vomiting (–)."
+        },
+        {
+          "src": "S4",
+          "quote": "Cost of the drug might be rate limiting, particularly considering the possibility for long-term use in FHH."
+        }
+      ],
+      "name": "Cinacalcet",
+      "use": "To lower blood calcium and PTH in adults with FHH who have high calcium or symptoms",
+      "watch": "Can cause low calcium, nausea, and vomiting. Not established in children under 18. Cost can be a barrier for long-term use.",
+      "standing": "In use"
+    },
+    {
+      "text": "Subtotal parathyroidectomy (removing most of the parathyroid glands) does not fix the high calcium in FHH and is not recommended. Total parathyroidectomy (removing all glands) is only considered for the most severe and rare cases, such as NSHPT with two faulty CASR genes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Subtotal parathyroidectomy in FHH is virtually always followed by persistent hypercalcemia, and this treatment is not recommended. Total parathyroidectomy in FHH leads to hypoparathyroidism and is recommended only for the most severe and rare cases, such as in most cases of NSHPT with biallelic mutation of the CASR."
+        }
+      ],
+      "name": "Parathyroidectomy",
+      "use": "Not for typical FHH. Only for the most severe neonatal form (NSHPT) with two faulty CASR genes.",
+      "watch": "Does not fix high calcium in FHH. Total removal causes low PTH.",
+      "standing": "Stopped"
+    },
+    {
+      "text": "For babies with the severe neonatal form (NSHPT), treatment aims to lower calcium and PTH levels. This can include medicines like bisphosphonates. Surgery is generally considered the definitive treatment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "In NSHPT, total parathyroidectomy is generally considered the definitive treatment. Subtotal parathyroidectomy is ineffective and therefore not recommended. Prior to surgery, serum calcium levels need to be lowered. For treatment of hypercalcemia bisphosphonates are well established and their use has been reported in neonates with NSHPT and NHPT."
+        },
+        {
+          "src": "S5",
+          "quote": "In NSHPT (due to homozygous or compound heterozygous mutations in CaSR ), therapeutic interventions must aim to lower calcium and PTH levels until a diagnosis is established and a definite (surgical) treatment can be pursued."
+        }
+      ],
+      "name": "Treatment for NSHPT (bisphosphonates, surgery)",
+      "use": "To lower very high calcium and PTH in newborns with the severe form",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "For most people with FHH, no treatment is needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Familial hypocalciuric hypercalcemia (FHH) is typically a benign condition characterized by elevated serum calcium, low urinary calcium excretion, and non-suppressed circulating levels of parathyroid hormone (PTH), usually requiring no intervention."
+        }
+      ],
+      "name": "No treatment",
+      "use": "For most people with FHH",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "FHH is passed from parent to child in a dominant way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "What is the chance my child will have this?"
+    },
+    {
+      "text": "Genetic counselling is recommended for all pregnant women with FHH or a partner with FHH.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Therefore, we agree with the recommendation of Ghaznavi et al., that it is advisable to offer genetic counseling to all pregnant women with confirmed FHH or a partner with FHH given the range of possible neonatal outcomes, including NSHPT in neonates with homozygous or compound heterozygous inactivating mutations."
+        }
+      ],
+      "q": "What should we know if I am pregnant or planning a pregnancy?"
+    }
+  ],
+  "living": [
+    {
+      "text": "A study of 50 people with FHH found that their muscle strength, balance, and quality of life were not different from people without the condition.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "In a cross-sectional study, we investigated muscle strength (handgrip, elbow flexion/extension, and knee flexion/extension), balance function, physical activity, and QoL in 50 patients with FHH and in a similar number of age- and gender-matched population-based healthy controls."
+        },
+        {
+          "src": "S12",
+          "quote": "Despite a state of chronic hypercalcemia, muscle strength, balance function, and QoL are not impaired in patients with FHH."
+        }
+      ],
+      "title": "Everyday life"
+    },
+    {
+      "text": "Pregnancy can be complicated by the fact that blood tests for calcium and urine calcium can change during pregnancy and breastfeeding. This can make it hard to tell FHH from primary hyperparathyroidism. Genetic testing or checking family members' blood calcium may be needed.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Physiological changes in calcium handling during pregnancy and lactation can alter CCCR, making it a less useful tool to distinguish PHPT from FHH."
+        },
+        {
+          "src": "S11",
+          "quote": "To avoid diagnostic error of women with hypercalcemia during pregnancy and lactation, calcium biochemistry of first-degree relatives and genetic testing of select patients are recommended."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Some people may develop joint stiffness or chondrocalcinosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The current patient experienced joint stiffness at the age of 44 years."
+        },
+        {
+          "src": "S1",
+          "quote": "Chondrocalcinosis: Occasional (29-5%)."
+        }
+      ],
+      "title": "Movement and joints"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How common is FHH?",
+      "a": {
+        "text": "One estimate says FHH is rare, with a prevalence of 1.3 per 100,000 people.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "In 2002, Hinnie et al. estimated a minimal prevalence for FHH of 1 in 78,000 (1.3 cases in 100,000)."
+          }
+        ]
+      },
+      "b": {
+        "text": "A more recent study of a large group of people in the US found a much higher prevalence of 74.1 per 100,000, suggesting FHH may be as common as primary hyperparathyroidism.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "However, in a recent report, Dershem et al., presented results from whole exome analyses in 51,289 probands of the DiscovEHR cohort in northern USA and detected a prevalence of CaSR mutations (giving rise to FHH1) of 74.1 per 100,000. The authors state that these results indicate a prevalence of FHH comparable to that of primary hyperparathyroidism (PHPT)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of FHH do I have, and what does that mean for my long-term health?",
+        "How often should I have my blood calcium and PTH checked?",
+        "Should my family members have their blood calcium tested?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "Do I need any treatment, or is monitoring enough?",
+        "If I am offered cinacalcet, what are the benefits and risks for me?",
+        "What symptoms should I watch for that might mean my calcium is too high?"
+      ]
+    },
+    {
+      "when": "About family planning",
+      "qs": [
+        "What is the chance my child will inherit this condition?",
+        "What should I tell my midwife or obstetrician if I am pregnant?",
+        "Should I have genetic counselling before we try for a baby?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully known how common FHH really is, because many people with the condition have no symptoms and are never tested.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, the prevalence of FHH is difficult to estimate since many of those affected remain asymptomatic and remain undetected."
+        }
+      ]
+    },
+    {
+      "text": "It is not known why some people with FHH do not have a mutation found in the CASR gene. There may be other genes or causes that lead to the same blood test pattern.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "It’s important to note that approximately one-third of individuals with FHH have no mutations within the CASR gene."
+        },
+        {
+          "src": "S8",
+          "quote": "Further research is needed to ascertain other causes leading to similar manifestations."
+        }
+      ]
+    },
+    {
+      "text": "It is not known whether cinacalcet is necessary for babies with the neonatal form (NHPT), or if watching and waiting is enough.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "However, in NHPT it remains unclear, whether the use of cinacalcet is necessary or whether surveillance alone is sufficient to confirm a spontaneous improvement over time."
+        }
+      ]
+    }
+  ]
+}

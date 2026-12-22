@@ -1,0 +1,475 @@
+{
+  "orpha": "180",
+  "slug": "choroideremia",
+  "name": "Choroideremia",
+  "synonyms": [
+    "CHM",
+    "Tapetochoroidal dystrophy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:180",
+      "url": "https://www.orpha.net/en/disease/detail/180",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ranjan 2021: OCT angiography for the diagnosis and management of choroidal neovascularization secondary to choroideremia",
+      "url": "https://doi.org/10.1016/j.ajoc.2021.101042",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Tallman 1996: A case study of choroideremia highlighting differential diagnosis and management with Fresnel prism therapy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8888868/",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Mitsios 2018: Choroideremia: from genetic and clinical phenotyping to gene therapy and future treatments",
+      "url": "https://doi.org/10.1177/2515841418817490",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Pennesi 2019: CHOROIDEREMIA: Retinal Degeneration With an Unmet Need",
+      "url": "https://doi.org/10.1097/iae.0000000000002553",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Sarkar 2022: Choroideremia: molecular mechanisms and therapies",
+      "url": "https://doi.org/10.1016/j.molmed.2022.02.011",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Abbouda 2021: Update on Gene Therapy Clinical Trials for Choroideremia and Potential Experimental Therapies",
+      "url": "https://doi.org/10.3390/medicina57010064",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "MacLaren 2014: Retinal gene therapy in patients with choroideremia: initial findings from a phase 1/2 clinical trial",
+      "url": "https://doi.org/10.1016/s0140-6736(13)62117-0",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Xue 2016: Correlation of Optical Coherence Tomography and Autofluorescence in the Outer Retina and Choroid of Patients With Choroideremia",
+      "url": "https://doi.org/10.1167/iovs.15-18364",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Simunovic 2016: The Spectrum of CHM Gene Mutations in Choroideremia and Their Relationship to Clinical Phenotype",
+      "url": "https://doi.org/10.1167/iovs.16-20230",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Duncan 2002: Macular pigment and lutein supplementation in choroideremia",
+      "url": "https://doi.org/10.1006/exer.2001.1126",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "MacLaren 2023: Subretinal timrepigene emparvovec in adult men with choroideremia: a randomized phase 3 trial",
+      "url": "https://doi.org/10.1038/s41591-023-02520-3",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Choroideremia is an X-linked inherited eye condition that causes the layers behind the retina to slowly break down. It usually starts with night blindness in childhood and can lead to blindness by middle age.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Choroideremia is an X-linked inherited chorioretinal dystrophy leading to blindness by late adulthood."
+      },
+      {
+        "src": "S11",
+        "quote": "CHM is characterized by night blindness in early childhood, progressing to peripheral visual field loss and eventually to complete blindness from middle age."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Choroideremia is a rare, X-linked recessive condition caused by mutations in the CHM gene. This gene makes a protein called Rab escort protein 1 (REP1), which is needed for cells to move materials inside them. When this protein is missing, the retinal pigment epithelium, choroid, and light-sensing cells in the eye slowly break down.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 100 000."
+        },
+        {
+          "src": "S4",
+          "quote": "Choroideremia is caused by mutations in the CHM gene which encodes Rab escort protein 1 (REP1), an ubiquitously expressed protein involved in intracellular trafficking and prenylation activity."
+        },
+        {
+          "src": "S4",
+          "quote": "The exact site of pathogenesis remains unclear but results in degeneration of the photoreceptors, retinal pigment epithelium and choroid."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no approved treatment that stops the disease. A phase 3 trial of a gene therapy called timrepigene emparvovec did not meet its main goal of improving central vision, but earlier smaller studies showed that some people kept their vision or gained a few lines of sight. Doctors are still working out the best way to deliver the treatment and when to give it.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There is an unmet need in choroideremia, because currently, there are no approved treatments available for patients with the disease."
+        },
+        {
+          "src": "S24",
+          "quote": "The trial did not meet its primary endpoint of best-corrected visual acuity (BCVA) improvement."
+        },
+        {
+          "src": "S24",
+          "quote": "In the primary endpoint analysis, three of 65 participants (5%) in the high-dose group, one of 34 (3%) participants in the low-dose group and zero of 62 (0%) participants in the control group had ≥15-letter Early Treatment Diabetic Retinopathy Study (ETDRS) improvement from baseline BCVA at 12 months (high dose, P = 0.245 versus control; low dose, P = 0.354 versus control)."
+        },
+        {
+          "src": "S14",
+          "quote": "Despite undergoing retinal detachment, which normally reduces vision, two patients with advanced choroideremia who had low baseline best corrected visual acuity gained 21 letters and 11 letters (more than two and four lines of vision)."
+        },
+        {
+          "src": "S14",
+          "quote": "Four other patients with near normal best corrected visual acuity at baseline recovered to within one to three letters."
+        },
+        {
+          "src": "S13",
+          "quote": "Optimizing surgical technique and pre-, peri-, and post-operative management with immunosuppressants to minimize any adverse ocular inflammatory events could lead to reduced incidence of complications."
+        },
+        {
+          "src": "S13",
+          "quote": "The ideal therapeutic window needs to be addressed to ensure that the necessary cell types are adequately transduced, minimizing viral toxicity, to prolong long-term transgenic potential."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be delayed because early signs look like other eye conditions. Doctors use special scans to confirm the diagnosis. Once diagnosed, regular check-ups help track the disease and manage any new problems, such as new blood vessels in the eye.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Its relative rarity and similarities with other retinal diseases in early years mean that diagnosis of choroideremia can often be delayed."
+        },
+        {
+          "src": "S2",
+          "quote": "Based on multimodal imaging, the diagnosis of choroideremia in both eyes with a subfoveal choroidal neovascularization in the left eye was made."
+        },
+        {
+          "src": "S2",
+          "quote": "This case highlights the role of OCTA in diagnosis of choroidal neovascularization in choroideremia as well as its successful management with anti-VEGF injections with long term follow up."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It is estimated to affect approximately 1 in 50,000 male patients."
+        }
+      ],
+      "value": "1 in 50,000 males"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "CHM is characterized by night blindness in early childhood, progressing to peripheral visual field loss and eventually to complete blindness from middle age."
+        }
+      ],
+      "value": "Night blindness in early childhood"
+    },
+    {
+      "text": "What it affects",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Choroideremia (CHM) is a monogenic X-linked chorioretinal dystrophy affecting the photoreceptors, retinal pigment epithelium (RPE), and choroid"
+        }
+      ],
+      "value": "Retina and choroid"
+    },
+    {
+      "text": "Approved treatments",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "There is an unmet need in choroideremia, because currently, there are no approved treatments available for patients with the disease."
+        }
+      ],
+      "value": "None"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Without REP1, cells cannot move materials inside them properly.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "CHM encodes the ubiquitously expressed Rab escort protein 1 (REP1), which is responsible for prenylation of Rab proteins and is essential for intracellular trafficking of vesicles."
+        }
+      ]
+    },
+    {
+      "text": "The retinal pigment epithelium breaks down first, which then causes the light-sensing cells above it to die.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "The data suggest that RPE loss is the primary cause of photoreceptor degeneration in choroideremia."
+        }
+      ]
+    },
+    {
+      "text": "Night blindness appears in early childhood, followed by a narrowing of the side vision.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "CHM is characterized by night blindness in early childhood, progressing to peripheral visual field loss and eventually to complete blindness from middle age."
+        }
+      ]
+    },
+    {
+      "text": "In later years, the condition can lead to blindness.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Choroideremia is an X-linked inherited chorioretinal dystrophy leading to blindness by late adulthood."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Early childhood: Night blindness (nyctalopia) is often the first sign.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "CHM is characterized by night blindness in early childhood, progressing to peripheral visual field loss and eventually to complete blindness from middle age."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Night blindness"
+    },
+    {
+      "text": "Childhood: Night blindness appears. The side vision (peripheral field) starts to narrow.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "CHM is characterized by night blindness in early childhood, progressing to peripheral visual field loss and eventually to complete blindness from middle age."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Night blindness and narrowing side vision"
+    },
+    {
+      "text": "Middle age: The condition can lead to complete blindness.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "CHM is characterized by night blindness in early childhood, progressing to peripheral visual field loss and eventually to complete blindness from middle age."
+        }
+      ],
+      "age": "Middle age",
+      "title": "Blindness"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition affects the retina (the light-sensing layer) and the choroid (the layer of blood vessels behind it). This causes night blindness, a narrow field of vision, and eventually loss of central sight.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Choroideremia (CHM) is a monogenic X-linked chorioretinal dystrophy affecting the photoreceptors, retinal pigment epithelium (RPE), and choroid"
+        },
+        {
+          "src": "S11",
+          "quote": "CHM is characterized by night blindness in early childhood, progressing to peripheral visual field loss and eventually to complete blindness from middle age."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Retina and choroid"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis can be delayed because early signs look like other eye conditions.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Its relative rarity and similarities with other retinal diseases in early years mean that diagnosis of choroideremia can often be delayed."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing looks for changes in the CHM gene. In one study of 79 patients, 94% had a clear change found by sequencing.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "We studied prospectively a cohort of 79 patients diagnosed within a tertiary referral service for patients with retinal dystrophies."
+        },
+        {
+          "src": "S21",
+          "quote": "A total of 74 (94%) of patients in our cohort had causative mutations by sequencing, the majority of which were anticipated to be null."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Choroideremia can be mistaken for other retinal diseases in the early years because the signs are similar.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Its relative rarity and similarities with other retinal diseases in early years mean that diagnosis of choroideremia can often be delayed."
+        }
+      ],
+      "name": "Other retinal diseases"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Fresnel prisms can help people with a narrow field of vision see things in their side vision without turning their head.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The Fresnel prisms were utilized to successfully displace the images of objects toward the patient's central seeing visual field and to eliminate the excessive head turns that were often employed to enable him to view peripheral objects."
+        }
+      ],
+      "name": "Fresnel prisms",
+      "use": "To help with a narrow field of vision",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Lutein supplements can increase the amount of macular pigment in the eye, but they have not been shown to improve vision.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Supplementation of oral lutein in a subset of patients led to an increase in serum lutein and macular pigment levels; absolute foveal sensitivity did not change."
+        }
+      ],
+      "name": "Lutein supplements",
+      "use": "To increase macular pigment",
+      "watch": "No change in central vision was seen.",
+      "standing": "In use"
+    },
+    {
+      "text": "Gene therapy for choroideremia is in trials. A phase 3 trial of timrepigene emparvovec did not meet its main goal of improving vision at 12 months, though some people gained 10 or more letters of vision.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "A randomized, masked, phase 3 clinical trial evaluated the safety and efficacy over 12 months of follow-up in adult males with choroideremia randomized to receive a high-dose (1.0 × 10 11 vector genomes (vg); n = 69) or low-dose (1.0 × 10 10 vg; n = 34) subretinal injection of the AAV2-vector-based gene therapy timrepigene emparvovec versus non-treated control (n = 66)."
+        },
+        {
+          "src": "S24",
+          "quote": "The trial did not meet its primary endpoint of best-corrected visual acuity (BCVA) improvement."
+        },
+        {
+          "src": "S24",
+          "quote": "In a key secondary endpoint, nine of 65 (14%), six of 35 (18%) and one of 62 (2%) participants in the high-dose, low-dose and control groups, respectively, experienced ≥10-letter ETDRS improvement from baseline BCVA at 12 months."
+        }
+      ],
+      "name": "Gene therapy",
+      "use": "To treat choroideremia",
+      "watch": "The phase 3 trial did not meet its main goal of improving vision at 12 months.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Choroideremia is inherited in an X-linked recessive way. This means boys and men are usually the ones who get the condition, while girls can carry the faulty gene and pass it on.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Night blindness can make it hard to see in the dark.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "CHM is characterized by night blindness in early childhood, progressing to peripheral visual field loss and eventually to complete blindness from middle age."
+        }
+      ],
+      "title": "Night vision"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does gene therapy improve vision?",
+      "a": {
+        "text": "Some smaller studies showed that a few people gained a few lines of vision after gene therapy.",
+        "evidence": [
+          {
+            "src": "S14",
+            "quote": "Despite undergoing retinal detachment, which normally reduces vision, two patients with advanced choroideremia who had low baseline best corrected visual acuity gained 21 letters and 11 letters (more than two and four lines of vision)."
+          }
+        ]
+      },
+      "b": {
+        "text": "A phase 3 trial did not meet its main goal of improving central vision. In the trial, 5% of people in the high-dose group and 3% in the low-dose group had a 15-letter improvement, compared with 0% in the control group.",
+        "evidence": [
+          {
+            "src": "S24",
+            "quote": "The trial did not meet its primary endpoint of best-corrected visual acuity (BCVA) improvement."
+          },
+          {
+            "src": "S24",
+            "quote": "In the primary endpoint analysis, three of 65 participants (5%) in the high-dose group, one of 34 (3%) participants in the low-dose group and zero of 62 (0%) participants in the control group had ≥15-letter Early Treatment Diabetic Retinopathy Study (ETDRS) improvement from baseline BCVA at 12 months (high dose, P = 0.245 versus control; low dose, P = 0.354 versus control)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the exact mutation in the CHM gene?",
+        "How will this affect my child's vision over the next few years?",
+        "What tests will you use to track the disease?"
+      ]
+    },
+    {
+      "when": "During regular check-ups",
+      "qs": [
+        "Is the disease getting faster or slower?",
+        "Are there any new problems in the eye, like fluid or new blood vessels?",
+        "What can we do at home to help with vision?"
+      ]
+    },
+    {
+      "when": "When thinking about treatment",
+      "qs": [
+        "Is my child a good candidate for a gene therapy trial?",
+        "What are the risks and benefits of the treatment?",
+        "What should we expect after the treatment?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact way the missing protein damages the eye is still being studied.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The exact site of pathogenesis remains unclear but results in degeneration of the photoreceptors, retinal pigment epithelium and choroid."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known when is the best time to give gene therapy to get the most benefit.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The ideal therapeutic window needs to be addressed to ensure that the necessary cell types are adequately transduced, minimizing viral toxicity, to prolong long-term transgenic potential."
+        }
+      ]
+    }
+  ]
+}

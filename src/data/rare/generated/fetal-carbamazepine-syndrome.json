@@ -1,0 +1,344 @@
+{
+  "orpha": "370076",
+  "slug": "fetal-carbamazepine-syndrome",
+  "name": "Fetal carbamazepine syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:370076",
+      "url": "https://www.orpha.net/en/disease/detail/370076",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Gladstone 1992: Course of pregnancy and fetal outcome following maternal exposure to carbamazepine and phenytoin: a prospective study",
+      "url": "https://doi.org/10.1016/0890-6238(92)90181-r",
+      "kind": "study"
+    },
+    "S3": {
+      "label": "Chen 2024: Physiologically based pharmacokinetic modeling to predict maternal pharmacokinetics and fetal carbamazepine exposure during pregnancy",
+      "url": "https://doi.org/10.1016/j.ejps.2024.106707",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Aksamija 2009: Fetal malformations associated with the use of methylphenobarbital and carbamazepine during pregnancy. Two case reports and review of the literature",
+      "url": "https://doi.org/10.1159/000201945",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Fetal carbamazepine syndrome is a group of birth defects seen in some babies whose mothers took carbamazepine during pregnancy. It is not inherited.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "The use of antiepileptic drugs (AEDs) during pregnancy has been associated with an increased risk of major and minor fetal malformations."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Not applicable."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Fetal carbamazepine syndrome describes the pattern of birth defects that can occur when a baby is exposed to carbamazepine in the womb. Carbamazepine is a medicine used to control seizures. The condition is not passed from parent to child; it is linked to the medicine taken during pregnancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The use of antiepileptic drugs (AEDs) during pregnancy has been associated with an increased risk of major and minor fetal malformations."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ]
+    },
+    {
+      "text": "In one small study, one of 23 babies exposed to carbamazepine was born with a lumbar myelomeningocele and other anomalies. Because the number of babies studied is small, the exact chance of these problems is not known.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Of 23 children exposed to CBZ in utero, one was born with a lumbar myelomeningocele and multiple congenital anomalies."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "Because neural tube defects, such as a hole in the spine, are a possible outcome, some centres offer diagnostic tests during the second trimester to look for them.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Motherisk now offers women treated with CBZ diagnostic tests to detect neural tube defects during the second trimester of pregnancy."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Not applicable",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "value": "Not applicable"
+    },
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ],
+      "value": "Antenatal, Infancy, Neonatal"
+    },
+    {
+      "text": "One case in a small study",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Of 23 children exposed to CBZ in utero, one was born with a lumbar myelomeningocele and multiple congenital anomalies."
+        }
+      ],
+      "value": "1 in 23"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mother takes carbamazepine during pregnancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The use of antiepileptic drugs (AEDs) during pregnancy has been associated with an increased risk of major and minor fetal malformations."
+        }
+      ]
+    },
+    {
+      "text": "The medicine reaches the baby while the baby is developing.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The aim of this study was to establish a physiologically based pharmacokinetic (PBPK) model of carbamazepine and its active metabolite carbamazepine-10,11-epoxide, and simulate maternal and fetal pharmacokinetic changes of carbamazepine and carbamazepine-10,11-epoxide in different trimesters and propose dose adjustment."
+        }
+      ]
+    },
+    {
+      "text": "In some babies, this exposure is linked to changes in how parts of the body form.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We noted major and minor congenital malformations in both infants exposed in utero to these anticonvulsant drugs."
+        }
+      ]
+    },
+    {
+      "text": "The baby is born with these features, which may be found at birth or become more obvious in early childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: the baby is exposed to the medicine while developing in the womb.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Antenatal"
+    },
+    {
+      "text": "At birth: features may be seen.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ],
+      "age": "Newborn",
+      "title": "Neonatal"
+    },
+    {
+      "text": "Features can begin in infancy.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "A hole in the lower spine, called a myelomeningocele, was reported in one baby.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Of 23 children exposed to CBZ in utero, one was born with a lumbar myelomeningocele and multiple congenital anomalies."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spine"
+    },
+    {
+      "text": "Major and minor physical differences have been noted in babies exposed to carbamazepine.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We noted major and minor congenital malformations in both infants exposed in utero to these anticonvulsant drugs."
+        }
+      ],
+      "part": "General",
+      "name": "General"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Diagnostic tests to look for neural tube defects during the second trimester of pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Motherisk now offers women treated with CBZ diagnostic tests to detect neural tube defects during the second trimester of pregnancy."
+        }
+      ],
+      "organ": "Spine",
+      "test": "Neural tube defect screening",
+      "who": "Pregnant women taking carbamazepine",
+      "start": "Second trimester",
+      "repeat": "Second trimester"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "In two case reports, babies born to mothers who took carbamazepine during pregnancy were noted to have major and minor congenital malformations.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We noted major and minor congenital malformations in both infants exposed in utero to these anticonvulsant drugs."
+        }
+      ]
+    },
+    {
+      "text": "Some features may be minor.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "We noted major and minor congenital malformations in both infants exposed in utero to these anticonvulsant drugs."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is linked to a different medicine, phenytoin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Of 21 children exposed to DPH, there was one case of severe developmental delay and four with minor features of fetal hydantoin syndromes (FHS)."
+        }
+      ],
+      "name": "Fetal hydantoin syndrome"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "This condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "If a woman takes carbamazepine, her medical team may offer tests during the second trimester to look for spinal defects. The level of the medicine in the blood can fall during pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Motherisk now offers women treated with CBZ diagnostic tests to detect neural tube defects during the second trimester of pregnancy."
+        },
+        {
+          "src": "S3",
+          "quote": "The simulated results showed that mean steady-state trough plasma concentration of carbamazepine decreased by 27, 43.1, and 52 % during the first, second, and third trimesters, respectively."
+        }
+      ],
+      "title": "Pregnancy"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Before or during pregnancy",
+      "qs": [
+        "What is the chance of birth defects if I take carbamazepine?",
+        "What tests can we do during pregnancy to look for problems?",
+        "How will my medicine dose be managed during pregnancy?"
+      ]
+    },
+    {
+      "when": "After the baby is born",
+      "qs": [
+        "What features should we look for in our baby?",
+        "What follow-up checks does our baby need?",
+        "Who should we contact if we notice a new problem?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Is there any risk to future pregnancies?",
+        "What support is available for us as a family?",
+        "Where can we find more information about this condition?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact number of people with this condition worldwide is not known.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "More experience is needed to fully understand the risks.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although much more experience is needed, as a result of this study and other similar reports, Motherisk now offers women treated with CBZ diagnostic tests to detect neural tube defects during the second trimester of pregnancy."
+        }
+      ]
+    }
+  ]
+}

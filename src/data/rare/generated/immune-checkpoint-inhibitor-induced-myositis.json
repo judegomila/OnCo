@@ -1,0 +1,463 @@
+{
+  "orpha": "714829",
+  "slug": "immune-checkpoint-inhibitor-induced-myositis",
+  "name": "Immune checkpoint inhibitor-induced myositis",
+  "synonyms": [
+    "ICI-myositis"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:714829",
+      "url": "https://www.orpha.net/en/disease/detail/714829",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Furlepa 2025: Management of TripleM Syndrome: A Systematic Review with Narrative Synthesis of Immune Checkpoint Inhibitor-Induced Myasthenia Gravis, Myositis and Myocarditis",
+      "url": "https://doi.org/10.3390/cancers17132063",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Jayan 2024: Immune Checkpoint Inhibitor-induced Myositis",
+      "url": "https://doi.org/10.1016/j.rdc.2024.02.003",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Ismail 2026: Immunopathogenesis of Immune Checkpoint Inhibitor-Induced Myositis, Myocarditis and Myasthenia Gravis Overlap Syndrome: A Mechanistic Synthesis of a Mitochondrial Autoantigen Hypothesis",
+      "url": "https://doi.org/10.7759/cureus.115848",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Gonçalves 2025: Tocilizumab in immune checkpoint inhibitor-induced myositis, myocarditis, and myasthenic syndrome: a rare case report and review of the literature",
+      "url": "https://doi.org/10.63032/rfpy6607",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Pathak 2021: Immune Checkpoint Inhibitor-Induced Myocarditis with Myositis/Myasthenia Gravis Overlap Syndrome: A Systematic Review of Cases",
+      "url": "https://doi.org/10.1002/onco.13931",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Weaver 2023: Improved outcomes with early immunosuppression in patients with immune-checkpoint inhibitor induced myasthenia gravis, myocarditis and myositis: a case series",
+      "url": "https://doi.org/10.1007/s00520-023-07987-x",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Gente 2026: [Myositis induced by immune checkpoint inhibitor therapy]",
+      "url": "https://doi.org/10.1007/s00393-026-01878-2",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Tawara 2025: Distinguishing immune checkpoint inhibitor-induced hypothyroid myopathy from myositis: a case report and review",
+      "url": "https://doi.org/10.1016/j.nmd.2025.105420",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "This is an immune-related side effect of cancer immunotherapy that causes inflammation of the skeletal muscles. It can appear alone or together with heart muscle inflammation and myasthenia gravis, a condition that weakens the muscles used for movement and breathing.",
+    "evidence": [
+      {
+        "src": "S5",
+        "quote": "Myositis induced by immune checkpoint inhibitors (ICIs) is an infrequent, potentially fatal, immune-related adverse event."
+      },
+      {
+        "src": "S5",
+        "quote": "Patients can present with clinical manifestation symptoms of myositis alone or in combination with myocarditis and/or myasthenia gravis, which significantly worsens the course and prognosis."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Immune checkpoint inhibitor-induced myositis is an infrequent but potentially fatal immune-related adverse event. It can present on its own or overlap with myocarditis (heart muscle inflammation) and myasthenia gravis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Myositis induced by immune checkpoint inhibitors (ICIs) is an infrequent, potentially fatal, immune-related adverse event."
+        },
+        {
+          "src": "S5",
+          "quote": "Patients can present with clinical manifestation symptoms of myositis alone or in combination with myocarditis and/or myasthenia gravis, which significantly worsens the course and prognosis."
+        }
+      ]
+    },
+    {
+      "text": "The condition is more common in patients receiving combination immune checkpoint inhibitor therapy compared to single-agent therapy. It typically manifests within one month of starting treatment, with a median of one dose required for onset. The incidence is estimated between 0.5% and 1% of treated patients, though this is significantly higher with combination therapies.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "It has higher incidence in patients who receive combination ICI therapy compared to monotherapy."
+        },
+        {
+          "src": "S10",
+          "quote": "Myositis-induced irAEs typically manifest within 1 month of initiating ICI therapy."
+        },
+        {
+          "src": "S10",
+          "quote": "The incidence is between 0.5% and 1%; however, it is significantly higher with ICI combination therapies."
+        },
+        {
+          "src": "S8",
+          "quote": "The median number of doses to the development of IM3OS was one."
+        }
+      ]
+    },
+    {
+      "text": "Doctors usually diagnose the condition from the signs and symptoms, high levels of muscle enzymes like creatine kinase, and changes seen on an electromyogram. A normal creatine kinase level does not rule it out. Some people may need a muscle biopsy to confirm the diagnosis. In everyone with immune checkpoint inhibitor-induced myocarditis, doctors should also look for myositis, because these two conditions often happen together.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Diagnosis can generally be made on the basis of clinical presentation, elevation of muscle enzymes, and electromyographic changes, but some patients may require a muscle biopsy."
+        },
+        {
+          "src": "S2",
+          "quote": "However, a normal CK does not exclude the presence of immunotherapy-related myositis."
+        },
+        {
+          "src": "S8",
+          "quote": "Clinicians should suspect coexisting myositis and/or myasthenia gravis in all patients with immune checkpoint inhibitor-induced myocarditis, given their propensity to occur together."
+        }
+      ]
+    },
+    {
+      "text": "The first line of therapy is high-dose corticosteroids. For severe disease, this is followed by immunosuppression, plasmapheresis, or intravenous immunoglobulin. Early intensive immunosuppressive treatment has been associated with good outcomes in some case series. For severe cases, abatacept should be considered as a salvage therapy. Early detection and close collaboration between medical specialties are crucial for prognosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The first line of therapy is high-dose corticosteroids, followed by immunosuppression, plasmapheresis, or intravenous immunoglobulin in patients with severe disease."
+        },
+        {
+          "src": "S9",
+          "quote": "In our cohort, we demonstrate good outcomes associated with early intensive immunosuppressive treatment with IVIG and IVMP."
+        },
+        {
+          "src": "S10",
+          "quote": "For severe cases, abatacept should be considered as a salvage therapy."
+        },
+        {
+          "src": "S10",
+          "quote": "Early detection and close collaboration between all medical specialty disciplines involved are crucial for the prognosis of patients."
+        }
+      ]
+    },
+    {
+      "text": "The outlook is much worse when myositis happens together with myocarditis and/or myasthenia gravis. About 20% of people with myositis alone need a ventilator, compared with 50-80% of people with the overlap syndrome.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Around 20% of cases of isolated myositis require ventilation, compared to 50-80% of cases of overlap syndrome, which is associated with a high mortality of 40%."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Incidence",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The incidence is between 0.5% and 1%; however, it is significantly higher with ICI combination therapies."
+        }
+      ],
+      "value": "0.5-1%"
+    },
+    {
+      "text": "Time to onset",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Myositis-induced irAEs typically manifest within 1 month of initiating ICI therapy."
+        }
+      ],
+      "value": "Within 1 month"
+    },
+    {
+      "text": "Most common symptom",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The most-reported symptoms were fatigue (80%) and muscle weakness (78%)."
+        }
+      ],
+      "value": "Fatigue (80%)"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Rapid progression of muscle weakness requires immediate medical attention. The condition can progress rapidly, with a median of 3 days from symptom onset to admission in some cases.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Symptom progression was rapid with a median of 3 days from onset of symptoms to admission."
+        },
+        {
+          "src": "S10",
+          "quote": "The high mortality and the potential for rapid progression necessitates prompt treatment."
+        }
+      ],
+      "sign": "Rapidly worsening muscle weakness"
+    }
+  ],
+  "how": [
+    {
+      "text": "Cancer immunotherapy (immune checkpoint inhibitors) works by activating the immune system to target tumour cells.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The advent of immunotherapy has revolutionised cancer treatment by harnessing the immune system to target tumour cells."
+        }
+      ]
+    },
+    {
+      "text": "In some patients, the activated immune system also attacks the body's own skeletal muscles, causing inflammation (myositis).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Myositis induced by immune checkpoint inhibitors (ICIs) is an infrequent, potentially fatal, immune-related adverse event."
+        }
+      ]
+    },
+    {
+      "text": "This inflammation leads to muscle weakness, fatigue, and elevated muscle enzymes.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The most-reported symptoms were fatigue (80%) and muscle weakness (78%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Diagnosis can generally be made on the basis of clinical presentation, elevation of muscle enzymes, and electromyographic changes, but some patients may require a muscle biopsy."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, the immune system also attacks the heart muscle (myocarditis) and myasthenia gravis, creating a more severe overlap syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Patients can present with clinical manifestation symptoms of myositis alone or in combination with myocarditis and/or myasthenia gravis, which significantly worsens the course and prognosis."
+        }
+      ]
+    }
+  ],
+  "ages": [],
+  "body": [
+    {
+      "text": "Inflammation causes muscle weakness and tiredness. In one review of cases, the average creatine kinase level (a marker of muscle damage) was 9,645 IU/L.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The most-reported symptoms were fatigue (80%) and muscle weakness (78%)."
+        },
+        {
+          "src": "S8",
+          "quote": "The average creatine kinase level was 9,645 IU/L."
+        }
+      ],
+      "part": "Skeletal muscles",
+      "name": "Muscle inflammation and weakness"
+    },
+    {
+      "text": "In the overlap syndrome, cardiac arrhythmias (irregular heartbeats) occurred in 67% of patients, and 18% had depressed ejection fraction (reduced heart pumping ability).",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Cardiac arrhythmias occurred in 67% of patients, and 18% had depressed ejection fraction."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart muscle inflammation"
+    },
+    {
+      "text": "When myositis overlaps with myasthenia gravis, it significantly worsens the course and prognosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Patients can present with clinical manifestation symptoms of myositis alone or in combination with myocarditis and/or myasthenia gravis, which significantly worsens the course and prognosis."
+        }
+      ],
+      "part": "Neuromuscular junction",
+      "name": "Nerve-muscle connection weakness"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is generally made based on clinical presentation, elevation of muscle enzymes (such as creatine kinase), and electromyographic changes. However, a normal creatine kinase level does not exclude the condition. Some patients may require a muscle biopsy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Diagnosis can generally be made on the basis of clinical presentation, elevation of muscle enzymes, and electromyographic changes, but some patients may require a muscle biopsy."
+        },
+        {
+          "src": "S2",
+          "quote": "However, a normal CK does not exclude the presence of immunotherapy-related myositis."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is a rare condition caused by low thyroid hormone levels that can be mistaken for immune checkpoint inhibitor-induced myositis. Key distinctions include onset time, treatment approach, and the presence of myoedema (a muscle swelling). Proper diagnosis is crucial because it may allow continuation of cancer immunotherapy.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "ICI-induced hypothyroid myopathy (ir-HM) is a rare condition that can be mistaken for ICI-induced myositis (ir-myositis)."
+        },
+        {
+          "src": "S11",
+          "quote": "Key distinctions between ir-HM and ir-myositis include onset time, treatment approach, and the presence of the myoedema."
+        },
+        {
+          "src": "S11",
+          "quote": "Proper diagnosis of ir-HM is crucial for appropriate management, potentially allowing continuation of ICI therapy."
+        }
+      ],
+      "name": "Hypothyroid myopathy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "High-dose corticosteroids are the first line of therapy. In one case series, early intensive immunosuppressive treatment with intravenous methylprednisolone and intravenous immunoglobulin was associated with good outcomes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The first line of therapy is high-dose corticosteroids, followed by immunosuppression, plasmapheresis, or intravenous immunoglobulin in patients with severe disease."
+        },
+        {
+          "src": "S9",
+          "quote": "In our cohort, we demonstrate good outcomes associated with early intensive immunosuppressive treatment with IVIG and IVMP."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "First-line treatment to reduce inflammation",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravenous immunoglobulin is used in patients with severe disease. In one case series, eight patients received intravenous immunoglobulin as part of early intensive immunosuppressive treatment.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The first line of therapy is high-dose corticosteroids, followed by immunosuppression, plasmapheresis, or intravenous immunoglobulin in patients with severe disease."
+        },
+        {
+          "src": "S9",
+          "quote": "All patients received urgent treatment with intravenous methylprednisolone (IVMP) and eight received intravenous immunoglobulin (IVIG)."
+        }
+      ],
+      "name": "Intravenous immunoglobulin",
+      "use": "Treatment for severe disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Plasmapheresis (plasma exchange) is used in patients with severe disease as an alternative or additional treatment to intravenous immunoglobulin.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The first line of therapy is high-dose corticosteroids, followed by immunosuppression, plasmapheresis, or intravenous immunoglobulin in patients with severe disease."
+        }
+      ],
+      "name": "Plasmapheresis",
+      "use": "Treatment for severe disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Abatacept should be considered as a salvage therapy for severe cases that do not respond to other treatments.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "For severe cases, abatacept should be considered as a salvage therapy."
+        }
+      ],
+      "name": "Abatacept",
+      "use": "Salvage therapy for severe cases",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In one case report, tocilizumab, an anti-interleukin 6 receptor monoclonal antibody, helped treat the myositis and myocarditis, but not the myasthenic component.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In the presented case, the use of tocilizumab, an anti-interleukin 6 (IL-6)-receptor monoclonal antibody, was effective in treating the myositis and myocarditis, but not the myasthenic component of this ICI-associated myositis."
+        }
+      ],
+      "name": "Tocilizumab",
+      "use": "Treatment for myositis and myocarditis",
+      "watch": "Not effective for myasthenic component in one case",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests are needed to confirm this diagnosis?",
+        "Could this be a different condition, such as hypothyroid myopathy?",
+        "How quickly should treatment start?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of the treatment I am receiving?",
+        "How will you monitor my heart and muscle function?",
+        "When can I expect to see improvement?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "What symptoms should I watch for that might mean the condition is returning?",
+        "How will this affect my ongoing cancer treatment?",
+        "What follow-up appointments will I need?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanism by which the immune system becomes sensitised to attack the muscles is not fully understood. The CD8+ T-cell-centric model does not fully explain the antigenic targets across the affected tissues or how the immune system gets sensitised to them.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "While the CD8+ T-cell-centric model provides the mechanism of tissue damage, it does not fully explain the antigenic target(s) across these tissues or how the immune system gets sensitised to them."
+        }
+      ]
+    },
+    {
+      "text": "We do not know if the sex difference in incidence is due to differences in striated muscle and mitochondrial biology between men and women.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "It is unclear whether this sex difference in incidence can be explained by differences in striated muscle and mitochondrial biology between men and women."
+        }
+      ]
+    },
+    {
+      "text": "There are currently no biomarkers that can reliably predict immune checkpoint inhibitor response or risk of treatment-related toxicity.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "There are currently no biomarkers that can reliably predict ICI response or risk of treatment-related toxicity."
+        }
+      ]
+    }
+  ]
+}

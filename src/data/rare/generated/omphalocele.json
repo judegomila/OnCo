@@ -1,0 +1,753 @@
+{
+  "orpha": "660",
+  "slug": "omphalocele",
+  "name": "Omphalocele",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:660",
+      "url": "https://www.orpha.net/en/disease/detail/660",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kirk 1983: Obstetric management of the fetus with omphalocele or gastroschisis: a review and report of one hundred twelve cases",
+      "url": "https://doi.org/10.1016/0002-9378(83)90791-3",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Axt 1999: Omphalocele and gastroschisis: prenatal diagnosis and peripartal management. A case analysis of the years 1989-1997 at the Department of Obstetrics and Gynecology, University of Homburg/Saar",
+      "url": "https://doi.org/10.1016/s0301-2115(99)00078-0",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Nuchtern 1995: Nonoperative initial management versus silon chimney for treatment of giant omphalocele",
+      "url": "https://doi.org/10.1016/0022-3468(95)90745-9",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Ein 2012: Delayed management of giant omphalocele using silver sulfadiazine cream: an 18-year experience",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2011.08.014",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Verla 2019: Prenatal diagnosis and management of omphalocele",
+      "url": "https://doi.org/10.1053/j.sempedsurg.2019.04.007",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Kapfer 2006: The use of human acellular dermis in the operative management of giant omphalocele",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2005.10.093",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Whitehouse 2010: Conservative management of giant omphalocele with topical povidone-iodine and its effect on thyroid function",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2010.02.091",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Khan 2019: Insights into embryology and development of omphalocele",
+      "url": "https://doi.org/10.1053/j.sempedsurg.2019.04.003",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Adams 2021: Omphalocele-What should we tell the prospective parents?",
+      "url": "https://doi.org/10.1002/pd.5886",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Ayub 2019: Cardiac anomalies associated with omphalocele",
+      "url": "https://doi.org/10.1053/j.sempedsurg.2019.04.002",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Gonzalez 2019: Ruptured omphalocele: Diagnosis and management",
+      "url": "https://doi.org/10.1053/j.sempedsurg.2019.04.009",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "van 1997: First-trimester sonography of physiological midgut herniation and early diagnosis of omphalocele",
+      "url": "https://doi.org/10.1002/(sici)1097-0223(199706)17:6<511::aid-pd102>3.0.co;2-y",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Benjamin 2014: Anomalies associated with gastroschisis and omphalocele: analysis of 2825 cases from the Texas Birth Defects Registry",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2013.11.052",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "van 2009: Minor and giant omphalocele: long-term outcomes and quality of life",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2008.11.034",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Blazer 2004: Fetal omphalocele detected early in pregnancy: associated anomalies and outcomes",
+      "url": "https://doi.org/10.1148/radiol.2321030795",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Kaiser 2000: [Omphalocele and gastroschisis. Outcome--complications--follow-up--quality of life]",
+      "url": "https://doi.org/10.1007/s001040051212",
+      "kind": "study"
+    },
+    "S26": {
+      "label": "Mesas 2020: Congenital diaphragmatic hernia and associated omphalocele: a study from the CDHSG registry",
+      "url": "https://doi.org/10.1016/j.jpedsurg.2019.10.056",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Na 2011: Immediate repair compared with delayed repair of congenital omphalocele: short-term neonatal outcomes in China",
+      "url": "https://doi.org/10.1177/147323001103900634",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Ein 1990: A 24-year follow-up of a large omphalocele: from Silon pouch to pregnancy",
+      "url": "https://doi.org/10.1016/0022-3468(90)90762-x",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Omphalocele is a birth defect where the abdominal wall does not close, leaving organs at the belly button. It is found before birth and is often linked to other problems, especially in the heart.",
+    "evidence": [
+      {
+        "src": "S12",
+        "quote": "An omphalocele is a congenital defect in the abdominal wall characterized by absent abdominal muscles, fascia, and skin. The characteristic ultrasound appearance includes a midline defect with herniation of abdominal contents into the base of the umbilical cord."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Antenatal."
+      },
+      {
+        "src": "S12",
+        "quote": "Other anatomic abnormalities are seen in approximately 50% of cases, most notably cardiac defects (19%-32%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Omphalocele is a congenital abdominal wall defect where abdominal contents herniate into the base of the umbilical cord. It is one of the most common abdominal wall defects, with a prevalence of 1-5 per 10,000 births in Europe.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "An omphalocele is a congenital defect in the abdominal wall characterized by absent abdominal muscles, fascia, and skin. The characteristic ultrasound appearance includes a midline defect with herniation of abdominal contents into the base of the umbilical cord."
+        },
+        {
+          "src": "S7",
+          "quote": "Omphalocele (exomphalos) is one of the most common abdominal wall defects."
+        },
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-5 / 10 000. Point prevalence, Europe: 1-5 / 10 000."
+        }
+      ]
+    },
+    {
+      "text": "Other body problems are common and can affect how well the baby does. About half of babies have other structural problems. Heart problems are the most common, seen in 19% to 32% of cases. About half also have a genetic condition. These include trisomy 13, trisomy 18, pentalogy of Cantrell, and Beckwith-Wiedemann syndrome. A full check is advised. This includes a detailed look at the body, a heart scan, genetic advice, and tests before birth.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Other anatomic abnormalities are seen in approximately 50% of cases, most notably cardiac defects (19%-32%). Approximately, 50% of cases are associated with genetic and multiple malformation syndromes including trisomy 13/18, pentalogy of Cantrell and Beckwith-Wiedemann syndrome. Therefore, a thorough evaluation is recommended, including detailed anatomic survey, fetal echocardiogram, genetic counseling, and prenatal diagnostic testing."
+        },
+        {
+          "src": "S13",
+          "quote": "Omphaloceles are ventral abdominal wall defects that are associated with significant other anomalies in up to 80% of cases in some descriptions. Of these abnormalities, Cardiac defects are some of the more common ones, and have the most substantial impact on outcomes and survival."
+        }
+      ]
+    },
+    {
+      "text": "The size of the hole and how serious the other problems are affect how well the baby does. Delivery should happen at a specialist hospital. A caesarean birth is kept for a large omphalocele (over 5 cm) or one that includes the baby's liver. Otherwise, the timing and type of birth should follow usual obstetric reasons.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The size of the defect and the severity of the associated anomalies determine the overall morbidity and mortality. Routine prenatal screening and diagnosis of the abdominal wall defect and concurrent anomalies is important as it allows for effective prenatal counseling and optimal perinatal management."
+        },
+        {
+          "src": "S12",
+          "quote": "Delivery should occur at a tertiary care center. Timing and mode of delivery should be based on standard obstetric indications with cesarean delivery reserved for large omphalocele (>5 cm) or those that involve the fetal liver."
+        },
+        {
+          "src": "S19",
+          "quote": "Prior to 12 weeks of gestation, the diagnosis of omphalocele can be made in cases of a large omphalocele."
+        }
+      ]
+    },
+    {
+      "text": "After birth, treatment is either to put the organs back in one step or in stages. Both can mean a long stay in hospital. For very large omphaloceles that cannot be closed at birth, options include a silon chimney with slow reduction. Another option is to leave it alone at first so the skin grows over it, then repair the remaining tummy wall weakness later.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Neonatal management involves either primary or staged reduction, both of which can be associated with a prolonged neonatal hospitalization."
+        },
+        {
+          "src": "S4",
+          "quote": "Two divergent strategies have evolved for treating these giant defects: (1) use of a silon chimney with gradual reduction of the contents of the sac, and (2) initial nonoperative management (epithelialization) of the omphalocele followed by repair of the residual ventral hernia."
+        }
+      ]
+    },
+    {
+      "text": "Long-term outcomes for survivors are generally good. Quality of life is reported as good to very good in both minor and giant omphalocele groups, comparable to the control group. Long-term follow-up reveals normal growth and development except for those with severe congenital anomalies.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "The results of the COOP/WONCA charts indicated a good to very good quality of life in both groups comparable to the control group."
+        },
+        {
+          "src": "S24",
+          "quote": "Long-term follow-up reveals normal growth and development of the children except for those with severe congenital anomalies. All the others are participating without problems in normal activities and education without reduction in their quality of life."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Europe: 1-5 / 10 000. Point prevalence, Europe: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 per 10,000 births"
+    },
+    {
+      "text": "Associated anomalies",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Other anatomic abnormalities are seen in approximately 50% of cases, most notably cardiac defects (19%-32%)."
+        }
+      ],
+      "value": "About 50% have other abnormalities"
+    },
+    {
+      "text": "When it is found",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal."
+        }
+      ],
+      "value": "Before birth"
+    },
+    {
+      "text": "Long-term quality of life",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "The results of the COOP/WONCA charts indicated a good to very good quality of life in both groups comparable to the control group."
+        }
+      ],
+      "value": "Good to very good"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Ruptured omphalocele requires prompt diagnosis and management to prevent associated morbidity. Resuscitation should focus on maintaining hydration and normothermia, and broad spectrum antibiotics should be initiated.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Ruptured omphaloceles require prompt diagnosis and management to prevent associated morbidity and mortality and represent a challenging surgical condition. This review serves to define the etiology, diagnosis, initial resuscitation, and surgical therapy employed in the treatment of ruptured omphalocele. Resuscitation should focus on maintaining hydration and normothermia. Broad spectrum antibiotics should be initiated."
+        }
+      ],
+      "sign": "The sac covering the belly button breaks open"
+    }
+  ],
+  "how": [
+    {
+      "text": "Omphalocele is a birth defect in the belly wall. It means the muscles, tissue, and skin are missing.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "An omphalocele is a congenital defect in the abdominal wall characterized by absent abdominal muscles, fascia, and skin."
+        }
+      ]
+    },
+    {
+      "text": "Abdominal organs move out through the gap into the base of the umbilical cord.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The characteristic ultrasound appearance includes a midline defect with herniation of abdominal contents into the base of the umbilical cord."
+        }
+      ]
+    },
+    {
+      "text": "The defect can be detected by ultrasound during pregnancy, sometimes as early as the first trimester.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Prior to 12 weeks of gestation, the diagnosis of omphalocele can be made in cases of a large omphalocele."
+        }
+      ]
+    },
+    {
+      "text": "The size of the gap and how serious other problems are decide the overall risk of illness and death.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The size of the defect and the severity of the associated anomalies determine the overall morbidity and mortality."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: The defect is present from early development and can be seen on ultrasound, sometimes before 12 weeks.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal."
+        },
+        {
+          "src": "S19",
+          "quote": "Prior to 12 weeks of gestation, the diagnosis of omphalocele can be made in cases of a large omphalocele."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Prenatal"
+    },
+    {
+      "text": "At birth: The baby is born with the abdominal wall defect. Neonatal management involves either primary or staged reduction.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Neonatal management involves either primary or staged reduction, both of which can be associated with a prolonged neonatal hospitalization."
+        }
+      ],
+      "age": "At birth",
+      "title": "Newborn"
+    },
+    {
+      "text": "Infancy: Babies may have feeding difficulties, and those with giant omphalocele may need further operations to repair the remaining abdominal wall defect.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Frequent (79-30%)."
+        },
+        {
+          "src": "S5",
+          "quote": "Of the 14 survivors, 12 had ventral hernias repaired (18 operations with 2 recurrences), and 2 remain with their original ventral hernia."
+        }
+      ],
+      "age": "Infancy",
+      "title": "First year"
+    },
+    {
+      "text": "Childhood and beyond: Long-term follow-up shows normal growth and development in children without severe congenital anomalies, and a good to very good quality of life comparable to the control group.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Long-term follow-up reveals normal growth and development of the children except for those with severe congenital anomalies. All the others are participating without problems in normal activities and education without reduction in their quality of life."
+        },
+        {
+          "src": "S21",
+          "quote": "The results of the COOP/WONCA charts indicated a good to very good quality of life in both groups comparable to the control group."
+        }
+      ],
+      "age": "Childhood and beyond",
+      "title": "Long-term"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main feature is a gap in the abdominal wall, with organs herniating into the base of the umbilical cord. After treatment, some children may have a remaining ventral hernia that needs further repair.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "An omphalocele is a congenital defect in the abdominal wall characterized by absent abdominal muscles, fascia, and skin. The characteristic ultrasound appearance includes a midline defect with herniation of abdominal contents into the base of the umbilical cord."
+        },
+        {
+          "src": "S5",
+          "quote": "Of the 14 survivors, 12 had ventral hernias repaired (18 operations with 2 recurrences), and 2 remain with their original ventral hernia."
+        }
+      ],
+      "part": "Abdomen",
+      "name": "Abdominal wall"
+    },
+    {
+      "text": "Cardiac defects are among the most common associated abnormalities, seen in 19%-32% of cases, and have the most substantial impact on outcomes and survival.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Other anatomic abnormalities are seen in approximately 50% of cases, most notably cardiac defects (19%-32%)."
+        },
+        {
+          "src": "S13",
+          "quote": "Of these abnormalities, Cardiac defects are some of the more common ones, and have the most substantial impact on outcomes and survival."
+        }
+      ],
+      "part": "Heart",
+      "name": "Cardiac"
+    },
+    {
+      "text": "Pulmonary hypoplasia (underdeveloped lungs) is a frequent problem, especially with giant omphalocele.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pulmonary hypoplasia: Frequent (79-30%)."
+        },
+        {
+          "src": "S5",
+          "quote": "The most common was pulmonary hypoplasia (70%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Respiratory"
+    },
+    {
+      "text": "Feeding difficulties are frequent in infancy. Gastroesophageal reflux is an occasional finding.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Feeding difficulties in infancy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gastroesophageal reflux: Occasional (29-5%)."
+        }
+      ],
+      "part": "Digestive system",
+      "name": "Gastrointestinal"
+    }
+  ],
+  "checks": [
+    {
+      "text": "If a baby has a hole in the tummy wall, a test of the baby's chromosomes should be offered. This checks for chromosome problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fetal karyotyping should be offered in case of a fetal abdominal wall defect."
+        }
+      ],
+      "organ": "Genetic testing",
+      "test": "Fetal karyotyping",
+      "who": "Fetus",
+      "start": "During pregnancy",
+      "repeat": "Once"
+    },
+    {
+      "text": "A full check is advised. This includes a detailed look at the body, a heart scan, genetic advice, and tests before birth.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Therefore, a thorough evaluation is recommended, including detailed anatomic survey, fetal echocardiogram, genetic counseling, and prenatal diagnostic testing."
+        }
+      ],
+      "organ": "Multiple systems",
+      "test": "Detailed anatomic survey, fetal echocardiogram, genetic counseling, prenatal diagnostic testing",
+      "who": "Fetus",
+      "start": "During pregnancy",
+      "repeat": "As recommended by the team"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The typical ultrasound picture is a hole in the middle of the tummy wall. The inside organs push out into the base of the umbilical cord.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The characteristic ultrasound appearance includes a midline defect with herniation of abdominal contents into the base of the umbilical cord."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, the diagnosis can be made as early as the first trimester, before 12 weeks of gestation, especially for large omphaloceles.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Prior to 12 weeks of gestation, the diagnosis of omphalocele can be made in cases of a large omphalocele."
+        }
+      ]
+    },
+    {
+      "text": "An omphalocele detected early in pregnancy may disappear later, and no defect is seen at delivery. There were no false-negative diagnoses of omphalocele in one study.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "In eight of these fetuses, the omphalocele disappeared at 20-24 weeks gestation and no defect was seen at delivery."
+        },
+        {
+          "src": "S22",
+          "quote": "There were no false-negative diagnoses of omphalocele."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Gastroschisis is another abdominal wall defect often discussed together with omphalocele, but they are distinct entities. Gastroschisis has a lower rate of associated anomalies (32%) compared to omphalocele (80%).",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "While often discussed together abdominal wall defects consist mainly of two distinct entities namely gastroschisis and omphalocele."
+        },
+        {
+          "src": "S20",
+          "quote": "Of 1831 cases with gastroschisis, 594 (32%) had associated anomalies compared to 654 (80%) of 814 omphalocele cases."
+        }
+      ],
+      "name": "Gastroschisis"
+    },
+    {
+      "text": "Congenital diaphragmatic hernia can be associated with omphalocele. This combination is rare but more severe, with higher morbidity rates.",
+      "evidence": [
+        {
+          "src": "S26",
+          "quote": "CDH associated with Omphalocele is a rare but more severe condition with higher mortality and morbidity rates."
+        }
+      ],
+      "name": "Congenital diaphragmatic hernia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Primary closure is surgery to close the abdominal wall defect at or shortly after birth. It is possible for small to medium-sized defects.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Whereas small- to medium-sized defects can be repaired primarily, larger omphaloceles cannot be closed at birth because the liver and small bowel have lost the right of domain to the abdomen."
+        }
+      ],
+      "name": "Primary closure",
+      "use": "To close the abdominal wall defect",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Nonoperative management involves allowing the sac to dry and form skin (epithelialization) without surgery, followed by repair of the remaining ventral hernia at a later date.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "initial nonoperative management (epithelialization) of the omphalocele followed by repair of the residual ventral hernia"
+        }
+      ],
+      "name": "Nonoperative management (epithelialization)",
+      "use": "For giant omphaloceles",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Povidone-iodine is a topical agent used to promote drying and skin formation of the sac. In a study, five patients remained with normal thyroid function and achieved fascial closure without a prosthetic implant.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Topical povidone-iodine promotes escharification and epithelialization of the omphalocele sac."
+        },
+        {
+          "src": "S9",
+          "quote": "Five patients remained euthyroid and ultimately achieved fascial closure without the need for a prosthetic implant."
+        }
+      ],
+      "name": "Povidone-iodine",
+      "use": "Topical treatment for giant omphalocele",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Human acellular dermis (AlloDerm) is a material used as a primary abdominal wall substitute to close the defect. In a study, no fascial dehiscence or infection was encountered.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Human acellular dermis (AlloDerm), as a primary abdominal fascial substitute, may prevent these complications."
+        },
+        {
+          "src": "S8",
+          "quote": "No fascial dehiscence or infection was encountered."
+        }
+      ],
+      "name": "Human acellular dermis (AlloDerm)",
+      "use": "To close the abdominal wall in giant omphalocele",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Immediate repair is surgery performed shortly after birth. In a small study of 16 neonates, immediate repair showed a significantly lower incidence of infection, shorter surgical duration, shorter hospital stay, and less time on total parenteral nutrition compared with delayed repair.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "This prospective study evaluated the short-term outcomes of 16 neonates undergoing single congenital omphalocele repair."
+        },
+        {
+          "src": "S27",
+          "quote": "Compared with the control group, the IR group showed a significantly lower incidence of infection, shorter surgical duration, shorter NICU stay, less time on total parenteral nutrition, less time to total enteral nutrition and shorter length of hospital stay."
+        }
+      ],
+      "name": "Immediate repair",
+      "use": "To close the abdominal wall defect shortly after birth",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Staged reduction uses a silon chimney to gradually move the organs back into the abdomen over time. It is used for giant omphaloceles that cannot be closed at birth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Whereas small- to medium-sized defects can be repaired primarily, larger omphaloceles cannot be closed at birth because the liver and small bowel have lost the right of domain to the abdomen."
+        },
+        {
+          "src": "S4",
+          "quote": "Two divergent strategies have evolved for treating these giant defects: (1) use of a silon chimney with gradual reduction of the contents of the sac, and (2) initial nonoperative management (epithelialization) of the omphalocele followed by repair of the residual ventral hernia."
+        }
+      ],
+      "name": "Staged reduction",
+      "use": "For giant omphaloceles that cannot be closed at birth",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The inheritance of omphalocele is not applicable according to Orphanet. However, about 50% of cases are associated with genetic syndromes such as trisomy 13/18, pentalogy of Cantrell, and Beckwith-Wiedemann syndrome.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S12",
+          "quote": "Approximately, 50% of cases are associated with genetic and multiple malformation syndromes including trisomy 13/18, pentalogy of Cantrell and Beckwith-Wiedemann syndrome."
+        }
+      ],
+      "q": "How is omphalocele inherited?"
+    },
+    {
+      "text": "If a baby has a hole in the tummy wall, a test of the baby's chromosomes should be offered. This checks for chromosome problems. In one study, 27% of babies with omphalocele had an abnormal chromosome result.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Fetal karyotyping should be offered in case of a fetal abdominal wall defect."
+        },
+        {
+          "src": "S3",
+          "quote": "Seven of 26 fetuses (27%) with omphalocele had an abnormal karyotype."
+        }
+      ],
+      "q": "What genetic tests are recommended?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Long-term follow-up shows that children with omphalocele who do not have severe congenital anomalies take part in normal activities and education without problems, without reduction in their quality of life.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Long-term follow-up reveals normal growth and development of the children except for those with severe congenital anomalies. All the others are participating without problems in normal activities and education without reduction in their quality of life."
+        }
+      ],
+      "title": "School and activities"
+    },
+    {
+      "text": "Cosmetic problems are experienced significantly more in giant omphalocele compared to minor omphalocele.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Cosmetic problems were experienced significantly more in giant OC."
+        }
+      ],
+      "title": "Cosmetic concerns"
+    },
+    {
+      "text": "One report describes a woman with a large omphalocele who became pregnant and had a healthy baby. It also shows the possible problems from several operations to close a large birth defect in the belly wall.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "This is the first reported case of a large omphalocele patient conceiving and delivering a normal fetus. It also demonstrates the potential problems related to multiple surgical procedures to close a large congenital abdominal wall defect."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Quality of life is reported as good to very good in both minor and giant omphalocele groups, comparable to the control group.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "The results of the COOP/WONCA charts indicated a good to very good quality of life in both groups comparable to the control group."
+        }
+      ],
+      "title": "Quality of life"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Should cesarean section be used for delivery?",
+      "a": {
+        "text": "Some doctors who care for pregnant women suggest a planned caesarean birth. They do this to protect the hole in the baby's tummy wall. It may also lower the chance of a difficult birth.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "The prenatal diagnosis of an abdominal wall defect in the fetus has led some obstetricians to recommend delivery by cesarean section in order to avoid trauma to the defect and reduce the risk of dystocia."
+          }
+        ]
+      },
+      "b": {
+        "text": "A review of 112 infants with abdominal wall defects found that vaginal delivery did not appear to adversely affect outcome, and elective cesarean section does not seem to be justified.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "A review was made of the obstetric management of 112 infants with abdominal wall defects who were admitted to a neonatal surgical unit."
+          },
+          {
+            "src": "S2",
+            "quote": "Decisions about obstetric management were made in the absence of the knowledge of the anomaly, and vaginal delivery did not appear to adversely affect outcome. It remains to be seen whether more accurate prenatal diagnosis will identify subgroups of infants who would benefit by cesarean section. Until that time, elective cesarean section does not seem to be justified."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "During pregnancy",
+      "qs": [
+        "What is the size of the omphalocele, and does it involve the liver?",
+        "What other abnormalities have been found, and what tests are needed to check for them?",
+        "What is the plan for delivery, and where should we deliver?"
+      ]
+    },
+    {
+      "when": "After birth",
+      "qs": [
+        "What is the plan for closing the abdominal wall, and how many operations might be needed?",
+        "What are the signs of infection or other complications we should watch for?",
+        "How will feeding be managed, and what can we expect in the hospital?"
+      ]
+    },
+    {
+      "when": "Long-term",
+      "qs": [
+        "What follow-up appointments are needed, and how often?",
+        "What are the chances of needing more operations in the future?",
+        "How can we support our child's development and quality of life?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is no clear agreement on the exact early development steps that lead to an omphalocele.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "There is no clear consensus explaining the precise embryological mechanisms leading to the development of an omphalocele."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether better prenatal diagnosis will find groups of babies who would benefit from a caesarean birth.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It remains to be seen whether more accurate prenatal diagnosis will identify subgroups of infants who would benefit by cesarean section."
+        }
+      ]
+    },
+    {
+      "text": "Further study is required to determine long-term benefits of using human acellular dermis (AlloDerm) in the treatment of giant omphalocele.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Further study is required to determine long-term benefits."
+        }
+      ]
+    }
+  ]
+}

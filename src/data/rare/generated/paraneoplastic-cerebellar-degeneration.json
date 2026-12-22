@@ -1,0 +1,482 @@
+{
+  "orpha": "623626",
+  "slug": "paraneoplastic-cerebellar-degeneration",
+  "name": "Paraneoplastic cerebellar degeneration",
+  "synonyms": [
+    "PCD",
+    "Paraneoplastic cerebellar ataxia",
+    "Rapidely progressive cerebellar syndrome",
+    "Subacute cerebellar degeneration"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:623626",
+      "url": "https://www.orpha.net/en/disease/detail/623626",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Venkatraman 2016: Paraneoplastic cerebellar degeneration with anti-Yo antibodies - a review",
+      "url": "https://doi.org/10.1002/acn3.328",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Yshii 2020: Immunological Bases of Paraneoplastic Cerebellar Degeneration and Therapeutic Implications",
+      "url": "https://doi.org/10.3389/fimmu.2020.00991",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Loehrer 2021: Update on Paraneoplastic Cerebellar Degeneration",
+      "url": "https://doi.org/10.3390/brainsci11111414",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Le 2018: Anti-Yo antibody-mediated paraneoplastic cerebellar degeneration associated with cognitive affective syndrome in a patient with breast cancer: a case report and literature review",
+      "url": "https://doi.org/10.3747/co.25.4106",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Vogrig 2019: Stroke-Like Presentation of Paraneoplastic Cerebellar Degeneration: a Single-Center Experience and Review of the Literature",
+      "url": "https://doi.org/10.1007/s12311-019-01075-9",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Gungor 2017: Hodgkin's lymphoma associated with paraneoplastic cerebellar degeneration in children: a case report and review of the literature",
+      "url": "https://doi.org/10.1007/s00381-016-3284-y",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Kato 2017: Rehabilitation for a patient with anti-Yo antibody-positive paraneoplastic cerebellar degeneration caused by breast cancer: A case report and literature review",
+      "url": "https://doi.org/10.1097/md.0000000000008468",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Hu 2020: Plasma exchange for treating anti-Yo-associated paraneoplastic cerebellar degeneration: Case report and literature review",
+      "url": "https://doi.org/10.1097/md.0000000000021760",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Bernal 2003: Anti-Tr antibodies as markers of paraneoplastic cerebellar degeneration and Hodgkin's disease",
+      "url": "https://doi.org/10.1212/01.wnl.0000041495.87539.98",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Paraneoplastic cerebellar degeneration is a rare immune condition where the body's defence system attacks the cerebellum, the part of the brain that controls balance and coordination. It usually develops quickly and is often linked to a cancer, strongly associated with breast and gynecological malignancies.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Paraneoplastic cerebellar degeneration (PCD) is a rare immune-mediated disease that develops mostly in the setting of neoplasia"
+      },
+      {
+        "src": "S4",
+        "quote": "PCD represents the second most common presentation of the recently established class of immune mediated cerebellar ataxias (IMCAs). Although rare in general, PCD is one of the most frequent paraneoplastic presentations and characterized clinically by a rapidly progressive cerebellar syndrome."
+      },
+      {
+        "src": "S5",
+        "quote": "Paraneoplastic cerebellar degeneration (pcd) is associated with fewer than 1% of cancers and is strongly associated with breast and gynecologic malignancies."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Paraneoplastic cerebellar degeneration is a rare immune-mediated condition where the body's immune system mistakenly attacks the Purkinje cells in the cerebellum. This usually happens because a cancer cell is producing a protein that looks like a brain protein, triggering an immune response that damages the brain tissue.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In PCD, the deleterious adaptive immune response targets self-antigens aberrantly expressed by tumor cells, mostly gynecological cancers, and physiologically expressed by the Purkinje neurons of the cerebellum."
+        },
+        {
+          "src": "S2",
+          "quote": "The underlying mechanism is believed to be an immunological reaction to cerebellar degeneration-related protein 2 (CDR2), a protein usually found in the cerebellum that is ectopically produced by tumor cells."
+        }
+      ]
+    },
+    {
+      "text": "The condition typically presents as a rapidly progressive loss of balance and coordination, often reaching a plateau within six months. The anti-Yo antibody variant is most common in women with breast or pelvic cancers, and the anti-Tr variant is strongly linked to Hodgkin lymphoma.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The typical presentation involves the subacute development of pancerebellar deficits with a clinical plateau within 6 months. The vast majority of cases have been reported in women with pelvic or breast tumors."
+        },
+        {
+          "src": "S12",
+          "quote": "This study confirms the strong association between anti-Tr antibodies and PCD associated with HD."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on identifying specific antibodies in the blood or spinal fluid. Because symptoms can appear years before a cancer is found, the co-occurrence of specific symptoms and antibodies should lead to continuous surveillance for a hidden malignancy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Highly specific anti-neuronal antibodies in the serum and cerebrospinal fluid represent key diagnostic biomarkers of PCD."
+        },
+        {
+          "src": "S4",
+          "quote": "As clinical symptoms can precede tumor diagnosis by years, co-occurrence of specific symptoms and antibodies should prompt continuous surveillance of the patient."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on removing or treating the underlying cancer, which is the best opportunity to modulate the course of the disease. While immune therapies like steroids or plasma exchange are used, they often have limited success.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Recognition of the clinical syndrome and prompt identification of a specific antibody are essential for early detection of an underlying malignancy and initiation of an appropriate treatment, which represents the best opportunity to modulate the course of the disease."
+        },
+        {
+          "src": "S2",
+          "quote": "Immunotherapies, such as steroids, intravenous immune globulins, and plasma exchange, have been extensively used in managing this condition, with limited success."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-9 / 1 000 000. Annual incidence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per million"
+    },
+    {
+      "text": "The most common antibody found",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The ataxic syndrome associated with Anti-Yo antibody, or Purkinje cell cytoplasmic antibody type 1 (PCA1), is the most common variant of paraneoplastic cerebellar degeneration (PCD)."
+        }
+      ],
+      "value": "Anti-Yo"
+    },
+    {
+      "text": "How quickly it usually develops",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The typical presentation involves the subacute development of pancerebellar deficits with a clinical plateau within 6 months."
+        }
+      ],
+      "value": "Within 6 months"
+    },
+    {
+      "text": "The most common cancers linked to it",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Paraneoplastic cerebellar degeneration (pcd) is associated with fewer than 1% of cancers and is strongly associated with breast and gynecologic malignancies."
+        }
+      ],
+      "value": "Breast and gynecologic"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A cancer cell starts producing a protein that is normally only found in the brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The underlying mechanism is believed to be an immunological reaction to cerebellar degeneration-related protein 2 (CDR2), a protein usually found in the cerebellum that is ectopically produced by tumor cells."
+        }
+      ]
+    },
+    {
+      "text": "The body's immune system sees this protein and creates antibodies to fight it.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In PCD, the deleterious adaptive immune response targets self-antigens aberrantly expressed by tumor cells, mostly gynecological cancers, and physiologically expressed by the Purkinje neurons of the cerebellum."
+        }
+      ]
+    },
+    {
+      "text": "These antibodies and immune cells attack the Purkinje cells in the cerebellum.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In PCD, the deleterious adaptive immune response targets self-antigens aberrantly expressed by tumor cells, mostly gynecological cancers, and physiologically expressed by the Purkinje neurons of the cerebellum."
+        }
+      ]
+    },
+    {
+      "text": "The damage to these cells causes a rapid loss of balance and coordination.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "PCD represents the second most common presentation of the recently established class of immune mediated cerebellar ataxias (IMCAs). Although rare in general, PCD is one of the most frequent paraneoplastic presentations and characterized clinically by a rapidly progressive cerebellar syndrome."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "It can happen at any age, from childhood to older adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        }
+      ],
+      "age": "All ages",
+      "title": "Any age"
+    },
+    {
+      "text": "In children, it can be linked to Hodgkin lymphoma.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Paraneoplastic cerebellar degeneration (PCD) can occur severely and appear as subacute cerebellar syndrome. PCD may be associated with small cell lung cancer, adenocarcinoma, breast cancer, ovarian carcinoma, and Hodgkin's lymphoma."
+        }
+      ],
+      "age": "Children",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The cerebellum is the main part of the brain affected, as the immune response targets the Purkinje neurons found there.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In PCD, the deleterious adaptive immune response targets self-antigens aberrantly expressed by tumor cells, mostly gynecological cancers, and physiologically expressed by the Purkinje neurons of the cerebellum."
+        }
+      ],
+      "part": "Cerebellum",
+      "name": "Cerebellum"
+    },
+    {
+      "text": "The eyes may be affected, causing double vision or rapid eye movements.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Nystagmus: Occasional (29-5%). Diplopia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The throat and mouth can be affected, making it hard to swallow or speak clearly.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dysarthria: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysphagia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Throat and mouth",
+      "name": "Throat and mouth"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors look for specific anti-neuronal antibodies in the blood or spinal fluid.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Highly specific anti-neuronal antibodies in the serum and cerebrospinal fluid represent key diagnostic biomarkers of PCD."
+        }
+      ]
+    },
+    {
+      "text": "A scan of the brain is often normal at first, so a normal scan does not rule out the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Magnetic resonance imaging of the brain is often normal in the early stages, with cerebellar atrophy seen later."
+        }
+      ]
+    },
+    {
+      "text": "Because symptoms can appear years before a cancer is found, a positive antibody test should lead to a thorough search for a hidden malignancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "As clinical symptoms can precede tumor diagnosis by years, co-occurrence of specific symptoms and antibodies should prompt continuous surveillance of the patient."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for a stroke, especially if the symptoms start very suddenly.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "PCD must be considered in the differential diagnosis of acute-onset ataxia and/or vertigo."
+        }
+      ],
+      "name": "Stroke"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Removing or treating the cancer is the best opportunity to modulate the course of the disease, and it has been more effective than immunotherapy in improving the neurological syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Recognition of the clinical syndrome and prompt identification of a specific antibody are essential for early detection of an underlying malignancy and initiation of an appropriate treatment, which represents the best opportunity to modulate the course of the disease."
+        },
+        {
+          "src": "S7",
+          "quote": "Cancer treatment was more effective than immunotherapy in improving the neurological syndrome."
+        }
+      ],
+      "name": "Cancer treatment",
+      "use": "To modulate the course of the disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Steroids are sometimes used to calm the immune system, but they often have limited success.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Immunotherapies, such as steroids, intravenous immune globulins, and plasma exchange, have been extensively used in managing this condition, with limited success."
+        }
+      ],
+      "name": "Steroids",
+      "use": "To calm the immune system",
+      "watch": "Limited success in many cases.",
+      "standing": "In use"
+    },
+    {
+      "text": "Plasma exchange is an immunotherapy that has been used with limited success, and more studies are needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Immunotherapies, such as steroids, intravenous immune globulins, and plasma exchange, have been extensively used in managing this condition, with limited success."
+        },
+        {
+          "src": "S10",
+          "quote": "Treatment with plasma exchange for anti-Yo-associated male PCD patients without a concomitant tumor are recommend and need more studies."
+        }
+      ],
+      "name": "Plasma exchange",
+      "use": "As an immunotherapy",
+      "watch": "More studies are needed.",
+      "standing": "In use"
+    },
+    {
+      "text": "Intravenous immunoglobulin (IVIG) is an immunotherapy that has been used in some cases, with limited success.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Immunotherapies, such as steroids, intravenous immune globulins, and plasma exchange, have been extensively used in managing this condition, with limited success."
+        },
+        {
+          "src": "S8",
+          "quote": "Truncal ataxia, gait disturbance, and tremors decreased. Consequently, we thought that plasmapheresis with the immunoadsorption method and IVIG therapy might be a treatment option for cerebellar ataxia caused by a mechanism of immune ancestry."
+        }
+      ],
+      "name": "Intravenous immunoglobulin (IVIG)",
+      "use": "As an immunotherapy",
+      "watch": "Limited success.",
+      "standing": "In use"
+    },
+    {
+      "text": "Rehabilitation can help improve physical function and activities of daily living after treatment.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Given the results of this case and the relevant literature, it appears that rehabilitation improves physical function and ADL after oncotherapy."
+        }
+      ],
+      "name": "Rehabilitation",
+      "use": "To improve physical function and activities of daily living",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Rehabilitation can help improve physical function and activities of daily living after oncotherapy.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Given the results of this case and the relevant literature, it appears that rehabilitation improves physical function and ADL after oncotherapy."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "The condition can occasionally affect thinking.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cognitive impairment: Occasional (29-5%)."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What type of cancer are we looking for?",
+        "What tests do we need to check for antibodies?",
+        "How quickly should we start treatment?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of the cancer treatment?",
+        "How will we know if the treatment is working?",
+        "What kind of rehabilitation should we start?"
+      ]
+    },
+    {
+      "when": "After treatment",
+      "qs": [
+        "How often do we need to check for the cancer coming back?",
+        "What should we do if the balance problems get worse?",
+        "How can we get support for daily life?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood why the immune system starts attacking the brain in the first place.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "However, the precise mechanisms responsible for disruption of self-tolerance to neuronal self-antigens in the cancer setting and the pathways involved in pathogenesis within the cerebellum remain to be fully deciphered."
+        }
+      ]
+    },
+    {
+      "text": "This condition is rare. That means it has not been possible to run large randomised trials.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The low prevalence of this condition has not allowed for large-scale randomized controlled trials."
+        }
+      ]
+    }
+  ]
+}

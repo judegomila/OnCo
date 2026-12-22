@@ -1,0 +1,517 @@
+{
+  "orpha": "2908",
+  "slug": "kindler-epidermolysis-bullosa",
+  "name": "Kindler epidermolysis bullosa",
+  "synonyms": [
+    "Congenital bullous poikiloderma",
+    "Kindler syndrome",
+    "Poikiloderma of Kindler"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2908",
+      "url": "https://www.orpha.net/en/disease/detail/2908",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Torres-Iberico 2020: Kindler Syndrome: A Multidisciplinary Management Approach",
+      "url": "https://doi.org/10.1016/j.ad.2019.04.013",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Klausegger 2025: A Novel Homozygous 9385 bp Deletion in the <i>FERMT1</i> (<i>KIND1</i>) Gene in a Malaysian Family with <i>Kindler Epidermolysis bullosa</i> and a Review of Large Deletions",
+      "url": "https://doi.org/10.3390/ijms26094237",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Has 2011: Kindler syndrome: extension of FERMT1 mutational spectrum and natural history",
+      "url": "https://doi.org/10.1002/humu.21576",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "Hayashi 2007: Pregnancy and delivery with Kindler syndrome",
+      "url": "https://doi.org/10.1159/000099328",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Khatoon 2025: Photobiomodulation Therapy in Improving Quality of Life in Kindler Syndrome: A Case Study",
+      "url": "https://doi.org/10.34172/jlms.2025.02",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Kindler epidermolysis bullosa is a rare inherited skin condition. It causes fragile skin that blisters easily, along with changes in skin colour and texture, and sensitivity to sunlight.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Kindler syndrome is a very rare form of bullous epidermolysis. It is a hereditary condition caused by a mutation in the FERMT1 gene that encodes the protein kindlin-1. It is clinically characterized by trauma-induced blistering, diffuse skin atrophy, poikiloderma, pseudosyndactyly, and photosensitivity."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Kindler epidermolysis bullosa is a rare autosomal recessive skin condition caused by changes in the FERMT1 gene. This gene makes a protein called kindlin-1, which helps link the skin's internal support structure to the layer beneath it. The condition is characterized by blistering, changes in skin colour and texture, skin thinning, and sensitivity to sunlight.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Kindler Epidermolysis bullosa (KEB; OMIM 173650) is a rare autosomal recessive genodermatosis characterized by bullous poikiloderma and photosensitivity. Additional presentations include blistering, poor wound healing, skin atrophy, and increased risk of skin cancer."
+        },
+        {
+          "src": "S4",
+          "quote": "It is caused by pathogenic loss-of-function variants in the FERMT1 gene encoding a focal adhesion protein, which is predominantly expressed in skin basal keratinocytes, periodontal tissues, and colon. Kindlin-1 plays a critical role in linking the actin cytoskeleton with the underlying extracellular matrix anchorage network."
+        }
+      ]
+    },
+    {
+      "text": "Clinical presentation typically begins at birth or in early infancy with blistering on the hands and feet. Photosensitivity is often severe during childhood but usually improves after adolescence. Other features include thickening of the palms and soles, fingers that appear fused, and fragile gums. The condition can also affect the mouth, oesophagus, and gut.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinically, it presents with acral blistering that manifests at birth or in early infancy. In addition, patients suffer from photosensitivity, which is severe during childhood and usually improves after adolescence. Further clinical symptoms include progressive poikiloderma, cutaneous atrophy, palmoplantar hyperkeratosis, and pseudosyndactyly."
+        },
+        {
+          "src": "S4",
+          "quote": "Moreover, gingival fragility and oesophageal and gastrointestinal involvement is observed."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be challenging, particularly when large deletions in the FERMT1 gene are present, as standard sequencing methods may miss these variants. The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Most FERMT1 variants comprising nonsense, splice site, small indel, and missense variants can be detected by NGS EB panel sequencing and Sanger sequencing, which both represent the current diagnostic standard. However, in distinct cases, direct sequencing of the coding region of the FERMT1 gene may fail to reveal the underlying variant, which may partly also account for the rather limited number of published cases with large scale deletion."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "Management is primarily symptomatic and multidisciplinary, focusing on preventing skin trauma, providing proper wound care, preventing infections, and surgically correcting stenoses. Antioxidants and flavonoid luteolin may help reduce UV-B-induced keratinocyte apoptosis. A multidisciplinary approach has been shown to keep symptoms under control and improve quality of life.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The treatment of KEB is mainly symptomatic and relies on the prevention of skin trauma, proper wound care, the prevention of infections, and surgical correction of stenoses. Antioxidants and flavonoid luteolin may reduce UV-B-induced keratinocyte apoptosis."
+        },
+        {
+          "src": "S2",
+          "quote": "These cases highlight the unique clinical presentation and multiple manifestations of this disease and show how a multidisciplinary management approach kept symptoms under control and significantly improved patient quality of life."
+        }
+      ]
+    },
+    {
+      "text": "The condition is very rare, with approximately 250 cases reported in the literature. There is significant clinical variability among patients, with some mutations associated with milder phenotypes and later onset of complications.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Approximately 250 cases and a total of at least 107 molecular variants have been reported in the HGMD Professional 2023.4"
+        },
+        {
+          "src": "S5",
+          "quote": "Although most mutations are predicted to lead to premature termination of translation, and to loss of kindlin-1 function, significant clinical variability is observed among patients. There is an association of FERMT1 missense and in-frame deletion mutations with milder disease phenotypes, and later onset of complications."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Estimated prevalence worldwide",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        }
+      ],
+      "value": "Infancy or neonatal period"
+    },
+    {
+      "text": "Number of reported cases",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Approximately 250 cases and a total of at least 107 molecular variants have been reported in the HGMD Professional 2023.4"
+        }
+      ],
+      "value": "Approximately 250"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the FERMT1 gene means the body makes a faulty or missing protein called kindlin-1.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is caused by pathogenic loss-of-function variants in the FERMT1 gene encoding a focal adhesion protein, which is predominantly expressed in skin basal keratinocytes, periodontal tissues, and colon. Kindlin-1 plays a critical role in linking the actin cytoskeleton with the underlying extracellular matrix anchorage network."
+        }
+      ]
+    },
+    {
+      "text": "Without enough working kindlin-1, skin cells cannot attach properly to the layer beneath them.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Kindlin-1 plays a critical role in linking the actin cytoskeleton with the underlying extracellular matrix anchorage network."
+        }
+      ]
+    },
+    {
+      "text": "The skin is fragile, so even light rubbing or pressure can cause blisters.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is clinically characterized by trauma-induced blistering, diffuse skin atrophy, poikiloderma, pseudosyndactyly, and photosensitivity."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the condition can lead to thinning skin and changes in skin colour.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "an autosomal recessive skin disorder with an intriguing progressive phenotype comprising skin blistering, photosensitivity, progressive poikiloderma with extensive skin atrophy, and propensity to skin cancer."
+        }
+      ]
+    },
+    {
+      "text": "The condition can also affect the gums, oesophagus, and gut.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Moreover, gingival fragility and oesophageal and gastrointestinal involvement is observed."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Birth to early infancy: Blisters usually appear on the hands and feet at birth or soon after.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Clinically, it presents with acral blistering that manifests at birth or in early infancy."
+        }
+      ],
+      "age": "Birth to early infancy",
+      "title": "Early signs"
+    },
+    {
+      "text": "Childhood: Sensitivity to sunlight is often severe during this period.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In addition, patients suffer from photosensitivity, which is severe during childhood and usually improves after adolescence."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Sun sensitivity"
+    },
+    {
+      "text": "Adolescence and beyond: Sun sensitivity often improves.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In addition, patients suffer from photosensitivity, which is severe during childhood and usually improves after adolescence."
+        }
+      ],
+      "age": "Adolescence and beyond",
+      "title": "Improving sun sensitivity"
+    }
+  ],
+  "body": [
+    {
+      "text": "Blisters, thinning, colour changes, and thickening of the palms and soles.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal blistering of the skin: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Aplasia/Hypoplasia of the skin: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Poikiloderma: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Palmoplantar keratoderma: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Gums may become inflamed, teeth may be lost early, and cavities are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gingivitis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Premature loss of primary teeth: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Carious teeth: Frequent (79-30%)."
+        }
+      ],
+      "part": "Mouth and teeth",
+      "name": "Mouth and teeth"
+    },
+    {
+      "text": "Inflammation of the eye lining and turning out of the eyelids can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Conjunctivitis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Ectropion: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Corneal opacity: Occasional (29-5%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "The food pipe can narrow, and the large intestine may become inflamed.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Esophageal stricture: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Colitis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Dysphagia: Frequent (79-30%)."
+        }
+      ],
+      "part": "Digestive system",
+      "name": "Digestive system"
+    },
+    {
+      "text": "Narrowing of the urethra and problems with the penis can happen.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Urethral stricture: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Phimosis: Frequent (79-30%)."
+        }
+      ],
+      "part": "Genital and urinary system",
+      "name": "Genital and urinary system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on the pattern of symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnostic algorithms based on clinical symptoms have been proposed by Angelova-Fischer (2005) and Chopkar (2021)."
+        }
+      ]
+    },
+    {
+      "text": "Standard genetic tests may miss large deletions in the gene.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "However, in distinct cases, direct sequencing of the coding region of the FERMT1 gene may fail to reveal the underlying variant, which may partly also account for the rather limited number of published cases with large scale deletion."
+        }
+      ]
+    },
+    {
+      "text": "A skin biopsy can show characteristic changes under a microscope.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Ultrastructural hallmarks of KEB include keratinocyte separation, reduplication in the lamina densa, and the formation of fissures at different rates and levels of the dermoepidermal structure."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition can look similar to another type of epidermolysis bullosa, especially if there are tooth problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Interestingly, he also exhibits amelogenesis imperfecta (e), which has not been reported for KEB but frequently found in another type of EB, Junctional EB (JEB). Thus, the clinical phenotype was suggestive of a skin fragility disorder, particularly of Junctional or Kindler EB."
+        }
+      ],
+      "name": "Junctional epidermolysis bullosa"
+    },
+    {
+      "text": "Genetic testing may look at other genes that cause similar features.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In addition, the molecular assessment of patients implicated to suffer from KEB includes other genes that cause KEB-like features."
+        }
+      ],
+      "name": "Other skin fragility disorders"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Preventing skin trauma and providing careful wound care are the mainstays of treatment to protect fragile skin and help blisters heal.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The treatment of KEB is mainly symptomatic and relies on the prevention of skin trauma, proper wound care, the prevention of infections, and surgical correction of stenoses."
+        }
+      ],
+      "name": "Skin protection and wound care",
+      "use": "To protect fragile skin and help blisters heal",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery can be used to correct narrowings that cause problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The treatment of KEB is mainly symptomatic and relies on the prevention of skin trauma, proper wound care, the prevention of infections, and surgical correction of stenoses."
+        }
+      ],
+      "name": "Surgical correction of stenoses",
+      "use": "To correct narrowings",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Photobiomodulation therapy, a type of light treatment, has been used in one case to help improve mouth opening in a person with limited jaw movement.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The patient underwent Photobiomodulation (PBM) therapy as a non-invasive treatment modality aimed at improving trismus. Results: Following PBM therapy, the patient's mouth opening improved significantly from 19 mm to 23 mm."
+        }
+      ],
+      "name": "Photobiomodulation therapy",
+      "use": "To improve mouth opening in people with limited jaw movement",
+      "watch": "Based on a single case study",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is this condition passed down in families?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In one reported case, a woman's skin condition did not get worse during pregnancy. A planned caesarean birth was performed because of vaginal narrowing.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Her skin disease did not change during pregnancy and puerperium. Her pregnancy course was uneventful, but an elective cesarean section was performed at 38 weeks of gestation due to vaginal stenosis."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Protecting the skin from trauma and providing proper wound care are important parts of treatment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The treatment of KEB is mainly symptomatic and relies on the prevention of skin trauma, proper wound care, the prevention of infections, and surgical correction of stenoses."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "The mouth can be affected by bleeding gums, gum disease, and early tooth loss.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most common mucosal manifestations are conjunctivitis, ectropion, hemorrhagic gingivitis, periodontal disease, premature tooth loss, and severe colitis."
+        }
+      ],
+      "title": "Mouth"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis and genetics",
+      "qs": [
+        "What specific genetic test was done, and could it have missed a large deletion in the FERMT1 gene?",
+        "Should my partner or other family members be tested to see if they are carriers?",
+        "What are the chances of having another child with this condition, and what options are there for genetic counselling?"
+      ]
+    },
+    {
+      "when": "About day-to-day care",
+      "qs": [
+        "What is the best way to protect my child's skin from blistering during daily activities?",
+        "How should we care for blisters at home, and when should we see a doctor?",
+        "What sun protection measures are most effective for someone with this condition?"
+      ]
+    },
+    {
+      "when": "About long-term health",
+      "qs": [
+        "How often should we have check-ups for the mouth, eyes, and digestive system?",
+        "What are the signs of a narrowing in the food pipe or urethra that we should watch for?",
+        "Is there anything we can do to lower the risk of skin cancer over time?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood why some people with the same type of genetic change have milder or more severe symptoms. Environmental factors or other unknown genes may play a part.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Nevertheless, the clinical variability is not fully explained by genotype-phenotype correlations. Environmental factors and yet unidentified modifiers may play a role."
+        }
+      ]
+    }
+  ]
+}

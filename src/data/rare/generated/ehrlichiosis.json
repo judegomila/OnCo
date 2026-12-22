@@ -1,0 +1,438 @@
+{
+  "orpha": "1902",
+  "slug": "ehrlichiosis",
+  "name": "Ehrlichiosis",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1902",
+      "url": "https://www.orpha.net/en/disease/detail/1902",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Sainz 2015: Guideline for veterinary practitioners on canine ehrlichiosis and anaplasmosis in Europe",
+      "url": "https://doi.org/10.1186/s13071-015-0649-0",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Thomas 2009: Current management of human granulocytic anaplasmosis, human monocytic ehrlichiosis and Ehrlichia ewingii ehrlichiosis",
+      "url": "https://doi.org/10.1586/eri.09.44",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Ismail 2017: Tick-Borne Emerging Infections: Ehrlichiosis and Anaplasmosis",
+      "url": "https://doi.org/10.1016/j.cll.2017.01.006",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Mowla 2021: Ehrlichiosis and Anaplasmosis among Transfusion and Transplant Recipients in the United States",
+      "url": "https://doi.org/10.3201/eid2711.211127",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Sharma 2023: Non-Canonical Inflammasome Pathway: The Role of Cell Death and Inflammation in Ehrlichiosis",
+      "url": "https://doi.org/10.3390/cells12222597",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Gygax 2024: Human monocytotropic ehrlichiosis-A systematic review and analysis of the literature",
+      "url": "https://doi.org/10.1371/journal.pntd.0012377",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Tominello 2019: Emerging Roles of Autophagy and Inflammasome in Ehrlichiosis",
+      "url": "https://doi.org/10.3389/fimmu.2019.01011",
+      "kind": "review"
+    },
+    "S21": {
+      "label": "Qasba 2011: A case report of human granulocytic anaplasmosis (ehrlichiosis) in pregnancy and a literature review of tick-borne diseases in the United States during pregnancy",
+      "url": "https://doi.org/10.1097/ogx.0b013e31823e0d0e",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Muffly 2008: Human granulocytic ehrlichiosis complicating early pregnancy",
+      "url": "https://doi.org/10.1155/2008/359172",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Iyamu 2024: Neurological manifestations of ehrlichiosis among a cohort of patients: prevalence and clinical symptoms",
+      "url": "https://doi.org/10.1186/s12879-024-09607-3",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Ehrlichiosis is a tick-borne infectious disease that can cause fever. It is rare in Europe and the United States.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "How common: Cases/families, United States: 1-9 / 1 000 000. Point prevalence, Europe: &lt;1 / 1 000 000."
+      },
+      {
+        "src": "S5",
+        "quote": "Human ehrlichiosis and anaplasmosis are acute febrile tick-borne infectious diseases caused by various members from the genera Ehrlichia and Anaplasma."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Ehrlichiosis is caused by bacteria from the genera Ehrlichia and Anaplasma, which are transmitted by ticks. The bacteria infect white blood cells, specifically macrophages for Ehrlichia species, and neutrophils for Anaplasma species. In humans, the main causes are Ehrlichia chaffeensis (human monocytic ehrlichiosis) and Anaplasma phagocytophilum (human granulocytic anaplasmosis).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Anaplasma phagocytophilum, Ehrlichia chaffeensis and Ehrlichia ewingii are emerging tick-borne pathogens and are the causative agents of human granulocytic anaplasmosis, human monocytic ehrlichiosis and E. ewingii ehrlichiosis, respectively."
+        },
+        {
+          "src": "S5",
+          "quote": "Macrophages and neutrophils are the major target cells for Ehrlichia and Anaplasma, respectively."
+        }
+      ]
+    },
+    {
+      "text": "The disease can range from mild, flu-like illness to severe, life-threatening multi-organ failure. About half of patients require hospitalization, and the case-fatality rate is approximately 1% for ehrlichiosis and 0.3% for anaplasmosis.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These obligate intracellular bacterial pathogens of the family Anaplasmataceae are transmitted by Ixodes spp. or Amblyomma americanum ticks and infect peripherally circulating leukocytes to cause infections that range in clinical spectra from asymptomatic seroconversion to mild, severe or, in rare instances, fatal disease."
+        },
+        {
+          "src": "S9",
+          "quote": "approximately half of ehrlichiosis and anaplasmosis patients require hospitalization, and 7% require critical care. case-fatality rates are ≈1% for e. chaffeensis ehrlichiosis and 0.3% for anaplasmosis patients based on national surveillance reports."
+        }
+      ]
+    },
+    {
+      "text": "PCR and serologic testing are the primary laboratory methods for diagnosing ehrlichiosis and anaplasmosis. Immunocompromised patients are overrepresented among reviewed HME cases, which indicates the role of HME as an opportunistic infection.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "PCR and serologic testing using an indirect immunofluorescence antibody assay are the primary laboratory methods for diagnosing ehrlichiosis and anaplasmosis."
+        },
+        {
+          "src": "S11",
+          "quote": "Immunocompromized patients are overrepresented among reviewed HME cases (26.7%), which indicates the role of HME as an opportunistic infection."
+        }
+      ]
+    },
+    {
+      "text": "Doxycycline is the drug of choice for treating human monocytic ehrlichiosis. It is effective when given early, but late treatment may fail to prevent severe disease. There are no vaccines available for human ehrlichioses, and therapeutic options are limited.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Doxycycline is the drug of choice for treating HME; however, late treatment fails to prevent the development of severe disease."
+        },
+        {
+          "src": "S5",
+          "quote": "The threat to public health is increasing with newly emerging ehrlichial and anaplasma agents, yet vaccines for human ehrlichioses and anaplasmosis are not available, and therapeutic options are limited."
+        }
+      ]
+    },
+    {
+      "text": "Blood transfusions and organ transplants can also spread these infections. Doctors should watch for them in people who have had a transfusion or transplant, so they can treat them quickly and prevent serious harm or death.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Ehrlichiosis and anaplasmosis are emerging tickborne diseases that can also be transmitted through blood transfusions or organ transplants."
+        },
+        {
+          "src": "S9",
+          "quote": "Clinicians should be alert for these possible infections among transfusion and transplant recipients to prevent severe complications or death by quickly treating them."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Ehrlichiosis is rare, with 1-9 cases per million people in the United States and fewer than 1 case per million in Europe.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, united states: 1-9 / 1 000 000. point prevalence, europe: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per million (US), <1 per million (Europe)"
+    },
+    {
+      "text": "About half of people with ehrlichiosis or anaplasmosis need hospital care, and 7% need critical care.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Approximately half of ehrlichiosis and anaplasmosis patients require hospitalization, and 7% require critical care."
+        }
+      ],
+      "value": "About half need hospital care; 7% need critical care"
+    },
+    {
+      "text": "The case-fatality rate is approximately 1% for ehrlichiosis caused by Ehrlichia chaffeensis and 0.3% for anaplasmosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "case-fatality rates are ≈1% for e. chaffeensis ehrlichiosis and 0.3% for anaplasmosis patients based on national surveillance reports."
+        }
+      ],
+      "value": "1% (ehrlichiosis), 0.3% (anaplasmosis)"
+    },
+    {
+      "text": "Doxycycline is the main treatment for human monocytic ehrlichiosis, but there are no vaccines available.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Doxycycline is the drug of choice for treating HME; however, late treatment fails to prevent the development of severe disease."
+        },
+        {
+          "src": "S5",
+          "quote": "The threat to public health is increasing with newly emerging ehrlichial and anaplasma agents, yet vaccines for human ehrlichioses and anaplasmosis are not available, and therapeutic options are limited."
+        }
+      ],
+      "value": "Doxycycline (no vaccine)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The bacteria are transmitted by ticks and infect white blood cells.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "These obligate intracellular bacterial pathogens of the family Anaplasmataceae are transmitted by Ixodes spp. or Amblyomma americanum ticks and infect peripherally circulating leukocytes to cause infections that range in clinical spectra from asymptomatic seroconversion to mild, severe or, in rare instances, fatal disease."
+        }
+      ]
+    },
+    {
+      "text": "The bacteria target white blood cells, specifically macrophages and neutrophils.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Macrophages and neutrophils are the major target cells for Ehrlichia and Anaplasma, respectively."
+        }
+      ]
+    },
+    {
+      "text": "The infection causes inflammation and can lead to cell death in the body.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Several studies have indicated that canonical and non-canonical inflammasome activation is a crucial pathogenic mechanism that induces dysregulated inflammation and host cellular death in the pathophysiology of HME."
+        }
+      ]
+    },
+    {
+      "text": "Fatal human monocytic ehrlichiosis is a severe form of the disease. It can cause sudden, serious illness, including sepsis (a life-threatening body-wide response to infection) and symptoms similar to toxic shock. These problems can get worse and lead to failure of several organs and death.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Fatal HME presents with acute ailments of sepsis and toxic shock-like symptoms that can evolve to multi-organ failure and death."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Higher rates of ehrlichiosis and anaplasmosis are reported among adults over 40 years old, and most patients are men.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In general, higher rates of ehrlichiosis and anaplasmosis are reported among adults >40 years of age, and most patients are men"
+        }
+      ],
+      "age": "Adults over 40, mostly men",
+      "title": "Higher risk in older adults"
+    }
+  ],
+  "body": [
+    {
+      "text": "The bacteria infect white blood cells. Low blood cell counts (leukopenia, thrombocytopenia, anemia) are common laboratory features.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "because these pathogens infect leukocytes and circulate throughout the blood stream"
+        },
+        {
+          "src": "S9",
+          "quote": "Laboratory features often include leukopenia, thrombocytopenia, anemia, and elevated hepatic transaminases"
+        }
+      ],
+      "part": "Blood",
+      "name": "Low blood cell counts"
+    },
+    {
+      "text": "The liver can be affected, leading to liver damage.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The liver pathology, which is characterized by apoptotic hepatocellular cell death, the activation of monocytes and tissue-resident macrophages, multifocal inflammatory lesions, and steatosis, are major pathognomonic findings in HME patient’s liver biopsies."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver damage"
+    },
+    {
+      "text": "The central nervous system can be involved, causing symptoms like confusion, seizures, and focal neurological deficits.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "Neurological presentations were highly variable and included confusion, amnesia, seizures, focal neurological deficits mimicking ischemic vascular events, and an isolated cranial nerve palsy, though all patients had unremarkable neuroimaging at time of presentation."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Neurological problems"
+    },
+    {
+      "text": "In severe cases, multiple organs can fail, including the lungs (adult respiratory distress syndrome) and kidneys (acute renal failure).",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "the incidence of complications is higher in immunocompromized compared to immunocompetent cases, with ards (34% vs 19.8%), acute renal failure (34% vs 15.8%), multi organ failure (26% vs 14.9%), and secondary hemophagocytic lymphohistiocytosis (26% vs 14.9%) being the most frequent reported."
+        }
+      ],
+      "part": "Multiple organs",
+      "name": "Multi-organ failure"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors use PCR (a test that looks for the germ's genetic material) and blood antibody tests to diagnose these infections. A positive antibody test may mean a past infection, not necessarily a current one.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "PCR and serologic testing using an indirect immunofluorescence antibody assay are the primary laboratory methods for diagnosing ehrlichiosis and anaplasmosis."
+        },
+        {
+          "src": "S2",
+          "quote": "A positive serologic result indicates a past or current infection, but it does not always denote an ongoing disease condition."
+        }
+      ]
+    },
+    {
+      "text": "It can be hard to spot this illness early. The signs are not unique to this disease. Also, tests might not show a result in the first stages. Doctors should strongly consider neuro-ehrlichiosis. This applies to patients in areas where lone star ticks are common. These patients have a sudden fever. They also have various nerve-related symptoms. Scans of their brain and nerves show no clear cause.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Early clinical and laboratory diagnosis of HME are problematic due to non-specific flu-like symptoms and limitations in the current diagnostic testing."
+        },
+        {
+          "src": "S27",
+          "quote": "Clinicians should maintain a high index of suspicion for neuro-ehrlichiosis in patients with acute febrile illness, diverse neurological symptoms, and negative neuroimaging in lone star tick endemic regions."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It is difficult to diagnose human monocytic ehrlichiosis early. This is true for both clinical checks and lab tests. The symptoms are like a general flu. They are not specific to this disease. Current tests also have limits.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Early clinical and laboratory diagnosis of HME are problematic due to non-specific flu-like symptoms and limitations in the current diagnostic testing."
+        }
+      ],
+      "name": "Other febrile illnesses"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Doxycycline is the main antibiotic used to treat ehrlichiosis. It is effective when given early, but late treatment may not prevent severe disease.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Doxycycline is the drug of choice for treating HME; however, late treatment fails to prevent the development of severe disease."
+        }
+      ],
+      "name": "Doxycycline",
+      "use": "To treat ehrlichiosis",
+      "watch": "Late treatment may fail to prevent severe disease",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Ehrlichiosis is caused by a bacterial infection transmitted by ticks.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Anaplasma phagocytophilum, Ehrlichia chaffeensis and Ehrlichia ewingii are emerging tick-borne pathogens and are the causative agents of human granulocytic anaplasmosis, human monocytic ehrlichiosis and E. ewingii ehrlichiosis, respectively."
+        }
+      ],
+      "q": "Is ehrlichiosis inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnant women can get ehrlichiosis, and it can be serious. Treatment during pregnancy presents unique challenges, and there are risks to the baby from the medications used.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "Treatment of human granulocytic ehrlichiosis in pregnancy presents unique challenges. Management of pyrexia during pregnancy is limited to external cooling in the setting of thrombocytopenia and elevated aminotransferases. Extensive counseling regarding teratogenic potential of medications allows the patient to weigh the pros and cons of treatment."
+        },
+        {
+          "src": "S21",
+          "quote": "Here, we report a case of human granulocytic anaplasmosis during pregnancy with successful treatment and a favorable neonatal outcome."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "People who have had a blood transfusion or organ transplant may be more susceptible to ehrlichiosis and anaplasmosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "In part because of immunosuppressive therapies to prevent organ rejection, transplant and transfusion recipients may be more susceptible to ehrlichiosis and anaplasmosis."
+        }
+      ],
+      "title": "Transplant and transfusion recipients"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Before a tick bite",
+      "qs": [
+        "How can I protect myself from tick bites?",
+        "What should I do if I find a tick on my body?",
+        "Are there any vaccines or preventive medications available?"
+      ]
+    },
+    {
+      "when": "After a tick bite",
+      "qs": [
+        "Should I get tested for ehrlichiosis?",
+        "What symptoms should I watch for?",
+        "When should I seek medical help?"
+      ]
+    },
+    {
+      "when": "If diagnosed with ehrlichiosis",
+      "qs": [
+        "What is the best treatment for me?",
+        "How long will I need to take antibiotics?",
+        "What are the risks of not completing the full course of treatment?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood how the immune system responds to the bacteria in ehrlichiosis. More research is needed to understand the role of the immune system in ehrlichiosis.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "How IFN-I regulates the non-canonical inflammasome pathways during Ehrlichia infection remains elusive."
+        },
+        {
+          "src": "S12",
+          "quote": "The precise functions of inflammasomes and autophagy remain unexplored in infections with obligate intracellular rickettsial pathogens, such as Ehrlichia ."
+        }
+      ]
+    },
+    {
+      "text": "There are no vaccines available for human ehrlichioses, and therapeutic options are limited.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The threat to public health is increasing with newly emerging ehrlichial and anaplasma agents, yet vaccines for human ehrlichioses and anaplasmosis are not available, and therapeutic options are limited."
+        }
+      ]
+    }
+  ]
+}

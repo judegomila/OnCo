@@ -1,0 +1,371 @@
+{
+  "orpha": "481",
+  "slug": "kennedy-disease",
+  "name": "Kennedy disease",
+  "synonyms": [
+    "SBMA",
+    "SMAX1",
+    "X-linked BSMA",
+    "X-linked bulbospinal amyotrophy",
+    "X-linked bulbospinal muscular atrophy",
+    "X-linked spinal and bulbar muscular atrophy"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:481",
+      "url": "https://www.orpha.net/en/disease/detail/481",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bai 2026: [Perioperative management of a patient with Kennedy disease undergoing knee replacement: A case report]",
+      "url": "https://doi.org/10.19723/j.issn.1671-167x.2026.01.031",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Querin 2017: Kennedy disease (X-linked recessive bulbospinal neuronopathy): A comprehensive review from pathophysiology to therapy",
+      "url": "https://doi.org/10.1016/j.neurol.2017.03.019",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Wang 2026: Kennedy disease mimicking idiopathic inflammatory myopathy: a 9-year diagnostic delay and case-based review",
+      "url": "https://doi.org/10.1007/s10067-026-08538-5",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Baskar 2024: Clinical spectrum, biochemical profile and disease progression of Kennedy disease in an Indian cohort",
+      "url": "https://doi.org/10.1111/imj.16205",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Kennedy disease is a rare, adult-onset muscle and nerve condition that mainly affects men. It causes weakness, muscle wasting, and trouble with speech or swallowing.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Kennedy's disease, also known as spinal and bulbar muscular atrophy (SBMA), is a rare, adult-onset, X-linked recessive neuromuscular disease"
+      },
+      {
+        "src": "S3",
+        "quote": "The disease, which affects male adults, is characterized by muscle weakness and atrophy localized proximally in the limbs, and bulbar involvement."
+      },
+      {
+        "src": "S2",
+        "quote": "The main manifestations of motor neuron involvement include limb weakness, muscle atrophy, dysarthria, difficulty swallowing, and coughing after drinking water."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Kennedy disease is a rare, adult-onset neuromuscular condition caused by a CAG repeat expansion in the androgen receptor gene. It is inherited in an X-linked recessive pattern, meaning it primarily affects males. The condition is characterized by the degeneration of motor neurons and dorsal root ganglia.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Kennedy's disease, also known as spinal and bulbar muscular atrophy (SBMA), is a rare, adult-onset, X-linked recessive neuromuscular disease caused by expansion of a CAG repeat sequence in exon 1 of the androgen receptor gene (AR) encoding a polyglutamine (polyQ) tract."
+        },
+        {
+          "src": "S3",
+          "quote": "The polyQ-expanded AR accumulates in nuclei, and initiates degeneration and loss of motor neurons and dorsal root ganglia."
+        }
+      ]
+    },
+    {
+      "text": "In men, this disease causes weakness and wasting in the muscles closest to the body in the arms and legs. It can also affect the muscles used for swallowing and speech. Some men may have nerve problems that are not obvious. A common sign is enlarged breast tissue, which is linked to the body not responding to male hormones.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The disease, which affects male adults, is characterized by muscle weakness and atrophy localized proximally in the limbs, and bulbar involvement."
+        },
+        {
+          "src": "S3",
+          "quote": "Sensory disturbances are associated with the motor phenotype, but may be subclinical."
+        },
+        {
+          "src": "S3",
+          "quote": "The most frequent systemic symptom is gynecomastia related to androgen insensitivity"
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed through genetic testing, with 38 or more CAG repeats considered pathogenic. The condition can sometimes be mistaken for other neuromuscular disorders, such as idiopathic inflammatory myopathy, particularly when there is a high creatine kinase level and proximal weakness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of SBMA is based on genetic testing, with 38 CAG repeats taken as pathogenic."
+        },
+        {
+          "src": "S5",
+          "quote": "Idiopathic inflammatory myopathies (IIMs) are frequently considered in patients with proximal weakness and hyperCKemia, but inherited neuromuscular disorders may produce the same initial phenotype."
+        }
+      ]
+    },
+    {
+      "text": "Currently, there is no effective disease-modifying therapy available for Kennedy disease. Management focuses on symptomatic treatment to address weakness, fatigue, and bulbar symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "no effective disease-modifying therapy is yet available, although symptomatic therapy is beneficial for the management of the weakness, fatigue and bulbar symptoms."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        }
+      ],
+      "value": "X-linked recessive"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "value": "Adult"
+    },
+    {
+      "text": "Prevalence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Common symptoms",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gynecomastia: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Gynecomastia"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The androgen receptor gene has a stretch of DNA that repeats. In this disease, that stretch is longer than usual.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "caused by expansion of a CAG repeat sequence in exon 1 of the androgen receptor gene (AR)"
+        }
+      ]
+    },
+    {
+      "text": "This leads to the production of a protein with an expanded polyglutamine tract.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "encoding a polyglutamine (polyQ) tract."
+        }
+      ]
+    },
+    {
+      "text": "The abnormal protein accumulates in the nuclei.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The polyQ-expanded AR accumulates in nuclei"
+        }
+      ]
+    },
+    {
+      "text": "This causes the degeneration and loss of motor neurons and dorsal root ganglia.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "and initiates degeneration and loss of motor neurons and dorsal root ganglia."
+        }
+      ]
+    },
+    {
+      "text": "The disease is characterized by muscle weakness, atrophy, and bulbar symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The disease, which affects male adults, is characterized by muscle weakness and atrophy localized proximally in the limbs, and bulbar involvement."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition typically begins in adulthood, with a mean age of onset around 37 years in some cohorts.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Mean age at onset and presentation was 37 ± 11.9 and 44.6 ± 13.5 years respectively."
+        }
+      ],
+      "age": "Adult",
+      "title": "Onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "Weakness and atrophy, particularly in the proximal limbs.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "characterized by muscle weakness and atrophy localized proximally in the limbs"
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscle weakness and atrophy"
+    },
+    {
+      "text": "Involvement can lead to speech and swallowing difficulties.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The main manifestations of motor neuron involvement include limb weakness, muscle atrophy, dysarthria, difficulty swallowing, and coughing after drinking water."
+        }
+      ],
+      "part": "Bulbar region",
+      "name": "Bulbar involvement"
+    },
+    {
+      "text": "Gynecomastia is a frequent systemic symptom.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The most frequent systemic symptom is gynecomastia related to androgen insensitivity"
+        }
+      ],
+      "part": "Breast tissue",
+      "name": "Gynecomastia"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Doctors diagnose SBMA with a genetic test. If the test finds 38 or more repeats, the result is considered harmful.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis of SBMA is based on genetic testing, with 38 CAG repeats taken as pathogenic."
+        }
+      ]
+    },
+    {
+      "text": "It can be missed if it is mistaken for other conditions like idiopathic inflammatory myopathy, especially when there is high creatine kinase and proximal weakness.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Idiopathic inflammatory myopathies (IIMs) are frequently considered in patients with proximal weakness and hyperCKemia, but inherited neuromuscular disorders may produce the same initial phenotype."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Kennedy disease can be mistaken for idiopathic inflammatory myopathy, which also presents with proximal weakness and high creatine kinase levels.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Idiopathic inflammatory myopathies (IIMs) are frequently considered in patients with proximal weakness and hyperCKemia, but inherited neuromuscular disorders may produce the same initial phenotype."
+        }
+      ],
+      "name": "Idiopathic inflammatory myopathy"
+    },
+    {
+      "text": "It can also be confused with amyotrophic lateral sclerosis (ALS), particularly in patients with an indolent course.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "This highlights the importance of considering the KD diagnosis in patients with the indolent course and suspected ALS diagnosis"
+        }
+      ],
+      "name": "Amyotrophic lateral sclerosis (ALS)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Symptomatic therapy is used to manage weakness, fatigue, and bulbar symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "symptomatic therapy is beneficial for the management of the weakness, fatigue and bulbar symptoms."
+        }
+      ],
+      "name": "Symptomatic therapy",
+      "use": "Management of weakness, fatigue, and bulbar symptoms",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Kennedy disease is inherited in an X-linked recessive pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: X-linked recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The disease is slowly progressive.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The course of the disease is slowly progressive with normal life expectancy."
+        }
+      ],
+      "title": "Progression"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests are needed to confirm Kennedy disease?",
+        "Could my symptoms be caused by another condition?",
+        "How often should I have genetic testing for family members?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the options for managing my symptoms?",
+        "Are there any clinical trials I could join?",
+        "How can I manage my bulbar symptoms?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "What is the chance of my children inheriting the condition?",
+        "Should my female relatives be tested?",
+        "How can I support my family members who are carriers?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The prevalence of Kennedy disease in India is unknown.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The prevalence of KD is unknown in India."
+        }
+      ]
+    }
+  ]
+}

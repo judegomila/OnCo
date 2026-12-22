@@ -1,0 +1,597 @@
+{
+  "orpha": "35689",
+  "slug": "primary-lateral-sclerosis",
+  "name": "Primary lateral sclerosis",
+  "synonyms": [
+    "Adult-onset PLS",
+    "Adult-onset primary lateral sclerosis",
+    "PLS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:35689",
+      "url": "https://www.orpha.net/en/disease/detail/35689",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Turner 2020: Primary lateral sclerosis: consensus diagnostic criteria",
+      "url": "https://doi.org/10.1136/jnnp-2019-322541",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Turner 2020: Primary lateral sclerosis: diagnosis and management",
+      "url": "https://doi.org/10.1136/practneurol-2019-002300",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Witzel 2024: Primary lateral sclerosis: application and validation of the 2020 consensus diagnostic criteria in an expert opinion-based PLS cohort",
+      "url": "https://doi.org/10.1136/jnnp-2023-333023",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Finegan 2019: Primary lateral sclerosis: a distinct entity or part of the ALS spectrum?",
+      "url": "https://doi.org/10.1080/21678421.2018.1550518",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Bede 2022: Primary Lateral Sclerosis: Clinical, radiological and molecular features",
+      "url": "https://doi.org/10.1016/j.neurol.2021.04.008",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Fullam 2021: Upper Motor Neuron Disorders: Primary Lateral Sclerosis, Upper Motor Neuron Dominant Amyotrophic Lateral Sclerosis, and Hereditary Spastic Paraplegia",
+      "url": "https://doi.org/10.3390/brainsci11050611",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Mackenzie 2020: Neuropathology of primary lateral sclerosis",
+      "url": "https://doi.org/10.1080/21678421.2020.1837173",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Vacchiano 2024: Primary Lateral Sclerosis: An Overview",
+      "url": "https://doi.org/10.3390/jcm13020578",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Ramanathan 2018: Demographics and clinical characteristics of primary lateral sclerosis: case series and a review of literature",
+      "url": "https://doi.org/10.2217/nmt-2017-0051",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Scirocco 2025: Toward therapeutic trials in primary lateral sclerosis",
+      "url": "https://doi.org/10.1080/21678421.2025.2527123",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Gordon 2006: The natural history of primary lateral sclerosis",
+      "url": "https://doi.org/10.1212/01.wnl.0000200962.94777.71",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Hassan 2021: Natural History of \"Pure\" Primary Lateral Sclerosis",
+      "url": "https://doi.org/10.1212/wnl.0000000000011771",
+      "kind": "study"
+    },
+    "S18": {
+      "label": "de 2025: Primary Lateral Sclerosis: Implications for Diagnostic Criteria From a Natural History Study in the Netherlands",
+      "url": "https://doi.org/10.1212/wnl.0000000000213461",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "de 2026: Diagnostic Revision From Primary Lateral Sclerosis to Amyotrophic Lateral Sclerosis: A Cohort Study",
+      "url": "https://doi.org/10.1212/wnl.0000000000218055",
+      "kind": "study"
+    },
+    "S25": {
+      "label": "Schito 2025: The genetic architecture of primary lateral sclerosis in a cohort of Italian patients",
+      "url": "https://doi.org/10.1007/s00415-025-13525-y",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Primary lateral sclerosis (PLS) is a rare, slowly progressive condition that affects the upper motor neurons. It causes muscles to become stiff and tight (spasticity), which can make walking and speaking difficult over time.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Primary lateral sclerosis (PLS) is a rare neurodegenerative disorder at the upper motor neurone extreme of the spectrum of motor neurone disease. The diagnosis is clinical and based on the characteristic features of slowly progressive spasticity beginning in the lower limbs, or more rarely with spastic dysarthria, typically presenting around 50 years of age."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Primary lateral sclerosis (PLS) is a rare neurodegenerative disorder characterized by the selective degeneration of upper motor neurons (UMNs), which are the nerve cells that carry signals from the brain to the lower motor neurons in the spinal cord. The clinical hallmark is a slowly progressive spasticity, or muscle stiffness, that typically begins in the lower limbs or, less commonly, in the bulbar muscles responsible for speech and swallowing. The absence of lower motor neuron (LMN) involvement is considered a defining feature, although distinguishing PLS from upper motor neuron-predominant forms of amyotrophic lateral sclerosis (ALS) can be difficult in the first few years of symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Primary lateral sclerosis (PLS) is a rare neurodegenerative disorder at the upper motor neurone extreme of the spectrum of motor neurone disease. The diagnosis is clinical and based on the characteristic features of slowly progressive spasticity beginning in the lower limbs, or more rarely with spastic dysarthria, typically presenting around 50 years of age. The absence of lower motor neurone involvement is considered to be a defining feature, but confident distinction of PLS from upper motor neurone-predominant forms of amyotrophic lateral sclerosis may be difficult in the first few years."
+        },
+        {
+          "src": "S10",
+          "quote": "Primary lateral sclerosis (PLS) is a rare neurodegenerative disorder which causes the selective deterioration of the upper motor neurons (UMNs), sparing the lower motor neuron (LMN) system. The clinical course is defined by a progressive motor disability due to muscle spasticity which typically involves lower extremities and bulbar muscles."
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis of PLS is clinical and requires the exclusion of structural, neurodegenerative, and metabolic conditions that can mimic the disease. Recent consensus diagnostic criteria introduced a category of 'probable' PLS, which is intended to reduce the long diagnostic delays that have historically been a barrier to therapeutic development. However, because many patients with early PLS may later develop lower motor neuron signs and be reclassified as having ALS, a diagnosis of PLS is generally deferred until at least four years after symptom onset to ensure diagnostic certainty.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Characterised by a slowly progressive upper motor neuron syndrome, the diagnosis is clinical, after exclusion of structural, neurodegenerative and metabolic mimics. Differentiation of PLS from upper motor neuron-predominant forms of amyotrophic lateral sclerosis remains a significant challenge in the early symptomatic phase of both disorders, with ongoing debate as to whether they form a clinical and histopathological continuum."
+        },
+        {
+          "src": "S7",
+          "quote": "The recent consensus diagnostic criteria introduced the category 'probable' PLS which is likely to curtail the diagnostic journey of patients."
+        },
+        {
+          "src": "S18",
+          "quote": "Our findings suggest that a diagnosis of PLS should be deferred until 4 years after symptom onset because shorter durations correlate with higher ALS conversion rates and shorter survival."
+        }
+      ]
+    },
+    {
+      "text": "There is ongoing debate about whether PLS is a distinct entity or part of the ALS spectrum. Neuropathological studies have found TDP-43-positive inclusions in most PLS cases, indicating a close relationship with ALS. However, the consistent minimal involvement of lower motor neurons in PLS suggests it may represent a distinct condition. Recent research has also identified extra-motor clinical manifestations, which challenge the traditional view of PLS as a 'pure' upper motor neuron condition.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The finding of TDP-43 pathology in most cases indicates that PLS and ALS are closely related conditions; however, the fact that cases of PLS consistently show minimal involvement of LMN suggests that PLS represents a distinct entity, rather than an early stage of ALS."
+        },
+        {
+          "src": "S7",
+          "quote": "Extra-motor clinical manifestations are increasingly recognised, challenging the view of PLS as a 'pure' upper motor neuron condition."
+        }
+      ]
+    },
+    {
+      "text": "Currently, there are no disease-modifying medications available for PLS. International research efforts are focused on developing biomarkers, establishing patient registries, and validating outcome measures to prepare for the first dedicated therapeutic trials. Neuroimaging and serum neurofilament light have been identified as potential biomarkers that may help in diagnosis and monitoring disease progression.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "disease-modifying medications are not available and pls drug development has been challenging. this review considers recent advances and ongoing initiatives aimed at promoting clinical trial readiness for pls. ongoing clinical research efforts include patient registries and biorepositories, natural history studies, outcome measure validation, and biomarker development. these international collaborative efforts are essential for developing the first therapeutic trials for people living with pls."
+        },
+        {
+          "src": "S4",
+          "quote": "Serum neurofilament light and a multiparametric MRI fibre integrity Z-score correlated with clinical parameters and were identified as potential biomarkers."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Europe: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "typically presenting around 50 years of age."
+        }
+      ],
+      "value": "Around 50 years"
+    },
+    {
+      "text": "Main symptom",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Spasticity: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Spasticity"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition leads to worsening movement problems. This happens because the muscles become stiff. The stiffness usually affects the legs and the muscles used for swallowing and speaking.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The clinical course is defined by a progressive motor disability due to muscle spasticity which typically involves lower extremities and bulbar muscles."
+        }
+      ]
+    },
+    {
+      "text": "This makes muscles stiff and tight. This is called spasticity. It is the most common symptom and is very frequent in people with PLS.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Spasticity: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The stiffness typically starts in the legs, making walking difficult, or in the muscles of the mouth, making speech affected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The diagnosis is clinical and based on the characteristic features of slowly progressive spasticity beginning in the lower limbs, or more rarely with spastic dysarthria, typically presenting around 50 years of age."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the stiffness and weakness can spread to other parts of the body, leading to a progressive motor disability that evolves slowly over several years.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "People living with PLS experience progressive physical and communication disability, which typically evolves slowly over several years."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Adults (typically around 50 years): Symptoms usually begin in middle age, with the most common onset being in the lower limbs (legs).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "typically presenting around 50 years of age."
+        },
+        {
+          "src": "S16",
+          "quote": "the ascending paraparetic phenotype was most common, with earlier onset and frequent bladder involvement."
+        }
+      ],
+      "age": "Adults (typically around 50 years)",
+      "title": "Onset"
+    },
+    {
+      "text": "After 4 years: A diagnosis of PLS can be made with more certainty. Before this time, it is hard to tell PLS from upper motor neuron-predominant ALS. This is because some patients may develop lower motor neuron signs.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Clinically pure PLS can be defined by isolated UMN signs 4 years after symptom onset, and is a syndrome of slow progression with high levels of function. Prior to the fourth year, the diagnosis of PLS cannot be made with certainty because many patients develop LMN signs."
+        }
+      ],
+      "age": "After 4 years",
+      "title": "Diagnosis"
+    }
+  ],
+  "body": [
+    {
+      "text": "The condition causes the degeneration of the upper motor neurons in the brain and the corticospinal tracts in the spinal cord. This is the core feature of the disease.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Degeneration of the primary motor cortex and corticospinal tracts with preservation of lower motor neurons (LMN) has been reported in most cases."
+        }
+      ],
+      "part": "Brain and spinal cord",
+      "name": "Upper motor neurons"
+    },
+    {
+      "text": "Stiffness and weakness in the legs (spastic paraparesis) is the most common way the condition starts. This can make walking difficult and lead to a spastic gait.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Spastic gait: Frequent (79-30%)."
+        },
+        {
+          "src": "S16",
+          "quote": "the ascending paraparetic phenotype was most common, with earlier onset and frequent bladder involvement."
+        }
+      ],
+      "part": "Legs",
+      "name": "Spastic paraparesis"
+    },
+    {
+      "text": "Spastic dysarthria and dysphagia are frequent symptoms.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Dysphagia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Spastic dysarthria: Frequent (79-30%)."
+        }
+      ],
+      "part": "Mouth and throat",
+      "name": "Bulbar muscles"
+    },
+    {
+      "text": "Urinary urgency is a common non-motor symptom. It affects a significant proportion of people with PLS.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Urinary urgency: Frequent (79-30%)."
+        }
+      ],
+      "part": "Bladder",
+      "name": "Urinary urgency"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is clinical. It is based on slowly progressive spasticity and the exclusion of other conditions that can mimic PLS. These include structural, neurodegenerative, and metabolic disorders.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Characterised by a slowly progressive upper motor neuron syndrome, the diagnosis is clinical, after exclusion of structural, neurodegenerative and metabolic mimics."
+        }
+      ]
+    },
+    {
+      "text": "A normal EMG during the first four years of symptoms is a key feature of 'pure' PLS.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Inclusion criteria required a normal EMG during the first 4 years of symptoms."
+        }
+      ]
+    },
+    {
+      "text": "Magnetic resonance imaging (MRI) of the brain is used as part of the diagnostic workup.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "We also studied clinical features such as bulbar involvement; pseudobulbar affect; depression; spasms/pain; bladder involvement; diagnostic work up, in other words, MRI; brain/electromyography findings; clinical course, namely years to wheelchair; and need for gastrostomy tube requirement baclofen pump placement."
+        }
+      ]
+    },
+    {
+      "text": "Doctors usually wait at least four years after symptoms start before saying someone has PLS. This is to make sure it is not an early form of ALS. Newer agreed rules allow a 'probable' PLS diagnosis after two years.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Our findings suggest that a diagnosis of PLS should be deferred until 4 years after symptom onset because shorter durations correlate with higher ALS conversion rates and shorter survival."
+        },
+        {
+          "src": "S23",
+          "quote": "A minimum disease duration of 2 years is required for the diagnosis of PLS, after which patients are classified as probable PLS (P-PLS) and subsequently as definite PLS (D-PLS) after 4 years."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It is difficult to distinguish Primary Lateral Sclerosis (PLS) from a specific type of motor neuron disease in the early stages. Doctors cannot confirm a diagnosis of PLS with certainty before the fourth year. This is because many patients show signs of lower motor neuron damage during this time.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Differentiation of PLS from upper motor neuron-predominant forms of amyotrophic lateral sclerosis remains a significant challenge in the early symptomatic phase of both disorders"
+        },
+        {
+          "src": "S14",
+          "quote": "Prior to the fourth year, the diagnosis of PLS cannot be made with certainty because many patients develop LMN signs."
+        }
+      ],
+      "name": "Upper motor neuron-predominant ALS"
+    },
+    {
+      "text": "This is a condition that also causes a main upper motor neuron problem. It can be hard to tell from PLS in the early phases.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Following the exclusion of potentially reversible causes, the differential for those patients presenting with a predominant upper motor neuron syndrome includes primary lateral sclerosis (PLS), hereditary spastic paraplegia (HSP), or upper motor neuron dominant ALS (UMNdALS). Differentiation of these disorders in the early phases of disease remains challenging."
+        }
+      ],
+      "name": "Hereditary spastic paraplegia (HSP)"
+    },
+    {
+      "text": "These are other causes of upper motor neuron signs. They must be ruled out before a diagnosis of PLS can be made.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "the diagnosis is clinical, after exclusion of structural, neurodegenerative and metabolic mimics."
+        }
+      ],
+      "name": "Structural, neurodegenerative, and metabolic conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Baclofen is a medicine that can be used to help with spasticity (muscle stiffness). In one small study, a third of patients required baclofen for this symptom.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "A third of the patients required baclofen for spasticity"
+        }
+      ],
+      "name": "Baclofen",
+      "use": "To help with spasticity (muscle stiffness)",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A gastrostomy tube (a tube placed directly into the stomach) may be needed for some people who have difficulty swallowing (dysphagia). In one small study, a third of patients required this, but in general, it is rarely needed to maintain nutrition.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "a third required gastrostomy tube placement for dysphagia."
+        },
+        {
+          "src": "S3",
+          "quote": "While there may be dysphagia, gastrostomy is rarely required to maintain nutrition."
+        }
+      ],
+      "name": "Gastrostomy tube",
+      "use": "To help with nutrition if swallowing is difficult",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A team of specialists from different fields can work together to manage the condition and support the person.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Specialised multidisciplinary care is recommended."
+        }
+      ],
+      "name": "Multidisciplinary care",
+      "use": "To manage symptoms and provide support",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "PLS is classically considered a sporadic disease. However, some families have more than one person with the condition. Certain genes have also been linked to it.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Although classically considered a sporadic disease, some familiar cases and possible causative genes have been reported."
+        }
+      ],
+      "q": "Is PLS inherited?"
+    },
+    {
+      "text": "Genetic testing can be helpful. In one study, a genetic variant was found in 36.2% of patients. This was mostly in genes linked to ALS.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "in 36.2% of the cases, a genetic variant was identified and it mostly belongs to genes associated with ALS, including a C9orf72 expansion and a rare SOD1 variant. Based on these results, we emphasize the need for genetic screening in PLS patients."
+        }
+      ],
+      "q": "Should we have genetic testing?"
+    }
+  ],
+  "living": [
+    {
+      "text": "In one study, 56% of people used a cane and 20% needed a wheelchair by the last follow-up.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "By the last follow-up, 17 of 30 (56%) used a cane and 6 (20%) required a wheelchair."
+        }
+      ],
+      "title": "Mobility"
+    },
+    {
+      "text": "Pseudobulbar signs are a common symptom.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Pseudobulbar signs: Frequent (79-30%)."
+        }
+      ],
+      "title": "Emotions"
+    },
+    {
+      "text": "Urinary urgency is a frequent symptom.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Urinary urgency: Frequent (79-30%)."
+        }
+      ],
+      "title": "Bladder"
+    },
+    {
+      "text": "The long diagnostic journey and uncertainty about the future can cause considerable distress for patients and their caregivers. Cognitive impairment is also recognised, though dementia is rarely a prominent management issue.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the protracted diagnostic journey and uncertainty about longer-term prognosis cause considerable distress to patients and caregivers."
+        },
+        {
+          "src": "S3",
+          "quote": "Cognitive dysfunction is recognised, though dementia is rarely a prominent management issue."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is PLS a distinct disease or part of the ALS spectrum?",
+      "a": {
+        "text": "Some experts think PLS is its own condition. They say this because PLS cases usually show very little lower motor neuron damage, which is not seen in ALS.",
+        "evidence": [
+          {
+            "src": "S9",
+            "quote": "the fact that cases of PLS consistently show minimal involvement of LMN suggests that PLS represents a distinct entity, rather than an early stage of ALS."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other experts think PLS is a type within the ALS group. They point to TDP-43 changes found in most PLS cases. These changes are also seen in ALS, which suggests the two are closely linked.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "is increasingly regarded as a sub-phenotype within the amyotrophic lateral sclerosis (ALS) spectrum."
+          },
+          {
+            "src": "S9",
+            "quote": "The finding of TDP-43 pathology in most cases indicates that PLS and ALS are closely related conditions"
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the difference between 'probable' and 'definite' PLS, and which one do I have?",
+        "How long will I need to wait before a definite diagnosis can be made?",
+        "What other conditions have been ruled out to make this diagnosis?"
+      ]
+    },
+    {
+      "when": "About symptoms",
+      "qs": [
+        "What can be done to help with my muscle stiffness (spasticity)?",
+        "How can we manage the changes in my speech and swallowing?",
+        "What support is available for the emotional symptoms, like uncontrollable crying or laughing?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What are the chances of my condition changing to ALS?",
+        "Are there any clinical trials I could be eligible for?",
+        "What kind of long-term support and care can I expect?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "More research into its genetic background is needed to better understand the complex way each form of the MND-FTD spectrum disorder works.",
+      "evidence": [
+        {
+          "src": "S25",
+          "quote": "Further studies on the genetic background are necessary to better understand the complex pathomechanism of each phenotype within the MND-FTD spectrum disorder."
+        }
+      ]
+    },
+    {
+      "text": "There are no specific biomarkers to make clinical diagnosis more accurate.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The main knowledge gap is the lack of specific biomarkers to improve the clinical diagnostic accuracy."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether PLS is a separate condition or part of the motor neuron diseases continuum. This remains an open issue.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Despite it having been recognized as a rare but distinct entity, whether it actually represents an extreme end of the motor neuron diseases continuum is still an open issue."
+        }
+      ]
+    },
+    {
+      "text": "There are no disease-modifying treatments for PLS. Developing such treatments has been difficult.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "disease-modifying medications are not available and pls drug development has been challenging."
+        }
+      ]
+    }
+  ]
+}

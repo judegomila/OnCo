@@ -1,0 +1,363 @@
+{
+  "orpha": "857",
+  "slug": "townes-brocks-syndrome",
+  "name": "Townes-Brocks syndrome",
+  "synonyms": [
+    "Imperforate anus-hand, foot and ear anomalies syndrome",
+    "REAR syndrome",
+    "Renal-ear-anal-radial syndrome",
+    "Sensorineural deafness with imperforate anus and hypoplastic thumbs",
+    "Sensorineural hearing loss with imperforate anus and hypoplastic thumbs",
+    "TBS",
+    "Townes syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:857",
+      "url": "https://www.orpha.net/en/disease/detail/857",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Beaudoux 2021: Adult diagnosis of Townes-Brocks syndrome with renal failure: Two related cases and review of literature",
+      "url": "https://doi.org/10.1002/ajmg.a.62050",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Wang 2023: Identification of two novel SALL1 mutations in chinese families with townes-brocks syndrome and literature review",
+      "url": "https://doi.org/10.1186/s13023-023-02874-4",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Innoceta 2023: Chromosomal Microarray Analysis Identifies a Novel SALL1 Deletion, Supporting the Association of Haploinsufficiency with a Mild Phenotype of Townes-Brocks Syndrome",
+      "url": "https://doi.org/10.3390/genes14020258",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Yan 2024: Molecular diagnosis, clinical evaluation and phenotypic spectrum of Townes-Brocks syndrome: insights from a large Chinese hearing loss cohort",
+      "url": "https://doi.org/10.1136/jmg-2023-109579",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Townes-Brocks syndrome is a rare inherited condition that affects how the body develops before birth. It can cause problems with the anus, ears, thumbs, kidneys, and hearing.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Townes-Brocks syndrome (TBS) is a rare autosomal dominant syndrome, resulting from heterozygous variant in SALL1 gene and initially characterized by the triad of anorectal, thumb, and ear malformations."
+      },
+      {
+        "src": "S3",
+        "quote": "The clinical features of TBS patients are highly heterogeneous, with the main clinical features being anal atresia, external ear dysplasia and thumb deformity. Other clinical features may include congenital heart defects, malformations of the renal or genitourinary system, eye abnormalities, endocrine abnormalities and growth retardation."
+      },
+      {
+        "src": "S4",
+        "quote": "The main features are a stenotic or imperforate anus, dysplastic ears, and thumb malformations, and other common concerns are hearing impairments, foot malformations, and renal and heart defects."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Townes-Brocks syndrome is a rare genetic condition passed from parent to child. It is caused by changes in the SALL1 gene, which helps guide the development of organs and limbs during pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Townes-Brocks syndrome (TBS) is a rare autosomal dominant syndrome, resulting from heterozygous variant in SALL1 gene and initially characterized by the triad of anorectal, thumb, and ear malformations."
+        },
+        {
+          "src": "S3",
+          "quote": "SALL1 protein is mainly expressed in brain, liver and kidney and highly expressed during embryonic development. It is an important regulator in the development of the urinary system, limbs, ears, brain and liver."
+        }
+      ]
+    },
+    {
+      "text": "Kidney problems are a major long-term concern. They can range from small structural changes to kidney failure. Because kidney function can decline slowly, regular checks are needed throughout life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Structural abnormalities such as hypodysplasia, unilateral renal agenesis or multicystic kidneys have been described, as well as functional impairment (with or without structural abnormalities) that may progress to end-stage renal disease (ESRD)."
+        },
+        {
+          "src": "S2",
+          "quote": "As long-term prognosis of renal involvement in TBS patients remains largely unknown, a regular evaluation is required throughout life for patients."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be tricky, especially in adults. A genetic test looking for a SALL1 change can confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "TBS is probably underestimated in adulthood and this report highlights that less obvious elements of morphology such as dysplasic ears can facilitate the diagnosis of TBS."
+        },
+        {
+          "src": "S2",
+          "quote": "TBS diagnosis was confirmed by identification of a SALL1 variant."
+        }
+      ]
+    },
+    {
+      "text": "The specific change in the SALL1 gene can influence how severe the condition is. Some changes lead to a milder form.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The clinical features and severity of TBS caused by different mutations are often different."
+        },
+        {
+          "src": "S4",
+          "quote": "We report on a family with autosomal dominant hearing impairment and mild anal and skeletal anomalies, in whom a novel 350 kb SALL1 deletion, spanning exon 1 and the upstream region, was identified by array comparative genomic hybridization."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "The main signs are problems with the anus, ears, and thumbs.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "initially characterized by the triad of anorectal, thumb, and ear malformations."
+        }
+      ],
+      "value": "Triad of signs"
+    },
+    {
+      "text": "Kidney problems can be serious and may need long-term treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "functional impairment (with or without structural abnormalities) that may progress to end-stage renal disease (ESRD)."
+        }
+      ],
+      "value": "Kidney risk"
+    },
+    {
+      "text": "It is passed from parent to child in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Inherited"
+    },
+    {
+      "text": "The condition is very rare, affecting roughly 1 to 9 people per million in Europe.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per million"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the SALL1 gene alters a protein, which can cause malformations of the anus, outer ear, limbs, and urogenital system.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "SALL1 mutations can cause malformation of the anus, outer ear, limbs and urogenital system by altering the protein spatial structure."
+        }
+      ]
+    },
+    {
+      "text": "This can lead to differences in how the anus, ears, thumbs, kidneys, and heart form.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The clinical features of TBS patients are highly heterogeneous, with the main clinical features being anal atresia, external ear dysplasia and thumb deformity. Other clinical features may include congenital heart defects, malformations of the renal or genitourinary system, eye abnormalities, endocrine abnormalities and growth retardation."
+        }
+      ]
+    },
+    {
+      "text": "Other problems, like kidney function, may not show up until adulthood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The median age of kidney disease diagnosis was 30 years old and of renal transplant 49 years old."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In adulthood, kidney function can decline, sometimes leading to kidney failure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The median age of kidney disease diagnosis was 30 years old and of renal transplant 49 years old."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The anus may not open properly.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Anal atresia: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Anus",
+      "name": "Anus"
+    },
+    {
+      "text": "The ears can have unusual shapes, such as extra skin tags.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Preauricular skin tag: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "The thumbs may have an extra bone or be shaped differently.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Triphalangeal thumb: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Hands",
+      "name": "Hands"
+    },
+    {
+      "text": "The kidneys may be small, have cysts, or not work well over time.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Structural abnormalities such as hypodysplasia, unilateral renal agenesis or multicystic kidneys have been described, as well as functional impairment (with or without structural abnormalities) that may progress to end-stage renal disease (ESRD)."
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    },
+    {
+      "text": "Hearing can be affected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Frequent (79-30%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Hearing"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A genetic test for a SALL1 change can confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "TBS diagnosis was confirmed by identification of a SALL1 variant."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be missed in adults if the signs are subtle.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "TBS is probably underestimated in adulthood and this report highlights that less obvious elements of morphology such as dysplasic ears can facilitate the diagnosis of TBS."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "TBS is a rare condition. It can look different in different people. This makes it hard to spot and diagnose. There has been little research on people with unusual forms of TBS in large groups. Their features have not been clearly described.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Due to its phenotypic heterogeneity and rarity, diagnosis and recognition of TBS can be challenging and there has been a lack of investigation of patients with atypical TBS in large cohorts and delineation of their phenotypic characteristics."
+        }
+      ],
+      "name": "Atypical TBS"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Family members can have very different symptoms.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Different members in the same family may have different clinical features."
+        }
+      ],
+      "q": "Why do family members look different?"
+    }
+  ],
+  "living": [],
+  "differ": [
+    {
+      "q": "Does the type of gene change predict severity?",
+      "a": {
+        "text": "Some sources say the location of the change in the SALL1 gene is linked to how severe the kidney problems are.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "The location of SALL1 mutations is correlated with the severity of the renal phenotype."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources note that the relationship is complex and not always clear, with some changes causing milder forms.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Deletions that encompass SALL1 and do not include other genes were initially associated with milder phenotypes of TBS when compared with dominant-negative mutations, but genotype–phenotype correlations were later debated."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What specific signs in our child point to Townes-Brocks syndrome?",
+        "What does the gene test result mean for our family?",
+        "Who should we see for regular check-ups?"
+      ]
+    },
+    {
+      "when": "For daily life",
+      "qs": [
+        "What kind of hearing support might help?",
+        "Are there any activities we should avoid?",
+        "How can we support our child's learning and social skills?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What should we watch for as our child grows?",
+        "How often will we need kidney tests?",
+        "Can other family members be tested?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The long-term outlook for kidney problems in this condition is not fully known.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "As long-term prognosis of renal involvement in TBS patients remains largely unknown, a regular evaluation is required throughout life for patients."
+        }
+      ]
+    }
+  ]
+}
